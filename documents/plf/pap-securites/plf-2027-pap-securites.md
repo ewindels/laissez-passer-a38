@@ -308,12 +308,10 @@ Nombre de tués Nb 3 331 Non déterminé
 | + | PLF 2027 | 14 485 360 764 | \+1,37 % | 105 999 133 | 14 145 443 750 | \+2,22 % | 126 832 051 |
 | 01 – Ordre public et protection de la souveraineté | LFI 2026 | 1 878 491 662 |  |  | 1 878 491 662 |  |  |
 | + | PLF 2027 | 1 906 529 286 | \+1,49 % |  | 1 906 529 286 | \+1,49 % |  |
-| › 01-01 – Ordre public et protection de la souveraineté - Administration centrale et | LFI 2026 | 82 653 633 |  |  | 82 653 633 |  |  |
+| › 01-01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | LFI 2026 | 82 653 633 |  |  | 82 653 633 |  |  |
 | + | PLF 2027 | 83 887 289 | \+1,49 % |  | 83 887 289 | \+1,49 % |  |
-| + cabinets |  |  |  |  |  |  |  |
-| › 01-02 – Ordre public et protection de la souveraineté - Hors administration centrale et | LFI 2026 | 1 795 838 029 |  |  | 1 795 838 029 |  |  |
+| › 01-02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | LFI 2026 | 1 795 838 029 |  |  | 1 795 838 029 |  |  |
 | + | PLF 2027 | 1 822 641 997 | \+1,49 % |  | 1 822 641 997 | \+1,49 % |  |
-| + cabinets |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | LFI 2026 | 4 171 938 160 |  |  | 4 171 938 160 |  |  |
 | + | PLF 2027 | 4 234 671 080 | \+1,50 % |  | 4 234 671 080 | \+1,50 % |  |
 | › 02-01 – Sécurité et paix publiques - Administration centrale et cabinets | LFI 2026 | 183 565 279 |  |  | 183 565 279 |  |  |
@@ -328,12 +326,10 @@ Nombre de tués Nb 3 331 Non déterminé
 | + | PLF 2027 | 434 975 522 | \+1,44 % |  | 434 975 522 | \+1,44 % |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | LFI 2026 | 1 272 218 101 |  |  | 1 272 218 101 |  |  |
 | + | PLF 2027 | 1 327 893 939 | \+4,38 % | 25 000 000 | 1 327 893 939 | \+4,38 % | 25 000 000 |
-| › 04-03 – Autres actions relatives à la police des étrangers et à la sureté des transports | LFI 2026 | 55 977 596 |  |  | 55 977 596 |  |  |
+| › 04-03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | LFI 2026 | 55 977 596 |  |  | 55 977 596 |  |  |
 | + | PLF 2027 | 58 427 333 | \+4,38 % |  | 58 427 333 | \+4,38 % |  |
-| + internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 04-04 – Autres actions relatives à la police des étrangers et à la sureté des transports | LFI 2026 | 1 216 240 505 |  |  | 1 216 240 505 |  |  |
+| › 04-04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | LFI 2026 | 1 216 240 505 |  |  | 1 216 240 505 |  |  |
 | + | PLF 2027 | 1 269 466 606 | \+4,38 % | 25 000 000 | 1 269 466 606 | \+4,38 % | 25 000 000 |
-| + internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
 | 05 – Police judiciaire | LFI 2026 | 3 313 636 229 |  |  | 3 313 636 229 |  |  |
 | + | PLF 2027 | 3 449 556 879 | \+4,10 % |  | 3 449 556 879 | \+4,10 % |  |
 | › 05-01 – Police judiciaire - Administration centrale et cabinets | LFI 2026 | 145 799 993 |  |  | 145 799 993 |  |  |
@@ -352,8 +348,8 @@ Nombre de tués Nb 3 331 Non déterminé
 | + | PLF 2027 | 441 304 421 | -29,85 % | 19 821 681 | 348 976 193 | -0,66 % | 19 821 681 |
 | 06-07 – Soutien (autres dépenses) | LFI 2026 | 789 546 988 |  |  | 789 546 988 |  |  |
 | + | PLF 2027 | 797 435 177 | \+1,00 % |  | 797 435 177 | \+1,00 % |  |
-| 06-08 – Soutien (autres dépenses) - | LFI 2026 | 192 041 429 |  |  | 192 041 429 |  |  |
-| + Administration centrale et cabinets | PLF 2027 | 192 921 476 | \+0,46 % |  | 192 921 476 | \+0,46 % |  |
+| 06-08 – Soutien (autres dépenses) - Administration centrale et cabinets | LFI 2026 | 192 041 429 |  |  | 192 041 429 |  |  |
+| + | PLF 2027 | 192 921 476 | \+0,46 % |  | 192 921 476 | \+0,46 % |  |
 | 06-09 – Moyens mobiles | LFI 2026 | 263 562 614 |  | 13 514 510 | 246 160 683 |  | 13 514 510 |
 | + | PLF 2027 | 274 591 328 | \+4,18 % | 13 110 096 | 250 360 683 | \+1,71 % | 13 110 096 |
 | 06-10 – Équipements | LFI 2026 | 159 579 586 |  | 9 751 160 | 176 745 177 |  | 9 751 160 |
@@ -376,9 +372,8 @@ Nombre de tués Nb 3 331 Non déterminé
 | + | PLF 2027 | 1 677 373 | \+24,13 % |  | 1 677 373 | \+24,13 % |  |
 | 03 – Missions de police judiciaire et concours à la justice | LFI 2026 | 2 693 111 689 |  |  | 2 693 111 689 |  |  |
 | + | PLF 2027 | 2 842 606 290 | \+5,55 % |  | 2 842 606 290 | \+5,55 % |  |
-| 03-01 – Missions de police judiciaire et concours à la justice - hors administration centrale et | LFI 2026 | 2 682 365 177 |  |  | 2 682 365 177 |  |  |
+| 03-01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | LFI 2026 | 2 682 365 177 |  |  | 2 682 365 177 |  |  |
 | + | PLF 2027 | 2 831 923 148 | \+5,58 % |  | 2 831 923 148 | \+5,58 % |  |
-| + cabinet |  |  |  |  |  |  |  |
 | 03-02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | LFI 2026 | 10 746 512 |  |  | 10 746 512 |  |  |
 | + | PLF 2027 | 10 683 142 | -0,59 % |  | 10 683 142 | -0,59 % |  |
 | 04 – Commandement, ressources humaines et logistique | LFI 2026 | 3 181 344 900 |  | 274 599 277 | 3 113 552 156 |  | 274 599 277 |
@@ -1437,16 +1432,14 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre public et protection de la souveraineté | LFI 2026 | 0 | 0 | 0 | 1 878 491 662 | 1 878 491 662 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 1 906 529 286 | 1 906 529 286 | 0 |
-| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale | LFI 2026 | 0 | 0 | 0 | 82 653 633 | 82 653 633 | 0 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 82 653 633 | 82 653 633 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 83 887 289 | 83 887 289 | 0 |
-| + et cabinets |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors administration | LFI 2026 | 0 | 0 | 0 | 1 795 838 029 | 1 795 838 029 | 0 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 1 795 838 029 | 1 795 838 029 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 1 822 641 997 | 1 822 641 997 | 0 |
-| + centrale et cabinets |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | LFI 2026 | 0 | 0 | 0 | 4 171 938 160 | 4 171 938 160 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 4 234 671 080 | 4 234 671 080 | 0 |
-| › 02.01 – Sécurité et paix publiques - | LFI 2026 | 0 | 0 | 0 | 183 565 279 | 183 565 279 | 0 |
-| + Administration centrale et cabinets | PLF 2027 | 0 | 0 | 0 | 186 325 527 | 186 325 527 | 0 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 183 565 279 | 183 565 279 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 186 325 527 | 186 325 527 | 0 |
 | › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | LFI 2026 | 0 | 0 | 0 | 3 988 372 881 | 3 988 372 881 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 4 048 345 553 | 4 048 345 553 | 0 |
 | 03 – Sécurité routière | LFI 2026 | 0 | 0 | 0 | 448 535 036 | 448 535 036 | 0 |
@@ -1457,13 +1450,10 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 0 | 0 | 434 975 522 | 434 975 522 | 0 |
 | 04 – Police des étrangers et sûreté des transports internationaux | LFI 2026 | 0 | 0 | 0 | 1 272 218 101 | 1 272 218 101 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 1 327 893 939 | 1 327 893 939 | 25 000 000 |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des | LFI 2026 | 0 | 0 | 0 | 55 977 596 | 55 977 596 | 0 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 55 977 596 | 55 977 596 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 58 427 333 | 58 427 333 | 0 |
-| + transports internationaux - |  |  |  |  |  |  |  |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des | LFI 2026 | 0 | 0 | 0 | 1 216 240 505 | 1 216 240 505 | 0 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 1 216 240 505 | 1 216 240 505 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 1 269 466 606 | 1 269 466 606 | 25 000 000 |
-| + transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
 | 05 – Police judiciaire | LFI 2026 | 0 | 0 | 0 | 3 313 636 229 | 3 313 636 229 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 3 449 556 879 | 3 449 556 879 | 0 |
 | › 05.01 – Police judiciaire - Administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 145 799 993 | 145 799 993 | 0 |
@@ -1482,8 +1472,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 264 907 299 | 176 397 122 | 0 | 0 | 441 304 421 | 19 821 681 |
 | › 06.07 – Soutien (autres dépenses) | LFI 2026 | 0 | 0 | 0 | 789 546 988 | 789 546 988 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 797 435 177 | 797 435 177 | 0 |
-| › 06.08 – Soutien (autres dépenses) - | LFI 2026 | 0 | 0 | 0 | 192 041 429 | 192 041 429 | 0 |
-| + Administration centrale et cabinets | PLF 2027 | 0 | 0 | 0 | 192 921 476 | 192 921 476 | 0 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 192 041 429 | 192 041 429 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 192 921 476 | 192 921 476 | 0 |
 | › 06.09 – Moyens mobiles | LFI 2026 | 147 537 146 | 116 025 468 | 0 | 0 | 263 562 614 | 13 514 510 |
 | + | PLF 2027 | 158 565 860 | 116 025 468 | 0 | 0 | 274 591 328 | 13 110 096 |
 | › 06.10 – Équipements | LFI 2026 | 157 054 586 | 2 525 000 | 0 | 0 | 159 579 586 | 9 751 160 |
@@ -1506,16 +1496,14 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre public et protection de la souveraineté | LFI 2026 | 0 | 0 | 0 | 1 878 491 662 | 1 878 491 662 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 1 906 529 286 | 1 906 529 286 | 0 |
-| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale | LFI 2026 | 0 | 0 | 0 | 82 653 633 | 82 653 633 | 0 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 82 653 633 | 82 653 633 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 83 887 289 | 83 887 289 | 0 |
-| + et cabinets |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors administration | LFI 2026 | 0 | 0 | 0 | 1 795 838 029 | 1 795 838 029 | 0 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 1 795 838 029 | 1 795 838 029 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 1 822 641 997 | 1 822 641 997 | 0 |
-| + centrale et cabinets |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | LFI 2026 | 0 | 0 | 0 | 4 171 938 160 | 4 171 938 160 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 4 234 671 080 | 4 234 671 080 | 0 |
-| › 02.01 – Sécurité et paix publiques - | LFI 2026 | 0 | 0 | 0 | 183 565 279 | 183 565 279 | 0 |
-| + Administration centrale et cabinets | PLF 2027 | 0 | 0 | 0 | 186 325 527 | 186 325 527 | 0 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 183 565 279 | 183 565 279 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 186 325 527 | 186 325 527 | 0 |
 | › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | LFI 2026 | 0 | 0 | 0 | 3 988 372 881 | 3 988 372 881 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 4 048 345 553 | 4 048 345 553 | 0 |
 | 03 – Sécurité routière | LFI 2026 | 0 | 0 | 0 | 448 535 036 | 448 535 036 | 0 |
@@ -1526,13 +1514,10 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 0 | 0 | 0 | 434 975 522 | 434 975 522 | 0 |
 | 04 – Police des étrangers et sûreté des transports internationaux | LFI 2026 | 0 | 0 | 0 | 1 272 218 101 | 1 272 218 101 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 1 327 893 939 | 1 327 893 939 | 25 000 000 |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des | LFI 2026 | 0 | 0 | 0 | 55 977 596 | 55 977 596 | 0 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 55 977 596 | 55 977 596 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 58 427 333 | 58 427 333 | 0 |
-| + transports internationaux - |  |  |  |  |  |  |  |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des | LFI 2026 | 0 | 0 | 0 | 1 216 240 505 | 1 216 240 505 | 0 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 1 216 240 505 | 1 216 240 505 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 1 269 466 606 | 1 269 466 606 | 25 000 000 |
-| + transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
 | 05 – Police judiciaire | LFI 2026 | 0 | 0 | 0 | 3 313 636 229 | 3 313 636 229 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 3 449 556 879 | 3 449 556 879 | 0 |
 | › 05.01 – Police judiciaire - Administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 145 799 993 | 145 799 993 | 0 |
@@ -1551,8 +1536,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 250 511 882 | 98 464 311 | 0 | 0 | 348 976 193 | 19 821 681 |
 | › 06.07 – Soutien (autres dépenses) | LFI 2026 | 0 | 0 | 0 | 789 546 988 | 789 546 988 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 797 435 177 | 797 435 177 | 0 |
-| › 06.08 – Soutien (autres dépenses) - | LFI 2026 | 0 | 0 | 0 | 192 041 429 | 192 041 429 | 0 |
-| + Administration centrale et cabinets | PLF 2027 | 0 | 0 | 0 | 192 921 476 | 192 921 476 | 0 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | LFI 2026 | 0 | 0 | 0 | 192 041 429 | 192 041 429 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 192 921 476 | 192 921 476 | 0 |
 | › 06.09 – Moyens mobiles | LFI 2026 | 143 272 317 | 102 888 366 | 0 | 0 | 246 160 683 | 13 514 510 |
 | + | PLF 2027 | 147 472 317 | 102 888 366 | 0 | 0 | 250 360 683 | 13 110 096 |
 | › 06.10 – Équipements | LFI 2026 | 174 220 177 | 2 525 000 | 0 | 0 | 176 745 177 | 9 751 160 |
@@ -4176,19 +4161,16 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 0 | 0 | 1 677 373 | 1 677 373 | 0 |
 | 03 – Missions de police judiciaire et concours à la justice | LFI 2026 | 0 | 0 | 0 | 2 693 111 689 | 2 693 111 689 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 2 842 606 290 | 2 842 606 290 | 0 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors | LFI 2026 | 0 | 0 | 0 | 2 682 365 177 | 2 682 365 177 | 0 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | LFI 2026 | 0 | 0 | 0 | 2 682 365 177 | 2 682 365 177 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 2 831 923 148 | 2 831 923 148 | 0 |
-| + administration centrale et cabinet |  |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | LFI 2026 | 0 | 0 | 0 | 10 746 512 | 10 746 512 | 0 |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | LFI 2026 | 0 | 0 | 0 | 10 746 512 | 10 746 512 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 10 683 142 | 10 683 142 | 0 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 04 – Commandement, ressources humaines et logistique | LFI 2026 | 1 611 675 976 | 363 401 316 | 10 000 000 | 1 196 267 608 | 3 181 344 900 | 274 599 277 |
 | + | PLF 2027 | 2 144 439 167 | 974 598 963 | 10 000 000 | 1 291 529 437 | 4 420 567 567 | 295 473 045 |
 | › 04.01 – Commandement, ressources humaines et logistique | LFI 2026 | 1 611 675 976 | 363 401 316 | 10 000 000 | 1 061 911 977 | 3 046 989 269 | 274 599 277 |
 | + | PLF 2027 | 2 144 439 167 | 974 598 963 | 10 000 000 | 1 151 770 346 | 4 280 808 476 | 295 473 045 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | LFI 2026 | 0 | 0 | 0 | 134 355 631 | 134 355 631 | 0 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | LFI 2026 | 0 | 0 | 0 | 134 355 631 | 134 355 631 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 139 759 091 | 139 759 091 | 0 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 05 – Exercice des missions militaires | LFI 2026 | 0 | 0 | 0 | 171 487 601 | 171 487 601 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 216 528 026 | 216 528 026 | 0 |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | LFI 2026 | 0 | 0 | 0 | 171 487 601 | 171 487 601 | 0 |
@@ -4221,19 +4203,16 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 0 | 0 | 0 | 1 677 373 | 1 677 373 | 0 |
 | 03 – Missions de police judiciaire et concours à la justice | LFI 2026 | 0 | 0 | 0 | 2 693 111 689 | 2 693 111 689 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 2 842 606 290 | 2 842 606 290 | 0 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors | LFI 2026 | 0 | 0 | 0 | 2 682 365 177 | 2 682 365 177 | 0 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | LFI 2026 | 0 | 0 | 0 | 2 682 365 177 | 2 682 365 177 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 2 831 923 148 | 2 831 923 148 | 0 |
-| + administration centrale et cabinet |  |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | LFI 2026 | 0 | 0 | 0 | 10 746 512 | 10 746 512 | 0 |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | LFI 2026 | 0 | 0 | 0 | 10 746 512 | 10 746 512 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 10 683 142 | 10 683 142 | 0 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 04 – Commandement, ressources humaines et logistique | LFI 2026 | 1 569 811 849 | 341 472 699 | 6 000 000 | 1 196 267 608 | 3 113 552 156 | 274 599 277 |
 | + | PLF 2027 | 1 629 558 622 | 356 080 390 | 6 000 000 | 1 291 529 437 | 3 283 168 449 | 295 473 045 |
 | › 04.01 – Commandement, ressources humaines et logistique | LFI 2026 | 1 569 811 849 | 341 472 699 | 6 000 000 | 1 061 911 977 | 2 979 196 525 | 274 599 277 |
 | + | PLF 2027 | 1 629 558 622 | 356 080 390 | 6 000 000 | 1 151 770 346 | 3 143 409 358 | 295 473 045 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | LFI 2026 | 0 | 0 | 0 | 134 355 631 | 134 355 631 | 0 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | LFI 2026 | 0 | 0 | 0 | 134 355 631 | 134 355 631 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 139 759 091 | 139 759 091 | 0 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 05 – Exercice des missions militaires | LFI 2026 | 0 | 0 | 0 | 171 487 601 | 171 487 601 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 216 528 026 | 216 528 026 | 0 |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | LFI 2026 | 0 | 0 | 0 | 171 487 601 | 171 487 601 | 0 |
@@ -6382,9 +6361,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Prévention et gestion de crises | LFI 2026 | 30 029 732 | 8 280 000 | 14 620 000 | 14 497 990 | 0 | 67 427 722 | 0 |
 | + | PLF 2027 | 33 097 445 | 8 200 000 | 17 850 000 | 15 410 674 | 0 | 74 558 119 | 0 |
-| 12 – Préparation et interventions spécialisées des moyens | LFI 2026 | 228 236 864 | 244 808 626 | 0 | 224 843 122 | 0 | 697 888 612 | 3 500 000 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | LFI 2026 | 228 236 864 | 244 808 626 | 0 | 224 843 122 | 0 | 697 888 612 | 3 500 000 |
 | + | PLF 2027 | 1 139 547 907 | 133 218 241 | 0 | 238 997 563 | 0 | 1 511 763 711 | 3 500 000 |
-| + nationaux |  |  |  |  |  |  |  |  |
 | 13 – Soutien aux acteurs de la sécurité civile | LFI 2026 | 25 833 281 | 0 | 154 812 548 | 3 253 243 | 1 926 288 | 185 825 360 | 0 |
 | + | PLF 2027 | 64 256 066 | 0 | 364 377 876 | 3 458 045 | 1 986 239 | 434 078 226 | 0 |
 | 14 – Fonctionnement, soutien et logistique | LFI 2026 | 21 954 823 | 6 108 228 | 200 000 | 7 536 824 | 0 | 35 799 875 | 14 300 000 |
@@ -6402,9 +6380,8 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Prévention et gestion de crises | LFI 2026 | 30 029 732 | 6 900 000 | 14 620 000 | 14 497 990 | 0 | 66 047 722 | 0 |
 | + | PLF 2027 | 33 097 445 | 9 800 000 | 17 850 000 | 15 410 674 | 0 | 76 158 119 | 0 |
-| 12 – Préparation et interventions spécialisées des moyens | LFI 2026 | 188 172 120 | 155 491 790 | 0 | 224 843 122 | 0 | 568 507 032 | 3 500 000 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | LFI 2026 | 188 172 120 | 155 491 790 | 0 | 224 843 122 | 0 | 568 507 032 | 3 500 000 |
 | + | PLF 2027 | 231 873 016 | 148 567 931 | 0 | 238 997 563 | 0 | 619 438 510 | 3 500 000 |
-| + nationaux |  |  |  |  |  |  |  |  |
 | 13 – Soutien aux acteurs de la sécurité civile | LFI 2026 | 25 833 281 | 0 | 172 178 863 | 3 253 243 | 1 926 288 | 203 191 675 | 0 |
 | + | PLF 2027 | 64 256 066 | 0 | 292 719 203 | 3 458 045 | 1 986 239 | 362 419 553 | 0 |
 | 14 – Fonctionnement, soutien et logistique | LFI 2026 | 24 010 921 | 5 228 228 | 200 000 | 7 536 824 | 0 | 36 975 973 | 14 300 000 |

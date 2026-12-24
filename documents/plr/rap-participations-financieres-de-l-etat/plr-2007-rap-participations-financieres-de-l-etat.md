@@ -746,12 +746,12 @@ S’agissant des commissions de placement payées aux banques sur ces deux opér
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Augmentations de capital, | Prévision LFI |  | 1 300 000 000 | 1 300 000 000 |  | 1 300 000 000 | 1 300 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés | Consommation |  | 464 052 317 | 464 052 317 |  | 464 052 317 | 464 052 317 |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI |  | 1 300 000 000 | 1 300 000 000 |  | 1 300 000 000 | 1 300 000 000 |
+| + |  | Consommation |  | 464 052 317 | 464 052 317 |  | 464 052 317 | 464 052 317 |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  | -268 780 564 | -268 780 564 |  | 5 | 5 |
 | 04 | Autres investissements financiers de nature patrimoniale |  |  | 3 567 143 | 3 567 143 |  | 3 567 143 | 3 567 143 |
-| 05 | Prestations de services : | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Consommation |  | 44 785 703 | 44 785 703 |  | 44 785 703 | 44 785 703 |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + |  | Consommation |  | 44 785 703 | 44 785 703 |  | 44 785 703 | 44 785 703 |
 | Totaux des crédits prévus en LFI |  |  |  | 1 400 000 000 | 1 400 000 000 |  | 1 400 000 000 | 1 400 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+2 725 279 896 | \+2 725 279 896 |  | \+2 725 279 896 | \+2 725 279 896 |
 | Totaux des crédits ouverts |  |  |  | 4 125 279 896 | 4 125 279 896 |  | 4 125 279 896 | 4 125 279 896 |

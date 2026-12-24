@@ -1960,9 +1960,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale | Prévision LFI |  | 925 032 362 | 925 032 362 |  | 925 032 362 | 925 032 362 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 925 032 362 | 925 032 362 |  | 925 032 362 | 925 032 362 |
 | + | Consommation |  | 924 625 931 | 924 625 931 |  | 924 625 931 | 924 625 931 |
-| + de sécurité sociale dans les mines |  |  |  |  |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI |  | 130 421 498 | 130 421 498 |  | 130 421 498 | 130 421 498 |
 | + | Consommation |  | 132 921 498 | 132 921 498 |  | 132 921 498 | 132 921 498 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI |  | 769 784 | 769 784 |  | 769 784 | 769 784 |

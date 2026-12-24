@@ -165,30 +165,26 @@ Les indicateurs retenus pour la performance de la mission sont sélectionnés po
 | + | PLF 2025 | 2 600 000 000 | \+13,04 % |  | 2 600 000 000 | \+13,04 % |  |
 | › 13-02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 1 524 423 588 |  |  | 1 524 423 588 |  |  |
 | + | PLF 2025 | 1 300 000 000 | -14,72 % |  | 1 300 000 000 | -14,72 % |  |
-| › 13-03 – Autres impôts directs et taxes assimilées - | LFI 2024 | 2 982 719 649 |  |  | 2 982 719 649 |  |  |
-| + Dégrèvements et restitution de sommes indûment perçues | PLF 2025 | 2 017 600 000 | -32,36 % |  | 2 017 600 000 | -32,36 % |  |
+| › 13-03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 2 982 719 649 |  |  | 2 982 719 649 |  |  |
+| + | PLF 2025 | 2 017 600 000 | -32,36 % |  | 2 017 600 000 | -32,36 % |  |
 | › 13-04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 4 126 229 999 |  |  | 4 126 229 999 |  |  |
 | + | PLF 2025 | 3 362 913 920 | -18,50 % |  | 3 362 913 920 | -18,50 % |  |
-| › 13-05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements | LFI 2024 | 680 000 000 |  |  | 680 000 000 |  |  |
+| › 13-05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 680 000 000 |  |  | 680 000 000 |  |  |
 | + | PLF 2025 | 700 000 000 | \+2,94 % |  | 700 000 000 | \+2,94 % |  |
-| + et restitution de sommes indûment perçues |  |  |  |  |  |  |  |
 | › 13-06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2024 | 715 757 000 |  |  | 715 757 000 |  |  |
 | + | PLF 2025 | 900 000 000 | \+25,74 % |  | 900 000 000 | \+25,74 % |  |
-| › 13-07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - | LFI 2024 | 1 968 042 369 |  |  | 1 968 042 369 |  |  |
+| › 13-07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | LFI 2024 | 1 968 042 369 |  |  | 1 968 042 369 |  |  |
 | + | PLF 2025 | 2 270 599 724 | \+15,37 % |  | 2 270 599 724 | \+15,37 % |  |
-| + Admissions en non valeur - Créances liées aux impôts |  |  |  |  |  |  |  |
-| › 13-08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations | LFI 2024 | 630 000 000 |  |  | 630 000 000 |  |  |
+| › 13-08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de débets | LFI 2024 | 630 000 000 |  |  | 630 000 000 |  |  |
 | + | PLF 2025 | 487 400 000 | -22,63 % |  | 487 400 000 | -22,63 % |  |
-| + en paiement, intérêts moratoires, remises de débets |  |  |  |  |  |  |  |
-| › 13-09 – Prélèvement à la source (PAS) : | LFI 2024 | 100 000 000 |  |  | 100 000 000 |  |  |
-| + dégrèvements et restitutions | PLF 2025 | 100 000 000 |  |  | 100 000 000 |  |  |
+| › 13-09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2024 | 100 000 000 |  |  | 100 000 000 |  |  |
+| + | PLF 2025 | 100 000 000 |  |  | 100 000 000 |  |  |
 | 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | LFI 2024 | 4 291 000 000 |  |  | 4 291 000 000 |  |  |
 | + | PLF 2025 | 4 398 824 991 | \+2,51 % |  | 4 398 824 991 | \+2,51 % |  |
 | 01 – Contribution économique territoriale et autres impôts économiques | LFI 2024 | 1 612 000 000 |  |  | 1 612 000 000 |  |  |
 | + | PLF 2025 | 1 421 999 991 | -11,79 % |  | 1 421 999 991 | -11,79 % |  |
-| › 01-01 – Taxe professionnelle et contribution économique territoriale et autres impôts | LFI 2024 | 1 612 000 000 |  |  | 1 612 000 000 |  |  |
+| › 01-01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | LFI 2024 | 1 612 000 000 |  |  | 1 612 000 000 |  |  |
 | + | PLF 2025 | 1 421 999 991 | -11,79 % |  | 1 421 999 991 | -11,79 % |  |
-| + économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |  |  |  |  |
 | 02 – Taxes foncières | LFI 2024 | 1 925 000 000 |  |  | 1 925 000 000 |  |  |
 | + | PLF 2025 | 2 069 000 000 | \+7,48 % |  | 2 069 000 000 | \+7,48 % |  |
 | › 02-01 – Taxes foncières | LFI 2024 | 1 925 000 000 |  |  | 1 925 000 000 |  |  |
@@ -469,15 +465,14 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 0 | 2 017 600 000 | 2 017 600 000 | 0 |
 | › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 0 | 4 126 229 999 | 4 126 229 999 | 0 |
 | + | PLF 2025 | 0 | 3 362 913 920 | 3 362 913 920 | 0 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | LFI 2024 | 0 | 680 000 000 | 680 000 000 | 0 |
-| + Dégrèvements et restitution de sommes indûment perçues | PLF 2025 | 0 | 700 000 000 | 700 000 000 | 0 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 0 | 680 000 000 | 680 000 000 | 0 |
+| + | PLF 2025 | 0 | 700 000 000 | 700 000 000 | 0 |
 | › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2024 | 715 757 000 | 0 | 715 757 000 | 0 |
 | + | PLF 2025 | 900 000 000 | 0 | 900 000 000 | 0 |
 | › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | LFI 2024 | 1 968 042 369 | 0 | 1 968 042 369 | 0 |
 | + | PLF 2025 | 2 270 599 724 | 0 | 2 270 599 724 | 0 |
-| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de | LFI 2024 | 630 000 000 | 0 | 630 000 000 | 0 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de débets | LFI 2024 | 630 000 000 | 0 | 630 000 000 | 0 |
 | + | PLF 2025 | 487 400 000 | 0 | 487 400 000 | 0 |
-| + débets |  |  |  |  |  |
 | › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2024 | 0 | 100 000 000 | 100 000 000 | 0 |
 | + | PLF 2025 | 0 | 100 000 000 | 100 000 000 | 0 |
 | Totaux | LFI 2024 | 3 313 799 369 | 132 875 346 653 | 136 189 146 022 | 0 |
@@ -534,15 +529,14 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 0 | 2 017 600 000 | 2 017 600 000 | 0 |
 | › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 0 | 4 126 229 999 | 4 126 229 999 | 0 |
 | + | PLF 2025 | 0 | 3 362 913 920 | 3 362 913 920 | 0 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | LFI 2024 | 0 | 680 000 000 | 680 000 000 | 0 |
-| + Dégrèvements et restitution de sommes indûment perçues | PLF 2025 | 0 | 700 000 000 | 700 000 000 | 0 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | LFI 2024 | 0 | 680 000 000 | 680 000 000 | 0 |
+| + | PLF 2025 | 0 | 700 000 000 | 700 000 000 | 0 |
 | › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2024 | 715 757 000 | 0 | 715 757 000 | 0 |
 | + | PLF 2025 | 900 000 000 | 0 | 900 000 000 | 0 |
 | › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | LFI 2024 | 1 968 042 369 | 0 | 1 968 042 369 | 0 |
 | + | PLF 2025 | 2 270 599 724 | 0 | 2 270 599 724 | 0 |
-| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de | LFI 2024 | 630 000 000 | 0 | 630 000 000 | 0 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de débets | LFI 2024 | 630 000 000 | 0 | 630 000 000 | 0 |
 | + | PLF 2025 | 487 400 000 | 0 | 487 400 000 | 0 |
-| + débets |  |  |  |  |  |
 | › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2024 | 0 | 100 000 000 | 100 000 000 | 0 |
 | + | PLF 2025 | 0 | 100 000 000 | 100 000 000 | 0 |
 | Totaux | LFI 2024 | 3 313 799 369 | 132 875 346 653 | 136 189 146 022 | 0 |

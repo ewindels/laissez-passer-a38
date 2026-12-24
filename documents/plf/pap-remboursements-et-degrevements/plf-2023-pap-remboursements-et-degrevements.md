@@ -188,30 +188,26 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 | + | PLF 2023 | 2 400 000 000 | \+21,83 % |  | 2 400 000 000 | \+21,83 % |  |
 | › 13-02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | LFI 2022 | 1 425 716 430 |  |  | 1 425 716 430 |  |  |
 | + | PLF 2023 | 1 518 557 205 | \+6,51 % |  | 1 518 557 205 | \+6,51 % |  |
-| › 13-03 – Autres impôts directs et taxes assimilées - | LFI 2022 | 3 940 000 000 |  |  | 3 940 000 000 |  |  |
-| + Dégrèvements et restitution de sommes indûment perçues | PLF 2023 | 1 865 000 000 | -52,66 % |  | 1 865 000 000 | -52,66 % |  |
-| › 13-04 – Taxe sur la valeur ajoutée - | LFI 2022 | 2 840 222 259 |  |  | 2 840 222 259 |  |  |
-| + Dégrèvements et restitution de sommes indûment perçues | PLF 2023 | 2 528 478 967 | -10,98 % |  | 2 528 478 967 | -10,98 % |  |
-| › 13-05 – Enregistrement, timbre, autres contributions et taxes indirectes - | LFI 2022 | 700 000 000 |  |  | 700 000 000 |  |  |
+| › 13-03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | LFI 2022 | 3 940 000 000 |  |  | 3 940 000 000 |  |  |
+| + | PLF 2023 | 1 865 000 000 | -52,66 % |  | 1 865 000 000 | -52,66 % |  |
+| › 13-04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2022 | 2 840 222 259 |  |  | 2 840 222 259 |  |  |
+| + | PLF 2023 | 2 528 478 967 | -10,98 % |  | 2 528 478 967 | -10,98 % |  |
+| › 13-05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | LFI 2022 | 700 000 000 |  |  | 700 000 000 |  |  |
 | + | PLF 2023 | 679 000 000 | -3,00 % |  | 679 000 000 | -3,00 % |  |
-| + Dégrèvements et restitution de sommes indûment perçues |  |  |  |  |  |  |  |
 | › 13-06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | LFI 2022 | 752 000 000 |  |  | 752 000 000 |  |  |
 | + | PLF 2023 | 760 000 000 | \+1,06 % |  | 760 000 000 | \+1,06 % |  |
-| › 13-07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - | LFI 2022 | 1 768 000 000 |  |  | 1 768 000 000 |  |  |
+| › 13-07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non valeur - Créances liées aux impôts | LFI 2022 | 1 768 000 000 |  |  | 1 768 000 000 |  |  |
 | + | PLF 2023 | 2 040 000 000 | \+15,38 % |  | 2 040 000 000 | \+15,38 % |  |
-| + Admissions en non valeur - Créances liées aux impôts |  |  |  |  |  |  |  |
-| › 13-08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations | LFI 2022 | 779 000 000 |  |  | 779 000 000 |  |  |
+| › 13-08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets | LFI 2022 | 779 000 000 |  |  | 779 000 000 |  |  |
 | + | PLF 2023 | 659 000 000 | -15,40 % |  | 659 000 000 | -15,40 % |  |
-| + en paiement, intérêts moratoires, remises de débets |  |  |  |  |  |  |  |
-| › 13-09 – Prélèvement à la source (PAS) : | LFI 2022 | 200 000 000 |  |  | 200 000 000 |  |  |
-| + dégrèvements et restitutions | PLF 2023 | 100 000 000 | -50,00 % |  | 100 000 000 | -50,00 % |  |
+| › 13-09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2022 | 200 000 000 |  |  | 200 000 000 |  |  |
+| + | PLF 2023 | 100 000 000 | -50,00 % |  | 100 000 000 | -50,00 % |  |
 | 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | LFI 2022 | 6 626 000 000 |  |  | 6 626 000 000 |  |  |
 | + | PLF 2023 | 4 582 985 108 | -30,83 % |  | 4 582 985 108 | -30,83 % |  |
 | 01 – Contribution économique territoriale et autres impôts économiques | LFI 2022 | 3 610 000 000 |  |  | 3 610 000 000 |  |  |
 | + | PLF 2023 | 1 992 000 000 | -44,82 % |  | 1 992 000 000 | -44,82 % |  |
-| › 01-01 – Taxe professionnelle et contribution économique territoriale et autres impôts | LFI 2022 | 3 610 000 000 |  |  | 3 610 000 000 |  |  |
+| › 01-01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | LFI 2022 | 3 610 000 000 |  |  | 3 610 000 000 |  |  |
 | + | PLF 2023 | 1 992 000 000 | -44,82 % |  | 1 992 000 000 | -44,82 % |  |
-| + économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |  |  |  |  |
 | 02 – Taxes foncières | LFI 2022 | 1 792 000 000 |  |  | 1 792 000 000 |  |  |
 | + | PLF 2023 | 1 868 000 000 | \+4,24 % |  | 1 868 000 000 | \+4,24 % |  |
 | › 02-01 – Taxes foncières | LFI 2022 | 1 792 000 000 |  |  | 1 792 000 000 |  |  |
@@ -522,15 +518,14 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 1 865 000 000 | 1 865 000 000 | 0 |
 | › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2022 | 0 | 2 840 222 259 | 2 840 222 259 | 0 |
 | + | PLF 2023 | 0 | 2 528 478 967 | 2 528 478 967 | 0 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | LFI 2022 | 0 | 700 000 000 | 700 000 000 | 0 |
-| + Dégrèvements et restitution de sommes indûment perçues | PLF 2023 | 0 | 679 000 000 | 679 000 000 | 0 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | LFI 2022 | 0 | 700 000 000 | 700 000 000 | 0 |
+| + | PLF 2023 | 0 | 679 000 000 | 679 000 000 | 0 |
 | › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | LFI 2022 | 752 000 000 | 0 | 752 000 000 | 0 |
 | + | PLF 2023 | 760 000 000 | 0 | 760 000 000 | 0 |
 | › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non valeur - Créances liées aux impôts | LFI 2022 | 1 768 000 000 | 0 | 1 768 000 000 | 0 |
 | + | PLF 2023 | 2 040 000 000 | 0 | 2 040 000 000 | 0 |
-| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de | LFI 2022 | 779 000 000 | 0 | 779 000 000 | 0 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets | LFI 2022 | 779 000 000 | 0 | 779 000 000 | 0 |
 | + | PLF 2023 | 659 000 000 | 0 | 659 000 000 | 0 |
-| + débets |  |  |  |  |  |
 | › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2022 | 0 | 200 000 000 | 200 000 000 | 0 |
 | + | PLF 2023 | 0 | 100 000 000 | 100 000 000 | 0 |
 | Totaux | LFI 2022 | 3 299 000 000 | 120 682 941 162 | 123 981 941 162 | 0 |
@@ -589,15 +584,14 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 0 | 1 865 000 000 | 1 865 000 000 | 0 |
 | › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2022 | 0 | 2 840 222 259 | 2 840 222 259 | 0 |
 | + | PLF 2023 | 0 | 2 528 478 967 | 2 528 478 967 | 0 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | LFI 2022 | 0 | 700 000 000 | 700 000 000 | 0 |
-| + Dégrèvements et restitution de sommes indûment perçues | PLF 2023 | 0 | 679 000 000 | 679 000 000 | 0 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | LFI 2022 | 0 | 700 000 000 | 700 000 000 | 0 |
+| + | PLF 2023 | 0 | 679 000 000 | 679 000 000 | 0 |
 | › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | LFI 2022 | 752 000 000 | 0 | 752 000 000 | 0 |
 | + | PLF 2023 | 760 000 000 | 0 | 760 000 000 | 0 |
 | › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non valeur - Créances liées aux impôts | LFI 2022 | 1 768 000 000 | 0 | 1 768 000 000 | 0 |
 | + | PLF 2023 | 2 040 000 000 | 0 | 2 040 000 000 | 0 |
-| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l’État - Dations en paiement, intérêts moratoires, remises de | LFI 2022 | 779 000 000 | 0 | 779 000 000 | 0 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l’État - Dations en paiement, intérêts moratoires, remises de débets | LFI 2022 | 779 000 000 | 0 | 779 000 000 | 0 |
 | + | PLF 2023 | 659 000 000 | 0 | 659 000 000 | 0 |
-| + débets |  |  |  |  |  |
 | › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2022 | 0 | 200 000 000 | 200 000 000 | 0 |
 | + | PLF 2023 | 0 | 100 000 000 | 100 000 000 | 0 |
 | Totaux | LFI 2022 | 3 299 000 000 | 120 682 941 162 | 123 981 941 162 | 0 |

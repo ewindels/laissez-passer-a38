@@ -277,9 +277,8 @@ Source des données : Chorus pour les données de consommation et pour les cré
 | + | PLF 2023 |  | -100,00 % |  | 263 909 638 | -69,70 % |  |
 | 03 – Plan de soutien à l'export | LFI 2022 |  |  |  | 14 800 000 |  |  |
 | + | PLF 2023 |  |  |  | 8 000 000 | -45,95 % |  |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation | LFI 2022 | 407 230 000 |  |  | 1 224 948 750 |  |  |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | LFI 2022 | 407 230 000 |  |  | 1 224 948 750 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 30 000 000 | -97,55 % |  |
-| + des administrations régaliennes |  |  |  |  |  |  |  |
 | 05 – Culture | LFI 2022 |  |  |  | 463 400 000 |  |  |
 | + | PLF 2023 |  |  |  | 42 000 000 | -90,94 % |  |
 | 06 – Commandes militaires | LFI 2022 |  |  |  | 41 600 000 |  |  |
@@ -1912,9 +1911,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 03 – Plan de soutien à l'export | LFI 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – | LFI 2022 | 118 504 999 | 268 825 001 | 19 900 000 | 0 | 407 230 000 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | LFI 2022 | 118 504 999 | 268 825 001 | 19 900 000 | 0 | 407 230 000 | 0 |
 | + | PLF 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + modernisation des administrations régaliennes |  |  |  |  |  |  |  |
 | 05 – Culture | LFI 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 06 – Commandes militaires | LFI 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1936,9 +1934,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 0 | 0 | 263 909 638 | 0 | 263 909 638 | 0 |
 | 03 – Plan de soutien à l'export | LFI 2022 | 6 800 000 | 0 | 8 000 000 | 0 | 14 800 000 | 0 |
 | + | PLF 2023 | 0 | 0 | 8 000 000 | 0 | 8 000 000 | 0 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – | LFI 2022 | 433 060 303 | 345 638 447 | 446 250 000 | 0 | 1 224 948 750 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | LFI 2022 | 433 060 303 | 345 638 447 | 446 250 000 | 0 | 1 224 948 750 | 0 |
 | + | PLF 2023 | 30 000 000 | 0 | 0 | 0 | 30 000 000 | 0 |
-| + modernisation des administrations régaliennes |  |  |  |  |  |  |  |
 | 05 – Culture | LFI 2022 | 146 400 000 | 130 000 000 | 187 000 000 | 0 | 463 400 000 | 0 |
 | + | PLF 2023 | 17 000 000 | 10 000 000 | 15 000 000 | 0 | 42 000 000 | 0 |
 | 06 – Commandes militaires | LFI 2022 | 0 | 41 600 000 | 0 | 0 | 41 600 000 | 0 |

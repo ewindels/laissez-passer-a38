@@ -368,12 +368,12 @@ L’exécution du programme 110 traduit également les priorités sectorielles d
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aide économique et financière | Prévision LFI 2009 |  | 126 721 500 | 126 721 500 | 126 721 500 |
-| + | multilatérale | Consommation 2009 | 763 087 | 167 229 460 | 167 992 547 |  |
-| 02 | Aide économique et financière | Prévision LFI 2009 | 34 310 000 | 524 905 647 | 559 215 647 | 559 215 647 |
-| + | bilatérale | Consommation 2009 | 31 062 058 | 476 747 918 | 507 809 976 |  |
-| 03 | Traitement de la dette des pays | Prévision LFI 2009 |  | 637 300 000 | 637 300 000 | 637 300 000 |
-| + | pauvres | Consommation 2009 |  | 661 094 383 | 661 094 383 |  |
+| 01 | Aide économique et financière multilatérale | Prévision LFI 2009 |  | 126 721 500 | 126 721 500 | 126 721 500 |
+| + |  | Consommation 2009 | 763 087 | 167 229 460 | 167 992 547 |  |
+| 02 | Aide économique et financière bilatérale | Prévision LFI 2009 | 34 310 000 | 524 905 647 | 559 215 647 | 559 215 647 |
+| + |  | Consommation 2009 | 31 062 058 | 476 747 918 | 507 809 976 |  |
+| 03 | Traitement de la dette des pays pauvres | Prévision LFI 2009 |  | 637 300 000 | 637 300 000 | 637 300 000 |
+| + |  | Consommation 2009 |  | 661 094 383 | 661 094 383 |  |
 | Total des AE prévues en LFI |  |  | 34 310 000 | 1 288 927 147 | 1 323 237 147 | 1 323 237 147 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+60 807 690 |  | \+60 807 690 |  |
@@ -388,12 +388,12 @@ L’exécution du programme 110 traduit également les priorités sectorielles d
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aide économique et financière | Prévision LFI 2009 |  | 673 261 500 | 673 261 500 | 673 261 500 |
-| + | multilatérale | Consommation 2009 | 763 087 | 681 706 115 | 682 469 202 |  |
-| 02 | Aide économique et financière | Prévision LFI 2009 | 34 310 000 | 166 205 647 | 200 515 647 | 200 515 647 |
-| + | bilatérale | Consommation 2009 | 30 120 918 | 153 409 771 | 183 530 689 |  |
-| 03 | Traitement de la dette des pays | Prévision LFI 2009 |  | 167 740 000 | 167 740 000 | 167 740 000 |
-| + | pauvres | Consommation 2009 |  | 158 694 818 | 158 694 818 |  |
+| 01 | Aide économique et financière multilatérale | Prévision LFI 2009 |  | 673 261 500 | 673 261 500 | 673 261 500 |
+| + |  | Consommation 2009 | 763 087 | 681 706 115 | 682 469 202 |  |
+| 02 | Aide économique et financière bilatérale | Prévision LFI 2009 | 34 310 000 | 166 205 647 | 200 515 647 | 200 515 647 |
+| + |  | Consommation 2009 | 30 120 918 | 153 409 771 | 183 530 689 |  |
+| 03 | Traitement de la dette des pays pauvres | Prévision LFI 2009 |  | 167 740 000 | 167 740 000 | 167 740 000 |
+| + |  | Consommation 2009 |  | 158 694 818 | 158 694 818 |  |
 | Total des CP prévus en LFI |  |  | 34 310 000 | 1 007 207 147 | 1 041 517 147 | 1 041 517 147 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+21 714 791 |  | \+21 714 791 |  |
@@ -413,12 +413,12 @@ L’exécution du programme 110 traduit également les priorités sectorielles d
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aide économique et financière | Prévision LFI 2008 |  | 1 711 700 000 | 1 711 700 000 | 1 711 700 000 |
-| + | multilatérale | Consommation 2008 |  | 1 673 799 085 |  | 1 673 799 085 |
-| 02 | Aide économique et financière | Prévision LFI 2008 | 45 954 279 | 327 424 360 | 373 378 639 | 373 378 639 |
-| + | bilatérale | Consommation 2008 | 34 220 312 | 373 947 953 |  | 408 168 265 |
-| 03 | Traitement de la dette des pays | Prévision LFI 2008 |  | 152 649 000 | 152 649 000 | 152 649 000 |
-| + | pauvres | Consommation 2008 |  | 133 714 477 |  | 133 714 477 |
+| 01 | Aide économique et financière multilatérale | Prévision LFI 2008 |  | 1 711 700 000 | 1 711 700 000 | 1 711 700 000 |
+| + |  | Consommation 2008 |  | 1 673 799 085 |  | 1 673 799 085 |
+| 02 | Aide économique et financière bilatérale | Prévision LFI 2008 | 45 954 279 | 327 424 360 | 373 378 639 | 373 378 639 |
+| + |  | Consommation 2008 | 34 220 312 | 373 947 953 |  | 408 168 265 |
+| 03 | Traitement de la dette des pays pauvres | Prévision LFI 2008 |  | 152 649 000 | 152 649 000 | 152 649 000 |
+| + |  | Consommation 2008 |  | 133 714 477 |  | 133 714 477 |
 | Total des AE prévues en LFI |  |  | 45 954 279 | 2 191 773 360 | 2 237 727 639 | 2 237 727 639 |
 | Total des AE consommées |  |  | 34 220 312 | 2 181 461 515 |  | 2 215 681 827 |
 <!-- /tableau -->
@@ -430,12 +430,12 @@ L’exécution du programme 110 traduit également les priorités sectorielles d
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aide économique et financière | Prévision LFI 2008 |  | 651 769 116 | 651 769 116 | 651 769 116 |
-| + | multilatérale | Consommation 2008 |  | 643 298 293 |  | 643 298 293 |
-| 02 | Aide économique et financière | Prévision LFI 2008 | 45 954 279 | 121 854 360 | 167 808 639 | 167 808 639 |
-| + | bilatérale | Consommation 2008 | 35 774 476 | 137 939 308 |  | 173 713 784 |
-| 03 | Traitement de la dette des pays | Prévision LFI 2008 |  | 152 649 000 | 152 649 000 | 152 649 000 |
-| + | pauvres | Consommation 2008 |  | 125 691 479 |  | 125 691 479 |
+| 01 | Aide économique et financière multilatérale | Prévision LFI 2008 |  | 651 769 116 | 651 769 116 | 651 769 116 |
+| + |  | Consommation 2008 |  | 643 298 293 |  | 643 298 293 |
+| 02 | Aide économique et financière bilatérale | Prévision LFI 2008 | 45 954 279 | 121 854 360 | 167 808 639 | 167 808 639 |
+| + |  | Consommation 2008 | 35 774 476 | 137 939 308 |  | 173 713 784 |
+| 03 | Traitement de la dette des pays pauvres | Prévision LFI 2008 |  | 152 649 000 | 152 649 000 | 152 649 000 |
+| + |  | Consommation 2008 |  | 125 691 479 |  | 125 691 479 |
 | Total des CP prévus en LFI |  |  | 45 954 279 | 926 272 476 | 972 226 755 | 972 226 755 |
 | Total des CP consommés |  |  | 35 774 476 | 906 929 080 |  | 942 703 556 |
 <!-- /tableau -->
@@ -806,12 +806,12 @@ La finalité principale de l'action des pouvoirs publics en matière d'aide au d
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aide économique et financière | Prévision LFI |  | 126 721 500 | 126 721 500 |  | 673 261 500 | 673 261 500 |
-| + | multilatérale | Consommation |  | 167 992 547 | 167 992 547 |  | 682 469 202 | 682 469 202 |
-| 02 | Aide économique et financière | Prévision LFI |  | 559 215 647 | 559 215 647 |  | 200 515 647 | 200 515 647 |
-| + | bilatérale | Consommation |  | 507 809 976 | 507 809 976 |  | 183 530 689 | 183 530 689 |
-| 03 | Traitement de la dette des pays | Prévision LFI |  | 637 300 000 | 637 300 000 |  | 167 740 000 | 167 740 000 |
-| + | pauvres | Consommation |  | 661 094 383 | 661 094 383 |  | 158 694 818 | 158 694 818 |
+| 01 | Aide économique et financière multilatérale | Prévision LFI |  | 126 721 500 | 126 721 500 |  | 673 261 500 | 673 261 500 |
+| + |  | Consommation |  | 167 992 547 | 167 992 547 |  | 682 469 202 | 682 469 202 |
+| 02 | Aide économique et financière bilatérale | Prévision LFI |  | 559 215 647 | 559 215 647 |  | 200 515 647 | 200 515 647 |
+| + |  | Consommation |  | 507 809 976 | 507 809 976 |  | 183 530 689 | 183 530 689 |
+| 03 | Traitement de la dette des pays pauvres | Prévision LFI |  | 637 300 000 | 637 300 000 |  | 167 740 000 | 167 740 000 |
+| + |  | Consommation |  | 661 094 383 | 661 094 383 |  | 158 694 818 | 158 694 818 |
 | Total des crédits prévus en LFI |  |  |  | 1 323 237 147 | 1 323 237 147 |  | 1 041 517 147 | 1 041 517 147 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+60 807 690 | \+60 807 690 | 0 | \+21 714 791 | \+21 714 791 |
 | Total des crédits ouverts |  |  | 0 | 1 384 044 837 | 1 384 044 837 | 0 | 1 063 231 938 | 1 063 231 938 |
@@ -2192,15 +2192,12 @@ INDICATEUR 3.3 Evaluation de la performance des opérateurs par rapport aux enga
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Animation du réseau et coordination de l’aide au | Prévision LFI 2009 | 46 927 400 | 39 052 934 | 8 400 | 85 988 734 | 85 988 734 |
+| 01 | Animation du réseau et coordination de l’aide au développement | Prévision LFI 2009 | 46 927 400 | 39 052 934 | 8 400 | 85 988 734 | 85 988 734 |
 | + |  | Consommation 2009 | 45 296 225 | -2 446 252 | -19 192 | 42 830 781 |  |
-| + | développement |  |  |  |  |  |  |
-| 02 | Politiques et stratégies sectorielles bilatérales dans les pays | Prévision LFI 2009 | 46 185 765 |  | 59 547 852 | 105 733 617 | 105 733 617 |
+| 02 | Politiques et stratégies sectorielles bilatérales dans les pays émergents et à revenu intermédiaire | Prévision LFI 2009 | 46 185 765 |  | 59 547 852 | 105 733 617 | 105 733 617 |
 | + |  | Consommation 2009 | 44 629 665 |  | 90 182 302 | 134 811 967 |  |
-| + | émergents et à revenu intermédiaire |  |  |  |  |  |  |
-| 03 | Politiques et stratégies sectorielles bilatérales dans les pays de la ZSP | Prévision LFI 2009 | 137 306 290 |  | 398 242 364 | 535 548 654 | 535 548 654 |
+| 03 | Politiques et stratégies sectorielles bilatérales dans les pays de la ZSP et les PMA | Prévision LFI 2009 | 137 306 290 |  | 398 242 364 | 535 548 654 | 535 548 654 |
 | + |  | Consommation 2009 | 131 890 649 |  | 429 080 517 | 560 971 166 |  |
-| + | et les PMA |  |  |  |  |  |  |
 | 05 | Coopération multilatérale | Prévision LFI 2009 | 288 801 |  | 1 247 283 484 | 1 247 572 285 | 1 247 572 285 |
 | + |  | Consommation 2009 | 222 039 |  | 1 282 702 430 | 1 282 924 469 |  |
 | 06 | Aide humanitaire et alimentaire | Prévision LFI 2009 |  |  | 46 218 715 | 46 218 715 | 46 218 715 |
@@ -2219,15 +2216,12 @@ INDICATEUR 3.3 Evaluation de la performance des opérateurs par rapport aux enga
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Animation du réseau et coordination de l’aide au | Prévision LFI 2009 | 46 927 400 | 39 052 934 | 8 400 | 85 988 734 | 85 988 734 |
+| 01 | Animation du réseau et coordination de l’aide au développement | Prévision LFI 2009 | 46 927 400 | 39 052 934 | 8 400 | 85 988 734 | 85 988 734 |
 | + |  | Consommation 2009 | 45 296 225 | 50 678 216 | 0 | 95 974 441 |  |
-| + | développement |  |  |  |  |  |  |
-| 02 | Politiques et stratégies sectorielles bilatérales dans les pays | Prévision LFI 2009 | 46 185 765 |  | 59 547 852 | 105 733 617 | 105 733 617 |
+| 02 | Politiques et stratégies sectorielles bilatérales dans les pays émergents et à revenu intermédiaire | Prévision LFI 2009 | 46 185 765 |  | 59 547 852 | 105 733 617 | 105 733 617 |
 | + |  | Consommation 2009 | 44 629 665 |  | 95 696 859 | 140 326 524 |  |
-| + | émergents et à revenu intermédiaire |  |  |  |  |  |  |
-| 03 | Politiques et stratégies sectorielles bilatérales dans les pays de la ZSP | Prévision LFI 2009 | 137 306 290 |  | 463 942 364 | 601 248 654 | 601 248 654 |
+| 03 | Politiques et stratégies sectorielles bilatérales dans les pays de la ZSP et les PMA | Prévision LFI 2009 | 137 306 290 |  | 463 942 364 | 601 248 654 | 601 248 654 |
 | + |  | Consommation 2009 | 131 890 649 |  | 473 311 622 | 605 202 271 |  |
-| + | et les PMA |  |  |  |  |  |  |
 | 05 | Coopération multilatérale | Prévision LFI 2009 | 288 801 |  | 1 247 283 484 | 1 247 572 285 | 1 247 572 285 |
 | + |  | Consommation 2009 | 222 039 |  | 1 282 307 565 | 1 282 529 604 |  |
 | 06 | Aide humanitaire et alimentaire | Prévision LFI 2009 |  |  | 46 218 715 | 46 218 715 | 46 218 715 |
@@ -2251,15 +2245,12 @@ INDICATEUR 3.3 Evaluation de la performance des opérateurs par rapport aux enga
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Animation du réseau et coordination de l’aide au | Prévision LFI 2008 | 59 630 419 | 43 209 782 |  | 0 | 102 840 201 | 102 970 201 |
+| 01 | Animation du réseau et coordination de l’aide au développement | Prévision LFI 2008 | 59 630 419 | 43 209 782 |  | 0 | 102 840 201 | 102 970 201 |
 | + |  | Consommation 2008 | 52 057 204 | 102 043 181 | 512 500 | -474 667 |  | 154 138 218 |
-| + | développement |  |  |  |  |  |  |  |
-| 02 | Politiques et stratégies sectorielles bilatérales dans les pays | Prévision LFI 2008 | 44 456 286 |  |  | 60 906 155 | 105 362 441 | 105 362 441 |
+| 02 | Politiques et stratégies sectorielles bilatérales dans les pays émergents et à revenu intermédiaire | Prévision LFI 2008 | 44 456 286 |  |  | 60 906 155 | 105 362 441 | 105 362 441 |
 | + |  | Consommation 2008 | 45 298 677 |  |  | -18 998 300 |  | 26 300 377 |
-| + | émergents et à revenu intermédiaire |  |  |  |  |  |  |  |
-| 03 | Politiques et stratégies sectorielles bilatérales dans les pays de la ZSP | Prévision LFI 2008 | 138 442 442 |  |  | 626 971 920 | 765 414 362 | 765 584 362 |
+| 03 | Politiques et stratégies sectorielles bilatérales dans les pays de la ZSP et les PMA | Prévision LFI 2008 | 138 442 442 |  |  | 626 971 920 | 765 414 362 | 765 584 362 |
 | + |  | Consommation 2008 | 135 472 412 |  | 19 200 | 521 709 611 |  | 657 201 223 |
-| + | et les PMA |  |  |  |  |  |  |  |
 | 05 | Coopération multilatérale | Prévision LFI 2008 | 276 125 |  |  | 1 168 558 543 | 1 168 834 668 | 1 168 834 668 |
 | + |  | Consommation 2008 | 272 683 |  |  | 1 237 503 676 |  | 1 237 776 359 |
 | 06 | Aide humanitaire et alimentaire | Prévision LFI 2008 |  |  |  | 41 062 322 | 41 062 322 | 41 062 322 |
@@ -2275,15 +2266,12 @@ INDICATEUR 3.3 Evaluation de la performance des opérateurs par rapport aux enga
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Animation du réseau et coordination de l’aide au | Prévision LFI 2008 | 59 630 419 | 43 209 782 |  | 0 | 102 840 201 | 102 970 201 |
+| 01 | Animation du réseau et coordination de l’aide au développement | Prévision LFI 2008 | 59 630 419 | 43 209 782 |  | 0 | 102 840 201 | 102 970 201 |
 | + |  | Consommation 2008 | 52 057 204 | 50 724 437 | 512 500 | 0 |  | 103 294 141 |
-| + | développement |  |  |  |  |  |  |  |
-| 02 | Politiques et stratégies sectorielles bilatérales dans les pays | Prévision LFI 2008 | 44 456 286 |  |  | 60 906 155 | 105 362 441 | 105 362 441 |
+| 02 | Politiques et stratégies sectorielles bilatérales dans les pays émergents et à revenu intermédiaire | Prévision LFI 2008 | 44 456 286 |  |  | 60 906 155 | 105 362 441 | 105 362 441 |
 | + |  | Consommation 2008 | 45 298 677 |  |  | 106 650 694 |  | 151 949 371 |
-| + | émergents et à revenu intermédiaire |  |  |  |  |  |  |  |
-| 03 | Politiques et stratégies sectorielles bilatérales dans les pays de la ZSP | Prévision LFI 2008 | 138 442 442 |  |  | 531 971 920 | 670 414 362 | 670 584 362 |
+| 03 | Politiques et stratégies sectorielles bilatérales dans les pays de la ZSP et les PMA | Prévision LFI 2008 | 138 442 442 |  |  | 531 971 920 | 670 414 362 | 670 584 362 |
 | + |  | Consommation 2008 | 135 472 412 |  | 0 | 359 351 650 |  | 494 824 062 |
-| + | et les PMA |  |  |  |  |  |  |  |
 | 05 | Coopération multilatérale | Prévision LFI 2008 | 276 125 |  |  | 1 168 558 543 | 1 168 834 668 | 1 168 834 668 |
 | + |  | Consommation 2008 | 272 683 |  |  | 1 238 016 626 |  | 1 238 289 309 |
 | 06 | Aide humanitaire et alimentaire | Prévision LFI 2008 |  |  |  | 41 062 322 | 41 062 322 | 41 062 322 |
@@ -2938,15 +2926,12 @@ Développement (CAD) de l’OCDE, en particulier à travers la mise en œuvre de
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Animation du réseau et coordination de l’aide au | Prévision LFI | 46 927 400 | 39 061 334 | 85 988 734 | 46 927 400 | 39 061 334 | 85 988 734 |
+| 01 | Animation du réseau et coordination de l’aide au développement | Prévision LFI | 46 927 400 | 39 061 334 | 85 988 734 | 46 927 400 | 39 061 334 | 85 988 734 |
 | + |  | Consommation | 45 296 225 | -2 465 444 | 42 830 781 | 45 296 225 | 50 678 216 | 95 974 441 |
-| + | développement |  |  |  |  |  |  |  |
-| 02 | Politiques et stratégies sectorielles bilatérales dans les | Prévision LFI | 46 185 765 | 59 547 852 | 105 733 617 | 46 185 765 | 59 547 852 | 105 733 617 |
+| 02 | Politiques et stratégies sectorielles bilatérales dans les pays émergents et à revenu intermédiaire | Prévision LFI | 46 185 765 | 59 547 852 | 105 733 617 | 46 185 765 | 59 547 852 | 105 733 617 |
 | + |  | Consommation | 44 629 665 | 90 182 302 | 134 811 967 | 44 629 665 | 95 696 859 | 140 326 524 |
-| + | pays émergents et à revenu intermédiaire |  |  |  |  |  |  |  |
-| 03 | Politiques et stratégies sectorielles bilatérales dans les | Prévision LFI | 137 306 290 | 398 242 364 | 535 548 654 | 137 306 290 | 463 942 364 | 601 248 654 |
+| 03 | Politiques et stratégies sectorielles bilatérales dans les pays de la ZSP et les PMA | Prévision LFI | 137 306 290 | 398 242 364 | 535 548 654 | 137 306 290 | 463 942 364 | 601 248 654 |
 | + |  | Consommation | 131 890 649 | 429 080 517 | 560 971 166 | 131 890 649 | 473 311 622 | 605 202 271 |
-| + | pays de la ZSP et les PMA |  |  |  |  |  |  |  |
 | 05 | Coopération multilatérale | Prévision LFI | 288 801 | 1 247 283 484 | 1 247 572 285 | 288 801 | 1 247 283 484 | 1 247 572 285 |
 | + |  | Consommation | 222 039 | 1 282 702 430 | 1 282 924 469 | 222 039 | 1 282 307 565 | 1 282 529 604 |
 | 06 | Aide humanitaire et alimentaire | Prévision LFI |  | 46 218 715 | 46 218 715 |  | 46 218 715 | 46 218 715 |
@@ -5497,10 +5482,10 @@ Le programme 301, créé au sein de la mission interministérielle "Aide publiqu
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Aides multilatérales de développement solidaire (libellé modifié) |  | 50 000 |  |
-| 02 | Aides à la réinstallation des | Prévision LFI 2009 | 3 500 000 | 3 750 000 |
-| + | migrants dans leur pays d’origine | Consommation 2009 | 1 615 298 |  |
-| 03 | Autres actions bilatérales de | Prévision LFI 2009 | 22 836 120 | 22 836 120 |
-| + | développement solidaire (libellé modifié) | Consommation 2009 | 23 311 806 |  |
+| 02 | Aides à la réinstallation des migrants dans leur pays d’origine | Prévision LFI 2009 | 3 500 000 | 3 750 000 |
+| + |  | Consommation 2009 | 1 615 298 |  |
+| 03 | Autres actions bilatérales de développement solidaire (libellé modifié) | Prévision LFI 2009 | 22 836 120 | 22 836 120 |
+| + |  | Consommation 2009 | 23 311 806 |  |
 | Total des AE prévues en LFI |  |  | 26 336 120 | 26 586 120 |
 | Ouvertures par voie de FDC et ADP |  |  | \+100 000 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -100 000 |  |
@@ -5515,12 +5500,12 @@ Le programme 301, créé au sein de la mission interministérielle "Aide publiqu
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Aides multilatérales de | Prévision LFI 2009 | 3 000 000 | 3 000 000 |
-| + | développement solidaire (libellé modifié) | Consommation 2009 | 2 750 000 |  |
-| 02 | Aides à la réinstallation des | Prévision LFI 2009 | 3 500 000 | 3 750 000 |
-| + | migrants dans leur pays d’origine | Consommation 2009 | 1 250 000 |  |
-| 03 | Autres actions bilatérales de | Prévision LFI 2009 | 17 836 120 | 17 836 120 |
-| + | développement solidaire (libellé modifié) | Consommation 2009 | 19 309 270 |  |
+| 01 | Aides multilatérales de développement solidaire (libellé modifié) | Prévision LFI 2009 | 3 000 000 | 3 000 000 |
+| + |  | Consommation 2009 | 2 750 000 |  |
+| 02 | Aides à la réinstallation des migrants dans leur pays d’origine | Prévision LFI 2009 | 3 500 000 | 3 750 000 |
+| + |  | Consommation 2009 | 1 250 000 |  |
+| 03 | Autres actions bilatérales de développement solidaire (libellé modifié) | Prévision LFI 2009 | 17 836 120 | 17 836 120 |
+| + |  | Consommation 2009 | 19 309 270 |  |
 | Total des CP prévus en LFI |  |  | 24 336 120 | 24 586 120 |
 | Ouvertures par voie de FDC et ADP |  |  | \+100 000 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+186 308 |  |
@@ -5540,12 +5525,12 @@ Le programme 301, créé au sein de la mission interministérielle "Aide publiqu
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Aides multilatérales de | Prévision LFI 2008 | 10 000 000 | 10 000 000 |
-| + | développement solidaire (libellé modifié) | Consommation 2008 | 6 625 000 | 6 625 000 |
-| 02 | Aides à la réinstallation des | Prévision LFI 2008 | 5 000 000 | 5 250 000 |
-| + | migrants dans leur pays d’origine | Consommation 2008 | 2 500 000 | 2 500 000 |
-| 03 | Autres actions bilatérales de | Prévision LFI 2008 | 45 539 049 | 45 539 049 |
-| + | développement solidaire (libellé modifié) | Consommation 2008 | 43 920 042 | 43 920 042 |
+| 01 | Aides multilatérales de développement solidaire (libellé modifié) | Prévision LFI 2008 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2008 | 6 625 000 | 6 625 000 |
+| 02 | Aides à la réinstallation des migrants dans leur pays d’origine | Prévision LFI 2008 | 5 000 000 | 5 250 000 |
+| + |  | Consommation 2008 | 2 500 000 | 2 500 000 |
+| 03 | Autres actions bilatérales de développement solidaire (libellé modifié) | Prévision LFI 2008 | 45 539 049 | 45 539 049 |
+| + |  | Consommation 2008 | 43 920 042 | 43 920 042 |
 | Total des AE prévues en LFI |  |  | 60 539 049 | 60 789 049 |
 | Total des AE consommées |  |  | 53 045 042 | 53 045 042 |
 <!-- /tableau -->
@@ -5557,12 +5542,12 @@ Le programme 301, créé au sein de la mission interministérielle "Aide publiqu
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Aides multilatérales de | Prévision LFI 2008 | 3 000 000 | 3 000 000 |
-| + | développement solidaire (libellé modifié) | Consommation 2008 | 1 025 000 | 1 025 000 |
-| 02 | Aides à la réinstallation des | Prévision LFI 2008 | 5 000 000 | 5 250 000 |
-| + | migrants dans leur pays d’origine | Consommation 2008 | 1 250 000 | 1 250 000 |
-| 03 | Autres actions bilatérales de | Prévision LFI 2008 | 21 539 049 | 21 539 049 |
-| + | développement solidaire (libellé modifié) | Consommation 2008 | 20 610 629 | 20 610 629 |
+| 01 | Aides multilatérales de développement solidaire (libellé modifié) | Prévision LFI 2008 | 3 000 000 | 3 000 000 |
+| + |  | Consommation 2008 | 1 025 000 | 1 025 000 |
+| 02 | Aides à la réinstallation des migrants dans leur pays d’origine | Prévision LFI 2008 | 5 000 000 | 5 250 000 |
+| + |  | Consommation 2008 | 1 250 000 | 1 250 000 |
+| 03 | Autres actions bilatérales de développement solidaire (libellé modifié) | Prévision LFI 2008 | 21 539 049 | 21 539 049 |
+| + |  | Consommation 2008 | 20 610 629 | 20 610 629 |
 | Total des CP prévus en LFI |  |  | 29 539 049 | 29 789 049 |
 | Total des CP consommés |  |  | 22 885 629 | 22 885 629 |
 <!-- /tableau -->
@@ -5864,12 +5849,12 @@ Le dispositif a bénéficié à la fois d'un plan de communication mené par l'O
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aides multilatérales de | Prévision LFI |  |  |  |  | 3 000 000 | 3 000 000 |
-| + | développement solidaire (libellé modifié) | Consommation |  | 50 000 | 50 000 |  | 2 750 000 | 2 750 000 |
-| 02 | Aides à la réinstallation des | Prévision LFI |  | 3 500 000 | 3 750 000 |  | 3 500 000 | 3 750 000 |
-| + | migrants dans leur pays d’origine | Consommation |  | 1 615 298 | 1 615 298 |  | 1 250 000 | 1 250 000 |
-| 03 | Autres actions bilatérales de | Prévision LFI |  | 22 836 120 | 22 836 120 |  | 17 836 120 | 17 836 120 |
-| + | développement solidaire (libellé modifié) | Consommation |  | 23 311 806 | 23 311 806 |  | 19 309 270 | 19 309 270 |
+| 01 | Aides multilatérales de développement solidaire (libellé modifié) | Prévision LFI |  |  |  |  | 3 000 000 | 3 000 000 |
+| + |  | Consommation |  | 50 000 | 50 000 |  | 2 750 000 | 2 750 000 |
+| 02 | Aides à la réinstallation des migrants dans leur pays d’origine | Prévision LFI |  | 3 500 000 | 3 750 000 |  | 3 500 000 | 3 750 000 |
+| + |  | Consommation |  | 1 615 298 | 1 615 298 |  | 1 250 000 | 1 250 000 |
+| 03 | Autres actions bilatérales de développement solidaire (libellé modifié) | Prévision LFI |  | 22 836 120 | 22 836 120 |  | 17 836 120 | 17 836 120 |
+| + |  | Consommation |  | 23 311 806 | 23 311 806 |  | 19 309 270 | 19 309 270 |
 | Total des crédits prévus en LFI |  |  |  | 26 336 120 | 26 586 120 |  | 24 336 120 | 24 586 120 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | 0 | 0 | 0 | \+286 308 | \+286 308 |
 | Total des crédits ouverts |  |  | 0 | 26 336 120 | 26 336 120 | 0 | 24 622 428 | 24 622 428 |

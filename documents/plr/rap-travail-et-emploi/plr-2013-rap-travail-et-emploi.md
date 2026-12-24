@@ -310,8 +310,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | 05 Fonds national de soutien relatif à la pénibilité |  | 10 000 000 | 0 | 5 000 000 | 1 500 000 |
 | 155 Conception, gestion et évaluation des politiques de l’emploi et du travail | Prévision LFI y.c. FDC et ADP | 745 308 088 | 825 958 593 | 749 058 088 | 788 668 593 |
 | + | Consommation | 747 376 140 | 767 910 412 | 761 695 506 | 778 447 038 |
-| › 02 Gestion des effectifs du programme « accès et retour à l’emploi » | Prévision LFI y.c. FDC et ADP | 87 109 126 | 102 457 198 | 87 109 126 | 102 457 198 |
-| + (libellé modifié) | Consommation | 86 575 819 | 96 074 249 | 86 576 283 | 96 074 249 |
+| › 02 Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | Prévision LFI y.c. FDC et ADP | 87 109 126 | 102 457 198 | 87 109 126 | 102 457 198 |
+| + | Consommation | 86 575 819 | 96 074 249 | 86 576 283 | 96 074 249 |
 | › 03 Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI y.c. FDC et ADP | 82 122 961 | 92 435 551 | 82 122 961 | 92 435 551 |
 | + | Consommation | 80 070 680 | 93 385 528 | 80 070 680 | 93 385 528 |
 | › 04 Gestion des effectifs du programme « amélioration de la qualité de l’emploi et des relations du travail » | Prévision LFI y.c. FDC et ADP | 285 794 165 | 290 491 161 | 285 794 165 | 290 491 161 |
@@ -6695,22 +6695,18 @@ Les résultats affichés par l’indicateur 4.1 « Part des publications program
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Gestion des effectifs du programme « accès et retour à | Prévision LFI 2013 | 102 457 198 |  |  |  | 102 457 198 | 102 457 198 |
+| 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | Prévision LFI 2013 | 102 457 198 |  |  |  | 102 457 198 | 102 457 198 |
 | + |  | Consommation 2013 | 96 074 249 |  |  |  | 96 074 249 |  |
-| + | l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
-| 03 | Gestion des effectifs du programme « accompagnement | Prévision LFI 2013 | 92 435 551 |  |  |  | 92 435 551 | 92 435 551 |
+| 03 | Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI 2013 | 92 435 551 |  |  |  | 92 435 551 | 92 435 551 |
 | + |  | Consommation 2013 | 93 385 528 |  |  |  | 93 385 528 |  |
-| + | des mutations économiques et développement de l’emploi » |  |  |  |  |  |  |  |
-| + | (libellé modifié) |  |  |  |  |  |  |  |
-| 04 | Gestion des effectifs du programme « amélioration de la | Prévision LFI 2013 | 290 491 161 |  |  |  | 290 491 161 | 290 491 161 |
+| 04 | Gestion des effectifs du programme « amélioration de la qualité de l’emploi et des relations du travail » | Prévision LFI 2013 | 290 491 161 |  |  |  | 290 491 161 | 290 491 161 |
 | + |  | Consommation 2013 | 278 142 815 |  |  |  | 278 142 815 |  |
-| + | qualité de l’emploi et des relations du travail » |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2013 | 131 229 722 | 162 819 240 | 5 536 995 | 311 000 | 299 896 957 | 299 896 957 |
 | + |  | Consommation 2013 | 132 158 942 | 114 324 203 | 4 818 920 | 303 083 | 251 605 148 |  |
 | 06 | Études, statistiques, évaluation et recherche | Prévision LFI 2013 | 21 902 101 | 12 775 625 |  |  | 34 677 726 | 34 677 726 |
 | + |  | Consommation 2013 | 22 039 796 | 10 668 391 |  | 100 000 | 32 808 187 |  |
-| 07 | Fonds social européen - | Prévision LFI 2013 |  |  |  |  |  | 6 000 000 |
-| + | Assistance technique | Consommation 2013 |  | 15 894 485 |  | 0 | 15 894 485 |  |
+| 07 | Fonds social européen - Assistance technique | Prévision LFI 2013 |  |  |  |  |  | 6 000 000 |
+| + |  | Consommation 2013 |  | 15 894 485 |  | 0 | 15 894 485 |  |
 | Total des AE prévues en LFI |  |  | 638 515 733 | 175 594 865 | 5 536 995 | 311 000 | 819 958 593 | 825 958 593 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+17 777 217 |  | \+17 777 217 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -13 656 550 |  | \+17 940 597 |  | \+4 284 047 |  |
@@ -6728,22 +6724,18 @@ Les résultats affichés par l’indicateur 4.1 « Part des publications program
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Gestion des effectifs du programme « accès et retour à | Prévision LFI 2013 | 102 457 198 |  |  |  | 102 457 198 | 102 457 198 |
+| 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | Prévision LFI 2013 | 102 457 198 |  |  |  | 102 457 198 | 102 457 198 |
 | + |  | Consommation 2013 | 96 074 249 |  |  |  | 96 074 249 |  |
-| + | l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
-| 03 | Gestion des effectifs du programme « accompagnement | Prévision LFI 2013 | 92 435 551 |  |  |  | 92 435 551 | 92 435 551 |
+| 03 | Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI 2013 | 92 435 551 |  |  |  | 92 435 551 | 92 435 551 |
 | + |  | Consommation 2013 | 93 385 528 |  |  |  | 93 385 528 |  |
-| + | des mutations économiques et développement de l’emploi » |  |  |  |  |  |  |  |
-| + | (libellé modifié) |  |  |  |  |  |  |  |
-| 04 | Gestion des effectifs du programme « amélioration de la | Prévision LFI 2013 | 290 491 161 |  |  |  | 290 491 161 | 290 491 161 |
+| 04 | Gestion des effectifs du programme « amélioration de la qualité de l’emploi et des relations du travail » | Prévision LFI 2013 | 290 491 161 |  |  |  | 290 491 161 | 290 491 161 |
 | + |  | Consommation 2013 | 278 142 815 |  |  |  | 278 142 815 |  |
-| + | qualité de l’emploi et des relations du travail » |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2013 | 131 229 722 | 124 436 908 | 6 724 327 | 311 000 | 262 701 957 | 262 701 957 |
 | + |  | Consommation 2013 | 132 158 942 | 129 069 603 | 4 725 918 | 311 000 | 266 265 463 |  |
 | 06 | Études, statistiques, évaluation et recherche | Prévision LFI 2013 | 21 902 101 | 12 680 625 |  |  | 34 582 726 | 34 582 726 |
 | + |  | Consommation 2013 | 22 039 796 | 10 531 088 |  | 120 000 | 32 690 884 |  |
-| 07 | Fonds social européen - | Prévision LFI 2013 |  |  |  |  |  | 6 000 000 |
-| + | Assistance technique | Consommation 2013 |  | 11 795 642 |  | 92 457 | 11 888 099 |  |
+| 07 | Fonds social européen - Assistance technique | Prévision LFI 2013 |  |  |  |  |  | 6 000 000 |
+| + |  | Consommation 2013 |  | 11 795 642 |  | 92 457 | 11 888 099 |  |
 | Total des CP prévus en LFI |  |  | 638 515 733 | 137 117 533 | 6 724 327 | 311 000 | 782 668 593 | 788 668 593 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+17 777 217 |  | \+17 777 217 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -13 656 550 |  | \+26 589 067 |  | \+12 932 517 |  |
@@ -6763,22 +6755,18 @@ Les résultats affichés par l’indicateur 4.1 « Part des publications program
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Gestion des effectifs du programme « accès et retour à | Prévision LFI 2012 | 87 109 126 |  |  |  | 87 109 126 | 87 109 126 |
+| 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | Prévision LFI 2012 | 87 109 126 |  |  |  | 87 109 126 | 87 109 126 |
 | + |  | Consommation 2012 | 86 559 848 | 15 971 |  |  |  | 86 575 819 |
-| + | l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
-| 03 | Gestion des effectifs du programme « accompagnement | Prévision LFI 2012 | 82 122 961 |  |  |  | 82 122 961 | 82 122 961 |
+| 03 | Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI 2012 | 82 122 961 |  |  |  | 82 122 961 | 82 122 961 |
 | + |  | Consommation 2012 | 80 068 396 | 2 284 |  |  |  | 80 070 680 |
-| + | des mutations économiques et développement de l’emploi » |  |  |  |  |  |  |  |
-| + | (libellé modifié) |  |  |  |  |  |  |  |
-| 04 | Gestion des effectifs du programme « amélioration de la | Prévision LFI 2012 | 285 789 165 |  |  | 5 000 | 285 794 165 | 285 794 165 |
+| 04 | Gestion des effectifs du programme « amélioration de la qualité de l’emploi et des relations du travail » | Prévision LFI 2012 | 285 789 165 |  |  | 5 000 | 285 794 165 | 285 794 165 |
 | + |  | Consommation 2012 | 272 749 344 | 1 629 |  |  |  | 272 750 973 |
-| + | qualité de l’emploi et des relations du travail » |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2012 | 123 604 369 | 111 403 841 | 13 395 533 | 400 000 | 248 803 743 | 248 803 743 |
 | + |  | Consommation 2012 | 133 445 446 | 122 536 241 | 5 641 236 | 513 562 |  | 262 136 485 |
 | 06 | Études, statistiques, évaluation et recherche | Prévision LFI 2012 | 21 140 593 | 13 337 500 |  |  | 34 478 093 | 34 478 093 |
 | + |  | Consommation 2012 | 22 176 143 | 11 488 386 |  | 140 000 |  | 33 804 529 |
-| 07 | Fonds social européen - | Prévision LFI 2012 |  |  |  |  |  | 7 000 000 |
-| + | Assistance technique | Consommation 2012 |  | 11 991 198 |  | 46 456 |  | 12 037 654 |
+| 07 | Fonds social européen - Assistance technique | Prévision LFI 2012 |  |  |  |  |  | 7 000 000 |
+| + |  | Consommation 2012 |  | 11 991 198 |  | 46 456 |  | 12 037 654 |
 | Total des AE prévues en LFI |  |  | 599 766 214 | 124 741 341 | 13 395 533 | 405 000 | 738 308 088 | 745 308 088 |
 | Total des AE consommées |  |  | 594 999 177 | 146 035 709 | 5 641 236 | 700 018 |  | 747 376 140 |
 <!-- /tableau -->
@@ -6793,22 +6781,18 @@ Les résultats affichés par l’indicateur 4.1 « Part des publications program
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Gestion des effectifs du programme « accès et retour à | Prévision LFI 2012 | 87 109 126 |  |  |  | 87 109 126 | 87 109 126 |
+| 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | Prévision LFI 2012 | 87 109 126 |  |  |  | 87 109 126 | 87 109 126 |
 | + |  | Consommation 2012 | 86 559 848 | 16 435 |  |  |  | 86 576 283 |
-| + | l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
-| 03 | Gestion des effectifs du programme « accompagnement | Prévision LFI 2012 | 82 122 961 |  |  |  | 82 122 961 | 82 122 961 |
+| 03 | Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI 2012 | 82 122 961 |  |  |  | 82 122 961 | 82 122 961 |
 | + |  | Consommation 2012 | 80 068 396 | 2 284 |  |  |  | 80 070 680 |
-| + | des mutations économiques et développement de l’emploi » |  |  |  |  |  |  |  |
-| + | (libellé modifié) |  |  |  |  |  |  |  |
-| 04 | Gestion des effectifs du programme « amélioration de la | Prévision LFI 2012 | 285 789 165 |  |  | 5 000 | 285 794 165 | 285 794 165 |
+| 04 | Gestion des effectifs du programme « amélioration de la qualité de l’emploi et des relations du travail » | Prévision LFI 2012 | 285 789 165 |  |  | 5 000 | 285 794 165 | 285 794 165 |
 | + |  | Consommation 2012 | 272 749 344 | 1 629 |  |  |  | 272 750 973 |
-| + | qualité de l’emploi et des relations du travail » |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2012 | 123 604 369 | 117 403 841 | 11 245 533 | 400 000 | 252 653 743 | 252 653 743 |
 | + |  | Consommation 2012 | 133 445 446 | 136 327 141 | 7 144 625 | 509 056 |  | 277 426 268 |
 | 06 | Études, statistiques, évaluation et recherche | Prévision LFI 2012 | 21 140 593 | 13 237 500 |  |  | 34 378 093 | 34 378 093 |
 | + |  | Consommation 2012 | 22 176 143 | 12 543 639 |  | 126 250 |  | 34 846 032 |
-| 07 | Fonds social européen - | Prévision LFI 2012 |  |  |  |  |  | 7 000 000 |
-| + | Assistance technique | Consommation 2012 |  | 9 969 946 |  | 55 324 |  | 10 025 270 |
+| 07 | Fonds social européen - Assistance technique | Prévision LFI 2012 |  |  |  |  |  | 7 000 000 |
+| + |  | Consommation 2012 |  | 9 969 946 |  | 55 324 |  | 10 025 270 |
 | Total des CP prévus en LFI |  |  | 599 766 214 | 130 641 341 | 11 245 533 | 405 000 | 742 058 088 | 749 058 088 |
 | Total des CP consommés |  |  | 594 999 177 | 158 861 074 | 7 144 625 | 690 630 |  | 761 695 506 |
 <!-- /tableau -->
@@ -7026,22 +7010,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Gestion des effectifs du programme « accès et retour à | Prévision LFI | 102 457 198 | 0 | 102 457 198 | 102 457 198 | 0 | 102 457 198 |
+| 02 | Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | Prévision LFI | 102 457 198 | 0 | 102 457 198 | 102 457 198 | 0 | 102 457 198 |
 | + |  | Consommation | 96 074 249 | 0 | 96 074 249 | 96 074 249 | 0 | 96 074 249 |
-| + | l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
-| 03 | Gestion des effectifs du programme « accompagnement | Prévision LFI | 92 435 551 | 0 | 92 435 551 | 92 435 551 | 0 | 92 435 551 |
+| 03 | Gestion des effectifs du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI | 92 435 551 | 0 | 92 435 551 | 92 435 551 | 0 | 92 435 551 |
 | + |  | Consommation | 93 385 528 | 0 | 93 385 528 | 93 385 528 | 0 | 93 385 528 |
-| + | des mutations économiques et développement de l’emploi » |  |  |  |  |  |  |  |
-| + | (libellé modifié) |  |  |  |  |  |  |  |
-| 04 | Gestion des effectifs du programme « amélioration de la | Prévision LFI | 290 491 161 | 0 | 290 491 161 | 290 491 161 | 0 | 290 491 161 |
+| 04 | Gestion des effectifs du programme « amélioration de la qualité de l’emploi et des relations du travail » | Prévision LFI | 290 491 161 | 0 | 290 491 161 | 290 491 161 | 0 | 290 491 161 |
 | + |  | Consommation | 278 142 815 | 0 | 278 142 815 | 278 142 815 | 0 | 278 142 815 |
-| + | qualité de l’emploi et des relations du travail » |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI | 131 229 722 | 168 667 235 | 299 896 957 | 131 229 722 | 131 472 235 | 262 701 957 |
 | + |  | Consommation | 132 158 942 | 119 446 206 | 251 605 148 | 132 158 942 | 134 106 521 | 266 265 463 |
 | 06 | Études, statistiques, évaluation et recherche | Prévision LFI | 21 902 101 | 12 775 625 | 34 677 726 | 21 902 101 | 12 680 625 | 34 582 726 |
 | + |  | Consommation | 22 039 796 | 10 768 391 | 32 808 187 | 22 039 796 | 10 651 088 | 32 690 884 |
-| 07 | Fonds social européen - | Prévision LFI |  |  | 6 000 000 |  |  | 6 000 000 |
-| + | Assistance technique | Consommation |  | 15 894 485 | 15 894 485 |  | 11 888 099 | 11 888 099 |
+| 07 | Fonds social européen - Assistance technique | Prévision LFI |  |  | 6 000 000 |  |  | 6 000 000 |
+| + |  | Consommation |  | 15 894 485 | 15 894 485 |  | 11 888 099 | 11 888 099 |
 | Total des crédits prévus en LFI |  |  | 638 515 733 | 181 442 860 | 825 958 593 | 638 515 733 | 144 152 860 | 788 668 593 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -13 656 550 | \+35 717 814 | \+22 061 264 | -13 656 550 | \+44 366 284 | \+30 709 734 |
 | Total des crédits ouverts |  |  | 624 859 183 | 217 160 674 | 842 019 857 | 624 859 183 | 188 519 144 | 813 378 327 |

@@ -373,20 +373,18 @@ Les cibles annuelles 2026 et 2027 sont calculées suivant une trajectoire linéa
 | + | PLF 2027 | 3 939 207 |  |  | 3 939 207 | -0,03 % |  |
 | 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | LFI 2026 | 370 691 511 |  | 10 000 | 370 691 811 |  | 10 000 |
 | + | PLF 2027 | 376 908 329 | \+1,68 % |  | 376 908 631 | \+1,68 % |  |
-| 08 – Politique de l'alimentation pour la | LFI 2026 | 5 722 191 |  | 110 150 | 5 724 144 |  | 110 150 |
-| + Souveraineté Alimentaire | PLF 2027 | 6 422 192 | \+12,23 % |  | 6 424 143 | \+12,23 % |  |
-| 09 – Planification écologique - Stratégie de réduction de l’utilisation des produits | LFI 2026 | 24 620 046 |  |  | 41 747 023 |  |  |
+| 08 – Politique de l'alimentation pour la Souveraineté Alimentaire | LFI 2026 | 5 722 191 |  | 110 150 | 5 724 144 |  | 110 150 |
+| + | PLF 2027 | 6 422 192 | \+12,23 % |  | 6 424 143 | \+12,23 % |  |
+| 09 – Planification écologique - Stratégie de réduction de l’utilisation des produits phytosanitaires | LFI 2026 | 24 620 046 |  |  | 41 747 023 |  |  |
 | + | PLF 2027 |  | -100,00 % |  | 12 609 640 | -69,80 % |  |
-| + phytosanitaires |  |  |  |  |  |  |  |
 | 215 – Conduite et pilotage des politiques de l'agriculture | LFI 2026 | 641 701 673 |  |  | 656 072 054 |  | 7 197 248 |
 | + | PLF 2027 | 637 989 867 | -0,58 % | 8 182 460 | 653 940 810 | -0,32 % | 8 182 460 |
 | 01 – Moyens de l'administration centrale | LFI 2026 | 221 005 727 |  |  | 224 965 395 |  | 512 225 |
 | + | PLF 2027 | 223 241 471 | \+1,01 % | 593 514 | 226 626 878 | \+0,74 % | 593 514 |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | LFI 2026 | 17 037 732 |  |  | 16 544 905 |  | 4 189 496 |
 | + | PLF 2027 | 19 110 890 | \+12,17 % | 4 925 762 | 18 815 517 | \+13,72 % | 4 925 762 |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des | LFI 2026 | 320 585 082 |  |  | 320 290 529 |  | 2 217 449 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | LFI 2026 | 320 585 082 |  |  | 320 290 529 |  | 2 217 449 |
 | + | PLF 2027 | 315 561 934 | -1,57 % | 2 112 339 | 315 296 957 | -1,56 % | 2 112 339 |
-| + directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | LFI 2026 | 83 073 132 |  |  | 94 271 225 |  | 278 078 |
 | + | PLF 2027 | 80 075 572 | -3,61 % | 550 845 | 93 201 458 | -1,13 % | 550 845 |
 | 381 – Allègements du coût du travail en agriculture | PLF 2027 | 449 000 000 |  |  | 449 000 000 |  |  |
@@ -812,18 +810,16 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 3 030 400 | 0 | 218 907 262 | 0 | 221 937 662 | 0 |
 | 22 – Gestion des crises et des aléas de la production agricole | LFI 2026 | 0 | 0 | 167 300 000 | 103 886 256 | 271 186 256 | 0 |
 | + | PLF 2027 | 0 | 0 | 1 300 000 | 155 886 256 | 157 186 256 | 0 |
-| 23 – Appui au renouvellement et à la modernisation des exploitations | LFI 2026 | 700 000 | 0 | 104 640 000 | 0 | 105 340 000 | 0 |
+| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles | LFI 2026 | 700 000 | 0 | 104 640 000 | 0 | 105 340 000 | 0 |
 | + | PLF 2027 | 700 000 | 0 | 4 640 000 | 0 | 5 340 000 | 0 |
-| + agricoles |  |  |  |  |  |  |  |
 | 24 – Gestion équilibrée et durable des territoires | LFI 2026 | 1 196 453 | 60 901 979 | 463 118 279 | 0 | 525 216 711 | 960 000 |
 | + | PLF 2027 | 1 395 000 | 60 900 000 | 457 919 732 | 0 | 520 214 732 | 1 000 000 |
 | 25 – Protection sociale | LFI 2026 | 0 | 0 | 135 518 483 | 0 | 135 518 483 | 0 |
 | + | PLF 2027 | 0 | 0 | 593 878 483 | 0 | 593 878 483 | 0 |
 | 26 – Gestion durable de la forêt et développement de la filière bois | LFI 2026 | 197 374 651 | 7 200 000 | 84 840 238 | 0 | 289 414 889 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 27 – Moyens de mise en œuvre des politiques publiques et gestion des | LFI 2026 | 409 126 004 | 56 311 496 | 12 695 000 | 0 | 478 132 500 | 0 |
+| 27 – Moyens de mise en œuvre des politiques publiques et gestion des interventions | LFI 2026 | 409 126 004 | 56 311 496 | 12 695 000 | 0 | 478 132 500 | 0 |
 | + | PLF 2027 | 431 257 206 | 73 311 496 | 12 695 000 | 0 | 517 263 702 | 0 |
-| + interventions |  |  |  |  |  |  |  |
 | 29 – Planification écologique | LFI 2026 | 0 | 0 | 132 638 068 | 0 | 132 638 068 | 0 |
 | + | PLF 2027 | 0 | 0 | 41 236 147 | 0 | 41 236 147 | 0 |
 | › 29.01 – Plan haies | LFI 2026 | 0 | 0 | 118 524 887 | 0 | 118 524 887 | 0 |
@@ -843,18 +839,16 @@ CREDITS DE PAIEMENTS
 | + | PLF 2027 | 3 030 400 | 0 | 218 907 262 | 0 | 221 937 662 | 0 |
 | 22 – Gestion des crises et des aléas de la production agricole | LFI 2026 | 0 | 0 | 107 300 000 | 103 886 256 | 211 186 256 | 0 |
 | + | PLF 2027 | 0 | 0 | 1 300 000 | 155 886 256 | 157 186 256 | 0 |
-| 23 – Appui au renouvellement et à la modernisation des exploitations | LFI 2026 | 700 000 | 0 | 104 760 272 | 0 | 105 460 272 | 0 |
+| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles | LFI 2026 | 700 000 | 0 | 104 760 272 | 0 | 105 460 272 | 0 |
 | + | PLF 2027 | 700 000 | 0 | 4 760 272 | 0 | 5 460 272 | 0 |
-| + agricoles |  |  |  |  |  |  |  |
 | 24 – Gestion équilibrée et durable des territoires | LFI 2026 | 1 196 453 | 52 112 730 | 503 118 279 | 0 | 556 427 462 | 960 000 |
 | + | PLF 2027 | 1 395 000 | 52 750 000 | 492 519 732 | 0 | 546 664 732 | 1 000 000 |
 | 25 – Protection sociale | LFI 2026 | 0 | 0 | 135 518 483 | 0 | 135 518 483 | 0 |
 | + | PLF 2027 | 0 | 0 | 593 878 483 | 0 | 593 878 483 | 0 |
 | 26 – Gestion durable de la forêt et développement de la filière bois | LFI 2026 | 197 374 651 | 8 283 000 | 86 129 743 | 0 | 291 787 394 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 27 – Moyens de mise en œuvre des politiques publiques et gestion des | LFI 2026 | 409 126 004 | 56 311 496 | 12 695 000 | 0 | 478 132 500 | 0 |
+| 27 – Moyens de mise en œuvre des politiques publiques et gestion des interventions | LFI 2026 | 409 126 004 | 56 311 496 | 12 695 000 | 0 | 478 132 500 | 0 |
 | + | PLF 2027 | 431 257 206 | 73 311 496 | 12 695 000 | 0 | 517 263 702 | 0 |
-| + interventions |  |  |  |  |  |  |  |
 | 29 – Planification écologique | LFI 2026 | 0 | 0 | 182 538 346 | 0 | 182 538 346 | 0 |
 | + | PLF 2027 | 0 | 0 | 68 848 238 | 0 | 68 848 238 | 0 |
 | 29.01 – Plan haies | LFI 2026 | 0 | 0 | 178 337 296 | 0 | 178 337 296 | 0 |
@@ -2811,14 +2805,12 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 93 694 011 | 30 663 809 | 3 891 479 | 128 249 299 | 0 |
 | 05 – Elimination des cadavres et des sous-produits animaux | LFI 2026 | 0 | 3 939 207 | 0 | 0 | 3 939 207 | 0 |
 | + | PLF 2027 | 0 | 3 939 207 | 0 | 0 | 3 939 207 | 0 |
-| 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de | LFI 2026 | 369 807 303 | 884 208 | 0 | 0 | 370 691 511 | 10 000 |
+| 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | LFI 2026 | 369 807 303 | 884 208 | 0 | 0 | 370 691 511 | 10 000 |
 | + | PLF 2027 | 376 024 122 | 884 207 | 0 | 0 | 376 908 329 | 0 |
-| + l'alimentation |  |  |  |  |  |  |  |
-| 08 – Politique de l'alimentation pour la | LFI 2026 | 0 | 416 788 | 0 | 5 305 403 | 5 722 191 | 110 150 |
-| + Souveraineté Alimentaire | PLF 2027 | 0 | 270 712 | 0 | 6 151 480 | 6 422 192 | 0 |
-| 09 – Planification écologique - Stratégie de réduction de l’utilisation des | LFI 2026 | 0 | 0 | 0 | 24 620 046 | 24 620 046 | 0 |
+| 08 – Politique de l'alimentation pour la Souveraineté Alimentaire | LFI 2026 | 0 | 416 788 | 0 | 5 305 403 | 5 722 191 | 110 150 |
+| + | PLF 2027 | 0 | 270 712 | 0 | 6 151 480 | 6 422 192 | 0 |
+| 09 – Planification écologique - Stratégie de réduction de l’utilisation des produits phytosanitaires | LFI 2026 | 0 | 0 | 0 | 24 620 046 | 24 620 046 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + produits phytosanitaires |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 369 807 303 | 334 765 135 | 25 927 327 | 103 296 689 | 833 796 454 | 32 699 940 |
 | + | PLF 2027 | 376 024 122 | 342 499 490 | 30 663 809 | 73 512 781 | 822 700 202 | 47 998 536 |
 <!-- /tableau -->
@@ -2843,14 +2835,12 @@ CREDITS DE PAIEMENTS
 | + | PLF 2027 | 0 | 98 305 313 | 12 137 167 | 6 108 091 | 116 550 571 | 0 |
 | 05 – Elimination des cadavres et des sous-produits animaux | LFI 2026 | 0 | 3 940 552 | 0 | 0 | 3 940 552 | 0 |
 | + | PLF 2027 | 0 | 3 939 207 | 0 | 0 | 3 939 207 | 0 |
-| 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de | LFI 2026 | 369 807 303 | 884 508 | 0 | 0 | 370 691 811 | 10 000 |
+| 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | LFI 2026 | 369 807 303 | 884 508 | 0 | 0 | 370 691 811 | 10 000 |
 | + | PLF 2027 | 376 024 122 | 884 509 | 0 | 0 | 376 908 631 | 0 |
-| + l'alimentation |  |  |  |  |  |  |  |
-| 08 – Politique de l'alimentation pour la | LFI 2026 | 0 | 626 498 | 0 | 5 097 646 | 5 724 144 | 110 150 |
-| + Souveraineté Alimentaire | PLF 2027 | 0 | 907 548 | 0 | 5 516 595 | 6 424 143 | 0 |
-| 09 – Planification écologique - Stratégie de réduction de l’utilisation des | LFI 2026 | 0 | 0 | 0 | 41 747 023 | 41 747 023 | 0 |
+| 08 – Politique de l'alimentation pour la Souveraineté Alimentaire | LFI 2026 | 0 | 626 498 | 0 | 5 097 646 | 5 724 144 | 110 150 |
+| + | PLF 2027 | 0 | 907 548 | 0 | 5 516 595 | 6 424 143 | 0 |
+| 09 – Planification écologique - Stratégie de réduction de l’utilisation des produits phytosanitaires | LFI 2026 | 0 | 0 | 0 | 41 747 023 | 41 747 023 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 12 609 640 | 12 609 640 | 0 |
-| + produits phytosanitaires |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 369 807 303 | 330 692 992 | 11 838 635 | 120 418 243 | 832 757 173 | 32 699 940 |
 | + | PLF 2027 | 376 024 122 | 343 965 441 | 12 137 167 | 87 481 927 | 819 608 657 | 47 998 536 |
 <!-- /tableau -->
@@ -4546,9 +4536,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 203 194 672 | 20 046 799 | 0 | 0 | 223 241 471 | 593 514 |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | LFI 2026 | 11 852 922 | 5 184 810 | 0 | 0 | 17 037 732 | 0 |
 | + | PLF 2027 | 14 123 534 | 4 987 356 | 0 | 0 | 19 110 890 | 4 925 762 |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la | LFI 2026 | 313 179 761 | 7 405 321 | 0 | 0 | 320 585 082 | 0 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | LFI 2026 | 313 179 761 | 7 405 321 | 0 | 0 | 320 585 082 | 0 |
 | + | PLF 2027 | 309 162 876 | 6 399 058 | 0 | 0 | 315 561 934 | 2 112 339 |
-| + forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | LFI 2026 | 40 598 585 | 31 226 360 | 10 748 187 | 500 000 | 83 073 132 | 0 |
 | + | PLF 2027 | 37 416 771 | 34 460 898 | 7 697 903 | 500 000 | 80 075 572 | 550 845 |
 | Totaux | LFI 2026 | 566 607 893 | 63 845 593 | 10 748 187 | 500 000 | 641 701 673 | 0 |
@@ -4566,9 +4555,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2027 | 203 194 672 | 23 432 206 | 0 | 0 | 226 626 878 | 593 514 |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | LFI 2026 | 11 852 922 | 4 691 983 | 0 | 0 | 16 544 905 | 4 189 496 |
 | + | PLF 2027 | 14 123 534 | 4 691 983 | 0 | 0 | 18 815 517 | 4 925 762 |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la | LFI 2026 | 313 179 761 | 7 110 768 | 0 | 0 | 320 290 529 | 2 217 449 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | LFI 2026 | 313 179 761 | 7 110 768 | 0 | 0 | 320 290 529 | 2 217 449 |
 | + | PLF 2027 | 309 162 876 | 6 134 081 | 0 | 0 | 315 296 957 | 2 112 339 |
-| + forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | LFI 2026 | 40 598 585 | 31 033 599 | 22 139 041 | 500 000 | 94 271 225 | 278 078 |
 | + | PLF 2027 | 37 416 771 | 25 049 732 | 30 234 955 | 500 000 | 93 201 458 | 550 845 |
 | Totaux | LFI 2026 | 566 607 893 | 66 825 120 | 22 139 041 | 500 000 | 656 072 054 | 7 197 248 |

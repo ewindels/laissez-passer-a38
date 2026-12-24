@@ -773,9 +773,8 @@ Dans le cadre des circulaires budgétaires de campagne tarifaire qui sont diffus
 | + | Consommation 2014 | 55 150 | 65 241 055 | 65 296 205 |  |
 | 12 – Hébergement et logement adapté | Prévision LFI 2014 |  | 1 242 455 421 | 1 242 455 421 | 1 242 455 421 |
 | + | Consommation 2014 | 1 421 568 | 1 385 732 114 | 1 387 153 682 |  |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2014 | 200 000 | 16 930 966 | 17 130 966 | 17 130 966 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2014 | 200 000 | 16 930 966 | 17 130 966 | 17 130 966 |
 | + | Consommation 2014 | 1 402 946 | 16 483 667 | 17 886 613 |  |
-| + sociale |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 200 000 | 1 315 643 037 | 1 315 843 037 | 1 315 843 037 |
 | Ouvertures par voie de FDC et ADP |  | \+983 287 |  | \+983 287 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+154 915 402 |  | \+154 915 402 |  |
@@ -794,9 +793,8 @@ Dans le cadre des circulaires budgétaires de campagne tarifaire qui sont diffus
 | + | Consommation 2014 | 56 750 | 65 252 805 | 65 309 555 |  |
 | 12 – Hébergement et logement adapté | Prévision LFI 2014 |  | 1 242 455 421 | 1 242 455 421 | 1 242 455 421 |
 | + | Consommation 2014 | 375 381 | 1 385 822 405 | 1 386 197 786 |  |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2014 | 200 000 | 16 930 966 | 17 130 966 | 17 130 966 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2014 | 200 000 | 16 930 966 | 17 130 966 | 17 130 966 |
 | + | Consommation 2014 | 1 186 060 | 16 548 667 | 17 734 727 |  |
-| + sociale |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 200 000 | 1 315 643 037 | 1 315 843 037 | 1 315 843 037 |
 | Ouvertures par voie de FDC et ADP |  | \+983 287 |  | \+983 287 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+156 212 413 |  | \+156 212 413 |  |
@@ -820,9 +818,8 @@ Dans le cadre des circulaires budgétaires de campagne tarifaire qui sont diffus
 | + | Consommation 2013 | 68 316 | 76 447 241 |  | 76 515 557 |
 | 12 – Hébergement et logement adapté | Prévision LFI 2013 |  | 1 131 260 775 | 1 131 260 775 | 1 131 260 775 |
 | + | Consommation 2013 | 7 852 325 | 1 295 726 869 |  | 1 303 579 194 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2013 | 200 000 | 14 383 610 | 14 583 610 | 14 583 610 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2013 | 200 000 | 14 383 610 | 14 583 610 | 14 583 610 |
 | + | Consommation 2013 | 1 122 319 | 15 041 562 |  | 16 163 881 |
-| + sociale |  |  |  |  |  |
 | 15 – Rapatriés | Prévision LFI 2013 |  | 18 400 000 | 18 400 000 | 18 400 000 |
 | + | Consommation 2013 | 75 778 | 18 308 657 |  | 18 384 435 |
 | Total des AE prévues en LFI |  | 200 000 | 1 223 188 614 | 1 223 388 614 | 1 223 388 614 |
@@ -840,9 +837,8 @@ Dans le cadre des circulaires budgétaires de campagne tarifaire qui sont diffus
 | + | Consommation 2013 | 66 716 | 76 426 764 |  | 76 493 480 |
 | 12 – Hébergement et logement adapté | Prévision LFI 2013 |  | 1 131 260 775 | 1 131 260 775 | 1 131 260 775 |
 | + | Consommation 2013 | 7 852 325 | 1 296 296 535 |  | 1 304 148 860 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2013 | 200 000 | 14 383 610 | 14 583 610 | 14 583 610 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2013 | 200 000 | 14 383 610 | 14 583 610 | 14 583 610 |
 | + | Consommation 2013 | 594 777 | 14 966 562 |  | 15 561 339 |
-| + sociale |  |  |  |  |  |
 | 15 – Rapatriés | Prévision LFI 2013 |  | 18 400 000 | 18 400 000 | 18 400 000 |
 | + | Consommation 2013 | 80 101 | 1 271 494 |  | 1 351 595 |
 | Total des CP prévus en LFI |  | 200 000 | 1 223 188 614 | 1 223 388 614 | 1 223 388 614 |
@@ -1038,9 +1034,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (10)
 | + | Consommation |  | 65 296 205 | 65 296 205 |  | 65 309 555 | 65 309 555 |
 | 12 – Hébergement et logement adapté | Prévision LFI |  | 1 242 455 421 | 1 242 455 421 |  | 1 242 455 421 | 1 242 455 421 |
 | + | Consommation |  | 1 387 153 682 | 1 387 153 682 |  | 1 386 197 786 | 1 386 197 786 |
-| 14 – Conduite et animation des politiques de l'hébergement et de | Prévision LFI |  | 17 130 966 | 17 130 966 |  | 17 130 966 | 17 130 966 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI |  | 17 130 966 | 17 130 966 |  | 17 130 966 | 17 130 966 |
 | + | Consommation |  | 17 886 613 | 17 886 613 |  | 17 734 727 | 17 734 727 |
-| + l'inclusion sociale |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 1 315 843 037 | 1 315 843 037 |  | 1 315 843 037 | 1 315 843 037 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+155 898 689 | \+155 898 689 | 0 | \+157 195 700 | \+157 195 700 |
 | Total des crédits ouverts |  | 0 | 1 471 741 726 | 1 471 741 726 | 0 | 1 473 038 737 | 1 473 038 737 |
@@ -1844,9 +1839,8 @@ Les 79 ADIL ont dispensé leurs consultations majoritairement sur rendez-vous da
 | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI 2014 | 5 087 688 259 | 5 087 688 259 |
 | + | Consommation 2014 | 5 176 723 940 |  |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2014 | 8 094 500 | 8 094 500 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2014 | 8 094 500 | 8 094 500 |
 | + | Consommation 2014 | 7 545 505 |  |
-| + difficulté |  |  |  |
 | 03 – Garantie des risques locatifs | Prévision LFI 2014 | 9 000 000 | 9 000 000 |
 | + | Consommation 2014 | 8 348 026 |  |
 | Total des AE prévues en LFI |  | 5 104 782 759 | 5 104 782 759 |
@@ -1865,9 +1859,8 @@ Les 79 ADIL ont dispensé leurs consultations majoritairement sur rendez-vous da
 | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI 2014 | 5 087 688 259 | 5 087 688 259 |
 | + | Consommation 2014 | 5 176 723 940 |  |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2014 | 8 094 500 | 8 094 500 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2014 | 8 094 500 | 8 094 500 |
 | + | Consommation 2014 | 7 545 505 |  |
-| + difficulté |  |  |  |
 | 03 – Garantie des risques locatifs | Prévision LFI 2014 | 9 000 000 | 9 000 000 |
 | + | Consommation 2014 | 8 348 026 |  |
 | Total des CP prévus en LFI |  | 5 104 782 759 | 5 104 782 759 |
@@ -1891,9 +1884,8 @@ Les 79 ADIL ont dispensé leurs consultations majoritairement sur rendez-vous da
 | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI 2013 | 4 875 699 897 | 4 875 699 897 |
 | + | Consommation 2013 | 5 144 015 000 | 5 144 015 000 |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2013 | 8 248 000 | 8 248 000 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2013 | 8 248 000 | 8 248 000 |
 | + | Consommation 2013 | 7 637 998 | 7 637 998 |
-| + difficulté |  |  |  |
 | 03 – Garantie des risques locatifs | Prévision LFI 2013 | 9 000 000 | 9 000 000 |
 | + | Consommation 2013 | 9 430 430 | 9 430 430 |
 | Total des AE prévues en LFI |  | 4 892 947 897 | 4 892 947 897 |
@@ -1909,9 +1901,8 @@ Les 79 ADIL ont dispensé leurs consultations majoritairement sur rendez-vous da
 | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI 2013 | 4 875 699 897 | 4 875 699 897 |
 | + | Consommation 2013 | 5 144 015 000 | 5 144 015 000 |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2013 | 8 248 000 | 8 248 000 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2013 | 8 248 000 | 8 248 000 |
 | + | Consommation 2013 | 7 637 998 | 7 637 998 |
-| + difficulté |  |  |  |
 | 03 – Garantie des risques locatifs | Prévision LFI 2013 | 9 000 000 | 9 000 000 |
 | + | Consommation 2013 | 9 430 430 | 9 430 430 |
 | Total des CP prévus en LFI |  | 4 892 947 897 | 4 892 947 897 |
@@ -2032,9 +2023,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI |  | 5 087 688 259 | 5 087 688 259 |  | 5 087 688 259 | 5 087 688 259 |
 | + | Consommation |  | 5 176 723 940 | 5 176 723 940 |  | 5 176 723 940 | 5 176 723 940 |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI |  | 8 094 500 | 8 094 500 |  | 8 094 500 | 8 094 500 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI |  | 8 094 500 | 8 094 500 |  | 8 094 500 | 8 094 500 |
 | + | Consommation |  | 7 545 505 | 7 545 505 |  | 7 545 505 | 7 545 505 |
-| + difficulté |  |  |  |  |  |  |  |
 | 03 – Garantie des risques locatifs | Prévision LFI |  | 9 000 000 | 9 000 000 |  | 9 000 000 | 9 000 000 |
 | + | Consommation |  | 8 348 026 | 8 348 026 |  | 8 348 026 | 8 348 026 |
 | Total des crédits prévus en LFI |  |  | 5 104 782 759 | 5 104 782 759 |  | 5 104 782 759 | 5 104 782 759 |
@@ -3366,9 +3356,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 | + | Consommation |  | 4 076 000 | 4 076 000 |  | 4 076 000 | 4 076 000 |
 | 03 – Lutte contre l'habitat indigne | Prévision LFI |  | 6 502 500 | 6 502 500 |  | 6 502 500 | 6 502 500 |
 | + | Consommation |  | 5 495 751 | 5 495 751 |  | 5 125 076 | 5 125 076 |
-| 04 – Réglementation, politique technique et qualité de la | Prévision LFI |  | 51 227 247 | 51 227 247 |  | 51 177 399 | 51 177 399 |
+| 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI |  | 51 227 247 | 51 227 247 |  | 51 177 399 | 51 177 399 |
 | + | Consommation |  | 18 527 883 | 18 527 883 |  | 27 151 087 | 27 151 087 |
-| + construction |  |  |  |  |  |  |  |
 | 05 – Soutien | Prévision LFI |  | 17 029 087 | 17 189 087 |  | 17 029 087 | 17 189 087 |
 | + | Consommation |  | 16 379 086 | 16 379 086 |  | 17 507 594 | 17 507 594 |
 | 07 – Urbanisme et aménagement | Prévision LFI |  | 45 661 041 | 45 761 041 |  | 45 456 979 | 45 556 979 |
@@ -6506,9 +6495,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | --- | --- | --- | --- | --- | --- | --- |
 | Collèges dégradés | Prévision |  |  | 8 700 |  | 8 700 |
 | + | Consommation |  |  | 3 334 |  | 3 334 |
-| Fonctionnement | Prévision | 7 814 | 12 609 |  | 278 | 20 701 |
+| Fonctionnement NPNRU | Prévision | 7 814 | 12 609 |  | 278 | 20 701 |
 | + | Consommation | 7 667 | 9 327 |  | 88 | 17 082 |
-| + NPNRU |  |  |  |  |  |  |
 | PNRQAD | Prévision |  |  | 25 000 |  | 25 000 |
 | + | Consommation |  |  | 7 742 |  | 7 742 |
 | PNRU | Prévision |  |  | 1 100 000 |  | 1 100 000 |

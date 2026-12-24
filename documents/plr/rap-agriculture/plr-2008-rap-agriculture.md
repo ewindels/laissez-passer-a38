@@ -189,9 +189,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 212 776 282 | 208 918 133 | 203 636 662 | 206 124 608 |
 | › 02 Évaluation de l’impact des politiques publiques et information économique | Prévision LFI y.c. FDC et ADP | 12 897 370 | 23 783 486 | 11 426 675 | 23 133 486 |
 | + | Consommation | 10 490 441 | 20 773 868 | 10 232 160 | 20 025 321 |
-| › 03 Moyens des directions régionales de l’agriculture et de la forêt, directions départementales de l’agriculture et de la forêt, directions | Prévision LFI y.c. FDC et ADP | 549 413 890 | 561 566 449 | 547 062 925 | 556 366 449 |
+| › 03 Moyens des directions régionales de l’agriculture et de la forêt, directions départementales de l’agriculture et de la forêt, directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt (libellé modifié) | Prévision LFI y.c. FDC et ADP | 549 413 890 | 561 566 449 | 547 062 925 | 556 366 449 |
 | + | Consommation | 538 352 578 | 538 421 986 | 537 638 956 | 538 440 387 |
-| + départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt (libellé modifié) |  |  |  |  |  |
 | › 04 Moyens communs | Prévision LFI y.c. FDC et ADP | 101 226 902 | 106 446 685 | 90 189 235 | 86 882 260 |
 | + | Consommation | 141 597 481 | 146 063 489 | 125 740 347 | 125 758 462 |
 <!-- /tableau -->
@@ -371,9 +370,8 @@ actions d’animation rurale (en dehors de celles qui s’inscrivent dans le cad
 | + |  | Consommation 2008 |  |  | 714 833 393 | 714 833 393 |  |
 | 06 | Gestion durable des pêches maritimes et de l’aquaculture | Prévision LFI 2008 | 19 195 500 |  | 40 650 065 | 59 845 565 | 65 845 565 |
 | + |  | Consommation 2008 | 22 280 592 | -85 660 | 155 973 648 | 178 168 580 |  |
-| 07 | Mise en oeuvre des politiques de l’agriculture et du développement | Prévision LFI 2008 | 51 000 000 |  |  | 51 000 000 | 51 000 000 |
+| 07 | Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt | Prévision LFI 2008 | 51 000 000 |  |  | 51 000 000 | 51 000 000 |
 | + |  | Consommation 2008 | 37 874 897 |  | 19 500 000 | 57 374 897 |  |
-| + | rural, de valorisation des produits et orientation des marchés et de la forêt |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  |  | 117 381 554 | 1 200 000 | 1 157 270 842 | 1 275 852 396 | 1 281 852 396 |
 | Ouvertures par voie de FDC et ADP |  |  |  | \+5 343 310 |  | \+5 343 310 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  |  | \+92 121 546 |  | \+92 121 546 |  |
@@ -403,9 +401,8 @@ actions d’animation rurale (en dehors de celles qui s’inscrivent dans le cad
 | + |  | Consommation 2008 |  |  | 422 191 633 | 422 191 633 |  |
 | 06 | Gestion durable des pêches maritimes et de l’aquaculture | Prévision LFI 2008 | 17 795 500 |  | 42 050 065 | 59 845 565 | 65 845 565 |
 | + |  | Consommation 2008 | 20 164 584 | 0 | 136 419 495 | 156 584 079 |  |
-| 07 | Mise en oeuvre des politiques de l’agriculture et du développement | Prévision LFI 2008 | 51 000 000 |  |  | 51 000 000 | 51 000 000 |
+| 07 | Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt | Prévision LFI 2008 | 51 000 000 |  |  | 51 000 000 | 51 000 000 |
 | + |  | Consommation 2008 | 47 284 897 |  | 19 500 000 | 66 784 897 |  |
-| + | rural, de valorisation des produits et orientation des marchés et de la forêt |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  |  | 115 981 553 | 1 200 000 | 918 930 843 | 1 036 112 396 | 1 042 112 396 |
 | Ouvertures par voie de FDC et ADP |  |  |  | \+5 343 310 |  | \+5 343 310 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  |  | \+61 174 367 |  | \+61 174 367 |  |
@@ -437,10 +434,8 @@ actions d’animation rurale (en dehors de celles qui s’inscrivent dans le cad
 | + |  | Consommation 2007 |  |  |  | 372 192 346 |  |  | 372 192 346 |
 | 06 | Gestion durable des pêches maritimes et de l’aquaculture | Prévision LFI 2007 |  | 12 210 333 |  | 47 397 122 |  | 59 607 455 | 62 657 455 |
 | + |  | Consommation 2007 | 0 | 15 087 225 | -434 837 | 37 459 771 | 6 000 |  | 52 118 159 |
-| 07 | Mise en oeuvre des politiques de l’agriculture et du développement | Prévision LFI 2007 |  | 31 806 791 |  | 21 499 912 |  | 53 306 703 | 53 306 703 |
+| 07 | Mise en oeuvre des politiques de l’agriculture et du développement rural devalorisationdesproduits , et orientation des marchés et de la forêt | Prévision LFI 2007 |  | 31 806 791 |  | 21 499 912 |  | 53 306 703 | 53 306 703 |
 | + |  | Consommation 2007 | 0 | 63 289 045 | 0 | 20 486 000 |  |  | 83 775 045 |
-| + | rural devalorisationdesproduits |  |  |  |  |  |  |  |  |
-| + | , et orientation des marchés et de la forêt |  |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  |  |  | 91 410 774 | 6 851 287 | 983 609 891 |  | 1 081 871 952 | 1 084 921 952 |
 | Total des AE consommées |  |  | 0 | 124 871 828 | -270 288 | 1 040 201 741 | 6 000 |  | 1 164 809 281 |
 <!-- /tableau -->
@@ -467,10 +462,8 @@ actions d’animation rurale (en dehors de celles qui s’inscrivent dans le cad
 | + |  | Consommation 2007 |  |  |  | 471 793 288 |  |  | 471 793 288 |
 | 06 | Gestion durable des pêches maritimes et de l’aquaculture | Prévision LFI 2007 |  | 12 199 342 |  | 47 402 352 |  | 59 601 694 | 62 651 694 |
 | + |  | Consommation 2007 | 0 | 15 149 436 |  | 38 950 539 |  |  | 54 099 975 |
-| 07 | Mise en oeuvre des politiques de l’agriculture et du développement | Prévision LFI 2007 |  | 31 803 815 |  | 21 497 739 |  | 53 301 554 | 53 301 554 |
+| 07 | Mise en oeuvre des politiques de l’agriculture et du développement rural devalorisationdesproduits , et orientation des marchés et de la forêt | Prévision LFI 2007 |  | 31 803 815 |  | 21 497 739 |  | 53 301 554 | 53 301 554 |
 | + |  | Consommation 2007 | 0 | 53 878 226 | 0 | 20 486 000 |  |  | 74 364 226 |
-| + | rural devalorisationdesproduits |  |  |  |  |  |  |  |  |
-| + | , et orientation des marchés et de la forêt |  |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  |  |  | 91 392 180 | 2 420 108 | 968 081 896 |  | 1 061 894 184 | 1 064 944 184 |
 | Total des CP consommés |  |  | 0 | 115 283 398 | 340 233 | 951 516 070 |  |  | 1 067 139 701 |
 <!-- /tableau -->
@@ -1081,14 +1074,12 @@ L’amélioration de l’efficience de la gestion se traduit par la maîtrise de
 | + |  | Consommation |  | 233 446 780 | 233 446 780 |  | 194 694 651 | 194 694 651 |
 | 04 | Modernisation des exploitations et maîtrise des pollutions | Prévision LFI |  | 66 491 506 | 66 491 506 |  | 131 934 809 | 131 934 809 |
 | + |  | Consommation |  | 57 905 470 | 57 905 470 |  | 110 037 972 | 110 037 972 |
-| 05 | Mesures agro-environnementales et | Prévision LFI |  | 741 757 695 | 741 757 695 |  | 435 445 014 | 435 445 014 |
+| 05 | Mesures agro-environnementales et territoriales | Prévision LFI |  | 741 757 695 | 741 757 695 |  | 435 445 014 | 435 445 014 |
 | + |  | Consommation |  | 714 833 393 | 714 833 393 |  | 422 191 633 | 422 191 633 |
-| + | territoriales |  |  |  |  |  |  |  |
 | 06 | Gestion durable des pêches maritimes et de l’aquaculture | Prévision LFI |  | 59 845 565 | 65 845 565 |  | 59 845 565 | 65 845 565 |
 | + |  | Consommation |  | 178 168 580 | 178 168 580 |  | 156 584 079 | 156 584 079 |
-| 07 | Mise en oeuvre des politiques de l’agriculture et du | Prévision LFI |  | 51 000 000 | 51 000 000 |  | 51 000 000 | 51 000 000 |
+| 07 | Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt | Prévision LFI |  | 51 000 000 | 51 000 000 |  | 51 000 000 | 51 000 000 |
 | + |  | Consommation |  | 57 374 897 | 57 374 897 |  | 66 784 897 | 66 784 897 |
-| + | développement rural, de valorisation des produits et orientation des marchés et de la forêt |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  |  | 1 275 852 396 | 1 281 852 396 |  | 1 036 112 396 | 1 042 112 396 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+97 464 856 | \+97 464 856 | 0 | \+66 517 677 | \+66 517 677 |
 | Total des crédits ouverts |  |  | 0 | 1 373 317 252 | 1 373 317 252 | 0 | 1 102 630 073 | 1 102 630 073 |
@@ -2163,21 +2154,20 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | Mesures hors programmes - Autres partenaires |  | 7 281 | 10 001 | 99 278 | 1 098 | 117 658 |
 | Domaines d’intervention Développement rural - |  | 534 | 201 | 25 762 | 140 | 26 637 |
 | Mesures hors programmes financées par le ministère de l’agriculture et de la pêche |  | 3 531 | 1 067 | 1 230 | 808 | 6 636 |
-| Emploi et Formation professionnelle - Activités | Prévision | 15 092 | 6 097 | 1 870 412 | 3 036 | 1 894 637 |
-| + conventionnelles | Consommation | 15 182 | 5 968 | 1 507 172 | 2 739 | 1 531 061 |
+| Emploi et Formation professionnelle - Activités conventionnelles | Prévision | 15 092 | 6 097 | 1 870 412 | 3 036 | 1 894 637 |
+| + | Consommation | 15 182 | 5 968 | 1 507 172 | 2 739 | 1 531 061 |
 | Emploi - Programme 102 "Accès et retour à l’emploi" | Prévision | 24 775 | 9 977 | 2 567 549 | 4 968 | 2 607 269 |
 | + | Consommation | 23 738 | 9 331 | 2 408 131 | 4 283 | 2 445 483 |
-| Emploi - Programme 139 "Enseignement privé du premier et du second degrés" et Programme 230 | Prévision | 544 | 219 | 179 971 | 109 | 180 843 |
+| Emploi - Programme 139 "Enseignement privé du premier et du second degrés" et Programme 230 "Vie de l’élève" | Prévision | 544 | 219 | 179 971 | 109 | 180 843 |
 | + | Consommation | 353 | 139 | 179 035 | 64 | 179 591 |
-| + "Vie de l’élève" |  |  |  |  |  |  |
 | Emploi - Programme 157 "Handicap et dépendance" | Prévision | 749 | 302 | 1 123 509 | 150 | 1 124 710 |
 | + | Consommation | 723 | 284 | 1 066 085 | 131 | 1 067 223 |
-| Formation professionnelle - Programme 103 | Prévision | 3 661 | 1 474 | 201 953 | 734 | 207 822 |
-| + "Accompagnement des mutations et développement de l’emploi" | Consommation | 3 758 | 1 477 | 143 655 | 678 | 149 568 |
-| Formation professionnelle - Programme 124 | Prévision | 2 202 | 806 | 3 188 | 161 | 6 357 |
-| + "Conduite et soutien des politiques sanitaires et sociales" | Consommation | 1 917 | 1 780 | 711 | 128 | 4 536 |
-| Formation professionnelle - Programme 138 | Prévision | 78 | 32 | 22 743 | 16 | 22 869 |
-| + "Emploi Outre-mer" | Consommation | 128 | 50 | 14 457 | 23 | 14 658 |
+| Formation professionnelle - Programme 103 "Accompagnement des mutations et développement de l’emploi" | Prévision | 3 661 | 1 474 | 201 953 | 734 | 207 822 |
+| + | Consommation | 3 758 | 1 477 | 143 655 | 678 | 149 568 |
+| Formation professionnelle - Programme 124 "Conduite et soutien des politiques sanitaires et sociales" | Prévision | 2 202 | 806 | 3 188 | 161 | 6 357 |
+| + | Consommation | 1 917 | 1 780 | 711 | 128 | 4 536 |
+| Formation professionnelle - Programme 138 "Emploi Outre-mer" | Prévision | 78 | 32 | 22 743 | 16 | 22 869 |
+| + | Consommation | 128 | 50 | 14 457 | 23 | 14 658 |
 | Hors domaines d’intervention - Contrats aidés | Prévision | 418 |  |  |  | 418 |
 | + | Consommation | 362 |  |  |  | 362 |
 | Hors domaines d’intervention - Délocalisation | Prévision | 12 828 | 9 |  | 17 467 | 30 304 |
@@ -2196,12 +2186,10 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | + | Consommation | 932 | 282 | 79 804 | 213 | 81 231 |
 | Programme 775 "Développement agricole et rural pluriannuel" | Prévision | 12 | 5 | 12 089 | 3 | 12 109 |
 | + | Consommation | 13 | 4 | 4 169 | 3 | 4 189 |
-| Programmes 134 "Développement des entreprises et des services" et Programme 112 "Impulsion et | Prévision |  |  | 74 873 |  | 74 873 |
+| Programmes 134 "Développement des entreprises et des services" et Programme 112 "Impulsion et coordination de la politique d’aménagement du territoire" | Prévision |  |  | 74 873 |  | 74 873 |
 | + | Consommation |  |  | 15 100 |  | 15 100 |
-| + coordination de la politique d’aménagement du territoire" |  |  |  |  |  |  |
-| Programmes 871 et 872 "Avance au titre du paiement de l’aide à l’acquisition de véhicules | Prévision | 1 436 | 604 | 483 000 | 285 | 485 325 |
+| Programmes 871 et 872 "Avance au titre du paiement de l’aide à l’acquisition de véhicules propres / Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de 15 ans" | Prévision | 1 436 | 604 | 483 000 | 285 | 485 325 |
 | + | Consommation | 5 104 | 527 | 440 262 | 318 | 446 211 |
-| + propres / Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de 15 ans" |  |  |  |  |  |  |
 | Total des crédits prévus |  | 102 447 | 67 062 | 9 362 585 | 36 857 | 9 568 951 |
 | Total des crédits consommés |  | 104 632 | 59 113 | 7 687 848 | 34 421 | 7 886 014 |
 <!-- /tableau -->
@@ -2708,9 +2696,8 @@ Dans le secteur agricole, la présidence française de l’Union européenne, au
 | + |  | Consommation 2008 | 18 653 239 | 430 691 513 | 449 344 752 |  |
 | 02 | Gestion des aléas de production | Prévision LFI 2008 |  | 40 284 000 | 40 284 000 | 40 284 000 |
 | + |  | Consommation 2008 |  | 63 903 573 | 63 903 573 |  |
-| 03 | Promotion à l’international des produits et du modèle | Prévision LFI 2008 | 300 000 | 31 815 198 | 32 115 198 | 32 115 198 |
+| 03 | Promotion à l’international des produits et du modèle agroalimentaire français | Prévision LFI 2008 | 300 000 | 31 815 198 | 32 115 198 | 32 115 198 |
 | + |  | Consommation 2008 | 66 174 | 30 283 600 | 30 349 774 |  |
-| + | agroalimentaire français |  |  |  |  |  |
 | 04 | Gestion des aides nationales et communautaires | Prévision LFI 2008 | 161 586 510 |  | 161 586 510 | 161 586 510 |
 | + |  | Consommation 2008 | 237 464 861 |  | 237 464 861 |  |
 | Total des AE prévues en LFI |  |  | 177 905 709 | 445 836 927 | 623 742 636 | 623 742 636 |
@@ -2731,9 +2718,8 @@ Dans le secteur agricole, la présidence française de l’Union européenne, au
 | + |  | Consommation 2008 | 16 233 371 | 440 076 369 | 456 309 740 |  |
 | 02 | Gestion des aléas de production | Prévision LFI 2008 |  | 59 114 000 | 59 114 000 | 59 114 000 |
 | + |  | Consommation 2008 |  | 77 263 499 | 77 263 499 |  |
-| 03 | Promotion à l’international des produits et du modèle | Prévision LFI 2008 | 300 000 | 31 815 198 | 32 115 198 | 32 115 198 |
+| 03 | Promotion à l’international des produits et du modèle agroalimentaire français | Prévision LFI 2008 | 300 000 | 31 815 198 | 32 115 198 | 32 115 198 |
 | + |  | Consommation 2008 | 62 161 | 31 031 124 | 31 093 285 |  |
-| + | agroalimentaire français |  |  |  |  |  |
 | 04 | Gestion des aides nationales et communautaires | Prévision LFI 2008 | 161 586 510 |  | 161 586 510 | 161 586 510 |
 | + |  | Consommation 2008 | 237 464 861 |  | 237 464 861 |  |
 | Total des CP prévus en LFI |  |  | 177 905 709 | 456 812 427 | 634 718 136 | 634 718 136 |
@@ -2759,9 +2745,8 @@ Dans le secteur agricole, la présidence française de l’Union européenne, au
 | + |  | Consommation 2007 | 17 677 459 | 399 229 965 |  | 416 907 424 |
 | 02 | Gestion des aléas de production | Prévision LFI 2007 |  | 54 597 776 | 54 597 776 | 54 597 776 |
 | + |  | Consommation 2007 |  | 130 300 880 |  | 130 300 880 |
-| 03 | Promotion à l’international des produits et du modèle | Prévision LFI 2007 | 317 855 | 41 489 274 | 41 807 129 | 41 807 129 |
+| 03 | Promotion à l’international des produits et du modèle agroalimentaire français | Prévision LFI 2007 | 317 855 | 41 489 274 | 41 807 129 | 41 807 129 |
 | + |  | Consommation 2007 | 5 483 683 | 35 741 373 |  | 41 225 056 |
-| + | agroalimentaire français |  |  |  |  |  |
 | 04 | Gestion des aides nationales et communautaires | Prévision LFI 2007 | 154 684 325 |  | 154 684 325 | 154 684 325 |
 | + |  | Consommation 2007 | 317 062 121 |  |  | 317 062 121 |
 | Total des AE prévues en LFI |  |  | 171 424 666 | 513 591 464 | 685 016 130 | 685 016 130 |
@@ -2779,9 +2764,8 @@ Dans le secteur agricole, la présidence française de l’Union européenne, au
 | + |  | Consommation 2007 | 17 691 611 | 384 943 912 |  | 402 635 523 |
 | 02 | Gestion des aléas de production | Prévision LFI 2007 |  | 56 726 499 | 56 726 499 | 56 726 499 |
 | + |  | Consommation 2007 |  | 138 995 000 |  | 138 995 000 |
-| 03 | Promotion à l’international des produits et du modèle | Prévision LFI 2007 | 317 907 | 40 502 606 | 40 820 513 | 40 820 513 |
+| 03 | Promotion à l’international des produits et du modèle agroalimentaire français | Prévision LFI 2007 | 317 907 | 40 502 606 | 40 820 513 | 40 820 513 |
 | + |  | Consommation 2007 | 5 479 717 | 34 336 705 |  | 39 816 422 |
-| + | agroalimentaire français |  |  |  |  |  |
 | 04 | Gestion des aides nationales et communautaires | Prévision LFI 2007 | 154 709 640 |  | 154 709 640 | 154 709 640 |
 | + |  | Consommation 2007 | 317 086 696 |  |  | 317 086 696 |
 | Total des CP prévus en LFI |  |  | 171 452 688 | 535 805 281 | 707 257 969 | 707 257 969 |
@@ -3295,9 +3279,8 @@ L'augmentation du délai moyen de mobilisation des crédits relatifs aux calamit
 | + |  | Consommation |  | 449 344 752 | 449 344 752 |  | 456 309 740 | 456 309 740 |
 | 02 | Gestion des aléas de production | Prévision LFI |  | 40 284 000 | 40 284 000 |  | 59 114 000 | 59 114 000 |
 | + |  | Consommation |  | 63 903 573 | 63 903 573 |  | 77 263 499 | 77 263 499 |
-| 03 | Promotion à l’international des produits et du modèle | Prévision LFI |  | 32 115 198 | 32 115 198 |  | 32 115 198 | 32 115 198 |
+| 03 | Promotion à l’international des produits et du modèle agroalimentaire français | Prévision LFI |  | 32 115 198 | 32 115 198 |  | 32 115 198 | 32 115 198 |
 | + |  | Consommation |  | 30 349 774 | 30 349 774 |  | 31 093 285 | 31 093 285 |
-| + | agroalimentaire français |  |  |  |  |  |  |  |
 | 04 | Gestion des aides nationales et communautaires | Prévision LFI |  | 161 586 510 | 161 586 510 |  | 161 586 510 | 161 586 510 |
 | + |  | Consommation |  | 237 464 861 | 237 464 861 |  | 237 464 861 | 237 464 861 |
 | Total des crédits prévus en LFI |  |  |  | 623 742 636 | 623 742 636 |  | 634 718 136 | 634 718 136 |
@@ -4315,14 +4298,14 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement économique de la | Prévision LFI 2008 | 14 004 929 |  | 22 667 795 | 36 672 724 | 36 672 724 |
-| + | filière forêt – bois | Consommation 2008 | 12 167 859 | -6 410 | 21 499 662 | 33 661 111 |  |
-| 02 | Régime forestier et patrimoine | Prévision LFI 2008 | 168 154 755 | 564 538 |  | 168 719 293 | 169 069 293 |
-| + | forestier domanial (libellé modifié) | Consommation 2008 | 168 152 335 | 18 189 | 1 654 775 | 169 825 299 |  |
-| 03 | Amélioration de la gestion des | Prévision LFI 2008 | 18 864 676 |  | 36 688 553 | 55 553 229 | 55 553 229 |
-| + | forêts | Consommation 2008 | 18 694 624 | -68 836 | 24 040 883 | 42 666 671 |  |
-| 04 | Prévention des risques et | Prévision LFI 2008 | 22 329 359 | 8 817 963 | 13 263 466 | 44 410 788 | 46 410 788 |
-| + | protection de la forêt | Consommation 2008 | 23 608 725 | 5 222 067 | 16 844 332 | 45 675 124 |  |
+| 01 | Développement économique de la filière forêt – bois | Prévision LFI 2008 | 14 004 929 |  | 22 667 795 | 36 672 724 | 36 672 724 |
+| + |  | Consommation 2008 | 12 167 859 | -6 410 | 21 499 662 | 33 661 111 |  |
+| 02 | Régime forestier et patrimoine forestier domanial (libellé modifié) | Prévision LFI 2008 | 168 154 755 | 564 538 |  | 168 719 293 | 169 069 293 |
+| + |  | Consommation 2008 | 168 152 335 | 18 189 | 1 654 775 | 169 825 299 |  |
+| 03 | Amélioration de la gestion des forêts | Prévision LFI 2008 | 18 864 676 |  | 36 688 553 | 55 553 229 | 55 553 229 |
+| + |  | Consommation 2008 | 18 694 624 | -68 836 | 24 040 883 | 42 666 671 |  |
+| 04 | Prévention des risques et protection de la forêt | Prévision LFI 2008 | 22 329 359 | 8 817 963 | 13 263 466 | 44 410 788 | 46 410 788 |
+| + |  | Consommation 2008 | 23 608 725 | 5 222 067 | 16 844 332 | 45 675 124 |  |
 | Total des AE prévues en LFI |  |  | 223 353 719 | 9 382 501 | 72 619 814 | 305 356 034 | 307 706 034 |
 | Ouvertures par voie de FDC et ADP |  |  | \+399 285 |  |  | \+399 285 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -8 926 555 |  |  | -8 926 555 |  |
@@ -4337,14 +4320,14 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement économique de la | Prévision LFI 2008 | 13 696 473 |  | 20 781 089 | 34 477 562 | 34 477 562 |
-| + | filière forêt – bois | Consommation 2008 | 13 311 000 | 0 | 18 109 322 | 31 420 322 |  |
-| 02 | Régime forestier et patrimoine | Prévision LFI 2008 | 168 154 755 | 957 206 | 8 800 000 | 177 911 961 | 178 261 961 |
-| + | forestier domanial (libellé modifié) | Consommation 2008 | 168 179 763 | 1 901 300 | 10 288 805 | 180 369 868 |  |
-| 03 | Amélioration de la gestion des | Prévision LFI 2008 | 19 465 547 |  | 40 793 140 | 60 258 687 | 60 258 687 |
-| + | forêts | Consommation 2008 | 18 701 824 | 0 | 33 202 643 | 51 904 467 |  |
-| 04 | Prévention des risques et | Prévision LFI 2008 | 24 249 528 | 8 787 071 | 12 421 223 | 45 457 822 | 47 457 822 |
-| + | protection de la forêt | Consommation 2008 | 20 997 964 | 4 828 193 | 15 516 353 | 41 342 510 |  |
+| 01 | Développement économique de la filière forêt – bois | Prévision LFI 2008 | 13 696 473 |  | 20 781 089 | 34 477 562 | 34 477 562 |
+| + |  | Consommation 2008 | 13 311 000 | 0 | 18 109 322 | 31 420 322 |  |
+| 02 | Régime forestier et patrimoine forestier domanial (libellé modifié) | Prévision LFI 2008 | 168 154 755 | 957 206 | 8 800 000 | 177 911 961 | 178 261 961 |
+| + |  | Consommation 2008 | 168 179 763 | 1 901 300 | 10 288 805 | 180 369 868 |  |
+| 03 | Amélioration de la gestion des forêts | Prévision LFI 2008 | 19 465 547 |  | 40 793 140 | 60 258 687 | 60 258 687 |
+| + |  | Consommation 2008 | 18 701 824 | 0 | 33 202 643 | 51 904 467 |  |
+| 04 | Prévention des risques et protection de la forêt | Prévision LFI 2008 | 24 249 528 | 8 787 071 | 12 421 223 | 45 457 822 | 47 457 822 |
+| + |  | Consommation 2008 | 20 997 964 | 4 828 193 | 15 516 353 | 41 342 510 |  |
 | Total des CP prévus en LFI |  |  | 225 566 303 | 9 744 277 | 82 795 452 | 318 106 032 | 320 456 032 |
 | Ouvertures par voie de FDC et ADP |  |  | \+399 285 |  |  | \+399 285 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -13 087 403 |  |  | -13 087 403 |  |
@@ -4364,14 +4347,14 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement économique de la | Prévision LFI 2007 | 12 376 349 |  | 24 818 961 | 37 195 310 | 37 195 310 |
-| + | filière forêt – bois | Consommation 2007 | 13 556 332 | -24 545 | 23 000 046 |  | 36 531 833 |
-| 02 | Régime forestier et patrimoine | Prévision LFI 2007 | 152 876 202 |  |  | 152 876 202 | 153 226 202 |
-| + | forestier domanial (libellé modifié) | Consommation 2007 | 143 253 526 | -63 223 | 7 622 964 |  | 150 813 267 |
-| 03 | Amélioration de la gestion des | Prévision LFI 2007 | 18 777 542 |  | 44 299 930 | 63 077 472 | 63 077 472 |
-| + | forêts | Consommation 2007 | 19 053 186 | -8 524 | 28 188 844 |  | 47 233 506 |
-| 04 | Prévention des risques et | Prévision LFI 2007 | 48 003 720 |  | 2 000 | 48 005 720 | 50 005 720 |
-| + | protection de la forêt | Consommation 2007 | 13 973 883 | 5 232 285 | 31 032 913 |  | 50 239 081 |
+| 01 | Développement économique de la filière forêt – bois | Prévision LFI 2007 | 12 376 349 |  | 24 818 961 | 37 195 310 | 37 195 310 |
+| + |  | Consommation 2007 | 13 556 332 | -24 545 | 23 000 046 |  | 36 531 833 |
+| 02 | Régime forestier et patrimoine forestier domanial (libellé modifié) | Prévision LFI 2007 | 152 876 202 |  |  | 152 876 202 | 153 226 202 |
+| + |  | Consommation 2007 | 143 253 526 | -63 223 | 7 622 964 |  | 150 813 267 |
+| 03 | Amélioration de la gestion des forêts | Prévision LFI 2007 | 18 777 542 |  | 44 299 930 | 63 077 472 | 63 077 472 |
+| + |  | Consommation 2007 | 19 053 186 | -8 524 | 28 188 844 |  | 47 233 506 |
+| 04 | Prévention des risques et protection de la forêt | Prévision LFI 2007 | 48 003 720 |  | 2 000 | 48 005 720 | 50 005 720 |
+| + |  | Consommation 2007 | 13 973 883 | 5 232 285 | 31 032 913 |  | 50 239 081 |
 | Total des AE prévues en LFI |  |  | 232 033 813 |  | 69 120 891 | 301 154 704 | 303 504 704 |
 | Total des AE consommées |  |  | 189 836 927 | 5 135 993 | 89 844 767 |  | 284 817 687 |
 <!-- /tableau -->
@@ -4383,14 +4366,14 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement économique de la | Prévision LFI 2007 | 12 458 377 |  | 21 774 396 | 34 232 773 | 34 232 773 |
-| + | filière forêt – bois | Consommation 2007 | 13 039 666 |  | 22 901 437 |  | 35 941 103 |
-| 02 | Régime forestier et patrimoine | Prévision LFI 2007 | 152 905 733 | 8 742 438 |  | 161 648 171 | 161 998 171 |
-| + | forestier domanial (libellé modifié) | Consommation 2007 | 145 927 675 | 33 988 | 12 920 917 |  | 158 882 580 |
-| 03 | Amélioration de la gestion des | Prévision LFI 2007 | 18 781 169 |  | 47 331 523 | 66 112 692 | 66 112 692 |
-| + | forêts | Consommation 2007 | 18 615 378 | 610 | 41 821 043 |  | 60 437 031 |
-| 04 | Prévention des risques et | Prévision LFI 2007 | 48 052 664 |  | 2 000 | 48 054 664 | 50 054 664 |
-| + | protection de la forêt | Consommation 2007 | 14 947 252 | 3 718 253 | 29 607 574 |  | 48 273 079 |
+| 01 | Développement économique de la filière forêt – bois | Prévision LFI 2007 | 12 458 377 |  | 21 774 396 | 34 232 773 | 34 232 773 |
+| + |  | Consommation 2007 | 13 039 666 |  | 22 901 437 |  | 35 941 103 |
+| 02 | Régime forestier et patrimoine forestier domanial (libellé modifié) | Prévision LFI 2007 | 152 905 733 | 8 742 438 |  | 161 648 171 | 161 998 171 |
+| + |  | Consommation 2007 | 145 927 675 | 33 988 | 12 920 917 |  | 158 882 580 |
+| 03 | Amélioration de la gestion des forêts | Prévision LFI 2007 | 18 781 169 |  | 47 331 523 | 66 112 692 | 66 112 692 |
+| + |  | Consommation 2007 | 18 615 378 | 610 | 41 821 043 |  | 60 437 031 |
+| 04 | Prévention des risques et protection de la forêt | Prévision LFI 2007 | 48 052 664 |  | 2 000 | 48 054 664 | 50 054 664 |
+| + |  | Consommation 2007 | 14 947 252 | 3 718 253 | 29 607 574 |  | 48 273 079 |
 | Total des CP prévus en LFI |  |  | 232 197 943 | 8 742 438 | 69 107 919 | 310 048 300 | 312 398 300 |
 | Total des CP consommés |  |  | 192 529 971 | 3 752 851 | 107 250 971 |  | 303 533 793 |
 <!-- /tableau -->
@@ -4780,14 +4763,14 @@ Au stade de l’estimation provisoire, la réalisation s’élèverait en 2008 �
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement économique de | Prévision LFI |  | 36 672 724 | 36 672 724 |  | 34 477 562 | 34 477 562 |
-| + | la filière forêt – bois | Consommation |  | 33 661 111 | 33 661 111 |  | 31 420 322 | 31 420 322 |
-| 02 | Régime forestier et patrimoine | Prévision LFI |  | 168 719 293 | 169 069 293 |  | 177 911 961 | 178 261 961 |
-| + | forestier domanial (libellé modifié) | Consommation |  | 169 825 299 | 169 825 299 |  | 180 369 868 | 180 369 868 |
-| 03 | Amélioration de la gestion des | Prévision LFI |  | 55 553 229 | 55 553 229 |  | 60 258 687 | 60 258 687 |
-| + | forêts | Consommation |  | 42 666 671 | 42 666 671 |  | 51 904 467 | 51 904 467 |
-| 04 | Prévention des risques et | Prévision LFI |  | 44 410 788 | 46 410 788 |  | 45 457 822 | 47 457 822 |
-| + | protection de la forêt | Consommation |  | 45 675 124 | 45 675 124 |  | 41 342 510 | 41 342 510 |
+| 01 | Développement économique de la filière forêt – bois | Prévision LFI |  | 36 672 724 | 36 672 724 |  | 34 477 562 | 34 477 562 |
+| + |  | Consommation |  | 33 661 111 | 33 661 111 |  | 31 420 322 | 31 420 322 |
+| 02 | Régime forestier et patrimoine forestier domanial (libellé modifié) | Prévision LFI |  | 168 719 293 | 169 069 293 |  | 177 911 961 | 178 261 961 |
+| + |  | Consommation |  | 169 825 299 | 169 825 299 |  | 180 369 868 | 180 369 868 |
+| 03 | Amélioration de la gestion des forêts | Prévision LFI |  | 55 553 229 | 55 553 229 |  | 60 258 687 | 60 258 687 |
+| + |  | Consommation |  | 42 666 671 | 42 666 671 |  | 51 904 467 | 51 904 467 |
+| 04 | Prévention des risques et protection de la forêt | Prévision LFI |  | 44 410 788 | 46 410 788 |  | 45 457 822 | 47 457 822 |
+| + |  | Consommation |  | 45 675 124 | 45 675 124 |  | 41 342 510 | 41 342 510 |
 | Total des crédits prévus en LFI |  |  |  | 305 356 034 | 307 706 034 |  | 318 106 032 | 320 456 032 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -8 527 270 | -8 527 270 | 0 | -12 688 118 | -12 688 118 |
 | Total des crédits ouverts |  |  | 0 | 296 828 764 | 296 828 764 | 0 | 305 417 914 | 305 417 914 |
@@ -5891,12 +5874,10 @@ Le projet stratégique initialement défini par le responsable du programme 215 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI 2008 | 162 158 942 | 41 670 358 | 310 000 | 150 000 | 204 289 300 | 204 387 800 |
 | + |  | Consommation 2008 | 163 906 106 | 43 132 293 | 1 513 863 | 365 871 | 208 918 133 |  |
-| 02 | Évaluation de l’impact des politiques publiques et information | Prévision LFI 2008 | 15 740 300 | 5 934 186 |  |  | 21 674 486 | 23 783 486 |
+| 02 | Évaluation de l’impact des politiques publiques et information économique | Prévision LFI 2008 | 15 740 300 | 5 934 186 |  |  | 21 674 486 | 23 783 486 |
 | + |  | Consommation 2008 | 14 514 785 | 5 530 438 | 662 365 | 66 280 | 20 773 868 |  |
-| + | économique |  |  |  |  |  |  |  |
-| 03 | Moyens des directions régionales de l’agriculture et de la forêt, | Prévision LFI 2008 | 497 222 183 | 58 914 266 | 320 000 |  | 556 456 449 | 561 566 449 |
+| 03 | Moyens des directions régionales de l’agriculture et de la forêt, directions départementales de l’agriculture et de la forêt, directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt (libellé modifié) | Prévision LFI 2008 | 497 222 183 | 58 914 266 | 320 000 |  | 556 456 449 | 561 566 449 |
 | + |  | Consommation 2008 | 480 194 570 | 55 948 168 | 2 283 071 | -3 823 | 538 421 986 |  |
-| + | directions départementales de l’agriculture et de la forêt, directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt (libellé modifié) |  |  |  |  |  |  |  |
 | 04 | Moyens communs | Prévision LFI 2008 | 39 596 597 | 45 823 284 | 19 410 508 | 1 235 842 | 106 066 231 | 106 446 685 |
 | + |  | Consommation 2008 | 82 498 327 | 45 355 001 | 17 416 755 | 793 406 | 146 063 489 |  |
 | Total des AE prévues en LFI |  |  | 714 718 022 | 152 342 094 | 20 040 508 | 1 385 842 | 888 486 466 | 896 184 420 |
@@ -5918,12 +5899,10 @@ Le projet stratégique initialement défini par le responsable du programme 215 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI 2008 | 162 158 942 | 39 040 623 | 310 000 | 150 000 | 201 659 565 | 201 758 065 |
 | + |  | Consommation 2008 | 163 906 106 | 40 439 768 | 1 435 055 | 343 679 | 206 124 608 |  |
-| 02 | Évaluation de l’impact des politiques publiques et information | Prévision LFI 2008 | 15 740 300 | 5 284 186 |  |  | 21 024 486 | 23 133 486 |
+| 02 | Évaluation de l’impact des politiques publiques et information économique | Prévision LFI 2008 | 15 740 300 | 5 284 186 |  |  | 21 024 486 | 23 133 486 |
 | + |  | Consommation 2008 | 14 514 785 | 5 136 890 | 327 896 | 45 750 | 20 025 321 |  |
-| + | économique |  |  |  |  |  |  |  |
-| 03 | Moyens des directions régionales de l’agriculture et de la forêt, | Prévision LFI 2008 | 497 222 183 | 56 514 266 | 320 000 |  | 554 056 449 | 556 366 449 |
+| 03 | Moyens des directions régionales de l’agriculture et de la forêt, directions départementales de l’agriculture et de la forêt, directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt (libellé modifié) | Prévision LFI 2008 | 497 222 183 | 56 514 266 | 320 000 |  | 554 056 449 | 556 366 449 |
 | + |  | Consommation 2008 | 480 194 570 | 54 769 232 | 3 476 585 | 0 | 538 440 387 |  |
-| + | directions départementales de l’agriculture et de la forêt, directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt (libellé modifié) |  |  |  |  |  |  |  |
 | 04 | Moyens communs | Prévision LFI 2008 | 39 596 597 | 28 860 346 | 16 809 021 | 1 235 842 | 86 501 806 | 86 882 260 |
 | + |  | Consommation 2008 | 82 498 327 | 31 381 395 | 11 273 568 | 605 172 | 125 758 462 |  |
 | Total des CP prévus en LFI |  |  | 714 718 022 | 129 699 421 | 17 439 021 | 1 385 842 | 863 242 306 | 868 140 260 |
@@ -5947,12 +5926,10 @@ Le projet stratégique initialement défini par le responsable du programme 215 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI 2007 | 174 065 519 | 59 309 425 |  |  | 233 374 944 | 233 633 944 |
 | + |  | Consommation 2007 | 161 461 008 | 49 856 246 | 1 207 865 | 251 163 |  | 212 776 282 |
-| 02 | Évaluation de l’impact des politiques publiques et information | Prévision LFI 2007 | 3 980 200 | 6 766 675 | 99 495 |  | 10 846 370 | 12 897 370 |
+| 02 | Évaluation de l’impact des politiques publiques et information économique | Prévision LFI 2007 | 3 980 200 | 6 766 675 | 99 495 |  | 10 846 370 | 12 897 370 |
 | + |  | Consommation 2007 | 4 770 405 | 5 309 348 | 189 887 | 220 801 |  | 10 490 441 |
-| + | économique |  |  |  |  |  |  |  |
-| 03 | Moyens des directions régionales de l’agriculture et de la forêt, | Prévision LFI 2007 | 495 759 369 | 49 869 879 | 3 477 442 |  | 549 106 690 | 549 413 890 |
+| 03 | Moyens des directions régionales de l’agriculture et de la forêt, directions départementales de l’agriculture et de la forêt, directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt (libellé modifié) | Prévision LFI 2007 | 495 759 369 | 49 869 879 | 3 477 442 |  | 549 106 690 | 549 413 890 |
 | + |  | Consommation 2007 | 483 456 249 | 51 536 819 | 3 304 438 | 55 072 |  | 538 352 578 |
-| + | directions départementales de l’agriculture et de la forêt, directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt (libellé modifié) |  |  |  |  |  |  |  |
 | 04 | Moyens communs | Prévision LFI 2007 | 40 246 661 | 46 964 556 | 12 419 230 | 1 378 649 | 101 009 096 | 101 226 902 |
 | + |  | Consommation 2007 | 77 573 051 | 50 391 787 | 12 793 019 | 839 624 |  | 141 597 481 |
 | Total des AE prévues en LFI |  |  | 714 051 749 | 162 910 535 | 15 996 167 | 1 378 649 | 894 337 100 | 897 172 106 |
@@ -5968,12 +5945,10 @@ Le projet stratégique initialement défini par le responsable du programme 215 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI 2007 | 174 065 519 | 40 177 541 |  |  | 214 243 060 | 214 502 060 |
 | + |  | Consommation 2007 | 161 461 008 | 40 684 274 | 1 263 288 | 228 092 |  | 203 636 662 |
-| 02 | Évaluation de l’impact des politiques publiques et information | Prévision LFI 2007 | 3 980 200 | 5 296 129 | 99 346 |  | 9 375 675 | 11 426 675 |
+| 02 | Évaluation de l’impact des politiques publiques et information économique | Prévision LFI 2007 | 3 980 200 | 5 296 129 | 99 346 |  | 9 375 675 | 11 426 675 |
 | + |  | Consommation 2007 | 4 770 405 | 5 262 426 | 199 329 |  |  | 10 232 160 |
-| + | économique |  |  |  |  |  |  |  |
-| 03 | Moyens des directions régionales de l’agriculture et de la forêt, | Prévision LFI 2007 | 495 759 369 | 47 519 249 | 3 477 107 |  | 546 755 725 | 547 062 925 |
+| 03 | Moyens des directions régionales de l’agriculture et de la forêt, directions départementales de l’agriculture et de la forêt, directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt (libellé modifié) | Prévision LFI 2007 | 495 759 369 | 47 519 249 | 3 477 107 |  | 546 755 725 | 547 062 925 |
 | + |  | Consommation 2007 | 483 456 249 | 49 997 582 | 4 185 125 |  |  | 537 638 956 |
-| + | directions départementales de l’agriculture et de la forêt, directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt (libellé modifié) |  |  |  |  |  |  |  |
 | 04 | Moyens communs | Prévision LFI 2007 | 40 246 661 | 36 976 174 | 11 372 005 | 1 376 589 | 89 971 429 | 90 189 235 |
 | + |  | Consommation 2007 | 77 573 051 | 37 023 672 | 10 433 516 | 710 108 |  | 125 740 347 |
 | Total des CP prévus en LFI |  |  | 714 051 749 | 129 969 093 | 14 948 458 | 1 376 589 | 860 345 889 | 863 180 895 |
@@ -6397,12 +6372,10 @@ Dans un contexte de forte réduction des emplois budgétaires, l’indicateur d�
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | Prévision LFI | 162 158 942 | 42 130 358 | 204 387 800 | 162 158 942 | 39 500 623 | 201 758 065 |
 | + |  | Consommation | 163 906 106 | 45 012 027 | 208 918 133 | 163 906 106 | 42 218 502 | 206 124 608 |
-| 02 | Évaluation de l’impact des politiques publiques et | Prévision LFI | 15 740 300 | 5 934 186 | 23 783 486 | 15 740 300 | 5 284 186 | 23 133 486 |
+| 02 | Évaluation de l’impact des politiques publiques et information économique | Prévision LFI | 15 740 300 | 5 934 186 | 23 783 486 | 15 740 300 | 5 284 186 | 23 133 486 |
 | + |  | Consommation | 14 514 785 | 6 259 083 | 20 773 868 | 14 514 785 | 5 510 536 | 20 025 321 |
-| + | information économique |  |  |  |  |  |  |  |
-| 03 | Moyens des directions régionales de l’agriculture et de | Prévision LFI | 497 222 183 | 59 234 266 | 561 566 449 | 497 222 183 | 56 834 266 | 556 366 449 |
+| 03 | Moyens des directions régionales de l’agriculture et de la forêt, directions départementales de l’agriculture et de la forêt, directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt (libellé modifié) | Prévision LFI | 497 222 183 | 59 234 266 | 561 566 449 | 497 222 183 | 56 834 266 | 556 366 449 |
 | + |  | Consommation | 480 194 570 | 58 227 416 | 538 421 986 | 480 194 570 | 58 245 817 | 538 440 387 |
-| + | la forêt, directions départementales de l’agriculture et de la forêt, directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt (libellé modifié) |  |  |  |  |  |  |  |
 | 04 | Moyens communs | Prévision LFI | 39 596 597 | 66 469 634 | 106 446 685 | 39 596 597 | 46 905 209 | 86 882 260 |
 | + |  | Consommation | 82 498 327 | 63 565 162 | 146 063 489 | 82 498 327 | 43 260 135 | 125 758 462 |
 | Total des crédits prévus en LFI |  |  | 714 718 022 | 173 768 444 | 896 184 420 | 714 718 022 | 148 524 284 | 868 140 260 |

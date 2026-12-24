@@ -346,8 +346,8 @@ L’ordonnance du 22 septembre 2017 relative au renforcement de la négociation 
 | + | PLF 2027 | 63 062 845 | -7,22 % |  | 63 062 845 | -7,22 % |  |
 | › 03-06 – Exonérations liées aux structures agréées | LFI 2026 | 10 346 296 |  |  | 10 346 296 |  |  |
 | + | PLF 2027 | 10 519 142 | \+1,67 % |  | 10 519 142 | \+1,67 % |  |
-| 04 – Insertion des jeunes sur le marché du travail- | LFI 2026 | 914 520 461 |  |  | 941 203 327 |  |  |
-| + Contrat d'engagement jeunes (CEJ) | PLF 2027 | 876 201 755 | -4,19 % |  | 892 074 771 | -5,22 % |  |
+| 04 – Insertion des jeunes sur le marché du travail-Contrat d'engagement jeunes (CEJ) | LFI 2026 | 914 520 461 |  |  | 941 203 327 |  |  |
+| + | PLF 2027 | 876 201 755 | -4,19 % |  | 892 074 771 | -5,22 % |  |
 | › 04-01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi | LFI 2026 | 791 889 364 |  |  | 802 572 288 |  |  |
 | + | PLF 2027 | 750 450 200 | -5,23 % |  | 750 450 200 | -6,49 % |  |
 | › 04-02 – Structures d'accompagnement des jeunes vers l'emploi | LFI 2026 | 122 631 097 |  |  | 138 631 039 |  |  |
@@ -362,9 +362,8 @@ L’ordonnance du 22 septembre 2017 relative au renforcement de la négociation 
 | + | PLF 2027 | 2 393 532 969 | \+6,16 % |  | 2 003 213 733 | -18,69 % |  |
 | › 01-03 – Exonérations liées à l'apprentissage | LFI 2026 | 1 360 430 685 |  |  | 1 359 933 533 |  |  |
 | + | PLF 2027 | 1 228 710 000 | -9,68 % |  | 1 228 710 000 | -9,65 % |  |
-| › 01-04 – Financement des contrats de professionnalisation dans le cadre d'une | LFI 2026 | 4 670 773 |  |  | 4 833 161 |  |  |
+| › 01-04 – Financement des contrats de professionnalisation dans le cadre d'une formation continue | LFI 2026 | 4 670 773 |  |  | 4 833 161 |  |  |
 | + | PLF 2027 | 4 973 545 | \+6,48 % |  | 4 973 743 | \+2,91 % |  |
-| + formation continue |  |  |  |  |  |  |  |
 | 02 – Formation professionnelle des demandeurs d'emploi | LFI 2026 | 437 428 033 |  | 626 957 148 | 753 866 068 |  | 570 000 000 |
 | + | PLF 2027 | 377 529 150 | -13,69 % |  | 424 041 683 | -43,75 % | 345 994 805 |
 | › 02-01 – Formation des demandeurs d'emploi aux métiers recrutant sur le marché du travail | LFI 2026 | 434 221 833 |  | 626 957 148 | 750 661 039 |  | 570 000 000 |
@@ -375,9 +374,8 @@ L’ordonnance du 22 septembre 2017 relative au renforcement de la négociation 
 | l'emploi |  |  |  |  |  |  |  |
 | › 03-01 – Activité partielle | LFI 2026 | 219 653 792 |  |  | 219 573 522 |  |  |
 | + | PLF 2027 | 151 864 270 | -30,86 % |  | 151 864 270 | -30,84 % |  |
-| › 03-02 – Préservation de l'emploi face aux mutations et difficultés économiques et | LFI 2026 | 2 296 280 |  |  | 2 295 441 |  |  |
+| › 03-02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | LFI 2026 | 2 296 280 |  |  | 2 295 441 |  |  |
 | + | PLF 2027 | 4 720 865 | \+105,59 % |  | 4 720 865 | \+105,66 % |  |
-| + sectorielles et accompagnement des licenciements |  |  |  |  |  |  |  |
 | › 03-03 – Anticipation des besoins en compétences | LFI 2026 | 29 809 753 |  |  | 32 721 801 |  |  |
 | + | PLF 2027 | 53 460 939 | \+79,34 % |  | 36 933 308 | \+12,87 % |  |
 | › 03-04 – Evaluation et certification des compétences | LFI 2026 | 2 995 148 |  |  | 2 994 054 |  |  |
@@ -392,9 +390,8 @@ L’ordonnance du 22 septembre 2017 relative au renforcement de la négociation 
 | + | PLF 2027 | 277 185 147 | \+1,70 % |  | 277 185 147 | \+1,73 % |  |
 | › 05-02 – Exonérations TEPA | LFI 2026 | 3 324 940 799 |  |  | 3 323 725 742 |  |  |
 | + | PLF 2027 | 3 416 813 623 | \+2,76 % |  | 3 416 813 623 | \+2,80 % |  |
-| › 05-03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de zones | LFI 2026 | 77 041 213 |  |  | 77 013 059 |  |  |
+| › 05-03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de zones géographiques en difficulté | LFI 2026 | 77 041 213 |  |  | 77 013 059 |  |  |
 | + | PLF 2027 | 84 361 724 | \+9,50 % |  | 84 361 724 | \+9,54 % |  |
-| + géographiques en difficulté |  |  |  |  |  |  |  |
 | › 05-04 – Emplois francs | LFI 2026 |  |  |  | 52 060 674 |  |  |
 | + | PLF 2027 |  |  |  | 20 174 600 | -61,25 % |  |
 | › 05-05 – Mesures d'accompagnement à la création d'entreprises | LFI 2026 | 19 468 465 |  |  | 19 461 350 |  |  |
@@ -421,9 +418,8 @@ L’ordonnance du 22 septembre 2017 relative au renforcement de la négociation 
 | + | PLF 2027 | 217 067 523 | \+3,59 % |  | 217 067 523 | \+3,59 % |  |
 | 21 – Personnels mettant en œuvre les politiques sociales et de la santé | LFI 2026 | 318 713 193 |  |  | 318 713 193 |  |  |
 | + | PLF 2027 | 329 251 232 | \+3,31 % |  | 329 251 232 | \+3,31 % |  |
-| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des | LFI 2026 | 372 830 299 |  |  | 372 830 299 |  |  |
+| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2026 | 372 830 299 |  |  | 372 830 299 |  |  |
 | + | PLF 2027 | 368 411 203 | -1,19 % |  | 368 411 203 | -1,19 % |  |
-| + relations du travail |  |  |  |  |  |  |  |
 | 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et les hommes | LFI 2026 | 16 140 479 |  |  | 16 140 479 |  |  |
 | + | PLF 2027 | 16 317 253 | \+1,10 % |  | 16 317 253 | \+1,10 % |  |
 | 24 – Personnels transversaux et de soutien | LFI 2026 | 160 058 961 |  |  | 160 058 961 |  |  |
@@ -6551,17 +6547,14 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 8 593 377 | 0 | 0 | 8 593 377 | 0 |
 | 07 – Fonds social européen - Assistance technique | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 12 800 000 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 | 12 200 000 |
-| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation | LFI 2026 | 209 536 076 | 0 | 0 | 0 | 209 536 076 | 0 |
+| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation professionnelle | LFI 2026 | 209 536 076 | 0 | 0 | 0 | 209 536 076 | 0 |
 | + | PLF 2027 | 217 067 523 | 0 | 0 | 0 | 217 067 523 | 0 |
-| + professionnelle |  |  |  |  |  |  |  |
 | 21 – Personnels mettant en œuvre les politiques sociales et de la santé | LFI 2026 | 318 713 193 | 0 | 0 | 0 | 318 713 193 | 0 |
 | + | PLF 2027 | 329 251 232 | 0 | 0 | 0 | 329 251 232 | 0 |
-| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité | LFI 2026 | 372 830 299 | 0 | 0 | 0 | 372 830 299 | 0 |
+| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2026 | 372 830 299 | 0 | 0 | 0 | 372 830 299 | 0 |
 | + | PLF 2027 | 368 411 203 | 0 | 0 | 0 | 368 411 203 | 0 |
-| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
-| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes | LFI 2026 | 16 140 479 | 0 | 0 | 0 | 16 140 479 | 0 |
+| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et les hommes | LFI 2026 | 16 140 479 | 0 | 0 | 0 | 16 140 479 | 0 |
 | + | PLF 2027 | 16 317 253 | 0 | 0 | 0 | 16 317 253 | 0 |
-| + et les hommes |  |  |  |  |  |  |  |
 | 24 – Personnels transversaux et de soutien | LFI 2026 | 160 058 961 | 0 | 0 | 0 | 160 058 961 | 0 |
 | + | PLF 2027 | 164 670 345 | 0 | 0 | 0 | 164 670 345 | 0 |
 | 31 – Affaires immobilières | LFI 2026 | 0 | 24 620 333 | 15 394 001 | 0 | 40 014 334 | 0 |
@@ -6591,21 +6584,18 @@ CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien au plan d'investissement | LFI 2026 | 0 | 8 463 555 | 0 | 0 | 8 463 555 | 0 |
-| + dans les compétences | PLF 2027 | 0 | 8 573 338 | 0 | 0 | 8 573 338 | 0 |
-| 07 – Fonds social européen - Assistance | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 12 800 000 |
-| + technique | PLF 2027 | 0 | 0 | 0 | 0 | 0 | 12 200 000 |
-| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation | LFI 2026 | 209 536 076 | 0 | 0 | 0 | 209 536 076 | 0 |
+| 01 – Soutien au plan d'investissement dans les compétences | LFI 2026 | 0 | 8 463 555 | 0 | 0 | 8 463 555 | 0 |
+| + | PLF 2027 | 0 | 8 573 338 | 0 | 0 | 8 573 338 | 0 |
+| 07 – Fonds social européen - Assistance technique | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 12 800 000 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 | 0 | 12 200 000 |
+| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation professionnelle | LFI 2026 | 209 536 076 | 0 | 0 | 0 | 209 536 076 | 0 |
 | + | PLF 2027 | 217 067 523 | 0 | 0 | 0 | 217 067 523 | 0 |
-| + professionnelle |  |  |  |  |  |  |  |
 | 21 – Personnels mettant en œuvre les politiques sociales et de la santé | LFI 2026 | 318 713 193 | 0 | 0 | 0 | 318 713 193 | 0 |
 | + | PLF 2027 | 329 251 232 | 0 | 0 | 0 | 329 251 232 | 0 |
-| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité | LFI 2026 | 372 830 299 | 0 | 0 | 0 | 372 830 299 | 0 |
+| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2026 | 372 830 299 | 0 | 0 | 0 | 372 830 299 | 0 |
 | + | PLF 2027 | 368 411 203 | 0 | 0 | 0 | 368 411 203 | 0 |
-| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
-| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes | LFI 2026 | 16 140 479 | 0 | 0 | 0 | 16 140 479 | 0 |
+| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et les hommes | LFI 2026 | 16 140 479 | 0 | 0 | 0 | 16 140 479 | 0 |
 | + | PLF 2027 | 16 317 253 | 0 | 0 | 0 | 16 317 253 | 0 |
-| + et les hommes |  |  |  |  |  |  |  |
 | 24 – Personnels transversaux et de soutien | LFI 2026 | 160 058 961 | 0 | 0 | 0 | 160 058 961 | 0 |
 | + | PLF 2027 | 164 670 345 | 0 | 0 | 0 | 164 670 345 | 0 |
 | 31 – Affaires immobilières | LFI 2026 | 0 | 50 586 718 | 75 117 592 | 0 | 125 704 310 | 0 |

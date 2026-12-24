@@ -238,8 +238,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 198 726 714 | 190 861 142 | 198 978 610 | 190 761 397 |
 | › 04 Pilotage territorial des politiques gouvernementales | Prévision LFI y.c. FDC et ADP | 509 925 476 | 499 251 177 | 510 077 696 | 491 237 036 |
 | + | Consommation | 476 967 605 | 458 729 591 | 485 801 627 | 457 630 824 |
-| › 05 Animation du réseau, soutien au service des préfectures et gestion des | Prévision LFI y.c. FDC et ADP | 126 504 951 | 113 250 824 | 126 504 151 | 112 950 824 |
-| + Hauts-Commissariats et représentations de l’Etat à l’Outre-mer | Consommation | 128 920 191 | 123 067 420 | 134 118 525 | 140 736 087 |
+| › 05 Animation du réseau, soutien au service des préfectures et gestion des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer | Prévision LFI y.c. FDC et ADP | 126 504 951 | 113 250 824 | 126 504 151 | 112 950 824 |
+| + | Consommation | 128 920 191 | 123 067 420 | 134 118 525 | 140 736 087 |
 | 232 Vie politique, cultuelle et associative | Prévision LFI y.c. FDC et ADP | 270 915 844 | 191 071 374 | 268 539 420 | 184 770 667 |
 | + | Consommation | 237 078 882 | 174 267 809 | 244 603 657 | 165 448 547 |
 | › 01 Financement des partis | Prévision LFI y.c. FDC et ADP | 80 264 408 | 80 264 408 | 76 000 000 | 76 000 000 |
@@ -421,16 +421,16 @@ La profonde refonte engagée en 2009 et 2010 en matière de délivrance des titr
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de la sécurité des | Prévision LFI 2011 | 228 851 672 | 26 085 886 | 1 840 110 |  |  | 256 777 668 | 256 777 668 |
-| + | personnes et des biens | Consommation 2011 | 224 040 138 | 20 179 155 | 1 904 855 | -2 643 |  | 246 121 505 |  |
-| 02 | Garantie de l’identité et de la | Prévision LFI 2011 | 571 348 712 | 74 931 631 | 4 922 586 |  |  | 651 202 929 | 677 740 929 |
-| + | nationalité, délivrance de titres | Consommation 2011 | 580 552 064 | 88 190 234 | 5 071 620 | -6 747 |  | 673 807 171 |  |
-| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2011 | 171 272 571 | 18 775 190 | 1 324 410 |  |  | 191 372 171 | 191 372 171 |
-| + | collectivités territoriales | Consommation 2011 | 175 605 777 | 13 904 828 | 1 352 420 | -1 883 |  | 190 861 142 |  |
-| 04 | Pilotage territorial des politiques | Prévision LFI 2011 | 412 770 193 | 53 252 381 | 3 633 338 |  |  | 469 655 912 | 499 251 177 |
-| + | gouvernementales | Consommation 2011 | 405 663 426 | 49 409 653 | 3 657 432 | -920 |  | 458 729 591 |  |
-| 05 | Animation du réseau, soutien au | Prévision LFI 2011 | 51 689 106 | 16 186 844 | 42 893 579 |  |  | 110 769 529 | 113 250 824 |
-| + | service des préfectures et gestion desHauts-Commissariatset représentations de l’Etat à l’Outre-mer | Consommation 2011 | 56 200 389 | 44 258 807 | 22 215 874 | 390 850 | 1 500 | 123 067 420 |  |
+| 01 | Coordination de la sécurité des personnes et des biens | Prévision LFI 2011 | 228 851 672 | 26 085 886 | 1 840 110 |  |  | 256 777 668 | 256 777 668 |
+| + |  | Consommation 2011 | 224 040 138 | 20 179 155 | 1 904 855 | -2 643 |  | 246 121 505 |  |
+| 02 | Garantie de l’identité et de la nationalité, délivrance de titres | Prévision LFI 2011 | 571 348 712 | 74 931 631 | 4 922 586 |  |  | 651 202 929 | 677 740 929 |
+| + |  | Consommation 2011 | 580 552 064 | 88 190 234 | 5 071 620 | -6 747 |  | 673 807 171 |  |
+| 03 | Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2011 | 171 272 571 | 18 775 190 | 1 324 410 |  |  | 191 372 171 | 191 372 171 |
+| + |  | Consommation 2011 | 175 605 777 | 13 904 828 | 1 352 420 | -1 883 |  | 190 861 142 |  |
+| 04 | Pilotage territorial des politiques gouvernementales | Prévision LFI 2011 | 412 770 193 | 53 252 381 | 3 633 338 |  |  | 469 655 912 | 499 251 177 |
+| + |  | Consommation 2011 | 405 663 426 | 49 409 653 | 3 657 432 | -920 |  | 458 729 591 |  |
+| 05 | Animation du réseau, soutien au service des préfectures et gestion desHauts-Commissariatset représentations de l’Etat à l’Outre-mer | Prévision LFI 2011 | 51 689 106 | 16 186 844 | 42 893 579 |  |  | 110 769 529 | 113 250 824 |
+| + |  | Consommation 2011 | 56 200 389 | 44 258 807 | 22 215 874 | 390 850 | 1 500 | 123 067 420 |  |
 | Total des AE prévues en LFI |  |  | 1 435 932 254 | 189 231 932 | 54 614 023 |  |  | 1 679 778 209 | 1 738 392 769 |
 | Ouvertures par voie de FDC et ADP |  |  | \+17 216 699 | \+38 935 389 |  |  |  | \+56 152 088 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  |  | \+5 451 147 | \+57 844 887 |  |  |  | \+63 296 034 |  |
@@ -445,16 +445,16 @@ La profonde refonte engagée en 2009 et 2010 en matière de délivrance des titr
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de la sécurité des | Prévision LFI 2011 | 228 851 672 | 22 024 619 | 1 840 110 |  |  | 252 716 401 | 252 716 401 |
-| + | personnes et des biens | Consommation 2011 | 224 040 138 | 20 366 122 | 1 820 468 | -2 643 |  | 246 224 085 |  |
-| 02 | Garantie de l’identité et de la | Prévision LFI 2011 | 571 348 712 | 64 067 096 | 4 922 586 |  |  | 640 338 394 | 666 876 394 |
-| + | nationalité, délivrance de titres | Consommation 2011 | 580 552 064 | 92 312 752 | 4 718 502 | -6 747 |  | 677 576 571 |  |
-| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2011 | 171 272 571 | 15 852 113 | 1 324 410 |  |  | 188 449 094 | 188 449 094 |
-| + | collectivités territoriales | Consommation 2011 | 175 605 777 | 13 903 631 | 1 253 872 | -1 883 |  | 190 761 397 |  |
-| 04 | Pilotage territorial des politiques | Prévision LFI 2011 | 412 770 193 | 45 238 240 | 3 633 338 |  |  | 461 641 771 | 491 237 036 |
-| + | gouvernementales | Consommation 2011 | 405 663 426 | 48 522 116 | 3 446 202 | -920 |  | 457 630 824 |  |
-| 05 | Animation du réseau, soutien au | Prévision LFI 2011 | 51 689 106 | 15 886 844 | 42 893 579 |  |  | 110 469 529 | 112 950 824 |
-| + | service des préfectures et gestion desHauts-Commissariatset représentations de l’Etat à l’Outre-mer | Consommation 2011 | 56 200 389 | 44 844 915 | 39 298 433 | 390 850 | 1 500 | 140 736 087 |  |
+| 01 | Coordination de la sécurité des personnes et des biens | Prévision LFI 2011 | 228 851 672 | 22 024 619 | 1 840 110 |  |  | 252 716 401 | 252 716 401 |
+| + |  | Consommation 2011 | 224 040 138 | 20 366 122 | 1 820 468 | -2 643 |  | 246 224 085 |  |
+| 02 | Garantie de l’identité et de la nationalité, délivrance de titres | Prévision LFI 2011 | 571 348 712 | 64 067 096 | 4 922 586 |  |  | 640 338 394 | 666 876 394 |
+| + |  | Consommation 2011 | 580 552 064 | 92 312 752 | 4 718 502 | -6 747 |  | 677 576 571 |  |
+| 03 | Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2011 | 171 272 571 | 15 852 113 | 1 324 410 |  |  | 188 449 094 | 188 449 094 |
+| + |  | Consommation 2011 | 175 605 777 | 13 903 631 | 1 253 872 | -1 883 |  | 190 761 397 |  |
+| 04 | Pilotage territorial des politiques gouvernementales | Prévision LFI 2011 | 412 770 193 | 45 238 240 | 3 633 338 |  |  | 461 641 771 | 491 237 036 |
+| + |  | Consommation 2011 | 405 663 426 | 48 522 116 | 3 446 202 | -920 |  | 457 630 824 |  |
+| 05 | Animation du réseau, soutien au service des préfectures et gestion desHauts-Commissariatset représentations de l’Etat à l’Outre-mer | Prévision LFI 2011 | 51 689 106 | 15 886 844 | 42 893 579 |  |  | 110 469 529 | 112 950 824 |
+| + |  | Consommation 2011 | 56 200 389 | 44 844 915 | 39 298 433 | 390 850 | 1 500 | 140 736 087 |  |
 | Total des CP prévus en LFI |  |  | 1 435 932 254 | 163 068 912 | 54 614 023 |  |  | 1 653 615 189 | 1 712 229 749 |
 | Ouvertures par voie de FDC et ADP |  |  | \+17 216 699 | \+38 935 389 |  |  |  | \+56 152 088 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  |  | \+5 451 147 | \+27 439 959 |  |  |  | \+32 891 106 |  |
@@ -474,16 +474,16 @@ La profonde refonte engagée en 2009 et 2010 en matière de délivrance des titr
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de la sécurité des | Prévision LFI 2010 | 225 299 577 | 31 201 222 |  |  |  | 256 500 799 | 256 500 799 |
-| + | personnes et des biens | Consommation 2010 | 227 139 647 | 22 428 725 | 2 094 341 | 33 301 | 956 |  | 251 696 970 |
-| 02 | Garantie de l’identité et de la | Prévision LFI 2010 | 576 383 657 | 92 756 275 |  |  |  | 669 139 932 | 695 677 932 |
-| + | nationalité, délivrance de titres | Consommation 2010 | 576 076 791 | 104 982 144 | 3 705 819 | 96 221 | 2 612 |  | 684 863 587 |
-| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2010 | 173 965 496 | 25 549 600 |  |  |  | 199 515 096 | 199 515 096 |
-| + | collectivités territoriales | Consommation 2010 | 178 747 094 | 19 036 100 | 918 508 | 24 351 | 661 |  | 198 726 714 |
-| 04 | Pilotage territorial des politiques | Prévision LFI 2010 | 411 339 906 | 71 767 570 | 0 |  |  | 483 107 476 | 509 925 476 |
-| + | gouvernementales | Consommation 2010 | 402 591 655 | 70 170 858 | 3 450 942 | 751 962 | 2 188 |  | 476 967 605 |
-| 05 | Animation du réseau, soutien au | Prévision LFI 2010 | 50 265 996 | 29 098 290 | 45 430 865 |  |  | 124 795 151 | 126 504 951 |
-| + | service des préfectures et gestion desHauts-Commissariatset représentations de l’Etat à l’Outre-mer | Consommation 2010 | 54 298 043 | 40 782 737 | 33 861 656 | 46 771 |  |  | 128 920 191 |
+| 01 | Coordination de la sécurité des personnes et des biens | Prévision LFI 2010 | 225 299 577 | 31 201 222 |  |  |  | 256 500 799 | 256 500 799 |
+| + |  | Consommation 2010 | 227 139 647 | 22 428 725 | 2 094 341 | 33 301 | 956 |  | 251 696 970 |
+| 02 | Garantie de l’identité et de la nationalité, délivrance de titres | Prévision LFI 2010 | 576 383 657 | 92 756 275 |  |  |  | 669 139 932 | 695 677 932 |
+| + |  | Consommation 2010 | 576 076 791 | 104 982 144 | 3 705 819 | 96 221 | 2 612 |  | 684 863 587 |
+| 03 | Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2010 | 173 965 496 | 25 549 600 |  |  |  | 199 515 096 | 199 515 096 |
+| + |  | Consommation 2010 | 178 747 094 | 19 036 100 | 918 508 | 24 351 | 661 |  | 198 726 714 |
+| 04 | Pilotage territorial des politiques gouvernementales | Prévision LFI 2010 | 411 339 906 | 71 767 570 | 0 |  |  | 483 107 476 | 509 925 476 |
+| + |  | Consommation 2010 | 402 591 655 | 70 170 858 | 3 450 942 | 751 962 | 2 188 |  | 476 967 605 |
+| 05 | Animation du réseau, soutien au service des préfectures et gestion desHauts-Commissariatset représentations de l’Etat à l’Outre-mer | Prévision LFI 2010 | 50 265 996 | 29 098 290 | 45 430 865 |  |  | 124 795 151 | 126 504 951 |
+| + |  | Consommation 2010 | 54 298 043 | 40 782 737 | 33 861 656 | 46 771 |  |  | 128 920 191 |
 | Total des AE prévues en LFI |  |  | 1 437 254 632 | 250 372 957 | 45 430 865 |  |  | 1 733 058 454 | 1 788 124 254 |
 | Total des AE consommées |  |  | 1 438 853 230 | 257 400 564 | 44 031 266 | 952 606 | 6 417 |  | 1 741 175 067 |
 <!-- /tableau -->
@@ -497,16 +497,16 @@ Consommations sur le titre 1 : -69 016
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de la sécurité des | Prévision LFI 2010 | 225 299 577 | 31 267 322 |  |  |  | 256 566 899 | 256 566 899 |
-| + | personnes et des biens | Consommation 2010 | 227 139 647 | 29 518 301 | 2 423 574 | 35 226 | 0 |  | 259 116 748 |
-| 02 | Garantie de l’identité et de la | Prévision LFI 2010 | 576 383 657 | 92 952 782 |  |  |  | 669 336 439 | 695 874 439 |
-| + | nationalité, délivrance de titres | Consommation 2010 | 576 076 791 | 101 507 900 | 3 634 762 | 96 221 | 0 |  | 681 315 674 |
-| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2010 | 173 965 496 | 25 603 728 |  |  |  | 199 569 224 | 199 569 224 |
-| + | collectivités territoriales | Consommation 2010 | 178 747 094 | 19 267 628 | 939 537 | 24 351 | 0 |  | 198 978 610 |
-| 04 | Pilotage territorial des politiques | Prévision LFI 2010 | 411 339 906 | 71 919 790 | 0 |  |  | 483 259 696 | 510 077 696 |
-| + | gouvernementales | Consommation 2010 | 402 591 655 | 79 101 958 | 3 357 868 | 750 146 | 0 |  | 485 801 627 |
-| 05 | Animation du réseau, soutien au | Prévision LFI 2010 | 50 265 996 | 28 798 290 | 45 730 865 |  |  | 124 795 151 | 126 504 151 |
-| + | service des préfectures et gestion desHauts-Commissariatset représentations de l’Etat à l’Outre-mer | Consommation 2010 | 54 298 043 | 38 989 596 | 40 785 686 | 45 200 |  |  | 134 118 525 |
+| 01 | Coordination de la sécurité des personnes et des biens | Prévision LFI 2010 | 225 299 577 | 31 267 322 |  |  |  | 256 566 899 | 256 566 899 |
+| + |  | Consommation 2010 | 227 139 647 | 29 518 301 | 2 423 574 | 35 226 | 0 |  | 259 116 748 |
+| 02 | Garantie de l’identité et de la nationalité, délivrance de titres | Prévision LFI 2010 | 576 383 657 | 92 952 782 |  |  |  | 669 336 439 | 695 874 439 |
+| + |  | Consommation 2010 | 576 076 791 | 101 507 900 | 3 634 762 | 96 221 | 0 |  | 681 315 674 |
+| 03 | Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2010 | 173 965 496 | 25 603 728 |  |  |  | 199 569 224 | 199 569 224 |
+| + |  | Consommation 2010 | 178 747 094 | 19 267 628 | 939 537 | 24 351 | 0 |  | 198 978 610 |
+| 04 | Pilotage territorial des politiques gouvernementales | Prévision LFI 2010 | 411 339 906 | 71 919 790 | 0 |  |  | 483 259 696 | 510 077 696 |
+| + |  | Consommation 2010 | 402 591 655 | 79 101 958 | 3 357 868 | 750 146 | 0 |  | 485 801 627 |
+| 05 | Animation du réseau, soutien au service des préfectures et gestion desHauts-Commissariatset représentations de l’Etat à l’Outre-mer | Prévision LFI 2010 | 50 265 996 | 28 798 290 | 45 730 865 |  |  | 124 795 151 | 126 504 151 |
+| + |  | Consommation 2010 | 54 298 043 | 38 989 596 | 40 785 686 | 45 200 |  |  | 134 118 525 |
 | Total des CP prévus en LFI |  |  | 1 437 254 632 | 250 541 912 | 45 730 865 |  |  | 1 733 527 409 | 1 788 592 409 |
 | Total des CP consommés |  |  | 1 438 853 230 | 268 385 383 | 51 141 427 | 951 144 | 0 |  | 1 759 331 184 |
 <!-- /tableau -->
@@ -1118,17 +1118,16 @@ Le référentiel Qualipref, dont la dernière mise à jour date de 2008, a été
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de la sécurité des | Prévision LFI | 228 851 672 | 27 925 996 | 256 777 668 | 228 851 672 | 23 864 729 | 252 716 401 |
-| + | personnes et des biens | Consommation | 224 040 138 | 22 081 367 | 246 121 505 | 224 040 138 | 22 183 947 | 246 224 085 |
-| 02 | Garantie de l’identité et de la | Prévision LFI | 571 348 712 | 79 854 217 | 677 740 929 | 571 348 712 | 68 989 682 | 666 876 394 |
-| + | nationalité, délivrance de titres | Consommation | 580 552 064 | 93 255 107 | 673 807 171 | 580 552 064 | 97 024 507 | 677 576 571 |
-| 03 | Contrôle de légalité et conseil | Prévision LFI | 171 272 571 | 20 099 600 | 191 372 171 | 171 272 571 | 17 176 523 | 188 449 094 |
-| + | aux collectivités territoriales | Consommation | 175 605 777 | 15 255 365 | 190 861 142 | 175 605 777 | 15 155 620 | 190 761 397 |
-| 04 | Pilotage territorial des politiques | Prévision LFI | 412 770 193 | 56 885 719 | 499 251 177 | 412 770 193 | 48 871 578 | 491 237 036 |
-| + | gouvernementales | Consommation | 405 663 426 | 53 066 165 | 458 729 591 | 405 663 426 | 51 967 398 | 457 630 824 |
-| 05 | Animation du réseau, soutien au | Prévision LFI | 51 689 106 | 59 080 423 | 113 250 824 | 51 689 106 | 58 780 423 | 112 950 824 |
-| + | service des préfectures et gestion des Hauts- | Consommation | 56 200 389 | 66 867 031 | 123 067 420 | 56 200 389 | 84 535 698 | 140 736 087 |
-| + | Commissariats et représentations de l’Etat à l’Outre-mer |  |  |  |  |  |  |  |
+| 01 | Coordination de la sécurité des personnes et des biens | Prévision LFI | 228 851 672 | 27 925 996 | 256 777 668 | 228 851 672 | 23 864 729 | 252 716 401 |
+| + |  | Consommation | 224 040 138 | 22 081 367 | 246 121 505 | 224 040 138 | 22 183 947 | 246 224 085 |
+| 02 | Garantie de l’identité et de la nationalité, délivrance de titres | Prévision LFI | 571 348 712 | 79 854 217 | 677 740 929 | 571 348 712 | 68 989 682 | 666 876 394 |
+| + |  | Consommation | 580 552 064 | 93 255 107 | 673 807 171 | 580 552 064 | 97 024 507 | 677 576 571 |
+| 03 | Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI | 171 272 571 | 20 099 600 | 191 372 171 | 171 272 571 | 17 176 523 | 188 449 094 |
+| + |  | Consommation | 175 605 777 | 15 255 365 | 190 861 142 | 175 605 777 | 15 155 620 | 190 761 397 |
+| 04 | Pilotage territorial des politiques gouvernementales | Prévision LFI | 412 770 193 | 56 885 719 | 499 251 177 | 412 770 193 | 48 871 578 | 491 237 036 |
+| + |  | Consommation | 405 663 426 | 53 066 165 | 458 729 591 | 405 663 426 | 51 967 398 | 457 630 824 |
+| 05 | Animation du réseau, soutien au service des préfectures et gestion des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer | Prévision LFI | 51 689 106 | 59 080 423 | 113 250 824 | 51 689 106 | 58 780 423 | 112 950 824 |
+| + |  | Consommation | 56 200 389 | 66 867 031 | 123 067 420 | 56 200 389 | 84 535 698 | 140 736 087 |
 | Total des crédits prévus en LFI |  |  | 1 435 932 254 | 243 845 955 | 1 738 392 769 | 1 435 932 254 | 217 682 935 | 1 712 229 749 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+22 667 846 | \+96 780 276 | \+119 448 122 | \+22 667 846 | \+66 375 348 | \+89 043 194 |
 | Total des crédits ouverts |  |  | 1 458 600 100 | 340 626 231 | 1 799 226 331 | 1 458 600 100 | 284 058 283 | 1 742 658 383 |
@@ -2524,9 +2523,8 @@ Ainsi, avec ses particularités, le programme « Vie politique, cultuelle et ass
 | + |  | Consommation 2011 |  |  |  | 74 861 323 | 74 861 323 |  |
 | 02 | Organisation des élections | Prévision LFI 2011 | 15 097 700 | 76 127 938 | 4 040 000 | 8 031 000 | 103 296 638 | 103 296 638 |
 | + |  | Consommation 2011 | 5 796 505 | 70 147 739 | -25 564 | 8 962 019 | 84 880 699 |  |
-| 03 | Commission nationale des comptes de campagne et des | Prévision LFI 2011 | 3 122 228 | 1 950 000 |  |  | 5 072 228 | 5 072 228 |
+| 03 | Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2011 | 3 122 228 | 1 950 000 |  |  | 5 072 228 | 5 072 228 |
 | + |  | Consommation 2011 | 2 980 932 | 9 089 663 |  |  | 12 070 595 |  |
-| + | financements politiques |  |  |  |  |  |  |  |
 | 04 | Cultes | Prévision LFI 2011 |  |  | 660 000 | 1 521 100 | 2 181 100 | 2 181 100 |
 | + |  | Consommation 2011 |  | 209 065 | 565 870 | 1 527 910 | 2 302 845 |  |
 | 05 | Vie associative et soutien | Prévision LFI 2011 |  | 50 000 | 125 000 | 82 000 | 257 000 | 257 000 |
@@ -2549,9 +2547,8 @@ Ainsi, avec ses particularités, le programme « Vie politique, cultuelle et ass
 | + |  | Consommation 2011 |  |  |  | 74 861 323 | 74 861 323 |  |
 | 02 | Organisation des élections | Prévision LFI 2011 | 15 097 700 | 76 120 639 | 1 921 000 | 8 031 000 | 101 170 339 | 101 170 339 |
 | + |  | Consommation 2011 | 5 796 505 | 68 179 661 | 2 552 | 9 014 910 | 82 993 628 |  |
-| 03 | Commission nationale des comptes de campagne et des | Prévision LFI 2011 | 3 122 228 | 1 950 000 |  |  | 5 072 228 | 5 072 228 |
+| 03 | Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2011 | 3 122 228 | 1 950 000 |  |  | 5 072 228 | 5 072 228 |
 | + |  | Consommation 2011 | 2 980 932 | 2 247 464 |  |  | 5 228 396 |  |
-| + | financements politiques |  |  |  |  |  |  |  |
 | 04 | Cultes | Prévision LFI 2011 |  |  | 760 000 | 1 521 100 | 2 281 100 | 2 281 100 |
 | + |  | Consommation 2011 |  | 209 065 | 513 581 | 1 527 910 | 2 250 556 |  |
 | 05 | Vie associative et soutien | Prévision LFI 2011 |  | 50 000 | 115 000 | 82 000 | 247 000 | 247 000 |
@@ -2579,9 +2576,8 @@ Ainsi, avec ses particularités, le programme « Vie politique, cultuelle et ass
 | + |  | Consommation 2010 | 310 |  |  | 74 900 046 |  | 74 900 356 |
 | 02 | Organisation des élections | Prévision LFI 2010 | 32 800 000 | 133 769 131 | 1 000 000 | 16 000 000 | 183 569 131 | 183 569 131 |
 | + |  | Consommation 2010 | 19 389 780 | 125 178 758 | 0 | 11 580 449 |  | 156 148 987 |
-| 03 | Commission nationale des comptes de campagne et des | Prévision LFI 2010 | 2 847 535 | 1 900 000 |  |  | 4 747 535 | 4 747 535 |
+| 03 | Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2010 | 2 847 535 | 1 900 000 |  |  | 4 747 535 | 4 747 535 |
 | + |  | Consommation 2010 | 2 407 538 | 1 860 783 | 3 997 |  |  | 4 272 318 |
-| + | financements politiques |  |  |  |  |  |  |  |
 | 04 | Cultes | Prévision LFI 2010 |  |  | 656 470 | 1 519 300 | 2 175 770 | 2 175 770 |
 | + |  | Consommation 2010 |  | 282 445 | 47 596 | 1 332 800 |  | 1 662 841 |
 | 05 | Vie associative et soutien | Prévision LFI 2010 |  | 50 000 |  | 109 000 | 159 000 | 159 000 |
@@ -2601,9 +2597,8 @@ Ainsi, avec ses particularités, le programme « Vie politique, cultuelle et ass
 | + |  | Consommation 2010 | 310 |  |  | 74 900 046 |  | 74 900 356 |
 | 02 | Organisation des élections | Prévision LFI 2010 | 32 800 000 | 134 157 115 | 2 500 000 | 16 000 000 | 185 457 115 | 185 457 115 |
 | + |  | Consommation 2010 | 19 389 780 | 128 619 514 | 71 475 | 15 136 531 |  | 163 217 300 |
-| 03 | Commission nationale des comptes de campagne et des | Prévision LFI 2010 | 2 847 535 | 1 900 000 |  |  | 4 747 535 | 4 747 535 |
+| 03 | Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2010 | 2 847 535 | 1 900 000 |  |  | 4 747 535 | 4 747 535 |
 | + |  | Consommation 2010 | 2 407 538 | 1 642 120 | 3 997 |  |  | 4 053 655 |
-| + | financements politiques |  |  |  |  |  |  |  |
 | 04 | Cultes | Prévision LFI 2010 |  |  | 656 470 | 1 519 300 | 2 175 770 | 2 175 770 |
 | + |  | Consommation 2010 |  | 301 652 | 700 097 | 1 332 800 |  | 2 334 549 |
 | 05 | Vie associative et soutien | Prévision LFI 2010 |  | 50 000 |  | 109 000 | 159 000 | 159 000 |
@@ -2885,9 +2880,8 @@ La reconnaissance d’utilité publique est accordée, par décret en Conseil d�
 | + |  | Consommation |  | 74 861 323 | 74 861 323 |  | 74 861 323 | 74 861 323 |
 | 02 | Organisation des élections | Prévision LFI | 15 097 700 | 88 198 938 | 103 296 638 | 15 097 700 | 86 072 639 | 101 170 339 |
 | + |  | Consommation | 5 796 505 | 79 084 194 | 84 880 699 | 5 796 505 | 77 197 123 | 82 993 628 |
-| 03 | Commission nationale des comptes de campagne et des | Prévision LFI | 3 122 228 | 1 950 000 | 5 072 228 | 3 122 228 | 1 950 000 | 5 072 228 |
+| 03 | Commission nationale des comptes de campagne et des financements politiques | Prévision LFI | 3 122 228 | 1 950 000 | 5 072 228 | 3 122 228 | 1 950 000 | 5 072 228 |
 | + |  | Consommation | 2 980 932 | 9 089 663 | 12 070 595 | 2 980 932 | 2 247 464 | 5 228 396 |
-| + | financements politiques |  |  |  |  |  |  |  |
 | 04 | Cultes | Prévision LFI |  | 2 181 100 | 2 181 100 |  | 2 281 100 | 2 281 100 |
 | + |  | Consommation |  | 2 302 845 | 2 302 845 |  | 2 250 556 | 2 250 556 |
 | 05 | Vie associative et soutien | Prévision LFI |  | 257 000 | 257 000 |  | 247 000 | 247 000 |

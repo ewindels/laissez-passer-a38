@@ -1828,9 +1828,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2018 | 1 177 431 263 | 1 177 431 263 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2018 | 1 177 431 263 | 1 177 431 263 |
 | + | Consommation 2018 | 1 167 908 410 |  |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2018 | 153 348 211 | 153 348 211 |
 | + | Consommation 2018 | 152 000 000 |  |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2018 | 2 138 042 | 2 138 042 |
@@ -1856,9 +1855,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2018 | 1 177 431 263 | 1 177 431 263 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2018 | 1 177 431 263 | 1 177 431 263 |
 | + | Consommation 2018 | 1 167 908 410 |  |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2018 | 153 348 211 | 153 348 211 |
 | + | Consommation 2018 | 152 000 000 |  |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2018 | 2 138 042 | 2 138 042 |
@@ -1886,9 +1884,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2017 | 1 215 715 400 | 1 215 715 400 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2017 | 1 215 715 400 | 1 215 715 400 |
 | + | Consommation 2017 | 1 212 718 133 | 1 212 718 133 |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2017 | 157 537 690 | 157 537 690 |
 | + | Consommation 2017 | 156 500 000 | 156 500 000 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2017 | 2 242 216 | 2 242 216 |
@@ -1908,9 +1905,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2017 | 1 215 715 400 | 1 215 715 400 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2017 | 1 215 715 400 | 1 215 715 400 |
 | + | Consommation 2017 | 1 212 718 133 | 1 212 718 133 |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2017 | 157 537 690 | 157 537 690 |
 | + | Consommation 2017 | 156 500 000 | 156 500 000 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2017 | 2 242 216 | 2 242 216 |
@@ -1990,9 +1986,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI |  | 1 177 431 263 | 1 177 431 263 |  | 1 177 431 263 | 1 177 431 263 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 1 177 431 263 | 1 177 431 263 |  | 1 177 431 263 | 1 177 431 263 |
 | + | Consommation |  | 1 167 908 410 | 1 167 908 410 |  | 1 167 908 410 | 1 167 908 410 |
-| + nationale de sécurité sociale dans les mines |  |  |  |  |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI |  | 153 348 211 | 153 348 211 |  | 153 348 211 | 153 348 211 |
 | + | Consommation |  | 152 000 000 | 152 000 000 |  | 152 000 000 | 152 000 000 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI |  | 2 138 042 | 2 138 042 |  | 2 138 042 | 2 138 042 |

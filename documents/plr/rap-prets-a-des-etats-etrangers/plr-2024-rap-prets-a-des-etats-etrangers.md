@@ -169,22 +169,18 @@ La quatrième section est :
 <!-- tableau id=p009-t239 pages=9 lignes="Prévision LFI|Exécution" -->
 | Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
-| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au | Prévision LFI | 276 842 146 | 1 000 000 000 | 762 002 804 | -485 160 658 |
+| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI | 276 842 146 | 1 000 000 000 | 762 002 804 | -485 160 658 |
 | + | Exécution | 301 679 308 | 413 829 472 | 379 369 835 | -77 690 527 |
-| + développement du commerce extérieur de la France |  |  |  |  |  |
-| 851 - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au | Prévision LFI |  | 1 000 000 000 | 762 002 804 |  |
+| 851 - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI |  | 1 000 000 000 | 762 002 804 |  |
 | + | Exécution |  | 413 829 472 | 379 369 835 |  |
-| + développement du commerce extérieur de la France |  |  |  |  |  |
 | Section : Prêts à des États étrangers pour consolidation de dettes envers la France | Prévision LFI | 59 127 077 | 287 122 390 | 287 122 390 | -227 995 313 |
 | + | Exécution | 66 606 046 | 95 816 220 | 95 816 220 | -29 210 174 |
 | 852 - Prêts à des États étrangers pour consolidation de dettes envers la France | Prévision LFI |  | 287 122 390 | 287 122 390 |  |
 | + | Exécution |  | 95 816 220 | 95 816 220 |  |
-| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans | Prévision LFI | 171 500 000 | 0 | 150 000 000 | \+21 500 000 |
+| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI | 171 500 000 | 0 | 150 000 000 | \+21 500 000 |
 | + | Exécution | 171 500 000 | 0 | 150 000 000 | \+21 500 000 |
-| + des États étrangers |  |  |  |  |  |
-| 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des | Prévision LFI |  | 0 | 150 000 000 |  |
+| 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI |  | 0 | 150 000 000 |  |
 | + | Exécution |  | 0 | 150 000 000 |  |
-| + États étrangers |  |  |  |  |  |
 | › Section : Prêts aux États membres de la zone euro | Prévision LFI |  | 0 | 0 |  |
 | + | Exécution | 1 710 726 741 | 0 | 0 | \+1 710 726 741 |
 | 854 - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro | Prévision LFI |  | 0 | 0 |  |
@@ -317,20 +313,20 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- tableau id=p014-t239 pages=14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 | Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
 | --- | --- | --- | --- | --- | --- |
-| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 1 000 000 000 | 647 512 269 | 762 002 804 |
-| + de biens et de services concourant au développement du commerce extérieur de la France | Consommation | 224 913 850 | 413 829 472 | 387 688 526 | 379 369 835 |
-| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 1 000 000 000 | 647 512 269 | 762 002 804 |
-| + de services concourant au développement du commerce extérieur de la France | Consommation | 224 913 850 | 413 829 472 | 387 688 526 | 379 369 835 |
-| 852 – Prêts à des États étrangers pour consolidation de dettes envers la | Prévision LFI y.c. FdC et AdP | 217 111 952 | 287 122 390 | 217 111 952 | 287 122 390 |
-| + France | Consommation | 3 415 589 | 95 816 220 | 3 415 589 | 95 816 220 |
-| 01 – Prêts résultant de l'exécution d'accords conclus avec les | Prévision LFI y.c. FdC et AdP | 217 111 952 | 287 122 390 | 217 111 952 | 287 122 390 |
-| + gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | Consommation | 3 415 589 | 95 816 220 | 3 415 589 | 95 816 220 |
-| 853 – Prêts à l'Agence française de développement en vue de favoriser | Prévision LFI y.c. FdC et AdP | 0 | 0 | 150 000 000 | 150 000 000 |
-| + le développement économique et social dans des États étrangers | Consommation | 0 | 0 | 150 000 000 | 150 000 000 |
-| 01 – Prêts à l'Agence française de développement en vue de favoriser le | Prévision LFI y.c. FdC et AdP | 0 | 0 | 150 000 000 | 150 000 000 |
-| + développement économique et social dans des États étrangers | Consommation | 0 | 0 | 150 000 000 | 150 000 000 |
-| 854 – Prêts aux États membres de l'Union européenne dont la monnaie | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
-| + est l'euro | Consommation | 0 | 0 | 0 | 0 |
+| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 1 000 000 000 | 647 512 269 | 762 002 804 |
+| + | Consommation | 224 913 850 | 413 829 472 | 387 688 526 | 379 369 835 |
+| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 1 000 000 000 | 647 512 269 | 762 002 804 |
+| + | Consommation | 224 913 850 | 413 829 472 | 387 688 526 | 379 369 835 |
+| 852 – Prêts à des États étrangers pour consolidation de dettes envers la France | Prévision LFI y.c. FdC et AdP | 217 111 952 | 287 122 390 | 217 111 952 | 287 122 390 |
+| + | Consommation | 3 415 589 | 95 816 220 | 3 415 589 | 95 816 220 |
+| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | Prévision LFI y.c. FdC et AdP | 217 111 952 | 287 122 390 | 217 111 952 | 287 122 390 |
+| + | Consommation | 3 415 589 | 95 816 220 | 3 415 589 | 95 816 220 |
+| 853 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI y.c. FdC et AdP | 0 | 0 | 150 000 000 | 150 000 000 |
+| + | Consommation | 0 | 0 | 150 000 000 | 150 000 000 |
+| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI y.c. FdC et AdP | 0 | 0 | 150 000 000 | 150 000 000 |
+| + | Consommation | 0 | 0 | 150 000 000 | 150 000 000 |
+| 854 – Prêts aux États membres de l'Union européenne dont la monnaie est l'euro | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 15 -->

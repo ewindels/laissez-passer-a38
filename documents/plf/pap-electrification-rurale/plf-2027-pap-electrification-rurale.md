@@ -180,9 +180,9 @@ L’objectif pour 2026 était fixé à 0,85 année mais paraît déjà délicat 
 | 793 - Électrification rurale | 2027 |  | 355 300 000 | 355 300 000 |  |
 | + | 2028 |  | 355 300 000 | 355 300 000 |  |
 | + | 2029 |  | 355 300 000 | 355 300 000 |  |
-| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou | 2027 |  | 3 000 000 | 3 000 000 |  |
+| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | 2027 |  | 3 000 000 | 3 000 000 |  |
 | + | 2028 |  | 3 000 000 | 3 000 000 |  |
-| + de production de proximité dans les zones non interconnectées | 2029 |  | 3 000 000 | 3 000 000 |  |
+| + | 2029 |  | 3 000 000 | 3 000 000 |  |
 | Total | 2027 | 391 460 589 | 358 300 000 | 358 300 000 | \+33 160 589 |
 | + | 2028 | 398 311 149 | 358 300 000 | 358 300 000 | \+40 011 149 |
 | + | 2029 | 405 281 594 | 358 300 000 | 358 300 000 | \+46 981 594 |
@@ -235,9 +235,8 @@ Compte tenu des prévisions d’inflation, le niveau des recettes anticipées du
 | + | PLF 2027 | 30 000 000 | \+172,73 % |  | 30 000 000 | \+172,73 % |  |
 | 11 – Sécurisation de fils nus | LFI 2026 | 90 000 000 |  |  | 90 000 000 |  |  |
 | + | PLF 2027 | 62 000 000 | -31,11 % |  | 62 000 000 | -31,11 % |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | LFI 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | PLF 2027 | 3 000 000 |  |  | 3 000 000 |  |  |
-| + énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |  |
 | 02 – Sites isolés | LFI 2026 | 500 000 |  |  | 500 000 |  |  |
 | + | PLF 2027 | 400 000 | -20,00 % |  | 400 000 | -20,00 % |  |
 | 03 – Installations de proximité en zone non interconnectée | LFI 2026 | 500 000 |  |  | 500 000 |  |  |
@@ -272,9 +271,9 @@ Compte tenu des prévisions d’inflation, le niveau des recettes anticipées du
 | + | PLF 2027 | 354 600 000 |  |  | 354 600 000 |  |  |
 | + | Prévision indicative 2028 | 354 600 000 |  |  | 354 600 000 |  |  |
 | + | Prévision indicative 2029 | 354 600 000 |  |  | 354 600 000 |  |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | LFI 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | PLF 2027 | 3 000 000 |  |  | 3 000 000 |  |  |
-| + énergies renouvelables ou de production de proximité dans les zones non interconnectées | Prévision indicative 2028 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | Prévision indicative 2028 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | Prévision indicative 2029 | 3 000 000 |  |  | 3 000 000 |  |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | PLF 2027 | 3 000 000 |  |  | 3 000 000 |  |  |

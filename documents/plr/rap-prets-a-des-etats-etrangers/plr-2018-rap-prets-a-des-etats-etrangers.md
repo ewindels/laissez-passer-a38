@@ -157,9 +157,8 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 <!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
 | Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
-| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la | Prévision LFI | 289 516 099 | 800 000 000 | 353 100 000 | -63 583 901 |
+| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI | 289 516 099 | 800 000 000 | 353 100 000 | -63 583 901 |
 | + | Exécution | 289 410 297 | 120 072 550 | 208 220 638 | \+81 189 659 |
-| + France |  |  |  |  |  |
 | Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI |  | 800 000 000 | 353 100 000 |  |
 | + | Exécution |  | 120 072 550 | 208 220 638 |  |
 | Section : Prêts à des États étrangers pour consolidation de dettes envers la |  | 98 103 747 | 268 450 000 | 268 450 000 | -170 346 253 |

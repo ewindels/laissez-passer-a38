@@ -2856,27 +2856,22 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | Compte de résultat 2018 (1) | 0 | 0 | 0 |  |  |  |  | 0 | 0 |
 | D - Activités annexes - gestion des appels à projet recherche | Budget initial 2018 | 129 | 392 | 393 |  |  | 85 | 85 | 606 | 607 |
 | + | Compte de résultat 2018 (1) | 65 | 0 | 0 |  |  |  |  | 65 | 65 |
-| E - Activités annexes - organisation commerciale des espaces pour | Budget initial 2018 | 194 | 728 | 730 |  |  |  |  | 922 | 924 |
+| E - Activités annexes - organisation commerciale des espaces pour l'extérieur | Budget initial 2018 | 194 | 728 | 730 |  |  |  |  | 922 | 924 |
 | + | Compte de résultat 2018 (1) | 293 | 700 | 658 |  |  | 216 | 21 | 1 209 | 972 |
-| + l'extérieur |  |  |  |  |  |  |  |  |  |  |
 | F - Activités annexes - soins pour le patient extérieur | Budget initial 2018 | 1 359 | 353 | 354 |  |  | 344 | 344 | 2 056 | 2 057 |
 | + | Compte de résultat 2018 (1) | 1 081 | 175 | 180 |  |  | 183 | 106 | 1 439 | 1 367 |
 | G - Assurer la formation et la préparation du sportif de haut niveau | Budget initial 2018 | 5 758 | 578 | 1 580 |  |  | 227 | 227 | 6 563 | 7 565 |
 | + | Compte de résultat 2018 (1) | 3 799 | 7 173 | 6 249 |  |  | 2 402 | 1 898 | 13 374 | 11 946 |
 | H - Concours à des programmes de recherche | Budget initial 2018 | 2 641 | 397 | 398 |  |  | 201 | 201 | 3 239 | 3 240 |
 | + | Compte de résultat 2018 (1) | 2 734 | 889 | 903 |  |  | 98 | 155 | 3 721 | 3 792 |
-| I - Favoriser la mise en commun de ressources et d'activités au sein d'un | Budget initial 2018 | 324 | 267 | 267 |  |  |  |  | 591 | 591 |
+| I - Favoriser la mise en commun de ressources et d'activités au sein d'un réseau national | Budget initial 2018 | 324 | 267 | 267 |  |  |  |  | 591 | 591 |
 | + | Compte de résultat 2018 (1) | 192 | 153 | 136 |  |  |  |  | 345 | 328 |
-| + réseau national |  |  |  |  |  |  |  |  |  |  |
-| J - Mener des actions en matière de relations internationales et de | Budget initial 2018 | 259 | 231 | 232 |  |  |  |  | 490 | 491 |
+| J - Mener des actions en matière de relations internationales et de coopération | Budget initial 2018 | 259 | 231 | 232 |  |  |  |  | 490 | 491 |
 | + | Compte de résultat 2018 (1) | 206 | 220 | 217 |  |  |  |  | 426 | 423 |
-| + coopération |  |  |  |  |  |  |  |  |  |  |
-| K - Participer aux formations initiales et continues des acteurs du développement | Budget initial 2018 | 2 498 | 672 | 674 |  |  |  |  | 3 170 | 3 172 |
+| K - Participer aux formations initiales et continues des acteurs du développement du sport | Budget initial 2018 | 2 498 | 672 | 674 |  |  |  |  | 3 170 | 3 172 |
 | + | Compte de résultat 2018 (1) | 2 490 | 655 | 533 |  |  | 12 | 29 | 3 157 | 3 052 |
-| + du sport |  |  |  |  |  |  |  |  |  |  |
-| L - Produire et diffuser des connaissances et valoriser ses | Budget initial 2018 | 1 528 | 392 | 393 |  |  | 85 | 85 | 2 005 | 2 006 |
+| L - Produire et diffuser des connaissances et valoriser ses ressources documentaires | Budget initial 2018 | 1 528 | 392 | 393 |  |  | 85 | 85 | 2 005 | 2 006 |
 | + | Compte de résultat 2018 (1) | 714 | 104 | 74 |  |  | 363 | 127 | 1 181 | 915 |
-| + ressources documentaires |  |  |  |  |  |  |  |  |  |  |
 | M - Fonctions support | Budget initial 2018 | 3 663 | 6 777 | 7 763 |  |  | 3 229 | 3 832 | 13 669 | 15 258 |
 | + | Compte de résultat 2018 (1) | 4 914 | 3 157 | 2 721 |  |  | 990 | 832 | 9 061 | 8 467 |
 | N - Fonctions support management | Budget initial 2018 | 628 | 1 038 | 1 040 |  |  |  |  | 1 666 | 1 668 |

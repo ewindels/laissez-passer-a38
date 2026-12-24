@@ -808,9 +808,8 @@ Les valeurs cibles fixées pour le « taux de préfectures labellisées sur le 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2019 | 173 059 116 |  |  |  |  | 173 059 116 | 173 059 116 |
 | + | Consommation 2019 | 222 488 722 |  |  |  |  | 222 488 722 |  |
-| 02 – Réglementation générale, garantie de l'identité et de la | Prévision LFI 2019 | 653 260 054 | 9 830 178 |  |  |  | 663 090 232 | 715 440 232 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2019 | 653 260 054 | 9 830 178 |  |  |  | 663 090 232 | 715 440 232 |
 | + | Consommation 2019 | 635 923 835 | 21 257 950 |  | -379 | 32 510 876 | 689 692 283 |  |
-| + nationalité et délivrance des titres |  |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2019 | 153 361 297 |  |  |  |  | 153 361 297 | 153 361 297 |
 | + | Consommation 2019 | 176 549 953 | 1 667 |  |  |  | 176 551 619 |  |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2019 | 501 636 932 | 8 752 263 |  | 3 075 115 |  | 513 464 310 | 514 479 310 |
@@ -833,9 +832,8 @@ Les valeurs cibles fixées pour le « taux de préfectures labellisées sur le 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2019 | 173 059 116 |  |  |  |  | 173 059 116 | 173 059 116 |
 | + | Consommation 2019 | 222 488 722 |  |  |  |  | 222 488 722 |  |
-| 02 – Réglementation générale, garantie de l'identité et de la | Prévision LFI 2019 | 653 260 054 | 9 830 178 |  |  |  | 663 090 232 | 715 440 232 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2019 | 653 260 054 | 9 830 178 |  |  |  | 663 090 232 | 715 440 232 |
 | + | Consommation 2019 | 635 923 835 | 17 232 178 |  | 24 213 | 32 510 876 | 685 691 102 |  |
-| + nationalité et délivrance des titres |  |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2019 | 153 361 297 |  |  |  |  | 153 361 297 | 153 361 297 |
 | + | Consommation 2019 | 176 549 953 | 1 667 |  |  |  | 176 551 619 |  |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2019 | 501 636 932 | 8 755 403 |  | 3 075 115 |  | 513 467 450 | 514 482 450 |
@@ -863,9 +861,8 @@ Les valeurs cibles fixées pour le « taux de préfectures labellisées sur le 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2018 | 172 839 680 |  |  |  | 172 839 680 | 172 839 680 |
 | + | Consommation 2018 | 231 466 311 | 2 |  |  |  | 231 466 313 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance | Prévision LFI 2018 | 678 562 809 | 9 940 177 |  |  | 688 502 986 | 733 502 986 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2018 | 678 562 809 | 9 940 177 |  |  | 688 502 986 | 733 502 986 |
 | + | Consommation 2018 | 561 549 103 | 22 155 292 | 7 335 | 30 372 387 |  | 614 084 117 |
-| + des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2018 | 153 662 865 |  |  |  | 153 662 865 | 153 662 865 |
 | + | Consommation 2018 | 171 680 112 | 5 619 |  |  |  | 171 685 731 |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2018 | 503 274 897 | 8 764 677 | 3 075 115 |  | 515 114 689 | 516 629 689 |
@@ -885,9 +882,8 @@ Les valeurs cibles fixées pour le « taux de préfectures labellisées sur le 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2018 | 172 839 680 |  |  |  | 172 839 680 | 172 839 680 |
 | + | Consommation 2018 | 231 466 311 | 2 |  |  |  | 231 466 313 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance | Prévision LFI 2018 | 678 562 809 | 9 940 177 |  |  | 688 502 986 | 733 502 986 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2018 | 678 562 809 | 9 940 177 |  |  | 688 502 986 | 733 502 986 |
 | + | Consommation 2018 | 561 549 103 | 21 571 556 | 7 204 | 30 372 387 |  | 613 500 250 |
-| + des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2018 | 153 662 865 |  |  |  | 153 662 865 | 153 662 865 |
 | + | Consommation 2018 | 171 680 112 | 5 619 |  |  |  | 171 685 731 |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2018 | 503 274 897 | 8 755 403 | 3 075 115 |  | 515 105 415 | 516 620 415 |
@@ -1116,9 +1112,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI | 173 059 116 |  | 173 059 116 | 173 059 116 |  | 173 059 116 |
 | + | Consommation | 222 488 722 |  | 222 488 722 | 222 488 722 |  | 222 488 722 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance | Prévision LFI | 653 260 054 | 9 830 178 | 715 440 232 | 653 260 054 | 9 830 178 | 715 440 232 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI | 653 260 054 | 9 830 178 | 715 440 232 | 653 260 054 | 9 830 178 | 715 440 232 |
 | + | Consommation | 635 923 835 | 53 768 448 | 689 692 283 | 635 923 835 | 49 767 267 | 685 691 102 |
-| + des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI | 153 361 297 |  | 153 361 297 | 153 361 297 |  | 153 361 297 |
 | + | Consommation | 176 549 953 | 1 667 | 176 551 619 | 176 549 953 | 1 667 | 176 551 619 |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI | 501 636 932 | 11 827 378 | 514 479 310 | 501 636 932 | 11 830 518 | 514 482 450 |
@@ -2454,9 +2449,8 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 0 | 8 594 | 3 255 | 0 | 0 | 546 | 247 | 9 141 | 3 502 |
 | Carte nationale d'identité | Budget initial | 0 | 19 000 | 19 000 | 0 | 0 | 3 100 | 2 100 | 22 100 | 21 100 |
 | + | Compte financier * | 0 | 17 217 | 17 000 | 0 | 0 | 736 | 653 | 17 953 | 17 653 |
-| Certificat d'immatriculation des | Budget initial | 0 | 61 308 | 63 407 | 0 | 0 | 8 719 | 7 438 | 70 027 | 70 845 |
+| Certificat d'immatriculation des véhicules | Budget initial | 0 | 61 308 | 63 407 | 0 | 0 | 8 719 | 7 438 | 70 027 | 70 845 |
 | + | Compte financier * | 0 | 64 265 | 63 066 | 0 | 0 | 5 815 | 6 020 | 70 080 | 69 085 |
-| + véhicules |  |  |  |  |  |  |  |  |  |  |
 | Innovation | Budget initial | 0 | 1 169 | 1 205 | 0 | 0 | 452 | 217 | 1 621 | 1 422 |
 | + | Compte financier * | 0 | 1 425 | 1 146 | 0 | 0 | 640 | 388 | 2 065 | 1 534 |
 | Masse salariale | Budget initial | 7 700 | 0 | 0 | 0 | 0 | 0 | 0 | 7 700 | 7 700 |
@@ -2465,9 +2459,8 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 0 | 67 213 | 71 989 | 0 | 0 | 6 562 | 4 638 | 73 775 | 76 627 |
 | Permis de conduire | Budget initial | 0 | 24 964 | 26 791 | 0 | 0 | 590 | 441 | 25 554 | 27 232 |
 | + | Compte financier * | 0 | 28 763 | 28 409 | 0 | 0 | 731 | 401 | 29 494 | 28 810 |
-| Permis de conduire des bateaux de plaisance à | Budget initial | 0 | 372 | 372 | 0 | 0 | 0 | 0 | 372 | 372 |
+| Permis de conduire des bateaux de plaisance à moteur | Budget initial | 0 | 372 | 372 | 0 | 0 | 0 | 0 | 372 | 372 |
 | + | Compte financier * | 0 | 437 | 389 | 0 | 0 | 0 | 0 | 437 | 389 |
-| + moteur |  |  |  |  |  |  |  |  |  |  |
 | Relation Usagers | Budget initial | 0 | 3 824 | 9 862 | 0 | 0 | 2 090 | 1 590 | 5 914 | 11 452 |
 | + | Compte financier * | 0 | 10 475 | 11 559 | 0 | 0 | 1 886 | 194 | 12 361 | 11 752 |
 | Services de confiance | Budget initial | 0 | 1 168 | 1 993 | 0 | 0 | 220 | 431 | 1 388 | 2 424 |

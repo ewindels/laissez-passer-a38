@@ -2538,10 +2538,10 @@ Le taux de satisfaction à un an et cinq ans (après la fin des études) des ét
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Niveau et qualité de l’offre de | Prévision LFI |  | 72 004 058 | 72 004 058 |  | 71 990 429 | 71 990 429 |
-| + | soins | Consommation |  | 77 881 988 | 77 881 988 |  | 78 817 734 | 78 817 734 |
-| 03 | Modernisation du système de | Prévision LFI |  | 42 091 920 | 42 091 920 |  | 40 270 549 | 40 270 549 |
-| + | soins | Consommation |  | 32 569 938 | 32 569 938 |  | 31 499 247 | 31 499 247 |
+| 01 | Niveau et qualité de l’offre de soins | Prévision LFI |  | 72 004 058 | 72 004 058 |  | 71 990 429 | 71 990 429 |
+| + |  | Consommation |  | 77 881 988 | 77 881 988 |  | 78 817 734 | 78 817 734 |
+| 03 | Modernisation du système de soins | Prévision LFI |  | 42 091 920 | 42 091 920 |  | 40 270 549 | 40 270 549 |
+| + |  | Consommation |  | 32 569 938 | 32 569 938 |  | 31 499 247 | 31 499 247 |
 | Total des crédits prévus en LFI |  |  |  | 114 095 978 | 114 095 978 |  | 112 260 978 | 112 260 978 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | 0 | 0 | 0 | \+3 116 469 | \+3 116 469 |
 | Total des crédits ouverts |  |  | 0 | 114 095 978 | 114 095 978 | 0 | 115 377 447 | 115 377 447 |
@@ -3269,12 +3269,10 @@ Dans le cadre de la loi de prévention de la délinquance, la MILDT s’est part
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des volets préventif, sanitaire et | Prévision LFI 2008 | 7 571 900 |  | 16 717 231 | 24 289 131 | 26 289 131 |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | Prévision LFI 2008 | 7 571 900 |  | 16 717 231 | 24 289 131 | 26 289 131 |
 | + |  | Consommation 2008 | 6 494 450 | 3 346 346 | 15 202 270 | 25 043 066 |  |
-| + | répressif |  |  |  |  |  |  |
-| 02 | Expérimentation de nouveaux dispositifs partenariaux de | Prévision LFI 2008 |  |  | 500 000 | 500 000 | 500 000 |
+| 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi | Prévision LFI 2008 |  |  | 500 000 | 500 000 | 500 000 |
 | + |  | Consommation 2008 |  |  | 1 469 271 | 1 469 271 |  |
-| + | prévention, de prise en charge et d’application de la loi |  |  |  |  |  |  |
 | 03 | Coopération internationale | Prévision LFI 2008 |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
 | + |  | Consommation 2008 | 1 131 |  | 863 040 | 864 171 |  |
 | Total des AE prévues en LFI |  |  | 7 571 900 |  | 18 717 231 | 26 289 131 | 28 289 131 |
@@ -3291,12 +3289,10 @@ Dans le cadre de la loi de prévention de la délinquance, la MILDT s’est part
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des volets préventif, sanitaire et | Prévision LFI 2008 | 7 571 900 |  | 16 717 231 | 24 289 131 | 26 289 131 |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | Prévision LFI 2008 | 7 571 900 |  | 16 717 231 | 24 289 131 | 26 289 131 |
 | + |  | Consommation 2008 | 6 676 204 | 2 280 414 | 15 032 405 | 23 989 023 |  |
-| + | répressif |  |  |  |  |  |  |
-| 02 | Expérimentation de nouveaux dispositifs partenariaux de | Prévision LFI 2008 |  |  | 500 000 | 500 000 | 500 000 |
+| 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi | Prévision LFI 2008 |  |  | 500 000 | 500 000 | 500 000 |
 | + |  | Consommation 2008 |  |  | 1 469 289 | 1 469 289 |  |
-| + | prévention, de prise en charge et d’application de la loi |  |  |  |  |  |  |
 | 03 | Coopération internationale | Prévision LFI 2008 |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
 | + |  | Consommation 2008 | 59 105 |  | 1 063 009 | 1 122 114 |  |
 | Total des CP prévus en LFI |  |  | 7 571 900 |  | 18 717 231 | 26 289 131 | 28 289 131 |
@@ -3318,12 +3314,10 @@ Dans le cadre de la loi de prévention de la délinquance, la MILDT s’est part
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des volets préventif, sanitaire et | Prévision LFI 2007 | 12 851 432 |  | 18 866 247 | 31 717 679 | 33 217 679 |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | Prévision LFI 2007 | 12 851 432 |  | 18 866 247 | 31 717 679 | 33 217 679 |
 | + |  | Consommation 2007 | 11 406 580 | 1 199 265 | 16 925 408 |  | 29 531 253 |
-| + | répressif |  |  |  |  |  |  |
-| 02 | Expérimentation de nouveaux dispositifs partenariaux de | Prévision LFI 2007 |  |  | 3 048 568 | 3 048 568 | 3 048 568 |
+| 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi | Prévision LFI 2007 |  |  | 3 048 568 | 3 048 568 | 3 048 568 |
 | + |  | Consommation 2007 |  |  | 2 804 901 |  | 2 804 901 |
-| + | prévention, de prise en charge et d’application de la loi |  |  |  |  |  |  |
 | 03 | Coopération internationale | Prévision LFI 2007 |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
 | + |  | Consommation 2007 | 115 547 | 42 000 | 1 016 515 |  | 1 174 062 |
 | Total des AE prévues en LFI |  |  | 12 851 432 |  | 23 414 815 | 36 266 247 | 37 766 247 |
@@ -3337,12 +3331,10 @@ Dans le cadre de la loi de prévention de la délinquance, la MILDT s’est part
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des volets préventif, sanitaire et | Prévision LFI 2007 | 12 851 432 |  | 18 866 247 | 31 717 679 | 33 217 679 |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | Prévision LFI 2007 | 12 851 432 |  | 18 866 247 | 31 717 679 | 33 217 679 |
 | + |  | Consommation 2007 | 10 992 413 | 1 179 893 | 16 715 625 |  | 28 887 931 |
-| + | répressif |  |  |  |  |  |  |
-| 02 | Expérimentation de nouveaux dispositifs partenariaux de | Prévision LFI 2007 |  |  | 3 048 568 | 3 048 568 | 3 048 568 |
+| 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi | Prévision LFI 2007 |  |  | 3 048 568 | 3 048 568 | 3 048 568 |
 | + |  | Consommation 2007 |  |  | 3 183 982 |  | 3 183 982 |
-| + | prévention, de prise en charge et d’application de la loi |  |  |  |  |  |  |
 | 03 | Coopération internationale | Prévision LFI 2007 |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
 | + |  | Consommation 2007 | 58 699 | 41 886 | 855 015 |  | 955 600 |
 | Total des CP prévus en LFI |  |  | 12 851 432 |  | 23 414 815 | 36 266 247 | 37 766 247 |
@@ -3661,12 +3653,10 @@ En 2008, le projet concernant la mise en place d’un centre d’analyse et d’
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des volets préventif, sanitaire et | Prévision LFI |  | 24 289 131 | 26 289 131 |  | 24 289 131 | 26 289 131 |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | Prévision LFI |  | 24 289 131 | 26 289 131 |  | 24 289 131 | 26 289 131 |
 | + |  | Consommation |  | 25 043 066 | 25 043 066 |  | 23 989 023 | 23 989 023 |
-| + | répressif |  |  |  |  |  |  |  |
-| 02 | Expérimentation de nouveaux dispositifs partenariaux de | Prévision LFI |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi | Prévision LFI |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
 | + |  | Consommation |  | 1 469 271 | 1 469 271 |  | 1 469 289 | 1 469 289 |
-| + | prévention, de prise en charge et d’application de la loi |  |  |  |  |  |  |  |
 | 03 | Coopération internationale | Prévision LFI |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
 | + |  | Consommation |  | 864 171 | 864 171 |  | 1 122 114 | 1 122 114 |
 | Total des crédits prévus en LFI |  |  |  | 26 289 131 | 28 289 131 |  | 26 289 131 | 28 289 131 |

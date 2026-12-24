@@ -483,10 +483,10 @@ PARIS - BRIANÇON 83,0 %
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Contribution à l’exploitation des | Prévision LFI 2018 |  | 300 400 000 | 300 400 000 | 300 400 000 |
-| + services nationaux de transport conventionnés | Consommation 2018 |  | 576 100 000 | 576 100 000 |  |
-| 02 – Frais d'enquêtes, d'études et de | Prévision LFI 2018 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-| + conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Consommation 2018 | 304 527 |  | 304 527 |  |
+| 01 – Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2018 |  | 300 400 000 | 300 400 000 | 300 400 000 |
+| + | Consommation 2018 |  | 576 100 000 | 576 100 000 |  |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Prévision LFI 2018 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| + | Consommation 2018 | 304 527 |  | 304 527 |  |
 | Total des AE prévues en LFI |  | 1 500 000 | 300 400 000 | 301 900 000 | 301 900 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+275 547 625 |  | \+275 547 625 |  |
@@ -501,10 +501,10 @@ PARIS - BRIANÇON 83,0 %
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Contribution à l’exploitation des | Prévision LFI 2018 |  | 300 400 000 | 300 400 000 | 300 400 000 |
-| + services nationaux de transport conventionnés | Consommation 2018 |  | 545 250 000 | 545 250 000 |  |
-| 02 – Frais d'enquêtes, d'études et de | Prévision LFI 2018 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-| + conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Consommation 2018 | 132 823 |  | 132 823 |  |
+| 01 – Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2018 |  | 300 400 000 | 300 400 000 | 300 400 000 |
+| + | Consommation 2018 |  | 545 250 000 | 545 250 000 |  |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Prévision LFI 2018 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| + | Consommation 2018 | 132 823 |  | 132 823 |  |
 | Total des CP prévus en LFI |  | 1 500 000 | 300 400 000 | 301 900 000 | 301 900 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+276 056 010 |  | \+276 056 010 |  |
@@ -524,10 +524,10 @@ PARIS - BRIANÇON 83,0 %
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Contribution à l’exploitation des | Prévision LFI 2017 |  | 257 000 000 | 257 000 000 | 257 000 000 |
-| + services nationaux de transport conventionnés | Consommation 2017 |  | 300 000 000 |  | 300 000 000 |
-| 02 – Frais d'enquêtes, d'études et de | Prévision LFI 2017 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Consommation 2017 | 755 908 |  |  | 755 908 |
+| 01 – Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2017 |  | 257 000 000 | 257 000 000 | 257 000 000 |
+| + | Consommation 2017 |  | 300 000 000 |  | 300 000 000 |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Prévision LFI 2017 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation 2017 | 755 908 |  |  | 755 908 |
 | Total des AE prévues en LFI |  | 1 000 000 | 257 000 000 | 258 000 000 | 258 000 000 |
 | Total des AE consommées |  | 755 908 | 300 000 000 |  | 300 755 908 |
 <!-- /tableau -->
@@ -539,10 +539,10 @@ PARIS - BRIANÇON 83,0 %
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Contribution à l’exploitation des | Prévision LFI 2017 |  | 257 000 000 | 257 000 000 | 257 000 000 |
-| + services nationaux de transport conventionnés | Consommation 2017 |  | 300 000 000 |  | 300 000 000 |
-| 02 – Frais d'enquêtes, d'études et de | Prévision LFI 2017 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Consommation 2017 | 638 278 |  |  | 638 278 |
+| 01 – Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2017 |  | 257 000 000 | 257 000 000 | 257 000 000 |
+| + | Consommation 2017 |  | 300 000 000 |  | 300 000 000 |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Prévision LFI 2017 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation 2017 | 638 278 |  |  | 638 278 |
 | Total des CP prévus en LFI |  | 1 000 000 | 257 000 000 | 258 000 000 | 258 000 000 |
 | Total des CP consommés |  | 638 278 | 300 000 000 |  | 300 638 278 |
 <!-- /tableau -->
@@ -617,10 +617,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Contribution à l’exploitation des | Prévision LFI |  | 300 400 000 | 300 400 000 |  | 300 400 000 | 300 400 000 |
-| + services nationaux de transport conventionnés | Consommation |  | 576 100 000 | 576 100 000 |  | 545 250 000 | 545 250 000 |
-| 02 – Frais d'enquêtes, d'études et de | Prévision LFI |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-| + conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Consommation |  | 304 527 | 304 527 |  | 132 823 | 132 823 |
+| 01 – Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI |  | 300 400 000 | 300 400 000 |  | 300 400 000 | 300 400 000 |
+| + | Consommation |  | 576 100 000 | 576 100 000 |  | 545 250 000 | 545 250 000 |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Prévision LFI |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| + | Consommation |  | 304 527 | 304 527 |  | 132 823 | 132 823 |
 | Total des crédits prévus en LFI |  |  | 301 900 000 | 301 900 000 |  | 301 900 000 | 301 900 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+275 547 625 | \+275 547 625 | 0 | \+276 056 010 | \+276 056 010 |
 | Total des crédits ouverts |  | 0 | 577 447 625 | 577 447 625 | 0 | 577 956 010 | 577 956 010 |

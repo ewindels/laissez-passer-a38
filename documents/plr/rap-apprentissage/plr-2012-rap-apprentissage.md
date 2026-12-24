@@ -646,10 +646,10 @@ Le cofinancement du conseil régional doit intervenir à parité avec le finance
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Contrats d’objectifs et de moyens | Prévision LFI 2012 | 355 000 000 | 355 000 000 |
-| + | pour le développement et la modernisation de l’apprentissage | Consommation 2012 | 345 311 179 |  |
-| 02 | Modernisation de l’apprentissage | Prévision LFI 2012 | 5 000 000 | 5 000 000 |
-| + | dans les CFA à recrutement national | Consommation 2012 | 2 885 700 |  |
+| 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | Prévision LFI 2012 | 355 000 000 | 355 000 000 |
+| + |  | Consommation 2012 | 345 311 179 |  |
+| 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | Prévision LFI 2012 | 5 000 000 | 5 000 000 |
+| + |  | Consommation 2012 | 2 885 700 |  |
 | Total des AE prévues en LFI |  |  | 360 000 000 | 360 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+113 317 000 |  |
@@ -664,10 +664,10 @@ Le cofinancement du conseil régional doit intervenir à parité avec le finance
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Contrats d’objectifs et de moyens | Prévision LFI 2012 | 355 000 000 | 355 000 000 |
-| + | pour le développement et la modernisation de l’apprentissage | Consommation 2012 | 351 811 179 |  |
-| 02 | Modernisation de l’apprentissage | Prévision LFI 2012 | 5 000 000 | 5 000 000 |
-| + | dans les CFA à recrutement national | Consommation 2012 | 1 466 500 |  |
+| 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | Prévision LFI 2012 | 355 000 000 | 355 000 000 |
+| + |  | Consommation 2012 | 351 811 179 |  |
+| 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | Prévision LFI 2012 | 5 000 000 | 5 000 000 |
+| + |  | Consommation 2012 | 1 466 500 |  |
 | Total des CP prévus en LFI |  |  | 360 000 000 | 360 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+120 817 000 |  |
@@ -768,10 +768,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contrats d’objectifs et de | Prévision LFI |  | 355 000 000 | 355 000 000 |  | 355 000 000 | 355 000 000 |
-| + | moyens pour le développement et la modernisation de l’apprentissage | Consommation |  | 345 311 179 | 345 311 179 |  | 351 811 179 | 351 811 179 |
-| 02 | Modernisation de | Prévision LFI |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
-| + | l’apprentissage dans les CFA à recrutement national | Consommation |  | 2 885 700 | 2 885 700 |  | 1 466 500 | 1 466 500 |
+| 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | Prévision LFI |  | 355 000 000 | 355 000 000 |  | 355 000 000 | 355 000 000 |
+| + |  | Consommation |  | 345 311 179 | 345 311 179 |  | 351 811 179 | 351 811 179 |
+| 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | Prévision LFI |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
+| + |  | Consommation |  | 2 885 700 | 2 885 700 |  | 1 466 500 | 1 466 500 |
 | Total des crédits prévus en LFI |  |  |  | 360 000 000 | 360 000 000 |  | 360 000 000 | 360 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+113 317 000 | \+113 317 000 | 0 | \+120 817 000 | \+120 817 000 |
 | Total des crédits ouverts |  |  | 0 | 473 317 000 | 473 317 000 | 0 | 480 817 000 | 480 817 000 |

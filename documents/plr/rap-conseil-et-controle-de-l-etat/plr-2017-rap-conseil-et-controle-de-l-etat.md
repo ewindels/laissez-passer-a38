@@ -1008,9 +1008,8 @@ Les résultats 2017 dépassent les objectifs fixés. L’activité des sections 
 | + | Consommation 2016 | 155 915 873 | 25 238 |  |  |  | 155 941 111 |
 | 04 – Fonction consultative | Prévision LFI 2016 | 11 251 331 |  |  |  | 11 251 331 | 11 251 331 |
 | + | Consommation 2016 | 14 019 794 |  |  |  |  | 14 019 794 |
-| 05 – Fonction études, expertise et services rendus aux administrations de l'État et | Prévision LFI 2016 | 16 206 027 |  |  |  | 16 206 027 | 16 206 027 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI 2016 | 16 206 027 |  |  |  | 16 206 027 | 16 206 027 |
 | + | Consommation 2016 | 8 413 081 |  |  |  |  | 8 413 081 |
-| + des collectivités |  |  |  |  |  |  |  |
 | 06 – Soutien | Prévision LFI 2016 | 38 455 910 | 67 386 841 | 8 529 785 | 250 000 | 114 622 536 | 114 972 536 |
 | + | Consommation 2016 | 36 091 800 | 50 129 209 | 5 202 994 |  |  | 91 424 003 |
 | 07 – Cour nationale du droit d'asile | Prévision LFI 2016 | 23 715 608 |  |  |  | 23 715 608 | 23 715 608 |
@@ -1034,9 +1033,8 @@ Les résultats 2017 dépassent les objectifs fixés. L’activité des sections 
 | + | Consommation 2016 | 155 915 873 | 24 833 |  |  |  | 155 940 706 |
 | 04 – Fonction consultative | Prévision LFI 2016 | 11 251 331 |  |  |  | 11 251 331 | 11 251 331 |
 | + | Consommation 2016 | 14 019 794 |  |  |  |  | 14 019 794 |
-| 05 – Fonction études, expertise et services rendus aux administrations de l'État et | Prévision LFI 2016 | 16 206 027 |  |  |  | 16 206 027 | 16 206 027 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI 2016 | 16 206 027 |  |  |  | 16 206 027 | 16 206 027 |
 | + | Consommation 2016 | 8 413 081 |  |  |  |  | 8 413 081 |
-| + des collectivités |  |  |  |  |  |  |  |
 | 06 – Soutien | Prévision LFI 2016 | 38 455 910 | 57 052 152 | 6 779 785 | 250 000 | 102 537 847 | 102 887 847 |
 | + | Consommation 2016 | 36 091 800 | 59 030 696 | 5 406 814 |  |  | 100 529 310 |
 | 07 – Cour nationale du droit d'asile | Prévision LFI 2016 | 23 715 608 |  |  |  | 23 715 608 | 23 715 608 |
@@ -1186,9 +1184,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Tribunaux administratifs |  | 156 312 213 | 5 610 | 156 317 823 | 156 312 213 | 6 331 | 156 318 544 |
 | 04 – Fonction consultative | Prévision LFI | 11 404 551 | 0 | 11 404 551 | 11 404 551 | 0 | 11 404 551 |
 | + | Consommation | 15 355 167 | 0 | 15 355 167 | 15 355 167 | 0 | 15 355 167 |
-| 05 – Fonction études, expertise et services rendus aux administrations | Prévision LFI | 16 426 720 | 0 | 16 426 720 | 16 426 720 | 0 | 16 426 720 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI | 16 426 720 | 0 | 16 426 720 | 16 426 720 | 0 | 16 426 720 |
 | + | Consommation | 7 850 517 | 0 | 7 850 517 | 7 850 517 | 0 | 7 850 517 |
-| + de l'État et des collectivités |  |  |  |  |  |  |  |
 | 06 – Soutien | Prévision LFI | 38 827 557 | 81 290 171 | 120 288 928 | 38 827 557 | 64 450 000 | 103 448 757 |
 | + | Consommation | 39 146 565 | 71 755 964 | 110 902 529 | 39 146 565 | 64 924 050 | 104 070 615 |
 | 07 – Cour nationale du droit d'asile | Prévision LFI | 25 924 867 | 0 | 25 924 867 | 25 924 867 | 0 | 25 924 867 |
@@ -3191,9 +3188,8 @@ Le ratio d’efficience de la fonction « ressources humaines » s’établit po
 | + | Consommation 2016 | 33 141 386 |  |  |  |  | 33 141 386 |
 | 25 – Information des citoyens | Prévision LFI 2016 | 7 104 771 |  |  |  | 7 104 771 | 7 104 771 |
 | + | Consommation 2016 | 6 945 799 |  |  |  |  | 6 945 799 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires | Prévision LFI 2016 | 4 646 626 |  |  |  | 4 646 626 | 4 646 626 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2016 | 4 646 626 |  |  |  | 4 646 626 | 4 646 626 |
 | + | Consommation 2016 | 4 510 259 |  |  |  |  | 4 510 259 |
-| + publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2016 | 24 580 707 | 28 928 013 | 800 000 | 50 000 | 54 358 720 | 54 358 720 |
 | + | Consommation 2016 | 26 002 937 | 30 990 686 | 2 855 380 | 43 974 |  | 59 892 977 |
 | Total des AE prévues en LFI |  | 185 636 195 | 30 328 013 | 800 000 | 50 000 | 216 814 208 | 218 071 706 |
@@ -3217,9 +3213,8 @@ Le ratio d’efficience de la fonction « ressources humaines » s’établit po
 | + | Consommation 2016 | 33 141 386 |  |  |  |  | 33 141 386 |
 | 25 – Information des citoyens | Prévision LFI 2016 | 7 104 771 |  |  |  | 7 104 771 | 7 104 771 |
 | + | Consommation 2016 | 6 945 799 |  |  |  |  | 6 945 799 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires | Prévision LFI 2016 | 4 646 626 |  |  |  | 4 646 626 | 4 646 626 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2016 | 4 646 626 |  |  |  | 4 646 626 | 4 646 626 |
 | + | Consommation 2016 | 4 510 259 |  |  |  |  | 4 510 259 |
-| + publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2016 | 24 580 707 | 25 750 000 | 800 000 | 50 000 | 51 180 707 | 51 180 707 |
 | + | Consommation 2016 | 26 002 937 | 22 176 849 | 1 939 134 | 43 974 |  | 50 162 894 |
 | Total des CP prévus en LFI |  | 185 636 195 | 27 150 000 | 800 000 | 50 000 | 213 636 195 | 214 893 693 |
@@ -3382,9 +3377,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 34 456 632 | 0 | 34 456 632 | 34 456 632 | 0 | 34 456 632 |
 | 25 – Information des citoyens | Prévision LFI | 7 112 549 | 0 | 7 112 549 | 7 112 549 | 0 | 7 112 549 |
 | + | Consommation | 7 101 177 | 0 | 7 101 177 | 7 101 177 | 0 | 7 101 177 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI | 4 675 399 | 0 | 4 675 399 | 4 675 399 | 0 | 4 675 399 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI | 4 675 399 | 0 | 4 675 399 | 4 675 399 | 0 | 4 675 399 |
 | + | Consommation | 4 702 890 | 0 | 4 702 890 | 4 702 890 | 0 | 4 702 890 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI | 26 954 946 | 29 390 000 | 56 344 946 | 26 954 946 | 24 200 000 | 51 154 946 |
 | + | Consommation | 26 535 044 | 24 947 420 | 51 482 464 | 26 535 044 | 26 276 622 | 52 811 666 |
 | Total des crédits prévus en LFI |  | 188 507 002 | 30 790 000 | 220 892 915 | 188 507 002 | 25 600 000 | 215 702 915 |

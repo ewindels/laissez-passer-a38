@@ -272,10 +272,10 @@ totaux
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Régimes sociaux des transports | Prévision LFI 2007 | 93 300 000 | 93 300 000 |
-| + | terrestres | Consommation 2007 | 102 875 000 |  |
-| 02 | Régimes de retraite des transports | Prévision LFI 2007 | 3 196 636 911 | 3 196 636 911 |
-| + | terrestres | Consommation 2007 | 3 268 648 906 |  |
+| 01 | Régimes sociaux des transports terrestres | Prévision LFI 2007 | 93 300 000 | 93 300 000 |
+| + |  | Consommation 2007 | 102 875 000 |  |
+| 02 | Régimes de retraite des transports terrestres | Prévision LFI 2007 | 3 196 636 911 | 3 196 636 911 |
+| + |  | Consommation 2007 | 3 268 648 906 |  |
 | Totaux des AE prévues en LFI |  |  | 3 289 936 911 | 3 289 936 911 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+81 600 000 |  |
@@ -290,10 +290,10 @@ totaux
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Régimes sociaux des transports | Prévision LFI 2007 | 93 300 000 | 93 300 000 |
-| + | terrestres | Consommation 2007 | 102 658 968 |  |
-| 02 | Régimes de retraite des transports | Prévision LFI 2007 | 3 196 636 911 | 3 196 636 911 |
-| + | terrestres | Consommation 2007 | 3 268 648 906 |  |
+| 01 | Régimes sociaux des transports terrestres | Prévision LFI 2007 | 93 300 000 | 93 300 000 |
+| + |  | Consommation 2007 | 102 658 968 |  |
+| 02 | Régimes de retraite des transports terrestres | Prévision LFI 2007 | 3 196 636 911 | 3 196 636 911 |
+| + |  | Consommation 2007 | 3 268 648 906 |  |
 | Totaux des CP prévus en LFI |  |  | 3 289 936 911 | 3 289 936 911 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+82 421 070 |  |
@@ -313,10 +313,10 @@ totaux
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Régimes sociaux des transports | Prévision LFI 2006 | 93 880 285 | 93 880 285 |
-| + | terrestres | Consommation 2006 | 95 808 756 | 95 808 756 |
-| 02 | Régimes de retraite des transports | Prévision LFI 2006 | 2 907 159 715 | 2 907 159 715 |
-| + | terrestres | Consommation 2006 | 2 933 278 089 | 2 933 278 089 |
+| 01 | Régimes sociaux des transports terrestres | Prévision LFI 2006 | 93 880 285 | 93 880 285 |
+| + |  | Consommation 2006 | 95 808 756 | 95 808 756 |
+| 02 | Régimes de retraite des transports terrestres | Prévision LFI 2006 | 2 907 159 715 | 2 907 159 715 |
+| + |  | Consommation 2006 | 2 933 278 089 | 2 933 278 089 |
 | Totaux des AE prévues en LFI |  |  | 3 001 040 000 | 3 001 040 000 |
 | Totaux des AE consommées |  |  | 3 029 086 845 | 3 029 086 845 |
 <!-- /tableau -->
@@ -328,10 +328,10 @@ totaux
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Régimes sociaux des transports | Prévision LFI 2006 | 93 880 285 | 93 880 285 |
-| + | terrestres | Consommation 2006 | 94 987 685 | 94 987 685 |
-| 02 | Régimes de retraite des transports | Prévision LFI 2006 | 2 907 159 715 | 2 907 159 715 |
-| + | terrestres | Consommation 2006 | 2 933 278 089 | 2 933 278 089 |
+| 01 | Régimes sociaux des transports terrestres | Prévision LFI 2006 | 93 880 285 | 93 880 285 |
+| + |  | Consommation 2006 | 94 987 685 | 94 987 685 |
+| 02 | Régimes de retraite des transports terrestres | Prévision LFI 2006 | 2 907 159 715 | 2 907 159 715 |
+| + |  | Consommation 2006 | 2 933 278 089 | 2 933 278 089 |
 | Totaux des CP prévus en LFI |  |  | 3 001 040 000 | 3 001 040 000 |
 | Totaux des CP consommés |  |  | 3 028 265 774 | 3 028 265 774 |
 <!-- /tableau -->
@@ -612,10 +612,10 @@ Le coût unitaire d’une primo liquidation de pension de retraite est en ruptur
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Régimes sociaux des transports | Prévision LFI |  | 93 300 000 | 93 300 000 |  | 93 300 000 | 93 300 000 |
-| + | terrestres | Consommation |  | 102 875 000 | 102 875 000 |  | 102 658 968 | 102 658 968 |
-| 02 | Régimes de retraite des | Prévision LFI |  | 3 196 636 911 | 3 196 636 911 |  | 3 196 636 911 | 3 196 636 911 |
-| + | transports terrestres | Consommation |  | 3 268 648 906 | 3 268 648 906 |  | 3 268 648 906 | 3 268 648 906 |
+| 01 | Régimes sociaux des transports terrestres | Prévision LFI |  | 93 300 000 | 93 300 000 |  | 93 300 000 | 93 300 000 |
+| + |  | Consommation |  | 102 875 000 | 102 875 000 |  | 102 658 968 | 102 658 968 |
+| 02 | Régimes de retraite des transports terrestres | Prévision LFI |  | 3 196 636 911 | 3 196 636 911 |  | 3 196 636 911 | 3 196 636 911 |
+| + |  | Consommation |  | 3 268 648 906 | 3 268 648 906 |  | 3 268 648 906 | 3 268 648 906 |
 | Totaux des crédits prévus en LFI |  |  |  | 3 289 936 911 | 3 289 936 911 |  | 3 289 936 911 | 3 289 936 911 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+81 600 000 | \+81 600 000 | 0 | \+82 421 070 | \+82 421 070 |
 | Totaux des crédits ouverts |  |  | 0 | 3 371 536 911 | 3 371 536 911 | 0 | 3 372 357 981 | 3 372 357 981 |
@@ -1667,9 +1667,8 @@ SEITA)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2007 | 845 400 000 | 845 400 000 |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2007 | 845 400 000 | 845 400 000 |
 | + |  | Consommation 2007 | 845 000 000 |  |
-| + | nationale de sécurité sociale dans les mines |  |  |  |
 | 02 | Régime de retraite de la SEITA | Prévision LFI 2007 | 120 900 000 | 120 900 000 |
 | + |  | Consommation 2007 | 109 500 000 |  |
 | 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2007 | 130 000 | 130 000 |
@@ -1695,9 +1694,8 @@ SEITA)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2007 | 845 400 000 | 845 400 000 |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2007 | 845 400 000 | 845 400 000 |
 | + |  | Consommation 2007 | 845 000 000 |  |
-| + | nationale de sécurité sociale dans les mines |  |  |  |
 | 02 | Régime de retraite de la SEITA | Prévision LFI 2007 | 120 900 000 | 120 900 000 |
 | + |  | Consommation 2007 | 109 500 000 |  |
 | 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2007 | 130 000 | 130 000 |
@@ -2033,9 +2031,8 @@ La réorganisation des processus de production et la migration dans le système 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI |  | 845 400 000 | 845 400 000 |  | 845 400 000 | 845 400 000 |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 845 400 000 | 845 400 000 |  | 845 400 000 | 845 400 000 |
 | + |  | Consommation |  | 845 000 000 | 845 000 000 |  | 845 000 000 | 845 000 000 |
-| + | nationale de sécurité sociale dans les mines |  |  |  |  |  |  |  |
 | 02 | Régime de retraite de la SEITA | Prévision LFI |  | 120 900 000 | 120 900 000 |  | 120 900 000 | 120 900 000 |
 | + |  | Consommation |  | 109 500 000 | 109 500 000 |  | 109 500 000 | 109 500 000 |
 | 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI |  | 130 000 | 130 000 |  | 130 000 | 130 000 |

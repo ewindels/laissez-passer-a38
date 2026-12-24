@@ -234,8 +234,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 1 765 565 | 1 186 419 | 1 765 565 | 1 186 419 |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI y.c. FdC et AdP | 170 000 | 140 000 | 170 000 | 140 000 |
 | + | Consommation | 140 000 | 101 000 | 140 000 | 101 000 |
-| 11 – Régime de retraite complémentaire des exploitants agricoles | Prévision LFI y.c. FdC et AdP | 55 000 000 | 55 000 000 | 55 000 000 | 55 000 000 |
-| + (RCO) | Consommation | 55 000 000 | 55 000 000 | 55 000 000 | 55 000 000 |
+| 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) | Prévision LFI y.c. FdC et AdP | 55 000 000 | 55 000 000 | 55 000 000 | 55 000 000 |
+| + | Consommation | 55 000 000 | 55 000 000 | 55 000 000 | 55 000 000 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -1969,8 +1969,7 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2018 s�
 | 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) | Prévision LFI 2019 | 55 000 000 | 55 000 000 | 55 000 000 |
 | + | Consommation 2019 | 55 000 000 | 55 000 000 |  |
 | Total des AE prévues en LFI |  | 1 305 149 953 | 1 305 149 953 | 1 305 149 953 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
 | Total des AE ouvertes |  | 1 305 149 953 | 1 305 149 953 |  |
 | Total des AE consommées |  | 1 305 149 953 | 1 305 149 953 |  |
 <!-- /tableau -->
@@ -1993,8 +1992,7 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2018 s�
 | 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) | Prévision LFI 2019 | 55 000 000 | 55 000 000 | 55 000 000 |
 | + | Consommation 2019 | 55 000 000 | 55 000 000 |  |
 | Total des CP prévus en LFI |  | 1 305 149 953 | 1 305 149 953 | 1 305 149 953 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
 | Total des CP ouverts |  | 1 305 149 953 | 1 305 149 953 |  |
 | Total des CP consommés |  | 1 305 149 953 | 1 305 149 953 |  |
 <!-- /tableau -->
@@ -2077,9 +2075,8 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2018 s�
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de | Prévision LFI |  | 1 101 475 046 | 1 101 475 046 |  | 1 101 475 046 | 1 101 475 046 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 1 101 475 046 | 1 101 475 046 |  | 1 101 475 046 | 1 101 475 046 |
 | + | Consommation |  | 1 101 475 046 | 1 101 475 046 |  | 1 101 475 046 | 1 101 475 046 |
-| + sécurité sociale dans les mines |  |  |  |  |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI |  | 146 914 555 | 146 914 555 |  | 146 914 555 | 146 914 555 |
 | + | Consommation |  | 147 387 488 | 147 387 488 |  | 147 387 488 | 147 387 488 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI |  | 1 620 352 | 1 620 352 |  | 1 620 352 | 1 620 352 |

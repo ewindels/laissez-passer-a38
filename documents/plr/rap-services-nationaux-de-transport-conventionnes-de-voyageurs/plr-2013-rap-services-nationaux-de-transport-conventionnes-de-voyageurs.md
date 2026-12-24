@@ -371,10 +371,10 @@ La régularité des trains Intercités de jour est en hausse en 2013 pour attein
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contribution à l’exploitation des | Prévision LFI 2013 |  | 217 200 000 | 217 200 000 | 217 200 000 |
-| + | services nationaux de transport conventionnés | Consommation 2013 |  | 217 265 028 | 217 265 028 |  |
-| 02 | Frais d’enquêtes, d’études et de | Prévision LFI 2013 | 200 000 |  | 200 000 | 200 000 |
-| + | conseil relatifs à l’exploitation des services nationaux de transport conventionnés | Consommation 2013 | 131 919 |  | 131 919 |  |
+| 01 | Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2013 |  | 217 200 000 | 217 200 000 | 217 200 000 |
+| + |  | Consommation 2013 |  | 217 265 028 | 217 265 028 |  |
+| 02 | Frais d’enquêtes, d’études et de conseil relatifs à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2013 | 200 000 |  | 200 000 | 200 000 |
+| + |  | Consommation 2013 | 131 919 |  | 131 919 |  |
 | Total des AE prévues en LFI |  |  | 200 000 | 217 200 000 | 217 400 000 | 217 400 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+10 000 000 |  | \+10 000 000 |  |
@@ -389,10 +389,10 @@ La régularité des trains Intercités de jour est en hausse en 2013 pour attein
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contribution à l’exploitation des | Prévision LFI 2013 |  | 217 200 000 | 217 200 000 | 217 200 000 |
-| + | services nationaux de transport conventionnés | Consommation 2013 |  | 204 356 000 | 204 356 000 |  |
-| 02 | Frais d’enquêtes, d’études et de | Prévision LFI 2013 | 200 000 |  | 200 000 | 200 000 |
-| + | conseil relatifs à l’exploitation des services nationaux de transport conventionnés | Consommation 2013 | 88 803 |  | 88 803 |  |
+| 01 | Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2013 |  | 217 200 000 | 217 200 000 | 217 200 000 |
+| + |  | Consommation 2013 |  | 204 356 000 | 204 356 000 |  |
+| 02 | Frais d’enquêtes, d’études et de conseil relatifs à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2013 | 200 000 |  | 200 000 | 200 000 |
+| + |  | Consommation 2013 | 88 803 |  | 88 803 |  |
 | Total des CP prévus en LFI |  |  | 200 000 | 217 200 000 | 217 400 000 | 217 400 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+35 000 000 |  | \+35 000 000 |  |
@@ -505,10 +505,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contribution à l’exploitation des | Prévision LFI |  | 217 200 000 | 217 200 000 |  | 217 200 000 | 217 200 000 |
-| + | services nationaux de transport conventionnés | Consommation |  | 217 265 028 | 217 265 028 |  | 204 356 000 | 204 356 000 |
-| 02 | Frais d’enquêtes, d’études et de | Prévision LFI |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
-| + | conseil relatifs à l’exploitation des services nationaux de transport conventionnés | Consommation |  | 131 919 | 131 919 |  | 88 803 | 88 803 |
+| 01 | Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI |  | 217 200 000 | 217 200 000 |  | 217 200 000 | 217 200 000 |
+| + |  | Consommation |  | 217 265 028 | 217 265 028 |  | 204 356 000 | 204 356 000 |
+| 02 | Frais d’enquêtes, d’études et de conseil relatifs à l’exploitation des services nationaux de transport conventionnés | Prévision LFI |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
+| + |  | Consommation |  | 131 919 | 131 919 |  | 88 803 | 88 803 |
 | Total des crédits prévus en LFI |  |  |  | 217 400 000 | 217 400 000 |  | 217 400 000 | 217 400 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+10 000 000 | \+10 000 000 | 0 | \+35 000 000 | \+35 000 000 |
 | Total des crédits ouverts |  |  | 0 | 227 400 000 | 227 400 000 | 0 | 252 400 000 | 252 400 000 |

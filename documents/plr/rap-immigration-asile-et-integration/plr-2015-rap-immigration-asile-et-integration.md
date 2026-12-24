@@ -2238,14 +2238,14 @@ L’augmentation du délai d’instruction constatée en 2015 : 289 jours, pour 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo | Prévision LFI 2015 | 10 424 156 |  | 10 424 156 | 14 970 156 |
-| + arrivants(libellé modifié) | Consommation 2015 | 4 398 195 | 3 037 243 | 7 435 438 |  |
-| 12 – Accompagnement des étrangers | Prévision LFI 2015 |  | 30 954 876 | 30 954 876 | 36 831 260 |
-| + primo-arrivants(libellé modifié) | Consommation 2015 | 3 219 880 | 29 193 505 | 32 413 385 |  |
-| 14 – Accès à la nationalité | Prévision LFI 2015 | 1 153 737 |  | 1 153 737 | 1 153 737 |
-| + française(libellé modifié) | Consommation 2015 | 1 047 548 | 88 224 | 1 135 772 |  |
-| 15 – Accompagnement des | Prévision LFI 2015 |  | 15 481 750 | 15 481 750 | 18 632 041 |
-| + réfugiés(libellé modifié) | Consommation 2015 | 149 514 | 18 434 266 | 18 583 780 |  |
+| 11 – Accueil des étrangers primo arrivants(libellé modifié) | Prévision LFI 2015 | 10 424 156 |  | 10 424 156 | 14 970 156 |
+| + | Consommation 2015 | 4 398 195 | 3 037 243 | 7 435 438 |  |
+| 12 – Accompagnement des étrangers primo-arrivants(libellé modifié) | Prévision LFI 2015 |  | 30 954 876 | 30 954 876 | 36 831 260 |
+| + | Consommation 2015 | 3 219 880 | 29 193 505 | 32 413 385 |  |
+| 14 – Accès à la nationalité française(libellé modifié) | Prévision LFI 2015 | 1 153 737 |  | 1 153 737 | 1 153 737 |
+| + | Consommation 2015 | 1 047 548 | 88 224 | 1 135 772 |  |
+| 15 – Accompagnement des réfugiés(libellé modifié) | Prévision LFI 2015 |  | 15 481 750 | 15 481 750 | 18 632 041 |
+| + | Consommation 2015 | 149 514 | 18 434 266 | 18 583 780 |  |
 | Total des AE prévues en LFI |  | 11 577 893 | 46 436 626 | 58 014 519 | 71 587 194 |
 | Ouvertures par voie de FDC et ADP |  | \+8 575 055 |  | \+8 575 055 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -5 960 810 |  | -5 960 810 |  |
@@ -2260,14 +2260,14 @@ L’augmentation du délai d’instruction constatée en 2015 : 289 jours, pour 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo | Prévision LFI 2015 | 10 424 156 |  | 10 424 156 | 14 970 156 |
-| + arrivants(libellé modifié) | Consommation 2015 | 4 398 195 | 3 037 243 | 7 435 438 |  |
-| 12 – Accompagnement des étrangers | Prévision LFI 2015 |  | 30 954 876 | 30 954 876 | 36 831 260 |
-| + primo-arrivants(libellé modifié) | Consommation 2015 | 3 195 199 | 29 151 531 | 32 346 730 |  |
-| 14 – Accès à la nationalité | Prévision LFI 2015 | 1 716 737 |  | 1 716 737 | 1 716 737 |
-| + française(libellé modifié) | Consommation 2015 | 1 586 328 | 88 224 | 1 674 552 |  |
-| 15 – Accompagnement des | Prévision LFI 2015 |  | 15 481 750 | 15 481 750 | 18 632 041 |
-| + réfugiés(libellé modifié) | Consommation 2015 | 149 511 | 18 018 003 | 18 167 514 |  |
+| 11 – Accueil des étrangers primo arrivants(libellé modifié) | Prévision LFI 2015 | 10 424 156 |  | 10 424 156 | 14 970 156 |
+| + | Consommation 2015 | 4 398 195 | 3 037 243 | 7 435 438 |  |
+| 12 – Accompagnement des étrangers primo-arrivants(libellé modifié) | Prévision LFI 2015 |  | 30 954 876 | 30 954 876 | 36 831 260 |
+| + | Consommation 2015 | 3 195 199 | 29 151 531 | 32 346 730 |  |
+| 14 – Accès à la nationalité française(libellé modifié) | Prévision LFI 2015 | 1 716 737 |  | 1 716 737 | 1 716 737 |
+| + | Consommation 2015 | 1 586 328 | 88 224 | 1 674 552 |  |
+| 15 – Accompagnement des réfugiés(libellé modifié) | Prévision LFI 2015 |  | 15 481 750 | 15 481 750 | 18 632 041 |
+| + | Consommation 2015 | 149 511 | 18 018 003 | 18 167 514 |  |
 | Total des CP prévus en LFI |  | 12 140 893 | 46 436 626 | 58 577 519 | 72 150 194 |
 | Ouvertures par voie de FDC et ADP |  | \+8 575 055 |  | \+8 575 055 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -5 701 044 |  | -5 701 044 |  |
@@ -2288,12 +2288,12 @@ L’augmentation du délai d’instruction constatée en 2015 : 289 jours, pour 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 11 – Accueil des étrangers primo arrivants(libellé modifié) |  | 10 985 300 |  | 10 985 300 | 12 435 300 |
-| 12 – Accompagnement des étrangers | Prévision LFI 2014 | 2 409 500 | 31 968 834 | 34 378 334 | 37 478 334 |
-| + primo-arrivants(libellé modifié) | Consommation 2014 | 2 385 586 | 30 720 330 |  | 33 105 916 |
-| 14 – Accès à la nationalité | Prévision LFI 2014 | 1 256 500 |  | 1 256 500 | 1 256 500 |
-| + française(libellé modifié) | Consommation 2014 | 1 112 459 |  |  | 1 112 459 |
-| 15 – Accompagnement des | Prévision LFI 2014 |  | 14 145 566 | 14 145 566 | 17 170 508 |
-| + réfugiés(libellé modifié) | Consommation 2014 | 13 637 | 16 790 110 |  | 16 803 747 |
+| 12 – Accompagnement des étrangers primo-arrivants(libellé modifié) | Prévision LFI 2014 | 2 409 500 | 31 968 834 | 34 378 334 | 37 478 334 |
+| + | Consommation 2014 | 2 385 586 | 30 720 330 |  | 33 105 916 |
+| 14 – Accès à la nationalité française(libellé modifié) | Prévision LFI 2014 | 1 256 500 |  | 1 256 500 | 1 256 500 |
+| + | Consommation 2014 | 1 112 459 |  |  | 1 112 459 |
+| 15 – Accompagnement des réfugiés(libellé modifié) | Prévision LFI 2014 |  | 14 145 566 | 14 145 566 | 17 170 508 |
+| + | Consommation 2014 | 13 637 | 16 790 110 |  | 16 803 747 |
 | Total des AE prévues en LFI |  | 14 651 300 | 46 114 400 | 60 765 700 | 68 340 642 |
 | Total des AE consommées |  | 3 511 682 | 47 510 440 |  | 51 022 122 |
 <!-- /tableau -->
@@ -2306,12 +2306,12 @@ L’augmentation du délai d’instruction constatée en 2015 : 289 jours, pour 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 11 – Accueil des étrangers primo arrivants(libellé modifié) |  | 10 985 300 |  | 10 985 300 | 12 435 300 |
-| 12 – Accompagnement des étrangers | Prévision LFI 2014 | 2 409 500 | 31 968 834 | 34 378 334 | 37 478 334 |
-| + primo-arrivants(libellé modifié) | Consommation 2014 | 2 435 586 | 30 715 330 |  | 33 150 916 |
-| 14 – Accès à la nationalité | Prévision LFI 2014 | 1 820 000 |  | 1 820 000 | 1 820 000 |
-| + française(libellé modifié) | Consommation 2014 | 1 560 236 |  |  | 1 560 236 |
-| 15 – Accompagnement des | Prévision LFI 2014 |  | 14 145 566 | 14 145 566 | 17 170 508 |
-| + réfugiés(libellé modifié) | Consommation 2014 | 13 637 | 16 789 729 |  | 16 803 366 |
+| 12 – Accompagnement des étrangers primo-arrivants(libellé modifié) | Prévision LFI 2014 | 2 409 500 | 31 968 834 | 34 378 334 | 37 478 334 |
+| + | Consommation 2014 | 2 435 586 | 30 715 330 |  | 33 150 916 |
+| 14 – Accès à la nationalité française(libellé modifié) | Prévision LFI 2014 | 1 820 000 |  | 1 820 000 | 1 820 000 |
+| + | Consommation 2014 | 1 560 236 |  |  | 1 560 236 |
+| 15 – Accompagnement des réfugiés(libellé modifié) | Prévision LFI 2014 |  | 14 145 566 | 14 145 566 | 17 170 508 |
+| + | Consommation 2014 | 13 637 | 16 789 729 |  | 16 803 366 |
 | Total des CP prévus en LFI |  | 15 214 800 | 46 114 400 | 61 329 200 | 68 904 142 |
 | Total des CP consommés |  | 4 009 459 | 47 505 059 |  | 51 514 518 |
 <!-- /tableau -->
@@ -2480,14 +2480,14 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo | Prévision LFI |  | 10 424 156 | 14 970 156 |  | 10 424 156 | 14 970 156 |
-| + arrivants(libellé modifié) | Consommation |  | 7 435 438 | 7 435 438 |  | 7 435 438 | 7 435 438 |
-| 12 – Accompagnement des étrangers | Prévision LFI |  | 30 954 876 | 36 831 260 |  | 30 954 876 | 36 831 260 |
-| + primo-arrivants(libellé modifié) | Consommation |  | 32 413 385 | 32 413 385 |  | 32 346 730 | 32 346 730 |
-| 14 – Accès à la nationalité | Prévision LFI |  | 1 153 737 | 1 153 737 |  | 1 716 737 | 1 716 737 |
-| + française(libellé modifié) | Consommation |  | 1 135 772 | 1 135 772 |  | 1 674 552 | 1 674 552 |
-| 15 – Accompagnement des | Prévision LFI |  | 15 481 750 | 18 632 041 |  | 15 481 750 | 18 632 041 |
-| + réfugiés(libellé modifié) | Consommation |  | 18 583 780 | 18 583 780 |  | 18 167 514 | 18 167 514 |
+| 11 – Accueil des étrangers primo arrivants(libellé modifié) | Prévision LFI |  | 10 424 156 | 14 970 156 |  | 10 424 156 | 14 970 156 |
+| + | Consommation |  | 7 435 438 | 7 435 438 |  | 7 435 438 | 7 435 438 |
+| 12 – Accompagnement des étrangers primo-arrivants(libellé modifié) | Prévision LFI |  | 30 954 876 | 36 831 260 |  | 30 954 876 | 36 831 260 |
+| + | Consommation |  | 32 413 385 | 32 413 385 |  | 32 346 730 | 32 346 730 |
+| 14 – Accès à la nationalité française(libellé modifié) | Prévision LFI |  | 1 153 737 | 1 153 737 |  | 1 716 737 | 1 716 737 |
+| + | Consommation |  | 1 135 772 | 1 135 772 |  | 1 674 552 | 1 674 552 |
+| 15 – Accompagnement des réfugiés(libellé modifié) | Prévision LFI |  | 15 481 750 | 18 632 041 |  | 15 481 750 | 18 632 041 |
+| + | Consommation |  | 18 583 780 | 18 583 780 |  | 18 167 514 | 18 167 514 |
 | Total des crédits prévus en LFI |  |  | 58 014 519 | 71 587 194 |  | 58 577 519 | 72 150 194 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+2 614 245 | \+2 614 245 | 0 | \+2 874 011 | \+2 874 011 |
 | Total des crédits ouverts |  | 0 | 60 628 764 | 60 628 764 | 0 | 61 451 530 | 61 451 530 |

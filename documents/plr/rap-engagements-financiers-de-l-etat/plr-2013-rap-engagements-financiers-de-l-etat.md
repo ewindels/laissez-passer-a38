@@ -251,10 +251,10 @@ Indicateur 145-1.1 : Part des ressources du fonds d’épargne employée au fina
 | + | Consommation | 6 523 488 000 | 9 785 232 000 | 6 523 488 000 | 6 523 488 000 |
 | › 01 Dotation en capital du Mécanisme européen de stabilité | Prévision LFI y.c. FDC et ADP |  | 0 |  | 6 523 488 000 |
 | + | Consommation | 6 523 488 000 | 9 785 232 000 | 6 523 488 000 | 6 523 488 000 |
-| 338 Augmentation de capital de la Banque européenne d’investissement | Prévision LFI y.c. FDC et ADP |  | 1 617 003 000 |  | 1 617 003 000 |
-| + (nouveau) | Consommation |  | 1 617 003 000 |  | 1 617 003 000 |
-| › 01 Augmentation de capital de la Banque européenne d’investissement | Prévision LFI y.c. FDC et ADP |  | 1 617 003 000 |  | 1 617 003 000 |
-| + (nouveau) | Consommation |  | 1 617 003 000 |  | 1 617 003 000 |
+| 338 Augmentation de capital de la Banque européenne d’investissement (nouveau) | Prévision LFI y.c. FDC et ADP |  | 1 617 003 000 |  | 1 617 003 000 |
+| + | Consommation |  | 1 617 003 000 |  | 1 617 003 000 |
+| › 01 Augmentation de capital de la Banque européenne d’investissement (nouveau) | Prévision LFI y.c. FDC et ADP |  | 1 617 003 000 |  | 1 617 003 000 |
+| + | Consommation |  | 1 617 003 000 |  | 1 617 003 000 |
 | 339 Recapitalisation de Dexia (ancien) |  | 2 585 000 000 |  | 2 585 000 000 |  |
 | › 01 Recapitalisation de Dexia (ancien) |  | 2 585 000 000 |  | 2 585 000 000 |  |
 <!-- /tableau -->
@@ -288,8 +288,8 @@ Indicateur 145-1.1 : Part des ressources du fonds d’épargne employée au fina
 | 336 / Dotation en capital du Mécanisme européen de stabilité | Prévision LFI y.c. FDC et ADP |  | 0 |  | 6 523 488 000 |
 | + | Consommation | 6 523 488 000 | 9 785 232 000 | 6 523 488 000 | 6 523 488 000 |
 | › Titre 3. Dépenses de fonctionnement |  | 6 523 488 000 | 9 785 232 000 | 6 523 488 000 | 6 523 488 000 |
-| 338 / Augmentation de capital de la Banque européenne d’investissement | Prévision LFI y.c. FDC et ADP |  | 1 617 003 000 |  | 1 617 003 000 |
-| + (nouveau) | Consommation |  | 1 617 003 000 |  | 1 617 003 000 |
+| 338 / Augmentation de capital de la Banque européenne d’investissement (nouveau) | Prévision LFI y.c. FDC et ADP |  | 1 617 003 000 |  | 1 617 003 000 |
+| + | Consommation |  | 1 617 003 000 |  | 1 617 003 000 |
 | › Titre 3. Dépenses de fonctionnement |  |  | 1 617 003 000 |  | 1 617 003 000 |
 | 339 / Recapitalisation de Dexia (ancien) |  | 2 585 000 000 |  | 2 585 000 000 |  |
 | › Titre 3. Dépenses de fonctionnement |  | 2 585 000 000 |  | 2 585 000 000 |  |

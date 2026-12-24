@@ -978,12 +978,10 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 | + | Consommation 2014 | 29 198 305 | 1 424 019 |  | 59 916 757 |  | 90 539 081 |  |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI 2014 | 96 491 436 | 18 297 862 |  | 70 065 298 |  | 184 854 596 | 184 854 596 |
 | + | Consommation 2014 | 94 409 526 | 16 457 907 |  | 683 754 014 | -629 350 320 | 165 271 127 |  |
-| 04 – Développement des télécommunications, des postes et | Prévision LFI 2014 |  | 33 772 172 |  | 160 784 149 |  | 194 556 321 | 194 556 321 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2014 |  | 33 772 172 |  | 160 784 149 |  | 194 556 321 | 194 556 321 |
 | + | Consommation 2014 |  | 31 875 808 |  | 110 266 472 |  | 142 142 280 |  |
-| + de la société de l'information |  |  |  |  |  |  |  |  |
-| 05 – Fonds de soutien aux collectivités territoriales ayant contracté des | Prévision LFI 2014 |  |  |  | 50 000 000 |  | 50 000 000 | 50 000 000 |
+| 05 – Fonds de soutien aux collectivités territoriales ayant contracté des produits structurés(nouveau) | Prévision LFI 2014 |  |  |  | 50 000 000 |  | 50 000 000 | 50 000 000 |
 | + | Consommation 2014 |  | 103 |  |  |  | 103 |  |
-| + produits structurés(nouveau) |  |  |  |  |  |  |  |  |
 | 07 – Développement international des entreprises | Prévision LFI 2014 |  | 97 093 000 |  | 17 000 |  | 97 110 000 | 97 110 000 |
 | + | Consommation 2014 |  | 91 541 059 |  | 2 088 250 |  | 93 629 309 |  |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2014 | 18 630 865 |  |  |  |  | 18 630 865 | 18 630 865 |
@@ -992,9 +990,8 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 | + | Consommation 2014 | 15 511 654 | 5 984 406 | 28 920 |  |  | 21 524 980 |  |
 | 14 – Régulation et contrôle des marchés de l'énergie (CRE) | Prévision LFI 2014 | 12 243 644 | 6 642 688 |  |  |  | 18 886 332 | 18 886 332 |
 | + | Consommation 2014 | 11 847 175 | 5 098 741 |  | 44 642 |  | 16 990 558 |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI 2014 | 16 246 241 | 4 455 209 |  |  |  | 20 701 450 | 20 701 450 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2014 | 16 246 241 | 4 455 209 |  |  |  | 20 701 450 | 20 701 450 |
 | + | Consommation 2014 | 15 091 460 | 3 815 845 | 371 556 |  |  | 19 278 861 |  |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI 2014 | 69 390 536 | 2 634 930 |  |  |  | 72 025 466 | 72 025 466 |
 | + | Consommation 2014 | 72 564 296 | 2 294 921 |  |  |  | 74 859 217 |  |
 | 17 – Protection économique du consommateur | Prévision LFI 2014 | 105 868 760 | 4 070 545 |  | 11 984 818 |  | 121 924 123 | 121 924 123 |
@@ -1027,12 +1024,10 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 | + | Consommation 2014 | 29 198 305 | 1 080 441 |  | 59 601 476 |  | 89 880 222 |  |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI 2014 | 96 491 436 | 18 298 010 |  | 79 765 298 |  | 194 554 744 | 194 554 744 |
 | + | Consommation 2014 | 94 409 526 | 17 333 811 |  | 832 080 092 | -629 350 320 | 314 473 109 |  |
-| 04 – Développement des télécommunications, des postes et | Prévision LFI 2014 |  | 33 772 172 |  | 160 784 149 |  | 194 556 321 | 194 556 321 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2014 |  | 33 772 172 |  | 160 784 149 |  | 194 556 321 | 194 556 321 |
 | + | Consommation 2014 |  | 31 875 808 |  | 110 298 012 |  | 142 173 820 |  |
-| + de la société de l'information |  |  |  |  |  |  |  |  |
-| 05 – Fonds de soutien aux collectivités territoriales ayant contracté des | Prévision LFI 2014 |  |  |  | 50 000 000 |  | 50 000 000 | 50 000 000 |
+| 05 – Fonds de soutien aux collectivités territoriales ayant contracté des produits structurés(nouveau) | Prévision LFI 2014 |  |  |  | 50 000 000 |  | 50 000 000 | 50 000 000 |
 | + | Consommation 2014 |  | 103 |  |  |  | 103 |  |
-| + produits structurés(nouveau) |  |  |  |  |  |  |  |  |
 | 07 – Développement international des entreprises | Prévision LFI 2014 |  | 97 093 000 |  | 17 000 |  | 97 110 000 | 97 110 000 |
 | + | Consommation 2014 |  | 91 541 059 |  | 1 392 000 |  | 92 933 059 |  |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2014 | 18 630 865 |  |  |  |  | 18 630 865 | 18 630 865 |
@@ -1041,9 +1036,8 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 | + | Consommation 2014 | 15 511 654 | 6 288 294 | 35 400 |  |  | 21 835 348 |  |
 | 14 – Régulation et contrôle des marchés de l'énergie (CRE) | Prévision LFI 2014 | 12 243 644 | 6 642 688 |  |  |  | 18 886 332 | 18 886 332 |
 | + | Consommation 2014 | 11 847 175 | 4 994 122 |  | 44 642 |  | 16 885 939 |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI 2014 | 16 246 241 | 4 455 209 |  |  |  | 20 701 450 | 20 701 450 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2014 | 16 246 241 | 4 455 209 |  |  |  | 20 701 450 | 20 701 450 |
 | + | Consommation 2014 | 15 091 460 | 3 964 630 | 371 556 |  |  | 19 427 646 |  |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI 2014 | 69 390 536 | 2 632 581 |  |  |  | 72 023 117 | 72 023 117 |
 | + | Consommation 2014 | 72 564 296 | 2 221 489 |  |  |  | 74 785 785 |  |
 | 17 – Protection économique du consommateur | Prévision LFI 2014 | 105 868 760 | 4 070 545 |  | 10 621 742 |  | 120 561 047 | 120 561 047 |
@@ -1078,9 +1072,8 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 | + | Consommation 2013 | 31 463 544 | 5 980 |  | 71 266 111 |  |  | 102 735 635 |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI 2013 | 95 606 225 | 25 151 733 |  | 81 908 228 |  | 202 666 186 | 202 951 186 |
 | + | Consommation 2013 | 89 418 529 | 216 967 699 |  | 265 816 968 | 37 000 000 |  | 609 203 196 |
-| 04 – Développement des télécommunications, des postes et | Prévision LFI 2013 |  | 34 740 000 |  | 259 165 000 |  | 293 905 000 | 293 905 000 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2013 |  | 34 740 000 |  | 259 165 000 |  | 293 905 000 | 293 905 000 |
 | + | Consommation 2013 |  | 33 478 335 |  | 17 856 639 |  |  | 51 334 974 |
-| + de la société de l'information |  |  |  |  |  |  |  |  |
 | 07 – Développement international des entreprises | Prévision LFI 2013 |  | 81 315 000 |  | 22 610 000 |  | 103 925 000 | 103 925 000 |
 | + | Consommation 2013 |  | 79 806 465 |  | 18 505 250 |  |  | 98 311 715 |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2013 | 17 905 986 |  |  |  |  | 17 905 986 | 17 905 986 |
@@ -1089,9 +1082,8 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 | + | Consommation 2013 | 15 579 537 | 6 063 048 | 48 580 |  |  |  | 21 691 165 |
 | 14 – Régulation et contrôle des marchés de l'énergie (CRE) | Prévision LFI 2013 | 12 383 390 | 6 949 479 |  |  |  | 19 332 869 | 19 332 869 |
 | + | Consommation 2013 | 11 879 244 | 6 719 856 |  | 136 674 |  |  | 18 735 774 |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI 2013 | 15 936 461 | 4 696 680 |  |  |  | 20 633 141 | 20 633 141 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2013 | 15 936 461 | 4 696 680 |  |  |  | 20 633 141 | 20 633 141 |
 | + | Consommation 2013 | 15 107 311 | 4 249 997 | 122 268 |  |  |  | 19 479 576 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI 2013 | 67 621 287 | 2 856 313 |  |  |  | 70 477 600 | 70 477 600 |
 | + | Consommation 2013 | 69 932 473 | 2 450 686 |  | 44 |  |  | 72 383 203 |
 | 17 – Protection économique du consommateur | Prévision LFI 2013 | 106 068 818 | 4 449 310 |  | 10 525 885 |  | 121 044 013 | 121 044 013 |
@@ -1121,9 +1113,8 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 | + | Consommation 2013 | 31 463 544 | 59 780 |  | 71 298 607 |  |  | 102 821 931 |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI 2013 | 95 606 225 | 25 151 306 |  | 92 508 228 |  | 213 265 759 | 213 550 759 |
 | + | Consommation 2013 | 89 418 529 | 218 001 636 |  | 152 500 370 | 37 000 000 |  | 496 920 535 |
-| 04 – Développement des télécommunications, des postes et | Prévision LFI 2013 |  | 34 740 000 |  | 259 165 000 |  | 293 905 000 | 293 905 000 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2013 |  | 34 740 000 |  | 259 165 000 |  | 293 905 000 | 293 905 000 |
 | + | Consommation 2013 |  | 36 630 062 |  | 17 856 639 |  |  | 54 486 701 |
-| + de la société de l'information |  |  |  |  |  |  |  |  |
 | 07 – Développement international des entreprises | Prévision LFI 2013 |  | 81 315 000 |  | 22 610 000 |  | 103 925 000 | 103 925 000 |
 | + | Consommation 2013 |  | 79 806 465 |  | 18 505 250 |  |  | 98 311 715 |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2013 | 17 905 986 |  |  |  |  | 17 905 986 | 17 905 986 |
@@ -1132,9 +1123,8 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 | + | Consommation 2013 | 15 579 537 | 5 650 040 | 150 156 |  |  |  | 21 379 733 |
 | 14 – Régulation et contrôle des marchés de l'énergie (CRE) | Prévision LFI 2013 | 12 383 390 | 6 949 479 |  |  |  | 19 332 869 | 19 332 869 |
 | + | Consommation 2013 | 11 879 244 | 6 696 817 |  | 136 674 |  |  | 18 712 735 |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI 2013 | 15 936 461 | 4 696 680 |  |  |  | 20 633 141 | 20 633 141 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2013 | 15 936 461 | 4 696 680 |  |  |  | 20 633 141 | 20 633 141 |
 | + | Consommation 2013 | 15 107 311 | 3 985 024 | 122 268 |  |  |  | 19 214 603 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI 2013 | 67 621 287 | 2 856 313 |  |  |  | 70 477 600 | 70 477 600 |
 | + | Consommation 2013 | 69 932 473 | 2 432 483 |  | 44 |  |  | 72 365 000 |
 | 17 – Protection économique du consommateur | Prévision LFI 2013 | 106 068 818 | 4 449 310 |  | 11 267 475 |  | 121 785 603 | 121 785 603 |
@@ -1443,24 +1433,20 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
 | + | Consommation | 29 198 305 | 61 340 776 | 90 539 081 | 29 198 305 | 60 681 917 | 89 880 222 |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI | 96 491 436 | 88 363 160 | 184 854 596 | 96 491 436 | 98 063 308 | 194 554 744 |
 | + | Consommation | 94 409 526 | 70 861 601 | 165 271 127 | 94 409 526 | 220 063 583 | 314 473 109 |
-| 04 – Développement des télécommunications, des postes et | Prévision LFI |  | 194 556 321 | 194 556 321 |  | 194 556 321 | 194 556 321 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI |  | 194 556 321 | 194 556 321 |  | 194 556 321 | 194 556 321 |
 | + | Consommation |  | 142 142 280 | 142 142 280 |  | 142 173 820 | 142 173 820 |
-| + de la société de l'information |  |  |  |  |  |  |  |
-| 05 – Fonds de soutien aux collectivités territoriales ayant contracté des | Prévision LFI |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
+| 05 – Fonds de soutien aux collectivités territoriales ayant contracté des produits structurés(nouveau) | Prévision LFI |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
 | + | Consommation |  | 103 | 103 |  | 103 | 103 |
-| + produits structurés(nouveau) |  |  |  |  |  |  |  |
 | 07 – Développement international des entreprises | Prévision LFI |  | 97 110 000 | 97 110 000 |  | 97 110 000 | 97 110 000 |
 | + | Consommation |  | 93 629 309 | 93 629 309 |  | 92 933 059 | 92 933 059 |
 | 08 – Expertise, conseil et inspection | Prévision LFI | 18 630 865 | 0 | 18 630 865 | 18 630 865 | 0 | 18 630 865 |
 | + | Consommation | 17 379 645 | 52 959 | 17 432 604 | 17 379 645 | 52 959 | 17 432 604 |
-| 13 – Régulation des communications électroniques et des postes | Prévision LFI | 16 229 725 | 6 564 328 | 22 794 053 | 16 229 725 | 6 564 328 | 22 794 053 |
+| 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI | 16 229 725 | 6 564 328 | 22 794 053 | 16 229 725 | 6 564 328 | 22 794 053 |
 | + | Consommation | 15 511 654 | 6 013 326 | 21 524 980 | 15 511 654 | 6 323 694 | 21 835 348 |
-| + (ARCEP) |  |  |  |  |  |  |  |
 | 14 – Régulation et contrôle des marchés de l'énergie (CRE) | Prévision LFI | 12 243 644 | 6 642 688 | 18 886 332 | 12 243 644 | 6 642 688 | 18 886 332 |
 | + | Consommation | 11 847 175 | 5 143 383 | 16 990 558 | 11 847 175 | 5 038 764 | 16 885 939 |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI | 16 246 241 | 4 455 209 | 20 701 450 | 16 246 241 | 4 455 209 | 20 701 450 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI | 16 246 241 | 4 455 209 | 20 701 450 | 16 246 241 | 4 455 209 | 20 701 450 |
 | + | Consommation | 15 091 460 | 4 187 401 | 19 278 861 | 15 091 460 | 4 336 186 | 19 427 646 |
-| + concurrence) |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI | 69 390 536 | 2 634 930 | 72 025 466 | 69 390 536 | 2 632 581 | 72 023 117 |
 | + | Consommation | 72 564 296 | 2 294 921 | 74 859 217 | 72 564 296 | 2 221 489 | 74 785 785 |
 | 17 – Protection économique du consommateur | Prévision LFI | 105 868 760 | 16 055 363 | 121 924 123 | 105 868 760 | 14 692 287 | 120 561 047 |
@@ -6405,9 +6391,8 @@ Pour l’indicateur 5.3 Le résultat obtenu pour 2014 est en amélioration par r
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2014 | 61 640 841 | 321 053 330 |  | 1 300 000 |  | 383 994 171 | 385 494 171 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2014 | 61 640 841 | 321 053 330 |  | 1 300 000 |  | 383 994 171 | 385 494 171 |
 | + | Consommation 2014 | 59 516 235 | 309 223 165 |  | 1 200 218 |  | 369 939 618 |  |
-| + de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI 2014 | 74 939 172 | 15 423 682 | 1 500 000 |  |  | 91 862 854 | 91 932 854 |
 | + | Consommation 2014 | 71 979 334 | 13 280 818 | 493 902 |  | 3 267 | 85 757 321 |  |
 | 03 – Elaboration de la législation fiscale | Prévision LFI 2014 | 15 732 297 |  |  |  |  | 15 732 297 | 15 732 297 |
@@ -6426,9 +6411,8 @@ Pour l’indicateur 5.3 Le résultat obtenu pour 2014 est en amélioration par r
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2014 | 61 640 841 | 321 053 330 |  | 1 300 000 |  | 383 994 171 | 385 494 171 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2014 | 61 640 841 | 321 053 330 |  | 1 300 000 |  | 383 994 171 | 385 494 171 |
 | + | Consommation 2014 | 59 516 235 | 309 005 196 |  | 1 200 218 |  | 369 721 649 |  |
-| + de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI 2014 | 74 939 172 | 15 423 682 | 1 500 000 |  |  | 91 862 854 | 91 932 854 |
 | + | Consommation 2014 | 71 979 334 | 13 176 983 | 464 997 |  | 3 267 | 85 624 581 |  |
 | 03 – Elaboration de la législation fiscale | Prévision LFI 2014 | 15 732 297 |  |  |  |  | 15 732 297 | 15 732 297 |
@@ -6452,9 +6436,8 @@ Pour l’indicateur 5.3 Le résultat obtenu pour 2014 est en amélioration par r
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2013 | 61 361 133 | 336 761 190 |  | 1 500 000 |  | 399 622 323 | 401 122 323 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2013 | 61 361 133 | 336 761 190 |  | 1 500 000 |  | 399 622 323 | 401 122 323 |
 | + | Consommation 2013 | 58 610 314 | 325 590 265 |  | 1 599 218 |  |  | 385 799 797 |
-| + de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI 2013 | 74 546 712 | 16 939 337 | 1 680 000 |  |  | 93 166 049 | 93 236 049 |
 | + | Consommation 2013 | 73 165 279 | 13 939 553 | 545 698 |  | 2 660 |  | 87 653 199 |
 | 03 – Elaboration de la législation fiscale | Prévision LFI 2013 | 15 868 339 |  |  |  |  | 15 868 339 | 15 868 339 |
@@ -6472,9 +6455,8 @@ Consommations sur le titre 4 : 9
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2013 | 61 361 133 | 336 761 190 |  | 1 500 000 |  | 399 622 323 | 401 122 323 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2013 | 61 361 133 | 336 761 190 |  | 1 500 000 |  | 399 622 323 | 401 122 323 |
 | + | Consommation 2013 | 58 610 314 | 326 590 791 |  | 1 599 218 |  |  | 386 800 323 |
-| + de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI 2013 | 74 546 712 | 16 939 337 | 1 680 000 |  |  | 93 166 049 | 93 236 049 |
 | + | Consommation 2013 | 73 165 279 | 13 950 565 | 539 454 |  | 2 660 |  | 87 657 967 |
 | 03 – Elaboration de la législation fiscale | Prévision LFI 2013 | 15 868 339 |  |  |  |  | 15 868 339 | 15 868 339 |
@@ -6691,12 +6673,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la | Prévision LFI | 61 640 841 | 322 353 330 | 385 494 171 | 61 640 841 | 322 353 330 | 385 494 171 |
-| + politique économique et financière de la France dans le cadre national, international et européen | Consommation | 59 516 235 | 310 423 383 | 369 939 618 | 59 516 235 | 310 205 414 | 369 721 649 |
-| 02 – Développement international de | Prévision LFI | 74 939 172 | 16 923 682 | 91 932 854 | 74 939 172 | 16 923 682 | 91 932 854 |
-| + l'économie française | Consommation | 71 979 334 | 13 777 987 | 85 757 321 | 71 979 334 | 13 645 247 | 85 624 581 |
-| 03 – Elaboration de la législation | Prévision LFI | 15 732 297 | 0 | 15 732 297 | 15 732 297 | 0 | 15 732 297 |
-| + fiscale | Consommation | 14 670 714 | 0 | 14 670 714 | 14 670 714 | 0 | 14 670 714 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI | 61 640 841 | 322 353 330 | 385 494 171 | 61 640 841 | 322 353 330 | 385 494 171 |
+| + | Consommation | 59 516 235 | 310 423 383 | 369 939 618 | 59 516 235 | 310 205 414 | 369 721 649 |
+| 02 – Développement international de l'économie française | Prévision LFI | 74 939 172 | 16 923 682 | 91 932 854 | 74 939 172 | 16 923 682 | 91 932 854 |
+| + | Consommation | 71 979 334 | 13 777 987 | 85 757 321 | 71 979 334 | 13 645 247 | 85 624 581 |
+| 03 – Elaboration de la législation fiscale | Prévision LFI | 15 732 297 | 0 | 15 732 297 | 15 732 297 | 0 | 15 732 297 |
+| + | Consommation | 14 670 714 | 0 | 14 670 714 | 14 670 714 | 0 | 14 670 714 |
 | Total des crédits prévus en LFI |  | 152 312 310 | 339 277 012 | 493 159 322 | 152 312 310 | 339 277 012 | 493 159 322 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -6 146 029 | -11 614 679 | -17 760 708 | -6 146 029 | -12 614 679 | -18 760 708 |
 | Total des crédits ouverts |  | 146 166 281 | 327 662 333 | 473 828 614 | 146 166 281 | 326 662 333 | 472 828 614 |
@@ -7669,11 +7651,10 @@ Le nombre de robots installés par les entreprises bénéficiaires du programme 
 | + | Consommation 2014 | 200 000 000 | 80 000 000 | 50 000 000 | 330 000 000 |  |
 | 02 – Prêts pour l'industrialisation(nouveau) | Prévision LFI 2014 |  | 30 000 000 |  | 30 000 000 | 30 000 000 |
 | + | Consommation 2014 |  | 30 000 000 |  | 30 000 000 |  |
-| 03 – Usine du futur : | Prévision LFI 2014 |  | 60 000 000 |  | 60 000 000 | 60 000 000 |
-| + robotisation(nouveau) | Consommation 2014 |  | 25 714 000 | 34 286 000 | 60 000 000 |  |
+| 03 – Usine du futur : robotisation(nouveau) | Prévision LFI 2014 |  | 60 000 000 |  | 60 000 000 | 60 000 000 |
+| + | Consommation 2014 |  | 25 714 000 | 34 286 000 | 60 000 000 |  |
 | Total des AE prévues en LFI |  | 200 000 000 | 170 000 000 | 50 000 000 | 420 000 000 | 420 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des AE ouvertes |  | 420 000 000 |  |  | 420 000 000 |  |
 | Total des AE consommées |  | 200 000 000 | 135 714 000 | 84 286 000 | 420 000 000 |  |
 <!-- /tableau -->
@@ -7689,11 +7670,10 @@ Le nombre de robots installés par les entreprises bénéficiaires du programme 
 | + | Consommation 2014 | 200 000 000 | 80 000 000 | 50 000 000 | 330 000 000 |  |
 | 02 – Prêts pour l'industrialisation(nouveau) | Prévision LFI 2014 |  | 30 000 000 |  | 30 000 000 | 30 000 000 |
 | + | Consommation 2014 |  | 30 000 000 |  | 30 000 000 |  |
-| 03 – Usine du futur : | Prévision LFI 2014 |  | 60 000 000 |  | 60 000 000 | 60 000 000 |
-| + robotisation(nouveau) | Consommation 2014 |  | 25 714 000 | 34 286 000 | 60 000 000 |  |
+| 03 – Usine du futur : robotisation(nouveau) | Prévision LFI 2014 |  | 60 000 000 |  | 60 000 000 | 60 000 000 |
+| + | Consommation 2014 |  | 25 714 000 | 34 286 000 | 60 000 000 |  |
 | Total des CP prévus en LFI |  | 200 000 000 | 170 000 000 | 50 000 000 | 420 000 000 | 420 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des CP ouverts |  | 420 000 000 |  |  | 420 000 000 |  |
 | Total des CP consommés |  | 200 000 000 | 135 714 000 | 84 286 000 | 420 000 000 |  |
 <!-- /tableau -->
@@ -7735,12 +7715,12 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Projets industriels | Prévision LFI |  | 330 000 000 | 330 000 000 |  | 330 000 000 | 330 000 000 |
-| + d'avenir(nouveau) | Consommation |  | 330 000 000 | 330 000 000 |  | 330 000 000 | 330 000 000 |
-| 02 – Prêts pour | Prévision LFI |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
-| + l'industrialisation(nouveau) | Consommation |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
-| 03 – Usine du futur : | Prévision LFI |  | 60 000 000 | 60 000 000 |  | 60 000 000 | 60 000 000 |
-| + robotisation(nouveau) | Consommation |  | 60 000 000 | 60 000 000 |  | 60 000 000 | 60 000 000 |
+| 01 – Projets industriels d'avenir(nouveau) | Prévision LFI |  | 330 000 000 | 330 000 000 |  | 330 000 000 | 330 000 000 |
+| + | Consommation |  | 330 000 000 | 330 000 000 |  | 330 000 000 | 330 000 000 |
+| 02 – Prêts pour l'industrialisation(nouveau) | Prévision LFI |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
+| + | Consommation |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
+| 03 – Usine du futur : robotisation(nouveau) | Prévision LFI |  | 60 000 000 | 60 000 000 |  | 60 000 000 | 60 000 000 |
+| + | Consommation |  | 60 000 000 | 60 000 000 |  | 60 000 000 | 60 000 000 |
 | Total des crédits prévus en LFI |  |  | 420 000 000 | 420 000 000 |  | 420 000 000 | 420 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
 | Total des crédits ouverts |  |  | 420 000 000 | 420 000 000 |  | 420 000 000 | 420 000 000 |
@@ -8719,8 +8699,7 @@ Les premières retombées de la mise en place des « quartiers numériques » ne
 | 02 – Usages et technologies du numérique(nouveau) | Prévision LFI 2014 | 175 000 000 | 100 000 000 | 75 000 000 | 350 000 000 | 350 000 000 |
 | + | Consommation 2014 | 175 000 000 | 100 000 000 | 75 000 000 | 350 000 000 |  |
 | Total des AE prévues en LFI |  | 375 000 000 | 115 000 000 | 75 000 000 | 565 000 000 | 565 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des AE ouvertes |  | 565 000 000 |  |  | 565 000 000 |  |
 | Total des AE consommées |  | 375 000 000 | 115 000 000 | 75 000 000 | 565 000 000 |  |
 <!-- /tableau -->
@@ -8737,8 +8716,7 @@ Les premières retombées de la mise en place des « quartiers numériques » ne
 | 02 – Usages et technologies du numérique(nouveau) | Prévision LFI 2014 | 175 000 000 | 100 000 000 | 75 000 000 | 350 000 000 | 350 000 000 |
 | + | Consommation 2014 | 175 000 000 | 100 000 000 | 75 000 000 | 350 000 000 |  |
 | Total des CP prévus en LFI |  | 375 000 000 | 115 000 000 | 75 000 000 | 565 000 000 | 565 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des CP ouverts |  | 565 000 000 |  |  | 565 000 000 |  |
 | Total des CP consommés |  | 375 000 000 | 115 000 000 | 75 000 000 | 565 000 000 |  |
 <!-- /tableau -->

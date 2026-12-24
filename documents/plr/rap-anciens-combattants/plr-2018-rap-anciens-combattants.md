@@ -239,9 +239,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 18 853 790 | 19 400 000 | 18 853 790 | 19 400 000 |
 | 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | Prévision LFI y.c. FDC et ADP | 100 800 472 | 100 792 182 | 100 800 472 | 100 792 182 |
 | + | Consommation | 93 997 397 | 95 847 489 | 94 015 367 | 95 899 426 |
-| › 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant | Prévision LFI y.c. FDC et ADP | 46 444 098 | 46 408 864 | 46 444 098 | 46 408 864 |
+| › 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Prévision LFI y.c. FDC et ADP | 46 444 098 | 46 408 864 | 46 444 098 | 46 408 864 |
 | + | Consommation | 42 314 333 | 44 757 121 | 42 332 303 | 44 809 058 |
-| + l'Occupation |  |  |  |  |  |
 | › 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | Prévision LFI y.c. FDC et ADP | 54 356 374 | 54 383 318 | 54 356 374 | 54 383 318 |
 | + | Consommation | 51 683 064 | 51 090 368 | 51 683 064 | 51 090 368 |
 <!-- /tableau -->
@@ -1357,9 +1356,8 @@ Cette diminution est liée notamment aux facteurs suivants :
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Administration de la dette viagère | Prévision LFI 2018 |  | 1 817 743 717 |  | 1 817 743 717 | 1 817 743 717 |
 | + | Consommation 2018 |  | 1 807 788 960 |  | 1 807 788 960 |  |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations | Prévision LFI 2018 |  | 1 073 900 000 |  | 1 073 900 000 | 1 073 900 000 |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations rattachées | Prévision LFI 2018 |  | 1 073 900 000 |  | 1 073 900 000 | 1 073 900 000 |
 | + | Consommation 2018 |  | 1 069 388 960 |  | 1 069 388 960 |  |
-| + rattachées |  |  |  |  |  |  |
 | › 01.11 – Retraite du combattant | Prévision LFI 2018 |  | 743 843 717 |  | 743 843 717 | 743 843 717 |
 | + | Consommation 2018 |  | 738 400 000 |  | 738 400 000 |  |
 | 02 – Gestion des droits liés aux pensions militaires d'invalidité | Prévision LFI 2018 | 6 100 000 | 129 900 000 |  | 136 000 000 | 136 230 000 |
@@ -1373,19 +1371,17 @@ Cette diminution est liée notamment aux facteurs suivants :
 | 03 – Solidarité | Prévision LFI 2018 | 71 450 945 | 274 110 000 |  | 345 560 945 | 345 560 945 |
 | + | Consommation 2018 | 71 147 421 | 265 123 432 | 0 | 336 270 853 |  |
 | › 03.30 – Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine |  |  |  |  |  |  |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de | Prévision LFI 2018 |  | 247 400 000 |  | 247 400 000 | 247 400 000 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2018 |  | 247 400 000 |  | 247 400 000 | 247 400 000 |
 | + | Consommation 2018 |  | 237 024 674 |  | 237 024 674 |  |
-| + guerre |  |  |  |  |  |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2018 |  | 260 000 |  | 260 000 | 260 000 |
 | + | Consommation 2018 | 1 634 634 | 1 698 758 |  | 3 333 392 |  |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  |  | 50 000 |  | 50 000 | 50 000 |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens | Prévision LFI 2018 |  | 26 400 000 |  | 26 400 000 | 26 400 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2018 |  | 26 400 000 |  | 26 400 000 | 26 400 000 |
 | + | Consommation 2018 |  | 26 400 000 |  | 26 400 000 |  |
-| + combattants (ONAC) |  |  |  |  |  |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2018 | 58 027 168 |  |  | 58 027 168 | 58 027 168 |
 | + | Consommation 2018 | 57 423 643 |  |  | 57 423 643 |  |
-| › 03.36 – Institution nationale des invalides : | Prévision LFI 2018 | 12 089 143 |  |  | 12 089 143 | 12 089 143 |
-| + subventions | Consommation 2018 | 12 089 144 |  | 0 | 12 089 144 |  |
+| › 03.36 – Institution nationale des invalides : subventions | Prévision LFI 2018 | 12 089 143 |  |  | 12 089 143 | 12 089 143 |
+| + | Consommation 2018 | 12 089 144 |  | 0 | 12 089 144 |  |
 | › 03.37 – Conseil national des communes compagnons de la libération - Subventions(nouveau) |  | 1 334 634 |  |  | 1 334 634 | 1 334 634 |
 | 07 – Actions en faveur des rapatriés | Prévision LFI 2018 |  | 17 570 000 |  | 17 570 000 | 17 570 000 |
 | + | Consommation 2018 |  | 19 400 000 |  | 19 400 000 |  |
@@ -1408,9 +1404,8 @@ Cette diminution est liée notamment aux facteurs suivants :
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Administration de la dette viagère | Prévision LFI 2018 |  | 1 817 743 717 |  | 1 817 743 717 | 1 817 743 717 |
 | + | Consommation 2018 |  | 1 807 788 960 |  | 1 807 788 960 |  |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations | Prévision LFI 2018 |  | 1 073 900 000 |  | 1 073 900 000 | 1 073 900 000 |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations rattachées | Prévision LFI 2018 |  | 1 073 900 000 |  | 1 073 900 000 | 1 073 900 000 |
 | + | Consommation 2018 |  | 1 069 388 960 |  | 1 069 388 960 |  |
-| + rattachées |  |  |  |  |  |  |
 | › 01.11 – Retraite du combattant | Prévision LFI 2018 |  | 743 843 717 |  | 743 843 717 | 743 843 717 |
 | + | Consommation 2018 |  | 738 400 000 |  | 738 400 000 |  |
 | 02 – Gestion des droits liés aux pensions militaires d'invalidité | Prévision LFI 2018 | 6 100 000 | 129 900 000 |  | 136 000 000 | 136 230 000 |
@@ -1424,19 +1419,17 @@ Cette diminution est liée notamment aux facteurs suivants :
 | 03 – Solidarité | Prévision LFI 2018 | 71 450 945 | 274 110 000 | 800 000 | 346 360 945 | 346 360 945 |
 | + | Consommation 2018 | 71 147 420 | 265 193 032 | 800 000 | 337 140 452 |  |
 | › 03.30 – Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine |  |  |  |  |  |  |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de | Prévision LFI 2018 |  | 247 400 000 |  | 247 400 000 | 247 400 000 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2018 |  | 247 400 000 |  | 247 400 000 | 247 400 000 |
 | + | Consommation 2018 |  | 237 024 674 |  | 237 024 674 |  |
-| + guerre |  |  |  |  |  |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2018 |  | 260 000 |  | 260 000 | 260 000 |
 | + | Consommation 2018 | 1 634 634 | 1 768 358 |  | 3 402 992 |  |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  |  | 50 000 |  | 50 000 | 50 000 |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens | Prévision LFI 2018 |  | 26 400 000 |  | 26 400 000 | 26 400 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2018 |  | 26 400 000 |  | 26 400 000 | 26 400 000 |
 | + | Consommation 2018 |  | 26 400 000 |  | 26 400 000 |  |
-| + combattants (ONAC) |  |  |  |  |  |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2018 | 58 027 168 |  |  | 58 027 168 | 58 027 168 |
 | + | Consommation 2018 | 57 423 643 |  |  | 57 423 643 |  |
-| › 03.36 – Institution nationale des invalides : | Prévision LFI 2018 | 12 089 143 |  | 800 000 | 12 889 143 | 12 889 143 |
-| + subventions | Consommation 2018 | 12 089 143 |  | 800 000 | 12 889 143 |  |
+| › 03.36 – Institution nationale des invalides : subventions | Prévision LFI 2018 | 12 089 143 |  | 800 000 | 12 889 143 | 12 889 143 |
+| + | Consommation 2018 | 12 089 143 |  | 800 000 | 12 889 143 |  |
 | › 03.37 – Conseil national des communes compagnons de la libération - Subventions(nouveau) |  | 1 334 634 |  |  | 1 334 634 | 1 334 634 |
 | 07 – Actions en faveur des rapatriés | Prévision LFI 2018 |  | 17 570 000 |  | 17 570 000 | 17 570 000 |
 | + | Consommation 2018 |  | 19 400 000 |  | 19 400 000 |  |
@@ -1461,9 +1454,8 @@ Cette diminution est liée notamment aux facteurs suivants :
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Administration de la dette viagère | Prévision LFI 2017 |  | 1 889 350 000 |  | 1 889 350 000 | 1 889 350 000 |
 | + | Consommation 2017 |  | 1 875 408 502 |  |  | 1 875 408 502 |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations | Prévision LFI 2017 |  | 1 141 350 000 |  | 1 141 350 000 | 1 141 350 000 |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations rattachées | Prévision LFI 2017 |  | 1 141 350 000 |  | 1 141 350 000 | 1 141 350 000 |
 | + | Consommation 2017 |  | 1 134 396 502 |  |  | 1 134 396 502 |
-| + rattachées |  |  |  |  |  |  |
 | › 01.11 – Retraite du combattant | Prévision LFI 2017 |  | 748 000 000 |  | 748 000 000 | 748 000 000 |
 | + | Consommation 2017 |  | 741 012 000 |  |  | 741 012 000 |
 | 02 – Gestion des droits liés aux pensions militaires d'invalidité | Prévision LFI 2017 | 4 700 000 | 139 000 000 |  | 143 700 000 | 143 930 000 |
@@ -1476,20 +1468,18 @@ Cette diminution est liée notamment aux facteurs suivants :
 | + | Consommation 2017 |  | 84 335 341 |  |  | 84 335 341 |
 | 03 – Solidarité | Prévision LFI 2017 | 68 890 632 | 279 168 010 | 5 000 000 | 353 058 642 | 353 058 642 |
 | + | Consommation 2017 | 69 658 898 | 271 594 091 | 5 000 000 |  | 346 252 989 |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes | Prévision LFI 2017 | 0 | 252 000 000 |  | 252 000 000 | 252 000 000 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2017 | 0 | 252 000 000 |  | 252 000 000 | 252 000 000 |
 | + | Consommation 2017 |  | 244 668 945 |  |  | 244 668 945 |
-| + de guerre |  |  |  |  |  |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2017 |  | 658 010 |  | 658 010 | 658 010 |
 | + | Consommation 2017 | 1 632 499 | 470 146 |  |  | 2 102 645 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2017 |  | 110 000 |  | 110 000 | 110 000 |
 | + | Consommation 2017 |  | 55 000 |  |  | 55 000 |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national des | Prévision LFI 2017 |  | 26 400 000 |  | 26 400 000 | 26 400 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2017 |  | 26 400 000 |  | 26 400 000 | 26 400 000 |
 | + | Consommation 2017 |  | 26 400 000 |  |  | 26 400 000 |
-| + anciens combattants (ONAC) |  |  |  |  |  |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2017 | 56 801 489 |  |  | 56 801 489 | 56 801 489 |
 | + | Consommation 2017 | 55 937 256 |  |  |  | 55 937 256 |
-| › 03.36 – Institution nationale des invalides : | Prévision LFI 2017 | 12 089 143 |  | 5 000 000 | 17 089 143 | 17 089 143 |
-| + subventions | Consommation 2017 | 12 089 143 |  | 5 000 000 |  | 17 089 143 |
+| › 03.36 – Institution nationale des invalides : subventions | Prévision LFI 2017 | 12 089 143 |  | 5 000 000 | 17 089 143 | 17 089 143 |
+| + | Consommation 2017 | 12 089 143 |  | 5 000 000 |  | 17 089 143 |
 | 07 – Actions en faveur des rapatriés | Prévision LFI 2017 |  | 17 270 000 |  | 17 270 000 | 17 270 000 |
 | + | Consommation 2017 | 433 790 | 18 420 000 |  |  | 18 853 790 |
 | Total des AE prévues en LFI |  | 73 590 632 | 2 324 788 010 | 5 000 000 | 2 403 378 642 | 2 403 608 642 |
@@ -1508,9 +1498,8 @@ Cette diminution est liée notamment aux facteurs suivants :
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Administration de la dette viagère | Prévision LFI 2017 |  | 1 889 350 000 |  | 1 889 350 000 | 1 889 350 000 |
 | + | Consommation 2017 |  | 1 875 408 503 |  |  | 1 875 408 503 |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations | Prévision LFI 2017 |  | 1 141 350 000 |  | 1 141 350 000 | 1 141 350 000 |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations rattachées | Prévision LFI 2017 |  | 1 141 350 000 |  | 1 141 350 000 | 1 141 350 000 |
 | + | Consommation 2017 |  | 1 134 396 503 |  |  | 1 134 396 503 |
-| + rattachées |  |  |  |  |  |  |
 | › 01.11 – Retraite du combattant | Prévision LFI 2017 |  | 748 000 000 |  | 748 000 000 | 748 000 000 |
 | + | Consommation 2017 |  | 741 012 000 |  |  | 741 012 000 |
 | 02 – Gestion des droits liés aux pensions militaires d'invalidité | Prévision LFI 2017 | 4 700 000 | 139 000 000 |  | 143 700 000 | 143 930 000 |
@@ -1523,20 +1512,18 @@ Cette diminution est liée notamment aux facteurs suivants :
 | + | Consommation 2017 |  | 84 335 341 |  |  | 84 335 341 |
 | 03 – Solidarité | Prévision LFI 2017 | 68 890 632 | 279 168 010 |  | 348 058 642 | 348 058 642 |
 | + | Consommation 2017 | 69 658 898 | 271 529 691 | 0 |  | 341 188 589 |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes | Prévision LFI 2017 | 0 | 252 000 000 |  | 252 000 000 | 252 000 000 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2017 | 0 | 252 000 000 |  | 252 000 000 | 252 000 000 |
 | + | Consommation 2017 |  | 244 668 945 |  |  | 244 668 945 |
-| + de guerre |  |  |  |  |  |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2017 |  | 658 010 |  | 658 010 | 658 010 |
 | + | Consommation 2017 | 1 632 499 | 405 746 |  |  | 2 038 245 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2017 |  | 110 000 |  | 110 000 | 110 000 |
 | + | Consommation 2017 |  | 55 000 |  |  | 55 000 |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national des | Prévision LFI 2017 |  | 26 400 000 |  | 26 400 000 | 26 400 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2017 |  | 26 400 000 |  | 26 400 000 | 26 400 000 |
 | + | Consommation 2017 |  | 26 400 000 |  |  | 26 400 000 |
-| + anciens combattants (ONAC) |  |  |  |  |  |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2017 | 56 801 489 |  |  | 56 801 489 | 56 801 489 |
 | + | Consommation 2017 | 55 937 256 |  |  |  | 55 937 256 |
-| › 03.36 – Institution nationale des invalides : | Prévision LFI 2017 | 12 089 143 |  |  | 12 089 143 | 12 089 143 |
-| + subventions | Consommation 2017 | 12 089 143 |  | 0 |  | 12 089 143 |
+| › 03.36 – Institution nationale des invalides : subventions | Prévision LFI 2017 | 12 089 143 |  |  | 12 089 143 | 12 089 143 |
+| + | Consommation 2017 | 12 089 143 |  | 0 |  | 12 089 143 |
 | 07 – Actions en faveur des rapatriés | Prévision LFI 2017 |  | 17 270 000 |  | 17 270 000 | 17 270 000 |
 | + | Consommation 2017 | 433 790 | 18 420 000 |  |  | 18 853 790 |
 | Total des CP prévus en LFI |  | 73 590 632 | 2 324 788 010 |  | 2 398 378 642 | 2 398 608 642 |
@@ -1681,9 +1668,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Administration de la dette viagère | Prévision LFI |  | 1 817 743 717 | 1 817 743 717 |  | 1 817 743 717 | 1 817 743 717 |
 | + | Consommation |  | 1 807 788 960 | 1 807 788 960 |  | 1 807 788 960 | 1 807 788 960 |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations | Prévision LFI |  | 1 073 900 000 | 1 073 900 000 |  | 1 073 900 000 | 1 073 900 000 |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations rattachées | Prévision LFI |  | 1 073 900 000 | 1 073 900 000 |  | 1 073 900 000 | 1 073 900 000 |
 | + | Consommation |  | 1 069 388 960 | 1 069 388 960 |  | 1 069 388 960 | 1 069 388 960 |
-| + rattachées |  |  |  |  |  |  |  |
 | › 01.11 – Retraite du combattant | Prévision LFI |  | 743 843 717 | 743 843 717 |  | 743 843 717 | 743 843 717 |
 | + | Consommation |  | 738 400 000 | 738 400 000 |  | 738 400 000 | 738 400 000 |
 | 02 – Gestion des droits liés aux pensions militaires d'invalidité | Prévision LFI |  | 136 000 000 | 136 230 000 |  | 136 000 000 | 136 230 000 |
@@ -1697,19 +1683,17 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 | 03 – Solidarité | Prévision LFI |  | 345 560 945 | 345 560 945 |  | 346 360 945 | 346 360 945 |
 | + | Consommation |  | 336 270 853 | 336 270 853 |  | 337 140 452 | 337 140 452 |
 | › 03.30 – Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine |  |  |  |  |  |  |  |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes | Prévision LFI |  | 247 400 000 | 247 400 000 |  | 247 400 000 | 247 400 000 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI |  | 247 400 000 | 247 400 000 |  | 247 400 000 | 247 400 000 |
 | + | Consommation |  | 237 024 674 | 237 024 674 |  | 237 024 674 | 237 024 674 |
-| + de guerre |  |  |  |  |  |  |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI |  | 260 000 | 260 000 |  | 260 000 | 260 000 |
 | + | Consommation |  | 3 333 392 | 3 333 392 |  | 3 402 992 | 3 402 992 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national des | Prévision LFI |  | 26 400 000 | 26 400 000 |  | 26 400 000 | 26 400 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI |  | 26 400 000 | 26 400 000 |  | 26 400 000 | 26 400 000 |
 | + | Consommation |  | 26 400 000 | 26 400 000 |  | 26 400 000 | 26 400 000 |
-| + anciens combattants (ONAC) |  |  |  |  |  |  |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI |  | 58 027 168 | 58 027 168 |  | 58 027 168 | 58 027 168 |
 | + | Consommation |  | 57 423 643 | 57 423 643 |  | 57 423 643 | 57 423 643 |
-| › 03.36 – Institution nationale des invalides : | Prévision LFI |  | 12 089 143 | 12 089 143 |  | 12 889 143 | 12 889 143 |
-| + subventions | Consommation |  | 12 089 144 | 12 089 144 |  | 12 889 143 | 12 889 143 |
+| › 03.36 – Institution nationale des invalides : subventions | Prévision LFI |  | 12 089 143 | 12 089 143 |  | 12 889 143 | 12 889 143 |
+| + | Consommation |  | 12 089 144 | 12 089 144 |  | 12 889 143 | 12 889 143 |
 | › 03.37 – Conseil national des communes compagnons de la libération - Subventions(nouveau) |  |  | 1 334 634 | 1 334 634 |  | 1 334 634 | 1 334 634 |
 | 07 – Actions en faveur des rapatriés | Prévision LFI |  | 17 570 000 | 17 570 000 |  | 17 570 000 | 17 570 000 |
 | + | Consommation |  | 19 400 000 | 19 400 000 |  | 19 400 000 | 19 400 000 |
@@ -3448,10 +3432,10 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la | Prévision LFI 2018 | 1 749 981 | 467 799 | 44 191 084 | 46 408 864 | 46 408 864 |
-| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Consommation 2018 | 1 622 654 | 250 467 | 42 884 000 | 44 757 121 |  |
-| 02 – Indemnisation des victimes d'actes de | Prévision LFI 2018 |  | 278 055 | 54 105 263 | 54 383 318 | 54 383 318 |
-| + barbarie durant la seconde guerre mondiale | Consommation 2018 |  | 261 368 | 50 829 000 | 51 090 368 |  |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Prévision LFI 2018 | 1 749 981 | 467 799 | 44 191 084 | 46 408 864 | 46 408 864 |
+| + | Consommation 2018 | 1 622 654 | 250 467 | 42 884 000 | 44 757 121 |  |
+| 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | Prévision LFI 2018 |  | 278 055 | 54 105 263 | 54 383 318 | 54 383 318 |
+| + | Consommation 2018 |  | 261 368 | 50 829 000 | 51 090 368 |  |
 | Total des AE prévues en LFI |  | 1 749 981 | 745 854 | 98 296 347 | 100 792 182 | 100 792 182 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | 0 | \+1 886 240 |  | \+1 886 240 |  |
@@ -3466,10 +3450,10 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la | Prévision LFI 2018 | 1 749 981 | 467 799 | 44 191 084 | 46 408 864 | 46 408 864 |
-| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Consommation 2018 | 1 622 654 | 302 404 | 42 884 000 | 44 809 058 |  |
-| 02 – Indemnisation des victimes d'actes de | Prévision LFI 2018 |  | 278 055 | 54 105 263 | 54 383 318 | 54 383 318 |
-| + barbarie durant la seconde guerre mondiale | Consommation 2018 |  | 261 368 | 50 829 000 | 51 090 368 |  |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Prévision LFI 2018 | 1 749 981 | 467 799 | 44 191 084 | 46 408 864 | 46 408 864 |
+| + | Consommation 2018 | 1 622 654 | 302 404 | 42 884 000 | 44 809 058 |  |
+| 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | Prévision LFI 2018 |  | 278 055 | 54 105 263 | 54 383 318 | 54 383 318 |
+| + | Consommation 2018 |  | 261 368 | 50 829 000 | 51 090 368 |  |
 | Total des CP prévus en LFI |  | 1 749 981 | 745 854 | 98 296 347 | 100 792 182 | 100 792 182 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | 0 | \+1 886 240 |  | \+1 886 240 |  |
@@ -3489,10 +3473,10 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la | Prévision LFI 2017 | 1 753 726 | 473 586 | 44 216 786 | 46 444 098 | 46 444 098 |
-| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Consommation 2017 | 1 624 656 | 397 677 | 40 292 000 |  | 42 314 333 |
-| 02 – Indemnisation des victimes d'actes | Prévision LFI 2017 |  | 270 834 | 54 085 540 | 54 356 374 | 54 356 374 |
-| + de barbarie durant la seconde guerre mondiale | Consommation 2017 |  | 269 064 | 51 414 000 |  | 51 683 064 |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Prévision LFI 2017 | 1 753 726 | 473 586 | 44 216 786 | 46 444 098 | 46 444 098 |
+| + | Consommation 2017 | 1 624 656 | 397 677 | 40 292 000 |  | 42 314 333 |
+| 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | Prévision LFI 2017 |  | 270 834 | 54 085 540 | 54 356 374 | 54 356 374 |
+| + | Consommation 2017 |  | 269 064 | 51 414 000 |  | 51 683 064 |
 | Total des AE prévues en LFI |  | 1 753 726 | 744 420 | 98 302 326 | 100 800 472 | 100 800 472 |
 | Total des AE consommées |  | 1 624 656 | 666 741 | 91 706 000 |  | 93 997 397 |
 <!-- /tableau -->
@@ -3504,10 +3488,10 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la | Prévision LFI 2017 | 1 753 726 | 473 586 | 44 216 786 | 46 444 098 | 46 444 098 |
-| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Consommation 2017 | 1 624 656 | 415 647 | 40 292 000 |  | 42 332 303 |
-| 02 – Indemnisation des victimes d'actes | Prévision LFI 2017 |  | 270 834 | 54 085 540 | 54 356 374 | 54 356 374 |
-| + de barbarie durant la seconde guerre mondiale | Consommation 2017 |  | 269 064 | 51 414 000 |  | 51 683 064 |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Prévision LFI 2017 | 1 753 726 | 473 586 | 44 216 786 | 46 444 098 | 46 444 098 |
+| + | Consommation 2017 | 1 624 656 | 415 647 | 40 292 000 |  | 42 332 303 |
+| 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | Prévision LFI 2017 |  | 270 834 | 54 085 540 | 54 356 374 | 54 356 374 |
+| + | Consommation 2017 |  | 269 064 | 51 414 000 |  | 51 683 064 |
 | Total des CP prévus en LFI |  | 1 753 726 | 744 420 | 98 302 326 | 100 800 472 | 100 800 472 |
 | Total des CP consommés |  | 1 624 656 | 684 711 | 91 706 000 |  | 94 015 367 |
 <!-- /tableau -->
@@ -3598,10 +3582,10 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la | Prévision LFI | 1 749 981 | 44 658 883 | 46 408 864 | 1 749 981 | 44 658 883 | 46 408 864 |
-| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Consommation | 1 622 654 | 43 134 467 | 44 757 121 | 1 622 654 | 43 186 404 | 44 809 058 |
-| 02 – Indemnisation des victimes d'actes | Prévision LFI |  | 54 383 318 | 54 383 318 |  | 54 383 318 | 54 383 318 |
-| + de barbarie durant la seconde guerre mondiale | Consommation |  | 51 090 368 | 51 090 368 |  | 51 090 368 | 51 090 368 |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Prévision LFI | 1 749 981 | 44 658 883 | 46 408 864 | 1 749 981 | 44 658 883 | 46 408 864 |
+| + | Consommation | 1 622 654 | 43 134 467 | 44 757 121 | 1 622 654 | 43 186 404 | 44 809 058 |
+| 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | Prévision LFI |  | 54 383 318 | 54 383 318 |  | 54 383 318 | 54 383 318 |
+| + | Consommation |  | 51 090 368 | 51 090 368 |  | 51 090 368 | 51 090 368 |
 | Total des crédits prévus en LFI |  | 1 749 981 | 99 042 201 | 100 792 182 | 1 749 981 | 99 042 201 | 100 792 182 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+1 886 240 | \+1 886 240 | 0 | \+1 886 240 | \+1 886 240 |
 | Total des crédits ouverts |  | 1 749 981 | 100 928 441 | 102 678 422 | 1 749 981 | 100 928 441 | 102 678 422 |

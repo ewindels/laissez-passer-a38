@@ -341,10 +341,8 @@ Les prévisions (de 2023 à 2026) ont été réalisées par une incrémentation 
 | + | PLF 2024 | 1 208 300 000 | -0,33 % |  | 1 208 300 000 | -0,33 % |  |
 | 03 – Fonds d'indemnisation des victimes de l'amiante | LFI 2023 | 8 000 000 |  |  | 8 000 000 |  |  |
 | + | PLF 2024 | 8 000 000 |  |  | 8 000 000 |  |  |
-| 379 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et | LFI 2023 | 1 930 400 000 |  |  | 1 930 400 000 |  |  |
+| 379 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | LFI 2023 | 1 930 400 000 |  |  | 1 930 400 000 |  |  |
 | + | PLF 2024 | 906 900 000 | -53,02 % |  | 906 900 000 | -53,02 % |  |
-| + reversement des recettes de la Facilité pour la |  |  |  |  |  |  |  |
-| + Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) |  |  |  |  |  |  |  |
 | 02 – Ségur investissement du PNRR | LFI 2023 | 1 930 400 000 |  |  | 1 930 400 000 |  |  |
 | + | PLF 2024 | 906 900 000 | -53,02 % |  | 906 900 000 | -53,02 % |  |
 | Totaux | LFI 2023 | 3 363 491 268 |  |  | 3 366 791 268 |  |  |
@@ -383,10 +381,10 @@ Les prévisions (de 2023 à 2026) ont été réalisées par une incrémentation 
 | + | PLF 2024 | 1 216 300 000 | -0,33 % |  | 1 216 300 000 | -0,33 % |  |
 | + | Prévision indicative 2025 | 1 240 000 000 | \+1,95 % |  | 1 240 000 000 | \+1,95 % |  |
 | + | Prévision indicative 2026 | 1 274 600 000 | \+2,79 % |  | 1 274 600 000 | \+2,79 % |  |
-| 379 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et | LFI 2023 | 1 930 400 000 |  |  | 1 930 400 000 |  |  |
+| 379 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | LFI 2023 | 1 930 400 000 |  |  | 1 930 400 000 |  |  |
 | + | PLF 2024 | 906 900 000 | -53,02 % |  | 906 900 000 | -53,02 % |  |
-| + reversement des recettes de la Facilité pour la | Prévision indicative 2025 | 434 000 000 | -52,14 % |  | 434 000 000 | -52,14 % |  |
-| + Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision indicative 2026 | 519 400 000 | \+19,68 % |  | 519 400 000 | \+19,68 % |  |
+| + | Prévision indicative 2025 | 434 000 000 | -52,14 % |  | 434 000 000 | -52,14 % |  |
+| + | Prévision indicative 2026 | 519 400 000 | \+19,68 % |  | 519 400 000 | \+19,68 % |  |
 | Titre 3 – Dépenses de fonctionnement | LFI 2023 | 1 930 400 000 |  |  | 1 930 400 000 |  |  |
 | + | PLF 2024 | 906 900 000 | -53,02 % |  | 906 900 000 | -53,02 % |  |
 | + | Prévision indicative 2025 | 434 000 000 | -52,14 % |  | 434 000 000 | -52,14 % |  |

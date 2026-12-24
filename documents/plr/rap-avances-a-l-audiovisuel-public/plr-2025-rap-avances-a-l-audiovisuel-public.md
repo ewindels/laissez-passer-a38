@@ -4443,8 +4443,7 @@ Les versements réalisés au titre de ces projets s’inscrivent dans une démar
 | 06 – TV5 Monde | Prévision LFI 2025 | 0 | 0 |
 | + | Consommation 2025 | 0 |  |
 | Total des AE prévues en LFI |  | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |
 | Total des AE ouvertes |  | 0 |  |
 | Total des AE consommées |  | 0 |  |
 <!-- /tableau -->
@@ -4469,8 +4468,7 @@ Les versements réalisés au titre de ces projets s’inscrivent dans une démar
 | 06 – TV5 Monde | Prévision LFI 2025 | 0 | 0 |
 | + | Consommation 2025 | 0 |  |
 | Total des CP prévus en LFI |  | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |
 | Total des CP ouverts |  | 0 |  |
 | Total des CP consommés |  | 0 |  |
 <!-- /tableau -->

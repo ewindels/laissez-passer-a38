@@ -338,8 +338,8 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 | + | PLF 2025 | 80 546 923 | \+1,15 % |  | 80 546 923 | \+1,15 % |  |
 | › 03-06 – Exonérations liées aux structures agréées | LFI 2024 | 9 253 935 |  |  | 9 253 935 |  |  |
 | + | PLF 2025 | 9 873 602 | \+6,70 % |  | 9 873 602 | \+6,70 % |  |
-| 04 – Insertion des jeunes sur le marché du travail- | LFI 2024 | 1 081 419 195 |  |  | 1 084 370 455 |  |  |
-| + Contrat d'engagement jeunes (CEJ) | PLF 2025 | 963 931 292 | -10,86 % |  | 980 189 640 | -9,61 % |  |
+| 04 – Insertion des jeunes sur le marché du travail-Contrat d'engagement jeunes (CEJ) | LFI 2024 | 1 081 419 195 |  |  | 1 084 370 455 |  |  |
+| + | PLF 2025 | 963 931 292 | -10,86 % |  | 980 189 640 | -9,61 % |  |
 | › 04-01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi | LFI 2024 | 964 014 286 |  |  | 964 014 286 |  |  |
 | + | PLF 2025 | 844 194 632 | -12,43 % |  | 844 194 632 | -12,43 % |  |
 | › 04-02 – Structures d'accompagnement des jeunes vers l'emploi | LFI 2024 | 117 404 909 |  |  | 120 356 169 |  |  |
@@ -354,9 +354,8 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 | + | PLF 2025 | 3 243 144 901 | -16,73 % |  | 3 464 537 422 | -1,55 % |  |
 | › 01-03 – Exonérations liées à l'apprentissage | LFI 2024 | 1 696 854 099 |  |  | 1 696 854 099 |  |  |
 | + | PLF 2025 | 1 309 574 227 | -22,82 % |  | 1 309 574 227 | -22,82 % |  |
-| › 01-04 – Financement des contrats de professionnalisation dans le cadre d'une | LFI 2024 | 303 028 832 |  |  | 273 125 949 |  |  |
+| › 01-04 – Financement des contrats de professionnalisation dans le cadre d'une formation continue | LFI 2024 | 303 028 832 |  |  | 273 125 949 |  |  |
 | + | PLF 2025 | 4 000 000 | -98,68 % |  | 29 901 809 | -89,05 % |  |
-| + formation continue |  |  |  |  |  |  |  |
 | 02 – Formation professionnelle des demandeurs d'emploi | LFI 2024 | 1 157 403 862 |  | 800 000 000 | 1 542 974 552 |  | 880 000 000 |
 | + | PLF 2025 | 941 243 862 | -18,68 % |  | 1 158 461 173 | -24,92 % |  |
 | › 02-01 – Formation des demandeurs d'emploi aux métiers recrutant sur le marché du travail | LFI 2024 | 1 007 660 000 |  | 800 000 000 | 1 395 000 549 |  | 880 000 000 |
@@ -370,9 +369,8 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 | l'emploi |  |  |  |  |  |  |  |
 | › 03-01 – Activité partielle | LFI 2024 | 225 882 687 |  |  | 225 882 687 |  |  |
 | + | PLF 2025 | 154 900 000 | -31,42 % |  | 154 900 000 | -31,42 % |  |
-| › 03-02 – Préservation de l'emploi face aux mutations et difficultés économiques et | LFI 2024 | 2 300 000 |  |  | 2 300 000 |  |  |
+| › 03-02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | LFI 2024 | 2 300 000 |  |  | 2 300 000 |  |  |
 | + | PLF 2025 | 2 300 000 |  |  | 2 300 000 |  |  |
-| + sectorielles et accompagnement des licenciements |  |  |  |  |  |  |  |
 | › 03-03 – Anticipation des besoins en compétences | LFI 2024 | 50 355 029 |  |  | 50 305 590 |  |  |
 | + | PLF 2025 | 43 124 378 | -14,36 % |  | 43 085 049 | -14,35 % |  |
 | › 03-04 – Evaluation et certification des compétences | LFI 2024 | 6 000 000 |  |  | 19 090 000 |  |  |
@@ -387,9 +385,8 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | › 05-02 – Exonérations TEPA | LFI 2024 | 970 089 984 |  |  | 970 089 984 |  |  |
 | + | PLF 2025 | 860 241 126 | -11,32 % |  | 860 241 126 | -11,32 % |  |
-| › 05-03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de zones | LFI 2024 | 73 590 292 |  |  | 73 590 291 |  |  |
+| › 05-03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de zones géographiques en difficulté | LFI 2024 | 73 590 292 |  |  | 73 590 291 |  |  |
 | + | PLF 2025 | 88 802 252 | \+20,67 % |  | 88 802 252 | \+20,67 % |  |
-| + géographiques en difficulté |  |  |  |  |  |  |  |
 | › 05-04 – Emplois francs | LFI 2024 | 273 872 800 |  |  | 104 049 905 |  |  |
 | + | PLF 2025 |  | -100,00 % |  | 91 434 615 | -12,12 % |  |
 | › 05-05 – Mesures d'accompagnement à la création d'entreprises | LFI 2024 | 27 500 000 |  |  | 25 700 000 |  |  |
@@ -419,12 +416,10 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 | 13 – Politique des ressources humaines | LFI 2024 | 16 824 572 | -100,00 % |  | 15 895 330 | -100,00 % |  |
 | 14 – Personnels mettant en œuvre les politiques d'accès et retour à l'emploi | LFI 2024 | 68 055 815 |  |  | 68 055 815 |  |  |
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
-| 15 – Personnels mettant en œuvre les politiques d'accompagnement des mutations économiques | LFI 2024 | 102 878 915 |  |  | 102 878 915 |  |  |
+| 15 – Personnels mettant en œuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | LFI 2024 | 102 878 915 |  |  | 102 878 915 |  |  |
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
-| + et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des | LFI 2024 | 333 290 038 |  |  | 333 290 038 |  |  |
+| 16 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2024 | 333 290 038 |  |  | 333 290 038 |  |  |
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
-| + relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | LFI 2024 | 20 338 706 |  |  | 20 338 706 |  |  |
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 18 – Personnels transversaux et de soutien | LFI 2024 | 70 994 181 | -100,00 % |  | 70 994 181 | -100,00 % |  |
@@ -6145,27 +6140,22 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | LFI 2024 | 0 | 0 | 68 055 815 | 0 | 68 055 815 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | LFI 2024 | 0 | 0 | 102 878 915 | 0 | 102 878 915 | 0 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | LFI 2024 | 0 | 0 | 102 878 915 | 0 | 102 878 915 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité | LFI 2024 | 0 | 0 | 333 290 038 | 0 | 333 290 038 | 0 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2024 | 0 | 0 | 333 290 038 | 0 | 333 290 038 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | LFI 2024 | 0 | 0 | 20 338 706 | 0 | 20 338 706 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 18 – Personnels transversaux et de soutien | LFI 2024 | 0 | 0 | 70 994 181 | 0 | 70 994 181 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation professionnelle | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 201 214 756 | 0 | 201 214 756 | 0 |
-| + professionnelle |  |  |  |  |  |  |  |
 | 21 – Personnels mettant en œuvre les politiques sociales et de la santé | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 322 244 477 | 0 | 322 244 477 | 0 |
-| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 370 534 972 | 0 | 370 534 972 | 0 |
-| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
-| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et les hommes | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 16 086 344 | 0 | 16 086 344 | 0 |
-| + et les hommes |  |  |  |  |  |  |  |
 | 24 – Personnels transversaux et de soutien | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 161 989 385 | 0 | 161 989 385 | 0 |
 | 31 – Affaires immobilières | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -6214,27 +6204,22 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | LFI 2024 | 0 | 0 | 68 055 815 | 0 | 68 055 815 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | LFI 2024 | 0 | 0 | 102 878 915 | 0 | 102 878 915 | 0 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | LFI 2024 | 0 | 0 | 102 878 915 | 0 | 102 878 915 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité | LFI 2024 | 0 | 0 | 333 290 038 | 0 | 333 290 038 | 0 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2024 | 0 | 0 | 333 290 038 | 0 | 333 290 038 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | LFI 2024 | 0 | 0 | 20 338 706 | 0 | 20 338 706 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 18 – Personnels transversaux et de soutien | LFI 2024 | 0 | 0 | 70 994 181 | 0 | 70 994 181 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation professionnelle | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 201 214 756 | 0 | 201 214 756 | 0 |
-| + professionnelle |  |  |  |  |  |  |  |
 | 21 – Personnels mettant en œuvre les politiques sociales et de la santé | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 322 244 477 | 0 | 322 244 477 | 0 |
-| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 370 534 972 | 0 | 370 534 972 | 0 |
-| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
-| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et les hommes | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 16 086 344 | 0 | 16 086 344 | 0 |
-| + et les hommes |  |  |  |  |  |  |  |
 | 24 – Personnels transversaux et de soutien | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 161 989 385 | 0 | 161 989 385 | 0 |
 | 31 – Affaires immobilières | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |

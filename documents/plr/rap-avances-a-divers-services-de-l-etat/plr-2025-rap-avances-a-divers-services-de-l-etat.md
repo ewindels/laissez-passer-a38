@@ -308,23 +308,20 @@ Les prêts et avances constituent un relais financier provisoire pour les béné
 <!-- tableau id=p012-t239 pages=12 lignes="Prévision LFI|Exécution" -->
 | Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
-| 821 - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la | Prévision LFI |  | 10 000 000 000 | 10 000 000 000 |  |
+| 821 - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI |  | 10 000 000 000 | 10 000 000 000 |  |
 | + | Exécution |  | 6 809 630 000 | 6 809 630 000 |  |
-| + politique agricole commune |  |  |  |  |  |
 | 823 - Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI |  | 260 000 000 | 260 000 000 |  |
 | + | Exécution |  | 59 100 000 | 59 100 000 |  |
 | 824 - Prêts et avances à des services de l'État | Prévision LFI |  | 73 164 171 | 73 164 171 |  |
 | + | Exécution |  | 0 | 0 |  |
-| 825 - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des | Prévision LFI |  | 15 000 000 | 15 000 000 |  |
+| 825 - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI |  | 15 000 000 | 15 000 000 |  |
 | + | Exécution |  | 0 | 0 |  |
-| + infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |
 | 826 - Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | Prévision LFI |  | 0 | 0 |  |
 | + | Exécution |  | 0 | 0 |  |
 | 827 - Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 | Prévision LFI |  | 0 | 0 |  |
 | + | Exécution |  | 0 | 0 |  |
-| 828 - Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la | Prévision LFI |  | 0 | 0 |  |
+| 828 - Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 | Prévision LFI |  | 0 | 0 |  |
 | + | Exécution |  | 0 | 0 |  |
-| + covid-19 |  |  |  |  |  |
 | 830 - Prêts à FranceAgriMer au titre des préfinancements de fonds européens | Prévision LFI |  | 70 000 000 | 70 000 000 |  |
 | + | Exécution |  | 40 000 000 | 40 000 000 |  |
 | Total et solde | Prévision LFI | 10 971 275 696 | 10 418 164 171 | 10 418 164 171 | \+553 111 525 |
@@ -623,9 +620,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- tableau id=p022-t239 pages=22 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 | Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
 | --- | --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole | Prévision LFI y.c. FdC et AdP | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI y.c. FdC et AdP | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
 | + | Consommation | 7 552 942 000 | 6 809 630 000 | 7 552 942 000 | 6 809 630 000 |
-| + commune |  |  |  |  |  |
 | 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI y.c. FdC et AdP | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
 | + | Consommation | 7 552 942 000 | 6 809 630 000 | 7 552 942 000 | 6 809 630 000 |
 | 823 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI y.c. FdC et AdP | 210 000 000 | 260 000 000 | 210 000 000 | 260 000 000 |
@@ -636,11 +632,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 0 | 0 | 0 | 0 |
 | 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI y.c. FdC et AdP | 238 217 124 | 73 164 171 | 238 217 124 | 73 164 171 |
 | + | Consommation | 0 | 0 | 0 | 0 |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
 | + | Consommation | 0 | 0 | 0 | 0 |
-| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| + Benfluorex | Consommation | 0 | 0 | 0 | 0 |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
 | 826 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 0 | 0 | 0 |
 | 827 – Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
@@ -649,8 +644,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 0 | 0 | 0 | 0 |
 | 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | Prévision LFI y.c. FdC et AdP | 70 000 000 | 70 000 000 | 70 000 000 | 70 000 000 |
 | + | Consommation | 70 000 000 | 40 000 000 | 70 000 000 | 40 000 000 |
-| 01 – Prêts au titre du financement des aides européennes versées à | Prévision LFI y.c. FdC et AdP | 70 000 000 | 70 000 000 | 70 000 000 | 70 000 000 |
-| + FranceAgriMer | Consommation | 70 000 000 | 40 000 000 | 70 000 000 | 40 000 000 |
+| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | Prévision LFI y.c. FdC et AdP | 70 000 000 | 70 000 000 | 70 000 000 | 70 000 000 |
+| + | Consommation | 70 000 000 | 40 000 000 | 70 000 000 | 40 000 000 |
 <!-- /tableau -->
 
 <!-- p. 23 -->

@@ -4172,12 +4172,10 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format D d
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Garde et contrôle des personnes placées sous main | Prévision LFI 2023 | 2 323 228 013 | 355 757 203 | 771 962 363 |  |  | 3 450 947 579 | 3 453 672 579 |
+| 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2023 | 2 323 228 013 | 355 757 203 | 771 962 363 |  |  | 3 450 947 579 | 3 453 672 579 |
 | + | Consommation 2023 | 2 404 079 080 | 357 255 425 | 568 632 389 | -14 485 |  | 3 329 952 410 |  |
-| + de justice |  |  |  |  |  |  |  |  |
-| 02 – Accueil et accompagnement des personnes placées sous | Prévision LFI 2023 | 427 934 199 | 1 054 668 739 |  | 15 786 803 |  | 1 498 389 741 | 1 498 464 741 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2023 | 427 934 199 | 1 054 668 739 |  | 15 786 803 |  | 1 498 389 741 | 1 498 464 741 |
 | + | Consommation 2023 | 329 040 369 | 979 452 146 | 7 498 321 | 14 040 412 |  | 1 330 031 247 |  |
-| + main de justice |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2023 | 314 950 989 | 145 658 149 |  |  |  | 460 609 138 | 461 009 138 |
 | + | Consommation 2023 | 261 573 000 | 205 460 396 | 3 318 965 | 226 579 | -465 940 | 470 113 000 |  |
 | Total des AE prévues en LFI 3 066 113 201 1 556 084 091 771 962 363 15 786 803 0 |  |  |  |  |  |  | 5 409 946 458 | 5 413 146 458 |
@@ -4194,12 +4192,10 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format D d
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Garde et contrôle des personnes placées sous main | Prévision LFI 2023 | 2 323 228 013 | 339 080 942 | 650 948 103 |  |  | 3 313 257 058 | 3 315 982 058 |
+| 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2023 | 2 323 228 013 | 339 080 942 | 650 948 103 |  |  | 3 313 257 058 | 3 315 982 058 |
 | + | Consommation 2023 | 2 404 079 080 | 312 645 631 | 524 108 805 | 413 434 |  | 3 241 246 950 |  |
-| + de justice |  |  |  |  |  |  |  |  |
-| 02 – Accueil et accompagnement des personnes placées sous | Prévision LFI 2023 | 427 934 199 | 709 824 661 |  | 15 786 803 |  | 1 153 545 663 | 1 153 620 663 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2023 | 427 934 199 | 709 824 661 |  | 15 786 803 |  | 1 153 545 663 | 1 153 620 663 |
 | + | Consommation 2023 | 329 040 369 | 716 085 599 | 5 292 391 | 14 302 936 |  | 1 064 721 296 |  |
-| + main de justice |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2023 | 314 950 989 | 145 658 149 |  |  |  | 460 609 138 | 461 009 138 |
 | + | Consommation 2023 | 261 573 000 | 175 582 640 | 4 950 979 | 225 747 |  | 442 332 365 |  |
 | Total des CP prévus en LFI 3 066 113 201 1 194 563 752 650 948 103 15 786 803 0 |  |  |  |  |  |  | 4 927 411 859 | 4 930 611 859 |
@@ -4223,9 +4219,8 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format D d
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2022 | 2 139 219 663 | 344 364 161 | 1 054 690 368 |  | 3 538 274 192 | 3 539 341 692 |
 | + | Consommation 2022 | 2 280 482 786 | 302 147 125 | 1 020 869 144 | 539 573 |  | 3 604 038 627 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2022 | 394 044 746 | 2 150 967 257 |  | 17 522 630 | 2 562 534 633 | 2 562 834 633 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2022 | 394 044 746 | 2 150 967 257 |  | 17 522 630 | 2 562 534 633 | 2 562 834 633 |
 | + | Consommation 2022 | 327 272 456 | 1 994 479 315 | 6 241 561 | 12 268 171 |  | 2 340 261 504 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2022 | 290 009 031 | 153 918 564 |  |  | 443 927 595 | 444 027 595 |
 | + | Consommation 2022 | 252 070 644 | 150 509 081 | 5 507 588 | 108 183 |  | 408 195 497 |
 | Total des AE prévues en LFI 2 823 273 440 2 649 249 982 1 054 690 368 17 522 630 |  |  |  |  |  | 6 544 736 420 | 6 546 203 920 |
@@ -4241,9 +4236,8 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format D d
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2022 | 2 139 219 663 | 334 212 161 | 636 275 496 |  | 3 109 707 320 | 3 110 774 820 |
 | + | Consommation 2022 | 2 280 482 786 | 289 835 836 | 573 920 268 | 412 725 |  | 3 144 651 615 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2022 | 394 044 746 | 626 432 746 |  | 17 522 630 | 1 038 000 122 | 1 038 300 122 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2022 | 394 044 746 | 626 432 746 |  | 17 522 630 | 1 038 000 122 | 1 038 300 122 |
 | + | Consommation 2022 | 327 272 456 | 612 925 321 | 4 819 198 | 12 539 129 |  | 957 556 105 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2022 | 290 009 031 | 146 317 772 |  |  | 436 326 803 | 436 426 803 |
 | + | Consommation 2022 | 252 070 644 | 160 744 964 | 2 875 004 | 130 027 |  | 415 820 639 |
 | Total des CP prévus en LFI 2 823 273 440 1 106 962 679 636 275 496 17 522 630 |  |  |  |  |  | 4 584 034 245 | 4 585 501 745 |
@@ -9807,9 +9801,8 @@ Pour cet indicateur, la communication reste un levier essentiel pour informer le
 | + | Consommation 2023 | 18 582 086 | 1 097 711 | 41 050 | 1 322 259 |  | 21 043 105 |  |
 | 04 – Gestion de l'administration centrale | Prévision LFI 2023 | 86 974 028 | 100 311 745 | 58 314 379 |  |  | 245 600 152 | 245 620 152 |
 | + | Consommation 2023 | 91 211 098 | 69 271 078 | 5 512 893 | 138 885 | 1 000 | 166 134 954 |  |
-| 05 – Developpement des techniques d’enquetes | Prévision LFI 2023 | 4 736 011 | 27 300 000 |  |  |  | 32 036 011 | 32 036 011 |
+| 05 – Developpement des techniques d’enquetes numeriques judiciaires | Prévision LFI 2023 | 4 736 011 | 27 300 000 |  |  |  | 32 036 011 | 32 036 011 |
 | + | Consommation 2023 | 4 396 918 | 3 397 231 | 17 800 656 |  |  | 25 594 804 |  |
-| + numeriques judiciaires |  |  |  |  |  |  |  |  |
 | 09 – Action informatique ministérielle | Prévision LFI 2023 | 50 378 123 | 109 981 330 | 200 500 000 |  |  | 360 859 453 | 360 859 453 |
 | + | Consommation 2023 | 44 055 601 | 264 635 089 | 23 418 862 |  |  | 332 109 551 |  |
 | 10 – Politiques RH transverses | Prévision LFI 2023 | 19 753 799 | 43 373 875 |  | 280 000 |  | 63 407 674 | 65 307 674 |
@@ -9836,9 +9829,8 @@ Pour cet indicateur, la communication reste un levier essentiel pour informer le
 | + | Consommation 2023 | 18 582 086 | 1 107 048 | 41 050 | 1 347 259 |  | 21 077 443 |  |
 | 04 – Gestion de l'administration centrale | Prévision LFI 2023 | 86 974 028 | 94 340 802 | 15 159 217 |  |  | 196 474 047 | 196 494 047 |
 | + | Consommation 2023 | 91 211 098 | 90 184 913 | 3 725 225 | 120 885 | 1 000 | 185 243 121 |  |
-| 05 – Developpement des techniques d’enquetes | Prévision LFI 2023 | 4 736 011 | 27 300 000 | 13 532 880 |  |  | 45 568 891 | 45 568 891 |
+| 05 – Developpement des techniques d’enquetes numeriques judiciaires | Prévision LFI 2023 | 4 736 011 | 27 300 000 | 13 532 880 |  |  | 45 568 891 | 45 568 891 |
 | + | Consommation 2023 | 4 396 918 | 9 700 556 | 11 593 166 |  |  | 25 690 640 |  |
-| + numeriques judiciaires |  |  |  |  |  |  |  |  |
 | 09 – Action informatique ministérielle | Prévision LFI 2023 | 50 378 123 | 109 981 330 | 154 343 749 |  |  | 314 703 202 | 314 703 202 |
 | + | Consommation 2023 | 44 055 601 | 256 424 198 | 23 295 612 |  |  | 323 775 410 |  |
 | 10 – Politiques RH transverses | Prévision LFI 2023 | 19 753 799 | 43 373 875 |  | 280 000 |  | 63 407 674 | 65 307 674 |
@@ -9870,9 +9862,8 @@ Pour cet indicateur, la communication reste un levier essentiel pour informer le
 | + | Consommation 2022 | 17 307 264 | 936 622 |  | 1 456 358 |  |  | 19 700 245 |
 | 04 – Gestion de l'administration centrale | Prévision LFI 2022 | 82 895 514 | 91 845 685 | 12 317 000 |  |  | 187 058 199 | 187 438 199 |
 | + | Consommation 2022 | 90 266 520 | 70 468 118 | 3 128 253 | 100 347 | 50 |  | 163 963 288 |
-| 05 – Developpement des techniques d’enquetes | Prévision LFI 2022 |  |  |  |  |  | 0 | 0 |
+| 05 – Developpement des techniques d’enquetes numeriques judiciaires | Prévision LFI 2022 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2022 |  |  |  |  |  |  | 0 |
-| + numeriques judiciaires |  |  |  |  |  |  |  |  |
 | 09 – Action informatique ministérielle | Prévision LFI 2022 | 42 411 899 | 106 942 873 | 161 537 295 |  |  | 310 892 067 | 310 892 067 |
 | + | Consommation 2022 | 39 510 093 | 284 745 486 | 49 706 280 |  |  |  | 373 961 859 |
 | 10 – Politiques RH transverses | Prévision LFI 2022 | 18 110 356 | 42 318 860 |  | 280 000 |  | 60 709 216 | 62 209 216 |
@@ -9896,9 +9887,8 @@ Pour cet indicateur, la communication reste un levier essentiel pour informer le
 | + | Consommation 2022 | 17 307 264 | 933 388 |  | 1 431 358 |  |  | 19 672 010 |
 | 04 – Gestion de l'administration centrale | Prévision LFI 2022 | 82 895 514 | 87 807 750 | 6 207 000 |  |  | 176 910 264 | 177 290 264 |
 | + | Consommation 2022 | 90 266 520 | 89 333 965 | 4 055 352 | 76 347 | 50 |  | 183 732 234 |
-| 05 – Developpement des techniques d’enquetes | Prévision LFI 2022 |  |  |  |  |  | 0 | 0 |
+| 05 – Developpement des techniques d’enquetes numeriques judiciaires | Prévision LFI 2022 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2022 |  |  |  |  |  |  | 0 |
-| + numeriques judiciaires |  |  |  |  |  |  |  |  |
 | 09 – Action informatique ministérielle | Prévision LFI 2022 | 42 411 899 | 106 942 873 | 190 882 949 |  |  | 340 237 721 | 340 237 721 |
 | + | Consommation 2022 | 39 510 093 | 234 442 500 | 46 723 455 |  |  |  | 320 676 047 |
 | 10 – Politiques RH transverses | Prévision LFI 2022 | 18 110 356 | 42 318 860 |  | 280 000 |  | 60 709 216 | 62 209 216 |

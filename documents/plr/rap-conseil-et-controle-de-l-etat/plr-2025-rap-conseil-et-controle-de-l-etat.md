@@ -3318,9 +3318,8 @@ Au sein des communications administratives du parquet général et des ministèr
 | + | Consommation 2025 | 41 738 881 | 1 619 |  |  | 41 740 500 |  |
 | 25 – Information des citoyens | Prévision LFI 2025 | 9 062 731 |  |  |  | 9 062 731 | 9 062 731 |
 | + | Consommation 2025 | 8 824 588 |  |  |  | 8 824 588 |  |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2025 | 6 076 714 |  |  |  | 6 076 714 | 6 076 714 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2025 | 6 076 714 |  |  |  | 6 076 714 | 6 076 714 |
 | + | Consommation 2025 | 5 927 901 |  |  |  | 5 927 901 |  |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2025 | 27 815 325 | 28 677 543 | 375 000 | 73 900 | 56 941 768 | 56 991 768 |
 | + | Consommation 2025 | 27 325 222 | 26 404 721 | 69 216 | 63 489 | 53 862 647 |  |
 | 28 – Gouvernance des Finances publiques | Prévision LFI 2025 | 1 501 017 |  |  |  | 1 501 017 | 1 501 017 |
@@ -3349,13 +3348,12 @@ Au sein des communications administratives du parquet général et des ministèr
 | + | Consommation 2025 | 41 738 881 | 1 619 |  |  | 41 740 500 |  |
 | 25 – Information des citoyens | Prévision LFI 2025 | 9 062 731 |  |  |  | 9 062 731 | 9 062 731 |
 | + | Consommation 2025 | 8 824 588 |  |  |  | 8 824 588 |  |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2025 | 6 076 714 |  |  |  | 6 076 714 | 6 076 714 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2025 | 6 076 714 |  |  |  | 6 076 714 | 6 076 714 |
 | + | Consommation 2025 | 5 927 901 |  |  |  | 5 927 901 |  |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2025 | 27 815 325 | 23 920 868 | 375 000 | 73 900 | 52 185 093 | 52 235 093 |
 | + | Consommation 2025 | 27 325 222 | 26 492 977 | 42 216 | 63 489 | 53 923 904 |  |
-| 28 – Gouvernance des Finances | Prévision LFI 2025 | 1 501 017 |  |  |  | 1 501 017 | 1 501 017 |
-| + publiques | Consommation 2025 | 1 383 843 |  |  |  | 1 383 843 |  |
+| 28 – Gouvernance des Finances publiques | Prévision LFI 2025 | 1 501 017 |  |  |  | 1 501 017 | 1 501 017 |
+| + | Consommation 2025 | 1 383 843 |  |  |  | 1 383 843 |  |
 | Total des CP prévus en LFI 234 071 724 24 470 868 375 000 73 900 |  |  |  |  |  | 258 991 492 | 263 191 492 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+3 976 764 (hors titre 2) |  |  | \+3 976 764 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | -47 662 (hors titre 2) |  |  | -47 662 |  |
@@ -3385,9 +3383,8 @@ Au sein des communications administratives du parquet général et des ministèr
 | + | Consommation 2024 | 40 352 750 |  |  |  |  | 40 352 750 |
 | 25 – Information des citoyens | Prévision LFI 2024 | 8 629 199 |  |  |  | 8 629 199 | 8 629 199 |
 | + | Consommation 2024 | 8 479 304 |  |  |  |  | 8 479 304 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2024 | 5 787 331 |  |  |  | 5 787 331 | 5 787 331 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2024 | 5 787 331 |  |  |  | 5 787 331 | 5 787 331 |
 | + | Consommation 2024 | 5 689 100 |  |  |  |  | 5 689 100 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2024 | 30 161 049 | 25 502 661 | 375 000 | 47 000 | 56 085 710 | 56 206 710 |
 | + | Consommation 2024 | 28 212 578 | 25 445 155 | 93 293 | 57 285 |  | 53 808 311 |
 | 28 – Gouvernance des Finances publiques | Prévision LFI 2024 | 1 351 398 |  |  |  | 1 351 398 | 1 351 398 |

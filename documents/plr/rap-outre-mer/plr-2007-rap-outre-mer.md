@@ -350,10 +350,10 @@ CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’out
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abaissement du coût du travail et | Prévision LFI 2007 |  |  |  | 841 208 518 | 841 208 518 | 841 208 518 |
-| + | dialogue social | Consommation 2007 |  | 121 690 |  | 800 083 910 | 800 205 600 |  |
-| 02 | Mesures d’insertion et aides | Prévision LFI 2007 | 85 890 000 | 28 063 789 | 6 000 000 | 194 338 211 | 314 292 000 | 318 132 000 |
-| + | directes à l’emploi | Consommation 2007 | 84 174 968 | 44 551 689 | 8 043 083 | 292 216 805 | 428 986 545 |  |
+| 01 | Abaissement du coût du travail et dialogue social | Prévision LFI 2007 |  |  |  | 841 208 518 | 841 208 518 | 841 208 518 |
+| + |  | Consommation 2007 |  | 121 690 |  | 800 083 910 | 800 205 600 |  |
+| 02 | Mesures d’insertion et aides directes à l’emploi | Prévision LFI 2007 | 85 890 000 | 28 063 789 | 6 000 000 | 194 338 211 | 314 292 000 | 318 132 000 |
+| + |  | Consommation 2007 | 84 174 968 | 44 551 689 | 8 043 083 | 292 216 805 | 428 986 545 |  |
 | Totaux des AE prévues en LFI |  |  | 85 890 000 | 28 063 789 | 6 000 000 | 1 035 546 729 | 1 155 500 518 | 1 159 340 518 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+4 983 988 |  |  | \+4 983 988 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -72 354 | \+91 686 938 |  |  | \+91 614 584 |  |
@@ -368,10 +368,10 @@ CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’out
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abaissement du coût du travail et | Prévision LFI 2007 |  |  |  | 834 928 518 | 834 928 518 | 834 928 518 |
-| + | dialogue social | Consommation 2007 |  | 109 521 |  | 792 971 903 | 793 081 424 |  |
-| 02 | Mesures d’insertion et aides | Prévision LFI 2007 | 85 890 000 | 28 063 789 | 8 110 000 | 194 338 211 | 316 402 000 | 320 242 000 |
-| + | directes à l’emploi | Consommation 2007 | 84 174 968 | 39 438 437 | 8 418 285 | 184 157 738 | 316 189 428 |  |
+| 01 | Abaissement du coût du travail et dialogue social | Prévision LFI 2007 |  |  |  | 834 928 518 | 834 928 518 | 834 928 518 |
+| + |  | Consommation 2007 |  | 109 521 |  | 792 971 903 | 793 081 424 |  |
+| 02 | Mesures d’insertion et aides directes à l’emploi | Prévision LFI 2007 | 85 890 000 | 28 063 789 | 8 110 000 | 194 338 211 | 316 402 000 | 320 242 000 |
+| + |  | Consommation 2007 | 84 174 968 | 39 438 437 | 8 418 285 | 184 157 738 | 316 189 428 |  |
 | Totaux des CP prévus en LFI |  |  | 85 890 000 | 28 063 789 | 8 110 000 | 1 029 266 729 | 1 151 330 518 | 1 155 170 518 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+5 175 393 |  |  | \+5 175 393 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -72 354 | -39 898 519 |  |  | -39 970 873 |  |
@@ -391,10 +391,10 @@ CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’out
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abaissement du coût du travail et | Prévision LFI 2006 |  |  |  | 888 867 021 | 888 867 021 | 888 867 021 |
-| + | dialogue social | Consommation 2006 |  | 718 964 |  | 842 202 689 |  | 842 921 653 |
-| 02 | Mesures d’insertion et aides | Prévision LFI 2006 | 97 976 032 | 27 863 789 | 19 000 000 | 386 826 211 | 531 666 032 | 540 966 032 |
-| + | directes à l’emploi | Consommation 2006 | 79 070 424 | 63 422 254 | 13 293 494 | 259 823 935 |  | 415 610 107 |
+| 01 | Abaissement du coût du travail et dialogue social | Prévision LFI 2006 |  |  |  | 888 867 021 | 888 867 021 | 888 867 021 |
+| + |  | Consommation 2006 |  | 718 964 |  | 842 202 689 |  | 842 921 653 |
+| 02 | Mesures d’insertion et aides directes à l’emploi | Prévision LFI 2006 | 97 976 032 | 27 863 789 | 19 000 000 | 386 826 211 | 531 666 032 | 540 966 032 |
+| + |  | Consommation 2006 | 79 070 424 | 63 422 254 | 13 293 494 | 259 823 935 |  | 415 610 107 |
 | Totaux des AE prévues en LFI |  |  | 97 976 032 | 27 863 789 | 19 000 000 | 1 275 693 232 | 1 420 533 053 | 1 429 833 053 |
 | Totaux des AE consommées |  |  | 79 070 424 | 64 141 218 | 13 293 494 | 1 102 026 624 |  | 1 258 531 760 |
 <!-- /tableau -->
@@ -406,10 +406,10 @@ CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’out
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abaissement du coût du travail et | Prévision LFI 2006 |  |  |  | 882 590 821 | 882 590 821 | 882 590 821 |
-| + | dialogue social | Consommation 2006 |  | 314 241 |  | 842 225 835 |  | 842 540 076 |
-| 02 | Mesures d’insertion et aides | Prévision LFI 2006 | 97 976 032 | 27 863 789 | 8 900 000 | 201 915 390 | 336 655 211 | 345 955 211 |
-| + | directes à l’emploi | Consommation 2006 | 79 070 424 | 46 166 495 | 6 923 022 | 224 705 766 |  | 356 865 707 |
+| 01 | Abaissement du coût du travail et dialogue social | Prévision LFI 2006 |  |  |  | 882 590 821 | 882 590 821 | 882 590 821 |
+| + |  | Consommation 2006 |  | 314 241 |  | 842 225 835 |  | 842 540 076 |
+| 02 | Mesures d’insertion et aides directes à l’emploi | Prévision LFI 2006 | 97 976 032 | 27 863 789 | 8 900 000 | 201 915 390 | 336 655 211 | 345 955 211 |
+| + |  | Consommation 2006 | 79 070 424 | 46 166 495 | 6 923 022 | 224 705 766 |  | 356 865 707 |
 | Totaux des CP prévus en LFI |  |  | 97 976 032 | 27 863 789 | 8 900 000 | 1 084 506 211 | 1 219 246 032 | 1 228 546 032 |
 | Totaux des CP consommés |  |  | 79 070 424 | 46 480 736 | 6 923 022 | 1 066 931 601 |  | 1 199 405 783 |
 <!-- /tableau -->
@@ -847,10 +847,10 @@ Le service militaire adapté (SMA) a reçu pour objectif d’améliorer très se
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abaissement du coût du travail | Prévision LFI |  | 841 208 518 | 841 208 518 |  | 834 928 518 | 834 928 518 |
-| + | et dialogue social | Consommation |  | 800 205 600 | 800 205 600 |  | 793 081 424 | 793 081 424 |
-| 02 | Mesures d’insertion et aides | Prévision LFI | 85 890 000 | 228 402 000 | 318 132 000 | 85 890 000 | 230 512 000 | 320 242 000 |
-| + | directes à l’emploi | Consommation | 84 174 968 | 344 811 577 | 428 986 545 | 84 174 968 | 232 014 460 | 316 189 428 |
+| 01 | Abaissement du coût du travail et dialogue social | Prévision LFI |  | 841 208 518 | 841 208 518 |  | 834 928 518 | 834 928 518 |
+| + |  | Consommation |  | 800 205 600 | 800 205 600 |  | 793 081 424 | 793 081 424 |
+| 02 | Mesures d’insertion et aides directes à l’emploi | Prévision LFI | 85 890 000 | 228 402 000 | 318 132 000 | 85 890 000 | 230 512 000 | 320 242 000 |
+| + |  | Consommation | 84 174 968 | 344 811 577 | 428 986 545 | 84 174 968 | 232 014 460 | 316 189 428 |
 | Totaux des crédits prévus en LFI |  |  | 85 890 000 | 1 069 610 518 | 1 159 340 518 | 85 890 000 | 1 065 440 518 | 1 155 170 518 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -72 354 | \+96 670 926 | \+96 598 572 | -72 354 | -34 723 126 | -34 795 480 |
 | Totaux des crédits ouverts |  |  | 85 817 646 | 1 166 281 444 | 1 252 099 090 | 85 817 646 | 1 030 717 392 | 1 116 535 038 |

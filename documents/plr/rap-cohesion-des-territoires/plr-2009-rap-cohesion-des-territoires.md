@@ -1184,9 +1184,8 @@ Le profil des personnes pauvres s’est peu modifié sur la tendance récente : 
 | + |  | Consommation |  | 66 331 393 | 66 331 393 |  | 66 830 571 | 66 830 571 |
 | 02 | Actions en faveur des plus vulnérables | Prévision LFI |  | 989 269 380 | 989 269 380 |  | 989 269 380 | 989 269 380 |
 | + |  | Consommation |  | 1 138 465 610 | 1 138 465 610 |  | 1 139 560 263 | 1 139 560 263 |
-| 03 | Conduite et animation de la politique de lutte contre | Prévision LFI |  | 26 624 128 | 26 624 128 |  | 26 624 128 | 26 624 128 |
+| 03 | Conduite et animation de la politique de lutte contre l’exclusion | Prévision LFI |  | 26 624 128 | 26 624 128 |  | 26 624 128 | 26 624 128 |
 | + |  | Consommation |  | 28 621 495 | 28 621 495 |  | 28 571 762 | 28 571 762 |
-| + | l’exclusion |  |  |  |  |  |  |  |
 | 04 | Rapatriés | Prévision LFI |  | 38 003 000 | 38 003 000 |  | 38 003 000 | 38 003 000 |
 | + |  | Consommation |  | 60 730 416 | 60 730 416 |  | 60 267 770 | 60 267 770 |
 | Total des crédits prévus en LFI |  |  |  | 1 118 783 978 | 1 118 783 978 |  | 1 118 783 978 | 1 118 783 978 |
@@ -2759,15 +2758,14 @@ Si le taux d’engagement des programmations annuelles s’améliore légèremen
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et développement | Prévision LFI |  | 358 369 570 | 358 369 570 |  | 378 369 570 | 378 369 570 |
-| + | social | Consommation |  | 342 732 779 | 342 732 779 |  | 358 791 640 | 358 791 640 |
-| 02 | Revitalisation économique et | Prévision LFI |  | 339 029 500 | 339 029 500 |  | 344 029 500 | 344 029 500 |
-| + | emploi | Consommation |  | 356 493 752 | 356 493 752 |  | 358 175 612 | 358 175 612 |
-| 03 | Stratégie, ressources et | Prévision LFI |  | 58 140 000 | 58 140 000 |  | 58 140 000 | 58 140 000 |
-| + | évaluation | Consommation |  | 54 609 115 | 54 609 115 |  | 54 349 207 | 54 349 207 |
-| 04 | Rénovation urbaine et | Prévision LFI |  | 14 033 500 | 14 033 500 |  | 14 033 500 | 14 033 500 |
-| + | amélioration du cadre de vie | Consommation |  | 13 487 305 | 13 487 305 |  | 17 081 959 | 17 081 959 |
-| + | (nouveau) |  |  |  |  |  |  |  |
+| 01 | Prévention et développement social | Prévision LFI |  | 358 369 570 | 358 369 570 |  | 378 369 570 | 378 369 570 |
+| + |  | Consommation |  | 342 732 779 | 342 732 779 |  | 358 791 640 | 358 791 640 |
+| 02 | Revitalisation économique et emploi | Prévision LFI |  | 339 029 500 | 339 029 500 |  | 344 029 500 | 344 029 500 |
+| + |  | Consommation |  | 356 493 752 | 356 493 752 |  | 358 175 612 | 358 175 612 |
+| 03 | Stratégie, ressources et évaluation | Prévision LFI |  | 58 140 000 | 58 140 000 |  | 58 140 000 | 58 140 000 |
+| + |  | Consommation |  | 54 609 115 | 54 609 115 |  | 54 349 207 | 54 349 207 |
+| 04 | Rénovation urbaine et amélioration du cadre de vie (nouveau) | Prévision LFI |  | 14 033 500 | 14 033 500 |  | 14 033 500 | 14 033 500 |
+| + |  | Consommation |  | 13 487 305 | 13 487 305 |  | 17 081 959 | 17 081 959 |
 | Total des crédits prévus en LFI |  |  |  | 769 572 570 | 769 572 570 |  | 794 572 570 | 794 572 570 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+2 499 841 | \+2 499 841 | 0 | \+20 128 048 | \+20 128 048 |
 | Total des crédits ouverts |  |  | 0 | 772 072 411 | 772 072 411 | 0 | 814 700 618 | 814 700 618 |
@@ -4629,9 +4627,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2009 |  | 4 356 094 |  | 8 431 270 | 12 787 364 |  |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2009 |  |  |  | 0 | 0 | 0 |
 | + |  | Consommation 2009 |  | 1 945 888 |  | 1 799 698 | 3 745 586 |  |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2009 |  | 700 000 |  | 8 031 459 | 8 731 459 | 8 731 459 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2009 |  | 700 000 |  | 8 031 459 | 8 731 459 | 8 731 459 |
 | + |  | Consommation 2009 |  | 8 935 098 |  | 175 093 | 9 110 191 |  |
-| + | construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2009 | 163 571 304 | 12 147 179 |  |  | 175 718 483 | 175 848 483 |
 | + |  | Consommation 2009 |  | 12 192 866 | -28 959 | 2 602 021 | 14 765 928 |  |
 | 06 | Délégués du préfet dans les quartiers (nouveau) (libellé modifié) |  | 22 362 523 |  |  |  | 22 362 523 | 22 362 523 |
@@ -4655,9 +4652,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2009 |  | 4 307 094 |  | 4 201 173 | 8 508 267 |  |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2009 |  |  |  | 0 | 0 | 0 |
 | + |  | Consommation 2009 |  | 1 165 397 |  | 9 408 251 | 10 573 648 |  |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2009 |  | 700 000 |  | 8 032 061 | 8 732 061 | 8 732 061 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2009 |  | 700 000 |  | 8 032 061 | 8 732 061 | 8 732 061 |
 | + |  | Consommation 2009 |  | 4 773 879 |  | 4 679 793 | 9 453 672 |  |
-| + | construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2009 | 163 571 304 | 12 148 101 |  |  | 175 719 405 | 175 849 405 |
 | + |  | Consommation 2009 |  | 9 456 378 | 2 105 | 3 936 446 | 13 394 929 |  |
 | 06 | Délégués du préfet dans les quartiers (nouveau) (libellé modifié) |  | 22 362 523 |  |  |  | 22 362 523 | 22 362 523 |
@@ -4686,9 +4682,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2008 |  | 4 310 097 |  | 0 |  | 4 310 097 |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2008 |  |  |  | 24 582 846 | 24 582 846 | 24 582 846 |
 | + |  | Consommation 2008 |  | 2 024 237 |  | 19 839 035 |  | 21 863 272 |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2008 |  | 688 319 |  | 7 374 853 | 8 063 172 | 8 063 172 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2008 |  | 688 319 |  | 7 374 853 | 8 063 172 | 8 063 172 |
 | + |  | Consommation 2008 |  | 1 569 708 |  | 6 514 179 |  | 8 083 887 |
-| + | construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2008 | 155 051 556 | 13 196 072 |  |  | 168 247 628 | 168 397 628 |
 | + |  | Consommation 2008 |  | 11 274 877 | 2 938 | 2 956 575 |  | 14 234 390 |
 | Total des AE prévues en LFI |  |  | 155 051 556 | 24 219 019 |  | 1 349 401 512 | 1 528 672 087 | 1 528 822 087 |
@@ -4708,9 +4703,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2008 |  | 4 307 452 |  | 42 669 |  | 4 350 121 |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2008 |  |  |  | 24 418 821 | 24 418 821 | 24 418 821 |
 | + |  | Consommation 2008 |  | 881 407 |  | 11 631 090 |  | 12 512 497 |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2008 |  | 685 600 |  | 6 347 018 | 7 032 618 | 7 032 618 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2008 |  | 685 600 |  | 6 347 018 | 7 032 618 | 7 032 618 |
 | + |  | Consommation 2008 |  | 1 621 699 |  | 4 051 194 |  | 5 672 893 |
-| + | construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2008 | 155 051 556 | 12 131 271 |  |  | 167 182 827 | 167 332 827 |
 | + |  | Consommation 2008 |  | 8 401 110 | 182 260 | 2 149 270 |  | 10 732 640 |
 | Total des CP prévus en LFI |  |  | 155 051 556 | 23 133 449 |  | 956 237 082 | 1 134 422 087 | 1 134 572 087 |
@@ -5433,9 +5427,8 @@ La consommation énergétique globale des logements, corrigée des variations cl
 | + |  | Consommation |  | 12 787 364 | 12 787 364 |  | 8 508 267 | 8 508 267 |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | + |  | Consommation |  | 3 745 586 | 3 745 586 |  | 10 573 648 | 10 573 648 |
-| 04 | Réglementation de l’habitat, politique technique et qualité de | Prévision LFI |  | 8 731 459 | 8 731 459 |  | 8 732 061 | 8 732 061 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI |  | 8 731 459 | 8 731 459 |  | 8 732 061 | 8 732 061 |
 | + |  | Consommation |  | 9 110 191 | 9 110 191 |  | 9 453 672 | 9 453 672 |
-| + | la construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI | 163 571 304 | 12 147 179 | 175 848 483 | 163 571 304 | 12 148 101 | 175 849 405 |
 | + |  | Consommation |  | 14 765 928 | 14 765 928 |  | 13 394 929 | 13 394 929 |
 | 06 | Délégués du préfet dans les quartiers (libellé modifié) (nouveau) |  | 22 362 523 | 0 | 22 362 523 | 22 362 523 | 0 | 22 362 523 |

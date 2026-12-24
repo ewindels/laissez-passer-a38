@@ -157,9 +157,8 @@ Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (articl
 <!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
 | Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
-| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la | Prévision LFI | 296 000 000 | 300 000 000 | 300 000 000 | -4 000 000 |
+| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI | 296 000 000 | 300 000 000 | 300 000 000 | -4 000 000 |
 | + | Exécution | 302 549 635 | 34 310 049 | 267 972 031 | \+34 577 604 |
-| + France |  |  |  |  |  |
 | Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI |  | 300 000 000 | 300 000 000 |  |
 | + | Exécution |  | 34 310 049 | 267 972 031 |  |
 | Section : Prêts à des États étrangers pour consolidation de dettes envers la |  | 91 850 000 | 148 000 000 | 148 000 000 | -56 150 000 |

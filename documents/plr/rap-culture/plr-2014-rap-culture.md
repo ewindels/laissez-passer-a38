@@ -5506,10 +5506,10 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | Prévision LFI 2014 | 263 769 210 | 16 300 000 | 375 611 573 | 9 178 187 | 664 858 970 | 664 858 970 |
-| + et à la diffusion du spectacle vivant | Consommation 2014 | 264 655 121 | -2 296 533 | 386 464 129 | 20 471 518 | 669 294 235 |  |
-| 02 – Soutien à la création, à la production | Prévision LFI 2014 | 14 534 575 | 1 926 834 | 42 297 185 | 2 898 679 | 61 657 273 | 62 007 273 |
-| + et à la diffusion des arts plastiques | Consommation 2014 | 15 082 721 | 2 586 763 | 41 968 724 | 4 255 943 | 63 894 151 |  |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2014 | 263 769 210 | 16 300 000 | 375 611 573 | 9 178 187 | 664 858 970 | 664 858 970 |
+| + | Consommation 2014 | 264 655 121 | -2 296 533 | 386 464 129 | 20 471 518 | 669 294 235 |  |
+| 02 – Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2014 | 14 534 575 | 1 926 834 | 42 297 185 | 2 898 679 | 61 657 273 | 62 007 273 |
+| + | Consommation 2014 | 15 082 721 | 2 586 763 | 41 968 724 | 4 255 943 | 63 894 151 |  |
 | Total des AE prévues en LFI |  | 278 303 785 | 18 226 834 | 417 908 758 | 12 076 866 | 726 516 243 | 726 866 243 |
 | Ouvertures par voie de FDC et ADP |  | \+262 846 |  |  |  | \+262 846 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+22 279 360 |  |  |  | \+22 279 360 |  |
@@ -5524,10 +5524,10 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | Prévision LFI 2014 | 263 769 210 | 7 578 338 | 403 203 669 | 9 178 187 | 683 729 404 | 683 729 404 |
-| + et à la diffusion du spectacle vivant | Consommation 2014 | 264 618 760 | 4 663 028 | 421 398 208 | 11 869 018 | 702 549 014 |  |
-| 02 – Soutien à la création, à la production | Prévision LFI 2014 | 14 534 575 | 1 864 770 | 44 167 809 | 2 898 679 | 63 465 833 | 63 815 833 |
-| + et à la diffusion des arts plastiques | Consommation 2014 | 15 069 997 | 239 303 | 43 658 082 | 4 255 943 | 63 223 325 |  |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2014 | 263 769 210 | 7 578 338 | 403 203 669 | 9 178 187 | 683 729 404 | 683 729 404 |
+| + | Consommation 2014 | 264 618 760 | 4 663 028 | 421 398 208 | 11 869 018 | 702 549 014 |  |
+| 02 – Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2014 | 14 534 575 | 1 864 770 | 44 167 809 | 2 898 679 | 63 465 833 | 63 815 833 |
+| + | Consommation 2014 | 15 069 997 | 239 303 | 43 658 082 | 4 255 943 | 63 223 325 |  |
 | Total des CP prévus en LFI |  | 278 303 785 | 9 443 108 | 447 371 478 | 12 076 866 | 747 195 237 | 747 545 237 |
 | Ouvertures par voie de FDC et ADP |  | \+262 846 |  |  |  | \+262 846 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+20 910 363 |  |  |  | \+20 910 363 |  |
@@ -5547,10 +5547,10 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | Prévision LFI 2013 | 270 114 470 | 3 630 000 | 395 819 918 | 9 770 003 | 679 334 391 | 679 334 391 |
-| + et à la diffusion du spectacle vivant | Consommation 2013 | 266 039 578 | 4 808 910 | 390 204 796 | 9 335 437 |  | 670 388 721 |
-| 02 – Soutien à la création, à la production | Prévision LFI 2013 | 11 056 536 | 1 585 868 | 54 515 868 | 5 408 273 | 72 566 545 | 72 916 545 |
-| + et à la diffusion des arts plastiques | Consommation 2013 | 14 524 307 | 1 323 803 | 50 147 105 | 2 271 177 |  | 68 266 392 |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2013 | 270 114 470 | 3 630 000 | 395 819 918 | 9 770 003 | 679 334 391 | 679 334 391 |
+| + | Consommation 2013 | 266 039 578 | 4 808 910 | 390 204 796 | 9 335 437 |  | 670 388 721 |
+| 02 – Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2013 | 11 056 536 | 1 585 868 | 54 515 868 | 5 408 273 | 72 566 545 | 72 916 545 |
+| + | Consommation 2013 | 14 524 307 | 1 323 803 | 50 147 105 | 2 271 177 |  | 68 266 392 |
 | Total des AE prévues en LFI |  | 281 171 006 | 5 215 868 | 450 335 786 | 15 178 276 | 751 900 936 | 752 250 936 |
 | Total des AE consommées |  | 280 563 885 | 6 132 713 | 440 351 901 | 11 606 614 |  | 738 655 113 |
 <!-- /tableau -->
@@ -5562,10 +5562,10 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | Prévision LFI 2013 | 270 114 470 | 7 413 894 | 423 050 504 | 12 290 003 | 712 868 871 | 712 868 871 |
-| + et à la diffusion du spectacle vivant | Consommation 2013 | 268 668 105 | 5 560 510 | 417 001 551 | 8 637 937 |  | 699 868 103 |
-| 02 – Soutien à la création, à la production | Prévision LFI 2013 | 11 056 536 | 1 542 468 | 44 484 764 | 5 408 273 | 62 492 041 | 62 842 041 |
-| + et à la diffusion des arts plastiques | Consommation 2013 | 14 431 760 | 1 168 803 | 43 813 417 | 2 271 177 |  | 61 685 157 |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2013 | 270 114 470 | 7 413 894 | 423 050 504 | 12 290 003 | 712 868 871 | 712 868 871 |
+| + | Consommation 2013 | 268 668 105 | 5 560 510 | 417 001 551 | 8 637 937 |  | 699 868 103 |
+| 02 – Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2013 | 11 056 536 | 1 542 468 | 44 484 764 | 5 408 273 | 62 492 041 | 62 842 041 |
+| + | Consommation 2013 | 14 431 760 | 1 168 803 | 43 813 417 | 2 271 177 |  | 61 685 157 |
 | Total des CP prévus en LFI |  | 281 171 006 | 8 956 362 | 467 535 268 | 17 698 276 | 775 360 912 | 775 710 912 |
 | Total des CP consommés |  | 283 099 865 | 6 729 313 | 460 814 968 | 10 909 114 |  | 761 553 260 |
 <!-- /tableau -->
@@ -5785,10 +5785,10 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la | Prévision LFI |  | 664 858 970 | 664 858 970 |  | 683 729 404 | 683 729 404 |
-| + production et à la diffusion du spectacle vivant | Consommation |  | 669 294 235 | 669 294 235 |  | 702 549 014 | 702 549 014 |
-| 02 – Soutien à la création, à la | Prévision LFI |  | 61 657 273 | 62 007 273 |  | 63 465 833 | 63 815 833 |
-| + production et à la diffusion des arts plastiques | Consommation |  | 63 894 151 | 63 894 151 |  | 63 223 325 | 63 223 325 |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI |  | 664 858 970 | 664 858 970 |  | 683 729 404 | 683 729 404 |
+| + | Consommation |  | 669 294 235 | 669 294 235 |  | 702 549 014 | 702 549 014 |
+| 02 – Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI |  | 61 657 273 | 62 007 273 |  | 63 465 833 | 63 815 833 |
+| + | Consommation |  | 63 894 151 | 63 894 151 |  | 63 223 325 | 63 223 325 |
 | Total des crédits prévus en LFI |  |  | 726 516 243 | 726 866 243 |  | 747 195 237 | 747 545 237 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+22 542 206 | \+22 542 206 | 0 | \+21 173 209 | \+21 173 209 |
 | Total des crédits ouverts |  | 0 | 749 058 449 | 749 058 449 | 0 | 768 368 446 | 768 368 446 |
@@ -8995,9 +8995,8 @@ Efficience de la fonction achats (indicateur 3.6) Le calcul de cet indicateur d�
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et | Prévision LFI 2014 |  | 138 797 590 | 9 900 000 | 82 731 395 | 7 632 579 | 239 061 564 | 239 061 564 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI 2014 |  | 138 797 590 | 9 900 000 | 82 731 395 | 7 632 579 | 239 061 564 | 239 061 564 |
 | + | Consommation 2014 |  | 132 795 277 | 3 108 919 | 72 757 276 | 10 970 149 | 219 631 621 |  |
-| + insertion professionnelle |  |  |  |  |  |  |  |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2014 |  | 2 033 365 |  | 83 746 373 |  | 85 779 738 | 85 779 738 |
 | + | Consommation 2014 |  | 2 459 948 |  | 71 313 480 | 200 000 | 73 973 428 |  |
 | 03 – Soutien aux établissements d'enseignement spécialisé | Prévision LFI 2014 |  |  |  | 15 001 000 |  | 15 001 000 | 15 001 000 |
@@ -9020,9 +9019,8 @@ Efficience de la fonction achats (indicateur 3.6) Le calcul de cet indicateur d�
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et | Prévision LFI 2014 |  | 138 797 590 | 21 980 000 | 80 531 395 | 7 632 579 | 248 941 564 | 251 131 564 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI 2014 |  | 138 797 590 | 21 980 000 | 80 531 395 | 7 632 579 | 248 941 564 | 251 131 564 |
 | + | Consommation 2014 |  | 133 047 618 | 10 726 284 | 76 321 702 | 10 820 149 | 230 915 753 |  |
-| + insertion professionnelle |  |  |  |  |  |  |  |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2014 |  | 2 033 365 |  | 83 746 373 |  | 85 779 738 | 85 779 738 |
 | + | Consommation 2014 |  | 2 370 299 |  | 71 864 545 | 200 000 | 74 434 844 |  |
 | 03 – Soutien aux établissements d'enseignement spécialisé | Prévision LFI 2014 |  |  |  | 15 001 000 |  | 15 001 000 | 15 001 000 |
@@ -9050,9 +9048,8 @@ Efficience de la fonction achats (indicateur 3.6) Le calcul de cet indicateur d�
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et | Prévision LFI 2013 |  | 131 297 827 | 3 840 000 | 75 370 287 | 7 670 544 | 218 178 658 | 218 178 658 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI 2013 |  | 131 297 827 | 3 840 000 | 75 370 287 | 7 670 544 | 218 178 658 | 218 178 658 |
 | + | Consommation 2013 |  | 134 153 131 | 2 291 235 | 69 629 398 | 6 597 992 |  | 212 671 756 |
-| + insertion professionnelle |  |  |  |  |  |  |  |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2013 |  | 1 933 365 |  | 81 803 749 |  | 83 737 114 | 83 737 114 |
 | + | Consommation 2013 |  | 2 175 339 |  | 69 648 194 |  |  | 71 823 533 |
 | 03 – Soutien aux établissements d'enseignement spécialisé | Prévision LFI 2013 |  |  |  | 21 921 000 |  | 21 921 000 | 21 921 000 |
@@ -9072,9 +9069,8 @@ Efficience de la fonction achats (indicateur 3.6) Le calcul de cet indicateur d�
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et | Prévision LFI 2013 |  | 131 297 827 | 18 500 000 | 74 770 129 | 7 670 544 | 232 238 500 | 235 538 500 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI 2013 |  | 131 297 827 | 18 500 000 | 74 770 129 | 7 670 544 | 232 238 500 | 235 538 500 |
 | + | Consommation 2013 |  | 134 822 321 | 15 279 330 | 70 720 236 | 6 597 992 |  | 227 419 879 |
-| + insertion professionnelle |  |  |  |  |  |  |  |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2013 |  | 1 933 365 |  | 81 803 749 |  | 83 737 114 | 83 737 114 |
 | + | Consommation 2013 |  | 2 204 763 |  | 74 690 816 |  |  | 76 895 579 |
 | 03 – Soutien aux établissements d'enseignement spécialisé | Prévision LFI 2013 |  |  |  | 21 921 000 |  | 21 921 000 | 21 921 000 |
@@ -9303,9 +9299,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et | Prévision LFI |  | 239 061 564 | 239 061 564 |  | 248 941 564 | 251 131 564 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI |  | 239 061 564 | 239 061 564 |  | 248 941 564 | 251 131 564 |
 | + | Consommation |  | 219 631 621 | 219 631 621 |  | 230 915 753 | 230 915 753 |
-| + insertion professionnelle |  |  |  |  |  |  |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI |  | 85 779 738 | 85 779 738 |  | 85 779 738 | 85 779 738 |
 | + | Consommation |  | 73 973 428 | 73 973 428 |  | 74 434 844 | 74 434 844 |
 | 03 – Soutien aux établissements d'enseignement spécialisé | Prévision LFI |  | 15 001 000 | 15 001 000 |  | 15 001 000 | 15 001 000 |

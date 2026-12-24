@@ -441,10 +441,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Versement de la France à la Grèce au | Prévision LFI |  |  |  |  | 7 700 000 | 7 700 000 |
-| + titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Consommation |  | 49 300 000 | 49 300 000 |  | 30 000 000 | 30 000 000 |
-| 02 – Versement de la France à la Grèce au | Prévision LFI |  | 118 000 000 | 118 000 000 |  | 118 000 000 | 118 000 000 |
-| + titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP | Consommation |  | 181 910 000 | 181 910 000 |  | 181 910 000 | 181 910 000 |
+| 01 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Prévision LFI |  |  |  |  | 7 700 000 | 7 700 000 |
+| + | Consommation |  | 49 300 000 | 49 300 000 |  | 30 000 000 | 30 000 000 |
+| 02 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP | Prévision LFI |  | 118 000 000 | 118 000 000 |  | 118 000 000 | 118 000 000 |
+| + | Consommation |  | 181 910 000 | 181 910 000 |  | 181 910 000 | 181 910 000 |
 | Total des crédits prévus en LFI * |  |  | 118 000 000 | 118 000 000 |  | 125 700 000 | 125 700 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+113 210 000 | \+113 210 000 |  | \+105 510 000 | \+105 510 000 |
 | Total des crédits ouverts |  |  | 231 210 000 | 231 210 000 |  | 231 210 000 | 231 210 000 |

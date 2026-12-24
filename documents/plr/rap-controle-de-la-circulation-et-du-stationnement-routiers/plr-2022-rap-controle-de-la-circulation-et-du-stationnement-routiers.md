@@ -211,9 +211,8 @@ Les recettes engendrées contribuent à l’amélioration de la prévention à t
 | + | Exécution | 1 292 212 026 | 1 193 440 238 | 1 193 577 929 | \+98 634 097 |
 | 753 - Contrôle et modernisation de la politique de la circulation et du stationnement routiers | Prévision LFI |  | 26 200 000 | 26 200 000 |  |
 | + | Exécution |  | 26 200 000 | 26 200 000 |  |
-| 754 - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la | Prévision LFI |  | 600 462 493 | 600 462 493 |  |
+| 754 - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | Prévision LFI |  | 600 462 493 | 600 462 493 |  |
 | + | Exécution |  | 555 577 429 | 555 715 120 |  |
-| + sécurité et de la circulation routières |  |  |  |  |  |
 | 755 - Désendettement de l'État | Prévision LFI |  | 568 523 343 | 568 523 343 |  |
 | + | Exécution |  | 611 662 809 | 611 662 809 |  |
 | Total et solde | Prévision LFI | 1 535 135 836 | 1 535 135 836 | 1 535 135 836 |  |
@@ -303,12 +302,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
 | 01 – Déploiement du procès-verbal électronique | Prévision LFI y.c. FdC et AdP | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
 | + | Consommation | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | Prévision LFI y.c. FdC et AdP | 643 314 650 | 600 462 493 | 643 314 650 | 600 462 493 |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | Prévision LFI y.c. FdC et AdP | 643 314 650 | 600 462 493 | 643 314 650 | 600 462 493 |
 | + | Consommation | 412 053 458 | 555 577 429 | 413 781 606 | 555 715 120 |
-| + circulation routières |  |  |  |  |  |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | Prévision LFI y.c. FdC et AdP | 643 314 650 | 600 462 493 | 643 314 650 | 600 462 493 |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | Prévision LFI y.c. FdC et AdP | 643 314 650 | 600 462 493 | 643 314 650 | 600 462 493 |
 | + | Consommation | 412 053 458 | 555 577 429 | 413 781 606 | 555 715 120 |
-| + circulation routières |  |  |  |  |  |
 | 755 – Désendettement de l'État | Prévision LFI y.c. FdC et AdP | 606 524 312 | 568 523 343 | 606 524 312 | 568 523 343 |
 | + | Consommation | 458 946 092 | 611 662 809 | 458 946 092 | 611 662 809 |
 | 01 – Désendettement de l'État | Prévision LFI y.c. FdC et AdP | 606 524 312 | 568 523 343 | 606 524 312 | 568 523 343 |

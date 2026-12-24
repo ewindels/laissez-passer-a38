@@ -270,8 +270,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 1 186 419 | 1 283 799 | 1 186 419 | 1 283 799 |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI y.c. FdC et AdP | 140 000 | 120 000 | 140 000 | 120 000 |
 | + | Consommation | 101 000 | 100 000 | 101 000 | 100 000 |
-| 11 – Régime de retraite complémentaire des exploitants agricoles | Prévision LFI y.c. FdC et AdP | 55 000 000 | 0 | 55 000 000 | 0 |
-| + (RCO) | Consommation | 55 000 000 | 0 | 55 000 000 | 0 |
+| 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) | Prévision LFI y.c. FdC et AdP | 55 000 000 | 0 | 55 000 000 | 0 |
+| + | Consommation | 55 000 000 | 0 | 55 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -2116,9 +2116,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de | Prévision LFI |  | 1 062 671 605 | 1 062 671 605 |  | 1 062 671 605 | 1 062 671 605 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 1 062 671 605 | 1 062 671 605 |  | 1 062 671 605 | 1 062 671 605 |
 | + | Consommation |  | 1 056 165 042 | 1 056 165 042 |  | 1 056 165 042 | 1 056 165 042 |
-| + sécurité sociale dans les mines |  |  |  |  |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI |  | 139 238 024 | 139 238 024 |  | 139 238 024 | 139 238 024 |
 | + | Consommation |  | 141 980 383 | 141 980 383 |  | 141 980 383 | 141 980 383 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI |  | 1 343 337 | 1 343 337 |  | 1 343 337 | 1 343 337 |

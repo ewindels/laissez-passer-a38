@@ -734,12 +734,12 @@ En 2016, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière | Prévision LFI 2016 | 0 | 30 240 000 | 46 000 000 | 76 240 000 | 76 240 000 |
-| + multilatérale | Consommation 2016 |  | 28 274 779 | 46 000 000 | 74 274 779 |  |
-| 02 – Aide économique et financière | Prévision LFI 2016 | 4 150 000 | 308 785 000 | 0 | 312 935 000 | 312 935 000 |
-| + bilatérale | Consommation 2016 | 6 828 861 | 222 650 874 |  | 229 479 735 |  |
-| 03 – Traitement de la dette des pays | Prévision LFI 2016 | 0 | 0 | 0 | 0 | 0 |
-| + pauvres | Consommation 2016 |  | 0 | 0 | 0 |  |
+| 01 – Aide économique et financière multilatérale | Prévision LFI 2016 | 0 | 30 240 000 | 46 000 000 | 76 240 000 | 76 240 000 |
+| + | Consommation 2016 |  | 28 274 779 | 46 000 000 | 74 274 779 |  |
+| 02 – Aide économique et financière bilatérale | Prévision LFI 2016 | 4 150 000 | 308 785 000 | 0 | 312 935 000 | 312 935 000 |
+| + | Consommation 2016 | 6 828 861 | 222 650 874 |  | 229 479 735 |  |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI 2016 | 0 | 0 | 0 | 0 | 0 |
+| + | Consommation 2016 |  | 0 | 0 | 0 |  |
 | Total des AE prévues en LFI |  | 4 150 000 | 339 025 000 | 46 000 000 | 389 175 000 | 389 175 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+30 470 000 |  |  | \+30 470 000 |  |
@@ -754,12 +754,12 @@ En 2016, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière | Prévision LFI 2016 | 0 | 90 160 192 | 507 708 247 | 597 868 439 | 597 868 439 |
-| + multilatérale | Consommation 2016 |  | 124 160 956 | 507 808 246 | 631 969 202 |  |
-| 02 – Aide économique et financière | Prévision LFI 2016 | 4 150 000 | 230 509 914 | 0 | 234 659 914 | 234 659 914 |
-| + bilatérale | Consommation 2016 | 5 620 249 | 147 944 698 |  | 153 564 947 |  |
-| 03 – Traitement de la dette des pays | Prévision LFI 2016 | 0 | 42 883 516 | 62 567 100 | 105 450 616 | 105 450 616 |
-| + pauvres | Consommation 2016 |  | 42 883 516 | 62 567 100 | 105 450 616 |  |
+| 01 – Aide économique et financière multilatérale | Prévision LFI 2016 | 0 | 90 160 192 | 507 708 247 | 597 868 439 | 597 868 439 |
+| + | Consommation 2016 |  | 124 160 956 | 507 808 246 | 631 969 202 |  |
+| 02 – Aide économique et financière bilatérale | Prévision LFI 2016 | 4 150 000 | 230 509 914 | 0 | 234 659 914 | 234 659 914 |
+| + | Consommation 2016 | 5 620 249 | 147 944 698 |  | 153 564 947 |  |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI 2016 | 0 | 42 883 516 | 62 567 100 | 105 450 616 | 105 450 616 |
+| + | Consommation 2016 |  | 42 883 516 | 62 567 100 | 105 450 616 |  |
 | Total des CP prévus en LFI |  | 4 150 000 | 363 553 622 | 570 275 347 | 937 978 969 | 937 978 969 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+46 237 929 |  |  | \+46 237 929 |  |
@@ -779,12 +779,12 @@ En 2016, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière | Prévision LFI 2015 |  | 251 704 541 | 35 000 000 | 286 704 541 | 286 704 541 |
-| + multilatérale | Consommation 2015 |  | 253 883 775 | 35 000 000 |  | 288 883 775 |
-| 02 – Aide économique et financière | Prévision LFI 2015 | 7 160 000 | 393 178 969 |  | 400 338 969 | 400 338 969 |
-| + bilatérale | Consommation 2015 | 6 011 223 | 494 607 174 |  |  | 500 618 397 |
-| 03 – Traitement de la dette des pays | Prévision LFI 2015 |  | 0 | 0 | 0 | 0 |
-| + pauvres | Consommation 2015 |  | -45 891 | 0 |  | -45 891 |
+| 01 – Aide économique et financière multilatérale | Prévision LFI 2015 |  | 251 704 541 | 35 000 000 | 286 704 541 | 286 704 541 |
+| + | Consommation 2015 |  | 253 883 775 | 35 000 000 |  | 288 883 775 |
+| 02 – Aide économique et financière bilatérale | Prévision LFI 2015 | 7 160 000 | 393 178 969 |  | 400 338 969 | 400 338 969 |
+| + | Consommation 2015 | 6 011 223 | 494 607 174 |  |  | 500 618 397 |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI 2015 |  | 0 | 0 | 0 | 0 |
+| + | Consommation 2015 |  | -45 891 | 0 |  | -45 891 |
 | Total des AE prévues en LFI |  | 7 160 000 | 644 883 510 | 35 000 000 | 687 043 510 | 687 043 510 |
 | Total des AE consommées |  | 6 011 223 | 748 445 058 | 35 000 000 |  | 789 456 281 |
 <!-- /tableau -->
@@ -796,12 +796,12 @@ En 2016, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière | Prévision LFI 2015 |  | 123 779 757 | 511 619 144 | 635 398 901 | 635 398 901 |
-| + multilatérale | Consommation 2015 |  | 128 244 008 | 511 658 696 |  | 639 902 704 |
-| 02 – Aide économique et financière | Prévision LFI 2015 | 7 160 000 | 276 673 140 |  | 283 833 140 | 283 833 140 |
-| + bilatérale | Consommation 2015 | 6 318 040 | 235 428 703 |  |  | 241 746 743 |
-| 03 – Traitement de la dette des pays | Prévision LFI 2015 |  | 48 161 140 | 59 185 788 | 107 346 928 | 107 346 928 |
-| + pauvres | Consommation 2015 |  | 48 161 140 | 59 185 788 |  | 107 346 928 |
+| 01 – Aide économique et financière multilatérale | Prévision LFI 2015 |  | 123 779 757 | 511 619 144 | 635 398 901 | 635 398 901 |
+| + | Consommation 2015 |  | 128 244 008 | 511 658 696 |  | 639 902 704 |
+| 02 – Aide économique et financière bilatérale | Prévision LFI 2015 | 7 160 000 | 276 673 140 |  | 283 833 140 | 283 833 140 |
+| + | Consommation 2015 | 6 318 040 | 235 428 703 |  |  | 241 746 743 |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI 2015 |  | 48 161 140 | 59 185 788 | 107 346 928 | 107 346 928 |
+| + | Consommation 2015 |  | 48 161 140 | 59 185 788 |  | 107 346 928 |
 | Total des CP prévus en LFI |  | 7 160 000 | 448 614 037 | 570 804 932 | 1 026 578 969 | 1 026 578 969 |
 | Total des CP consommés |  | 6 318 040 | 411 833 851 | 570 844 484 |  | 988 996 375 |
 <!-- /tableau -->
@@ -902,12 +902,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière | Prévision LFI |  | 76 240 000 | 76 240 000 |  | 597 868 439 | 597 868 439 |
-| + multilatérale | Consommation |  | 74 274 779 | 74 274 779 |  | 631 969 202 | 631 969 202 |
-| 02 – Aide économique et financière | Prévision LFI |  | 312 935 000 | 312 935 000 |  | 234 659 914 | 234 659 914 |
-| + bilatérale | Consommation |  | 229 479 735 | 229 479 735 |  | 153 564 947 | 153 564 947 |
-| 03 – Traitement de la dette des pays | Prévision LFI |  | 0 | 0 |  | 105 450 616 | 105 450 616 |
-| + pauvres | Consommation |  | 0 | 0 |  | 105 450 616 | 105 450 616 |
+| 01 – Aide économique et financière multilatérale | Prévision LFI |  | 76 240 000 | 76 240 000 |  | 597 868 439 | 597 868 439 |
+| + | Consommation |  | 74 274 779 | 74 274 779 |  | 631 969 202 | 631 969 202 |
+| 02 – Aide économique et financière bilatérale | Prévision LFI |  | 312 935 000 | 312 935 000 |  | 234 659 914 | 234 659 914 |
+| + | Consommation |  | 229 479 735 | 229 479 735 |  | 153 564 947 | 153 564 947 |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI |  | 0 | 0 |  | 105 450 616 | 105 450 616 |
+| + | Consommation |  | 0 | 0 |  | 105 450 616 | 105 450 616 |
 | Total des crédits prévus en LFI |  |  | 389 175 000 | 389 175 000 |  | 937 978 969 | 937 978 969 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+30 470 000 | \+30 470 000 | 0 | \+46 237 929 | \+46 237 929 |
 | Total des crédits ouverts |  | 0 | 419 645 000 | 419 645 000 | 0 | 984 216 898 | 984 216 898 |
@@ -2041,9 +2041,8 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux se
 | + | Consommation 2016 |  | 1 784 181 | 158 139 483 | 159 923 664 |  |
 | 07 – Coopération communautaire | Prévision LFI 2016 |  |  | 700 800 000 | 700 800 000 | 700 800 000 |
 | + | Consommation 2016 |  |  | 703 800 000 | 703 800 000 |  |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des | Prévision LFI 2016 | 195 521 699 |  |  | 195 521 699 | 195 521 699 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2016 | 195 521 699 |  |  | 195 521 699 | 195 521 699 |
 | + | Consommation 2016 | 196 390 041 |  |  | 196 390 041 |  |
-| + pays en développement" |  |  |  |  |  |  |
 | 09 – Actions de co-développement | Prévision LFI 2016 |  |  | 97 500 | 97 500 | 97 500 |
 | + | Consommation 2016 | 38 659 | 46 110 | 638 122 | 722 891 |  |
 | Total des AE prévues en LFI |  | 195 521 699 | 27 317 133 | 1 374 219 509 | 1 597 058 341 | 1 597 058 341 |
@@ -2066,9 +2065,8 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux se
 | + | Consommation 2016 |  | 1 776 441 | 158 922 611 | 160 699 052 |  |
 | 07 – Coopération communautaire | Prévision LFI 2016 |  |  | 700 800 000 | 700 800 000 | 700 800 000 |
 | + | Consommation 2016 |  |  | 703 800 000 | 703 800 000 |  |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des | Prévision LFI 2016 | 195 521 699 |  |  | 195 521 699 | 195 521 699 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2016 | 195 521 699 |  |  | 195 521 699 | 195 521 699 |
 | + | Consommation 2016 | 196 390 041 |  |  | 196 390 041 |  |
-| + pays en développement" |  |  |  |  |  |  |
 | 09 – Actions de co-développement | Prévision LFI 2016 |  |  | 97 500 | 97 500 | 97 500 |
 | + | Consommation 2016 | 38 659 | 48 051 | 2 044 895 | 2 131 605 |  |
 | Total des CP prévus en LFI |  | 195 521 699 | 32 819 020 | 1 344 044 169 | 1 572 384 888 | 1 572 384 888 |
@@ -2096,9 +2094,8 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux se
 | + | Consommation 2015 |  |  |  | 332 645 430 |  | 332 645 430 |
 | 07 – Coopération communautaire | Prévision LFI 2015 |  |  |  | 703 800 000 | 703 800 000 | 703 800 000 |
 | + | Consommation 2015 |  |  |  | 598 076 601 |  | 598 076 601 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des | Prévision LFI 2015 | 201 792 732 |  |  |  | 201 792 732 | 201 792 732 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2015 | 201 792 732 |  |  |  | 201 792 732 | 201 792 732 |
 | + | Consommation 2015 | 200 601 820 |  |  |  |  | 200 601 820 |
-| + pays en développement" |  |  |  |  |  |  |  |
 | 09 – Actions de co-développement | Prévision LFI 2015 |  |  |  | 170 000 | 170 000 | 170 000 |
 | + | Consommation 2015 | 145 843 |  | 19 950 | 627 734 |  | 793 527 |
 | Total des AE prévues en LFI |  | 201 792 732 | 30 890 249 |  | 1 560 763 644 | 1 793 446 625 | 1 793 446 625 |
@@ -2118,9 +2115,8 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux se
 | + | Consommation 2015 |  |  |  | 332 239 450 |  | 332 239 450 |
 | 07 – Coopération communautaire | Prévision LFI 2015 |  |  |  | 703 800 000 | 703 800 000 | 703 800 000 |
 | + | Consommation 2015 |  |  |  | 598 076 601 |  | 598 076 601 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des | Prévision LFI 2015 | 201 792 732 |  |  |  | 201 792 732 | 201 792 732 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2015 | 201 792 732 |  |  |  | 201 792 732 | 201 792 732 |
 | + | Consommation 2015 | 200 601 820 |  |  |  |  | 200 601 820 |
-| + pays en développement" |  |  |  |  |  |  |  |
 | 09 – Actions de co-développement | Prévision LFI 2015 |  |  |  | 170 000 | 170 000 | 170 000 |
 | + | Consommation 2015 | 145 843 |  | 19 950 | 1 282 202 |  | 1 447 995 |
 | Total des CP prévus en LFI |  | 201 792 732 | 36 392 136 |  | 1 533 588 304 | 1 771 773 172 | 1 771 773 172 |
@@ -2265,9 +2261,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 159 923 664 | 159 923 664 |  | 160 699 052 | 160 699 052 |
 | 07 – Coopération communautaire | Prévision LFI |  | 700 800 000 | 700 800 000 |  | 700 800 000 | 700 800 000 |
 | + | Consommation |  | 703 800 000 | 703 800 000 |  | 703 800 000 | 703 800 000 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité | Prévision LFI | 195 521 699 | 0 | 195 521 699 | 195 521 699 | 0 | 195 521 699 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI | 195 521 699 | 0 | 195 521 699 | 195 521 699 | 0 | 195 521 699 |
 | + | Consommation | 196 390 041 | 0 | 196 390 041 | 196 390 041 | 0 | 196 390 041 |
-| + à l'égard des pays en développement" |  |  |  |  |  |  |  |
 | 09 – Actions de co-développement | Prévision LFI |  | 97 500 | 97 500 |  | 97 500 | 97 500 |
 | + | Consommation | 38 659 | 684 232 | 722 891 | 38 659 | 2 092 946 | 2 131 605 |
 | Total des crédits prévus en LFI |  | 195 521 699 | 1 401 536 642 | 1 597 058 341 | 195 521 699 | 1 376 863 189 | 1 572 384 888 |

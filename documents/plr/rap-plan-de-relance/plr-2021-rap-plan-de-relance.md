@@ -388,8 +388,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 0 | 1 557 239 067 | 0 | 892 888 408 |
 | 03 – Plan de soutien à l'export | Prévision LFI y.c. FdC et AdP | 0 | 103 900 000 | 0 | 69 600 000 |
 | + | Consommation | 0 | 95 345 372 | 0 | 63 025 984 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises | Prévision LFI y.c. FdC et AdP | 0 | 1 812 699 491 | 0 | 1 093 877 751 |
-| + – modernisation des administrations régaliennes | Consommation | 0 | 1 662 463 683 | 0 | 636 231 438 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI y.c. FdC et AdP | 0 | 1 812 699 491 | 0 | 1 093 877 751 |
+| + | Consommation | 0 | 1 662 463 683 | 0 | 636 231 438 |
 | 05 – Culture | Prévision LFI y.c. FdC et AdP | 0 | 1 600 000 000 | 0 | 1 094 600 000 |
 | + | Consommation | 0 | 1 192 800 252 | 0 | 971 250 685 |
 | 06 – Commandes militaires | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 41 600 000 |
@@ -2767,9 +2767,8 @@ Concernant les critères qui étaient connus au moment de la prévision et qui p
 | + | Consommation 2021 | 78 867 538 |  | 1 388 999 980 | 89 371 549 | 1 557 239 067 |  |
 | 03 – Plan de soutien à l'export | Prévision LFI 2021 | 5 000 000 |  | 98 900 000 |  | 103 900 000 | 103 900 000 |
 | + | Consommation 2021 | 13 864 428 | 86 883 | 81 394 061 |  | 95 345 372 |  |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – | Prévision LFI 2021 | 905 607 776 | 482 991 715 | 424 100 000 |  | 1 812 699 491 | 1 812 699 491 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2021 | 905 607 776 | 482 991 715 | 424 100 000 |  | 1 812 699 491 | 1 812 699 491 |
 | + | Consommation 2021 | 292 270 216 | 163 707 241 | 1 176 736 741 | 29 749 485 | 1 662 463 683 |  |
-| + modernisation des administrations régaliennes |  |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2021 | 611 300 000 | 150 000 000 | 580 000 000 | 258 700 000 | 1 600 000 000 | 1 600 000 000 |
 | + | Consommation 2021 | 250 812 840 | 72 249 273 | 618 885 789 | 250 852 350 | 1 192 800 252 |  |
 | 06 – Commandes militaires | Prévision LFI 2021 |  |  |  |  | 0 | 0 |
@@ -2794,9 +2793,8 @@ Concernant les critères qui étaient connus au moment de la prévision et qui p
 | + | Consommation 2021 | 77 555 229 |  | 725 961 630 | 89 371 549 | 892 888 408 |  |
 | 03 – Plan de soutien à l'export | Prévision LFI 2021 | 2 500 000 |  | 67 100 000 |  | 69 600 000 | 69 600 000 |
 | + | Consommation 2021 | 7 064 428 | 53 906 | 55 907 651 |  | 63 025 984 |  |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – | Prévision LFI 2021 | 516 857 680 | 361 020 071 | 216 000 000 |  | 1 093 877 751 | 1 093 877 751 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2021 | 516 857 680 | 361 020 071 | 216 000 000 |  | 1 093 877 751 | 1 093 877 751 |
 | + | Consommation 2021 | 204 810 032 | 90 553 825 | 311 118 096 | 29 749 485 | 636 231 438 |  |
-| + modernisation des administrations régaliennes |  |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2021 | 491 600 000 | 80 000 000 | 403 000 000 | 120 000 000 | 1 094 600 000 | 1 094 600 000 |
 | + | Consommation 2021 | 248 853 721 | 18 990 155 | 529 098 459 | 174 308 350 | 971 250 685 |  |
 | 06 – Commandes militaires | Prévision LFI 2021 |  | 41 600 000 |  |  | 41 600 000 | 41 600 000 |
@@ -2985,9 +2983,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 1 557 239 067 | 1 557 239 067 |  | 892 888 408 | 892 888 408 |
 | 03 – Plan de soutien à l'export | Prévision LFI |  | 103 900 000 | 103 900 000 |  | 69 600 000 | 69 600 000 |
 | + | Consommation |  | 95 345 372 | 95 345 372 |  | 63 025 984 | 63 025 984 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – | Prévision LFI |  | 1 812 699 491 | 1 812 699 491 |  | 1 093 877 751 | 1 093 877 751 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI |  | 1 812 699 491 | 1 812 699 491 |  | 1 093 877 751 | 1 093 877 751 |
 | + | Consommation |  | 1 662 463 683 | 1 662 463 683 |  | 636 231 438 | 636 231 438 |
-| + modernisation des administrations régaliennes |  |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI |  | 1 600 000 000 | 1 600 000 000 |  | 1 094 600 000 | 1 094 600 000 |
 | + | Consommation |  | 1 192 800 252 | 1 192 800 252 |  | 971 250 685 | 971 250 685 |
 | 06 – Commandes militaires | Prévision LFI |  |  | 0 |  | 41 600 000 | 41 600 000 |

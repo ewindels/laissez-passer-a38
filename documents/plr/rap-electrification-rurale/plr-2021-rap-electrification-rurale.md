@@ -210,9 +210,8 @@ Au regard des circonstances conjoncturelles particulières de l’année 2021, l
 | --- | --- | --- | --- | --- | --- |
 | 793 - Électrification rurale | Prévision LFI |  | 353 500 000 | 353 500 000 |  |
 | + | Exécution |  | 335 028 924 | 342 205 609 |  |
-| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou | Prévision LFI |  | 6 500 000 | 6 500 000 |  |
+| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | Prévision LFI |  | 6 500 000 | 6 500 000 |  |
 | + | Exécution |  | 601 268 | 2 546 262 |  |
-| + de production de proximité dans les zones non interconnectées |  |  |  |  |  |
 | Total et solde | Prévision LFI | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
 | + | Exécution | 376 933 776 | 335 630 193 | 344 751 870 | \+32 181 906 |
 | Solde cumulé du compte depuis sa création |  |  |  |  | \+446 391 526 |
@@ -315,9 +314,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 19 637 629 | 0 | 9 565 234 | 6 481 412 |
 | 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) | Prévision LFI y.c. FdC et AdP | 0 | 98 000 000 | 0 | 98 000 000 |
 | + | Consommation | 0 | 96 979 675 | 0 | 10 229 932 |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de | Prévision LFI y.c. FdC et AdP | 4 800 000 | 6 500 000 | 4 800 000 | 6 500 000 |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | Prévision LFI y.c. FdC et AdP | 4 800 000 | 6 500 000 | 4 800 000 | 6 500 000 |
 | + | Consommation | 2 840 114 | 601 268 | 663 982 | 2 546 262 |
-| + proximité dans les zones non interconnectées |  |  |  |  |  |
 | 02 – Sites isolés | Prévision LFI y.c. FdC et AdP | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
 | + | Consommation | -308 881 | -1 547 | 192 173 | 427 361 |
 | 03 – Installations de proximité en zone non interconnectée | Prévision LFI y.c. FdC et AdP | 3 000 000 | 3 000 000 | 3 000 000 | 3 000 000 |
@@ -1243,9 +1241,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 570 983 | 570 983 |  | 2 025 598 | 2 025 598 |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
 | + | Consommation |  | 31 832 | 31 832 |  | 93 303 | 93 303 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements | Prévision LFI |  |  | 0 |  |  | 0 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| + antérieurs au 1er janvier 2013) |  |  |  |  |  |  |  |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
 | 07 – Transition énergétique | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |

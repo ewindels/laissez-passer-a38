@@ -276,8 +276,8 @@ Les cibles pour les exercices 2027 et suivants sont maintenues. Les résultats d
 | + | PLF 2027 | 110 447 783 | \+0,87 % |  | 110 447 783 | \+0,87 % |  |
 | 04 – Développement du service civique | LFI 2026 | 494 264 517 |  |  | 494 264 517 |  |  |
 | + | PLF 2027 | 484 737 958 | -1,93 % |  | 484 737 958 | -1,93 % |  |
-| 385 – Jeux olympiques et paralympiques d'hiver | LFI 2026 | 400 707 649 |  |  | 63 628 478 |  |  |
-| + 2030 | PLF 2027 | 61 600 000 | -84,63 % |  | 112 300 000 | \+76,49 % |  |
+| 385 – Jeux olympiques et paralympiques d'hiver 2030 | LFI 2026 | 400 707 649 |  |  | 63 628 478 |  |  |
+| + | PLF 2027 | 61 600 000 | -84,63 % |  | 112 300 000 | \+76,49 % |  |
 | 01 – Société de livraison des ouvrages olympiques et paralympiques Alpes 2030 | LFI 2026 | 65 207 649 |  |  | 48 028 478 |  |  |
 | + | PLF 2027 | 61 600 000 | -5,53 % |  | 61 600 000 | \+28,26 % |  |
 | 02 – Comité d'organisation des Jeux olympiques et paralympiques Alpes 2030 | LFI 2026 | 335 500 000 |  |  | 15 600 000 |  |  |
@@ -326,8 +326,8 @@ Les cibles pour les exercices 2027 et suivants sont maintenues. Les résultats d
 | + | PLF 2027 | 596 825 797 | \+305,17 % | 35 000 000 | 596 825 797 | \+305,17 % | 35 000 000 |
 | + | Prévision indicative 2028 | 526 641 211 | -11,76 % | 35 000 000 | 526 641 211 | -11,76 % | 35 000 000 |
 | + | Prévision indicative 2029 | 541 039 615 | \+2,73 % | 35 000 000 | 541 039 615 | \+2,73 % | 35 000 000 |
-| 385 – Jeux olympiques et paralympiques d'hiver | LFI 2026 | 400 707 649 |  |  | 63 628 478 |  |  |
-| + 2030 | PLF 2027 | 61 600 000 | -84,63 % |  | 112 300 000 | \+76,49 % |  |
+| 385 – Jeux olympiques et paralympiques d'hiver 2030 | LFI 2026 | 400 707 649 |  |  | 63 628 478 |  |  |
+| + | PLF 2027 | 61 600 000 | -84,63 % |  | 112 300 000 | \+76,49 % |  |
 | + | Prévision indicative 2028 | 100 000 000 | \+62,34 % |  | 250 260 000 | \+122,85 % |  |
 | + | Prévision indicative 2029 | 100 000 000 |  |  | 211 522 122 | -15,48 % |  |
 | Titre 3 – Dépenses de fonctionnement | LFI 2026 | 30 000 000 |  |  | 30 000 000 |  |  |

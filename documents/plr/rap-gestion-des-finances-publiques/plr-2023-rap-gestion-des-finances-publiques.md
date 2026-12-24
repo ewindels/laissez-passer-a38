@@ -4161,9 +4161,8 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 | + | Consommation 2023 | 161 175 162 | 28 955 153 | 4 274 257 |  |  | 194 404 572 |  |
 | 05 – Prestations d'appui et support | Prévision LFI 2023 | 216 201 260 | 194 321 241 | 119 770 000 | 296 000 |  | 530 588 501 | 533 208 501 |
 | + | Consommation 2023 | 211 286 900 | 214 907 000 | 966 074 | 1 076 741 |  | 428 236 714 |  |
-| 07 – Pilotage des finances publiques et projets | Prévision LFI 2023 | 61 301 690 | 81 630 998 | 14 945 015 |  |  | 157 877 703 | 157 877 703 |
+| 07 – Pilotage des finances publiques et projets interministériels | Prévision LFI 2023 | 61 301 690 | 81 630 998 | 14 945 015 |  |  | 157 877 703 | 157 877 703 |
 | + | Consommation 2023 | 64 697 640 | 67 714 844 | 27 542 188 | 920 163 | 143 780 | 161 018 614 |  |
-| + interministériels |  |  |  |  |  |  |  |  |
 | 08 – Accompagnement du changement de l'action publique | Prévision LFI 2023 | 3 113 790 | 810 000 | 10 000 000 |  |  | 13 923 790 | 13 923 790 |
 | + | Consommation 2023 | 2 282 868 | 10 256 262 | 436 705 |  |  | 12 975 834 |  |
 | 09 – Action sociale ministérielle | Prévision LFI 2023 | 63 255 235 | 122 737 574 | 1 045 000 |  | 336 270 | 187 374 079 | 187 874 079 |
@@ -4186,9 +4185,8 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 | + | Consommation 2023 | 161 175 162 | 27 534 337 | 1 805 725 |  |  | 190 515 224 |  |
 | 05 – Prestations d'appui et support | Prévision LFI 2023 | 216 201 260 | 183 226 319 | 19 050 000 | 296 000 |  | 418 773 579 | 421 393 579 |
 | + | Consommation 2023 | 211 286 900 | 212 184 781 | 2 013 928 | 1 095 241 |  | 426 580 851 |  |
-| 07 – Pilotage des finances publiques et projets | Prévision LFI 2023 | 61 301 690 | 74 080 989 | 14 224 921 |  |  | 149 607 600 | 149 607 600 |
+| 07 – Pilotage des finances publiques et projets interministériels | Prévision LFI 2023 | 61 301 690 | 74 080 989 | 14 224 921 |  |  | 149 607 600 | 149 607 600 |
 | + | Consommation 2023 | 64 697 640 | 61 170 768 | 22 481 318 | 561 086 | 79 200 | 148 990 012 |  |
-| + interministériels |  |  |  |  |  |  |  |  |
 | 08 – Accompagnement du changement de l'action publique | Prévision LFI 2023 | 3 113 790 | 810 000 | 10 000 000 |  |  | 13 923 790 | 13 923 790 |
 | + | Consommation 2023 | 2 282 868 | 11 349 636 | 774 086 | 24 600 |  | 14 431 189 |  |
 | 09 – Action sociale ministérielle | Prévision LFI 2023 | 63 255 235 | 122 737 574 | 1 045 000 |  | 336 270 | 187 374 079 | 187 874 079 |
@@ -4216,9 +4214,8 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 | + | Consommation 2022 | 157 870 299 | 26 916 782 | 2 225 113 |  |  |  | 187 012 194 |
 | 05 – Prestations d'appui et support | Prévision LFI 2022 | 209 928 964 | 112 086 077 | 5 900 000 | 296 000 |  | 328 211 041 | 331 431 041 |
 | + | Consommation 2022 | 203 470 649 | 162 909 208 | 1 250 014 | 680 497 |  |  | 368 310 368 |
-| 07 – Pilotage des finances publiques et projets | Prévision LFI 2022 | 56 648 971 | 52 291 914 | 36 464 000 |  |  | 145 404 885 | 145 404 885 |
+| 07 – Pilotage des finances publiques et projets interministériels | Prévision LFI 2022 | 56 648 971 | 52 291 914 | 36 464 000 |  |  | 145 404 885 | 145 404 885 |
 | + | Consommation 2022 | 59 231 545 | 58 957 842 | 21 372 929 |  |  |  | 139 562 316 |
-| + interministériels |  |  |  |  |  |  |  |  |
 | 08 – Accompagnement du changement de l'action publique | Prévision LFI 2022 | 4 759 904 | 250 000 | 19 664 155 |  |  | 24 674 059 | 24 674 059 |
 | + | Consommation 2022 | 3 646 038 | 14 282 097 | 826 218 | 66 500 |  |  | 18 820 854 |
 | 09 – Action sociale ministérielle | Prévision LFI 2022 | 61 212 047 | 118 932 405 | 1 000 000 |  | 330 000 | 181 474 452 | 181 974 452 |
@@ -4238,9 +4235,8 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 | + | Consommation 2022 | 157 870 299 | 19 696 271 | 2 330 341 |  |  |  | 179 896 912 |
 | 05 – Prestations d'appui et support | Prévision LFI 2022 | 209 928 964 | 151 757 492 | 5 900 000 | 296 000 |  | 367 882 456 | 371 102 456 |
 | + | Consommation 2022 | 203 470 649 | 165 639 134 | 874 030 | 758 706 |  |  | 370 742 519 |
-| 07 – Pilotage des finances publiques et projets | Prévision LFI 2022 | 56 648 971 | 52 151 564 | 26 822 000 |  |  | 135 622 535 | 135 622 535 |
+| 07 – Pilotage des finances publiques et projets interministériels | Prévision LFI 2022 | 56 648 971 | 52 151 564 | 26 822 000 |  |  | 135 622 535 | 135 622 535 |
 | + | Consommation 2022 | 59 231 545 | 64 927 094 | 13 660 371 |  |  |  | 137 819 010 |
-| + interministériels |  |  |  |  |  |  |  |  |
 | 08 – Accompagnement du changement de l'action publique | Prévision LFI 2022 | 4 759 904 | 250 000 | 16 086 779 |  |  | 21 096 683 | 21 096 683 |
 | + | Consommation 2022 | 3 646 038 | 12 806 498 | 897 066 | 30 600 |  |  | 17 380 202 |
 | 09 – Action sociale ministérielle | Prévision LFI 2022 | 61 212 047 | 118 932 405 | 1 000 000 |  | 330 000 | 181 474 452 | 181 974 452 |
@@ -6654,15 +6650,12 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI 2023 | 566 394 361 | 20 239 613 | 6 813 822 |  | 593 447 796 | 593 627 796 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2023 | 566 394 361 | 20 239 613 | 6 813 822 |  | 593 447 796 | 593 627 796 |
 | + | Consommation 2023 | 566 605 997 | 16 522 824 | 1 445 685 |  | 584 574 506 |  |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | Prévision LFI 2023 | 107 732 996 | 25 282 191 | 10 067 679 |  | 143 082 866 | 149 558 700 |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI 2023 | 107 732 996 | 25 282 191 | 10 067 679 |  | 143 082 866 | 149 558 700 |
 | + | Consommation 2023 | 123 248 468 | 41 913 224 | 1 762 991 |  | 166 924 684 |  |
-| + européen |  |  |  |  |  |  |  |
-| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI 2023 | 230 850 994 | 7 999 576 | 2 144 717 |  | 240 995 287 | 240 995 287 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2023 | 230 850 994 | 7 999 576 | 2 144 717 |  | 240 995 287 | 240 995 287 |
 | + | Consommation 2023 | 236 258 631 | 6 657 957 | 3 631 344 |  | 246 547 932 |  |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2023 | 112 622 785 | 1 689 521 | 434 370 | 6 028 883 | 120 775 559 | 120 775 559 |
 | + | Consommation 2023 | 115 213 342 | 1 766 309 | 1 204 654 | 4 089 750 | 122 274 055 |  |
 | 06 – Soutien des services opérationnels | Prévision LFI 2023 | 248 927 506 | 162 826 342 | 34 246 714 | 1 624 029 | 447 624 591 | 450 440 371 |
@@ -6683,15 +6676,12 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI 2023 | 566 394 361 | 20 146 947 | 9 586 610 |  | 596 127 918 | 596 307 918 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2023 | 566 394 361 | 20 146 947 | 9 586 610 |  | 596 127 918 | 596 307 918 |
 | + | Consommation 2023 | 566 605 997 | 20 475 353 | 3 084 792 |  | 590 166 142 |  |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | Prévision LFI 2023 | 107 732 996 | 25 468 614 | 15 179 847 |  | 148 381 457 | 154 857 291 |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI 2023 | 107 732 996 | 25 468 614 | 15 179 847 |  | 148 381 457 | 154 857 291 |
 | + | Consommation 2023 | 123 248 468 | 29 227 610 | 2 004 876 |  | 154 480 955 |  |
-| + européen |  |  |  |  |  |  |  |
-| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI 2023 | 230 850 994 | 9 711 385 | 2 382 668 |  | 242 945 047 | 242 945 047 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2023 | 230 850 994 | 9 711 385 | 2 382 668 |  | 242 945 047 | 242 945 047 |
 | + | Consommation 2023 | 236 258 631 | 6 801 813 | 5 587 859 |  | 248 648 302 |  |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2023 | 112 622 785 | 2 051 291 | 536 528 | 6 035 807 | 121 246 411 | 121 246 411 |
 | + | Consommation 2023 | 115 213 342 | 1 651 490 | 1 814 771 | 4 089 750 | 122 769 353 |  |
 | 06 – Soutien des services opérationnels | Prévision LFI 2023 | 248 927 506 | 148 949 702 | 29 465 842 | 1 625 320 | 428 968 370 | 431 784 150 |
@@ -6717,15 +6707,12 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI 2022 | 515 330 772 | 15 619 312 | 12 044 440 |  | 542 994 524 | 542 994 524 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2022 | 515 330 772 | 15 619 312 | 12 044 440 |  | 542 994 524 | 542 994 524 |
 | + | Consommation 2022 | 525 362 944 | 18 929 255 | 2 943 885 |  |  | 547 236 084 |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | Prévision LFI 2022 | 113 473 611 | 34 451 303 | 8 305 877 |  | 156 230 791 | 164 244 629 |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI 2022 | 113 473 611 | 34 451 303 | 8 305 877 |  | 156 230 791 | 164 244 629 |
 | + | Consommation 2022 | 115 682 652 | 28 631 317 | 651 841 |  |  | 144 965 810 |
-| + européen |  |  |  |  |  |  |  |
-| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI 2022 | 222 554 098 | 2 686 027 | 11 023 215 |  | 236 263 340 | 236 263 340 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2022 | 222 554 098 | 2 686 027 | 11 023 215 |  | 236 263 340 | 236 263 340 |
 | + | Consommation 2022 | 226 886 657 | 9 830 095 | 7 804 291 |  |  | 244 521 044 |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2022 | 115 922 479 | 467 825 | 863 987 | 6 197 917 | 123 452 208 | 123 452 208 |
 | + | Consommation 2022 | 118 179 193 | 1 512 192 | 1 805 676 | 4 712 859 |  | 126 209 921 |
 | 06 – Soutien des services opérationnels | Prévision LFI 2022 | 265 439 891 | 134 289 709 | 38 521 260 | 1 145 833 | 439 396 693 | 440 961 951 |
@@ -6743,14 +6730,14 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de | Prévision LFI 2022 | 515 330 772 | 17 537 647 | 3 274 075 |  | 536 142 494 | 536 142 494 |
-| + personnes et de marchandises et lutte contre la grande fraude douanière. | Consommation 2022 | 525 362 944 | 16 878 842 | 2 334 626 |  |  | 544 576 412 |
-| 03 – Préservation de la sécurité et de la | Prévision LFI 2022 | 113 473 611 | 27 592 491 | 6 307 604 |  | 147 373 706 | 155 387 544 |
-| + sûreté de l'espace national et européen | Consommation 2022 | 115 682 652 | 21 940 372 | 2 514 865 |  |  | 140 137 890 |
-| 04 – Promotion des échanges | Prévision LFI 2022 | 222 554 098 | 2 788 677 | 13 048 524 |  | 238 391 299 | 238 391 299 |
-| + internationaux et qualité du dédouanement | Consommation 2022 | 226 886 657 | 9 355 949 | 6 268 190 |  |  | 242 510 796 |
-| 05 – Fiscalité douanière, énergétique et | Prévision LFI 2022 | 115 922 479 | 668 334 | 1 234 336 | 6 197 917 | 124 023 066 | 124 023 066 |
-| + environnementale | Consommation 2022 | 118 179 193 | 1 556 903 | 1 364 456 | 4 712 859 |  | 125 813 411 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2022 | 515 330 772 | 17 537 647 | 3 274 075 |  | 536 142 494 | 536 142 494 |
+| + | Consommation 2022 | 525 362 944 | 16 878 842 | 2 334 626 |  |  | 544 576 412 |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI 2022 | 113 473 611 | 27 592 491 | 6 307 604 |  | 147 373 706 | 155 387 544 |
+| + | Consommation 2022 | 115 682 652 | 21 940 372 | 2 514 865 |  |  | 140 137 890 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2022 | 222 554 098 | 2 788 677 | 13 048 524 |  | 238 391 299 | 238 391 299 |
+| + | Consommation 2022 | 226 886 657 | 9 355 949 | 6 268 190 |  |  | 242 510 796 |
+| 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2022 | 115 922 479 | 668 334 | 1 234 336 | 6 197 917 | 124 023 066 | 124 023 066 |
+| + | Consommation 2022 | 118 179 193 | 1 556 903 | 1 364 456 | 4 712 859 |  | 125 813 411 |
 | 06 – Soutien des services opérationnels | Prévision LFI 2022 | 265 439 891 | 134 174 412 | 38 399 371 | 1 145 833 | 439 159 507 | 440 724 765 |
 | + | Consommation 2022 | 270 607 327 | 168 657 649 | 14 754 957 | 1 523 296 |  | 455 543 230 |
 | 08 – Soutien au réseau des débitants de tabac | Prévision LFI 2022 |  |  |  | 79 836 550 | 79 836 550 | 79 836 550 |
@@ -6988,14 +6975,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI | 566 394 361 | 27 053 435 | 593 627 796 | 566 394 361 | 29 733 557 | 596 307 918 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI | 566 394 361 | 27 053 435 | 593 627 796 | 566 394 361 | 29 733 557 | 596 307 918 |
 | + | Consommation | 566 605 997 | 17 968 508 | 584 574 506 | 566 605 997 | 23 560 145 | 590 166 142 |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
 | 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI | 107 732 996 | 35 349 870 | 149 558 700 | 107 732 996 | 40 648 461 | 154 857 291 |
 | + | Consommation | 123 248 468 | 43 676 216 | 166 924 684 | 123 248 468 | 31 232 486 | 154 480 955 |
-| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI | 230 850 994 | 10 144 293 | 240 995 287 | 230 850 994 | 12 094 053 | 242 945 047 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI | 230 850 994 | 10 144 293 | 240 995 287 | 230 850 994 | 12 094 053 | 242 945 047 |
 | + | Consommation | 236 258 631 | 10 289 301 | 246 547 932 | 236 258 631 | 12 389 672 | 248 648 302 |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI | 112 622 785 | 8 152 774 | 120 775 559 | 112 622 785 | 8 623 626 | 121 246 411 |
 | + | Consommation | 115 213 342 | 7 060 713 | 122 274 055 | 115 213 342 | 7 556 011 | 122 769 353 |
 | 06 – Soutien des services opérationnels | Prévision LFI | 248 927 506 | 198 697 085 | 450 440 371 | 248 927 506 | 180 040 864 | 431 784 150 |

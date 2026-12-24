@@ -13133,9 +13133,8 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contribution à la mobilité et à l'ouverture du | Budget initial | 1 315 | 725 | 725 | 0 | 0 | 0 | 0 | 2 040 | 2 040 |
+| Contribution à la mobilité et à l'ouverture du système éducatif | Budget initial | 1 315 | 725 | 725 | 0 | 0 | 0 | 0 | 2 040 | 2 040 |
 | + | Compte financier * | 1 358 | 68 | 115 | 0 | 0 | 0 | 0 | 1 426 | 1 474 |
-| + système éducatif |  |  |  |  |  |  |  |  |  |  |
 | Coopération en |  | 2 580 | 4 352 | 4 352 | 0 | 0 | 0 | 0 | 6 932 | 6 932 |
 | Éducation |  | 2 101 | 2 928 | 3 017 | 0 | 0 | 0 | 0 | 5 030 | 5 118 |
 | Fonctions support | Budget initial | 5 595 | 2 422 | 2 152 | 0 | 0 | 5 138 | 3 797 | 13 155 | 11 544 |
@@ -13647,17 +13646,14 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Collecter la documentation relative à | Budget initial | 4 131 | 251 | 251 | 0 | 0 | 333 | 333 | 4 715 | 4 715 |
+| Collecter la documentation relative à l'information et l'orientation | Budget initial | 4 131 | 251 | 251 | 0 | 0 | 333 | 333 | 4 715 | 4 715 |
 | + | Compte financier * | 4 152 | 190 | 190 | 0 | 0 | 215 | 221 | 4 558 | 4 564 |
-| + l'information et l'orientation |  |  |  |  |  |  |  |  |  |  |
 | Contribuer aux études et recherches | Budget initial | 723 | 59 | 59 | 0 | 0 | 0 | 0 | 782 | 782 |
 | + | Compte financier * | 441 | 4 | 4 | 0 | 0 | 0 | 0 | 446 | 446 |
-| Développer des activités générant une | Budget initial | 1 100 | 2 092 | 2 207 | 0 | 0 | 5 | 5 | 3 197 | 3 312 |
+| Développer des activités générant une contrepartie financière | Budget initial | 1 100 | 2 092 | 2 207 | 0 | 0 | 5 | 5 | 3 197 | 3 312 |
 | + | Compte financier * | 1 127 | 875 | 1 333 | 0 | 0 | 5 | 5 | 2 007 | 2 464 |
-| + contrepartie financière |  |  |  |  |  |  |  |  |  |  |
-| Elaborer des supports d'information et | Budget initial | 13 624 | 4 021 | 4 375 | 0 | 0 | 503 | 523 | 18 147 | 18 521 |
+| Elaborer des supports d'information et d'orientation, communiquer auprès des utilisateurs et les mettre à disposition | Budget initial | 13 624 | 4 021 | 4 375 | 0 | 0 | 503 | 523 | 18 147 | 18 521 |
 | + | Compte financier * | 13 630 | 3 361 | 3 463 | 0 | 0 | 317 | 312 | 17 308 | 17 405 |
-| + d'orientation, communiquer auprès des utilisateurs et les mettre à disposition |  |  |  |  |  |  |  |  |  |  |
 | Fonctions support | Budget initial | 7 226 | 2 706 | 2 799 | 0 | 0 | 711 | 627 | 10 643 | 10 652 |
 | + | Compte financier * | 6 718 | 2 077 | 1 858 | 0 | 0 | 536 | 435 | 9 332 | 9 011 |
 | Total | Budget initial | 26 805 | 9 129 | 9 690 | 0 | 0 | 1 551 | 1 487 | 37 484 | 37 982 |
@@ -13935,12 +13931,10 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 21 801 | 9 127 | 9 190 | 0 | 0 | 1 877 | 1 543 | 32 805 | 32 534 |
 | Former et conseiller la communauté éducative | Budget initial | 38 457 | 1 961 | 1 995 | 0 | 0 | 97 | 97 | 40 515 | 40 548 |
 | + | Compte financier * | 36 946 | 720 | 798 | 8 953 | 3 998 | 49 | 62 | 46 668 | 41 805 |
-| Mettre à disposition les ressources et les | Budget initial | 8 051 | 6 081 | 6 036 | 0 | 0 | 562 | 562 | 14 693 | 14 648 |
+| Mettre à disposition les ressources et les services éducatifs | Budget initial | 8 051 | 6 081 | 6 036 | 0 | 0 | 562 | 562 | 14 693 | 14 648 |
 | + | Compte financier * | 7 733 | 2 150 | 2 264 | 0 | 0 | 4 | 7 | 9 887 | 10 005 |
-| + services éducatifs |  |  |  |  |  |  |  |  |  |  |
-| Produire et conserver les ressources et les | Budget initial | 15 736 | 5 621 | 5 350 | 0 | 0 | 1 463 | 1 506 | 22 820 | 22 592 |
+| Produire et conserver les ressources et les services éducatifs | Budget initial | 15 736 | 5 621 | 5 350 | 0 | 0 | 1 463 | 1 506 | 22 820 | 22 592 |
 | + | Compte financier * | 15 247 | 4 806 | 4 676 | 0 | 0 | 705 | 788 | 20 758 | 20 711 |
-| + services éducatifs |  |  |  |  |  |  |  |  |  |  |
 | Total | Budget initial | 86 323 | 24 991 | 24 882 | 0 | 0 | 3 774 | 3 877 | 115 089 | 115 083 |
 | + | Compte financier * | 81 728 | 16 803 | 16 929 | 8 953 | 3 998 | 2 635 | 2 400 | 110 118 | 105 055 |
 
@@ -14256,16 +14250,16 @@ L’étude de la série de donnée est impactée par des biais de méthode. La D
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de | Prévision LFI 2020 | 734 307 211 | 7 302 574 |  | 42 012 305 | 170 000 | 783 792 090 | 783 792 090 |
-| + l'enseignement dans les établissements publics | Consommation 2020 | 727 926 000 | 3 304 325 | 119 263 | 51 458 474 | 1 829 381 | 784 637 444 |  |
-| 02 – Mise en oeuvre des | Prévision LFI 2020 | 240 031 183 |  |  | 356 930 000 |  | 596 961 183 | 596 961 183 |
-| + enseignements dans les établissements privés | Consommation 2020 | 209 664 041 | 37 707 |  | 376 920 033 |  | 586 621 781 |  |
-| 03 – Aide sociale aux élèves | Prévision LFI 2020 |  |  |  | 85 836 496 |  | 85 836 496 | 85 836 496 |
-| + (enseignement public et privé) | Consommation 2020 |  | 76 289 |  | 86 615 881 |  | 86 692 169 |  |
-| 04 – Évolution des compétences et | Prévision LFI 2020 |  |  |  | 4 364 218 |  | 4 364 218 | 4 364 218 |
-| + dynamique territoriale | Consommation 2020 |  | 301 804 |  | 4 426 711 |  | 4 728 515 |  |
-| 05 – Moyens communs à | Prévision LFI 2020 |  | 6 227 598 |  |  |  | 6 227 598 | 6 227 598 |
-| + l'enseignement technique agricole, public et privé | Consommation 2020 |  | 1 819 010 |  | 464 982 |  | 2 283 992 |  |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2020 | 734 307 211 | 7 302 574 |  | 42 012 305 | 170 000 | 783 792 090 | 783 792 090 |
+| + | Consommation 2020 | 727 926 000 | 3 304 325 | 119 263 | 51 458 474 | 1 829 381 | 784 637 444 |  |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2020 | 240 031 183 |  |  | 356 930 000 |  | 596 961 183 | 596 961 183 |
+| + | Consommation 2020 | 209 664 041 | 37 707 |  | 376 920 033 |  | 586 621 781 |  |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI 2020 |  |  |  | 85 836 496 |  | 85 836 496 | 85 836 496 |
+| + | Consommation 2020 |  | 76 289 |  | 86 615 881 |  | 86 692 169 |  |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI 2020 |  |  |  | 4 364 218 |  | 4 364 218 | 4 364 218 |
+| + | Consommation 2020 |  | 301 804 |  | 4 426 711 |  | 4 728 515 |  |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI 2020 |  | 6 227 598 |  |  |  | 6 227 598 | 6 227 598 |
+| + | Consommation 2020 |  | 1 819 010 |  | 464 982 |  | 2 283 992 |  |
 | Total des AE prévues en LFI |  | 974 338 394 | 13 530 172 | 0 | 489 143 019 | 170 000 | 1 477 181 585 | 1 477 181 585 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |  |
 | Ouvertures / annulations -13 466 637 +7 029 576 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -6 437 061 |  |
@@ -14280,16 +14274,16 @@ L’étude de la série de donnée est impactée par des biais de méthode. La D
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de | Prévision LFI 2020 | 734 307 211 | 7 302 574 |  | 42 012 305 | 170 000 | 783 792 090 | 783 792 090 |
-| + l'enseignement dans les établissements publics | Consommation 2020 | 727 926 000 | 2 699 799 |  | 51 461 513 | 1 829 381 | 783 916 693 |  |
-| 02 – Mise en oeuvre des | Prévision LFI 2020 | 240 031 183 |  |  | 356 930 000 |  | 596 961 183 | 596 961 183 |
-| + enseignements dans les établissements privés | Consommation 2020 | 209 664 041 | 37 707 |  | 376 911 653 |  | 586 613 401 |  |
-| 03 – Aide sociale aux élèves | Prévision LFI 2020 |  |  |  | 85 836 496 |  | 85 836 496 | 85 836 496 |
-| + (enseignement public et privé) | Consommation 2020 |  | 65 673 |  | 86 583 094 |  | 86 648 767 |  |
-| 04 – Évolution des compétences et | Prévision LFI 2020 |  |  |  | 4 364 218 |  | 4 364 218 | 4 364 218 |
-| + dynamique territoriale | Consommation 2020 |  | 271 386 |  | 4 398 604 |  | 4 669 990 |  |
-| 05 – Moyens communs à | Prévision LFI 2020 |  | 6 227 598 |  |  |  | 6 227 598 | 6 227 598 |
-| + l'enseignement technique agricole, public et privé | Consommation 2020 |  | 1 916 812 |  | 464 982 |  | 2 381 794 |  |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2020 | 734 307 211 | 7 302 574 |  | 42 012 305 | 170 000 | 783 792 090 | 783 792 090 |
+| + | Consommation 2020 | 727 926 000 | 2 699 799 |  | 51 461 513 | 1 829 381 | 783 916 693 |  |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2020 | 240 031 183 |  |  | 356 930 000 |  | 596 961 183 | 596 961 183 |
+| + | Consommation 2020 | 209 664 041 | 37 707 |  | 376 911 653 |  | 586 613 401 |  |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI 2020 |  |  |  | 85 836 496 |  | 85 836 496 | 85 836 496 |
+| + | Consommation 2020 |  | 65 673 |  | 86 583 094 |  | 86 648 767 |  |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI 2020 |  |  |  | 4 364 218 |  | 4 364 218 | 4 364 218 |
+| + | Consommation 2020 |  | 271 386 |  | 4 398 604 |  | 4 669 990 |  |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI 2020 |  | 6 227 598 |  |  |  | 6 227 598 | 6 227 598 |
+| + | Consommation 2020 |  | 1 916 812 |  | 464 982 |  | 2 381 794 |  |
 | Total des CP prévus en LFI |  | 974 338 394 | 13 530 172 | 0 | 489 143 019 | 170 000 | 1 477 181 585 | 1 477 181 585 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |  |
 | › Ouvertures / annulations -13 466 637 +7 778 777 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -5 687 860 |  |
@@ -14309,16 +14303,16 @@ L’étude de la série de donnée est impactée par des biais de méthode. La D
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de | Prévision LFI 2019 | 725 476 139 | 4 864 630 |  | 38 626 174 | 170 000 | 769 136 943 | 769 136 943 |
-| + l'enseignement dans les établissements publics | Consommation 2019 | 715 616 243 | 3 988 413 | 17 714 | 42 028 442 | 989 119 |  | 762 639 930 |
-| 02 – Mise en oeuvre des | Prévision LFI 2019 | 246 657 440 |  |  | 354 800 901 |  | 601 458 341 | 601 458 341 |
-| + enseignements dans les établissements privés | Consommation 2019 | 209 248 842 | 142 483 |  | 371 653 376 |  |  | 581 044 701 |
-| 03 – Aide sociale aux élèves | Prévision LFI 2019 |  |  |  | 87 335 328 |  | 87 335 328 | 87 335 328 |
-| + (enseignement public et privé) | Consommation 2019 |  | 32 890 |  | 79 384 736 |  |  | 79 417 626 |
-| 04 – Évolution des compétences et | Prévision LFI 2019 |  |  |  | 3 384 218 |  | 3 384 218 | 3 384 218 |
-| + dynamique territoriale | Consommation 2019 |  | 1 650 436 |  | 2 743 990 |  |  | 4 394 427 |
-| 05 – Moyens communs à | Prévision LFI 2019 |  | 5 521 995 |  |  |  | 5 521 995 | 5 521 995 |
-| + l'enseignement technique agricole, public et privé | Consommation 2019 |  | 5 624 495 |  | 163 542 |  |  | 5 788 036 |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2019 | 725 476 139 | 4 864 630 |  | 38 626 174 | 170 000 | 769 136 943 | 769 136 943 |
+| + | Consommation 2019 | 715 616 243 | 3 988 413 | 17 714 | 42 028 442 | 989 119 |  | 762 639 930 |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2019 | 246 657 440 |  |  | 354 800 901 |  | 601 458 341 | 601 458 341 |
+| + | Consommation 2019 | 209 248 842 | 142 483 |  | 371 653 376 |  |  | 581 044 701 |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI 2019 |  |  |  | 87 335 328 |  | 87 335 328 | 87 335 328 |
+| + | Consommation 2019 |  | 32 890 |  | 79 384 736 |  |  | 79 417 626 |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI 2019 |  |  |  | 3 384 218 |  | 3 384 218 | 3 384 218 |
+| + | Consommation 2019 |  | 1 650 436 |  | 2 743 990 |  |  | 4 394 427 |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI 2019 |  | 5 521 995 |  |  |  | 5 521 995 | 5 521 995 |
+| + | Consommation 2019 |  | 5 624 495 |  | 163 542 |  |  | 5 788 036 |
 | Total des AE prévues en LFI 972 133 579 10 386 625 0 484 146 621 170 000 |  |  |  |  |  |  | 1 466 836 825 | 1 466 836 825 |
 | Total des AE consommées 924 865 085 11 438 716 17 714 495 974 085 989 119 |  |  |  |  |  |  |  | 1 433 284 720 |
 <!-- /tableau -->
@@ -14330,16 +14324,16 @@ L’étude de la série de donnée est impactée par des biais de méthode. La D
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de | Prévision LFI 2019 | 725 476 139 | 4 864 630 |  | 38 626 174 | 170 000 | 769 136 943 | 769 136 943 |
-| + l'enseignement dans les établissements publics | Consommation 2019 | 715 616 243 | 3 343 162 | 17 714 | 42 036 158 | 989 119 |  | 762 002 396 |
-| 02 – Mise en oeuvre des | Prévision LFI 2019 | 246 657 440 |  |  | 354 800 901 |  | 601 458 341 | 601 458 341 |
-| + enseignements dans les établissements privés | Consommation 2019 | 209 248 842 | 142 483 |  | 371 662 536 |  |  | 581 053 861 |
-| 03 – Aide sociale aux élèves | Prévision LFI 2019 |  |  |  | 87 335 328 |  | 87 335 328 | 87 335 328 |
-| + (enseignement public et privé) | Consommation 2019 |  | 32 890 |  | 79 443 217 |  |  | 79 476 107 |
-| 04 – Évolution des compétences et | Prévision LFI 2019 |  |  |  | 3 384 218 |  | 3 384 218 | 3 384 218 |
-| + dynamique territoriale | Consommation 2019 |  | 1 649 960 |  | 2 748 640 |  |  | 4 398 600 |
-| 05 – Moyens communs à | Prévision LFI 2019 |  | 5 521 995 |  |  |  | 5 521 995 | 5 521 995 |
-| + l'enseignement technique agricole, public et privé | Consommation 2019 |  | 5 554 964 |  | 163 542 |  |  | 5 718 506 |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2019 | 725 476 139 | 4 864 630 |  | 38 626 174 | 170 000 | 769 136 943 | 769 136 943 |
+| + | Consommation 2019 | 715 616 243 | 3 343 162 | 17 714 | 42 036 158 | 989 119 |  | 762 002 396 |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2019 | 246 657 440 |  |  | 354 800 901 |  | 601 458 341 | 601 458 341 |
+| + | Consommation 2019 | 209 248 842 | 142 483 |  | 371 662 536 |  |  | 581 053 861 |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI 2019 |  |  |  | 87 335 328 |  | 87 335 328 | 87 335 328 |
+| + | Consommation 2019 |  | 32 890 |  | 79 443 217 |  |  | 79 476 107 |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI 2019 |  |  |  | 3 384 218 |  | 3 384 218 | 3 384 218 |
+| + | Consommation 2019 |  | 1 649 960 |  | 2 748 640 |  |  | 4 398 600 |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI 2019 |  | 5 521 995 |  |  |  | 5 521 995 | 5 521 995 |
+| + | Consommation 2019 |  | 5 554 964 |  | 163 542 |  |  | 5 718 506 |
 | Total des CP prévus en LFI 972 133 579 10 386 625 0 484 146 621 170 000 |  |  |  |  |  |  | 1 466 836 825 | 1 466 836 825 |
 | Total des CP consommés 924 865 085 10 723 459 17 714 496 054 092 989 119 |  |  |  |  |  |  |  | 1 432 649 469 |
 <!-- /tableau -->
@@ -14468,16 +14462,16 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement dans | Prévision LFI | 734 307 211 | 49 484 879 | 783 792 090 | 734 307 211 | 49 484 879 | 783 792 090 |
-| + les établissements publics | Consommation | 727 926 000 | 56 711 443 | 784 637 444 | 727 926 000 | 55 990 693 | 783 916 693 |
-| 02 – Mise en oeuvre des enseignements | Prévision LFI | 240 031 183 | 356 930 000 | 596 961 183 | 240 031 183 | 356 930 000 | 596 961 183 |
-| + dans les établissements privés | Consommation | 209 664 041 | 376 957 740 | 586 621 781 | 209 664 041 | 376 949 360 | 586 613 401 |
-| 03 – Aide sociale aux élèves (enseignement | Prévision LFI |  | 85 836 496 | 85 836 496 |  | 85 836 496 | 85 836 496 |
-| + public et privé) | Consommation |  | 86 692 169 | 86 692 169 |  | 86 648 767 | 86 648 767 |
-| 04 – Évolution des compétences et | Prévision LFI |  | 4 364 218 | 4 364 218 |  | 4 364 218 | 4 364 218 |
-| + dynamique territoriale | Consommation |  | 4 728 515 | 4 728 515 |  | 4 669 990 | 4 669 990 |
-| 05 – Moyens communs à l'enseignement | Prévision LFI |  | 6 227 598 | 6 227 598 |  | 6 227 598 | 6 227 598 |
-| + technique agricole, public et privé | Consommation |  | 2 283 992 | 2 283 992 |  | 2 381 794 | 2 381 794 |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI | 734 307 211 | 49 484 879 | 783 792 090 | 734 307 211 | 49 484 879 | 783 792 090 |
+| + | Consommation | 727 926 000 | 56 711 443 | 784 637 444 | 727 926 000 | 55 990 693 | 783 916 693 |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI | 240 031 183 | 356 930 000 | 596 961 183 | 240 031 183 | 356 930 000 | 596 961 183 |
+| + | Consommation | 209 664 041 | 376 957 740 | 586 621 781 | 209 664 041 | 376 949 360 | 586 613 401 |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI |  | 85 836 496 | 85 836 496 |  | 85 836 496 | 85 836 496 |
+| + | Consommation |  | 86 692 169 | 86 692 169 |  | 86 648 767 | 86 648 767 |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI |  | 4 364 218 | 4 364 218 |  | 4 364 218 | 4 364 218 |
+| + | Consommation |  | 4 728 515 | 4 728 515 |  | 4 669 990 | 4 669 990 |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI |  | 6 227 598 | 6 227 598 |  | 6 227 598 | 6 227 598 |
+| + | Consommation |  | 2 283 992 | 2 283 992 |  | 2 381 794 | 2 381 794 |
 | Total des crédits prévus en LFI * |  | 974 338 394 | 502 843 191 | 1 477 181 585 | 974 338 394 | 502 843 191 | 1 477 181 585 |
 | Ouvertures / annulations y.c. FdC et AdP |  | -13 466 637 | \+7 029 576 | -6 437 061 | -13 466 637 | \+7 778 777 | -5 687 860 |
 | Total des crédits ouverts |  | 960 871 757 | 509 872 767 | 1 470 744 524 | 960 871 757 | 510 621 968 | 1 471 493 725 |

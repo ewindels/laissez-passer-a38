@@ -957,9 +957,8 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 | + | PLF 2027 | 295 437 993 | \+5,08 % |  | 295 437 993 | \+5,08 % |  |
 | 02 – Développement de la technologie spatiale au service de l'observation de la terre | LFI 2026 | 400 902 146 |  |  | 400 902 146 |  |  |
 | + | PLF 2027 | 367 831 167 | -8,25 % |  | 367 831 167 | -8,25 % |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de | LFI 2026 | 168 585 833 |  |  | 168 585 833 |  |  |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | LFI 2026 | 168 585 833 |  |  | 168 585 833 |  |  |
 | + | PLF 2027 | 128 298 358 | -23,90 % |  | 128 298 358 | -23,90 % |  |
-| + l'information et de la communication |  |  |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | LFI 2026 | 516 375 046 |  |  | 516 375 046 |  |  |
 | + | PLF 2027 | 532 895 667 | \+3,20 % |  | 532 895 667 | \+3,20 % |  |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | LFI 2026 | 251 727 819 |  |  | 251 727 819 |  |  |
@@ -9006,9 +9005,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 73 773 651 | 12 083 112 | 209 581 230 | 295 437 993 | 0 |
 | 02 – Développement de la technologie spatiale au service de l'observation de la terre | LFI 2026 | 117 171 675 | 19 500 704 | 264 229 767 | 400 902 146 | 0 |
 | + | PLF 2027 | 129 483 447 | 35 952 732 | 202 394 988 | 367 831 167 | 0 |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la | LFI 2026 | 15 482 515 | 0 | 153 103 318 | 168 585 833 | 0 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | LFI 2026 | 15 482 515 | 0 | 153 103 318 | 168 585 833 | 0 |
 | + | PLF 2027 | 33 870 721 | 783 796 | 93 643 841 | 128 298 358 | 0 |
-| + communication |  |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | LFI 2026 | 136 308 064 | 0 | 380 066 982 | 516 375 046 | 0 |
 | + | PLF 2027 | 75 378 612 | 0 | 457 517 055 | 532 895 667 | 0 |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | LFI 2026 | 222 948 219 | 0 | 28 779 600 | 251 727 819 | 0 |
@@ -9032,9 +9030,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2027 | 73 773 651 | 12 083 112 | 209 581 230 | 295 437 993 | 0 |
 | 02 – Développement de la technologie spatiale au service de l'observation de la terre | LFI 2026 | 117 171 675 | 19 500 704 | 264 229 767 | 400 902 146 | 0 |
 | + | PLF 2027 | 129 483 447 | 35 952 732 | 202 394 988 | 367 831 167 | 0 |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la | LFI 2026 | 15 482 515 | 0 | 153 103 318 | 168 585 833 | 0 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | LFI 2026 | 15 482 515 | 0 | 153 103 318 | 168 585 833 | 0 |
 | + | PLF 2027 | 33 870 721 | 783 796 | 93 643 841 | 128 298 358 | 0 |
-| + communication |  |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | LFI 2026 | 136 308 064 | 0 | 380 066 982 | 516 375 046 | 0 |
 | + | PLF 2027 | 75 378 612 | 0 | 457 517 055 | 532 895 667 | 0 |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | LFI 2026 | 222 948 219 | 0 | 28 779 600 | 251 727 819 | 0 |

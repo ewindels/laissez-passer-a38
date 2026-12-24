@@ -7547,13 +7547,12 @@ AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et insertion | LFI 2022 | 139 663 523 | 5 797 169 | 103 599 936 | 9 468 800 | 258 529 428 | 1 800 000 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | LFI 2022 | 139 663 523 | 5 797 169 | 103 599 936 | 9 468 800 | 258 529 428 | 1 800 000 |
 | + | PLF 2023 | 146 452 597 | 31 225 969 | 116 409 936 | 0 | 294 088 502 | 1 800 000 |
-| + professionnelle |  |  |  |  |  |  |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | LFI 2022 | 4 000 000 | 15 000 000 | 362 174 454 | 0 | 381 174 454 | 0 |
 | + | PLF 2023 | 4 000 000 | 0 | 381 674 454 | 0 | 385 674 454 | 0 |
-| 03 – Langue française et langues de | LFI 2022 | 0 | 0 | 4 224 338 | 0 | 4 224 338 | 0 |
-| + France | PLF 2023 | 0 | 0 | 4 224 338 | 0 | 4 224 338 | 0 |
+| 03 – Langue française et langues de France | LFI 2022 | 0 | 0 | 4 224 338 | 0 | 4 224 338 | 0 |
+| + | PLF 2023 | 0 | 0 | 4 224 338 | 0 | 4 224 338 | 0 |
 | 04 – Recherche culturelle et culture scientifique et technique | LFI 2022 | 105 628 216 | 451 140 | 4 692 058 | 1 648 190 | 112 419 604 | 930 000 |
 | + | PLF 2023 | 107 874 950 | 4 099 330 | 4 717 426 | 0 | 116 691 706 | 930 000 |
 | Totaux | LFI 2022 | 249 291 739 | 21 248 309 | 474 690 786 | 11 116 990 | 756 347 824 | 2 730 000 |
@@ -7567,13 +7566,12 @@ CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements d'enseignement supérieur et insertion | LFI 2022 | 139 663 523 | 11 481 026 | 101 847 476 | 9 468 800 | 262 460 825 | 1 800 000 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | LFI 2022 | 139 663 523 | 11 481 026 | 101 847 476 | 9 468 800 | 262 460 825 | 1 800 000 |
 | + | PLF 2023 | 146 452 597 | 35 709 826 | 111 817 476 | 0 | 293 979 899 | 1 800 000 |
-| + professionnelle |  |  |  |  |  |  |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | LFI 2022 | 4 000 000 | 3 000 000 | 362 347 753 | 0 | 369 347 753 | 0 |
 | + | PLF 2023 | 4 000 000 | 0 | 379 847 753 | 0 | 383 847 753 | 0 |
-| 03 – Langue française et langues de | LFI 2022 | 0 | 0 | 4 224 338 | 0 | 4 224 338 | 0 |
-| + France | PLF 2023 | 0 | 0 | 4 224 338 | 0 | 4 224 338 | 0 |
+| 03 – Langue française et langues de France | LFI 2022 | 0 | 0 | 4 224 338 | 0 | 4 224 338 | 0 |
+| + | PLF 2023 | 0 | 0 | 4 224 338 | 0 | 4 224 338 | 0 |
 | 04 – Recherche culturelle et culture scientifique et technique | LFI 2022 | 105 066 238 | 451 140 | 4 692 058 | 1 648 190 | 111 857 626 | 930 000 |
 | + | PLF 2023 | 107 312 972 | 4 099 330 | 4 717 426 | 0 | 116 129 728 | 930 000 |
 | Totaux | LFI 2022 | 248 729 761 | 14 932 166 | 473 111 625 | 11 116 990 | 747 890 542 | 2 730 000 |

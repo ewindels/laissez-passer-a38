@@ -3451,12 +3451,12 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie | Prévision LFI |  | 15 369 645 | 15 369 645 |  | 15 369 645 | 15 369 645 |
-| + associative | Consommation |  | 12 886 269 | 12 886 269 |  | 12 919 420 | 12 919 420 |
-| 02 – Actions en faveur de la jeunesse | Prévision LFI |  | 71 877 045 | 71 877 045 |  | 71 877 045 | 71 877 045 |
-| + et de l'éducation populaire | Consommation |  | 63 321 262 | 63 321 262 |  | 61 725 229 | 61 725 229 |
-| 04 – Actions particulières en direction | Prévision LFI |  | 122 111 500 | 122 111 500 |  | 122 111 500 | 122 111 500 |
-| + de la jeunesse | Consommation |  | 134 567 268 | 134 567 268 |  | 134 676 371 | 134 676 371 |
+| 01 – Développement de la vie associative | Prévision LFI |  | 15 369 645 | 15 369 645 |  | 15 369 645 | 15 369 645 |
+| + | Consommation |  | 12 886 269 | 12 886 269 |  | 12 919 420 | 12 919 420 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI |  | 71 877 045 | 71 877 045 |  | 71 877 045 | 71 877 045 |
+| + | Consommation |  | 63 321 262 | 63 321 262 |  | 61 725 229 | 61 725 229 |
+| 04 – Actions particulières en direction de la jeunesse | Prévision LFI |  | 122 111 500 | 122 111 500 |  | 122 111 500 | 122 111 500 |
+| + | Consommation |  | 134 567 268 | 134 567 268 |  | 134 676 371 | 134 676 371 |
 | Total des crédits prévus en LFI |  |  | 209 358 190 | 209 358 190 |  | 209 358 190 | 209 358 190 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+2 514 293 | \+2 514 293 | 0 | \+3 113 328 | \+3 113 328 |
 | Total des crédits ouverts |  | 0 | 211 872 483 | 211 872 483 | 0 | 212 471 518 | 212 471 518 |

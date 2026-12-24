@@ -2714,27 +2714,22 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | Compte de résultat 2017 (1) | 65 | 2 | 2 |  |  |  |  | 67 | 67 |
 | D - Activités annexes - gestion des appels à projet recherche | Budget initial 2017 | 493 | 125 | 126 |  |  |  |  | 618 | 619 |
 | + | Compte de résultat 2017 (1) | 131 | 184 | 184 |  |  |  |  | 315 | 315 |
-| E - Activités annexes - organisation commerciale des espaces pour | Budget initial 2017 | 290 | 172 | 173 |  |  | 8 | 8 | 470 | 471 |
+| E - Activités annexes - organisation commerciale des espaces pour l'extérieur | Budget initial 2017 | 290 | 172 | 173 |  |  | 8 | 8 | 470 | 471 |
 | + | Compte de résultat 2017 (1) | 327 | 90 | 97 |  |  | 13 | 9 | 430 | 433 |
-| + l'extérieur |  |  |  |  |  |  |  |  |  |  |
 | F - Activités annexes - soins pour le patient extérieur | Budget initial 2017 | 135 | 51 | 52 |  |  | 30 | 30 | 216 | 217 |
 | + | Compte de résultat 2017 (1) | 1 189 | 8 | 6 |  |  |  |  | 1 197 | 1 195 |
 | G - Assurer la formation et la préparation du sportif de haut niveau | Budget initial 2017 | 3 388 | 1 927 | 1 856 |  |  | 803 | 496 | 6 118 | 5 740 |
 | + | Compte de résultat 2017 (1) | 4 673 | 842 | 906 |  |  | 184 | 62 | 5 699 | 5 641 |
 | H - Concours à des programmes de recherche | Budget initial 2017 | 739 | 391 | 327 |  |  | 25 | 34 | 1 155 | 1 100 |
 | + | Compte de résultat 2017 (1) | 2 443 | 285 | 246 |  |  | 275 | 93 | 3 003 | 2 782 |
-| I - Favoriser la mise en commun de ressources et d'activités au sein d'un | Budget initial 2017 | 386 | 539 | 239 |  |  |  |  | 925 | 625 |
+| I - Favoriser la mise en commun de ressources et d'activités au sein d'un réseau national | Budget initial 2017 | 386 | 539 | 239 |  |  |  |  | 925 | 625 |
 | + | Compte de résultat 2017 (1) | 216 | 243 | 240 |  |  | 42 | 30 | 501 | 486 |
-| + réseau national |  |  |  |  |  |  |  |  |  |  |
-| J - Mener des actions en matière de relations internationales et de | Budget initial 2017 | 412 | 228 | 221 |  |  | 1 | 2 | 641 | 635 |
+| J - Mener des actions en matière de relations internationales et de coopération | Budget initial 2017 | 412 | 228 | 221 |  |  | 1 | 2 | 641 | 635 |
 | + | Compte de résultat 2017 (1) | 261 | 103 | 90 |  |  |  |  | 364 | 351 |
-| + coopération |  |  |  |  |  |  |  |  |  |  |
-| K - Participer aux formations initiales et continues des acteurs du développement | Budget initial 2017 | 533 | 305 | 267 |  |  |  |  | 838 | 800 |
+| K - Participer aux formations initiales et continues des acteurs du développement du sport | Budget initial 2017 | 533 | 305 | 267 |  |  |  |  | 838 | 800 |
 | + | Compte de résultat 2017 (1) | 2 307 | 173 | 142 |  |  | 20 | 20 | 2 500 | 2 469 |
-| + du sport |  |  |  |  |  |  |  |  |  |  |
-| L - Produire et diffuser des connaissances et valoriser ses | Budget initial 2017 | 347 | 193 | 188 |  |  | 4 | 4 | 544 | 539 |
+| L - Produire et diffuser des connaissances et valoriser ses ressources documentaires | Budget initial 2017 | 347 | 193 | 188 |  |  | 4 | 4 | 544 | 539 |
 | + | Compte de résultat 2017 (1) | 1 409 | 296 | 247 |  |  | 45 | 12 | 1 750 | 1 668 |
-| + ressources documentaires |  |  |  |  |  |  |  |  |  |  |
 | M - Fonctions support | Budget initial 2017 | 10 209 | 3 955 | 6 567 |  |  | 5 502 | 5 461 | 19 666 | 22 237 |
 | + | Compte de résultat 2017 (1) | 4 292 | 5 262 | 5 697 |  |  | 4 897 | 2 898 | 14 451 | 12 887 |
 | N - Fonctions support management | Budget initial 2017 | 954 | 670 | 618 |  |  | 43 | 44 | 1 667 | 1 616 |

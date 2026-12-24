@@ -1004,12 +1004,12 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Attractivité économique et | Prévision LFI |  | 112 740 000 | 112 740 000 |  | 127 040 000 | 127 040 000 |
-| + | compétitivité des territoires | Consommation |  | 54 054 260 | 54 054 260 |  | 107 189 385 | 107 189 385 |
-| 02 | Développement solidaire et | Prévision LFI | 0 | 144 113 426 | 144 113 426 | 0 | 147 465 510 | 147 465 510 |
-| + | équilibré des territoires | Consommation |  | 113 002 468 | 113 002 468 |  | 124 634 349 | 124 634 349 |
-| 04 | Instruments de pilotage et | Prévision LFI | 10 467 873 | 15 500 000 | 26 267 873 | 10 467 873 | 15 500 000 | 26 267 873 |
-| + | d’étude | Consommation | 9 376 636 | 13 463 512 | 22 840 148 | 9 376 636 | 9 849 514 | 19 226 150 |
+| 01 | Attractivité économique et compétitivité des territoires | Prévision LFI |  | 112 740 000 | 112 740 000 |  | 127 040 000 | 127 040 000 |
+| + |  | Consommation |  | 54 054 260 | 54 054 260 |  | 107 189 385 | 107 189 385 |
+| 02 | Développement solidaire et équilibré des territoires | Prévision LFI | 0 | 144 113 426 | 144 113 426 | 0 | 147 465 510 | 147 465 510 |
+| + |  | Consommation |  | 113 002 468 | 113 002 468 |  | 124 634 349 | 124 634 349 |
+| 04 | Instruments de pilotage et d’étude | Prévision LFI | 10 467 873 | 15 500 000 | 26 267 873 | 10 467 873 | 15 500 000 | 26 267 873 |
+| + |  | Consommation | 9 376 636 | 13 463 512 | 22 840 148 | 9 376 636 | 9 849 514 | 19 226 150 |
 | Total des crédits prévus en LFI |  |  | 10 467 873 | 272 353 426 | 283 121 299 | 10 467 873 | 290 005 510 | 300 773 383 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -572 751 | -16 267 393 | -16 840 144 | -572 751 | -45 593 635 | -46 166 386 |
 | Total des crédits ouverts |  |  | 9 895 122 | 256 086 033 | 265 981 155 | 9 895 122 | 244 411 875 | 254 306 997 |
@@ -2302,11 +2302,10 @@ Les 50 prélèvements réalisés en Guadeloupe dans le cadre du plan de surveill
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Eau - Agriculture en Bretagne | Prévision LFI 2012 | 1 479 963 | 20 000 | 9 201 673 | 10 701 636 | 10 701 636 |
 | + |  | Consommation 2012 | 1 159 891 | 1 371 | 9 240 787 | 10 402 049 |  |
-| 04 | Programme exceptionnel d’investissements en faveur de la | Prévision LFI 2012 |  |  | 28 581 302 | 28 581 302 | 58 581 302 |
+| 04 | Programme exceptionnel d’investissements en faveur de la Corse | Prévision LFI 2012 |  |  | 28 581 302 | 28 581 302 | 58 581 302 |
 | + |  | Consommation 2012 |  |  | 54 731 909 | 54 731 909 |  |
-| + | Corse |  |  |  |  |  |  |
-| 06 | Plan gouvernemental sur le Marais | Prévision LFI 2012 |  |  | 4 779 986 | 4 779 986 | 4 779 986 |
-| + | Poitevin - Poitou Charentes | Consommation 2012 | 1 865 748 |  | 2 868 091 | 4 733 839 |  |
+| 06 | Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2012 |  |  | 4 779 986 | 4 779 986 | 4 779 986 |
+| + |  | Consommation 2012 | 1 865 748 |  | 2 868 091 | 4 733 839 |  |
 | 08 | Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2012 | 858 390 |  | 2 060 000 | 2 918 390 | 2 918 390 |
 | + |  | Consommation 2012 | 1 256 251 | 30 300 | 1 352 290 | 2 638 841 |  |
 | Total des AE prévues en LFI |  |  | 2 338 353 | 20 000 | 44 622 961 | 46 981 314 | 76 981 314 |
@@ -2325,11 +2324,10 @@ Les 50 prélèvements réalisés en Guadeloupe dans le cadre du plan de surveill
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Eau - Agriculture en Bretagne | Prévision LFI 2012 | 1 479 957 | 20 000 | 7 739 000 | 9 238 957 | 9 238 957 |
 | + |  | Consommation 2012 | 1 105 774 | 1 371 | 8 125 766 | 9 232 911 |  |
-| 04 | Programme exceptionnel d’investissements en faveur de la | Prévision LFI 2012 |  |  | 18 775 539 | 18 775 539 | 58 775 539 |
+| 04 | Programme exceptionnel d’investissements en faveur de la Corse | Prévision LFI 2012 |  |  | 18 775 539 | 18 775 539 | 58 775 539 |
 | + |  | Consommation 2012 |  |  | 35 235 171 | 35 235 171 |  |
-| + | Corse |  |  |  |  |  |  |
-| 06 | Plan gouvernemental sur le Marais | Prévision LFI 2012 |  |  | 5 131 292 | 5 131 292 | 5 131 292 |
-| + | Poitevin - Poitou Charentes | Consommation 2012 | 1 008 313 |  | 4 103 680 | 5 111 993 |  |
+| 06 | Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2012 |  |  | 5 131 292 | 5 131 292 | 5 131 292 |
+| + |  | Consommation 2012 | 1 008 313 |  | 4 103 680 | 5 111 993 |  |
 | 08 | Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2012 | 858 387 |  | 2 060 000 | 2 918 387 | 2 918 387 |
 | + |  | Consommation 2012 | 1 373 071 | 44 117 | 1 239 444 | 2 656 632 |  |
 | Total des CP prévus en LFI |  |  | 2 338 344 | 20 000 | 33 705 831 | 36 064 175 | 76 064 175 |
@@ -2353,11 +2351,10 @@ Les 50 prélèvements réalisés en Guadeloupe dans le cadre du plan de surveill
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Eau - Agriculture en Bretagne | Prévision LFI 2011 | 1 378 886 | 19 984 | 9 993 596 | 11 392 466 | 11 392 466 |
 | + |  | Consommation 2011 | 1 014 265 | 27 987 | 10 284 120 |  | 11 326 372 |
-| 04 | Programme exceptionnel d’investissements en faveur de la | Prévision LFI 2011 |  |  | 28 558 321 | 28 558 321 | 53 558 321 |
+| 04 | Programme exceptionnel d’investissements en faveur de la Corse | Prévision LFI 2011 |  |  | 28 558 321 | 28 558 321 | 53 558 321 |
 | + |  | Consommation 2011 | -24 954 | -123 | 69 768 532 |  | 69 743 455 |
-| + | Corse |  |  |  |  |  |  |
-| 06 | Plan gouvernemental sur le Marais | Prévision LFI 2011 |  |  | 4 776 143 | 4 776 143 | 4 776 143 |
-| + | Poitevin - Poitou Charentes | Consommation 2011 | 31 309 | 69 353 | 3 866 231 |  | 3 966 893 |
+| 06 | Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2011 |  |  | 4 776 143 | 4 776 143 | 4 776 143 |
+| + |  | Consommation 2011 | 31 309 | 69 353 | 3 866 231 |  | 3 966 893 |
 | 08 | Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2011 | 1 028 169 | 250 797 | 1 637 076 | 2 916 042 | 2 916 042 |
 | + |  | Consommation 2011 | 2 251 837 | 447 822 | -32 868 |  | 2 666 791 |
 | Total des AE prévues en LFI |  |  | 2 407 055 | 270 781 | 44 965 136 | 47 642 972 | 72 642 972 |
@@ -2373,11 +2370,10 @@ Les 50 prélèvements réalisés en Guadeloupe dans le cadre du plan de surveill
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Eau - Agriculture en Bretagne | Prévision LFI 2011 | 1 378 783 | 19 982 | 6 670 112 | 8 068 877 | 8 068 877 |
 | + |  | Consommation 2011 | 1 071 599 | 42 987 | 6 577 495 |  | 7 692 081 |
-| 04 | Programme exceptionnel d’investissements en faveur de la | Prévision LFI 2011 |  |  | 18 759 064 | 18 759 064 | 53 759 064 |
+| 04 | Programme exceptionnel d’investissements en faveur de la Corse | Prévision LFI 2011 |  |  | 18 759 064 | 18 759 064 | 53 759 064 |
 | + |  | Consommation 2011 | 246 | 0 | 48 118 933 |  | 48 119 179 |
-| + | Corse |  |  |  |  |  |  |
-| 06 | Plan gouvernemental sur le Marais | Prévision LFI 2011 |  |  | 5 126 789 | 5 126 789 | 5 126 789 |
-| + | Poitevin - Poitou Charentes | Consommation 2011 | 24 029 | 69 355 | 4 433 396 |  | 4 526 780 |
+| 06 | Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2011 |  |  | 5 126 789 | 5 126 789 | 5 126 789 |
+| + |  | Consommation 2011 | 24 029 | 69 355 | 4 433 396 |  | 4 526 780 |
 | 08 | Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2011 | 1 028 092 | 250 779 | 1 636 956 | 2 915 827 | 2 915 827 |
 | + |  | Consommation 2011 | 2 343 539 | 434 006 | 326 333 |  | 3 103 878 |
 | Total des CP prévus en LFI |  |  | 2 406 875 | 270 761 | 32 192 921 | 34 870 557 | 69 870 557 |
@@ -2517,12 +2513,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Eau - Agriculture en Bretagne | Prévision LFI |  | 10 701 636 | 10 701 636 |  | 9 238 957 | 9 238 957 |
 | + |  | Consommation |  | 10 402 049 | 10 402 049 |  | 9 232 911 | 9 232 911 |
-| 04 | Programme exceptionnel d’investissements en faveur de | Prévision LFI |  | 28 581 302 | 58 581 302 |  | 18 775 539 | 58 775 539 |
+| 04 | Programme exceptionnel d’investissements en faveur de la Corse | Prévision LFI |  | 28 581 302 | 58 581 302 |  | 18 775 539 | 58 775 539 |
 | + |  | Consommation |  | 54 731 909 | 54 731 909 |  | 35 235 171 | 35 235 171 |
-| + | la Corse |  |  |  |  |  |  |  |
-| 06 | Plan gouvernemental sur le | Prévision LFI |  | 4 779 986 | 4 779 986 |  | 5 131 292 | 5 131 292 |
-| + | Marais Poitevin - Poitou | Consommation |  | 4 733 839 | 4 733 839 |  | 5 111 993 | 5 111 993 |
-| + | Charentes |  |  |  |  |  |  |  |
+| 06 | Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI |  | 4 779 986 | 4 779 986 |  | 5 131 292 | 5 131 292 |
+| + |  | Consommation |  | 4 733 839 | 4 733 839 |  | 5 111 993 | 5 111 993 |
 | 08 | Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI |  | 2 918 390 | 2 918 390 |  | 2 918 387 | 2 918 387 |
 | + |  | Consommation |  | 2 638 841 | 2 638 841 |  | 2 656 632 | 2 656 632 |
 | Total des crédits prévus en LFI |  |  |  | 46 981 314 | 76 981 314 |  | 36 064 175 | 76 064 175 |

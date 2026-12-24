@@ -3982,15 +3982,15 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la construction et à l’accession sociale |  |  | 101 000 000 |  | 101 000 000 | 101 000 000 |
-| 02 | Accélération de la rénovation | Prévision LFI 2010 |  | 150 000 000 |  | 150 000 000 | 150 000 000 |
-| + | urbaine | Consommation 2010 |  | 150 000 000 |  | 150 000 000 |  |
-| 03 | Lutte contre l’habitat indigne et | Prévision LFI 2010 |  | 67 000 000 |  | 67 000 000 | 67 000 000 |
-| + | rénovation thermique du parc privé | Consommation 2010 |  | 67 000 000 |  | 67 000 000 |  |
+| 02 | Accélération de la rénovation urbaine | Prévision LFI 2010 |  | 150 000 000 |  | 150 000 000 | 150 000 000 |
+| + |  | Consommation 2010 |  | 150 000 000 |  | 150 000 000 |  |
+| 03 | Lutte contre l’habitat indigne et rénovation thermique du parc privé | Prévision LFI 2010 |  | 67 000 000 |  | 67 000 000 | 67 000 000 |
+| + |  | Consommation 2010 |  | 67 000 000 |  | 67 000 000 |  |
 | 04 | Hébergement et structures d’accueil |  |  | 8 000 000 | 25 000 000 | 33 000 000 |  |
 | 05 | Prime de solidarité active |  |  | 1 930 034 |  | 1 930 034 |  |
 | 06 | Prime aux familles modestes ayant des enfants scolarisés |  |  | 498 777 |  | 498 777 |  |
-| 07 | Revenu supplémentaire temporaire | Prévision LFI 2010 |  | 280 000 000 |  | 280 000 000 | 280 000 000 |
-| + | d’activité | Consommation 2010 | 10 000 000 | 112 000 000 |  | 122 000 000 |  |
+| 07 | Revenu supplémentaire temporaire d’activité | Prévision LFI 2010 |  | 280 000 000 |  | 280 000 000 | 280 000 000 |
+| + |  | Consommation 2010 | 10 000 000 | 112 000 000 |  | 122 000 000 |  |
 | Total des CP prévus en LFI |  |  |  | 598 000 000 |  | 598 000 000 | 598 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -208 030 485 |  |  | -208 030 485 |  |
@@ -4475,15 +4475,15 @@ L’objectif principal des crédits du  plan de relance était de débloquer en 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la construction et à l’accession sociale |  |  | 10 000 000 | 10 000 000 |  | 101 000 000 | 101 000 000 |
-| 02 | Accélération de la rénovation | Prévision LFI |  |  |  |  | 150 000 000 | 150 000 000 |
-| + | urbaine | Consommation |  | 0 | 0 |  | 150 000 000 | 150 000 000 |
-| 03 | Lutte contre l’habitat indigne et | Prévision LFI |  |  |  |  | 67 000 000 | 67 000 000 |
-| + | rénovation thermique du parc privé | Consommation |  | 0 | 0 |  | 67 000 000 | 67 000 000 |
+| 02 | Accélération de la rénovation urbaine | Prévision LFI |  |  |  |  | 150 000 000 | 150 000 000 |
+| + |  | Consommation |  | 0 | 0 |  | 150 000 000 | 150 000 000 |
+| 03 | Lutte contre l’habitat indigne et rénovation thermique du parc privé | Prévision LFI |  |  |  |  | 67 000 000 | 67 000 000 |
+| + |  | Consommation |  | 0 | 0 |  | 67 000 000 | 67 000 000 |
 | 04 | Hébergement et structures d’accueil |  |  | 8 000 000 | 8 000 000 |  | 33 000 000 | 33 000 000 |
 | 05 | Prime de solidarité active |  |  | -303 781 | -303 781 |  | 1 930 034 | 1 930 034 |
 | 06 | Prime aux familles modestes ayant des enfants scolarisés |  |  | 19 777 | 19 777 |  | 498 777 | 498 777 |
-| 07 | Revenu supplémentaire | Prévision LFI |  | 280 000 000 | 280 000 000 |  | 280 000 000 | 280 000 000 |
-| + | temporaire d’activité | Consommation |  | 122 000 000 | 122 000 000 |  | 122 000 000 | 122 000 000 |
+| 07 | Revenu supplémentaire temporaire d’activité | Prévision LFI |  | 280 000 000 | 280 000 000 |  | 280 000 000 | 280 000 000 |
+| + |  | Consommation |  | 122 000 000 | 122 000 000 |  | 122 000 000 | 122 000 000 |
 | Total des crédits prévus en LFI |  |  |  | 290 000 000 | 290 000 000 |  | 598 000 000 | 598 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -159 743 300 | -159 743 300 | 0 | -208 030 485 | -208 030 485 |
 | Total des crédits ouverts |  |  | 0 | 130 256 700 | 130 256 700 | 0 | 389 969 515 | 389 969 515 |

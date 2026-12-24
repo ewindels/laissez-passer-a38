@@ -205,9 +205,8 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 <!-- tableau id=p010-t250 pages=10-11 lignes="LFI 2023|PLF 2024" -->
 | Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | LFI 2023 | 1 832 613 254 |  | 30 451 345 | 1 839 320 397 |  | 30 451 345 |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | LFI 2023 | 1 832 613 254 |  | 30 451 345 | 1 839 320 397 |  | 30 451 345 |
 | + | PLF 2024 | 1 826 156 624 | -0,35 % | 21 874 000 | 1 835 316 624 | -0,22 % | 21 874 000 |
-| + Nation |  |  |  |  |  |  |  |
 | 02 – PMI, droits et soutien aux invalides | LFI 2023 | 878 076 526 |  | 150 000 | 884 816 526 |  | 150 000 |
 | + | PLF 2024 | 826 074 042 | -5,92 % | 150 000 | 835 234 042 | -5,60 % | 150 000 |
 | › 02-21 – Droits dérivés liés à l'invalidité | LFI 2023 | 36 994 116 |  | 150 000 | 36 994 116 |  | 150 000 |
@@ -218,8 +217,8 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 | + | PLF 2024 | 80 849 642 | \+12,56 % |  | 80 849 642 | \+12,56 % |  |
 | › 02-24 – PMI et allocations rattachées | LFI 2023 | 754 845 956 |  |  | 754 845 956 |  |  |
 | + | PLF 2024 | 690 347 441 | -8,54 % |  | 690 347 441 | -8,54 % |  |
-| › 02-25 – Institution nationale des invalides : | LFI 2023 | 13 705 000 |  |  | 20 445 000 |  |  |
-| + subventions | PLF 2024 | 14 435 227 | \+5,33 % |  | 23 595 227 | \+15,41 % |  |
+| › 02-25 – Institution nationale des invalides : subventions | LFI 2023 | 13 705 000 |  |  | 20 445 000 |  |  |
+| + | PLF 2024 | 14 435 227 | \+5,33 % |  | 23 595 227 | \+15,41 % |  |
 | 03 – Reconnaissance envers le monde combattant | LFI 2023 | 806 400 708 |  |  | 806 400 708 |  |  |
 | + | PLF 2024 | 819 365 041 | \+1,61 % |  | 819 365 041 | \+1,61 % |  |
 | › 03-31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | LFI 2023 | 211 414 058 |  |  | 211 414 058 |  |  |
@@ -228,11 +227,10 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 | + | PLF 2024 | 360 000 | \+16,13 % |  | 360 000 | \+16,13 % |  |
 | › 03-33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2023 | 50 000 |  |  | 50 000 |  |  |
 | + | PLF 2024 | 50 000 |  |  | 50 000 |  |  |
-| › 03-34 – Action sociale en faveur du monde combattant : Office national des anciens | LFI 2023 | 25 000 000 |  |  | 25 000 000 |  |  |
+| › 03-34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | LFI 2023 | 25 000 000 |  |  | 25 000 000 |  |  |
 | + | PLF 2024 | 25 000 000 |  |  | 25 000 000 |  |  |
-| + combattants (ONAC) |  |  |  |  |  |  |  |
-| › 03-35 – Office national des anciens combattants | LFI 2023 | 60 209 293 |  |  | 60 209 293 |  |  |
-| + (ONAC) : subventions | PLF 2024 | 62 560 485 | \+3,91 % |  | 62 560 485 | \+3,91 % |  |
+| › 03-35 – Office national des anciens combattants (ONAC) : subventions | LFI 2023 | 60 209 293 |  |  | 60 209 293 |  |  |
+| + | PLF 2024 | 62 560 485 | \+3,91 % |  | 62 560 485 | \+3,91 % |  |
 | › 03-38 – Allocation de reconnaissance du combattant | LFI 2023 | 509 417 357 |  |  | 509 417 357 |  |  |
 | + | PLF 2024 | 536 438 630 | \+5,30 % |  | 536 438 630 | \+5,30 % |  |
 | 07 – Actions en faveur des rapatriés | LFI 2023 | 100 917 866 |  |  | 100 917 866 |  |  |
@@ -244,12 +242,10 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 | 09-01 – Mémoire & patrimoine mémoriel | PLF 2024 | 40 690 000 |  | 75 000 | 40 690 000 |  | 75 000 |
 | 09-02 – Conseil national des communes compagnons de la libération - Subventions | LFI 2023 | 1 739 366 |  |  | 1 739 366 |  |  |
 | + | PLF 2024 | 1 739 366 |  |  | 1 739 366 |  |  |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | LFI 2023 | 91 551 101 |  |  | 91 551 101 |  |  |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | LFI 2023 | 91 551 101 |  |  | 91 551 101 |  |  |
 | + | PLF 2024 | 88 140 835 | -3,72 % |  | 88 140 835 | -3,72 % |  |
-| + seconde guerre mondiale |  |  |  |  |  |  |  |
-| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des | LFI 2023 | 42 659 381 |  |  | 42 659 381 |  |  |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | LFI 2023 | 42 659 381 |  |  | 42 659 381 |  |  |
 | + | PLF 2024 | 40 092 802 | -6,02 % |  | 40 092 802 | -6,02 % |  |
-| + législations antisémites en vigueur pendant l'Occupation |  |  |  |  |  |  |  |
 | 01-01 – Indemnisation des victimes de spoliations | PLF 2024 | 10 800 846 |  |  | 10 800 846 |  |  |
 | 01-02 – Indemnisation des victimes d'actes antisémites | PLF 2024 | 29 291 956 |  |  | 29 291 956 |  |  |
 | 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | LFI 2023 | 48 891 720 |  |  | 48 891 720 |  |  |
@@ -266,9 +262,9 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 <!-- tableau id=p011-t346 pages=11 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 | Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | LFI 2023 | 1 832 613 254 |  | 30 451 345 | 1 839 320 397 |  | 30 451 345 |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | LFI 2023 | 1 832 613 254 |  | 30 451 345 | 1 839 320 397 |  | 30 451 345 |
 | + | PLF 2024 | 1 826 156 624 | -0,35 % | 21 874 000 | 1 835 316 624 | -0,22 % | 21 874 000 |
-| + Nation | Prévision indicative 2025 | 1 729 437 840 | -5,30 % |  | 1 733 527 840 | -5,55 % |  |
+| + | Prévision indicative 2025 | 1 729 437 840 | -5,30 % |  | 1 733 527 840 | -5,55 % |  |
 | + | Prévision indicative 2026 | 1 574 223 214 | -8,97 % |  | 1 574 223 214 | -9,19 % |  |
 | › Titre 3 – Dépenses de fonctionnement | LFI 2023 | 111 324 874 |  | 30 237 536 | 111 292 017 |  | 30 237 536 |
 | + | PLF 2024 | 131 245 794 | \+17,89 % | 21 649 000 | 131 245 794 | \+17,93 % | 21 649 000 |
@@ -282,9 +278,9 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 | + | PLF 2024 | 1 694 690 830 | -1,55 % | 225 000 | 1 694 690 830 | -1,55 % | 225 000 |
 | + | Prévision indicative 2025 | 1 624 406 989 | -4,15 % |  | 1 624 406 989 | -4,15 % |  |
 | + | Prévision indicative 2026 | 1 468 911 019 | -9,57 % |  | 1 468 911 019 | -9,57 % |  |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | LFI 2023 | 91 551 101 |  |  | 91 551 101 |  |  |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | LFI 2023 | 91 551 101 |  |  | 91 551 101 |  |  |
 | + | PLF 2024 | 88 140 835 | -3,72 % |  | 88 140 835 | -3,72 % |  |
-| + seconde guerre mondiale | Prévision indicative 2025 | 86 484 699 | -1,88 % |  | 86 484 699 | -1,88 % |  |
+| + | Prévision indicative 2025 | 86 484 699 | -1,88 % |  | 86 484 699 | -1,88 % |  |
 | + | Prévision indicative 2026 | 83 737 055 | -3,18 % |  | 83 737 055 | -3,18 % |  |
 | › Titre 2 – Dépenses de personnel | LFI 2023 | 1 441 930 |  |  | 1 441 930 |  |  |
 | + | PLF 2024 | 1 467 031 | \+1,74 % |  | 1 467 031 | \+1,74 % |  |
@@ -869,10 +865,10 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 0 | 0 | 360 000 | 360 000 | 0 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2023 | 0 | 0 | 50 000 | 50 000 | 0 |
 | + | PLF 2024 | 0 | 0 | 50 000 | 50 000 | 0 |
-| › 03.34 – Action sociale en faveur du monde combattant : | LFI 2023 | 0 | 0 | 25 000 000 | 25 000 000 | 0 |
-| + Office national des anciens combattants (ONAC) | PLF 2024 | 0 | 0 | 25 000 000 | 25 000 000 | 0 |
-| › 03.35 – Office national des anciens combattants (ONAC) : | LFI 2023 | 60 209 293 | 0 | 0 | 60 209 293 | 0 |
-| + subventions | PLF 2024 | 62 560 485 | 0 | 0 | 62 560 485 | 0 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | LFI 2023 | 0 | 0 | 25 000 000 | 25 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 25 000 000 | 25 000 000 | 0 |
+| › 03.35 – Office national des anciens combattants (ONAC) : subventions | LFI 2023 | 60 209 293 | 0 | 0 | 60 209 293 | 0 |
+| + | PLF 2024 | 62 560 485 | 0 | 0 | 62 560 485 | 0 |
 | › 03.38 – Allocation de reconnaissance du combattant | LFI 2023 | 0 | 0 | 509 417 357 | 509 417 357 | 0 |
 | + | PLF 2024 | 0 | 0 | 536 438 630 | 536 438 630 | 0 |
 | 07 – Actions en faveur des rapatriés | LFI 2023 | 0 | 0 | 100 917 866 | 100 917 866 | 0 |
@@ -919,10 +915,10 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 0 | 0 | 360 000 | 360 000 | 0 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2023 | 0 | 0 | 50 000 | 50 000 | 0 |
 | + | PLF 2024 | 0 | 0 | 50 000 | 50 000 | 0 |
-| › 03.34 – Action sociale en faveur du monde combattant : | LFI 2023 | 0 | 0 | 25 000 000 | 25 000 000 | 0 |
-| + Office national des anciens combattants (ONAC) | PLF 2024 | 0 | 0 | 25 000 000 | 25 000 000 | 0 |
-| › 03.35 – Office national des anciens combattants (ONAC) : | LFI 2023 | 60 209 293 | 0 | 0 | 60 209 293 | 0 |
-| + subventions | PLF 2024 | 62 560 485 | 0 | 0 | 62 560 485 | 0 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | LFI 2023 | 0 | 0 | 25 000 000 | 25 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 25 000 000 | 25 000 000 | 0 |
+| › 03.35 – Office national des anciens combattants (ONAC) : subventions | LFI 2023 | 60 209 293 | 0 | 0 | 60 209 293 | 0 |
+| + | PLF 2024 | 62 560 485 | 0 | 0 | 62 560 485 | 0 |
 | › 03.38 – Allocation de reconnaissance du combattant | LFI 2023 | 0 | 0 | 509 417 357 | 509 417 357 | 0 |
 | + | PLF 2024 | 0 | 0 | 536 438 630 | 536 438 630 | 0 |
 | 07 – Actions en faveur des rapatriés | LFI 2023 | 0 | 0 | 100 917 866 | 100 917 866 | 0 |
@@ -2679,9 +2675,8 @@ AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites | LFI 2023 | 1 441 930 | 390 857 | 40 826 594 | 42 659 381 | 0 |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | LFI 2023 | 1 441 930 | 390 857 | 40 826 594 | 42 659 381 | 0 |
 | + | PLF 2024 | 1 467 031 | 386 483 | 38 239 288 | 40 092 802 | 0 |
-| + en vigueur pendant l'Occupation |  |  |  |  |  |  |
 | 01.01 – Indemnisation des victimes de spoliations | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 1 467 031 | 333 815 | 9 000 000 | 10 800 846 | 0 |
 | 01.02 – Indemnisation des victimes d'actes antisémites | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
@@ -2699,9 +2694,8 @@ CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites | LFI 2023 | 1 441 930 | 390 857 | 40 826 594 | 42 659 381 | 0 |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | LFI 2023 | 1 441 930 | 390 857 | 40 826 594 | 42 659 381 | 0 |
 | + | PLF 2024 | 1 467 031 | 386 483 | 38 239 288 | 40 092 802 | 0 |
-| + en vigueur pendant l'Occupation |  |  |  |  |  |  |
 | 01.01 – Indemnisation des victimes de spoliations | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 1 467 031 | 333 815 | 9 000 000 | 10 800 846 | 0 |
 | 01.02 – Indemnisation des victimes d'actes antisémites | LFI 2023 | 0 | 0 | 0 | 0 | 0 |

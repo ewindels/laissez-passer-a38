@@ -1285,8 +1285,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 1 500 000 | 51 025 531 | 30 364 686 | 40 123 143 | 123 013 360 | 0 |
 | 02 – Accompagnement du changement de l'action publique | LFI 2023 | 0 | 14 640 000 | 2 000 000 | 410 000 | 17 050 000 | 0 |
 | + | PLF 2024 | 0 | 19 150 000 | 1 000 000 | 500 000 | 20 650 000 | 0 |
-| 03 – Conseillers numériques France | LFI 2023 | 0 | 0 | 0 | 44 000 000 | 44 000 000 | 0 |
-| + Services | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 03 – Conseillers numériques France Services | LFI 2023 | 0 | 0 | 0 | 44 000 000 | 44 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 04 – Renouveau démocratique | LFI 2023 | 0 | 100 000 | 0 | 0 | 100 000 | 0 |
 | + | PLF 2024 | 0 | 1 800 000 | 0 | 0 | 1 800 000 | 0 |
 | Totaux | LFI 2023 | 4 600 000 | 140 686 250 | 73 970 000 | 83 393 750 | 302 650 000 | 0 |
@@ -1304,8 +1304,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 1 500 000 | 63 497 993 | 30 533 311 | 44 842 929 | 140 374 233 | 0 |
 | 02 – Accompagnement du changement de l'action publique | LFI 2023 | 0 | 14 640 000 | 2 000 000 | 410 000 | 17 050 000 | 0 |
 | + | PLF 2024 | 0 | 18 150 000 | 2 000 000 | 500 000 | 20 650 000 | 0 |
-| 03 – Conseillers numériques France | LFI 2023 | 0 | 0 | 0 | 44 000 000 | 44 000 000 | 0 |
-| + Services | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 03 – Conseillers numériques France Services | LFI 2023 | 0 | 0 | 0 | 44 000 000 | 44 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 04 – Renouveau démocratique | LFI 2023 | 0 | 100 000 | 0 | 0 | 100 000 | 0 |
 | + | PLF 2024 | 0 | 1 800 000 | 0 | 0 | 1 800 000 | 0 |
 | Totaux | LFI 2023 | 4 600 000 | 124 960 000 | 47 288 000 | 74 602 000 | 251 450 000 | 0 |

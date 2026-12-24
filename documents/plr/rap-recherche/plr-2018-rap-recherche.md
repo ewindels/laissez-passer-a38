@@ -672,9 +672,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 240 400 377 | 250 426 408 | 240 400 377 | 250 426 408 |
 | 14 – Moyens généraux et d'appui à la recherche | Prévision LFI y.c. FDC et ADP | 847 485 795 | 886 226 737 | 847 485 795 | 886 226 737 |
 | + | Consommation | 769 568 024 | 867 955 168 | 777 568 024 | 864 955 168 |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | Prévision LFI y.c. FDC et ADP | 1 219 788 012 | 1 215 923 623 | 1 214 454 679 | 1 216 256 956 |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé Prévision LFI y.c. FDC et ADP Consommation | Prévision LFI y.c. FDC et ADP | 1 219 788 012 | 1 215 923 623 | 1 214 454 679 | 1 216 256 956 |
 | + | Consommation | 1 215 063 010 | 1 209 391 285 | 1 244 063 010 | 1 209 391 285 |
-| + Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |  |
 | 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | Prévision LFI y.c. FDC et ADP | 983 226 401 | 982 627 219 | 983 226 401 | 982 627 219 |
 | + | Consommation | 987 889 734 | 982 575 859 | 1 016 889 734 | 982 575 859 |
 | 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | Prévision LFI y.c. FDC et ADP | 630 360 764 | 726 356 278 | 611 494 588 | 735 376 278 |
@@ -4298,16 +4297,14 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | Compte de résultat 2018 (1) | 259 807 | 99 974 | 100 984 | 0 | 0 | 4 048 | 4 548 | 363 829 | 365 339 |
 | 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | Budget initial 2018 | 744 708 | 163 257 | 157 652 | 0 | 0 | 66 209 | 66 156 | 974 174 | 968 516 |
 | + | Compte de résultat 2018 (1) | 886 381 | 141 657 | 137 184 | 0 | 0 | 54 267 | 53 980 | 1 082 305 | 1 077 545 |
-| 107 Recherche universitaire en mathématiques, sciences et techniques | Budget initial 2018 | 400 837 | 52 806 | 52 986 | 0 | 0 | 19 240 | 19 114 | 472 883 | 472 937 |
+| 107 Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Budget initial 2018 | 400 837 | 52 806 | 52 986 | 0 | 0 | 19 240 | 19 114 | 472 883 | 472 937 |
 | + | Compte de résultat 2018 (1) | 456 148 | 48 978 | 46 967 | 0 | 0 | 21 763 | 21 169 | 526 889 | 524 284 |
-| + de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |  |  |
 | 108 Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Budget initial 2018 | 511 798 | 96 260 | 94 489 | 0 | 0 | 63 519 | 67 129 | 671 577 | 673 416 |
 | + | Compte de résultat 2018 (1) | 554 759 | 81 992 | 77 954 | 0 | 0 | 63 649 | 58 781 | 700 400 | 691 494 |
 | 109 Recherche universitaire en physique nucléaire et des hautes énergies | Budget initial 2018 | 22 238 | 860 | 1 218 | 0 | 0 | 22 | 22 | 23 120 | 23 478 |
 | + | Compte de résultat 2018 (1) | 13 608 | 2 313 | 3 247 | 0 | 0 | 99 | 109 | 16 020 | 16 964 |
-| 110 Recherche universitaire en sciences de la terre, de l'univers et de | Budget initial 2018 | 163 399 | 32 783 | 33 981 | 0 | 0 | 19 507 | 16 345 | 215 689 | 213 725 |
+| 110 Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Budget initial 2018 | 163 399 | 32 783 | 33 981 | 0 | 0 | 19 507 | 16 345 | 215 689 | 213 725 |
 | + | Compte de résultat 2018 (1) | 174 745 | 34 751 | 32 713 | 0 | 0 | 17 429 | 13 516 | 226 925 | 220 974 |
-| + l'environnement |  |  |  |  |  |  |  |  |  |  |
 | 111 Recherche universitaire en sciences de l'homme et de la société | Budget initial 2018 | 775 526 | 76 687 | 75 688 | 0 | 0 | 11 789 | 11 762 | 864 002 | 862 976 |
 | + | Compte de résultat 2018 (1) | 952 911 | 75 567 | 70 753 | 0 | 0 | 8 024 | 8 314 | 1 036 502 | 1 031 978 |
 | 112 Recherche universitaire interdisciplinaire et transversale | Budget initial 2018 | 254 215 | 130 646 | 130 879 | 0 | 0 | 56 381 | 56 937 | 441 242 | 442 031 |
@@ -4560,16 +4557,14 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | Compte de résultat 2018 (1) | 8 348 | 5 719 | 5 467 |  |  | 102 | 96 | 14 169 | 13 911 |
 | 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | Budget initial 2018 | 17 072 | 10 224 | 8 631 | 0 | 0 | 1 800 | 1 842 | 29 096 | 27 545 |
 | + | Compte de résultat 2018 (1) | 16 391 | 3 910 | 3 849 |  |  | 1 000 | 987 | 21 301 | 21 227 |
-| 107 Recherche universitaire en mathématiques, sciences et techniques | Budget initial 2018 | 56 203 | 17 321 | 15 556 | 0 | 0 | 15 622 | 14 665 | 89 146 | 86 424 |
+| 107 Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Budget initial 2018 | 56 203 | 17 321 | 15 556 | 0 | 0 | 15 622 | 14 665 | 89 146 | 86 424 |
 | + | Compte de résultat 2018 (1) | 62 626 | 8 818 | 8 704 |  |  | 10 835 | 10 709 | 82 279 | 82 039 |
-| + de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |  |  |
 | 108 Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Budget initial 2018 | 128 093 | 47 621 | 44 975 | 0 | 0 | 29 613 | 31 348 | 205 327 | 204 416 |
 | + | Compte de résultat 2018 (1) | 135 040 | 29 617 | 28 438 |  |  | 27 678 | 26 441 | 192 335 | 189 919 |
 | 109 Recherche universitaire en physique nucléaire et des hautes énergies | Budget initial 2018 | 1 506 | 1 719 | 643 | 0 | 0 | 261 | 261 | 3 486 | 2 410 |
 | + | Compte de résultat 2018 (1) | 322 | 61 | 41 |  |  | 62 | 26 | 445 | 389 |
-| 110 Recherche universitaire en sciences de la terre, de l'univers et de | Budget initial 2018 | 1 654 | 2 237 | 946 | 0 | 0 | 428 | 428 | 4 319 | 3 028 |
+| 110 Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Budget initial 2018 | 1 654 | 2 237 | 946 | 0 | 0 | 428 | 428 | 4 319 | 3 028 |
 | + | Compte de résultat 2018 (1) | 212 | 45 | 44 |  |  | 22 | 19 | 279 | 275 |
-| + l'environnement |  |  |  |  |  |  |  |  |  |  |
 | 111 Recherche universitaire en sciences de l'homme et de la société | Budget initial 2018 | 3 902 | 422 | 422 | 0 | 0 | 40 | 40 | 4 364 | 4 364 |
 | + | Compte de résultat 2018 (1) | 3 113 | 187 | 188 |  |  | 15 | 13 | 3 315 | 3 314 |
 | 112 Recherche universitaire interdisciplinaire et transversale | Budget initial 2018 | 14 867 | 9 368 | 6 079 | 0 | 0 | 2 574 | 2 152 | 26 809 | 23 098 |
@@ -4842,16 +4837,14 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | Compte de résultat 2018 (1) | 28 923 | 10 918 | 10 870 |  |  | 1 915 | 1 787 | 41 756 | 41 580 |
 | 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | Budget initial 2018 | 23 740 | 7 127 | 7 054 | 0 | 0 | 2 406 | 2 270 | 33 273 | 33 064 |
 | + | Compte de résultat 2018 (1) | 23 636 | 7 630 | 6 871 |  |  | 1 833 | 1 171 | 33 099 | 31 678 |
-| 107 Recherche universitaire en mathématique, sciences et techniques | Budget initial 2018 | 13 747 | 4 010 | 3 590 | 0 | 0 | 563 | 539 | 18 320 | 17 876 |
+| 107 Recherche universitaire en mathématique, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Budget initial 2018 | 13 747 | 4 010 | 3 590 | 0 | 0 | 563 | 539 | 18 320 | 17 876 |
 | + | Compte de résultat 2018 (1) | 18 567 | 2 828 | 2 635 |  |  | 362 | 322 | 21 757 | 21 524 |
-| + de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |  |  |
 | 108 Recherche universitaire en physique, chimie et sciences de l'ingénieur | Budget initial 2018 | 26 497 | 6 902 | 6 825 | 0 | 0 | 5 469 | 5 277 | 38 868 | 38 599 |
 | + | Compte de résultat 2018 (1) | 27 203 | 6 505 | 6 105 |  |  | 4 315 | 3 933 | 38 023 | 37 241 |
 | 109 Recherche universitaire en physique nuclaire et des hautes énergies | Budget initial 2018 | 0 | 55 | 55 | 0 | 0 | 0 | 0 | 55 | 55 |
 | + | Compte de résultat 2018 (1) |  | 132 | 135 |  |  | 9 | 9 | 141 | 144 |
-| 110 Recherche universitaire en sciences de la terre, de l'univers et de | Budget initial 2018 | 12 737 | 11 869 | 11 844 | 0 | 0 | 5 200 | 5 545 | 29 806 | 30 126 |
+| 110 Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Budget initial 2018 | 12 737 | 11 869 | 11 844 | 0 | 0 | 5 200 | 5 545 | 29 806 | 30 126 |
 | + | Compte de résultat 2018 (1) | 12 123 | 8 149 | 7 797 |  |  | 6 211 | 5 332 | 26 483 | 25 252 |
-| + l'environnement |  |  |  |  |  |  |  |  |  |  |
 | 111 Recherche universitaire en sciences de l'homme et de la société | Budget initial 2018 | 105 138 | 26 025 | 26 143 | 0 | 0 | 1 017 | 1 037 | 132 180 | 132 318 |
 | + | Compte de résultat 2018 (1) | 110 622 | 23 658 | 22 962 |  |  | 750 | 715 | 135 030 | 134 299 |
 | 112 Recherche universitaire interdisciplinaire et transversale | Budget initial 2018 | 13 342 | 6 484 | 7 488 | 0 | 0 | 4 383 | 4 860 | 24 209 | 25 690 |
@@ -5528,24 +5521,22 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 101 Formation initiale et continue de niveau Licence | Budget initial 2018 | 405 | 222 | 1 320 | 0 | 0 | 5 | 5 | 632 | 1 730 |
 | + | Compte de résultat 2018 (1) | 250 | 1 602 | 676 |  |  | 2 | 2 | 1 854 | 928 |
-| 102 Formation initiale et continue niveau | Budget initial 2018 | 9 583 | 4 196 | 4 199 | 0 | 0 | 405 | 405 | 14 184 | 14 187 |
-| + Master | Compte de résultat 2018 (1) | 12 235 | 4 037 | 3 501 |  |  | 160 | 236 | 16 432 | 15 972 |
+| 102 Formation initiale et continue niveau Master | Budget initial 2018 | 9 583 | 4 196 | 4 199 | 0 | 0 | 405 | 405 | 14 184 | 14 187 |
+| + | Compte de résultat 2018 (1) | 12 235 | 4 037 | 3 501 |  |  | 160 | 236 | 16 432 | 15 972 |
 | 103 Formation initiale et continue de niveau Doctorat | Budget initial 2018 | 13 613 | 11 329 | 14 674 | 0 | 0 | 563 | 563 | 25 505 | 28 850 |
 | + | Compte de résultat 2018 (1) | 13 675 | 17 321 | 9 843 |  |  | 137 | 81 | 31 133 | 23 599 |
 | 105 Bibliothèque et documentation | Budget initial 2018 | 1 609 | 4 094 | 4 991 | 0 | 0 | 102 | 14 896 | 5 805 | 21 496 |
 | + | Compte de résultat 2018 (1) | 406 | 2 285 | 2 993 |  |  | 227 | 50 | 2 918 | 3 449 |
 | 106 Recherche universitaire en sciences de la vie, biotechnologie et santé | Budget initial 2018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | Compte de résultat 2018 (1) | 297 | 254 | 231 |  |  | 13 | 29 | 564 | 557 |
-| 107 Recherche universitaire en mathématiques, sciences et techniques | Budget initial 2018 | 0 | 1 626 | 3 341 | 0 | 0 | 0 | 0 | 1 626 | 3 341 |
+| 107 Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Budget initial 2018 | 0 | 1 626 | 3 341 | 0 | 0 | 0 | 0 | 1 626 | 3 341 |
 | + | Compte de résultat 2018 (1) | 528 | 449 | 393 |  |  | 137 | 135 | 1 114 | 1 056 |
-| + de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |  |  |
 | 108 Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Budget initial 2018 | 1 340 | 1 370 | 1 550 | 0 | 0 | 994 | 994 | 3 704 | 3 884 |
 | + | Compte de résultat 2018 (1) | 1 860 | 947 | 1 115 |  |  | 1 560 | 1 303 | 4 367 | 4 278 |
 | 109 Recherche universitaire en physique nucléaire et des hautes énergies | Budget initial 2018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | Compte de résultat 2018 (1) | 144 | 2 | 2 |  |  |  |  | 146 | 146 |
-| 110 Recherche universitaire en sciences de la terre, de l'univers et de | Budget initial 2018 | 700 | 1 760 | 1 760 | 0 | 0 | 20 | 20 | 2 480 | 2 480 |
+| 110 Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Budget initial 2018 | 700 | 1 760 | 1 760 | 0 | 0 | 20 | 20 | 2 480 | 2 480 |
 | + | Compte de résultat 2018 (1) | 699 | 2 186 | 679 |  |  | 45 | 45 | 2 930 | 1 423 |
-| + l'environnement |  |  |  |  |  |  |  |  |  |  |
 | 111 Recherche universitaire en sciences de l'homme et de la société | Budget initial 2018 | 160 | 903 | 903 | 0 | 0 | 16 | 16 | 1 079 | 1 079 |
 | + | Compte de résultat 2018 (1) | 284 | 1 245 | 939 |  |  |  | 49 | 1 529 | 1 272 |
 | 112 Recherche universitaire interdisciplinaire et transversale | Budget initial 2018 | 31 807 | 39 399 | 42 293 | 0 | 0 | 4 395 | 4 393 | 75 601 | 78 493 |
@@ -5560,8 +5551,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | Compte de résultat 2018 (1) | 17 | 2 048 | 1 557 |  |  | 105 | 112 | 2 170 | 1 686 |
 | 202 Aides indirectes | Budget initial 2018 | 781 | 2 425 | 2 425 | 0 | 0 | 177 | 177 | 3 383 | 3 383 |
 | + | Compte de résultat 2018 (1) | 661 | 4 102 | 2 502 |  |  | 560 | 568 | 5 323 | 3 731 |
-| 203 Santé des étudiants et activités | Budget initial 2018 | 690 | 2 224 | 2 224 | 0 | 0 | 203 | 203 | 3 117 | 3 117 |
-| + associatives, culturelles et sportives | Compte de résultat 2018 (1) | 701 | 2 072 | 1 957 |  |  | 304 | 243 | 3 077 | 2 901 |
+| 203 Santé des étudiants et activités associatives, culturelles et sportives | Budget initial 2018 | 690 | 2 224 | 2 224 | 0 | 0 | 203 | 203 | 3 117 | 3 117 |
+| + | Compte de résultat 2018 (1) | 701 | 2 072 | 1 957 |  |  | 304 | 243 | 3 077 | 2 901 |
 | Budget initial 2018 |  | 97 516 | 211 804 | 231 443 | 0 | 0 | 133 213 | 184 505 | 442 533 | 513 464 |
 | Compte financier 2018 (1) |  | 78 930 | 247 862 | 167 599 |  |  | 47 562 | 119 244 | 374 354 | 365 773 |
 <!-- /tableau -->
@@ -7647,21 +7638,16 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 | + | Consommation 2018 | 237 621 408 | 12 805 000 |  | 250 426 408 |  |
 | 14 – Moyens généraux et d'appui à la recherche | Prévision LFI 2018 | 886 226 737 |  |  | 886 226 737 | 886 226 737 |
 | + | Consommation 2018 | 860 455 168 |  | 7 500 000 | 867 955 168 |  |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie et | Prévision LFI 2018 | 1 111 486 762 | 104 436 861 |  | 1 215 923 623 | 1 215 923 623 |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | Prévision LFI 2018 | 1 111 486 762 | 104 436 861 |  | 1 215 923 623 | 1 215 923 623 |
 | + | Consommation 2018 | 1 108 537 590 | 100 853 695 |  | 1 209 391 285 |  |
-| + de la santé |  |  |  |  |  |  |
-| 16 – Recherches scientifiques et technologiques en sciences et | Prévision LFI 2018 | 981 985 219 | 642 000 |  | 982 627 219 | 982 627 219 |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | Prévision LFI 2018 | 981 985 219 | 642 000 |  | 982 627 219 | 982 627 219 |
 | + | Consommation 2018 | 981 985 219 | 590 640 |  | 982 575 859 |  |
-| + techniques de l'information |  |  |  |  |  |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI 2018 | 368 539 059 | 357 817 219 |  | 726 356 278 | 726 356 278 |
+| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | Prévision LFI 2018 | 368 539 059 | 357 817 219 |  | 726 356 278 | 726 356 278 |
 | + | Consommation 2018 | 368 539 059 | 343 839 409 |  | 712 378 468 |  |
-| + l'énergie |  |  |  |  |  |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI 2018 | 1 069 860 966 | 52 942 961 |  | 1 122 803 927 | 1 122 803 927 |
+| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | Prévision LFI 2018 | 1 069 860 966 | 52 942 961 |  | 1 122 803 927 | 1 122 803 927 |
 | + | Consommation 2018 | 1 068 883 052 | 52 248 915 |  | 1 121 131 967 |  |
-| + l'environnement |  |  |  |  |  |  |
-| 19 – Recherches scientifiques et technologiques en sciences humaines et | Prévision LFI 2018 | 403 855 031 | 1 254 875 |  | 405 109 906 | 405 109 906 |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | Prévision LFI 2018 | 403 855 031 | 1 254 875 |  | 405 109 906 | 405 109 906 |
 | + | Consommation 2018 | 403 855 031 | 1 154 485 |  | 405 009 516 |  |
-| + sciences sociales |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 5 342 687 051 | 1 343 778 081 | 34 218 916 | 6 720 684 048 | 6 721 684 048 |
 | Ouvertures par voie de FDC et ADP |  | \+1 520 552 |  |  | \+1 520 552 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -70 093 849 |  |  | -70 093 849 |  |
@@ -7691,21 +7677,16 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 | + | Consommation 2018 | 237 621 408 | 12 805 000 |  | 250 426 408 |  |
 | 14 – Moyens généraux et d'appui à la recherche | Prévision LFI 2018 | 886 226 737 |  |  | 886 226 737 | 886 226 737 |
 | + | Consommation 2018 | 860 455 168 |  | 4 500 000 | 864 955 168 |  |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie et | Prévision LFI 2018 | 1 111 486 762 | 104 770 194 |  | 1 216 256 956 | 1 216 256 956 |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | Prévision LFI 2018 | 1 111 486 762 | 104 770 194 |  | 1 216 256 956 | 1 216 256 956 |
 | + | Consommation 2018 | 1 108 537 590 | 100 853 695 |  | 1 209 391 285 |  |
-| + de la santé |  |  |  |  |  |  |
-| 16 – Recherches scientifiques et technologiques en sciences et | Prévision LFI 2018 | 981 985 219 | 642 000 |  | 982 627 219 | 982 627 219 |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | Prévision LFI 2018 | 981 985 219 | 642 000 |  | 982 627 219 | 982 627 219 |
 | + | Consommation 2018 | 981 985 219 | 590 640 |  | 982 575 859 |  |
-| + techniques de l'information |  |  |  |  |  |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI 2018 | 368 539 059 | 366 837 219 |  | 735 376 278 | 735 376 278 |
+| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | Prévision LFI 2018 | 368 539 059 | 366 837 219 |  | 735 376 278 | 735 376 278 |
 | + | Consommation 2018 | 368 539 059 | 352 859 409 |  | 721 398 468 |  |
-| + l'énergie |  |  |  |  |  |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI 2018 | 1 069 860 966 | 52 942 961 |  | 1 122 803 927 | 1 122 803 927 |
+| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | Prévision LFI 2018 | 1 069 860 966 | 52 942 961 |  | 1 122 803 927 | 1 122 803 927 |
 | + | Consommation 2018 | 1 068 883 052 | 52 248 915 |  | 1 121 131 967 |  |
-| + l'environnement |  |  |  |  |  |  |
-| 19 – Recherches scientifiques et technologiques en sciences humaines et | Prévision LFI 2018 | 403 855 031 | 1 254 875 |  | 405 109 906 | 405 109 906 |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | Prévision LFI 2018 | 403 855 031 | 1 254 875 |  | 405 109 906 | 405 109 906 |
 | + | Consommation 2018 | 403 855 031 | 1 154 485 |  | 405 009 516 |  |
-| + sciences sociales |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 5 342 114 581 | 1 390 270 169 | 34 218 916 | 6 766 603 666 | 6 767 603 666 |
 | Ouvertures par voie de FDC et ADP |  | \+1 520 552 |  |  | \+1 520 552 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -70 867 606 |  |  | -70 867 606 |  |
@@ -7737,21 +7718,16 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 | + | Consommation 2017 | 219 018 377 | 21 382 000 |  |  | 240 400 377 |
 | 14 – Moyens généraux et d'appui à la recherche | Prévision LFI 2017 | 847 485 795 |  |  | 847 485 795 | 847 485 795 |
 | + | Consommation 2017 | 768 068 024 |  | 1 500 000 |  | 769 568 024 |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie et | Prévision LFI 2017 | 1 111 770 153 | 108 017 859 |  | 1 219 788 012 | 1 219 788 012 |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | Prévision LFI 2017 | 1 111 770 153 | 108 017 859 |  | 1 219 788 012 | 1 219 788 012 |
 | + | Consommation 2017 | 1 114 442 317 | 100 620 693 |  |  | 1 215 063 010 |
-| + de la santé |  |  |  |  |  |  |
-| 16 – Recherches scientifiques et technologiques en sciences et | Prévision LFI 2017 | 982 582 401 | 644 000 |  | 983 226 401 | 983 226 401 |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | Prévision LFI 2017 | 982 582 401 | 644 000 |  | 983 226 401 | 983 226 401 |
 | + | Consommation 2017 | 987 199 094 | 690 640 |  |  | 987 889 734 |
-| + techniques de l'information |  |  |  |  |  |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI 2017 | 368 688 967 | 261 671 797 |  | 630 360 764 | 630 360 764 |
+| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | Prévision LFI 2017 | 368 688 967 | 261 671 797 |  | 630 360 764 | 630 360 764 |
 | + | Consommation 2017 | 370 597 279 | 359 442 170 |  |  | 730 039 449 |
-| + l'énergie |  |  |  |  |  |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI 2017 | 1 069 678 800 | 26 796 686 |  | 1 096 475 486 | 1 096 475 486 |
+| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | Prévision LFI 2017 | 1 069 678 800 | 26 796 686 |  | 1 096 475 486 | 1 096 475 486 |
 | + | Consommation 2017 | 1 072 968 864 | 39 352 058 |  |  | 1 112 320 922 |
-| + l'environnement |  |  |  |  |  |  |
-| 19 – Recherches scientifiques et technologiques en sciences humaines | Prévision LFI 2017 | 403 832 449 | 1 254 875 |  | 405 087 324 | 405 087 324 |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | Prévision LFI 2017 | 403 832 449 | 1 254 875 |  | 405 087 324 | 405 087 324 |
 | + | Consommation 2017 | 406 318 627 | 1 154 485 |  |  | 407 473 112 |
-| + et sciences sociales |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 5 291 882 900 | 1 187 808 157 | 34 218 916 | 6 513 909 973 | 6 513 909 973 |
 | Total des AE consommées |  | 5 236 331 880 | 1 273 973 114 | 26 907 534 |  | 6 537 212 528 |
 <!-- /tableau -->
@@ -7778,21 +7754,16 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 | + | Consommation 2017 | 219 018 377 | 21 382 000 |  |  | 240 400 377 |
 | 14 – Moyens généraux et d'appui à la recherche | Prévision LFI 2017 | 847 485 795 |  |  | 847 485 795 | 847 485 795 |
 | + | Consommation 2017 | 776 068 024 |  | 1 500 000 |  | 777 568 024 |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie et | Prévision LFI 2017 | 1 111 770 153 | 102 684 526 |  | 1 214 454 679 | 1 214 454 679 |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | Prévision LFI 2017 | 1 111 770 153 | 102 684 526 |  | 1 214 454 679 | 1 214 454 679 |
 | + | Consommation 2017 | 1 143 442 317 | 100 620 693 |  |  | 1 244 063 010 |
-| + de la santé |  |  |  |  |  |  |
-| 16 – Recherches scientifiques et technologiques en sciences et | Prévision LFI 2017 | 982 582 401 | 644 000 |  | 983 226 401 | 983 226 401 |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | Prévision LFI 2017 | 982 582 401 | 644 000 |  | 983 226 401 | 983 226 401 |
 | + | Consommation 2017 | 1 016 199 094 | 690 640 |  |  | 1 016 889 734 |
-| + techniques de l'information |  |  |  |  |  |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI 2017 | 368 688 967 | 242 805 621 |  | 611 494 588 | 611 494 588 |
+| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | Prévision LFI 2017 | 368 688 967 | 242 805 621 |  | 611 494 588 | 611 494 588 |
 | + | Consommation 2017 | 399 597 279 | 339 424 170 |  |  | 739 021 449 |
-| + l'énergie |  |  |  |  |  |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI 2017 | 1 069 678 800 | 26 796 686 |  | 1 096 475 486 | 1 096 475 486 |
+| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | Prévision LFI 2017 | 1 069 678 800 | 26 796 686 |  | 1 096 475 486 | 1 096 475 486 |
 | + | Consommation 2017 | 1 101 968 864 | 39 352 058 |  |  | 1 141 320 922 |
-| + l'environnement |  |  |  |  |  |  |
-| 19 – Recherches scientifiques et technologiques en sciences humaines | Prévision LFI 2017 | 403 832 449 | 1 254 875 |  | 405 087 324 | 405 087 324 |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | Prévision LFI 2017 | 403 832 449 | 1 254 875 |  | 405 087 324 | 405 087 324 |
 | + | Consommation 2017 | 435 318 627 | 1 154 485 |  |  | 436 473 112 |
-| + et sciences sociales |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 5 290 112 900 | 1 099 583 306 | 34 218 916 | 6 423 915 122 | 6 423 915 122 |
 | Total des CP consommés |  | 5 387 942 534 | 1 182 715 253 | 25 632 171 |  | 6 596 289 958 |
 <!-- /tableau -->
@@ -7955,28 +7926,22 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 | + | Consommation |  | 704 636 739 | 704 636 739 |  | 743 304 393 | 743 304 393 |
 | 11 – Recherches interdisciplinaires et transversales | Prévision LFI |  | 62 657 661 | 62 657 661 |  | 62 657 661 | 62 657 661 |
 | + | Consommation |  | 62 657 661 | 62 657 661 |  | 62 657 661 | 62 657 661 |
-| 12 – Diffusion, valorisation et transfert des connaissances et des | Prévision LFI |  | 149 019 948 | 149 019 948 |  | 149 019 948 | 149 019 948 |
+| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI |  | 149 019 948 | 149 019 948 |  | 149 019 948 | 149 019 948 |
 | + | Consommation |  | 149 019 948 | 149 019 948 |  | 149 019 948 | 149 019 948 |
-| + technologies |  |  |  |  |  |  |  |
 | 13 – Grandes infrastructures de recherche | Prévision LFI |  | 257 330 609 | 257 330 609 |  | 257 330 609 | 257 330 609 |
 | + | Consommation |  | 250 426 408 | 250 426 408 |  | 250 426 408 | 250 426 408 |
 | 14 – Moyens généraux et d'appui à la recherche | Prévision LFI |  | 886 226 737 | 886 226 737 |  | 886 226 737 | 886 226 737 |
 | + | Consommation |  | 867 955 168 | 867 955 168 |  | 864 955 168 | 864 955 168 |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie | Prévision LFI |  | 1 215 923 623 | 1 215 923 623 |  | 1 216 256 956 | 1 216 256 956 |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | Prévision LFI |  | 1 215 923 623 | 1 215 923 623 |  | 1 216 256 956 | 1 216 256 956 |
 | + | Consommation |  | 1 209 391 285 | 1 209 391 285 |  | 1 209 391 285 | 1 209 391 285 |
-| + et de la santé |  |  |  |  |  |  |  |
-| 16 – Recherches scientifiques et technologiques en sciences et | Prévision LFI |  | 982 627 219 | 982 627 219 |  | 982 627 219 | 982 627 219 |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | Prévision LFI |  | 982 627 219 | 982 627 219 |  | 982 627 219 | 982 627 219 |
 | + | Consommation |  | 982 575 859 | 982 575 859 |  | 982 575 859 | 982 575 859 |
-| + techniques de l'information |  |  |  |  |  |  |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI |  | 726 356 278 | 726 356 278 |  | 735 376 278 | 735 376 278 |
+| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | Prévision LFI |  | 726 356 278 | 726 356 278 |  | 735 376 278 | 735 376 278 |
 | + | Consommation |  | 712 378 468 | 712 378 468 |  | 721 398 468 | 721 398 468 |
-| + l'énergie |  |  |  |  |  |  |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de | Prévision LFI |  | 1 122 803 927 | 1 122 803 927 |  | 1 122 803 927 | 1 122 803 927 |
+| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | Prévision LFI |  | 1 122 803 927 | 1 122 803 927 |  | 1 122 803 927 | 1 122 803 927 |
 | + | Consommation |  | 1 121 131 967 | 1 121 131 967 |  | 1 121 131 967 | 1 121 131 967 |
-| + l'environnement |  |  |  |  |  |  |  |
-| 19 – Recherches scientifiques et technologiques en sciences | Prévision LFI |  | 405 109 906 | 405 109 906 |  | 405 109 906 | 405 109 906 |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | Prévision LFI |  | 405 109 906 | 405 109 906 |  | 405 109 906 | 405 109 906 |
 | + | Consommation |  | 405 009 516 | 405 009 516 |  | 405 009 516 | 405 009 516 |
-| + humaines et sciences sociales |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 6 720 684 048 | 6 721 684 048 |  | 6 766 603 666 | 6 767 603 666 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | -68 573 297 | -68 573 297 | 0 | -69 347 054 | -69 347 054 |
 | Total des crédits ouverts |  | 0 | 6 652 110 751 | 6 652 110 751 | 0 | 6 697 256 612 | 6 697 256 612 |
@@ -13181,12 +13146,10 @@ Le premier sous-indicateur traduit la stratégie spatiale nationale, consistant 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Développement de la technologie spatiale au service de la science | Prévision LFI 2018 | 71 876 044 | 130 275 000 | 202 151 044 | 202 151 044 |
 | + | Consommation 2018 | 71 876 044 | 130 275 000 | 202 151 044 |  |
-| 02 – Développement de la technologie spatiale au service de l'observation de | Prévision LFI 2018 | 166 752 423 | 131 240 000 | 297 992 423 | 297 992 423 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI 2018 | 166 752 423 | 131 240 000 | 297 992 423 | 297 992 423 |
 | + | Consommation 2018 | 166 752 423 | 131 240 000 | 297 992 423 |  |
-| + la terre |  |  |  |  |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en | Prévision LFI 2018 | 29 325 426 | 104 220 000 | 133 545 426 | 133 545 426 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI 2018 | 29 325 426 | 104 220 000 | 133 545 426 | 133 545 426 |
 | + | Consommation 2018 | 29 325 426 | 104 220 000 | 133 545 426 |  |
-| + sciences de l'information et de la communication |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | Prévision LFI 2018 | 134 551 954 | 442 935 000 | 577 486 954 | 577 486 954 |
 | + | Consommation 2018 | 138 184 593 | 440 935 000 | 579 119 593 |  |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI 2018 | 115 001 670 | 125 450 000 | 240 451 670 | 240 451 670 |
@@ -13214,12 +13177,10 @@ Le premier sous-indicateur traduit la stratégie spatiale nationale, consistant 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Développement de la technologie spatiale au service de la science | Prévision LFI 2018 | 71 876 044 | 130 275 000 | 202 151 044 | 202 151 044 |
 | + | Consommation 2018 | 71 876 044 | 130 275 000 | 202 151 044 |  |
-| 02 – Développement de la technologie spatiale au service de l'observation de | Prévision LFI 2018 | 166 752 423 | 131 240 000 | 297 992 423 | 297 992 423 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI 2018 | 166 752 423 | 131 240 000 | 297 992 423 | 297 992 423 |
 | + | Consommation 2018 | 166 752 423 | 131 240 000 | 297 992 423 |  |
-| + la terre |  |  |  |  |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en | Prévision LFI 2018 | 29 325 426 | 104 220 000 | 133 545 426 | 133 545 426 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI 2018 | 29 325 426 | 104 220 000 | 133 545 426 | 133 545 426 |
 | + | Consommation 2018 | 29 325 426 | 104 220 000 | 133 545 426 |  |
-| + sciences de l'information et de la communication |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | Prévision LFI 2018 | 134 551 954 | 442 935 000 | 577 486 954 | 577 486 954 |
 | + | Consommation 2018 | 138 184 593 | 440 935 000 | 579 119 593 |  |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI 2018 | 115 001 670 | 125 450 000 | 240 451 670 | 240 451 670 |
@@ -13249,12 +13210,10 @@ Le premier sous-indicateur traduit la stratégie spatiale nationale, consistant 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Développement de la technologie spatiale au service de la science | Prévision LFI 2017 | 71 876 044 | 112 512 780 | 184 388 824 | 184 388 824 |
 | + | Consommation 2017 | 71 876 044 | 122 296 500 |  | 194 172 544 |
-| 02 – Développement de la technologie spatiale au service de l'observation de | Prévision LFI 2017 | 166 752 423 | 113 346 208 | 280 098 631 | 280 098 631 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI 2017 | 166 752 423 | 113 346 208 | 280 098 631 | 280 098 631 |
 | + | Consommation 2017 | 166 752 423 | 123 202 400 |  | 289 954 823 |
-| + la terre |  |  |  |  |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en | Prévision LFI 2017 | 29 325 426 | 90 010 224 | 119 335 650 | 119 335 650 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI 2017 | 29 325 426 | 90 010 224 | 119 335 650 | 119 335 650 |
 | + | Consommation 2017 | 29 325 426 | 97 837 200 |  | 127 162 626 |
-| + sciences de l'information et de la communication |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | Prévision LFI 2017 | 134 551 954 | 382 543 452 | 517 095 406 | 517 095 406 |
 | + | Consommation 2017 | 134 551 954 | 343 336 100 |  | 477 888 054 |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI 2017 | 115 001 670 | 108 345 640 | 223 347 310 | 223 347 310 |
@@ -13276,12 +13235,10 @@ Le premier sous-indicateur traduit la stratégie spatiale nationale, consistant 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Développement de la technologie spatiale au service de la science | Prévision LFI 2017 | 71 876 044 | 112 512 780 | 184 388 824 | 184 388 824 |
 | + | Consommation 2017 | 71 876 044 | 122 296 500 |  | 194 172 544 |
-| 02 – Développement de la technologie spatiale au service de l'observation de | Prévision LFI 2017 | 166 752 423 | 113 346 208 | 280 098 631 | 280 098 631 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI 2017 | 166 752 423 | 113 346 208 | 280 098 631 | 280 098 631 |
 | + | Consommation 2017 | 166 752 423 | 123 202 400 |  | 289 954 823 |
-| + la terre |  |  |  |  |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en | Prévision LFI 2017 | 29 325 426 | 90 010 224 | 119 335 650 | 119 335 650 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI 2017 | 29 325 426 | 90 010 224 | 119 335 650 | 119 335 650 |
 | + | Consommation 2017 | 29 325 426 | 97 837 200 |  | 127 162 626 |
-| + sciences de l'information et de la communication |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | Prévision LFI 2017 | 134 551 954 | 382 543 452 | 517 095 406 | 517 095 406 |
 | + | Consommation 2017 | 134 551 954 | 343 336 100 |  | 477 888 054 |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI 2017 | 115 001 670 | 108 345 640 | 223 347 310 | 223 347 310 |
@@ -13351,12 +13308,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Développement de la technologie spatiale au service de la science | Prévision LFI |  | 202 151 044 | 202 151 044 |  | 202 151 044 | 202 151 044 |
 | + | Consommation |  | 202 151 044 | 202 151 044 |  | 202 151 044 | 202 151 044 |
-| 02 – Développement de la technologie spatiale au service de l'observation | Prévision LFI |  | 297 992 423 | 297 992 423 |  | 297 992 423 | 297 992 423 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | Prévision LFI |  | 297 992 423 | 297 992 423 |  | 297 992 423 | 297 992 423 |
 | + | Consommation |  | 297 992 423 | 297 992 423 |  | 297 992 423 | 297 992 423 |
-| + de la terre |  |  |  |  |  |  |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en | Prévision LFI |  | 133 545 426 | 133 545 426 |  | 133 545 426 | 133 545 426 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | Prévision LFI |  | 133 545 426 | 133 545 426 |  | 133 545 426 | 133 545 426 |
 | + | Consommation |  | 133 545 426 | 133 545 426 |  | 133 545 426 | 133 545 426 |
-| + sciences de l'information et de la communication |  |  |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | Prévision LFI |  | 577 486 954 | 577 486 954 |  | 577 486 954 | 577 486 954 |
 | + | Consommation |  | 579 119 593 | 579 119 593 |  | 579 119 593 | 579 119 593 |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | Prévision LFI |  | 240 451 670 | 240 451 670 |  | 240 451 670 | 240 451 670 |
@@ -14594,18 +14549,14 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2018 | 86 806 673 |  | 14 598 930 | 101 405 603 | 101 405 603 |
 | + | Consommation 2018 | 85 930 848 | 47 477 | 14 160 962 | 100 139 287 |  |
 | l'aménagement |  |  |  |  |  |  |
-| › 12.01 – Institut français des sciences et technologies des transports, de | Prévision LFI 2018 | 86 806 673 |  |  | 86 806 673 | 86 806 673 |
+| › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2018 | 86 806 673 |  |  | 86 806 673 | 86 806 673 |
 | + | Consommation 2018 | 85 930 848 | 47 477 |  | 85 978 325 |  |
-| + l’aménagement et des réseaux |  |  |  |  |  |  |
-| + (IFSTTAR) |  |  |  |  |  |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2018 | 0 |  | 14 598 930 | 14 598 930 | 14 598 930 |
 | + | Consommation 2018 |  |  | 14 160 962 | 14 160 962 |  |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2018 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2018 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2018 | 1 521 909 | -177 946 |  | 1 343 963 |  |
-| + durable |  |  |  |  |  |  |
-| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de | Prévision LFI 2018 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2018 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2018 | 1 531 676 |  |  | 1 531 676 |  |
-| + l'environnement et du travail (ANSES) |  |  |  |  |  |  |
 | 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  | 0 |  |  | 0 | 0 |
 | 13.04 – Recherche en matière de transport (PREDIT) |  | -229 | -6 448 |  | -6 677 |  |
 | 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  |  |  |  |  |
@@ -14664,33 +14615,28 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2018 | 86 806 673 |  | 14 598 930 | 101 405 603 | 101 405 603 |
 | + | Consommation 2018 | 85 930 848 | 79 002 | 14 160 962 | 100 170 812 |  |
 | l'aménagement |  |  |  |  |  |  |
-| › 12.01 – Institut français des sciences et technologies des transports, de | Prévision LFI 2018 | 86 806 673 |  |  | 86 806 673 | 86 806 673 |
+| › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2018 | 86 806 673 |  |  | 86 806 673 | 86 806 673 |
 | + | Consommation 2018 | 85 930 848 | 79 002 |  | 86 009 850 |  |
-| + l’aménagement et des réseaux |  |  |  |  |  |  |
-| + (IFSTTAR) |  |  |  |  |  |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2018 | 0 |  | 14 598 930 | 14 598 930 | 14 598 930 |
 | + | Consommation 2018 |  |  | 14 160 962 | 14 160 962 |  |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2018 | 1 551 198 | 5 000 000 |  | 6 551 198 | 6 551 198 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2018 | 1 551 198 | 5 000 000 |  | 6 551 198 | 6 551 198 |
 | + | Consommation 2018 | 1 634 987 | 2 218 868 |  | 3 853 855 |  |
-| + durable |  |  |  |  |  |  |
-| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de | Prévision LFI 2018 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2018 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2018 | 1 531 676 |  |  | 1 531 676 |  |
-| + l'environnement et du travail (ANSES) |  |  |  |  |  |  |
 | 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  | 0 |  |  | 0 | 0 |
-| 13.04 – Recherche en matière de transport | Prévision LFI 2018 |  | 804 780 |  | 804 780 | 804 780 |
-| + (PREDIT) | Consommation 2018 | 21 000 | 102 410 |  | 123 410 |  |
+| 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2018 |  | 804 780 |  | 804 780 | 804 780 |
+| + | Consommation 2018 | 21 000 | 102 410 |  | 123 410 |  |
 | 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  | 230 082 |  | 230 082 | 230 082 |
-| 13.06 – Urbanisme et territoire (PUCA, | Prévision LFI 2018 |  | 933 445 |  | 933 445 | 933 445 |
-| + MUTS) | Consommation 2018 | 82 311 | 221 331 |  | 303 642 |  |
+| 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2018 |  | 933 445 |  | 933 445 | 933 445 |
+| + | Consommation 2018 | 82 311 | 221 331 |  | 303 642 |  |
 | 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2018 |  | 628 059 |  | 628 059 | 628 059 |
 | + | Consommation 2018 | 0 | 433 537 |  | 433 537 |  |
 | 13.08 – Risque, santé, environnement | Prévision LFI 2018 |  | 1 475 621 |  | 1 475 621 | 1 475 621 |
 | + | Consommation 2018 | 0 | 1 213 024 |  | 1 213 024 |  |
 | 13.09 – Biodiversité | Prévision LFI 2018 |  | 582 373 |  | 582 373 | 582 373 |
 | + | Consommation 2018 |  | 226 230 |  | 226 230 |  |
-| 13.10 – Innovation et prospective dans le domaine du développement et de | Prévision LFI 2018 |  | 345 640 |  | 345 640 | 345 640 |
+| 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2018 |  | 345 640 |  | 345 640 | 345 640 |
 | + | Consommation 2018 | 0 | 22 336 |  | 22 336 |  |
-| + l'aménagement durable |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2018 |  | 88 836 726 | 13 865 342 | 102 702 068 | 102 702 068 |
 | + | Consommation 2018 |  | 78 626 434 | 24 072 257 | 102 698 691 |  |
 | 14.01 – Recherches en amont | Prévision LFI 2018 |  | 88 708 726 |  | 88 708 726 | 88 708 726 |
@@ -14743,18 +14689,14 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2017 | 85 797 612 |  | 14 693 032 | 100 490 644 | 100 490 644 |
 | + | Consommation 2017 | 82 866 377 | 42 525 | 13 445 560 |  | 96 354 462 |
 | l'aménagement |  |  |  |  |  |  |
-| › 12.01 – Institut français des sciences et technologies des transports, de | Prévision LFI 2017 | 85 797 612 |  |  | 85 797 612 | 85 797 612 |
+| › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2017 | 85 797 612 |  |  | 85 797 612 | 85 797 612 |
 | + | Consommation 2017 | 82 866 377 | 42 525 |  |  | 82 908 902 |
-| + l’aménagement et des réseaux |  |  |  |  |  |  |
-| + (IFSTTAR) |  |  |  |  |  |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2017 |  |  | 14 693 032 | 14 693 032 | 14 693 032 |
 | + | Consommation 2017 |  |  | 13 445 560 |  | 13 445 560 |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2017 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2017 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2017 | 1 461 990 | -281 251 |  |  | 1 180 739 |
-| + durable |  |  |  |  |  |  |
-| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de | Prévision LFI 2017 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2017 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2017 | 1 507 135 |  |  |  | 1 507 135 |
-| + l'environnement et du travail (ANSES) |  |  |  |  |  |  |
 | 13.04 – Recherche en matière de transport (PREDIT) |  | 5 | -37 053 |  |  | -37 048 |
 | 13.05 – Construction (PREBAT, C2D2, RGCU) |  | 0 | -3 896 |  |  | -3 896 |
 | 13.06 – Urbanisme et territoire (PUCA, MUTS) |  | -8 400 | -58 696 |  |  | -67 096 |
@@ -14806,33 +14748,29 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2017 | 85 797 612 |  | 14 693 032 | 100 490 644 | 100 490 644 |
 | + | Consommation 2017 | 82 866 377 | 11 000 | 13 445 560 |  | 96 322 937 |
 | l'aménagement |  |  |  |  |  |  |
-| › 12.01 – Institut français des sciences et technologies des transports, de | Prévision LFI 2017 | 85 797 612 |  |  | 85 797 612 | 85 797 612 |
+| › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2017 | 85 797 612 |  |  | 85 797 612 | 85 797 612 |
 | + | Consommation 2017 | 82 866 377 | 11 000 |  |  | 82 877 377 |
-| + l’aménagement et des réseaux |  |  |  |  |  |  |
-| + (IFSTTAR) |  |  |  |  |  |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2017 |  |  | 14 693 032 | 14 693 032 | 14 693 032 |
 | + | Consommation 2017 |  |  | 13 445 560 |  | 13 445 560 |
 | 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2017 | 2 449 618 | 5 101 580 |  | 7 551 198 | 7 551 198 |
 | + | Consommation 2017 | 1 953 571 | 5 090 319 |  |  | 7 043 890 |
 | durable |  |  |  |  |  |  |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de | Prévision LFI 2017 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2017 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2017 | 1 507 135 |  |  |  | 1 507 135 |
-| + l'environnement et du travail (ANSES) |  |  |  |  |  |  |
-| › 13.04 – Recherche en matière de transport | Prévision LFI 2017 | 144 606 | 821 129 |  | 965 735 | 965 735 |
-| + (PREDIT) | Consommation 2017 | 80 479 | 553 424 |  |  | 633 903 |
-| › 13.05 – Construction (PREBAT, C2D2, | Prévision LFI 2017 | 41 342 | 234 757 |  | 276 099 | 276 099 |
-| + RGCU) | Consommation 2017 | 146 714 | 200 627 |  |  | 347 341 |
-| › 13.06 – Urbanisme et territoire (PUCA, | Prévision LFI 2017 | 167 725 | 952 409 |  | 1 120 134 | 1 120 134 |
-| + MUTS) | Consommation 2017 | 110 880 | 734 872 |  |  | 845 752 |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2017 | 144 606 | 821 129 |  | 965 735 | 965 735 |
+| + | Consommation 2017 | 80 479 | 553 424 |  |  | 633 903 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2017 | 41 342 | 234 757 |  | 276 099 | 276 099 |
+| + | Consommation 2017 | 146 714 | 200 627 |  |  | 347 341 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2017 | 167 725 | 952 409 |  | 1 120 134 | 1 120 134 |
+| + | Consommation 2017 | 110 880 | 734 872 |  |  | 845 752 |
 | › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2017 | 112 852 | 640 819 |  | 753 671 | 753 671 |
 | + | Consommation 2017 |  | 479 865 |  |  | 479 865 |
 | › 13.08 – Risque, santé, environnement | Prévision LFI 2017 | 265 146 | 1 505 600 |  | 1 770 746 | 1 770 746 |
 | + | Consommation 2017 | 67 689 | 2 029 032 |  |  | 2 096 721 |
 | › 13.09 – Biodiversité | Prévision LFI 2017 | 104 643 | 594 204 |  | 698 847 | 698 847 |
 | + | Consommation 2017 | 40 674 | 755 460 |  |  | 796 134 |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de | Prévision LFI 2017 | 62 106 | 352 662 |  | 414 768 | 414 768 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2017 | 62 106 | 352 662 |  | 414 768 | 414 768 |
 | + | Consommation 2017 | 0 | 337 039 |  |  | 337 039 |
-| + l'aménagement durable |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2017 |  | 59 793 448 | 8 495 704 | 68 289 152 | 68 289 152 |
 | + | Consommation 2017 |  | 45 929 347 | 280 017 955 |  | 325 947 302 |
 | 14.01 – Recherches en amont | Prévision LFI 2017 |  | 59 665 448 |  | 59 665 448 | 59 665 448 |
@@ -14963,33 +14901,29 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI |  | 101 405 603 | 101 405 603 |  | 101 405 603 | 101 405 603 |
 | + | Consommation |  | 100 139 287 | 100 139 287 |  | 100 170 812 | 100 170 812 |
 | l'aménagement |  |  |  |  |  |  |  |
-| › 12.01 – Institut français des sciences et technologies des transports, de | Prévision LFI |  | 86 806 673 | 86 806 673 |  | 86 806 673 | 86 806 673 |
+| › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI |  | 86 806 673 | 86 806 673 |  | 86 806 673 | 86 806 673 |
 | + | Consommation |  | 85 978 325 | 85 978 325 |  | 86 009 850 | 86 009 850 |
-| + l’aménagement et des réseaux |  |  |  |  |  |  |  |
-| + (IFSTTAR) |  |  |  |  |  |  |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI |  | 14 598 930 | 14 598 930 |  | 14 598 930 | 14 598 930 |
 | + | Consommation |  | 14 160 962 | 14 160 962 |  | 14 160 962 | 14 160 962 |
 | 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI |  | 1 551 198 | 1 551 198 |  | 6 551 198 | 6 551 198 |
 | + | Consommation |  | 1 343 963 | 1 343 963 |  | 3 853 855 | 3 853 855 |
 | durable |  |  |  |  |  |  |  |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de | Prévision LFI |  | 1 551 198 | 1 551 198 |  | 1 551 198 | 1 551 198 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI |  | 1 551 198 | 1 551 198 |  | 1 551 198 | 1 551 198 |
 | + | Consommation |  | 1 531 676 | 1 531 676 |  | 1 531 676 | 1 531 676 |
-| + l'environnement et du travail (ANSES) |  |  |  |  |  |  |  |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  | 0 | 0 |  | 0 | 0 |
-| › 13.04 – Recherche en matière de transport | Prévision LFI |  |  |  |  | 804 780 | 804 780 |
-| + (PREDIT) | Consommation |  | -6 677 | -6 677 |  | 123 410 | 123 410 |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI |  |  |  |  | 804 780 | 804 780 |
+| + | Consommation |  | -6 677 | -6 677 |  | 123 410 | 123 410 |
 | › 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  |  |  |  | 230 082 | 230 082 |
-| › 13.06 – Urbanisme et territoire (PUCA, | Prévision LFI |  |  |  |  | 933 445 | 933 445 |
-| + MUTS) | Consommation |  | -15 814 | -15 814 |  | 303 642 | 303 642 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI |  |  |  |  | 933 445 | 933 445 |
+| + | Consommation |  | -15 814 | -15 814 |  | 303 642 | 303 642 |
 | › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI |  |  |  |  | 628 059 | 628 059 |
 | + | Consommation |  | -3 649 | -3 649 |  | 433 537 | 433 537 |
 | › 13.08 – Risque, santé, environnement | Prévision LFI |  |  |  |  | 1 475 621 | 1 475 621 |
 | + | Consommation |  | -9 254 | -9 254 |  | 1 213 024 | 1 213 024 |
 | › 13.09 – Biodiversité | Prévision LFI |  |  |  |  | 582 373 | 582 373 |
 | + | Consommation |  | -16 063 | -16 063 |  | 226 230 | 226 230 |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de | Prévision LFI |  |  |  |  | 345 640 | 345 640 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI |  |  |  |  | 345 640 | 345 640 |
 | + | Consommation |  | -136 256 | -136 256 |  | 22 336 | 22 336 |
-| + l'aménagement durable |  |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI |  | 135 000 000 | 135 000 000 |  | 102 702 068 | 102 702 068 |
 | + | Consommation |  | 131 627 419 | 131 627 419 |  | 102 698 691 | 102 698 691 |
 | 14.01 – Recherches en amont | Prévision LFI |  | 99 872 000 | 99 872 000 |  | 88 708 726 | 88 708 726 |
@@ -16870,12 +16804,12 @@ Les résultats des indicateurs 4.1 et 4.3 sont provisoires et seront ajustés lo
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation supérieure | Prévision LFI 2018 | 105 362 546 | 204 224 236 | 6 671 480 | 1 670 000 | 317 928 262 | 317 928 262 |
-| + et de recherche | Consommation 2018 | 102 753 944 | 201 059 857 | 6 467 362 | 1 894 640 | 312 175 803 |  |
-| 02 – Soutien et diffusion de l'innovation | Prévision LFI 2018 |  | 24 384 996 | 321 864 340 |  | 346 249 336 | 346 249 336 |
-| + technologique | Consommation 2018 |  | 24 064 742 | 329 323 607 |  | 353 388 349 |  |
-| 03 – Soutien de la recherche industrielle | Prévision LFI 2018 |  |  | 74 379 456 |  | 74 379 456 | 106 379 456 |
-| + stratégique | Consommation 2018 |  | 1 569 | 127 972 320 |  | 127 973 889 |  |
+| 01 – Organismes de formation supérieure et de recherche | Prévision LFI 2018 | 105 362 546 | 204 224 236 | 6 671 480 | 1 670 000 | 317 928 262 | 317 928 262 |
+| + | Consommation 2018 | 102 753 944 | 201 059 857 | 6 467 362 | 1 894 640 | 312 175 803 |  |
+| 02 – Soutien et diffusion de l'innovation technologique | Prévision LFI 2018 |  | 24 384 996 | 321 864 340 |  | 346 249 336 | 346 249 336 |
+| + | Consommation 2018 |  | 24 064 742 | 329 323 607 |  | 353 388 349 |  |
+| 03 – Soutien de la recherche industrielle stratégique | Prévision LFI 2018 |  |  | 74 379 456 |  | 74 379 456 | 106 379 456 |
+| + | Consommation 2018 |  | 1 569 | 127 972 320 |  | 127 973 889 |  |
 | Total des AE prévues en LFI |  | 105 362 546 | 228 609 232 | 402 915 276 | 1 670 000 | 738 557 054 | 770 557 054 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+32 000 000 |  |  | \+32 000 000 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -544 186 | \+57 965 072 |  |  | \+57 420 886 |  |
@@ -16890,12 +16824,12 @@ Les résultats des indicateurs 4.1 et 4.3 sont provisoires et seront ajustés lo
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation supérieure | Prévision LFI 2018 | 105 362 546 | 204 224 236 | 6 671 480 | 1 670 000 | 317 928 262 | 317 928 262 |
-| + et de recherche | Consommation 2018 | 102 753 944 | 201 059 857 | 6 467 362 | 1 894 640 | 312 175 803 |  |
-| 02 – Soutien et diffusion de l'innovation | Prévision LFI 2018 |  | 24 384 996 | 321 864 340 |  | 346 249 336 | 346 249 336 |
-| + technologique | Consommation 2018 |  | 24 064 742 | 329 323 607 |  | 353 388 349 |  |
-| 03 – Soutien de la recherche industrielle | Prévision LFI 2018 |  |  | 114 500 000 |  | 114 500 000 | 146 500 000 |
-| + stratégique | Consommation 2018 |  | 50 436 | 220 594 023 |  | 220 644 459 |  |
+| 01 – Organismes de formation supérieure et de recherche | Prévision LFI 2018 | 105 362 546 | 204 224 236 | 6 671 480 | 1 670 000 | 317 928 262 | 317 928 262 |
+| + | Consommation 2018 | 102 753 944 | 201 059 857 | 6 467 362 | 1 894 640 | 312 175 803 |  |
+| 02 – Soutien et diffusion de l'innovation technologique | Prévision LFI 2018 |  | 24 384 996 | 321 864 340 |  | 346 249 336 | 346 249 336 |
+| + | Consommation 2018 |  | 24 064 742 | 329 323 607 |  | 353 388 349 |  |
+| 03 – Soutien de la recherche industrielle stratégique | Prévision LFI 2018 |  |  | 114 500 000 |  | 114 500 000 | 146 500 000 |
+| + | Consommation 2018 |  | 50 436 | 220 594 023 |  | 220 644 459 |  |
 | Total des CP prévus en LFI |  | 105 362 546 | 228 609 232 | 443 035 820 | 1 670 000 | 778 677 598 | 810 677 598 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+32 000 000 |  |  | \+32 000 000 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -544 186 | \+79 710 011 |  |  | \+79 165 825 |  |
@@ -16915,12 +16849,12 @@ Les résultats des indicateurs 4.1 et 4.3 sont provisoires et seront ajustés lo
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation supérieure | Prévision LFI 2017 | 103 266 338 | 200 419 432 | 6 374 089 | 1 750 000 | 311 809 859 | 311 809 859 |
-| + et de recherche | Consommation 2017 | 100 681 783 | 192 675 266 | 6 416 962 | 2 695 200 |  | 302 469 211 |
-| 02 – Soutien et diffusion de l'innovation | Prévision LFI 2017 |  | 24 384 996 | 322 349 990 |  | 346 734 986 | 346 734 986 |
-| + technologique | Consommation 2017 |  | 24 045 263 | 300 621 548 |  |  | 324 666 811 |
-| 03 – Soutien de la recherche industrielle | Prévision LFI 2017 |  |  | 110 749 456 |  | 110 749 456 | 188 145 456 |
-| + stratégique | Consommation 2017 |  | 75 180 | 140 652 929 |  |  | 140 728 109 |
+| 01 – Organismes de formation supérieure et de recherche | Prévision LFI 2017 | 103 266 338 | 200 419 432 | 6 374 089 | 1 750 000 | 311 809 859 | 311 809 859 |
+| + | Consommation 2017 | 100 681 783 | 192 675 266 | 6 416 962 | 2 695 200 |  | 302 469 211 |
+| 02 – Soutien et diffusion de l'innovation technologique | Prévision LFI 2017 |  | 24 384 996 | 322 349 990 |  | 346 734 986 | 346 734 986 |
+| + | Consommation 2017 |  | 24 045 263 | 300 621 548 |  |  | 324 666 811 |
+| 03 – Soutien de la recherche industrielle stratégique | Prévision LFI 2017 |  |  | 110 749 456 |  | 110 749 456 | 188 145 456 |
+| + | Consommation 2017 |  | 75 180 | 140 652 929 |  |  | 140 728 109 |
 | Total des AE prévues en LFI |  | 103 266 338 | 224 804 428 | 439 473 535 | 1 750 000 | 769 294 301 | 846 690 301 |
 | Total des AE consommées |  | 100 681 783 | 216 795 709 | 447 691 439 | 2 695 200 |  | 767 864 131 |
 <!-- /tableau -->
@@ -16932,12 +16866,12 @@ Les résultats des indicateurs 4.1 et 4.3 sont provisoires et seront ajustés lo
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation supérieure | Prévision LFI 2017 | 103 266 338 | 200 419 432 | 6 374 089 | 13 565 000 | 323 624 859 | 323 624 859 |
-| + et de recherche | Consommation 2017 | 100 681 783 | 192 675 266 | 6 416 962 | 13 565 000 |  | 313 339 011 |
-| 02 – Soutien et diffusion de l'innovation | Prévision LFI 2017 |  | 24 384 996 | 322 349 990 |  | 346 734 986 | 346 734 986 |
-| + technologique | Consommation 2017 |  | 24 045 263 | 300 721 548 |  |  | 324 766 811 |
-| 03 – Soutien de la recherche industrielle | Prévision LFI 2017 |  |  | 124 249 456 |  | 124 249 456 | 201 645 456 |
-| + stratégique | Consommation 2017 |  | 26 313 | 224 205 027 |  |  | 224 231 340 |
+| 01 – Organismes de formation supérieure et de recherche | Prévision LFI 2017 | 103 266 338 | 200 419 432 | 6 374 089 | 13 565 000 | 323 624 859 | 323 624 859 |
+| + | Consommation 2017 | 100 681 783 | 192 675 266 | 6 416 962 | 13 565 000 |  | 313 339 011 |
+| 02 – Soutien et diffusion de l'innovation technologique | Prévision LFI 2017 |  | 24 384 996 | 322 349 990 |  | 346 734 986 | 346 734 986 |
+| + | Consommation 2017 |  | 24 045 263 | 300 721 548 |  |  | 324 766 811 |
+| 03 – Soutien de la recherche industrielle stratégique | Prévision LFI 2017 |  |  | 124 249 456 |  | 124 249 456 | 201 645 456 |
+| + | Consommation 2017 |  | 26 313 | 224 205 027 |  |  | 224 231 340 |
 | Total des CP prévus en LFI |  | 103 266 338 | 224 804 428 | 452 973 535 | 13 565 000 | 794 609 301 | 872 005 301 |
 | Total des CP consommés |  | 100 681 783 | 216 746 842 | 531 343 537 | 13 565 000 |  | 862 337 162 |
 <!-- /tableau -->
@@ -17098,12 +17032,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation | Prévision LFI | 105 362 546 | 212 565 716 | 317 928 262 | 105 362 546 | 212 565 716 | 317 928 262 |
-| + supérieure et de recherche | Consommation | 102 753 944 | 209 421 859 | 312 175 803 | 102 753 944 | 209 421 859 | 312 175 803 |
-| 02 – Soutien et diffusion de l'innovation | Prévision LFI |  | 346 249 336 | 346 249 336 |  | 346 249 336 | 346 249 336 |
-| + technologique | Consommation |  | 353 388 349 | 353 388 349 |  | 353 388 349 | 353 388 349 |
-| 03 – Soutien de la recherche industrielle | Prévision LFI |  | 74 379 456 | 106 379 456 |  | 114 500 000 | 146 500 000 |
-| + stratégique | Consommation |  | 127 973 889 | 127 973 889 |  | 220 644 459 | 220 644 459 |
+| 01 – Organismes de formation supérieure et de recherche | Prévision LFI | 105 362 546 | 212 565 716 | 317 928 262 | 105 362 546 | 212 565 716 | 317 928 262 |
+| + | Consommation | 102 753 944 | 209 421 859 | 312 175 803 | 102 753 944 | 209 421 859 | 312 175 803 |
+| 02 – Soutien et diffusion de l'innovation technologique | Prévision LFI |  | 346 249 336 | 346 249 336 |  | 346 249 336 | 346 249 336 |
+| + | Consommation |  | 353 388 349 | 353 388 349 |  | 353 388 349 | 353 388 349 |
+| 03 – Soutien de la recherche industrielle stratégique | Prévision LFI |  | 74 379 456 | 106 379 456 |  | 114 500 000 | 146 500 000 |
+| + | Consommation |  | 127 973 889 | 127 973 889 |  | 220 644 459 | 220 644 459 |
 | Total des crédits prévus en LFI |  | 105 362 546 | 633 194 508 | 770 557 054 | 105 362 546 | 673 315 052 | 810 677 598 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -544 186 | \+89 965 072 | \+89 420 886 | -544 186 | \+111 710 011 | \+111 165 825 |
 | Total des crédits ouverts |  | 104 818 360 | 723 159 580 | 827 977 940 | 104 818 360 | 785 025 063 | 889 843 423 |
@@ -18728,14 +18662,14 @@ L’écart entre la prévision et la réalisation (83 % pour une prévision init
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du | Prévision LFI 2018 | 7 940 000 |  | 7 940 000 | 7 940 000 |
-| + vivant | Consommation 2018 | 7 826 424 |  | 7 826 424 |  |
-| 02 – Recherche duale en sciences et | Prévision LFI 2018 | 6 698 031 |  | 6 698 031 | 6 698 031 |
-| + techniques de l'information et de la communication | Consommation 2018 | 8 494 626 |  | 8 494 626 |  |
-| 03 – Recherche duale dans le domaine | Prévision LFI 2018 | 45 827 014 | 106 374 122 | 152 201 136 | 152 201 136 |
-| + aérospatial | Consommation 2018 | 42 644 904 | 103 182 898 | 145 827 802 |  |
-| 04 – Autres recherches et | Prévision LFI 2018 | 12 680 000 |  | 12 680 000 | 12 680 000 |
-| + développements technologiques duaux | Consommation 2018 | 12 531 804 |  | 12 531 804 |  |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI 2018 | 7 940 000 |  | 7 940 000 | 7 940 000 |
+| + | Consommation 2018 | 7 826 424 |  | 7 826 424 |  |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI 2018 | 6 698 031 |  | 6 698 031 | 6 698 031 |
+| + | Consommation 2018 | 8 494 626 |  | 8 494 626 |  |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI 2018 | 45 827 014 | 106 374 122 | 152 201 136 | 152 201 136 |
+| + | Consommation 2018 | 42 644 904 | 103 182 898 | 145 827 802 |  |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI 2018 | 12 680 000 |  | 12 680 000 | 12 680 000 |
+| + | Consommation 2018 | 12 531 804 |  | 12 531 804 |  |
 | Total des AE prévues en LFI |  | 73 145 045 | 106 374 122 | 179 519 167 | 179 519 167 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -4 838 511 |  | -4 838 511 |  |
@@ -18750,14 +18684,14 @@ L’écart entre la prévision et la réalisation (83 % pour une prévision init
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du | Prévision LFI 2018 | 7 940 000 |  | 7 940 000 | 7 940 000 |
-| + vivant | Consommation 2018 | 7 826 424 |  | 7 826 424 |  |
-| 02 – Recherche duale en sciences et | Prévision LFI 2018 | 6 698 031 |  | 6 698 031 | 6 698 031 |
-| + techniques de l'information et de la communication | Consommation 2018 | 8 494 626 |  | 8 494 626 |  |
-| 03 – Recherche duale dans le domaine | Prévision LFI 2018 | 45 827 014 | 106 374 122 | 152 201 136 | 152 201 136 |
-| + aérospatial | Consommation 2018 | 42 644 904 | 103 182 898 | 145 827 802 |  |
-| 04 – Autres recherches et | Prévision LFI 2018 | 12 680 000 |  | 12 680 000 | 12 680 000 |
-| + développements technologiques duaux | Consommation 2018 | 12 531 804 |  | 12 531 804 |  |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI 2018 | 7 940 000 |  | 7 940 000 | 7 940 000 |
+| + | Consommation 2018 | 7 826 424 |  | 7 826 424 |  |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI 2018 | 6 698 031 |  | 6 698 031 | 6 698 031 |
+| + | Consommation 2018 | 8 494 626 |  | 8 494 626 |  |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI 2018 | 45 827 014 | 106 374 122 | 152 201 136 | 152 201 136 |
+| + | Consommation 2018 | 42 644 904 | 103 182 898 | 145 827 802 |  |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI 2018 | 12 680 000 |  | 12 680 000 | 12 680 000 |
+| + | Consommation 2018 | 12 531 804 |  | 12 531 804 |  |
 | Total des CP prévus en LFI |  | 73 145 045 | 106 374 122 | 179 519 167 | 179 519 167 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -4 838 511 |  | -4 838 511 |  |
@@ -18777,14 +18711,14 @@ L’écart entre la prévision et la réalisation (83 % pour une prévision init
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du | Prévision LFI 2017 | 7 775 100 |  | 7 775 100 | 7 775 100 |
-| + vivant | Consommation 2017 | 7 239 950 |  |  | 7 239 950 |
-| 02 – Recherche duale en sciences et | Prévision LFI 2017 | 6 349 900 |  | 6 349 900 | 6 349 900 |
-| + techniques de l'information et de la communication | Consommation 2017 | 5 383 351 |  |  | 5 383 351 |
-| 03 – Recherche duale dans le domaine | Prévision LFI 2017 | 45 827 014 | 106 929 700 | 152 756 714 | 152 756 714 |
-| + aérospatial | Consommation 2017 | 42 160 853 | 93 954 787 |  | 136 115 640 |
-| 04 – Autres recherches et | Prévision LFI 2017 | 13 193 031 |  | 13 193 031 | 13 193 031 |
-| + développements technologiques duaux | Consommation 2017 | 12 353 574 |  |  | 12 353 574 |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI 2017 | 7 775 100 |  | 7 775 100 | 7 775 100 |
+| + | Consommation 2017 | 7 239 950 |  |  | 7 239 950 |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI 2017 | 6 349 900 |  | 6 349 900 | 6 349 900 |
+| + | Consommation 2017 | 5 383 351 |  |  | 5 383 351 |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI 2017 | 45 827 014 | 106 929 700 | 152 756 714 | 152 756 714 |
+| + | Consommation 2017 | 42 160 853 | 93 954 787 |  | 136 115 640 |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI 2017 | 13 193 031 |  | 13 193 031 | 13 193 031 |
+| + | Consommation 2017 | 12 353 574 |  |  | 12 353 574 |
 | Total des AE prévues en LFI |  | 73 145 045 | 106 929 700 | 180 074 745 | 180 074 745 |
 | Total des AE consommées |  | 67 137 728 | 93 954 787 |  | 161 092 515 |
 <!-- /tableau -->
@@ -18796,14 +18730,14 @@ L’écart entre la prévision et la réalisation (83 % pour une prévision init
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du | Prévision LFI 2017 | 7 775 100 |  | 7 775 100 | 7 775 100 |
-| + vivant | Consommation 2017 | 7 506 041 |  |  | 7 506 041 |
-| 02 – Recherche duale en sciences et | Prévision LFI 2017 | 6 349 900 |  | 6 349 900 | 6 349 900 |
-| + techniques de l'information et de la communication | Consommation 2017 | 5 872 012 |  |  | 5 872 012 |
-| 03 – Recherche duale dans le domaine | Prévision LFI 2017 | 45 827 014 | 106 929 700 | 152 756 714 | 152 756 714 |
-| + aérospatial | Consommation 2017 | 42 160 853 | 98 375 324 |  | 140 536 177 |
-| 04 – Autres recherches et | Prévision LFI 2017 | 13 193 031 |  | 13 193 031 | 13 193 031 |
-| + développements technologiques duaux | Consommation 2017 | 12 787 157 |  |  | 12 787 157 |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI 2017 | 7 775 100 |  | 7 775 100 | 7 775 100 |
+| + | Consommation 2017 | 7 506 041 |  |  | 7 506 041 |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI 2017 | 6 349 900 |  | 6 349 900 | 6 349 900 |
+| + | Consommation 2017 | 5 872 012 |  |  | 5 872 012 |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI 2017 | 45 827 014 | 106 929 700 | 152 756 714 | 152 756 714 |
+| + | Consommation 2017 | 42 160 853 | 98 375 324 |  | 140 536 177 |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI 2017 | 13 193 031 |  | 13 193 031 | 13 193 031 |
+| + | Consommation 2017 | 12 787 157 |  |  | 12 787 157 |
 | Total des CP prévus en LFI |  | 73 145 045 | 106 929 700 | 180 074 745 | 180 074 745 |
 | Total des CP consommés |  | 68 326 063 | 98 375 324 |  | 166 701 387 |
 <!-- /tableau -->
@@ -18867,14 +18801,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche duale en sciences du | Prévision LFI |  | 7 940 000 | 7 940 000 |  | 7 940 000 | 7 940 000 |
-| + vivant | Consommation |  | 7 826 424 | 7 826 424 |  | 7 826 424 | 7 826 424 |
-| 02 – Recherche duale en sciences et | Prévision LFI |  | 6 698 031 | 6 698 031 |  | 6 698 031 | 6 698 031 |
-| + techniques de l'information et de la communication | Consommation |  | 8 494 626 | 8 494 626 |  | 8 494 626 | 8 494 626 |
-| 03 – Recherche duale dans le domaine | Prévision LFI |  | 152 201 136 | 152 201 136 |  | 152 201 136 | 152 201 136 |
-| + aérospatial | Consommation |  | 145 827 802 | 145 827 802 |  | 145 827 802 | 145 827 802 |
-| 04 – Autres recherches et | Prévision LFI |  | 12 680 000 | 12 680 000 |  | 12 680 000 | 12 680 000 |
-| + développements technologiques duaux | Consommation |  | 12 531 804 | 12 531 804 |  | 12 531 804 | 12 531 804 |
+| 01 – Recherche duale en sciences du vivant | Prévision LFI |  | 7 940 000 | 7 940 000 |  | 7 940 000 | 7 940 000 |
+| + | Consommation |  | 7 826 424 | 7 826 424 |  | 7 826 424 | 7 826 424 |
+| 02 – Recherche duale en sciences et techniques de l'information et de la communication | Prévision LFI |  | 6 698 031 | 6 698 031 |  | 6 698 031 | 6 698 031 |
+| + | Consommation |  | 8 494 626 | 8 494 626 |  | 8 494 626 | 8 494 626 |
+| 03 – Recherche duale dans le domaine aérospatial | Prévision LFI |  | 152 201 136 | 152 201 136 |  | 152 201 136 | 152 201 136 |
+| + | Consommation |  | 145 827 802 | 145 827 802 |  | 145 827 802 | 145 827 802 |
+| 04 – Autres recherches et développements technologiques duaux | Prévision LFI |  | 12 680 000 | 12 680 000 |  | 12 680 000 | 12 680 000 |
+| + | Consommation |  | 12 531 804 | 12 531 804 |  | 12 531 804 | 12 531 804 |
 | Total des crédits prévus en LFI |  |  | 179 519 167 | 179 519 167 |  | 179 519 167 | 179 519 167 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -4 838 511 | -4 838 511 |  | -4 838 511 | -4 838 511 |
 | Total des crédits ouverts |  |  | 174 680 656 | 174 680 656 |  | 174 680 656 | 174 680 656 |

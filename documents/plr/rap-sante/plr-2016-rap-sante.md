@@ -786,12 +786,10 @@ Néanmoins, les actions d'optimisation et le déploiement des outils de pilotage
 | + | Consommation 2016 | 620 071 | 6 486 071 | 7 106 142 |  |
 | 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2016 | 46 996 658 | 5 124 528 | 52 121 186 | 52 121 186 |
 | + | Consommation 2016 | 32 922 278 | 5 390 920 | 38 313 198 |  |
-| 15 – Prévention des risques liés à l'environnement, au travail et à | Prévision LFI 2016 | 14 813 320 | 4 327 667 | 19 140 987 | 19 140 987 |
+| 15 – Prévention des risques liés à l'environnement, au travail et à l'alimentation | Prévision LFI 2016 | 14 813 320 | 4 327 667 | 19 140 987 | 19 140 987 |
 | + | Consommation 2016 | 12 903 857 | 4 317 281 | 17 221 138 |  |
-| + l'alimentation |  |  |  |  |  |
-| 16 – Réponse aux alertes et gestion des urgences, des situations | Prévision LFI 2016 | 11 249 420 | 50 777 | 11 300 197 | 11 300 197 |
+| 16 – Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2016 | 11 249 420 | 50 777 | 11 300 197 | 11 300 197 |
 | + | Consommation 2016 | 3 927 371 |  | 3 927 371 |  |
-| + exceptionnelles et des crises sanitaires |  |  |  |  |  |
 | 17 – Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2016 | 128 230 696 | 3 287 200 | 131 517 896 | 131 517 896 |
 | + | Consommation 2016 | 124 831 591 | 4 357 007 | 129 188 598 |  |
 | 18 – Projets régionaux de santé | Prévision LFI 2016 |  | 124 543 886 | 124 543 886 | 142 543 886 |
@@ -823,12 +821,10 @@ Néanmoins, les actions d'optimisation et le déploiement des outils de pilotage
 | + | Consommation 2016 | 867 731 | 6 500 071 | 7 367 802 |  |
 | 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2016 | 46 996 658 | 5 124 528 | 52 121 186 | 52 121 186 |
 | + | Consommation 2016 | 33 060 073 | 5 513 920 | 38 573 993 |  |
-| 15 – Prévention des risques liés à l'environnement, au travail et à | Prévision LFI 2016 | 14 813 320 | 4 327 667 | 19 140 987 | 19 140 987 |
+| 15 – Prévention des risques liés à l'environnement, au travail et à l'alimentation | Prévision LFI 2016 | 14 813 320 | 4 327 667 | 19 140 987 | 19 140 987 |
 | + | Consommation 2016 | 13 087 374 | 4 269 116 | 17 356 490 |  |
-| + l'alimentation |  |  |  |  |  |
-| 16 – Réponse aux alertes et gestion des urgences, des situations | Prévision LFI 2016 | 11 249 420 | 50 777 | 11 300 197 | 11 300 197 |
+| 16 – Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2016 | 11 249 420 | 50 777 | 11 300 197 | 11 300 197 |
 | + | Consommation 2016 | 4 136 318 |  | 4 136 318 |  |
-| + exceptionnelles et des crises sanitaires |  |  |  |  |  |
 | 17 – Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2016 | 128 230 696 | 3 287 200 | 131 517 896 | 131 517 896 |
 | + | Consommation 2016 | 124 884 097 | 4 596 897 | 129 480 994 |  |
 | 18 – Projets régionaux de santé | Prévision LFI 2016 |  | 124 543 886 | 124 543 886 | 142 543 886 |
@@ -862,12 +858,10 @@ Néanmoins, les actions d'optimisation et le déploiement des outils de pilotage
 | + | Consommation 2015 | 1 394 672 | 6 386 113 |  | 7 780 785 |
 | 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2015 | 56 400 000 | 6 262 340 | 62 662 340 | 62 662 340 |
 | + | Consommation 2015 | 39 716 854 | 5 194 818 |  | 44 911 672 |
-| 15 – Prévention des risques liés à l'environnement, au travail et à | Prévision LFI 2015 | 14 977 866 | 3 233 400 | 18 211 266 | 18 211 266 |
+| 15 – Prévention des risques liés à l'environnement, au travail et à l'alimentation | Prévision LFI 2015 | 14 977 866 | 3 233 400 | 18 211 266 | 18 211 266 |
 | + | Consommation 2015 | 14 558 062 | 3 013 060 |  | 17 571 122 |
-| + l'alimentation |  |  |  |  |  |
-| 16 – Réponse aux alertes et gestion des urgences, des situations | Prévision LFI 2015 | 11 458 045 | 103 000 | 11 561 045 | 11 561 045 |
+| 16 – Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2015 | 11 458 045 | 103 000 | 11 561 045 | 11 561 045 |
 | + | Consommation 2015 | 8 688 766 | 200 000 |  | 8 888 766 |
-| + exceptionnelles et des crises sanitaires |  |  |  |  |  |
 | 17 – Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2015 | 135 145 075 | 3 477 000 | 138 622 075 | 138 622 075 |
 | + | Consommation 2015 | 125 936 725 | 4 000 001 |  | 129 936 726 |
 | 18 – Projets régionaux de santé | Prévision LFI 2015 |  | 124 235 758 | 124 235 758 | 124 235 758 |
@@ -896,12 +890,10 @@ Néanmoins, les actions d'optimisation et le déploiement des outils de pilotage
 | + | Consommation 2015 | 1 096 778 | 6 465 665 |  | 7 562 443 |
 | 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2015 | 56 400 000 | 6 262 340 | 62 662 340 | 62 662 340 |
 | + | Consommation 2015 | 40 314 170 | 5 284 818 |  | 45 598 988 |
-| 15 – Prévention des risques liés à l'environnement, au travail et à | Prévision LFI 2015 | 14 977 866 | 3 233 400 | 18 211 266 | 18 211 266 |
+| 15 – Prévention des risques liés à l'environnement, au travail et à l'alimentation | Prévision LFI 2015 | 14 977 866 | 3 233 400 | 18 211 266 | 18 211 266 |
 | + | Consommation 2015 | 14 747 220 | 4 021 310 |  | 18 768 530 |
-| + l'alimentation |  |  |  |  |  |
-| 16 – Réponse aux alertes et gestion des urgences, des situations | Prévision LFI 2015 | 11 458 045 | 103 000 | 11 561 045 | 11 561 045 |
+| 16 – Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2015 | 11 458 045 | 103 000 | 11 561 045 | 11 561 045 |
 | + | Consommation 2015 | 8 843 412 | 200 000 |  | 9 043 412 |
-| + exceptionnelles et des crises sanitaires |  |  |  |  |  |
 | 17 – Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2015 | 135 145 075 | 3 477 000 | 138 622 075 | 138 622 075 |
 | + | Consommation 2015 | 125 890 931 | 3 757 390 |  | 129 648 321 |
 | 18 – Projets régionaux de santé | Prévision LFI 2015 |  | 124 235 758 | 124 235 758 | 124 235 758 |
@@ -1090,15 +1082,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
 | + | Consommation |  | 9 838 907 | 9 838 907 |  | 9 847 490 | 9 847 490 |
 | 13 – Prévention des risques infectieux et des risques liés aux soins | Prévision LFI |  | 6 896 700 | 6 896 700 |  | 6 896 700 | 6 896 700 |
 | + | Consommation |  | 7 106 142 | 7 106 142 |  | 7 367 802 | 7 367 802 |
-| 14 – Prévention des maladies chroniques et qualité de vie des | Prévision LFI |  | 52 121 186 | 52 121 186 |  | 52 121 186 | 52 121 186 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI |  | 52 121 186 | 52 121 186 |  | 52 121 186 | 52 121 186 |
 | + | Consommation |  | 38 313 198 | 38 313 198 |  | 38 573 993 | 38 573 993 |
-| + malades |  |  |  |  |  |  |  |
-| 15 – Prévention des risques liés à l'environnement, au travail et à | Prévision LFI |  | 19 140 987 | 19 140 987 |  | 19 140 987 | 19 140 987 |
+| 15 – Prévention des risques liés à l'environnement, au travail et à l'alimentation | Prévision LFI |  | 19 140 987 | 19 140 987 |  | 19 140 987 | 19 140 987 |
 | + | Consommation |  | 17 221 138 | 17 221 138 |  | 17 356 490 | 17 356 490 |
-| + l'alimentation |  |  |  |  |  |  |  |
-| 16 – Réponse aux alertes et gestion des urgences, des situations | Prévision LFI |  | 11 300 197 | 11 300 197 |  | 11 300 197 | 11 300 197 |
+| 16 – Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI |  | 11 300 197 | 11 300 197 |  | 11 300 197 | 11 300 197 |
 | + | Consommation |  | 3 927 371 | 3 927 371 |  | 4 136 318 | 4 136 318 |
-| + exceptionnelles et des crises sanitaires |  |  |  |  |  |  |  |
 | 17 – Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI |  | 131 517 896 | 131 517 896 |  | 131 517 896 | 131 517 896 |
 | + | Consommation |  | 129 188 598 | 129 188 598 |  | 129 480 994 | 129 480 994 |
 | 18 – Projets régionaux de santé | Prévision LFI |  | 124 543 886 | 142 543 886 |  | 124 543 886 | 142 543 886 |
@@ -2576,14 +2565,14 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consolider les liens de l'ANSM avec les | Budget initial 2016 |  | 1 180 | 1 180 | 5 084 | 5 145 |  |  | 6 264 | 6 325 |
-| + parties prenantes et améliorer leurs implications | Compte de résultat 2016 (1) |  | 1 053 | 1 049 | 2 649 | 3 369 |  |  | 3 702 | 4 418 |
-| Favoriser un accès rapide, encadré et | Budget initial 2016 |  | 1 177 | 1 177 |  |  |  |  | 1 177 | 1 177 |
-| + large à l'ensemble des produits de santé | Compte de résultat 2016 (1) |  | 344 | 341 |  |  |  |  | 344 | 341 |
-| Garantif un haut niveau de sécurité | Budget initial 2016 |  | 5 098 | 5 098 | 7 666 | 7 757 | 916 | 916 | 13 680 | 13 771 |
-| + sanitaire des produits de santé tout au long de leur cycle de vie | Compte de résultat 2016 (1) |  | 3 834 | 3 564 | 9 000 | 9 309 | 466 | 427 | 13 300 | 13 300 |
-| Renforcer l'efficience de l'ANSM et | Budget initial 2016 | 80 200 | 20 645 | 20 645 |  |  | 10 284 | 10 284 | 111 129 | 111 129 |
-| + poursuivre sa modernisation | Compte de résultat 2016 (1) | 79 622 | 20 088 | 18 057 |  |  | 9 171 | 7 704 | 108 881 | 105 383 |
+| Consolider les liens de l'ANSM avec les parties prenantes et améliorer leurs implications | Budget initial 2016 |  | 1 180 | 1 180 | 5 084 | 5 145 |  |  | 6 264 | 6 325 |
+| + | Compte de résultat 2016 (1) |  | 1 053 | 1 049 | 2 649 | 3 369 |  |  | 3 702 | 4 418 |
+| Favoriser un accès rapide, encadré et large à l'ensemble des produits de santé | Budget initial 2016 |  | 1 177 | 1 177 |  |  |  |  | 1 177 | 1 177 |
+| + | Compte de résultat 2016 (1) |  | 344 | 341 |  |  |  |  | 344 | 341 |
+| Garantif un haut niveau de sécurité sanitaire des produits de santé tout au long de leur cycle de vie | Budget initial 2016 |  | 5 098 | 5 098 | 7 666 | 7 757 | 916 | 916 | 13 680 | 13 771 |
+| + | Compte de résultat 2016 (1) |  | 3 834 | 3 564 | 9 000 | 9 309 | 466 | 427 | 13 300 | 13 300 |
+| Renforcer l'efficience de l'ANSM et poursuivre sa modernisation | Budget initial 2016 | 80 200 | 20 645 | 20 645 |  |  | 10 284 | 10 284 | 111 129 | 111 129 |
+| + | Compte de résultat 2016 (1) | 79 622 | 20 088 | 18 057 |  |  | 9 171 | 7 704 | 108 881 | 105 383 |
 | Budget initial 2016 |  | 80 200 | 28 100 | 28 100 | 12 750 | 12 902 | 11 200 | 11 200 | 132 250 | 132 402 |
 | Compte financier 2016 (1) |  | 79 622 | 25 319 | 23 011 | 11 649 | 12 678 | 9 637 | 8 131 | 126 227 | 123 442 |
 <!-- /tableau -->

@@ -861,9 +861,8 @@ Enfin, et comme en 2016, la mise à disposition en 2017 d’un outil informatiqu
 | + | Consommation 2017 | 29 961 | 64 066 823 | 64 096 784 |  |
 | 12 – Hébergement et logement adapté | Prévision LFI 2017 |  | 1 669 285 619 | 1 669 285 619 | 1 669 285 619 |
 | + | Consommation 2017 | 117 637 916 | 1 879 352 694 | 1 996 990 610 |  |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2017 | 188 657 | 10 144 000 | 10 332 657 | 10 332 657 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2017 | 188 657 | 10 144 000 | 10 332 657 | 10 332 657 |
 | + | Consommation 2017 | 1 155 887 | 8 782 177 | 9 938 064 |  |
-| + sociale |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 188 657 | 1 741 490 810 | 1 741 679 467 | 1 741 679 467 |
 | Ouvertures par voie de FDC et ADP |  | \+360 588 |  | \+360 588 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+400 687 913 |  | \+400 687 913 |  |
@@ -882,9 +881,8 @@ Enfin, et comme en 2016, la mise à disposition en 2017 d’un outil informatiqu
 | + | Consommation 2017 | 37 296 | 64 112 030 | 64 149 326 |  |
 | 12 – Hébergement et logement adapté | Prévision LFI 2017 |  | 1 669 285 619 | 1 669 285 619 | 1 669 285 619 |
 | + | Consommation 2017 | 9 049 028 | 1 879 798 472 | 1 888 847 500 |  |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2017 | 188 657 | 10 144 000 | 10 332 657 | 10 332 657 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2017 | 188 657 | 10 144 000 | 10 332 657 | 10 332 657 |
 | + | Consommation 2017 | 1 242 696 | 8 800 133 | 10 042 829 |  |
-| + sociale |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 188 657 | 1 741 490 810 | 1 741 679 467 | 1 741 679 467 |
 | Ouvertures par voie de FDC et ADP |  | \+360 588 |  | \+360 588 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+317 221 624 |  | \+317 221 624 |  |
@@ -908,9 +906,8 @@ Enfin, et comme en 2016, la mise à disposition en 2017 d’un outil informatiqu
 | + | Consommation 2016 | 92 577 | 64 743 250 |  | 64 835 827 |
 | 12 – Hébergement et logement adapté | Prévision LFI 2016 |  | 1 439 605 700 | 1 439 605 700 | 1 439 605 700 |
 | + | Consommation 2016 | 6 888 821 | 1 670 335 178 |  | 1 677 223 999 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2016 | 188 647 | 10 169 500 | 10 358 147 | 10 358 147 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2016 | 188 647 | 10 169 500 | 10 358 147 | 10 358 147 |
 | + | Consommation 2016 | 1 598 616 | 8 390 968 |  | 9 989 584 |
-| + sociale |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 188 647 | 1 512 820 424 | 1 513 009 071 | 1 513 009 071 |
 | Total des AE consommées |  | 8 580 014 | 1 743 469 396 |  | 1 752 049 410 |
 <!-- /tableau -->
@@ -926,9 +923,8 @@ Enfin, et comme en 2016, la mise à disposition en 2017 d’un outil informatiqu
 | + | Consommation 2016 | 107 245 | 64 734 627 |  | 64 841 872 |
 | 12 – Hébergement et logement adapté | Prévision LFI 2016 |  | 1 439 605 700 | 1 439 605 700 | 1 439 605 700 |
 | + | Consommation 2016 | 6 350 476 | 1 669 962 748 |  | 1 676 313 224 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2016 | 188 647 | 10 169 500 | 10 358 147 | 10 358 147 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2016 | 188 647 | 10 169 500 | 10 358 147 | 10 358 147 |
 | + | Consommation 2016 | 1 431 884 | 8 609 304 |  | 10 041 188 |
-| + sociale |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 188 647 | 1 512 820 424 | 1 513 009 071 | 1 513 009 071 |
 | Total des CP consommés |  | 7 889 605 | 1 743 306 679 |  | 1 751 196 284 |
 <!-- /tableau -->
@@ -1106,9 +1102,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (9)
 | + | Consommation |  | 64 096 784 | 64 096 784 |  | 64 149 326 | 64 149 326 |
 | 12 – Hébergement et logement adapté | Prévision LFI |  | 1 669 285 619 | 1 669 285 619 |  | 1 669 285 619 | 1 669 285 619 |
 | + | Consommation |  | 1 996 990 610 | 1 996 990 610 |  | 1 888 847 500 | 1 888 847 500 |
-| 14 – Conduite et animation des politiques de l'hébergement et de | Prévision LFI |  | 10 332 657 | 10 332 657 |  | 10 332 657 | 10 332 657 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI |  | 10 332 657 | 10 332 657 |  | 10 332 657 | 10 332 657 |
 | + | Consommation |  | 9 938 064 | 9 938 064 |  | 10 042 829 | 10 042 829 |
-| + l'inclusion sociale |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 1 741 679 467 | 1 741 679 467 |  | 1 741 679 467 | 1 741 679 467 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+401 048 501 | \+401 048 501 | 0 | \+317 582 212 | \+317 582 212 |
 | Total des crédits ouverts |  | 0 | 2 142 727 968 | 2 142 727 968 | 0 | 2 059 261 679 | 2 059 261 679 |
@@ -1844,9 +1839,8 @@ Dans un contexte économique qui reste difficile avec notamment un taux de chôm
 | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI 2017 | 15 452 000 000 | 15 452 000 000 |
 | + | Consommation 2017 | 15 501 772 429 |  |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2017 | 8 142 500 | 8 142 500 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2017 | 8 142 500 | 8 142 500 |
 | + | Consommation 2017 | 7 459 500 |  |
-| + difficulté |  |  |  |
 | 03 – Sécurisation des risques locatifs | Prévision LFI 2017 | 9 300 000 | 9 300 000 |
 | + | Consommation 2017 | 5 734 231 |  |
 | Total des AE prévues en LFI |  | 15 469 442 500 | 15 469 442 500 |
@@ -1865,9 +1859,8 @@ Dans un contexte économique qui reste difficile avec notamment un taux de chôm
 | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI 2017 | 15 452 000 000 | 15 452 000 000 |
 | + | Consommation 2017 | 15 501 772 429 |  |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2017 | 8 142 500 | 8 142 500 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2017 | 8 142 500 | 8 142 500 |
 | + | Consommation 2017 | 7 453 000 |  |
-| + difficulté |  |  |  |
 | 03 – Sécurisation des risques locatifs | Prévision LFI 2017 | 9 300 000 | 9 300 000 |
 | + | Consommation 2017 | 5 734 231 |  |
 | Total des CP prévus en LFI |  | 15 469 442 500 | 15 469 442 500 |
@@ -1891,9 +1884,8 @@ Dans un contexte économique qui reste difficile avec notamment un taux de chôm
 | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI 2016 | 15 421 967 265 | 15 421 967 265 |
 | + | Consommation 2016 | 15 338 271 117 | 15 338 271 117 |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2016 | 8 119 000 | 8 119 000 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2016 | 8 119 000 | 8 119 000 |
 | + | Consommation 2016 | 7 155 712 | 7 155 712 |
-| + difficulté |  |  |  |
 | 03 – Sécurisation des risques locatifs | Prévision LFI 2016 | 8 200 000 | 8 200 000 |
 | + | Consommation 2016 | 11 565 741 | 11 565 741 |
 | Total des AE prévues en LFI |  | 15 438 286 265 | 15 438 286 265 |
@@ -1909,9 +1901,8 @@ Dans un contexte économique qui reste difficile avec notamment un taux de chôm
 | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI 2016 | 15 421 967 265 | 15 421 967 265 |
 | + | Consommation 2016 | 15 338 271 117 | 15 338 271 117 |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2016 | 8 119 000 | 8 119 000 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2016 | 8 119 000 | 8 119 000 |
 | + | Consommation 2016 | 7 155 712 | 7 155 712 |
-| + difficulté |  |  |  |
 | 03 – Sécurisation des risques locatifs | Prévision LFI 2016 | 8 200 000 | 8 200 000 |
 | + | Consommation 2016 | 11 565 741 | 11 565 741 |
 | Total des CP prévus en LFI |  | 15 438 286 265 | 15 438 286 265 |
@@ -2030,9 +2021,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI |  | 15 452 000 000 | 15 452 000 000 |  | 15 452 000 000 | 15 452 000 000 |
 | + | Consommation |  | 15 501 772 429 | 15 501 772 429 |  | 15 501 772 429 | 15 501 772 429 |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI |  | 8 142 500 | 8 142 500 |  | 8 142 500 | 8 142 500 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI |  | 8 142 500 | 8 142 500 |  | 8 142 500 | 8 142 500 |
 | + | Consommation |  | 7 459 500 | 7 459 500 |  | 7 453 000 | 7 453 000 |
-| + difficulté |  |  |  |  |  |  |  |
 | 03 – Sécurisation des risques locatifs | Prévision LFI |  | 9 300 000 | 9 300 000 |  | 9 300 000 | 9 300 000 |
 | + | Consommation |  | 5 734 231 | 5 734 231 |  | 5 734 231 | 5 734 231 |
 | Total des crédits prévus en LFI |  |  | 15 469 442 500 | 15 469 442 500 |  | 15 469 442 500 | 15 469 442 500 |
@@ -3167,9 +3157,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 | + | Consommation |  | 3 408 600 | 3 408 600 |  | 3 408 600 | 3 408 600 |
 | 03 – Lutte contre l'habitat indigne | Prévision LFI |  | 4 706 000 | 4 731 000 |  | 4 706 000 | 4 731 000 |
 | + | Consommation |  | 11 924 305 | 11 924 305 |  | 5 240 046 | 5 240 046 |
-| 04 – Réglementation, politique technique et qualité de la | Prévision LFI |  | 53 379 000 | 53 379 000 |  | 53 379 000 | 53 379 000 |
+| 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI |  | 53 379 000 | 53 379 000 |  | 53 379 000 | 53 379 000 |
 | + | Consommation |  | 43 171 030 | 43 171 030 |  | 43 972 429 | 43 972 429 |
-| + construction |  |  |  |  |  |  |  |
 | 05 – Soutien | Prévision LFI |  | 14 665 771 | 14 725 771 |  | 14 665 771 | 14 725 771 |
 | + | Consommation |  | 17 564 055 | 17 564 055 |  | 17 093 766 | 17 093 766 |
 | 07 – Urbanisme et aménagement | Prévision LFI |  | 117 509 000 | 117 549 000 |  | 71 909 000 | 71 949 000 |

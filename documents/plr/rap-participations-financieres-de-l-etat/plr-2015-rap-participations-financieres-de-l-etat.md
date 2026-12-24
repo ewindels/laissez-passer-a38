@@ -503,14 +503,14 @@ Les titres ENGIE ont été cédés sur le marché dans des conditions qui ont pe
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations | Prévision LFI 2015 |  | 502 800 000 | 502 800 000 | 502 800 000 |
-| + en fonds propres, avances d'actionnaire et prêts assimilés | Consommation 2015 |  | 1 271 675 718 | 1 271 675 718 |  |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI 2015 |  | 387 200 000 | 387 200 000 | 387 200 000 |
-| + parts ou droits de société | Consommation 2015 |  | 1 294 733 092 | 1 294 733 092 |  |
-| 04 – Autres investissements financiers de | Prévision LFI 2015 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + nature patrimoniale | Consommation 2015 |  | 3 500 000 | 3 500 000 |  |
-| 05 – Prestations de services : | Prévision LFI 2015 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation 2015 | 49 477 167 |  | 49 477 167 |  |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2015 |  | 502 800 000 | 502 800 000 | 502 800 000 |
+| + | Consommation 2015 |  | 1 271 675 718 | 1 271 675 718 |  |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2015 |  | 387 200 000 | 387 200 000 | 387 200 000 |
+| + | Consommation 2015 |  | 1 294 733 092 | 1 294 733 092 |  |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2015 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2015 |  | 3 500 000 | 3 500 000 |  |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2015 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2015 | 49 477 167 |  | 49 477 167 |  |
 | 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 100 000 000 | 900 000 000 | 1 000 000 000 | 1 000 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
@@ -526,14 +526,14 @@ Les titres ENGIE ont été cédés sur le marché dans des conditions qui ont pe
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations | Prévision LFI 2015 |  | 502 800 000 | 502 800 000 | 502 800 000 |
-| + en fonds propres, avances d'actionnaire et prêts assimilés | Consommation 2015 |  | 1 271 675 718 | 1 271 675 718 |  |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI 2015 |  | 387 200 000 | 387 200 000 | 387 200 000 |
-| + parts ou droits de société | Consommation 2015 |  | 1 294 733 092 | 1 294 733 092 |  |
-| 04 – Autres investissements financiers de | Prévision LFI 2015 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + nature patrimoniale | Consommation 2015 |  | 3 500 000 | 3 500 000 |  |
-| 05 – Prestations de services : | Prévision LFI 2015 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation 2015 | 49 477 167 |  | 49 477 167 |  |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2015 |  | 502 800 000 | 502 800 000 | 502 800 000 |
+| + | Consommation 2015 |  | 1 271 675 718 | 1 271 675 718 |  |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2015 |  | 387 200 000 | 387 200 000 | 387 200 000 |
+| + | Consommation 2015 |  | 1 294 733 092 | 1 294 733 092 |  |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2015 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2015 |  | 3 500 000 | 3 500 000 |  |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2015 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2015 | 49 477 167 |  | 49 477 167 |  |
 | 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 100 000 000 | 900 000 000 | 1 000 000 000 | 1 000 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
@@ -554,16 +554,16 @@ Les titres ENGIE ont été cédés sur le marché dans des conditions qui ont pe
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations | Prévision LFI 2014 |  | 4 762 000 000 | 4 762 000 000 | 4 762 000 000 |
-| + en fonds propres, avances d'actionnaire et prêts assimilés | Consommation 2014 |  | 2 135 133 562 |  | 2 135 133 562 |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI 2014 |  | 378 000 000 | 378 000 000 | 378 000 000 |
-| + parts ou droits de société | Consommation 2014 |  | 384 423 340 |  | 384 423 340 |
-| 04 – Autres investissements financiers de | Prévision LFI 2014 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + nature patrimoniale | Consommation 2014 |  | 2 500 000 |  | 2 500 000 |
-| 05 – Prestations de services : | Prévision LFI 2014 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation 2014 | 1 876 333 |  |  | 1 876 333 |
-| 06 – Versements au profit du Mécanisme | Prévision LFI 2014 |  | 3 261 744 000 | 3 261 744 000 | 3 261 744 000 |
-| + européen de stabilité | Consommation 2014 |  | 3 261 744 000 |  | 3 261 744 000 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2014 |  | 4 762 000 000 | 4 762 000 000 | 4 762 000 000 |
+| + | Consommation 2014 |  | 2 135 133 562 |  | 2 135 133 562 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2014 |  | 378 000 000 | 378 000 000 | 378 000 000 |
+| + | Consommation 2014 |  | 384 423 340 |  | 384 423 340 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2014 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2014 |  | 2 500 000 |  | 2 500 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2014 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2014 | 1 876 333 |  |  | 1 876 333 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2014 |  | 3 261 744 000 | 3 261 744 000 | 3 261 744 000 |
+| + | Consommation 2014 |  | 3 261 744 000 |  | 3 261 744 000 |
 | Total des AE prévues en LFI |  | 100 000 000 | 8 411 744 000 | 8 511 744 000 | 8 511 744 000 |
 | Total des AE consommées |  | 1 876 333 | 5 783 800 902 |  | 5 785 677 235 |
 <!-- /tableau -->
@@ -575,16 +575,16 @@ Les titres ENGIE ont été cédés sur le marché dans des conditions qui ont pe
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations | Prévision LFI 2014 |  | 4 762 000 000 | 4 762 000 000 | 4 762 000 000 |
-| + en fonds propres, avances d'actionnaire et prêts assimilés | Consommation 2014 |  | 2 135 133 562 |  | 2 135 133 562 |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI 2014 |  | 378 000 000 | 378 000 000 | 378 000 000 |
-| + parts ou droits de société | Consommation 2014 |  | 384 423 340 |  | 384 423 340 |
-| 04 – Autres investissements financiers de | Prévision LFI 2014 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + nature patrimoniale | Consommation 2014 |  | 2 500 000 |  | 2 500 000 |
-| 05 – Prestations de services : | Prévision LFI 2014 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation 2014 | 1 876 333 |  |  | 1 876 333 |
-| 06 – Versements au profit du Mécanisme | Prévision LFI 2014 |  | 3 261 744 000 | 3 261 744 000 | 3 261 744 000 |
-| + européen de stabilité | Consommation 2014 |  | 3 261 744 000 |  | 3 261 744 000 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2014 |  | 4 762 000 000 | 4 762 000 000 | 4 762 000 000 |
+| + | Consommation 2014 |  | 2 135 133 562 |  | 2 135 133 562 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2014 |  | 378 000 000 | 378 000 000 | 378 000 000 |
+| + | Consommation 2014 |  | 384 423 340 |  | 384 423 340 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2014 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2014 |  | 2 500 000 |  | 2 500 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2014 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2014 | 1 876 333 |  |  | 1 876 333 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2014 |  | 3 261 744 000 | 3 261 744 000 | 3 261 744 000 |
+| + | Consommation 2014 |  | 3 261 744 000 |  | 3 261 744 000 |
 | Total des CP prévus en LFI |  | 100 000 000 | 8 411 744 000 | 8 511 744 000 | 8 511 744 000 |
 | Total des CP consommés |  | 1 876 333 | 5 783 800 902 |  | 5 785 677 235 |
 <!-- /tableau -->
@@ -659,14 +659,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, | Prévision LFI |  | 502 800 000 | 502 800 000 |  | 502 800 000 | 502 800 000 |
-| + dotations en fonds propres, avances d'actionnaire et prêts assimilés | Consommation |  | 1 271 675 718 | 1 271 675 718 |  | 1 271 675 718 | 1 271 675 718 |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI |  | 387 200 000 | 387 200 000 |  | 387 200 000 | 387 200 000 |
-| + parts ou droits de société | Consommation |  | 1 294 733 092 | 1 294 733 092 |  | 1 294 733 092 | 1 294 733 092 |
-| 04 – Autres investissements financiers | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| + de nature patrimoniale | Consommation |  | 3 500 000 | 3 500 000 |  | 3 500 000 | 3 500 000 |
-| 05 – Prestations de services : | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation |  | 49 477 167 | 49 477 167 |  | 49 477 167 | 49 477 167 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI |  | 502 800 000 | 502 800 000 |  | 502 800 000 | 502 800 000 |
+| + | Consommation |  | 1 271 675 718 | 1 271 675 718 |  | 1 271 675 718 | 1 271 675 718 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI |  | 387 200 000 | 387 200 000 |  | 387 200 000 | 387 200 000 |
+| + | Consommation |  | 1 294 733 092 | 1 294 733 092 |  | 1 294 733 092 | 1 294 733 092 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| + | Consommation |  | 3 500 000 | 3 500 000 |  | 3 500 000 | 3 500 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation |  | 49 477 167 | 49 477 167 |  | 49 477 167 | 49 477 167 |
 | 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 1 000 000 000 | 1 000 000 000 |  | 1 000 000 000 | 1 000 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+4 368 926 170 | \+4 368 926 170 | 0 | \+4 368 926 170 | \+4 368 926 170 |

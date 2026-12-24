@@ -380,10 +380,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 0 | 200 000 000 | 0 | 100 000 000 |
 | 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | Prévision LFI y.c. FdC et AdP | 0 | 200 000 000 | 0 | 100 000 000 |
 | + | Consommation | 0 | 200 000 000 | 0 | 100 000 000 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre | Prévision LFI y.c. FdC et AdP | 0 | 0 | 275 000 000 | 450 000 000 |
-| + Paris et l'aéroport Paris-Charles de Gaulle | Consommation | 0 | 0 | 251 225 160 | 326 231 410 |
-| 01 – Prêts à la société concessionnaire de la liaison express entre | Prévision LFI y.c. FdC et AdP | 0 | 0 | 275 000 000 | 450 000 000 |
-| + Paris et l'aéroport Paris-Charles de Gaulle | Consommation | 0 | 0 | 251 225 160 | 326 231 410 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI y.c. FdC et AdP | 0 | 0 | 275 000 000 | 450 000 000 |
+| + | Consommation | 0 | 0 | 251 225 160 | 326 231 410 |
+| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI y.c. FdC et AdP | 0 | 0 | 275 000 000 | 450 000 000 |
+| + | Consommation | 0 | 0 | 251 225 160 | 326 231 410 |
 | 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 40 696 899 | 0 | 40 696 899 |
 | 01 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise du covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
@@ -911,10 +911,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prêts pour le développement | Prévision LFI |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
-| + économique et social | Consommation |  | 405 671 500 | 405 671 500 |  | 313 371 500 | 313 371 500 |
-| 02 – Prêts participatifs pour le | Prévision LFI |  |  | 0 |  |  | 0 |
-| + développement économique et social | Consommation |  |  | 0 |  |  | 0 |
+| 01 – Prêts pour le développement économique et social | Prévision LFI |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
+| + | Consommation |  | 405 671 500 | 405 671 500 |  | 313 371 500 | 313 371 500 |
+| 02 – Prêts participatifs pour le développement économique et social | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | Total des crédits prévus en LFI * |  | 0 | 75 000 000 | 75 000 000 | 0 | 75 000 000 | 75 000 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+925 000 000 | \+925 000 000 |  | \+930 000 000 | \+930 000 000 |
 | Total des crédits ouverts |  | 0 | 1 000 000 000 | 1 000 000 000 | 0 | 1 005 000 000 | 1 005 000 000 |

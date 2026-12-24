@@ -384,18 +384,15 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 | + | PLF 2024 | 1 157 403 862 | -79,14 % | 800 000 000 | 1 542 974 552 | -77,13 % | 880 000 000 |
 | 02-01 – Formation des demandeurs d'emploi aux métiers recrutant sur le marché du travail | PLF 2024 | 1 007 660 000 |  | 800 000 000 | 1 395 000 549 |  | 880 000 000 |
 | 02-03 – Formation des demandeurs d'emploi aux compétences numériques | PLF 2024 | 1 000 000 500 000 | -50,00 % |  | 1 000 000 27 996 808 | \+2 699,68 % |  |
-| 02-04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la | LFI 2023 | 5 547 569 271 |  |  | 6 745 126 619 |  |  |
+| 02-04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | LFI 2023 | 5 547 569 271 |  |  | 6 745 126 619 |  |  |
 | + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
-| + certification |  |  |  |  |  |  |  |
 | 02-05 – Formation des demandeurs d'emploi aux compétences clés | PLF 2024 | 149 243 862 |  |  | 119 977 195 |  |  |
-| 03 – Anticipation et accompagnement des conséquences des mutations économiques sur | LFI 2023 | 3 638 634 752 |  |  | 3 642 039 252 |  |  |
+| 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | LFI 2023 | 3 638 634 752 |  |  | 3 642 039 252 |  |  |
 | + | PLF 2024 | 557 955 138 | -84,67 % |  | 542 578 277 | -85,10 % |  |
-| + l'emploi |  |  |  |  |  |  |  |
 | 03-01 – Activité partielle | LFI 2023 | 3 121 261 699 |  |  | 3 121 261 699 |  |  |
 | + | PLF 2024 | 225 882 687 | -92,76 % |  | 225 882 687 | -92,76 % |  |
-| 03-02 – Préservation de l'emploi face aux mutations et difficultés économiques et | LFI 2023 | 517 373 053 |  |  | 520 777 553 |  |  |
+| 03-02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | LFI 2023 | 517 373 053 |  |  | 520 777 553 |  |  |
 | + | PLF 2024 | 2 300 000 | -99,56 % |  | 2 300 000 | -99,56 % |  |
-| + sectorielles et accompagnement des licenciements |  |  |  |  |  |  |  |
 | 03-03 – Anticipation des besoins en compétences | PLF 2024 | 50 355 029 |  |  | 50 305 590 |  |  |
 | 03-04 – Evaluation et certification des compétences | PLF 2024 | 6 000 000 |  |  | 19 090 000 |  |  |
 | 03-05 – Formation des salariés | PLF 2024 | 273 417 422 |  |  | 245 000 000 |  |  |
@@ -436,12 +433,10 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 | + | PLF 2024 | 28 586 697 | -0,21 % |  | 27 657 455 | -0,22 % |  |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | LFI 2023 | 70 837 317 |  |  | 70 837 317 |  |  |
 | + | PLF 2024 | 68 055 815 | -3,93 % |  | 68 055 815 | -3,93 % |  |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques | LFI 2023 | 93 853 338 |  |  | 93 853 338 |  |  |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | LFI 2023 | 93 853 338 |  |  | 93 853 338 |  |  |
 | + | PLF 2024 | 102 878 915 | \+9,62 % |  | 102 878 915 | \+9,62 % |  |
-| + et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des | LFI 2023 | 330 124 554 |  |  | 330 124 554 |  |  |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2023 | 330 124 554 |  |  | 330 124 554 |  |  |
 | + | PLF 2024 | 333 290 038 | \+0,96 % |  | 333 290 038 | \+0,96 % |  |
-| + relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | LFI 2023 | 20 739 946 |  |  | 20 739 946 |  |  |
 | + | PLF 2024 | 20 338 706 | -1,93 % |  | 20 338 706 | -1,93 % |  |
 | 18 – Personnels transversaux et de soutien | LFI 2023 | 65 343 089 |  |  | 65 343 089 |  |  |
@@ -7476,12 +7471,10 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 0 | 26 975 790 | 1 610 907 | 0 | 28 586 697 | 0 |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | LFI 2023 | 70 837 317 | 0 | 0 | 0 | 70 837 317 | 0 |
 | + | PLF 2024 | 68 055 815 | 0 | 0 | 0 | 68 055 815 | 0 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | LFI 2023 | 93 853 338 | 0 | 0 | 0 | 93 853 338 | 0 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | LFI 2023 | 93 853 338 | 0 | 0 | 0 | 93 853 338 | 0 |
 | + | PLF 2024 | 102 878 915 | 0 | 0 | 0 | 102 878 915 | 0 |
-| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité | LFI 2023 | 330 124 554 | 0 | 0 | 0 | 330 124 554 | 0 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2023 | 330 124 554 | 0 | 0 | 0 | 330 124 554 | 0 |
 | + | PLF 2024 | 333 290 038 | 0 | 0 | 0 | 333 290 038 | 0 |
-| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | LFI 2023 | 20 739 946 | 0 | 0 | 0 | 20 739 946 | 0 |
 | + | PLF 2024 | 20 338 706 | 0 | 0 | 0 | 20 338 706 | 0 |
 | 18 – Personnels transversaux et de soutien | LFI 2023 | 65 343 089 | 0 | 0 | 0 | 65 343 089 | 0 |
@@ -7513,12 +7506,10 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 0 | 26 046 548 | 1 610 907 | 0 | 27 657 455 | 0 |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | LFI 2023 | 70 837 317 | 0 | 0 | 0 | 70 837 317 | 0 |
 | + | PLF 2024 | 68 055 815 | 0 | 0 | 0 | 68 055 815 | 0 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | LFI 2023 | 93 853 338 | 0 | 0 | 0 | 93 853 338 | 0 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | LFI 2023 | 93 853 338 | 0 | 0 | 0 | 93 853 338 | 0 |
 | + | PLF 2024 | 102 878 915 | 0 | 0 | 0 | 102 878 915 | 0 |
-| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité | LFI 2023 | 330 124 554 | 0 | 0 | 0 | 330 124 554 | 0 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2023 | 330 124 554 | 0 | 0 | 0 | 330 124 554 | 0 |
 | + | PLF 2024 | 333 290 038 | 0 | 0 | 0 | 333 290 038 | 0 |
-| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | LFI 2023 | 20 739 946 | 0 | 0 | 0 | 20 739 946 | 0 |
 | + | PLF 2024 | 20 338 706 | 0 | 0 | 0 | 20 338 706 | 0 |
 | 18 – Personnels transversaux et de soutien | LFI 2023 | 65 343 089 | 0 | 0 | 0 | 65 343 089 | 0 |

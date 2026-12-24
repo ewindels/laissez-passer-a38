@@ -351,9 +351,8 @@ S’agissant de l’action de l’inspection du travail, le PNA 2020-2022 arrive
 | + | PLF 2023 |  | -100,00 % |  | 30 770 591 | -95,47 % |  |
 | 103 – Accompagnement des mutations économiques et développement de l'emploi | LFI 2022 | 6 964 658 199 |  | 1 684 000 000 | 6 084 924 756 |  | 1 684 000 000 |
 | + | PLF 2023 | 11 898 191 930 | \+70,84 % | 800 000 000 | 12 652 360 273 | \+107,93 % | 400 000 000 |
-| 01 – Anticipation et accompagnement des conséquences des mutations économiques sur | LFI 2022 | 613 751 657 |  |  | 624 136 511 |  |  |
+| 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | LFI 2022 | 613 751 657 |  |  | 624 136 511 |  |  |
 | + | PLF 2023 | 1 121 627 907 | \+82,75 % |  | 956 545 179 | \+53,26 % |  |
-| + l'emploi |  |  |  |  |  |  |  |
 | 01-01 – Développement de l'emploi en TPE-PME | LFI 2022 | 590 138 134 |  |  | 390 522 988 |  |  |
 | + | PLF 2023 | 707 049 533 | \+19,81 % |  | 537 966 805 | \+37,76 % |  |
 | 01-02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | PLF 2023 | 23 613 523 414 578 374 | \+1 655,68 % |  | 233 613 523 418 578 374 | \+79,18 % |  |
@@ -362,14 +361,12 @@ S’agissant de l’action de l’inspection du travail, le PNA 2020-2022 arrive
 | reconnaissance des compétences |  |  |  |  |  |  |  |
 | › 02-03 – Reconnaissance des compétences acquises par les personnes | LFI 2022 | 1 000 000 |  |  | 1 000 000 |  |  |
 | + | PLF 2023 | 1 000 000 |  |  | 1 000 000 |  |  |
-| › 02-04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la | LFI 2022 | 2 225 596 765 |  |  | 1 589 349 652 |  |  |
+| › 02-04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | LFI 2022 | 2 225 596 765 |  |  | 1 589 349 652 |  |  |
 | + | PLF 2023 | 5 547 569 271 | \+149,26 % |  | 6 745 126 619 | \+324,40 % |  |
-| + certification |  |  |  |  |  |  |  |
 | 03 – Développement de l'emploi | LFI 2022 | 3 458 057 563 |  |  | 3 462 629 170 |  |  |
 | + | PLF 2023 | 3 638 634 752 | \+5,22 % |  | 3 642 039 252 | \+5,18 % |  |
-| › 03-01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à | LFI 2022 | 2 937 132 989 |  |  | 2 937 132 989 |  |  |
+| › 03-01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | LFI 2022 | 2 937 132 989 |  |  | 2 937 132 989 |  |  |
 | + | PLF 2023 | 3 121 261 699 | \+6,27 % |  | 3 121 261 699 | \+6,27 % |  |
-| + forts potentiels d'emploi |  |  |  |  |  |  |  |
 | › 03-02 – Promotion de l'activité | LFI 2022 | 520 924 574 |  |  | 525 496 181 |  |  |
 | + | PLF 2023 | 517 373 053 | -0,68 % |  | 520 777 553 | -0,90 % |  |
 | 04 – Plan d'investissement des compétences | LFI 2022 | 666 252 214 |  | 1 684 000 000 | 407 809 423 |  | 1 684 000 000 |
@@ -402,12 +399,10 @@ S’agissant de l’action de l’inspection du travail, le PNA 2020-2022 arrive
 | + | PLF 2023 | 28 647 124 | \+2,85 % |  | 27 717 882 | \+2,95 % |  |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | LFI 2022 | 65 687 507 |  |  | 65 687 507 |  |  |
 | + | PLF 2023 | 70 837 317 | \+7,84 % |  | 70 837 317 | \+7,84 % |  |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques | LFI 2022 | 98 206 751 |  |  | 98 206 751 |  |  |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | LFI 2022 | 98 206 751 |  |  | 98 206 751 |  |  |
 | + | PLF 2023 | 93 853 338 | -4,43 % |  | 93 853 338 | -4,43 % |  |
-| + et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des | LFI 2022 | 317 634 525 |  |  | 317 634 525 |  |  |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2022 | 317 634 525 |  |  | 317 634 525 |  |  |
 | + | PLF 2023 | 330 124 554 | \+3,93 % |  | 330 124 554 | \+3,93 % |  |
-| + relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | LFI 2022 | 19 948 870 |  |  | 19 948 870 |  |  |
 | + | PLF 2023 | 20 739 946 | \+3,97 % |  | 20 739 946 | \+3,97 % |  |
 | 18 – Personnels transversaux et de soutien | LFI 2022 | 67 532 668 |  |  | 67 532 668 |  |  |
@@ -6895,12 +6890,10 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 27 397 617 | 0 | 0 | 1 249 507 | 28 647 124 | 0 |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | LFI 2022 | 0 | 0 | 65 687 507 | 0 | 65 687 507 | 0 |
 | + | PLF 2023 | 0 | 0 | 70 837 317 | 0 | 70 837 317 | 0 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | LFI 2022 | 0 | 0 | 98 206 751 | 0 | 98 206 751 | 0 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | LFI 2022 | 0 | 0 | 98 206 751 | 0 | 98 206 751 | 0 |
 | + | PLF 2023 | 0 | 0 | 93 853 338 | 0 | 93 853 338 | 0 |
-| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité | LFI 2022 | 0 | 0 | 317 634 525 | 0 | 317 634 525 | 0 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2022 | 0 | 0 | 317 634 525 | 0 | 317 634 525 | 0 |
 | + | PLF 2023 | 0 | 0 | 330 124 554 | 0 | 330 124 554 | 0 |
-| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | LFI 2022 | 0 | 0 | 19 948 870 | 0 | 19 948 870 | 0 |
 | + | PLF 2023 | 0 | 0 | 20 739 946 | 0 | 20 739 946 | 0 |
 | 18 – Personnels transversaux et de soutien | LFI 2022 | 0 | 0 | 67 532 668 | 0 | 67 532 668 | 0 |
@@ -6932,12 +6925,10 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 26 614 442 | 0 | 0 | 1 103 440 | 27 717 882 | 0 |
 | › 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | LFI 2022 | 0 | 0 | 65 687 507 | 0 | 65 687 507 | 0 |
 | + | PLF 2023 | 0 | 0 | 70 837 317 | 0 | 70 837 317 | 0 |
-| › 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | LFI 2022 | 0 | 0 | 98 206 751 | 0 | 98 206 751 | 0 |
+| › 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | LFI 2022 | 0 | 0 | 98 206 751 | 0 | 98 206 751 | 0 |
 | + | PLF 2023 | 0 | 0 | 93 853 338 | 0 | 93 853 338 | 0 |
-| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
-| › 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité | LFI 2022 | 0 | 0 | 317 634 525 | 0 | 317 634 525 | 0 |
+| › 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2022 | 0 | 0 | 317 634 525 | 0 | 317 634 525 | 0 |
 | + | PLF 2023 | 0 | 0 | 330 124 554 | 0 | 330 124 554 | 0 |
-| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
 | › 17 – Personnels de statistiques, études et recherche | LFI 2022 | 0 | 0 | 19 948 870 | 0 | 19 948 870 | 0 |
 | + | PLF 2023 | 0 | 0 | 20 739 946 | 0 | 20 739 946 | 0 |
 | › 18 – Personnels transversaux et de soutien | LFI 2022 | 0 | 0 | 67 532 668 | 0 | 67 532 668 | 0 |

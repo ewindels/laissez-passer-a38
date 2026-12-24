@@ -462,9 +462,8 @@ Conclusion générale La trajectoire des recettes du BAPOIA présentée au PLF 2
 | + | PLF 2027 | 8 972 575 | -11,31 % |  | 8 806 575 | -16,69 % |  |
 | 03 – Dépenses de personnel | LFI 2026 | 50 914 751 |  |  | 50 914 751 |  |  |
 | + | PLF 2027 | 49 876 530 | -2,04 % |  | 49 876 530 | -2,04 % |  |
-| 04 – Convention État - Société anonyme de composition et d'impression des journaux | LFI 2026 | 42 199 000 |  |  | 42 199 000 |  |  |
+| 04 – Convention État - Société anonyme de composition et d'impression des journaux officiels | LFI 2026 | 42 199 000 |  |  | 42 199 000 |  |  |
 | + | PLF 2027 | 41 800 000 | -0,95 % |  | 41 800 000 | -0,95 % |  |
-| + officiels |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 145 694 294 |  |  | 147 413 671 |  |  |
 | + | PLF 2027 | 153 702 723 | \+5,50 % |  | 147 967 504 | \+0,38 % |  |
 <!-- /tableau -->
@@ -1422,9 +1421,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 6 172 575 | 2 800 000 | 0 | 8 972 575 | 0 |
 | 03 – Dépenses de personnel | LFI 2026 | 50 914 751 | 0 | 0 | 0 | 50 914 751 | 0 |
 | + | PLF 2027 | 49 876 530 | 0 | 0 | 0 | 49 876 530 | 0 |
-| 04 – Convention État - Société anonyme de composition et d'impression des | LFI 2026 | 0 | 17 683 000 | 0 | 24 516 000 | 42 199 000 | 0 |
+| 04 – Convention État - Société anonyme de composition et d'impression des journaux officiels | LFI 2026 | 0 | 17 683 000 | 0 | 24 516 000 | 42 199 000 | 0 |
 | + | PLF 2027 | 0 | 16 900 000 | 0 | 24 900 000 | 41 800 000 | 0 |
-| + journaux officiels |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 50 914 751 | 24 160 075 | 3 640 000 | 24 516 000 | 103 230 826 | 0 |
 | + | PLF 2027 | 49 876 530 | 23 072 575 | 2 800 000 | 24 900 000 | 100 649 105 | 0 |
 <!-- /tableau -->
@@ -1440,9 +1438,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 0 | 5 706 575 | 3 100 000 | 0 | 8 806 575 | 0 |
 | 03 – Dépenses de personnel | LFI 2026 | 50 914 751 | 0 | 0 | 0 | 50 914 751 | 0 |
 | + | PLF 2027 | 49 876 530 | 0 | 0 | 0 | 49 876 530 | 0 |
-| 04 – Convention État - Société anonyme de composition et d'impression des | LFI 2026 | 0 | 17 683 000 | 0 | 24 516 000 | 42 199 000 | 0 |
+| 04 – Convention État - Société anonyme de composition et d'impression des journaux officiels | LFI 2026 | 0 | 17 683 000 | 0 | 24 516 000 | 42 199 000 | 0 |
 | + | PLF 2027 | 0 | 16 900 000 | 0 | 24 900 000 | 41 800 000 | 0 |
-| + journaux officiels |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 50 914 751 | 24 454 075 | 3 800 000 | 24 516 000 | 103 684 826 | 0 |
 | + | PLF 2027 | 49 876 530 | 22 606 575 | 3 100 000 | 24 900 000 | 100 483 105 | 0 |
 <!-- /tableau -->

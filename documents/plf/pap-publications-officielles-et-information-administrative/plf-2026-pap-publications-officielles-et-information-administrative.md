@@ -447,9 +447,8 @@ En conclusion, le niveau prévisionnel des recettes budgétaires retenu pour l�
 | + | PLF 2026 | 10 117 075 | -0,27 % |  | 10 571 075 | -11,44 % |  |
 | 03 – Dépenses de personnel | LFI 2025 | 66 537 821 |  |  | 66 537 821 |  |  |
 | + | PLF 2026 | 50 914 751 | -23,48 % |  | 50 914 751 | -23,48 % |  |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux | LFI 2025 | 28 500 000 |  |  | 28 500 000 |  |  |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | LFI 2025 | 28 500 000 |  |  | 28 500 000 |  |  |
 | + | PLF 2026 | 42 199 000 | \+48,07 % |  | 42 199 000 | \+48,07 % |  |
-| + officiels |  |  |  |  |  |  |  |
 | Totaux | LFI 2025 | 145 466 424 |  |  | 149 027 447 |  |  |
 | + | PLF 2026 | 145 694 294 | \+0,16 % |  | 147 413 671 | -1,08 % |  |
 <!-- /tableau -->
@@ -1337,9 +1336,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 0 | 6 477 075 | 3 640 000 | 0 | 10 117 075 | 0 |
 | 03 – Dépenses de personnel | LFI 2025 | 66 537 821 | 0 | 0 | 0 | 66 537 821 | 0 |
 | + | PLF 2026 | 50 914 751 | 0 | 0 | 0 | 50 914 751 | 0 |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des | LFI 2025 | 0 | 28 500 000 | 0 | 0 | 28 500 000 | 0 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | LFI 2025 | 0 | 28 500 000 | 0 | 0 | 28 500 000 | 0 |
 | + | PLF 2026 | 0 | 17 683 000 | 0 | 24 516 000 | 42 199 000 | 0 |
-| + journaux officiels |  |  |  |  |  |  |  |
 | Totaux | LFI 2025 | 66 537 821 | 36 522 318 | 2 122 370 | 0 | 105 182 509 | 0 |
 | + | PLF 2026 | 50 914 751 | 24 160 075 | 3 640 000 | 24 516 000 | 103 230 826 | 0 |
 <!-- /tableau -->
@@ -1355,9 +1353,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 0 | 6 771 075 | 3 800 000 | 0 | 10 571 075 | 0 |
 | 03 – Dépenses de personnel | LFI 2025 | 66 537 821 | 0 | 0 | 0 | 66 537 821 | 0 |
 | + | PLF 2026 | 50 914 751 | 0 | 0 | 0 | 50 914 751 | 0 |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des | LFI 2025 | 0 | 28 500 000 | 0 | 0 | 28 500 000 | 0 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | LFI 2025 | 0 | 28 500 000 | 0 | 0 | 28 500 000 | 0 |
 | + | PLF 2026 | 0 | 17 683 000 | 0 | 24 516 000 | 42 199 000 | 0 |
-| + journaux officiels |  |  |  |  |  |  |  |
 | Totaux | LFI 2025 | 66 537 821 | 35 811 618 | 4 625 620 | 0 | 106 975 059 | 0 |
 | + | PLF 2026 | 50 914 751 | 24 454 075 | 3 800 000 | 24 516 000 | 103 684 826 | 0 |
 <!-- /tableau -->

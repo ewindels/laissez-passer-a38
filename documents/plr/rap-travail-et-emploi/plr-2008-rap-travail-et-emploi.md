@@ -148,9 +148,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | --- | --- | --- | --- | --- | --- |
 | 102 Accès et retour à l’emploi | Prévision LFI y.c. FDC et ADP | 6 174 383 028 | 6 335 109 300 | 6 380 353 028 | 6 345 349 300 |
 | + | Consommation | 6 931 799 345 | 6 631 163 935 | 6 894 414 799 | 6 646 238 229 |
-| › 01 Coordination du service public de l’emploi, indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande | Prévision LFI y.c. FDC et ADP | 2 729 434 000 | 3 459 077 053 | 2 707 934 000 | 3 459 077 053 |
+| › 01 Coordination du service public de l’emploi, indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi (libellé modifié) | Prévision LFI y.c. FDC et ADP | 2 729 434 000 | 3 459 077 053 | 2 707 934 000 | 3 459 077 053 |
 | + | Consommation | 3 287 221 954 | 3 517 038 207 | 3 242 323 826 | 3 472 413 415 |
-| + d’emploi (libellé modifié) |  |  |  |  |  |
 | › 02 Mise en situation d’emploi des publics fragiles | Prévision LFI y.c. FDC et ADP | 3 444 949 028 | 2 876 032 247 | 3 672 419 028 | 2 886 272 247 |
 | + | Consommation | 3 644 577 391 | 3 114 125 728 | 3 652 090 973 | 3 173 824 814 |
 | 103 Accompagnement des mutations économiques et développement de l’emploi (libellé modifié) | Prévision LFI y.c. FDC et ADP | 5 043 942 392 | 5 302 734 187 | 5 031 942 392 | 5 323 734 187 |
@@ -6501,18 +6500,16 @@ Le programme 155, programme support des politiques publiques de la mission Trava
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2008 | 108 129 847 |  |  |  | 108 129 847 | 108 129 847 |
 | + |  | Consommation 2008 | 99 904 073 |  |  |  | 99 904 073 |  |
-| 03 | Gestion du programme « accompagnement des mutations | Prévision LFI 2008 | 81 667 775 |  |  |  | 81 667 775 | 81 667 775 |
+| 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI 2008 | 81 667 775 |  |  |  | 81 667 775 | 81 667 775 |
 | + |  | Consommation 2008 | 73 880 549 |  |  |  | 73 880 549 |  |
-| + | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
-| 04 | Gestion du programme « amélioration de la qualité de | Prévision LFI 2008 | 191 798 942 |  |  |  | 191 798 942 | 191 798 942 |
+| 04 | Gestion du programme « amélioration de la qualité de l’emploi et des relations du travail » | Prévision LFI 2008 | 191 798 942 |  |  |  | 191 798 942 | 191 798 942 |
 | + |  | Consommation 2008 | 196 969 631 |  |  |  | 196 969 631 |  |
-| + | l’emploi et des relations du travail » |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2008 | 128 236 797 | 190 326 733 | 18 108 902 | 4 008 273 | 340 680 705 | 340 980 705 |
 | + |  | Consommation 2008 | 135 938 033 | 161 576 388 | 12 425 052 | 8 162 162 | 318 101 635 |  |
 | 06 | Études, statistiques, évaluation et recherche | Prévision LFI 2008 | 19 392 946 | 17 678 000 |  |  | 37 070 946 | 37 070 946 |
 | + |  | Consommation 2008 | 21 070 170 | 16 608 343 |  |  | 37 678 513 |  |
-| 07 | Fonds social européen - | Prévision LFI 2008 | 0 |  |  |  | 0 | 10 200 000 |
-| + | Assistance technique | Consommation 2008 |  | 8 991 700 |  | 1 890 | 8 993 590 |  |
+| 07 | Fonds social européen - Assistance technique | Prévision LFI 2008 | 0 |  |  |  | 0 | 10 200 000 |
+| + |  | Consommation 2008 |  | 8 991 700 |  | 1 890 | 8 993 590 |  |
 | Total des AE prévues en LFI |  |  | 529 226 307 | 208 004 733 | 18 108 902 | 4 008 273 | 759 348 215 | 769 848 215 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+13 991 805 |  | \+13 991 805 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | 0 |  | -6 116 103 |  | -6 116 103 |  |
@@ -6532,18 +6529,16 @@ Le programme 155, programme support des politiques publiques de la mission Trava
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2008 | 108 129 847 |  |  |  | 108 129 847 | 108 129 847 |
 | + |  | Consommation 2008 | 99 904 073 |  |  |  | 99 904 073 |  |
-| 03 | Gestion du programme « accompagnement des mutations | Prévision LFI 2008 | 81 667 775 |  |  |  | 81 667 775 | 81 667 775 |
+| 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI 2008 | 81 667 775 |  |  |  | 81 667 775 | 81 667 775 |
 | + |  | Consommation 2008 | 73 880 549 |  |  |  | 73 880 549 |  |
-| + | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
-| 04 | Gestion du programme « amélioration de la qualité de | Prévision LFI 2008 | 191 798 942 |  |  |  | 191 798 942 | 191 798 942 |
+| 04 | Gestion du programme « amélioration de la qualité de l’emploi et des relations du travail » | Prévision LFI 2008 | 191 798 942 |  |  |  | 191 798 942 | 191 798 942 |
 | + |  | Consommation 2008 | 196 969 631 |  |  |  | 196 969 631 |  |
-| + | l’emploi et des relations du travail » |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2008 | 128 236 797 | 165 411 037 | 15 062 598 | 4 008 273 | 312 718 705 | 313 018 705 |
 | + |  | Consommation 2008 | 135 938 033 | 157 974 610 | 10 064 213 | 9 502 982 | 313 479 838 |  |
 | 06 | Études, statistiques, évaluation et recherche | Prévision LFI 2008 | 19 392 946 | 17 878 000 |  |  | 37 270 946 | 37 270 946 |
 | + |  | Consommation 2008 | 21 070 170 | 16 828 186 |  |  | 37 898 356 |  |
-| 07 | Fonds social européen - | Prévision LFI 2008 | 0 |  |  |  | 0 | 10 200 000 |
-| + | Assistance technique | Consommation 2008 |  | 7 171 679 |  | 0 | 7 171 679 |  |
+| 07 | Fonds social européen - Assistance technique | Prévision LFI 2008 | 0 |  |  |  | 0 | 10 200 000 |
+| + |  | Consommation 2008 |  | 7 171 679 |  | 0 | 7 171 679 |  |
 | Total des CP prévus en LFI |  |  | 529 226 307 | 183 289 037 | 15 062 598 | 4 008 273 | 731 586 215 | 742 086 215 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+13 991 805 |  | \+13 991 805 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | 0 |  | \+5 510 225 |  | \+5 510 225 |  |
@@ -6566,18 +6561,16 @@ Le programme 155, programme support des politiques publiques de la mission Trava
 | 01 | Gestion du programme « développement de l’emploi » |  | 25 309 982 |  |  |  | 25 309 982 | 25 309 982 |
 | 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2007 | 110 744 521 |  |  |  | 110 744 521 | 110 744 521 |
 | + |  | Consommation 2007 | 100 060 153 |  |  |  |  | 100 060 153 |
-| 03 | Gestion du programme « accompagnement des mutations | Prévision LFI 2007 | 68 240 838 |  |  |  | 68 240 838 | 68 240 838 |
+| 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI 2007 | 68 240 838 |  |  |  | 68 240 838 | 68 240 838 |
 | + |  | Consommation 2007 | 77 617 287 |  |  |  |  | 77 617 287 |
-| + | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
-| 04 | Gestion du programme « amélioration de la qualité de | Prévision LFI 2007 | 181 524 391 |  |  |  | 181 524 391 | 181 524 391 |
+| 04 | Gestion du programme « amélioration de la qualité de l’emploi et des relations du travail » | Prévision LFI 2007 | 181 524 391 |  |  |  | 181 524 391 | 181 524 391 |
 | + |  | Consommation 2007 | 178 083 423 |  |  |  |  | 178 083 423 |
-| + | l’emploi et des relations du travail » |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2007 | 129 487 961 | 200 388 971 | 14 908 470 | 1 058 569 | 345 843 971 | 345 843 971 |
 | + |  | Consommation 2007 | 133 705 627 | 160 865 987 | 11 209 130 | 5 698 491 |  | 311 479 235 |
 | 06 | Études, statistiques, évaluation et recherche | Prévision LFI 2007 | 19 108 609 | 17 681 193 |  |  | 36 789 802 | 36 789 802 |
 | + |  | Consommation 2007 | 20 440 857 | 15 873 507 |  | 3 086 |  | 36 317 450 |
-| 07 | Fonds social européen - | Prévision LFI 2007 |  |  |  |  |  | 53 000 000 |
-| + | Assistance technique | Consommation 2007 |  | 5 809 597 |  | 722 760 |  | 6 532 357 |
+| 07 | Fonds social européen - Assistance technique | Prévision LFI 2007 |  |  |  |  |  | 53 000 000 |
+| + |  | Consommation 2007 |  | 5 809 597 |  | 722 760 |  | 6 532 357 |
 | Total des AE prévues en LFI |  |  | 534 416 302 | 218 070 164 | 14 908 470 | 1 058 569 | 768 453 505 | 821 453 505 |
 | Total des AE consommées |  |  | 509 907 347 | 182 549 091 | 11 209 130 | 6 424 337 |  | 710 089 905 |
 <!-- /tableau -->
@@ -6595,18 +6588,16 @@ Le programme 155, programme support des politiques publiques de la mission Trava
 | 01 | Gestion du programme « développement de l’emploi » |  | 25 309 982 |  |  |  | 25 309 982 | 25 309 982 |
 | 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2007 | 110 744 521 |  |  |  | 110 744 521 | 110 744 521 |
 | + |  | Consommation 2007 | 100 060 153 |  |  |  |  | 100 060 153 |
-| 03 | Gestion du programme « accompagnement des mutations | Prévision LFI 2007 | 68 240 838 |  |  |  | 68 240 838 | 68 240 838 |
+| 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI 2007 | 68 240 838 |  |  |  | 68 240 838 | 68 240 838 |
 | + |  | Consommation 2007 | 77 617 287 |  |  |  |  | 77 617 287 |
-| + | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
-| 04 | Gestion du programme « amélioration de la qualité de | Prévision LFI 2007 | 181 524 391 |  |  |  | 181 524 391 | 181 524 391 |
+| 04 | Gestion du programme « amélioration de la qualité de l’emploi et des relations du travail » | Prévision LFI 2007 | 181 524 391 |  |  |  | 181 524 391 | 181 524 391 |
 | + |  | Consommation 2007 | 178 083 423 |  |  |  |  | 178 083 423 |
-| + | l’emploi et des relations du travail » |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2007 | 129 487 961 | 169 819 167 | 17 716 274 | 1 058 569 | 318 081 971 | 318 081 971 |
 | + |  | Consommation 2007 | 133 705 627 | 154 416 638 | 15 076 666 | 6 836 795 |  | 310 035 726 |
 | 06 | Études, statistiques, évaluation et recherche | Prévision LFI 2007 | 19 108 609 | 17 381 193 |  |  | 36 489 802 | 36 489 802 |
 | + |  | Consommation 2007 | 20 440 857 | 15 412 297 |  |  |  | 35 853 154 |
-| 07 | Fonds social européen - | Prévision LFI 2007 |  |  |  |  |  | 53 000 000 |
-| + | Assistance technique | Consommation 2007 |  | 4 593 514 |  |  |  | 4 593 514 |
+| 07 | Fonds social européen - Assistance technique | Prévision LFI 2007 |  |  |  |  |  | 53 000 000 |
+| + |  | Consommation 2007 |  | 4 593 514 |  |  |  | 4 593 514 |
 | Total des CP prévus en LFI |  |  | 534 416 302 | 187 200 360 | 17 716 274 | 1 058 569 | 740 391 505 | 793 391 505 |
 | Total des CP consommés |  |  | 509 907 347 | 174 422 449 | 15 076 666 | 6 836 795 |  | 706 243 257 |
 <!-- /tableau -->
@@ -7077,18 +7068,16 @@ En 2008, pour la 4ème année consécutive, les dépenses de fonctionnement cour
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI | 108 129 847 | 0 | 108 129 847 | 108 129 847 | 0 | 108 129 847 |
 | + |  | Consommation | 99 904 073 | 0 | 99 904 073 | 99 904 073 | 0 | 99 904 073 |
-| 03 | Gestion du programme « accompagnement des mutations | Prévision LFI | 81 667 775 | 0 | 81 667 775 | 81 667 775 | 0 | 81 667 775 |
+| 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI | 81 667 775 | 0 | 81 667 775 | 81 667 775 | 0 | 81 667 775 |
 | + |  | Consommation | 73 880 549 | 0 | 73 880 549 | 73 880 549 | 0 | 73 880 549 |
-| + | économiques et développement de l’emploi » (libellé modifié) |  |  |  |  |  |  |  |
-| 04 | Gestion du programme « amélioration de la qualité de | Prévision LFI | 191 798 942 | 0 | 191 798 942 | 191 798 942 | 0 | 191 798 942 |
+| 04 | Gestion du programme « amélioration de la qualité de l’emploi et des relations du travail » | Prévision LFI | 191 798 942 | 0 | 191 798 942 | 191 798 942 | 0 | 191 798 942 |
 | + |  | Consommation | 196 969 631 | 0 | 196 969 631 | 196 969 631 | 0 | 196 969 631 |
-| + | l’emploi et des relations du travail » |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI | 128 236 797 | 212 443 908 | 340 980 705 | 128 236 797 | 184 481 908 | 313 018 705 |
 | + |  | Consommation | 135 938 033 | 182 163 602 | 318 101 635 | 135 938 033 | 177 541 805 | 313 479 838 |
 | 06 | Études, statistiques, évaluation et recherche | Prévision LFI | 19 392 946 | 17 678 000 | 37 070 946 | 19 392 946 | 17 878 000 | 37 270 946 |
 | + |  | Consommation | 21 070 170 | 16 608 343 | 37 678 513 | 21 070 170 | 16 828 186 | 37 898 356 |
-| 07 | Fonds social européen - | Prévision LFI | 0 | 0 | 10 200 000 | 0 | 0 | 10 200 000 |
-| + | Assistance technique | Consommation |  | 8 993 590 | 8 993 590 |  | 7 171 679 | 7 171 679 |
+| 07 | Fonds social européen - Assistance technique | Prévision LFI | 0 | 0 | 10 200 000 | 0 | 0 | 10 200 000 |
+| + |  | Consommation |  | 8 993 590 | 8 993 590 |  | 7 171 679 | 7 171 679 |
 | Total des crédits prévus en LFI |  |  | 529 226 307 | 230 121 908 | 769 848 215 | 529 226 307 | 202 359 908 | 742 086 215 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+7 875 702 | \+7 875 702 | 0 | \+19 502 030 | \+19 502 030 |
 | Total des crédits ouverts |  |  | 529 226 307 | 237 997 610 | 767 223 917 | 529 226 307 | 221 861 938 | 751 088 245 |

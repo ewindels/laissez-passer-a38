@@ -163,9 +163,8 @@ Le bonus destiné aux acquéreurs de vélos à assistance électrique n’est pa
 | --- | --- | --- | --- | --- | --- |
 | 797 – Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des particuliers | Prévision LFI |  | 132 000 000 | 132 000 000 |  |
 | + | Exécution |  | 152 278 868 | 150 127 720 |  |
-| 798 – Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des personnes | Prévision LFI |  | 132 000 000 | 132 000 000 |  |
+| 798 – Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des personnes morales | Prévision LFI |  | 132 000 000 | 132 000 000 |  |
 | + | Exécution |  | 176 000 000 | 176 000 000 |  |
-| + morales |  |  |  |  |  |
 | Total | Prévision LFI | 610 000 000 | 264 000 000 | 264 000 000 | \+346 000 000 |
 | + | Exécution | 493 104 984 | 328 278 868 | 326 127 720 | \+166 977 264 |
 | Solde cumulé du compte depuis sa création |  |  |  |  | \+213 098 454 |
@@ -234,14 +233,14 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- tableau id=p013-t249 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 | Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
 | --- | --- | --- | --- | --- | --- |
-| 797 – Contribution au financement de l'attribution d'aides à | Prévision LFI y.c. FdC et AdP | 0 | 132 000 000 | 0 | 132 000 000 |
-| + l'acquisition de véhicules propres au bénéfice des particuliers | Consommation | 0 | 152 278 868 | 0 | 150 127 720 |
-| 01 – Contribution au financement de l'attribution d'aides à l'acquisition | Prévision LFI y.c. FdC et AdP | 0 | 132 000 000 | 0 | 132 000 000 |
-| + de véhicules propres au bénéfice des particuliers | Consommation | 0 | 152 278 868 | 0 | 150 127 720 |
-| 798 – Contribution au financement de l'attribution d'aides à | Prévision LFI y.c. FdC et AdP | 0 | 132 000 000 | 0 | 132 000 000 |
-| + l'acquisition de véhicules propres au bénéfice des personnes morales | Consommation | 0 | 176 000 000 | 0 | 176 000 000 |
-| 01 – Contribution au financement de l'attribution d'aides à l'acquisition | Prévision LFI y.c. FdC et AdP | 0 | 132 000 000 | 0 | 132 000 000 |
-| + de véhicules propres au bénéfice des personnes morales | Consommation | 0 | 176 000 000 | 0 | 176 000 000 |
+| 797 – Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des particuliers | Prévision LFI y.c. FdC et AdP | 0 | 132 000 000 | 0 | 132 000 000 |
+| + | Consommation | 0 | 152 278 868 | 0 | 150 127 720 |
+| 01 – Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des particuliers | Prévision LFI y.c. FdC et AdP | 0 | 132 000 000 | 0 | 132 000 000 |
+| + | Consommation | 0 | 152 278 868 | 0 | 150 127 720 |
+| 798 – Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des personnes morales | Prévision LFI y.c. FdC et AdP | 0 | 132 000 000 | 0 | 132 000 000 |
+| + | Consommation | 0 | 176 000 000 | 0 | 176 000 000 |
+| 01 – Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres au bénéfice des personnes morales | Prévision LFI y.c. FdC et AdP | 0 | 132 000 000 | 0 | 132 000 000 |
+| + | Consommation | 0 | 176 000 000 | 0 | 176 000 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->

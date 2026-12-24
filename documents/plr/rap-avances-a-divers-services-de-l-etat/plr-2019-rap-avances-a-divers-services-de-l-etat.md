@@ -246,16 +246,14 @@ Enfin, les bénéficiaires ont respecté les échéanciers de remboursement à l
 <!-- tableau id=p011-t249 pages=11 lignes="Prévision LFI|Exécution" -->
 | Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique | Prévision LFI |  | 11 000 000 000 | 11 000 000 000 |  |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI |  | 11 000 000 000 | 11 000 000 000 |  |
 | + | Exécution |  | 6 940 362 186 | 8 081 271 103 |  |
-| + agricole commune |  |  |  |  |  |
 | 823 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI |  | 268 800 000 | 268 800 000 |  |
 | + | Exécution |  | -29 311 686 | 64 888 314 |  |
 | 824 – Avances à des services de l'État | Prévision LFI |  | 59 712 861 | 59 712 861 |  |
 | + | Exécution |  | 0 | 0 |  |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections | Prévision LFI |  | 15 000 000 | 15 000 000 |  |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI |  | 15 000 000 | 15 000 000 |  |
 | + | Exécution |  | 0 | 0 |  |
-| + nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |
 | Total | Prévision LFI | 11 416 008 496 | 11 343 512 861 | 11 343 512 861 | \+72 495 635 |
 | + | Exécution | 8 242 062 039 | 6 911 050 501 | 8 146 159 417 | \+95 902 622 |
 | Solde cumulé du compte depuis sa création |  |  |  |  | -1 800 567 952 |
@@ -419,9 +417,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- tableau id=p016-t249 pages=16 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 | Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
 | --- | --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole | Prévision LFI y.c. FdC et AdP | 16 000 000 000 | 11 000 000 000 | 16 000 000 000 | 11 000 000 000 |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI y.c. FdC et AdP | 16 000 000 000 | 11 000 000 000 | 16 000 000 000 | 11 000 000 000 |
 | + | Consommation | 14 012 815 337 | 6 940 362 186 | 14 859 091 083 | 8 081 271 103 |
-| + commune |  |  |  |  |  |
 | 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI y.c. FdC et AdP | 16 000 000 000 | 11 000 000 000 | 16 000 000 000 | 11 000 000 000 |
 | + | Consommation | 14 012 815 337 | 6 940 362 186 | 14 859 091 083 | 8 081 271 103 |
 | 823 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI y.c. FdC et AdP | 476 300 000 | 268 800 000 | 476 300 000 | 268 800 000 |
@@ -432,11 +429,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | -6 000 000 | 0 | 0 | 0 |
 | 01 – Avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI y.c. FdC et AdP | 87 240 638 | 59 712 861 | 87 240 638 | 59 712 861 |
 | + | Consommation | -6 000 000 | 0 | 0 | 0 |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
 | + | Consommation | 0 | 0 | 0 | 0 |
-| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| + Benfluorex | Consommation | 0 | 0 | 0 | 0 |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

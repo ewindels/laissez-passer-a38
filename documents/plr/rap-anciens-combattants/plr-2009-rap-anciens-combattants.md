@@ -226,9 +226,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 51 432 831 | 51 173 866 | 51 434 503 | 51 162 551 |
 | 158 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | Prévision LFI y.c. FDC et ADP | 141 779 603 | 105 997 830 | 146 497 603 | 105 397 830 |
 | + | Consommation | 134 255 411 | 125 629 349 | 138 901 298 | 125 201 465 |
-| › 01 Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant | Prévision LFI y.c. FDC et ADP | 92 479 135 | 58 279 782 | 97 197 135 | 57 679 782 |
+| › 01 Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI y.c. FDC et ADP | 92 479 135 | 58 279 782 | 97 197 135 | 57 679 782 |
 | + | Consommation | 85 751 055 | 58 735 731 | 90 396 942 | 58 307 847 |
-| + l’Occupation |  |  |  |  |  |
 | › 02 Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | Prévision LFI y.c. FDC et ADP | 49 300 468 | 47 718 048 | 49 300 468 | 47 718 048 |
 | + | Consommation | 48 504 356 | 66 893 618 | 48 504 356 | 66 893 618 |
 <!-- /tableau -->
@@ -4881,10 +4880,10 @@ L’objectif prioritaire pour l’année 2009 a été de régler les dossiers av
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des orphelins de la | Prévision LFI 2009 | 1 899 506 | 1 200 000 | 55 180 276 | 58 279 782 | 58 279 782 |
-| + | déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Consommation 2009 | 1 843 933 | 973 299 | 55 918 499 | 58 735 731 |  |
-| 02 | Indemnisation des victimes d’actes | Prévision LFI 2009 |  |  | 47 718 048 | 47 718 048 | 47 718 048 |
-| + | de barbarie durant la seconde guerre mondiale | Consommation 2009 |  |  | 66 893 618 | 66 893 618 |  |
+| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2009 | 1 899 506 | 1 200 000 | 55 180 276 | 58 279 782 | 58 279 782 |
+| + |  | Consommation 2009 | 1 843 933 | 973 299 | 55 918 499 | 58 735 731 |  |
+| 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | Prévision LFI 2009 |  |  | 47 718 048 | 47 718 048 | 47 718 048 |
+| + |  | Consommation 2009 |  |  | 66 893 618 | 66 893 618 |  |
 | Total des AE prévues en LFI |  |  | 1 899 506 | 1 200 000 | 102 898 324 | 105 997 830 | 105 997 830 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+50 000 | \+20 768 419 |  | \+20 818 419 |  |
@@ -4899,10 +4898,10 @@ L’objectif prioritaire pour l’année 2009 a été de régler les dossiers av
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des orphelins de la | Prévision LFI 2009 | 1 899 506 | 600 000 | 55 180 276 | 57 679 782 | 57 679 782 |
-| + | déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Consommation 2009 | 1 843 933 | 545 415 | 55 918 499 | 58 307 847 |  |
-| 02 | Indemnisation des victimes d’actes | Prévision LFI 2009 |  |  | 47 718 048 | 47 718 048 | 47 718 048 |
-| + | de barbarie durant la seconde guerre mondiale | Consommation 2009 |  |  | 66 893 618 | 66 893 618 |  |
+| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2009 | 1 899 506 | 600 000 | 55 180 276 | 57 679 782 | 57 679 782 |
+| + |  | Consommation 2009 | 1 843 933 | 545 415 | 55 918 499 | 58 307 847 |  |
+| 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | Prévision LFI 2009 |  |  | 47 718 048 | 47 718 048 | 47 718 048 |
+| + |  | Consommation 2009 |  |  | 66 893 618 | 66 893 618 |  |
 | Total des CP prévus en LFI |  |  | 1 899 506 | 600 000 | 102 898 324 | 105 397 830 | 105 397 830 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+50 000 | \+20 798 418 |  | \+20 848 418 |  |
@@ -4922,10 +4921,10 @@ L’objectif prioritaire pour l’année 2009 a été de régler les dossiers av
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des orphelins de la | Prévision LFI 2008 | 2 590 000 | 289 910 | 89 599 225 | 92 479 135 | 92 479 135 |
-| + | déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Consommation 2008 | 2 000 650 | -4 458 268 | 88 208 673 |  | 85 751 055 |
-| 02 | Indemnisation des victimes d’actes | Prévision LFI 2008 |  |  | 49 300 468 | 49 300 468 | 49 300 468 |
-| + | de barbarie durant la seconde guerre mondiale | Consommation 2008 |  |  | 48 504 356 |  | 48 504 356 |
+| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2008 | 2 590 000 | 289 910 | 89 599 225 | 92 479 135 | 92 479 135 |
+| + |  | Consommation 2008 | 2 000 650 | -4 458 268 | 88 208 673 |  | 85 751 055 |
+| 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | Prévision LFI 2008 |  |  | 49 300 468 | 49 300 468 | 49 300 468 |
+| + |  | Consommation 2008 |  |  | 48 504 356 |  | 48 504 356 |
 | Total des AE prévues en LFI |  |  | 2 590 000 | 289 910 | 138 899 693 | 141 779 603 | 141 779 603 |
 | Total des AE consommées |  |  | 2 000 650 | -4 458 268 | 136 713 029 |  | 134 255 411 |
 <!-- /tableau -->
@@ -4937,10 +4936,10 @@ L’objectif prioritaire pour l’année 2009 a été de régler les dossiers av
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des orphelins de la | Prévision LFI 2008 | 2 590 000 | 289 910 | 94 317 225 | 97 197 135 | 97 197 135 |
-| + | déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Consommation 2008 | 2 000 650 | 187 619 | 88 208 673 |  | 90 396 942 |
-| 02 | Indemnisation des victimes d’actes | Prévision LFI 2008 |  |  | 49 300 468 | 49 300 468 | 49 300 468 |
-| + | de barbarie durant la seconde guerre mondiale | Consommation 2008 |  |  | 48 504 356 |  | 48 504 356 |
+| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2008 | 2 590 000 | 289 910 | 94 317 225 | 97 197 135 | 97 197 135 |
+| + |  | Consommation 2008 | 2 000 650 | 187 619 | 88 208 673 |  | 90 396 942 |
+| 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | Prévision LFI 2008 |  |  | 49 300 468 | 49 300 468 | 49 300 468 |
+| + |  | Consommation 2008 |  |  | 48 504 356 |  | 48 504 356 |
 | Total des CP prévus en LFI |  |  | 2 590 000 | 289 910 | 143 617 693 | 146 497 603 | 146 497 603 |
 | Total des CP consommés |  |  | 2 000 650 | 187 619 | 136 713 029 |  | 138 901 298 |
 <!-- /tableau -->
@@ -5187,10 +5186,10 @@ Le rythme de traitement des dossiers demeure soutenu depuis le début de la camp
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des orphelins de | Prévision LFI | 1 899 506 | 56 380 276 | 58 279 782 | 1 899 506 | 55 780 276 | 57 679 782 |
-| + | la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Consommation | 1 843 933 | 56 891 798 | 58 735 731 | 1 843 933 | 56 463 914 | 58 307 847 |
-| 02 | Indemnisation des victimes | Prévision LFI |  | 47 718 048 | 47 718 048 |  | 47 718 048 | 47 718 048 |
-| + | d’actes de barbarie durant la seconde guerre mondiale | Consommation |  | 66 893 618 | 66 893 618 |  | 66 893 618 | 66 893 618 |
+| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI | 1 899 506 | 56 380 276 | 58 279 782 | 1 899 506 | 55 780 276 | 57 679 782 |
+| + |  | Consommation | 1 843 933 | 56 891 798 | 58 735 731 | 1 843 933 | 56 463 914 | 58 307 847 |
+| 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | Prévision LFI |  | 47 718 048 | 47 718 048 |  | 47 718 048 | 47 718 048 |
+| + |  | Consommation |  | 66 893 618 | 66 893 618 |  | 66 893 618 | 66 893 618 |
 | Total des crédits prévus en LFI |  |  | 1 899 506 | 104 098 324 | 105 997 830 | 1 899 506 | 103 498 324 | 105 397 830 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+50 000 | \+20 768 419 | \+20 818 419 | \+50 000 | \+20 798 418 | \+20 848 418 |
 | Total des crédits ouverts |  |  | 1 949 506 | 124 866 743 | 126 816 249 | 1 949 506 | 124 296 742 | 126 246 248 |

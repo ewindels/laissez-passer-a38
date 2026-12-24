@@ -369,12 +369,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation |  | 9 848 730 |  | 11 619 472 |
 | › 17 Financement des agences régionales de santé (nouveau) | Prévision LFI y.c. FDC et ADP |  | 591 125 000 |  | 591 125 000 |
 | + | Consommation |  | 584 489 911 |  | 584 489 911 |
-| › 18 Personnels mettant en oeuvre les politiques sociales et de la santé | Prévision LFI y.c. FDC et ADP |  | 265 618 949 |  | 265 618 949 |
-| + (nouveau) | Consommation |  | 265 397 428 |  | 265 397 437 |
+| › 18 Personnels mettant en oeuvre les politiques sociales et de la santé (nouveau) | Prévision LFI y.c. FDC et ADP |  | 265 618 949 |  | 265 618 949 |
+| + | Consommation |  | 265 397 428 |  | 265 397 437 |
 | › 19 Personnels mettant en oeuvre les politiques du sport, de la jeunesse, de l’éducation populaire et de la vie associative (nouveau) | Prévision LFI y.c. FDC et ADP |  | 296 912 138 |  | 296 912 138 |
 | + | Consommation |  | 272 899 516 |  | 272 899 531 |
-| › 20 Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI y.c. FDC et ADP |  | 10 991 435 |  | 10 991 435 |
-| + (nouveau) | Consommation |  | 11 865 770 |  | 11 865 771 |
+| › 20 Personnels mettant en oeuvre les politiques pour les droits des femmes (nouveau) | Prévision LFI y.c. FDC et ADP |  | 10 991 435 |  | 10 991 435 |
+| + | Consommation |  | 11 865 770 |  | 11 865 771 |
 | › 21 Personnels mettant en œuvre les politiques de la ville, du logement et de l’hébergement (nouveau) | Prévision LFI y.c. FDC et ADP |  | 69 086 707 |  | 69 086 707 |
 | + | Consommation |  | 45 428 581 |  | 45 428 584 |
 | › 22 Personnels transversaux et de soutien (nouveau) | Prévision LFI y.c. FDC et ADP |  | 131 939 555 |  | 131 939 555 |
@@ -665,16 +665,16 @@ L’indicateur n° 2.1 permet de mesurer l’inscription à Pôle emploi des seu
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Revenu de solidarité active | Prévision LFI 2013 |  | 372 970 000 | 372 970 000 | 372 970 000 |
-| + | (nouveau) | Consommation 2013 |  | 370 110 760 | 370 110 760 |  |
-| 12 | Economie sociale et solidaire | Prévision LFI 2013 | 175 000 | 4 908 760 | 5 083 760 | 5 083 760 |
-| + | (nouveau) | Consommation 2013 | 292 066 | 3 992 058 | 4 284 124 |  |
+| 11 | Revenu de solidarité active (nouveau) | Prévision LFI 2013 |  | 372 970 000 | 372 970 000 | 372 970 000 |
+| + |  | Consommation 2013 |  | 370 110 760 | 370 110 760 |  |
+| 12 | Economie sociale et solidaire (nouveau) | Prévision LFI 2013 | 175 000 | 4 908 760 | 5 083 760 | 5 083 760 |
+| + |  | Consommation 2013 | 292 066 | 3 992 058 | 4 284 124 |  |
 | 13 | Autres expérimentations (nouveau) | Prévision LFI 2013 |  | 1 177 087 | 1 177 087 | 1 177 087 |
 | + |  | Consommation 2013 | -318 615 | -1 747 300 | -2 065 915 |  |
 | 14 | Aide alimentaire (nouveau) | Prévision LFI 2013 |  | 23 182 288 | 23 182 288 | 23 182 288 |
 | + |  | Consommation 2013 | 250 000 | 22 736 537 | 22 986 537 |  |
-| 15 | Qualification en travail social | Prévision LFI 2013 |  | 2 076 571 | 2 076 571 | 2 076 571 |
-| + | (nouveau) | Consommation 2013 | 98 783 | 1 779 865 | 1 878 648 |  |
+| 15 | Qualification en travail social (nouveau) | Prévision LFI 2013 |  | 2 076 571 | 2 076 571 | 2 076 571 |
+| + |  | Consommation 2013 | 98 783 | 1 779 865 | 1 878 648 |  |
 | Total des AE prévues en LFI |  |  | 175 000 | 404 314 706 | 404 489 706 | 404 489 706 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -3 028 922 |  | -3 028 922 |  |
@@ -689,16 +689,16 @@ L’indicateur n° 2.1 permet de mesurer l’inscription à Pôle emploi des seu
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Revenu de solidarité active | Prévision LFI 2013 |  | 372 970 000 | 372 970 000 | 372 970 000 |
-| + | (nouveau) | Consommation 2013 |  | 370 110 760 | 370 110 760 |  |
-| 12 | Economie sociale et solidaire | Prévision LFI 2013 | 175 000 | 4 908 760 | 5 083 760 | 5 083 760 |
-| + | (nouveau) | Consommation 2013 | 284 538 | 3 841 058 | 4 125 596 |  |
+| 11 | Revenu de solidarité active (nouveau) | Prévision LFI 2013 |  | 372 970 000 | 372 970 000 | 372 970 000 |
+| + |  | Consommation 2013 |  | 370 110 760 | 370 110 760 |  |
+| 12 | Economie sociale et solidaire (nouveau) | Prévision LFI 2013 | 175 000 | 4 908 760 | 5 083 760 | 5 083 760 |
+| + |  | Consommation 2013 | 284 538 | 3 841 058 | 4 125 596 |  |
 | 13 | Autres expérimentations (nouveau) | Prévision LFI 2013 |  | 1 177 087 | 1 177 087 | 1 177 087 |
 | + |  | Consommation 2013 | 170 032 | 882 200 | 1 052 232 |  |
 | 14 | Aide alimentaire (nouveau) | Prévision LFI 2013 |  | 23 182 288 | 23 182 288 | 23 182 288 |
 | + |  | Consommation 2013 | 250 000 | 22 736 537 | 22 986 537 |  |
-| 15 | Qualification en travail social | Prévision LFI 2013 |  | 2 076 571 | 2 076 571 | 2 076 571 |
-| + | (nouveau) | Consommation 2013 | 98 783 | 1 779 865 | 1 878 648 |  |
+| 15 | Qualification en travail social (nouveau) | Prévision LFI 2013 |  | 2 076 571 | 2 076 571 | 2 076 571 |
+| + |  | Consommation 2013 | 98 783 | 1 779 865 | 1 878 648 |  |
 | Total des CP prévus en LFI |  |  | 175 000 | 404 314 706 | 404 489 706 | 404 489 706 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -2 780 570 |  | -2 780 570 |  |
@@ -720,9 +720,8 @@ L’indicateur n° 2.1 permet de mesurer l’inscription à Pôle emploi des seu
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Revenu de solidarité active | Prévision LFI 2012 |  | 422 200 000 | 422 200 000 | 422 200 000 |
 | + |  | Consommation 2012 |  | 233 368 000 |  | 233 368 000 |
-| 02 | Expérimentation sociale et autres expériences en matière sociale et | Prévision LFI 2012 | 160 000 | 5 821 487 | 5 981 487 | 5 981 487 |
+| 02 | Expérimentation sociale et autres expériences en matière sociale et d’économie sociale | Prévision LFI 2012 | 160 000 | 5 821 487 | 5 981 487 | 5 981 487 |
 | + |  | Consommation 2012 | 431 456 | 4 916 856 |  | 5 348 312 |
-| + | d’économie sociale |  |  |  |  |  |
 | Total des AE prévues en LFI |  |  | 160 000 | 428 021 487 | 428 181 487 | 428 181 487 |
 | Total des AE consommées |  |  | 431 456 | 238 284 856 |  | 238 716 312 |
 <!-- /tableau -->
@@ -736,9 +735,8 @@ L’indicateur n° 2.1 permet de mesurer l’inscription à Pôle emploi des seu
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Revenu de solidarité active | Prévision LFI 2012 |  | 447 200 000 | 447 200 000 | 447 200 000 |
 | + |  | Consommation 2012 |  | 233 368 000 |  | 233 368 000 |
-| 02 | Expérimentation sociale et autres expériences en matière sociale et | Prévision LFI 2012 | 160 000 | 5 821 487 | 5 981 487 | 5 981 487 |
+| 02 | Expérimentation sociale et autres expériences en matière sociale et d’économie sociale | Prévision LFI 2012 | 160 000 | 5 821 487 | 5 981 487 | 5 981 487 |
 | + |  | Consommation 2012 | 328 670 | 5 150 253 |  | 5 478 923 |
-| + | d’économie sociale |  |  |  |  |  |
 | Total des CP prévus en LFI |  |  | 160 000 | 453 021 487 | 453 181 487 | 453 181 487 |
 | Total des CP consommés |  |  | 328 670 | 238 518 253 |  | 238 846 923 |
 <!-- /tableau -->
@@ -882,16 +880,16 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Revenu de solidarité active | Prévision LFI |  | 372 970 000 | 372 970 000 |  | 372 970 000 | 372 970 000 |
-| + | (nouveau) | Consommation |  | 370 110 760 | 370 110 760 |  | 370 110 760 | 370 110 760 |
-| 12 | Economie sociale et solidaire | Prévision LFI |  | 5 083 760 | 5 083 760 |  | 5 083 760 | 5 083 760 |
-| + | (nouveau) | Consommation |  | 4 284 124 | 4 284 124 |  | 4 125 596 | 4 125 596 |
-| 13 | Autres expérimentations | Prévision LFI |  | 1 177 087 | 1 177 087 |  | 1 177 087 | 1 177 087 |
-| + | (nouveau) | Consommation |  | -2 065 915 | -2 065 915 |  | 1 052 232 | 1 052 232 |
+| 11 | Revenu de solidarité active (nouveau) | Prévision LFI |  | 372 970 000 | 372 970 000 |  | 372 970 000 | 372 970 000 |
+| + |  | Consommation |  | 370 110 760 | 370 110 760 |  | 370 110 760 | 370 110 760 |
+| 12 | Economie sociale et solidaire (nouveau) | Prévision LFI |  | 5 083 760 | 5 083 760 |  | 5 083 760 | 5 083 760 |
+| + |  | Consommation |  | 4 284 124 | 4 284 124 |  | 4 125 596 | 4 125 596 |
+| 13 | Autres expérimentations (nouveau) | Prévision LFI |  | 1 177 087 | 1 177 087 |  | 1 177 087 | 1 177 087 |
+| + |  | Consommation |  | -2 065 915 | -2 065 915 |  | 1 052 232 | 1 052 232 |
 | 14 | Aide alimentaire (nouveau) | Prévision LFI |  | 23 182 288 | 23 182 288 |  | 23 182 288 | 23 182 288 |
 | + |  | Consommation |  | 22 986 537 | 22 986 537 |  | 22 986 537 | 22 986 537 |
-| 15 | Qualification en travail social | Prévision LFI |  | 2 076 571 | 2 076 571 |  | 2 076 571 | 2 076 571 |
-| + | (nouveau) | Consommation |  | 1 878 648 | 1 878 648 |  | 1 878 648 | 1 878 648 |
+| 15 | Qualification en travail social (nouveau) | Prévision LFI |  | 2 076 571 | 2 076 571 |  | 2 076 571 | 2 076 571 |
+| + |  | Consommation |  | 1 878 648 | 1 878 648 |  | 1 878 648 | 1 878 648 |
 | Total des crédits prévus en LFI |  |  |  | 404 489 706 | 404 489 706 |  | 404 489 706 | 404 489 706 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -3 028 922 | -3 028 922 | 0 | -2 780 570 | -2 780 570 |
 | Total des crédits ouverts |  |  | 0 | 401 460 784 | 401 460 784 | 0 | 401 709 136 | 401 709 136 |
@@ -2109,12 +2107,12 @@ II - S’agissant de l’indicateur 3.2 relatif au coût moyen par département 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI 2013 |  | 15 304 444 | 15 304 444 | 15 304 444 |
-| + | dans leur rôle de parents | Consommation 2013 | 289 646 | 13 452 944 | 13 742 590 |  |
-| 02 | Soutien en faveur des familles | Prévision LFI 2013 |  | 70 000 | 70 000 | 70 000 |
-| + | monoparentales | Consommation 2013 |  | 64 000 | 64 000 |  |
-| 03 | Protection des enfants et des | Prévision LFI 2013 | 3 159 206 | 226 943 672 | 230 102 878 | 230 102 878 |
-| + | familles | Consommation 2013 | 5 747 600 | 225 728 270 | 231 475 870 |  |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI 2013 |  | 15 304 444 | 15 304 444 | 15 304 444 |
+| + |  | Consommation 2013 | 289 646 | 13 452 944 | 13 742 590 |  |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI 2013 |  | 70 000 | 70 000 | 70 000 |
+| + |  | Consommation 2013 |  | 64 000 | 64 000 |  |
+| 03 | Protection des enfants et des familles | Prévision LFI 2013 | 3 159 206 | 226 943 672 | 230 102 878 | 230 102 878 |
+| + |  | Consommation 2013 | 5 747 600 | 225 728 270 | 231 475 870 |  |
 | Total des AE prévues en LFI |  |  | 3 159 206 | 242 318 116 | 245 477 322 | 245 477 322 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+271 430 |  | \+271 430 |  |
@@ -2129,12 +2127,12 @@ II - S’agissant de l’indicateur 3.2 relatif au coût moyen par département 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI 2013 |  | 15 304 444 | 15 304 444 | 15 304 444 |
-| + | dans leur rôle de parents | Consommation 2013 | 289 083 | 13 444 439 | 13 733 522 |  |
-| 02 | Soutien en faveur des familles | Prévision LFI 2013 |  | 70 000 | 70 000 | 70 000 |
-| + | monoparentales | Consommation 2013 |  | 64 000 | 64 000 |  |
-| 03 | Protection des enfants et des | Prévision LFI 2013 | 3 159 206 | 226 943 672 | 230 102 878 | 230 102 878 |
-| + | familles | Consommation 2013 | 5 747 600 | 225 722 003 | 231 469 603 |  |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI 2013 |  | 15 304 444 | 15 304 444 | 15 304 444 |
+| + |  | Consommation 2013 | 289 083 | 13 444 439 | 13 733 522 |  |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI 2013 |  | 70 000 | 70 000 | 70 000 |
+| + |  | Consommation 2013 |  | 64 000 | 64 000 |  |
+| 03 | Protection des enfants et des familles | Prévision LFI 2013 | 3 159 206 | 226 943 672 | 230 102 878 | 230 102 878 |
+| + |  | Consommation 2013 | 5 747 600 | 225 722 003 | 231 469 603 |  |
 | Total des CP prévus en LFI |  |  | 3 159 206 | 242 318 116 | 245 477 322 | 245 477 322 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+271 430 |  | \+271 430 |  |
@@ -2154,12 +2152,12 @@ II - S’agissant de l’indicateur 3.2 relatif au coût moyen par département 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI 2012 |  | 10 838 250 | 10 838 250 | 10 838 250 |
-| + | dans leur rôle de parents | Consommation 2012 | 327 082 | 10 659 099 |  | 10 986 181 |
-| 02 | Soutien en faveur des familles | Prévision LFI 2012 |  | 7 700 | 7 700 | 7 700 |
-| + | monoparentales | Consommation 2012 |  | 7 700 |  | 7 700 |
-| 03 | Protection des enfants et des | Prévision LFI 2012 | 2 789 609 | 220 251 233 | 223 040 842 | 223 040 842 |
-| + | familles | Consommation 2012 | 4 604 298 | 220 003 502 |  | 224 607 800 |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI 2012 |  | 10 838 250 | 10 838 250 | 10 838 250 |
+| + |  | Consommation 2012 | 327 082 | 10 659 099 |  | 10 986 181 |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI 2012 |  | 7 700 | 7 700 | 7 700 |
+| + |  | Consommation 2012 |  | 7 700 |  | 7 700 |
+| 03 | Protection des enfants et des familles | Prévision LFI 2012 | 2 789 609 | 220 251 233 | 223 040 842 | 223 040 842 |
+| + |  | Consommation 2012 | 4 604 298 | 220 003 502 |  | 224 607 800 |
 | Total des AE prévues en LFI |  |  | 2 789 609 | 231 097 183 | 233 886 792 | 233 886 792 |
 | Total des AE consommées |  |  | 4 931 380 | 230 670 301 |  | 235 601 681 |
 <!-- /tableau -->
@@ -2171,12 +2169,12 @@ II - S’agissant de l’indicateur 3.2 relatif au coût moyen par département 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI 2012 |  | 10 838 250 | 10 838 250 | 10 838 250 |
-| + | dans leur rôle de parents | Consommation 2012 | 328 482 | 10 691 098 |  | 11 019 580 |
-| 02 | Soutien en faveur des familles | Prévision LFI 2012 |  | 7 700 | 7 700 | 7 700 |
-| + | monoparentales | Consommation 2012 |  | 7 700 |  | 7 700 |
-| 03 | Protection des enfants et des | Prévision LFI 2012 | 2 789 609 | 220 251 233 | 223 040 842 | 223 040 842 |
-| + | familles | Consommation 2012 | 4 606 724 | 220 040 329 |  | 224 647 053 |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI 2012 |  | 10 838 250 | 10 838 250 | 10 838 250 |
+| + |  | Consommation 2012 | 328 482 | 10 691 098 |  | 11 019 580 |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI 2012 |  | 7 700 | 7 700 | 7 700 |
+| + |  | Consommation 2012 |  | 7 700 |  | 7 700 |
+| 03 | Protection des enfants et des familles | Prévision LFI 2012 | 2 789 609 | 220 251 233 | 223 040 842 | 223 040 842 |
+| + |  | Consommation 2012 | 4 606 724 | 220 040 329 |  | 224 647 053 |
 | Total des CP prévus en LFI |  |  | 2 789 609 | 231 097 183 | 233 886 792 | 233 886 792 |
 | Total des CP consommés |  |  | 4 935 206 | 230 739 127 |  | 235 674 333 |
 <!-- /tableau -->
@@ -2413,12 +2411,12 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI |  | 15 304 444 | 15 304 444 |  | 15 304 444 | 15 304 444 |
-| + | dans leur rôle de parents | Consommation |  | 13 742 590 | 13 742 590 |  | 13 733 522 | 13 733 522 |
-| 02 | Soutien en faveur des familles | Prévision LFI |  | 70 000 | 70 000 |  | 70 000 | 70 000 |
-| + | monoparentales | Consommation |  | 64 000 | 64 000 |  | 64 000 | 64 000 |
-| 03 | Protection des enfants et des | Prévision LFI |  | 230 102 878 | 230 102 878 |  | 230 102 878 | 230 102 878 |
-| + | familles | Consommation |  | 231 475 870 | 231 475 870 |  | 231 469 603 | 231 469 603 |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI |  | 15 304 444 | 15 304 444 |  | 15 304 444 | 15 304 444 |
+| + |  | Consommation |  | 13 742 590 | 13 742 590 |  | 13 733 522 | 13 733 522 |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI |  | 70 000 | 70 000 |  | 70 000 | 70 000 |
+| + |  | Consommation |  | 64 000 | 64 000 |  | 64 000 | 64 000 |
+| 03 | Protection des enfants et des familles | Prévision LFI |  | 230 102 878 | 230 102 878 |  | 230 102 878 | 230 102 878 |
+| + |  | Consommation |  | 231 475 870 | 231 475 870 |  | 231 469 603 | 231 469 603 |
 | Total des crédits prévus en LFI |  |  |  | 245 477 322 | 245 477 322 |  | 245 477 322 | 245 477 322 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+271 430 | \+271 430 | 0 | \+271 430 | \+271 430 |
 | Total des crédits ouverts |  |  | 0 | 245 748 752 | 245 748 752 | 0 | 245 748 752 | 245 748 752 |
@@ -3381,9 +3379,8 @@ Le tableau ci-dessous détaille la moyenne mensuelle des taux de réponse en 201
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI 2013 |  | 63 275 783 | 63 275 783 | 63 275 783 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI 2013 |  | 63 275 783 | 63 275 783 | 63 275 783 |
 | + |  | Consommation 2013 | 1 511 819 | 63 999 310 | 65 511 129 |  |
-| + | handicapées |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI 2013 |  | 2 678 737 285 | 2 678 737 285 | 2 678 737 285 |
 | + |  | Consommation 2013 | 1 095 000 | 2 687 480 285 | 2 688 575 285 |  |
 | 03 | Ressources d’existence | Prévision LFI 2013 |  | 8 404 845 274 | 8 404 845 274 | 8 404 845 274 |
@@ -3408,9 +3405,8 @@ Le tableau ci-dessous détaille la moyenne mensuelle des taux de réponse en 201
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI 2013 |  | 63 275 783 | 63 275 783 | 63 275 783 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI 2013 |  | 63 275 783 | 63 275 783 | 63 275 783 |
 | + |  | Consommation 2013 | 1 521 126 | 63 999 310 | 65 520 436 |  |
-| + | handicapées |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI 2013 |  | 2 678 737 285 | 2 678 737 285 | 2 678 737 285 |
 | + |  | Consommation 2013 | 1 095 000 | 2 687 480 285 | 2 688 575 285 |  |
 | 03 | Ressources d’existence | Prévision LFI 2013 |  | 8 404 845 274 | 8 404 845 274 | 8 404 845 274 |
@@ -3440,9 +3436,8 @@ Le tableau ci-dessous détaille la moyenne mensuelle des taux de réponse en 201
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI 2012 |  | 57 120 769 | 57 120 769 | 57 120 769 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI 2012 |  | 57 120 769 | 57 120 769 | 57 120 769 |
 | + |  | Consommation 2012 | 1 862 394 | 59 822 105 |  | 61 684 499 |
-| + | handicapées |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI 2012 |  | 2 632 008 200 | 2 632 008 200 | 2 632 008 200 |
 | + |  | Consommation 2012 | 1 095 000 | 2 625 446 500 |  | 2 626 541 500 |
 | 03 | Ressources d’existence | Prévision LFI 2012 |  | 7 770 101 500 | 7 770 101 500 | 7 770 101 500 |
@@ -3464,9 +3459,8 @@ Le tableau ci-dessous détaille la moyenne mensuelle des taux de réponse en 201
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI 2012 |  | 57 120 769 | 57 120 769 | 57 120 769 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI 2012 |  | 57 120 769 | 57 120 769 | 57 120 769 |
 | + |  | Consommation 2012 | 1 853 088 | 61 041 045 |  | 62 894 133 |
-| + | handicapées |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI 2012 |  | 2 630 308 200 | 2 630 308 200 | 2 630 308 200 |
 | + |  | Consommation 2012 | 1 095 000 | 2 625 529 108 |  | 2 626 624 108 |
 | 03 | Ressources d’existence | Prévision LFI 2012 |  | 7 770 101 500 | 7 770 101 500 | 7 770 101 500 |
@@ -3830,9 +3824,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (7)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI |  | 63 275 783 | 63 275 783 |  | 63 275 783 | 63 275 783 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI |  | 63 275 783 | 63 275 783 |  | 63 275 783 | 63 275 783 |
 | + |  | Consommation |  | 65 511 129 | 65 511 129 |  | 65 520 436 | 65 520 436 |
-| + | handicapées |  |  |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI |  | 2 678 737 285 | 2 678 737 285 |  | 2 678 737 285 | 2 678 737 285 |
 | + |  | Consommation |  | 2 688 575 285 | 2 688 575 285 |  | 2 688 575 285 | 2 688 575 285 |
 | 03 | Ressources d’existence | Prévision LFI |  | 8 404 845 274 | 8 404 845 274 |  | 8 404 845 274 | 8 404 845 274 |
@@ -4915,14 +4908,14 @@ L’objectif fixé aux opérateurs est de renforcer le service offert aux usager
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Egalité entre les femmes et les | Prévision LFI 2013 |  | 1 893 858 | 1 893 858 | 1 893 858 |
-| + | hommes dans la vie professionnelle, économique, politique et sociale | Consommation 2013 | 217 735 | 2 034 302 | 2 252 037 |  |
-| 12 | Promotion des droits, prévention et | Prévision LFI 2013 |  | 14 672 739 | 14 672 739 | 14 672 739 |
-| + | lutte contre les violences sexistes | Consommation 2013 | 1 815 422 | 14 248 776 | 16 064 198 |  |
-| 13 | Soutien du programme égalité | Prévision LFI 2013 | 577 381 |  | 577 381 | 577 381 |
-| + | entre les hommes et les femmes | Consommation 2013 | 374 912 | 7 523 | 382 435 |  |
-| 14 | Actions de soutien, | Prévision LFI 2013 |  | 6 317 500 | 6 317 500 | 6 317 500 |
-| + | d’expérimentation en faveur de l’égalité entre les femmes et les hommes (nouveau) | Consommation 2013 | 1 086 705 | 3 493 824 | 4 580 529 |  |
+| 11 | Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale | Prévision LFI 2013 |  | 1 893 858 | 1 893 858 | 1 893 858 |
+| + |  | Consommation 2013 | 217 735 | 2 034 302 | 2 252 037 |  |
+| 12 | Promotion des droits, prévention et lutte contre les violences sexistes | Prévision LFI 2013 |  | 14 672 739 | 14 672 739 | 14 672 739 |
+| + |  | Consommation 2013 | 1 815 422 | 14 248 776 | 16 064 198 |  |
+| 13 | Soutien du programme égalité entre les hommes et les femmes | Prévision LFI 2013 | 577 381 |  | 577 381 | 577 381 |
+| + |  | Consommation 2013 | 374 912 | 7 523 | 382 435 |  |
+| 14 | Actions de soutien, d’expérimentation en faveur de l’égalité entre les femmes et les hommes (nouveau) | Prévision LFI 2013 |  | 6 317 500 | 6 317 500 | 6 317 500 |
+| + |  | Consommation 2013 | 1 086 705 | 3 493 824 | 4 580 529 |  |
 | Total des AE prévues en LFI |  |  | 577 381 | 22 884 097 | 23 461 478 | 23 461 478 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+102 252 |  | \+102 252 |  |
@@ -4937,14 +4930,14 @@ L’objectif fixé aux opérateurs est de renforcer le service offert aux usager
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Egalité entre les femmes et les | Prévision LFI 2013 |  | 1 893 858 | 1 893 858 | 1 893 858 |
-| + | hommes dans la vie professionnelle, économique, politique et sociale | Consommation 2013 | 217 735 | 2 035 805 | 2 253 540 |  |
-| 12 | Promotion des droits, prévention et | Prévision LFI 2013 |  | 14 672 739 | 14 672 739 | 14 672 739 |
-| + | lutte contre les violences sexistes | Consommation 2013 | 1 815 422 | 14 246 727 | 16 062 149 |  |
-| 13 | Soutien du programme égalité | Prévision LFI 2013 | 577 381 |  | 577 381 | 577 381 |
-| + | entre les hommes et les femmes | Consommation 2013 | 503 401 | 7 596 | 510 997 |  |
-| 14 | Actions de soutien, | Prévision LFI 2013 |  | 6 317 500 | 6 317 500 | 6 317 500 |
-| + | d’expérimentation en faveur de l’égalité entre les femmes et les hommes (nouveau) | Consommation 2013 | 1 023 068 | 3 337 217 | 4 360 285 |  |
+| 11 | Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale | Prévision LFI 2013 |  | 1 893 858 | 1 893 858 | 1 893 858 |
+| + |  | Consommation 2013 | 217 735 | 2 035 805 | 2 253 540 |  |
+| 12 | Promotion des droits, prévention et lutte contre les violences sexistes | Prévision LFI 2013 |  | 14 672 739 | 14 672 739 | 14 672 739 |
+| + |  | Consommation 2013 | 1 815 422 | 14 246 727 | 16 062 149 |  |
+| 13 | Soutien du programme égalité entre les hommes et les femmes | Prévision LFI 2013 | 577 381 |  | 577 381 | 577 381 |
+| + |  | Consommation 2013 | 503 401 | 7 596 | 510 997 |  |
+| 14 | Actions de soutien, d’expérimentation en faveur de l’égalité entre les femmes et les hommes (nouveau) | Prévision LFI 2013 |  | 6 317 500 | 6 317 500 | 6 317 500 |
+| + |  | Consommation 2013 | 1 023 068 | 3 337 217 | 4 360 285 |  |
 | Total des CP prévus en LFI |  |  | 577 381 | 22 884 097 | 23 461 478 | 23 461 478 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+118 210 |  | \+118 210 |  |
@@ -4964,12 +4957,12 @@ L’objectif fixé aux opérateurs est de renforcer le service offert aux usager
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Egalité entre les femmes et les | Prévision LFI 2012 |  | 5 089 500 | 5 089 500 | 5 089 500 |
-| + | hommes dans la vie professionnelle, économique, politique et sociale | Consommation 2012 | 619 576 | 3 716 369 |  | 4 335 945 |
-| 12 | Promotion des droits, prévention et | Prévision LFI 2012 |  | 14 517 503 | 14 517 503 | 14 517 503 |
-| + | lutte contre les violences sexistes | Consommation 2012 | 1 880 129 | 12 740 036 |  | 14 620 165 |
-| 13 | Soutien du programme égalité | Prévision LFI 2012 | 657 378 |  | 657 378 | 657 378 |
-| + | entre les hommes et les femmes | Consommation 2012 | 557 331 | 28 604 |  | 585 935 |
+| 11 | Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale | Prévision LFI 2012 |  | 5 089 500 | 5 089 500 | 5 089 500 |
+| + |  | Consommation 2012 | 619 576 | 3 716 369 |  | 4 335 945 |
+| 12 | Promotion des droits, prévention et lutte contre les violences sexistes | Prévision LFI 2012 |  | 14 517 503 | 14 517 503 | 14 517 503 |
+| + |  | Consommation 2012 | 1 880 129 | 12 740 036 |  | 14 620 165 |
+| 13 | Soutien du programme égalité entre les hommes et les femmes | Prévision LFI 2012 | 657 378 |  | 657 378 | 657 378 |
+| + |  | Consommation 2012 | 557 331 | 28 604 |  | 585 935 |
 | Total des AE prévues en LFI |  |  | 657 378 | 19 607 003 | 20 264 381 | 20 264 381 |
 | Total des AE consommées |  |  | 3 057 036 | 16 485 009 |  | 19 542 045 |
 <!-- /tableau -->
@@ -4981,12 +4974,12 @@ L’objectif fixé aux opérateurs est de renforcer le service offert aux usager
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Egalité entre les femmes et les | Prévision LFI 2012 |  | 5 089 500 | 5 089 500 | 5 089 500 |
-| + | hommes dans la vie professionnelle, économique, politique et sociale | Consommation 2012 | 635 526 | 3 718 672 |  | 4 354 198 |
-| 12 | Promotion des droits, prévention et | Prévision LFI 2012 |  | 14 517 503 | 14 517 503 | 14 517 503 |
-| + | lutte contre les violences sexistes | Consommation 2012 | 1 915 229 | 12 735 540 |  | 14 650 769 |
-| 13 | Soutien du programme égalité | Prévision LFI 2012 | 657 378 |  | 657 378 | 657 378 |
-| + | entre les hommes et les femmes | Consommation 2012 | 691 345 | 28 531 |  | 719 876 |
+| 11 | Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale | Prévision LFI 2012 |  | 5 089 500 | 5 089 500 | 5 089 500 |
+| + |  | Consommation 2012 | 635 526 | 3 718 672 |  | 4 354 198 |
+| 12 | Promotion des droits, prévention et lutte contre les violences sexistes | Prévision LFI 2012 |  | 14 517 503 | 14 517 503 | 14 517 503 |
+| + |  | Consommation 2012 | 1 915 229 | 12 735 540 |  | 14 650 769 |
+| 13 | Soutien du programme égalité entre les hommes et les femmes | Prévision LFI 2012 | 657 378 |  | 657 378 | 657 378 |
+| + |  | Consommation 2012 | 691 345 | 28 531 |  | 719 876 |
 | Total des CP prévus en LFI |  |  | 657 378 | 19 607 003 | 20 264 381 | 20 264 381 |
 | Total des CP consommés |  |  | 3 242 100 | 16 482 743 |  | 19 724 843 |
 <!-- /tableau -->
@@ -5158,14 +5151,14 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Egalité entre les femmes et les | Prévision LFI |  | 1 893 858 | 1 893 858 |  | 1 893 858 | 1 893 858 |
-| + | hommes dans la vie professionnelle, économique, politique et sociale | Consommation |  | 2 252 037 | 2 252 037 |  | 2 253 540 | 2 253 540 |
-| 12 | Promotion des droits, | Prévision LFI |  | 14 672 739 | 14 672 739 |  | 14 672 739 | 14 672 739 |
-| + | prévention et lutte contre les violences sexistes | Consommation |  | 16 064 198 | 16 064 198 |  | 16 062 149 | 16 062 149 |
-| 13 | Soutien du programme égalité | Prévision LFI |  | 577 381 | 577 381 |  | 577 381 | 577 381 |
-| + | entre les hommes et les femmes | Consommation |  | 382 435 | 382 435 |  | 510 997 | 510 997 |
-| 14 | Actions de soutien, | Prévision LFI |  | 6 317 500 | 6 317 500 |  | 6 317 500 | 6 317 500 |
-| + | d’expérimentation en faveur de l’égalité entre les femmes et les hommes (nouveau) | Consommation |  | 4 580 529 | 4 580 529 |  | 4 360 285 | 4 360 285 |
+| 11 | Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale | Prévision LFI |  | 1 893 858 | 1 893 858 |  | 1 893 858 | 1 893 858 |
+| + |  | Consommation |  | 2 252 037 | 2 252 037 |  | 2 253 540 | 2 253 540 |
+| 12 | Promotion des droits, prévention et lutte contre les violences sexistes | Prévision LFI |  | 14 672 739 | 14 672 739 |  | 14 672 739 | 14 672 739 |
+| + |  | Consommation |  | 16 064 198 | 16 064 198 |  | 16 062 149 | 16 062 149 |
+| 13 | Soutien du programme égalité entre les hommes et les femmes | Prévision LFI |  | 577 381 | 577 381 |  | 577 381 | 577 381 |
+| + |  | Consommation |  | 382 435 | 382 435 |  | 510 997 | 510 997 |
+| 14 | Actions de soutien, d’expérimentation en faveur de l’égalité entre les femmes et les hommes (nouveau) | Prévision LFI |  | 6 317 500 | 6 317 500 |  | 6 317 500 | 6 317 500 |
+| + |  | Consommation |  | 4 580 529 | 4 580 529 |  | 4 360 285 | 4 360 285 |
 | Total des crédits prévus en LFI |  |  |  | 23 461 478 | 23 461 478 |  | 23 461 478 | 23 461 478 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+102 252 | \+102 252 | 0 | \+118 210 | \+118 210 |
 | Total des crédits ouverts |  |  | 0 | 23 563 730 | 23 563 730 | 0 | 23 579 688 | 23 579 688 |
@@ -6105,38 +6098,34 @@ Cet objectif porte sur l’évaluation de la maturité de la gestion des risques
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 | Fonctionnement des services | Prévision LFI 2013 |  | 23 029 874 |  |  | 23 029 874 | 23 029 874 |
-| + | (nouveau) | Consommation 2013 | 3 550 | 23 037 031 | 505 313 | 474 900 | 24 020 794 |  |
+| 10 | Fonctionnement des services (nouveau) | Prévision LFI 2013 |  | 23 029 874 |  |  | 23 029 874 | 23 029 874 |
+| + |  | Consommation 2013 | 3 550 | 23 037 031 | 505 313 | 474 900 | 24 020 794 |  |
 | 11 | Systèmes d’information (nouveau) | Prévision LFI 2013 |  | 28 743 290 |  |  | 28 743 290 | 28 743 290 |
 | + |  | Consommation 2013 |  | 26 662 154 | 1 347 683 |  | 28 009 837 |  |
 | 12 | Affaires immobilières (nouveau) | Prévision LFI 2013 |  | 85 720 000 |  |  | 85 720 000 | 85 720 000 |
 | + |  | Consommation 2013 |  | 65 535 651 | 2 560 381 |  | 68 096 032 |  |
-| 13 | Certification des formations | Prévision LFI 2013 |  |  |  | 7 800 000 | 7 800 000 | 7 800 000 |
-| + | (nouveau) | Consommation 2013 |  | 1 843 255 |  | 8 492 717 | 10 335 972 |  |
+| 13 | Certification des formations (nouveau) | Prévision LFI 2013 |  |  |  | 7 800 000 | 7 800 000 | 7 800 000 |
+| + |  | Consommation 2013 |  | 1 843 255 |  | 8 492 717 | 10 335 972 |  |
 | 14 | Communication (nouveau) | Prévision LFI 2013 |  | 7 450 879 |  |  | 7 450 879 | 7 450 879 |
 | + |  | Consommation 2013 |  | 6 740 821 |  | 4 850 | 6 745 671 |  |
 | 15 | Affaires européennes et internationales (nouveau) | Prévision LFI 2013 |  | 4 182 693 |  | 3 070 000 | 7 252 693 | 7 252 693 |
 | + |  | Consommation 2013 |  | 3 717 666 |  | 2 951 100 | 6 668 766 |  |
-| 16 | Statistiques, études et recherche | Prévision LFI 2013 |  | 9 018 054 |  | 2 100 000 | 11 118 054 | 11 118 054 |
-| + | (nouveau) | Consommation 2013 |  | 7 119 637 |  | 2 729 093 | 9 848 730 |  |
+| 16 | Statistiques, études et recherche (nouveau) | Prévision LFI 2013 |  | 9 018 054 |  | 2 100 000 | 11 118 054 | 11 118 054 |
+| + |  | Consommation 2013 |  | 7 119 637 |  | 2 729 093 | 9 848 730 |  |
 | 17 | Financement des agences régionales de santé (nouveau) | Prévision LFI 2013 |  | 591 125 000 |  |  | 591 125 000 | 591 125 000 |
 | + |  | Consommation 2013 |  | 584 489 911 |  |  | 584 489 911 |  |
-| 18 | Personnels mettant en oeuvre les politiques sociales et de la santé | Prévision LFI 2013 | 265 093 949 |  |  | 525 000 | 265 618 949 | 265 618 949 |
+| 18 | Personnels mettant en oeuvre les politiques sociales et de la santé (nouveau) | Prévision LFI 2013 | 265 093 949 |  |  | 525 000 | 265 618 949 | 265 618 949 |
 | + |  | Consommation 2013 | 265 394 535 | 1 606 |  | 1 287 | 265 397 428 |  |
-| + | (nouveau) |  |  |  |  |  |  |  |
-| 19 | Personnels mettant en oeuvre les politiques du sport, de la jeunesse, | Prévision LFI 2013 | 296 892 138 |  |  | 20 000 | 296 912 138 | 296 912 138 |
+| 19 | Personnels mettant en oeuvre les politiques du sport, de la jeunesse, de l’éducation populaire et de la vie associative (nouveau) | Prévision LFI 2013 | 296 892 138 |  |  | 20 000 | 296 912 138 | 296 912 138 |
 | + |  | Consommation 2013 | 272 894 941 | 2 540 |  | 2 035 | 272 899 516 |  |
-| + | de l’éducation populaire et de la vie associative (nouveau) |  |  |  |  |  |  |  |
-| 20 | Personnels mettant en oeuvre les politiques pour les droits des | Prévision LFI 2013 | 10 887 975 |  |  | 103 460 | 10 991 435 | 10 991 435 |
+| 20 | Personnels mettant en oeuvre les politiques pour les droits des femmes (nouveau) | Prévision LFI 2013 | 10 887 975 |  |  | 103 460 | 10 991 435 | 10 991 435 |
 | + |  | Consommation 2013 | 11 865 546 | 124 |  | 100 | 11 865 770 |  |
-| + | femmes (nouveau) |  |  |  |  |  |  |  |
-| 21 | Personnels mettant en œuvre les politiques de la ville, du logement | Prévision LFI 2013 | 69 085 707 |  |  | 1 000 | 69 086 707 | 69 086 707 |
+| 21 | Personnels mettant en œuvre les politiques de la ville, du logement et de l’hébergement (nouveau) | Prévision LFI 2013 | 69 085 707 |  |  | 1 000 | 69 086 707 | 69 086 707 |
 | + |  | Consommation 2013 | 45 427 702 | 488 |  | 391 | 45 428 581 |  |
-| + | et de l’hébergement (nouveau) |  |  |  |  |  |  |  |
 | 22 | Personnels transversaux et de soutien (nouveau) | Prévision LFI 2013 | 131 939 555 |  |  |  | 131 939 555 | 131 939 555 |
 | + |  | Consommation 2013 | 129 441 081 | 795 |  | 637 | 129 442 513 |  |
-| 23 | Autres dépenses de personnel | Prévision LFI 2013 |  | 21 142 500 |  |  | 21 142 500 | 21 142 500 |
-| + | (nouveau) | Consommation 2013 | -5 442 | 23 434 486 |  | 134 493 | 23 563 537 |  |
+| 23 | Autres dépenses de personnel (nouveau) | Prévision LFI 2013 |  | 21 142 500 |  |  | 21 142 500 | 21 142 500 |
+| + |  | Consommation 2013 | -5 442 | 23 434 486 |  | 134 493 | 23 563 537 |  |
 | Total des AE prévues en LFI |  |  | 773 899 324 | 770 412 290 |  | 13 619 460 | 1 557 931 074 | 1 557 931 074 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+1 377 165 |  | \+1 377 165 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -39 064 631 |  | -12 185 808 |  | -51 250 439 |  |
@@ -6154,38 +6143,34 @@ Cet objectif porte sur l’évaluation de la maturité de la gestion des risques
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 | Fonctionnement des services | Prévision LFI 2013 |  | 23 076 444 |  |  | 23 076 444 | 23 076 444 |
-| + | (nouveau) | Consommation 2013 | 3 550 | 25 138 354 | 658 853 | 474 900 | 26 275 657 |  |
+| 10 | Fonctionnement des services (nouveau) | Prévision LFI 2013 |  | 23 076 444 |  |  | 23 076 444 | 23 076 444 |
+| + |  | Consommation 2013 | 3 550 | 25 138 354 | 658 853 | 474 900 | 26 275 657 |  |
 | 11 | Systèmes d’information (nouveau) | Prévision LFI 2013 |  | 26 043 290 |  |  | 26 043 290 | 26 043 290 |
 | + |  | Consommation 2013 |  | 22 783 490 | 1 174 668 |  | 23 958 158 |  |
 | 12 | Affaires immobilières (nouveau) | Prévision LFI 2013 |  | 78 220 000 | 13 000 000 |  | 91 220 000 | 91 220 000 |
 | + |  | Consommation 2013 |  | 67 182 181 | 21 081 721 |  | 88 263 902 |  |
-| 13 | Certification des formations | Prévision LFI 2013 |  |  |  | 7 800 000 | 7 800 000 | 7 800 000 |
-| + | (nouveau) | Consommation 2013 |  | 1 856 575 |  | 8 492 717 | 10 349 292 |  |
+| 13 | Certification des formations (nouveau) | Prévision LFI 2013 |  |  |  | 7 800 000 | 7 800 000 | 7 800 000 |
+| + |  | Consommation 2013 |  | 1 856 575 |  | 8 492 717 | 10 349 292 |  |
 | 14 | Communication (nouveau) | Prévision LFI 2013 |  | 7 450 879 |  |  | 7 450 879 | 7 450 879 |
 | + |  | Consommation 2013 |  | 6 670 296 |  | 4 850 | 6 675 146 |  |
 | 15 | Affaires européennes et internationales (nouveau) | Prévision LFI 2013 |  | 4 182 693 |  | 3 070 000 | 7 252 693 | 7 252 693 |
 | + |  | Consommation 2013 |  | 3 725 536 |  | 2 951 100 | 6 676 636 |  |
-| 16 | Statistiques, études et recherche | Prévision LFI 2013 |  | 9 018 054 |  | 2 100 000 | 11 118 054 | 11 118 054 |
-| + | (nouveau) | Consommation 2013 |  | 9 340 560 |  | 2 278 912 | 11 619 472 |  |
+| 16 | Statistiques, études et recherche (nouveau) | Prévision LFI 2013 |  | 9 018 054 |  | 2 100 000 | 11 118 054 | 11 118 054 |
+| + |  | Consommation 2013 |  | 9 340 560 |  | 2 278 912 | 11 619 472 |  |
 | 17 | Financement des agences régionales de santé (nouveau) | Prévision LFI 2013 |  | 591 125 000 |  |  | 591 125 000 | 591 125 000 |
 | + |  | Consommation 2013 |  | 584 489 911 |  |  | 584 489 911 |  |
-| 18 | Personnels mettant en oeuvre les politiques sociales et de la santé | Prévision LFI 2013 | 265 093 949 |  |  | 525 000 | 265 618 949 | 265 618 949 |
+| 18 | Personnels mettant en oeuvre les politiques sociales et de la santé (nouveau) | Prévision LFI 2013 | 265 093 949 |  |  | 525 000 | 265 618 949 | 265 618 949 |
 | + |  | Consommation 2013 | 265 394 535 | 1 615 |  | 1 287 | 265 397 437 |  |
-| + | (nouveau) |  |  |  |  |  |  |  |
-| 19 | Personnels mettant en oeuvre les politiques du sport, de la jeunesse, | Prévision LFI 2013 | 296 892 138 |  |  | 20 000 | 296 912 138 | 296 912 138 |
+| 19 | Personnels mettant en oeuvre les politiques du sport, de la jeunesse, de l’éducation populaire et de la vie associative (nouveau) | Prévision LFI 2013 | 296 892 138 |  |  | 20 000 | 296 912 138 | 296 912 138 |
 | + |  | Consommation 2013 | 272 894 941 | 2 555 |  | 2 035 | 272 899 531 |  |
-| + | de l’éducation populaire et de la vie associative (nouveau) |  |  |  |  |  |  |  |
-| 20 | Personnels mettant en oeuvre les politiques pour les droits des | Prévision LFI 2013 | 10 887 975 |  |  | 103 460 | 10 991 435 | 10 991 435 |
+| 20 | Personnels mettant en oeuvre les politiques pour les droits des femmes (nouveau) | Prévision LFI 2013 | 10 887 975 |  |  | 103 460 | 10 991 435 | 10 991 435 |
 | + |  | Consommation 2013 | 11 865 546 | 125 |  | 100 | 11 865 771 |  |
-| + | femmes (nouveau) |  |  |  |  |  |  |  |
-| 21 | Personnels mettant en œuvre les politiques de la ville, du logement | Prévision LFI 2013 | 69 085 707 |  |  | 1 000 | 69 086 707 | 69 086 707 |
+| 21 | Personnels mettant en œuvre les politiques de la ville, du logement et de l’hébergement (nouveau) | Prévision LFI 2013 | 69 085 707 |  |  | 1 000 | 69 086 707 | 69 086 707 |
 | + |  | Consommation 2013 | 45 427 702 | 491 |  | 391 | 45 428 584 |  |
-| + | et de l’hébergement (nouveau) |  |  |  |  |  |  |  |
 | 22 | Personnels transversaux et de soutien (nouveau) | Prévision LFI 2013 | 131 939 555 |  |  |  | 131 939 555 | 131 939 555 |
 | + |  | Consommation 2013 | 129 441 081 | 799 |  | 637 | 129 442 517 |  |
-| 23 | Autres dépenses de personnel | Prévision LFI 2013 |  | 21 142 500 |  |  | 21 142 500 | 21 142 500 |
-| + | (nouveau) | Consommation 2013 | -5 442 | 23 393 040 |  | 141 465 | 23 529 063 |  |
+| 23 | Autres dépenses de personnel (nouveau) | Prévision LFI 2013 |  | 21 142 500 |  |  | 21 142 500 | 21 142 500 |
+| + |  | Consommation 2013 | -5 442 | 23 393 040 |  | 141 465 | 23 529 063 |  |
 | Total des CP prévus en LFI |  |  | 773 899 324 | 760 258 860 | 13 000 000 | 13 619 460 | 1 560 777 644 | 1 560 777 644 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+1 377 165 |  | \+1 377 165 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -39 064 631 |  | -5 196 012 |  | -44 260 643 |  |
@@ -6545,14 +6530,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 | Fonctionnement des services | Prévision LFI |  | 23 029 874 | 23 029 874 |  | 23 076 444 | 23 076 444 |
-| + | (nouveau) | Consommation | 3 550 | 24 017 244 | 24 020 794 | 3 550 | 26 272 107 | 26 275 657 |
-| 11 | Systèmes d’information | Prévision LFI |  | 28 743 290 | 28 743 290 |  | 26 043 290 | 26 043 290 |
-| + | (nouveau) | Consommation |  | 28 009 837 | 28 009 837 |  | 23 958 158 | 23 958 158 |
+| 10 | Fonctionnement des services (nouveau) | Prévision LFI |  | 23 029 874 | 23 029 874 |  | 23 076 444 | 23 076 444 |
+| + |  | Consommation | 3 550 | 24 017 244 | 24 020 794 | 3 550 | 26 272 107 | 26 275 657 |
+| 11 | Systèmes d’information (nouveau) | Prévision LFI |  | 28 743 290 | 28 743 290 |  | 26 043 290 | 26 043 290 |
+| + |  | Consommation |  | 28 009 837 | 28 009 837 |  | 23 958 158 | 23 958 158 |
 | 12 | Affaires immobilières (nouveau) | Prévision LFI |  | 85 720 000 | 85 720 000 |  | 91 220 000 | 91 220 000 |
 | + |  | Consommation |  | 68 096 032 | 68 096 032 |  | 88 263 902 | 88 263 902 |
-| 13 | Certification des formations | Prévision LFI |  | 7 800 000 | 7 800 000 |  | 7 800 000 | 7 800 000 |
-| + | (nouveau) | Consommation |  | 10 335 972 | 10 335 972 |  | 10 349 292 | 10 349 292 |
+| 13 | Certification des formations (nouveau) | Prévision LFI |  | 7 800 000 | 7 800 000 |  | 7 800 000 | 7 800 000 |
+| + |  | Consommation |  | 10 335 972 | 10 335 972 |  | 10 349 292 | 10 349 292 |
 | 14 | Communication (nouveau) | Prévision LFI |  | 7 450 879 | 7 450 879 |  | 7 450 879 | 7 450 879 |
 | + |  | Consommation |  | 6 745 671 | 6 745 671 |  | 6 675 146 | 6 675 146 |
 | 15 | Affaires européennes et internationales (nouveau) | Prévision LFI |  | 7 252 693 | 7 252 693 |  | 7 252 693 | 7 252 693 |
@@ -6561,24 +6546,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + |  | Consommation |  | 9 848 730 | 9 848 730 |  | 11 619 472 | 11 619 472 |
 | 17 | Financement des agences régionales de santé (nouveau) | Prévision LFI |  | 591 125 000 | 591 125 000 |  | 591 125 000 | 591 125 000 |
 | + |  | Consommation |  | 584 489 911 | 584 489 911 |  | 584 489 911 | 584 489 911 |
-| 18 | Personnels mettant en oeuvre les politiques sociales et de la | Prévision LFI | 265 093 949 | 525 000 | 265 618 949 | 265 093 949 | 525 000 | 265 618 949 |
+| 18 | Personnels mettant en oeuvre les politiques sociales et de la santé (nouveau) | Prévision LFI | 265 093 949 | 525 000 | 265 618 949 | 265 093 949 | 525 000 | 265 618 949 |
 | + |  | Consommation | 265 394 535 | 2 893 | 265 397 428 | 265 394 535 | 2 902 | 265 397 437 |
-| + | santé (nouveau) |  |  |  |  |  |  |  |
-| 19 | Personnels mettant en oeuvre les politiques du sport, de la | Prévision LFI | 296 892 138 | 20 000 | 296 912 138 | 296 892 138 | 20 000 | 296 912 138 |
+| 19 | Personnels mettant en oeuvre les politiques du sport, de la jeunesse, de l’éducation populaire et de la vie associative (nouveau) | Prévision LFI | 296 892 138 | 20 000 | 296 912 138 | 296 892 138 | 20 000 | 296 912 138 |
 | + |  | Consommation | 272 894 941 | 4 575 | 272 899 516 | 272 894 941 | 4 590 | 272 899 531 |
-| + | jeunesse, de l’éducation populaire et de la vie associative |  |  |  |  |  |  |  |
-| + | (nouveau) |  |  |  |  |  |  |  |
-| 20 | Personnels mettant en oeuvre les politiques pour les droits | Prévision LFI | 10 887 975 | 103 460 | 10 991 435 | 10 887 975 | 103 460 | 10 991 435 |
+| 20 | Personnels mettant en oeuvre les politiques pour les droits des femmes (nouveau) | Prévision LFI | 10 887 975 | 103 460 | 10 991 435 | 10 887 975 | 103 460 | 10 991 435 |
 | + |  | Consommation | 11 865 546 | 224 | 11 865 770 | 11 865 546 | 225 | 11 865 771 |
-| + | des femmes (nouveau) |  |  |  |  |  |  |  |
-| 21 | Personnels mettant en œuvre les politiques de la ville, du | Prévision LFI | 69 085 707 | 1 000 | 69 086 707 | 69 085 707 | 1 000 | 69 086 707 |
+| 21 | Personnels mettant en œuvre les politiques de la ville, du logement et de l’hébergement (nouveau) | Prévision LFI | 69 085 707 | 1 000 | 69 086 707 | 69 085 707 | 1 000 | 69 086 707 |
 | + |  | Consommation | 45 427 702 | 879 | 45 428 581 | 45 427 702 | 882 | 45 428 584 |
-| + | logement et de l’hébergement |  |  |  |  |  |  |  |
-| + | (nouveau) |  |  |  |  |  |  |  |
 | 22 | Personnels transversaux et de soutien (nouveau) | Prévision LFI | 131 939 555 | 0 | 131 939 555 | 131 939 555 | 0 | 131 939 555 |
 | + |  | Consommation | 129 441 081 | 1 432 | 129 442 513 | 129 441 081 | 1 436 | 129 442 517 |
-| 23 | Autres dépenses de personnel | Prévision LFI |  | 21 142 500 | 21 142 500 |  | 21 142 500 | 21 142 500 |
-| + | (nouveau) | Consommation | -5 442 | 23 568 979 | 23 563 537 | -5 442 | 23 534 505 | 23 529 063 |
+| 23 | Autres dépenses de personnel (nouveau) | Prévision LFI |  | 21 142 500 | 21 142 500 |  | 21 142 500 | 21 142 500 |
+| + |  | Consommation | -5 442 | 23 568 979 | 23 563 537 | -5 442 | 23 534 505 | 23 529 063 |
 | Total des crédits prévus en LFI |  |  | 773 899 324 | 784 031 750 | 1 557 931 074 | 773 899 324 | 786 878 320 | 1 560 777 644 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -39 064 631 | -10 808 643 | -49 873 274 | -39 064 631 | -3 818 847 | -42 883 478 |
 | Total des crédits ouverts |  |  | 734 834 693 | 773 223 107 | 1 508 057 800 | 734 834 693 | 783 059 473 | 1 517 894 166 |

@@ -302,13 +302,12 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 – Versement de la France à la Grèce au titre de la restitution à cet État des | Prévision LFI 2020 |  | 0 | 0 |
-| + revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Consommation 2020 |  | 0 |  |
-| 02 – Versement de la France à la Grèce au titre de la restitution à cet État des | Prévision LFI 2020 | 480 560 000 | 480 560 000 | 480 560 000 |
-| + revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP | Consommation 2020 | 480 560 000 | 480 560 000 |  |
+| 01 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 |  | 0 |  |
+| 02 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP | Prévision LFI 2020 | 480 560 000 | 480 560 000 | 480 560 000 |
+| + | Consommation 2020 | 480 560 000 | 480 560 000 |  |
 | Total des AE prévues en LFI |  | 480 560 000 | 480 560 000 | 480 560 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
 | Total des AE ouvertes |  | 480 560 000 | 480 560 000 |  |
 | Total des AE consommées |  | 480 560 000 | 480 560 000 |  |
 <!-- /tableau -->
@@ -320,10 +319,10 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 – Versement de la France à la Grèce au titre de la restitution à cet État des | Prévision LFI 2020 |  | 0 | 0 |
-| + revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Consommation 2020 | 11 000 000 | 11 000 000 |  |
-| 02 – Versement de la France à la Grèce au titre de la restitution à cet État des | Prévision LFI 2020 | 263 710 000 | 263 710 000 | 263 710 000 |
-| + revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP | Consommation 2020 | 146 790 000 | 146 790 000 |  |
+| 01 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 | 11 000 000 | 11 000 000 |  |
+| 02 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP | Prévision LFI 2020 | 263 710 000 | 263 710 000 | 263 710 000 |
+| + | Consommation 2020 | 146 790 000 | 146 790 000 |  |
 | Total des CP prévus en LFI |  | 263 710 000 | 263 710 000 | 263 710 000 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+19 300 000 | \+19 300 000 |  |
@@ -343,10 +342,10 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Versement de la France à la Grèce au titre de la restitution à cet État des | Prévision LFI 2019 |  | 0 | 0 |
-| + revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Consommation 2019 | 49 300 000 |  | 49 300 000 |
-| 02 – Versement de la France à la Grèce au titre de la restitution à cet État des | Prévision LFI 2019 | 118 000 000 | 118 000 000 | 118 000 000 |
-| + revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP | Consommation 2019 | 181 910 000 |  | 181 910 000 |
+| 01 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Prévision LFI 2019 |  | 0 | 0 |
+| + | Consommation 2019 | 49 300 000 |  | 49 300 000 |
+| 02 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP | Prévision LFI 2019 | 118 000 000 | 118 000 000 | 118 000 000 |
+| + | Consommation 2019 | 181 910 000 |  | 181 910 000 |
 | Total des AE prévues en LFI 118 000 000 |  |  | 118 000 000 | 118 000 000 |
 | Total des AE consommées 231 210 000 |  |  |  | 231 210 000 |
 <!-- /tableau -->
@@ -358,10 +357,10 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Versement de la France à la Grèce au titre de la restitution à cet État des | Prévision LFI 2019 | 7 700 000 | 7 700 000 | 7 700 000 |
-| + revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Consommation 2019 | 30 000 000 |  | 30 000 000 |
-| 02 – Versement de la France à la Grèce au titre de la restitution à cet État des | Prévision LFI 2019 | 118 000 000 | 118 000 000 | 118 000 000 |
-| + revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP | Consommation 2019 | 181 910 000 |  | 181 910 000 |
+| 01 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Prévision LFI 2019 | 7 700 000 | 7 700 000 | 7 700 000 |
+| + | Consommation 2019 | 30 000 000 |  | 30 000 000 |
+| 02 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP | Prévision LFI 2019 | 118 000 000 | 118 000 000 | 118 000 000 |
+| + | Consommation 2019 | 181 910 000 |  | 181 910 000 |
 | Total des CP prévus en LFI 125 700 000 |  |  | 125 700 000 | 125 700 000 |
 | Total des CP consommés 211 910 000 |  |  |  | 211 910 000 |
 <!-- /tableau -->
@@ -421,10 +420,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Versement de la France à la Grèce au | Prévision LFI |  |  | 0 |  |  | 0 |
-| + titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Consommation |  |  | 0 |  | 11 000 000 | 11 000 000 |
-| 02 – Versement de la France à la Grèce au | Prévision LFI |  | 480 560 000 | 480 560 000 |  | 263 710 000 | 263 710 000 |
-| + titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP | Consommation |  | 480 560 000 | 480 560 000 |  | 146 790 000 | 146 790 000 |
+| 01 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  | 11 000 000 | 11 000 000 |
+| 02 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP | Prévision LFI |  | 480 560 000 | 480 560 000 |  | 263 710 000 | 263 710 000 |
+| + | Consommation |  | 480 560 000 | 480 560 000 |  | 146 790 000 | 146 790 000 |
 | Total des crédits prévus en LFI * |  | 0 | 480 560 000 | 480 560 000 | 0 | 263 710 000 | 263 710 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  | \+19 300 000 | \+19 300 000 |
 | Total des crédits ouverts |  | 0 | 480 560 000 | 480 560 000 | 0 | 283 010 000 | 283 010 000 |

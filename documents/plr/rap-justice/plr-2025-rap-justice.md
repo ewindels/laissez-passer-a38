@@ -4434,9 +4434,8 @@ Entre 2023 et 2025, la DAP a déployé un nouveau format D de PPRV appelé « in
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2025 | 2 684 656 939 | 371 879 762 | 515 503 309 |  | 3 572 040 010 | 3 573 255 610 |
 | + | Consommation 2025 | 2 702 393 007 | 326 415 281 | 218 761 305 | 961 337 | 3 248 530 929 |  |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2025 | 366 586 104 | 483 144 871 |  | 15 022 630 | 864 753 605 | 864 753 605 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2025 | 366 586 104 | 483 144 871 |  | 15 022 630 | 864 753 605 | 864 753 605 |
 | + | Consommation 2025 | 320 352 012 | 496 402 774 | 18 823 444 | 12 900 881 | 848 479 112 |  |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2025 | 291 420 251 | 146 372 436 |  |  | 437 792 687 | 438 192 687 |
 | + | Consommation 2025 | 263 119 937 | 161 638 951 | 6 688 018 | 288 395 | 431 735 301 |  |
 | Total des AE prévues en LFI 3 342 663 294 1 001 397 069 515 503 309 15 022 630 |  |  |  |  |  | 4 874 586 302 | 4 876 201 902 |
@@ -4455,9 +4454,8 @@ Entre 2023 et 2025, la DAP a déployé un nouveau format D de PPRV appelé « in
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2025 | 2 684 656 939 | 353 100 679 | 682 439 585 |  | 3 720 197 203 | 3 721 412 803 |
 | + | Consommation 2025 | 2 702 393 007 | 317 496 573 | 480 915 497 | 1 145 257 | 3 501 950 333 |  |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2025 | 366 586 104 | 787 787 874 |  | 15 022 630 | 1 169 396 608 | 1 169 396 608 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2025 | 366 586 104 | 787 787 874 |  | 15 022 630 | 1 169 396 608 | 1 169 396 608 |
 | + | Consommation 2025 | 320 352 012 | 895 544 774 | 18 043 114 | 14 856 571 | 1 248 796 471 |  |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2025 | 291 420 251 | 146 372 436 |  |  | 437 792 687 | 438 192 687 |
 | + | Consommation 2025 | 263 119 937 | 161 993 150 | 7 261 503 | 300 395 | 432 674 986 |  |
 | Total des CP prévus en LFI 3 342 663 294 1 287 260 989 682 439 585 15 022 630 |  |  |  |  |  | 5 327 386 498 | 5 329 002 098 |
@@ -4481,9 +4479,8 @@ Entre 2023 et 2025, la DAP a déployé un nouveau format D de PPRV appelé « in
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2024 | 2 571 983 220 | 374 175 091 | 712 946 000 |  | 3 659 104 311 | 3 661 123 344 |
 | + | Consommation 2024 | 2 595 573 348 | 327 384 070 | 170 799 326 | 41 348 |  | 3 093 798 093 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2024 | 369 105 731 | 2 336 252 907 |  | 15 022 630 | 2 720 381 268 | 2 720 381 268 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2024 | 369 105 731 | 2 336 252 907 |  | 15 022 630 | 2 720 381 268 | 2 720 381 268 |
 | + | Consommation 2024 | 327 010 689 | 1 942 745 575 | 16 519 541 | 17 440 856 |  | 2 303 716 661 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2024 | 284 291 322 | 150 204 731 |  |  | 434 496 053 | 434 896 053 |
 | + | Consommation 2024 | 259 758 764 | 167 966 720 | 5 586 142 | 2 023 763 |  | 435 335 388 |
 | Total des AE prévues en LFI 3 225 380 273 2 860 632 729 712 946 000 15 022 630 |  |  |  |  |  | 6 813 981 632 | 6 816 400 665 |
@@ -4499,9 +4496,8 @@ Entre 2023 et 2025, la DAP a déployé un nouveau format D de PPRV appelé « in
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2024 | 2 571 983 220 | 348 720 242 | 518 696 599 |  | 3 439 400 061 | 3 441 419 094 |
 | + | Consommation 2024 | 2 595 573 348 | 307 307 134 | 458 355 153 | 248 351 |  | 3 361 483 986 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2024 | 369 105 731 | 744 926 339 |  | 15 022 630 | 1 129 054 700 | 1 129 054 700 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2024 | 369 105 731 | 744 926 339 |  | 15 022 630 | 1 129 054 700 | 1 129 054 700 |
 | + | Consommation 2024 | 327 010 689 | 775 955 726 | 17 446 112 | 16 281 838 |  | 1 136 694 365 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2024 | 284 291 322 | 150 204 731 |  |  | 434 496 053 | 434 896 053 |
 | + | Consommation 2024 | 259 758 764 | 179 780 139 | 5 044 867 | 2 011 508 |  | 446 595 278 |
 | Total des CP prévus en LFI 3 225 380 273 1 243 851 312 518 696 599 15 022 630 |  |  |  |  |  | 5 002 950 814 | 5 005 369 847 |
@@ -10049,9 +10045,8 @@ Objectif : se rapprocher de 10 points. Depuis 2023, résultat entre 4/10 et 8/10
 | + | Consommation 2025 | 22 151 435 | 1 279 190 | 23 626 | 1 471 332 |  | 24 925 583 |  |
 | 04 – Gestion de l'administration centrale | Prévision LFI 2025 | 95 719 507 | 94 732 526 | 2 332 500 |  |  | 192 784 533 | 192 804 533 |
 | + | Consommation 2025 | 102 568 383 | 82 187 910 | 1 238 721 | 47 316 | 401 625 | 186 443 955 |  |
-| 05 – Développement des techniques d’enquêtes | Prévision LFI 2025 | 5 977 435 | 30 650 000 |  |  |  | 36 627 435 | 36 627 435 |
+| 05 – Développement des techniques d’enquêtes numériques judiciaires | Prévision LFI 2025 | 5 977 435 | 30 650 000 |  |  |  | 36 627 435 | 36 627 435 |
 | + | Consommation 2025 | 3 993 511 | 22 425 215 | 24 452 455 |  |  | 50 871 181 |  |
-| + numériques judiciaires |  |  |  |  |  |  |  |  |
 | 09 – Action informatique ministérielle | Prévision LFI 2025 | 55 671 932 | 210 707 315 | 49 400 000 |  |  | 315 779 247 | 315 779 247 |
 | + | Consommation 2025 | 52 458 124 | 229 606 940 | 9 171 967 |  |  | 291 237 032 |  |
 | 10 – Politiques RH transverses | Prévision LFI 2025 | 22 281 377 | 50 482 540 |  | 317 460 |  | 73 081 377 | 74 781 377 |
@@ -10078,9 +10073,8 @@ Objectif : se rapprocher de 10 points. Depuis 2023, résultat entre 4/10 et 8/10
 | + | Consommation 2025 | 22 151 435 | 1 388 487 | 23 626 | 1 471 323 |  | 25 034 871 |  |
 | 04 – Gestion de l'administration centrale | Prévision LFI 2025 | 95 719 507 | 114 252 269 | 4 107 000 |  |  | 214 078 776 | 214 098 776 |
 | + | Consommation 2025 | 102 568 383 | 97 248 670 | 2 127 226 | 47 316 | 401 625 | 202 393 221 |  |
-| 05 – Développement des techniques d’enquêtes | Prévision LFI 2025 | 5 977 435 | 31 890 000 | 16 860 000 |  |  | 54 727 435 | 54 727 435 |
+| 05 – Développement des techniques d’enquêtes numériques judiciaires | Prévision LFI 2025 | 5 977 435 | 31 890 000 | 16 860 000 |  |  | 54 727 435 | 54 727 435 |
 | + | Consommation 2025 | 3 993 511 | 25 616 909 | 22 125 054 |  |  | 51 735 474 |  |
-| + numériques judiciaires |  |  |  |  |  |  |  |  |
 | 09 – Action informatique ministérielle | Prévision LFI 2025 | 55 671 932 | 217 207 656 | 67 420 000 |  |  | 340 299 588 | 340 299 588 |
 | + | Consommation 2025 | 52 458 124 | 255 649 266 | 9 737 796 |  |  | 317 845 186 |  |
 | 10 – Politiques RH transverses | Prévision LFI 2025 | 22 281 377 | 50 482 540 |  | 317 460 |  | 73 081 377 | 74 781 377 |
@@ -10112,9 +10106,8 @@ Objectif : se rapprocher de 10 points. Depuis 2023, résultat entre 4/10 et 8/10
 | + | Consommation 2024 | 20 190 691 | 1 382 263 | 23 625 | 1 290 405 |  |  | 22 886 984 |
 | 04 – Gestion de l'administration centrale | Prévision LFI 2024 | 96 005 461 | 96 682 040 | 27 064 541 |  |  | 219 752 042 | 219 772 042 |
 | + | Consommation 2024 | 97 848 711 | 65 886 634 | 3 008 935 | 50 000 | 200 813 |  | 166 995 093 |
-| 05 – Développement des techniques d’enquêtes | Prévision LFI 2024 | 6 276 989 | 32 700 000 |  |  |  | 38 976 989 | 38 976 989 |
+| 05 – Développement des techniques d’enquêtes numériques judiciaires | Prévision LFI 2024 | 6 276 989 | 32 700 000 |  |  |  | 38 976 989 | 38 976 989 |
 | + | Consommation 2024 | 4 655 061 | 26 419 036 | 17 681 782 |  |  |  | 48 755 879 |
-| + numériques judiciaires |  |  |  |  |  |  |  |  |
 | 09 – Action informatique ministérielle | Prévision LFI 2024 | 58 465 221 | 263 281 660 | 50 148 888 |  |  | 371 895 769 | 371 895 769 |
 | + | Consommation 2024 | 49 309 761 | 254 494 826 | 9 529 521 |  |  |  | 313 334 108 |
 | 10 – Politiques RH transverses | Prévision LFI 2024 | 21 663 884 | 47 192 375 |  | 280 000 |  | 69 136 259 | 70 836 259 |
@@ -10138,9 +10131,8 @@ Objectif : se rapprocher de 10 points. Depuis 2023, résultat entre 4/10 et 8/10
 | + | Consommation 2024 | 20 190 691 | 1 177 528 | 23 625 | 1 290 405 |  |  | 22 682 249 |
 | 04 – Gestion de l'administration centrale | Prévision LFI 2024 | 96 005 461 | 106 641 803 | 20 177 275 |  |  | 222 824 539 | 222 844 539 |
 | + | Consommation 2024 | 97 848 711 | 94 662 622 | 4 843 455 | 92 000 | 200 813 |  | 197 647 601 |
-| 05 – Développement des techniques d’enquêtes | Prévision LFI 2024 | 6 276 989 | 32 700 000 | 17 331 222 |  |  | 56 308 211 | 56 308 211 |
+| 05 – Développement des techniques d’enquêtes numériques judiciaires | Prévision LFI 2024 | 6 276 989 | 32 700 000 | 17 331 222 |  |  | 56 308 211 | 56 308 211 |
 | + | Consommation 2024 | 4 655 061 | 22 941 671 | 18 413 443 |  |  |  | 46 010 175 |
-| + numériques judiciaires |  |  |  |  |  |  |  |  |
 | 09 – Action informatique ministérielle | Prévision LFI 2024 | 58 465 221 | 226 321 660 | 45 933 171 |  |  | 330 720 052 | 330 720 052 |
 | + | Consommation 2024 | 49 309 761 | 240 311 853 | 19 405 216 |  |  |  | 309 026 831 |
 | 10 – Politiques RH transverses | Prévision LFI 2024 | 21 663 884 | 47 192 375 |  | 280 000 |  | 69 136 259 | 70 836 259 |

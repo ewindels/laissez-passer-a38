@@ -1166,9 +1166,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de | Prévision LFI | 47 410 764 383 | 2 800 000 | 47 413 564 383 | 47 410 764 383 | 2 800 000 | 47 413 564 383 |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI | 47 410 764 383 | 2 800 000 | 47 413 564 383 | 47 410 764 383 | 2 800 000 | 47 413 564 383 |
 | + | Consommation | 48 433 837 275 | 2 363 322 | 48 436 200 596 | 48 433 837 275 | 2 363 322 | 48 436 200 596 |
-| + retraite |  |  |  |  |  |  |  |
 | 02 – Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI | 10 138 593 465 | 150 000 | 10 138 743 465 | 10 138 593 465 | 150 000 | 10 138 743 465 |
 | + | Consommation | 10 265 704 434 | 34 258 | 10 265 738 692 | 10 265 704 434 | 34 258 | 10 265 738 692 |
 | 03 – Allocations temporaires d'invalidité | Prévision LFI | 135 068 639 | 50 000 | 135 118 639 | 135 068 639 | 50 000 | 135 118 639 |
@@ -1875,9 +1874,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 2 143 677 | 16 953 | 2 160 630 | 2 143 677 | 16 953 | 2 160 630 |
 | 04 – Gestion du régime | Prévision LFI |  | 6 108 323 | 6 108 323 |  | 6 108 323 | 6 108 323 |
 | + | Consommation |  | 7 016 445 | 7 016 445 |  | 7 016 445 | 7 016 445 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI | 53 140 631 | 507 308 | 53 647 939 | 53 140 631 | 507 308 | 53 647 939 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI | 53 140 631 | 507 308 | 53 647 939 | 53 140 631 | 507 308 | 53 647 939 |
 | + | Consommation | 52 648 117 | 512 551 | 53 160 668 | 52 648 117 | 512 551 | 53 160 668 |
-| + militaires (RATOCEM) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 1 929 173 704 | 6 615 631 | 1 935 789 335 | 1 929 173 704 | 6 615 631 | 1 935 789 335 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+125 737 782 | \+1 219 974 | \+126 957 756 | \+125 737 782 | \+1 219 974 | \+126 957 756 |
 | Total des crédits ouverts |  | 2 054 911 486 | 7 835 605 | 2 062 747 091 | 2 054 911 486 | 7 835 605 | 2 062 747 091 |
@@ -2328,9 +2326,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 41 036 658 | 41 036 658 |  | 41 036 658 | 41 036 658 |
 | 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI |  | 43 000 | 43 000 |  | 43 000 | 43 000 |
 | + | Consommation |  | 36 775 | 36 775 |  | 36 775 | 36 775 |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive | Prévision LFI |  | 11 900 000 | 11 900 000 |  | 11 900 000 | 11 900 000 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI |  | 11 900 000 | 11 900 000 |  | 11 900 000 | 11 900 000 |
 | + | Consommation |  | 11 795 519 | 11 795 519 |  | 11 795 519 | 11 795 519 |
-| + victimes d'accident |  |  |  |  |  |  |  |
 | 07 – Pensions de l'ORTF | Prévision LFI |  | 90 000 | 90 000 |  | 90 000 | 90 000 |
 | + | Consommation |  | 86 761 | 86 761 |  | 86 761 | 86 761 |
 | Total des crédits prévus en LFI * |  | 16 000 000 | 1 465 246 153 | 1 481 246 153 | 16 000 000 | 1 465 246 153 | 1 481 246 153 |

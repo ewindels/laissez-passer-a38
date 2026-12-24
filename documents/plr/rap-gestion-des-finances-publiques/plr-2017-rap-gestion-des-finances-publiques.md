@@ -6147,14 +6147,12 @@ Après plusieurs années de progression, le résultat pour cet indice se stabili
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI 2016 | 426 664 938 | 48 355 641 | 3 000 000 |  | 478 020 579 | 478 020 579 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2016 | 426 664 938 | 48 355 641 | 3 000 000 |  | 478 020 579 | 478 020 579 |
 | + | Consommation 2016 | 459 028 797 | 19 576 300 | 4 172 073 | 2 593 |  | 482 779 763 |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
 | 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI 2016 | 132 474 776 | 58 676 754 | 17 702 460 |  | 208 853 990 | 221 791 591 |
 | + | Consommation 2016 | 104 576 202 | 24 005 152 | 12 089 278 |  |  | 140 670 632 |
-| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI 2016 | 223 879 301 | 31 220 545 | 2 036 546 |  | 257 136 392 | 258 606 392 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2016 | 223 879 301 | 31 220 545 | 2 036 546 |  | 257 136 392 | 258 606 392 |
 | + | Consommation 2016 | 205 621 042 | 25 430 |  |  |  | 205 646 472 |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2016 | 146 419 126 | 12 673 335 | 2 078 075 | 159 208 447 | 320 378 983 | 320 378 983 |
 | + | Consommation 2016 | 139 440 730 | 850 925 | 15 994 | 181 180 889 |  | 321 488 538 |
 | 06 – Soutien des services opérationnels | Prévision LFI 2016 | 226 458 356 | 80 492 709 | 16 083 875 | 1 100 000 | 324 134 940 | 324 744 940 |
@@ -6170,14 +6168,12 @@ Après plusieurs années de progression, le résultat pour cet indice se stabili
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI 2016 | 426 664 938 | 38 644 265 | 3 388 000 |  | 468 697 203 | 468 697 203 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2016 | 426 664 938 | 38 644 265 | 3 388 000 |  | 468 697 203 | 468 697 203 |
 | + | Consommation 2016 | 459 028 797 | 18 459 310 | 3 377 518 | 2 593 |  | 480 868 218 |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
 | 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI 2016 | 132 474 776 | 56 621 952 | 17 428 460 |  | 206 525 188 | 219 462 789 |
 | + | Consommation 2016 | 104 576 202 | 18 423 126 | 18 958 571 |  |  | 141 957 899 |
-| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI 2016 | 223 879 301 | 22 798 563 | 2 036 546 |  | 248 714 410 | 250 184 410 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2016 | 223 879 301 | 22 798 563 | 2 036 546 |  | 248 714 410 | 250 184 410 |
 | + | Consommation 2016 | 205 621 042 | 57 749 |  |  |  | 205 678 791 |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2016 | 146 419 126 | 9 102 458 | 2 078 075 | 159 208 447 | 316 808 106 | 316 808 106 |
 | + | Consommation 2016 | 139 440 730 | 606 454 | 15 994 | 181 814 592 |  | 321 877 770 |
 | 06 – Soutien des services opérationnels | Prévision LFI 2016 | 226 458 356 | 63 576 790 | 14 543 532 | 1 100 000 | 305 678 678 | 306 288 678 |
@@ -6361,15 +6357,12 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et | Prévision LFI | 445 875 089 | 74 917 359 | 520 892 448 | 445 875 089 | 70 961 098 | 516 936 187 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI | 445 875 089 | 74 917 359 | 520 892 448 | 445 875 089 | 70 961 098 | 516 936 187 |
 | + | Consommation | 491 105 322 | 14 882 047 | 505 987 369 | 491 105 322 | 14 928 935 | 506 034 257 |
-| + lutte contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | Prévision LFI | 135 809 761 | 40 479 262 | 181 099 023 | 135 809 761 | 35 184 879 | 175 804 640 |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI | 135 809 761 | 40 479 262 | 181 099 023 | 135 809 761 | 35 184 879 | 175 804 640 |
 | + | Consommation | 106 076 180 | 35 715 759 | 141 791 939 | 106 076 180 | 54 367 298 | 160 443 478 |
-| + européen |  |  |  |  |  |  |  |
-| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI | 231 830 759 | 34 411 502 | 267 392 261 | 231 830 759 | 33 273 506 | 266 254 265 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI | 231 830 759 | 34 411 502 | 267 392 261 | 231 830 759 | 33 273 506 | 266 254 265 |
 | + | Consommation | 207 255 412 | 6 930 414 | 214 185 826 | 207 255 412 | 7 121 389 | 214 376 801 |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI | 151 150 780 | 131 269 429 | 282 420 209 | 151 150 780 | 130 514 992 | 281 665 772 |
 | + | Consommation | 138 006 174 | 86 950 891 | 224 957 065 | 138 006 174 | 86 513 489 | 224 519 663 |
 | 06 – Soutien des services opérationnels | Prévision LFI | 234 946 613 | 59 530 704 | 296 287 317 | 234 946 613 | 56 717 016 | 293 473 629 |

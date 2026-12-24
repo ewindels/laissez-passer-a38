@@ -187,9 +187,8 @@ Le stock de crédit correspond au montant des crédits engagés mais non décais
 | --- | --- | --- | --- | --- | --- |
 | 793 - Électrification rurale | Prévision LFI |  | 351 500 000 | 351 500 000 |  |
 | + | Exécution |  | 333 992 831 | 362 251 538 |  |
-| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou | Prévision LFI |  | 8 500 000 | 8 500 000 |  |
+| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | Prévision LFI |  | 8 500 000 | 8 500 000 |  |
 | + | Exécution |  | 6 881 984 | 4 967 453 |  |
-| + de production de proximité dans les zones non interconnectées |  |  |  |  |  |
 | Total et solde | Prévision LFI | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
 | + | Exécution | 377 913 254 | 340 874 815 | 367 218 991 | \+10 694 263 |
 | Solde cumulé du compte depuis sa création |  |  |  |  | \+487 308 050 |
@@ -286,9 +285,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 18 415 181 | 458 999 | 15 046 264 | 12 945 819 |
 | 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) | Prévision LFI y.c. FdC et AdP | 97 000 000 | 100 000 000 | 97 000 000 | 100 000 000 |
 | + | Consommation | 101 593 976 | 91 282 336 | 44 792 481 | 74 698 214 |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de | Prévision LFI y.c. FdC et AdP | 6 500 000 | 8 500 000 | 6 500 000 | 8 500 000 |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | Prévision LFI y.c. FdC et AdP | 6 500 000 | 8 500 000 | 6 500 000 | 8 500 000 |
 | + | Consommation | 24 800 184 | 6 881 984 | 2 871 768 | 4 967 453 |
-| + proximité dans les zones non interconnectées |  |  |  |  |  |
 | 02 – Sites isolés | Prévision LFI y.c. FdC et AdP | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
 | + | Consommation | 617 597 | 55 643 | 553 640 | 237 360 |
 | 03 – Installations de proximité en zone non interconnectée | Prévision LFI y.c. FdC et AdP | 3 000 000 | 3 000 000 | 3 000 000 | 3 000 000 |
@@ -1196,13 +1194,13 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Sites isolés |  | 1 000 000 55 643 |  | 1 000 000 55 643 | 1 000 000 237 360 |  | 1 000 000 237 360 |
-| 03 – Installations de proximité en zone non | Prévision LFI | 3 000 000 |  | 3 000 000 | 3 000 000 |  | 3 000 000 |
-| + interconnectée | Consommation | -490 553 |  | -490 553 | 1 993 510 |  | 1 993 510 |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI | 3 000 000 |  | 3 000 000 | 3 000 000 |  | 3 000 000 |
+| + | Consommation | -490 553 |  | -490 553 | 1 993 510 |  | 1 993 510 |
 | 04 – Maîtrise de la demande d'énergie |  | 500 000 -1 269 |  | 500 000 -1 269 | 500 000 90 260 |  | 500 000 90 260 |
-| 05 – Déclaration d'utilité publique (Très | Prévision LFI |  |  | 0 |  |  | 0 |
-| + haute tension) - (Engagements antérieurs au 1er janvier 2013) | Consommation |  |  | 0 |  |  | 0 |
-| 06 – Intempéries - (Engagements | Prévision LFI |  |  | 0 |  |  | 0 |
-| + antérieurs au 1er janvier 2013) | Consommation |  |  | 0 |  |  | 0 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | 07 – Transition énergétique |  | 2 000 000 7 318 163 |  | 2 000 000 7 318 163 | 2 000 000 2 557 803 |  | 2 000 000 2 557 803 |
 | 08 – Appel à projets innovants |  | 2 000 000 |  | 2 000 000 0 | 2 000 000 88 520 |  | 2 000 000 88 520 |
 | Total des crédits prévus en LFI * |  | 0 8 500 000 |  | 8 500 000 | 0 8 500 000 |  | 8 500 000 |

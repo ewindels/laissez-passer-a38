@@ -3428,9 +3428,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | LFI 2026 | 2 917 681 918 | 355 808 027 | 662 323 983 | 0 | 3 935 813 928 | 937 350 |
 | + | PLF 2027 | 2 992 568 350 | 384 395 998 | 227 995 259 | 0 | 3 604 959 607 | 1 700 000 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | LFI 2026 | 367 592 454 | 406 206 190 | 0 | 15 022 630 | 788 821 274 | 0 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | LFI 2026 | 367 592 454 | 406 206 190 | 0 | 15 022 630 | 788 821 274 | 0 |
 | + | PLF 2027 | 369 046 890 | 607 784 015 | 0 | 14 022 630 | 990 853 535 | 0 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | LFI 2026 | 291 994 618 | 146 372 436 | 0 | 0 | 438 367 054 | 400 000 |
 | + | PLF 2027 | 292 314 370 | 142 740 000 | 0 | 0 | 435 054 370 | 400 000 |
 | Totaux | LFI 2026 | 3 577 268 990 | 908 386 653 | 662 323 983 | 15 022 630 | 5 163 002 256 | 1 337 350 |
@@ -3446,9 +3445,8 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | LFI 2026 | 2 917 681 918 | 344 050 679 | 610 976 460 | 0 | 3 872 709 057 | 937 350 |
 | + | PLF 2027 | 2 992 568 350 | 348 265 738 | 705 919 102 | 0 | 4 046 753 190 | 1 700 000 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | LFI 2026 | 367 592 454 | 811 790 655 | 0 | 15 022 630 | 1 194 405 739 | 0 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | LFI 2026 | 367 592 454 | 811 790 655 | 0 | 15 022 630 | 1 194 405 739 | 0 |
 | + | PLF 2027 | 369 046 890 | 925 353 490 | 0 | 14 022 630 | 1 308 423 010 | 0 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | LFI 2026 | 291 994 618 | 146 372 436 | 0 | 0 | 438 367 054 | 400 000 |
 | + | PLF 2027 | 292 314 370 | 142 740 000 | 0 | 0 | 435 054 370 | 400 000 |
 | Totaux | LFI 2026 | 3 577 268 990 | 1 302 213 770 | 610 976 460 | 15 022 630 | 5 505 481 850 | 1 337 350 |

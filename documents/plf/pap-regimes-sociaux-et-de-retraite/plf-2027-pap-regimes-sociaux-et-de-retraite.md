@@ -194,15 +194,14 @@ Pour 2027, les prévisions de dépenses inscrites dans le présent document budg
 | + | PLF 2027 | 786 911 970 | -3,00 % |  | 786 911 970 | -3,00 % |  |
 | 195 – Régimes de retraite des mines, de la SEITA, et divers | LFI 2026 | 1 070 727 204 |  |  | 1 070 727 204 |  |  |
 | + | PLF 2027 | 998 980 968 | -6,70 % |  | 998 980 968 | -6,70 % |  |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale | LFI 2026 | 839 166 047 |  |  | 839 166 047 |  |  |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | LFI 2026 | 839 166 047 |  |  | 839 166 047 |  |  |
 | + | PLF 2027 | 779 511 217 | -7,11 % |  | 779 511 217 | -7,11 % |  |
-| + dans les mines |  |  |  |  |  |  |  |
 | 02 – Régime de retraite de la SEITA | LFI 2026 | 129 779 647 |  |  | 129 779 647 |  |  |
 | + | PLF 2027 | 123 726 256 | -4,66 % |  | 123 726 256 | -4,66 % |  |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | LFI 2026 | 578 023 |  |  | 578 023 |  |  |
 | + | PLF 2027 | 496 921 | -14,03 % |  | 496 921 | -14,03 % |  |
-| 05 – Caisse de retraites du personnel de la | LFI 2026 | 4 823 155 |  |  | 4 823 155 |  |  |
-| + Comédie Française | PLF 2027 | 5 067 360 | \+5,06 % |  | 5 067 360 | \+5,06 % |  |
+| 05 – Caisse de retraites du personnel de la Comédie Française | LFI 2026 | 4 823 155 |  |  | 4 823 155 |  |  |
+| + | PLF 2027 | 5 067 360 | \+5,06 % |  | 5 067 360 | \+5,06 % |  |
 | 06 – Caisse de retraites des personnels de l'Opéra national de Paris | LFI 2026 | 24 163 192 |  |  | 24 163 192 |  |  |
 | + | PLF 2027 | 25 520 369 | \+5,62 % |  | 25 520 369 | \+5,62 % |  |
 | 07 – Versements liés à la liquidation de l'ORTF | LFI 2026 | 58 620 |  |  | 58 620 |  |  |
@@ -255,9 +254,9 @@ Pour 2027, les prévisions de dépenses inscrites dans le présent document budg
 | + | PLF 2027 | 998 980 968 | -6,70 % |  | 998 980 968 | -6,70 % |  |
 | + | Prévision indicative 2028 | 966 751 169 | -3,23 % |  | 966 751 169 | -3,23 % |  |
 | + | Prévision indicative 2029 | 932 633 810 | -3,53 % |  | 932 633 810 | -3,53 % |  |
-| 196 – Compensation des exonérations relatives au |  |  |  |  |  |  |  |
-| + taux de contribution employeur du CAS | PLF 2027 | 630 877 815 |  |  | 630 877 815 |  |  |
-| + « Pensions » | Prévision indicative 2028 | 572 015 555 | -9,33 % |  | 572 015 555 | -9,33 % |  |
+| 196 – Compensation des exonérations relatives au taux de contribution employeur du CAS « Pensions » |  |  |  |  |  |  |  |
+| + | PLF 2027 | 630 877 815 |  |  | 630 877 815 |  |  |
+| + | Prévision indicative 2028 | 572 015 555 | -9,33 % |  | 572 015 555 | -9,33 % |  |
 | + | Prévision indicative 2029 | 526 955 864 | -7,88 % |  | 526 955 864 | -7,88 % |  |
 | › Titre 3 – Dépenses de fonctionnement | PLF 2027 | 630 877 815 |  |  | 630 877 815 |  |  |
 | + | Prévision indicative 2028 | 572 015 555 | -9,33 % |  | 572 015 555 | -9,33 % |  |
@@ -1635,8 +1634,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 39 228 | 39 228 | 0 |
 | 08 – Régime d’allocations viagères des gérants de débit de tabac | LFI 2026 | 0 | 72 158 520 | 72 158 520 | 0 |
 | + | PLF 2027 | 0 | 52 000 000 | 52 000 000 | 0 |
-| 12 – Régime de retraite du Conseil économique, social et environnemental | LFI 2026 | 0 | 0 | 0 | 0 |
-| + (CESE) | PLF 2027 | 0 | 9 719 617 | 9 719 617 | 0 |
+| 12 – Régime de retraite du Conseil économique, social et environnemental (CESE) | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 9 719 617 | 9 719 617 | 0 |
 | 13 – Versements liés au financement des retraites de certains anciens agents des industries électriques et gazières | LFI 2026 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 0 | 2 900 000 | 2 900 000 | 0 |
 | Totaux | LFI 2026 | 51 064 | 1 070 676 140 | 1 070 727 204 | 0 |
@@ -1667,8 +1666,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2027 | 0 | 39 228 | 39 228 | 0 |
 | 08 – Régime d’allocations viagères des gérants de débit de tabac | LFI 2026 | 0 | 72 158 520 | 72 158 520 | 0 |
 | + | PLF 2027 | 0 | 52 000 000 | 52 000 000 | 0 |
-| 12 – Régime de retraite du Conseil économique, social et environnemental | LFI 2026 | 0 | 0 | 0 | 0 |
-| + (CESE) | PLF 2027 | 0 | 9 719 617 | 9 719 617 | 0 |
+| 12 – Régime de retraite du Conseil économique, social et environnemental (CESE) | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 9 719 617 | 9 719 617 | 0 |
 | 13 – Versements liés au financement des retraites de certains anciens agents des industries électriques et gazières | LFI 2026 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 0 | 2 900 000 | 2 900 000 | 0 |
 | Totaux | LFI 2026 | 51 064 | 1 070 676 140 | 1 070 727 204 | 0 |

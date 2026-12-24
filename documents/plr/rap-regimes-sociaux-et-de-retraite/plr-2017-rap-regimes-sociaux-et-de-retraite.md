@@ -209,8 +209,8 @@ Le coût moyen des primo-liquidations au sein des quatre principales caisses de 
 | + | Consommation | 280 000 | 250 000 | 280 000 | 250 000 |
 | › 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions" |  |  |  |  |  |
 | › 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |  |  |
-| › 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) | Prévision LFI y.c. FDC et ADP |  | 55 000 000 |  | 55 000 000 |
-| + (nouveau) | Consommation |  | 55 000 000 |  | 55 000 000 |
+| › 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) (nouveau) | Prévision LFI y.c. FDC et ADP |  | 55 000 000 |  | 55 000 000 |
+| + | Consommation |  | 55 000 000 |  | 55 000 000 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -1884,9 +1884,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2017 | 1 215 715 400 | 1 215 715 400 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2017 | 1 215 715 400 | 1 215 715 400 |
 | + | Consommation 2017 | 1 212 718 133 |  |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2017 | 157 537 690 | 157 537 690 |
 | + | Consommation 2017 | 156 500 000 |  |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  |  |  |
@@ -1896,9 +1895,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 | + | Consommation 2017 | 250 000 |  |
 | 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions" |  |  |  |
 | 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |
-| 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) | Prévision LFI 2017 | 55 000 000 | 55 000 000 |
+| 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) (nouveau) | Prévision LFI 2017 | 55 000 000 | 55 000 000 |
 | + | Consommation 2017 | 55 000 000 |  |
-| + (nouveau) |  |  |  |
 | Total des AE prévues en LFI |  | 1 430 745 306 | 1 430 745 306 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -3 929 198 |  |
@@ -1916,9 +1914,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2017 | 1 215 715 400 | 1 215 715 400 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2017 | 1 215 715 400 | 1 215 715 400 |
 | + | Consommation 2017 | 1 212 718 133 |  |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2017 | 157 537 690 | 157 537 690 |
 | + | Consommation 2017 | 156 500 000 |  |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  |  |  |
@@ -1928,9 +1925,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 | + | Consommation 2017 | 250 000 |  |
 | 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions" |  |  |  |
 | 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |
-| 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) | Prévision LFI 2017 | 55 000 000 | 55 000 000 |
+| 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) (nouveau) | Prévision LFI 2017 | 55 000 000 | 55 000 000 |
 | + | Consommation 2017 | 55 000 000 |  |
-| + (nouveau) |  |  |  |
 | Total des CP prévus en LFI |  | 1 430 745 306 | 1 430 745 306 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -3 929 198 |  |
@@ -1950,9 +1946,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2016 | 1 293 463 659 | 1 293 463 659 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2016 | 1 293 463 659 | 1 293 463 659 |
 | + | Consommation 2016 | 1 263 710 000 | 1 263 710 000 |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2016 | 160 620 000 | 160 620 000 |
 | + | Consommation 2016 | 163 000 000 | 163 000 000 |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
@@ -1971,9 +1966,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2016 | 1 293 463 659 | 1 293 463 659 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2016 | 1 293 463 659 | 1 293 463 659 |
 | + | Consommation 2016 | 1 263 710 000 | 1 263 710 000 |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2016 | 160 620 000 | 160 620 000 |
 | + | Consommation 2016 | 163 000 000 | 163 000 000 |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
@@ -2043,9 +2037,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI |  | 1 215 715 400 | 1 215 715 400 |  | 1 215 715 400 | 1 215 715 400 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 1 215 715 400 | 1 215 715 400 |  | 1 215 715 400 | 1 215 715 400 |
 | + | Consommation |  | 1 212 718 133 | 1 212 718 133 |  | 1 212 718 133 | 1 212 718 133 |
-| + nationale de sécurité sociale dans les mines |  |  |  |  |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI |  | 157 537 690 | 157 537 690 |  | 157 537 690 | 157 537 690 |
 | + | Consommation |  | 156 500 000 | 156 500 000 |  | 156 500 000 | 156 500 000 |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  |  |  |  |  |  |  |
@@ -2055,9 +2048,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 250 000 | 250 000 |  | 250 000 | 250 000 |
 | 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions" |  |  |  |  |  |  |  |
 | 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |  |  |  |  |
-| 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) | Prévision LFI |  | 55 000 000 | 55 000 000 |  | 55 000 000 | 55 000 000 |
+| 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) (nouveau) | Prévision LFI |  | 55 000 000 | 55 000 000 |  | 55 000 000 | 55 000 000 |
 | + | Consommation |  | 55 000 000 | 55 000 000 |  | 55 000 000 | 55 000 000 |
-| + (nouveau) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 1 430 745 306 | 1 430 745 306 |  | 1 430 745 306 | 1 430 745 306 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -3 929 198 | -3 929 198 |  | -3 929 198 | -3 929 198 |
 | Total des crédits ouverts |  |  | 1 426 816 108 | 1 426 816 108 |  | 1 426 816 108 | 1 426 816 108 |

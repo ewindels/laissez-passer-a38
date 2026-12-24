@@ -1515,8 +1515,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Intégration des SATT, incubateurs et accélérateurs | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 02 – Fonds national post-maturation | Prévision LFI |  |  | 0 |  |  | 0 |
-| + "Frontier venture" | Consommation |  |  | 0 |  |  | 0 |
+| 02 – Fonds national post-maturation "Frontier venture" | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | 03 – Démonstrateurs et territoires d'innovation de grande ambition |  | 9 100 000 |  | 0 9 100 000 | 20 000 000 29 100 000 |  | 20 000 000 29 100 000 |
 | 04 – Nouveaux écosystèmes d'innovation | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
@@ -1947,8 +1947,7 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 | 09 – Grands défis | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  | 0 |  |
 | Total des AE prévues en LFI 0 0 0 |  |  |  |  | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
 | Total des AE ouvertes |  |  |  |  | 0 |  |
 | Total des AE consommées 0 0 0 |  |  |  |  | 0 |  |
 <!-- /tableau -->
@@ -1979,8 +1978,7 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 | 09 – Grands défis | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  | 0 |  |
 | Total des CP prévus en LFI 50 000 000 21 250 000 21 250 000 |  |  |  |  | 92 500 000 | 92 500 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
 | Total des CP ouverts |  | 92 500 000 (hors titre 2) |  |  | 92 500 000 |  |
 | Total des CP consommés 50 000 000 21 250 000 21 250 000 |  |  |  |  | 92 500 000 |  |
 <!-- /tableau -->
@@ -2097,10 +2095,10 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | + | Consommation |  |  | 0 |  |  | 0 |
 | 06 – Fonds national d'amorçage n° 2 | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 07 – Fonds à l'internationalisation des | Prévision LFI |  |  | 0 |  |  | 0 |
-| + PME | Consommation |  |  | 0 |  |  | 0 |
-| 08 – Fonds de fonds "Multicap | Prévision LFI |  |  | 0 |  |  | 0 |
-| + Croissance" n° 2 | Consommation |  |  | 0 |  |  | 0 |
+| 07 – Fonds à l'internationalisation des PME | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 08 – Fonds de fonds "Multicap Croissance" n° 2 | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | 09 – Grands défis | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
 | Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 92 500 000 | 92 500 000 |
@@ -3587,12 +3585,12 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Financements de l'écosystème ESRI | Prévision LFI |  |  | 0 |  | 205 000 000 | 205 000 000 |
-| + et valorisation | Consommation |  | 110 000 000 | 110 000 000 |  | 115 000 000 | 115 000 000 |
-| 02 – Aides à l'innovation « bottom-up » | Prévision LFI |  | 262 500 000 | 262 500 000 |  | 528 128 199 | 528 128 199 |
-| + (subventions et prêts) | Consommation |  | 262 500 000 | 262 500 000 |  | 528 128 199 | 528 128 199 |
-| 03 – Aides à l’innovation « bottom-up » | Prévision LFI |  |  | 0 |  | 1 500 000 000 | 1 500 000 000 |
-| + (fonds propres) | Consommation |  | 1 505 000 000 | 1 505 000 000 |  | 1 500 000 000 | 1 500 000 000 |
+| 01 – Financements de l'écosystème ESRI et valorisation | Prévision LFI |  |  | 0 |  | 205 000 000 | 205 000 000 |
+| + | Consommation |  | 110 000 000 | 110 000 000 |  | 115 000 000 | 115 000 000 |
+| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) | Prévision LFI |  | 262 500 000 | 262 500 000 |  | 528 128 199 | 528 128 199 |
+| + | Consommation |  | 262 500 000 | 262 500 000 |  | 528 128 199 | 528 128 199 |
+| 03 – Aides à l’innovation « bottom-up » (fonds propres) | Prévision LFI |  |  | 0 |  | 1 500 000 000 | 1 500 000 000 |
+| + | Consommation |  | 1 505 000 000 | 1 505 000 000 |  | 1 500 000 000 | 1 500 000 000 |
 | Total des crédits prévus en LFI * |  | 0 | 262 500 000 | 262 500 000 | 0 | 2 233 128 199 | 2 233 128 199 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+2 130 828 199 | \+2 130 828 199 |  | -90 000 000 | -90 000 000 |
 | Total des crédits ouverts |  | 0 | 2 393 328 199 | 2 393 328 199 | 0 | 2 143 128 199 | 2 143 128 199 |

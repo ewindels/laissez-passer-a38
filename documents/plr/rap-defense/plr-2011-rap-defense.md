@@ -276,8 +276,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 3 297 176 | 4 541 791 | 3 681 973 | 4 109 511 |
 | › 02 Prospective des systèmes de forces | Prévision LFI y.c. FDC et ADP | 34 899 207 | 33 603 812 | 34 189 207 | 33 601 967 |
 | + | Consommation | 34 688 436 | 39 825 593 | 34 797 757 | 38 753 046 |
-| › 03 Recherche et exploitation du renseignement intéressant la sécurité de la | Prévision LFI y.c. FDC et ADP | 573 243 854 | 637 403 161 | 624 133 854 | 651 933 649 |
-| + France | Consommation | 671 607 280 | 692 873 111 | 626 774 268 | 711 966 087 |
+| › 03 Recherche et exploitation du renseignement intéressant la sécurité de la France | Prévision LFI y.c. FDC et ADP | 573 243 854 | 637 403 161 | 624 133 854 | 651 933 649 |
+| + | Consommation | 671 607 280 | 692 873 111 | 626 774 268 | 711 966 087 |
 | › 04 Maîtrise des capacités technologiques et industrielles | Prévision LFI y.c. FDC et ADP | 1 017 402 920 | 1 042 611 788 | 997 039 070 | 980 805 265 |
 | + | Consommation | 930 082 847 | 891 465 903 | 1 036 133 559 | 899 872 450 |
 | › 05 Soutien aux exportations | Prévision LFI y.c. FDC et ADP | 19 845 330 | 20 388 661 | 19 845 330 | 20 388 661 |

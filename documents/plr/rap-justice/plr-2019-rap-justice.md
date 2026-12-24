@@ -3529,17 +3529,16 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action 1: Assurer le | Budget initial | 1 774 | 426 | 516 | 0 | 0 | 0 | 0 | 2 200 | 2 290 |
-| + recrutement des auditeurs de justice | Compte financier * | 2 034 | 446 | 450 | 0 | 0 | 0 | 0 | 2 479 | 2 484 |
-| Action 2: Assurer la | Budget initial | 7 539 | 5 358 | 5 483 | 0 | 0 | 0 | 0 | 12 897 | 13 022 |
-| + formation initiale des auditeurs de justice | Compte financier * | 6 848 | 5 198 | 5 222 | 0 | 0 | 0 | 0 | 12 045 | 12 069 |
-| Action 3: Assurer la | Budget initial | 3 991 | 1 311 | 1 541 | 0 | 0 | 0 | 0 | 5 302 | 5 532 |
-| + formation continue des magistrats français | Compte financier * | 3 424 | 1 457 | 1 370 | 0 | 0 | 0 | 0 | 4 881 | 4 794 |
-| Action 4: Assurer la | Budget initial | 1 663 | 965 | 1 193 | 0 | 0 | 0 | 0 | 2 628 | 2 856 |
-| + formation internationale des magistrats et développer la coopération internationale | Compte financier * | 1 292 | 1 100 | 1 194 | 0 | 0 | 0 | 0 | 2 392 | 2 486 |
-| Action 5 : Assurer la formation initiale et | Budget initial | 1 885 | 872 | 1 032 | 0 | 0 | 0 | 0 | 2 757 | 2 917 |
+| Action 1: Assurer le recrutement des auditeurs de justice | Budget initial | 1 774 | 426 | 516 | 0 | 0 | 0 | 0 | 2 200 | 2 290 |
+| + | Compte financier * | 2 034 | 446 | 450 | 0 | 0 | 0 | 0 | 2 479 | 2 484 |
+| Action 2: Assurer la formation initiale des auditeurs de justice | Budget initial | 7 539 | 5 358 | 5 483 | 0 | 0 | 0 | 0 | 12 897 | 13 022 |
+| + | Compte financier * | 6 848 | 5 198 | 5 222 | 0 | 0 | 0 | 0 | 12 045 | 12 069 |
+| Action 3: Assurer la formation continue des magistrats français | Budget initial | 3 991 | 1 311 | 1 541 | 0 | 0 | 0 | 0 | 5 302 | 5 532 |
+| + | Compte financier * | 3 424 | 1 457 | 1 370 | 0 | 0 | 0 | 0 | 4 881 | 4 794 |
+| Action 4: Assurer la formation internationale des magistrats et développer la coopération internationale | Budget initial | 1 663 | 965 | 1 193 | 0 | 0 | 0 | 0 | 2 628 | 2 856 |
+| + | Compte financier * | 1 292 | 1 100 | 1 194 | 0 | 0 | 0 | 0 | 2 392 | 2 486 |
+| Action 5 : Assurer la formation initiale et continue des collaborateurs de justice | Budget initial | 1 885 | 872 | 1 032 | 0 | 0 | 0 | 0 | 2 757 | 2 917 |
 | + | Compte financier * | 1 816 | 292 | 565 | 0 | 0 | 0 | 0 | 2 108 | 2 381 |
-| + continue des collaborateurs de justice |  |  |  |  |  |  |  |  |  |  |
 | Action 6: Soutien | Budget initial | 5 322 | 3 676 | 4 420 | 0 | 0 | 556 | 861 | 9 554 | 10 603 |
 | + | Compte financier * | 6 426 | 3 453 | 3 812 | 0 | 0 | 419 | 467 | 10 299 | 10 706 |
 | Total | Budget initial | 22 174 | 12 608 | 14 185 | 0 | 0 | 556 | 861 | 35 338 | 37 220 |
@@ -4340,12 +4339,10 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Garde et contrôle des personnes placées sous | Prévision LFI 2019 | 1 777 834 041 | 224 380 000 |  | 116 500 000 |  |  | 2 118 714 041 | 2 118 714 041 |
+| 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2019 | 1 777 834 041 | 224 380 000 |  | 116 500 000 |  |  | 2 118 714 041 | 2 118 714 041 |
 | + | Consommation 2019 | 1 890 772 922 | 171 381 846 |  | 488 792 920 | 1 151 700 |  | 2 552 099 387 |  |
-| + main de justice |  |  |  |  |  |  |  |  |  |
-| 02 – Accueil et accompagnement des | Prévision LFI 2019 | 528 329 931 | 283 615 562 |  |  | 12 200 000 |  | 824 145 493 | 824 445 493 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2019 | 528 329 931 | 283 615 562 |  |  | 12 200 000 |  | 824 145 493 | 824 445 493 |
 | + | Consommation 2019 | 370 000 579 | 334 827 814 | 64 | 5 071 969 | 10 097 207 |  | 719 997 632 |  |
-| + personnes placées sous main de justice |  |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2019 | 228 327 436 | 154 229 124 |  |  |  |  | 382 556 560 | 382 656 560 |
 | + | Consommation 2019 | 266 787 766 | 127 733 674 |  | 3 698 657 | 93 685 |  | 398 313 782 |  |
 | Total des AE prévues en LFI |  | 2 534 491 408 | 662 224 686 |  | 116 500 000 | 12 200 000 |  | 3 325 416 094 | 3 325 816 094 |
@@ -4362,12 +4359,10 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Garde et contrôle des personnes placées sous | Prévision LFI 2019 | 1 777 834 041 | 231 680 000 |  | 308 227 751 |  |  | 2 317 741 792 | 2 317 741 792 |
+| 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2019 | 1 777 834 041 | 231 680 000 |  | 308 227 751 |  |  | 2 317 741 792 | 2 317 741 792 |
 | + | Consommation 2019 | 1 890 772 922 | 249 981 697 |  | 250 513 513 | -46 652 |  | 2 391 221 479 |  |
-| + main de justice |  |  |  |  |  |  |  |  |  |
-| 02 – Accueil et accompagnement des | Prévision LFI 2019 | 528 329 931 | 538 830 883 |  |  | 12 200 000 |  | 1 079 360 814 | 1 079 660 814 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2019 | 528 329 931 | 538 830 883 |  |  | 12 200 000 |  | 1 079 360 814 | 1 079 660 814 |
 | + | Consommation 2019 | 370 000 579 | 526 157 026 | 64 | 5 750 035 | 10 048 974 |  | 911 956 677 |  |
-| + personnes placées sous main de justice |  |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2019 | 228 327 436 | 124 983 030 |  |  |  |  | 353 310 466 | 353 410 466 |
 | + | Consommation 2019 | 266 787 766 | 118 550 916 |  | 4 055 763 | 93 544 | 1 240 260 | 390 728 249 |  |
 | Total des CP prévus en LFI |  | 2 534 491 408 | 895 493 913 |  | 308 227 751 | 12 200 000 |  | 3 750 413 072 | 3 750 813 072 |
@@ -4389,12 +4384,10 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Garde et contrôle des personnes placées sous main de | Prévision LFI 2018 | 1 717 168 843 | 210 000 000 | 399 400 000 |  |  | 2 326 568 843 | 2 326 568 843 |
+| 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2018 | 1 717 168 843 | 210 000 000 | 399 400 000 |  |  | 2 326 568 843 | 2 326 568 843 |
 | + | Consommation 2018 | 1 808 914 432 | 255 652 976 | 361 836 727 | -539 879 |  |  | 2 425 864 256 |
-| + justice |  |  |  |  |  |  |  |  |
-| 02 – Accueil et accompagnement des personnes placées sous | Prévision LFI 2018 | 501 482 222 | 235 679 925 |  | 16 100 000 |  | 753 262 147 | 753 562 147 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2018 | 501 482 222 | 235 679 925 |  | 16 100 000 |  | 753 262 147 | 753 562 147 |
 | + | Consommation 2018 | 355 226 086 | 202 964 703 | 11 372 885 | 8 885 326 |  |  | 578 449 000 |
-| + main de justice |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2018 | 220 536 240 | 176 139 759 |  |  | 1 800 000 | 398 475 999 | 398 575 999 |
 | + | Consommation 2018 | 265 778 913 | 129 585 684 | 3 897 498 | 62 693 | 1 684 620 |  | 401 009 408 |
 | Total des AE prévues en LFI |  | 2 439 187 305 | 621 819 684 | 399 400 000 | 16 100 000 | 1 800 000 | 3 478 306 989 | 3 478 706 989 |
@@ -4408,12 +4401,10 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Garde et contrôle des personnes placées sous main de | Prévision LFI 2018 | 1 717 168 843 | 211 400 000 | 236 556 639 |  |  | 2 165 125 482 | 2 165 125 482 |
+| 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2018 | 1 717 168 843 | 211 400 000 | 236 556 639 |  |  | 2 165 125 482 | 2 165 125 482 |
 | + | Consommation 2018 | 1 808 914 432 | 240 150 908 | 177 785 810 | -423 720 |  |  | 2 226 427 430 |
-| + justice |  |  |  |  |  |  |  |  |
-| 02 – Accueil et accompagnement des personnes placées sous | Prévision LFI 2018 | 501 482 222 | 521 255 244 |  | 16 100 000 |  | 1 038 837 466 | 1 039 137 466 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2018 | 501 482 222 | 521 255 244 |  | 16 100 000 |  | 1 038 837 466 | 1 039 137 466 |
 | + | Consommation 2018 | 355 226 086 | 524 829 247 | 8 939 273 | 8 909 254 |  |  | 897 903 860 |
-| + main de justice |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2018 | 220 536 240 | 119 799 943 |  |  | 3 600 000 | 343 936 183 | 344 036 183 |
 | + | Consommation 2018 | 265 778 913 | 101 862 273 | 3 391 208 | 141 251 | 2 128 980 |  | 373 302 625 |
 | Total des CP prévus en LFI |  | 2 439 187 305 | 852 455 187 | 236 556 639 | 16 100 000 | 3 600 000 | 3 547 899 131 | 3 548 299 131 |

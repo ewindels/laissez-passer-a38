@@ -184,12 +184,10 @@ La quatrième section comporte une unique action : « Avances remboursables et p
 | + | Exécution |  | 0 | 200 802 916 | -200 802 916 |
 | 869 - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris - Charles-de-Gaulle | Prévision LFI |  | 0 | 225 500 000 |  |
 | + | Exécution |  | 0 | 200 802 916 |  |
-| › Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le | Prévision LFI |  | 0 | 0 |  |
+| › Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | Prévision LFI |  | 0 | 0 |  |
 | + | Exécution | 25 995 644 | 0 | 0 | \+25 995 644 |
-| + conflit en Ukraine |  |  |  |  |  |
-| 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en | Prévision LFI |  | 0 | 0 |  |
+| 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | Prévision LFI |  | 0 | 0 |  |
 | + | Exécution |  | 0 | 0 |  |
-| + Ukraine |  |  |  |  |  |
 | Total et solde | Prévision LFI | 307 408 754 | 25 050 000 | 250 550 000 | \+56 858 754 |
 | + | Exécution | 143 360 526 | 130 200 000 | 360 452 916 | -217 092 390 |
 | Solde cumulé du compte depuis sa création |  |  |  |  | -4 758 057 952 |

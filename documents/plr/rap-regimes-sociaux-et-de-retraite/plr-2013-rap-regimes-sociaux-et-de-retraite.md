@@ -194,8 +194,8 @@ L’exercice 2013 confirme la tendance, observée depuis 2009, de changements de
 | + | Consommation | 3 567 055 | 3 300 000 | 3 567 055 | 3 300 000 |
 | 07 Versements liés à la liquidation de l’ORTF | Prévision LFI y.c. FDC et ADP | 600 000 | 520 000 | 600 000 | 520 000 |
 | + | Consommation | 482 000 | 343 600 | 482 000 | 406 600 |
-| 09 Contributions exceptionnelles au compte d’affectation spéciale | Prévision LFI y.c. FDC et ADP | 250 000 000 |  | 250 000 000 |  |
-| + "Pensions" | Consommation | 376 353 133 |  | 376 353 133 |  |
+| 09 Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI y.c. FDC et ADP | 250 000 000 |  | 250 000 000 |  |
+| + | Consommation | 376 353 133 |  | 376 353 133 |  |
 | 10 Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  | 14 570 000 | -8 022 069 | 14 570 000 | -8 022 069 |
 <!-- /tableau -->
 
@@ -1071,8 +1071,7 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » affiche un résu
 | 03 | Action sanitaire et sociale des marins | Prévision LFI 2013 | 1 090 000 | 5 070 000 | 6 160 000 | 6 160 000 |
 | + |  | Consommation 2013 | 1 090 000 | 5 070 000 | 6 160 000 |  |
 | Total des AE prévues en LFI |  |  | 11 782 000 | 828 218 000 | 840 000 000 | 840 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des AE ouvertes |  |  | 840 000 000 |  | 840 000 000 |  |
 | Total des AE consommées |  |  | 11 782 000 | 828 218 000 | 840 000 000 |  |
 <!-- /tableau -->
@@ -1089,8 +1088,7 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » affiche un résu
 | 03 | Action sanitaire et sociale des marins | Prévision LFI 2013 | 1 090 000 | 5 070 000 | 6 160 000 | 6 160 000 |
 | + |  | Consommation 2013 | 1 090 000 | 5 070 000 | 6 160 000 |  |
 | Total des CP prévus en LFI |  |  | 11 782 000 | 828 218 000 | 840 000 000 | 840 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des CP ouverts |  |  | 840 000 000 |  | 840 000 000 |  |
 | Total des CP consommés |  |  | 11 782 000 | 828 218 000 | 840 000 000 |  |
 <!-- /tableau -->
@@ -1994,9 +1992,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI |  | 1 348 927 830 | 1 348 927 830 |  | 1 348 927 830 | 1 348 927 830 |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 1 348 927 830 | 1 348 927 830 |  | 1 348 927 830 | 1 348 927 830 |
 | + |  | Consommation |  | 1 328 482 400 | 1 328 482 400 |  | 1 328 482 400 | 1 328 482 400 |
-| + | nationale de sécurité sociale dans les mines |  |  |  |  |  |  |  |
 | 02 | Régime de retraite de la SEITA | Prévision LFI |  | 165 510 000 | 165 510 000 |  | 165 510 000 | 165 510 000 |
 | + |  | Consommation |  | 165 510 000 | 165 510 000 |  | 165 510 000 | 165 510 000 |
 | 03 | Caisse des retraites de l’Imprimerie nationale |  |  | 70 000 | 70 000 |  | 70 000 | 70 000 |

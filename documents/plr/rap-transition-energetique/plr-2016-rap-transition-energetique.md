@@ -303,11 +303,11 @@ La loi de transition énergétique pour la croissance verte prévoit que des app
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Soutien aux énergies renouvelables | Prévision LFI 2016 | 3 633 000 000 | 3 633 000 000 |
-| + électriques(nouveau) | Consommation 2016 | 3 557 961 748 |  |
+| 01 – Soutien aux énergies renouvelables électriques(nouveau) | Prévision LFI 2016 | 3 633 000 000 | 3 633 000 000 |
+| + | Consommation 2016 | 3 557 961 748 |  |
 | 02 – Soutien à l'effacement de consommation électrique(nouveau) |  |  |  |
-| 03 – Soutien à l'injection de bio- | Prévision LFI 2016 | 17 000 000 | 17 000 000 |
-| + méthane(nouveau) | Consommation 2016 | 21 143 351 |  |
+| 03 – Soutien à l'injection de bio-méthane(nouveau) | Prévision LFI 2016 | 17 000 000 | 17 000 000 |
+| + | Consommation 2016 | 21 143 351 |  |
 | Total des AE prévues en LFI |  | 3 650 000 000 | 3 650 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+193 433 000 |  |
@@ -322,11 +322,11 @@ La loi de transition énergétique pour la croissance verte prévoit que des app
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Soutien aux énergies renouvelables | Prévision LFI 2016 | 3 633 000 000 | 3 633 000 000 |
-| + électriques(nouveau) | Consommation 2016 | 3 557 961 748 |  |
+| 01 – Soutien aux énergies renouvelables électriques(nouveau) | Prévision LFI 2016 | 3 633 000 000 | 3 633 000 000 |
+| + | Consommation 2016 | 3 557 961 748 |  |
 | 02 – Soutien à l'effacement de consommation électrique(nouveau) |  |  |  |
-| 03 – Soutien à l'injection de bio- | Prévision LFI 2016 | 17 000 000 | 17 000 000 |
-| + méthane(nouveau) | Consommation 2016 | 21 143 351 |  |
+| 03 – Soutien à l'injection de bio-méthane(nouveau) | Prévision LFI 2016 | 17 000 000 | 17 000 000 |
+| + | Consommation 2016 | 21 143 351 |  |
 | Total des CP prévus en LFI |  | 3 650 000 000 | 3 650 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+193 433 000 |  |
@@ -391,11 +391,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux énergies renouvelables | Prévision LFI |  | 3 633 000 000 | 3 633 000 000 |  | 3 633 000 000 | 3 633 000 000 |
-| + électriques(nouveau) | Consommation |  | 3 557 961 748 | 3 557 961 748 |  | 3 557 961 748 | 3 557 961 748 |
+| 01 – Soutien aux énergies renouvelables électriques(nouveau) | Prévision LFI |  | 3 633 000 000 | 3 633 000 000 |  | 3 633 000 000 | 3 633 000 000 |
+| + | Consommation |  | 3 557 961 748 | 3 557 961 748 |  | 3 557 961 748 | 3 557 961 748 |
 | 02 – Soutien à l'effacement de consommation électrique(nouveau) |  |  |  |  |  |  |  |
-| 03 – Soutien à l'injection de bio- | Prévision LFI |  | 17 000 000 | 17 000 000 |  | 17 000 000 | 17 000 000 |
-| + méthane(nouveau) | Consommation |  | 21 143 351 | 21 143 351 |  | 21 143 351 | 21 143 351 |
+| 03 – Soutien à l'injection de bio-méthane(nouveau) | Prévision LFI |  | 17 000 000 | 17 000 000 |  | 17 000 000 | 17 000 000 |
+| + | Consommation |  | 21 143 351 | 21 143 351 |  | 21 143 351 | 21 143 351 |
 | Total des crédits prévus en LFI |  |  | 3 650 000 000 | 3 650 000 000 |  | 3 650 000 000 | 3 650 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+193 433 000 | \+193 433 000 |  | \+193 433 000 | \+193 433 000 |
 | Total des crédits ouverts |  |  | 3 843 433 000 | 3 843 433 000 |  | 3 843 433 000 | 3 843 433 000 |
@@ -663,11 +663,11 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Désendettement vis-à-vis des | Prévision LFI 2016 | 194 000 000 | 194 000 000 |
-| + opérateurs supportant des charges de service public de l'électricité(nouveau) | Consommation 2016 | 199 653 492 |  |
+| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité(nouveau) | Prévision LFI 2016 | 194 000 000 | 194 000 000 |
+| + | Consommation 2016 | 199 653 492 |  |
 | 02 – Versement au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la TICFE(nouveau) |  | 0 | 0 |
-| 03 – Versements au profit de la CDC | Prévision LFI 2016 | 530 000 000 | 530 000 000 |
-| + correspondant à des remboursements partiels de CSPE(nouveau) | Consommation 2016 | 157 573 139 |  |
+| 03 – Versements au profit de la CDC correspondant à des remboursements partiels de CSPE(nouveau) | Prévision LFI 2016 | 530 000 000 | 530 000 000 |
+| + | Consommation 2016 | 157 573 139 |  |
 | Total des AE prévues en LFI |  | 724 000 000 | 724 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -361 600 000 |  |
@@ -682,11 +682,11 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Désendettement vis-à-vis des | Prévision LFI 2016 | 194 000 000 | 194 000 000 |
-| + opérateurs supportant des charges de service public de l'électricité(nouveau) | Consommation 2016 | 199 653 492 |  |
+| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité(nouveau) | Prévision LFI 2016 | 194 000 000 | 194 000 000 |
+| + | Consommation 2016 | 199 653 492 |  |
 | 02 – Versement au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la TICFE(nouveau) |  | 0 | 0 |
-| 03 – Versements au profit de la CDC | Prévision LFI 2016 | 530 000 000 | 530 000 000 |
-| + correspondant à des remboursements partiels de CSPE(nouveau) | Consommation 2016 | 157 573 139 |  |
+| 03 – Versements au profit de la CDC correspondant à des remboursements partiels de CSPE(nouveau) | Prévision LFI 2016 | 530 000 000 | 530 000 000 |
+| + | Consommation 2016 | 157 573 139 |  |
 | Total des CP prévus en LFI |  | 724 000 000 | 724 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -361 600 000 |  |
@@ -751,12 +751,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Désendettement vis-à-vis des | Prévision LFI |  | 194 000 000 | 194 000 000 |  | 194 000 000 | 194 000 000 |
-| + opérateurs supportant des charges de service public de l'électricité(nouveau) | Consommation |  | 199 653 492 | 199 653 492 |  | 199 653 492 | 199 653 492 |
+| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité(nouveau) | Prévision LFI |  | 194 000 000 | 194 000 000 |  | 194 000 000 | 194 000 000 |
+| + | Consommation |  | 199 653 492 | 199 653 492 |  | 199 653 492 | 199 653 492 |
 | 02 – Versement au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la TICFE(nouveau) |  |  | 0 | 0 |  | 0 | 0 |
-| 03 – Versements au profit de la CDC | Prévision LFI |  | 530 000 000 | 530 000 000 |  | 530 000 000 | 530 000 000 |
-| + correspondant à des remboursements partiels de | Consommation |  | 157 573 139 | 157 573 139 |  | 157 573 139 | 157 573 139 |
-| + CSPE(nouveau) |  |  |  |  |  |  |  |
+| 03 – Versements au profit de la CDC correspondant à des remboursements partiels de CSPE(nouveau) | Prévision LFI |  | 530 000 000 | 530 000 000 |  | 530 000 000 | 530 000 000 |
+| + | Consommation |  | 157 573 139 | 157 573 139 |  | 157 573 139 | 157 573 139 |
 | Total des crédits prévus en LFI |  |  | 724 000 000 | 724 000 000 |  | 724 000 000 | 724 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -361 600 000 | -361 600 000 |  | -361 600 000 | -361 600 000 |
 | Total des crédits ouverts |  |  | 362 400 000 | 362 400 000 |  | 362 400 000 | 362 400 000 |

@@ -343,9 +343,8 @@ Comme le montre l’enquête annuelle « Dialogue social en entreprise » réali
 | + | PLF 2026 | 798 241 002 | -6,55 % |  | 809 058 448 | -5,28 % |  |
 | › 04-02 – Structures d'accompagnement des jeunes vers l'emploi | LFI 2025 | 118 759 421 |  |  | 135 017 769 |  |  |
 | + | PLF 2026 | 122 866 438 | \+3,46 % |  | 139 067 855 | \+3,00 % |  |
-| 103 – Accompagnement des mutations économiques et développement de | LFI 2025 | 10 340 666 775 |  |  | 10 855 207 839 |  |  |
+| 103 – Accompagnement des mutations économiques et développement de l'emploi | LFI 2025 | 10 340 666 775 |  |  | 10 855 207 839 |  |  |
 | + | PLF 2026 | 8 148 609 571 | -21,20 % | 626 957 148 | 8 747 467 735 | -19,42 % | 570 000 000 |
-| + l'emploi |  |  |  |  |  |  |  |
 | 01 – Développement des compétences par l'alternance | LFI 2025 | 4 442 703 668 |  |  | 4 774 235 498 |  |  |
 | + | PLF 2026 | 3 207 632 153 | -27,80 % |  | 3 418 355 089 | -28,40 % |  |
 | › 01-01 – Dispositifs de soutien au déploiement de l'apprentissage | LFI 2025 | 1 984 540 |  |  | 2 222 040 |  |  |
@@ -354,9 +353,8 @@ Comme le montre l’enquête annuelle « Dialogue social en entreprise » réali
 | + | PLF 2026 | 2 158 331 172 | -30,98 % |  | 2 368 652 187 | -30,99 % |  |
 | › 01-03 – Exonérations liées à l'apprentissage | LFI 2025 | 1 309 574 227 |  |  | 1 309 574 227 |  |  |
 | + | PLF 2026 | 1 042 634 359 | -20,38 % |  | 1 042 634 359 | -20,38 % |  |
-| › 01-04 – Financement des contrats de professionnalisation dans le cadre d'une | LFI 2025 | 4 000 000 |  |  | 29 901 809 |  |  |
+| › 01-04 – Financement des contrats de professionnalisation dans le cadre d'une formation continue | LFI 2025 | 4 000 000 |  |  | 29 901 809 |  |  |
 | + | PLF 2026 | 4 678 339 | \+16,96 % |  | 4 842 760 | -83,80 % |  |
-| + formation continue |  |  |  |  |  |  |  |
 | 02 – Formation professionnelle des demandeurs d'emploi | LFI 2025 | 852 840 341 |  |  | 903 757 652 |  |  |
 | + | PLF 2026 | 438 136 595 | -48,63 % | 626 957 148 | 755 069 523 | -16,45 % | 570 000 000 |
 | › 02-01 – Formation des demandeurs d'emploi aux métiers recrutant sur le marché du travail | LFI 2025 | 849 628 947 |  |  | 900 546 258 |  |  |
@@ -368,9 +366,8 @@ Comme le montre l’enquête annuelle « Dialogue social en entreprise » réali
 | sur l'emploi |  |  |  |  |  |  |  |
 | › 03-01 – Activité partielle | LFI 2025 | 154 900 000 |  |  | 154 900 000 |  |  |
 | + | PLF 2026 | 220 009 595 | \+42,03 % |  | 220 009 595 | \+42,03 % |  |
-| › 03-02 – Préservation de l'emploi face aux mutations et difficultés économiques et | LFI 2025 | 2 300 000 |  |  | 2 300 000 |  |  |
+| › 03-02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | LFI 2025 | 2 300 000 |  |  | 2 300 000 |  |  |
 | + | PLF 2026 | 2 300 000 |  |  | 2 300 000 |  |  |
-| + sectorielles et accompagnement des licenciements |  |  |  |  |  |  |  |
 | › 03-03 – Anticipation des besoins en compétences | LFI 2025 | 43 124 378 |  |  | 43 085 049 |  |  |
 | + | PLF 2026 | 29 858 040 | -30,76 % |  | 32 786 786 | -23,90 % |  |
 | › 03-04 – Évaluation et certification des compétences | LFI 2025 | 3 000 000 |  |  | 42 398 059 |  |  |
@@ -383,9 +380,8 @@ Comme le montre l’enquête annuelle « Dialogue social en entreprise » réali
 | + | PLF 2026 | 3 566 592 328 | -6,66 % |  | 3 618 756 394 | -7,50 % |  |
 | › 05-02 – Exonérations TEPA | LFI 2025 | 860 241 126 |  |  | 860 241 126 |  |  |
 | + | PLF 2026 | 884 326 657 | \+2,80 % |  | 884 326 657 | \+2,80 % |  |
-| › 05-03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de | LFI 2025 | 88 802 252 |  |  | 88 802 252 |  |  |
+| › 05-03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de zones géographiques en difficulté | LFI 2025 | 88 802 252 |  |  | 88 802 252 |  |  |
 | + | PLF 2026 | 77 166 007 | -13,10 % |  | 77 166 007 | -13,10 % |  |
-| + zones géographiques en difficulté |  |  |  |  |  |  |  |
 | › 05-04 – Emplois francs | LFI 2025 |  |  |  | 91 434 615 |  |  |
 | + | PLF 2026 |  |  |  | 52 164 066 | -42,95 % |  |
 | › 05-05 – Mesures d'accompagnement à la création d'entreprises | LFI 2025 | 19 500 000 |  |  | 19 500 000 |  |  |
@@ -408,17 +404,14 @@ Comme le montre l’enquête annuelle « Dialogue social en entreprise » réali
 | + | PLF 2026 | 8 500 000 | -14,66 % |  | 8 500 000 | -14,66 % |  |
 | 07 – Fonds social européen - Assistance technique | LFI 2025 |  |  | 12 200 000 |  |  | 12 200 000 |
 | + | PLF 2026 |  |  | 12 800 000 |  |  | 12 800 000 |
-| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation | LFI 2025 | 200 441 795 |  |  | 200 441 795 |  |  |
+| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation professionnelle | LFI 2025 | 200 441 795 |  |  | 200 441 795 |  |  |
 | + | PLF 2026 | 209 536 076 | \+4,54 % |  | 209 536 076 | \+4,54 % |  |
-| + professionnelle |  |  |  |  |  |  |  |
 | 21 – Personnels mettant en œuvre les politiques sociales et de la santé | LFI 2025 | 321 471 516 |  |  | 321 471 516 |  |  |
 | + | PLF 2026 | 318 713 193 | -0,86 % |  | 318 713 193 | -0,86 % |  |
-| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de | LFI 2025 | 369 762 010 |  |  | 369 762 010 |  |  |
+| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2025 | 369 762 010 |  |  | 369 762 010 |  |  |
 | + | PLF 2026 | 372 830 299 | \+0,83 % |  | 372 830 299 | \+0,83 % |  |
-| + l'emploi et des relations du travail |  |  |  |  |  |  |  |
-| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et | LFI 2025 | 16 086 344 |  |  | 16 086 344 |  |  |
+| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et les hommes | LFI 2025 | 16 086 344 |  |  | 16 086 344 |  |  |
 | + | PLF 2026 | 16 140 479 | \+0,34 % |  | 16 140 479 | \+0,34 % |  |
-| + les hommes |  |  |  |  |  |  |  |
 | 24 – Personnels transversaux et de soutien | LFI 2025 | 161 216 423 |  |  | 161 216 423 |  |  |
 | + | PLF 2026 | 160 058 961 | -0,72 % |  | 160 058 961 | -0,72 % |  |
 | 31 – Affaires immobilières | LFI 2025 | 33 800 000 |  |  | 116 000 000 |  |  |
@@ -1149,8 +1142,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 0 | 0 | 68 827 301 | 68 827 301 | 0 |
 | › 03.06 – Exonérations liées aux structures agréées | LFI 2025 | 0 | 0 | 9 873 602 | 9 873 602 | 0 |
 | + | PLF 2026 | 0 | 0 | 10 476 579 | 10 476 579 | 0 |
-| 04 – Insertion des jeunes sur le marché du travail- | LFI 2025 | 85 759 440 | 2 044 356 | 885 150 257 | 972 954 053 | 0 |
-| + Contrat d'engagement jeunes (CEJ) | PLF 2026 | 73 909 440 | 1 025 661 | 846 172 339 | 921 107 440 | 0 |
+| 04 – Insertion des jeunes sur le marché du travail-Contrat d'engagement jeunes (CEJ) | LFI 2025 | 85 759 440 | 2 044 356 | 885 150 257 | 972 954 053 | 0 |
+| + | PLF 2026 | 73 909 440 | 1 025 661 | 846 172 339 | 921 107 440 | 0 |
 | › 04.01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi | LFI 2025 | 14 350 000 | 0 | 839 844 632 | 854 194 632 | 0 |
 | + | PLF 2026 | 0 | 0 | 798 241 002 | 798 241 002 | 0 |
 | › 04.02 – Structures d'accompagnement des jeunes vers l'emploi | LFI 2025 | 71 409 440 | 2 044 356 | 45 305 625 | 118 759 421 | 0 |
@@ -1192,8 +1185,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2026 | 0 | 0 | 68 827 301 | 68 827 301 | 0 |
 | › 03.06 – Exonérations liées aux structures agréées | LFI 2025 | 0 | 0 | 9 873 602 | 9 873 602 | 0 |
 | + | PLF 2026 | 0 | 0 | 10 476 579 | 10 476 579 | 0 |
-| 04 – Insertion des jeunes sur le marché du travail- | LFI 2025 | 85 759 440 | 18 302 704 | 885 150 257 | 989 212 401 | 0 |
-| + Contrat d'engagement jeunes (CEJ) | PLF 2026 | 73 909 440 | 17 227 078 | 856 989 785 | 948 126 303 | 0 |
+| 04 – Insertion des jeunes sur le marché du travail-Contrat d'engagement jeunes (CEJ) | LFI 2025 | 85 759 440 | 18 302 704 | 885 150 257 | 989 212 401 | 0 |
+| + | PLF 2026 | 73 909 440 | 17 227 078 | 856 989 785 | 948 126 303 | 0 |
 | › 04.01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi | LFI 2025 | 14 350 000 | 0 | 839 844 632 | 854 194 632 | 0 |
 | + | PLF 2026 | 0 | 0 | 809 058 448 | 809 058 448 | 0 |
 | › 04.02 – Structures d'accompagnement des jeunes vers l'emploi | LFI 2025 | 71 409 440 | 18 302 704 | 45 305 625 | 135 017 769 | 0 |
@@ -6193,19 +6186,16 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Soutien au plan d'investissement dans les compétences | LFI 2025 | 0 | 9 960 534 | 0 | 0 | 9 960 534 | 0 |
 | + | PLF 2026 | 0 | 8 500 000 | 0 | 0 | 8 500 000 | 0 |
-| 07 – Fonds social européen - | LFI 2025 | 0 | 0 | 0 | 0 | 0 | 12 200 000 |
-| + Assistance technique | PLF 2026 | 0 | 0 | 0 | 0 | 0 | 12 800 000 |
-| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la | LFI 2025 | 200 441 795 | 0 | 0 | 0 | 200 441 795 | 0 |
+| 07 – Fonds social européen - Assistance technique | LFI 2025 | 0 | 0 | 0 | 0 | 0 | 12 200 000 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 | 0 | 12 800 000 |
+| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation professionnelle | LFI 2025 | 200 441 795 | 0 | 0 | 0 | 200 441 795 | 0 |
 | + | PLF 2026 | 209 536 076 | 0 | 0 | 0 | 209 536 076 | 0 |
-| + formation professionnelle |  |  |  |  |  |  |  |
 | 21 – Personnels mettant en œuvre les politiques sociales et de la santé | LFI 2025 | 321 471 516 | 0 | 0 | 0 | 321 471 516 | 0 |
 | + | PLF 2026 | 318 713 193 | 0 | 0 | 0 | 318 713 193 | 0 |
-| 22 – Personnels mettant en œuvre les politiques d'amélioration de la | LFI 2025 | 369 762 010 | 0 | 0 | 0 | 369 762 010 | 0 |
+| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2025 | 369 762 010 | 0 | 0 | 0 | 369 762 010 | 0 |
 | + | PLF 2026 | 372 830 299 | 0 | 0 | 0 | 372 830 299 | 0 |
-| + qualité de l'emploi et des relations du travail |  |  |  |  |  |  |  |
-| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les | LFI 2025 | 16 086 344 | 0 | 0 | 0 | 16 086 344 | 0 |
+| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et les hommes | LFI 2025 | 16 086 344 | 0 | 0 | 0 | 16 086 344 | 0 |
 | + | PLF 2026 | 16 140 479 | 0 | 0 | 0 | 16 140 479 | 0 |
-| + femmes et les hommes |  |  |  |  |  |  |  |
 | 24 – Personnels transversaux et de soutien | LFI 2025 | 161 216 423 | 0 | 0 | 0 | 161 216 423 | 0 |
 | + | PLF 2026 | 160 058 961 | 0 | 0 | 0 | 160 058 961 | 0 |
 | 31 – Affaires immobilières | LFI 2025 | 0 | 27 605 075 | 6 194 925 | 0 | 33 800 000 | 0 |
@@ -6240,19 +6230,16 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Soutien au plan d'investissement dans les compétences | LFI 2025 | 0 | 9 960 045 | 0 | 0 | 9 960 045 | 0 |
 | + | PLF 2026 | 0 | 8 500 000 | 0 | 0 | 8 500 000 | 0 |
-| 07 – Fonds social européen - | LFI 2025 | 0 | 0 | 0 | 0 | 0 | 12 200 000 |
-| + Assistance technique | PLF 2026 | 0 | 0 | 0 | 0 | 0 | 12 800 000 |
-| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la | LFI 2025 | 200 441 795 | 0 | 0 | 0 | 200 441 795 | 0 |
+| 07 – Fonds social européen - Assistance technique | LFI 2025 | 0 | 0 | 0 | 0 | 0 | 12 200 000 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 | 0 | 12 800 000 |
+| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation professionnelle | LFI 2025 | 200 441 795 | 0 | 0 | 0 | 200 441 795 | 0 |
 | + | PLF 2026 | 209 536 076 | 0 | 0 | 0 | 209 536 076 | 0 |
-| + formation professionnelle |  |  |  |  |  |  |  |
 | 21 – Personnels mettant en œuvre les politiques sociales et de la santé | LFI 2025 | 321 471 516 | 0 | 0 | 0 | 321 471 516 | 0 |
 | + | PLF 2026 | 318 713 193 | 0 | 0 | 0 | 318 713 193 | 0 |
-| 22 – Personnels mettant en œuvre les politiques d'amélioration de la | LFI 2025 | 369 762 010 | 0 | 0 | 0 | 369 762 010 | 0 |
+| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2025 | 369 762 010 | 0 | 0 | 0 | 369 762 010 | 0 |
 | + | PLF 2026 | 372 830 299 | 0 | 0 | 0 | 372 830 299 | 0 |
-| + qualité de l'emploi et des relations du travail |  |  |  |  |  |  |  |
-| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les | LFI 2025 | 16 086 344 | 0 | 0 | 0 | 16 086 344 | 0 |
+| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et les hommes | LFI 2025 | 16 086 344 | 0 | 0 | 0 | 16 086 344 | 0 |
 | + | PLF 2026 | 16 140 479 | 0 | 0 | 0 | 16 140 479 | 0 |
-| + femmes et les hommes |  |  |  |  |  |  |  |
 | 24 – Personnels transversaux et de soutien | LFI 2025 | 161 216 423 | 0 | 0 | 0 | 161 216 423 | 0 |
 | + | PLF 2026 | 160 058 961 | 0 | 0 | 0 | 160 058 961 | 0 |
 | 31 – Affaires immobilières | LFI 2025 | 0 | 49 976 985 | 66 023 015 | 0 | 116 000 000 | 0 |

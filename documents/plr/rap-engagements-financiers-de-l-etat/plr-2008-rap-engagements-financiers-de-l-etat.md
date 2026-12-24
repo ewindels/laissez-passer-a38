@@ -1685,11 +1685,11 @@ Stabilisation de taux d’intérêts Natixis : cette procédure, qui permet aux 
 | + |  | Consommation 2007 | 13 000 000 | 13 000 000 |
 | › 04 | Développement international de l’économie française | Prévision LFI 2007 | 52 000 000 | 52 000 000 |
 | + |  | Consommation 2007 | 40 700 000 | 40 700 000 |
-| › 04-01 | Assurance-crédit |  |  |  |
-| + | 04-02 Assurance-prospection | Prévision LFI 2007 | 32 000 000 | 32 000 000 |
+| › 04-01 | Assurance-crédit 04-02 Assurance-prospection |  |  |  |
+| + |  | Prévision LFI 2007 | 32 000 000 | 32 000 000 |
 | + |  | Consommation 2007 | 29 300 000 | 29 300 000 |
-| › 04-03 | Garantie de change |  |  |  |
-| + | 04-04 Garantie du risque économique | Prévision LFI 2007 | 20 000 000 | 20 000 000 |
+| › 04-03 | Garantie de change 04-04 Garantie du risque économique |  |  |  |
+| + |  | Prévision LFI 2007 | 20 000 000 | 20 000 000 |
 | + |  | Consommation 2007 | 11 400 000 | 11 400 000 |
 | › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  |  |  |
 | › 05 | Autres garanties | Prévision LFI 2007 | 179 100 000 | 179 100 000 |
@@ -1715,11 +1715,11 @@ Stabilisation de taux d’intérêts Natixis : cette procédure, qui permet aux 
 | + |  | Consommation 2007 | 13 000 000 | 13 000 000 |
 | › 04 | Développement international de l’économie française | Prévision LFI 2007 | 52 000 000 | 52 000 000 |
 | + |  | Consommation 2007 | 40 700 000 | 40 700 000 |
-| › 04-01 | Assurance-crédit |  |  |  |
-| + | 04-02 Assurance-prospection | Prévision LFI 2007 | 32 000 000 | 32 000 000 |
+| › 04-01 | Assurance-crédit 04-02 Assurance-prospection |  |  |  |
+| + |  | Prévision LFI 2007 | 32 000 000 | 32 000 000 |
 | + |  | Consommation 2007 | 29 300 000 | 29 300 000 |
-| › 04-03 | Garantie de change |  |  |  |
-| + | 04-04 Garantie du risque économique | Prévision LFI 2007 | 20 000 000 | 20 000 000 |
+| › 04-03 | Garantie de change 04-04 Garantie du risque économique |  |  |  |
+| + |  | Prévision LFI 2007 | 20 000 000 | 20 000 000 |
 | + |  | Consommation 2007 | 11 400 000 | 11 400 000 |
 | › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  |  |  |
 | › 05 | Autres garanties | Prévision LFI 2007 | 179 100 000 | 179 100 000 |

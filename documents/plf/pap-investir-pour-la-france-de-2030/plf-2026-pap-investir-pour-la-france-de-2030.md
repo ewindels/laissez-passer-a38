@@ -368,8 +368,8 @@ Dans leur conception, les actions du PIA et de France 2030 visent à financer de
 | + | PLF 2026 | 450 000 000 |  |  | 1 374 439 597 | \+76,52 % |  |
 | 01 – Financements de l'écosystème ESRI et valorisation | LFI 2025 |  |  |  | 120 000 000 |  |  |
 | + | PLF 2026 | 450 000 000 |  |  | 642 172 197 | \+435,14 % |  |
-| 02 – Aides à l'innovation « bottom-up » | LFI 2025 |  |  |  | 463 634 101 |  |  |
-| + (subventions et prêts) | PLF 2026 |  |  |  | 647 267 400 | \+39,61 % |  |
+| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) | LFI 2025 |  |  |  | 463 634 101 |  |  |
+| + | PLF 2026 |  |  |  | 647 267 400 | \+39,61 % |  |
 | 03 – Aides à l’innovation « bottom-up » (fonds propres) | LFI 2025 |  |  |  | 195 000 000 |  |  |
 | + | PLF 2026 |  |  |  | 85 000 000 | -56,41 % |  |
 | Totaux | LFI 2025 |  |  |  | 5 265 285 842 |  |  |

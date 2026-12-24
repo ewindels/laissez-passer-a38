@@ -1763,8 +1763,7 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | + | Consommation 2015 | 5 000 000 |  |
 | 05 – Autres garanties |  | 17 666 523 | 17 666 523 |
 | Total des AE prévues en LFI |  | 187 966 523 | 187 966 523 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |
 | Total des AE ouvertes |  | 187 966 523 |  |
 | Total des AE consommées |  | 145 500 572 |  |
 <!-- /tableau -->
@@ -1798,8 +1797,7 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | + | Consommation 2015 | 5 000 000 |  |
 | 05 – Autres garanties |  | 17 666 523 | 17 666 523 |
 | Total des CP prévus en LFI |  | 187 966 523 | 187 966 523 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |
 | Total des CP ouverts |  | 187 966 523 |  |
 | Total des CP consommés |  | 145 500 572 |  |
 <!-- /tableau -->

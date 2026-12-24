@@ -1847,9 +1847,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 1 524 118 | 4 407 | 1 528 525 | 1 524 118 | 4 407 | 1 528 525 |
 | 04 – Gestion du régime | Prévision LFI |  | 6 435 000 | 6 435 000 |  | 6 435 000 | 6 435 000 |
 | + | Consommation |  | 7 525 878 | 7 525 878 |  | 7 525 878 | 7 525 878 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires | Prévision LFI | 52 948 944 | 560 000 | 53 508 944 | 52 948 944 | 560 000 | 53 508 944 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI | 52 948 944 | 560 000 | 53 508 944 | 52 948 944 | 560 000 | 53 508 944 |
 | + | Consommation | 52 942 163 | 560 073 | 53 502 236 | 52 942 163 | 560 073 | 53 502 236 |
-| + (RATOCEM) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 1 926 652 951 | 6 995 000 | 1 933 647 951 | 1 926 652 951 | 6 995 000 | 1 933 647 951 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+55 555 561 | \+3 156 601 | \+58 712 162 | \+55 555 561 | \+3 156 601 | \+58 712 162 |
 | Total des crédits ouverts |  | 1 982 208 512 | 10 151 601 | 1 992 360 113 | 1 982 208 512 | 10 151 601 | 1 992 360 113 |
@@ -2315,9 +2314,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 19 038 411 | 19 038 411 |  | 19 038 411 | 19 038 411 |
 | 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI |  | 48 028 | 48 028 |  | 48 028 | 48 028 |
 | + | Consommation |  | 40 050 | 40 050 |  | 40 050 | 40 050 |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive | Prévision LFI |  | 12 559 000 | 12 559 000 |  | 12 559 000 | 12 559 000 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI |  | 12 559 000 | 12 559 000 |  | 12 559 000 | 12 559 000 |
 | + | Consommation |  | 11 922 019 | 11 922 019 |  | 11 922 019 | 11 922 019 |
-| + victimes d'accident |  |  |  |  |  |  |  |
 | 07 – Pensions de l'ORTF | Prévision LFI |  | 120 000 | 120 000 |  | 120 000 | 120 000 |
 | + | Consommation |  | 107 939 | 107 939 |  | 107 939 | 107 939 |
 | Total des crédits prévus en LFI * |  | 16 000 000 | 1 604 039 686 | 1 620 039 686 | 16 000 000 | 1 604 039 686 | 1 620 039 686 |

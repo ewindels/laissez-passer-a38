@@ -867,9 +867,8 @@ Les formations administratives ont rendu plus de 98 % de leurs avis dans un dél
 | + | Consommation 2023 | 195 093 309 | 0 |  |  |  | 195 093 309 |
 | 04 – Fonction consultative | Prévision LFI 2023 | 16 760 013 |  |  |  | 16 760 013 | 16 760 013 |
 | + | Consommation 2023 | 15 616 965 |  |  |  |  | 15 616 965 |
-| 05 – Fonction études, expertise et services rendus aux administrations de | Prévision LFI 2023 | 12 708 723 |  |  |  | 12 708 723 | 12 708 723 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI 2023 | 12 708 723 |  |  |  | 12 708 723 | 12 708 723 |
 | + | Consommation 2023 | 12 592 601 |  |  |  |  | 12 592 601 |
-| + l'État et des collectivités |  |  |  |  |  |  |  |
 | 06 – Soutien | Prévision LFI 2023 | 48 123 806 | 153 214 845 | 52 014 850 |  | 253 353 501 | 253 530 634 |
 | + | Consommation 2023 | 46 864 849 | 103 787 578 | 11 580 152 | 1 750 |  | 162 234 330 |
 | 07 – Cour nationale du droit d'asile | Prévision LFI 2023 | 47 987 866 |  |  |  | 47 987 866 | 47 987 866 |
@@ -893,9 +892,8 @@ Les formations administratives ont rendu plus de 98 % de leurs avis dans un dél
 | + | Consommation 2023 | 195 093 309 |  |  |  |  | 195 093 309 |
 | 04 – Fonction consultative | Prévision LFI 2023 | 16 760 013 |  |  |  | 16 760 013 | 16 760 013 |
 | + | Consommation 2023 | 15 616 965 |  |  |  |  | 15 616 965 |
-| 05 – Fonction études, expertise et services rendus aux administrations de | Prévision LFI 2023 | 12 708 723 |  |  |  | 12 708 723 | 12 708 723 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI 2023 | 12 708 723 |  |  |  | 12 708 723 | 12 708 723 |
 | + | Consommation 2023 | 12 592 601 |  |  |  |  | 12 592 601 |
-| + l'État et des collectivités |  |  |  |  |  |  |  |
 | 06 – Soutien | Prévision LFI 2023 | 48 123 806 | 81 905 762 | 36 456 473 |  | 166 486 041 | 166 663 174 |
 | + | Consommation 2023 | 46 864 849 | 73 149 753 | 27 338 779 | 1 750 |  | 147 355 131 |
 | 07 – Cour nationale du droit d'asile | Prévision LFI 2023 | 47 987 866 |  |  |  | 47 987 866 | 47 987 866 |
@@ -3022,9 +3020,8 @@ Les communications du procureur général (CPG) peuvent être adressées sur pro
 | + | Consommation 2024 | 40 352 750 |  |  |  | 40 352 750 |  |
 | 25 – Information des citoyens | Prévision LFI 2024 | 8 629 199 |  |  |  | 8 629 199 | 8 629 199 |
 | + | Consommation 2024 | 8 479 304 |  |  |  | 8 479 304 |  |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2024 | 5 787 331 |  |  |  | 5 787 331 | 5 787 331 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2024 | 5 787 331 |  |  |  | 5 787 331 | 5 787 331 |
 | + | Consommation 2024 | 5 689 100 |  |  |  | 5 689 100 |  |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2024 | 30 161 049 | 25 502 661 | 375 000 | 47 000 | 56 085 710 | 56 206 710 |
 | + | Consommation 2024 | 28 212 578 | 25 445 155 | 93 293 | 57 285 | 53 808 311 |  |
 | 28 – Gouvernance des Finances publiques | Prévision LFI 2024 | 1 351 398 |  |  |  | 1 351 398 | 1 351 398 |
@@ -3053,13 +3050,12 @@ Les communications du procureur général (CPG) peuvent être adressées sur pro
 | + | Consommation 2024 | 40 352 750 |  |  |  | 40 352 750 |  |
 | 25 – Information des citoyens | Prévision LFI 2024 | 8 629 199 |  |  |  | 8 629 199 | 8 629 199 |
 | + | Consommation 2024 | 8 479 304 |  |  |  | 8 479 304 |  |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2024 | 5 787 331 |  |  |  | 5 787 331 | 5 787 331 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2024 | 5 787 331 |  |  |  | 5 787 331 | 5 787 331 |
 | + | Consommation 2024 | 5 689 100 |  |  |  | 5 689 100 |  |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2024 | 30 161 049 | 26 269 939 | 375 000 | 47 000 | 56 852 988 | 56 973 988 |
 | + | Consommation 2024 | 28 212 578 | 27 633 401 | 431 592 | 57 285 | 56 334 856 |  |
-| 28 – Gouvernance des Finances | Prévision LFI 2024 | 1 351 398 |  |  |  | 1 351 398 | 1 351 398 |
-| + publiques | Consommation 2024 | 934 967 |  |  |  | 934 967 |  |
+| 28 – Gouvernance des Finances publiques | Prévision LFI 2024 | 1 351 398 |  |  |  | 1 351 398 | 1 351 398 |
+| + | Consommation 2024 | 934 967 |  |  |  | 934 967 |  |
 | Total des CP prévus en LFI 227 855 284 26 969 939 375 000 47 000 |  |  |  |  |  | 255 247 223 | 259 877 223 |
 | Ouvertures / annulations par FdC et AdP +40 749 +4 705 055 (hors titre 2) |  |  |  |  |  | \+4 745 804 |  |
 | Ouvertures / annulations -3 115 080 -1 243 499 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -4 358 579 |  |
@@ -3089,9 +3085,8 @@ Les communications du procureur général (CPG) peuvent être adressées sur pro
 | + | Consommation 2023 | 37 516 416 |  |  |  |  | 37 516 416 |
 | 25 – Information des citoyens | Prévision LFI 2023 | 8 169 233 |  |  |  | 8 169 233 | 8 169 233 |
 | + | Consommation 2023 | 7 503 283 |  |  |  |  | 7 503 283 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2023 | 5 270 958 |  |  |  | 5 270 958 | 5 270 958 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2023 | 5 270 958 |  |  |  | 5 270 958 | 5 270 958 |
 | + | Consommation 2023 | 4 840 828 |  |  |  |  | 4 840 828 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2023 | 30 240 801 | 26 894 126 | 775 000 | 60 800 | 57 970 727 | 58 086 727 |
 | + | Consommation 2023 | 37 879 478 | 26 132 516 | 350 651 | 64 264 |  | 64 426 909 |
 | 28 – Gouvernance des Finances publiques | Prévision LFI 2023 | 1 320 333 |  |  |  | 1 320 333 | 1 320 333 |

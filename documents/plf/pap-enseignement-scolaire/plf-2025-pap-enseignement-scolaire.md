@@ -750,17 +750,16 @@ En 2023 le taux de poursuite des bacheliers dans l’enseignement supérieur pro
 | + | PLF 2025 | 237 501 389 | \+5,30 % |  | 237 501 389 | \+5,30 % |  |
 | 10 – Transports scolaires | LFI 2024 | 3 322 845 |  |  | 3 322 845 |  |  |
 | + | PLF 2025 | 3 322 845 |  |  | 3 322 845 |  |  |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et | LFI 2024 | 219 946 694 |  |  | 219 946 694 |  |  |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | LFI 2024 | 219 946 694 |  |  | 219 946 694 |  |  |
 | + | PLF 2025 | 232 627 664 | \+5,77 % |  | 232 627 664 | \+5,77 % |  |
-| + de la vie associative |  |  |  |  |  |  |  |
 | 143 – Enseignement technique agricole | LFI 2024 | 1 697 384 894 |  |  | 1 695 668 426 |  |  |
 | + | PLF 2025 | 1 732 853 134 | \+2,09 % |  | 1 731 053 134 | \+2,09 % |  |
 | 01 – Mise en oeuvre de l'enseignement dans les établissements publics | LFI 2024 | 905 668 778 |  |  | 905 668 778 |  |  |
 | + | PLF 2025 | 865 324 654 | -4,45 % |  | 865 324 654 | -4,45 % |  |
 | 02 – Mise en oeuvre des enseignements dans les établissements privés | LFI 2024 | 621 586 713 |  |  | 621 586 713 |  |  |
 | + | PLF 2025 | 728 009 322 | \+17,12 % |  | 728 009 322 | \+17,12 % |  |
-| 03 – Aide sociale aux élèves et santé scolaire | LFI 2024 | 73 817 009 |  |  | 73 900 541 |  |  |
-| + (enseignement public et privé) | PLF 2025 | 69 100 982 | -6,39 % |  | 69 190 982 | -6,37 % |  |
+| 03 – Aide sociale aux élèves et santé scolaire (enseignement public et privé) | LFI 2024 | 73 817 009 |  |  | 73 900 541 |  |  |
+| + | PLF 2025 | 69 100 982 | -6,39 % |  | 69 190 982 | -6,37 % |  |
 | 04 – Mise en œuvre de l'enseignement agricole dans les territoires | LFI 2024 | 7 097 930 |  |  | 5 297 930 |  |  |
 | + | PLF 2025 | 7 052 930 | -0,63 % |  | 5 252 930 | -0,85 % |  |
 | 05 – Moyens communs à l'enseignement technique agricole (public et privé) | LFI 2024 | 89 214 464 |  |  | 89 214 464 |  |  |
@@ -9762,9 +9761,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 208 358 264 | 29 143 125 | 0 | 0 | 237 501 389 | 0 |
 | 10 – Transports scolaires | LFI 2024 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | LFI 2024 | 219 946 694 | 0 | 0 | 0 | 219 946 694 | 0 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | LFI 2024 | 219 946 694 | 0 | 0 | 0 | 219 946 694 | 0 |
 | + | PLF 2025 | 232 627 664 | 0 | 0 | 0 | 232 627 664 | 0 |
-| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 2 030 419 956 | 688 585 898 | 215 982 298 | 10 560 833 | 2 945 548 985 | 11 610 000 |
 | + | PLF 2025 | 2 147 483 298 | 668 150 883 | 175 939 315 | 8 423 735 | 2 999 997 231 | 7 590 000 |
 <!-- /tableau -->
@@ -9796,9 +9794,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 208 358 264 | 29 143 125 | 0 | 0 | 237 501 389 | 0 |
 | 10 – Transports scolaires | LFI 2024 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | LFI 2024 | 219 946 694 | 0 | 0 | 0 | 219 946 694 | 0 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | LFI 2024 | 219 946 694 | 0 | 0 | 0 | 219 946 694 | 0 |
 | + | PLF 2025 | 232 627 664 | 0 | 0 | 0 | 232 627 664 | 0 |
-| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 2 030 419 956 | 664 150 643 | 167 053 361 | 12 160 833 | 2 873 784 793 | 11 610 000 |
 | + | PLF 2025 | 2 147 483 298 | 665 360 440 | 156 551 655 | 11 423 735 | 2 980 819 128 | 7 590 000 |
 <!-- /tableau -->
