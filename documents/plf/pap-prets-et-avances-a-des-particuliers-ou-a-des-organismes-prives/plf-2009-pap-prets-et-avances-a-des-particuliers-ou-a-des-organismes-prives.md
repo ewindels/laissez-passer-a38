@@ -1,0 +1,927 @@
+---
+id: plf-2009-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives
+titre: 'Projet annuel de performances : compte de concours financiers Prêts et avances à des particuliers ou à des organismes privés'
+sous_titre: Annexe au projet de loi de finances pour 2009
+emetteur: gouvernement
+millesime: 2009
+serie: plf-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives
+type: annexe-budgetaire
+date_publication: null
+langue: fr
+source:
+  page_publication: https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2009/plf-2009-comptes-concours-financiers-ccf
+  url: https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2009/pap/pdf/PLF2009_CS_PRETS_PARTICULIERS.pdf
+  recupere_le: '2026-12-15'
+  sha256: 51f1d4a2f2c95ae8c8998d5ce52326a6eb352ed61cd6b084eb0ecdbd53b77f7c
+  octets: 290789
+  pages: 42
+reutilisation:
+  regime: information-publique
+  licence: etalab-2.0
+errata: []
+---
+
+<!-- p. 1 -->
+<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
+
+# 2009
+
+### MISSION INTERMINISTÉRIELLE
+
+### PROJETS ANNUELS DE PERFORMANCES
+
+### ANNEXE AU PROJET DE LOI DE FINANCES POUR
+
+# PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
+
+Version du 29/09/2008 à 17:51:54
+
+<!-- p. 3 -->
+<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
+
+## NOTE EXPLICATIVE
+
+La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l’article 51 de la loi organique relative aux lois de finances du 1er août 2001 (LOLF).
+
+Conformément aux dispositions de la LOLF, cette annexe, relative à un compte de concours financiers, comporte notamment :
+
+- les évaluations de recettes annuelles du compte ;
+
+- les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
+
+- un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
+
+- présentation stratégique du PAP du programme ;
+
+- présentation du programme et des actions ;
+
+- objectifs et indicateurs de performances du programme ;
+
+- la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes. Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
+
+<!-- p. 5 -->
+
+## TABLE DES MATIÈRES
+
+### Compte de concours financiers
+
+<!-- sommaire -->
+- PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS — p. 7
+- Équilibre du compte et évaluation des recettes — p. 9
+- Récapitulation des crédits — p. 11
+- Programme 861 PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS — p. 15
+- Présentation stratégique du projet annuel de performances — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Présentation du programme et des actions — p. 20
+- Objectifs et indicateurs de performance — p. 24
+- Justification au premier euro — p. 25
+- Programme 862 PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL — p. 31
+- Présentation stratégique du projet annuel de performances — p. 32
+- Présentation des crédits et des dépenses fiscales — p. 33
+- Présentation du programme et des actions — p. 36
+- Objectifs et indicateurs de performance — p. 39
+- Justification au premier euro — p. 40
+<!-- /sommaire -->
+
+<!-- p. 6 -->
+
+# MISSION
+
+<!-- p. 7 -->
+<!-- entete-page: PLF 2009 Prêts et avances à des particuliers ou à des organismes privés Mission 7 -->
+
+### COMPTE DE CONCOURS FINANCIERS
+
+### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
+
+### Textes constitutifs :
+
+#### Rappel des textes pris antérieurement à l’entrée en vigueur de la LOLF :
+
+### Avances à des particuliers et associations :
+
+Subdivision créée par l’article 84 de la loi de finances pour 1960 : avances aux agents de l’État pour l’amélioration de l’habitat.
+
+Subdivision créée par l’article 54 de la loi de finances pour 1978 : avances aux associations participant à des tâches d’intérêt général.
+
+Subdivision créée par l’article 65 de la loi de finances pour 1979 : avances aux agents de l’État à l’étranger pour la prise en location d’un logement.
+
+Décret n° 96-890 du 7 octobre 1996 fixant les conditions d’application de l’article 79 de la loi n° 47-1465 du 8 août 1947 : avances aux fonctionnaires de l’État et personnels militaires pour faciliter l’acquisition de moyens de transport nécessaires à l’exécution de leur service.
+
+Prêts pour le développement économique et social : Loi de finances pour 1960, article 87 ; Décret n° 60-703 du 15 juillet 1960 ; Loi de finances pour 1993, n° 92-1376 du 30 décembre 1992, article 80.
+
+* * *
+
+#### Textes pris dans le cadre de la LOLF :
+
+Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, article 46, I et III ; Loi n° 2006-1666 du 21 décembre 2006 de finances pour 2007, article 40-I-2°.
+
+Objet : Ce compte est composé de deux sections :
+
+- Section n° 1 : « Prêts et avances à des particuliers et à des associations » ;
+
+- Section n° 2 : « Prêts pour le développement économique et social ».
+
+La première section comporte quatre subdivisions qui retracent respectivement :
+
+1° les « Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport » (ligne de recettes n° 01 et action n° 01 du programme n° 861) : ce régime d’avances a été institué par l’article 79 de la loi n° 47-1465 du 8 août 1947, dont les conditions d’application ont été redéfinies par le décret n° 96-890 du 7 octobre 1996 ;
+
+2° les « Avances aux agents de l’État pour l’amélioration de l’habitat » (ligne de recettes n° 02 et action n° 02 du programme n° 861) ;
+
+<!-- p. 8 -->
+<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PLF 2009 -->
+
+3° les « Avances aux associations participant à des tâches d’intérêt général » (ligne de recettes n° 03 et action n° 03 du programme n° 861) ;
+
+4° les « Avances aux agents de l’État à l’étranger pour la prise en location d’un logement » (ligne de recettes n° 04 et action n° 04 du programme n° 861).
+
+La seconde section correspond aux « Prêts pour le développement économique et social » (ligne de recettes n° 06 et action n° 01 du programme n° 862), qui retracent le versement et le remboursement de prêts consentis aux entreprises rencontrant des difficultés ponctuelles de financement.
+
+<!-- p. 9 -->
+<!-- entete-page: PLF 2009 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Prêts et avances à des particuliers ou à des organismes privés 9 -->
+
+## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
+
+### ÉQUILIBRE DU COMPTE
+
+<!-- tableau id=p009-t255 pages=9 -->
+| Section / Programme - Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement | Solde |
+| --- | --- | --- | --- |
+| Section 1. Prêts et avances à des particuliers ou à des associations | 1 120 000 | 800 000 | \+320 000 |
+| Prêts et avances à des particuliers ou à des associations |  | 800 000 |  |
+| Ministre du budget, des comptes publics et de la fonction publique |  | 800 000 |  |
+| Section 2. Prêts pour le développement économique et social | 2 328 065 | 10 000 000 | -7 671 935 |
+| Prêts pour le développement économique et social |  | 10 000 000 |  |
+| › Ministre de l’économie, de l’industrie et de l’emploi |  | 10 000 000 |  |
+| Total des autorisations d’engagement |  | 10 800 000 |  |
+| Totaux | 3 448 065 | 10 800 000 | -7 351 935 |
+<!-- /tableau -->
+
+(+ : excédent ;   - : charge)
+
+<!-- p. 10 -->
+<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2009 -->
+
+### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
+
+<!-- tableau id=p010-t254 pages=10 -->
+| Section / Ligne | LFI 2008 | PLF 2009 |
+| --- | --- | --- |
+| Section 1. Prêts et avances à des particuliers ou à des associations | 1 120 000 | 1 120 000 |
+| 01 Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 200 000 | 120 000 |
+| 02 Avances aux agents de l’État pour l’amélioration de l’habitat | 350 000 | 200 000 |
+| 03 Avances aux associations participant à des tâches d’intérêt général | 0 | 0 |
+| 04 Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | 570 000 | 800 000 |
+| Section 2. Prêts pour le développement économique et social | 2 750 000 | 2 328 065 |
+| 06 Prêts pour le développement économique et social | 2 750 000 | 2 328 065 |
+| Totaux | 3 870 000 | 3 448 065 |
+<!-- /tableau -->
+
+### Justification des prévisions de recettes :
+
+#### Lignes n°s 01, 02 et 04 :
+
+La prévision globale de recettes pour 2008 est reconduite, la répartition entre les lignes étant actualisée pour tenir compte des évolutions constatées : diminution du nombre de prêts pour les lignes n° 01 et n° 02, augmentation pour la ligne n° 04.
+
+#### Ligne n° 06 :
+
+Le remboursement des prêts non contentieux est estimé en fonction des conditions contractuelles. Il est ainsi prévu au titre de l’année 2009, un remboursement non contentieux estimé à 2,33 millions €. Le niveau des montants attendus au titre du recouvrement contentieux, comme suite aux actions en justice entreprises en ce sens, est marginal.
+
+La baisse des recettes est due à la diminution des encours de prêts pour le développement économique et social.
+
+<!-- p. 11 -->
+<!-- entete-page: PLF 2009 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
+
+## RÉCAPITULATION DES CRÉDITS
+
+### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
+
+<!-- tableau id=p011-t242 pages=11 -->
+| Section / Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Section 1. Prêts et avances à des particuliers ou à des associations |  |  |  |  |  |  |
+| 861 Prêts et avances à des particuliers ou à des associations | 800 000 | 800 000 |  | 800 000 | 800 000 |  |
+| › 01 Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 50 000 | 25 000 |  | 50 000 | 25 000 |  |
+| › 02 Avances aux agents de l’État pour l’amélioration de l’habitat | 150 000 | 75 000 |  | 150 000 | 75 000 |  |
+| › 03 Avances aux associations participant à des tâches d’intérêt général |  |  |  |  |  |  |
+| › 04 Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | 600 000 | 700 000 |  | 600 000 | 700 000 |  |
+| › Section 2. Prêts pour le développement économique et social |  |  |  |  |  |  |
+| 862 Prêts pour le développement économique et social | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |  |
+| › 01 Prêts pour le développement économique et social | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |  |
+<!-- /tableau -->
+
+<!-- p. 12 -->
+<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
+
+### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
+
+<!-- tableau id=p012-t242 pages=12 -->
+| Section / Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Section 1. Prêts et avances à des particuliers ou à des associations |  |  |  |  |  |  |
+| 861 Prêts et avances à des particuliers ou à des associations | 800 000 | 800 000 |  | 800 000 | 800 000 |  |
+| › Titre 7 Dépenses d’opérations financières | 800 000 | 800 000 |  | 800 000 | 800 000 |  |
+| › Section 2. Prêts pour le développement économique et social |  |  |  |  |  |  |
+| 862 Prêts pour le développement économique et social | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |  |
+| › Titre 7 Dépenses d’opérations financières | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |  |
+<!-- /tableau -->
+
+<!-- p. 14 -->
+
+# PROGRAMME 861
+
+<!-- p. 15 -->
+<!-- entete-page: PLF 2009 Prêts et avances à des particuliers ou à des associations Programme n° 861 15 -->
+
+### PROGRAMME 861
+
+### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+
+<!-- tableau id=p015-t212 pages=15 -->
+PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ASSOCIATIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
+
+|  |  |
+| --- | --- |
+| Présentation stratégique du projet annuel de performances | 16 |
+| Présentation des crédits et des dépenses fiscales | 17 |
+| Présentation du programme et des actions | 20 |
+| Objectifs et indicateurs de performance | 24 |
+| Justification au premier euro | 25 |
+<!-- /tableau -->
+
+<!-- p. 16 -->
+<!-- entete-page: 16 Prêts et avances à des particuliers ou à des associations Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
+
+## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
+
+### Philippe PARINI
+
+### Directeur général des finances publiques
+
+### Responsable du programme n° 861 : Prêts et avances à des particuliers ou à des associations
+
+### Ce programme a pour objet de garantir à des particuliers ou à des associations l’octroi d’avances ou de prêts leur permettant de satisfaire des besoins de financement immédiat en relation avec l’intérêt général. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+
+### OBJECTIF 1 Favoriser les conditions de prise de fonction et d’exercice des missions des agents de l’État à l’étranger
+
+### INDICATEUR 1.1 Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
+
+<!-- p. 17 -->
+<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 861 Prêts et avances à des particuliers ou à des associations 17 -->
+
+## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
+
+### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
+
+### 2009 / AUTORISATIONS D’ENGAGEMENT
+
+<!-- tableau id=p017-t254 pages=17 -->
+2009 / AUTORISATIONS D’ENGAGEMENT
+
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2009 |
+| --- | --- | --- | --- |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 25 000 |  |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 75 000 |  |
+| 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | 700 000 |  |
+| Totaux |  | 800 000 |  |
+<!-- /tableau -->
+
+### 2009 / CRÉDITS DE PAIEMENT
+
+<!-- tableau id=p017-t473 pages=17 -->
+2009 / CRÉDITS DE PAIEMENT
+
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2009 |
+| --- | --- | --- | --- |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 25 000 |  |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 75 000 |  |
+| 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | 700 000 |  |
+| Totaux |  | 800 000 |  |
+<!-- /tableau -->
+
+<!-- p. 18 -->
+<!-- entete-page: 18 Prêts et avances à des particuliers ou à des associations Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
+
+### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
+
+### 2008 / AUTORISATIONS D’ENGAGEMENT
+
+<!-- tableau id=p018-t255 pages=18 -->
+2008 / AUTORISATIONS D’ENGAGEMENT
+
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2008 |
+| --- | --- | --- | --- |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 50 000 |  |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 150 000 |  |
+| 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | 600 000 |  |
+| Totaux |  | 800 000 |  |
+<!-- /tableau -->
+
+### 2008 / CRÉDITS DE PAIEMENT
+
+<!-- tableau id=p018-t473 pages=18 -->
+2008 / CRÉDITS DE PAIEMENT
+
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2008 |
+| --- | --- | --- | --- |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 50 000 |  |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 150 000 |  |
+| 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | 600 000 |  |
+| Totaux |  | 800 000 |  |
+<!-- /tableau -->
+
+<!-- p. 19 -->
+<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 861 Prêts et avances à des particuliers ou à des associations 19 -->
+
+### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+
+<!-- tableau id=p019-t237 pages=19 -->
+PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Titre 7. Dépenses d’opérations financières |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
+| › Prêts et avances |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
+| Totaux |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
+<!-- /tableau -->
+
+<!-- p. 20 -->
+<!-- entete-page: 20 Prêts et avances à des particuliers ou à des associations Programme n° 861 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
+
+## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
+
+### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+
+<!-- tableau id=p020-t236 pages=20 -->
+PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- | --- |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 25 000 | 25 000 |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 75 000 | 75 000 |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | 700 000 | 700 000 |
+| Totaux |  | 800 000 | 800 000 |
+<!-- /tableau -->
+
+Répartition par action des autorisations d'engagement demandées pour 2009
+
+Action n°01 (3,13%)
+
+Action n°02 (9,38%)
+
+Action n°04 (87,50%)
+
+<!-- p. 21 -->
+<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 861 Prêts et avances à des particuliers ou à des associations 21 -->
+
+### PRÉSENTATION DU PROGRAMME
+
+Finalités : Ce programme a pour finalité de permettre à des particuliers ou à des organismes privés de financer dans des conditions satisfaisantes des besoins concourant à un objectif d’intérêt général, en favorisant les conditions de prise de fonction et d’exercice des missions des agents de l’État, donc la permanence de l’action de l’État.
+
+Pilotage et acteurs : Les actions du programme sont mises en œuvre par les services et le réseau de la Direction générale de la comptabilité publique ainsi que par les services de la Direction générale du Trésor et de la politique économique.
+
+### RÉCAPITULATION DES ACTIONS
+
+ACTION n° 01 : Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport
+
+ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
+
+ACTION n° 03 : Avances aux associations participant à des tâches d’intérêt général
+
+ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
+
+<!-- p. 22 -->
+<!-- entete-page: 22 Prêts et avances à des particuliers ou à des associations Programme n° 861 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
+
+### PRÉSENTATION DES ACTIONS
+
+### ACTION n° 01 Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport
+
+3,1 %
+
+Finalités : L’article 79 de la loi n° 47-1465 du 8 août 1947, relative à certaines dispositions d’ordre financier, a institué un dispositif d’avances attribuées pour faciliter l’achat, par les fonctionnaires de l’État et les personnels militaires, de véhicules nécessaires à l’exécution de leur service. Les conditions d'applications ont été redéfinies par le décret n° 96-890 du 7 octobre 1996.
+
+Ce dispositif permet la prise en compte des sujétions spéciales auxquelles sont astreints certains agents, appelés à de fréquents déplacements professionnels dans l’exercice de leurs fonctions, au moyen de l’octroi d’avances du Trésor, pour l'acquisition de moyens de transport.
+
+Dispositif : Les avances prévues dans ce cadre peuvent être consenties aux fonctionnaires occupant un emploi dont les fonctions nécessitent annuellement le parcours de plus de 4 000 kilomètres et qui peuvent, sur leur demande, bénéficier des facilités de crédit prévues par la loi précitée. Pour l'octroi de la première avance, le parcours exigé est réduit à 2 000 kilomètres.
+
+Ces avances sont attribuées par le ministre de l'économie et des finances qui peut, à cet effet, déléguer ses pouvoirs aux trésoriers-payeurs généraux, dans les limites d’un montant maximum, actuellement fixé par arrêté du ministre de l'économie et des finances à 6 707,76 €.
+
+Ces avances portent intérêt et sont remboursables par mensualités dans un délai maximum de quatre ans. Le taux, déterminé par arrêté du ministre de l'économie et des finances du 26 juin 1997, est actuellement fixé à 5,5 %.
+
+Les demandes d'avances formulées en application de ce dispositif sont transmises au ministre de l'économie et des finances ou au trésorier-payeur général par les ministres dont relèvent les demandeurs ou par les chefs de service accrédités à cet effet.
+
+L’attribution des avances fait l'objet d'une décision du préfet du département qui indique, notamment, le montant de l’avance accordée, sa durée, le taux d'intérêt, ainsi que le montant des mensualités de remboursement. La décision d’attribution tient compte du niveau global d'endettement du demandeur.
+
+Le versement de l'avance est subordonné à l'acceptation par l'attributaire des conditions de l'avance fixées par le cadre réglementaire.
+
+L'attributaire remet au préfet du département qui a accordé l'avance, dans un délai de deux mois à compter du versement de l'avance, un duplicata, soit de la quittance délivrée par le vendeur, soit du contrat de location avec option d'achat, ainsi que du certificat d'immatriculation du véhicule. Il justifie en outre, auprès du ministre dont il relève, de sa souscription à une police d'assurance au titre de son nouveau véhicule.
+
+Le bénéficiaire de l'avance doit, pendant toute la durée de remboursement de l'avance, déclarer au préfet qui a accordé l'avance tout vol, destruction ou rétrocession du véhicule acquis ou loué avec option d'achat à l'aide de l'avance du Trésor.
+
+<!-- p. 23 -->
+<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 861 Prêts et avances à des particuliers ou à des associations 23 -->
+
+### ACTION n° 02 Avances aux agents de l’État pour l’amélioration de l’habitat
+
+9,4 %
+
+Dispositif : L'article 84 de la loi de finances pour 1960 a instauré un régime d’avances attribuées aux agents de l’État pour l’amélioration de leur habitat.
+
+Ces avances sont accordées aux allocataires relevant du régime de prestations familiales des agents de l’État dans les conditions prévues à l’article L. 543 du code de la sécurité sociale, en vertu de l’article 84 de la loi de finances pour 1960, autorisant l’ouverture, dans les écritures du Trésor, d’un compte spécial pour l’amélioration de l’habitat.
+
+Elles sont consenties aux agents de l’État pour exécuter des travaux d’aménagement ou de réparation comportant une amélioration de leurs conditions de logement. Elles portent intérêt à un taux de 1 %, sont remboursables par mensualités, sur une durée maximale de trois ans, et le montant accordé ne peut dépasser 1 067,14 €.
+
+Après réception de la demande, les délégations de crédits sont notifiées à chacune des trésoreries générales. Les différents départements ministériels adressent les demandes de chaque fonctionnaire au trésorier-payeur général du lieu de son domicile. L’avance est versée en deux fractions égales ─ la 1re sur présentation du devis, la seconde sur présentation des factures ─, remboursables en trente-six mensualités, à compter du sixième mois qui suit le premier versement.
+
+Tous les dossiers de demandes sont traités et gérés directement par les trésoreries générales.
+
+### ACTION n° 03 Avances aux associations participant à des tâches d’intérêt général
+
+Ces avances ont été instituées en faveur des associations participant à des tâches d’intérêt général, par l'article 54 de la loi de finances pour 1978.
+
+### ACTION n° 04 Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
+
+87,5 %
+
+Finalités : Afin de faciliter et d’accélérer la prise de fonction des agents de l’État servant à l’étranger, l'article 65 de la loi de finances pour 1979 a instauré en leur faveur un dispositif d’avances facilitant les démarches relatives à la location d’un logement dans les environs de leur poste d’affectation.
+
+Dispositif : Les dossiers de demande sont présentés par le ministère dont relève l’agent bénéficiaire. Ces avances portent intérêt à un taux de 1 % et sont remboursables par mensualités, calculées selon la durée de l’avance.
+
+Le montant de l’avance est égal à un pourcentage de la somme exigée par le propriétaire : 60 % pour une demande d’avance de 6 à 11 mois, 70 % pour une avance durant 12 à 23 mois, et 80 % pour une avance de 24 à 36 mois.
+
+Les dossiers sont traités par la mission économique concernée ; le comptable assignataire est le contrôleur budgétaire et comptable ministériel du ministère du budget, des comptes publics et de la fonction publique.
+
+<!-- p. 24 -->
+<!-- entete-page: 24 Prêts et avances à des particuliers ou à des associations Programme n° 861 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
+
+## OBJECTIFS ET INDICATEURS DE PERFORMANCE
+
+### OBJECTIF n° 1 : Favoriser les conditions de prise de fonction et d’exercice des missions des agents de l’État à l’étranger
+
+Afin de permettre aux agents de l’État affectés à l’étranger de prendre leurs fonctions au plus tôt et dans des conditions satisfaisantes, l’État leur octroie des avances pour leur permettre d’accélérer les délais de prise en location d’un logement. La qualité du dispositif et la réalisation de son objectif (prise de fonction rapide et dans de bonnes conditions) sont conditionnées par la rapidité de traitement des dossiers de demande. Les possibilités d’améliorer cette rapidité de traitement sont plus particulièrement vraies pour les dossiers traités directement par la Direction générale de la comptabilité publique (DGCP) sans être soumis à l’avis d’une commission spéciale saisie au-delà d’un certain montant du loyer (18 000 € annuels). Dans ces conditions, la mesure de la performance du dispositif, pour ses bénéficiaires, peut s’évaluer en termes de délais de traitement.
+
+Le nombre des dossiers soumis à la formalité du passage en commission était de dix-neuf en 2007 et dix en 2006. Le nombre de dossiers non soumis à la formalité du passage en commission était de dix-sept en 2007 et quinze en 2006.
+
+### INDICATEUR 1.1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
+
+<!-- tableau id=p024-t446 pages=24 -->
+(du point de vue de l’usager)
+
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de jours entre la date de réception de la demande et la date de validation par l’ordonnateur | Jours | 20 | 20 | 10 | 15 | 10 | 8 |
+<!-- /tableau -->
+
+Précision méthodologique : le délai de traitement des dossiers correspond au nombre de jours entre la date de réception de la demande et la date de validation de l’ordonnance par l’ordonnateur. Les demandes de renouvellement de l’avance suite à prolongation du bail sont exclues du calcul de l’indicateur.
+
+<!-- tableau id=p024-t552 pages=24 -->
+| Données complémentaires : | 2006 › Réalisation | 2007 › Réalisation |
+| --- | --- | --- |
+| Nombre de dossiers soumis à la formalité du passage en commission : | 10 | 19 |
+| Nombre de dossiers non soumis à la formalité du passage en commission : | 15 | 17 |
+<!-- /tableau -->
+
+Source des données : Ministère du budget : DGFiP.
+
+<!-- p. 25 -->
+<!-- entete-page: PLF 2009 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 25 -->
+
+## JUSTIFICATION AU PREMIER EURO
+
+### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+
+<!-- tableau id=p025-t221 pages=25 -->
+ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 25 000 | 25 000 |  | 25 000 | 25 000 |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat |  | 75 000 | 75 000 |  | 75 000 | 75 000 |
+| 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |  |  |  |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement |  | 700 000 | 700 000 |  | 700 000 | 700 000 |
+| Totaux |  |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
+<!-- /tableau -->
+
+<!-- p. 26 -->
+<!-- entete-page: 26 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
+
+### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+
+<!-- tableau id=p026-t173 pages=26 -->
+SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+
+|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 800 000 |  |  | 800 000 |  |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
+| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
+| › 9 602 | 800 000 | 0 | 800 000 | 800 000 | 0 |
+|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
+|  |  |  |  |  | (9) |
+|  |  |  |  |  | 0 |
+|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 |
+|  |  |  |  |  | (10) |
+|  |  |  |  |  | 0 |
+|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** |
+|  |  |  |  |  | (11) = (8) - (9) - (10) |
+|  |  |  |  |  | 0 |
+
+* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+<!-- /tableau -->
+
+<!-- p. 27 -->
+<!-- entete-page: PLF 2009 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 27 -->
+
+### JUSTIFICATION PAR ACTION
+
+### ACTION n° 01 : Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport
+
+<!-- tableau id=p027-t207 pages=27 -->
+ACTION n° 01 : Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport
+
+|  | Titre 2 | Hors titre 2 | Total |
+| --- | --- | --- | --- |
+| Autorisations d’engagement |  | 25 000 | 25 000 |
+| Crédits de paiement |  | 25 000 | 25 000 |
+<!-- /tableau -->
+
+### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+
+### DÉPENSES D’OPÉRATIONS FINANCIÈRES
+
+<!-- tableau id=p027-t341 pages=27 -->
+DÉPENSES D’OPÉRATIONS FINANCIÈRES
+
+| Catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Prêts et avances | 25 000 | 25 000 |
+<!-- /tableau -->
+
+Les demandes d’avances formulées par les fonctionnaires de l’État sont en nette diminution depuis plusieurs années.
+
+### ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
+
+<!-- tableau id=p027-t503 pages=27 -->
+ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
+
+|  | Titre 2 | Hors titre 2 | Total |
+| --- | --- | --- | --- |
+| Autorisations d’engagement |  | 75 000 | 75 000 |
+| Crédits de paiement |  | 75 000 | 75 000 |
+<!-- /tableau -->
+
+### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+
+### DÉPENSES D’OPÉRATIONS FINANCIÈRES
+
+<!-- tableau id=p027-t637 pages=27 -->
+DÉPENSES D’OPÉRATIONS FINANCIÈRES
+
+| Catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Prêts et avances | 75 000 | 75 000 |
+<!-- /tableau -->
+
+Les demandes d’avances formulées par les agents de l’État au titre de l’amélioration de l’habitat sont en nette diminution depuis plusieurs années.
+
+<!-- p. 28 -->
+<!-- entete-page: 28 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
+
+### ACTION n° 03 : Avances aux associations participant à des tâches d’intérêt général
+
+<!-- tableau id=p028-t213 pages=28 -->
+ACTION n° 03 : Avances aux associations participant à des tâches d’intérêt général
+
+|  | Titre 2 | Hors titre 2 | Total |
+| --- | --- | --- | --- |
+| Autorisations d’engagement |  |  |  |
+| Crédits de paiement |  |  |  |
+<!-- /tableau -->
+
+### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+
+### DÉPENSES D’OPÉRATIONS FINANCIÈRES
+
+Depuis plusieurs années, aucun crédit n’a été inscrit ni aucune opération constatée.
+
+### ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
+
+<!-- tableau id=p028-t477 pages=28 -->
+ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
+
+|  | Titre 2 | Hors titre 2 | Total |
+| --- | --- | --- | --- |
+| Autorisations d’engagement |  | 700 000 | 700 000 |
+| Crédits de paiement |  | 700 000 | 700 000 |
+<!-- /tableau -->
+
+### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+
+### DÉPENSES D’OPÉRATIONS FINANCIÈRES
+
+<!-- tableau id=p028-t611 pages=28 -->
+DÉPENSES D’OPÉRATIONS FINANCIÈRES
+
+| Catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Prêts et avances | 700 000 | 700 000 |
+<!-- /tableau -->
+
+Le nombre des demandes d’avance présentées par les agents de l’État à l’étranger au titre de la prise en location d’un logement, après avoir connu une baisse importante en 2004, augmente régulièrement depuis 2005.
+
+<!-- p. 30 -->
+
+# PROGRAMME 862
+
+<!-- p. 31 -->
+<!-- entete-page: PLF 2009 Prêts pour le développement économique et social Programme n° 862 31 -->
+
+### PROGRAMME 862
+
+### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+
+<!-- tableau id=p031-t212 pages=31 -->
+PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+
+|  |  |
+| --- | --- |
+| Présentation stratégique du projet annuel de performances | 32 |
+| Présentation des crédits et des dépenses fiscales | 33 |
+| Présentation du programme et des actions | 36 |
+| Objectifs et indicateurs de performance | 39 |
+| Justification au premier euro | 40 |
+<!-- /tableau -->
+
+<!-- p. 32 -->
+<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
+
+## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
+
+### Xavier MUSCA
+
+### Directeur général du Trésor et de la politique économique
+
+### Responsable du programme n° 862 : Prêts pour le développement économique et social
+
+Le programme autorise une participation publique, par le moyen d’un prêt, au plan de redressement d’une entreprise. Le prêt est consenti dans le cadre d’un plan de financement comprenant essentiellement des crédits privés ; et il est rémunéré.
+
+### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+
+### OBJECTIF 1 Appuyer les dispositifs de sauvegarde des entreprises
+
+### INDICATEUR 1.1 Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social
+
+### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
+
+<!-- p. 33 -->
+<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 33 -->
+
+## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
+
+### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
+
+### 2009 / AUTORISATIONS D’ENGAGEMENT
+
+<!-- tableau id=p033-t254 pages=33 -->
+2009 / AUTORISATIONS D’ENGAGEMENT
+
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2009 |
+| --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | 10 000 000 |  |
+| Totaux |  | 10 000 000 |  |
+<!-- /tableau -->
+
+### 2009 / CRÉDITS DE PAIEMENT
+
+<!-- tableau id=p033-t387 pages=33 -->
+2009 / CRÉDITS DE PAIEMENT
+
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2009 |
+| --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | 10 000 000 |  |
+| Totaux |  | 10 000 000 |  |
+<!-- /tableau -->
+
+<!-- p. 34 -->
+<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
+
+### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
+
+### 2008 / AUTORISATIONS D’ENGAGEMENT
+
+<!-- tableau id=p034-t255 pages=34 -->
+2008 / AUTORISATIONS D’ENGAGEMENT
+
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2008 |
+| --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | 10 000 000 |  |
+| Totaux |  | 10 000 000 |  |
+<!-- /tableau -->
+
+### 2008 / CRÉDITS DE PAIEMENT
+
+<!-- tableau id=p034-t387 pages=34 -->
+2008 / CRÉDITS DE PAIEMENT
+
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2008 |
+| --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | 10 000 000 |  |
+| Totaux |  | 10 000 000 |  |
+<!-- /tableau -->
+
+<!-- p. 35 -->
+<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 35 -->
+
+### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+
+<!-- tableau id=p035-t237 pages=35 -->
+PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Titre 7. Dépenses d’opérations financières |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| › Prêts et avances |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| Totaux |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+<!-- /tableau -->
+
+<!-- p. 36 -->
+<!-- entete-page: 36 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
+
+## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
+
+### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+
+<!-- tableau id=p036-t236 pages=36 -->
+PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+
+| Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| 01 Prêts pour le développement économique et social | 10 000 000 | 10 000 000 |
+| Totaux | 10 000 000 | 10 000 000 |
+<!-- /tableau -->
+
+<!-- p. 37 -->
+<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 862 Prêts pour le développement économique et social 37 -->
+
+### PRÉSENTATION DU PROGRAMME
+
+Finalités : Ce programme a pour finalité d’autoriser une participation publique ponctuelle au plan de financement d’une entreprise, par le moyen d’un prêt pour le développement économique et social, dans le cadre de l’accompagnement de sa restructuration financière et commerciale.
+
+Les prêts sont rémunérés. Ils s’intègrent dans un plan de financement comprenant, pour l’essentiel, des capitaux privés.
+
+Pilotage : Les actions de ce programme sont mises en œuvre par la Direction générale du Trésor et de la politique économique.
+
+### RÉCAPITULATION DES ACTIONS
+
+ACTION n° 01 : Prêts pour le développement économique et social
+
+<!-- p. 38 -->
+<!-- entete-page: 38 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
+
+### PRÉSENTATION DES ACTIONS
+
+### ACTION n° 01 Prêts pour le développement économique et social
+
+L’État met en œuvre un dispositif d’aide au développement économique et social en faveur des entreprises rencontrant des difficultés de financement.
+
+Cette action s’appuie sur le Comité interministériel de restructuration industrielle (CIRI) et les comités départementaux d’examen des problèmes de financement des entreprises (CODEFI).
+
+La médiation entre l'entreprise et ses partenaires est la forme privilégiée de l’action de l'État.
+
+Cependant, dans certains cas, l'octroi d'un financement public, par le moyen d'un prêt pour le développement économique et social, permet de trouver une solution globale de financement assurant la pérennité de l'entreprise. Le prêt n'est alors utilisé que pour finaliser un protocole d'accord avec les partenaires privés de l'entreprise et comme moyen de susciter un effet de levier sur des financements privés.
+
+Le prêt pour le développement économique et social est rémunéré à un taux égal ou supérieur à celui du marché. Ce taux ne peut être inférieur au taux de référence publié par la Commission européenne. Il s'agit d'exclure tout effet de substitution par rapport aux financements bancaires et de répondre à une problématique qui n'est pas celle du coût du crédit mais de l'accès au crédit. Les conditions du prêt ne doivent pas exposer l'État à des risques supérieurs à ceux supportés par les autres apporteurs de financements privés.
+
+Le prêt peut prendre la forme d'un prêt ordinaire ou d'un prêt participatif (article L. 313-13 et suivants du code monétaire et financier). Il est subordonné à des engagements précis de l'emprunteur en matière industrielle ou commerciale, ainsi qu'en matière financière.
+
+En gestion, un budget opérationnel de programme unique correspond à cette action.
+
+<!-- p. 39 -->
+<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 862 Prêts pour le développement économique et social 39 -->
+
+## OBJECTIFS ET INDICATEURS DE PERFORMANCE
+
+### OBJECTIF n° 1 : Appuyer les dispositifs de sauvegarde des entreprises
+
+Le CIRI (Comité interministériel de restructuration industrielle) et les CODEFI (comités départementaux d’examen des problèmes de financement des entreprises) ont une mission de médiation pour permettre aux entreprises de trouver les financements qui leur sont nécessaires sur le marché.
+
+Ils peuvent aussi, à titre exceptionnel, accorder un financement public, généralement un prêt pour le développement économique et social. L’attribution d’un prêt est aussi quelquefois décidée hors procédure CIRI ou CODEFI.
+
+Il est proposé de mesurer cette action par deux indicateurs :
+
+- effet de levier sur les capitaux privés d'un prêt pour le développement économique et social ;
+
+- pérennité des entreprises soutenues par un prêt.
+
+S’agissant des modalités de construction de l’indicateur relatif à la pérennité des entreprises, il convient d’observer qu’une décision d'attribution d'un prêt pour le développement économique et social implique une analyse du plan de restructuration de l'entreprise et de son plan d'affaires à moyen terme, c’est-à-dire sur une période comprenant le plus souvent les trois exercices suivant le lancement de la restructuration. Le taux de remboursement des prêts pour le développement économique et social accordés en n-3 permet ainsi d’apprécier la pertinence des analyses des comités.
+
+<!-- tableau id=p039-t417 pages=39 -->
+| INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social |
+| --- |
+<!-- /tableau -->
+
+<!-- tableau id=p039-t459 pages=39 -->
+(du point de vue du contribuable)
+
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social | Ratio | 0,07 | 0,33 | 0,10 | 0,12 | 0,10 | 0,10 |
+<!-- /tableau -->
+
+Mode de calcul : montant des prêts publics rapporté au montant des financements privés mobilisés. Source des données : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
+
+### INDICATEUR 1.2 : Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
+
+<!-- tableau id=p039-t636 pages=39 -->
+(du point de vue du contribuable)
+
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pérennité des entreprises soutenues, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3 | % | 100 | 63 | 65 | 65 | 65 | 65 |
+<!-- /tableau -->
+
+Mode de calcul : nombre de prêts consentis en année n-3 sans incident de paiement au cours des années n-3 à n rapporté au nombre total de prêts consentis en année n-3. Précisions méthodologiques : l'indicateur est élaboré sur la base du suivi des remboursements sur trois exercices. Le non-respect du calendrier initial du prêt est pris en compte comme incident de paiement. Cet indicateur n'est révélateur que d'une partie de l'activité du CIRI et des CODEFI, étant donné que la majeure partie des dossiers traités ne fait pas l’objet de l’octroi d’un prêt. Source des données : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
+
+<!-- p. 40 -->
+<!-- entete-page: 40 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
+
+## JUSTIFICATION AU PREMIER EURO
+
+### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+
+<!-- tableau id=p040-t221 pages=40 -->
+ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| Totaux |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+<!-- /tableau -->
+
+<!-- p. 41 -->
+<!-- entete-page: PLF 2009 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 41 -->
+
+### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+
+<!-- tableau id=p041-t173 pages=41 -->
+SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+
+|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 10 000 000 |  |  | 10 000 000 |  |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
+| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
+| › 0 | 10 000 000 | 0 | 10 000 000 | 10 000 000 | 0 |
+|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
+|  |  |  |  |  | (9) |
+|  |  |  |  |  | 0 |
+|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 |
+|  |  |  |  |  | (10) |
+|  |  |  |  |  | 0 |
+|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** |
+|  |  |  |  |  | (11) = (8) - (9) - (10) |
+|  |  |  |  |  | 0 |
+
+* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+<!-- /tableau -->
+
+<!-- p. 42 -->
+<!-- entete-page: 42 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
+
+### JUSTIFICATION PAR ACTION
+
+### ACTION n° 01 : Prêts pour le développement économique et social
+
+<!-- tableau id=p042-t207 pages=42 -->
+ACTION n° 01 : Prêts pour le développement économique et social
+
+|  | Titre 2 | Hors titre 2 | Total |
+| --- | --- | --- | --- |
+| Autorisations d’engagement |  | 10 000 000 | 10 000 000 |
+| Crédits de paiement |  | 10 000 000 | 10 000 000 |
+<!-- /tableau -->
+
+### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+
+### DÉPENSES D’OPÉRATIONS FINANCIÈRES
+
+<!-- tableau id=p042-t341 pages=42 -->
+DÉPENSES D’OPÉRATIONS FINANCIÈRES
+
+| Catégorie | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| Prêts et avances | 10 000 000 | 10 000 000 |
+<!-- /tableau -->
+
+La dotation de 2008 est reconduite en 2009.
+
+Le montant des prêts FDES qui devront être mobilisés en 2009 est difficilement prévisible avec précision. En effet, les prêts réalisés annuellement sont assez peu nombreux et de montants très variables (de l’ordre de 100 000 euros jusqu’à plusieurs millions d’euros). Ils ne concernent qu’une partie, minoritaire, des entreprises suivies par le CIRI et les CODEFI. Il n’est pas possible de déterminer dès l’origine si telle ou telle entreprise qui a fait l’objet d’un signalement auprès du CIRI ou d’un CODEFI sera amenée à bénéficier d’un prêt FDES, car cela dépend de plusieurs éléments dont l’attitude des créanciers privés.
+
+L’évaluation des crédits nécessaires ne peut donc se faire que sur une base statistique, à partir de la conjoncture économique et du nombre et de l’importance des entreprises suivies par le CIRI et les CODEFI. Au regard de la conjoncture économique globale, il est raisonnable d’anticiper des besoins pour 2009 d’un montant au moins équivalent à ceux constatés en 2007 et 2008. En 2007, la consommation de crédits a été de 9,1 millions d’euros. Au 31 août 2008, les crédits consommés depuis le 1er janvier s’élèvent à environ 5 millions d’euros.
+
+Ces éléments justifient la demande de reconduction de la dotation à hauteur de 10 millions d’euros.
