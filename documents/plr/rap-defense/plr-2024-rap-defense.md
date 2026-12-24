@@ -18,7 +18,23 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+- page: 201
+  tableau: p201-t164
+  cellule:
+  - Total
+  - CP › LFI › (1)
+  imprime: 108 584 352
+  correct: 108 584 172
+  motif: total incohérent
+- page: 201
+  tableau: p201-t164
+  cellule:
+  - Total
+  - CP › Écart Consommatio n / Prévisions › (3) = (2) - (1)
+  imprime: 10 045 161
+  correct: 10 045 341
+  motif: total incohérent
 ---
 
 <!-- p. 1 -->
