@@ -18,7 +18,31 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+- page: 65
+  tableau: p065-t598
+  cellule:
+  - Total
+  - CP › Consommation
+  imprime: 1 817 373
+  correct: 1 814 145
+  motif: total incohérent
+- page: 65
+  tableau: p065-t598
+  cellule:
+  - Total
+  - Ecart Consommation / Prévision LFI
+  imprime: + 42 373
+  correct: + 39 145
+  motif: total incohérent
+- page: 503
+  tableau: p503-t338
+  cellule:
+  - Autres
+  - Consommation (b)
+  imprime: 61 438 134
+  correct: 61 483 134
+  motif: chiffres intervertis
 ---
 
 <!-- p. 1 -->

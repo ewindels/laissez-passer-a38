@@ -18,7 +18,23 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+- page: 154
+  tableau: p154-t131
+  cellule:
+  - Total
+  - Ecart consommation/ LFI
+  imprime: 5 867 490
+  correct: 9 067 490
+  motif: total incohérent
+- page: 172
+  tableau: p172-t523
+  cellule:
+  - Subventions
+  - Ecart consommation/LFI
+  imprime: '0'
+  correct: -16 000
+  motif: écart incohérent
 ---
 
 <!-- p. 1 -->
