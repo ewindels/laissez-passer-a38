@@ -6,11 +6,15 @@ fichier par document, avec leur provenance. Tout le monde peut les lire, les ré
 ## Ce qu'il y a ici
 
 ```
-documents/<collection>/<doc-id>.md   les documents
-referentiels/                        les correspondances qui relient les documents entre eux
-docs/format.md                       le format d'un document
-outils/                              le lecteur du format et la vérification de la CI
+documents/<fonds>/<série ou année>/<id>.md   les documents
+referentiels/                                les correspondances qui relient les documents entre eux
+docs/format.md                               le format d'un document
+outils/                                      le lecteur du format et la vérification de la CI
 ```
+
+Un document a un identifiant qui ne change jamais (`cour-des-comptes-2024-pinel`) : c'est aussi le nom de son
+fichier. Il est rangé sous son fonds (l'émetteur, ou la procédure pour les textes budgétaires), puis sous sa
+série s'il en a une (`plf/pap-defense/`), sinon sous son année (`cour-des-comptes/2024/`).
 
 Chaque document commence par un en-tête qui dit d'où il vient : son éditeur, l'adresse officielle de la source,
 son empreinte SHA-256 et sa date de récupération. Le texte suit, page par page (`<!-- p. 12 -->`), avec ses

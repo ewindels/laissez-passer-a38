@@ -27,13 +27,17 @@ Ce qui ne se corrige pas dans le texte :
 ## Ajouter un document
 
 1. Ouvrez une *issue* « Proposer un document » si vous ne voulez pas le transcrire vous-même.
-2. Sinon, créez `documents/<collection>/<doc-id>.md` en suivant `docs/format.md`. Le `doc-id` dit l'éditeur,
-   l'année et le document (`cour-des-comptes-2024-pinel`) ; il ne changera plus.
-3. Le document doit être une information publique réutilisable. L'en-tête donne sa licence.
+2. Sinon, choisissez son `id` : le préfixe (l'émetteur, ou la procédure), le millésime et quelques mots
+   (`cour-des-comptes-2024-pinel`), selon `docs/format.md`, section 2.1. Il ne changera plus.
+3. Créez `documents/<fonds>/<série ou année>/<id>.md`. S'il est une nouvelle édition d'une série, il va dans le
+   dossier de la série et reprend sa `serie` ; s'il est une partie d'un autre document (synthèse, tome,
+   annexe), il le dit dans `relations`.
+4. Le document doit être une information publique réutilisable. L'en-tête donne sa licence.
 
 ## Les règles qui ne bougent pas
 
-- Le `doc-id`, la collection et l'`id` d'un tableau ne changent jamais. Un tableau ajouté reçoit un `id` neuf ;
+- L'`id` d'un document, le nom d'une série et l'`id` d'un tableau ne changent jamais. Un dossier peut se
+  renommer. Un tableau ajouté reçoit un `id` neuf ;
   un tableau retiré ne rend pas le sien (`docs/format.md`, section 7).
 - Une modification qui touche beaucoup de documents à la fois (un nettoyage) est un script, décrit dans la
   *pull request* : on doit pouvoir le relire et le relancer.

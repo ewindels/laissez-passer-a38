@@ -1,15 +1,17 @@
-"""Vérifie des documents du corpus (docs/format.md, section 8).
+"""Vérifie le corpus (docs/format.md, section 8).
 
-    python -m outils.verifier documents/plr/rap-defense/plr-2018-rap-defense.md …
+    python -m outils.verifier documents/plf/pap-defense/plf-2025-pap-defense.md …
     python -m outils.verifier --tout
     python -m outils.verifier --depuis origin/main   # ce qu'une pull request change (la CI)
 
-Un document passe s'il est lu par `format.lire` et si son en-tête dit où il est rangé : `id` est le nom du
-fichier, `collection` son dossier sous `documents/`. Avec `--depuis`, une modification du lecteur
-(`outils/format.py`) fait vérifier tout le corpus. Code de sortie 1 au premier document refusé.
+Deux passes. Les documents nommés (ou changés depuis `--depuis`, ou tous avec `--tout`) sont lus en entier par
+`format.lire`. Les en-têtes de tout le corpus sont lus pour ce qu'un fichier seul ne dit pas : un `id` unique,
+des relations vers des documents qui existent, une série par dossier, une édition par série et par année.
+Une modification du lecteur ou du vérificateur fait lire tout le corpus. Code de sortie 1 s'il y a une erreur.
 """
 
 import argparse
+import collections
 import pathlib
 import subprocess
 import sys
@@ -20,30 +22,83 @@ RACINE = pathlib.Path(__file__).resolve().parent.parent
 DOCUMENTS = RACINE / "documents"
 
 
-def verifier(chemin):
-    """Les erreurs d'un document : une liste de « ligne N : message », vide s'il passe."""
-    chemin = pathlib.Path(chemin).resolve()
-    try:
-        rel = chemin.relative_to(DOCUMENTS)
-    except ValueError:
-        return ["le document n'est pas sous documents/"]
-    if chemin.suffix != ".md":
-        return ["un document est un fichier .md"]
-    try:
-        meta, _ = fmt.lire(chemin.read_text(encoding="utf-8"))
-    except fmt.ErreurFormat as e:
-        return [str(e)]
-    except UnicodeDecodeError:
-        return ["le fichier n'est pas en UTF-8"]
+def entete(chemin):
+    """Les lignes de l'en-tête seul, sans lire le reste du fichier."""
+    lignes = []
+    with open(chemin, encoding="utf-8") as f:
+        for ligne in f:
+            lignes.append(ligne.rstrip("\n"))
+            if len(lignes) > 1 and lignes[-1] == "---" or lignes[0] != "---":
+                break
+    return "\n".join(lignes)
+
+
+def place(rel, meta):
+    """Ce qui ne va pas dans l'endroit où le document est rangé (section 2)."""
+    if len(rel.parts) != 3:
+        return ["un document est rangé en documents/<fonds>/<série ou année>/<id>.md"]
     erreurs = []
-    if meta["id"] != chemin.stem:
+    if meta["id"] != rel.stem:
+        erreurs.append(f"id: {meta['id']} ; le fichier s'appelle {rel.name}")
+    dossier = rel.parts[1]
+    if dossier.isdigit() and len(dossier) == 4:
+        if meta.get("serie"):
+            erreurs.append(
+                f"un document de la série {meta['serie']} est rangé dans le dossier de sa série, pas sous {dossier}/"
+            )
+        elif meta["millesime"] != int(dossier):
+            erreurs.append(
+                f"millesime: {meta['millesime']} ; le document est rangé sous {dossier}/"
+            )
+    elif not meta.get("serie"):
         erreurs.append(
-            f"ligne 2 : id: {meta['id']} ; le fichier s'appelle {chemin.name}"
+            f"{dossier}/ est le dossier d'une série : le document dit sa serie, ou va sous {rel.parts[0]}/<année>/"
         )
-    if meta["collection"] != rel.parent.as_posix():
-        erreurs.append(
-            f"ligne 2 : collection: {meta['collection']} ; le fichier est dans {rel.parent.as_posix()}/"
-        )
+    return erreurs
+
+
+def corpus(metas):
+    """Ce qui ne se voit qu'en lisant tous les en-têtes : {chemin: [erreurs]}."""
+    erreurs = collections.defaultdict(list)
+    par_id = collections.defaultdict(list)
+    series_du_dossier, dossiers_de_serie = (
+        collections.defaultdict(set),
+        collections.defaultdict(set),
+    )
+    editions = collections.defaultdict(list)
+    for rel, m in metas.items():
+        par_id[m["id"]].append(rel)
+        if m.get("serie"):
+            dossier = rel.parent.as_posix()
+            series_du_dossier[dossier].add(m["serie"])
+            dossiers_de_serie[m["serie"]].add(dossier)
+            editions[(m["serie"], m["millesime"])].append(rel)
+    for i, rels in par_id.items():
+        if len(rels) > 1:
+            for rel in rels:
+                erreurs[rel].append(
+                    f"id {i} employé aussi par {', '.join(str(r) for r in rels if r != rel)}"
+                )
+    for (serie, annee), rels in editions.items():
+        if len(rels) > 1:
+            for rel in rels:
+                erreurs[rel].append(
+                    f"deux éditions {annee} de la série {serie} : deux séries, ou une erreur de millesime"
+                )
+    for rel, m in metas.items():
+        if m.get("serie"):
+            if len(series_du_dossier[rel.parent.as_posix()]) > 1:
+                erreurs[rel].append(
+                    f"le dossier {rel.parent.as_posix()}/ mêle plusieurs séries"
+                )
+            if len(dossiers_de_serie[m["serie"]]) > 1:
+                erreurs[rel].append(
+                    f"la série {m['serie']} est rangée dans plusieurs dossiers"
+                )
+        for r in m.get("relations") or []:
+            ((sorte, cible),) = r.items()
+            if cible not in par_id:
+                erreurs[rel].append(f"{sorte}: {cible} ; aucun document n'a cet id")
     return erreurs
 
 
@@ -57,34 +112,72 @@ def a_verifier(depuis):
         text=True,
     ).stdout.split()
     if "outils/format.py" in sortie or "outils/verifier.py" in sortie:
-        return sorted(DOCUMENTS.rglob("*.md"))
-    return [RACINE / f for f in sortie if f.startswith("documents/")]
+        return None
+    return [
+        RACINE / f for f in sortie if f.startswith("documents/") and f.endswith(".md")
+    ]
+
+
+def verifier(fichiers=None):
+    """{chemin relatif à documents/: [erreurs]} pour `fichiers` (tous si None) et pour le corpus entier."""
+    documents = DOCUMENTS.resolve()
+    erreurs = collections.defaultdict(list)
+    metas = {}
+    for chemin in sorted(documents.rglob("*")):
+        if not chemin.is_file() or chemin.name == ".gitkeep":
+            continue
+        rel = chemin.relative_to(documents)
+        if chemin.suffix != ".md":
+            erreurs[rel].append("un document est un fichier .md")
+            continue
+        try:
+            metas[rel] = fmt.lire_entete(entete(chemin))
+        except fmt.ErreurFormat as e:
+            erreurs[rel].append(str(e))
+        except UnicodeDecodeError:
+            erreurs[rel].append("le fichier n'est pas en UTF-8")
+    for rel, m in metas.items():
+        erreurs[rel] += place(rel, m)
+    for rel, e in corpus(metas).items():
+        erreurs[rel] += e
+    for chemin in sorted(documents.rglob("*.md")) if fichiers is None else fichiers:
+        chemin = pathlib.Path(chemin).resolve()
+        try:
+            rel = chemin.relative_to(documents)
+        except ValueError:
+            erreurs[pathlib.Path(chemin)].append(
+                "le document n'est pas sous documents/"
+            )
+            continue
+        if rel in metas:
+            try:
+                fmt.lire(chemin.read_text(encoding="utf-8"))
+            except fmt.ErreurFormat as e:
+                erreurs[rel].append(str(e))
+    return {rel: e for rel, e in erreurs.items() if e}, len(metas)
 
 
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     p.add_argument("fichiers", nargs="*")
-    p.add_argument("--tout", action="store_true", help="tout le corpus")
+    p.add_argument("--tout", action="store_true", help="lire tout le corpus en entier")
     p.add_argument(
-        "--depuis",
-        help="les documents changés depuis ce commit (ou que le lecteur touche)",
+        "--depuis", help="lire en entier les documents changés depuis ce commit"
     )
     args = p.parse_args(argv)
-    if args.tout:
-        fichiers = sorted(DOCUMENTS.rglob("*.md"))
-    elif args.depuis:
-        fichiers = a_verifier(args.depuis)
-    else:
-        fichiers = [pathlib.Path(f) for f in args.fichiers]
-    refuses = 0
-    for f in fichiers:
-        for e in verifier(f):
-            print(f"{f}: {e}")
-            refuses += 1
-    print(
-        f"{len(fichiers)} document(s) vérifié(s), {refuses} erreur(s)", file=sys.stderr
+    fichiers = (
+        None if args.tout else a_verifier(args.depuis) if args.depuis else args.fichiers
     )
-    return 1 if refuses else 0
+    erreurs, n = verifier(fichiers)
+    for rel, es in sorted(erreurs.items()):
+        for e in es:
+            print(f"documents/{rel}: {e}")
+    lus = n if fichiers is None else len(fichiers)
+    print(
+        f"{n} en-tête(s), {lus} document(s) lu(s) en entier, {sum(map(len, erreurs.values()))} erreur(s)",
+        file=sys.stderr,
+    )
+    return 1 if erreurs else 0
 
 
 if __name__ == "__main__":
