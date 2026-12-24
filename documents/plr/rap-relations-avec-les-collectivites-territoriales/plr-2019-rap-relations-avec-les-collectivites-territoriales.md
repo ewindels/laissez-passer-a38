@@ -146,11 +146,11 @@ CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 | Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 100 | 112 |
 | + | 34 | 39 |
 | Rénovation thermique des bâtiments publics des collectivités territoriales | 100 | 112 |
-| + (Accélérer la transition écologique) | 34 | 39 |
+| (Accélérer la transition écologique) | 34 | 39 |
 | Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | 100 | 93 |
 | + | 34 | 25 |
 | Développement de transports publics durables | 100 | 93 |
-| + (Accélérer la transition écologique) | 34 | 25 |
+| (Accélérer la transition écologique) | 34 | 25 |
 | Total | 200 | 205 |
 | + | 67 | 64 |
 <!-- /tableau -->

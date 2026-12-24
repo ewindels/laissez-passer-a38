@@ -2069,7 +2069,7 @@ Volet opérations fluviales
 | Aquitaine - Auvergne Centre - Lorraine - Midi Pyrénées | - Digues réseau régional | toutes voies régionales | 1,88 | 1,30 | 1,88 | 1,41 | 1,41 | A |
 | Bourgogne-Champagne-ardenne - Lorraine | Barrages réservoirs | toutes voies régionales | 2,12 | 1,60 | 2,12 | 2,11 | 2,12 | A |
 | Bourgogne - Champagne-Ardenne - Lorraine | Tunnels |  | 1,55 | 1,20 | 1,55 | 1,03 | 1,08 | A |
-| + sous-total sécurité |  |  | 20,99 | 13,47 | 17,07 | 14,97 | 14,31 |  |
+| sous-total sécurité |  |  | 20,99 | 13,47 | 17,07 | 14,97 | 14,31 |  |
 | Ile de France | Reconstruction du barrage de Chatou | Seine Aval | 13,29 | 5,47 | 13,29 | 13,29 | 4,57 | A |
 | Picardie - Ile de France | Reconstruction des barrages de l'Oise | Oise | 13,50 | 6,26 | 13,50 | 13,50 | 5,50 | A |
 | Haute-Normandie | Construction de passes à poissons sur la Seine ( Notre-dame de la garenne) | Seine Aval | 1,45 | 0,60 | 1,45 | 1,45 | 0,62 | A |
@@ -2080,9 +2080,9 @@ Volet opérations fluviales
 | Alsace - Aquitaine - Bourgogne - Champagne-Ardenne - Franche-Comté - Haute-Normandie - Ile de France - Lorraine - Midi-Pyrénées - Nord-Pas de Calais - Picardie | Etudes sur le réseau, travaux préparatoires au PPP barrages et hydro-électrique, diagnostics bâtiments | toutes voies | 2,81 | 2,50 | 2,75 | 2,03 | 2,10 | A/R |
 | Sous-total Interventions sur le réseau magistral |  |  | 65,44 | 28,83 | 64,05 | 51,90 | 27,98 |  |
 | Alsace - Aquitaine - Auvergne - Bourgogne - Languedoc-Roussillon - Midi-Pyrénées | Restauration et Modernisation des méthodes d'exploitation | toutes voies régionales | 3,15 | 2,00 | 3,05 | 2,86 | 1,75 | A/R |
-| + national | Instrumentation du réseau (gestion hydraulique) | toutes voies rivières | 0,94 | 0,45 | 0,80 | 0,58 | 0,63 | A |
-| + national | Systèmes d'information (Matériel et investissements licences, SIG) |  | 2,22 | 1,25 | 1,33 | 1,30 | 1,22 | A/R |
-| + national | Engins d'exploitation (pontons, véhicules …) | toutes voies | 7,25 | 4,00 | 6,03 | 5,45 | 4,11 | A/R |
+| national | Instrumentation du réseau (gestion hydraulique) | toutes voies rivières | 0,94 | 0,45 | 0,80 | 0,58 | 0,63 | A |
+| national | Systèmes d'information (Matériel et investissements licences, SIG) |  | 2,22 | 1,25 | 1,33 | 1,30 | 1,22 | A/R |
+| national | Engins d'exploitation (pontons, véhicules …) | toutes voies | 7,25 | 4,00 | 6,03 | 5,45 | 4,11 | A/R |
 | Sous-total Interventions sur le réseau régional |  |  | 13,57 | 7,70 | 11,21 | 10,20 | 7,71 |  |
 | Total réseau existant |  |  | 100,00 | 50,00 | 92,32 | 77,07 | 50,00 |  |
 <!-- /tableau -->
@@ -16029,17 +16029,17 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | 113 288 161 |  |  |  | 113 288 161 |  |
 | Prévision LFI 2009 |  |  |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |  |  |
-| 23 | Personnels oeuvrant pour les | 42 157 568 |  |  |  | 42 157 568 | 42 157 568 |
-| + | politiques des programmes | 52 029 257 |  |  |  | 52 029 257 |  |
+| 23 | Personnels oeuvrant pour les politiques des programmes | 42 157 568 |  |  |  | 42 157 568 | 42 157 568 |
+| + |  | 52 029 257 |  |  |  | 52 029 257 |  |
 |  | "énergie et après-mines" et |  |  |  |  |  |  |
 |  | "recherches dans le domaine de l’énergie" (libellé modifié) |  |  |  |  |  |  |
-| 24 | Personnels oeuvrant dans le | 34 262 472 |  |  |  | 34 262 472 | 34 262 472 |
-| + | domaine des transports aériens | 29 509 100 |  |  |  | 29 509 100 |  |
+| 24 | Personnels oeuvrant dans le domaine des transports aériens | 34 262 472 |  |  |  | 34 262 472 | 34 262 472 |
+| + |  | 29 509 100 |  |  |  | 29 509 100 |  |
 |  | (libellé modifié) |  |  |  |  |  |  |
-| 25 | Commission nationale du débat | 516 608 | 791 251 |  |  | 1 307 859 | 1 307 859 |
-| + | public | 958 163 | 477 860 |  | 5 000 | 1 441 023 |  |
-| 26 | Autorité de contrôle des nuisances | 755 581 | 380 184 |  |  | 1 135 765 | 1 135 765 |
-| + | sonores aéroportuaires (ACNUSA) | -10 880 | 330 302 |  |  | 319 422 |  |
+| 25 | Commission nationale du débat public | 516 608 | 791 251 |  |  | 1 307 859 | 1 307 859 |
+| + |  | 958 163 | 477 860 |  | 5 000 | 1 441 023 |  |
+| 26 | Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) | 755 581 | 380 184 |  |  | 1 135 765 | 1 135 765 |
+| + |  | -10 880 | 330 302 |  |  | 319 422 |  |
 |  | (nouveau) |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 3 170 555 296 | 526 632 492 | 11 973 641 | 8 080 285 | 3 717 241 714 | 3 738 602 714 |
 | Ouvertures par voie de FDC et ADP |  | \+9 725 139 |  | \+10 435 434 |  | \+20 160 573 |  |
@@ -16109,17 +16109,17 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | 113 288 161 |  |  |  | 113 288 161 |  |
 | Prévision LFI 2009 |  |  |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |  |  |
-| 23 | Personnels oeuvrant pour les | 42 157 568 |  |  |  | 42 157 568 | 42 157 568 |
-| + | politiques des programmes | 52 029 257 |  |  |  | 52 029 257 |  |
+| 23 | Personnels oeuvrant pour les politiques des programmes | 42 157 568 |  |  |  | 42 157 568 | 42 157 568 |
+| + |  | 52 029 257 |  |  |  | 52 029 257 |  |
 |  | "énergie et après-mines" et |  |  |  |  |  |  |
 |  | "recherches dans le domaine de l’énergie" (libellé modifié) |  |  |  |  |  |  |
-| 24 | Personnels oeuvrant dans le | 34 262 472 |  |  |  | 34 262 472 | 34 262 472 |
-| + | domaine des transports aériens | 29 509 100 |  |  |  | 29 509 100 |  |
+| 24 | Personnels oeuvrant dans le domaine des transports aériens | 34 262 472 |  |  |  | 34 262 472 | 34 262 472 |
+| + |  | 29 509 100 |  |  |  | 29 509 100 |  |
 |  | (libellé modifié) |  |  |  |  |  |  |
-| 25 | Commission nationale du débat | 516 608 | 791 251 |  |  | 1 307 859 | 1 307 859 |
-| + | public | 958 163 | 452 003 |  | 5 000 | 1 415 166 |  |
-| 26 | Autorité de contrôle des nuisances | 755 581 | 380 184 |  |  | 1 135 765 | 1 135 765 |
-| + | sonores aéroportuaires (ACNUSA) | -10 880 | 326 164 |  |  | 315 284 |  |
+| 25 | Commission nationale du débat public | 516 608 | 791 251 |  |  | 1 307 859 | 1 307 859 |
+| + |  | 958 163 | 452 003 |  | 5 000 | 1 415 166 |  |
+| 26 | Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) | 755 581 | 380 184 |  |  | 1 135 765 | 1 135 765 |
+| + |  | -10 880 | 326 164 |  |  | 315 284 |  |
 |  | (nouveau) |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 3 170 555 296 | 514 968 563 | 18 487 415 | 7 230 440 | 3 711 241 714 | 3 732 602 714 |
 | Ouvertures par voie de FDC et ADP |  | \+9 725 139 |  | \+10 435 434 |  | \+20 160 573 |  |
@@ -16201,19 +16201,19 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | ›› | "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" |  |  |  |  |  |  |
 | ›› 21 | Personnels relevant du programme |  |  |  |  |  |  |
 | ›› | "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" |  |  |  |  |  |  |
-| ›› 22 | Personnels transférés aux | 265 168 827 |  |  |  | 265 168 827 | 306 868 827 |
-| + | collectivités territoriales | 276 548 519 |  |  |  |  | 276 548 519 |
-| ›› 23 | Personnels oeuvrant pour les | 45 550 547 |  |  |  | 45 550 547 | 45 550 547 |
-| + | politiques des programmes | 49 940 661 |  |  |  |  | 49 940 661 |
+| ›› 22 | Personnels transférés aux collectivités territoriales | 265 168 827 |  |  |  | 265 168 827 | 306 868 827 |
+| + |  | 276 548 519 |  |  |  |  | 276 548 519 |
+| ›› 23 | Personnels oeuvrant pour les politiques des programmes | 45 550 547 |  |  |  | 45 550 547 | 45 550 547 |
+| + |  | 49 940 661 |  |  |  |  | 49 940 661 |
 | ›› | "énergie et après-mines" et |  |  |  |  |  |  |
 | ›› | "recherches dans le domaine de l’énergie" (libellé modifié) |  |  |  |  |  |  |
-| ›› 24 | Personnels oeuvrant dans le | 39 801 350 |  |  |  | 39 801 350 | 39 801 350 |
-| + | domaine des transports aériens | 40 353 149 |  |  |  |  | 40 353 149 |
+| ›› 24 | Personnels oeuvrant dans le domaine des transports aériens | 39 801 350 |  |  |  | 39 801 350 | 39 801 350 |
+| + |  | 40 353 149 |  |  |  |  | 40 353 149 |
 | ›› | (libellé modifié) |  |  |  |  |  |  |
-| ›› 25 | Commission nationale du débat | 1 163 791 | 796 251 |  |  | 1 960 042 | 1 960 042 |
-| + | public | 675 888 | 227 211 |  |  |  | 903 099 |
-| ›› 26 | Autorité de contrôle des nuisances | 795 000 | 385 184 |  |  | 1 180 184 | 1 180 184 |
-| + | sonores aéroportuaires (ACNUSA) | 764 558 | 454 628 |  |  |  | 1 219 186 |
+| ›› 25 | Commission nationale du débat public | 1 163 791 | 796 251 |  |  | 1 960 042 | 1 960 042 |
+| + |  | 675 888 | 227 211 |  |  |  | 903 099 |
+| ›› 26 | Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) | 795 000 | 385 184 |  |  | 1 180 184 | 1 180 184 |
+| + |  | 764 558 | 454 628 |  |  |  | 1 219 186 |
 | ›› | (nouveau) |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 3 299 005 363 | 480 480 505 | 23 404 043 | 9 755 185 | 3 812 645 096 | 3 921 369 096 |
 | Total des AE consommées |  | 3 467 952 219 | 485 111 493 | 45 251 623 | 14 869 636 |  | 4 013 184 971 |
@@ -16290,19 +16290,19 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | ›› | "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" |  |  |  |  |  |  |
 | ›› 21 | Personnels relevant du programme |  |  |  |  |  |  |
 | ›› | "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" |  |  |  |  |  |  |
-| ›› 22 | Personnels transférés aux | 265 168 827 |  |  |  | 265 168 827 | 306 868 827 |
-| + | collectivités territoriales | 276 548 519 |  |  |  |  | 276 548 519 |
-| ›› 23 | Personnels oeuvrant pour les | 45 550 547 |  |  |  | 45 550 547 | 45 550 547 |
-| + | politiques des programmes | 49 940 661 |  |  |  |  | 49 940 661 |
+| ›› 22 | Personnels transférés aux collectivités territoriales | 265 168 827 |  |  |  | 265 168 827 | 306 868 827 |
+| + |  | 276 548 519 |  |  |  |  | 276 548 519 |
+| ›› 23 | Personnels oeuvrant pour les politiques des programmes | 45 550 547 |  |  |  | 45 550 547 | 45 550 547 |
+| + |  | 49 940 661 |  |  |  |  | 49 940 661 |
 | ›› | "énergie et après-mines" et |  |  |  |  |  |  |
 | ›› | "recherches dans le domaine de l’énergie" (libellé modifié) |  |  |  |  |  |  |
-| ›› 24 | Personnels oeuvrant dans le | 39 801 350 |  |  |  | 39 801 350 | 39 801 350 |
-| + | domaine des transports aériens | 40 353 149 |  |  |  |  | 40 353 149 |
+| ›› 24 | Personnels oeuvrant dans le domaine des transports aériens | 39 801 350 |  |  |  | 39 801 350 | 39 801 350 |
+| + |  | 40 353 149 |  |  |  |  | 40 353 149 |
 | ›› | (libellé modifié) |  |  |  |  |  |  |
-| ›› 25 | Commission nationale du débat | 1 163 791 | 796 251 |  |  | 1 960 042 | 1 960 042 |
-| + | public | 675 888 | 227 211 |  |  |  | 903 099 |
-| ›› 26 | Autorité de contrôle des nuisances | 795 000 | 385 184 |  |  | 1 180 184 | 1 180 184 |
-| + | sonores aéroportuaires (ACNUSA) | 764 558 | 345 864 |  |  |  | 1 110 422 |
+| ›› 25 | Commission nationale du débat public | 1 163 791 | 796 251 |  |  | 1 960 042 | 1 960 042 |
+| + |  | 675 888 | 227 211 |  |  |  | 903 099 |
+| ›› 26 | Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) | 795 000 | 385 184 |  |  | 1 180 184 | 1 180 184 |
+| + |  | 764 558 | 345 864 |  |  |  | 1 110 422 |
 | ›› | (nouveau) |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 3 299 005 363 | 463 611 111 | 26 856 972 | 8 165 604 | 3 797 639 050 | 3 906 363 050 |
 | Total des CP consommés |  | 3 467 952 219 | 450 259 219 | 44 097 989 | 16 463 400 |  | 3 978 772 827 |

@@ -2198,7 +2198,7 @@ Les crédits affectés à l’action 4 s’élèvent en 2016 à 904,58 M€ en A
 | MONUSCO, Mission des Nations unies en République Démocratique du Congo | 101 599 730 |
 | ONUCI, Opération des Nations unies en Côte d'Ivoire | 23 289 825 |
 | UNFICYP, Force des Nations unies chargée du maintien de la paix à Chypre | 1 716 287 |
-| + (2) Contributions internationales payables en EUROS (A+B+C) | 160 196 432 |
+| (2) Contributions internationales payables en EUROS (A+B+C) | 160 196 432 |
 | Transfert fondation Auschwitz (A) | 200 000 |
 | Contributions en EUROS aux organisations des Nations unies (B) | 60 680 571 |
 | AIEA, Agence internationale de l'énergie atomique* | 17 046 158 |
@@ -2225,8 +2225,8 @@ Les crédits affectés à l’action 4 s’élèvent en 2016 à 904,58 M€ en A
 | OTAN, Organisation du Traité de l'Atlantique Nord | 32 829 395 |
 | OTICE, Commission préparatoire de l'Organisation pour le Traité d'interdiction complète des essais nucléaires* | 3 993 778 |
 | PMG8, Partenariat mondial du G8 pour la lutte contre la prolifération | 500 000 |
-| + autres | 2 238 048 |
-| + (3) Contributions internationales payables en DEVISES (A+B) | 238 419 607 |
+| autres | 2 238 048 |
+| (3) Contributions internationales payables en DEVISES (A+B) | 238 419 607 |
 | Contributions en devises aux organisations des Nations unies (A) |  |
 | Contributions en dollars US (taux de 1,10 USD/1€) | 187 950 115 |
 | AIEA, Agence internationale de l'énergie atomique* | 2 191 677 |
@@ -2247,10 +2247,10 @@ Les crédits affectés à l’action 4 s’élèvent en 2016 à 904,58 M€ en A
 | OIT, Organisation internationale du travail | 19 762 969 |
 | OMM, Organisation météorologique mondiale | 3 360 665 |
 | OMS, Organisation mondiale de la santé* | 12 101 643 |
-| + autres | 278 402 |
+| autres | 278 402 |
 | Contributions en autres devises | 1 945 516 |
 | OACI, Organisation de l'aviation civile internationale* | 1 924 555 |
-| + autres | 20 961 |
+| autres | 20 961 |
 | Contributions en devises aux organisations hors ONU (B) | 13 020 297 |
 | Contributions en dollars US (taux de 1,10 USD/1€) | 1 900 024 |
 | OTICE, Commission préparatoire de l'Organisation pour le Traité d'interdiction complète des essais nucléaires* | 1 612 838 |

@@ -1657,12 +1657,12 @@ Les crédits prévus sont destinés à couvrir les dépenses suivantes :
 |  | AE 2009 | CP 2009 |
 | --- | --- | --- |
 | fournitures de bureau | 408 310 | 444 310 |
-| + autres fournitures | 154 990 | 154 990 |
-| + travaux d'impression | 413 310 | 413 310 |
-| + frais de correspondance | 790 990 | 514 260 |
+| autres fournitures | 154 990 | 154 990 |
+| travaux d'impression | 413 310 | 413 310 |
+| frais de correspondance | 790 990 | 514 260 |
 | location de matériel et de mobilier | 379 800 | 413 310 |
-| + abonnement et documentation | 1 341 580 | 1 057 040 |
-| + autres prestations de service | 747 000 | 747 000 |
+| abonnement et documentation | 1 341 580 | 1 057 040 |
+| autres prestations de service | 747 000 | 747 000 |
 | TOTAL | 4 236 280 | 3 744 520 |
 <!-- /tableau -->
 
@@ -1689,11 +1689,11 @@ Les dépenses d’exploitation - qui comprennent le nettoyage, la maintenance, l
 |  | AE | CP |
 | --- | --- | --- |
 | agencements, installations, maintenance des bâtiments | 650 000 | 664 790 |
-| + entretien immobilier | 1 823 136 | 1 443 900 |
-| + énergie, eau | 1 100 000 | 1 217 690 |
-| + nettoyage des locaux | 1 200 000 | 1 328 390 |
+| entretien immobilier | 1 823 136 | 1 443 900 |
+| énergie, eau | 1 100 000 | 1 217 690 |
+| nettoyage des locaux | 1 200 000 | 1 328 390 |
 | gardiennage | 885 590 | 885 590 |
-| + entretien parcs et jardins | 266 780 | 266 780 |
+| entretien parcs et jardins | 266 780 | 266 780 |
 | TOTAL | 5 925 506 | 5 807 140 |
 <!-- /tableau -->
 
@@ -1733,12 +1733,12 @@ L’hôtel Matignon, résidence du Premier ministre, ne fait pas l’objet d’u
 |  | AE | CP |
 | --- | --- | --- |
 | fournitures et matériels informatiques et de télécommunications | 441 000 | 492 000 |
-| + achats et maintenance de logiciels standard | 220 000 | 176 500 |
-| + coûts non immobilisés liés au développement de progiciels spécifiques | 275 000 | 420 000 |
-| + coûts de diffusion de l’information en version électronique | 235 000 | 247 000 |
+| achats et maintenance de logiciels standard | 220 000 | 176 500 |
+| coûts non immobilisés liés au développement de progiciels spécifiques | 275 000 | 420 000 |
+| coûts de diffusion de l’information en version électronique | 235 000 | 247 000 |
 | coûts des réseaux | 145 000 | 187 100 |
-| + prestations de services | 640 000 | 821 400 |
-| + télécommunications | 1 282 577 | 1 338 940 |
+| prestations de services | 640 000 | 821 400 |
+| télécommunications | 1 282 577 | 1 338 940 |
 | TOTAL | 3 238 577 | 3 682 940 |
 <!-- /tableau -->
 

@@ -125,8 +125,8 @@ Tableau d’équilibre
 | Section des opérations en capital |  |  |  |  |  |
 | Amortissement financier Acquisition d’immobilisations | 2.150.000 | Reprise du résultat d’exploitation |  |  | 0 |
 | + |  | Amortissements |  |  | 10.865.000 |
-| Augmentation de stocks constatée en | 13.000.000 | Produit brut des emprunts |  |  | 0 |
-| + gestion Excédent reversé au Trésor |  | Autres recettes en capital |  |  | 180.000 |
+| Augmentation de stocks constatée en gestion Excédent reversé au Trésor | 13.000.000 | Produit brut des emprunts |  |  | 0 |
+| + |  | Autres recettes en capital |  |  | 180.000 |
 | Utilisation et reprises sur provisions | 5.000.000 | Diminution de stocks constatée en fin de | 13.000.000 |  |  |
 | Autres dépenses en capital |  | gestion |  |  |  |
 | Augmentation du fonds de roulement | 3.895.000 | Prélèvement sur le fonds de roulement |  |  | 0 |

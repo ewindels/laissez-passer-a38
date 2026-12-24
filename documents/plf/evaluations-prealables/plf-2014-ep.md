@@ -5641,14 +5641,14 @@ Tableaux 3 – Evolution du taux réduit et du remboursement agricole entre 2014
 | Recette du taux réduit de TICPE | 360 | 90 | 332 | 542 | 642 |
 | Coût lié au remboursement en faveur du secteur agricole | 105 | 96 |  | 147 | 188 |
 | Recette nette de l'Etat (recette de la taxe - remboursement) | 255 | 326 |  | 395 | 454 |
-| + variation (par rapport à n-1) |  | 71 |  | 69 | 59 |
+| variation (par rapport à n-1) |  | 71 |  | 69 | 59 |
 | Variation de charge pour chacun des secteurs concernés |  |  |  |  |  |
 | Part secteur agricole (en M€) | 46 | 81 |  | 81 | 81 |
-| + variation (par rapport à n-1) |  | 35 |  | 0 | 0 |
+| variation (par rapport à n-1) |  | 35 |  | 0 | 0 |
 | Part secteur BTP (en M€) | 169 | 198 |  | 255 | 302 |
-| + variation (par rapport à n-1) |  | 29 |  | 57 | 47 |
+| variation (par rapport à n-1) |  | 29 |  | 57 | 47 |
 | Part autres secteurs (en M€) | 40 | 46 |  | 60 | 71 |
-| + variation (par rapport à n-1) |  | 6 |  | 14 | 11 |
+| variation (par rapport à n-1) |  | 6 |  | 14 | 11 |
 <!-- /tableau -->
 
 La hausse du taux réduit de TICPE sur le GNR se traduit par un gain net de 70 M€ au titre des consommations 2014. La dépense fiscale associée est réduite en 2014 mais elle est ensuite fixe dans le temps puisque le taux réduit de TICPE du GNR évolue de la même façon que le taux plein de TICPE applicable au gazole (au rythme de la progression de la valeur carbone). Au titre de 2014, l’effort fiscal supplémentaire s’élèverait à 35 M€ pour le secteur agricole, 29 M€ pour le bâtiment et travaux publiques (BTP) et 6 M€ pour les autres secteurs consommateurs23. Au titre de 2015 et 2016, l’augmentation du taux réduit de TICPE présente un rendement fiscal net de 140 M€ puis 200 M€.
@@ -5818,12 +5818,12 @@ I. – Au 2 de l’article 266 septies du code des douanes, après les mots : «
 |  |  |  |
 | --- | --- | --- |
 | plomb | Kilogramme | 10 |
-| + zinc | Kilogramme | 5 |
-| + chrome | Kilogramme | 20 |
-| + cuivre | Kilogramme | 5 |
+| zinc | Kilogramme | 5 |
+| chrome | Kilogramme | 20 |
+| cuivre | Kilogramme | 5 |
 | nickel | Kilogramme | 100 |
-| + cadmium | Kilogramme | 500 |
-| + vanadium | Kilogramme | 5 |
+| cadmium | Kilogramme | 500 |
+| vanadium | Kilogramme | 5 |
 <!-- /tableau -->
 
 #### » III. – Les dispositions du présent article s’appliquent aux émissions constatées à compter du 1er janvier 2014.
@@ -15520,13 +15520,13 @@ Plusieurs options d’évolution de la formule de calcul des exonérations socia
 | --- | --- | --- | --- | --- |
 | Moins de 11 salariés | Seuil | 1,4 | 1,4 | 1,3 |
 |  | Palier | 2,2 | 1,8 | 2 |
-| + | plafond | 3,8 | 2,8 | 3 |
+|  | plafond | 3,8 | 2,8 | 3 |
 | › Plus de 10 salariés | Seuil | 1,4 | 1,4 | 1,3 |
 |  | Palier | 1,4 | 1,4 | 1,45 |
-| + | plafond | 3,8 | 2,6 | 2,7 |
+|  | plafond | 3,8 | 2,6 | 2,7 |
 | › Secteur « renforcé » | Seuil | 1,6 | 1,6 | 1,3 |
 |  | Palier | 2,5 | 2 | 2,2 |
-| + | plafond | 4,5 | 3 | 3,2 |
+|  | plafond | 4,5 | 3 | 3,2 |
 <!-- /tableau -->
 
 <!-- p. 418 -->

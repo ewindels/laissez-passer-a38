@@ -936,10 +936,10 @@ La subvention État inscrite au programme 304 vient compléter les recettes de l
 | RSA jeunes |  |  | 69 |
 | RSA DOM + RSTA + Mayotte aide personnalisée de retour à l’emploi |  |  | 190 |
 | + |  |  | 98 |
-| + frais de gestion |  |  | 59 |
+| frais de gestion |  |  | 59 |
 |  | Ressources |  | 1 975 |
-| + contribution État (programme 304) |  |  | 528,8 |
-| + contribution additionnelle de 1,1% produits financiers |  |  | 1 235 |
+| contribution État (programme 304) |  |  | 528,8 |
+| contribution additionnelle de 1,1% produits financiers |  |  | 1 235 |
 | Prélèvement sur la trésorerie |  |  | 211 |
 <!-- /tableau -->
 

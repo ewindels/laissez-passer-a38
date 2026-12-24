@@ -685,14 +685,14 @@ Tableau n° 4 : estimation du solde structurel du régime général et du FSV à
 
 |  | 2016 | 2017 |
 | --- | --- | --- |
-| Solde du régime général et du FSV | -7,8 | -5,1 |
-| + (en point de PIB) | -0,34 | -0,22 |
+| Solde du régime général et du FSV (en point de PIB) | -7,8 | -5,1 |
+| + | -0,34 | -0,22 |
 | Recettes | 365,0 | 376,6 |
 | Écart de production | -1,5 % | -0,6 % |
 | › Solde conjoncturel | -5,3 | -2,2 |
 | › Facteurs exceptionnels | \+1,3 | \+1,0 |
-| › Solde structurel | -3,8 | -3,9 |
-| + (en point de PIB) | -0,17 | -0,17 |
+| › Solde structurel (en point de PIB) | -3,8 | -3,9 |
+| + | -0,17 | -0,17 |
 <!-- /tableau -->
 
 Source : Cour des comptes, d’après les données des rapports de la CCSS de juin 2018 et de juillet 2017, du rapport sur l’évolution de l’économie nationale et sur les orientations des finances publiques du 11 juillet 2017 (écart de production 2016 du Gouvernement) et du projet de loi de règlement de 2017 (écart de production 2017 du Gouvernement).
@@ -1558,9 +1558,9 @@ Tableau n° 24 : évolution de la dette sociale (2014-2018, en Md€)
 |  | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
 | (1) Situation nette négative de la CADES | 130,1 | 126,7 | 135,8 | 120,8 | 105,4 |
-| + (2) Cumul à l’ACOSS des déficits maladie, vieillesse et famille non repris par la CADES | 28,2 | 29,7 | 15,4 | 21,6 | 23,4 |
+| (2) Cumul à l’ACOSS des déficits maladie, vieillesse et famille non repris par la CADES | 28,2 | 29,7 | 15,4 | 21,6 | 23,4 |
 | Endettement financier net de l’ACOSS (p.m.) | 30,1 | 31,2 | 20,9 | 27,2 |  |
-| + (1)+(2) Dette sociale totale en fin d’année * | 158,3 | 156,4 | 151,2 | 142,4 | 128,8 |
+| (1)+(2) Dette sociale totale en fin d’année * | 158,3 | 156,4 | 151,2 | 142,4 | 128,8 |
 
 * Hors dette accumulé par le régime de retraite des exploitants agricoles (plus de 3,5 Md€) et par le régime des mines (près de 1 Md€). Note : l’écart en 2017 entre le cumul des déficits maladie, vieillesse et famille non repris par la CADES et l’endettement net de l’ACOSS (soit 5,6 Md€) s’explique par le solde des dettes et créances vis-à-vis des autres régimes (2,3 Md€), le solde en trésorerie de la branche AT-MP (1,1 Md€) et le décalage temporel entre trésorerie et droits constatés pour les autres branches (4,4 Md€). Source : Cour des comptes d’après les données de la CCSS.
 <!-- /tableau -->
@@ -2969,7 +2969,7 @@ Tableau n° 46 : tableau patrimonial au 31 décembre 2017
 |  | CADES |  | 0,0 |  | 0,0 |  | 0,0 |  | Régime général |  | 2,9 |  | 2,6 |  | 0,3 |
 | › | Avances, prêts accordés à des organismes de la sphère sociale |  |  |  |  |  |  |  | Autres régimes |  | 8,1 |  | 6,9 |  | 1,2 |
 | + |  |  | 0,9 |  | 0,9 |  | 0,0 |  | FRR |  | 7,7 |  | 7,0 |  | 0,7 |
-| + | (UGECAM, UIOSS) |  |  |  |  |  |  |  | Report à nouveau |  | -143,5 |  | -155,6 |  | 12,1 |
+| › | (UGECAM, UIOSS) |  |  |  |  |  |  |  | Report à nouveau |  | -143,5 |  | -155,6 |  | 12,1 |
 |  | Régime général |  | 0,9 |  | 0,9 |  | 0,0 |  | Régime général |  | -3,4 |  | -1,3 |  | -2,1 |
 | + |  |  |  |  |  |  |  |  | Autres régimes |  | -4,0 |  | -3,7 |  | -0,3 |
 | + |  |  |  |  |  |  |  |  | FSV |  | -0,1 |  | -0,1 |  | 0,0 |

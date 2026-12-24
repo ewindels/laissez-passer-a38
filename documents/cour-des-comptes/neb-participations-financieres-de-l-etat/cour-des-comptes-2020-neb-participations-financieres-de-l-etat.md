@@ -298,7 +298,7 @@ Tableau n° 1 : Les recettes du CAS PFE en 2020 – en M€
 |  | Avance en compte courant Air France KLM et |  |
 | Budget général (P.358) | appels de fonds du fonds Ace Aéro partenaires | 3 150,0 |
 | Budget général (P. 358) | Souscription obligations Océane d’EDF | 1 104,0 |
-| + s/s total versement P. 358 |  | 8 304,0 |
+| s/s total versement P. 358 |  | 8 304,0 |
 | CDC | Cession de titres La Poste | 1 062,0 |
 | CDC | Cession de la SFIL | 300,0 |
 | SOVAFIM | Cession d'actions SOVAFIM (réduction de capital) | 50,0 |
@@ -323,7 +323,7 @@ Tableau n° 1 : Les recettes du CAS PFE en 2020 – en M€
 |  | Abondement du ministère aff. étrang. (SAS |  |
 | Budget général (P. 185) | INSTEX) | 0,2 |
 |  | Mécanisme Europ. de Stabilité Libération parts transférées à Malte | 2,9 |
-| + s/s total hors APE |  | 1 182,6 |
+| s/s total hors APE |  | 1 182,6 |
 | Total |  | 10 919,6 |
 <!-- /tableau -->
 
@@ -377,7 +377,7 @@ Tableau 1 : Détail des dépenses du CAS PFE, en M€
 |  | Air France/KLM |  | Avance en compte courant d’actionnaire | 3 000,0 |
 |  | EDF |  | Souscription à l’émission d’obligations Océane | 1 027,6 |
 |  | Fonds ACE Aéro |  | Appel de tranche initiale et 1er Appel de fonds | 6,5 |
-| + | s/s total dép. Covid |  |  | 8 084,2 |
+|  | s/s total dép. Covid |  |  | 8 084,2 |
 | LFB SA |  | Avance d’actionnaire décidée le 17 mai 2019 |  | 221,1 |
 | Safran |  | Souscription à 830 083 Oceanes 2027 |  | 89,8 |
 | Naval group |  | Avance en compte courant d’actionnaire |  | 76,7 |

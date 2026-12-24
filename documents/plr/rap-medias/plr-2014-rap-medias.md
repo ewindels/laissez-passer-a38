@@ -210,7 +210,7 @@ Indicateur 115-2.1 Audience réelle
 | Dakar (Sénégal) |  | 42 |
 | Abidjan (Côte d'ivoire) |  | 77 |
 | Kinshasa (RDC) |  | 69 |
-| + b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 7,7 |
+| b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 7,7 |
 | c) Maghreb - Moyen-Orient (TNS Sofres - Baromètre France 24 - Leaders d'opinion) | / 30 derniers jours | n.d. |
 | Maroc |  | 79 |
 | Algérie |  | 47 |
@@ -230,7 +230,7 @@ Indicateur 115-2.1 Audience réelle
 | Dakar (Sénégal) |  | 38,9 |
 | Kinshasa (RDC) |  | 94,5 |
 | Bamako (Mali) |  | 82,7 |
-| + b) Europe (EMS) | / 30 derniers jours | 7,8 |
+| b) Europe (EMS) | / 30 derniers jours | 7,8 |
 | c) Maghreb, Moyen-Orient (IMMAR) | / 7 derniers jours | n.d. |
 | Algérie |  | 48,2 |
 <!-- /tableau -->
@@ -3992,7 +3992,7 @@ OBJECTIF N° 2 Développer la présence française et francophone dans le paysag
 | - Dakar (Sénégal) |  | 47 | 44 | stabilité |  | 42 | stabilité |
 | - Abidjan (Côte d'ivoire) |  | 83 | 74 | stabilité |  | 77 | stabilité |
 | - Kinshasa (RDC) |  | 42 | 43 | progression |  | 69 | stabilité |
-| + b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 7,6 | 7,8 | progression |  | 7,7 | stabilité |
+| b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 7,6 | 7,8 | progression |  | 7,7 | stabilité |
 | c) Maghreb - Moyen-Orient (TNS Sofres - Baromètre France 24 - Leaders d'opinion) | / 30 derniers jours |  | n.d. | - | n.d. | n.d. | - |
 | - Maroc |  | 54 | 52 | stabilité |  | 79 | stabilité |
 | - Algérie |  | 60 | (nd)* | stabilité |  | 47 | stabilité |
@@ -4012,7 +4012,7 @@ OBJECTIF N° 2 Développer la présence française et francophone dans le paysag
 | - Dakar (Sénégal) |  | 45,5 | 41,5 | stabilité | baisse | 38,9 | stabilité |
 | - Kinshasa (RDC) |  | 78,8 | 75,8 | stabilité | hausse | 94,5 | stabilité |
 | - Bamako (Mali) |  | 85,1 | 89,8 | stabilité | baisse | 82,7 | stabilité |
-| + b) Europe (EMS) | / 30 derniers jours | 8,4 | 8,1 | stabilité | baisse | 7,8 | stabilité |
+| b) Europe (EMS) | / 30 derniers jours | 8,4 | 8,1 | stabilité | baisse | 7,8 | stabilité |
 | c) Maghreb, Moyen-Orient (IMMAR) | / 7 derniers jours |  | n.d. | - | n.d. | n.d. | - |
 | - Algérie |  | 15,6 | 39,3 | stabilité | stabilité | 48,2 | stabilité |
 <!-- /tableau -->

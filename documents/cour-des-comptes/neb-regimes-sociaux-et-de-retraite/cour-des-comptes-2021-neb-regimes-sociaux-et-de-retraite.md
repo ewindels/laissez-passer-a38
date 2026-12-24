@@ -369,8 +369,8 @@ Tableau n° 3 :  Crédits autorisés et exécutés en 2021 par action (CP, en M�
 | dont CFA | 143,8 | 137,6 | -6,1 |
 | P197 | 809,6 | 809,6 | 0,0 |
 | 01 - régime de retraite et de sécurité sociale des marins | 809,6 | 809,6 | 0,0 |
-| + titre 3 - dépenses de fonctionnement | 10,2 | 10,2 | 0,0 |
-| + titre 6 - dépenses d'intervention | 799,4 | 799,4 | 0,0 |
+| titre 3 - dépenses de fonctionnement | 10,2 | 10,2 | 0,0 |
+| titre 6 - dépenses d'intervention | 799,4 | 799,4 | 0,0 |
 | P195 | 1 148,7 | 1 129,8 | -18,9 |
 | 01 – régime de retraite des mines | 1 011,3 | 993,2 | -18,1 |
 | 02 - régime de retraite de la SEITA | 136,3 | 135,7 | -0,6 |
@@ -378,7 +378,7 @@ Tableau n° 3 :  Crédits autorisés et exécutés en 2021 par action (CP, en M�
 | 07 - versements liés à la liquidation de l'ORTF | 0,1 | 0,1 | 0,0 |
 | Total | 6 153,3 | 6 108,3 | -45,0 |
 | titre 3 - dépenses de fonctionnement | 10,2 | 10,2 | 0,0 |
-| + titre 6 - dépenses d'intervention | 6 143,1 | 6 098,1 | -45,0 |
+| titre 6 - dépenses d'intervention | 6 143,1 | 6 098,1 | -45,0 |
 <!-- /tableau -->
 
 Note : en raison des arrondis, le résultat de certaines opérations peut présenter des écarts. Sources : responsables de programme.
@@ -771,13 +771,13 @@ Tableau n° 10 :  Dépenses de fonctionnement de l’ENIM 2016-2021 (en M€ cou
 |  | Dépenses de personnel | 2016 › Dépenses de personnel | 2017 › Dépenses de personnel | 2018 › Dépenses de personnel | 2019 › Dépenses de personnel | 2020 › Dépenses de personnel | 2021 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | objectif de la COG |  |  | 21,17 | 20,44 | 19,93 | 19,40 |  | 19,30 |
-| + exécution |  | 21,05 | 20,34 | 19,90 | 19,44 | 18,87 |  | 18,11 |
+| exécution |  | 21,05 | 20,34 | 19,90 | 19,44 | 18,87 |  | 18,11 |
 |  | Dépenses informatiques |  |  |  |  |  |  |  |
 | objectif de la COG |  |  | 3,35 | 3,33 | 3,52 | 3,72 |  | 5,03 |
-| + exécution |  | 2,89 | 3,02 | 3,80 | 4,38 | 3,96 |  | 4,17 |
+| exécution |  | 2,89 | 3,02 | 3,80 | 4,38 | 3,96 |  | 4,17 |
 |  | Autres dépenses de fonctionnement |  |  |  |  |  |  |  |
 | objectif de la COG |  |  | 3,88 | 3,63 | 3,55 | 3,36 |  | 3,36 |
-| + exécution |  | 4,24 | 3,49 | 3,41 | 3,63 | 3,42 |  | 3,26 |
+| exécution |  | 4,24 | 3,49 | 3,41 | 3,63 | 3,42 |  | 3,26 |
 |  | Total dépenses de fonctionnement |  |  |  |  |  |  |  |
 | Objectif de la COG |  |  | 28,40 | 27,40 | 27,00 | 26,48 |  | 27,69 |
 | Exécution |  | 28,18 | 26,85 | 27,11 | 27,46 | 26,25 |  | 25,54 |
@@ -853,13 +853,13 @@ Tableau n° 13 :  Coûts et ratio de gestion 2015-2022
 |  |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régime de | Coûts de gestion (M€ courants) | 18,0 | 17,1 | 15,0 | 13,2 | 12,7 | 12,3 | 11,6 | 11,1 |
-| + retraite des mines | Ratio de gestion (€) | NC | 1,01 | 1,05 | 0,97 | 0,98 | 0,99 | 0,99 | 0,98 |
+| retraite des mines | Ratio de gestion (€) | NC | 1,01 | 1,05 | 0,97 | 0,98 | 0,99 | 0,99 | 0,98 |
 | CPRP | Coûts de gestion (M€ courants) | 22,9 | 22,6 | 24,7 | 24,3 | 24,7 | 24,0 | 26,1 | 25,7 |
 | SNCF | Ratio de gestion (€) | 0,43 | 0,43 | 0,47 | 0,46 | 0,49 | 0,46 | 0,50 | 0,49 |
 | CRP RATP (financé | Coûts de gestion (M€ courants) | 5,8 | 6,1 | 5,5 | 4,9 | 4,9 | 4,8 | 5,3 | 5,5 |
-| + par la RATP) | Ratio de gestion (€) | 0,55 | 0,55 | 0,49 | 0,42 | 0,42 | 0,41 | 0,44 | 0,45 |
+| par la RATP) | Ratio de gestion (€) | 0,55 | 0,55 | 0,49 | 0,42 | 0,42 | 0,41 | 0,44 | 0,45 |
 | Régime de retraite | Coûts de gestion (M€ courants) | 8,8 | 8,6 | 8,5 | 9,3 | 9,6 | 9,5 | 9,6 | 9,6 |
-| + des marins | Ratio de gestion (€) | NC | 0,81 | 0,82 | 0,90 | 0,94 | 0,95 | 0,96 | 0,97 |
+| des marins | Ratio de gestion (€) | NC | 0,81 | 0,82 | 0,90 | 0,94 | 0,95 | 0,96 | 0,97 |
 <!-- /tableau -->
 
 Note : la définition des indicateurs est celle des PAP, le ratio correspondant aux frais de gestion pour 100 € de pension ; prévisions pour 2021 et 2022. Sources : PAP successifs.

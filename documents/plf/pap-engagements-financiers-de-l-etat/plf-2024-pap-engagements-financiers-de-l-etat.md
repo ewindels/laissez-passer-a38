@@ -865,9 +865,9 @@ Pour 2024. Le besoin de financement est principalement constitué d’un défici
 | --- | --- | --- | --- | --- | --- |
 | Besoin de financement | 285,2 | 280,0 | 304,9 | 310,3 | 299,7 |
 | + |  |  |  | 149,6 | 160,2 |
-| › Amortissement de titres d’État à moyen et long terme valeur nominale | 118,3 | 145,7 | 149,5 |  |  |
+| › Amortissement de titres d’État à moyen et long terme valeur nominale suppléments d’indexation dus | 118,3 | 145,7 | 149,5 |  |  |
 | + | 117,5 | 140,8 | 144,5 | 144,5 | 155,5 |
-| + suppléments d’indexation dus | 0,8 | 5,0 | 5,0 |  |  |
+| + | 0,8 | 5,0 | 5,0 |  |  |
 | + |  |  |  | 5,1 | 4,7 |
 | › Amortissement des autres dettes (dettes reprises, etc.) | 1,3 | 3,0 | 3,1 | 3,1 | 2,7 |
 | › Déficit budgétaire | 170,7 | 151,4 | 164,9 | 172,1 | 144,5 |

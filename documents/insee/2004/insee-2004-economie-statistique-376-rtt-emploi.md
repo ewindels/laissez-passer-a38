@@ -210,14 +210,14 @@ Quelques exemples d’équilibre en matière d’aide et de salaire (Baisse de l
 | --- | --- | --- | --- | --- | --- |
 | Gains de productivité (en %) | 3,33 | 0,0 | 5,0 | 3,33 | 3,33 |
 | Coefﬁcient de ﬂexion moyen (en %) | 20 | 20 | 20 | 30 | 20 |
-| Coût annuel moyen du chômeur (en euros) | 6 860 | 6 860 | 6 860 | 6 860 | 15 250 |
-| + (en francs) | 45 000 | 45 000 | 45 000 | 45 000 | 100 000 |
+| Coût annuel moyen du chômeur (en euros) (en francs) | 6 860 | 6 860 | 6 860 | 6 860 | 15 250 |
+| + | 45 000 | 45 000 | 45 000 | 45 000 | 100 000 |
 | Point d'équilibre |  |  |  |  |  |
 | - hausse du salaire horaire (en %) | 6,2 | 4,2 | 7,3 | 5,9 | 8,3 |
 | - allégement de cotisations sociales des employeurs : |  |  |  |  |  |
 | › - allégement uniforme (baisse en points) | 3,9 | 5,8 | 3,2 | 3,5 | 7,7 |
-| › - abattement par salarié (en euros) | 793 | 117 | 655 | 701 | 1 600 |
-| + (en francs) | 5 200 | 7 700 | 4 300 | 4 600 | 10 500 |
+| › - abattement par salarié (en euros) (en francs) | 793 | 117 | 655 | 701 | 1 600 |
+| + | 5 200 | 7 700 | 4 300 | 4 600 | 10 500 |
 <!-- /tableau -->
 
 Lecture : dans le cas 1, hors modèle, à prix et production inchangés, sous les hypothèses d’une RTT de 10 %, de gains de pro-ductivité de 3,33 %, d'un coefficient de flexion de 20 % et d’un coût annuel moyen du chômeur de 6 860 euros (45 000 francs), une hausse des salaires de 6,2 % et une baisse du taux de cotisations sociales employeurs égale à 3,9 points laissent inchangés le compte des entreprise et celui des administrations publiques. Source : Dares-BDF-OFCE (1998).

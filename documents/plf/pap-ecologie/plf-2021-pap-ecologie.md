@@ -6418,23 +6418,23 @@ Enfin, l’action 7 est également celle sur laquelle sont rattachés les crédi
 | Milieux et espaces marins | CEDRE et plan POLMAR | Lutte contre les pollutions plastiques en mer | 18 | 300 000 |
 | › | Récifs coralliens | Protection des récifs coralliens et écosystèmes marins | 37 | 300 000 |
 | › | Plan d’action espèces marines | Protection des cétacés et des tortues | 43 | 300 000 |
-| + sous-total |  |  |  | 900 000 |
+| › sous-total |  |  |  | 900 000 |
 |  | Domaine public fluvial non navigable | Continuité des cours d’eaux | 39 | 300 000 |
 | Eau |  |  |  |  |
 | › | Préservation des zones humides et des milieux aquatiques | Restauration de zones humides en outre-mer et valorisation des usages agricoles en zones humides | 5 | 300 000 |
-| + sous-total |  |  |  | 600 000 |
+| › sous-total |  |  |  | 600 000 |
 | ›› Trames verte et bleue et espaces protégés | Réserves naturelles nationales | Création de réserves naturelles nationales | 35 | 500 000 |
 | ››› |  | Stratégie de création des aires protégées | 35 | 500 000 |
 | ›› | Trames verte et bleue et schémas de cohérence écologique | Restauration des continuités écologiques | 39 | 1 000 000 |
 | ›› |  | Nature en ville : opérations innovantes | 1 et 2 | 500 000 |
 | ›› | Parcs nationaux | Création du parc national des feuillus en plaine | 36 | 2 500 000 |
-| + sous-total |  |  |  | 5 000 000 |
+| ›› sous-total |  |  |  | 5 000 000 |
 | ›› Connaissance et préservation de la biodiversité | Acquisition des connaissances | Connaissance en matière de biodiversité terrestre | 51 | 300 000 |
 | ›› |  | Gestion adaptative des espèces chassables | 44 | 200 000 |
 | ›› | Mobilisation des actions en faveur de la biodiversité | Campagnes de communication en faveur de la biodiversité | 77 à 81 | 2 000 000 |
 | ›› | Lutte contre les espèces exotiques envahissantes | Actions de préventions contre les espèces exotiques envahissantes | 45 | 500 000 |
 | ›› | Plans d’actions espèces terrestres | Mise en place de plans nationaux d’action en Outre-Mer | 42 | 500 000 |
-| + sous-total total |  |  |  | 3 500 000 |
+| ›› sous-total total |  |  |  | 3 500 000 |
 | + |  |  |  | 10 000 000 |
 <!-- /tableau -->
 

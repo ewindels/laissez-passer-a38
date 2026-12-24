@@ -1991,18 +1991,18 @@ Les objectifs fixés par le projet annuel de performance 2007 ont globalement é
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Prévention et gestion des risques |  | 13 875 013 | 850 000 | 2 692 184 | 17 417 197 | 19 937 197 |
-| + | inhérents à la production végétale |  | 9 438 989 | 28 464 | 9 111 807 |  | 18 579 260 |
-| 02 | Lutte contre les maladies animales |  | 68 396 384 | 60 000 | 21 508 065 | 89 964 449 | 123 034 449 |
-| + | et protection des animaux |  | 110 411 632 | 289 502 | 59 983 132 |  | 170 684 266 |
-| 03 | Prévention et gestion des risques |  | 10 386 254 |  | 9 148 222 | 19 534 476 | 19 684 476 |
-| + | sanitaires liés aux denrées alimentaires |  | 7 626 626 |  | 6 984 932 |  | 14 611 558 |
-| 04 | Acquisition et mobilisation des |  | 47 828 273 |  | 12 000 | 47 840 273 | 47 840 273 |
-| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires |  | 49 614 861 |  | 350 880 |  | 49 965 741 |
-| 05 | Elimination des farines et des |  |  |  | 405 873 300 | 405 873 300 | 405 873 300 |
-| + | coproduits animaux |  |  |  | 264 011 462 |  | 264 011 462 |
-| 06 | Mise en oeuvre de la politique de | 238 684 612 | 15 508 433 | 950 000 |  | 255 143 045 | 255 185 045 |
-| + | sécurité et de qualité sanitaires de l’alimentation | 231 349 769 | 15 398 712 | 1 742 775 | 159 295 |  | 248 650 551 |
+| 01 | Prévention et gestion des risques inhérents à la production végétale |  | 13 875 013 | 850 000 | 2 692 184 | 17 417 197 | 19 937 197 |
+| + |  |  | 9 438 989 | 28 464 | 9 111 807 |  | 18 579 260 |
+| 02 | Lutte contre les maladies animales et protection des animaux |  | 68 396 384 | 60 000 | 21 508 065 | 89 964 449 | 123 034 449 |
+| + |  |  | 110 411 632 | 289 502 | 59 983 132 |  | 170 684 266 |
+| 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires |  | 10 386 254 |  | 9 148 222 | 19 534 476 | 19 684 476 |
+| + |  |  | 7 626 626 |  | 6 984 932 |  | 14 611 558 |
+| 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires |  | 47 828 273 |  | 12 000 | 47 840 273 | 47 840 273 |
+| + |  |  | 49 614 861 |  | 350 880 |  | 49 965 741 |
+| 05 | Elimination des farines et des coproduits animaux |  |  |  | 405 873 300 | 405 873 300 | 405 873 300 |
+| + |  |  |  |  | 264 011 462 |  | 264 011 462 |
+| 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | 238 684 612 | 15 508 433 | 950 000 |  | 255 143 045 | 255 185 045 |
+| + |  | 231 349 769 | 15 398 712 | 1 742 775 | 159 295 |  | 248 650 551 |
 | 07 | Mise en oeuvre des politiques pour |  |  |  |  |  |  |
 |  | le compte du ministère de l’environnement et du développement durable |  | 70 000 |  |  |  | 70 000 |
 | Totaux des AE prévues en LFI |  | 238 684 612 | 155 994 357 | 1 860 000 | 439 233 771 | 835 772 740 | 871 554 740 |
@@ -2021,18 +2021,18 @@ Les objectifs fixés par le projet annuel de performance 2007 ont globalement é
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Prévention et gestion des risques |  | 13 875 013 | 850 000 | 2 692 184 | 17 417 197 | 19 937 197 |
-| + | inhérents à la production végétale |  | 7 348 150 | 100 556 | 10 136 367 |  | 17 585 073 |
-| 02 | Lutte contre les maladies animales |  | 77 002 604 | 60 000 | 22 195 416 | 99 258 020 | 132 328 020 |
-| + | et protection des animaux |  | 142 222 488 | 466 028 | 31 815 811 |  | 174 504 327 |
-| 03 | Prévention et gestion des risques |  | 10 116 509 |  | 9 417 967 | 19 534 476 | 19 684 476 |
-| + | sanitaires liés aux denrées alimentaires |  | 8 202 812 |  | 6 922 915 |  | 15 125 727 |
-| 04 | Acquisition et mobilisation des |  | 46 967 049 |  | 12 000 | 46 979 049 | 46 979 049 |
-| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires |  | 51 386 294 |  | 178 870 |  | 51 565 164 |
-| 05 | Elimination des farines et des |  |  |  | 98 473 300 | 98 473 300 | 98 473 300 |
-| + | coproduits animaux |  |  |  | 94 042 001 |  | 94 042 001 |
-| 06 | Mise en oeuvre de la politique de | 238 684 612 | 15 508 433 | 950 000 |  | 255 143 045 | 255 185 045 |
-| + | sécurité et de qualité sanitaires de l’alimentation | 231 349 769 | 14 199 752 | 2 948 814 | 10 640 |  | 248 508 975 |
+| 01 | Prévention et gestion des risques inhérents à la production végétale |  | 13 875 013 | 850 000 | 2 692 184 | 17 417 197 | 19 937 197 |
+| + |  |  | 7 348 150 | 100 556 | 10 136 367 |  | 17 585 073 |
+| 02 | Lutte contre les maladies animales et protection des animaux |  | 77 002 604 | 60 000 | 22 195 416 | 99 258 020 | 132 328 020 |
+| + |  |  | 142 222 488 | 466 028 | 31 815 811 |  | 174 504 327 |
+| 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires |  | 10 116 509 |  | 9 417 967 | 19 534 476 | 19 684 476 |
+| + |  |  | 8 202 812 |  | 6 922 915 |  | 15 125 727 |
+| 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires |  | 46 967 049 |  | 12 000 | 46 979 049 | 46 979 049 |
+| + |  |  | 51 386 294 |  | 178 870 |  | 51 565 164 |
+| 05 | Elimination des farines et des coproduits animaux |  |  |  | 98 473 300 | 98 473 300 | 98 473 300 |
+| + |  |  |  |  | 94 042 001 |  | 94 042 001 |
+| 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | 238 684 612 | 15 508 433 | 950 000 |  | 255 143 045 | 255 185 045 |
+| + |  | 231 349 769 | 14 199 752 | 2 948 814 | 10 640 |  | 248 508 975 |
 | 07 | Mise en oeuvre des politiques pour |  |  |  |  |  |  |
 |  | le compte du ministère de l’environnement et du développement durable |  | 70 000 |  |  |  | 70 000 |
 | Totaux des CP prévus en LFI |  | 238 684 612 | 163 469 608 | 1 860 000 | 132 790 867 | 536 805 087 | 572 587 087 |

@@ -4572,17 +4572,17 @@ SUBVENTIONS AUX OPÉRATEURS
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P154) | 22 800 | 22 800 | 768 | 17 687 |
-| + ransferts | 22 800 | 22 800 | 768 | 17 687 |
+| ransferts | 22 800 | 22 800 | 768 | 17 687 |
 | Autres opérateurs d'enseignement supérieur et de echerche (P150) | 700 | 700 |  |  |
-| + ransferts | 700 | 700 |  |  |
+| ransferts | 700 | 700 |  |  |
 | NIM - Etablissement national des invalides de la marine (P197) | 44 560 | 44 560 | 41 286 | 41 286 |
-| + ransferts | 44 560 | 44 560 | 41 286 | 41 286 |
+| ransferts | 44 560 | 44 560 | 41 286 | 41 286 |
 | NSM - Ecole nationale supérieure maritime (P205) | 18 322 | 18 322 | 18 039 | 18 039 |
-| + ubventions pour charges de service public | 18 322 | 18 322 | 18 039 | 18 039 |
-| + ranceAgriMer (P154) | 150 | 150 | 1 600 | 500 |
-| + ransferts | 150 | 150 | 1 600 | 500 |
+| ubventions pour charges de service public | 18 322 | 18 322 | 18 039 | 18 039 |
+| ranceAgriMer (P154) | 150 | 150 | 1 600 | 500 |
+| ransferts | 150 | 150 | 1 600 | 500 |
 | FREMER - Institut français de recherche pour 'exploitation de la mer (P172) | 1 850 | 1 850 | 1 497 | 1 497 |
-| + ransferts | 1 850 | 1 850 | 1 497 | 1 497 |
+| ransferts | 1 850 | 1 850 | 1 497 | 1 497 |
 | IRD - Institut de recherche pour le développement (P172) | 400 | 400 |  |  |
 | › Transferts | 400 | 400 |  |  |
 | Total des subventions pour charges de service public | 18 322 | 18 322 | 18 039 | 18 039 |
@@ -8507,7 +8507,7 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | 2 611 | 2 541 | 0 | 0 | 5 152 |
 | Soutien-management | 2 311 | 2 135 | 0 | 1 000 | 5 446 |
 | + | 2 447 | 1 438 | 0 | 1 310 | 5 195 |
-| + surveillance et police | 1 136 | 502 | 0 | 0 | 1 638 |
+| surveillance et police | 1 136 | 502 | 0 | 0 | 1 638 |
 | + | 160 | 452 |  |  | 612 |
 | Total des crédits prévus | 11 800 | 11 270 | 0 | 1 000 | 24 070 |
 | Total des crédits consommés | 11 916 | 11 897 | 0 | 1 310 | 25 123 |
@@ -9343,7 +9343,7 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | 29 928 | 6 050 | 0 | 1 557 | 37 535 |
 | Contribuer à la sauvegarde de la biodiversité | 39 519 | 6 793 | 0 | 2 124 | 48 436 |
 | + | 37 743 | 5 776 | 0 | 1 916 | 45 435 |
-| + poursuivre la construction d'un service public de l'écologie et du développement durable moderne et efficace | 11 678 | 3 418 | 0 | 485 | 15 581 |
+| poursuivre la construction d'un service public de l'écologie et du développement durable moderne et efficace | 11 678 | 3 418 | 0 | 485 | 15 581 |
 | + | 11 001 | 2 845 | 0 | 461 | 14 307 |
 | Total des crédits prévus | 93 052 | 19 030 | 0 | 4 810 | 116 892 |
 | Total des crédits consommés | 91 717 | 17 374 | 0 | 4 652 | 113 743 |
@@ -10406,15 +10406,15 @@ SUBVENTIONS AUX OPÉRATEURS
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | RGM - Bureau de recherches géologiques et minières P172) | 374 | 374 | 374 | 374 |
-| + ubventions pour charges de service public | 374 | 374 | 374 | 374 |
-| + otations en fonds propres |  |  | 0 | 0 |
-| + ransferts |  |  | 0 | 0 |
+| ubventions pour charges de service public | 374 | 374 | 374 | 374 |
+| otations en fonds propres |  |  | 0 | 0 |
+| ransferts |  |  | 0 | 0 |
 | GN - Institut national de l'information géographique et orestière (fusion de l'IGN et de l'IFN) (P159) | 95 529 | 95 529 | 92 816 | 92 816 |
-| + ubventions pour charges de service public | 95 529 | 95 529 | 92 816 | 92 816 |
-| + otal des subventions pour charges de service public | 95 903 | 95 903 | 93 190 | 93 190 |
-| + otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
+| ubventions pour charges de service public | 95 529 | 95 529 | 92 816 | 92 816 |
+| otal des subventions pour charges de service public | 95 903 | 95 903 | 93 190 | 93 190 |
+| otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
 | otal des transferts |  |  | 0 | 0 |
-| + otal général | 95 903 | 95 903 | 93 190 | 93 190 |
+| otal général | 95 903 | 95 903 | 93 190 | 93 190 |
 <!-- /tableau -->
 
 <!-- p. 285 -->
@@ -15664,11 +15664,11 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- |
 | autres prestations | 96 | 22 | 3 764 | 0 | 3 882 |
 | + | 132 | 26 | 4 899 | 0 | 5 057 |
-| + avantages en nature (logement et chauffage) | 9 114 | 2 057 | 358 280 | 0 | 369 451 |
+| avantages en nature (logement et chauffage) | 9 114 | 2 057 | 358 280 | 0 | 369 451 |
 | + | 8 588 | 1 718 | 344 447 | 0 | 354 753 |
 | gestion des actifs | 434 | 98 | 17 062 | 0 | 17 594 |
 | + | 390 | 78 | 14 642 | 0 | 15 110 |
-| + investissement non ventilable | 0 | 0 | 0 | 1 400 | 1 400 |
+| investissement non ventilable | 0 | 0 | 0 | 1 400 | 1 400 |
 | + | 0 | 0 | 0 | 1 235 | 1 235 |
 | prestations de pré-retraite | 2 185 | 493 | 85 882 | 0 | 88 560 |
 | + | 2 094 | 419 | 80 008 | 0 | 82 521 |

@@ -2596,7 +2596,7 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 | Programme 316 "Soutien exceptionnel à l’activité économique et à l’emploi" | 110 | 21 | -132 | 7 | 6 |
 | Programme 775 "Développement et transfert en agriculture" | 59 | 11 |  | 2 | 72 |
 | Programme 776 "Recherche appliquée et innovation en agriculture" | 21 | 5 | 104 |  | 130 |
-| + Programmes 791 et 792 "Contributions au financement de l’attribution d’aides à l’acquisition | 1 553 | 390 | 453 600 | 146 | 455 689 |
+| Programmes 791 et 792 "Contributions au financement de l’attribution d’aides à l’acquisition | 1 553 | 390 | 453 600 | 146 | 455 689 |
 | + | 1 032 | 317 | 328 746 | 136 | 330 231 |
 | de véhicules propres / Contributions au financement de l’attribution d’aides au retrait de |  |  |  |  |  |
 <!-- /tableau -->

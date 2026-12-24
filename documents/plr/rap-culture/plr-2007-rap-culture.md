@@ -4120,14 +4120,14 @@ L’écart entre les crédits inscrits en LFI et l’exécution budgétaire s’
 <!-- tableau id=p130-t482 pages=130 -->
 | En M€ | AE › LFI | AE › Consommés | AE › Ecart | CP › LFI | CP › Consommés | CP › Ecart | Nombre de bénéficiaires | Coût moyen unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonctionnement des médiathèques de |  |  |  |  |  |  | 83 | 0,01 |
-| + proximité (y compris emplois aidés) | 0,75 | 0,73 | -0,02 | 0,75 | 0,73 | -0,02 |  |  |
-| Soutien à la diffusion (manifestations |  |  |  |  |  |  | 307 | 0,00 |
-| + littéraires) | 1,77 | 1,53 | -0,24 | 1,77 | 1,53 | -0,24 |  |  |
-| Soutien à la diffusion (soutien aux |  |  |  |  |  |  | 70 | 0,01 |
-| + associations) | 0,11 | 0,39 | 0,28 | 0,11 | 0,39 | 0,28 |  |  |
-| Soutien à la création (résidences |  |  |  |  |  |  | 29 | 0,00 |
-| + d'écrivains) | 0,15 | 0,13 | -0,02 | 0,15 | 0,13 | -0,02 |  |  |
+| Fonctionnement des médiathèques de proximité (y compris emplois aidés) |  |  |  |  |  |  | 83 | 0,01 |
+| + | 0,75 | 0,73 | -0,02 | 0,75 | 0,73 | -0,02 |  |  |
+| Soutien à la diffusion (manifestations littéraires) |  |  |  |  |  |  | 307 | 0,00 |
+| + | 1,77 | 1,53 | -0,24 | 1,77 | 1,53 | -0,24 |  |  |
+| Soutien à la diffusion (soutien aux associations) |  |  |  |  |  |  | 70 | 0,01 |
+| + | 0,11 | 0,39 | 0,28 | 0,11 | 0,39 | 0,28 |  |  |
+| Soutien à la création (résidences d'écrivains) |  |  |  |  |  |  | 29 | 0,00 |
+| + | 0,15 | 0,13 | -0,02 | 0,15 | 0,13 | -0,02 |  |  |
 | Structure régionale pour le livre | 2,34 | 1,17 | -1,17 | 2,34 | 1,17 | -1,17 | 10 | 0,12 |
 | Autres | 0,00 | 0,49 | 0,49 | 0,00 | 0,49 | 0,49 | 40 | 0,01 |
 | Total Fonctionnement | 5,12 | 4,43 | -0,69 | 5,12 | 4,43 | -0,69 | 539 | 0,01 |
@@ -6343,12 +6343,12 @@ En 2007, les dépenses d’intervention se sont élevées à 19,44 M€ en AE et
 
 |  | Crédits centraux AE=CP › LFI | Crédits centraux AE=CP › Consommés | Crédits déconcentrés AE=CP › LFI | Crédits déconcentrés AE=CP › Consommés | Total |
 | --- | --- | --- | --- | --- | --- |
-| Accueil et formation des artistes, de professionnels et |  |  |  | 0,10 |  |
-| + d'élèves étrangers. | 2,48 | 1,59 | 0,08 |  | 1,69 |
-| Promotion de la création et des industries culturelles |  |  |  | 0,50 |  |
-| + françaises à l'étranger. | 3,47 | 3,01 | 0,59 |  | 3,51 |
-| Renforcement de la coopération technique et des échanges |  |  |  | 0,30 |  |
-| + entre institutions culturelles. | 9,93 | 11,06 | 0,22 |  | 11,36 |
+| Accueil et formation des artistes, de professionnels et d'élèves étrangers. |  |  |  | 0,10 |  |
+| + | 2,48 | 1,59 | 0,08 |  | 1,69 |
+| Promotion de la création et des industries culturelles françaises à l'étranger. |  |  |  | 0,50 |  |
+| + | 3,47 | 3,01 | 0,59 |  | 3,51 |
+| Renforcement de la coopération technique et des échanges entre institutions culturelles. |  |  |  | 0,30 |  |
+| + | 9,93 | 11,06 | 0,22 |  | 11,36 |
 | Diffusion des cultures étrangères en France. | 0,73 | 1,90 | 1,03 | 0,99 | 2,89 |
 | TOTAL | 16,61 | 17,57 | 1,92 | 1,89 | 19,46 |
 | En M€ |  |  |  |  |  |

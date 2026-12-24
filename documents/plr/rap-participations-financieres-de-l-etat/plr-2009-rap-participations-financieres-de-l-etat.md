@@ -353,14 +353,14 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |
-| 01 | Augmentations de capital, |  | 880 000 000 | 880 000 000 | 880 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 683 034 714 | 1 683 034 714 |  |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 880 000 000 | 880 000 000 | 880 000 000 |
+| + |  |  | 1 683 034 714 | 1 683 034 714 |  |
 | 03 | Achats ou souscriptions de titres, |  |  |  |  |
 |  | parts ou droits de société |  | 110 628 934 | 110 628 934 |  |
-| 04 | Autres investissements financiers |  | 20 000 000 | 20 000 000 | 20 000 000 |
-| + | de nature patrimoniale |  | 3 198 259 | 3 198 259 |  |
-| 05 | Prestations de services : | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | -17 844 |  | -17 844 |  |
+| 04 | Autres investissements financiers de nature patrimoniale |  | 20 000 000 | 20 000 000 | 20 000 000 |
+| + |  |  | 3 198 259 | 3 198 259 |  |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + |  | -17 844 |  | -17 844 |  |
 | Total des AE prévues en LFI |  | 100 000 000 | 900 000 000 | 1 000 000 000 | 1 000 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+6 838 207 265 |  | \+6 838 207 265 |  |
@@ -377,14 +377,14 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |
-| 01 | Augmentations de capital, |  | 880 000 000 | 880 000 000 | 880 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 683 034 714 | 1 683 034 714 |  |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 880 000 000 | 880 000 000 | 880 000 000 |
+| + |  |  | 1 683 034 714 | 1 683 034 714 |  |
 | 03 | Achats ou souscriptions de titres, |  |  |  |  |
 |  | parts ou droits de société |  | 110 628 934 | 110 628 934 |  |
-| 04 | Autres investissements financiers |  | 20 000 000 | 20 000 000 | 20 000 000 |
-| + | de nature patrimoniale |  | 3 198 259 | 3 198 259 |  |
-| 05 | Prestations de services : | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 953 416 |  | 953 416 |  |
+| 04 | Autres investissements financiers de nature patrimoniale |  | 20 000 000 | 20 000 000 | 20 000 000 |
+| + |  |  | 3 198 259 | 3 198 259 |  |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + |  | 953 416 |  | 953 416 |  |
 | Total des CP prévus en LFI |  | 100 000 000 | 900 000 000 | 1 000 000 000 | 1 000 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+6 839 178 525 |  | \+6 839 178 525 |  |
@@ -406,14 +406,14 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |
-| 01 | Augmentations de capital, |  | 660 000 000 | 660 000 000 | 660 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 614 600 079 |  | 1 614 600 079 |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 660 000 000 | 660 000 000 | 660 000 000 |
+| + |  |  | 1 614 600 079 |  | 1 614 600 079 |
 | 03 | Achats ou souscriptions de titres, |  |  |  |  |
 |  | parts ou droits de société |  | 1 541 596 |  | 1 541 596 |
-| 04 | Autres investissements financiers |  | 40 000 000 | 40 000 000 | 40 000 000 |
-| + | de nature patrimoniale |  | 6 500 000 |  | 6 500 000 |
-| 05 | Prestations de services : |  | 100 000 000 | 100 000 000 | 100 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 1 918 149 |  |  | 1 918 149 |
+| 04 | Autres investissements financiers de nature patrimoniale |  | 40 000 000 | 40 000 000 | 40 000 000 |
+| + |  |  | 6 500 000 |  | 6 500 000 |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| + |  | 1 918 149 |  |  | 1 918 149 |
 | Total des AE prévues en LFI |  |  | 800 000 000 | 800 000 000 | 800 000 000 |
 | Total des AE consommées |  | 1 918 149 | 1 622 641 675 |  | 1 624 559 824 |
 <!-- /tableau -->
@@ -427,14 +427,14 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |
-| 01 | Augmentations de capital, |  | 660 000 000 | 660 000 000 | 660 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 614 600 079 |  | 1 614 600 079 |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 660 000 000 | 660 000 000 | 660 000 000 |
+| + |  |  | 1 614 600 079 |  | 1 614 600 079 |
 | 03 | Achats ou souscriptions de titres, |  |  |  |  |
 |  | parts ou droits de société |  | 1 541 596 |  | 1 541 596 |
-| 04 | Autres investissements financiers |  | 40 000 000 | 40 000 000 | 40 000 000 |
-| + | de nature patrimoniale |  | 6 500 000 |  | 6 500 000 |
-| 05 | Prestations de services : |  | 100 000 000 | 100 000 000 | 100 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 1 054 529 |  |  | 1 054 529 |
+| 04 | Autres investissements financiers de nature patrimoniale |  | 40 000 000 | 40 000 000 | 40 000 000 |
+| + |  |  | 6 500 000 |  | 6 500 000 |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| + |  | 1 054 529 |  |  | 1 054 529 |
 | Total des CP prévus en LFI |  |  | 800 000 000 | 800 000 000 | 800 000 000 |
 | Total des CP consommés |  | 1 054 529 | 1 622 641 675 |  | 1 623 696 204 |
 <!-- /tableau -->

@@ -604,14 +604,14 @@ Principales causes de décès en 2006
 | --- | --- | --- | --- | --- | --- | --- |
 | Tumeurs | 155 480 | 30,1 | 91779 | 34,6 | 63701 | 25,4 |
 | dont : cancer du larynx, de la trachée, des bronches et du poumon | 29 765 | 5,8 | 23 303 | 8,8 | 6 462 | 2,6 |
-| + cancer du colon, du rectum et de l'anus | 16 426 | 3,2 | 8 703 | 3,3 | 7 723 | 3,1 |
-| + cancer du sein | 11 631 | 2,3 | 190 | 0,1 | 11 441 | 4,6 |
+| cancer du colon, du rectum et de l'anus | 16 426 | 3,2 | 8 703 | 3,3 | 7 723 | 3,1 |
+| cancer du sein | 11 631 | 2,3 | 190 | 0,1 | 11 441 | 4,6 |
 | Maladies de l'appareil circulatoire | 145 456 | 28,2 | 68 156 | 25,7 | 77 300 | 30,9 |
 | dont : cardiopathies ischémiques | 38 806 | 7,5 | 22 012 | 8,3 | 16 794 | 6,7 |
-| + maladies cérébro-vasculaires | 32 652 | 6,3 | 13 772 | 5,2 | 18 880 | 7,6 |
+| maladies cérébro-vasculaires | 32 652 | 6,3 | 13 772 | 5,2 | 18 880 | 7,6 |
 | Morts violentes | 36 700 | 7,1 | 22 147 | 8,3 | 14 553 | 5,8 |
 | dont : accidents de transport | 4 781 | 0,9 | 3 618 | 1,4 | 1 163 | 0,5 |
-| + suicides | 10 415 | 2,0 | 7 590 | 2,9 | 2 825 | 1,1 |
+| suicides | 10 415 | 2,0 | 7 590 | 2,9 | 2 825 | 1,1 |
 | Maladies de l’appareil respiratoire | 30 605 | 5,9 | 16 275 | 6,1 | 14 330 | 5,7 |
 | Maladies de l’appareil digestif | 23 089 | 4,5 | 12 456 | 4,7 | 10 633 | 4,2 |
 | Maladies endocriniennes | 18 753 | 3,6 | 8 063 | 3,0 | 10 690 | 4,3 |

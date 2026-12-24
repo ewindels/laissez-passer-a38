@@ -892,8 +892,8 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 | + |  | 971 800 |  |
 | 03 | Installations de proximité en zone |  |  |
 |  | non interconnectée (nouveau) | 945 100 |  |
-| 04 | Maîtrise de la demande d’énergie | 1 480 000 | 1 480 000 |
-| + | (nouveau) | 198 780 |  |
+| 04 | Maîtrise de la demande d’énergie (nouveau) | 1 480 000 | 1 480 000 |
+| + |  | 198 780 |  |
 | 05 | Déclaration d’utilité publique (Très haute tension) - (Engagements | 200 000 | 200 000 |
 | + |  | 0 |  |
 |  | antérieurs au 1er janvier 2013) |  |  |
@@ -920,8 +920,8 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 | + |  | 0 |  |
 | 03 | Installations de proximité en zone |  |  |
 |  | non interconnectée (nouveau) | 0 |  |
-| 04 | Maîtrise de la demande d’énergie | 1 480 000 | 1 480 000 |
-| + | (nouveau) | 795 655 |  |
+| 04 | Maîtrise de la demande d’énergie (nouveau) | 1 480 000 | 1 480 000 |
+| + |  | 795 655 |  |
 | 05 | Déclaration d’utilité publique (Très haute tension) - (Engagements | 200 000 | 200 000 |
 | + |  | 597 141 |  |
 |  | antérieurs au 1er janvier 2013) |  |  |

@@ -1537,12 +1537,12 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2016 sont
 | - So utien aux prestatio ns de l'aviatio n civile | 1 534 233 485,06 |  |  | 2 582 321,94 |
 | - N avigatio n aérienne | 531 150 288,24 |  |  | 7 531 767,76 |
 | - Transpo rts aériens, surveillance et certificatio n | 43 681 149,26 |  |  | 756 686,74 |
-| + augm entatio n du fo nds de ro ulem ent | 34 327 084,00 |  | 34 327 084,00 |  |
-| + fo nds de co nco urs | 47 596 193,93 |  |  |  |
+| augm entatio n du fo nds de ro ulem ent | 34 327 084,00 |  | 34 327 084,00 |  |
+| fo nds de co nco urs | 47 596 193,93 |  |  |  |
 | P ublic a t io ns o f f ic ie lle s e t inf o rm a t io n a dm inis t ra t iv e | 19 1 5 5 7 6 8 4 ,0 0 | 19 1 5 5 7 6 8 4 ,0 0 | 2 5 0 7 9 3 8 8 ,8 6 | 15 5 15 0 6 9 ,3 1 |
 | › - Editio n et diffusio n | 52 415 201,83 |  |  | 6 002 234,14 |
 | › - P ilo tage et resso urces humaines | 114 063 093,31 |  |  | 9 512 835,17 |
-| + augm entatio n du fo nds de ro ulem ent | 25 079 388,86 |  | 25 079 388,86 |  |
+| › augm entatio n du fo nds de ro ulem ent | 25 079 388,86 |  | 25 079 388,86 |  |
 <!-- /tableau -->
 
 <!-- p. 60 -->

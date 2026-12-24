@@ -923,16 +923,16 @@ Exécution 2020
 | (en M€) | Exécution 2020 |
 | --- | --- |
 | DÉPENSES BG + PSR | 462 048 |
-| + (-) Prélèvements sur recettes | -69 706 |
+| (-) Prélèvements sur recettes | -69 706 |
 | Dépenses du budget général | 392 343 |
-| + (-) Charge de la dette | -36 202 |
-| + (-) PIA 3 | -2 027 |
-| + (-) Plan d'urgence face à la crise sanitaire | -36 892 |
+| (-) Charge de la dette | -36 202 |
+| (-) PIA 3 | -2 027 |
+| (-) Plan d'urgence face à la crise sanitaire | -36 892 |
 | (-) Contributions au CAS Pensions (T2 CAS) | -57 892 |
 | Dépenses des ministères | 259 329 |
-| + (+) Taxes et recettes affectées | 19 574 |
-| + (+) Comptes spéciaux sous norme | 10 873 |
-| + (+) Budgets annexes sous norme | 1 923 |
+| (+) Taxes et recettes affectées | 19 574 |
+| (+) Comptes spéciaux sous norme | 10 873 |
+| (+) Budgets annexes sous norme | 1 923 |
 | (+) Retraitement des flux internes au budget de l'État | -5 915 |
 | NORME DE DÉPENSES PILOTABLES | 285 784 |
 <!-- /tableau -->

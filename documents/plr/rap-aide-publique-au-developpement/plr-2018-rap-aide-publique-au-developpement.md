@@ -402,11 +402,11 @@ La part des ressources subventionnées consacrées aux pays les moins avancés (
 | Institution | Année | Afrique subsaharienne (ASS) | Pays les moins avancés (PMA) |
 | --- | --- | --- | --- |
 | Association internationale de développement | 2018 | 66 % | 74 % |
-| + (Banque Mondiale) | 2017 | 53 % | 72 % |
+| (Banque Mondiale) | 2017 | 53 % | 72 % |
 | Fonds africain de développement | 2018 | 100 % | 95 % |
-| + (Banque africaine de développement) | 2017 | 100 % | 89 % |
-| Fonds asiatique de développement | 2018 | - | 78 % |
-| + (Banque asiatique de développement) | 2017 | - | 82 % |
+| (Banque africaine de développement) | 2017 | 100 % | 89 % |
+| Fonds asiatique de développement (Banque asiatique de développement) | 2018 | - | 78 % |
+| + | 2017 | - | 82 % |
 | + | 2018 | 59 % | 66 % |
 | Fonds international de développement agricole |  |  |  |
 |  | 2017 | 49 % | 50 % |
@@ -3507,8 +3507,8 @@ Le ministère a également poursuivi son appui à l’Association Internationale
 | --- | --- | --- |
 | OIF - Contribution obligatoire | 14 913 082 | 33,11 % |
 | Contributions volontaires (a+ b) | 30 134 453 | 66,89 % |
-| + a) OIF - Contribution volontaire | 7 204 453 | 15,99 % |
-| + b) Contributions aux opérateurs | 22 930 000 | 50,90 % |
+| a) OIF - Contribution volontaire | 7 204 453 | 15,99 % |
+| b) Contributions aux opérateurs | 22 930 000 | 50,90 % |
 | Agence universitaire de la Francophonie | 19 200 000 | 42,62 % |
 | Université Senghor d'Alexandrie | 1 300 000 | 2,89 % |
 | Association internationale des maires francophones | 2 300 000 | 5,11 % |

@@ -1091,17 +1091,17 @@ Source : Données CNAF (barème au 01/04/2010). 1 La BMAF est la base mensuelle 
 |  | 2005 | 2006* | 2007* | 2008 | 2009 |  | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AEEH de base seule | 75 270 | 84 900 | 83 200 | 88 250 | 89 600 | Adéquation aux besoins |  |
-| + base + complément 1 | 6 900 | 7 025 | 6 500 | 6 350 | 5 900 |  |  |
-| + base + complément 2 | 23 200 | 22 400 | 22 900 | 24 450 | 25 350 |  |  |
-| + base + complément 3 | 13 540 | 12 750 | 12 700 | 13 300 | 12 900 |  |  |
+| base + complément 1 | 6 900 | 7 025 | 6 500 | 6 350 | 5 900 |  |  |
+| base + complément 2 | 23 200 | 22 400 | 22 900 | 24 450 | 25 350 |  |  |
+| base + complément 3 | 13 540 | 12 750 | 12 700 | 13 300 | 12 900 |  |  |
 | base + complément 4 | 12 170 | 11 800 | 10 850 | 11 050 | 10 000 |  |  |
-| + base + complément 5 | 1 700 | 1 600 | 1 550 | 1 550 | 1 350 |  |  |
-| + base + complément 6 | 4 510 | 4 050 | 3 900 | 3 600 | 3 000 |  |  |
+| base + complément 5 | 1 700 | 1 600 | 1 550 | 1 550 | 1 350 |  |  |
+| base + complément 6 | 4 510 | 4 050 | 3 900 | 3 600 | 3 000 |  |  |
 | Allocation avec majoration de parent isolé (MPI) |  |  |  |  |  |  |  |
 | › au titre du complément 2 | - | 4 400 | 4 950 | 5 500 | 5 850 |  |  |
-| + au titre du complément 3 | - | 2 400 | 2 750 | 3 100 | 3 000 |  |  |
-| + au titre du complément 4 | - | 2 200 | 2 450 | 2 650 | 2 400 |  |  |
-| + au titre du complément 5 | - | 350 | 400 | 400 | 300 |  |  |
+| › au titre du complément 3 | - | 2 400 | 2 750 | 3 100 | 3 000 |  |  |
+| › au titre du complément 4 | - | 2 200 | 2 450 | 2 650 | 2 400 |  |  |
+| › au titre du complément 5 | - | 350 | 400 | 400 | 300 |  |  |
 | › au titre du complément 6 | - | 850 | 900 | 950 | 700 |  |  |
 | › AEEH de base avec PCH (y compris MPI) |  | - | - | 350 | 2 400 |  |  |
 | › Allocation avec complément, ancienne législation | 80 | 25 | 1 | - | - |  |  |

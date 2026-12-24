@@ -949,14 +949,14 @@ Tableau n° 11 : couverture des opérations de désendettement par des produits 
 
 |  | 2007 | 2008 | 2014 | 2015 | 2017 | 2018 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Produits de cessions |  |  |  |  |  |  |  |  | 118 |
-| + et autres, champ APE | 7 725 | 2 080 | 1 857 | 2 637 | 6 367 | 1 738 | 0 | 4 228 |  |
-| Opérations de |  |  |  |  |  |  |  |  | 6 475 |
-| + désendettement | 3 526 | 141 | 1 500 | 800 | 100 | 100 | 1 885 | 6 588 |  |
+| Produits de cessions et autres, champ APE |  |  |  |  |  |  |  |  | 118 |
+| + | 7 725 | 2 080 | 1 857 | 2 637 | 6 367 | 1 738 | 0 | 4 228 |  |
+| Opérations de désendettement |  |  |  |  |  |  |  |  | 6 475 |
+| + | 3 526 | 141 | 1 500 | 800 | 100 | 100 | 1 885 | 6 588 |  |
 | Dont État | 100 | - | 1 500 | 800 | - | - | 1 885 | 6 586 | 6 475 |
 | Désendettement ramené aux produits de cessions | 45,6 % | 6,8 % | 80,8 % | 30,3 % | 1,6 % | 5,8 % | - | 155,8 % | 5464,1% |
-| Cumul |  |  |  |  |  |  |  |  | 21 113 |
-| + désendettement | 3 526 | 3 667 | 5 167 | 5 967 | 6 067 | 6 167 | 8 052 | 14 640 |  |
+| Cumul désendettement |  |  |  |  |  |  |  |  | 21 113 |
+| + | 3 526 | 3 667 | 5 167 | 5 967 | 6 067 | 6 167 | 8 052 | 14 640 |  |
 | Dont État | 100 | 100 | 1 600 | 2 400 | 2 400 | 2 400 | 4 285 | 10 871 | 17 346 |
 <!-- /tableau -->
 

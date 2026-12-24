@@ -3817,10 +3817,10 @@ Détail du calcul de la revalorisation des pensions
 | --- | --- | --- | --- | --- |
 | Prix hors tabac estimés pour l'année N |  |  |  |  |
 | › estimé en août N-1 / juillet N | 0,2 | 1,0 |  |  |
-| + estimé en décembre N-1 / novembre N | - | - | 1,6 | 1,3 |
+| › estimé en décembre N-1 / novembre N | - | - | 1,6 | 1,3 |
 | Coefficient de revalorisation |  |  |  |  |
 | › au 1er octobre | 0,0 | 0,8 | - |  |
-| + au 1er janvier |  |  | - | 1,5 |
+| › au 1er janvier |  |  | - | 1,5 |
 | › Revalorisation en moyenne annuelle | 0,1 | 0,2 | 0,6 | 1,5 |
 
 * Les comptes présentés dans ce rapport sont tendanciels (avant prise en compte des mesures du PLFSS 2019). Ainsi, la revalorisation tendancielle présentée ici pour 2019 est à législation constante, en application de l’article 161-25 du code de la sécurité sociale.
@@ -11409,16 +11409,16 @@ Tableau 1 ● Prestations servies et population couverte par les régimes compl�
 | Régime | Prestations servies | Population couverte | Poids en 2017 | Résultat comptable en 2017 (en Md€) |
 | --- | --- | --- | --- | --- |
 | AGIRC-ARRCO* | pensions de retraite | Salariés du secteur privé | 86,9% | -0,4 |
-| + | pensions de retraite | Professions libérales | 3,5% | 1,5 |
+|  | pensions de retraite | Professions libérales | 3,5% | 1,5 |
 | CNAVPL complémentaires | pensions d'invalidité et prestations décès | Professions libérales à l'exclusion des notaires | 0,3% | 0,1 |
-| + | pensions de retraite | Professionnels de santé conventionnés | 1,2% | 0,1 |
+|  | pensions de retraite | Professionnels de santé conventionnés | 1,2% | 0,1 |
 | Caisse nationale déléguée à la sécurité sociale des travailleurs indépendants - complémentaire | pensions de retraite pensions d'invalidité et prestations décès | Travailleurs indépendants | 2,1% 0,4% | 0,9 -0,1 |
 | IRCANTEC | pensions de retraite | Agents contractuels de droit public | 3,3% | 0,9 |
 | Régime aditionnel de la fonction publique (RAFP) | pensions de retraite | Fonctionnaires | 0,4% | 0,0 |
 | CRPNPAC | pensions de retraite | Personnel navigant de l'aéronautique civile | 0,7% | 0,1 |
 | Exploitants agricoles | pensions de retraite | Exploitants agricoles | 0,8% | 0,0 |
 | CNBF | pensions de retraite | Avocats | 0,2% | 0,1 |
-| + | pensions d'invalidité et prestations décès |  | 0,02% | 0,0 |
+|  | pensions d'invalidité et prestations décès |  | 0,02% | 0,0 |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A
@@ -12202,8 +12202,8 @@ En millions d’euros
 | CHARGE DE GESTION COURANTE | 125 | -4,8 | 132 | 5,9 | 130 | -1,5 | 128 | -1,5 |
 | AUTRES CHARGES | 303 | -10,4 | 394 | 29,9 | 46 | -- | 46 | 0,1 |
 | Charges techniques nettes | 56 | -14,7 | 46 | -18,3 | 46 | -0,4 | 46 | 0,1 |
-| Autres charges techniques | 14 | \++ | 7,4 | -46,4 | 7 | 0,5 | 7 | 0,5 |
-| + provisions pour charges techniques | 248 | 3,7 | 234 | -5,9 | 234 | 0,0 | 234 | 0,0 |
+| Autres charges techniques provisions pour charges techniques | 14 | \++ | 7,4 | -46,4 | 7 | 0,5 | 7 | 0,5 |
+| + | 248 | 3,7 | 234 | -5,9 | 234 | 0,0 | 234 | 0,0 |
 | -reprises sur provisions pour charges techniques | -205 | 14,3 | -195 | -5,1 | -195 | 0,2 | -195 | 0,0 |
 | Charges financières | 107 | -3,7 | 68 | -36,4 | 0 | -- | 0 | - |
 | Charges exceptionnelles | 139 | -13,4 | 280 | \++ | 0 | -- | 0 | - |
@@ -12211,8 +12211,8 @@ En millions d’euros
 | COTISATIONS | 3 398 | -2,4 | 3 578 | 5,3 | 3 681 | 2,9 | 3 757 | 2,1 |
 | Cotisations sociales nettes | 3 401 | -2,1 | 3 583 | 5,4 | 3 682 | 2,8 | 3 758 | 2,1 |
 | Cotisations sociales non-salariés | 3 293 | 5,3 | 3 532 | 7,2 | 3 630 | 2,8 | 3 705 | 2,1 |
-| Majorations et pénalités | -11 | -45,6 | 39 | -- | 40 | 2,8 | 41 | 2,1 |
-| + charges liées au recouvrement des cotisations | 118 -- |  | 13 -- |  | 13 | -0,9 | 12 | -0,9 |
+| Majorations et pénalités charges liées au recouvrement des cotisations | -11 | -45,6 | 39 | -- | 40 | 2,8 | 41 | 2,1 |
+| + | 118 -- |  | 13 -- |  | 13 | -0,9 | 12 | -0,9 |
 | Cotisations prises en charge par l’État Charges liées au recouvrement des autres produits | -1 ---2 ++ |  | -3 ++ -1 -25,2 |  | 0 ---1 0,0 |  | 0 - -1 0,0 |  |
 | AUTRES PRODUITS | 964 -- |  | 1 554 ++ |  | 555 -- |  | 565 1,8 |  |
 | › Produits techniques Produits financiers Reprises sur provisions et transferts de charges Autres produits financiers Produits exceptionnels Produits de gestion courante | 21 36,9 579 --65 ++ 514 --259 -32,4 105 4,1 |  | 12,1 -41,9 812 40,1 34 -47,3 778 ++ 624 ++ 105 0,5 |  | 12 0,0 440 -45,8 0 --440 -43,4 0 --102 -2,9 |  | 12 0,0 450 2,3 0 - 450 2,3 0 - 102 0,0 |  |

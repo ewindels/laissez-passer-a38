@@ -2813,17 +2813,17 @@ Réalisation
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | millions / semaine | 61,2 | 79,8 | 87,1 | 98,5 | 97,8 |
-| + millions / semaine | 26,0 | 27,9 | 26,2 | 27,8 | 28,1 |
-| + millions / semaine | 3,2 | 3,0 | 8,9 | 11,3 | 11,4 |
-| + millions / semaine | 23,6 | 26,1 | 23,9 | 26,6 | 23,4 |
+| millions / semaine | 26,0 | 27,9 | 26,2 | 27,8 | 28,1 |
+| millions / semaine | 3,2 | 3,0 | 8,9 | 11,3 | 11,4 |
+| millions / semaine | 23,6 | 26,1 | 23,9 | 26,6 | 23,4 |
 | millions / semaine | 5,1 | 6,7 | 6,4 | 7,5 | 9,3 |
-| + millions / semaine | 3,3 | 16,1 | 21,6 | 25,3 | 25,7 |
-| + millions / semaine | 40,7 | 40,8 | 46,5 | 58,1 | 61,4 |
-| + millions / semaine | 29,6 | 29,7 | 28,2 | 29 ,8 | 33,6 |
+| millions / semaine | 3,3 | 16,1 | 21,6 | 25,3 | 25,7 |
+| millions / semaine | 40,7 | 40,8 | 46,5 | 58,1 | 61,4 |
+| millions / semaine | 29,6 | 29,7 | 28,2 | 29 ,8 | 33,6 |
 | millions / semaine | 4,7 | 4,5 | 11,2 | 11,0 | 11 |
-| + millions / semaine | 1,4 | 1,4 | 1,5 | 1,3 | 1,5 |
-| + millions / semaine | 0,2 | 0,3 | 0,9 | 2,0 | 2,3 |
-| + millions / semaine | 1,4 | 1,4 | 1,4 | 1 | 0,1 |
+| millions / semaine | 1,4 | 1,4 | 1,5 | 1,3 | 1,5 |
+| millions / semaine | 0,2 | 0,3 | 0,9 | 2,0 | 2,3 |
+| millions / semaine | 1,4 | 1,4 | 1,4 | 1 | 0,1 |
 | millions / semaine | 3,4 | 3,4 | 3,4 | 13,0 | 13 |
 <!-- /tableau -->
 

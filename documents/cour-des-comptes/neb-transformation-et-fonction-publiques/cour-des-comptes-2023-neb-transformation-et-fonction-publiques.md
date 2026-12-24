@@ -631,13 +631,13 @@ Tableau n° 4 :  dépense d’action sociale interministérielle par nature et p
 | Prestation | Aide | Dépenses en M€ |
 | --- | --- | --- |
 | individuelle | Chèque-vacances | 33,7 |
-| + individuelle | CESU | 27,7 |
-| + individuelle | Aide à la première installation | 16,1 |
-| + individuelle | Aide au maintien à domicile | 4,7 |
+| individuelle | CESU | 27,7 |
+| individuelle | Aide à la première installation | 16,1 |
+| individuelle | Aide au maintien à domicile | 4,7 |
 | collective | Berceaux en crèches | 33,8 |
-| + collective | Rénovation des restaurants inter-administratifs | 11,1 |
-| + collective | Sections interministérielles régionales d’action sociale | 6,2 |
-| + collective | Logements temporaires | 0,75 |
+| collective | Rénovation des restaurants inter-administratifs | 11,1 |
+| collective | Sections interministérielles régionales d’action sociale | 6,2 |
+| collective | Logements temporaires | 0,75 |
 <!-- /tableau -->
 
 Source : DGAFP

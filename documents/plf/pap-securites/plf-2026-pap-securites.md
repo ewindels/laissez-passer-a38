@@ -4277,8 +4277,8 @@ TRANSFERTS EN CREDITS
 | Transferts entrants |  | \+195 252 | \+172 367 | \+367 619 | \+24 978 | \+24 978 | \+392 597 | \+392 597 |
 | Rétrotransfert du poste d'armurier du SGAMI PACA vers la RGPACA | 216 ► | \+32 190 | \+33 716 | \+65 906 | \+5 727 | \+5 727 | \+71 633 | \+71 633 |
 | Rétrocession du poste d'officier de liaison du SGAMI SO | 216 ► | \+87 981 | \+75 556 | \+163 537 | \+13 524 | \+13 524 | \+177 061 | \+177 061 |
-| + rétrocession du poste de formateur AEB | 212 ► | \+41 335 | \+31 346 | \+72 681 |  |  | \+72 681 | \+72 681 |
-| + reprise de la mission carte achat | 216 ► | \+33 746 | \+31 749 | \+65 495 | \+5 727 | \+5 727 | \+71 222 | \+71 222 |
+| rétrocession du poste de formateur AEB | 212 ► | \+41 335 | \+31 346 | \+72 681 |  |  | \+72 681 | \+72 681 |
+| reprise de la mission carte achat | 216 ► | \+33 746 | \+31 749 | \+65 495 | \+5 727 | \+5 727 | \+71 222 | \+71 222 |
 | Transferts sortants |  | -2 616 309 | -847 762 | -3 464 071 | -1 936 303 | -1 936 303 | -5 400 374 | -5 400 374 |
 | Dépenses de fonctionnement récurrentes - plateforme d'accès internet de nouvelle génération PFAI-NG | ► 129 |  |  |  | -185 000 | -185 000 | -185 000 | -185 000 |
 | Résilience du réseau interministériel de l'Etat | ► 129 |  |  |  | -1 365 000 | -1 365 000 | -1 365 000 | -1 365 000 |
@@ -4287,7 +4287,7 @@ TRANSFERTS EN CREDITS
 | NEO | ► 129 | -64 076 | -50 159 | -114 235 |  |  | -114 235 | -114 235 |
 | Contribution de la GN (P152) au titre de l'ACMOSS | ► 216 | -393 272 |  | -393 272 | -15 000 | -15 000 | -408 272 | -408 272 |
 | Contribution GN à l'ATE | ► 354 | -2 047 980 | -716 793 | -2 764 773 | -89 285 | -89 285 | -2 854 058 | -2 854 058 |
-| + transfert de poste à la CRM | ► 212 | -69 646 | -49 464 | -119 110 |  |  | -119 110 | -119 110 |
+| transfert de poste à la CRM | ► 212 | -69 646 | -49 464 | -119 110 |  |  | -119 110 | -119 110 |
 <!-- /tableau -->
 
 ##### TRANSFERTS EN ETPT
@@ -4300,14 +4300,14 @@ TRANSFERTS EN ETPT
 | Transferts entrants |  | \+4,00 |  |
 | Rétrotransfert du poste d'armurier du SGAMI PACA vers la RGPACA | 216 ► | \+1,00 |  |
 | Rétrocession du poste d'officier de liaison du SGAMI SO | 216 ► | \+1,00 |  |
-| + rétrocession du poste de formateur AEB | 212 ► | \+1,00 |  |
-| + reprise de la mission carte achat | 216 ► | \+1,00 |  |
+| rétrocession du poste de formateur AEB | 212 ► | \+1,00 |  |
+| reprise de la mission carte achat | 216 ► | \+1,00 |  |
 | Transferts sortants |  | -44,00 |  |
 | Participation au fonctionnement du « Village des blessés » | ► 212 | -1,00 |  |
 | NEO | ► 129 | -1,00 |  |
 | Contribution de la GN (P152) au titre de l'ACMOSS | ► 216 | -6,00 |  |
 | Contribution GN à l'ATE | ► 354 | -35,00 |  |
-| + transfert de poste à la CRM | ► 212 | -1,00 |  |
+| transfert de poste à la CRM | ► 212 | -1,00 |  |
 <!-- /tableau -->
 
 Dans le cadre du PLF 2026, plusieurs transferts de crédits en base impactent le programme 152. Il s’agit de :

@@ -461,9 +461,9 @@ Comme le montre l’enquête annuelle « Dialogue social en entreprise » réali
 | + | 5 402 121 380 | -10,84 % | 50 000 000 | 5 459 033 276 | -1,83 % | 50 000 000 |
 | + | 5 115 732 980 | -5,30 % | 50 000 000 | 5 102 157 255 | -6,54 % | 50 000 000 |
 | + | 5 183 317 046 | \+1,32 % | 50 000 000 | 5 173 048 090 | \+1,39 % | 50 000 000 |
-| 103 – Accompagnement des mutations économiques et développement de | 10 340 666 775 |  |  | 10 855 207 839 |  |  |
+| 103 – Accompagnement des mutations économiques et développement de l'emploi | 10 340 666 775 |  |  | 10 855 207 839 |  |  |
 | + | 8 148 609 571 | -21,20 % | 626 957 148 | 8 747 467 735 | -19,42 % | 570 000 000 |
-| + l'emploi | 7 154 238 706 | -12,20 % | 626 957 148 | 6 871 809 493 | -21,44 % | 570 000 000 |
+| + | 7 154 238 706 | -12,20 % | 626 957 148 | 6 871 809 493 | -21,44 % | 570 000 000 |
 | + | 6 530 198 758 | -8,72 % |  | 6 391 818 277 | -6,98 % | 570 000 000 |
 | › Titre 3 – Dépenses de fonctionnement | 975 045 896 |  |  | 975 045 896 |  |  |
 | + | 742 002 140 | -23,90 % |  | 742 002 140 | -23,90 % |  |
@@ -1489,19 +1489,19 @@ Elles s’élèvent pour 2026 à 2 060,90 M€ en autorisations d’engagement e
 | Effectifs moyens | 292 138 |
 | Durée / jours | 365,00 |
 | Coût unitaire moyen* | 18,65 |
-| + (B) Allocation équivalent retraite (AER) | 15 396 |
+| (B) Allocation équivalent retraite (AER) | 15 396 |
 | Effectifs moyens | 1 |
 | Durée / jours | 365,00 |
 | Coût unitaire moyen * | 41,09 |
-| + (C) Allocation de solidarité spécifique formation (ASS-F) | 27 372 271 |
+| (C) Allocation de solidarité spécifique formation (ASS-F) | 27 372 271 |
 | Effectifs moyens | 3 994 |
 | Durée / jours | 365,00 |
 | Coût unitaire moyen * | 18,77 |
-| + (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE) | 43 881 608 |
+| (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE) | 43 881 608 |
 | Effectifs moyens | 6 162 |
 | Durée / jours | 365,00 |
 | Coût unitaire moyen * | 19,51 |
-| + (E) Allocation fonds intermittents = (a)+(b) | 980 369 |
+| (E) Allocation fonds intermittents = (a)+(b) | 980 369 |
 | APS (a) | 746 596 |
 | Effectifs moyens | 43 |
 | Durée / jours | 365,00 |
@@ -1510,7 +1510,7 @@ Elles s’élèvent pour 2026 à 2 060,90 M€ en autorisations d’engagement e
 | Effectifs moyens | 21 |
 | Durée / jours | 365,00 |
 | Coût unitaire moyen * | 30,00 |
-| + (F) Prime forfaitaire | 200 543 |
+| (F) Prime forfaitaire | 200 543 |
 | Effectifs moyens | 18 |
 | Durée / jours | 365,00 |
 | Coût unitaire moyen* | 30,00 |

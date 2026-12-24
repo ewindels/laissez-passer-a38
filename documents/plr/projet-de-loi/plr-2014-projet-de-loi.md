@@ -378,13 +378,13 @@ COMPTES SPÉCIAUX DE LA PRÉVISION A L’EXÉCUTION
 | Catégorie de comptes spéciaux | Loi de finances initiale | Lois de finances rectificatives | Total des prévisions | Exécution Projet de loi de règlement | Ecart exécution - prévision |
 | --- | --- | --- | --- | --- | --- |
 | Comptes d'affectation spéciale |  |  |  |  |  |
-| › solde | 483 | - 1 | 482 | 193 | - 289 |
-| + dépenses | 70 923 | 1 | 70 924 | 67 466 | - 3 458 |
-| + recettes | 71 406 |  | 71 406 | 67 659 | - 3 747 |
+| › solde dépenses | 483 | - 1 | 482 | 193 | - 289 |
+| + | 70 923 | 1 | 70 924 | 67 466 | - 3 458 |
+| › recettes | 71 406 |  | 71 406 | 67 659 | - 3 747 |
 | Comptes de concours financiers |  |  |  |  |  |
-| › solde | - 1 677 | 1 070 | - 607 | - 295 | 312 |
-| + dépenses | 124 236 | - 625 | 123 611 | 118 528 | - 5 083 |
-| + recettes | 122 559 | 445 | 123 004 | 118 233 | - 4 771 |
+| › solde dépenses | - 1 677 | 1 070 | - 607 | - 295 | 312 |
+| + | 124 236 | - 625 | 123 611 | 118 528 | - 5 083 |
+| › recettes | 122 559 | 445 | 123 004 | 118 233 | - 4 771 |
 | Comptes de commerce |  |  |  |  |  |
 | › solde | 117 |  | 117 | 186 | 69 |
 | Comptes d'opérations monétaires (hors FMI) |  |  |  |  |  |
@@ -2201,11 +2201,11 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2014 sont
 | - Soutien aux prestations de l'aviation civile | 1 535 769 322,76 |  |  | 21 528 805,37 |
 | - Navigation aérienne | 543 693 691,63 |  |  | 19 273 063,92 |
 | - Transports aériens, surveillance et certification | 46 076 453,97 |  |  | 7 289 963,63 |
-| + augmentation du fonds de roulement | 44 601 985,36 |  | 44 601 985,36 |  |
+| augmentation du fonds de roulement | 44 601 985,36 |  | 44 601 985,36 |  |
 | Publications officielles et information administrative | 197 266 354,73 | 197 266 354,73 | 20 167 068,05 | 25 842 069,62 |
 | - Edition et diffusion | 91 028 440,03 |  |  | 11 342 900,27 |
 | - Pilotage et activités de développement des publications | 86 070 846,65 |  |  | 14 499 169,35 |
-| + augmentation du fonds de roulement | 20 167 068,05 |  | 20 167 068,05 |  |
+| augmentation du fonds de roulement | 20 167 068,05 |  | 20 167 068,05 |  |
 | TOTAL | 2 367 407 808,45 | 2 367 407 808,45 | 64 769 053,41 | 73 933 902,54 |
 <!-- /tableau -->
 

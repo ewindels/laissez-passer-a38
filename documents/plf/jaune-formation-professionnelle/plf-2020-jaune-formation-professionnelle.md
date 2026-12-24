@@ -813,10 +813,10 @@ En millions d'euros
 | --- | --- | --- | --- | --- |
 | Pour les jeunes de moins de 26 ans | 2 482 | 2 344 | 50,2 | -5,6 |
 | Dont : apprentissage | 1 598 | 1 550 | 33,2 | -3,0 |
-| + stages de formation | 884 | 793 | 17,0 | -10,3 |
+| stages de formation | 884 | 793 | 17,0 | -10,3 |
 | Pour les personnes en recherche d'emploi de 26 ans et plus | 1 448 | 1 660 | 35,6 | 14,6 |
 | Dont : stages de formation | 1 287 | 1 501 | 32,1 | 16,6 |
-| + formations sanitaires et sociales (hors formation initiale) | 161 | 159 | 3,4 | -1,2 |
+| formations sanitaires et sociales (hors formation initiale) | 161 | 159 | 3,4 | -1,2 |
 | Pour les actifs occupés du secteur privé | 399 | 375 | 8,0 | -6,1 |
 | Dont : stages de formation (y compris formations sanitaires et sociales), autres | 399 | 375 | 8,0 | -6,1 |
 | Investissement | 196 | 181 | 3,9 | -7,7 |
@@ -863,13 +863,13 @@ Tableau 4. Dépense de l’État par public bénéficiaire
 | › personnes placées sous main de justice, soldes des programmes | 1 | 0 | 0,0 | -74,4 |
 | › IRILL *, APP ** |  |  |  |  |
 | › subventions professionnelle des adultes à l’Afpa et autres organismes de formation | 194 | 192 | 3,1 | -1,3 |
-| + autres dépenses de fonctionnement (VAE, professionnalisation des adultes) | 39 | 35 | 0,6 | -10,0 |
-| + contribution à la rémunération des stagiaires indemnisés au titre du régime d'assurance chômage (R2F) *** | 149 | 141 | 2,3 | -5,9 |
-| + rémunération des stagiaires de la formation professionnelle non indemnisés par l'assurance chômage | 63 | 53 | 0,9 | -14,9 |
+| › autres dépenses de fonctionnement (VAE, professionnalisation des adultes) | 39 | 35 | 0,6 | -10,0 |
+| › contribution à la rémunération des stagiaires indemnisés au titre du régime d'assurance chômage (R2F) *** | 149 | 141 | 2,3 | -5,9 |
+| › rémunération des stagiaires de la formation professionnelle non indemnisés par l'assurance chômage | 63 | 53 | 0,9 | -14,9 |
 | › Pour les actifs occupés du secteur privé | 859 | 875 | 14,1 | 1,9 |
 | Dont : subventions aux organismes de formation professionnelle des |  |  |  |  |
 | › adultes (Cnam, Greta, Centre Inffo, Infa,Afpa…), formation continue dans l'enseignement supérieur | 770 | 786 | 12,7 | 2,1 |
-| + politique contractuelle (Edec, GPEC), Fonds national de l'Emploi (conventions de formation) et crédits d'impôt pour la formation du chef d’entreprise | 84 | 85 | 1,4 | 0,7 |
+| › politique contractuelle (Edec, GPEC), Fonds national de l'Emploi (conventions de formation) et crédits d'impôt pour la formation du chef d’entreprise | 84 | 85 | 1,4 | 0,7 |
 | › Certification et validation des acquis de l'expérience (VAE) | 4 | 4 | 0,1 | -6,0 |
 | › Investissement | 8 | 10 | 0,2 | 28,1 |
 | Total État sans secteur public | 3 590 | 3 682 | 59,4 | 2,6 |
@@ -2415,23 +2415,23 @@ En %
 | Agriculture, sylviculture, pêche | 3,6 | 3,5 | 6,1 |
 | Industrie | 21,8 | 21,4 | 5,6 |
 | Dont : industries extractives, énergie, eau, gestion des déchets et dépollution | 1,5 | 1,4 | 3,9 |
-| + fabrication de denrées alimentaires, de boissons et de produits à base de tabac | 10,5 | 9,9 | 2,0 |
-| + fabrication d'équipements électriques, électroniques, informatiques ; fabrication de machines | 1,8 | 1,8 | 5,3 |
-| + fabrication de matériels de transport | 1,9 | 2,0 | 15,9 |
+| fabrication de denrées alimentaires, de boissons et de produits à base de tabac | 10,5 | 9,9 | 2,0 |
+| fabrication d'équipements électriques, électroniques, informatiques ; fabrication de machines | 1,8 | 1,8 | 5,3 |
+| fabrication de matériels de transport | 1,9 | 2,0 | 15,9 |
 | métallurgie & fabrication des pièces métalliques sauf machines | 1,7 | 1,7 | 8,5 |
-| + fabrication d'autres produits industriels | 4,4 | 4,4 | 9,5 |
+| fabrication d'autres produits industriels | 4,4 | 4,4 | 9,5 |
 | Construction | 16,0 | 16,2 | 8,7 |
 | Tertiaire | 58,6 | 58,9 | 8,3 |
 | Dont : commerce, réparation d'automobiles et de motocycles | 20,6 | 20,6 | 7,8 |
-| + transport et entreposage | 3,1 | 3,3 | 13,9 |
-| + hébergement et restauration | 10,6 | 9,9 | 0,6 |
-| + information et communication | 2,5 | 2,7 | 13,2 |
+| transport et entreposage | 3,1 | 3,3 | 13,9 |
+| hébergement et restauration | 10,6 | 9,9 | 0,6 |
+| information et communication | 2,5 | 2,7 | 13,2 |
 | activités financières et d'assurance | 3,1 | 3,1 | 8,0 |
-| + activités immobilières | 0,7 | 0,7 | 17,6 |
-| + soutien aux entreprises | 8,4 | 9,1 | 15,9 |
-| + enseignement, santé humaine et action sociale, administration publique | 1,9 | 2,0 | 15,2 |
+| activités immobilières | 0,7 | 0,7 | 17,6 |
+| soutien aux entreprises | 8,4 | 9,1 | 15,9 |
+| enseignement, santé humaine et action sociale, administration publique | 1,9 | 2,0 | 15,2 |
 | coiffure, soins de beauté | 5,5 | 5,3 | 3,9 |
-| + autres activités de services | 2,1 | 2,2 | 10,9 |
+| autres activités de services | 2,1 | 2,2 | 10,9 |
 | Total | 100,0 | 100,0 |  |
 | Taille de l'entreprise |  |  |  |
 | › De 0 à 4 salariés | 35,7 | 34,2 | 3,3 |

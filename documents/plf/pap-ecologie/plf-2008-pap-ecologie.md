@@ -644,11 +644,11 @@ Précisions méthodologiques : Compte tenu du transfert aux départements, le 1e
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | note relative à l’état physique du réseau non concédé (hors autoroutes) | Note/10 | 7,30 | 7,10 | 7,30 | 7,10 | 7,30 | 7,30 |
-| + note relative à l’état physique du réseau autoroutier non concédé | Note/10 | 8,55 | 8,35 | 8,55 | 8,45 | 8,50 | 8,55 |
-| + note relative à l’état physique du réseau concédé | Note/10 | 9,10 | 9,10 | 9,10 | 9,30 | 9,20 | 9,20 |
-| + note relative aux services à l’usager sur le réseau non concédé (hors autoroutes) | Note/10 | 6,80 | 6,45 | 6,80 | 6,35 | 6,50 | 6,80 |
+| note relative à l’état physique du réseau autoroutier non concédé | Note/10 | 8,55 | 8,35 | 8,55 | 8,45 | 8,50 | 8,55 |
+| note relative à l’état physique du réseau concédé | Note/10 | 9,10 | 9,10 | 9,10 | 9,30 | 9,20 | 9,20 |
+| note relative aux services à l’usager sur le réseau non concédé (hors autoroutes) | Note/10 | 6,80 | 6,45 | 6,80 | 6,35 | 6,50 | 6,80 |
 | note relative aux services à l’usager sur le réseau autoroutier non concédé | Note/10 | 7,80 | 7,65 | 7,80 | 7,80 | 7,80 | 7,80 |
-| + note relative aux services à l’usager sur le réseau concédé | Note/10 | 8,60 | 8,45 | 9,00 | 8,65 | 8,80 | 9,00 |
+| note relative aux services à l’usager sur le réseau concédé | Note/10 | 8,60 | 8,45 | 9,00 | 8,65 | 8,80 | 9,00 |
 <!-- /tableau -->
 
 Précisions méthodologiques : Cet indicateur concrétise la satisfaction des usagers à l’égard de l’état général du réseau routier national concédé et non concédé et des services offerts. Sources des données : Enquête annuelle confiée au CREDOC Explication sur la construction de l’indicateur : Cet indicateur est établi annuellement à l’aide d’une enquête confiée au CREDOC et réalisée auprès d’un échantillon représentatif d’usagers. Cette enquête permet de caractériser le degré de satisfaction des usagers à la fois en ce qui concerne l’état physique du réseau et le niveau de service offert en distinguant les différentes catégories de voies : autoroutes concédées, autoroutes non concédées et grandes routes nationales. La question posée est la suivante : « le réseau répond-il, globalement, à vos attentes en matière d’état physique (entretien des chaussées, propreté de la route et de ses accotements) et en matière de services (aires de repos et de services, conditions de circulation en hiver) ». Cette dernière partie de la question est à mettre en rapport avec la forte attente de services manifestés par les usagers du réseau non concédé. Les notes globales par réseau relatives à l’état physique et aux services aux usagers sont obtenues en faisant la moyenne des notes obtenues aux sous-questions thématiques. Les valeurs 2006 et 2007 comportent un certain biais inhérent à l’inertie dans la perception par les usagers du changement de domanialité des routes transférées. La cible 2010 a été élaborée en faisant l’hypothèse de la perception effective par les usagers de ce changement et de l’accroissement de l’effort d’entretien du réseau routier national et de la qualité des services à l’usager par les directions interdépartementales des routes sur le réseau non concédé et par les sociétés concessionnaires d’autoroutes. Champs : Réseau non concédé et concédé OBJECTIF n° 2 : Moderniser efficacement le réseau routier national en maîtrisant les dépenses
@@ -1897,13 +1897,13 @@ Il s'agit de la maintenance des équipements des centres d'ingénierie et de ges
 |  | Coûts (ME) | Nombre équipements |
 | --- | --- | --- |
 | stations de comptage | 2,65 | 4 824 |
-| + caméras de surveillance vidéo | 1,90 | 1 696 |
-| + panneaux à message variable | 3,40 | 2 659 |
-| + systèmes informatiques | 1,00 |  |
+| caméras de surveillance vidéo | 1,90 | 1 696 |
+| panneaux à message variable | 3,40 | 2 659 |
+| systèmes informatiques | 1,00 |  |
 | contrôles réglementaires des équipements | 0,40 |  |
-| + transmission et télécommunications | 2,90 |  |
-| + renouvellement de premier niveau | 1,15 |  |
-| + divers (site web, observatoire trafics, gestion de la maintenance assistée par ordinateur,...) | 0,75 |  |
+| transmission et télécommunications | 2,90 |  |
+| renouvellement de premier niveau | 1,15 |  |
+| divers (site web, observatoire trafics, gestion de la maintenance assistée par ordinateur,...) | 0,75 |  |
 | Total | 14,15 |  |
 <!-- /tableau -->
 
@@ -4815,15 +4815,15 @@ Surveillance du trafic maritime 9,36 M€ en AE et 10,59 M€ en CP sont prévus
 | RECORAM |  | 0,29 | Mesures d’accompagnement du programme d'acquisition, d'installation et de maintenance de radars dans la Manche (4 antennes principales et 6 récepteurs) |
 | SPATIONAV | 0,06 | 0,64 | Fin du programme de mutualisation des informations radars et AIS des CROSS et des sémaphores |
 | Station de Guernesey | 0,20 | 0,20 | Première phase du projet de renforcement de la surveillance à partir de la zone de Guernesey |
-| Refonte du système mondial de |  | 2,60 | Poursuite du remplacement de systèmes radios et telex anciens avec renforcement des couvertures (VHF, MHF, NAVTEX, appel sélectif numérique) |
-| + détresse | 2,20 |  |  |
+| Refonte du système mondial de détresse |  | 2,60 | Poursuite du remplacement de systèmes radios et telex anciens avec renforcement des couvertures (VHF, MHF, NAVTEX, appel sélectif numérique) |
+| + | 2,20 |  |  |
 | Remplacements de goniomètres | 0,50 | 0,50 | Remplacement des goniomètres de la Manche permettant l’identification des positions de navires |
 | Refonte du système de gestion des télécommunications | 1,31 | 2,00 | Poursuite de la refonte du système informatique permettant la gestion des appels radio aux CROSS |
 |  |  |  | Renforcement de la surveillance du trafic en Polynésie française par application de la loi organique n°2004-192 du 27 février 2004 portant statut d’autonomie de la Polynésie Française et de |
 | Programme DOM-TOM | 2,04 | 1,06 | l’ordonnance n°2006-173 du 15 février 2006 portant actualisation et adaptation du droit applicable en matière de sécurité civile en Polynésie Française. Déménagement du MRCC de Guyane et installations techniques nécessaires. |
 | Renforcement des systèmes d’informations | 0,92 | 0,92 | Adaptation des systèmes informatiques aux nouveaux systèmes techniques de suivi |
-| Maintien et renouvellement du |  | 2,38 | Tranche relative aux travaux d’infrastructures nécessaires à la rénovation des bâtiments et des salles opérationnelles |
-| + capital immobilier | 2,13 |  |  |
+| Maintien et renouvellement du capital immobilier |  | 2,38 | Tranche relative aux travaux d’infrastructures nécessaires à la rénovation des bâtiments et des salles opérationnelles |
+| + | 2,13 |  |  |
 | Total | 9,36 | 10,59 |  |
 <!-- /tableau -->
 

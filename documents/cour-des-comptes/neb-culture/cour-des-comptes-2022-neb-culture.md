@@ -677,10 +677,10 @@ Tableau n° 3 : crédits votés en LFI et crédits disponibles (en M€)
 | Culture | Total | 3 201 | 3 884 | 3 490 | 3 460 | 3 575 | 3 622 |
 | Création | 131 | 861 | 1 054 | 922 | 915 | 944 | 962 |
 | Patrimoines | 175 | 1 012 | 1 396 | 1 035 | 1 022 | 1 067 | 1 100 |
-| Soutien aux politiques du |  |  |  |  |  |  | 789 |
-| + ministère de la Culture | 224 | 752 | 745 | 777 | 775 | 788 |  |
-| Transmission des savoirs et |  |  |  |  |  |  | 771 |
-| + démocratisation de la culture | 361 | 577 | 653 | 756 | 748 | 776 |  |
+| Soutien aux politiques du ministère de la Culture |  |  |  |  |  |  | 789 |
+| + | 224 | 752 | 745 | 777 | 775 | 788 |  |
+| Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  | 771 |
+| + | 361 | 577 | 653 | 756 | 748 | 776 |  |
 <!-- /tableau -->
 
 Source : ministère de la culture
@@ -1166,10 +1166,10 @@ Tableau n° 15 :  Une sous-exécution élevée de l’investissement ministérie
 
 | en M€ | LFI 2020 format 2021 | LFI 2020 Format 2021+ LFR | Exéc. 2020 format 2021 | LFI 2021 | LFI 2021 Format 2021+LFR | Exéc. 2021 | LFI 2022 | LFI 2022 Format 2022+LF R | Exéc. 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissements |  |  |  |  |  |  | 204 |  | 139,2 |
-| + (AE) | 178,9 | 178,9 | 111,1 | 200,1 | 212,95 | 108,2 |  | 204 |  |
-| Investissements |  |  |  |  |  |  | 186 |  | 118,2 |
-| + (CP) | 138,1 | 138,1 | 115,8 | 158,2 | 171,05 | 131,2 |  | 186 |  |
+| Investissements (AE) |  |  |  |  |  |  | 204 |  | 139,2 |
+| + | 178,9 | 178,9 | 111,1 | 200,1 | 212,95 | 108,2 |  | 204 |  |
+| Investissements (CP) |  |  |  |  |  |  | 186 |  | 118,2 |
+| + | 138,1 | 138,1 | 115,8 | 158,2 | 171,05 | 131,2 |  | 186 |  |
 <!-- /tableau -->
 
 Source : ministère de la culture
@@ -2061,10 +2061,10 @@ Annexe n° 3 : montant des crédits ouverts et consommés 2022
 |  |  |  |  |  |  |  |  |  |  | 53,43 |
 | Annulations | 0,00 | 0,00 | -0,14 | -0,14 | 0,00 | 0,00 | 0,00 | 0,00 | -0,14 | -0,14 |
 | Répartitions (art. 11 de la LOLF) | 0,00 | 0,00 | 0,00 | 0,00 | 13,40 | 13,40 | 0,00 | 0,00 | 13,40 | 13,40 |
-| + art. 21 de la LOLF | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| Solde des crédits ouverts et annulés | 981,1 |  | 1235, | 1170, | 789,4 | 787,9 | 780,7 | 770,9 | 3786, | 3711, |
-| + (*) |  | 982,44 |  |  |  |  |  |  |  |  |
-| + (a)+(b)+(c)+(d)+(e) | 8 |  | 25 | 45 | 5 | 7 | 7 | 7 | 65 | 83 |
+| art. 21 de la LOLF | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Solde des crédits ouverts et annulés (*) (a)+(b)+(c)+(d)+(e) | 981,1 |  | 1235, | 1170, | 789,4 | 787,9 | 780,7 | 770,9 | 3786, | 3711, |
+| + |  | 982,44 |  |  |  |  |  |  |  |  |
+| + | 8 |  | 25 | 45 | 5 | 7 | 7 | 7 | 65 | 83 |
 | Exécution (crédits consommés) | 962,1 6 | 960,28 | 1122, 12 | 1096, 81 | 786,3 8 | 784,1 8 | 760,1 8 | 769,7 5 | 3630, 83 | 3611, 02 |
 | dont rétablissements de crédits |  |  |  |  |  |  |  |  |  | - |
 | + | - 6,13 | -6,13 | -0,57 | -0,57 | -4,04 | -4,04 | -0,19 | -0,19 | -10,94 |  |

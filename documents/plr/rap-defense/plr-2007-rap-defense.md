@@ -1974,18 +1974,18 @@ Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, le
 |  |  |  |  |  |  |  | Nombre de personnes | 4,93 |
 |  | Télécommunications et transmissions |  |  |  |  | 4 411 | Nombre de personnes | 879,09 |
 | + |  | 3 201 936 | 3 201 936 | 3 877 678 | \+ 675 742 |  | Nombre de personnes | 468,64 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 309,48 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 4 411 |  |  |
-| + | consommables et de | 4 399 022 | 4 124 022 | 2 067 168 | - 2 056 854 |  |  |  |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 309,48 |
+| + |  |  |  |  |  | 4 411 |  |  |
+| + |  | 4 399 022 | 4 124 022 | 2 067 168 | - 2 056 854 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
 |  | Entretien, maintenance, formation et prestations |  |  |  |  | 4 411 |  |  |
 | + |  | 1 202 441 | 1 202 441 | 1 365 133 | \+ 162 692 |  |  |  |
 |  | de service |  |  |  |  |  |  |  |
-|  | Changement de |  |  |  |  | 80 | Nombre d'agents mutés | 9 627,23 |
-| + | résidence | 520 000 | 520 000 | 770 178 | \+ 250 178 |  | Nombre de personnes | 799,96 |
+|  | Changement de résidence |  |  |  |  | 80 | Nombre d'agents mutés | 9 627,23 |
+| + |  | 520 000 | 520 000 | 770 178 | \+ 250 178 |  | Nombre de personnes | 799,96 |
 | Déplacements |  |  |  |  |  |  |  |  |
-| › et transports | Transport et |  |  |  |  | 4 411 |  |  |
-| + | déplacement du personnel | 3 575 969 | 3 575 969 | 3 528 607 | - 47 362 |  |  |  |
+| › et transports | Transport et déplacement du personnel |  |  |  |  | 4 411 |  |  |
+| + |  | 3 575 969 | 3 575 969 | 3 528 607 | - 47 362 |  |  |  |
 | Total |  | 13 905 915 | 13 630 915 | 12 322 185 | \+ 1 308 730 |  |  |  |
 <!-- /tableau -->
 
@@ -2014,11 +2014,11 @@ Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, le
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres dépenses de Carburants carburant | 643 917 | 643 917 | 425 954 | - 217 963 | 500 | Volume (m³) | 851,91 |
 | Transport de matériel | 337 940 | 337 940 | 148 217 | - 189 723 | ND | Nombre de km | ND |
-| Déplacements |  |  |  |  |  | Nombre de matériels | 785,07 |
-| + et transports Achat, location et |  |  |  |  | 342 |  |  |
-| + entretien des matériels de transport | 406 000 | 406 000 | 268 495 | - 137 505 |  |  |  |
-| Frais de communication, documentation et |  |  |  |  | 3 000 | Nombre d’événements | 439,85 |
-| + relations publiques | 823 333 | 823 333 | 1 319 535 | \+ 496 202 |  |  |  |
+| Déplacements et transports Achat, location et entretien des matériels de transport |  |  |  |  |  | Nombre de matériels | 785,07 |
+| + |  |  |  |  | 342 |  |  |
+| + | 406 000 | 406 000 | 268 495 | - 137 505 |  |  |  |
+| Frais de communication, documentation et relations publiques |  |  |  |  | 3 000 | Nombre d’événements | 439,85 |
+| + | 823 333 | 823 333 | 1 319 535 | \+ 496 202 |  |  |  |
 | Achat, location et entretien des matériels | 6 040 008 | 6 040 008 | 7 027 001 | \+ 986 993 | 53 982 | Nombre de matériels | 130,17 |
 | Total | 8 251 198 | 8 251 198 | 9 189 203 | \+ 938 005 |  |  |  |
 <!-- /tableau -->
@@ -2142,19 +2142,19 @@ Les dépenses liées à l’homme représentent 51 % des dépenses de fonctionne
 |  | Habillement |  |  | 14 984 | \+14 984 |  |  |  |
 |  | Autres dépenses liées à |  |  |  |  | ND |  |  |
 |  | l’entretien du personnel |  |  | 6 022 | \+ 6 022 |  |  |  |
-|  | Télécommunications et |  |  |  |  | 1460 | Nombre de personnes | 439,42 |
-| + | transmissions | 359 783 | 359 783 | 641 552 | \+ 281 769 |  | Nombre de personnes | 501,72 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 790,21 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 1460 |  |  |
-| + | consommables et de | 3 235 720 | 3 235 720 | 732 511 | - 2 503 209 |  |  |  |
+|  | Télécommunications et transmissions |  |  |  |  | 1460 | Nombre de personnes | 439,42 |
+| + |  | 359 783 | 359 783 | 641 552 | \+ 281 769 |  | Nombre de personnes | 501,72 |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 790,21 |
+| + |  |  |  |  |  | 1460 |  |  |
+| + |  | 3 235 720 | 3 235 720 | 732 511 | - 2 503 209 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
-|  | Entretien, maintenance, |  |  |  |  | 1460 |  |  |
-| + | formation et prestations de service | 300 000 | 300 000 | 1 153 712 | \+ 853 712 |  |  |  |
+|  | Entretien, maintenance, formation et prestations de service |  |  |  |  | 1460 |  |  |
+| + |  | 300 000 | 300 000 | 1 153 712 | \+ 853 712 |  |  |  |
 |  | Changement de |  |  |  |  | ND | Nombre d'agents mutés | ND |
 |  | résidence |  |  | 1 421 | \+ 1 421 |  | Nombre de personnes | 534,56 |
 | Déplacements |  |  |  |  |  |  |  |  |
-| › et transports | Transport et |  |  |  |  | 1460 |  |  |
-| + | déplacement du personnel | 626 080 | 626 080 | 780 464 | \+ 154 384 |  |  |  |
+| › et transports | Transport et déplacement du personnel |  |  |  |  | 1460 |  |  |
+| + |  | 626 080 | 626 080 | 780 464 | \+ 154 384 |  |  |  |
 | Total |  | 5 031 583 | 5 031 583 | 3 696 505 | - 1 335 078 |  |  |  |
 <!-- /tableau -->
 
@@ -3171,21 +3171,21 @@ Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, le
 |  | Formation et instruction | 27 634 | 27 634 | 6 104 | - 21 530 | 70 | Nombre de |  |
 | Entretien du personnel |  |  |  |  |  | ND | personnes | 87,2 |
 |  | Habillement |  |  | 17 056 | \+ 17 056 |  | formées |  |
-|  | Autres dépenses liées à |  |  |  |  | 415 | Nombre de personnes | ND |
-| + | l’entretien du personnel | 12 362 | 12 362 | 1 643 | - 10 719 |  | Nombre de personnes | 4 |
-|  | Télécommunications et |  |  |  |  | 415 | Nombre de personnes | 925,8 |
-| + | transmissions | 645 880 | 645 880 | 384 214 | - 261 666 |  | Nombre de personnes | 935,9 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 207,2 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 415 |  |  |
-| + | consommables et de | 292 395 | 292 395 | 388 416 | \+ 96 021 |  |  |  |
+|  | Autres dépenses liées à l’entretien du personnel |  |  |  |  | 415 | Nombre de personnes | ND |
+| + |  | 12 362 | 12 362 | 1 643 | - 10 719 |  | Nombre de personnes | 4 |
+|  | Télécommunications et transmissions |  |  |  |  | 415 | Nombre de personnes | 925,8 |
+| + |  | 645 880 | 645 880 | 384 214 | - 261 666 |  | Nombre de personnes | 935,9 |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 207,2 |
+| + |  |  |  |  |  | 415 |  |  |
+| + |  | 292 395 | 292 395 | 388 416 | \+ 96 021 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
-|  | Entretien, maintenance, |  |  |  |  | 415 |  |  |
-| + | formation et prestations de service | 387 554 | 387 554 | 85 997 | - 301 557 |  |  |  |
-|  | Changement de |  |  |  |  | 92 | Nombre d'agents mutés | 28 726 |
-| + | résidence | 2 800 000 | 2 800 000 | 2 642 794 | - 157 206 |  | Nombre de personnes | 3 428,2 |
+|  | Entretien, maintenance, formation et prestations de service |  |  |  |  | 415 |  |  |
+| + |  | 387 554 | 387 554 | 85 997 | - 301 557 |  |  |  |
+|  | Changement de résidence |  |  |  |  | 92 | Nombre d'agents mutés | 28 726 |
+| + |  | 2 800 000 | 2 800 000 | 2 642 794 | - 157 206 |  | Nombre de personnes | 3 428,2 |
 | Déplacements |  |  |  |  |  |  |  |  |
-| › et transports | Transport et |  |  |  |  | 298 |  |  |
-| + | déplacement du personnel | 1 045 366 | 1 045 366 | 1 021 614 | - 23 752 |  |  |  |
+| › et transports | Transport et déplacement du personnel |  |  |  |  | 298 |  |  |
+| + |  | 1 045 366 | 1 045 366 | 1 021 614 | - 23 752 |  |  |  |
 | Total |  | 5 211 191 | 5 211 191 | 4 547 838 | - 663 353 |  |  |  |
 <!-- /tableau -->
 
@@ -3738,7 +3738,7 @@ OPEX et MISSINT)
 |  | 02-28 Soutien des matériels tactiques | 304 763 636 | 314 537 241 | 38 500 000 |  |  | 657 800 877 | 671 900 877 |
 | + |  | 226 089 495 | 268 652 583 | 170 997 834 |  |  | 665 739 912 |  |
 |  | 02-30 Soutien des matériels aéronautiques | 2 820 158 | 261 000 000 |  |  |  | 263 820 158 | 268 586 658 |
-| + | - forces terrestres | 4 342 555 | 71 172 092 | 206 567 419 |  |  | 282 082 066 |  |
+|  | - forces terrestres | 4 342 555 | 71 172 092 | 206 567 419 |  |  | 282 082 066 |  |
 |  | 02-33 Soutien de l’homme | 361 544 503 | 259 130 742 | 30 600 000 |  |  | 651 275 245 | 651 275 245 |
 | + |  | 277 626 430 | 250 883 522 | 33 570 112 |  |  | 562 080 064 |  |
 |  | 02-34 Autres soutiens des forces terrestres | 120 410 157 | 35 956 088 | 120 670 000 | 375 000 |  | 277 411 245 | 277 411 245 |
@@ -3791,7 +3791,7 @@ OPEX et MISSINT)
 | + |  | 178 412 049 | 29 134 930 |  |  |  | 207 546 979 |  |
 |  | humaines - forces aériennes |  |  |  |  |  |  |  |
 |  | 04-70 Soutien des matériels aéronautiques | 28 588 933 | 949 658 828 | 16 270 000 |  |  | 994 517 761 | 999 142 761 |
-| + | - forces aériennes | 32 096 133 | 298 633 214 | 782 077 461 |  |  | 1 112 806 808 |  |
+|  | - forces aériennes | 32 096 133 | 298 633 214 | 782 077 461 |  |  | 1 112 806 808 |  |
 |  | 04-72 Soutien non aéronautique - forces aériennes | 315 679 650 | 108 363 446 | 56 510 000 |  |  | 480 553 096 | 480 553 096 |
 | + |  | 323 470 493 | 72 967 287 | 59 872 996 |  |  | 456 310 776 |  |
 |  | 04-74 Soutien du réseau des bases des forces aériennes | 854 379 120 | 184 576 189 | 1 530 000 |  |  | 1 040 485 309 | 1 043 610 309 |
@@ -3807,8 +3807,8 @@ OPEX et MISSINT)
 | + |  | 120 504 870 | 42 085 067 | 7 098 907 |  |  | 169 688 844 |  |
 | › 06 | Surcoûts liés aux opérations extérieures | 210 000 000 | 150 000 000 |  |  |  | 360 000 000 | 360 000 000 |
 | + |  | 343 029 108 | 199 907 841 | 335 459 | 1 997 815 |  | 545 270 223 |  |
-| › 07 | Surcoûts liés aux opérations | 90 000 |  |  |  |  | 90 000 | 90 000 |
-| + | intérieures |  | 1 522 440 |  |  |  | 1 522 440 |  |
+| › 07 | Surcoûts liés aux opérations intérieures | 90 000 |  |  |  |  | 90 000 | 90 000 |
+| + |  |  | 1 522 440 |  |  |  | 1 522 440 |  |
 | Totaux des AE prévues en LFI |  | 14 930 397 524 | 5 378 310 704 | 429 409 114 | 113 887 595 |  | 20 852 004 937 | 21 367 553 437 |
 | Ouvertures par voie de FDC et ADP |  | \+291 724 884 | \+179 457 582 |  |  |  | \+471 182 466 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | \+253 502 328 | \+1 486 224 326 |  |  |  | \+1 739 726 654 |  |
@@ -3865,7 +3865,7 @@ OPEX et MISSINT)
 |  | 02-28 Soutien des matériels tactiques | 304 763 636 | 398 192 904 | 8 370 000 |  |  | 711 326 540 | 725 426 540 |
 | + |  | 226 089 495 | 409 965 881 | 4 801 403 | 16 151 356 |  | 657 008 135 |  |
 |  | 02-30 Soutien des matériels aéronautiques | 2 820 158 | 198 335 340 |  |  |  | 201 155 498 | 205 921 998 |
-| + | - forces terrestres | 4 342 555 | 62 566 920 | 5 001 724 |  |  | 71 911 199 |  |
+|  | - forces terrestres | 4 342 555 | 62 566 920 | 5 001 724 |  |  | 71 911 199 |  |
 |  | 02-33 Soutien de l’homme | 361 544 503 | 232 872 201 | 32 200 000 |  |  | 626 616 704 | 626 616 704 |
 | + |  | 277 626 430 | 206 957 167 | 22 174 305 |  |  | 506 757 902 |  |
 |  | 02-34 Autres soutiens des forces terrestres | 120 410 157 | 32 376 088 | 126 110 000 | 375 000 |  | 279 271 245 | 279 271 245 |
@@ -3918,7 +3918,7 @@ OPEX et MISSINT)
 | + |  | 178 412 049 | 29 083 272 |  |  |  | 207 495 321 |  |
 |  | humaines - forces aériennes |  |  |  |  |  |  |  |
 |  | 04-70 Soutien des matériels aéronautiques | 28 588 933 | 1 088 651 833 | 17 100 000 |  |  | 1 134 340 766 | 1 138 965 766 |
-| + | - forces aériennes | 32 096 133 | 1 516 436 538 | 22 845 334 |  |  | 1 571 378 005 |  |
+|  | - forces aériennes | 32 096 133 | 1 516 436 538 | 22 845 334 |  |  | 1 571 378 005 |  |
 |  | 04-72 Soutien non aéronautique - forces aériennes | 315 679 650 | 98 025 331 | 57 240 000 |  |  | 470 944 981 | 470 944 981 |
 | + |  | 323 470 493 | 85 123 105 | 40 141 466 |  |  | 448 735 064 |  |
 |  | 04-74 Soutien du réseau des bases des forces aériennes | 854 379 120 | 180 604 321 | 3 480 000 |  |  | 1 038 463 441 | 1 041 588 441 |
@@ -3934,8 +3934,8 @@ OPEX et MISSINT)
 | + |  | 120 504 870 | 26 846 980 | 1 838 836 |  |  | 149 190 686 |  |
 | › 06 | Surcoûts liés aux opérations extérieures | 210 000 000 | 150 000 000 |  |  |  | 360 000 000 | 360 000 000 |
 | + |  | 343 029 108 | 165 854 262 | 214 000 | 1 997 792 |  | 511 095 162 |  |
-| › 07 | Surcoûts liés aux opérations | 90 000 |  |  |  |  | 90 000 | 90 000 |
-| + | intérieures |  | 1 282 632 |  |  |  | 1 282 632 |  |
+| › 07 | Surcoûts liés aux opérations intérieures | 90 000 |  |  |  |  | 90 000 | 90 000 |
+| + |  |  | 1 282 632 |  |  |  | 1 282 632 |  |
 | Totaux des CP prévus en LFI |  | 14 930 397 524 | 5 506 609 082 | 469 836 569 | 113 887 595 |  | 21 020 730 770 | 21 536 279 270 |
 | Ouvertures par voie de FDC et ADP |  | \+291 724 884 | \+179 457 583 |  |  |  | \+471 182 467 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | \+253 502 328 | \+351 411 040 |  |  |  | \+604 913 368 |  |
@@ -6058,9 +6058,9 @@ Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, le
 |  |  |  |  |  |  |  | Nombre de personnes | 5,4 |
 | › | Télécommunications et transmissions |  |  |  |  | 2 975 | Nombre de personnes | 2 988 ,9 |
 | + |  | 3 049 714 | 3 049 714 | 8 892 025 | \+ 5 842 311 |  | Nombre de personnes | 405,9 |
-| › | Achat et location de |  |  |  |  |  | Nombre de personnes | 95,1 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 2 975 |  |  |
-| + | consommables et de | 2 886 523 | 2 886 523 | 1 207 643 | - 1 678 880 |  |  |  |
+| › Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 95,1 |
+| + |  |  |  |  |  | 2 975 |  |  |
+| + |  | 2 886 523 | 2 886 523 | 1 207 643 | - 1 678 880 |  |  |  |
 | › bureautique | fournitures générales |  |  |  |  |  |  |  |
 | › | Entretien, maintenance, formation et prestations |  |  |  |  | 2 975 |  |  |
 | + |  | 1 032 399 | 1 032 399 | 283 036 | - 749 363 |  |  |  |
@@ -6350,21 +6350,21 @@ Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, le
 |  | Formation et instruction | 356 541 | 356 541 | 166 700 | - 189 841 | 169 | Nombre de |  |
 | Entretien du personnel |  |  |  |  |  | 6 | personnes | 986,39 |
 |  | Habillement | 25 000 | 25 000 | 2 219 | - 22 781 |  | formées |  |
-|  | Autres dépenses liées à |  |  |  |  | 407 | Nombre de personnes | 369,83 |
-| + | l’entretien du personnel |  |  | 4 080 | \+ 4 080 |  | Nombre de personnes | 10,02 |
-|  | Télécommunications et |  |  |  |  | 1 804 | Nombre de personnes | 258,97 |
-| + | transmissions | 387 400 | 387 400 | 467 177 | \+ 79 777 |  | Nombre de personnes | 444,11 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 322,79 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 1 804 |  |  |
-| + | consommables et de | 763 000 | 763 000 | 801 168 | \+ 38 168 |  |  |  |
+|  | Autres dépenses liées à l’entretien du personnel |  |  |  |  | 407 | Nombre de personnes | 369,83 |
+| + |  |  |  | 4 080 | \+ 4 080 |  | Nombre de personnes | 10,02 |
+|  | Télécommunications et transmissions |  |  |  |  | 1 804 | Nombre de personnes | 258,97 |
+| + |  | 387 400 | 387 400 | 467 177 | \+ 79 777 |  | Nombre de personnes | 444,11 |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 322,79 |
+| + |  |  |  |  |  | 1 804 |  |  |
+| + |  | 763 000 | 763 000 | 801 168 | \+ 38 168 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
-|  | Entretien, maintenance, |  |  |  |  | 1 804 |  |  |
-| + | formation et prestations de service | 332 013 | 332 013 | 582 317 | \+ 250 304 |  |  |  |
-|  | Changement de |  |  |  |  | 1 | Nombre d'agents mutés | 8 043,00 |
-| + | résidence |  |  | 8 043 | \+ 8 043 |  | Nombre de personnes | 2 004,80 |
+|  | Entretien, maintenance, formation et prestations de service |  |  |  |  | 1 804 |  |  |
+| + |  | 332 013 | 332 013 | 582 317 | \+ 250 304 |  |  |  |
+|  | Changement de résidence |  |  |  |  | 1 | Nombre d'agents mutés | 8 043,00 |
+| + |  |  |  | 8 043 | \+ 8 043 |  | Nombre de personnes | 2 004,80 |
 | Déplacements |  |  |  |  |  |  |  |  |
-| › et transports | Transport et |  |  |  |  | 800 |  |  |
-| + | déplacement du personnel | 1 471 160 | 1 471 160 | 1 603 841 | \+ 132 681 |  |  |  |
+| › et transports | Transport et déplacement du personnel |  |  |  |  | 800 |  |  |
+| + |  | 1 471 160 | 1 471 160 | 1 603 841 | \+ 132 681 |  |  |  |
 | Total |  | 3 335 114 | 3 335 114 | 3 635 545 | \+ 300 431 |  |  |  |
 <!-- /tableau -->
 
@@ -6409,9 +6409,9 @@ Achat et location de matériel informatique, de consommables et de fournitures g
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres dépenses de Carburants carburant | 31 630 | 31 630 | 22 823 | - 8 807 | ND | Volume (m³) | ND |
 | Transport de matériel |  |  | 20 088 | \+ 20 088 | ND | Nombre de km | ND |
-| Déplacements et transports Achat, location et |  |  |  |  |  | Nombre de matériels | 52,51 |
+| Déplacements et transports Achat, location et entretien des matériels de transport |  |  |  |  |  | Nombre de matériels | 52,51 |
 | + |  |  |  |  | 120 |  |  |
-| + entretien des matériels de transport |  |  | 6 301 | \+ 6 301 |  |  |  |
+| + |  |  | 6 301 | \+ 6 301 |  |  |  |
 | Frais de communication, documentation et relations publiques | 584 800 | 584 800 | 476 538 | - 108 262 |  | Nombre de repas | 45,01 |
 | + |  |  |  |  | 2500 | Nombre de repas | 90,09 |
 | - dont déjeuners | 58 200 | 58 200 | 112 534 | \+ 54 334 |  | Nombre d’articles | ND |
@@ -6617,9 +6617,9 @@ Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, le
 |  |  |  |  |  |  |  | Nombre de personnes | 372,00 |
 | › | Télécommunications et transmissions |  |  |  |  | 85 000 | Nombre de personnes | 37,43 |
 | + |  | 14 802 256 | 14 802 256 | 3 181 330 | - 11 620 926 |  | Nombre de personnes | 600,34 |
-| › | Achat et location de |  |  |  |  |  | Nombre de personnes | 1 302,24 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 3 958 |  |  |
-| + | consommables et de | 1 300 000 | 1 300 000 | 2 376 146 | \+1 076 146 |  |  |  |
+| › Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 1 302,24 |
+| + |  |  |  |  |  | 3 958 |  |  |
+| + |  | 1 300 000 | 1 300 000 | 2 376 146 | \+1 076 146 |  |  |  |
 | › bureautique | fournitures générales |  |  |  |  |  |  |  |
 | › | Entretien, maintenance, formation et prestations |  |  |  |  | 3 958 |  |  |
 | + |  | 2 720 549 | 2 720 549 | 5 154 284 | \+ 2 433 735 |  |  |  |
@@ -6952,9 +6952,9 @@ Par ailleurs, si les dépenses relatives au fonctionnement de l'armée de terre 
 |  |  |  |  |  |  |  | Nombre de personnes | 31,92 |
 |  | Télécommunications et transmissions |  |  |  |  | 122 700 | Nombre de personnes | 79,23 |
 | + |  | 11 685 119 | 11 685 119 | 9 721 306 | - 1 963 813 |  | Nombre de personnes | 250,69 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 78,17 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 122 700 |  |  |
-| + | consommables et de | 29 123 402 | 29 123 402 | 30 759 444 | \+ 1 636 042 |  |  |  |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 78,17 |
+| + |  |  |  |  |  | 122 700 |  |  |
+| + |  | 29 123 402 | 29 123 402 | 30 759 444 | \+ 1 636 042 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
 |  | Entretien, maintenance, formation et prestations |  |  |  |  | 122 700 |  |  |
 | + |  | 11 124 653 | 11 124 653 | 9 591 807 | - 1 532 846 |  |  |  |
@@ -7394,9 +7394,9 @@ Par ailleurs, le report de crédits 2007 sur 2008 est de 8,73 M€. Compte tenu 
 | › | Autres dépenses liées à l’entretien du personnel | 8 491 319 | 8 491 319 | 5 231 689 | - 3 259 630 | 49 456 | Nombre de personnes | 105,78 |
 |  | Télécommunications et transmissions |  |  |  |  | 49 456 | Nombre de personnes | 247,66 |
 | + |  | 9 146 966 | 9 146 966 | 12 248 349 | \+ 3 101 383 |  | Nombre de personnes | 161,96 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 109,58 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 49 456 |  |  |
-| + | consommables et de | 6 425 783 | 6 425 783 | 8 010 324 | \+ 1 584 541 |  |  |  |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 109,58 |
+| + |  |  |  |  |  | 49 456 |  |  |
+| + |  | 6 425 783 | 6 425 783 | 8 010 324 | \+ 1 584 541 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
 |  | Entretien, maintenance, formation et prestations |  |  |  |  | 49 456 |  |  |
 | + |  | 7 766 955 | 7 766 955 | 5 419 473 | - 2 347 482 |  |  |  |
@@ -7868,9 +7868,9 @@ En complément de la LFI (598,476 M€), la ressource du titre 3 HLPM a été mo
 |  |  |  |  |  |  |  | Nombre de personnes | 215,25 |
 |  | Télécommunications et transmissions |  |  |  |  | 60 159 | Nombre de personnes | 127,06 |
 | + |  | 6 853 578 | 6 853 578 | 7 643 561 | \+ 789 983 |  | Nombre de personnes | 270,78 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 259,89 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 60 159 |  |  |
-| + | consommables et de | 5 315 059 | 5 315 059 | 16 289 924 | \+ 10 974 865 |  |  |  |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 259,89 |
+| + |  |  |  |  |  | 60 159 |  |  |
+| + |  | 5 315 059 | 5 315 059 | 16 289 924 | \+ 10 974 865 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
 |  | Entretien, maintenance, formation et prestations |  |  |  |  | 60 159 |  |  |
 | + |  | 4 547 893 | 4 547 893 | 15 634 449 | \+ 11 086 556 |  |  |  |
@@ -7938,14 +7938,14 @@ Total 1 673
 | Catégorie de coûts | Sous-catégorie de coûts | PLF | Prévision LFI | Consommation | Ecart consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Carburéacteur | 215 187 603 | 215 187 603 |  |  |  | Volume (m³) | 510,70 |
-|  | Autre carburant |  |  | 265 407 064 | \+ 39 229 521 | 519 700 | Volume (m³) | 1 065,91 |
-| + Carburants | opérationnel | 10 989 940 | 10 989 940 |  |  |  |  |  |
+| Carburants | Autre carburant opérationnel |  |  | 265 407 064 | \+ 39 229 521 | 519 700 | Volume (m³) | 1 065,91 |
+| + |  | 10 989 940 | 10 989 940 |  |  |  |  |  |
 |  | Autres dépenses de carburant | 16 481 666 | 16 481 666 | 21 440 285 | \+ 4 958 619 | 20 115 |  |  |
 |  | Transport de matériel | 17 993 395 | 17 993 395 | 4 141 895 |  | 40 000 | Nombre de km | 103,55 |
-| › Déplacements et transports | Achat, location et |  |  |  | - 6 165 380 |  | Nombre de km | 192,15 |
-| + | entretien des matériels de transport |  |  | 7 686 120 |  | 40 000 |  |  |
+| › Déplacements et transports | Achat, location et entretien des matériels de transport |  |  |  | - 6 165 380 |  | Nombre de km | 192,15 |
+| + |  |  |  | 7 686 120 |  | 40 000 |  |  |
 |  | Frais de communication, documentation et |  |  |  |  | 60 159 | Nombre de personnes | 196,11 |
-| + relations publiques |  | 9 895 871 | 9 895 871 | 11 797 861 | \+ 1 901 990 |  |  |  |
+| relations publiques |  | 9 895 871 | 9 895 871 | 11 797 861 | \+ 1 901 990 |  |  |  |
 | Achat, location et entretien des matériels |  | 41 783 173 | 41 783 173 | 51 375 020 | \+ 9 591 847 | 700 000 | Nombre de matériels | 73,39 |
 | Total |  | 312 331 648 | 312 331 648 | 361 848 245 | \+ 49 516 597 |  |  |  |
 <!-- /tableau -->
@@ -8322,14 +8322,14 @@ Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, le
 | › | - dont activité de soin du SSA | 106 762 258 | 106 762 258 | 102 905 929 | - 3 856 328 | 108 079 | Nombre de personnes hospitalisées | 952,14 |
 | › | - dont médecine de prévention (pers. civil) | 2 933 003 | 2 933 003 | 3 163 905 | \+ 230 902 | 79 637 | Nombre de personnes du mindéf | 39,73 |
 | › | - dont soins en milieu civil (pers. militaire) | 16 059 660 | 16 059 660 | 16 514 692 | \+ 455 032 | 349 086 | Nombre de personnes du mindéf | 47,31 |
-|  | Télécommunications et |  |  |  |  | 15 180 | Nombre de personnes | 151,43 |
-| + | transmissions | 3 833 441 | 3 833 441 | 2 298 695 | - 1 534 746 |  | Nombre de personnes | 218,25 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 211,94 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 15 180 |  |  |
-| + | consommables et de | 14 253 354 | 14 253 354 | 3 313 060 | - 10 940 294 |  |  |  |
+|  | Télécommunications et transmissions |  |  |  |  | 15 180 | Nombre de personnes | 151,43 |
+| + |  | 3 833 441 | 3 833 441 | 2 298 695 | - 1 534 746 |  | Nombre de personnes | 218,25 |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 211,94 |
+| + |  |  |  |  |  | 15 180 |  |  |
+| + |  | 14 253 354 | 14 253 354 | 3 313 060 | - 10 940 294 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
-|  | Entretien, maintenance, |  |  |  |  | 15 180 |  |  |
-| + | formation et prestations de service | 1 286 699 | 1 286 699 | 3 217 213 | \+ 1 930 514 |  |  |  |
+|  | Entretien, maintenance, formation et prestations de service |  |  |  |  | 15 180 |  |  |
+| + |  | 1 286 699 | 1 286 699 | 3 217 213 | \+ 1 930 514 |  |  |  |
 | › Déplacements et transports | Compensatrice SNCF | 4 089 436 | 4 089 436 | - 32 794 | - 4 122 230 | 9 913 | Nombre de personnes | 412,53 |
 | › | Changement de résidence | 2 898 674 | 2 898 674 | 3 889 310 | \+ 990 636 | 677 | Nombre d'agents mutés | 5 744,92 |
 | › | Transport et déplacement du personnel | 5 353 144 | 5 353 144 | 5 764 651 | \+ 411 507 | 15 180 | Nombre de personnes | 379,75 |
@@ -8626,14 +8626,14 @@ Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, le
 |  |  |  |  |  |  |  | personnes formées | 285,3 |
 |  |  |  |  |  |  |  | Nombre de personnes | 568,4 |
 |  |  |  |  |  |  |  | Nombre de personnes | 164,4 |
-|  | Télécommunications et |  |  |  |  | 2 262 | Nombre de personnes | 65,8 |
-| + | transmissions | 867 400 | 867 400 | 148 735 | - 718 665 |  | Nombre de personnes | 391,2 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 202,4 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 2 262 |  |  |
-| + | consommables et de | 1 249 700 | 1 249 700 | 885 006 | - 364 694 |  |  |  |
+|  | Télécommunications et transmissions |  |  |  |  | 2 262 | Nombre de personnes | 65,8 |
+| + |  | 867 400 | 867 400 | 148 735 | - 718 665 |  | Nombre de personnes | 391,2 |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 202,4 |
+| + |  |  |  |  |  | 2 262 |  |  |
+| + |  | 1 249 700 | 1 249 700 | 885 006 | - 364 694 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
-|  | Entretien, maintenance, |  |  |  |  | 2 262 |  |  |
-| + | formation et prestations de service | 990 200 | 990 200 | 457 919 | - 532 281 |  |  |  |
+|  | Entretien, maintenance, formation et prestations de service |  |  |  |  | 2 262 |  |  |
+| + |  | 990 200 | 990 200 | 457 919 | - 532 281 |  |  |  |
 | › Déplacements et transports | Compensatrice SNCF | 655 024 | 655 024 | 650 000 | - 5 024 | 1 371 | Nombre de personnes | 474,1 |
 | › | Changement de résidence | 1 985 200 | 1 985 200 | 792 691 | - 1 192 509 | 215 | Nombre d'agents mutés | 3 686,9 |
 | › | Transport et déplacement du personnel | 475 800 | 475 800 | 2 043 41 2 | \+ 1 567 612 | 2 262 | Nombre de personnes | 903,4 |
@@ -8892,9 +8892,9 @@ Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, le
 |  |  |  |  |  |  |  | Nombre de personnes | 5,1 |
 |  | Télécommunications et transmissions |  |  |  |  | 1 604 | Nombre de personnes | 108,7 |
 | + |  | 321 627 | 321 627 | 174 413 | - 147 214 |  | Nombre de personnes | 105,4 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 88,6 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 1 604 |  |  |
-| + | consommables et de | 688 525 | 688 525 | 169 123 | - 519 402 |  |  |  |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 88,6 |
+| + |  |  |  |  |  | 1 604 |  |  |
+| + |  | 688 525 | 688 525 | 169 123 | - 519 402 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
 |  | Entretien, maintenance, formation et prestations |  |  |  |  | 1 604 |  |  |
 | + |  | 396 248 | 396 248 | 142 213 | - 254 035 |  |  |  |
@@ -11249,16 +11249,16 @@ L’action 1 comprend les crédits destinés au soutien des cabinets du ministre
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Formation et instruction | 880 000 | 880 000 | 57 313 | - 822 687 | ND | Nombre de personnes formées | ND |
 | Entretien du personnel |  |  |  |  |  |  | Nombre de personnes | 111,9 |
-|  | Autres dépenses liées à |  |  |  |  | 717 |  |  |
-| + | l’entretien du personnel | 0 | 0 | 80 218 | \+ 80 218 |  |  |  |
-|  | Télécommunications et |  |  |  |  | 717 | Nombre de personnes | 341,1 |
-| + | transmissions | 256 000 | 256 000 | 244 575 | - 11 425 |  | Nombre de personnes | 1 079 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 429,4 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 717 |  |  |
-| + | consommables et de | 823 950 | 823 950 | 773 644 | - 50 306 |  |  |  |
+|  | Autres dépenses liées à l’entretien du personnel |  |  |  |  | 717 |  |  |
+| + |  | 0 | 0 | 80 218 | \+ 80 218 |  |  |  |
+|  | Télécommunications et transmissions |  |  |  |  | 717 | Nombre de personnes | 341,1 |
+| + |  | 256 000 | 256 000 | 244 575 | - 11 425 |  | Nombre de personnes | 1 079 |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 429,4 |
+| + |  |  |  |  |  | 717 |  |  |
+| + |  | 823 950 | 823 950 | 773 644 | - 50 306 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
-|  | Entretien, maintenance, |  |  |  |  | 717 |  |  |
-| + | formation et prestations de service | 335 600 | 335 600 | 307 894 | - 27 706 |  |  |  |
+|  | Entretien, maintenance, formation et prestations de service |  |  |  |  | 717 |  |  |
+| + |  | 335 600 | 335 600 | 307 894 | - 27 706 |  |  |  |
 | › Déplacements et transports | Compensatrice SNCF | 0 | 0 | 14 378 | \+ 14 378 | ND | Nombre de personnes | ND |
 | › | Transport et déplacement du personnel | 1 150 000 | 1 150 000 | 928 746 | - 221 254 | 2 609 | Nombre de missions | 356 |
 | Total |  | 3 445 550 | 3 445 550 | 2 406 768 | - 1 038 788 |  |  |  |
@@ -11504,9 +11504,9 @@ L'action 2 comprend les crédits destinés au soutien du contrôle général des
 | + |  |  |  |  |  |  | Nombre de personnes | 99,4 |
 |  | Télécommunications et transmissions |  |  |  |  | 214 | Nombre de personnes | 212 |
 | + |  | 50 000 | 50 000 | 45 387 | - 4 613 |  | Nombre de personnes | 977,4 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 64,1 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 214 |  |  |
-| + | consommables et de | 257 145 | 257 145 | 209 161 | - 47 984 |  |  |  |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 64,1 |
+| + |  |  |  |  |  | 214 |  |  |
+| + |  | 257 145 | 257 145 | 209 161 | - 47 984 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
 |  | Entretien, maintenance, formation et prestations |  |  |  |  | 214 |  |  |
 | + |  | 43 631 | 43 631 | 13 728 | - 29 903 |  |  |  |
@@ -11755,14 +11755,14 @@ La politique de reconversion du personnel militaire, également financée par le
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Entretien du |  |  |  |  |  | ND | Nombre de personnes | ND |
 | › personnel | Habillement | 0 | 0 | 420 | \+ 420 |  |  |  |
-| › | Télécommunications et |  |  |  |  | 64 | Nombre de personnes | 261,61 |
-| + | transmissions | 20 000 | 20 000 | 16 743 | - 3 257 |  | Nombre de personnes | 2 845,31 |
-| › | Achat et location de |  |  |  |  |  | Nombre de personnes | 500,28 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 64 |  |  |
-| + | consommables et de | 150 000 | 150 000 | 182 100 | \+ 32 100 |  |  |  |
+| › | Télécommunications et transmissions |  |  |  |  | 64 | Nombre de personnes | 261,61 |
+| + |  | 20 000 | 20 000 | 16 743 | - 3 257 |  | Nombre de personnes | 2 845,31 |
+| › Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 500,28 |
+| + |  |  |  |  |  | 64 |  |  |
+| + |  | 150 000 | 150 000 | 182 100 | \+ 32 100 |  |  |  |
 | › bureautique | fournitures générales |  |  |  |  |  |  |  |
-| › | Entretien, maintenance, |  |  |  |  | 64 |  |  |
-| + | formation et prestations de service | 25 000 | 25 000 | 32 018 | \+ 7 018 |  |  |  |
+| › | Entretien, maintenance, formation et prestations de service |  |  |  |  | 64 |  |  |
+| + |  | 25 000 | 25 000 | 32 018 | \+ 7 018 |  |  |  |
 | ›› Déplacements | Transport et |  |  |  |  | ND | Nombre de personnes | ND |
 | ›› et transports | déplacement du personnel | 0 | 0 | 557 | \+ 557 |  |  |  |
 | Total |  | 195 000 | 195 000 | 231 838 | \+ 36 838 |  |  |  |
@@ -11792,14 +11792,14 @@ Loyers : ces dépenses correspondent à des frais de location de salles de cours
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Formation et instruction | 25 636 583 | 25 636 583 | 24 045 356 | - 1 591 227 |  |  |  |
 | - dont reconversion : | 13 010 880 | 13 010 880 | 12 519 492 | - 491 388 | 13 066 | Nombre de personnes formées | 958,17 |
-| + officiers généraux autres militaires | 650 000 | 650 000 | 707 210 | \+ 57 210 |  |  |  |
+| officiers généraux autres militaires | 650 000 | 650 000 | 707 210 | \+ 57 210 |  |  |  |
 | + | 12 360 880 | 12 360 880 | 11 812 282 | - 548 598 |  |  |  |
 | - dont formation – personnel civil | 12 625 703 | 12 625 703 | 11 525 864 | - 1 099 839 |  | Nombre de journées de formation (JF) | 63,15 |
 | Entretien du formation continue personnel | 8 983 494 | 8 983 494 | 9 420 562 | 437 068 | 149 178 | Nombre de JF | 23,47 |
 | + |  |  |  |  |  | Nombre de JF | 47,54 |
-| dont formations informatiques formation d’adaptation à l’emploi |  |  | 1 506 670 |  |  | Nombre de JF | 7,09 |
+| dont formations informatiques formation d’adaptation à l’emploi préparation aux concours et examens apprentissage |  |  | 1 506 670 |  |  | Nombre de JF | 7,09 |
 | + | 1 820 409 | 1 820 409 | 1 078 833 | - 741 576 | 45 966 | Nombre de JF | 35,07 |
-| + préparation aux concours et examens apprentissage | 1 006 800 | 1 006 800 | 590 735 | - 416 065 | 12 426 | Nombre de JF | 52,06 |
+| + | 1 006 800 | 1 006 800 | 590 735 | - 416 065 | 12 426 | Nombre de JF | 52,06 |
 | + | 375 000 | 375 000 | 210 406 | - 164 594 | 29 676 |  |  |
 | restructuration pacte Junior | 200 000 | 200 000 | 62 469 | - 137 531 | 1 781 |  |  |
 | + | 240 000 | 240 000 | 162 859 | - 77 141 | 3 128 |  |  |
@@ -12258,21 +12258,21 @@ Différents périmètres ont été retenus en terme d’unité d’œuvre :
 |  | Formation et instruction | 1 083 655 | 1 083 655 | 886 096 | - 197 559 | 1660 | Nombre de |  |
 | Entretien du personnel |  |  |  |  |  | 5 499 | personnes | 534 |
 |  | Habillement | 301 289 | 301 289 | 288 529 | - 12 760 |  | formées |  |
-|  | Autres dépenses liées à |  |  |  |  | 5 499 | Nombre de personnes | 52 |
-| + | l’entretien du personnel | 57 815 | 57 815 | 15 285 | - 42 530 |  | Nombre de personnes | 3 |
-|  | Télécommunications et |  |  |  |  | 5 499 | Nombre de personnes | 154 |
-| + | transmissions | 1 071 569 | 1 071 569 | 847 785 | - 223 784 |  | Nombre de personnes | 489 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 259 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 5 499 |  |  |
-| + | consommables et de | 3 421 123 | 3 421 123 | 2 688 670 | - 732 453 |  |  |  |
+|  | Autres dépenses liées à l’entretien du personnel |  |  |  |  | 5 499 | Nombre de personnes | 52 |
+| + |  | 57 815 | 57 815 | 15 285 | - 42 530 |  | Nombre de personnes | 3 |
+|  | Télécommunications et transmissions |  |  |  |  | 5 499 | Nombre de personnes | 154 |
+| + |  | 1 071 569 | 1 071 569 | 847 785 | - 223 784 |  | Nombre de personnes | 489 |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 259 |
+| + |  |  |  |  |  | 5 499 |  |  |
+| + |  | 3 421 123 | 3 421 123 | 2 688 670 | - 732 453 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
-|  | Entretien, maintenance, |  |  |  |  | 5 499 |  |  |
-| + | formation et prestations de service | 1 886 305 | 1 886 305 | 1 421 772 | - 464 533 |  |  |  |
-|  | Changement de |  |  |  |  | 13 | Nombre d'agents mutés | 5 137 |
-| + | résidence | 112 319 | 112 319 | 66 777 | - 45 542 |  | Nombre de personnes | 360 |
+|  | Entretien, maintenance, formation et prestations de service |  |  |  |  | 5 499 |  |  |
+| + |  | 1 886 305 | 1 886 305 | 1 421 772 | - 464 533 |  |  |  |
+|  | Changement de résidence |  |  |  |  | 13 | Nombre d'agents mutés | 5 137 |
+| + |  | 112 319 | 112 319 | 66 777 | - 45 542 |  | Nombre de personnes | 360 |
 | Déplacements |  |  |  |  |  |  |  |  |
-| › et transports | Transport et |  |  |  |  | 5 499 |  |  |
-| + | déplacement du personnel | 1 791 580 | 1 791 580 | 1 979 151 | \+ 187 571 |  |  |  |
+| › et transports | Transport et déplacement du personnel |  |  |  |  | 5 499 |  |  |
+| + |  | 1 791 580 | 1 791 580 | 1 979 151 | \+ 187 571 |  |  |  |
 | Total |  | 9 725 655 | 9 725 655 | 8 194 065 | - 1 531 590 |  |  |  |
 <!-- /tableau -->
 
@@ -12322,9 +12322,9 @@ F.O.D. : l'écart de 21,5 % entre la prévision et l'exécution s'explique par u
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres dépenses de Carburants carburant | 1 214 100 | 1 214 100 | 1 084 871 | - 129 229 | 1 067 | Volume (m³) | 1 017 |
 | Transport de matériel | 78 350 | 78 350 | 105 079 | \+ 26 729 | 8 500 | Nombre de km | 12 |
-| Déplacements et transports Achat, location et |  |  |  |  |  | Nombre de matériels | 518,54 |
+| Déplacements et transports Achat, location et entretien des matériels de transport |  |  |  |  |  | Nombre de matériels | 518,54 |
 | + |  |  |  |  | 1 300 |  |  |
-| + entretien des matériels de transport | 843 880 | 843 880 | 674 102 | - 169 778 |  |  |  |
+| + | 843 880 | 843 880 | 674 102 | - 169 778 |  |  |  |
 | Frais de communication, documentation et relations publiques | 1 256 959 | 1 256 959 | 1 779 329 | \+ 522 370 |  |  |  |
 | - dont frais postaux | 192 000 | 192 000 | 441 169 | \+ 249 169 | 85 300 | Nombre de plis | 5 |
 | - dont relations publiques – frais de représentations et manifestations | 168 840 | 168 840 | 329 439 | \+ 160 599 | 750 | Nombre d’opérations ou d'événements | 439,25 |
@@ -13157,11 +13157,11 @@ Ces crédits sont destinés à financer les dépenses en matière de télématiq
 
 | Catégorie de coûts | Sous-catégorie de coûts | PLF | Prévision LFI | Consommation | Ecart consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Télécommunications et |  |  |  |  | 6 147 | Nombre de personnes Nombre de personnes Nombre de personnes - utilisateurs Nombre de personnes - utilisateurs | 160 Non significatif 78 245,21 |
-| + | transmissions | 1 556 000 | 1 556 000 | 980 699 | - 575 301 |  |  |  |
+|  | Télécommunications et transmissions |  |  |  |  | 6 147 | Nombre de personnes Nombre de personnes Nombre de personnes - utilisateurs Nombre de personnes - utilisateurs | 160 Non significatif 78 245,21 |
+| + |  | 1 556 000 | 1 556 000 | 980 699 | - 575 301 |  |  |  |
 |  | Achat et location de |  |  |  |  |  |  |  |
-|  | matériel informatique, de |  |  |  |  | 6 147 |  |  |
-| + | consommables et de fournitures générales | 953 000 | 953 000 | - 130 | - 953 130 |  |  |  |
+|  | matériel informatique, de consommables et de fournitures générales |  |  |  |  | 6 147 |  |  |
+| + |  | 953 000 | 953 000 | - 130 | - 953 130 |  |  |  |
 | Télématique, |  |  |  |  |  |  |  |  |
 | › | Entretien, maintenance, |  |  |  |  |  |  |  |
 | ›› informatique, | formation et prestations | 2 978 000 | 2 978 000 | 1 546 334 | - 1 431 666 |  |  |  |
@@ -13485,10 +13485,10 @@ Ce poste englobe notamment, outre l'entretien immobilier, le fonctionnement des 
 | Prestations sociales aux |  |  |  |  |  | 166 | Nombre de ressortissants | 3,79 |
 |  | - dont garde d’enfants | 1 721 000 | 1 721 000 | 573 060 | - 1 147 940 |  | Nombre d’aménagements | 8 136 |
 | ressortissants |  |  |  |  |  |  |  |  |
-|  | - dont autres actions |  |  |  |  | 442 113 |  |  |
-| + du MINDEF | sociales (CESU, actions de prévention, etc.) | 2 784 051 | 2 784 051 | 1 674 310 | -1 109 741 |  |  |  |
-|  | - dont aménagement de |  |  |  |  | 7 |  |  |
-| + | postes de travail pour handicapés | 252 450 | 252 450 | 56 952 | - 195 498 |  |  |  |
+| du MINDEF | - dont autres actions sociales (CESU, actions de prévention, etc.) |  |  |  |  | 442 113 |  |  |
+| + |  | 2 784 051 | 2 784 051 | 1 674 310 | -1 109 741 |  |  |  |
+|  | - dont aménagement de postes de travail pour handicapés |  |  |  |  | 7 |  |  |
+| + |  | 252 450 | 252 450 | 56 952 | - 195 498 |  |  |  |
 | Subventions |  | 58 780 847 | 58 780 847 | 64 322 145 | 5 541 298 | 442 113 | Nombre de bénéficiaires | 145,49 |
 | Etudes |  | 0 | 0 | 22 611 | \+ 22 611 | ND | Nombre d’études | ND |
 | Frais de contentieux et de réparation |  | 0 | 0 | 5 090 | \+ 5 090 | ND | Nombre de dossiers | ND |
@@ -14247,8 +14247,8 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  |  | 11 592 859 | 226 672 802 | 2 277 038 |  | 240 542 699 |  |
 |  | 02-30 Défense sol-air |  |  | 56 950 000 |  |  | 56 950 000 | 56 950 000 |
 | + |  |  | 24 372 604 | 15 128 102 | 46 354 |  | 39 547 060 |  |
-|  | 02-31 Frappes dans la profondeur - |  |  | 17 610 000 |  |  | 17 610 000 | 17 610 000 |
-| + | COBRA |  | 280 631 | 27 594 973 | 112 225 |  | 27 987 829 |  |
+|  | 02-31 Frappes dans la profondeur - COBRA |  |  | 17 610 000 |  |  | 17 610 000 | 17 610 000 |
+| + |  |  | 280 631 | 27 594 973 | 112 225 |  | 27 987 829 |  |
 |  | 02-32 Frappes dans la profondeur |  | 22 120 000 | 111 530 000 |  |  | 133 650 000 | 133 650 000 |
 | + |  |  | 44 886 324 | 68 532 354 | 346 549 |  | 113 765 227 |  |
 |  | 02-33 Guerre électronique |  | 1 890 000 | 21 130 000 |  |  | 23 020 000 | 23 020 000 |
@@ -14277,14 +14277,14 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  |  | 3 647 200 | 109 159 965 |  |  | 112 807 165 |  |
 |  | 03-44 Sauvegarde |  |  | 20 840 000 |  |  | 20 840 000 | 21 348 500 |
 | + |  |  | 2 389 299 | 16 892 373 |  |  | 19 281 672 |  |
-|  | 03-45 Action contre la terre depuis la mer - |  |  | 90 000 000 |  |  | 90 000 000 | 90 000 000 |
-| + | PA2 |  | 47 652 046 | 2 309 365 |  |  | 49 961 411 |  |
-|  | 03-46 Action contre la terre depuis la mer - |  |  | 435 910 000 |  |  | 435 910 000 | 435 910 000 |
-| + | RAFALE |  | 62 410 968 | 361 833 273 |  |  | 424 244 241 |  |
-|  | 03-47 Action contre la terre depuis la mer - |  |  | 7 250 000 |  |  | 7 250 000 | 7 250 000 |
-| + | SCALP EG |  | 7 624 193 |  |  |  | 7 624 193 |  |
-|  | 03-48 Action contre la terre depuis la mer - |  |  | 14 060 000 |  |  | 14 060 000 | 14 060 000 |
-| + | AASM |  | 7 963 699 | 2 977 812 |  |  | 10 941 511 |  |
+|  | 03-45 Action contre la terre depuis la mer - PA2 |  |  | 90 000 000 |  |  | 90 000 000 | 90 000 000 |
+| + |  |  | 47 652 046 | 2 309 365 |  |  | 49 961 411 |  |
+|  | 03-46 Action contre la terre depuis la mer - RAFALE |  |  | 435 910 000 |  |  | 435 910 000 | 435 910 000 |
+| + |  |  | 62 410 968 | 361 833 273 |  |  | 424 244 241 |  |
+|  | 03-47 Action contre la terre depuis la mer - SCALP EG |  |  | 7 250 000 |  |  | 7 250 000 | 7 250 000 |
+| + |  |  | 7 624 193 |  |  |  | 7 624 193 |  |
+|  | 03-48 Action contre la terre depuis la mer - AASM |  |  | 14 060 000 |  |  | 14 060 000 | 14 060 000 |
+| + |  |  | 7 963 699 | 2 977 812 |  |  | 10 941 511 |  |
 |  | 03-49 Action contre la terre depuis la mer |  |  | 99 540 000 |  |  | 99 540 000 | 99 540 000 |
 | + |  |  | 45 870 597 | 49 632 348 |  |  | 95 502 945 |  |
 |  | 03-50 Lutte sur mer contre menaces aériennes, maritimes et sous- |  |  | 105 670 000 |  |  | 105 670 000 | 105 670 000 |
@@ -14334,28 +14334,28 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  |  | 13 156 | 367 819 775 | 1 557 260 |  | 369 390 191 |  |
 |  | 04-68 Projection de forces |  |  | 1 750 000 |  |  | 1 750 000 | 1 750 000 |
 | + |  |  | 337 957 | 93 100 |  |  | 431 057 |  |
-|  | 04-69 Frappe dans la profondeur - |  |  | 1 175 844 931 |  |  | 1 175 844 931 | 1 175 844 931 |
-| + | RAFALE |  | 138 609 102 | 1 040 934 314 |  |  | 1 179 543 416 |  |
-|  | 04-70 Frappe dans la profondeur - |  |  | 5 880 000 |  |  | 5 880 000 | 5 880 000 |
-| + | MIRAGE 2000 D |  | 2 305 364 | 2 531 567 |  |  | 4 836 931 |  |
+|  | 04-69 Frappe dans la profondeur - RAFALE |  |  | 1 175 844 931 |  |  | 1 175 844 931 | 1 175 844 931 |
+| + |  |  | 138 609 102 | 1 040 934 314 |  |  | 1 179 543 416 |  |
+|  | 04-70 Frappe dans la profondeur - MIRAGE 2000 D |  |  | 5 880 000 |  |  | 5 880 000 | 5 880 000 |
+| + |  |  | 2 305 364 | 2 531 567 |  |  | 4 836 931 |  |
 |  | 04-71 Frappe dans la profondeur - AASM |  |  | 32 720 000 |  |  | 32 720 000 | 32 720 000 |
 | + |  |  | 12 139 821 | 6 455 691 |  |  | 18 595 512 |  |
-|  | 04-72 Frappe dans la profondeur - |  |  | 160 000 |  |  | 160 000 | 160 000 |
-| + | APACHE |  | 459 253 |  |  |  | 459 253 |  |
-|  | 04-73 Frappe dans la profondeur - SCALP |  |  | 22 860 000 |  |  | 22 860 000 | 28 473 840 |
-| + | EG |  | 30 275 306 | 38 201 |  |  | 30 313 507 |  |
+|  | 04-72 Frappe dans la profondeur - APACHE |  |  | 160 000 |  |  | 160 000 | 160 000 |
+| + |  |  | 459 253 |  |  |  | 459 253 |  |
+|  | 04-73 Frappe dans la profondeur - SCALP EG |  |  | 22 860 000 |  |  | 22 860 000 | 28 473 840 |
+| + |  |  | 30 275 306 | 38 201 |  |  | 30 313 507 |  |
 |  | 04-74 Frappe dans la profondeur |  | 14 360 000 | 6 510 000 |  |  | 20 870 000 | 20 870 000 |
 | + |  |  | 9 085 503 | 3 015 164 |  |  | 12 100 667 |  |
 |  | 04-75 Resco |  |  | 8 290 000 |  |  | 8 290 000 | 8 290 000 |
 | + |  |  | 2 254 191 | 4 420 315 |  |  | 6 674 506 |  |
 |  | 04-76 Sûreté du domaine aérien et spatial |  |  | 1 330 000 |  |  | 1 330 000 | 1 330 000 |
-| + | - MIRAGE 2000-5 |  | 283 536 | 698 431 |  |  | 981 967 |  |
+|  | - MIRAGE 2000-5 |  | 283 536 | 698 431 |  |  | 981 967 |  |
 |  | 04-77 Sûreté du domaine aérien et spatial |  |  | 166 170 000 |  |  | 166 170 000 | 166 170 000 |
-| + | - SCCOA |  | 7 547 326 | 100 824 555 | 49 130 |  | 108 421 011 |  |
+|  | - SCCOA |  | 7 547 326 | 100 824 555 | 49 130 |  | 108 421 011 |  |
 |  | 04-78 Sûreté du domaine aérien et spatial |  |  | 107 400 000 |  |  | 107 400 000 | 107 400 000 |
-| + | - MICA |  | 107 536 158 | 67 847 |  |  | 107 604 005 |  |
+|  | - MICA |  | 107 536 158 | 67 847 |  |  | 107 604 005 |  |
 |  | 04-79 Sûreté du domaine aérien et spatial |  |  | 82 890 000 |  |  | 82 890 000 | 82 890 000 |
-| + | - FSAF |  | 16 908 065 | 43 768 525 |  |  | 60 676 590 |  |
+|  | - FSAF |  | 16 908 065 | 43 768 525 |  |  | 60 676 590 |  |
 |  | 04-80 Sûreté du domaine aérien et spatial |  |  | 32 330 000 |  |  | 32 330 000 | 32 330 000 |
 | + |  |  | 7 780 729 | 24 669 001 |  |  | 32 449 730 |  |
 |  | 04-81 Systèmes d’information et de communication - MTBA |  | 20 270 000 | 2 560 000 |  |  | 22 830 000 | 22 830 000 |
@@ -14476,14 +14476,14 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  |  | 31 350 | 98 396 894 |  |  | 98 428 244 |
 |  | 03-44 Sauvegarde |  |  | 34 978 000 |  | 34 978 000 | 35 478 000 |
 | + |  |  | 500 000 | 33 936 739 |  |  | 34 436 739 |
-|  | 03-45 Action contre la terre depuis la mer - |  |  | 925 720 000 |  | 925 720 000 | 925 720 000 |
-| + | PA2 |  |  | 188 609 439 |  |  | 188 609 439 |
-|  | 03-46 Action contre la terre depuis la mer - |  |  | 133 229 000 |  | 133 229 000 | 133 229 000 |
-| + | RAFALE |  | 4 595 640 | 296 914 952 |  |  | 301 510 592 |
-|  | 03-47 Action contre la terre depuis la mer - |  |  | 6 737 000 |  | 6 737 000 | 6 737 000 |
-| + | SCALP EG |  |  | 2 903 288 |  |  | 2 903 288 |
-|  | 03-48 Action contre la terre depuis la mer - |  |  | 5 933 000 |  | 5 933 000 | 5 933 000 |
-| + | AASM |  |  | 5 200 954 |  |  | 5 200 954 |
+|  | 03-45 Action contre la terre depuis la mer - PA2 |  |  | 925 720 000 |  | 925 720 000 | 925 720 000 |
+| + |  |  |  | 188 609 439 |  |  | 188 609 439 |
+|  | 03-46 Action contre la terre depuis la mer - RAFALE |  |  | 133 229 000 |  | 133 229 000 | 133 229 000 |
+| + |  |  | 4 595 640 | 296 914 952 |  |  | 301 510 592 |
+|  | 03-47 Action contre la terre depuis la mer - SCALP EG |  |  | 6 737 000 |  | 6 737 000 | 6 737 000 |
+| + |  |  |  | 2 903 288 |  |  | 2 903 288 |
+|  | 03-48 Action contre la terre depuis la mer - AASM |  |  | 5 933 000 |  | 5 933 000 | 5 933 000 |
+| + |  |  |  | 5 200 954 |  |  | 5 200 954 |
 |  | 03-49 Action contre la terre depuis la mer |  |  | 606 543 000 |  | 606 543 000 | 606 543 000 |
 | + |  |  | 9 457 056 | 680 604 392 |  |  | 690 061 448 |
 |  | 03-50 Lutte sur mer contre menaces aériennes, maritimes et sous-marines |  |  | 24 434 000 |  | 24 434 000 | 24 434 000 |
@@ -14533,26 +14533,26 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  |  |  | 1 529 601 |  |  | 1 529 601 |
 |  | 04-69 Frappe dans la profondeur - RAFALE |  |  | 585 584 000 |  | 585 584 000 | 585 584 000 |
 | + |  |  | 16 152 780 | 975 725 872 |  |  | 991 878 652 |
-|  | 04-70 Frappe dans la profondeur - MIRAGE |  |  | 0 |  | 0 | 0 |
-| + | 2000 D |  |  | 25 925 |  |  | 25 925 |
+|  | 04-70 Frappe dans la profondeur - MIRAGE 2000 D |  |  | 0 |  | 0 | 0 |
+| + |  |  |  | 25 925 |  |  | 25 925 |
 |  | 04-71 Frappe dans la profondeur - AASM |  |  | 15 631 000 |  | 15 631 000 | 15 631 000 |
 | + |  |  |  | 10 783 396 |  |  | 10 783 396 |
 |  | 04-72 Frappe dans la profondeur - APACHE |  |  | 0 |  | 0 | 0 |
 | + |  |  |  | 146 257 |  |  | 146 257 |
-|  | 04-73 Frappe dans la profondeur - SCALP |  |  | 13 601 000 |  | 13 601 000 | 19 025 000 |
-| + | EG |  |  | 22 423 977 |  |  | 22 423 977 |
+|  | 04-73 Frappe dans la profondeur - SCALP EG |  |  | 13 601 000 |  | 13 601 000 | 19 025 000 |
+| + |  |  |  | 22 423 977 |  |  | 22 423 977 |
 |  | 04-74 Frappe dans la profondeur |  | 10 150 000 |  |  | 10 150 000 | 10 150 000 |
 | + |  |  |  | 1 825 148 |  |  | 1 825 148 |
 |  | 04-75 Resco |  |  | 0 |  | 0 | 0 |
 | + |  |  |  | 1 125 248 |  |  | 1 125 248 |
-|  | 04-76 Sûreté du domaine aérien et spatial - |  |  | 0 |  | 0 | 0 |
-| + | MIRAGE 2000-5 |  |  | 1 564 200 |  |  | 1 564 200 |
-|  | 04-77 Sûreté du domaine aérien et spatial - |  |  | 57 349 000 |  | 57 349 000 | 57 349 000 |
-| + | SCCOA |  |  | 97 557 266 |  |  | 97 557 266 |
-|  | 04-78 Sûreté du domaine aérien et spatial - |  |  | 64 148 000 |  | 64 148 000 | 64 148 000 |
-| + | MICA |  |  | 93 268 938 |  |  | 93 268 938 |
-|  | 04-79 Sûreté du domaine aérien et spatial - |  |  | 11 200 000 |  | 11 200 000 | 11 200 000 |
-| + | FSAF |  | 550 603 568 | 50 568 542 |  |  | 601 172 110 |
+|  | 04-76 Sûreté du domaine aérien et spatial - MIRAGE 2000-5 |  |  | 0 |  | 0 | 0 |
+| + |  |  |  | 1 564 200 |  |  | 1 564 200 |
+|  | 04-77 Sûreté du domaine aérien et spatial - SCCOA |  |  | 57 349 000 |  | 57 349 000 | 57 349 000 |
+| + |  |  |  | 97 557 266 |  |  | 97 557 266 |
+|  | 04-78 Sûreté du domaine aérien et spatial - MICA |  |  | 64 148 000 |  | 64 148 000 | 64 148 000 |
+| + |  |  |  | 93 268 938 |  |  | 93 268 938 |
+|  | 04-79 Sûreté du domaine aérien et spatial - FSAF |  |  | 11 200 000 |  | 11 200 000 | 11 200 000 |
+| + |  |  | 550 603 568 | 50 568 542 |  |  | 601 172 110 |
 |  | 04-80 Sûreté du domaine aérien et spatial |  |  | 15 048 000 |  | 15 048 000 | 15 048 000 |
 | + |  |  | 51 634 994 | 11 115 821 |  |  | 62 750 815 |
 |  | 04-81 Systèmes d’information et de communication - MTBA |  | 25 375 000 |  |  | 25 375 000 | 25 375 000 |
@@ -14668,14 +14668,14 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  |  | 3 475 253 | 93 771 052 |  |  | 97 246 305 |
 |  | 03-44 Sauvegarde |  |  | 14 838 000 |  | 14 838 000 | 15 338 000 |
 | + |  |  | 168 894 | 15 696 583 |  |  | 15 865 477 |
-|  | 03-45 Action contre la terre depuis la mer - |  |  | 52 627 000 |  | 52 627 000 | 52 627 000 |
-| + | PA2 |  | 19 567 945 | 103 180 443 |  |  | 122 748 388 |
-|  | 03-46 Action contre la terre depuis la mer - |  |  | 539 407 000 |  | 539 407 000 | 539 407 000 |
-| + | RAFALE |  | 49 988 833 | 534 708 216 |  |  | 584 697 049 |
-|  | 03-47 Action contre la terre depuis la mer - |  |  | 13 195 000 |  | 13 195 000 | 13 195 000 |
-| + | SCALP EG |  | 13 314 556 |  |  |  | 13 314 556 |
-|  | 03-48 Action contre la terre depuis la mer - |  |  | 12 521 000 |  | 12 521 000 | 12 521 000 |
-| + | AASM |  | 6 995 252 | 519 268 |  |  | 7 514 520 |
+|  | 03-45 Action contre la terre depuis la mer - PA2 |  |  | 52 627 000 |  | 52 627 000 | 52 627 000 |
+| + |  |  | 19 567 945 | 103 180 443 |  |  | 122 748 388 |
+|  | 03-46 Action contre la terre depuis la mer - RAFALE |  |  | 539 407 000 |  | 539 407 000 | 539 407 000 |
+| + |  |  | 49 988 833 | 534 708 216 |  |  | 584 697 049 |
+|  | 03-47 Action contre la terre depuis la mer - SCALP EG |  |  | 13 195 000 |  | 13 195 000 | 13 195 000 |
+| + |  |  | 13 314 556 |  |  |  | 13 314 556 |
+|  | 03-48 Action contre la terre depuis la mer - AASM |  |  | 12 521 000 |  | 12 521 000 | 12 521 000 |
+| + |  |  | 6 995 252 | 519 268 |  |  | 7 514 520 |
 |  | 03-49 Action contre la terre depuis la mer |  |  | 93 078 000 |  | 93 078 000 | 93 078 000 |
 | + |  |  | 12 579 526 | 62 509 361 |  |  | 75 088 887 |
 |  | 03-50 Lutte sur mer contre menaces aériennes, maritimes et sous-marines |  |  | 88 819 000 |  | 88 819 000 | 88 819 000 |
@@ -14727,26 +14727,26 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  |  | 1 103 390 | 1 403 403 |  |  | 2 506 793 |
 |  | 04-69 Frappe dans la profondeur - RAFALE |  |  | 1 098 469 000 |  | 1 098 469 000 | 1 098 469 000 |
 | + |  |  | 161 384 361 | 1 202 384 424 |  |  | 1 363 768 785 |
-|  | 04-70 Frappe dans la profondeur - MIRAGE |  |  | 11 804 000 |  | 11 804 000 | 11 804 000 |
-| + | 2000 D |  | 188 398 | 2 820 335 |  |  | 3 008 733 |
+|  | 04-70 Frappe dans la profondeur - MIRAGE 2000 D |  |  | 11 804 000 |  | 11 804 000 | 11 804 000 |
+| + |  |  | 188 398 | 2 820 335 |  |  | 3 008 733 |
 |  | 04-71 Frappe dans la profondeur - AASM |  |  | 21 504 000 |  | 21 504 000 | 21 504 000 |
 | + |  |  | 9 380 162 | 376 674 |  |  | 9 756 836 |
 |  | 04-72 Frappe dans la profondeur - APACHE |  |  | 0 |  | 0 | 0 |
 | + |  |  | 1 077 819 |  |  |  | 1 077 819 |
-|  | 04-73 Frappe dans la profondeur - SCALP |  |  | 52 922 000 |  | 52 922 000 | 58 346 000 |
-| + | EG |  | 101 976 055 | 190 600 |  |  | 102 166 655 |
+|  | 04-73 Frappe dans la profondeur - SCALP EG |  |  | 52 922 000 |  | 52 922 000 | 58 346 000 |
+| + |  |  | 101 976 055 | 190 600 |  |  | 102 166 655 |
 |  | 04-74 Frappe dans la profondeur |  | 10 138 000 | 8 489 000 |  | 18 627 000 | 18 627 000 |
 | + |  |  | 11 958 614 | 3 689 212 |  |  | 15 647 826 |
 |  | 04-75 Resco |  |  | 26 502 000 |  | 26 502 000 | 26 502 000 |
 | + |  |  | 300 549 | 30 460 990 |  |  | 30 761 539 |
-|  | 04-76 Sûreté du domaine aérien et spatial - |  |  | 5 166 000 |  | 5 166 000 | 5 166 000 |
-| + | MIRAGE 2000-5 |  | 339 270 | 6 794 893 |  |  | 7 134 163 |
-|  | 04-77 Sûreté du domaine aérien et spatial - |  |  | 176 662 000 |  | 176 662 000 | 176 662 000 |
-| + | SCCOA |  | 12 577 944 | 111 069 877 | 74 078 |  | 123 721 899 |
-|  | 04-78 Sûreté du domaine aérien et spatial - |  |  | 83 924 000 |  | 83 924 000 | 83 924 000 |
-| + | MICA |  | 70 909 459 |  |  |  | 70 909 459 |
-|  | 04-79 Sûreté du domaine aérien et spatial - |  |  | 44 888 000 |  | 44 888 000 | 44 888 000 |
-| + | FSAF |  | 2 515 718 | 50 585 739 |  |  | 53 101 457 |
+|  | 04-76 Sûreté du domaine aérien et spatial - MIRAGE 2000-5 |  |  | 5 166 000 |  | 5 166 000 | 5 166 000 |
+| + |  |  | 339 270 | 6 794 893 |  |  | 7 134 163 |
+|  | 04-77 Sûreté du domaine aérien et spatial - SCCOA |  |  | 176 662 000 |  | 176 662 000 | 176 662 000 |
+| + |  |  | 12 577 944 | 111 069 877 | 74 078 |  | 123 721 899 |
+|  | 04-78 Sûreté du domaine aérien et spatial - MICA |  |  | 83 924 000 |  | 83 924 000 | 83 924 000 |
+| + |  |  | 70 909 459 |  |  |  | 70 909 459 |
+|  | 04-79 Sûreté du domaine aérien et spatial - FSAF |  |  | 44 888 000 |  | 44 888 000 | 44 888 000 |
+| + |  |  | 2 515 718 | 50 585 739 |  |  | 53 101 457 |
 |  | 04-80 Sûreté du domaine aérien et spatial |  |  | 53 400 000 |  | 53 400 000 | 53 400 000 |
 | + |  |  | 17 349 649 | 57 277 204 |  |  | 74 626 853 |
 |  | 04-81 Systèmes d’information et de communication - MTBA |  | 17 275 000 | 13 631 000 |  | 30 906 000 | 30 906 000 |
@@ -15312,8 +15312,8 @@ L'écart constaté résulte à la fois d'engagements inférieurs aux crédits in
 | + |  |  | 98 159 257 | 98 159 257 |  | 160 867 799 | 160 867 799 |
 |  | 02-23 Aéromobilité |  | 190 701 520 | 203 568 421 |  | 75 200 000 | 88 066 901 |
 | + |  |  | 135 775 848 | 135 775 848 |  | 40 449 660 | 40 449 660 |
-|  | 02-24 Combat embarqué - Char |  | 62 575 200 | 62 575 200 |  | 135 190 000 | 135 190 000 |
-| + | LECLERC |  | 63 511 430 | 63 511 430 |  | 126 971 585 | 126 971 585 |
+|  | 02-24 Combat embarqué - Char LECLERC |  | 62 575 200 | 62 575 200 |  | 135 190 000 | 135 190 000 |
+| + |  |  | 63 511 430 | 63 511 430 |  | 126 971 585 | 126 971 585 |
 |  | 02-25 Combat embarqué |  | 147 663 840 | 147 663 840 |  | 154 780 000 | 154 780 000 |
 | + |  |  | 74 014 072 | 74 014 072 |  | 148 845 592 | 148 845 592 |
 |  | 02-26 Combat débarqué - FELIN |  | 26 344 880 | 26 344 880 |  | 76 350 000 | 76 350 000 |
@@ -15326,8 +15326,8 @@ L'écart constaté résulte à la fois d'engagements inférieurs aux crédits in
 | + |  |  | 41 852 700 | 41 852 700 |  | 240 542 699 | 240 542 699 |
 |  | 02-30 Défense sol-air |  | 12 131 040 | 12 131 040 |  | 56 950 000 | 56 950 000 |
 | + |  |  | 2 329 772 | 2 329 772 |  | 39 547 060 | 39 547 060 |
-|  | 02-31 Frappes dans la profondeur - |  | 13 980 160 | 13 980 160 |  | 17 610 000 | 17 610 000 |
-| + | COBRA |  | 5 041 596 | 5 041 596 |  | 27 987 829 | 27 987 829 |
+|  | 02-31 Frappes dans la profondeur - COBRA |  | 13 980 160 | 13 980 160 |  | 17 610 000 | 17 610 000 |
+| + |  |  | 5 041 596 | 5 041 596 |  | 27 987 829 | 27 987 829 |
 |  | 02-32 Frappes dans la profondeur |  | 94 739 120 | 94 739 120 |  | 133 650 000 | 133 650 000 |
 | + |  |  | 63 592 710 | 63 592 710 |  | 113 765 227 | 113 765 227 |
 |  | 02-33 Guerre électronique |  | 38 008 560 | 38 008 560 |  | 23 020 000 | 23 020 000 |
@@ -15357,14 +15357,14 @@ L'écart constaté résulte à la fois d'engagements inférieurs aux crédits in
 | + |  |  | 262 019 819 | 262 019 819 |  | 112 807 165 | 112 807 165 |
 |  | 03-44 Sauvegarde |  | 16 467 600 | 16 976 100 |  | 20 840 000 | 21 348 500 |
 | + |  |  | 6 892 119 | 6 892 119 |  | 19 281 672 | 19 281 672 |
-|  | 03-45 Action contre la terre depuis la mer |  | 700 000 000 | 700 000 000 |  | 90 000 000 | 90 000 000 |
-| + | - PA2 |  | 52 259 066 | 52 259 066 |  | 49 961 411 | 49 961 411 |
+|  | 03-45 Action contre la terre depuis la mer - PA2 |  | 700 000 000 | 700 000 000 |  | 90 000 000 | 90 000 000 |
+| + |  |  | 52 259 066 | 52 259 066 |  | 49 961 411 | 49 961 411 |
 |  | 03-46 Action contre la terre depuis la mer |  | 12 054 640 | 12 054 640 |  | 435 910 000 | 435 910 000 |
-| + | - RAFALE |  | 142 945 894 | 142 945 894 |  | 424 244 241 | 424 244 241 |
+|  | - RAFALE |  | 142 945 894 | 142 945 894 |  | 424 244 241 | 424 244 241 |
 |  | 03-47 Action contre la terre depuis la mer |  | 243 840 | 243 840 |  | 7 250 000 | 7 250 000 |
-| + | - SCALP EG |  |  |  |  | 7 624 193 | 7 624 193 |
+|  | - SCALP EG |  |  |  |  | 7 624 193 | 7 624 193 |
 |  | 03-48 Action contre la terre depuis la mer |  | 1 625 600 | 1 625 600 |  | 14 060 000 | 14 060 000 |
-| + | - AASM |  | 1 841 079 | 1 841 079 |  | 10 941 511 | 10 941 511 |
+|  | - AASM |  | 1 841 079 | 1 841 079 |  | 10 941 511 | 10 941 511 |
 |  | 03-49 Action contre la terre depuis la mer |  | 74 698 800 | 74 698 800 |  | 99 540 000 | 99 540 000 |
 | + |  |  | 35 732 490 | 35 732 490 |  | 95 502 945 | 95 502 945 |
 |  | 03-50 Lutte sur mer contre menaces aériennes, maritimes et sous- |  | 37 134 800 | 37 134 800 |  | 105 670 000 | 105 670 000 |
@@ -15414,16 +15414,16 @@ L'écart constaté résulte à la fois d'engagements inférieurs aux crédits in
 | + |  |  | 3 357 792 | 3 357 792 |  | 369 390 191 | 369 390 191 |
 |  | 04-68 Projection de forces |  | 48 026 320 | 48 026 320 |  | 1 750 000 | 1 750 000 |
 | + |  |  | 47 603 443 | 47 603 443 |  | 431 057 | 431 057 |
-|  | 04-69 Frappe dans la profondeur - |  | 221 162 800 | 221 162 800 |  | 1 175 844 931 | 1 175 844 931 |
-| + | RAFALE |  | 411 402 486 | 411 402 486 |  | 1 179 543 416 | 1 179 543 416 |
-|  | 04-70 Frappe dans la profondeur - |  |  |  |  | 5 880 000 | 5 880 000 |
-| + | MIRAGE 2000 D |  | 470 351 | 470 351 |  | 4 836 931 | 4 836 931 |
+|  | 04-69 Frappe dans la profondeur - RAFALE |  | 221 162 800 | 221 162 800 |  | 1 175 844 931 | 1 175 844 931 |
+| + |  |  | 411 402 486 | 411 402 486 |  | 1 179 543 416 | 1 179 543 416 |
+|  | 04-70 Frappe dans la profondeur - MIRAGE 2000 D |  |  |  |  | 5 880 000 | 5 880 000 |
+| + |  |  | 470 351 | 470 351 |  | 4 836 931 | 4 836 931 |
 |  | 04-71 Frappe dans la profondeur - AASM |  | 4 572 000 | 4 572 000 |  | 32 720 000 | 32 720 000 |
 | + |  |  | 3 924 223 | 3 924 223 |  | 18 595 512 | 18 595 512 |
-|  | 04-72 Frappe dans la profondeur - |  |  |  |  | 160 000 | 160 000 |
-| + | APACHE |  | -593 691 | -593 691 |  | 459 253 | 459 253 |
-|  | 04-73 Frappe dans la profondeur - |  | 7 518 400 | 13 132 240 |  | 22 860 000 | 28 473 840 |
-| + | SCALP EG |  | 5 248 377 | 5 248 377 |  | 30 313 507 | 30 313 507 |
+|  | 04-72 Frappe dans la profondeur - APACHE |  |  |  |  | 160 000 | 160 000 |
+| + |  |  | -593 691 | -593 691 |  | 459 253 | 459 253 |
+|  | 04-73 Frappe dans la profondeur - SCALP EG |  | 7 518 400 | 13 132 240 |  | 22 860 000 | 28 473 840 |
+| + |  |  | 5 248 377 | 5 248 377 |  | 30 313 507 | 30 313 507 |
 |  | 04-74 Frappe dans la profondeur |  | 38 658 800 | 38 658 800 |  | 20 870 000 | 20 870 000 |
 | + |  |  | 15 292 714 | 15 292 714 |  | 12 100 667 | 12 100 667 |
 |  | 04-75 Resco |  |  |  |  | 8 290 000 | 8 290 000 |
@@ -19386,18 +19386,18 @@ Cette sous-action répond au besoin d'une interface entre les forces opérationn
 |  | Formation et instruction | 22 000 | 22 000 | 20 328 | - 1672 | 20 | Nombre de |  |
 | Entretien du personnel |  |  |  |  |  | 773 | personnes formées | 1 016,40 |
 |  | Habillement | 11 000 | 11 000 | 11 460 | \+ 460 |  | Nombre de personnes | 14,83 |
-|  | Autres dépenses liées à |  |  |  |  | 773 | Nombre de personnes | 108,47 |
-| + | l’entretien du personnel | 111 400 | 111 400 | 83 851 | - 27 549 |  |  |  |
-|  | Télécommunications et |  |  |  |  | 773 | Nombre de personnes | 190,09 |
-| + | transmissions | 184 504 | 184 504 | 146 938 | - 37 566 |  | Nombre de personnes | 171,95 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 135,09 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 773 |  |  |
-| + | consommables et de | 130 720 | 130 720 | 132 917 | \+ 2 197 |  |  |  |
+|  | Autres dépenses liées à l’entretien du personnel |  |  |  |  | 773 | Nombre de personnes | 108,47 |
+| + |  | 111 400 | 111 400 | 83 851 | - 27 549 |  |  |  |
+|  | Télécommunications et transmissions |  |  |  |  | 773 | Nombre de personnes | 190,09 |
+| + |  | 184 504 | 184 504 | 146 938 | - 37 566 |  | Nombre de personnes | 171,95 |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 135,09 |
+| + |  |  |  |  |  | 773 |  |  |
+| + |  | 130 720 | 130 720 | 132 917 | \+ 2 197 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
-|  | Entretien, maintenance, |  |  |  |  | 773 |  |  |
-| + | formation et prestations de service | 129 086 | 129 086 | 104 424 | - 24 662 |  |  |  |
-| › Déplacements et transports | Transport et |  |  |  |  | 773 | Nombre de personnes | 2 031,67 |
-| + | déplacement du personnel | 1 781 381 | 1 781 381 | 1 570 481 | - 210 900 |  |  |  |
+|  | Entretien, maintenance, formation et prestations de service |  |  |  |  | 773 |  |  |
+| + |  | 129 086 | 129 086 | 104 424 | - 24 662 |  |  |  |
+| › Déplacements et transports | Transport et déplacement du personnel |  |  |  |  | 773 | Nombre de personnes | 2 031,67 |
+| + |  | 1 781 381 | 1 781 381 | 1 570 481 | - 210 900 |  |  |  |
 | Total |  | 2 370 091 | 2 370 091 | 2 070 399 | - 299 692 |  |  |  |
 <!-- /tableau -->
 
@@ -21963,11 +21963,11 @@ Le centre d'expérimentations pratiques de l'aéronautique navale (CEPA) est l'o
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Entretien du personnel | Autres dépenses liées à l’entretien du personnel | 16 016 | 16 016 | 0 | -16 016 |  | Nombre de personnes |  |
 |  | Achat et location de |  |  |  |  |  | Nombre de personnes | 41,74 |
-| Télématique, informatique, | matériel informatique, de |  |  |  |  | 256 |  |  |
-| + | consommables et de |  |  | 10 685 | \+10 685 |  |  |  |
+| Télématique, informatique, | matériel informatique, de consommables et de |  |  |  |  | 256 |  |  |
+| + |  |  |  | 10 685 | \+10 685 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
-| Déplacements et transports | Transport et |  |  |  |  | 256 | Nombre de personnes | 162,45 |
-| + | déplacement du personnel | 147 049 | 147 049 | 41 588 | -105 501 |  |  |  |
+| Déplacements et transports | Transport et déplacement du personnel |  |  |  |  | 256 | Nombre de personnes | 162,45 |
+| + |  | 147 049 | 147 049 | 41 588 | -105 501 |  |  |  |
 | Total |  | 163 065 | 163 065 | 52 273 | -110 832 |  |  |  |
 <!-- /tableau -->
 
@@ -24578,14 +24578,14 @@ La Délégation générale pour l’armement (DGA) gère les crédits de cette s
 | › | Formation et instruction | 6 195 948 | 6 195 948 | 4 762 217 | -1 433 731 | 7551 | Nombre de personnes formées | 631 |
 | › | Habillement | 402 355 | 402 355 | 578 344 | \+ 175 989 | ND | Nombre de personnes |  |
 | › | Autres dépenses liées à l’entretien du personnel | 99 656 | 99 656 | 103 142 | \+ 3 486 | ND | Nombre de personnes |  |
-|  | Télécommunications et |  |  |  |  | 13 779 | Nombre de personnes | 206,16 |
-| + | transmissions | 5 908 094 | 5 908 094 | 2 840 625 | - 3 067 469 |  | Nombre de personnes | 805,05 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 1 300 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 13 779 |  |  |
-| + | consommables et de | 5 753 052 | 5 753 052 | 11 092 728 | \+ 5 339 676 |  |  |  |
+|  | Télécommunications et transmissions |  |  |  |  | 13 779 | Nombre de personnes | 206,16 |
+| + |  | 5 908 094 | 5 908 094 | 2 840 625 | - 3 067 469 |  | Nombre de personnes | 805,05 |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 1 300 |
+| + |  |  |  |  |  | 13 779 |  |  |
+| + |  | 5 753 052 | 5 753 052 | 11 092 728 | \+ 5 339 676 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
-|  | Entretien, maintenance, |  |  |  |  | 13 779 |  |  |
-| + | formation et prestations de service | 11 617 825 | 11 617 825 | 17 909 087 | \+ 6 291 262 |  |  |  |
+|  | Entretien, maintenance, formation et prestations de service |  |  |  |  | 13 779 |  |  |
+| + |  | 11 617 825 | 11 617 825 | 17 909 087 | \+ 6 291 262 |  |  |  |
 | › Déplacements et transports | Compensatrice SNCF | 1 036 210 | 1 036 210 | 1 114 228 | \+ 78 018 | 2 359 | Nombre de personnes | 472 |
 | › | Changement de résidence | 568 829 | 568 829 | 834 722 | \+ 265 893 | ND | Nombre d'agents mutés |  |
 | › | Transport et déplacement du personnel | 15 142 109 | 15 142 109 | 24 866 101 | \+ 9 723 992 | 13 779 | Nombre de personnes | 1 805 |

@@ -519,14 +519,14 @@ Comme l’illustre le tableau ci-dessus, les évolutions constatées en 2006 son
 <!-- tableau id=p023-t176 pages=23 -->
 |  |  | Afrique subsaharienne | Pays les moins avancés | Zone de solidarité prioritaire |
 | --- | --- | --- | --- | --- |
-| Agence internationale de développement | 2005 | 49,4% | 52% | 58,9% |
-| + (banque mondiale) | 2006 | 51,8% | 48,5% | 59,4% |
-| Fonds africain de développement | 2005 | 100% | 87,1% | 96,6% |
-| + (banque africaine de développement) | 2006 | 100% | 80,8% | 92,4% |
-| Fonds asiatique de développement* | 2005 |  | 39,7% | 35,2% |
-| + (banque asiatique de développement) | 2006 | - | 53,4% | 42,4% |
-| Fonds des opérations spéciales et Facilité de financement intermédiaire | 2005 |  | 42,7% | 42,7% |
-| + (banque interaméricaine de développement) | 2006 | - | 15,5% | 15,5% |
+| Agence internationale de développement (banque mondiale) | 2005 | 49,4% | 52% | 58,9% |
+| + | 2006 | 51,8% | 48,5% | 59,4% |
+| Fonds africain de développement (banque africaine de développement) | 2005 | 100% | 87,1% | 96,6% |
+| + | 2006 | 100% | 80,8% | 92,4% |
+| Fonds asiatique de développement* (banque asiatique de développement) | 2005 |  | 39,7% | 35,2% |
+| + | 2006 | - | 53,4% | 42,4% |
+| Fonds des opérations spéciales et Facilité de financement intermédiaire (banque interaméricaine de développement) | 2005 |  | 42,7% | 42,7% |
+| + | 2006 | - | 15,5% | 15,5% |
 | Fonds international de développement agricole | 2005 | 36,3% | 38,6% | 40,1% |
 | + | 2006 | 49,2% | 45,0% | 38,3% |
 | Fonds pour l’environnement mondial** | 2005 | 17% | 7,7% | 22,9% |

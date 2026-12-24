@@ -708,9 +708,9 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- |
 | mois | 21,91 | 20,48 | 18 | 19 | 18,71 |
 | Mois | 15,4 | 14,2 | 15 | 15 | 13,28 |
-| + mois | Nd | Nd | 13,5 | 13,5 |  |
+| mois | Nd | Nd | 13,5 | 13,5 |  |
 | Mois | 7,2 | 6,7 | 7 | 7 | 6,58 |
-| + mois | Nd | 10,7 | 9 | 9 |  |
+| mois | Nd | 10,7 | 9 | 9 |  |
 | Mois | 4,7 | 4,7 | 4,5 | 4,5 |  |
 | Mois | Nd | Nd | Nd | Nd |  |
 | Mois | 10 | 12,1 | 10 | 10 | 12,37 |
@@ -3867,11 +3867,11 @@ INDICATEUR 1.2 : Délais de prise en charge (secteur public)
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | jours | 21.16 | 22.6 | 12 | 17.3 | 16.81 |
-| + jours | 21.85 | 19.13 | 12 | 15.57 | 19.74 |
-| + jours | 15.94 | 16.60 | 12 | 14.3 | 15.69 |
-| + jours | 28.26 | 24.35 | 20 | 18.18 | 23.64 |
+| jours | 21.85 | 19.13 | 12 | 15.57 | 19.74 |
+| jours | 15.94 | 16.60 | 12 | 14.3 | 15.69 |
+| jours | 28.26 | 24.35 | 20 | 18.18 | 23.64 |
 | jours | 1.4 | 0.79 | 1 | 1 | 1.01 |
-| + jours | 1.32 | 1.32 | 1 | 1 | 0.72 |
+| jours | 1.32 | 1.32 | 1 | 1 | 0.72 |
 <!-- /tableau -->
 
 2007 Cible PAP 2006
@@ -6919,14 +6919,14 @@ EVOLUTION DES EMPLOIS
 |  | Prévu › Nombre | Prévu › Coût moyen | Réalisé › Nombre | Réalisé › Coût moyen |
 | --- | --- | --- | --- | --- |
 | SORTIES | 167 |  | 126 |  |
-| + magistrats de l’ordre judiciaire | 40 | 63.550 | 40 | 73.416 |
-| + personnels d’encadrement | 89 | 58.897 | 53 | 55.635 |
+| magistrats de l’ordre judiciaire | 40 | 63.550 | 40 | 73.416 |
+| personnels d’encadrement | 89 | 58.897 | 53 | 55.635 |
 | B métiers du greffe, de l’insertion et de l’éducatif | 2 | 28.376 | 6 | 28.190 |
 | B administratifs et techniques | 15 | 29.506 | 11 | 29.632 |
 | C administratifs et techniques | 21 | 21.988 | 16 | 22.114 |
 | ENTREES | 187 |  | 175 |  |
-| + magistrats de l’ordre judiciaire | 45 | 61.393 | 39 | 59.759 |
-| + personnels d’encadrement | 104 | 46.319 | 80 | 51.425 |
+| magistrats de l’ordre judiciaire | 45 | 61.393 | 39 | 59.759 |
+| personnels d’encadrement | 104 | 46.319 | 80 | 51.425 |
 | B métiers du greffe, de l’insertion et de l’éducatif | 2 | 27.411 | 11 | 26.119 |
 | B administratifs et techniques | 15 | 25.171 | 14 | 27.988 |
 | C administratifs et techniques | 21 | 21.314 | 31 | 21.939 |
@@ -7321,11 +7321,11 @@ Les crédits relatifs à l’action 04 du programme “Conduite et pilotage de l
 | Dépense 2006 | CP |
 | --- | --- |
 | politique immobilière et logistique | 34 760 648 |
-| + politique informatique | 28 456 048 |
-| + politique de formation | 525 750 |
-| + action sociale | 20 866 310 |
+| politique informatique | 28 456 048 |
+| politique de formation | 525 750 |
+| action sociale | 20 866 310 |
 | action en faveur des personnels handicapés | 578 123 |
-| + réparations civiles | 7 444 528 |
+| réparations civiles | 7 444 528 |
 | Total | 92 631 407 |
 <!-- /tableau -->
 

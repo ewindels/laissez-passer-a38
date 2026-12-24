@@ -1478,10 +1478,10 @@ INDICATEUR 2.2 : Contribution de la péréquation verticale à la réduction des
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | % de communes dont le potentiel |  |  |  |  |  |  |  |  |  |
 | financier par habitant cesse d’être |  |  |  | 10,1 |  |  |  |  |  |
-| + inférieur à 75 % de la moyenne de la strate après intervention de la péréquation verticale | % | so | Progression |  | 10,1 | 9,9 | 9,3 | 9,5 | 9,7 |
+| inférieur à 75 % de la moyenne de la strate après intervention de la péréquation verticale | % | so | Progression |  | 10,1 | 9,9 | 9,3 | 9,5 | 9,7 |
 | Nombre de départements dont le pfi/hab. cesse d’être |  |  |  |  |  |  |  |  |  |
-| inférieur à 90 % de la | Nombr |  |  |  |  | 6 |  |  |  |
-| + moyenne nationale après intervention de la péréquation verticale | e | so | Progression | 5 | 6 |  | 6 | 6 | 6 |
+| inférieur à 90 % de la moyenne nationale après intervention de la péréquation verticale | Nombr e |  |  |  |  | 6 |  |  |  |
+| + |  | so | Progression | 5 | 6 |  | 6 | 6 | 6 |
 | Nombre de départements dont le pfi/hab. cesse d’être inférieur à 90 % de la moyenne nationale après intervention de la péréquation horizontale | Nombr e | so | Progression | 6 | 9 | 7 | 10 | 8 | 8 |
 | Nombre de départements dont le pfi/hab. cesse d’être inférieur à 90 % de la moyenne nationale après intervention de la péréquation horizontale et verticale | Nombr e | so | Progression | 12 | 13 | 12 | 14 | 14 | 14 |
 <!-- /tableau -->

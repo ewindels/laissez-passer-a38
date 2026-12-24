@@ -11423,9 +11423,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | CEA - Commissariat à l'énergie atomique et aux énergies alternatives | 0 | 16 083 | 2 138 | 0 | 0 | 0 |
 | + | 0 | 16 389 | 2 156 | 0 | 0 | 0 |
 | + | 0 | 16 334 | 2 226 | 0 | 0 | 0 |
-| CIRAD - Centre de coopération internationale en recherche agronomique pour le | 0 | 1 629 | 73 | 0 | 0 | 5 |
+| CIRAD - Centre de coopération internationale en recherche agronomique pour le développement | 0 | 1 629 | 73 | 0 | 0 | 5 |
 | + | 0 | 1 779 | 65 | 0 | 0 | 0 |
-| + développement | 0 | 1 625 | 75 | 41 | 0 | 0 |
+| + | 0 | 1 625 | 75 | 41 | 0 | 0 |
 | CNRS - Centre national de la recherche scientifique | 0 | 24 791 | 7 755 | 0 | 0 | 0 |
 | + | 0 | 28 597 | 7 865 | 0 | 269 | 0 |
 | + | 0 | 24 700 | 8 021 | 0 | 0 | 0 |

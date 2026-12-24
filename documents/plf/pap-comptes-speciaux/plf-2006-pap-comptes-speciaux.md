@@ -284,10 +284,10 @@ Récapitulation des recettes, crédits et soldes
 
 | Désignation des comptes | Évaluation des recettes › LFI 2005 | Évaluation des recettes › PLF 2006 | Évaluation des crédits › LFI 2005 PLF 2006 Autorisations d’engagement Crédits de paiement |  | Solde › LFI 2005 | Solde › PLF 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Cinéma, audiovisuel et expression |  |  | 513.393.500 | 519.281.000 |  |  |
-| + radiophonique locale | 513.393.500 | 519.281.000 | 513.393.500 | 519.281.000 | 0 | 0 |
-| Contrôle et sanction automatisés des |  |  |  | 140.000.000 |  |  |
-| + infractions au code de la route |  | 140.000.000 |  | 140.000.000 |  | 0 |
+| Cinéma, audiovisuel et expression radiophonique locale |  |  | 513.393.500 | 519.281.000 |  |  |
+| + | 513.393.500 | 519.281.000 | 513.393.500 | 519.281.000 | 0 | 0 |
+| Contrôle et sanction automatisés des infractions au code de la route |  |  |  | 140.000.000 |  |  |
+| + |  | 140.000.000 |  | 140.000.000 |  | 0 |
 | Développement agricole et rural |  |  |  | 135.460.000 |  |  |
 | + |  | 135.460.000 |  | 110.900.000 |  | \+24.560.000 |
 | Gestion du patrimoine immobilier de l’État |  |  |  | 400.000.000 |  |  |
@@ -5566,16 +5566,16 @@ Récapitulation des recettes, crédits et soldes
 | --- | --- | --- | --- | --- | --- | --- |
 | Accords monétaires internationaux |  |  |  | 0 |  |  |
 | + |  |  |  | 0 |  | 0 |
-| Avances à divers services de l’État ou |  |  |  | 13.600.000.000 |  |  |
-| + organismes gérant des services publics |  | 13.600.000.000 |  | 13.600.000.000 |  | 0 |
+| Avances à divers services de l’État ou organismes gérant des services publics |  |  |  | 13.600.000.000 |  |  |
+| + |  | 13.600.000.000 |  | 13.600.000.000 |  | 0 |
 | Avances à l’audiovisuel public |  |  | 2.641.820.000 | 2.720.540.000 |  |  |
 | + | 2.641.820.000 | 2.720.540.000 | 2.641.820.000 | 2.720.540.000 | 0 | 0 |
 | Avances aux collectivités territoriales |  |  | 63.907.800.000 | 70.116.800.000 |  |  |
 | + | 63.813.000.000 | 70.113.000.000 | 63.907.800.000 | 70.116.800.000 | -94.800.000 | -3.800.000 |
 | Prêts à des États étrangers |  |  | 808.660.000 | 1.088.660.000 |  |  |
 | + | 1.043.140.000 | 939.890.000 | 823.660.000 | 567.260.000 | \+219.480.000 | \+372.630.000 |
-| Prêts et avances à des particuliers ou à |  |  | 9.400.000 | 10.950.000 |  |  |
-| + des organismes privés | 22.500.000 | 19.150.000 | 9.400.000 | 10.950.000 | \+13.100.000 | \+8.200.000 |
+| Prêts et avances à des particuliers ou à des organismes privés |  |  | 9.400.000 | 10.950.000 |  |  |
+| + | 22.500.000 | 19.150.000 | 9.400.000 | 10.950.000 | \+13.100.000 | \+8.200.000 |
 | Totaux des autorisations d’engagement |  |  | 67.367.680.000 | 87.536.950.000 |  |  |
 | Totaux | 67.520.460.000 | 87.392.580.000 | 67.382.680.000 | 87.015.550.000 | \+137.780.000 | \+377.030.000 |
 | (+ : excédent ; - : charge) |  |  |  |  |  |  |

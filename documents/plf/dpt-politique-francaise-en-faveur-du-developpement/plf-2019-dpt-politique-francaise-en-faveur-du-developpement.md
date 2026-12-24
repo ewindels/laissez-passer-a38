@@ -2841,10 +2841,10 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Total | 712 | 738 | 718 | 696 | 650 | 646 | 671 |
 |  | Dons hors annulation |  |  |  |  |  |  |  |
-| › | Dont |  |  |  |  |  | 212 | 282 |
-| + | de dette (a) subvention (b) | 344 | 351 | 303 | 273 | 237 |  |  |
-| + Aide bilatérale | nets Prêts | 10 | 213 | 62 | 246 | 218 | 154 | 315 |
-| + | bruts | 93 | 269 | 145 | 356 | 337 | 265 | 417 |
+| › | Dont de dette (a) subvention (b) |  |  |  |  |  | 212 | 282 |
+| + |  | 344 | 351 | 303 | 273 | 237 |  |  |
+| › Aide bilatérale | nets Prêts | 10 | 213 | 62 | 246 | 218 | 154 | 315 |
+| › | bruts | 93 | 269 | 145 | 356 | 337 | 265 | 417 |
 | › | Annulations de dette et refinancements | 831 | 38 | 502 | 4 | 116 | 2 | 2 |
 | › | APD bilatérale totale nette | 1 553 | 988 | 1 283 | 946 | 982 | 802 | 987 |
 |  | APD bilatérale totale nette en % | 25 % | 16 % | 25 % | 19 % | 21 % | 16 % | 17 % |
@@ -2853,10 +2853,10 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 | Autres PRF : APD nette en millions d'euros |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
 |  | Total | 14 | 9 | 11 | 20 | 9 | 7 | 10 |
 |  | Dons hors annulation de |  |  |  |  |  |  |  |
-|  | Dont |  |  |  |  |  | 1 | 2 |
-| + | dette (a) subvention (b) | 5 | 2 | 3 | 2 | 3 |  |  |
-| + Aide bilatérale | nets Prêts | 56 | 66 | 114 | 73 | 59 | 36 | 25 |
-| + | bruts | 66 | 81 | 135 | 96 | 84 | 72 | 61 |
+|  | Dont dette (a) subvention (b) |  |  |  |  |  | 1 | 2 |
+| + |  | 5 | 2 | 3 | 2 | 3 |  |  |
+| Aide bilatérale | nets Prêts | 56 | 66 | 114 | 73 | 59 | 36 | 25 |
+|  | bruts | 66 | 81 | 135 | 96 | 84 | 72 | 61 |
 |  | Annulations de dette et refinancements | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
 |  | APD bilatérale totale nette | 70 | 75 | 126 | 94 | 69 | 44 | 34 |
 |  | APD bilatérale totale nette en % | 1 % | 1 % | 2 % | 2 % | 1 % | 1 % | 1 % |
@@ -2865,10 +2865,10 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 | PRITI : APD nette en millions d'euros |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
 |  | Total | 602 | 572 | 725 | 771 | 702 | 729 | 760 |
 |  | Dons hors annulation |  |  |  |  |  |  |  |
-| › | Dont |  |  |  |  |  | 51 | 62 |
-| + | de dette (a) subvention (b) | 87 | 105 | 93 | 85 | 66 |  |  |
-| + Aide bilatérale | nets Prêts | 703 | 143 | 456 | 467 | 131 | 511 | 813 |
-| + | bruts | 1 032 | 710 | 958 | 1 113 | 840 | 1 295 | 1 687 |
+| › | Dont de dette (a) subvention (b) |  |  |  |  |  | 51 | 62 |
+| + |  | 87 | 105 | 93 | 85 | 66 |  |  |
+| › Aide bilatérale | nets Prêts | 703 | 143 | 456 | 467 | 131 | 511 | 813 |
+| › | bruts | 1 032 | 710 | 958 | 1 113 | 840 | 1 295 | 1 687 |
 | › | Annulations de dette et refinancements | 63 | 1 102 | 19 | 16 | 9 | 4 | 0 |
 | › | APD bilatérale totale nette | 1 368 | 1 818 | 1 200 | 1 255 | 842 | 1 244 | 1 574 |
 |  | APD bilatérale totale nette en % | 22 % | 29 % | 23 % | 26 % | 18 % | 24 % | 27 % |

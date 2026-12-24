@@ -701,11 +701,11 @@ En millions d'euros
 | --- | --- | --- | --- | --- |
 | Pour les jeunes | 2 729 | 2 786 | 59,5 | 2,1 |
 | Dont : Apprentissage | 1 859 | 1 887 | 40,3 | 1,5 |
-| + stages de formation | 601 | 606 | 13,0 | 0,9 |
-| + rémunération des stagiaires | 269 | 293 | 6,3 | 8,8 |
+| stages de formation | 601 | 606 | 13,0 | 0,9 |
+| rémunération des stagiaires | 269 | 293 | 6,3 | 8,8 |
 | Pour les demandeurs d'emploi | 1 121 | 1 185 | 25,3 | 5,7 |
 | Dont : stages de formation (y c. formations sanitaires et sociales) | 744 | 766 | 16,4 | 2,9 |
-| + rémunération des stagiaires | 377 | 419 | 9,0 | 11,2 |
+| rémunération des stagiaires | 377 | 419 | 9,0 | 11,2 |
 | Pour les actifs occupés du secteur privé | 406 | 412 | 8,8 | 1,5 |
 | Dont : stages de formation (y compris formations sanitaires et sociales), post-scolaires | 406 | 412 | 8,8 | 1,5 |
 | Investissement | 166 | 199 | 4,2 | 19,7 |
@@ -736,20 +736,20 @@ En millions d'euros
 | --- | --- | --- | --- | --- |
 | Pour les jeunes | 2 166 | 2 208 | 34,9 | 1,9 |
 | Dont : Apprentissage | 2 070 | 2 141 | 34,0 | 3,4 |
-| + professionnalisation (exonérations de cotisations, Pacte, primes à l'embauche) | 25 | 1 | 0,0 | -94,2 |
+| professionnalisation (exonérations de cotisations, Pacte, primes à l'embauche) | 25 | 1 | 0,0 | -94,2 |
 | Ecoles de la 2ème chance, EPIDe… | 71 | 66 | 0,9 | -7,0 |
 | Pour les demandeurs d'emploi | 841 | 626 | 9,9 | -25,6 |
 | Dont : subventions à l’Afpa et autres organismes de formation professionnelle des adultes programmes Compétences clés, actions | 164 | 90 | 1,4 | -45,0 |
-| + ciblées à destination des personnes placées sous main de justice, soldes des programmes | 67 | 66 | 1,1 | -1,6 |
+| ciblées à destination des personnes placées sous main de justice, soldes des programmes | 67 | 66 | 1,1 | -1,6 |
 | IRILL, APP |  |  |  |  |
 | frais d'accompagnement des contrats de sécurisation professionnelle, conventions de reclassement personnalisé, contrats de transition professionnelle (CSP/CRP/CTP) | 99 | 102 | 1,6 | 3,2 |
-| + autres dépenses de fonctionnement (VAE, professionnalisation des adultes) | 51 | 36 | 0,6 | -30,1 |
-| + contribution à la rémunération des stagiaires indemnisés au titre du régime d'assurance chômage (R2F, AFDEF, AFF) | 217 | 133 | 2,1 | -38,7 |
-| + rémunération des stagiaires de la formation professionnelle non indemnisés par l'assurance chômage | 243 | 199 | 3,2 | -17,9 |
+| autres dépenses de fonctionnement (VAE, professionnalisation des adultes) | 51 | 36 | 0,6 | -30,1 |
+| contribution à la rémunération des stagiaires indemnisés au titre du régime d'assurance chômage (R2F, AFDEF, AFF) | 217 | 133 | 2,1 | -38,7 |
+| rémunération des stagiaires de la formation professionnelle non indemnisés par l'assurance chômage | 243 | 199 | 3,2 | -17,9 |
 | Pour les actifs occupés du secteur privé | 1 034 | 1 145 | 18,2 | 10,7 |
 | Dont : subventions aux organismes de formation professionnelle des adultes (Cnam, Greta, Centre Inffo, Infa…), formation continue dans l'enseignement supérieur | 881 | 1 016 | 16,1 | 15,3 |
-| + politique contractuelle (EDEC, GPEC), Fonds national pour l'Emploi (conventions de formation) et crédits d'impôt pour la formation du chef d’entreprise | 118 | 122 | 1,9 | 3,6 |
-| + validation des acquis de l'expérience (VAE) | 35 | 6 | 0,1 | -82,2 |
+| politique contractuelle (EDEC, GPEC), Fonds national pour l'Emploi (conventions de formation) et crédits d'impôt pour la formation du chef d’entreprise | 118 | 122 | 1,9 | 3,6 |
+| validation des acquis de l'expérience (VAE) | 35 | 6 | 0,1 | -82,2 |
 | Investissement | 35 | 40 | 0,6 | 15,5 |
 | Total État sans secteur public | 4 076 | 4 019 | 63,7 | -1,4 |
 | Pour les agents du secteur public | 2 492 | 2 285 | 36,4 | -8,3 |
@@ -2040,15 +2040,15 @@ La formation statutaire des agents de l'État regroupe la formation obligatoire 
 | Tous ministères hors Enseignement |  |  |  |  |  |  |
 | › 2012 | 588 | 2,5 | 860 | 3,7 | 1 448 | 6,3 |
 | › 2013 | 715 | 3,1 | 814 | 3,6 | 1 529 | 6,7 |
-| + évolution 2012/2013 (en %)(2) | 21,7 |  | -5,4 |  | 5,6 |  |
+| › évolution 2012/2013 (en %)(2) | 21,7 |  | -5,4 |  | 5,6 |  |
 | Ministères de l'enseignement |  |  |  |  |  |  |
 | › 2012 | 183 | 0,5 | 1 247 | 3,7 | 1 430 | 3,7 |
 | › 2013 | 197 | 0,6 | 1 068 | 3,2 | 1 265 | 3,8 |
-| + évolution 2012/2013 (en %) | 7,7 |  | -14,3 |  | -11,5 |  |
+| › évolution 2012/2013 (en %) | 7,7 |  | -14,3 |  | -11,5 |  |
 | Tous ministères |  |  |  |  |  |  |
 | › 2012 | 771 | 1,4 | 2 107 | 3,7 | 2 878 | 5,1 |
 | › 2013 | 912 | 1,6 | 1 882 | 3,3 | 2 794 | 5,0 |
-| + évolution 2012/2013 (en %) | 18,4 |  | -10,7 |  | -2,9 |  |
+| › évolution 2012/2013 (en %) | 18,4 |  | -10,7 |  | -2,9 |  |
 <!-- /tableau -->
 
 Source : enquêtes annuelles Formation, DGAFP, département des études et des statistiques. Champ : Personnels civils des ministères, (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés. (1) Rapport des dépenses de formation sur la masse salariale. La masse salariale est issue des budgets d'exécution (source: direction du budget). (2) La hausse du nombre de jours de formation statutaire est attribuable essentiellement au ministère de l’Intérieur. Dans ce ministère la forte hausse du nombre de jours de formation (+65 %) résulte de l’augmentation du nombre de jours de formation statutaire dans la Police : augmentation des incorporations de gardiens de la paix et adjoints de sécurité dans les écoles de la Police.
@@ -3006,10 +3006,10 @@ CIF-CDI : catégorie socioprofessionnelle (CSP) selon le dispositif en 2014
 | Employés % | 16 473 58,35% | 774 | 834 h |
 | TAM et autres |  |  |  |
 | professions | 3 481 |  |  |
-| + intermédiaires |  | 811 | 858 h |
+| intermédiaires |  | 811 | 858 h |
 | % | 12,33% |  |  |
-| Ingénieurs et | 1 996 |  |  |
-| + cadres |  | 693 | 716 h |
+| Ingénieurs et cadres | 1 996 |  |  |
+| + |  | 693 | 716 h |
 | % | 7,07% |  |  |
 | Non répartis % | 32 0,11% | 713 | 722 h |
 <!-- /tableau -->
@@ -3124,16 +3124,16 @@ Hors ministères de l’enseignement (Éducation nationale et Enseignement supé
 | Enseignement |  |  |  |  |  |  |  |  |  |
 | › 2012 | 414,5 | 2 275,9 | 3,4 | 1 153,2 | 2 342,3 | 3,5 | 1 567,7 | 4 618,3 | 6,9 |
 | › 2013 | 433,5 | 2 752,4 | 4,2 | 1 118,3 | 2 135,5 | 3,2 | 1 551,7 | 4 887,9 | 7,4 |
-| + évolution 2012/2013 (en | 4,6 | 20,9 |  | -3,0 | -8,8 |  | -1,0 | 5,8 |  |
+| › évolution 2012/2013 (en | 4,6 | 20,9 |  | -3,0 | -8,8 |  | -1,0 | 5,8 |  |
 | › %)(4) |  |  |  |  |  |  |  |  |  |
 | Ministères de l'enseignement |  |  |  |  |  |  |  |  |  |
 | › 2012 | 186,0 | 1 011,9 | 1,0 | 1 363,0 | 3 761,3 | 3,7 | 1 549,0 | 4 773,3 | 4,7 |
 | › 2013 | 198,8 | 1 075,1 | 1,1 | 1 476,8 | 2 995,0 | 3,0 | 1 675,6 | 4 070,1 | 4,1 |
-| + évolution 2012/2013 (en %) | 6,9 | 6,2 |  | 8,3 | -20,4 |  | 8,2 | -14,7 |  |
+| › évolution 2012/2013 (en %) | 6,9 | 6,2 |  | 8,3 | -20,4 |  | 8,2 | -14,7 |  |
 | Tous ministères |  |  |  |  |  |  |  |  |  |
 | › 2012 | 600,4 | 3 287,9 | 2,0 | 2 516,2 | 6 103,7 | 3,6 | 3 116,6 | 9 391,5 | 5,6 |
 | › 2013 | 632,3 | 3 827,5 | 2,3 | 2 595,1 | 5 130,5 | 3,1 | 3 227,3 | 8 958,0 | 5,4 |
-| + évolution 2012/2013 (en %) | 5,3 | 16,4 |  | 3,1 | -15,9 |  | 3,6 | -4,6 |  |
+| › évolution 2012/2013 (en %) | 5,3 | 16,4 |  | 3,1 | -15,9 |  | 3,6 | -4,6 |  |
 <!-- /tableau -->
 
 Source : enquêtes annuelles Formation, DGAFP, département des études et des statistiques. Champ : personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés. (*) Les données sur la formation en 2012 ont été légèrement révisées suite à l’intégration de données estimées relatives à la formation des agents du ministère de la Santé, non disponibles pour cette année. (1) Un même agent est compté autant de fois qu'il a suivi de formations. (2) Nombre de jours-agents. (3) nombre de jours de formation par agent : indicateur calculé en rapportant le nombre de jours de formation aux effectifs en fonction. (4) La hausse du nombre de jours de formation statutaire est attribuable essentiellement au ministère de l’Intérieur. Dans ce ministère la forte hausse du nombre de jours de formation (+65 %) résulte de l’augmentation du nombre de jours de formation statutaire dans la Police : augmentation des incorporations de gardiens de la paix et adjoints de sécurité dans les écoles de la Police.
@@ -3259,17 +3259,17 @@ Sur la formation professionnelle des enseignants, en revanche, il n’a pas ét�
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Formation initiale/statutaire(1) |  |  |  |  |  |  |  |  |  |  |  |
 | › nombre de stagiaires (en milliers) | 72,1 | 67,7 | 61,7 | 56,2 | 54,7 | 48,5 | 43,6 |  |  | 186,0 | 198,8 |
-| + nombre de jours (en milliers) | 8 262,6 | 7 680,8 | 7 208,9 | 6 340,2 | 6 234,1 | 5 715,2 | 4 907,2 |  |  | 1 011,9 | 1 075,1 |
-| + nombre de jours par agent | 7,3 | 6,9 | 6,5 | 5,8 | 6,0 | 5,7 | 4,9 |  |  | 1,0 | 1,1 |
+| › nombre de jours (en milliers) | 8 262,6 | 7 680,8 | 7 208,9 | 6 340,2 | 6 234,1 | 5 715,2 | 4 907,2 |  |  | 1 011,9 | 1 075,1 |
+| › nombre de jours par agent | 7,3 | 6,9 | 6,5 | 5,8 | 6,0 | 5,7 | 4,9 |  |  | 1,0 | 1,1 |
 | Formation continue/professionnelle(1) |  |  |  |  |  |  |  |  |  |  |  |
 | › nombre de stagiaires (en milliers) | 1 028,3 | 1 048,7 | 1 063,5 | 1 011,9 | 1 034,6 | 1 199,0 | 1 203,0 |  | 1 269,0 | 1 363,0 | 1 476,8 |
-| + nombre de jours (en milliers) | 3 337,4 | 3 241,7 | 3 164,3 | 3 534,8 | 3 738,7 | 3 998,4 | 3 886,1 |  | 3 885,2 | 3 761,3 | 2 995,0 |
-| + nombre de jours par agent | 3,0 | 2,9 | 2,8 | 3,2 | 3,6 | 4,0 | 3,9 |  | 3,7 | 3,7 | 3,0 |
+| › nombre de jours (en milliers) | 3 337,4 | 3 241,7 | 3 164,3 | 3 534,8 | 3 738,7 | 3 998,4 | 3 886,1 |  | 3 885,2 | 3 761,3 | 2 995,0 |
+| › nombre de jours par agent | 3,0 | 2,9 | 2,8 | 3,2 | 3,6 | 4,0 | 3,9 |  | 3,7 | 3,7 | 3,0 |
 | Ensemble des formations |  |  |  |  |  |  |  |  |  |  |  |
 | › nombre de stagiaires (en milliers) | 1 100,4 | 1 116,4 | 1 125,2 | 1 068,0 | 1 089,3 | 1 247,4 | 1 246,5 |  |  | 1 549,0 | 1 675,6 |
-| + nombre de jours (en | 11 |  |  |  |  |  |  |  |  |  |  |
-| + milliers) | 600,0 | 10 922,5 | 10 373,2 | 9 875,0 | 9 972,8 | 9 713,6 | 8 793,2 |  |  | 4 773,3 | 4 070,1 |
-| + nombre de jours par agent | 10,3 | 9,8 | 9,3 | 9,0 | 9,6 | 9,7 | 8,8 |  |  | 4,7 | 4,1 |
+| › nombre de jours (en milliers) | 11 |  |  |  |  |  |  |  |  |  |  |
+| + | 600,0 | 10 922,5 | 10 373,2 | 9 875,0 | 9 972,8 | 9 713,6 | 8 793,2 |  |  | 4 773,3 | 4 070,1 |
+| › nombre de jours par agent | 10,3 | 9,8 | 9,3 | 9,0 | 9,6 | 9,7 | 8,8 |  |  | 4,7 | 4,1 |
 <!-- /tableau -->
 
 Source : enquêtes annuelles Formation, DGAFP, département des études et des statistiques. Champ: ministères de l'enseignement (hors EPA sous tutelle). (1) Les concepts de formation ne se recoupent pas entre 2004 et 2013 : initiale et continue avant 2008 ; statutaire et professionnelle à partir de 2008.
@@ -4528,19 +4528,19 @@ Certification Les prestations de certification, à l’issue d’un parcours de 
 | --- | --- | --- | --- |
 | FORMATION |  |  |  |
 | › certificat de compétence professionnelle | 15 257 | 14 851 | 2,7% |
-| + certificat de compétences spécialisées | 42 | 63 | -33,3% |
-| + titre professionnel | 52 939 | 53 223 | -0,5% |
+| › certificat de compétences spécialisées | 42 | 63 | -33,3% |
+| › titre professionnel | 52 939 | 53 223 | -0,5% |
 | VAE |  |  |  |
 | › Instruction des dossiers | 6 664 | 6 157 | 8,2% |
-| + service d'appui VAE | 3 815 | 3 498 | 9,1% |
-| + certificat de compétence professionnelle | 836 | 751 | 11,3% |
-| + certificat de compétences spécialisées | 0 | 0 | - |
+| › service d'appui VAE | 3 815 | 3 498 | 9,1% |
+| › certificat de compétence professionnelle | 836 | 751 | 11,3% |
+| › certificat de compétences spécialisées | 0 | 0 | - |
 | › titre professionnel | 3 432 | 3 406 | 0,8% |
 | TOTAL |  |  |  |
 | › Instruction des dossiers | 6 664 | 6 157 | 8,2% |
-| + service d'appui VAE | 3 815 | 3 498 | 9,1% |
-| + certificat de compétence professionnelle | 16 093 | 15 602 | 3,1% |
-| + certificat de compétences spécialisées | 42 | 63 | -33,3% |
+| › service d'appui VAE | 3 815 | 3 498 | 9,1% |
+| › certificat de compétence professionnelle | 16 093 | 15 602 | 3,1% |
+| › certificat de compétences spécialisées | 42 | 63 | -33,3% |
 | › titre professionnel | 56 371 | 56 629 | -0,5% |
 <!-- /tableau -->
 

@@ -2933,11 +2933,11 @@ Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) Taux d'emploi 6 mois après la sortie de formation des élèves de CAP ayant obtenu le diplôme | % | Sans objet | 27 | Sans objet | 28 | 29 | 30 |
-| + b) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de CAP n'ayant pas obtenu le diplôme | % | Sans objet | 15 | Sans objet | Sans objet | Sans objet | Sans objet |
-| + c) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | Sans objet | 39 | Sans objet | 41 | 43 | 45 |
-| + d) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel n'ayant pas obtenu le diplôme | % | Sans objet | 30 | Sans objet | Sans objet | Sans objet | Sans objet |
+| b) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de CAP n'ayant pas obtenu le diplôme | % | Sans objet | 15 | Sans objet | Sans objet | Sans objet | Sans objet |
+| c) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | Sans objet | 39 | Sans objet | 41 | 43 | 45 |
+| d) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel n'ayant pas obtenu le diplôme | % | Sans objet | 30 | Sans objet | Sans objet | Sans objet | Sans objet |
 | e) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | Sans objet | 56 | Sans objet | 57 | 58,5 | 60 |
-| + f) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de BTS n'ayant pas obtenu le diplôme | % | Sans objet | 49 | Sans objet | Sans objet | Sans objet | Sans objet |
+| f) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de BTS n'ayant pas obtenu le diplôme | % | Sans objet | 49 | Sans objet | Sans objet | Sans objet | Sans objet |
 <!-- /tableau -->
 
 <!-- p. 91 -->

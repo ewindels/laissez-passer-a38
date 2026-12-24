@@ -514,15 +514,15 @@ Tableau n° 9 : Les dépenses du programme 741
 | --- | --- | --- | --- | --- | --- |
 | Programme 741 - action 01 civils | 43 093 | 43 699 | 43 770 | 71 | 0,2% |
 | Dépenses de pensions | 42 404 | 43 066 | 43 016 | -50 | -0,1% |
-| Transferts de compensation démographique | 391 | 310 | 408 |  |  |
-| + (civils) |  |  |  | 98 | 24,0% |
+| Transferts de compensation démographique (civils) | 391 | 310 | 408 |  |  |
+| + |  |  |  | 98 | 24,0% |
 | Versement à la CNRACL (décentralisation) | 279 | 301 | 327 | 26 | 8,1% |
 | Affiliations rétroactives | 16 | 18 | 14 | -4 | -25,3% |
 | Autres dépenses | 3 | 4 | 5 | 0 | 2,4% |
 | Programme 741 - action 02 militaires | 9 924 | 9 987 | 9 971 | -15 | -0,2% |
 | Dépenses de pensions | 9 589 | 9 647 | 9 611 | -36 | -0,4% |
-| Transferts de compensation démographique |  | 130 | 132 |  |  |
-| + (militaires) | 114 |  |  | 2 | 1,5% |
+| Transferts de compensation démographique (militaires) |  | 130 | 132 |  |  |
+| + | 114 |  |  | 2 | 1,5% |
 | Affiliations rétroactives | 221 | 209 | 229 | 20 | 8,6% |
 | Autres dépenses | 0 | 1 | 0 | 0 | -669,2% |
 | Programme 741 - action 03 ATI | 139 | 139 | 139 | 0 | -0,1% |

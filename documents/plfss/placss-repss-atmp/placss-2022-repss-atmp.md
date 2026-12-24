@@ -828,13 +828,13 @@ Champ : Régime général Source : CNAM Tableau 5 ● Nombre d’accidents du tr
 | En milliers | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | industrie | 107 | 101 | 97 | 94 | 92 | 90 | 93 | 92 | 77 | 84 |
-| + construction | 102 | 95 | 91 | 86 | 82 | 81 | 83 | 82 | 72 | 84 |
-| + commerce, transports, hébergement-restauration | 206 | 201 | 201 | 203 | 203 | 204 | 209 | 209 | 170 | 186 |
-| + info-com, finance, assurance, immobilier | 12 | 11 | 12 | 12 | 12 | 12 | 13 | 13 | 10 | 10 |
+| construction | 102 | 95 | 91 | 86 | 82 | 81 | 83 | 82 | 72 | 84 |
+| commerce, transports, hébergement-restauration | 206 | 201 | 201 | 203 | 203 | 204 | 209 | 209 | 170 | 186 |
+| info-com, finance, assurance, immobilier | 12 | 11 | 12 | 12 | 12 | 12 | 13 | 13 | 10 | 10 |
 | activités scientitiques et techniques, services administratifs et soutien | 84 | 78 | 80 | 81 | 86 | 94 | 101 | 101 | 78 | 92 |
-| + administration publique, enseignement, santé humaine et action sociale | 105 | 108 | 116 | 123 | 126 | 127 | 129 | 132 | 114 | 126 |
-| + autres activités de services | 22 | 22 | 22 | 23 | 23 | 23 | 23 | 23 | 17 | 20 |
-| + total (1) | 642 | 619 | 622 | 625 | 627 | 633 | 652 | 656 | 540 | 605 |
+| administration publique, enseignement, santé humaine et action sociale | 105 | 108 | 116 | 123 | 126 | 127 | 129 | 132 | 114 | 126 |
+| autres activités de services | 22 | 22 | 22 | 23 | 23 | 23 | 23 | 23 | 17 | 20 |
+| total (1) | 642 | 619 | 622 | 625 | 627 | 633 | 652 | 656 | 540 | 605 |
 <!-- /tableau -->
 
 Champ : Régime général Source : CNAM - statistiques nationales AT-MP, SNTRP, hors sections FSNE at catégories particulières

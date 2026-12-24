@@ -365,10 +365,10 @@ Evaluation du montant des dépenses fiscales à méthodes constantes (méthodes 
 | --- | --- | --- | --- |
 | PLF 2013 | 70,9 | 70,8 |  |
 | PLF 2014 | 72,2 | 72,0 | 70,2 |
-| + changements de méthode | 1,0 | 1,4 | 1,3 |
+| changements de méthode | 1,0 | 1,4 | 1,3 |
 | Evaluation PLF 2014 à méthode constante | 71,2 | 70,7 | 68,9 |
 | PLF 2015 |  | 72,1 | 72,4 |
-| + changements de méthode |  | 0,3 | 0,4 |
+| changements de méthode |  | 0,3 | 0,4 |
 | Evaluation PLF 2015 à méthode constante |  | 70,9 | 70,7 |
 <!-- /tableau -->
 

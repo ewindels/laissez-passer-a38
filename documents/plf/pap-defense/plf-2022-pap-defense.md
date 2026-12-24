@@ -1999,10 +1999,10 @@ SYNTHÈSE PAR OS ET PAR TITRE (EN M€)
 | TBF1n › OS | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dissuasion | 208,50 | - | - | - | 208,50 | 205,00 | - | - | - | 205,00 |
-| Fonctionnement |  |  |  |  |  |  |  |  |  | 291,60 |
-| + et activités spécifiques | 280,06 | - | 5,12 | 6,42 | 291,60 | 280,06 | - | 5,12 | 6,42 |  |
-| Prospective et |  |  |  |  |  |  |  |  |  | 831,06 |
-| + préparation de l'avenir | 933,24 | - | 6,48 | - | 939,72 | 824,58 | - | 6,48 | - |  |
+| Fonctionnement et activités spécifiques |  |  |  |  |  |  |  |  |  | 291,60 |
+| + | 280,06 | - | 5,12 | 6,42 | 291,60 | 280,06 | - | 5,12 | 6,42 |  |
+| Prospective et préparation de l'avenir |  |  |  |  |  |  |  |  |  | 831,06 |
+| + | 933,24 | - | 6,48 | - | 939,72 | 824,58 | - | 6,48 | - |  |
 | Total | 1 421,79 | - | 11,60 | 6,42 | 1 439,81 | 1 309,64 | - | 11,60 | 6,42 | 1 327,66 |
 <!-- /tableau -->
 
@@ -2144,11 +2144,11 @@ SYNTHÈSE PAR OS ET PAR TITRE (EN M€)
 | TBF1n › OS | AE › Titre3 | AE › Titre5 | AE › Titre6 | AE › Titre7 | AE › Total | CP › Titre3 | CP › Titre5 | CP › Titre6 | CP › Titre7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activités |  |  |  |  |  |  |  |  |  | 1,48 |
-| + opérationnelles | 1,48 | - | - | - | 1,48 | 1,48 | - | - | - |  |
-| Fonctionnement |  |  |  |  |  |  |  |  |  | 38,33 |
-| + et activités spécifiques | 3,23 | - | 35,10 | - | 38,33 | 3,23 | - | 35,10 | - |  |
-| Prospective et |  |  |  |  |  |  |  |  |  | 1,50 |
-| + préparation de l'avenir | - | - | 1,50 | - | 1,50 | - | - | 1,50 | - |  |
+| opérationnelles | 1,48 | - | - | - | 1,48 | 1,48 | - | - | - |  |
+| Fonctionnement et activités spécifiques |  |  |  |  |  |  |  |  |  | 38,33 |
+| + | 3,23 | - | 35,10 | - | 38,33 | 3,23 | - | 35,10 | - |  |
+| Prospective et préparation de l'avenir |  |  |  |  |  |  |  |  |  | 1,50 |
+| + | - | - | 1,50 | - | 1,50 | - | - | 1,50 | - |  |
 | Total | 4,71 | - | 36,60 | - | 41,31 | 4,71 | - | 36,60 | - | 41,31 |
 <!-- /tableau -->
 

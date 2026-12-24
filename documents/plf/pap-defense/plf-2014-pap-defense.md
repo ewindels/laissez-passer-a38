@@ -12587,9 +12587,9 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 
 | OS | Engagements › Eng restant à payer à fin 2012 | Engagements › Eng 2013 | Engagements › Eng 2014 | Paiements › 2013 | Paiements › 2014 | Paiements › 2015 | Paiements › 2016 | Paiements › >2016 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonctionneme nt et activités | 63,03 |  |  | 47,33 | 11,87 | 2,88 | 0,96 |  | 63,03 |
+| Fonctionneme nt et activités spécifiques | 63,03 |  |  | 47,33 | 11,87 | 2,88 | 0,96 |  | 63,03 |
 | + |  | 326,01 |  |  |  |  |  |  | 326,01 |
-| + spécifiques |  |  |  | 299,85 | 25,55 | 0,60 |  |  |  |
+| + |  |  |  | 299,85 | 25,55 | 0,60 |  |  |  |
 | + |  |  | 319,20 |  | 281,78 | 37,42 |  |  | 319,20 |
 |  | 120,88 |  |  | 56,77 | 34,38 | 20,62 | 9,11 |  | 120,88 |
 | Dissuasion |  | 74,80 |  | 19,27 | 27,59 | 20,13 | 6,77 | 1,04 | 74,80 |
@@ -13906,7 +13906,7 @@ Opérations stratégiques AE (M€) CP (M€)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonctionne ment et activités | 1 258,65 |  |  | 137,75 | 25,19 | 44,84 | 106,12 | 944,75 | 1258,65 |
 | + |  | 261,17 |  | 217,68 | 42,44 | 1,05 |  |  | 261,17 |
-| + spécifiques |  |  | 357,41 |  | 240,33 | 117,08 |  |  | 357,41 |
+| spécifiques |  |  | 357,41 |  | 240,33 | 117,08 |  |  | 357,41 |
 | + | 0,06 |  |  | 0,06 |  |  |  |  | 0,06 |
 | Dissuasion |  | 3.99 |  | 3,93 | 0.06 |  |  |  | 3,99 |
 | + |  |  | 3,99 |  | 3,93 | 0,06 |  |  | 3,99 |
@@ -16731,7 +16731,7 @@ Les ressources destinées à couvrir les besoins de l’OB « Nucléaire » prov
 | Niveau | Opérations | Engagements › Eng restant à payer à fin 2012 | Engagements › Eng 2013 | Engagements › Eng 2014 | Paiements › 2013 | Paiements › 2014 | Paiements › 2015 | Paiements › 2016 | Paiements › >2016 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Dissuasion : transmissions | 184,07 |  |  | 109,86 | 33,78 | 9,22 | 13,87 | 17,34 | 184,07 |
-| + | stratégiques |  | 420,36 |  | 52,34 | 110,49 | 66,57 | 42,69 | 148,27 | 420,36 |
+|  | stratégiques |  | 420,36 |  | 52,34 | 110,49 | 66,57 | 42,69 | 148,27 | 420,36 |
 | + |  |  |  | 177,53 |  | 44,99 | 83,21 | 35,75 | 13,58 | 177,53 |
 | + |  | 21,15 |  |  | 19,57 | 1,12 | 0,46 | 0,00 | 0,00 | 21,15 |
 | › OB | Nucléaire |  | 43,51 |  | 35,82 | 7,52 | 0,14 | 0,03 | 0,00 | 43,51 |
@@ -21936,7 +21936,7 @@ Opérations stratégiques Engagements (M€) Paiements (M€)
 | + |  |  | 10,41 |  | 5,14 | 3,54 | 1,73 | 0,00 | 10,41 |
 | Environnement des programmes | 134,39 |  |  | 85,51 | 42,83 | 5,74 | 0,31 | 0,00 | 134,39 |
 | + |  | 127,56 |  | 29,09 | 52,08 | 37,52 | 8,44 | 0,44 | 127,56 |
-| + d'armement |  |  | 139,95 |  | 30,26 | 64,24 | 36,58 | 8,87 | 139,95 |
+| d'armement |  |  | 139,95 |  | 30,26 | 64,24 | 36,58 | 8,87 | 139,95 |
 | + | 113,33 |  |  | 57,18 | 32,59 | 21,67 | 1,74 | 0,15 | 113,33 |
 | Fonctionnement et activités spécifiques |  | 108,37 |  | 68,35 | 26,64 | 9,13 | 3,54 | 0,70 | 108,37 |
 | + |  |  | 102,77 |  | 58,37 | 30,03 | 10,13 | 4,25 | 102,77 |

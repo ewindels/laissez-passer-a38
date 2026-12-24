@@ -17093,10 +17093,10 @@ SOUS-ACTION 3 « IMMOBILIER DE L’ADMINISTRATION CENTRALE ET DES SERVICES RATT
 | Énergie et fluides | 2 732 500 | 6 601 850 |
 | Exploitation et maintenance des bâtiments | 3 200 000 | 3 200 000 |
 | Total dépenses de fonctionnement | 32 602 159 | 42 284 629 |
-| Loyers marchands et charges locatives- |  | 39 076 264 |
-| + investissement | 0 |  |
-| Investissements immobiliers de l’administration |  | 11 824 407 |
-| + centrale- investissement | 66 319 023 |  |
+| Loyers marchands et charges locatives-investissement |  | 39 076 264 |
+| + | 0 |  |
+| Investissements immobiliers de l’administration centrale- investissement |  | 11 824 407 |
+| + | 66 319 023 |  |
 | Total dépenses d’investissement | 66 319 023 | 50 900 671 |
 | Total | 98 921 182 | 93 185 300 |
 <!-- /tableau -->

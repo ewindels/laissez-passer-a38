@@ -3809,13 +3809,13 @@ Ces crédits ont permis de faciliter les déplacements de 120 436 ressortissants
 | Guyane | 1 119 | 622 | 1 726 | 3 467 |
 | Martinique | 2 594 | 1 796 | 26 879 | 31 269 |
 | La Réunion | 3 037 | 2 217 | 42 283 | 47 537 |
-| Mayotte | 4 644 | 565 | 3 876 | 9 085 |
-| + sous-total DOM | 13 390 | 7 029 | 93 294 | 113 713 |
+| Mayotte sous-total DOM | 4 644 | 565 | 3 876 | 9 085 |
+| + | 13 390 | 7 029 | 93 294 | 113 713 |
 | Polynésie Française | 409 | 129 | 670 | 1 208 |
 | Nouvelle-Calédonie | 987 | 256 | 3 277 | 4 520 |
 | Wallis-et-Futuna | 343 | 50 | 409 | 802 |
 | Saint Pierre-et-Miquelon | 146 | 5 | 42 | 193 |
-| + sous-total COM | 1 885 | 440 | 4 398 | 6 723 |
+| sous-total COM | 1 885 | 440 | 4 398 | 6 723 |
 | TOTAL nombre de bénéficiaires | 15 275 | 7 469 | 97 692 | 120 436 |
 <!-- /tableau -->
 

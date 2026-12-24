@@ -1223,11 +1223,11 @@ Répartition des groupements de communes à fiscalité propre par taille démogr
 | En nombre de groupements comportant(a) : | Métropoles | CU | CA | CC › FPU FA | CC › FPU FA | EPCI à FP › Total dont FPU | EPCI à FP › Total dont FPU |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | moins de 5 000 habitants |  |  |  | 4 | 3 | 7 | 4 |
-| + de 5 000 à 15 000 habitants |  |  |  | 252 | 91 | 343 | 252 |
-| + de 15 000 à 30 000 habitants |  |  | 2 | 366 | 51 | 419 | 368 |
-| + de 30 000 à 50 000 habitants |  |  | 16 | 168 | 11 | 195 | 184 |
+| de 5 000 à 15 000 habitants |  |  |  | 252 | 91 | 343 | 252 |
+| de 15 000 à 30 000 habitants |  |  | 2 | 366 | 51 | 419 | 368 |
+| de 30 000 à 50 000 habitants |  |  | 16 | 168 | 11 | 195 | 184 |
 | de 50 000 à 100 000 habitants |  | 2 | 115 | 37 | 1 | 155 | 154 |
-| + de 100 000 à 300 000 habitants | 4 | 9 | 92 | 3 |  | 108 | 108 |
+| de 100 000 à 300 000 habitants | 4 | 9 | 92 | 3 |  | 108 | 108 |
 | 300 000 habitants et plus | 17 | 3 | 5 |  |  | 25 | 25 |
 | Total | 21 | 14 | 230 | 830 | 157 | 1 252 | 1 095 |
 | Nombre total de communes regroupées | 911 | 659 | 7 608 | 21 213 | 4 422 | 34 871(b) 30 449(b) |  |
@@ -4284,7 +4284,7 @@ Les transferts financiers de l’État aux collectivités locales (autorisations
 | --- | --- | --- | --- | --- | --- |
 | Total des transferts financiers de l’État aux collectivités territoriales | 106 244 | 105 833 | 105 905 | 104 711 | 108 255 |
 | I - Concours de l’État en faveur des collectivités territoriales (hors crédits DGCL) | 53 080 | 55 315 | 54 805 | 54 685 | 54 737 |
-| + a) Prélèvements sur recettes de l’État Dotations et subventions de fonctionnement (voir détails fiche 6.3) Compensations d’exonérations et de dégrèvements législatifs (voir détails fiche 6.3) Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) Dotation départementale d’équipement des collèges (DDEC) Dotation régionale d’équipement scolaire (DRES) Dotation globale de construction et d’équipement scolaire (DGCES) Fonds de compensation des nuisances aéroportuaires b) Mission « Relations avec les collectivités territoriales » (hors crédits DGCL) Dotation d’équipement des territoires ruraux (DETR) Dotation de soutien à l’investissement des communes et de leurs groupements (DSIL) Dotation politique de la ville (DPV, ex-DDU) Dotation globale d’équipement des départements (DGE-DSID) Dotation générale de décentralisation (DGD) Dotations Outre-mer Dotation de compensation régions frais de gestion TH (prévue en LFI 2020) Dotations de compensation de la réduction des taxes additionnelles de CFE et TFPB Autres c) Taxe sur la valeur ajoutée (TVA) transférée aux régions (ex-DGF) d) Fonds de sauvegarde des départements (art 16 et 208 LFI 2020) | 43 226 | 45 546 27 639 8 324 6 656 326 661 3 7 4 401 1 046 570 150 212 1 758 148 293 19 206 5 090 278 | 45 049 | 45 232 28 115 8 320 7 654 326 661 3 7 3 902 1 046 420 150 212 1 619 151 0 0 304 5 270 281 | 44 824 |
+| a) Prélèvements sur recettes de l’État Dotations et subventions de fonctionnement (voir détails fiche 6.3) Compensations d’exonérations et de dégrèvements législatifs (voir détails fiche 6.3) Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) Dotation départementale d’équipement des collèges (DDEC) Dotation régionale d’équipement scolaire (DRES) Dotation globale de construction et d’équipement scolaire (DGCES) Fonds de compensation des nuisances aéroportuaires b) Mission « Relations avec les collectivités territoriales » (hors crédits DGCL) Dotation d’équipement des territoires ruraux (DETR) Dotation de soutien à l’investissement des communes et de leurs groupements (DSIL) Dotation politique de la ville (DPV, ex-DDU) Dotation globale d’équipement des départements (DGE-DSID) Dotation générale de décentralisation (DGD) Dotations Outre-mer Dotation de compensation régions frais de gestion TH (prévue en LFI 2020) Dotations de compensation de la réduction des taxes additionnelles de CFE et TFPB Autres c) Taxe sur la valeur ajoutée (TVA) transférée aux régions (ex-DGF) d) Fonds de sauvegarde des départements (art 16 et 208 LFI 2020) | 43 226 | 45 546 27 639 8 324 6 656 326 661 3 7 4 401 1 046 570 150 212 1 758 148 293 19 206 5 090 278 | 45 049 | 45 232 28 115 8 320 7 654 326 661 3 7 3 902 1 046 420 150 212 1 619 151 0 0 304 5 270 281 | 44 824 |
 | + | 27 621 |  | 27 966 |  | 28 186 |
 | + | 8 108 |  | 8 486 |  | 7 597 |
 |  | 6 500 |  | 7 104 |  | 7 867 |
@@ -4335,7 +4335,7 @@ Les transferts financiers exécutés (autorisations d’engagement en millions d
 | --- | --- | --- | --- | --- | --- | --- |
 | Total des transferts financiers de l’État aux collectivités territoriales | 106 676 | 105 097 | 104 473 | 100,4 % | 99,3 % | 98,6 % |
 | I - Concours de l’État en faveur des collectivités territoriales (hors crédits DGCL) | 52 488 | 53 801 | 54 581 | 98,9 % | 97,3 % | 99,6 % |
-| + a) Prélèvements sur recettes Dotations et subventions de fonctionnement (voir composition fiche 6.3) Compensations d’exonérations et de dégrèvements législatifs (voir composition fiche 6.3) Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) Dotation départementale d’équipement des collèges (DDEC) Dotation régionale d’équipement scolaire (DRES) Dotation globale de construction et d’équipement scolaire (DGCES) Fonds de compensation des nuisances aéroportuaires PSR de soutien aux collectivités locales pendant la crise économique et sanitaire b) Mission Relations avec les collectivités territoriales (hors crédits DGCL) Dotation d’équipement des territoires ruraux (DETR) Dotation de soutien à l’investissement des communes et de leurs groupements (DSIL) Dotation politique de la ville (DPV, ex-DDU) Dotation globale d’équipement des départements (DGE-DSID) Dotation générale de décentralisation (DGD) Dotations Outre-mer Mesures exceptionnelles (masques, DSIL exceptionnelle) Autres (y compris fonds départements, absent des LFI, et les fonds au titre des calamités) c) Taxe sur la valeur ajoutée (TVA) transférée aux régions | 42 928 | 43 932 27 651 8 604 6 707 326 661 3 7 -31 4 477 936 507 141 200 1 758 148 -9 796 5 113 | 45 200 | 99,3 % 99,0 % 102,2 % 99,3 % 100,6 % 100,0 % 100,0 % 100,0 % - 94,0 % 89,2 % 90,8 % 94,7 % 94,4 % 97,9 % 100,0 % - 158,6 % 100,0 % | 96,5 % | 100,3 % 100,0 % 104,3 % 103,9 % 99,9 % 100,0 % 111,1 % 102,9 % - 96,2 % 90,3 % 82,6 % 93,1 % 91,8 % 107,3 % 100,1 % - 128,4 % 96,2 % |
+| a) Prélèvements sur recettes Dotations et subventions de fonctionnement (voir composition fiche 6.3) Compensations d’exonérations et de dégrèvements législatifs (voir composition fiche 6.3) Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) Dotation départementale d’équipement des collèges (DDEC) Dotation régionale d’équipement scolaire (DRES) Dotation globale de construction et d’équipement scolaire (DGCES) Fonds de compensation des nuisances aéroportuaires PSR de soutien aux collectivités locales pendant la crise économique et sanitaire b) Mission Relations avec les collectivités territoriales (hors crédits DGCL) Dotation d’équipement des territoires ruraux (DETR) Dotation de soutien à l’investissement des communes et de leurs groupements (DSIL) Dotation politique de la ville (DPV, ex-DDU) Dotation globale d’équipement des départements (DGE-DSID) Dotation générale de décentralisation (DGD) Dotations Outre-mer Mesures exceptionnelles (masques, DSIL exceptionnelle) Autres (y compris fonds départements, absent des LFI, et les fonds au titre des calamités) c) Taxe sur la valeur ajoutée (TVA) transférée aux régions | 42 928 | 43 932 27 651 8 604 6 707 326 661 3 7 -31 4 477 936 507 141 200 1 758 148 -9 796 5 113 | 45 200 | 99,3 % 99,0 % 102,2 % 99,3 % 100,6 % 100,0 % 100,0 % 100,0 % - 94,0 % 89,2 % 90,8 % 94,7 % 94,4 % 97,9 % 100,0 % - 158,6 % 100,0 % | 96,5 % | 100,3 % 100,0 % 104,3 % 103,9 % 99,9 % 100,0 % 111,1 % 102,9 % - 96,2 % 90,3 % 82,6 % 93,1 % 91,8 % 107,3 % 100,1 % - 128,4 % 96,2 % |
 | + | 27 354 |  | 27 968 |  | 100,0 % |  |
 | + | 8 283 |  | 8 854 |  | 103,4 % |  |
 |  | 6 456 |  | 7 382 |  | 100,8 % |  |
@@ -4669,12 +4669,12 @@ Maires 22,8 21,8 28,9 26,8 26,3 23,0 19,9
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | d’une commune de moins de 500 habitants | 23,4 | 30,7 | 28,9 | 27,5 | 25,7 | 22,9 | 20,6 |
-| + de 500 à 1 000 habitants | 22,2 | 24,2 | 29,2 | 26,6 | 26,3 | 21,1 | 18,8 |
-| + de 1 000 à 3 500 habitants | 23,3 | 19,6 | 27,1 | 28,9 | 28,3 | 25,1 | 19,6 |
-| + de 3 500 à 10 000 habitants | 21,2 | 10,1 | 25,6 | 20,7 | 27,9 | 23,8 | 18,3 |
+| de 500 à 1 000 habitants | 22,2 | 24,2 | 29,2 | 26,6 | 26,3 | 21,1 | 18,8 |
+| de 1 000 à 3 500 habitants | 23,3 | 19,6 | 27,1 | 28,9 | 28,3 | 25,1 | 19,6 |
+| de 3 500 à 10 000 habitants | 21,2 | 10,1 | 25,6 | 20,7 | 27,9 | 23,8 | 18,3 |
 | de 10 000 à 30 000 habitants | 16,7 | 1,5 | 18,9 | 20,5 | 17,8 | 19,3 | 16,6 |
-| + de 30 000 à 100 000 habitants | 17,2 | 11,5 | 23,1 | 24,2 | 18,7 | 18,4 | 12,2 |
-| + de 100 000 habitants ou plus | 22,5 | – | 22,2 | 14,3 | 25,0 | 50,0 | 22,2 |
+| de 30 000 à 100 000 habitants | 17,2 | 11,5 | 23,1 | 24,2 | 18,7 | 18,4 | 12,2 |
+| de 100 000 habitants ou plus | 22,5 | – | 22,2 | 14,3 | 25,0 | 50,0 | 22,2 |
 <!-- /tableau -->
 
 (a) Âge au 1er juillet.
@@ -5693,19 +5693,19 @@ Effectifs par âge selon le statut et la catégorie hiérarchique, au 31 décemb
 |  | Moins de 25 ans | De 25 à 29 ans | De 30 à 39 ans | De 40 à 49 ans | De 50 à 54 ans | De 55 à 59 ans | De 60 ans et plus | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonctionnaires | 13,8 | 49,7 | 233,8 | 391,8 | 273,9 | 276,3 | 180,6 | 1 420,0 |
-| + catégorie A | 0,3 | 3,7 | 26,9 | 60,2 | 36,3 | 29,5 | 23,0 | 179,9 |
-| dont A+ | 0,0 | 0,1 | 0,6 | 1,3 | 1,3 | 1,4 | 1,7 | 6,3 |
-| + catégorie B | 0,6 | 4,6 | 30,5 | 65,5 | 43,2 | 39,5 | 25,9 | 209,7 |
-| + catégorie C | 12,9 | 41,4 | 176,3 | 265,9 | 194,2 | 207,2 | 131,6 | 1 029,5 |
+| catégorie A | 0,3 | 3,7 | 26,9 | 60,2 | 36,3 | 29,5 | 23,0 | 179,9 |
+| dont A+ catégorie B | 0,0 | 0,1 | 0,6 | 1,3 | 1,3 | 1,4 | 1,7 | 6,3 |
+| + | 0,6 | 4,6 | 30,5 | 65,5 | 43,2 | 39,5 | 25,9 | 209,7 |
+| catégorie C | 12,9 | 41,4 | 176,3 | 265,9 | 194,2 | 207,2 | 131,6 | 1 029,5 |
 | dont C1 | 10,4 | 32,7 | 100,1 | 92,6 | 52,5 | 46,6 | 23,1 | 358,0 |
-| + catégorie indéterminée | 0,0 | 0,0 | 0,1 | 0,2 | 0,2 | 0,1 | 0,2 | 0,9 |
+| catégorie indéterminée | 0,0 | 0,0 | 0,1 | 0,2 | 0,2 | 0,1 | 0,2 | 0,9 |
 | Contractuels | 87,6 | 71,0 | 131,9 | 120,8 | 55,5 | 47,7 | 41,5 | 556,0 |
-| + catégorie A | 4,1 | 14,2 | 27,2 | 20,9 | 8,2 | 5,9 | 5,5 | 86,1 |
-| dont A+ | 0,0 | 0,2 | 1,1 | 0,9 | 0,6 | 0,6 | 1,5 | 4,8 |
-| + catégorie B | 14,6 | 16,5 | 27,0 | 21,0 | 8,5 | 6,1 | 4,4 | 98,1 |
-| + catégorie C | 58,8 | 36,6 | 71,5 | 72,7 | 35,6 | 32,8 | 26,4 | 334,4 |
+| catégorie A | 4,1 | 14,2 | 27,2 | 20,9 | 8,2 | 5,9 | 5,5 | 86,1 |
+| dont A+ catégorie B | 0,0 | 0,2 | 1,1 | 0,9 | 0,6 | 0,6 | 1,5 | 4,8 |
+| + | 14,6 | 16,5 | 27,0 | 21,0 | 8,5 | 6,1 | 4,4 | 98,1 |
+| catégorie C | 58,8 | 36,6 | 71,5 | 72,7 | 35,6 | 32,8 | 26,4 | 334,4 |
 | dont C1 | 50,0 | 30,8 | 59,0 | 58,8 | 28,6 | 25,9 | 19,9 | 272,9 |
-| + catégorie indéterminée | 10,2 | 3,6 | 6,2 | 6,2 | 3,2 | 2,9 | 5,1 | 37,4 |
+| catégorie indéterminée | 10,2 | 3,6 | 6,2 | 6,2 | 3,2 | 2,9 | 5,1 | 37,4 |
 | Autres statuts(a) | 16,5 | 3,6 | 4,4 | 9,8 | 8,6 | 9,8 | 9,9 | 62,7 |
 | Bénéficiaires de contrats aidés | 3,1 | 2,0 | 4,4 | 4,3 | 2,6 | 2,8 | 2,1 | 21,2 |
 | Total | 121,1 | 126,3 | 374,5 | 526,7 | 340,6 | 336,6 | 234,1 | 2 059,9 |

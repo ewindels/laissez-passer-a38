@@ -1511,12 +1511,12 @@ DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | autres dépenses |  |  |  |  | 267 | 267 |  |  | 267 | 267 |
-| + gestion des actifs |  |  |  |  | 9 398 | 9 398 |  |  | 9 398 | 9 398 |
-| + pilotage des activités | 10 974 | 10 974 | 2 450 | 2 450 |  |  | 819 | 1 015 | 14 243 | 14 439 |
-| + prestation chauffage espèces |  |  |  |  | 70 317 | 70 317 |  |  | 70 317 | 70 317 |
+| gestion des actifs |  |  |  |  | 9 398 | 9 398 |  |  | 9 398 | 9 398 |
+| pilotage des activités | 10 974 | 10 974 | 2 450 | 2 450 |  |  | 819 | 1 015 | 14 243 | 14 439 |
+| prestation chauffage espèces |  |  |  |  | 70 317 | 70 317 |  |  | 70 317 | 70 317 |
 | prestation logement espèces |  |  |  |  | 76 881 | 76 881 |  |  | 76 881 | 76 881 |
-| + prestation logement nature |  |  |  |  | 127 299 | 127 299 |  |  | 127 299 | 127 299 |
-| + prestations de préretraite |  |  |  |  | 52 969 | 52 969 |  |  | 52 969 | 52 969 |
+| prestation logement nature |  |  |  |  | 127 299 | 127 299 |  |  | 127 299 | 127 299 |
+| prestations de préretraite |  |  |  |  | 52 969 | 52 969 |  |  | 52 969 | 52 969 |
 | Total | 10 974 | 10 974 | 2 450 | 2 450 | 337 131 | 337 131 | 819 | 1 015 | 351 374 | 351 570 |
 <!-- /tableau -->
 
@@ -13156,7 +13156,7 @@ DÉTAIL DES FINANCEMENTS ÉTAT EXÉCUTÉS (2015-2017)
 | ›› |  | ANSP - Agence Nationale de Santé Publique | 145 051 000 | 145 051 000 |  |  |  |  |
 | ›› |  | EHESP - Ecole des hautes études en santé publique | 7 456 000 | 7 456 000 | 1 759 000 | 1 759 000 |  |  |
 | ›› |  | INCa - Institut National du Cancer | 41 061 000 | 41 061 000 |  |  |  |  |
-| + Sécurités | P176 | (Rmn-GP) - Réunion des musées nationaux - Grand Palais | 0 | 0 | 700 000 | 700 000 |  |  |
+| ›› Sécurités | P176 | (Rmn-GP) - Réunion des musées nationaux - Grand Palais | 0 | 0 | 700 000 | 700 000 |  |  |
 | ›› |  | ENSPolice - Ecole nationale supérieure de la police | 21 023 000 | 21 023 000 | 0 | 0 |  |  |
 | ›› |  | INPS - Institut national de police scientifique | 8 815 000 | 8 815 000 | 0 | 0 |  |  |
 | ›› Solidarité, insertion et égalité des chances | P124 | ARS - Agences régionales de santé | 552 890 000 | 552 890 000 |  |  |  |  |

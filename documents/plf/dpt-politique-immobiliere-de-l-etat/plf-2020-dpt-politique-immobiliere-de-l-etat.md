@@ -4725,69 +4725,69 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 <!-- tableau id=p100-t148 pages=100 -->
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 150 - Formations |  | 211556000000 |  |
-| + supérieures et | Université de Limoges |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211557000000 |  |
-| + supérieures et | Université de Limoges |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Limoges |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Limoges |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213158000000 |  |
-| + supérieures et | Université de Limoges |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université de Limoges |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Limoges |  | 1 982 264,58 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Limoges |  | 9 904 909,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Limoges |  | 70 134,21 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Limoges |  | 16 922,09 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211160000000 |  |
-| + supérieures et | Université de Picardie Jules Verne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211260000000 |  |
-| + supérieures et | Université de Picardie Jules Verne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211556000000 |  |
-| + supérieures et | Université de Picardie Jules Verne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Picardie Jules Verne |  | 38 894 056,16 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université de Picardie Jules Verne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Picardie Jules Verne |  | 3 279 873,08 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Picardie Jules Verne |  | 8 105 354,12 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Picardie Jules Verne |  | 3 688 767,92 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Picardie Jules Verne |  | 11 234 152,12 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211270000000 |  |
-| + supérieures et | Université dAngers |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université dAngers |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Limoges | 211556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Limoges | 211557000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Limoges | 213156000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Limoges | 213157000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Limoges | 213158000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Limoges | 213556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Limoges | 213557000000 |  |
+| + |  |  | 1 982 264,58 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Limoges | 231300000000 |  |
+| + |  |  | 9 904 909,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Limoges | 231500000000 |  |
+| + |  |  | 70 134,21 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Limoges | 231800000000 |  |
+| + |  |  | 16 922,09 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Picardie Jules Verne | 211160000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Picardie Jules Verne | 211260000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Picardie Jules Verne | 211556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Picardie Jules Verne | 213156000000 |  |
+| + |  |  | 38 894 056,16 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Picardie Jules Verne | 213556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Picardie Jules Verne | 213557000000 |  |
+| + |  |  | 3 279 873,08 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Picardie Jules Verne | 231300000000 |  |
+| + |  |  | 8 105 354,12 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Picardie Jules Verne | 231500000000 |  |
+| + |  |  | 3 688 767,92 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Picardie Jules Verne | 231800000000 |  |
+| + |  |  | 11 234 152,12 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAngers | 211270000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAngers | 213156000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
 | 150 - Formations supérieures et recherche universitaire | Université dAngers | 213157000000 000 | 97 357,99 |
 <!-- /tableau -->
 
@@ -4885,30 +4885,30 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 <!-- tableau id=p101-t148 pages=101 -->
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 150 - Formations |  | 213158000000 |  |
-| + supérieures et | Université dAngers |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213518000000 |  |
-| + supérieures et | Université dAngers |  | 18 320,03 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université dAngers |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université dAngers |  | 364 817,97 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université dAngers |  | 51 954,11 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université dAngers |  | 5 081 910,56 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université dAngers |  | 640,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université dAngers |  | 1 396 445,22 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAngers | 213158000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAngers | 213518000000 |  |
+| + |  |  | 18 320,03 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAngers | 213556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAngers | 213557000000 |  |
+| + |  |  | 364 817,97 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAngers | 213558000000 |  |
+| + |  |  | 51 954,11 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAngers | 231300000000 |  |
+| + |  |  | 5 081 910,56 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAngers | 231500000000 |  |
+| + |  |  | 640,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAngers | 231800000000 |  |
+| + |  |  | 1 396 445,22 |
+| + |  | 000 |  |
 | 150 - Formations supérieures et recherche universitaire | Université de Besançon | 21158 | 0,00 |
 | 150 - Formations supérieures et recherche universitaire | Université de Besançon | 2131801 | 504 702,15 |
 | 150 - Formations supérieures et recherche universitaire | Université de Besançon | 2131802 | 15 771,02 |
@@ -5027,45 +5027,45 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 | 150 - Formations supérieures et recherche universitaire | Université de Besançon | 231358 | 58 141,69 |
 | 150 - Formations supérieures et recherche universitaire | Université de Besançon | 2315 | 3 357 448,69 |
 | 150 - Formations supérieures et recherche universitaire | Université de Besançon | 2318 | 96 900,00 |
-| 150 - Formations |  | 211160000000 |  |
-| + supérieures et | Université de Bretagne occidentale |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Bretagne occidentale |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Bretagne occidentale |  | 3 408 748,05 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Bretagne occidentale |  | 3 466 690,46 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université de Bretagne occidentale |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Bretagne occidentale |  | 8 979 802,18 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Bretagne occidentale |  | 979 754,97 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Bretagne occidentale |  | 138 819,62 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211170000000 |  |
-| + supérieures et | Université de Caen |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211556000000 |  |
-| + supérieures et | Université de Caen |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211557000000 |  |
-| + supérieures et | Université de Caen |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Caen |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Caen |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Bretagne occidentale | 211160000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Bretagne occidentale | 213156000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Bretagne occidentale | 213157000000 |  |
+| + |  |  | 3 408 748,05 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Bretagne occidentale | 213557000000 |  |
+| + |  |  | 3 466 690,46 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Bretagne occidentale | 213558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Bretagne occidentale | 231300000000 |  |
+| + |  |  | 8 979 802,18 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Bretagne occidentale | 231500000000 |  |
+| + |  |  | 979 754,97 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Bretagne occidentale | 231800000000 |  |
+| + |  |  | 138 819,62 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Caen | 211170000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Caen | 211556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Caen | 211557000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Caen | 213156000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Caen | 213157000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
 | 150 - Formations supérieures et recherche universitaire | Université de Caen | 213557000000 000 | 6 119 158,45 |
 <!-- /tableau -->
 
@@ -5163,69 +5163,69 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 <!-- tableau id=p103-t148 pages=103 -->
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Caen |  | 4 722 084,83 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Caen |  | 93 365,46 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211160000000 |  |
-| + supérieures et | Université de Nantes |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211557000000 |  |
-| + supérieures et | Université de Nantes |  | 503 400,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213117000000 |  |
-| + supérieures et | Université de Nantes |  | 36 000,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Nantes |  | 8 738 357,36 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Nantes |  | 465 637,56 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université de Nantes |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Nantes |  | 4 533 677,83 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université de Nantes |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231200000000 |  |
-| + supérieures et | Université de Nantes |  | 651 311,66 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Nantes |  | 35 761 060,27 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Nantes |  | 33 920,77 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Nantes |  | 1 264 998,31 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211260000000 |  |
-| + supérieures et | Université dOrléans |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211556000000 |  |
-| + supérieures et | Université dOrléans |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211557000000 |  |
-| + supérieures et | Université dOrléans |  | 3 431,88 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université dOrléans |  | 3 235,92 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213517000000 |  |
-| + supérieures et | Université dOrléans |  | 8 684,10 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université dOrléans |  | 804 135,71 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231200000000 |  |
-| + supérieures et | Université dOrléans |  | 3 581,90 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Caen | 231300000000 |  |
+| + |  |  | 4 722 084,83 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Caen | 231800000000 |  |
+| + |  |  | 93 365,46 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Nantes | 211160000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Nantes | 211557000000 |  |
+| + |  |  | 503 400,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Nantes | 213117000000 |  |
+| + |  |  | 36 000,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Nantes | 213156000000 |  |
+| + |  |  | 8 738 357,36 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Nantes | 213157000000 |  |
+| + |  |  | 465 637,56 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Nantes | 213556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Nantes | 213557000000 |  |
+| + |  |  | 4 533 677,83 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Nantes | 213558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Nantes | 231200000000 |  |
+| + |  |  | 651 311,66 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Nantes | 231300000000 |  |
+| + |  |  | 35 761 060,27 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Nantes | 231500000000 |  |
+| + |  |  | 33 920,77 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Nantes | 231800000000 |  |
+| + |  |  | 1 264 998,31 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dOrléans | 211260000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dOrléans | 211556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dOrléans | 211557000000 |  |
+| + |  |  | 3 431,88 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dOrléans | 213156000000 |  |
+| + |  |  | 3 235,92 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dOrléans | 213517000000 |  |
+| + |  |  | 8 684,10 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dOrléans | 213557000000 |  |
+| + |  |  | 804 135,71 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dOrléans | 231200000000 |  |
+| + |  |  | 3 581,90 |
+| + |  | 000 |  |
 | 150 - Formations supérieures et recherche universitaire | Université dOrléans | 231300000000 000 | 846 746,83 |
 <!-- /tableau -->
 
@@ -5323,69 +5323,69 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 <!-- tableau id=p104-t148 pages=104 -->
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université dOrléans |  | 1 257,89 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université dOrléans |  | 44 003,94 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211556000000 |  |
-| + supérieures et | Université de Paris V |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Paris V |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Paris V |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Paris V |  | 7 808 331,41 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université de Paris V |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Paris V |  | 76 642 153,73 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Paris V |  | 12 000,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211260000000 |  |
-| + supérieures et | Université de Reims |  | 46 492 021,74 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211270000000 |  |
-| + supérieures et | Université de Reims |  | 1 425 584,30 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Reims |  | 162 042 240,40 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Reims |  | 7 833 207,16 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université de Reims |  | 15 567,45 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Reims |  | 13 640 951,14 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université de Reims |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231200000000 |  |
-| + supérieures et | Université de Reims |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Reims |  | 9 168 322,32 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Reims |  | 37,48 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Reims |  | 5 399 895,29 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211516000000 |  |
-| + supérieures et | Université de Rouen |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dOrléans | 231500000000 |  |
+| + |  |  | 1 257,89 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dOrléans | 231800000000 |  |
+| + |  |  | 44 003,94 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Paris V | 211556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Paris V | 213156000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Paris V | 213157000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Paris V | 213557000000 |  |
+| + |  |  | 7 808 331,41 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Paris V | 213558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Paris V | 231300000000 |  |
+| + |  |  | 76 642 153,73 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Paris V | 231500000000 |  |
+| + |  |  | 12 000,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Reims | 211260000000 |  |
+| + |  |  | 46 492 021,74 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Reims | 211270000000 |  |
+| + |  |  | 1 425 584,30 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Reims | 213156000000 |  |
+| + |  |  | 162 042 240,40 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Reims | 213157000000 |  |
+| + |  |  | 7 833 207,16 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Reims | 213556000000 |  |
+| + |  |  | 15 567,45 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Reims | 213557000000 |  |
+| + |  |  | 13 640 951,14 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Reims | 213558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Reims | 231200000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Reims | 231300000000 |  |
+| + |  |  | 9 168 322,32 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Reims | 231500000000 |  |
+| + |  |  | 37,48 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Reims | 231800000000 |  |
+| + |  |  | 5 399 895,29 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rouen | 211516000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
 | 150 - Formations supérieures et recherche universitaire | Université de Rouen | 213116000000 000 | 0,00 |
 <!-- /tableau -->
 
@@ -5483,69 +5483,69 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 <!-- tableau id=p105-t148 pages=105 -->
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 150 - Formations |  | 213117000000 |  |
-| + supérieures et | Université de Rouen |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Rouen |  | 54 489,79 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Rouen |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213517000000 |  |
-| + supérieures et | Université de Rouen |  | 1 418,43 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213518000000 |  |
-| + supérieures et | Université de Rouen |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Rouen |  | 20 422 703,83 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université de Rouen |  | 6 288,18 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213580000000 |  |
-| + supérieures et | Université de Rouen |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231200000000 |  |
-| + supérieures et | Université de Rouen |  | 232 051,98 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Rouen |  | 41 522 159,83 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Rouen |  | 26 870,46 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Rouen |  | 1 454,32 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211556000000 |  |
-| + supérieures et | Université de Saint-Etienne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Saint-Etienne |  | 1 524 621,30 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Saint-Etienne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université de Saint-Etienne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Saint-Etienne |  | 86 328,76 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231200000000 |  |
-| + supérieures et | Université de Saint-Etienne |  | 20 040,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Saint-Etienne |  | 13 246 488,15 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Saint-Etienne |  | 1 197 912,42 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Saint-Etienne |  | 302 706,80 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rouen | 213117000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rouen | 213156000000 |  |
+| + |  |  | 54 489,79 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rouen | 213157000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rouen | 213517000000 |  |
+| + |  |  | 1 418,43 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rouen | 213518000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rouen | 213557000000 |  |
+| + |  |  | 20 422 703,83 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rouen | 213558000000 |  |
+| + |  |  | 6 288,18 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rouen | 213580000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rouen | 231200000000 |  |
+| + |  |  | 232 051,98 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rouen | 231300000000 |  |
+| + |  |  | 41 522 159,83 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rouen | 231500000000 |  |
+| + |  |  | 26 870,46 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rouen | 231800000000 |  |
+| + |  |  | 1 454,32 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Saint-Etienne | 211556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Saint-Etienne | 213156000000 |  |
+| + |  |  | 1 524 621,30 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Saint-Etienne | 213157000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Saint-Etienne | 213556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Saint-Etienne | 213557000000 |  |
+| + |  |  | 86 328,76 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Saint-Etienne | 231200000000 |  |
+| + |  |  | 20 040,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Saint-Etienne | 231300000000 |  |
+| + |  |  | 13 246 488,15 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Saint-Etienne | 231500000000 |  |
+| + |  |  | 1 197 912,42 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Saint-Etienne | 231800000000 |  |
+| + |  |  | 302 706,80 |
+| + |  | 000 |  |
 | 150 - Formations supérieures et recherche universitaire | Université de Tours | 211260000000 000 | 0,00 |
 <!-- /tableau -->
 
@@ -5643,69 +5643,69 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 <!-- tableau id=p106-t148 pages=106 -->
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Tours |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Tours |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213158000000 |  |
-| + supérieures et | Université de Tours |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Tours |  | 2 931 127,24 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université de Tours |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231200000000 |  |
-| + supérieures et | Université de Tours |  | 1 444,24 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Tours |  | 13 283 536,20 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Tours |  | 8 595 838,28 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Tours |  | 350 131,38 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211160000000 |  |
-| + supérieures et | Université de Dijon |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211260000000 |  |
-| + supérieures et | Université de Dijon |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211556000000 |  |
-| + supérieures et | Université de Dijon |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211557000000 |  |
-| + supérieures et | Université de Dijon |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211558000000 |  |
-| + supérieures et | Université de Dijon |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Dijon |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Dijon |  | 3 009 114,15 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213158000000 |  |
-| + supérieures et | Université de Dijon |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Dijon |  | 3 436 945,59 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université de Dijon |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Dijon |  | 15 817 707,02 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Dijon |  | 551 978,20 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Tours | 213156000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Tours | 213157000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Tours | 213158000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Tours | 213557000000 |  |
+| + |  |  | 2 931 127,24 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Tours | 213558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Tours | 231200000000 |  |
+| + |  |  | 1 444,24 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Tours | 231300000000 |  |
+| + |  |  | 13 283 536,20 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Tours | 231500000000 |  |
+| + |  |  | 8 595 838,28 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Tours | 231800000000 |  |
+| + |  |  | 350 131,38 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Dijon | 211160000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Dijon | 211260000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Dijon | 211556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Dijon | 211557000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Dijon | 211558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Dijon | 213156000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Dijon | 213157000000 |  |
+| + |  |  | 3 009 114,15 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Dijon | 213158000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Dijon | 213557000000 |  |
+| + |  |  | 3 436 945,59 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Dijon | 213558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Dijon | 231300000000 |  |
+| + |  |  | 15 817 707,02 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Dijon | 231500000000 |  |
+| + |  |  | 551 978,20 |
+| + |  | 000 |  |
 | 150 - Formations supérieures et recherche universitaire | Université de Dijon | 231800000000 000 | 27 565,56 |
 <!-- /tableau -->
 
@@ -5803,69 +5803,69 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 <!-- tableau id=p107-t148 pages=107 -->
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 150 - Formations |  | 211556000000 |  |
-| + supérieures et | Université Claude Bernard Lyon I |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211558000000 |  |
-| + supérieures et | Université Claude Bernard Lyon I |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université Claude Bernard Lyon I |  | 185 752,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213158000000 |  |
-| + supérieures et | Université Claude Bernard Lyon I |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213517000000 |  |
-| + supérieures et | Université Claude Bernard Lyon I |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université Claude Bernard Lyon I |  | 3 642 691,69 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université Claude Bernard Lyon I |  | 691 241,97 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213580000000 |  |
-| + supérieures et | Université Claude Bernard Lyon I |  | 10 673 629,62 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université Claude Bernard Lyon I |  | 73 567 563,38 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université Claude Bernard Lyon I |  | 6 897 800,61 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université Claude Bernard Lyon I |  | 373 849,55 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211556000000 |  |
-| + supérieures et | Université Paris Nanterre (Paris X) |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211557000000 |  |
-| + supérieures et | Université Paris Nanterre (Paris X) |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université Paris Nanterre (Paris X) |  | 17 270 916,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université Paris Nanterre (Paris X) |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université Paris Nanterre (Paris X) |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université Paris Nanterre (Paris X) |  | 6 725 701,88 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université Paris Nanterre (Paris X) |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213580000000 |  |
-| + supérieures et | Université Paris Nanterre (Paris X) |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université Paris Nanterre (Paris X) |  | 2 982 710,36 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211160000000 |  |
-| + supérieures et | Université de Rennes I |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Claude Bernard Lyon I | 211556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Claude Bernard Lyon I | 211558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Claude Bernard Lyon I | 213156000000 |  |
+| + |  |  | 185 752,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Claude Bernard Lyon I | 213158000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Claude Bernard Lyon I | 213517000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Claude Bernard Lyon I | 213557000000 |  |
+| + |  |  | 3 642 691,69 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Claude Bernard Lyon I | 213558000000 |  |
+| + |  |  | 691 241,97 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Claude Bernard Lyon I | 213580000000 |  |
+| + |  |  | 10 673 629,62 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Claude Bernard Lyon I | 231300000000 |  |
+| + |  |  | 73 567 563,38 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Claude Bernard Lyon I | 231500000000 |  |
+| + |  |  | 6 897 800,61 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Claude Bernard Lyon I | 231800000000 |  |
+| + |  |  | 373 849,55 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Paris Nanterre (Paris X) | 211556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Paris Nanterre (Paris X) | 211557000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Paris Nanterre (Paris X) | 213156000000 |  |
+| + |  |  | 17 270 916,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Paris Nanterre (Paris X) | 213157000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Paris Nanterre (Paris X) | 213556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Paris Nanterre (Paris X) | 213557000000 |  |
+| + |  |  | 6 725 701,88 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Paris Nanterre (Paris X) | 213558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Paris Nanterre (Paris X) | 213580000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Paris Nanterre (Paris X) | 231300000000 |  |
+| + |  |  | 2 982 710,36 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 211160000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
 | 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 211170000000 000 | 0,00 |
 <!-- /tableau -->
 
@@ -5963,69 +5963,69 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 <!-- tableau id=p108-t148 pages=108 -->
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 150 - Formations |  | 211260000000 |  |
-| + supérieures et | Université de Rennes I |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211270000000 |  |
-| + supérieures et | Université de Rennes I |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211557000000 |  |
-| + supérieures et | Université de Rennes I |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Rennes I |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Rennes I |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213517000000 |  |
-| + supérieures et | Université de Rennes I |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Rennes I |  | 3 127 995,14 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université de Rennes I |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213580000000 |  |
-| + supérieures et | Université de Rennes I |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Rennes I |  | 2 257 833,13 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Rennes I |  | 415 076,10 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Rennes I |  | 21 274,32 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211160000000 |  |
-| + supérieures et | Université de Toulouse II le Mirail |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211170000000 |  |
-| + supérieures et | Université de Toulouse II le Mirail |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Toulouse II le Mirail |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Toulouse II le Mirail |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université de Toulouse II le Mirail |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Toulouse II le Mirail |  | 1 122 738,12 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Toulouse II le Mirail |  | 12 095,04 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Toulouse II le Mirail |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211260000000 |  |
-| + supérieures et | Université de Lyon II |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 211260000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 211270000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 211557000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 213156000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 213157000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 213517000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 213557000000 |  |
+| + |  |  | 3 127 995,14 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 213558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 213580000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 231300000000 |  |
+| + |  |  | 2 257 833,13 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 231500000000 |  |
+| + |  |  | 415 076,10 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Rennes I | 231800000000 |  |
+| + |  |  | 21 274,32 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Toulouse II le Mirail | 211160000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Toulouse II le Mirail | 211170000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Toulouse II le Mirail | 213156000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Toulouse II le Mirail | 213157000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Toulouse II le Mirail | 213556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Toulouse II le Mirail | 213557000000 |  |
+| + |  |  | 1 122 738,12 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Toulouse II le Mirail | 231300000000 |  |
+| + |  |  | 12 095,04 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Toulouse II le Mirail | 231800000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lyon II | 211260000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
 | 150 - Formations supérieures et recherche universitaire | Université de Lyon II | 211270000000 000 | 0,00 |
 <!-- /tableau -->
 
@@ -6123,24 +6123,24 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 <!-- tableau id=p109-t148 pages=109 -->
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Lyon II |  | 47 837 785,85 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213517000000 |  |
-| + supérieures et | Université de Lyon II |  | 35 970,99 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Lyon II |  | 3 174 427,29 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213580000000 |  |
-| + supérieures et | Université de Lyon II |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Lyon II |  | 3 003 205,79 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Lyon II |  | 138 109,54 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lyon II | 213157000000 |  |
+| + |  |  | 47 837 785,85 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lyon II | 213517000000 |  |
+| + |  |  | 35 970,99 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lyon II | 213557000000 |  |
+| + |  |  | 3 174 427,29 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lyon II | 213580000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lyon II | 231300000000 |  |
+| + |  |  | 3 003 205,79 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lyon II | 231800000000 |  |
+| + |  |  | 138 109,54 |
+| + |  | 000 |  |
 | 231 - Vie étudiante | Centre régional des œuvres universitaires et scolaires de Versailles | 21116 | 0,00 |
 | 231 - Vie étudiante | Centre régional des œuvres universitaires et scolaires de Versailles | 211556 | 1 140,00 |
 | 231 - Vie étudiante | Centre régional des œuvres universitaires et scolaires de Versailles | 213156 | 360 767,35 |
@@ -6743,39 +6743,39 @@ ECOLOGIE 56 001,16
 | 203 - Infrastructures et services de transports | Voies navigables de France | 23138000 | 248 554 849,62 |
 | 203 - Infrastructures et services de transports | Voies navigables de France | 23150000 | 485 701,78 |
 | 203 - Infrastructures et services de transports | Voies navigables de France | 23180000 | 2 272 268,57 |
-| 150 - Formations |  | 211170000000 |  |
-| + supérieures et | Université de Cergy-Pontoise |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211556000000 |  |
-| + supérieures et | Université de Cergy-Pontoise |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Cergy-Pontoise |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Cergy-Pontoise |  | 11 723,82 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213180000000 |  |
-| + supérieures et | Université de Cergy-Pontoise |  | 115,65 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université de Cergy-Pontoise |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Cergy-Pontoise |  | 6 842 047,04 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213580000000 |  |
-| + supérieures et | Université de Cergy-Pontoise |  | 98 495,24 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Cergy-Pontoise |  | 9 676 974,61 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Cergy-Pontoise |  | 478 334,76 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Cergy-Pontoise |  | 571 999,91 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Cergy-Pontoise | 211170000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Cergy-Pontoise | 211556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Cergy-Pontoise | 213156000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Cergy-Pontoise | 213157000000 |  |
+| + |  |  | 11 723,82 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Cergy-Pontoise | 213180000000 |  |
+| + |  |  | 115,65 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Cergy-Pontoise | 213556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Cergy-Pontoise | 213557000000 |  |
+| + |  |  | 6 842 047,04 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Cergy-Pontoise | 213580000000 |  |
+| + |  |  | 98 495,24 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Cergy-Pontoise | 231300000000 |  |
+| + |  |  | 9 676 974,61 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Cergy-Pontoise | 231500000000 |  |
+| + |  |  | 478 334,76 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Cergy-Pontoise | 231800000000 |  |
+| + |  |  | 571 999,91 |
+| + |  | 000 |  |
 | 175 - Patrimoines | Etablissement public du musée du Louvre | 211556 | 0,00 |
 | 175 - Patrimoines | Etablissement public du musée du Louvre | 213156 | 0,00 |
 | 175 - Patrimoines | Etablissement public du musée du Louvre | 2135561 | 0,00 |
@@ -7422,54 +7422,54 @@ FINANCES
 | 302 – Facilitation et sécurisation des échanges | Masse des douanes | 2314 | 0,00 |
 | 302 – Facilitation et sécurisation des échanges | Masse des douanes | 23141 | 3 470 925,32 |
 | 302 – Facilitation et sécurisation des échanges | Masse des douanes | 2318 | 81 571,88 |
-| 150 - Formations |  | 211170000000 |  |
-| + supérieures et | Université de Strasbourg |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211556000000 |  |
-| + supérieures et | Université de Strasbourg |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213116000000 |  |
-| + supérieures et | Université de Strasbourg |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213117000000 |  |
-| + supérieures et | Université de Strasbourg |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Strasbourg |  | 424 568 514,14 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Strasbourg |  | 15 537 308,13 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213158000000 |  |
-| + supérieures et | Université de Strasbourg |  | 70 430,28 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213180000000 |  |
-| + supérieures et | Université de Strasbourg |  | 9 792,64 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213517000000 |  |
-| + supérieures et | Université de Strasbourg |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213518000000 |  |
-| + supérieures et | Université de Strasbourg |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université de Strasbourg |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Strasbourg |  | 36 508 976,07 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université de Strasbourg |  | 364 422,89 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213580000000 |  |
-| + supérieures et | Université de Strasbourg |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231200000000 |  |
-| + supérieures et | Université de Strasbourg |  | 86 067,80 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Strasbourg |  | 124 540 258,57 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 211170000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 211556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 213116000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 213117000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 213156000000 |  |
+| + |  |  | 424 568 514,14 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 213157000000 |  |
+| + |  |  | 15 537 308,13 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 213158000000 |  |
+| + |  |  | 70 430,28 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 213180000000 |  |
+| + |  |  | 9 792,64 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 213517000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 213518000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 213556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 213557000000 |  |
+| + |  |  | 36 508 976,07 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 213558000000 |  |
+| + |  |  | 364 422,89 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 213580000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 231200000000 |  |
+| + |  |  | 86 067,80 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 231300000000 |  |
+| + |  |  | 124 540 258,57 |
+| + |  | 000 |  |
 | 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 231400000000 000 | 275 378,87 |
 <!-- /tableau -->
 
@@ -7567,12 +7567,12 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 <!-- tableau id=p121-t148 pages=121 -->
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Strasbourg |  | 131 769,83 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Strasbourg |  | 12 676 249,92 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 231500000000 |  |
+| + |  |  | 131 769,83 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Strasbourg | 231800000000 |  |
+| + |  |  | 12 676 249,92 |
+| + |  | 000 |  |
 | 203 - Infrastructures et services de transports | Société du Grand Paris | 2111000 | 215 346,28 |
 | 203 - Infrastructures et services de transports | Société du Grand Paris | 2111600 | 6 644,93 |
 | 203 - Infrastructures et services de transports | Société du Grand Paris | 2111700 | 3 054,30 |
@@ -7587,33 +7587,33 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 | 203 - Infrastructures et services de transports | Société du Grand Paris | 2313000 | 1 673 395 644,14 |
 | 203 - Infrastructures et services de transports | Société du Grand Paris | 2315000 | 1 844 850,25 |
 | 203 - Infrastructures et services de transports | Société du Grand Paris | 2318000 | 2 911 280,53 |
-| 150 - Formations |  | 211260000000 |  |
-| + supérieures et | Université de Lorraine |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211270000000 |  |
-| + supérieures et | Université de Lorraine |  | 98,40 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211557000000 |  |
-| + supérieures et | Université de Lorraine |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Lorraine |  | 395 183 855,23 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Lorraine |  | 34 423 016,19 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213180000000 |  |
-| + supérieures et | Université de Lorraine |  | 709 954,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université de Lorraine |  | 8 058 054,48 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Lorraine |  | 1 718 200,94 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Lorraine |  | 152 861 432,24 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lorraine | 211260000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lorraine | 211270000000 |  |
+| + |  |  | 98,40 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lorraine | 211557000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lorraine | 213156000000 |  |
+| + |  |  | 395 183 855,23 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lorraine | 213157000000 |  |
+| + |  |  | 34 423 016,19 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lorraine | 213180000000 |  |
+| + |  |  | 709 954,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lorraine | 213556000000 |  |
+| + |  |  | 8 058 054,48 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lorraine | 213557000000 |  |
+| + |  |  | 1 718 200,94 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lorraine | 231300000000 |  |
+| + |  |  | 152 861 432,24 |
+| + |  | 000 |  |
 | 150 - Formations supérieures et recherche universitaire | Université de Lorraine | 231500000000 000 | 1 514 055,50 |
 <!-- /tableau -->
 
@@ -7699,48 +7699,48 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 <!-- tableau id=p122-t148 pages=122 -->
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Lorraine |  | 5 206 183,44 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211160000000 |  |
-| + supérieures et | Université dAix-Marseille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211170000000 |  |
-| + supérieures et | Université dAix-Marseille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211260000000 |  |
-| + supérieures et | Université dAix-Marseille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211557000000 |  |
-| + supérieures et | Université dAix-Marseille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université dAix-Marseille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université dAix-Marseille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213158000000 |  |
-| + supérieures et | Université dAix-Marseille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université dAix-Marseille |  | 4 598 421,22 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université dAix-Marseille |  | 92 151 916,21 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231200000000 |  |
-| + supérieures et | Université dAix-Marseille |  | 154 211,54 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université dAix-Marseille |  | 226 985 620,90 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université dAix-Marseille |  | 28 000,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université dAix-Marseille |  | 4 652 671,27 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Lorraine | 231800000000 |  |
+| + |  |  | 5 206 183,44 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAix-Marseille | 211160000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAix-Marseille | 211170000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAix-Marseille | 211260000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAix-Marseille | 211557000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAix-Marseille | 213156000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAix-Marseille | 213157000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAix-Marseille | 213158000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAix-Marseille | 213557000000 |  |
+| + |  |  | 4 598 421,22 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAix-Marseille | 213558000000 |  |
+| + |  |  | 92 151 916,21 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAix-Marseille | 231200000000 |  |
+| + |  |  | 154 211,54 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAix-Marseille | 231300000000 |  |
+| + |  |  | 226 985 620,90 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAix-Marseille | 231500000000 |  |
+| + |  |  | 28 000,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université dAix-Marseille | 231800000000 |  |
+| + |  |  | 4 652 671,27 |
+| + |  | 000 |  |
 | 192 - Recherche et enseignement supérieur en matière économique et industrielle | Institut Mines-Télécom | 21117 | 0,00 |
 | 192 - Recherche et enseignement supérieur en matière économique et industrielle | Institut Mines-Télécom | 211556 | 0,00 |
 | 192 - Recherche et enseignement supérieur en matière économique et industrielle | Institut Mines-Télécom | 211557 | 0,00 |
@@ -8159,48 +8159,48 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 | 150 - Formations supérieures et recherche universitaire | Université de Bordeaux | 2314 | 0,00 |
 | 150 - Formations supérieures et recherche universitaire | Université de Bordeaux | 2315 | 1 049 975,44 |
 | 150 - Formations supérieures et recherche universitaire | Université de Bordeaux | 2318 | 6 838 883,57 |
-| 150 - Formations |  | 211160000000 |  |
-| + supérieures et | Université de Montpellier |  | 1 480 000,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211180000000 |  |
-| + supérieures et | Université de Montpellier |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211270000000 |  |
-| + supérieures et | Université de Montpellier |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211557000000 |  |
-| + supérieures et | Université de Montpellier |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université de Montpellier |  | 42 840 000,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université de Montpellier |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213158000000 |  |
-| + supérieures et | Université de Montpellier |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université de Montpellier |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université de Montpellier |  | 5 426 924,28 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université de Montpellier |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université de Montpellier |  | 26 797 916,39 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université de Montpellier |  | 3 272 785,07 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université de Montpellier |  | 537 416,86 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211556000000 |  |
-| + supérieures et | Université Grenoble Alpes |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Montpellier | 211160000000 |  |
+| + |  |  | 1 480 000,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Montpellier | 211180000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Montpellier | 211270000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Montpellier | 211557000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Montpellier | 213156000000 |  |
+| + |  |  | 42 840 000,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Montpellier | 213157000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Montpellier | 213158000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Montpellier | 213556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Montpellier | 213557000000 |  |
+| + |  |  | 5 426 924,28 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Montpellier | 213558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Montpellier | 231300000000 |  |
+| + |  |  | 26 797 916,39 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Montpellier | 231500000000 |  |
+| + |  |  | 3 272 785,07 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université de Montpellier | 231800000000 |  |
+| + |  |  | 537 416,86 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Grenoble Alpes | 211556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
 | 150 - Formations supérieures et recherche universitaire | Université Grenoble Alpes | 213156000000 000 | 38 973 366,84 |
 <!-- /tableau -->
 
@@ -8298,69 +8298,69 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 <!-- tableau id=p128-t148 pages=128 -->
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université Grenoble Alpes |  | 190 017,68 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213158000000 |  |
-| + supérieures et | Université Grenoble Alpes |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université Grenoble Alpes |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université Grenoble Alpes |  | 18 912 588,34 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université Grenoble Alpes |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université Grenoble Alpes |  | 72 537 204,53 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231500000000 |  |
-| + supérieures et | Université Grenoble Alpes |  | 4 352 191,40 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231800000000 |  |
-| + supérieures et | Université Grenoble Alpes |  | 1 436 723,07 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211160000000 |  |
-| + supérieures et | Université Clermont Auvergne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211170000000 |  |
-| + supérieures et | Université Clermont Auvergne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211180000000 |  |
-| + supérieures et | Université Clermont Auvergne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211556000000 |  |
-| + supérieures et | Université Clermont Auvergne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 211558000000 |  |
-| + supérieures et | Université Clermont Auvergne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213156000000 |  |
-| + supérieures et | Université Clermont Auvergne |  | 346 264,11 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213157000000 |  |
-| + supérieures et | Université Clermont Auvergne |  | 13 451 105,50 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213158000000 |  |
-| + supérieures et | Université Clermont Auvergne |  | 922 667,66 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213180000000 |  |
-| + supérieures et | Université Clermont Auvergne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213556000000 |  |
-| + supérieures et | Université Clermont Auvergne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213557000000 |  |
-| + supérieures et | Université Clermont Auvergne |  | 15 546 503,57 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 213558000000 |  |
-| + supérieures et | Université Clermont Auvergne |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
-| 150 - Formations |  | 231300000000 |  |
-| + supérieures et | Université Clermont Auvergne |  | 713 549,00 |
-| + recherche universitaire |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Grenoble Alpes | 213157000000 |  |
+| + |  |  | 190 017,68 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Grenoble Alpes | 213158000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Grenoble Alpes | 213556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Grenoble Alpes | 213557000000 |  |
+| + |  |  | 18 912 588,34 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Grenoble Alpes | 213558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Grenoble Alpes | 231300000000 |  |
+| + |  |  | 72 537 204,53 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Grenoble Alpes | 231500000000 |  |
+| + |  |  | 4 352 191,40 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Grenoble Alpes | 231800000000 |  |
+| + |  |  | 1 436 723,07 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 211160000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 211170000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 211180000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 211556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 211558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 213156000000 |  |
+| + |  |  | 346 264,11 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 213157000000 |  |
+| + |  |  | 13 451 105,50 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 213158000000 |  |
+| + |  |  | 922 667,66 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 213180000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 213556000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 213557000000 |  |
+| + |  |  | 15 546 503,57 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 213558000000 |  |
+| + |  |  | 0,00 |
+| + |  | 000 |  |
+| 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 231300000000 |  |
+| + |  |  | 713 549,00 |
+| + |  | 000 |  |
 | 150 - Formations supérieures et recherche universitaire | Université Clermont Auvergne | 231500000000 000 | 202 985,62 |
 <!-- /tableau -->
 
@@ -8460,52 +8460,52 @@ ENSEIGNEMENT SUPERIEUR, RECHERCHE
 | --- | --- | --- | --- |
 | 150 - Formations supérieures et |  | 231800000000 |  |
 |  | Université Clermont Auvergne |  | 37 485 516,77 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 211160000000 |  |
 |  | Université de Lille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 211170000000 |  |
 |  | Université de Lille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 211260000000 |  |
 |  | Université de Lille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 211270000000 |  |
 |  | Université de Lille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 211556000000 |  |
 |  | Université de Lille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 211557000000 |  |
 |  | Université de Lille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 213156000000 |  |
 |  | Université de Lille |  | 300,00 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 213157000000 |  |
 |  | Université de Lille |  | 68 683 179,29 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 213556000000 |  |
 |  | Université de Lille |  | 69 415,96 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 213557000000 |  |
 |  | Université de Lille |  | 13 220 891,40 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 213558000000 |  |
 |  | Université de Lille |  | 0,00 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 231200000000 |  |
 |  | Université de Lille |  | 4 577,64 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 231300000000 |  |
 |  | Université de Lille |  | 30 126 998,18 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 231500000000 |  |
 |  | Université de Lille |  | 412 879,27 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 | 150 - Formations supérieures et |  | 231800000000 |  |
 |  | Université de Lille |  | 854 632,83 |
-| + recherche universitaire |  | 000 |  |
+| recherche universitaire |  | 000 |  |
 |  | Grand Paris Aménagement | 211100 | 0,00 |
 |  | Grand Paris Aménagement | 211300 | 0,00 |
 |  | Grand Paris Aménagement | 211581 | 0,00 |

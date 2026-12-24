@@ -848,11 +848,11 @@ En millions d'euros
 | --- | --- | --- | --- | --- |
 | Pour les dispositifs ciblés sur les jeunes | 2 786 | 2 670 | 58,0 | -4,2 |
 | Dont : Apprentissage | 1 887 | 1 736 | 37,7 | -8,0 |
-| + stages de formation | 606 | 628 | 13,6 | 3,5 |
-| + rémunération des stagiaires | 293 | 307 | 6,7 | 4,6 |
+| stages de formation | 606 | 628 | 13,6 | 3,5 |
+| rémunération des stagiaires | 293 | 307 | 6,7 | 4,6 |
 | Pour les personnes en recherche d’emploi | 1 185 | 1 213 | 26,4 | 2,4 |
 | Dont : stages de formation (y c. formations sanitaires et sociales) | 766 | 783 | 17,1 | 2,2 |
-| + rémunération des stagiaires | 419 | 430 | 9,3 | 2,6 |
+| rémunération des stagiaires | 419 | 430 | 9,3 | 2,6 |
 | Pour les actifs occupés du secteur privé | 414 | 413 | 9,0 | -0,2 |
 | Dont : stages de formation (y compris formations sanitaires et sociales), autres | 414 | 413 | 9,0 | -0,2 |
 | Investissement | 199 | 211 | 4,6 | 6,1 |
@@ -2259,20 +2259,20 @@ La formation statutaire des agents de l'État regroupe la formation obligatoire 
 | › 2012 | 696 | 3,0 | 907 | 3,9 | 1 603 | 6,9 |
 | › 2013 | 844 | 3,7 | 881 | 3,8 | 1 725 | 7,5 |
 | › 2014 | 845 | 3,7 | 884 | 3,9 | 1 728 | 7,6 |
-| + évolution 2012/2013 (en %) | 21,4 |  | -3,0 |  | 7,6 |  |
-| + évolution 2013/2014 (en %) | 0,1 |  | 0,3 |  | 0,2 |  |
+| › évolution 2012/2013 (en %) | 21,4 |  | -3,0 |  | 7,6 |  |
+| › évolution 2013/2014 (en %) | 0,1 |  | 0,3 |  | 0,2 |  |
 | Ministères de l'enseignement |  |  |  |  |  |  |
 | › 2012 | 217 | 0,6 | 1 196 | 3,6 | 1 413 | 4,2 |
 | › 2013 | 244 | 0,7 | 1 034 | 3,1 | 1 277 | 3,8 |
 | › 2014 | 235 | 0,7 | 1 075 | 3,2 | 1 310 | 3,9 |
-| + évolution 2012/2013 (en %) | 12,0 |  | -13,6 |  | -9,6 |  |
-| + évolution 2013/2014 (en %) | -3,5 |  | 4,0 |  | 2,5 |  |
+| › évolution 2012/2013 (en %) | 12,0 |  | -13,6 |  | -9,6 |  |
+| › évolution 2013/2014 (en %) | -3,5 |  | 4,0 |  | 2,5 |  |
 | Tous ministères |  |  |  |  |  |  |
 | › 2012 | 913 | 1,6 | 2 103 | 3,7 | 3 016 | 5,3 |
 | › 2013 | 1 088 | 1,9 | 1 914 | 3,4 | 3 002 | 5,3 |
 | › 2014 | 1 080 | 1,9 | 1 958 | 3,5 | 3 038 | 5,4 |
-| + évolution 2012/2013 (en %) | 19,1 |  | -9,0 |  | -0,5 |  |
-| + évolution 2013/2014 (en %) | -0,7 |  | 2,3 |  | 1,2 |  |
+| › évolution 2012/2013 (en %) | 19,1 |  | -9,0 |  | -0,5 |  |
+| › évolution 2013/2014 (en %) | -0,7 |  | 2,3 |  | 1,2 |  |
 <!-- /tableau -->
 
 Source : enquêtes annuelles Formation, DGAFP, département des études, des statistiques et des systèmes d’information. Champ : Personnels civils des ministères, (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés. (1) Rapport des dépenses de formation sur la masse salariale. La masse salariale est issue des budgets d'exécution (source: d irection du budget).
@@ -2681,23 +2681,23 @@ en %
 | Agriculture, sylviculture, pêche | 3,3 | 3,5 | 9,6 |
 | Industrie | 22,1 | 22,1 | 1,9 |
 | Dont : industries extractives, énergie, eau, gestion des déchets et dépollution | 1,6 | 1,5 | -5,9 |
-| + fabrication de denrées alimentaires, de boissons et de produits à base de tabac | 10,3 | 10,6 | 5,4 |
-| + fabrication d'équipements électriques, électroniques, informatiques ; fabrication de machines | 1,9 | 1,8 | -4,8 |
-| + fabrication de matériels de transport | 2,2 | 2,2 | 3,7 |
+| fabrication de denrées alimentaires, de boissons et de produits à base de tabac | 10,3 | 10,6 | 5,4 |
+| fabrication d'équipements électriques, électroniques, informatiques ; fabrication de machines | 1,9 | 1,8 | -4,8 |
+| fabrication de matériels de transport | 2,2 | 2,2 | 3,7 |
 | métallurgie & fabrication des pièces métalliques sauf machines | 1,8 | 1,7 | -1,5 |
-| + fabrication d'autres produits industriels | 4,4 | 4,3 | 0,2 |
+| fabrication d'autres produits industriels | 4,4 | 4,3 | 0,2 |
 | Construction | 16,9 | 15,9 | -4,0 |
 | Tertiaire | 57,8 | 58,4 | 2,6 |
 | Dont : commerce, réparation d'automobiles et de motocycles | 19,2 | 20,1 | 6,0 |
-| + transport et entreposage | 3,0 | 2,8 | -5,4 |
-| + hébergement et restauration | 11,9 | 11,9 | 1,5 |
-| + information et communication | 2,9 | 2,5 | -10,1 |
+| transport et entreposage | 3,0 | 2,8 | -5,4 |
+| hébergement et restauration | 11,9 | 11,9 | 1,5 |
+| information et communication | 2,9 | 2,5 | -10,1 |
 | activités financières et d'assurance | 3,3 | 3,2 | -0,3 |
-| + activités immobilières | 0,6 | 0,6 | -2,9 |
-| + soutien aux entreprises | 8,1 | 8,0 | 0,0 |
-| + enseignement, santé humaine et action sociale, admin. publique | 1,7 | 1,7 | 4,2 |
+| activités immobilières | 0,6 | 0,6 | -2,9 |
+| soutien aux entreprises | 8,1 | 8,0 | 0,0 |
+| enseignement, santé humaine et action sociale, admin. publique | 1,7 | 1,7 | 4,2 |
 | coiffure, soins de beauté | 5,4 | 5,7 | 8,2 |
-| + autres activités de services | 1,7 | 1,9 | 7,7 |
+| autres activités de services | 1,7 | 1,9 | 7,7 |
 | Taille de l'entreprise |  |  |  |
 | › De 0 à 4 salariés | 36,8 | 38,0 | 5,1 |
 | › De 5 à 9 salariés | 17,3 | 17,8 | 4,3 |
@@ -3483,15 +3483,15 @@ Hors ministères de l’enseignement (Éducation nationale et Enseignement supé
 | Enseignement |  |  |  |  |  |  |  |  |  |
 | › 2013 | 433,5 | 2 752,4 | 4,2 | 1 118,3 | 2 135,5 | 3,2 | 1 551,7 | 4 887,9 | 7,4 |
 | › 2014 | 419,1 | 2 952,7 | 4,6 | 1 154,6 | 2 072,5 | 3,2 | 1 573,7 | 5 025,2 | 7,9 |
-| + évolution 2013/2014 (en %) | -3,3 | 7,3 |  | 3,2 | -3,0 |  | 1,4 | 2,8 |  |
+| › évolution 2013/2014 (en %) | -3,3 | 7,3 |  | 3,2 | -3,0 |  | 1,4 | 2,8 |  |
 | Ministères de l'enseignement |  |  |  |  |  |  |  |  |  |
 | › 2013 | 198,8 | 1 075,1 | 1,1 | 1 476,8 | 2 995,0 | 3,0 | 1 675,6 | 4 070,1 | 4,1 |
 | › 2014 | 167,4 | 1 040,9 | 1,0 | 1 437,8 | 2 921,8 | 2,9 | 1 605,2 | 3 962,7 | 4,0 |
-| + évolution 2013/2014 (en %) | -15,8 | -3,2 |  | -2,6 | -2,4 |  | -4,2 | -2,6 |  |
+| › évolution 2013/2014 (en %) | -15,8 | -3,2 |  | -2,6 | -2,4 |  | -4,2 | -2,6 |  |
 | Tous ministères |  |  |  |  |  |  |  |  |  |
 | › 2013 | 632,3 | 3 827,5 | 2,3 | 2 595,1 | 5 130,5 | 3,1 | 3 227,3 | 8 958,0 | 5,4 |
 | › 2014 | 586,4 | 3 993,7 | 2,4 | 2 592,4 | 4 994,3 | 3,1 | 3 178,9 | 8 987,9 | 5,5 |
-| + évolution 2013/2014 (en %) | -7,2 | 4,3 |  | -0,1 | -2,7 |  | -1,5 | 0,3 |  |
+| › évolution 2013/2014 (en %) | -7,2 | 4,3 |  | -0,1 | -2,7 |  | -1,5 | 0,3 |  |
 <!-- /tableau -->
 
 Source : enquêtes annuelles Formation, DGAFP, département des études, des statistiques et des systèmes d’information. Champ : personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés. (1) Un même agent est compté autant de fois qu'il a suivi de formations. (2) Nombre de jours-agents. (3) Nombre de jours de formation par agent : indicateur calculé en rapportant le nombre de jours de formation aux effectifs en fonction.
@@ -3615,12 +3615,12 @@ Sur la formation professionnelle des enseignants, en revanche, il n’a pas ét�
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Formation initiale/statutaire(1) |  |  |  |  |  |  |  |  |  |  |  |
 | › nombre de stagiaires (en milliers) | 67,7 | 61,7 | 56,2 | 54,7 | 48,5 | 43,6 |  |  | 186,0 | 198,8 | 167,4 |
-| + nombre de jours (en milliers) | 7 680,8 | 7 208,9 | 6 340,2 | 6 234,1 | 5 715,2 | 4 907,2 |  |  | 1 011,9 | 1 075,1 | 1 040,9 |
-| + nombre de jours par agent | 6,9 | 6,5 | 5,8 | 6,0 | 5,7 | 4,9 |  |  | 1,0 | 1,1 | 1,0 |
+| › nombre de jours (en milliers) | 7 680,8 | 7 208,9 | 6 340,2 | 6 234,1 | 5 715,2 | 4 907,2 |  |  | 1 011,9 | 1 075,1 | 1 040,9 |
+| › nombre de jours par agent | 6,9 | 6,5 | 5,8 | 6,0 | 5,7 | 4,9 |  |  | 1,0 | 1,1 | 1,0 |
 | Formation continue/professionnelle(1) |  |  |  |  |  |  |  |  |  |  |  |
 | › nombre de stagiaires (en milliers) | 1 048,7 | 1 063,5 | 1 011,9 | 1 034,6 | 1 199,0 | 1 203,0 |  | 1 269,0 | 1 363,0 | 1 476,8 | 1 437,8 |
-| + nombre de jours (en milliers) | 3 241,7 | 3 164,3 | 3 534,8 | 3 738,7 | 3 998,4 | 3 886,1 |  | 3 885,2 | 3 761,3 | 2 995,0 | 2 921,8 |
-| + nombre de jours par agent | 2,9 | 2,8 | 3,2 | 3,6 | 4,0 | 3,9 |  | 3,7 | 3,7 | 3,0 | 2,9 |
+| › nombre de jours (en milliers) | 3 241,7 | 3 164,3 | 3 534,8 | 3 738,7 | 3 998,4 | 3 886,1 |  | 3 885,2 | 3 761,3 | 2 995,0 | 2 921,8 |
+| › nombre de jours par agent | 2,9 | 2,8 | 3,2 | 3,6 | 4,0 | 3,9 |  | 3,7 | 3,7 | 3,0 | 2,9 |
 | Ensemble des formations |  |  |  |  |  |  |  |  |  |  |  |
 | › nombre de stagiaires (en | 1 116,4 | 1 125,2 | 1 068,0 | 1 089,3 | 1 247,4 | 1 246,5 |  |  | 1 549,0 | 1 675,6 | 1 605,2 |
 | › milliers) nombre de jours (en milliers) nombre de jours par agent | 10 922,5 9,8 | 10 373,2 9,3 | 9 875,0 9,0 | 9 972,8 9,6 | 9 713,6 9,7 | 8 793,2 8,8 |  |  | 4 773,3 4,7 | 4 070,1 4,1 | 3 962,7 4,0 |
@@ -4427,12 +4427,12 @@ La Commission nationale de la certification professionnelle (CNCP) a été insti
 
 |  | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
-| Certifications enregistrées sur |  |  | 3247 | 3921 |
-| + demande | 2391 | 2862 |  |  |
+| Certifications enregistrées sur demande |  |  | 3247 | 3921 |
+| + | 2391 | 2862 |  |  |
 | Certifications enregistrées de droit | 4529 | 4848 | 5794 | 7096 |
 | Dont Agriculture | 199 | 218 | 235 | 265 |
-| Dont Direction générale de l’action |  |  | 12 | 14 |
-| + sociale | 15 | 12 |  |  |
+| Dont Direction générale de l’action sociale |  |  | 12 | 14 |
+| + | 15 | 12 |  |  |
 | Dont Enseignement supérieur | 2809 | 2966 | 3793 | 5016 |
 | Dont Éducation nationale | 674 | 764 | 746 | 736 |
 | Dont Emploi | 386 | 396 | 409 | 420 |

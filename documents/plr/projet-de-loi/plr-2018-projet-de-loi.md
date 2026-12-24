@@ -1079,16 +1079,16 @@ Le tableau ci-dessous détaille le passage des dépenses du budget général et 
 |  | 1 000 |  |  |
 |  | En M€ |  | Exécution 2018 |
 | DÉPENSES BG + PSR |  |  | 386 183 |
-| + (-) Prélèvements sur recettes |  |  | -60 970 |
+| (-) Prélèvements sur recettes |  |  | -60 970 |
 | Dépenses du budget général |  | 325 214 |  |
-| + (-) Charge de la dette |  |  | -41 541 |
-| + (-) PIA 3 |  |  | -1 113 |
+| (-) Charge de la dette |  |  | -41 541 |
+| (-) PIA 3 |  |  | -1 113 |
 | + | (-) Contributions au CAS Pensions (T2 CAS) |  | -42 292 |
 |  | Dépenses des ministères |  | 240 268 |
 | (+) Taxes et recettes affectées |  |  | 9 080 |
-| + (+) Comptes spéciaux sous norme |  |  | 10 983 |
-| + (+) Budgets annexes sous norme |  |  | 2 005 |
-| + (+) Retraitement des flux internes au budget de l'État |  |  | -5 815 |
+| (+) Comptes spéciaux sous norme |  |  | 10 983 |
+| (+) Budgets annexes sous norme |  |  | 2 005 |
+| (+) Retraitement des flux internes au budget de l'État |  |  | -5 815 |
 <!-- /tableau -->
 
 256 521 NORME DE DÉPENSES PILOTABLES

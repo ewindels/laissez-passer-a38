@@ -368,12 +368,12 @@ Enfin, comme précédemment mentionné, la ligne de recettes 1714 change d’int
 |  | Mesure de › périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité › sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | -7 000 | -247 938 | 1 891 000 | -526 548 | 1 109 514 |
-| 1101 Impôt sur le revenu  Modification des modalités de transfert des contributions sur les |  |  | 210 000 |  | 210 000 |
-| + revenus du patrimoine au titre de l’"exit tax" |  |  | 210 000 |  | 210 000 |
-| 1201 Autres impôts directs perçus par voie d’émission de rôles  Traitement des frais d’assiette et de recouvrement des taxes affectées | 10 800 |  |  |  | 10 800 |
-| + au CNDS | 10 800 |  |  |  | 10 800 |
-| 1499 Recettes diverses  Prélèvement sur le fonds de roulement des chambres de commerce et |  | 5 773 |  | 296 910 | 302 683 |
-| + d’industrie en 2014 (contrecoup) |  |  |  | -170 000 | -170 000 |
+| 1101 Impôt sur le revenu  Modification des modalités de transfert des contributions sur les revenus du patrimoine au titre de l’"exit tax" |  |  | 210 000 |  | 210 000 |
+| + |  |  | 210 000 |  | 210 000 |
+| 1201 Autres impôts directs perçus par voie d’émission de rôles  Traitement des frais d’assiette et de recouvrement des taxes affectées au CNDS | 10 800 |  |  |  | 10 800 |
+| + | 10 800 |  |  |  | 10 800 |
+| 1499 Recettes diverses  Prélèvement sur le fonds de roulement des chambres de commerce et d’industrie en 2014 (contrecoup) |  | 5 773 |  | 296 910 | 302 683 |
+| + |  |  |  | -170 000 | -170 000 |
 |  Prélèvement exceptionnel de 500 M€ sur les chambres de commerce |  |  |  |  |  |
 | › et d’industrie |  |  |  | 500 000 | 500 000 |
 |  Fixation des plafonds 2015 des taxes affectées aux opérateurs et à |  |  |  |  |  |
@@ -391,8 +391,8 @@ Enfin, comme précédemment mentionné, la ligne de recettes 1714 change d’int
 |  Transfert aux départements afin de procéder à des ajustements non |  |  |  |  |  |
 | › pérennes des compensations RSA pour 2014 (contrecoup) |  | 26 616 |  |  | 26 616 |
 | ›  Transfert à Mayotte en 2014 (contrecoup) |  | 20 000 |  |  | 20 000 |
-| › 1601 Taxe sur la valeur ajoutée  Relations financières entre l’Etat et la sécurité sociale - impact des | -17 800 |  | 1 681 000 |  | 1 663 200 |
-| + mesures de transfert et de périmètre |  |  | 1 681 000 |  | 1 681 000 |
+| › 1601 Taxe sur la valeur ajoutée  Relations financières entre l’Etat et la sécurité sociale - impact des mesures de transfert et de périmètre | -17 800 |  | 1 681 000 |  | 1 663 200 |
+| + |  |  | 1 681 000 |  | 1 681 000 |
 |  Changements relatifs au versement de la TVA au titre de la mise en |  |  |  |  |  |
 | › oeuvre du décret "Gares" | -12 500 |  |  |  | -12 500 |
 | ›  Externalisations au sein de la mission "Défense" - impact TVA | 1 200 |  |  |  | 1 200 |
@@ -403,8 +403,8 @@ Enfin, comme précédemment mentionné, la ligne de recettes 1714 change d’int
 | ››  Fixation du plafond 2015 des ressources affectées au CNDS |  |  |  | 5 800 | 5 800 |
 | › 1721 Timbre unique |  |  |  | -10 750 | -10 750 |
 | ››  Fixation du plafond 2015 des ressources affectées à l’ANTS |  |  |  | -10 750 | -10 750 |
-| › 1799 Autres taxes  Fixation des plafonds 2015 des taxes affectées aux opérateurs et à |  |  |  | 22 092 | 22 092 |
-| + divers organismes de service public |  |  |  | 22 092 | 22 092 |
+| › 1799 Autres taxes  Fixation des plafonds 2015 des taxes affectées aux opérateurs et à divers organismes de service public |  |  |  | 22 092 | 22 092 |
+| + |  |  |  | 22 092 | 22 092 |
 | › 1788 Prélèvement sur les paris sportifs |  |  |  | -3 600 | -3 600 |
 | ››  Fixation du plafond 2015 des ressources affectées au CNDS |  |  |  | -3 600 | -3 600 |
 <!-- /tableau -->

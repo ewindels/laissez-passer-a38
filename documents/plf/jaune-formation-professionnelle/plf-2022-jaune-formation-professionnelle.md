@@ -569,19 +569,19 @@ Tableau 2. Dépense des opérateurs de compétences (dépenses intermédiées de
 | --- | --- | --- | --- | --- | --- |
 | Pour les dispositifs ciblés sur les jeunes | 2 518 | 2 575 | 3 733 | 55,0 | 45,0 |
 | Dont : apprentissage | 1 390 | 1 520 | 3 064 | 45,2 | 101,5 |
-| + alternance hors apprentissage | 1 124 | 1 050 | 665 | 9,8 | -36,7 |
+| alternance hors apprentissage | 1 124 | 1 050 | 665 | 9,8 | -36,7 |
 | Écoles de la 2ème chance (E2C) | 5 | 5 | 4 | 0,1 | -13,3 |
 | Pour les actifs occupés du secteur privé | 4 794 | 3 797 | 2 433 | 35,9 | -35,9 |
 | Dont : plan de formation / plan de développement des compétences * | 3 250 | 2 687 | 2 347 | 34,6 | -12,7 |
 | dont : dépenses pour les non salariés | 309 | 237 | 242 | 3,6 | 2,2 |
-| + compte personnel de formation (CPF) | 740 | 637 | 1 | 0,0 | -99,8 |
-| + autres | 804 | 474 | 85 | 1,3 | -82,1 |
+| compte personnel de formation (CPF) | 740 | 637 | 1 | 0,0 | -99,8 |
+| autres | 804 | 474 | 85 | 1,3 | -82,1 |
 | Pour les personnes en recherche d'emploi | 981 | 712 | 458 | 6,7 | -35,7 |
 | Dont : plan de formation / plan de développement des compétences * | 0 | 52 | 72 | 1,1 | 37,5 |
-| + actions de professionnalisation | 467 | 223 | 102 | 1,5 | -54,2 |
+| actions de professionnalisation | 467 | 223 | 102 | 1,5 | -54,2 |
 | CIF-CDD | 287 | 55 | 0 | - | -99,5 |
 | CPF de transition | - | 382 | 284 | 4,2 | -25,7 |
-| + dépenses du FPSPP ** | 226 | 0 | 0 | - | - |
+| dépenses du FPSPP ** | 226 | 0 | 0 | - | - |
 | Investissement | 129 | 114 | 162 | 2,4 | 42,2 |
 | Total opérateurs de compétences | 8 422 | 7 198 | 6 785 | 100,0 | -5,7 |
 
@@ -3044,11 +3044,11 @@ En 2020, les ATPRO ont reçu 29 075 demandes de financement dont 15 768 ont ét�
 | Durée de l'action de formation | Nombre d'actions | Durée en % |
 | --- | --- | --- |
 | Moins de 40 heures | 9 | 0,21% |
-| + de 40 à 199 h | 492 | 4,22% |
+| de 40 à 199 h | 492 | 4,22% |
 | 200 à 499 h | 3 132 | 18,48% |
-| + de 500 à 799 h | 4 475 | 24,83% |
-| + de 800 à 1199 h | 5 880 | 41,21% |
-| + de 1200 heures et plus | 1 771 | 7,81% |
+| de 500 à 799 h | 4 475 | 24,83% |
+| de 800 à 1199 h | 5 880 | 41,21% |
+| de 1200 heures et plus | 1 771 | 7,81% |
 | non répartis | 9 | 0,25% |
 <!-- /tableau -->
 
@@ -3068,11 +3068,11 @@ Répartition des bénéficiaires suivant la catégorie socio-professionnelle 202
 | Pourcentage (%) | 18,70% | 27,80% | 17,60% | 5,1% |
 | Employés | 10 159 | 6 802 | 11 072 | 8 131 |
 | Pourcentage (%) | 64,40% | 67,00% | 66,30% | 44,7% |
-| Professions intermédiaires- Agents de | 1 182 | 632 |  |  |
-| + maitrises-techniciens |  |  | 1 745 | 941 |
+| Professions intermédiaires- Agents de maitrises-techniciens | 1 182 | 632 |  |  |
+| + |  |  | 1 745 | 941 |
 | Pourcentage (%) | 7,50% | 53,50% | 9,60% | 5,2% |
 | Cadres Supérieurs et professions | 910 | 500 |  |  |
-| + intellectuelles |  |  | 1 130 | 673 |
+| intellectuelles |  |  | 1 130 | 673 |
 | Pourcentage (%) | 5,80% | 54,90% | 6,20% | 3,7% |
 | Non répartis | 571 | 292 | 61 | 31 |
 | Pourcentage (%) | 3,60% | 51,10% | 0,30% | 0,2% |

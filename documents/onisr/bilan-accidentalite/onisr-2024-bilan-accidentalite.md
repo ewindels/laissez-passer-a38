@@ -847,21 +847,21 @@ Aide-mémoire de l’accidentalité en France
 | › Passagers | 423 | 13,2% | - 20 | - 4,5% | - 7,8% | - 37,1% | - 62,0% |
 | › Usagers responsables | 2 019 | 63,2% | \+ 28 | \+ 1,4% | \+ 3,9% | - 3,3% | ND |
 | › Usagers non-responsables Dans un accident impliquant : | 1 174 | 36,8% | - 2 | - 0,2% | - 9,6% | - 38,2% | ND |
-| + un conducteur de 14-17 ans | 89 | 2,8% | \+ 9 | \+ 11,3% | \+ 27,1% | - 35,0% | - 53,2% |
-| + un conducteur de 18-24 ans | 803 | 25,1% | \+ 46 | \+ 6,1% | \+ 2,9% | - 32,3% | ND |
-| + un conducteur novice | 650 | 20,4% | \+ 61 | \+ 10,4% | \+ 8,3% | - 33,2% | - 51,7% |
-| › un conducteur de 75 ans ou plus | 453 | 14,2% | \+ 36 | \+ 8,6% | \+ 14,7% | \+ 22,1% | - 28,8% |
-| + un véhicule seul sans piéton | 1 304 | 40,8% | - 35 | - 2,6% | \+ 0,6% | - 15,2% | - 46,7% |
-| + un véhicule de tourisme | 2 252 | 70,5% | \+ 38 | \+ 1,7% | - 5,0% | - 25,2% | - 56,5% |
-| + un véhicule utilitaire ou poids lourd | 706 | 22,1% | \+ 14 | \+ 2,0% | \+ 7,3% | - 24,2% | - 30,0% |
+| › un conducteur de 14-17 ans | 89 | 2,8% | \+ 9 | \+ 11,3% | \+ 27,1% | - 35,0% | - 53,2% |
+| › un conducteur de 18-24 ans | 803 | 25,1% | \+ 46 | \+ 6,1% | \+ 2,9% | - 32,3% | ND |
+| › un conducteur novice | 650 | 20,4% | \+ 61 | \+ 10,4% | \+ 8,3% | - 33,2% | - 51,7% |
+| › un conducteur de 75 ans ou plus un véhicule seul sans piéton | 453 | 14,2% | \+ 36 | \+ 8,6% | \+ 14,7% | \+ 22,1% | - 28,8% |
+| + | 1 304 | 40,8% | - 35 | - 2,6% | \+ 0,6% | - 15,2% | - 46,7% |
+| › un véhicule de tourisme | 2 252 | 70,5% | \+ 38 | \+ 1,7% | - 5,0% | - 25,2% | - 56,5% |
+| › un véhicule utilitaire ou poids lourd | 706 | 22,1% | \+ 14 | \+ 2,0% | \+ 7,3% | - 24,2% | - 30,0% |
 | › un conducteur en fuite | 131 | 4,1% | - 1 | - 0,8% | 0,0% | ND | ND |
-| + un conducteur sans permis valide | 233 | 7,3% | - 27 | - 10,4% | - 5,7% | \+ 2,6% | ND |
-| + un véhicule sans assurance | 216 | 6,8% | 0 | 0,0% | \+ 6,9% | \+ 8,5% | ND |
+| › un conducteur sans permis valide | 233 | 7,3% | - 27 | - 10,4% | - 5,7% | \+ 2,6% | ND |
+| › un véhicule sans assurance | 216 | 6,8% | 0 | 0,0% | \+ 6,9% | \+ 8,5% | ND |
 | Estimation sur l'ensemble de la mortalité à partir des personnes pour lesquelles l'information est rense |  |  |  |  | ignée : |  |  |
 | › usager en déplacement lié au travail | 549 | 17,2% | - 6 | - 1,0% | \+ 7,4% | - 30,7% | - 50,7% |
-| + avec alcool > 0,5g/l ou positif aux stupéfiants | 1 243 | 38,9% | - 8 | - 0,7% | - 13,8% | - 45,3% | ND |
-| + avec taux d'alcool supérieur 0,5g/l | 922 | 28,9% | - 23 | - 2,4% | - 12,4% | - 30,1% | - 47,5% |
-| + avec test positif aux stupéfiants | 624 | 19,6% | \+ 39 | \+ 6,6% | - 14,6% | - 43,6% | ND |
+| › avec alcool > 0,5g/l ou positif aux stupéfiants | 1 243 | 38,9% | - 8 | - 0,7% | - 13,8% | - 45,3% | ND |
+| › avec taux d'alcool supérieur 0,5g/l | 922 | 28,9% | - 23 | - 2,4% | - 12,4% | - 30,1% | - 47,5% |
+| › avec test positif aux stupéfiants | 624 | 19,6% | \+ 39 | \+ 6,6% | - 14,6% | - 43,6% | ND |
 | › usager non ou mal ceinturé | 386 | 22,6% | - 1 | - 0,3% | - 4,5% | - 28,5% | - 63,6% |
 <!-- /tableau -->
 
@@ -1679,20 +1679,20 @@ Estimation du coût total de l’insécurité routière en 2024 selon le rapport
 | --- | --- | --- | --- | --- |
 |  | Tué | - | 4 159 | 6 680 |
 | Valeurs tutélaires (k€) | Blessé grave MAIS3+ * | - | 520 | 1036 |
-| + | Blessé hospitalisé non grave | - | 520 | 835 |
-| + | Blessé léger | - | 21 | 33 |
-| + | Dégât matériel | - | 6 | 6 |
+|  | Blessé hospitalisé non grave | - | 520 | 835 |
+|  | Blessé léger | - | 21 | 33 |
+|  | Dégât matériel | - | 6 | 6 |
 | Evol. | 2023-2024 | - | 3,7% | 3,7% |
 | valeurs | 2019-2024 | - | 17,2% | 17,2% |
 |  | Tué | 3 193 | 13,3 | 21,3 |
 |  | Blessé grave MAIS3+ * | 15 924 | 8,3 | 16,5 |
 | › Coût | Blessé hospitalisé non grave | 31 848 | 16,6 | 26,6 |
-| + (Md €) | Blessé léger | 187 839 | 3,9 | 6,3 |
-| + | Accident corporel | 180 027 | 1,1 | 1,1 |
-| + | Accident matériel | 1 816 800 | 11,6 | 11,6 |
+| › (Md €) | Blessé léger | 187 839 | 3,9 | 6,3 |
+| › | Accident corporel | 180 027 | 1,1 | 1,1 |
+| › | Accident matériel | 1 816 800 | 11,6 | 11,6 |
 |  | 2024 | - | 54,8 | 83,4 |
 | › Coût total (Md€) | 2023 | - | 52,7 | 80,3 |
-| + | 2019 | - | 48,4 | 73,3 |
+| › | 2019 | - | 48,4 | 73,3 |
 
 *Le nombre de blessés selon la gravité est estimé d’après la modélisation ONISR – UGE (voir page 192). Pour le calcul des coûts, dans l’attente des résultats de travaux complémentaires à VALOR, les blessés MAIS3+ et MAIS1-2 sont ensuite ré-partis en blessés hospitalisés non graves (2 fois le nombre de MAIS3+) et blessés légers (le reste). Le nombre d’accidents corporels est estimé grâce au ratio victimes estimées/victimes enregistrées dans le BAAC.
 <!-- /tableau -->
@@ -4138,12 +4138,12 @@ Selon l'âge
 | › 3 véhicules ou +, sans piéton | 46 | 17% | 18 | 14% | 121 | 6% | 15 | 6% | 10 | 2% |
 | Dans un accident impliquant un conduct |  |  |  |  |  |  |  |  |  |  |
 | › novice | 63 | 24% | 30 | 24% | 429 | 22% | 52 | 19% | 63 | 13% |
-| + avec alcool illégal ou positif aux stupéfiants* | 103 | 39% | 51 | 41% | 778 | 40% | 114 | 42% | 176 | 36% |
-| + avec alcool illégal* | 66 | 25% | 37 | 30% | 598 | 30% | 67 | 25% | 136 | 28% |
-| + positif aux stupéfiants* | 60 | 23% | 24 | 19% | 362 | 18% | 76 | 28% | 94 | 19% |
+| › avec alcool illégal ou positif aux stupéfiants* | 103 | 39% | 51 | 41% | 778 | 40% | 114 | 42% | 176 | 36% |
+| › avec alcool illégal* | 66 | 25% | 37 | 30% | 598 | 30% | 67 | 25% | 136 | 28% |
+| › positif aux stupéfiants* | 60 | 23% | 24 | 19% | 362 | 18% | 76 | 28% | 94 | 19% |
 | › avec attention perturbée ou téléphone | 36 | 14% | 18 | 14% | 226 | 12% | 41 | 15% | 85 | 17% |
-| + fatigué ou ayant eu un malaise | 40 | 15% | 26 | 21% | 248 | 13% | 25 | 9% | 97 | 20% |
-| + de VU ou de PL | 93 | 35% | 50 | 40% | 420 | 21% | 38 | 14% | 91 | 18% |
+| › fatigué ou ayant eu un malaise | 40 | 15% | 26 | 21% | 248 | 13% | 25 | 9% | 97 | 20% |
+| › de VU ou de PL | 93 | 35% | 50 | 40% | 420 | 21% | 38 | 14% | 91 | 18% |
 
 * Estimation sur l'ensemble de la mortalité à partir des personnes pour lesquelles l'information est renseignée. Pour la ceinture, les pourcentages se rapportent aux usagers des véhicules soumis à l'obligation de ceinture.
 <!-- /tableau -->
@@ -12626,13 +12626,13 @@ Tous véhicules
 | PR morts | 2 019 | 1 722 | 297 | 85% |
 | PR vivants | 1 111 | 903 | 208 | 81% |
 | Pers. non PR tuées… | 1 174 | 743 | 431 | 63% |
-| + par un PR vivant… | 1 028 | 644 | 384 | 63% |
+| par un PR vivant… | 1 028 | 644 | 384 | 63% |
 | Homme | 834 | 522 | 312 | 63% |
 | Femme | 194 | 122 | 72 | 63% |
-| + par un PR mort… | 126 | 83 | 43 | 66% |
+| par un PR mort… | 126 | 83 | 43 | 66% |
 | Homme | 110 | 73 | 37 | 66% |
 | Femme | 16 | 10 | 6 | 63% |
-| + sans PR | 20 | 16 | 4 | 80% |
+| sans PR | 20 | 16 | 4 | 80% |
 <!-- /tableau -->
 
 Lecture : 384 femmes sont tuées par un présumé responsable vivant

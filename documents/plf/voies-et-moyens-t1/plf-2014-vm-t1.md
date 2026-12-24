@@ -350,19 +350,19 @@ Enfin, comme précédemment mentionné, l’instauration d’une cotisation sur 
 |  | Mesure de › périmètre | Mesure de transfert › Collectivités › territoriales | Mesure de transfert › Sécurité › sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 43 357 | -1 797 032 |  | 143 000 | -1 610 675 |
-| Autres impôts directs perçus par voie d’émission de rôles  Affectation de nouvelles ressources dynamiques aux régions en |  | -1 430 710 |  |  | -1 430 710 |
-| + substitution de la dotation générale de décentralisation liée à la « formation professionnelle » |  | -600 710 |  |  | -600 710 |
+| Autres impôts directs perçus par voie d’émission de rôles  Affectation de nouvelles ressources dynamiques aux régions en substitution de la dotation générale de décentralisation liée à la « formation professionnelle » |  | -1 430 710 |  |  | -1 430 710 |
+| + |  | -600 710 |  |  | -600 710 |
 |  Mise en oeuvre du Pacte de confiance et de responsabilité entre l’Etat |  |  |  |  |  |
 | › et les collectivités locales pour les départements et renforcement de la péréquation |  | -830 000 |  |  | -830 000 |
 | › Taxe sur les locaux à usage de bureaux, les locaux commerciaux et de |  |  |  |  |  |
 | › stockage |  |  |  | -136 000 | -136 000 |
 | ››  Relèvement du plafond de taxe affectée à la Société du Grand Paris |  |  |  | -136 000 | -136 000 |
-| › Recettes diverses  Prélèvement sur le fonds de roulement des chambres de commerce et |  |  |  | 150 000 | 150 000 |
-| + d’industrie |  |  |  | 170 000 | 170 000 |
+| › Recettes diverses  Prélèvement sur le fonds de roulement des chambres de commerce et d’industrie |  |  |  | 150 000 | 150 000 |
+| + |  |  |  | 170 000 | 170 000 |
 |  Fixation des plafonds 2014 des taxes affectées aux opérateurs et à |  |  |  |  |  |
 | › divers organismes chargés de missions de service public |  |  |  | -20 000 | -20 000 |
-| › Taxe intérieure de consommation sur les produits énergétiques  Transfert aux départements au titre de la correction de leur droit à |  | -366 322 |  |  | -366 322 |
-| + compensation RSA |  | -17 991 |  |  | -17 991 |
+| › Taxe intérieure de consommation sur les produits énergétiques  Transfert aux départements au titre de la correction de leur droit à compensation RSA |  | -366 322 |  |  | -366 322 |
+| + |  | -17 991 |  |  | -17 991 |
 |  Transfert aux départements afin de procéder à des ajustements non |  |  |  |  |  |
 | › pérennes des compensations RSA |  | -26 616 |  |  | -26 616 |
 | ›  Transfert à Mayotte |  | -20 000 |  |  | -20 000 |
@@ -385,8 +385,8 @@ Enfin, comme précédemment mentionné, l’instauration d’une cotisation sur 
 | ››  Plafonnement des ressources affectées à l’ADEME |  |  |  | 50 000 | 50 000 |
 | › Prélèvement sur les jeux de cercle en ligne | 5 000 |  |  |  | 5 000 |
 | ››  Rebudgétisation des prélèvements sur les jeux affectés au CMN | 5 000 |  |  |  | 5 000 |
-| › Taxe sur les transactions financières  Affectation d’une fraction de la taxe sur les transactions financières à |  |  |  | -40 000 | -40 000 |
-| + l’aide publique au développement |  |  |  | -40 000 | -40 000 |
+| › Taxe sur les transactions financières  Affectation d’une fraction de la taxe sur les transactions financières à l’aide publique au développement |  |  |  | -40 000 | -40 000 |
+| + |  |  |  | -40 000 | -40 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->

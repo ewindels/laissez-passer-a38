@@ -2339,9 +2339,9 @@ EPLE : collèges. Politique réglementaire - Décret n° 96-465 du 29 mai 1996 m
 |  | 6ème | 615 648 |
 | Nombre d’élèves en premier cycle | 5ème | 600 542 |
 |  | 4ème | 628 977 |
-| + (y compris classes de 1er cycle situées | 3ème | 625 653 |
+| (y compris classes de 1er cycle situées | 3ème | 625 653 |
 |  | CPA-CLIPA, UPI, classes-relais | 7 918 |
-| + en lycée ou | dont UPI | 7 219 |
+| en lycée ou | dont UPI | 7 219 |
 | LP, hors |  |  |
 | EREA) | SEGPA | 99 623 |
 | + | total | 2 578 361 |
@@ -2393,11 +2393,11 @@ Le second cycle général et technologique en 2005-2006 (FM + DOM, public)
 | Classes de 2nde | 424 461 |
 | Classes de 1ère | 384 165 |
 | Nombre d’élèves dont voie générale | 251 656 |
-| + en 2nd cycle GT voie technologique | 132 509 |
-| + (y compris en LP, hors Classes terminales | 395 239 |
+| en 2nd cycle GT voie technologique (y compris en LP, hors Classes terminales | 132 509 |
+| + | 395 239 |
 | EREA) dont voie générale | 253 621 |
-| + voie technologique | 141 618 |
-| + total | 1 203 865 |
+| voie technologique | 141 618 |
+| total | 1 203 865 |
 | Nombre de LEGT | 1 553 |
 | < 200 élèves | 1,0% |
 | dont % ayant des effectifs entre 200 et 600 élèves | 18,7 % |
@@ -8283,28 +8283,28 @@ INDICATEUR 1.3 : Coût des examens des élèves et des concours de personnels pa
 | --- | --- | --- | --- | --- | --- |
 | euro |  |  |  | - | - |
 | euro | 1,38 |  |  |  | (*) |
-| + euro | 2,71 |  |  | 2,6 | (*) |
-| + euro | 3,55 |  |  |  | (*) |
+| euro | 2,71 |  |  | 2,6 | (*) |
+| euro | 3,55 |  |  |  | (*) |
 | euro |  |  |  | - | - |
 | euro | 21,3 |  |  | 20,9 | 20,7 |
-| + euro | 30,04 |  |  | 29,2 | 28,5 |
-| + euro | 42,75 |  |  | 37,8 | 35,3 |
+| euro | 30,04 |  |  | 29,2 | 28,5 |
+| euro | 42,75 |  |  | 37,8 | 35,3 |
 | euro |  |  |  | - | - |
 | euro | 48,88 |  |  | 47,9 | 47,4 |
-| + euro | 60,81 |  |  | 58,4 | 57,2 |
-| + euro | 74,13 |  |  | 69,2 | 66,7 |
+| euro | 60,81 |  |  | 58,4 | 57,2 |
+| euro | 74,13 |  |  | 69,2 | 66,7 |
 | euro |  |  |  | - | - |
 | euro | 108,5 |  |  | 106,3 | 105,2 |
-| + euro | 133,6 |  |  | 126,9 | 123,6 |
-| + euro | 159,7 |  |  | 150,0 | 145,1 |
+| euro | 133,6 |  |  | 126,9 | 123,6 |
+| euro | 159,7 |  |  | 150,0 | 145,1 |
 | euro |  |  |  | - | - |
 | euro | 115,4 |  |  | 114,2 | 113,6 |
-| + euro | 155,1 |  |  | 152,0 | 150,4 |
-| + euro | 219,2 |  |  | 202,9 | 194,8 |
+| euro | 155,1 |  |  | 152,0 | 150,4 |
+| euro | 219,2 |  |  | 202,9 | 194,8 |
 | euro |  |  |  | - | - |
 | euro | 139,68 |  |  | 136,9 | 135,5 |
-| + euro | 201,50 |  |  | 191,43 | 186,4 |
-| + euro | 288,89 |  |  | 274,4 | 259,9 |
+| euro | 201,50 |  |  | 191,43 | 186,4 |
+| euro | 288,89 |  |  | 274,4 | 259,9 |
 <!-- /tableau -->
 
 2010 Cible
@@ -8489,7 +8489,7 @@ INDICATEUR 2.5 : Part des surnombres disciplinaires
 | % nombre et % | 1,44 |  | 1,40 |  |  |
 | + | 159,76 |  | 34,69 | - | - |
 | + | 0,55 |  | 0,12 |  |  |
-| + nombre et % | 377,48 |  | 309,13 | - | - |
+| nombre et % | 377,48 |  | 309,13 | - | - |
 |  | 5,06 |  | 4,20 |  |  |
 | nombre et | 134,32 |  | 46,02 | - | - |
 | % nombre et | 1,15 |  | 0,39 |  |  |
@@ -8501,7 +8501,7 @@ INDICATEUR 2.5 : Part des surnombres disciplinaires
 | % nombre et % | 2,29 |  | 2,76 |  |  |
 | + | 227,87 |  | 182,88 | - | - |
 | + | 15,98 |  | 13,06 |  |  |
-| + nombtre et | 96,12 |  | 64,04 | - | - |
+| nombtre et | 96,12 |  | 64,04 | - | - |
 | % nombre et | 4,44 |  | 2,92 |  |  |
 | + | 516,12 |  | 502,60 | - | - |
 | % nombre et | 1,75 |  | 1,70 |  |  |
@@ -8510,14 +8510,14 @@ INDICATEUR 2.5 : Part des surnombres disciplinaires
 |  |  |  |  | - | - |
 | nombre et % | 225,25 |  | 110,91 | - | - |
 | + | 5,17 |  | 2,50 |  |  |
-| + nombre et % | 86,67 |  | 71,23 | - | - |
+| nombre et % | 86,67 |  | 71,23 | - | - |
 | + | 2,20 |  | 1,80 |  |  |
 | nombre et % | 284,26 |  | 318,64 | - | - |
 | + | 0,49 |  | 0,55 |  |  |
 |  |  |  |  | - | - |
 | nombre et % | 23,58 |  | 30,87 | - | - |
 | + | 0,12 |  | 0,16 |  |  |
-| + nombre et | 94,58 |  | 109,92 | - | - |
+| nombre et | 94,58 |  | 109,92 | - | - |
 | % | 0,85 |  | 0,97 |  |  |
 <!-- /tableau -->
 

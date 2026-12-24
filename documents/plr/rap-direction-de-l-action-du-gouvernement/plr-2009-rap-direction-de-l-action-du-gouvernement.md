@@ -2481,7 +2481,7 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | --- | --- | --- | --- | --- | --- | --- |
 | Autres séminaires et stages | 1 931 |  | 676 |  | 62 | 2 669 |
 | + | 1 878 |  | 533 |  | 40 | 2 451 |
-| + session en région | 1 315 |  | 563 |  | 44 | 1 922 |
+| session en région | 1 315 |  | 563 |  | 44 | 1 922 |
 | + | 1 336 |  | 589 |  | 28 | 1 953 |
 | Session nationale | 1 127 |  | 828 |  | 46 | 2 001 |
 | + | 1 110 |  | 701 |  | 30 | 1 841 |

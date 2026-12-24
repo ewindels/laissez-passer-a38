@@ -4404,7 +4404,7 @@ Chapitre 2. Les dépenses fiscales
 | › 160201 |  |  | Exonération des sommes perçues dans le cadre de l’attribution du prix Nobel ou de récompenses internationales de niveau équivalent au prix Nobel dans les domaines littéraire, artistique ou scientifique | 1 000 000 |  | epsilon |  | epsilon |  |
 | › 160406 |  |  | Abattement de 50 % sur le bénéfice imposable des jeunes artistes de la création plastique | 1 000 000 |  | 1 000 000 |  | 1 000 000 |  |
 | › 210203 |  | Déduction sur cinq ans du prix d’acquisition des œuvres originales d’artistes vivants |  | 3 000 000 |  | 3 000 000 |  | 3 000 000 |  |
-| + | 210318 |  | Crédit d'impôt métiers d'art |  | 46 000 000 |  | 47 000 000 |  | 47 000 000 |
+| › | 210318 |  | Crédit d'impôt métiers d'art |  | 46 000 000 |  | 47 000 000 |  | 47 000 000 |
 | › 320142 |  | Crédit d'impôt pour dépenses de production de spectacles vivants |  | 10 000 000 |  | 15 000 000 |  | 15 000 000 |  |
 | › 320145 |  |  | Crédit d'impôt en faveur des représentations théâtrales d'œuvres dramatiques | 0 |  | 4 000 000 |  | 4 000 000 |  |
 | › 730230 |  |  | Taux de 10 % applicable aux droits d'admission aux expositions, sites et installations à caractère culturel, ludique, éducatif et professionnel ainsi qu'aux loteries foraines (fusionnée avec la dépense fiscale n°730229 au PLF 2021) | 180 000 000 |  | 190 000 000 |  | 200 000 000 |  |
@@ -4413,7 +4413,7 @@ Chapitre 2. Les dépenses fiscales
 | › 740103 |  |  | Franchise en base pour les auteurs et les interprètes des œuvres de l’esprit dont le chiffre d’affaires, revalorisé chaque année, n’excède pas la limite fixée au III de l’article | 6 000 000 |  | 7 000 000 |  | 7 000 000 |  |
 |  |  |  | 293 B du CGI |  |  |  |  |  |  |
 | › DIRECTION GENERALE DES MEDIAS ET DES INDUSTRIES CULTURELLES |  |  |  | 965 000 000 |  | 1 160 000 000 |  | 1 220 000 000 |  |
-| + | 180 - Presse et Médias |  |  | 559 000 000 |  | 599 000 000 |  | 619 000 000 |  |
+| › | 180 - Presse et Médias |  |  | 559 000 000 |  | 599 000 000 |  | 619 000 000 |  |
 | › 040110 |  |  | Exonération de cotisation sur la valeur ajoutée en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits au Conseil supérieur des messageries de presse et revêtent la qualité de diffuseurs de presse spécialistes | 3 000 000 |  | 3 000 000 |  | 3 000 000 |  |
 | › 090110 |  |  | Exonération en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits au Conseil supérieur des messageries de presse et revêtent la qualité de diffuseurs de presse spécialistes | 5 000 000 |  | 5 000 000 |  | 5 000 000 |  |
 | 110263 |  |  | Réduction d’impôt des particuliers accordée au titre des souscriptions en numéraire au capital d’entreprises de presse | epsilon |  | epsilon |  | epsilon |  |
@@ -4423,13 +4423,13 @@ Chapitre 2. Les dépenses fiscales
 | › 730233 |  |  | Taux de 10 % applicable aux abonnements souscrits pour recevoir des services de télévision | 345 000 000 |  | 375 000 000 |  | 390 000 000 |  |
 | › 730305 |  |  | Taux de 2,10 % applicable aux publications de presse | 145 000 000 |  | 155 000 000 |  | 160 000 000 |  |
 | › 334 - Livre et industries culturelles |  |  |  | 406 000 000 |  | 561 000 000 |  | 601 000 000 |  |
-| + | 320128 |  | Crédit d'impôt phonographique |  | 12 000 000 |  | 12 000 000 |  | 12 000 000 |
+| › | 320128 |  | Crédit d'impôt phonographique |  | 12 000 000 |  | 12 000 000 |  | 12 000 000 |
 | › 320144 |  | Crédit d'impôt pour dépenses de création audiovisuelle et cinématographique, redevances versées aux organismes de gestion collective et rémunérations versées directement aux auteurs |  | 0 |  | 4 000 000 |  | nc |  |
 | › 320148 |  |  | Crédit d'impôt pour dépenses d'édition d'œuvres musicales |  |  |  |  | 2 000 000 |  |
 | › CENTRE NATIONAL DU CINEMA ET DE L'IMAGE ANIMEE |  |  |  | 394 000 000 |  | 545 000 000 |  | 587 000 000 |  |
-| + | 110244 |  | SOFICA (réduction personnes physiques) |  | 29 000 000 |  | 34 000 000 |  | 35 000 000 |
-| + | 320121 |  | Crédit d'impôt cinéma |  | 85 000 000 |  | 160 000 000 |  | 101 000 000 |
-| + | 320129 |  | Crédit d'impôt audiovisuel |  | 140 000 000 |  | 188 000 000 |  | 219 000 000 |
+| › | 110244 |  | SOFICA (réduction personnes physiques) |  | 29 000 000 |  | 34 000 000 |  | 35 000 000 |
+| › | 320121 |  | Crédit d'impôt cinéma |  | 85 000 000 |  | 160 000 000 |  | 101 000 000 |
+| › | 320129 |  | Crédit d'impôt audiovisuel |  | 140 000 000 |  | 188 000 000 |  | 219 000 000 |
 |  | 320140 |  | Crédit d'impôt international |  | 77 000 000 |  | 120 000 000 |  | 201 000 000 |
 |  | 320135 |  | Crédit d'impôt jeux vidéos |  | 63 000 000 |  | 43 000 000 |  | 31 000 000 |
 | › AVANCES A L'AUDIOVISUEL PUBLIC |  |  |  | 627 000 000 |  | 0 |  | 0 |  |

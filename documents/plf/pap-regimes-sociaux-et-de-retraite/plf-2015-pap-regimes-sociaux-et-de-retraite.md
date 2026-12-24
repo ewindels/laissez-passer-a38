@@ -1445,24 +1445,24 @@ PRESENTATION SOMMAIRE DE LA SECTION DE FONCTIONNEMENT DU BUDGET 2014 (PREVISIONS
 | Toutes dépenses › Nature des opérations | prévision d'exécution 2014 ajustée en k€ | projet de budget 2015 en k€ |
 | --- | --- | --- |
 | DEPENSES DE PENSIONS ET PRESTATIONS |  |  |
-| prestations légales vieillesse | 1 080 854 | 1 070 713 |
-| + prestations d'incapacté permanente | 58 712 | 58 895 |
-| + prestations maladie-maternité-accident du travail-maladies professionnelles et prestations diverses | 376 765 | 376 765 |
-| + action sanitaire et sociale (BR 2014 pris en compte) | 8 450 | 8 000 |
+| prestations légales vieillesse prestations d'incapacté permanente prestations maladie-maternité-accident du travail-maladies professionnelles et prestations diverses | 1 080 854 | 1 070 713 |
+| + | 58 712 | 58 895 |
+| + | 376 765 | 376 765 |
+| action sanitaire et sociale (BR 2014 pris en compte) | 8 450 | 8 000 |
 | participations, contributions et régularisations sur opérations techniques (admissions en non valeur, annulation d'opération sur exercice antérieur, participation et contribution à des fonds nationaux…) | 51 034 | 48 094 |
-| + charges exceptionnelles techniques | 1 000 | 1 000 |
-| + provisions pour prestations | 48 920 | 48 920 |
-| + dépenses de fonctionnement courant (personnel, fonctionnement, informatique, charges exceptionnelles, amortissements et provisions) (BR 2014 pris en compte) | 34 350 | 32 977 |
+| charges exceptionnelles techniques | 1 000 | 1 000 |
+| provisions pour prestations | 48 920 | 48 920 |
+| dépenses de fonctionnement courant (personnel, fonctionnement, informatique, charges exceptionnelles, amortissements et provisions) (BR 2014 pris en compte) | 34 350 | 32 977 |
 | TOTAL DES DEPENSES | 1 660 086 | 1 645 364 |
 | RECETTES |  |  |
 | cotisations et contributions | 157 000 | 157 000 |
-| + compensations inter-régimes-transferts-CSG-FSV-autres | 206 433 | 206 000 |
-| + prise en charge des éxonérations et impôts et taxes (tabacs) | 69 000 | 69 000 |
-| + autres produits | 1 400 | 1 400 |
+| compensations inter-régimes-transferts-CSG-FSV-autres | 206 433 | 206 000 |
+| prise en charge des éxonérations et impôts et taxes (tabacs) | 69 000 | 69 000 |
+| autres produits | 1 400 | 1 400 |
 | produits exceptionnels | 400 | 400 |
-| + reprises sur amortissements et provisions | 47 000 | 47 000 |
-| + subvention Etat (programme 197) | 825 498 | 852 953 |
-| + contribution régime général (CNAMTS)* | 274 400 | 311 611 |
+| reprises sur amortissements et provisions | 47 000 | 47 000 |
+| subvention Etat (programme 197) | 825 498 | 852 953 |
+| contribution régime général (CNAMTS)* | 274 400 | 311 611 |
 | prélèvement sur réserves | 78 955 | - |
 | TOTAL DES RECETTES | 1 660 086 | 1 645 364 |
 
@@ -1477,42 +1477,42 @@ PRESENTATION SOMMAIRE DE LA SECTION DE FONCTIONNEMENT DU BUDGET 2014 (PREVISIONS
 | --- | --- | --- |
 | DEPENSES DE PENSIONS ET PRESTATIONS |  |  |
 | prestations légales vieillesse prestations d'incapacté permanente prestations maladie-maternité-accident du travail-maladies professionnelles et prestations diverses | 1 080 854 | 1 070 713 |
-| + action sanitaire et sociale | 5 684 | 5 214 |
-| + participations, contributions et régularisations sur opérations techniques | 5 000 | 3 000 |
-| + charges exceptionnelles techniques | 500 | 500 |
+| action sanitaire et sociale | 5 684 | 5 214 |
+| participations, contributions et régularisations sur opérations techniques | 5 000 | 3 000 |
+| charges exceptionnelles techniques | 500 | 500 |
 | provisions pour prestations | 9 920 | 9 920 |
-| + dépenses de fonctionnement courant (personnel, fonctionnement, informatique, charges exceptionnelles, amortissements et provisions) | 10 667 | 10 256 |
+| dépenses de fonctionnement courant (personnel, fonctionnement, informatique, charges exceptionnelles, amortissements et provisions) | 10 667 | 10 256 |
 | TOTAL DES DEPENSES | 1 112 625 | 1 099 603 |
 | RECETTES |  |  |
 | cotisations et contributions | 115 000 | 115 000 |
-| + compensations inter-régimes-transferts-CSG-FSV-autres | 80 188 | 80 000 |
-| + prise en charge des éxonérations et impôts et taxes (tabacs) | 41 000 | 41 000 |
-| + autres produits | 400 | 400 |
+| compensations inter-régimes-transferts-CSG-FSV-autres | 80 188 | 80 000 |
+| prise en charge des éxonérations et impôts et taxes (tabacs) | 41 000 | 41 000 |
+| autres produits | 400 | 400 |
 | produits exceptionnels | 250 | 250 |
-| + reprises sur amortissements et provisions | 10 000 | 10 000 |
-| + subvention Etat (programme 197) | 825 498 | 852 953 |
+| reprises sur amortissements et provisions | 10 000 | 10 000 |
+| subvention Etat (programme 197) | 825 498 | 852 953 |
 | contribution régime général (CNAMTS) |  |  |
 | prélèvement sur réserves | 40 290 | - |
 | TOTAL DES RECETTES | 1 112 625 | 1 099 603 |
 | Branche maladie (pour information) |  |  |
 | Nature des opérations | prévision d'exécution 2014 ajustée en k€ | projet de budget 2015 en k€ |
 | › DEPENSES DE PENSIONS ET PRESTATIONS prestations légales vieillesse prestations d'incapacté permanente | 58 712 | 58 895 |
-| + prestations maladie-maternité-accident du travail-maladies professionnelles et prestations diverses | 376 765 | 376 765 |
-| + action sanitaire et sociale | 2 766 | 2 786 |
-| + participations, contributions et régularisations sur opérations techniques | 46 034 | 45 094 |
+| › prestations maladie-maternité-accident du travail-maladies professionnelles et prestations diverses | 376 765 | 376 765 |
+| › action sanitaire et sociale | 2 766 | 2 786 |
+| › participations, contributions et régularisations sur opérations techniques | 46 034 | 45 094 |
 | › charges exceptionnelles techniques | 500 | 500 |
-| + provisions pour prestations | 39 000 | 39 000 |
-| + dépenses de fonctionnement courant (personnel, fonctionnement, informatique, charges exceptionnelles, amortissements et provisions) | 23 683 | 22 721 |
+| › provisions pour prestations | 39 000 | 39 000 |
+| › dépenses de fonctionnement courant (personnel, fonctionnement, informatique, charges exceptionnelles, amortissements et provisions) | 23 683 | 22 721 |
 | TOTAL DES DEPENSES | 547 460 | 545 761 |
 | RECETTES |  |  |
 | cotisations et contributions | 42 000 | 42 000 |
-| + compensations inter-régimes-transferts-CSG-FSV-autres | 126 245 | 126 000 |
-| + prise en charge des éxonérations et impôts et taxes (tabacs) | 28 000 | 28 000 |
-| + autres produits | 1 000 | 1 000 |
+| compensations inter-régimes-transferts-CSG-FSV-autres | 126 245 | 126 000 |
+| prise en charge des éxonérations et impôts et taxes (tabacs) | 28 000 | 28 000 |
+| autres produits | 1 000 | 1 000 |
 | produits exceptionnels | 150 | 150 |
-| + reprises sur amortissements et provisions subvention Etat (programme 197) | 37 000 | 37 000 |
-| + contribution régime général (CNAMTS) | 274 400 | 311 611 |
-| + complément contribution CNAMTS prévisionnelle à demander | 38 665 | - |
+| reprises sur amortissements et provisions subvention Etat (programme 197) | 37 000 | 37 000 |
+| contribution régime général (CNAMTS) | 274 400 | 311 611 |
+| complément contribution CNAMTS prévisionnelle à demander | 38 665 | - |
 | TOTAL DES RECETTES | 547 460 | 545 761 |
 <!-- /tableau -->
 
@@ -1968,10 +1968,10 @@ Compte de résultat du régime de retraite des mines en M€
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prestations légales | 1 719,1 | 1 682,5 | 1 628,1 | 1 567,6 | Cotisations sociales | 21,5 | 17,6 | 16,3 | 14,9 |
 | Prestations extralégales | 24,8 | 22,7 | 25,2 | 24,0 | CSG, impôts et taxes affectées | 3,7 | 4,6 | 4,7 | 4,8 |
-| Financement fonds et |  |  |  | 3,1 | Contribution du programme 195 | 1 371,6 | 1 328,5 | 1 385,9 | 1 356,7 |
-| + organismes | 4,8 | 4,8 | 5,6 |  |  |  |  |  |  |
-| Dotations aux provisions, |  |  |  | 4,2 | Transferts entre organismes | 283,9 | 280,7 | 274,7 | 260,4 |
-| + pertes sur céances autres charges | 5,4 | 4,4 | 4,3 |  |  |  |  |  |  |
+| Financement fonds et organismes |  |  |  | 3,1 | Contribution du programme 195 | 1 371,6 | 1 328,5 | 1 385,9 | 1 356,7 |
+| + | 4,8 | 4,8 | 5,6 |  |  |  |  |  |  |
+| Dotations aux provisions, pertes sur céances autres charges |  |  |  | 4,2 | Transferts entre organismes | 283,9 | 280,7 | 274,7 | 260,4 |
+| + | 5,4 | 4,4 | 4,3 |  |  |  |  |  |  |
 | Charges financières | 4,8 | 4,0 | 3,9 | 4,0 | Reprises sur provisions | 9,1 | 5,6 | 4,0 | 4,0 |
 | Personnel | 5,2 | 3,2 | 3,1 | 3,0 | Produits immobilier | 7,2 | 2,2 | 0,0 | 0,0 |
 | Rémunération Caisse des dépôts | 22,6 | 21,8 | 20,5 | 19,8 | Autres produits | 0,1 | 0,0 | 0,6 | 0,4 |

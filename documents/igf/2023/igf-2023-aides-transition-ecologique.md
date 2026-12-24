@@ -451,13 +451,13 @@ Tableau 7 : Exemples de portails d’informations sur les aides à la TEE
 
 | Adresse | Objectif affiché › « La base de données de référence sur les aides | Nombre d’aides recensées | Éditeur(s) › DGE, CMA, Institut |
 | --- | --- | --- | --- |
-| https://www.aides-entreprises.fr/ | aux entreprises ouverte à tous » | 2 061 | supérieur des métiers (ISM) |
-| + https://les-aides.fr/ | « Guide en ligne national sur les aides aux entreprises » | 1 875 | CCI |
-| + https://bpifrance-creation.fr/ | « Base nationale des aides aux entreprises » | 2 061 | Bpifrance (sur la base de « aides-entreprises ») |
+| https://www.aides-entreprises.fr/ https://les-aides.fr/ https://bpifrance-creation.fr/ | aux entreprises ouverte à tous » | 2 061 | supérieur des métiers (ISM) |
+| + | « Guide en ligne national sur les aides aux entreprises » | 1 875 | CCI |
+| + | « Base nationale des aides aux entreprises » | 2 061 | Bpifrance (sur la base de « aides-entreprises ») |
 | https://place-des- | « Un conseil personnalisé |  | Ministères de |
 | entreprises.beta.gouv.fr/ | et de proximité aux TPE & PME » | N.D. | l’économie et du travail (DGE/DGEFP) |
-| http://mission-transition.beta.gouv.fr/ | « Motiver les entreprises à initier leur transition et leur faciliter l’accès aux aides » | 425 | CGDD/Ademe |
-| + https://www.gouvernement.fr/france-2030/appels-a-candidatures | « Les dispositifs de France 2030 » | 67 | Secrétariat général pour l'investissement (SGPI) |
+| http://mission-transition.beta.gouv.fr/ https://www.gouvernement.fr/france-2030/appels-a-candidatures | « Motiver les entreprises à initier leur transition et leur faciliter l’accès aux aides » | 425 | CGDD/Ademe |
+| + | « Les dispositifs de France 2030 » | 67 | Secrétariat général pour l'investissement (SGPI) |
 <!-- /tableau -->
 
 Source : IGF, 2022, « Le versement des aides de l’État » ; sites internet listés consultés en 2023 ; mission.

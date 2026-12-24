@@ -7212,12 +7212,12 @@ Au sein de ces commentaires, on retrouve 2 726 occurrences évoquant le système
 | Référence explicite | Occurrences |
 | --- | --- |
 | « allocations » | 1 022 |
-| + « aides sociales » | 167 |
-| + « primes / primes diverses » (« scolaire », « allaitement », « Noël ») | 723 |
-| + « CAF » | 458 |
+| « aides sociales » | 167 |
+| « primes / primes diverses » (« scolaire », « allaitement », « Noël ») | 723 |
+| « CAF » | 458 |
 | « aides financières » | 356 |
-| + « impôts » | 821 |
-| + « fiscal / fiscalité / système fiscal » | 497 |
+| « impôts » | 821 |
+| « fiscal / fiscalité / système fiscal » | 497 |
 <!-- /tableau -->
 
 Nota : Le recensement des mentions ne permet pas de préjuger de la position des répondants sur ces sujets.

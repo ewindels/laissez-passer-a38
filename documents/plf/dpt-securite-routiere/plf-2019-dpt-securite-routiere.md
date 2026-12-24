@@ -2454,17 +2454,17 @@ Caractéristiques des condamnés pour infractions "papiers" en 2016
 |  | Conduite sans permis › ensemble | Conduite sans permis › % | Conduite malgré suspension de permis › ensemble | Conduite malgré suspension de permis › % | Défaut d'assurance › ensemble | Défaut d'assurance › % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Tous condamnés | 35 980 | 100,0 | 23 769 | 100,0 | 22 603 | 100,0 |
-| + hommes | 32 613 | 90,6 | 22 250 | 93,6 | 19 383 | 85,8 |
-| + femmes | 3 367 | 9,4 | 1 519 | 6,4 | 3 220 | 14,2 |
-| + mineurs | 956 | 2,7 | 0 | 0 | 92 | 0,4 |
+| hommes | 32 613 | 90,6 | 22 250 | 93,6 | 19 383 | 85,8 |
+| femmes | 3 367 | 9,4 | 1 519 | 6,4 | 3 220 | 14,2 |
+| mineurs | 956 | 2,7 | 0 | 0 | 92 | 0,4 |
 | 18-19 ans | 4 454 | 12,4 | 289 | 1,2 | 1 426 | 6,4 |
 | 20-24 ans | 9 036 | 25,1 | 4 196 | 17,7 | 4 948 | 21,9 |
 | 25-29 ans | 6 414 | 17,8 | 4 689 | 19,7 | 4 417 | 19,5 |
 | 30-39 ans | 8 307 | 23,1 | 6 777 | 28,5 | 5 842 | 25,8 |
 | 40-59 ans | 6 059 | 16,8 | 6 810 | 28,7 | 5 287 | 23,4 |
-| 60 ans et plus | 754 | 2,1 | 1 008 | 4,2 | 591 | 2,6 |
-| + âge moyen | 30,1 |  | 35,7 |  | 32,8 |  |
-| + âge médian | 27 |  | 33 |  | 30 |  |
+| 60 ans et plus âge moyen | 754 | 2,1 | 1 008 | 4,2 | 591 | 2,6 |
+| + | 30,1 |  | 35,7 |  | 32,8 |  |
+| âge médian | 27 |  | 33 |  | 30 |  |
 <!-- /tableau -->
 
 Source : Ministère de la justice/SG/SDSE – Fichier statistique du casier judiciaire national - Champ : France métropolitaine et DOM

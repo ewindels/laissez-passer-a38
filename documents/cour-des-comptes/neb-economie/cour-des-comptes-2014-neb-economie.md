@@ -293,9 +293,9 @@ Tableau n°1 : Exécution des crédits en 2014
 | LFR | - 15,7 | -10,9 | -20,5 | -47,1 | 162 | 114,9 |
 | Total des mouvements de crédits dont : | 18,8 | 5,1 | 2,9 | 26,8 |  | 26,8 |
 | reports | 24,3 | 8 | 2,6 | 34,9 |  | 34,9 |
-| + virements |  | -2,9 |  | -2,9 |  | -2,9 |
-| + transferts | -0,3 |  | 0,3 |  |  |  |
-| + décrets d’avances Annulations | -5,2 |  |  | -5,2 |  | -5,2 |
+| virements |  | -2,9 |  | -2,9 |  | -2,9 |
+| transferts | -0,3 |  | 0,3 |  |  |  |
+| décrets d’avances Annulations | -5,2 |  |  | -5,2 |  | -5,2 |
 | Fonds de concours et att. Produits | 11,8 | 19,4 | 1,6 | 32,8 |  | 32,8 |
 | Total des crédits disponibles | 1 027,7 | 474,9 | 475,6 | 1 978,2 | 1 837 | 3 815,2 |
 | Crédits consommés | 881,4 | 457,3 | 470,4 | 1 809,1 | 1 837 | 3 646,1 |
@@ -305,9 +305,9 @@ Tableau n°1 : Exécution des crédits en 2014
 | LFR | - 16,5 | -10,9 | -22,3 | -49,7 | 162 | 112,3 |
 | Total des mouvements de crédits dont : | 157,3 | 4,5 | 3,7 | 165,5 |  | 165,5 |
 | reports | 162,8 | 7,4 | 3,4 | 173,6 |  | 173,6 |
-| + virements |  | -2,9 |  | -2,9 |  | -2,9 |
-| + transferts | -0,3 |  | 0,3 |  |  |  |
-| + décrets d’avances Annulations | -5,2 |  |  | -5,2 |  | -5,2 |
+| virements |  | -2,9 |  | -2,9 |  | -2,9 |
+| transferts | -0,3 |  | 0,3 |  |  |  |
+| décrets d’avances Annulations | -5,2 |  |  | -5,2 |  | -5,2 |
 | Fonds de concours et att. Produits | 11,8 | 19,4 | 1,6 | 32,8 |  | 32,8 |
 | Total des crédits disponibles | 1 175,8 | 470,0 | 474,6 | 2 120,4 | 1 837 | 3 957,4 |
 | Crédits consommés | 1 031,9 | 459,3 | 470,0 | 1 961,2 | 1 837 | 3 798,2 |

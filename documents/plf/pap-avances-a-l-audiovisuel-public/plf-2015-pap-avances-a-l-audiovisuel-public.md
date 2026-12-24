@@ -2259,12 +2259,12 @@ Cet indicateur mesure le nombre de vidéos vues sur les sites de France 24 et de
 | --- | --- | --- | --- | --- | --- |
 | millions / semaines millions / semaines | 1,0 | 1,3 |  | Stabilité | Stabilité |
 | + | 0,5 | 0,4 |  | Stabilité | Stabilité |
-| + millions / semaines millions / semaines | 0,6 | 1,4 |  | Stabilité | Stabilité |
+| millions / semaines millions / semaines | 0,6 | 1,4 |  | Stabilité | Stabilité |
 | + | 0,5 | 0,5 |  | Stabilité | Stabilité |
 |  | 40 | 37 |  | Stabilité | Stabilité |
 | millions / semaines millions / semaines | 6,7 | 7,0 |  | Stabilité | Stabilité |
 | + | 6,1 | 6,0 |  | Stabilité | Stabilité |
-| + millions / semaines | 0,6 | 1,0 |  | Stabilité | Stabilité |
+| millions / semaines | 0,6 | 1,0 |  | Stabilité | Stabilité |
 | + | 14 | 14 |  | Stabilité | Stabilité |
 <!-- /tableau -->
 

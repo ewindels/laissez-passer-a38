@@ -1774,10 +1774,10 @@ Indicateur n°1-5 : Efficacité des actions de prévention menées par la CNAMTS
 | --- | --- | --- | --- | --- | --- |
 | Actions de presse et publications | 53 | 131 | 153 | 123 |  |
 | Salons | 7 | 16 | 20 | 10 |  |
-| + nombre de visiteurs | inconnu | 11 225 | 13 621 | 14 578 |  |
+| nombre de visiteurs | inconnu | 11 225 | 13 621 | 14 578 |  |
 | taux de satisfaction des participants | inconnu | 84 % | 89 % | 88 % |  |
 | Colloques, Forum ou conférences débats | 204 | 190 | 201 | 24 |  |
-| + nombre de participants | inconnu | 12 682 | 12 480 | 3 306 | Impact le plus élevé possible |
+| nombre de participants | inconnu | 12 682 | 12 480 | 3 306 | Impact le plus élevé possible |
 | taux de satisfaction des participants | inconnu | 89 % | 90 % | 94 % |  |
 | Autres manifestations | inconnu | 64 | 67 | 16 |  |
 | Nombre de participants | inconnu | 5 456 | 5 343 | 1 281 |  |

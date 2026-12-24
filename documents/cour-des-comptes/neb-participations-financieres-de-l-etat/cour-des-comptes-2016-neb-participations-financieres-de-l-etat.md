@@ -395,9 +395,9 @@ Tableau n° 5 : Programmation et exécution des crédits en 2016
 | LFR | 4 407 998 856 | -2 000 000 000 | 2 407 998 856 |
 | Total des mouvements de crédits | 1 037 383 587 | 0 | 1 037 383 587 |
 | dont : reports | 2 399 343 316 |  | 2 399 343 316 |
-| + virements |  |  | 0 |
-| + transferts |  |  | 0 |
-| + décrets d’avance |  |  | 0 |
+| virements |  |  | 0 |
+| transferts |  |  | 0 |
+| décrets d’avance |  |  | 0 |
 | répartition dépenses accidentelles |  |  | 0 |
 | Annulations | -1 361 959 729 |  | -1 361 959 729 |
 | Fonds de concours et att. produits |  |  | 0 |
@@ -409,9 +409,9 @@ Tableau n° 5 : Programmation et exécution des crédits en 2016
 | Total des mouvements de crédits | 2 399 343 316 | 0 | 2 399 343 316 |
 | dont : |  |  |  |
 | reports | 2 399 343 316 |  | 2 399 343 316 |
-| + virements |  |  | 0 |
-| + transferts |  |  | 0 |
-| + décrets d’avance |  |  | 0 |
+| virements |  |  | 0 |
+| transferts |  |  | 0 |
+| décrets d’avance |  |  | 0 |
 | répartition dépenses accidentelles |  |  | 0 |
 | › Annulations |  |  | 0 |
 | Fonds de concours et att. produits |  |  | 0 |

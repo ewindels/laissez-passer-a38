@@ -406,10 +406,10 @@ En 2010, pour accompagner la montée en charge du RSA tant auprès de nombreuses
 |  | Évolution liée au RSA › en point | Évolution liée au RSA › en % |
 | --- | --- | --- |
 | Taux de pauvreté relatif (à 60%) | -0,5 | -4,4% |
-| + chez les travailleurs | -0,5 | -7,7% |
+| chez les travailleurs | -0,5 | -7,7% |
 | Intensité de la pauvreté relative | -1,4 | -8,3% |
 | Taux de pauvreté ancrée en 2006 | -0,6 | -5,3% |
-| + chez les travailleurs | -0,5 | -9,1% |
+| chez les travailleurs | -0,5 | -9,1% |
 <!-- /tableau -->
 
 Sources : Ines, Drees Champ : ménage ordinaire de France métropolitaine, dont les revenus déclarés sont positifs ou nuls et dont la personne de référence n’est pas étudiante Note de lecture : D'après le modèle de microsimulation INES, le taux de pauvreté relatif à 60% aurait baissé de 0,5 point en 2009 si le RSA était en vigueur toute l’année avec un taux de recours de 100% et en l’absence des autres mesures spécifiques à 2009. Pour 2009, le choix avait été fait de maintenir au titre des indicateurs de performance du programme des indicateurs associés à l’expérimentation du dispositif. Ce sont donc eux qui seront commentés, sur la base notamment des données du rapport définitif d’évaluation du RSA expérimental, transmis au Parlement en appui du projet de loi généralisant le RSA, conformément aux termes de la loi qui avait autorisé l’expérimentation de ce dispositif.
@@ -5144,8 +5144,8 @@ L’organisation territoriale de l’État sur le champ des politiques sanitaire
 |  | 03-05 Gestion du programme "Handicap et dépendance" | 107 282 518 |  |  |  |  | 107 282 518 | 107 282 518 |
 | + |  | 118 288 243 | 782 396 |  | 10 723 635 |  |  | 129 794 274 |
 | › 03-06 | Gestion du programme "Protection maladie" |  |  |  |  |  |  |  |
-|  | 03-07 Gestion du programme | 783 865 |  |  |  |  | 783 865 | 783 865 |
-| + | "Expérimentation en matière de lutte contre la pauvreté" | 757 105 |  |  |  |  |  | 757 105 |
+|  | 03-07 Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" | 783 865 |  |  |  |  | 783 865 | 783 865 |
+| + |  | 757 105 |  |  |  |  |  | 757 105 |
 | › 04 | Gestion des politiques sanitaires | 323 212 649 |  |  |  |  | 323 212 649 | 323 497 649 |
 | + |  | 314 035 971 |  |  | 463 530 |  |  | 314 499 501 |
 |  | 04-01 Gestion du programme "Prévention et sécurité sanitaire" (libellé modifié) | 206 911 179 |  |  |  |  | 206 911 179 | 207 196 179 |
@@ -5197,8 +5197,8 @@ L’organisation territoriale de l’État sur le champ des politiques sanitaire
 |  | 03-05 Gestion du programme "Handicap et dépendance" | 107 282 518 |  |  |  |  | 107 282 518 | 107 282 518 |
 | + |  | 118 288 243 | 0 |  | 11 398 105 |  |  | 129 686 348 |
 | › 03-06 | Gestion du programme "Protection maladie" |  |  |  |  |  |  |  |
-|  | 03-07 Gestion du programme | 783 865 |  |  |  |  | 783 865 | 783 865 |
-| + | "Expérimentation en matière de lutte contre la pauvreté" | 757 105 |  |  |  |  |  | 757 105 |
+|  | 03-07 Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" | 783 865 |  |  |  |  | 783 865 | 783 865 |
+| + |  | 757 105 |  |  |  |  |  | 757 105 |
 | › 04 | Gestion des politiques sanitaires | 323 212 649 |  |  |  |  | 323 212 649 | 323 497 649 |
 | + |  | 314 035 971 |  |  | 0 |  |  | 314 035 971 |
 |  | 04-01 Gestion du programme "Prévention et sécurité sanitaire" (libellé modifié) | 206 911 179 |  |  |  |  | 206 911 179 | 207 196 179 |
@@ -5946,10 +5946,10 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETPT concernés | Mois d’entrée en vigueur de la mesure | Coût 2009 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 | Mesures indemnitaires |  |  | 7 680 000 | 7 680 000 |
-| + revalorisation des primes pérennes | 12 600 | 01 | 5 130 000 | 5 130 000 |
-| + primes non pérennes | 12 600 | 01 | 2 550 000 | 2 550 000 |
+| revalorisation des primes pérennes | 12 600 | 01 | 5 130 000 | 5 130 000 |
+| primes non pérennes | 12 600 | 01 | 2 550 000 | 2 550 000 |
 | Transformations d’emploi (requalification) |  |  | 1 000 000 | 1 000 000 |
-| + impact des Promotions sur la structure des emplois | 860 | 01 | 1 000 000 | 1 000 000 |
+| impact des Promotions sur la structure des emplois | 860 | 01 | 1 000 000 | 1 000 000 |
 | Total | 26 060 |  | 8 680 000 | 8 680 000 |
 <!-- /tableau -->
 

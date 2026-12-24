@@ -558,11 +558,11 @@ Ces éléments expliquent notamment le dépassement de la cible initialement fix
 | Institution | Année | Afrique subsaharienne | Pays les moins avancés (PMA) |
 | --- | --- | --- | --- |
 | Association internationale de développement | 2015 | 56 | 64 |
-| + (Banque Mondiale) | 2014 | 53 | 61 |
+| (Banque Mondiale) | 2014 | 53 | 61 |
 | Fonds africain de développement | 2015 | 100 | 83 |
-| + (Banque africaine de développement) | 2014 | 100 | 87 |
-| Fonds asiatique de développement | 2015 | - | 56 |
-| + (Banque asiatique de développement) | 2014 | - | 37 |
+| (Banque africaine de développement) | 2014 | 100 | 87 |
+| Fonds asiatique de développement (Banque asiatique de développement) | 2015 | - | 56 |
+| + | 2014 | - | 37 |
 | + | 2015 | - | - |
 | Fonds des opérations spéciales et Facilités de financement intermédiaire |  |  |  |
 | (Banque interaméricaine de développement) |  |  |  |
@@ -2533,10 +2533,10 @@ Dans le cadre du transfert de compétences des trésoreries auprès des ambassad
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | itulaires et CDI en administration entrale | 49 | 12 | 7,7 | 46 | 16 |  | 7,9 | -3 | -1 |
-| + itulaires et CDI dans le réseau | 21 |  | 6,9 | 20 |  |  | 9,5 | -1 | -1 |
+| itulaires et CDI dans le réseau | 21 |  | 6,9 | 20 |  |  | 9,5 | -1 | -1 |
 | CDD et volontaires internationaux | 488 |  | 7,9 | 442 |  |  | 8,3 | -46 | -35 |
 | Agents de droit local | 26 |  | 6,1 | 26 |  |  | 8 | 0 | -6 |
-| + otal | 584 | 12 |  | 534 | 16 |  |  | -50 | -43 |
+| otal | 584 | 12 |  | 534 | 16 |  |  | -50 | -43 |
 <!-- /tableau -->
 
 REMARQUES SUR LES CREDITS DE PERSONNEL DES QUATRE PROGRAMMES DU MINISTERE DES AFFAIRES ETRANGERES ET DU DEVELOPPEMENT INTERNATIONAL

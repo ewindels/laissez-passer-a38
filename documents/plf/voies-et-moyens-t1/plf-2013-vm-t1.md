@@ -330,12 +330,12 @@ Enfin, comme précédemment mentionné, l’impôt sur les sociétés sur avis d
 |  | Mesure de › périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité › sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 651 684 | -51 281 | -1 351 697 |  | -751 294 |
-| Autres impôts directs perçus par voie d’émission de rôles  Rattachement de l’impôt sur les sociétés sur avis de mise en | -2 676 000 |  |  |  | -2 676 000 |
-| + recouvrement à l’impôt brut sur les sociétés | -2 676 000 |  |  |  | -2 676 000 |
-| Impôt sur les sociétés  Rattachement de l’impôt sur les sociétés sur avis de mise en | 2 676 000 |  |  |  | 2 676 000 |
-| + recouvrement à l’impôt brut sur les sociétés | 2 676 000 |  |  |  | 2 676 000 |
-| Taxe intérieure de consommation sur les produits énergétiques  Transfert aux départements au titre de la correction de leur droit à | -941 | -51 281 |  |  | -52 222 |
-| + compensation RSA |  | -17 158 |  |  | -17 158 |
+| Autres impôts directs perçus par voie d’émission de rôles  Rattachement de l’impôt sur les sociétés sur avis de mise en recouvrement à l’impôt brut sur les sociétés | -2 676 000 |  |  |  | -2 676 000 |
+| + | -2 676 000 |  |  |  | -2 676 000 |
+| Impôt sur les sociétés  Rattachement de l’impôt sur les sociétés sur avis de mise en recouvrement à l’impôt brut sur les sociétés | 2 676 000 |  |  |  | 2 676 000 |
+| + | 2 676 000 |  |  |  | 2 676 000 |
+| Taxe intérieure de consommation sur les produits énergétiques  Transfert aux départements au titre de la correction de leur droit à compensation RSA | -941 | -51 281 |  |  | -52 222 |
+| + |  | -17 158 |  |  | -17 158 |
 |  Transfert aux départements afin de procéder à des ajustements non |  |  |  |  |  |
 | › pérennes des compensations RSA |  | -18 091 |  |  | -18 091 |
 | ›  Transfert à Mayotte |  | -15 633 |  |  | -15 633 |
@@ -352,18 +352,18 @@ Enfin, comme précédemment mentionné, l’impôt sur les sociétés sur avis d
 |  Transfert de TVA nette aux régimes de sécurité sociale dans le cadre |  |  |  |  |  |
 | › de la simplification des relations État-Sécurité sociale |  |  | -688 697 |  | -688 697 |
 | › Autres taxes  Transfert de la taxe sur les boissons sucrées aux régimes de sécurité |  |  | -214 000 |  | -214 000 |
-| + sociale, dans le cadre de la simplification des relations État-Sécurité sociale |  |  | -153 000 |  | -153 000 |
+| › sociale, dans le cadre de la simplification des relations État-Sécurité sociale |  |  | -153 000 |  | -153 000 |
 |  Transfert de la taxe sur les boissons contenant des édulcorants aux |  |  |  |  |  |
 | › régimes de sécurité sociale, dans le cadre de la simplification des relations État-Sécurité sociale |  |  | -61 000 |  | -61 000 |
-| › Taxe et droits de consommation sur les tabacs  Transfert de droits tabacs aux régimes de sécurité sociale dans le |  |  | -449 000 |  | -449 000 |
-| + cadre de la simplification des relations État-Sécurité sociale |  |  | -449 000 |  | -449 000 |
-| › Contribution de sécurité immobilière  Création de la "contribution de sécurité immobilière", nouvelle | 650 000 |  |  |  | 650 000 |
-| + imposition fiscale instaurée en remplacement du paiement du salaire des conservateurs des hypothèques | 650 000 |  |  |  | 650 000 |
+| › Taxe et droits de consommation sur les tabacs  Transfert de droits tabacs aux régimes de sécurité sociale dans le cadre de la simplification des relations État-Sécurité sociale |  |  | -449 000 |  | -449 000 |
+| + |  |  | -449 000 |  | -449 000 |
+| › Contribution de sécurité immobilière  Création de la "contribution de sécurité immobilière", nouvelle imposition fiscale instaurée en remplacement du paiement du salaire des conservateurs des hypothèques | 650 000 |  |  |  | 650 000 |
+| + | 650 000 |  |  |  | 650 000 |
 | › Recettes non fiscales | -572 000 |  |  |  | -572 000 |
-| › Prélèvement effectué sur les salaires des conservateurs des hypothèques  Suppression du prélèvement sur salaires des Conservateurs des | -586 000 |  |  |  | -586 000 |
-| + hypothèques et création de la contribution de sécurité immobilière en recettes fiscales de l’Etat dans le cadre de la transformation des conservations des hypothèques en postes comptables publics au 1er janvier 2013. | -586 000 |  |  |  | -586 000 |
-| › Récupération d’indus  Modification des modalités de récupération d’indus en matière d’aide | 14 000 |  |  |  | 14 000 |
-| + juridictionnelle | 14 000 |  |  |  | 14 000 |
+| › Prélèvement effectué sur les salaires des conservateurs des hypothèques  Suppression du prélèvement sur salaires des Conservateurs des hypothèques et création de la contribution de sécurité immobilière en recettes fiscales de l’Etat dans le cadre de la transformation des conservations des hypothèques en postes comptables publics au 1er janvier 2013. | -586 000 |  |  |  | -586 000 |
+| + | -586 000 |  |  |  | -586 000 |
+| › Récupération d’indus  Modification des modalités de récupération d’indus en matière d’aide juridictionnelle | 14 000 |  |  |  | 14 000 |
+| + | 14 000 |  |  |  | 14 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -4301,7 +4301,7 @@ Cette hausse s’explique principalement par l’extension du plafonnement à de
 | › Droit de francisation et de navigation hors Corse | Conservatoire de l'espace littoral et des rivages lacustres (CELRL) | 37.000 | 2.000 | 40.000 | 46.000 | 3.000 | 37.000 | 9.000 |
 | › Taxe pour le développement des industries des matériaux de construction | Centre d'étude et de recherche de l'industrie du béton (CERIB) ; Centre technique de matériaux naturels de construction (CTMNC) | 16.300 | 0 | 16.300 | 19.200 | 0 | 16.300 | 2.900 |
 | › Fraction du prélèvement sur les jeux de cercle en ligne | Centre des monuments nationaux | 8.000 | 2.000 | 10.323 | 10.498 | 2.323 | 8.000 | 2.498 |
-| + fraction Distributeurs de la Taxe sur les éditeurs et distributeurs de services de télévision | Centre national du cinéma et de l'image (CNC) | 229.000 | 70.000 | 284.700 | 246.960 | 55.700 | - | 0 |
+| › fraction Distributeurs de la Taxe sur les éditeurs et distributeurs de services de télévision | Centre national du cinéma et de l'image (CNC) | 229.000 | 70.000 | 284.700 | 246.960 | 55.700 | - | 0 |
 | › Prélèvement sur les paris sportifs | Centre national pour le développement du sport (CNDS) | 31.000 | 5.000 | 35.297 | 37.658 | 4.297 | 31.000 | 6.658 |
 | › Fraction du prélèvement sur les jeux de la Française des Jeux | CNDS | 173.800 | 0 | 173.683 | 176.636 | 0 | 173.800 | 2.836 |
 | › Contribution sur la cession à un service de télévision des droits de diffusion de manifestations ou de compétitions sportives | CNDS | 43.400 | 0 | 43.400 | 40.900 | 0 | 43.400 | 0 |
@@ -4335,7 +4335,7 @@ Cette hausse s’explique principalement par l’extension du plafonnement à de
 | Sous-total des taxes plafonnées en LFI 2012 |  | 3.012.616 | 94.600 | 2.989.610 | 3.026.050 | 79.383 | 2.772.616 | 81.919 |
 | II - Extension 2013 du champ du plafonnement |  |  |  |  |  |  |  |  |
 | › fraction ANSES de la taxe additionnelle à la composante sur les stations radio de l’imposition forfaitaire des entreprises de réseaux (TA-IFER Stations Radio) | Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) |  |  | 4.800 | 4.800 |  | 6.000 | 0 |
-| + fraction ANFR de la TA-IFER Stations Radio | Agence nationale des fréquences (ANFR) |  |  | 2.000 | 2.000 |  | 2.000 | 0 |
+| › fraction ANFR de la TA-IFER Stations Radio | Agence nationale des fréquences (ANFR) |  |  | 2.000 | 2.000 |  | 2.000 | 0 |
 | › Taxe sur la cession à titre onéreux des terrains nus devenus constructibles | Agence de service et de paiements (ASP) |  |  | 9.880 | 20.000 |  | 20.000 | 0 |
 | › Taxe pour frais de chambres d’agriculture adossée à la taxe foncière sur les propriétés non bâties (TCA-TFPNB) | Chambres d'agriculture |  |  | 296.800 | 297.000 |  | 297.000 | 0 |
 | › Taxe pour frais de chambres de commerce et d’industrie adossée à la cotisation sur la valeur ajoutée des entreprises (TA-CVAE) | Chambres de commerce et d'industrie |  |  | 859.000 | 838.000 |  | 819.000 | 19.000 |
@@ -5157,7 +5157,7 @@ Les tableaux ci-après présentent les résultats par inter région.
 | a. Nombre d'opérations : |  |  |  |  |  |
 | › vérifications générales 1 | 1954 | 11936 | 3553 | 2754 | 1194 |
 | › dont vérifications-diagnostics arrêtées 1bis | 182 | 1507 | 229 | 219 |  |
-| + vérifications simples et ponctuelles 2 | 434 | 1431 | 1237 | 670 | 473 |
+| › vérifications simples et ponctuelles 2 | 434 | 1431 | 1237 | 670 | 473 |
 | Total 3 | 2388 | 13367 | 4790 | 3424 | 1667 |
 | b. Résultats : |  |  |  |  |  |
 | 1 Droits simples rappelés : |  |  |  |  |  |
@@ -5171,7 +5171,7 @@ Les tableaux ci-après présentent les résultats par inter région.
 | Total des droits simples 10 | 148 | 1 370 | 337 | 246 | 4 196 |
 | 2 Pénalités appliquées (tous impôts) II. Examen contradictoire de l'ensemble de la situation fiscale personnelle (ESFP) 11 | 57 | 752 | 88 | 97 | 650 |
 | a. Nombre d'opérations 12 |  |  |  |  |  |
-| + b. Résultats : | 183 | 1287 | 206 | 239 | 577 |
+| b. Résultats : | 183 | 1287 | 206 | 239 | 577 |
 | 1 Droits simples rappelés 13 | 23 | 87 | 15 | 15 | 264 |
 | 2 Pénalités appliquées (tous impôts) 14 | 16 | 39 | 6 | 6 | 110 |
 | Récapitulation des résultats du contrôle sur place : |  |  |  |  |  |

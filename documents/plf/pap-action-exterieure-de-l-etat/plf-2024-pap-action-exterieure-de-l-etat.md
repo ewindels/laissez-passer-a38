@@ -2158,7 +2158,7 @@ Crédits affectés aux différentes catégories de contributions, en €
 | UNESCO BO EUR | Organisation des Nations unies pour l’éducation, la science et la culture | 7 366 000 |
 | Attractivité | Contributions en faveur de l’attractivité du territoire français pour les OI | 2 985 000 |
 | Autres | Contributions inférieures à 1 million d’euros | 2 048 615 |
-| + (A) Contributions en EUROS aux organisations des Nations unies |  | 93 730 080 |
+| (A) Contributions en EUROS aux organisations des Nations unies |  | 93 730 080 |
 | OCDE | Organisation de coopération et de développement économique | 24 085 123 |
 | OTAN | Organisation du Traité de l’Atlantique Nord | 43 259 148 |
 | OSCE – BU | Organisation pour la sécurité et la coopération en Europe - Budget unifié | 14 824 427 |
@@ -2167,7 +2167,7 @@ Crédits affectés aux différentes catégories de contributions, en €
 | CICR | Comité international de la Croix rouge | 7 500 000 |
 | CPS | Communauté du Pacifique | 2 400 000 |
 | Autres | Contributions inférieures à 1 million d’euros | 3 339 359 |
-| + (B) Contributions en EUROS aux organisations hors Nations unies |  | 110 262 058 |
+| (B) Contributions en EUROS aux organisations hors Nations unies |  | 110 262 058 |
 | Contributions internationales payables en EUROS |  | 202 102 138 |
 <!-- /tableau -->
 

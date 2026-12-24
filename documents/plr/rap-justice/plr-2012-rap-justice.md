@@ -2279,9 +2279,9 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2012 | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effets extension année pleine mesures 2011 ou années précédentes |  |  |  |  |  | 3 380 000 | 5 794 286 |
-| + revalorisation indemnitaire des magistrats | 8 226 | A | Magistrats | 08-2011 | 7 | 3 380 000 | 5 794 286 |
+| revalorisation indemnitaire des magistrats | 8 226 | A | Magistrats | 08-2011 | 7 | 3 380 000 | 5 794 286 |
 | Mesures indemnitaires |  |  |  |  |  | 1 520 000 | 3 648 000 |
-| + revalorisation indemnitaire des magistrats | 8 226 | A | Magistrats | 08-2012 | 5 | 1 520 000 | 3 648 000 |
+| revalorisation indemnitaire des magistrats | 8 226 | A | Magistrats | 08-2012 | 5 | 1 520 000 | 3 648 000 |
 | Total |  |  |  |  |  | 4 900 000 | 9 442 286 |
 <!-- /tableau -->
 
@@ -7017,13 +7017,13 @@ Le tableau suivant retrace les différents mouvements sur le titre 2 :
 |  | AE | CP |
 | --- | --- | --- |
 | LFI | 432 946 409 | 432 946 409 |
-| + réserve de 0,5% sur le titre 2 | -2 164 732 | -2 164 732 |
-| + remboursement des délégués du préfet (décret de transfert) | 1 753 200 | 1 753 200 |
-| + levée de réserve | 2 164 732 | 2 164 732 |
+| réserve de 0,5% sur le titre 2 | -2 164 732 | -2 164 732 |
+| remboursement des délégués du préfet (décret de transfert) | 1 753 200 | 1 753 200 |
+| levée de réserve | 2 164 732 | 2 164 732 |
 | décret d'avance du 30 novembre 2012 | 2 340 000 | 2 340 000 |
-| + décret de virement du 10 décembre 2012 | -1 500 000 | -1 500 000 |
-| + décret de virement du 18 décembre 2012 | -2 040 000 | -2 040 000 |
-| + crédits ouverts | 433 499 609 | 433 499 609 |
+| décret de virement du 10 décembre 2012 | -1 500 000 | -1 500 000 |
+| décret de virement du 18 décembre 2012 | -2 040 000 | -2 040 000 |
+| crédits ouverts | 433 499 609 | 433 499 609 |
 <!-- /tableau -->
 
 <!-- p. 177 -->
@@ -7045,13 +7045,13 @@ Le tableau suivant retrace les différents mouvements sur le hors titre 2 :
 |  | AE | CP |
 | --- | --- | --- |
 | PLF | 359 237 691 | 339 237 691 |
-| + amendements | -132 920 | -132 920 |
+| amendements | -132 920 | -132 920 |
 | LFI | 359 104 771 | 339 104 771 |
 | LFR n° 2012-354 du 14 mars 2012 | -955 417 | -955 417 |
 | Annulations | -4 528 433 | -11 728 433 |
 | Reports (arrêté du 28 mars 2012 - JO du 31 mars 2012) hors AENE | 658 174 | 1 405 210 |
 | FDC | 429 352 | 429 352 |
-| + crédits ouverts | 354 708 447 | 328 255 483 |
+| crédits ouverts | 354 708 447 | 328 255 483 |
 <!-- /tableau -->
 
 Concernant les crédits du hors titre 2, si la loi de finances rectificative n° 2012-354 du 14 mars 2012 a diminué les crédits ouverts en LFI 2012 de 955 417 € en AE et en CP, les arrêtés du 28 mars 2012 portant report de crédits les ont augmentés de 658 174 € en AE et de 1 405 210 € en CP.
@@ -9001,11 +9001,11 @@ La dépense effective d’aide juridictionnelle représente les rétributions de
 | Dépense action 01 en CP | 2011 | 2012 | Evolution 2012/2011 |
 | --- | --- | --- | --- |
 | (1) Dépense budgétaire | 344,4 | 292,91 | -14,9 % |
-| + (2) Rétablissements de crédits utilisés | 6,7 | 4,42 |  |
-| + (3) CPAJ | 0 | 54,39 |  |
-| + (4) Crédits disponibles (1) + (2) + (3) | 351,1 | 351,70 |  |
+| (2) Rétablissements de crédits utilisés | 6,7 | 4,42 |  |
+| (3) CPAJ | 0 | 54,39 |  |
+| (4) Crédits disponibles (1) + (2) + (3) | 351,1 | 351,70 |  |
 | (5) Evolution du volant de trésorerie des CARPA | 19,5 | -15,45 |  |
-| + (6) Dépense effective compte tenu de l’évolution de la trésorerie (4) – (5) | 331,6 | 367,18 | 10,7 % |
+| (6) Dépense effective compte tenu de l’évolution de la trésorerie (4) – (5) | 331,6 | 367,18 | 10,7 % |
 <!-- /tableau -->
 
 En 2012, la dépense budgétaire de 292,91 M€ correspond à une dépense effective de 367,18 M€. L’augmentation de 35,6 M€ de la dépense effective, qui est passée de 331,6 M€ en 2011 à 367,2 M€ en 2012, a résulté à la fois :

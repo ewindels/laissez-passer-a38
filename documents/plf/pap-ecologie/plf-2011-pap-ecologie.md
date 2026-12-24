@@ -7891,13 +7891,13 @@ Synthèse des coûts unitaires (Action 7)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | réseau de surveillance DCE Grenelle réseau de surveillance PCB Grenelle | 5 540 000 |  | 5 540 000 | nombre de stations de mesure | 1 900 | 2 915 |  |
 | + | 1 187 000 |  | 1 187 000 | nombre de points de prélèvement | 107 | 11 093 |  |
-| + réseau qualité eaux littorales Grenelle CQEL REPOM entretien du DPF | 800 000 |  | 800 000 | nombre de stations de mesure | 712 | 1 124 |  |
+| réseau qualité eaux littorales Grenelle CQEL REPOM entretien du DPF | 800 000 |  | 800 000 | nombre de stations de mesure | 712 | 1 124 |  |
 | + | 4 212 369 |  | 4 212 369 | linéaire du DPF en km | 7 589 | 555 |  |
 | fonctionnement police hors CQEL fonctionnement CQEL | 6 025 000 | 21 000 000 (2) | 27 025 000 | km de cours d'eau | 360 000 |  | 75 |
 | + | 1 075 000 | 4 800 000 (3) | 5 875 000 | km de côte hors DOM | 5 853 |  | 1 004 |
 | Plans nationaux d’action préservation espèces animation des comités IFRECOR | 3 030 000 |  | 3 030 000 | Nombre de plans mis en œuvre en 2010 | 18 | 168 333 |  |
 | + | 240 000 |  | 240 000 | nombre de comités locaux soutenus | 8 | 30 000 |  |
-| + soutien aux PNR soutien aux CREN | 8 048 000 |  | 8 048 000 | nombre de PNR | 48 | 167 666 |  |
+| soutien aux PNR soutien aux CREN | 8 048 000 |  | 8 048 000 | nombre de PNR | 48 | 167 666 |  |
 | + | 1 329 948 |  | 1 329 948 | nombre de CREN | 22 | 60 452 |  |
 | Soutien aux conservatoires botaniques | 3 000 000 |  | 3 000 000 | Nombre de sièges de CBN | 11 | 150 000 |  |
 | + |  |  |  | Nombre d’antennes ou de projets de CBN | 18 | 75 000 |  |

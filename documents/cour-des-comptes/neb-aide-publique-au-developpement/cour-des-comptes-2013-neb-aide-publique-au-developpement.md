@@ -329,16 +329,16 @@ Source MAE/CHORUS
 | Programme 110 (M€) | AE | CP |
 | --- | --- | --- |
 | Action 1 Aide économique et financière multilatérale | 58,78 | 670,26 |
-| + ss-action 1.1 | 23,78 | 423,84 |
-| + ss-action 1.2 | - | 151,82 |
-| + ss-action 1.3 | 35 | 94,59 |
+| ss-action 1.1 | 23,78 | 423,84 |
+| ss-action 1.2 | - | 151,82 |
+| ss-action 1.3 | 35 | 94,59 |
 | Action 2 Aide économique et financière bilatérale | 323,36 | 309,76 |
-| + ss-action 2.1 | 243,51 | 219 ,74 |
-| + ss-action 2.2 | 38 | 64,5 |
-| + ss-action 2.3 | 3,39 | 3,35 |
+| ss-action 2.1 | 243,51 | 219 ,74 |
+| ss-action 2.2 | 38 | 64,5 |
+| ss-action 2.3 | 3,39 | 3,35 |
 | ss-action 2.4 | 38,517 720 | 22,71 |
 | Action 3 Traitement de la dette des pays pauvres | 1,42 | 114,12 |
-| + ss-action 3.1 | 1,42 | 57,69 |
+| ss-action 3.1 | 1,42 | 57,69 |
 | Total programme 110 | 383, 55 | 1 094, 11 |
 <!-- /tableau -->
 

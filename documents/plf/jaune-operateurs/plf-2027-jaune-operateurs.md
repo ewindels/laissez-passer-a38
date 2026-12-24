@@ -2617,12 +2617,12 @@ Dettes inscrites au bilan (en milliers d'euros)
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
 | Dettes de 1 à 5 ans |  | 78 809 |  |  |  |
-| + convention de mandat avec ANSM pour construction du bâtiment de Lyon | Dettes correspondant à des opérations pour comptes de tiers (dispositifs d'intervention) | 725 | Autres comptes () |  |  |
-| + dettes fiscales et sociales | dettes non financières | 3 407 | Autres comptes () |  | 2026 |
-| + autres dettes non financières | taxe sur produits phytosanitaire | 3 333 | Autres comptes () |  |  |
+| convention de mandat avec ANSM pour construction du bâtiment de Lyon | Dettes correspondant à des opérations pour comptes de tiers (dispositifs d'intervention) | 725 | Autres comptes () |  |  |
+| dettes fiscales et sociales | dettes non financières | 3 407 | Autres comptes () |  | 2026 |
+| autres dettes non financières | taxe sur produits phytosanitaire | 3 333 | Autres comptes () |  |  |
 | autres dettes non financières | coordination de projets de recherche | 65 281 | Autres comptes () |  |  |
-| + dettes fournisseurs | dettes non financières | 5 081 | Autres comptes () |  | 2026 |
-| + autres dettes non financières | recettes diverses reçues correspondant à des montants en attente de régularisation (émission de titre à effectuer, virements rejetés à réimputer) | 982 | Comptes 168 et suivants : autres emprunts et dettes assimilées |  | 2026 |
+| dettes fournisseurs | dettes non financières | 5 081 | Autres comptes () |  | 2026 |
+| autres dettes non financières | recettes diverses reçues correspondant à des montants en attente de régularisation (émission de titre à effectuer, virements rejetés à réimputer) | 982 | Comptes 168 et suivants : autres emprunts et dettes assimilées |  | 2026 |
 | Dettes à plus de 5 ans |  | 21 638 |  |  |  |
 | › Prêt bât. Copernic | Dettes financières | 21 638 | Comptes 168 et suivants : autres emprunts et dettes assimilées |  | 2039 |
 | Total |  | 100 447 |  |  |  |

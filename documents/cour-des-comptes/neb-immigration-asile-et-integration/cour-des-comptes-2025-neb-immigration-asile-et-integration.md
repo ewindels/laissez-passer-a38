@@ -1019,18 +1019,18 @@ Tableau n° 11 : gestion des fonds de concours 2025 pour les programmes 104 et 3
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévisions de rattachement PAP | 104,9 | 104,9 | 104,7 | 104,7 | -0,2 | -0,2 |
 | Reports N-1 |  | 59,2 | 47,74 | 57,9 | -1,6 | -1,3 |
-| + "entrants") (ou reports | 49,3 |  |  |  |  |  |
-| + dt fonds britanniques | 17,7 | 17,8 | 17,9 | 17,9 | 0,2 | 0,1 |
-| + dt fonds européens (FAMI, FSI) | 28,8 | 38,2 | 27,2 | 36,9 | -1,6 | -1,3 |
+| "entrants") (ou reports | 49,3 |  |  |  |  |  |
+| dt fonds britanniques | 17,7 | 17,8 | 17,9 | 17,9 | 0,2 | 0,1 |
+| dt fonds européens (FAMI, FSI) | 28,8 | 38,2 | 27,2 | 36,9 | -1,6 | -1,3 |
 | dt REM | 2,7 | 3,1 | 2,6 | 3,1 | -0,1 | 0,0 |
-| + dt autres | 0,1 | 0,1 | 0,01 | 0,02 | -0,1 | -0,1 |
+| dt autres | 0,1 | 0,1 | 0,01 | 0,02 | -0,1 | -0,1 |
 | Rattachements en cours de gestion | 51 | 51 | 127,6 | 127,6 | 76,6 | 76,58 |
-| + dt fonds britanniques | 0,2 | 0,2 | 5,6 | 5,6 | 5,4 | 5,4 |
-| + dt fonds européens (FAMI, FSI) | 46,5 | 46,5 | 121,7 | 121,7 | 75,2 | 75,2 |
-| + dt REM |  |  | 0,0 | 0,0 | 0,0 | 0 |
+| dt fonds britanniques | 0,2 | 0,2 | 5,6 | 5,6 | 5,4 | 5,4 |
+| dt fonds européens (FAMI, FSI) | 46,5 | 46,5 | 121,7 | 121,7 | 75,2 | 75,2 |
+| dt REM |  |  | 0,0 | 0,0 | 0,0 | 0 |
 | dt autres | 4,3 | 4,3 | 0,4 | 0,4 | -3,9 | -3,9 |
 | Consommations | 52,5 | 46,0 | 58,2 | 56,5 | 5,7 | 10,5 |
-| + dt fonds britanniques |  | 0,03 | 0,4 | 0,2 | 0,4 | 0,2 |
+| dt fonds britanniques |  | 0,03 | 0,4 | 0,2 | 0,4 | 0,2 |
 <!-- /tableau -->
 
 <!-- p. 47 -->

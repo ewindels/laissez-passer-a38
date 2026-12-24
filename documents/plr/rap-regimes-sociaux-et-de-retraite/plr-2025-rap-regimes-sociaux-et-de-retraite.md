@@ -830,11 +830,11 @@ Compte tenu des montants de compensation vieillesse généralisée, de compensat
 | --- | --- |
 | besoin financement régime (a) | 3 504 |
 | CGV (b) | -100 |
-| + contribution CNAV (c) | -180 |
-| + contribution AA (c’) | -119 |
-| + subvention État CNAV (a + b + c + c’) | 3 105 |
+| contribution CNAV (c) | -180 |
+| contribution AA (c’) | -119 |
+| subvention État CNAV (a + b + c + c’) | 3 105 |
 | crédits budgétaires versés | -3 281 |
-| + dette État - régime général signe - : l’État dispose d’une créance sur le régime général | -176 |
+| dette État - régime général signe - : l’État dispose d’une créance sur le régime général | -176 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -912,11 +912,11 @@ Compte tenu des montants de compensation vieillesse généralisée, de compensat
 | --- | --- |
 | besoin financement régime (a) | 905 |
 | CGV (b) | 18 |
-| + contribution CNAV-AA (c) | -32 |
-| + contribution AA (c’) | -20 |
-| + subvention État CNAV (a + b + c + c’) | 871 |
+| contribution CNAV-AA (c) | -32 |
+| contribution AA (c’) | -20 |
+| subvention État CNAV (a + b + c + c’) | 871 |
 | versé CNAV | -886 |
-| + dette État - régime général signe - : l’État dispose d’une créance sur le régime général | -15 |
+| dette État - régime général signe - : l’État dispose d’une créance sur le régime général | -15 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE

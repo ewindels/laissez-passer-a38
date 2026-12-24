@@ -943,10 +943,10 @@ Tableau 4b - Engagements d’aide bilatérale de la France en faveur de l’envi
 | en millions d’euros | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Biodiversité | 2 085 | 1 356 | 295 | 381 | 2 284 | 1 998 | 1 613 |
-| Changement climatique - | 2 788 | 799 | 3 044 | 4 542 | 2 201 |  | 5 087 |
-| + atténuation |  |  |  |  |  | 5 171 |  |
-| Changement climatique - | 1 535 | 552 | 2 348 | 4 596 | 3 813 |  | 3 747 |
-| + adaptation |  |  |  |  |  | 4 317 |  |
+| Changement climatique - atténuation | 2 788 | 799 | 3 044 | 4 542 | 2 201 |  | 5 087 |
+| + |  |  |  |  |  | 5 171 |  |
+| Changement climatique - adaptation | 1 535 | 552 | 2 348 | 4 596 | 3 813 |  | 3 747 |
+| + |  |  |  |  |  | 4 317 |  |
 | Désertification | 193 | 70 | 147 | 1 469 | 78 | 219 | 202 |
 | Environnement | 2 175 | 4 233 | 1 709 | 6 873 | 7 144 | 5 941 | 2 513 |
 <!-- /tableau -->
@@ -3045,11 +3045,10 @@ Les tableaux ci-après présentent (i) les ressources propres et les ressources 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emprunts nets sur les marchés au titre des activités |  | 2 370 | 5 163 | 2 324 | 5 144 | 3 687 | 2 381 |
 |  | Émission sénior | 6 439 | 9 912 | 7 475 | 9 517 | 8 029 | 8 000 |
-| pour compte propre de |  |  |  |  |  |  |  |
-| + l’AFD au titre du financement | Remboursements | -3 369 | -4 415 | -5 151 | -4 373 | -4 092 | -5 469 |
+| pour compte propre de l’AFD au titre du financement | Remboursements | -3 369 | -4 415 | -5 151 | -4 373 | -4 092 | -5 469 |
 |  | Émissions | 0 | 0 | 0 | 0 | 0 | 0 |
 | des facilités de prêts |  |  |  |  |  |  |  |
-| + concessionnels du FMI | Remboursements | -700 | -334 | 0 | 0 | -250 | -150 |
+| concessionnels du FMI | Remboursements | -700 | -334 | 0 | 0 | -250 | -150 |
 | Ressources propres |  | 116 | 160 | 84 | 240 | 363 | 325 |
 | Dividende réinvesti dans l’activité ou résultat mis en réserve |  | 116 | 160 | 84 | 240 | 363 |  |
 | + |  |  |  |  |  |  | 325 |

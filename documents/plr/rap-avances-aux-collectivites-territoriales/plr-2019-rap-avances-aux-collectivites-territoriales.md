@@ -824,15 +824,15 @@ L’amélioration observée en 2019 de cet indicateur est principalement due à 
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Avances sur le montant des impositions |  | 102 727 800 351 | 102 727 800 35 |  | 102 727 800 351 | 102 727 800 351 |
-| + revenant aux régions, départements, |  | 98 935 130 333 | 1 |  | 98 934 406 852 | 98 934 406 852 |
-| + communes, établissements et divers organismes |  |  | 98 935 130 333 |  |  |  |
-| 02 – Avances aux départements sur le |  | 5 902 690 811 | 5 902 690 811 |  | 5 902 690 811 | 5 902 690 811 |
-| + produit de la taxe intérieure de consommation sur les produits pétroliers |  | 5 842 974 167 | 5 842 974 167 |  | 5 842 974 167 | 5 842 974 167 |
-| 03 – Avances aux départements sur les frais |  | 970 009 914 | 970 009 914 |  | 970 009 914 | 970 009 914 |
-| + de gestion de la taxe foncière sur les propriétés bâties |  | 994 298 999 | 994 298 999 |  | 994 298 999 | 994 298 999 |
-| 04 – Avances aux régions sur les frais de |  | 1 004 409 371 | 1 004 409 371 |  | 1 004 409 371 | 1 004 409 371 |
-| + gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  | 981 529 826 | 981 529 826 |  | 981 529 826 | 981 529 826 |
+| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 102 727 800 351 | 102 727 800 35 |  | 102 727 800 351 | 102 727 800 351 |
+| + |  | 98 935 130 333 | 1 |  | 98 934 406 852 | 98 934 406 852 |
+| + |  |  | 98 935 130 333 |  |  |  |
+| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers |  | 5 902 690 811 | 5 902 690 811 |  | 5 902 690 811 | 5 902 690 811 |
+| + |  | 5 842 974 167 | 5 842 974 167 |  | 5 842 974 167 | 5 842 974 167 |
+| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties |  | 970 009 914 | 970 009 914 |  | 970 009 914 | 970 009 914 |
+| + |  | 994 298 999 | 994 298 999 |  | 994 298 999 | 994 298 999 |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  | 1 004 409 371 | 1 004 409 371 |  | 1 004 409 371 | 1 004 409 371 |
+| + |  | 981 529 826 | 981 529 826 |  | 981 529 826 | 981 529 826 |
 | Total des crédits prévus en LFI * |  | 110 604 910 447 | 110 604 910 44 7 |  | 110 604 910 447 | 110 604 910 447 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
 | Total des crédits ouverts |  | 110 604 910 447 | 110 604 910 447 |  | 110 604 910 447 | 110 604 910 447 |

@@ -731,13 +731,13 @@ Pour 2015. Le besoin de financement s’établit à 192,0 Md€, contre 192,3 Md
 | montants en milliards d’euros | Exécution 2013 | Exécution 2014 | 2015 LFI | 2015 révisé | 2016 PLF |
 | --- | --- | --- | --- | --- | --- |
 | Besoin de financement | 185,5 | 179,1 | 192,3 | 192,0 | 200,2 |
-| › Amortissement de titres d’État à moyen et long terme | 106,7 | 103,8 | 116,5 | 116,4 | 127,0 |
-| + valeur nominale | 103,8 | 103,8 | 114,1 | 114,1 | 126,5 |
-| + suppléments d’indexation dus | 2,8 | – | 2,4 | 2,3 | 0,5 |
+| › Amortissement de titres d’État à moyen et long terme valeur nominale suppléments d’indexation dus | 106,7 | 103,8 | 116,5 | 116,4 | 127,0 |
+| + | 103,8 | 103,8 | 114,1 | 114,1 | 126,5 |
+| + | 2,8 | – | 2,4 | 2,3 | 0,5 |
 | › Amortissement des autres dettes (dettes reprises, etc.) | 6,1 | 0,2 | 0,1 | 0,1 | – |
-| › Déficit à financer | 74,9 | 73,6 | 74,4 | 73,0 | 72,0 |
-| + déficit budgétaire | 74,9 | 85,6 | 74,4 | 73,0 | 72,0 |
-| + dotations budgétaires au titre des investissements d’avenir | – | -12,0 | – | – | – |
+| › Déficit à financer déficit budgétaire dotations budgétaires au titre des investissements d’avenir | 74,9 | 73,6 | 74,4 | 73,0 | 72,0 |
+| + | 74,9 | 85,6 | 74,4 | 73,0 | 72,0 |
+| + | – | -12,0 | – | – | – |
 | › Autres besoins de trésorerie * | -2,2 | \+1,5 | \+1,3 | \+2,5 | \+1,2 |
 | Ressources de financement | 185,5 | 179,1 | 192,3 | 192,0 | 200,2 |
 | › Émissions de titres à moyen et long terme, nettes des rachats | 168,8 | 172,0 | 187,0 | 187,0 | 187,0 |

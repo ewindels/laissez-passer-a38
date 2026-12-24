@@ -5838,12 +5838,12 @@ Tableau 1 ● Dépenses prescrites à l’hôpital comptabilisées dans l’enve
 | Nature de prestation | Dépenses totales de soins de ville, en M€ | dont dépenses prescrites à l'hôpital, en M€ | Part |
 | --- | --- | --- | --- |
 | Honoraires médicaux | 17 672 | 266 | 2% |
-| + des omnipraticiens* | 17 418 | 235 | 1% |
-| + des sages-femmes | 254 | 31 | 12% |
+| des omnipraticiens* | 17 418 | 235 | 1% |
+| des sages-femmes | 254 | 31 | 12% |
 | Honoraires paramédicaux | 11 419 | 1 687 | 15% |
-| + des infirmiers | 6 782 | 1 009 | 15% |
-| + des masseurs-kinésithérapeutes | 3 837 | 563 | 15% |
-| + des orthophonistes et orthoptistes | 745 | 112 | 15% |
+| des infirmiers | 6 782 | 1 009 | 15% |
+| des masseurs-kinésithérapeutes | 3 837 | 563 | 15% |
+| des orthophonistes et orthoptistes | 745 | 112 | 15% |
 | des pédicures | 55 | 4 | 6% |
 | Honoraires des dentistes | 3 189 | 7 | 0,2% |
 | Biologie | 3 745 | 715 | 19% |

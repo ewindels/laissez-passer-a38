@@ -2502,20 +2502,20 @@ Degré de réalisation Unité 2015 Réalisation
 | millions / semaines |  | - | - | - |  |  |
 | millions / semaines millions / semaines | 50,9 | 55,0 | 61,2 | 79,8 | 87,1 | 98,0 |
 | + | 24,4 | 25,8 | 26,0 | 27,9 | 26.2 | 27,8 |
-| + millions / semaines millions / semaines | 3,7 | 3,2 | 3,2 | 3 (*) | 8.9 | 11,3 |
+| millions / semaines millions / semaines | 3,7 | 3,2 | 3,2 | 3 (*) | 8.9 | 11,3 |
 | + | 4,9 | 5,1 | 5,1 | 6,7 | 6.4 | 7,5 |
 | millions / semaines millions / semaines | 16,9 | 19,1 | 23,6 | 26,1 | 23.9 | 26,1 |
 | + | 1,0* | 1,9 | 3,3 | 16,1 | 21.6 | 25,3 |
 | + | 65 | 65 | 67 | 71 | 74 | 74 |
-| + millions / semaines millions / semaines | 40 | 41,3 | 40,7 | 40,8 | 46.5 | 46,6 |
+| millions / semaines millions / semaines | 40 | 41,3 | 40,7 | 40,8 | 46.5 | 46,6 |
 |  | 31 | 30,0 | 29,6 | 29,7 | 28.2 | 29,8 |
 | millions / semaines millions / semaines | 5,5** | 4,6 | 4,7 | 4,5 (*) | 11.2 | 11,0 |
 | + | 1,2 | 1,5 | 1,4 | 1,4 | 1.5 | 1,3 |
-| + millions / semaines millions / semaines | 0,3 | 0,4 | 0,2 | 0,3 | 0.9 | 2,0 |
+| millions / semaines millions / semaines | 0,3 | 0,4 | 0,2 | 0,3 | 0.9 | 2,0 |
 | + | 1,4 | 1,4 | 1,4 | 1,4 | 1.4 | 1,0 |
 | millions / semaines | 0,5 | 3,4 | 3,4 | 3,4 | 3.4 | 1,5 |
 | + | 35 | 37 | 37 | 33 | 33 | 31 |
-| + millions / semaines millions / semaines | n.d | ND | 5,4 | 9,2 | 9.8 | 9,3 |
+| millions / semaines millions / semaines | n.d | ND | 5,4 | 9,2 | 9.8 | 9,3 |
 | + | n.d | ND | 3,6 | 7,5 | 7 | 5,5 |
 | millions / semaines | n.d | ND | 1,7 | 1,7 | 2.7 | 3,8 |
 | + | n.d | ND | 19 | 19 | 18 | 14 |

@@ -1326,9 +1326,9 @@ Précisions méthodologiques : Mode de calcul : nombre d’entrées / nombre de 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bases de données Nombre de documents téléchargés | Nombre | 6 536 202 | 13 966 442 | 12 000 000 | 18 000 000 | 20 000 000 | 30 000 000 |
-| + taux de réponses | % | 54 | 61,5 | 80 | 75 | 80 | 90 |
+| taux de réponses | % | 54 | 61,5 | 80 | 75 | 80 | 90 |
 | Périodiques électroniques Nombre de documents téléchargés | Nombre | 13 077 851 | 14 833 366 | 22 000 000 | 16 000 000 | 18 000 000 | 25 000 000 |
-| + taux de réponses | % | 63,5 | 79,6 | 80 | 80 | 85 | 90 |
+| taux de réponses | % | 63,5 | 79,6 | 80 | 80 | 85 | 90 |
 <!-- /tableau -->
 
 Précisions méthodologiques : Enquête statistique générale sur les bibliothèques universitaires, effectuée par voie électronique auprès des universités et autres établissements d’enseignement supérieur. Les réalisations 2006 sont différentes par rapport au RAP 2006 dans la mesure où les données provisoires ont été consolidées pour le PAP 2008. Source des données : DGES. Commentaire : L’augmentation régulière du nombre de documents et d’articles de périodiques téléchargés s’explique par plusieurs facteurs :
@@ -4588,9 +4588,9 @@ Précisions méthodologiques : Indicateur en cours de construction. Date de livr
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | Nombre | 364 419 | 373 443 | - |  |  | - |
-| + pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 | % | 81,4 | 83,12 | 86 | 85 | 85 | 92 |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 | % | 81,4 | 83,12 | 86 | 85 | 85 | 92 |
 | Nombre | Nombre | 405 857 | 414 427 | - |  |  | - |
-| + pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 | % | 90,7 | 92,2 | 94 | 93 | 93 | 98 |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 | % | 90,7 | 92,2 | 94 | 93 | 93 | 98 |
 <!-- /tableau -->
 
 Précisions méthodologiques : Le taux de paiement des bourses prend en compte les boursiers sur critères sociaux (BCS), hors les boursiers à taux 0, et le nombre total de BCS est donné par l’enquête DEPP de mars de l’année N. Source des données : CNOUS, DEPP. Commentaires : La généralisation de l’interface Apogée (outil de gestion de la scolarité des universités) – Aglaé en juillet 2008 entraînera un traitement accéléré des dossiers sociaux étudiants, et donc un versement des aides plus rapide. Il semble difficile d’aller au-delà d’une cible de 98% pour le taux de paiement des bourses avant le 31 décembre car il restera toujours un reliquat de dossiers incomplets et tardifs qui ne pourront être mis en paiement avant la date de clôture des opérations de liquidation. OBJECTIF n° 2 : Améliorer les conditions de vie et de travail des étudiants en optimisant les coûts
@@ -4755,10 +4755,10 @@ Ce programme regroupe les rémunérations des personnels intervenant au titre de
 | Catégories d’emplois | Coût entrant | Coût sortant | Coût moyen |
 | --- | --- | --- | --- |
 | Enseignants du 2nd degré | 39 848 | 48 362 | 45 878 |
-| Personnels d’accompagnement et de suivi des élèves et |  |  | 31 837 |
-| + étudiants | 22 114 | 35 192 |  |
-| Personnels administratifs, techniques et de service hors |  |  | 26 180 |
-| + encadrement | 25 331 | 27 503 |  |
+| Personnels d’accompagnement et de suivi des élèves et étudiants |  |  | 31 837 |
+| + | 22 114 | 35 192 |  |
+| Personnels administratifs, techniques et de service hors encadrement |  |  | 26 180 |
+| + | 25 331 | 27 503 |  |
 | Personnels d’encadrement | 39 216 | 66 021 | 50 621 |
 <!-- /tableau -->
 
@@ -13071,12 +13071,12 @@ Cet opérateur fait l’objet d’un descriptif détaillé dans le volet opérat
 | Programmes de recherche | Crédits prévus pour 2008 (en M€) (1) | Dont personnel ETPT | Personnel valorisé (2) | Part de frais de personnel (3) | Part de l’investissement (4) | Dont fonction-nement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Captage et stockage géologique du CO 2 |  |  |  |  |  |  |
-| dépenses totales - | 26,1 |  |  |  |  |  |
-| + à déduire : recettes hors dotation - | -8,4 | 138,6 | 23,6 | 9,7 | 3,1 | 2,5 |
+| dépenses totales - à déduire : recettes hors dotation - | 26,1 |  |  |  |  |  |
+| + | -8,4 | 138,6 | 23,6 | 9,7 | 3,1 | 2,5 |
 | Net | 17,7 |  |  |  |  |  |
 | Diversification des sources d’énergie pour la production de carburants et d’hydrogène |  |  |  |  |  |  |
 | - dépenses totales | 32,1 | 166,2 | 27,7 | 11,7 | 3,6 | 4,4 |
-| + à déduire : recettes hors dotation - | -7,3 |  |  |  |  |  |
+| à déduire : recettes hors dotation - | -7,3 |  |  |  |  |  |
 | Net | 24,8 |  |  |  |  |  |
 | Total dépenses | 58,2 | 304,8 | 51,3 | 21,4 | 6,2 | 6,9 |
 | Total recettes hors dotation | -15,7 |  |  |  |  |  |

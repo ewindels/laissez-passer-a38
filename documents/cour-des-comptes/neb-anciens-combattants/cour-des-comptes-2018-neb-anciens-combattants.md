@@ -1010,11 +1010,11 @@ Fiche de synthèse des trois opérateurs de la mission anciens combattants
 | SCSP (M€) | 57,4 | 12,1 | 1,6 |
 | Autres ressources d'État (M€) | 38,9 | 12,7 | 0 |
 | Ressources propres (M€) | 4 | 11,4 | 0,2 |
-| + niveau de trésorerie au 31 décembre 2018 (M€) | 42,4 | 17,2 | 0,9 |
-| + crédits d'intervention | 152,8 | 0 | 0 |
-| + plafond ETPT | 883 | 430 | 14 |
+| niveau de trésorerie au 31 décembre 2018 (M€) | 42,4 | 17,2 | 0,9 |
+| crédits d'intervention | 152,8 | 0 | 0 |
+| plafond ETPT | 883 | 430 | 14 |
 | effectifs hors plafond | 18 | 8 | 1 |
-| + effectifs en ETPT | NC | 433 | 15 |
+| effectifs en ETPT | NC | 433 | 15 |
 | Masse salariale | 54,5 | 26,0 | 0,7 |
 <!-- /tableau -->
 

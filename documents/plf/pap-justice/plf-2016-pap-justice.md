@@ -3874,11 +3874,11 @@ Ils se décomposent, par brique de budgétisation, de la manière suivante :
 | Gestion déléguée | 224 400 000 | 328 800 000 |
 | Gestion publique T6 | 13 400 000 | 13 400 000 |
 | ENAP | 26 331 775 | 26 331 775 |
-| + nvestissement immobilier PPP fonctionnement | 124 300 000 | 124 300 000 |
+| nvestissement immobilier PPP fonctionnement | 124 300 000 | 124 300 000 |
 | Santé des détenus - dépenses déconcentrées | 33 390 000 | 33 390 000 |
 | Santé des détenus - ACOSS | 93 200 000 | 93 200 000 |
-| + mmobilier - dépenses du propriétaire | 581 300 000 | 251 455 783 |
-| + mmobilier – PPP investissement |  | 44 900 000 |
+| mmobilier - dépenses du propriétaire | 581 300 000 | 251 455 783 |
+| mmobilier – PPP investissement |  | 44 900 000 |
 <!-- /tableau -->
 
 <!-- p. 103 -->

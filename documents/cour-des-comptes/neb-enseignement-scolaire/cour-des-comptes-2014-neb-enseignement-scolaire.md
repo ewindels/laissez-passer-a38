@@ -207,12 +207,12 @@ Tableau n°2 : Exécution budgétaire en AE/CP
 | Programmes | Programmes | Autorisations d'engagement (AE) › LFI | Autorisations d'engagement (AE) › Crédits ouverts (a) | Autorisations d'engagement (AE) › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 19 260,35 | 19 383,69 | 19 383,04 |
-| + n°141 | 2nd degré public | 30 470,24 | 30 511,30 | 30 510,64 |
-| + n°230 | Vie de l'élève | 4 495,75 | 4 522,49 | 4 511,23 |
-| + n°139 | Enseignement privé | 7 101,78 | 7 113,27 | 7 112,68 |
+| n°141 | 2nd degré public | 30 470,24 | 30 511,30 | 30 510,64 |
+| n°230 | Vie de l'élève | 4 495,75 | 4 522,49 | 4 511,23 |
+| n°139 | Enseignement privé | 7 101,78 | 7 113,27 | 7 112,68 |
 | n°214 | Soutien | 2 315,65 | 2 409,38 | 2 269,16 |
-| + n°408 | Internats de la réussite | 150,00 | 138,00 | 138,00 |
-| + n°143 | Enseignement agricole | 1 342,73 | 1 353,38 | 1 352,69 |
+| n°408 | Internats de la réussite | 150,00 | 138,00 | 138,00 |
+| n°143 | Enseignement agricole | 1 342,73 | 1 353,38 | 1 352,69 |
 | Total |  | 65 136,50 | 65 431,51 | 65 277,43 |
 <!-- /tableau -->
 
@@ -220,12 +220,12 @@ Tableau n°2 : Exécution budgétaire en AE/CP
 | Programmes | Programmes | Crédits de paiement (CP) › LFI | Crédits de paiement (CP) › Crédits ouverts (a) | Crédits de paiement (CP) › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 19 260,35 | 19 383,33 | 19 382,98 |
-| + n°141 | 2nd degré public | 30 470,24 | 30 511,31 | 30 510,76 |
-| + n°230 | Vie de l'élève | 4 428,71 | 4 454,97 | 4 449,44 |
-| + n°139 | Enseignement privé | 7 101,78 | 7 112,76 | 7 112,72 |
+| n°141 | 2nd degré public | 30 470,24 | 30 511,31 | 30 510,76 |
+| n°230 | Vie de l'élève | 4 428,71 | 4 454,97 | 4 449,44 |
+| n°139 | Enseignement privé | 7 101,78 | 7 112,76 | 7 112,72 |
 | n°214 | Soutien | 2 210,10 | 2 201,73 | 2 163,97 |
-| + n°408 | Internats de la réussite | 150,00 | 138,00 | 138,00 |
-| + n°143 | Enseignement agricole | 1 342,73 | 1 353,55 | 1 353,55 |
+| n°408 | Internats de la réussite | 150,00 | 138,00 | 138,00 |
+| n°143 | Enseignement agricole | 1 342,73 | 1 353,55 | 1 353,55 |
 | Total |  | 64 963,92 | 65 155,65 | 65 111,41 |
 <!-- /tableau -->
 
@@ -250,22 +250,22 @@ Tableau n°3 : Evolution des dépenses en AE/CP
 | Programmes | Programmes | Autorisations d'engagement (AE) › LFI 2013 | Autorisations d'engagement (AE) › LFI 2014 | Autorisations d'engagement (AE) › Evolution | Autorisations d'engagement (AE) › Exécution 2013 | Autorisations d'engagement (AE) › Exécution 2014 | Autorisations d'engagement (AE) › Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 862,85 | 19 260,35 | 2,1% | 18 748,28 | 19 383,04 | 3,4% |
-| + n°141 | 2nd degré public | 30 401,77 | 30 470,24 | 0,2% | 29 880,95 | 30 510,64 | 2,1% |
-| + n°230 | Vie de l'élève | 4 165,57 | 4 495,75 | 7,9% | 4 227,77 | 4 511,23 | 6,7% |
-| + n°139 | Enseignement privé | 7 081,61 | 7 101,78 | 0,3% | 7 084,57 | 7 112,68 | 0,4% |
+| n°141 | 2nd degré public | 30 401,77 | 30 470,24 | 0,2% | 29 880,95 | 30 510,64 | 2,1% |
+| n°230 | Vie de l'élève | 4 165,57 | 4 495,75 | 7,9% | 4 227,77 | 4 511,23 | 6,7% |
+| n°139 | Enseignement privé | 7 081,61 | 7 101,78 | 0,3% | 7 084,57 | 7 112,68 | 0,4% |
 | n°214 | Soutien | 2 236,79 | 2 315,65 | 3,5% | 2 226,36 | 2 269,16 | 1,9% |
-| + n°408 | Internats de la réussite |  | 150,00 |  |  | 138,00 |  |
-| + n°143 | Enseignement agricole | 1 324,59 | 1 342,73 | 1,4% | 1 315,94 | 1 352,69 | 2,8% |
+| n°408 | Internats de la réussite |  | 150,00 |  |  | 138,00 |  |
+| n°143 | Enseignement agricole | 1 324,59 | 1 342,73 | 1,4% | 1 315,94 | 1 352,69 | 2,8% |
 | Total |  | 64 073,18 | 65 136,50 | 1,7% | 63 483,87 | 65 277,44 | 2,8% |
 | Programmes |  | Crédits de paiement (CP) |  |  |  |  |  |
 |  |  | LFI 2013 | LFI 2014 | Evolution | Exécution 2013 | Exécution 2014 | Evolution |
 | › n°140 | 1er degré public | 18 862,85 | 19 260,35 | 2,1% | 18 748,41 | 19 382,98 | 3,4% |
-| + n°141 | 2nd degré public | 30 401,77 | 30 470,24 | 0,2% | 29 880,94 | 30 510,76 | 2,1% |
-| + n°230 | Vie de l'élève | 4 182,88 | 4 428,71 | 5,9% | 4 245,54 | 4 449,44 | 4,8% |
-| + n°139 | Enseignement privé | 7 081,61 | 7 101,78 | 0,3% | 7 084,56 | 7 112,72 | 0,4% |
+| › n°141 | 2nd degré public | 30 401,77 | 30 470,24 | 0,2% | 29 880,94 | 30 510,76 | 2,1% |
+| › n°230 | Vie de l'élève | 4 182,88 | 4 428,71 | 5,9% | 4 245,54 | 4 449,44 | 4,8% |
+| › n°139 | Enseignement privé | 7 081,61 | 7 101,78 | 0,3% | 7 084,56 | 7 112,72 | 0,4% |
 | › n°214 | Soutien | 2 148,57 | 2 210,10 | 2,9% | 2 148,27 | 2 163,97 | 0,7% |
-| + n°408 | Internats de la réussite |  | 150,00 |  |  | 138,00 |  |
-| + n°143 | Enseignement agricole | 1 324,59 | 1 342,73 | 1,4% | 1 328,53 | 1 353,55 | 1,9% |
+| › n°408 | Internats de la réussite |  | 150,00 |  |  | 138,00 |  |
+| › n°143 | Enseignement agricole | 1 324,59 | 1 342,73 | 1,4% | 1 328,53 | 1 353,55 | 1,9% |
 | Total |  | 64 002,27 | 64 963,92 | 1,5% | 63 436,25 | 65 111,41 | 2,6% |
 
 Sources : RAP 2013, Infocentre Chorus
@@ -391,23 +391,23 @@ Tableau n°4 : Mise en réserve des crédits pour 2014
 | AE (en M€) › Programme | AE (en M€) › Programme | Titre 2 › Crédits | Titre 2 › Mise en réserve | Titre 2 › Levée de la réserve | Titre 2 › Annulation de crédits | Autres titres › Crédits | Autres titres › Mise en réserve | Autres titres › Levée de la réserve | Autres titres › Annulation de crédits |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 19 225,1 | -96,1 | 61,2 | -35,0 | 35,3 | -3,0 | 0,0 | -3,0 |
-| + n°141 | 2nd degré public | 30 362,0 | -151,8 | 72,3 | -79,5 | 108,3 | -12,6 | 8,6 | -3,9 |
-| + n°230 | Vie de l'élève | 1 929,0 | -9,6 | 2,5 | -7,1 | 2 566,8 | -133,1 | 128,0 | -5,2 |
-| + n°139 | Enseignement privé | 6 361,8 | -31,8 | 13,2 | -18,6 | 739,9 | -15,2 | 12,3 | -2,9 |
+| n°141 | 2nd degré public | 30 362,0 | -151,8 | 72,3 | -79,5 | 108,3 | -12,6 | 8,6 | -3,9 |
+| n°230 | Vie de l'élève | 1 929,0 | -9,6 | 2,5 | -7,1 | 2 566,8 | -133,1 | 128,0 | -5,2 |
+| n°139 | Enseignement privé | 6 361,8 | -31,8 | 13,2 | -18,6 | 739,9 | -15,2 | 12,3 | -2,9 |
 | n°214 | Soutien | 1 451,3 | -7,3 | 5,1 | -2,1 | 864,4 | -50,7 | 30,3 | -20,4 |
-| + n°408 | Internats de la réussite |  |  |  |  | 150,0 |  |  |  |
-| + n°143 | Enseignement agricole | 862,4 | -4,3 | 4,3 |  | 480,3 | -34,5 | 34,5 |  |
+| n°408 | Internats de la réussite |  |  |  |  | 150,0 |  |  |  |
+| n°143 | Enseignement agricole | 862,4 | -4,3 | 4,3 |  | 480,3 | -34,5 | 34,5 |  |
 | Total |  | 60 191,6 | -301,0 | 158,7 | -142,3 | 4 944,9 | -249,2 | 213,7 | -35,4 |
 | CP (en M€) |  |  |  |  |  |  |  |  |  |
 |  |  | Titre 2 |  |  |  | Autres titres |  |  |  |
 | Programme |  | Crédits | Mise en réserve | Levée de la réserve | Annulation de crédits | Crédits | Mise en réserve | Levée de la réserve | Annulation de crédits |
 | › n°140 | 1er degré public | 19 225,1 | -96,1 | 61,2 | -35,0 | 35,3 | -3,0 | 0,0 | -3,0 |
-| + n°141 | 2nd degré public | 30 362,0 | -151,8 | 72,3 | -79,5 | 108,3 | -12,6 | 3,6 | -3,9 |
-| + n°230 | Vie de l'élève | 1 929,0 | -9,6 | 2,5 | -7,1 | 2 499,7 | -64,5 | 59,3 | -5,2 |
-| + n°139 | Enseignement privé | 6 361,8 | -31,8 | 13,2 | -18,6 | 739,9 | -15,2 | 12,3 | -2,9 |
+| › n°141 | 2nd degré public | 30 362,0 | -151,8 | 72,3 | -79,5 | 108,3 | -12,6 | 3,6 | -3,9 |
+| › n°230 | Vie de l'élève | 1 929,0 | -9,6 | 2,5 | -7,1 | 2 499,7 | -64,5 | 59,3 | -5,2 |
+| › n°139 | Enseignement privé | 6 361,8 | -31,8 | 13,2 | -18,6 | 739,9 | -15,2 | 12,3 | -2,9 |
 | › n°214 | Soutien | 1 451,3 | -7,3 | 5,1 | -2,1 | 758,8 | -43,3 | 43,3 | 0,0 |
-| + n°408 | Internats de la réussite | 0,0 |  |  |  | 150,0 |  |  |  |
-| + n°143 | Enseignement agricole | 862,4 | -4,3 | 4,3 |  | 480,3 | -34,5 | 34,5 |  |
+| › n°408 | Internats de la réussite | 0,0 |  |  |  | 150,0 |  |  |  |
+| › n°143 | Enseignement agricole | 862,4 | -4,3 | 4,3 |  | 480,3 | -34,5 | 34,5 |  |
 | Total |  | 60 191,6 | -301,0 | 158,7 | -142,3 | 4 772,3 | -173,1 | 153,1 | -15,0 |
 
 Source : LFI 2014 et RAP 2014

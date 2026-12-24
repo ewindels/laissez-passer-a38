@@ -12467,7 +12467,7 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | + | 1 | 16 477 | 3 340 | 48 | 699 | 0 |
 | CIRAD - Centre de coopération internationale en recherche agronomique | 0 | 1 664 | 90 | 39 | 0 | 4 |
 | + | 0 | 1 779 | 79 | 0 | 0 | 4 |
-| + pour le développement | 0 | 1 694 | 137 | 48 | 0 | 1 |
+| pour le développement | 0 | 1 694 | 137 | 48 | 0 | 1 |
 | CNRS - Centre national de la recherche scientifique | 0 | 24 686 | 9 035 | 0 | 0 | 0 |
 | + | 0 | 28 428 | 9 345 | 0 | 0 | 0 |
 | + | 0 | 24 552 | 9 425 | 0 | 0 | 0 |
@@ -12483,9 +12483,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | INED - Institut national d'études démographiques | 0 | 190 | 45 | 0 | 1 | 2 |
 | + | 0 | 208 | 53 | 0 | 2 | 2 |
 | + | 0 | 187 | 53 | 0 | 2 | 2 |
-| INRAE - Institut national pour la recherche en agriculture, alimentation et | 0 | 8 565 | 1 938 | 0 | 0 | 0 |
+| INRAE - Institut national pour la recherche en agriculture, alimentation et environnement | 0 | 8 565 | 1 938 | 0 | 0 | 0 |
 | + | 0 | 10 875 | 1 957 | 0 | 0 | 0 |
-| + environnement | 0 | 8 481 | 2 045 | 0 | 0 | 15 |
+| + | 0 | 8 481 | 2 045 | 0 | 0 | 15 |
 | INRIA - Institut national de recherche en informatique et en automatique | 0 | 1 517 | 1 092 | 0 | 0 | 49 |
 | + | 0 | 1 793 | 1 285 | 0 | 0 | 55 |
 | + | 0 | 1 554 | 1 090 | 0 | 0 | 39 |

@@ -260,7 +260,7 @@ Tableau n° 1 :  la programmation initiale des crédits (CP en M€)
 | Mesures "jeunes" | 1 149,14 |  | 226,06 |  | 532,20 | 1 907,40 |
 | Opérateurs Etat et SPE | 1 275,37 |  | -11,08 |  | 14,00 | 1 278,29 |
 | Dispositifs en extinction |  |  | 0,00 |  |  |  |
-| + programme 102 | 6 734,86 | 0,00 | 284,61 | 94,00 | 696,20 | 7 809,67 |
+| programme 102 | 6 734,86 | 0,00 | 284,61 | 94,00 | 696,20 | 7 809,67 |
 | Actions en faveur de la formation | 828,82 |  | -298,00 |  |  | 530,82 |
 | Actions en faveur du reclassement des salariés | 4,90 |  | 5,00 |  |  | 9,90 |
 | Alternance | 815,77 |  | -303,72 |  |  | 512,05 |
@@ -272,9 +272,9 @@ Tableau n° 1 :  la programmation initiale des crédits (CP en M€)
 | CPER | 34,00 |  | 1,90 |  |  | 35,90 |
 | Promotion de l'activité | 30,20 |  | 10,66 |  |  | 40,86 |
 | Dispositifs en extinction/décentralisés |  |  | 0,00 |  |  |  |
-| + programme 103 | 6 090,32 | -191,74 | 186,34 | 0,00 | 0,00 | 6 084,92 |
-| + programme 111 | 88,70 | -0,15 | -8,09 | 11,79 |  | 92,40 |
-| + programme 155 (hors T2) | 70,10 | -2,72 | -7,92 | 19,40 |  | 86,00 |
+| programme 103 | 6 090,32 | -191,74 | 186,34 | 0,00 | 0,00 | 6 084,92 |
+| programme 111 | 88,70 | -0,15 | -8,09 | 11,79 |  | 92,40 |
+| programme 155 (hors T2) | 70,10 | -2,72 | -7,92 | 19,40 |  | 86,00 |
 | Total mission | 13 542,58 | -192,82 | 463,02 | 125,19 | 699,60 | 14 643,16 |
 | Total mission hors CAS | 13 378,38 | -193,36 | 466,66 | 125,19 | 699,60 | 14 482,06 |
 <!-- /tableau -->

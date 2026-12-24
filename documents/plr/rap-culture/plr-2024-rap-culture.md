@@ -2344,9 +2344,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 | EPV - Etablissement public du musée et du domaine national de Versailles | 0 | 948 | 78 | 0 | 35 | 0 |
 | + | 0 | 951 | 28 | 0 | 28 | 0 |
 | + | 0 | 948 | 94 | 0 | 36 | 0 |
-| EPRNDP - Etablissement public chargé de la conservation et de la restauration de la | 1 | 34 | 3 | 0 | 0 | 0 |
+| EPRNDP - Etablissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris | 1 | 34 | 3 | 0 | 0 | 0 |
 | + | 1 | 39 | 0 | 0 | 0 | 0 |
-| + cathédrale Notre-Dame de Paris | 1 | 34 | 3 | 0 | 0 | 0 |
+| + | 1 | 34 | 3 | 0 | 0 | 0 |
 | EPMSM - Etablissement public du Mont- | 0 | 14 | 2 | 0 | 0 | 0 |
 | › Saint-Michel | 0 | 16 | 0 | 0 | 0 | 0 |
 | + | 0 | 16 | 3 | 3 | 0 | 11 |
@@ -2977,8 +2977,8 @@ DEPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Connaissance du | 4 948 | 10 706 | 11 348 | 0 | 0 | 359 | 389 | 16 013 | 16 684 |
-| + patrimoine et diffusion culturelle | 5 005 | 11 567 | 11 532 | 0 | 0 | 177 | 284 | 16 749 | 16 821 |
+| Connaissance du patrimoine et diffusion culturelle | 4 948 | 10 706 | 11 348 | 0 | 0 | 359 | 389 | 16 013 | 16 684 |
+| + | 5 005 | 11 567 | 11 532 | 0 | 0 | 177 | 284 | 16 749 | 16 821 |
 | Fonctions de soutien | 16 098 | 17 509 | 17 893 | 0 | 0 | 2 125 | 1 629 | 35 732 | 35 620 |
 | + | 15 867 | 17 952 | 16 513 | 0 | 0 | 2 427 | 2 122 | 36 247 | 34 502 |
 | Patrimoine | 12 817 | 22 642 | 25 953 | 0 | 0 | 49 753 | 63 751 | 85 213 | 102 521 |
@@ -9851,8 +9851,8 @@ DEPENSES PAR DESTINATION
 | numériques |  |  |  |  |  |  |  |  |  |
 | Éducation artistique et culturelle - Médiation | 9 001 | 6 865 | 5 668 | 0 | 0 | 30 | 30 | 15 896 | 14 699 |
 | + | 9 018 | 6 014 | 5 132 | 0 | 0 | 29 | 32 | 15 061 | 14 182 |
-| Fonctions support | 13 851 | 21 073 | 24 874 | 0 | 0 | 6 416 | 20 964 | 41 340 | 59 689 |
-| + (TOM) | 12 658 | 18 654 | 23 732 | 0 | 0 | 7 096 | 19 665 | 38 408 | 56 055 |
+| Fonctions support (TOM) | 13 851 | 21 073 | 24 874 | 0 | 0 | 6 416 | 20 964 | 41 340 | 59 689 |
+| + | 12 658 | 18 654 | 23 732 | 0 | 0 | 7 096 | 19 665 | 38 408 | 56 055 |
 | Musées et expositions temporaires | 5 377 | 2 313 | 2 227 | 0 | 0 | 913 | 676 | 8 603 | 8 279 |
 | + | 5 003 | 2 459 | 2 307 | 0 | 0 | 1 135 | 583 | 8 596 | 7 893 |
 | Valorisation culturelle et commerciale | 995 | 1 116 | 1 116 | 0 | 0 | 0 | 0 | 2 111 | 2 111 |
@@ -10397,7 +10397,7 @@ DEPENSES PAR DESTINATION
 | Éducation artistique et culturelle - Médiation | 106 | 100 | 100 | 0 | 0 | 0 | 0 | 206 | 206 |
 | + | 122 | 90 | 51 | 0 | 0 | 0 | 0 | 211 | 173 |
 | Fonctions supports | 26 947 | 5 360 | 5 360 | 0 | 0 | 4 115 | 6 615 | 36 422 | 38 922 |
-| + (Théâtre en ordre de marche) | 27 926 | 5 466 | 5 220 | 0 | 0 | 8 159 | 7 471 | 41 551 | 40 618 |
+| (Théâtre en ordre de marche) | 27 926 | 5 466 | 5 220 | 0 | 0 | 8 159 | 7 471 | 41 551 | 40 618 |
 | Valorisation culturelle et commerciale | 595 | 520 | 520 | 0 | 0 | 0 | 0 | 1 115 | 1 115 |
 | + | 532 | 545 | 634 | 0 | 0 | 0 | 0 | 1 077 | 1 166 |
 | Total | 32 298 | 9 596 | 9 596 | 0 | 0 | 4 504 | 7 004 | 46 398 | 48 898 |
@@ -11545,7 +11545,7 @@ DEPENSES PAR DESTINATION
 | Éducation artistique et culturelle - Médiation | 2 568 | 1 814 | 1 839 | 0 | 0 | 0 | 0 | 4 382 | 4 407 |
 | + | 2 895 | 1 682 | 1 443 | 0 | 0 | 5 | 5 | 4 582 | 4 343 |
 | Fonctions supports | 122 806 | 31 082 | 28 718 | 0 | 0 | 44 340 | 26 419 | 198 228 | 177 943 |
-| + (Théâtre en ordre de marche) | 123 463 | 27 554 | 26 796 | 0 | 0 | 26 452 | 13 648 | 177 469 | 163 907 |
+| (Théâtre en ordre de marche) | 123 463 | 27 554 | 26 796 | 0 | 0 | 26 452 | 13 648 | 177 469 | 163 907 |
 | Monuments historiques | 0 | 0 | 0 | 0 | 0 | 9 658 | 4 813 | 9 658 | 4 813 |
 | + | 0 | 0 | 0 | 0 | 0 | 9 758 | 4 034 | 9 758 | 4 034 |
 | Valorisation culturelle et commerciale | 3 | 11 106 | 8 609 | 0 | 0 | 0 | 0 | 11 109 | 8 612 |
@@ -11804,7 +11804,7 @@ DEPENSES PAR DESTINATION
 | Éducation artistique et culturelle – Médiation | 229 | 561 | 561 | 0 | 0 | 0 | 0 | 790 | 790 |
 | + | 85 | 341 | 339 | 0 | 0 | 0 | 0 | 426 | 424 |
 | Fonctions supports | 9 406 | 2 996 | 3 178 | 0 | 0 | 7 795 | 14 927 | 20 197 | 27 511 |
-| + (Théâtre en ordre de marche) | 9 716 | 2 749 | 2 886 | 0 | 0 | 4 710 | 6 187 | 17 176 | 18 790 |
+| (Théâtre en ordre de marche) | 9 716 | 2 749 | 2 886 | 0 | 0 | 4 710 | 6 187 | 17 176 | 18 790 |
 | Valorisation culturelle et commerciale | 0 | 556 | 556 | 0 | 0 | 0 | 0 | 556 | 556 |
 | + | 26 | 590 | 523 | 0 | 0 | 0 | 0 | 616 | 549 |
 | Total | 11 244 | 8 935 | 8 609 | 0 | 0 | 7 795 | 14 927 | 27 975 | 34 781 |
@@ -19324,11 +19324,11 @@ DEPENSES PAR DESTINATION
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | autres charges | 0 | 102 | 145 | 0 | 0 | 0 | 0 | 102 | 145 |
 | + | 0 | 42 | 52 | 0 | 0 | 0 | 0 | 42 | 52 |
-| + bâtiments et domaines | 0 | 3 306 | 1 763 | 0 | 0 | 10 900 | 3 940 | 14 206 | 5 703 |
+| bâtiments et domaines | 0 | 3 306 | 1 763 | 0 | 0 | 10 900 | 3 940 | 14 206 | 5 703 |
 | + | 0 | 3 559 | 1 948 | 0 | 0 | 11 428 | 3 336 | 14 988 | 5 284 |
 | fonctionnement | 227 | 1 512 | 1 193 | 0 | 0 | 27 | 107 | 1 765 | 1 527 |
 | + | 179 | 1 284 | 926 | 0 | 0 | 26 | 24 | 1 490 | 1 129 |
-| + masse salariale | 10 331 | 0 | 0 | 0 | 0 | 0 | 0 | 10 331 | 10 331 |
+| masse salariale | 10 331 | 0 | 0 | 0 | 0 | 0 | 0 | 10 331 | 10 331 |
 | + | 9 837 | 0 | 0 | 0 | 0 | 0 | 0 | 9 837 | 9 837 |
 | Total | 10 558 | 4 919 | 3 101 | 0 | 0 | 10 927 | 4 047 | 26 404 | 17 705 |
 | + | 10 016 | 4 886 | 2 925 | 0 | 0 | 11 455 | 3 360 | 26 357 | 16 302 |

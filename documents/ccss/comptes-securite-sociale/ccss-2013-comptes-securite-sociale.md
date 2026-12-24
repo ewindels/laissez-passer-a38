@@ -844,7 +844,7 @@ génériques princeps
 | --- | --- | --- | --- | --- | --- |
 |  |  | 4,79 (24,7%) | 4,78 (24,5%) | 4,80 (24,6%) | 5,24 (27,7%) |
 | 3,56 | 3,61 |  |  |  | 2,20 |
-| + (18,9%) | (19,1%) | 2,44 | 2,18 | 2,16 |  |
+| (18,9%) | (19,1%) | 2,44 | 2,18 | 2,16 |  |
 | 1,63 | 1,55 |  |  |  |  |
 | + | 2,07 | 2,36 | 2,59 | 2,65 | 3,04 (58%) |
 | 1,93 (54%) | (57%) | (49%) | (54%) | (55%) |  |
@@ -4682,13 +4682,13 @@ En millions d'euros Source : Direction de la sécurité sociale (SDEPF/6A)
 | Régimes spéciaux | 0 | -88,1 | 0 | -- | 0 | -48,9 | 0 | -- |
 | Régimes des non non | 38 | \++ | 42 | 9,5 | 43 | 1,9 | 44 | 3,6 |
 | Autres régimes de base | 0 | - | 0 | - | 0 | - | 0 | - |
-| + prises en charge de prestations | 10 949 | 51,6 | 11 539 | 5,4 | 11 660 | 1,1 | 11 740 | 0,7 |
+| prises en charge de prestations | 10 949 | 51,6 | 11 539 | 5,4 | 11 660 | 1,1 | 11 740 | 0,7 |
 | Régime général | 8 824 | 56,7 | 9 387 | 6,4 | 9 500 | 1,2 | 9 587 | 0,9 |
 | Régimes agricoles | 1 159 | 52,6 | 1 164 | 0,4 | 1 158 | -0,5 | 1 144 | -1,2 |
 | Régimes spéciaux | 26 | -7,2 | 26 | 1,9 | 25 | -3,4 | 25 | -1,8 |
 | Régimes des non non | 366 | 40,3 | 369 | 0,9 | 374 | 1,3 | 380 | 1,6 |
 | Autres régimes de base | 574 | 5,7 | 593 | 3,2 | 603 | 1,7 | 604 | 0,1 |
-| + total des transferts du FSV | 21 465 | 27,1 | 22 942 | 6,9 | 23 922 | 4,3 | 24 492 | 2,4 |
+| total des transferts du FSV | 21 465 | 27,1 | 22 942 | 6,9 | 23 922 | 4,3 | 24 492 | 2,4 |
 <!-- /tableau -->
 
 Remarque : les prises en charge de prestations présentées dans ce tableau intègrent les majorations de pension pour enfant bien qu’elles sont prises en charge par la CNAF, en partie jusqu’en 2010 puis intégralement en 2011. En effet, ces majorations de pension sont versées par le FSV aux divers régimes vieillesse de base.
@@ -5168,12 +5168,12 @@ en Md€
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prestations nettes | 415,9 | 3,3 | 429,5 | 3,3 | 441,4 | 2,8 | 455,0 | 3,1 |
 | dont prestations légales nettes | 409,7 | 3,3 | 422,1 | 3,0 | 434,0 | 2,8 | 447,3 | 3,0 |
-| + prestations extralégales nettes | 4,8 | 5,0 | 5,2 | 7,6 | 5,4 | 4,9 | 5,8 | 6,7 |
-| + autres prestations nettes | 1,3 | -7,7 | 2,2 | - | 2,0 | -10,8 | 2,0 | 0,4 |
+| prestations extralégales nettes | 4,8 | 5,0 | 5,2 | 7,6 | 5,4 | 4,9 | 5,8 | 6,7 |
+| autres prestations nettes | 1,3 | -7,7 | 2,2 | - | 2,0 | -10,8 | 2,0 | 0,4 |
 | Transferts nets | 8,4 | 3,3 | 7,7 | -8,6 | 8,0 | 4,7 | 8,5 | 6,3 |
 | dont transferts vers des régimes complémentaires obligatoires | 1,6 | 1,9 | 1,7 | 10,8 | 1,7 | -0,8 | 1,8 | 2,8 |
-| + autres transferts | 6,8 | 2,9 | 6,0 | -12,3 | 6,3 | 6,5 | 6,8 | 6,8 |
-| + dotations nettes aux provisions | 0,0 | - | 0,0 | - | 0,0 | - | 0,0 | - |
+| autres transferts | 6,8 | 2,9 | 6,0 | -12,3 | 6,3 | 6,5 | 6,8 | 6,8 |
+| dotations nettes aux provisions | 0,0 | - | 0,0 | - | 0,0 | - | 0,0 | - |
 | Charges financières | 0,3 | -19,5 | 0,1 | - | 0,1 | \++ | 0,2 | \++ |
 | Charges de gestion courante | 13,2 | 0,1 | 13,3 | 0,9 | 13,5 | 1,4 | 13,7 | 1,1 |
 | Autres charges | 0,7 | 22,6 | 0,8 | 11,7 | 0,6 | -21,7 | 0,6 | -3,5 |
@@ -7469,18 +7469,18 @@ En M€
 | Forfait social | 458,02 | - | 935,60 | \++ | 1 833,64 | \++ | 1 907,17 | 4,0 |
 | Contributions sur avantages de retraite et de préretraite sur avantages de retraite (L. 137-5, L. 137-12 du CSS) | 95,34 | 0,3 | 223,77 | \++ | 208,04 | -7,0 | 212,41 | 2,1 |
 | + | 5,75 | -- | 6,58 | 14,5 | 6,11 | -7,2 | 6,24 | 2,1 |
-| + sur avantages de préretraite (L. 137-10 du CSS et pénalités) | -0,14 | -- | -0,04 | -- | 0,00 | -- | 0,00 | - |
-| + sur retraite chapeau (L. 137-11, L 137-11-1 du CSS) | 89,73 | - | 217,24 | \++ | 201,94 | -7,0 | 206,18 | 2,1 |
+| sur avantages de préretraite (L. 137-10 du CSS et pénalités) | -0,14 | -- | -0,04 | -- | 0,00 | -- | 0,00 | - |
+| sur retraite chapeau (L. 137-11, L 137-11-1 du CSS) | 89,73 | - | 217,24 | \++ | 201,94 | -7,0 | 206,18 | 2,1 |
 | Prélèvement social sur les revenus du patrimoine | 48,26 | 16,1 | 52,68 | 9,1 | 53,09 | 0,8 | 55,26 | 4,1 |
 | Prélèvement social sur les revenus des placements | 67,29 | 21,1 | 77,38 | 15,0 | 70,99 | -8,3 | 70,64 | -0,5 |
 | Autres cotisations et contributions sociales diverses | 9,80 | - | 10,88 | 11,0 | 9,80 | -9,9 | 9,80 | 0,0 |
 | Impôts et taxes | 3 714,03 | \++ | 3 348,87 | -9,8 | 4 121,46 | 23,1 | 3 804,13 | -7,7 |
 | C.S.S.S. nette | 617,44 | \++ | 308,16 | -- | 907,18 | \++ | 552,05 | -39,1 |
 | C.S.S.S. | 972,88 | \++ | 354,90 | -- | 953,91 | \++ | 598,79 | -37,2 |
-| + reprises nettes et ANV | -355,44 | - | -46,74 | -- | -46,74 | 0,0 | -46,74 | 0,0 |
+| reprises nettes et ANV | -355,44 | - | -46,74 | -- | -46,74 | 0,0 | -46,74 | 0,0 |
 | Contribution additionnelle à la CSSS nette | 1 001,07 | - | 1 040,45 | 3,9 | 1 049,76 | 0,9 | 1 068,66 | 1,8 |
 | Contribution additionnelle à la CSSS (art. L. 245-13 du CSS) | 1 046,48 | - | 1 040,45 | -0,6 | 1 049,76 | 0,9 | 1 068,66 | 1,8 |
-| + reprises nettes et ANV | -45,4 | - |  |  |  |  |  |  |
+| reprises nettes et ANV | -45,4 | - |  |  |  |  |  |  |
 | Redevance au titre de l'utilisation des fréquences (licence UMTS) | 137,69 | - | -18,41 | -- | 57,00 | -- | 57,00 | 0,0 |
 | Taxe sur les salaires | 1 957,82 | - | 2 018,67 | 3,1 | 2 107,52 | 4,4 | 2 126,42 | 0,9 |
 | III - DIVERS PRODUITS TECHNIQUES | 0,28 | \++ | 8,46 | \++ | 0,26 | -- | 0,26 | 0,0 |
@@ -8309,22 +8309,22 @@ En points
 | --- | --- | --- | --- | --- |
 | Charges nettes | 2,9 | 1,2 | -1,9 | 3,7 |
 | › Prestations nettes | 2,0 | 5,6 | 0,8 | 1,9 |
-| + prestations incapacité temporaire | 1,0 | -0,1 | 0,5 | 1,4 |
+| › prestations incapacité temporaire | 1,0 | -0,1 | 0,5 | 1,4 |
 | dont soins de ville (hors IJ) | 0,0 | -0,1 | 0,2 | 0,2 |
 | dont IJ AT | 1,5 | -0,8 | 0,4 | 0,9 |
 | dont dépenses en établissements | -0,6 | 0,7 | -0,1 | 0,2 |
-| + prestations incapacité permanente | 0,9 | 0,8 | 0,7 | 0,8 |
+| prestations incapacité permanente | 0,9 | 0,8 | 0,7 | 0,8 |
 | › Allocations ACAATA | 0,0 | 5,0 | -0,3 | -0,3 |
-| + autres prestations (extra légales et actions de préventi | 0,2 | 0,0 | -0,1 | 0,0 |
+| › autres prestations (extra légales et actions de préventi | 0,2 | 0,0 | -0,1 | 0,0 |
 | › Charges techniques | 0,5 | -4,5 | -2,8 | 1,7 |
-| + transferts (nets du transfert avec la CNSA) | 0,3 | 3,5 | -1,1 | -0,1 |
+| › transferts (nets du transfert avec la CNSA) | 0,3 | 3,5 | -1,1 | -0,1 |
 | dont transferts d'équilibrage (yc. FCAT) | 0,0 | -0,2 | -0,2 | -0,2 |
 | dont cotisation AVV au titre de l'ACAATA | 0,0 | 1,1 | 0,0 | -0,1 |
 | dont transfert vers la CNAMTS | 0,0 | 0,7 | 0,0 | 0,0 |
 | dont transfert à la CNAV au titre de la pénibilité | 0,3 | 0,6 | -0,9 | 0,0 |
 | dont transfert à la CNAV au titre de l'amiante | 0,0 | 0,3 | 0,1 | 0,2 |
 | dont cotisation compl. vieillesse au titre de l'ACAATA | 0,0 | 0,9 | 0,0 | -0,1 |
-| + participation au financement des fonds et organismes | 0,2 | -8,0 | -1,7 | 1,7 |
+| participation au financement des fonds et organismes | 0,2 | -8,0 | -1,7 | 1,7 |
 | dont FCAATA | 0,1 | -7,7 | 0,0 | 0,0 |
 | dont FIVA | 0,2 | -0,2 | -1,7 | 1,7 |
 | › Charges de gestion courante | 0,4 | 0,3 | 0,1 | 0,1 |
@@ -8332,7 +8332,7 @@ En points
 | Produits nets | 7,9 | 1,6 | 2,1 | 2,4 |
 | › Cotisations sociales nettes des actifs, cotisations prise en |  |  |  |  |
 | › charge par l'Etat et IT compensant les exonérations | 6,5 | 1,9 | 3,5 | 2,2 |
-| + cotisations nettes | 23,6 | 2,0 | 3,7 | 2,2 |
+| › cotisations nettes | 23,6 | 2,0 | 3,7 | 2,2 |
 | dont charges sur cotisations (ANV et dotation nette) | -0,6 | -0,4 | 0,3 | -0,1 |
 | dont remboursements de cotisations suite à litige | -0,4 | 0,5 | 0,5 | 0,0 |
 | › PEC Etat | -0,2 | 0,0 | 0,0 | 0,0 |
@@ -8385,7 +8385,7 @@ En M€
 | Transferts entre organismes | 6 817,5 | -2,6 | 6 790,9 | -0,4 | 7 043,1 | 3,7 | 6 913,7 | -1,8 |
 | Compensations compensation généralisée : acomptes versés par les régimes | 4 659,9 | 1,2 | 4 680,0 | 0,4 | 5 046,5 | 7,8 | 4 901,9 | -2,9 |
 | + | 4 549,0 | -1,7 | 4 617,0 | 1,5 | 4 877,2 | 5,6 | 4 901,9 | 0,5 |
-| + compensation généralisée : régularisation définitive | 110,9 | -- | 63,0 | -43,2 | 169,3 | \++ | 0,0 | -- |
+| compensation généralisée : régularisation définitive | 110,9 | -- | 63,0 | -43,2 | 169,3 | \++ | 0,0 | -- |
 | Transferts d'équilibrage | 211,4 | -- | 225,9 | 6,9 | 150,3 | -33,5 | 147,1 | -2,2 |
 | Intégrations financières | 178,5 | -- | 194,7 | 9,1 | 150,3 | -22,8 | 147,1 | -2,2 |
 | CAVIMAC | 160,1 | -3,0 | 155,7 | -2,8 | 150,3 | -3,5 | 147,1 | -2,2 |
@@ -8713,7 +8713,7 @@ Tableau 1 : tableau patrimonial exercice 2012
 | › FRR | 0 | 0 | 0 | 0 | 0 |  | FRR | 924 | 2 448 | -1 524 | -62% |
 | Avances/ prêts accordés à des organismes de la sphère sociale |  |  |  |  |  |  | Report à nouveau | -145 772 | -134 612 | -11 160 | 8% |
 | + | 887 | 0 | 887 | 870 | 18 | 2% | Régime général | 4 086 | 4 875 | -789 | -16% |
-| + (Ugecam, UIOSS) |  |  |  |  |  |  | Autres régimes | -1 535 | -76 | -1 460 | 1931% |
+| (Ugecam, UIOSS) |  |  |  |  |  |  | Autres régimes | -1 535 | -76 | -1 460 | 1931% |
 | Régime général | 887 | 0 | 887 | 868 | 19 | 2% | FSV | 0 | 0 | 0 | #DIV/0! |
 | Autres régimes | 0 | 0 | 0 | 1 | -1 | -100% | CADES | -148 323 | -139 412 | -8 912 | 6% |
 | FSV | 0 | 0 | 0 | 0 | 0 |  | FRR | 0 | 0 | 0 |  |
@@ -8908,13 +8908,13 @@ Pour l’essentiel, ce sont les résultats annuels – négatifs ou positifs –
 |  | en Md€ |
 | --- | --- |
 | Capitaux propres au 31 décembre 2011 | -100,6 |
-| + déficits 2012 des régimes de base et du FSV | -19,1 |
-| + amortissement de la dette sociale par la CADES (= résultat 2012 de la CADES) | 11,9 |
-| + versement de 2,1 Md€ du FRR à la CADES* | -2,1 |
+| déficits 2012 des régimes de base et du FSV | -19,1 |
+| amortissement de la dette sociale par la CADES (= résultat 2012 de la CADES) | 11,9 |
+| versement de 2,1 Md€ du FRR à la CADES* | -2,1 |
 | variation de valeur des actifs du FRR | 1,9 |
-| + résultat 2012 du FRR | 1,3 |
-| + changements de méthode et corrections comptables | -0,8 |
-| + variation des dotations des autres régimes | 0,2 |
+| résultat 2012 du FRR | 1,3 |
+| changements de méthode et corrections comptables | -0,8 |
+| variation des dotations des autres régimes | 0,2 |
 | Capitaux propres au 31 décembre 2012 | -107,2 |
 
 * ce versement, qui réduit les capitaux propres du FRR, est enregistré en produits dans les comptes de la CADES et est donc compris dans le résultat 2012 de la caisse.
@@ -11125,7 +11125,7 @@ En points
 | dont transferts de cotisations de la CNAVTS vers la CNRACL | -0,1 | 0,0 | 0,1 |
 | dont transferts de cotisations de l'IRCANTEC vers la CNRACL | -0,1 | 0,0 | 0,0 |
 | › Transferts de décentralisation | 0,5 | 0,0 | 0,1 |
-| + au titre des cotisations | 0,5 | 0,0 | 0,1 |
+| › au titre des cotisations | 0,5 | 0,0 | 0,1 |
 | › Charges de gestion courante | 0,0 | 0,0 | 0,0 |
 | › Charges exceptionnelles | 2,6 | -2,4 | 0,0 |
 | › Autres charges | 0,0 | 0,0 | 0,0 |
@@ -11137,8 +11137,8 @@ En points
 | dont transferts de prestations de la CNAVTS vers la CNRACL | -0,1 | -0,2 | -0,1 |
 | dont transferts de prestations de l'IRCANTEC vers la CNRACL | 0,0 | -0,1 | 0,0 |
 | › Transfert de décentralisation | 0,0 | 0,2 | 0,1 |
-| + au titre des prestations | 0,1 | 0,2 | 0,1 |
-| + au titre de la compensation | -0,1 | 0,0 | 0,0 |
+| › au titre des prestations | 0,1 | 0,2 | 0,1 |
+| › au titre de la compensation | -0,1 | 0,0 | 0,0 |
 | › Produits exceptionnels | 4,0 | -3,8 | 0,0 |
 | › Autres produits nets | 0,0 | 0,0 | 0,0 |
 <!-- /tableau -->
@@ -11667,7 +11667,7 @@ Source : Direction de la Sécurité sociale (SDEPF/6A)
 | Cotisations sociales nettes | 2 396,6 | -4,9 | 2 450,3 | 2,2 | 2 512,2 | 2,5 | 2 514,9 | 0,1 |
 | Cotisations patronales non plafonnées | 2 001,7 | -6,1 | 2 051,1 | 2,5 | 2 108,6 | 2,8 | 2 110,3 | 0,1 |
 | Cotisations salariales non plafonnées | 374,1 | 1,1 | 375,9 | 0,5 | 380,8 | 1,3 | 382,0 | 0,3 |
-| + cotisations des inactifs | 21,0 | 3,3 | 21,3 | 1,5 | 21,7 | 1,7 | 22,1 | 1,9 |
+| cotisations des inactifs | 21,0 | 3,3 | 21,3 | 1,5 | 21,7 | 1,7 | 22,1 | 1,9 |
 | Reprise nette des provisions et pertes sur cotisations | -0,2 | -- | 2,1 | -- | 1,2 | -41,6 | 0,6 | -- |
 | Cotisations prises en charge par l’État | 9,6 | 10,0 | 10,8 | 12,2 | 11,0 | 2,0 | 11,2 | 2,0 |
 | CSG et autres contributions | 636,2 | 1,4 | 647,1 | 1,7 | 664,6 | 2,7 | 684,5 | 3,0 |
@@ -11675,7 +11675,7 @@ Source : Direction de la Sécurité sociale (SDEPF/6A)
 | Cotisations fictives d'employeur | 137,6 | 1,4 | 135,5 | -1,5 | 139,8 | 3,1 | 141,0 | 0,9 |
 | Reprise nette des provisions et pertes sur créances sur autres produits | 0,1 | -- | 0,0 | -- | 0,0 | - | 0,0 | - |
 | II - PRODUITS TECHNIQUES | 3 991,3 | 2,5 | 4 031,1 | 1,0 | 4 038,7 | 0,2 | 4 098,8 | 1,5 |
-| + compensation généralisée : acomptes reçus des régimes | 5,0 | -16,7 | 2,0 | -- | 0,0 | -- | 0,0 | - |
+| compensation généralisée : acomptes reçus des régimes | 5,0 | -16,7 | 2,0 | -- | 0,0 | -- | 0,0 | - |
 | Compensations bilatérales : régularisation définitive | -18,3 | -- | 0,0 | -- | 0,0 | - | 0,0 | - |
 | Prise en charge de prestations | 2,2 | -4,2 | 2,5 | 11,0 | 2,5 | 2,1 | 2,5 | 0,7 |
 | Transferts des régimes de base avec fonds concourant au financement | 166,8 | \++ | 170,6 | 2,2 | 174,9 | 2,5 | 179,2 | 2,5 |
@@ -14406,10 +14406,10 @@ En millions d'euros Source : Direction de la Sécurité sociale (SDEPF/6A)
 | IV. DOTATIONS AUX PROVISIONS | 0,6 | 1,2 | \++ | 0,0 | -- | 0,0 | 0,0 |
 | - pour prestations sociales | 0,6 | 1,2 | \++ | 0,0 | -- | 0,0 | 0,0 |
 | Pour prestations légales | 0,6 | 1,2 | \++ | 0,0 | -- | 0,0 | 0,0 |
-| + pour prestations légales maladie - AT/MP | 0,5 | 1,1 | \++ | 0,0 | -- | 0,0 | - |
+| pour prestations légales maladie - AT/MP | 0,5 | 1,1 | \++ | 0,0 | -- | 0,0 | - |
 | Prestations exécutées en ville | 0,0 | 0,6 | - | 0,0 | -- | 0,0 | - |
 | Prestations exécutées en établissements | 0,5 | 0,6 | 16,9 | 0,0 | -- | 0,0 | - |
-| + pour prestations légales « vieillesse » | 0,1 | 0,0 | -23,1 | 0,0 | -- | 0,0 | - |
+| pour prestations légales « vieillesse » | 0,1 | 0,0 | -23,1 | 0,0 | -- | 0,0 | - |
 | B - CHARGES DE GESTION COURANTE | 5,5 | 4,9 | -10,4 | 2,7 | -43,8 | 2,8 | 3,6 |
 | Charges de personnel | 0,4 | 0,5 | 19,2 | 0,5 | 0,0 | 0,5 | 0,0 |
 | Autres charges de gestion courante | 5,1 | 4,4 | -12,7 | 2,3 | -48,4 | 2,4 | 4,4 |
@@ -14907,12 +14907,12 @@ Tableau 2.  Evolution des charges et produits nets de l’IRCANTEC
 | I - COTISATIONS, IMPÔTS ET PRODUITS AFFECTES NETS | 2 500,8 | 3,6 | 2 632,7 | 5,3 | 2 744,9 | 4,3 | 2 879,1 | 4,9 |
 | Cotisations sociales | 2 498,5 | 3,4 | 2 634,7 | 5,5 | 2 746,9 | 4,3 | 2 881,1 | 4,9 |
 | Cotisations sociales des actifs | 2 498,0 | 3,4 | 2 634,1 | 5,4 | 2 746,3 | 4,3 | 2 880,6 | 4,9 |
-| Cotisations patronales | 1 548,8 | 3,4 | 1 633,2 | 5,5 | 1 702,8 | 4,3 | 1 786,0 | 4,9 |
-| + tranche A (inf plafond SS) | 1 084,2 | 3,4 | 1 143,2 | 5,4 | 1 191,9 | 4,3 | 1 250,2 | 4,9 |
-| + tranche B (1à 4 fois le plafond) | 464,6 | 3,4 | 490,0 | 5,5 | 510,9 | 4,3 | 535,8 | 4,9 |
-| Cotisations salariales | 949,2 | 3,4 | 1 000,9 | 5,4 | 1 043,5 | 4,3 | 1 094,5 | 4,9 |
-| + tranche A (inf plafond SS) | 664,4 | 3,4 | 700,6 | 5,4 | 730,4 | 4,3 | 766,1 | 4,9 |
-| + tranche B (1à 4 fois le plafond) | 284,8 | 3,4 | 300,3 | 5,5 | 313,1 | 4,3 | 328,4 | 4,9 |
+| Cotisations patronales tranche A (inf plafond SS) | 1 548,8 | 3,4 | 1 633,2 | 5,5 | 1 702,8 | 4,3 | 1 786,0 | 4,9 |
+| + | 1 084,2 | 3,4 | 1 143,2 | 5,4 | 1 191,9 | 4,3 | 1 250,2 | 4,9 |
+| tranche B (1à 4 fois le plafond) | 464,6 | 3,4 | 490,0 | 5,5 | 510,9 | 4,3 | 535,8 | 4,9 |
+| Cotisations salariales tranche A (inf plafond SS) | 949,2 | 3,4 | 1 000,9 | 5,4 | 1 043,5 | 4,3 | 1 094,5 | 4,9 |
+| + | 664,4 | 3,4 | 700,6 | 5,4 | 730,4 | 4,3 | 766,1 | 4,9 |
+| tranche B (1à 4 fois le plafond) | 284,8 | 3,4 | 300,3 | 5,5 | 313,1 | 4,3 | 328,4 | 4,9 |
 | Majorations et pénalités | 0,5 | \++ | 0,5 | 9,4 | 0,5 | 0,0 | 0,5 | 0,0 |
 | Reprises nettes des provisions sur cotisations et pertes sur créances | 2,3 | \++ | -2,0 | -- | -2,0 | 0,0 | -2,0 | 0,0 |
 | II - PRODUITS TECHNIQUES NETS | 72,8 | 1,4 | 152,0 | \++ | 102,4 | -32,7 | 100,2 | -2,1 |

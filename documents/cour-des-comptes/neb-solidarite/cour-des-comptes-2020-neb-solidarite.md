@@ -1778,16 +1778,16 @@ Les estimations CNAF sont calculées hors frais de gestion, les crédits budgét
 | --- | --- | --- |
 | estimation CNAF mai 2019 | 10 724 | 11 076 |
 | PLF 2020 | 10 563 |  |
-| + écart PLF 2020/estimation CNAF mai 2019 | -161 |  |
-| + estimation CNAF octobre 2019 | 10 980 | 11 235 |
+| écart PLF 2020/estimation CNAF mai 2019 | -161 |  |
+| estimation CNAF octobre 2019 | 10 980 | 11 235 |
 | LFI 2020 | 10 863 |  |
-| + écart LFI 2020/estimation CNAF oct 2019 | -117 |  |
-| + estimation CNAF juin 2020 | 10 996 | 11 188 |
-| + estimation CNAF octobre 2020 | 11 153 | 11 315 |
+| écart LFI 2020/estimation CNAF oct 2019 | -117 |  |
+| estimation CNAF juin 2020 | 10 996 | 11 188 |
+| estimation CNAF octobre 2020 | 11 153 | 11 315 |
 | ouverture LFR 2020 | 290 |  |
-| + crédits disponibles (LFI + LFR 2020) | 11 153 |  |
+| crédits disponibles (LFI + LFR 2020) | 11 153 |  |
 | écart crédits disponibles /estimation CNAF oct 2019 | - |  |
-| + exécution 2020 | 11 241 |  |
+| exécution 2020 | 11 241 |  |
 | dont remboursement prestations versées | 11 153 |  |
 | dont remboursement dette Etat / Sécurité sociale | 88 |  |
 | PLF 2021 |  | 11 090 |

@@ -4200,12 +4200,12 @@ Le nombre d’allocataires de l’AAH relevant du L. 821-1 de moins de 60 ans a 
 | TOTAL | 4,4 | 2,6 | 25 167 | 997 806 |
 | L. 821.1 | 1,6 | 0,0 | -238 | 609 239 |
 | L. 821.2 | 9,3 | 7,0 | 25 405 | 388 567 |
-| + plus de 60 ans | 21,5 | 6,3 | 5 118 | 85 786 |
-| + moins de 60 ans | 3,1 | 2,3 | 20 556 | 910 997 |
-| + plus de 60 ans L.821.1 | 12,1 | 0,4 | 274 | 73 212 |
+| plus de 60 ans | 21,5 | 6,3 | 5 118 | 85 786 |
+| moins de 60 ans | 3,1 | 2,3 | 20 556 | 910 997 |
+| plus de 60 ans L.821.1 | 12,1 | 0,4 | 274 | 73 212 |
 | plus de 60 ans L.821.2 | 319,9 | 62,7 | 4 844 | 12 574 |
-| + moins de 60 ans L.821.1 | 0,4 | -0,1 | -321 | 535 970 |
-| + moins de 60 ans L.821.2 | 7,5 | 5,9 | 20 866 | 375 027 |
+| moins de 60 ans L.821.1 | 0,4 | -0,1 | -321 | 535 970 |
+| moins de 60 ans L.821.2 | 7,5 | 5,9 | 20 866 | 375 027 |
 <!-- /tableau -->
 
 L’analyse des disparités départementales montre par ailleurs que l’augmentation importante du nombre d’allocataires de l’AAH L. 821-2 (7 % en moyenne entre juin 2012 et juin 2013) ne se rencontre pas dans l’ensemble des territoires. Ainsi, dans 28 départements cette augmentation est inférieure à 5 %, et dans 18 départements elle est inférieure à 3 %. En revanche, dans 29 départements, l’augmentation est supérieure à 10 % et dans 15 départements (dont le Rhône, l’Ille-et-Vilaine, l’Essonne, la Moselle, la Réunion, le Haut-Rhin, le Doubs, la Corrèze et les Landes), elle est comprise entre 13 % et 17 % sur 12 mois. Elle atteint même 37 % dans l’Oise. L’amélioration du pilotage de l’AAH (pilotage stratégique)
@@ -6208,8 +6208,8 @@ Cet objectif porte sur l’évaluation de la maturité de la gestion des risques
 |  | autres dépenses |  |  |  |  |  |  |
 |  | 03-05 Gestion du programme "Handicap et dépendance" | 33 265 006 |  |  |  | 33 265 006 | 33 265 006 |
 | + |  | 40 120 436 |  |  | 13 000 |  | 40 133 436 |
-|  | 03-07 Gestion du programme | 3 015 556 |  |  |  | 3 015 556 | 3 015 556 |
-| + | "Expérimentation en matière de lutte contre la pauvreté" | 2 912 933 |  |  |  |  | 2 912 933 |
+|  | 03-07 Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" | 3 015 556 |  |  |  | 3 015 556 | 3 015 556 |
+| + |  | 2 912 933 |  |  |  |  | 2 912 933 |
 |  | 03-08 Gestion du programme "Politique de la ville" - Comité interministériel à la | 4 501 855 |  |  |  | 4 501 855 | 4 501 855 |
 | + |  | 3 867 980 |  |  |  |  | 3 867 980 |
 |  | ville |  |  |  |  |  |  |
@@ -6236,8 +6236,8 @@ Cet objectif porte sur l’évaluation de la maturité de la gestion des risques
 | + |  |  | 566 065 477 |  |  |  | 566 065 477 |
 | › 08 | Gestion des politiques du sport | 185 120 101 |  |  |  | 185 120 101 | 185 120 101 |
 | + |  | 182 464 792 |  |  |  |  | 182 464 792 |
-| › 09 | Gestion des politiques de la | 70 435 231 |  |  |  | 70 435 231 | 70 435 231 |
-| + | jeunesse et de la vie associative | 64 788 123 |  |  |  |  | 64 788 123 |
+| › 09 | Gestion des politiques de la jeunesse et de la vie associative | 70 435 231 |  |  |  | 70 435 231 | 70 435 231 |
+| + |  | 64 788 123 |  |  |  |  | 64 788 123 |
 | Total des AE prévues en LFI |  | 732 132 346 | 746 095 735 | 24 000 000 | 10 660 000 | 1 512 888 081 | 1 512 888 081 |
 | Total des AE consommées |  | 721 066 526 | 731 575 494 | 28 866 456 | 15 120 610 |  | 1 496 629 086 |
 <!-- /tableau -->

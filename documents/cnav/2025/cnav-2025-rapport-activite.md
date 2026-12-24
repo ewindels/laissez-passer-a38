@@ -1994,12 +1994,12 @@ La part des charges de gestion courante représente 0,9 % du total des charges d
 | Prestations légales invalidité | 0,003 | 0,004 | - 20,5 | 0 % |
 | Prestations extra-légales | 0,405 | 0,384 | 5,6 | 0,2 % |
 | Transferts versés | 15,077 | 9,068 | 66,3 | 8 % |
-| + compensations | 12,721 | 6,779 | 87,7 | 6,7 % |
-| + reversements régimes spéciaux et autres transferts | 0,047 | 0,051 | -32,4 | 0 % |
-| + prestations IEG | 2,308 | 2,238 | 3,1 | 1,2 % |
+| compensations | 12,721 | 6,779 | 87,7 | 6,7 % |
+| reversements régimes spéciaux et autres transferts | 0,047 | 0,051 | -32,4 | 0 % |
+| prestations IEG | 2,308 | 2,238 | 3,1 | 1,2 % |
 | Diverses charges techniques | 2,852 | 1,031 | 176,6 | 1,2 % |
-| + pertes sur créances irrécouvrables | 2,851 | 1,028 | 177,3 | 1,5 % |
-| + autres charges techniques | 0,001 | 0,003 | 130,8 | 0 % |
+| pertes sur créances irrécouvrables | 2,851 | 1,028 | 177,3 | 1,5 % |
+| autres charges techniques | 0,001 | 0,003 | 130,8 | 0 % |
 | Dotations aux provisions | 1,583 | 1,504 | 5,3 | 0,8 % |
 | Charges de gestion courante | 1,725 | 1,697 | 1,7 | 0,9 % |
 | Charges financières | 0,279 | 0,193 | 54,3 | 0,1 % |

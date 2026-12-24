@@ -322,14 +322,14 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |  |  |
 | Consommation 2007 |  |  |  |  |  |
-| 01 | Augmentations de capital, |  | 1 300 000 000 | 1 300 000 000 | 1 300 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 464 052 317 | 464 052 317 |  |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 300 000 000 | 1 300 000 000 | 1 300 000 000 |
+| + |  |  | 464 052 317 | 464 052 317 |  |
 | 03 | Achats ou souscriptions de titres, |  |  |  |  |
 |  | parts ou droits de société |  | -268 780 564 | -268 780 564 |  |
 | 04 | Autres investissements financiers |  |  |  |  |
 |  | de nature patrimoniale |  | 3 567 143 | 3 567 143 |  |
-| 05 | Prestations de services : |  | 100 000 000 | 100 000 000 | 100 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 44 785 703 |  | 44 785 703 |  |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| + |  | 44 785 703 |  | 44 785 703 |  |
 | Totaux des AE prévues en LFI |  |  | 1 400 000 000 | 1 400 000 000 | 1 400 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+2 725 279 896 |  | \+2 725 279 896 |  |
@@ -349,14 +349,14 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |  |  |
 | Consommation 2007 |  |  |  |  |  |
-| 01 | Augmentations de capital, |  | 1 300 000 000 | 1 300 000 000 | 1 300 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 464 052 317 | 464 052 317 |  |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 300 000 000 | 1 300 000 000 | 1 300 000 000 |
+| + |  |  | 464 052 317 | 464 052 317 |  |
 | 03 | Achats ou souscriptions de titres, |  |  |  |  |
 |  | parts ou droits de société |  | 5 | 5 |  |
 | 04 | Autres investissements financiers |  |  |  |  |
 |  | de nature patrimoniale |  | 3 567 143 | 3 567 143 |  |
-| 05 | Prestations de services : |  | 100 000 000 | 100 000 000 | 100 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 44 785 703 |  | 44 785 703 |  |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| + |  | 44 785 703 |  | 44 785 703 |  |
 | Totaux des CP prévus en LFI |  |  | 1 400 000 000 | 1 400 000 000 | 1 400 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+2 725 279 896 |  | \+2 725 279 896 |  |
@@ -378,15 +378,15 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |
-| 01 | Augmentations de capital, |  | 1 900 000 000 | 1 900 000 000 | 1 900 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 867 333 824 |  | 867 333 824 |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 900 000 000 | 1 900 000 000 | 1 900 000 000 |
+| + |  |  | 867 333 824 |  | 867 333 824 |
 | 02 | Désendettement de l’État ou d’établissements publics de l’État |  | 11 950 000 000 | 11 950 000 000 | 11 950 000 000 |
 | 03 | Achats ou souscriptions de titres, |  |  |  |  |
 |  | parts ou droits de société |  | 37 000 |  | 37 000 |
 | 04 | Autres investissements financiers |  |  |  |  |
 |  | de nature patrimoniale |  | 6 000 000 |  | 6 000 000 |
-| 05 | Prestations de services : |  | 150 000 000 | 150 000 000 | 150 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 24 345 302 |  |  | 24 345 302 |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 150 000 000 | 150 000 000 | 150 000 000 |
+| + |  | 24 345 302 |  |  | 24 345 302 |
 | Totaux des AE prévues en LFI |  |  | 14 000 000 000 | 14 000 000 000 | 14 000 000 000 |
 | Totaux des AE consommées |  | 24 345 302 | 873 370 824 |  | 897 716 126 |
 <!-- /tableau -->
@@ -403,15 +403,15 @@ En 2007, le compte d’affectation spéciale a enregistré 7,725 Md€ de recett
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |
-| 01 | Augmentations de capital, |  | 1 900 000 000 | 1 900 000 000 | 1 900 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 867 333 824 |  | 867 333 824 |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 900 000 000 | 1 900 000 000 | 1 900 000 000 |
+| + |  |  | 867 333 824 |  | 867 333 824 |
 | 02 | Désendettement de l’État ou d’établissements publics de l’État |  | 11 950 000 000 | 11 950 000 000 | 11 950 000 000 |
 | 03 | Achats ou souscriptions de titres, |  |  |  |  |
 |  | parts ou droits de société |  | 37 000 |  | 37 000 |
 | 04 | Autres investissements financiers |  |  |  |  |
 |  | de nature patrimoniale |  | 6 000 000 |  | 6 000 000 |
-| 05 | Prestations de services : |  | 150 000 000 | 150 000 000 | 150 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 24 237 662 |  |  | 24 237 662 |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 150 000 000 | 150 000 000 | 150 000 000 |
+| + |  | 24 237 662 |  |  | 24 237 662 |
 | Totaux des CP prévus en LFI |  |  | 14 000 000 000 | 14 000 000 000 | 14 000 000 000 |
 | Totaux des CP consommés |  | 24 237 662 | 873 370 824 |  | 897 608 486 |
 <!-- /tableau -->

@@ -2392,36 +2392,36 @@ ANNEXES
 | --- | --- | --- | --- | --- |
 | La présence d’une holding + La fonction de direction + fonction de direction dans le réputé acquis | 3 | 8 | 4 | 15 |
 | La présence d’une holding + La présence |  |  |  |  |
-| d’actifs patrimoniaux dans la société |  |  |  | 15 |
-| + (trésorerie, immobilier etc.) + le caractère animateur d'une holding | 4 | 7 | 4 |  |
+| d’actifs patrimoniaux dans la société (trésorerie, immobilier etc.) + le caractère animateur d'une holding |  |  |  | 15 |
+| + | 4 | 7 | 4 |  |
 | La présence d’une holding + La présence d’actifs patrimoniaux dans la société (trésorerie, immobilier etc.) + La fonction de direction + Distinguer entre régime des sociétés interposées, holding animatrice ou non, craintes concernant le respect ultérieur des conditions |  | 5 | 3 | 8 |
 | La présence d’actifs patrimoniaux dans la |  |  |  |  |
-| société (trésorerie, immobilier etc.) + La |  |  |  | 8 |
-| + fonction de direction + souvent trop de trésorerie | 3 | 5 |  |  |
+| société (trésorerie, immobilier etc.) + La fonction de direction + souvent trop de trésorerie |  |  |  | 8 |
+| + | 3 | 5 |  |  |
 | La présence d’une holding + La présence |  |  |  |  |
-| d’actifs patrimoniaux dans la société |  |  |  | 7 |
-| + (trésorerie, immobilier etc.) + La fonction de direction | 2 | 4 | 1 |  |
+| d’actifs patrimoniaux dans la société (trésorerie, immobilier etc.) + La fonction de direction |  |  |  | 7 |
+| + | 2 | 4 | 1 |  |
 | La présence d’actifs patrimoniaux dans la société (trésorerie, immobilier etc.) + La fonction de direction | 4 | 2 |  | 6 |
 | La complexité générale du dispositif (texte et/ou doctrine administrative) + La présence d’actifs patrimoniaux dans la société (trésorerie, immobilier etc.) + La fonction de direction | 1 | 5 | 0 | 6 |
 | La complexité générale du dispositif (texte |  |  |  |  |
-| et/ou doctrine administrative) + La |  |  |  | 3 |
-| + présence d’une holding + La fonction de direction | 1 |  | 2 |  |
+| et/ou doctrine administrative) + La présence d’une holding + La fonction de direction |  |  |  | 3 |
+| + | 1 |  | 2 |  |
 | La fonction de direction |  | 1 |  | 1 |
 | La complexité générale du dispositif (texte et/ou doctrine administrative) + La fonction de direction |  |  | 1 | 1 |
-| La présence d’une holding + La fonction |  |  |  | 1 |
-| + de direction |  | 1 |  |  |
+| La présence d’une holding + La fonction de direction |  |  |  | 1 |
+| + |  | 1 |  |  |
 | La complexité générale du dispositif (texte et/ou doctrine administrative) + La |  |  |  |  |
 | présence d’une holding + La présence |  |  |  | 1 |
-| + d’actifs patrimoniaux dans la société |  |  | 1 |  |
+| d’actifs patrimoniaux dans la société |  |  | 1 |  |
 | (trésorerie, immobilier etc.) + La fonction de direction |  |  |  |  |
-| La présence d’actifs patrimoniaux dans la |  |  |  | 1 |
-| + société (trésorerie, immobilier etc.) |  |  | 1 |  |
+| La présence d’actifs patrimoniaux dans la société (trésorerie, immobilier etc.) |  |  |  | 1 |
+| + |  |  | 1 |  |
 | La présence d’une holding |  | 1 |  | 1 |
 | La complexité générale du dispositif (texte |  |  |  |  |
-| et/ou doctrine administrative) + La |  |  |  | 1 |
-| + présence d’actifs patrimoniaux dans la société (trésorerie, immobilier etc.) |  | 1 |  |  |
-| La complexité générale du dispositif (texte |  |  |  | 1 |
-| + et/ou doctrine administrative) | 1 |  |  |  |
+| et/ou doctrine administrative) + La présence d’actifs patrimoniaux dans la société (trésorerie, immobilier etc.) |  |  |  | 1 |
+| + |  | 1 |  |  |
+| La complexité générale du dispositif (texte et/ou doctrine administrative) |  |  |  | 1 |
+| + | 1 |  |  |  |
 | La complexité générale du dispositif (texte et/ou doctrine administrative) + La présence d’une holding |  | 1 |  | 1 |
 | La présence d’une holding + La présence d’actifs patrimoniaux dans la société (trésorerie, immobilier etc.) |  | 1 |  | 1 |
 | La complexité générale du dispositif (texte et/ou doctrine administrative) + La présence d’une holding + La présence d’actifs patrimoniaux dans la société (trésorerie, immobilier etc.) |  |  | 1 | 1 |
@@ -2870,10 +2870,10 @@ Tableau n° 10 : exonérations des transmissions d'entreprises de plus de 26 M�
 | --- | --- | --- | --- | --- | --- |
 |  | succession | 5 | 794 348 | 327 724 | 298 980 |
 | 2021 | donation | 5 | 433 602 | 151 883 | 151 102 |
-| + | total | 10 | 1 227 950 | 479 607 | 450 082 |
-| + | succession | 4 | 3 611 507 | 1 083 945 | 759 884 |
+|  | total | 10 | 1 227 950 | 479 607 | 450 082 |
+|  | succession | 4 | 3 611 507 | 1 083 945 | 759 884 |
 | 2022 | donation | 20 | 1 617 893 | 672 530 | 667 413 |
-| + | total | 24 | 5 229 400 | 1 756 475 | 1 427 297 |
+|  | total | 24 | 5 229 400 | 1 756 475 | 1 427 297 |
 |  | succession | n.c. | n.c. | n.c. | n.c. |
 | 2023 | donation | n.c. | n.c. | n.c. | n.c. |
 |  | total | 26 | 6 276 961 | 2 134 609 | 2 126 595 |

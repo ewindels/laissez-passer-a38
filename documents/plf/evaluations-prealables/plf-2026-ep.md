@@ -17814,9 +17814,9 @@ Sans objet.
 | Reprise des moyens de fonctionnement de la délégation du numérique en santé (DNS) | -8,5 |
 | Restitution de la perte d’impôts sur les sociétés de la mesure de réduction des niches sociales applicables aux compléments salariaux | -200 |
 | Réforme des allègements généraux- Affectation des gains au budget général | -3 098 |
-| + (2) Transfert hors-fraction (en millions d’euros) | -750 |
+| (2) Transfert hors-fraction (en millions d’euros) | -750 |
 | Reprise des excédents Unedic - montant déduit en 2026, en sus du montant déjà déduit en 2025 | -750 |
-| + (3) Neutralisation des gains RGDU entre CNAM et ACOSS | 0 |
+| (3) Neutralisation des gains RGDU entre CNAM et ACOSS | 0 |
 | Dont CNAM | -6 676 |
 | Dont ACOSS | \+6 676 |
 | Montant de TVA à retrancher à la sécurité sociale en 2026 (1) + (2) + (3) | -3 038 |

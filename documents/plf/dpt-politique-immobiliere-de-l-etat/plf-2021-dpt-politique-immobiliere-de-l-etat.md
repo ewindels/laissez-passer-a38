@@ -267,12 +267,12 @@ De manière globale, les surfaces sont tendanciellement baissières. Ces chiffre
 | Superficie bâtiments inventoriés (État, opérateurs et/ou établissements publics nationaux) par type de biens | 31-déc-17 | 31-déc-18 | 31-déc-19 |
 | --- | --- | --- | --- |
 | bureaux | 23 858 990 | 22 210 733 | 22 365 416 |
-| + logements | 16 173 076 | 15 984 589 | 17 500 243 |
-| + bâtiment d’enseignement | 21 432 372 | 20 912 723 | 19 804 830 |
-| + local d’activité | 29 571 911 | 29 299 300 | 28 893 011 |
+| logements | 16 173 076 | 15 984 589 | 17 500 243 |
+| bâtiment d’enseignement | 21 432 372 | 20 912 723 | 19 804 830 |
+| local d’activité | 29 571 911 | 29 299 300 | 28 893 011 |
 | bâtiment culturel | 2 927 997 | 2 916 259 | 2 939 449 |
-| + culte et monument | 1 300 189 | 1 259 188 | 1 264 833 |
-| + infrastructure | 3 811 381 | 4 029 154 | 4 027 794 |
+| culte et monument | 1 300 189 | 1 259 188 | 1 264 833 |
+| infrastructure | 3 811 381 | 4 029 154 | 4 027 794 |
 | Total en m² bâtis SUB | 99 075 916 | 96 611 946 | 96 795 576 |
 <!-- /tableau -->
 
@@ -293,12 +293,12 @@ L’essentiel des surfaces est occupée par le ministère des armées avec une f
 | Nombre de bâtiments inventoriés (État, opérateurs et/ou établissements publics nationaux) par type de biens | 31-déc-17 | 31-déc-18 | 31-déc-19 |
 | --- | --- | --- | --- |
 | bureaux | 22 623 | 22 160 | 21 295 |
-| + logements | 42 530 | 45 162 | 45 634 |
-| + bâtiments d’enseignements | 8 010 | 9 124 | 8 935 |
-| + locaux d’activité | 64 521 | 58 399 | 58 210 |
+| logements | 42 530 | 45 162 | 45 634 |
+| bâtiments d’enseignements | 8 010 | 9 124 | 8 935 |
+| locaux d’activité | 64 521 | 58 399 | 58 210 |
 | bâtiments culturels | 1 581 | 1 314 | 1 305 |
-| + cultes et monuments | 700 | 1 469 | 1 468 |
-| + infrastructures | 51 068 | 53 707 | 54 118 |
+| cultes et monuments | 700 | 1 469 | 1 468 |
+| infrastructures | 51 068 | 53 707 | 54 118 |
 | Total | 191 033 | 191 335 | 190 965 |
 <!-- /tableau -->
 
@@ -9696,9 +9696,9 @@ Il convient de noter que dans le cadre de la nouvelle politique immobilière de 
 | › | Brique |  | 2 | 2 | 2 | 3 | 3 |  |  |  |  |  |  |  |  |
 | TOTAL |  | 1 753,5 |  |  |  |  | 057,4 | 3 087,3 | 2 979,7 | 3 637,7 | 2 837,3 | 4 552,0 | 3 306,0 | 5 561.1 | 3 570.1 |
 | › | Propriétaire |  | 465,6 | 805,8 | 684,9 | 622,1 |  |  |  |  |  |  |  |  |  |
-| › | Acquisitions/ |  | 1 |  | 1 | 1 | 1 |  |  |  |  |  |  |  |  |
+| › | Acquisitions/ constructions |  | 1 |  | 1 | 1 | 1 |  |  |  |  |  |  |  |  |
 | + |  | 469,8 |  | 854,0 |  |  |  | 959,4 | 1 028,8 | 1 187,1 | 685,2 | 2 189,1 | 1 211,1 | 3 542,2 | 1 683,7 |
-| + | constructions |  | 026,6 |  | 084,0 | 480,7 | 279,9 |  |  |  |  |  |  |  |  |
+| + |  |  | 026,6 |  | 084,0 | 480,7 | 279,9 |  |  |  |  |  |  |  |  |
 | › | Travaux structurants | 470,0 | 596,7 | 156,1 | 225,9 | 228,4 | 201,8 | 228,0 | 220,1 | 1 131,1 | 948,2 | 832,6 | 821,8 | 693.6 | 636.6 |
 | + |  |  |  | 1 | 1 | 1 | 1 |  |  |  |  |  |  |  |  |
 | › | Entretien lourd | 770,2 | 768,4 |  |  |  | 353,0 | 1 675,1 | 1 520,8 | 1 117,6 | 966,9 | 1 286,7 | 1 000,9 | 1 160,3 | 993,7 |
@@ -9709,14 +9709,14 @@ Il convient de noter que dans le cadre de la nouvelle politique immobilière de 
 | › | Occupant |  | 442,5 | 336,2 | 983,3 | 781,6 |  |  |  |  |  |  |  |  |  |
 | › | Entretien |  |  | 1 | 1 | 1 | 1 |  |  |  |  |  |  |  |  |
 | + |  | 812,8 | 775,9 |  |  |  | 013,5 | 1 064,1 | 990,1 | 1 103,7 | 1 142,2 | 1 112,4 | 1 019,0 | 940.4 | 904.8 |
-| + | courant |  |  | 092,2 | 115,0 | 268,9 |  |  |  |  |  |  |  |  |  |
+| › | courant |  |  | 092,2 | 115,0 | 268,9 |  |  |  |  |  |  |  |  |  |
 | › | Énergies et fluides | 526,1 | 569,2 | 860,0 | 662,6 | 729,2 | 556,8 | 592,9 | 588,4 | 1 031,6 | 603,3 | 822,3 | 609,2 | 977.5 | 597.1 |
 | › | Loyers |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |
 | + |  | 1 002,5 |  | 970,1 | 971,4 | 959,6 | 959,2 | 853,0 | 849,4 | 84,2 | 84,2 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + | budgétaires |  | 003,2 |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Loyers non |  | 1 | 1 | 1 | 1 | 1 |  |  |  |  |  |  |  |  |
+| › | budgétaires |  | 003,2 |  |  |  |  |  |  |  |  |  |  |  |  |
+| › | Loyers non budgétaires |  | 1 | 1 | 1 | 1 | 1 |  |  |  |  |  |  |  |  |
 | + |  | 1 476,4 |  |  |  |  | 291,9 | 1 113,5 | 1 165,1 | 1 768,6 | 1 243,6 | 2 190,8 | 1 302,1 | 1 646.5 | 1 222.4 |
-| + | budgétaires |  | 318,2 | 360,7 | 212,2 | 339,1 |  |  |  |  |  |  |  |  |  |
+| + |  |  | 318,2 | 360,7 | 212,2 | 339,1 |  |  |  |  |  |  |  |  |  |
 | › | Autres dépenses | 770,1 | 695,5 | 592,3 | 610,2 | 488,1 | 463,8 | 514,7 | 502,3 | 389,0 | 468,1 | 412,1 | 433,0 | 451.8 | 441,3 |
 | + |  |  | 6 | 8 | 7 | 8 | 7 |  |  |  |  |  |  |  |  |
 | › | Total | 6 398,1 |  |  |  |  | 339,3 | 7 225,4 | 7 075,0 | 8 046.6 | 6 416.4 | 9 122.8 | 6 708.2 | 9 996.3 | 7 010.4 |

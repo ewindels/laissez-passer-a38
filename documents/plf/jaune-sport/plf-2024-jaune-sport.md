@@ -859,14 +859,14 @@ Programme 219 – Sport Programme 350 – Jeux olympiques et paralympiques Paris
 | --- | --- | --- | --- | --- | --- | --- |
 | Total crédits budgétaires | 666,86 | 868,99 | 681,99 | 995,12 | 803,01 | 893,72 |
 | dont P219 "Sport" | 516,88 | 573,35 | 600,63 | 700,26 | 760,10 | 760,07 |
-| + action 1 - Promotion du sport pour le plus grand nombre | 214,87 | 232,27 | 224,91 | 324,91 | 334,47 | 334,38 |
-| + action 2 - Développement du sport de haut niveau | 262,75 | 301,16 | 299,11 | 298,75 | 343,67 | 343,58 |
+| action 1 - Promotion du sport pour le plus grand nombre | 214,87 | 232,27 | 224,91 | 324,91 | 334,47 | 334,38 |
+| action 2 - Développement du sport de haut niveau | 262,75 | 301,16 | 299,11 | 298,75 | 343,67 | 343,58 |
 | Action 3 - Prévention par le sport et protection des sportifs | 18,51 | 19,09 | 28,32 | 28,32 | 33,82 | 33,87 |
 | Action 4 - Promotion des métiers du sport | 20,75 | 20,83 | 48,28 | 48,28 | 48,14 | 48,24 |
 | dont P350 "JOP 2024" | 149,98 | 295,64 | 81,36 | 294,86 | 42,91 | 133,65 |
-| + action 1 - Société de livraison des ouvrages olympiques | 69,89 | 262,89 | 81,30 | 269,80 | 42,76 | 103,50 |
-| + action 2 - Comité d'organisation des jeux olympiques et paralympiques | 80,00 | 25,00 | 0,00 | 25,00 | 0,00 | 30,00 |
-| + action 4 - Héritage des jeux olympiques et paralympiques | 0,00 | 7,66 | 0,00 | 0,00 | 0,00 | 0,00 |
+| action 1 - Société de livraison des ouvrages olympiques | 69,89 | 262,89 | 81,30 | 269,80 | 42,76 | 103,50 |
+| action 2 - Comité d'organisation des jeux olympiques et paralympiques | 80,00 | 25,00 | 0,00 | 25,00 | 0,00 | 30,00 |
+| action 4 - Héritage des jeux olympiques et paralympiques | 0,00 | 7,66 | 0,00 | 0,00 | 0,00 | 0,00 |
 | action 5 - Autres dépenses liées aux jeux olympiques et paralympiques | 0,09 | 0,09 | 0,06 | 0,06 | 0,15 | 0,15 |
 | Taxes affectées à l'ANS | 154,32 | 154,32 | 166,11 | 166,11 | 166,11 | 166,11 |
 | TOTAL SPORT | 821,18 | 1 023,21 | 848,09 | 1 161,23 | 969,12 | 1 059,83 |
@@ -2942,12 +2942,12 @@ Annexe : Tableau récapitulatif - crédits du budget général de l’Etat consa
 | › Action 02 - Enseignement élémentaire | 2 940,72 | 2 940,72 | 3 181,14 | 3 181,14 | 3 325,49 | 3 325,49 |
 | Dont T2 | 2 940,72 | 2 940,72 | 3 181,14 | 3 181,14 | 3 325,49 | 3 325,49 |
 | Dont HT2 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| Programme 141 - Enseignement scolaire public du |  | 2 | 2 | 2 |  |  |
+| Programme 141 - Enseignement scolaire public du second degré |  | 2 | 2 | 2 |  |  |
 | + | 2 196,66 |  |  | 313,59 | 2 417,13 | 2 417,13 |
-| + second degré |  | 196,66 | 313,59 |  |  |  |
-| › Actions 01, 02 et 30 - Enseignement en collège, général et technologique en lycée, professionnel |  | 2 | 2 | 2 |  |  |
+| + |  | 196,66 | 313,59 |  |  |  |
+| › Actions 01, 02 et 30 - Enseignement en collège, général et technologique en lycée, professionnel sous statut scolaire |  | 2 | 2 | 2 |  |  |
 | + | 2 196,66 |  |  | 313,59 | 2 417,13 | 2 417,13 |
-| + sous statut scolaire |  | 196,66 | 313,59 |  |  |  |
+| + |  | 196,66 | 313,59 |  |  |  |
 | Dont T2 | 2 196,66 | 2 196,66 | 2 313,59 | 2 313,59 | 2 417,13 | 2 417,13 |
 | Dont HT2 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Programme 230 - Vie de l'élève | 5,62 | 5,62 | 4,62 | 4,62 | 4,62 | 4,62 |
@@ -2969,17 +2969,17 @@ Annexe : Tableau récapitulatif - crédits du budget général de l’Etat consa
 | › Service des retraites de l’Etat | 0,01 | 0,01 | 0,01 | 0,01 | 0,01 | 0,01 |
 | Ministère des Sports et des Jeux olympiques et paralympiques | 821,17 | 1023,3 | 848,1 | 1161,23 | 969,12 | 1059,83 |
 | P219 "Sport" | 516,88 | 573,35 | 600,63 | 700,26 | 760,1 | 760,07 |
-| + action 1 - Promotion du sport pour le plus grand nombre | 214,87 | 232,27 | 224,91 | 324,91 | 334,47 | 334,38 |
-| + action 2 - Développement du sport de haut niveau | 262,75 | 301,16 | 299,11 | 298,75 | 343,67 | 343,58 |
+| action 1 - Promotion du sport pour le plus grand nombre | 214,87 | 232,27 | 224,91 | 324,91 | 334,47 | 334,38 |
+| action 2 - Développement du sport de haut niveau | 262,75 | 301,16 | 299,11 | 298,75 | 343,67 | 343,58 |
 | Action 3 - Prévention par le sport et protection des sportifs | 18,51 | 19,09 | 28,32 | 28,32 | 33,82 | 33,87 |
 | Action 4 - Promotion des métiers du sport | 20,75 | 20,83 | 48,28 | 48,28 | 48,14 | 48,24 |
 | Dont T2 | 117,42 | 117,42 | 128,05 | 128,05 | 129,49 | 129,49 |
 | Dont HT2 | 516,88 | 573,35 | 462,58 | 462,21 | 630,61 | 630,58 |
 | Taxes affectées | 154,31 | 154,31 | 166,11 | 166,11 | 166,11 | 166,11 |
-| P350 "JOP 2024" | 149,98 | 295,64 | 81,36 | 294,86 | 42,91 | 133,65 |
-| + action 1 - Société de livraison des ouvrages olympiques | 69,89 | 262,89 | 81,3 | 269,8 | 42,76 | 103,5 |
-| + action 2 - Comité d'organisation des jeux olympiques et paralympiques | 80 | 25 | 0 | 25 | 0 | 30 |
-| + action 4 - Héritage des jeux olympiques et paralympiques | 0 | 7,66 | 0 | 0 | 0 | 0 |
+| P350 "JOP 2024" action 1 - Société de livraison des ouvrages olympiques | 149,98 | 295,64 | 81,36 | 294,86 | 42,91 | 133,65 |
+| + | 69,89 | 262,89 | 81,3 | 269,8 | 42,76 | 103,5 |
+| action 2 - Comité d'organisation des jeux olympiques et paralympiques | 80 | 25 | 0 | 25 | 0 | 30 |
+| action 4 - Héritage des jeux olympiques et paralympiques | 0 | 7,66 | 0 | 0 | 0 | 0 |
 | action 5 - Autres dépenses liées aux jeux olympiques et paralympiques | 0,09 | 0,09 | 0,06 | 0,06 | 0,15 | 0,15 |
 | Dont T2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Dont HT2 | 149,98 | 295,64 | 81,36 | 294,86 | 42,91 | 133,65 |

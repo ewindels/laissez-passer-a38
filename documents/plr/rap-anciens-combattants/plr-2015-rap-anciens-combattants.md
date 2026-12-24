@@ -987,18 +987,18 @@ Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagemen ts hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consom mation / Prévision s (4) = (3) - (1) -(2) | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| OB | Subventions et | 40 000 | 0 | 40 000 | - |  | 0 | 40 000 | - | Nbre de bénéficiaires | 1 | 40 000 |
-| + | transferts |  |  |  |  | 40 000 |  |  |  |  |  |  |
-| › OB | Soutien métier | 903 000 | 0 | 1 391 984 | 488 984 |  | 0 | 700 623 | -202 377 | ND | ND |  |
-| + | de la DSN |  |  |  |  | 903 000 |  |  |  |  |  |  |
+| OB | Subventions et transferts | 40 000 | 0 | 40 000 | - |  | 0 | 40 000 | - | Nbre de bénéficiaires | 1 | 40 000 |
+| + |  |  |  |  |  | 40 000 |  |  |  |  |  |  |
+| › OB | Soutien métier de la DSN | 903 000 | 0 | 1 391 984 | 488 984 |  | 0 | 700 623 | -202 377 | ND | ND |  |
+| + |  |  |  |  |  | 903 000 |  |  |  |  |  |  |
 | › OB | Prestations | 15 534 000 | 0 | 1 504 328 | -14 029 672 |  | 0 | 4 625 336 | -208 664 | Nbre de jeunes | 795 293 | 5,82 |
 |  | JDC |  |  |  |  | 4 834 000 |  |  |  |  |  |  |
 | › OB | Transports JDC | 5 560 000 | 0 | 6 124 807 | 564 807 | 5 560 000 | 0 | 6 087 157 | 527 157 | Nbre de jeunes | 795 293 | 7,65 |
 | › OB | Alimentation | 6 510 000 | 0 | 6 558 512 | 48 512 |  | 0 | 6 422 660 | -61 340 | Nbre de jeunes | 795 293 | 8,08 |
 |  | JDC |  |  |  |  | 6 484 000 |  |  |  |  |  |  |
 |  | Préparation et |  |  |  |  |  |  |  |  |  |  |  |
-| › OB | exploitation de | 1 239 000 | 0 | 1 049 824 | -189 176 |  | 0 | 982 228 | -256 772 | ND | ND |  |
-| + | la JDC |  |  |  |  | 1 239 000 |  |  |  |  |  |  |
+| › OB | exploitation de la JDC | 1 239 000 | 0 | 1 049 824 | -189 176 |  | 0 | 982 228 | -256 772 | ND | ND |  |
+| + |  |  |  |  |  | 1 239 000 |  |  |  |  |  |  |
 |  | Total | 29 786 000 | 0 | 16 669 455 | - 13 116 545 | 19 060 000 | 0 | 18 858 004 | - 201 996 |  |  |  |
 <!-- /tableau -->
 

@@ -1622,14 +1622,14 @@ Le tableau ci-après décompose, par année d’antériorité et par dispositif,
 | › Prestations | 96,4 | -96,4 |  |  |  | 0,0 |
 | › Remises et frais de gestion (a) | 5,6 | -5,6 |  |  |  | 0,0 |
 | dont au titre de 2025 |  | 0,0 | 0,0 | 19 758,9 | -19 446,3 | 1 407,3 |
-| + chômage |  |  |  | 12 903,2 | -11 350,5 | 1 552,7 |
+| chômage |  |  |  | 12 903,2 | -11 350,5 | 1 552,7 |
 | › Apprenti |  |  |  | 46,1 | -46,1 | 0,0 |
 | › Activité partielle |  |  |  | 1,6 | 0,0 | 1,6 |
-| + volontariat civil |  |  |  | 42,0 | -39,0 | 3,0 |
+| › volontariat civil |  |  |  | 42,0 | -39,0 | 3,0 |
 | › Périodes arrêt de travail |  |  |  | 2 344,9 | -2 477,0 | -132,1 |
 | › Formation Professionnelle |  |  |  | 189,4 | -251,0 | -61,6 |
-| + prestations |  |  |  | 4 193,5 | -4 152,0 | 41,5 |
-| + remises et frais de gestion (a) |  |  |  | 38,2 | -36,0 | 2,2 |
+| › prestations |  |  |  | 4 193,5 | -4 152,0 | 41,5 |
+| › remises et frais de gestion (a) |  |  |  | 38,2 | -36,0 | 2,2 |
 <!-- /tableau -->
 
 En 2025, la CNAV enregistre une créance vis-à-vis du FSV de 1 408,9 M€. Il s’agit d’une créance au titre des prestations et cotisations de l’exercice qui s’élève à + 1 407,3 M€, contre une créance de + 917,8 M€ pour l’exercice précédent, soit une hausse de 489,5 M€ essentiellement due aux encaissements reçus au titre du chômage et des prises en charge des prestations compensée par des facturations au titre des périodes arrêt de travail et de la formation professionnelle moins importantes que les encaissements.
@@ -4373,14 +4373,14 @@ Le montant total des créances de la CNAV sur le FSV s’élève à 1408,9 M€ 
 | › Prestations | 96,4 | -96,4 |  |  |  | 0,0 |
 | › Remises et frais de gestion (a) | 5,6 | -5,6 |  |  |  | 0,0 |
 | dont au titre de 2025 |  | 0,0 | 0,0 | 19 758,9 | -19 446,3 | 1 407,3 |
-| + chômage |  |  |  | 12 903,2 | -11 350,5 | 1 552,7 |
+| chômage |  |  |  | 12 903,2 | -11 350,5 | 1 552,7 |
 | › Apprenti |  |  |  | 46,1 | -46,1 | 0,0 |
 | › Activité partielle |  |  |  | 1,6 | 0,0 | 1,6 |
-| + volontariat civil |  |  |  | 42,0 | -39,0 | 3,0 |
+| › volontariat civil |  |  |  | 42,0 | -39,0 | 3,0 |
 | › Périodes arrêt de travail |  |  |  | 2 344,9 | -2 477,0 | -132,1 |
 | › Formation Professionnelle |  |  |  | 189,4 | -251,0 | -61,6 |
-| + prestations |  |  |  | 4 193,5 | -4 152,0 | 41,5 |
-| + remises et frais de gestion (a) |  |  |  | 38,2 | -36,0 | 2,2 |
+| › prestations |  |  |  | 4 193,5 | -4 152,0 | 41,5 |
+| › remises et frais de gestion (a) |  |  |  | 38,2 | -36,0 | 2,2 |
 <!-- /tableau -->
 
 En 2025, la CNAV enregistre une créance vis-à-vis du FSV de1 408,9 M€. Il s’agit d’une créance au titre des prestations et cotisations de l’exercice qui s’élève à + 1 407,3 M€, contre une créance de + 917,8 M€ pour l’exercice précédent, soit une hausse de 489,5 M€ essentiellement due aux encaissements reçus au titre du chômage et des prises en charge des prestations, compensée par des facturations au titre des périodes arrêt de travail et de la formation professionnelle moins importantes que les encaissements.

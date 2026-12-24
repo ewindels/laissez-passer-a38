@@ -4184,10 +4184,10 @@ L’indicateur 1.1 renseigne de la densité d’établissements (pour 1000 habit
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 41,2 | 42,6 |  |  | Sans objet | Sans objet |
 | dont commerces de détail (a’) | nombre étab./1000h | 5,9 | 6,4 |  |  | Sans objet | Sans objet |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 70,7 | 74,0 |  |  | Sans objet | Sans objet |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 70,7 | 74,0 |  |  | Sans objet | Sans objet |
 | dont commerces de détail (b’) | nombre étab./1000h | 9,4 | 9,6 |  |  | Sans objet | Sans objet |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -29,5 | -31,4 | -20 | -25 | -20 | -18 |
-| + écart commerces dans les ZFU et dans les unités urbaines correspondantes (a’-b’) | nombre étab./1000h | -3,5 | 3,2 | -1,3 | -3 | -1,5 | -1 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -29,5 | -31,4 | -20 | -25 | -20 | -18 |
+| écart commerces dans les ZFU et dans les unités urbaines correspondantes (a’-b’) | nombre étab./1000h | -3,5 | 3,2 | -1,3 | -3 | -1,5 | -1 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -4926,10 +4926,10 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
-| ACSE - Agence nationale pour la |  | 116 |  |  |  | 115 |  |  |  | 121 |  |  |
-| + cohésion sociale et l’égalité des chances |  | 116 |  |  |  | 115 |  |  |  | 121 |  |  |
-| ANRU - Agence nationale pour la |  | 88 |  |  |  | 83 |  |  |  | 81 |  |  |
-| + rénovation urbaine |  | 88 |  |  |  | 83 |  |  |  | 81 |  |  |
+| ACSE - Agence nationale pour la cohésion sociale et l’égalité des chances |  | 116 |  |  |  | 115 |  |  |  | 121 |  |  |
+| + |  | 116 |  |  |  | 115 |  |  |  | 121 |  |  |
+| ANRU - Agence nationale pour la rénovation urbaine |  | 88 |  |  |  | 83 |  |  |  | 81 |  |  |
+| + |  | 88 |  |  |  | 83 |  |  |  | 81 |  |  |
 | Total ETP |  | 204 |  |  |  | 198 |  |  |  | 202 |  |  |
 | Total ETPT |  | 204 |  |  |  | 198 |  |  |  | 202 |  |  |
 <!-- /tableau -->

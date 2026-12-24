@@ -4350,11 +4350,11 @@ DEPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contributions Ligne 14 | 0 | 0 | 0 | 182 727 | 244 232 | 0 | 0 | 182 727 | 244 232 |
-| + entre Saint-Lazare et | 0 | 0 | 0 | 121 081 | 187 087 | 0 | 0 | 121 081 | 187 087 |
+| Contributions Ligne 14 entre Saint-Lazare et | 0 | 0 | 0 | 182 727 | 244 232 | 0 | 0 | 182 727 | 244 232 |
+| + | 0 | 0 | 0 | 121 081 | 187 087 | 0 | 0 | 121 081 | 187 087 |
 | MSO + Plan de mobilisation + impacts indirects sur les réseaux existants |  |  |  |  |  |  |  |  |  |
-| Dépenses non | 143 066 | 517 112 | 335 317 | 0 | 0 | 17 606 | 19 627 | 677 784 | 498 009 |
-| + répartissables | 136 122 | 467 971 | 463 669 | 0 | 0 | 8 249 | 9 303 | 612 341 | 609 094 |
+| Dépenses non répartissables | 143 066 | 517 112 | 335 317 | 0 | 0 | 17 606 | 19 627 | 677 784 | 498 009 |
+| + | 136 122 | 467 971 | 463 669 | 0 | 0 | 8 249 | 9 303 | 612 341 | 609 094 |
 | Le Bourget / Le Mesnil- | 0 | 8 800 | 8 459 | 0 | 0 | 179 637 | 347 244 | 188 437 | 355 703 |
 | Amelot (Ligne 17 Nord) | 0 | 5 698 | 5 200 | 0 | 0 | 91 437 | 364 110 | 97 135 | 369 311 |
 | Maitrise foncière | 0 | 21 898 | 25 033 | 0 | 0 | 69 965 | 68 111 | 91 862 | 93 145 |
@@ -4366,13 +4366,13 @@ DEPENSES PAR DESTINATION
 | + | 0 | 28 355 | 50 902 | 0 | 234 | 351 727 | 577 755 | 380 082 | 628 890 |
 | Denis Pleyel / Mairie de |  |  |  |  |  |  |  |  |  |
 | Saint-Ouen (Lignes 14 nord, 16 et 17) |  |  |  |  |  |  |  |  |  |
-| Olympiades / Orly | 0 | 746 | 54 647 | 0 | 0 | 6 162 | 60 520 | 6 908 | 115 167 |
-| + (Ligne 14 sud) | 0 | 326 | 48 027 | 0 | 0 | 31 654 | 115 279 | 31 980 | 163 307 |
+| Olympiades / Orly (Ligne 14 sud) | 0 | 746 | 54 647 | 0 | 0 | 6 162 | 60 520 | 6 908 | 115 167 |
+| + | 0 | 326 | 48 027 | 0 | 0 | 31 654 | 115 279 | 31 980 | 163 307 |
 | Orly / Versailles (Ligne | 0 | 25 419 | 18 919 | 0 | 0 | 373 956 | 539 140 | 399 376 | 558 059 |
 | 18) | 0 | 36 916 | 21 727 | 18 | 36 | 405 496 | 591 004 | 442 430 | 612 767 |
 | Pont de Sèvres / Noisy-Champs (Ligne 15 sud) & Pont de Sèvres / Saint-Denis Pleyel (Ligne 15 ouest) & Saint-Denis Pleyel / Champigny (Ligne 15 est) | 0 0 | 68 925 103 832 54 303 77 536 |  | 0 0 0 0 |  | 658 144 1 919 988 676 168 1 875 360 |  | 727 069 2 023 820 730 471 1 952 896 |  |
-| Versailles/Nanterre | 0 | 5 300 | 1 978 | 0 | 0 | 0 | 0 | 5 300 | 1 978 |
-| + (Ligne 18 nord) | 0 | 3 372 | 662 | 0 | 0 | 0 | 0 | 3 372 | 662 |
+| Versailles/Nanterre (Ligne 18 nord) | 0 | 5 300 | 1 978 | 0 | 0 | 0 | 0 | 5 300 | 1 978 |
+| + | 0 | 3 372 | 662 | 0 | 0 | 0 | 0 | 3 372 | 662 |
 | Total | 143 066 | 782 067 | 924 342 | 182 727 | 244 232 | 1 671 387 | 3 628 360 | 2 779 247 | 4 940 000 |
 | + | 136 122 | 690 947 | 941 821 | 121 099 | 187 370 | 1 618 841 | 3 637 360 | 2 567 009 | 4 902 673 |
 
@@ -9644,8 +9644,8 @@ DEPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Appui à la mise en | 0 | 2 645 | 2 484 | 198 948 | 170 180 | 180 | 177 | 201 773 | 172 841 |
-| + œuvre des politiques de l’eau et de la biodiversité | 17 668 | 1 982 | 2 051 | 229 648 | 191 656 | 244 | 93 | 249 542 | 211 468 |
+| Appui à la mise en œuvre des politiques de l’eau et de la biodiversité | 0 | 2 645 | 2 484 | 198 948 | 170 180 | 180 | 177 | 201 773 | 172 841 |
+| + | 17 668 | 1 982 | 2 051 | 229 648 | 191 656 | 244 | 93 | 249 542 | 211 468 |
 | Connaissance et expertise | 0 | 4 648 | 4 740 | 48 162 | 43 980 | 1 544 | 1 469 | 54 354 | 50 189 |
 | + | 49 243 | 4 620 | 4 380 | 48 190 | 42 194 | 865 | 798 | 102 917 | 96 615 |
 | Formation et mobilisation des | 0 | 4 311 | 4 475 | 46 554 | 37 856 | 360 | 343 | 51 226 | 42 673 |
@@ -11407,9 +11407,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 | IGN - Institut national de l'information géographique et forestière | 0 | 1 402 | 42 | 1 | 15 | 0 |
 | + | 0 | 1 405 | 63 | 5 | 17 | 0 |
 | + | 0 | 1 388 | 36 | 0 | 16 | 0 |
-| CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la | 1 | 2 473 | 114 | 0 | 37 | 0 |
+| CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement | 1 | 2 473 | 114 | 0 | 37 | 0 |
 | + | 1 | 2 495 | 122 | 0 | 35 | 0 |
-| + mobilité et l'aménagement | 1 | 2 492 | 125 | 0 | 35 | 0 |
+| + | 1 | 2 492 | 125 | 0 | 35 | 0 |
 | Total | 1 | 6 440 | 215 | 1 | 68 | 0 |
 | + | 1 | 6 532 | 285 | 5 | 72 | 0 |
 | + | 1 | 6 482 | 228 | 0 | 71 | 0 |
@@ -14886,8 +14886,8 @@ DEPENSES PAR DESTINATION
 | 04-Stratégie, politique scientifique et | 0 | 1 955 | 1 917 | 0 | 0 | 0 | 0 | 1 955 | 1 917 |
 | + | 0 | 1 791 | 1 900 | 0 | 0 | 9 | 118 | 1 800 | 2 018 |
 | communication |  |  |  |  |  |  |  |  |  |
-| 05-Support : | 0 | 15 428 | 14 354 | 0 | 0 | 1 866 | 2 531 | 17 294 | 16 885 |
-| + informatique, moyens généraux; RH, | 0 | 15 355 | 13 664 | 0 | 0 | 898 | 1 496 | 16 253 | 15 160 |
+| 05-Support : informatique, moyens généraux; RH, | 0 | 15 428 | 14 354 | 0 | 0 | 1 866 | 2 531 | 17 294 | 16 885 |
+| + | 0 | 15 355 | 13 664 | 0 | 0 | 898 | 1 496 | 16 253 | 15 160 |
 | Financier |  |  |  |  |  |  |  |  |  |
 | 06-Dépenses de personnel | 49 528 | 0 | 0 | 0 | 0 | 0 | 0 | 49 528 | 49 528 |
 | + | 47 150 | 0 | 0 | 0 | 0 | 0 | 0 | 47 150 | 47 150 |
@@ -17902,8 +17902,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + |  | 2 115 108 902 | 2 115 108 902 |  | 2 115 108 902 | 2 115 108 902 |
 | › 11.01 – Soutien à la transition énergétique dans les ZNI |  | 889 225 000 | 889 225 000 |  | 889 225 000 | 889 225 000 |
 | + |  | 980 664 679 | 980 664 679 |  | 980 664 679 | 980 664 679 |
-| › 11.02 – Mécanismes de solidarité avec les |  | 950 733 333 | 950 733 333 |  | 950 733 333 | 950 733 333 |
-| + ZNI |  | 1 134 444 223 | 1 134 444 223 |  | 1 134 444 223 | 1 134 444 223 |
+| › 11.02 – Mécanismes de solidarité avec les ZNI |  | 950 733 333 | 950 733 333 |  | 950 733 333 | 950 733 333 |
+| + |  | 1 134 444 223 | 1 134 444 223 |  | 1 134 444 223 | 1 134 444 223 |
 | 12 – Soutien à la cogénération au gaz naturel et autres moyens thermiques |  | 588 097 356 | 588 097 356 |  | 588 097 356 | 588 097 356 |
 | + |  | 769 370 194 | 769 370 194 |  | 769 370 194 | 769 370 194 |
 | › 12.01 – Soutien à la cogénération au gaz naturel et autres moyens thermiques |  | 588 097 356 | 588 097 356 |  | 588 097 356 | 588 097 356 |

@@ -200,7 +200,7 @@ CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 | Initiative 21 : Objectif 100 % des services publiques numérisés | 328 | 84 |
 | + | 65 | 62 |
 | › Crédits d'investissement informatique pour la modernisation du ministère de la justice | 328 | 84 |
-| + (Construire l’État de l’âge numérique) | 65 | 62 |
+| › (Construire l’État de l’âge numérique) | 65 | 62 |
 | Total | 328 | 84 |
 | + | 65 | 62 |
 <!-- /tableau -->

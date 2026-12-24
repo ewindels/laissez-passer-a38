@@ -11755,10 +11755,10 @@ RATIO D'EFFICIENCE BUREAUTIQUE
 
 |  | Unité | 2018 Réalisatio n | 2019 Réalisatio n | 2020 Réalisatio n | 2021 Réalisatio n |
 | --- | --- | --- | --- | --- | --- |
-| Ratio | €/ |  |  |  | 1 030 |
-| + d'efficience bureautique | poste | 712 | 762 | 956 |  |
-| Nombre de |  |  |  |  | 108 076 |
-| + postes bureautiques | Nb | 81 000 | 81 000 | 120 000 |  |
+| Ratio d'efficience bureautique | €/ poste |  |  |  | 1 030 |
+| + |  | 712 | 762 | 956 |  |
+| Nombre de postes bureautiques | Nb |  |  |  | 108 076 |
+| + |  | 81 000 | 81 000 | 120 000 |  |
 <!-- /tableau -->
 
 Mode de calcul :

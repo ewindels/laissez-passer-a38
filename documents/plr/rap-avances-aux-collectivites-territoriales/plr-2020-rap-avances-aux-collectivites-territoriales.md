@@ -449,15 +449,15 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Avances de l'article L. 2337-1 du code |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| + général des collectivités territoriales |  |  | 0 |  |  | 0 |
+| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| + |  |  | 0 |  |  | 0 |
 | 02 – Avances de l'article 14 de la loi n° 46- |  |  | 0 |  |  | 0 |
 | › 2921 du 23 décembre 1946 et de l'article |  |  | 0 |  |  | 0 |
 | › L. 2237-2 du code général des collectivités territoriales |  |  |  |  |  |  |
 | 03 – Avances de l'article 34 de la loi n° 53- |  |  | 0 |  |  | 0 |
 | › 1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires) |  |  | 0 |  |  | 0 |
-| 04 – Avances à la Nouvelle-Calédonie, au |  |  | 0 |  |  | 0 |
-| + titre de la fiscalité du nickel |  |  | 0 |  |  | 0 |
+| 04 – Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  | 0 |  |  | 0 |
+| + |  |  | 0 |  |  | 0 |
 | Total des crédits prévus en LFI * | 0 | 6 000 000 | 6 000 000 | 0 | 6 000 000 | 6 000 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
 | Total des crédits ouverts | 0 | 6 000 000 | 6 000 000 | 0 | 6 000 000 | 6 000 000 |
@@ -838,15 +838,15 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Avances sur le montant des impositions |  | 105 545 245 087 | 105 545 245 08 |  | 105 545 245 087 | 105 545 245 087 |
-| + revenant aux régions, départements, |  | 100 808 868 194 | 7 |  | 100 808 772 523 | 100 808 772 523 |
-| + communes, établissements et divers organismes |  |  | 100 808 868 194 |  |  |  |
-| 02 – Avances aux départements sur le |  | 5 403 304 188 | 5 403 304 188 |  | 5 403 304 188 | 5 403 304 188 |
-| + produit de la taxe intérieure de consommation sur les produits pétroliers |  | 5 367 598 976 | 5 367 598 976 |  | 5 367 598 976 | 5 367 598 976 |
-| 03 – Avances aux départements sur les frais |  | 1 016 831 356 | 1 016 831 356 |  | 1 016 831 356 | 1 016 831 356 |
-| + de gestion de la taxe foncière sur les propriétés bâties |  | 1 015 280 952 | 1 015 280 952 |  | 1 015 280 952 | 1 015 280 952 |
-| 04 – Avances aux régions sur les frais de |  | 1 024 220 383 | 1 024 220 383 |  | 1 024 220 383 | 1 024 220 383 |
-| + gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  | 993 809 052 | 993 809 052 |  | 993 809 052 | 993 809 052 |
+| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 105 545 245 087 | 105 545 245 08 |  | 105 545 245 087 | 105 545 245 087 |
+| + |  | 100 808 868 194 | 7 |  | 100 808 772 523 | 100 808 772 523 |
+| + |  |  | 100 808 868 194 |  |  |  |
+| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers |  | 5 403 304 188 | 5 403 304 188 |  | 5 403 304 188 | 5 403 304 188 |
+| + |  | 5 367 598 976 | 5 367 598 976 |  | 5 367 598 976 | 5 367 598 976 |
+| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties |  | 1 016 831 356 | 1 016 831 356 |  | 1 016 831 356 | 1 016 831 356 |
+| + |  | 1 015 280 952 | 1 015 280 952 |  | 1 015 280 952 | 1 015 280 952 |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  | 1 024 220 383 | 1 024 220 383 |  | 1 024 220 383 | 1 024 220 383 |
+| + |  | 993 809 052 | 993 809 052 |  | 993 809 052 | 993 809 052 |
 | Total des crédits prévus en LFI * | 0 | 112 989 601 014 | 112 989 601 01 4 | 0 | 112 989 601 014 | 112 989 601 014 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
 | Total des crédits ouverts | 0 | 112 989 601 014 | 112 989 601 014 | 0 | 112 989 601 014 | 112 989 601 014 |

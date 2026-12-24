@@ -9062,11 +9062,11 @@ actions prévision JP€ réalisation JP€ (en AE) réalisation JP€ (en CP)
 | --- | --- | --- | --- | --- |
 | éditions, routage, PAO, audiovisuel communication interne |  | 1 245 122 | 906 983 | 821 426 |
 | + |  | 1 430 855 | 828 878 | 594 950 |
-| + | colloques et opérations rattachées | 2 016 454 | 2 447 385 | 1 841 693 |
-| + communication externe | plate-forme téléphonique | 775 000 | 423 644 | 775 000 |
+|  | colloques et opérations rattachées | 2 016 454 | 2 447 385 | 1 841 693 |
+| communication externe | plate-forme téléphonique | 775 000 | 423 644 | 775 000 |
 |  | campagnes institutionnelles | 4 192 058 | 4 418 578 | 4 690 914 |
-| + multimédia (site internet et intranet) |  | 21 636 | 26 007 | 26 007 |
-| + presse affaires générales |  | 116 200 | 537 807 | 557 200 |
+| multimédia (site internet et intranet) |  | 21 636 | 26 007 | 26 007 |
+| presse affaires générales |  | 116 200 | 537 807 | 557 200 |
 | + |  | 0 | 89 109 | 89 109 |
 | transferts divers restes à payer 2007 |  | 0 | 16 200 | 16 200 |
 | + |  |  |  | 255 745 |
@@ -9133,7 +9133,7 @@ Commission de coopération signé en juin 2006 pour une période de 4 ans (2006-
 | --- | --- | --- |
 | OMS Genève | appui au recrutement d’expert français auprès du département « sécurité sanitaire et environnement » | 188 000 |
 | + | appui à des actions dans le cadre de la mise en œuvre de la stratégie mondiale sur l’alimentation et l’exercice physique | 150 000 |
-| + OMS Europe | appui au programme de renforcement des systèmes de surveillance des maladies infectieuses dans le cadre du pacte de stabilité dans les Balkans | 50 000 |
+| OMS Europe | appui au programme de renforcement des systèmes de surveillance des maladies infectieuses dans le cadre du pacte de stabilité dans les Balkans | 50 000 |
 | + | appui au programme contre le VIH/SIDA et la Tuberculose dans les Balkans | 29 000 |
 | › | appui au programme de réduction des risques auprès des usagers de drogues dans les pays d’Europe de l’Est | 60 000 |
 |  | Sous-total | 477 000 |

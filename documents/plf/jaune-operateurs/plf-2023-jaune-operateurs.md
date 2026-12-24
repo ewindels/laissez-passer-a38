@@ -2750,9 +2750,9 @@ Dettes inscrites au bilan (en milliers d'euros)
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
 | Dettes de 1 à 5 ans |  | 11 995 |  |  |  |
-| + dettes à moins d'un an | contrats, marchés, dettes sociales et fiscales | 11 995 |  |  |  |
+| dettes à moins d'un an | contrats, marchés, dettes sociales et fiscales | 11 995 |  |  |  |
 | Non spécifié |  | 26 153 |  |  |  |
-| + dettes à plus d'un an | concernent le contrat de partenariat public privé du bâtiment Copernic | 26 153 |  |  |  |
+| dettes à plus d'un an | concernent le contrat de partenariat public privé du bâtiment Copernic | 26 153 |  |  |  |
 | Total |  | 38 148 |  |  |  |
 <!-- /tableau -->
 
@@ -3305,16 +3305,16 @@ Dettes inscrites au bilan (en milliers d'euros)
 | --- | --- | --- | --- | --- | --- |
 | Dettes de 1 à 5 ans |  | 2 118 |  |  |  |
 | Crédits IDF 2021 equifumier | convention région IDF | 1 | Autres comptes (4675151) | 0 | < 5 ans |
-| + crédits MAA 2018 appui recherche développement | action 149-24-4 | 23 | Autres comptes (4675120) | 0 | <5 ans |
+| crédits MAA 2018 appui recherche développement | action 149-24-4 | 23 | Autres comptes (4675120) | 0 | <5 ans |
 | Crédits MAA 2021 circuit SFET jeunes chevaux | action 149-24-4 | 288 | Autres comptes (4675131) | 0 | < 5 ans |
-| + crédits MAA 2021 appui recherche dévpt stat IFCE | action 149-24-4 | 500 | Autres comptes (4675132) | 0 | < 5 ans |
+| crédits MAA 2021 appui recherche dévpt stat IFCE | action 149-24-4 | 500 | Autres comptes (4675132) | 0 | < 5 ans |
 | Crédits Normandie 2021 équifumier | convention région Normandie | 40 | Autres comptes (4675152) | 0 | < 5 ans |
-| + crédits MAA 2019 appui recherche développement | action 149-24-4 | 127 | Autres comptes (4675123) | 0 | < 5 ans |
+| crédits MAA 2019 appui recherche développement | action 149-24-4 | 127 | Autres comptes (4675123) | 0 | < 5 ans |
 | Crédits MAA 2021 projets JOP 2024 | action 149-24-4 | 100 | Autres comptes (4675133) | 0 | < 5 ans |
-| + crédits MAA 2020 appel à projets ts segments | action 149-24-4 | 56 | Autres comptes (4675125) | 0 | < 5 ans |
-| + crédits MAA 2021 appel à projets ts segments | action 149-24-4 | 413 | Autres comptes (4675129) | 0 | < 5 ans |
+| crédits MAA 2020 appel à projets ts segments | action 149-24-4 | 56 | Autres comptes (4675125) | 0 | < 5 ans |
+| crédits MAA 2021 appel à projets ts segments | action 149-24-4 | 413 | Autres comptes (4675129) | 0 | < 5 ans |
 | Crédits MAA 2021 soutien au circuit SHF jeunes chevaux | action 149-24-4 | 471 | Autres comptes (4675130) | 0 | < 5 ans |
-| + crédits MAA 2020 appui recherche dévpt stat IFCE | action 149-24-4 | 101 | Autres comptes (4675127) | 0 | < 5 ans |
+| crédits MAA 2020 appui recherche dévpt stat IFCE | action 149-24-4 | 101 | Autres comptes (4675127) | 0 | < 5 ans |
 | Total |  | 2 118 |  |  |  |
 <!-- /tableau -->
 
@@ -3820,9 +3820,9 @@ Dettes inscrites au bilan (en milliers d'euros)
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
 | Dettes de 1 à 5 ans |  | 40 271 |  |  |  |
-| + | dettes non financières | 40 271 | Comptes 168 et suivants : autres emprunts et dettes assimilées |  | < 1an |
+|  | dettes non financières | 40 271 | Comptes 168 et suivants : autres emprunts et dettes assimilées |  | < 1an |
 | Dettes à plus de 5 ans |  | 2 905 |  |  |  |
-| + | dettes financières | 2 905 | Comptes 164 et suivants : emprunts auprès des établissements de crédit |  | > 5 ans |
+|  | dettes financières | 2 905 | Comptes 164 et suivants : emprunts auprès des établissements de crédit |  | > 5 ans |
 | Total |  | 43 176 |  |  |  |
 <!-- /tableau -->
 

@@ -1373,10 +1373,10 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h |  | 38,3 |  |  |  |  |
 | dont commerces de détail et services aux particuliers (a’) | nombre étab./1000h |  | 8,2 |  |  |  |  |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h |  | 60,6 |  |  |  |  |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h |  | 60,6 |  |  |  |  |
 | dont commerces de détail et services aux particuliers (b’) | nombre étab./1000h |  | 17,3 |  |  |  |  |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h |  | -22,3 | -18 | -18 |  | -12 |
-| + écart commerces et services (a’-b’) | nombre étab./1000h |  | -9,1 | -7 | -7 |  | -5 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h |  | -22,3 | -18 | -18 |  | -12 |
+| écart commerces et services (a’-b’) | nombre étab./1000h |  | -9,1 | -7 | -7 |  | -5 |
 <!-- /tableau -->
 
 Commentaires techniques : La réalisation 2006 ne peut être renseignée. En effet, les informations nécessaires à la mesure proviennent du répertoire SIRENE (Système Informatique pour le Répertoire des ENtreprises et des Etablissements), un système national d'identification des personnes physiques et morales et de leurs établissements, géré par l’Insee. Outil de connaissance du système productif, il rend compte de l'activité principale de chaque entreprise et établissement et gère également d'autres données économiques dont les principales sont les données de localisation, l'effectif salarié, la nature des mouvements qui affectent les unités (origine de la création par exemple) ainsi que leur historique. En résumé, il s’agit d’un fichier de référence servant de base pour toutes les investigations statistiques sur les entreprises, enquêtes ou exploitations de sources administratives. L’Insee ne transmet les fichiers correspondant à l’année précédente que dans le courant de l’été (juillet ou août).
@@ -1421,10 +1421,10 @@ INDICATEUR 2.1 : évolution des chances de "réussite scolaire" des élèves des
 | --- | --- | --- | --- | --- | --- |
 | % | 6,23 | 5,8 |  | - | 4,9 |
 | % | 3,26 | 2,9 |  | - | 2,5 |
-| + points | 3,0 | 2,9 | 2,4 | 2,4 | 2,4 |
+| points | 3,0 | 2,9 | 2,4 | 2,4 | 2,4 |
 | % | 67,20 | 68,3 |  | - | 66,7 |
 | % | 77,1 | 80,9 |  | - | 80,4 |
-| + points | -9,9 | -12,6 | -7,9 | -7,9 | -13,7 |
+| points | -9,9 | -12,6 | -7,9 | -7,9 | -13,7 |
 | % |  |  |  |  |  |
 <!-- /tableau -->
 

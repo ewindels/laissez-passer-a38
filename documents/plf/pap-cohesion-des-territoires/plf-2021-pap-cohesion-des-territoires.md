@@ -6691,13 +6691,13 @@ TRANSFERTS EN CRÉDITS
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transferts entrants |  |  |  |  | \+1 514 822 | \+7 744 322 | \+1 514 822 | \+7 744 322 |
-| + abondement pour mise en œuvre du CCT Guyane | 123 ► |  |  |  |  | \+4 543 000 |  | \+4 543 000 |
-| + abondement pour mise en œuvre du CCT Guyane | 112 ► |  |  |  |  | \+500 640 |  | \+500 640 |
-| + abondement pour mise en œuvre du CCT Guyane | 131 ► |  |  |  |  | \+189 000 |  | \+189 000 |
+| abondement pour mise en œuvre du CCT Guyane | 123 ► |  |  |  |  | \+4 543 000 |  | \+4 543 000 |
+| abondement pour mise en œuvre du CCT Guyane | 112 ► |  |  |  |  | \+500 640 |  | \+500 640 |
+| abondement pour mise en œuvre du CCT Guyane | 131 ► |  |  |  |  | \+189 000 |  | \+189 000 |
 | abondement pour mise en œuvre du CCT Guyane | 361 ► |  |  |  |  | \+152 460 |  | \+152 460 |
-| + abondement pour mise en œuvre du CCT Guyane | 113 ► |  |  |  | \+238 822 | \+238 822 | \+238 822 | \+238 822 |
-| + abondement pour mise en œuvre du CCT Guyane | 150 ► |  |  |  |  | \+844 400 |  | \+844 400 |
-| + prise en charge des dépenses de sécurité civile à Wallis et Futuna | 123 ► |  |  |  | \+576 000 | \+576 000 | \+576 000 | \+576 000 |
+| abondement pour mise en œuvre du CCT Guyane | 113 ► |  |  |  | \+238 822 | \+238 822 | \+238 822 | \+238 822 |
+| abondement pour mise en œuvre du CCT Guyane | 150 ► |  |  |  |  | \+844 400 |  | \+844 400 |
+| prise en charge des dépenses de sécurité civile à Wallis et Futuna | 123 ► |  |  |  | \+576 000 | \+576 000 | \+576 000 | \+576 000 |
 | Organisation de la sécurité civile à Wallis-et-Futuna (P161 vers P162) | 161 ► |  |  |  | \+700 000 | \+700 000 | \+700 000 | \+700 000 |
 | Transferts sortants |  |  |  |  | -5 056 148 | -2 528 074 | -5 056 148 | -2 528 074 |
 | Rapatriement des crédits PIC initialement transférés en base dans le cadre du PITE Guyane | ► 103 |  |  |  | -5 056 148 | -2 528 074 | -5 056 148 | -2 528 074 |

@@ -783,20 +783,20 @@ Aide-mémoire de l’accidentalité en France
 | › Usagers non-responsables | 1 216 | 37,3% | \+ 42 | \+ 3,6% | - 6,3% | - 36,0% | ND |
 | Dans un accident impliquant : |  |  |  |  |  |  |  |
 | › un conducteur de 14-17 ans | 113 | 3,5% | \+ 24 | \+ 27,0% | \+ 61,4% | - 17,5% | - 53,2% |
-| + un conducteur de 18-24 ans | 815 | 25,0% | \+ 12 | \+ 1,5% | \+ 4,5% | - 31,3% | ND |
-| + un conducteur novice | 645 | 19,8% | - 5 | - 0,8% | \+ 7,5% | - 33,7% | - 51,7% |
-| + un conducteur de 75 ans ou plus | 427 | 13,1% | - 26 | - 5,7% | \+ 8,1% | \+ 15,1% | - 28,8% |
+| › un conducteur de 18-24 ans | 815 | 25,0% | \+ 12 | \+ 1,5% | \+ 4,5% | - 31,3% | ND |
+| › un conducteur novice | 645 | 19,8% | - 5 | - 0,8% | \+ 7,5% | - 33,7% | - 51,7% |
+| › un conducteur de 75 ans ou plus | 427 | 13,1% | - 26 | - 5,7% | \+ 8,1% | \+ 15,1% | - 28,8% |
 | › un véhicule seul sans piéton | 1 381 | 42,3% | \+ 77 | \+ 5,9% | \+ 6,6% | - 10,1% | - 46,7% |
-| + un véhicule de tourisme | 2 287 | 70,1% | \+ 35 | \+ 1,6% | - 3,5% | - 24,0% | - 56,5% |
-| + un véhicule utilitaire ou poids lourd | 730 | 22,4% | \+ 24 | \+ 3,4% | \+ 10,9% | - 21,6% | - 30,0% |
-| + un conducteur en fuite | 155 | 4,8% | \+ 24 | \+ 18,3% | 18,3% | ND | ND |
+| › un véhicule de tourisme | 2 287 | 70,1% | \+ 35 | \+ 1,6% | - 3,5% | - 24,0% | - 56,5% |
+| › un véhicule utilitaire ou poids lourd | 730 | 22,4% | \+ 24 | \+ 3,4% | \+ 10,9% | - 21,6% | - 30,0% |
+| › un conducteur en fuite | 155 | 4,8% | \+ 24 | \+ 18,3% | 18,3% | ND | ND |
 | › un conducteur sans permis valide | 259 | 7,9% | \+ 26 | \+ 11,2% | \+ 4,9% | \+ 14,1% | ND |
-| + un véhicule sans assurance | 204 | 6,3% | - 12 | -5,6% | \+ 1,0% | \+ 2,5% | ND |
+| › un véhicule sans assurance | 204 | 6,3% | - 12 | -5,6% | \+ 1,0% | \+ 2,5% | ND |
 | Estimation sur l'ensemble de la mortalité à partir des personnes pour lesquelles l'information est renseignée : |  |  |  |  |  |  |  |
 | › usager en déplacement lié au travail | 560 | 17,1% | \+ 11 | \+ 1,9% | \+ 9,4% | - 29,4% | - 50,7% |
-| + avec alcool > 0,5g/l ou positif aux stupéfiants | 1 180 | 36,2% | - 63 | - 5,1% | - 18,1% | - 48,1% | ND |
-| + avec taux d'alcool supérieur 0,5g/l | 921 | 28,2% | - 1 | - 0,1% | - 12,5% | - 30,1% | - 47,5% |
-| + avec test positif aux stupéfiants | 518 | 15,9% | - 106 | - 17,1% | - 29,2% | - 53,2% | ND |
+| › avec alcool > 0,5g/l ou positif aux stupéfiants | 1 180 | 36,2% | - 63 | - 5,1% | - 18,1% | - 48,1% | ND |
+| › avec taux d'alcool supérieur 0,5g/l | 921 | 28,2% | - 1 | - 0,1% | - 12,5% | - 30,1% | - 47,5% |
+| › avec test positif aux stupéfiants | 518 | 15,9% | - 106 | - 17,1% | - 29,2% | - 53,2% | ND |
 | › usager non ou mal ceinturé | 361 | 21,1% | - 25 | - 6,5% | - 10,7% | - 33,1% | - 63,6% |
 <!-- /tableau -->
 
@@ -4380,12 +4380,12 @@ Selon l'âge
 | › 3 véhicules ou +, sans piéton | 39 | 13 % | 29 | 18 % | 115 | 6 % | 13 | 5 % | 11 | 2 % |
 | Dans un accident impliquant un conducteur |  |  |  |  |  |  |  |  |  |  |
 | › novice | 60 | 21 % | 35 | 22 % | 414 | 21 % | 50 | 20 % | 75 | 14 % |
-| + avec alcool illégal ou positif aux stupéfiants* | 91 | 32 % | 40 | 24 % | 732 | 37 % | 95 | 39 % | 205 | 39 % |
-| + avec alcool illégal* | 67 | 23 % | 23 | 14 % | 600 | 30 % | 63 | 26 % | 153 | 29 % |
-| + positif aux stupéfiants* | 49 | 17 % | 27 | 17 % | 281 | 14 % | 56 | 23 % | 99 | 19 % |
+| › avec alcool illégal ou positif aux stupéfiants* | 91 | 32 % | 40 | 24 % | 732 | 37 % | 95 | 39 % | 205 | 39 % |
+| › avec alcool illégal* | 67 | 23 % | 23 | 14 % | 600 | 30 % | 63 | 26 % | 153 | 29 % |
+| › positif aux stupéfiants* | 49 | 17 % | 27 | 17 % | 281 | 14 % | 56 | 23 % | 99 | 19 % |
 | › avec attention perturbée ou téléphone | 33 | 11 % | 19 | 12 % | 233 | 12 % | 84 | 34 % | 91 | 17 % |
-| + fatigué ou ayant eu un malaise | 47 | 16 % | 39 | 24 % | 280 | 14 % | 49 | 20 % | 103 | 19 % |
-| + de VU ou de PL | 106 | 37 % | 70 | 43 % | 433 | 22 % | 34 | 14 % | 78 | 15 % |
+| › fatigué ou ayant eu un malaise | 47 | 16 % | 39 | 24 % | 280 | 14 % | 49 | 20 % | 103 | 19 % |
+| › de VU ou de PL | 106 | 37 % | 70 | 43 % | 433 | 22 % | 34 | 14 % | 78 | 15 % |
 
 * Estimation sur l'ensemble de la mortalité à partir des personnes pour lesquelles l'information est renseignée. Pour la ceinture, les pourcentages se rapportent aux usagers des véhicules soumis à l'obligation de ceinture.
 <!-- /tableau -->
@@ -11769,13 +11769,13 @@ La responsabilité du piéton est présumée dans 21 % des accidents corporels e
 | PR morts | 2 047 | 1 748 | 299 | 85% | renseigné. Parmi les 740 femmes décédées dans un accident de la route, 299 étaient présumées |
 | PR vivants | 1 188 | 931 | 234 | 80% |  |
 | Pers. non PR tuées… | 1 216 | 775 | 441 | 64% | responsables de l’accident, soit 40 % ; un taux qui monte à 69 % parmi les hommes (1 748 tués |
-| + par un PR vivant… | 1 071 | 690 | 381 | 64% |  |
+| par un PR vivant… | 1 071 | 690 | 381 | 64% |  |
 | Homme | 859 | 563 | 296 | 66% | mone |
 | Femme | 212 | 127 | 85 | 60% | présumés res |
-| + par un PR mort… | 122 | 67 | 55 | 55% | victimes non re |
+| par un PR mort… | 122 | 67 | 55 | 55% | victimes non re |
 | Homme | 109 | 59 | 50 | 54% | responsable |
 | Femme | 13 | 8 | 5 | 62% | représentent |
-| + sans PR | 23 | 18 | 5 | 78% | alors qu’elles |
+| sans PR | 23 | 18 | 5 | 78% | alors qu’elles |
 <!-- /tableau -->
 
 Lecture : 381 femmes sont tuées par un présumé responsable vivant

@@ -423,7 +423,7 @@ Tableau n° 4 : Détail des dépenses en 2019
 | --- | --- | --- | --- |
 | APE | rachat d'actions | Rachat d’actions EDF reçues en tant que dividendes en titres par l’EPIC Bpifrance. | 120 698 298 |
 | › |  | Taxe sur les transactions financières à la suite du rachat des actions EDF à l'EPIC Bpifrance. | 186 888 |
-| + | avance d'actionnaire, prêt et achat d'obligations | avance d’actionnaire à la société Laboratoire Français du Fractionnement et des Biotechnologies (LFB) | 116 100 000 |
+| › | avance d'actionnaire, prêt et achat d'obligations | avance d’actionnaire à la société Laboratoire Français du Fractionnement et des Biotechnologies (LFB) | 116 100 000 |
 | ›› |  | Versement du prêt consenti par l’État à la Société Le Nickel | 20 000 000 |
 | ›› |  | Souscription d'obligations Air France KLM | 71 449 997 |
 | ›› | augmentation de capital | Imprimerie Nationale | 114 000 000 |

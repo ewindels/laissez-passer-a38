@@ -352,22 +352,22 @@ En 2021, ces mesures concernent notamment :
 | › 3 Impôt net sur les sociétés |  | 74 431 |  |  |  |  |  |  |
 | + | 69 047 |  | 59 593 | 12 210 | -4 920 | 1 395 |  | 68 278 |
 | + |  | 45 735 |  |  |  |  |  |  |
-| › 3bis Contribution sociale nette sur les bénéfices des |  | 1 445 |  |  |  |  |  |  |
+| › 3bis Contribution sociale nette sur les bénéfices des sociétés |  | 1 445 |  |  |  |  |  |  |
 | + | 1 457 |  | 1 608 | -248 |  |  |  | 1 360 |
-| + sociétés |  | 1 519 |  |  |  |  |  |  |
+| + |  | 1 519 |  |  |  |  |  |  |
 | › 3ter Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés |  |  |  |  |  |  | 60 | 60 |
 | › 4 Autres impôts directs et taxes assimilées |  | 20 361 |  |  |  |  |  |  |
 | + | 20 104 |  | 18 369 | 860 | -122 | -30 | 5 910 | 24 987 |
 | + |  | 18 564 |  |  |  |  |  |  |
-| › 5 Taxe intérieure de consommation sur les produits |  | 14 530 |  |  |  |  |  |  |
+| › 5 Taxe intérieure de consommation sur les produits énergétiques |  | 14 530 |  |  |  |  |  |  |
 | + | 13 378 |  | 10 201 | 1 977 | 1 658 |  | 6 578 | 20 414 |
-| + énergétiques |  | 12 721 |  |  |  |  |  |  |
+| + |  | 12 721 |  |  |  |  |  |  |
 | › 6 Taxe sur la valeur ajoutée |  | 187 103 |  |  |  |  |  |  |
 | + | 188 574 |  | 175 077 | 6 269 | -182 | 2 | -33 208 | 147 958 |
 | + |  | 163 920 |  |  |  |  |  |  |
-| › 7 Enregistrement, timbre, autres contributions et taxes |  | 38 031 |  |  |  |  |  |  |
+| › 7 Enregistrement, timbre, autres contributions et taxes indirectes |  | 38 031 |  |  |  |  |  |  |
 | + | 37 638 |  | 35 535 | 2 085 | -238 | -61 | 137 | 37 458 |
-| + indirectes |  | 34 628 |  |  |  |  |  |  |
+| + |  | 34 628 |  |  |  |  |  |  |
 | B Remboursements et dégrèvements |  | 140 830 |  |  |  |  |  |  |
 | + | 140 064 |  | 152 061 | -8 883 | -733 | -2 137 | -14 187 | 126 122 |
 | + |  | 142 228 |  |  |  |  |  |  |
@@ -393,19 +393,19 @@ En 2021, ces mesures concernent notamment :
 | E Prélèvements sur les recettes de l'État |  | 62 727 |  |  |  |  |  |  |
 | + | 61 915 |  | 65 544 | 3 556 |  | 3 240 | -2 228 | 70 112 |
 | + |  | 65 747 |  |  |  |  |  |  |
-| › 1 Prélèvements sur les recettes de l'État au profit des |  | 41 247 |  |  |  |  |  |  |
+| › 1 Prélèvements sur les recettes de l'État au profit des collectivités territoriales |  | 41 247 |  |  |  |  |  |  |
 | + | 40 890 |  | 42 191 | 45 |  | 3 240 | -2 228 | 43 248 |
-| + collectivités territoriales |  | 42 323 |  |  |  |  |  |  |
-| › 2 Prélèvement sur les recettes de l'État au profit de l'Union |  | 21 480 |  |  |  |  |  |  |
+| + |  | 42 323 |  |  |  |  |  |  |
+| › 2 Prélèvement sur les recettes de l'État au profit de l'Union européenne |  | 21 480 |  |  |  |  |  |  |
 | + | 21 025 |  | 23 353 | 3 511 |  |  |  | 26 864 |
-| + européenne |  | 23 424 |  |  |  |  |  |  |
+| + |  | 23 424 |  |  |  |  |  |  |
 | Recettes totales nettes des prélèvements (C+D- |  | 244 190 |  |  |  |  |  |  |
 | + | 233 288 |  | 197 478 | 24 677 | -2 398 | 10 561 | -4 308 | 226 010 |
 | E) |  | 176 527 |  |  |  |  |  |  |
 | F Fonds de concours et attributions de produits |  | 6 020 |  | 5 674 |  |  |  | 5 674 |
-| Recettes nettes totales du budget général y |  | 250 210 |  |  |  |  |  |  |
+| Recettes nettes totales du budget général y compris fonds de concours (C+D+E+F) |  | 250 210 |  |  |  |  |  |  |
 | + | 233 288 |  | 197 478 | 30 351 | -2 398 | 10 561 | -4 308 | 231 684 |
-| + compris fonds de concours (C+D+E+F) |  | 182 547 |  |  |  |  |  |  |
+| + |  | 182 547 |  |  |  |  |  |  |
 <!-- /tableau -->
 
 La variation en LFR des remboursements et dégrèvements est présentée et votée au programme.
@@ -699,10 +699,10 @@ L’évolution spontanée de l’impôt est évaluée à +2,3 % (après -0,5 %
 <!-- tableau id=p023-t215 pages=23 unite="(en milliers d'euros)" -->
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2020 2021 Mesures nouvelles du présent PLF | et proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autres impôts directs perçus par voie | 3 201 308 | 3 381 000 | 3 245 000 | 125 000 | -226 000 |  | -200 000 | 2 944 000 |
-| + d'émission de rôles * |  | 2 878 052 |  |  |  |  |  |  |
-| › 1201 Autres impôts directs perçus par voie | 3 201 308 | 3 381 000 | 3 245 000 | 125 000 | -226 000 |  | -200 000 | 2 944 000 |
-| + d'émission de rôles |  | 2 878 052 |  |  |  |  |  |  |
+| Autres impôts directs perçus par voie d'émission de rôles * | 3 201 308 | 3 381 000 | 3 245 000 | 125 000 | -226 000 |  | -200 000 | 2 944 000 |
+| + |  | 2 878 052 |  |  |  |  |  |  |
+| › 1201 Autres impôts directs perçus par voie d'émission de rôles | 3 201 308 | 3 381 000 | 3 245 000 | 125 000 | -226 000 |  | -200 000 | 2 944 000 |
+| + |  | 2 878 052 |  |  |  |  |  |  |
 
 * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
@@ -962,10 +962,10 @@ En 2021, les recettes d’impôt sur les sociétés augmenteraient de 7,9 Md€ 
 <!-- tableau id=p031-t215 pages=31 unite="(en milliers d'euros)" -->
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contribution sociale nette sur les bénéfices | 1 240 060 | 1 224 000 | 1 412 734 | -263 999 |  |  |  | 1 148 735 |
-| + des sociétés * |  | 1 297 733 |  |  |  |  |  |  |
-| 1302 Contribution sociale sur les bénéfices des | 1 456 522 | 1 445 000 | 1 608 199 | -247 775 |  |  |  | 1 360 424 |
-| + sociétés |  | 1 518 733 |  |  |  |  |  |  |
+| Contribution sociale nette sur les bénéfices des sociétés * | 1 240 060 | 1 224 000 | 1 412 734 | -263 999 |  |  |  | 1 148 735 |
+| + |  | 1 297 733 |  |  |  |  |  |  |
+| 1302 Contribution sociale sur les bénéfices des sociétés | 1 456 522 | 1 445 000 | 1 608 199 | -247 775 |  |  |  | 1 360 424 |
+| + |  | 1 518 733 |  |  |  |  |  |  |
 | Remboursements et dégrèvements contribution sociale sur les bénéfices des sociétés | 216 462 | 221 000 | 195 466 | 16 224 |  |  |  | 211 689 |
 
 * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
@@ -1069,8 +1069,8 @@ Le  PLF pour 2021 prévoit un rendement de 60,3 M€ pour l’année 2021 pour 
 | + |  | 384 000 |  |  |  |  |  |  |
 | › 1431 Taxe d’habitation sur les résidences principales |  |  |  |  |  |  | 5 617 000 | 5 617 000 |
 | › 1497 Cotisation sur la valeur ajoutée des entreprises (affectation temporaire à l'État en 2010) |  |  |  |  |  |  |  |  |
-| › 1498 Cotisation foncière des entreprises | 2 777 | 4 000 | 2 770 |  |  |  |  | 2 770 |
-| + (affectation temporaire à l'État en 2010) |  | 3 000 |  |  |  |  |  |  |
+| › 1498 Cotisation foncière des entreprises (affectation temporaire à l'État en 2010) | 2 777 | 4 000 | 2 770 |  |  |  |  | 2 770 |
+| + |  | 3 000 |  |  |  |  |  |  |
 | › 1499 Recettes diverses | 798 183 | 826 246 | 705 784 | 157 798 | 4 000 | -30 257 | 293 000 | 1 130 324 |
 | + |  | 694 058 |  |  |  |  |  |  |
 
@@ -1462,10 +1462,10 @@ La prévision s’établit à 1 129 M€ en 2021, en hausse de 424 M€ par rapp
 <!-- tableau id=p043-t215 pages=43 unite="(en milliers d'euros)" -->
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2020 2021 Mesures nouvelles du présent PLF | et proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Taxe intérieure de consommation sur | 11 336 494 | 12 532 255 | 7 775 016 | 1 851 567 | 2 091 333 |  | 6 578 000 | 18 295 916 |
-| + les produits énergétiques * |  | 10 722 700 |  |  |  |  |  |  |
-| 1501 Taxe intérieure de consommation sur les | 13 377 873 | 14 530 255 | 10 201 200 | 1 977 244 | 1 657 656 |  | 6 578 000 | 20 414 100 |
-| + produits énergétiques |  | 12 720 700 |  |  |  |  |  |  |
+| Taxe intérieure de consommation sur les produits énergétiques * | 11 336 494 | 12 532 255 | 7 775 016 | 1 851 567 | 2 091 333 |  | 6 578 000 | 18 295 916 |
+| + |  | 10 722 700 |  |  |  |  |  |  |
+| 1501 Taxe intérieure de consommation sur les produits énergétiques | 13 377 873 | 14 530 255 | 10 201 200 | 1 977 244 | 1 657 656 |  | 6 578 000 | 20 414 100 |
+| + |  | 12 720 700 |  |  |  |  |  |  |
 | Remboursement et dégrèvement de taxe intérieure sur les produits énergétiques | 2 041 378 | 1 998 000 | 2 426 184 | 125 677 | -433 677 |  |  | 2 118 184 |
 
 * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
@@ -2490,7 +2490,7 @@ La prévision s’établit à 587 M€ en 2021, en hausse de 147 M€ par rappor
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et |  | 117 668 325 |  |  |  |  |  |  |
 | 200 dégrèvements d'impôts | 121 176 571 |  | 129 063 428 | -9 099 696 | -732 677 |  |  | 119 231 055 |
-| + d'État (crédits évaluatifs) |  | 119 734 153 |  |  |  |  |  |  |
+| d'État (crédits évaluatifs) |  | 119 734 153 |  |  |  |  |  |  |
 | Remboursements et 11 restitutions liés à la mécanique de l'impôt | 74 674 240 | 80 911 649 | 85 630 363 | -3 047 756 |  |  |  | 82 582 608 |
 | 01 Impôts sur les sociétés | 17 334 119 | 12 355 425 | 13 101 920 | 2 602 400 |  |  |  | 15 704 321 |
 | 02 Taxe sur la valeur ajoutée | 57 057 858 | 58 615 224 | 61 224 828 | -4 613 231 |  |  |  | 56 611 598 |
@@ -2520,7 +2520,7 @@ La prévision s’établit à 587 M€ en 2021, en hausse de 147 M€ par rappor
 | Prélèvement à la source 09 (PAS) : dégrèvements et restitutions | 258 547 | 200 000 | 259 000 | 400 |  |  |  | 259 400 |
 | Remboursements et |  | 23 162 000 |  |  |  |  |  |  |
 | 201 dégrèvements d'impôts | 18 887 409 |  | 22 998 000 | 217 000 |  | -2 137 214 | -14 187 000 | 6 890 786 |
-| + locaux (crédits évaluatifs) |  | 22 494 000 |  |  |  |  |  |  |
+| locaux (crédits évaluatifs) |  | 22 494 000 |  |  |  |  |  |  |
 | Taxe professionnelle et contribution économique territoriale et autres 01 impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | 6 174 537 | 6 271 000 | 6 389 000 | -291 000 |  | -2 137 214 |  | 3 960 786 |
 | Taxe professionnelle et contribution économique territoriale et autres impôts 01 économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | 6 174 537 | 6 271 000 | 6 389 000 | -291 000 |  | -2 137 214 |  | 3 960 786 |
 | 02 Taxes foncières | 1 668 111 | 1 560 000 | 1 668 000 |  |  |  |  | 1 668 000 |
@@ -2787,12 +2787,12 @@ Admission en non valeur d'impôts locaux (201-04-01)
 | 3 Produits de la vente de biens et services |  | 1 806 874 |  |  |  |  |  |  |
 | + | 1 762 797 |  | 1 728 705 | 254 942 |  |  |  | 1 983 647 |
 | + |  | 1 506 874 |  |  |  |  |  |  |
-| 4 Remboursements et intérêts des prêts, |  | 1 200 555 |  |  |  |  |  |  |
+| 4 Remboursements et intérêts des prêts, avances et autres immobilisations financières |  | 1 200 555 |  |  |  |  |  |  |
 | + | 712 392 |  | 506 393 | 356 017 |  |  |  | 862 410 |
-| + avances et autres immobilisations financières |  | 1 153 555 |  |  |  |  |  |  |
-| 5 Amendes, sanctions, pénalités et frais de |  | 1 552 904 |  |  |  |  |  |  |
+| + |  | 1 153 555 |  |  |  |  |  |  |
+| 5 Amendes, sanctions, pénalités et frais de poursuites |  | 1 552 904 |  |  |  |  |  |  |
 | + | 1 977 101 |  | 6 090 453 | -4 360 635 |  |  |  | 1 729 818 |
-| + poursuites |  | 5 411 904 |  |  |  |  |  |  |
+| + |  | 5 411 904 |  |  |  |  |  |  |
 | 6 Divers |  | 2 310 169 |  |  |  |  |  |  |
 | + | 2 992 488 |  | 2 045 372 | 1 835 758 |  | 10 388 000 |  | 14 269 129 |
 | + |  | 1 658 669 |  |  |  |  |  |  |
@@ -4718,12 +4718,12 @@ Le PLF pour 2021 prévoit un montant de 409 M€. Cette prévision tient notamme
 | › 3136 Prélèvement sur les recettes de l’État au profit de la collectivité territoriale de Guyane | 27 000 | 27 000 | 27 000 |  |  |  |  | 27 000 |
 | › 3137 Prélèvement sur les recettes de l'État au profit des régions au titre de la neutralisation financière de la réforme de l'apprentissage |  | 122 559 | 122 559 |  |  |  |  | 122 559 |
 | › 3138 Prélèvement sur les recettes de l'État au profit de la Polynésie française |  | 90 552 | 90 552 |  |  |  |  | 90 552 |
-| › 3141 Soutien exceptionnel de l’État au profit |  |  | 992 924 | -562 924 |  |  |  | 430 000 |
-| + des collectivités du bloc communal confrontées à des pertes de recettes fiscales et domaniales du fait de la crise sanitaire |  | 992 924 |  |  |  |  |  |  |
-| › 3142 Soutien exceptionnel de l’État au profit |  |  | 60 000 | -60 000 |  |  |  |  |
-| + des régions d’outre-mer confrontées à des pertes de recettes d’octroi de mer et de taxe spéciale de consommation du fait de la crise sanitaire |  | 60 000 |  |  |  |  |  |  |
-| › 3143 Soutien exceptionnel de l'État au profit de |  |  | 8 000 | -8 000 |  |  |  |  |
-| + la collectivité territoriale de Corse confrontée à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire |  | 8 000 |  |  |  |  |  |  |
+| › 3141 Soutien exceptionnel de l’État au profit des collectivités du bloc communal confrontées à des pertes de recettes fiscales et domaniales du fait de la crise sanitaire |  |  | 992 924 | -562 924 |  |  |  | 430 000 |
+| + |  | 992 924 |  |  |  |  |  |  |
+| › 3142 Soutien exceptionnel de l’État au profit des régions d’outre-mer confrontées à des pertes de recettes d’octroi de mer et de taxe spéciale de consommation du fait de la crise sanitaire |  |  | 60 000 | -60 000 |  |  |  |  |
+| + |  | 60 000 |  |  |  |  |  |  |
+| › 3143 Soutien exceptionnel de l'État au profit de la collectivité territoriale de Corse confrontée à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire |  |  | 8 000 | -8 000 |  |  |  |  |
+| + |  | 8 000 |  |  |  |  |  |  |
 | › 3144 Soutien exceptionnel de l'État au profit de |  |  | 7 000 | -7 000 |  |  |  |  |
 | › St-Pierre-et-Miquelon, Saint-Martin, Saint- |  | 7 000 |  |  |  |  |  |  |
 | › Barthélémy et Wallis-et-Futuna confrontées à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire |  |  |  |  |  |  |  |  |
@@ -5091,9 +5091,9 @@ Le montant de ce PSR est évalué à 3 290 M€ en PLF 2021.
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvement sur les recettes de l'État | 21 024 623 | 21 480 000 | 23 353 000 | 3 511 000 |  |  |  | 26 864 000 |
-| + au profit de l'Union européenne * |  | 23 424 000 |  |  |  |  |  |  |
-| › 3201 Prélèvement sur les recettes de l'État au | 21 024 623 | 21 480 000 | 23 353 000 | 3 511 000 |  |  |  | 26 864 000 |
-| + profit du budget de l'Union européenne |  | 23 424 000 |  |  |  |  |  |  |
+| au profit de l'Union européenne * |  | 23 424 000 |  |  |  |  |  |  |
+| › 3201 Prélèvement sur les recettes de l'État au profit du budget de l'Union européenne | 21 024 623 | 21 480 000 | 23 353 000 | 3 511 000 |  |  |  | 26 864 000 |
+| + |  | 23 424 000 |  |  |  |  |  |  |
 
 * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->

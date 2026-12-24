@@ -1722,23 +1722,23 @@ Emplois des opérateurs, en ETPT
 | Établissements | Emplois | RAP 2018 | RAP 2019 | 2020 | variation 2020-2018 |
 | --- | --- | --- | --- | --- | --- |
 |  | emplois sous plafond | 95 | 96 | 91 | -4 |
-| + CEREQ | emplois hors plafond | 3 | 3 | 3 | 0 |
-| + | emplois rémunérés par l'État | 5 | 4 | * |  |
-| + | emplois sous plafond | 936 | 921 | 902 | -34 |
+| CEREQ | emplois hors plafond | 3 | 3 | 3 | 0 |
+|  | emplois rémunérés par l'État | 5 | 4 | * |  |
+|  | emplois sous plafond | 936 | 921 | 902 | -34 |
 | › CNED | emplois hors plafond | 8 | 5 | 7 | -1 |
-| + | emplois rémunérés par l'État | 1 146 | 1 085 | * | - |
-| + | emplois sous plafond | 228 | 232 | 239 | 11 |
-| + FEI (ex CIEP) | emplois hors plafond | 3 | 14 | 15 | 12 |
+| › | emplois rémunérés par l'État | 1 146 | 1 085 | * | - |
+| › | emplois sous plafond | 228 | 232 | 239 | 11 |
+| › FEI (ex CIEP) | emplois hors plafond | 3 | 14 | 15 | 12 |
 |  | emplois rémunérés par l'État | 0 | 0 | * |  |
-| + | emplois sous plafond | 448 | 435 | 401 | -47 |
-| + ONISEP | emplois hors plafond | 12 | 11 | 11 | -1 |
-| + | emplois rémunérés par l'État | 0 | 7 | * |  |
+|  | emplois sous plafond | 448 | 435 | 401 | -47 |
+| ONISEP | emplois hors plafond | 12 | 11 | 11 | -1 |
+|  | emplois rémunérés par l'État | 0 | 7 | * |  |
 |  | emplois sous plafond | 1 385 | 1 347 | 1 255 | -130 |
-| + Réseau Canopé | emplois hors plafond | 19 | 9 | 7 | -12 |
-| + | emplois rémunérés par l'État | 102 | 90 | * |  |
-| + | emplois sous plafond | 3 092 | 3 031 | 2 888 | -204 |
+| Réseau Canopé | emplois hors plafond | 19 | 9 | 7 | -12 |
+|  | emplois rémunérés par l'État | 102 | 90 | * |  |
+|  | emplois sous plafond | 3 092 | 3 031 | 2 888 | -204 |
 | TOTAL | emplois hors plafond | 45 | 42 | 43 | -2 |
-| + | emplois rémunérés par l'État | 1 253 | 1 186 | * |  |
+|  | emplois rémunérés par l'État | 1 253 | 1 186 | * |  |
 <!-- /tableau -->
 
 Pour les exercices 2018 et 2019, les données sont issues des RAP, et pour l’exercice 2020, elles proviennent d’un questionnaire réalisé auprès des opérateurs en début d’année 2021.

@@ -2403,10 +2403,10 @@ Annexe n° 6 : les mouvements de fongibilité asymétrique
 | + | 965,00 | Compensation versée aux opérateurs du MENJ pour la revalorisation indemnitaire (IFSE) des personnels de la filière ITRF. |
 | 230 - Vie de l'élève | 48 843,64 | Financement de la rémunération des AED maintenus en CDD sur le HT2. |
 | + | 191,98 | Financement de la rémunération des personnels mis à disposition par les académies de Créteil, Rennes et Orléans-Tous auprès des MDPH. |
-| + s/total MENJ | 70 546,32 |  |
-| 143 - Enseignement technique agricole | 21 760,32 | Aide financière forfaitaire versée aux associations ou organismes fonctionnant selon le temps plein (« subvention article 44 »). |
+| s/total MENJ | 70 546,32 |  |
+| 143 - Enseignement technique agricole s/total MASA | 21 760,32 | Aide financière forfaitaire versée aux associations ou organismes fonctionnant selon le temps plein (« subvention article 44 »). |
 | + | 53,00 | Financement des dépenses enregistrées sur le HT2 au titre des factures adressées par Pôle emploi pour le versement des allocations de retour à l’emploi (ARE). |
-| + s/total MASA | 21 760,32 |  |
+| + | 21 760,32 |  |
 | Total mission | 92 306,65 |  |
 <!-- /tableau -->
 
@@ -2425,7 +2425,7 @@ Annexe n° 7 : la gestion des crédits mis en réserve
 | P 230 | 3 668,9 | 18,3 | 18,3 | 0,0 | 0,0 | 3 784,3 | 69,0 | 13,8 | 82,8 | 0,0 | 0,0 |
 | P 139 | 7 636,6 | 38,2 | 38,2 | 0,0 | 0,0 | 831,5 | 10,4 | 2,1 | 1,3 | 11,2 | 0,0 |
 | P 214 | 1 909,2 | 9,5 | 9,5 | 0,0 | 0,0 | 1 001,7 | 45,5 | 9,1 | 5,0 | 49,6 | 0,0 |
-| + s/total MENJ | 75 158,2 | 375,8 | 375,8 | 0,0 | 0,0 | 5 797,0 | 133,3 | 27,9 | 89,1 | 72,1 | 0,0 |
+| s/total MENJ | 75 158,2 | 375,8 | 375,8 | 0,0 | 0,0 | 5 797,0 | 133,3 | 27,9 | 89,1 | 72,1 | 0,0 |
 | P 143 | 1 069,4 | 5,3 | 4,2 | 0,0 | 1,2 | 526,1 | 10,1 | 9,1 |  | 19,2 | 0,0 |
 | Total MIES | 76 227,6 | 381,1 | 379,9 | 0,0 | 1,2 | 6 323,2 | 143,4 | 37,1 | 89,1 | 91,3 | 0,0 |
 | CP | Titre 2 |  |  |  |  | Autres titres |  |  |  |  |  |
@@ -2435,7 +2435,7 @@ Annexe n° 7 : la gestion des crédits mis en réserve
 | P 230 | 3 668,9 | 18,3 | 18,3 | 0,0 | 0,0 | 3 784,3 | 69,0 | 13,8 | 82,8 | 0,0 | 0,0 |
 | P 139 | 7 636,6 | 38,2 | 38,2 | 0,0 | 0,0 | 831,5 | 10,4 | 2,1 | 1,3 | 11,2 | 0,0 |
 | P 214 | 1 909,2 | 9,5 | 9,5 | 0,0 | 0,0 | 848,0 | 37,8 | 7,6 | 5,0 | 40,4 | 0,0 |
-| + s/total MENJ | 75 158,2 | 375,8 | 375,8 | 0,0 | 0,0 | 5 643,3 | 125,6 | 26,4 | 89,1 | 62,9 | 0,0 |
+| s/total MENJ | 75 158,2 | 375,8 | 375,8 | 0,0 | 0,0 | 5 643,3 | 125,6 | 26,4 | 89,1 | 62,9 | 0,0 |
 | P 143 | 1 069,4 | 5,3 | 4,2 | 0,0 | 1,2 | 526,1 | 10,1 | 9,1 |  | 19,2 | 0,0 |
 | Total MIES | 76 227,6 | 381,1 | 379,9 | 0,0 | 1,2 | 6 169,5 | 135,7 | 35,5 | 89,1 | 82,1 | 0,0 |
 <!-- /tableau -->

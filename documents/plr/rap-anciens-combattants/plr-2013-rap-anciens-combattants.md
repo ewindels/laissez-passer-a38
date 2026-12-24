@@ -1939,8 +1939,8 @@ Ainsi, le taux d’occupation du centre s’est accru pour atteindre 96 %. Par v
 |  | anciens combattants (ONAC) |  |  |  |  |
 |  | 03-35 Office national des anciens combattants (ONAC) : subventions | 57 473 494 |  | 57 473 494 | 57 473 494 |
 | + |  | 56 871 011 |  | 56 871 011 |  |
-|  | 03-36 Institution nationale des invalides : | 12 361 733 |  | 12 361 733 | 12 361 733 |
-| + | subventions | 12 153 787 |  | 12 153 787 |  |
+|  | 03-36 Institution nationale des invalides : subventions | 12 361 733 |  | 12 361 733 | 12 361 733 |
+| + |  | 12 153 787 |  | 12 153 787 |  |
 | › 06 | Réparation des conséquences sanitaires des essais nucléaires |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | + |  | 1 045 | 675 768 | 676 813 |  |
 | › | français |  |  |  |  |
@@ -1991,8 +1991,8 @@ Ainsi, le taux d’occupation du centre s’est accru pour atteindre 96 %. Par v
 |  | anciens combattants (ONAC) |  |  |  |  |
 |  | 03-35 Office national des anciens combattants (ONAC) : subventions | 57 473 494 |  | 57 473 494 | 57 473 494 |
 | + |  | 56 871 011 |  | 56 871 011 |  |
-|  | 03-36 Institution nationale des invalides : | 12 361 733 |  | 12 361 733 | 12 361 733 |
-| + | subventions | 12 153 787 |  | 12 153 787 |  |
+|  | 03-36 Institution nationale des invalides : subventions | 12 361 733 |  | 12 361 733 | 12 361 733 |
+| + |  | 12 153 787 |  | 12 153 787 |  |
 | › 06 | Réparation des conséquences sanitaires des essais nucléaires |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | + |  | 1 045 | 675 768 | 676 813 |  |
 | › | français |  |  |  |  |
@@ -2319,8 +2319,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 | › | anciens combattants (ONAC) |  |  |  |  |  |  |
 | › | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 57 473 494 | 57 473 494 |  | 57 473 494 | 57 473 494 |
 | + |  |  | 56 871 011 | 56 871 011 |  | 56 871 011 | 56 871 011 |
-| › | 03-36 Institution nationale des invalides : |  | 12 361 733 | 12 361 733 |  | 12 361 733 | 12 361 733 |
-| + | subventions |  | 12 153 787 | 12 153 787 |  | 12 153 787 | 12 153 787 |
+| › | 03-36 Institution nationale des invalides : subventions |  | 12 361 733 | 12 361 733 |  | 12 361 733 | 12 361 733 |
+| + |  |  | 12 153 787 | 12 153 787 |  | 12 153 787 | 12 153 787 |
 | ›› 06 | Réparation des conséquences sanitaires des essais nucléaires |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | + |  |  | 676 813 | 676 813 |  | 676 813 | 676 813 |
 | ›› | français |  |  |  |  |  |  |

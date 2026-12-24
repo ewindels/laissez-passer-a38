@@ -1332,10 +1332,10 @@ L’enjeu est de revitaliser les zones urbaines sensibles en y restaurant une vi
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 38,3 | 39,5 | 45,5 | - | - | - |
 | dont commerces de détail et services aux particuliers (a’) | nombre étab./1000h | 8,2 | 9,1 | 10,8 | - | - | - |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 60,6 | 60,5 | 61,5 | - | - | - |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 60,6 | 60,5 | 61,5 | - | - | - |
 | dont commerces de détail et services aux particuliers (b’) | nombre étab./1000h | 17,3 | 17,2 | 17,3 | - | - | - |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -22,3 | -21 | -16 | -19 | -16 | 0 |
-| + écart commerces et services (a’-b’) | nombre étab./1000h | -9,1 | -8,1 | -6,5 | -7 | -6 | 0 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -22,3 | -21 | -16 | -19 | -16 | 0 |
+| écart commerces et services (a’-b’) | nombre étab./1000h | -9,1 | -8,1 | -6,5 | -7 | -6 | 0 |
 <!-- /tableau -->
 
 Précisions méthodologiques : Sources des données : Fichiers SIRENE, INSEE et recensement des populations (RGP 1999). Estimations DIV - Observatoire national des zones urbaines sensibles.
@@ -1397,13 +1397,13 @@ Dans le cadre du plan de cohésion sociale et de la loi de programmation pour la
 | % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS et sur lesquels intervient une ERE (a) | % | 8,3 | 5,5 | - |  |  | - |
 | % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS (b) | % | 5,8 | 4,9 | - |  |  | - |
 | % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés hors ZUS (c) | % | 2,9 | 2,5 | - |  |  | - |
-| + écart (a)-(b) | points | 2,5 | 0,6 | 1,9 | 1,2 | 1,2 | 1,2 |
-| + écart (b-c) | points | 2,9 | 2,4 | 2,5 | 2,2 | 2,0 | 1,5 |
-| + taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE(a’) | % | 60,4 | 64,2 | - |  |  | - |
+| écart (a)-(b) | points | 2,5 | 0,6 | 1,9 | 1,2 | 1,2 | 1,2 |
+| écart (b-c) | points | 2,9 | 2,4 | 2,5 | 2,2 | 2,0 | 1,5 |
+| taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE(a’) | % | 60,4 | 64,2 | - |  |  | - |
 | taux de réussite au brevet des collèges des élèves scolarisés en ZUS (b’) | % | 68,3 | 66,7 | - |  |  | - |
-| + taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (c’) | % | 80,9 | 80,4 | - |  |  | - |
-| + écart (a’)-(b’) | points | -7,9 | -2,5 | -5,4 | -3,0 | -3,0 | -3,0 |
-| + écart (b’’)-(c’’) | points | -12,6 | -13,7 | -9 | -11 | -9 | -5 |
+| taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (c’) | % | 80,9 | 80,4 | - |  |  | - |
+| écart (a’)-(b’) | points | -7,9 | -2,5 | -5,4 | -3,0 | -3,0 | -3,0 |
+| écart (b’’)-(c’’) | points | -12,6 | -13,7 | -9 | -11 | -9 | -5 |
 <!-- /tableau -->
 
 Précisions méthodologiques : Sources des données :

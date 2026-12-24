@@ -1407,11 +1407,11 @@ TRANSFERTS EN CREDITS
 | CGF Justice Bordeaux | 310 ► | \+108 720 | \+57 757 | \+166 477 | \+7 150 | \+7 150 | \+173 627 | \+173 627 |
 | CGF Justice Toulouse | 310 ► | \+46 052 | \+24 513 | \+70 565 | \+3 225 | \+3 225 | \+73 790 | \+73 790 |
 | Techniciens supérieurs de l'économie et de l'industrie (TSEI) en provenance de la DGE | 134 ► | \+338 641 | \+141 210 | \+479 851 |  |  | \+479 851 | \+479 851 |
-| + transfert des taxes fiscales DGDDI DGFIP | 302 ► | \+1 160 824 | \+544 513 | \+1 705 337 |  |  | \+1 705 337 | \+1 705 337 |
+| transfert des taxes fiscales DGDDI DGFIP | 302 ► | \+1 160 824 | \+544 513 | \+1 705 337 |  |  | \+1 705 337 | \+1 705 337 |
 | Transferts sortants |  | -2 128 762 | -937 638 | -3 066 400 | -44 504 | -44 504 | -3 110 904 | -3 110 904 |
 | Débit réseau outre-mer | ► 129 |  |  |  | -44 504 | -44 504 | -44 504 | -44 504 |
-| + transfert d'un agent au profit du secrétariat général des affaires européennes (SGAE) | ► 129 | -70 785 | -25 787 | -96 572 |  |  | -96 572 | -96 572 |
-| + transfert du poste de gardien de la cité administrative Dampierre à Dijon (21 - Côte d'Or) | ► 354 | -34 131 | -18 446 | -52 577 |  |  | -52 577 | -52 577 |
+| transfert d'un agent au profit du secrétariat général des affaires européennes (SGAE) | ► 129 | -70 785 | -25 787 | -96 572 |  |  | -96 572 | -96 572 |
+| transfert du poste de gardien de la cité administrative Dampierre à Dijon (21 - Côte d'Or) | ► 354 | -34 131 | -18 446 | -52 577 |  |  | -52 577 | -52 577 |
 | Rétrocession des gains de productivité sur les centres de gestion financière | ► 217 | -1 350 169 | -590 912 | -1 941 081 |  |  | -1 941 081 | -1 941 081 |
 | Rétrocession des gains de productivité sur les centres de gestion finacière (bloc 2) | ► 215 | -673 677 | -302 493 | -976 170 |  |  | -976 170 | -976 170 |
 <!-- /tableau -->
@@ -1448,10 +1448,10 @@ TRANSFERTS EN ETPT
 | CGF Justice Bordeaux | 310 ► | \+2,86 |  |
 | CGF Justice Toulouse | 310 ► | \+1,29 |  |
 | Techniciens supérieurs de l'économie et de l'industrie (TSEI) en provenance de la DGE | 134 ► | \+6,40 |  |
-| + transfert des taxes fiscales DGDDI DGFIP | 302 ► | \+26,00 |  |
+| transfert des taxes fiscales DGDDI DGFIP | 302 ► | \+26,00 |  |
 | Transferts sortants |  | -51,00 |  |
-| + transfert d'un agent au profit du secrétariat général des affaires européennes (SGAE) | ► 129 | -1,00 |  |
-| + transfert du poste de gardien de la cité administrative Dampierre à Dijon (21 - Côte d'Or) | ► 354 | -1,00 |  |
+| transfert d'un agent au profit du secrétariat général des affaires européennes (SGAE) | ► 129 | -1,00 |  |
+| transfert du poste de gardien de la cité administrative Dampierre à Dijon (21 - Côte d'Or) | ► 354 | -1,00 |  |
 | Rétrocession des gains de productivité sur les centres de gestion financière | ► 217 | -34,00 |  |
 | Rétrocession des gains de productivité sur les centres de gestion finacière (bloc 2) | ► 215 | -15,00 |  |
 <!-- /tableau -->

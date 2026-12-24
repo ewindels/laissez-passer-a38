@@ -5232,10 +5232,10 @@ ACTION n° 05 : Grand Paris
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 38,0 | 41,0 |  |  |  | - |
 | dont commerces de détail (a’) | nombre étab./1000h | 5,7 | 6,2 |  |  |  | - |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 62,3 | 69,0 |  |  |  | - |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 62,3 | 69,0 |  |  |  | - |
 | dont commerces de détail (b’) | nombre étab./1000h | 8,7 | 9,5 |  |  |  | - |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -24,3 | -28,0 | -20 | -25 |  | -18 |
-| + écart commerces dans les ZFU et dans les unités urbaines correspondantes (a’-b’) | nombre étab./1000h | -3,0 | -3,3 |  | -2,5 |  | -8 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -24,3 | -28,0 | -20 | -25 |  | -18 |
+| écart commerces dans les ZFU et dans les unités urbaines correspondantes (a’-b’) | nombre étab./1000h | -3,0 | -3,3 |  | -2,5 |  | -8 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -6424,14 +6424,14 @@ Ressources
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PNRU (dt PDR) | 344 147 | 796 949 | 646 233 | 1 109 570 | 961 303 | 2 103 508 | 1 409 379 | 1 165 163 | 8 536 252 |
 | PNRQAD |  |  |  |  |  |  | 0 | 1 270 | 1 270 |
-| + collèges dégradés |  |  |  |  |  |  | 0 | 13 950 | 13 950 |
+| collèges dégradés |  |  |  |  |  |  | 0 | 13 950 | 13 950 |
 | Total | 344 147 | 796 949 | 646 233 | 1 109 570 | 961 303 | 2 103 508 | 1 409 379 | 1 180 383 | 8 551 472 |
 | Paiements |  |  |  |  |  |  |  |  |  |
 |  | R 2004 | R 2005 | R 2006 | R 2007 | R 2008 | R 2009 | R 2010 | R 2011 | Cumul fin 2011 |
 | › PNRU (dt PDR) | 9 207 | 99 185 | 228 000 | 405 339 | 618 886 | 995 588 | 1 175 757 | 1 102 100 | 4 634 062 |
 | › % paiement /eng |  |  |  |  |  |  |  |  | 54,3% |
 | › PNRQAD |  |  |  |  |  |  | 0 | 191 | 191 |
-| + collèges dégradés |  |  |  |  |  |  | 0 | 2 092 | 2 092 |
+| › collèges dégradés |  |  |  |  |  |  | 0 | 2 092 | 2 092 |
 | Total | 9 207 | 99 185 | 228 000 | 405 339 | 618 886 | 995 588 | 1 175 757 | 1 104 383 | 4 636 345 |
 <!-- /tableau -->
 
@@ -6442,13 +6442,13 @@ Ressources
 | Affectations |  | 215 100 | 215 100 |
 | dont action 1 |  | 170 780 | 170 780 |
 | dont action 2 |  | 44 320 | 44 320 |
-| + engagements | 0 | 121 030 | 121 030 |
+| engagements | 0 | 121 030 | 121 030 |
 | dont action 1 |  | 119 920 | 119 920 |
 | dont action 2 |  | 1 110 | 1 110 |
 | Paiements | 0 | 40 071 | 40 071 |
 | dont action 1 |  | 39 846 | 39 846 |
 | dont action 2 |  | 225 | 225 |
-| + fonctionnement | 85 | 336 | 421 |
+| fonctionnement | 85 | 336 | 421 |
 | Total dépenses | 85 | 40 407 | 40 492 |
 | Les itnternats d'excel lence font l'objet d'un budget annexe et du'ne gestion de trésorerie séparée. Action 1 : Internats d'excel lence Action 2 : développem ent de l a culture scientifique et techni que |  |  |  |
 <!-- /tableau -->

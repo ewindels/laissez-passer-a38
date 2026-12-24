@@ -249,9 +249,9 @@ Pour mémoire, à la différence des premiers PIA, dont les objectifs et les env
 | Ventilation par objectifs et leviers FRANCE 2030 en M€ | Ventilation par objectifs et leviers FRANCE 2030 en M€ | Ventilation par objectifs et leviers FRANCE 2030 en M€ | Engagements au 30 juin 2026 | Décaissements au 30 juin 2026 * |
 | --- | --- | --- | --- | --- |
 | Objectifs | 1 | Faire émerger en France d’ici 2030 des réacteurs nucléaires de petite taille, innovants et avec une meilleure gestion des déchets | 671 | 275 |
-| + | 2 | Faire de la France le leader de l’hydrogène décarboné et développer des technologies d’ENR à la pointe | 1 995 | 627 |
-| + | 3 | Décarboner notre industrie et la production d’intrants | 1 468 | 155 |
-| + | 4 | Produire en France, à l’horizon 2030, près de 2 millions de véhicules électriques et hybrides | 4 029 | 1 652 |
+|  | 2 | Faire de la France le leader de l’hydrogène décarboné et développer des technologies d’ENR à la pointe | 1 995 | 627 |
+|  | 3 | Décarboner notre industrie et la production d’intrants | 1 468 | 155 |
+|  | 4 | Produire en France, à l’horizon 2030, près de 2 millions de véhicules électriques et hybrides | 4 029 | 1 652 |
 |  | 5 | Produire en France, à l’horizon 2030, le premier avion bas-carbone | 1 661 | 955 |
 |  | 6 | Innover pour une alimentation saine, durable et traçable | 1 252 | 329 |
 |  | 7 | Produire en France au moins 20 bio-médicaments, notamment contre les cancers, les maladies chroniques et développer et produire des dispositifs médicaux innovants | 4 019 | 1 377 |
@@ -259,9 +259,9 @@ Pour mémoire, à la différence des premiers PIA, dont les objectifs et les env
 |  | 9 | Prendre tout notre part à la nouvelle aventure spatiale | 1 338 | 669 |
 |  | 10 | Investir le champ des fonds marins | 253 | 90 |
 | Leviers | 1 | Sécuriser l’accès aux matières premières | 2 397 | 612 |
-| + | 2 | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 5 046 | 1 980 |
-| + | 3 | Développer les talents en construisant les formations de demain | 1 689 | 978 |
-| + | 4 | Souveraineté numérique | 2 367 | 1 117 |
+|  | 2 | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 5 046 | 1 980 |
+|  | 3 | Développer les talents en construisant les formations de demain | 1 689 | 978 |
+|  | 4 | Souveraineté numérique | 2 367 | 1 117 |
 |  | 5 | Capital-Innovation de rupture, start-ups industrielles et accélération de la croissance (yc Fonds propres et FII) | 7 308 | 3 499 |
 |  | 6 | Soutien à l’écosystème d’enseignement sup., de recherche et d’innovation (yc IDNC) * | 5 244 | 4 295 |
 |  | 7 | France 2030 régionalisé | 323 | 199 |
@@ -281,9 +281,9 @@ PRINCIPALES RÉFORMES
 | Ventilation par objectifs et leviers FRANCE 2030 en M€ | Ventilation par objectifs et leviers FRANCE 2030 en M€ | Ventilation par objectifs et leviers FRANCE 2030 en M€ | Engagements au 30 juin 2026 | Décaissements au 30 juin 2026 * |
 | --- | --- | --- | --- | --- |
 | Objectifs | 1 | Faire émerger en France d’ici 2030 des réacteurs nucléaires de petite taille, innovants et avec une meilleure gestion des déchets | 671 | 275 |
-| + | 2 | Faire de la France le leader de l’hydrogène décarboné et développer des technologies d’ENR à la pointe | 1 995 | 627 |
-| + | 3 | Décarboner notre industrie et la production d’intrants | 1 468 | 155 |
-| + | 4 | Produire en France, à l’horizon 2030, près de 2 millions de véhicules électriques et hybrides | 4 029 | 1 652 |
+|  | 2 | Faire de la France le leader de l’hydrogène décarboné et développer des technologies d’ENR à la pointe | 1 995 | 627 |
+|  | 3 | Décarboner notre industrie et la production d’intrants | 1 468 | 155 |
+|  | 4 | Produire en France, à l’horizon 2030, près de 2 millions de véhicules électriques et hybrides | 4 029 | 1 652 |
 |  | 5 | Produire en France, à l’horizon 2030, le premier avion bas-carbone | 1 661 | 955 |
 |  | 6 | Innover pour une alimentation saine, durable et traçable | 1 252 | 329 |
 |  | 7 | Produire en France au moins 20 bio-médicaments, notamment contre les cancers, les maladies chroniques et développer et produire des dispositifs médicaux innovants | 4 019 | 1 377 |
@@ -291,9 +291,9 @@ PRINCIPALES RÉFORMES
 |  | 9 | Prendre tout notre part à la nouvelle aventure spatiale | 1 338 | 669 |
 |  | 10 | Investir le champ des fonds marins | 253 | 90 |
 | Leviers | 1 | Sécuriser l’accès aux matières premières | 2 397 | 612 |
-| + | 2 | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 5 046 | 1 980 |
-| + | 3 | Développer les talents en construisant les formations de demain | 1 689 | 978 |
-| + | 4 | Souveraineté numérique | 2 367 | 1 117 |
+|  | 2 | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 5 046 | 1 980 |
+|  | 3 | Développer les talents en construisant les formations de demain | 1 689 | 978 |
+|  | 4 | Souveraineté numérique | 2 367 | 1 117 |
 |  | 5 | Capital-Innovation de rupture, start-ups industrielles et accélération de la croissance (yc Fonds propres et FII) | 7 308 | 3 499 |
 |  | 6 | Soutien à l’écosystème d’enseignement sup., de recherche et d’innovation (yc IDNC) * | 5 244 | 4 295 |
 |  | 7 | France 2030 régionalisé | 323 | 199 |

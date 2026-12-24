@@ -10716,7 +10716,7 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonctionnement et activités | 1 371,80 |  |  | 138,08 | 67,81 | 63,07 | 83,46 | 1 019,39 | 1 371,81 |
 | + |  | 1 117,21 |  | 733,23 | 70,15 | 39,45 | 16,94 | 257,46 | 1 117,23 |
-| + spécifiques |  |  | 825,45 |  | 694,45 | 81,73 | 34,48 | 14,78 | 825,44 |
+| spécifiques |  |  | 825,45 |  | 694,45 | 81,73 | 34,48 | 14,78 | 825,44 |
 | + | 84,72 |  |  | 44,26 | 26,33 | 8,40 | 3,27 | 2,46 | 84,72 |
 | Dissuasion |  | 67,46 |  | 12,82 | 32,40 | 16,40 | 4,05 | 1,79 | 67,46 |
 | + |  |  | 86,25 |  | 18,02 | 41,13 | 16,57 | 10,53 | 86,25 |
@@ -13218,7 +13218,7 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonctionnement et activités | 50,40 |  |  | 28,60 | 19,89 | 1,92 | 0,00 | 0,00 | 50,40 |
 | + |  | 69,04 |  | 8,49 | 7,04 | 37,47 | 16,06 | 0,00 | 69,05 |
-| + spécifiques |  |  | 65,08 |  | 5,95 | 9,86 | 34,48 | 14,78 | 65,08 |
+| spécifiques |  |  | 65,08 |  | 5,95 | 9,86 | 34,48 | 14,78 | 65,08 |
 | Infrastructure de la défense | 402,10 |  |  | 228,33 | 102,21 | 39,28 | 20,83 | 11,45 | 402,10 |
 | + |  | 142,82 |  | 21,42 | 82,84 | 28,56 | 6,53 | 3,47 | 142,82 |
 | + |  |  | 186,59 |  | 23,57 | 109,38 | 35,72 | 17,92 | 186,59 |
@@ -16057,7 +16057,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 | Niveau | Opérations | Engagements › Eng restant à payer à fin 2011 | Engagements › Eng 2012 | Engagements › Eng 2013 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › 2015 | Paiements › >2015 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Dissuasion : | 385,04 |  |  | 103,22 | 77,21 | 86,98 | 53,11 | 64,52 | 385,04 |
-| + OB | composante océanique |  | 153,42 |  | 22,47 | 26,07 | 40,44 | 47,67 | 16,77 | 153,42 |
+| OB | composante océanique |  | 153,42 |  | 22,47 | 26,07 | 40,44 | 47,67 | 16,77 | 153,42 |
 | + |  |  |  | 18,05 |  | 7,65 | 3,00 | 3,00 | 4,40 | 18,05 |
 | › ACT | Adaptation M51 des | 355,42 |  |  | 141,37 | 69,02 | 18,16 | 23,17 | 103,70 | 355,42 |
 |  | SNLE NG |  | 119,51 |  | 29,13 | 14,06 | 12,45 | 11,04 | 52,83 | 119,51 |
@@ -16147,7 +16147,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 | Niveau | Opérations | Engagements › Eng restant à payer à fin 2011 | Engagements › Eng 2012 | Engagements › Eng 2013 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › 2015 | Paiements › >2015 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Dissuasion : | 27,45 |  |  | 7,56 | 8,35 | 1,16 | 0,00 | 10,38 | 27,45 |
-| + OB | composante aéroportée |  | 4,30 |  | 1,87 | 0,97 | 1,45 | 0,00 | 0,01 | 4,30 |
+| OB | composante aéroportée |  | 4,30 |  | 1,87 | 0,97 | 1,45 | 0,00 | 0,01 | 4,30 |
 | + |  |  |  | 7,43 |  | 3,26 | 4,17 | 0,00 | 0,00 | 7,43 |
 | › ACT | Mirage 2000N K3 | 7,97 |  |  | 2,83 | 1,42 | 0,00 | 0,00 | 3,72 | 7,97 |
 | + |  |  | 0,31 |  | 0,31 | 0,00 | 0,00 | 0,00 | 0,00 | 0,31 |
@@ -16353,14 +16353,14 @@ IV – ASPECTS FINANCIERS 4.1 - Autorisations d’engagement et crédits de paie
 
 | Niveau | Opérations | Engagements › Eng restant à payer à fin 2011* | Engagements › Eng 2012 | Engagements › Eng 2013 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › 2015 | Paiements › >2015 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Aviation de transport et | 31,56 |  |  | 7,81 | 13,99 | 6,71 | 0,00 | 3,05 | 31,56 |
-| + OB | de ravitaillement |  | 50,80 |  | 13,42 | 17,70 | 11,34 | 8,34 | 0,00 | 50,80 |
+| OB | Aviation de transport et de ravitaillement | 31,56 |  |  | 7,81 | 13,99 | 6,71 | 0,00 | 3,05 | 31,56 |
+| + |  |  | 50,80 |  | 13,42 | 17,70 | 11,34 | 8,34 | 0,00 | 50,80 |
 | + |  |  |  | 11,00 |  | 2,25 | 4,55 | 3,00 | 1,20 | 11,00 |
-| › OB | Dissuasion : | 11,24 |  |  | 8,04 | 2,19 | 1,00 | 0,00 | 0,01 | 11,24 |
-| + | composante aéroportée |  | 10,22 |  | 4,30 | 5,08 | 0,84 | 0,00 | 0,00 | 10,22 |
+| › OB | Dissuasion : composante aéroportée | 11,24 |  |  | 8,04 | 2,19 | 1,00 | 0,00 | 0,01 | 11,24 |
+| + |  |  | 10,22 |  | 4,30 | 5,08 | 0,84 | 0,00 | 0,00 | 10,22 |
 | + |  |  |  | 9,10 |  | 3,79 | 4,61 | 0,70 | 0,00 | 9,10 |
-| › OB | Dissuasion : | 45,61 |  |  | 34,30 | 5,12 | 5,48 | 0,71 | 0,00 | 45,61 |
-| + | composante océanique |  | 63,76 |  | 31,55 | 18,38 | 13,73 | 0,10 | 0,00 | 63,76 |
+| › OB | Dissuasion : composante océanique | 45,61 |  |  | 34,30 | 5,12 | 5,48 | 0,71 | 0,00 | 45,61 |
+| + |  |  | 63,76 |  | 31,55 | 18,38 | 13,73 | 0,10 | 0,00 | 63,76 |
 | + |  |  |  | 93,45 |  | 34,27 | 33,72 | 19,49 | 5,97 | 93,45 |
 | › OB | Nucléaire | 257,27 |  |  | 179,46 | 20,80 | 21,76 | 13,05 | 22,20 | 257,27 |
 | + |  |  | 331,25 |  | 238,79 | 87,93 | 2,58 | 1,61 | 0,34 | 331,25 |
@@ -16505,8 +16505,8 @@ Les ressources destinées à couvrir les besoins de paiement de l’opération b
 
 | Niveau | Opérations | Engagements › Eng restant à payer à fin 2011 | Engagements › Eng 2012 | Engagements › Eng 2013 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › 2015 | Paiements › >2015 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Dissuasion : | 225,49 |  |  | 123,91 | 55,12 | 18,22 | 7,06 | 21,18 | 225,49 |
-| + OB | transmissions stratégiques |  | 229,50 |  | 26,60 | 95,01 | 69,75 | 27,01 | 11,13 | 229,50 |
+| OB | Dissuasion : transmissions stratégiques | 225,49 |  |  | 123,91 | 55,12 | 18,22 | 7,06 | 21,18 | 225,49 |
+| + |  |  | 229,50 |  | 26,60 | 95,01 | 69,75 | 27,01 | 11,13 | 229,50 |
 | + |  |  |  | 215,01 |  | 38,18 | 115,58 | 61,25 | 0,00 | 215,01 |
 | › OB | Nucléaire | 21,50 |  |  | 19,10 | 1,76 | 0,55 | 0,09 | 0,00 | 21,50 |
 | + |  |  | 43,05 |  | 36,25 | 6,80 | 0,00 | 0,00 | 0,00 | 43,05 |

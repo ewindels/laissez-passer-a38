@@ -422,13 +422,13 @@ Figure 1.3-2 : Effectifs physiques des établissements publics à caractère adm
 | Fonctionnaires | 125 900 | 33 960 | 35 651 | 239 | 195 750 |
 | Contractuels(3) | 62 154 | 81 530 | 22 850 | 13 617 | 180 151 |
 | EPA nationaux à Militaires et militaires volontaires recrutement de droit public | s | 289 | 625 | s | 1 011 |
-| + non dérogatoires(1) Autres catégories et statuts(4) | s | 359 | 1 470 | s | 3 510 |
+| non dérogatoires(1) Autres catégories et statuts(4) | s | 359 | 1 470 | s | 3 510 |
 | Total | 189 825 | 116 138 | 60 596 | 13 863 | 380 422 |
 | Part des femmes (en %) | 44,0 | 62,7 | 65,1 | 54,4 | 53,4 |
 | Fonctionnaires | 2 559 | 4 196 | 6 269 | 104 | 13 128 |
 | Contractuels(3) | 19 131 | 24 332 | 45 271 | 2 135 | 90 869 |
 | EPA nationaux à Militaires et militaires volontaires recrutement de droit public | s | . | . | s | 9 |
-| + dérogatoires(1) Autres catégories et statuts(4) | s | 7 | 1 161 | s | 2 269 |
+| dérogatoires(1) Autres catégories et statuts(4) | s | 7 | 1 161 | s | 2 269 |
 | Total | 22 796 | 28 535 | 52 701 | 2 243 | 106 275 |
 | Part des femmes (en %) | 50,8 | 69,6 | 69,7 | 52,4 | 65,3 |
 | Fonctionnaires | s | s | . | . | 31 |
@@ -2558,9 +2558,9 @@ Figure 3.1-4 : Origine statutaire des candidats effectivement recrutés par voie
 | › Titulaires catégorie A | 587 | 613 | 1 200 | 16 | 12 | 28 | 4 | 9 | 13 | 1 241 |
 | › Titulaires catégorie B | 89 | 98 | 187 | 110 | 229 | 339 | 11 | 40 | 51 | 577 |
 | › Titulaires catégorie C | 10 | 10 | 20 | 509 | 268 | 777 | 3 | 5 | 8 | 805 |
-| + s/total fonctionnaires | 686 | 721 | 1407 | 635 | 509 | 1144 | 18 | 54 | 72 | 2623 |
+| › s/total fonctionnaires | 686 | 721 | 1407 | 635 | 509 | 1144 | 18 | 54 | 72 | 2623 |
 | › Agents contractuels | 1 469 | 3 068 | 4 537 | 671 | 600 | 1 271 | 89 | 265 | 354 | 6 162 |
-| + s/total FPE | 2 155 | 3 789 | 5 944 | 1 306 | 1 109 | 2 415 | 107 | 319 | 426 | 8 785 |
+| › s/total FPE | 2 155 | 3 789 | 5 944 | 1 306 | 1 109 | 2 415 | 107 | 319 | 426 | 8 785 |
 | › Origine FPT tous statuts | 25 | 63 | 88 | 12 | 33 | 45 | 2 | 10 | 12 | 145 |
 | › Origine FPH tous statuts | 13 | 106 | 119 | 3 | 4 | 7 | 4 | 7 | 11 | 137 |
 | › Catégorie indéterminée | 1 030 | 2 255 | 3 285 | 524 | 859 | 1 383 | 2 310 | 1 513 | 3 823 | 8 491 |
@@ -3500,38 +3500,38 @@ Figure 4.8-5 : Répartition du nombre de fonctionnaires civils en position de mo
 |  | 2015 |  |  | 15,2 |  |  | 6,3 |
 | Interne au ministère |  |  |  |  |  |  |  |
 |  | 2016 |  |  | 15,9 |  |  | 6,4 |
-| Auprès de la FPE, FPT et leurs établissement publics, sur emploi conduisant à pension, ou organisme de la FPH. | 2015 | 64,0 | 100,0 | 49,0 |  | 63,7 | 44,7 |
-| + | 2016 | 62,9 | 100,0 | 47,0 |  | 68,2 | 43,2 |
-| Organismes contribuant à la mise en œuvre d'une politique de l'État, des collectivités territoriales ou de leurs établissements publics administratifs | 2015 | 30,8 |  |  |  |  | 1,1 |
-| + | 2016 | 31,3 |  |  |  |  | 1,2 |
-| Détachement pour exercer les fonctions de membres du gouvernement ou une fonction publique élective lorsque cette fonction comporte des obligations empêchant | 2015 |  |  | 0,4 |  |  | 0,2 |
-| + | 2016 |  |  | 0,4 |  |  | 0,2 |
-| + | 2015 |  |  | 8,3 |  |  | 3,4 |
+| Auprès de la FPE, FPT et leurs établissement publics, sur emploi conduisant à pension, ou organisme de la FPH. | 2015 2016 | 64,0 | 100,0 | 49,0 |  | 63,7 | 44,7 |
+| + |  | 62,9 | 100,0 | 47,0 |  | 68,2 | 43,2 |
+| Organismes contribuant à la mise en œuvre d'une politique de l'État, des collectivités territoriales ou de leurs établissements publics administratifs | 2015 2016 | 30,8 |  |  |  |  | 1,1 |
+| + |  | 31,3 |  |  |  |  | 1,2 |
+| Détachement pour exercer les fonctions de membres du gouvernement ou une fonction publique élective lorsque cette fonction comporte des obligations empêchant | 2015 2016 |  |  | 0,4 |  |  | 0,2 |
+| + |  |  |  | 0,4 |  |  | 0,2 |
+|  | 2015 |  |  | 8,3 |  |  | 3,4 |
 | Détachement sur emploi public sans pension (sur contrat) |  |  |  |  |  |  |  |
 |  | 2016 |  |  | 8,5 |  |  | 3,6 |
-| Détachement dans le secteur privé et disponibilité pour créer une entreprise | 2015 |  |  | 3,2 | 1,2 |  | 1,7 |
-| + | 2016 |  |  | 3,2 | 1,1 |  | 1,7 |
-| + | 2015 |  |  |  | 52,8 |  | 17,3 |
+| Détachement dans le secteur privé et disponibilité pour créer une entreprise | 2015 2016 |  |  | 3,2 | 1,2 |  | 1,7 |
+| + |  |  |  | 3,2 | 1,1 |  | 1,7 |
+|  | 2015 |  |  |  | 52,8 |  | 17,3 |
 | Disponibilité pour convenance personnelle |  |  |  |  |  |  |  |
 |  | 2016 |  |  |  | 51,7 |  | 17,3 |
-| Détachement à l'étranger, MAD dans une organisation intergouvenementale et hors cadres auprès d'un organisme international | 2015 | 5,2 |  | 23,4 |  | 3,8 | 9,9 |
-| + | 2016 | 5,8 |  | 23,5 |  | 3,6 | 10,0 |
-| + | 2015 |  |  |  | 2,2 |  | 0,7 |
+| Détachement à l'étranger, MAD dans une organisation intergouvenementale et hors cadres auprès d'un organisme international | 2015 2016 | 5,2 |  | 23,4 |  | 3,8 | 9,9 |
+| + |  | 5,8 |  | 23,5 |  | 3,6 | 10,0 |
+|  | 2015 |  |  |  | 2,2 |  | 0,7 |
 | Disponibilité d'office (pour raison de santé) |  |  |  |  |  |  |  |
 |  | 2016 |  |  |  | 2,4 |  | 0,8 |
 |  | 2015 |  |  |  | 2,9 |  | 0,9 |
 | Disponibilité pour études et recherche |  |  |  |  |  |  |  |
 |  | 2016 |  |  |  | 2,8 |  | 0,9 |
-| Disponibilité de droit(1) | 2015 |  |  |  | 40,9 |  | 13,4 |
-| + | 2016 |  |  |  | 42,0 |  | 14,0 |
-| + | 2015 |  |  |  |  | 0,4 | 0,0 |
+| Disponibilité de droit(1) | 2015 2016 |  |  |  | 40,9 |  | 13,4 |
+| + |  |  |  |  | 42,0 |  | 14,0 |
+|  | 2015 |  |  |  |  | 0,4 | 0,0 |
 | Hors cadres auprès d'un groupement d'intérêt public |  |  |  |  |  |  |  |
 |  | 2016 |  |  |  |  | 0,2 | 0,0 |
 |  | 2015 |  |  |  |  | 31,3 | 0,2 |
 | Hors cadres auprès d'une entreprise publique |  |  |  |  |  |  |  |
 |  | 2016 |  |  |  |  | 28,0 | 0,2 |
-| Destination inconnue | 2015 |  |  | 0,5 |  | 0,8 | 0,2 |
-| + | 2016 |  |  | 1,4 |  |  | 0,6 |
+| Destination inconnue | 2015 2016 |  |  | 0,5 |  | 0,8 | 0,2 |
+| + |  |  |  | 1,4 |  |  | 0,6 |
 | Total |  | 100 | 100 | 100 | 100 | 100 | 100 |
 <!-- /tableau -->
 
@@ -5067,9 +5067,9 @@ Figure 6.4-5 et 6.4-6 : Évolution des prix et des rémunérations (en euros cou
 | › | dont RMPP (brute) des ministères | 3,2 | 3,2 | 2,3 | 1,8 | 2,4 | 2,2 | 2,3 |  |
 | › | RMPP (nette) ensemble civils FPE | 3,4 | 3,0 | 2,0 | 1,4 | 2,2 | 1,9 | 1,9 |  |
 | › | dont RMPP (nette) des ministères | 3,2 | 3,0 | 2,0 | 1,4 | 2,1 | 1,8 | 1,9 |  |
-| + | salaire moyen (brut) ensemble civils FPE | 2,9 | 2,2 | 1,6 | 0,5 | 0,7 | 0,8 | 0,8 |  |
+| › | salaire moyen (brut) ensemble civils FPE | 2,9 | 2,2 | 1,6 | 0,5 | 0,7 | 0,8 | 0,8 |  |
 | › | dont salaire moyen (brut) des ministères | 2,2 | 1,7 | 1,4 | 0,5 | 0,9 | 0,7 | 0,7 |  |
-| + | salaire moyen (net) ensemble civils FPE | 2,9 | 2,0 | 1,2 | 0,1 | 0,3 | 0,4 | 0,4 |  |
+| › | salaire moyen (net) ensemble civils FPE | 2,9 | 2,0 | 1,2 | 0,1 | 0,3 | 0,4 | 0,4 |  |
 | › | dont salaire moyen (net) des ministères | 2,2 | 1,6 | 1,0 | 0,2 | 0,6 | 0,3 | 0,3 |  |
 | Source : Jusqu'à 2009 : Fichier général de l'État (FGE), Insee. Traitement DGAFP - Département des études, des statis systèmes d'information. |  |  |  |  |  |  |  |  | tiques |
 <!-- /tableau -->
@@ -5293,12 +5293,12 @@ Source : Budget d'exécution, Direction du budget. Traitement DGAFP - Départeme
 | › Indemnités de résidence et liées à la mobilité | 1,652 | 1,653 | 0,1 | 0,0 |
 | › Heures supplémentaires et astreintes | 1,471 | 1,532 | 4,1 | 1,9 |
 | dont indemnités horaires pour travaux supplémentaires | 0,057 | 0,061 | 6,6 | 0,8 |
-| + heures supplémentaires effectives | 0,000 | 0,000 | - | - |
-| + heures supplémentaires-années | 0,000 | 0,000 | - | - |
-| + heures d'interrogation | 0,000 | 0,000 | - | - |
+| heures supplémentaires effectives | 0,000 | 0,000 | - | - |
+| heures supplémentaires-années | 0,000 | 0,000 | - | - |
+| heures d'interrogation | 0,000 | 0,000 | - | - |
 | › indemnités horaires pour travaux supplémentaires des personnels de surveillance | 0,000 | 0,000 | - | - |
-| + astreintes | 0,057 | 0,065 | 13,7 | 0,6 |
-| + autres | 1,357 | 1,406 | 3,6 | 42,2 |
+| › astreintes | 0,057 | 0,065 | 13,7 | 0,6 |
+| › autres | 1,357 | 1,406 | 3,6 | 42,2 |
 | › Nouvelle bonification indiciaire (NBI) | 0,192 | 0,191 | -0,2 | -1,4 |
 | › Autres charges connexes | 0,604 | 0,386 | -36,1 | -2,9 |
 | dont garantie individuelle de pouvoir d'achat | 0,064 | 0,017 | -73,9 | -16,6 |

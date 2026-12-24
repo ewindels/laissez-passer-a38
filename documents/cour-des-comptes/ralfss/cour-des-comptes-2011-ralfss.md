@@ -1129,7 +1129,7 @@ Tableau patrimonial au 31 décembre 2010
 |  | FRR | 3,2 | 2,3 |  | 0,9 |  | CADES | 0,0 | 0,2 |  | -0,2 |
 | › | Créances nettes au titre des instruments |  |  |  |  |  | Dépôts | 0,8 | 0,0 |  | 0,8 |
 | + |  | 0,2 | 0,2 |  | 0,0 |  | Régime général | 0,8 | 0,0 |  | 0,8 |
-| + | financiers |  |  |  |  |  | Dettes nettes au titre des instruments financiers | 0,1 | 0,1 |  | 0,0 |
+| › | financiers |  |  |  |  |  | Dettes nettes au titre des instruments financiers | 0,1 | 0,1 |  | 0,0 |
 |  | CADES | 0,2 | 0,2 |  | 0,0 |  | FRR | 0,1 | 0,1 |  | 0,0 |
 | + |  |  |  |  |  |  | Autres | 2,4 | 0,3 |  | 2,0 |
 | + |  |  |  |  |  |  | Régime général | 0,3 | 0,0 |  | 0,2 |
@@ -1137,9 +1137,9 @@ Tableau patrimonial au 31 décembre 2010
 |  |  |  |  |  |  |  | CADES | 2,0 | 0,2 |  | 1,8 |
 | ACTIF CIRCULANT |  | 59,8 | 60,1 | -0,3 |  | PASSIF CIRCULANT |  | 40,5 | 40,5 | 0,0 |  |
 |  | Créances sur prestations | 7,8 | 9,1 |  | -1,3 |  | Dettes et charges à payer (CAP) à l’égard des bénéficiaires | 21,3 | 21,3 |  | 0,0 |
-| › | Créances et produits à recevoir (PAR) sur cotisations, contribu- |  |  |  |  |  | Dettes à l’égard des cotisants | 1,4 | 1,0 |  | 0,4 |
+| › | Créances et produits à recevoir (PAR) sur cotisations, contribu-tions soc. et impôts |  |  |  |  |  | Dettes à l’égard des cotisants | 1,4 | 1,0 |  | 0,4 |
 | + |  | 41,3 | 38,1 |  | 3,2 |  | Dettes et CAP à l’égard de |  |  |  |  |
-| + | tions soc. et impôts |  |  |  |  |  | l’Etat et autres entités | 7,6 | 7,2 |  | 0,4 |
+| + |  |  |  |  |  |  | l’Etat et autres entités | 7,6 | 7,2 |  | 0,4 |
 |  | Créances et PAR sur |  |  |  |  |  | publiques |  |  |  |  |
 | › | l’Etat et autres entités publiques | 6,6 | 10,1 |  | -3,5 |  | Autres passifs, dont soulte IEG | 10,2 | 11,0 |  | -0,8 |
 | ›› | Autres actifs | 4,1 | 2,8 |  | 1,3 |  |  |  |  |  |  |
@@ -10098,12 +10098,12 @@ Evolution des déficits de deux branches du régime
 | --- | --- | --- | --- |
 | Maladie |  |  |  |
 | › charges | 8 305 | 8 855 | 9 113 |
-| + produits | 6 774 | 8 817 | 9 083 |
-| + résultat | -1 531 | \+ 38 | - 223* |
+| › produits | 6 774 | 8 817 | 9 083 |
+| › résultat | -1 531 | \+ 38 | - 223* |
 | Retraite |  |  |  |
 | › charges | 8 701 | 9 454 | 8 983 |
-| + produits | 7 521 | 8 271 | 7 767 |
-| + résultat | -1 180 | -1 183 | - 1 216* |
+| › produits | 7 521 | 8 271 | 7 767 |
+| › résultat | -1 180 | -1 183 | - 1 216* |
 
 *provisoire. N.B. : les données pour les charges et produits ne correspondent pas exactement au même périmètre, pour le FFIPSA (2008) et la CCMSA (2009-2010) Source :  FFIPSA (2008) et commission des comptes CCMSA (2009-2010)
 <!-- /tableau -->

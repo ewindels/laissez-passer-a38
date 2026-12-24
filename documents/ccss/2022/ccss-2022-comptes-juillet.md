@@ -2853,15 +2853,15 @@ Tableau 1 – Evolution des prestations de soins de ville
 | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 84 497 | 95 445 | 13,0% | 100,0% | 13,0 |
 | Honoraires médicaux et dentaires | 21 393 | 23 838 | 11,4% | 25,0% | 2,9 |
-| + dt Généralistes | 5 248 | 5 533 | 5,4% | 5,8% | 0,3 |
-| + dt Spécialistes | 10 929 | 12 244 | 12,0% | 12,8% | 1,5 |
-| + dt Sages-femmes | 331 | 379 | 14,3% | 0,4% | 0,1 |
+| dt Généralistes | 5 248 | 5 533 | 5,4% | 5,8% | 0,3 |
+| dt Spécialistes | 10 929 | 12 244 | 12,0% | 12,8% | 1,5 |
+| dt Sages-femmes | 331 | 379 | 14,3% | 0,4% | 0,1 |
 | dt Dentistes | 3 332 | 4 038 | 21,2% | 4,2% | 0,9 |
-| + dt Rémunérations forfaitaires | 1 553 | 1 645 | 5,9% | 1,7% | 0,1 |
+| dt Rémunérations forfaitaires | 1 553 | 1 645 | 5,9% | 1,7% | 0,1 |
 | Honoraires paramédicaux | 11 200 | 12 573 | 12,3% | 13,2% | 1,6 |
-| + dt Infirmiers | 7 141 | 7 728 | 8,2% | 8,1% | 0,7 |
-| + dt Kinésithérapeutes | 3 301 | 3 948 | 19,6% | 4,1% | 0,8 |
-| + dt Orthophonistes | 629 | 727 | 15,6% | 0,8% | 0,1 |
+| dt Infirmiers | 7 141 | 7 728 | 8,2% | 8,1% | 0,7 |
+| dt Kinésithérapeutes | 3 301 | 3 948 | 19,6% | 4,1% | 0,8 |
+| dt Orthophonistes | 629 | 727 | 15,6% | 0,8% | 0,1 |
 | dt Orthoptistes | 129 | 170 | 32,4% | 0,2% | 0,1 |
 | Laboratoires | 4 860 | 6 777 | 39,4% | 7,1% | 2,8 |
 | Transports de malades | 3 713 | 4 504 | 21,3% | 4,7% | 1,0 |
@@ -2886,15 +2886,15 @@ Tableau 2 – Evolution des prestations de soins de ville (taux de croissance an
 | --- | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 80 936 | 95 445 | 8,6% | 87 408 | 3,9% | 3,2% |
 | Honoraires médicaux et dentaires | 22 452 | 23 838 | 3,0% | 23 734 | 2,8% | 4,1% |
-| + dt Généralistes | 5 560 | 5 533 | -0,2% | 5 456 | -0,9% | 1,6% |
-| + dt Spécialistes | 11 578 | 12 244 | 2,8% | 12 216 | 2,7% | 3,5% |
-| + dt Sages-femmes | 321 | 379 | 8,6% | 379 | 8,6% | 8,6% |
+| dt Généralistes | 5 560 | 5 533 | -0,2% | 5 456 | -0,9% | 1,6% |
+| dt Spécialistes | 11 578 | 12 244 | 2,8% | 12 216 | 2,7% | 3,5% |
+| dt Sages-femmes | 321 | 379 | 8,6% | 379 | 8,6% | 8,6% |
 | dt Dentistes | 3 580 | 4 038 | 6,2% | 4 038 | 6,2% | 2,8% |
-| + dt Rémunérations forfaitaires | 1 414 | 1 645 | 7,9% | 1 645 | 7,9% | n.s |
+| dt Rémunérations forfaitaires | 1 414 | 1 645 | 7,9% | 1 645 | 7,9% | n.s |
 | Honoraires paramédicaux | 11 172 | 12 573 | 6,1% | 12 176 | 4,4% | 4,2% |
-| + dt Infirmiers | 6 584 | 7 728 | 8,3% | 7 331 | 5,5% | 4,5% |
-| + dt Kinésithérapeutes | 3 743 | 3 948 | 2,7% | 3 948 | 2,7% | 3,4% |
-| + dt Orthophonistes | 718 | 727 | 0,6% | 727 | 0,6% | 4,2% |
+| dt Infirmiers | 6 584 | 7 728 | 8,3% | 7 331 | 5,5% | 4,5% |
+| dt Kinésithérapeutes | 3 743 | 3 948 | 2,7% | 3 948 | 2,7% | 3,4% |
+| dt Orthophonistes | 718 | 727 | 0,6% | 727 | 0,6% | 4,2% |
 | dt Orthoptistes | 126 | 170 | 16,2% | 170 | 16,2% | 16,6% |
 | Laboratoires | 3 202 | 6 777 | 45,5% | 3 223 | 0,3% | 1,3% |
 | Transports de malades | 4 070 | 4 504 | 5,2% | 4 504 | 5,2% | 4,0% * |
@@ -4111,10 +4111,10 @@ Tableau 2 ● Les mesures et leur financement
 | dont PSH | 0,9 1,1 | 1,0 | 1,3 |  |
 | › Ségur | 2,1 2,4 | 2,1 | 2,4 | OGD PA |
 | › Laforcade | 0,6 0,7 | 0,6 | 0,7 | OGD PA/OGD PH - Concours CNSA |
-| + "Conférence des métiers" | 0,4 0,5 | 0,5 | 0,7 | OGD - Concours CNSA - Départements |
+| › "Conférence des métiers" | 0,4 0,5 | 0,5 | 0,7 | OGD - Concours CNSA - Départements |
 | › BAD | 0,3 0,4 | 0,5 | 0,7 | OGD - Concours CNSA - Départements |
 | Autres mesures nouvelles pour personnes âgées | 0,3 2,2 | 0,3 | 2,3 |  |
-| + en établissement | 0,0 1,0 | 0,0 | 1,1 |  |
+| en établissement | 0,0 1,0 | 0,0 | 1,1 |  |
 | dont créations de places nouvelles dont renforcement des RH | 0,0 0,2 | 0,0 0,2 |  | OGD PA |
 | › | 0,0 0,8 | 0,0 0,9 |  | OGD PA |
 | › à domicile | 0,2 1,2 | 0,3 | 1,2 |  |

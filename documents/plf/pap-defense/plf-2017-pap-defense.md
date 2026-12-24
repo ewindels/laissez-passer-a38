@@ -8452,17 +8452,17 @@ REPARTITION DE L'EFFECTIF SOUS PLAFOND
 | Catégories | Effectifs exprimés en ETPT › Plafond d'emplois 2017 | Effectifs exprimés en ETPT › dont SIAé | Effectifs exprimés en ETPT › dont Présidence de la République |
 | --- | --- | --- | --- |
 | otal civils | 63 393 | 3 539 | 39 |
-| + atégorie A | 11 818 | 450 | 5 |
-| + atégorie B | 12 530 | 556 | 2 |
-| + atégorie C | 23 327 | 272 | 21 |
+| atégorie A | 11 818 | 450 | 5 |
+| atégorie B | 12 530 | 556 | 2 |
+| atégorie C | 23 327 | 272 | 21 |
 | uvriers de l'Etat | 15 718 | 2 261 | 11 |
-| + otal militaires | 209 901 | 1 284 | 78 |
-| + fficiers | 32 693 | 133 | 13 |
-| + ous-officiers | 93 791 | 942 | 47 |
+| otal militaires | 209 901 | 1 284 | 78 |
+| fficiers | 32 693 | 133 | 13 |
+| ous-officiers | 93 791 | 942 | 47 |
 | ilitaires du rang | 80 060 | 206 | 18 |
-| + olontaires | 2 607 | 3 | 0 |
-| + olontaires stagiaires u SMV | 750 | 0 | 0 |
-| + otal général | 273 294 | 4 823 | 117 |
+| olontaires | 2 607 | 3 | 0 |
+| olontaires stagiaires u SMV | 750 | 0 | 0 |
+| otal général | 273 294 | 4 823 | 117 |
 <!-- /tableau -->
 
 #### REPARTITION DU PMEA PAR BOP
@@ -8501,10 +8501,10 @@ REFERENTIEL D’OPERATIONS BUDGETAIRES
 | MISSINT | MISSINT |  | 26 000 000 | 41 000 000 |
 | › Masse salariale hors socle - hors CAS pensions | Dépenses de non activité |  | 75 823 239 | 87 905 869 |
 |  | Dépenses de réservistes |  | 97 911 445 | 126 535 634 |
-|  | Restructurations et autres rémunérations (hors | Autres rémunérations | 64 807 695 | 52 863 375 |
-| + | chômage) | Dépenses de restructurations liées au PAR | 154 104 630 | 91 169 565 |
-|  | Prestations sociales et | Allocations chômage | 148 852 688 | 156 831 488 |
-| + | allocations diverses | Autres prestations sociales (cotisations sociales amiante incluses) | 198 156 943 | 194 310 826 |
+|  | Restructurations et autres rémunérations (hors chômage) | Autres rémunérations | 64 807 695 | 52 863 375 |
+| + |  | Dépenses de restructurations liées au PAR | 154 104 630 | 91 169 565 |
+|  | Prestations sociales et allocations diverses | Allocations chômage | 148 852 688 | 156 831 488 |
+| + |  | Autres prestations sociales (cotisations sociales amiante incluses) | 198 156 943 | 194 310 826 |
 |  | Autres dépenses hors socle - DAD |  | 2 590 000 | 400 000 |
 | OPEX |  |  | 170 000 000 | 170 000 000 |
 | Total Masse salariale hors socle - hors CAS pensions |  |  | 912 246 640 | 880 016 757 |

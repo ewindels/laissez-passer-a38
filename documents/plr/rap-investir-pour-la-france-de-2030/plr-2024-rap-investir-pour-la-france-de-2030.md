@@ -262,9 +262,9 @@ S’agissant du déploiement opérationnel du plan, ce sont plus de 200 appels �
 | Ventilation par objectifs et leviers FR30 en M€ | Ventilation par objectifs et leviers FR30 en M€ | Ventilation par objectifs et leviers FR30 en M€ | Engagements au 31 décembre 2024 |
 | --- | --- | --- | --- |
 | Objectifs | 1 | Faire émerger en France d’ici 2030 des réacteurs nucléaires de petite taille, innovants et avec une meilleure gestion des déchets | 626 |
-| + | 2 | Faire de la France le leader de l’hydrogène décarboné et développer des technologies d’ENR à la pointe | 1 467 |
-| + | 3 | Décarboner notre industrie et la production d’intrants | 1 540 |
-| + | 4 | Produire en France, à l’horizon 2030, le premier avion bas-carbone | 1 049 |
+|  | 2 | Faire de la France le leader de l’hydrogène décarboné et développer des technologies d’ENR à la pointe | 1 467 |
+|  | 3 | Décarboner notre industrie et la production d’intrants | 1 540 |
+|  | 4 | Produire en France, à l’horizon 2030, le premier avion bas-carbone | 1 049 |
 |  | 5 | Produire en France, à l’horizon 2030, près de 2 millions de véhicules électriques et hybrides | 3 788 |
 |  | 6 | Innover pour une alimentation saine, durable et traçable | 1 284 |
 |  | 7 | Produire en France au moins 20 bio-médicaments, notamment contre les cancers, les maladies chroniques et développer et produire des dispositifs médicaux innovants | 3 463 |
@@ -272,9 +272,9 @@ S’agissant du déploiement opérationnel du plan, ce sont plus de 200 appels �
 |  | 9 | Prendre tout notre part à la nouvelle aventure spatiale | 1 052 |
 |  | 10 | Investir le champ des fonds marins | 163 |
 | Leviers | 1 | Sécuriser l’accès aux matières premières | 2 111 |
-| + | 2 | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 4 914 |
-| + | 3 | Développer les talents en construisant les formations de demain | 1 480 |
-| + | 4 | Souveraineté numérique | 2 068 |
+|  | 2 | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 4 914 |
+|  | 3 | Développer les talents en construisant les formations de demain | 1 480 |
+|  | 4 | Souveraineté numérique | 2 068 |
 |  | 5 | Capital-Innovation de rupture, start-ups industrielles et accélération de la croissance (yc Fonds propres et FII) | 7 068 |
 |  | 6 | Soutien à l’écosystème d’enseignement sup., de recherche et d’innovation (yc IDNC)* | 4 653 |
 |  | 7 | France 2030 régionalisé | 413 |

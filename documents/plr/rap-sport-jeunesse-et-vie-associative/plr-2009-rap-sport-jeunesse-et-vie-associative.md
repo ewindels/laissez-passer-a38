@@ -904,11 +904,11 @@ La mise en œuvre de la LOLF au ministère de la santé et des sports – en ret
 | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | nombre | 15 | 15 | 13 | N.D. | 15 |
-| + nombre | 29 | 29 | 25 | N.D. | 26 |
-| + nombre | 24 | 21 | 21 | N.D. | 21 |
-| + nombre | 21 | 20 | 18 | N.D. | 19 |
+| nombre | 29 | 29 | 25 | N.D. | 26 |
+| nombre | 24 | 21 | 21 | N.D. | 21 |
+| nombre | 21 | 20 | 18 | N.D. | 19 |
 | nombre | 34 | 31 | 32 | N.D. | 31 |
-| + nombre | 32 | 31 | 30 | N.D. | 31 |
+| nombre | 32 | 31 | 30 | N.D. | 31 |
 <!-- /tableau -->
 
 2011 Cible PAP 2009

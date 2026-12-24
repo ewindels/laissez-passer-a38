@@ -308,15 +308,15 @@ Tableau 3. Evolution du plafond d’emploi et de son exécution
 |  | Schéma d’emploi | 124 | 42 | 41 |
 | › Programme | Plafond d’emploi ministériel (ETPT) | 3 578 | 3 655 | 3 713 |
 | › 165 | Exécution du plafond d’emploi ministériel | 3 575 | 3 649 |  |
-| + | (ETPT) |  |  | 3 653 |
+| › | (ETPT) |  |  | 3 653 |
 |  | Schéma d’emploi | - | - | - |
 | › Programme | Plafond d’emploi ministériel (ETPT) | 162 | 162 | 159 |
 | › 126 | Exécution du plafond d’emploi ministériel | 142,9 | 138,1 |  |
-| + | (ETPT) |  |  | 135,54 |
+| › | (ETPT) |  |  | 135,54 |
 |  | Schéma d’emploi | 16 | -37 | -42 |
 | › Programme | Plafond d’emploi ministériel (ETPT) | 1 840 | 1 840 | 1 840 |
 | › 164 | Exécution du plafond d’emploi ministériel | 1 788 | 1 783 |  |
-| + | (ETPT) |  |  | 1 746 |
+| › | (ETPT) |  |  | 1 746 |
 |  | Schéma d’emploi | - | - | 2,5 |
 | › Programme | Plafond d’emploi ministériel (ETPT) | - | - | 2,1 |
 | 340 |  |  |  |  |
@@ -347,12 +347,12 @@ Tableau 4. Décomposition de l’évolution de la masse salariale
 |  | 165 | 126 | 164 | 340 |
 | Socle exécution 2012 (périmètre | 214,37 | 12 | 130,41 |  |
 | 2013) |  |  |  | - |
-| › GVT négatif (effet noria) | -2,03 | -0.1 | -1,3 | - |
-| + schéma d’emploi mesures générales | 1.72 | - | -0,37 | 0,14 |
+| › GVT négatif (effet noria) schéma d’emploi mesures générales | -2,03 | -0.1 | -1,3 | - |
+| + | 1.72 | - | -0,37 | 0,14 |
 | + | 0,16 | - | 0,04 | - |
-| + mesures catégorielles | 1,01 | - | 0,46 | - |
+| › mesures catégorielles | 1,01 | - | 0,46 | - |
 | › GVT positif (mesures individuelles) | 3,63 | 0.1 | 1,81 | - |
-| + mesures diverses | -0,44 | - | 0,6 | - |
+| › mesures diverses | -0,44 | - | 0,6 | - |
 | › Exécution 2013 | 218,42 | 12 | 131,65 | 0,14 |
 <!-- /tableau -->
 

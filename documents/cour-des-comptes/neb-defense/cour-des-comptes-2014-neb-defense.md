@@ -702,13 +702,13 @@ Tableau n° 14 : Hypothèses de construction du prix du baril de pétrole
 |  |  | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
 | Cours du pétrole (en $ par baril de Brent) | prévision | 100,0 | 119,5 | 105 |
-| + | exécution | 111,4 | 108,5 | 99,6 |
+|  | exécution | 111,4 | 108,5 | 99,6 |
 | › | différence | 11 % | -10% | -5 % |
-| + Taux de change (en $ pour 1 €) | prévision | 1,4 | 1,32 | 1,26 |
+| › Taux de change (en $ pour 1 €) | prévision | 1,4 | 1,32 | 1,26 |
 | › | exécution | 1,28 | 1,33 | 1,33 |
 | › | différence | - 9 % | 1% | -5,5 % |
-| + Prix d’un baril (en € par baril) | prévision | 71,4 | 90,5 | 83,33 |
-| + | exécution | 87,1 | 81,7 | 74,65 |
+| › Prix d’un baril (en € par baril) | prévision | 71,4 | 90,5 | 83,33 |
+| › | exécution | 87,1 | 81,7 | 74,65 |
 | › | différence | 22 % | -10 % | -10 % |
 <!-- /tableau -->
 
@@ -1256,12 +1256,12 @@ Tableau n° 31 :  Evolution du report de charges
 | --- | --- | --- | --- | --- | --- |
 | Dépenses obligatoires |  |  |  |  |  |
 | › au 31/12/2012 | 0,17 | 2,07 | 0,74 | 0,18 | 3,16 |
-| + au 31/12/2013 | 0,14 | 2,37 | 0,72 | 0,21 | 3,43 |
-| + au 31/12/2014 | 0,17 | 2,26 | 0,82 | 0,11 | 3,36 |
+| › au 31/12/2013 | 0,14 | 2,37 | 0,72 | 0,21 | 3,43 |
+| › au 31/12/2014 | 0,17 | 2,26 | 0,82 | 0,11 | 3,36 |
 | - dont dettes fournisseurs |  |  |  |  |  |
 | › au 31/12/2012 | 0,07 | 1,32 | 0,38 | 0,13 | 1,90 |
-| + au 31/12/2013 | 0,05 | 1,31 | 0,24 | 0,13 | 1,73 |
-| + au 31/12/2014 | 0,06 | 1,79 | 0,40 | 0,04 | 2,29 |
+| › au 31/12/2013 | 0,05 | 1,31 | 0,24 | 0,13 | 1,73 |
+| › au 31/12/2014 | 0,06 | 1,79 | 0,40 | 0,04 | 2,29 |
 <!-- /tableau -->
 
 Source : CBCM
@@ -2040,17 +2040,17 @@ Tableau n° 55 : Présentation et évolution des dépenses fiscales de la missio
 
 | Numéro | Intitulé › Exonération des indemnités versées aux réservistes en | Montant 2014 (2013) | Nombre de bénéficiaires en 2014 |
 | --- | --- | --- | --- |
-| 120127 | période d'instruction, aux | 39 |  |
-| + (P178) | personnes accomplissant un service civique ou une autre forme de volontariat | (37) | 27 754 |
+| 120127 (P178) | période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat | 39 |  |
+| + |  | (37) | 27 754 |
 | 120140 | modulable d'incitation à une Exonération du pécule | 13 |  |
-| + (P212) | seconde carrière | (14) | 1 265 |
+| (P212) | seconde carrière | (14) | 1 265 |
 |  | Exonération de l'indemnité de |  |  |
-| 120141 | départ volontaire versée dans le | 3 |  |
-| + (P212) | d'une réorganisation du ministère cadre d'une restructuration ou de la défense | (3) | 561 |
+| 120141 (P212) | départ volontaire versée dans le d'une réorganisation du ministère cadre d'une restructuration ou de la défense | 3 |  |
+| + |  | (3) | 561 |
 | 230605 | par les entreprises créées en zone Exonération du bénéfice réalisé | 2 | (en 2012) |
-| + (P212) | de restructuration de la défense | (2) | 200 |
-| › 090201 | Crédit d'impôt pour les micro-entreprises implantées en zone | 2 | (en 2012) |
-| + (P212) | de restructuration de la défense | (2) | 890 |
+| (P212) | de restructuration de la défense | (2) | 200 |
+| › 090201 (P212) | Crédit d'impôt pour les micro-entreprises implantées en zone de restructuration de la défense | 2 | (en 2012) |
+| + |  | (2) | 890 |
 <!-- /tableau -->
 
 Source : ministère de la défense, direction de la législation fiscale

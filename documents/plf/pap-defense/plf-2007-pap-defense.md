@@ -12040,11 +12040,11 @@ SSO : Capacité de programmation, de réception et de traitement de 75 images ra
 |  | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | Après 2007 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SSO : segments sol | Commandes |  |  |  | 1 | 2 |  |  | 3 |
-| + | livraisons |  |  |  |  |  | 1 | 2 | 3 |
+|  | livraisons |  |  |  |  |  | 1 | 2 | 3 |
 | › SICA : système rénové | Commandes |  |  |  | 1 |  |  |  | 1 |
-| + | livraisons |  |  |  |  |  | 1 |  | 1 |
+| › | livraisons |  |  |  |  |  | 1 |  | 1 |
 | › SELTIC : stations | Commandes | 196 | 327 |  | 48 |  |  |  | 571 |
-| + | livraisons |  |  |  | 196 | 343 | 32 |  | 571 |
+| › | livraisons |  |  |  | 196 | 343 | 32 |  | 571 |
 <!-- /tableau -->
 
 V - ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2007 (M€ courants)
@@ -12142,11 +12142,11 @@ DNG3D : - filière de production de données "TopoBase Défense" : cotraitance T
 |  | Années | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | Après 2007 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DETEBIO V1 | Commandes |  |  |  |  |  |  | 3 |  | 3 |
-| + | livraisons |  |  |  |  |  |  |  | 3 | 3 |
+|  | livraisons |  |  |  |  |  |  |  | 3 | 3 |
 | › SECOIA | Commandes |  |  | 1 |  |  |  |  |  | 1 |
-| + | livraisons |  |  |  |  |  |  |  | 1 | 1 |
+| › | livraisons |  |  |  |  |  |  |  | 1 | 1 |
 | › HUS | Commandes |  | 10 |  |  |  |  |  |  | 10 |
-| + | livraisons |  |  |  |  | 5 | 5 |  |  | 10 |
+| › | livraisons |  |  |  |  | 5 | 5 |  |  | 10 |
 <!-- /tableau -->
 
 V - ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2007 (M€ courants)
@@ -13080,9 +13080,9 @@ RMV Mistral : La maîtrise d'œuvre est confiée à la société MBDA MARTHA 2 a
 |  | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | Après 2007 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RMV Mistral | Commandes |  |  |  |  |  |  | 1750 | 1750 |
-| + | livraisons |  |  |  |  |  |  | 1750 | 1750 |
+|  | livraisons |  |  |  |  |  |  | 1750 | 1750 |
 | › MARTHA Étape 2 au sein de SCCOA | Commandes |  |  |  | 46 | 41 |  |  | 87 |
-| + | livraisons |  |  |  |  |  | 1 | 86 | 87 |
+| › | livraisons |  |  |  |  |  | 1 | 86 | 87 |
 <!-- /tableau -->
 
 <!-- tableau id=p348-t618 pages=348 -->
@@ -13250,9 +13250,9 @@ CAESAR - maître d’œuvre industriel : Giat Industries ;
 |  | Années | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | Après 2007 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CAESAR | Commandes |  |  |  | 73 |  |  |  | 4 | 77 |
-| + | livraisons |  |  |  |  |  |  |  | 77 | 77 |
+|  | livraisons |  |  |  |  |  |  |  | 77 | 77 |
 | › ACED | Commandes | 3750 |  |  |  |  |  |  | 1750 | 5500 |
-| + | livraisons |  |  | 185 | 850 | 965 | 1089 | 661 | 1750 | 5500 |
+| › | livraisons |  |  | 185 | 850 | 965 | 1089 | 661 | 1750 | 5500 |
 <!-- /tableau -->
 
 <!-- tableau id=p352-t363 pages=352 -->
@@ -17528,7 +17528,7 @@ Les montants d’AE 2007 ne tiennent pas compte des reports qui interviendront e
 | M2000D standard post R2 | 122,72 | 66,11 | 47,69 | 116,31 | 352,84 | 0 | 12,28 | 12,28 | 47,69 | 128,60 | 176,29 |
 | Intégration MIDS sur M2000-5 | 7,92 | 13,21 | 26,10 | 40,79 | 88,02 | 0,68 | 30,59 | 31,27 | 26,78 | 71,38 | 98,16 |
 | Rénovation Alpha jet autres | 0 | 0 | 0 | 0 | 0 | 0 | 31,00 | 31.00 | 0 | 31,00 | 31,00 |
-| + | 9 544,40 | 203,06 | 180,38 | 299,32 | 10 227,16 | 9,21 | 232,38 | 241,59 | 189,60 | 531,70 | 721,30 |
+|  | 9 544,40 | 203,06 | 180,38 | 299,32 | 10 227,16 | 9,21 | 232,38 | 241,59 | 189,60 | 531,70 | 721,30 |
 | Total | 9 675,04 | 282,38 | 254,17 | 456,43 | 10 668,02 | 9,90 | 306,25 | 316,15 | 264,07 | 762,68 | 1 026,75 |
 <!-- /tableau -->
 

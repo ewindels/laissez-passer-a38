@@ -670,18 +670,18 @@ Tableau 1 ● Décomposition de la croissance des encaissements du secteur priv�
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 (prov) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| effet masse salariale | 3,6 | 2,1 | 1,2 | 1,5 | 1,7 | 2,4 | 3,6 | 3,5 | 3,1 |
-| + effet champ (a) | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,2 | 0,2 | 0,2 |
-| + effet plafond (b) | -0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | 0,1 |
-| + effet décalage (c) | -0,2 | 0,2 | 0,0 | 0,0 | -0,1 | 0,0 | -0,2 | 0,0 | 0,1 |
+| effet masse salariale effet champ (a) effet plafond (b) effet décalage (c) | 3,6 | 2,1 | 1,2 | 1,5 | 1,7 | 2,4 | 3,6 | 3,5 | 3,1 |
+| + | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,2 | 0,2 | 0,2 |
+| + | -0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | 0,1 |
+| + | -0,2 | 0,2 | 0,0 | 0,0 | -0,1 | 0,0 | -0,2 | 0,0 | 0,1 |
 | effet exonérations | 1,3 | 0,5 | 1,0 | 0,1 | -0,1 | 0,1 | 0,1 | -0,1 | 0,7 |
-| + effet mesures nouvelles | 0,2 | 0,4 | 0,6 | 0,5 | -0,4 | -0,9 | -0,6 | -0,4 | -0,6 |
-| + effet baisse du taux maladie de 6 points |  |  |  |  |  |  |  |  | -6,8 |
-| + effet transfert recouvrement Unedic | 13,9 | 1,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| effet mesures nouvelles | 0,2 | 0,4 | 0,6 | 0,5 | -0,4 | -0,9 | -0,6 | -0,4 | -0,6 |
+| effet baisse du taux maladie de 6 points |  |  |  |  |  |  |  |  | -6,8 |
+| effet transfert recouvrement Unedic | 13,9 | 1,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | effet assiette CSG (d) | 0,1 | 0,2 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 |
-| + effet recouvrabilité | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0,2 | -0,2 | 0,0 | 0,0 |
-| + effet mensualisation |  |  |  |  |  |  |  | 1,6 | -1,5 |
-| + effets divers + défaut de bouclage | -0,1 | -0,2 | 0,9 | -0,1 | -0,4 | -0,3 | 0,2 | 0,0 | 0,0 |
+| effet recouvrabilité | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0,2 | -0,2 | 0,0 | 0,0 |
+| effet mensualisation |  |  |  |  |  |  |  | 1,6 | -1,5 |
+| effets divers + défaut de bouclage | -0,1 | -0,2 | 0,9 | -0,1 | -0,4 | -0,3 | 0,2 | 0,0 | 0,0 |
 | Evolution des encaissements en Urssaf du secteur privé (en %) | 18,9 | 4,6 | 3,9 | 2,0 | 1,0 | 1,7 | 3,1 | 4,7 | -4,7 |
 <!-- /tableau -->
 
@@ -1725,9 +1725,9 @@ Tableau 1 ● Montant de la dette sociale portée par la Cades
 |  |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de la dette | en Md€ | 134,6 | 134,6 | 202,3 | 209 | 216,7 | 226,9 | 236,9 | 260,5 | 260,5 | 260,5 | 260,5 | 280,5 |  |
-| + transférée à la Cades | en pts de PIB | 7,1 | 6,7 | 9,8 | 10 | 10,24 | 10,60 | 10,86 | 11,78 | 11,37 | 10,50 | 10,74 | 12,60 |  |
+| transférée à la Cades | en pts de PIB | 7,1 | 6,7 | 9,8 | 10 | 10,24 | 10,60 | 10,86 | 11,78 | 11,37 | 10,50 | 10,74 | 12,60 |  |
 | Montant de la dette portée restant à amortir en fin | en Md€ | 91,8 | 86,7 | 142,8 | 137,5 | 132,7 | 130,2 | 126,7 | 135,8 | 120,8 | 105,3 | 89,1 | 93,2 | Extinction |
-| + d'année | en pts de PIB | 4,8 | 4,3 | 6,9 | 6,6 | 6,27 | 6,08 | 5,81 | 6,14 | 5,27 | 4,20 | 3,67 | 4,19 |  |
+| d'année | en pts de PIB | 4,8 | 4,3 | 6,9 | 6,6 | 6,27 | 6,08 | 5,81 | 6,14 | 5,27 | 4,20 | 3,67 | 4,19 |  |
 <!-- /tableau -->
 
 Source : Cades. En 2020, les lois organique et ordinaire relatives à la dette sociale et à l’autonomie ont organisé un nouveau schéma de reprise de dette à hauteur de 136 Md€ dont :

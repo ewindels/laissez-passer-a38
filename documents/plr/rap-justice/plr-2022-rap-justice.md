@@ -7678,8 +7678,8 @@ Prévisions de charges 2022 / CER
 | --- | --- | --- |
 | sous-total T2 | 2 618 112 | 87 % |
 | dépenses éducatives | 153 803 | 5,1 % |
-| + fonctionnement des services | 43 071 | 1,4 % |
-| + télécommunication informatique | 7 692 | 0,3 % |
+| fonctionnement des services | 43 071 | 1,4 % |
+| télécommunication informatique | 7 692 | 0,3 % |
 | Parc automobile | 61 376 | 2,0 % |
 | Entretien courant occupant | 60 002 | 2,0 % |
 | Fluides | 19 336 | 0,6 % |
@@ -7687,7 +7687,7 @@ Prévisions de charges 2022 / CER
 | Loyers et charges | 36 170 | 1,2 % |
 | Gratifications aides et secours | 4 552 | 0,2 % |
 | Formation | 1 530 | 0,1 % |
-| + sous-total HT2 | 406 559 | 13,4 % |
+| sous-total HT2 | 406 559 | 13,4 % |
 <!-- /tableau -->
 
 T2
@@ -9650,22 +9650,22 @@ La décomposition des ouvertures et des annulations, fonds de concours inclus, 
 | AE | AE | Action 01 | Action 02 | Action 03 | Action 04 | Total des actions |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | rattachement d’un fonds de concours |  |  | 24 358 |  | 24 358 |
-| + | report général | 254 006 |  |  |  | 254 006 |
+|  | report général | 254 006 |  |  |  | 254 006 |
 | Ouvertures |  |  |  |  |  |  |
 | › | lois de finances rectificatives | 29 902 126 |  |  |  | 29 902 126 |
-| + | total des ouvertures | 30 156 132 |  | 24 358 |  | 30 180 490 |
-| + Annulations | décret d’avance | 13 410 561 | 490 354 | 1 611 009 | 491 567 | 16 003 491 |
-| + | transfert à un autre programme |  | 2 193 425 |  |  | 2 193 425 |
+| › | total des ouvertures | 30 156 132 |  | 24 358 |  | 30 180 490 |
+| › Annulations | décret d’avance | 13 410 561 | 490 354 | 1 611 009 | 491 567 | 16 003 491 |
+| › | transfert à un autre programme |  | 2 193 425 |  |  | 2 193 425 |
 | › | total des annulations | 13 410 561 | 2 683 779 | 1 611 009 | 491 567 | 18 196 916 |
 | Solde |  | 16 745 571 | -2 683 779 | -1 586 651 | -491 567 | 11 983 574 |
 | CP |  | Action 01 | Action 02 | Action 03 | Action 04 | Total des actions |
 | › Ouvertures | rattachement d’un fonds de concours |  |  | 24 358 |  | 24 358 |
-| + | report général | 12 606 |  |  |  | 12 606 |
-| + | lois de finances rectificatives | 29 685 458 |  |  |  | 29 685 458 |
-| + | total des ouvertures | 29 698 064 |  | 24 358 |  | 29 722 422 |
+| › | report général | 12 606 |  |  |  | 12 606 |
+| › | lois de finances rectificatives | 29 685 458 |  |  |  | 29 685 458 |
+| › | total des ouvertures | 29 698 064 |  | 24 358 |  | 29 722 422 |
 | ›› Annulations | décret d’avance | 13 410 561 | 490 354 | 1 611 009 | 491 567 | 16 003 491 |
-| + | transfert à un autre programme |  | 2 193 425 |  |  | 2 193 425 |
-| + | total des annulations | 13 410 561 | 2 683 779 | 1 611 009 | 491 567 | 18 196 916 |
+| ›› | transfert à un autre programme |  | 2 193 425 |  |  | 2 193 425 |
+| ›› | total des annulations | 13 410 561 | 2 683 779 | 1 611 009 | 491 567 | 18 196 916 |
 | ›› Solde |  | 16 287 503 | -2 683 779 | -1 586 651 | -491 567 | 11 525 506 |
 <!-- /tableau -->
 

@@ -494,11 +494,11 @@ Tableau 6. Mouvements enregistrés en exécution au programme 176
 | LFR | -79,08 | -79,08 | -64,10 |
 | Total des mouvements de crédits | 26,51 | -70,71 | -48,48 |
 | dont : | 0,00 | 0,00 | 0,00 |
-| + reports | 100,47 | 5,69 | 0,02 |
-| + virements | -0,49 | -0,75 | -0,79 |
-| + transferts | -10,40 | -8,77 | 0,00 |
+| reports | 100,47 | 5,69 | 0,02 |
+| virements | -0,49 | -0,75 | -0,79 |
+| transferts | -10,40 | -8,77 | 0,00 |
 | décrets d’avances | -48,00 | -48,00 | -48,00 |
-| + répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 |
+| répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 |
 | Annulations | -15,37 | -19,16 | 0,00 |
 | Fonds de concours et att. produits | 23,19 | 23,19 | 0,29 |
 | Total des crédits disponibles | 9 562,78 | 9 519,84 | 8 596,35 |
@@ -530,11 +530,11 @@ Tableau 7. Mouvements enregistrés en exécution au programme 152
 | LFR | -35,29 | -35,29 | -17,87 |
 | Total des mouvements de crédits | 23,50 | -10,58 | 0,15 |
 | dont : | 0,00 | 0,00 | 0,00 |
-| + reports | 25,15 | 1,93 | 0,15 |
-| + virements | 0,85 | 0,79 | 0,00 |
-| + transferts | -2,10 | -2,65 | 0,00 |
+| reports | 25,15 | 1,93 | 0,15 |
+| virements | 0,85 | 0,79 | 0,00 |
+| transferts | -2,10 | -2,65 | 0,00 |
 | décrets d’avances | -0,40 | -10,65 | 0,00 |
-| + répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 |
+| répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 |
 | › Annulations | 0,00 | 0,00 | 0,00 |
 | Fonds de concours et att. produits | 110,44 | 110,44 | 74,12 |
 | Total des crédits disponibles | 8 049,51 | 8 090,47 | 6 872,95 |
@@ -562,11 +562,11 @@ Tableau 8. Mouvements enregistrés en exécution au programme 161
 | LFR | -4,54 | -4,54 |  |
 | Total des mouvements de crédits | 43,55 | 4,78 | 2,69 |
 | dont : | 0,00 | 0,00 |  |
-| + reports | 53,62 | 0,47 |  |
-| + virements | -0,44 | -0,41 | 0,50 |
-| + transferts | -5,28 | -6,55 | -0,75 |
+| reports | 53,62 | 0,47 |  |
+| virements | -0,44 | -0,41 | 0,50 |
+| transferts | -5,28 | -6,55 | -0,75 |
 | décrets d’avances | -4,35 | 11,27 | 2,94 |
-| + répartition dépenses accidentelles | 0,00 | 0,00 |  |
+| répartition dépenses accidentelles | 0,00 | 0,00 |  |
 | Annulations | 0,00 | 0,00 |  |
 | Fonds de concours et att. produits | 11,16 | 11,16 |  |
 | Total des crédits disponibles | 638,70 | 448,28 | 165,45 |
@@ -609,11 +609,11 @@ Tableau 9. Mouvements enregistrés en exécution au programme 207
 | LFR | -4,35 | -4,35 | 0,00 |
 | Total des mouvements de crédits | 2,69 | 1,71 | 1,61 |
 | dont : | 0,00 | 0,00 | 0,00 |
-| + reports | 1,08 | 0,10 | 0,00 |
-| + virements | 0,00 | 0,00 | 0,00 |
-| + transferts | 0,05 | 0,05 | 0,05 |
+| reports | 1,08 | 0,10 | 0,00 |
+| virements | 0,00 | 0,00 | 0,00 |
+| transferts | 0,05 | 0,05 | 0,05 |
 | décrets d’avances | 2,64 | 2,64 | 2,64 |
-| + répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 |
+| répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 |
 | Annulations | -1,08 | -1,08 | -1,08 |
 | Fonds de concours et att. produits | 0,35 | 0,35 | 0,00 |
 | Total des crédits disponibles | 127,29 | 126,31 | 82,50 |

@@ -7222,13 +7222,13 @@ Récapitulatif par mission des effectifs d’élèves et étudiants 2018-2019
 | DEFENSE |  |  |  |
 | Secteur public | 1 048 |  | 1 048 |
 | ÉCOLES D'INGENIEURS | 8 148 |  | 8 148 |
-| + écoles de la DGA | 7 096 | - | 7 096 |
+| écoles de la DGA | 7 096 | - | 7 096 |
 | École spéciale militaire de Saint-Cyr | 464 | - | 464 |
 | École de l'air de Salon de Provence | 320 | - | 320 |
 | École navale | 219 | - | 219 |
 | École nationale supérieure des ingénieurs de l'infrastructure militaire | 49 | - | 49 |
 | AUTRES ÉCOLES | 1 699 |  | 1 699 |
-| + écoles du service de santé (Lyon, Bordeaux et Val -de Grâce) | 1 117 | - | 1 117 |
+| écoles du service de santé (Lyon, Bordeaux et Val -de Grâce) | 1 117 | - | 1 117 |
 | École de guerre | 305 | - | 305 |
 | Centre des hautes études militaires | 34 | - | 34 |
 | École du commissariat des armées | 199 | - | 199 |
@@ -7267,7 +7267,7 @@ Récapitulatif par mission des effectifs d’élèves et étudiants 2018-2019
 | École nationale de voile et des sports nautiques (ex École nationale de voile) | 72 |  | 72 |
 | École nationale d'équitation intégrée à l’Institut Français du Cheval et de l’Équitation | 120 |  | 120 |
 | École nationale des sports de montagne (comprenant l’École nationale du ski et de l’alpinisme : ENSA et le Centre national de ski nordique de fond de Prémanon) | 4 227 |  | 4 227 |
-| + centres de ressource, d’expertise, de performances et du sport (ex centres régionaux d’éducation populaire et du sport). | 7 672 |  | 7 672 |
+| centres de ressource, d’expertise, de performances et du sport (ex centres régionaux d’éducation populaire et du sport). | 7 672 |  | 7 672 |
 | Secteur privé |  |  |  |
 | Total | 12 091 |  | 12 091 |
 | TRANSITION ECOLOGIQUE ET SOLIDAIRE |  |  |  |
@@ -7311,9 +7311,9 @@ Récapitulatif par mission des effectifs d’élèves et étudiants 2018-2019
 | ›› Formations d'ingénieurs (y compris les formations universitaires et les classes préparatoires intégrées) | 95 132 |  | 95 132 |
 | ›› ENS (y compris la partie ENS de Paris-Saclay) | 5 920 |  | 5 920 |
 | › Secteur privé |  | 115 368 | 115 368 |
-| + établissements "libres" |  | 33 586 | 33 586 |
-| + écoles d'ingénieurs |  | 28 084 | 28 084 |
-| + écoles de gestion, de communication et autres écoles techniques |  | 53 698 | 53 698 |
+| › établissements "libres" |  | 33 586 | 33 586 |
+| › écoles d'ingénieurs |  | 28 084 | 28 084 |
+| › écoles de gestion, de communication et autres écoles techniques |  | 53 698 | 53 698 |
 | Total | 1 755 393 | 115 368 | 1 870 761 |
 | TOTAL GENERAL | 2 115 127 | 203 243 | 2 318 370 |
 <!-- /tableau -->

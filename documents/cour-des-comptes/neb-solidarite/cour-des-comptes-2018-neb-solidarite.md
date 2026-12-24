@@ -1296,13 +1296,13 @@ Tableau n° 22 :  Les dépenses fiscales rattachées aux programmes 304 et 157 >
 | N° | Objet | Prog | Estimation 2017 PLF 2017 | Estimation 2017 PLF 2018 | exécuté 2017 PLF 2019 | Estimation 2018 PLF 2018 | Estimation 2018 PLF 2019 | Estimation 2019 PLF 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | n° 120401 | Abattement de 10 % sur le montant des pensions et des retraites | 157 | 4 150 | 4 060 | 4 115 | 4 075 | 4 387 | 4 200 |
-| + n° 120202 | Exonération des prestations familiales, de l'allocation aux adultes handicapés ou des pensions d'orphelin… | 304 | 1 990 | 1 905 | 1 892 | 1 905 | 1 897 | 1 897 |
-| + n° 070101 | Exonération de la taxe d'habitation en faveur des personnes âgées, handicapées ou de condition modeste | 157 | 1 550 | 1 647 | 1 646 | 1 698 | 1 729 | 1 681 |
-| + n° 110203 | Crédits d'impôts pour frais de garde des enfants de moins de 6 ans | 304 | 1 235 | 1 200 | 1 200 | 1 200 | 1 200 | 1 220 |
+| n° 120202 | Exonération des prestations familiales, de l'allocation aux adultes handicapés ou des pensions d'orphelin… | 304 | 1 990 | 1 905 | 1 892 | 1 905 | 1 897 | 1 897 |
+| n° 070101 | Exonération de la taxe d'habitation en faveur des personnes âgées, handicapées ou de condition modeste | 157 | 1 550 | 1 647 | 1 646 | 1 698 | 1 729 | 1 681 |
+| n° 110203 | Crédits d'impôts pour frais de garde des enfants de moins de 6 ans | 304 | 1 235 | 1 200 | 1 200 | 1 200 | 1 200 | 1 220 |
 | n° 730203 | Taux de 5,5% pour les ventes portant sur certains appareillages… | 157 | 870 | 890 | 895 | 920 | 930 | 960 |
-| + n° 730219 | Taux de 5,5% pour la fourniture de logement et de nourriture dans les établissements d'accueil des personnes âgées et handicapées | 157 | 760 | 770 | 800 | 790 | 825 | 855 |
-| + n° 110110 | Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée des enfants à charge, accordée aux parents isolés | 304 | 575 | 580 | 600 | 580 | 650 | 610 |
-| + n° 110102 | Demi-part supplémentaire pour les contribuables vivant seuls ayant eu à titre exclusif ou principal, en vivant seuls, la charge d'enfants pendant au moins cinq ans | 304 | 555 | 547 | 560 | 550 | 565 | 550 |
+| n° 730219 | Taux de 5,5% pour la fourniture de logement et de nourriture dans les établissements d'accueil des personnes âgées et handicapées | 157 | 760 | 770 | 800 | 790 | 825 | 855 |
+| n° 110110 | Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée des enfants à charge, accordée aux parents isolés | 304 | 575 | 580 | 600 | 580 | 650 | 610 |
+| n° 110102 | Demi-part supplémentaire pour les contribuables vivant seuls ayant eu à titre exclusif ou principal, en vivant seuls, la charge d'enfants pendant au moins cinq ans | 304 | 555 | 547 | 560 | 550 | 565 | 550 |
 | Total |  |  | 11 685 | 11 599 | 11 708 | 11 718 | 12 183 | 11 973 |
 <!-- /tableau -->
 

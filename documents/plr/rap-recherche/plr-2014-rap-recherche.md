@@ -905,11 +905,11 @@ annuelle 43,8 43,5 43,9 44,2 46,1 47,5 nd
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | (...) titulaire de BTS |  | 71,7 | 67,1 | nd | 68,6 | nd | nd |
-| + (...) titulaire de DUT |  | 88 | 89 | 91 | 88,8 | nd | 92 |
-| + (...) titulaire de Licence professionnelle |  | 91 | 92 | 92 | 91,8 | nd | 93 |
-| + (...) titulaire de Master |  | 90 | 90 | 91 | 90,8 | nd | 92 |
+| (...) titulaire de DUT |  | 88 | 89 | 91 | 88,8 | nd | 92 |
+| (...) titulaire de Licence professionnelle |  | 91 | 92 | 92 | 91,8 | nd | 93 |
+| (...) titulaire de Master |  | 90 | 90 | 91 | 90,8 | nd | 92 |
 | dont sur emploi permanent |  | 74 | 74 | ns | ns | nd | 77 |
-| + (...) titulaire du doctorat | % | sans objet | 98 | ns | ns | sans objet | ns |
+| (...) titulaire du doctorat | % | sans objet | 98 | ns | ns | sans objet | ns |
 | dont sur emploi permanent |  | nd | nd | ns | ns | nd | ns |
 <!-- /tableau -->
 
@@ -8009,11 +8009,11 @@ OBJECTIF N° 4 Participer activement à la construction de l'Europe de la recher
 <!-- tableau id=p228-t640 pages=228 -->
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Taux de participation des opérateurs du | % | 7ème PCRD : | 7ème PCRD : | 2,6 | SO | Fin du 7ème PCRD : 2,42 | >= 3 |
-| + programme dans les projets financés par le |  | 2,61 | 2,5 |  |  |  |  |
+| Taux de participation des opérateurs du programme dans les projets financés par le | % | 7ème PCRD : | 7ème PCRD : | 2,6 | SO | Fin du 7ème PCRD : 2,42 | >= 3 |
+| + |  | 2,61 | 2,5 |  |  |  |  |
 | PCRD de l'Union européenne |  |  |  |  |  |  |  |
-| Taux de coordination des opérateurs du | % | 7ème PCRD : | 7ème PCRD : | 5,15 | SO | Fin du 7ème PCRD : 4,85 | >= 5,2 |
-| + programme dans les projets financés par le |  | 5,07 | 4,9 |  |  |  |  |
+| Taux de coordination des opérateurs du programme dans les projets financés par le | % | 7ème PCRD : | 7ème PCRD : | 5,15 | SO | Fin du 7ème PCRD : 4,85 | >= 5,2 |
+| + |  | 5,07 | 4,9 |  |  |  |  |
 | PCRD de l'Union européenne |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
@@ -9594,8 +9594,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 | + |  | 5 800 | 2 200 |  |  | 5 935 | 2 248 |  |  | 5 766 | 2 208 |  |
 | IPEV - Institut polaire français Paul- |  | 14 | 117 |  |  | 15 | 82 |  |  | 13 | 117 |  |
 | Emile Victor |  | 14 | 81 |  |  | 14 | 83 |  |  | 13 | 80 |  |
-| OST - Observatoire des sciences et |  | 24 | 0 |  |  | 28 | 0 |  |  | 22 |  |  |
-| + des techniques |  | 25 |  |  |  |  |  |  |  | 22 |  |  |
+| OST - Observatoire des sciences et des techniques |  | 24 | 0 |  |  | 28 | 0 |  |  | 22 |  |  |
+| + |  | 25 |  |  |  |  |  |  |  | 22 |  |  |
 | Total ETP |  | 45 474 | 12 280 |  |  | 48 820 | 12 297 |  |  | 44 888 | 12 057 |  |
 | Total ETPT |  | 45 477 | 13 143 | 1 |  | 45 944 | 13 051 |  |  | 44 707 | 13 200 |  |
 <!-- /tableau -->
@@ -11863,11 +11863,11 @@ OBJECTIF N° 5 Participer activement à la construction de l'Europe de la recher
 <!-- tableau id=p328-t232 pages=328 -->
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Taux de participation des opérateurs du | % | 7ème PCRD : | 7ème PCRD : | 0,51 | SO | Fin du 7ème PCRD : 0,45 | >= 0,6 |
-| + programme dans les projets financés par le |  | 0,52 | 0,48 |  |  |  |  |
+| Taux de participation des opérateurs du programme dans les projets financés par le | % | 7ème PCRD : | 7ème PCRD : | 0,51 | SO | Fin du 7ème PCRD : 0,45 | >= 0,6 |
+| + |  | 0,52 | 0,48 |  |  |  |  |
 | PCRD de l'Union européenne |  |  |  |  |  |  |  |
-| Taux de coordination des opérateurs du | % | 7ème PCRD : | 7ème PCRD : | 0,82 | SO | Fin du 7ème PCRD : 0,67 | >= 0,9 |
-| + programme dans les projets financés par le |  | 0,78 | 0,68 |  |  |  |  |
+| Taux de coordination des opérateurs du programme dans les projets financés par le | % | 7ème PCRD : | 7ème PCRD : | 0,82 | SO | Fin du 7ème PCRD : 0,67 | >= 0,9 |
+| + |  | 0,78 | 0,68 |  |  |  |  |
 | PCRD de l'Union européenne |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
@@ -12685,18 +12685,18 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 | Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BRGM - Bureau de recherches |  | 908 | 0 |  |  | 921 | 58 |  |  | 898 | 48 |  |
-| + géologiques et minières |  | 912 | 74 |  |  | 921 | 66 |  |  | 907 | 55 |  |
-| CIRAD - Centre de coopération |  | 1 681 | 90 |  |  | 1 779 | 81 |  |  | 1 646 | 87 |  |
-| + internationale en recherche agronomique pour le développement |  | 1 713 | 109 |  |  | 1 703 | 100 |  |  | 1 663 | 80 |  |
-| IFREMER - Institut français de |  | 1 288 | 258 |  |  | 1 332 | 230 |  |  | 1 245 | 233 |  |
-| + recherche pour l'exploitation de la mer |  | 1 273 | 262 |  |  | 1 515 | 230 |  |  | 1 497 | 234 |  |
-| INRA - Institut national de la |  | 8 826 | 1 079 |  |  | 10 004 | 898 |  |  | 8 707 | 1 152 |  |
-| + recherche agronomique |  | 8 809 | 1 048 |  |  | 8 728 | 1 146 |  |  | 8 695 | 1 175 |  |
-| IRD - Institut de recherche pour le |  | 1 910 | 141 |  |  | 2 121 | 140 |  |  | 1 826 | 160 |  |
-| + développement |  | 1 904 | 139 |  |  | 1 911 | 176 |  |  | 1 854 | 150 |  |
-| IRSTEA - Institut national de |  | 941 | 358 |  |  | 1 047 | 284 |  |  | 943 | 284 |  |
-| + recherche en sciences et technologies pour l'environnement et l'agriculture (ex-CEMAGREF) |  | 1 001 | 291 |  |  | 1 038 | 244 |  |  | 962 | 291 |  |
+| BRGM - Bureau de recherches géologiques et minières |  | 908 | 0 |  |  | 921 | 58 |  |  | 898 | 48 |  |
+| + |  | 912 | 74 |  |  | 921 | 66 |  |  | 907 | 55 |  |
+| CIRAD - Centre de coopération internationale en recherche agronomique pour le développement |  | 1 681 | 90 |  |  | 1 779 | 81 |  |  | 1 646 | 87 |  |
+| + |  | 1 713 | 109 |  |  | 1 703 | 100 |  |  | 1 663 | 80 |  |
+| IFREMER - Institut français de recherche pour l'exploitation de la mer |  | 1 288 | 258 |  |  | 1 332 | 230 |  |  | 1 245 | 233 |  |
+| + |  | 1 273 | 262 |  |  | 1 515 | 230 |  |  | 1 497 | 234 |  |
+| INRA - Institut national de la recherche agronomique |  | 8 826 | 1 079 |  |  | 10 004 | 898 |  |  | 8 707 | 1 152 |  |
+| + |  | 8 809 | 1 048 |  |  | 8 728 | 1 146 |  |  | 8 695 | 1 175 |  |
+| IRD - Institut de recherche pour le développement |  | 1 910 | 141 |  |  | 2 121 | 140 |  |  | 1 826 | 160 |  |
+| + |  | 1 904 | 139 |  |  | 1 911 | 176 |  |  | 1 854 | 150 |  |
+| IRSTEA - Institut national de recherche en sciences et technologies pour l'environnement et l'agriculture (ex-CEMAGREF) |  | 941 | 358 |  |  | 1 047 | 284 |  |  | 943 | 284 |  |
+| + |  | 1 001 | 291 |  |  | 1 038 | 244 |  |  | 962 | 291 |  |
 | Total ETP |  | 15 554 | 1 926 |  |  | 17 204 | 1 691 |  |  | 15 265 | 1 964 |  |
 | Total ETPT |  | 15 612 | 1 923 |  |  | 15 816 | 1 962 |  |  | 15 578 | 1 985 |  |
 <!-- /tableau -->
@@ -13075,15 +13075,15 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | --- | --- | --- | --- | --- | --- |
 | (A1) RST sur les ressources, les milieux et leur biodiversité | 33 002 | 15 509 |  | 995 | 49 506 |
 | + | 31 387 | 14 211 |  | 431 | 46 029 |
-| + (A2) RST sur les systèmes de production et de transformation associés | 38 765 | 16 702 |  | 1 279 | 56 746 |
+| (A2) RST sur les systèmes de production et de transformation associés | 38 765 | 16 702 |  | 1 279 | 56 746 |
 | + | 36 379 | 15 513 |  | 724 | 52 616 |
 | (A3) RST sur les systèmes socio-économiques associés | 8 902 | 3 190 |  | 221 | 12 313 |
 | + | 8 276 | 3 969 |  | 34 | 12 279 |
-| + (A4) RST sur l'alimentation, ses produits et leurs effets sur le bien-être | 5 159 | 2 650 |  | 171 | 7 980 |
+| (A4) RST sur l'alimentation, ses produits et leurs effets sur le bien-être | 5 159 | 2 650 |  | 171 | 7 980 |
 | + | 4 993 | 4 099 |  | 204 | 9 296 |
 | (A5) RST pour la sécurité alimentaire, sanitaire, environnementale | 18 393 | 10 235 |  | 635 | 29 263 |
 | + | 17 282 | 12 029 |  | 1 718 | 31 029 |
-| + (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 6 359 | 2 001 |  | 83 | 8 443 |
+| (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 6 359 | 2 001 |  | 83 | 8 443 |
 | + | 6 115 | 2 277 |  | 119 | 8 511 |
 | (A8) Moyens généraux et d'appui à la recherche | 20 033 | 13 820 |  | 1 593 | 35 446 |
 | + | 21 579 | 18 803 |  | 9 047 | 49 429 |
@@ -17965,8 +17965,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 | IFSTTAR - Institut français des sciences et technologies des transports, de l’aménagement et des |  | 1 044 | 107 | 0 |  | 1 098 | 130 |  |  | 996 | 90 |  |
 | + |  | 1 066 | 110 | 0 |  | 1 098 | 130 | 2 |  | 1 008 | 94 |  |
 | réseaux |  |  |  |  |  |  |  |  |  |  |  |  |
-| IRSN - Institut de radioprotection et |  | 1 657 | 46 | 2 |  | 1 630 | 59 |  |  | 1 610 | 57 | 2 |
-| + de sûreté nucléaire |  | 1 654 | 45 | 2 |  | 1 648 | 61 | 2 |  | 1 620 | 51 | 2 |
+| IRSN - Institut de radioprotection et de sûreté nucléaire |  | 1 657 | 46 | 2 |  | 1 630 | 59 |  |  | 1 610 | 57 | 2 |
+| + |  | 1 654 | 45 | 2 |  | 1 648 | 61 | 2 |  | 1 620 | 51 | 2 |
 | Total ETP |  | 4 548 | 155 | 4 |  | 4 613 | 191 | 2 |  | 4 448 | 148 | 3 |
 | Total ETPT |  | 4 567 | 157 | 4 |  | 4 637 | 193 | 6 |  | 4 470 | 146 | 3 |
 <!-- /tableau -->

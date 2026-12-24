@@ -307,7 +307,7 @@ L’exécution générale de la mission en 2017 est supérieure à la LFI 2017, 
 | P197 | 828,1 | 828,1 | 0,0 |
 | 01 - régime de retraite et de sécurité sociale des marins titre 3 - dépenses de fonctionnement | 828,1 | 828,1 | 0,0 |
 | + | 10,8 | 10,8 | 0,0 |
-| + titre 6 - dépenses d'intervention | 817,3 | 817,3 | 0,0 |
+| titre 6 - dépenses d'intervention | 817,3 | 817,3 | 0,0 |
 | P195 | 1 375,7 | 1 371,6 | -4,1 |
 | 01 - versement au fonds de retraites de la CANSSM | 1 215,7 | 1 212,7 | -3,0 |
 | 02 - régime de la SEITA | 157,5 | 156,5 | -1,0 |
@@ -315,7 +315,7 @@ L’exécution générale de la mission en 2017 est supérieure à la LFI 2017, 
 | 04 - caisse des retraites et des régies ferroviaires d'OM | 2,2 | 2,1 | -0,1 |
 | 07 - versements liés à la liquidation de l'ORTF | 0,3 | 0,3 | 0,0 |
 | + |  |  | 0 |
-| + total titre 3 - dépenses de fonctionnement | 6 307,9 | 6 329,5 | 21,7 |
+| total titre 3 - dépenses de fonctionnement | 6 307,9 | 6 329,5 | 21,7 |
 | + | 10,8 | 10,8 | 0,0 |
 | titre 6 - dépenses d'intervention | 6 297,1 | 6 318,8 | 21,7 |
 <!-- /tableau -->
@@ -804,17 +804,17 @@ Le plafond d’emploi de 337 ETPT fixé dans la LFI 2017 a été révisé par le
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois |  |  |  |  |  |  |
 | objectif de la COG | 410 | 390 | 370 | 344 | 332 | 319 |
-| + exécution | 395 | 374 | 364 | 344 | 326 |  |
+| exécution | 395 | 374 | 364 | 344 | 326 |  |
 | Dépenses de fonctionnement |  |  |  |  |  |  |
 | Dépenses de personnel (dont MAD) |  |  |  |  |  |  |
 | objectif de la COG | 25,8 | 25,1 | 24,24 | 21,72 | 21,77 | 21,04 |
-| + exécution | 22,46 | 21,85 | 22,22 | 21,54 | 20,87 |  |
+| exécution | 22,46 | 21,85 | 22,22 | 21,54 | 20,87 |  |
 | Dépenses informatiques |  |  |  |  |  |  |
 | objectif de la COG | 4,73 | 3,78 | 2,93 | 2,89 | 3,35 | 3,33 |
-| + exécution | 3,72 | 2,83 | 2,64 | 2,4 | 3,02 |  |
+| exécution | 3,72 | 2,83 | 2,64 | 2,4 | 3,02 |  |
 | Autres dépenses de fonctionnement |  |  |  |  |  |  |
 | objectif de la COG | 3,56 | 3,33 | 3,24 | 3,48 | 3,28 | 3,03 |
-| + exécution | 3,69 | 3,27 | 3,22 | 3,2 | 2,97 |  |
+| exécution | 3,69 | 3,27 | 3,22 | 3,2 | 2,97 |  |
 | Total dépenses de fonctionnement |  |  |  |  |  |  |
 | Objectif de la COG | 34,09 | 32,21 | 30,41 | 28,09 | 28,4 | 27,4 |
 | Exécution | 29,87 | 27,95 | 28,08 | 27,05 | 26,86 |  |

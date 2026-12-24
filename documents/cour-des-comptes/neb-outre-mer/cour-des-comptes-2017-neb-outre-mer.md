@@ -1059,11 +1059,11 @@ Tableau n° 15 :  Présentation du solde de chaque fonds fin 2017
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 1 - Logement | fonds régional d'aménagement foncier urbain | 25,75 | 23,07 | 13,60 | 16,09 | 12,15 | 6,98 |
 | Action 2 - Aménagement du territoire | fonds mahorais de développement économique, social et culturel |  | 6,31 |  | 1,46 |  | 4,86 |
-| + | fonds de continuité territoriale | 33,00 | 33,00 | 29,56 | 29,58 | 3,44 | 3,42 |
+|  | fonds de continuité territoriale | 33,00 | 33,00 | 29,56 | 29,58 | 3,44 | 3,42 |
 | Action 3 - Continuité territoriale |  |  |  |  |  |  |  |
 | › | fonds d'échanges éducatifs, culturels et sportifs | 0,54 | 0,54 | 0,95 | 0,93 | -0,41 | -0,39 |
 | › Action 4 - Sanitaire, social, culture, jeunesse et sports | fonds d'aide aux échanges artistiques et culturels pour l'outre-mer | 0,30 | 0,30 | 0,30 | 0,30 | 0,00 | 0,00 |
-| + | fonds intercommunal de péréquation en Polynésie française | 7,26 | 7,26 | 6,74 | 6,74 | 0,52 | 0,52 |
+| › | fonds intercommunal de péréquation en Polynésie française | 7,26 | 7,26 | 6,74 | 6,74 | 0,52 | 0,52 |
 | Action 6 - Collectivités territoriales |  |  |  |  |  |  |  |
 | › | fonds de secours outre-mer | 10,00 | 10,00 | 15,70 | 15,09 | -5,70 | -5,09 |
 | › Action 7 - Insertion économique et coopération régionale | fonds de coopération régionale | 0,87 | 0,87 | 0,50 | 0,62 | 0,37 | 0,25 |

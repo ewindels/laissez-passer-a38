@@ -476,7 +476,7 @@ Les modifications de périmètre relatives aux dépenses du budget général :
 | Mission | Objet | Loyers budgétaires | TVA – taxe sur les salaires | Dépenses Modification affectation de taxes | Relations État / Autres personnes morales | Fonds de concours et autres |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action extérieure | Loyers budgétaires | -1,62 |  |  |  |  |
-| + de l’État | Budgétisation des attributions de produits des agents logés à l’étranger |  |  |  |  | 8,88 |
+| de l’État | Budgétisation des attributions de produits des agents logés à l’étranger |  |  |  |  | 8,88 |
 | Administration générale et territoriale de | Loyers budgétaires | 18,71 |  |  |  |  |
 |  | Budgétisation des attributions de produits des agents logés à l’étranger |  |  |  |  | 0,44 |
 | l’État |  |  |  |  |  |  |
@@ -503,7 +503,7 @@ Les modifications de périmètre relatives aux dépenses du budget général :
 | Gestion des finances publiques et des | Loyers budgétaires | 159,92 |  |  |  |  |
 |  | Budgétisation des attributions de produits des agents logés à l’étranger |  |  |  |  | 0,40 |
 | ressources |  |  |  |  |  |  |
-| + humaines | Reprise en gestion directe des titres restaurant |  |  |  |  | 20,00 |
+| humaines | Reprise en gestion directe des titres restaurant |  |  |  |  | 20,00 |
 | Justice | Loyers budgétaires | 4,32 |  |  |  |  |
 | Outre-mer | Budgétisation des attributions de produits des agents logés à l’étranger |  |  |  |  | 0,43 |
 | Pilotage de l’économie française | Loyers budgétaires | 2,20 |  |  |  |  |
@@ -3546,8 +3546,8 @@ I. Section de fonctionnement
 
 | Recettes pour 2008 | (En Md€) | Dépenses pour 2008 | (En Md€) |
 | --- | --- | --- | --- |
-| 1. Produits de gestion courante |  | 1. Dépenses de fonctionnement | 35,28 |
-| + (recettes non fiscales) | 27,41 | Dépenses de fonctionnement autres que celles de |  |
+| 1. Produits de gestion courante (recettes non fiscales) |  | 1. Dépenses de fonctionnement | 35,28 |
+| + | 27,41 | Dépenses de fonctionnement autres que celles de |  |
 | + |  | personnel | 17,78 |
 | + |  | Subventions pour charge de service public | 17,50 |
 | 2. Impôts et taxes (recettes fiscales) | 272,08 | 2. Charges de personnel | 119,91 |

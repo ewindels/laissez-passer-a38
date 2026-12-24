@@ -8413,8 +8413,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | 21 642 842 |  |  |  |  | 21 642 842 |
 | 03 | Évaluation, contrôle, études et recherche | 11 110 796 | 2 388 209 |  |  | 13 499 005 | 13 499 005 |
 | + |  | 11 280 157 | 2 061 187 |  |  |  | 13 341 344 |
-| 04 | Gestion de l’administration centrale | 29 812 327 | 75 999 604 | 2 510 000 | 715 592 | 109 037 523 | 109 037 523 |
-| + | (libellé modifié) | 49 794 823 | 114 093 508 | 20 550 786 | 2 654 500 |  | 187 093 617 |
+| 04 | Gestion de l’administration centrale (libellé modifié) | 29 812 327 | 75 999 604 | 2 510 000 | 715 592 | 109 037 523 | 109 037 523 |
+| + |  | 49 794 823 | 114 093 508 | 20 550 786 | 2 654 500 |  | 187 093 617 |
 | 05 | Commission nationale informatique et libertés |  |  |  |  |  |  |
 | 06 | Haut Conseil au commissariat aux comptes |  |  |  |  |  |  |
 | 09 | Action informatique ministérielle | 13 713 739 | 45 555 267 | 13 334 733 |  | 72 603 739 | 72 603 739 |
@@ -8440,8 +8440,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | 21 642 842 |  |  |  |  | 21 642 842 |
 | 03 | Évaluation, contrôle, études et recherche | 11 110 796 | 2 388 209 |  |  | 13 499 005 | 13 499 005 |
 | + |  | 11 280 157 | 2 113 359 |  |  |  | 13 393 516 |
-| 04 | Gestion de l’administration centrale | 29 812 327 | 55 279 129 | 4 700 000 | 715 592 | 90 507 048 | 90 507 048 |
-| + | (libellé modifié) | 49 794 823 | 114 966 072 | 21 058 617 | 1 199 500 |  | 187 019 012 |
+| 04 | Gestion de l’administration centrale (libellé modifié) | 29 812 327 | 55 279 129 | 4 700 000 | 715 592 | 90 507 048 | 90 507 048 |
+| + |  | 49 794 823 | 114 966 072 | 21 058 617 | 1 199 500 |  | 187 019 012 |
 | 05 | Commission nationale informatique et libertés |  |  |  |  |  |  |
 | 06 | Haut Conseil au commissariat aux comptes |  |  |  |  |  |  |
 | 09 | Action informatique ministérielle | 13 713 739 | 53 050 288 | 13 386 000 |  | 80 150 027 | 80 150 027 |

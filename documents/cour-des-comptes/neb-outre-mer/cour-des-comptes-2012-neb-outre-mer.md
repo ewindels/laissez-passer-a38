@@ -158,11 +158,11 @@ Tableau n° 1 : Montants des crédits disponibles et consommés  en 2012
 | LFR | -4,9 | -4,9 | -21,1 | -21,1 | -26 | - 26 |
 | Total des |  |  |  |  |  |  |
 | mouvements de crédits, dont : | 56,8 | 47,5 | 36,6 | 46,3 | 93,5 | 93,9 |
-| + reports | 65,2 | 51,1 | 36,7 | 46,4 | 101,9 | 97,5 |
+| reports | 65,2 | 51,1 | 36,7 | 46,4 | 101,9 | 97,5 |
 | Virements |  |  |  |  |  | 0,00 |
 | Transferts | -8,3 | -3,6 | -2,5 | -2,5 | -10,9 | -6,1 |
-| + d’avances décrets répartition |  |  | 2,5 | 2,5 | 2,5 | 2,5 |
-| + dépenses accidentelles |  |  |  |  |  | 0,00 |
+| d’avances décrets répartition |  |  | 2,5 | 2,5 | 2,5 | 2,5 |
+| dépenses accidentelles |  |  |  |  |  | 0,00 |
 | Annulations |  |  |  |  |  | 0,00 |
 | Fonds de concours et att. Produits | 3,4 | 3,4 | 22,3 | 22,3 | 25,7 | 25,7 |
 | Total des crédits disponibles | 861,1 | 674,3 | 1 350,7 | 1 385,6 | 2 211,8 | 2 060 |
@@ -398,7 +398,7 @@ d’intervention (en M€)
 | › | CPER et Contrats de développement | 157,0 |
 | › | Interventions non contractuelles | 67,7 |
 | › | AFD | 28,7 |
-| + | autres dépenses | 27,6 |
+| › | autres dépenses | 27,6 |
 |  | Total | 526,9 |
 | Dotations réglementées |  |  |
 | › | DGDE | 150,8 |
@@ -418,7 +418,7 @@ d’intervention (en M€)
 | › | Aide à l'insertion et à l'emploi dans les |  |
 | › | COM | 10,8 |
 | › | Passeport mobilité formation professionnelle | 19,4 |
-| + | autres dépenses | 5,4 |
+| › | autres dépenses | 5,4 |
 |  | Total | 35,6 |
 | Total P 138 |  | 1 134 |
 <!-- /tableau -->

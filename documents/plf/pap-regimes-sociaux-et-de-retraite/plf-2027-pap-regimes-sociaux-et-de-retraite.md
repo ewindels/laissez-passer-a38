@@ -711,12 +711,12 @@ Pour 2027, le besoin de financement du régime de la SNCF est ainsi estimé à 3
 | En M€ | PLF 2027 |
 | --- | --- |
 | Charges | 3 460,5 |
-| + équilibre régime SNCF | 3 460,5 |
+| équilibre régime SNCF | 3 460,5 |
 | Produits | 3 460,5 |
 | CGV | 111,1 |
-| + cotisations CNAV | 220,0 |
-| + cotisations AA | 170,0 |
-| + subvention de l’État | 2 959,4 |
+| cotisations CNAV | 220,0 |
+| cotisations AA | 170,0 |
+| subvention de l’État | 2 959,4 |
 | Résultat | 0,0 |
 <!-- /tableau -->
 
@@ -800,12 +800,12 @@ Pour 2027, le besoin de financement du régime de la RATP est ainsi estimé à 9
 | En M€ | PLF 2027 |
 | --- | --- |
 | Charges | 976,3 |
-| + équilibre régime RATP | 962,7 |
-| + compensation démographique | 13,5 |
+| équilibre régime RATP | 962,7 |
+| compensation démographique | 13,5 |
 | Produits | 976,3 |
-| + cotisations CNAV | 51,0 |
-| + cotisations AA | 38,0 |
-| + subvention de l’État | 887,3 |
+| cotisations CNAV | 51,0 |
+| cotisations AA | 38,0 |
+| subvention de l’État | 887,3 |
 | Résultat | 0,0 |
 <!-- /tableau -->
 

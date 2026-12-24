@@ -8496,39 +8496,39 @@ Le tableau ci-dessous a pour objet de compléter la présentation des crédits p
 | --- | --- | --- | --- |
 | Crédits de titre 3 | 140 523 652 | 137 155 414 | -2,4% |
 | Dépenses de fonctionnement liées à l'agent | 15 983 442 | 15 644 594 | -2,1% |
-| + changement de résidence et congés | 2 921 156 | 2 859 228 |  |
-| + mobilier de bureau, fournitures non spécifiques restauration | 2 862 286 | 2 801 606 |  |
-| + versements aux œuvres sociales | 10 200 000 | 9 983 760 |  |
+| changement de résidence et congés | 2 921 156 | 2 859 228 |  |
+| mobilier de bureau, fournitures non spécifiques restauration | 2 862 286 | 2 801 606 |  |
+| versements aux œuvres sociales | 10 200 000 | 9 983 760 |  |
 | Dépenses liées aux missions | 68 719 610 | 67 024 601 | -2,6% |
-| + affranchissement | 2 800 000 | 2 741 200 |  |
-| + frais de déplacement | 15 456 348 | 15 131 764 |  |
-| + frais de téléphonie | 3 720 973 | 3 460 504 |  |
+| affranchissement | 2 800 000 | 2 741 200 |  |
+| frais de déplacement | 15 456 348 | 15 131 764 |  |
+| frais de téléphonie | 3 720 973 | 3 460 504 |  |
 | impression et reprographie | 1 144 915 | 1 064 771 |  |
-| + informatique et bureautique | 13 834 385 | 12 972 998 |  |
-| + parc automobile | 6 773 916 | 6 631 664 |  |
-| + parc aérien | 9 240 394 | 9 240 394 |  |
+| informatique et bureautique | 13 834 385 | 12 972 998 |  |
+| parc automobile | 6 773 916 | 6 631 664 |  |
+| parc aérien | 9 240 394 | 9 240 394 |  |
 | parc naval | 5 067 313 | 5 067 313 |  |
-| + formation | 1 144 915 | 1 144 915 |  |
-| + habillement et armement | 1 574 258 | 1 540 883 |  |
-| + moyens de détection | 1 291 668 | 1 291 668 |  |
+| formation | 1 144 915 | 1 144 915 |  |
+| habillement et armement | 1 574 258 | 1 540 883 |  |
+| moyens de détection | 1 291 668 | 1 291 668 |  |
 | matériels et prestations de service spécifiques | 6 670 527 | 6 736 527 |  |
 | Dépenses liées à la logistique de base et à l’immobilier | 55 820 598 | 54 486 219 | -2,4% |
-| + loyers budgétaires | 19 275 951 | 18 242 960 |  |
-| + loyers et charges locatives | 22 000 000 | 21 908 000 |  |
-| + fluides | 4 667 830 | 4 667 830 |  |
+| loyers budgétaires | 19 275 951 | 18 242 960 |  |
+| loyers et charges locatives | 22 000 000 | 21 908 000 |  |
+| fluides | 4 667 830 | 4 667 830 |  |
 | maintenance et travaux d'aménagement | 5 792 466 | 5 669 666 |  |
-| + nettoyage des locaux | 4 084 351 | 3 997 763 |  |
+| nettoyage des locaux | 4 084 351 | 3 997 763 |  |
 | Crédits de titre 5 | 57 857 522 | 58 386 006 | 0,9% |
-| + parc aérien | 26 184 768 | 17 601 006 |  |
-| + parc naval | 1 618 571 | 7 510 000 |  |
-| + moyens de détection et armement | 2 397 883 | 6 100 000 |  |
+| parc aérien | 26 184 768 | 17 601 006 |  |
+| parc naval | 1 618 571 | 7 510 000 |  |
+| moyens de détection et armement | 2 397 883 | 6 100 000 |  |
 | parc automobile | 3 996 472 | 6 000 000 |  |
-| + immobilier | 11 890 218 | 10 675 000 |  |
-| + informatique | 11 769 610 | 10 500 000 |  |
+| immobilier | 11 890 218 | 10 675 000 |  |
+| informatique | 11 769 610 | 10 500 000 |  |
 | Crédits de titre 6 | 312 424 205 | 304 700 000 | -2,5% |
-| + secours financier | 15 486 329 | 14 000 000 |  |
-| + dispositif d'aide au profit des buralistes | 296 238 493 | 290 000 000 |  |
-| + subvention à l'Organisation mondiale des douanes | 699 383 | 700 000 |  |
+| secours financier | 15 486 329 | 14 000 000 |  |
+| dispositif d'aide au profit des buralistes | 296 238 493 | 290 000 000 |  |
+| subvention à l'Organisation mondiale des douanes | 699 383 | 700 000 |  |
 | TOTAL | 510 805 379 | 500 241 420 | -2,1% |
 <!-- /tableau -->
 

@@ -5780,9 +5780,9 @@ En 2024, six fonds de concours destinés à financer des dépenses hors titre 2 
 | 1-2-00075 | Participation au financement de projets communs et d’investissement d’avenir en matière de sécurité sociale | 16 661 |
 | 1-2-00267 | Participation du fonds d’insertion des personnes handicapées dans la fonction publique aux dépenses d’insertion et de maintien (FIPHFP) | 199 757,92 |
 | 1-2-00970 | Participation de tiers au financement du soutien des politiques sanitaires et sociales | 933 274,25 |
-| + | sous-total fonds de concours | 11 290 918,49 |
+|  | sous-total fonds de concours | 11 290 918,49 |
 | 2-2-00703 | Produits de cessions de biens mobiliers | 57 100 |
-| + | sous-total attributions de produits | 57 100 |
+|  | sous-total attributions de produits | 57 100 |
 | Total général (FDC et ADP) |  | 11 348 018,49 |
 <!-- /tableau -->
 

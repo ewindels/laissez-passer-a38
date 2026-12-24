@@ -4726,10 +4726,10 @@ ACTION n° 04 : Rénovation urbaine et amélioration du cadre de vie
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 34 | 38 | - |  |  | - |
 | dont commerces de détail et services aux particuliers (a’) | nombre étab./1000h | 5,5 | 5,7 | - |  |  | - |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 57,4 | 62,3 | - |  |  | - |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 57,4 | 62,3 | - |  |  | - |
 | dont commerces de détail et services aux particuliers (b’) | nombre étab./1000h | 8,8 | 8,7 | - |  |  | - |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -23,4 | -24,3 | -16 | -22 |  | 0 |
-| + écart commerces et services (a’-b’) | nombre étab./1000h | -3,3 | -3,0 | -7* | nd |  | 0 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -23,4 | -24,3 | -16 | -22 |  | 0 |
+| écart commerces et services (a’-b’) | nombre étab./1000h | -3,3 | -3,0 | -7* | nd |  | 0 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -4787,13 +4787,13 @@ Les régimes spécifiques d’exonérations fiscales et sociales applicables dan
 | % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS et sur lesquels intervient une ERE (a) | % | 3,7 | 3,2 | - |  |  | - |
 | % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS (b) | % | 3,7 | 3,1 | - |  |  | - |
 | % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés hors ZUS (c) | % | 1,6 | 1,4 | - |  |  | - |
-| + écart (a)-(b) | points | 0 | 0,1 | 0 |  |  | 0 |
-| + écart (b-c) | points | 2,1 | 1,7 | 1,5 |  |  | 1,0 |
-| + taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE (a’) | % | 71,6 | 73,1 | - |  |  | - |
+| écart (a)-(b) | points | 0 | 0,1 | 0 |  |  | 0 |
+| écart (b-c) | points | 2,1 | 1,7 | 1,5 |  |  | 1,0 |
+| taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE (a’) | % | 71,6 | 73,1 | - |  |  | - |
 | taux de réussite au brevet des collèges des élèves scolarisés en ZUS (b’) | % | 71,9 | 73,4 | - |  |  | - |
-| + taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (c’) | % | 84 | 84,5 | - |  |  | - |
-| + écart (a’)-(b’) | points | -0,3 | -0,3 | 0 | 0 |  | 0 |
-| + écart (b’)-(c’) | points | -12,1 | -11,1 | -10 | -9 |  | -5 |
+| taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (c’) | % | 84 | 84,5 | - |  |  | - |
+| écart (a’)-(b’) | points | -0,3 | -0,3 | 0 | 0 |  | 0 |
+| écart (b’)-(c’) | points | -12,1 | -11,1 | -10 | -9 |  | -5 |
 <!-- /tableau -->
 
 <!-- p. 160 -->

@@ -308,11 +308,11 @@ Tableau n° 1 :  Des crédits initiaux aux crédits consommés
 | Total des mouvements de crédits | 104,60 | 76,91 | -46,65 |
 | dont : |  |  |  |
 | reports | 157,78 | 98,16 | 0,00 |
-| + virements | 0,18 | 0,18 | 0,08 |
-| + transferts | -17,95 | -12,33 | -25,71 |
-| + décrets d'avance | -35,40 | -9,09 | -21,02 |
+| virements | 0,18 | 0,18 | 0,08 |
+| transferts | -17,95 | -12,33 | -25,71 |
+| décrets d'avance | -35,40 | -9,09 | -21,02 |
 | répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 |
-| + décrets d'annulation | 0,00 | 0,00 | 0,00 |
+| décrets d'annulation | 0,00 | 0,00 | 0,00 |
 | FDC et ADP7 | 61,51 | 61,51 |  |
 | Total des crédits disponibles | 11 185,91 | 10 998,96 | 8 712,23 |
 | Crédits consommés en 2017 | 10 913,65 | 10 943,10 | 8 669,63 |

@@ -2544,7 +2544,7 @@ Le Gouvernement a décidé en juillet 2012 dans le cadre d’une mobilisation ex
 | 102 |  | 145 733 229 | 145 733 229 466 985 417 466 989 687 |
 | › Pôle action 1 | Emploi | 145 733 229 | 145 733 229 466 985 417 466 989 687 |
 | + |  | 145 733 229 | 145 733 229 466 948 926 466 953 196 |
-| + sous-action 1 |  | 145 733 229 | 145 733 229 366 948 926 366 953 196 |
+| › sous-action 1 |  | 145 733 229 | 145 733 229 366 948 926 366 953 196 |
 |  | AER, AFDEF, R2F, ATS | 107 233 229 | 107 233 229 325 557 941 325 557 941 |
 |  | AER | 12 285 242 | 12 285 242 145 918 589 145 918 589 |
 |  | AFDEF | 94 947 987 | 94 947 987 179 639 352 179 639 352 |
@@ -2557,10 +2557,10 @@ Le Gouvernement a décidé en juillet 2012 dans le cadre d’une mobilisation ex
 |  | Intermittents | 0 | 0 |
 |  | Prime de 1000 € ASS (PRE pôle emploi) | 0 | 0 |
 |  | Prime de 1000 € hors ASS (PRE) | 0 | 0 |
-| + sous-action 2 |  | 0 | 0 100 000 000 100 000 000 |
+| sous-action 2 |  | 0 | 0 100 000 000 100 000 000 |
 |  | Subvention Pôle emploi | 0 | 0 100 000 000 100 000 000 |
 |  | Pôle emploi (CPER hors DOM) | 0 | 0 100 000 000 100 000 000 |
-| + action 2 sous-action 1 |  | 0 | 0 36 491 36 491 |
+| action 2 sous-action 1 |  | 0 | 0 36 491 36 491 |
 | + |  | 0 | 0 36 491 36 491 |
 |  | Contrats aidés en extinction | 0 | 0 36 491 36 491 |
 |  | Primes des CIE anciens | 0 | 0 36 491 36 491 |
@@ -2568,10 +2568,10 @@ Le Gouvernement a décidé en juillet 2012 dans le cadre d’une mobilisation ex
 | 103 |  | 179 050 000 | 179 050 000 316 046 737 329 762 864 |
 | › Pôle action 1 | Emploi | 179 050 000 | 179 050 000 316 046 737 329 762 864 |
 | + |  | 179 050 000 | 179 050 000 227 391 024 241 107 151 |
-| + sous-action 1 |  | 20 000 000 | 20 000 000 1 000 1 000 |
+| › sous-action 1 |  | 20 000 000 | 20 000 000 1 000 1 000 |
 | › | Seniors | 20 000 000 | 20 000 000 1 000 1 000 |
 | › | Aide à l'embauche senior | 20 000 000 | 20 000 000 1 000 1 000 |
-| + sous-action 2 |  | 159 050 000 | 159 050 000 227 390 024 241 106 151 |
+| › sous-action 2 |  | 159 050 000 | 159 050 000 227 390 024 241 106 151 |
 |  | Actions en faveur du reclassement des salariés |  | 2 579 14 238 |
 | › | Dotation globale déconcentrée |  | 2 579 14 238 |
 | › | CSP, CTP et CRP | 87 200 000 | 87 200 000 126 329 859 139 929 797 |
@@ -2580,7 +2580,7 @@ Le Gouvernement a décidé en juillet 2012 dans le cadre d’une mobilisation ex
 | ›› | Convention de cessation d'activité de certains travailleurs salariés (CATS) | 25 350 000 | 25 350 000 21 612 425 21 612 425 |
 | ›› | Préretraites ASFNE | 42 000 000 | 42 000 000 76 498 471 76 603 001 |
 | ›› | Pré-retraites progressives (PRP) | 4 500 000 | 4 500 000 2 946 690 2 946 690 |
-| + action 2 sous-action 2 |  | 0 | 0 8 359 217 8 359 217 |
+| ›› action 2 sous-action 2 |  | 0 | 0 8 359 217 8 359 217 |
 | + |  | 0 | 0 8 359 217 8 359 217 |
 | › | Aides Alternance | 0 | 0 8 325 870 8 325 870 |
 | ›› | Apprentissage - Prime exceptionnelle pour l'embauche d'un 2e apprenti | 0 | 0 |
@@ -2590,7 +2590,7 @@ Le Gouvernement a décidé en juillet 2012 dans le cadre d’une mobilisation ex
 | ›› | Prime 500 € | 0 | 0 |
 | › | Rémunération des stagiaires | 0 | 0 33 347 33 347 |
 | ›› | Rémunérations des stagiaires - actions qualifiantes | 0 | 0 33 347 33 347 |
-| + action 3 sous-action 1 |  | 0 | 0 80 296 496 80 296 496 |
+| ›› action 3 sous-action 1 |  | 0 | 0 80 296 496 80 296 496 |
 | + |  | 0 | 0 80 296 496 80 296 496 |
 | › | ATPE | 0 | 0 79 765 633 79 765 633 |
 | › | ATPE | 0 | 0 79 765 633 79 765 633 |

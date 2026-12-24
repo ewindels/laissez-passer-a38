@@ -736,11 +736,11 @@ dépenses d’intervention (CP – M€)
 | En CP, en M€ | LFI 2023 | Exéc. 2023 | LFI 2024 | Exéc. 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 217,37 | 243,79 | 215,22 | 212,32 | 198,24 | 195,60 |
-| + total P180 | 211,97 | 238,40 | 210,07 | 207,17 | 193,09 | 191,15 |
-| + total P334 | 5,39 | 5,39 | 5,15 | 5,15 | 5,15 | 4,45 |
+| total P180 | 211,97 | 238,40 | 210,07 | 207,17 | 193,09 | 191,15 |
+| total P334 | 5,39 | 5,39 | 5,15 | 5,15 | 5,15 | 4,45 |
 | Dépenses discrétionnaires | 157,07 | 143 | 170,78 | 150,16 | 174,53 | 156,04 |
-| + total P180 | 137,25 | 129,39 | 143,73 | 132,94 | 152,98 | 135,89 |
-| + total P334 | 19,82 | 13,61 | 27,05 | 17,22 | 21,55 | 20,15 |
+| total P180 | 137,25 | 129,39 | 143,73 | 132,94 | 152,98 | 135,89 |
+| total P334 | 19,82 | 13,61 | 27,05 | 17,22 | 21,55 | 20,15 |
 | TOTAL MISSION | 374,44 | 386,79 | 386 | 362,49 | 372,78 | 351,64 |
 | dont P 180 | 349,23 | 367,79 | 353,8 | 340,12 | 346,07 | 327,04 |
 | dont P 334 | 25,21 | 19 | 32,2 | 22,37 | 26,71 | 24,60 |
@@ -1999,7 +1999,7 @@ Annexe n° 1 :  consommation détaillée des crédits du volet culture du plan d
 | Territoires | (gestion CDC - Banque des territoires) Régulation 2025 "Pôles territoriaux d'industries culturelles et créatives" | -17 |  |  |  |  |
 | Transition é l i | AAP "Alternatives vertes" (gestion CDC) | 9,3 | 9,3 | / | 9,3 | 100% |
 |  | AAP "Alternatives vertes 2" (gestion CDC) | 25 | 15,7 | / | 15,7 | 63% |
-| + coogque | Régulation 2025 "Alternatives vertes 2" | -9,3 |  |  |  |  |
+| coogque | Régulation 2025 "Alternatives vertes 2" | -9,3 |  |  |  |  |
 | Hors champ (ex PIA) | AMI "Compétences et métiers d'avenir" (gestion CDC et ANR) | 52 | 34,3 | 14,2 | 48,5 | 93% |
 |  | Dotation Fonds de prêt à l’innovation (FPINNOV) de l’IFCIC | 50 | 25 | / | 25 | 50% |
 | Transverse / innovation | Concours d’innovation « I-Nov » (gestion BPI France et ADEME) | 36 | 22,5 | 1,29 | 23,8 | 66% |

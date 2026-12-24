@@ -376,14 +376,14 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | itre 3 – Dépenses de fonctionnement | 8 244 | 100 000 | 5 706 | 5 244 | 100 000 | 8 706 |
-| + épenses de fonctionnement autres que celles e personnel | 5 244 | 100 000 | 5 706 | 5 244 | 100 000 | 5 706 |
-| + ubventions pour charges de service public | 3 000 |  | 0 | 0 |  | 3 000 |
-| + itre 6 – Dépenses d’intervention | 57 222 990 | 70 453 250 | 64 772 368 | 62 384 256 | 70 453 250 | 60 975 642 |
+| épenses de fonctionnement autres que celles e personnel | 5 244 | 100 000 | 5 706 | 5 244 | 100 000 | 5 706 |
+| ubventions pour charges de service public | 3 000 |  | 0 | 0 |  | 3 000 |
+| itre 6 – Dépenses d’intervention | 57 222 990 | 70 453 250 | 64 772 368 | 62 384 256 | 70 453 250 | 60 975 642 |
 | ransferts aux entreprises | -205 639 |  | 0 | 2 011 495 |  | 34 794 |
-| + ransferts aux autres collectivités | 57 428 629 | 70 453 250 | 64 772 368 | 60 372 761 | 70 453 250 | 60 940 848 |
+| ransferts aux autres collectivités | 57 428 629 | 70 453 250 | 64 772 368 | 60 372 761 | 70 453 250 | 60 940 848 |
 | Total hors FDC et ADP |  | 70 553 250 |  |  | 70 553 250 |  |
 | uvertures et annulations (*) |  | \+5 320 868 |  |  | \+10 559 051 |  |
-| + otal (*) | 57 231 234 | 75 874 118 | 64 778 074 | 62 389 500 | 81 112 301 | 60 984 348 |
+| otal (*) | 57 231 234 | 75 874 118 | 64 778 074 | 62 389 500 | 81 112 301 | 60 984 348 |
 <!-- /tableau -->
 
 (*) y.c. FDC et ADP
@@ -864,15 +864,15 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | itre 3 – Dépenses de fonctionnement | 3 185 996 | 400 000 | 3 795 245 | 2 624 989 | 400 000 | 3 522 502 |
-| + épenses de fonctionnement autres que celles e personnel | 67 070 | 400 000 | 56 730 | 141 524 | 400 000 | 93 671 |
-| + ubventions pour charges de service public | 3 118 926 |  | 3 738 515 | 2 483 465 |  | 3 428 831 |
-| + itre 6 – Dépenses d’intervention | 65 628 610 | 76 546 750 | 63 095 727 | 64 192 569 | 76 546 750 | 64 442 935 |
+| épenses de fonctionnement autres que celles e personnel | 67 070 | 400 000 | 56 730 | 141 524 | 400 000 | 93 671 |
+| ubventions pour charges de service public | 3 118 926 |  | 3 738 515 | 2 483 465 |  | 3 428 831 |
+| itre 6 – Dépenses d’intervention | 65 628 610 | 76 546 750 | 63 095 727 | 64 192 569 | 76 546 750 | 64 442 935 |
 | ransferts aux entreprises | 4 897 839 |  | -682 201 | 4 806 105 |  | 488 396 |
-| + ransferts aux collectivités territoriales | 80 000 |  | 127 000 | 64 000 |  | 103 000 |
-| + ransferts aux autres collectivités | 60 650 771 | 76 546 750 | 63 650 928 | 59 322 464 | 76 546 750 | 63 851 539 |
+| ransferts aux collectivités territoriales | 80 000 |  | 127 000 | 64 000 |  | 103 000 |
+| ransferts aux autres collectivités | 60 650 771 | 76 546 750 | 63 650 928 | 59 322 464 | 76 546 750 | 63 851 539 |
 | Total hors FDC et ADP |  | 76 946 750 |  |  | 76 946 750 |  |
 | uvertures et annulations (*) |  | \+1 056 514 |  |  | \+39 931 599 |  |
-| + otal (*) | 68 814 606 | 78 003 264 | 66 890 972 | 66 817 558 | 116 878 349 | 67 965 437 |
+| otal (*) | 68 814 606 | 78 003 264 | 66 890 972 | 66 817 558 | 116 878 349 | 67 965 437 |
 <!-- /tableau -->
 
 (*) y.c. FDC et ADP

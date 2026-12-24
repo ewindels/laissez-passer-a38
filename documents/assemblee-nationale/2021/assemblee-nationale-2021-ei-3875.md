@@ -8149,9 +8149,9 @@ Sur la base de ces chiffres et des hypothèses de coût des travaux pour la rén
 |  |  |  |
 | --- | --- | --- |
 | Parc locatif | Coût global de rénovation (M€) | 13 400 |
-| + privé | Gain énergétique (M€/an) | 600 |
+| privé | Gain énergétique (M€/an) | 600 |
 | Parc locatif | Coût global (M €) | 2 600 |
-| + social | Gain (M €/an) | 120 |
+| social | Gain (M €/an) | 120 |
 | Etat | Montant d’aides (M€) | 4 720 |
 <!-- /tableau -->
 
@@ -13721,26 +13721,26 @@ Tableau 1 : Structure des orientations des affaires de pollution des eaux fluvia
 | Pollution des eaux fluviales / Rejet en eaux douces – Nb d’affaires | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Affaires nouvelles | 1 918 | 1 531 | 1 210 | 1 076 | 902 | 866 | 1 009 |
-| + dt auteur inconnu | 266 | 198 | 226 | 210 | 203 | 214 | 213 |
+| dt auteur inconnu | 266 | 198 | 226 | 210 | 203 | 214 | 213 |
 | Affaires orientées | 1 885 | 1 562 | 1 224 | 1 097 | 884 | 802 | 753 |
 | Affaires non poursuivables | 668 | 565 | 515 | 535 | 353 | 323 | 270 |
-| + dt absence d'infraction | 111 | 79 | 72 | 73 | 61 | 62 | 41 |
-| + dt infraction insuffisamment caractérisée | 209 | 178 | 157 | 145 | 112 | 98 | 104 |
-| + dt extinction de l'action publique | 192 | 171 | 159 | 177 | 40 | 28 | 15 |
+| dt absence d'infraction | 111 | 79 | 72 | 73 | 61 | 62 | 41 |
+| dt infraction insuffisamment caractérisée | 209 | 178 | 157 | 145 | 112 | 98 | 104 |
+| dt extinction de l'action publique | 192 | 171 | 159 | 177 | 40 | 28 | 15 |
 | dt immunité | 1 | 1 | 1 |  |  |  |  |
-| + dt irrégularité de la procédure | 1 |  | 2 | 1 |  | 1 |  |
-| + dt irresponsabilité de l'auteur | 1 |  |  | 2 |  | 1 |  |
-| + dt défaut d'élucidation | 153 | 136 | 124 | 137 | 139 | 133 | 109 |
+| dt irrégularité de la procédure | 1 |  | 2 | 1 |  | 1 |  |
+| dt irresponsabilité de l'auteur | 1 |  |  | 2 |  | 1 |  |
+| dt défaut d'élucidation | 153 | 136 | 124 | 137 | 139 | 133 | 109 |
 | dt non-lieu à assistance éducative |  |  |  |  | 1 |  |  |
 | Affaires poursuivables | 1 217 | 997 | 709 | 562 | 531 | 479 | 483 |
 | Classement sans suite inopportunité | 70 | 57 | 35 | 42 | 31 | 31 | 44 |
-| + dt recherches infructueuses | 2 | 13 | 6 | 9 | 2 | 1 | 8 |
-| + dt désistement du plaignant | 1 | 1 |  | 4 | 1 | 2 | 3 |
-| + dt état mental déficient | 1 |  |  |  |  |  | 1 |
+| dt recherches infructueuses | 2 | 13 | 6 | 9 | 2 | 1 | 8 |
+| dt désistement du plaignant | 1 | 1 |  | 4 | 1 | 2 | 3 |
+| dt état mental déficient | 1 |  |  |  |  |  | 1 |
 | dt carence du plaignant |  |  |  | 1 |  | 2 | 1 |
-| + dt comportement de la victime |  |  | 1 |  |  |  |  |
-| + dt victime désintéressée d'office | 1 |  | 2 | 1 |  | 1 |  |
-| + dt régularisation d'office | 46 | 33 | 18 | 13 | 21 | 15 | 18 |
+| dt comportement de la victime |  |  | 1 |  |  |  |  |
+| dt victime désintéressée d'office | 1 |  | 2 | 1 |  | 1 |  |
+| dt régularisation d'office | 46 | 33 | 18 | 13 | 21 | 15 | 18 |
 | dt préjudice ou trouble peu important causé par | 19 | 10 | 8 | 14 | 7 | 10 | 13 |
 | Réponse pénale | 1 147 | 940 | 674 | 520 | 500 | 448 | 439 |
 | Taux de réponse pénale | 94,2 | 94,3 | 95,1 | 92,5 | 94,2 | 93,5 | 90,9 |
@@ -13757,27 +13757,27 @@ Tableau 1 : Structure des orientations des affaires de pollution des eaux fluvia
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de procédures alternatives | 86,0 | 87,7 | 86,1 | 84,6 | 88,2 | 86,8 | 89,7 |
-| + dt composition pénale | 141 | 103 | 88 | 70 | 50 | 31 | 30 |
-| + dt réparation majeur |  |  |  |  |  |  | 1 |
-| + dt médiation | 29 | 20 | 16 | 7 | 4 | 4 |  |
+| dt composition pénale | 141 | 103 | 88 | 70 | 50 | 31 | 30 |
+| dt réparation majeur |  |  |  |  |  |  | 1 |
+| dt médiation | 29 | 20 | 16 | 7 | 4 | 4 |  |
 | dt plaignant désintéressé sur demande du parquet | 10 | 6 | 6 | 3 | 5 | 4 | 5 |
-| + dt régularisation sur demande du parquet | 307 | 244 | 193 | 155 | 116 | 95 | 82 |
-| + dt rappel à la loi / avertissement | 376 | 377 | 217 | 157 | 158 | 128 | 151 |
-| + dt orientation structure sanitaire, sociale ou professionnelle sur demande du parquet | 7 | 1 | 2 | 1 | 2 | 2 | 1 |
+| dt régularisation sur demande du parquet | 307 | 244 | 193 | 155 | 116 | 95 | 82 |
+| dt rappel à la loi / avertissement | 376 | 377 | 217 | 157 | 158 | 128 | 151 |
+| dt orientation structure sanitaire, sociale ou professionnelle sur demande du parquet | 7 | 1 | 2 | 1 | 2 | 2 | 1 |
 | dt transaction |  |  |  |  | 68 | 81 | 88 |
-| + dt autres poursuites ou sanctions de nature non pénale | 116 | 73 | 58 | 47 | 38 | 44 | 36 |
+| dt autres poursuites ou sanctions de nature non pénale | 116 | 73 | 58 | 47 | 38 | 44 | 36 |
 | Poursuites | 161 | 116 | 94 | 80 | 59 | 59 | 45 |
 | Taux de poursuites | 14,0 | 12,3 | 13,9 | 15,4 | 11,8 | 13,2 | 10,3 |
-| + dt saisines du JI | 2 | 2 | 6 | 2 | 6 | 3 | 1 |
-| + dt poursuites correctionnelles | 104 | 80 | 71 | 70 | 53 | 55 | 44 |
+| dt saisines du JI | 2 | 2 | 6 | 2 | 6 | 3 | 1 |
+| dt poursuites correctionnelles | 104 | 80 | 71 | 70 | 53 | 55 | 44 |
 | -CRPC | 24 | 9 | 17 | 12 | 16 | 19 | 9 |
 | -Comparutions immédiates |  |  |  |  |  |  |  |
 | -COPJ | 41 | 37 | 38 | 34 | 21 | 25 | 25 |
 | -CPPV | 1 |  |  |  | 1 | 1 | 2 |
 | -Citations directes | 30 | 33 | 15 | 23 | 15 | 10 | 5 |
 | -Ordonnances pénales | 8 | 1 | 1 | 1 |  |  | 3 |
-| + dt poursuites mineurs |  | 1 |  |  |  |  |  |
-| + dt poursuites devant le TP | 55 | 33 | 17 | 8 |  | 1 |  |
+| dt poursuites mineurs |  | 1 |  |  |  |  |  |
+| dt poursuites devant le TP | 55 | 33 | 17 | 8 |  | 1 |  |
 <!-- /tableau -->
 
 Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP

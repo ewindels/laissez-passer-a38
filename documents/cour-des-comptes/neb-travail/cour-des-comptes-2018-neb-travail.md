@@ -344,7 +344,7 @@ La programmation initiale des crédits (en M€)
 | Allocation de solidarité spécifique (ASS) | 0,00 | 2 449,18 | 0,00 | 0,00 | 2 449,18 |
 | Autres allocations | 149,50 | 0,00 | -8,79 | 4,71 | 147,42 |
 | Autres dispositifs du programme 102 | 411,00 | 0,00 | 3,46 | -36,22 | 385,66 |
-| + sous total 102 | 7 609,07 | 1 116,18 | -456,26 | -435,65 | 7 833,34 |
+| sous total 102 | 7 609,07 | 1 116,18 | -456,26 | -435,65 | 7 833,34 |
 | Prime embauche TPE-PME | 1 931,98 | 0,00 | -826,18 | 0,00 | 1 105,80 |
 | Contrat de génération | 116,22 | 0,00 | -48,54 | 0,00 | 67,68 |
 | Aide TPE jeunes apprentis | 135,84 | 0,00 | 59,22 | 0,00 | 195,06 |
@@ -361,9 +361,9 @@ La programmation initiale des crédits (en M€)
 | Contrat de sécurisation professionnelle | 67,50 | 0,00 | 1,79 | 0,00 | 69,29 |
 | Exonérations ACCRE | 199,00 | 18,09 | 0,00 | 0,00 | 217,09 |
 | Autres dispositifs du programme 103 | 279,03 | -34,40 | -56,20 | 30,69 | 219,12 |
-| + sous total 103 | 7 036,60 | 125,17 | -783,01 | 379,59 | 6 758,37 |
-| + programme 111 | 78,51 | 7,80 | 0,99 | -0,78 | 86,52 |
-| + programme 155 (hors T2) | 104,21 | -37,67 | -2,78 | -2,88 | 60,89 |
+| sous total 103 | 7 036,60 | 125,17 | -783,01 | 379,59 | 6 758,37 |
+| programme 111 | 78,51 | 7,80 | 0,99 | -0,78 | 86,52 |
+| programme 155 (hors T2) | 104,21 | -37,67 | -2,78 | -2,88 | 60,89 |
 | Total mission | 15 457,78 | 1 211,49 | -1 239,06 | -68,65 | 15 361,56 |
 | Total mission hors CAS | 15 266,57 | 1 211,49 | -1 239,06 | -66,05 | 15 172,95 |
 <!-- /tableau -->

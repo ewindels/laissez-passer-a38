@@ -1303,9 +1303,9 @@ TRANSFERTS EN CREDITS
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transferts entrants |  |  |  |  | \+5 600 000 | \+5 600 000 | \+5 600 000 | \+5 600 000 |
-| + de l'accompagnement du PTFTM | 104 ► |  |  |  | \+5 600 000 | \+5 600 000 | \+5 600 000 | \+5 600 000 |
+| de l'accompagnement du PTFTM | 104 ► |  |  |  | \+5 600 000 | \+5 600 000 | \+5 600 000 | \+5 600 000 |
 | Transferts sortants |  |  |  |  | -370 000 | -370 000 | -370 000 | -370 000 |
-| + des fédérations locales des centres sociaux (FLCS) | ► 304 |  |  |  | -370 000 | -370 000 | -370 000 | -370 000 |
+| des fédérations locales des centres sociaux (FLCS) | ► 304 |  |  |  | -370 000 | -370 000 | -370 000 | -370 000 |
 <!-- /tableau -->
 
 Un transfert de crédits est opéré entre la DIAN et la Dihal afin de financer l’accompagnement du plan de transformation des foyers de travailleurs migrants en résidences sociales. Par ailleurs, dans le cadre d’un exercice de rationalisation du pilotage et afin d’assurer un meilleur suivi de conventions, cohérent avec les politiques publiques portées par les responsables de programme, un mouvement de crédits a également été opéré entre la Dihal et la DGCS concernant les fédérations locales des centres sociaux et socio-culturels de France (FLCS).

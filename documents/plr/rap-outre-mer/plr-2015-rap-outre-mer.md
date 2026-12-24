@@ -1426,11 +1426,11 @@ SUBVENTIONS AUX OPÉRATEURS
 | --- | --- | --- | --- | --- |
 | ADOM - L'agence de l'Outre-mer pour la mobilité (ex-ANT) (P138) | 43 266 | 32 266 | 47 306 | 41 240 |
 | › Subventions pour charges de service public | 7 938 | 7 938 | 16 721 | 16 721 |
-| + ransferts | 35 328 | 24 328 | 30 585 | 24 519 |
-| + otal des subventions pour charges de service public | 7 938 | 7 938 | 16 721 | 16 721 |
-| + otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
+| › ransferts | 35 328 | 24 328 | 30 585 | 24 519 |
+| › otal des subventions pour charges de service public | 7 938 | 7 938 | 16 721 | 16 721 |
+| › otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
 | › otal des transferts | 35 328 | 24 328 | 30 585 | 24 519 |
-| + otal général | 43 266 | 32 266 | 47 306 | 41 240 |
+| › otal général | 43 266 | 32 266 | 47 306 | 41 240 |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -4111,12 +4111,12 @@ Ces crédits ont permis de faciliter les déplacements de 39 105 ressortissants 
 | Martinique | 1 988 | 1 283 | 7 390 | 10 661 |
 | La Réunion | 2 060 | 1 478 | 506 | 4 044 |
 | May otte | 4 263 | 471 | 2 331 | 7 065 |
-| + sous-total DOM | 11 048 | 4 886 | 18 415 | 34 349 |
+| sous-total DOM | 11 048 | 4 886 | 18 415 | 34 349 |
 | Polynésie Française | 559 | 158 | 613 | 1 330 |
 | Nouv elle-Calédonie | 1 007 | 237 | 1 306 | 2 550 |
 | Wallis-et-Futuna | 370 | 46 | 266 | 682 |
-| St-Pierre-et-Miquelon | 164 | 10 | 20 | 194 |
-| + sous-total COM | 2 100 | 451 | 2 205 | 4 756 |
+| St-Pierre-et-Miquelon sous-total COM | 164 | 10 | 20 | 194 |
+| + | 2 100 | 451 | 2 205 | 4 756 |
 | TOTAL | 13 148 | 5 337 | 20 620 | 39 105 |
 <!-- /tableau -->
 

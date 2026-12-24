@@ -825,12 +825,12 @@ Finalité : cet indicateur vise à mesurer les écarts de niveau de vie selon la
 | sans enfant | 100 |  |  |  | 95,4 |  |  |  | 95,5 |  |
 |  |  | -3,5 % | 0,1 % | -1,2 % |  | 0,0 % | 0,0 % | 0,1 % |  |  |
 | + | 24 210 |  |  |  | 23 100 |  |  |  | 23 130 |  |
-| + avec 1 enfant | 84,7 |  |  |  | 83,2 |  |  |  | 87,6 |  |
+| avec 1 enfant | 84,7 |  |  |  | 83,2 |  |  |  | 87,6 |  |
 |  |  | -3,0 % | 1,8 % | -0,5 % |  | 5,1 % | 0,1 % | 0,1 % |  |  |
 |  | 20 500 |  |  |  | 20 150 |  |  |  | 21 210 |  |
 | avec 2 | 77,6 |  |  |  | 76,6 |  |  |  | 82,0 |  |
 |  |  | -3,9 % | 3,7 % | -1,0 % |  | 6,9 % | 0,0 % | 0,2 % |  |  |
-| + enfants avec 3 | 18 790 |  |  |  | 18 540 |  |  |  | 19 860 |  |
+| enfants avec 3 | 18 790 |  |  |  | 18 540 |  |  |  | 19 860 |  |
 | + | 52,8 |  |  |  | 53,1 |  |  |  | 67,6 |  |
 | enfants ou plus |  | -2,9 % | 3,8 % | -0,1 % |  | 24,6 % | 0,2 % | 2,0 % |  | Réduction des écarts |
 |  | 12 780 |  |  |  | 12 860 |  |  |  | 16 380 |  |
@@ -845,12 +845,12 @@ Isolés
 | sans enfant | 100 |  |  |  | 95,0 |  |  |  | 96,4 |
 |  |  | -3,9 % | 0,7 % | -1,9 % |  | 0,0 % | 0,1 % | 1,4 % |  |
 | + | 18 070 |  |  |  | 17 160 |  |  |  | 17 420 |
-| + avec 1 enfant | 68,4 |  |  |  | 68,5 |  |  |  | 80,0 |
+| avec 1 enfant | 68,4 |  |  |  | 68,5 |  |  |  | 80,0 |
 |  |  | -2,9 % | 3,3 % | -0,2 % |  | 6,5 % | 1,3 % | 8,2 % |  |
 |  | 12 360 |  |  |  | 12 370 |  |  |  | 14 450 |
 | avec 2 enfants ou | 43,7 |  |  |  | 44,5 |  |  |  | 69,5 |
 |  |  | -1,7 % | 1,9 % | 1,7 % |  | 34,0 % | 1,3 % | 15,0 % |  |
-| + plus | 7 900 |  |  |  | 8 050 |  |  |  | 12 560 |
+| plus | 7 900 |  |  |  | 8 050 |  |  |  | 12 560 |
 <!-- /tableau -->
 
 Source : DREES, enquête Revenus fiscaux et sociaux 2007 actualisée 2009, modèle INES. Champ : personnes appartenant à des ménages ordinaires vivant en métropole dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans. Pour la définition des différents concepts, se référer aux précisions méthodologiques. Lecture : cf. infra. Les personnes sans enfants, seules ou en couple, ont un niveau de vie de référence par unité de consommation supérieur à celles qui ont des enfants : plus le nombre d’enfants est important, plus le niveau de vie de référence est faible.

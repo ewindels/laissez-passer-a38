@@ -8917,7 +8917,7 @@ Tableau des engagements et des paiements (en M€)
 | › ACT | Protocole Culture-Défense | - | 8,00 | - | 8,00 | - | - | - | - | 8,00 |
 | + |  | - | - | 4,87 | - | 4,87 | - | - | - | 4,87 |
 | › | Autresinvestissements | 174,08 | - | - | 105,61 | 43,43 | 18,10 | 6,25 | 0,70 | 174,08 |
-| + ACT | de réalisation de capacités NTO | - | 112,76 | - | 24,51 | 60,45 | 13,37 | 9,64 | 4,80 | 112,76 |
+| › ACT | de réalisation de capacités NTO | - | 112,76 | - | 24,51 | 60,45 | 13,37 | 9,64 | 4,80 | 112,76 |
 | + |  | - | - | 170,70 | - | 26,58 | 85,35 | 42,64 | 16,12 | 170,70 |
 | + |  | 5,14 | - | - | 4,47 | 0,45 | 0,23 | - | - | 5,14 |
 | › ACT | Infrastructure projet Balard - Travaux annexes | - | 6,04 | - | 5,20 | 0,85 | - | - | - | 6,04 |
@@ -8926,7 +8926,7 @@ Tableau des engagements et des paiements (en M€)
 | › ACT | Infrastructure PPP ENSTA | - | 8,08 | - | 8,08 | - | - | - | - | 8,08 |
 | + |  | - | - | 8,05 | - | 8,05 | - | - | - | 8,05 |
 | › | Autresinvestissements | 235,06 | - | - | 109,30 | 79,27 | 38,21 | 8,29 | - | 235,06 |
-| + ACT | d'adaptation des capacités TO | - | 167,65 | - | 26,73 | 77,75 | 37,57 | 17,72 | 7,88 | 167,65 |
+| › ACT | d'adaptation des capacités TO | - | 167,65 | - | 26,73 | 77,75 | 37,57 | 17,72 | 7,88 | 167,65 |
 | + |  | - | - | 256,97 | - | 37,04 | 69,81 | 55,46 | 94,66 | 256,97 |
 | + |  | 22,59 | - | - | 14,47 | 8,12 | - | - | - | 22,59 |
 | › ACT | Infrastructure Accueil de l'A 400M | - | 5,54 | - | 3,09 | 2,45 | - | - | - | 5,54 |
@@ -8953,7 +8953,7 @@ Tableau des engagements et des paiements (en M€)
 | › ACT | Infrastructure Accueil du VBCI | - | 5,42 | - | 1,12 | 4,01 | 0,29 | - | - | 5,42 |
 | + |  | - | - | 7,47 | - | 4,89 | 2,59 | - | - | 7,47 |
 |  | InfrastructureAccueilet | 41,40 | - | - | 27,94 | 9,30 | 4,16 | - | - | 41,40 |
-| + ACT | soutien SNA | - | 143,34 | - | 8,15 | 61,81 | 66,56 | 6,82 | - | 143,34 |
+| ACT | soutien SNA | - | 143,34 | - | 8,15 | 61,81 | 66,56 | 6,82 | - | 143,34 |
 | › | BARRACUDA | - | - | 78,60 | - | 26,65 | 42,93 | 6,49 | 2,53 | 78,60 |
 | + |  | 4,00 | - | - | 3,49 | 0,51 | - | - | - | 4,00 |
 | › ACT | Infrastructure SCCOA 3 et 4 | - | 4,77 | - | 2,04 | 2,73 | - | - | - | 4,77 |
@@ -8965,10 +8965,10 @@ Tableau des engagements et des paiements (en M€)
 | › ACT | Infrastructure Accueil AUG | - | 2,65 | - | 0,66 | 1,99 | - | - | - | 2,65 |
 | + |  | - | - | 5,80 | - | 2,50 | 3,30 | - | - | 5,80 |
 |  | Rénovationdesréseaux | 10,28 | - | - | 2,39 | 4,65 | 2,93 | 0,32 | - | 10,28 |
-| + ACT | électriques de la base navale de Brest | - | 27,26 | - | 2,27 | 12,94 | 11,29 | 0,77 | - | 27,26 |
+| ACT | électriques de la base navale de Brest | - | 27,26 | - | 2,27 | 12,94 | 11,29 | 0,77 | - | 27,26 |
 | + |  | - | - | 14,73 | - | 3,46 | 6,65 | 3,83 | 0,80 | 14,73 |
 |  | Rénovationdesréseaux | 12,31 | - | - | 5,87 | 4,89 | 1,55 | - | - | 12,31 |
-| + ACT | électriques de la base navale de Toulon | - | 40,25 | - | 2,53 | 8,58 | 14,07 | 15,07 | - | 40,25 |
+| ACT | électriques de la base navale de Toulon | - | 40,25 | - | 2,53 | 8,58 | 14,07 | 15,07 | - | 40,25 |
 | + |  | - | - | 3,62 | - | 0,72 | 1,44 | 1,46 | - | 3,62 |
 |  |  | - | - | - | - | - | - | - | - | - |
 | › ACT | Remise à niveau des INBS M iessiessy | - | 1,10 | - | 1,10 | - | - | - | - | 1,10 |
@@ -17603,8 +17603,8 @@ IV - ASPECTS FINANCIERS 4.1 - Autorisations d’engagement et crédits de paieme
 | › ACT | Evolution et entretien des infrastructures | 43,54 |  |  | 27,64 | 9,78 | 6,13 | 0,00 | 0,00 | 43,54 |
 | + |  |  | 46,84 |  | 16,11 | 22,32 | 5,43 | 2,99 | 0,00 | 46,84 |
 | + |  |  |  | 16,15 |  | 0,30 | 8,89 | 4,13 | 2,83 | 16,15 |
-|  | Evolution et entretien | 69,10 |  |  | 42,70 | 23,56 | 2,41 | 0,44 | 0,00 | 69,10 |
-| + ACT | des moyens techniques |  | 55,20 |  | 14,71 | 19,28 | 18,99 | 1,78 | 0,44 | 55,20 |
+| ACT | Evolution et entretien des moyens techniques | 69,10 |  |  | 42,70 | 23,56 | 2,41 | 0,44 | 0,00 | 69,10 |
+| + |  |  | 55,20 |  | 14,71 | 19,28 | 18,99 | 1,78 | 0,44 | 55,20 |
 | + |  |  |  | 58,60 |  | 13,68 | 22,08 | 20,30 | 2,53 | 58,60 |
 | + |  | 7,26 |  |  | 4,38 | 2,46 | 0,42 | 0,00 | 0,00 | 7,26 |
 |  | Evolution et entretien |  |  |  |  |  |  |  |  |  |

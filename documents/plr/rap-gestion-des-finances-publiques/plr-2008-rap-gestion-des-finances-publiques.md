@@ -3566,9 +3566,9 @@ PRINCIPALES MESURES CATÉGORIELLES
 | --- | --- | --- | --- | --- | --- |
 | Effets extension année pleine mesures 2007 |  |  |  | 29 190 |  |
 | Mesures statutaires |  |  |  | 6 318 |  |
-| + mesures statutaires (dont plan de qualification ministériel, nouvelle grille indiciaire des catégories C...) |  |  |  | 6 318 |  |
+| mesures statutaires (dont plan de qualification ministériel, nouvelle grille indiciaire des catégories C...) |  |  |  | 6 318 |  |
 | Mesures indemnitaires |  |  |  | 677 220 |  |
-| + mesures indemnitaires (dont revalorisation de l’ACF, revalorisation de l’IMT, réforme indemnitaire des attachés...) |  |  |  | 677 220 |  |
+| mesures indemnitaires (dont revalorisation de l’ACF, revalorisation de l’IMT, réforme indemnitaire des attachés...) |  |  |  | 677 220 |  |
 | Total |  |  |  | 712 728 |  |
 <!-- /tableau -->
 
@@ -9329,13 +9329,13 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | + | 7 611 | 662 |  |  | 8 273 |
 | Centre des études européennes de Strasbourg | 1 929 | 2 608 |  |  | 4 537 |
 | + | 1 690 | 1 958 |  |  | 3 648 |
-| + coopération administrative internationale | 1 895 | 1 695 |  |  | 3 590 |
+| coopération administrative internationale | 1 895 | 1 695 |  |  | 3 590 |
 | + | 2 087 | 3 273 |  |  | 5 360 |
 | Formation continue | 2 359 | 1 050 |  |  | 3 409 |
 | + | 2 721 | 1 050 |  |  | 3 771 |
 | Formation initiale | 11 306 | 3 214 |  |  | 14 520 |
 | + | 13 773 | 1 944 |  |  | 15 717 |
-| + recherche et publications | 467 | 325 |  |  | 792 |
+| recherche et publications | 467 | 325 |  |  | 792 |
 | + | 438 | 302 |  |  | 740 |
 | Soutien | 3 661 | 3 572 |  | 4 225 | 11 458 |
 | + | 3 492 | 2 671 |  | 2 659 | 8 822 |

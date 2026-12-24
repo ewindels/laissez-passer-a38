@@ -1062,9 +1062,9 @@ Tableau n° 3 : principaux engagements hors bilan
 |  | 6 000 |  |  |
 |  | 1 219 813 |  |  |
 | Engagements découlant de la mission de régulateur économique et social de l'État Services public de l'énergie | 4 939 | 31 718 -26 778 31 718 -26 778 | -26 778 |
-| + | 4 939 |  |  |
+|  | 4 939 |  |  |
 | Mise en jeu de la responsabilité de l'État – Obligations reconnues par l'État Actions de mise en sécurité éventuelles | 4 801 | 3 747 1 054 3 747 1 054 | 1 054 |
-| + | 4 801 |  |  |
+|  | 4 801 |  |  |
 | Engagements de retraite de l'État | 3 538 | 3 508 | 30 |
 | › Fonctionnaires de La Poste et d'Orange | 3 538 | 3 508 | 30 |
 | Autres informations | 29 783 | 25 156 | 4 627 |

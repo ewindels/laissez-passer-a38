@@ -509,10 +509,10 @@ Tableau n° 3 : crédits votés en LFI et crédits disponibles (en M€)
 | Culture | Total | 3 460 | 3 622 | 3 739 | 3 718 | 4 052 | 3 995 |
 | Création | 131 | 915 | 962 | 1 011 | 1 006 | 1 007 | 1 012 |
 | Patrimoines | 175 | 1 022 | 1 100 | 1 112 | 1 100 | 1 368 | 1 327 |
-| Soutien aux politiques du |  |  |  |  |  |  | 821 |
-| + ministère de la culture | 224 | 775 | 789 | 814 | 812 | 823 |  |
-| Transmission des savoirs et |  |  |  |  |  |  | 835 |
-| + démocratisation de la culture | 361 | 748 | 771 | 802 | 800 | 854 |  |
+| Soutien aux politiques du ministère de la culture |  |  |  |  |  |  | 821 |
+| + | 224 | 775 | 789 | 814 | 812 | 823 |  |
+| Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  | 835 |
+| + | 361 | 748 | 771 | 802 | 800 | 854 |  |
 <!-- /tableau -->
 
 Source : Chorus, retraitement Cour des comptes.

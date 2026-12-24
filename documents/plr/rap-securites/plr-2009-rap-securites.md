@@ -1386,23 +1386,23 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETPT concernés | Mois d’entrée en vigueur de la mesure | Coût 2009 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 | Mesures statutaires |  |  | 28 500 000 | 28 500 000 |
-| + revalorisation indiciaire du corps d’encadrement et d’application (mesure issue du protocole corps et carrières du 17 juin 2004) | 104 615 | 01 | 11 400 000 | 11 400 000 |
-| + revalorisation indiciaire du corps de commandement | 10 731 | 01 | 5 200 000 | 5 200 000 |
-| + revalorisation du bas de la grille du corps d’encadrement et d’application (mesure issue des protocoles des 18 et 22 octobre 2008) | 104 615 | 01 | 11 500 000 | 11 500 000 |
+| revalorisation indiciaire du corps d’encadrement et d’application (mesure issue du protocole corps et carrières du 17 juin 2004) | 104 615 | 01 | 11 400 000 | 11 400 000 |
+| revalorisation indiciaire du corps de commandement | 10 731 | 01 | 5 200 000 | 5 200 000 |
+| revalorisation du bas de la grille du corps d’encadrement et d’application (mesure issue des protocoles des 18 et 22 octobre 2008) | 104 615 | 01 | 11 500 000 | 11 500 000 |
 | augmentation du nombre d’emplois fonctionnels de commandants (mesures issues du protocole additionnel officiers du 5 décembre 2007) | 10 731 | 01 | 400 000 | 400 000 |
 | Mesures indemnitaires |  |  | 59 400 000 | 64 900 000 |
-| + revalorisation de l’indemnité de fidélisation pour les personnels affectés en Ile de France | 177 081 | 01 | 4 000 000 | 4 000 000 |
-| + revalorisation de l’allocation de maitrise | 104 615 | 01 | 21 500 000 | 21 500 000 |
-| + harmonisation de l’indemnité compensatoire de sujétions spécifiques Ile de France | 104 615 | 01 | 1 800 000 | 1 800 000 |
+| revalorisation de l’indemnité de fidélisation pour les personnels affectés en Ile de France | 177 081 | 01 | 4 000 000 | 4 000 000 |
+| revalorisation de l’allocation de maitrise | 104 615 | 01 | 21 500 000 | 21 500 000 |
+| harmonisation de l’indemnité compensatoire de sujétions spécifiques Ile de France | 104 615 | 01 | 1 800 000 | 1 800 000 |
 | augmentation du taux de l’indemnité de sujétions spéciales police (ISSP) taux de 24,5 % au 1er janvier 2009 et 25% au 1er juillet 2009 | 117 081 | 01 | 16 500 000 | 22 000 000 |
-| + revalorisation de l’allocation de service | 1 735 | 01 | 3 000 000 | 3 000 000 |
-| + augmentation de l’enveloppe réservée au rachat de jours CET | 145 670 | 01 | 2 500 000 | 2 500 000 |
-| + augmentation de l’enveloppe GIPA |  | 01 | 1 200 000 | 1 200 000 |
+| revalorisation de l’allocation de service | 1 735 | 01 | 3 000 000 | 3 000 000 |
+| augmentation de l’enveloppe réservée au rachat de jours CET | 145 670 | 01 | 2 500 000 | 2 500 000 |
+| augmentation de l’enveloppe GIPA |  | 01 | 1 200 000 | 1 200 000 |
 | revalorisation de la prime de commandement | 10 731 | 01 | 4 800 000 | 4 800 000 |
-| + revalorisation indemnitaire des personnels administratifs, techniques et scientifiques | 18 302 | 01 | 4 100 000 | 4 100 000 |
+| revalorisation indemnitaire des personnels administratifs, techniques et scientifiques | 18 302 | 01 | 4 100 000 | 4 100 000 |
 | Transformations d’emploi (requalification) |  |  | 6 800 000 | 6 800 000 |
-| + repyramidage du corps d’encadrement et d’application en faveur de l’encadrement intermédiaire | 104 615 | 01 | 6 200 000 | 6 200 000 |
-| + repyramidage du corps de conception et de direction | 1 735 | 01 | 600 000 | 600 000 |
+| repyramidage du corps d’encadrement et d’application en faveur de l’encadrement intermédiaire | 104 615 | 01 | 6 200 000 | 6 200 000 |
+| repyramidage du corps de conception et de direction | 1 735 | 01 | 600 000 | 600 000 |
 | Total | 1 016 872 |  | 94 700 000 | 100 200 000 |
 <!-- /tableau -->
 

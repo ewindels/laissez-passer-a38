@@ -6899,11 +6899,11 @@ ACTION SOCIALE - HORS TITRE 2
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
 | Restauration collective ogement, prêt immobilier |  | 3 100 000 |  | 3 100 000 |
-| + amille dont arbre de Noël, entre de vacances, colonies |  | 930 000 |  | 930 000 |
+| amille dont arbre de Noël, entre de vacances, colonies |  | 930 000 |  | 930 000 |
 | Œuvres sociales, prêts ociaux, secours et soutien de oute nature (juridique, mutuelle, etc,) |  | 910 000 |  | 910 000 |
 | Santé (soins et prévention) |  | 1 370 000 |  | 1 370 000 |
 | Autres |  | 561 627 |  | 561 627 |
-| + otal |  | 6 871 627 |  | 6 871 627 |
+| otal |  | 6 871 627 |  | 6 871 627 |
 <!-- /tableau -->
 
 Les crédits d’action sociale -hors titre 2- se composent de cinq postes :

@@ -3999,13 +3999,13 @@ Ces crédits se répartissent ainsi :
 | en M€ | CP |
 | --- | --- |
 | coût de maintenance et de renouvellement du parc automobile | 0,48 |
-| + frais de changement de résidence | 0,21 |
-| + accueil physique et téléphonique | 0,50 |
-| + achat ou location de mobilier | 0,49 |
+| frais de changement de résidence | 0,21 |
+| accueil physique et téléphonique | 0,50 |
+| achat ou location de mobilier | 0,49 |
 | fournitures de bureau et achat de papier | 0,24 |
-| + frais d’affranchissement et de courrier | 0,22 |
-| + acquisition et maintenance de matériels techniques (dont visioconférence, sonorisation, vidéos) | 0,09 |
-| + frais de logistiques et entretien divers | 0,88 |
+| frais d’affranchissement et de courrier | 0,22 |
+| acquisition et maintenance de matériels techniques (dont visioconférence, sonorisation, vidéos) | 0,09 |
+| frais de logistiques et entretien divers | 0,88 |
 | Total | 3,10 |
 <!-- /tableau -->
 

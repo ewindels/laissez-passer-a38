@@ -7528,13 +7528,13 @@ INDICATEUR 1.2 : Nombre d’épreuves d’examens et de concours annulées et re
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | nombre | nd | 1 | 0 | 0 | 2 |
-| + nombre | nd | 12 | 0 | 0 | 97 |
-| + nombre | nd | 0 | 0 | 0 | 0 |
-| + nombre | nd | 0 | 0 | 0 | 0 |
+| nombre | nd | 12 | 0 | 0 | 97 |
+| nombre | nd | 0 | 0 | 0 | 0 |
+| nombre | nd | 0 | 0 | 0 | 0 |
 | nombre | 0 | 2 | 0 | 0 | 3 |
-| + nombre | 0 | 13 245 | 0 | 0 | 17 379 |
-| + nombre | 2 | 1 | 0 | 0 | 2 |
-| + nombre | 1 915 | 25 | 0 | 0 | 1 279 |
+| nombre | 0 | 13 245 | 0 | 0 | 17 379 |
+| nombre | 2 | 1 | 0 | 0 | 2 |
+| nombre | 1 915 | 25 | 0 | 0 | 1 279 |
 <!-- /tableau -->
 
 2006 Cible PAP 2006
@@ -7763,16 +7763,16 @@ INDICATEUR 2.6 : Part des surnombres disciplinaires
 | --- | --- | --- | --- | --- | --- |
 | nombre % |  | 565,97 |  | - |  |
 | + |  | 1,40 |  |  |  |
-| + nombre % |  | 34,69 |  | - |  |
+| nombre % |  | 34,69 |  | - |  |
 | + |  | 0,12 |  |  |  |
 | nombre % |  | 309,13 |  | - |  |
 | + |  | 4,20 |  |  |  |
-| + nombre % |  | 46,02 |  | - |  |
+| nombre % |  | 46,02 |  | - |  |
 | + |  | 0,39 |  |  |  |
 | nombre % nombre % nombre % nombre % nombre % nombre % |  | 502,60 |  | - |  |
 | + |  | 1,70 |  |  |  |
 | nombre % nombre % nombre % nombre % |  |  |  | - |  |
-| + nombre % |  | 109,92 |  | - |  |
+| nombre % |  | 109,92 |  | - |  |
 |  |  | 0,97 |  |  |  |
 | nombre % | 3800 0,99 | 3418 0,89 | <3500 <0,91 | <3500 <0,91 | 3000 |
 <!-- /tableau -->

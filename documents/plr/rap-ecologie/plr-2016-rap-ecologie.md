@@ -13412,17 +13412,17 @@ DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  | AE › LFI | AE › conso | CP › LFI | CP › conso |
 | --- | --- | --- | --- | --- |
-| Amélioration de la qualité sonore : mise à niveau des observatoires pour |  |  |  | 563 727 |
-| + la réalisation des cartes du bruit, diverses études, maintenance du matériel, ondes électromagnétiques | 2 000 000 | 639 258 | 2 000 000 |  |
+| Amélioration de la qualité sonore : mise à niveau des observatoires pour la réalisation des cartes du bruit, diverses études, maintenance du matériel, ondes électromagnétiques |  |  |  | 563 727 |
+| + | 2 000 000 | 639 258 | 2 000 000 |  |
 | Actions et animation de l’inspection des installations classées | 4 061 860 | 4 842 882 | 4 061 860 | 4 188 777 |
-| Prévention des risques chroniques : risques technologiques et |  |  |  | 932 346 |
-| + pollutions | 1 280 000 | 800 203 | 1 280 000 |  |
+| Prévention des risques chroniques : risques technologiques et pollutions |  |  |  | 932 346 |
+| + | 1 280 000 | 800 203 | 1 280 000 |  |
 | Prévention des risques chroniques : Santé environnement | 1 863 873 | 816 506 | 1 863 873 | 666 154 |
-| Prévention des risques technologiques : élaboration des PPRT et |  |  |  | 2 693 274 |
-| + concertation autour des sites à risque – équipements sous pression - | 8 000 000 | 2 156 098 | 6 000 000 |  |
+| Prévention des risques technologiques : élaboration des PPRT et concertation autour des sites à risque – équipements sous pression - |  |  |  | 2 693 274 |
+| + | 8 000 000 | 2 156 098 | 6 000 000 |  |
 | HCTISN |  |  |  |  |
-| Mise en œuvre des nouvelles réglementations sur les produits |  |  |  | 934 904 |
-| + chimiques et impact des produits et déchets | 1 540 000 | 993 910 | 1 540 000 |  |
+| Mise en œuvre des nouvelles réglementations sur les produits chimiques et impact des produits et déchets |  |  |  | 934 904 |
+| + | 1 540 000 | 993 910 | 1 540 000 |  |
 | Haut conseil des biotechnologies : fonctionnement - études |  | 356 250 |  | 424 928 |
 | Contentieux | 3 400 000 | 1 880 983 | 3 400 000 | 1 877 862 |
 | Frais de déplacement - missions |  | 346 912 |  | 349 127 |
@@ -16940,11 +16940,11 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | autres prestations | 19 | 5 | 5 | 663 | 663 |  |  | 687 | 687 |
 | + | 0 | 0 | 0 | 595 | 595 | 0 | 0 | 595 | 595 |
-| + avantages en nature (logement et chauffage) | 9 297 | 2 269 | 2 230 | 332 212 | 332 212 | 0 | 0 | 343 778 | 343 739 |
+| avantages en nature (logement et chauffage) | 9 297 | 2 269 | 2 230 | 332 212 | 332 212 | 0 | 0 | 343 778 | 343 739 |
 | + | 11 473 | 2 493 | 2 798 | 304 366 | 304 366 | 0 | 0 | 318 332 | 318 637 |
 | gestion des actifs | 394 | 96 | 94 | 14 078 | 14 078 | 0 | 0 | 14 568 | 14 566 |
 | + | 0 | 0 | 0 | 11 985 | 11 985 | 0 | 0 | 11 985 | 11 985 |
-| + investissement non ventilable | 0 | 0 | 0 | 0 | 0 | 1 400 | 840 | 1 400 | 840 |
+| investissement non ventilable | 0 | 0 | 0 | 0 | 0 | 1 400 | 840 | 1 400 | 840 |
 | + | 0 | 0 | 0 | 0 | 0 | 996 | 690 | 996 | 690 |
 | prestations de pré-retraite | 2 044 | 499 | 490 | 73 026 | 73 026 | 0 | 0 | 75 569 | 75 560 |
 | + | 0 | 0 | 0 | 71 812 | 71 812 | 0 | 0 | 71 812 | 71 812 |

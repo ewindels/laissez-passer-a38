@@ -771,17 +771,17 @@ Tableau 1 ● Décomposition de la croissance des encaissements du secteur priv�
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (prov) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| effet masse salariale | 3,6 | 2,1 | 1,2 | 1,5 | 1,7 | 2,4 | 3,6 | 3,5 | 3,1 | -5,7 | 8,9 |
-| + effet champ (a) | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,2 | 0,2 | 0,2 | -0,1 | 0,4 |
-| + effet plafond (b) | -0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | -0,2 | -0,1 | 0,0 |
-| + effet décalage (c) | -0,2 | 0,2 | 0,0 | 0,0 | -0,1 | 0,0 | -0,2 | 0,0 | 0,1 | 0,5 | -1,2 |
+| effet masse salariale effet champ (a) effet plafond (b) effet décalage (c) | 3,6 | 2,1 | 1,2 | 1,5 | 1,7 | 2,4 | 3,6 | 3,5 | 3,1 | -5,7 | 8,9 |
+| + | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,2 | 0,2 | 0,2 | -0,1 | 0,4 |
+| + | -0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | -0,2 | -0,1 | 0,0 |
+| + | -0,2 | 0,2 | 0,0 | 0,0 | -0,1 | 0,0 | -0,2 | 0,0 | 0,1 | 0,5 | -1,2 |
 | effet exonérations | 1,3 | 0,5 | 1,0 | 0,1 | -0,1 | 0,1 | 0,1 | -0,1 | 0,2 | -0,6 | -0,2 |
-| + effet mesures nouvelles (d) | 0,2 | 0,3 | 0,6 | 0,5 | -0,2 | -0,8 | -0,7 | -0,4 | -6,5 | -0,7 | -0,9 |
-| + effet transfert recouvrement Unedic | 13,9 | 1,4 |  |  |  |  |  |  |  |  |  |
-| + effet assiette CSG (e) | 0,1 | 0,2 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | -0,2 | 0,0 | -0,2 |
+| effet mesures nouvelles (d) | 0,2 | 0,3 | 0,6 | 0,5 | -0,2 | -0,8 | -0,7 | -0,4 | -6,5 | -0,7 | -0,9 |
+| effet transfert recouvrement Unedic | 13,9 | 1,4 |  |  |  |  |  |  |  |  |  |
+| effet assiette CSG (e) | 0,1 | 0,2 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | -0,2 | 0,0 | -0,2 |
 | effet recouvrabilité | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0,2 | -0,2 | 0,0 | 0,3 | -3,6 | 3,9 |
-| + effet mensualisation |  |  |  |  |  |  |  | 1,6 | -1,5 | 0,0 | 0,0 |
-| + effets divers + défaut de bouclage | -0,1 | -0,2 | 0,9 | -0,1 | -0,4 | -0,3 | 0,2 | 0,0 | -0,2 | 0,2 | 0,1 |
+| effet mensualisation |  |  |  |  |  |  |  | 1,6 | -1,5 | 0,0 | 0,0 |
+| effets divers + défaut de bouclage | -0,1 | -0,2 | 0,9 | -0,1 | -0,4 | -0,3 | 0,2 | 0,0 | -0,2 | 0,2 | 0,1 |
 | Evolution des encaissements en Urssaf du secteur privé (en %) | 18,9 | 4,6 | 3,9 | 2,0 | 1,0 | 1,7 | 3,1 | 4,7 | -4,7 | -10,1 | 10,8 |
 <!-- /tableau -->
 
@@ -1720,13 +1720,13 @@ Tableau 1 ● Endettement financier de la sécurité sociale
 | (en milliards d'euros) | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | dettes financières | -146,8 | -170,1 | -173,9 | -173,4 | -179,9 | -181,6 | -173,1 | -158,5 | -142,6 | -132,5 | -178,8 | -179,2 | -179,8 |  |
-| + dettes Autres | -28,1 | -7,6 | -11,6 | -13,6 | -17,5 | -16,4 | -11,9 | -6,5 | -11,5 | -14,0 | -13,2 | -11,7 | -10,1 |  |
-| + dettes ACOSS | -17,5 | -5,6 | -16,9 | -20,5 | -24,2 | -27,4 | -20,4 | -27,3 | -23,1 | -26,5 | -62,5 | -44,1 | -26,1 |  |
-| + dettes CADES | -101,2 | -156,9 | -145,4 | -139,3 | -138,2 | -137,8 | -140,8 | -124,7 | -108,0 | -92,0 | -103,0 | -123,4 | -143,6 |  |
-| actifs financiers | 50,8 | 58,9 | 57,7 | 55,4 | 58,5 | 60,8 | 55,1 | 55,6 | 55,8 | 57,9 | 68,1 | 63,9 | 57,1 | Réduction de l'endettement financier net |
-| + actifs financiers Autres | 16,9 | 26,0 | 23,9 | 21,5 | 22,6 | 28,0 | 20,6 | 20,7 | 24,0 | 25,6 | 42,8 | 38,5 | 37,0 |  |
-| + actifs financiers FRR | 33,9 | 32,9 | 33,8 | 33,9 | 35,9 | 32,8 | 34,5 | 35,0 | 31,8 | 32,3 | 25,3 | 25,4 | 20,1 |  |
-| + endettement financier net | -96,0 | -111,2 | -116,2 | -118,0 | -121,3 | -120,8 | -118,0 | -102,9 | -86,8 | -74,6 | -110,6 | -115,3 | -122,7 |  |
+| dettes Autres | -28,1 | -7,6 | -11,6 | -13,6 | -17,5 | -16,4 | -11,9 | -6,5 | -11,5 | -14,0 | -13,2 | -11,7 | -10,1 |  |
+| dettes ACOSS | -17,5 | -5,6 | -16,9 | -20,5 | -24,2 | -27,4 | -20,4 | -27,3 | -23,1 | -26,5 | -62,5 | -44,1 | -26,1 |  |
+| dettes CADES | -101,2 | -156,9 | -145,4 | -139,3 | -138,2 | -137,8 | -140,8 | -124,7 | -108,0 | -92,0 | -103,0 | -123,4 | -143,6 |  |
+| actifs financiers actifs financiers Autres actifs financiers FRR | 50,8 | 58,9 | 57,7 | 55,4 | 58,5 | 60,8 | 55,1 | 55,6 | 55,8 | 57,9 | 68,1 | 63,9 | 57,1 | Réduction de l'endettement financier net |
+| + | 16,9 | 26,0 | 23,9 | 21,5 | 22,6 | 28,0 | 20,6 | 20,7 | 24,0 | 25,6 | 42,8 | 38,5 | 37,0 |  |
+| + | 33,9 | 32,9 | 33,8 | 33,9 | 35,9 | 32,8 | 34,5 | 35,0 | 31,8 | 32,3 | 25,3 | 25,4 | 20,1 |  |
+| endettement financier net | -96,0 | -111,2 | -116,2 | -118,0 | -121,3 | -120,8 | -118,0 | -102,9 | -86,8 | -74,6 | -110,6 | -115,3 | -122,7 |  |
 | variation N-1/N | -19,7 | -15,2 | -5,0 | -1,8 | -3,3 | 0,5 | 2,8 | 15,1 | 16,1 | 12,2 | -36,0 | -4,7 | -7,4 |  |
 <!-- /tableau -->
 
@@ -2367,9 +2367,9 @@ Tableau 1 ● Calcul du coût de gestion du recouvrement
 | Charges (en millions d'euros) | charges de gestion courantes (a) | 1 270 | 1 478 | 1 506 |
 | + | produits de gestion courante, hors frais de gestion facturés aux attributaires du recouvrement (b) | 97 | 147 | 184 |
 | + | charges nettes de gestion de la branche (c)=(a)-(b) | 1 173 | 1 331 | 1 322 |
-| + Recettes recouvrées par les URSSAF | produits annuels du recouvrement | 365 525 | 347 692 | 381 841 |
+| Recettes recouvrées par les URSSAF | produits annuels du recouvrement | 365 525 | 347 692 | 381 841 |
 | › | coût pour 100 euros recouvrés | 32,1 | 38,3 | 34,6 |
-| + Recettes recouvrées par les URSSAF/CGSS et par des tiers et centralisées directement par l'URSSAF Caisse nationale | produits annuels du recouvrement | 483 304 | 469 255 | 516 296 |
+| › Recettes recouvrées par les URSSAF/CGSS et par des tiers et centralisées directement par l'URSSAF Caisse nationale | produits annuels du recouvrement | 483 304 | 469 255 | 516 296 |
 | + | coût pour 100 euros recouvrés | 24,3 | 28,4 | 25,6 |
 <!-- /tableau -->
 

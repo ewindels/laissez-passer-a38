@@ -1001,18 +1001,18 @@ Tableau 1 ● Décomposition de la croissance des encaissements du secteur priv�
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 (prov) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| effet masse salariale | 3,6 | 2,1 | 1,2 | 1,5 | 1,7 | 2,4 | 3,6 | 3,5 | 3,1 | -5,7 |
-| + effet champ (a) | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,2 | 0,2 | 0,2 | -0,1 |
-| + effet plafond (b) | -0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | -0,1 | -0,1 |
-| + effet décalage (c) | -0,2 | 0,2 | 0,0 | 0,0 | -0,1 | 0,0 | -0,2 | 0,0 | 0,1 | 0,4 |
+| effet masse salariale effet champ (a) effet plafond (b) effet décalage (c) | 3,6 | 2,1 | 1,2 | 1,5 | 1,7 | 2,4 | 3,6 | 3,5 | 3,1 | -5,7 |
+| + | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,2 | 0,2 | 0,2 | -0,1 |
+| + | -0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | -0,1 | -0,1 |
+| + | -0,2 | 0,2 | 0,0 | 0,0 | -0,1 | 0,0 | -0,2 | 0,0 | 0,1 | 0,4 |
 | effet exonérations | 1,3 | 0,5 | 1,0 | 0,1 | -0,1 | 0,1 | 0,1 | -0,1 | 0,2 | -0,6 |
-| + effet mesures nouvelles | 0,2 | 0,3 | 0,6 | 0,5 | -0,2 | -0,8 | -0,7 | -0,4 | -0,3 | 0,0 |
-| + effet baisse du taux maladie de 6 points |  |  |  |  |  |  |  |  | -6,2 | -0,3 |
-| + effet transfert recouvrement Unedic | 13,9 | 1,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| effet mesures nouvelles | 0,2 | 0,3 | 0,6 | 0,5 | -0,2 | -0,8 | -0,7 | -0,4 | -0,3 | 0,0 |
+| effet baisse du taux maladie de 6 points |  |  |  |  |  |  |  |  | -6,2 | -0,3 |
+| effet transfert recouvrement Unedic | 13,9 | 1,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | effet assiette CSG (d) | 0,1 | 0,2 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | -0,2 | 0,0 |
-| + effet recouvrabilité | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0,2 | -0,2 | 0,0 | 0,3 | -3,6 |
-| + effet mensualisation |  |  |  |  |  |  |  | 1,6 | -1,5 | 0,0 |
-| + effets divers + défaut de bouclage | -0,1 | -0,2 | 0,9 | -0,1 | -0,4 | -0,3 | 0,2 | 0,0 | -0,3 | -0,1 |
+| effet recouvrabilité | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0,2 | -0,2 | 0,0 | 0,3 | -3,6 |
+| effet mensualisation |  |  |  |  |  |  |  | 1,6 | -1,5 | 0,0 |
+| effets divers + défaut de bouclage | -0,1 | -0,2 | 0,9 | -0,1 | -0,4 | -0,3 | 0,2 | 0,0 | -0,3 | -0,1 |
 | Evolution des encaissements en Urssaf du secteur privé (en %) | 18,9 | 4,6 | 3,9 | 2,0 | 1,0 | 1,7 | 3,1 | 4,7 | -4,7 | -10,1 |
 <!-- /tableau -->
 

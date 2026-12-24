@@ -5533,27 +5533,27 @@ Les mouvements d’ ETPT issus des décrets de virement sont retracés dans le t
 | Decret 2023-510 du 27 juin 2023 | Effectifs ETPT |
 | --- | --- |
 | cellule méthode et synthèse en charge de l’immobilier | 0,5 |
-| + création de la mission talents numériques | 1 |
-| + recrutements pour l’agence des communications mobiles opérationnelles de sécurité et de secours | 1,33 |
-| + correction d’imputation budgétaire de certaines dépenses de masse salariale | -3 |
+| création de la mission talents numériques | 1 |
+| recrutements pour l’agence des communications mobiles opérationnelles de sécurité et de secours | 1,33 |
+| correction d’imputation budgétaire de certaines dépenses de masse salariale | -3 |
 | Agence des communications mobiles opérationnelles de sécurité et de secours (ACMOSS) | 4,16 |
 | Service du haut fonctionnaire de défense (SHFD) | 2 |
-| + intégration de France Identité numérique au sein de l’Agence nationale des titres sécurisés (ANTS) | -5 |
-| + masse salariale au profit de la cellule méthode et synthèse de la direction de l’évaluation de la performance, de l’achat, des finances et de l’immobilier | 0,5 |
+| intégration de France Identité numérique au sein de l’Agence nationale des titres sécurisés (ANTS) | -5 |
+| masse salariale au profit de la cellule méthode et synthèse de la direction de l’évaluation de la performance, de l’achat, des finances et de l’immobilier | 0,5 |
 | Comité pour l’histoire préfectorale | 1 |
-| + masse salariale au profit de la cellule méthode et synthèse de la direction de l’évaluation de la performance, de l’achat, des finances et de l’immobilier | 0,5 |
+| masse salariale au profit de la cellule méthode et synthèse de la direction de l’évaluation de la performance, de l’achat, des finances et de l’immobilier | 0,5 |
 | SOUS TOTAL VAGUE 1 | 2,99 |
 | Decret 2023-1060 du 20 Novembre 2023 |  |
 | › Régularisation dépense suite à une erreur d’imputation | 5,25 |
-| + régularisation du coût d’une agent contractuelle pour la période du 06/02/2023 au 31/10/2023 inclus | 0,75 |
-| + emplois de l’Agence des communications mobiles opérationnelles de sécurité et de secours | 3,33 |
-| + retrotransfert des emplois de formateurs internes à temps plein | 0,41 |
+| › régularisation du coût d’une agent contractuelle pour la période du 06/02/2023 au 31/10/2023 inclus | 0,75 |
+| › emplois de l’Agence des communications mobiles opérationnelles de sécurité et de secours | 3,33 |
+| › retrotransfert des emplois de formateurs internes à temps plein | 0,41 |
 | › solidarité ministérielle à destination du programme Vie politique | 0 |
-| + rétro-transfert de la délégation Sécurité Routière pour l’expérimentation Grand Est | 38,2 |
-| + réorganisation de la direction du management de l’administration et de l’encadrement supérieur (DMATES) | 1,25 |
-| + création de l’agence des communications mobiles opérationnelles de sécurité et de secours (ACMOSS) | 4 |
+| › rétro-transfert de la délégation Sécurité Routière pour l’expérimentation Grand Est | 38,2 |
+| › réorganisation de la direction du management de l’administration et de l’encadrement supérieur (DMATES) | 1,25 |
+| › création de l’agence des communications mobiles opérationnelles de sécurité et de secours (ACMOSS) | 4 |
 | › dépenses de personnel correspondant au recrutement d’un haut fonctionnaire à la direction générale de la sécurité intérieure à compter du 1er septembre 2023 | 0,33 |
-| + dépenses de personnel correspondant au recrutement de deux hauts-fonctionnaires à la direction générale de la sécurité intérieure à compter du 1er octobre 2023 | 0 |
+| › dépenses de personnel correspondant au recrutement de deux hauts-fonctionnaires à la direction générale de la sécurité intérieure à compter du 1er octobre 2023 | 0 |
 | SOUS TOTAL VAGUE 2 | 53,52 |
 | TOTAL | 56,51 |
 <!-- /tableau -->
@@ -5808,14 +5808,14 @@ MESURES CATÉGORIELLES
 | Grille des B 2022 |  | B | Personnels administratifs et techniques | 01-2023 | 12 | 1 070 927 | 1 070 927 |
 | Effet extension année pleine : coûts partis diverses mesures interministérielles 2022 |  | Toutes filières | Toutes filières | 01-2023 | 12 | 44 900 | 44 900 |
 | Mesure bas de grille B et C |  | B, C | Toutes filières | 07-2023 | 6 | 259 625 | 519 250 |
-| + réforme de la haute fonction publique cout indiciaire |  | HF | HF | 01-2023 | 12 | 1 870 000 | 1 870 000 |
+| réforme de la haute fonction publique cout indiciaire |  | HF | HF | 01-2023 | 12 | 1 870 000 | 1 870 000 |
 | Réévaluation du référentiel des contractuels |  | A,B,C | Agents contractuels | 01-2023 | 12 | 828 045 | 828 045 |
 | Extinction du corps des C SIC et repyramidage vers B SIC | 8 | B,C | Agents et techniciens des systèmes d'information et de communication | 01-2023 | 12 | 7 009 | 7 009 |
 | Bonification 1 an grille C | 32 | C | Personnels administratifs et techniques | 01-2023 | 12 | 303 124 | 303 124 |
 | Ratios pro-pro des A, B et C des filières techniques et sic et Sécurité routière | 224 | A,B,C | filière systèmes d'information et de communication et technique et SR | 01-2023 | 12 | 306 649 | 306 649 |
 | Mesures indemnitaires |  |  |  |  |  | 1 982 128 | 2 934 463 |
 | RIFSEEP IGA |  | A+ | IGA | 10-2023 | 3 | 163 000 | 652 000 |
-| + surcout NPRM |  | gendarmes | gendarmes | 10-2023 | 3 | 128 945 | 515 780 |
+| surcout NPRM |  | gendarmes | gendarmes | 10-2023 | 3 | 128 945 | 515 780 |
 | Convergence indemnitaire Administrateur d'Etat |  | A | Administrateur d'Etat | 01-2023 | 12 | 1 291 727 | 1 291 727 |
 | Filière sécurité routière |  | Personnels techniques | Personnels techniques | 01-2023 | 12 | 199 800 | 199 800 |
 | Montant pivot IFSE sortant INSP | 3 | A+ | Hauts-fonctionnaires | 10-2023 | 3 | 25 500 | 102 000 |

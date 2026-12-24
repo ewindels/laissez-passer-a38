@@ -761,14 +761,14 @@ Principales causes de décès en 2008
 | --- | --- | --- | --- | --- | --- | --- |
 | Tumeurs | 158 261 | 29,7 | 92 412 | 34,0 | 65 849 | 25,2 |
 | dont : cancer du larynx, de la trachée, des bronches et du poumon | 30 215 | 5,7 | 23 247 | 8,6 | 6 968 | 2,7 |
-| + cancer du colon, du rectum et de l'anus | 16 946 | 3,2 | 8 922 | 3,3 | 8 024 | 3,1 |
-| + cancer du sein | 11 827 | 2,2 | 193 | 0,1 | 11 634 | 4,5 |
+| cancer du colon, du rectum et de l'anus | 16 946 | 3,2 | 8 922 | 3,3 | 8 024 | 3,1 |
+| cancer du sein | 11 827 | 2,2 | 193 | 0,1 | 11 634 | 4,5 |
 | Maladies de l'appareil circulatoire | 146 663 | 27,5 | 68 278 | 25,1 | 78 385 | 30,1 |
 | dont : cardiopathies ischémiques | 37 744 | 7,1 | 21 525 | 7,9 | 16 219 | 6,2 |
-| + maladies cérébro-vasculaires | 32 277 | 6,1 | 13 497 | 5,0 | 18 780 | 7,2 |
+| maladies cérébro-vasculaires | 32 277 | 6,1 | 13 497 | 5,0 | 18 780 | 7,2 |
 | Morts violentes (Causes externes) | 37 038 | 7,0 | 22 406 | 8,2 | 14 632 | 5,6 |
 | dont : accidents de transport | 4 373 | 0,8 | 3 353 | 1,2 | 1 020 | 0,4 |
-| + suicides | 10 347 | 1,9 | 7 615 | 2,8 | 2 732 | 1,0 |
+| suicides | 10 347 | 1,9 | 7 615 | 2,8 | 2 732 | 1,0 |
 | Maladies de l’appareil respiratoire | 32 676 | 6,1 | 17 190 | 6,3 | 15 486 | 5,9 |
 | Maladies de l’appareil digestif | 23 544 | 4,4 | 12 707 | 4,7 | 10 837 | 4,2 |
 | Maladies endocriniennes | 19 462 | 3,7 | 8 569 | 3,2 | 10 893 | 4,2 |

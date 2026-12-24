@@ -429,8 +429,8 @@ Indicateur 1.1 : Part des concours publics à l'agriculture au sein de l'excéde
 | + | 575 250 295 | 575 250 295 |  | 575 250 295 | 571 180 877 |
 | › Autres dépenses (Hors titre 2) | 157 003 770 | 140 003 770 |  | 140 003 770 | 76 049 779 |
 | + | 92 939 302 | 75 939 302 |  | 75 939 302 | 90 589 908 |
-| 381 – Allègements du coût du travail en agriculture | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
-| + (TODE-AG) | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
+| 381 – Allègements du coût du travail en agriculture (TODE-AG) | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
+| + | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
 | › Autres dépenses (Hors titre 2) | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
 | + | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
 <!-- /tableau -->

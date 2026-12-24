@@ -2185,11 +2185,11 @@ INDICATEUR 2.1 : Volumes financiers relatifs consacrés à la péréquation vert
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2019 réalisation | 2020 réalisation | 2021 prévision PAP 2021 | 2021 prévision actualisée | 2021 réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Péréquation verticale |  |  |  |  |  |  |  |  |
-| communale (en % de la |  |  |  | 34,09 |  |  |  |  |
-| + somme de la DGF des communes et des EPCI) | % | so | Progression |  | 35,24 | 36,4 | 36,4 | 36,38 |
+| communale (en % de la somme de la DGF des communes et des EPCI) | % |  |  | 34,09 |  |  |  |  |
+| + |  | so | Progression |  | 35,24 | 36,4 | 36,4 | 36,38 |
 | Péréquation verticale |  |  |  |  |  |  |  |  |
-| départementale (en % de |  |  |  |  | 17,79 |  |  |  |
-| + la somme de la DGF des communes et des EPCI) | % | so | Progression | 17,47 |  | 18,1 | 18,1 | 18,1 |
+| départementale (en % de la somme de la DGF des communes et des EPCI) | % |  |  |  | 17,79 |  |  |  |
+| + |  | so | Progression | 17,47 |  | 18,1 | 18,1 | 18,1 |
 | Péréquation verticale régionale (en % de la somme de la DGF des régions) | % | so | Indicateur supprimé en 2021 | so | so | so | so | so |
 <!-- /tableau -->
 
@@ -2230,11 +2230,11 @@ INDICATEUR 2.3 : Volumes financiers relatifs consacrés à la péréquation hori
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2019 réalisation | 2020 réalisation | 2021 prévision PAP 2021 | 2021 prévision actualisée | 2021 réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Péréquation horizontale |  |  |  |  |  |  |  |  |
-| communale (en % de la |  |  |  | 1,81 |  |  |  |  |
-| + somme des potentiels financiers agrégés) | % | so | Diminution |  | 1,79 | 1,76 | 1,77 | 1,77 |
+| communale (en % de la somme des potentiels financiers agrégés) | % |  |  | 1,81 |  |  |  |  |
+| + |  | so | Diminution |  | 1,79 | 1,76 | 1,77 | 1,77 |
 | Péréquation horizontale |  |  |  |  |  |  |  |  |
-| départementale (en % de |  |  | Diminution en 2021 |  | 4,49 |  |  |  |
-| + la somme des potentiels financiers) | % | so |  | 4,04 |  | 3,9 | 3,91 | 3,91 |
+| départementale (en % de la somme des potentiels financiers) | % |  | Diminution en 2021 |  | 4,49 |  |  |  |
+| + |  | so |  | 4,04 |  | 3,9 | 3,91 | 3,91 |
 | Péréquation horizontale régionale (en % de la somme des produits post taxe professionnelle des régions) | % | so | so en 2022 | 2,37 | 1,73 | 5 | 0,4 | 0,32 |
 <!-- /tableau -->
 
@@ -2289,10 +2289,10 @@ INDICATEUR 3.1 : Niveau du CIF (communautés d’agglomération, communautés de
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2019 réalisation | 2020 réalisation | 2021 prévision PAP 2021 | 2021 prévision actualisée | 2021 réalisation | 202 cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Communautés |  |  | Augmen-tation | 0,36 |  |  |  |  |  |
-| + d’agglomération | % | so |  |  | 0,37 | 0,38 | 0,38 | 0,38 | so |
-| Communautés de |  |  | Augmen-tation |  | 0,38 |  |  |  |  |
-| + communes à FPU | % | so |  | 0,37 |  | 0,39 | 0,39 | 0,39 | so |
+| Communautés d’agglomération | % |  | Augmen-tation | 0,36 |  |  |  |  |  |
+| + |  | so |  |  | 0,37 | 0,38 | 0,38 | 0,38 | so |
+| Communautés de communes à FPU | % |  | Augmen-tation |  | 0,38 |  |  |  |  |
+| + |  | so |  | 0,37 |  | 0,39 | 0,39 | 0,39 | so |
 | Communautés de communes à fiscalité additionnelle | % | so | Augmen-tation | 0,35 | 0,35 | 0,37 | 0,35 | 0,35 | so |
 | Communautés urbaines et métropoles | % | so | Augmen-tation | 0,46 | 0,465 | 0,47 | 0,465 | 0,465 |  |
 <!-- /tableau -->
@@ -2316,8 +2316,8 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 | (en millions d’euros en AE et en CP) | LFI 2021 | Crédits ouverts 2021 | Exécution 2021 | Éléments d’explication sur l’exécution des concours financiers |
 | --- | --- | --- | --- | --- |
 | Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement (DGF) | 26 758 | 26 758 | 26 756 | Exécution quasi-conforme à la prévision |
-| Prélèvement sur les recettes de l'État au titre de la |  |  | 6 | Diminution du nombre d’instituteurs en activité plus rapide que prévue |
-| + dotation spéciale pour le logement des instituteurs | 7 | 7 |  |  |
+| Prélèvement sur les recettes de l'État au titre de la dotation spéciale pour le logement des instituteurs |  |  | 6 | Diminution du nombre d’instituteurs en activité plus rapide que prévue |
+| + | 7 | 7 |  |  |
 | (DSI) |  |  |  |  |
 | Dotation de compensation des pertes de base de la |  |  |  | Dispositif par essence difficile à évaluer car lié au |
 | taxe professionnelle et de redevance des mines des communes et de leurs groupements | 50 | 50 | 31 | nombre de fermetures de sociétés et aux évolutions géographiques ou fiscales des structures d’entreprises. Le montant en LFI constitue un plafond. |
@@ -2327,8 +2327,8 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 | compensation d'exonérations relatives à la fiscalité locale | 540 | 563 | 573 | cotisation foncière des entreprises au profit des entreprises disposant d’un chiffre d’affaires inférieur à 5 000 €. |
 | Dotation pour transferts de compensations d'exonérations de fiscalité directe locale (Dot²) | 413 | 413 | 434 | Application du mécanisme des variables d'ajustement |
 | Dotation élu local (DEL) | 101 | 101 | 101 | Exécution conforme à la prévision |
-| Prélèvement sur les recettes de l'État au profit de la |  |  | 38 | Sous-exécution du fait de la baisse de la TICPE encaissée sur le territoire |
-| + collectivité territoriale de Corse et des départements de Corse (PSR Corse) | 63 | 63 |  |  |
+| Prélèvement sur les recettes de l'État au profit de la collectivité territoriale de Corse et des départements de Corse (PSR Corse) |  |  | 38 | Sous-exécution du fait de la baisse de la TICPE encaissée sur le territoire |
+| + | 63 | 63 |  |  |
 | Fonds de mobilisation départementale pour l'insertion (FMDI) | 466 | 466 | 466 | Exécution conforme à la prévision |
 | Dotation départementale d'équipement des collèges (DDEC) | 326 | 326 | 325 | Exécution conforme à la prévision |
 | Dotation régionale d'équipement scolaire (DRES) | 661 | 661 | 661 | Exécution conforme à la prévision |
@@ -2349,25 +2349,25 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 | PSR de soutien exceptionnel de l’État au profit de la collectivité de Corse confrontée à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire | 0 | 0 | 0 | Absence d'exécution |
 | PSR de soutien exceptionnel de l’État au profit de St-Pierre-et-Miquelon, Saint-Martin, Saint-Barthélemy et |  |  |  | Dispositif ouvert en LFR3 et revu en LFR4, exécuté en |
 | Wallis-et-Futuna confrontées à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire | 0 | 0 | 0 | fonction des pertes de recettes des collectivités finalement constatées |
-| PSR de compensation de la réduction de 50 % des |  |  | 3 520 | Dispositif instauré en 2021 en vue de compenser la réforme des impôts de production. |
-| + valeurs locatives de TFPB et de CFE des locaux industriels | 3 290 | 3 290 |  |  |
+| PSR de compensation de la réduction de 50 % des valeurs locatives de TFPB et de CFE des locaux industriels |  |  | 3 520 | Dispositif instauré en 2021 en vue de compenser la réforme des impôts de production. |
+| + | 3 290 | 3 290 |  |  |
 | PSR de compensation des communes contributrices au FNGIR subissant une perte de base de CFE | 1 | 1 | 1 | Exécution conforme à la prévision. |
 | PSR exceptionnel de compensation du FNPDMTO | 60 | 60 | 0 | Absence d'exécution |
 | Prélèvement exceptionnel sur les recettes de l’État |  |  |  |  |
-| au profit des collectivités territoriales et des |  |  | 1 | Sous-exécution par rapport au niveau des pertes anticipé. |
-| + groupements de communes qui procèdent à l’abandon ou à la renonciation définitive de loyers | 10 | 10 |  |  |
+| au profit des collectivités territoriales et des groupements de communes qui procèdent à l’abandon ou à la renonciation définitive de loyers |  |  | 1 | Sous-exécution par rapport au niveau des pertes anticipé. |
+| + | 10 | 10 |  |  |
 | Dotation équipement des territoires ruraux (DETR) | 888 | 888 | 853 | Niveaux de consommation liés aux projets d’investissement locaux |
-| Dotation de soutien à l'investissement des |  |  | 497 | Niveaux de consommation liés aux projets d’investissement locaux |
-| + communes et de leurs groupements | 526 | 526 |  |  |
+| Dotation de soutien à l'investissement des communes et de leurs groupements |  |  | 497 | Niveaux de consommation liés aux projets d’investissement locaux |
+| + | 526 | 526 |  |  |
 | Dotation pour les titres sécurisés | 46 | 46 | 40 | Exécution quasi-conforme à la prévision |
 | Dotation régisseurs police municipale | 1 | 1 | 0 | Exécution quasi-conforme à la prévision |
 | Dotation d’insularité | 4 | 4 | 4 | Exécution conforme à la prévision |
 | Dotation Biodiversité (ancienne dotation Natura 2000) | 10 | 10 | 10 | Exécution conforme à la prévision |
 | Dotation protection fonctionnelle | 3 | 3 | 3 | Exécution conforme à la prévision |
-| Dotation politique de la ville (anciennement dotation |  |  | 122 | Niveaux de consommation liés aux projets d’investissement locaux |
-| + de développement urbain) | 129 | 129 |  |  |
-| Dotation de soutien à l'investissement des |  |  | 127 | Niveaux de consommation liés aux projets d’investissement locaux |
-| + départements | 161 | 161 |  |  |
+| Dotation politique de la ville (anciennement dotation de développement urbain) |  |  | 122 | Niveaux de consommation liés aux projets d’investissement locaux |
+| + | 129 | 129 |  |  |
+| Dotation de soutien à l'investissement des départements |  |  | 127 | Niveaux de consommation liés aux projets d’investissement locaux |
+| + | 161 | 161 |  |  |
 | Dotations de décentralisation | 1 550 | 1 550 | 1 562 | Exécution conforme à la prévision |
 | Fonds de stabilisation des départements | 0 | 115 | 200 | Exécution conforme à l'accord conclu avec l'Association des départements de France (85 M€ de reports 2021) |
 | Concours exceptionnels pour l’achat de masques | 0 | 87 | 99 | Exécution supérieure aux niveaux prévus du fait de la réponse forte des collectivités à la crise. |
@@ -2379,8 +2379,8 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 | Dotation de solidarité en faveur de l'équipement des collectivités territoriales et de leurs groupements |  |  |  | Exécution supérieure au niveau des crédits ouverts en |
 | touchés par des événements climatiques ou géologiques | 30 | 35 | 39 | LFI du fait de la compensation au titre de la tempête "Alex" ayant sinistré les Alpes-Maritimes en 2020. |
 | Fonds de reconstruction exceptionnel tempête Alex | 0 | 11 | 0 | Consommation des crédits du fonds de reconstruction à compter de 2022. |
-| Travaux divers d'intérêt local - réserve exécutive et |  |  | 11 | Niveaux de consommation liés aux projets d’investissement locaux |
-| + parlementaire | 8 | 8 |  |  |
+| Travaux divers d'intérêt local - réserve exécutive et parlementaire |  |  | 11 | Niveaux de consommation liés aux projets d’investissement locaux |
+| + | 8 | 8 |  |  |
 | Dotations Outre-mer | 145 | 145 | 143 | Exécution quasi-conforme à la prévision |
 | Fonds départements | 0 | 0 | 0 |  |
 | TOTAL Mission Relations avec les collectivités territoriales (hors crédits DGCL) | 3 919 | 4 136 | 4 188 |  |

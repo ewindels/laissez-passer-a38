@@ -4089,14 +4089,14 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 101 Formation initiale et continue du | 3 182 04 | 3 182 04 | 223 345 | 224 245 |  |  | 68 955 | 66 332 | 3 474 34 | 3 472 61 |
-| + baccalauréat à la licence | 2 | 2 |  |  |  |  |  |  | 2 | 9 |
-| 102 Formation initiale et continue de niveau | 1 522 12 | 1 522 12 | 173 057 | 172 504 |  |  | 38 533 | 35 385 | 1 733 71 | 1 730 00 |
-| + master | 0 | 0 |  |  |  |  |  |  | 0 | 9 |
+| 101 Formation initiale et continue du baccalauréat à la licence | 3 182 04 | 3 182 04 | 223 345 | 224 245 |  |  | 68 955 | 66 332 | 3 474 34 | 3 472 61 |
+| + | 2 | 2 |  |  |  |  |  |  | 2 | 9 |
+| 102 Formation initiale et continue de niveau master | 1 522 12 | 1 522 12 | 173 057 | 172 504 |  |  | 38 533 | 35 385 | 1 733 71 | 1 730 00 |
+| + | 0 | 0 |  |  |  |  |  |  | 0 | 9 |
 | 103 Formation initiale et continue de niveau doctorat | 188 449 | 188 449 | 28 440 | 27 829 |  |  | 4 836 | 4 430 | 221 725 | 220 708 |
 | 105 Bibliothèques et documentation | 249 436 | 249 436 | 127 279 | 121 973 |  |  | 10 288 | 8 321 | 387 003 | 379 730 |
-| 106 Recherche universitaire en sciences de | 951 276 | 951 276 | 178 272 | 174 562 |  |  | 102 548 | 87 384 | 1 232 09 | 1 213 22 |
-| + la vie, biotechnologies et santé |  |  |  |  |  |  |  |  | 6 | 2 |
+| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | 951 276 | 951 276 | 178 272 | 174 562 |  |  | 102 548 | 87 384 | 1 232 09 | 1 213 22 |
+| + |  |  |  |  |  |  |  |  | 6 | 2 |
 | 107 Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | 388 680 | 388 680 | 58 438 | 57 171 |  |  | 23 891 | 21 177 | 471 009 | 467 028 |
 | 108 Recherche universitaire en physique, chimie et sciences pour l'ingénieur | 500 835 | 500 835 | 89 224 | 85 483 |  |  | 81 276 | 61 025 | 671 335 | 647 343 |
 | 109 Recherche universitaire en physique nucléaire et des hautes énergies | 22 723 | 22 723 | 1 356 | 1 302 |  |  | 1 254 | 1 357 | 25 333 | 25 382 |
@@ -4105,8 +4105,8 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | 112 Recherche universitaire interdisciplinaire et transversale | 216 286 | 216 286 | 111 606 | 92 572 |  |  | 47 640 | 38 643 | 375 532 | 347 501 |
 | 113 Diffusion des savoirs et musées | 26 697 | 26 697 | 15 526 | 15 281 |  |  | 4 914 | 3 876 | 47 137 | 45 854 |
 | 114 Immobilier | 293 499 | 293 499 | 566 899 | 560 546 |  |  | 869 775 | 622 217 | 1 730 17 1 476 26 3 2 |  |
-| 115 Pilotage et animation du programme de | 1 832 47 | 1 832 47 | 539 578 | 511 161 |  |  | 169 123 | 145 434 | 2 541 17 | 2 489 07 |
-| + l'établissement | 7 | 7 |  |  |  |  |  |  | 8 | 2 |
+| 115 Pilotage et animation du programme de l'établissement | 1 832 47 | 1 832 47 | 539 578 | 511 161 |  |  | 169 123 | 145 434 | 2 541 17 | 2 489 07 |
+| + | 7 | 7 |  |  |  |  |  |  | 8 | 2 |
 | 201 Aides directes | 9 820 | 9 820 | 24 071 | 23 730 |  |  | 78 | 70 | 33 969 | 33 620 |
 | 202 Aides indirectes | 16 748 | 16 748 | 10 672 | 10 637 |  |  | 420 | 422 | 27 840 | 27 807 |
 | 203 Santé des étudiants et activités associatives, culturelles et sportives | 73 461 | 73 461 | 29 395 | 29 496 |  |  | 2 451 | 2 460 | 105 307 | 105 417 |
@@ -16596,10 +16596,10 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 | ACT | Engagements › RàP à f in 2015 | Engagements › Eng 2016 | Engagements › Eng 2017 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › 2019 | Paiements › >2019 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rechercheduale | - |  |  | - | - | - | - | - | - |
-| en sciences du |  | 7,63 |  | 7,63 | - | - | - | - | 7,63 |
-| + vivant |  |  | 7,78 | - | 7,78 | - | - | - | 7,78 |
-| › Tt l | - | 7,63 | 7,78 | 7,63 | 7,78 | - | - | - | 15,41 |
-| + oa | Somme Eng. |  | 15,41 | Somme des paiements |  |  |  |  | 15,41 |
+| en sciences du vivant |  | 7,63 |  | 7,63 | - | - | - | - | 7,63 |
+| + |  |  | 7,78 | - | 7,78 | - | - | - | 7,78 |
+| › Tt l oa | -Somme Eng. | 7,63 | 7,78 | 7,63 | 7,78 | - | - | - | 15,41 |
+| + |  |  | 15,41 | Somme des paiements |  |  |  |  | 15,41 |
 <!-- /tableau -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -16678,9 +16678,9 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recherchedualeensciences | - |  |  | - | - | - | - | - | - |
 | et techniques de l'inf ormation |  | 6,30 |  | 6,30 | - | - | - | - | 6,30 |
-| + et de la communication |  |  | 6,35 | - | 6,35 | - | - | - | 6,35 |
-| › Tt l | - | 6,30 | 6,35 | 6,30 | 6,35 | - | - | - | 12,65 |
-| + oa | Somme Eng. |  | 12,65 | Somme des paiements |  |  |  |  | 12,65 |
+| et de la communication |  |  | 6,35 | - | 6,35 | - | - | - | 6,35 |
+| › Tt l oa | -Somme Eng. | 6,30 | 6,35 | 6,30 | 6,35 | - | - | - | 12,65 |
+| + |  |  | 12,65 | Somme des paiements |  |  |  |  | 12,65 |
 <!-- /tableau -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -16764,9 +16764,9 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rechercheduale | - |  |  | - | - | - | - | - | - |
 | dans le domaine |  | 152,76 |  | 152,76 | - | - | - | - | 152,76 |
-| + aérospatial |  |  | 152,76 | - | 152,76 | - | - | - | 152,76 |
-| › Tt l | - | 152,76 | 152,76 | 152,76 | 152,76 | - | - | - | 305,51 |
-| + oa | Somme Eng. |  | 305,51 | Somme des paiements |  |  |  |  | 305,51 |
+| aérospatial |  |  | 152,76 | - | 152,76 | - | - | - | 152,76 |
+| › Tt l oa | -Somme Eng. | 152,76 | 152,76 | 152,76 | 152,76 | - | - | - | 305,51 |
+| + |  |  | 305,51 | Somme des paiements |  |  |  |  | 305,51 |
 <!-- /tableau -->
 
 <!-- p. 479 -->
@@ -16848,9 +16848,9 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autresrechercheset | - |  |  | - | - | - | - | - | - |
 | développements technologiques |  | 13,69 |  | 13,69 | - | - | - | - | 13,69 |
-| + duaux |  |  | 13,19 | - | 13,19 | - | - | - | 13,19 |
-| › Tt l | - | 13,69 | 13,19 | 13,69 | 13,19 | - | - | - | 26,88 |
-| + oa | Somme Eng. |  | 26,88 | Somme des paiements |  |  |  |  | 26,88 |
+| duaux |  |  | 13,19 | - | 13,19 | - | - | - | 13,19 |
+| › Tt l oa | -Somme Eng. | 13,69 | 13,19 | 13,69 | 13,19 | - | - | - | 26,88 |
+| + |  |  | 26,88 | Somme des paiements |  |  |  |  | 26,88 |
 <!-- /tableau -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

@@ -3314,14 +3314,14 @@ Dettes inscrites au bilan (en milliers d'euros)
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
 | Dettes de 1 à 5 ans |  | 1 686 |  |  |  |
-| + cautions diverses |  | 105 | Comptes 165 et suivants : dépôts et cautionnements reçus |  |  |
-| + caution MDE |  | 215 | Comptes 165 et suivants : dépôts et cautionnements reçus |  |  |
-| + cautions immobilières |  | 210 | Comptes 165 et suivants : dépôts et cautionnements reçus |  |  |
+| cautions diverses |  | 105 | Comptes 165 et suivants : dépôts et cautionnements reçus |  |  |
+| caution MDE |  | 215 | Comptes 165 et suivants : dépôts et cautionnements reçus |  |  |
+| cautions immobilières |  | 210 | Comptes 165 et suivants : dépôts et cautionnements reçus |  |  |
 | intérêts courus sur emprunts |  | 5 | Comptes 168 et suivants : autres emprunts et dettes assimilées |  |  |
-| + dépôts |  | 5 | Comptes 165 et suivants : dépôts et cautionnements reçus |  |  |
-| + emprunts |  | 1 146 | Comptes 164 et suivants : emprunts auprès des établissements de crédit |  |  |
+| dépôts |  | 5 | Comptes 165 et suivants : dépôts et cautionnements reçus |  |  |
+| emprunts |  | 1 146 | Comptes 164 et suivants : emprunts auprès des établissements de crédit |  |  |
 | Dettes à plus de 5 ans |  | 1 075 |  |  |  |
-| + emprunts |  | 1 075 | Comptes 164 et suivants : emprunts auprès des établissements de crédit |  |  |
+| emprunts |  | 1 075 | Comptes 164 et suivants : emprunts auprès des établissements de crédit |  |  |
 | Total |  | 2 761 |  |  |  |
 <!-- /tableau -->
 

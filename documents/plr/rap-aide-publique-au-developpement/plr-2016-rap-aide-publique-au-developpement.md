@@ -634,11 +634,11 @@ La part des ressources subventionnées consacrées aux pays les moins avancés (
 | Institution | Année | Afrique subsaharienne (ASS) | Pays les moins avancés (PMA) |
 | --- | --- | --- | --- |
 | Association internationale de développement | 2016 | 60 % | 62 % |
-| + (Banque Mondiale) | 2015 | 56 % | 54 % |
+| (Banque Mondiale) | 2015 | 56 % | 54 % |
 | Fonds africain de développement | 2016 | 100 % | 84 % |
-| + (Banque africaine de développement) | 2015 | 100 % | 83 % |
-| Fonds asiatique de développement | 2016 | - | 46 % |
-| + (Banque asiatique de développement) | 2015 | - | 56 % |
+| (Banque africaine de développement) | 2015 | 100 % | 83 % |
+| Fonds asiatique de développement (Banque asiatique de développement) | 2016 | - | 46 % |
+| + | 2015 | - | 56 % |
 | + | 2016 | 56 % | 57 % |
 | Fonds international de développement agricole |  |  |  |
 |  | 2015 | 54 % | 53 % |

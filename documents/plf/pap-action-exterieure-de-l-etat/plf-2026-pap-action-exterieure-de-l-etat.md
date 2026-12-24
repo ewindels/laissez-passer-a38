@@ -1892,16 +1892,16 @@ Cette sous-action présente les efforts consentis par la France pour maintenir l
 | OIAC | Organisation pour l’interdiction des armes chimiques | 4 148 579 |
 | OTICE-EUR | Commission préparatoire de l’Organisation pour le Traité d’interdiction complète des essais nucléaires | 2 771 660 |
 | Autres contributions |  | 3 141 577 |
-| + (A) Contributions en euros aux organisations des Nations unies |  | 28 263 903 |
+| (A) Contributions en euros aux organisations des Nations unies |  | 28 263 903 |
 | OTAN | Organisation du Traité de l’Atlantique Nord | 50 650 000 |
 | OSCE | Organisation pour la sécurité et la coopération en Europe | 19 306 753 |
 | Autres contributions |  | 1 074 221 |
-| + (B) Contributions en euros aux organisations hors Nations unies |  | 71 030 974 |
+| (B) Contributions en euros aux organisations hors Nations unies |  | 71 030 974 |
 | OTICE-USD | Organisation Traité d’Interdiction Complète des Essais nucléaires | 3 383 007 |
 | AIEA-USD | Agence internationale de l’énergie atomique | 2 034 106 |
 | UNIDIR | Institut des Nations unies pour la recherche sur le désarmement | 169 811 |
 | Autres contributions |  | 395 233 |
-| + (C) Contribution en dollars aux organisations des Nations unies, en équivalent euros |  | 5 982 157 |
+| (C) Contribution en dollars aux organisations des Nations unies, en équivalent euros |  | 5 982 157 |
 | Total contributions internationales pour la paix et sécurité internationale |  | 105 277 034 |
 <!-- /tableau -->
 
@@ -1921,7 +1921,7 @@ La promotion du multilatéralisme présente les autres contributions versées, n
 | PNUE | Programme des Nations unies pour l’environnement | 2 414 311 |
 | CCNUCC | Convention contre le changement climatique | 1 788 825 |
 | Autres contributions |  | 1 214 376 |
-| + (A) Contributions en euros aux organisations des Nations unies |  | 36 490 802 |
+| (A) Contributions en euros aux organisations des Nations unies |  | 36 490 802 |
 | ONU | Organisation des Nations unies | 116 690 443 |
 | OMS | Organisation mondiale de la santé | 11 408 954 |
 | OAA-USD | Organisation des Nations unies pour l’alimentation et l’agriculture | 10 705 660 |
@@ -1938,8 +1938,8 @@ La promotion du multilatéralisme présente les autres contributions versées, n
 | IMA | Institut du monde arabe | 12 354 000 |
 | CICR | Comité international de la Croix rouge | 7 500 000 |
 | CPS | Communauté du Pacifique | 2 400 000 |
-| Autres contributions, |  | 2 189 673 |
-| + (B) Contributions en euros aux organisations hors Nations unies |  | 48 346 565 |
+| Autres contributions, (B) Contributions en euros aux organisations hors Nations unies |  | 2 189 673 |
+| + |  | 48 346 565 |
 | • Contributions en dollars aux organisations hors Nations unies, en équivalent euros |  | 162 767 |
 | • Contributions en autres devises aux organisations hors Nations unies, en équivalent euros |  | 1 137 700 |
 | Total contributions internationales pour la promotion du multilatéralisme |  | 292 205 623 |

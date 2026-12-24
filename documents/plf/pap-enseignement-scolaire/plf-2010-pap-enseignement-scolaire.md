@@ -989,12 +989,12 @@ Champ : Enseignement public, France métropolitaine + DOM Source des données : 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | - | 82,9 (± 3.2)* | 88 | 83 | 85 | 87 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | - | 82,3 (± 4.2)* | - | 82 | 84 | 85 |
-| + compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % | - | 84,7 (± 3.3)* | 91 | 85 | 87 | 89 |
-| + compétence 4 : "B2i école" | % | - | 83,9 (± 8,0)* | - | 84 | 86 | 88 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | - | 82,3 (± 4.2)* | - | 82 | 84 | 85 |
+| compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % | - | 84,7 (± 3.3)* | 91 | 85 | 87 | 89 |
+| compétence 4 : "B2i école" | % | - | 83,9 (± 8,0)* | - | 84 | 86 | 88 |
 | compétence 5 : "culture humaniste" | % | - | 75,4 (± 4.7)* | - | 75 | 77 | 79 |
-| + compétence 6 : "compétences sociales et civiques" | % | - | 90,5 (± 3.2)* | - | 90 | 92 | 94 |
-| + compétence 7 : "autonomie et initiative" | % | - | 88,5 (± 3.4)* | - | 88 | 89 | 91 |
+| compétence 6 : "compétences sociales et civiques" | % | - | 90,5 (± 3.2)* | - | 90 | 92 | 94 |
+| compétence 7 : "autonomie et initiative" | % | - | 88,5 (± 3.4)* | - | 88 | 89 | 91 |
 | le socle commun | % | - |  | - |  |  | - |
 <!-- /tableau -->
 
@@ -3291,12 +3291,12 @@ Source : MEN-DEPP Champ : Enseignement public, France métro + DOM. Cet indicate
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | la compétence 1 : "maîtrise de la langue française" | % | - | 84,5 (± 2,6)* | 84 | 84 | 85 | 86 |
-| + la compétence 2 : "pratique d’une langue vivante étrangère" (niveau A2) | % | - | 88 | - | 89 | 90 | 90 |
-| + la compétence 3 : "mathématiques et culture scientifique" | % | - | 78,5 (± 3,2)* | 92 | 78 | 81 | 82 |
-| + la compétence 4: "B2i collège" | % | - | 94,9 | - | 95 | 96 | 97 |
+| la compétence 2 : "pratique d’une langue vivante étrangère" (niveau A2) | % | - | 88 | - | 89 | 90 | 90 |
+| la compétence 3 : "mathématiques et culture scientifique" | % | - | 78,5 (± 3,2)* | 92 | 78 | 81 | 82 |
+| la compétence 4: "B2i collège" | % | - | 94,9 | - | 95 | 96 | 97 |
 | la compétence 5 : "culture humaniste" | % | - | 75,1 (± 3,7)* | - | 75 | 76 | 78 |
-| + la compétence 6 : "compétences sociales et civiques" | % | - | 87,4 (± 2,3)* | - | 87 | 88 | 89 |
-| + la compétence 7 : "autonomie et initiative" | % | - | 82,9 (± 2,8)* | - | 83 | 84 | 86 |
+| la compétence 6 : "compétences sociales et civiques" | % | - | 87,4 (± 2,3)* | - | 87 | 88 | 89 |
+| la compétence 7 : "autonomie et initiative" | % | - | 82,9 (± 2,8)* | - | 83 | 84 | 86 |
 | le socle commun | % | - |  | - |  |  | - |
 <!-- /tableau -->
 
@@ -7121,12 +7121,12 @@ Source : MEN - DEPP Champ : Privé sous contrat, France métropolitaine et DOM M
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | - | 82,9 (± 3,2)* | 88 | 83 | 85 | 87 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | - | 82,3 (± 4,2)* | - | 82 | 84 | 85 |
-| + compétence 3 : "mathématiques et culture scientifique" | % |  | 84,7 (± 3,3)* | 91 | 85 | 87 | 89 |
-| + compétence 4 : "B2i école" | % | - | 83,9 (± 8,0)* | - | 84 | 86 | 88 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | - | 82,3 (± 4,2)* | - | 82 | 84 | 85 |
+| compétence 3 : "mathématiques et culture scientifique" | % |  | 84,7 (± 3,3)* | 91 | 85 | 87 | 89 |
+| compétence 4 : "B2i école" | % | - | 83,9 (± 8,0)* | - | 84 | 86 | 88 |
 | compétence 5 : "culture humaniste" | % | - | 75,4 (± 4,7)* | - | 75 | 77 | 79 |
-| + compétence 6 : "compétences sociales et civiques" | % | - | 90,5 (± 3,2)* | - | 90 | 92 | 94 |
-| + compétence 7 : "autonomie et initiative" | % | - | 88,5 (± 3,4)* | - | 88 | 89 | 91 |
+| compétence 6 : "compétences sociales et civiques" | % | - | 90,5 (± 3,2)* | - | 90 | 92 | 94 |
+| compétence 7 : "autonomie et initiative" | % | - | 88,5 (± 3,4)* | - | 88 | 89 | 91 |
 | le socle commun | % | - |  | - |  |  | - |
 <!-- /tableau -->
 
@@ -7234,12 +7234,12 @@ Cet objectif majeur du programme traduit l’ambition de la communauté national
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | - | 84,5 (± 2,6)* | 84 | 84 | 85 | 86 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % |  | 95,5 | - | 96 | 97 | 98 |
-| + compétence 3 : "mathématiques et culture scientifique" | % |  | 78,5 (± 3,2)* | 92 | 78 | 81 | 82 |
-| + compétence 4 : "B2i collège" | % |  | 98,7 | - | 99 | 99 | 99 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % |  | 95,5 | - | 96 | 97 | 98 |
+| compétence 3 : "mathématiques et culture scientifique" | % |  | 78,5 (± 3,2)* | 92 | 78 | 81 | 82 |
+| compétence 4 : "B2i collège" | % |  | 98,7 | - | 99 | 99 | 99 |
 | compétence 5 : "culture humaniste" | % |  | 75,1 (± 3,7)* | - | 75 | 76 | 78 |
-| + compétence 6 : "compétences sociales et civiques" | % |  | 87,4 (± 2,3)* | - | 87 | 88 | 89 |
-| + compétence 7 : "autonomie et initiative" du socle commun | % |  | 82,9 (± 2,8)* | - | 83 | 84 | 86 |
+| compétence 6 : "compétences sociales et civiques" | % |  | 87,4 (± 2,3)* | - | 87 | 88 | 89 |
+| compétence 7 : "autonomie et initiative" du socle commun | % |  | 82,9 (± 2,8)* | - | 83 | 84 | 86 |
 | le socle commun | % |  | * | - |  |  |  |
 <!-- /tableau -->
 
@@ -9018,14 +9018,14 @@ Précisions méthodologiques
 | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | euro | 69 | 74,5 | - | - | - |
-| + euro | 104,2 | 105,4 | - | - | - |
-| + euro | 142,9 | 131,5 | 128 | 128 | 127 |
-| + euro | 176,4 | 176,3 | - | - | - |
+| euro | 104,2 | 105,4 | - | - | - |
+| euro | 142,9 | 131,5 | 128 | 128 | 127 |
+| euro | 176,4 | 176,3 | - | - | - |
 | euro | - | - | - | - | - |
 | euro | 157 | 171,5 | 153 | 160 | 160 |
 | euro | - | - | - | - | - |
 | euro | - | - | - | - | - |
-| + euro | 221,8 | 217,9 | 205 | 209 | 209 |
+| euro | 221,8 | 217,9 | 205 | 209 | 209 |
 | euro | - | - | - | - | - |
 <!-- /tableau -->
 
@@ -9210,39 +9210,39 @@ Précisions méthodologiques
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble | nombre | 2 662 | 1 789 | <1 000 <0,26 | <1 000 | <1 000 | <1 000 |
 |  | % | 0,70 | 0,47 |  |  |  |  |
-| + Lettres | nombre | 546,84 | 355,28 | - | - | - | - |
+| Lettres | nombre | 546,84 | 355,28 | - | - | - | - |
 |  | % | 1,36 | 0,89 |  |  |  |  |
-| + Anglais | nombre | 51,80 | 24,81 | - | - | - | - |
+| Anglais | nombre | 51,80 | 24,81 | - | - | - | - |
 |  | % | 0,18 | 0,08 |  |  |  |  |
-| + Allemand | nombre | 196,43 | 102,05 | - | - | - | - |
+| Allemand | nombre | 196,43 | 102,05 | - | - | - | - |
 |  | % | 2,73 | 1,46 |  |  |  |  |
-| + Espagnol | nombre | 54,57 | 79,01 | - | - | - | - |
+| Espagnol | nombre | 54,57 | 79,01 | - | - | - | - |
 |  | % | 0,46 | 0,66 |  |  |  |  |
-| + Philosophie | nombre | 77,94 | 39,61 | - | - | - | - |
+| Philosophie | nombre | 77,94 | 39,61 | - | - | - | - |
 |  | % | 2,06 | 1,06 |  |  |  |  |
-| + Physique et électricité appliquée | nombre | 43,56 | 38,75 | - | - | - | - |
+| Physique et électricité appliquée | nombre | 43,56 | 38,75 | - | - | - | - |
 |  | % | 1,97 | 1,82 |  |  |  |  |
-| + Génie mécanique | nombre | 192,21 | 193,04 | - | - | - | - |
+| Génie mécanique | nombre | 192,21 | 193,04 | - | - | - | - |
 |  | % | 3,05 | 3,22 |  |  |  |  |
-| + Génie électrique | nombre | 153,32 | 140,17 | - | - | - | - |
+| Génie électrique | nombre | 153,32 | 140,17 | - | - | - | - |
 |  | % | 11,17 | 10,65 |  |  |  |  |
-| + Electrotechnique | nombre | 50,12 | 76,30 | - | - | - | - |
+| Electrotechnique | nombre | 50,12 | 76,30 | - | - | - | - |
 |  | % | 2,32 | 3,64 |  |  |  |  |
-| + Education physique et sportive | nombre | 300,54 | 121,23 | - | - | - | - |
+| Education physique et sportive | nombre | 300,54 | 121,23 | - | - | - | - |
 |  | % | 1,02 | 0,41 |  |  |  |  |
-| + Autre enseignement général et technique | nombre | 548,64 | 416,51 | - | - | - | - |
+| Autre enseignement général et technique | nombre | 548,64 | 416,51 | - | - | - | - |
 |  | % | 0,36 | 0,29 |  |  |  |  |
 | › Enseignement professionnel | - | - | - | - | - | - | - |
 | ›› Lettres anglais | nombre | 46,64 | 20,31 | - | - | - | - |
 | › | % | 1,04 | 0,45 |  |  |  |  |
-| + Génie électrique | nombre | 49,81 | 25,18 | - | - | - | - |
+| › Génie électrique | nombre | 49,81 | 25,18 | - | - | - | - |
 | › | % | 1,27 | 0,65 |  |  |  |  |
-| + Autre enseignement professionnel | nombre | 251,82 | 156,61 | - | - | - | - |
+| › Autre enseignement professionnel | nombre | 251,82 | 156,61 | - | - | - | - |
 | › | % | 0,43 | 0,27 |  |  |  |  |
 | › Autres disciplines "Education" | - | - | - | - | - | - | - |
 | ›› Professeurs d’enseignement général de collège | nombre | 31,34 | 0 | - | - | - | - |
 | ›› | % | 0,18 |  |  |  |  |  |
-| + Conseillers principaux d’éducation | nombre | 65,91 | 0 | - | - | - | - |
+| ›› Conseillers principaux d’éducation | nombre | 65,91 | 0 | - | - | - | - |
 | ›› | % | 0,58 |  |  |  |  |  |
 <!-- /tableau -->
 

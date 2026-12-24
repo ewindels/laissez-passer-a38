@@ -1789,7 +1789,7 @@ Dans le contexte de mutations technologiques et d’évolution des modes de cons
 | - Sénégal |  | n.d. | n.d. |  | 75 | augmentation | augmentation |
 | - Côte d’Ivoire |  | n.d. | n.d. |  | 67 | augmentation | augmentation |
 | - Gabon |  | n.d. | n.d. |  | 70 | augmentation | augmentation |
-| + b) Europe (EMS) | / 30 derniers jours | n.d. | n.d. |  | 4,6 | augmentation | augmentation |
+| b) Europe (EMS) | / 30 derniers jours | n.d. | n.d. |  | 4,6 | augmentation | augmentation |
 | c) Maghreb, Moyen-Orient (TNS Sofres) | / 30 derniers jours |  |  |  |  |  |  |
 | - Maroc |  | n.d. | n.d. |  | 57 | augmentation | augmentation |
 | - Algérie |  | n.d. | n.d. |  | 67 | augmentation | augmentation |
@@ -1808,7 +1808,7 @@ Dans le contexte de mutations technologiques et d’évolution des modes de cons
 | - Abidjan (Côte d’Ivoire) |  | n.d. | 51 |  | 50 | augmentation | augmentation |
 | - Dakar (Sénégal) |  | 62 | 62 |  | 49 | augmentation | augmentation |
 | - Kinshasa (RDC) |  | 52 | 49 |  | 58 | augmentation | augmentation |
-| + b) Europe (EMS) | / 30 derniers jours | 12,4 | 12,4 |  | 12,3 | augmentation | augmentation |
+| b) Europe (EMS) | / 30 derniers jours | 12,4 | 12,4 |  | 12,3 | augmentation | augmentation |
 <!-- /tableau -->
 
 Précisions méthodologiques : Les chiffres fournis par l’étude EMS 2008, réalisée dans 16 pays auprès d’un échantillon de 16 000 Européens appartenant aux 20% des foyers les plus riches, correspondent au pourcentage de personnes interrogées affirmant avoir regardé la chaîne durant les 30 jours précédant le sondage. Pour France 24, les chiffres d’audience au Maghreb, Moyen-Orient et en Afrique francophone sont issus d’un sondage effectué en janvier 2008 par TNS Sofres sur commande de France 24, auprès d’un panel global de 1200 leaders d’opinion (cadres d’entreprise, élus et hauts fonctionnaires, journalistes, universitaires, artistes et intellectuels) dans sept pays d’Afrique. Ils correspondent au pourcentage de répondants déclarant avoir regardé France 24 au moins deux minutes au cours des trente jours précédant le sondage. Pour RFI, les pourcentages d’audience veille correspondent aux pourcentages de personnes interrogées déclarant avoir écouté la station la veille. Pour TV5 Monde, les chiffres d’audience en Afrique francophone sont issus d’études menées par TNS Sofres et par l’institut IMMAR (Kinshasa 2006 et Kinshasa 2007). Ils indiquent le pourcentage de personnes interrogées qui déclarent avoir regardé la chaîne au cours des 7 jours précédant le sondage. En 2009 et 2010, les chiffres d’audience des opérateurs devront être en augmentation par rapport à la prévision actualisée 2008. Sources des données : EMS 2008, TNS Sofres, IMMAR et Ipsos-Stat.

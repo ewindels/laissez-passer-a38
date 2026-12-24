@@ -195,7 +195,7 @@ Le PLF et le PLFSS pour 2016 portent des dispositions qui visent à assurer la c
 | › Extinction progressive de la recette CCP | -0,4 | 0,0 | -0,4 | -0,1 | -1,0 | -1,0 | 0,0 | 0,0 | 0,0 | -1,0 |
 | Mesures de la loi croissance et activité suppression de la contribution salariale | 0,0 | 0,0 | 0,0 | -0,1 | -0,2 | -0,2 | 0,0 | 0,0 | 0,0 | -0,2 |
 | + |  |  |  | 0,0 | 0,0 | 0,0 |  |  |  | 0,0 |
-| + baisse de la contribution patronale sur les AGA mesure PERCO |  |  |  | -0,1 | -0,1 | -0,1 |  |  |  | -0,1 |
+| baisse de la contribution patronale sur les AGA mesure PERCO |  |  |  | -0,1 | -0,1 | -0,1 |  |  |  | -0,1 |
 | + |  |  |  |  | 0,0 | 0,0 | 0,0 |  |  | 0,0 |
 | › mesure forfait social |  |  | 0,0 |  | 0,0 | 0,0 | 0,0 |  |  | -0,1 |
 | Mesures du Pacte de solidarité et de responsabilité (phase 2) (c) | -0,4 | 0,0 | -0,4 | -3,1 | -3,9 | -3,9 | -0,1 | 0,0 | 0,0 | -4,1 |
@@ -207,11 +207,11 @@ Le PLF et le PLFSS pour 2016 portent des dispositions qui visent à assurer la c
 | › Transfert du financement de la protection juridique des majeurs vérif |  |  |  | 0,4 | 0,4 | 0,4 |  |  |  | 0,4 |
 | + | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Autres mesures PLF (e) | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 |
-| + financement des MAD de la DGOS | 0,0 |  |  |  | 0,0 | 0,0 |  |  |  | 0,0 |
+| financement des MAD de la DGOS | 0,0 |  |  |  | 0,0 | 0,0 |  |  |  | 0,0 |
 | › Création de l'AFRS (économies sur l'ASPA) |  |  |  |  | 0,0 | 0,0 | 0,1 |  |  | 0,1 |
-| + vérif | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| › vérif | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Ajustement de la fraction de TVA nette (f) | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 |
-| + bilan des pertes de recettes et des transferts opérés en PLF (g = a + c + d + e + f) | -0,7 | 0,0 | -0,8 | 1,7 | 0,2 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 |
+| bilan des pertes de recettes et des transferts opérés en PLF (g = a + c + d + e + f) | -0,7 | 0,0 | -0,8 | 1,7 | 0,2 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Transfert intra-sécu (h) | 0,8 | 0,0 | 0,7 | -1,8 | -0,2 | -0,2 | 0,1 | 0,0 | 0,0 | 0,0 |
 | › CSG capital | -7,1 |  |  | -1,0 | -8,1 | -8,1 | 8,5 | -0,1 | 0,1 | 0,4 |
 | › Prélèvement de solidarité | -2,3 |  |  |  | -2,3 | -2,3 | 2,4 |  |  | 0,1 |
@@ -220,7 +220,7 @@ Le PLF et le PLFSS pour 2016 portent des dispositions qui visent à assurer la c
 | › Taxe sur les salaires | 2,3 |  | 1,0 | 0,2 | 3,6 | 3,6 | -3,6 |  |  | 0,0 |
 | › CSG activité remplacement et jeux suppression du preciput | 9,9 |  |  | -0,2 | 9,7 | 9,7 | -9,9 | -1,2 | 1,4 | 0,0 |
 | + |  |  |  | -0,7 | -0,7 | -0,7 |  |  |  | -0,7 |
-| + suppression de la participation des régimes vieillesse au financement de la CNSA |  |  | 1,0 |  | 1,0 | 1,0 | -1,0 |  |  | 0,0 |
+| › suppression de la participation des régimes vieillesse au financement de la CNSA |  |  | 1,0 |  | 1,0 | 1,0 | -1,0 |  |  | 0,0 |
 | › Forfait social |  |  | 0,1 |  | 0,1 | 0,1 |  | -0,1 |  | 0,0 |
 | Effet net des transferts PLF/PLFSS 2015 (i = g + h) | 0,1 | 0,0 | -0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 <!-- /tableau -->

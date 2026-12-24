@@ -1655,11 +1655,11 @@ Elles s’élèvent pour 2027 à 2 043,19 M€ en autorisations d’engagement e
 | Effectifs moyens | 285 502 |
 | Durée / jours | 365 |
 | Coût unitaire moyen* | 18,91 |
-| + (B) Allocation équivalent retraite (AER) | 39 053 |
+| (B) Allocation équivalent retraite (AER) | 39 053 |
 | Effectifs moyens | 3 |
 | Durée / jours | 365 |
 | Coût unitaire moyen * | 41,56 |
-| + (C) Allocation de solidarité spécifique formation (ASS-F) | 29 293 690 |
+| (C) Allocation de solidarité spécifique formation (ASS-F) | 29 293 690 |
 | Effectifs moyens | 4 229 |
 | Durée / jours | 365 |
 | Coût unitaire moyen * | 18,98 |
@@ -1668,7 +1668,7 @@ Elles s’élèvent pour 2027 à 2 043,19 M€ en autorisations d’engagement e
 | Effectifs moyens | 5 770 |
 | Durée / jours | 365 |
 | Coût unitaire moyen * | 19,74 |
-| + (E) Allocation fonds intermittents = (a)+(b) | 1 422 357 |
+| (E) Allocation fonds intermittents = (a)+(b) | 1 422 357 |
 | APS (a) | 1 013 994 |
 | Effectifs moyens | 60 |
 | Durée / jours | 365 |
@@ -1677,7 +1677,7 @@ Elles s’élèvent pour 2027 à 2 043,19 M€ en autorisations d’engagement e
 | Effectifs moyens | 37 |
 | Durée / jours | 365 |
 | Coût unitaire moyen * | 30 |
-| + (F) Prime forfaitaire | 183 523 |
+| (F) Prime forfaitaire | 183 523 |
 | Effectifs moyens | 3 |
 | Durée / jours | 365 |
 | Coût unitaire moyen* | 150 |

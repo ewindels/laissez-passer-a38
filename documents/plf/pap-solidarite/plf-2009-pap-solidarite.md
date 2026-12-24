@@ -887,10 +887,10 @@ Détails sur les ménages gagnants Par composition familiale
 | personnes seules* | 697 000 | 97 |
 | dont sans enfant | 418 000 | 91 |
 | dont avec enfant | 279 000 | 106 |
-| + couples sans enfant | 301 000 | 110 |
+| couples sans enfant | 301 000 | 110 |
 | dont monoactifs | 273 000 | 113 |
 | dont biactifs | 28 000 | 81 |
-| + couples avec enfants | 661 000 | 122 |
+| couples avec enfants | 661 000 | 122 |
 | dont monoactifs | 598 000 | 126 |
 | dont 1 enfant | 240 000 | 136 |
 | dont 2 enfants | 212 000 | 130 |
@@ -5435,19 +5435,19 @@ La baisse des dépenses d’exploitation et d’entretien de l’administration 
 | Poste de dépense | Sous thème | AE en M€ | CP en M€ |
 | --- | --- | --- | --- |
 | Dépenses de fonctionnement courant | administration centrale | 9,79 | 9,79 |
-| + | services déconcentrés | 51,34 | 51,67 |
+|  | services déconcentrés | 51,34 | 51,67 |
 | Autres dépenses de fonctionnement | actions de modernisation | 2,11 | 2,11 |
-| + | frais de contentieux | 0,65 | 0,65 |
+|  | frais de contentieux | 0,65 | 0,65 |
 | Dépenses liées au titre 2 | formation | 3,83 | 3,83 |
-| + | remboursement de MAD | 14,14 | 14,14 |
-| + | action sociale | 7,42 | 7,42 |
+|  | remboursement de MAD | 14,14 | 14,14 |
+|  | action sociale | 7,42 | 7,42 |
 | Sous-total fonctionnement "hors immobilier" Poste de dépense | Sous thème | 89,28 AE en M€ | 89,61 CP en M€ |
 | Loyers réels | administration centrale | 45.52 | 24,55 |
-| + | services déconcentrés | 27,2 | 27,2 |
+|  | services déconcentrés | 27,2 | 27,2 |
 | Loyers domaniaux | administration centrale | 18,94 | 18,94 |
-| + | services déconcentrés | 4,22 | 4,22 |
+|  | services déconcentrés | 4,22 | 4,22 |
 | Exploitation et entretien du patrimoine immobilier | administration centrale | 8 | 8 |
-| + | services déconcentrés | 16,69 | 16,69 |
+|  | services déconcentrés | 16,69 | 16,69 |
 | Informatique |  | 25,53 | 25,53 |
 | Sous-total fonctionnement "immobilier+informatique" |  | 146,10 | 125,13 |
 | Total |  | 235,38 | 214,74 |

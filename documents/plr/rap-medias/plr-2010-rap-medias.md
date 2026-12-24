@@ -188,7 +188,7 @@ Indicateur 115-1.1 : Audience réelle
 | - Sénégal | % | 90 |
 | - Côte d’Ivoire |  | 96 |
 | - Gabon |  | 98 |
-| + b) Europe (EMS) | / 30 derniers jours | 6,5 |
+| b) Europe (EMS) | / 30 derniers jours | 6,5 |
 | c) Maghreb, Moyen-Orient (TNS Sofres) | / 30 derniers jours |  |
 | - Maroc |  | 44 |
 | - Algérie |  | 54 |
@@ -207,7 +207,7 @@ Indicateur 115-1.1 : Audience réelle
 | - Abidjan (Côte d’Ivoire) |  | 73 |
 | - Dakar (Sénégal) |  | 57 |
 | - Kinshasa (RDC) |  | 83 |
-| + b) Europe (EMS) | / 30 derniers jours | 10,6 |
+| b) Europe (EMS) | / 30 derniers jours | 10,6 |
 | c) Maghreb, Moyen-Orient |  |  |
 | - Algérie (IMMAR) | / 7 derniers jours | 10,3 |
 | d) Asie |  |  |
@@ -2687,7 +2687,7 @@ indicateur de la mission
 | - Sénégal | % | 75 | 91 | 90-100 | 90 | 90 | 90-100 |
 | - Côte d’Ivoire |  | 67 | 92 | 90-100 | 96 | 96 | 90-100 |
 | - Gabon |  | 70 | 83 | 80-90 | 97 | 98 | 80-90 |
-| + b) Europe (EMS) | / 30 derniers jours | 4,6 | 4,9 | >5 | >5 | 6,5 | >5 |
+| b) Europe (EMS) | / 30 derniers jours | 4,6 | 4,9 | >5 | >5 | 6,5 | >5 |
 | c) Maghreb, Moyen-Orient (TNS Sofres) | / 30 derniers jours |  |  |  |  |  |  |
 | - Maroc |  | 57 | 69 | 70-80 |  | 44 | 70-80 |
 | - Algérie |  | 67 | 83 | 80-90 |  | 54 | 80-90 |
@@ -2706,7 +2706,7 @@ indicateur de la mission
 | - Abidjan (Côte d’Ivoire) |  | 50 | 69 | 59 | 73 | 73 | 59 |
 | - Dakar (Sénégal) |  | 65 | 60 |  | 57 | 57 | augmentation |
 | - Kinshasa (RDC) |  | 76 | 64 | 58 | 83 | 83 | 58 |
-| + b) Europe (EMS) | / 30 derniers jours | 12,3 | 11,9 | 12 | 12 | 10,6 | 12 |
+| b) Europe (EMS) | / 30 derniers jours | 12,3 | 11,9 | 12 | 12 | 10,6 | 12 |
 | c) Maghreb, Moyen-Orient |  |  |  |  |  |  |  |
 | - Algérie (IMMAR) | / 7 derniers jours | 13,2 | 15,4 | augmentation | 12 | 10,3 | augmentation |
 | d) Asie |  |  |  |  |  |  |  |
@@ -3242,14 +3242,14 @@ Le montant de la ressource française s’élève à 72,5 M€ en 2010, soit une
 | Subventions publiques | 5,2 | 102,5 | 145,2 | 252,9 | 72,5 | 325,4 |
 | Redevance | 5,2 | 0,0 | 109,9 | 115,1 | 0,0 | 115,1 |
 | Subvention de l'Etat français - Activité courante | 0,0 | 102,5 | 35,2 | 137,8 | 72,5 | 210,3 |
-| + subvention RFI / France 24 / TV5 Monde / AEF | 0,0 | 102,5 | 35,2 | 137,8 | 72,5 | 210,3 |
-| + dotation budgétaire spécifique | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + réserve légale (prélevée sur subvention MAE) | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| subvention RFI / France 24 / TV5 Monde / AEF | 0,0 | 102,5 | 35,2 | 137,8 | 72,5 | 210,3 |
+| dotation budgétaire spécifique | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| réserve légale (prélevée sur subvention MAE) | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Subvention spécifique - taxe sur les salaires |  |  |  |  |  |  |
 | Subventions des Etats Francophones | 0,0 | 0,0 | 0,0 | 0,0 | 20,2 | 20,2 |
 | Ressources propres | 0,0 | 2,1 | 5,9 | 8,0 | 10,9 | 18,9 |
-| + publicité | 0,0 | 2,1 | 1,2 | 3,3 | 4,2 | 7,5 |
-| + parrainage | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| publicité parrainage | 0,0 | 2,1 | 1,2 | 3,3 | 4,2 | 7,5 |
+| + | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Subventions Européennes | 0,0 | (0,1) | 1,7 | 1,6 | 0,0 | 1,6 |
 | Abonnements cablo-opérateurs et divers | 0,0 | 0,0 | 0,0 | 0,0 | 6,5 | 6,5 |
 | Autres ressources propres | 0,0 | 0,0 | 3,0 | 3,0 | 0,2 | 3,2 |

@@ -190,7 +190,7 @@ Indicateur 115-2.1 : Audience réelle
 | - Dakar (Sénégal) |  | 47 |
 | - Abidjan (Côte d’ivoire) |  | 83 |
 | - Kinshasa (RDC) |  | 42 |
-| + b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 7,6 |
+| b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 7,6 |
 | c) Maghreb - Moyen-Orient (TNS Sofres - Baromètre France 24 - Leaders d’opinion) | / 30 derniers jours | - |
 | - Maroc |  | 54 |
 | - Algérie |  | 60 |
@@ -210,7 +210,7 @@ Indicateur 115-2.1 : Audience réelle
 | - Dakar (Sénégal) |  | 45,5 |
 | - Kinshasa (RDC) |  | 78,8 |
 | - Bamako (Mali) |  | 85,1 |
-| + b) Europe (EMS) | / 30 derniers jours | 8,4 |
+| b) Europe (EMS) | / 30 derniers jours | 8,4 |
 | c) Maghreb, Moyen-Orient (IMMAR) | / 7 derniers jours | - |
 | - Algérie |  | 57,5* |
 <!-- /tableau -->
@@ -3887,7 +3887,7 @@ indicateur de la mission
 | - Dakar (Sénégal) |  | 42 | 45 | stabilité | 47 | 47 |  |
 | - Abidjan (Côte d’ivoire) |  | 72 | 72 | stabilité | 83 | 83 |  |
 | - Kinshasa (RDC) |  | 37 | 41 | stabilité | 42 | 42 |  |
-| + b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 6,5 | 6,9 | stabilité | 7,6 | 7,6 |  |
+| b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 6,5 | 6,9 | stabilité | 7,6 | 7,6 |  |
 | c) Maghreb - Moyen-Orient (TNS Sofres - Baromètre France 24 - Leaders d’opinion) | / 30 derniers jours |  |  |  |  | - |  |
 | - Maroc |  | 44 | 74 | stabilité | 74 | 54 |  |
 | - Algérie |  | 54 | 76 | stabilité | 76 | 60 |  |
@@ -3907,7 +3907,7 @@ indicateur de la mission
 | - Dakar (Sénégal) |  | 57 | 42,2 | stabilité | stabilité | 45,5 |  |
 | - Kinshasa (RDC) |  | 83 | 75,9 | stabilité | stabilité | 78,8 |  |
 | - Bamako (Mali) |  | 85 | 88,9 | stabilité | stabilité | 85,1 |  |
-| + b) Europe (EMS) | / 30 derniers jours | 10,6 | 9,3 | stabilité | stabilité | 8,4 |  |
+| b) Europe (EMS) | / 30 derniers jours | 10,6 | 9,3 | stabilité | stabilité | 8,4 |  |
 | c) Maghreb, Moyen-Orient (IMMAR) | / 7 derniers jours |  |  |  |  | - |  |
 | - Algérie |  | 56,5* | 51,5* | stabilité | hausse | 57,5* |  |
 <!-- /tableau -->

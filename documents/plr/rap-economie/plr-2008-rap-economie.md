@@ -376,28 +376,28 @@ Par ailleurs au-delà des éléments retracés dans ce bilan stratégique, un fa
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |  |  |  |
-| 02 | Développement des PME, du | 15 441 408 |  |  | 141 924 938 |  | 157 366 346 | 157 366 346 |
-| + | commerce, de l’artisanat et des professions libérales | 14 906 374 | 6 466 344 |  | 215 130 203 |  | 236 502 921 |  |
-| 03 | Environnement et compétitivité | 30 976 533 | 53 538 100 |  | 68 778 111 |  | 153 292 744 | 153 292 744 |
-| + | des entreprises industrielles | 30 160 257 | 57 912 185 |  | 51 799 432 |  | 139 871 874 |  |
-| 04 | Développement des |  | 33 729 178 |  | 166 283 309 |  | 200 012 487 | 200 012 487 |
-| + | télécommunications, des postes et de la société de l’information |  | 33 867 940 |  | 160 342 460 |  | 194 210 400 |  |
-| 05 | Offre de formation aux | 71 189 838 | 92 676 320 |  | 2 513 704 | 3 000 000 | 169 379 862 | 169 379 862 |
-| + | entreprises | 71 972 434 | 92 832 739 |  | 2 505 704 | 2 820 000 | 170 130 877 |  |
-| 06 | Accompagnement des mutations |  |  |  | 9 996 086 |  | 9 996 086 | 10 542 086 |
-| + | industrielles |  |  |  | 4 305 548 |  | 4 305 548 |  |
-| 07 | Développement international et |  | 47 670 388 |  | 34 544 |  | 47 704 932 | 47 704 932 |
-| + | compétitivité des territoires |  | 46 735 307 | 0 | 10 500 000 |  | 57 235 307 |  |
+| 02 | Développement des PME, du commerce, de l’artisanat et des professions libérales | 15 441 408 |  |  | 141 924 938 |  | 157 366 346 | 157 366 346 |
+| + |  | 14 906 374 | 6 466 344 |  | 215 130 203 |  | 236 502 921 |  |
+| 03 | Environnement et compétitivité des entreprises industrielles | 30 976 533 | 53 538 100 |  | 68 778 111 |  | 153 292 744 | 153 292 744 |
+| + |  | 30 160 257 | 57 912 185 |  | 51 799 432 |  | 139 871 874 |  |
+| 04 | Développement des télécommunications, des postes et de la société de l’information |  | 33 729 178 |  | 166 283 309 |  | 200 012 487 | 200 012 487 |
+| + |  |  | 33 867 940 |  | 160 342 460 |  | 194 210 400 |  |
+| 05 | Offre de formation aux entreprises | 71 189 838 | 92 676 320 |  | 2 513 704 | 3 000 000 | 169 379 862 | 169 379 862 |
+| + |  | 71 972 434 | 92 832 739 |  | 2 505 704 | 2 820 000 | 170 130 877 |  |
+| 06 | Accompagnement des mutations industrielles |  |  |  | 9 996 086 |  | 9 996 086 | 10 542 086 |
+| + |  |  |  |  | 4 305 548 |  | 4 305 548 |  |
+| 07 | Développement international et compétitivité des territoires |  | 47 670 388 |  | 34 544 |  | 47 704 932 | 47 704 932 |
+| + |  |  | 46 735 307 | 0 | 10 500 000 |  | 57 235 307 |  |
 |  | (libellé modifié) |  |  |  |  |  |  |  |
-| 08 | Expertise, conseil et inspection | 15 249 039 |  |  |  |  | 15 249 039 | 15 249 039 |
-| + | (nouveau) | 15 047 584 |  |  |  |  | 15 047 584 |  |
-| 09 | Développement industriel et | 32 687 142 | 510 214 |  | 68 163 767 |  | 101 361 123 | 101 561 123 |
-| + | métrologie (nouveau) | 30 687 801 | 2 140 401 |  | 60 757 827 |  | 93 586 029 |  |
+| 08 | Expertise, conseil et inspection (nouveau) | 15 249 039 |  |  |  |  | 15 249 039 | 15 249 039 |
+| + |  | 15 047 584 |  |  |  |  | 15 047 584 |  |
+| 09 | Développement industriel et métrologie (nouveau) | 32 687 142 | 510 214 |  | 68 163 767 |  | 101 361 123 | 101 561 123 |
+| + |  | 30 687 801 | 2 140 401 |  | 60 757 827 |  | 93 586 029 |  |
 | 10 | Installations classées, énergie et |  |  |  |  |  |  |  |
 |  | contrôles techniques de sécurité | 128 516 719 |  |  |  |  | 128 516 719 |  |
 |  | (nouveau) |  |  |  |  |  |  |  |
-| 11 | Soutien au réseau des directions | 24 315 100 | 6 624 648 |  |  |  | 30 939 748 | 31 189 748 |
-| + | régionales de l’industrie, de la rechercheetdel’environnement | 48 848 555 | 35 225 513 | 1 897 834 | -55 000 |  | 85 916 902 |  |
+| 11 | Soutien au réseau des directions régionales de l’industrie, de la rechercheetdel’environnement | 24 315 100 | 6 624 648 |  |  |  | 30 939 748 | 31 189 748 |
+| + |  | 48 848 555 | 35 225 513 | 1 897 834 | -55 000 |  | 85 916 902 |  |
 |  | (DRIRE) (nouveau) |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 189 859 060 | 234 748 848 |  | 457 694 459 | 3 000 000 | 885 302 367 | 886 298 367 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+28 020 439 |  |  |  | \+28 020 439 |  |
@@ -418,28 +418,28 @@ Par ailleurs au-delà des éléments retracés dans ce bilan stratégique, un fa
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |  |  |  |
-| 02 | Développement des PME, du | 15 441 408 |  |  | 124 227 552 |  | 139 668 960 | 139 668 960 |
-| + | commerce, de l’artisanat et des professions libérales | 14 906 374 | 6 123 660 |  | 216 399 859 |  | 237 429 893 |  |
-| 03 | Environnement et compétitivité | 30 976 533 | 53 538 100 |  | 58 226 389 |  | 142 741 022 | 142 741 022 |
-| + | des entreprises industrielles | 30 160 257 | 54 052 411 |  | 44 019 875 |  | 128 232 543 |  |
-| 04 | Développement des |  | 33 729 178 |  | 166 283 309 |  | 200 012 487 | 200 012 487 |
-| + | télécommunications, des postes et de la société de l’information |  | 33 867 940 |  | 160 342 460 |  | 194 210 400 |  |
-| 05 | Offre de formation aux | 71 189 838 | 92 676 320 |  | 2 513 704 | 1 000 000 | 167 379 862 | 167 379 862 |
-| + | entreprises | 71 972 434 | 89 832 739 |  | 2 503 144 | 940 000 | 165 248 317 |  |
-| 06 | Accompagnement des mutations |  |  |  | 7 492 500 |  | 7 492 500 | 8 038 500 |
-| + | industrielles |  |  |  | 1 970 242 |  | 1 970 242 |  |
-| 07 | Développement international et |  | 47 636 851 |  | 1 316 670 |  | 48 953 521 | 48 953 521 |
-| + | compétitivité des territoires |  | 46 727 511 | 7 492 | 10 879 079 |  | 57 614 082 |  |
+| 02 | Développement des PME, du commerce, de l’artisanat et des professions libérales | 15 441 408 |  |  | 124 227 552 |  | 139 668 960 | 139 668 960 |
+| + |  | 14 906 374 | 6 123 660 |  | 216 399 859 |  | 237 429 893 |  |
+| 03 | Environnement et compétitivité des entreprises industrielles | 30 976 533 | 53 538 100 |  | 58 226 389 |  | 142 741 022 | 142 741 022 |
+| + |  | 30 160 257 | 54 052 411 |  | 44 019 875 |  | 128 232 543 |  |
+| 04 | Développement des télécommunications, des postes et de la société de l’information |  | 33 729 178 |  | 166 283 309 |  | 200 012 487 | 200 012 487 |
+| + |  |  | 33 867 940 |  | 160 342 460 |  | 194 210 400 |  |
+| 05 | Offre de formation aux entreprises | 71 189 838 | 92 676 320 |  | 2 513 704 | 1 000 000 | 167 379 862 | 167 379 862 |
+| + |  | 71 972 434 | 89 832 739 |  | 2 503 144 | 940 000 | 165 248 317 |  |
+| 06 | Accompagnement des mutations industrielles |  |  |  | 7 492 500 |  | 7 492 500 | 8 038 500 |
+| + |  |  |  |  | 1 970 242 |  | 1 970 242 |  |
+| 07 | Développement international et compétitivité des territoires |  | 47 636 851 |  | 1 316 670 |  | 48 953 521 | 48 953 521 |
+| + |  |  | 46 727 511 | 7 492 | 10 879 079 |  | 57 614 082 |  |
 |  | (libellé modifié) |  |  |  |  |  |  |  |
-| 08 | Expertise, conseil et inspection | 15 249 039 |  |  |  |  | 15 249 039 | 15 249 039 |
-| + | (nouveau) | 15 047 584 |  |  |  |  | 15 047 584 |  |
-| 09 | Développement industriel et | 32 687 142 | 509 855 |  | 67 129 543 |  | 100 326 540 | 100 526 540 |
-| + | métrologie (nouveau) | 30 687 801 | 1 572 176 |  | 57 098 893 |  | 89 358 870 |  |
+| 08 | Expertise, conseil et inspection (nouveau) | 15 249 039 |  |  |  |  | 15 249 039 | 15 249 039 |
+| + |  | 15 047 584 |  |  |  |  | 15 047 584 |  |
+| 09 | Développement industriel et métrologie (nouveau) | 32 687 142 | 509 855 |  | 67 129 543 |  | 100 326 540 | 100 526 540 |
+| + |  | 30 687 801 | 1 572 176 |  | 57 098 893 |  | 89 358 870 |  |
 | 10 | Installations classées, énergie et |  |  |  |  |  |  |  |
 |  | contrôles techniques de sécurité | 128 516 719 |  |  |  |  | 128 516 719 |  |
 |  | (nouveau) |  |  |  |  |  |  |  |
-| 11 | Soutien au réseau des directions | 24 315 100 | 6 585 902 |  |  |  | 30 901 002 | 31 151 002 |
-| + | régionales de l’industrie, de la rechercheetdel’environnement | 48 848 555 | 34 099 997 | 2 367 028 | 0 |  | 85 315 580 |  |
+| 11 | Soutien au réseau des directions régionales de l’industrie, de la rechercheetdel’environnement | 24 315 100 | 6 585 902 |  |  |  | 30 901 002 | 31 151 002 |
+| + |  | 48 848 555 | 34 099 997 | 2 367 028 | 0 |  | 85 315 580 |  |
 |  | (DRIRE) (nouveau) |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 189 859 060 | 234 676 206 |  | 427 189 667 | 1 000 000 | 852 724 933 | 853 720 933 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+28 020 439 |  |  |  | \+28 020 439 |  |
@@ -464,26 +464,26 @@ Par ailleurs au-delà des éléments retracés dans ce bilan stratégique, un fa
 | Consommation 2007 |  |  |  |  |  |  |  |  |
 | › 01 | Politique de l’énergie et des |  |  |  |  |  |  |  |
 | › | matières premières |  |  | 0 | 0 |  |  | 0 |
-| ›› 02 | Développement des PME, du | 14 945 264 |  |  | 263 031 614 |  | 277 976 878 | 279 476 878 |
-| + | commerce, de l’artisanat et des professions libérales | 13 924 625 | 3 632 939 | 0 | 237 264 044 |  |  | 254 821 608 |
-| ›› 03 | Environnement et compétitivité | 30 242 845 | 54 006 870 |  | 60 516 747 |  | 144 766 462 | 144 766 462 |
-| + | des entreprises industrielles | 28 590 146 | 51 948 167 |  | 53 280 321 |  |  | 133 818 634 |
-| ›› 04 | Développement des |  | 32 924 719 |  | 172 227 763 |  | 205 152 482 | 205 152 482 |
-| + | télécommunications, des postes et de la société de l’information |  | 29 263 095 |  | 184 685 578 |  |  | 213 948 673 |
-| ›› 05 | Offre de formation aux | 70 942 329 | 94 148 320 |  | 2 421 680 |  | 167 512 329 | 167 512 329 |
-| + | entreprises | 68 605 863 | 101 122 499 |  | 2 410 596 | 1 000 000 |  | 173 138 958 |
-| ›› 06 | Accompagnement des mutations |  |  |  | 11 216 380 |  | 11 216 380 | 11 498 380 |
-| + | industrielles |  | 75 000 000 |  | 3 545 842 |  |  | 78 545 842 |
-| ›› 07 | Développement international et |  | 46 010 253 |  | 3 608 100 |  | 49 618 353 | 49 618 353 |
-| + | compétitivité des territoires |  | 47 744 774 |  | -187 026 |  |  | 47 557 748 |
+| ›› 02 | Développement des PME, du commerce, de l’artisanat et des professions libérales | 14 945 264 |  |  | 263 031 614 |  | 277 976 878 | 279 476 878 |
+| + |  | 13 924 625 | 3 632 939 | 0 | 237 264 044 |  |  | 254 821 608 |
+| ›› 03 | Environnement et compétitivité des entreprises industrielles | 30 242 845 | 54 006 870 |  | 60 516 747 |  | 144 766 462 | 144 766 462 |
+| + |  | 28 590 146 | 51 948 167 |  | 53 280 321 |  |  | 133 818 634 |
+| ›› 04 | Développement des télécommunications, des postes et de la société de l’information |  | 32 924 719 |  | 172 227 763 |  | 205 152 482 | 205 152 482 |
+| + |  |  | 29 263 095 |  | 184 685 578 |  |  | 213 948 673 |
+| ›› 05 | Offre de formation aux entreprises | 70 942 329 | 94 148 320 |  | 2 421 680 |  | 167 512 329 | 167 512 329 |
+| + |  | 68 605 863 | 101 122 499 |  | 2 410 596 | 1 000 000 |  | 173 138 958 |
+| ›› 06 | Accompagnement des mutations industrielles |  |  |  | 11 216 380 |  | 11 216 380 | 11 498 380 |
+| + |  |  | 75 000 000 |  | 3 545 842 |  |  | 78 545 842 |
+| ›› 07 | Développement international et compétitivité des territoires |  | 46 010 253 |  | 3 608 100 |  | 49 618 353 | 49 618 353 |
+| + |  |  | 47 744 774 |  | -187 026 |  |  | 47 557 748 |
 | ›› | (libellé modifié) |  |  |  |  |  |  |  |
-| ›› 09 | Développement industriel et | 29 809 915 |  | 436 978 | 70 713 975 |  | 100 960 868 | 102 760 868 |
-| + | métrologie (nouveau) | 27 837 129 | 1 069 772 |  | 65 423 629 |  |  | 94 330 530 |
+| ›› 09 | Développement industriel et métrologie (nouveau) | 29 809 915 |  | 436 978 | 70 713 975 |  | 100 960 868 | 102 760 868 |
+| + |  | 27 837 129 | 1 069 772 |  | 65 423 629 |  |  | 94 330 530 |
 | ›› 10 | Installations classées, énergie et |  |  |  |  |  |  |  |
 | › | contrôles techniques de sécurité | 125 938 987 | 3 149 930 |  |  |  |  | 129 088 917 |
 | › | (nouveau) |  |  |  |  |  |  |  |
-| ›› 11 | Soutien au réseau des directions | 23 454 307 | 6 712 144 |  |  |  | 30 166 451 | 30 166 451 |
-| + | régionales de l’industrie, de la rechercheetdel’environnement | 46 148 197 | 33 634 780 | 2 382 413 | 405 000 |  |  | 82 570 390 |
+| ›› 11 | Soutien au réseau des directions régionales de l’industrie, de la rechercheetdel’environnement | 23 454 307 | 6 712 144 |  |  |  | 30 166 451 | 30 166 451 |
+| + |  | 46 148 197 | 33 634 780 | 2 382 413 | 405 000 |  |  | 82 570 390 |
 | ›› | (DRIRE) (nouveau) |  |  |  |  |  |  |  |
 | › 12 | Tourisme |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 169 394 660 | 233 802 306 | 436 978 | 583 736 259 |  | 987 370 203 | 990 952 203 |
@@ -504,26 +504,26 @@ Par ailleurs au-delà des éléments retracés dans ce bilan stratégique, un fa
 | Consommation 2007 |  |  |  |  |  |  |  |  |
 | › 01 | Politique de l’énergie et des |  |  |  |  |  |  |  |
 | › | matières premières |  |  | 0 | 0 |  |  | 0 |
-| ›› 02 | Développement des PME, du | 14 945 264 |  |  | 265 188 640 |  | 280 133 904 | 281 633 904 |
-| + | commerce, de l’artisanat et des professions libérales | 13 924 625 | 3 418 672 | 0 | 241 670 108 |  |  | 259 013 405 |
-| ›› 03 | Environnement et compétitivité | 30 242 845 | 53 746 217 |  | 54 612 362 |  | 138 601 424 | 138 601 424 |
-| + | des entreprises industrielles | 28 590 146 | 51 085 434 |  | 47 438 396 |  |  | 127 113 976 |
-| ›› 04 | Développement des |  | 32 921 402 |  | 172 140 722 |  | 205 062 124 | 205 062 124 |
-| + | télécommunications, des postes et de la société de l’information |  | 32 472 084 |  | 169 889 324 |  |  | 202 361 408 |
-| ›› 05 | Offre de formation aux | 70 942 329 | 94 148 320 |  | 2 421 680 |  | 167 512 329 | 167 512 329 |
-| + | entreprises | 68 605 863 | 101 122 499 |  | 2 407 092 |  |  | 172 135 454 |
-| ›› 06 | Accompagnement des mutations |  |  |  | 17 071 000 |  | 17 071 000 | 17 373 000 |
-| + | industrielles |  | 75 000 000 |  | 13 852 102 |  |  | 88 852 102 |
-| ›› 07 | Développement international et |  | 46 005 617 |  | 7 647 212 |  | 53 652 829 | 53 652 829 |
-| + | compétitivité des territoires |  | 47 761 805 | -137 135 | 2 921 666 |  |  | 50 546 336 |
+| ›› 02 | Développement des PME, du commerce, de l’artisanat et des professions libérales | 14 945 264 |  |  | 265 188 640 |  | 280 133 904 | 281 633 904 |
+| + |  | 13 924 625 | 3 418 672 | 0 | 241 670 108 |  |  | 259 013 405 |
+| ›› 03 | Environnement et compétitivité des entreprises industrielles | 30 242 845 | 53 746 217 |  | 54 612 362 |  | 138 601 424 | 138 601 424 |
+| + |  | 28 590 146 | 51 085 434 |  | 47 438 396 |  |  | 127 113 976 |
+| ›› 04 | Développement des télécommunications, des postes et de la société de l’information |  | 32 921 402 |  | 172 140 722 |  | 205 062 124 | 205 062 124 |
+| + |  |  | 32 472 084 |  | 169 889 324 |  |  | 202 361 408 |
+| ›› 05 | Offre de formation aux entreprises | 70 942 329 | 94 148 320 |  | 2 421 680 |  | 167 512 329 | 167 512 329 |
+| + |  | 68 605 863 | 101 122 499 |  | 2 407 092 |  |  | 172 135 454 |
+| ›› 06 | Accompagnement des mutations industrielles |  |  |  | 17 071 000 |  | 17 071 000 | 17 373 000 |
+| + |  |  | 75 000 000 |  | 13 852 102 |  |  | 88 852 102 |
+| ›› 07 | Développement international et compétitivité des territoires |  | 46 005 617 |  | 7 647 212 |  | 53 652 829 | 53 652 829 |
+| + |  |  | 47 761 805 | -137 135 | 2 921 666 |  |  | 50 546 336 |
 | ›› | (libellé modifié) |  |  |  |  |  |  |  |
-| ›› 09 | Développement industriel et | 29 809 915 |  | 436 978 | 66 713 975 |  | 96 960 868 | 98 760 868 |
-| + | métrologie (nouveau) | 27 837 129 | 1 157 778 |  | 55 929 093 |  |  | 84 924 000 |
+| ›› 09 | Développement industriel et métrologie (nouveau) | 29 809 915 |  | 436 978 | 66 713 975 |  | 96 960 868 | 98 760 868 |
+| + |  | 27 837 129 | 1 157 778 |  | 55 929 093 |  |  | 84 924 000 |
 | ›› 10 | Installations classées, énergie et |  |  |  |  |  |  |  |
 | › | contrôles techniques de sécurité | 125 938 987 | 3 084 971 |  |  |  |  | 129 023 958 |
 | › | (nouveau) |  |  |  |  |  |  |  |
-| ›› 11 | Soutien au réseau des directions | 23 454 307 | 6 677 584 |  |  |  | 30 131 891 | 30 131 891 |
-| + | régionales de l’industrie, de la rechercheetdel’environnement | 46 148 197 | 33 634 027 | 2 157 310 | 350 000 |  |  | 82 289 534 |
+| ›› 11 | Soutien au réseau des directions régionales de l’industrie, de la rechercheetdel’environnement | 23 454 307 | 6 677 584 |  |  |  | 30 131 891 | 30 131 891 |
+| + |  | 46 148 197 | 33 634 027 | 2 157 310 | 350 000 |  |  | 82 289 534 |
 | ›› | (DRIRE) (nouveau) |  |  |  |  |  |  |  |
 | › 12 | Tourisme |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 169 394 660 | 233 499 140 | 436 978 | 585 795 591 |  | 989 126 369 | 992 728 369 |

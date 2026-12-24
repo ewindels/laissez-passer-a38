@@ -1951,13 +1951,13 @@ Tableau n° 18 : dispositifs en 2022 faveur de l’emploi et de la formation des
 | Allocation PACEA | 100,0 | 29,4 |
 | Allocation jeunes étudiants diplômés (boursiers) | 0,0 | 76,0 |
 | PIC- Programmes nationaux – volet accompagnement | 28,7 | 14,0 |
-| + « CEJ Renforcer » remises en activité | 140,0 | 45,1 |
-| + « CEJ - Introduction de nouveaux acteurs » | 20,0 | 0,0 |
-| + « CEJ- Allocation » (Pôle Emploi) | 140,0 | 110,3 |
+| « CEJ Renforcer » remises en activité | 140,0 | 45,1 |
+| « CEJ - Introduction de nouveaux acteurs » | 20,0 | 0,0 |
+| « CEJ- Allocation » (Pôle Emploi) | 140,0 | 110,3 |
 | « CEJ- Parcours et sas de remobilisation » | 75,0 | 27,8 |
-| + « CEJ- Offre de service digitale » | 7,0 | 0,0 |
-| + « Garantie jeunes » - volet allocation | 692,9 | 98,5 |
-| + « Garantie jeunes » – volet allocation (hors PIC) | 0,0 | 636,4 |
+| « CEJ- Offre de service digitale » | 7,0 | 0,0 |
+| « Garantie jeunes » - volet allocation | 692,9 | 98,5 |
+| « Garantie jeunes » – volet allocation (hors PIC) | 0,0 | 636,4 |
 | « Garantie jeunes » - volet accompagnement | 160,0 | 74,1 |
 | Missions locales | 511,8 | 432,0 |
 | CEJ - Accompagnement APEC | 3,0 | 1,2 |

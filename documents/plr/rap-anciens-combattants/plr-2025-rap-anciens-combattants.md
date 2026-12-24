@@ -2139,9 +2139,9 @@ Cette subvention a bénéficié aux catégories de ressortissants suivantes :
 | Anciens combattants OPEX | 2 542 | 1,9 |
 | Conjoints survivants | 12 227 | 8,1 |
 | Pupilles de la Nation et Orphelins de Guerre | 2 913 |  |
-| + majeurs |  | 2,9 |
+| majeurs |  | 2,9 |
 | Pupilles de la Nation et Orphelins de Guerre | 11 326 |  |
-| + mineurs |  | 6 |
+| mineurs |  | 6 |
 | Victimes d’attentats | 168 | 0,1 |
 | TOTAL | 35 609 | 23,5 |
 <!-- /tableau -->
@@ -2688,15 +2688,15 @@ Le budget des subventions et transferts permet d’apporter un soutien à des ac
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | -1 | -2 | -3 | (4) =(3) - (1) - (2) |  |  |  |
 | › OB | Actions de mémoire | 10 460 000 | 0 | 6 9704ִ 25 | -3 489 575 | 14 | Nb évènements |  |
-|  | Subventions et |  |  |  | -903 541 |  | Nb subventions | 4 088 |
-| + OB | transferts | 4 296 227 | 0 | 3 392 686 |  | 830 |  |  |
+| OB | Subventions et transferts |  |  |  | -903 541 |  | Nb subventions | 4 088 |
+| + |  | 4 296 227 | 0 | 3 392 686 |  | 830 |  |  |
 |  | Total | 14 756 227 | 0 | 10 363 111 | -4 393 116 |  |  |  |
 |  |  |  | CP |  |  |  |  |  |
 | › Niveau | Description | LFI | Prévision FDC/ADP du PAP | Consommation | Écart Consommation / Prévisions | Volume | Unité d’œuvre | Ratio |
 | › |  | -1 | -2 | -3 | (4) = (3) - (1) - (2) |  |  |  |
 | › OB | Actions de mémoire | 10 460 000 | 0 | 6 984 618 | -3 475 382 | 14 | Nb évènements |  |
-|  | Subventions et |  |  |  | -903 541 |  | Nb subventions | 4 088 |
-| + OB | transferts | 4 296 227 | 0 | 3 392 686 |  | 830 |  |  |
+| OB | Subventions et transferts |  |  |  | -903 541 |  | Nb subventions | 4 088 |
+| + |  | 4 296 227 | 0 | 3 392 686 |  | 830 |  |  |
 |  | Total | 14 756 227 | 0 | 10 377 304 | -4 378 923 |  |  |  |
 <!-- /tableau -->
 

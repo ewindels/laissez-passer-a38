@@ -2487,7 +2487,7 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | - Sénégal |  | n.d. | 75 | augmentation | 91 | 91 | augmentation |
 | - Côte d’Ivoire |  | n.d. | 67 | augmentation | 92 | 92 | augmentation |
 | - Gabon |  | n.d. | 70 | augmentation | 83 | 83 | augmentation |
-| + b) Europe (EMS) | / 30 derniers jours | n.d. | 4,6 | augmentation | 4,9 | 4,9 | augmentation |
+| b) Europe (EMS) | / 30 derniers jours | n.d. | 4,6 | augmentation | 4,9 | 4,9 | augmentation |
 | c) Maghreb, Moyen-Orient (TNS Sofres) | / 30 derniers jours |  |  |  |  |  |  |
 | - Maroc |  | n.d. | 57 | augmentation | 69 | 69 | augmentation |
 | - Algérie |  | n.d. | 67 | augmentation | 83 | 83 | augmentation |
@@ -2506,7 +2506,7 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | - Abidjan (Côte d’Ivoire) |  | 51 | 50,1 | augmentation | 58 | 58 | augmentation |
 | - Dakar (Sénégal) |  | 62 | 48,9 | augmentation | 47 | 47 | augmentation |
 | - Kinshasa (RDC) |  | 49 | 57,9 | augmentation | 57 | 57 | augmentation |
-| + b) Europe (EMS) | / 30 derniers jours | 12,4 | 12,3 | augmentation | 11,9 | 11,9 | augmentation |
+| b) Europe (EMS) | / 30 derniers jours | 12,4 | 12,3 | augmentation | 11,9 | 11,9 | augmentation |
 <!-- /tableau -->
 
 Commentaires techniques

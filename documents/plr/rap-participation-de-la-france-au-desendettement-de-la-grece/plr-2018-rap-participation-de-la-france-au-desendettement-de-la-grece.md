@@ -312,10 +312,10 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | itre 6 – Dépenses d’intervention |  | 148 000 000 |  |  | 167 300 000 |  |
-| + ransferts aux autres collectivités |  | 148 000 000 |  |  | 167 300 000 |  |
+| ransferts aux autres collectivités |  | 148 000 000 |  |  | 167 300 000 |  |
 | Total hors FDC et ADP |  | 148 000 000 |  |  | 167 300 000 |  |
 | uvertures et annulations (*) |  | \+271 700 000 |  |  | \+239 000 000 |  |
-| + otal (*) |  | 419 700 000 |  |  | 406 300 000 |  |
+| otal (*) |  | 419 700 000 |  |  | 406 300 000 |  |
 <!-- /tableau -->
 
 (*) y.c. FDC et ADP

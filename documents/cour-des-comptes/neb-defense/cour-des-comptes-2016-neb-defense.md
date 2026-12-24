@@ -863,15 +863,15 @@ Tableau n° 8 :  Principaux agrégats des dépenses d’investissement de la mis
 | (CP en M€) | (CP en M€) | 2014 | 2014 | 2015 | 2015 | 2016 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programmes à effet majeur (PEM) | LFI |  | 4 979,9 |  | 4 001,5 |  | 5620,7 |
-| + | exécution |  | 5 295,3 |  | 5 362,2 |  | 5501 |
+|  | exécution |  | 5 295,3 |  | 5 362,2 |  | 5501 |
 | › Autres opérations d’armement (AOA) | LFI |  | 1 253,8 |  | 884,1 |  | 1 242,7 |
 | + |  |  |  |  | 2 146(1) |  | 1 259,2 |
-| + | exécution |  | 1 136,5 |  |  |  |  |
+| › | exécution |  | 1 136,5 |  |  |  |  |
 |  | LFI |  | 2 658,4 |  | 3 369,4 |  | 3 647 |
 | Dissuasion (DIS) |  |  |  |  |  |  |  |
 | › | exécution |  | 3 418,0 |  | 3133,6 |  | 3 521,8 |
 | ›› Entretien programmé des matériels (EPM) | LFI |  | 3 082,6 |  | 3 224,3 |  | 3 385,9 |
-| + | exécution |  | 3 177,0 |  | 3 741,8 |  | 3 853,6 |
+| ›› | exécution |  | 3 177,0 |  | 3 741,8 |  | 3 853,6 |
 | › | LFI |  | 708,1 |  | 867 |  | 878,3 |
 | Infrastructure (INFRA) |  |  |  |  |  |  |  |
 | › | exécution |  | 865,5 |  | 812,1 |  | 958,6 |

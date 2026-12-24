@@ -2079,10 +2079,10 @@ L’historique ci-dessous présente les données redressées sur un même périm
 |  | unité | Périmètre | Réalisé 2006 | Réalisé 2007 | Réalisé 2008 | Réalisé 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | inscrits en 2ème cycle | % | nouveau champ | - | 13,5 | 14,1 | 14,7 |
-| + inscrits en 2ème cycle | % | ancien champ | 14,5 | 15,4 | 16,1 | 16,6 |
+| inscrits en 2ème cycle | % | ancien champ | 14,5 | 15,4 | 16,1 | 16,6 |
 | ... dont étudiants OCDE | % | nouveau champ | - | 2,6 | 2,7 | 2,8 |
 | ... dont étudiants OCDE | % | ancien champ | 2,9 | 2,9 | 3 | 3,1 |
-| + inscrits en 3ème cycle | % | - | 29,3 | 31,4 | 33,4 | 34,7 |
+| inscrits en 3ème cycle | % | - | 29,3 | 31,4 | 33,4 | 34,7 |
 | ... dont étudiants OCDE | % | - | 6,8 | 7 | 7,2 | 7,4 |
 <!-- /tableau -->
 
@@ -2100,10 +2100,10 @@ Effectifs de référence
 | (du point de vue du citoyen) | périodicité de mesure | Périmètre | numérateur | dénominateur | numérateur | dénominateur | numérateur | dénominateur |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | inscrits en 2ème cycle | Annuelle | nouveau champ | 74 670 | 553 863 | 77 152 | 547 208 | 80 541 | 546 240 |
-| + inscrits en 2ème cycle | Annuelle | ancien champ | 74 231 | 480 669 | 76 745 | 478 098 | 80 126 | 482 975 |
+| inscrits en 2ème cycle | Annuelle | ancien champ | 74 231 | 480 669 | 76 745 | 478 098 | 80 126 | 482 975 |
 | ... dont étudiants OCDE | Annuelle | nouveau champ | 14 400 | 553 863 | 14 756 | 547 208 | 15 167 | 546 240 |
 | ... dont étudiants OCDE | Annuelle | ancien champ | 14 086 | 480 669 | 14 470 | 478 098 | 14 881 | 482 975 |
-| + inscrits en 3ème cycle | Annuelle |  | 22 617 | 71 937 | 23 418 | 70 048 | 24 017 | 69 117 |
+| inscrits en 3ème cycle | Annuelle |  | 22 617 | 71 937 | 23 418 | 70 048 | 24 017 | 69 117 |
 | ... dont étudiants OCDE | Annuelle |  | 5 068 | 71 937 | 5 075 | 70 048 | 5 145 | 69 117 |
 <!-- /tableau -->
 
@@ -2308,9 +2308,9 @@ Historique des valeurs :
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2012 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bases de données Nombre de documents téléchargés | Nombre | 16 677 157 | 14 280 185 | 20 000 000 |  | 17 472 812 | 25 000 000 |
-| + taux de réponses | % | 76 | 78 | 85 |  | 90 | 90 |
+| taux de réponses | % | 76 | 78 | 85 |  | 90 | 90 |
 | Périodiques électroniques Nombre de documents téléchargés | Nombre | 15 822 155 | 26 771 056 | 20 000 0000 |  | 28 318 486 | 25 000 000 |
-| + taux de réponses | % | 88 | 80 | 88 |  | 90 | 90 |
+| taux de réponses | % | 88 | 80 | 88 |  | 90 | 90 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -9239,9 +9239,9 @@ Cet indicateur, pour lequel aucune donnée chiffrée n’a jamais été renseign
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2012 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | Nombre | 401 177 |  |  |  |  | - |
-| + pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 | % | 91,4 | 95,16 | 93 |  | 91,96 | 93 |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 | % | 91,4 | 95,16 | 93 |  | 91,96 | 93 |
 | Nombre | Nombre | 418 859 |  |  |  |  | - |
-| + pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 | % | 95,4 | 97,79 | 96,5 |  | 96,84 | 98 |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 | % | 95,4 | 97,79 | 96,5 |  | 96,84 | 98 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -10693,34 +10693,34 @@ La montée en puissance de l’ANR s’est poursuivie en 2009, participant ainsi
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |  |
-| › 01 | Pilotage et animation (libellé | 40 187 061 |  | 83 618 026 | 123 805 087 | 124 005 087 |
-| + | modifié) | 15 168 513 | 246 781 | 40 219 776 |  | 55 635 070 |
-| ›› 02 | Agence nationale de la recherche | 951 978 111 |  | 0 | 951 978 111 | 951 978 111 |
-| + | (libellé modifié) | 850 804 318 |  | 48 433 265 |  | 899 237 583 |
+| › 01 | Pilotage et animation (libellé modifié) | 40 187 061 |  | 83 618 026 | 123 805 087 | 124 005 087 |
+| + |  | 15 168 513 | 246 781 | 40 219 776 |  | 55 635 070 |
+| ›› 02 | Agence nationale de la recherche (libellé modifié) | 951 978 111 |  | 0 | 951 978 111 | 951 978 111 |
+| + |  | 850 804 318 |  | 48 433 265 |  | 899 237 583 |
 | ›› 03 | Dispositifs d’aide à la formation à |  |  |  |  |  |
 | › | et par la recherche | 24 473 264 |  | 50 983 807 |  | 75 457 071 |
 | ›› 04 | Renforcement des liens entre |  |  |  |  |  |
 | › | science et société | 1 373 859 |  | 6 666 661 |  | 8 040 520 |
-| ›› 05 | Recherches scientifiques et | 1 028 294 533 |  | 86 936 234 | 1 115 230 767 | 1 115 230 767 |
-| + | technologiques en sciences de la vie, biotechnologies et santé | 974 585 983 |  | 86 108 137 |  | 1 060 694 120 |
-| ›› 06 | Recherches scientifiques et | 478 285 448 |  | 521 000 | 478 806 448 | 478 806 448 |
-| + | technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 455 782 263 |  | 581 000 |  | 456 363 263 |
-| ›› 07 | Recherches scientifiques et | 538 106 277 |  |  | 538 106 277 | 538 106 277 |
-| + | technologiques en physique, chimie et sciences pour l’ingénieur | 514 376 039 |  |  |  | 514 376 039 |
-| ›› 08 | Recherches scientifiques et | 209 350 170 |  | 140 413 271 | 349 763 441 | 349 763 441 |
-| + | technologiques en physique nucléaire et des hautes énergies | 200 344 439 |  | 107 152 169 |  | 307 496 608 |
-| ›› 09 | Recherches scientifiques et | 262 202 062 |  | 27 887 379 | 290 089 441 | 290 089 441 |
-| + | technologiques en sciences de la terre, de l’univers et de l’environnement | 250 860 200 |  | 26 849 473 |  | 277 709 673 |
-| ›› 10 | Recherches scientifiques en | 303 214 528 |  | 1 354 621 | 304 569 149 | 304 569 149 |
-| + | sciences de l’homme et de la société | 289 285 933 |  | 1 181 084 |  | 290 467 017 |
-| ›› 11 | Recherches interdisciplinaires et | 58 487 225 |  |  | 58 487 225 | 58 487 225 |
-| + | transversales | 56 136 289 |  |  |  | 56 136 289 |
-| ›› 12 | Diffusion, valorisation et transfert | 67 975 257 |  |  | 67 975 257 | 67 975 257 |
-| + | des connaissances et des technologies | 64 338 599 |  |  |  | 64 338 599 |
-| ›› 13 | Grandes infrastructures de | 204 820 000 |  | 5 500 000 | 210 320 000 | 210 320 000 |
-| + | recherche | 196 552 133 |  | 39 400 000 |  | 235 952 133 |
-| ›› 14 | Moyens généraux et d’appui à la | 493 365 632 |  |  | 493 365 632 | 493 365 632 |
-| + | recherche | 491 591 279 |  |  |  | 491 591 279 |
+| ›› 05 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 1 028 294 533 |  | 86 936 234 | 1 115 230 767 | 1 115 230 767 |
+| + |  | 974 585 983 |  | 86 108 137 |  | 1 060 694 120 |
+| ›› 06 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 478 285 448 |  | 521 000 | 478 806 448 | 478 806 448 |
+| + |  | 455 782 263 |  | 581 000 |  | 456 363 263 |
+| ›› 07 | Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur | 538 106 277 |  |  | 538 106 277 | 538 106 277 |
+| + |  | 514 376 039 |  |  |  | 514 376 039 |
+| ›› 08 | Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | 209 350 170 |  | 140 413 271 | 349 763 441 | 349 763 441 |
+| + |  | 200 344 439 |  | 107 152 169 |  | 307 496 608 |
+| ›› 09 | Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement | 262 202 062 |  | 27 887 379 | 290 089 441 | 290 089 441 |
+| + |  | 250 860 200 |  | 26 849 473 |  | 277 709 673 |
+| ›› 10 | Recherches scientifiques en sciences de l’homme et de la société | 303 214 528 |  | 1 354 621 | 304 569 149 | 304 569 149 |
+| + |  | 289 285 933 |  | 1 181 084 |  | 290 467 017 |
+| ›› 11 | Recherches interdisciplinaires et transversales | 58 487 225 |  |  | 58 487 225 | 58 487 225 |
+| + |  | 56 136 289 |  |  |  | 56 136 289 |
+| ›› 12 | Diffusion, valorisation et transfert des connaissances et des technologies | 67 975 257 |  |  | 67 975 257 | 67 975 257 |
+| + |  | 64 338 599 |  |  |  | 64 338 599 |
+| ›› 13 | Grandes infrastructures de recherche | 204 820 000 |  | 5 500 000 | 210 320 000 | 210 320 000 |
+| + |  | 196 552 133 |  | 39 400 000 |  | 235 952 133 |
+| ›› 14 | Moyens généraux et d’appui à la recherche | 493 365 632 |  |  | 493 365 632 | 493 365 632 |
+| + |  | 491 591 279 |  |  |  | 491 591 279 |
 | Total des AE prévues en LFI |  | 4 636 266 304 |  | 346 230 531 | 4 982 496 835 | 4 982 696 835 |
 | Total des AE consommées |  | 4 385 673 111 | 246 781 | 407 575 372 |  | 4 793 495 264 |
 <!-- /tableau -->
@@ -10737,34 +10737,34 @@ La montée en puissance de l’ANR s’est poursuivie en 2009, participant ainsi
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |  |
-| › 01 | Pilotage et animation (libellé | 40 187 061 |  | 83 618 026 | 123 805 087 | 124 005 087 |
-| + | modifié) | 15 201 892 | 246 781 | 41 310 899 |  | 56 759 572 |
-| ›› 02 | Agence nationale de la recherche | 951 978 111 |  | 0 | 951 978 111 | 951 978 111 |
-| + | (libellé modifié) | 700 797 318 |  | 40 421 872 |  | 741 219 190 |
+| › 01 | Pilotage et animation (libellé modifié) | 40 187 061 |  | 83 618 026 | 123 805 087 | 124 005 087 |
+| + |  | 15 201 892 | 246 781 | 41 310 899 |  | 56 759 572 |
+| ›› 02 | Agence nationale de la recherche (libellé modifié) | 951 978 111 |  | 0 | 951 978 111 | 951 978 111 |
+| + |  | 700 797 318 |  | 40 421 872 |  | 741 219 190 |
 | ›› 03 | Dispositifs d’aide à la formation à |  |  |  |  |  |
 | › | et par la recherche | 24 490 948 |  | 48 842 518 |  | 73 333 466 |
 | ›› 04 | Renforcement des liens entre |  |  |  |  |  |
 | › | science et société | 1 435 318 |  | 6 655 592 |  | 8 090 910 |
-| ›› 05 | Recherches scientifiques et | 1 028 294 533 |  | 86 936 234 | 1 115 230 767 | 1 115 230 767 |
-| + | technologiques en sciences de la vie, biotechnologies et santé | 1 023 435 177 |  | 86 108 137 |  | 1 109 543 314 |
-| ›› 06 | Recherches scientifiques et | 478 285 448 |  | 521 000 | 478 806 448 | 478 806 448 |
-| + | technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 468 978 381 |  | 581 000 |  | 469 559 381 |
-| ›› 07 | Recherches scientifiques et | 538 106 277 |  |  | 538 106 277 | 538 106 277 |
-| + | technologiques en physique, chimie et sciences pour l’ingénieur | 536 848 615 |  |  |  | 536 848 615 |
-| ›› 08 | Recherches scientifiques et | 209 350 170 |  | 140 413 271 | 349 763 441 | 349 763 441 |
-| + | technologiques en physique nucléaire et des hautes énergies | 209 983 957 |  | 107 152 169 |  | 317 136 126 |
-| ›› 09 | Recherches scientifiques et | 262 202 062 |  | 27 887 379 | 290 089 441 | 290 089 441 |
-| + | technologiques en sciences de la terre, de l’univers et de l’environnement | 261 800 292 |  | 26 849 473 |  | 288 649 765 |
-| ›› 10 | Recherches scientifiques en | 303 214 528 |  | 1 354 621 | 304 569 149 | 304 569 149 |
-| + | sciences de l’homme et de la société | 300 803 071 |  | 1 181 084 |  | 301 984 155 |
-| ›› 11 | Recherches interdisciplinaires et | 58 487 225 |  |  | 58 487 225 | 58 487 225 |
-| + | transversales | 59 226 834 |  |  |  | 59 226 834 |
-| ›› 12 | Diffusion, valorisation et transfert | 67 975 257 |  |  | 67 975 257 | 67 975 257 |
-| + | des connaissances et des technologies | 67 136 825 |  |  |  | 67 136 825 |
-| ›› 13 | Grandes infrastructures de | 204 820 000 |  | 5 500 000 | 210 320 000 | 210 320 000 |
-| + | recherche | 207 560 852 |  | 39 400 000 |  | 246 960 852 |
-| ›› 14 | Moyens généraux et d’appui à la | 493 365 632 |  |  | 493 365 632 | 493 365 632 |
-| + | recherche | 506 580 535 |  |  |  | 506 580 535 |
+| ›› 05 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 1 028 294 533 |  | 86 936 234 | 1 115 230 767 | 1 115 230 767 |
+| + |  | 1 023 435 177 |  | 86 108 137 |  | 1 109 543 314 |
+| ›› 06 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 478 285 448 |  | 521 000 | 478 806 448 | 478 806 448 |
+| + |  | 468 978 381 |  | 581 000 |  | 469 559 381 |
+| ›› 07 | Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur | 538 106 277 |  |  | 538 106 277 | 538 106 277 |
+| + |  | 536 848 615 |  |  |  | 536 848 615 |
+| ›› 08 | Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | 209 350 170 |  | 140 413 271 | 349 763 441 | 349 763 441 |
+| + |  | 209 983 957 |  | 107 152 169 |  | 317 136 126 |
+| ›› 09 | Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement | 262 202 062 |  | 27 887 379 | 290 089 441 | 290 089 441 |
+| + |  | 261 800 292 |  | 26 849 473 |  | 288 649 765 |
+| ›› 10 | Recherches scientifiques en sciences de l’homme et de la société | 303 214 528 |  | 1 354 621 | 304 569 149 | 304 569 149 |
+| + |  | 300 803 071 |  | 1 181 084 |  | 301 984 155 |
+| ›› 11 | Recherches interdisciplinaires et transversales | 58 487 225 |  |  | 58 487 225 | 58 487 225 |
+| + |  | 59 226 834 |  |  |  | 59 226 834 |
+| ›› 12 | Diffusion, valorisation et transfert des connaissances et des technologies | 67 975 257 |  |  | 67 975 257 | 67 975 257 |
+| + |  | 67 136 825 |  |  |  | 67 136 825 |
+| ›› 13 | Grandes infrastructures de recherche | 204 820 000 |  | 5 500 000 | 210 320 000 | 210 320 000 |
+| + |  | 207 560 852 |  | 39 400 000 |  | 246 960 852 |
+| ›› 14 | Moyens généraux et d’appui à la recherche | 493 365 632 |  |  | 493 365 632 | 493 365 632 |
+| + |  | 506 580 535 |  |  |  | 506 580 535 |
 | Total des CP prévus en LFI |  | 4 636 266 304 |  | 346 230 531 | 4 982 496 835 | 4 982 696 835 |
 | Total des CP consommés |  | 4 384 280 015 | 246 781 | 398 502 744 |  | 4 783 029 540 |
 <!-- /tableau -->
@@ -22445,7 +22445,7 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | + |  |  |  |  | Réalisation 2008 | Prévision | 2009 |  | Réalisation 2009 |  |
 |  |  |  |  |  | (RAP) | (Budget prévisionnel) |  |  | (Compte | financier) |
 | › Emplois (ETP) rémunérés par l'opérateur |  |  |  |  | 353 | 361 |  |  |  | 411 |
-| + - sous plafond |  | (1) |  |  | 301 | 307 |  |  |  | 313 |
+| › - sous plafond |  | (1) |  |  | 301 | 307 |  |  |  | 313 |
 | - hors plafond |  |  |  |  | 52 |  |  | 54 |  | 98 |
 <!-- /tableau -->
 
@@ -22871,10 +22871,10 @@ Dans l’ensemble des domaines couverts par le programme 190, les actions de rec
 | + |  |  |  | 26 637 234 | 152 998 000 |  | 179 635 234 |
 | › 03 | Recherche et développement dans le domaine des transports | 47 050 746 |  | 2 490 000 |  | 49 540 746 | 49 550 746 |
 | + |  | 40 894 181 | 46 980 | 2 779 171 |  |  | 43 720 332 |
-|  | 03-01 Recherche en matière de transports | 3 600 000 |  | 1 900 000 |  | 5 500 000 | 5 500 000 |
-| + | (PREDIT) | 2 966 386 |  | 1 884 540 |  |  | 4 850 926 |
-|  | 03-02 Recherche en matière de transports | 1 410 000 |  | 590 000 |  | 2 000 000 | 2 010 000 |
-| + | (autres programmes) | 1 720 563 | 46 980 | 894 631 |  |  | 2 662 174 |
+|  | 03-01 Recherche en matière de transports (PREDIT) | 3 600 000 |  | 1 900 000 |  | 5 500 000 | 5 500 000 |
+| + |  | 2 966 386 |  | 1 884 540 |  |  | 4 850 926 |
+|  | 03-02 Recherche en matière de transports (autres programmes) | 1 410 000 |  | 590 000 |  | 2 000 000 | 2 010 000 |
+| + |  | 1 720 563 | 46 980 | 894 631 |  |  | 2 662 174 |
 |  | 03-03 Institut national de recherche sur les transports et leur sécurité (INRETS) | 42 040 746 |  |  |  | 42 040 746 | 42 040 746 |
 | + |  | 36 207 232 |  |  |  |  | 36 207 232 |
 | › 04 | Recherche et développement dans le domaine de l’urbanisme et du | 23 601 981 |  | 3 290 000 |  | 26 891 981 | 27 024 981 |
@@ -22915,10 +22915,10 @@ Dans l’ensemble des domaines couverts par le programme 190, les actions de rec
 | + |  |  |  | 20 000 000 | 137 756 689 |  | 157 756 689 |
 | › 03 | Recherche et développement dans le domaine des transports | 47 040 746 |  | 1 600 000 |  | 48 640 746 | 48 650 746 |
 | + |  | 44 755 154 | 0 | 1 772 703 |  |  | 46 527 857 |
-|  | 03-01 Recherche en matière de transports | 3 600 000 |  | 1 100 000 |  | 4 700 000 | 4 700 000 |
-| + | (PREDIT) | 3 192 927 |  | 1 170 251 |  |  | 4 363 178 |
-|  | 03-02 Recherche en matière de transports | 1 400 000 |  | 500 000 |  | 1 900 000 | 1 910 000 |
-| + | (autres programmes) | 1 162 380 | 0 | 602 452 |  |  | 1 764 832 |
+|  | 03-01 Recherche en matière de transports (PREDIT) | 3 600 000 |  | 1 100 000 |  | 4 700 000 | 4 700 000 |
+| + |  | 3 192 927 |  | 1 170 251 |  |  | 4 363 178 |
+|  | 03-02 Recherche en matière de transports (autres programmes) | 1 400 000 |  | 500 000 |  | 1 900 000 | 1 910 000 |
+| + |  | 1 162 380 | 0 | 602 452 |  |  | 1 764 832 |
 |  | 03-03 Institut national de recherche sur les transports et leur sécurité (INRETS) | 42 040 746 |  |  |  | 42 040 746 | 42 040 746 |
 | + |  | 40 399 847 |  |  |  |  | 40 399 847 |
 | › 04 | Recherche et développement dans le domaine de l’urbanisme et du | 23 591 981 |  | 2 500 000 |  | 26 091 981 | 26 224 981 |
@@ -24012,11 +24012,11 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | --- | --- | --- | --- | --- | --- |
 | diagnostic et maintenance des infrastructures | 9 787 | 2 928 |  | 653 | 13 368 |
 | + | 7 794 | 2 653 |  | 967 | 11 414 |
-| + économies de ressources non renouvelables | 5 872 | 1 757 |  | 392 | 8 021 |
+| économies de ressources non renouvelables | 5 872 | 1 757 |  | 392 | 8 021 |
 | + | 9 718 | 3 307 |  | 1 205 | 14 230 |
 | environnement et risques naturels | 7 830 | 2 342 |  | 523 | 10 695 |
 | + | 7 803 | 2 656 |  | 967 | 11 426 |
-| + méthodes et outils innovants pour le génie civil | 7 830 | 2 342 |  | 523 | 10 695 |
+| méthodes et outils innovants pour le génie civil | 7 830 | 2 342 |  | 523 | 10 695 |
 | + | 7 202 | 2 451 |  | 893 | 10 546 |
 | sécurité routière | 7 830 | 2 342 |  | 523 | 10 695 |
 | + | 5 877 | 2 000 |  | 730 | 8 607 |

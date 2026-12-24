@@ -143,19 +143,19 @@ Tableau de synthèse des crédits initiaux, des mouvements de crédits et des cr
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 607,58 | 591,11 | 81,82 | 93,54 | 404,76 | 447,26 |
 | LFR | ouverture | 370,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | annulations | -11,75 | -20,32 | -2,48 | -3,56 | -44,53 | -16,53 |
+|  | annulations | -11,75 | -20,32 | -2,48 | -3,56 | -44,53 | -16,53 |
 | Total des mouvements de crédits |  | 1,04 | -7,86 | -1,48 | -0,34 | 196,82 | 17,91 |
 | dont : |  |  |  |  |  |  |  |
 | reports virements |  | 47,00 | 43,69 | 0,09 | 1,23 | 95,49 | 17,91 |
-| + | ouverture | 8,10 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | annulations | 0,00 | 0,00 | 0,00 | 0,00 | - 8,10 | 0,00 |
-| + transferts | ouverture | 6,20 | 6,20 | 0,00 | 0,00 | 0,42 | 0,00 |
+|  | ouverture | 8,10 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+|  | annulations | 0,00 | 0,00 | 0,00 | 0,00 | - 8,10 | 0,00 |
+| transferts | ouverture | 6,20 | 6,20 | 0,00 | 0,00 | 0,42 | 0,00 |
 |  | annulations | - 61,87 | - 59,37 | -0,81 | -0,81 | 0,00 | 0,00 |
-| + décrets d’avances | ouverture | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | annulations | - 9,00 | - 9,00 | -0,76 | -0,76 | 0,00 | 0,00 |
-| + répartition dépenses accidentelles | ouverture | 10,67 | 10,67 | 0,00 | 0,00 | 109,00 | 0,00 |
+| décrets d’avances | ouverture | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+|  | annulations | - 9,00 | - 9,00 | -0,76 | -0,76 | 0,00 | 0,00 |
+| répartition dépenses accidentelles | ouverture | 10,67 | 10,67 | 0,00 | 0,00 | 109,00 | 0,00 |
 |  | annulations | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + annulations |  | -0,05 | -0,05 | 0,00 | 0,00 | 0,00 | 0,00 |
+| annulations |  | -0,05 | -0,05 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Fonds de concours |  | 10,63 | 10,63 | 0,01 | 0,01 | 2,17 | 2,17 |
 | Total crédits disponibles |  | 977,50 | 573,57 | 77,86 | 89,65 | 559,21 | 450,8 |
 | Crédits consommés |  | 566,61 | 533,16 | 76,75 | 88,71 | 538,49 | 440,63 |
@@ -332,12 +332,12 @@ Programme 129
 | --- | --- |
 | Socle exécution 2011 (périmètre 2012) | 227 832 386 |
 | GVT négatif (effet noria) | 223 020 |
-| + schéma d’emploi | 7 930 243 |
-| + mesures générales | 43 469 |
-| + mesures catégorielles | 701 161 |
+| schéma d’emploi | 7 930 243 |
+| mesures générales | 43 469 |
+| mesures catégorielles | 701 161 |
 | dont « retour catégoriel » du « 1 sur 2 » | 0 |
 | GVT positif (mesures individuelles) | 1 445 807 |
-| + mesures diverses | 1 433 754 |
+| mesures diverses | 1 433 754 |
 | Exécution dans le périmètre du plafond d'emploi | 239 609 840 |
 <!-- /tableau -->
 
@@ -357,12 +357,12 @@ Programme 308
 | --- | --- |
 | Socle exécution 2011 (périmètre 2012) | 49 910 287 |
 | GVT négatif (effet noria) | -178 296 |
-| + schéma d’emploi | 1 254 677 |
-| + mesures générales | 0 |
-| + mesures catégorielles | 297 852 |
+| schéma d’emploi | 1 254 677 |
+| mesures générales | 0 |
+| mesures catégorielles | 297 852 |
 | dont « retour catégoriel » du « 1 sur 2 » | 0 |
 | GVT positif (mesures individuelles) | 743 185 |
-| + mesures diverses | 637 220 |
+| mesures diverses | 637 220 |
 | Exécution dans le périmètre du plafond d'emploi | 52 664 925 |
 <!-- /tableau -->
 

@@ -2667,7 +2667,7 @@ Le tableau ci-dessous détaille les contributions versées aux principales organ
 | Organisation mondiale du commerce | 6 744 542 |
 | Tribunal pénal international pour le Rwanda | 6 116 719 |
 | Organisation des Nations unies pour l'éducation, la science et la culture | 5 528 327 |
-| + programme des nations Unies pour l'Environnement | 3 753 600 |
+| programme des nations Unies pour l'Environnement | 3 753 600 |
 | Organisation météorologique mondiale | 2 934 013 |
 | Jeunes experts associés | 2 367 347 |
 | Organisation internationale pour les migrations | 2 023 468 |
@@ -2675,7 +2675,7 @@ Le tableau ci-dessous détaille les contributions versées aux principales organ
 | Commission préparatoire de l'Organisation pour le Traité d'interdiction complète des essais nucléaires | 1 567 867 |
 | Agence internationale de l'énergie atomique | 1 492 143 |
 | Organisation de l'aviation civile internationale | 958 992 |
-| + autres contributions | 4 820 806 |
+| autres contributions | 4 820 806 |
 <!-- /tableau -->
 
 <!-- p. 87 -->
@@ -2973,14 +2973,14 @@ Consommation en AE : 26,82 M€ Consommation en CP : 27,45 M€
 |  | LFI 2011 › AE | LFI 2011 › CP | Exécution 2011 › AE | Exécution 2011 › CP |
 | --- | --- | --- | --- | --- |
 | sécurité passive centrale | 1,50 | 1,50 | 0,86 | 1,38 |
-| + sécurité passive postes | 7,43 | 7,43 | 8,13 | 8,04 |
-| + total sécurité passive | 8,93 | 8,93 | 8,99 | 9,42 |
+| sécurité passive postes | 7,43 | 7,43 | 8,13 | 8,04 |
+| total sécurité passive | 8,93 | 8,93 | 8,99 | 9,42 |
 | Missions de renfort et d’audit de sécurité | 4,40 | 4,40 | 4,24 | 4,45 |
 | Frais de déménagement des gendarmes | 3,21 | 3,21 | 2,08 | 2,08 |
 | Total sécurité passive | 7,61 | 7,61 | 6,32 | 6,53 |
 | contrats de gardiennage France | 4,06 | 4,06 | 3,12 | 3,12 |
 | Sécurité incendie | 2,35 | 2,35 | 2,12 | 2,11 |
-| + contrats de gardiennage des postes à l'étranger | 5,94 | 5,94 | 6,27 | 6,27 |
+| contrats de gardiennage des postes à l'étranger | 5,94 | 5,94 | 6,27 | 6,27 |
 | Total contrats de gardiennage | 12,35 | 12,35 | 11,51 | 11,50 |
 | Total | 28,89 | 28,89 | 26,82 | 27,45 |
 <!-- /tableau -->
@@ -6120,7 +6120,7 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 | --- | --- | --- | --- | --- | --- |
 | programme 151 |  |  | 113 050 |  | 113 050 |
 | + |  |  | 117 718 |  | 117 718 |
-| + programme 185 EGD | 100 968 | 204 659 |  | 23 412 | 329 039 |
+| programme 185 EGD | 100 968 | 204 659 |  | 23 412 | 329 039 |
 | + | 98 669 | 198 583 |  | 15 763 | 313 015 |
 | programme 185 hors EGD | 548 190 | 33 668 |  | 36 720 | 618 578 |
 | + | 544 348 | 35 839 |  | 20 569 | 600 756 |

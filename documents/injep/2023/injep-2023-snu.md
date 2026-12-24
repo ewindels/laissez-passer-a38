@@ -2840,16 +2840,16 @@ Principaux déterminants de la non-réalisation de la MIG
 | › Oui limité, mais pas fortement | 30 | \+7 |  |
 | Activité père |  |  |  |
 | › Oui | 24 | Réf. | Réf. |
-| › Non | 24 | \+0 | -4* |
-| + inco / déc / Ne sait pas | 32 | \+8 | \+8 |
+| › Non inco / déc / Ne sait pas | 24 | \+0 | -4* |
+| + | 32 | \+8 | \+8 |
 | PCS Père |  |  |  |
 | › Cadre et Profession intermédiaire | 21 | Réf. | Réf. |
 | › Ouvrier et employé | 26 | \+5 | \+1 |
 | › Agriculteur, artisan, commerçant, chef d'entreprise | 27 | \+6 | \+2 |
 | Activité mère |  |  |  |
 | › Oui | 24 | Réf. | Réf. |
-| › Non | 32 | \+8 | \+8*** |
-| + inco / déc / Ne sait pas | 31 | \+7 | \+6 |
+| › Non inco / déc / Ne sait pas | 32 | \+8 | \+8*** |
+| + | 31 | \+7 | \+6 |
 | PCS Mère |  |  |  |
 | › Cadre et Profession intermédiaire | 21 | Réf. | Réf. +4** |
 | › Ouvrière et employée | 29 | \+8 |  |

@@ -1045,16 +1045,16 @@ La répartition par BOP des crédits mis à disposition par le responsable de pr
 | BOP | Mises à disposition 2021 et reports AEANE de 2020 sur 2021 › AE | Mises à disposition 2021 et reports AEANE de 2020 sur 2021 › CP | Consommation 2021 › AE | Consommation 2021 › CP |
 | --- | --- | --- | --- | --- |
 | ministère des armées | 101 900 000 | 150 000 000 | 101 686 268 | 145 102 979 |
-| + ministère de l'agriculture et de l'alimentation | 7 125 343 | 9 661 941 | 6 072 511 | 9 574 073 |
-| + ministère de la transition écologique | 19 334 067 | 25 532 713 | 16 546 610 | 22 508 215 |
-| + ministère de l'économie, des finances et de la relance | 29 362 918 | 27 215 900 | 20 231 134 | 26 631 782 |
+| ministère de l'agriculture et de l'alimentation | 7 125 343 | 9 661 941 | 6 072 511 | 9 574 073 |
+| ministère de la transition écologique | 19 334 067 | 25 532 713 | 16 546 610 | 22 508 215 |
+| ministère de l'économie, des finances et de la relance | 29 362 918 | 27 215 900 | 20 231 134 | 26 631 782 |
 | ministère de l'intérieur | 32 291 580 | 11 711 559 | 14 067 308 | 10 623 870 |
-| + ministère de la justice | 7 508 368 | 4 487 216 | 5 394 362 | 4 260 046 |
-| + ministère de l'Europe et des affaires étrangères | 61 141 377 | 25 513 120 | -1 210 142 | 21 909 438 |
-| + ministère de la culture | 13 553 816 | 12 383 450 | 12 980 704 | 11 657 727 |
+| ministère de la justice | 7 508 368 | 4 487 216 | 5 394 362 | 4 260 046 |
+| ministère de l'Europe et des affaires étrangères | 61 141 377 | 25 513 120 | -1 210 142 | 21 909 438 |
+| ministère de la culture | 13 553 816 | 12 383 450 | 12 980 704 | 11 657 727 |
 | ministère de l'éducation nationale, de la jeunesse et des sports | 8 295 437 | 4 969 064 | 3 336 635 | 4 011 291 |
-| + ministère de l'enseignement supérieur, recherche et innovation | 27 729 029 | 28 440 000 | 27 682 390 | 28 354 126 |
-| + ministères sociaux | 1 017 949 | 528 260 | 288 321 | 528 234 |
+| ministère de l'enseignement supérieur, recherche et innovation | 27 729 029 | 28 440 000 | 27 682 390 | 28 354 126 |
+| ministères sociaux | 1 017 949 | 528 260 | 288 321 | 528 234 |
 | Services du Premier ministre | 21 080 915 | 6 462 255 | 3 264 450 | 5 518 611 |
 | Support DIE et dépenses transverses | 29 266 106 | 30 693 681 | 26 344 399 | 27 958 172 |
 | Total des BOP centraux | 359 606 904 | 337 599 159 | 236 684 949 | 318 638 564 |
@@ -1158,19 +1158,19 @@ Les restes à payer au 31 décembre 2021 du programme 723 s’élèvent à 300 
 | Centres financiers BOP du programme 723 | Restes à payer au 31 décembre 2021 (en €) | Part représentée par chaque BOP ( %) |
 | --- | --- | --- |
 | ministère des armées | 95 753 879 | 31,9 % |
-| + ministère de l'économie, des finances et de la relance | 24 410 641 | 8,1 % |
-| + services du Premier ministre | 22 093 864 | 7,4 % |
+| ministère de l'économie, des finances et de la relance | 24 410 641 | 8,1 % |
+| services du Premier ministre | 22 093 864 | 7,4 % |
 | Île-de-France | 19 787 515 | 6,6 % |
 | PACA | 17 241 816 | 5,7 % |
-| + ministère de l'intérieur | 15 418 256 | 5,1 % |
-| + support DIE et dépenses transverses | 11 893 173 | 4,0 % |
-| + ministère de la transition écologique | 11 823 956 | 3,9 % |
+| ministère de l'intérieur | 15 418 256 | 5,1 % |
+| support DIE et dépenses transverses | 11 893 173 | 4,0 % |
+| ministère de la transition écologique | 11 823 956 | 3,9 % |
 | ministère de l'Europe et des affaires étrangères | 10 745 627 | 3,6 % |
 | Hauts de France | 8 794 981 | 2,9 % |
-| + ministère de l'éducation nationale, de la jeunesse et des sports | 6 428 679 | 2,1 % |
+| ministère de l'éducation nationale, de la jeunesse et des sports | 6 428 679 | 2,1 % |
 | Auvergne-Rhône-Alpes | 5 993 527 | 2,0 % |
-| + ministère de la culture | 5 714 468 | 1,9 % |
-| + ministère de l'agriculture et de l'alimentation | 5 542 135 | 1,8 % |
+| ministère de la culture | 5 714 468 | 1,9 % |
+| ministère de l'agriculture et de l'alimentation | 5 542 135 | 1,8 % |
 | Nouvelle Aquitaine | 5 196 087 | 1,7 % |
 | Bretagne | 4 104 290 | 1,4 % |
 | Grand Est | 4 051 823 | 1,3 % |
@@ -1178,15 +1178,15 @@ Les restes à payer au 31 décembre 2021 du programme 723 s’élèvent à 300 
 | Occitanie | 3 696 068 | 1,2 % |
 | Pays-de-la-Loire | 3 592 303 | 1,2 % |
 | Centre-Val-de-Loire | 3 402 041 | 1,1 % |
-| + ministère de la justice | 3 269 007 | 1,1 % |
+| ministère de la justice | 3 269 007 | 1,1 % |
 | Réunion | 2 197 346 | 0,7 % |
 | Guadeloupe | 1 673 345 | 0,6 % |
 | Normandie | 1 555 701 | 0,5 % |
 | Corse | 600 662 | 0,2 % |
 | Martinique | 545 524 | 0,2 % |
 | Guyane | 350 839 | 0,1 % |
-| + ministères sociaux | 241 058 | 0,1 % |
-| + ministère de l'enseignement supérieur, recherche et innovation | 213 673 | 0,1 % |
+| ministères sociaux | 241 058 | 0,1 % |
+| ministère de l'enseignement supérieur, recherche et innovation | 213 673 | 0,1 % |
 | St-Pierre-et-Miquelon | 30 678 | 0,0 % |
 | Mayotte | 3 594 | 0,0 % |
 | Nouvelle-Calédonie | 1 439 | 0,0 % |

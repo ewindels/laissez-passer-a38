@@ -1311,34 +1311,34 @@ Dans le cas des entreprises adaptées de travail temporaire, les résultats de s
 
 | Numéro et intitulé de l'action › ou de la sous-action › PrévisionLFI2024 › Consommation 2024 | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FdC et AdP › prévus en LFI |  | Total › y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des demandeurs |  |  | 1 725 706 838 |  |  | 1 725 706 838 | 1 725 706 838 |
-| + d'emploi | 541 |  | 1 680 351 326 |  |  |  | 1 680 351 866 |
-| 02 – Structures de mise en oeuvre de la | 1 411 836 908 | 23 967 895 | 821 434 605 |  |  | 2 257 239 408 | 2 257 239 408 |
-| + politique de l'emploi | 1 378 132 531 | 22 649 660 | 711 349 813 |  |  |  | 2 112 132 004 |
-| 02.01 – Financement du service public | 1 350 446 848 |  | 821 434 605 |  |  | 2 171 881 453 | 2 171 881 453 |
-| + de l'emploi | 1 318 509 105 |  | 689 419 106 |  |  |  | 2 007 928 210 |
-| 02.02 – Financement des organismes | 61 390 060 | 23 967 895 |  |  |  | 85 357 955 | 85 357 955 |
-| + supports de la politique de l'emploi | 59 623 427 | 22 649 660 | 21 930 707 |  |  |  | 104 203 794 |
-| 03 – Accompagnement des personnes | 2 182 199 |  | 2 473 676 417 |  | 2 475 858 616 |  | 2 525 858 616 |
-| + les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | 1 236 022 |  | 2 276 403 548 |  |  |  | 2 277 639 569 |
-| 03.01 – Insertion dans l'emploi au moyen |  |  | 398 656 588 |  | 398 656 588 |  | 398 656 588 |
-| + de contrats aidés |  |  | 312 942 222 |  |  |  | 312 942 222 |
-| 03.02 – Insertion par l'activité |  |  | 1 500 607 975 |  | 1 500 607 975 |  | 1 500 607 975 |
-| + économique |  |  | 1 369 689 141 |  |  |  | 1 369 689 141 |
-| 03.03 – Exonérations liées à l'insertion |  |  | 17 325 542 |  | 17 325 542 |  | 17 325 542 |
-| + par l'activité économique |  |  | 15 031 359 |  |  |  | 15 031 359 |
-| 03.04 – Inclusion dans l'emploi des |  |  | 470 385 924 |  | 470 385 924 |  | 520 385 924 |
-| + personnes en situation de handicap | 1 236 022 |  | 504 570 339 |  |  |  | 505 806 361 |
-| 03.05 – Autres structures d'insertion dans | 2 182 199 |  | 77 446 453 |  | 79 628 652 |  | 79 628 652 |
-| + l'emploi |  |  | 64 188 147 |  |  |  | 64 188 147 |
-| 03.06 – Exonérations liées aux structures |  |  | 9 253 935 |  | 9 253 935 |  | 9 253 935 |
-| + agréées |  |  | 9 982 339 |  |  |  | 9 982 339 |
-| 04 – Insertion des jeunes sur le marché | 68 986 679 | 2 112 605 | 1 013 271 171 |  | 1 084 370 455 |  | 1 084 370 455 |
-| + du travail- Contrat d'engagement jeunes (CEJ) | 66 992 285 | 1 996 412 | 901 982 266 | 8 265 633 |  |  | 979 236 597 |
-| 04.01 – Dispositifs mis en œuvre pour |  |  | 964 014 286 |  | 964 014 286 |  | 964 014 286 |
-| + l'emploi des jeunes par le service public de l'emploi |  |  | 859 107 215 |  |  |  | 859 107 215 |
-| 04.02 – Structures d'accompagnement | 68 986 679 | 2 112 605 | 49 256 885 |  | 120 356 169 |  | 120 356 169 |
-| + des jeunes vers l'emploi | 66 992 285 | 1 996 412 | 42 875 051 | 8 265 633 |  |  | 120 129 381 |
+| 01 – Indemnisation des demandeurs d'emploi |  |  | 1 725 706 838 |  |  | 1 725 706 838 | 1 725 706 838 |
+| + | 541 |  | 1 680 351 326 |  |  |  | 1 680 351 866 |
+| 02 – Structures de mise en oeuvre de la politique de l'emploi | 1 411 836 908 | 23 967 895 | 821 434 605 |  |  | 2 257 239 408 | 2 257 239 408 |
+| + | 1 378 132 531 | 22 649 660 | 711 349 813 |  |  |  | 2 112 132 004 |
+| 02.01 – Financement du service public de l'emploi | 1 350 446 848 |  | 821 434 605 |  |  | 2 171 881 453 | 2 171 881 453 |
+| + | 1 318 509 105 |  | 689 419 106 |  |  |  | 2 007 928 210 |
+| 02.02 – Financement des organismes supports de la politique de l'emploi | 61 390 060 | 23 967 895 |  |  |  | 85 357 955 | 85 357 955 |
+| + | 59 623 427 | 22 649 660 | 21 930 707 |  |  |  | 104 203 794 |
+| 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | 2 182 199 |  | 2 473 676 417 |  | 2 475 858 616 |  | 2 525 858 616 |
+| + | 1 236 022 |  | 2 276 403 548 |  |  |  | 2 277 639 569 |
+| 03.01 – Insertion dans l'emploi au moyen de contrats aidés |  |  | 398 656 588 |  | 398 656 588 |  | 398 656 588 |
+| + |  |  | 312 942 222 |  |  |  | 312 942 222 |
+| 03.02 – Insertion par l'activité économique |  |  | 1 500 607 975 |  | 1 500 607 975 |  | 1 500 607 975 |
+| + |  |  | 1 369 689 141 |  |  |  | 1 369 689 141 |
+| 03.03 – Exonérations liées à l'insertion par l'activité économique |  |  | 17 325 542 |  | 17 325 542 |  | 17 325 542 |
+| + |  |  | 15 031 359 |  |  |  | 15 031 359 |
+| 03.04 – Inclusion dans l'emploi des personnes en situation de handicap |  |  | 470 385 924 |  | 470 385 924 |  | 520 385 924 |
+| + | 1 236 022 |  | 504 570 339 |  |  |  | 505 806 361 |
+| 03.05 – Autres structures d'insertion dans l'emploi | 2 182 199 |  | 77 446 453 |  | 79 628 652 |  | 79 628 652 |
+| + |  |  | 64 188 147 |  |  |  | 64 188 147 |
+| 03.06 – Exonérations liées aux structures agréées |  |  | 9 253 935 |  | 9 253 935 |  | 9 253 935 |
+| + |  |  | 9 982 339 |  |  |  | 9 982 339 |
+| 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes (CEJ) | 68 986 679 | 2 112 605 | 1 013 271 171 |  | 1 084 370 455 |  | 1 084 370 455 |
+| + | 66 992 285 | 1 996 412 | 901 982 266 | 8 265 633 |  |  | 979 236 597 |
+| 04.01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi |  |  | 964 014 286 |  | 964 014 286 |  | 964 014 286 |
+| + |  |  | 859 107 215 |  |  |  | 859 107 215 |
+| 04.02 – Structures d'accompagnement des jeunes vers l'emploi | 68 986 679 | 2 112 605 | 49 256 885 |  | 120 356 169 |  | 120 356 169 |
+| + | 66 992 285 | 1 996 412 | 42 875 051 | 8 265 633 |  |  | 120 129 381 |
 | Total des CP prévus en LFI 1 483 005 786 26 080 500 6 034 089 031 0 |  |  |  |  | 7 543 175 317 |  | 7 593 175 317 |
 | Total des CP consommés 1 446 361 379 24 646 072 5 570 086 952 8 265 633 |  |  |  |  |  |  | 7 049 360 036 |
 <!-- /tableau -->
@@ -1767,19 +1767,19 @@ Les allocations dites de solidarité sont versées aux demandeurs d’emploi qui
 | Effectifs moyens (1) | 272 466 |
 | Durée / jours (2) | 365,00 |
 | Coût unitaire moyen (3) | 18,51 |
-| + (B) Allocation équivalent retraite (AER) = (1)*(2)*(3) | 39 053 |
+| (B) Allocation équivalent retraite (AER) = (1)*(2)*(3) | 39 053 |
 | Effectifs moyens (1) | 3 |
 | Durée / jours (2) | 365,00 |
 | Coût unitaire moyen (3) | 41,56 |
-| + (C) Allocation de solidarité spécifique formation (ASS-F) = (1)*(2)*(3) | 29 200 440 |
+| (C) Allocation de solidarité spécifique formation (ASS-F) = (1)*(2)*(3) | 29 200 440 |
 | Effectifs moyens (1) | 4 334 |
 | Durée / jours (2) | 365,00 |
 | Coût unitaire moyen (3) | 18,46 |
-| + (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE) = (1)*(2)*(3) | 43 311 153 |
+| (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE) = (1)*(2)*(3) | 43 311 153 |
 | Effectifs moyens (1) | 6 174 |
 | Durée / jours (2) | 365,00 |
 | Coût unitaire moyen (3) | 19,22 |
-| + (E) Allocation fonds intermittents = (a)+(b) | 980 918 |
+| (E) Allocation fonds intermittents = (a)+(b) | 980 918 |
 | APS (a) = (1)*(2)*(3) | 683 487 |
 | Effectifs moyens (1) | 40 |
 | Durée / jours (2) | 365,00 |
@@ -4286,10 +4286,10 @@ Sur la période, plus de 145 000 demandes d’aides à l’embauche de salariés
 
 | Numéro et intitulé de l'action › ou de la sous-action › PrévisionLFI2024 › Consommation 2024 | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FdC et AdP › prévus en LFI |  | Total › y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement des compétences | 373 951 |  | 5 561 172 974 |  |  | 5 561 546 925 | 5 561 546 925 |
-| + par l'alternance | 2 749 785 |  | 5 681 976 978 |  |  |  | 5 684 726 762 |
-| 01.01 – Dispositifs de soutien au | 373 951 |  | 72 074 166 |  |  | 72 448 117 | 72 448 117 |
-| + déploiement de l'apprentissage | 2 749 785 |  | 3 246 663 |  |  |  | 5 996 448 |
+| 01 – Développement des compétences par l'alternance | 373 951 |  | 5 561 172 974 |  |  | 5 561 546 925 | 5 561 546 925 |
+| + | 2 749 785 |  | 5 681 976 978 |  |  |  | 5 684 726 762 |
+| 01.01 – Dispositifs de soutien au déploiement de l'apprentissage | 373 951 |  | 72 074 166 |  |  | 72 448 117 | 72 448 117 |
+| + | 2 749 785 |  | 3 246 663 |  |  |  | 5 996 448 |
 | 01.02 – Aides aux employeurs d'apprentis |  |  | 3 519 118 760 |  | 3 519 118 760 |  | 3 519 118 760 |
 | + |  |  | 3 973 377 288 |  |  |  | 3 973 377 288 |
 | 01.03 – Exonérations liées à l'apprentissage |  |  | 1 696 854 099 |  | 1 696 854 099 |  | 1 696 854 099 |
@@ -6275,9 +6275,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 | AFPA - Agence nationale pour la formation professionnelle des adultes | 0 | 5 487 | 306 | 0 | 0 | 0 |
 | + | 0 | 5 330 | 0 | 0 | 0 | 0 |
 | + | 0 | 5 305 | 0 | 0 | 0 | 0 |
-| Centre info - Centre pour le développement de l'information sur la formation | 0 | 71 | 0 | 0 | 0 | 0 |
+| Centre info - Centre pour le développement de l'information sur la formation permanente | 0 | 71 | 0 | 0 | 0 | 0 |
 | + | 0 | 72 | 0 | 0 | 0 | 0 |
-| + permanente | 0 | 72 | 0 | 0 | 0 | 0 |
+| + | 0 | 72 | 0 | 0 | 0 | 0 |
 | France Compétences | 0 | 89 | 0 | 0 | 0 | 0 |
 | + | 0 | 91 | 0 | 0 | 0 | 0 |
 | + | 0 | 88 | 0 | 0 | 0 | 0 |
@@ -7896,13 +7896,13 @@ ACTION 03 – Dialogue social et démocratie sociale
 | Prévision LFI y.c. FdC et AdP |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Réalisation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › 03 – Dialogue social et démocratie |  |  |  | 6 143 428 |  |  | 6 143 428 |  |  |  |  | 45 191 981 |  | 45 191 981 |
-| + sociale |  |  |  | 4 674 344 |  |  | 4 674 344 |  |  |  |  | 43 247 905 |  | 43 247 905 |
+| › sociale |  |  |  | 4 674 344 |  |  | 4 674 344 |  |  |  |  | 43 247 905 |  | 43 247 905 |
 | › | Autorisations d’engagement |  |  |  |  |  | Crédits de paiement |  |  |  |  |  |  |  |
 | › Action / Sous-action |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Prévision LFI y.c. FdC et AdP |  | Titre 2 | Autres titres |  | Total |  | Titre 2 |  | Autres | titres |  | Total |  |  |
 | › Réalisation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 03 – Dialogue social et |  |  | 6 143 428 |  | 6 143 428 |  |  |  |  | 45 191 981 |  |  | 45 191 981 |  |
-| + démocratie sociale |  |  | 4 856 419 |  | 4 856 419 |  |  |  |  | 43 247 905 |  |  | 43 247 905 |  |
+| › 03 – Dialogue social et démocratie sociale |  |  | 6 143 428 |  | 6 143 428 |  |  |  |  | 45 191 981 |  |  | 45 191 981 |  |
+| + |  |  | 4 856 419 |  | 4 856 419 |  |  |  |  | 43 247 905 |  |  | 43 247 905 |  |
 <!-- /tableau -->
 
 <!-- tableau id=p226-t349 pages=226 -->

@@ -3841,7 +3841,7 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 |  |  | Total | 702 |  | 729 | 760 | 958 | 920 | 776 |
 | › | Dons hors annulation de dette | Dont subvention nets | 66 |  | 51 | 62 | 124 | 121 | ND |
 | + |  |  | 131 |  | 511 | 813 | 797 | 988 | 1 500 |
-| + Aide bilatérale | Prêts hors rééchelonnement | bruts | 840 |  | 1 295 | 1 687 | 1 965 | 2 122 | 3 400 |
+| › Aide bilatérale | Prêts hors rééchelonnement | bruts | 840 |  | 1 295 | 1 687 | 1 965 | 2 122 | 3 400 |
 |  | Annulations de dette et refinancements |  | 9 | 4 |  | 1 | 3 | 2 | 0 |
 |  | APD bilatérale totale nette |  | 842 |  | 1 244 | 1 574 | 1 758 | 1 910 | 2 275 |
 |  | APD bilatérale totale nette en % |  | 18% |  | 24% | 27% | 28% | 29% | 29% |
@@ -3852,7 +3852,7 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 |  |  | Total | 639 |  | 641 | 802 | 634 | 622 | 708 |
 | › | Dons hors annulation de dette | Dont subvention nets | 37 |  | 44 | 34 | 42 | 56 | ND |
 | + |  |  | 792 |  | 577 | 881 | 320 | 493 | 721 |
-| + Aide bilatérale | Prêts hors rééchelonnement | bruts | 1 322 |  | 1 163 | 1 558 | 1 099 | 987 | 2 105 |
+| › Aide bilatérale | Prêts hors rééchelonnement | bruts | 1 322 |  | 1 163 | 1 558 | 1 099 | 987 | 2 105 |
 |  | Annulations de dette et refinancements |  | 2 |  | 0 | 72 | 111 | 15 | 0 |
 |  | APD bilatérale totale nette |  | 1 439 |  | 1 431 | 1 291 | 1 065 | 1 130 | 1429 |
 |  | APD bilatérale totale nette en % |  | 31% |  | 25% | 30% | 17% | 17% | 18% |

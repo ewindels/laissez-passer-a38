@@ -1006,16 +1006,16 @@ La répartition par BOP des crédits mis à disposition par le responsable de pr
 | BOP | Mises à disposition 2022 et reports AEANE de 2021 sur 2022 › AE | Mises à disposition 2022 et reports AEANE de 2021 sur 2022 › CP | Consommation 2022 › AE | Consommation 2022 › CP |
 | --- | --- | --- | --- | --- |
 | ministère des armées | 178 029 671 | 100 808 000 | 173 168 215 | 92 732 085 |
-| + ministère de l’agriculture et de l’alimentation | 10 716 141 | 11 722 706 | 10 358 634 | 9 933 770 |
-| + ministère de la transition écologique | 11 869 826 | 9 183 033 | 7 840 421 | 8 350 809 |
-| + ministère de l’économie, des finances et de la relance | 29 775 505 | 27 230 341 | 21 828 218 | 26 310 331 |
+| ministère de l’agriculture et de l’alimentation | 10 716 141 | 11 722 706 | 10 358 634 | 9 933 770 |
+| ministère de la transition écologique | 11 869 826 | 9 183 033 | 7 840 421 | 8 350 809 |
+| ministère de l’économie, des finances et de la relance | 29 775 505 | 27 230 341 | 21 828 218 | 26 310 331 |
 | ministère de l’intérieur | 21 800 487 | 17 076 980 | 13 057 746 | 15 271 418 |
-| + ministère de la justice | 7 986 223 | 4 299 091 | 5 370 598 | 4 276 058 |
-| + ministère de l’Europe et des affaires étrangères | 78 163 202 | 27 913 120 | 26 387 466 | 27 509 084 |
-| + ministère de la culture | 5 857 043 | 8 381 434 | 5 708 047 | 8 112 738 |
+| ministère de la justice | 7 986 223 | 4 299 091 | 5 370 598 | 4 276 058 |
+| ministère de l’Europe et des affaires étrangères | 78 163 202 | 27 913 120 | 26 387 466 | 27 509 084 |
+| ministère de la culture | 5 857 043 | 8 381 434 | 5 708 047 | 8 112 738 |
 | ministère de l’éducation nationale, de la jeunesse et des sports | 12 767 590 | 4 811 485 | 8 544 471 | 4 564 347 |
-| + ministère de l’enseignement supérieur, recherche et innovation | 21 896 397 | 12 262 181 | 18 842 315 | 12 025 097 |
-| + ministères sociaux | 1 145 787 | 416 160 | 189 332 | 220 924 |
+| ministère de l’enseignement supérieur, recherche et innovation | 21 896 397 | 12 262 181 | 18 842 315 | 12 025 097 |
+| ministères sociaux | 1 145 787 | 416 160 | 189 332 | 220 924 |
 | Services du Premier ministre | 21 676 544 | 15 901 200 | 5 459 606 | 14 373 186 |
 | Support DIE et dépenses transverses | 26 674 145 | 28 362 706 | 22 363 682 | 18 863 070 |
 | Total des BOP centraux | 428 358 562 | 268 368 436 | 319 118 752 | 242 542 915 |

@@ -271,12 +271,12 @@ Présentation du budget 2023
 | --- | --- | --- |
 | Dotation loi de finances | 105 300 000 | 110 459 700 |
 | Produits propres | 1 480 000 | 1 600 000 |
-| + recettes de la restauration | 590 000 | 590 000 |
-| + produits locatifs | 198 000 | 198 000 |
-| + participations des parents aux frais de la crèche | 70 000 | 70 000 |
+| recettes de la restauration | 590 000 | 590 000 |
+| produits locatifs | 198 000 | 198 000 |
+| participations des parents aux frais de la crèche | 70 000 | 70 000 |
 | redevances, concessions | 210 000 | 330 000 |
-| + ventes de véhicules | 32 000 | 32 000 |
-| + autres produits | 380 000 | 380 000 |
+| ventes de véhicules | 32 000 | 32 000 |
+| autres produits | 380 000 | 380 000 |
 | Sous-total recettes | 106 780 000 | 112 059 700 |
 | Prélèvement sur les disponibilités | 2 400 000 | 2 368 894 |
 | TOTAL | 109 180 000 | 114 428 594 |

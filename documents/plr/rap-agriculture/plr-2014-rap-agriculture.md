@@ -2225,10 +2225,10 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 | GIP - Pulvés |  | 2 |  |  |  | 4 |  |  |  | 2 |  |  |
 | IFCE - Institut français du cheval et de l'équitation |  | 890 | 38 | 35 |  | 865 | 39 | 36 |  | 862 | 33 | 30 |
 | + |  |  |  |  |  | 911 | 43 | 40 |  | 886 | 35 | 32 |
-| INAO - Institut national de l'origine et |  | 244 |  |  |  | 243 |  |  |  | 239 |  |  |
-| + de la qualité |  |  |  |  |  | 246 |  |  |  | 238 |  |  |
-| ODEADOM - Office de |  | 39 |  |  |  | 39 |  |  |  | 39 |  |  |
-| + développement de l'économie agricole d'Outre-mer |  |  |  |  |  | 41 |  |  |  | 40 |  |  |
+| INAO - Institut national de l'origine et de la qualité |  | 244 |  |  |  | 243 |  |  |  | 239 |  |  |
+| + |  |  |  |  |  | 246 |  |  |  | 238 |  |  |
+| ODEADOM - Office de développement de l'économie agricole d'Outre-mer |  | 39 |  |  |  | 39 |  |  |  | 39 |  |  |
+| + |  |  |  |  |  | 41 |  |  |  | 40 |  |  |
 | Total ETP |  | 4 218 | 216 | 48 |  | 4 150 | 277 | 55 |  | 4 105 | 298 | 48 |
 | Total ETPT |  | 1 253 |  |  |  | 2 418 | 48 | 40 |  | 4 208 | 368 | 46 |
 <!-- /tableau -->
@@ -2515,7 +2515,7 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | Programme 316 "soutien exceptionnel à l'activité économique et à l'emploi" | 79 | 13 | 33 | 1 | 126 |
 | Programme 775 "Développement et transfert en agriculture" | 39 | 5 |  | 1 | 45 |
 | Programme 776 " Recherche appliquée et innovation en agriculture" | 10 | 2 | 14 |  | 26 |
-| + Programmes 791 et 792 "Avance au titre du paiement de l'aide à l'acquisition de véhicules | 1 266 | 330 | 251 007 | 142 | 252 745 |
+| Programmes 791 et 792 "Avance au titre du paiement de l'aide à l'acquisition de véhicules | 1 266 | 330 | 251 007 | 142 | 252 745 |
 | + | 811 | 228 | 231 876 | 60 | 232 975 |
 | propres / Avances au titre du paiement de la majoration de l'aide à l'acquisition de véhicules propres en cas de destruction simultanée d'un véhicule de plus de 15 ans" |  |  |  |  |  |
 | Total des crédits prévus | 134 783 | 49 297 | 18 175 469 | 37 514 | 18 397 063 |

@@ -1140,7 +1140,7 @@ La contribution de la France au budget de l’UE de 2006 à 2018
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  |  |  |  |  |  |  |  |
 | › | ancien périmètre (… - 2009) | 17 995 | 18 697 | 18 400 | 18 900 | 19 500 | 20 087 | 21 200 |
-| + | nouveau périmètre (2010 - …) |  | 16 709 | 16 123 | 16 957 | 18 153 | 18 235 | 18 878 |
+| › | nouveau périmètre (2010 - …) |  | 16 709 | 16 123 | 16 957 | 18 153 | 18 235 | 18 878 |
 | › Exécution |  |  |  |  |  |  |  |  |
 | › | ancien périmètre (… - 2009) Droits de douane Cotisation sucre et isoglucose | 17 633 1 672 47 | 17 175 1 803 - 27 | 18 700 1 772 306 | 19 994 1 625 41 | 19 434 1 796 41 | 20 293 2 013 49 | 21 030 1 925 53 |
 | › | nouveau périmètre (2010 - …) Ressource TVA dont correction britannique Ressource RNB Autre prélèvements Versement exceptionnel | 15 914 4 327 1 420 11 581 7 | 15 400 4 441 1 327 10 959 0 | 16 622 4 714 1 723 11 906 2 | 18 328 3 630 1 522 14 697 1 | 17 598 3 278 898 14 317 2 - | 18 231 3 883 966 14 341 7 - | 19 052 3 877 1 000 15 168 7 - |
@@ -1153,7 +1153,7 @@ La contribution de la France au budget de l’UE de 2006 à 2018
 | en M€ |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 (LFI) | 2019 (PLF) |
 | LFI |  |  |  |  |  |  |  |  |
 | › | ancien périmètre (… - 2009) | 22 352 | 22 941 | 22 768 | 21 021 | 18 559 | 22 099 | 23 622 |
-| + | nouveau périmètre (2010 - …) | 20 435 | 20 224 | 20 742 | 20 169 | 18 690 | 19 912 | 21 515 |
+| › | nouveau périmètre (2010 - …) | 20 435 | 20 224 | 20 742 | 20 169 | 18 690 | 19 912 | 21 515 |
 | › Exécution |  |  |  |  |  |  |  |  |
 | › | ancien périmètre (… - 2009) Droits de douane Cotisation sucre et isoglucose | 24 343 1 832 54 | 22 264 1 935 - 19 | 21 839 2 096 41 | 21 021 1 984 41 | 18 559 2 179 - | 22 099 2 187 - | 23 622 2 106 - |
 | › | nouveau périmètre (2010 - …) | 22 456 | 20 347 | 19 702 | 18 996 | 16 380 | 19 912 | 21 515 |
@@ -1278,12 +1278,12 @@ Le prélèvement sur recettes au profit de l’UE : de la LFI à l’exécution 
 | Loi de finances initiale | 17 995 | 18 697 | 18 400 | 18 900 | 18 153 | 18 235 | 18 878 | 20 435 | 20 224 | 20 742 | 20 169 | 18 690 |
 | Variation de la ressource RNB | - 503 | -1 382 | 377 | 1 823 | - 45 | - 382 | 195 | 2 026 | 57 | -1 118 | -1 283 | -2 387 |
 | dont impact de la variation du taux d'appel | - 15 | - 53 | 727 | 1 753 | 657 | - 132 | 266 | 2 132 | 57 | - 438 | -1 229 | -2 166 |
-| + des dépenses à financer inscrites au budget de l'Union | - 77 | - 102 | - 21 | - 64 | 104 |  |  | 1 855 |  | - 96 | -1 092 | -1 167 |
-| + de la sous-consommation des réserves (fonds de garantie, aide d'urgence) | - 16 |  |  |  |  |  |  |  |  |  |  |  |
-| + du solde de l'exercice précédent | 394 | 62 | 722 | 390 | 720 | 96 | 52 | - 163 |  | - 67 | - 53 | - 817 |
+| des dépenses à financer inscrites au budget de l'Union | - 77 | - 102 | - 21 | - 64 | 104 |  |  | 1 855 |  | - 96 | -1 092 | -1 167 |
+| de la sous-consommation des réserves (fonds de garantie, aide d'urgence) | - 16 |  |  |  |  |  |  |  |  |  |  |  |
+| du solde de l'exercice précédent | 394 | 62 | 722 | 390 | 720 | 96 | 52 | - 163 |  | - 67 | - 53 | - 817 |
 | du produit des recettes diverses du budget communautaire | - 17 | - 26 | - 159 | 101 | - 29 | 2 | - 23 | - 243 | - 247 | - 16 | - 3 | - 328 |
-| + du produit de la ressource TVA au niveau de l'UE | - 209 | - 109 | 153 | 355 | 111 | - 54 | - 8 | 56 |  | 37 | - 19 | 1 |
-| + du produit des ressources propres traditionnelles au niveau de l'UE | - 90 | 122 | 32 | 971 | - 250 | - 175 | 246 | 628 | 304 | - 297 | - 63 | 145 |
+| du produit de la ressource TVA au niveau de l'UE | - 209 | - 109 | 153 | 355 | 111 | - 54 | - 8 | 56 |  | 37 | - 19 | 1 |
+| du produit des ressources propres traditionnelles au niveau de l'UE | - 90 | 122 | 32 | 971 | - 250 | - 175 | 246 | 628 | 304 | - 297 | - 63 | 145 |
 | dont impact de la variation des bases RNB des États membres | 29 | - 447 | 245 | 1 109 | - 76 | - 262 | 37 | - 93 |  | - 328 | - 53 | 158 |
 | dont soldes de ressource RNB sur les exercices antérieurs | 103 | 293 | 322 | 34 | - 48 | 12 | 64 | - 12 |  | 300 | 0 | - 379 |
 | dont BR année N-1 pris en compte en année N | - 620 | -1 174 | - 917 | -1 081 | - 578 | 0 | - 173 | 0 |  | - 651 | 0 | 0 |

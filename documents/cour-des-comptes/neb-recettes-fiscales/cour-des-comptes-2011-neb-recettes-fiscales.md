@@ -492,18 +492,18 @@ une législation constante (hors réforme TP)
 |  | Impact 2010 par rapport à 2009 | Coût 2011 par rapport à 2009 |
 | --- | --- | --- |
 | (1) Recettes fiscales en plus = (a+b+c + d) | 19,8 | 11,6 |
-| + (a)Instauration d’une fiscalité nouvelle pour compenser la perte de la TP, recettes affectées transitoirement au budget de l’État en 2010 | 16,5 | 0,8 |
+| (a)Instauration d’une fiscalité nouvelle pour compenser la perte de la TP, recettes affectées transitoirement au budget de l’État en 2010 | 16,5 | 0,8 |
 | Dont création de la contribution foncière des entreprises (CFE) | 4,9 | 0,8 |
 | Dont création de la cotisation sur la valeur ajoutée (CVAE) | 10,3 | 0 |
 | Dont impositions forfaitaires des entreprises de réseau (IFER) | 1,2 | 0,1 |
-| + (b) Impact de la réforme de la TP sur la fiscalité des installations nucléaires | 0,1 | 0,4 |
+| (b) Impact de la réforme de la TP sur la fiscalité des installations nucléaires | 0,1 | 0,4 |
 | © Diminution nette des dégrèvements d’impôts, suite à la suppression du dégrèvement de taxe professionnelle et à la prise en charge du dégrèvement de CVAE | 3,2 | 8,4 |
-| + (d) impact sur l’IR/IS payé par les entreprises : | - | 1,9 |
-| + (2) Recettes fiscales en moins (2) (e +f +g) | -5,3 | -11,7 |
-| + (e) Suppression d'impositions auparavant affectées au budget général | -2,9 | -3,5 |
+| (d) impact sur l’IR/IS payé par les entreprises : | - | 1,9 |
+| (2) Recettes fiscales en moins (2) (e +f +g) | -5,3 | -11,7 |
+| (e) Suppression d'impositions auparavant affectées au budget général | -2,9 | -3,5 |
 | ( f)Perte de recette liée à la baisse des frais d’assiette, de recouvrement, de dégrèvement et de non-valeur | -2,4 | -4,2 |
-| + (g)Transferts de recettes fiscales aux collectivités locales en 2011 d’anciennes taxes affectées au budget de l’Etat (TSCA, DMTO, Tascom) | - | -4 |
-| + (1-2) Total incidence sur les recettes fiscales 2010 et 2011 | 14,5 | -0,1 |
+| (g)Transferts de recettes fiscales aux collectivités locales en 2011 d’anciennes taxes affectées au budget de l’Etat (TSCA, DMTO, Tascom) | - | -4 |
+| (1-2) Total incidence sur les recettes fiscales 2010 et 2011 | 14,5 | -0,1 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -923,13 +923,13 @@ Comparaison entre le scénario initial et l’exécution
 | --- | --- | --- | --- | --- |
 |  |  |  | \+ | - |
 | (1) Exécution 2010 | 254,7 | 253,6 |  | -1,1 |
-| + (2) Croissance spontanée - Prévisions LFI | 14,4 |  |  |  |
-| + (3) Mesures antérieures à la LFI 2011 | -16,3 | -12,6 | 3,7 |  |
+| (2) Croissance spontanée - Prévisions LFI | 14,4 |  |  |  |
+| (3) Mesures antérieures à la LFI 2011 | -16,3 | -12,6 | 3,7 |  |
 | - dont impact réforme TP | -16,8 | -14,6 | 2,2 |  |
 | - Autres | 0,5 | 2,0 | 1,5 |  |
-| + (4) Mesures fiscales nouvelles LFI | 3,3 | 3,2 |  | -0,1 |
-| + (5) Mesures fiscales nouvelles postérieures à la LFI |  | 1,3 | 1,3 |  |
-| + (6) Mesures de périmètre et de transfert | -1,2 | -1,5 |  | -0,3 |
+| (4) Mesures fiscales nouvelles LFI | 3,3 | 3,2 |  | -0,1 |
+| (5) Mesures fiscales nouvelles postérieures à la LFI |  | 1,3 | 1,3 |  |
+| (6) Mesures de périmètre et de transfert | -1,2 | -1,5 |  | -0,3 |
 | (7) Evolution spontanée constatée des recettes fiscales (b) |  | 11,0 |  | -3,4 |
 | Sous-total |  |  | 5,0 | -4,9 |
 | Total 2011 en Prévision (1à 6) et en Réalisation (2 à 7) | 254,9 | 255,0 | 0,1 |  |
@@ -1005,18 +1005,18 @@ fiscales 2011 – prévisions et réalisations
 | Impact pour le budget 2011 de l'Etat | Prévisions de la LFI 2011 › Recettes en plus | Prévisions de la LFI 2011 › Recettes en moins | Exécution 2011 › Recettes en plus | Exécution 2011 › Recettes en moins |
 | --- | --- | --- | --- | --- |
 | Effet brut de réduction des recettes fiscales de l’Etat |  | -12,1 |  | -11,7 |
-| + a) Transfert aux CL de diverses taxes précédemment affectées au Budget de l'Etat |  | -4,1 |  | -4,0 |
+| a) Transfert aux CL de diverses taxes précédemment affectées au Budget de l'Etat |  | -4,1 |  | -4,0 |
 | dont taxe spéciale sur les surfaces commerciales |  | -0,6 |  |  |
-| + droits de mutation à titre onéreux d'immeubles et droits immobiliers |  | -0,3 |  |  |
-| + taxe de publicité foncière |  | -0,1 |  |  |
-| + taxe sur les conventions d'assurance |  | -3,1 |  |  |
+| droits de mutation à titre onéreux d'immeubles et droits immobiliers |  | -0,3 |  |  |
+| taxe de publicité foncière |  | -0,1 |  |  |
+| taxe sur les conventions d'assurance |  | -3,1 |  |  |
 | b) Suppression, à compter de 2010 de diverses impositions liées auparavant à la TP et affectées au Budget de l’Etat |  | -3,7 |  | -3,5 |
 | cotisation nationale de péréquation de la TP |  | ? |  |  |
-| + cotisation minimale de TP |  | -0,6 |  |  |
-| + c) Suppression des frais d’assiette et de recouvrement de la TP qui étaient perçus par l'Etat |  | -4,3 |  | -4,2 |
+| cotisation minimale de TP |  | -0,6 |  |  |
+| c) Suppression des frais d’assiette et de recouvrement de la TP qui étaient perçus par l'Etat |  | -4,3 |  | -4,2 |
 | Hausse de certaines recettes fiscales nettes | 10,3 |  | 11,6 |  |
-| + augmentation du produit de la taxe sur les installations nucléaires | 0,2 |  | 0,4 |  |
-| + fin des dégrèvements associés à la TP | 7,7 |  | 8,1 |  |
+| augmentation du produit de la taxe sur les installations nucléaires | 0,2 |  | 0,4 |  |
+| fin des dégrèvements associés à la TP | 7,7 |  | 8,1 |  |
 | Augmentation de l'IS et de l'IR | 2,4 |  | 1,9 |  |
 | Affectation transitoire au budget de l'Etat en 2010 (reste de recouvrements en 2011) des nouvelles impositions affectées au budget de l'Etat | Non prévu |  | 0,9 |  |
 | Diminution des dégrèvements d'impôt d'Etat |  |  | 0,3 |  |

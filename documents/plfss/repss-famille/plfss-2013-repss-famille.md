@@ -1191,16 +1191,16 @@ Finalité : Cet indicateur vise à mesurer les écarts de niveau de vie selon la
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | sans enfant | 100 | -4,0 % | 0,3 % | -1,3 % | 95,0 | 0,0 % | 0,4 % | 95,2 |  |
 | + | 26 230 |  |  |  | 24 908 |  |  | 24 977 |  |
-| + avec 1 enfant | 84,3 | -3,9 % | 1,6 % | -0,7 % | 81,7 | 5,8 % | 0,1 % | 86,8 |  |
+| avec 1 enfant | 84,3 | -3,9 % | 1,6 % | -0,7 % | 81,7 | 5,8 % | 0,1 % | 86,8 |  |
 | + | 22 107 |  |  |  | 21 426 |  |  | 22 760 |  |
 | avec 2 enfants | 76,0 | -3,9 % | 2,9 % | -1,0 % | 74,4 | 9,1 % | 0,2 % | 81,3 |  |
 | + | 19 942 |  |  |  | 19 524 |  |  | 21 320 |  |
-| + avec 3 enfants ou + | 51,3 | -2,6 % | 3,5 % | -0,2 % | 51,6 | 24,5 % | 1,0 % | 65,0 |  |
+| avec 3 enfants ou + | 51,3 | -2,6 % | 3,5 % | -0,2 % | 51,6 | 24,5 % | 1,0 % | 65,0 |  |
 | + | 13 452 |  |  |  | 13 541 |  |  | 17 055 |  |
 | Célibataires |  |  |  |  |  |  |  |  |  |
 | › sans enfant | 100 | -3,1 % | 0,1 % | -2,1 % | 95,0 | 0,0 % | 1,8 % | 97,2 |  |
 | + | 18 986 |  |  |  | 18 040 |  |  | 18 462 |  |
-| + avec 1 enfant | 68,2 | -3,0 % | 3,1 % | -0,9 % | 67,6 | 5,0 % | 10,6 % | 77,5 |  |
+| › avec 1 enfant | 68,2 | -3,0 % | 3,1 % | -0,9 % | 67,6 | 5,0 % | 10,6 % | 77,5 |  |
 | + | 12 948 |  |  |  | 12 836 |  |  | 14 705 |  |
 | › avec 2 enfants ou + | 44,2 | -1,2 % | 1,8 % | 0,6 % | 44,8 | 32,4 % | 17,3 % | 69,2 |  |
 | + | 8 395 |  |  |  | 8 497 |  |  | 13 142 |  |
@@ -1303,7 +1303,7 @@ Proportion d’enfants vivant dans une famille où les parents sont sans emploi 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ensemble des ménages avec enfants | enfants de tout âge | 8,3 | 9,4 | 9,8 | 9,9 | Réduction |  |
 | + | moins de 6 ans | 9,2 | 10,3 | 11 | 10,8 |  |  |
-| + familles monoparentales | enfants de tout âge | 33,2 | 34,4 | 35,2 | 35,3 |  |  |
+| familles monoparentales | enfants de tout âge | 33,2 | 34,4 | 35,2 | 35,3 |  |  |
 | + | moins de 6 ans | 46,9 | 51,5 | 51,5 | 50,4 |  |  |
 | › familles nombreuses (1) | enfants de tout âge | 11,7 | 12,6 | 13,1 | 14,2 |  |  |
 | + | moins de 6 ans | 13,5 | 14,7 | 15,7 | 17 |  |  |

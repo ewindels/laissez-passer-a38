@@ -450,18 +450,18 @@ Tableau 4 : Financement de l’État vers les régimes spéciaux et vers d’aut
 | Régime | Caisse gestionnaire | Nombre de cotisants | Bénéficiaires Droits directs | Droits dérivés | Dépenses du régime | Financement Etat Subvention de l'Etat | Taxes affectées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | régime des agents de la SNCF | CPRP-SNCF | 123 019 | 171 339 | 72 220 | 5 233 | 3 252 | - |
-| + régime des agents de la RATP | CRP-RATP | 42 444 | 39 484 | 11 150 | 1 226 | 737 | - |
-| + salariés de la branche des Industries électriques et gazières (IEG) | CNIEG | 135 427 | 139 636 | 40 255 | 8 059 | - | 1 721 |
-| + régime des marins * | ENIM | 27 580 | 64 709 | 41 048 | 1 012 | 799 | - |
+| régime des agents de la RATP | CRP-RATP | 42 444 | 39 484 | 11 150 | 1 226 | 737 | - |
+| salariés de la branche des Industries électriques et gazières (IEG) | CNIEG | 135 427 | 139 636 | 40 255 | 8 059 | - | 1 721 |
+| régime des marins * | ENIM | 27 580 | 64 709 | 41 048 | 1 012 | 799 | - |
 | régime des employés des mines | CANSSM | 1 027 | 108 888 | 104 677 | 1 212 | 993 | 4 |
-| + régime des employés de la SEITA | APC-Humanis | 0 | 6 986 |  | 136 | 136 | - |
-| + régime des agents de l'Opéra national de Paris | CROPERA | 2 059 | 1 480 | 361 | 31 | 18 | 0 |
-| + régime des agents de la Comédie-Française | CR-CF | 346 | 341 | 109 | 6 | 4 | - |
+| régime des employés de la SEITA | APC-Humanis | 0 | 6 986 |  | 136 | 136 | - |
+| régime des agents de l'Opéra national de Paris | CROPERA | 2 059 | 1 480 | 361 | 31 | 18 | 0 |
+| régime des agents de la Comédie-Française | CR-CF | 346 | 341 | 109 | 6 | 4 | - |
 | régime des clercs et employés de notaires** | CRPCEN | 62 854 | 71 568 | 7 663 | 886 | - | 414 |
-| + régime des avocats*** | CNBF | 73 092 | 15 778 | 3 945 | 364 | - | 5 |
+| régime des avocats*** | CNBF | 73 092 | 15 778 | 3 945 | 364 | - | 5 |
 | Total |  | 467 847 |  |  | 18 166 | 5 940 | 2 144 |
 | régime de base des non-salariés agricoles | CCMSA | 445 511 | 1 158 799 | 95 664 | 7 044 | - | 2 909 |
-| + régime complémentaire obligatoire (RCO) des non-salariés agricoles | CCMSA | 445 350 | 631 061 | 28 386 | 917 | - | 316 |
+| régime complémentaire obligatoire (RCO) des non-salariés agricoles | CCMSA | 445 350 | 631 061 | 28 386 | 917 | - | 316 |
 | Total régime des non-salariés agricoles (base et complémentaire) | CCMSA |  |  |  | 7 961 | 0 | 3 225 |
 <!-- /tableau -->
 
@@ -5968,16 +5968,16 @@ pour motif d’ancienneté, par sexe
 |  |  | 2004 | 2005 | … | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | hommes | 55,4 | 55,5 | … | 56,5 | 57,0 | 57,5 | 58,0 | 58,4 | 58,7 | 59,0 | 59,3 | 59,6 | 59,8 | 59,9 |
-| + Actifs | femmes | 56,1 | 56,2 | … | 57,6 | 58,0 | 58,2 | 58,6 | 59,0 | 59,1 | 59,4 | 59,6 | 59,7 | 59,7 | 60,1 |
-| + | ensemble | 55,7 | 55,8 | … | 56,9 | 57,4 | 57,7 | 58,2 | 58,6 | 58,9 | 59,1 | 59,4 | 59,7 | 59,8 | 60,0 |
-| + | hommes | 60,8 | 60,9 | … | 61,5 | 62,0 | 62,3 | 62,6 | 62,7 | 62,7 | 62,8 | 63,0 | 63,1 | 63,2 | 63,9 |
+| Actifs | femmes | 56,1 | 56,2 | … | 57,6 | 58,0 | 58,2 | 58,6 | 59,0 | 59,1 | 59,4 | 59,6 | 59,7 | 59,7 | 60,1 |
+|  | ensemble | 55,7 | 55,8 | … | 56,9 | 57,4 | 57,7 | 58,2 | 58,6 | 58,9 | 59,1 | 59,4 | 59,7 | 59,8 | 60,0 |
+|  | hommes | 60,8 | 60,9 | … | 61,5 | 62,0 | 62,3 | 62,6 | 62,7 | 62,7 | 62,8 | 63,0 | 63,1 | 63,2 | 63,9 |
 | › Sédentaires | femmes | 60,5 | 60,6 | … | 60,3 | 61,6 | 61,8 | 62,1 | 62,4 | 62,4 | 62,6 | 62,8 | 62,8 | 63,0 | 63,5 |
-| + | ensemble | 60,6 | 60,7 | … | 61,4 | 61,8 | 62,1 | 62,3 | 62,6 | 62,6 | 62,7 | 62,9 | 62,9 | 63,1 | 63,7 |
-| + | hommes | 58,2 | 58,3 | … | 59,8 | 60,4 | 60,8 | 61,1 | 61,3 | 61,4 | 61,5 | 61,9 | 62,1 | 62,3 | 62,6 |
+| › | ensemble | 60,6 | 60,7 | … | 61,4 | 61,8 | 62,1 | 62,3 | 62,6 | 62,6 | 62,7 | 62,9 | 62,9 | 63,1 | 63,7 |
+| › | hommes | 58,2 | 58,3 | … | 59,8 | 60,4 | 60,8 | 61,1 | 61,3 | 61,4 | 61,5 | 61,9 | 62,1 | 62,3 | 62,6 |
 | Ensemble |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | femmes | 59,1 | 59,2 | … | 60,6 | 61,0 | 61,2 | 61,5 | 61,8 | 61,8 | 62,0 | 62,2 | 62,3 | 62,4 | 62,7 |
 | › des civils |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| + | ensemble | 58,7 | 58,7 | … | 60,2 | 60,7 | 61,0 | 61,3 | 61,5 | 61,6 | 61,7 | 62,0 | 62,2 | 62,3 | 62,7 |
+| › | ensemble | 58,7 | 58,7 | … | 60,2 | 60,7 | 61,0 | 61,3 | 61,5 | 61,6 | 61,7 | 62,0 | 62,2 | 62,3 | 62,7 |
 <!-- /tableau -->
 
 Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté.
@@ -6182,12 +6182,12 @@ direct par versant et catégorie statutaire
 |  | Catégorie A | 6 222 | 2 367 € | 65,5% | 63,5% |
 |  | Catégorie B | 6 427 | 1 660 € | 63,4% | 61,8% |
 |  | Catégorie C | 33 507 | 1 051 € | 47,5% | 46,7% |
-| + | non renseigné | 114 | 1 155 € | 37,2% | 36,9% |
+|  | non renseigné | 114 | 1 155 € | 37,2% | 36,9% |
 |  | Fonction publique hospitalière | 22 372 | 1 615 € | 57,0% | 56,6% |
 |  | Catégorie A | 3 920 | 2 268 € | 64,4% | 62,9% |
 |  | Catégorie B | 6 036 | 1 793 € | 61,1% | 60,9% |
 |  | Catégorie C | 12 256 | 1 326 € | 52,9% | 52,6% |
-| + | non renseigné | 160 | 1 087 € | 38,6% | 38,8% |
+|  | non renseigné | 160 | 1 087 € | 38,6% | 38,8% |
 |  | Ensemble CNRACL (FPT/FPH) | 68 642 | 1 412 € | 53,7% | 52,9% |
 |  | e : DGFiP - Service des retraites de l'État, CNRACL. Champ : Nouveaux retraités ayant droit dont la pension est entrée en paie |  |  |  |  |
 <!-- /tableau -->
@@ -6311,11 +6311,11 @@ les régimes de retraite des agents des trois fonctions publiques sur la périod
 | en Md€ courants | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | FPE | 0,02 | -0,01 | -0,02 | -0,06 | -0,10 | -0,12 | -0,10 |
-| + dépense supplémentaire liée aux départs anticipés | 0,03 | 0,07 | 0,11 | 0,18 | 0,25 | 0,28 | 0,26 |
-| + impact en recette - relèvement du taux de cotisation | 0,05 | 0,06 | 0,09 | 0,12 | 0,15 | 0,16 | 0,16 |
+| dépense supplémentaire liée aux départs anticipés | 0,03 | 0,07 | 0,11 | 0,18 | 0,25 | 0,28 | 0,26 |
+| impact en recette - relèvement du taux de cotisation | 0,05 | 0,06 | 0,09 | 0,12 | 0,15 | 0,16 | 0,16 |
 | CNRACL | 0,01 | 0,03 | 0,02 | -0,02 | -0,03 | -0,08 | -0,10 |
-| + dépense supplémentaire liée aux départs anticipés | 0,01 | 0,06 | 0,12 | 0,22 | 0,28 | 0,34 | 0,36 |
-| + impact en recette - relèvement du taux de cotisation | 0,02 | 0,09 | 0,14 | 0,2 | 0,25 | 0,25 | 0,25 |
+| dépense supplémentaire liée aux départs anticipés | 0,01 | 0,06 | 0,12 | 0,22 | 0,28 | 0,34 | 0,36 |
+| impact en recette - relèvement du taux de cotisation | 0,02 | 0,09 | 0,14 | 0,2 | 0,25 | 0,25 | 0,25 |
 | Total 3 FP | 0,03 | 0,02 | 0,00 | -0,08 | -0,13 | -0,20 | -0,20 |
 <!-- /tableau -->
 
@@ -6778,25 +6778,25 @@ Montant mensuel moyen des pensions de droit direct et de droit dérivé civiles 
 | FPE - Pensions civiles hors La Poste et Orange | 2011 1 833 | 2012 1 880 | 2013 1 912 | 2014 1 919 | 2015 1 928 | 2016 1 935 | 2017 1 958 | 2018 1 965 | 2019 1 977 | 2020 1 994 | 2021 2 022 | évolution 2021/2016 +4,47% | en moyenne annuelle +0,88% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | droit direct | 2 054 | 2 105 | 2 138 | 2 144 | 2 152 | 2 157 | 2 180 | 2 185 | 2 197 | 2 212 | 2 239 | \+3,79% | \+0,75% |
-| + droit dérivé | 889 | 910 | 924 | 928 | 932 | 935 | 944 | 950 | 956 | 966 | 980 | \+4,84% | \+0,95% |
+| droit dérivé | 889 | 910 | 924 | 928 | 932 | 935 | 944 | 950 | 956 | 966 | 980 | \+4,84% | \+0,95% |
 | FPE - Toutes pensions civiles | 1 798 | 1 843 | 1 871 | 1 876 | 1 883 | 1 888 | 1 908 | 1 913 | 1 924 | 1 939 | 1 963 | \+4,01% | \+0,79% |
-| + droit direct | 1 997 | 2 046 | 2 075 | 2 079 | 2 085 | 2 089 | 2 109 | 2 113 | 2 123 | 2 138 | 2 162 | \+3,53% | \+0,70% |
-| + droit dérivé | 874 | 894 | 908 | 912 | 915 | 918 | 927 | 932 | 938 | 947 | 960 | \+4,53% | \+0,89% |
+| droit direct | 1 997 | 2 046 | 2 075 | 2 079 | 2 085 | 2 089 | 2 109 | 2 113 | 2 123 | 2 138 | 2 162 | \+3,53% | \+0,70% |
+| droit dérivé | 874 | 894 | 908 | 912 | 915 | 918 | 927 | 932 | 938 | 947 | 960 | \+4,53% | \+0,89% |
 | FPE - Pensions militaires | 1 365 | 1 398 | 1 413 | 1 416 | 1 423 | 1 425 | 1 440 | 1 440 | 1 442 | 1 449 | 1 452 | \+1,90% | \+0,38% |
-| + droit direct | 1 661 | 1 695 | 1 707 | 1 704 | 1 706 | 1 704 | 1 716 | 1 711 | 1 708 | 1 710 | 1 707 | \+0,16% | \+0,03% |
-| + droit dérivé | 721 | 740 | 753 | 756 | 760 | 761 | 769 | 769 | 770 | 774 | 784 | \+3,08% | \+0,61% |
+| droit direct | 1 661 | 1 695 | 1 707 | 1 704 | 1 706 | 1 704 | 1 716 | 1 711 | 1 708 | 1 710 | 1 707 | \+0,16% | \+0,03% |
+| droit dérivé | 721 | 740 | 753 | 756 | 760 | 761 | 769 | 769 | 770 | 774 | 784 | \+3,08% | \+0,61% |
 | Pensions des ouvriers d'Etat (FSPOEIE) | 1 390 | 1 428 | 1 455 | 1 470 | 1 487 | 1 496 | 1 516 | 1 545 | 1 559 | 1 586 | 1 607 | \+7,41% | \+1,44% |
-| + droit direct | 1 713 | 1 760 | 1 789 | 1 801 | 1 816 | 1 823 | 1 846 | 1 871 | 1 887 | 1 914 | 1 938 | \+6,32% | \+1,23% |
-| + droit dérivé | 776 | 791 | 806 | 808 | 812 | 815 | 824 | 828 | 834 | 844 | 851 | \+4,48% | \+0,88% |
+| droit direct | 1 713 | 1 760 | 1 789 | 1 801 | 1 816 | 1 823 | 1 846 | 1 871 | 1 887 | 1 914 | 1 938 | \+6,32% | \+1,23% |
+| droit dérivé | 776 | 791 | 806 | 808 | 812 | 815 | 824 | 828 | 834 | 844 | 851 | \+4,48% | \+0,88% |
 | Pensions de la FPT (CNRACL) | 1 119 | 1 141 | 1 157 | 1 159 | 1 161 | 1 162 | 1 174 | 1 176 | 1 182 | 1 193 | 1 199 | \+3,20% | \+0,63% |
-| + droit direct | 1 239 | 1 262 | 1 275 | 1 275 | 1 275 | 1 274 | 1 284 | 1 283 | 1 287 | 1 296 | 1 301 | \+2,11% | \+0,42% |
-| + droit dérivé | 593 | 603 | 610 | 609 | 608 | 606 | 610 | 609 | 611 | 615 | 617 | \+1,82% | \+0,36% |
+| droit direct | 1 239 | 1 262 | 1 275 | 1 275 | 1 275 | 1 274 | 1 284 | 1 283 | 1 287 | 1 296 | 1 301 | \+2,11% | \+0,42% |
+| droit dérivé | 593 | 603 | 610 | 609 | 608 | 606 | 610 | 609 | 611 | 615 | 617 | \+1,82% | \+0,36% |
 | Pensions de la FPH (CNRACL) | 1 267 | 1 299 | 1 321 | 1 327 | 1 333 | 1 339 | 1 357 | 1 364 | 1 373 | 1 387 | 1 399 | \+4,45% | \+0,87% |
-| + droit direct | 1 335 | 1 368 | 1 391 | 1 397 | 1 404 | 1 410 | 1 429 | 1 437 | 1 446 | 1 461 | 1 473 | \+4,44% | \+0,87% |
-| + droit dérivé | 612 | 625 | 635 | 636 | 637 | 638 | 644 | 646 | 649 | 655 | 660 | \+3,49% | \+0,69% |
+| droit direct | 1 335 | 1 368 | 1 391 | 1 397 | 1 404 | 1 410 | 1 429 | 1 437 | 1 446 | 1 461 | 1 473 | \+4,44% | \+0,87% |
+| droit dérivé | 612 | 625 | 635 | 636 | 637 | 638 | 644 | 646 | 649 | 655 | 660 | \+3,49% | \+0,69% |
 | Ensemble des pensions de la CNRACL | 1 189 | 1 216 | 1 234 | 1 237 | 1 241 | 1 244 | 1 258 | 1 261 | 1 268 | 1 279 | 1 287 | \+3,48% | \+0,69% |
-| + droit direct | 1 287 | 1 315 | 1 333 | 1 335 | 1 338 | 1 340 | 1 353 | 1 356 | 1 361 | 1 372 | 1 379 | \+2,95% | \+0,58% |
-| + droit dérivé | 599 | 610 | 618 | 617 | 617 | 616 | 621 | 621 | 623 | 628 | 631 | \+2,41% | \+0,48% |
+| droit direct | 1 287 | 1 315 | 1 333 | 1 335 | 1 338 | 1 340 | 1 353 | 1 356 | 1 361 | 1 372 | 1 379 | \+2,95% | \+0,58% |
+| droit dérivé | 599 | 610 | 618 | 617 | 617 | 616 | 621 | 621 | 623 | 628 | 631 | \+2,41% | \+0,48% |
 
 Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les donnés 2000 à 2010 sont disponibles dans les rapports précédents.
 <!-- /tableau -->
@@ -6879,22 +6879,22 @@ Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les
 | Pour les pensions de droits directs |  | FPE - Pensions civiles hors La Poste et Orange | FPE - Toutes pensions civiles | FPE - Pensions militaires | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Effectif total du régime |  | 1 336 888 | 1 630 988 | 395 544 | 710 641 | 594 252 |
-| + | bénéficiaires | 170 566 | 184 770 | 605 | 44 044 | 25 555 |
+|  | bénéficiaires | 170 566 | 184 770 | 605 | 44 044 | 25 555 |
 | › bonifications pour services hors d'Europe ("de dépaysement") |  |  |  |  |  |  |
-| + | durée moyenne | 16,8 | 16,9 | 4,4 | 15,6 | 19,8 |
+| › | durée moyenne | 16,8 | 16,9 | 4,4 | 15,6 | 19,8 |
 |  | bénéficiaires | 658 151 | 770 845 | 24 495 | 294 422 | 387 772 |
 | bonifications pour enfant |  |  |  |  |  |  |
-| + | durée moyenne | 8,5 | 8,4 | 7,8 | 8,3 | 8,7 |
-| + | bénéficiaires | 82 809 | 110 456 | 393 055 | 5 424 | 2 061 |
+|  | durée moyenne | 8,5 | 8,4 | 7,8 | 8,3 | 8,7 |
+|  | bénéficiaires | 82 809 | 110 456 | 393 055 | 5 424 | 2 061 |
 | bonifications pour bénéfices de campagne ou du cinquième |  |  |  |  |  |  |
 |  | durée moyenne | 5,1 | 5,1 | 28,0 | 3,2 | 3,1 |
-| + | bénéficiaires | 7 583 | 8 715 | 189 985 | 2 102 | 40 |
+|  | bénéficiaires | 7 583 | 8 715 | 189 985 | 2 102 | 40 |
 | bonifications pour services aériens ou sous-marins (SASM) |  |  |  |  |  |  |
-| + | durée moyenne | 7,3 | 6,6 | 17,7 | 8,9 | 6,0 |
+|  | durée moyenne | 7,3 | 6,6 | 17,7 | 8,9 | 6,0 |
 |  | bénéficiaires | 15 118 | 15 118 | 37 | n.d. | n.d. |
 | bonifications pour enseignement technique |  |  |  |  |  |  |
-| + | durée moyenne | 16,3 | 16,3 | 13,0 | n.d. | n.d. |
-| + | bénéficiaires | 106 435 | 106 729 | 7 770 | n.d. | n.d. |
+|  | durée moyenne | 16,3 | 16,3 | 13,0 | n.d. | n.d. |
+|  | bénéficiaires | 106 435 | 106 729 | 7 770 | n.d. | n.d. |
 | bonifications ne relevant pas de l'article L12 du CPCMR (2) |  |  |  |  |  |  |
 |  | durée moyenne | 19,0 | 19,0 | 5,7 | n.d. | n.d. |
 
@@ -7903,24 +7903,24 @@ Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les
 | Pour les pensions de droits directs | Pour les pensions de droits directs | Pensions civiles de la FPE hors La Poste et Orange | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Effectif de pensions de droit direct entrées en paiement bonifications pour services hors d'Europe ("de dépaysement") |  | 46 279 | 57 087 | 12 361 | 46 270 | 22 372 |
-| + | bénéficiaires | 4 714 | 5 097 | 0 | 1 051 | 511 |
-| + | durée moyenne | 20,7 | 20,8 | 0,0 | 35,6 | 35,7 |
-| + | bénéficiaires | 21 961 | 25 720 | 440 | 20 986 | 14 529 |
+|  | bénéficiaires | 4 714 | 5 097 | 0 | 1 051 | 511 |
+|  | durée moyenne | 20,7 | 20,8 | 0,0 | 35,6 | 35,7 |
+|  | bénéficiaires | 21 961 | 25 720 | 440 | 20 986 | 14 529 |
 | › bonifications pour enfant |  |  |  |  |  |  |
 |  | durée moyenne | 8,1 | 8,0 | 6,3 | 7,4 | 7,6 |
-| + | bénéficiaires | 446 | 619 | 9 830 | 453 | 126 |
+|  | bénéficiaires | 446 | 619 | 9 830 | 453 | 126 |
 | bonifications pour bénéfices de campagne |  |  |  |  |  |  |
-| + | durée moyenne | 3,5 | 3,4 | 13,2 | 3,3 | 3,1 |
+|  | durée moyenne | 3,5 | 3,4 | 13,2 | 3,3 | 3,1 |
 | › bonifications pour services aériens ou sous-marins (SASM) | bénéficiaires | 167 | 174 | 7 259 | 199 | 6 |
-| + | durée moyenne | 8,8 | 8,6 | 11,2 | 8,8 | 6,2 |
-| + | bénéficiaires | 203 | 203 | 4 |  |  |
+| › | durée moyenne | 8,8 | 8,6 | 11,2 | 8,8 | 6,2 |
+| › | bénéficiaires | 203 | 203 | 4 |  |  |
 | › bonifications pour enseignement technique |  |  |  |  |  |  |
 |  | durée moyenne | 14,4 | 14,4 | 11 |  |  |
-| + | bénéficiaires |  |  | 12 101 |  |  |
+|  | bénéficiaires |  |  | 12 101 |  |  |
 | bonifications du cinquième militaire |  |  |  |  |  |  |
-| + | durée moyenne |  |  | 16,4 |  |  |
+|  | durée moyenne |  |  | 16,4 |  |  |
 | › bonifications ne relevant pas de l'article L12 du CPCMR (2) | bénéficiaires | 3 099 | 3 099 | 354 |  |  |
-| + | durée moyenne | 19,5 | 19,5 | 5,3 |  |  |
+| › | durée moyenne | 19,5 | 19,5 | 5,3 |  |  |
 
 Sources : DGFiP - Service des retraites de l'État, CNRACL. (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (2) Dans la FPE, attribuées aux policiers, agents de l'administration pénitentiaire, agents des douanes, ingénieurs du contrôle aérien. Pour les militaires : il s'agit des bénéfices d'étude dont bénéficient les officiers (les données ne concernent pas la rémunération des pensions afférentes au grade supérieur prévue à l'article 36 de la loi n° 2013-1168 du 18 décembre 2013 modifiée).
 <!-- /tableau -->

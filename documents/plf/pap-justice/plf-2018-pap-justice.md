@@ -248,11 +248,11 @@ Indicateur P166.1.1 : Délai moyen de traitement des procédures civiles, hors p
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour de Cassation | Mois | 15,7 | 16,4 | 15,5 | 15,5 | 15,5 | 15,5 |
 | Cours d’appel | Mois | 13,3 | 13,9 | 13 | 13,8 | 13,7 | 13 |
-| + ribunaux de grande instance | Mois | 10,8 | 11,1 | 10,6 | 11,3 | 11,2 | 10,5 |
+| ribunaux de grande instance | Mois | 10,8 | 11,1 | 10,6 | 11,3 | 11,2 | 10,5 |
 | GI : juge des enfants (assistance ducative) | Mois | 2,3 | 2,3 | 2,1 | 2,2 | 2,1 | 2,0 |
-| + ribunaux d’instance (dont justice de roximité) | Mois | 5,9 | 5,8 | 5,7 | 5,7 | 5,6 | 5 |
+| ribunaux d’instance (dont justice de roximité) | Mois | 5,9 | 5,8 | 5,7 | 5,7 | 5,6 | 5 |
 | Conseils de prud’hommes | Mois | 16,6 | 17 | 16,3 | 16,9 | 16,7 | 15 |
-| + ribunaux de commerce | Mois | 8,4 | 8,4 | 8,2 | 8,3 | 8,1 | 7,5 |
+| ribunaux de commerce | Mois | 8,4 | 8,4 | 8,2 | 8,3 | 8,1 | 7,5 |
 <!-- /tableau -->
 
 ### OBJECTIF MJA.2 (P107.1) : Favoriser la réinsertion
@@ -7647,9 +7647,9 @@ Pour l'année 2018, les crédits hors titre 2 du programme 310 (hors fonds de co
 | --- | --- | --- |
 | Total programme | 595 108 675 | 257 670 212 |
 | Action sociale | 25 006 065 | 25 006 065 |
-| + nformatique - fonctionnement | 61 457 793 | 61 457 793 |
+| nformatique - fonctionnement | 61 457 793 | 61 457 793 |
 | Opérateurs | 13 241 000 | 13 516 000 |
-| + nformatique - investissement | 449 485 383 | 95 986 500 |
+| nformatique - investissement | 449 485 383 | 95 986 500 |
 | Dépenses du propriétaire | 4 280 000 | 4 400 000 |
 | Dépenses de l'occupant | 25 411 920 | 41 077 340 |
 | Fonctionnement courant | 16 226 514 | 16 226 514 |

@@ -3029,13 +3029,13 @@ SUBVENTIONS AUX OPÉRATEURS
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Agences régionales de santé (P124) | 780 | 780 | 666 | 666 |
-| + ransferts | 780 | 780 | 666 | 666 |
+| ransferts | 780 | 780 | 666 | 666 |
 | ASP - Agence de services et de paiement (P154) | 2 747 941 | 2 747 941 | 2 733 494 | 2 733 494 |
-| + ransferts | 2 747 941 | 2 747 941 | 2 733 494 | 2 733 494 |
-| + otal des subventions pour charges de service public | 0 | 0 | 0 | 0 |
-| + otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
+| ransferts | 2 747 941 | 2 747 941 | 2 733 494 | 2 733 494 |
+| otal des subventions pour charges de service public | 0 | 0 | 0 | 0 |
+| otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
 | otal des transferts | 2 748 721 | 2 748 721 | 2 734 160 | 2 734 160 |
-| + otal général | 2 748 721 | 2 748 721 | 2 734 160 | 2 734 160 |
+| otal général | 2 748 721 | 2 748 721 | 2 734 160 | 2 734 160 |
 <!-- /tableau -->
 
 <!-- p. 104 -->
@@ -6932,11 +6932,11 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- |
 | autres dépenses de santé publique | 0 | 140 | 509 | 0 | 649 |
 | + |  | 336 | 1 575 |  | 1 911 |
-| + dépenses de santé publique | 0 | 9 260 | 124 116 | 56 | 133 432 |
+| dépenses de santé publique | 0 | 9 260 | 124 116 | 56 | 133 432 |
 | + |  | 10 175 | 263 255 | 533 | 273 963 |
 | dépenses de structure | 659 387 | 87 705 | 0 | 5 564 | 752 656 |
 | + | 651 464 | 92 534 |  | 7 977 | 751 975 |
-| + dépenses médico-sociales | 7 | 23 | 55 548 | 0 | 55 578 |
+| dépenses médico-sociales | 7 | 23 | 55 548 | 0 | 55 578 |
 | + | 20 | 660 | 152 524 |  | 153 204 |
 | Total des crédits prévus | 659 394 | 97 128 | 180 173 | 5 620 | 942 315 |
 | Total des crédits consommés | 651 484 | 103 705 | 417 354 | 8 510 | 1 181 053 |

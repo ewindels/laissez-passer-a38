@@ -3841,12 +3841,12 @@ Le nombre d’allocataires de l’AAH L.821-1 (taux d’incapacité permanente �
 | T o tal | 4,40% | 4,35% | 40 525 | 971 120 |
 | L. 821-1 | 2,13% | 1,64% | 9 857 | 609 229 |
 | L. 821-2 | 8,79% | 9,26% | 30 668 | 361 891 |
-| + plus de 60 ans | 13,28% | 21,52% | 14 399 | 81 313 |
-| + moins de 60 ans | 3,74% | 3,10% | 26 767 | 890 452 |
-| + plus de 60 ans L.821-1 | 13,20% | 12,09% | 7 865 | 72 938 |
+| plus de 60 ans | 13,28% | 21,52% | 14 399 | 81 313 |
+| moins de 60 ans | 3,74% | 3,10% | 26 767 | 890 452 |
+| plus de 60 ans L.821-1 | 13,20% | 12,09% | 7 865 | 72 938 |
 | plus de 60 ans L. 821-2 | 16,22% | 319,88% | 5 889 | 7 730 |
-| + moins de 60 ans L.821-1 | 0,93% | 0,37% | 1 992 | 536 291 |
-| + moins de 60 ans L.821-2 | 8,75% | 7,52% | 24 779 | 354 161 |
+| moins de 60 ans L.821-1 | 0,93% | 0,37% | 1 992 | 536 291 |
+| moins de 60 ans L.821-2 | 8,75% | 7,52% | 24 779 | 354 161 |
 <!-- /tableau -->
 
 L’analyse des disparités départementales montre, par ailleurs, que l’augmentation importante du nombre d’allocataires de l’AAH L.821-2 de moins de 60 ans ne se rencontre pas partout. Ainsi, dans 37 départements cette augmentation est inférieure à 7 %, et dans 23 départements elle est inférieure à 5 %. En revanche, dans 28 départements, l’augmentation est supérieure à 12 %, et dans 14 départements (dont le Rhône, l’Ille-et-Vilaine, la Moselle, La Réunion, le Maine-et-Loire et le Haut-Rhin), elle atteint ou dépasse 17 % sur 12 mois. Le projet d’amélioration du pilotage de l’AAH (pilotage stratégique)

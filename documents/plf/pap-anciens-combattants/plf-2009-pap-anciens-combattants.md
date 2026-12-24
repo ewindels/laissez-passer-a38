@@ -1165,11 +1165,11 @@ Ne sont concernés par cette dépense que trois organismes de la chaîne (BSN de
 |  | Achat, location et entretien des matériels de transport | 28 750 | 28 750 | 391 |  |  |
 |  | Frais postaux | 1 200 106 | 1 200 106 | 2 187 420 | Nombre de plis | 0,55 |
 |  | Relations publiques – objets promotionnels | 0 | 0 |  | Nombre d’objets |  |
-|  | Relations publiques – frais |  |  |  | Nombre d’opérations/événements | 182,80 |
-| + Frais de communication, | de représentation et | 95 786 | 95 786 | 524 | Nombre d’événements | 612,21 |
-| + | manifestation |  |  |  | Nombre d’impressions | 0,049 |
+| Frais de communication, | Relations publiques – frais de représentation et manifestation |  |  |  | Nombre d’opérations/événements | 182,80 |
+| + |  | 95 786 | 95 786 | 524 | Nombre d’événements | 612,21 |
+| + |  |  |  |  | Nombre d’impressions | 0,049 |
 | › documentation et relations publiques | Relations publiques – autres |  |  |  | Nombre d’abonnements | 460,84 |
-| + | services et prestations extérieures de communication | 66 119 | 66 119 | 108 |  |  |
+| › | services et prestations extérieures de communication | 66 119 | 66 119 | 108 |  |  |
 |  | Production – impressions | 492 615 | 492 615 | 10 101 192 |  |  |
 |  | Documentation | 29 954 | 29 954 | 65 |  |  |
 | Achat, location et entretien des matériels |  |  |  |  |  |  |

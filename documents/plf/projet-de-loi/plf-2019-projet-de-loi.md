@@ -6867,11 +6867,11 @@ Enfin, la mesure proposée tend à modifier les modalités de répartition des c
 | Substances : | Taux (en euros par kg) |
 | --- | --- |
 | substances relevant du 1° du II | 9,0 |
-| + substances relevant du 2° du II | 5,1 |
-| + substances relevant du 3° du II | 3,0 |
-| + substances relevant du 4° du II | 0,9 |
+| substances relevant du 2° du II | 5,1 |
+| substances relevant du 3° du II | 3,0 |
+| substances relevant du 4° du II | 0,9 |
 | substances relevant du 5° du II | 5,0 |
-| + substances relevant du 6° du II | 2,5 |
+| substances relevant du 6° du II | 2,5 |
 <!-- /tableau -->
 
 (14) « Lorsqu’une substance relève de plusieurs catégories mentionnées aux 1° à 4° du II, le taux de redevance appliqué est le plus élevé parmi les catégories dont elle relève.

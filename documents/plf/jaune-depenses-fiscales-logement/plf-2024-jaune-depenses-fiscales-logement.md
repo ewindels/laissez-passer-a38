@@ -448,10 +448,10 @@ Le taux réduit de TVA complète l’arsenal fiscal existant. Il vise à amplifi
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 Prévision | 2024 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense | 730 | 1 080 | 1 180 | 1 070 | 1 150 | 1 235 | 1 310 | 1 760 |  |  |  |
-| + fiscale (M€) |  |  |  |  |  |  |  |  | 1010 | 940 | 1010 |
+| fiscale (M€) |  |  |  |  |  |  |  |  | 1010 | 940 | 1010 |
 | Nombre |  |  |  |  |  |  |  |  |  |  |  |
 | d’entreprises | 280 | 310 | 310 | 310 | 315 | 315 | 84 | 89 |  |  |  |
-| + en milliers |  |  |  |  |  |  |  |  | 97 | nd | nd |
+| en milliers |  |  |  |  |  |  |  |  | 97 | nd | nd |
 <!-- /tableau -->
 
 Source : DGFIP.

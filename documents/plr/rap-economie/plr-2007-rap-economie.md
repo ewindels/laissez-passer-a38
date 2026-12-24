@@ -1997,15 +1997,15 @@ Les crédits de paiement consommés correspondent aux quatre factures réglées 
 | Solde Etude CEREN (engagée en 2005) | 0 | 0 | 0 | 17 940 |
 | Baromètre d'opinion "les Français et l'énergie" (CREDOC) | 0 | 24 000 | 0 | 26 073 |
 | Consommation de carburants pour les véhicules particuliers (SECODIP) | 0 | 15 000 | 0 | 12 455 |
-| Étude méthodologique pour l'identification et la comparaison internationale de la R&D dans le |  |  |  | 34 409 |
-| + domaine de l'énergie | 0 | 25 000 | 0 |  |
-| Amélioration des connaissances statistiques sur les consommations d'énergie dans divers secteurs |  |  |  | 56 341 |
-| + et pour divers usages (CEREN | 0 | 47 000 | 0 |  |
+| Étude méthodologique pour l'identification et la comparaison internationale de la R&D dans le domaine de l'énergie |  |  |  | 34 409 |
+| + | 0 | 25 000 | 0 |  |
+| Amélioration des connaissances statistiques sur les consommations d'énergie dans divers secteurs et pour divers usages (CEREN |  |  |  | 56 341 |
+| + | 0 | 47 000 | 0 |  |
 | Panel bois-énergie (avec ADEME) | 0 | 10 000 | 0 | 0 |
 | Actualisation des données de production sur les filières biogaz et solaire thermique (OBSERV’ER) | 0 | 30 000 | 0 | 17 289 |
 | Scénarios contrastés de type "facteur 4" à l'horizon de 2050 pour la France | 0 | 20 000 | 0 | 0 |
-| Coûts marginaux de réduction des émissions de CO2 par secteur selon le scénario énergétique de |  |  |  | 0 |
-| + référence DGEMP-OE (2004) et les scénarios "baseline" de la DG TREN en FRANCE et en Europe | 0 | 35 000 | 0 |  |
+| Coûts marginaux de réduction des émissions de CO2 par secteur selon le scénario énergétique de référence DGEMP-OE (2004) et les scénarios "baseline" de la DG TREN en FRANCE et en Europe |  |  |  | 0 |
+| + | 0 | 35 000 | 0 |  |
 | Dispositif des certificats d'économies d'énergie (ATEE) | 0 | 22 500 | 0 | 44 970 |
 | Statistiques énergétiques par types de produits (CPDP) | 0 | 0 | 0 | 14 950 |
 | Etude sectorielle (Praxis) - soldée | 0 | 0 | 0 | 30 000 |
@@ -2016,14 +2016,14 @@ Les crédits de paiement consommés correspondent aux quatre factures réglées 
 | Consommation de carburants pour les véhicules particuliers (SECODIP) | 58 000 | 43 000 | 50 817 | 0 |
 | Analyse statistique par types de produits (CPDP) | 15 000 | 15 000 | 0 | 0 |
 | Interrogation de banques de données spécialisées (CERA) | 15 000 | 15 000 | 15 000 | 15 000 |
-| Amélioration des connaissances statistiques sur les consommations d'énergie dans divers secteurs |  |  | 107 357 | 0 |
-| + et pour divers usages (CEREN) | 94 000 | 47 000 |  |  |
+| Amélioration des connaissances statistiques sur les consommations d'énergie dans divers secteurs et pour divers usages (CEREN) |  |  | 107 357 | 0 |
+| + | 94 000 | 47 000 |  |  |
 | Marchés de la climatisation et du chauffage dans le résidentiel (BASIC) | 0 | 0 | 10 166 | 10 166 |
 | Enquête nationale sur les transports et les déplacements (SESP) | 0 | 0 | 28 000 | 28 000 |
 | Panel bois-énergie (partenariat avec l’ADEME) | 0 | 0 | 10 000 | 0 |
 | Dispositif des certificats d'économies d'énergie (ATEE) | 0 | 0 | 43 056 | 0 |
-| Coûts marginaux de réduction des émissions de CO2 par secteur selon le scénario énergétique de |  |  | 43 056 | 0 |
-| + référence DGEMP-OE (2004) et les scénarios "baseline" de la DG TREN en FRANCE et en Europe | 0 | 0 |  |  |
+| Coûts marginaux de réduction des émissions de CO2 par secteur selon le scénario énergétique de référence DGEMP-OE (2004) et les scénarios "baseline" de la DG TREN en FRANCE et en Europe |  |  | 43 056 | 0 |
+| + | 0 | 0 |  |  |
 | (SCM) |  |  |  |  |
 | Scénario énergétique de référence à l’horizon 2030 pour l’IE (ENERDATA) | 0 | 0 | 70 337 | 0 |
 | ACV des biocarburants de première génération (BIO IS) | 0 | 0 | 10 000 | 0 |

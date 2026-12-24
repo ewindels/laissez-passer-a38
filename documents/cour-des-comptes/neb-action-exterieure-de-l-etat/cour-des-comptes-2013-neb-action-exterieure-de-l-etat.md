@@ -737,8 +737,8 @@ Tableau n° 9 :  Dépenses « rigides » d’intervention du programme 105
 | MINUSTAH, mission des Nations unies pour la stabilisation en Haïti | 15,55 | 46,29 |
 | MONUC, mission des Nations unies au Congo | 44,33 | 91,68 |
 | ONUCI, opérations des Nations unies en Côte d'Ivoire | 30,74 | 47,44 |
-| + autres OMP | 15,31 | 36,93 |
-| + total | 240,25 | 526,51 |
+| autres OMP | 15,31 | 36,93 |
+| total | 240,25 | 526,51 |
 | contributions aux organisations internationales à vocation européenne | exécution 2012 AE=CP | exécution 2013 AE=CP |
 | Conseil de l'Europe | 34,04 | 35,11 |
 | UEO | 0,40 | 1,31 |
@@ -755,7 +755,7 @@ Tableau n° 9 :  Dépenses « rigides » d’intervention du programme 105
 | IMA, institut du monde arabe | 12,19 | 12,19 |
 | CICR, comité international de la Croix rouge | 7,51 | 7,50 |
 | ONUDI, organisation des Nations unies pour le développement industriel | 5,24 | 6,36 |
-| + autres contributions | 23,24 | 21,49 |
+| autres contributions | 23,24 | 21,49 |
 | Total | 169,61 | 159,00 |
 | contributions internationales payables en devises | exécution 2012 AE=CP | exécution 2013 AE=CP |
 | ONU, organisation des Nations unies | 107,01 | 107,65 |
@@ -765,7 +765,7 @@ Tableau n° 9 :  Dépenses « rigides » d’intervention du programme 105
 | OMS, organisation mondiale de la santé | 23,81 | 23,50 |
 | UNESCO, organisation des Nations unies pour l'éducation, la science et la culture | 6,41 | 5,88 |
 | TPIY, tribunal international pour l'ex-Yougoslavie | 6,14 | 6,16 |
-| + autres contributions | 32,89 | 33,37 |
+| autres contributions | 32,89 | 33,37 |
 | Total | 213,49 | 211,88 |
 | Total général | 659,99 | 935,98 |
 <!-- /tableau -->

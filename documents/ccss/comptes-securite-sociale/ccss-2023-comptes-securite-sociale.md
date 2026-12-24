@@ -430,20 +430,20 @@ Tableau 7 ●Année 2023, décomposition des écarts entre les prévisions de la
 |  | 2023 › (A) Écart LFSS 2023 / CCSS mai 2023 | 2023 › (B) Écart CCSS mai 2023 / CCSS sept 2023 |
 | --- | --- | --- |
 | (1) Prévisions lois de financement LFSS 2023 (A) ou CCSS de mai 2023 (B) | -7,1 | -7,8 |
-| + (2) Sous-total des recettes | 2,9 | 2,3 |
+| (2) Sous-total des recettes | 2,9 | 2,3 |
 | dont recettes sur revenus d’activité | 2,1 | 3,7 |
 | dont secteur privé | 1,1 | 2,0 |
 | dont indépendants | 0,7 | 0,5 |
 | dont secteur public | - | 1,1 |
 | dont recettes fiscales | 0,3 | -1,1 |
 | dont CSG remplacement | 0,1 | - |
-| + (3) Sous-total des dépenses | -3,7 | -3,4 |
+| (3) Sous-total des dépenses | -3,7 | -3,4 |
 | dont Ondam | -0,8 | -2,8 |
 | dont prestations hors Ondam | -1,2 | 0,1 |
 | dont sous-compensation AG Unédic Agirc-Arrco | -1,1 | - |
 | dont GA et action sociale | -0,3 | -0,4 |
-| + (4) = (2) + (3) Ensemble des révisions | -0,7 | -1,0 |
-| + (1) + (4) Solde actualisé CCSS mai 2023 (A) ou septembre 2023 (B) | -7,8 | -8,8 |
+| (4) = (2) + (3) Ensemble des révisions | -0,7 | -1,0 |
+| (1) + (4) Solde actualisé CCSS mai 2023 (A) ou septembre 2023 (B) | -7,8 | -8,8 |
 <!-- /tableau -->
 
 ### Synthèse
@@ -3336,15 +3336,15 @@ Tableau 1 ● Évolution des prestations brutes de soins de ville y compris covi
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 98 323 | 101 306 | 100 775 | 6,8% | 4,9% | -0,5% | 100,0% | -0,5 |
 | Honoraires médicaux et dentaires | 24 432 | 25 456 | 26 364 | 3,6% | 3,6% | 3,6% | 26,2% | 0,9 |
-| + dt Généralistes | 5 718 | 5 876 | 5 861 | 0,8% | 0,6% | -0,3% | 5,8% | 0,0 |
-| + dt Spécialistes | 12 483 | 12 951 | 13 577 | 3,2% | 3,6% | 4,8% | 13,5% | 0,6 |
-| + dt Sages-femmes | 410 | 436 | 461 | 8,7% | 8,0% | 5,8% | 0,5% | 0,0 |
+| dt Généralistes | 5 718 | 5 876 | 5 861 | 0,8% | 0,6% | -0,3% | 5,8% | 0,0 |
+| dt Spécialistes | 12 483 | 12 951 | 13 577 | 3,2% | 3,6% | 4,8% | 13,5% | 0,6 |
+| dt Sages-femmes | 410 | 436 | 461 | 8,7% | 8,0% | 5,8% | 0,5% | 0,0 |
 | dt Dentistes | 4 134 | 4 275 | 4 311 | 5,5% | 4,3% | 0,8% | 4,3% | 0,0 |
-| + dt Rémunérations forfaitaires | 1 688 | 1 919 | 2 154 | 10,5% | 10,9% | 12,3% | 2,1% | 0,2 |
+| dt Rémunérations forfaitaires | 1 688 | 1 919 | 2 154 | 10,5% | 10,9% | 12,3% | 2,1% | 0,2 |
 | Honoraires paramédicaux | 13 357 | 13 546 | 13 902 | 4,7% | 4,2% | 2,6% | 13,8% | 0,4 |
-| + dt Infirmiers | 8 316 | 8 383 | 8 407 | 5,8% | 4,4% | 0,3% | 8,3% | 0,0 |
-| + dt Kinésithérapeutes | 4 113 | 4 195 | 4 422 | 2,8% | 3,5% | 5,4% | 4,4% | 0,2 |
-| + dt Orthophonistes | 752 | 753 | 813 | 0,8% | 2,5% | 8,0% | 0,8% | 0,1 |
+| dt Infirmiers | 8 316 | 8 383 | 8 407 | 5,8% | 4,4% | 0,3% | 8,3% | 0,0 |
+| dt Kinésithérapeutes | 4 113 | 4 195 | 4 422 | 2,8% | 3,5% | 5,4% | 4,4% | 0,2 |
+| dt Orthophonistes | 752 | 753 | 813 | 0,8% | 2,5% | 8,0% | 0,8% | 0,1 |
 | dt Orthoptistes | 177 | 206 | 234 | 16,5% | 15,9% | 14,0% | 0,2% | 0,0 |
 | Laboratoires | 6 970 | 5 097 | 3 456 | 15,8% | 0,0% | -32,2% | 3,4% | -1,6 |
 | Transports de malades | 4 706 | 5 055 | 5 529 | 6,0% | 1,3% | 9,4% | 5,5% | 0,5 |
@@ -3377,15 +3377,15 @@ Tableau 2 ● Mise en perspective de l’évolution des prestations de soins de 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 74 076 | 83 143 | 2,9% | 100 382 | 5,5% | 4,8% | 100,0% | 4,8% |
 | Honoraires médicaux et dentaires | 20 139 | 22 905 | 3,3% | 26 346 | 4,0% | 3,6% | 26,2% | 0,7% |
-| + dt Généralistes | 5 908 | 5 729 | -0,8% | 5 846 | 1,2% | 0,5% | 5,8% | 0,0% |
-| + dt Spécialistes | 10 287 | 11 775 | 3,4% | 13 574 | 4,9% | 3,6% | 13,5% | 0,4% |
-| + dt Sages-femmes | 246 | 339 | 8,4% | 461 | 5,8% | 8,0% | 0,5% | 0,1% |
+| dt Généralistes | 5 908 | 5 729 | -0,8% | 5 846 | 1,2% | 0,5% | 5,8% | 0,0% |
+| dt Spécialistes | 10 287 | 11 775 | 3,4% | 13 574 | 4,9% | 3,6% | 13,5% | 0,4% |
+| dt Sages-femmes | 246 | 339 | 8,4% | 461 | 5,8% | 8,0% | 0,5% | 0,1% |
 | dt Dentistes | 3 267 | 3 640 | 2,7% | 4 311 | 0,8% | 4,3% | 4,3% | 0,2% |
-| + dt Rémunérations forfaitaires | 431 | 1 423 | n.s | 2 154 | 12,3% | 10,9% | 2,1% | 0,5% |
+| dt Rémunérations forfaitaires | 431 | 1 423 | n.s | 2 154 | 12,3% | 10,9% | 2,1% | 0,5% |
 | Honoraires paramédicaux | 10 016 | 11 802 | 4,2% | 13 883 | 5,0% | 4,1% | 13,8% | 0,5% |
-| + dt Infirmiers | 5 927 | 7 079 | 4,5% | 8 388 | 4,1% | 4,3% | 8,4% | 0,3% |
-| + dt Kinésithérapeutes | 3 391 | 3 857 | 3,3% | 4 422 | 5,4% | 3,5% | 4,4% | 0,1% |
-| + dt Orthophonistes | 628 | 736 | 4,0% | 813 | 8,0% | 2,5% | 0,8% | 0,0% |
+| dt Infirmiers | 5 927 | 7 079 | 4,5% | 8 388 | 4,1% | 4,3% | 8,4% | 0,3% |
+| dt Kinésithérapeutes | 3 391 | 3 857 | 3,3% | 4 422 | 5,4% | 3,5% | 4,4% | 0,1% |
+| dt Orthophonistes | 628 | 736 | 4,0% | 813 | 8,0% | 2,5% | 0,8% | 0,0% |
 | dt Orthoptistes | 71 | 130 | 16,4% | 234 | 14,0% | 15,9% | 0,2% | 0,1% |
 | Laboratoires | 3 112 | 3 281 | 0,0% | 3 352 | 0,2% | 0,5% | 3,3% | 0,0% |
 | Transports de malades | 3 807 | 4 240 | 1,3% | 5 529 | 9,4% | 6,9% | 5,5% | 0,0% |
@@ -11037,17 +11037,17 @@ Tableau 1 ● Prestations servies et population couverte par les régimes compl�
 | Régime | Prestations servies | Population couverte | Poids dans les prestations en 2022 | Résultat comptable en 2022 (en Md€) |
 | --- | --- | --- | --- | --- |
 | AGIRC-ARRCO | pensions de retraite | Salariés du secteur privé | 85,4% | 5,2 |
-| + | pensions de retraite | Professions libérales | 4,0% | 0,2 |
+|  | pensions de retraite | Professions libérales | 4,0% | 0,2 |
 | CNAVPL complémentaires | pensions d'invalidité et prestations décès | Professions libérales à l'exclusion des notaires | 0,4% | 0,03 |
-| + | pensions de retraite | Professionnels de santé conventionnés | 1,4% | 0,0 |
+|  | pensions de retraite | Professionnels de santé conventionnés | 1,4% | 0,0 |
 | Caisse nationale déléguée à la sécurité sociale des travailleurs indépendants - complémentaire | pensions de retraite | Travailleurs indépendants | 2,2% | 0,5 |
-| + | pensions d'invalidité et prestations décès |  | 0,3% | 0,1 |
+|  | pensions d'invalidité et prestations décès |  | 0,3% | 0,1 |
 | IRCANTEC | pensions de retraite | Agents contractuels de droit public | 3,8% | 0,7 |
 | Régime aditionnel de la fonction publique (RAFP) | pensions de retraite | Fonctionnaires | 0,4% | 0,0 |
 | CRPNPAC | pensions de retraite | Personnel navigant de l'aéronautique civile | 0,8% | 0,0 |
 | Exploitants agricoles | pensions de retraite | Exploitants agricoles | 1,0% | 0,07 |
 | CNBF | pensions de retraite | Avocats | 0,3% | -0,1 |
-| + | pensions d'invalidité et prestations décès |  | 0,02% | -0,003 |
+|  | pensions d'invalidité et prestations décès |  | 0,02% | -0,003 |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A

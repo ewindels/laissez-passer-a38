@@ -3601,10 +3601,10 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 44,0 | 50,2 | Sans objet | 54,5 | Non disponible | Sans objet |
 | dont commerces de détail (a') | nombre étab./1000h | 6,2 | 6,7 | Sans objet | 7,4 | Non disponible | Sans objet |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 76,1 | 79,5 | Sans objet | 82,5 | Non disponible | Sans objet |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 76,1 | 79,5 | Sans objet | 82,5 | Non disponible | Sans objet |
 | dont commerces de détail (b') | nombre étab./1000h | 9,8 | 10,1 | Sans objet | 10,4 | Non disponible | Sans objet |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -29,4 | -29,3 | -18 | -28 | Non disponible | -18 |
-| + écart commerces dans les ZFU et dans les unités urbaines correspondantes (a'-b') | nombre étab./1000h | -4,0 | -3,4 | -1 | -3 | Non disponible | -1 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -29,4 | -29,3 | -18 | -28 | Non disponible | -18 |
+| écart commerces dans les ZFU et dans les unités urbaines correspondantes (a'-b') | nombre étab./1000h | -4,0 | -3,4 | -1 | -3 | Non disponible | -1 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -4246,16 +4246,16 @@ Le programme 147 ne dispose pas de crédits destinés à l’action sociale – 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | CSE - Agence nationale pour la cohésion sociale et égalité des chances (P147) | 337 710 | 337 710 | 305 507 | 305 507 |
-| + ubventions pour charges de service public | 775 | 775 | 2 236 | 2 236 |
-| + ransferts | 336 935 | 336 935 | 303 271 | 303 271 |
+| ubventions pour charges de service public | 775 | 775 | 2 236 | 2 236 |
+| ransferts | 336 935 | 336 935 | 303 271 | 303 271 |
 | NRU - Agence nationale pour la rénovation urbaine P147) |  | 880 |  | 810 |
-| + ransferts |  | 880 |  | 810 |
+| ransferts |  | 880 |  | 810 |
 | PIDe - Etablissement public d'insertion de la défense P102) | 22 155 | 22 155 | 23 698 | 23 698 |
-| + ubventions pour charges de service public | 22 155 | 22 155 | 23 698 | 23 698 |
-| + otal des subventions pour charges de service public | 22 930 | 22 930 | 25 934 | 25 934 |
-| + otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
+| ubventions pour charges de service public | 22 155 | 22 155 | 23 698 | 23 698 |
+| otal des subventions pour charges de service public | 22 930 | 22 930 | 25 934 | 25 934 |
+| otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
 | otal des transferts | 336 935 | 337 815 | 303 271 | 304 081 |
-| + otal général | 359 865 | 360 745 | 329 205 | 330 015 |
+| otal général | 359 865 | 360 745 | 329 205 | 330 015 |
 <!-- /tableau -->
 
 <!-- p. 126 -->

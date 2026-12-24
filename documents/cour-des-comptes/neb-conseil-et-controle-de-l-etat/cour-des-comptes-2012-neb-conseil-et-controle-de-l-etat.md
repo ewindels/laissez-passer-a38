@@ -139,12 +139,12 @@ Tableau de synthèse des crédits initiaux, des mouvements de crédits et des cr
 | dont : |  |  |  |  |  |  |  |
 | reports virements |  | 15,89 | 13,33 |  |  | 10,87 | 9,22 |
 |  | Ouverture annulations |  |  | 0,04 | 0,04 |  |  |
-| + transferts | ouverture | 0,37 | 0,37 |  |  |  |  |
-| + | annulations |  |  |  |  | -1,1 | -1,1 |
-| + décrets d’avances | ouverture | 4,90 | 4,90 |  |  |  |  |
+| transferts | ouverture | 0,37 | 0,37 |  |  |  |  |
+|  | annulations |  |  |  |  | -1,1 | -1,1 |
+| décrets d’avances | ouverture | 4,90 | 4,90 |  |  |  |  |
 |  | annulations |  |  |  |  | -5,7 | -5,7 |
 | répartition dépenses accidentelles | ouverture annulations |  |  |  |  |  |  |
-| + annulations |  | -0,15 | -0,15 |  |  |  |  |
+| annulations |  | -0,15 | -0,15 |  |  |  |  |
 | Fonds de concours |  | 0,67 | 0,67 | 1,53 | 1,53 | 1,16 | 1,16 |
 | Total crédits disponibles |  | 365,90 | 367,82 | 38,99 | 38,99 | 218,69 | 217,45 |
 | Crédits consommés |  | 347,75 | 364,44 | 38,99 | 38,99 | 206,66 | 204,48 |

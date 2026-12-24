@@ -1843,11 +1843,11 @@ Les comptes sociaux ne seront arrêtés qu'en juin 2012. En voici la version pro
 |  | Autres achats et charges externes |  |  | 42 164 656 | 43 161 835 |
 | › T | Impôts, taxes et versements assimilés |  |  | 15 229 688 | 14 602 086 |
 |  | Salaires et traitements |  |  | 16 284 768 | 14 141 409 |
-|  | Charges sociales |  |  | 6 497 194 | 6 129 220 |
-| + I | sur programmes |  |  | 104 702 962 | 96 341 589 |
+| I | Charges sociales sur programmes |  |  | 6 497 194 | 6 129 220 |
+| + |  |  |  | 104 702 962 | 96 341 589 |
 |  | Dotations d'exploitation sur immobilisations |  |  | 2 214 397 | 1 595 889 |
-| + | sur actif circulant |  |  | 830 779 | 1 541 373 |
-| + O | pour risques et charges |  |  | 699 516 | 742 690 |
+|  | sur actif circulant |  |  | 830 779 | 1 541 373 |
+| O | pour risques et charges |  |  | 699 516 | 742 690 |
 |  | Cotisations GEIE |  |  | 52 958 938 | 50 974 997 |
 |  | Autres charges de gestion courante |  |  | 12 097 235 | 13 195 977 |
 | › N | TOTAL DES CHARGES D'EXPLOITATION |  |  | 356 508 907 | 340 952 071 |

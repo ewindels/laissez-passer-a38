@@ -5485,21 +5485,21 @@ Les subventions pour charges de service public ont été exécutées comme suit 
 | Nom de l'opérateur | AE › Prévisions LFI | AE › Consommation | CP › Prévisions LFI | CP › Consommation |
 | --- | --- | --- | --- | --- |
 | PERATEURS PRINCIPAUX : | 228 302 286 | 235 231 598 | 225 552 286 | 236 281 223 |
-| + omédie Française | 28 651 107 | 24 846 482 | 25 901 107 | 24 756 107 |
-| + héâtre national de Chaillot | 13 942 644 | 14 207 644 | 13 942 644 | 14 207 644 |
-| + héâtre national de l'Odéon | 12 165 431 | 14 538 078 | 12 165 431 | 14 538 078 |
+| omédie Française | 28 651 107 | 24 846 482 | 25 901 107 | 24 756 107 |
+| héâtre national de Chaillot | 13 942 644 | 14 207 644 | 13 942 644 | 14 207 644 |
+| héâtre national de l'Odéon | 12 165 431 | 14 538 078 | 12 165 431 | 14 538 078 |
 | héâtre national de la Colline | 9 407 971 | 11 582 761 | 9 407 971 | 11 582 761 |
-| + héâtre national de Strasbourg | 9 734 868 | 9 806 868 | 9 734 868 | 9 806 868 |
-| + péra national de Paris (dont école de danse de anterre) | 106 775 281 | 110 955 281 | 106 775 281 | 110 955 281 |
-| + ité de la musique | 25 130 138 | 24 224 138 | 25 130 138 | 25 364 138 |
+| héâtre national de Strasbourg | 9 734 868 | 9 806 868 | 9 734 868 | 9 806 868 |
+| péra national de Paris (dont école de danse de anterre) | 106 775 281 | 110 955 281 | 106 775 281 | 110 955 281 |
+| ité de la musique | 25 130 138 | 24 224 138 | 25 130 138 | 25 364 138 |
 | PPGHV | 22 494 846 | 25 070 346 | 22 494 846 | 25 070 346 |
 | UTRES OPERATEURS : | 50 837 715 | 54 794 611 | 50 837 715 | 54 794 611 |
-| + péra Comique | 10 600 000 | 10 762 340 | 10 600 000 | 10 762 340 |
-| + entre national de la danse | 8 186 764 | 8 186 764 | 8 186 764 | 8 186 764 |
-| + rchestre de Paris | 9 171 400 | 9 398 400 | 9 171 400 | 9 398 400 |
+| péra Comique | 10 600 000 | 10 762 340 | 10 600 000 | 10 762 340 |
+| entre national de la danse | 8 186 764 | 8 186 764 | 8 186 764 | 8 186 764 |
+| rchestre de Paris | 9 171 400 | 9 398 400 | 9 171 400 | 9 398 400 |
 | alle Pleyel | 5 009 879 | 5 009 879 | 5 009 879 | 5 009 879 |
-| + nsemble Intercontemporain | 3 819 672 | 3 842 209 | 3 819 672 | 3 842 209 |
-| + aisse de retraite (CF,Opéra) | 14 050 000 | 17 368 374 | 14 050 000 | 17 368 374 |
+| nsemble Intercontemporain | 3 819 672 | 3 842 209 | 3 819 672 | 3 842 209 |
+| aisse de retraite (CF,Opéra) | 14 050 000 | 17 368 374 | 14 050 000 | 17 368 374 |
 | NAC | 0 | 226 645 | 0 | 226 645 |
 | OTAL Opérateurs | 279 140 000 | 290 026 209 | 276 390 000 | 291 075 834 |
 <!-- /tableau -->
@@ -5785,17 +5785,17 @@ L’exécution des dépenses d’intervention en DRAC concernant les opérations
 |  | Nombre de structures subventionnées | Poids au sein des subventions MCC (%) |
 | --- | --- | --- |
 | moins de 5 k€ | 61 | 3,0 |
-| + entre 5 et 10 k€ | 248 | 12,2 |
-| + entre 10 et 15 k€ | 235 | 11,6 |
-| + entre 15 et 20 k€ | 157 | 7,7 |
+| entre 5 et 10 k€ | 248 | 12,2 |
+| entre 10 et 15 k€ | 235 | 11,6 |
+| entre 15 et 20 k€ | 157 | 7,7 |
 | entre 20 et 30 k€ | 211 | 10,4 |
-| + entre 30 et 40 € | 104 | 5,1 |
-| + entre 40 et 80 k€ | 445 | 21,9 |
-| + entre 80 et 100 k€ | 109 | 5,4 |
+| entre 30 et 40 € | 104 | 5,1 |
+| entre 40 et 80 k€ | 445 | 21,9 |
+| entre 80 et 100 k€ | 109 | 5,4 |
 | entre 100 et 300 k€ | 233 | 11,5 |
-| + entre 300 et 600 k€ | 98 | 4,8 |
-| + entre 600 et 1000 k€ | 50 | 2,5 |
-| + plus de 1000 k€ | 83 | 4,1 |
+| entre 300 et 600 k€ | 98 | 4,8 |
+| entre 600 et 1000 k€ | 50 | 2,5 |
+| plus de 1000 k€ | 83 | 4,1 |
 | Total | 2034 | 100 |
 <!-- /tableau -->
 
@@ -5805,15 +5805,15 @@ L’exécution des dépenses d’intervention en DRAC concernant les opérations
 |  | Nombre de structures subventionnées | Poids au sein des subventions MCC (%) |
 | --- | --- | --- |
 | moins de 10% | 201 | 9,9 |
-| + entre 10 et 20% | 230 | 11,3 |
-| + entre 20 et 30% | 228 | 11,2 |
-| + entre 30 et 40% | 255 | 12,5 |
+| entre 10 et 20% | 230 | 11,3 |
+| entre 20 et 30% | 228 | 11,2 |
+| entre 30 et 40% | 255 | 12,5 |
 | entre 40 et 50% | 208 | 10,2 |
-| + entre 50 et 60% | 193 | 9,5 |
-| + entre 60 et 70% | 121 | 5,9 |
-| + entre 70 et 80% | 59 | 2,9 |
+| entre 50 et 60% | 193 | 9,5 |
+| entre 60 et 70% | 121 | 5,9 |
+| entre 70 et 80% | 59 | 2,9 |
 | entre 80 et 90% | 30 | 1,5 |
-| + entre 90 et 100% | 509 | 25,0 |
+| entre 90 et 100% | 509 | 25,0 |
 | Total | 2034 | 100 |
 <!-- /tableau -->
 

@@ -531,11 +531,11 @@ INDICATEUR 4.1 : évolution du coût moyen des opérations d’investissement fi
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | points | 100 | 106,9 | - | 108,7 | - |
-| + points | 0 | 2,1 | - | 0,4 | 0,4 |
-| + points | 100 | 101,2 | - | 103,6 | - |
-| + points | 0 | -3,7 | - | -4,8 | -4,8 |
+| points | 0 | 2,1 | - | 0,4 | 0,4 |
+| points | 100 | 101,2 | - | 103,6 | - |
+| points | 0 | -3,7 | - | -4,8 | -4,8 |
 | points | 100 | 101,5 | - | 103,7 | - |
-| + points | 0 | -3,4 | - | -4,6 | -4,6 |
+| points | 0 | -3,4 | - | -4,6 | -4,6 |
 <!-- /tableau -->
 
 2013 Cible
@@ -1278,10 +1278,10 @@ INDICATEUR 1.1 : écart entre la densité d’établissements exerçant une acti
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 36,8 |  | 38,3 |  | 45,5 | sans objet |
 | dont commerces de détail et services aux particuliers (a’) | nombre étab./1000h | 8,0 |  | 8,2 |  | 10,8 | sans objet |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 58,8 |  | 60,6 |  | 61,5 | sans objet |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 58,8 |  | 60,6 |  | 61,5 | sans objet |
 | dont commerces de détail et services aux particuliers (b’) | nombre étab./1000h | 16,8 |  | 17,3 |  | 17,3 | sans objet |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -22 | -20 | -22,3 | -18 | -16 | 0 |
-| + écart commerces et services (a’-b’) | nombre étab./1000h | -8,8 | -7,5 | -9,1 | -7 | -6,5 | 0 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -22 | -20 | -22,3 | -18 | -16 | 0 |
+| écart commerces et services (a’-b’) | nombre étab./1000h | -8,8 | -7,5 | -9,1 | -7 | -6,5 | 0 |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -1350,13 +1350,13 @@ INDICATEUR 2.1 : évolution des chances de "réussite scolaire" des élèves des
 | % | nd | - | 8,3 | - | - |
 | % | 6,2 | - | 5,8 | - | - |
 | % | 3,3 | - | 2,9 | - | - |
-| + points | nd | - | 2,5 | 2,2 | 1,9 |
-| + points | 3,0 | 2,7 | 2,9 | 2,4 | 2,5 |
+| points | nd | - | 2,5 | 2,2 | 1,9 |
+| points | 3,0 | 2,7 | 2,9 | 2,4 | 2,5 |
 | % | nd | - | 60,4 | - | - |
 | % | 67,2 | - | 68,3 | - | - |
 | % | 77,1 | - | 80,9 | - | - |
-| + points | nd | - | -7,9 | -6,0 | -5,4 |
-| + points | -9,9 | -8,9 | -12,6 | -7,9 | -9 |
+| points | nd | - | -7,9 | -6,0 | -5,4 |
+| points | -9,9 | -8,9 | -12,6 | -7,9 | -9 |
 <!-- /tableau -->
 
 2009 Cible

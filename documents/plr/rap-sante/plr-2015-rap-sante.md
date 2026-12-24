@@ -1252,26 +1252,26 @@ SUBVENTIONS AUX OPÉRATEURS
 | ABM - Agence de biomédecine (P204) | 14 894 | 14 894 | 12 731 | 12 731 |
 | › Subventions pour charges de service public | 14 894 | 14 894 | 12 731 | 12 731 |
 | Agences régionales de santé (P124) |  |  | 50 | 50 |
-| + ransferts |  |  | 50 | 50 |
+| ransferts |  |  | 50 | 50 |
 | ANSéS - Agence nationale de sécurité sanitaire, de 'alimentation, de l'environnement et du travail (P206) | 13 600 | 13 600 | 14 472 | 14 472 |
 | › Subventions pour charges de service public | 13 600 | 13 600 | 14 202 | 14 202 |
-| + ransferts |  |  | 270 | 270 |
+| › ransferts |  |  | 270 | 270 |
 | ANSM - Agence nationale de sécurité du médicament et es produits de santé (P204) | 119 300 | 119 300 | 113 160 | 113 160 |
 | › Subventions pour charges de service public | 119 300 | 119 300 | 113 160 | 113 160 |
 | ASP - Agence de services et de paiement (P154) | 3 950 | 3 950 | 3 360 | 3 360 |
-| + ransferts | 3 950 | 3 950 | 3 360 | 3 360 |
+| ransferts | 3 950 | 3 950 | 3 360 | 3 360 |
 | EHESP - Ecole des hautes études en santé publique P204) | 10 000 | 10 000 | 9 705 | 9 705 |
 | › Subventions pour charges de service public | 10 000 | 10 000 | 9 695 | 9 695 |
-| + ransferts |  |  | 10 | 10 |
+| › ransferts |  |  | 10 | 10 |
 | EPRUS - Etablissement de préparation et de réponse ux urgences sanitaires (P204) | 10 700 | 10 700 | 8 437 | 8 437 |
 | › Subventions pour charges de service public | 10 700 | 10 700 | 8 437 | 8 437 |
 | NCa - Institut National du Cancer (P204) | 54 200 | 54 200 | 38 802 | 38 802 |
 | › Subventions pour charges de service public | 54 200 | 54 200 | 38 802 | 38 802 |
 | NPES - Institut national de prévention et d'éducation our la santé (P204) | 24 000 | 24 000 | 22 313 | 22 313 |
 | Subventions pour charges de service public | 24 000 | 24 000 | 22 313 | 22 313 |
-| + nVS - Institut de veille sanitaire (P204) | 54 300 | 54 300 | 53 349 | 53 349 |
+| nVS - Institut de veille sanitaire (P204) | 54 300 | 54 300 | 53 349 | 53 349 |
 | Subventions pour charges de service public | 54 300 | 54 300 | 52 117 | 52 117 |
-| + ransferts |  |  | 1 232 | 1 232 |
+| ransferts |  |  | 1 232 | 1 232 |
 | Total des subventions pour charges de service public | 300 994 | 300 994 | 271 457 | 271 457 |
 | Total des dotations en fonds propres | 0 | 0 | 0 | 0 |
 | Total des transferts | 3 950 | 3 950 | 4 922 | 4 922 |

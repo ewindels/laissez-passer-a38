@@ -1903,11 +1903,11 @@ ACTION SOCIALE - HORS TITRE 2
 | --- | --- | --- | --- | --- |
 | Restauration collective |  |  |  |  |
 | ogement, prêt immobilier | 1 669 | 14 538 486 |  | 14 538 486 |
-| + amille dont arbre de Noël, entre de vacances, colonies | 85 140 | 9 330 000 |  | 9 330 000 |
+| amille dont arbre de Noël, entre de vacances, colonies | 85 140 | 9 330 000 |  | 9 330 000 |
 | Œuvres sociales, prêts ociaux, secours et soutien de oute nature (juridique, mutuelle, etc,) |  |  |  |  |
 | Santé (soins et prévention) |  |  |  |  |
 | Autres | 117 | 259 000 |  | 259 000 |
-| + otal |  | 24 127 486 |  | 24 127 486 |
+| otal |  | 24 127 486 |  | 24 127 486 |
 <!-- /tableau -->
 
 Les moyens consacrés à l’action sociale comprennent :

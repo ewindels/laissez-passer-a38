@@ -3560,14 +3560,14 @@ Tableau 1 ● Évolution des prestations de soins de ville
 | Honoraires libéraux | 29 971 | 30 918 | 3,2% | 2,9% | 42,9% |
 | dont |  |  |  |  |  |
 | Honoraires privés | 16 729 | 17 006 | 1,7% | 2,1% | 17,0% |
-| + généralistes | 5 417 | 5 518 | 1,9% | 1,0% | 2,5% |
-| + spécialistes | 8 561 | 8 705 | 1,7% | 2,9% | 11,9% |
-| + sages-femmes | 151 | 173 | 14,8% | 10,1% | 0,8% |
+| généralistes | 5 417 | 5 518 | 1,9% | 1,0% | 2,5% |
+| spécialistes | 8 561 | 8 705 | 1,7% | 2,9% | 11,9% |
+| sages-femmes | 151 | 173 | 14,8% | 10,1% | 0,8% |
 | dentistes | 2 600 | 2 610 | 0,4% | 1,3% | 1,6% |
 | Honoraires paramédicaux | 7 394 | 7 914 | 7,0% | 5,4% | 20,0% |
-| + infirmiers | 4 180 | 4 488 | 7,4% | 6,1% | 12,8% |
-| + kinésithérapeutes | 2 668 | 2 839 | 6,4% | 4,2% | 5,6% |
-| + orthophonistes | 493 | 529 | 7,3% | 5,3% | 1,3% |
+| infirmiers | 4 180 | 4 488 | 7,4% | 6,1% | 12,8% |
+| kinésithérapeutes | 2 668 | 2 839 | 6,4% | 4,2% | 5,6% |
+| orthophonistes | 493 | 529 | 7,3% | 5,3% | 1,3% |
 | orthoptistes | 53 | 58 | 10,0% | 4,6% | 0,1% |
 | Laboratoires | 2 815 | 2 822 | 0,2% | 0,1% | 0,2% |
 | Transports de malades | 3 033 | 3 177 | 4,8% | 3,2% | 4,8% |

@@ -8959,39 +8959,39 @@ Précisions méthodologiques :
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble | nombre et | 3 418 | 2 662 | 1 800 | 1 800 | <1 000 <0,26 | <1 000 <0,26 |
 |  | % | 0,89 | 0,70 | 0,47 | 0,47 |  |  |
-| + Lettres | nombre et | 565,97 | 546,84 | - | - | - | - |
+| Lettres | nombre et | 565,97 | 546,84 | - | - | - | - |
 |  | % | 1,40 | 1,36 |  |  |  |  |
-| + Anglais | nombre et % | 34,69 | 51,80 | - | - | - | - |
+| Anglais | nombre et % | 34,69 | 51,80 | - | - | - | - |
 | + |  | 0,12 | 0,18 |  |  |  |  |
-| + Allemand | nombre et % | 309,13 | 196,43 | - | - | - | - |
+| Allemand | nombre et % | 309,13 | 196,43 | - | - | - | - |
 |  |  | 4,20 | 2,73 |  |  |  |  |
 | › Espagnol | nombre et | 46,02 | 54,57 | - | - | - | - |
 |  | % | 0,39 | 0,46 |  |  |  |  |
-| + Philosophie | nombre et | 115,31 | 77,94 | - | - | - | - |
+| Philosophie | nombre et | 115,31 | 77,94 | - | - | - | - |
 |  | % | 3,04 | 2,06 |  |  |  |  |
-| + Physique et électricité appliquée | nombre et | 64,05 | 43,56 | - | - | - | - |
+| Physique et électricité appliquée | nombre et | 64,05 | 43,56 | - | - | - | - |
 |  | % | 2,86 | 1,97 |  |  |  |  |
-| + Génie mécanique | nombre et | 179,65 | 192,21 | - | - | - | - |
+| Génie mécanique | nombre et | 179,65 | 192,21 | - | - | - | - |
 |  | % | 2,76 | 3,05 |  |  |  |  |
-| + Génie électrique | nombre et % | 182,88 | 153,32 | - | - | - | - |
+| Génie électrique | nombre et % | 182,88 | 153,32 | - | - | - | - |
 | + |  | 13,06 | 11,17 |  |  |  |  |
-| + Electrotechnique | nombre et % | 64,04 | 50,12 | - | - | - | - |
+| Electrotechnique | nombre et % | 64,04 | 50,12 | - | - | - | - |
 |  |  | 2,92 | 2,32 |  |  |  |  |
 | › Education physique et sportive | nombre et | 502,60 | 300,54 | - | - | - | - |
 |  | % | 1,70 | 1,02 |  |  |  |  |
-| + Autre enseignement général et technique | nombre et | 712,88 | 548,64 | - | - | - | - |
+| Autre enseignement général et technique | nombre et | 712,88 | 548,64 | - | - | - | - |
 |  | % | 0,46 | 0,36 |  |  |  |  |
 | › Enseignement professionnel | - | - | - | - | - | - | - |
 | ›› Lettres anglais | nombre et % | 110,91 | 46,64 | - | - | - | - |
 | + |  | 2,50 | 1,04 |  |  |  |  |
-| + Génie électrique | nombre et % | 71,23 | 49,81 | - | - | - | - |
+| ›› Génie électrique | nombre et % | 71,23 | 49,81 | - | - | - | - |
 | + |  | 1,80 | 1,27 |  |  |  |  |
 | ›› Autre enseignement professionnel | nombre et % | 318,64 | 251,82 | - | - | - | - |
 | + |  | 0,55 | 0,43 |  |  |  |  |
 | › Autres disciplines "Education" | - | - | - | - | - | - | - |
 | ›› Professeurs d’enseignement général de collège | nombre et % | 30,87 | 31,34 | - | - | - | - |
 | + |  | 0,16 | 0,18 |  |  |  |  |
-| + Conseillers principaux d’éducation | nombre et % | 109,92 | 65,91 | - | - | - | - |
+| ›› Conseillers principaux d’éducation | nombre et % | 109,92 | 65,91 | - | - | - | - |
 | + |  | 0,97 | 0,58 |  |  |  |  |
 <!-- /tableau -->
 

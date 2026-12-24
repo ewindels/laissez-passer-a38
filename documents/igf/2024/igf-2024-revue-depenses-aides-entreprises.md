@@ -6566,7 +6566,7 @@ Tableau 4 : Listes des items pouvant bénéficier d’un taux réduit de TVA
 | L'hébergement fourni dans des hôtels et établissements similaires | 12 | Non | Oui |
 | Les services de restaurant et de restauration | 12 bis | Non | Oui |
 | Le droit d'admission aux manifestations sportives, y compris l’accès en streaming, le droit d'utilisation d'installations sportives (importé de l’item 14) et la fourniture de services d’exercices physiques ou sportifs en streaming | 13 | Non | Oui |
-| + les opérations des organismes reconnus comme ayant un caractère social par les États membres et engagés dans des œuvres d'aide et de sécurité sociales | 15 | Non | Non |
+| les opérations des organismes reconnus comme ayant un caractère social par les États membres et engagés dans des œuvres d'aide et de sécurité sociales | 15 | Non | Non |
 | Les opérations réalisées par les entreprises de pompes funèbres et de crémation | 16 | Non | Non |
 | La fourniture de soins médicaux et dentaires ainsi que les cures thermales | 17 | Non | Oui |
 | Les prestations de services fournies dans le cadre du nettoyage des voies publiques et des égouts, de l'enlèvement des ordures ménagères et du traitement des déchets, autres que les services fournis par les organismes non assujettis à la TVA | 18 | Non | Oui |
@@ -6574,7 +6574,7 @@ Tableau 4 : Listes des items pouvant bénéficier d’un taux réduit de TVA
 | Les services de soins et d’aide à domicile | 20 | Non | Oui |
 | Les services de coiffure | 21 | Non | Non |
 | La fourniture d’électricité et de chauffage urbain (ainsi que le gaz naturel jusqu’au 1er janvier 2030) | 22 | Non | Oui |
-| + les produits de la floriculture (ainsi que le bois de chauffage jusqu’au 1er janvier 2030) | 23 | Non | Oui |
+| les produits de la floriculture (ainsi que le bois de chauffage jusqu’au 1er janvier 2030) | 23 | Non | Oui |
 | Les vêtements et chaises-voitures pour enfants | 24 | Non | Non |
 | Les ventes, locations et réparations de vélos | 25 | Non | Non |
 | Les importations d’œuvres d’art et livraisons d’œuvres d’art par les auteurs, les autres opérations portant sur les œuvres d’art (négoce) | 26 | Non | Oui |
@@ -6691,20 +6691,20 @@ Tableau 7 : Mesures concernant la TVA et considérées comme des dépenses fisca
 | 710107 | d’impôt sur les sociétés en faveur de l’investissement dans les logements neufs outre-mer Exonération de TVA des ventes et importations de riz à La Réunion Exonération des livraisons de biens dans certaines La Réunion | ε |
 | 710108 | Exonération des livraisons de biens dans certaines communes de Guadeloupe ou de Martinique réalisées auprès des touristes effectuant une croisière | - |
 | ultramarins Sous-total régimes | 8 dispositifs | 1 951 |
-| + es 730306 730305 | 8 dispositifs Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse Taux de 2,10 % applicable aux publications de pre services consommés ou utilisés en Corse | 139 |
+| es 730306 730305 | 8 dispositifs Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse Taux de 2,10 % applicable aux publications de pre services consommés ou utilisés en Corse | 139 |
 | 730306 730305 730301 | Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse Taux de 2,10 % applicable aux publications de presse Taux de 2,10 % applicable aux droits d'entrée des 140 premières représentations de certains spectacles | 70 |
 | Taux 730305 730301 particuliers | services consommés ou utilisés en Corse Taux de 2,10 % applicable aux publications de presse Taux de 2,10 % applicable aux droits d'entrée des 140 premières représentations de certains spectacles Taux de 2,10 % applicable aux ventes d'animaux de premières représentations de certains spectacles | 36 |
 | 730302 | Taux de 2,10 % applicable aux ventes d'animaux de boucherie et de charcuterie à des personnes non assujetties à la TVA | 9 |
-| + particuliers Sous-total taux | 4 dispositifs | 254 |
+| particuliers Sous-total taux | 4 dispositifs | 254 |
 | 720201 | Exonération de la partie du trajet effectué à l'intérieur de l'espace maritime national pour les transports aériens ou maritimes de personnes et de marchandises en provenance ou à destination de la Corse | 3 |
 | 720206 720203 Autres | aériens ou maritimes de personnes et de marchandises en provenance ou à destination de la Corse Exonération des produits de leur pêche vendus par les marins-pêcheurs et armateurs à la pêche en mer Exonération des publications des collectivités publique marins-pêcheurs et armateurs à la pêche en mer | 2 |
-| + exonérations 720206 720203 | Exonération des produits de leur pêche vendus par les marins-pêcheurs et armateurs à la pêche en mer Exonération des publications des collectivités publiques et des organismes à but non lucratif Exonération de TVA sur les objets d'art, de collection et et des organismes à but non lucratif | 1 |
+| exonérations 720206 720203 | Exonération des produits de leur pêche vendus par les marins-pêcheurs et armateurs à la pêche en mer Exonération des publications des collectivités publiques et des organismes à but non lucratif Exonération de TVA sur les objets d'art, de collection et et des organismes à but non lucratif | 1 |
 | 720207 | Exonération de TVA sur les objets d'art, de collection et d'antiquité, importés par les établissements agréés par le ministre chargé des affaires culturelles | 1 |
-| + exonérations Sous-total autres | 4 dispositifs | 8 |
+| exonérations Sous-total autres | 4 dispositifs | 8 |
 | 720107 | Exonération des services rendus aux personnes physiques par les associations agréées en application de l'article L. 7232-1 du code du travail | 320 |
 | Exonérations à 720108 caractère social | Exonération des prestations de services et des livraisons de biens qui leur sont étroitement liées, effectuées dans le cadre de la garde d'enfants par les établissements visés aux deux premiers alinéas de l'article L. 2324-1 du code de la santé publique et assurant l'accueil des enfants de moins de trois ans | 55 |
 | 720106 | Exonération des associations intermédiaires conventionnées, visées à l'article L. 5132-7 du code du travail dont la gestion est désintéressée | 20 |
-| + à caractère social Sous total exonérations | 3 dispositifs | 395 |
+| à caractère social Sous total exonérations | 3 dispositifs | 395 |
 | 740105 | Franchise en base pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas un seuil de chiffre d'affaires, indexé, chaque année, sur la prévision de l'indice des prix à la consommation, hors tabac, retenue dans le projet de loi de finances de l'année | 90 |
 | Régimes particuliers 740102 | Franchise en base pour les avocats et les avocats au Conseil d'Etat et à la Cour de cassation dont le chiffre d'affaires n'excède pas la limite fixée au III de l'article 293 B du CGI | 6 |
 | 740103 | Franchise en base pour les auteurs et les interprètes des œuvres de l'esprit dont le chiffre d'affaires n'excède pas la limite fixée au III de l'article 293 B du CGI | 4 |

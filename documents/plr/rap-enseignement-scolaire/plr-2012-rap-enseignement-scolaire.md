@@ -611,12 +611,12 @@ La validation de la compétence 3 « compétences sociales et civiques » devait
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 86 (± 4,2) | 78,7 (± 2,9) | 87 | 79,5 | 76,9 (± 3,2)) | 88 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 83,5 (± 5,2) | 78,3 (± 5,4) | 86 | 63 | 79,2 (± 3,2) | 87 |
-| + compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % | 77,6 (± 4,6) | 70,8 (± 3,1) | 87 | 72,5 | 67,7 (± 3,6) | 88 |
-| + compétence 4 : "brevet informatique et internet école" | % | 90,5 (± 5,3) | 93,6 (± 3,1) | 89 | 90 | 95,3 (± 2,1) | 90 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 83,5 (± 5,2) | 78,3 (± 5,4) | 86 | 63 | 79,2 (± 3,2) | 87 |
+| compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % | 77,6 (± 4,6) | 70,8 (± 3,1) | 87 | 72,5 | 67,7 (± 3,6) | 88 |
+| compétence 4 : "brevet informatique et internet école" | % | 90,5 (± 5,3) | 93,6 (± 3,1) | 89 | 90 | 95,3 (± 2,1) | 90 |
 | compétence 5 : "culture humaniste" | % | 81,8 (± 5,8) | 87,5 (± 3,5) | 81 | 81 | 69,3 (± 2,4) | 82 |
-| + compétence 6 : "compétences sociales et civiques" | % | 91,6 (± 5,3) | 93,8 (± 2,1) | 94 | 94 | 94,7 (± 1,6) | 95 |
-| + compétence 7 : "autonomie et initiative" | % | 89,6 (± 3,9) | 90,5 (± 2,6) | 91 | 91 | 92,8 (± 1,7) | 92 |
+| compétence 6 : "compétences sociales et civiques" | % | 91,6 (± 5,3) | 93,8 (± 2,1) | 94 | 94 | 94,7 (± 1,6) | 95 |
+| compétence 7 : "autonomie et initiative" | % | 89,6 (± 3,9) | 90,5 (± 2,6) | 91 | 91 | 92,8 (± 1,7) | 92 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -5326,12 +5326,12 @@ L’école a pour responsabilité l’éducation à la santé et aux comportemen
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
 | a : élèves ne se déclarant pas porteurs de handicap | % | 83,6 | 83,6 | 85 | 85 | 81,5 | 85 |
-| + b : élèves se déclarant handicapés | % | 69,6 | 69,6 | 85 | 71 | 63,7 | 85 |
+| b : élèves se déclarant handicapés | % | 69,6 | 69,6 | 85 | 71 | 63,7 | 85 |
 | Proportion d’élèves déclarant aimer beaucoup leur collège | % | 16,3 | 16,3 | 20 | 17 | 15,3 | 20 |
 | Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 21,5 | 21,5 | 20 | 20 | 15,3 | 20 |
 | Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a : élèves ne se déclarant pas porteurs de handicap | % | 30,9 | 30,9 | 25 | 28 | 31,3 | 25 |
-| + b : élèves se déclarant handicapés | % | 52,2 | 52,2 | 25 | 45 | 48,8 | 25 |
+| b : élèves se déclarant handicapés | % | 52,2 | 52,2 | 25 | 45 | 48,8 | 25 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -6471,11 +6471,11 @@ Les bourses attribuées aux familles en 2012 se sont réparties comme suit entre
 | --- | --- | --- | --- | --- | --- |
 | Reports de charges de N sur N+1 (bourses collèges et de lycée) |  |  |  |  | 13,3 M€ |
 | Bourses de collège | 740 203 | 744 284 | Taux à la rentrée scolaire 2011 : taux 1 : 80,91 € taux 2 : 224,10 € taux 3 : 350,01 € Taux à la rentrée scolaire 2012 : taux 1 : 80,91 € taux 2 : 224,10 € taux 3 : 350,01 € | 142,2 M€ | 147,9 M€ |
-| Primes à l’internat |  | 3 798 | 247,38 € (rentrée 2011) 251,70 € (rentrée 2012) | 0,9 M€ | 0,9 M€ |
-| + (boursiers de collège) | 3 649 |  |  |  |  |
+| Primes à l’internat (boursiers de collège) |  | 3 798 | 247,38 € (rentrée 2011) 251,70 € (rentrée 2012) | 0,9 M€ | 0,9 M€ |
+| + | 3 649 |  |  |  |  |
 | Bourses de lycée | 428 833 | 420 147 | Le montant de la part s’élève à 44,49 € à compter de la rentrée 2012, soit une augmentation de 1,75 % par rapport à 2011 (43,74 €) En moyenne, 9 parts sont attribuées par boursier | 170,5 M€ | 168,8 M€ |
-| Primes à l’internat |  | 40 939 | 247,38 € (rentrée 2011) 251,70 € (rentrée 2012) | 11,7 M€ | 10,3 M€ |
-| + (boursiers de lycée) | 41 130 |  |  |  |  |
+| Primes à l’internat (boursiers de lycée) |  | 40 939 | 247,38 € (rentrée 2011) 251,70 € (rentrée 2012) | 11,7 M€ | 10,3 M€ |
+| + | 41 130 |  |  |  |  |
 | Primes à la qualification | 92 543 | 86 952 | 435,84 € | 41,1 M€ | 39,5 M€ |
 <!-- /tableau -->
 
@@ -7010,12 +7010,12 @@ Pour le palier 1 (CE1), cette évaluation par tests standardisés doit être dé
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 86 (± 4,2) | 84,3 (± 3,8) | 87 | 85 | 87 (± 3,2) | 88 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 83,5 (± 5,2) | 78,3 (± 5,9) | 86 | 63 | 79,8 (± 4,5) | 87 |
-| + compétence 3 : "mathématiques et culture scientifique" | % | 77,6 (± 4,6) | 72,6 (± 3,9) | 87 | 74 | 76,9 (± 3,9) | 88 |
-| + compétence 4 : "Brevet informatique et internet école" | % | 90,5 (± 5,3) | 93,6 (± 3,1) | 89 | 90 | 95,3 (± 2,1) | 90 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 83,5 (± 5,2) | 78,3 (± 5,9) | 86 | 63 | 79,8 (± 4,5) | 87 |
+| compétence 3 : "mathématiques et culture scientifique" | % | 77,6 (± 4,6) | 72,6 (± 3,9) | 87 | 74 | 76,9 (± 3,9) | 88 |
+| compétence 4 : "Brevet informatique et internet école" | % | 90,5 (± 5,3) | 93,6 (± 3,1) | 89 | 90 | 95,3 (± 2,1) | 90 |
 | compétence 5 : "culture humaniste" | % | 81,8 (± 5,8) | 87,5 (± 3,5) | 81 | 81 | 81,4 (± 3,8) | 82 |
-| + compétence 6 : "compétences sociales et civiques" | % | 91,6 (± 5,3) | 93,8 (± 2,1) | 94 | 94 | 94,7 | 95 |
-| + compétence 7 : "autonomie et initiative" | % | 89,6 (± 3,9) | 90,5 (± 2,6) | 91 | 91 | 92,8 (± 1,7) | 92 |
+| compétence 6 : "compétences sociales et civiques" | % | 91,6 (± 5,3) | 93,8 (± 2,1) | 94 | 94 | 94,7 | 95 |
+| compétence 7 : "autonomie et initiative" | % | 89,6 (± 3,9) | 90,5 (± 2,6) | 91 | 91 | 92,8 (± 1,7) | 92 |
 <!-- /tableau -->
 
 <!-- p. 199 -->
@@ -7134,12 +7134,12 @@ Au CE1, l’absence de remontée des résultats pour l’indicateur 1.1 empêche
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 86,7 (± 3,3) | 88,9 (± 2,9) | 87 | 90 | 88,4 (± 2,6) | 88 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 96,5 | 98,2 | 98,5 | 56 | 42,9 (± 3,8) | 99 |
-| + compétence 3 : "mathématiques et culture scientifique" | % | 78,9 (± 3,8) | 99,4 | 82,5 | 80 | 86,6 (± 3,4) | 83 |
-| + compétence 4 : "Brevet informatique et internet collège" | % | 99 | 98,5 | 99,4 | 99,5 | 96,5 | 99,5 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 96,5 | 98,2 | 98,5 | 56 | 42,9 (± 3,8) | 99 |
+| compétence 3 : "mathématiques et culture scientifique" | % | 78,9 (± 3,8) | 99,4 | 82,5 | 80 | 86,6 (± 3,4) | 83 |
+| compétence 4 : "Brevet informatique et internet collège" | % | 99 | 98,5 | 99,4 | 99,5 | 96,5 | 99,5 |
 | compétence 5 : "culture humaniste" | % | 77 (± 4,5) | 98,9 | 78 | 58 | 79,8 (± 5,1) | 79 |
-| + compétence 6 : "compétences sociales et civiques" | % | 88,2 (± 3) | 98,9 | 90 | 90 | 94,4 | 91 |
-| + compétence 7 : "autonomie et initiative" du socle commun | % | 84,9 (± 3,4) | 98,6 | 86 | 86 | 94,9 | 87 |
+| compétence 6 : "compétences sociales et civiques" | % | 88,2 (± 3) | 98,9 | 90 | 90 | 94,4 | 91 |
+| compétence 7 : "autonomie et initiative" du socle commun | % | 84,9 (± 3,4) | 98,6 | 86 | 86 | 94,9 | 87 |
 <!-- /tableau -->
 
 Commentaires techniques

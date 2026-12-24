@@ -295,21 +295,21 @@ Tableau n°2 : exécution budgétaire en AE/CP
 |  | Programmes | Autorisations d'engagement (AE) LFI Crédits ouverts (a) Dépenses nettes (b) | Autorisations d'engagement (AE) LFI Crédits ouverts (a) Dépenses nettes (b) | Autorisations d'engagement (AE) LFI Crédits ouverts (a) Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 862,85 | 18 753,25 | 18 748,28 |
-| + n°141 | 2nd degré public | 30 401,77 | 29 911,71 | 29 880,95 |
-| + n°230 | Vie de l'élève | 4 165,57 | 4 232,55 | 4 227,77 |
-| + n°139 | Enseignement privé | 7 081,61 | 7 088,25 | 7 084,57 |
+| n°141 | 2nd degré public | 30 401,77 | 29 911,71 | 29 880,95 |
+| n°230 | Vie de l'élève | 4 165,57 | 4 232,55 | 4 227,77 |
+| n°139 | Enseignement privé | 7 081,61 | 7 088,25 | 7 084,57 |
 | n°214 | Soutien | 2 236,79 | 2 343,04 | 2 226,36 |
-| + n°143 | Enseignement agricole | 1 324,59 | 1 329,25 | 1 315,94 |
+| n°143 | Enseignement agricole | 1 324,59 | 1 329,25 | 1 315,94 |
 |  | Mission |  |  |  |
 | " Enseignement scolaire " |  | 64 073,18 | 63 658,06 | 63 483,87 |
 | 1 434 |  |  |  |  |
 | › | Programmes | Crédits de paiement (CP) LFI Crédits ouverts (a) Dépenses nettes (b) |  |  |
 | › n°140 | 1er degré public | 18 862,85 | 18 752,73 € | 18 748,41 € |
-| + n°141 | 2nd degré public | 30 401,77 | 29 911,72 € | 29 880,94 € |
-| + n°230 | Vie de l'élève | 4 182,88 | 4 249,85 € | 4 245,54 € |
-| + n°139 | Enseignement privé | 7 081,61 | 7 087,73 € | 7 084,56 € |
+| › n°141 | 2nd degré public | 30 401,77 | 29 911,72 € | 29 880,94 € |
+| › n°230 | Vie de l'élève | 4 182,88 | 4 249,85 € | 4 245,54 € |
+| › n°139 | Enseignement privé | 7 081,61 | 7 087,73 € | 7 084,56 € |
 | › n°214 | Soutien | 2 148,57 | 2 157,52 € | 2 148,27 € |
-| + n°143 | Enseignement agricole | 1 324,59 | 1 329,27 € | 1 328,53 € |
+| › n°143 | Enseignement agricole | 1 324,59 | 1 329,27 € | 1 328,53 € |
 |  | Mission |  |  |  |
 | " Enseignement scolaire " |  | 64 002,27 € | 63 488,82 € | 63 436,25 € |
 <!-- /tableau -->
@@ -335,20 +335,20 @@ Tableau n°3 :  évolution des dépenses en AE et CP
 | Programmes | Programmes | Autorisations d'engagement (AE) › Exécution 2012 | Autorisations d'engagement (AE) › Exécution 2013 | Autorisations d'engagement (AE) › Evolution |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 310,51 | 18 748,28 | 2,39% |
-| + n°141 | 2nd degré public | 29 550,03 | 29 880,95 | 1,12% |
-| + n°230 | Vie de l'élève | 3 952,68 | 4 227,77 | 6,96% |
-| + n°139 | Enseignement privé | 7 074,14 | 7 084,57 | 0,15% |
+| n°141 | 2nd degré public | 29 550,03 | 29 880,95 | 1,12% |
+| n°230 | Vie de l'élève | 3 952,68 | 4 227,77 | 6,96% |
+| n°139 | Enseignement privé | 7 074,14 | 7 084,57 | 0,15% |
 | n°214 | Soutien | 2 121,47 | 2 226,36 | 4,94% |
-| + n°143 | Enseignement agricole | 1 010,09 | 1 315,94 | 30,28% |
+| n°143 | Enseignement agricole | 1 010,09 | 1 315,94 | 30,28% |
 | Total |  | 62 018,92 | 63 483,87 | 2,36% |
 | Programmes |  | Crédits de paiement (CP) |  |  |
 |  |  | Exécution 2012 | Exécution 2013 | Evolution |
 | › n°140 | 1er degré public | 18 310,61 | 18 748,41 | 2,39% |
-| + n°141 | 2nd degré public | 29 550,28 | 29 880,94 | 1,12% |
-| + n°230 | Vie de l'élève | 4 009,04 | 4 245,54 | 5,90% |
-| + n°139 | Enseignement privé | 7 074,67 | 7 084,56 | 0,14% |
+| › n°141 | 2nd degré public | 29 550,28 | 29 880,94 | 1,12% |
+| › n°230 | Vie de l'élève | 4 009,04 | 4 245,54 | 5,90% |
+| › n°139 | Enseignement privé | 7 074,67 | 7 084,56 | 0,14% |
 | › n°214 | Soutien | 2 096,25 | 2 148,27 | 2,48% |
-| + n°143 | Enseignement agricole | 1 304,10 | 1 328,53 | 1,87% |
+| › n°143 | Enseignement agricole | 1 304,10 | 1 328,53 | 1,87% |
 | Total |  | 62 344,95 | 63 436,25 | 1,75% |
 
 Source : RAP 2012, Infocentre Chorus
@@ -447,20 +447,20 @@ Tableau n°4 : Mise en réserve des crédits pour 2013
 | AE › Programme | Titre 2 › Crédits | Titre 2 › Mise en réserve | Titre 2 › Annulations | Autres titres › Crédits | Autres titres › Mise en réserve | Autres titres › Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
 | n°140 1er degré public | 18 826,34 | 94,13 | 94,13 | 36,52 | 5,24 | 3,09 |
-| + n°141 2nd degré public | 30 266,51 | 151,33 | 151,33 | 135,26 | 27,90 | 21,06 |
-| + n°230 Vie de l'élève | 1 876,88 | 9,38 | 8,86 | 2 288,69 | 117,73 | 115,93 |
-| + n°139 Enseignement privé | 6 325,30 | 31,63 | 31,63 | 756,31 | 15,73 | 14,26 |
+| n°141 2nd degré public | 30 266,51 | 151,33 | 151,33 | 135,26 | 27,90 | 21,06 |
+| n°230 Vie de l'élève | 1 876,88 | 9,38 | 8,86 | 2 288,69 | 117,73 | 115,93 |
+| n°139 Enseignement privé | 6 325,30 | 31,63 | 31,63 | 756,31 | 15,73 | 14,26 |
 | n°214 Soutien | 1 414,14 | 7,07 | 6,00 | 822,65 | 51,94 | 47,46 |
-| + n°143 Enseignement agricole | 844,77 | 4,22 | 4,22 | 479,82 | 27,40 | 27,40 |
+| n°143 Enseignement agricole | 844,77 | 4,22 | 4,22 | 479,82 | 27,40 | 27,40 |
 | Total | 59 553,94 | 297,77 | 296,17 | 4 519,24 | 245,94 | 229,20 |
 | CP | Titre 2 |  |  | Autres titres |  |  |
 | Programme | Crédits | Mise en réserve | Annulations | Crédits | Mise en réserve | Annulations |
 | n°140 1er degré public | 18 826,34 | 94,13 | 94,13 | 36,52 | 5,24 | 3,09 |
-| + n°141 2nd degré public | 30 266,51 | 151,33 | 151,33 | 135,26 | 27,90 | 21,06 |
-| + n°230 Vie de l'élève | 1 876,88 | 9,38 | 8,86 | 2 306,00 | 118,77 | 116,96 |
-| + n°139 Enseignement privé | 6 325,30 | 31,63 | 31,63 | 756,31 | 15,73 | 14,26 |
+| n°141 2nd degré public | 30 266,51 | 151,33 | 151,33 | 135,26 | 27,90 | 21,06 |
+| n°230 Vie de l'élève | 1 876,88 | 9,38 | 8,86 | 2 306,00 | 118,77 | 116,96 |
+| n°139 Enseignement privé | 6 325,30 | 31,63 | 31,63 | 756,31 | 15,73 | 14,26 |
 | n°214 Soutien | 1 414,14 | 7,07 | 6,00 | 734,43 | 46,65 | 42,17 |
-| + n°143 Enseignement agricole | 844,77 | 4,22 | 4,22 | 479,82 | 27,40 | 27,40 |
+| n°143 Enseignement agricole | 844,77 | 4,22 | 4,22 | 479,82 | 27,40 | 27,40 |
 | Total | 59 553,94 | 297,77 | 296,17 | 4 448,33 | 241,69 | 224,94 |
 <!-- /tableau -->
 
@@ -529,7 +529,7 @@ Tableau n°5 : Mouvements de fongibilité asymétrique réalisés en 2013 (en eu
 |  | Vie de l'élève | 3 791 800 | Rémunération des auxiliaires de vie scolaire (AVSI) rémunérés par les associations. |
 | + |  | 124 883 | Rémunération de deux infirmières de la fonction publique hospitalière mises à disposition de l'éducation nationale (40 983 €) et reménuration des auxiliaires de vis scolaire (AVS-i) recrutées par les associations (83 900 €). |
 |  | n°139 Enseignement |  | Transfert vers les collectivités territoriales en application de la loi 2008-790 du |
-| + | privé | 43 719 | 20 août 2008 instituant un droit d'accueil pour les élèves des écoles maternelles et élémentaires pendant le temps scolaire. |
+|  | privé | 43 719 | 20 août 2008 instituant un droit d'accueil pour les élèves des écoles maternelles et élémentaires pendant le temps scolaire. |
 |  | n°143 Enseignement |  | Transfert au titre de l'article L. 813-40 du code rural (article 44 du décret n° 88- |
 |  | agricole | 24 850 000 | 922 du décret du 14 septembre 1988) qui autorise dans la limite de 15 % le paiement d’heures d’enseignement des classes sous contrat. |
 | Total |  | 36 115 808 |  |

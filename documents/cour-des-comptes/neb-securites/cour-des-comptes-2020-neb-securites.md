@@ -658,11 +658,11 @@ Tableau n° 8 :  structure de la variation des dépenses de personnel (hors CAS-
 | En M€ | P152 | P176 | P161 | Mission |
 | --- | --- | --- | --- | --- |
 | Exécution 2019 hors CAS- Pensions | 4 206 | 6 554,5 | 129,11 | 10 889,6 |
-| \+/- Impact des mesures de transfert et |  |  |  | -162,7 |
-| + de périmètre | - 9,6 | - 153,1 | -0,02 |  |
+| \+/- Impact des mesures de transfert et de périmètre |  |  |  | -162,7 |
+| + | - 9,6 | - 153,1 | -0,02 |  |
 | - Débasage de dépenses atypiques | -67,4 | - 61,6 | -5,55 | -134,6 |
-| \+/- Impact du schéma d’emplois 2019 |  |  |  | 65,2 |
-| + (effet année pleine) | 29,1 | 34,9 | 1,23 |  |
+| \+/- Impact du schéma d’emplois 2019 (effet année pleine) |  |  |  | 65,2 |
+| + | 29,1 | 34,9 | 1,23 |  |
 | \+/- Impact 2020 du schéma d’emplois |  |  |  | -17,9 |
 | 2020 | - 20,8 | 4,6 | -1,65 |  |
 | \+ Mesures générales | 2,6 | 2 | 0,09 | 4,7 |
@@ -1762,7 +1762,7 @@ Annexe n° 1 :  évolution 2018-2020 de l’exécution de la mission Sécurités
 | › Programme 161 – | Titre 5 | 351 027 302 | 63 152 463 | 25 810 363 | 98 413 985 | 42 465 293 | 95 606 568 | 35 080 581 | 90 806 224 |
 | Sécurité |  |  |  | 114 946 | 116 926 |  |  |  |  |
 |  | Titre 6 | 114 809 205 | 120 147 259 |  | 203 | 144 261 495 | 142 048 139 | 112 278 876 | 112 278 876 |
-| + civile |  |  |  | 123 |  |  |  |  |  |
+| civile |  |  |  | 123 |  |  |  |  |  |
 |  | Titre 7 | 2 295 939 | 2 295 939 | 5 995 548 | 5 995 548 | 5 899 520 | 5 899 520 | 6 053 520 | 6 053 520 |
 | + |  |  |  | 272 034 | 367 975 |  |  |  |  |
 |  | Σ HT2 | 593 305 773 | 339 890 466 |  | 212 | 291 538 890 | 372 639 870 | 305 213 541 | 331 868 326 |

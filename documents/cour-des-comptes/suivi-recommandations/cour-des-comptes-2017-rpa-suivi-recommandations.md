@@ -5475,12 +5475,12 @@ Tableau n° 2 : personnes hébergées par le 115/SIAO Urgence de Paris
 | Nombre de personnes hébergées | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | janvier-avril 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Public isolé : | 10 407 | 9 445 | 11 193 | 11 933 | 11 448 | 10 848 | 7 405 |
-| + femmes | 1 482 | 1 509 | 1 927 | 2 050 | 2 293 | 2 213 | 1 420 |
-| + hommes | 8 243 | 7 287 | 8 405 | 9 043 | 8 371 | 7 837 | 5 430 |
-| + en couple sans enfants | 682 | 649 | 861 | 840 | 784 | 798 | 555 |
+| femmes | 1 482 | 1 509 | 1 927 | 2 050 | 2 293 | 2 213 | 1 420 |
+| hommes | 8 243 | 7 287 | 8 405 | 9 043 | 8 371 | 7 837 | 5 430 |
+| en couple sans enfants | 682 | 649 | 861 | 840 | 784 | 798 | 555 |
 | Public en famille : | 11 230 | 11 510 | 17 278 | 19 989 | 20 576 | 21 333 | 16 263 |
-| + majeurs | 5 575 | 5 730 | 8 755 | 10 135 | 10 476 | 10 730 | 8 161 |
-| + mineurs | 5 655 | 5 780 | 8 523 | 9 854 | 10 100 | 10 603 | 8 102 |
+| majeurs | 5 575 | 5 730 | 8 755 | 10 135 | 10 476 | 10 730 | 8 161 |
+| mineurs | 5 655 | 5 780 | 8 523 | 9 854 | 10 100 | 10 603 | 8 102 |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après données Aloha-4D, 115/SIAO Urgence de Paris

@@ -1390,7 +1390,7 @@ Ventilation des plafonds annuels de la rubrique 1 de 2021 à 2027 (en M€couran
 | 1. Recherche et innovation | 12 637 | 12 718 | 13 268 | 13 440 | 13 180 | 13 384 | 12 994 | 91 620 | -2 100 | 5 412 | 3 418 | 100 450 |
 | Horizon Europe | 11 507 | 11 737 | 11 971 | 12 352 | 12 202 | 12 234 | 12 022 | 84 023 | -2 100 |  |  |  |
 | + |  |  |  |  |  |  |  | - | - | 5 412 | 3 418 | 92 853 |
-| + en plus, N GEU | 1 804 | 1 786 | 1 822 | - | - | - | - |  |  |  |  |  |
+| en plus, N GEU | 1 804 | 1 786 | 1 822 | - | - | - | - |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  | - |  |  |  |
 | RF** | \+76 | \+77 | \+79 | \+80 | \+82 | \+84 | \+86 | \+ 564 |  |  |  |  |
 | Euratom | 266 | 271 | 276 | 281 | 288 | 294 | 305 | 1 981 | - | - | - | 1 981 |
@@ -4073,7 +4073,7 @@ La contribution de la France au budget de l’UE de 2014 à 2026
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | (a)+(b)-(c) | Contribution nette (ancien périmètre P SR -UE) | 21 768 | 21 304 | 20 808 | 18 136 | 22 316 | 22 799 | 25 344 |
-| + en M€ |  | 2021 | 2022 | 2023 | 2024 | 2025 (LFI) | 2026 (PLF) |  |
+| en M€ |  | 2021 | 2022 | 2023 | 2024 | 2025 (LFI) | 2026 (PLF) |  |
 | LFI |  |  |  |  |  |  |  |  |
 | › | PSR-UE | 27 200 | 26 356 | 24 994 | 21 610 | 23 098 | 28 781 |  |
 | Exécution (détail) |  |  |  |  |  |  |  |  |
@@ -4082,9 +4082,9 @@ La contribution de la France au budget de l’UE de 2014 à 2026
 | ›› | Ressource RNB | 21 736 | 19 305 | 18 137 | 16 312 |  |  |  |
 | › | dont rabais | 1 352 | 1 348 | 1 428 | 1 490 |  |  |  |
 | ›› | Ressource plastique | 1 247 | 1 306 | 1 564 | 1 607 |  |  |  |
-| + (b) | Ressources propres traditionnelles* | 2 355 | 3 013 | 2 682 | 2 596 |  |  |  |
-| + (c) | Frais de perception | 589 | 753 | 671 | 649 |  |  |  |
-| + (a)+(b)-(c) | Contribution nette (ancien périmètre P SR -UE) | 28 134 | 26 489 | 25 885 | 24 223 |  |  |  |
+| ›› (b) | Ressources propres traditionnelles* | 2 355 | 3 013 | 2 682 | 2 596 |  |  |  |
+| ›› (c) | Frais de perception | 589 | 753 | 671 | 649 |  |  |  |
+| ›› (a)+(b)-(c) | Contribution nette (ancien périmètre P SR -UE) | 28 134 | 26 489 | 25 885 | 24 223 |  |  |  |
 
 *avant prise en compte des frais de perception
 <!-- /tableau -->

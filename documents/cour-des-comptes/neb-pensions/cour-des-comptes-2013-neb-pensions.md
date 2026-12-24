@@ -624,7 +624,7 @@ Tableau n° 9 : Les recettes du programme 741
 | dont France Télécom | 157 | 192 | 156 | -36 |
 | dont La Poste | 270 | 266 | 271 | 5 |
 | dont budgets annexes | 26 | 28 | 27 | -1 |
-| + contributions employeurs | 43 449 | 46 289 | 45 306 | -983 |
+| contributions employeurs | 43 449 | 46 289 | 45 306 | -983 |
 | dont civils (État) | 26 736 | 29 096 | 27 842 | -1 254 |
 | dont civils (EP+CL) | 5 168 | 5 606 | 5 721 | 115 |
 | dont militaires (État) | 9 307 | 9 447 | 9 480 | 32 |
@@ -633,8 +633,8 @@ Tableau n° 9 : Les recettes du programme 741
 | dont La Poste | 1 192 | 1 110 | 1 207 | 97 |
 | dont budgets annexes | 212 | 236 | 222 | -14 |
 | ATI | 149 | 147 | 144 | -2 |
-| + validations de services | 110 | 90 | 92 | 2 |
-| + rachats d'études | 4 | 5 | 4 | -1 |
+| validations de services | 110 | 90 | 92 | 2 |
+| rachats d'études | 4 | 5 | 4 | -1 |
 | Compensations | 10 | 0 | 15 | 15 |
 | FSV | 1 | 1 | 1 | 0 |
 | Indus | 8 | 15 | 12 | -3 |
@@ -748,12 +748,12 @@ Tableau n° 12 : Dépenses du programme 743
 | En M€ | Exec 2012 | LFI 2013 | Exec 2013 | Écart à la LFI |
 | --- | --- | --- | --- | --- |
 | action n°1 reconnaissance de la nation | 818,6 | 839,8 | 852,5 | 12,7 |
-| + action n°2 réparation | 1 573,1 | 1 504,0 | 1 470,7 | -33,3 |
-| + action n°3 pensions Alsace-Lorraine | 15,4 | 16,7 | 15,4 | -1,3 |
-| + action n°4 allocations de reconnaissance des anciens supplétifs | 17,3 | 17,5 | 16,5 | -1,0 |
+| action n°2 réparation | 1 573,1 | 1 504,0 | 1 470,7 | -33,3 |
+| action n°3 pensions Alsace-Lorraine | 15,4 | 16,7 | 15,4 | -1,3 |
+| action n°4 allocations de reconnaissance des anciens supplétifs | 17,3 | 17,5 | 16,5 | -1,0 |
 | action n°5 pensions des anciens agents du chemin de fer franco-éthiopien | 0,1 | 0,1 | 0,1 | - |
-| + action n°6 pensions des sapeurs pompiers volontaires et anciens agents de la défense passive victimes d’accident | 12,7 | 12,9 | 12,7 | -0,1 |
-| + action n°7 pensions de l’ORTF | 0,5 | 0,5 | 0,4 | -0,1 |
+| action n°6 pensions des sapeurs pompiers volontaires et anciens agents de la défense passive victimes d’accident | 12,7 | 12,9 | 12,7 | -0,1 |
+| action n°7 pensions de l’ORTF | 0,5 | 0,5 | 0,4 | -0,1 |
 | Total programme 743 | 2 437,6 | 2 391,4 | 2 368,4 | -23,1 |
 <!-- /tableau -->
 

@@ -5454,18 +5454,18 @@ Un centre éducatif fermé type est composé de 26,5 ETP, dont 1 directeur, 2 re
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 35 999 735 | 88,01 % |
 |  | dépenses éducatives | 1 176 353 | 2,88 % |
-| + | subventions | 23 987 | 0,06 % |
-| + | fonctionnement des services | 1 043 667 | 2,55 % |
-| + | télécommunication et information | 612 986 | 1,50 % |
+|  | subventions | 23 987 | 0,06 % |
+|  | fonctionnement des services | 1 043 667 | 2,55 % |
+|  | télécommunication et information | 612 986 | 1,50 % |
 |  | parc automobile | 653 037 | 1,60 % |
-| + | entretien courant occupant | 542 936 | 1,33 % |
+|  | entretien courant occupant | 542 936 | 1,33 % |
 | HT2 |  |  |  |
 | › | fluides | 336 596 | 0,82 % |
-| + | nettoyage et gardiennage | 141 094 | 0,34 % |
-| + | loyers et charges | 119 914 | 0,29 % |
-| + | gratifications aides et secours | 47 913 | 0,12 % |
+| › | nettoyage et gardiennage | 141 094 | 0,34 % |
+| › | loyers et charges | 119 914 | 0,29 % |
+| › | gratifications aides et secours | 47 913 | 0,12 % |
 | › | formation | 204 549 | 0,50 % |
-| + | sous total HT2 | 4 903 031 | 11,99 % |
+| › | sous total HT2 | 4 903 031 | 11,99 % |
 | Total |  | 40 902 766 | 100,00 % |
 <!-- /tableau -->
 
@@ -5483,16 +5483,16 @@ Les dépenses hors titre 2 s’élèvent à 0,4 M€, dont 0,1 M€ au titre des
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 3 631 984 | 90,28 % |
 | › HT2 | dépenses éducatives | 56 540 | 1,41 % |
-| + | fonctionnement des services | 83 504 | 2,08 % |
-| + | télécommunication et information | 53 158 | 1,32 % |
-| + | parc automobile | 56 631 | 1,41 % |
+| › | fonctionnement des services | 83 504 | 2,08 % |
+| › | télécommunication et information | 53 158 | 1,32 % |
+| › | parc automobile | 56 631 | 1,41 % |
 | › | entretien courant occupant | 26 021 | 0,65 % |
-| + | fluides | 8 211 | 0,20 % |
-| + | nettoyage et gardiennage | 883 | 0,02 % |
-| + | loyers et charges | 86 021 | 2,14 % |
+| › | fluides | 8 211 | 0,20 % |
+| › | nettoyage et gardiennage | 883 | 0,02 % |
+| › | loyers et charges | 86 021 | 2,14 % |
 | › | gratifications aides et secours | 2 296 | 0,06 % |
-| + | formation | 17 739 | 0,44 % |
-| + | sous total HT2 | 391 005 | 9,72 % |
+| › | formation | 17 739 | 0,44 % |
+| › | sous total HT2 | 391 005 | 9,72 % |
 | Total |  | 4 022 989 | 100,00 % |
 <!-- /tableau -->
 

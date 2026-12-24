@@ -267,11 +267,11 @@ composantes du domaine 1 "les langages pour penser et communiquer" du socle comm
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | omprendre, s’exprimer en utilisant la angue française à l’oral et à l’écrit, en fin e CE2 (domaine 1) | % | s.o. | 79,1 | s.o. | s.o. | s.o | 89 |
-| + omprendre, s'exprimer en utilisant la angue française à l'oral et à l'écrit, en fin e 6ème (domaine 1) | % | s.o. | s.o. | 85 | 85 | s.o. | s.o. |
-| + omprendre, s’exprimer en utilisant la angue française à l’oral et à l’écrit, en fin e 3ème (domaine 1) | % | 76,2 | s.o. | s.o. | s.o. | s.o. | s.o. |
-| + omprendre, s’exprimer en utilisant les angages mathématiques, scientifiques et nformatiques, en fin de CE2 (domaine 1) | % | s.o. | 77,3 | s.o. | s.o. | s.o. | 89 |
+| omprendre, s'exprimer en utilisant la angue française à l'oral et à l'écrit, en fin e 6ème (domaine 1) | % | s.o. | s.o. | 85 | 85 | s.o. | s.o. |
+| omprendre, s’exprimer en utilisant la angue française à l’oral et à l’écrit, en fin e 3ème (domaine 1) | % | 76,2 | s.o. | s.o. | s.o. | s.o. | s.o. |
+| omprendre, s’exprimer en utilisant les angages mathématiques, scientifiques et nformatiques, en fin de CE2 (domaine 1) | % | s.o. | 77,3 | s.o. | s.o. | s.o. | 89 |
 | omprendre, s'exprimer en utilisant les angages mathématiques, scientifiques et nformatiques, en fin de 6ème (domaine 1) | % | s.o. | s.o. | 76 | 76 | s.o. | s.o. |
-| + omprendre, s’exprimer en utilisant les angages mathématiques, scientifiques et nformatiques, en fin de 3ème (domaine 1) | % | 73,1 | s.o. | s.o. | s.o. | 78 | s.o. |
+| omprendre, s’exprimer en utilisant les angages mathématiques, scientifiques et nformatiques, en fin de 3ème (domaine 1) | % | 73,1 | s.o. | s.o. | s.o. | 78 | s.o. |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -5301,12 +5301,12 @@ La gouvernance de la politique éducative sociale et de santé, à tous les éch
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.2.1 - Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 81,6 | 81,6 | 82 | 82 | 82 | 84 |
-| + b) élèves se déclarant handicapés | % | 61,9 | 61,9 | 62 | 62 | 62 | 65 |
+| b) élèves se déclarant handicapés | % | 61,9 | 61,9 | 62 | 62 | 62 | 65 |
 | 2.2.2 - Proportion d’élèves déclarant aimer beaucoup leur collège | % | 17,8 | 17,8 | 18 | 18 | 18 | 19 |
 | 2.2.3 - Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 20,5 | 20,5 | 20 | 20 | 20 | 19 |
 | 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 26,9 | 26,9 | 26 | 26 | 26 | 25 |
-| + b) élèves se déclarant handicapés | % | 40,6 | 40,6 | 35 | 35 | 35 | 30 |
+| b) élèves se déclarant handicapés | % | 40,6 | 40,6 | 35 | 35 | 35 | 30 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -8226,12 +8226,12 @@ Par ailleurs, le certificat d’aptitude professionnelle aux pratiques de l’é
 
 |  | Modalité de scolarité | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 (1) | 2017-2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Classes |  |  |  |  |  |  |  | 12 992 | n.d | 14 155 |
-| + 1er degré | ordinaires | 8 833 | 9 347 | 9 937 | 10 269 | 10 799 | 11 320 | 12 214 |  |  |  |
+| 1er degré | Classes ordinaires |  |  |  |  |  |  |  | 12 992 | n.d | 14 155 |
+| + |  | 8 833 | 9 347 | 9 937 | 10 269 | 10 799 | 11 320 | 12 214 |  |  |  |
 |  | ULIS école | 2 273 | 2 367 | 2 559 | 2 714 | 2 784 | 2 850 | 2 931 | 3 046 | n.d | 3 199 |
 | Total 1er degré |  | 11 106 | 11 714 | 12 496 | 12 983 | 13 583 | 4 170 | 15 145 | 16 038 | n.d | 17 354 |
-|  | Classes |  |  |  |  |  |  |  | 16 161 | n.d | 18 942 |
-| + 2nd degré | ordinaires | 6 733 | 7 682 | 8 732 | 9 954 | 11 470 | 12 704 | 14 476 |  |  |  |
+| 2nd degré | Classes ordinaires |  |  |  |  |  |  |  | 16 161 | n.d | 18 942 |
+| + |  | 6 733 | 7 682 | 8 732 | 9 954 | 11 470 | 12 704 | 14 476 |  |  |  |
 |  | ULIS | 1 356 | 1 728 | 2 093 | 2 417 | 2 686 | 3 021 | 3 365 | 3 838 | n.d | 4 196 |
 | Total 2nd degré |  | 8 089 | 9 410 | 10 825 | 12 371 | 14 156 | 15 725 | 17 841 | 19 999 | n.d | 23 138 |
 <!-- /tableau -->

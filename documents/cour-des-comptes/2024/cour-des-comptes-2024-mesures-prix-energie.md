@@ -2209,10 +2209,10 @@ Annexe n° 5 : synthèse provisoire des coûts budgétaires des mesures
 | Aide à l'électromobilité |  |  | 25 | 25 |
 | Amortisseur électricité |  |  | 2 409 | 952 |
 | Aide "280 euros" |  |  | 156 | 14 |
-| + sous-total électricité |  | 5 731 | 31 868 | 5 986 |
+| sous-total électricité |  | 5 731 | 31 868 | 5 986 |
 | Bouclier tarifaire |  | 580 | 4 110 | 155 |
 | Aide à l'habitat collectif |  | 800 | 1 927 | 345 |
-| + sous-total gaz | 0 | 1 380 | 6 037 | 500 |
+| sous-total gaz | 0 | 1 380 | 6 037 | 500 |
 | Remise carburant 2022 |  | 7 854 |  |  |
 | Aide carburant aux petites stations services |  | 5 |  |  |
 | Indemnité carburant 2023 |  |  | 380 | n.d. |
@@ -2222,19 +2222,19 @@ Annexe n° 5 : synthèse provisoire des coûts budgétaires des mesures
 | Aides au secteur de la pêche |  | 23 | 7 |  |
 | Gazole non routier |  |  | 600 | 700 |
 | Barème fiscal kilométrique |  | 400 | 600 | 600 |
-| Barème des indemnités kilométriques |  | 5 | 5 | 5 |
-| + sous-total carburants |  | 8 703 | 1 592 | 1 305 |
+| Barème des indemnités kilométriques sous-total carburants |  | 5 | 5 | 5 |
+| + |  | 8 703 | 1 592 | 1 305 |
 | Chèque fioul |  | 52 | n.d. |  |
-| Chèque bois |  | 50 | n.d. |  |
-| + sous-total autres énergies |  | 102 | n.d. | 0 |
+| Chèque bois sous-total autres énergies |  | 50 | n.d. |  |
+| + |  | 102 | n.d. | 0 |
 | Guichet d'aide au paiement des factures |  | 61 | 1 300 | 1 300 |
 | Chèque énergie exceptionnel 2021 | 363 | 125 |  |  |
 | Chèque énergie exceptionnel 2022 |  | 868 | 660 |  |
 | Filet de sécurité des collectivités locales |  | 106 | n.d. | n.d. |
 | Fonds d'aide aux universités |  | 100 | n.d. |  |
 | Aide aux entreprises du fret ferroviaire |  | 26 |  |  |
-| Aide à la conchyliculture |  | 0,08 |  |  |
-| + sous-total multi-énergies | 363 | 1 286 | 1 960 | 1 300 |
+| Aide à la conchyliculture sous-total multi-énergies |  | 0,08 |  |  |
+| + | 363 | 1 286 | 1 960 | 1 300 |
 | Total des dépenses/moindres recettes | 363 | 17 202 | > 41 450 | > 9 050 |
 <!-- /tableau -->
 
@@ -2543,13 +2543,13 @@ Tableau n° 9 : évolution des composantes des TRV bleus résidentiels théoriqu
 |  | 2021 S2 | théorique 2022 S1 | appliqué 2022 S1 | théorique 2022 S2 | appliqué 2022 S2 | théorique 2023 S1 | appliqué 2023 S1 | théorique 2023 S2 | appliqué 2023 S2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | énergie, capacités et frais | 55,3 | 116,8 |  | 84,9 |  | 245,9 |  | 245,9 |  |
-| + commercialisation | 11,9 | 11,6 | 106,1 | 11,4 | 105,1 | 13,5 | 135,9 | 13,2 | 151,2 |
-| + marge | 3,8 | 3,8 |  | 3,8 |  | 3,5 |  | 3,5 |  |
-| + rattrapage | 3,3 | -0,2 |  | 11,5 |  | 16,4 |  | 15,5 |  |
+| commercialisation | 11,9 | 11,6 | 106,1 | 11,4 | 105,1 | 13,5 | 135,9 | 13,2 | 151,2 |
+| marge | 3,8 | 3,8 |  | 3,8 |  | 3,5 |  | 3,5 |  |
+| rattrapage | 3,3 | -0,2 |  | 11,5 |  | 16,4 |  | 15,5 |  |
 | TURPE | 54,3 | 55,0 | 55,0 | 56,0 | 56,0 | 57,4 | 57,4 | 61,5 | 61,5 |
-| + total HT | 128,6 | 187,0 | 161,1 | 167,6 | 161,1 | 336,7 | 193,3 | 339,6 | 212,7 |
+| total HT | 128,6 | 187,0 | 161,1 | 167,6 | 161,1 | 336,7 | 193,3 | 339,6 | 212,7 |
 | TICFE | 32,0 | 32,0 | 7,3 | 32,5 | 7,3 | 32,5 | 1,0 | 32,5 | 1,0 |
-| + total HTVA * | 171,5 | 230,0 | 179,4 | 211,3 | 179,6 | 380,6 | 205,8 | 384,4 | 226,0 |
+| total HTVA * | 171,5 | 230,0 | 179,4 | 211,3 | 179,6 | 380,6 | 205,8 | 384,4 | 226,0 |
 
 * pour le montant HTVA, la CTA est calculée de façon approchée comme 20 % du montant du TURPE. Source : Cour des comptes d’après délibérations de la CRE
 <!-- /tableau -->
@@ -2575,11 +2575,11 @@ Tableau n° 10 : évolution des prix moyens avant et après mesures sur 2021-202
 |  | effet bouclier 2022 puis rattrapage |  | - 14,6 | 13,3 |
 |  | effet bouclier 2023 |  |  | - 124,4** |
 | + | effet TICFE |  | - 21,5 | - 30,5 |
-| + avant mesures | prix HTVA | 165,4 | 228,9 | 347,8 |
+| avant mesures | prix HTVA | 165,4 | 228,9 | 347,8 |
 | › | composante approvisionnement et coûts commerciaux | 73,3 | 130,8 | 244,5 |
 | + | hors coûts commerciaux | 57,6 | 115,5 | 227,7 |
 |  | Toutes entreprises | 2021 | 2022 | 2023 |
-| + après mesures (Eurostat) | prix HTVA | 105,7 | 131,6 | 212,0*** |
+| après mesures (Eurostat) | prix HTVA | 105,7 | 131,6 | 212,0*** |
 | + | composante approvisionnement et coûts commerciaux | 62,4 | 97,2 | 179,9 |
 | + | hors coûts commerciaux | 62,4 | 97,2 | 179,9 |
 |  | effet Arenh additionnel |  | - 21,5 |  |
@@ -2587,7 +2587,7 @@ Tableau n° 10 : évolution des prix moyens avant et après mesures sur 2021-202
 | + | effet bouclier 2023 |  |  | - 8,0 |
 | + | effet amortisseur |  |  | - 10,5 |
 |  | effet TICFE |  | - 13,4 | - 16,1 |
-| + avant mesures | prix HTVA | 105,7 | 167,1 | 246,0 |
+| avant mesures | prix HTVA | 105,7 | 167,1 | 246,0 |
 | + | composante approvisionnement et coûts commerciaux | 62,4 | 119,3 | 197,8 |
 | + | hors coûts commerciaux | 54,9 | 111,8 | 189,6 |
 <!-- /tableau -->
@@ -2679,29 +2679,29 @@ Tableau n° 12 : paramètres de calcul du bouclier gaz depuis octobre 2021 (en �
 |  | part variable du TRV HT de la formule tarifaire B1/du tarif de référence calculé par la CRE à partir de juillet 2023 | TRV appliqué/prix cible à partir de juillet 2023 | écarts | montant unitaire d'aide publié par la CRE |
 | --- | --- | --- | --- | --- |
 | oct-21 | 64,9 | 64,9 | 0,0 |  |
-| + nov-21 | 82,1 | 64,9 | 17,2 | 17,2 |
-| + déc-21 | 102,5 | 64,9 | 37,6 | 37,6 |
-| + janv-22 | 99,0 | 64,9 | 34,1 | 34,1 |
+| nov-21 | 82,1 | 64,9 | 17,2 | 17,2 |
+| déc-21 | 102,5 | 64,9 | 37,6 | 37,6 |
+| janv-22 | 99,0 | 64,9 | 34,1 | 34,1 |
 | févr-22 | 124,6 | 64,9 | 59,7 | 59,7 |
-| + mars-22 | 100,1 | 64,9 | 35,2 | 35,2 |
-| + avr-22 | 96,6 | 64,9 | 31,7 | 31,7 |
-| + mai-22 | 135,2 | 64,9 | 70,3 | 70,3 |
+| mars-22 | 100,1 | 64,9 | 35,2 | 35,2 |
+| avr-22 | 96,6 | 64,9 | 31,7 | 31,7 |
+| mai-22 | 135,2 | 64,9 | 70,3 | 70,3 |
 | juin-22 | 108,6 | 64,9 | 43,7 | 43,7 |
-| + juil-22 | 106,7 | 64,9 | 41,8 | 41,8 |
-| + août-22 | 119,9 | 64,9 | 55,0 | 55,0 |
-| + sept-22 | 158,7 | 64,9 | 93,8 | 93,8 |
+| juil-22 | 106,7 | 64,9 | 41,8 | 41,8 |
+| août-22 | 119,9 | 64,9 | 55,0 | 55,0 |
+| sept-22 | 158,7 | 64,9 | 93,8 | 93,8 |
 | oct-22 | 227,3 | 64,9 | 162,4 | 162,4 |
-| + nov-22 | 214,7 | 64,9 | 149,8 | 149,8 |
-| + déc-22 | 174,0 | 64,9 | 109,1 | 109,1 |
-| + janv-23 | 141,8 | 78,4 | 63,4 | 63,4 |
+| nov-22 | 214,7 | 64,9 | 149,8 | 149,8 |
+| déc-22 | 174,0 | 64,9 | 109,1 | 109,1 |
+| janv-23 | 141,8 | 78,4 | 63,4 | 63,4 |
 | févr-23 | 137,4 | 78,4 | 59,0 | 59,0 |
-| + mars-23 | 95,0 | 78,4 | 16,6 | 16,6 |
-| + avr-23 | 79,9 | 78,4 | 1,5 | 1,5 |
-| + mai-23 | 73,4 | 78,4 | - 5,0 | 0,0 |
+| mars-23 | 95,0 | 78,4 | 16,6 | 16,6 |
+| avr-23 | 79,9 | 78,4 | 1,5 | 1,5 |
+| mai-23 | 73,4 | 78,4 | - 5,0 | 0,0 |
 | juin-23 | 71,3 | 78,4 | - 7,1 | 0,0 |
-| + juil-23 | 59,9 | 78,4 | - 18,5 |  |
-| + août-23 | 61,7 | 78,4 | - 16,7 |  |
-| + sept-23 | 60,1 | 78,4 | - 18,3 |  |
+| juil-23 | 59,9 | 78,4 | - 18,5 |  |
+| août-23 | 61,7 | 78,4 | - 16,7 |  |
+| sept-23 | 60,1 | 78,4 | - 18,3 |  |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après données CRE
@@ -2719,12 +2719,12 @@ Tableau n° 13 : effets du bouclier gaz sur les prix de détail payés par les m
 | TRVg (B1 P2 20 MWh) | S1 2021 | S2 2021 | S1 2022 | S2 2022 | S1 2023 |
 | --- | --- | --- | --- | --- | --- |
 | prix moyen HTVA après mesures | 55,6 | 82,1 | 83,5 | 83,5 | 97 |
-| + effet bouclier |  | 21,7 | 43 | 126,1 | 38,7 |
-| + prix moyen HTVA avant mesures | 55,6 | 103,8 | 126,5 | 209,6 | 135,7 |
+| effet bouclier |  | 21,7 | 43 | 126,1 | 38,7 |
+| prix moyen HTVA avant mesures | 55,6 | 103,8 | 126,5 | 209,6 | 135,7 |
 | tous ménages contrat individuel | S1 2021 | S2 2021 | S1 2022 | S2 2022 | S1 2023 |
 | prix moyen HTVA après mesures | 62,2 | 71,4 | 76,8 | 90,7 | 92,4 |
-| + effet moyen bouclier |  | 7,8 | 14,8 | 48,9 | 20,7 |
-| + prix moyen HTVA avant mesures | 62,2 | 79,2 | 91,7 | 139,6 | 113,1 |
+| effet moyen bouclier |  | 7,8 | 14,8 | 48,9 | 20,7 |
+| prix moyen HTVA avant mesures | 62,2 | 79,2 | 91,7 | 139,6 | 113,1 |
 <!-- /tableau -->
 
 Sources : Cour des comptes d’après données CRE et Eurostat
@@ -3179,12 +3179,12 @@ Tableau n° 20 : baisse de TICFE selon le tarif initial
 | › Centres de stockage de données | 11,5 | 11,5 |
 | Entreprises industrielles électro-intensives |  |  |
 | › ayant une activité industrielle et dont le niveau d’électro-intensivité est au moins égal à 0,5 % | 7 | 7 |
-| + ayant une activité industrielle et dont le niveau d’électro-intensivité est au moins égal à 3,375 % | 4,5 | 4,5 |
-| + ayant une activité industrielle et dont le niveau d’électro-intensivité est au moins égal à 6,75 % | 1,5 | 1,5 |
-| + relevant de certains secteurs d’activité exposés à la concurrence internationale et dont le niveau d’électro-intensivité est au moins égal à 0,5 % | 5 | 5 |
+| › ayant une activité industrielle et dont le niveau d’électro-intensivité est au moins égal à 3,375 % | 4,5 | 4,5 |
+| › ayant une activité industrielle et dont le niveau d’électro-intensivité est au moins égal à 6,75 % | 1,5 | 1,5 |
+| › relevant de certains secteurs d’activité exposés à la concurrence internationale et dont le niveau d’électro-intensivité est au moins égal à 0,5 % | 5 | 5 |
 | › relevant de certains secteurs d’activité exposés à la concurrence internationale et dont le niveau d’électro-intensivité est au moins égal à 3,375 % | 2 | 2 |
-| + relevant de certains secteurs d’activité exposés à la concurrence internationale et dont le niveau d’électro-intensivité est au moins égal à 6,75 % | 0,5 | 0,5 |
-| + relevant de certains secteurs d’activité exposés à la concurrence internationale et dont le niveau d’électro-intensivité est au moins égal à 13,5 % | 0 | 0 |
+| › relevant de certains secteurs d’activité exposés à la concurrence internationale et dont le niveau d’électro-intensivité est au moins égal à 6,75 % | 0,5 | 0,5 |
+| › relevant de certains secteurs d’activité exposés à la concurrence internationale et dont le niveau d’électro-intensivité est au moins égal à 13,5 % | 0 | 0 |
 | Tarifs particuliers pour certains produits |  |  |
 | › Électricité d’origine renouvelable produite par de petites installations et consommée par le producteur | 0 | 0 |
 <!-- /tableau -->
@@ -3386,23 +3386,23 @@ Tableau n° 27 : évaluation des charges de SPE en juillet 2023 comparée aux pr
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | EnR électriques en métropole | 4 800 | 5 154 | 5 340 | 5 512 | 2 954 | - 1 855 | - 4 765 | - 2 683 | - 1 846 | - 7 008 | - 10 105 | -8 195 - | 27 154 |
 | EnR sous OA | 4 536 | 4 709 | 4760 | 4 845 | 2 966 | - 1 290 | -2 892 | -876 | - 1 571 | - 5 999 | - 7 652 | - 5 721 | 0 |
-| + volume soutenu (TWh) | 55,2 | 55,3 | 56,0 | 57,0 | 53,7 | 48,0 | 45,6 | 47,7 |  |  |  |  |  |
-| + soutien unitaire (€/MWh) | 82,2 | 85,2 | 85,0 | 85,0 | 55,2 | -26,9 | -63,4 | -18,4 |  |  |  |  |  |
-| + tarif d'achat (€/MWh) | 137,5 | 141,8 |  |  | 137,0 | 149,0 | 160,0 | 168,0 |  |  |  |  |  |
+| volume soutenu (TWh) | 55,2 | 55,3 | 56,0 | 57,0 | 53,7 | 48,0 | 45,6 | 47,7 |  |  |  |  |  |
+| soutien unitaire (€/MWh) | 82,2 | 85,2 | 85,0 | 85,0 | 55,2 | -26,9 | -63,4 | -18,4 |  |  |  |  |  |
+| tarif d'achat (€/MWh) | 137,5 | 141,8 |  |  | 137,0 | 149,0 | 160,0 | 168,0 |  |  |  |  |  |
 | prix de vente (€/MWh) | 55,3 | 56,6 |  |  | 85,1 | 172,8 | 235,9 | 191,0 |  |  |  |  |  |
 | EnR sous CR | 264 | 445 | 580 | 667 | - 11 | - 564 | - 1 873 | - 1 807 | -275 | - 1 009 | - 2 453 | - 2 474 | 0 |
 | dont effet délai de recouvrement des avoirs |  |  |  |  |  | 1 700 | - 1 275 | - 425 |  |  |  |  |  |
-| + volume soutenu (TWh) | 9,9 | 15,1 | 20,0 | 23,0 | 7,7 | 12,8 | 14,3 | 17,1 |  |  |  |  |  |
-| + soutien unitaire (€/MWh) | 26,7 | 29,5 | 29 | 29 | -1,4 | -44,1 | -130,7 | -105,6 |  |  |  |  |  |
-| + tarif de référence moyen (€/MWh) |  |  |  |  | 81,0 | 73,0 | 91,0 | 98,0 |  |  |  |  |  |
+| volume soutenu (TWh) | 9,9 | 15,1 | 20,0 | 23,0 | 7,7 | 12,8 | 14,3 | 17,1 |  |  |  |  |  |
+| soutien unitaire (€/MWh) | 26,7 | 29,5 | 29 | 29 | -1,4 | -44,1 | -130,7 | -105,6 |  |  |  |  |  |
+| tarif de référence moyen (€/MWh) |  |  |  |  | 81,0 | 73,0 | 91,0 | 98,0 |  |  |  |  |  |
 | prix de référence moyen (€/MWh) |  |  |  |  | 109,5 | 276,0 | 126,5 | 174,9 |  |  |  |  |  |
 | Cogénération et CCG | 669 | 646 | 646 | 646 | 654 | 652 | -271 | 97 | -15 | 6 | - 917 | - 549 | - 1 476 |
-| + volume soutenu* (TWh) |  | 5,3 |  |  | 5,9 | 6,4 | 5,6 | 4,9 |  |  |  |  |  |
-| + tarif d'achat* (€/MWh) |  | 185,0 |  |  | 228,0 | 330,0 | 241,9 | 248,1 |  |  |  |  |  |
+| volume soutenu* (TWh) |  | 5,3 |  |  | 5,9 | 6,4 | 5,6 | 4,9 |  |  |  |  |  |
+| tarif d'achat* (€/MWh) |  | 185,0 |  |  | 228,0 | 330,0 | 241,9 | 248,1 |  |  |  |  |  |
 | Biométhane injecté | 383 | 713 | 720 | 875 | 222 | 79 | 727 | 876 | - 161 | - 634 | 7 | 1 | - 788 |
-| + volume soutenu (TWh) | 4,8 | 8,5 | 9,0 | 12,5 | 4,3 | 6,7 | 9,3 | 12,4 |  |  |  |  |  |
-| + soutien unitaire (€/MWh) | 80,5 | 83,9 | 80 | 70 | 51,6 | 11,7 | 78,2 | 70,6 |  |  |  |  |  |
-| + tarif d'achat (€/MWh) | 102,3 | 104,5 |  |  | 103,2 | 109,4 | 117,4 | 120,8 |  |  |  |  |  |
+| volume soutenu (TWh) | 4,8 | 8,5 | 9,0 | 12,5 | 4,3 | 6,7 | 9,3 | 12,4 |  |  |  |  |  |
+| soutien unitaire (€/MWh) | 80,5 | 83,9 | 80 | 70 | 51,6 | 11,7 | 78,2 | 70,6 |  |  |  |  |  |
+| tarif d'achat (€/MWh) | 102,3 | 104,5 |  |  | 103,2 | 109,4 | 117,4 | 120,8 |  |  |  |  |  |
 | prix de vente (€/MWh) | 20,0 | 18,9 |  |  | 45,6 | 96,7 | 38,3 | 47,8 |  |  |  |  |  |
 | Autres CSPE (ZNI, effacement) | 2 145 | 2 298 | 2 300 | 2 300 | 2 291 | 2 658 | 2 622 | 2 406 | 146 | 360 | 322 | 106 | 934 |
 <!-- /tableau -->
@@ -3461,7 +3461,7 @@ Tableau n° 28 : évaluation du coût de production national entre 2021 et 2023 
 | Prix de marché | Prix de marché | Technologie | Amortissement › et OPEX fixes* › (€/kW/an) | OPEX › variables** › (€/MWh) |
 | --- | --- | --- | --- | --- |
 | gaz (€/MWh) | 10 | Nucléaire existant | 215 | 10 |
-| + charbon ($/tonne) | 30 | CCG gaz naturel | 101 | 20 |
+| charbon ($/tonne) | 30 | CCG gaz naturel | 101 | 20 |
 | CO2 (€/tonne) | 0 | TAC gaz naturel | 74 | 30 |
 | + |  | TAC fioul | 74 | 60 |
 | + |  | Charbon | 124 | 15 |
@@ -3491,7 +3491,7 @@ Tableau n° 29 : évaluation du coût de production national en 2021
 | Prix de marché | Prix de marché |  | OPEX › variables | Puissance › installée | Production* | Coût de production | Coût de production |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | gaz (€/MWh) | 37 | Technologies | €/MWh | GW | TWh | M€ | €/MWh |
-| + charbon ($/tonne) | 100 | Nucléaire existant | 10 | 61,4 | 360,7 | 16 808 | 46,6 |
+| charbon ($/tonne) | 100 | Nucléaire existant | 10 | 61,4 | 360,7 | 16 808 | 46,6 |
 | CO2 (€/tonne) | 45 | CCG gaz naturel | 90 | 12,1 | 26,1 | 3 565 | 136,6 |
 | + |  | TAC et cogénération gaz naturel | 130 | 2,0 | 6,8 | 1 069 |  |
 | + |  | TAC fioul | 95 | 3,0 | 1,9 | 402 |  |
@@ -3515,7 +3515,7 @@ Tableau n° 30 : évaluation du coût de production national en 2022
 | Prix d’achat › moyen** |  |  | OPEX › variables | Puissance › installée | Production* | Coût de production | Coût de production |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | gaz (€/MWh) | 72 | Technologies | €/MWh | GW | TWh | M€ | €/MWh |
-| + charbon ($/tonne) | 140 | Nucléaire existant | 10 | 61,4 | 279,0 | 15 991 | 57,3 |
+| charbon ($/tonne) | 140 | Nucléaire existant | 10 | 61,4 | 279,0 | 15 991 | 57,3 |
 | CO2 (€/tonne) | 67 | CCG gaz naturel | 159 | 12,1 | 37,7 | 7 228 | 191,7 |
 | + |  | TAC et cogénération gaz naturel | 272 | 2,0 | 6,4 | 1 932 |  |
 | + |  | TAC fioul | 112 | 3,0 | 2,2 | 467 |  |
@@ -3579,14 +3579,14 @@ Tableau n° 32 : éléments de bilan électrique monétaire
 |  | 2022 - France métropolitaine (estimations) › factures HT clients résidentiels › (1) | 2022 - France métropolitaine (estimations) › factures HT clients non résidentiels › (2) | 2022 - France métropolitaine (estimations) › pertes réseaux et autres consommations › (3) | 2022 - France métropolitaine (estimations) › compensation Etat des fournisseurs › (4) | 2022 - France métropolitaine (estimations) › CSPE classique métropole ** › (5) | 2022 - France métropolitaine (estimations) › dépenses en couverture des imports, des coûts de production et de commercialisation › (1)+(2)+(3)+(4)+(5) | 2022 - France métropolitaine (estimations) › coûts de commercialisation | 2022 - France métropolitaine (estimations) › imports nets**** | 2022 - France métropolitaine (estimations) › production |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | prix* / coût unitaire (€/MWh) | 101,1 | 97,2 | ≈ 75 |  |  | ≈ 92 |  |  | 84 |
-| + volumes (TWh) | 151 | 256 | 56 |  |  | 463 |  | 16 | 447 |
-| + masses financières (Md€) | 15,3 | 24,9 | ≈ 4,1 | 1,0 | -1,2 | ≈ 44,1 | 4,2 | 7,3 | 37,5 |
+| volumes (TWh) | 151 | 256 | 56 |  |  | 463 |  | 16 | 447 |
+| masses financières (Md€) | 15,3 | 24,9 | ≈ 4,1 | 1,0 | -1,2 | ≈ 44,1 | 4,2 | 7,3 | 37,5 |
 | 2023 - France métropolitaine (projection) |  |  |  |  |  |  |  |  |  |
 |  | factures HT clients résidentiels | factures HT clients non résidentiels | pertes réseaux et autres consommations | compensation Etat des fournisseurs*** | CSPE classique métropole ** | dépenses en couverture des imports, des coûts de production et de commercialisation | coûts de commercialisation | imports nets | production |
 |  | (1) | (2) | (3) | (4) | (5) | (1)+(2)+(3)+(4)+(5) |  |  |  |
 | prix* / coût unitaire (€/MWh) | 133,4 | 179,9 | > 130 |  |  | > 190 |  |  | < 83 |
-| + volumes (TWh) | 143 | 240 | 56 |  |  | 439 |  | <-40 | >480 |
-| + masses financières (Md€) | 19,1 | 43,2 | 7,3 | 20,2 | -5,4 | > 84,4 | 4,6 | <-3 | < 40 |
+| volumes (TWh) | 143 | 240 | 56 |  |  | 439 |  | <-40 | >480 |
+| masses financières (Md€) | 19,1 | 43,2 | 7,3 | 20,2 | -5,4 | > 84,4 | 4,6 | <-3 | < 40 |
 <!-- /tableau -->
 
 Source : calculs Cour des comptes * hors taxe, hors acheminement, mais yc coûts commerciaux ** charges au titre de l'année pour les EnR électriques et la cogénération *** au titre de l'année calendaire, yc amortisseur et aides à l'habitat collectif **** donnée monétaire issues de la balance commerciale France

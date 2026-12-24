@@ -2174,7 +2174,7 @@ Taux en %
 | 160 |  |  |  |  |  |  | Maladie Sur les revenus d'activité | 4,25 | 4,25 | 4,25 | 4,25 |
 | › 140 |  |  |  |  | 57 | 56 | Sur les allocations chômage et les IJ | 2,72 | 2,72 | 2,72 | 2,72 |
 | + |  |  |  | 56 |  |  | Sur les retraites et l'invalidité (taux plein) | 1,88 | 1,88 | 1,88 | 1,88 |
-| + en milliards d'euros 120 |  | 54 |  |  |  |  | Sur les retraites et l'invalidité (taux médian) | 0,18 | 0,18 | 0,18 | 0,18 |
+| › en milliards d'euros 120 |  | 54 |  |  |  |  | Sur les retraites et l'invalidité (taux médian) | 0,18 | 0,18 | 0,18 | 0,18 |
 | 100 |  |  |  |  | 15 | 15 | Sur les retraites et l'invalidité (taux réduit) | 1,27 | 1,27 | 1,27 | 1,27 |
 | + |  |  |  | 14 |  |  | Sur les jeux | 5,30 | 5,30 | 6,15 * | 6,15 |
 | + |  | 14 |  |  |  |  | Famille |  |  |  |  |
@@ -2191,7 +2191,7 @@ Taux en %
 |  |  |  |  |  |  |  | CNSA |  |  |  |  |
 |  |  |  |  |  |  |  | Sur tous les revenus sauf les jeux | 1,93 | 2,08 | 2,08 | 2,08 |
 | › 20 |  | 10 |  | 8 | 8 | 8 | Unédic |  |  |  |  |
-| + 0 |  | 17 |  | 17 | 18 | 17 | Sur les revenus d'activité | 1,47 | 1,47 | 1,47 | 1,47 |
+| › 0 |  | 17 |  | 17 | 18 | 17 | Sur les revenus d'activité | 1,47 | 1,47 | 1,47 | 1,47 |
 |  |  |  |  |  |  |  | CADES |  |  |  |  |
 |  |  |  |  |  |  |  | Sur tous les revenus sauf les jeux | 0,60 | 0,45 | 0,45 | 0,45 |
 |  | 2023 2024 2025 (p) 2026 (p) CNAM CNAF FSV CNAV CNSA CADES |  |  |  |  |  | Sur les jeux Total Sur revenus d'activité | 0,22 9,20 | 0,22 9,20 | 0,26 * 9,20 | 0,26 9,20 |
@@ -3347,14 +3347,14 @@ Tableau 1 ● Évolution des prestations de soins de ville y compris Covid
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 74 076 | 83 491 | 104 969 | 109 119 | 4,0% | 3,0% | 4,7% | 100,0% | 4,0 |
 | Honoraires médicaux et dentaires | 19 027 | 21 555 | 25 166 | 26 567 | 5,6% | 3,2% | 3,1% | 24,3% | 1,3 |
-| + dt Généralistes | 5 280 | 5 749 | 6 047 | 6 459 | 6,8% | 2,1% | 1,0% | 5,9% | 0,4 |
-| + dt Spécialistes | 10 242 | 11 802 | 14 396 | 15 118 | 5,0% | 3,6% | 4,1% | 13,9% | 0,7 |
-| + dt Sages-femmes | 247 | 341 | 516 | 545 | 5,5% | 8,4% | 8,6% | 0,5% | 0,0 |
+| dt Généralistes | 5 280 | 5 749 | 6 047 | 6 459 | 6,8% | 2,1% | 1,0% | 5,9% | 0,4 |
+| dt Spécialistes | 10 242 | 11 802 | 14 396 | 15 118 | 5,0% | 3,6% | 4,1% | 13,9% | 0,7 |
+| dt Sages-femmes | 247 | 341 | 516 | 545 | 5,5% | 8,4% | 8,6% | 0,5% | 0,0 |
 | dt Dentistes | 3 257 | 3 663 | 4 207 | 4 445 | 5,6% | 3,0% | 2,8% | 4,1% | 0,2 |
 | Honoraires paramédicaux | 10 024 | 11 838 | 14 689 | 15 217 | 3,6% | 4,2% | 4,4% | 13,9% | 0,5 |
-| + dt Infirmiers | 5 933 | 7 070 | 8 763 | 9 003 | 2,7% | 4,5% | 4,4% | 8,3% | 0,2 |
-| + dt Kinésithérapeutes | 3 396 | 3 898 | 4 755 | 4 942 | 3,9% | 3,5% | 4,1% | 4,5% | 0,2 |
-| + dt Orthophonistes | 624 | 738 | 878 | 914 | 4,1% | 4,3% | 3,5% | 0,8% | 0,0 |
+| dt Infirmiers | 5 933 | 7 070 | 8 763 | 9 003 | 2,7% | 4,5% | 4,4% | 8,3% | 0,2 |
+| dt Kinésithérapeutes | 3 396 | 3 898 | 4 755 | 4 942 | 3,9% | 3,5% | 4,1% | 4,5% | 0,2 |
+| dt Orthophonistes | 624 | 738 | 878 | 914 | 4,1% | 4,3% | 3,5% | 0,8% | 0,0 |
 | dt Orthoptistes | 70 | 131 | 252 | 269 | 6,6% | 16,9% | 14,0% | 0,2% | 0,0 |
 | Rémunérations forfaitaires | 1 085 | 1 472 | 1 946 | 2 083 | 7,0% | 7,9% | 5,7% | 1,9% | 0,1 |
 | Laboratoires | 3 129 | 3 312 | 3 245 | 3 072 | -5,3% | 1,4% | -0,4% | 2,8% | -0,2 |

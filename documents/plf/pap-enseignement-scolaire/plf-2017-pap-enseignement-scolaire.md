@@ -5345,12 +5345,12 @@ Unité 2014 Réalisation
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 80,9 | 80,3 | 84 | 82 | 82 | 84 |
-| + b) élèves se déclarant handicapés | % | 58,8 | 58,8 | 70 | 65 | 65 | 70 |
+| b) élèves se déclarant handicapés | % | 58,8 | 58,8 | 70 | 65 | 65 | 70 |
 | 2.2.2 - Proportion d’élèves déclarant aimer beaucoup leur collège | % | 12,8 | 12.8 | 16,5 | 14 | 14 | 16,5 |
 | 2.2.3 - Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 22,6 | 22,6 | 12 | 20 | 20 | 12 |
 | 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 27,2 | 27,2 | 25 | 25 | 25 | 25 |
-| + b) élèves se déclarant handicapés | % | 34,7 | 34,7 | 30 | 30 | 30 | 30 |
+| b) élèves se déclarant handicapés | % | 34,7 | 34,7 | 30 | 30 | 30 | 30 |
 <!-- /tableau -->
 
 Précisions méthodologiques

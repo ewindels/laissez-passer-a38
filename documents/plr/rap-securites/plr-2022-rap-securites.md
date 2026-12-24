@@ -4837,9 +4837,9 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 1 Dotations des pouvoirs publics | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre et sécurité publics |  | 3 622 636 149 3 713 379 919 | 332 919 |  |  |  |  | 3 622 636 14 9 3 713 712 838 | 3 622 636 149 |
-| › 01.01 – Ordre et sécurité publics - |  | 3 612 061 779 |  |  |  |  |  | 3 612 061 77 | 3 612 061 779 |
+| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet |  | 3 612 061 779 |  |  |  |  |  | 3 612 061 77 | 3 612 061 779 |
 | + |  | 3 695 895 049 | 330 488 |  |  |  |  | 9 |  |
-| + hors administration centrale et cabinet |  |  |  |  |  |  |  | 3 696 225 536 |  |
+| + |  |  |  |  |  |  |  | 3 696 225 536 |  |
 | › 01.02 – Ordre et sécurité publics - |  | 10 574 370 |  |  |  |  |  | 10 574 370 | 10 574 370 |
 | + |  | 17 484 871 | 2 431 |  |  |  |  | 17 487 302 |  |
 | › administration centrale et cabinet |  |  |  |  |  |  |  |  |  |
@@ -4851,29 +4851,29 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 | › 02.02 – Sécurité routière - |  | 369 985 |  |  |  |  |  | 369 985 | 369 985 |
 | + |  | 229 540 |  |  |  |  |  | 229 540 |  |
 | › administration centrale et cabinet |  |  |  |  |  |  |  |  |  |
-| 03 – Missions de police judiciaire et |  | 2 252 632 779 |  |  |  |  |  | 2 252 632 77 | 2 252 632 779 |
+| 03 – Missions de police judiciaire et concours à la justice |  | 2 252 632 779 |  |  |  |  |  | 2 252 632 77 | 2 252 632 779 |
 | + |  | 2 330 658 546 | 13 235 |  |  |  |  | 9 |  |
-| + concours à la justice |  |  |  |  |  |  |  | 2 330 671 781 |  |
-| 03.01 – Missions de police judiciaire et |  | 2 242 614 570 |  |  |  |  |  | 2 242 614 57 | 2 242 614 570 |
+| + |  |  |  |  |  |  |  | 2 330 671 781 |  |
+| 03.01 – Missions de police judiciaire et concours à la justice |  | 2 242 614 570 |  |  |  |  |  | 2 242 614 57 | 2 242 614 570 |
 | + |  | 2 321 479 583 | 13 235 |  |  |  |  | 0 |  |
-| + concours à la justice |  |  |  |  |  |  |  | 2 321 492 818 |  |
+| + |  |  |  |  |  |  |  | 2 321 492 818 |  |
 | - hors administration centrale et cabinet |  |  |  |  |  |  |  |  |  |
-| 03.02 – Missions de police judiciaire et |  | 10 018 209 |  |  |  |  |  | 10 018 209 | 10 018 209 |
-| + concours à la justice - administration centrale et cabinet |  | 9 178 963 |  |  |  |  |  | 9 178 963 |  |
-| 04 – Commandement, |  | 1 054 396 908 | 1 208 548 728 |  | 284 513 484 | 6 779 358 |  | 2 554 238 47 | 2 713 441 533 |
-| + ressources | 540 | 1 073 568 247 | 1 380 171 605 | 28 | 248 525 533 | 11 226 093 | 60 | 8 |  |
-| + humaines et logistique |  |  |  |  |  |  |  | 2 713 492 106 |  |
+| 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet |  | 10 018 209 |  |  |  |  |  | 10 018 209 | 10 018 209 |
+| + |  | 9 178 963 |  |  |  |  |  | 9 178 963 |  |
+| 04 – Commandement, ressources humaines et logistique |  | 1 054 396 908 | 1 208 548 728 |  | 284 513 484 | 6 779 358 |  | 2 554 238 47 | 2 713 441 533 |
+| + | 540 | 1 073 568 247 | 1 380 171 605 | 28 | 248 525 533 | 11 226 093 | 60 | 8 |  |
+| + |  |  |  |  |  |  |  | 2 713 492 106 |  |
 | 04.01 – |  | 910 339 330 | 1 208 548 728 |  | 284 513 484 | 6 779 358 |  | 2 410 180 90 | 2 569 383 955 |
-| Commandement, | 540 | 929 397 757 | 1 379 449 409 | 28 | 248 525 533 | 11 226 093 | 60 | 0 |  |
-| + ressources humaines et logistique |  |  |  |  |  |  |  | 2 568 599 419 |  |
+| Commandement, ressources humaines et logistique | 540 | 929 397 757 | 1 379 449 409 | 28 | 248 525 533 | 11 226 093 | 60 | 0 |  |
+| + |  |  |  |  |  |  |  | 2 568 599 419 |  |
 | 04.02 – |  | 144 057 578 |  |  |  |  |  | 144 057 578 | 144 057 578 |
 | Commandement, ressources humaines et logistique - administration centrale et cabinet |  | 144 170 490 | 722 196 |  |  |  |  | 144 892 687 |  |
-| 05 – Exercice des |  | 140 825 571 |  |  |  |  |  | 140 825 571 | 140 825 571 |
-| + missions militaires |  | 149 765 596 |  |  |  |  |  | 149 765 596 |  |
-| 05.01 – Exercice des |  | 139 758 088 |  |  |  |  |  | 139 758 088 | 139 758 088 |
-| + missions militaires - hors administration centrale et cabinet |  | 149 682 161 |  |  |  |  |  | 149 682 161 |  |
-| 05.02 – Exercice des |  | 1 067 483 |  |  |  |  |  | 1 067 483 | 1 067 483 |
-| + missions militaires - administration centrale et cabinet |  | 83 435 |  |  |  |  |  | 83 435 |  |
+| 05 – Exercice des missions militaires |  | 140 825 571 |  |  |  |  |  | 140 825 571 | 140 825 571 |
+| + |  | 149 765 596 |  |  |  |  |  | 149 765 596 |  |
+| 05.01 – Exercice des missions militaires - hors administration centrale et cabinet |  | 139 758 088 |  |  |  |  |  | 139 758 088 | 139 758 088 |
+| + |  | 149 682 161 |  |  |  |  |  | 149 682 161 |  |
+| 05.02 – Exercice des missions militaires - administration centrale et cabinet |  | 1 067 483 |  |  |  |  |  | 1 067 483 | 1 067 483 |
+| + |  | 83 435 |  |  |  |  |  | 83 435 |  |
 | Total des CP prévus | 0 | 7 815 196 786 | 1 208 548 728 | 0 | 284 513 484 | 6 779 358 | 0 | 9 315 038 35 | 9 474 241 411 |
 | en LFI |  |  |  |  |  |  |  | 6 |  |
 | Ouvertures / +112 978 084 +63 282 947 (hors titre 2) annulations par FdC et AdP |  |  |  |  |  |  |  | \+176 261 031 |  |

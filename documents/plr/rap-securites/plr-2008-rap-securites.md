@@ -935,11 +935,11 @@ Le second indicateur reflète l’accent mis sur le travail judiciaire, l’iden
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution du nombre de crimes et délits constatés en délinquance de voie publique en zone Police | % | -3,88 | -8,17 | -5 | -5 | -7,04 | -10% de 2007 à 2009 |
-| Nombre de crimes et délits constatés en | nombre | 1 313 766 | 1 206 407 | entre | entre 1 210 | 1 121 525 | moins de |
-| + délinquance de voie publique en zone |  |  |  | 1 210 635 et | 635 et 1 261 |  | 1 160 000 |
+| Nombre de crimes et délits constatés en délinquance de voie publique en zone | nombre | 1 313 766 | 1 206 407 | entre | entre 1 210 | 1 121 525 | moins de |
+| + |  |  |  | 1 210 635 et | 635 et 1 261 |  | 1 160 000 |
 | Police |  |  |  | 1 261 741 | 741 |  |  |
-| Taux de délinquance de voie publique | ‰ | 41,74 | 38,05 | Entre 38,5 et | Entre 38,5 et | 34,89 | en baisse |
-| + (pour 1000 habitants) |  |  |  | 38,9 | 38,9 |  |  |
+| Taux de délinquance de voie publique (pour 1000 habitants) | ‰ | 41,74 | 38,05 | Entre 38,5 et | Entre 38,5 et | 34,89 | en baisse |
+| + |  |  |  | 38,9 | 38,9 |  |  |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -961,11 +961,11 @@ La délinquance de voie publique (requalifiée de délinquance de proximité dep
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | évolution du nombre d’accidents | % | -2,06 | \+3,56 | -1 à -3 | -1 à -3 | -2,26 | en baisse |
-| + nombre d’accidents | Nombre | 59 216 | 61 323 | en baisse | en baisse | 59 931 | en baisse |
-| + évolution du nombre de tués | % | -11,11 | 0,77 | -2 à -5 | -2 à -5 | -13,01 | en baisse |
-| + nombre de tués | Nombre | 1 296 | 1 306 | en baisse | en baisse | 1 136 | en baisse |
+| nombre d’accidents | Nombre | 59 216 | 61 323 | en baisse | en baisse | 59 931 | en baisse |
+| évolution du nombre de tués | % | -11,11 | 0,77 | -2 à -5 | -2 à -5 | -13,01 | en baisse |
+| nombre de tués | Nombre | 1 296 | 1 306 | en baisse | en baisse | 1 136 | en baisse |
 | évolution du nombre de blessés | % | -2,76 | 3,28 | -1 à -3 | -1 à -3 | -4,90 | en baisse |
-| + nombre de blessés | Nombre | 73 430 | 75 835 | en baisse | en baisse | 72 114 | en baisse |
+| nombre de blessés | Nombre | 73 430 | 75 835 | en baisse | en baisse | 72 114 | en baisse |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -1456,17 +1456,17 @@ PRINCIPALES MESURES CATÉGORIELLES
 | --- | --- | --- | --- | --- |
 | Effets extension année pleine mesures 2007 |  |  |  |  |
 | Mesures statutaires |  |  | 19 094 536 | 19 094 536 |
-| + modification de la grille indiciaire des officiers de police | 11 172 | 01 | 4 782 554 | 4 782 554 |
-| + revalorisation indiciaire du CEA | 105 549 | 01 | 8 111 982 | 8 111 982 |
-| + revalorisations statutaires des agents gérés par le secrétariat général | 984 | 01 | 200 000 | 200 000 |
+| modification de la grille indiciaire des officiers de police | 11 172 | 01 | 4 782 554 | 4 782 554 |
+| revalorisation indiciaire du CEA | 105 549 | 01 | 8 111 982 | 8 111 982 |
+| revalorisations statutaires des agents gérés par le secrétariat général | 984 | 01 | 200 000 | 200 000 |
 | Revalorisation du pied de grille du grade de gardiens de la paix |  | 01 | 6 000 000 | 6 000 000 |
 | Mesures indemnitaires |  |  | 17 850 000 | 17 850 000 |
-| + accroissement de la prime de résultat exceptionnels | 44 283 | 01 | 5 000 000 | 5 000 000 |
-| + revalorisation de la prime de commandement | 11 172 | 01 | 4 800 000 | 4 800 000 |
-| + apurement du stock des heures supplémentaires des officiers de police | 11 172 | 01 | 4 200 000 | 4 200 000 |
+| accroissement de la prime de résultat exceptionnels | 44 283 | 01 | 5 000 000 | 5 000 000 |
+| revalorisation de la prime de commandement | 11 172 | 01 | 4 800 000 | 4 800 000 |
+| apurement du stock des heures supplémentaires des officiers de police | 11 172 | 01 | 4 200 000 | 4 200 000 |
 | revalorisation du régime indemnitaires des personnels administratifs, techniques et scientifiques | 15 661 | 01 | 3 850 000 | 3 850 000 |
 | Transformations d’emploi (requalification) |  |  | 6 313 514 | 6 313 514 |
-| + repyramidage du CEA | 105 549 | 01 | 6 313 514 | 6 313 514 |
+| repyramidage du CEA | 105 549 | 01 | 6 313 514 | 6 313 514 |
 | Total | 305 542 |  | 43 258 050 | 43 258 050 |
 <!-- /tableau -->
 
@@ -4325,14 +4325,14 @@ EN AE
 
 | Catégorie de coûts | Sous-catégorie de coûts | LFI | Consommation | Ecart consommation/ LFI | Volume | Unité d’œuvre | ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Alimentation des |  | 63 037 330 | 11 035 330 | 13 507 603 | Nombre de repas servis | 4,67 |
-| + | personnels militaires t d it | 52 002 000 |  |  |  | Nombre de personnes | 186,05 |
+|  | Alimentation des personnels militaires t d it |  | 63 037 330 | 11 035 330 | 13 507 603 | Nombre de repas servis | 4,67 |
+| + |  | 52 002 000 |  |  |  | Nombre de personnes | 186,05 |
 |  | Formation et instruction | 4 430 000 | 4 841 140 | 411 140 | 26 021 | formées |  |
 | Entretien du personnel |  |  |  |  |  | Nombre de | 302,39 |
 |  | Habillement | 25 292 429 | 25 610 000 | 317 571 | 84 691 | personnes |  |
 |  | Autres dépenses liées à l’entretien du personnel | 539 055 | 934 523 | 395 468 | 100 515 | Nombre de personnes | 9,30 |
-| › Télématique, bureautique, informatique | Achat et location de matériel informatique, de consommables et de | 23 734 655 | 17 874 709 | -5 859 946 | 100 515 | Nombre de personnes | 177,83 |
-| + | fo rnit res générales Entretien, maintenance, formation et prestations de service | 5 455 276 | 4 881 306 | -573 970 | 100 515 | Nombre de personnes | 48,56 |
+| › Télématique, bureautique, informatique | Achat et location de matériel informatique, de consommables et de fo rnit res générales Entretien, maintenance, formation et prestations de service | 23 734 655 | 17 874 709 | -5 859 946 | 100 515 | Nombre de personnes | 177,83 |
+| + |  | 5 455 276 | 4 881 306 | -573 970 | 100 515 | Nombre de personnes | 48,56 |
 |  | Compensatrice SNCF | 50 402 985 | 46 177 923 | -4 225 062 | 98 695 | Nombre de | 467,89 |
 |  | Changement de résidence | 40 561 542 | 39 788 132 | -773 410 | 12 734 | personnes |  |
 | Déplacements et transports |  |  |  |  |  | Nombre d'agents | 3124,56 |

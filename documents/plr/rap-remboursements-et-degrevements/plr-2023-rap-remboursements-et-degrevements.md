@@ -768,30 +768,30 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + |  | 5 613 175 602 | 5 613 175 602 |  | 5 613 175 642 | 5 613 175 642 |
 | › 12.09 – Taxe intérieure sur la consommation finale d'électricité |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
 | + |  | 474 490 742 | 474 490 742 |  | 474 035 730 | 474 035 730 |
-| › 12.10 – Crédit d'impôt contemporain - |  | 2 526 280 297 | 2 526 280 297 |  | 2 526 280 297 | 2 526 280 297 |
-| + Services aux particuliers |  | 845 599 240 | 845 599 240 |  | 845 599 240 | 845 599 240 |
+| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers |  | 2 526 280 297 | 2 526 280 297 |  | 2 526 280 297 | 2 526 280 297 |
+| + |  | 845 599 240 | 845 599 240 |  | 845 599 240 | 845 599 240 |
 | 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État |  | 13 245 036 172 | 13 245 036 172 |  | 13 245 036 172 | 13 245 036 172 |
 | + | 279 | 13 994 820 766 | 13 994 821 046 | 279 | 13 995 205 608 | 13 995 205 887 |
-| › 13.01 – Impôts sur le revenu - |  | 2 400 000 000 | 2 400 000 000 |  | 2 400 000 000 | 2 400 000 000 |
-| + Dégrèvements et restitution de sommes indûment perçues |  | 2 390 253 476 | 2 390 253 476 |  | 2 390 253 093 | 2 390 253 093 |
-| › 13.02 – Impôts sur les sociétés - |  | 1 518 557 205 | 1 518 557 205 |  | 1 518 557 205 | 1 518 557 205 |
-| + Dégrèvements et restitution de sommes indûment perçues |  | 859 786 071 | 859 786 071 |  | 859 786 071 | 859 786 071 |
+| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues |  | 2 400 000 000 | 2 400 000 000 |  | 2 400 000 000 | 2 400 000 000 |
+| + |  | 2 390 253 476 | 2 390 253 476 |  | 2 390 253 093 | 2 390 253 093 |
+| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues |  | 1 518 557 205 | 1 518 557 205 |  | 1 518 557 205 | 1 518 557 205 |
+| + |  | 859 786 071 | 859 786 071 |  | 859 786 071 | 859 786 071 |
 | › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution |  | 1 865 000 000 | 1 865 000 000 |  | 1 865 000 000 | 1 865 000 000 |
 | + |  | 2 136 043 217 | 2 136 043 217 |  | 2 135 180 304 | 2 135 180 304 |
 | › de sommes indûment perçues |  |  |  |  |  |  |
-| › 13.04 – Taxe sur la valeur ajoutée - |  | 2 423 478 967 | 2 423 478 967 |  | 2 423 478 967 | 2 423 478 967 |
-| + Dégrèvements et restitution de sommes indûment perçues |  | 3 595 565 619 | 3 595 565 619 |  | 3 595 565 619 | 3 595 565 619 |
-| › 13.05 – Enregistrement, timbre, autres |  | 679 000 000 | 679 000 000 |  | 679 000 000 | 679 000 000 |
-| + contributions et taxes indirectes - |  | 653 421 827 | 653 421 827 |  | 654 031 941 | 654 031 941 |
+| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues |  | 2 423 478 967 | 2 423 478 967 |  | 2 423 478 967 | 2 423 478 967 |
+| + |  | 3 595 565 619 | 3 595 565 619 |  | 3 595 565 619 | 3 595 565 619 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - |  | 679 000 000 | 679 000 000 |  | 679 000 000 | 679 000 000 |
+| + |  | 653 421 827 | 653 421 827 |  | 654 031 941 | 654 031 941 |
 | › Dégrèvements et restitution de sommes indûment perçues |  |  |  |  |  |  |
-| › 13.06 – Autres remboursements et |  | 760 000 000 | 760 000 000 |  | 760 000 000 | 760 000 000 |
-| + dégrèvements liés à la gestion des produits de l'État | 279 | 1 387 512 879 | 1 387 513 158 | 279 | 1 387 527 565 | 1 387 527 844 |
-| › 13.07 – Autres remboursements et |  | 2 840 000 000 | 2 840 000 000 |  | 2 840 000 000 | 2 840 000 000 |
-| + dégrèvements liés à la gestion des produits de l'État - Admissions en non-valeur - Créances liées aux impôts |  | 2 249 404 124 | 2 249 404 124 |  | 2 249 404 237 | 2 249 404 237 |
-| › 13.08 – Autres remboursements et |  | 659 000 000 | 659 000 000 |  | 659 000 000 | 659 000 000 |
-| + dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets |  | 606 385 310 | 606 385 310 |  | 607 008 534 | 607 008 534 |
-| › 13.09 – Prélèvement à la source (PAS) : |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + dégrèvements et restitutions |  | 116 448 243 | 116 448 243 |  | 116 448 243 | 116 448 243 |
+| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État |  | 760 000 000 | 760 000 000 |  | 760 000 000 | 760 000 000 |
+| + | 279 | 1 387 512 879 | 1 387 513 158 | 279 | 1 387 527 565 | 1 387 527 844 |
+| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non-valeur - Créances liées aux impôts |  | 2 840 000 000 | 2 840 000 000 |  | 2 840 000 000 | 2 840 000 000 |
+| + |  | 2 249 404 124 | 2 249 404 124 |  | 2 249 404 237 | 2 249 404 237 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets |  | 659 000 000 | 659 000 000 |  | 659 000 000 | 659 000 000 |
+| + |  | 606 385 310 | 606 385 310 |  | 607 008 534 | 607 008 534 |
+| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + |  | 116 448 243 | 116 448 243 |  | 116 448 243 | 116 448 243 |
 | Total des crédits prévus en LFI * | 0 | 127 055 014 673 | 127 055 014 673 | 0 | 127 055 014 673 | 127 055 014 673 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+12 489 402 462 | \+12 489 402 462 |  | \+12 489 402 462 | \+12 489 402 462 |
 | Total des crédits ouverts | 0 | 139 544 417 135 | 139 544 417 135 | 0 | 139 544 417 135 | 139 544 417 135 |
@@ -983,10 +983,10 @@ ACTION 12 – Remboursements et dégrèvements liées à des politiques publique
 | Action / Sous-action | Titre 2 | Autres titres | Total | Titre 2 | Autres titres | Total |
 | Prévision LFI y.c. FdC et AdP |  |  |  |  |  |  |
 | › Réalisation |  |  |  |  |  |  |
-| › 12.08 – Acomptes de crédits et de |  | 5 487 000 000 | 5 487 000 000 |  | 5 487 000 000 | 5 487 000 000 |
-| + réductions d'impôts sur le revenu |  | 5 613 175 602 | 5 613 175 602 |  | 5 613 175 642 | 5 613 175 642 |
-| › 12.09 – Taxe intérieure sur la |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
-| + consommation finale d'électricité |  | 474 490 742 | 474 490 742 |  | 474 035 730 | 474 035 730 |
+| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu |  | 5 487 000 000 | 5 487 000 000 |  | 5 487 000 000 | 5 487 000 000 |
+| + |  | 5 613 175 602 | 5 613 175 602 |  | 5 613 175 642 | 5 613 175 642 |
+| › 12.09 – Taxe intérieure sur la consommation finale d'électricité |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
+| + |  | 474 490 742 | 474 490 742 |  | 474 035 730 | 474 035 730 |
 | › 12.10 – Crédit d'impôt contemporain - |  | 2 526 280 297 | 2 526 280 297 |  | 2 526 280 297 | 2 526 280 297 |
 | › Services aux particuliers |  | 845 599 240 | 845 599 240 |  | 845 599 240 | 845 599 240 |
 <!-- /tableau -->

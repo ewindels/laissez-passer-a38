@@ -4170,13 +4170,13 @@ Surveillance du trafic maritime 8 M€ en AE et 8,68 M€ en CP sont prévus en 
 | --- | --- | --- | --- |
 | SPATIONAV |  | 0,72 | Fin du programme de mutualisation des informations radars et AIS des CROSS et des sémaphores |
 | Station de Guernesey |  | 0,20 | Renforcement de la surveillance à partir de la zone de Guernesey |
-| Refonte du système mondial de |  | 1,351 | Poursuite du remplacement de systèmes radios et telex anciens avec renforcement des couvertures (VHF, MHF, NAVTEX, appel sélectif numérique) |
-| + détresse et de gestion des télécommunications | 2,38 |  |  |
+| Refonte du système mondial de détresse et de gestion des télécommunications |  | 1,351 | Poursuite du remplacement de systèmes radios et telex anciens avec renforcement des couvertures (VHF, MHF, NAVTEX, appel sélectif numérique) |
+| + | 2,38 |  |  |
 |  |  |  | Renforcement de la surveillance du trafic en Polynésie française par application de la loi organique |
 | Extension outre-mer | 1,00 | 1,00 | n°2004-192 du 27 février 2004 portant statut d’autonomie de la Polynésie Française et de l’ordonnance n°2006-173 du 15 février 2006 portant actualisation et adaptation du droit applicable en matière de sécurité civile en Polynésie Française. |
 | Renforcement des systèmes d’informations | 1,07 | 1,12 | Adaptation des systèmes informatiques aux nouveaux systèmes techniques de suivi |
-| Maintien et renouvellement du |  | 2,185 | Tranche relative aux travaux d’infrastructures nécessaires à la rénovation des bâtiments et des salles opérationnelles |
-| + capital immobilier | 1,45 |  |  |
+| Maintien et renouvellement du capital immobilier |  | 2,185 | Tranche relative aux travaux d’infrastructures nécessaires à la rénovation des bâtiments et des salles opérationnelles |
+| + | 1,45 |  |  |
 | Maintien en conditions opérationnelles | 2,1 | 2,1 | Maintenance et suivi des équipements installés |
 | Total | 8,00 | 8,68 |  |
 <!-- /tableau -->
@@ -13677,10 +13677,10 @@ Précisions méthodologiques : À organisation constante pour 2007, l’indicate
 
 | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
 | --- | --- | --- | --- | --- | --- |
-| €/surface utile (m2) | 161,13 | 147 | 170 | 174 | 177,5 |
-| + (indice) | 107,36 | 114,3 | 113 | 115,8 | 117,2 |
-| €/surface utile (m2) | 55,00 | 55 | 58,00 | 58 | 59 |
-| + (indice) | 107,36 | 114,3 | 113 | 115,8 | 117,2 |
+| €/surface utile (m2) (indice) | 161,13 | 147 | 170 | 174 | 177,5 |
+| + | 107,36 | 114,3 | 113 | 115,8 | 117,2 |
+| €/surface utile (m2) (indice) | 55,00 | 55 | 58,00 | 58 | 59 |
+| + | 107,36 | 114,3 | 113 | 115,8 | 117,2 |
 <!-- /tableau -->
 
 2011 Cible

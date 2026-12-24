@@ -1406,11 +1406,11 @@ MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Mois | Coût 2011 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 | Mesures statutaires |  |  | 33 900 000 | 33 900 000 |
-| + revalorisation des grilles indiciaires |  | 01 | 33 900 000 | 33 900 000 |
+| revalorisation des grilles indiciaires |  | 01 | 33 900 000 | 33 900 000 |
 | Mesures indemnitaires |  |  | 22 500 000 | 22 500 000 |
-| + revalorisation indemnitaire |  | 01 | 22 500 000 | 22 500 000 |
+| revalorisation indemnitaire |  | 01 | 22 500 000 | 22 500 000 |
 | Transformations d’emploi (requalification) |  |  | 6 800 000 | 6 800 000 |
-| + repyramidages |  | 01 | 6 800 000 | 6 800 000 |
+| repyramidages |  | 01 | 6 800 000 | 6 800 000 |
 | Total |  |  | 63 200 000 | 63 200 000 |
 <!-- /tableau -->
 

@@ -4232,7 +4232,7 @@ La contribution de la France au budget de l’UE de 2014 à 2027
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | (a)+(b)-(c) | Contribution nette (ancien périmètre P SR -UE) | 21 768 | 21 304 | 20 808 | 18 136 | 22 316 | 22 799 | 25 344 |
-| + en M€ |  | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (LFI) | 2027 (PLF) |
+| en M€ |  | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (LFI) | 2027 (PLF) |
 | LFI |  |  |  |  |  |  |  |  |
 | › | PSR-UE | 27 200 | 26 356 | 24 994 | 21 610 | 23 098 | 28 440 | 30 906 |
 | Exécution (détail) |  |  |  |  |  |  |  |  |
@@ -4241,9 +4241,9 @@ La contribution de la France au budget de l’UE de 2014 à 2027
 | ›› | Ressource RNB | 21 736 | 19 305 | 18 137 | 16 312 | 17 318 |  |  |
 | › | dont rabais | 1 352 | 1 348 | 1 428 | 1 490 | 1 506 |  |  |
 | ›› | Ressource plastique | 1 247 | 1 306 | 1 564 | 1 607 | 1 437 |  |  |
-| + (b) | Ressources propres traditionnelles* | 2 355 | 3 013 | 2 682 | 2 596 | 2 842 |  |  |
-| + (c) | Frais de perception | 589 | 753 | 671 | 649 | 710 |  |  |
-| + (a)+(b)-(c) | Contribution nette (ancien périmètre P SR -UE) | 28 134 | 26 489 | 25 885 | 24 223 | 25 093 |  |  |
+| ›› (b) | Ressources propres traditionnelles* | 2 355 | 3 013 | 2 682 | 2 596 | 2 842 |  |  |
+| ›› (c) | Frais de perception | 589 | 753 | 671 | 649 | 710 |  |  |
+| ›› (a)+(b)-(c) | Contribution nette (ancien périmètre P SR -UE) | 28 134 | 26 489 | 25 885 | 24 223 | 25 093 |  |  |
 
 *avant prise en compte des frais de perception
 <!-- /tableau -->

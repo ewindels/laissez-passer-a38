@@ -6111,9 +6111,9 @@ Ces crédits sont destinés aux actions de formation et d’insertion profession
 | CATEGORIE | TYPE DE CREDITS | AE | CP |
 | --- | --- | --- | --- |
 | Catégorie 64 crédits de centrale | fonctionnement | 5 516 000 | 5 516 000 |
-| + | investissement | 0 | 0 |
+|  | investissement | 0 | 0 |
 | Catégorie 64 crédits déconcentrés | fonctionnement | 18 000 000 | 18 000 000 |
-| + | investissement | 1 908 388 | 1 403 388 |
+|  | investissement | 1 908 388 | 1 403 388 |
 | TOTAL |  | 25 424 388 | 24 919 388 |
 <!-- /tableau -->
 

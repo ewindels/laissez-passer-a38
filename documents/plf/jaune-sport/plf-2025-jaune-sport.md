@@ -369,15 +369,15 @@ En 2024, le CNSD organise la soirée des sports de combats et le championnat du 
 | Ministère de l'Europe et des affaires étrangères |  |  |  |  |  |  |
 | Mission Action extérieure de l'Etat |  |  |  |  |  |  |
 | Programme 105 : Action de la France en Europe et dans le monde |  |  | 0,81 | 0,81 |  |  |
-| Programme 185 : "Diplomatie culturelle |  |  |  |  |  | 0 |
-| + et d'influence" | 6,17 | 6,17 | 6,93 | 6,93 | 0 |  |
+| Programme 185 : "Diplomatie culturelle et d'influence" |  |  |  |  |  | 0 |
+| + | 6,17 | 6,17 | 6,93 | 6,93 | 0 |  |
 | › Action 1 : Appui au réseau | N.D | N.D | 0,5 | 0,5 | N.D | N.D |
 | › Action 6 : Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | 0,32 | 0,32 | 0,58 | 0,58 | N.D | N.D |
-| › Action 7 : Diplomatie économique et |  |  |  |  |  | 0 |
-| + attractivité | 5,85 | 5,85 | 5,85 | 5,85 | 0 |  |
+| › Action 7 : Diplomatie économique et attractivité |  |  |  |  |  | 0 |
+| + | 5,85 | 5,85 | 5,85 | 5,85 | 0 |  |
 | › Mission Aide publique au développement |  |  |  |  |  |  |
-| Programme 209 : "Solidarité à l'égard des |  |  |  |  |  | 4,32 |
-| + pays en développement" | 4,96 | 4,96 | 5,92 | 5,92 | 4,32 |  |
+| Programme 209 : "Solidarité à l'égard des pays en développement" |  |  |  |  |  | 4,32 |
+| + | 4,96 | 4,96 | 5,92 | 5,92 | 4,32 |  |
 | › Action 2 : Coopération bilatérale | 4,50 | 4,50 | 5,76 | 5,76 | 4,32 | 4,32 |
 | › Action 5 : Coopération multilatérale | 0,46 | 0,46 | 0,16 | 0,16 | N.D | N.D |
 | Total | 11,13 | 11,13 | 13,66 | 13,66 | 4,32 | 4,32 |
@@ -965,14 +965,14 @@ Chapitre 10 : Le ministère des Sports, des jeux olympiques et paralympiques
 | --- | --- | --- | --- | --- | --- | --- |
 | Total crédits budgétaires | 797,70 | 923,14 | 818,01 | 908,72 | 697,91 | 641,35 |
 | dont P219 "Sport" | 665,65 | 577,59 | 775,10 | 775,07 | 694,66 | 593,16 |
-| + action 1 - Promotion du sport pour le plus grand nombre | 297,88 | 201,20 | 349,47 | 349,38 | 297,56 | 197,73 |
-| + action 2 - Développement du sport de haut niveau | 295,03 | 304,05 | 343,67 | 343,58 | 314,96 | 313,13 |
+| action 1 - Promotion du sport pour le plus grand nombre | 297,88 | 201,20 | 349,47 | 349,38 | 297,56 | 197,73 |
+| action 2 - Développement du sport de haut niveau | 295,03 | 304,05 | 343,67 | 343,58 | 314,96 | 313,13 |
 | Action 3 - Prévention par le sport et protection des sportifs | 27,52 | 27,33 | 33,82 | 33,87 | 33,65 | 33,70 |
 | Action 4 - Promotion des métiers du sport | 45,22 | 45,01 | 48,15 | 48,24 | 48,49 | 48,59 |
 | dont P350 "JOP 2024" | 132,05 | 345,55 | 42,91 | 133,65 | 3,25 | 48,20 |
-| + action 1 - Société de livraison des ouvrages olympiques | 87,30 | 275,80 | 42,76 | 103,50 | 3,25 | 48,21 |
-| + action 2 - Comité d'organisation des jeux olympiques et paralympiques | 44,50 | 69,50 | 0,00 | 30,00 | 0,00 | 0,00 |
-| + action 4 - Héritage des jeux olympiques et paralympiques | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| action 1 - Société de livraison des ouvrages olympiques | 87,30 | 275,80 | 42,76 | 103,50 | 3,25 | 48,21 |
+| action 2 - Comité d'organisation des jeux olympiques et paralympiques | 44,50 | 69,50 | 0,00 | 30,00 | 0,00 | 0,00 |
+| action 4 - Héritage des jeux olympiques et paralympiques | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | action 5 - Autres dépenses liées aux jeux olympiques et paralympiques | 0,25 | 0,25 | 0,15 | 0,15 | 0,00 | 0,00 |
 | Taxes affectées à l'ANS | 148,37 | 148,37 | 166,11 | 166,11 | 160,11 | 160,11 |
 | TOTAL SPORT | 946,07 | 1 071,51 | 984,12 | 1 074,83 | 858,02 | 801,46 |
@@ -2272,11 +2272,11 @@ détail de ce calcul figure dans le tableau ci-dessous :
 | Nb primes JO | Or | Ar | Br | ∑ | coût total | surcoût JO 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | athlètes | 52 | 94 | 38 | 184 | 8 680 000 € | 2 380 000 € |
-| + encadrement | 16 | 26 | 22 | 64 | 2 760 000 € | 740 000 € |
+| encadrement | 16 | 26 | 22 | 64 | 2 760 000 € | 740 000 € |
 | Total |  |  |  |  | 11 440 000 € | 3 120 000 € |
 | Nb primes JP | Or | Ar | Br | ∑ | coût total | surcoût JP 2024 |
 | › athlètes | 30 | 32 | 41 | 103 | 4 500 000 € | 2 817 500 € |
-| + encadrement | 19 | 28 | 28 | 75 | 3 200 000 € | 2 022 500 € |
+| › encadrement | 19 | 28 | 28 | 75 | 3 200 000 € | 2 022 500 € |
 | Total |  |  |  |  | 7 700 000 € | 4 840 000 € |
 | TOTAL |  |  |  |  | Surcoût JOP : | 7 960 000 € |
 <!-- /tableau -->

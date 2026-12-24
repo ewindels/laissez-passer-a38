@@ -1181,7 +1181,7 @@ Tableau n° 7 :  Mesures du Plan ORE (LFI et exécution 2018)
 | Indemnisation des personnels de |  | 10,8 | Masse ponctu salariale |  |  | répartition nationale sur indicateurs (effectifs 1er |
 | + | 0 |  | ponctuelle | 3 | 7,8 | cycle, effectifs de personnels, nb de demandes d’inscriptions 2017 sur APB) |
 | l’enseignement supérieur |  |  |  |  |  |  |
-| + total | 25,2 | 44,6 | total | 18,4 | 26,2 |  |
+| total | 25,2 | 44,6 | total | 18,4 | 26,2 |  |
 <!-- /tableau -->
 
 Augmentation des capacités : 806 créations de place en licence en 2017 et 21 335 en 2018 (y compris DUT et DEUST).
@@ -2650,7 +2650,7 @@ Annexe n° 5 :  Détail de l’évolution des crédits des programmes MESRI (P 1
 | ANR intervention AE | 673 221 291 | 654 663 588 | 705 921 291 | 675 447 588 |
 | ANR intervention CP total ANR AE | 609 195 949 | 585 760 273 | 743 060 046 | 714 115 242 |
 | + | 703 410 704 | 683 721 990 | 736 113 606 | 704 631 579 |
-| + tatal ANR CP | 639 385 362 | 614 818 675 | 773 252 361 | 743 299 233 |
+| tatal ANR CP | 639 385 362 | 614 818 675 | 773 252 361 | 743 299 233 |
 | EPST (INSERM et CNRS) AE | 4 375 514 | 4 331 265 | 4 403 430 | 4 387 898 |
 | + | 171 | 332 | 620 | 486 |
 | EPST (INSERM et CNRS) CP | 4 375 514 | 4 484 265 | 4 403 430 | 4 387 898 |
@@ -2660,11 +2660,11 @@ Annexe n° 5 :  Détail de l’évolution des crédits des programmes MESRI (P 1
 | GIP AE | 26 363 472 | 24 655 672 | 26 701 333 | 24 960 931 |
 | GIP CP opérateurs de l'État AE | 26 363 472 | 24 655 672 | 26 701 333 | 24 960 931 |
 | + | 5 923 884 873 | 5 836 503 873 | 6 007 965 598 | 5 953 685 715 |
-| + opérateurs de l'État CP autres organismes AE | 5 859 859 531 | 5 920 600 558 | 6 045 104 353 | 5 989 353 369 |
+| opérateurs de l'État CP autres organismes AE | 5 859 859 531 | 5 920 600 558 | 6 045 104 353 | 5 989 353 369 |
 | + | 83 770 420 | 79 972 105 | 83 722 621 | 80 258 134 |
 | autres organismes CP organisations internationales AE | 83 770 420 | 79 972 105 | 83 722 621 | 80 258 134 |
 | + | 314 604 796 | 427 969 941 | 433 371 295 | 418 429 010 |
-| + organisations internationales CP autres contributions directes de l'État AE | 290 405 287 | 407 951 941 | 442 724 628 | 427 449 010 |
+| organisations internationales CP autres contributions directes de l'État AE | 290 405 287 | 407 951 941 | 442 724 628 | 427 449 010 |
 | + | 14 700 000 | 14 700 000 | 19 110 000 | 12 805 000 |
 | autres contributions directes de l'État CP | 14 700 000 | 14 700 000 | 19 110 000 | 12 805 000 |
 | BOP 172 AE (P. 172 hors action 1) | 6 336 960 089 | 6 359 145 919 | 6 544 169 514 | 6 465 177 859 |
@@ -2730,7 +2730,7 @@ Programme 150
 | › hors CAS pension |  | 344 321 262 | 350 144 929 | 349 994 557 | 361 235 967 |
 | › CAS pensions hors titre 2 masse salariale opérateurs RCE |  | 162 084 831 | 159 218 149 | 163 157 807 | 162 504 129 |
 | + |  | 10 998 702 396 | 11 014 733 534 | 11 130 931 582 | 11 192 115 037 |
-| + moyens des opérateurs RCE et non RCE |  | 1 317 851 416 | 1 228 423 532 | 1 329 458 227 | 1 258 468 831 |
+| › moyens des opérateurs RCE et non RCE |  | 1 317 851 416 | 1 228 423 532 | 1 329 458 227 | 1 258 468 831 |
 | › SCSP opérateurs établiss d'ens sup privés |  | 12 316 553 812 | 12 243 157 066 | 12 460 389 809 | 12 450 583 868 |
 | + |  | 78 897 852 | 76 685 504 | 79 895 852 | 79 767 724 |
 | › immobilier |  |  |  |  |  |
@@ -2738,22 +2738,22 @@ Programme 150
 | › | CP | 122 450 384 | 119 008 278 | 166 449 867 | 142 465 634 |
 | › Hors CPER | AE | 14 970 000 | 11 459 173 | 42 970 000 | 23 792 770 |
 | › | CP | 9 990 000 | 10 036 488 | 11 650 000 | 21 979 061 |
-| + autres dépenses fonctionnement courant | AE | 66 235 000 | 65 685 000 | 66 235 000 | 72 433 000 |
+| › autres dépenses fonctionnement courant | AE | 66 235 000 | 65 685 000 | 66 235 000 | 72 433 000 |
 | › | CP | 66 235 000 | 65 685 000 | 66 235 000 | 72 433 000 |
 | › EPAURIF | AE | 8 100 000 | 7 861 695 | 12 490 000 | 11 943 300 |
 | › | CP | 9 100 000 | 8 781 000 | 8 670 000 | 12 428 900 |
 | › Campus BOP central | AE | 34 182 875 | 26 881 604 | 32 609 079 | 28 740 000 |
 | › | CP | 50 128 672 | 41 547 699 | 49 491 079 | 45 146 000 |
-| + campus BOP local | AE | 3 086 000 | 3 823 170 | 33 905 860 | 1 548 551 |
+| › campus BOP local | AE | 3 086 000 | 3 823 170 | 33 905 860 | 1 548 551 |
 | › | CP | 24 969 659 | 14 543 200 | 39 095 831 | 6 950 831 |
 | › dépenses pilotées adm centrale |  |  |  |  |  |
 | › HCERES | AE | 7 990 000 | 7 546 954 | 7 990 000 | 8 142 371 |
 | › | CP | 7 990 000 | 6 997 207 | 7 990 000 | 7 309 033 |
-| + dépenses d'intervention | AE | 29 757 560 | 29 673 181 | 28 747 604 | 32 058 290 |
+| › dépenses d'intervention | AE | 29 757 560 | 29 673 181 | 28 747 604 | 32 058 290 |
 | › | CP | 29 757 560 | 29 684 481 | 28 747 604 | 31 960 340 |
-| + fonctionnement courant | AE | 3 411 454 | 6 582 581 | 3 411 454 | 8 974 376 |
+| › fonctionnement courant | AE | 3 411 454 | 6 582 581 | 3 411 454 | 8 974 376 |
 | › | CP | 3 411 454 | 5 573 832 | 3 411 450 | 9 527 317 |
-| + total 150 AE total 150 CP |  | 12 758 064 553 | 12 637 761 132 | 12 924 646 325 | 12 896 829 943 |
+| › total 150 AE total 150 CP |  | 12 758 064 553 | 12 637 761 132 | 12 924 646 325 | 12 896 829 943 |
 | + |  | 12 719 484 393 | 12 623 924 220 | 12 922 026 492 | 12 880 473 272 |
 <!-- /tableau -->
 

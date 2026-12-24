@@ -2588,14 +2588,14 @@ Figure V 2.2-2 : Statut et versant de la fonction publique d’appartenance des 
 | --- | --- | --- | --- | --- | --- |
 | Retraités de droit direct du régime salarié de l’Ircantec : | 186 754 | 100,0 | 68 144 | 71 298 | 31 190 |
 | – dont pensionnés encore en poste dans la fonction publique moins d’un an avant leur date de liquidation (2) : | 23 123 | 12,4 | 7 361 | 11 796 | 3 966 |
-| + contractuels | 20 407 | 10,9 | 7 343 | 10 868 | 2 196 |
-| + fonctionnaires à temps non complet(3) | 885 | 0,5 | 1 | 884 | 0 |
-| + fonctionnaires sans droit à pension(4) | 55 | 0,0 | 13 | 35 | 7 |
+| contractuels | 20 407 | 10,9 | 7 343 | 10 868 | 2 196 |
+| fonctionnaires à temps non complet(3) | 885 | 0,5 | 1 | 884 | 0 |
+| fonctionnaires sans droit à pension(4) | 55 | 0,0 | 13 | 35 | 7 |
 | médecins (hospitaliers ou hors établissement hospitalier) | 1 776 | 1,0 | 4 | 9 | 1 763 |
 | – dont pensionnés ayant cotisé à l’Ircantec en tant qu’agent de la fonction publique mais plus en poste moins d’un an avant leur date de liquidation : | 147 509 | 79,0 | 60 783 | 59 502 | 27 224 |
-| + contractuels ou fonctionnaires à temps non complet(3) | 133 127 | 71,3 | 54 680 | 57 350 | 21 097 |
-| + fonctionnaires sans droit à pension(4) | 10 908 | 5,8 | 5 943 | 1 921 | 3 044 |
-| + médecins (hospitaliers ou hors établissement hospitalier) | 3 474 | 1,9 | 160 | 231 | 3 083 |
+| contractuels ou fonctionnaires à temps non complet(3) | 133 127 | 71,3 | 54 680 | 57 350 | 21 097 |
+| fonctionnaires sans droit à pension(4) | 10 908 | 5,8 | 5 943 | 1 921 | 3 044 |
+| médecins (hospitaliers ou hors établissement hospitalier) | 3 474 | 1,9 | 160 | 231 | 3 083 |
 | – dont pensionnés n’ayant jamais cotisé à l’Ircantec en tant qu’agent de la fonction publique (5) | 15 985 | 8,6 | - | - | - |
 | – indéterminés | 137 | 0,1 | - | - | - |
 <!-- /tableau -->
@@ -16640,14 +16640,14 @@ Figure 5.3-12 : Montant des pensions mensuelles brutes moyennes de droit direct 
 |  |  | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effectifs des bénéfi ciaires de droit direct dont la pension est entrée en paiement au cours | 1 305 207 |  |  |  | 1 314 831 |  | 388 720 |  | 391 133 |  | 68 468 |  | 68 079 |  | 590 799 |  | 621 261 | 539 745 |  | 556 393 |  |
-| + de l’année Montant mensuel moyen de l’avantage principal |  |  | 2 102 |  | 2 108 |  |  | 1 647 |  | 1 643 |  | 1 787 |  | 1 813 |  | 1 225 | 1 226 |  | 1 349 |  | 1 356 |
-| + (en euros) Montant mensuel moyen de la retraite totale |  |  | 2 180 |  | 2 185 |  |  | 1 715 |  | 1 710 |  | 1 846 |  | 1 859 |  | 1 284 | 1 283 |  | 1 429 |  | 1 437 |
+| de l’année Montant mensuel moyen de l’avantage principal (en euros) Montant mensuel moyen de la retraite totale |  |  | 2 102 |  | 2 108 |  |  | 1 647 |  | 1 643 |  | 1 787 |  | 1 813 |  | 1 225 | 1 226 |  | 1 349 |  | 1 356 |
+| + |  |  | 2 180 |  | 2 185 |  |  | 1 715 |  | 1 710 |  | 1 846 |  | 1 859 |  | 1 284 | 1 283 |  | 1 429 |  | 1 437 |
 | (en euros) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Hommes |  |  | 2 444 |  | 2 450 |  |  | 1 752 |  | 1 748 |  | 1 950 |  | 1 963 |  | 1 416 | 1 415 |  | 1 563 |  | 1 570 |
 | Femmes |  |  | 1 999 |  | 2 005 |  |  | 1 254 |  | 1 247 |  | 1 442 |  | 1 453 |  | 1 189 | 1 190 |  | 1 401 |  | 1 409 |
 | Effectifs des bénéfi ciaires de droit dérivé dont la pension est entrée en paiement au cours | 286 014 |  |  |  | 285 876 | 159 544 158 005 |  |  |  |  | 31 934 |  | 31 265 115 809 |  |  |  | 118 391 | 54 939 |  | 56 415 |  |
-| + de l’année Montant mensuel moyen de l’avantage principal |  |  | 889 |  | 895 |  |  | 727 |  | 726 |  | 786 |  | 790 |  | 569 | 569 |  | 608 |  | 610 |
-| + (en euros) Montant mensuel moyen de la retraite totale |  |  | 944 |  | 950 |  |  | 769 |  | 769 |  | 824 |  | 828 |  | 610 | 609 |  | 644 |  | 646 |
+| de l’année Montant mensuel moyen de l’avantage principal (en euros) Montant mensuel moyen de la retraite totale |  |  | 889 |  | 895 |  |  | 727 |  | 726 |  | 786 |  | 790 |  | 569 | 569 |  | 608 |  | 610 |
+| + |  |  | 944 |  | 950 |  |  | 769 |  | 769 |  | 824 |  | 828 |  | 610 | 609 |  | 644 |  | 646 |
 | (en euros) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Hommes (1) |  |  | 865 |  | 875 |  |  | 662 |  | 672 |  | 625 |  | 635 |  | 538 | 539 |  | 621 |  | 624 |
 | Femmes (1) |  |  | 996 |  | 1 001 |  |  | 789 |  | 788 |  | 830 |  | 834 |  | 623 | 622 |  | 658 |  | 659 |
@@ -18019,13 +18019,13 @@ Figure 6.3-4 : Salaires nets mensuels moyens par catégorie socioprofessionnelle
 | adres dont cadres hors enseignants ofessions intermédiaires mployés, ouvriers | 2 942 3 463 2 289 1 867 | 3 368 3 839 2 467 2 245 | 3 138 3 659 2 341 2 040 | 2,1 2,1 3,2 1,2 | 1,6 1,7 2,0 1,6 | 1,8 1,9 2,8 1,5 |
 | PT | 1 867 | 2 053 | 1 944 | 2,1 | 2,0 | 2,1 |
 | adres ofessions intermédiaires mployés, ouvriers | 3 162 2 250 1 634 | 3 622 2 365 1 819 | 3 365 2 290 1 713 | 2,5 2,0 2,1 | 1,7 1,6 2,1 | 2,1 1,9 2,1 |
-| + ôpitaux publics | 2 217 | 2 807 | 2 352 | 1,5 | 1,4 | 1,4 |
+| ôpitaux publics | 2 217 | 2 807 | 2 352 | 1,5 | 1,4 | 1,4 |
 | adres médecins et pharmaciens cadres administratifs et de direction (hors médecins et pharmaciens) ofessions intermédiaires P.I. soignantes et sociales P.I. administratives et techniques mployés, ouvriers dont : agents de service et employés administratifs ouvriers | 4 321 4 496 3 405 2 331 2 365 2 069 1 750 1 759 1 626 | 5 639 5 918 4 161 2 403 2 416 2 351 1 767 1 799 1 734 | 4 922 5 145 3 748 2 343 2 373 2 139 1 754 1 765 1 700 | 1,4 1,7 0,3 1,0 1,0 1,1 1,3 1,2 1,4 | 1,2 1,6 -0,2 0,6 0,6 0,3 1,2 1,2 1,2 | 1,1 1,4 -0,1 0,9 1,0 0,9 1,2 1,2 1,2 |
 | ablissements médico-sociaux | 1 822 | 1 963 | 1 846 | 1,5 | 0,6 | 1,3 |
 | adres ofessions intermédiaires mployés, ouvriers | 3 410 2 165 1 681 | 4 506 2 174 1 677 | 3 772 2 167 1 680 | 2,1 1,2 1,4 | 1,4 1,5 0,5 | 1,6 1,3 1,3 |
 | PH | 2 164 | 2 722 | 2 288 | 1,4 | 1,3 | 1,3 |
 | adres ofessions intermédiaires mployés, ouvriers | 4 276 2 321 1 736 | 5 606 2 385 1 754 | 4 876 2 332 1 740 | 1,4 1,0 1,3 | 1,2 0,6 1,1 | 1,1 0,9 1,2 |
-| + ecteur privé (en 2016) | 1 969 | 2 431 | 2 238 | nd | nd | nd |
+| ecteur privé (en 2016) | 1 969 | 2 431 | 2 238 | nd | nd | nd |
 | adres ofessions intermédiaires mployés, ouvriers | 3 477 2 055 2 028 | 4 377 2 396 2 268 | 4 060 2 241 1 636 | nd nd nd | nd nd nd nd nd nd |  |
 <!-- /tableau -->
 
@@ -20360,15 +20360,15 @@ Figure 8.1-6 : Part des agents exposés à des contraintes de rythme ou d’inte
 | Au moins 3 contraintes de rythme (1) | 20,7 | 25,4 | 42,5 | 26,9 | 37,4 | 34,9 |
 | Avoir un rythme imposé par … |  |  |  |  |  |  |
 | › le déplacement automatique d’un produit ou d’une pièce | 1,8 | 3,1 | 4,1 | 2,7 | 8,9 | 7,5 |
-| + la cadence automatique d’une machine | 1,4 | 3,4 | 2,9 | 2,4 | 8,6 | 7,1 |
-| + d’autres contraintes techniques | 9,3 | 11,9 | 16,6 | 11,7 | 18,8 | 17,1 |
-| + la dépendance immédiate vis-à-vis du travail d’un ou plusieurs collègues | 21,2 | 26,3 | 41,9 | 27,3 | 29,2 | 28,8 |
+| › la cadence automatique d’une machine | 1,4 | 3,4 | 2,9 | 2,4 | 8,6 | 7,1 |
+| › d’autres contraintes techniques | 9,3 | 11,9 | 16,6 | 11,7 | 18,8 | 17,1 |
+| › la dépendance immédiate vis-à-vis du travail d’un ou plusieurs collègues | 21,2 | 26,3 | 41,9 | 27,3 | 29,2 | 28,8 |
 | › des normes de production ou des délais à respecter en une journée au plus | 30,2 | 35,8 | 49,3 | 36,2 | 51,4 | 47,8 |
 | › dont : en une heure | 17,0 | 19,4 | 34,2 | 21,5 | 30,7 | 28,5 |
-| + une demande extérieure | 65,9 | 59,1 | 78,6 | 66,2 | 70,2 | 69,2 |
+| › une demande extérieure | 65,9 | 59,1 | 78,6 | 66,2 | 70,2 | 69,2 |
 | › dont : obligeant une réponse immédiate | 51,1 | 48,2 | 72,1 | 54,5 | 58,2 | 57,3 |
-| + les contrôles ou surveillances permanents exercés par la hiérarchie | 23,7 | 24,8 | 33,9 | 26,2 | 32,0 | 30,6 |
-| + un contrôle ou suivi automatisé | 33,3 | 24,1 | 41,6 | 31,8 | 36,2 | 35,2 |
+| › les contrôles ou surveillances permanents exercés par la hiérarchie | 23,7 | 24,8 | 33,9 | 26,2 | 32,0 | 30,6 |
+| › un contrôle ou suivi automatisé | 33,3 | 24,1 | 41,6 | 31,8 | 36,2 | 35,2 |
 | › Ne pas pouvoir interrompre momentanément le travail quand on le souhaite | 44,7 | 30,4 | 43,7 | 39,4 | 27,6 | 30,4 |
 | › Devoir toujours ou souvent se dépêcher pour faire son travail | 40,0 | 32,0 | 59,2 | 41,2 | 46,0 | 44,9 |
 | › Devoir fréquemment interrompre une tâche pour une autre non prévue | 62,3 | 65,0 | 78,6 | 66,7 | 64,6 | 65,1 |

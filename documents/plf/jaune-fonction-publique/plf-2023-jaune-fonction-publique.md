@@ -2183,14 +2183,14 @@ FPE FPT FPH
 | --- | --- | --- | --- | --- | --- |
 | Retraités de droit direct du régime salarié de l’Ircantec : | 210,9 | 100 | 75,9 | 81,8 | 34,7 |
 | – dont pensionnés encore en poste dans la fonction publique moins de un an avant leur date de liquidation(2) : | 22,1 | 10 | 7,0 | 11,3 | 3,8 |
-| + contractuels | 19,1 | 9 | 7,0 | 10,1 | 2,1 |
-| + fonctionnaires à temps non complet(3) | 1,2 | 1 | 0,0 | 1,2 | 0,0 |
-| + fonctionnaires sans droit à pension(4) | 0,1 | 0 | 0,0 | 0,0 | 0,0 |
+| contractuels | 19,1 | 9 | 7,0 | 10,1 | 2,1 |
+| fonctionnaires à temps non complet(3) | 1,2 | 1 | 0,0 | 1,2 | 0,0 |
+| fonctionnaires sans droit à pension(4) | 0,1 | 0 | 0,0 | 0,0 | 0,0 |
 | médecins (hospitaliers ou hors établissement hospitalier) | 1,8 | 1 | 0,0 | 0,0 | 1,8 |
 | – dont pensionnés ayant cotisé à l’Ircantec en tant qu’agent de la fonction publique mais plus en poste moins de un an avant leur date de liquidation : | 170,3 | 81 | 68,9 | 70,5 | 30,9 |
-| + contractuels ou fonctionnaires à temps non complet(3) | 156,4 | 74 | 63,4 | 68,4 | 24,6 |
-| + fonctionnaires sans droit à pension(4) | 10,0 | 5 | 5,3 | 1,9 | 2,8 |
-| + médecins (hospitaliers ou hors établissement hospitalier) | 3,9 | 2 | 0,1 | 0,2 | 3,5 |
+| contractuels ou fonctionnaires à temps non complet(3) | 156,4 | 74 | 63,4 | 68,4 | 24,6 |
+| fonctionnaires sans droit à pension(4) | 10,0 | 5 | 5,3 | 1,9 | 2,8 |
+| médecins (hospitaliers ou hors établissement hospitalier) | 3,9 | 2 | 0,1 | 0,2 | 3,5 |
 | – dont pensionnés n’ayant jamais cotisé à l’Ircantec en tant qu’agent de la fonction publique(5) | 18,4 | 9 | – | – | – |
 | – Indéterminés | 0,2 | 0 | – | – | – |
 <!-- /tableau -->
@@ -4090,11 +4090,11 @@ Figure 6 : Salaires mensuels nets moyens en 2020 des fonctionnaires de la FP
 |  | Structure des effectifs 2020 en équivalent temps plein (en %) | Salaire mensuel net moyen (en euros) |
 | --- | --- | --- |
 | Catégorie A, dont : | 68 | 3 049 |
-| + enseignants | 51 | 2 800 |
-| + autres fonctionnaires de catégorie A | 17 | 3 797 |
+| enseignants | 51 | 2 800 |
+| autres fonctionnaires de catégorie A | 17 | 3 797 |
 | Catégorie B, dont : | 18 | 2 563 |
-| + police et administration pénitentiaire | 7 | 2 709 |
-| + autres fonctionnaires de catégorie B | 11 | 2 473 |
+| police et administration pénitentiaire | 7 | 2 709 |
+| autres fonctionnaires de catégorie B | 11 | 2 473 |
 | Catégorie C | 14 | 2 053 |
 | Fonctionnaires de la FPE | 100 | 2 823 |
 <!-- /tableau -->

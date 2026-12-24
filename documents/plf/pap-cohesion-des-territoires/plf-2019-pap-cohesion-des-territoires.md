@@ -239,7 +239,7 @@ CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 | Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | 110 | 260 |
 | + | 55 | 260 |
 | › Rénovation thermique des logements (ANAH) (transition écologique et énergique) | 110 | 260 |
-| + (Accélérer la transition écologique) | 55 | 260 |
+| › (Accélérer la transition écologique) | 55 | 260 |
 | Total | 110 | 260 |
 | + | 55 | 260 |
 <!-- /tableau -->
@@ -5913,10 +5913,10 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les territoires entrepreneurs (a) | nombre étab./1000h | 59 | ND | 60,6 |  | 62 | 64,8 |
 | dont commerces de détail (a') | nombre étab./1000h | 7,7 | ND | 8 |  | 8 | 9,8 |
-| + toutes catégories confondues dans les unités urbaines ayant un territoire entrepreneurs (b) | nombre étab./1000h | 90 | ND | 89 |  | 91 | 91,8 |
+| toutes catégories confondues dans les unités urbaines ayant un territoire entrepreneurs (b) | nombre étab./1000h | 90 | ND | 89 |  | 91 | 91,8 |
 | dont commerces de détail (b') | nombre étab./1000h | 11 | ND | 11 |  | 11 | 12,7 |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -31,0 | ND | -28,4 |  | -28 | -27 |
-| + écart commerces dans les territoires entrepreneurs et dans les unités urbaines correspondantes (a'-b') | nombre étab./1000h | -3,3 | ND | -3 |  | -3 | -2,9 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -31,0 | ND | -28,4 |  | -28 | -27 |
+| écart commerces dans les territoires entrepreneurs et dans les unités urbaines correspondantes (a'-b') | nombre étab./1000h | -3,3 | ND | -3 |  | -3 | -2,9 |
 <!-- /tableau -->
 
 Précisions méthodologiques

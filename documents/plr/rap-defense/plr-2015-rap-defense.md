@@ -2304,12 +2304,12 @@ ECHEANCIER DES PAIEMENTS
 
 | OS | PLF/PLR | Engagements › Eng restant à payer à fin 2014 | Engagements › Eng 2015 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › >2017 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Activités opérationnelles | PLF | 0,01 | 2,89 | 2,89 | 0,01 | 0 | 0 | 2,90 |
-| + (AOP) | PLR | 0,00 | 2,79 | 2,78 | 0,01 | 0 | 0 | 2,79 |
-| Fonctionnement et activités spécifiques | PLF | 0,15 | 31,45 | 31,45 | 0,15 | 0 | 0 | 31,61 |
-| + (FAS) | PLR | 0,02 | 28,30 | 28,19 | 0,13 | 0 | 0 | 28,32 |
-| › Prospective et préparation de | PLF | 0,00 | 1,06 | 1,06 | 0,00 | 0 | 0 | 1,06 |
-| + l'avenir (PPA) | PLR | 0,00 | 1,77 | 1,25 | 0,26 | 0,26 | 0 | 1,77 |
+| Activités opérationnelles (AOP) | PLF PLR | 0,01 | 2,89 | 2,89 | 0,01 | 0 | 0 | 2,90 |
+| + |  | 0,00 | 2,79 | 2,78 | 0,01 | 0 | 0 | 2,79 |
+| Fonctionnement et activités spécifiques (FAS) | PLF PLR | 0,15 | 31,45 | 31,45 | 0,15 | 0 | 0 | 31,61 |
+| + |  | 0,02 | 28,30 | 28,19 | 0,13 | 0 | 0 | 28,32 |
+| › Prospective et préparation de l'avenir (PPA) | PLF PLR | 0,00 | 1,06 | 1,06 | 0,00 | 0 | 0 | 1,06 |
+| + |  | 0,00 | 1,77 | 1,25 | 0,26 | 0,26 | 0 | 1,77 |
 | Total écarts |  | -0,15 | -2,54 | -3,18 | 0,23 | 0,26 | 0 | -2,69 |
 <!-- /tableau -->
 
@@ -6141,22 +6141,22 @@ Autorisations d’engagement et crédits de paiement (en €) Compte tenu de la 
 | Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Ecart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévisions › (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | activité et entraînement des forces | 2 000 000 |  | 4 831 268 | 2 831 268 | 2 000 000 |  | 3 254 361 | 1 254 361 | ND | ND | ND |
-| + | alimentation | 6 608 225 |  | 4 682 714 | -1 925 511 | 6 608 225 |  | 4 787 676 | -1 820 549 | Nombre de repas | 1 111 000 | 4 |
-| + | soutien santé fonctionnement | 10 379 491 | 60 070 000 | 97 642 773 | 27 193 282 | 9 680 700 | 60 070 000 | 93 170 912 | 23 420 212 | Nombre de séjours (MCO) | 117 987 | 790 |
+|  | alimentation | 6 608 225 |  | 4 682 714 | -1 925 511 | 6 608 225 |  | 4 787 676 | -1 820 549 | Nombre de repas | 1 111 000 | 4 |
+|  | soutien santé fonctionnement | 10 379 491 | 60 070 000 | 97 642 773 | 27 193 282 | 9 680 700 | 60 070 000 | 93 170 912 | 23 420 212 | Nombre de séjours (MCO) | 117 987 | 790 |
 | AOP |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | système d'information et de commandement | 8 271 852 | 12 211 776 | 17 669 972 | -2 813 656 | 8 271 852 | 12 211 776 | 14 184 297 | -6 299 331 | ND | ND | ND |
-| + | soutien santé ravitaillement | 40 680 002 | 62 208 211 | 107 668 767 | 4 780 554 | 39 580 621 | 62 208 211 | 101 562 777 | -226 055 | Nombre de séjours (MCO) | 117 987 | 861 |
-| + | déplacement et transports | 5 488 106 |  | 5 837 712 | 349 606 | 5 488 106 |  | 5 926 179 | 438 073 | ND | ND | ND |
+| › | soutien santé ravitaillement | 40 680 002 | 62 208 211 | 107 668 767 | 4 780 554 | 39 580 621 | 62 208 211 | 101 562 777 | -226 055 | Nombre de séjours (MCO) | 117 987 | 861 |
+| › | déplacement et transports | 5 488 106 |  | 5 837 712 | 349 606 | 5 488 106 |  | 5 926 179 | 438 073 | ND | ND | ND |
 | Sous-total AOP |  | 73 427 676 | 134 489 987 | 238 333 206 | 30 415 543 | 71 629 504 | 134 489 987 | 222 886 202 | 16 766 711 |  |  |  |
 |  | mobilité des personnels | 3 333 728 |  | 2 984 538 | -349 190 | 3 252 418 |  | 2 981 123 | -271 295 | Nombre de mutations | 971 | 3070 |
-| + | communication et relations publiques | 1 331 083 |  | 1 510 577 | 179 494 | 1 331 083 |  | 1 493 781 | 162 698 | ND | ND | ND |
-| + | prestations intellectuelles |  |  | 4 131 793 |  |  |  | 885 318 | 885 318 |  |  |  |
-| + | subventions |  |  | 334 611 |  |  |  | 464 473 | 464 473 |  |  |  |
+|  | communication et relations publiques | 1 331 083 |  | 1 510 577 | 179 494 | 1 331 083 |  | 1 493 781 | 162 698 | ND | ND | ND |
+|  | prestations intellectuelles |  |  | 4 131 793 |  |  |  | 885 318 | 885 318 |  |  |  |
+|  | subventions |  |  | 334 611 |  |  |  | 464 473 | 464 473 |  |  |  |
 | FAS |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | fonctionnement courant | 3 454 836 | 5 849 311 | 14 113 800 | 4 809 653 | 3 454 836 | 5 849 311 | 11 952 041 | 2 647 894 | ND | ND | ND |
-| + | soutien courant des structures | 729 223 | 36 734 983 | 26 157 198 | -11 307 008 | 1 210 862 | 36 734 983 | 29 439 119 | -8 506 726 | m² SHOD | 1 350 000 | 22 |
-| + | soutien des matériels communs | 228 801 | 593 578 | 564 597 | -257 782 | 228 801 | 593 578 | 1 195 281 | 372 902 | ND | ND | ND |
-| + | soutien des ressources humaines | 2 484 816 | 4 672 128 | 3 741 964 | -3 414 980 | 2 484 816 | 4 672 128 | 4 044 911 | -3 112 033 | ND | ND | ND |
+| › | soutien courant des structures | 729 223 | 36 734 983 | 26 157 198 | -11 307 008 | 1 210 862 | 36 734 983 | 29 439 119 | -8 506 726 | m² SHOD | 1 350 000 | 22 |
+| › | soutien des matériels communs | 228 801 | 593 578 | 564 597 | -257 782 | 228 801 | 593 578 | 1 195 281 | 372 902 | ND | ND | ND |
+| › | soutien des ressources humaines | 2 484 816 | 4 672 128 | 3 741 964 | -3 414 980 | 2 484 816 | 4 672 128 | 4 044 911 | -3 112 033 | ND | ND | ND |
 | Sous-total FAS |  | 11 562 487 | 47 850 000 | 53 539 078 | -5 873 409 | 11 962 816 | 47 850 000 | 52 456 047 | -7 356 769 |  |  |  |
 | Total Agrégat fonctionnement |  | 84 990 163 | 182 339 987 | 291 872 284 | 24 542 134 | 83 592 320 | 182 339 987 | 275 342 249 | 9 409 942 |  |  |  |
 <!-- /tableau -->
@@ -6713,16 +6713,16 @@ Autorisations d’engagement et crédits de paiement (en €)
 | Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Ecart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévisions › (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AOP | activité et entrainement des forces |  |  | 3 420 744 | 3 420 744 |  |  | 3 209 536 | 3 209 536 | ND | ND | ND |
-| + | déplacement et transports | 1 669 975 |  | 18 079 915 | 16 409 940 | 1 629 000 |  | 17 266 196 | 15 637 196 | Effectifs |  |  |
-| + | alimentation | 10 000 |  | 119 603 320 | 119 593 320 | 10 000 |  | 114 733 780 | 114 723 780 | ND | ND | ND |
+|  | déplacement et transports | 1 669 975 |  | 18 079 915 | 16 409 940 | 1 629 000 |  | 17 266 196 | 15 637 196 | Effectifs |  |  |
+|  | alimentation | 10 000 |  | 119 603 320 | 119 593 320 | 10 000 |  | 114 733 780 | 114 723 780 | ND | ND | ND |
 | Sous-total AOP |  | 1 679 975 | 0 | 141 103 979 | 139 424 004 | 1 639 000 | 0 | 135 209 512 | 133 570 512 |  |  |  |
 |  | communication et relations publiques | 600 000 |  | 567 065 | -32 935 | 600 000 |  | 588 410 | -11 590 | ND | ND | ND |
-| + | prestations intellectuelles | 3 000 000 |  | 16 191 399 | 13 191 399 | 3 000 000 |  | 14 045 902 | 11 045 902 | ND | ND | ND |
-| + | fonctionnement courant | 8 738 692 |  | 7 934 928 | -803 764 | 8 386 250 |  | 7 770 530 | -615 720 | ND | ND | ND |
+|  | prestations intellectuelles | 3 000 000 |  | 16 191 399 | 13 191 399 | 3 000 000 |  | 14 045 902 | 11 045 902 | ND | ND | ND |
+|  | fonctionnement courant | 8 738 692 |  | 7 934 928 | -803 764 | 8 386 250 |  | 7 770 530 | -615 720 | ND | ND | ND |
 | FAS |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | soutien des matériels communs | 600 000 |  | 1 132 026 | 532 026 | 600 000 |  | 992 630 | 392 630 | ND | ND | ND |
-| + | soutien des ressources humaines | 1 497 662 |  | 743 292 | -754 370 | 1 497 662 |  | 814 949 | -682 713 | Effectifs | ND | ND |
-| + | mobilité des personnels | 976 825 |  | 1 303 830 | 327 005 | 953 000 |  | 1 303 830 | 350 830 | Nombre de mutations |  |  |
+| › | soutien des ressources humaines | 1 497 662 |  | 743 292 | -754 370 | 1 497 662 |  | 814 949 | -682 713 | Effectifs | ND | ND |
+| › | mobilité des personnels | 976 825 |  | 1 303 830 | 327 005 | 953 000 |  | 1 303 830 | 350 830 | Nombre de mutations |  |  |
 | Sous-total FAS |  | 15 413 179 | 0 | 27 872 540 | 12 459 361 | 15 036 912 | 0 | 25 516 251 | 10 479 339 |  |  |  |
 | Total Agrégat fonctionnement |  | 17 093 154 | 0 | 168 976 519 | 151 883 365 | 16 675 912 | 0 | 160 725 763 | 144 049 851 |  |  |  |
 <!-- /tableau -->
@@ -15213,10 +15213,10 @@ L’écart en CP présenté dans le tableau ci-dessus correspond aux crédits ou
 | › | et de ravitaillement | PLR | 34,91 | 4,74 | 33,65 | 6,00 | 0,00 | 0,00 | 39,65 |
 | › | Dissuasion : | PLF | 105,29 | 135,29 | 115,04 | 68,74 | 36,40 | 20,40 | 240,58 |
 | › OB | composante |  |  |  |  |  |  |  |  |
-| + | océanique | PLR | 129,42 | 152,41 | 66,86 | 98,37 | 57,05 | 59,54 | 281,83 |
+| › | océanique | PLR | 129,42 | 152,41 | 66,86 | 98,37 | 57,05 | 59,54 | 281,83 |
 | › | Dissuasion : | PLF | 18,93 | 11,15 | 12,16 | 5,21 | 0,22 | 12,49 | 30,07 |
 | › OB | composante |  |  |  |  |  |  |  |  |
-| + | aéroportée | PLR | 14,51 | 9,29 | 7,24 | 4,10 | 3,89 | 8,57 | 23,80 |
+| › | aéroportée | PLR | 14,51 | 9,29 | 7,24 | 4,10 | 3,89 | 8,57 | 23,80 |
 | › OB | Nucléaire | PLF | 323,04 | 385,75 | 420,27 | 243,30 | 37,55 | 7,67 | 708,79 |
 | › |  | PLR | 371,15 | 370,38 | 475,23 | 179,83 | 75,17 | 11,28 | 741,52 |
 | Total écarts |  |  | 79,29 | -7,46 | 12,99 | -35,97 | 58,24 | 36,57 | 71,82 |
@@ -15284,10 +15284,10 @@ Tableau des engagements et des paiements (en M€)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Dissuasion : | PLF | 875,48 | 1 004,77 | 556,01 | 544,05 | 458,85 | 321,35 | 1 880,25 |
 | OB | composante |  |  |  |  |  |  |  |  |
-| + | océanique | PLR | 933,77 | 1 088,34 | 461,70 | 695,67 | 434,39 | 430,35 | 2 022,12 |
+|  | océanique | PLR | 933,77 | 1 088,34 | 461,70 | 695,67 | 434,39 | 430,35 | 2 022,12 |
 |  | Dissuasion : | PLF | 88,35 | 92,69 | 80,14 | 73,61 | 20,80 | 6,49 | 181,04 |
 | OB | composante |  |  |  |  |  |  |  |  |
-| + | aéroportée | PLR | 104,77 | 97,95 | 77,47 | 74,45 | 20,70 | 30,10 | 202,72 |
+|  | aéroportée | PLR | 104,77 | 97,95 | 77,47 | 74,45 | 20,70 | 30,10 | 202,72 |
 | Total écarts |  |  | 74,71 | 88,83 | -96,97 | 152,46 | -24,56 | 132,62 | 163,55 |
 <!-- /tableau -->
 

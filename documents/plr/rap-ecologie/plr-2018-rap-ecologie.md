@@ -221,7 +221,7 @@ CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 | Initiative 6 : Augmenter notre production d’énergie renouvelable | 164 | 164 |
 | + | 164 | 164 |
 | › Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) | 164 | 164 |
-| + (Accélérer la transition écologique) | 164 | 164 |
+| › (Accélérer la transition écologique) | 164 | 164 |
 | Total | 504 | 407 |
 | + | 504 | 407 |
 <!-- /tableau -->
@@ -16106,15 +16106,15 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | autres dépenses |  |  |  | 267 | 267 |  |  | 267 | 267 |
 | + |  |  |  | 387 | 388 |  |  | 387 | 388 |
-| + gestion des actifs |  |  |  | 9 398 | 9 398 |  |  | 9 398 | 9 398 |
+| gestion des actifs |  |  |  | 9 398 | 9 398 |  |  | 9 398 | 9 398 |
 | + |  |  |  | 8 684 | 8 962 |  |  | 8 684 | 8 962 |
 | pilotage des activités | 10 974 | 2 450 | 2 450 |  |  | 819 | 1 015 | 14 243 | 14 439 |
 | + | 10 098 | 2 450 | 2 361 | 0 | 0 | 641 | 631 | 13 189 | 13 090 |
-| + prestation chauffage espèces |  |  |  | 70 317 | 70 317 |  |  | 70 317 | 70 317 |
+| prestation chauffage espèces |  |  |  | 70 317 | 70 317 |  |  | 70 317 | 70 317 |
 | + | 0 | 0 | 0 | 71 265 | 71 679 |  |  | 71 265 | 71 679 |
 | prestation logement espèces |  |  |  | 76 881 | 76 881 |  |  | 76 881 | 76 881 |
 | + |  |  |  | 76 779 | 77 224 |  |  | 76 779 | 77 224 |
-| + prestation logement nature |  |  |  | 127 299 | 127 299 |  |  | 127 299 | 127 299 |
+| prestation logement nature |  |  |  | 127 299 | 127 299 |  |  | 127 299 | 127 299 |
 | + |  |  |  | 123 949 | 126 699 |  |  | 123 949 | 126 699 |
 | prestations de préretraite |  |  |  | 52 969 | 52 969 |  |  | 52 969 | 52 969 |
 | + |  |  |  | 51 220 | 51 630 |  |  | 51 220 | 51 630 |

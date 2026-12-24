@@ -938,11 +938,11 @@ La délinquance de voie publique regroupe des infractions diverses (en particuli
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | évolution du nombre d’accidents | % | \+ 1,55 | -1,96 | -1 à -3 | -1 à -3 | \+ 5,74 | en baisse |
-| + nombre d’accidents | Nombre | 59 939 | 58 763 | - | - | 62 137 | en baisse |
-| + évolution du nombre de tués | % | -0,41 | -11,17 | -2 à -5 | -2 à -5 | \+ 0,16 | en baisse |
-| + nombre de tués | Nombre | 1 441 | 1 280 | - | - | 1 282 | en baisse |
+| nombre d’accidents | Nombre | 59 939 | 58 763 | - | - | 62 137 | en baisse |
+| évolution du nombre de tués | % | -0,41 | -11,17 | -2 à -5 | -2 à -5 | \+ 0,16 | en baisse |
+| nombre de tués | Nombre | 1 441 | 1 280 | - | - | 1 282 | en baisse |
 | évolution du nombre de blessés | % | \+ 3,49 | -3,13 | -1 à -4 | -1 à -4 | \+ 3,89 | en baisse |
-| + nombre de blessés | Nombre | 74 855 | 72 509 | - | - | 75 331 | en baisse |
+| nombre de blessés | Nombre | 74 855 | 72 509 | - | - | 75 331 | en baisse |
 <!-- /tableau -->
 
 Commentaires techniques : Le décompte des accidents/tués/blessés (ATB) est fourni par les directions et la Préfecture de Police suite au recensement des circonscriptions de sécurité publique et collationné par l'observatoire national interministériel de sécurité routière (ONISR). Pour tout accident corporel de la circulation routière, un BAAC (bulletin d'analyse d'accident corporel de la circulation) est rempli par le service de police compétent géographiquement. Ces bulletins sont centralisés par les services de police, ils sont ensuite envoyés à l'ONISR pour de nouveaux contrôles s'ajoutant à ceux déjà intégrés aux logiciels de saisie utilisés par les services de police. Les modalités de décompte des tués et blessés ont été modifiées en octobre 2004. La réforme a été appliquée à partir du 1er janvier 2005, mais ne s'est traduite concrètement dans la publication des résultats de la sécurité routière qu'au début de l'année 2006. Le décompte des personnes tuées est passé de 6 jours à partir de la date de l'accident à 30 jours et les blessés de 24 heures à 6 jours. Dorénavant, le chiffre définitif à six jours sera recalculé à partir du chiffre définitif à trente jours issu du fichier des accidents (BAAC) avec le nouveau coefficient de passage qui est de 1,069. ANALYSE DES RÉSULTATS
@@ -4171,9 +4171,9 @@ L’action 4 « commandement, ressources humaines et logistique » retrace la fo
 |  |  |  |  |  |  |  | personnes formées | 180,98 |
 |  |  |  |  |  |  |  | Nombre de personnes | 299,81 |
 |  |  |  |  |  |  |  | Nombre de personnes | 6,43 |
-|  | Achat et location de matériel informatique, de |  |  |  |  |  | Nombre de personnes | 190,53 |
+| Télématique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 190,53 |
 | + |  |  |  |  |  | 101 132 | Nombre de personnes | 44,83 |
-| + Télématique, | consommables et de | 31 282 715 | 31 282 715 | 19 269 070 | - 12 031 645 |  |  |  |
+| + |  | 31 282 715 | 31 282 715 | 19 269 070 | - 12 031 645 |  |  |  |
 | bureautique, | fournitures générales |  |  |  |  |  |  |  |
 | › informatique | Entretien, maintenance, formation et prestations |  |  |  |  | 101 132 |  |  |
 | + |  | 4 650 665 | 4 650 665 | 4 533 640 | - 117 025 |  |  |  |

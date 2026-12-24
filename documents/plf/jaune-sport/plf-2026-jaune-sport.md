@@ -1032,7 +1032,7 @@ Chapitre 9 : Ministère des Sports, de la jeunesse et de la vie associative
 |  | Ministère des Sports, de la jeunesse et de la vie associative | 878,5 |  | 940,1 |  | 973,0 |  | 905,7 |  | 1 223,7 |  | 864,3 |  |
 | P219 "Sport" action 1 - Promotion du sport pour le plus grand nombre |  |  | 668,1 |  | 639,0 |  | 694,7 |  | 593,1 |  | 567,9 |  | 554,4 |
 | + |  |  | 267,9 |  | 232,2 |  | 297,6 |  | 197,7 |  | 146,6 |  | 146,8 |
-| + action 2 - Développement du sport de haut niveau |  |  | 323,7 |  | 329,8 |  | 315,0 |  | 313,1 |  | 338,9 |  | 325,1 |
+| action 2 - Développement du sport de haut niveau |  |  | 323,7 |  | 329,8 |  | 315,0 |  | 313,1 |  | 338,9 |  | 325,1 |
 | Action 3 - Prévention par le sport et protection des sportifs |  |  | 29,4 |  | 29,7 |  | 33,6 |  | 33,7 |  | 33,8 |  | 33,8 |
 | Action 4 - Promotion des métiers du sport |  |  | 47,1 |  | 47,3 |  | 48,5 |  | 48,6 |  | 48,6 |  | 48,7 |
 | Dont T2 |  |  | 130,9 |  | 130,9 |  | 132,4 |  | 132,4 |  | 134,3 |  | 134,3 |
@@ -1040,13 +1040,13 @@ Chapitre 9 : Ministère des Sports, de la jeunesse et de la vie associative
 | Taxes affectées |  |  | 149,3 |  | 149,3 |  | 240,1 |  | 240,1 |  | 240,1 |  | 240,1 |
 | P350 "JOP 2024" action 1 - Société de livraison des ouvrages olympiques |  |  | 45,5 |  | 136,1 |  | 3,3 |  | 48,2 |  | 0,0 |  | 0,0 |
 | + |  |  | 15,3 |  | 76,0 |  | 3,3 |  | 48,2 |  | 0,0 |  | 0,0 |
-| + action 2 - Comité d'organisation des jeux olympiques et paralympiques action 5 - Autres dépenses liées aux jeux olympiques et paralympiques |  |  | 29,9 |  | 59,9 |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |
+| action 2 - Comité d'organisation des jeux olympiques et paralympiques action 5 - Autres dépenses liées aux jeux olympiques et paralympiques |  |  | 29,9 |  | 59,9 |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |
 | + |  |  | 0,3 |  | 0,2 |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |
 |  | Dont T2 |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |
 | Dont HT2 |  |  | 45,5 |  | 136,1 |  | 3,3 |  | 48,2 |  | 0,0 |  | 0,0 |
 | P385 "JOP Alpes 2030" action 1 - Société de livraison des ouvrages olympiques |  |  | 0,0 |  | 0,0 |  | 20,0 |  | 9,2 |  | 400,7 |  | 54,8 |
 | + |  |  | 0,0 |  | 0,0 |  | 20,0 |  | 9,2 |  | 39,2 |  | 13,2 |
-| + action 2 - Comité d'organisation des jeux olympiques et paralympiques |  |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |  | 361,5 |  | 41,6 |
+| action 2 - Comité d'organisation des jeux olympiques et paralympiques |  |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |  | 361,5 |  | 41,6 |
 | Dont T2 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Dont HT2 |  |  | 0,0 |  | 0,0 |  | 20,0 |  | 9,2 |  | 400,7 |  | 54,8 |
 | Programme 163 - Jeunesse et vie associative |  |  | 15,6 |  | 15,6 |  | 15,0 |  | 15,0 |  | 15,0 |  | 15,0 |
@@ -1625,22 +1625,22 @@ Chapitre 10 : Récapitulatif des crédits
 | › Service des retraites de l’Etat |  |  |  |  |  |  |
 | Ministère des Sports, de la jeunesse et de la vie associative | 878,5 | 940,1 | 973,0 | 905,7 | 1 223,7 | 864,3 |
 | P219 "Sport" | 668,1 | 639,0 | 694,7 | 593,1 | 567,9 | 554,4 |
-| + action 1 - Promotion du sport pour le plus grand nombre | 267,9 | 232,2 | 297,6 | 197,7 | 146,6 | 146,8 |
-| + action 2 - Développement du sport de haut niveau | 323,7 | 329,8 | 315,0 | 313,1 | 338,9 | 325,1 |
+| action 1 - Promotion du sport pour le plus grand nombre | 267,9 | 232,2 | 297,6 | 197,7 | 146,6 | 146,8 |
+| action 2 - Développement du sport de haut niveau | 323,7 | 329,8 | 315,0 | 313,1 | 338,9 | 325,1 |
 | Action 3 - Prévention par le sport et protection des sportifs | 29,4 | 29,7 | 33,6 | 33,7 | 33,8 | 33,8 |
 | Action 4 - Promotion des métiers du sport | 47,1 | 47,3 | 48,5 | 48,6 | 48,6 | 48,7 |
 | Dont T2 | 130,9 | 130,9 | 132,4 | 132,4 | 134,3 | 134,3 |
 | Dont HT2 | 537,2 | 508,1 | 562,3 | 460,8 | 433,6 | 420,1 |
 | Taxes affectées | 149,3 | 149,3 | 240,1 | 240,1 | 240,1 | 240,1 |
-| P350 "JOP 2024" | 45,5 | 136,1 | 3,3 | 48,2 | 0,0 | 0,0 |
-| + action 1 - Société de livraison des ouvrages olympiques | 15,3 | 76,0 | 3,3 | 48,2 | 0,0 | 0,0 |
-| + action 2 - Comité d'organisation des jeux olympiques et paralympiques | 29,9 | 59,9 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + action 5 - Autres dépenses liées aux jeux olympiques et paralympiques | 0,3 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 |
+| P350 "JOP 2024" action 1 - Société de livraison des ouvrages olympiques | 45,5 | 136,1 | 3,3 | 48,2 | 0,0 | 0,0 |
+| + | 15,3 | 76,0 | 3,3 | 48,2 | 0,0 | 0,0 |
+| action 2 - Comité d'organisation des jeux olympiques et paralympiques | 29,9 | 59,9 | 0,0 | 0,0 | 0,0 | 0,0 |
+| action 5 - Autres dépenses liées aux jeux olympiques et paralympiques | 0,3 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Dont T2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Dont HT2 | 45,5 | 136,1 | 3,3 | 48,2 | 0,0 | 0,0 |
-| P385 "JOP Alpes 2030" | 0,0 | 0,0 | 20,0 | 9,2 | 400,7 | 54,8 |
-| + action 1 - Société de livraison des ouvrages olympiques | 0,0 | 0,0 | 20,0 | 9,2 | 39,2 | 13,2 |
-| + action 2 - Comité d'organisation des jeux olympiques et paralympiques | 0,0 | 0,0 | 0,0 | 0,0 | 361,5 | 41,6 |
+| P385 "JOP Alpes 2030" action 1 - Société de livraison des ouvrages olympiques | 0,0 | 0,0 | 20,0 | 9,2 | 400,7 | 54,8 |
+| + | 0,0 | 0,0 | 20,0 | 9,2 | 39,2 | 13,2 |
+| action 2 - Comité d'organisation des jeux olympiques et paralympiques | 0,0 | 0,0 | 0,0 | 0,0 | 361,5 | 41,6 |
 | Dont T2 |  |  |  |  |  |  |
 | Dont HT2 | 0,0 | 0,0 | 20,0 | 9,2 | 400,7 | 54,8 |
 | Programme 163 - Jeunesse et vie associative | 15,6 | 15,6 | 15,0 | 15,0 | 15,0 | 15,0 |

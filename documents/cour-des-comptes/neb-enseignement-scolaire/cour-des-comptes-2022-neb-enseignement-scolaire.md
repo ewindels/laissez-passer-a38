@@ -2338,7 +2338,7 @@ les mouvements de fongibilité asymétrique
 | 230 - Vie de l'élève | 10 393,91 | Financement de la rémunération de 1 181 AED en préprofessionnalisation, du maintien des AED en CDI sur le HT2, et revalorisation de la rémunération des AED à la suite aux augmentations du SMIC (mesures non budgétées en PLF 2022) |
 | + | 194,43 | Financement de la rémunération des personnels mis à disposition par les académies auprès de certaines MDPH |
 | + | 320,55 | Gratification de stage des étudiants de master des métiers de l’enseignement, de l’éducation et de la formation (MEEF) à la rentrée 2022 |
-| + s/total MENJ | 52 858,28 |  |
+| s/total MENJ | 52 858,28 |  |
 | 143 - Enseignement technique agricole s/total MASA | 21 261,33 | Aide financière forfaitaire versée aux associations ou organismes fonctionnant selon le temps plein (« subvention article 44 »). |
 | + | 21 261,33 |  |
 | Total mission | 74 119,61 |  |

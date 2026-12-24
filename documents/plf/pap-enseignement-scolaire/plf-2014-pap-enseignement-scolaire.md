@@ -5181,12 +5181,12 @@ Pour le collège, la prévision initiale pour 2013 (2,8 %) a été actualisée (
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.2.1 - Actes de violences graves |  |  |  |  |  |  |  |
 | a) au collège (pour 1 000 élèves) | ‰ | 14,1 | 15 | 12 | 14 | 13 | 12 |
-| + b) au LEGT (pour 1 000 élèves) | ‰ | 4,6 | 5,5 | 4 | 5 | 4,5 | 4 |
-| + c) au LP (pour 1 000 élèves) | ‰ | 17,4 | 19,6 | 15 | 18,5 | 17,5 | 16,5 |
+| b) au LEGT (pour 1 000 élèves) | ‰ | 4,6 | 5,5 | 4 | 5 | 4,5 | 4 |
+| c) au LP (pour 1 000 élèves) | ‰ | 17,4 | 19,6 | 15 | 18,5 | 17,5 | 16,5 |
 | 1.2.2 - Multi-victimations déclarées |  |  |  |  |  |  |  |
 | a) ensemble des collégiens | % | 6,3 | 6,3 |  |  | 5,8 | 5,3 |
-| + b) garçons | % | 8,1 | 8,1 |  |  | 7,5 | 7 |
-| + c) filles | % | 4,4 | 4,4 |  |  | 4 | 3,5 |
+| b) garçons | % | 8,1 | 8,1 |  |  | 7,5 | 7 |
+| c) filles | % | 4,4 | 4,4 |  |  | 4 | 3,5 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -12718,12 +12718,12 @@ MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2014 | Coût 2014 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effets extension année pleine mesures 2013 |  |  |  |  |  | 2 467 000 | 3 700 500 |
-| + déprécarisation-application de la loi n°2012-347 du 12 mars 2012 | 960 | A B C | corps A B et C. Liste fixée par décret | 09-2013 | 8 | 1 400 000 | 2 100 000 |
-| + reclassement des agents de l’enseignement privé de catégorie III (2013) | 300 | A | enseignants | 09-2013 | 8 | 267 000 | 400 500 |
-| + contrôles en cours de formation | 7 800 | A | PCEA et PLPA, enseignants du privé | 09-2013 | 8 | 800 000 | 1 200 000 |
+| déprécarisation-application de la loi n°2012-347 du 12 mars 2012 | 960 | A B C | corps A B et C. Liste fixée par décret | 09-2013 | 8 | 1 400 000 | 2 100 000 |
+| reclassement des agents de l’enseignement privé de catégorie III (2013) | 300 | A | enseignants | 09-2013 | 8 | 267 000 | 400 500 |
+| contrôles en cours de formation | 7 800 | A | PCEA et PLPA, enseignants du privé | 09-2013 | 8 | 800 000 | 1 200 000 |
 | Mesures statutaires |  |  |  |  |  | 1 133 000 | 2 799 000 |
-| + déprécarisation 2014 | 900 | A B et C | A B et C, liste des corps fixée par décret | 09-2014 | 4 | 700 000 | 2 100 000 |
-| + reclassement des agents de l’enseignement privé de catégorie III (2014) | 300 | A | enseignants de l’enseignement privé catégorie III | 09-2014 | 4 | 133 000 | 399 000 |
+| déprécarisation 2014 | 900 | A B et C | A B et C, liste des corps fixée par décret | 09-2014 | 4 | 700 000 | 2 100 000 |
+| reclassement des agents de l’enseignement privé de catégorie III (2014) | 300 | A | enseignants de l’enseignement privé catégorie III | 09-2014 | 4 | 133 000 | 399 000 |
 | Autres mesures statutaires |  |  |  | 01-2014 | 12 | 300 000 | 300 000 |
 | Total |  |  |  |  |  | 3 600 000 | 6 499 500 |
 <!-- /tableau -->

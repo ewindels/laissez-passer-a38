@@ -1636,10 +1636,10 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 30,3 | 30,3 | - |  |  | - |
 | dont commerces de détail et services aux particuliers (a’) | nombre étab./1000h | 7,6 | 7,1 | - |  |  | - |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 56,8 | 58,8 | - |  |  | - |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 56,8 | 58,8 | - |  |  | - |
 | dont commerces de détail et services aux particuliers (b’) | nombre étab./1000h | 16,4 | 16,7 | - |  |  | - |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -26,5 | -28,5 | -16 | -27 |  | 0 |
-| + écart commerces et services (a’-b’) | nombre étab./1000h | -8,8 | -9,6 | -6 | -9 |  | 0 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -26,5 | -28,5 | -16 | -27 |  | 0 |
+| écart commerces et services (a’-b’) | nombre étab./1000h | -8,8 | -9,6 | -6 | -9 |  | 0 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -1695,13 +1695,13 @@ Les indicateurs relatifs à la densité des établissements depuis 2006 concerne
 | % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS et sur lesquels intervient une ERE (a) | % | 5,5 | 4,2 |  |  |  | - |
 | % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS (b) | % | 4,9 | 4,1 |  |  |  | - |
 | % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés hors ZUS (c) | % | 2,5 | 2,1 |  |  |  | - |
-| + écart (a)-(b) | points | 0,6 | 0,2 | 1,2 | 0,2 |  | 1,2 |
-| + écart (b-c) | points | 2,4 | 2,0 | 2,0 | 1,8 |  | 1,5 |
-| + taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE(a’) | % | 64,2 | 70,3 |  |  |  | - |
+| écart (a)-(b) | points | 0,6 | 0,2 | 1,2 | 0,2 |  | 1,2 |
+| écart (b-c) | points | 2,4 | 2,0 | 2,0 | 1,8 |  | 1,5 |
+| taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE(a’) | % | 64,2 | 70,3 |  |  |  | - |
 | taux de réussite au brevet des collèges des élèves scolarisés en ZUS (b’) | % | 66,7 | 70,8 |  |  |  | - |
-| + taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (c’) | % | 80,4 | 83,4 |  |  |  | - |
-| + écart (a’)-(b’) | points | -2,5 | -0,5 | -3,0 | -0,5 |  | -3,0 |
-| + écart (b’’)-(c’’) | points | -13,7 | -12,6 | -9 | -11 |  | -5 |
+| taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (c’) | % | 80,4 | 83,4 |  |  |  | - |
+| écart (a’)-(b’) | points | -2,5 | -0,5 | -3,0 | -0,5 |  | -3,0 |
+| écart (b’’)-(c’’) | points | -13,7 | -12,6 | -9 | -11 |  | -5 |
 <!-- /tableau -->
 
 Commentaires techniques

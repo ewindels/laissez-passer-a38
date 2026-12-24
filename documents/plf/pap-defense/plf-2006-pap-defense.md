@@ -4128,10 +4128,10 @@ Cette sous action regroupe les régiments et bataillons prépositionnés (Séné
 
 | Type de prestation | Prévisions crédits 2006 | Effectif › concerné | Volume | Unité de › référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- |
-| Carburant | 669 975 |  | 186 | Heure de vol/pilote | 80,16 |
-| + opérationnel | 8 492 280 | 8 710 dont 45 pilotes |  | Journée de préparation des forces /homme |  |
-| Préparation |  |  | 74 |  | 34,98 |
-| + opérationnelle | 14 187 152 |  |  |  |  |
+| Carburant opérationnel | 669 975 |  | 186 | Heure de vol/pilote | 80,16 |
+| + | 8 492 280 | 8 710 dont 45 pilotes |  | Journée de préparation des forces /homme |  |
+| Préparation opérationnelle |  |  | 74 |  | 34,98 |
+| + | 14 187 152 |  |  |  |  |
 <!-- /tableau -->
 
 <!-- tableau id=p098-t266 pages=98 -->
@@ -10967,10 +10967,10 @@ Un contrat a été passé pour assurer la continuité du soutien des terminaux p
 |  |  | 2006 |
 | --- | --- | --- |
 |  | MIDS et suivi en service | 2,56 |
-| + AE | terminaux MIDS terre | 0 |
+| AE | terminaux MIDS terre | 0 |
 |  | TOTAL | 2,56 |
 |  | MIDS et suivi en service | 12,72 |
-| + CP | terminaux MIDS terre | 8,27 |
+| CP | terminaux MIDS terre | 8,27 |
 |  | TOTAL | 20,99 |
 <!-- /tableau -->
 
@@ -10982,7 +10982,7 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 | MIDS et suivi en |  |  |  |  | 229,51 | 2,56 |  | 2,56 |  |  | 232,07 |
 | + | 203,31 | 26,20 |  |  |  |  |  |  |  |  |  |
 | service |  |  |  |  |  |  |  |  |  |  |  |
-| + terminaux MIDS terre | 53,84 | 1,3 |  |  | 55,14 | 10,6 |  | 10,6 |  |  | 65,74 |
+| terminaux MIDS terre | 53,84 | 1,3 |  |  | 55,14 | 10,6 |  | 10,6 |  |  | 65,74 |
 | TOTAL | 257,15 | 27,5 |  |  | 284,65 | 13,16 |  | 13,16 |  |  | 297,81 |
 |  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
 |  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
@@ -10992,7 +10992,7 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 | MIDS et suivi en |  |  |  |  | 229,51 | 1,63 | 0,93 | 2,56 | 12,72 | 23,41 | 232,07 |
 | + | 179,14 | 1,3 | 11,09 | 22,48 |  |  |  |  |  |  |  |
 | service |  |  |  |  |  |  |  |  |  |  |  |
-| + terminaux MIDS terre | 42,09 | 7,11 | 3,26 | 2,68 | 55,14 | 5,01 | 5,59 | 10,6 | 8,27 | 8,27 | 65,74 |
+| terminaux MIDS terre | 42,09 | 7,11 | 3,26 | 2,68 | 55,14 | 5,01 | 5,59 | 10,6 | 8,27 | 8,27 | 65,74 |
 | TOTAL | 221,23 | 23,91 | 14,35 | 25,16 | 284,65 | 6,64 | 6,52 | 13,16 | 20,99 | 31,68 | 297,81 |
 <!-- /tableau -->
 
@@ -11196,11 +11196,11 @@ La sous-action comprend notamment les programmes DETECBIO (détection au plus t�
 |  |  | <2006 | 2006 | Ult | Cible |
 | --- | --- | --- | --- | --- | --- |
 | Détecbio v1 | commandes |  |  | 3 | 3 |
-| + | livraisons |  |  | 3 | 3 |
-| + SECOIA | commandes | 1 |  |  | 1 |
-| + | livraisons |  |  | 1 | 1 |
+|  | livraisons |  |  | 3 | 3 |
+| SECOIA | commandes | 1 |  |  | 1 |
+|  | livraisons |  |  | 1 | 1 |
 | › HUS (DS2004) | commandes | 10 |  |  | 10 |
-| + | livraisons | 8 | 2 |  | 10 |
+| › | livraisons | 8 | 2 |  | 10 |
 | › DNG3D | commandes | km2 de surface numérisée |  |  | Données protégées |
 | › | livraisons |  |  |  | Données protégées |
 <!-- /tableau -->
@@ -18381,10 +18381,10 @@ Sans objet
 |  |  | 2006 |
 | --- | --- | --- |
 | AE | aéronefs | 8,00 |
-| + | investissements | 114,60 |
+|  | investissements | 114,60 |
 | › | TOTAL | 122,60 |
 | › CP | aéronefs | 8,00 |
-| + | investissements | 95,35 |
+| › | investissements | 95,35 |
 | › | TOTAL | 113,35 |
 <!-- /tableau -->
 

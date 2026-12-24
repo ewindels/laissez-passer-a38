@@ -2043,12 +2043,12 @@ Les dépenses courantes des trois entités de l’outre-mer (cabinet du ministre
 | --- | --- | --- | --- | --- | --- | --- |
 | Bureau des ressources et de la coordination | 529 816 | 475 116 | 89,68% | 529 816 | 414 564 | 78,25% |
 | DIECFOM (T 3) | 24 130 | 24 023 | 99,56% | 24 130 | 22 863 | 94,75% |
-| + bureau du Cabinet MOM | 1 992 277 | 1 967 466 | 98,75% | 1 992 277 | 1 887 315 | 94,73% |
+| bureau du Cabinet MOM | 1 992 277 | 1 967 466 | 98,75% | 1 992 277 | 1 887 315 | 94,73% |
 | Nouvelle- Calédonie (1) | 54 641 | 48 758 | 89,23% | 54 641 | 48 758 | 89,23% |
 | Polynésie française (1) | 32 586 | 31 790 | 97,6% | 32 586 | 31 790 | 97,56% |
 | Guyane (1) | 2 950 | 2 950 | 100,00% | 2 950 | 2 950 | 100,00% |
-| SPM (1) | 1 860 | 1 860 | 100,00% | 1 860 | 1 860 | 100,00% |
-| + (hors subventions) Totaux Action 3 | 2 638 260 | 2 551 963 | 96,73% | 2 638 260 | 2 410 100 | 91,35% |
+| SPM (1) (hors subventions) Totaux Action 3 | 1 860 | 1 860 | 100,00% | 1 860 | 1 860 | 100,00% |
+| + | 2 638 260 | 2 551 963 | 96,73% | 2 638 260 | 2 410 100 | 91,35% |
 <!-- /tableau -->
 
 (1) participation aux frais de déplacements

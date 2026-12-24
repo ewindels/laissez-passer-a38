@@ -163,11 +163,11 @@ CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 | Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 100 | 85 |
 | + | 65 | 74 |
 | Rénovation thermique des bâtiments publics des collectivités territoriales | 100 | 85 |
-| + (Accélérer la transition écologique) | 65 | 74 |
+| (Accélérer la transition écologique) | 65 | 74 |
 | Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | 100 | 112 |
 | + | 65 | 51 |
 | Développement de transports publics durables | 100 | 112 |
-| + (Accélérer la transition écologique) | 65 | 51 |
+| (Accélérer la transition écologique) | 65 | 51 |
 | Total | 200 | 197 |
 | + | 129 | 124 |
 <!-- /tableau -->
@@ -2143,11 +2143,11 @@ INDICATEUR 2.1 : Volumes financiers relatifs consacrés à la péréquation vert
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2018 réalisation | 2019 réalisation | 2020 prévision PAP 2020 | 2020 prévision actualisée | 2020 réalisation | 2020 cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Péréquation verticale communale |  |  |  | 32,73 |  |  |  |  |  |
-| + (en % de la somme de la DGF des communes et des EPCI) | % | so | Progression |  | 34,09 | 35,23 | 35,27 | 35,279 | so |
+| Péréquation verticale communale (en % de la somme de la DGF des communes et des EPCI) | % |  |  | 32,73 |  |  |  |  |  |
+| + |  | so | Progression |  | 34,09 | 35,23 | 35,27 | 35,279 | so |
 | Péréquation verticale |  |  |  |  |  |  |  |  |  |
-| départementale (en % de la |  |  |  |  | 17,47 |  |  |  |  |
-| + somme de la DGF des communes et des EPCI) | % | so | Progression | 17,34 |  | 17,58 | 17,79 | 17,79 | so |
+| départementale (en % de la somme de la DGF des communes et des EPCI) | % |  |  |  | 17,47 |  |  |  |  |
+| + |  | so | Progression | 17,34 |  | 17,58 | 17,79 | 17,79 | so |
 | Péréquation verticale régionale (en % de la somme de la DGF des régions) | % | so | Indicateur supprimé en 2021 | so | so | so | so | so | so |
 <!-- /tableau -->
 
@@ -2168,10 +2168,10 @@ INDICATEUR 2.2 : Volumes financiers relatifs consacrés à la péréquation hori
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2018 réalisation | 2019 réalisation | 2020 prévision PAP 2020 | 2020 prévision actualisée | 2020 réalisation | 2020 cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Péréquation horizontale |  |  |  | 1,83 |  |  |  |  |  |
-| + communale (en % de la somme des potentiels financiers agrégés) | % | so | Diminution |  | 1,81 | 1,8 | 1,79 | 1,79 | so |
-| Péréquation horizontale |  |  | Diminution en 2021 |  | 4,04 |  |  |  |  |
-| + départementale (en % de la somme des potentiels financiers) | % | so |  | 3,2 |  | 2,8 | 4,49 | 4,49 | so |
+| Péréquation horizontale communale (en % de la somme des potentiels financiers agrégés) | % |  |  | 1,83 |  |  |  |  |  |
+| + |  | so | Diminution |  | 1,81 | 1,8 | 1,79 | 1,79 | so |
+| Péréquation horizontale départementale (en % de la somme des potentiels financiers) | % |  | Diminution en 2021 |  | 4,04 |  |  |  |  |
+| + |  | so |  | 3,2 |  | 2,8 | 4,49 | 4,49 | so |
 | Péréquation horizontale |  |  | Diminution |  |  |  |  |  |  |
 | communale (en % de la somme des produits post taxe professionnelle des régions) | % | so | en 2021 (mesure de périmètre) | 1,66 | 2,37 | 1,7 | 1,73 | 1,73 | so |
 <!-- /tableau -->
@@ -2221,10 +2221,10 @@ INDICATEUR 3.1 : Niveau du CIF (communautés d’agglomération, communautés de
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2018 réalisation | 2019 réalisation | 2020 prévision PAP 2020 | 2020 prévision actualisée | 2020 réalisation | 2020 cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Communautés |  |  | Augmentatio n | 0,35 |  |  |  |  |  |
-| + d’agglomération | % | so |  |  | 0,36 | 0,36 | 0,37 | 0,37 | so |
-| Communautés de |  |  | Augmentatio n |  | 0,37 |  |  |  |  |
-| + communes à FPU | % | so |  | 0,356 |  | 0,36 | 0,38 | 0,38 | so |
+| Communautés d’agglomération | % |  | Augmentatio n | 0,35 |  |  |  |  |  |
+| + |  | so |  |  | 0,36 | 0,36 | 0,37 | 0,37 | so |
+| Communautés de communes à FPU | % |  | Augmentatio n |  | 0,37 |  |  |  |  |
+| + |  | so |  | 0,356 |  | 0,36 | 0,38 | 0,38 | so |
 | Communautés de communes à fiscalité additionnelle | % | so | Augmentatio n | 0,334 | 0,35 | 0,34 | 0,35 | 0,35 | so |
 <!-- /tableau -->
 

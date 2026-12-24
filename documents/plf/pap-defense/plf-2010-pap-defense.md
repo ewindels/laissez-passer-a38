@@ -4016,13 +4016,13 @@ Indicateur PLF 2009 conservé et détaillé au PLF 2010 L’évolution de l’in
 | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | j | (96) | 109,9 (91) | 150 | 110 | 120 |
-| + h | 167 | 168 | 180 | 174 | 180 |
-| + h | 181 | 177 | 180 | 180 | 180 |
-| + h | 298 | 304 | 400 | 400 | 400 |
+| h | 167 | 168 | 180 | 174 | 180 |
+| h | 181 | 177 | 180 | 180 | 180 |
+| h | 298 | 304 | 400 | 400 | 400 |
 | h | 190 | 151 | 200 | 200 | 200 |
-| + j | 94 (110) | 87 (94) | 100 (110) | 100(110) | 100 |
-| + h | 172 (199) | 170 (200) | 180 (220) | 180 (220) | 180 |
-| + h | 211 | 193 | 220 | 220 | 220 |
+| j | 94 (110) | 87 (94) | 100 (110) | 100(110) | 100 |
+| h | 172 (199) | 170 (200) | 180 (220) | 180 (220) | 180 |
+| h | 211 | 193 | 220 | 220 | 220 |
 | h | 339 | 325 | 350 | 350 | 350 |
 <!-- /tableau -->
 
@@ -20621,11 +20621,11 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Paiements associés | 2009 | 2010 | 2011 | 2012 | Après 2012 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | ACT / MISTRAL: Rénovation à mi-vie | 51,77 | 24,85 | 10,81 | 12,92 | 0,05 | 100,40 |
-| + total Engagements | 51,77 2009 | 24,85 | 10,81 | 12,92 | 0,05 | 100,40 Total |
+| total Engagements | 51,77 2009 | 24,85 | 10,81 | 12,92 | 0,05 | 100,40 Total |
 | ACT / MISTRAL: Rénovation à mi-vie | 27,02 |  |  |  |  | 27,02 |
-| + total Paiements associés | 27,02 2009 | 2010 | 2011 | 2012 | Après 2012 | 27,02 Total |
+| total Paiements associés | 27,02 2009 | 2010 | 2011 | 2012 | Après 2012 | 27,02 Total |
 | ACT / MISTRAL: Rénovation à mi-vie | 1,84 | 10,56 | 7,53 | 7,08 |  | 27,02 |
-| + total | 1,84 | 10,56 | 7,53 | 7,08 |  | 27,02 |
+| total | 1,84 | 10,56 | 7,53 | 7,08 |  | 27,02 |
 <!-- /tableau -->
 
 ##### 5.2.2 – Au titre de l’exercice 2010 (Les engagements correspondent aux engagements juridiques)

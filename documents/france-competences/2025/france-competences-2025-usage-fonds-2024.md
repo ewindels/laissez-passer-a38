@@ -244,12 +244,12 @@ Le contrat de professionnalisation se recentre sur sa fonction historique.
 | Année 2023 | Année 2023 | Fonds engagés | Nombre d’entrées | Coût unitaire | Durée moyenne |
 | --- | --- | --- | --- | --- | --- |
 | p.92 | Formation des salariés dans le cadre du plan de développement des compétences* | 2 663 M€ | 4 483 700 | 609 € | 19 heures |
-| + p.64 | Compte personnel de formation | 2 157 M€ | 1 339 800 | 1 610 € | 61 heures |
-| + p.56 | Contrat de professionnalisation | 1 015 M€ | 115 800 | 8 762 € | 11,5 mois** |
-| + p.18 | Contrat d’apprentissage | 15 928 M€ | 826 900 | 19 263 € | 17,7 mois** |
+| p.64 | Compte personnel de formation | 2 157 M€ | 1 339 800 | 1 610 € | 61 heures |
+| p.56 | Contrat de professionnalisation | 1 015 M€ | 115 800 | 8 762 € | 11,5 mois** |
+| p.18 | Contrat d’apprentissage | 15 928 M€ | 826 900 | 19 263 € | 17,7 mois** |
 | p.84 | Projet de transition professionnelle | 519 M€ | 17 800 | 29 220 € | 943 heures |
-| + p.76 | Formation à destination des personnes en recherche d’emploi *** | n.d. | 829 500 | n.d. | 4,2 mois |
-| + p.100 | Conseil en évolution professionnelle | n.d. | 3 238 500 | n.d. | n.d. |
+| p.76 | Formation à destination des personnes en recherche d’emploi *** | n.d. | 829 500 | n.d. | 4,2 mois |
+| p.100 | Conseil en évolution professionnelle | n.d. | 3 238 500 | n.d. | n.d. |
 <!-- /tableau -->
 
 ###### En %

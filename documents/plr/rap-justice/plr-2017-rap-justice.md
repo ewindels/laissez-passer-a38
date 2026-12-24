@@ -9714,10 +9714,10 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 | --- | --- | --- |
 |  |  | 2 161 |
 | Effectifs gérants (ETP emplois) | 48,83 | 2,26% |
-| + administrant et gérant | 29,52 | 1,37% |
+| administrant et gérant | 29,52 | 1,37% |
 | Pilotage & politique consacrés aux conditions de travail | 7,39 | 0,34 % |
-| + | 1,34 | 0,06% |
-| + consacrés au pilotage et à la politique des compétences | 10,58 | 0,49% |
+|  | 1,34 | 0,06% |
+| consacrés au pilotage et à la politique des compétences | 10,58 | 0,49% |
 <!-- /tableau -->
 
 Sources : IRHIS données des rémunérations du 31/12/2017 (*)Effectifs physiques des agents d'administration centrale gérés par le programme 310 et consommant le plafond d'emplois du programme 310

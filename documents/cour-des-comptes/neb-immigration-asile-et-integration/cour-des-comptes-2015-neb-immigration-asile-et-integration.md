@@ -412,11 +412,11 @@ Tableau n° 3 : Comparaison entre la LFI 2015 et l’annuité 2015 du budget tri
 | M€ | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP | LPFP 2013-2015 › Annuité 2013 › AE | LPFP 2013-2015 › Annuité 2013 › CP | LPFP 2013-2015 › Annuité 2014 › AE | LPFP 2013-2015 › Annuité 2014 › CP | LPFP 2013-2015 › Annuité 2015 Retraitée › AE | LPFP 2013-2015 › Annuité 2015 Retraitée › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P104 | 58,01 | 58,57 | 59,6 | 59,7 | 65,5 | 66,1 | 63,6 | 64,2 | 61,9 | 62,5 |
-| + action 11 | 10,42 | 10,42 | 7,5 | 7,5 | 11,6 | 11,6 | 11,3 | 11,3 | 11,3 | 11,3 |
-| + action 12 | 30,55 | 30,55 | 32,4 | 32,3 | 38,5 | 38,5 | 36,9 | 36,9 | 25,1 | 25,1 |
-| + action 14 | 1,1 | 1,71 | 1,1 | 1,7 | 1,1 | 1,7 | 1,1 | 1,7 | 1,0 | 1,6 |
+| action 11 | 10,42 | 10,42 | 7,5 | 7,5 | 11,6 | 11,6 | 11,3 | 11,3 | 11,3 | 11,3 |
+| action 12 | 30,55 | 30,55 | 32,4 | 32,3 | 38,5 | 38,5 | 36,9 | 36,9 | 25,1 | 25,1 |
+| action 14 | 1,1 | 1,71 | 1,1 | 1,7 | 1,1 | 1,7 | 1,1 | 1,7 | 1,0 | 1,6 |
 | action 15 | 15,88 | 15,88 | 18,6 | 18,2 | 14,3 | 14,3 | 14,3 | 14,3 | 14,3 | 14,3 |
-| + action 16 | _ | _ | _ __ - _ | - | 0 | 0 | 0 | 0 | 10,1 | 10,1 |
+| action 16 | _ | _ | _ __ - _ | - | 0 | 0 | 0 | 0 | 10,1 | 10,1 |
 <!-- /tableau -->
 
 Précision méthodologique : s’agissant du P104, l’action 16 figure en LPFP 2015 en raison de sa création en 2015. Toutefois elle ne sera exécutée qu’en 2016. De ce fait, les crédits de cette action ne sont pas identifiés en tant que tels au titre de l’exécution 2015.
