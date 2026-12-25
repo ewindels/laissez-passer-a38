@@ -1592,20 +1592,23 @@ Enfin, deux mouvements de fongibilité à caractère technique d’un montant de
 <!-- tableau id=p053-t148 pages=53 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 | Emplois (ETPT) | Réalisation › 2013 | Réalisation › 2013 | Réalisation | LFI › 2014 |  | Transferts de gestion 2014 | Transferts de gestion 2014 | Réalisation › 2014 | Réalisation | Réalisation | 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 1 |  |  | 2 |  | 3 |  | 4 |  |  | 5 |  |  | 5 - (3 + 4) |  |
-| Catégorie A+ |  |  | \+1 |  |  | 561 |  | 665 |  | \+1 |  |  | 545 |  | -121 | 72 685 698 |
-| Catégorie A |  |  |  |  |  | 2 602 |  | 2 647 |  | \+1 |  | 2 727 |  |  | \+79 | 215 483 849 |
-| Catégorie B |  |  | \+1 |  |  | 1 560 |  | 1 627 |  | \+1 |  | 1 489 |  |  | -139 | 89 091 571 |
-| Catégorie C |  |  |  |  |  | 395 |  | 400 |  |  |  |  | 333 |  | -67 | 16 907 698 |
-| Total |  |  | \+2 |  |  | 5 118 |  | 5 339 |  | \+3 |  | 5 094 |  |  | -248 | 394 168 816 |
-| Catégorie d’emplois |  |  | Mesures de transfert en LFI 6 |  |  | Mesures de périmètre en LFI 7 |  | Corrections techniques 8 |  | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) |  |  | dont EAP du schéma d’emplois 2013 sur 2014 (9) |  |  | dont impact du schéma d’emplois 2014 sur 2014 (10) |
-| Catégorie A+ |  |  |  | -1 |  |  |  |  | 0 |  | -15 |  |  |  | -10 | -5 |
-| Catégorie A |  |  |  | \+7 |  |  |  |  | \+25 |  | \+92 |  |  |  | \+51 | \+41 |
-| Catégorie B |  |  |  | \+3 |  |  |  |  | \+21 |  | -95 |  |  |  | -64 | -31 |
-| Catégorie C |  |  |  | 0 |  |  |  |  | -62 |  | 0 |  |  |  | -10 | \+10 |
-| Total |  |  |  | \+9 |  |  |  |  | -16 |  | -18 |  |  |  | -33 | \+15 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ | \+1 | 561 | 665 | \+1 | 545 | -121 | 72 685 698 |
+| Catégorie A |  | 2 602 | 2 647 | \+1 | 2 727 | \+79 | 215 483 849 |
+| Catégorie B | \+1 | 1 560 | 1 627 | \+1 | 1 489 | -139 | 89 091 571 |
+| Catégorie C |  | 395 | 400 |  | 333 | -67 | 16 907 698 |
+| Total | \+2 | 5 118 | 5 339 | \+3 | 5 094 | -248 | 394 168 816 |
+<!-- /tableau -->
+
+<!-- tableau id=p053-t286 pages=53 -->
+| Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ | -1 |  | 0 | -15 | -10 | -5 |
+| Catégorie A | \+7 |  | \+25 | \+92 | \+51 | \+41 |
+| Catégorie B | \+3 |  | \+21 | -95 | -64 | -31 |
+| Catégorie C | 0 |  | -62 | 0 | -10 | \+10 |
+| Total | \+9 |  | -16 | -18 | -33 | \+15 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -5166,20 +5169,23 @@ Aucun mouvement de fongibilité asymétrique n’est intervenu.
 <!-- tableau id=p136-t148 pages=136 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  | Réalisation › 2013 | Réalisation › 2013 | Réalisation | LFI › 2014 |  | Transferts Réalisation › de gestion 2014 2014 | Transferts Réalisation › de gestion 2014 2014 | Transferts Réalisation |  | 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 1 |  |  | 2 |  | 3 |  | 4 |  | 5 |  |  | 5 - (3 + 4) |  |
-| Catégorie A+ |  |  |  |  |  | 339 |  | 336 |  |  |  | 324 |  | -12 | 46 026 283 |
-| Catégorie A |  |  |  |  |  | 1 155 |  | 1 177 |  |  | 1 191 |  |  | \+14 | 105 442 966 |
-| Catégorie B |  |  |  |  |  | 2 251 |  | 2 113 |  |  | 2 237 |  |  | \+124 | 139 954 258 |
-| Catégorie C |  |  |  |  |  | 1 852 |  | 2 081 |  |  | 1 753 |  |  | -328 | 79 087 889 |
-| Total |  |  |  |  |  | 5 597 |  | 5 707 |  |  | 5 505 |  |  | -202 | 370 511 396 |
-| Catégorie d’emplois |  |  | Mesures de transfert en LFI 6 |  |  | Mesures de périmètre en LFI 7 |  | Corrections techniques 8 |  | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) |  | dont EAP du schéma d’emplois 2013 sur 2014 (9) |  |  | dont impact du schéma d’emplois 2014 sur 2014 (10) |
-| Catégorie A+ |  |  |  |  |  |  |  |  | -10 | -5 |  |  |  | \+1 | -6 |
-| Catégorie A |  |  |  |  |  |  |  |  | \+26 | \+10 |  |  |  | \+13 | -3 |
-| Catégorie B |  |  |  |  |  |  |  |  | -6 | -8 |  |  |  | -1 | -7 |
-| Catégorie C |  |  |  |  |  |  |  |  | -63 | -36 |  |  |  | -32 | -4 |
-| Total |  |  |  |  |  |  |  |  | -53 | -39 |  |  |  | -19 | -20 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ |  | 339 | 336 |  | 324 | -12 | 46 026 283 |
+| Catégorie A |  | 1 155 | 1 177 |  | 1 191 | \+14 | 105 442 966 |
+| Catégorie B |  | 2 251 | 2 113 |  | 2 237 | \+124 | 139 954 258 |
+| Catégorie C |  | 1 852 | 2 081 |  | 1 753 | -328 | 79 087 889 |
+| Total |  | 5 597 | 5 707 |  | 5 505 | -202 | 370 511 396 |
+<!-- /tableau -->
+
+<!-- tableau id=p136-t286 pages=136 -->
+| Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ |  |  | -10 | -5 | \+1 | -6 |
+| Catégorie A |  |  | \+26 | \+10 | \+13 | -3 |
+| Catégorie B |  |  | -6 | -8 | -1 | -7 |
+| Catégorie C |  |  | -63 | -36 | -32 | -4 |
+| Total |  |  | -53 | -39 | -19 | -20 |
 <!-- /tableau -->
 
 Précisions méthodologiques

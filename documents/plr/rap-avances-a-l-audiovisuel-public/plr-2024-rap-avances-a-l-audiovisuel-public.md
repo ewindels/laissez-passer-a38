@@ -2813,34 +2813,24 @@ Les résultats d’audience pour l’Afrique francophone sont issus pour l’ess
 <!-- tableau id=p089-t146 pages=89 -->
 Indicateur de suivi 2-2-1 : suivi des audiences sur les médias traditionnels (TV/radios) par zone stratégique et par média
 
-|  | Unité | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 réalisation | 2024 Réalisation | 2025 prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | millions | / |  |  |  |  | 97,8 | 101,7 | 99,3 | 101,4 | Non déterminé |
-| France 24 | semaines |  | 61,2 | 79,8 | 87,1 | 98,5 |  |  |  |  |  |
-| Afrique francophone / | millions semaines | / |  |  |  |  |  |  |  | 33,1 |  |
-| + |  |  | 26,0 | 27,9 | 26,2 | 27,8 | 28,1 | 27,6 | 34,1 |  |  |
-| Océan Indien |  |  |  |  |  |  |  |  |  |  |  |
-| Afrique non francophone | millions semaines | / | 3,2 | 3,0 | 8,9 | 11,3 | 11,4 | 12,4 | 12,7 | 13,6 |  |
-| Afrique du Nord et Moyen-Orient | millions semaines | / | 23,6 | 26,1 | 23,9 | 26,6 | 23,4 | 21 | 22,4 | 20,9 |  |
-| Europe | millions semaines | / | 5,1 | 6,7 | 6,4 | 7,5 | 9,3 | 10 | 8,5 | 8,3 |  |
-| Autres zones mesurées (Asie, Amérique latine, Canada principalement) | millions semaines | / | 3,3 | 16,1 | 21,6 | 25,3 | 25,7 | 30,7 | 21,6 | 25,6 |  |
-|  | millions |  |  |  |  |  |  |  |  |  | Non |
-| RFI | semaines | / | 40,7 | 40,8 | 46,5 | 58,1 | 61,4 | 59,5 | 60,8 | 72,2 | déterminé |
-| › Afrique francophone | millions semaines | / | 29,6 | 29,7 | 28,2 | 29 ,8 | 33,6 | 32,8 | 32,8 | 33,1 |  |
-| › Afrique non francophone | millions semaines | / | 4,7 | 4,5 | 11,2 | 11,0 | 11 | 5,8 | 6,5 | 6,9 |  |
-| › Europe | millions semaines | / | 1,4 | 1,4 | 1,5 | 1,3 | 1,5 | 2,4 | 2,2 | 2,2 |  |
-| › | millions | / |  |  |  |  | 2,3 | 1,8 | 2,6 | 1,5 |  |
-| › Maghreb | millions semaines |  | 0,2 | 0,3 | 0,9 | 2,0 |  |  |  |  |  |
-| + |  | / |  |  |  |  | 0,1 | 0,1 | 0,1 | 0 |  |
-| › Asie | semaines |  | 1,4 | 1,4 | 1,4 | 1 |  |  |  |  |  |
-| › Amérique latine / | millions | / |  |  |  |  | 13 | 16,6 | 16,6 | 28,4 |  |
-| › Caraïbes | millions semaines |  | 3,4 | 3,4 | 3,4 | 13,0 |  |  |  |  |  |
-| + |  | / |  |  |  |  | 10,4 | 9,2 | 7,6 | 5,5 | Non déterminé |
-| MCD | millions semaines |  | 5,4 | 9,2 | 9,8 | 9,3 |  |  |  |  |  |
-| + |  | / |  |  |  |  | 6,3 | 5,9 | 4,4 | 3,4 |  |
-| › Moyen-Orient | millions semaines |  | 3,6 | 7,5 | 7 | 5,4 |  |  |  |  |  |
-| + |  | / |  |  |  |  | 4 | 3,3* | 3,2* | 2,2 |  |
-| › Maghreb-Afrique | semaines |  | 1,7 | 1,7 | 2,6 | 3,8 |  |  |  |  |  |
+|  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 réalisation | 2024 Réalisation | 2025 prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| France 24 | millions / semaines | 61,2 | 79,8 | 87,1 | 98,5 | 97,8 | 101,7 | 99,3 | 101,4 | Non déterminé |
+| › Afrique francophone / Océan Indien | millions / semaines | 26,0 | 27,9 | 26,2 | 27,8 | 28,1 | 27,6 | 34,1 | 33,1 |  |
+| › Afrique non francophone | millions / semaines | 3,2 | 3,0 | 8,9 | 11,3 | 11,4 | 12,4 | 12,7 | 13,6 |  |
+| › Afrique du Nord et Moyen-Orient | millions / semaines | 23,6 | 26,1 | 23,9 | 26,6 | 23,4 | 21 | 22,4 | 20,9 |  |
+| › Europe | millions / semaines | 5,1 | 6,7 | 6,4 | 7,5 | 9,3 | 10 | 8,5 | 8,3 |  |
+| › Autres zones mesurées (Asie, Amérique latine, Canada principalement) | millions / semaines | 3,3 | 16,1 | 21,6 | 25,3 | 25,7 | 30,7 | 21,6 | 25,6 |  |
+| RFI | millions / semaines | 40,7 | 40,8 | 46,5 | 58,1 | 61,4 | 59,5 | 60,8 | 72,2 | Non déterminé |
+| › Afrique francophone | millions / semaines | 29,6 | 29,7 | 28,2 | 29 ,8 | 33,6 | 32,8 | 32,8 | 33,1 |  |
+| › Afrique non francophone | millions / semaines | 4,7 | 4,5 | 11,2 | 11,0 | 11 | 5,8 | 6,5 | 6,9 |  |
+| › Europe | millions / semaines | 1,4 | 1,4 | 1,5 | 1,3 | 1,5 | 2,4 | 2,2 | 2,2 |  |
+| › Maghreb | millions / semaines | 0,2 | 0,3 | 0,9 | 2,0 | 2,3 | 1,8 | 2,6 | 1,5 |  |
+| › Asie | millions / semaines | 1,4 | 1,4 | 1,4 | 1 | 0,1 | 0,1 | 0,1 | 0 |  |
+| › Amérique latine / Caraïbes | millions / semaines | 3,4 | 3,4 | 3,4 | 13,0 | 13 | 16,6 | 16,6 | 28,4 |  |
+| MCD | millions / semaines | 5,4 | 9,2 | 9,8 | 9,3 | 10,4 | 9,2 | 7,6 | 5,5 | Non déterminé |
+| › Moyen-Orient | millions / semaines | 3,6 | 7,5 | 7 | 5,4 | 6,3 | 5,9 | 4,4 | 3,4 |  |
+| › Maghreb-Afrique | millions / semaines | 1,7 | 1,7 | 2,6 | 3,8 | 4 | 3,3* | 3,2* | 2,2 |  |
 
 * y compris diffusion en DAB+ à Paris + Marseille
 <!-- /tableau -->

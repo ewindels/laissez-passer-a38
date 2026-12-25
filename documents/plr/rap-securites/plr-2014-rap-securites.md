@@ -5886,20 +5886,21 @@ Crédits hors titre 2 : Les crédits de la réserve de précaution initiale se s
 <!-- tableau id=p148-t148 pages=148 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 | Emplois (ETPT) › Réalisation › 2013 | Réalisation › 2013 | Réalisation | LFI › 2014 |  | Transferts de gestion 2014 |  | Réalisation › 2014 | Réalisation |  | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 1 |  | 2 |  | 3 |  | 4 |  |  | 5 |  | 5 - (3 + 4) |  |
-| Hauts fonctionnaires |  |  |  |  | 15 |  | 15 |  |  |  |  | 14 | -1 | 1 458 201 |
-| Personnels administratifs |  |  |  |  | 104 |  | 165 |  |  |  |  | 128 | -37 | 9 124 727 |
-| Personnels techniques |  |  | \+1 |  | 1 326 |  | 1 389 |  | \+1 |  | 1 348 |  | -42 | 71 918 375 |
-| Total |  |  | \+1 |  | 1 445 |  | 1 569 |  | \+1 |  | 1 490 |  | -80 | 82 501 303 |
-| Catégorie d’emplois |  |  | Mesures de transfert |  | Mesures de périmètre |  | Corrections techniques |  | Total schéma d’emplois |  |  | dont EAP du schéma d’emplois |  | dont impact du schéma d’emplois |
-|  |  |  | en LFI |  | en LFI |  |  |  |  |  |  | 2013 sur 2014 |  | 2014 sur 2014 |
-|  |  |  | 6 |  |  | 7 |  | 8 | (5-4)-(2-1)-(6+7+8) |  |  |  | (9) | (10) |
-| Hauts fonctionnaires |  |  |  |  |  |  |  |  |  | -1 |  |  | -2 | \+1 |
-| Personnels administratifs |  |  | \+63 |  |  |  |  |  |  | -39 |  |  | -35 | -4 |
-| Personnels techniques |  |  | -1 |  |  |  |  | \+1 |  | \+22 |  |  | \+45 | -23 |
-| Total |  |  | \+62 |  |  |  |  | \+1 |  | -18 |  |  | \+8 | -26 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Hauts fonctionnaires |  | 15 | 15 |  | 14 | -1 | 1 458 201 |
+| Personnels administratifs |  | 104 | 165 |  | 128 | -37 | 9 124 727 |
+| Personnels techniques | \+1 | 1 326 | 1 389 | \+1 | 1 348 | -42 | 71 918 375 |
+| Total | \+1 | 1 445 | 1 569 | \+1 | 1 490 | -80 | 82 501 303 |
+<!-- /tableau -->
+
+<!-- tableau id=p148-t273 pages=148 -->
+| Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Hauts fonctionnaires |  |  |  | -1 | -2 | \+1 |
+| Personnels administratifs | \+63 |  |  | -39 | -35 | -4 |
+| Personnels techniques | -1 |  | \+1 | \+22 | \+45 | -23 |
+| Total | \+62 |  | \+1 | -18 | \+8 | -26 |
 <!-- /tableau -->
 
 Précisions méthodologiques

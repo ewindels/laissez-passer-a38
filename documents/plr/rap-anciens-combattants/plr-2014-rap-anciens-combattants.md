@@ -744,26 +744,31 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 <!-- tableau id=p024-t148 pages=24 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) |  | Dépenses › Réalisation 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie A (personnels civils titulaires et non titulaires) | \+1 |  |  | 64 |  | 60 |  | \+1 |  | 60 | -1 |  | 5 519 787 |
-| Catégorie B (personnels civils titulaires et non titulaires) |  |  |  | 185 |  | 214 |  |  |  | 204 | -10 |  | 12 705 664 |
-| Catégorie C (personnels civils titulaires et non titulaires) |  |  |  | 722 |  | 808 |  |  |  | 658 | -150 |  | 29 626 623 |
-| Ouvriers de l'Etat |  |  |  | 59 |  | 38 |  |  |  | 46 | \+8 |  | 1 714 990 |
-| Officiers |  |  |  | 61 |  | 74 |  |  |  | 70 | -4 |  | 7 737 172 |
-| Sous-officiers |  |  |  | 193 |  | 202 |  |  |  | 177 | -25 |  | 12 222 942 |
-| Militaires du rang |  |  |  | 61 |  | 40 |  |  |  | 61 | \+21 |  | 3 408 656 |
-| Volontaires |  |  |  |  |  | 0 |  |  |  | 0 | 0 |  |  |
-| Total Catégorie d’emplois |  | \+1 Mesures de transfert en LFI 6 |  | 1 345 Mesures de périmètre en LFI 7 |  | 1 436 Corrections techniques 8 |  | \+1 Total schéma d’emplois (5-4)-(2-1)-(6+7+8) |  | 1 276 -161 dont EAP du schéma d’emplois 2013 sur 2014 (9) |  | 72 935 834 dont impact du schéma d’emplois 2014 sur 2014 (10) |  |
-| Catégorie A (personnels civils titulaires et non titulaires) |  |  | \+1 |  |  |  | -6 |  | \+1 |  | \+3 |  | -2 |
-| Catégorie B (personnels civils titulaires et non titulaires) |  |  | \+10 |  |  |  | 0 |  | \+9 |  | \+23 |  | -14 |
-| Catégorie C (personnels civils titulaires et non titulaires) |  |  | -11 |  |  |  | \+5 |  | -58 |  | -61 |  | \+3 |
-| Ouvriers de l'Etat |  |  | 0 |  |  |  | -7 |  | -6 |  | -5 |  | -1 |
-| Officiers |  |  |  |  |  |  | \+21 |  | -12 |  | -11 |  | -1 |
-| Sous-officiers |  |  |  |  |  |  | \+42 |  | -58 |  | -47 |  | -11 |
-| Militaires du rang |  |  |  |  |  |  | \+33 |  | -33 |  | -21 |  | -12 |
-| Volontaires |  |  |  |  |  |  | 0 |  | 0 |  | 0 |  | 0 |
-| Total |  |  | 0 |  |  |  | \+88 |  | -157 |  | -119 |  | -38 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A (personnels civils titulaires et non titulaires) | \+1 | 64 | 60 | \+1 | 60 | -1 | 5 519 787 |
+| Catégorie B (personnels civils titulaires et non titulaires) |  | 185 | 214 |  | 204 | -10 | 12 705 664 |
+| Catégorie C (personnels civils titulaires et non titulaires) |  | 722 | 808 |  | 658 | -150 | 29 626 623 |
+| Ouvriers de l'Etat |  | 59 | 38 |  | 46 | \+8 | 1 714 990 |
+| Officiers |  | 61 | 74 |  | 70 | -4 | 7 737 172 |
+| Sous-officiers |  | 193 | 202 |  | 177 | -25 | 12 222 942 |
+| Militaires du rang |  | 61 | 40 |  | 61 | \+21 | 3 408 656 |
+| Volontaires |  |  | 0 |  | 0 | 0 |  |
+| Total | \+1 | 1 345 | 1 436 | \+1 | 1 276 | -161 | 72 935 834 |
+<!-- /tableau -->
+
+<!-- tableau id=p024-t383 pages=24 -->
+| Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A (personnels civils titulaires et non titulaires) | \+1 |  | -6 | \+1 | \+3 | -2 |
+| Catégorie B (personnels civils titulaires et non titulaires) | \+10 |  | 0 | \+9 | \+23 | -14 |
+| Catégorie C (personnels civils titulaires et non titulaires) | -11 |  | \+5 | -58 | -61 | \+3 |
+| Ouvriers de l'Etat | 0 |  | -7 | -6 | -5 | -1 |
+| Officiers |  |  | \+21 | -12 | -11 | -1 |
+| Sous-officiers |  |  | \+42 | -58 | -47 | -11 |
+| Militaires du rang |  |  | \+33 | -33 | -21 | -12 |
+| Volontaires |  |  | 0 | 0 | 0 | 0 |
+| Total | 0 |  | \+88 | -157 | -119 | -38 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -3829,20 +3834,23 @@ Aucune mesure de fongibilité asymétrique n'a été mise en place sur la gestio
 <!-- tableau id=p107-t148 pages=107 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  | Réalisation › 2013 | Réalisation › 2013 |  | LFI › 2014 |  | Transferts de gestion 2014 |  | Réalisation › 2014 | Réalisation › 2014 |  | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 1 |  |  | 2 |  | 3 |  | 4 |  |  | 5 |  | 5 - (3 + 4) |  |
-| Catégorie A |  |  |  |  |  | 1 |  | 4 |  |  |  |  | 1 | -3 | 88 456 |
-| Catégorie B |  |  |  |  |  | 0 |  | 2 |  |  |  |  | 3 | \+1 | 122 412 |
-| Catégorie C |  |  |  |  |  | 6 |  | 6 |  |  |  |  | 6 | 0 | 186 913 |
-| Contractuels |  |  |  |  |  | 15 |  | 12 |  |  |  |  | 10 | -2 | 413 806 |
-| Total |  |  |  |  |  | 22 |  | 24 |  |  |  |  | 20 | -4 | 811 587 |
-| Catégorie d’emplois |  |  | Mesures de transfert en LFI 6 |  |  | Mesures de périmètre en LFI 7 |  | Corrections techniques 8 |  | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) |  |  | dont EAP du schéma d’emplois 2013 sur 2014 (9) |  | dont impact du schéma d’emplois 2014 sur 2014 (10) |
-| Catégorie A |  |  |  |  |  |  |  |  |  |  | 0 |  |  | 0 | 0 |
-| Catégorie B |  |  |  |  |  |  |  |  |  |  | \+3 |  |  | \+3 | 0 |
-| Catégorie C |  |  |  |  |  |  |  |  |  |  | 0 |  |  | 0 | 0 |
-| Contractuels |  |  |  |  |  |  |  |  |  |  | -5 |  |  | -4 | -1 |
-| Total |  |  |  |  |  |  |  |  |  |  | -2 |  |  | -1 | -1 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A |  | 1 | 4 |  | 1 | -3 | 88 456 |
+| Catégorie B |  | 0 | 2 |  | 3 | \+1 | 122 412 |
+| Catégorie C |  | 6 | 6 |  | 6 | 0 | 186 913 |
+| Contractuels |  | 15 | 12 |  | 10 | -2 | 413 806 |
+| Total |  | 22 | 24 |  | 20 | -4 | 811 587 |
+<!-- /tableau -->
+
+<!-- tableau id=p107-t286 pages=107 -->
+| Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A |  |  |  | 0 | 0 | 0 |
+| Catégorie B |  |  |  | \+3 | \+3 | 0 |
+| Catégorie C |  |  |  | 0 | 0 | 0 |
+| Contractuels |  |  |  | -5 | -4 | -1 |
+| Total |  |  |  | -2 | -1 | -1 |
 <!-- /tableau -->
 
 Précisions méthodologiques

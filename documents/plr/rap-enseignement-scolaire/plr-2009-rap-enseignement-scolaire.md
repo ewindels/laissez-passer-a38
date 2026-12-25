@@ -11978,20 +11978,28 @@ ACTION n° 05 : Moyens communs à l’enseignement technique agricole, public et
 
 #### OBJECTIF n° 1 : Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle
 
+#### INDICATEUR 1.1 : Taux de réussite aux examens
+
 <!-- tableau id=p319-t247 pages=319 -->
-INDICATEUR 1.1 : Taux de réussite aux examens
+(du point de vue du citoyen)
 
-OBJECTIF n° 1 : Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle
-
-| (du point de vue du citoyen) | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BTSA | % | 70,2 | 74,2 | - |  | 72,8 | - |
 | Bac S Bac Techno | % | 86,1 | 79,6 | - |  | 79,2 | - |
 | Bac Pro BTA | % | 80,1 | 80,9 | - |  | 88,5 | - |
 | BEPA | % | 81,0 | 82,8 | - |  | 80,2 | - |
 | CAPA | % | 84,4 | 85,7 | - |  | 85,4 | - |
-| Moyenne pondérée % 79,8 INDICATEUR 1.2 : Taux d’insertion professionnelle |  |  | 80,8 | 80,8 | 80,8 | 81,2 | 81 |
-| (du point de vue du citoyen) | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| Moyenne pondérée | % | 79,8 | 80,8 | 80,8 | 80,8 | 81,2 | 81 |
+<!-- /tableau -->
+
+#### INDICATEUR 1.2 : Taux d’insertion professionnelle
+
+<!-- tableau id=p319-t411 pages=319 -->
+(du point de vue du citoyen)
+
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Insertion à 7 mois BTSA | % | - | - | - | 74,6 | 77,9 | - |
 | Insertion à 7 mois Bac Pro-BTA | % | - | - | - | 70,0 | 72,4 | - |
 | Insertion à 7 mois BEPA | % | - | - | - | - | 54,0 | - |

@@ -2339,30 +2339,31 @@ Un mouvement de fongibilité asymétrique a été effectué le 12 décembre 2013
 <!-- tableau id=p068-t370 pages=68 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 | Emplois (ETPT) | Réalisation › 2013 | Réalisation › 2013 | Réalisation |  | LFI › 2014 |  | Transferts de gestion 2014 | Transferts de gestion 2014 | Réalisation › 2014 | Réalisation | Écart à LFI › 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 1 |  |  | 2 |  |  | 3 |  | 4 |  | 5 |  | 5 - (3 + 4) |  |  |
-| Enseignants du 1er degré |  |  |  |  |  | 20 |  |  | 29 |  |  |  | 18 |  | -11 | 1 337 191 |
-| Enseignants du 2nd degré |  |  | -2 |  |  | 709 |  |  | 835 |  |  |  | 666 |  | -169 | 52 845 756 |
-| Enseignants stagiaires |  |  |  |  |  | 0 |  |  | 0 |  |  |  | 0 |  | 0 | 0 |
-| Enseignants chercheurs et assimilés |  |  | -3 |  |  | 2 572 |  |  | 3 048 |  | -1 |  | 2 511 |  | -536 | 235 742 123 |
-| Personnels d'accompagnement et de suivi des élèves et étudiants |  |  |  |  |  | 4 |  |  | 19 |  |  |  | 6 |  | -13 | 361 735 |
-| Personnels d'encadrement |  |  | -1 |  |  | 298 |  |  | 278 |  |  |  | 294 |  | \+16 | 28 682 835 |
-| Personnels administratif, technique et de service |  |  | -6 |  |  | 4 428 |  |  | 4 642 |  | -8 |  | 4 438 |  | -196 | 222 933 876 |
-| Personnels des bibliothèques et des musées |  |  |  |  |  | 495 |  |  | 526 |  |  |  | 490 |  | -36 | 28 603 378 |
-| Total |  |  | -12 |  |  | 8 526 |  |  | 9 377 |  | -9 |  | 8 423 |  | -945 | 570 506 894 |
-| Catégorie d’emplois |  |  | Mesures de transfert |  |  | Mesures de périmètre |  |  | Corrections techniques |  | Total schéma d’emplois |  | dont EAP du schéma d’emplois |  |  | dont impact du schéma d’emplois |
-|  |  |  | en LFI |  |  | en LFI |  |  |  |  |  |  | 2013 sur |  | 2014 | 2014 sur 2014 |
-|  |  |  |  | 6 |  |  | 7 |  |  | 8 | (5-4)-(2-1)-(6+7+8) |  |  | (9) |  | (10) |
-| Enseignants du 1er degré |  |  |  |  |  |  |  |  |  | -2 |  | 0 |  |  |  |  |
-| Enseignants du 2nd degré |  |  |  | -93 |  |  |  |  |  | \+36 |  | \+12 |  | \+11 |  | \+1 |
-| Enseignants stagiaires |  |  |  |  |  |  |  |  |  | 0 |  | 0 |  |  |  |  |
-| Enseignants chercheurs et assimilés |  |  |  | -845 |  |  |  |  |  | \+757 |  | \+25 |  | \+23 |  | \+2 |
-| Personnels d'accompagnement et de suivi des élèves et étudiants |  |  |  | -29 |  |  |  |  |  | \+31 |  | 0 |  |  |  |  |
-| Personnels d'encadrement |  |  |  | -99 |  |  |  |  |  | \+92 |  | \+2 |  |  |  | \+2 |
-| Personnels administratif, technique et de service Personnels des bibliothèques et des |  |  |  | -791 |  |  |  |  |  | \+802 |  | \+1 |  | \+2 |  | -1 |
-|  |  |  |  | -19 |  |  |  |  |  | \+13 |  | \+1 |  |  |  | \+1 |
-| musées Total |  |  |  | -1 876 |  |  |  |  |  | \+1 729 |  | \+41 |  | \+36 |  | \+5 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignants du 1er degré |  | 20 | 29 |  | 18 | -11 | 1 337 191 |
+| Enseignants du 2nd degré | -2 | 709 | 835 |  | 666 | -169 | 52 845 756 |
+| Enseignants stagiaires |  | 0 | 0 |  | 0 | 0 | 0 |
+| Enseignants chercheurs et assimilés | -3 | 2 572 | 3 048 | -1 | 2 511 | -536 | 235 742 123 |
+| Personnels d'accompagnement et de suivi des élèves et étudiants |  | 4 | 19 |  | 6 | -13 | 361 735 |
+| Personnels d'encadrement | -1 | 298 | 278 |  | 294 | \+16 | 28 682 835 |
+| Personnels administratif, technique et de service | -6 | 4 428 | 4 642 | -8 | 4 438 | -196 | 222 933 876 |
+| Personnels des bibliothèques et des musées |  | 495 | 526 |  | 490 | -36 | 28 603 378 |
+| Total | -12 | 8 526 | 9 377 | -9 | 8 423 | -945 | 570 506 894 |
+<!-- /tableau -->
+
+<!-- tableau id=p068-t620 pages=68 -->
+| Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Enseignants du 1er degré |  |  | -2 | 0 |  |  |
+| Enseignants du 2nd degré | -93 |  | \+36 | \+12 | \+11 | \+1 |
+| Enseignants stagiaires |  |  | 0 | 0 |  |  |
+| Enseignants chercheurs et assimilés | -845 |  | \+757 | \+25 | \+23 | \+2 |
+| Personnels d'accompagnement et de suivi des élèves et étudiants | -29 |  | \+31 | 0 |  |  |
+| Personnels d'encadrement | -99 |  | \+92 | \+2 |  | \+2 |
+| Personnels administratif, technique et de service | -791 |  | \+802 | \+1 | \+2 | -1 |
+| Personnels des bibliothèques et des musées | -19 |  | \+13 | \+1 |  | \+1 |
+| Total | -1 876 |  | \+1 729 | \+41 | \+36 | \+5 |
 <!-- /tableau -->
 
 <!-- p. 69 -->
@@ -19886,22 +19887,23 @@ Aucun mouvement de fongibilité asymétrique n’a été réalisé en 2014.
 <!-- tableau id=p545-t174 pages=545 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 | Réalisation | LFI › 2014 |  | Transferts de gestion 2014 |  | Réalisation › 2014 | Réalisation | Réalisation | 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses | Dépenses › Réalisation › 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 1 |  |  |  | 2 |  | 3 |  | 4 |  |  | 5 |  |  | 5 - (3 + 4) |  |  |
-| Catégorie A+ |  |  |  |  |  |  | 513 |  | 533 |  |  |  |  | 518 |  | -15 |  | 53 103 121 |
-| Catégorie A |  |  |  |  |  |  | 229 |  | 251 |  |  |  |  | 233 |  | -18 |  | 15 414 004 |
-| Catégorie B |  |  |  |  |  |  | 273 |  | 263 |  |  |  |  | 262 |  | -1 |  | 16 505 890 |
-| Catégorie C |  |  |  |  |  |  | 187 |  | 220 |  |  |  |  | 180 |  | -40 |  | 8 658 676 |
-| Total |  |  |  |  |  |  | 1 202 |  | 1 267 |  |  |  | 1 193 |  |  | -74 |  | 93 681 691 |
-| Catégorie d’emplois |  |  | Mesures de transfert |  |  |  | Mesures de périmètre |  | Corrections techniques |  | Total schéma d’emplois |  |  | dont EAP du schéma d’emplois |  |  | dont impact du schéma d’emplois |  |
-|  |  |  | en LFI |  |  |  | en LFI |  |  |  |  |  |  | 2013 sur 2014 |  |  | 2014 sur 2014 |  |
-|  |  |  |  | 6 |  |  |  | 7 |  | 8 | (5-4)-(2-1)-(6+7+8) |  |  |  |  | (9) |  | (10) |
-| Catégorie A+ |  |  |  |  |  |  |  |  |  | -3 |  | \+8 |  |  |  | 0 |  | \+8 |
-| Catégorie A |  |  |  |  |  |  |  |  |  | \+6 |  | -2 |  |  |  | \+7 |  | -9 |
-| Catégorie B |  |  |  |  |  |  |  |  |  | -2 |  | -9 |  |  |  | -5 |  | -4 |
-| Catégorie C |  |  |  |  |  |  |  |  |  | 0 |  | -7 |  |  |  | -3 |  | -4 |
-| Total |  |  |  |  |  |  |  |  |  | \+1 |  | -10 |  |  |  | -1 |  | -9 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ |  | 513 | 533 |  | 518 | -15 | 53 103 121 |
+| Catégorie A |  | 229 | 251 |  | 233 | -18 | 15 414 004 |
+| Catégorie B |  | 273 | 263 |  | 262 | -1 | 16 505 890 |
+| Catégorie C |  | 187 | 220 |  | 180 | -40 | 8 658 676 |
+| Total |  | 1 202 | 1 267 |  | 1 193 | -74 | 93 681 691 |
+<!-- /tableau -->
+
+<!-- tableau id=p545-t312 pages=545 -->
+| Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ |  |  | -3 | \+8 | 0 | \+8 |
+| Catégorie A |  |  | \+6 | -2 | \+7 | -9 |
+| Catégorie B |  |  | -2 | -9 | -5 | -4 |
+| Catégorie C |  |  | 0 | -7 | -3 | -4 |
+| Total |  |  | \+1 | -10 | -1 | -9 |
 <!-- /tableau -->
 
 Précisions méthodologiques

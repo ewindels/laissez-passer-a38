@@ -3872,7 +3872,7 @@ Outre ces mouvements, le tableau ci-dessus retrace diverses opérations de bloca
 
 #### DÉPENSES DE PERSONNEL
 
-<!-- tableau id=p104-t631 pages=104 -->
+<!-- tableau id=p104-t631 pages=104-105 -->
 DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
@@ -3883,29 +3883,24 @@ DÉPENSES DE PERSONNEL
 | Enseignants chercheurs et assimilés | \+2 |  |  |  |  |  |  |
 | Personnels d'accompagnement et de suivi des élèves et étudiants |  | 10 035 | 10 253 |  | 10 236 | -17 | 626 018 204 |
 | Personnels d'encadrement | \+2 | 16 295 | 16 479 | \+2 | 16 362 | -119 | 1 667 166 167 |
+| Personnels administratif, technique et de service | \+2 | 30 737 | 30 399 | \+7 | 30 896 | \+490 | 1 582 725 338 |
+| Total | \+10 | 438 699 | 450 149 | \+8 | 441 782 | -8 375 | 30 407 125 623 |
 <!-- /tableau -->
 
 <!-- p. 105 -->
 <!-- entete-page: PLR 2014 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 105 -->
 
-<!-- tableau id=p105-t117 pages=105 -->
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  | Réalisation › 2013 | Réalisation › 2013 |  | LFI › 2014 |  | Transferts Réalisation › de gestion 2014 2014 | Transferts Réalisation › de gestion 2014 2014 | Transferts Réalisation |  | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 1 |  | 2 |  |  | 3 |  | 4 |  | 5 |  | 5 - (3 + 4) |  |
-| Personnels administratif, technique et de service |  |  | \+2 |  | 30 737 |  | 30 | 399 |  | \+7 | 30 896 |  | \+490 | 1 582 725 338 |
-| Total |  |  | \+10 |  | 438 699 |  | 450 | 149 |  | \+8 | 441 782 |  | -8 375 | 30 407 125 623 |
-| Catégorie d’emplois |  |  | Mesures de |  | Mesures de |  |  | Corrections |  | Total schéma |  | dont EAP du |  | dont impact du |
-|  |  |  | transfert |  | périmètre |  |  | techniques |  | d’emplois |  | schéma d’emplois |  | schéma d’emplois |
-|  |  |  | en LFI |  | en LFI |  |  |  |  |  |  | 2013 sur 2014 |  | 2014 sur 2014 |
-|  |  |  |  | 6 |  | 7 |  |  | 8 | (5-4)-(2-1)-(6+7+8) |  |  | (9) | (10) |
-| Enseignants du 1er degré |  |  |  |  |  |  |  |  |  | \+204 |  |  | \+195 | \+9 |
-| Enseignants du 2nd degré |  |  |  |  |  |  |  |  | -2 | -1 431 |  |  | -871 | -560 |
-| Enseignants stagiaires |  |  |  |  |  |  |  |  |  | \+3 890 |  |  | \+2 249 | \+1 641 |
-| Enseignants chercheurs et assimilés |  |  |  |  |  |  |  |  | \+2 | 0 |  |  |  |  |
-| Personnels d'accompagnement suivi des élèves et étudiants |  | et de |  |  |  |  |  |  |  | \+201 |  |  | \+199 | \+2 |
-| Personnels d'encadrement |  |  |  | -1 |  |  |  |  |  | \+68 |  |  | \+49 | \+19 |
-| Personnels administratif, technique et de service Total |  |  |  | -27 |  |  |  |  |  | \+181 |  |  | \+127 | \+54 |
-|  |  |  |  | -28 |  |  |  |  | 0 | \+3 113 |  |  | \+1 948 | \+1 165 |
+<!-- tableau id=p105-t224 pages=105 -->
+| Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Enseignants du 1er degré |  |  |  | \+204 | \+195 | \+9 |
+| Enseignants du 2nd degré |  |  | -2 | -1 431 | -871 | -560 |
+| Enseignants stagiaires |  |  |  | \+3 890 | \+2 249 | \+1 641 |
+| Enseignants chercheurs et assimilés |  |  | \+2 | 0 |  |  |
+| Personnels d'accompagnement et de suivi des élèves et étudiants |  |  |  | \+201 | \+199 | \+2 |
+| Personnels d'encadrement | -1 |  |  | \+68 | \+49 | \+19 |
+| Personnels administratif, technique et de service | -27 |  |  | \+181 | \+127 | \+54 |
+| Total | -28 |  | 0 | \+3 113 | \+1 948 | \+1 165 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -14000,24 +13995,25 @@ La mise en réserve initiale opérée sur les crédits ouverts en LFI en hors ti
 <!-- tableau id=p355-t148 pages=355 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  | Réalisation › 2013 | Réalisation › 2013 | LFI › 2014 |  | Transferts de gestion 2014 |  | Réalisation › 2014 | Réalisation | Réalisation | 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 1 |  | 2 |  | 3 |  | 4 |  |  | 5 |  |  | 5 - (3 + 4) |  |
-| A administratifs |  |  |  |  | 610 |  | 607 |  | \+1 |  |  | 622 |  | \+14 | 59 584 338 |
-| A techniques |  |  |  |  | 505 |  | 489 |  |  |  |  | 505 |  | \+16 | 32 840 038 |
-| B et C administratifs |  |  |  |  | 1 036 |  | 1 054 |  |  |  | 1 055 |  |  | \+1 | 46 253 401 |
-| B et C techniques |  |  |  |  | 445 |  | 383 |  |  |  |  | 433 |  | \+50 | 21 900 099 |
-| Enseignants |  |  | \+1 |  | 12 080 |  | 12 286 |  |  |  | 12 331 |  |  | \+45 | 690 048 846 |
-| Total |  |  | \+1 |  | 14 676 |  | 14 819 |  | \+1 |  | 14 946 |  |  | \+126 | 850 626 722 |
-| Catégorie d’emplois |  |  | Mesures de transfert |  | Mesures de périmètre |  | Corrections techniques |  | Total schéma d’emplois |  |  | dont EAP du schéma d’emplois |  |  | dont impact du schéma d’emplois |
-|  |  |  | en LFI |  | en LFI |  |  |  |  |  |  | 2013 sur 2014 |  |  | 2014 sur 2014 |
-|  |  |  |  | 6 |  | 7 |  | 8 | (5-4)-(2-1)-(6+7+8) |  |  |  |  | (9) | (10) |
-| A administratifs |  |  |  |  |  |  |  | \+36 |  | -25 |  |  |  | -11 | -14 |
-| A techniques |  |  |  |  |  |  |  | -5 |  | \+5 |  |  |  | \+4 | \+1 |
-| B et C administratifs |  |  |  |  |  |  |  | \+9 |  | \+10 |  |  |  | -5 | \+15 |
-| B et C techniques |  |  |  |  |  |  |  | -11 |  | -1 |  |  |  | -3 | \+2 |
-| Enseignants |  |  |  |  |  |  |  | -10 |  | \+262 |  |  |  | \+175 | \+87 |
-| Total |  |  |  |  |  |  |  | \+19 |  | \+251 |  |  |  | \+160 | \+91 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| A administratifs |  | 610 | 607 | \+1 | 622 | \+14 | 59 584 338 |
+| A techniques |  | 505 | 489 |  | 505 | \+16 | 32 840 038 |
+| B et C administratifs |  | 1 036 | 1 054 |  | 1 055 | \+1 | 46 253 401 |
+| B et C techniques |  | 445 | 383 |  | 433 | \+50 | 21 900 099 |
+| Enseignants | \+1 | 12 080 | 12 286 |  | 12 331 | \+45 | 690 048 846 |
+| Total | \+1 | 14 676 | 14 819 | \+1 | 14 946 | \+126 | 850 626 722 |
+<!-- /tableau -->
+
+<!-- tableau id=p355-t299 pages=355 -->
+| Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| A administratifs |  |  | \+36 | -25 | -11 | -14 |
+| A techniques |  |  | -5 | \+5 | \+4 | \+1 |
+| B et C administratifs |  |  | \+9 | \+10 | -5 | \+15 |
+| B et C techniques |  |  | -11 | -1 | -3 | \+2 |
+| Enseignants |  |  | -10 | \+262 | \+175 | \+87 |
+| Total |  |  | \+19 | \+251 | \+160 | \+91 |
 <!-- /tableau -->
 
 Précisions méthodologiques

@@ -10033,25 +10033,25 @@ Titre 2 : La réserve de précaution a été modifiée par le dégel de 503 938 
 <!-- tableau id=p246-t264 pages=246 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 | Réalisation |  | LFI › 2014 |  | Transferts de gestion 2014 |  |  |  | Réalisation › 2014 | Réalisation | Écart à LFI › 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 1 |  |  |  | 2 |  |  | 3 |  | 4 |  |  |  | 5 |  | 5 | - (3 + 4) |  |
-| Magistrats de l'ordre judiciaire |  |  |  |  |  |  | 195 |  |  | 197 |  |  |  |  |  | 200 |  | \+3 | 23 785 236 |
-| Personnels d'encadrement |  |  |  |  |  |  | 495 |  |  | 762 |  |  |  |  |  | 742 |  | -20 | 58 989 079 |
-| B métiers du greffe, de l'insertion et de l'éducatif |  |  |  |  |  |  | 83 |  |  | 82 |  |  |  |  |  | 83 |  | \+1 | 4 592 209 |
-| B administratifs et techniques |  |  |  |  |  |  | 504 |  |  | 267 |  |  |  |  |  | 224 |  | -43 | 13 669 867 |
-| C administratifs et techniques |  |  |  |  |  |  | 553 |  |  | 662 |  |  |  |  |  | 623 |  | -39 | 25 251 186 |
-| Total |  |  |  |  |  |  | 1 830 |  |  | 1 970 |  |  |  |  |  | 1 872 |  | -98 | 126 287 577 |
-| Catégorie d’emplois |  |  | Mesures de |  |  |  | Mesures de |  |  | Corrections |  |  | Total schéma |  |  | dont EAP du |  |  | dont impact du |
-|  |  |  | transfert |  |  |  | périmètre |  |  | techniques |  |  | d’emplois |  |  | schéma d’emplois |  |  | schéma d’emplois |
-|  |  |  | en LFI |  |  |  | en LFI |  |  |  |  |  |  |  |  | 2013 sur |  | 2014 | 2014 sur 2014 |
-|  |  |  |  | 6 |  |  |  | 7 |  |  | 8 | (5-4)-(2-1)-(6+7+8) |  |  |  |  | (9) |  | (10) |
-| Magistrats de l'ordre judiciaire |  |  |  |  |  |  |  |  |  |  | -1 |  |  | \+6 |  |  | 0 |  | \+6 |
-| Personnels d'encadrement |  |  |  | \+1 |  |  |  |  |  |  | \+245 |  |  | \+1 |  |  | 0 |  | \+1 |
-| B métiers du greffe, de l'insertion et de l'éducatif B administratifs et techniques |  |  |  |  |  |  |  |  |  |  | \+3 |  |  | -3 |  |  | 0 |  | -3 |
-|  |  |  |  | \+6 |  |  |  |  |  |  | -273 |  |  | -13 |  |  | 0 |  | -13 |
-| C administratifs et techniques |  |  | \+18 |  |  |  |  |  |  |  | \+49 |  |  | \+3 |  |  | 0 |  | \+3 |
-| Total |  |  | \+25 |  |  |  |  |  |  |  | \+23 |  |  | -6 |  |  | 0 |  | -6 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Magistrats de l'ordre judiciaire |  | 195 | 197 |  | 200 | \+3 | 23 785 236 |
+| Personnels d'encadrement |  | 495 | 762 |  | 742 | -20 | 58 989 079 |
+| B métiers du greffe, de l'insertion et de l'éducatif |  | 83 | 82 |  | 83 | \+1 | 4 592 209 |
+| B administratifs et techniques |  | 504 | 267 |  | 224 | -43 | 13 669 867 |
+| C administratifs et techniques |  | 553 | 662 |  | 623 | -39 | 25 251 186 |
+| Total |  | 1 830 | 1 970 |  | 1 872 | -98 | 126 287 577 |
+<!-- /tableau -->
+
+<!-- tableau id=p246-t452 pages=246 -->
+| Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Magistrats de l'ordre judiciaire |  |  | -1 | \+6 | 0 | \+6 |
+| Personnels d'encadrement | \+1 |  | \+245 | \+1 | 0 | \+1 |
+| B métiers du greffe, de l'insertion et de l'éducatif |  |  | \+3 | -3 | 0 | -3 |
+| B administratifs et techniques | \+6 |  | -273 | -13 | 0 | -13 |
+| C administratifs et techniques | \+18 |  | \+49 | \+3 | 0 | \+3 |
+| Total | \+25 |  | \+23 | -6 | 0 | -6 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -11941,25 +11941,25 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 <!-- tableau id=p296-t148 pages=296 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 |  |  | LFI › 2014 |  | Transferts de gestion 2014 |  |  |  | Réalisation › 2014 | Réalisation › 2014 |  | Écart à LFI › 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 1 |  |  |  | 2 |  |  | 3 |  | 4 |  |  |  |  | 5 |  | 5 | - (3 + 4) |  |
-| Magistrats de l'ordre judiciaire |  |  |  |  |  |  | 3 |  |  | 3 |  |  |  |  |  |  | 3 |  | 0 | 143 260 |
-| Personnels d'encadrement |  |  |  |  |  |  | 2 |  |  | 2 |  |  |  |  |  |  | 2 |  | 0 | 106 967 |
-| B métiers du greffe, de l'insertion et de l'éducatif |  |  |  |  |  |  | 5 |  |  | 6 |  |  |  |  |  |  | 6 |  | 0 | 351 464 |
-| B administratifs et techniques |  |  |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  |  | 1 |  | 0 | 65 899 |
-| C administratifs et techniques |  |  |  |  |  |  | 8 |  |  | 10 |  |  |  |  |  |  | 6 |  | -4 | 458 431 |
-| Total |  |  |  |  |  |  | 19 |  |  | 22 |  |  |  |  |  |  | 18 |  | -4 | 1 126 021 |
-| Catégorie d’emplois |  |  | Mesures de |  |  |  | Mesures de |  |  | Corrections |  |  | Total schéma |  |  |  | dont EAP du |  |  | dont impact du |
-|  |  |  | transfert |  |  |  | périmètre |  |  | techniques |  |  | d’emplois |  |  |  | schéma d’emplois |  |  | schéma d’emplois |
-|  |  |  | en LFI |  |  |  | en LFI |  |  |  |  |  |  |  |  |  | 2013 sur |  | 2014 | 2014 sur 2014 |
-|  |  |  |  | 6 |  |  |  | 7 |  |  | 8 | (5-4)-(2-1)-(6+7+8) |  |  |  |  |  | (9) |  | (10) |
-| Magistrats de l'ordre judiciaire |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  |  |  |  |  |  |
-| Personnels d'encadrement |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  |  |  |  |  |  |
-| B métiers du greffe, de l'insertion et de l'éducatif B administratifs et techniques |  |  |  |  |  |  |  |  |  |  |  |  |  | \+1 |  |  |  |  |  | \+1 |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  |  |  |  |  |  |
-| C administratifs et techniques |  |  |  |  |  |  |  |  |  |  |  |  |  | -2 |  |  |  | -2 |  |  |
-| Total |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |  | -2 |  | \+1 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Magistrats de l'ordre judiciaire |  | 3 | 3 |  | 3 | 0 | 143 260 |
+| Personnels d'encadrement |  | 2 | 2 |  | 2 | 0 | 106 967 |
+| B métiers du greffe, de l'insertion et de l'éducatif |  | 5 | 6 |  | 6 | 0 | 351 464 |
+| B administratifs et techniques |  | 1 | 1 |  | 1 | 0 | 65 899 |
+| C administratifs et techniques |  | 8 | 10 |  | 6 | -4 | 458 431 |
+| Total |  | 19 | 22 |  | 18 | -4 | 1 126 021 |
+<!-- /tableau -->
+
+<!-- tableau id=p296-t336 pages=296 -->
+| Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Magistrats de l'ordre judiciaire |  |  |  | 0 |  |  |
+| Personnels d'encadrement |  |  |  | 0 |  |  |
+| B métiers du greffe, de l'insertion et de l'éducatif |  |  |  | \+1 |  | \+1 |
+| B administratifs et techniques |  |  |  | 0 |  |  |
+| C administratifs et techniques |  |  |  | -2 | -2 |  |
+| Total |  |  |  | -1 | -2 | \+1 |
 <!-- /tableau -->
 
 Précisions méthodologiques
