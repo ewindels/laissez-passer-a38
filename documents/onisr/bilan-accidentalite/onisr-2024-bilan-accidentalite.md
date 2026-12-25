@@ -1468,30 +1468,32 @@ Les données enregistrées dans les BAAC sous-esti-ment le nombre de blessés ca
 Au niveau national, 66 % des blessés MAIS3+ se-raient des usagers vulnérables (piétons, cyclistes, usagers d’EDPm et 2RM). En 2024, les usagers de 2RM qui ne représentent que 1,3 % temps total de déplacement tous modes confondus3, comptent 5 100 blessés graves, soit 300 de plus que les automobi-listes, qui cumulent pourtant 69,7 % du temps total de déplacement (VU compris). Depuis 2018, le nombre de cyclistes blessés graves dépasse celui des pié-tons. En 2024, 2 600 cyclistes sont blessés graves, contre 2 000 piétons, bien qu’ils ne représentent que 2,3 % et 18,1 % du temps total de déplacement.
 
 <!-- tableau id=p018-t498 pages=18 -->
-| Estimation du nombre de blessés en France métropolitaine en 2024 | Estimation du nombre de blessés en France métropolitaine en 2024 | Estimation du nombre de blessés en France métropolitaine en 2024 | Estimation du nombre de blessés en France métropolitaine en 2024 › MAIS 3+ | Estimation du nombre de blessés en France métropolitaine en 2024 › MAIS 1-2 | Estimation du nombre de blessés en France métropolitaine en 2024 › % MAIS 3+ / Total MAIS | tons. n contre 2 |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | Marche | Avec tiers | 1 977 | 14 786 | 11,8% 2,3 % et |  |
-| › | Vélo | Avec tiers | 945 | 10 662 | 8,1% |  |
-| › r ge |  | Sans tiers | 1 632 | 27 261 | 5,6% Chez les |  |
-| › | EDPm | Avec tiers | 319 | 5 825 | 5,2% | (72%) et |
-| › sa |  | Sans tiers | 513 | 14 409 | 3,4% ’ |  |
-| ›› 'u e d | 2RM | Avec tiers | 2 888 | 19 349 | 13,0% | dacciden |
-|  |  | Sans tiers | 2 183 | 27 133 | 7,4% % des tué |  |
-| › yp | Voiture | Avec tiers | 2 555 | 59 734 | 4,1% | d’EDPm |
-| › T |  | Sans tiers | 2 263 | 33 328 | , 6,4% |  |
-| › | Autre | Avec tiers | 278 | 4 139 | 6,3% | blessés g |
-|  |  | Sans tiers | 371 | 3 061 | 10,8% cette prop |  |
-|  |  | 0-13 | 726 | 13 546 | 5,1% | légers et |
-|  |  | 14-17 | 1 585 | 22 252 | 6,6% ’ |  |
-|  |  | 18-24 | 2 790 | 50 461 | 5,2% | tués. À li |
-|  |  | 25-34 | 2 443 | 43 087 | 5,4% sans tiers |  |
-| › Âge |  | 35-44 | 1 908 | 29 640 | 6,0% | chezles |
-|  |  | 45-54 | 1 956 | 25 156 | 7,2% |  |
-|  |  | 55-64 | 1 781 | 17 865 | 9,1% | Lapropor |
-|  |  | 65-74 | 1 416 | 9 960 | 12,4% |  |
-|  |  | 75 + | 1 318 | 7 721 | 14,6% | blessés e |
-| › S exe |  | Femmes | 3 964 | 79 163 | 4,8% qué dans |  |
-|  |  | Hommes | 11 960 | 140 524 | 7,8% | l’inverse |
+Estimation du nombre de blessés en France métropolitaine en 2024
+
+|  |  |  | MAIS 3+ | MAIS 1-2 | % MAIS 3+ / Total MAIS |
+| --- | --- | --- | --- | --- | --- |
+| Type d’usager | Marche | Avec tiers | 1 977 | 14 786 | 11,8% |
+| › | Vélo | Avec tiers | 945 | 10 662 | 8,1% |
+| ›› |  | Sans tiers | 1 632 | 27 261 | 5,6% |
+| › | EDPm | Avec tiers | 319 | 5 825 | 5,2% |
+| ›› |  | Sans tiers | 513 | 14 409 | 3,4% |
+| › | 2RM | Avec tiers | 2 888 | 19 349 | 13,0% |
+| ›› |  | Sans tiers | 2 183 | 27 133 | 7,4% |
+| › | Voiture | Avec tiers | 2 555 | 59 734 | 4,1% |
+| ›› |  | Sans tiers | 2 263 | 33 328 | 6,4% |
+| › | Autre | Avec tiers | 278 | 4 139 | 6,3% |
+| ›› |  | Sans tiers | 371 | 3 061 | 10,8% |
+| Âge |  | 0-13 | 726 | 13 546 | 5,1% |
+| › |  | 14-17 | 1 585 | 22 252 | 6,6% |
+| › |  | 18-24 | 2 790 | 50 461 | 5,2% |
+| › |  | 25-34 | 2 443 | 43 087 | 5,4% |
+| › |  | 35-44 | 1 908 | 29 640 | 6,0% |
+| › |  | 45-54 | 1 956 | 25 156 | 7,2% |
+| › |  | 55-64 | 1 781 | 17 865 | 9,1% |
+| › |  | 65-74 | 1 416 | 9 960 | 12,4% |
+| › |  | 75 + | 1 318 | 7 721 | 14,6% |
+| Sexe |  | Femmes | 3 964 | 79 163 | 4,8% |
+| › |  | Hommes | 11 960 | 140 524 | 7,8% |
 <!-- /tableau -->
 
 Chez les cyclistes, la majorité des blessés légers (72 %) et des blessés graves (63 %) sont victimes d’accidents sans tiers impliqué, contre uniquement 37 % des tués. La tendance est similaire pour les usagers d’EDPm, avec 71 % des blessés légers et 62 % des blessés graves, contre 40 % des tués. Pour les 2RM, cette proportion est moins marquée : 58 % des blessés légers et 43 % des blessés graves, contre 38 % des tués. À l’inverse, chez les automobilistes, les accidents sans tiers sont plus fréquents chez les tués (52 %) que chez les blessés légers (36 %) ou graves (47 %).
@@ -2076,17 +2078,23 @@ En ce qui concerne la population des seniors (65 ans et plus), la situation en F
 #### Analyse comparative (UE27)
 
 <!-- tableau id=p025-t073 pages=25 -->
-| De ui | De ui | De ui | De ui | De ui | De ui | De ui | De ui |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Population (millions hab ; au 01/01/2022) | 83,1 | 48,1 | 66,0 | 59,0 | 17,8 | 447,7 | p dans l |
-| Superficie (milliers de km ²) | 353,3 | 502,7 | 551,7* | 297,8 | 34,1 | 4 470,6 | nombr |
-| Réseau autoroutier (km ; données 2021) | 13 155 | 15 860 | 11 664 | 6 978 | 2 790 | 74 862 | (indica |
-| Réseau routier total (milliers de km ; données 2021) | 229,6 | 667,0 | 1 101,8 | 236,4 | 141,8 | 4 475,0 | contre 33 e |
-| Circulation (milliards véh-km ; données 2021) | 822,9 | 318,7 | 718,4 | 580,4 | 115,8 | 3 869,3 | p Allema |
-| Motorisation (VL/1000 hab ; données 2021) | 583,2 | 554,3 | 571,9 | 674,6 | 501,8 | 560,2 | Pays- |
-| Parc VL (millions véh. ; données 2021) | 48,5 | 26,3 | 38,8 | 39,8 | 8,8 | 250,2 | La Fra |
-| Parc 2RM (millions véh. ; données 2021) | 4,8 | 5,7 | 3,8** | 10,1 | 1,9 | 37,2 | renden |
-| VMA autoroute lAllem Source : Commission européenne, EU Transports in Figures - Statis- | 130 conseillé | 120 | 110-130 | 110-130 | 100-130 | / | équiva ’ |
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Population (millions hab ; au 01/01/2022) | 83,1 | 48,1 | 66,0 | 59,0 | 17,8 | 447,7 |
+| Superficie (milliers de km ²) | 353,3 | 502,7 | 551,7* | 297,8 | 34,1 | 4 470,6 |
+| Réseau autoroutier (km ; données 2021) | 13 155 | 15 860 | 11 664 | 6 978 | 2 790 | 74 862 |
+| Réseau routier total (milliers de km ; données 2021) | 229,6 | 667,0 | 1 101,8 | 236,4 | 141,8 | 4 475,0 |
+| Circulation (milliards véh-km ; données 2021) | 822,9 | 318,7 | 718,4 | 580,4 | 115,8 | 3 869,3 |
+| Motorisation (VL/1000 hab ; données 2021) | 583,2 | 554,3 | 571,9 | 674,6 | 501,8 | 560,2 |
+| Parc VL (millions véh. ; données 2021) | 48,5 | 26,3 | 38,8 | 39,8 | 8,8 | 250,2 |
+| Parc 2RM (millions véh. ; données 2021) | 4,8 | 5,7 | 3,8** | 10,1 | 1,9 | 37,2 |
+| VMA autoroute | 130 conseillé | 120 | 110-130 | 110-130 | 100-130 | / |
+
+Source : Commission européenne, EU Transports in Figures - Statistical pocketbook 2024, 2024. France : données France métropolitaine
+
+*Données IGN
+
+**Estimation ONISR
 <!-- /tableau -->
 
 Depuis 2000, la mortalité routière en France se situe dans la moyenne européenne. En 2024 cependant, le nombre de tués par million d’habitants en France (indicateur retenu pour les comparaisons) est de 48 contre 45 pour l’UE 27. La même année, on compte 33 personnes tuées par million d’habitants en Allemagne, 36 en Espagne, 51 en Italie et 38 aux
@@ -2094,20 +2102,22 @@ Depuis 2000, la mortalité routière en France se situe dans la moyenne europée
 La France présente des spécificités territoriales qui rendent les comparaisons difficiles. Sa population est équivalente à celle de l’Italie, et inférieure à celle de l’Allemagne. Pourtant la superficie de la France et la longueur du réseau routier français sont beaucoup plus importantes : entretenir et améliorer un tel réseau rou-tier représente un coût conséquent pour le contri-buable français et limite la part de réseau qu’il est pos-sible de passer à haut niveau de service. Le volume de trafic global en France est moindre qu’en Allemagne mais supérieur à celui de l’Italie ou de l’Espagne. Mais de par sa taille, le réseau routier français est mieux à-même de l’absorber. La circulation est moins dense, ce qui favorise des vitesses pratiquées plus élevées. En Allemagne, malgré des vitesses maximales autorisées supérieures à celles de la France sur routes hors ag-glomération, les vitesses y sont souvent assez con-traintes dans les faits par la congestion et la densité de circulation. Presque 60 % de la mortalité intervient en France sur les routes hors agglomération, un taux similaire à celui de l’Allemagne mais supérieur à ceux des autres pays cités (Espagne, Italie et Pays-Bas). En 2023, les autoroutes comptent pour 8,5 % de la morta-lité routière en France, ce qui est similaire à la moyenne UE, mais inférieur à ce qui est observé en Allemagne (10,8 %) ou en Espagne (19,1 %). L’Italie présente la mortalité la plus importante rapportée au linéaire : 32 tués pour 1 000 km d’autoroute, contre 23 en France et 22 en moyenne des pays de l’UE.
 
 <!-- tableau id=p025-t306 pages=25 -->
-tical pocketbook 2024, 2024. France : données France métropolitaine *Données IGN **Estimation ONISR Mortalité par million d’habitants
+Mortalité par million d’habitants
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| En 2000 | 91 | 142 | 133 | 117 68 | 113 |
-| En 2010 | 45 | 53 | 64 | 70 39 | 68 |
-| En 2015 | 43 | 36 | 54 | 56 31 | 52 |
-| En 2019 | 37 | 36 | 50 | 55 34 | 51 |
-| En 2023 | 34 | 37 | 48 | 52 38 | 46 |
-| Estimation 2024 | 33 | 36 | 48 | 51 38 | 45 |
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| En 2000 | 91 | 142 | 133 | 117 | 68 | 113 |
+| En 2010 | 45 | 53 | 64 | 70 | 39 | 68 |
+| En 2015 | 43 | 36 | 54 | 56 | 31 | 52 |
+| En 2019 | 37 | 36 | 50 | 55 | 34 | 51 |
+| En 2023 | 34 | 37 | 48 | 52 | 38 | 46 |
+| Estimation 2024 | 33 | 36 | 48 | 51 | 38 | 45 |
+
+Source : ETSC, 19th Annual Road Safety Performance Index (PIN) Report, juin 2025.
 <!-- /tableau -->
 
 <!-- tableau id=p025-t396 pages=25 -->
-Source : ETSC, 19th Annual Road Safety Performance Index (PIN) Report, juin 2025. Mortalité routière par âge
+Mortalité routière par âge
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2123,13 +2133,15 @@ Source : ETSC, 19th Annual Road Safety Performance Index (PIN) Report, juin 2025
 | Tués ≥ 65 ans | 1 071 | 464 | 887 | 1 041 | 266 | 6 091 |
 | Tués ≥ 65 ans / Total | 37,7% | 25,7% | 28,0% | 34,3% | 43,8% | 29,9% |
 | Population ≥ 65 ans / Total | 22,2% | 20,1% | 21,1% | 24,0% | 20,2% | 21,3% |
-<!-- /tableau -->
 
-Source : CARE database, données 2023. Mortalité routière par réseau
+Source : CARE database, données 2023.
+<!-- /tableau -->
 
 En 2023, la part des usagers de deux-roues motori-sés dans la mortalité en France (22 %) est supérieure à la moyenne de l’UE (19 %). Elle est certes inférieure à celle de l’Italie (26 %) ou de l’Espagne (27 %), mais le parc 2RM français est nettement moindre (estimé en 2022 à 3,8 millions de véhicules en France contre 5,7 millions en Espagne et 10,1 millions en Italie).
 
 <!-- tableau id=p025-t586 pages=25 -->
+Mortalité routière par réseau
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Routes hors agglo | 1 635 | 943 | 1 877 | 1 471 | 261 | 10 543 |
@@ -2138,31 +2150,33 @@ En 2023, la part des usagers de deux-roues motori-sés dans la mortalité en Fra
 | Routes en agglo / total | 31,8% | 28,7% | 32,2% | 43,7% | 47,4% | 38,0% |
 | Autoroutes | 302 | 345 | 269 | 239 | 59 | 1 700 |
 | Tués autoroutes / total | 10,6% | 19,1% | 8,5% | 7,9% | 9,7% | 8,3% |
+
+Source : CARE database, données 2023.
 <!-- /tableau -->
 
 Le nombre de tués à vélo en France est en nette aug-mentation depuis plusieurs années. En 2024, il est 2,5 fois supérieur au nombre de cyclistes tués en Es-pagne, mais 2 fois inférieur à celui de l’Allemagne. En France, les cyclistes représentent 7 % de la mortalité routière, ce qui est nettement inférieur aux taux alle-mands (16 %) et surtout néerlandais (34 %).
 
 <!-- tableau id=p025-t668 pages=25 -->
-Source : CARE database, données 2023. Mortalité routière par catégorie d’usagers
+Mortalité routière par catégorie d’usagers
 
-| , pagne Franc Automobilistes 1 192 703 1 512 1 332 200 8 831 | , pagne Franc Automobilistes 1 192 703 1 512 1 332 200 8 831 | , pagne Franc Automobilistes 1 192 703 1 512 1 332 200 8 831 | , pagne Franc Automobilistes 1 192 703 1 512 1 332 200 8 831 | , pagne Franc Automobilistes 1 192 703 1 512 1 332 200 8 831 | , pagne Franc Automobilistes 1 192 703 1 512 1 332 200 8 831 | , pagne Franc Automobilistes 1 192 703 1 512 1 332 200 8 831 | , pagne Franc Automobilistes 1 192 703 1 512 1 332 200 8 831 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Automobilistes |  |  |  |  |  |  |  |
-| Tués automobilistes / Total | 42% | 39% | 48% | 44% | 33% | 43% | routièr |
-| 2RM | 550 | 485 | 706 | 802 | 79 | 3 960 mands |  |
-| Tués 2RM / Ttotal | 19% | 27% | 22% | 26% | 13% | 19% |  |
-| Cyclistes | 446 | 90 | 221 | 212 | 208 | 1 904 En Fra |  |
-| Tués cyclistes / Total | 16% | 5% | 7% | 7% | 34% | 9% | usage |
-| Piétons | 442 | 90 | 439 | 485 | 73 | 3 626 |  |
-| Tués piétons / Total | 16% | 5% | 14% | 16% | 12% | 18% | La mo |
-| Total 2022 | 2 839 | 1 806 | 3 167 | 3 039 | 608 |  |  |
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Automobilistes | 1 192 | 703 | 1 512 | 1 332 | 200 | 8 831 |
+| Tués automobilistes / Total | 42% | 39% | 48% | 44% | 33% | 43% |
+| 2RM | 550 | 485 | 706 | 802 | 79 | 3 960 |
+| Tués 2RM / Ttotal | 19% | 27% | 22% | 26% | 13% | 19% |
+| Cyclistes | 446 | 90 | 221 | 212 | 208 | 1 904 |
+| Tués cyclistes / Total | 16% | 5% | 7% | 7% | 34% | 9% |
+| Piétons | 442 | 90 | 439 | 485 | 73 | 3 626 |
+| Tués piétons / Total | 16% | 5% | 14% | 16% | 12% | 18% |
+| Total 2022 | 2 839 | 1 806 | 3 167 | 3 039 | 608 | 20 389 |
+
+Source : CARE database, données 2023.
 <!-- /tableau -->
 
 ###### En France, les enjeux concernent les 18-24 ans, les usagers de 2RM et les routes hors agglomération.
 
 La mortalité des 65 ans et plus augmente en France comme dans l’ensemble des pays observés et s’inscrit comme une tendance forte, au même titre que les enjeux relatifs aux piétons et aux cyclistes.
-
-Source : CARE database, données 2023.
 
 <!-- p. 26 -->
 <!-- entete-page: 24 -->
@@ -3950,27 +3964,28 @@ Parmi les 1 848 décès dans les communes rurales, 697 décès ont eu lieu dans 
 ### Le réseau routier
 
 <!-- tableau id=p056-t064 pages=56 -->
-Le réseau routier
+|  |  | Longueur de réseau (km) au 01/01/2024 |
+| --- | --- | --- |
+| Réseau routier nat. | Autoroutes, dont : | 12 438 |
+| › | Autoroutes concédées | 9 141 |
+| › | Autoroutes interurbaines | 1 865 |
+| › | Autoroutes et voies rapides urbaines | 1 432 |
+|  | Routes nationales, dont : | 8 293 |
+| › | Routes nationales interurbaines à caractéristiques autoroutières | 2 828 |
+| › | Autres routes nationales | 5 465 |
+|  | Routes départementales et territoriales | 376 135 |
+|  | Routes sur le territoire des métropoles urbaines, dont : (1) | 55 176 |
+| › | Routes métropolitaines (2) | 7 782 |
+| › | Voies communales (3) | 47 394 |
+|  | Voies communales hors territoire des métropoles urbaines | 654 075 |
+|  | Ensemble | 1 106 117 |
 
-|  | Longueur de réseau (km) au 01/01/2024 | Longueur de réseau (km) au 01/01/2024 | En 2024, |
-| --- | --- | --- | --- |
-| t. | Autoroutes, dont : | 12 438 | représent |
-| › | Autoroutes concédées | 9 141 | gestion des divers types de voies évolue. La concession des autoroutes intervient soit au stade de |
-| › | Autoroutes interurbaines | 1 865 |  |
-| › | Autoroutes et voies rapides urbaines | 1 432 |  |
-| › ro | Routes nationales, dont : | 8 293 | la constr |
-| › Réseau | Routes nationales interurbaines à caractéristiques autoroutières Autres routes nationales | mettre e 2 828 nationale 5 465 ou certai |  |
-|  | Routes départementales et territoriales | 376 135 | Europe A |
-|  | Routes sur le territoire des métropoles urbaines, dont : (1) | 55 176 | nationale 19725 |
-| › | Routes métropolitaines (2) | 7 782 |  |
-| › | Voies communales (3) | 47 394 | aux départements, puis l’acte II, 15 000 km à partir de |
-|  | Voies communales hors territoire des métropoles urbaines | 654 075 | 2006. De urbaines |
-|  | Ensemble | 1 106 117 | départem |
+(1) Hors RD non transférées aux métropoles au 1er janvier 2023
 
-(1) Hors RD non transférées aux métropoles au 1er janvier 2023 communa
+(2) Chiffres au 01/01/2022
+
+(3) Chiffres de 2018 à 2024 selon les informations disponibles par commune
 <!-- /tableau -->
-
-(2) Chiffres au 01/01/2022 (3) Chiffres de 2018 à 2024 selon les informations disponibles par commune
 
 80 % des routes nationales sont hors agglomération, 78 % des routes départementales et 63 % des voies communales (Estimation PTV pour la DSR, 2017)
 

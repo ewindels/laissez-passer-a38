@@ -151,31 +151,35 @@ APL ALF ALS
 
 Lecture : le budget de l’État alloué aux aides au logement pour les locataires est en croissance continue depuis les années 1980 et a particulièrement augmenté dans les années1990. Le nombre de ménages locataires bénéficiaires a également progressé pendant les années 1990. Source : SOeS, Compte du logement édition 2011.
 
-2 Nombre d’agglomérations et loyer moyen en fonction de la taille de la population de l’agglomération
-
 ## Mesure de l’impact des aides au logement
 
 <!-- tableau id=p002-t357 pages=2 -->
-| Population de l’agglomération en 1975 › 20 000 à 40 000 habitants 40 000 à 60 000 habitants | Nombre d’agglomérations › Zone II Zone III (aides plus élevées) › 48 3 27 7 | Loyer moyen* (euros/m2) › Zone II Zone III (aides plus élevées) › 7,2 7,8 | Loyer moyen* (euros/m2) › Zone II Zone III (aides plus élevées) › 8,6 8,6 |
-| --- | --- | --- | --- |
-| 60 000 à 80 000 habitants | 21 3 | 7,5 | 8,8 |
-| 80 000 à 100 000 habitants | 9 1 | 7,1 | 9,6 |
-| 100 000 à 120 000 habitants | 0 9 | . | 8,0 |
-| 120 000 à 140 000 habitants | 0 7 | . | 8,5 |
-| 140 000 à 160 000 habitants | 0 4 | . | 8,9 |
-| 160 000 à 180 000 habitants | 0 1 | . | 7,2 |
-| 180 000 à 200 000 habitants | 0 4 | . | 9,7 |
-| 200 000 à 220 000 habitants | 0 6 | . | 9,7 |
-| 220 000 à 250 000 habitants | 0 2 | . | 10,4 |
+2 Nombre d’agglomérations et loyer moyen en fonction de la taille de la population de l’agglomération
+
+| Population de l’agglomération en 1975 | Nombre d’agglomérations › Zone III | Nombre d’agglomérations › Zone II (aides plus élevées) | Loyer moyen* (euros/m2) › Zone III | Loyer moyen* (euros/m2) › Zone II (aides plus élevées) |
+| --- | --- | --- | --- | --- |
+| 20 000 à 40 000 habitants | 48 | 3 | 7,2 | 8,6 |
+| 40 000 à 60 000 habitants | 27 | 7 | 7,8 | 8,6 |
+| 60 000 à 80 000 habitants | 21 | 3 | 7,5 | 8,8 |
+| 80 000 à 100 000 habitants | 9 | 1 | 7,1 | 9,6 |
+| 100 000 à 120 000 habitants | 0 | 9 | . | 8,0 |
+| 120 000 à 140 000 habitants | 0 | 7 | . | 8,5 |
+| 140 000 à 160 000 habitants | 0 | 4 | . | 8,9 |
+| 160 000 à 180 000 habitants | 0 | 1 | . | 7,2 |
+| 180 000 à 200 000 habitants | 0 | 4 | . | 9,7 |
+| 200 000 à 220 000 habitants | 0 | 6 | . | 9,7 |
+| 220 000 à 250 000 habitants | 0 | 2 | . | 10,4 |
+
+* Valeur moyenne entre 2005 et 2012.
+
+Lecture : parmi les 9 agglomérations étudiées qui présentent une population comprise entre 80 000 et 100 000 habitants et qui sont situées en zone III, le loyer moyen est de 7,1 euros/m2. Dans la seule agglomération étudiée avec une population comprise entre 80 000 et 100 000 habitants en 1975 et située en zone II, le loyer moyen est de 9,6 euros/m2.
+
+Champ : secteur locatif privé.
+
+Source : Insee, enquête Loyers et charges entre 2005 et 2012, recensement de la population de 1975.
 <!-- /tableau -->
 
 Pour évaluer l’efficacité des aides, il est donc important de quantifier leur impact sur le montant des loyers, sur la qualité et sur la quantité des logements locatifs offerts. La méthode d’évaluation utilisée repose ici sur les discontinuités géogra-phiques dans le versement de l’aide, c’est-à-dire sur l’existence d’un zonage qui affecte le montant des aides versées. Ce zonage a été établi en 1978 et a été très peu modifié depuis. La zone I inclut l’agglomération de Paris et les villes nouvelles franciliennes. La zone II regroupe toutes les agglomérations qui comprenaient plus de 100 000 habitants, les franges de l’Île-de-France ainsi que quelques agglomérations plus petites et présentant un marché immo-bilier tendu (par exemple les zones fronta-lières et côtières) ou durement frappées par la crise des années 1970. La zone III correspond au reste du territoire, c’est-à-dire la grande majorité des aggloméra-tions de moins de 100 000 habitants en 1978. Le montant des aides est plus élevé en zone II qu’en zone III. Cet écart repré-sente maintenant environ 20 ou 30 euros par mois, selon le revenu disponible du ménage. Un premier examen montre que les loyers sont en moyenne plus élevés en zone II qu’en zone III, même lorsque la taille des agglomérations était comparable en 1975 (figure 2), c’est-à-dire avant la montée en charge des aides ; comparer des zones simi-laires avant cette montée en charge permet ainsi de s’affranchir d’un éventuel effet de ces aides sur l’offre de logement.
-
-* Valeur moyenne entre 2005 et 2012. Lecture : parmi les 9 agglomérations étudiées qui présentent une population comprise entre 80 000 et 100 000 habitants et qui sont situées en zone III, le loyer moyen est de 7,1 euros/m
-
-\2. Dans la seule agglomération étudiée avec une population comprise entre 80 000 et 100 000 habitants en 1975 et située en zone II, le loyer moyen est de 9,6 euros/m
-
-\2. Champ : secteur locatif privé. Source : Insee, enquête Loyers et charges entre 2005 et 2012, recensement de la population de 1975.
 
 L’effet inflationniste des aides au logement en France et dans d’autres pays
 

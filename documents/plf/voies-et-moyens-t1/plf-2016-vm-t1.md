@@ -4604,118 +4604,29 @@ LFR-II 2014 ;
 
 - les évolutions de ces plafonds et les plafonds complémentaires proposés dans le présent PLF.
 
-En milliers d'euros PLF 2016 - Exécution 2014 PLF 2016 - Prévision 2015 PLF 2016 - Prévision 2016
-
-Reversements
-
-Prévision de produit 2015
-
-Reversements
-
-Prévision de
-
-Reversements
-
-Plafond
-
-2014 Produit
-
-Plafond
-
-Taxe Affectataire Plafond 2015
-
-au budget général en 2014
-
-prévisionnels
-
-produit total
-
-prévisionnels
-
-2014
-
-révisée
-
-2015
-
-2016
-
-2016
-
-2016
-
-<!-- tableau id=p141-t368 pages=141 -->
+<!-- tableau id=p141-t368 pages=141 unite="En milliers d'euros" -->
 Mesures de plafonnement LFI 2012
 
-| Taxe générale sur les activités polluantes (TGAP) A mD aE îtrM isE e d- eA g l'ée nn ec re g id ee l'environnement et de la |  | 448 700 498 600 49 900 448 700 498 600 49 900 | 448 700 498 600 49 900 448 700 498 600 49 900 | 448 700 498 600 49 900 448 700 498 600 49 900 |
-| --- | --- | --- | --- | --- |
-| Taxe due par les concessionnaires d'autoroutes A inF frI aT sF t r- u cA tg ue ren sc e d ed e tr afin na sn pc oe rtm de en Ft rd ae ns c e | 610 000 570 502 0 561 000 561 000 0 |  |  |  |
-| › AGRASC Taxe annuelle sur les logements vacants ANAH - Agence nationale de l'habitat Fraction des produits annuels de la vente de biens confisqués 21 000 |  | 1 806 1 806 0 1 806 1 806 0 |  |  |
-| › |  |  | 55 000 34 000 | 61 000 61 000 0 |
-| › Taxe additionnelle à la taxe sur les installations ANDRA - Agence nationale pour la gestion des nucléaires de base - Recherche déchets radioactifs | 120 000 115 328 0 100 000 98 319 0 11 250 20 329 9 079 11 250 20 329 9 079 96 750 107 500 10 750 118 750 118 750 0 14 490 18 204 3 714 14 490 18 204 3 714 38 700 39 963 1 263 38 700 40 000 1 300 0 0 0 11 000 10 100 0 8 000 5 688 0 8 000 6 600 0 37 000 42 600 5 600 37 000 42 600 5 600 15 000 13 597 0 14 500 13 125 0 31 000 52 712 21 712 34 600 61 001 26 401 176 300 196 996 20 696 170 500 206 964 36 464 40 900 42 522 1 622 40 900 41 300 400 5 300 4 672 0 5 300 4 900 0 |  |  |  |
-| F nara tic ot nio an le d se ds ' idd ero ni tt is té de timbre sur les cartes ANTS - Agence nationale des titres sécurisés |  |  |  |  |
-| F séra cc ut ri io sn é sdes droits de timbre sur les passeports ANTS - Agence nationale des titres sécurisés |  |  |  |  |
-| T ea lex ce tr osu nr iq l ue es s Titres de séjour et de voyage ANTS - Agence nationale des titres sécurisés |  |  |  |  |
-| T da ex se v ép ho iu cr u ll ea s gestion des certificats d'immatriculation ANTS - Agence nationale des titres sécurisés |  |  |  |  |
-| Droit dû par les entreprises ferroviaires pour l'autorité ARAFER - Autorité de régulation des activités de régulation des activités ferroviaires ferroviaires et routières |  |  |  |  |
-| Taxe sur les spectacles Association pour le soutien du théâtre privé |  |  |  |  |
-| Droit de francisation et de navigation hors Corse C rivE aL gR esL l- a C cuo sn ts ree srvatoire de l'espace littoral et des |  |  |  |  |
-| T ma ax te é rp iao uu xr dle e d cé ov ne slo trp up ce tm ione nt des industries des C b né ae t tn o ut n rr ee - l sCd ' E dé eRtu I cd B oe nC e set t n rd ute r ce tr ie t oec nch h -e Cnr Tc iq Mh ue e N d Cde e l' min ad tu és rt iari ue x d u |  |  |  |  |
-| Prélèvement sur les paris sportifs en ligne de la FdJ CNDS - Centre national pour le développement et des nouveaux opérateurs agréés du sport |  |  |  |  |
-| Prélèvement sur les jeux exploités par la FdJ hors CNDS - Centre national pour le développement paris sportifs du sport |  |  |  |  |
-| C d coeo msn t pdri érb o tu ii ttt isi oo ndn se s sdu pir f ofula rs t iic vo ee n ss s di eo n m à a nu in fe ss te ar tv ii oc ne s d oe u t é dl eé vision C duN sD pS o r- t Centre national pour le développement |  |  |  |  |
-| Taxe sur l'édition des ouvrages de librairie CNL - Centre national du livre |  |  |  |  |
+| Taxe | Affectataire | PLF 2016 - Exécution 2014 › Plafond 2014 | PLF 2016 - Exécution 2014 › Produit 2014 | PLF 2016 - Exécution 2014 › Reversements au budget général en 2014 | PLF 2016 - Prévision 2015 › Plafond 2015 | PLF 2016 - Prévision 2015 › Prévision de produit 2015 révisée | PLF 2016 - Prévision 2015 › Reversements prévisionnels 2015 | PLF 2016 - Prévision 2016 › Plafond 2016 | PLF 2016 - Prévision 2016 › Prévision de produit total 2016 | PLF 2016 - Prévision 2016 › Reversements prévisionnels 2016 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Taxe générale sur les activités polluantes (TGAP) | ADEME - Agence de l'environnement et de la maîtrise de l'énergie | 448 700 | 498 600 | 49 900 | 448 700 | 498 600 | 49 900 | 448 700 | 498 600 | 49 900 |
+| Taxe due par les concessionnaires d'autoroutes | AFITF - Agence de financement des infrastructures de transport de France | 610 000 | 570 502 | 0 | 561 000 | 561 000 | 0 | 566 000 | 566 000 | 0 |
+| Fraction des produits annuels de la vente de biens confisqués | AGRASC | 1 806 | 1 806 | 0 | 1 806 | 1 806 | 0 | 1 806 | 1 806 | 0 |
+| Taxe annuelle sur les logements vacants | ANAH - Agence nationale de l'habitat | 21 000 | 55 000 | 34 000 | 61 000 | 61 000 | 0 | 21 000 | 61 000 | 40 000 |
+| Taxe additionnelle à la taxe sur les installations nucléaires de base - Recherche | ANDRA - Agence nationale pour la gestion des déchets radioactifs | 120 000 | 115 328 | 0 | 100 000 | 98 319 | 0 | 85 000 | 83 965 | 0 |
+| Fraction des droits de timbre sur les cartes nationales d'identité | ANTS - Agence nationale des titres sécurisés | 11 250 | 20 329 | 9 079 | 11 250 | 20 329 | 9 079 | 11 250 | 20 329 | 9 079 |
+| Fraction des droits de timbre sur les passeports sécurisés | ANTS - Agence nationale des titres sécurisés | 96 750 | 107 500 | 10 750 | 118 750 | 118 750 | 0 | 118 750 | 118 750 | 0 |
+| Taxe sur les Titres de séjour et de voyage electroniques | ANTS - Agence nationale des titres sécurisés | 14 490 | 18 204 | 3 714 | 14 490 | 18 204 | 3 714 | 14 490 | 18 204 | 3 714 |
+| Taxe pour la gestion des certificats d'immatriculation des véhicules | ANTS - Agence nationale des titres sécurisés | 38 700 | 39 963 | 1 263 | 38 700 | 40 000 | 1 300 | 36 200 | 40 000 | 3 800 |
+| Droit dû par les entreprises ferroviaires pour l'autorité de régulation des activités ferroviaires | ARAFER - Autorité de régulation des activités ferroviaires et routières | 0 | 0 | 0 | 11 000 | 10 100 | 0 | 10 457 | 10 100 | 0 |
+| Taxe sur les spectacles | Association pour le soutien du théâtre privé | 8 000 | 5 688 | 0 | 8 000 | 6 600 | 0 | 8 000 | 8 000 | 0 |
+| Droit de francisation et de navigation hors Corse | CELRL - Conservatoire de l'espace littoral et des rivages lacustres | 37 000 | 42 600 | 5 600 | 37 000 | 42 600 | 5 600 | 37 000 | 42 600 | 5 600 |
+| Taxe pour le développement des industries des matériaux de construction | Centre d'étude et de recherche de l'industrie du béton -CERIB Centre technique de matériaux naturels de construction -CTMNC | 15 000 | 13 597 | 0 | 14 500 | 13 125 | 0 | 14 000 | 13 125 | 0 |
+| Prélèvement sur les paris sportifs en ligne de la FdJ et des nouveaux opérateurs agréés | CNDS - Centre national pour le développement du sport | 31 000 | 52 712 | 21 712 | 34 600 | 61 001 | 26 401 | 32 300 | 75 752 | 43 452 |
+| Prélèvement sur les jeux exploités par la FdJ hors paris sportifs | CNDS - Centre national pour le développement du sport | 176 300 | 196 996 | 20 696 | 170 500 | 206 964 | 36 464 | 163 450 | 212 794 | 49 344 |
+| Contribution sur la cession à un service de télévision des droits de diffusion de manifestations ou de compétitions sportives | CNDS - Centre national pour le développement du sport | 40 900 | 42 522 | 1 622 | 40 900 | 41 300 | 400 | 40 900 | 49 300 | 8 400 |
+| Taxe sur l'édition des ouvrages de librairie | CNL - Centre national du livre | 5 300 | 4 672 | 0 | 5 300 | 4 900 | 0 | 5 300 | 4 900 | 0 |
 <!-- /tableau -->
-
-448 700 498 600 49 900
-
-566 000 566 000
-
-0
-
-1 806 1 806
-
-0
-
-21 000 61 000 40 000
-
-85 000 83 965
-
-0
-
-11 250 20 329 9 079
-
-118 750 118 750
-
-0
-
-14 490 18 204 3 714
-
-36 200 40 000 3 800
-
-10 457 10 100
-
-0
-
-8 000 8 000
-
-0
-
-0
-
-0
-
-[^37]: 37 000 42 600 5 600
-
-[^14]: 14 000 13 125
-
-[^32]: 32 300 75 752 43 452
-
-[^163]: 163 450 212 794 49 344
-
-[^40]: 40 900 49 300 8 400
-
-[^5]: 5 300 4 900
 
 <!-- p. 142 -->
 <!-- entete-page: 142 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2016 -->
