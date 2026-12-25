@@ -2813,17 +2813,17 @@ Les crédits délégués à l’université au titre du premier équipement des 
 
 En 2013, les crédits nécessaires à la couverture des loyers d’investissement se sont élevés à 3,4 M€ en CP.
 
-<!-- tableau id=p073-t625 pages=73 unite="(en millions d’euros)" -->
+<!-- tableau id=p073-t625 pages=73 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 Les frais financiers et de fonctionnement ont été financés à hauteur de 7,4 M€ en AE et CP en 2013.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2012 › Prévision | 2012 › Consommation | 2013 › Prévision | 2013 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 156 | 158,7 |  | 5,1 | 1,3 | 1,3 |
-| + | 0,2 | 2 | 1,8 | 6,2 | 4,7 | 4,7 |
-| Fonctionnement | 3,3 | 2,6 | 0,6 | 0,8 | 1,7 | 2 |
-| + | 3,3 | 2,6 | 0,6 | 0,8 | 1,7 | 2 |
-| + | 0,1 |  | 1,4 | 2,1 | 6,8 | 5,4 |
-| Financement | 0,1 |  | 1,4 | 2,1 | 6,8 | 5,4 |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2012 › Prévision | 2012 › Consommation | 2013 › Prévision | 2013 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 156 | 158,7 |  | 5,1 | 1,3 | 1,3 |
+| + | Crédits de paiement | 0,2 | 2 | 1,8 | 6,2 | 4,7 | 4,7 |
+| Fonctionnement | Autorisations d’engagement | 3,3 | 2,6 | 0,6 | 0,8 | 1,7 | 2 |
+| + | Crédits de paiement | 3,3 | 2,6 | 0,6 | 0,8 | 1,7 | 2 |
+| Financement | Autorisations d’engagement | 0,1 |  | 1,4 | 2,1 | 6,8 | 5,4 |
+| + | Crédits de paiement | 0,1 |  | 1,4 | 2,1 | 6,8 | 5,4 |
 <!-- /tableau -->
 
 <!-- p. 74 -->

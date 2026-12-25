@@ -3194,27 +3194,24 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### DE FILE
 
-<!-- tableau id=p087-t444 pages=87 -->
-DE FILE
+<!-- tableau id=p087-t444 pages=87 lignes="ETP|ETPT" -->
+EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CIFAD - Centre Interministériel de Formation Anti Drogue |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 0 | 0 |  |  |  |  |  |
-| Conseil national des communes « Compagnon de la Libération » |  | 10 10 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 14 |  |  |  | 14 |  |  |
-| Grande Chancellerie de la Légion d'Honneur |  | 362 366 |  |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 407 |  |  |  | 406 |  |  |
-| IHEDN - Institut des hautes études de Défense nationale |  | 94 90 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 96 |  |  |  | 94 |  |  |
-| › INHES-J - Institut national des hautes études de la sécurité et |  | 69 | 1 |  |  |  |  |  |  |  |  |  |
-| + |  | 66 | 1 |  |  | 75 | 1 |  |  | 74 | 3 |  |
-| › de la justice |  |  |  |  |  |  |  |  |  |  |  |  |
-| OFDT - Observatoire Français des Drogues et des |  | 27 | 1 |  |  |  |  |  |  |  |  |  |
-| + |  | 26 | 1 |  |  | 28 |  |  |  | 28 | 1 |  |
-| Toxicomanies |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total ETP |  | 562 | 2 |  |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 558 | 2 |  |  | 620 | 1 |  |  | 616 | 4 |  |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CIFAD - Centre Interministériel de Formation Anti Drogue | ETPT |  |  |  |  |  | 0 | 0 |  |  |  |  |  |
+| Conseil national des communes « Compagnon de la Libération » | ETP |  | 10 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 10 |  |  |  | 14 |  |  |  | 14 |  |  |
+| Grande Chancellerie de la Légion d'Honneur | ETP |  | 362 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 366 |  |  |  | 407 |  |  |  | 406 |  |  |
+| IHEDN - Institut des hautes études de Défense nationale | ETP |  | 94 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 90 |  |  |  | 96 |  |  |  | 94 |  |  |
+| INHES-J - Institut national des hautes études de la sécurité et de la justice | ETP |  | 69 | 1 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 66 | 1 |  |  | 75 | 1 |  |  | 74 | 3 |  |
+| OFDT - Observatoire Français des Drogues et des Toxicomanies | ETP |  | 27 | 1 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 26 | 1 |  |  | 28 |  |  |  | 28 | 1 |  |
+| Total ETP | ETP |  | 562 | 2 |  |  |  |  |  |  |  |  |  |
+| Total ETPT | ETPT |  | 558 | 2 |  |  | 620 | 1 |  |  | 616 | 4 |  |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.

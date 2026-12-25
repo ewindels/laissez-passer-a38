@@ -15053,25 +15053,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p371-t151 pages=371 unite="(en milliers d'euros)" -->
+<!-- tableau id=p371-t151 pages=371 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1. Recherche et valorisation des | 0 | 1 100 | 1 000 | 0 | 0 | 1 200 | 1 400 | 2 300 | 2 400 |
-| + | 0 | 609 | 676 | 0 | 0 | 793 | 692 | 1 402 | 1 368 |
-| collections et du patrimoine |  |  |  |  |  |  |  |  |  |
-| 2. Production, | 0 | 3 882 | 3 084 | 0 | 0 | 220 | 220 | 4 102 | 3 304 |
-| Programmation et | 0 | 2 496 | 2 426 | 0 | 0 | 124 | 109 | 2 620 | 2 535 |
-| Médiation culturelle |  |  |  |  |  |  |  |  |  |
-| 3. Rayonnement et | 0 | 2 712 | 3 080 | 0 | 0 | 50 | 50 | 2 762 | 3 130 |
-| Marketing | 0 | 2 302 | 2 765 | 0 | 0 | 0 | 0 | 2 302 | 2 765 |
-| 4. Fonctions bâtimentaires | 0 | 7 000 | 6 500 | 0 | 0 | 5 150 | 4 450 | 12 150 | 10 950 |
-| + | 0 | 5 355 | 5 295 | 0 | 0 | 1 356 | 993 | 6 711 | 6 288 |
-| 5. Fonctions de soutien | 8 500 | 1 100 | 1 100 | 0 | 0 | 500 | 600 | 10 100 | 10 200 |
-| + | 8 635 | 1 052 | 1 163 | 0 | 0 | 349 | 705 | 10 036 | 10 503 |
-| Total | 8 500 | 15 794 | 14 764 | 0 | 0 | 7 120 | 6 720 | 31 414 | 29 984 |
-| + | 8 635 | 11 814 | 12 325 | 0 | 0 | 2 622 | 2 498 | 23 070 | 23 458 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Recherche et valorisation des collections et du patrimoine | Budget initial | 0 | 1 100 | 1 000 | 0 | 0 | 1 200 | 1 400 | 2 300 | 2 400 |
+| + | Compte financier * | 0 | 609 | 676 | 0 | 0 | 793 | 692 | 1 402 | 1 368 |
+| 2. Production, Programmation et Médiation culturelle | Budget initial | 0 | 3 882 | 3 084 | 0 | 0 | 220 | 220 | 4 102 | 3 304 |
+| + | Compte financier * | 0 | 2 496 | 2 426 | 0 | 0 | 124 | 109 | 2 620 | 2 535 |
+| 3. Rayonnement et Marketing | Budget initial | 0 | 2 712 | 3 080 | 0 | 0 | 50 | 50 | 2 762 | 3 130 |
+| + | Compte financier * | 0 | 2 302 | 2 765 | 0 | 0 | 0 | 0 | 2 302 | 2 765 |
+| 4. Fonctions bâtimentaires | Budget initial | 0 | 7 000 | 6 500 | 0 | 0 | 5 150 | 4 450 | 12 150 | 10 950 |
+| + | Compte financier * | 0 | 5 355 | 5 295 | 0 | 0 | 1 356 | 993 | 6 711 | 6 288 |
+| 5. Fonctions de soutien | Budget initial | 8 500 | 1 100 | 1 100 | 0 | 0 | 500 | 600 | 10 100 | 10 200 |
+| + | Compte financier * | 8 635 | 1 052 | 1 163 | 0 | 0 | 349 | 705 | 10 036 | 10 503 |
+| Total | Budget initial | 8 500 | 15 794 | 14 764 | 0 | 0 | 7 120 | 6 720 | 31 414 | 29 984 |
+| + | Compte financier * | 8 635 | 11 814 | 12 325 | 0 | 0 | 2 622 | 2 498 | 23 070 | 23 458 |
 
 * Voté
 <!-- /tableau -->
