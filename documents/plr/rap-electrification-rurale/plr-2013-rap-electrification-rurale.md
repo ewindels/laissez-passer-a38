@@ -904,30 +904,24 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p036-t528 pages=36 -->
+<!-- tableau id=p036-t528 pages=36 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |
-| Consommation 2013 |  |  |  |
-| 02 | Sites isolés (nouveau) | 4 920 000 | 4 920 000 |
-| + |  | 0 |  |
-| 03 | Installations de proximité en zone |  |  |
-| + | non interconnectée (nouveau) | 0 |  |
-| 04 | Maîtrise de la demande d’énergie (nouveau) | 1 480 000 | 1 480 000 |
-| + |  | 795 655 |  |
-| 05 | Déclaration d’utilité publique (Très haute tension) - (Engagements | 200 000 | 200 000 |
-| + |  | 597 141 |  |
-| + | antérieurs au 1er janvier 2013) |  |  |
-| + | (nouveau) |  |  |
-| 06 | Intempéries (Engagements antérieurs au 1er janvier 2013) | 800 000 | 800 000 |
-| + | (nouveau) |  |  |
-| Total des CP prévus en LFI |  | 7 400 000 | 7 400 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+1 000 000 |  |
-| Total des CP ouverts |  | 8 400 000 |  |
-| Total des CP consommés |  | 1 392 796 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 02 | Sites isolés (nouveau) | Prévision LFI 2013 | 4 920 000 | 4 920 000 |
+| + |  | Consommation 2013 | 0 |  |
+| 03 | Installations de proximité en zone non interconnectée (nouveau) | Consommation 2013 | 0 |  |
+| 04 | Maîtrise de la demande d’énergie (nouveau) | Prévision LFI 2013 | 1 480 000 | 1 480 000 |
+| + |  | Consommation 2013 | 795 655 |  |
+| 05 | Déclaration d’utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) (nouveau) | Prévision LFI 2013 | 200 000 | 200 000 |
+| + |  | Consommation 2013 | 597 141 |  |
+| 06 | Intempéries (Engagements antérieurs au 1er janvier 2013) (nouveau) | Prévision LFI 2013 | 800 000 | 800 000 |
+| Total des CP prévus en LFI |  |  | 7 400 000 | 7 400 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 000 000 |  |
+| Total des CP ouverts |  |  | 8 400 000 |  |
+| Total des CP consommés |  |  | 1 392 796 |  |
 <!-- /tableau -->
 
 <!-- p. 37 -->

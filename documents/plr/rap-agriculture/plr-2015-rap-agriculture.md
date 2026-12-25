@@ -2584,28 +2584,28 @@ Le fonds de roulement est abondé de 27,3 M€ pour s'établir fin 2015 à 79,8 
 
 Avertissement
 
-<!-- tableau id=p076-t660 pages=76-77 unite="(en milliers d’euros)" -->
+<!-- tableau id=p076-t660 pages=76-77 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| autres destinations |  | 7 888 |  | 1 317 | 9 205 |
-| + |  | 10 888 |  | 687 | 11 575 |
-| déplacement ecophyto |  | 972 |  |  | 972 |
-| + |  | 3 175 |  |  | 3 175 |
-|  |  | 1 612 |  |  | 1 612 |
-| expadon |  | 430 |  | 1 200 | 1 630 |
-| + |  |  |  | 348 | 348 |
-| informatique |  | 3 669 |  | 7 433 | 11 102 |
-| + |  | 2 907 |  | 4 762 | 7 669 |
-| interventions |  |  | 628 858 |  | 628 858 |
-| + |  |  | 646 829 |  | 646 829 |
-| locaux |  | 18 854 |  |  | 18 854 |
-| + |  | 18 530 |  |  | 18 530 |
-| Personnel | 83 309 |  |  |  | 83 309 |
-| + | 85 142 | 576 |  |  | 85 718 |
-| Total des crédits prévus | 83 309 | 34 988 | 628 858 | 9 950 | 757 105 |
-| Total des crédits consommés | 85 142 | 34 513 | 646 829 | 5 797 | 772 281 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| autres destinations | Prévision 2015 |  | 7 888 |  | 1 317 | 9 205 |
+| + | Consommation 2015 |  | 10 888 |  | 687 | 11 575 |
+| déplacement | Prévision 2015 |  | 972 |  |  | 972 |
+| ecophyto | Prévision 2015 |  | 3 175 |  |  | 3 175 |
+| + | Consommation 2015 |  | 1 612 |  |  | 1 612 |
+| expadon | Prévision 2015 |  | 430 |  | 1 200 | 1 630 |
+| + | Consommation 2015 |  |  |  | 348 | 348 |
+| informatique | Prévision 2015 |  | 3 669 |  | 7 433 | 11 102 |
+| + | Consommation 2015 |  | 2 907 |  | 4 762 | 7 669 |
+| interventions | Prévision 2015 |  |  | 628 858 |  | 628 858 |
+| + | Consommation 2015 |  |  | 646 829 |  | 646 829 |
+| locaux | Prévision 2015 |  | 18 854 |  |  | 18 854 |
+| + | Consommation 2015 |  | 18 530 |  |  | 18 530 |
+| Personnel | Prévision 2015 | 83 309 |  |  |  | 83 309 |
+| + | Consommation 2015 | 85 142 | 576 |  |  | 85 718 |
+| Total des crédits prévus |  | 83 309 | 34 988 | 628 858 | 9 950 | 757 105 |
+| Total des crédits consommés |  | 85 142 | 34 513 | 646 829 | 5 797 | 772 281 |
 <!-- /tableau -->
 
 <!-- p. 77 -->

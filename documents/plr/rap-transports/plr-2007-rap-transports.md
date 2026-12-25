@@ -8474,70 +8474,47 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 
 #### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p276-t255 pages=276-277 -->
+<!-- tableau id=p276-t255 pages=276-277 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Stratégie et fonctions d’état-major (libellé modifié) |  | 3 100 000 |  |  | 3 100 000 | 3 100 000 |
-| + |  |  | 878 030 | 691 445 |  |  | 1 569 475 |
-| 02 | Fonction juridique |  | 2 600 000 |  |  | 2 600 000 | 2 600 000 |
-| + |  |  | 6 120 740 | 276 248 |  |  | 6 396 988 |
-| 03 | Politique et programmation de l’immobilier et des moyens |  | 243 117 707 | 29 660 000 |  | 272 777 707 | 405 827 707 |
-| + |  |  | 335 381 691 | 39 299 741 |  |  | 374 681 432 |
-| + | généraux (libellé modifié) |  |  |  |  |  |  |
-| 04 | Politique et gestion des systèmes d’information et des réseaux |  | 10 300 000 |  |  | 10 300 000 | 10 300 000 |
-| + |  |  | 12 632 503 | 5 883 066 |  |  | 18 515 569 |
-| + | informatiques (libellé modifié) |  |  |  |  |  |  |
-| 05 | Politique des ressources humaines et formation (libellé modifié) | 77 062 000 | 39 704 000 | 0 | 1 000 000 | 117 766 000 | 118 166 000 |
-| + |  | 81 588 091 | 42 973 805 | 14 985 036 | 161 355 |  | 139 708 287 |
-| 06 | Action européenne et internationale (libellé modifié) |  | 1 210 000 |  |  | 1 210 000 | 1 210 000 |
-| + |  |  | 756 762 |  |  |  | 756 762 |
-| 07 | Personnels oeuvrant pour les politiques du programme "soutien | 529 802 170 |  |  |  | 529 802 170 | 533 362 170 |
-| + |  | 512 759 926 |  |  |  |  | 512 759 926 |
-| + | et pilotage des politiques d’équipement" (libellé modifié) |  |  |  |  |  |  |
-| 08 | Personnels oeuvrant pour les politiques du programme "réseau | 1 391 379 000 |  |  |  | 1 391 379 000 | 1 417 589 000 |
-| + |  | 1 413 248 614 |  |  |  |  | 1 413 248 614 |
-| + | routier national" |  |  |  |  |  |  |
-| 09 | Personnels oeuvrant pour les politiques du programme "sécurité | 132 240 000 |  |  |  | 132 240 000 | 132 240 000 |
-| + |  | 128 361 275 |  |  |  |  | 128 361 275 |
-| + | routière" |  |  |  |  |  |  |
-| 10 | Personnels oeuvrant pour les politiques du programme | 340 110 000 |  |  |  | 340 110 000 | 340 380 000 |
-| + |  | 319 790 134 |  |  |  |  | 319 790 134 |
-| + | "transports terrestres et maritimes" |  |  |  |  |  |  |
-| 11 | Personnels oeuvrant pour les politiques du programme "sécurité | 166 386 071 |  |  |  | 166 386 071 | 166 386 071 |
-| + |  | 142 598 047 |  |  |  |  | 142 598 047 |
-| + | et affaires maritimes" |  |  |  |  |  |  |
-| 12 | Personnels oeuvrant pour les politiques du programme "stratégie | 45 626 920 |  |  |  | 45 626 920 | 45 626 920 |
-| + |  | 55 256 373 |  |  |  |  | 55 256 373 |
-| + | en matière d’équipement" |  |  |  |  |  |  |
-| 13 | Personnels oeuvrant pour les politiques du programme | 826 062 000 |  |  |  | 826 062 000 | 826 062 000 |
-| + |  | 802 396 495 |  |  |  |  | 802 396 495 |
-| + | "aménagement, urbanisme et ingéniérie publique" |  |  |  |  |  |  |
-| 14 | Personnels oeuvrant pour les politiques du programme | 2 539 000 |  |  |  | 2 539 000 | 2 539 000 |
-| + | "recherche dans les domaines des transports, de l’équipement et de l’habitat" |  |  |  |  |  |  |
-| 15 | Personnels relevant du programme |  |  |  |  |  |  |
-| + | "développement et amélioration de l’offre de logement" de la mission | 129 472 630 |  |  |  |  | 129 472 630 |
-| + | "ville et logement" |  |  |  |  |  |  |
-| 16 | Personnels relevant du programme |  |  |  |  |  |  |
-| + | "Conduite et pilotage des politiques environnementales et développement durable" de la mission "écologie et développement durable" | 85 706 142 |  |  |  |  | 85 706 142 |
-| + | Personnels relevant du programme |  |  |  |  |  |  |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 17 | "conduite et pilotage des politiques ’ " de lagriculture de la mission |  |  |  |  |  |  |
-| + | "agriculture, pêche, forêt et affaires rurales" |  |  |  |  |  |  |
-| 178 | "Pceorsnodnuniteel se tr eplielovtaangte d due psr pooglriatimqumees ’ " d"pea ltraigmroiciunletsu"r ede d lea lma imssisiosnio n | 765 726 |  |  |  |  | 765 726 |
-| + |  | 8 161 961 |  |  |  |  | 8 161 961 |
-| + | ""cauglrtiucruelt"ure, pêche, forêt et affaires l " ruraes |  |  |  |  |  |  |
-| 19 | Personnels relevant du programme |  |  |  |  |  |  |
-| + | "transmission des savoirs et démocratisation de la culture" de la mission "culture" | 9 910 855 |  |  |  |  | 9 910 855 |
-| 20 | Personnels relevant du programme |  |  |  |  |  |  |
-| + | "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" | 2 469 645 |  |  |  |  | 2 469 645 |
-| + |  | 1 378 233 |  |  |  |  | 1 378 233 |
-| Totaux des AE prévues en LFI |  | 3 511 207 161 | 300 031 707 | 29 660 000 | 1 000 000 | 3 841 898 868 | 4 005 388 868 |
-| Totaux des AE consommées |  | 3 693 864 147 | 398 743 531 | 61 135 536 | 161 355 |  | 4 153 904 569 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Stratégie et fonctions d’état-major (libellé modifié) | Prévision LFI 2006 |  | 3 100 000 |  |  | 3 100 000 | 3 100 000 |
+| + |  | Consommation 2006 |  | 878 030 | 691 445 |  |  | 1 569 475 |
+| 02 | Fonction juridique | Prévision LFI 2006 |  | 2 600 000 |  |  | 2 600 000 | 2 600 000 |
+| + |  | Consommation 2006 |  | 6 120 740 | 276 248 |  |  | 6 396 988 |
+| 03 | Politique et programmation de l’immobilier et des moyens généraux (libellé modifié) | Prévision LFI 2006 |  | 243 117 707 | 29 660 000 |  | 272 777 707 | 405 827 707 |
+| + |  | Consommation 2006 |  | 335 381 691 | 39 299 741 |  |  | 374 681 432 |
+| 04 | Politique et gestion des systèmes d’information et des réseaux informatiques (libellé modifié) | Prévision LFI 2006 |  | 10 300 000 |  |  | 10 300 000 | 10 300 000 |
+| + |  | Consommation 2006 |  | 12 632 503 | 5 883 066 |  |  | 18 515 569 |
+| 05 | Politique des ressources humaines et formation (libellé modifié) | Prévision LFI 2006 | 77 062 000 | 39 704 000 | 0 | 1 000 000 | 117 766 000 | 118 166 000 |
+| + |  | Consommation 2006 | 81 588 091 | 42 973 805 | 14 985 036 | 161 355 |  | 139 708 287 |
+| 06 | Action européenne et internationale (libellé modifié) | Prévision LFI 2006 |  | 1 210 000 |  |  | 1 210 000 | 1 210 000 |
+| + |  | Consommation 2006 |  | 756 762 |  |  |  | 756 762 |
+| 07 | Personnels oeuvrant pour les politiques du programme "soutien et pilotage des politiques d’équipement" (libellé modifié) | Prévision LFI 2006 | 529 802 170 |  |  |  | 529 802 170 | 533 362 170 |
+| + |  | Consommation 2006 | 512 759 926 |  |  |  |  | 512 759 926 |
+| 08 | Personnels oeuvrant pour les politiques du programme "réseau routier national" | Prévision LFI 2006 | 1 391 379 000 |  |  |  | 1 391 379 000 | 1 417 589 000 |
+| + |  | Consommation 2006 | 1 413 248 614 |  |  |  |  | 1 413 248 614 |
+| 09 | Personnels oeuvrant pour les politiques du programme "sécurité routière" | Prévision LFI 2006 | 132 240 000 |  |  |  | 132 240 000 | 132 240 000 |
+| + |  | Consommation 2006 | 128 361 275 |  |  |  |  | 128 361 275 |
+| 10 | Personnels oeuvrant pour les politiques du programme "transports terrestres et maritimes" | Prévision LFI 2006 | 340 110 000 |  |  |  | 340 110 000 | 340 380 000 |
+| + |  | Consommation 2006 | 319 790 134 |  |  |  |  | 319 790 134 |
+| 11 | Personnels oeuvrant pour les politiques du programme "sécurité et affaires maritimes" | Prévision LFI 2006 | 166 386 071 |  |  |  | 166 386 071 | 166 386 071 |
+| + |  | Consommation 2006 | 142 598 047 |  |  |  |  | 142 598 047 |
+| 12 | Personnels oeuvrant pour les politiques du programme "stratégie en matière d’équipement" | Prévision LFI 2006 | 45 626 920 |  |  |  | 45 626 920 | 45 626 920 |
+| + |  | Consommation 2006 | 55 256 373 |  |  |  |  | 55 256 373 |
+| 13 | Personnels oeuvrant pour les politiques du programme "aménagement, urbanisme et ingéniérie publique" | Prévision LFI 2006 | 826 062 000 |  |  |  | 826 062 000 | 826 062 000 |
+| + |  | Consommation 2006 | 802 396 495 |  |  |  |  | 802 396 495 |
+| 14 | Personnels oeuvrant pour les politiques du programme "recherche dans les domaines des transports, de l’équipement et de l’habitat" | Prévision LFI 2006 | 2 539 000 |  |  |  | 2 539 000 | 2 539 000 |
+| 15 | Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" | Consommation 2006 | 129 472 630 |  |  |  |  | 129 472 630 |
+| 16 | Personnels relevant du programme "Conduite et pilotage des politiques environnementales et développement durable" de la mission "écologie et développement durable" | Consommation 2006 | 85 706 142 |  |  |  |  | 85 706 142 |
+| 17 | Personnels relevant du programme "conduite et pilotage des politiques de l’agriculture" de la mission "agriculture, pêche, forêt et affaires rurales" | Consommation 2006 | 765 726 |  |  |  |  | 765 726 |
+| 18 | Personnels relevant du programme "patrimoines" de la mission "culture" | Consommation 2006 | 8 161 961 |  |  |  |  | 8 161 961 |
+| 19 | Personnels relevant du programme "transmission des savoirs et démocratisation de la culture" de la mission "culture" | Consommation 2006 | 9 910 855 |  |  |  |  | 9 910 855 |
+| 20 | Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" | Consommation 2006 | 2 469 645 |  |  |  |  | 2 469 645 |
+|  |  | Consommation 2006 | 1 378 233 |  |  |  |  | 1 378 233 |
+| Totaux des AE prévues en LFI |  |  | 3 511 207 161 | 300 031 707 | 29 660 000 | 1 000 000 | 3 841 898 868 | 4 005 388 868 |
+| Totaux des AE consommées |  |  | 3 693 864 147 | 398 743 531 | 61 135 536 | 161 355 |  | 4 153 904 569 |
 <!-- /tableau -->
 
 <!-- p. 277 -->
@@ -8548,70 +8525,47 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 
 #### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p278-t254 pages=278-279 -->
+<!-- tableau id=p278-t254 pages=278-279 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Stratégie et fonctions d’état-major (libellé modifié) |  | 3 100 000 |  |  | 3 100 000 | 3 100 000 |
-| + |  |  | 496 559 | 268 428 |  |  | 764 987 |
-| 02 | Fonction juridique |  | 2 600 000 |  |  | 2 600 000 | 2 600 000 |
-| + |  |  | 6 205 371 | 70 534 |  |  | 6 275 905 |
-| 03 | Politique et programmation de l’immobilier et des moyens |  | 243 117 707 | 28 160 000 |  | 271 277 707 | 404 327 707 |
-| + |  |  | 313 526 980 | 27 555 109 |  |  | 341 082 089 |
-| + | généraux (libellé modifié) |  |  |  |  |  |  |
-| 04 | Politique et gestion des systèmes d’information et des réseaux |  | 10 300 000 |  |  | 10 300 000 | 10 300 000 |
-| + |  |  | 9 953 328 | 1 245 185 |  |  | 11 198 513 |
-| + | informatiques (libellé modifié) |  |  |  |  |  |  |
-| 05 | Politique des ressources humaines et formation (libellé modifié) | 77 062 000 | 35 444 000 |  | 500 000 | 113 006 000 | 113 406 000 |
-| + |  | 81 588 091 | 44 472 866 | 4 269 669 | 164 637 |  | 130 495 263 |
-| 06 | Action européenne et internationale (libellé modifié) |  | 1 210 000 |  |  | 1 210 000 | 1 210 000 |
-| + |  |  | 648 686 |  |  |  | 648 686 |
-| 07 | Personnels oeuvrant pour les politiques du programme "soutien | 529 802 170 |  |  |  | 529 802 170 | 533 362 170 |
-| + |  | 512 759 926 |  |  |  |  | 512 759 926 |
-| + | et pilotage des politiques d’équipement" (libellé modifié) |  |  |  |  |  |  |
-| 08 | Personnels oeuvrant pour les politiques du programme "réseau | 1 391 379 000 |  |  |  | 1 391 379 000 | 1 417 589 000 |
-| + |  | 1 413 248 614 |  |  |  |  | 1 413 248 614 |
-| + | routier national" |  |  |  |  |  |  |
-| 09 | Personnels oeuvrant pour les politiques du programme "sécurité | 132 240 000 |  |  |  | 132 240 000 | 132 240 000 |
-| + |  | 128 361 275 |  |  |  |  | 128 361 275 |
-| + | routière" |  |  |  |  |  |  |
-| 10 | Personnels oeuvrant pour les politiques du programme | 340 110 000 |  |  |  | 340 110 000 | 340 380 000 |
-| + |  | 319 790 134 |  |  |  |  | 319 790 134 |
-| + | "transports terrestres et maritimes" |  |  |  |  |  |  |
-| 11 | Personnels oeuvrant pour les politiques du programme "sécurité | 166 386 071 |  |  |  | 166 386 071 | 166 386 071 |
-| + |  | 142 598 047 |  |  |  |  | 142 598 047 |
-| + | et affaires maritimes" |  |  |  |  |  |  |
-| 12 | Personnels oeuvrant pour les politiques du programme "stratégie | 45 626 920 |  |  |  | 45 626 920 | 45 626 920 |
-| + |  | 55 256 373 |  |  |  |  | 55 256 373 |
-| + | en matière d’équipement" |  |  |  |  |  |  |
-| 13 | Personnels oeuvrant pour les politiques du programme | 826 062 000 |  |  |  | 826 062 000 | 826 062 000 |
-| + |  | 802 396 495 |  |  |  |  | 802 396 495 |
-| + | "aménagement, urbanisme et ingéniérie publique" |  |  |  |  |  |  |
-| 14 | Personnels oeuvrant pour les politiques du programme | 2 539 000 |  |  |  | 2 539 000 | 2 539 000 |
-| + | "recherche dans les domaines des transports, de l’équipement et de l’habitat" |  |  |  |  |  |  |
-| 15 | Personnels relevant du programme |  |  |  |  |  |  |
-| + | "développement et amélioration de l’offre de logement" de la mission | 129 472 630 |  |  |  |  | 129 472 630 |
-| + | "ville et logement" |  |  |  |  |  |  |
-| 16 | Personnels relevant du programme |  |  |  |  |  |  |
-| + | "Conduite et pilotage des politiques environnementales et développement durable" de la mission "écologie et développement durable" | 85 706 142 |  |  |  |  | 85 706 142 |
-| + | Personnels relevant du programme |  |  |  |  |  |  |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 17 | "conduite et pilotage des politiques ’ " de lagriculture de la mission |  |  |  |  |  |  |
-| + | "agriculture, pêche, forêt et affaires rurales" |  |  |  |  |  |  |
-| 178 | "Pceorsnodnuniteel se tr eplielovtaangte d due psr pooglriatimqumees ’ " d"pea ltraigmroiciunletsu"r ede d lea lma imssisiosnio n | 765 726 |  |  |  |  | 765 726 |
-| + |  | 8 161 961 |  |  |  |  | 8 161 961 |
-| + | ""cauglrtiucruelt"ure, pêche, forêt et affaires l " ruraes |  |  |  |  |  |  |
-| 19 | Personnels relevant du programme |  |  |  |  |  |  |
-| + | "transmission des savoirs et démocratisation de la culture" de la mission "culture" | 9 910 855 |  |  |  |  | 9 910 855 |
-| 20 | Personnels relevant du programme |  |  |  |  |  |  |
-| + | "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" | 2 469 645 |  |  |  |  | 2 469 645 |
-| + |  | 1 378 233 |  |  |  |  | 1 378 233 |
-| Totaux des CP prévus en LFI |  | 3 511 207 161 | 295 771 707 | 28 160 000 | 500 000 | 3 835 638 868 | 3 999 128 868 |
-| Totaux des CP consommés |  | 3 693 864 147 | 375 303 790 | 33 408 925 | 164 637 |  | 4 102 741 499 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Stratégie et fonctions d’état-major (libellé modifié) | Prévision LFI 2006 |  | 3 100 000 |  |  | 3 100 000 | 3 100 000 |
+| + |  | Consommation 2006 |  | 496 559 | 268 428 |  |  | 764 987 |
+| 02 | Fonction juridique | Prévision LFI 2006 |  | 2 600 000 |  |  | 2 600 000 | 2 600 000 |
+| + |  | Consommation 2006 |  | 6 205 371 | 70 534 |  |  | 6 275 905 |
+| 03 | Politique et programmation de l’immobilier et des moyens généraux (libellé modifié) | Prévision LFI 2006 |  | 243 117 707 | 28 160 000 |  | 271 277 707 | 404 327 707 |
+| + |  | Consommation 2006 |  | 313 526 980 | 27 555 109 |  |  | 341 082 089 |
+| 04 | Politique et gestion des systèmes d’information et des réseaux informatiques (libellé modifié) | Prévision LFI 2006 |  | 10 300 000 |  |  | 10 300 000 | 10 300 000 |
+| + |  | Consommation 2006 |  | 9 953 328 | 1 245 185 |  |  | 11 198 513 |
+| 05 | Politique des ressources humaines et formation (libellé modifié) | Prévision LFI 2006 | 77 062 000 | 35 444 000 |  | 500 000 | 113 006 000 | 113 406 000 |
+| + |  | Consommation 2006 | 81 588 091 | 44 472 866 | 4 269 669 | 164 637 |  | 130 495 263 |
+| 06 | Action européenne et internationale (libellé modifié) | Prévision LFI 2006 |  | 1 210 000 |  |  | 1 210 000 | 1 210 000 |
+| + |  | Consommation 2006 |  | 648 686 |  |  |  | 648 686 |
+| 07 | Personnels oeuvrant pour les politiques du programme "soutien et pilotage des politiques d’équipement" (libellé modifié) | Prévision LFI 2006 | 529 802 170 |  |  |  | 529 802 170 | 533 362 170 |
+| + |  | Consommation 2006 | 512 759 926 |  |  |  |  | 512 759 926 |
+| 08 | Personnels oeuvrant pour les politiques du programme "réseau routier national" | Prévision LFI 2006 | 1 391 379 000 |  |  |  | 1 391 379 000 | 1 417 589 000 |
+| + |  | Consommation 2006 | 1 413 248 614 |  |  |  |  | 1 413 248 614 |
+| 09 | Personnels oeuvrant pour les politiques du programme "sécurité routière" | Prévision LFI 2006 | 132 240 000 |  |  |  | 132 240 000 | 132 240 000 |
+| + |  | Consommation 2006 | 128 361 275 |  |  |  |  | 128 361 275 |
+| 10 | Personnels oeuvrant pour les politiques du programme "transports terrestres et maritimes" | Prévision LFI 2006 | 340 110 000 |  |  |  | 340 110 000 | 340 380 000 |
+| + |  | Consommation 2006 | 319 790 134 |  |  |  |  | 319 790 134 |
+| 11 | Personnels oeuvrant pour les politiques du programme "sécurité et affaires maritimes" | Prévision LFI 2006 | 166 386 071 |  |  |  | 166 386 071 | 166 386 071 |
+| + |  | Consommation 2006 | 142 598 047 |  |  |  |  | 142 598 047 |
+| 12 | Personnels oeuvrant pour les politiques du programme "stratégie en matière d’équipement" | Prévision LFI 2006 | 45 626 920 |  |  |  | 45 626 920 | 45 626 920 |
+| + |  | Consommation 2006 | 55 256 373 |  |  |  |  | 55 256 373 |
+| 13 | Personnels oeuvrant pour les politiques du programme "aménagement, urbanisme et ingéniérie publique" | Prévision LFI 2006 | 826 062 000 |  |  |  | 826 062 000 | 826 062 000 |
+| + |  | Consommation 2006 | 802 396 495 |  |  |  |  | 802 396 495 |
+| 14 | Personnels oeuvrant pour les politiques du programme "recherche dans les domaines des transports, de l’équipement et de l’habitat" | Prévision LFI 2006 | 2 539 000 |  |  |  | 2 539 000 | 2 539 000 |
+| 15 | Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" | Consommation 2006 | 129 472 630 |  |  |  |  | 129 472 630 |
+| 16 | Personnels relevant du programme "Conduite et pilotage des politiques environnementales et développement durable" de la mission "écologie et développement durable" | Consommation 2006 | 85 706 142 |  |  |  |  | 85 706 142 |
+| 17 | Personnels relevant du programme "conduite et pilotage des politiques de l’agriculture" de la mission "agriculture, pêche, forêt et affaires rurales" | Consommation 2006 | 765 726 |  |  |  |  | 765 726 |
+| 18 | Personnels relevant du programme "patrimoines" de la mission "culture" | Consommation 2006 | 8 161 961 |  |  |  |  | 8 161 961 |
+| 19 | Personnels relevant du programme "transmission des savoirs et démocratisation de la culture" de la mission "culture" | Consommation 2006 | 9 910 855 |  |  |  |  | 9 910 855 |
+| 20 | Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" | Consommation 2006 | 2 469 645 |  |  |  |  | 2 469 645 |
+|  |  | Consommation 2006 | 1 378 233 |  |  |  |  | 1 378 233 |
+| Totaux des CP prévus en LFI |  |  | 3 511 207 161 | 295 771 707 | 28 160 000 | 500 000 | 3 835 638 868 | 3 999 128 868 |
+| Totaux des CP consommés |  |  | 3 693 864 147 | 375 303 790 | 33 408 925 | 164 637 |  | 4 102 741 499 |
 <!-- /tableau -->
 
 <!-- p. 279 -->
@@ -9181,64 +9135,51 @@ Analyse des résultats : Le nombre de connexions est en constante évolution dep
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p295-t221 pages=295-296 -->
+<!-- tableau id=p295-t221 pages=295-296 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Stratégie et fonctions d’état-major (libellé modifié) |  | 12 032 000 | 13 702 000 |  | 11 697 000 | 13 367 000 |
-| + |  |  | 10 934 216 | 10 934 216 |  | 10 496 151 | 10 496 151 |
-| 02 | Fonction juridique |  | 3 900 000 | 3 900 000 |  | 3 900 000 | 3 900 000 |
-| + |  |  | 5 543 320 | 5 543 320 |  | 5 599 589 | 5 599 589 |
-| 03 | Politique et programmation de l’immobilier et des moyens |  | 287 157 583 | 379 887 583 |  | 271 551 268 | 364 281 268 |
-| + |  |  | 417 053 502 | 417 053 502 |  | 399 293 779 | 399 293 779 |
-| + | généraux (libellé modifié) |  |  |  |  |  |  |
-| 04 | Politique et gestion des systèmes d’information et des |  | 26 013 000 | 26 013 000 |  | 28 210 000 | 28 210 000 |
-| + |  |  | 22 887 607 | 22 887 607 |  | 26 789 221 | 26 789 221 |
-| + | réseaux informatiques (libellé modifié) |  |  |  |  |  |  |
-| 05 | Politique des ressources humaines et formation (libellé | 86 180 000 | 68 474 585 | 155 104 585 | 86 180 000 | 68 574 585 | 155 204 585 |
-| + |  | 84 838 106 | 64 838 065 | 149 676 171 | 84 838 106 | 66 336 653 | 151 174 759 |
-| + | modifié) |  |  |  |  |  |  |
-| 06 | Action européenne et internationale (libellé modifié) |  | 1 755 000 | 1 755 000 |  | 1 680 000 | 1 680 000 |
-| + |  |  | 582 736 | 582 736 |  | 635 885 | 635 885 |
-| 07 | Personnels oeuvrant pour les politiques du programme | 526 302 179 | 0 | 529 862 179 | 526 302 179 | 0 | 529 862 179 |
-| + |  | 596 734 500 | 0 | 596 734 500 | 596 734 500 | 0 | 596 734 500 |
-| + | "soutien et pilotage des politiques d’équipement" (libellé modifié) |  |  |  |  |  |  |
-| 08 | Personnels oeuvrant pour les politiques du programme | 467 803 235 | 0 | 468 913 235 | 467 803 235 | 0 | 468 913 235 |
-| + |  | 435 808 004 | 0 | 435 808 004 | 435 808 004 | 0 | 435 808 004 |
-| + | "réseau routier national" |  |  |  |  |  |  |
-| 09 | Personnels oeuvrant pour les politiques du programme | 132 948 849 | 0 | 132 948 849 | 132 948 849 | 0 | 132 948 849 |
-| + |  | 150 145 777 | 0 | 150 145 777 | 150 145 777 | 0 | 150 145 777 |
-| + | "sécurité routière" |  |  |  |  |  |  |
-| 10 | Personnels oeuvrant pour les politiques du programme | 333 414 067 | 0 | 333 684 067 | 333 414 067 | 0 | 333 684 067 |
-| + |  | 328 886 074 | 0 | 328 886 074 | 328 886 074 | 0 | 328 886 074 |
-| + | "transports terrestres et maritimes" |  |  |  |  |  |  |
-| 11 | Personnels oeuvrant pour les politiques du programme | 154 398 346 | 0 | 154 398 346 | 154 398 346 | 0 | 154 398 346 |
-| + |  | 145 252 794 | 0 | 145 252 794 | 145 252 794 | 0 | 145 252 794 |
-| + | "sécurité et affaires maritimes" |  |  |  |  |  |  |
-| 13 | Personnels oeuvrant pour les politiques du programme | 788 529 955 | 0 | 788 529 955 | 788 529 955 | 0 | 788 529 955 |
-| + |  | 810 681 419 | 0 | 810 681 419 | 810 681 419 | 0 | 810 681 419 |
-| + | "aménagement, urbanisme et ingéniérie publique" |  |  |  |  |  |  |
-| 14 | Personnels oeuvrant pour les politiques du programme | 2 450 466 | 0 | 2 450 466 | 2 450 466 | 0 | 2 450 466 |
-| + |  | 2 894 694 | 0 | 2 894 694 | 2 894 694 | 0 | 2 894 694 |
-| + | "recherche dans les domaines des transports, de l’équipement et de l’habitat" |  |  |  |  |  |  |
-| 15 | Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" | 148 382 069 | 0 | 148 382 069 | 148 382 069 | 0 | 148 382 069 |
-| 16 | Personnels relevant du programme "Conduite et pilotage des politiques environnementales et développement durable" de la mission "écologie et développement durable" | 86 339 303 | 0 | 86 339 303 | 86 339 303 | 0 | 86 339 303 |
-| + | Personnels relevant du |  |  |  |  |  |  |
-| 17 | programme "conduite et pilotage des politiques de l’agriculture" de la mission "agriculture, pêche, forêt et affaires rurales" |  |  |  |  |  |  |
-| 17 18 | programme "conduite et Personnels relevant du pilotage des politiques de programme "patrimoines" de la l’agriculture" de la mission | 936 922 | 0 | 936 922 | 936 922 | 0 | 936 922 |
-| + |  | 7 680 700 | 0 | 7 680 700 | 7 680 700 | 0 | 7 680 700 |
-| + | mission "culture" |  |  |  |  |  |  |
-| 19 | "agriculture, pêche, forêt et Personnels relevant du affaires rurales" programme "transmission des savoirs et démocratisation de la culture" de la mission "culture" | 9 506 693 | 0 | 9 506 693 | 9 506 693 | 0 | 9 506 693 |
-| 20 | Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" | 2 506 433 | 0 | 2 506 433 | 2 506 433 | 0 | 2 506 433 |
-| 21 | Personnels relevant du programme "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" | 1 233 469 | 0 | 1 233 469 | 1 233 469 | 0 | 1 233 469 |
-| + |  | 1 082 637 084 | 0 | 1 132 237 084 | 1 082 637 084 | 0 | 1 132 237 084 |
-| + |  | 950 581 059 | 0 | 950 581 059 | 950 581 059 | 0 | 950 581 059 |
-| Totaux des crédits prévus en LFI |  | 3 574 664 181 | 399 332 168 | 4 123 386 349 | 3 574 664 181 | 385 612 853 | 4 109 667 034 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+265 364 741 | \+97 402 072 | \+362 766 813 | \+265 364 741 | \+96 282 212 | \+361 646 953 |
-| Totaux des crédits ouverts |  | 3 840 028 922 | 496 734 240 | 4 336 763 162 | 3 840 028 922 | 481 895 065 | 4 321 923 987 |
-| Totaux des crédits consommés |  | 3 762 408 016 | 521 839 446 | 4 284 247 462 | 3 762 408 016 | 509 151 278 | 4 271 559 294 |
-| Crédits consommés - crédits ouverts |  | -77 620 906 | \+25 105 206 | -52 515 700 | -77 620 906 | \+27 256 213 | -50 364 693 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Stratégie et fonctions d’état-major (libellé modifié) | Prévision LFI |  | 12 032 000 | 13 702 000 |  | 11 697 000 | 13 367 000 |
+| + |  | Consommation |  | 10 934 216 | 10 934 216 |  | 10 496 151 | 10 496 151 |
+| 02 | Fonction juridique | Prévision LFI |  | 3 900 000 | 3 900 000 |  | 3 900 000 | 3 900 000 |
+| + |  | Consommation |  | 5 543 320 | 5 543 320 |  | 5 599 589 | 5 599 589 |
+| 03 | Politique et programmation de l’immobilier et des moyens généraux (libellé modifié) | Prévision LFI |  | 287 157 583 | 379 887 583 |  | 271 551 268 | 364 281 268 |
+| + |  | Consommation |  | 417 053 502 | 417 053 502 |  | 399 293 779 | 399 293 779 |
+| 04 | Politique et gestion des systèmes d’information et des réseaux informatiques (libellé modifié) | Prévision LFI |  | 26 013 000 | 26 013 000 |  | 28 210 000 | 28 210 000 |
+| + |  | Consommation |  | 22 887 607 | 22 887 607 |  | 26 789 221 | 26 789 221 |
+| 05 | Politique des ressources humaines et formation (libellé modifié) | Prévision LFI | 86 180 000 | 68 474 585 | 155 104 585 | 86 180 000 | 68 574 585 | 155 204 585 |
+| + |  | Consommation | 84 838 106 | 64 838 065 | 149 676 171 | 84 838 106 | 66 336 653 | 151 174 759 |
+| 06 | Action européenne et internationale (libellé modifié) | Prévision LFI |  | 1 755 000 | 1 755 000 |  | 1 680 000 | 1 680 000 |
+| + |  | Consommation |  | 582 736 | 582 736 |  | 635 885 | 635 885 |
+| 07 | Personnels oeuvrant pour les politiques du programme "soutien et pilotage des politiques d’équipement" (libellé modifié) | Prévision LFI | 526 302 179 | 0 | 529 862 179 | 526 302 179 | 0 | 529 862 179 |
+| + |  | Consommation | 596 734 500 | 0 | 596 734 500 | 596 734 500 | 0 | 596 734 500 |
+| 08 | Personnels oeuvrant pour les politiques du programme "réseau routier national" | Prévision LFI | 467 803 235 | 0 | 468 913 235 | 467 803 235 | 0 | 468 913 235 |
+| + |  | Consommation | 435 808 004 | 0 | 435 808 004 | 435 808 004 | 0 | 435 808 004 |
+| 09 | Personnels oeuvrant pour les politiques du programme "sécurité routière" | Prévision LFI | 132 948 849 | 0 | 132 948 849 | 132 948 849 | 0 | 132 948 849 |
+| + |  | Consommation | 150 145 777 | 0 | 150 145 777 | 150 145 777 | 0 | 150 145 777 |
+| 10 | Personnels oeuvrant pour les politiques du programme "transports terrestres et maritimes" | Prévision LFI | 333 414 067 | 0 | 333 684 067 | 333 414 067 | 0 | 333 684 067 |
+| + |  | Consommation | 328 886 074 | 0 | 328 886 074 | 328 886 074 | 0 | 328 886 074 |
+| 11 | Personnels oeuvrant pour les politiques du programme "sécurité et affaires maritimes" | Prévision LFI | 154 398 346 | 0 | 154 398 346 | 154 398 346 | 0 | 154 398 346 |
+| + |  | Consommation | 145 252 794 | 0 | 145 252 794 | 145 252 794 | 0 | 145 252 794 |
+| 13 | Personnels oeuvrant pour les politiques du programme "aménagement, urbanisme et ingéniérie publique" | Prévision LFI | 788 529 955 | 0 | 788 529 955 | 788 529 955 | 0 | 788 529 955 |
+| + |  | Consommation | 810 681 419 | 0 | 810 681 419 | 810 681 419 | 0 | 810 681 419 |
+| 14 | Personnels oeuvrant pour les politiques du programme "recherche dans les domaines des transports, de l’équipement et de l’habitat" | Prévision LFI | 2 450 466 | 0 | 2 450 466 | 2 450 466 | 0 | 2 450 466 |
+| + |  | Consommation | 2 894 694 | 0 | 2 894 694 | 2 894 694 | 0 | 2 894 694 |
+| 15 | Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" | Consommation | 148 382 069 | 0 | 148 382 069 | 148 382 069 | 0 | 148 382 069 |
+| 16 | Personnels relevant du programme "Conduite et pilotage des politiques environnementales et développement durable" de la mission "écologie et développement durable" | Consommation | 86 339 303 | 0 | 86 339 303 | 86 339 303 | 0 | 86 339 303 |
+| 17 | Personnels relevant du programme "conduite et pilotage des politiques de l’agriculture" de la mission "agriculture, pêche, forêt et affaires rurales" | Consommation | 936 922 | 0 | 936 922 | 936 922 | 0 | 936 922 |
+| 18 | Personnels relevant du programme "patrimoines" de la mission "culture" | Consommation | 7 680 700 | 0 | 7 680 700 | 7 680 700 | 0 | 7 680 700 |
+| 19 | Personnels relevant du programme "transmission des savoirs et démocratisation de la culture" de la mission "culture" | Consommation | 9 506 693 | 0 | 9 506 693 | 9 506 693 | 0 | 9 506 693 |
+| 20 | Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" | Consommation | 2 506 433 | 0 | 2 506 433 | 2 506 433 | 0 | 2 506 433 |
+| 21 | Personnels relevant du programme "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" | Consommation | 1 233 469 | 0 | 1 233 469 | 1 233 469 | 0 | 1 233 469 |
+|  |  | Prévision LFI | 1 082 637 084 | 0 | 1 132 237 084 | 1 082 637 084 | 0 | 1 132 237 084 |
+| + |  | Consommation | 950 581 059 | 0 | 950 581 059 | 950 581 059 | 0 | 950 581 059 |
+| Totaux des crédits prévus en LFI |  |  | 3 574 664 181 | 399 332 168 | 4 123 386 349 | 3 574 664 181 | 385 612 853 | 4 109 667 034 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+265 364 741 | \+97 402 072 | \+362 766 813 | \+265 364 741 | \+96 282 212 | \+361 646 953 |
+| Totaux des crédits ouverts |  |  | 3 840 028 922 | 496 734 240 | 4 336 763 162 | 3 840 028 922 | 481 895 065 | 4 321 923 987 |
+| Totaux des crédits consommés |  |  | 3 762 408 016 | 521 839 446 | 4 284 247 462 | 3 762 408 016 | 509 151 278 | 4 271 559 294 |
+| Crédits consommés - crédits ouverts |  |  | -77 620 906 | \+25 105 206 | -52 515 700 | -77 620 906 | \+27 256 213 | -50 364 693 |
 <!-- /tableau -->
 
 <!-- p. 296 -->

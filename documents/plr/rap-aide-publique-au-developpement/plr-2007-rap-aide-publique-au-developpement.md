@@ -2388,15 +2388,15 @@ Observations : La restitution des consommations d’AE en 2007 dont dispose le M
 <!-- tableau id=p081-t637 pages=81-82 lignes="Prévision LFI 2007|Consommation 2007" -->
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Animation et coordination de l’aide au développement | Prévision LFI 2007 | 29 324 690 | 6 741 82 | 4 |  | 36 066 514 | 36 196 514 |
-| + |  | Consommation 2007 | 39 878 955 | 14 425 83 | 9 -3 889 | -1 058 414 |  | 53 242 491 |
-| 02 | Affirmation de la dimension culturelle du développement | Prévision LFI 2007 | 78 863 772 | 35 655 00 | 0 | 69 945 851 | 184 464 623 | 184 634 623 |
-| + |  | Consommation 2007 | 72 813 466 | 37 899 63 | 3 28 311 | 101 949 401 |  | 212 690 811 |
+| 01 | Animation et coordination de l’aide au développement | Prévision LFI 2007 | 29 324 690 | 6 741 824 |  |  | 36 066 514 | 36 196 514 |
+| + |  | Consommation 2007 | 39 878 955 | 14 425 839 | -3 889 | -1 058 414 |  | 53 242 491 |
+| 02 | Affirmation de la dimension culturelle du développement | Prévision LFI 2007 | 78 863 772 | 35 655 000 |  | 69 945 851 | 184 464 623 | 184 634 623 |
+| + |  | Consommation 2007 | 72 813 466 | 37 899 633 | 28 311 | 101 949 401 |  | 212 690 811 |
 | 03 | Promotion de l’enseignement supérieur et recherche au service du développement | Prévision LFI 2007 | 34 758 477 | 9 774 000 |  | 85 483 532 | 130 016 009 | 130 016 009 |
 | + |  | Consommation 2007 | 32 117 542 | 7 938 358 |  | 93 945 428 |  | 134 001328 |
 | 04 | Aide en faveur du développement durable et lutte contre la pauvreté et les inégalités | Prévision LFI 2007 | 89 963 118 | 6 440 000 |  | 803 747 777 | 900 150 895 | 900 150 895 |
 | + |  | Consommation 2007 | 83 143 802 | 1 764 800 |  | 704 046 883 |  | 788 955 485 |
-| 05 Prévision LFI 2007 Consommation 2007 | Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement | Prévision LFI 2007 | 8 653 590 | 250 00 | 0 | 810 662 764 | 819 566 354 | 819 566 354 |
+| 05 | Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement | Prévision LFI 2007 | 8 653 590 | 250 000 |  | 810 662 764 | 819 566 354 | 819 566 354 |
 | + |  | Consommation 2007 | 6 507 856 |  |  | 823 749 284 |  | 830 257 140 |
 | 06 | Aide aux populations touchées par les crises | Prévision LFI 2007 | 1 208 134 |  |  | 68 514 852 | 69 722 986 | 69 722 986 |
 | + |  | Consommation 2007 | 2 157 000 | 603 644 |  | 68 307 091 |  | 71 067 735 |

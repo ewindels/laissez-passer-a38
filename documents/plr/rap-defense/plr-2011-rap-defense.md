@@ -15423,7 +15423,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2011 |  | 53 162 061 | 27 653 744 |  | 80 815 805 |  |
 | › 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) | Prévision LFI 2011 |  |  | 11 760 000 |  | 11 760 000 | 11 760 000 |
 | + |  | Consommation 2011 |  | 379 452 | -279 619 |  | 99 833 |  |
-| › 07-34 | Communiquer - Poste radio VHF 4ème génération (PR4G-VS4-IP) |  |  | 94 291 | 232 990 |  | 327 281 |  |
+| › 07-34 | Communiquer - Poste radio VHF 4ème génération (PR4G-VS4-IP) | Consommation 2011 |  | 94 291 | 232 990 |  | 327 281 |  |
 | › 07-35 | Communiquer - Autres opérations | Prévision LFI 2011 |  | 144 181 342 | 360 768 950 |  | 504 950 292 | 505 747 333 |
 | + |  | Consommation 2011 |  | 282 476 139 | 40 092 848 | 356 734 | 322 925 721 |  |
 | › 07-36 | Communiquer - CONTACT (nouveau) | Prévision LFI 2011 |  | 32 870 000 |  |  | 32 870 000 | 32 870 000 |
@@ -15442,17 +15442,18 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2011 |  | 38 102 518 | 14 441 482 |  | 52 544 000 |  |
 | › 08-46 | Assurer la mobilité - Rénovation Cougar | Prévision LFI 2011 |  |  | 48 000 000 |  | 48 000 000 | 48 000 000 |
 | + |  | Consommation 2011 |  | 2 504 725 | 41 802 370 |  | 44 307 095 |  |
-| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 |  |  | 39 515 052 | 180 539 323 152 588 717 | 0 | 180 539 323 192 103 769 | 180 539 323 |
+| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2011 |  |  | 180 539 323 |  | 180 539 323 | 180 539 323 |
+| + |  | Consommation 2011 |  | 39 515 052 | 152 588 717 | 0 | 192 103 769 |  |
 | › 08-48 | Assurer la mobilité - Autres opérations | Prévision LFI 2011 |  |  | 108 580 000 |  | 108 580 000 | 108 580 000 |
 | + |  | Consommation 2011 |  | 31 049 951 | 56 757 500 |  | 87 807 451 |  |
 | › 08-51 | Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2011 |  |  | 768 185 127 |  | 768 185 127 | 768 185 127 |
 | + |  | Consommation 2011 |  | 37 850 | 1 791 053 |  | 1 828 903 |  |
 | › 08-53 | Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2011 |  | 21 484 568 |  |  | 21 484 568 | 21 484 568 |
 | + |  | Consommation 2011 |  | 30 697 946 | 2 603 056 |  | 33 301 002 |  |
-| › 08-54 | Plan de relance - Projection |  |  | 9 153 820 | -105 797 |  | 9 048 023 |  |
+| › 08-54 | Plan de relance - Projection | Consommation 2011 |  | 9 153 820 | -105 797 |  | 9 048 023 |  |
 | 09 | Engagement et combat | Prévision LFI 2011 |  | 234 963 000 | 2 864 361 414 |  | 3 099 324 414 | 3 101 074 903 |
 | + |  | Consommation 2011 |  | 794 251 784 | 2 342 622 924 | 24 980 400 | 3 161 855 108 |  |
-| › 09-56 | Frapper à distance - Missile de croisière naval (MDCN) |  |  | 4 960 486 | 5 476 942 | 195 000 | 10 632 428 |  |
+| › 09-56 | Frapper à distance - Missile de croisière naval (MDCN) | Consommation 2011 |  | 4 960 486 | 5 476 942 | 195 000 | 10 632 428 |  |
 | › 09-57 | Frapper à distance - Deuxième porte-avions(PA2) |  |  |  |  |  |  |  |
 | › 09-58 | Frapper à distance - Armement air-sol modulaire (AASM) | Prévision LFI 2011 |  |  | 100 000 |  | 100 000 | 100 000 |
 | + |  | Consommation 2011 |  | 7 873 116 | 23 262 257 | 20 000 | 31 155 373 |  |
@@ -15466,7 +15467,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2011 |  | 21 682 395 | 7 487 199 |  | 29 169 594 |  |
 | › 09-66 | Opérer en milieu hostile - Véhicule blindé de combat d’infanterie (VBCI) | Prévision LFI 2011 |  |  | 157 800 000 |  | 157 800 000 | 157 800 000 |
 | + |  | Consommation 2011 |  | 114 812 248 | 22 297 975 |  | 137 110 223 |  |
-| › 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC |  |  | 0 |  |  | 0 |  |
+| › 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC | Consommation 2011 |  | 0 |  |  | 0 |  |
 | › 09-68 | Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | Prévision LFI 2011 |  |  | 269 439 511 |  | 269 439 511 | 270 740 000 |
 | + |  | Consommation 2011 |  | 6 394 515 | 268 986 783 | 7 200 000 | 282 581 298 |  |
 | › 09-69 | Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2011 |  |  | 159 521 916 |  | 159 521 916 | 159 521 916 |
@@ -15482,7 +15483,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2011 |  | 301 204 | 992 431 019 |  | 992 732 223 |  |
 | › 09-75 | Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2011 |  | 115 523 000 | 321 527 709 |  | 437 050 709 | 437 350 709 |
 | + |  | Consommation 2011 |  | 220 525 370 | 207 963 465 | 15 357 000 | 443 845 835 |  |
-| › 09-76 | Plan de relance - Engagement |  |  | 17 837 | -28 223 |  | -10 386 |  |
+| › 09-76 | Plan de relance - Engagement | Consommation 2011 |  | 17 837 | -28 223 |  | -10 386 |  |
 | › 09-77 | Opérer en milieu hostile - SCORPION (nouveau) | Prévision LFI 2011 |  |  | 35 361 498 |  | 35 361 498 | 35 361 498 |
 | + |  | Consommation 2011 |  | 221 110 | 10 433 346 |  | 10 654 456 |  |
 | 10 | Protection et sauvegarde | Prévision LFI 2011 |  | 11 450 000 | 879 900 015 |  | 891 350 015 | 891 350 015 |
@@ -15518,7 +15519,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2011 | 46 550 327 | 1 709 766 |  |  | 48 260 093 |  |
 | 12 | Parts étrangères et programmes civils | Prévision LFI 2011 |  |  |  |  |  | 1 700 000 |
 | + |  | Consommation 2011 |  | -1 049 199 | -2 067 158 |  | -3 116 357 |  |
-| › 12-96 | Parts étrangères |  |  | -1 148 558 | -15 175 |  | -1 163 733 |  |
+| › 12-96 | Parts étrangères | Consommation 2011 |  | -1 148 558 | -15 175 |  | -1 163 733 |  |
 | › 12-97 | Programmes civils |  |  | 99 359 | -2 051 983 |  | -1 952 624 | 1 700 000 |
 | Total des AE prévues en LFI |  |  | 1 869 692 673 | 2 364 808 251 | 8 957 431 968 | 1 720 000 | 13 193 652 892 | 13 270 635 422 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+79 067 509 |  |  | \+79 067 509 |  |
@@ -15575,12 +15576,12 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | › 07-29 | Commander et conduire - Système d’information des armées (SIA) (nouveau) | Prévision LFI 2011 |  |  | 12 382 465 |  | 12 382 465 | 12 382 465 |
 | + |  | Consommation 2011 |  | 6 581 817 | 390 529 |  | 6 972 346 |  |
 | › 07-31 | Communiquer - SOCRATE |  |  |  |  |  |  |  |
-| › 07-32 | Communiquer - SYRACUSE III |  |  | 50 762 694 | 81 306 435 |  | 132 069 129 |  |
-| › 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) |  |  | 765 667 | 31 099 588 |  | 31 865 255 |  |
-| › 07-34 | Communiquer - Poste radio VHF 4ème génération (PR4G-VS4-IP) |  |  | 1 617 259 | 432 903 |  | 2 050 162 |  |
+| › 07-32 | Communiquer - SYRACUSE III | Consommation 2011 |  | 50 762 694 | 81 306 435 |  | 132 069 129 |  |
+| › 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) | Consommation 2011 |  | 765 667 | 31 099 588 |  | 31 865 255 |  |
+| › 07-34 | Communiquer - Poste radio VHF 4ème génération (PR4G-VS4-IP) | Consommation 2011 |  | 1 617 259 | 432 903 |  | 2 050 162 |  |
 | › 07-35 | Communiquer - Autres opérations | Prévision LFI 2011 |  | 155 129 | 53 031 397 |  | 53 186 526 | 53 983 567 |
 | + |  | Consommation 2011 |  | 138 642 020 | 114 998 790 | 356 734 | 253 997 544 |  |
-| › 07-36 | Communiquer - CONTACT (nouveau) |  |  | 1 379 185 | 13 810 |  | 1 392 995 |  |
+| › 07-36 | Communiquer - CONTACT (nouveau) | Consommation 2011 |  | 1 379 185 | 13 810 |  | 1 392 995 |  |
 | › 07-38 | Renseigner, surveiller, acquérir et reconnaître - HELIOS II | Prévision LFI 2011 |  |  | 4 288 475 |  | 4 288 475 | 4 288 475 |
 | + |  | Consommation 2011 |  | 2 841 691 | 724 620 |  | 3 566 311 |  |
 | › 07-39 | Renseigner, surveiller, acquérir et reconnaître - Autres opérations | Prévision LFI 2011 |  | 43 649 304 | 105 663 718 |  | 149 313 022 | 149 313 022 |
@@ -15595,7 +15596,8 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2011 |  | 56 345 167 | 94 053 377 |  | 150 398 544 |  |
 | › 08-46 | Assurer la mobilité - Rénovation Cougar | Prévision LFI 2011 |  | 3 230 000 | 34 023 636 |  | 37 253 636 | 37 253 636 |
 | + |  | Consommation 2011 |  | 4 822 421 | 24 237 025 |  | 29 059 446 |  |
-| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 |  |  | 7 490 345 | 362 642 243 281 594 777 | 3 143 859 | 362 642 243 292 228 981 | 362 642 243 |
+| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2011 |  |  | 362 642 243 |  | 362 642 243 | 362 642 243 |
+| + |  | Consommation 2011 |  | 7 490 345 | 281 594 777 | 3 143 859 | 292 228 981 |  |
 | › 08-48 | Assurer la mobilité - Autres opérations | Prévision LFI 2011 |  |  | 87 501 726 |  | 87 501 726 | 87 501 726 |
 | + |  | Consommation 2011 |  | 23 319 531 | 107 841 266 |  | 131 160 797 |  |
 | › 08-51 | Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2011 |  |  | 12 205 312 |  | 12 205 312 | 12 205 312 |
@@ -15621,7 +15623,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2011 |  | 48 023 740 | 92 714 224 |  | 140 737 964 |  |
 | › 09-66 | Opérer en milieu hostile - Véhicule blindé de combat d’infanterie (VBCI) | Prévision LFI 2011 |  |  | 343 756 389 |  | 343 756 389 | 343 756 389 |
 | + |  | Consommation 2011 |  | 58 089 908 | 259 216 280 |  | 317 306 188 |  |
-| › 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC |  |  | 166 |  |  | 166 |  |
+| › 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC | Consommation 2011 |  | 166 |  |  | 166 |  |
 | › 09-68 | Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | Prévision LFI 2011 |  | 3 420 000 | 213 542 161 |  | 216 962 161 | 218 262 650 |
 | + |  | Consommation 2011 |  | 13 357 345 | 105 096 557 | 2 314 229 | 120 768 131 |  |
 | › 09-69 | Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2011 |  |  | 28 481 100 |  | 28 481 100 | 28 481 100 |
@@ -15675,7 +15677,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2011 | 46 550 327 | 1 636 428 |  |  | 48 186 755 |  |
 | 12 | Parts étrangères et programmes civils | Prévision LFI 2011 |  |  |  |  |  | 1 700 000 |
 | + |  | Consommation 2011 |  | 10 573 589 | 39 454 041 |  | 50 027 630 |  |
-| › 12-96 | Parts étrangères |  |  | -871 838 | 60 461 |  | -811 377 |  |
+| › 12-96 | Parts étrangères | Consommation 2011 |  | -871 838 | 60 461 |  | -811 377 |  |
 | › 12-97 | Programmes civils |  |  | 11 445 427 | 39 393 580 |  | 50 839 007 | 1 700 000 |
 | Total des CP prévus en LFI |  |  | 1 869 692 673 | 1 019 115 969 | 7 821 524 867 | 1 720 000 | 10 712 053 509 | 10 789 036 039 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+79 067 509 |  |  | \+79 067 509 |  |
@@ -15731,12 +15733,12 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2010 |  | 55 739 391 | -33 220 537 |  |  | 22 518 854 |
 | › 07-28 | Commander et conduire - Autres opérations | Prévision LFI 2010 |  | 1 035 992 | 61 682 036 |  | 62 718 028 | 62 718 028 |
 | + |  | Consommation 2010 |  | 55 789 539 | 57 713 596 |  |  | 113 503 135 |
-| › 07-31 | Communiquer - SOCRATE |  |  |  | -361 640 |  |  | -361 640 |
+| › 07-31 | Communiquer - SOCRATE | Consommation 2010 |  |  | -361 640 |  |  | -361 640 |
 | › 07-32 | Communiquer - SYRACUSE III | Prévision LFI 2010 |  |  | 87 825 348 |  | 87 825 348 | 87 825 348 |
 | + |  | Consommation 2010 |  | 71 728 952 | 12 113 201 |  |  | 83 842 153 |
 | › 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) | Prévision LFI 2010 |  |  | 15 000 000 |  | 15 000 000 | 15 000 000 |
 | + |  | Consommation 2010 |  | 2 199 644 | -1 043 142 |  |  | 1 156 502 |
-| › 07-34 | Communiquer - Poste radio VHF 4ème génération (PR4G-VS4-IP) |  |  | -162 126 | 1 327 559 |  |  | 1 165 433 |
+| › 07-34 | Communiquer - Poste radio VHF 4ème génération (PR4G-VS4-IP) | Consommation 2010 |  | -162 126 | 1 327 559 |  |  | 1 165 433 |
 | › 07-35 | Communiquer - Autres opérations | Prévision LFI 2010 |  | 182 006 514 | 148 871 769 |  | 330 878 283 | 331 698 283 |
 | + |  | Consommation 2010 |  | 132 395 068 | 105 299 894 |  |  | 237 694 962 |
 | › 07-38 | Renseigner, surveiller, acquérir et reconnaître - HELIOS II | Prévision LFI 2010 |  |  | 275 952 |  | 275 952 | 275 952 |
@@ -15751,19 +15753,20 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2010 |  | 135 100 045 | 210 679 667 |  |  | 345 779 712 |
 | › 08-46 | Assurer la mobilité - Rénovation Cougar | Prévision LFI 2010 |  |  | 32 880 000 |  | 32 880 000 | 32 880 000 |
 | + |  | Consommation 2010 |  | -11 247 913 | 30 379 380 |  |  | 19 131 467 |
-| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 |  |  | 72 578 556 | 136 865 000 64 499 154 | 0 | 136 865 000 | 136 865 000 137 077 710 |
+| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2010 |  |  | 136 865 000 |  | 136 865 000 | 136 865 000 |
+| + |  | Consommation 2010 |  | 72 578 556 | 64 499 154 | 0 |  | 137 077 710 |
 | › 08-48 | Assurer la mobilité - Autres opérations | Prévision LFI 2010 |  |  | 85 060 000 |  | 85 060 000 | 85 060 000 |
 | + |  | Consommation 2010 |  | -5 912 683 | -143 748 975 |  |  | -149 661 658 |
 | › 08-51 | Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2010 |  |  | 194 000 000 |  | 194 000 000 | 194 000 000 |
 | + |  | Consommation 2010 |  | 12 339 587 | 145 552 131 |  |  | 157 891 718 |
 | › 08-53 | Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2010 |  |  | 14 150 000 |  | 14 150 000 | 14 150 000 |
 | + |  | Consommation 2010 |  | 10 651 009 | -7 945 174 |  |  | 2 705 835 |
-| › 08-54 | Plan de relance - Projection |  |  | 177 548 | -9 029 645 |  |  | -8 852 097 |
+| › 08-54 | Plan de relance - Projection | Consommation 2010 |  | 177 548 | -9 029 645 |  |  | -8 852 097 |
 | 09 | Engagement et combat | Prévision LFI 2010 |  | 116 960 000 | 3 210 043 670 |  | 3 327 003 670 | 3 344 943 670 |
 | + |  | Consommation 2010 |  | 852 169 152 | 572 781 881 | 14 755 213 |  | 1 439 706 246 |
 | › 09-56 | Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2010 |  |  | 25 900 000 |  | 25 900 000 | 25 900 000 |
 | + |  | Consommation 2010 |  | 22 075 069 | -22 195 661 | 120 000 |  | -592 |
-| › 09-57 | Frapper à distance - Deuxième porte-avions(PA2) |  |  | 1 076 771 | -2 305 072 |  |  | -1 228 301 |
+| › 09-57 | Frapper à distance - Deuxième porte-avions(PA2) | Consommation 2010 |  | 1 076 771 | -2 305 072 |  |  | -1 228 301 |
 | › 09-58 | Frapper à distance - Armement air-sol modulaire (AASM) | Prévision LFI 2010 |  |  | 35 500 000 |  | 35 500 000 | 35 500 000 |
 | + |  | Consommation 2010 |  | -25 088 776 | 23 181 171 |  |  | -1 907 605 |
 | › 09-59 | Frapper à distance - RAFALE | Prévision LFI 2010 |  |  | 1 696 580 000 |  | 1 696 580 000 | 1 696 580 000 |
@@ -15776,12 +15779,13 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2010 |  | 50 300 295 | -35 833 600 |  |  | 14 466 695 |
 | › 09-66 | Opérer en milieu hostile - Véhicule blindé de combat d’infanterie (VBCI) | Prévision LFI 2010 |  |  | 180 000 000 |  | 180 000 000 | 180 000 000 |
 | + |  | Consommation 2010 |  | -26 879 474 | 97 927 664 |  |  | 71 048 190 |
-| › 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC |  |  | 2 238 | -2 926 249 |  |  | -2 924 011 |
+| › 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC | Consommation 2010 |  | 2 238 | -2 926 249 |  |  | -2 924 011 |
 | › 09-68 | Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | Prévision LFI 2010 |  |  | 188 590 000 |  | 188 590 000 | 205 480 000 |
 | + |  | Consommation 2010 |  | 135 711 408 | 47 931 211 | 14 442 965 |  | 198 085 584 |
 | › 09-69 | Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2010 |  |  | 7 686 474 |  | 7 686 474 | 7 686 474 |
 | + |  | Consommation 2010 |  | 304 713 | 329 601 |  |  | 634 314 |
-| › 09-70 | Opérer en milieu hostile - Torpille MU 90 |  |  | -178 701 | 7 250 000 -1 814 931 |  | 7 250 000 | 7 500 000 -1 993 632 |
+| › 09-70 | Opérer en milieu hostile - Torpille MU 90 | Prévision LFI 2010 |  |  | 7 250 000 |  | 7 250 000 | 7 500 000 |
+| + |  | Consommation 2010 |  | -178 701 | -1 814 931 |  |  | -1 993 632 |
 | › 09-71 | Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2010 |  |  |  |  |  | 200 000 |
 | + |  | Consommation 2010 |  | 2 139 910 | -1 133 322 |  |  | 1 006 588 |
 | › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) | Prévision LFI 2010 |  |  | 3 900 000 |  | 3 900 000 | 3 900 000 |
@@ -15792,7 +15796,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2010 |  | 1 210 857 | 76 930 969 |  |  | 78 141 826 |
 | › 09-75 | Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2010 |  |  | 596 380 621 |  | 596 380 621 | 596 980 621 |
 | + |  | Consommation 2010 |  | 407 672 208 | 162 036 597 | 13 113 000 |  | 582 821 805 |
-| › 09-76 | Plan de relance - Engagement |  |  | -15 869 638 | 0 |  |  | -15 869 638 |
+| › 09-76 | Plan de relance - Engagement | Consommation 2010 |  | -15 869 638 | 0 |  |  | -15 869 638 |
 | 10 | Protection et sauvegarde | Prévision LFI 2010 |  |  | 1 025 730 049 |  | 1 025 730 049 | 1 025 730 049 |
 | + |  | Consommation 2010 |  | -474 157 028 | 912 006 666 | 7 105 090 |  | 444 954 728 |
 | › 10-78 | Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA) | Prévision LFI 2010 |  |  | 24 090 000 |  | 24 090 000 | 24 090 000 |
@@ -15805,7 +15809,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2010 |  | 1 236 937 | 65 432 675 |  |  | 66 669 612 |
 | › 10-84 | Assurer la protection des forces et des sites - Frégate anti-aérienne HORIZON | Prévision LFI 2010 |  |  | 11 700 000 |  | 11 700 000 | 11 700 000 |
 | + |  | Consommation 2010 |  | 19 028 160 | -17 682 100 |  |  | 1 346 060 |
-| › 10-85 | Assurer la protection des forces et des sites - Système principal de missiles anti-aériens (PAAMS) |  |  | -4 851 426 | 5 018 195 |  |  | 166 769 |
+| › 10-85 | Assurer la protection des forces et des sites - Système principal de missiles anti-aériens (PAAMS) | Consommation 2010 |  | -4 851 426 | 5 018 195 |  |  | 166 769 |
 | › 10-86 | Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l’homme | Prévision LFI 2010 |  |  | 172 030 000 |  | 172 030 000 | 172 030 000 |
 | + |  | Consommation 2010 |  | 80 001 589 | 47 876 050 |  |  | 127 877 639 |
 | 11 | Préparation et conduite des opérations d’armement | Prévision LFI 2010 | 1 842 417 409 | 119 139 083 | 103 714 802 | 1 800 000 | 2 067 071 294 | 2 128 146 294 |
@@ -15814,7 +15818,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2010 | 1 717 913 996 | 145 958 126 | 232 609 | 1 046 809 |  | 1 865 151 540 |
 | › 11-90 | Investissements pour les opérations d’armement | Prévision LFI 2010 |  | 25 524 778 | 103 714 802 |  | 129 239 580 | 129 239 580 |
 | + |  | Consommation 2010 |  | 102 664 766 | -5 909 350 | 170 145 |  | 96 925 561 |
-| › 11-91 | Soutien DGA autres programmes |  | 1 469 | 925 |  |  |  | 2 394 |
+| › 11-91 | Soutien DGA autres programmes | Consommation 2010 | 1 469 | 925 |  |  |  | 2 394 |
 | › 11-93 | Soutien - Expérimentation Terre | Prévision LFI 2010 | 46 285 853 | 3 722 489 |  |  | 50 008 342 | 50 008 342 |
 | + |  | Consommation 2010 | 46 073 730 | 2 679 383 | 0 |  |  | 48 753 113 |
 | › 11-94 | Soutien - Expérimentation Marine | Prévision LFI 2010 | 16 135 396 | 788 308 |  |  | 16 923 704 | 16 923 704 |
@@ -15825,7 +15829,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2010 |  | -3 127 128 | 30 769 734 |  |  | 27 642 606 |
 | › 12-96 | Parts étrangères | Prévision LFI 2010 |  |  |  |  |  | 0 |
 | + |  | Consommation 2010 |  | 322 771 | -2 664 451 |  |  | -2 341 680 |
-| › 12-97 | Programmes civils |  |  | -3 449 899 | 33 434 185 |  |  | 29 984 286 |
+| › 12-97 | Programmes civils | Consommation 2010 |  | -3 449 899 | 33 434 185 |  |  | 29 984 286 |
 | Total des AE prévues en LFI |  |  | 1 842 417 409 | 1 397 795 516 | 8 397 339 342 | 1 800 000 | 11 639 352 267 | 11 719 187 267 |
 | Total des AE consommées |  |  | 1 834 944 317 | 1 802 485 592 | 6 461 826 524 | 23 077 257 |  | 10 122 333 690 |
 <!-- /tableau -->
@@ -15875,7 +15879,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2010 |  | 12 799 158 | 9 239 216 |  |  | 22 038 374 |
 | › 07-28 | Commander et conduire - Autres opérations | Prévision LFI 2010 |  | 5 034 651 | 69 236 663 |  | 74 271 314 | 74 271 314 |
 | + |  | Consommation 2010 |  | 19 065 525 | 45 579 918 |  |  | 64 645 443 |
-| › 07-31 | Communiquer - SOCRATE |  |  |  | 0 |  |  | 0 |
+| › 07-31 | Communiquer - SOCRATE | Consommation 2010 |  |  | 0 |  |  | 0 |
 | › 07-32 | Communiquer - SYRACUSE III | Prévision LFI 2010 |  |  | 37 675 874 |  | 37 675 874 | 37 675 874 |
 | + |  | Consommation 2010 |  | 67 152 283 | 98 433 705 |  |  | 165 585 988 |
 | › 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) | Prévision LFI 2010 |  |  | 34 025 799 |  | 34 025 799 | 34 025 799 |
@@ -15896,19 +15900,20 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2010 |  | 41 829 634 | 165 232 381 |  |  | 207 062 015 |
 | › 08-46 | Assurer la mobilité - Rénovation Cougar | Prévision LFI 2010 |  |  | 31 719 244 |  | 31 719 244 | 31 719 244 |
 | + |  | Consommation 2010 |  | 4 864 520 | 15 316 941 |  |  | 20 181 461 |
-| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 |  |  | 10 813 490 | 295 434 946 362 982 149 | 2 708 221 | 295 434 946 | 295 434 946 376 503 860 |
+| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2010 |  |  | 295 434 946 |  | 295 434 946 | 295 434 946 |
+| + |  | Consommation 2010 |  | 10 813 490 | 362 982 149 | 2 708 221 |  | 376 503 860 |
 | › 08-48 | Assurer la mobilité - Autres opérations | Prévision LFI 2010 |  |  | 151 272 359 |  | 151 272 359 | 151 272 359 |
 | + |  | Consommation 2010 |  | 13 771 060 | 155 378 738 |  |  | 169 149 798 |
 | › 08-51 | Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2010 |  |  | 17 876 909 |  | 17 876 909 | 17 876 909 |
 | + |  | Consommation 2010 |  | 22 086 | 0 |  |  | 22 086 |
 | › 08-53 | Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2010 |  |  | 26 966 516 |  | 26 966 516 | 26 966 516 |
 | + |  | Consommation 2010 |  | 11 194 041 | 3 390 495 |  |  | 14 584 536 |
-| › 08-54 | Plan de relance - Projection |  |  | 6 819 613 | 116 568 783 |  |  | 123 388 396 |
+| › 08-54 | Plan de relance - Projection | Consommation 2010 |  | 6 819 613 | 116 568 783 |  |  | 123 388 396 |
 | 09 | Engagement et combat | Prévision LFI 2010 |  | 36 442 312 | 3 613 012 358 |  | 3 649 454 670 | 3 667 394 670 |
 | + |  | Consommation 2010 |  | 638 025 898 | 3 174 227 053 | 17 698 711 |  | 3 829 951 662 |
 | › 09-56 | Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2010 |  |  | 107 450 000 |  | 107 450 000 | 107 450 000 |
 | + |  | Consommation 2010 |  | 4 242 530 | 99 083 241 | 36 000 |  | 103 361 771 |
-| › 09-57 | Frapper à distance - Deuxième porte-avions(PA2) |  |  | 2 506 | 0 |  |  | 2 506 |
+| › 09-57 | Frapper à distance - Deuxième porte-avions(PA2) | Consommation 2010 |  | 2 506 | 0 |  |  | 2 506 |
 | › 09-58 | Frapper à distance - Armement air-sol modulaire (AASM) | Prévision LFI 2010 |  |  | 30 897 840 |  | 30 897 840 | 30 897 840 |
 | + |  | Consommation 2010 |  | 1 402 788 | 25 590 700 |  |  | 26 993 488 |
 | › 09-59 | Frapper à distance - RAFALE | Prévision LFI 2010 |  |  | 1 115 745 977 |  | 1 115 745 977 | 1 115 745 977 |
@@ -15921,7 +15926,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2010 |  | 28 502 162 | 93 278 671 |  |  | 121 780 833 |
 | › 09-66 | Opérer en milieu hostile - Véhicule blindé de combat d’infanterie (VBCI) | Prévision LFI 2010 |  |  | 329 187 841 |  | 329 187 841 | 329 187 841 |
 | + |  | Consommation 2010 |  | 46 946 584 | 327 907 125 |  |  | 374 853 709 |
-| › 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC |  |  | 2 069 | 0 |  |  | 2 069 |
+| › 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC | Consommation 2010 |  | 2 069 | 0 |  |  | 2 069 |
 | › 09-68 | Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | Prévision LFI 2010 |  |  | 174 370 403 |  | 174 370 403 | 191 260 403 |
 | + |  | Consommation 2010 |  | 14 868 894 | 259 844 731 | 2 310 126 |  | 277 023 751 |
 | › 09-69 | Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2010 |  |  | 38 089 264 |  | 38 089 264 | 38 089 264 |
@@ -15938,7 +15943,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2010 |  | 1 160 103 | 453 629 784 |  |  | 454 789 887 |
 | › 09-75 | Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2010 |  |  | 484 798 777 |  | 484 798 777 | 485 398 777 |
 | + |  | Consommation 2010 |  | 157 471 399 | 248 635 200 | 12 840 000 |  | 418 946 599 |
-| › 09-76 | Plan de relance - Engagement |  |  | 18 293 513 | 68 737 896 |  |  | 87 031 409 |
+| › 09-76 | Plan de relance - Engagement | Consommation 2010 |  | 18 293 513 | 68 737 896 |  |  | 87 031 409 |
 | 10 | Protection et sauvegarde | Prévision LFI 2010 |  | 13 900 000 | 673 625 401 |  | 687 525 401 | 687 525 401 |
 | + |  | Consommation 2010 |  | 97 781 758 | 504 860 693 | 2 734 829 |  | 605 377 280 |
 | › 10-78 | Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA) | Prévision LFI 2010 |  |  | 65 270 000 |  | 65 270 000 | 65 270 000 |
@@ -15961,7 +15966,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2010 | 1 717 913 996 | 169 804 073 | 1 019 751 | 1 046 809 |  | 1 889 784 629 |
 | › 11-90 | Investissements pour les opérations d’armement | Prévision LFI 2010 |  | 13 774 589 | 105 821 653 |  | 119 596 242 | 119 596 242 |
 | + |  | Consommation 2010 |  | 69 430 657 | 46 749 055 | 168 000 |  | 116 347 712 |
-| › 11-91 | Soutien DGA autres programmes |  | 1 469 | 925 |  |  |  | 2 394 |
+| › 11-91 | Soutien DGA autres programmes | Consommation 2010 | 1 469 | 925 |  |  |  | 2 394 |
 | › 11-93 | Soutien - Expérimentation Terre | Prévision LFI 2010 | 46 285 853 | 3 722 489 |  |  | 50 008 342 | 50 008 342 |
 | + |  | Consommation 2010 | 46 073 730 | 3 128 544 | 107 |  |  | 49 202 381 |
 | › 11-94 | Soutien - Expérimentation Marine | Prévision LFI 2010 | 16 135 396 | 788 308 |  |  | 16 923 704 | 16 923 704 |
@@ -15972,7 +15977,7 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | Consommation 2010 |  | 10 028 971 | 33 589 506 |  |  | 43 618 477 |
 | › 12-96 | Parts étrangères | Prévision LFI 2010 |  |  |  |  |  | 0 |
 | + |  | Consommation 2010 |  | 444 748 | 0 |  |  | 444 748 |
-| › 12-97 | Programmes civils |  |  | 9 584 223 | 33 589 506 |  |  | 43 173 729 |
+| › 12-97 | Programmes civils | Consommation 2010 |  | 9 584 223 | 33 589 506 |  |  | 43 173 729 |
 | Total des CP prévus en LFI |  |  | 1 842 417 409 | 851 505 390 | 8 648 072 946 | 1 800 000 | 11 343 795 745 | 11 423 630 745 |
 | Total des CP consommés |  |  | 1 834 944 317 | 1 803 438 800 | 8 364 281 239 | 26 181 439 |  | 12 028 845 795 |
 <!-- /tableau -->

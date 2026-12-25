@@ -530,25 +530,22 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p023-t493 pages=23 -->
+<!-- tableau id=p023-t493 pages=23 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |
-| 01 | Prévention de l’exclusion |  | 60 237 474 | 60 237 474 | 60 237 474 |
-| + |  |  | 64 218 593 |  | 64 218 593 |
-| 02 | Actions en faveur des plus vulnérables |  | 788 825 175 | 788 825 175 | 788 825 175 |
-| + |  |  | 1 206 640 631 |  | 1 206 640 631 |
-| 03 | Conduite et animation de la politique de lutte contre l’exclusion | 1 681 620 | 26 730 808 | 28 412 428 | 28 412 428 |
-| + |  | 1 805 773 | 26 909 526 |  | 28 715 299 |
-| 04 | Rapatriés |  | 168 005 500 | 168 005 500 | 168 005 500 |
-| + |  |  | 167 644 668 |  | 167 644 668 |
-| 05 | Actions en faveur de l’innovation, |  |  |  |  |
-| + | de l’expérimentation sociale et de l’économie sociale | 0 | 0 |  | 0 |
-| Total des CP prévus en LFI |  | 1 681 620 | 1 043 798 957 | 1 045 480 577 | 1 045 480 577 |
-| Total des CP consommés |  | 1 805 773 | 1 465 413 418 |  | 1 467 219 191 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prévention de l’exclusion | Prévision LFI 2007 |  | 60 237 474 | 60 237 474 | 60 237 474 |
+| + |  | Consommation 2007 |  | 64 218 593 |  | 64 218 593 |
+| 02 | Actions en faveur des plus vulnérables | Prévision LFI 2007 |  | 788 825 175 | 788 825 175 | 788 825 175 |
+| + |  | Consommation 2007 |  | 1 206 640 631 |  | 1 206 640 631 |
+| 03 | Conduite et animation de la politique de lutte contre l’exclusion | Prévision LFI 2007 | 1 681 620 | 26 730 808 | 28 412 428 | 28 412 428 |
+| + |  | Consommation 2007 | 1 805 773 | 26 909 526 |  | 28 715 299 |
+| 04 | Rapatriés | Prévision LFI 2007 |  | 168 005 500 | 168 005 500 | 168 005 500 |
+| + |  | Consommation 2007 |  | 167 644 668 |  | 167 644 668 |
+| 05 | Actions en faveur de l’innovation, de l’expérimentation sociale et de l’économie sociale | Consommation 2007 | 0 | 0 |  | 0 |
+| Total des CP prévus en LFI |  |  | 1 681 620 | 1 043 798 957 | 1 045 480 577 | 1 045 480 577 |
+| Total des CP consommés |  |  | 1 805 773 | 1 465 413 418 |  | 1 467 219 191 |
 <!-- /tableau -->
 
 <!-- p. 24 -->

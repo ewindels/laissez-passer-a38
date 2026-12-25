@@ -2138,48 +2138,40 @@ INDICATEUR 2.2 Evaluation de la performance des organismes mettant en oeuvre cet
 
 ##### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p069-t255 pages=69 -->
+<!-- tableau id=p069-t255 pages=69 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |  |
-| 01 | Animation du réseau et |  |  |  |  |  |  |
-| + | coordination de l’aide au développement | 37 570 946 | 120 385 753 | 129 087 |  |  | 158 085 786 |
-| 02 | Coopération bilatérale (libellé modifié) |  | 4 261 111 |  | 543 043 337 | 547 304 448 | 547 524 448 |
-| + |  | 59 670 622 |  |  | 65 345 743 |  | 125 016 365 |
-| 03 | Politiques et stratégies sectorielles |  |  |  |  |  |  |
-| + | bilatérales dans les pays de la ZSP et les PMA | 112 711 175 | 647 266 |  | 604 235 971 |  | 717 594 412 |
-| 05 | Coopération multilatérale |  | 52 080 000 |  | 475 889 000 | 527 969 000 | 527 969 000 |
-| + |  | 11 050 116 |  |  | 1 342 098 268 |  | 1 353 148 384 |
-| 06 | Aide humanitaire et alimentaire | 0 |  |  |  | 0 | 0 |
-| + |  |  | 6 719 112 | 826 | 44 289 167 |  | 51 009 105 |
-| Total des AE prévues en LFI |  | 228 325 359 | 56 341 111 |  | 1 890 932 337 | 2 175 598 807 | 2 175 818 807 |
-| Total des AE consommées |  | 221 002 859 | 127 752 131 | 129 913 | 2 055 969 149 |  | 2 404 854 052 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Animation du réseau et coordination de l’aide au développement | Consommation 2010 | 37 570 946 | 120 385 753 | 129 087 |  |  | 158 085 786 |
+| 02 | Coopération bilatérale (libellé modifié) | Prévision LFI 2010 |  | 4 261 111 |  | 543 043 337 | 547 304 448 | 547 524 448 |
+| + |  | Consommation 2010 | 59 670 622 |  |  | 65 345 743 |  | 125 016 365 |
+| 03 | Politiques et stratégies sectorielles bilatérales dans les pays de la ZSP et les PMA | Consommation 2010 | 112 711 175 | 647 266 |  | 604 235 971 |  | 717 594 412 |
+| 05 | Coopération multilatérale | Prévision LFI 2010 |  | 52 080 000 |  | 475 889 000 | 527 969 000 | 527 969 000 |
+| + |  | Consommation 2010 | 11 050 116 |  |  | 1 342 098 268 |  | 1 353 148 384 |
+| 06 | Aide humanitaire et alimentaire | Prévision LFI 2010 | 0 |  |  |  | 0 | 0 |
+| + |  | Consommation 2010 |  | 6 719 112 | 826 | 44 289 167 |  | 51 009 105 |
+| Total des AE prévues en LFI |  |  | 228 325 359 | 56 341 111 |  | 1 890 932 337 | 2 175 598 807 | 2 175 818 807 |
+| Total des AE consommées |  |  | 221 002 859 | 127 752 131 | 129 913 | 2 055 969 149 |  | 2 404 854 052 |
 <!-- /tableau -->
 
 ##### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p069-t499 pages=69 -->
+<!-- tableau id=p069-t499 pages=69 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |  |
-| 01 | Animation du réseau et |  |  |  |  |  |  |
-| + | coordination de l’aide au développement | 37 570 946 | 73 435 290 | 0 |  |  | 111 006 236 |
-| 02 | Coopération bilatérale (libellé modifié) |  | 4 261 111 |  | 585 386 265 | 589 647 376 | 589 867 376 |
-| + |  | 59 670 622 |  |  | 73 474 861 |  | 133 145 483 |
-| 03 | Politiques et stratégies sectorielles |  |  |  |  |  |  |
-| + | bilatérales dans les pays de la ZSP et les PMA | 112 711 175 | 0 |  | 596 621 049 |  | 709 332 224 |
-| 05 | Coopération multilatérale |  | 4 010 000 |  | 425 889 000 | 429 899 000 | 429 899 000 |
-| + |  | 11 050 116 |  |  | 1 342 582 811 |  | 1 353 632 927 |
-| 06 | Aide humanitaire et alimentaire | 0 |  |  |  | 0 | 0 |
-| + |  |  | 6 462 850 | 0 | 43 789 177 |  | 50 252 027 |
-| Total des CP prévus en LFI |  | 228 325 359 | 8 271 111 |  | 1 883 275 265 | 2 119 871 735 | 2 120 091 735 |
-| Total des CP consommés |  | 221 002 859 | 79 898 140 | 0 | 2 056 467 898 |  | 2 357 368 897 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Animation du réseau et coordination de l’aide au développement | Consommation 2010 | 37 570 946 | 73 435 290 | 0 |  |  | 111 006 236 |
+| 02 | Coopération bilatérale (libellé modifié) | Prévision LFI 2010 |  | 4 261 111 |  | 585 386 265 | 589 647 376 | 589 867 376 |
+| + |  | Consommation 2010 | 59 670 622 |  |  | 73 474 861 |  | 133 145 483 |
+| 03 | Politiques et stratégies sectorielles bilatérales dans les pays de la ZSP et les PMA | Consommation 2010 | 112 711 175 | 0 |  | 596 621 049 |  | 709 332 224 |
+| 05 | Coopération multilatérale | Prévision LFI 2010 |  | 4 010 000 |  | 425 889 000 | 429 899 000 | 429 899 000 |
+| + |  | Consommation 2010 | 11 050 116 |  |  | 1 342 582 811 |  | 1 353 632 927 |
+| 06 | Aide humanitaire et alimentaire | Prévision LFI 2010 | 0 |  |  |  | 0 | 0 |
+| + |  | Consommation 2010 |  | 6 462 850 | 0 | 43 789 177 |  | 50 252 027 |
+| Total des CP prévus en LFI |  |  | 228 325 359 | 8 271 111 |  | 1 883 275 265 | 2 119 871 735 | 2 120 091 735 |
+| Total des CP consommés |  |  | 221 002 859 | 79 898 140 | 0 | 2 056 467 898 |  | 2 357 368 897 |
 <!-- /tableau -->
 
 <!-- p. 70 -->

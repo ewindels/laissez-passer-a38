@@ -832,26 +832,24 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p030-t272 pages=30 -->
+<!-- tableau id=p030-t272 pages=30 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 105 545 245 087 | 105 545 245 08 |  | 105 545 245 087 | 105 545 245 087 |
-| + |  | 100 808 868 194 | 7 |  | 100 808 772 523 | 100 808 772 523 |
-| + |  |  | 100 808 868 194 |  |  |  |
-| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers |  | 5 403 304 188 | 5 403 304 188 |  | 5 403 304 188 | 5 403 304 188 |
-| + |  | 5 367 598 976 | 5 367 598 976 |  | 5 367 598 976 | 5 367 598 976 |
-| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties |  | 1 016 831 356 | 1 016 831 356 |  | 1 016 831 356 | 1 016 831 356 |
-| + |  | 1 015 280 952 | 1 015 280 952 |  | 1 015 280 952 | 1 015 280 952 |
-| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  | 1 024 220 383 | 1 024 220 383 |  | 1 024 220 383 | 1 024 220 383 |
-| + |  | 993 809 052 | 993 809 052 |  | 993 809 052 | 993 809 052 |
-| Total des crédits prévus en LFI * | 0 | 112 989 601 014 | 112 989 601 01 | 0 | 112 989 601 014 | 112 989 601 014 |
-| + |  |  | 4 |  |  |  |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
-| Total des crédits ouverts | 0 | 112 989 601 014 | 112 989 601 014 | 0 | 112 989 601 014 | 112 989 601 014 |
-| Total des crédits consommés | 0 | 108 185 557 174 | 108 185 557 174 | 0 | 108 185 461 503 | 108 185 461 503 |
-| Crédits ouverts - crédits consommés |  | \+4 804 043 840 | \+4 804 043 840 |  | \+4 804 139 511 | \+4 804 139 511 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI |  | 105 545 245 087 | 105 545 245 087 |  | 105 545 245 087 | 105 545 245 087 |
+| + | Consommation |  | 100 808 868 194 | 100 808 868 194 |  | 100 808 772 523 | 100 808 772 523 |
+| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | Prévision LFI |  | 5 403 304 188 | 5 403 304 188 |  | 5 403 304 188 | 5 403 304 188 |
+| + | Consommation |  | 5 367 598 976 | 5 367 598 976 |  | 5 367 598 976 | 5 367 598 976 |
+| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | Prévision LFI |  | 1 016 831 356 | 1 016 831 356 |  | 1 016 831 356 | 1 016 831 356 |
+| + | Consommation |  | 1 015 280 952 | 1 015 280 952 |  | 1 015 280 952 | 1 015 280 952 |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) | Prévision LFI |  | 1 024 220 383 | 1 024 220 383 |  | 1 024 220 383 | 1 024 220 383 |
+| + | Consommation |  | 993 809 052 | 993 809 052 |  | 993 809 052 | 993 809 052 |
+| Total des crédits prévus en LFI * |  | 0 | 112 989 601 014 | 112 989 601 014 | 0 | 112 989 601 014 | 112 989 601 014 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  | 0 | 112 989 601 014 | 112 989 601 014 | 0 | 112 989 601 014 | 112 989 601 014 |
+| Total des crédits consommés |  | 0 | 108 185 557 174 | 108 185 557 174 | 0 | 108 185 461 503 | 108 185 461 503 |
+| Crédits ouverts - crédits consommés |  |  | \+4 804 043 840 | \+4 804 043 840 |  | \+4 804 139 511 | \+4 804 139 511 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

@@ -15053,14 +15053,15 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2009 |  | 26 721 474 | 29 190 889 |  | 55 912 363 |  |
 | › 08-46 | Assurer la mobilité - Rénovation Cougar | Prévision LFI 2009 |  |  | 36 600 000 |  | 36 600 000 | 36 600 000 |
 | + |  | Consommation 2009 |  | 4 760 419 | 22 327 295 |  | 27 087 714 |  |
-| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 |  |  | -359 367 | 323 900 000 359 881 782 | 6 040 000 | 323 900 000 365 562 415 | 323 900 000 |
+| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2009 |  |  | 323 900 000 |  | 323 900 000 | 323 900 000 |
+| + |  | Consommation 2009 |  | -359 367 | 359 881 782 | 6 040 000 | 365 562 415 |  |
 | › 08-48 | Assurer la mobilité - Autres opérations | Prévision LFI 2009 |  | 21 300 000 | 126 326 126 |  | 147 626 126 | 147 626 126 |
 | + |  | Consommation 2009 |  | 52 185 896 | 362 878 267 |  | 415 064 163 |  |
 | › 08-51 | Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2009 |  |  | 65 000 000 |  | 65 000 000 | 65 000 000 |
 | + |  | Consommation 2009 |  | 4 000 000 | -6 856 566 |  | -2 856 566 |  |
 | › 08-53 | Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2009 |  |  | 7 604 847 |  | 7 604 847 | 7 604 847 |
 | + |  | Consommation 2009 |  | -2 332 257 | 12 518 324 |  | 10 186 067 |  |
-| › 08-54 | Plan de relance - Projection (nouveau) |  |  | 24 020 000 | 414 084 905 |  | 438 104 905 |  |
+| › 08-54 | Plan de relance - Projection (nouveau) | Consommation 2009 |  | 24 020 000 | 414 084 905 |  | 438 104 905 |  |
 | 09 | Engagement et combat | Prévision LFI 2009 |  | 3 350 000 | 11 914 922 620 |  | 11 918 272 620 | 11 965 597 620 |
 | + |  | Consommation 2009 |  | 1 028 730 326 | 6 338 941 468 | 420 803 | 7 368 092 597 |  |
 | › 09-56 | Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2009 |  |  | 480 000 000 |  | 480 000 000 | 480 000 000 |
@@ -15097,7 +15098,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2009 |  | 0 | 1 337 002 775 |  | 1 337 002 775 |  |
 | › 09-75 | Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2009 |  |  | 507 241 392 |  | 507 241 392 | 508 541 392 |
 | + |  | Consommation 2009 |  | 174 628 633 | 399 420 797 |  | 574 049 430 |  |
-| › 09-76 | Plan de relance - Engagement (nouveau) |  |  | 21 865 581 | 220 647 096 |  | 242 512 677 |  |
+| › 09-76 | Plan de relance - Engagement (nouveau) | Consommation 2009 |  | 21 865 581 | 220 647 096 |  | 242 512 677 |  |
 | 10 | Protection et sauvegarde | Prévision LFI 2009 |  |  | 474 091 378 |  | 474 091 378 | 474 801 378 |
 | + |  | Consommation 2009 |  | -146 474 748 | 581 520 497 | 2 606 379 | 437 652 128 |  |
 | › 10-78 | Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA) | Prévision LFI 2009 |  |  | 34 900 000 |  | 34 900 000 | 35 610 000 |
@@ -15130,7 +15131,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | 12 | Parts étrangères et programmes civils | Prévision LFI 2009 |  |  |  |  |  | 1 000 000 |
 | + |  | Consommation 2009 |  | 7 279 062 | 22 631 044 |  | 29 910 106 |  |
 | › 12-96 | Parts étrangères |  |  | 0 | 0 |  | 0 | 1 000 000 |
-| › 12-97 | Programmes civils |  |  | 7 279 062 | 22 631 044 |  | 29 910 106 |  |
+| › 12-97 | Programmes civils | Consommation 2009 |  | 7 279 062 | 22 631 044 |  | 29 910 106 |  |
 | Total des AE prévues en LFI |  |  | 1 860 363 415 | 768 696 873 | 18 314 805 309 | 1 700 000 | 20 945 565 597 | 21 055 675 597 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+75 647 422 |  |  | \+75 647 422 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -6 176 837 | \+2 273 134 179 |  |  | \+2 266 957 342 |  |
@@ -15205,13 +15206,14 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2009 |  | 34 100 341 | 139 261 992 |  | 173 362 333 |  |
 | › 08-46 | Assurer la mobilité - Rénovation Cougar | Prévision LFI 2009 |  |  | 20 100 000 |  | 20 100 000 | 20 100 000 |
 | + |  | Consommation 2009 |  | 959 087 | 16 007 556 |  | 16 966 643 |  |
-| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 |  |  | 565 059 | 121 541 832 22 800 954 | 2 678 989 | 121 541 832 26 045 002 | 121 541 832 |
+| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2009 |  |  | 121 541 832 |  | 121 541 832 | 121 541 832 |
+| + |  | Consommation 2009 |  | 565 059 | 22 800 954 | 2 678 989 | 26 045 002 |  |
 | › 08-48 | Assurer la mobilité - Autres opérations | Prévision LFI 2009 |  | 1 990 000 | 146 697 216 |  | 148 687 216 | 148 687 216 |
 | + |  | Consommation 2009 |  | 9 017 502 | 151 949 991 |  | 160 967 493 |  |
-| › 08-51 | Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) |  |  | 0 | 0 |  | 0 |  |
+| › 08-51 | Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Consommation 2009 |  | 0 | 0 |  | 0 |  |
 | › 08-53 | Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2009 |  | 12 430 000 | 24 489 038 |  | 36 919 038 | 36 919 038 |
 | + |  | Consommation 2009 |  | 3 338 012 | 20 774 070 |  | 24 112 082 |  |
-| › 08-54 | Plan de relance - Projection (nouveau) |  |  | 10 716 774 | 181 190 370 |  | 191 907 144 |  |
+| › 08-54 | Plan de relance - Projection (nouveau) | Consommation 2009 |  | 10 716 774 | 181 190 370 |  | 191 907 144 |  |
 | 09 | Engagement et combat | Prévision LFI 2009 |  | 66 888 685 | 4 033 831 671 |  | 4 100 720 356 | 4 148 045 356 |
 | + |  | Consommation 2009 |  | 676 132 217 | 4 117 847 303 | 4 891 245 | 4 798 870 765 |  |
 | › 09-56 | Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2009 |  |  | 97 360 000 |  | 97 360 000 | 97 360 000 |
@@ -15236,7 +15238,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2009 |  | 9 875 010 | 214 219 213 | 2 507 948 | 226 602 171 |  |
 | › 09-69 | Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2009 |  |  | 43 778 456 |  | 43 778 456 | 43 778 456 |
 | + |  | Consommation 2009 |  | 416 244 | 33 006 628 |  | 33 422 872 |  |
-| › 09-70 | Opérer en milieu hostile - Torpille MU 90 |  |  | 1 997 961 | 29 700 000 16 866 883 |  | 29 700 000 18 864 844 | 30 125 000 |
+| › 09-70 | Opérer en milieu hostile - Torpille MU 90 | Prévision LFI 2009 |  |  | 29 700 000 |  | 29 700 000 | 30 125 000 |
+| + |  | Consommation 2009 |  | 1 997 961 | 16 866 883 |  | 18 864 844 |  |
 | › 09-71 | Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2009 |  |  | 16 990 000 |  | 16 990 000 | 17 090 000 |
 | + |  | Consommation 2009 |  | 104 723 | 22 306 529 |  | 22 411 252 |  |
 | › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) | Prévision LFI 2009 |  |  | 5 000 000 |  | 5 000 000 | 5 000 000 |
@@ -15247,7 +15250,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2009 |  | 202 057 | 397 851 533 |  | 398 053 590 |  |
 | › 09-75 | Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2009 |  |  | 427 004 470 |  | 427 004 470 | 428 304 470 |
 | + |  | Consommation 2009 |  | 181 177 513 | 334 728 440 |  | 515 905 953 |  |
-| › 09-76 | Plan de relance - Engagement (nouveau) |  |  | 5 480 210 | 69 371 806 |  | 74 852 016 |  |
+| › 09-76 | Plan de relance - Engagement (nouveau) | Consommation 2009 |  | 5 480 210 | 69 371 806 |  | 74 852 016 |  |
 | 10 | Protection et sauvegarde | Prévision LFI 2009 |  |  | 867 804 174 |  | 867 804 174 | 868 514 174 |
 | + |  | Consommation 2009 |  | 137 751 168 | 704 943 377 | 2 606 379 | 845 300 924 |  |
 | › 10-78 | Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA) | Prévision LFI 2009 |  |  | 67 350 000 |  | 67 350 000 | 68 060 000 |
@@ -15280,7 +15283,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | 12 | Parts étrangères et programmes civils | Prévision LFI 2009 |  |  |  |  |  | 1 000 000 |
 | + |  | Consommation 2009 |  | 2 382 969 | 12 197 334 |  | 14 580 303 |  |
 | › 12-96 | Parts étrangères |  |  | 794 126 | 122 141 |  | 916 267 | 1 000 000 |
-| › 12-97 | Programmes civils |  |  | 1 588 843 | 12 075 193 |  | 13 664 036 |  |
+| › 12-97 | Programmes civils | Consommation 2009 |  | 1 588 843 | 12 075 193 |  | 13 664 036 |  |
 | Total des CP prévus en LFI |  |  | 1 860 363 415 | 882 532 820 | 9 463 776 923 | 1 700 000 | 12 208 373 158 | 12 318 483 158 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+76 997 422 |  |  | \+76 997 422 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -6 176 837 | \+1 417 790 185 |  |  | \+1 411 613 348 |  |
@@ -15331,11 +15334,11 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2008 |  | 0 | 104 192 680 |  |  |  | 104 192 680 |
 | › 07-26 | Commander et conduire - Système d’information du 21ème siècle (SIC 21) | Prévision LFI 2008 |  |  | 521 752 |  |  | 521 752 | 521 752 |
 | + |  | Consommation 2008 |  | 184 | 12 432 487 |  |  |  | 12 432 671 |
-| › 07-27 | Commander et conduire - Données numériques géographiques et 3D (DNG 3D) |  |  | 169 593 | 19 087 377 |  |  |  | 19 256 970 |
+| › 07-27 | Commander et conduire - Données numériques géographiques et 3D (DNG 3D) | Consommation 2008 |  | 169 593 | 19 087 377 |  |  |  | 19 256 970 |
 | › 07-28 | Commander et conduire - Autres opérations | Prévision LFI 2008 |  | 3 435 743 | 65 858 700 |  |  | 69 294 443 | 69 328 443 |
 | + |  | Consommation 2008 |  | 14 036 945 | 105 930 921 |  |  |  | 119 967 866 |
-| › 07-31 | Communiquer - SOCRATE |  |  | -94 027 | -1 187 429 |  |  |  | -1 281 456 |
-| › 07-32 | Communiquer - SYRACUSE III |  |  | -38 562 731 | 92 417 545 |  |  |  | 53 854 814 |
+| › 07-31 | Communiquer - SOCRATE | Consommation 2008 |  | -94 027 | -1 187 429 |  |  |  | -1 281 456 |
+| › 07-32 | Communiquer - SYRACUSE III | Consommation 2008 |  | -38 562 731 | 92 417 545 |  |  |  | 53 854 814 |
 | › 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) | Prévision LFI 2008 |  |  | 11 200 000 |  |  | 11 200 000 | 11 200 000 |
 | + |  | Consommation 2008 |  | 0 | 66 261 360 |  |  |  | 66 261 360 |
 | › 07-34 | Communiquer - Poste radio VHF 4ème génération (PR4G-VS4-IP) | Prévision LFI 2008 |  | 5 500 000 |  |  |  | 5 500 000 | 5 500 000 |
@@ -15350,10 +15353,11 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2008 |  | -851 353 760 | 2 052 121 126 | 200 000 |  |  | 1 200 967 366 |
 | › 08-42 | Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2008 |  |  | 3 000 000 |  |  | 3 000 000 | 3 000 000 |
 | + |  | Consommation 2008 |  | 0 | 463 463 003 | 0 |  |  | 463 463 003 |
-| › 08-43 | Projeter les forces - Autres opérations |  |  | 1 206 200 | 293 658 365 |  |  |  | 294 864 565 |
+| › 08-43 | Projeter les forces - Autres opérations | Consommation 2008 |  | 1 206 200 | 293 658 365 |  |  |  | 294 864 565 |
 | › 08-46 | Assurer la mobilité - Rénovation Cougar | Prévision LFI 2008 |  |  | 19 880 000 |  |  | 19 880 000 | 19 880 000 |
 | + |  | Consommation 2008 |  | -2 226 614 | 25 423 287 |  |  |  | 23 196 673 |
-| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 |  |  | -848 913 169 | 616 700 000 1 494 539 542 | 200 000 |  | 616 700 000 | 616 700 000 645 826 373 |
+| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2008 |  |  | 616 700 000 |  |  | 616 700 000 | 616 700 000 |
+| + |  | Consommation 2008 |  | -848 913 169 | 1 494 539 542 | 200 000 |  |  | 645 826 373 |
 | › 08-48 | Assurer la mobilité - Autres opérations | Prévision LFI 2008 |  |  | 40 000 000 |  |  | 40 000 000 | 40 000 000 |
 | + |  | Consommation 2008 |  | 1 116 428 | 68 361 422 |  |  |  | 69 477 850 |
 | › 08-51 | Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2008 |  |  | 110 000 000 |  |  | 110 000 000 | 110 000 000 |
@@ -15370,7 +15374,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2008 |  | -18 518 321 | 5 946 779 |  |  |  | -12 571 542 |
 | › 09-59 | Frapper à distance - RAFALE | Prévision LFI 2008 |  |  | 845 558 625 |  |  | 845 558 625 | 845 558 625 |
 | + |  | Consommation 2008 |  | 21 803 811 | 1 120 711 403 |  |  |  | 1 142 515 214 |
-| › 09-60 | Frapper à distance - Automoteur à roues de 155mm/52 cal. (CAESAR) |  |  | 1 203 | 583 648 |  |  |  | 584 851 |
+| › 09-60 | Frapper à distance - Automoteur à roues de 155mm/52 cal. (CAESAR) | Consommation 2008 |  | 1 203 | 583 648 |  |  |  | 584 851 |
 | › 09-61 | Frapper à distance - Autres opérations | Prévision LFI 2008 |  | 1 900 000 | 160 956 310 |  |  | 162 856 310 | 177 456 310 |
 | + |  | Consommation 2008 |  | 60 427 224 | 197 582 005 | 25 493 775 |  |  | 283 503 004 |
 | › 09-65 | Opérer en milieu hostile - Fantassin à équipement et liaisons intégrés (FELIN) | Prévision LFI 2008 |  |  | 47 620 000 |  |  | 47 620 000 | 47 620 000 |
@@ -15387,7 +15391,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2008 |  | 1 155 969 | 3 400 099 |  |  |  | 4 556 068 |
 | › 09-71 | Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2008 |  |  | 21 000 000 |  |  | 21 000 000 | 21 000 000 |
 | + |  | Consommation 2008 |  | 0 | 61 570 900 |  |  |  | 61 570 900 |
-| › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) |  |  |  | 357 000 |  |  |  | 357 000 |
+| › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) | Consommation 2008 |  |  | 357 000 |  |  |  | 357 000 |
 | › 09-73 | Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI 2008 |  |  | 53 040 000 |  |  | 53 040 000 | 53 040 000 |
 | + |  | Consommation 2008 |  | -5 498 829 | 34 220 046 | 11 587 629 |  |  | 40 308 846 |
 | › 09-74 | Opérer en milieu hostile - SNA Barracuda | Prévision LFI 2008 |  |  | 253 556 000 |  |  | 253 556 000 | 253 556 000 |
@@ -15428,7 +15432,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2008 |  | 27 249 426 | 52 914 912 |  |  |  | 80 164 338 |
 | › 12-96 | Parts étrangères | Prévision LFI 2008 |  |  |  |  |  |  | 1 575 000 |
 | + |  | Consommation 2008 |  | 27 249 426 | 1 017 471 |  |  |  | 28 266 897 |
-| › 12-97 | Programmes civils |  |  | 0 | 51 897 441 |  |  |  | 51 897 441 |
+| › 12-97 | Programmes civils | Consommation 2008 |  | 0 | 51 897 441 |  |  |  | 51 897 441 |
 | Total des AE prévues en LFI |  |  | 1 807 458 182 | 510 015 977 | 8 451 464 837 | 1 500 000 |  | 10 770 438 996 | 10 902 239 996 |
 | Total des AE consommées |  |  | 889 456 470 | -713 841 020 | 9 714 267 367 | 48 414 278 | 370 000 |  | 9 938 667 095 |
 <!-- /tableau -->
@@ -15500,7 +15504,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2008 |  | 29 312 479 | 86 581 426 |  |  |  | 115 893 905 |
 | › 08-46 | Assurer la mobilité - Rénovation Cougar | Prévision LFI 2008 |  |  | 24 650 844 |  |  | 24 650 844 | 24 650 844 |
 | + |  | Consommation 2008 |  | 874 660 | 12 399 786 |  |  |  | 13 274 446 |
-| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 |  |  | 1 987 839 | 190 946 000 155 929 843 | 2 525 650 |  | 190 946 000 | 190 946 000 160 443 332 |
+| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2008 |  |  | 190 946 000 |  |  | 190 946 000 | 190 946 000 |
+| + |  | Consommation 2008 |  | 1 987 839 | 155 929 843 | 2 525 650 |  |  | 160 443 332 |
 | › 08-48 | Assurer la mobilité - Autres opérations | Prévision LFI 2008 |  | 4 299 061 | 96 300 000 |  |  | 100 599 061 | 100 599 061 |
 | + |  | Consommation 2008 |  | 2 885 384 | 101 628 031 |  |  |  | 104 513 415 |
 | › 08-51 | Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2008 |  |  | 1 600 000 |  |  | 1 600 000 | 1 600 000 |
@@ -15577,7 +15582,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2008 |  | 4 188 924 | 12 429 680 |  |  |  | 16 618 604 |
 | › 12-96 | Parts étrangères | Prévision LFI 2008 |  |  |  |  |  |  | 1 575 000 |
 | + |  | Consommation 2008 |  | 829 653 | 2 240 564 |  |  |  | 3 070 217 |
-| › 12-97 | Programmes civils |  |  | 3 359 271 | 10 189 116 |  |  |  | 13 548 387 |
+| › 12-97 | Programmes civils | Consommation 2008 |  | 3 359 271 | 10 189 116 |  |  |  | 13 548 387 |
 | Total des CP prévus en LFI |  |  | 1 807 458 182 | 744 525 017 | 8 783 249 045 | 1 500 000 |  | 11 336 732 244 | 11 468 533 244 |
 | Total des CP consommés |  |  | 889 456 470 | 1 366 275 075 | 8 071 782 904 | 18 228 717 | 370 000 |  | 10 346 113 166 |
 <!-- /tableau -->

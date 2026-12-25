@@ -7777,21 +7777,20 @@ Réalisation* : AE majorées des engagements des années antérieures clôturés
 
 #### ACTION 02 – Qualité et effectivité du droit
 
-<!-- tableau id=p223-t316 pages=223 -->
+<!-- tableau id=p223-t316 pages=223 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Qualité et effectivité du droit
 
-| Action / Sous-action | Action / Sous-action | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres |  | Total | Total | Crédits › Titre 2 | de paiement › Titre 2 | Autres titres | Autres titres | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FdC et AdP |  |  |  |  |  |  |  |  |  |  |  |
-| Réalisation |  |  |  |  |  |  |  |  |  |  |  |
-| 02 – Qualité et effectivité du droit |  |  |  | 13 106 428 |  | 13 106 428 |  |  |  | 13 106 428 | 13 106 428 |
-| + |  |  |  | 9 608 040 |  | 9 608 040 |  |  |  | 10 508 314 | 10 508 314 |
-| + | Autorisations d’engagement |  |  |  |  | Crédits | de paiement |  |  |  |  |
-| Action / Sous-action |  |  |  |  |  |  |  |  |  |  |  |
-| Prévision LFI y.c. FdC et AdP |  | Titre 2 | Autres titres |  | Total | Titre 2 |  | Autres | titres | Total |  |
-| Réalisation |  |  |  |  |  |  |  |  |  |  |  |
-| 02 – Qualité et effectivité du droit |  |  | 13 106 428 |  | 13 106 428 |  |  |  | 13 106 428 | 13 106 428 |  |
-| + |  |  | 10 807 970 |  | 10 807 970 |  |  |  | 10 508 314 | 10 508 314 |  |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Qualité et effectivité du droit | Prévision LFI y.c. FdC et AdP |  | 13 106 428 | 13 106 428 |  | 13 106 428 | 13 106 428 |
+| + | Réalisation |  | 9 608 040 | 9 608 040 |  | 10 508 314 | 10 508 314 |
+<!-- /tableau -->
+
+<!-- tableau id=p223-t401 pages=223 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
+| Action / Sous-action |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Qualité et effectivité du droit | Prévision LFI y.c. FdC et AdP |  | 13 106 428 | 13 106 428 |  | 13 106 428 | 13 106 428 |
+| + | Réalisation |  | 10 807 970 | 10 807 970 |  | 10 508 314 | 10 508 314 |
 <!-- /tableau -->
 
 AE majorées des engagements des années antérieures clôturés en 2025 = consommation réelle des AE.
@@ -7888,21 +7887,20 @@ Par ailleurs, les dépenses liées aux interventions des « conseillers du salar
 
 #### ACTION 03 – Dialogue social et démocratie sociale
 
-<!-- tableau id=p226-t171 pages=226 -->
+<!-- tableau id=p226-t171 pages=226 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Dialogue social et démocratie sociale
 
-| Action / Sous-action | Action / Sous-action | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres |  |  | Total |  | Crédits de paiement › Titre 2 | Crédits de paiement › Titre 2 |  | Autres titres | Autres titres |  | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FdC et AdP |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Réalisation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 03 – Dialogue social et démocratie sociale |  |  |  | 6 143 428 |  |  | 6 143 428 |  |  |  |  | 45 191 981 |  | 45 191 981 |
-| + |  |  |  | 4 674 344 |  |  | 4 674 344 |  |  |  |  | 43 247 905 |  | 43 247 905 |
-| + | Autorisations d’engagement |  |  |  |  |  | Crédits de paiement |  |  |  |  |  |  |  |
-| Action / Sous-action |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Prévision LFI y.c. FdC et AdP |  | Titre 2 | Autres titres |  | Total |  | Titre 2 |  | Autres | titres |  | Total |  |  |
-| Réalisation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 03 – Dialogue social et démocratie sociale |  |  | 6 143 428 |  | 6 143 428 |  |  |  |  | 45 191 981 |  |  | 45 191 981 |  |
-| + |  |  | 4 856 419 |  | 4 856 419 |  |  |  |  | 43 247 905 |  |  | 43 247 905 |  |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Dialogue social et démocratie sociale | Prévision LFI y.c. FdC et AdP |  | 6 143 428 | 6 143 428 |  | 45 191 981 | 45 191 981 |
+| + | Réalisation |  | 4 674 344 | 4 674 344 |  | 43 247 905 | 43 247 905 |
+<!-- /tableau -->
+
+<!-- tableau id=p226-t256 pages=226 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
+| Action / Sous-action |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Dialogue social et démocratie sociale | Prévision LFI y.c. FdC et AdP |  | 6 143 428 | 6 143 428 |  | 45 191 981 | 45 191 981 |
+| + | Réalisation |  | 4 856 419 | 4 856 419 |  | 43 247 905 | 43 247 905 |
 <!-- /tableau -->
 
 <!-- tableau id=p226-t349 pages=226 -->

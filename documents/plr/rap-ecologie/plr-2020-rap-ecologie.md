@@ -4044,27 +4044,28 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contributions L14 entre | Budget initial | 0 | 0 | 0 | 735 697 | 522 932 | 0 | 0 | 735 697 | 522 932 |
-| Saint-Lazare et MSO + Plan de mobilisation + impacts indirects sur les réseaux existants | Budget initial | 0 | 0 | 41 | 659 602 | 508 854 | 0 | 0 | 659 602 | 508 895 |
+| Contributions L14 entre Saint-Lazare et MSO + Plan de mobilisation + impacts indirects sur les réseaux existants | Budget initial | 0 | 0 | 0 | 735 697 | 522 932 | 0 | 0 | 735 697 | 522 932 |
+| + | Compte financier * | 0 | 0 | 41 | 659 602 | 508 854 | 0 | 0 | 659 602 | 508 895 |
 | Dépenses non répartissables | Budget initial | 70 259 | 208 765 | 191 994 | 0 | 0 | 31 483 | 27 839 | 310 506 | 290 091 |
 | + | Compte financier * | 67 252 | 219 791 | 180 442 | 0 | 0 | 20 192 | 34 877 | 307 235 | 282 571 |
-| Le Bourget / Le Mesnil- | Budget initial | 0 | 14 668 | 5 024 | 0 | 0 | 136 928 | 139 358 | 151 596 | 144 381 |
-| Amelot (Ligne 17 Nord) | Budget initial | 0 | 1 081 | 1 075 | 0 | 0 | 51 536 | 104 989 | 52 616 | 106 064 |
+| Le Bourget / Le Mesnil-Amelot (Ligne 17 Nord) | Budget initial | 0 | 14 668 | 5 024 | 0 | 0 | 136 928 | 139 358 | 151 596 | 144 381 |
+| + | Compte financier * | 0 | 1 081 | 1 075 | 0 | 0 | 51 536 | 104 989 | 52 616 | 106 064 |
 | Maîtrise foncière | Budget initial | 0 | 12 999 | 41 871 | 0 | 0 | 235 616 | 222 794 | 248 615 | 264 665 |
 | + | Compte financier * | 0 | 17 665 | 45 561 | 0 | 0 | 118 134 | 111 008 | 135 799 | 156 569 |
 | Matériel roulant et véhicule de maintenance industrielle | Budget initial | 0 | 44 367 | 70 451 | 0 | 0 | 9 159 | 3 140 | 53 525 | 73 590 |
 | + | Compte financier * | 0 | 25 973 | 52 859 | 0 | 0 | 199 | 90 | 26 172 | 52 948 |
-| Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | Budget initial | 0 0 | 100 822 56 211 60 245 17 358 |  | 0 0 0 0 |  | 1 231 929 900 363 620 917 662 291 |  | 1 332 752 956 574 681 162 679 649 |  |
-| Olympiades / Orly (Ligne | Budget initial | 0 | 41 689 | 36 278 | 0 | 0 | 142 465 | 590 307 | 184 154 | 626 585 |
-| 14 Sud) | Budget initial | 0 | 59 358 | 23 890 | 0 | 0 | 117 825 | 446 745 | 177 183 | 470 635 |
-| Orly / Versailles (Ligne | Budget initial | 0 | 7 665 | 5 684 | 0 | 0 | 1 524 811 | 126 813 | 1 532 476 | 132 497 |
-| 18) | Budget initial | 0 | 2 809 | 1 289 | 0 | 0 | 1 110 790 | 168 897 | 1 113 599 | 170 185 |
-| Pont de Sèves / Noisy- | Budget initial | 0 | 36 176 | 41 632 | 0 | 0 | 940 636 | 1 007 179 | 976 812 | 1 048 811 |
-| Champs (Ligne 15 sud) | Budget initial | 0 | 28 839 | 35 890 | 0 | 0 | 564 861 | 1 041 958 | 593 700 | 1 077 848 |
-| Pont de Sèvres / Saint- | Budget initial | 0 | 62 527 | 64 430 | 0 | 0 | 61 911 | 35 139 | 124 438 | 99 569 |
-| Denis Pleyel (Ligne 15 Ouest) | Budget initial | 0 | 746 | 3 355 | 0 | 0 | 25 658 | 16 233 | 26 404 | 19 589 |
-| Saint-Denis Pleyel - | Budget initial | 0 | 5 077 | 5 705 | 0 | 0 | 74 394 | 22 264 | 79 471 | 27 969 |
-| Champigny (Ligne 15 Est) | Budget initial | 0 | 3 756 | 5 090 | 0 | 0 | 11 613 | 19 518 | 15 369 | 24 609 |
+| Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | Budget initial | 0 | 100 822 | 56 211 | 0 | 0 | 1 231 929 | 900 363 | 1 332 752 | 956 574 |
+| + | Compte financier * | 0 | 60 245 | 17 358 | 0 | 0 | 620 917 | 662 291 | 681 162 | 679 649 |
+| Olympiades / Orly (Ligne 14 Sud) | Budget initial | 0 | 41 689 | 36 278 | 0 | 0 | 142 465 | 590 307 | 184 154 | 626 585 |
+| + | Compte financier * | 0 | 59 358 | 23 890 | 0 | 0 | 117 825 | 446 745 | 177 183 | 470 635 |
+| Orly / Versailles (Ligne 18) | Budget initial | 0 | 7 665 | 5 684 | 0 | 0 | 1 524 811 | 126 813 | 1 532 476 | 132 497 |
+| + | Compte financier * | 0 | 2 809 | 1 289 | 0 | 0 | 1 110 790 | 168 897 | 1 113 599 | 170 185 |
+| Pont de Sèves / Noisy-Champs (Ligne 15 sud) | Budget initial | 0 | 36 176 | 41 632 | 0 | 0 | 940 636 | 1 007 179 | 976 812 | 1 048 811 |
+| + | Compte financier * | 0 | 28 839 | 35 890 | 0 | 0 | 564 861 | 1 041 958 | 593 700 | 1 077 848 |
+| Pont de Sèvres / Saint-Denis Pleyel (Ligne 15 Ouest) | Budget initial | 0 | 62 527 | 64 430 | 0 | 0 | 61 911 | 35 139 | 124 438 | 99 569 |
+| + | Compte financier * | 0 | 746 | 3 355 | 0 | 0 | 25 658 | 16 233 | 26 404 | 19 589 |
+| Saint-Denis Pleyel - Champigny (Ligne 15 Est) | Budget initial | 0 | 5 077 | 5 705 | 0 | 0 | 74 394 | 22 264 | 79 471 | 27 969 |
+| + | Compte financier * | 0 | 3 756 | 5 090 | 0 | 0 | 11 613 | 19 518 | 15 369 | 24 609 |
 | Total | Budget initial | 70 259 | 534 755 | 519 280 | 735 697 | 522 932 | 4 389 331 | 3 075 193 | 5 730 042 | 4 187 664 |
 | + | Compte financier * | 67 252 | 420 261 | 366 850 | 659 602 | 508 854 | 2 641 726 | 2 606 606 | 3 788 841 | 3 549 562 |
 
@@ -15115,26 +15116,25 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p384-t568 pages=384 unite="(en milliers d'euros)" -->
+<!-- tableau id=p384-t568 pages=384 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses de personnel | 41 562 | 0 | 0 | 0 | 0 | 0 | 0 | 41 562 | 41 562 |
-| + | 42 020 | 7 777 | 7 777 | 0 | 0 | 0 | 0 | 49 797 | 49 797 |
-| Risques accidentels | 0 | 1 848 | 1 645 | 0 | 0 | 2 312 | 872 | 4 160 | 2 517 |
-| + | 0 | 1 091 | 1 221 | 0 | 0 | 971 | 1 098 | 2 062 | 2 319 |
-| Risques chroniques | 0 | 4 819 | 4 379 | 0 | 0 | 2 330 | 1 410 | 7 149 | 5 789 |
-| + | 0 | 3 219 | 3 398 | 0 | 0 | 775 | 398 | 3 994 | 3 796 |
-| Risques du sol et du sous-sol | 0 | 1 057 | 998 | 0 | 0 | 319 | 289 | 1 376 | 1 287 |
-| + | 0 | 610 | 610 | 0 | 0 | 276 | 160 | 886 | 770 |
-| Services aux entreprises et certification | 0 | 1 381 | 1 301 | 0 | 0 | 78 | 68 | 1 459 | 1 369 |
-| + | 0 | 759 | 654 | 0 | 0 | 8 | 0 | 767 | 654 |
-| Support : Informatique, | 0 | 19 037 | 15 037 | 0 | 0 | 2 554 | 1 904 | 21 591 | 16 941 |
-| Moyens généraux, RH, | 0 | 15 598 | 14 027 | 0 | 0 | 809 | 784 | 16 407 | 14 811 |
-| Financier |  |  |  |  |  |  |  |  |  |
-| Total | 41 562 | 28 142 | 23 360 | 0 | 0 | 7 593 | 4 543 | 77 297 | 69 465 |
-| + | 42 020 | 29 054 | 27 687 | 0 | 0 | 2 839 | 2 440 | 73 913 | 72 147 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de personnel | Budget initial | 41 562 | 0 | 0 | 0 | 0 | 0 | 0 | 41 562 | 41 562 |
+| + | Compte financier * | 42 020 | 7 777 | 7 777 | 0 | 0 | 0 | 0 | 49 797 | 49 797 |
+| Risques accidentels | Budget initial | 0 | 1 848 | 1 645 | 0 | 0 | 2 312 | 872 | 4 160 | 2 517 |
+| + | Compte financier * | 0 | 1 091 | 1 221 | 0 | 0 | 971 | 1 098 | 2 062 | 2 319 |
+| Risques chroniques | Budget initial | 0 | 4 819 | 4 379 | 0 | 0 | 2 330 | 1 410 | 7 149 | 5 789 |
+| + | Compte financier * | 0 | 3 219 | 3 398 | 0 | 0 | 775 | 398 | 3 994 | 3 796 |
+| Risques du sol et du sous-sol | Budget initial | 0 | 1 057 | 998 | 0 | 0 | 319 | 289 | 1 376 | 1 287 |
+| + | Compte financier * | 0 | 610 | 610 | 0 | 0 | 276 | 160 | 886 | 770 |
+| Services aux entreprises et certification | Budget initial | 0 | 1 381 | 1 301 | 0 | 0 | 78 | 68 | 1 459 | 1 369 |
+| + | Compte financier * | 0 | 759 | 654 | 0 | 0 | 8 | 0 | 767 | 654 |
+| Support : Informatique, Moyens généraux, RH, Financier | Budget initial | 0 | 19 037 | 15 037 | 0 | 0 | 2 554 | 1 904 | 21 591 | 16 941 |
+| + | Compte financier * | 0 | 15 598 | 14 027 | 0 | 0 | 809 | 784 | 16 407 | 14 811 |
+| Total | Budget initial | 41 562 | 28 142 | 23 360 | 0 | 0 | 7 593 | 4 543 | 77 297 | 69 465 |
+| + | Compte financier * | 42 020 | 29 054 | 27 687 | 0 | 0 | 2 839 | 2 440 | 73 913 | 72 147 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

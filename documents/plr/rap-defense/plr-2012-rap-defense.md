@@ -15836,7 +15836,7 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2011 |  | 53 162 061 | 27 653 744 |  |  | 80 815 805 |
 | › 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) | Prévision LFI 2011 |  |  | 11 760 000 |  | 11 760 000 | 11 760 000 |
 | + |  | Consommation 2011 |  | 379 452 | -279 619 |  |  | 99 833 |
-| › 07-34 | Communiquer - Poste radio VHF 4ème génération (PR4G-VS4-IP) |  |  | 94 291 | 232 990 |  |  | 327 281 |
+| › 07-34 | Communiquer - Poste radio VHF 4ème génération (PR4G-VS4-IP) | Consommation 2011 |  | 94 291 | 232 990 |  |  | 327 281 |
 | › 07-35 | Communiquer - Autres opérations | Prévision LFI 2011 |  | 144 181 342 | 360 768 950 |  | 504 950 292 | 505 747 333 |
 | + |  | Consommation 2011 |  | 282 476 139 | 40 092 848 | 356 734 |  | 322 925 721 |
 | › 07-36 | Communiquer - CONTACT | Prévision LFI 2011 |  | 32 870 000 |  |  | 32 870 000 | 32 870 000 |
@@ -15855,17 +15855,18 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2011 |  | 38 102 518 | 14 441 482 |  |  | 52 544 000 |
 | › 08-46 | Assurer la mobilité - Rénovation Cougar | Prévision LFI 2011 |  |  | 48 000 000 |  | 48 000 000 | 48 000 000 |
 | + |  | Consommation 2011 |  | 2 504 725 | 41 802 370 |  |  | 44 307 095 |
-| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 |  |  | 39 515 052 | 180 539 323 152 588 717 | 0 | 180 539 323 | 180 539 323 192 103 769 |
+| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2011 |  |  | 180 539 323 |  | 180 539 323 | 180 539 323 |
+| + |  | Consommation 2011 |  | 39 515 052 | 152 588 717 | 0 |  | 192 103 769 |
 | › 08-48 | Assurer la mobilité - Autres opérations | Prévision LFI 2011 |  |  | 108 580 000 |  | 108 580 000 | 108 580 000 |
 | + |  | Consommation 2011 |  | 31 049 951 | 56 757 500 |  |  | 87 807 451 |
 | › 08-51 | Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2011 |  |  | 768 185 127 |  | 768 185 127 | 768 185 127 |
 | + |  | Consommation 2011 |  | 37 850 | 1 791 053 |  |  | 1 828 903 |
 | › 08-53 | Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2011 |  | 21 484 568 |  |  | 21 484 568 | 21 484 568 |
 | + |  | Consommation 2011 |  | 30 697 946 | 2 603 056 |  |  | 33 301 002 |
-| › 08-54 | Plan de relance - Projection |  |  | 9 153 820 | -105 797 |  |  | 9 048 023 |
+| › 08-54 | Plan de relance - Projection | Consommation 2011 |  | 9 153 820 | -105 797 |  |  | 9 048 023 |
 | 09 | Engagement et combat | Prévision LFI 2011 |  | 234 963 000 | 2 864 361 414 |  | 3 099 324 414 | 3 101 074 903 |
 | + |  | Consommation 2011 |  | 794 251 784 | 2 342 622 924 | 24 980 400 |  | 3 161 855 108 |
-| › 09-56 | Frapper à distance - Missile de croisière naval (MDCN) |  |  | 4 960 486 | 5 476 942 | 195 000 |  | 10 632 428 |
+| › 09-56 | Frapper à distance - Missile de croisière naval (MDCN) | Consommation 2011 |  | 4 960 486 | 5 476 942 | 195 000 |  | 10 632 428 |
 | › 09-58 | Frapper à distance - Armement air-sol modulaire (AASM) | Prévision LFI 2011 |  |  | 100 000 |  | 100 000 | 100 000 |
 | + |  | Consommation 2011 |  | 7 873 116 | 23 262 257 | 20 000 |  | 31 155 373 |
 | › 09-59 | Frapper à distance - RAFALE | Prévision LFI 2011 |  |  | 152 552 762 |  | 152 552 762 | 152 552 762 |
@@ -15878,12 +15879,12 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2011 |  | 21 682 395 | 7 487 199 |  |  | 29 169 594 |
 | › 09-66 | Opérer en milieu hostile - Véhicule blindé de combat d’infanterie (VBCI) | Prévision LFI 2011 |  |  | 157 800 000 |  | 157 800 000 | 157 800 000 |
 | + |  | Consommation 2011 |  | 114 812 248 | 22 297 975 |  |  | 137 110 223 |
-| › 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC |  |  | 0 |  |  |  | 0 |
+| › 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC | Consommation 2011 |  | 0 |  |  |  | 0 |
 | › 09-68 | Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | Prévision LFI 2011 |  |  | 269 439 511 |  | 269 439 511 | 270 740 000 |
 | + |  | Consommation 2011 |  | 6 394 515 | 268 986 783 | 7 200 000 |  | 282 581 298 |
 | › 09-69 | Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2011 |  |  | 159 521 916 |  | 159 521 916 | 159 521 916 |
 | + |  | Consommation 2011 |  | 16 188 448 | 114 626 657 |  |  | 130 815 105 |
-| › 09-70 | Opérer en milieu hostile - Torpille MU 90 |  |  | -6 327 515 | 6 429 935 |  |  | 150 000 102 420 |
+| › 09-70 | Opérer en milieu hostile - Torpille MU 90 | Consommation 2011 |  | -6 327 515 | 6 429 935 |  |  | 150 000 102 420 |
 | › 09-71 | Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2011 |  |  | 3 550 000 |  | 3 550 000 | 3 550 000 |
 | + |  | Consommation 2011 |  | 23 652 676 | 195 707 015 |  |  | 219 359 691 |
 | › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) | Prévision LFI 2011 |  |  | 17 004 579 |  | 17 004 579 | 17 004 579 |
@@ -15894,7 +15895,7 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2011 |  | 301 204 | 992 431 019 |  |  | 992 732 223 |
 | › 09-75 | Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2011 |  | 115 523 000 | 321 527 709 |  | 437 050 709 | 437 350 709 |
 | + |  | Consommation 2011 |  | 220 525 370 | 207 963 465 | 15 357 000 |  | 443 845 835 |
-| › 09-76 | Plan de relance - Engagement |  |  | 17 837 | -28 223 |  |  | -10 386 |
+| › 09-76 | Plan de relance - Engagement | Consommation 2011 |  | 17 837 | -28 223 |  |  | -10 386 |
 | › 09-77 | Opérer en milieu hostile - SCORPION | Prévision LFI 2011 |  |  | 35 361 498 |  | 35 361 498 | 35 361 498 |
 | + |  | Consommation 2011 |  | 221 110 | 10 433 346 |  |  | 10 654 456 |
 | 10 | Protection et sauvegarde | Prévision LFI 2011 |  | 11 450 000 | 879 900 015 |  | 891 350 015 | 891 350 015 |
@@ -15929,7 +15930,7 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2011 | 46 550 327 | 1 709 766 |  |  |  | 48 260 093 |
 | 12 | Parts étrangères et programmes civils | Prévision LFI 2011 |  |  |  |  |  | 1 700 000 |
 | + |  | Consommation 2011 |  | -1 049 199 | -2 067 158 |  |  | -3 116 357 |
-| › 12-96 | Parts étrangères |  |  | -1 148 558 | -15 175 |  |  | -1 163 733 |
+| › 12-96 | Parts étrangères | Consommation 2011 |  | -1 148 558 | -15 175 |  |  | -1 163 733 |
 | › 12-97 | Programmes civils | Prévision LFI 2011 |  |  |  |  |  | 1 700 000 |
 | + |  | Consommation 2011 |  | 99 359 | -2 051 983 |  |  | -1 952 624 |
 <!-- /tableau -->
@@ -15991,12 +15992,12 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2011 |  | 28 717 352 | 57 979 726 | 460 816 |  | 87 157 894 |
 | › 07-29 | Commander et conduire - Système d’information des armées (SIA) | Prévision LFI 2011 |  |  | 12 382 465 |  | 12 382 465 | 12 382 465 |
 | + |  | Consommation 2011 |  | 6 581 817 | 390 529 |  |  | 6 972 346 |
-| › 07-32 | Communiquer - SYRACUSE III |  |  | 50 762 694 | 81 306 435 |  |  | 132 069 129 |
-| › 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) |  |  | 765 667 | 31 099 588 |  |  | 31 865 255 |
-| › 07-34 | Communiquer - Poste radio VHF 4ème génération (PR4G-VS4-IP) |  |  | 1 617 259 | 432 903 |  |  | 2 050 162 |
+| › 07-32 | Communiquer - SYRACUSE III | Consommation 2011 |  | 50 762 694 | 81 306 435 |  |  | 132 069 129 |
+| › 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) | Consommation 2011 |  | 765 667 | 31 099 588 |  |  | 31 865 255 |
+| › 07-34 | Communiquer - Poste radio VHF 4ème génération (PR4G-VS4-IP) | Consommation 2011 |  | 1 617 259 | 432 903 |  |  | 2 050 162 |
 | › 07-35 | Communiquer - Autres opérations | Prévision LFI 2011 |  | 155 129 | 53 031 397 |  | 53 186 526 | 53 983 567 |
 | + |  | Consommation 2011 |  | 138 642 020 | 114 998 790 | 356 734 |  | 253 997 544 |
-| › 07-36 | Communiquer - CONTACT |  |  | 1 379 185 | 13 810 |  |  | 1 392 995 |
+| › 07-36 | Communiquer - CONTACT | Consommation 2011 |  | 1 379 185 | 13 810 |  |  | 1 392 995 |
 | › 07-38 | Renseigner, surveiller, acquérir et reconnaître - HELIOS II | Prévision LFI 2011 |  |  | 4 288 475 |  | 4 288 475 | 4 288 475 |
 | + |  | Consommation 2011 |  | 2 841 691 | 724 620 |  |  | 3 566 311 |
 | › 07-39 | Renseigner, surveiller, acquérir et reconnaître - Autres opérations | Prévision LFI 2011 |  | 43 649 304 | 105 663 718 |  | 149 313 022 | 149 313 022 |
@@ -16011,7 +16012,8 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2011 |  | 56 345 167 | 94 053 377 |  |  | 150 398 544 |
 | › 08-46 | Assurer la mobilité - Rénovation Cougar | Prévision LFI 2011 |  | 3 230 000 | 34 023 636 |  | 37 253 636 | 37 253 636 |
 | + |  | Consommation 2011 |  | 4 822 421 | 24 237 025 |  |  | 29 059 446 |
-| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 |  |  | 7 490 345 | 362 642 243 281 594 777 | 3 143 859 | 362 642 243 | 362 642 243 292 228 981 |
+| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2011 |  |  | 362 642 243 |  | 362 642 243 | 362 642 243 |
+| + |  | Consommation 2011 |  | 7 490 345 | 281 594 777 | 3 143 859 |  | 292 228 981 |
 | › 08-48 | Assurer la mobilité - Autres opérations | Prévision LFI 2011 |  |  | 87 501 726 |  | 87 501 726 | 87 501 726 |
 | + |  | Consommation 2011 |  | 23 319 531 | 107 841 266 |  |  | 131 160 797 |
 | › 08-51 | Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2011 |  |  | 12 205 312 |  | 12 205 312 | 12 205 312 |
@@ -16036,12 +16038,13 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2011 |  | 48 023 740 | 92 714 224 |  |  | 140 737 964 |
 | › 09-66 | Opérer en milieu hostile - Véhicule blindé de combat d’infanterie (VBCI) | Prévision LFI 2011 |  |  | 343 756 389 |  | 343 756 389 | 343 756 389 |
 | + |  | Consommation 2011 |  | 58 089 908 | 259 216 280 |  |  | 317 306 188 |
-| › 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC |  |  | 166 |  |  |  | 166 |
+| › 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC | Consommation 2011 |  | 166 |  |  |  | 166 |
 | › 09-68 | Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | Prévision LFI 2011 |  | 3 420 000 | 213 542 161 |  | 216 962 161 | 218 262 650 |
 | + |  | Consommation 2011 |  | 13 357 345 | 105 096 557 | 2 314 229 |  | 120 768 131 |
 | › 09-69 | Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2011 |  |  | 28 481 100 |  | 28 481 100 | 28 481 100 |
 | + |  | Consommation 2011 |  | 233 315 | 7 004 707 |  |  | 7 238 022 |
-| › 09-70 | Opérer en milieu hostile - Torpille MU 90 |  |  | 3 014 433 | 9 616 813 16 985 855 |  | 9 616 813 | 9 766 813 20 000 288 |
+| › 09-70 | Opérer en milieu hostile - Torpille MU 90 | Prévision LFI 2011 |  |  | 9 616 813 |  | 9 616 813 | 9 766 813 |
+| + |  | Consommation 2011 |  | 3 014 433 | 16 985 855 |  |  | 20 000 288 |
 | › 09-71 | Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2011 |  |  | 36 513 569 |  | 36 513 569 | 36 513 569 |
 | + |  | Consommation 2011 |  | 1 974 306 | 29 498 686 |  |  | 31 472 992 |
 | › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) | Prévision LFI 2011 |  |  | 32 418 420 |  | 32 418 420 | 32 418 420 |
@@ -16088,7 +16091,7 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2011 | 46 550 327 | 1 636 428 |  |  |  | 48 186 755 |
 | 12 | Parts étrangères et programmes civils | Prévision LFI 2011 |  |  |  |  |  | 1 700 000 |
 | + |  | Consommation 2011 |  | 10 573 589 | 39 454 041 |  |  | 50 027 630 |
-| › 12-96 | Parts étrangères |  |  | -871 838 | 60 461 |  |  | -811 377 |
+| › 12-96 | Parts étrangères | Consommation 2011 |  | -871 838 | 60 461 |  |  | -811 377 |
 | › 12-97 | Programmes civils | Prévision LFI 2011 |  |  |  |  |  | 1 700 000 |
 | + |  | Consommation 2011 |  | 11 445 427 | 39 393 580 |  |  | 50 839 007 |
 <!-- /tableau -->

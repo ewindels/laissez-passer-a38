@@ -11760,20 +11760,27 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p323-t554 pages=323 unite="(en milliers d’euros)" -->
+<!-- tableau id=p323-t554 pages=323 unite="(en milliers d’euros)" lignes="Prévision|Consommation" -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-|  | Destination › Prévision Consommation | Personnel | Fonctionnement | Fonctionnement | Intervention | Intervention | Investissement | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 13 999 | 11 | 215 |  |  | 360 |  | 25 574 |
-|  | CONSOLIDATION DES EMPLOIS | 13 332 9 DE L’OPÉRATEUR |  | 087 |  |  | 259 |  | 22 678 |
-|  |  | Réalisation 2012 (1) |  | Prévision 2013 (2) |  |  | Réalisation 2013 |  |  |
-|  |  | ETP | ETPT |  | ETP | ETPT | ETP | ETPT |  |
-| Emplois rémunérés par l'opérateur : |  | 231 |  |  | 236 | 234 | 229 | 230 |  |
-| › - sous plafond |  | 230 |  |  | 231 | 229 | 229 | 230 |  |
-| › - hors plafond |  | 1 |  |  | 5 | 5 | 0 | 0 |  |
-| Autres emplois en fonction dans l’opérateur : |  |  | 4 |  |  | 4 |  | 4 |  |
-| › - rémunérés par l'État par ce programme |  |  | 4 |  |  | 4 |  | 4 |  |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 13 999 | 11 215 |  | 360 | 25 574 |
+| + | Consommation | 13 332 | 9 087 |  | 259 | 22 678 |
+<!-- /tableau -->
+
+### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+
+<!-- tableau id=p323-t643 pages=323 -->
+CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+
+|  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
+| --- | --- | --- | --- | --- | --- | --- |
+| Emplois rémunérés par l'opérateur : | 231 |  | 236 | 234 | 229 | 230 |
+| › - sous plafond | 230 |  | 231 | 229 | 229 | 230 |
+| › - hors plafond | 1 |  | 5 | 5 | 0 | 0 |
+| Autres emplois en fonction dans l’opérateur : |  | 4 |  | 4 |  | 4 |
+| › - rémunérés par l'État par ce programme |  | 4 |  | 4 |  | 4 |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013.
@@ -11861,32 +11868,37 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p326-t187 pages=326 unite="(en milliers d’euros)" -->
+<!-- tableau id=p326-t187 pages=326 unite="(en milliers d’euros)" lignes="Prévision|Consommation" -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination | Personnel | Fonctionnement |  | Intervention | Intervention | Investissement |  | Investissement | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision |  |  |  |  |  |  |  |  |  |  |
-| Consommation |  |  |  |  |  |  |  |  |  |  |
-| Pédagogie | 20 833 | 5 789 |  |  |  |  |  | 7 | 230 | 33 852 |
-| + | 20 611 | 4 376 |  |  |  |  |  |  |  | 24 987 |
-| Postes adaptés longue durée (PALD) | 46 918 |  |  |  |  |  |  |  |  | 46 918 |
-| + | 46 226 |  |  |  |  |  |  |  |  | 46 226 |
-| Production, logistique de la pédagogie | 8 439 | 10 991 |  |  |  |  |  |  |  | 19 430 |
-| + | 7 826 | 10 242 |  |  |  |  |  |  |  | 18 068 |
-| Relation client / commerciale | 4 444 | 3 089 |  |  |  |  |  |  |  | 7 533 |
-| + | 5 082 | 2 956 |  |  |  |  |  |  |  | 8 038 |
-| Support | 21 571 | 7 207 |  |  |  |  |  | 2 | 901 | 31 679 |
-| + | 21 443 | 7 818 |  |  |  |  |  | 5 | 034 | 34 295 |
-| Total des crédits prévus | 102 205 | 27 076 |  |  |  |  |  | 10 | 131 | 139 412 |
-| Total des crédits consommés CONSOLIDATION DES EMPLOIS | 101 188 25 392 DE L’OPÉRATEUR |  |  |  |  |  |  | 5 | 034 | 131 614 |
-|  | Réalisation 2012 (1) |  | Prévision 2013 (2) |  |  |  | Réalisation 2013 |  |  |  |
-|  | ETP | ETPT |  | ETP | ETPT |  |  | ETP |  | ETPT |
-| Emplois rémunérés par l'opérateur : | 1 733 |  |  | 1 858 | 1 | 855 |  | 1 764 |  | 1 678 |
-| › - sous plafond | 1 668 |  |  | 1 783 | 1 | 780 |  | 1 698 |  | 1 618 |
-| › - hors plafond | 65 |  |  | 75 |  | 75 |  | 66 |  | 60 |
-| Autres emplois en fonction dans l’opérateur : |  | 492 |  |  |  | 482 |  |  |  | 522 |
-| › - rémunérés par l'État par d’autres programmes |  | 492 |  |  |  | 482 |  |  |  | 522 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Pédagogie | Prévision | 20 833 | 5 789 |  | 7 230 | 33 852 |
+| + | Consommation | 20 611 | 4 376 |  |  | 24 987 |
+| Postes adaptés longue durée (PALD) | Prévision | 46 918 |  |  |  | 46 918 |
+| + | Consommation | 46 226 |  |  |  | 46 226 |
+| Production, logistique de la pédagogie | Prévision | 8 439 | 10 991 |  |  | 19 430 |
+| + | Consommation | 7 826 | 10 242 |  |  | 18 068 |
+| Relation client / commerciale | Prévision | 4 444 | 3 089 |  |  | 7 533 |
+| + | Consommation | 5 082 | 2 956 |  |  | 8 038 |
+| Support | Prévision | 21 571 | 7 207 |  | 2 901 | 31 679 |
+| + | Consommation | 21 443 | 7 818 |  | 5 034 | 34 295 |
+| Total des crédits prévus |  | 102 205 | 27 076 |  | 10 131 | 139 412 |
+| Total des crédits consommés |  | 101 188 | 25 392 |  | 5 034 | 131 614 |
+<!-- /tableau -->
+
+### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+
+<!-- tableau id=p326-t391 pages=326 -->
+CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+
+|  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
+| --- | --- | --- | --- | --- | --- | --- |
+| Emplois rémunérés par l'opérateur : | 1 733 |  | 1 858 | 1 855 | 1 764 | 1 678 |
+| › - sous plafond | 1 668 |  | 1 783 | 1 780 | 1 698 | 1 618 |
+| › - hors plafond | 65 |  | 75 | 75 | 66 | 60 |
+| Autres emplois en fonction dans l’opérateur : |  | 492 |  | 482 |  | 522 |
+| › - rémunérés par l'État par d’autres programmes |  | 492 |  | 482 |  | 522 |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. ONISEP - OFFICE NATIONAL D’INFORMATION SUR LES ENSEIGNEMENTS ET LES PROFESSIONS
