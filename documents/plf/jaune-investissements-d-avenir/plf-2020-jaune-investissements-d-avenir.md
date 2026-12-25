@@ -421,7 +421,7 @@ TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M
 | Programme 401 "Transition numérique de l'Etat et modernisation de l'action publique" | - | - | - | - | 126 | 86 | 86 | 111 | 111 | 122 |
 | Agriculture, alimentation, forêt, affaires rurales | 0 | 0 | 0 | 0 | 120 | 120 | 120 | 120 | 120 | 120 |
 | Programme 154 "Economie et développement durable de l'agriculture et des territoires" | - | - | - | - | 120 | 120 | 120 | 120 | 120 | 120 |
-| › Sport, jeunesse et vie associative | 0 | 0 | 0 | 0 | 84 | 84 | 84 | 120 | 120 | 120 |
+| Sport, jeunesse et vie associative | 0 | 0 | 0 | 0 | 84 | 84 | 84 | 120 | 120 | 120 |
 | Programme 411 "Projets innovants en faveur de la jeunesse" | - | - | - | - | 84 | 84 | 84 | 94 | 94 | 94 |
 | Egalité des territoires et logement | 500 | 500 | 500 | 500 | 500 | 578 | 728 | 728 | 728 | 724 |
 | Programme 331 "Rénovation thermique des logements" | 500 | 500 | 500 | 500 | 500 | 578 | 728 | 728 | 728 | 724 |
@@ -442,55 +442,49 @@ L’annexe 1 présente la répartition par mission et programme budgétaire des 
 Les enveloppes du PIA 3 n’ont évolué qu’à la marge et n’ont pas connu de mouvements jusqu’au printemps 2018, c’est pourquoi seule la situation au 30/06/2019 est ici représentée en comparaison avec la LFI. Le suivi budgétaire annuel de ces crédits figure dans les projets annuels de performance et les rapports annuels de performance depuis 2017.
 
 <!-- tableau id=p017-t185 pages=17 -->
-| Mission Investissements d'avenir |  | Opérateur | LFI 2017 |  | Au 30/06/2019 |
-| --- | --- | --- | --- | --- | --- |
-| Programme 421 - soutenir les progrès de l'enseignement supérieur et de la recherche |  |  |  |  |  |
-| Nouveaux cursus à l'université |  | ANR | 250 |  | 250 |
-| Programmes prioritaires de recherche |  | ANR | 400 |  | 400 |
-| Equipements structurants de recherche (PIA 3) |  | ANR | 350 |  | 350 |
-| Soutien des grandes universités de recherche |  | ANR | 700 |  | 700 |
-| Constitution d'écoles universitaires de recherche |  | ANR | 300 |  | 300 |
-| Sociétés universitaires et de recherche |  | CDC | 400 |  | 400 |
-| Territoires d'innovation pédagogique |  | CDC | 500 |  | 500 |
-| Sous-total - programme 421 |  |  | 2 900 |  | 2 900 |
-| Programme 422 - Valorisation de la recherche |  |  |  |  |  |
-| Intégration des SATT, incubateurs et accélérateurs (aides d'État) |  | BPI | 50 |  | 50 |
-| Intégration des SATT, incubateurs et accélérateurs (fonds FT accélération) | BPI |  | 100 | 100 |  |
-| Fonds national post maturation - Frontier Venture |  | BPI | 500 |  | 500 |
-| Démonstrateurs et territoire d'innovation de grande ambition - | ADEME |  | 300 | 300 |  |
-| Démonstrateurs (aides d'État) |  |  |  |  |  |
-| Démonstrateurs et territoire d'innovation de grande ambition - | ADEME |  | 400 | 400 |  |
-| Démonstrateurs (fonds First of a kind) |  |  |  |  |  |
-| Démonstrateurs et territoire d'innovation de grande ambition - | CDC |  | 500 | 500 |  |
-| TIGA |  |  |  |  |  |
-| Démonstrateurs et territoire d'innovation de grande ambition - | ANR |  | 300 | 300 |  |
-| Nucléaire de demain |  |  |  |  |  |
-| Nouveaux écosystèmes d'innovation - IHU 2 |  | ANR | 200 |  | 95 |
-| Nouveaux écosystèmes d'innovation - Expérimentations FNV |  | ANR | 30 |  | 30 |
-| Développement des écosystèmes d'innovation performants - | ANR |  | 200 | 200 |  |
-| Accélération SATT |  |  |  |  |  |
-| Développement des écosystèmes d'innovation performants - RHU |  | ANR | 120 |  | 225 |
-| Développement des écosystèmes d'innovation performants - | CDC |  | 52 | 302 |  |
-| Technologies numériques |  |  |  |  |  |
-| Développement des écosystèmes d'innovation performants - Nano |  | CDC | 98 |  | 98 |
-| Accélération du développement des écosystèmes d’innovation performants - Transports et mobilité durable | ADEME |  | 150 | 150 |  |
-| Sous-total - programme 422 |  |  | 3 000 |  | 3 250 |
-| Programme 423 : Accélération de la modernisation des entreprises |  |  |  |  |  |
-| Soutien à l'innovation collaborative (PSPC) |  | BPI | 550 |  | 600 |
-| Accompagnement et transfo des filières (Aides d'État) |  | BPI | 500 |  | 400 |
-| Accompagnement et transfo des filières - SPI |  | BPI | 500 |  | 500 |
-| Industrie du futur - FDG Prêt industrie du futur |  | BPI | 200 |  | 0 |
-| Industrie du futur - Développement de l'offre |  | BPI | 150 |  | 150 |
-| Adaptation et qualification de la main d'œuvre - ingénierie de formation | CDC |  | 85 | 85 |  |
-| Adaptation et qualification de la main d'œuvre -French Tech tickets et diversité | BPI |  | 15 | 15 |  |
-| Concours d'innovation – Bpifrance |  | BPI | 150 |  | 198 |
-| Concours d'innovation – ADEME |  | ADEME | 150 |  | 136 |
-| Fonds national d'amorçage n°2 (FNA2) |  | BPI | 500 |  | 500 |
-| Fonds à l'internationalisation des PME |  | CDC | 200 |  | 200 |
-| Multi cap croissance n° 2 (MC3) |  | BPI | 400 |  | 400 |
-| Grands défis |  | / | 700 |  | 700 |
-| Sous-total - programme 423 |  |  | 4 100 |  | 3 884 |
-| Total de la Mission "Investissements d'avenir" |  |  | 10 000 |  | 10 034 |
+| Mission Investissements d'avenir | Opérateur | LFI 2017 | Au 30/06/2019 |
+| --- | --- | --- | --- |
+| Programme 421 - soutenir les progrès de l'enseignement supérieur et de la recherche |  |  |  |
+| Nouveaux cursus à l'université | ANR | 250 | 250 |
+| Programmes prioritaires de recherche | ANR | 400 | 400 |
+| Equipements structurants de recherche (PIA 3) | ANR | 350 | 350 |
+| Soutien des grandes universités de recherche | ANR | 700 | 700 |
+| Constitution d'écoles universitaires de recherche | ANR | 300 | 300 |
+| Sociétés universitaires et de recherche | CDC | 400 | 400 |
+| Territoires d'innovation pédagogique | CDC | 500 | 500 |
+| Sous-total - programme 421 |  | 2 900 | 2 900 |
+| Programme 422 - Valorisation de la recherche |  |  |  |
+| Intégration des SATT, incubateurs et accélérateurs (aides d'État) | BPI | 50 | 50 |
+| Intégration des SATT, incubateurs et accélérateurs (fonds FT accélération) | BPI | 100 | 100 |
+| Fonds national post maturation - Frontier Venture | BPI | 500 | 500 |
+| Démonstrateurs et territoire d'innovation de grande ambition - Démonstrateurs (aides d'État) | ADEME | 300 | 300 |
+| Démonstrateurs et territoire d'innovation de grande ambition - Démonstrateurs (fonds First of a kind) | ADEME | 400 | 400 |
+| Démonstrateurs et territoire d'innovation de grande ambition - TIGA | CDC | 500 | 500 |
+| Démonstrateurs et territoire d'innovation de grande ambition - Nucléaire de demain | ANR | 300 | 300 |
+| Nouveaux écosystèmes d'innovation - IHU 2 | ANR | 200 | 95 |
+| Nouveaux écosystèmes d'innovation - Expérimentations FNV | ANR | 30 | 30 |
+| Développement des écosystèmes d'innovation performants - Accélération SATT | ANR | 200 | 200 |
+| Développement des écosystèmes d'innovation performants - RHU | ANR | 120 | 225 |
+| Développement des écosystèmes d'innovation performants - Technologies numériques | CDC | 52 | 302 |
+| Développement des écosystèmes d'innovation performants - Nano | CDC | 98 | 98 |
+| Accélération du développement des écosystèmes d’innovation performants - Transports et mobilité durable | ADEME | 150 | 150 |
+| Sous-total - programme 422 |  | 3 000 | 3 250 |
+| Programme 423 : Accélération de la modernisation des entreprises |  |  |  |
+| Soutien à l'innovation collaborative (PSPC) | BPI | 550 | 600 |
+| Accompagnement et transfo des filières (Aides d'État) | BPI | 500 | 400 |
+| Accompagnement et transfo des filières - SPI | BPI | 500 | 500 |
+| Industrie du futur - FDG Prêt industrie du futur | BPI | 200 | 0 |
+| Industrie du futur - Développement de l'offre | BPI | 150 | 150 |
+| Adaptation et qualification de la main d'œuvre - ingénierie de formation | CDC | 85 | 85 |
+| Adaptation et qualification de la main d'œuvre -French Tech tickets et diversité | BPI | 15 | 15 |
+| Concours d'innovation – Bpifrance | BPI | 150 | 198 |
+| Concours d'innovation – ADEME | ADEME | 150 | 136 |
+| Fonds national d'amorçage n°2 (FNA2) | BPI | 500 | 500 |
+| Fonds à l'internationalisation des PME | CDC | 200 | 200 |
+| Multi cap croissance n° 2 (MC3) | BPI | 400 | 400 |
+| Grands défis | / | 700 | 700 |
+| Sous-total - programme 423 |  | 4 100 | 3 884 |
+| Total de la Mission "Investissements d'avenir" |  | 10 000 | 10 034 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -842,11 +836,12 @@ La CDC bénéficie d’un objectif de plafond de frais de gestion définie dans 
 
 Bpifrance, l’ASP et l’ONERA bénéficient également de frais de gestion, plafonnés pour l’ensemble des postes de dépenses (personnels et autres frais) et définis dans les conventions pour chaque action.
 
-<!-- tableau id=p026-t244 pages=26 -->
 Les dispositions relatives aux frais de gestion des fonds d’investissement directs et des fonds de fonds figurent dans les règlements des fonds et ne sont donc pas présentées dans le présent rapport.
 
-| En K€ BPI Aides d'Etat | Enveloppe totale tous PIA (1) 2 966 000 | Définition du plafond de frais de gestion Convention par action | Frais de gestion réalisés 2017 5 026 | Frais de gestion réalisés 2018 6 237 | Frais de gestion prévisionnels 2019 n.d. |
+<!-- tableau id=p026-t244 pages=26 -->
+| En K€ | Enveloppe totale tous PIA (1) | Définition du plafond de frais de gestion | Frais de gestion réalisés 2017 | Frais de gestion réalisés 2018 | Frais de gestion prévisionnels 2019 |
 | --- | --- | --- | --- | --- | --- |
+| BPI Aides d'Etat | 2 966 000 | Convention par action | 5 026 | 6 237 | n.d. |
 | CDC | 5 403 000 | Convention par action | 8 752 | 10 203* | n.d. |
 | ADEME | 3 873 000 | Convention financière | 5 504 | 4 772* | 6 090 |
 | ANR | 26 230 000 | Convention financière | 3 411 | 2 351 | n.d. |

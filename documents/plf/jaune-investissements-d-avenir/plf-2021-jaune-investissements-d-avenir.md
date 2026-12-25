@@ -486,7 +486,7 @@ TABLEAU 3 : ÉVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN 
 | Programme 401 "Transition numérique de l'Etat et modernisation de l'action publique" | - | - | - | - | 126 | 86 | 86 | 111 | 111 | 122 | 122 |
 | Agriculture, alimentation, forêt, affaires rurales | 0 | 0 | 0 | 0 | 120 | 120 | 120 | 120 | 120 | 120 | 120 |
 | Programme 154 "Economie et développement durable de l'agriculture et des territoires" | - | - | - | - | 120 | 120 | 120 | 120 | 120 | 120 | 120 |
-| › Sport, jeunesse et vie associative | 0 | 0 | 0 | 0 | 84 | 84 | 84 | 120 | 120 | 120 | 120 |
+| Sport, jeunesse et vie associative | 0 | 0 | 0 | 0 | 84 | 84 | 84 | 120 | 120 | 120 | 120 |
 | Programme 411 "Projets innovants en faveur de la jeunesse" | - | - | - | - | 84 | 84 | 84 | 94 | 94 | 94 | 94 |
 | Egalité des territoires et logement | 500 | 500 | 500 | 500 | 500 | 578 | 728 | 728 | 728 | 724 | 652 |
 | Programme 331 "Rénovation thermique des logements" | 500 | 500 | 500 | 500 | 500 | 578 | 728 | 728 | 728 | 724 | 652 |

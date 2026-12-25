@@ -795,9 +795,9 @@ Le prélèvement sur le fonds de roulement, quant à lui, s’établit à 6,3 M�
 | TOTAL DES BESOINS (1) + (I) | 58 479 844 | 82 479 844 | 78 079 555 |
 | Financements |  |  |  |
 | Solde budgétaire (excédent) (D1) |  |  |  |
-| › Nouveaux emprunts (capital) ; Remboursements de prêts (capital) ; Dépôts et cautionnements (b2) | 13 709 126 |  | 18 457 226 |
-| › Opérations au nom et pour le compte de tiers (c2) | 6 400 000 | 6 400 000 | 6 112 563 |
-| › Autres encaissements sur comptes de tiers (e2) | 19 000 000 | 39 000 000 | 52 814 625 |
+| Nouveaux emprunts (capital) ; Remboursements de prêts (capital) ; Dépôts et cautionnements (b2) | 13 709 126 |  | 18 457 226 |
+| Opérations au nom et pour le compte de tiers (c2) | 6 400 000 | 6 400 000 | 6 112 563 |
+| Autres encaissements sur comptes de tiers (e2) | 19 000 000 | 39 000 000 | 52 814 625 |
 | Sous-total des opérations ayant un impact positif sur la trésorerie de l'organisme (2) = D1+(b2)+(c2)+(e2) | 39 109 126 | 59 109 126 | 77 384 414 |
 | PRELEVEMENT de la trésorerie (II) = (1) - (2) | 19 370 718 | 23 370 718 | 695 142 |
 | dont Prélèvement sur la trésorerie fléchée (a) |  |  |  |

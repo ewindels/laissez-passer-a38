@@ -127,7 +127,7 @@ Source : versements de l’État alloués aux associations sur l’année 2024 ;
 <!-- tableau id=p009-t147 pages=9 -->
 Répartition des versements des programmes aux sièges des associations ou à leurs établissements par tranche de montant versé
 
-| Montant versé | Nombre de versements › Ensemble | Nombre de versements › Subvention s | Part des versements en % › Ensemble | En % cumulé › Ensemble | Montant en M€ › Ensemble | Montant en M€ › Subvention s | Part du montant en % › Ensemble | Montant moyen en k€ › Ensemble | Montant moyen en k€ › Subvention s |
+| Montant versé | Nombre de versements › Ensemble | Nombre de versements › Subventions | Part des versements en % › Ensemble | En % cumulé › Ensemble | Montant en M€ › Ensemble | Montant en M€ › Subventions | Part du montant en % › Ensemble | Montant moyen en k€ › Ensemble | Montant moyen en k€ › Subventions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moins de 1 000 € | 28 657 | 18 009 | 25,0 | 25,0 | 8,0 | 3,8 | 0,1 | 0,3 | 0,2 |
 | De 1 000 € à 2 000 € | 10 765 | 6 314 | 9,4 | 34,3 | 14,3 | 8,0 | 0,2 | 1,3 | 1,3 |
