@@ -194,14 +194,15 @@ La compensation financière résultant, pour la région Grand Est, de la mise en
 <!-- tableau id=p011-t479 pages=11-12 -->
 Tableau n° 2 : Des crédits initiaux aux crédits consommés 2019
 
-| En M€ LFI | Programme AE 3 657 202 636,00 | 119 CP 3 166 043 198,00 | Programme AE 238 079 635,0 | 122 CP 272 834 619,0 | Total AE 3 895 282 271,0 | mission RCT CP 3 438 877 817,0 |
+| En M€ | Programme 119 › AE | Programme 119 › CP | Programme 122 › AE | Programme 122 › CP | Total mission RCT › AE | Total mission RCT › CP |
 | --- | --- | --- | --- | --- | --- | --- |
+| LFI | 3 657 202 636,00 | 3 166 043 198,00 | 238 079 635,0 | 272 834 619,0 | 3 895 282 271,0 | 3 438 877 817,0 |
 | LFR |  |  |  |  | - | - |
 | Autres mouvements de crédits |  |  | 4 812 118,1 | - 5 497 599,4 | 4 812 118,1 | - 5 497 599,4 |
 | › Reports | 122 777 703,00 | 123 780 974,00 | 89 405 883,0 | 30 201 189,0 | 212 183 586,0 | 153 982 163,0 |
 | › Virements |  |  |  |  | - | - |
 | › Transferts | 352 802,00 | 352 802,00 |  |  | 352 802,0 | 352 802,0 |
-| › d’avance Décrets |  |  |  |  | - | - |
+| › Décrets d’avance |  |  |  |  | - | - |
 | › Répartitions |  |  |  |  | - | - |
 | › Annulations |  |  | - 84 593 765,0 | - 35 698 788,4 | - 84 593 765,0 | - 35 698 788,4 |
 | Fonds de concours et attributions de crédits |  |  |  |  | - | - |

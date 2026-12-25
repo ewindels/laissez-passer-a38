@@ -1246,8 +1246,9 @@ favorable sur le chiffre d’affaires d’EDF et à la poursuite de la reprise d
 <!-- tableau id=p041-t478 pages=41 -->
 Figure  12. Chiffre d’affaires
 
-| Défense et aéronautique | 31/12/2020 745 | 31/12/2021 861 | 31/12/2022 613 |
+|  | 31/12/2020 | 31/12/2021 | 31/12/2022 |
 | --- | --- | --- | --- |
+| Défense et aéronautique | 745 | 861 | 613 |
 | Autres industries | 2 058 | 2 393 | 2 597 |
 | Energie | 71 220 | 87 962 | 145 834 |
 | Transports | 38 891 | 44 774 | 53 887 |
@@ -3925,8 +3926,9 @@ Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en
 <!-- tableau id=p124-t243 pages=124 -->
 Recettes
 
-| Année 2013 | Produits de cessions, par l'État, de titres, parts ou droits de sociétés détenus directement ou indirectement 1 681 | Reversement de dotations en capital et de produits de réduction de capital ou de liquidation 1 055 | Remboursement des avances d'actionnaires et créances assimilé 2 | Remboursements de créances liées à d'au-tres investissements, de l'État de nature patrimoniale 13 | Versement du budget général 8 340 | TOTAL 11 091 |
+| Année | Produits de cessions, par l'État, de titres, parts ou droits de sociétés détenus directement ou indirectement | Reversement de dotations en capital et de produits de réduction de capital ou de liquidation | Remboursement des avances d'actionnaires et créances assimilé | Remboursements de créances liées à d'au-tres investissements, de l'État de nature patrimoniale | Versement du budget général | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2013 | 1 681 | 1 055 | 2 | 13 | 8 340 | 11 091 |
 | 2014 | 1 613 | 220 | 4 | 20 | 5 011 | 6 868 |
 | 2015 | 2 350 | 169 | 9 | 118 | 804 | 3 450 |
 | 2016 | 2 269 | 442 | 24 | 7 | 2 539 | 5 281 |
@@ -3950,8 +3952,9 @@ Recettes
 <!-- tableau id=p125-t139 pages=125 -->
 Emplois
 
-| Année 2013 | Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés 2 410 | Achats ou souscriptions de titres, parts ou droits de société 635 | Autres investissements financiers de nature patrimoniale 300 | Prestations de services : Commissions bancaires frais juridiques et frais liés aux opérations 3 | Versements au profit du Mécanisme européen de stabilité 6 523 | Désendette-ment de l’État ou d’établisse-ments publics de l’État 0 | TOTAL 9 871 |
+| Année | Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Achats ou souscriptions de titres, parts ou droits de société | Autres investissements financiers de nature patrimoniale | Prestations de services : Commissions bancaires frais juridiques et frais liés aux opérations | Versements au profit du Mécanisme européen de stabilité | Désendette-ment de l’État ou d’établisse-ments publics de l’État | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2013 | 2 410 | 635 | 300 | 3 | 6 523 | 0 | 9 871 |
 | 2014 | 2 135 | 384 | 3 | 2 | 3 262 | 1 500 | 7 286 |
 | 2015 | 1 272 | 1 295 | 4 | 49 | 0 | 800 | 3 420 |
 | 2016 | 3 607 | 246 | 150 | 2 | 0 | 0 | 4 005 |

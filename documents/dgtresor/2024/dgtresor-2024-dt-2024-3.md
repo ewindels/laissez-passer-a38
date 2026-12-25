@@ -173,16 +173,14 @@ Les mesures retenues pour la France correspondent au champ des mesures du Progra
 <!-- tableau id=p009-t458 pages=9 -->
 Tableau 1 : Montants pris en compte pour les chocs pour la France
 
-| Catégorie › Soutien aux ménages | Catégorie › Soutien aux ménages | 13,2 (10,9) | Montant total (Md€) › 2022 › 13,2 (10,9) | Montant total (Md€) › 14,3 (13) | Montant total (Md€) › 2023 › 14,3 (13) | Mesures | Mesures › Mesures de soutien aux ménages, dont : › Mesures temporaires : Aide exceptionnelle de rentrée, chèques de soutien aux |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  | ménages modestes (chèque énergie exceptionnel, chèque fioul, chèque bois et indemnité carburant) |
-|  |  |  |  |  |  |  | Mesures pérennes : Revalorisation anticipée des retraites et prestations, barème kilométrique, revalorisation du point d’indice des fonctionnaires en 2022, annonces salariales de juin 2023 pour les agents de la fonction publique |
-|  | Soutien aux entreprises | 1,4 |  | 5,4 |  | Guichet d'aide au paiement des factures d'électricité pour les entreprises, aides sectorielles, report de la suppression de la niche sur le gazole non-routier (GNR) |  |
-|  | Prix du pétrole | 7,9 |  |  |  | Remise sur les prix des carburants |  |
-|  | Prix du gaz |  | 6,7 |  | 2,3 |  | Compensation aux fournisseurs de gaz (« bouclier gaz ») |
-| Prix de l’électricité |  | 18,2 |  | 33,2 |  |  | Boucliers électricité : Blocage TICFE et de la TCCFE et manque à gagner des |
-|  |  |  |  |  |  |  | fournisseurs d'électricité, amortisseur électricité %, aide aux TPE (« aide boulanger ») |
-| Total |  | 47,3 |  | 55,2 |  |  |  |
+| Catégorie | Montant total (Md€) › 2022 | Montant total (Md€) › 2023 | Mesures |
+| --- | --- | --- | --- |
+| Soutien aux ménages | 13,2 (10,9) | 14,3 (13) | Mesures de soutien aux ménages, dont :<br>Mesures temporaires : Aide exceptionnelle de rentrée, chèques de soutien aux ménages modestes (chèque énergie exceptionnel, chèque fioul, chèque bois et indemnité carburant)<br>Mesures pérennes : Revalorisation anticipée des retraites et prestations, barème kilométrique, revalorisation du point d’indice des fonctionnaires en 2022, annonces salariales de juin 2023 pour les agents de la fonction publique |
+| Soutien aux entreprises | 1,4 | 5,4 | Guichet d'aide au paiement des factures d'électricité pour les entreprises, aides sectorielles, report de la suppression de la niche sur le gazole non-routier (GNR) |
+| Prix du pétrole | 7,9 |  | Remise sur les prix des carburants |
+| Prix du gaz | 6,7 | 2,3 | Compensation aux fournisseurs de gaz (« bouclier gaz ») |
+| Prix de l’électricité | 18,2 | 33,2 | Boucliers électricité : Blocage TICFE et de la TCCFE et manque à gagner des fournisseurs d'électricité, amortisseur électricité %, aide aux TPE (« aide boulanger ») |
+| Total | 47,3 | 55,2 |  |
 <!-- /tableau -->
 
 Source : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
@@ -201,20 +199,14 @@ La mesure de report de l’augmentation du prix du CO2 est ventilée au prorata 
 <!-- tableau id=p010-t384 pages=10 -->
 Tableau 2 : Montants pris en compte pour les chocs pour l’Allemagne
 
-| Catégorie › Soutien aux ménages | Catégorie › Soutien aux ménages | 25,3 (4,5) | Montant total (Md€) › 2022 › 25,3 (4,5) | Montant total (Md€) › 29,6 (16,8) | Montant total (Md€) › 2023 › 29,6 (16,8) | Mesures | Mesures › Mesures de soutien aux ménages, dont : › Mesures temporaires : Première allocation de chauffage, chèque énergie de 300 €, bonus de 100 € par enfant, paiement unique de 200 € aux bénéficiaires |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  | de l'allocation sociale de base, TVA réduite dans la restauration12, deuxième allocation de chauffage (septembre-décembre), forfait de 300 € versé aux retraités, exonération sociale pour les employeurs en cas de versement de primes, forfait de 200 € versé aux étudiants, aides pour les « cas de rigueur » |
-|  |  |  |  |  |  |  | insuffisamment protégés par les frein à la hausse des prix |
-|  |  |  |  |  |  |  | Mesures pérennes : Allègements sur l'impôt sur le revenu, ajustement du barème de l'IR pour tenir compte de l'inflation13, |
-| › | Soutien aux | 0,2 |  | 3,5 |  |  | Exonérations fiscales pour les entreprises énergivores, subventions directes |
-| › | entreprises |  |  |  |  |  | annoncées pour les entreprises |
-| Prix du pétrole |  | 3,2 |  | 2,1 |  |  | Réduction du prix à la pompe (essence et diesel), frein à la hausse des prix |
-|  |  |  |  |  |  |  | des combustibles (fioul domestique, granulés), report de l’augmentation du prix du CO2 |
-| Prix du gaz |  | 11,3 |  | 22,9 |  |  | Baisse temporaire de la TVA sur le gaz de 19 à 7 %, frein à la hausse des prix |
-|  |  |  |  |  |  |  | du gaz, report de l’augmentation du prix du CO2 |
-| Prix de l’électricité |  | 9,9 (6,6) |  | 25,8 (13,2) |  |  | Suppression avancée de la réduction de la surtaxe sur l’électricité |
-|  |  |  |  |  |  |  | (Erneuerbare-Energien-Gesetz, EEG) , stabilisation des tarifs de réseau de l'électricité, frein à la hausse des prix de l'électricité |
-|  | Total |  | 49,8 |  | 97,1 |  |  |
+| Catégorie | Montant total (Md€) › 2022 | Montant total (Md€) › 2023 | Mesures |
+| --- | --- | --- | --- |
+| Soutien aux ménages | 25,3 (4,5) | 29,6 (16,8) | Mesures de soutien aux ménages, dont :<br>Mesures temporaires : Première allocation de chauffage, chèque énergie de 300 €, bonus de 100 € par enfant, paiement unique de 200 € aux bénéficiaires de l'allocation sociale de base, TVA réduite dans la restauration12, deuxième allocation de chauffage (septembre-décembre), forfait de 300 € versé aux retraités, exonération sociale pour les employeurs en cas de versement de primes, forfait de 200 € versé aux étudiants, aides pour les « cas de rigueur » insuffisamment protégés par les frein à la hausse des prix<br>Mesures pérennes : Allègements sur l'impôt sur le revenu, ajustement du barème de l'IR pour tenir compte de l'inflation13, |
+| Soutien aux entreprises | 0,2 | 3,5 | Exonérations fiscales pour les entreprises énergivores, subventions directes annoncées pour les entreprises |
+| Prix du pétrole | 3,2 | 2,1 | Réduction du prix à la pompe (essence et diesel), frein à la hausse des prix des combustibles (fioul domestique, granulés), report de l’augmentation du prix du CO2 |
+| Prix du gaz | 11,3 | 22,9 | Baisse temporaire de la TVA sur le gaz de 19 à 7 %, frein à la hausse des prix du gaz, report de l’augmentation du prix du CO2 |
+| Prix de l’électricité | 9,9 (6,6) | 25,8 (13,2) | Suppression avancée de la réduction de la surtaxe sur l’électricité (Erneuerbare-Energien-Gesetz, EEG) , stabilisation des tarifs de réseau de l'électricité, frein à la hausse des prix de l'électricité |
+| Total | 49,8 | 97,1 |  |
 <!-- /tableau -->
 
 Source : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
@@ -235,18 +227,14 @@ Les mesures de baisse de TVA sur l’électricité et le gaz, de baisse des acci
 <!-- tableau id=p011-t252 pages=11 -->
 Tableau 3 : Montants pris en compte pour les chocs pour l’Italie
 
-| Catégorie › Soutien aux ménages | Catégorie › Soutien aux ménages | 2022 › 15,0 (1,9) | Montant total (Md€) | Montant total (Md€) › 2023 › 3,6 (0,2) | Montant total (Md€) › 2023 › 3,6 (0,2) | Mesures | Mesures › Mesure de soutien aux ménages, dont : › Mesures temporaires : Baisse temporaire des cotisations sociales employés, |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  | bonus social, bonus carburant salariés, aides exceptionnelles (chèques), indemnisation des travailleurs indépendants et libéraux, aide locataires, soutien au secteur non lucratif (associations sociales) |
-|  |  |  |  |  |  |  | Mesures pérennes : Revalorisation anticipée des pensions de retraite |
-| Soutien aux entreprises |  | 20,0 |  | 11,4 |  |  | Crédit d'impôt gaz et électricité, crédit d'impôt carburant entreprises agricoles, |
-|  |  |  |  |  |  |  | crédit d'impôt fret routier, soutien au secteur du transport, refinancement fonds de garantie PME, |
-|  | Prix du pétrole | 5,2 |  | 1,4 |  | Baisse des accises, réduction des frais de système |  |
-| › Prix du gaz |  | 4,2 |  | 1,4 |  |  | Baisse de la TVA sur le gaz, baisse des accises, réduction des frais de |
-| › |  |  |  |  |  |  | système |
-|  | Prix de | 10,7 |  | 3,6 |  |  | Baisse de la TVA sur l'électricité, baisse des accises, réduction des frais de |
-|  | l’électricité |  |  |  |  |  | système |
-|  | Total |  | 55,1 |  | 21,4 |  |  |
+| Catégorie | Montant total (Md€) › 2022 | Montant total (Md€) › 2023 | Mesures |
+| --- | --- | --- | --- |
+| Soutien aux ménages | 15,0 (1,9) | 3,6 (0,2) | Mesure de soutien aux ménages, dont :<br>Mesures temporaires : Baisse temporaire des cotisations sociales employés, bonus social, bonus carburant salariés, aides exceptionnelles (chèques), indemnisation des travailleurs indépendants et libéraux, aide locataires, soutien au secteur non lucratif (associations sociales)<br>Mesures pérennes : Revalorisation anticipée des pensions de retraite |
+| Soutien aux entreprises | 20,0 | 11,4 | Crédit d'impôt gaz et électricité, crédit d'impôt carburant entreprises agricoles, crédit d'impôt fret routier, soutien au secteur du transport, refinancement fonds de garantie PME, |
+| Prix du pétrole | 5,2 | 1,4 | Baisse des accises, réduction des frais de système |
+| Prix du gaz | 4,2 | 1,4 | Baisse de la TVA sur le gaz, baisse des accises, réduction des frais de système |
+| Prix de l’électricité | 10,7 | 3,6 | Baisse de la TVA sur l'électricité, baisse des accises, réduction des frais de système |
+| Total | 55,1 | 21,4 |  |
 <!-- /tableau -->
 
 Source : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
@@ -265,19 +253,14 @@ La mesure de réduction d’impôt sur l’énergie est ventilée en fonction du
 <!-- tableau id=p012-t083 pages=12 -->
 Tableau 4 : Montants pris en compte pour les chocs pour l’Espagne
 
-| Catégorie | Catégorie |  | Montant total (Md€) › 2022 | Montant total (Md€) | Montant total (Md€) › 2023 | Mesures | Mesures |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Soutien aux ménages |  | 2,2 |  | 7,6 (2,1) |  |  | Mesures de soutien aux ménages, dont : |
-|  |  |  |  |  |  |  | Mesures temporaires : Aides directes au revenu des ménages, augmentation de 15 % du revenu minimum vital et des pensions non contributives, aide aux économies d'énergie, suppression de la TVA sur les aliments de première nécessité |
-|  |  |  |  |  |  |  | Mesures pérennes : Baisse de la fiscalité sur le revenu |
-| Soutien aux entreprises |  | 1,7 |  | 5,0 (0,3) |  |  | Mesures de soutien aux entreprises, dont : |
-|  |  |  |  |  |  |  | Mesures temporaires : Aides directes pour les secteurs les plus touchés, aide directe pour le secteur des transports, aide directe pour les agriculteurs, aide aux industries gaz-intensives, crédit d’impôt au secteur de l'électricité, aide aux industries électro-intensives |
-|  |  |  |  |  |  |  | Mesures pérennes : Réduction du taux d'IS pour les PME |
-|  | Prix du pétrole | 7,3 |  | 4,8 |  | Réduction des impôts sur l'énergie, réduction prix à la pompe |  |
-| Prix du gaz |  | 5,6 |  | 3,8 |  |  | Réduction des impôts sur l'énergie, régulation des prix du gaz pour la production |
-|  |  |  |  |  |  |  | d'électricité |
-|  | Prix de l’électricité | 3,8 |  | 5,2 |  | Réduction des impôts sur l'énergie |  |
-|  | Total |  | 20,6 |  | 26,3 |  |  |
+| Catégorie | Montant total (Md€) › 2022 | Montant total (Md€) › 2023 | Mesures |
+| --- | --- | --- | --- |
+| Soutien aux ménages | 2,2 | 7,6 (2,1) | Mesures de soutien aux ménages, dont :<br>Mesures temporaires : Aides directes au revenu des ménages, augmentation de 15 % du revenu minimum vital et des pensions non contributives, aide aux économies d'énergie, suppression de la TVA sur les aliments de première nécessité<br>Mesures pérennes : Baisse de la fiscalité sur le revenu |
+| Soutien aux entreprises | 1,7 | 5,0 (0,3) | Mesures de soutien aux entreprises, dont :<br>Mesures temporaires : Aides directes pour les secteurs les plus touchés, aide directe pour le secteur des transports, aide directe pour les agriculteurs, aide aux industries gaz-intensives, crédit d’impôt au secteur de l'électricité, aide aux industries électro-intensives<br>Mesures pérennes : Réduction du taux d'IS pour les PME |
+| Prix du pétrole | 7,3 | 4,8 | Réduction des impôts sur l'énergie, réduction prix à la pompe |
+| Prix du gaz | 5,6 | 3,8 | Réduction des impôts sur l'énergie, régulation des prix du gaz pour la production d'électricité |
+| Prix de l’électricité | 3,8 | 5,2 | Réduction des impôts sur l'énergie |
+| Total | 20,6 | 26,3 |  |
 <!-- /tableau -->
 
 Source : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
@@ -296,18 +279,14 @@ Les mesures de réduction de TVA sur les matériaux énergétiques et de plafonn
 <!-- tableau id=p013-t083 pages=13 -->
 Tableau 5 : Montants pris en compte pour les chocs pour le Royaume-Uni
 
-| Catégorie › Soutien aux ménages | Catégorie › Soutien aux ménages | 31,2 (6,3) | Montant total (Md£) › 2022 | Montant total (Md£) › 17,4 (6,1) | Montant total (Md£) › 2023 › 17,4 (6,1) | Mesures | Mesures › Mesures de soutien aux ménages dont : › Mesures temporaires : Paquet de soutien aux prix de l'énergie, fonds de |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  | soutien aux ménages, chèque coût de la vie, chèque retraités, chèque soutien au handicap, prolongement du paquet de soutien, prolongement du fonds de soutien, chèques supplémentaires aux ménages vulnérables |
-|  |  |  |  |  |  |  | Mesures pérennes : Baisse de cotisations sociales |
-|  | Soutien aux entreprises | − |  | − |  | − |  |
-| › Prix du pétrole |  | 9,5 |  | 11,4 |  |  | Réduction de TVA sur les matériaux économisant de l'énergie, fuel Duty : |
-|  |  |  |  |  |  |  | réduction des prix du fioul de 5 pence, plafonnement des prix de l'énergie pour les ménages, plafonnement du prix de l'énergie pour les entreprises pour 6 mois |
-| › Prix du gaz |  | 4,8 |  | 7,6 |  |  | Réduction de TVA sur les matériaux économisant de l'énergie, plafonnement |
-|  |  |  |  |  |  |  | des prix de l'énergie pour les ménages, plafonnement du prix de l'énergie pour les entreprises pour 6 mois |
-| › Prix de l’électricité |  | 10,2 |  | 16,3 |  |  | Réduction de TVA sur les matériaux économisant de l'énergie, plafonnement |
-|  |  |  |  |  |  |  | des prix de l'énergie pour les ménages, plafonnement du prix de l'énergie pour les entreprises pour 6 mois |
-|  | Total |  | 55,6 |  | 52,6 |  |  |
+| Catégorie | Montant total (Md£) › 2022 | Montant total (Md£) › 2023 | Mesures |
+| --- | --- | --- | --- |
+| Soutien aux ménages | 31,2 (6,3) | 17,4 (6,1) | Mesures de soutien aux ménages dont :<br>Mesures temporaires : Paquet de soutien aux prix de l'énergie, fonds de soutien aux ménages, chèque coût de la vie, chèque retraités, chèque soutien au handicap, prolongement du paquet de soutien, prolongement du fonds de soutien, chèques supplémentaires aux ménages vulnérables<br>Mesures pérennes : Baisse de cotisations sociales |
+| Soutien aux entreprises | − | − | − |
+| Prix du pétrole | 9,5 | 11,4 | Réduction de TVA sur les matériaux économisant de l'énergie, fuel Duty : réduction des prix du fioul de 5 pence, plafonnement des prix de l'énergie pour les ménages, plafonnement du prix de l'énergie pour les entreprises pour 6 mois |
+| Prix du gaz | 4,8 | 7,6 | Réduction de TVA sur les matériaux économisant de l'énergie, plafonnement des prix de l'énergie pour les ménages, plafonnement du prix de l'énergie pour les entreprises pour 6 mois |
+| Prix de l’électricité | 10,2 | 16,3 | Réduction de TVA sur les matériaux économisant de l'énergie, plafonnement des prix de l'énergie pour les ménages, plafonnement du prix de l'énergie pour les entreprises pour 6 mois |
+| Total | 55,6 | 52,6 |  |
 <!-- /tableau -->
 
 Source : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
