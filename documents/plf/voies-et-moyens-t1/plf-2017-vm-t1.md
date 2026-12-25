@@ -122,12 +122,16 @@ Pour chacune des recettes, le document comprend trois éléments : le retour sur
 Les prévisions de recettes de l’État pour 2016 et 2017 s’établissent comme suit dans le présent PLF. Les écarts à la prévision de la loi de finances initiale s’expliquent notamment par le rebasage découlant des résultats de l’exécution 2015 et par la révision à la baisse de l’élasticité des recettes fiscales nettes, qui passe de 1,3 à 1,0. Au total, le Gouvernement estime que les prévisions de recettes ainsi soumises à l’approbation de la représentation nationale sont prudentes.
 
 <!-- tableau id=p007-t424 pages=7 -->
-|  | Exécution 2015 | LFI 2016 (1) Révisé 2016 (2) Écart (2) – (1) | PLF 2017 courant |
-| --- | --- | --- | --- |
-| Impôt net sur le revenu 69,3 72,1 71,5 -0,6 73,4 Impôt net sur les sociétés 33,5 32,8 30,5 -2,4 29,4 Taxe intérieure de consommation sur les produits énergétiques (brute) 13,8 15,9 15,9 0,0 16,2 Taxe sur la valeur ajoutée nette 141,8 144,6 145,0 0,4 149,4 Autres recettes fiscales nettes 21,7 22,4 23,0 0,6 24,1 |  |  |  |
-| Recettes fiscales nettes (1) | 280,1 | 287,9 285,9 -1,9 | 292,5 |
-| Recettes non fiscales (2) | 14,4 | 15,6 15,8 0,1 | 14,5 |
-| Recettes de l’État (1) + (2) | 294,5 | 303,5 301,7 -1,8 | 307,0 |
+|  | Exécution 2015 | LFI 2016 (1) | Révisé 2016 (2) | Écart (2) – (1) | PLF 2017 courant |
+| --- | --- | --- | --- | --- | --- |
+| Impôt net sur le revenu | 69,3 | 72,1 | 71,5 | -0,6 | 73,4 |
+| Impôt net sur les sociétés | 33,5 | 32,8 | 30,5 | -2,4 | 29,4 |
+| Taxe intérieure de consommation sur les produits énergétiques (brute) | 13,8 | 15,9 | 15,9 | 0,0 | 16,2 |
+| Taxe sur la valeur ajoutée nette | 141,8 | 144,6 | 145,0 | 0,4 | 149,4 |
+| Autres recettes fiscales nettes | 21,7 | 22,4 | 23,0 | 0,6 | 24,1 |
+| Recettes fiscales nettes (1) | 280,1 | 287,9 | 285,9 | -1,9 | 292,5 |
+| Recettes non fiscales (2) | 14,4 | 15,6 | 15,8 | 0,1 | 14,5 |
+| Recettes de l’État (1) + (2) | 294,5 | 303,5 | 301,7 | -1,8 | 307,0 |
 <!-- /tableau -->
 
 <!-- tableau id=p007-t624 pages=7 -->
