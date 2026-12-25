@@ -8713,7 +8713,7 @@ Les prestations de solidarité dues au titre de l’assistance technique de l’
 | 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |  |  |
 | 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |  |  |
 | 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |  |
-| 05 | Personnels relevant du programme "développement et améliorationdel’offrede logement" de la mission "ville et logement" |  |  |  |  |  |  |  |  |
+| 05 | Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" |  |  |  |  |  |  |  |  |
 | + |  | Consommation 2007 | 0 |  |  |  |  |  | 0 |
 | 06 | Soutien au programme | Prévision LFI 2007 |  | 26 000 000 |  |  |  | 26 000 000 | 26 180 000 |
 | + |  | Consommation 2007 | 0 | 16 380 992 | 1 274 998 | 698 915 |  |  | 18 354 905 |
@@ -8723,24 +8723,21 @@ Les prestations de solidarité dues au titre de l’assistance technique de l’
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p267-t529 pages=267 -->
+<!-- tableau id=p267-t529 pages=267 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |  |
-| 01 | Urbanisme, planification et aménagement |  | 900 000 | 4 675 000 | 33 187 000 | 4 238 000 | 43 000 000 | 53 607 175 |
-| + |  |  | 1 851 850 | 1 691 961 | 40 202 097 | 4 237 646 |  | 47 983 554 |
-| 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |  |
-| 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |  |
-| 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |
-| 05 | Personnels relevant du |  |  |  |  |  |  |  |
-| + | programme "développement et améliorationdel’offrede logement" de la mission "ville et logement" | 0 |  |  |  |  |  | 0 |
-| 06 | Soutien au programme |  | 24 555 200 |  |  |  | 24 555 200 | 24 735 200 |
-| + |  | 0 | 18 084 590 | 1 726 354 | 681 627 |  |  | 20 492 571 |
-| Total des CP prévus en LFI |  |  | 25 455 200 | 4 675 000 | 33 187 000 | 4 238 000 | 67 555 200 | 78 342 375 |
-| Total des CP consommés |  | 0 | 19 936 440 | 3 418 315 | 40 883 724 | 4 237 646 |  | 68 476 125 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Urbanisme, planification et aménagement | Prévision LFI 2007 |  | 900 000 | 4 675 000 | 33 187 000 | 4 238 000 | 43 000 000 | 53 607 175 |
+| + |  | Consommation 2007 |  | 1 851 850 | 1 691 961 | 40 202 097 | 4 237 646 |  | 47 983 554 |
+| 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |  |  |
+| 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |  |  |
+| 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |  |
+| 05 | Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" | Consommation 2007 | 0 |  |  |  |  |  | 0 |
+| 06 | Soutien au programme | Prévision LFI 2007 |  | 24 555 200 |  |  |  | 24 555 200 | 24 735 200 |
+| + |  | Consommation 2007 | 0 | 18 084 590 | 1 726 354 | 681 627 |  |  | 20 492 571 |
+| Total des CP prévus en LFI |  |  |  | 25 455 200 | 4 675 000 | 33 187 000 | 4 238 000 | 67 555 200 | 78 342 375 |
+| Total des CP consommés |  |  | 0 | 19 936 440 | 3 418 315 | 40 883 724 | 4 237 646 |  | 68 476 125 |
 <!-- /tableau -->
 
 <!-- p. 268 -->
@@ -16320,7 +16317,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2007 | 777 671 693 |  |  |  |  |  | 777 671 693 |
 | 14 | Personnels oeuvrant pour les politiques des programmes "Recherchedansledomainedes risques et des pollutions" et "Recherche dans le domaine des transports, de l’équipement et de l’habitat" | Prévision LFI 2007 | 4 298 163 |  |  |  |  | 4 298 163 | 4 298 163 |
 | + |  | Consommation 2007 | 4 451 916 |  |  |  |  |  | 4 451 916 |
-| 15 | Personnels relevant du programme "développement et améliorationdel’offrede logement" de la mission "ville et logement" |  |  |  |  |  |  |  |  |
+| 15 | Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" |  |  |  |  |  |  |  |  |
 | + |  | Consommation 2007 | 173 097 265 |  |  |  |  |  | 173 097 265 |
 | 16 Prévision LFI 2007 Consommation 2007 | Personnels oeuvrant pour les politiques du programme "protectiondel’environnementet prévention des risques" | Prévision LFI 2007 | 293 514 902 |  |  |  |  | 293 514 902 | 293 714 902 |
 | + |  | Consommation 2007 | 136 339 303 |  |  |  |  |  | 136 339 303 |
@@ -16385,7 +16382,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2007 | 777 671 693 |  |  |  |  |  | 777 671 693 |
 | 14 | Personnels oeuvrant pour les politiques des programmes "Recherchedansledomainedes risques et des pollutions" et "Recherche dans le domaine des transports, de l’équipement et de l’habitat" | Prévision LFI 2007 | 4 298 163 |  |  |  |  | 4 298 163 | 4 298 163 |
 | + |  | Consommation 2007 | 4 451 916 |  |  |  |  |  | 4 451 916 |
-| 15 | Personnels relevant du programme "développement et améliorationdel’offrede logement" de la mission "ville et logement" |  |  |  |  |  |  |  |  |
+| 15 | Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" |  |  |  |  |  |  |  |  |
 | + |  | Consommation 2007 | 173 097 265 |  |  |  |  |  | 173 097 265 |
 | 16 Prévision LFI 2007 Consommation 2007 | Personnels oeuvrant pour les politiques du programme "protectiondel’environnementet prévention des risques" | Prévision LFI 2007 | 293 514 902 |  |  |  |  | 293 514 902 | 293 714 902 |
 | + |  | Consommation 2007 | 136 339 303 |  |  |  |  |  | 136 339 303 |

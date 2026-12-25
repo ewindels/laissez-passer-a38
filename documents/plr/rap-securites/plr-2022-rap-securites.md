@@ -4799,29 +4799,27 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 | + | Consommation 2022 |  | 751 437 108 |  |  |  |  |  | 751 437 108 |  |
 | › 02.02 – Sécurité routière - administration centrale et cabinet | Prévision LFI 2022 |  | 369 985 |  |  |  |  |  | 369 985 | 369 985 |
 | + | Consommation 2022 |  | 229 540 |  |  |  |  |  | 229 540 |  |
-| 03 – Missions de police judiciaire et | Prévision LFI 2022 |  | 2 252 632 779 |  |  |  |  |  | 2 252 632 779 | 2 252 632 779 |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2022 |  | 2 252 632 779 |  |  |  |  |  | 2 252 632 779 | 2 252 632 779 |
 | + | Consommation 2022 |  | 2 330 658 546 | 12 825 |  |  |  |  | 2 330 671 372 |  |
-| concours à la justice |  |  |  |  |  |  |  |  |  |  |
 | › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | Prévision LFI 2022 |  | 2 242 614 570 |  |  |  |  |  | 2 242 614 570 | 2 242 614 570 |
 | + | Consommation 2022 |  | 2 321 479 583 | 12 825 |  |  |  |  | 2 321 492 408 |  |
 | › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | Prévision LFI 2022 |  | 10 018 209 |  |  |  |  |  | 10 018 209 | 10 018 209 |
 | + | Consommation 2022 |  | 9 178 963 |  |  |  |  |  | 9 178 963 |  |
 | 04 – Commandement, ressources humaines et logistique | Prévision LFI 2022 |  | 1 054 396 908 | 1 800 524 540 |  | 315 442 750 | 10 000 000 |  | 3 180 364 198 | 3 339 567 253 |
 | + | Consommation 2022 | 540 | 1 073 568 247 | 1 713 336 285 | 28 | 319 797 079 | 11 946 629 |  | 3 118 648 807 |  |
-| 04.01 – |  |  | 910 339 330 | 1 800 524 540 |  | 315 442 750 | 10 000 000 |  | 3 036 306 620 | 3 195 509 675 |
-| Commandement, ressources humaines et logistique |  | 540 | 929 397 757 | 1 712 614 089 | 28 | 319 797 079 | 11 946 629 |  | 2 973 756 121 |  |
-| 04.02 – |  |  | 144 057 578 |  |  |  |  |  | 144 057 578 | 144 057 578 |
-| Commandement, ressources humaines et logistique - administration centrale et cabinet |  |  | 144 170 490 | 722 196 |  |  |  |  | 144 892 687 |  |
+| › 04.01 – Commandement, ressources humaines et logistique | Prévision LFI 2022 |  | 910 339 330 | 1 800 524 540 |  | 315 442 750 | 10 000 000 |  | 3 036 306 620 | 3 195 509 675 |
+| + | Consommation 2022 | 540 | 929 397 757 | 1 712 614 089 | 28 | 319 797 079 | 11 946 629 |  | 2 973 756 121 |  |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | Prévision LFI 2022 |  | 144 057 578 |  |  |  |  |  | 144 057 578 | 144 057 578 |
+| + | Consommation 2022 |  | 144 170 490 | 722 196 |  |  |  |  | 144 892 687 |  |
 | 05 – Exercice des missions militaires | Prévision LFI 2022 |  | 140 825 571 |  |  |  |  |  | 140 825 571 | 140 825 571 |
 | + | Consommation 2022 |  | 149 765 596 |  |  |  |  |  | 149 765 596 |  |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI 2022 |  | 139 758 088 |  |  |  |  |  | 139 758 088 | 139 758 088 |
 | + | Consommation 2022 |  | 149 682 161 |  |  |  |  |  | 149 682 161 |  |
 | › 05.02 – Exercice des missions militaires - administration centrale et cabinet | Prévision LFI 2022 |  | 1 067 483 |  |  |  |  |  | 1 067 483 | 1 067 483 |
 | + | Consommation 2022 |  | 83 435 |  |  |  |  |  | 83 435 |  |
-| Total des AE |  | 0 | 7 815 196 786 | 1 800 524 540 | 0 | 315 442 750 | 10 000 000 | 0 | 9 941 164 076 | 10 100 367 13 |
-| prévues en LFI |  |  |  |  |  |  |  |  |  | 1 |
-| Ouvertures / +112 978 084 +63 282 947 (hors titre 2) annulations par FdC et AdP |  |  |  |  |  |  |  |  | \+176 261 031 |  |
-| Ouvertures / +117 698 184 +269 356 125 (hors titre 2) annulations hors FdC et AdP |  |  |  |  |  |  |  |  | \+387 054 309 |  |
+| Total des AE prévues en LFI |  | 0 | 7 815 196 786 | 1 800 524 540 | 0 | 315 442 750 | 10 000 000 | 0 | 9 941 164 076 | 10 100 367 131 |
+| Ouvertures / annulations par FdC et AdP +112 978 084 +63 282 947 (hors titre 2) |  |  |  |  |  |  |  |  | \+176 261 031 |  |
+| Ouvertures / annulations hors FdC et AdP +117 698 184 +269 356 125 (hors titre 2) |  |  |  |  |  |  |  |  | \+387 054 309 |  |
 | Total des AE ouvertes 8 045 873 054 2 458 606 362 (hors titre 2) |  |  |  |  |  |  |  |  | 10 504 479 416 |  |
 | Total des AE consommées |  | 540 | 8 019 038 956 | 1 713 682 029 | 28 | 319 797 079 | 11 946 629 | 0 | 10 064 465 260 |  |
 <!-- /tableau -->
@@ -4831,55 +4829,46 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p120-t449 pages=120-121 -->
+<!-- tableau id=p120-t449 pages=120-121 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 1 Dotations des pouvoirs publics | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre et sécurité publics |  | 3 622 636 149 3 713 379 919 | 332 919 |  |  |  |  | 3 622 636 14 9 3 713 712 838 | 3 622 636 149 |
-| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet |  | 3 612 061 779 |  |  |  |  |  | 3 612 061 77 | 3 612 061 779 |
-| + |  | 3 695 895 049 | 330 488 |  |  |  |  | 9 |  |
-| + |  |  |  |  |  |  |  | 3 696 225 536 |  |
-| › 01.02 – Ordre et sécurité publics - |  | 10 574 370 |  |  |  |  |  | 10 574 370 | 10 574 370 |
-| + |  | 17 484 871 | 2 431 |  |  |  |  | 17 487 302 |  |
-| › administration centrale et cabinet |  |  |  |  |  |  |  |  |  |
-| 02 – Sécurité routière |  | 744 705 379 |  |  |  |  |  | 744 705 379 | 744 705 379 |
-| + |  | 751 666 648 |  |  | 33 186 |  |  | 751 699 834 |  |
-| › 02.01 – Sécurité routière - hors |  | 744 335 394 |  |  |  |  |  | 744 335 394 | 744 335 394 |
-| + |  | 751 437 108 |  |  | 33 186 |  |  | 751 470 294 |  |
-| › administration centrale et cabinet |  |  |  |  |  |  |  |  |  |
-| › 02.02 – Sécurité routière - |  | 369 985 |  |  |  |  |  | 369 985 | 369 985 |
-| + |  | 229 540 |  |  |  |  |  | 229 540 |  |
-| › administration centrale et cabinet |  |  |  |  |  |  |  |  |  |
-| 03 – Missions de police judiciaire et concours à la justice |  | 2 252 632 779 |  |  |  |  |  | 2 252 632 77 | 2 252 632 779 |
-| + |  | 2 330 658 546 | 13 235 |  |  |  |  | 9 |  |
-| + |  |  |  |  |  |  |  | 2 330 671 781 |  |
-| 03.01 – Missions de police judiciaire et concours à la justice |  | 2 242 614 570 |  |  |  |  |  | 2 242 614 57 | 2 242 614 570 |
-| + |  | 2 321 479 583 | 13 235 |  |  |  |  | 0 |  |
-| + |  |  |  |  |  |  |  | 2 321 492 818 |  |
-| - hors administration centrale et cabinet |  |  |  |  |  |  |  |  |  |
-| 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet |  | 10 018 209 |  |  |  |  |  | 10 018 209 | 10 018 209 |
-| + |  | 9 178 963 |  |  |  |  |  | 9 178 963 |  |
-| 04 – Commandement, ressources humaines et logistique |  | 1 054 396 908 | 1 208 548 728 |  | 284 513 484 | 6 779 358 |  | 2 554 238 47 | 2 713 441 533 |
-| + | 540 | 1 073 568 247 | 1 380 171 605 | 28 | 248 525 533 | 11 226 093 | 60 | 8 |  |
-| + |  |  |  |  |  |  |  | 2 713 492 106 |  |
-| 04.01 – |  | 910 339 330 | 1 208 548 728 |  | 284 513 484 | 6 779 358 |  | 2 410 180 90 | 2 569 383 955 |
-| Commandement, ressources humaines et logistique | 540 | 929 397 757 | 1 379 449 409 | 28 | 248 525 533 | 11 226 093 | 60 | 0 |  |
-| + |  |  |  |  |  |  |  | 2 568 599 419 |  |
-| 04.02 – |  | 144 057 578 |  |  |  |  |  | 144 057 578 | 144 057 578 |
-| Commandement, ressources humaines et logistique - administration centrale et cabinet |  | 144 170 490 | 722 196 |  |  |  |  | 144 892 687 |  |
-| 05 – Exercice des missions militaires |  | 140 825 571 |  |  |  |  |  | 140 825 571 | 140 825 571 |
-| + |  | 149 765 596 |  |  |  |  |  | 149 765 596 |  |
-| 05.01 – Exercice des missions militaires - hors administration centrale et cabinet |  | 139 758 088 |  |  |  |  |  | 139 758 088 | 139 758 088 |
-| + |  | 149 682 161 |  |  |  |  |  | 149 682 161 |  |
-| 05.02 – Exercice des missions militaires - administration centrale et cabinet |  | 1 067 483 |  |  |  |  |  | 1 067 483 | 1 067 483 |
-| + |  | 83 435 |  |  |  |  |  | 83 435 |  |
-| Total des CP prévus | 0 | 7 815 196 786 | 1 208 548 728 | 0 | 284 513 484 | 6 779 358 | 0 | 9 315 038 35 | 9 474 241 411 |
-| en LFI |  |  |  |  |  |  |  | 6 |  |
-| Ouvertures / +112 978 084 +63 282 947 (hors titre 2) annulations par FdC et AdP |  |  |  |  |  |  |  | \+176 261 031 |  |
-| Ouvertures / +117 698 184 +83 891 214 (hors titre 2) annulations hors FdC et AdP |  |  |  |  |  |  |  | \+201 589 398 |  |
-| Total des CP ouverts 8 045 873 054 1 647 015 731 (hors titre 2) |  |  |  |  |  |  |  | 9 692 888 785 |  |
-| Total des CP consommés | 540 | 8 019 038 956 | 1 380 517 759 | 28 | 248 558 719 | 11 226 093 | 60 | 9 659 342 154 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 1 Dotations des pouvoirs publics | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | Prévision LFI 2022 |  | 3 622 636 149 |  |  |  |  |  | 3 622 636 149 | 3 622 636 149 |
+| + | Consommation 2022 |  | 3 713 379 919 | 332 919 |  |  |  |  | 3 713 712 838 |  |
+| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | Prévision LFI 2022 |  | 3 612 061 779 |  |  |  |  |  | 3 612 061 779 | 3 612 061 779 |
+| + | Consommation 2022 |  | 3 695 895 049 | 330 488 |  |  |  |  | 3 696 225 536 |  |
+| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | Prévision LFI 2022 |  | 10 574 370 |  |  |  |  |  | 10 574 370 | 10 574 370 |
+| + | Consommation 2022 |  | 17 484 871 | 2 431 |  |  |  |  | 17 487 302 |  |
+| 02 – Sécurité routière | Prévision LFI 2022 |  | 744 705 379 |  |  |  |  |  | 744 705 379 | 744 705 379 |
+| + | Consommation 2022 |  | 751 666 648 |  |  | 33 186 |  |  | 751 699 834 |  |
+| › 02.01 – Sécurité routière - hors administration centrale et cabinet | Prévision LFI 2022 |  | 744 335 394 |  |  |  |  |  | 744 335 394 | 744 335 394 |
+| + | Consommation 2022 |  | 751 437 108 |  |  | 33 186 |  |  | 751 470 294 |  |
+| › 02.02 – Sécurité routière - administration centrale et cabinet | Prévision LFI 2022 |  | 369 985 |  |  |  |  |  | 369 985 | 369 985 |
+| + | Consommation 2022 |  | 229 540 |  |  |  |  |  | 229 540 |  |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2022 |  | 2 252 632 779 |  |  |  |  |  | 2 252 632 779 | 2 252 632 779 |
+| + | Consommation 2022 |  | 2 330 658 546 | 13 235 |  |  |  |  | 2 330 671 781 |  |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | Prévision LFI 2022 |  | 2 242 614 570 |  |  |  |  |  | 2 242 614 570 | 2 242 614 570 |
+| + | Consommation 2022 |  | 2 321 479 583 | 13 235 |  |  |  |  | 2 321 492 818 |  |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | Prévision LFI 2022 |  | 10 018 209 |  |  |  |  |  | 10 018 209 | 10 018 209 |
+| + | Consommation 2022 |  | 9 178 963 |  |  |  |  |  | 9 178 963 |  |
+| 04 – Commandement, ressources humaines et logistique | Prévision LFI 2022 |  | 1 054 396 908 | 1 208 548 728 |  | 284 513 484 | 6 779 358 |  | 2 554 238 478 | 2 713 441 533 |
+| + | Consommation 2022 | 540 | 1 073 568 247 | 1 380 171 605 | 28 | 248 525 533 | 11 226 093 | 60 | 2 713 492 106 |  |
+| › 04.01 – Commandement, ressources humaines et logistique | Prévision LFI 2022 |  | 910 339 330 | 1 208 548 728 |  | 284 513 484 | 6 779 358 |  | 2 410 180 900 | 2 569 383 955 |
+| + | Consommation 2022 | 540 | 929 397 757 | 1 379 449 409 | 28 | 248 525 533 | 11 226 093 | 60 | 2 568 599 419 |  |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | Prévision LFI 2022 |  | 144 057 578 |  |  |  |  |  | 144 057 578 | 144 057 578 |
+| + | Consommation 2022 |  | 144 170 490 | 722 196 |  |  |  |  | 144 892 687 |  |
+| 05 – Exercice des missions militaires | Prévision LFI 2022 |  | 140 825 571 |  |  |  |  |  | 140 825 571 | 140 825 571 |
+| + | Consommation 2022 |  | 149 765 596 |  |  |  |  |  | 149 765 596 |  |
+| › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI 2022 |  | 139 758 088 |  |  |  |  |  | 139 758 088 | 139 758 088 |
+| + | Consommation 2022 |  | 149 682 161 |  |  |  |  |  | 149 682 161 |  |
+| › 05.02 – Exercice des missions militaires - administration centrale et cabinet | Prévision LFI 2022 |  | 1 067 483 |  |  |  |  |  | 1 067 483 | 1 067 483 |
+| + | Consommation 2022 |  | 83 435 |  |  |  |  |  | 83 435 |  |
+| Total des CP prévus en LFI |  | 0 | 7 815 196 786 | 1 208 548 728 | 0 | 284 513 484 | 6 779 358 | 0 | 9 315 038 356 | 9 474 241 411 |
+| Ouvertures / annulations par FdC et AdP +112 978 084 +63 282 947 (hors titre 2) |  |  |  |  |  |  |  |  | \+176 261 031 |  |
+| Ouvertures / annulations hors FdC et AdP +117 698 184 +83 891 214 (hors titre 2) |  |  |  |  |  |  |  |  | \+201 589 398 |  |
+| Total des CP ouverts 8 045 873 054 1 647 015 731 (hors titre 2) |  |  |  |  |  |  |  |  | 9 692 888 785 |  |
+| Total des CP consommés |  | 540 | 8 019 038 956 | 1 380 517 759 | 28 | 248 558 719 | 11 226 093 | 60 | 9 659 342 154 |  |
 <!-- /tableau -->
 
 <!-- p. 121 -->

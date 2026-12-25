@@ -6704,20 +6704,20 @@ Les charges de personnel ont été sous-exécutées de 4,2 % (-28 M€) par rapp
 
 Avertissement
 
-<!-- tableau id=p183-t334 pages=183 unite="(en milliers d’euros)" -->
+<!-- tableau id=p183-t334 pages=183 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| utres dépenses de santé publique dépenses de santé publique | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + |  | 92 | 92 |  |  |  |  | 92 | 92 |
-| + |  | 220 | 208 |  |  |  |  | 220 | 208 |
-| dépenses de structure | 664 423 | 84 344 | 88 982 |  |  | 6 979 | 7 028 | 755 746 | 760 433 |
-|  | 652 047 | 79 921 | 90 266 |  |  | 8 957 | 7 417 | 740 925 | 749 730 |
-| dépenses médico-sociales |  | 14 | 14 | 86 053 | 100 169 |  |  | 86 067 | 100 183 |
-| + |  | 146 | 56 | 153 889 | 86 610 |  |  | 154 035 | 86 666 |
-| Budget initial 2017 | 664 423 | 84 450 | 89 088 | 86 053 | 100 169 | 6 979 | 7 028 | 841 905 | 860 708 |
-| Compte financier 2017 (1) | 652 047 | 80 287 | 90 530 | 153 889 | 86 610 | 8 957 | 7 417 | 895 180 | 836 604 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| autres dépenses de santé publique | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| dépenses de santé publique | Budget initial 2017 |  | 92 | 92 |  |  |  |  | 92 | 92 |
+| + | Compte de résultat 2017 (1) |  | 220 | 208 |  |  |  |  | 220 | 208 |
+| dépenses de structure | Budget initial 2017 | 664 423 | 84 344 | 88 982 |  |  | 6 979 | 7 028 | 755 746 | 760 433 |
+| + | Compte de résultat 2017 (1) | 652 047 | 79 921 | 90 266 |  |  | 8 957 | 7 417 | 740 925 | 749 730 |
+| dépenses médico-sociales | Budget initial 2017 |  | 14 | 14 | 86 053 | 100 169 |  |  | 86 067 | 100 183 |
+| + | Compte de résultat 2017 (1) |  | 146 | 56 | 153 889 | 86 610 |  |  | 154 035 | 86 666 |
+| Budget initial 2017 |  | 664 423 | 84 450 | 89 088 | 86 053 | 100 169 | 6 979 | 7 028 | 841 905 | 860 708 |
+| Compte financier 2017 (1) |  | 652 047 | 80 287 | 90 530 | 153 889 | 86 610 | 8 957 | 7 417 | 895 180 | 836 604 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

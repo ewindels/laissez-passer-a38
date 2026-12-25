@@ -416,23 +416,19 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t507 pages=18 -->
+<!-- tableau id=p018-t507 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |
-| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 300 000 000 | 1 300 000 000 | 1 300 000 000 |
-| + |  |  | 464 052 317 |  | 464 052 317 |
-| 03 | Achats ou souscriptions de titres, |  |  |  |  |
-| + | parts ou droits de société |  | 5 |  | 5 |
-| 04 | Autres investissements financiers |  |  |  |  |
-| + | de nature patrimoniale |  | 3 567 143 |  | 3 567 143 |
-| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 100 000 000 | 100 000 000 | 100 000 000 |
-| + |  | 44 785 703 |  |  | 44 785 703 |
-| Total des CP prévus en LFI |  |  | 1 400 000 000 | 1 400 000 000 | 1 400 000 000 |
-| Total des CP consommés |  | 44 785 703 | 467 619 465 |  | 512 405 168 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2007 |  | 1 300 000 000 | 1 300 000 000 | 1 300 000 000 |
+| + |  | Consommation 2007 |  | 464 052 317 |  | 464 052 317 |
+| 03 | Achats ou souscriptions de titres, parts ou droits de société | Consommation 2007 |  | 5 |  | 5 |
+| 04 | Autres investissements financiers de nature patrimoniale | Consommation 2007 |  | 3 567 143 |  | 3 567 143 |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI 2007 |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| + |  | Consommation 2007 | 44 785 703 |  |  | 44 785 703 |
+| Total des CP prévus en LFI |  |  |  | 1 400 000 000 | 1 400 000 000 | 1 400 000 000 |
+| Total des CP consommés |  |  | 44 785 703 | 467 619 465 |  | 512 405 168 |
 <!-- /tableau -->
 
 <!-- p. 19 -->

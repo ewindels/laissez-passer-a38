@@ -15601,26 +15601,25 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p397-t568 pages=397 unite="(en milliers d'euros)" -->
+<!-- tableau id=p397-t568 pages=397 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Masse salariale | 42 484 | 0 | 0 | 0 | 0 | 0 | 0 | 42 484 | 42 484 |
-| + | 41 217 | 117 | 0 | 0 | 0 | 0 | 0 | 41 334 | 41 217 |
-| Risques accidentels | 0 | 1 767 | 1 638 | 0 | 0 | 937 | 912 | 2 704 | 2 550 |
-| + | 0 | 1 507 | 1 398 | 0 | 0 | 900 | 754 | 2 407 | 2 152 |
-| Risques chroniques | 0 | 5 022 | 4 511 | 0 | 0 | 674 | 674 | 5 696 | 5 185 |
-| + | 0 | 4 048 | 3 304 | 0 | 0 | 180 | 142 | 4 228 | 3 446 |
-| Risques du sol et du sous-sol | 0 | 1 082 | 1 062 | 0 | 0 | 459 | 409 | 1 541 | 1 471 |
-| + | 0 | 886 | 807 | 0 | 0 | 98 | 162 | 984 | 969 |
-| Services aux entreprises et certification | 0 | 1 340 | 1 340 | 0 | 0 | 15 | 15 | 1 355 | 1 355 |
-| + | 0 | 909 | 859 | 0 | 0 | 0 | 4 | 909 | 863 |
-| Support: Informatique, | 0 | 17 429 | 15 394 | 0 | 0 | 3 613 | 2 991 | 21 042 | 18 385 |
-| Moyens généraux, RH, | 0 | 15 790 | 15 963 | 0 | 0 | 1 024 | 1 471 | 16 814 | 17 434 |
-| Financier et juridique |  |  |  |  |  |  |  |  |  |
-| Total | 42 484 | 26 640 | 23 945 | 0 | 0 | 5 698 | 5 001 | 74 822 | 71 430 |
-| + | 41 217 | 23 257 | 22 331 | 0 | 0 | 2 202 | 2 533 | 66 676 | 66 081 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Masse salariale | Budget initial | 42 484 | 0 | 0 | 0 | 0 | 0 | 0 | 42 484 | 42 484 |
+| + | Compte financier * | 41 217 | 117 | 0 | 0 | 0 | 0 | 0 | 41 334 | 41 217 |
+| Risques accidentels | Budget initial | 0 | 1 767 | 1 638 | 0 | 0 | 937 | 912 | 2 704 | 2 550 |
+| + | Compte financier * | 0 | 1 507 | 1 398 | 0 | 0 | 900 | 754 | 2 407 | 2 152 |
+| Risques chroniques | Budget initial | 0 | 5 022 | 4 511 | 0 | 0 | 674 | 674 | 5 696 | 5 185 |
+| + | Compte financier * | 0 | 4 048 | 3 304 | 0 | 0 | 180 | 142 | 4 228 | 3 446 |
+| Risques du sol et du sous-sol | Budget initial | 0 | 1 082 | 1 062 | 0 | 0 | 459 | 409 | 1 541 | 1 471 |
+| + | Compte financier * | 0 | 886 | 807 | 0 | 0 | 98 | 162 | 984 | 969 |
+| Services aux entreprises et certification | Budget initial | 0 | 1 340 | 1 340 | 0 | 0 | 15 | 15 | 1 355 | 1 355 |
+| + | Compte financier * | 0 | 909 | 859 | 0 | 0 | 0 | 4 | 909 | 863 |
+| Support: Informatique, Moyens généraux, RH, Financier et juridique | Budget initial | 0 | 17 429 | 15 394 | 0 | 0 | 3 613 | 2 991 | 21 042 | 18 385 |
+| + | Compte financier * | 0 | 15 790 | 15 963 | 0 | 0 | 1 024 | 1 471 | 16 814 | 17 434 |
+| Total | Budget initial | 42 484 | 26 640 | 23 945 | 0 | 0 | 5 698 | 5 001 | 74 822 | 71 430 |
+| + | Compte financier * | 41 217 | 23 257 | 22 331 | 0 | 0 | 2 202 | 2 533 | 66 676 | 66 081 |
 
 * Voté
 <!-- /tableau -->

@@ -8141,58 +8141,46 @@ La DGDDI vise le maintien à un haut niveau de sa réactivité et de son dynamis
 
 ##### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p226-t255 pages=226 -->
+<!-- tableau id=p226-t255 pages=226 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |  |
-| 01 | Surveillance douanière des flux de personnes et de marchandises et | 390 523 154 | 34 663 363 | 3 569 372 |  | 428 755 889 | 428 795 889 |
-| + |  | 263 796 599 | 186 079 | 2 760 788 |  |  | 266 743 466 |
-| + | lutte contre la grande fraude douanière. (libellé modifié) |  |  |  |  |  |  |
-| 02 | Lutte contre la grande fraude |  |  |  |  |  |  |
-| + | douanière | 137 601 185 | 691 132 | 16 252 |  |  | 138 308 569 |
-| 03 | Préservation de la sécurité et de la sûreté de l’espace national et | 121 385 916 | 20 962 565 | 31 876 478 |  | 174 224 959 | 174 254 959 |
-| + |  | 122 577 792 | 9 967 591 | 3 820 961 |  |  | 136 366 344 |
-| + | européen |  |  |  |  |  |  |
-| 04 | Promotion des échanges internationaux et qualité du | 217 546 284 | 21 732 447 | 1 586 388 |  | 240 865 119 | 243 705 119 |
-| + |  | 222 607 321 | -39 157 | 3 577 162 |  |  | 226 145 326 |
-| + | dédouanement |  |  |  |  |  |  |
-| 05 | Fiscalité douanière, énergétique et environnementale (libellé modifié) | 91 306 307 | 8 907 133 | 1 090 642 | 325 209 482 | 426 513 564 | 426 513 564 |
-| + |  | 81 237 218 | 5 184 741 | 111 907 | 294 024 780 |  | 380 558 646 |
-| 06 | Soutien des services opérationnels | 208 177 265 | 53 814 991 | 10 640 729 |  | 272 632 985 | 273 292 985 |
-| + |  | 211 739 497 | 152 363 670 | 24 257 599 | 2 000 |  | 388 362 766 |
-| Total des AE prévues en LFI |  | 1 079 357 475 | 144 437 499 | 48 763 609 | 325 209 482 | 1 597 768 065 | 1 601 338 065 |
-| Total des AE consommées |  | 1 039 559 612 | 168 354 056 | 34 544 669 | 294 026 780 |  | 1 536 485 117 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. (libellé modifié) | Prévision LFI 2010 | 390 523 154 | 34 663 363 | 3 569 372 |  | 428 755 889 | 428 795 889 |
+| + |  | Consommation 2010 | 263 796 599 | 186 079 | 2 760 788 |  |  | 266 743 466 |
+| 02 | Lutte contre la grande fraude douanière | Consommation 2010 | 137 601 185 | 691 132 | 16 252 |  |  | 138 308 569 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2010 | 121 385 916 | 20 962 565 | 31 876 478 |  | 174 224 959 | 174 254 959 |
+| + |  | Consommation 2010 | 122 577 792 | 9 967 591 | 3 820 961 |  |  | 136 366 344 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2010 | 217 546 284 | 21 732 447 | 1 586 388 |  | 240 865 119 | 243 705 119 |
+| + |  | Consommation 2010 | 222 607 321 | -39 157 | 3 577 162 |  |  | 226 145 326 |
+| 05 | Fiscalité douanière, énergétique et environnementale (libellé modifié) | Prévision LFI 2010 | 91 306 307 | 8 907 133 | 1 090 642 | 325 209 482 | 426 513 564 | 426 513 564 |
+| + |  | Consommation 2010 | 81 237 218 | 5 184 741 | 111 907 | 294 024 780 |  | 380 558 646 |
+| 06 | Soutien des services opérationnels | Prévision LFI 2010 | 208 177 265 | 53 814 991 | 10 640 729 |  | 272 632 985 | 273 292 985 |
+| + |  | Consommation 2010 | 211 739 497 | 152 363 670 | 24 257 599 | 2 000 |  | 388 362 766 |
+| Total des AE prévues en LFI |  |  | 1 079 357 475 | 144 437 499 | 48 763 609 | 325 209 482 | 1 597 768 065 | 1 601 338 065 |
+| Total des AE consommées |  |  | 1 039 559 612 | 168 354 056 | 34 544 669 | 294 026 780 |  | 1 536 485 117 |
 <!-- /tableau -->
 
 ##### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p226-t535 pages=226 -->
+<!-- tableau id=p226-t535 pages=226 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |  |
-| 01 | Surveillance douanière des flux de personnes et de marchandises et | 390 523 154 | 34 736 726 | 3 894 875 |  | 429 154 755 | 429 194 755 |
-| + |  | 263 796 599 | 360 544 | 1 841 034 |  |  | 265 998 177 |
-| + | lutte contre la grande fraude douanière. (libellé modifié) |  |  |  |  |  |  |
-| 02 | Lutte contre la grande fraude |  |  |  |  |  |  |
-| + | douanière | 137 601 185 | 689 088 | 16 252 |  |  | 138 306 525 |
-| 03 | Préservation de la sécurité et de la sûreté de l’espace national et | 121 385 916 | 21 006 931 | 23 839 223 |  | 166 232 070 | 166 262 070 |
-| + |  | 122 577 792 | 13 900 333 | 8 792 505 |  |  | 145 270 630 |
-| + | européen |  |  |  |  |  |  |
-| 04 | Promotion des échanges internationaux et qualité du | 217 546 284 | 21 778 442 | 4 272 440 |  | 243 597 166 | 246 437 166 |
-| + |  | 222 607 321 | 558 583 | 695 394 |  |  | 223 861 298 |
-| + | dédouanement |  |  |  |  |  |  |
-| 05 | Fiscalité douanière, énergétique et environnementale (libellé modifié) | 91 306 307 | 8 925 984 | 1 291 668 | 325 897 769 | 427 421 728 | 427 421 728 |
-| + |  | 81 237 218 | 349 220 | 413 721 | 298 025 015 |  | 380 025 174 |
-| 06 | Soutien des services opérationnels | 208 177 265 | 53 709 384 | 11 455 342 |  | 273 341 991 | 274 001 991 |
-| + |  | 211 739 497 | 151 117 037 | 19 272 779 | 703 209 |  | 382 832 522 |
-| Total des CP prévus en LFI |  | 1 079 357 475 | 144 514 467 | 44 753 548 | 325 897 769 | 1 594 523 259 | 1 598 093 259 |
-| Total des CP consommés |  | 1 039 559 612 | 166 974 805 | 31 031 685 | 298 728 224 |  | 1 536 294 326 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. (libellé modifié) | Prévision LFI 2010 | 390 523 154 | 34 736 726 | 3 894 875 |  | 429 154 755 | 429 194 755 |
+| + |  | Consommation 2010 | 263 796 599 | 360 544 | 1 841 034 |  |  | 265 998 177 |
+| 02 | Lutte contre la grande fraude douanière | Consommation 2010 | 137 601 185 | 689 088 | 16 252 |  |  | 138 306 525 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2010 | 121 385 916 | 21 006 931 | 23 839 223 |  | 166 232 070 | 166 262 070 |
+| + |  | Consommation 2010 | 122 577 792 | 13 900 333 | 8 792 505 |  |  | 145 270 630 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2010 | 217 546 284 | 21 778 442 | 4 272 440 |  | 243 597 166 | 246 437 166 |
+| + |  | Consommation 2010 | 222 607 321 | 558 583 | 695 394 |  |  | 223 861 298 |
+| 05 | Fiscalité douanière, énergétique et environnementale (libellé modifié) | Prévision LFI 2010 | 91 306 307 | 8 925 984 | 1 291 668 | 325 897 769 | 427 421 728 | 427 421 728 |
+| + |  | Consommation 2010 | 81 237 218 | 349 220 | 413 721 | 298 025 015 |  | 380 025 174 |
+| 06 | Soutien des services opérationnels | Prévision LFI 2010 | 208 177 265 | 53 709 384 | 11 455 342 |  | 273 341 991 | 274 001 991 |
+| + |  | Consommation 2010 | 211 739 497 | 151 117 037 | 19 272 779 | 703 209 |  | 382 832 522 |
+| Total des CP prévus en LFI |  |  | 1 079 357 475 | 144 514 467 | 44 753 548 | 325 897 769 | 1 594 523 259 | 1 598 093 259 |
+| Total des CP consommés |  |  | 1 039 559 612 | 166 974 805 | 31 031 685 | 298 728 224 |  | 1 536 294 326 |
 <!-- /tableau -->
 
 <!-- p. 227 -->
