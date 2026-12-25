@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 246
+    tableau: p246-t452
+    cellule: ["Action n° 01 : Observation et prévision météorologiques", "Application du contrat d’objectifs (1) = PLF 2007 × (1 + 1,1%)"]
+    imprime: "149 448 153"
+    correct: "149 488 153"
+    motif: "coquille : la colonne (1) fait 168 445 584 et la rangée (1) + (2) fait 157 036 572 avec 149 488 153"
+  - page: 246
+    tableau: p246-t452
+    cellule: ["Total du programme", "Augmentation du taux de cotisation au CAS pensions (2)"]
+    imprime: "7 996 416"
+    correct: "7 964 416"
+    motif: "total incohérent (7 548 419 + 415 997 = 7 964 416 ; 168 445 584 + 7 964 416 = 176 410 000)"
 ---
 
 <!-- p. 1 -->

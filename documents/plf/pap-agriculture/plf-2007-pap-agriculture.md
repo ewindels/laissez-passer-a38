@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 49
+    tableau: p049-t113
+    cellule: ["Total", "Cofinancement UE › 2007 (55 %)"]
+    imprime: "3 907 444"
+    correct: "3 231 222"
+    motif: "total incohérent (0 + 3 043 000 + 0 + 0 + 188 222 = 3 231 222)"
 ---
 
 <!-- p. 1 -->

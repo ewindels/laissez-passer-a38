@@ -4175,11 +4175,12 @@ Indicateur de suivi 3-2-2 : Nombre d'ETP permanents et non permanents
 |  | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 | France Médias Monde | 1 746 | 1 673/1723 | 1703 | 1714 | stabilité |
-| dont permanents | 1393 | 1302/1255 | 1205 | 1190 |  |
-| dont non permanents | 352 | 370 /468 | 498 | 524 |  |
-| TV5 Monde Permanents | 241,5 | 245,9 | 247,9 | 247,0 |  |
-| Non permanents | 95,0 | 104,0 | 112,5 | 106,8 |  |
-| Total TV5 Monde | 336,5 | 349,9 | 360,4 | 353,8 | stabilité |
+| › dont permanents | 1393 | 1302/1255 | 1205 | 1190 |  |
+| › dont non permanents | 352 | 370 /468 | 498 | 524 |  |
+| TV5 Monde |  |  |  |  |  |
+| › Permanents | 241,5 | 245,9 | 247,9 | 247,0 |  |
+| › Non permanents | 95,0 | 104,0 | 112,5 | 106,8 |  |
+| › Total TV5 Monde | 336,5 | 349,9 | 360,4 | 353,8 | stabilité |
 <!-- /tableau -->
 
 Changement de méthode : Pour France Médias Monde, à la suite de la fusion juridique et dans le cadre des travaux sur le contrat d’objectifs et de moyens, la méthode de décompte des effectifs non permanents en ETP a été revue et harmonisée. La base annuelle du décompte jour à été harmonisé à 190 jours pour les permanents comme pour les non permanents dont la base annuelle était de 235 jours chez RFI et 214 jours chez France 24. Ce tableau présente pour l’année 2011 la double méthode de comptabilisation (à gauche l’ancienne, à droite la nouvelle). À partir de 2012, les données sont exprimées selon la nouvelle méthode de calcul.
