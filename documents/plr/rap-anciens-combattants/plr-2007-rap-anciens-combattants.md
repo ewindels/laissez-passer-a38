@@ -5002,10 +5002,10 @@ Ces dépenses concernent des achats de matériel informatique générés par la 
 <!-- tableau id=p137-t609 pages=137 -->
 | Catégorie de coûts | Sous-catégorie de coûts | PLF | Prévision LFI | Consommation | Ecart Consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Déplacements | Achat des matériels de | Crédits | Crédits |  |  |  | Nombre de matériels | 14 893 |
-| et transports | transport | inscrits en titre 3 | inscrits en titre 3 | 14 893 | \+14 893 | 1 |  |  |
-| Achat, location |  | Crédits | Crédits |  |  |  | Nombre de matériels | 534,51 |
-| des matériels et entretien | Achat des matériels | inscrits en titre 3 | inscrits en titre 3 | 53 451 | \+53 451 | 100 |  |  |
+| Déplacements et transports | Achat des matériels de transport | Crédits | Crédits |  |  |  | Nombre de matériels | 14 893 |
+| + |  | inscrits en titre 3 | inscrits en titre 3 | 14 893 | \+14 893 | 1 |  |  |
+| Achat, location des matériels et entretien | Achat des matériels | Crédits | Crédits |  |  |  | Nombre de matériels | 534,51 |
+| + |  | inscrits en titre 3 | inscrits en titre 3 | 53 451 | \+53 451 | 100 |  |  |
 | Total |  |  |  | 68 344 | \+ 68 344 |  |  |  |
 <!-- /tableau -->
 

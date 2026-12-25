@@ -2830,16 +2830,16 @@ Indicateur de suivi 2-2-1 : suivi des audiences sur les médias traditionnels (T
 | › Afrique non francophone | millions semaines | / | 4,7 | 4,5 | 11,2 | 11,0 | 11 | 5,8 | 6,5 | 6,9 |  |
 | › Europe | millions semaines | / | 1,4 | 1,4 | 1,5 | 1,3 | 1,5 | 2,4 | 2,2 | 2,2 |  |
 | › | millions | / |  |  |  |  | 2,3 | 1,8 | 2,6 | 1,5 |  |
-| › Maghreb | semaines |  | 0,2 | 0,3 | 0,9 | 2,0 |  |  |  |  |  |
-| › | millions | / |  |  |  |  | 0,1 | 0,1 | 0,1 | 0 |  |
+| › Maghreb | semaines millions |  | 0,2 | 0,3 | 0,9 | 2,0 |  |  |  |  |  |
+| + |  | / |  |  |  |  | 0,1 | 0,1 | 0,1 | 0 |  |
 | › Asie | semaines |  | 1,4 | 1,4 | 1,4 | 1 |  |  |  |  |  |
 | › Amérique latine / | millions | / |  |  |  |  | 13 | 16,6 | 16,6 | 28,4 |  |
-| › Caraïbes | semaines |  | 3,4 | 3,4 | 3,4 | 13,0 |  |  |  |  |  |
-| › | millions | / |  |  |  |  | 10,4 | 9,2 | 7,6 | 5,5 | Non déterminé |
-| MCD | semaines |  | 5,4 | 9,2 | 9,8 | 9,3 |  |  |  |  |  |
-|  | millions | / |  |  |  |  | 6,3 | 5,9 | 4,4 | 3,4 |  |
-| › Moyen-Orient | semaines |  | 3,6 | 7,5 | 7 | 5,4 |  |  |  |  |  |
-| › | millions | / |  |  |  |  | 4 | 3,3* | 3,2* | 2,2 |  |
+| › Caraïbes | semaines millions |  | 3,4 | 3,4 | 3,4 | 13,0 |  |  |  |  |  |
+| + |  | / |  |  |  |  | 10,4 | 9,2 | 7,6 | 5,5 | Non déterminé |
+| MCD | semaines millions |  | 5,4 | 9,2 | 9,8 | 9,3 |  |  |  |  |  |
+| + |  | / |  |  |  |  | 6,3 | 5,9 | 4,4 | 3,4 |  |
+| › Moyen-Orient | semaines millions |  | 3,6 | 7,5 | 7 | 5,4 |  |  |  |  |  |
+| + |  | / |  |  |  |  | 4 | 3,3* | 3,2* | 2,2 |  |
 | › Maghreb-Afrique | semaines |  | 1,7 | 1,7 | 2,6 | 3,8 |  |  |  |  |  |
 
 * y compris diffusion en DAB+ à Paris + Marseille
@@ -3689,8 +3689,8 @@ Indicateur de suivi 3.1.1 : Nombre d’ETP permanents et non-permanents
 
 |  | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | Réalisation 2023 | Réalisation 2024 | Prévision 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ETP permanents fin |  |  |  |  |  |  |  |  | 886 |  | Non déterminé |
-| d’année | ETP | 927 | 925 | 920 | 915 | 921 | 898 | 882 |  | 901 |  |
+| ETP permanents fin d’année | ETP |  |  |  |  |  |  |  | 886 |  | Non déterminé |
+| + |  | 927 | 925 | 920 | 915 | 921 | 898 | 882 |  | 901 |  |
 | ETP non permanents fin d’année | ETP |  |  |  |  |  |  |  | 71 |  | Non déterminé |
 | + |  | 71 | 70 | 74 | 68 | 75 | 61 | 68,8 |  | 77 |  |
 <!-- /tableau -->
@@ -3723,8 +3723,8 @@ Précisions méthodologiques Mode de calcul : somme des recettes commerciales de
 <!-- tableau id=p115-t219 pages=115 -->
 |  | Unité | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | Réalisation 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Chiffre d’affaires |  |  |  |  |  |  | 7,36 |
-| activités de formation provenant des | M € | 7,9 | 6,51 | 5,05 | 6,38 | 7,15 |  |
+| Chiffre d’affaires activités de formation provenant des | M € |  |  |  |  |  | 7,36 |
+| + |  | 7,9 | 6,51 | 5,05 | 6,38 | 7,15 |  |
 | Chiffre d’affaires provenant des cessions de droits | M € |  |  |  |  |  | 25,06 |
 | + |  | 23,6 | 23,51 | 22,21 | 25,20 | 25,73 |  |
 <!-- /tableau -->

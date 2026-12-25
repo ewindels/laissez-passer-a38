@@ -2138,10 +2138,10 @@ Cette subvention a bénéficié aux catégories de ressortissants suivantes :
 | Anciens combattants (hors OPEX) | 6 433 | 4,5 |
 | Anciens combattants OPEX | 2 542 | 1,9 |
 | Conjoints survivants | 12 227 | 8,1 |
-| Pupilles de la Nation et Orphelins de Guerre | 2 913 |  |
-| majeurs |  | 2,9 |
-| Pupilles de la Nation et Orphelins de Guerre | 11 326 |  |
-| mineurs |  | 6 |
+| Pupilles de la Nation et Orphelins de Guerre majeurs | 2 913 |  |
+| + |  | 2,9 |
+| Pupilles de la Nation et Orphelins de Guerre mineurs | 11 326 |  |
+| + |  | 6 |
 | Victimes d’attentats | 168 | 0,1 |
 | TOTAL | 35 609 | 23,5 |
 <!-- /tableau -->

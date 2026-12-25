@@ -4142,11 +4142,11 @@ Tableaux de synthèse de répartition des bénéficiaires de PTP de 2019 à 2021
 | --- | --- | --- | --- | --- | --- | --- |
 | Ouvriers | 3 191 | 18,55% | 2 941 | 18,66% | 3438 | 17,26% |
 | Employés | 11 072 | 64,38% | 10 159 | 64,45% | 12767 | 64,09% |
-| Professions | 1 745 | 10,15% | 1 182 | 7,50% |  | 11,48% |
-| intermédiaires |  |  |  |  | 2287 |  |
+| Professions intermédiaires | 1 745 | 10,15% | 1 182 | 7,50% |  | 11,48% |
+| + |  |  |  |  | 2287 |  |
 | Cadres Supérieurs et |  |  |  |  |  |  |
-| › professions | 1 130 | 6,57% | 910 | 5,77% |  | 7,12% |
-| › intellectuelles |  |  |  |  | 1418 |  |
+| › professions intellectuelles | 1 130 | 6,57% | 910 | 5,77% |  | 7,12% |
+| + |  |  |  |  | 1418 |  |
 | › Non répartis | 61 | 0,35% | 571 | 3,62% | 11 | 0,06% |
 | TOTAL | 17199 | 100,00% | 15763 | 100,00% | 19921 | 100,00% |
 <!-- /tableau -->

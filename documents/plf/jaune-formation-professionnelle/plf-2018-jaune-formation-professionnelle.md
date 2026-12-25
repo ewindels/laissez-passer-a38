@@ -738,9 +738,9 @@ Tableau 3. Dépense des conseils régionaux par public bénéficiaire
 | rémunération des stagiaires |  |  | 307 |  | 327 | 6,9 | 6,7 |
 | Pour les personnes en recherche d’emploi |  |  | 1 213 |  | 1 453 | 30,6 | 19,8 |
 | Dont : | stages de formation |  | 1 059 |  | 1 296 | 27,3 | 22,4 |
-|  | dont : coûts pédagogiques rémunération des stagiaires |  | 703 |  | 866 | 18,2 | 23,1 |
+|  | dont : coûts pédagogiques rémunération des stagiaires formations sanitaires et sociales (hors |  | 703 |  | 866 | 18,2 | 23,1 |
 | + |  |  | 356 |  | 430 | 9,0 | 21,0 |
-|  | formations sanitaires et sociales (hors | 154 |  | 157 |  |  |  |
+| + |  | 154 |  | 157 |  |  |  |
 | + |  |  |  |  |  | 3,3 | 1,9 |
 |  | formation initiale) |  |  |  |  |  |  |
 | Pour les actifs occupés du secteur privé |  |  | 406 |  | 376 | 7,9 | -7,4 |

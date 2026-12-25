@@ -3005,8 +3005,8 @@ CIF-CDI : catégorie socioprofessionnelle (CSP) selon le dispositif en 2014
 | Ouvriers % | 6251 22,14% | 681 | 675 h |
 | Employés % | 16 473 58,35% | 774 | 834 h |
 | TAM et autres |  |  |  |
-| professions | 3 481 |  |  |
-| intermédiaires |  | 811 | 858 h |
+| professions intermédiaires | 3 481 |  |  |
+| + |  | 811 | 858 h |
 | % | 12,33% |  |  |
 | Ingénieurs et cadres | 1 996 |  |  |
 | + |  | 693 | 716 h |

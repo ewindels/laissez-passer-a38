@@ -490,8 +490,8 @@ Tableau n° 6 : évolution de la dépense brute de la charge de la dette de l’
 | Charge d’intérêt des OAT nominales et indexées | 40,01 | 46,53 |
 | dont charge d’intérêt des OAT indexées | 2,48 | 2,72 |
 | Charge d’intérêt des BTF | 6,44 | 4,36 |
-| Provision pour charge d’indexation du capital |  | 4,93 |
-| des OAT indexées | 6,97 |  |
+| Provision pour charge d’indexation du capital des OAT indexées |  | 4,93 |
+| + | 6,97 |  |
 | Frais et commissions | 0,04 | 0,05 |
 | Dépense brute de la charge de la dette de l’Etat |  | 55,87 |
 | + | 53,46 |  |

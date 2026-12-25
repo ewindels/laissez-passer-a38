@@ -6061,8 +6061,8 @@ Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le premi
 |  | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombres d’élèves |  |  |  |  |  |  |
-| allophones | 20 808 | nd | 25 504 | nd | 29 617 |  |
-| nouvellement arrivés |  |  |  |  |  | 29 700 |
+| allophones nouvellement arrivés | 20 808 | nd | 25 504 | nd | 29 617 |  |
+| + |  |  |  |  |  | 29 700 |
 | (EANA) |  |  |  |  |  |  |
 | Effectifs d’EANA en |  |  |  |  |  |  |
 | UPE2A et UPE2A- | 16 022 | nd | 16 928 | nd | 18 702 |  |

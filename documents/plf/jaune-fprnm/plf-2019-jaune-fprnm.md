@@ -753,11 +753,11 @@ Au 31 décembre 2017en millions d’euros
 | Pointis-de- | 31 | MVT |  |  |  |  |  |  |
 | Rivière |  |  | 0 |  | 0,4 (3) |  | 0,4 | 0,4 |
 | Soleil-Levant | 972 | MVT | 0 |  |  | 0,2 (2) | 0,2 |  |
-| › Xynthia | 17 |  |  |  |  |  |  |  |
-| › (Charente- |  | Sub. M | 0 |  | 0,5 (2) | 0,5 (2) | 1 | 1 |
+| › Xynthia (Charente- | 17 |  |  |  |  |  |  |  |
+| + |  | Sub. M | 0 |  | 0,5 (2) | 0,5 (2) | 1 | 1 |
 | Maritime) |  |  |  |  |  |  |  |  |
-| › Xynthia | 85 |  |  |  |  |  |  |  |
-| › (Vendée) |  | Sub. M | 0,2 | 0,5 (2) | 0,5 (2) |  | 1 | 1 |
+| › Xynthia (Vendée) | 85 |  |  |  |  |  |  |  |
+| + |  | Sub. M | 0,2 | 0,5 (2) | 0,5 (2) |  | 1 | 1 |
 | TOTAUX |  |  | 3 | 0,5 | 4,6 | 0,9 | 6 | 6 |
 | TOTAL GENERAL |  |  |  | 15 dont 3,4 pour des dossiers DUP |  |  |  |  |
 <!-- /tableau -->

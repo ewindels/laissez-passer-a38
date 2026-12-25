@@ -20694,8 +20694,8 @@ Les ressources budgétaires consacrées par la base d'aéronautique navale de Hy
 | --- | --- | --- | --- | --- | --- | --- |
 | Entretien du personnel | Autres dépenses liées à l’entretien du personnel |  |  | 203 | Nombre de personnes | 246,31 |
 | + |  | 50 000 | 50 000 |  |  |  |
-| Déplacements | Transport et déplacement du |  |  | 203 | Nombre de personnes | 591,13 |
-| et transports | personnel | 120 000 | 120 000 |  |  |  |
+| Déplacements et transports | Transport et déplacement du personnel |  |  | 203 | Nombre de personnes | 591,13 |
+| + |  | 120 000 | 120 000 |  |  |  |
 | Total |  | 170 000 | 170 000 |  |  |  |
 <!-- /tableau -->
 
@@ -20771,8 +20771,8 @@ Les principales expérimentations programmées pour 2008 concernent :
 |  | Formation et instruction | 43 283 | 43 283 |  |  |  |
 | Télématique, informatique, bureautique | Télécommunications et transmissions |  |  | 896 | Nombre de personnes | 1,73 |
 | + |  | 1 552 | 1 552 |  | Nombre de personnes | 116,93 |
-|  | Achat et location de matériel |  |  | 896 |  |  |
-|  | informatique, de consommables et de fournitures générales | 104 773 | 104 773 |  |  |  |
+|  | Achat et location de matériel informatique, de consommables et de fournitures générales |  |  | 896 |  |  |
+| + |  | 104 773 | 104 773 |  |  |  |
 | › Déplacements et transports | Transport et déplacement du personnel |  |  | 896 | Nombre de personnes | 738,46 |
 | + |  | 661 661 | 661 661 |  |  |  |
 | Total |  | 811 269 | 811 269 |  |  |  |

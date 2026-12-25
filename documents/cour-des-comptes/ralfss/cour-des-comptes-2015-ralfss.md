@@ -12925,8 +12925,8 @@ En €
 
 | 2011 | Hommes › Proportion des retraités de plus de 65 ans concernés | Hommes › Montant moyen mensuel des droits directs | Femmes › Proportion des retraitées de plus de 65 ans concernées | Femmes › Montant moyen mensuel des droits directs | Ensemble (Allemagne) › Montant des droits directs (+ de 65 ans) | Ensemble (France) › Montant des droits directs (tous âges de retraités)738 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Retraite légale |  |  |  |  | 890 | 580 |
-| (France : | 91 % | 1 237 | 89 % | 618 |  |  |
+| Retraite légale (France : |  |  |  |  | 890 | 580 |
+| + | 91 % | 1 237 | 89 % | 618 |  |  |
 | CNAVTS) |  |  |  |  |  |  |
 | Retraite des fonctionnaires | 9 % | 2 769 | 2 % | 2 483 | 2 714 | 1 985 (civils) |
 | Retraite des libéraux | 1 % | 2 451 | 0 % | 1 442 | 2 140 | 1 909 (2010)- |
@@ -12935,8 +12935,8 @@ En €
 | Complémentaire |  |  |  |  | 491 | AGIRC 727 |
 | des salariés du secteur privé | 25 % | 584 | 6 % | 204 |  | ARRCO |
 | + |  |  |  |  |  | 308 |
-| Complémentaire |  |  |  |  | 315 | Sans objet |
-| de la fonction publique | 10 % | 398 | 10 % | 253 |  |  |
+| Complémentaire de la fonction publique |  |  |  |  | 315 | Sans objet |
+| + | 10 % | 398 | 10 % | 253 |  |  |
 | Ensemble des droits directs |  | 1 599 |  | 643 | 1 071 moyenne pondérée739 | 1 250 (2012) |
 <!-- /tableau -->
 

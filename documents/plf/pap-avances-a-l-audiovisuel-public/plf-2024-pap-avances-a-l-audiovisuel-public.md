@@ -860,8 +860,8 @@ Indicateur de suivi 2-1-2 : Structure de l’audience de France Télévisions p
 | Part d’audience sur les 25-59 ans | % |  |  | 18,0 |  |  |
 | + |  | 18,5 | 18,8 |  | Non déterminé | Non déterminé |
 | Part d’audience |  |  |  |  |  |  |
-| sur les plus de 60 |  |  |  | 37,9 |  |  |
-| ans | % | 40,1 | 38,6 |  | Non déterminé | Non déterminé |
+| sur les plus de 60 ans | % |  |  | 37,9 |  |  |
+| + |  | 40,1 | 38,6 |  | Non déterminé | Non déterminé |
 <!-- /tableau -->
 
 Précisions méthodologiques

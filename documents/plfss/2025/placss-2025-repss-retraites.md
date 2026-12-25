@@ -378,8 +378,8 @@ jusqu’au plafond de la sécurité sociale et 1,87 % au-delà avec une limite �
 | › civils et militaires (SRE) |  | Militaires : 126,07 |  | 11,1 |  |  |
 | › Régimes spéciaux des agents des collectivités locales (CNRACL) | 37,65 (3) |  |  | 11,1 |  |  |
 | › Fonds spécial des ouvriers des |  |  |  |  |  |  |
-| › établissements industriels de l'Etat |  | 35,01 |  |  |  |  |
-| › (FSPOEIE) |  |  |  | 11,1 |  |  |
+| › établissements industriels de l'Etat (FSPOEIE) |  | 35,01 |  |  |  |  |
+| + |  |  |  | 11,1 |  |  |
 | › Régime spécial des agents de la SNCF (CPRP SNCF) | T1 provisionnel : 23,63 T2 : 13,99 (4) |  |  | 9,33 |  |  |
 | › Régime spécial des agents de la RATP (CRP |  | 18,84 |  |  |  |  |
 | › RATP) |  |  |  | 12,95 |  |  |

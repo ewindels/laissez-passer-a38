@@ -369,10 +369,10 @@ Sentiment de réussite aux évaluations en 2024 (en %)
 |  |  | Sixième | Sixième | Quatrième | Quatrième |  | Seconde générale et technologique | Seconde professionnelle | Seconde professionnelle | CAP | CAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Je pense avoir réussi le test de français / littératie. | Ensemble |  | 75,4 |  | 65,1 |  | 67,0 |  | 47,5 |  | 67,5 |
-| › | Filles |  | 72,7 |  | 62,2 |  | 66,7 |  | 43,2 |  | 63,2 |
-| › | les plus performantes | 85,4 |  | 80,5 |  | 80,6 |  | 72,5 |  | 69,5 |  |
-| › | Garçons |  | 77,8 |  | 68,0 |  | 67,4 |  | 50,7 |  | 70,3 |
-| › | les plus performants | 89,4 |  | 86,6 |  | 83,8 |  | 80,7 |  | 75,5 |  |
+| › | Filles les plus performantes |  | 72,7 |  | 62,2 |  | 66,7 |  | 43,2 |  | 63,2 |
+| + |  | 85,4 |  | 80,5 |  | 80,6 |  | 72,5 |  | 69,5 |  |
+| › | Garçons les plus performants |  | 77,8 |  | 68,0 |  | 67,4 |  | 50,7 |  | 70,3 |
+| + |  | 89,4 |  | 86,6 |  | 83,8 |  | 80,7 |  | 75,5 |  |
 <!-- /tableau -->
 
 [^9]: 9 Eteve Y., Garnero M., Paillet V., 2025, "Évolution des écarts de performances entre filles et garçons en mathématiques, au fil du temps et de la scolarité", Note d'Information, n° 25-04, DEPP. https://www.education.gouv.fr/evolution-des-ecarts-de-performances-entre-filles-et-garcons-en-mathematiques-au-fil-du-temps-et-de-416485

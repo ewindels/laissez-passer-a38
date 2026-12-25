@@ -719,19 +719,19 @@ Prises à bail dont le loyer est supérieur à 1 M€ dans la région Île-de-Fr
 | Travail | 01/09/2024 | 5350,65 | État | 2 146 753,50 € | HAUTS-DE-SEINE | 401,21 |
 | Enseignement |  |  | Institut des |  |  |  |
 | supérieur | 01/09/2025 | 3877,90 | entreprises de Paris (IAE) | 1 995 000,00 € | PARIS | 514,45 |
-| Enseignement |  | 2537,00 | Autorité de la concurrence |  |  |  |
-| supérieur | 01/01/2025 |  |  | 1 659 000,00 € | PARIS | 653,92 |
+| Enseignement supérieur |  | 2537,00 | Autorité de la concurrence |  |  |  |
+| + | 01/01/2025 |  |  | 1 659 000,00 € | PARIS | 653,92 |
 |  |  |  | École nationale |  |  |  |
 | Enseignement supérieur | 01/01/2024 | 9604,00 | supérieure des métiers de l’image et du son (FEMIS) | 1 540 000,00 € | PARIS | 160,35 |
 | Écologie | 16/02/2025 | 8103,00 | État | 1 362 210,00 € | ILLE-ET-VILAINE | 168,11 |
-| Enseignement |  | 900,00 | Centre national d’études spatiales |  |  |  |
-| supérieur | 01/05/2024 |  |  | 1 240 800,00 € | PARIS | 1378,67 |
+| Enseignement supérieur |  | 900,00 | Centre national d’études spatiales |  |  |  |
+| + | 01/05/2024 |  |  | 1 240 800,00 € | PARIS | 1378,67 |
 | Éducation nationale | 15/11/2024 | 7757,00 | État | 1 178 824,00 € | YVELINES | 151,97 |
 | Finances | 01/07/2025 | 7893,00 | État | 1 167 240,00 € | VAL-DE-MARNE | 147,88 |
 |  |  |  | Centre national |  |  |  |
 | Culture | 01/01/2025 | 2604,00 | d’art et de culture Georges Pompidou | 1 141 269,00 € | PARIS | 438,28 |
-| Enseignement |  | 2524,77 | Université Paris Dauphine |  |  |  |
-| supérieur | 03/11/2025 |  |  | 1 045 930,00 € | HAUTS-DE-SEINE | 414,27 |
+| Enseignement supérieur |  | 2524,77 | Université Paris Dauphine |  |  |  |
+| + | 03/11/2025 |  |  | 1 045 930,00 € | HAUTS-DE-SEINE | 414,27 |
 | Intérieur | 01/01/2023 | 7837,00 | État | 1 030 957,44 € | HAUTE-GARONNE | 131,55 |
 | Intérieur | 01/05/2023 | 6566,00 | État | 838 872,10 € | OISE | 127,76 |
 | Intérieur | 01/01/2025 | 7062,79 | État | 809 980,00 € | GARD | 114,68 |

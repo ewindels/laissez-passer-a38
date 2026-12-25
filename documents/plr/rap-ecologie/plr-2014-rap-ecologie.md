@@ -12290,8 +12290,8 @@ DEPENSES POUR IMMOBILISATIONS CORPORELLES
 
 |  | AE › LFI | AE › conso | CP › LFI | CP › conso |
 | --- | --- | --- | --- | --- |
-| amélioration de la qualité de l'environnement sonore | 100 000 |  | 100 000 |  |
-| prévention des IIC |  | 226 |  | 1 176 |
+| amélioration de la qualité de l'environnement sonore prévention des IIC | 100 000 |  | 100 000 |  |
+| + |  | 226 |  | 1 176 |
 | Prévention et recyclage de la production des déchets (Maroni) |  | 38 342 |  | 360 554 |
 | Prévention des risques technologiques |  | 0 |  | 0 |
 | retraitements (REJB, recyclages) |  | -14 873 |  |  |
