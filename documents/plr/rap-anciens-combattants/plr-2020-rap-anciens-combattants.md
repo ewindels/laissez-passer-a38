@@ -1142,12 +1142,11 @@ Le budget des subventions et transferts permet d’apporter un soutien à des ac
 <!-- tableau id=p033-t196 pages=33 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea Description u | AE › LFI | AE › Prévision FdC/AdP du PAP | AE › Engagement s hors TF | AE › Écart Utilisation / Prévisions | CP › LFI | CP › Prévision FdC/AdP du PAP | CP › Consommation | CP › Écart Consommation / Prévisions | Volume | Unité d'œuvre | Ratio |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | -1 | -2 | -3 | (4) =(3) - (1) - (2) | -1 | -2 | -3 | (4) = (3) - (1) - (2) |  |  |  |
-| OB Actions de mémoire | 4 350 000 |  | 4 220 195 | - 129 805 | 4 350 000 |  | 4 417182 | 67 182 | 20 | Nbre événements | 220 859 |
-| OB Subventions et transferts | 1 600 000 |  | 1 226 590 | - 373 410 | 1 600 000 |  | 1 229 381 | - 370 619 | 227 | Nbre subventions | 5 416 |
-| Total | 5 950 000 |  | 5 446 785 | - 503 215 | 5 950 000 |  | 5 646 563 | - 303 437 |  |  |  |
+| Niveau | Description | AE › LFI › -1 | AE › Prévision FdC/AdP du PAP › -2 | AE › Engagements hors TF › -3 | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › -1 | CP › Prévision FdC/AdP du PAP › -2 | CP › Consommation › -3 | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) | Volume | Unité d'œuvre | Ratio |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| OB | Actions de mémoire | 4 350 000 |  | 4 220 195 | - 129 805 | 4 350 000 |  | 4 417182 | 67 182 | 20 | Nbre événements | 220 859 |
+| OB | Subventions et transferts | 1 600 000 |  | 1 226 590 | - 373 410 | 1 600 000 |  | 1 229 381 | - 370 619 | 227 | Nbre subventions | 5 416 |
+| Total |  | 5 950 000 |  | 5 446 785 | - 503 215 | 5 950 000 |  | 5 646 563 | - 303 437 |  |  |  |
 <!-- /tableau -->
 
 L’OS « Mémoire » présente une consommation de 5,44 M€ en AE et de 5,64 M€ en CP, en sous-consommation de - 0,50 M€ en AE (soit - 8,4 % par rapport à la LFI) et de - 0,30 M€ en CP (soit - 5,1 % par rapport à la LFI), principalement en raison des conséquences de la crise sanitaire sur le nombre de subventions versées.
@@ -2153,14 +2152,10 @@ La sous-action 11 recouvre les dépenses relatives au paiement de la retraite du
 <!-- tableau id=p063-t258 pages=63 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Nivea Description u | AE › LFI | AE › Prévision FDC/ADP du PAP | AE › Engagement s hors TF | AE › Écart Utilisation / Prévisions | CP › LFI | CP › Prévision FDC/ADP du PAP | CP › Consommation | CP › Écart Consommation / Prévisions | Volume | Unité d'œuvre | Ratio |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | -1 | -2 | -3 | (4) =(3) - (1) - (2) | -1 | -2 | -3 | (4) = (3) - (1) - (2) |  |  |  |
-|  |  |  |  |  |  |  |  |  |  | Nb |  |
-| Retraite du | 660 200 000 |  |  | 29 355 783 | 660 200 000 |  | 689 555 783 | 29 355 783 |  | pensionnés |  |
-| ACT combattant |  | 0 | 689 555783 |  |  | 0 |  |  | 885 109 |  | 781 |
-|  |  |  |  |  |  |  |  |  |  | (effectif moyen) |  |
-| Total | 660 200 000 | 0 | 689 555783 | 29 355 783 | 660 200 000 | 0 | 689 555 783 | 29 355 783 |  |  |  |
+| Niveau | Description | AE › LFI › -1 | AE › Prévision FDC/ADP du PAP › -2 | AE › Engagements hors TF › -3 | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › -1 | CP › Prévision FDC/ADP du PAP › -2 | CP › Consommation › -3 | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) | Volume | Unité d'œuvre | Ratio |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ACT | Retraite du combattant | 660 200 000 | 0 | 689 555783 | 29 355 783 | 660 200 000 | 0 | 689 555 783 | 29 355 783 | 885 109 | Nb pensionnés (effectif moyen) | 781 |
+| Total |  | 660 200 000 | 0 | 689 555783 | 29 355 783 | 660 200 000 | 0 | 689 555 783 | 29 355 783 |  |  |  |
 <!-- /tableau -->
 
 Les dépenses exécutées correspondent aux dotations versées au CAS « Pensions », programme 743, sur lequel est imputé le paiement des retraites du combattant. Le montant du versement 2020 effectué par le programme 169 au programme 743, s’élève à 689,6 M€. Il tient compte de l’actualisation de la valeur du point PMI au titre du « rapport constant », pour un montant payé de 12,2 M€, dont 2,5 M€ au titre de la revalorisation de la valeur du point de PMI à 14,68 € au 1er janvier 2020.

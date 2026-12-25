@@ -8219,22 +8219,29 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- tableau id=p174-t443 pages=174 -->
 Comparaison consolidée 2012-2013 des comptes financiers à périmètre courant
 
-| Compte de résultat (en milliers d'euros) › Dépenses | Compte de résultat (en milliers d'euros) › réalisé 2012 | Compte de résultat (en milliers d'euros) › Réalisé(p) 2013 | variation | Recettes | réalisé 2012 | Réalisé(p) 2013 | variation |
+Compte de résultat (en milliers d'euros)
+
+| Dépenses | réalisé 2012 | Réalisé(p) 2013 | variation | Recettes | réalisé 2012 | Réalisé(p) 2013 | variation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnel | 9 618 597 | 10 034 341 | 415 744 | Ressource de l'Etat | 10 013 606 | 10 381 811 | 367 205 |
 | Fonctionnement | 2 834 021 | 2 856 257 | 22 236 | Subvention de l'Etat | 10 013 606 | 10 381 811 |  |
 | Interventions |  |  |  | Ressources fiscales |  | 0 |  |
-| + |  |  |  | Autres subventions | 603 049 | 553 590 | -49 459 |
-| + |  |  |  | Ressources propres et autres | 1 940 188 | 2 158 265 | 218 077 |
+|  |  |  |  | Autres subventions | 603 049 | 553 590 | -49 459 |
+|  |  |  |  | Ressources propres et autres | 1 940 188 | 2 158 265 | 218 077 |
 | Total des dépenses | 12 452 618 | 12 890 599 | 437 981 | Total des recettes | 12 556 843 | 13 092 665 | 535 822 |
 | Résultat : Bénéfice | 104 225 | 202 067 | 97 842 | Résultat : Perte |  |  |  |
 | Total : équilibre du CR | 12 556 843 | 13 092 665 | 535 822 | Total équilibre du CR | 12 556 843 | 13 092 665 | 535 822 |
-| Tableau de financement abrégé (en milliers d'euros) |  |  |  |  |  |  |  |
+<!-- /tableau -->
+
+<!-- tableau id=p174-t586 pages=174 -->
+Tableau de financement abrégé (en milliers d'euros)
+
 | Emplois | réalisé 2012 | Réalisé(p) 2013 | variation | Ressources | réalisé 2012 | Réalisé(p) 2013 | variation |
-| › Insuffisance d'autofinancement | 0 | 0 |  | capacité d'autofinancement | 346 875 | 404 069 | 57 194 |
-| › Investissements | 682 929 | 671 561 | -11 368 | Ressources de l'Etat | 76 017 | 89 374 | 13 357 |
-| + |  |  |  | Autres subv. D'investissement | 223 055 | 249 407 | 26 352 |
-| + |  |  |  | Autres ressources | 1 924 | 63 641 | 61 717 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Insuffisance d'autofinancement | 0 | 0 |  | capacité d'autofinancement | 346 875 | 404 069 | 57 194 |
+| Investissements | 682 929 | 671 561 | -11 368 | Ressources de l'Etat | 76 017 | 89 374 | 13 357 |
+|  |  |  |  | Autres subv. D'investissement | 223 055 | 249 407 | 26 352 |
+|  |  |  |  | Autres ressources | 1 924 | 63 641 | 61 717 |
 | Total des emplois | 682 929 | 671 561 | -11 368 | Total des ressources | 647 871 | 806 491 | 158 620 |
 | Apport au fonds de roulement |  | 134 930 |  | prélèvement sur fonds de roulement | 35 058 |  |  |
 <!-- /tableau -->
@@ -18565,81 +18572,71 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p456-t221 pages=456-457 -->
+<!-- tableau id=p456-t221 pages=456-457 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 | Recherche dans le domaine de l’énergie |  | 668 100 000 | 668 100 000 |  | 668 100 000 | 668 100 000 |
-| + |  |  | 629 764 560 | 629 764 560 |  | 624 564 560 | 624 564 560 |
-|  | 10-01 Commissariat à l’énergie atomique et aux énergies alternatives (CEA) |  | 520 000 000 | 520 000 000 |  | 520 000 000 | 520 000 000 |
-| + |  |  | 487 201 654 | 487 201 654 |  | 487 201 654 | 487 201 654 |
-|  | 10-02 IFP Energies nouvelles (IFPEN) |  | 146 600 000 | 146 600 000 |  | 146 600 000 | 146 600 000 |
-| + |  |  | 141 200 044 | 141 200 044 |  | 136 000 044 | 136 000 044 |
-|  | 10-03 Gestion des matières et déchets radioactifs : CNE - reprise des |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-| + |  |  | 1 362 862 | 1 362 862 |  | 1 362 862 | 1 362 862 |
-|  | sources |  |  |  |  |  |  |
-| › 11 | Recherche dans le domaine des risques |  | 214 588 070 | 214 588 070 |  | 214 588 070 | 214 588 070 |
-| + |  |  | 207 018 642 | 207 018 642 |  | 207 018 642 | 207 018 642 |
-|  | 11-01 Institut national de l’environnement industriel et des risques (INERIS) |  | 8 300 000 | 8 300 000 |  | 8 300 000 | 8 300 000 |
-| + |  |  | 7 761 156 | 7 761 156 |  | 7 761 156 | 7 761 156 |
-|  | 11-02 Institut de radioprotection et de sûreté nucléaire (IRSN) |  | 206 288 070 | 206 288 070 |  | 206 288 070 | 206 288 070 |
-| + |  |  | 199 257 486 | 199 257 486 |  | 199 257 486 | 199 257 486 |
-| › 12 | Recherche dans le domaine des transports, de la construction et |  | 112 410 000 | 112 410 000 |  | 112 410 000 | 112 410 000 |
-| + |  |  | 108 428 169 | 108 428 169 |  | 108 428 169 | 108 428 169 |
-| › | de l’aménagement |  |  |  |  |  |  |
-|  | 12-01 Institut français des sciences et technologies des transports, de |  | 89 500 000 | 89 500 000 |  | 89 500 000 | 89 500 000 |
-| + |  |  | 87 612 139 | 87 612 139 |  | 87 612 139 | 87 612 139 |
-|  | l’aménagement et des réseaux |  |  |  |  |  |  |
-|  | (IFSTTAR) |  |  |  |  |  |  |
-|  | 12-03 Centre scientifique et technique du bâtiment (CSTB) |  | 22 910 000 | 22 910 000 |  | 22 910 000 | 22 910 000 |
-| + |  |  | 20 816 030 | 20 816 030 |  | 20 816 030 | 20 816 030 |
-| › 13 | Recherche partenariale dans le développement et |  | 39 400 000 | 39 400 000 |  | 42 700 000 | 42 700 000 |
-| + |  |  | 22 624 534 | 22 624 534 |  | 27 211 459 | 27 211 459 |
-| › | l’aménagement durable |  |  |  |  |  |  |
-|  | 13-01 Agence nationale chargée de la sécurité sanitaire de l’alimentation, |  | 1 600 000 | 1 600 000 |  | 1 600 000 | 1 600 000 |
-| + |  |  | 1 506 640 | 1 506 640 |  | 1 506 640 | 1 506 640 |
-|  | de l’environnement et du travail |  |  |  |  |  |  |
-|  | (ANSES) |  |  |  |  |  |  |
-|  | 13-02 Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  | 28 300 000 | 28 300 000 |  | 28 300 000 | 28 300 000 |
-| + |  |  | 9 765 122 | 9 765 122 |  | 10 911 377 | 10 911 377 |
-| › 13-03 | Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport (PREDIT) |  | 2 260 107 | 2 260 107 |  | 2 982 547 | 2 982 547 |
-| + |  |  | 2 359 748 | 2 359 748 |  | 3 805 122 | 3 805 122 |
-|  | 13-05 Construction (PREBAT, C2D2, |  | 1 085 107 | 1 085 107 |  | 1 286 859 | 1 286 859 |
-|  | RGCU) |  | 646 433 | 646 433 |  | 1 682 015 | 1 682 015 |
-|  | 13-06 Urbanisme et territoire (PUCA, |  | 1 904 256 | 1 904 256 |  | 2 395 835 | 2 395 835 |
-|  | MUTS) |  | 1 637 706 | 1 637 706 |  | 3 857 722 | 3 857 722 |
-|  | 13-07 Changement global (GMES, adaptation au changement |  | 904 255 | 904 255 |  | 1 597 526 | 1 597 526 |
-| + |  |  | 906 591 | 906 591 |  | 1 667 184 | 1 667 184 |
-|  | climatique) |  |  |  |  |  |  |
-|  | 13-08 Risque, santé, environnement |  | 1 803 190 | 1 803 190 |  | 1 773 270 | 1 773 270 |
-| + |  |  | 4 761 631 | 4 761 631 |  | 1 696 211 | 1 696 211 |
-|  | 13-09 Biodiversité |  | 904 255 | 904 255 |  | 1 815 893 | 1 815 893 |
-| + |  |  | 617 350 | 617 350 |  | 1 081 606 | 1 081 606 |
-|  | 13-10 Innovation et prospective dans le domaine du développement et de |  | 638 830 | 638 830 |  | 948 070 | 948 070 |
-| + |  |  | 423 313 | 423 313 |  | 1 003 582 | 1 003 582 |
-|  | l’aménagement durable |  |  |  |  |  |  |
-| › 14 | Recherche et développement dans le domaine de |  | 132 500 000 | 332 500 000 |  | 91 200 000 | 291 200 000 |
-| + |  |  | 320 088 263 | 320 088 263 |  | 282 506 961 | 282 506 961 |
-| › | l’aéronautique civile |  |  |  |  |  |  |
-|  | 14-01 Recherches en amont |  | 59 872 000 | 59 872 000 |  | 65 572 000 | 65 572 000 |
-| + |  |  | 59 587 220 | 59 587 220 |  | 63 059 326 | 63 059 326 |
-|  | 14-02 Subventions à des organismes de recherche |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
-| + |  |  | 528 000 | 528 000 |  | 528 000 | 528 000 |
-|  | 14-03 Equipementier |  | 22 500 000 | 22 500 000 |  | 25 500 000 | 25 500 000 |
-| + |  |  | 9 973 043 | 9 973 043 |  | 13 477 312 | 13 477 312 |
-|  | 14-04 Avions |  | 50 000 000 | 250 000 000 |  |  | 200 000 000 |
-| + |  |  | 250 000 000 | 250 000 000 |  | 205 442 323 | 205 442 323 |
-| › 14-05 | Moteurs |  |  |  |  |  |  |
-| › 14-06 | Hélicoptères |  |  |  |  |  |  |
-| › 15 | Charges nucléaires de long terme des installations du CEA |  | 249 000 000 | 249 000 000 |  | 249 000 000 | 249 000 000 |
-| + |  |  | 249 000 000 | 249 000 000 |  | 249 000 000 | 249 000 000 |
-| Total des crédits prévus en LFI |  |  | 1 415 998 070 | 1 615 998 070 |  | 1 377 998 070 | 1 577 998 070 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+144 268 027 | \+144 268 027 | 0 | \+146 083 180 | \+146 083 180 |
-| Total des crédits ouverts |  | 0 | 1 560 266 097 | 1 560 266 097 | 0 | 1 524 081 250 | 1 524 081 250 |
-| Total des crédits consommés |  |  | 1 536 924 168 | 1 536 924 168 |  | 1 498 729 791 | 1 498 729 791 |
-| Crédits ouverts - crédits consommés |  | 0 | \+23 341 929 | \+23 341 929 | 0 | \+25 351 459 | \+25 351 459 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 | Recherche dans le domaine de l’énergie | Prévision LFI |  | 668 100 000 | 668 100 000 |  | 668 100 000 | 668 100 000 |
+| + |  | Consommation |  | 629 764 560 | 629 764 560 |  | 624 564 560 | 624 564 560 |
+| › 10-01 | Commissariat à l’énergie atomique et aux énergies alternatives (CEA) | Prévision LFI |  | 520 000 000 | 520 000 000 |  | 520 000 000 | 520 000 000 |
+| + |  | Consommation |  | 487 201 654 | 487 201 654 |  | 487 201 654 | 487 201 654 |
+| › 10-02 | IFP Energies nouvelles (IFPEN) | Prévision LFI |  | 146 600 000 | 146 600 000 |  | 146 600 000 | 146 600 000 |
+| + |  | Consommation |  | 141 200 044 | 141 200 044 |  | 136 000 044 | 136 000 044 |
+| › 10-03 | Gestion des matières et déchets radioactifs : CNE - reprise des sources | Prévision LFI |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| + |  | Consommation |  | 1 362 862 | 1 362 862 |  | 1 362 862 | 1 362 862 |
+| 11 | Recherche dans le domaine des risques | Prévision LFI |  | 214 588 070 | 214 588 070 |  | 214 588 070 | 214 588 070 |
+| + |  | Consommation |  | 207 018 642 | 207 018 642 |  | 207 018 642 | 207 018 642 |
+| › 11-01 | Institut national de l’environnement industriel et des risques (INERIS) | Prévision LFI |  | 8 300 000 | 8 300 000 |  | 8 300 000 | 8 300 000 |
+| + |  | Consommation |  | 7 761 156 | 7 761 156 |  | 7 761 156 | 7 761 156 |
+| › 11-02 | Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI |  | 206 288 070 | 206 288 070 |  | 206 288 070 | 206 288 070 |
+| + |  | Consommation |  | 199 257 486 | 199 257 486 |  | 199 257 486 | 199 257 486 |
+| 12 | Recherche dans le domaine des transports, de la construction et de l’aménagement | Prévision LFI |  | 112 410 000 | 112 410 000 |  | 112 410 000 | 112 410 000 |
+| + |  | Consommation |  | 108 428 169 | 108 428 169 |  | 108 428 169 | 108 428 169 |
+| › 12-01 | Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI |  | 89 500 000 | 89 500 000 |  | 89 500 000 | 89 500 000 |
+| + |  | Consommation |  | 87 612 139 | 87 612 139 |  | 87 612 139 | 87 612 139 |
+| › 12-03 | Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI |  | 22 910 000 | 22 910 000 |  | 22 910 000 | 22 910 000 |
+| + |  | Consommation |  | 20 816 030 | 20 816 030 |  | 20 816 030 | 20 816 030 |
+| 13 | Recherche partenariale dans le développement et l’aménagement durable | Prévision LFI |  | 39 400 000 | 39 400 000 |  | 42 700 000 | 42 700 000 |
+| + |  | Consommation |  | 22 624 534 | 22 624 534 |  | 27 211 459 | 27 211 459 |
+| › 13-01 | Agence nationale chargée de la sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) | Prévision LFI |  | 1 600 000 | 1 600 000 |  | 1 600 000 | 1 600 000 |
+| + |  | Consommation |  | 1 506 640 | 1 506 640 |  | 1 506 640 | 1 506 640 |
+| › 13-02 | Agence de l’environnement et de la maîtrise de l’énergie (ADEME) | Prévision LFI |  | 28 300 000 | 28 300 000 |  | 28 300 000 | 28 300 000 |
+| + |  | Consommation |  | 9 765 122 | 9 765 122 |  | 10 911 377 | 10 911 377 |
+| › 13-03 | Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |  |  |
+| › 13-04 | Recherche en matière de transport (PREDIT) | Prévision LFI |  | 2 260 107 | 2 260 107 |  | 2 982 547 | 2 982 547 |
+| + |  | Consommation |  | 2 359 748 | 2 359 748 |  | 3 805 122 | 3 805 122 |
+| › 13-05 | Construction (PREBAT, C2D2, RGCU) | Prévision LFI |  | 1 085 107 | 1 085 107 |  | 1 286 859 | 1 286 859 |
+| + |  | Consommation |  | 646 433 | 646 433 |  | 1 682 015 | 1 682 015 |
+| › 13-06 | Urbanisme et territoire (PUCA, MUTS) | Prévision LFI |  | 1 904 256 | 1 904 256 |  | 2 395 835 | 2 395 835 |
+| + |  | Consommation |  | 1 637 706 | 1 637 706 |  | 3 857 722 | 3 857 722 |
+| › 13-07 | Changement global (GMES, adaptation au changement climatique) | Prévision LFI |  | 904 255 | 904 255 |  | 1 597 526 | 1 597 526 |
+| + |  | Consommation |  | 906 591 | 906 591 |  | 1 667 184 | 1 667 184 |
+| › 13-08 | Risque, santé, environnement | Prévision LFI |  | 1 803 190 | 1 803 190 |  | 1 773 270 | 1 773 270 |
+| + |  | Consommation |  | 4 761 631 | 4 761 631 |  | 1 696 211 | 1 696 211 |
+| › 13-09 | Biodiversité | Prévision LFI |  | 904 255 | 904 255 |  | 1 815 893 | 1 815 893 |
+| + |  | Consommation |  | 617 350 | 617 350 |  | 1 081 606 | 1 081 606 |
+| › 13-10 | Innovation et prospective dans le domaine du développement et de l’aménagement durable | Prévision LFI |  | 638 830 | 638 830 |  | 948 070 | 948 070 |
+| + |  | Consommation |  | 423 313 | 423 313 |  | 1 003 582 | 1 003 582 |
+| 14 | Recherche et développement dans le domaine de l’aéronautique civile | Prévision LFI |  | 132 500 000 | 332 500 000 |  | 91 200 000 | 291 200 000 |
+| + |  | Consommation |  | 320 088 263 | 320 088 263 |  | 282 506 961 | 282 506 961 |
+| › 14-01 | Recherches en amont | Prévision LFI |  | 59 872 000 | 59 872 000 |  | 65 572 000 | 65 572 000 |
+| + |  | Consommation |  | 59 587 220 | 59 587 220 |  | 63 059 326 | 63 059 326 |
+| › 14-02 | Subventions à des organismes de recherche | Prévision LFI |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
+| + |  | Consommation |  | 528 000 | 528 000 |  | 528 000 | 528 000 |
+| › 14-03 | Equipementier | Prévision LFI |  | 22 500 000 | 22 500 000 |  | 25 500 000 | 25 500 000 |
+| + |  | Consommation |  | 9 973 043 | 9 973 043 |  | 13 477 312 | 13 477 312 |
+| › 14-04 | Avions | Prévision LFI |  | 50 000 000 | 250 000 000 |  |  | 200 000 000 |
+| + |  | Consommation |  | 250 000 000 | 250 000 000 |  | 205 442 323 | 205 442 323 |
+| › 14-05 | Moteurs |  |  |  |  |  |  |  |
+| › 14-06 | Hélicoptères |  |  |  |  |  |  |  |
+| 15 | Charges nucléaires de long terme des installations du CEA | Prévision LFI |  | 249 000 000 | 249 000 000 |  | 249 000 000 | 249 000 000 |
+| + |  | Consommation |  | 249 000 000 | 249 000 000 |  | 249 000 000 | 249 000 000 |
+| Total des crédits prévus en LFI |  |  |  | 1 415 998 070 | 1 615 998 070 |  | 1 377 998 070 | 1 577 998 070 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+144 268 027 | \+144 268 027 | 0 | \+146 083 180 | \+146 083 180 |
+| Total des crédits ouverts |  |  | 0 | 1 560 266 097 | 1 560 266 097 | 0 | 1 524 081 250 | 1 524 081 250 |
+| Total des crédits consommés |  |  |  | 1 536 924 168 | 1 536 924 168 |  | 1 498 729 791 | 1 498 729 791 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+23 341 929 | \+23 341 929 | 0 | \+25 351 459 | \+25 351 459 |
 <!-- /tableau -->
 
 <!-- p. 457 -->
