@@ -154,17 +154,17 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 | + | PLF 2023 | 123 763 110 332 | -0,18 % |  | 123 763 110 332 | -0,18 % |  |
 | 11 – Remboursements et restitutions liés à la mécanique de l'impôt | LFI 2022 | 85 851 532 697 |  |  | 85 851 532 697 |  |  |
 | + | PLF 2023 | 92 492 836 636 | \+7,74 % |  | 92 492 836 636 | \+7,74 % |  |
-| 11-01 – Impôts sur les sociétés | LFI 2022 | 12 478 066 120 |  |  | 12 478 066 120 |  |  |
+| › 11-01 – Impôts sur les sociétés | LFI 2022 | 12 478 066 120 |  |  | 12 478 066 120 |  |  |
 | + | PLF 2023 | 14 209 929 137 | \+13,88 % |  | 14 209 929 137 | \+13,88 % |  |
-| 11-02 – Taxe sur la valeur ajoutée | LFI 2022 | 63 475 900 822 |  |  | 63 475 900 822 |  |  |
+| › 11-02 – Taxe sur la valeur ajoutée | LFI 2022 | 63 475 900 822 |  |  | 63 475 900 822 |  |  |
 | + | PLF 2023 | 67 224 374 638 | \+5,91 % |  | 67 224 374 638 | \+5,91 % |  |
-| 11-03 – Plafonnement des impositions directes | LFI 2022 | 5 000 000 |  |  | 5 000 000 |  |  |
+| › 11-03 – Plafonnement des impositions directes | LFI 2022 | 5 000 000 |  |  | 5 000 000 |  |  |
 | + | PLF 2023 | 5 000 000 |  |  | 5 000 000 |  |  |
-| 11-04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | LFI 2022 | 171 065 755 |  |  | 171 065 755 |  |  |
+| › 11-04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | LFI 2022 | 171 065 755 |  |  | 171 065 755 |  |  |
 | + | PLF 2023 | 238 510 036 | \+39,43 % |  | 238 510 036 | \+39,43 % |  |
-| 11-05 – Impôt sur le revenu | LFI 2022 | 9 721 500 000 |  |  | 9 721 500 000 |  |  |
+| › 11-05 – Impôt sur le revenu | LFI 2022 | 9 721 500 000 |  |  | 9 721 500 000 |  |  |
 | + | PLF 2023 | 10 315 022 825 | \+6,11 % |  | 10 315 022 825 | \+6,11 % |  |
-| 11-06 – Restitutions de prélèvement de solidarité | PLF 2023 | 500 000 000 |  |  | 500 000 000 |  |  |
+| › 11-06 – Restitutions de prélèvement de solidarité | PLF 2023 | 500 000 000 |  |  | 500 000 000 |  |  |
 | 12 – Remboursements et dégrèvements liées à des politiques publiques | LFI 2022 | 23 755 469 776 |  |  | 23 755 469 776 |  |  |
 | + | PLF 2023 | 18 720 237 524 | -21,20 % |  | 18 720 237 524 | -21,20 % |  |
 | › 12-02 – Impôt sur le revenu | LFI 2022 | 1 909 500 000 |  |  | 1 909 500 000 |  |  |

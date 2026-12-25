@@ -907,9 +907,9 @@ Les prévisions indiquées dans le tableau ci-dessus ont été établies en tena
 | + | PLF 2024 | 558 293 105 | \+32,99 % |  | 558 293 105 | \+32,99 % |  |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2023 | 187 335 096 |  |  | 187 335 096 |  |  |
 | + | PLF 2024 | 188 216 691 | \+0,47 % |  | 188 216 691 | \+0,47 % |  |
-| 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2023 | 61 000 000 |  |  | 61 000 000 |  |  |
+| › 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2023 | 61 000 000 |  |  | 61 000 000 |  |  |
 | + | PLF 2024 | 61 000 000 |  |  | 61 000 000 |  |  |
-| 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2023 | 126 335 096 |  |  | 126 335 096 |  |  |
+| › 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2023 | 126 335 096 |  |  | 126 335 096 |  |  |
 | + | PLF 2024 | 127 216 691 | \+0,70 % |  | 127 216 691 | \+0,70 % |  |
 | 192 – Recherche et enseignement supérieur en matière économique et industrielle | LFI 2023 | 681 599 180 |  |  | 693 736 238 |  |  |
 | + | PLF 2024 | 678 136 541 | -0,51 % |  | 688 636 541 | -0,74 % |  |

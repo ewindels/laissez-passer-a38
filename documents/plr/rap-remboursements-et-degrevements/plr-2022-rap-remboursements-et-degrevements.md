@@ -522,45 +522,45 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 | + | Consommation 2022 |  | 10 711 366 658 | 10 711 366 658 |  |
 | 12 – Remboursements et dégrèvements liées à des politiques publiques | Prévision LFI 2022 |  | 23 755 469 776 | 23 755 469 776 | 23 755 469 776 |
 | + | Consommation 2022 |  | 21 142 368 903 | 21 142 368 903 |  |
-| 12.01 – Prime pour l'emploi | Prévision LFI 2022 |  |  | 0 | 0 |
+| › 12.01 – Prime pour l'emploi | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 |  |  | 0 |  |
-| 12.02 – Impôt sur le revenu | Prévision LFI 2022 |  | 1 909 500 000 | 1 909 500 000 | 1 909 500 000 |
+| › 12.02 – Impôt sur le revenu | Prévision LFI 2022 |  | 1 909 500 000 | 1 909 500 000 | 1 909 500 000 |
 | + | Consommation 2022 |  | 1 995 166 028 | 1 995 166 028 |  |
-| 12.03 – Impôt sur les sociétés | Prévision LFI 2022 |  | 12 388 796 120 | 12 388 796 120 | 12 388 796 120 |
+| › 12.03 – Impôt sur les sociétés | Prévision LFI 2022 |  | 12 388 796 120 | 12 388 796 120 | 12 388 796 120 |
 | + | Consommation 2022 |  | 11 159 001 522 | 11 159 001 522 |  |
-| 12.04 – Taxe intérieure de consommation sur les produits énergétiques | Prévision LFI 2022 |  | 1 991 373 656 | 1 991 373 656 | 1 991 373 656 |
+| › 12.04 – Taxe intérieure de consommation sur les produits énergétiques | Prévision LFI 2022 |  | 1 991 373 656 | 1 991 373 656 | 1 991 373 656 |
 | + | Consommation 2022 |  | 2 156 237 338 | 2 156 237 338 |  |
-| 12.05 – Taxe intérieure de consommation sur le gaz naturel | Prévision LFI 2022 |  | 3 000 000 | 3 000 000 | 3 000 000 |
+| › 12.05 – Taxe intérieure de consommation sur le gaz naturel | Prévision LFI 2022 |  | 3 000 000 | 3 000 000 | 3 000 000 |
 | + | Consommation 2022 |  | 12 808 482 | 12 808 482 |  |
-| 12.06 – Contribution pour l'audiovisuel public | Prévision LFI 2022 |  | 560 800 000 | 560 800 000 | 560 800 000 |
+| › 12.06 – Contribution pour l'audiovisuel public | Prévision LFI 2022 |  | 560 800 000 | 560 800 000 | 560 800 000 |
 | + | Consommation 2022 |  | 3 812 | 3 812 |  |
-| 12.07 – Prélèvement sur le produit des jeux | Prévision LFI 2022 |  |  | 0 | 0 |
+| › 12.07 – Prélèvement sur le produit des jeux | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 |  |  | 0 |  |
-| 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | Prévision LFI 2022 |  | 5 597 000 000 | 5 597 000 000 | 5 597 000 000 |
+| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | Prévision LFI 2022 |  | 5 597 000 000 | 5 597 000 000 | 5 597 000 000 |
 | + | Consommation 2022 |  | 5 302 628 640 | 5 302 628 640 |  |
-| 12.09 – Taxe intérieure sur la consommation finale d'électricité | Prévision LFI 2022 |  | 205 000 000 | 205 000 000 | 205 000 000 |
+| › 12.09 – Taxe intérieure sur la consommation finale d'électricité | Prévision LFI 2022 |  | 205 000 000 | 205 000 000 | 205 000 000 |
 | + | Consommation 2022 |  | 261 368 254 | 261 368 254 |  |
-| 12.10 – Crédit d'impôt contemporain - Services aux particuliers | Prévision LFI 2022 |  | 1 100 000 000 | 1 100 000 000 | 1 100 000 000 |
+| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers | Prévision LFI 2022 |  | 1 100 000 000 | 1 100 000 000 | 1 100 000 000 |
 | + | Consommation 2022 |  | 255 154 827 | 255 154 827 |  |
 | 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI 2022 | 3 299 000 000 | 11 075 938 689 | 14 374 938 689 | 14 374 938 689 |
 | + | Consommation 2022 | 3 021 238 898 | 11 987 610 331 | 15 008 849 229 |  |
-| 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2022 |  | 1 970 000 000 | 1 970 000 000 | 1 970 000 000 |
+| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2022 |  | 1 970 000 000 | 1 970 000 000 | 1 970 000 000 |
 | + | Consommation 2022 |  | 2 428 368 983 | 2 428 368 983 |  |
-| 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2022 |  | 1 425 716 430 | 1 425 716 430 | 1 425 716 430 |
+| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2022 |  | 1 425 716 430 | 1 425 716 430 | 1 425 716 430 |
 | + | Consommation 2022 |  | 1 657 437 419 | 1 657 437 419 |  |
-| 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2022 |  | 3 940 000 000 | 3 940 000 000 | 3 940 000 000 |
+| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2022 |  | 3 940 000 000 | 3 940 000 000 | 3 940 000 000 |
 | + | Consommation 2022 | 55 859 167 | 2 015 594 619 | 2 071 453 785 |  |
-| 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2022 |  | 2 840 222 259 | 2 840 222 259 | 2 840 222 259 |
+| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2022 |  | 2 840 222 259 | 2 840 222 259 | 2 840 222 259 |
 | + | Consommation 2022 |  | 3 819 455 789 | 3 819 455 789 |  |
-| 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2022 |  | 700 000 000 | 700 000 000 | 700 000 000 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2022 |  | 700 000 000 | 700 000 000 | 700 000 000 |
 | + | Consommation 2022 |  | 622 515 604 | 622 515 604 |  |
-| 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI 2022 | 752 000 000 |  | 752 000 000 | 752 000 000 |
+| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI 2022 | 752 000 000 |  | 752 000 000 | 752 000 000 |
 | + | Consommation 2022 | 497 209 128 | 1 327 557 499 | 1 824 766 627 |  |
-| 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non valeur - Créances liées aux impôts | Prévision LFI 2022 | 1 768 000 000 |  | 1 768 000 000 | 1 768 000 000 |
+| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non valeur - Créances liées aux impôts | Prévision LFI 2022 | 1 768 000 000 |  | 1 768 000 000 | 1 768 000 000 |
 | + | Consommation 2022 | 1 986 041 558 |  | 1 986 041 558 |  |
-| 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets | Prévision LFI 2022 | 779 000 000 |  | 779 000 000 | 779 000 000 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets | Prévision LFI 2022 | 779 000 000 |  | 779 000 000 | 779 000 000 |
 | + | Consommation 2022 | 482 129 045 | 16 298 168 | 498 427 213 |  |
-| 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | Prévision LFI 2022 |  | 200 000 000 | 200 000 000 | 200 000 000 |
+| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | Prévision LFI 2022 |  | 200 000 000 | 200 000 000 | 200 000 000 |
 | + | Consommation 2022 |  | 100 382 251 | 100 382 251 |  |
 | Total des CP prévus en LFI 3 299 000 000 120 682 941 162 |  |  |  | 123 981 941 162 | 123 981 941 162 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
@@ -583,15 +583,15 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Remboursements et restitutions liés à la mécanique de l'impôt | Prévision LFI 2021 |  | 84 893 457 826 |  | 84 893 457 826 | 84 893 457 826 |
 | + | Consommation 2021 |  | 86 353 892 487 |  |  | 86 353 892 487 |
-| 11.01 – Impôts sur les sociétés | Prévision LFI 2021 |  | 16 377 451 934 |  | 16 377 451 934 | 16 377 451 934 |
+| › 11.01 – Impôts sur les sociétés | Prévision LFI 2021 |  | 16 377 451 934 |  | 16 377 451 934 | 16 377 451 934 |
 | + | Consommation 2021 |  | 14 699 234 437 |  |  | 14 699 234 437 |
-| 11.02 – Taxe sur la valeur ajoutée | Prévision LFI 2021 |  | 57 611 770 301 |  | 57 611 770 301 | 57 611 770 301 |
+| › 11.02 – Taxe sur la valeur ajoutée | Prévision LFI 2021 |  | 57 611 770 301 |  | 57 611 770 301 | 57 611 770 301 |
 | + | Consommation 2021 |  | 60 645 415 673 |  |  | 60 645 415 673 |
-| 11.03 – Plafonnement des impositions directes | Prévision LFI 2021 |  | 5 000 000 |  | 5 000 000 | 5 000 000 |
+| › 11.03 – Plafonnement des impositions directes | Prévision LFI 2021 |  | 5 000 000 |  | 5 000 000 | 5 000 000 |
 | + | Consommation 2021 |  | 455 329 |  |  | 455 329 |
-| 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | Prévision LFI 2021 |  | 211 689 274 |  | 211 689 274 | 211 689 274 |
+| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | Prévision LFI 2021 |  | 211 689 274 |  | 211 689 274 | 211 689 274 |
 | + | Consommation 2021 |  | 228 477 354 |  |  | 228 477 354 |
-| 11.05 – Impôt sur le revenu 10 687 546 317 10 780 309 694 |  |  |  |  | 10 687 546 317 | 10 687 546 317 10 780 309 694 |
+| › 11.05 – Impôt sur le revenu 10 687 546 317 10 780 309 694 |  |  |  |  | 10 687 546 317 | 10 687 546 317 10 780 309 694 |
 | 12 – Remboursements et dégrèvements liées à des 23 303 993 486 politiques publiques 1 143 21 933 962 784 |  |  |  |  | 23 303 993 486 | 23 303 993 486 21 933 963 927 |
 | › 12.01 – Prime pour l'emploi | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
@@ -1125,7 +1125,7 @@ ACTION 13 – Remboursements et dégrèvements liés à la gestion des produits 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI y.c. FdC et AdP |  | 14 374 938 689 | 14 374 938 689 |  | 14 374 938 689 | 14 374 938 689 |
 | + | Réalisation |  | 15 006 210 183 | 15 006 210 183 |  | 15 008 849 229 | 15 008 849 229 |
-| 13.01 – Impôts sur le revenu - |  |  | 1 970 000 000 | 1 970 000 000 |  | 1 970 000 000 | 1 970 000 000 |
+| › 13.01 – Impôts sur le revenu - |  |  | 1 970 000 000 | 1 970 000 000 |  | 1 970 000 000 | 1 970 000 000 |
 | Dégrèvements et restitution de sommes indûment perçues |  |  | 2 428 346 719 | 2 428 346 719 |  | 2 428 368 983 | 2 428 368 983 |
 | 13.02 – Impôts sur les sociétés - |  |  | 1 425 716 430 | 1 425 716 430 |  | 1 425 716 430 | 1 425 716 430 |
 | Dégrèvements et restitution de sommes indûment perçues |  |  | 1 657 437 419 | 1 657 437 419 |  | 1 657 437 419 | 1 657 437 419 |
@@ -1466,15 +1466,15 @@ La réforme de la TH sur les résidences principales qui exonère de plus en plu
 | + | Consommation 2022 |  | 3 933 547 071 | 3 933 547 071 |  |
 | 02 – Taxes foncières | Prévision LFI 2022 |  | 1 792 000 000 | 1 792 000 000 | 1 792 000 000 |
 | + | Consommation 2022 |  | 1 924 733 710 | 1 924 733 710 |  |
-| 02.01 – Taxes foncières | Prévision LFI 2022 |  | 1 792 000 000 | 1 792 000 000 | 1 792 000 000 |
+| › 02.01 – Taxes foncières | Prévision LFI 2022 |  | 1 792 000 000 | 1 792 000 000 | 1 792 000 000 |
 | + | Consommation 2022 |  | 1 924 733 710 | 1 924 733 710 |  |
 | 03 – Taxe d'habitation | Prévision LFI 2022 |  | 740 000 000 | 740 000 000 | 740 000 000 |
 | + | Consommation 2022 | 275 712 | 680 541 160 | 680 816 872 |  |
-| 03.01 – Taxe d'habitation | Prévision LFI 2022 |  | 740 000 000 | 740 000 000 | 740 000 000 |
+| › 03.01 – Taxe d'habitation | Prévision LFI 2022 |  | 740 000 000 | 740 000 000 | 740 000 000 |
 | + | Consommation 2022 | 275 712 | 680 541 160 | 680 816 872 |  |
 | 04 – Admission en non valeur d'impôts locaux | Prévision LFI 2022 |  | 484 000 000 | 484 000 000 | 484 000 000 |
 | + | Consommation 2022 |  | 443 099 124 | 443 099 124 |  |
-| 04.01 – Admission en non valeur d'impôts locaux | Prévision LFI 2022 |  | 484 000 000 | 484 000 000 | 484 000 000 |
+| › 04.01 – Admission en non valeur d'impôts locaux | Prévision LFI 2022 |  | 484 000 000 | 484 000 000 | 484 000 000 |
 | + | Consommation 2022 |  | 443 099 124 | 443 099 124 |  |
 | Total des CP prévus en LFI 0 6 626 000 000 |  |  |  | 6 626 000 000 | 6 626 000 000 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |

@@ -17217,49 +17217,49 @@ Selon les données récentes issues des plans de moyen terme (PMT) des principau
 | + | Consommation 2024 | -3 776 598 |  | 15 331 116 | 11 554 518 |  |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2024 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2024 | 1 452 762 | 329 277 |  | 1 782 039 |  |
-| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2024 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2024 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2024 | 1 452 762 |  |  | 1 452 762 |  |
-| 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |  |
-| 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |  |
-| 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |  |
-| 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |  |
-| 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |  |
-| 13.08 – Risque, santé, environnement | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| › 13.08 – Risque, santé, environnement | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 329 277 |  | 329 277 |  |
-| 13.09 – Biodiversité | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| › 13.09 – Biodiversité | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |  |
-| 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2024 |  | 110 415 000 | 19 485 000 | 129 900 000 | 129 900 000 |
 | + | Consommation 2024 | 307 316 | 204 231 281 | 1 516 634 | 206 055 231 |  |
-| 14.01 – Recherches en amont | Prévision LFI 2024 |  | 110 415 000 |  | 110 415 000 | 110 415 000 |
+| › 14.01 – Recherches en amont | Prévision LFI 2024 |  | 110 415 000 |  | 110 415 000 | 110 415 000 |
 | + | Consommation 2024 | 307 316 | 204 231 281 |  | 204 538 598 |  |
-| 14.02 – Subventions à des organismes de recherche | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |  |
-| 14.03 – Equipementier | Prévision LFI 2024 |  |  | 19 485 000 | 19 485 000 | 19 485 000 |
+| › 14.03 – Equipementier | Prévision LFI 2024 |  |  | 19 485 000 | 19 485 000 | 19 485 000 |
 | + | Consommation 2024 |  |  |  | 0 |  |
-| 14.04 – Avions | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| › 14.04 – Avions | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  | 1 516 634 | 1 516 634 |  |
-| 14.05 – Moteurs | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| › 14.05 – Moteurs | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |  |
-| 14.06 – Hélicoptères | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| › 14.06 – Hélicoptères | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2024 | 780 000 000 |  |  | 780 000 000 | 780 000 000 |
 | + | Consommation 2024 | 752 252 856 |  |  | 752 252 856 |  |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2024 | 558 293 105 |  |  | 558 293 105 | 558 293 105 |
 | + | Consommation 2024 | 609 471 492 |  |  | 609 471 492 |  |
-| 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2024 | 558 293 105 |  |  | 558 293 105 | 558 293 105 |
+| › 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2024 | 558 293 105 |  |  | 558 293 105 | 558 293 105 |
 | + | Consommation 2024 | 609 471 492 |  |  | 609 471 492 |  |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI 2024 | 188 216 691 |  |  | 188 216 691 | 188 216 691 |
 | + | Consommation 2024 | 183 249 721 |  |  | 183 249 721 |  |
-| 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI 2024 | 61 000 000 |  |  | 61 000 000 | 61 000 000 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI 2024 | 61 000 000 |  |  | 61 000 000 | 61 000 000 |
 | + | Consommation 2024 | 61 000 000 |  |  | 61 000 000 |  |
-| 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2024 | 127 216 691 |  |  | 127 216 691 | 127 216 691 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2024 | 127 216 691 |  |  | 127 216 691 | 127 216 691 |
 | + | Consommation 2024 | 122 249 721 |  |  | 122 249 721 |  |
 | Total des CP prévus en LFI 1 802 359 816 110 415 000 35 708 403 |  |  |  |  | 1 948 483 219 | 1 948 483 219 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
@@ -17566,29 +17566,29 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  |  | 0 |  |  | 0 |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI |  | 70 000 000 | 70 000 000 |  | 129 900 000 | 129 900 000 |
 | + | Consommation |  | 52 960 807 | 52 960 807 |  | 206 055 231 | 206 055 231 |
-| 14.01 – Recherches en amont | Prévision LFI |  | 59 500 000 | 59 500 000 |  | 110 415 000 | 110 415 000 |
+| › 14.01 – Recherches en amont | Prévision LFI |  | 59 500 000 | 59 500 000 |  | 110 415 000 | 110 415 000 |
 | + | Consommation |  | 52 960 807 | 52 960 807 |  | 204 538 598 | 204 538 598 |
-| 14.02 – Subventions à des organismes de recherche | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 14.03 – Equipementier Prévision LFI Consommation | Prévision LFI |  | 10 500 000 | 10 500 000 |  | 19 485 000 | 19 485 000 |
+| › 14.03 – Equipementier Prévision LFI Consommation | Prévision LFI |  | 10 500 000 | 10 500 000 |  | 19 485 000 | 19 485 000 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 14.04 – Avions | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 14.04 – Avions | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  | 1 516 634 | 1 516 634 |
-| 14.05 – Moteurs | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 14.05 – Moteurs | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 14.06 – Hélicoptères | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 14.06 – Hélicoptères | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI |  | 780 000 000 | 780 000 000 |  | 780 000 000 | 780 000 000 |
 | + | Consommation |  | 752 252 856 | 752 252 856 |  | 752 252 856 | 752 252 856 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI |  | 558 293 105 | 558 293 105 |  | 558 293 105 | 558 293 105 |
 | + | Consommation |  | 609 471 492 | 609 471 492 |  | 609 471 492 | 609 471 492 |
-| 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI |  | 558 293 105 | 558 293 105 |  | 558 293 105 | 558 293 105 |
+| › 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI |  | 558 293 105 | 558 293 105 |  | 558 293 105 | 558 293 105 |
 | + | Consommation |  | 609 471 492 | 609 471 492 |  | 609 471 492 | 609 471 492 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI |  | 188 216 691 | 188 216 691 |  | 188 216 691 | 188 216 691 |
 | + | Consommation |  | 183 249 721 | 183 249 721 |  | 183 249 721 | 183 249 721 |
-| 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI |  | 61 000 000 | 61 000 000 |  | 61 000 000 | 61 000 000 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI |  | 61 000 000 | 61 000 000 |  | 61 000 000 | 61 000 000 |
 | + | Consommation |  | 61 000 000 | 61 000 000 |  | 61 000 000 | 61 000 000 |
-| 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI |  | 127 216 691 | 127 216 691 |  | 127 216 691 | 127 216 691 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI |  | 127 216 691 | 127 216 691 |  | 127 216 691 | 127 216 691 |
 | + | Consommation |  | 122 249 721 | 122 249 721 |  | 122 249 721 | 122 249 721 |
 | Total des crédits prévus en LFI * |  | 0 | 1 888 583 219 | 1 888 583 219 | 0 | 1 948 483 219 | 1 948 483 219 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+4 887 947 | \+4 887 947 |  | \+103 497 242 | \+103 497 242 |

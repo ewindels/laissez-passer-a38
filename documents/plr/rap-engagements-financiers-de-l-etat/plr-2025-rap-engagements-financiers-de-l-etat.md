@@ -1745,21 +1745,21 @@ L’objectif affiché par Bpifrance était d’atteindre un délai de paiement d
 | + | Consommation 2024 |  | 1 751 417 772 |  | 1 751 417 772 |
 | 04 – Développement international de l'économie française | Prévision LFI 2024 |  | 111 500 000 | 111 500 000 | 111 500 000 |
 | + | Consommation 2024 | 74 671 277 |  |  | 74 671 277 |
-| 04.01 – Assurance-crédit | Prévision LFI 2024 |  |  | 0 | 0 |
+| › 04.01 – Assurance-crédit | Prévision LFI 2024 |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |
-| 04.02 – Assurance-prospection | Prévision LFI 2024 |  | 89 500 000 | 89 500 000 | 89 500 000 |
+| › 04.02 – Assurance-prospection | Prévision LFI 2024 |  | 89 500 000 | 89 500 000 | 89 500 000 |
 | + | Consommation 2024 | 72 430 451 |  |  | 72 430 451 |
-| 04.03 – Garantie de change | Prévision LFI 2024 |  |  | 0 | 0 |
+| › 04.03 – Garantie de change | Prévision LFI 2024 |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |
-| 04.04 – Garantie du risque économique | Prévision LFI 2024 |  |  | 0 | 0 |
+| › 04.04 – Garantie du risque économique | Prévision LFI 2024 |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |
-| 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI 2024 |  |  | 0 | 0 |
+| › 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI 2024 |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |
-| 04.06 – Garantie du risque exportateur | Prévision LFI 2024 |  | 22 000 000 | 22 000 000 | 22 000 000 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2024 |  | 22 000 000 | 22 000 000 | 22 000 000 |
 | + | Consommation 2024 | 2 240 826 |  |  | 2 240 826 |
-| 04.07 – CAP Francexport et CAP Francexport + | Prévision LFI 2024 |  |  | 0 | 0 |
+| › 04.07 – CAP Francexport et CAP Francexport + | Prévision LFI 2024 |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |
-| 04.08 – Stabilisation de taux | Prévision LFI 2024 |  |  | 0 | 0 |
+| › 04.08 – Stabilisation de taux | Prévision LFI 2024 |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  | 0 |
 | 05 – Autres garanties | Prévision LFI 2024 |  | 193 236 463 | 193 236 463 | 193 236 463 |
 | + | Consommation 2024 |  | 90 456 037 |  | 90 456 037 |

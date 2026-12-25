@@ -1705,11 +1705,11 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | 13 – Ordre de la Légion d'honneur | 0,00 |
 | 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | 19,00 |
 | 16 – Coordination de la politique numérique | 207,00 |
-| 16.01 – Produits interministériels | 0,00 |
-| 16.02 – Innovation | 0,00 |
-| 16.03 – Valorisation des données | 0,00 |
-| 16.04 – Fonds | 0,00 |
-| 16.05 – Appui ministères et actions diverses | 207,00 |
+| › 16.01 – Produits interministériels | 0,00 |
+| › 16.02 – Innovation | 0,00 |
+| › 16.03 – Valorisation des données | 0,00 |
+| › 16.04 – Fonds | 0,00 |
+| › 16.05 – Appui ministères et actions diverses | 207,00 |
 | 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’État | 27,00 |
 | Total | 3 232,00 |
 <!-- /tableau -->
@@ -4566,11 +4566,11 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 5 175 705 | 1 118 014 | 0 | 0 | 6 293 719 | 0 |
 | 06 – Commission d'accès aux documents administratifs | LFI 2026 | 4 337 089 | 1 882 579 | 0 | 70 000 | 6 289 668 | 0 |
 | + | PLF 2027 | 1 945 326 | 295 284 | 0 | 0 | 2 240 610 | 0 |
-| 06.01 – Commission d'accès aux documents administratifs | LFI 2026 | 1 894 274 | 295 284 | 0 | 0 | 2 189 558 | 0 |
+| › 06.01 – Commission d'accès aux documents administratifs | LFI 2026 | 1 894 274 | 295 284 | 0 | 0 | 2 189 558 | 0 |
 | + | PLF 2027 | 1 945 326 | 295 284 | 0 | 0 | 2 240 610 | 0 |
-| 06.02 – Comité consultatif national d'éthique | LFI 2026 | 774 087 | 1 285 235 | 0 | 0 | 2 059 322 | 0 |
+| › 06.02 – Comité consultatif national d'éthique | LFI 2026 | 774 087 | 1 285 235 | 0 | 0 | 2 059 322 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 06.03 – Commission nationale consultative des droits de l'homme | LFI 2026 | 1 668 728 | 302 060 | 0 | 70 000 | 2 040 788 | 0 |
+| › 06.03 – Commission nationale consultative des droits de l'homme | LFI 2026 | 1 668 728 | 302 060 | 0 | 70 000 | 2 040 788 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 09 – Défenseur des droits | LFI 2026 | 22 260 576 | 8 619 637 | 0 | 0 | 30 880 213 | 0 |
 | + | PLF 2027 | 21 799 444 | 8 269 637 | 0 | 0 | 30 069 081 | 0 |
@@ -4829,9 +4829,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | 03 – Autorité de régulation de la communication audiovisuelle et numérique | 0,00 |
 | 05 – Contrôleur général des lieux de privation de liberté | 38,00 |
 | 06 – Commission d'accès aux documents administratifs | 21,00 |
-| 06.01 – Commission d'accès aux documents administratifs | 21,00 |
-| 06.02 – Comité consultatif national d'éthique | 0,00 |
-| 06.03 – Commission nationale consultative des droits de l'homme | 0,00 |
+| › 06.01 – Commission d'accès aux documents administratifs | 21,00 |
+| › 06.02 – Comité consultatif national d'éthique | 0,00 |
+| › 06.03 – Commission nationale consultative des droits de l'homme | 0,00 |
 | 09 – Défenseur des droits | 257,00 |
 | 10 – Haute autorité pour la transparence de la vie publique | 79,00 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | 30,00 |

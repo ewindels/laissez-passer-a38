@@ -922,9 +922,9 @@ Les prévisions indiquées dans le tableau ci-dessus ont été établies en tena
 | + | PLF 2023 | 419 785 791 | \+0,14 % |  | 419 785 791 | \+0,14 % |  |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2022 | 174 335 096 |  |  | 174 335 096 |  |  |
 | + | PLF 2023 | 187 335 096 | \+7,46 % |  | 187 335 096 | \+7,46 % |  |
-| 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2022 | 51 000 000 |  |  | 51 000 000 |  |  |
+| › 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2022 | 51 000 000 |  |  | 51 000 000 |  |  |
 | + | PLF 2023 | 61 000 000 | \+19,61 % |  | 61 000 000 | \+19,61 % |  |
-| 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2022 | 123 335 096 |  |  | 123 335 096 |  |  |
+| › 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2022 | 123 335 096 |  |  | 123 335 096 |  |  |
 | + | PLF 2023 | 126 335 096 | \+2,43 % |  | 126 335 096 | \+2,43 % |  |
 | 192 – Recherche et enseignement supérieur en matière économique et industrielle | LFI 2022 | 619 580 262 |  | 167 810 523 | 692 485 405 |  | 167 810 523 |
 | + | PLF 2023 | 681 599 180 | \+10,01 % |  | 693 736 238 | \+0,18 % |  |
@@ -12857,10 +12857,10 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 | › 14.06 – Hélicoptères | 0 | 0 | 0 | 0 | 0 | 0 |
 | 15 – Charges nucléaires de long terme des installations du CEA | 0 | 780 000 000 | 780 000 000 | 0 | 780 000 000 | 780 000 000 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | 0 | 419 785 791 | 419 785 791 | 0 | 419 785 791 | 419 785 791 |
-| 16.01 – Soutien aux activités nucléaires du CEA | 0 | 419 785 791 | 419 785 791 | 0 | 419 785 791 | 419 785 791 |
+| › 16.01 – Soutien aux activités nucléaires du CEA | 0 | 419 785 791 | 419 785 791 | 0 | 419 785 791 | 419 785 791 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 0 | 187 335 096 | 187 335 096 | 0 | 187 335 096 | 187 335 096 |
-| 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 0 | 61 000 000 | 61 000 000 | 0 | 61 000 000 | 61 000 000 |
-| 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 0 | 126 335 096 | 126 335 096 | 0 | 126 335 096 | 126 335 096 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 0 | 61 000 000 | 61 000 000 | 0 | 61 000 000 | 61 000 000 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 0 | 126 335 096 | 126 335 096 | 0 | 126 335 096 | 126 335 096 |
 | Total | 0 | 1 675 829 878 | 1 675 829 878 | 0 | 1 800 829 878 | 1 800 829 878 |
 <!-- /tableau -->
 

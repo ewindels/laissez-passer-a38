@@ -374,28 +374,28 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 | + | PLF 2024 | 14 555 906 927 | \+22,44 % | 800 000 000 | 14 319 732 364 | \+13,27 % | 880 000 000 |
 | 01 – Développement des compétences par l'alternance | LFI 2023 | 1 116 627 907 |  |  | 951 545 179 |  |  |
 | + | PLF 2024 | 5 975 822 716 | \+435,17 % |  | 5 572 546 925 | \+485,63 % |  |
-| 01-01 – Dispositifs de soutien au déploiement de l'apprentissage | LFI 2023 | 702 049 533 |  |  | 532 966 805 |  |  |
+| › 01-01 – Dispositifs de soutien au déploiement de l'apprentissage | LFI 2023 | 702 049 533 |  |  | 532 966 805 |  |  |
 | + | PLF 2024 | 69 988 283 | -90,03 % |  | 72 448 117 | -86,41 % |  |
-| 01-02 – Aides aux employeurs d'apprentis | LFI 2023 | 414 578 374 |  |  | 418 578 374 |  |  |
+| › 01-02 – Aides aux employeurs d'apprentis | LFI 2023 | 414 578 374 |  |  | 418 578 374 |  |  |
 | + | PLF 2024 | 3 905 951 502 | \+842,15 % |  | 3 530 118 760 | \+743,36 % |  |
-| 01-03 – Exonérations liées à l'apprentissage | PLF 2024 | 1 696 854 099 |  |  | 1 696 854 099 |  |  |
-| 01-04 – Financement des contrats de professionnalisation dans le cadre d'une formation continue | PLF 2024 | 303 028 832 |  |  | 273 125 949 |  |  |
+| › 01-03 – Exonérations liées à l'apprentissage | PLF 2024 | 1 696 854 099 |  |  | 1 696 854 099 |  |  |
+| › 01-04 – Financement des contrats de professionnalisation dans le cadre d'une formation continue | PLF 2024 | 303 028 832 |  |  | 273 125 949 |  |  |
 | 02 – Formation professionnelle des demandeurs d'emploi | LFI 2023 | 5 548 569 271 |  |  | 6 746 126 619 |  |  |
 | + | PLF 2024 | 1 157 403 862 | -79,14 % | 800 000 000 | 1 542 974 552 | -77,13 % | 880 000 000 |
-| 02-01 – Formation des demandeurs d'emploi aux métiers recrutant sur le marché du travail | PLF 2024 | 1 007 660 000 |  | 800 000 000 | 1 395 000 549 |  | 880 000 000 |
-| 02-03 – Formation des demandeurs d'emploi aux compétences numériques | PLF 2024 | 1 000 000 500 000 | -50,00 % |  | 1 000 000 27 996 808 | \+2 699,68 % |  |
-| 02-04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | LFI 2023 | 5 547 569 271 |  |  | 6 745 126 619 |  |  |
+| › 02-01 – Formation des demandeurs d'emploi aux métiers recrutant sur le marché du travail | PLF 2024 | 1 007 660 000 |  | 800 000 000 | 1 395 000 549 |  | 880 000 000 |
+| › 02-03 – Formation des demandeurs d'emploi aux compétences numériques | PLF 2024 | 1 000 000 500 000 | -50,00 % |  | 1 000 000 27 996 808 | \+2 699,68 % |  |
+| › 02-04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | LFI 2023 | 5 547 569 271 |  |  | 6 745 126 619 |  |  |
 | + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
-| 02-05 – Formation des demandeurs d'emploi aux compétences clés | PLF 2024 | 149 243 862 |  |  | 119 977 195 |  |  |
+| › 02-05 – Formation des demandeurs d'emploi aux compétences clés | PLF 2024 | 149 243 862 |  |  | 119 977 195 |  |  |
 | 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | LFI 2023 | 3 638 634 752 |  |  | 3 642 039 252 |  |  |
 | + | PLF 2024 | 557 955 138 | -84,67 % |  | 542 578 277 | -85,10 % |  |
-| 03-01 – Activité partielle | LFI 2023 | 3 121 261 699 |  |  | 3 121 261 699 |  |  |
+| › 03-01 – Activité partielle | LFI 2023 | 3 121 261 699 |  |  | 3 121 261 699 |  |  |
 | + | PLF 2024 | 225 882 687 | -92,76 % |  | 225 882 687 | -92,76 % |  |
-| 03-02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | LFI 2023 | 517 373 053 |  |  | 520 777 553 |  |  |
+| › 03-02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | LFI 2023 | 517 373 053 |  |  | 520 777 553 |  |  |
 | + | PLF 2024 | 2 300 000 | -99,56 % |  | 2 300 000 | -99,56 % |  |
-| 03-03 – Anticipation des besoins en compétences | PLF 2024 | 50 355 029 |  |  | 50 305 590 |  |  |
-| 03-04 – Evaluation et certification des compétences | PLF 2024 | 6 000 000 |  |  | 19 090 000 |  |  |
-| 03-05 – Formation des salariés | PLF 2024 | 273 417 422 |  |  | 245 000 000 |  |  |
+| › 03-03 – Anticipation des besoins en compétences | PLF 2024 | 50 355 029 |  |  | 50 305 590 |  |  |
+| › 03-04 – Evaluation et certification des compétences | PLF 2024 | 6 000 000 |  |  | 19 090 000 |  |  |
+| › 03-05 – Formation des salariés | PLF 2024 | 273 417 422 |  |  | 245 000 000 |  |  |
 | 04 – Financement des structures de la formation professionnelle et de l'emploi | LFI 2023 | 1 584 360 000 |  | 800 000 000 | 1 302 649 223 |  | 400 000 000 |
 | + | PLF 2024 | 2 673 651 221 | \+68,75 % |  | 2 666 313 157 | \+104,68 % |  |
 | 05 – Actions pour favoriser la mise en activité professionnelles des demandeurs d'emploi | PLF 2024 | 4 191 073 990 |  |  | 3 995 319 453 |  |  |
@@ -1357,17 +1357,17 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 61 390 060 | 23 967 895 | 0 | 85 357 955 | 0 |
 | 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | LFI 2023 | 0 | 9 738 000 | 21 032 591 | 30 770 591 | 0 |
 | + | PLF 2024 | 2 182 199 | 0 | 2 462 676 417 | 2 464 858 616 | 50 000 000 |
-| 03.01 – Insertion dans l'emploi au moyen de contrats aidés | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 03.01 – Insertion dans l'emploi au moyen de contrats aidés | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 0 | 0 | 398 656 588 | 398 656 588 | 0 |
-| 03.02 – Insertion par l'activité économique | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 03.02 – Insertion par l'activité économique | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 0 | 0 | 1 500 607 975 | 1 500 607 975 | 0 |
-| 03.03 – Exonérations liées à l'insertion par l'activité économique | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 03.03 – Exonérations liées à l'insertion par l'activité économique | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 0 | 0 | 17 325 542 | 17 325 542 | 0 |
-| 03.04 – Inclusion dans l'emploi des personnes en situation de handicap | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 03.04 – Inclusion dans l'emploi des personnes en situation de handicap | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 0 | 0 | 470 385 924 | 470 385 924 | 50 000 000 |
-| 03.05 – Autres structures d'insertion dans l'emploi | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 03.05 – Autres structures d'insertion dans l'emploi | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 2 182 199 | 0 | 66 446 453 | 68 628 652 | 0 |
-| 03.06 – Exonérations liées aux structures agréées | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 03.06 – Exonérations liées aux structures agréées | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 0 | 0 | 9 253 935 | 9 253 935 | 0 |
 | 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes (CEJ) | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 68 986 679 | 2 112 605 | 1 013 271 171 | 1 084 370 455 | 0 |

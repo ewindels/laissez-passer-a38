@@ -1103,25 +1103,25 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 | + | Consommation 2019 | 708 229 949 |  |  |  |  | 708 229 949 |  |
 | 05 – Missions de police judiciaire et concours à la justice | Prévision LFI 2019 | 2 882 195 078 |  |  |  |  | 2 882 195 078 | 2 882 195 078 |
 | + | Consommation 2019 | 3 002 902 517 |  |  |  |  | 3 002 902 517 |  |
-| 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI 2019 | 134 470 169 |  |  |  |  | 134 470 169 | 134 470 169 |
+| › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI 2019 | 134 470 169 |  |  |  |  | 134 470 169 | 134 470 169 |
 | + | Consommation 2019 | 121 198 123 |  |  |  |  | 121 198 123 |  |
-| 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | Prévision LFI 2019 | 2 747 724 909 |  |  |  |  | 2 747 724 909 | 2 747 724 909 |
+| › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | Prévision LFI 2019 | 2 747 724 909 |  |  |  |  | 2 747 724 909 | 2 747 724 909 |
 | + | Consommation 2019 | 2 881 704 393 |  |  |  |  | 2 881 704 393 |  |
 | 06 – Commandement, ressources humaines et logistique | Prévision LFI 2019 | 965 229 797 | 1 025 523 437 | 285 323 250 | 33 223 082 | 6 855 670 | 2 316 155 236 | 2 316 155 236 |
 | + | Consommation 2019 | 946 325 640 | 1 013 385 233 | 267 238 098 | 41 075 319 | 8 140 236 | 2 276 164 526 |  |
-| 06.01 – Formation | Prévision LFI 2019 |  | 17 123 706 |  |  |  | 17 123 706 | 17 123 706 |
+| › 06.01 – Formation | Prévision LFI 2019 |  | 17 123 706 |  |  |  | 17 123 706 | 17 123 706 |
 | + | Consommation 2019 |  | 26 244 226 |  | 2 029 |  | 26 246 256 |  |
-| 06.02 – Action sociale | Prévision LFI 2019 |  | 24 627 486 |  |  |  | 24 627 486 | 24 627 486 |
+| › 06.02 – Action sociale | Prévision LFI 2019 |  | 24 627 486 |  |  |  | 24 627 486 | 24 627 486 |
 | + | Consommation 2019 |  | 25 441 830 |  | -670 |  | 25 441 160 |  |
-| 06.03 – Immobilier | Prévision LFI 2019 |  |  | 164 467 000 |  | 1 000 000 | 165 467 000 | 165 467 000 |
+| › 06.03 – Immobilier | Prévision LFI 2019 |  |  | 164 467 000 |  | 1 000 000 | 165 467 000 | 165 467 000 |
 | + | Consommation 2019 | 1 093 | 26 354 400 | 103 508 668 |  | 1 000 000 | 130 864 161 |  |
-| 06.04 – Système d'information et de communication : ACROPOL | Prévision LFI 2019 |  | 32 843 023 | 5 940 928 |  |  | 38 783 951 | 38 783 951 |
+| › 06.04 – Système d'information et de communication : ACROPOL | Prévision LFI 2019 |  | 32 843 023 | 5 940 928 |  |  | 38 783 951 | 38 783 951 |
 | + | Consommation 2019 |  | 42 652 993 | 3 963 955 |  |  | 46 616 947 |  |
-| 06.05 – Système d'information et de communication : hors ACROPOL | Prévision LFI 2019 |  | 42 716 173 | 43 057 262 |  |  | 85 773 435 | 85 773 435 |
+| › 06.05 – Système d'information et de communication : hors ACROPOL | Prévision LFI 2019 |  | 42 716 173 | 43 057 262 |  |  | 85 773 435 | 85 773 435 |
 | + | Consommation 2019 |  | 79 324 401 | 37 338 173 |  |  | 116 662 574 |  |
-| 06.07 – Soutien (autres dépenses) | Prévision LFI 2019 | 920 249 783 | 908 213 049 | 71 858 060 | 33 223 082 | 5 855 670 | 1 939 399 644 | 1 939 399 644 |
+| › 06.07 – Soutien (autres dépenses) | Prévision LFI 2019 | 920 249 783 | 908 213 049 | 71 858 060 | 33 223 082 | 5 855 670 | 1 939 399 644 | 1 939 399 644 |
 | + | Consommation 2019 | 144 055 441 | 813 367 384 | 122 427 302 | 41 073 959 | 7 140 236 | 1 128 064 322 |  |
-| 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2019 | 44 980 014 |  |  |  |  | 44 980 014 | 44 980 014 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2019 | 44 980 014 |  |  |  |  | 44 980 014 | 44 980 014 |
 | + | Consommation 2019 | 802 269 105 |  |  |  |  | 802 269 105 |  |
 | Total des AE prévues en LFI |  | 9 607 931 109 | 1 025 523 437 | 285 323 250 | 33 223 082 | 6 855 670 | 10 958 856 548 | 10 958 856 548 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+41 373 000 |  |  |  | \+41 373 000 |  |
@@ -1272,29 +1272,29 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 | › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet |  |  |  |  |  |  |  |  |  |
 | 03 – Sécurité routière | Prévision LFI 2018 | 453 589 427 |  |  |  |  |  | 453 589 427 | 453 589 427 |
 | + | Consommation 2018 | 416 660 688 |  |  |  |  |  |  | 416 660 688 |
-| 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI 2018 | 453 589 427 |  |  |  |  |  | 453 589 427 | 453 589 427 |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI 2018 | 453 589 427 |  |  |  |  |  | 453 589 427 | 453 589 427 |
 | + | Consommation 2018 | 416 660 688 |  |  |  |  |  |  | 416 660 688 |
-| 03.02 – Sécurité routière - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
+| › 03.02 – Sécurité routière - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2018 | 904 572 678 |  |  |  |  |  | 904 572 678 | 904 572 678 |
 | + | Consommation 2018 | 871 681 649 | 368 |  |  |  |  |  | 871 682 017 |
-| 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI 2018 | 904 572 678 |  |  |  |  |  | 904 572 678 | 904 572 678 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI 2018 | 904 572 678 |  |  |  |  |  | 904 572 678 | 904 572 678 |
 | + | Consommation 2018 | 871 681 649 | 368 |  |  |  |  |  | 871 682 017 |
-| 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
 | 05 – Missions de police judiciaire et concours à la justice | Prévision LFI 2018 | 2 782 755 285 |  |  |  |  |  | 2 782 755 285 | 2 782 755 285 |
 | + | Consommation 2018 | 2 863 392 330 |  |  |  |  |  |  | 2 863 392 330 |
-| 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI 2018 | 2 782 755 285 |  |  |  |  |  | 2 782 755 285 | 2 782 755 285 |
+| › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI 2018 | 2 782 755 285 |  |  |  |  |  | 2 782 755 285 | 2 782 755 285 |
 | + | Consommation 2018 | 2 863 392 330 |  |  |  |  |  |  | 2 863 392 330 |
-| 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
+| › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
 | 06 – Commandement, ressources humaines et logistique | Prévision LFI 2018 | 1 036 014 869 | 810 725 500 |  | 335 979 127 | 39 574 668 |  | 2 222 294 164 | 2 248 894 164 |
 | + | Consommation 2018 | 921 700 902 | 953 769 937 |  | 205 853 803 | 34 413 405 | 899 824 |  | 2 116 637 871 |
-| 06.01 – Formation | Prévision LFI 2018 | 1 036 014 869 | 810 725 500 |  | 335 979 127 | 39 574 668 |  | 2 222 294 164 | 2 248 894 164 |
+| › 06.01 – Formation | Prévision LFI 2018 | 1 036 014 869 | 810 725 500 |  | 335 979 127 | 39 574 668 |  | 2 222 294 164 | 2 248 894 164 |
 | + | Consommation 2018 | 921 700 902 | 953 769 937 |  | 205 853 803 | 34 413 405 | 899 824 |  | 2 116 637 871 |
-| 06.02 – Action sociale |  |  |  |  |  |  |  |  |  |
-| 06.03 – Immobilier |  |  |  |  |  |  |  |  |  |
-| 06.04 – Système d'information et de communication : ACROPOL |  |  |  |  |  |  |  |  |  |
-| 06.05 – Système d'information et de communication : hors ACROPOL |  |  |  |  |  |  |  |  |  |
-| 06.07 – Soutien (autres dépenses) |  |  |  |  |  |  |  |  |  |
-| 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
+| › 06.02 – Action sociale |  |  |  |  |  |  |  |  |  |
+| › 06.03 – Immobilier |  |  |  |  |  |  |  |  |  |
+| › 06.04 – Système d'information et de communication : ACROPOL |  |  |  |  |  |  |  |  |  |
+| › 06.05 – Système d'information et de communication : hors ACROPOL |  |  |  |  |  |  |  |  |  |
+| › 06.07 – Soutien (autres dépenses) |  |  |  |  |  |  |  |  |  |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 9 369 517 608 | 810 725 500 |  | 335 979 127 | 39 574 668 |  | 10 555 796 903 | 10 582 396 903 |
 | Total des CP consommés |  | 9 400 808 077 | 953 770 305 |  | 205 853 803 | 34 413 405 | 899 824 |  | 10 595 745 414 |
 <!-- /tableau -->
@@ -4914,7 +4914,7 @@ Par ailleurs, la gendarmerie nationale déploie désormais des militaires au sei
 | + | Consommation 2018 | 146 887 596 |  |  |  |  |  | 146 887 596 |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI 2018 | 133 208 728 |  |  |  |  | 133 208 728 | 133 208 728 |
 | + | Consommation 2018 | 146 887 596 |  |  |  |  |  | 146 887 596 |
-| 05.02 – Exercice des missions militaires - administration centrale et cabinet |  |  |  |  |  |  |  |  |
+| › 05.02 – Exercice des missions militaires - administration centrale et cabinet |  |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 7 278 277 809 | 1 419 898 865 | 177 000 000 | 5 485 923 |  | 8 880 662 597 | 9 011 741 149 |
 | Total des AE consommées |  | 7 348 691 204 | 1 376 465 952 | 176 493 896 | 14 586 013 | 480 |  | 8 916 237 545 |
 <!-- /tableau -->
@@ -4953,7 +4953,7 @@ Par ailleurs, la gendarmerie nationale déploie désormais des militaires au sei
 | + | Consommation 2018 | 146 887 596 |  |  |  |  |  | 146 887 596 |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI 2018 | 133 208 728 |  |  |  |  | 133 208 728 | 133 208 728 |
 | + | Consommation 2018 | 146 887 596 |  |  |  |  |  | 146 887 596 |
-| 05.02 – Exercice des missions militaires - administration centrale et cabinet |  |  |  |  |  |  |  |  |
+| › 05.02 – Exercice des missions militaires - administration centrale et cabinet |  |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 7 278 277 809 | 1 139 625 497 | 200 812 027 | 6 290 000 |  | 8 625 005 333 | 8 756 083 885 |
 | Total des CP consommés |  | 7 348 691 204 | 1 206 470 120 | 169 666 703 | 10 154 998 | 480 |  | 8 734 983 505 |
 <!-- /tableau -->

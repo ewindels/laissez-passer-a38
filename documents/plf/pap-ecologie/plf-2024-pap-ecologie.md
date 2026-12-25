@@ -737,12 +737,12 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | 345 – Service public de l'énergie | LFI 2023 | 21 000 000 000 |  |  | 21 000 000 000 |  |  |
 | + | PLF 2024 | 6 155 000 000 | -70,69 % |  | 5 500 000 000 | -73,81 % |  |
 | 10 – Soutien à l'injection de biométhane | PLF 2024 | 34 349 736 875 509 601 | \+2 448,81 % |  | 34 349 736 875 509 601 | \+2 448,81 % |  |
-| 10-01 – Soutien à l'injection de biométhane | PLF 2024 | 34 349 736 875 509 601 | \+2 448,81 % |  | 34 349 736 875 509 601 | \+2 448,81 % |  |
+| › 10-01 – Soutien à l'injection de biométhane | PLF 2024 | 34 349 736 875 509 601 | \+2 448,81 % |  | 34 349 736 875 509 601 | \+2 448,81 % |  |
 | 11 – Soutien dans les zones non interconnectées au réseau métropolitain | LFI 2023 | 2 478 057 855 |  |  | 2 478 057 855 |  |  |
 | + | PLF 2024 | 2 236 439 679 | -9,75 % |  | 2 236 439 679 | -9,75 % |  |
-| 11-01 – Soutien à la transition énergétique dans les ZNI | LFI 2023 | 748 150 974 |  |  | 748 150 974 |  |  |
+| › 11-01 – Soutien à la transition énergétique dans les ZNI | LFI 2023 | 748 150 974 |  |  | 748 150 974 |  |  |
 | + | PLF 2024 | 1 054 139 679 | \+40,90 % |  | 1 054 139 679 | \+40,90 % |  |
-| 11-02 – Mécanismes de solidarité avec les ZNI | LFI 2023 | 1 729 906 881 |  |  | 1 729 906 881 |  |  |
+| › 11-02 – Mécanismes de solidarité avec les ZNI | LFI 2023 | 1 729 906 881 |  |  | 1 729 906 881 |  |  |
 | + | PLF 2024 | 1 182 300 000 | -31,66 % |  | 1 182 300 000 | -31,66 % |  |
 | 12 – Soutien à la cogénération au gaz naturel et autres moyens thermiques | LFI 2023 | 376 749 591 |  |  | 376 749 591 |  |  |
 | + | PLF 2024 | 100 463 808 | -73,33 % |  | 100 463 808 | -73,33 % |  |

@@ -3948,7 +3948,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI |  | 440 088 059 | 440 088 059 |  | 399 169 371 | 399 169 371 |
 | + | Consommation |  | 208 399 919 | 208 399 919 |  | 380 377 343 | 380 377 343 |
-| 01.01 – Développement de l’emploi en TPE- |  |  | 268 438 389 | 268 438 389 |  | 199 892 150 | 199 892 150 |
+| › 01.01 – Développement de l’emploi en TPE- |  |  | 268 438 389 | 268 438 389 |  | 199 892 150 | 199 892 150 |
 | PME |  |  | 66 418 180 | 66 418 180 |  | 214 136 361 | 214 136 361 |
 | 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI |  | 171 649 670 | 171 649 670 |  | 199 277 221 | 199 277 221 |
 | + | Consommation |  | 141 981 739 | 141 981 739 |  | 166 240 981 | 166 240 981 |

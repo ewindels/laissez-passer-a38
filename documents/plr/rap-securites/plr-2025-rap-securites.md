@@ -1342,29 +1342,29 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 | + | Consommation 2025 | 1 203 464 470 |  |  |  |  | 1 203 464 470 |  |
 | 05 – Police judiciaire | Prévision LFI 2025 | 3 197 720 770 |  |  |  |  | 3 197 720 770 | 3 197 720 770 |
 | + | Consommation 2025 | 3 178 891 220 |  |  |  |  | 3 178 891 220 |  |
-| 05.01 – Police judiciaire - Administration centrale et cabinets | Prévision LFI 2025 | 146 455 610 |  |  |  |  | 146 455 610 | 146 455 610 |
+| › 05.01 – Police judiciaire - Administration centrale et cabinets | Prévision LFI 2025 | 146 455 610 |  |  |  |  | 146 455 610 | 146 455 610 |
 | + | Consommation 2025 | 138 348 644 |  |  |  |  | 138 348 644 |  |
-| 05.02 – Police judiciaire - Hors administration centrale et cabinets | Prévision LFI 2025 | 3 051 265 160 |  |  |  |  | 3 051 265 160 | 3 051 265 160 |
+| › 05.02 – Police judiciaire - Hors administration centrale et cabinets | Prévision LFI 2025 | 3 051 265 160 |  |  |  |  | 3 051 265 160 | 3 051 265 160 |
 | + | Consommation 2025 | 3 040 542 576 |  |  |  |  | 3 040 542 576 |  |
 | 06 – Commandement, ressources humaines et logistique | Prévision LFI 2025 | 957 222 459 | 1 537 094 775 | 538 031 033 | 34 778 601 |  | 3 067 126 868 | 3 119 255 199 |
 | + | Consommation 2025 | 1 021 147 797 | 1 493 135 719 | 242 491 259 | 98 979 130 | 8 800 754 | 2 864 554 660 |  |
-| 06.01 – Fonctionnement courant des services | Prévision LFI 2025 |  | 483 304 998 |  |  |  | 483 304 998 | 497 984 998 |
+| › 06.01 – Fonctionnement courant des services | Prévision LFI 2025 |  | 483 304 998 |  |  |  | 483 304 998 | 497 984 998 |
 | + | Consommation 2025 |  | 349 623 369 | 311 374 | 99 358 | 664 | 350 034 686 |  |
-| 06.02 – Action sociale | Prévision LFI 2025 |  | 35 849 580 |  |  |  | 35 849 580 | 36 349 580 |
+| › 06.02 – Action sociale | Prévision LFI 2025 |  | 35 849 580 |  |  |  | 35 849 580 | 36 349 580 |
 | + | Consommation 2025 |  | 57 122 277 |  | -3 180 | 90 | 57 119 187 |  |
-| 06.03 – Immobilier | Prévision LFI 2025 |  | 374 751 991 | 347 993 165 |  |  | 722 745 156 | 735 995 156 |
+| › 06.03 – Immobilier | Prévision LFI 2025 |  | 374 751 991 | 347 993 165 |  |  | 722 745 156 | 735 995 156 |
 | + | Consommation 2025 |  | 311 872 852 | 70 972 031 | 61 550 000 |  | 444 394 883 |  |
-| 06.05 – Système d'information et de communication | Prévision LFI 2025 |  | 310 415 229 | 122 512 868 |  |  | 432 928 097 | 432 928 097 |
+| › 06.05 – Système d'information et de communication | Prévision LFI 2025 |  | 310 415 229 | 122 512 868 |  |  | 432 928 097 | 432 928 097 |
 | + | Consommation 2025 |  | 284 109 872 | 38 776 739 | -15 |  | 322 886 596 |  |
-| 06.07 – Soutien (autres dépenses) | Prévision LFI 2025 | 759 268 855 |  |  |  |  | 759 268 855 | 759 268 855 |
+| › 06.07 – Soutien (autres dépenses) | Prévision LFI 2025 | 759 268 855 |  |  |  |  | 759 268 855 | 759 268 855 |
 | + | Consommation 2025 | 828 349 864 | 207 426 689 | 6 057 969 | 5 428 815 | 8 800 000 | 1 056 063 337 |  |
-| 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2025 | 197 953 604 |  |  |  |  | 197 953 604 | 197 953 604 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2025 | 197 953 604 |  |  |  |  | 197 953 604 | 197 953 604 |
 | + | Consommation 2025 | 192 797 934 | 318 |  |  |  | 192 798 252 |  |
-| 06.09 – Moyens mobiles | Prévision LFI 2025 |  | 140 597 327 | 65 000 000 |  |  | 205 597 327 | 208 097 327 |
+| › 06.09 – Moyens mobiles | Prévision LFI 2025 |  | 140 597 327 | 65 000 000 |  |  | 205 597 327 | 208 097 327 |
 | + | Consommation 2025 |  | 120 359 393 | 115 748 915 | 269 999 |  | 236 378 308 |  |
-| 06.10 – Équipements | Prévision LFI 2025 |  | 157 054 586 | 2 525 000 |  |  | 159 579 586 | 180 777 917 |
+| › 06.10 – Équipements | Prévision LFI 2025 |  | 157 054 586 | 2 525 000 |  |  | 159 579 586 | 180 777 917 |
 | + | Consommation 2025 |  | 131 705 164 | 8 324 230 |  |  | 140 029 473 |  |
-| 06.11 – Subventions et contributions aux opérateurs | Prévision LFI 2025 |  | 35 121 064 |  | 34 778 601 |  | 69 899 665 | 69 899 665 |
+| › 06.11 – Subventions et contributions aux opérateurs | Prévision LFI 2025 |  | 35 121 064 |  | 34 778 601 |  | 69 899 665 | 69 899 665 |
 | + | Consommation 2025 |  | 30 915 786 | 2 300 000 | 31 634 153 |  | 64 849 939 |  |
 | Total des AE prévues en LFI 11 718 796 031 1 537 094 775 538 031 033 34 778 601 0 |  |  |  |  |  |  | 13 828 700 440 | 13 880 828 771 |
 | Ouvertures / annulations +24 932 635 +95 084 400 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+120 017 035 |  |
@@ -1541,35 +1541,35 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 | + | Consommation 2024 | 406 501 266 |  |  |  |  |  | 406 501 266 |
 | 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2024 | 1 146 306 980 |  |  |  |  | 1 146 306 980 | 1 146 306 980 |
 | + | Consommation 2024 | 1 296 306 025 | 1 053 |  |  |  |  | 1 296 307 078 |
-| 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI 2024 | 59 149 441 |  |  |  |  | 59 149 441 | 59 149 441 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI 2024 | 59 149 441 |  |  |  |  | 59 149 441 | 59 149 441 |
 | + | Consommation 2024 | 56 518 943 | 1 053 |  |  |  |  | 56 519 995 |
-| 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Prévision LFI 2024 | 1 087 157 539 |  |  |  |  | 1 087 157 539 | 1 087 157 539 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Prévision LFI 2024 | 1 087 157 539 |  |  |  |  | 1 087 157 539 | 1 087 157 539 |
 | + | Consommation 2024 | 1 239 787 082 |  |  |  |  |  | 1 239 787 082 |
 | 05 – Police judiciaire | Prévision LFI 2024 | 3 446 764 685 |  |  |  |  | 3 446 764 685 | 3 446 764 685 |
 | + | Consommation 2024 | 3 070 376 127 |  |  |  |  |  | 3 070 376 127 |
-| 05.01 – Police judiciaire - Administration centrale et cabinets | Prévision LFI 2024 | 178 197 735 |  |  |  |  | 178 197 735 | 178 197 735 |
+| › 05.01 – Police judiciaire - Administration centrale et cabinets | Prévision LFI 2024 | 178 197 735 |  |  |  |  | 178 197 735 | 178 197 735 |
 | + | Consommation 2024 | 133 868 399 |  |  |  |  |  | 133 868 399 |
-| 05.02 – Police judiciaire - Hors administration centrale et cabinets | Prévision LFI 2024 | 3 268 566 950 |  |  |  |  | 3 268 566 950 | 3 268 566 950 |
+| › 05.02 – Police judiciaire - Hors administration centrale et cabinets | Prévision LFI 2024 | 3 268 566 950 |  |  |  |  | 3 268 566 950 | 3 268 566 950 |
 | + | Consommation 2024 | 2 936 507 728 |  |  |  |  |  | 2 936 507 728 |
 | 06 – Commandement, ressources humaines et logistique | Prévision LFI 2024 | 841 521 546 | 1 238 805 823 | 454 802 307 | 33 770 168 |  | 2 568 899 844 | 2 640 427 483 |
 | + | Consommation 2024 | 1 009 124 800 | 1 544 286 759 | 324 535 319 | 44 418 602 | 1 180 000 |  | 2 923 545 479 |
-| 06.01 – Fonctionnement courant des services | Prévision LFI 2024 |  | 29 663 737 |  |  |  | 29 663 737 | 29 663 737 |
+| › 06.01 – Fonctionnement courant des services | Prévision LFI 2024 |  | 29 663 737 |  |  |  | 29 663 737 | 29 663 737 |
 | + | Consommation 2024 |  | 29 866 981 |  | 5 160 |  |  | 29 872 141 |
-| 06.02 – Action sociale | Prévision LFI 2024 |  | 43 971 427 |  |  |  | 43 971 427 | 44 471 427 |
+| › 06.02 – Action sociale | Prévision LFI 2024 |  | 43 971 427 |  |  |  | 43 971 427 | 44 471 427 |
 | + | Consommation 2024 |  | 65 801 591 |  | 433 |  |  | 65 802 025 |
-| 06.03 – Immobilier | Prévision LFI 2024 |  |  | 215 767 520 |  |  | 215 767 520 | 215 767 520 |
+| › 06.03 – Immobilier | Prévision LFI 2024 |  |  | 215 767 520 |  |  | 215 767 520 | 215 767 520 |
 | + | Consommation 2024 |  | 42 213 950 | 183 808 818 |  |  |  | 226 022 768 |
-| 06.05 – Système d'information et de communication | Prévision LFI 2024 |  | 200 208 887 | 93 922 276 |  |  | 294 131 163 | 294 131 163 |
+| › 06.05 – Système d'information et de communication | Prévision LFI 2024 |  | 200 208 887 | 93 922 276 |  |  | 294 131 163 | 294 131 163 |
 | + | Consommation 2024 |  | 182 201 164 | 42 576 327 |  |  |  | 224 777 491 |
-| 06.07 – Soutien (autres dépenses) | Prévision LFI 2024 | 664 802 021 | 964 961 772 | 145 112 511 | 33 770 168 |  | 1 808 646 472 | 1 879 674 111 |
+| › 06.07 – Soutien (autres dépenses) | Prévision LFI 2024 | 664 802 021 | 964 961 772 | 145 112 511 | 33 770 168 |  | 1 808 646 472 | 1 879 674 111 |
 | + | Consommation 2024 | 817 996 563 | 1 224 175 445 | 98 113 603 | 44 413 009 | 1 180 000 |  | 2 185 878 619 |
-| 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2024 | 176 719 525 |  |  |  |  | 176 719 525 | 176 719 525 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2024 | 176 719 525 |  |  |  |  | 176 719 525 | 176 719 525 |
 | + | Consommation 2024 | 191 128 237 | 27 627 | 36 571 |  |  |  | 191 192 435 |
-| 06.09 – Moyens mobiles | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
+| › 06.09 – Moyens mobiles | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  |  | 0 |
-| 06.10 – Équipements | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
+| › 06.10 – Équipements | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  |  | 0 |
-| 06.11 – Subventions et contributions aux opérateurs | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
+| › 06.11 – Subventions et contributions aux opérateurs | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  |  | 0 |
 | Total des CP prévus en LFI 11 205 346 827 1 238 805 823 454 802 307 33 770 168 0 |  |  |  |  |  |  | 12 932 725 125 | 13 004 252 764 |
 | Total des CP consommés 11 528 797 143 1 544 309 064 324 535 319 44 418 602 1 180 000 |  |  |  |  |  |  |  | 13 443 240 127 |
@@ -2762,7 +2762,7 @@ ACTION 02 – Sécurité et paix publiques
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Sécurité et paix publiques | Prévision LFI y.c. FdC et AdP | 4 068 378 197 |  | 4 068 378 197 | 4 068 378 197 |  | 4 068 378 197 |
 | + | Réalisation | 4 130 342 018 |  | 4 130 342 018 | 4 130 342 018 |  | 4 130 342 018 |
-| 02.01 – Sécurité et paix publiques - |  | 186 331 721 |  | 186 331 721 | 186 331 721 |  | 186 331 721 |
+| › 02.01 – Sécurité et paix publiques - |  | 186 331 721 |  | 186 331 721 | 186 331 721 |  | 186 331 721 |
 | Administration centrale et cabinets |  | 179 756 400 |  | 179 756 400 | 179 756 400 |  | 179 756 400 |
 | 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 3 882 046 476 |  | 3 882 046 476 | 3 882 046 476 |  | 3 882 046 476 |
 | + | Réalisation | 3 950 585 618 |  | 3 950 585 618 | 3 950 585 618 |  | 3 950 585 618 |
@@ -2825,7 +2825,7 @@ ACTION 03 – Sécurité routière
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03 – Sécurité routière | Prévision LFI y.c. FdC et AdP | 437 401 058 |  | 437 401 058 | 437 401 058 |  | 437 401 058 |
 | + | Réalisation | 390 022 845 |  | 390 022 845 | 390 022 845 |  | 390 022 845 |
-| 03.01 – Sécurité routière - |  | 20 032 968 |  | 20 032 968 | 20 032 968 |  | 20 032 968 |
+| › 03.01 – Sécurité routière - |  | 20 032 968 |  | 20 032 968 | 20 032 968 |  | 20 032 968 |
 | Administration centrale et cabinet |  | 16 974 316 |  | 16 974 316 | 16 974 316 |  | 16 974 316 |
 | 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 417 368 090 |  | 417 368 090 | 417 368 090 |  | 417 368 090 |
 | + | Réalisation | 373 048 529 |  | 373 048 529 | 373 048 529 |  | 373 048 529 |

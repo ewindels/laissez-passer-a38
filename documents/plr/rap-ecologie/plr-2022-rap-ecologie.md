@@ -19244,11 +19244,11 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 | + | Consommation 2022 |  |  | 0 |  |
 | › 17 – Mesures exceptionnelles de protection des consommateurs | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 | 410 544 | 4 620 371 498 | 4 620 782 042 |  |
-| › 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI 2022 |  |  | 0 | 0 |
+| ›› 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 |  | 131 259 126 | 131 259 126 |  |
-| › 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI 2022 |  |  | 0 | 0 |
+| ›› 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 | 410 544 | 1 299 912 372 | 1 300 322 916 |  |
-| › 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI 2022 |  |  | 0 | 0 |
+| ›› 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 |  | 3 189 200 000 | 3 189 200 000 |  |
 | Total des AE prévues en LFI |  | 0 | 8 449 312 976 | 8 449 312 976 | 8 449 312 976 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
@@ -19299,9 +19299,9 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 | + | Consommation 2022 |  | 46 694 021 | 46 694 021 |  |
 | 14 – Dispositions sociales pour les consommateurs en situation de précarité énergétique | Prévision LFI 2022 |  | 30 904 431 | 30 904 431 | 30 904 431 |
 | + | Consommation 2022 |  | 105 677 373 | 105 677 373 |  |
-| 14.01 – Compensation des versements au fond de solidarité logement 24 134 069 19 075 146 |  |  |  | 24 134 069 19 075 146 | 24 134 069 |
-| 14.02 – Dispositif d'affichage déporté de la consommation d'énergie 200 000 |  |  |  | 200 000 0 | 200 000 |
-| 14.03 – Autres dispositifs de lutte contre la précarité énergétique 6 570 362 86 602 227 |  |  |  | 6 570 362 86 602 227 | 6 570 362 |
+| › 14.01 – Compensation des versements au fond de solidarité logement 24 134 069 19 075 146 |  |  |  | 24 134 069 19 075 146 | 24 134 069 |
+| › 14.02 – Dispositif d'affichage déporté de la consommation d'énergie 200 000 |  |  |  | 200 000 0 | 200 000 |
+| › 14.03 – Autres dispositifs de lutte contre la précarité énergétique 6 570 362 86 602 227 |  |  |  | 6 570 362 86 602 227 | 6 570 362 |
 | 15 – Frais divers 117 455 114 67 732 60 444 978 |  |  |  | 117 455 114 60 512 710 | 117 455 114 |
 | › 15.01 – Frais financiers et de gestion des contrats 117 039 218 60 096 814 |  |  |  | 117 039 218 60 096 814 | 117 039 218 |
 | › 15.02 – Frais d'intermédiation 415 896 67 732 348 164 |  |  |  | 415 896 415 896 | 415 896 |
@@ -19331,37 +19331,37 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
 | 09 – Soutien aux énergies renouvelables électriques en métropole 5 684 456 767 continentale 5 772 615 718 |  |  |  | 5 684 456 767 | 5 684 456 767 5 772 615 718 |
-| 09.01 – Eolien terrestre 1 763 436 198 1 851 595 149 |  |  |  | 1 763 436 198 | 1 763 436 198 1 851 595 149 |
-| 09.02 – Eolien en mer | Prévision LFI 2021 |  |  | 0 | 0 |
+| › 09.01 – Eolien terrestre 1 763 436 198 1 851 595 149 |  |  |  | 1 763 436 198 | 1 763 436 198 1 851 595 149 |
+| › 09.02 – Eolien en mer | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| 09.03 – Solaire photovoltaïque 2 901 341 881 2 901 341 881 |  |  |  | 2 901 341 881 | 2 901 341 881 2 901 341 881 |
-| 09.04 – Bio-énergies 712 560 630 712 560 630 |  |  |  | 712 560 630 | 712 560 630 712 560 630 |
-| 09.05 – Autres énergies 307 118 058 307 118 058 |  |  |  | 307 118 058 | 307 118 058 307 118 058 |
+| › 09.03 – Solaire photovoltaïque 2 901 341 881 2 901 341 881 |  |  |  | 2 901 341 881 | 2 901 341 881 2 901 341 881 |
+| › 09.04 – Bio-énergies 712 560 630 712 560 630 |  |  |  | 712 560 630 | 712 560 630 712 560 630 |
+| › 09.05 – Autres énergies 307 118 058 307 118 058 |  |  |  | 307 118 058 | 307 118 058 307 118 058 |
 | 10 – Soutien à l'injection de biométhane 543 798 600 496 021 461 |  |  |  | 543 798 600 | 543 798 600 496 021 461 |
-| 10.01 – Soutien à l'injection de biométhane 543 798 600 496 021 461 |  |  |  | 543 798 600 | 543 798 600 496 021 461 |
+| › 10.01 – Soutien à l'injection de biométhane 543 798 600 496 021 461 |  |  |  | 543 798 600 | 543 798 600 496 021 461 |
 | 11 – Soutien dans les zones non interconnectées au réseau métropolitain 2 136 740 633 2 137 874 038 |  |  |  | 2 136 740 633 | 2 136 740 633 2 137 874 038 |
-| 11.01 – Soutien à la transition énergétique dans les ZNI 678 562 304 628 219 606 |  |  |  | 678 562 304 | 678 562 304 628 219 606 |
-| 11.02 – Mécanismes de solidarité avec les ZNI 1 458 178 329 1 509 654 432 |  |  |  | 1 458 178 329 | 1 458 178 329 1 509 654 432 |
+| › 11.01 – Soutien à la transition énergétique dans les ZNI 678 562 304 628 219 606 |  |  |  | 678 562 304 | 678 562 304 628 219 606 |
+| › 11.02 – Mécanismes de solidarité avec les ZNI 1 458 178 329 1 509 654 432 |  |  |  | 1 458 178 329 | 1 458 178 329 1 509 654 432 |
 | 12 – Soutien à la cogénération au gaz naturel et autres moyens thermiques 677 625 077 677 625 077 |  |  |  | 677 625 077 | 677 625 077 677 625 077 |
-| 12.01 – Soutien à la cogénération au gaz naturel et autres moyens 677 625 077 thermiques 677 625 077 |  |  |  | 677 625 077 | 677 625 077 677 625 077 |
+| › 12.01 – Soutien à la cogénération au gaz naturel et autres moyens 677 625 077 thermiques 677 625 077 |  |  |  | 677 625 077 | 677 625 077 677 625 077 |
 | 13 – Soutien aux effacements de consommation 6 000 000 |  |  |  | 6 000 000 | 6 000 000 0 |
-| 13.01 – Soutien aux effacements 6 000 000 |  |  |  | 6 000 000 | 6 000 000 0 |
+| › 13.01 – Soutien aux effacements 6 000 000 |  |  |  | 6 000 000 | 6 000 000 0 |
 | 14 – Dispositions sociales pour les consommateurs en situation de précarité 28 335 124 énergétique 21 901 632 |  |  |  | 28 335 124 | 28 335 124 21 901 632 |
-| 14.01 – Compensation des versements au fond de solidarité logement 23 805 468 21 111 956 |  |  |  | 23 805 468 | 23 805 468 21 111 956 |
-| 14.02 – Dispositif d'affichage déporté de la consommation d'énergie 567 581 |  |  |  | 567 581 | 567 581 0 |
-| 14.03 – Autres dispositifs de lutte contre la précarité énergétique 3 962 075 789 676 |  |  |  | 3 962 075 | 3 962 075 789 676 |
+| › 14.01 – Compensation des versements au fond de solidarité logement 23 805 468 21 111 956 |  |  |  | 23 805 468 | 23 805 468 21 111 956 |
+| › 14.02 – Dispositif d'affichage déporté de la consommation d'énergie 567 581 |  |  |  | 567 581 | 567 581 0 |
+| › 14.03 – Autres dispositifs de lutte contre la précarité énergétique 3 962 075 789 676 |  |  |  | 3 962 075 | 3 962 075 789 676 |
 | 15 – Frais divers 72 419 229 154 712 43 182 792 |  |  |  | 72 419 229 | 72 419 229 43 337 504 |
-| 15.01 – Frais financiers et de gestion des contrats 71 683 257 42 601 532 |  |  |  | 71 683 257 | 71 683 257 42 601 532 |
-| 15.02 – Frais d'intermédiation 735 972 154 712 581 260 |  |  |  | 735 972 | 735 972 735 972 |
-| 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2021 |  |  | 0 | 0 |
+| › 15.01 – Frais financiers et de gestion des contrats 71 683 257 42 601 532 |  |  |  | 71 683 257 | 71 683 257 42 601 532 |
+| › 15.02 – Frais d'intermédiation 735 972 154 712 581 260 |  |  |  | 735 972 | 735 972 735 972 |
+| › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
 | 17 – Mesures exceptionnelles de protection des consommateurs | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI 2021 |  |  | 0 | 0 |
+| › 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI 2021 |  |  | 0 | 0 |
+| › 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI 2021 |  |  | 0 | 0 |
+| › 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
 | Total des AE prévues en LFI 0 9 149 375 430 |  |  |  | 9 149 375 430 | 9 149 375 430 |
 | Total des AE consommées 154 712 9 149 220 718 |  |  |  |  | 9 149 375 430 |
@@ -19379,13 +19379,13 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 | --- | --- | --- | --- | --- | --- |
 | 09 – Soutien aux énergies renouvelables électriques en métropole continentale | Prévision LFI 2021 |  | 5 684 456 767 | 5 684 456 767 | 5 684 456 767 |
 | + | Consommation 2021 |  | 5 772 615 718 |  | 5 772 615 718 |
-| 09.01 – Eolien terrestre | Prévision LFI 2021 |  | 1 763 436 198 | 1 763 436 198 | 1 763 436 198 |
+| › 09.01 – Eolien terrestre | Prévision LFI 2021 |  | 1 763 436 198 | 1 763 436 198 | 1 763 436 198 |
 | + | Consommation 2021 |  | 1 851 595 149 |  | 1 851 595 149 |
-| 09.02 – Eolien en mer | Prévision LFI 2021 |  |  | 0 | 0 |
+| › 09.02 – Eolien en mer | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| 09.03 – Solaire photovoltaïque 2 901 341 881 2 901 341 881 |  |  |  | 2 901 341 881 | 2 901 341 881 2 901 341 881 |
-| 09.04 – Bio-énergies 712 560 630 712 560 630 |  |  |  | 712 560 630 | 712 560 630 712 560 630 |
-| 09.05 – Autres énergies 307 118 058 307 118 058 |  |  |  | 307 118 058 | 307 118 058 307 118 058 |
+| › 09.03 – Solaire photovoltaïque 2 901 341 881 2 901 341 881 |  |  |  | 2 901 341 881 | 2 901 341 881 2 901 341 881 |
+| › 09.04 – Bio-énergies 712 560 630 712 560 630 |  |  |  | 712 560 630 | 712 560 630 712 560 630 |
+| › 09.05 – Autres énergies 307 118 058 307 118 058 |  |  |  | 307 118 058 | 307 118 058 307 118 058 |
 | 10 – Soutien à l'injection de biométhane 543 798 600 496 021 461 |  |  |  | 543 798 600 | 543 798 600 496 021 461 |
 | › 10.01 – Soutien à l'injection de biométhane 543 798 600 496 021 461 |  |  |  | 543 798 600 | 543 798 600 496 021 461 |
 | 11 – Soutien dans les zones non interconnectées au réseau métropolitain 2 136 740 633 2 137 874 038 |  |  |  | 2 136 740 633 | 2 136 740 633 2 137 874 038 |
@@ -19537,11 +19537,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  |  | 0 |  |  | 0 |
 | › 17 – Mesures exceptionnelles de protection des consommateurs | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | 4 620 782 042 | 4 620 782 042 |  | 4 620 653 093 | 4 620 653 093 |
-| › 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI |  |  | 0 |  |  | 0 |
+| ›› 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | 131 259 126 | 131 259 126 |  | 131 259 126 | 131 259 126 |
-| › 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI |  |  | 0 |  |  | 0 |
+| ›› 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | 1 300 322 916 | 1 300 322 916 |  | 1 300 193 967 | 1 300 193 967 |
-| › 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI |  |  | 0 |  |  | 0 |
+| ›› 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | 3 189 200 000 | 3 189 200 000 |  | 3 189 200 000 | 3 189 200 000 |
 | Total des crédits prévus en LFI * |  | 0 | 8 449 312 976 | 8 449 312 976 | 0 | 8 449 312 976 | 8 449 312 976 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+3 690 000 000 | \+3 690 000 000 |  | \+3 690 000 000 | \+3 690 000 000 |

@@ -1758,11 +1758,11 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (2)
 | 13 – Ordre de la Légion d'honneur | 0 | 31 500 000 | 31 500 000 | 0 | 31 500 000 | 31 500 000 |
 | 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | 2 431 086 | 14 172 053 | 16 603 139 | 2 431 086 | 14 172 053 | 16 603 139 |
 | 16 – Coordination de la politique numérique | 26 095 166 | 59 840 497 | 85 935 663 | 26 095 166 | 60 391 339 | 86 486 505 |
-| 16.01 – Produits interministériels | 0 | 0 | 0 | 0 | 0 | 0 |
-| 16.02 – Innovation | 0 | 0 | 0 | 0 | 0 | 0 |
-| 16.03 – Valorisation des données | 0 | 0 | 0 | 0 | 0 | 0 |
-| 16.04 – Fonds | 0 | 0 | 0 | 0 | 0 | 0 |
-| 16.05 – Appui ministères et actions diverses | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 16.01 – Produits interministériels | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 16.02 – Innovation | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 16.03 – Valorisation des données | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 16.04 – Fonds | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 16.05 – Appui ministères et actions diverses | 0 | 0 | 0 | 0 | 0 | 0 |
 | 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | 3 372 822 | 46 630 000 | 50 002 822 | 3 372 822 | 46 630 000 | 50 002 822 |
 | Total | 300 025 769 | 609 223 482 | 909 249 251 | 300 025 769 | 624 303 759 | 924 329 528 |
 <!-- /tableau -->
@@ -4984,11 +4984,11 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 5 074 748 | 1 213 557 | 0 | 0 | 6 288 305 | 0 |
 | 06 – Autres autorités indépendantes | LFI 2024 | 3 517 878 | 1 446 887 | 0 | 70 000 | 5 034 765 | 0 |
 | + | PLF 2025 | 3 633 739 | 1 353 651 | 0 | 70 000 | 5 057 390 | 0 |
-| 06.01 – Commission d'accès aux documents administratifs | LFI 2024 | 1 641 765 | 253 585 | 0 | 0 | 1 895 350 | 0 |
+| › 06.01 – Commission d'accès aux documents administratifs | LFI 2024 | 1 641 765 | 253 585 | 0 | 0 | 1 895 350 | 0 |
 | + | PLF 2025 | 1 801 313 | 253 585 | 0 | 0 | 2 054 898 | 0 |
-| 06.02 – Comité consultatif national d'éthique | LFI 2024 | 751 705 | 823 128 | 0 | 0 | 1 574 833 | 0 |
+| › 06.02 – Comité consultatif national d'éthique | LFI 2024 | 751 705 | 823 128 | 0 | 0 | 1 574 833 | 0 |
 | + | PLF 2025 | 776 974 | 762 379 | 0 | 0 | 1 539 353 | 0 |
-| 06.03 – Commission nationale consultative des droits de l'homme | LFI 2024 | 1 124 408 | 370 174 | 0 | 70 000 | 1 564 582 | 0 |
+| › 06.03 – Commission nationale consultative des droits de l'homme | LFI 2024 | 1 124 408 | 370 174 | 0 | 70 000 | 1 564 582 | 0 |
 | + | PLF 2025 | 1 055 452 | 337 687 | 0 | 70 000 | 1 463 139 | 0 |
 | 09 – Défenseur des droits | LFI 2024 | 20 772 177 | 9 335 222 | 0 | 0 | 30 107 399 | 0 |
 | + | PLF 2025 | 22 113 231 | 9 344 148 | 0 | 0 | 31 457 379 | 0 |
@@ -5188,9 +5188,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | 03 – Autorité de régulation de la communication audiovisuelle et numérique | 0,00 |
 | 05 – Contrôleur général des lieux de privation de liberté | 38,00 |
 | 06 – Autres autorités indépendantes | 40,00 |
-| 06.01 – Commission d'accès aux documents administratifs | 21,00 |
-| 06.02 – Comité consultatif national d'éthique | 10,00 |
-| 06.03 – Commission nationale consultative des droits de l'homme | 9,00 |
+| › 06.01 – Commission d'accès aux documents administratifs | 21,00 |
+| › 06.02 – Comité consultatif national d'éthique | 10,00 |
+| › 06.03 – Commission nationale consultative des droits de l'homme | 9,00 |
 | 09 – Défenseur des droits | 263,00 |
 | 10 – Haute autorité pour la transparence de la vie publique | 78,00 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | 29,00 |

@@ -11955,10 +11955,10 @@ Dans le cadre de sa mission d’appui aux autorités et aux services de l’Éta
 | › 14.06 – Hélicoptères | 0 | 0 | 0 | 0 | 0 |
 | › 15 – Charges nucléaires de long terme des installations du CEA | 740 000 000 | 0 | 0 | 740 000 000 | 0 |
 | › 16 – Recherche dans le domaine de l'énergie nucléaire | 459 883 705 | 0 | 0 | 459 883 705 | 0 |
-| › 16.01 – Soutien aux activités nucléaires du CEA | 459 883 705 | 0 | 0 | 459 883 705 | 0 |
+| ›› 16.01 – Soutien aux activités nucléaires du CEA | 459 883 705 | 0 | 0 | 459 883 705 | 0 |
 | › 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 174 289 936 | 0 | 0 | 174 289 936 | 0 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 51 000 000 | 0 | 0 | 51 000 000 | 0 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 123 289 936 | 0 | 0 | 123 289 936 | 0 |
+| ›› 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 51 000 000 | 0 | 0 | 51 000 000 | 0 |
+| ›› 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 123 289 936 | 0 | 0 | 123 289 936 | 0 |
 | Total | 1 640 297 323 | 98 812 209 | 27 820 513 | 1 766 930 045 | 0 |
 <!-- /tableau -->
 
@@ -12102,10 +12102,10 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | › 14-06 – Hélicoptères | 0 | 0 | 0 | 0 | 0 | 0 |
 | 15 – Charges nucléaires de long terme des installations du CEA | 0 | 740 000 000 | 740 000 000 | 0 | 740 000 000 | 740 000 000 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | 0 | 459 883 705 | 459 883 705 | 0 | 459 883 705 | 459 883 705 |
-| 16-01 – Soutien aux activités nucléaires du CEA | 0 | 459 883 705 | 459 883 705 | 0 | 459 883 705 | 459 883 705 |
+| › 16-01 – Soutien aux activités nucléaires du CEA | 0 | 459 883 705 | 459 883 705 | 0 | 459 883 705 | 459 883 705 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 0 | 174 289 936 | 174 289 936 | 0 | 174 289 936 | 174 289 936 |
-| 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 0 | 51 000 000 | 51 000 000 | 0 | 51 000 000 | 51 000 000 |
-| 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 0 | 123 289 936 | 123 289 936 | 0 | 123 289 936 | 123 289 936 |
+| › 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 0 | 51 000 000 | 51 000 000 | 0 | 51 000 000 | 51 000 000 |
+| › 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 0 | 123 289 936 | 123 289 936 | 0 | 123 289 936 | 123 289 936 |
 | Total | 0 | 1 791 520 726 | 1 791 520 726 | 0 | 1 766 930 045 | 1 766 930 045 |
 <!-- /tableau -->
 

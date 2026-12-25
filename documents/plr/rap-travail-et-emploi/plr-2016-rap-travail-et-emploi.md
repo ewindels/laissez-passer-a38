@@ -3665,7 +3665,7 @@ Le taux de pérennité, certes en baisse, demeure supérieur au taux de pérenni
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI 2016 | 9 193 000 | 811 358 649 |  | 820 551 649 | 820 551 649 |
 | + | Consommation 2016 | 4 088 498 | 3 332 861 970 | -20 000 000 | 3 316 950 468 |  |
-| 01.01 – Développement de l’emploi en TPE- |  | 9 000 000 | 114 365 204 |  | 123 365 204 | 123 365 204 |
+| › 01.01 – Développement de l’emploi en TPE- |  | 9 000 000 | 114 365 204 |  | 123 365 204 | 123 365 204 |
 | PME(libellé modifié) |  | 3 351 114 | 3 041 582 123 | -20 000 000 | 3 024 933 237 |  |
 | 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2016 | 193 000 | 696 993 445 |  | 697 186 445 | 697 186 445 |
 | + | Consommation 2016 | 737 384 | 291 279 847 |  | 292 017 231 |  |
@@ -3701,7 +3701,7 @@ Le taux de pérennité, certes en baisse, demeure supérieur au taux de pérenni
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI 2016 | 9 193 000 | 753 636 377 |  | 762 829 377 | 762 829 377 |
 | + | Consommation 2016 | 5 893 848 | 871 467 458 | -20 000 000 | 857 361 306 |  |
-| 01.01 – Développement de l’emploi en TPE- |  | 9 000 000 | 132 302 756 |  | 141 302 756 | 141 302 756 |
+| › 01.01 – Développement de l’emploi en TPE- |  | 9 000 000 | 132 302 756 |  | 141 302 756 | 141 302 756 |
 | PME(libellé modifié) |  | 5 200 841 | 582 151 823 | -20 000 000 | 567 352 664 |  |
 | 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2016 | 193 000 | 621 333 621 |  | 621 526 621 | 621 526 621 |
 | + | Consommation 2016 | 693 007 | 289 315 635 |  | 290 008 642 |  |
@@ -3993,7 +3993,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI |  | 820 551 649 | 820 551 649 |  | 762 829 377 | 762 829 377 |
 | + | Consommation |  | 3 316 950 468 | 3 316 950 468 |  | 857 361 306 | 857 361 306 |
-| 01.01 – Développement de l’emploi en |  |  | 123 365 204 | 123 365 204 |  | 141 302 756 | 141 302 756 |
+| › 01.01 – Développement de l’emploi en |  |  | 123 365 204 | 123 365 204 |  | 141 302 756 | 141 302 756 |
 | TPE-PME(libellé modifié) |  |  | 3 024 933 237 | 3 024 933 237 |  | 567 352 664 | 567 352 664 |
 | 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI |  | 697 186 445 | 697 186 445 |  | 621 526 621 | 621 526 621 |
 | + | Consommation |  | 292 017 231 | 292 017 231 |  | 290 008 642 | 290 008 642 |

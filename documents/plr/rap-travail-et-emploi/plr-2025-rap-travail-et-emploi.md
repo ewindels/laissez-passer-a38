@@ -1315,29 +1315,29 @@ Dans le cas des entreprises adaptées de travail temporaire, les résultats de s
 | + | 541 |  | 1 680 351 326 |  |  |  | 1 680 351 866 |
 | 02 – Structures de mise en oeuvre de la politique de l'emploi | 1 411 836 908 | 23 967 895 | 821 434 605 |  |  | 2 257 239 408 | 2 257 239 408 |
 | + | 1 378 132 531 | 22 649 660 | 711 349 813 |  |  |  | 2 112 132 004 |
-| 02.01 – Financement du service public de l'emploi | 1 350 446 848 |  | 821 434 605 |  |  | 2 171 881 453 | 2 171 881 453 |
+| › 02.01 – Financement du service public de l'emploi | 1 350 446 848 |  | 821 434 605 |  |  | 2 171 881 453 | 2 171 881 453 |
 | + | 1 318 509 105 |  | 689 419 106 |  |  |  | 2 007 928 210 |
-| 02.02 – Financement des organismes supports de la politique de l'emploi | 61 390 060 | 23 967 895 |  |  |  | 85 357 955 | 85 357 955 |
+| › 02.02 – Financement des organismes supports de la politique de l'emploi | 61 390 060 | 23 967 895 |  |  |  | 85 357 955 | 85 357 955 |
 | + | 59 623 427 | 22 649 660 | 21 930 707 |  |  |  | 104 203 794 |
 | 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | 2 182 199 |  | 2 473 676 417 |  | 2 475 858 616 |  | 2 525 858 616 |
 | + | 1 236 022 |  | 2 276 403 548 |  |  |  | 2 277 639 569 |
-| 03.01 – Insertion dans l'emploi au moyen de contrats aidés |  |  | 398 656 588 |  | 398 656 588 |  | 398 656 588 |
+| › 03.01 – Insertion dans l'emploi au moyen de contrats aidés |  |  | 398 656 588 |  | 398 656 588 |  | 398 656 588 |
 | + |  |  | 312 942 222 |  |  |  | 312 942 222 |
-| 03.02 – Insertion par l'activité économique |  |  | 1 500 607 975 |  | 1 500 607 975 |  | 1 500 607 975 |
+| › 03.02 – Insertion par l'activité économique |  |  | 1 500 607 975 |  | 1 500 607 975 |  | 1 500 607 975 |
 | + |  |  | 1 369 689 141 |  |  |  | 1 369 689 141 |
-| 03.03 – Exonérations liées à l'insertion par l'activité économique |  |  | 17 325 542 |  | 17 325 542 |  | 17 325 542 |
+| › 03.03 – Exonérations liées à l'insertion par l'activité économique |  |  | 17 325 542 |  | 17 325 542 |  | 17 325 542 |
 | + |  |  | 15 031 359 |  |  |  | 15 031 359 |
-| 03.04 – Inclusion dans l'emploi des personnes en situation de handicap |  |  | 470 385 924 |  | 470 385 924 |  | 520 385 924 |
+| › 03.04 – Inclusion dans l'emploi des personnes en situation de handicap |  |  | 470 385 924 |  | 470 385 924 |  | 520 385 924 |
 | + | 1 236 022 |  | 504 570 339 |  |  |  | 505 806 361 |
-| 03.05 – Autres structures d'insertion dans l'emploi | 2 182 199 |  | 77 446 453 |  | 79 628 652 |  | 79 628 652 |
+| › 03.05 – Autres structures d'insertion dans l'emploi | 2 182 199 |  | 77 446 453 |  | 79 628 652 |  | 79 628 652 |
 | + |  |  | 64 188 147 |  |  |  | 64 188 147 |
-| 03.06 – Exonérations liées aux structures agréées |  |  | 9 253 935 |  | 9 253 935 |  | 9 253 935 |
+| › 03.06 – Exonérations liées aux structures agréées |  |  | 9 253 935 |  | 9 253 935 |  | 9 253 935 |
 | + |  |  | 9 982 339 |  |  |  | 9 982 339 |
 | 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes (CEJ) | 68 986 679 | 2 112 605 | 1 013 271 171 |  | 1 084 370 455 |  | 1 084 370 455 |
 | + | 66 992 285 | 1 996 412 | 901 982 266 | 8 265 633 |  |  | 979 236 597 |
-| 04.01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi |  |  | 964 014 286 |  | 964 014 286 |  | 964 014 286 |
+| › 04.01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi |  |  | 964 014 286 |  | 964 014 286 |  | 964 014 286 |
 | + |  |  | 859 107 215 |  |  |  | 859 107 215 |
-| 04.02 – Structures d'accompagnement des jeunes vers l'emploi | 68 986 679 | 2 112 605 | 49 256 885 |  | 120 356 169 |  | 120 356 169 |
+| › 04.02 – Structures d'accompagnement des jeunes vers l'emploi | 68 986 679 | 2 112 605 | 49 256 885 |  | 120 356 169 |  | 120 356 169 |
 | + | 66 992 285 | 1 996 412 | 42 875 051 | 8 265 633 |  |  | 120 129 381 |
 | Total des CP prévus en LFI 1 483 005 786 26 080 500 6 034 089 031 0 |  |  |  |  | 7 543 175 317 |  | 7 593 175 317 |
 | Total des CP consommés 1 446 361 379 24 646 072 5 570 086 952 8 265 633 |  |  |  |  |  |  | 7 049 360 036 |
@@ -4175,33 +4175,33 @@ Sur la période, plus de 145 000 demandes d’aides à l’embauche de salariés
 | + | Consommation 2025 | 30 967 071 |  | 39 106 390 |  | 70 073 461 |  |
 | 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI 2025 |  |  | 351 805 310 |  | 351 805 310 | 351 805 310 |
 | + | Consommation 2025 | 7 172 936 | -11 651 | 288 116 157 |  | 295 277 442 |  |
-| 03.01 – Activité partielle | Prévision LFI 2025 |  |  | 154 900 000 |  | 154 900 000 | 154 900 000 |
+| › 03.01 – Activité partielle | Prévision LFI 2025 |  |  | 154 900 000 |  | 154 900 000 | 154 900 000 |
 | + | Consommation 2025 |  |  | 121 925 992 |  | 121 925 992 |  |
-| 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | Prévision LFI 2025 |  |  | 2 300 000 |  | 2 300 000 | 2 300 000 |
+| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | Prévision LFI 2025 |  |  | 2 300 000 |  | 2 300 000 | 2 300 000 |
 | + | Consommation 2025 | 135 824 |  | 4 729 930 |  | 4 865 754 |  |
-| 03.03 – Anticipation des besoins en compétences | Prévision LFI 2025 |  |  | 43 085 049 |  | 43 085 049 | 43 085 049 |
+| › 03.03 – Anticipation des besoins en compétences | Prévision LFI 2025 |  |  | 43 085 049 |  | 43 085 049 | 43 085 049 |
 | + | Consommation 2025 | 919 376 | -11 651 | 33 653 291 |  | 34 561 016 |  |
-| 03.04 – Evaluation et certification des compétences | Prévision LFI 2025 |  |  | 42 398 059 |  | 42 398 059 | 42 398 059 |
+| › 03.04 – Evaluation et certification des compétences | Prévision LFI 2025 |  |  | 42 398 059 |  | 42 398 059 | 42 398 059 |
 | + | Consommation 2025 | 735 321 |  | 42 047 610 |  | 42 782 932 |  |
-| 03.05 – Formation des salariés | Prévision LFI 2025 |  |  | 109 122 202 |  | 109 122 202 | 109 122 202 |
+| › 03.05 – Formation des salariés | Prévision LFI 2025 |  |  | 109 122 202 |  | 109 122 202 | 109 122 202 |
 | + | Consommation 2025 | 5 382 415 |  | 85 759 334 |  | 91 141 749 |  |
 | 04 – Financement des structures de la formation professionnelle et de l'emploi | Prévision LFI 2025 | 857 615 347 |  | 55 423 050 |  | 913 038 397 | 913 038 397 |
 | + | Consommation 2025 | 861 343 355 | 2 247 000 | 120 806 067 |  | 984 396 422 |  |
 | 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs d'emploi | Prévision LFI 2025 |  |  | 3 912 370 982 |  | 3 912 370 982 | 3 912 370 982 |
 | + | Consommation 2025 | 660 548 |  | 4 069 829 310 |  | 4 070 489 858 |  |
-| 05.01 – Actions pour lever les freins périphériques à l'emploi | Prévision LFI 2025 |  |  |  |  | 0 | 0 |
+| › 05.01 – Actions pour lever les freins périphériques à l'emploi | Prévision LFI 2025 |  |  |  |  | 0 | 0 |
 | + | Consommation 2025 |  |  | 20 569 609 |  | 20 569 609 |  |
-| 05.02 – Exonérations TEPA | Prévision LFI 2025 |  |  | 860 241 126 |  | 860 241 126 | 860 241 126 |
+| › 05.02 – Exonérations TEPA | Prévision LFI 2025 |  |  | 860 241 126 |  | 860 241 126 | 860 241 126 |
 | + | Consommation 2025 |  |  | 864 837 942 |  | 864 837 942 |  |
-| 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de zones géographiques en difficulté | Prévision LFI 2025 |  |  | 88 802 252 |  | 88 802 252 | 88 802 252 |
+| › 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de zones géographiques en difficulté | Prévision LFI 2025 |  |  | 88 802 252 |  | 88 802 252 | 88 802 252 |
 | + | Consommation 2025 |  |  | 84 894 903 |  | 84 894 903 |  |
-| 05.04 – Emplois francs | Prévision LFI 2025 |  |  | 91 434 615 |  | 91 434 615 | 91 434 615 |
+| › 05.04 – Emplois francs | Prévision LFI 2025 |  |  | 91 434 615 |  | 91 434 615 | 91 434 615 |
 | + | Consommation 2025 |  |  | 84 523 247 |  | 84 523 247 |  |
-| 05.05 – Mesures d'accompagnement à la création d'entreprises | Prévision LFI 2025 |  |  | 19 500 000 |  | 19 500 000 | 19 500 000 |
+| › 05.05 – Mesures d'accompagnement à la création d'entreprises | Prévision LFI 2025 |  |  | 19 500 000 |  | 19 500 000 | 19 500 000 |
 | + | Consommation 2025 | 660 548 |  | 19 759 501 |  | 20 420 049 |  |
-| 05.06 – Exonérations de soutien à la création d'entreprise | Prévision LFI 2025 |  |  | 386 822 242 |  | 386 822 242 | 386 822 242 |
+| › 05.06 – Exonérations de soutien à la création d'entreprise | Prévision LFI 2025 |  |  | 386 822 242 |  | 386 822 242 | 386 822 242 |
 | + | Consommation 2025 |  |  | 466 916 381 |  | 466 916 381 |  |
-| 05.07 – Mesures pour favoriser le recrutement par des particuliers employeurs | Prévision LFI 2025 |  |  | 2 465 570 747 |  | 2 465 570 747 | 2 465 570 747 |
+| › 05.07 – Mesures pour favoriser le recrutement par des particuliers employeurs | Prévision LFI 2025 |  |  | 2 465 570 747 |  | 2 465 570 747 | 2 465 570 747 |
 | + | Consommation 2025 |  |  | 2 528 327 727 |  | 2 528 327 727 |  |
 | Total des CP prévus en LFI 975 045 896 0 9 880 161 943 0 |  |  |  |  |  | 10 855 207 839 | 10 855 207 839 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+565 680 187 (hors titre 2) |  |  | \+565 680 187 |  |
@@ -4288,18 +4288,18 @@ Sur la période, plus de 145 000 demandes d’aides à l’embauche de salariés
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Développement des compétences par l'alternance | 373 951 |  | 5 561 172 974 |  |  | 5 561 546 925 | 5 561 546 925 |
 | + | 2 749 785 |  | 5 681 976 978 |  |  |  | 5 684 726 762 |
-| 01.01 – Dispositifs de soutien au déploiement de l'apprentissage | 373 951 |  | 72 074 166 |  |  | 72 448 117 | 72 448 117 |
+| › 01.01 – Dispositifs de soutien au déploiement de l'apprentissage | 373 951 |  | 72 074 166 |  |  | 72 448 117 | 72 448 117 |
 | + | 2 749 785 |  | 3 246 663 |  |  |  | 5 996 448 |
-| 01.02 – Aides aux employeurs d'apprentis |  |  | 3 519 118 760 |  | 3 519 118 760 |  | 3 519 118 760 |
+| › 01.02 – Aides aux employeurs d'apprentis |  |  | 3 519 118 760 |  | 3 519 118 760 |  | 3 519 118 760 |
 | + |  |  | 3 973 377 288 |  |  |  | 3 973 377 288 |
-| 01.03 – Exonérations liées à l'apprentissage |  |  | 1 696 854 099 |  | 1 696 854 099 |  | 1 696 854 099 |
+| › 01.03 – Exonérations liées à l'apprentissage |  |  | 1 696 854 099 |  | 1 696 854 099 |  | 1 696 854 099 |
 | + |  |  | 1 546 653 333 |  |  |  | 1 546 653 333 |
-| 01.04 – Financement des contrats de professionnalisation dans le cadre |  |  | 273 125 949 |  | 273 125 949 |  | 273 125 949 |
+| › 01.04 – Financement des contrats de professionnalisation dans le cadre |  |  | 273 125 949 |  | 273 125 949 |  | 273 125 949 |
 | + |  |  | 158 699 693 |  |  |  | 158 699 693 |
 | d'une formation continue |  |  |  |  |  |  |  |
 | 02 – Formation professionnelle des demandeurs d'emploi | 113 243 862 |  | 1 429 730 690 |  | 1 542 974 552 |  | 2 422 974 552 |
 | + | 417 518 961 | 1 999 228 | 1 509 438 651 | 2 795 000 |  |  | 1 931 751 839 |
-| 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le | 110 000 000 |  | 1 285 000 549 |  | 1 395 000 549 |  | 2 275 000 549 |
+| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le | 110 000 000 |  | 1 285 000 549 |  | 1 395 000 549 |  | 2 275 000 549 |
 | + | 345 710 778 | 1 999 228 | 1 465 364 016 | 2 795 000 |  |  | 1 815 869 022 |
 | marché du travail |  |  |  |  |  |  |  |
 | 02.03 – Formation des demandeurs d'emploi aux compétences numériques |  |  | 27 996 808 |  | 27 996 808 |  | 27 996 808 |

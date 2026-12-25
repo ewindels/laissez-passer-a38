@@ -971,19 +971,19 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 | + | PLF 2027 | 1 490 796 157 | \+1,14 % |  | 1 535 011 256 | \+3,58 % |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2026 | 49 725 957 |  |  | 57 796 007 |  |  |
 | + | PLF 2027 |  | -100,00 % |  | 44 215 099 | -23,50 % |  |
-| 14-01 – Recherches en amont | LFI 2026 | 49 725 957 |  |  | 57 796 007 |  |  |
+| › 14-01 – Recherches en amont | LFI 2026 | 49 725 957 |  |  | 57 796 007 |  |  |
 | + | PLF 2027 |  | -100,00 % |  | 44 215 099 | -23,50 % |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | LFI 2026 | 780 000 000 |  |  | 780 000 000 |  |  |
 | + | PLF 2027 | 830 000 000 | \+6,41 % |  | 830 000 000 | \+6,41 % |  |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | LFI 2026 | 462 932 428 |  |  | 462 932 428 |  |  |
 | + | PLF 2027 | 481 002 428 | \+3,90 % |  | 481 002 428 | \+3,90 % |  |
-| 16-01 – Soutien aux activités nucléaires du CEA | LFI 2026 | 462 932 428 |  |  | 462 932 428 |  |  |
+| › 16-01 – Soutien aux activités nucléaires du CEA | LFI 2026 | 462 932 428 |  |  | 462 932 428 |  |  |
 | + | PLF 2027 | 481 002 428 | \+3,90 % |  | 481 002 428 | \+3,90 % |  |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2026 | 181 293 729 |  |  | 181 293 729 |  |  |
 | + | PLF 2027 | 179 793 729 | -0,83 % |  | 179 793 729 | -0,83 % |  |
-| 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2026 | 61 000 000 |  |  | 61 000 000 |  |  |
+| › 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2026 | 61 000 000 |  |  | 61 000 000 |  |  |
 | + | PLF 2027 | 61 000 000 |  |  | 61 000 000 |  |  |
-| 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2026 | 120 293 729 |  |  | 120 293 729 |  |  |
+| › 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2026 | 120 293 729 |  |  | 120 293 729 |  |  |
 | + | PLF 2027 | 118 793 729 | -1,25 % |  | 118 793 729 | -1,25 % |  |
 | 192 – Recherche et enseignement supérieur en matière économique et industrielle | LFI 2026 | 565 921 736 |  |  | 569 921 736 |  |  |
 | + | PLF 2027 | 580 921 736 | \+2,65 % |  | 580 921 736 | \+1,93 % |  |

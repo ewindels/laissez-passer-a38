@@ -1276,18 +1276,18 @@ Le taux d’obtention d’un rendez-vous dans les 10 jours suite à une pré-pla
 | › 03.01 – Sécurité routière - Administration centrale et cabinet | 23 793 240 | 0 | 0 | 0 | 0 | 23 793 240 | 0 |
 | › 03.02 – Sécurité routière - Hors administration centrale et cabinets | 437 316 072 | 0 | 0 | 0 | 0 | 437 316 072 | 0 |
 | 04 – Police des étrangers et sûreté des transports internationaux | 1 040 789 593 | 0 | 0 | 0 | 0 | 1 040 789 593 | 0 |
-| 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | 53 704 743 | 0 | 0 | 0 | 0 | 53 704 743 | 0 |
-| 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | 987 084 850 | 0 | 0 | 0 | 0 | 987 084 850 | 0 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | 53 704 743 | 0 | 0 | 0 | 0 | 53 704 743 | 0 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | 987 084 850 | 0 | 0 | 0 | 0 | 987 084 850 | 0 |
 | 05 – Missions de police judiciaire et concours à la justice | 3 135 165 902 | 0 | 0 | 0 | 0 | 3 135 165 902 | 0 |
-| 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | 161 774 561 | 0 | 0 | 0 | 0 | 161 774 561 | 0 |
-| 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | 2 973 391 341 | 0 | 0 | 0 | 0 | 2 973 391 341 | 0 |
+| › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | 161 774 561 | 0 | 0 | 0 | 0 | 161 774 561 | 0 |
+| › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | 2 973 391 341 | 0 | 0 | 0 | 0 | 2 973 391 341 | 0 |
 | 06 – Commandement, ressources humaines et logistique | 749 986 134 | 769 581 157 | 195 084 147 | 33 618 273 | 5 586 000 | 1 753 855 711 | 17 995 504 |
-| 06.01 – Formation | 0 | 21 728 067 | 0 | 0 | 0 | 21 728 067 | 0 |
-| 06.02 – Action sociale | 0 | 30 324 635 | 0 | 0 | 0 | 30 324 635 | 10 000 |
-| 06.03 – Immobilier | 0 | 0 | 55 444 713 | 0 | 2 150 000 | 57 594 713 | 2 145 943 |
-| 06.05 – Système d'information et de communication : hors ACROPOL | 0 | 48 960 079 | 6 085 681 | 0 | 0 | 55 045 760 | 0 |
-| 06.07 – Soutien (autres dépenses) | 711 286 850 | 668 568 376 | 133 553 753 | 33 618 273 | 3 436 000 | 1 550 463 252 | 15 839 561 |
-| 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | 38 699 284 | 0 | 0 | 0 | 0 | 38 699 284 | 0 |
+| › 06.01 – Formation | 0 | 21 728 067 | 0 | 0 | 0 | 21 728 067 | 0 |
+| › 06.02 – Action sociale | 0 | 30 324 635 | 0 | 0 | 0 | 30 324 635 | 10 000 |
+| › 06.03 – Immobilier | 0 | 0 | 55 444 713 | 0 | 2 150 000 | 57 594 713 | 2 145 943 |
+| › 06.05 – Système d'information et de communication : hors ACROPOL | 0 | 48 960 079 | 6 085 681 | 0 | 0 | 55 045 760 | 0 |
+| › 06.07 – Soutien (autres dépenses) | 711 286 850 | 668 568 376 | 133 553 753 | 33 618 273 | 3 436 000 | 1 550 463 252 | 15 839 561 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | 38 699 284 | 0 | 0 | 0 | 0 | 38 699 284 | 0 |
 | Total | 10 133 943 297 | 769 581 157 | 195 084 147 | 33 618 273 | 5 586 000 | 11 137 812 874 | 17 995 504 |
 <!-- /tableau -->
 
@@ -1319,21 +1319,21 @@ Le taux d’obtention d’un rendez-vous dans les 10 jours suite à une pré-pla
 | › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | 47 694 586 | 0 | 0 | 0 | 0 | 47 694 586 | 0 |
 | › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | 967 083 837 | 0 | 0 | 0 | 0 | 967 083 837 | 0 |
 | 05 – Missions de police judiciaire et concours à la justice | 3 054 621 089 | 0 | 0 | 0 | 0 | 3 054 621 089 | 0 |
-| 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | 143 567 191 | 0 | 0 | 0 | 0 | 143 567 191 | 0 |
-| 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | 2 911 053 898 | 0 | 0 | 0 | 0 | 2 911 053 898 | 0 |
+| › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | 143 567 191 | 0 | 0 | 0 | 0 | 143 567 191 | 0 |
+| › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | 2 911 053 898 | 0 | 0 | 0 | 0 | 2 911 053 898 | 0 |
 | 06 – Commandement, ressources humaines et logistique | 809 996 732 | 855 952 721 | 217 302 058 | 33 618 273 | 4 814 433 | 1 921 684 217 | 26 778 721 |
-| 06.01 – Formation | 0 | 17 938 658 | 0 | 0 | 0 | 17 938 658 | 0 |
-| 06.02 – Action sociale | 0 | 24 197 486 | 0 | 0 | 0 | 24 197 486 | 200 000 |
-| 06.03 – Immobilier | 0 | 0 | 147 493 950 | 0 | 0 | 147 493 950 | 3 773 982 |
-| 06.03 – Immobilier | 0 | 0 | 0 | 0 | 1 000 000 | 1 000 000 | 0 |
-| 06.05 – Système d'information et de communication : hors ACROPOL | 0 | 97 357 664 | 0 | 0 | 0 | 97 357 664 | 0 |
-| 06.05 – Système d'information et de communication : hors ACROPOL | 0 | 0 | 14 845 670 | 0 | 0 | 14 845 670 | 0 |
-| 06.07 – Soutien (autres dépenses) | 771 926 886 | 0 | 0 | 0 | 0 | 771 926 886 | 0 |
-| 06.07 – Soutien (autres dépenses) | 0 | 716 458 913 | 0 | 0 | 0 | 716 458 913 | 22 804 739 |
-| 06.07 – Soutien (autres dépenses) | 0 | 0 | 54 962 438 | 0 | 0 | 54 962 438 | 0 |
-| 06.07 – Soutien (autres dépenses) | 0 | 0 | 0 | 33 618 273 | 0 | 33 618 273 | 0 |
-| 06.07 – Soutien (autres dépenses) | 0 | 0 | 0 | 0 | 3 814 433 | 3 814 433 | 0 |
-| 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | 38 069 846 | 0 | 0 | 0 | 0 | 38 069 846 | 0 |
+| › 06.01 – Formation | 0 | 17 938 658 | 0 | 0 | 0 | 17 938 658 | 0 |
+| › 06.02 – Action sociale | 0 | 24 197 486 | 0 | 0 | 0 | 24 197 486 | 200 000 |
+| › 06.03 – Immobilier | 0 | 0 | 147 493 950 | 0 | 0 | 147 493 950 | 3 773 982 |
+| › 06.03 – Immobilier | 0 | 0 | 0 | 0 | 1 000 000 | 1 000 000 | 0 |
+| › 06.05 – Système d'information et de communication : hors ACROPOL | 0 | 97 357 664 | 0 | 0 | 0 | 97 357 664 | 0 |
+| › 06.05 – Système d'information et de communication : hors ACROPOL | 0 | 0 | 14 845 670 | 0 | 0 | 14 845 670 | 0 |
+| › 06.07 – Soutien (autres dépenses) | 771 926 886 | 0 | 0 | 0 | 0 | 771 926 886 | 0 |
+| › 06.07 – Soutien (autres dépenses) | 0 | 716 458 913 | 0 | 0 | 0 | 716 458 913 | 22 804 739 |
+| › 06.07 – Soutien (autres dépenses) | 0 | 0 | 54 962 438 | 0 | 0 | 54 962 438 | 0 |
+| › 06.07 – Soutien (autres dépenses) | 0 | 0 | 0 | 33 618 273 | 0 | 33 618 273 | 0 |
+| › 06.07 – Soutien (autres dépenses) | 0 | 0 | 0 | 0 | 3 814 433 | 3 814 433 | 0 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | 38 069 846 | 0 | 0 | 0 | 0 | 38 069 846 | 0 |
 | Total | 9 954 390 637 | 855 952 721 | 217 302 058 | 33 618 273 | 4 814 433 | 11 066 078 122 | 26 778 721 |
 <!-- /tableau -->
 

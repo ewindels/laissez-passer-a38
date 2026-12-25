@@ -18068,23 +18068,23 @@ Le tarif d’achat du biométhane injecté dans les réseaux de gaz naturel a é
 | + | Consommation 2023 |  | 7 745 223 | 7 745 223 |  |
 | 15 – Frais divers | Prévision LFI 2023 |  | 73 274 265 | 73 274 265 | 73 274 265 |
 | + | Consommation 2023 | 569 853 | 87 149 793 | 87 719 646 |  |
-| 15.01 – Frais financiers et de gestion des contrats | Prévision LFI 2023 |  | 72 364 658 | 72 364 658 | 72 364 658 |
+| › 15.01 – Frais financiers et de gestion des contrats | Prévision LFI 2023 |  | 72 364 658 | 72 364 658 | 72 364 658 |
 | + | Consommation 2023 |  | 86 146 510 | 86 146 510 |  |
-| 15.02 – Frais d'intermédiation | Prévision LFI 2023 |  | 909 607 | 909 607 | 909 607 |
+| › 15.02 – Frais d'intermédiation | Prévision LFI 2023 |  | 909 607 | 909 607 | 909 607 |
 | + | Consommation 2023 | 569 853 | 1 003 283 | 1 573 136 |  |
-| 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2023 |  |  | 0 | 0 |
+| › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2023 |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  | 0 |  |
 | 17 – Mesures exceptionnelles de protection des consommateurs | Prévision LFI 2023 |  | 17 921 640 423 | 17 921 640 423 | 17 921 640 423 |
 | + | Consommation 2023 | 43 601 | 15 168 915 279 | 15 168 958 880 |  |
-| 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI 2023 |  | 8 879 488 915 | 8 879 488 915 | 8 879 488 915 |
+| › 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI 2023 |  | 8 879 488 915 | 8 879 488 915 | 8 879 488 915 |
 | + | Consommation 2023 |  | 9 901 602 216 | 9 901 602 216 |  |
-| 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI 2023 |  | 9 042 151 508 | 9 042 151 508 | 9 042 151 508 |
+| › 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI 2023 |  | 9 042 151 508 | 9 042 151 508 | 9 042 151 508 |
 | + | Consommation 2023 | 43 601 | 5 369 613 063 | 5 369 656 664 |  |
-| 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI 2023 |  |  | 0 | 0 |
+| › 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI 2023 |  |  | 0 | 0 |
 | + | Consommation 2023 |  | -102 300 000 | -102 300 000 |  |
 | 18 – Soutien hydrogène | Prévision LFI 2023 |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  | 0 |  |
-| 18.01 – Soutien hydrogène | Prévision LFI 2023 |  |  | 0 | 0 |
+| › 18.01 – Soutien hydrogène | Prévision LFI 2023 |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  | 0 |  |
 | Total des AE prévues en LFI 0 21 000 000 000 |  |  |  | 21 000 000 000 | 21 000 000 000 |
 | Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
@@ -18286,31 +18286,31 @@ Le tarif d’achat du biométhane injecté dans les réseaux de gaz naturel a é
 | + | Consommation 2022 |  | 46 694 021 |  | 46 694 021 |
 | 14 – Dispositions sociales pour les consommateurs en situation de précarité énergétique | Prévision LFI 2022 |  | 30 904 431 | 30 904 431 | 30 904 431 |
 | + | Consommation 2022 |  | 105 677 373 |  | 105 677 373 |
-| 14.01 – Compensation des versements au fond de solidarité logement | Prévision LFI 2022 |  | 24 134 069 | 24 134 069 | 24 134 069 |
+| › 14.01 – Compensation des versements au fond de solidarité logement | Prévision LFI 2022 |  | 24 134 069 | 24 134 069 | 24 134 069 |
 | + | Consommation 2022 |  | 19 075 146 |  | 19 075 146 |
-| 14.02 – Dispositif d'affichage déporté de la consommation d'énergie | Prévision LFI 2022 |  | 200 000 | 200 000 | 200 000 |
+| › 14.02 – Dispositif d'affichage déporté de la consommation d'énergie | Prévision LFI 2022 |  | 200 000 | 200 000 | 200 000 |
 | + | Consommation 2022 |  |  |  | 0 |
-| 14.03 – Autres dispositifs de lutte contre la précarité énergétique | Prévision LFI 2022 |  | 6 570 362 | 6 570 362 | 6 570 362 |
+| › 14.03 – Autres dispositifs de lutte contre la précarité énergétique | Prévision LFI 2022 |  | 6 570 362 | 6 570 362 | 6 570 362 |
 | + | Consommation 2022 |  | 86 602 227 |  | 86 602 227 |
 | 15 – Frais divers | Prévision LFI 2022 |  | 117 455 114 | 117 455 114 | 117 455 114 |
 | + | Consommation 2022 | 67 732 | 60 444 978 |  | 60 512 710 |
-| 15.01 – Frais financiers et de gestion des contrats | Prévision LFI 2022 |  | 117 039 218 | 117 039 218 | 117 039 218 |
+| › 15.01 – Frais financiers et de gestion des contrats | Prévision LFI 2022 |  | 117 039 218 | 117 039 218 | 117 039 218 |
 | + | Consommation 2022 |  | 60 096 814 |  | 60 096 814 |
-| 15.02 – Frais d'intermédiation | Prévision LFI 2022 |  | 415 896 | 415 896 | 415 896 |
+| › 15.02 – Frais d'intermédiation | Prévision LFI 2022 |  | 415 896 | 415 896 | 415 896 |
 | + | Consommation 2022 | 67 732 | 348 164 |  | 415 896 |
-| 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2022 |  |  | 0 | 0 |
+| › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 |  |  |  | 0 |
 | 17 – Mesures exceptionnelles de protection des consommateurs | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 | 281 595 | 4 620 371 498 |  | 4 620 653 093 |
-| 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI 2022 |  |  | 0 | 0 |
+| › 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 |  | 131 259 126 |  | 131 259 126 |
-| 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI 2022 |  |  | 0 | 0 |
+| › 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 | 281 595 | 1 299 912 372 |  | 1 300 193 967 |
-| 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI 2022 |  |  | 0 | 0 |
+| › 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 |  | 3 189 200 000 |  | 3 189 200 000 |
 | 18 – Soutien hydrogène | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 |  |  |  | 0 |
-| 18.01 – Soutien hydrogène | Prévision LFI 2022 |  |  | 0 | 0 |
+| › 18.01 – Soutien hydrogène | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 |  |  |  | 0 |
 | Total des CP prévus en LFI 0 8 449 312 976 |  |  |  | 8 449 312 976 | 8 449 312 976 |
 | Total des CP consommés 349 327 12 138 403 740 |  |  |  |  | 12 138 753 067 |
@@ -18418,7 +18418,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 7 745 223 | 7 745 223 |  | 7 745 223 | 7 745 223 |
 | 15 – Frais divers | Prévision LFI |  | 73 274 265 | 73 274 265 |  | 73 274 265 | 73 274 265 |
 | + | Consommation |  | 87 719 646 | 87 719 646 |  | 87 883 770 | 87 883 770 |
-| 15.01 – Frais financiers et de gestion des contrats | Prévision LFI |  | 72 364 658 | 72 364 658 |  | 72 364 658 | 72 364 658 |
+| › 15.01 – Frais financiers et de gestion des contrats | Prévision LFI |  | 72 364 658 | 72 364 658 |  | 72 364 658 | 72 364 658 |
 | + | Consommation |  | 86 146 510 | 86 146 510 |  | 86 146 510 | 86 146 510 |
 <!-- /tableau -->
 

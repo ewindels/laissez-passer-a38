@@ -214,9 +214,9 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 | + | PLF 2027 | 74 044 710 | -3,11 % |  | 74 044 710 | -3,11 % |  |
 | 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | LFI 2026 | 32 573 652 |  |  | 32 573 652 |  |  |
 | + | PLF 2027 | 31 734 920 | -2,57 % |  | 31 734 920 | -2,57 % |  |
-| 01-01 – Indemnisation des victimes de spoliations | LFI 2026 | 7 862 802 |  |  | 7 862 802 |  |  |
+| › 01-01 – Indemnisation des victimes de spoliations | LFI 2026 | 7 862 802 |  |  | 7 862 802 |  |  |
 | + | PLF 2027 | 7 948 288 | \+1,09 % |  | 7 948 288 | \+1,09 % |  |
-| 01-02 – Indemnisation des victimes d'actes antisémites | LFI 2026 | 24 710 850 |  |  | 24 710 850 |  |  |
+| › 01-02 – Indemnisation des victimes d'actes antisémites | LFI 2026 | 24 710 850 |  |  | 24 710 850 |  |  |
 | + | PLF 2027 | 23 786 632 | -3,74 % |  | 23 786 632 | -3,74 % |  |
 | 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | LFI 2026 | 43 850 196 |  |  | 43 850 196 |  |  |
 | + | PLF 2027 | 42 309 790 | -3,51 % |  | 42 309 790 | -3,51 % |  |

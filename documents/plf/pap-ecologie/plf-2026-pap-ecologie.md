@@ -583,51 +583,51 @@ L’empreinte carbone correspond à l’ensemble des émissions associées à la
 | + | PLF 2026 | 8 929 936 908 | \+0,18 % |  | 8 443 236 908 | -1,49 % |  |
 | 09 – Soutien aux énergies renouvelables électriques en métropole continentale | LFI 2025 | 4 398 490 756 |  |  | 4 398 490 756 |  |  |
 | + | PLF 2026 | 7 250 830 175 | \+64,85 % |  | 7 250 830 175 | \+64,85 % |  |
-| 09-01 – Eolien terrestre | LFI 2025 | 247 175 877 |  |  | 247 175 877 |  |  |
+| › 09-01 – Eolien terrestre | LFI 2025 | 247 175 877 |  |  | 247 175 877 |  |  |
 | + | PLF 2026 | 1 132 182 860 | \+358,05 % |  | 1 132 182 860 | \+358,05 % |  |
-| 09-02 – Eolien en mer | LFI 2025 | 644 902 151 |  |  | 644 902 151 |  |  |
+| › 09-02 – Eolien en mer | LFI 2025 | 644 902 151 |  |  | 644 902 151 |  |  |
 | + | PLF 2026 | 892 570 680 | \+38,40 % |  | 892 570 680 | \+38,40 % |  |
-| 09-03 – Solaire photovoltaïque | LFI 2025 | 2 839 126 107 |  |  | 2 839 126 107 |  |  |
+| › 09-03 – Solaire photovoltaïque | LFI 2025 | 2 839 126 107 |  |  | 2 839 126 107 |  |  |
 | + | PLF 2026 | 4 250 351 539 | \+49,71 % |  | 4 250 351 539 | \+49,71 % |  |
-| 09-04 – Bio-énergies | LFI 2025 | 620 113 983 |  |  | 620 113 983 |  |  |
+| › 09-04 – Bio-énergies | LFI 2025 | 620 113 983 |  |  | 620 113 983 |  |  |
 | + | PLF 2026 | 844 436 582 | \+36,17 % |  | 844 436 582 | \+36,17 % |  |
-| 09-05 – Autres énergies | LFI 2025 | 47 172 638 |  |  | 47 172 638 |  |  |
+| › 09-05 – Autres énergies | LFI 2025 | 47 172 638 |  |  | 47 172 638 |  |  |
 | + | PLF 2026 | 131 288 514 | \+178,31 % |  | 131 288 514 | \+178,31 % |  |
 | 10 – Soutien à l'injection de biométhane | LFI 2025 | 1 181 467 408 |  |  | 1 181 467 408 |  |  |
 | + | PLF 2026 | 533 446 889 | -54,85 % |  | 533 446 889 | -54,85 % |  |
-| 10-01 – Soutien à l'injection de biométhane | LFI 2025 | 1 181 467 408 |  |  | 1 181 467 408 |  |  |
+| › 10-01 – Soutien à l'injection de biométhane | LFI 2025 | 1 181 467 408 |  |  | 1 181 467 408 |  |  |
 | + | PLF 2026 | 533 446 889 | -54,85 % |  | 533 446 889 | -54,85 % |  |
 | 11 – Soutien dans les zones non interconnectées au réseau métropolitain | LFI 2025 | 1 839 958 333 |  |  | 1 839 958 333 |  |  |
 | + | PLF 2026 | 113 960 910 | -93,81 % |  | 113 960 910 | -93,81 % |  |
-| 11-01 – Soutien à la transition énergétique dans les ZNI | LFI 2025 | 889 225 000 |  |  | 889 225 000 |  |  |
+| › 11-01 – Soutien à la transition énergétique dans les ZNI | LFI 2025 | 889 225 000 |  |  | 889 225 000 |  |  |
 | + | PLF 2026 | 13 381 917 | -98,50 % |  | 13 381 917 | -98,50 % |  |
-| 11-02 – Mécanismes de solidarité avec les ZNI | LFI 2025 | 950 733 333 |  |  | 950 733 333 |  |  |
+| › 11-02 – Mécanismes de solidarité avec les ZNI | LFI 2025 | 950 733 333 |  |  | 950 733 333 |  |  |
 | + | PLF 2026 | 100 578 993 | -89,42 % |  | 100 578 993 | -89,42 % |  |
 | 12 – Soutien à la cogénération au gaz naturel et autres moyens thermiques | LFI 2025 | 588 097 356 |  |  | 588 097 356 |  |  |
 | + | PLF 2026 | 315 280 010 | -46,39 % |  | 315 280 010 | -46,39 % |  |
-| 12-01 – Soutien à la cogénération au gaz naturel et autres moyens thermiques | LFI 2025 | 588 097 356 |  |  | 588 097 356 |  |  |
+| › 12-01 – Soutien à la cogénération au gaz naturel et autres moyens thermiques | LFI 2025 | 588 097 356 |  |  | 588 097 356 |  |  |
 | + | PLF 2026 | 315 280 010 | -46,39 % |  | 315 280 010 | -46,39 % |  |
 | 13 – Soutien aux effacements de consommation | LFI 2025 | 187 000 000 |  |  | 187 000 000 |  |  |
 | + | PLF 2026 | 146 632 978 | -21,59 % |  | 146 632 978 | -21,59 % |  |
-| 13-01 – Soutien aux effacements | LFI 2025 | 187 000 000 |  |  | 187 000 000 |  |  |
+| › 13-01 – Soutien aux effacements | LFI 2025 | 187 000 000 |  |  | 187 000 000 |  |  |
 | + | PLF 2026 | 146 632 978 | -21,59 % |  | 146 632 978 | -21,59 % |  |
 | 14 – Dispositions sociales pour les consommateurs en situation de précarité énergétique | LFI 2025 | 39 762 265 |  |  | 39 762 265 |  |  |
 | + | PLF 2026 | 36 318 282 | -8,66 % |  | 36 318 282 | -8,66 % |  |
-| 14-01 – Compensation des versements au fond de solidarité logement | LFI 2025 | 26 453 706 |  |  | 26 453 706 |  |  |
+| › 14-01 – Compensation des versements au fond de solidarité logement | LFI 2025 | 26 453 706 |  |  | 26 453 706 |  |  |
 | + | PLF 2026 | 30 817 400 | \+16,50 % |  | 30 817 400 | \+16,50 % |  |
-| 14-02 – Dispositif d'affichage déporté de la consommation d'énergie | LFI 2025 | 6 075 530 |  |  | 6 075 530 |  |  |
+| › 14-02 – Dispositif d'affichage déporté de la consommation d'énergie | LFI 2025 | 6 075 530 |  |  | 6 075 530 |  |  |
 | + | PLF 2026 | 2 167 994 | -64,32 % |  | 2 167 994 | -64,32 % |  |
-| 14-03 – Autres dispositifs de lutte contre la précarité énergétique | LFI 2025 | 7 233 029 |  |  | 7 233 029 |  |  |
+| › 14-03 – Autres dispositifs de lutte contre la précarité énergétique | LFI 2025 | 7 233 029 |  |  | 7 233 029 |  |  |
 | + | PLF 2026 | 3 332 888 | -53,92 % |  | 3 332 888 | -53,92 % |  |
 | 17 – Mesures exceptionnelles de protection des consommateurs | LFI 2025 | 336 582 215 |  |  | 336 582 215 |  |  |
 | + | PLF 2026 | 33 467 664 | -90,06 % |  | 33 467 664 | -90,06 % |  |
-| 17-01 – Mesures à destination des consommateurs d'électricité | LFI 2025 | 222 315 739 |  |  | 222 315 739 |  |  |
+| › 17-01 – Mesures à destination des consommateurs d'électricité | LFI 2025 | 222 315 739 |  |  | 222 315 739 |  |  |
 | + | PLF 2026 | 23 874 561 | -89,26 % |  | 23 874 561 | -89,26 % |  |
-| 17-02 – Mesures à destination des consommateurs de gaz | LFI 2025 | 114 266 476 |  |  | 114 266 476 |  |  |
+| › 17-02 – Mesures à destination des consommateurs de gaz | LFI 2025 | 114 266 476 |  |  | 114 266 476 |  |  |
 | + | PLF 2026 | 9 593 103 | -91,60 % |  | 9 593 103 | -91,60 % |  |
 | 18 – Soutien hydrogène | LFI 2025 | 342 500 000 |  |  |  |  |  |
 | + | PLF 2026 | 500 000 000 | \+45,99 % |  | 13 300 000 |  |  |
-| 18-01 – Soutien hydrogène | LFI 2025 | 342 500 000 |  |  |  |  |  |
+| › 18-01 – Soutien hydrogène | LFI 2025 | 342 500 000 |  |  |  |  |  |
 | + | PLF 2026 | 500 000 000 | \+45,99 % |  | 13 300 000 |  |  |
 | 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | LFI 2025 | 3 182 843 782 |  | 15 052 700 | 3 186 787 970 |  | 15 052 700 |
 | + | PLF 2026 | 3 151 330 132 | -0,99 % | 16 500 000 | 3 226 661 304 | \+1,25 % | 16 500 000 |

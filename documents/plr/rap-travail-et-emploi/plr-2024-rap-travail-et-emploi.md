@@ -4324,33 +4324,33 @@ Dans la continuité de l’évaluation réalisée par la DARES en 2023 pointant 
 | + | Consommation 2024 | 71 808 182 |  | 43 587 863 |  | 115 396 045 |  |
 | 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI 2024 |  |  | 542 578 277 |  | 542 578 277 | 542 578 277 |
 | + | Consommation 2024 | 4 018 432 | 28 616 | 349 386 580 |  | 353 433 628 |  |
-| 03.01 – Activité partielle | Prévision LFI 2024 |  |  | 225 882 687 |  | 225 882 687 | 225 882 687 |
+| › 03.01 – Activité partielle | Prévision LFI 2024 |  |  | 225 882 687 |  | 225 882 687 | 225 882 687 |
 | + | Consommation 2024 |  |  | 162 435 037 |  | 162 435 037 |  |
-| 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | Prévision LFI 2024 |  |  | 2 300 000 |  | 2 300 000 | 2 300 000 |
+| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | Prévision LFI 2024 |  |  | 2 300 000 |  | 2 300 000 | 2 300 000 |
 | + | Consommation 2024 |  |  | 6 338 313 |  | 6 338 313 |  |
-| 03.03 – Anticipation des besoins en compétences | Prévision LFI 2024 |  |  | 50 305 590 |  | 50 305 590 | 50 305 590 |
+| › 03.03 – Anticipation des besoins en compétences | Prévision LFI 2024 |  |  | 50 305 590 |  | 50 305 590 | 50 305 590 |
 | + | Consommation 2024 | 1 872 397 | 28 616 | 35 771 647 |  | 37 672 659 |  |
-| 03.04 – Evaluation et certification des compétences | Prévision LFI 2024 |  |  | 19 090 000 |  | 19 090 000 | 19 090 000 |
+| › 03.04 – Evaluation et certification des compétences | Prévision LFI 2024 |  |  | 19 090 000 |  | 19 090 000 | 19 090 000 |
 | + | Consommation 2024 | 28 859 |  | 21 933 375 |  | 21 962 235 |  |
-| 03.05 – Formation des salariés | Prévision LFI 2024 |  |  | 245 000 000 |  | 245 000 000 | 245 000 000 |
+| › 03.05 – Formation des salariés | Prévision LFI 2024 |  |  | 245 000 000 |  | 245 000 000 | 245 000 000 |
 | + | Consommation 2024 | 2 117 176 |  | 122 908 209 |  | 125 025 385 |  |
 | 04 – Financement des structures de la formation professionnelle et de l'emploi | Prévision LFI 2024 | 2 509 326 125 |  | 156 987 032 |  | 2 666 313 157 | 2 666 313 157 |
 | + | Consommation 2024 | 1 364 480 570 | 963 000 | 280 637 718 |  | 1 646 081 288 |  |
 | 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs d'emploi | Prévision LFI 2024 |  |  | 3 995 319 453 |  | 3 995 319 453 | 3 995 319 453 |
 | + | Consommation 2024 | 309 973 |  | 3 953 217 078 |  | 3 953 527 051 |  |
-| 05.01 – Actions pour lever les freins périphériques à l'emploi | Prévision LFI 2024 |  |  | 44 368 359 |  | 44 368 359 | 44 368 359 |
+| › 05.01 – Actions pour lever les freins périphériques à l'emploi | Prévision LFI 2024 |  |  | 44 368 359 |  | 44 368 359 | 44 368 359 |
 | + | Consommation 2024 |  |  | 38 859 648 |  | 38 859 648 |  |
-| 05.02 – Exonérations TEPA | Prévision LFI 2024 |  |  | 970 089 984 |  | 970 089 984 | 970 089 984 |
+| › 05.02 – Exonérations TEPA | Prévision LFI 2024 |  |  | 970 089 984 |  | 970 089 984 | 970 089 984 |
 | + | Consommation 2024 |  |  | 844 421 185 |  | 844 421 185 |  |
-| 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de zones géographiques en difficulté | Prévision LFI 2024 |  |  | 73 590 291 |  | 73 590 291 | 73 590 291 |
+| › 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de zones géographiques en difficulté | Prévision LFI 2024 |  |  | 73 590 291 |  | 73 590 291 | 73 590 291 |
 | + | Consommation 2024 |  |  | 88 852 211 |  | 88 852 211 |  |
-| 05.04 – Emplois francs | Prévision LFI 2024 |  |  | 104 049 905 |  | 104 049 905 | 104 049 905 |
+| › 05.04 – Emplois francs | Prévision LFI 2024 |  |  | 104 049 905 |  | 104 049 905 | 104 049 905 |
 | + | Consommation 2024 |  |  | 107 361 883 |  | 107 361 883 |  |
-| 05.05 – Mesures d'accompagnement à la création d'entreprises | Prévision LFI 2024 |  |  | 25 700 000 |  | 25 700 000 | 25 700 000 |
+| › 05.05 – Mesures d'accompagnement à la création d'entreprises | Prévision LFI 2024 |  |  | 25 700 000 |  | 25 700 000 | 25 700 000 |
 | + | Consommation 2024 | 309 973 |  | 19 983 883 |  | 20 293 856 |  |
-| 05.06 – Exonérations de soutien à la création d'entreprise | Prévision LFI 2024 |  |  | 452 759 141 |  | 452 759 141 | 452 759 141 |
+| › 05.06 – Exonérations de soutien à la création d'entreprise | Prévision LFI 2024 |  |  | 452 759 141 |  | 452 759 141 | 452 759 141 |
 | + | Consommation 2024 |  |  | 407 921 465 |  | 407 921 465 |  |
-| 05.07 – Mesures pour favoriser le recrutement par des particuliers employeurs | Prévision LFI 2024 |  |  | 2 324 761 773 |  | 2 324 761 773 | 2 324 761 773 |
+| › 05.07 – Mesures pour favoriser le recrutement par des particuliers employeurs | Prévision LFI 2024 |  |  | 2 324 761 773 |  | 2 324 761 773 | 2 324 761 773 |
 | + | Consommation 2024 |  |  | 2 445 816 804 |  | 2 445 816 804 |  |
 | Total des CP prévus en LFI 2 622 943 938 0 11 685 788 426 0 |  |  |  |  |  | 14 308 732 364 | 15 188 732 364 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+281 506 670 (hors titre 2) |  |  | \+281 506 670 |  |

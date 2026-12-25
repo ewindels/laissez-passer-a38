@@ -6193,9 +6193,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | 02 – Commission nationale de l'informatique et des libertés | 292,00 | 277,30 |
 | 05 – Contrôleur général des lieux de privation de liberté | 37,00 | 33,20 |
 | 06 – Autres autorités indépendantes | 39,00 | 36,40 |
-| 06.01 – Commission d'accès aux documents administratifs | 20,00 | 18,60 |
-| 06.02 – Comité consultatif national d'éthique | 10,00 | 9,10 |
-| 06.03 – Commission nationale consultative des droits de l'homme | 9,00 | 8,70 |
+| › 06.01 – Commission d'accès aux documents administratifs | 20,00 | 18,60 |
+| › 06.02 – Comité consultatif national d'éthique | 10,00 | 9,10 |
+| › 06.03 – Commission nationale consultative des droits de l'homme | 9,00 | 8,70 |
 | 09 – Défenseur des droits | 256,00 | 255,48 |
 | 10 – Haute autorité pour la transparence de la vie publique | 75,00 | 71,20 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | 28,00 | 22,00 |

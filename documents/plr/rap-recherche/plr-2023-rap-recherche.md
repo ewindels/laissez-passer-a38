@@ -17180,49 +17180,49 @@ Selon les données récentes issues des plans de moyen terme (PMT) des principau
 | + | Consommation 2023 |  |  | 19 188 831 | 19 188 831 |  |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2023 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2023 | 1 521 749 | 286 112 |  | 1 807 861 |  |
-| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2023 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2023 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2023 | 1 521 749 |  |  | 1 521 749 |  |
-| 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  | 0 |  |
-| 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  | 0 |  |
-| 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  | 0 |  |
-| 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  | 0 |  |
-| 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  | 0 |  |
-| 13.08 – Risque, santé, environnement | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| › 13.08 – Risque, santé, environnement | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  | 286 112 |  | 286 112 |  |
-| 13.09 – Biodiversité | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| › 13.09 – Biodiversité | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  | 0 |  |
-| 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  | 0 |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2023 |  | 109 000 000 | 16 000 000 | 125 000 000 | 125 000 000 |
 | + | Consommation 2023 | 102 439 | 408 058 026 | 10 747 304 | 418 907 769 |  |
-| 14.01 – Recherches en amont | Prévision LFI 2023 |  | 109 000 000 |  | 109 000 000 | 109 000 000 |
+| › 14.01 – Recherches en amont | Prévision LFI 2023 |  | 109 000 000 |  | 109 000 000 | 109 000 000 |
 | + | Consommation 2023 | 102 439 | 407 955 735 |  | 408 058 174 |  |
-| 14.02 – Subventions à des organismes de recherche | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  | 102 291 |  | 102 291 |  |
-| 14.03 – Equipementier | Prévision LFI 2023 |  |  | 16 000 000 | 16 000 000 | 16 000 000 |
+| › 14.03 – Equipementier | Prévision LFI 2023 |  |  | 16 000 000 | 16 000 000 | 16 000 000 |
 | + | Consommation 2023 |  |  | 6 979 770 | 6 979 770 |  |
-| 14.04 – Avions | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| › 14.04 – Avions | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  | 3 767 535 | 3 767 535 |  |
-| 14.05 – Moteurs | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| › 14.05 – Moteurs | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  | 0 |  |
-| 14.06 – Hélicoptères | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| › 14.06 – Hélicoptères | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  | 0 |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2023 | 780 000 000 |  |  | 780 000 000 | 780 000 000 |
 | + | Consommation 2023 | 780 000 000 |  |  | 780 000 000 |  |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2023 | 419 785 791 |  |  | 419 785 791 | 419 785 791 |
 | + | Consommation 2023 | 406 903 222 |  |  | 406 903 222 |  |
-| 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2023 | 419 785 791 |  |  | 419 785 791 | 419 785 791 |
+| › 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2023 | 419 785 791 |  |  | 419 785 791 | 419 785 791 |
 | + | Consommation 2023 | 406 903 222 |  |  | 406 903 222 |  |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI 2023 | 187 335 096 |  |  | 187 335 096 | 187 335 096 |
 | + | Consommation 2023 | 185 063 033 |  |  | 185 063 033 |  |
-| 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI 2023 | 61 000 000 |  |  | 61 000 000 | 61 000 000 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI 2023 | 61 000 000 |  |  | 61 000 000 | 61 000 000 |
 | + | Consommation 2023 | 61 000 000 |  |  | 61 000 000 |  |
-| 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2023 | 126 335 096 |  |  | 126 335 096 | 126 335 096 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2023 | 126 335 096 |  |  | 126 335 096 | 126 335 096 |
 | + | Consommation 2023 | 124 063 033 |  |  | 124 063 033 |  |
 | Total des CP prévus en LFI 1 659 606 475 109 000 000 32 223 403 |  |  |  |  | 1 800 829 878 | 1 800 829 878 |
 | Ouvertures / annulations par FdC et AdP |  | \+4 550 (hors titre 2) |  |  | \+4 550 |  |
@@ -17296,13 +17296,13 @@ Selon les données récentes issues des plans de moyen terme (PMT) des principau
 | + | Consommation 2022 | 740 000 000 |  |  |  | 740 000 000 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2022 | 419 185 791 |  |  | 419 185 791 | 419 185 791 |
 | + | Consommation 2022 | 410 626 019 |  |  |  | 410 626 019 |
-| 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2022 | 419 185 791 |  |  | 419 185 791 | 419 185 791 |
+| › 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2022 | 419 185 791 |  |  | 419 185 791 | 419 185 791 |
 | + | Consommation 2022 | 410 626 019 |  |  |  | 410 626 019 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI 2022 | 174 335 096 |  |  | 174 335 096 | 174 335 096 |
 | + | Consommation 2022 | 172 199 039 |  |  |  | 172 199 039 |
-| 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI 2022 | 51 000 000 |  |  | 51 000 000 | 51 000 000 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI 2022 | 51 000 000 |  |  | 51 000 000 | 51 000 000 |
 | + | Consommation 2022 | 51 000 000 |  |  |  | 51 000 000 |
-| 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2022 | 123 335 096 |  |  | 123 335 096 | 123 335 096 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2022 | 123 335 096 |  |  | 123 335 096 | 123 335 096 |
 | + | Consommation 2022 | 121 199 039 |  |  |  | 121 199 039 |
 | Total des AE prévues en LFI 1 597 898 971 0 16 223 403 |  |  |  |  | 1 614 122 374 | 1 614 122 374 |
 | Total des AE consommées 1 582 979 995 182 213 073 17 702 867 |  |  |  |  |  | 1 782 895 935 |

@@ -11936,12 +11936,12 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | › 13-09 – Biodiversité |  |  |  |  | 698 847 | 698 847 |
 | › 13-10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  |  |  |  | 414 768 | 414 768 |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile |  | 74 383 134 | 74 383 134 |  | 74 383 134 | 74 383 134 |
-| 14-01 – Recherches en amont |  | 59 665 448 | 59 665 448 |  | 59 665 448 | 59 665 448 |
-| 14-02 – Subventions à des organismes de recherche |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
-| 14-03 – Equipementier |  | 14 589 686 | 14 589 686 |  | 14 589 686 | 14 589 686 |
-| 14-04 – Avions |  |  |  |  |  |  |
-| 14-05 – Moteurs |  |  |  |  |  |  |
-| 14-06 – Hélicoptères |  |  |  |  |  |  |
+| › 14-01 – Recherches en amont |  | 59 665 448 | 59 665 448 |  | 59 665 448 | 59 665 448 |
+| › 14-02 – Subventions à des organismes de recherche |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
+| › 14-03 – Equipementier |  | 14 589 686 | 14 589 686 |  | 14 589 686 | 14 589 686 |
+| › 14-04 – Avions |  |  |  |  |  |  |
+| › 14-05 – Moteurs |  |  |  |  |  |  |
+| › 14-06 – Hélicoptères |  |  |  |  |  |  |
 | 15 – Charges nucléaires de long terme des installations du CEA |  | 419 000 000 | 419 000 000 |  | 419 000 000 | 419 000 000 |
 | Total |  | 1 407 789 176 | 1 407 789 176 |  | 1 413 789 176 | 1 413 789 176 |
 <!-- /tableau -->

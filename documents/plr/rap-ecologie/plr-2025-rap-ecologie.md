@@ -17635,35 +17635,35 @@ Le dispositif de soutien à la production d’hydrogène décarboné, annoncé d
 | + | Consommation 2025 |  | 769 370 194 | 769 370 194 |  |
 | 13 – Soutien aux effacements de consommation | Prévision LFI 2025 |  | 187 000 000 | 187 000 000 | 187 000 000 |
 | + | Consommation 2025 |  | 180 846 509 | 180 846 509 |  |
-| 13.01 – Soutien aux effacements | Prévision LFI 2025 |  | 187 000 000 | 187 000 000 | 187 000 000 |
+| › 13.01 – Soutien aux effacements | Prévision LFI 2025 |  | 187 000 000 | 187 000 000 | 187 000 000 |
 | + | Consommation 2025 |  | 180 846 509 | 180 846 509 |  |
 | 14 – Dispositions sociales pour les consommateurs en situation de précarité énergétique | Prévision LFI 2025 |  | 39 762 265 | 39 762 265 | 39 762 265 |
 | + | Consommation 2025 |  | 31 208 002 | 31 208 002 |  |
-| 14.01 – Compensation des versements au fond de solidarité logement | Prévision LFI 2025 |  | 26 453 706 | 26 453 706 | 26 453 706 |
+| › 14.01 – Compensation des versements au fond de solidarité logement | Prévision LFI 2025 |  | 26 453 706 | 26 453 706 | 26 453 706 |
 | + | Consommation 2025 |  | 24 232 459 | 24 232 459 |  |
-| 14.02 – Dispositif d'affichage déporté de la consommation d'énergie | Prévision LFI 2025 |  | 6 075 530 | 6 075 530 | 6 075 530 |
+| › 14.02 – Dispositif d'affichage déporté de la consommation d'énergie | Prévision LFI 2025 |  | 6 075 530 | 6 075 530 | 6 075 530 |
 | + | Consommation 2025 |  | 2 665 902 | 2 665 902 |  |
-| 14.03 – Autres dispositifs de lutte contre la précarité énergétique | Prévision LFI 2025 |  | 7 233 029 | 7 233 029 | 7 233 029 |
+| › 14.03 – Autres dispositifs de lutte contre la précarité énergétique | Prévision LFI 2025 |  | 7 233 029 | 7 233 029 | 7 233 029 |
 | + | Consommation 2025 |  | 4 309 641 | 4 309 641 |  |
 | 15 – Frais divers | Prévision LFI 2025 |  |  | 0 | 0 |
 | + | Consommation 2025 | 826 990 |  | 826 990 |  |
-| 15.01 – Frais financiers et de gestion des contrats | Prévision LFI 2025 |  |  | 0 | 0 |
+| › 15.01 – Frais financiers et de gestion des contrats | Prévision LFI 2025 |  |  | 0 | 0 |
 | + | Consommation 2025 |  |  | 0 |  |
-| 15.02 – Frais d'intermédiation | Prévision LFI 2025 |  |  | 0 | 0 |
+| › 15.02 – Frais d'intermédiation | Prévision LFI 2025 |  |  | 0 | 0 |
 | + | Consommation 2025 | 826 990 |  | 826 990 |  |
-| 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2025 |  |  | 0 | 0 |
+| › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2025 |  |  | 0 | 0 |
 | + | Consommation 2025 |  |  | 0 |  |
 | 17 – Mesures exceptionnelles de protection des consommateurs | Prévision LFI 2025 |  | 336 582 215 | 336 582 215 | 336 582 215 |
 | + | Consommation 2025 | 22 495 | -105 710 181 | -105 687 687 |  |
-| 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI 2025 |  | 222 315 739 | 222 315 739 | 222 315 739 |
+| › 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI 2025 |  | 222 315 739 | 222 315 739 | 222 315 739 |
 | + | Consommation 2025 | 22 495 | -144 343 417 | -144 320 923 |  |
-| 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI 2025 |  | 114 266 476 | 114 266 476 | 114 266 476 |
+| › 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI 2025 |  | 114 266 476 | 114 266 476 | 114 266 476 |
 | + | Consommation 2025 |  | 38 633 236 | 38 633 236 |  |
-| 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI 2025 |  |  | 0 | 0 |
+| › 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI 2025 |  |  | 0 | 0 |
 | + | Consommation 2025 |  |  | 0 |  |
 | 18 – Soutien hydrogène | Prévision LFI 2025 |  |  | 0 | 0 |
 | + | Consommation 2025 |  |  | 0 |  |
-| 18.01 – Soutien hydrogène | Prévision LFI 2025 |  |  | 0 | 0 |
+| › 18.01 – Soutien hydrogène | Prévision LFI 2025 |  |  | 0 | 0 |
 | + | Consommation 2025 |  |  | 0 |  |
 | Total des CP prévus en LFI 0 8 571 358 333 |  |  |  | 8 571 358 333 | 8 571 358 333 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
@@ -17923,23 +17923,23 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + |  | 4 309 641 | 4 309 641 |  | 4 309 641 | 4 309 641 |
 | 15 – Frais divers |  |  | 0 |  |  | 0 |
 | + |  | 892 772 | 892 772 |  | 826 990 | 826 990 |
-| 15.01 – Frais financiers et de gestion des contrats |  |  | 0 |  |  | 0 |
+| › 15.01 – Frais financiers et de gestion des contrats |  |  | 0 |  |  | 0 |
 | + |  |  | 0 |  |  | 0 |
-| 15.02 – Frais d'intermédiation |  |  | 0 |  |  | 0 |
+| › 15.02 – Frais d'intermédiation |  |  | 0 |  |  | 0 |
 | + |  | 892 772 | 892 772 |  | 826 990 | 826 990 |
-| 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique |  |  | 0 |  |  | 0 |
+| › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique |  |  | 0 |  |  | 0 |
 | + |  |  | 0 |  |  | 0 |
 | 17 – Mesures exceptionnelles de protection des consommateurs |  | 336 582 215 | 336 582 215 |  | 336 582 215 | 336 582 215 |
 | + |  | -105 450 989 | -105 450 989 |  | -105 687 687 | -105 687 687 |
-| 17.01 – Mesures à destination des consommateurs d'électricité |  | 222 315 739 | 222 315 739 |  | 222 315 739 | 222 315 739 |
+| › 17.01 – Mesures à destination des consommateurs d'électricité |  | 222 315 739 | 222 315 739 |  | 222 315 739 | 222 315 739 |
 | + |  | -144 084 225 | -144 084 225 |  | -144 320 923 | -144 320 923 |
-| 17.02 – Mesures à destination des consommateurs de gaz |  | 114 266 476 | 114 266 476 |  | 114 266 476 | 114 266 476 |
+| › 17.02 – Mesures à destination des consommateurs de gaz |  | 114 266 476 | 114 266 476 |  | 114 266 476 | 114 266 476 |
 | + |  | 38 633 236 | 38 633 236 |  | 38 633 236 | 38 633 236 |
-| 17.03 – Mesures à destination des consommateurs de carburants |  |  | 0 |  |  | 0 |
+| › 17.03 – Mesures à destination des consommateurs de carburants |  |  | 0 |  |  | 0 |
 | + |  |  | 0 |  |  | 0 |
 | 18 – Soutien hydrogène |  | 342 500 000 | 342 500 000 |  |  | 0 |
 | + |  | 8 465 000 | 8 465 000 |  |  | 0 |
-| 18.01 – Soutien hydrogène |  | 342 500 000 | 342 500 000 |  |  | 0 |
+| › 18.01 – Soutien hydrogène |  | 342 500 000 | 342 500 000 |  |  | 0 |
 | + |  | 8 465 000 | 8 465 000 |  |  | 0 |
 | Total des crédits prévus en LFI * | 0 | 8 913 858 333 | 8 913 858 333 | 0 | 8 571 358 333 | 8 571 358 333 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+1 125 087 960 | \+1 125 087 960 |  | \+1 144 000 000 | \+1 144 000 000 |

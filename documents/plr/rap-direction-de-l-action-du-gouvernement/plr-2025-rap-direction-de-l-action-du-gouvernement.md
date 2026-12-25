@@ -2533,7 +2533,7 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | 11 – Stratégie et prospective | 142,00 | 132,50 |
 | 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | 19,00 | 18,60 |
 | 16 – Coordination de la politique numérique | 254,00 | 235,20 |
-| 16.05 – Appui ministères et actions diverses | 254,00 | 235,20 |
+| › 16.05 – Appui ministères et actions diverses | 254,00 | 235,20 |
 | 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | 28,00 | 23,10 |
 | Total | 3 211,40 | 3 064,30 |
 | Transferts en gestion |  | \+13,50 |
@@ -6298,11 +6298,11 @@ Alors que la loi accorde un délai de deux mois, le délai moyen réel de transm
 | + | 4 196 850 | 1 298 887 |  |  |  |  | 5 495 736 |
 | 06 – Autres autorités indépendantes | 3 517 878 | 1 446 887 |  | 70 000 |  | 5 034 765 | 5 034 765 |
 | + | 3 289 031 | 661 651 |  | 56 000 |  |  | 4 006 682 |
-| 06.01 – Commission d'accès aux documents administratifs | 1 641 765 | 253 585 |  |  |  | 1 895 350 | 1 895 350 |
+| › 06.01 – Commission d'accès aux documents administratifs | 1 641 765 | 253 585 |  |  |  | 1 895 350 | 1 895 350 |
 | + | 1 678 823 | 8 876 |  |  |  |  | 1 687 699 |
-| 06.02 – Comité consultatif national d'éthique | 751 705 | 823 128 |  |  |  | 1 574 833 | 1 574 833 |
+| › 06.02 – Comité consultatif national d'éthique | 751 705 | 823 128 |  |  |  | 1 574 833 | 1 574 833 |
 | + | 650 000 | 472 056 |  |  |  |  | 1 122 055 |
-| 06.03 – Commission nationale consultative des droits de l'homme | 1 124 408 | 370 174 |  | 70 000 |  | 1 564 582 | 1 564 582 |
+| › 06.03 – Commission nationale consultative des droits de l'homme | 1 124 408 | 370 174 |  | 70 000 |  | 1 564 582 | 1 564 582 |
 | + | 960 209 | 180 719 |  | 56 000 |  |  | 1 196 928 |
 | PrévisionLFI2024 |  |  |  |  |  |  |  |
 | Consommation 2024 |  |  |  |  |  |  |  |
@@ -6653,9 +6653,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | 02 – Commission nationale de l'informatique et des libertés | 300,00 | 288,55 |
 | 05 – Contrôleur général des lieux de privation de liberté | 38,00 | 35,27 |
 | 06 – Autres autorités indépendantes | 40,00 | 37,98 |
-| 06.01 – Commission d'accès aux documents administratifs | 21,00 | 19,55 |
-| 06.02 – Comité consultatif national d'éthique | 10,00 | 9,43 |
-| 06.03 – Commission nationale consultative des droits de l'homme | 9,00 | 9,00 |
+| › 06.01 – Commission d'accès aux documents administratifs | 21,00 | 19,55 |
+| › 06.02 – Comité consultatif national d'éthique | 10,00 | 9,43 |
+| › 06.03 – Commission nationale consultative des droits de l'homme | 9,00 | 9,00 |
 | 09 – Défenseur des droits | 262,00 | 262,78 |
 | 10 – Haute autorité pour la transparence de la vie publique | 77,00 | 75,20 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | 29,00 | 23,29 |

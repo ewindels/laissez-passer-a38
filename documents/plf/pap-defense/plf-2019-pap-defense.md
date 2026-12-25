@@ -2932,11 +2932,11 @@ Ce taux est prévu à 43 % dès 2019 et gagne huit points en cible l’année su
 | › 04.06 – Entretien et équipements des forces aériennes | 3 393 197 572 | 64 647 326 |  |  | 3 457 844 898 | 51 193 992 |
 | › 04.09 – Service industriel aéronautique (SIAé) |  |  |  |  |  |  |
 | 05 – Logistique et soutien interarmées | 1 493 601 550 | 71 731 660 | 457 896 |  | 1 565 791 106 | 202 237 573 |
-| 05.80 – Fonction santé | 156 523 454 | 28 679 778 | 457 896 |  | 185 661 128 | 172 819 746 |
-| 05.82 – Soutien des forces par les bases de défense | 659 326 267 | 4 833 283 |  |  | 664 159 550 | 11 350 827 |
-| 05.83 – Soutiens complémentaires | 138 176 953 |  |  |  | 138 176 953 |  |
-| 05.84 – Service interarmées des munitions | 12 899 226 | 19 547 102 |  |  | 32 446 328 | 200 000 |
-| 05.85 – Service du commissariat aux armées | 526 675 650 | 18 671 497 |  |  | 545 347 147 | 17 867 000 |
+| › 05.80 – Fonction santé | 156 523 454 | 28 679 778 | 457 896 |  | 185 661 128 | 172 819 746 |
+| › 05.82 – Soutien des forces par les bases de défense | 659 326 267 | 4 833 283 |  |  | 664 159 550 | 11 350 827 |
+| › 05.83 – Soutiens complémentaires | 138 176 953 |  |  |  | 138 176 953 |  |
+| › 05.84 – Service interarmées des munitions | 12 899 226 | 19 547 102 |  |  | 32 446 328 | 200 000 |
+| › 05.85 – Service du commissariat aux armées | 526 675 650 | 18 671 497 |  |  | 545 347 147 | 17 867 000 |
 | 06 – Surcoûts liés aux opérations extérieures | 560 000 000 |  | 40 000 000 |  | 600 000 000 | 30 000 000 |
 | 07 – Surcoûts liés aux opérations intérieures |  |  |  |  |  |  |
 | Total | 14 185 094 209 | 592 546 444 | 205 194 759 | 701 000 | 14 983 536 412 | 327 331 310 |
@@ -3063,11 +3063,11 @@ Ce taux est prévu à 43 % dès 2019 et gagne huit points en cible l’année su
 | › 04.06 – Entretien et équipements des forces aériennes | 1 556 391 770 | 59 300 250 |  |  | 1 615 692 020 | 82 989 904 |
 | › 04.09 – Service industriel aéronautique (SIAé) |  |  |  |  |  |  |
 | 05 – Logistique et soutien interarmées | 1 404 359 354 | 53 414 962 | 475 621 |  | 1 458 249 937 | 183 773 025 |
-| 05.80 – Fonction santé | 96 425 326 | 29 428 719 | 475 621 |  | 126 329 666 | 155 597 025 |
-| 05.82 – Soutien des forces par les bases de défense | 668 872 861 | 2 700 000 |  |  | 671 572 861 | 10 686 000 |
-| 05.83 – Soutiens complémentaires | 138 510 815 |  |  |  | 138 510 815 |  |
-| 05.84 – Service interarmées des munitions | 20 544 558 | 2 992 825 |  |  | 23 537 383 | 220 000 |
-| 05.85 – Service du commissariat aux armées | 480 005 794 | 18 293 418 |  |  | 498 299 212 | 17 270 000 |
+| › 05.80 – Fonction santé | 96 425 326 | 29 428 719 | 475 621 |  | 126 329 666 | 155 597 025 |
+| › 05.82 – Soutien des forces par les bases de défense | 668 872 861 | 2 700 000 |  |  | 671 572 861 | 10 686 000 |
+| › 05.83 – Soutiens complémentaires | 138 510 815 |  |  |  | 138 510 815 |  |
+| › 05.84 – Service interarmées des munitions | 20 544 558 | 2 992 825 |  |  | 23 537 383 | 220 000 |
+| › 05.85 – Service du commissariat aux armées | 480 005 794 | 18 293 418 |  |  | 498 299 212 | 17 270 000 |
 | 06 – Surcoûts liés aux opérations extérieures | 370 300 000 |  | 34 700 000 |  | 405 000 000 | 30 000 000 |
 | 07 – Surcoûts liés aux opérations intérieures |  |  |  |  |  |  |
 | Total | 7 365 621 303 | 506 737 613 | 193 832 558 | 689 000 | 8 066 880 474 | 376 499 788 |
@@ -7122,40 +7122,40 @@ La politique volontariste du ministère en faveur du recrutement et du maintien 
 | 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces " | 2 010 650 569 |  |  |  |  | 2 010 650 569 |  |
 | › 53.01 – Soutien aux opérations d'armement | 2 010 650 569 |  |  |  |  | 2 010 650 569 |  |
 | 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 1 310 148 863 |  |  |  |  | 1 310 148 863 |  |
-| 54.01 – Commandement des armées | 161 638 039 |  |  |  |  | 161 638 039 |  |
-| 54.02 – Organismes interarmées à vocation opérationnelle | 233 231 747 |  |  |  |  | 233 231 747 |  |
-| 54.03 – Organismes interarmées à vocation prospective et maîtrise des armements | 16 989 729 |  |  |  |  | 16 989 729 |  |
-| 54.04 – Enseignement interarmées | 143 912 591 |  |  |  |  | 143 912 591 |  |
-| 54.05 – EMA / Relations internationales militaires / PPE | 86 786 810 |  |  |  |  | 86 786 810 |  |
-| 54.06 – Renseignement d'intérêt militaire | 169 802 115 |  |  |  |  | 169 802 115 |  |
-| 54.07 – Systèmes d'information et de communication | 497 787 832 |  |  |  |  | 497 787 832 |  |
+| › 54.01 – Commandement des armées | 161 638 039 |  |  |  |  | 161 638 039 |  |
+| › 54.02 – Organismes interarmées à vocation opérationnelle | 233 231 747 |  |  |  |  | 233 231 747 |  |
+| › 54.03 – Organismes interarmées à vocation prospective et maîtrise des armements | 16 989 729 |  |  |  |  | 16 989 729 |  |
+| › 54.04 – Enseignement interarmées | 143 912 591 |  |  |  |  | 143 912 591 |  |
+| › 54.05 – EMA / Relations internationales militaires / PPE | 86 786 810 |  |  |  |  | 86 786 810 |  |
+| › 54.06 – Renseignement d'intérêt militaire | 169 802 115 |  |  |  |  | 169 802 115 |  |
+| › 54.07 – Systèmes d'information et de communication | 497 787 832 |  |  |  |  | 497 787 832 |  |
 | 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 7 151 721 241 |  |  |  |  | 7 151 721 241 | 938 849 |
-| 55.01 – Ressources humaines des forces terrestres | 7 151 721 241 |  |  |  |  | 7 151 721 241 | 938 849 |
+| › 55.01 – Ressources humaines des forces terrestres | 7 151 721 241 |  |  |  |  | 7 151 721 241 | 938 849 |
 | 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 430 588 284 |  |  |  |  | 2 430 588 284 |  |
-| 56.01 – Ressources humaines des forces navales | 2 430 588 284 |  |  |  |  | 2 430 588 284 |  |
-| 56.02 – Rémunérations des ouvriers de l'Etat de la DCNS | 0 |  |  |  |  | 0 |  |
+| › 56.01 – Ressources humaines des forces navales | 2 430 588 284 |  |  |  |  | 2 430 588 284 |  |
+| › 56.02 – Rémunérations des ouvriers de l'Etat de la DCNS | 0 |  |  |  |  | 0 |  |
 | 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 477 678 633 |  |  |  |  | 2 477 678 633 |  |
-| 57.01 – Ressources humaines des forces aériennes | 2 477 678 633 |  |  |  |  | 2 477 678 633 |  |
-| 57.02 – Service industriel aéronautique(SIAé) | 0 |  |  |  |  | 0 |  |
+| › 57.01 – Ressources humaines des forces aériennes | 2 477 678 633 |  |  |  |  | 2 477 678 633 |  |
+| › 57.02 – Service industriel aéronautique(SIAé) | 0 |  |  |  |  | 0 |  |
 | 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 666 451 914 |  |  |  |  | 2 666 451 914 | 257 694 695 |
-| 58.01 – Fonction pétrolière | 131 039 369 |  |  |  |  | 131 039 369 |  |
-| 58.02 – Logistique et soutien interarmées / CICoS | 59 412 751 |  |  |  |  | 59 412 751 |  |
-| 58.03 – Soutiens complémentaires | 0 |  |  |  |  | 0 |  |
-| 58.04 – Service interarmées des munitions | 90 872 174 |  |  |  |  | 90 872 174 |  |
-| 58.05 – Service du commissariat des armées | 1 501 505 604 |  |  |  |  | 1 501 505 604 |  |
-| 58.06 – Fonction santé | 883 622 016 |  |  |  |  | 883 622 016 | 257 694 695 |
+| › 58.01 – Fonction pétrolière | 131 039 369 |  |  |  |  | 131 039 369 |  |
+| › 58.02 – Logistique et soutien interarmées / CICoS | 59 412 751 |  |  |  |  | 59 412 751 |  |
+| › 58.03 – Soutiens complémentaires | 0 |  |  |  |  | 0 |  |
+| › 58.04 – Service interarmées des munitions | 90 872 174 |  |  |  |  | 90 872 174 |  |
+| › 58.05 – Service du commissariat des armées | 1 501 505 604 |  |  |  |  | 1 501 505 604 |  |
+| › 58.06 – Fonction santé | 883 622 016 |  |  |  |  | 883 622 016 | 257 694 695 |
 | 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 350 000 000 |  |  |  |  | 350 000 000 |  |
-| 59.01 – Surcoûts liés aux opérations extérieures | 250 000 000 |  |  |  |  | 250 000 000 |  |
-| 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 |  |  |  |  | 100 000 000 |  |
+| › 59.01 – Surcoûts liés aux opérations extérieures | 250 000 000 |  |  |  |  | 250 000 000 |  |
+| › 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 |  |  |  |  | 100 000 000 |  |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 486 347 835 |  |  |  |  | 486 347 835 |  |
 | 61 – Action sociale, chômage et pensions | 293 144 861 |  |  |  |  | 293 144 861 |  |
-| 61.01 – Actions sociales et autres politiques des ressources humaines | 164 819 549 |  |  |  |  | 164 819 549 |  |
-| 61.02 – Reconversion des personnels militaires - Chômage | 122 698 798 |  |  |  |  | 122 698 798 |  |
-| 61.03 – Reconversion des personnels civils - Chômage | 5 626 514 |  |  |  |  | 5 626 514 |  |
+| › 61.01 – Actions sociales et autres politiques des ressources humaines | 164 819 549 |  |  |  |  | 164 819 549 |  |
+| › 61.02 – Reconversion des personnels militaires - Chômage | 122 698 798 |  |  |  |  | 122 698 798 |  |
+| › 61.03 – Reconversion des personnels civils - Chômage | 5 626 514 |  |  |  |  | 5 626 514 |  |
 | 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | 40 615 311 |  |  |  |  | 40 615 311 |  |
 | 63 – Restructurations - RH | 60 753 214 |  |  |  |  | 60 753 214 |  |
-| 63.01 – Restructurations Personnels civils | 25 122 698 |  |  |  |  | 25 122 698 |  |
-| 63.02 – Restructurations Personnels militaires | 35 630 516 |  |  |  |  | 35 630 516 |  |
+| › 63.01 – Restructurations Personnels civils | 25 122 698 |  |  |  |  | 25 122 698 |  |
+| › 63.02 – Restructurations Personnels militaires | 35 630 516 |  |  |  |  | 35 630 516 |  |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | 396 567 478 |  |  |  |  | 396 567 478 |  |
 | › 64.01 – Personnel du SGA employeur | 293 580 528 |  |  |  |  | 293 580 528 |  |
 | › 64.07 – Personnel de l'action sociale | 57 085 724 |  |  |  |  | 57 085 724 |  |
@@ -7191,36 +7191,36 @@ La politique volontariste du ministère en faveur du recrutement et du maintien 
 | 04 – Politique immobilière |  | 320 040 942 | 1 449 507 633 | 6 840 000 | 9 000 000 | 1 785 388 575 | 4 866 667 |
 | 05 – Systèmes d'information, d'administration et de gestion |  | 105 451 035 | 62 969 106 |  |  | 168 420 141 |  |
 | 06 – Politiques des ressources humaines |  | 152 361 233 | 203 950 | 58 000 |  | 152 623 183 | 2 040 009 |
-| 06.03 – Reconversion |  | 36 500 388 | 100 000 | 58 000 |  | 36 658 388 |  |
-| 06.04 – Action sociale et autres politiques de ressources humaines (hors rémunérations des agents) |  | 115 860 845 | 103 950 |  |  | 115 964 795 | 2 040 009 |
+| › 06.03 – Reconversion |  | 36 500 388 | 100 000 | 58 000 |  | 36 658 388 |  |
+| › 06.04 – Action sociale et autres politiques de ressources humaines (hors rémunérations des agents) |  | 115 860 845 | 103 950 |  |  | 115 964 795 | 2 040 009 |
 | 08 – Politique culturelle et éducative |  | 25 893 691 |  | 609 328 | 19 600 335 | 46 103 354 | 160 000 |
-| 08.01 – Actions culturelles et mise en valeur du patrimoine |  | 22 682 409 |  | 609 328 | 19 600 335 | 42 892 072 |  |
-| 08.02 – Gestion et communication des archives historiques de la défense |  | 3 211 282 |  |  |  | 3 211 282 | 160 000 |
+| › 08.01 – Actions culturelles et mise en valeur du patrimoine |  | 22 682 409 |  | 609 328 | 19 600 335 | 42 892 072 |  |
+| › 08.02 – Gestion et communication des archives historiques de la défense |  | 3 211 282 |  |  |  | 3 211 282 | 160 000 |
 | 10 – Restructurations |  | 4 513 595 | 56 102 413 | 11 555 523 | 1 500 000 | 73 671 531 |  |
 | 11 – Pilotage, soutien et communication |  | 360 322 011 | 56 475 736 |  | 535 000 | 417 332 747 | 1 567 000 |
 | 50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 585 363 821 |  |  |  |  | 585 363 821 |  |
-| 50.01 – Renseignement extérieur | 465 281 828 |  |  |  |  | 465 281 828 |  |
-| 50.02 – Renseignement de sécurité et de défense | 120 081 993 |  |  |  |  | 120 081 993 |  |
+| › 50.01 – Renseignement extérieur | 465 281 828 |  |  |  |  | 465 281 828 |  |
+| › 50.02 – Renseignement de sécurité et de défense | 120 081 993 |  |  |  |  | 120 081 993 |  |
 | 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 24 477 489 |  |  |  |  | 24 477 489 |  |
-| 51.01 – DGRIS / Administration centrale | 24 477 489 |  |  |  |  | 24 477 489 |  |
+| › 51.01 – DGRIS / Administration centrale | 24 477 489 |  |  |  |  | 24 477 489 |  |
 | 52 – Relations internationales | 68 250 116 |  |  |  |  | 68 250 116 |  |
-| 52.01 – DGA / Soutien aux exportations | 5 232 536 |  |  |  |  | 5 232 536 |  |
-| 52.02 – DGRIS / Diplomatie de défense | 63 017 580 |  |  |  |  | 63 017 580 |  |
+| › 52.01 – DGA / Soutien aux exportations | 5 232 536 |  |  |  |  | 5 232 536 |  |
+| › 52.02 – DGRIS / Diplomatie de défense | 63 017 580 |  |  |  |  | 63 017 580 |  |
 | 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces " | 2 010 650 569 |  |  |  |  | 2 010 650 569 |  |
-| 53.01 – Soutien aux opérations d'armement | 2 010 650 569 |  |  |  |  | 2 010 650 569 |  |
+| › 53.01 – Soutien aux opérations d'armement | 2 010 650 569 |  |  |  |  | 2 010 650 569 |  |
 | 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 1 310 148 863 |  |  |  |  | 1 310 148 863 |  |
-| 54.01 – Commandement des armées | 161 638 039 |  |  |  |  | 161 638 039 |  |
-| 54.02 – Organismes interarmées à vocation opérationnelle | 233 231 747 |  |  |  |  | 233 231 747 |  |
-| 54.03 – Organismes interarmées à vocation prospective et maîtrise des armements | 16 989 729 |  |  |  |  | 16 989 729 |  |
-| 54.04 – Enseignement interarmées | 143 912 591 |  |  |  |  | 143 912 591 |  |
-| 54.05 – EMA / Relations internationales militaires / PPE | 86 786 810 |  |  |  |  | 86 786 810 |  |
-| 54.06 – Renseignement d'intérêt militaire | 169 802 115 |  |  |  |  | 169 802 115 |  |
-| 54.07 – Systèmes d'information et de communication | 497 787 832 |  |  |  |  | 497 787 832 |  |
+| › 54.01 – Commandement des armées | 161 638 039 |  |  |  |  | 161 638 039 |  |
+| › 54.02 – Organismes interarmées à vocation opérationnelle | 233 231 747 |  |  |  |  | 233 231 747 |  |
+| › 54.03 – Organismes interarmées à vocation prospective et maîtrise des armements | 16 989 729 |  |  |  |  | 16 989 729 |  |
+| › 54.04 – Enseignement interarmées | 143 912 591 |  |  |  |  | 143 912 591 |  |
+| › 54.05 – EMA / Relations internationales militaires / PPE | 86 786 810 |  |  |  |  | 86 786 810 |  |
+| › 54.06 – Renseignement d'intérêt militaire | 169 802 115 |  |  |  |  | 169 802 115 |  |
+| › 54.07 – Systèmes d'information et de communication | 497 787 832 |  |  |  |  | 497 787 832 |  |
 | 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 7 151 721 241 |  |  |  |  | 7 151 721 241 | 938 849 |
-| 55.01 – Ressources humaines des forces terrestres | 7 151 721 241 |  |  |  |  | 7 151 721 241 | 938 849 |
+| › 55.01 – Ressources humaines des forces terrestres | 7 151 721 241 |  |  |  |  | 7 151 721 241 | 938 849 |
 | 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 430 588 284 |  |  |  |  | 2 430 588 284 |  |
-| 56.01 – Ressources humaines des forces navales | 2 430 588 284 |  |  |  |  | 2 430 588 284 |  |
-| 56.02 – Rémunérations des ouvriers de l'Etat de la DCNS | 0 |  |  |  |  | 0 |  |
+| › 56.01 – Ressources humaines des forces navales | 2 430 588 284 |  |  |  |  | 2 430 588 284 |  |
+| › 56.02 – Rémunérations des ouvriers de l'Etat de la DCNS | 0 |  |  |  |  | 0 |  |
 | 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 477 678 633 |  |  |  |  | 2 477 678 633 |  |
 | › 57.01 – Ressources humaines des forces aériennes | 2 477 678 633 |  |  |  |  | 2 477 678 633 |  |
 | › 57.02 – Service industriel aéronautique(SIAé) | 0 |  |  |  |  | 0 |  |
@@ -7249,19 +7249,19 @@ La politique volontariste du ministère en faveur du recrutement et du maintien 
 | › 64.08 – Personnel de l'agence de reconversion de la Défense | 45 901 226 |  |  |  |  | 45 901 226 |  |
 | 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | 90 633 552 |  |  |  |  | 90 633 552 |  |
 | 66 – Rayonnement et contribution extérieure | 24 827 402 |  |  |  |  | 24 827 402 |  |
-| 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 0 |  |  |  |  | 0 |  |
-| 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 23 730 417 |  |  |  |  | 23 730 417 |  |
-| 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | 0 |  |  |  |  | 0 |  |
-| 66.04 – Pilotage, soutien et communication - Présidence de la République | 0 |  |  |  |  | 0 |  |
-| 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 096 985 |  |  |  |  | 1 096 985 |  |
+| › 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 0 |  |  |  |  | 0 |  |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 23 730 417 |  |  |  |  | 23 730 417 |  |
+| › 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | 0 |  |  |  |  | 0 |  |
+| › 66.04 – Pilotage, soutien et communication - Présidence de la République | 0 |  |  |  |  | 0 |  |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 096 985 |  |  |  |  | 1 096 985 |  |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 83 724 183 |  |  |  |  | 83 724 183 |  |
-| 67.01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la Défense - Cabinet du Secrétaire d'Etat aux anciens combattants - Bureau des Officiers Généraux | 33 315 312 |  |  |  |  | 33 315 312 |  |
-| 67.02 – Contrôle général des armées | 22 238 970 |  |  |  |  | 22 238 970 |  |
-| 67.03 – Direction Générale du Numérique et des systèmes d'information et de communication (libellé modifié) | 5 500 425 |  |  |  |  | 5 500 425 |  |
-| 67.04 – Délégation à l'Information et la Communication de la Défense | 10 032 354 |  |  |  |  | 10 032 354 |  |
-| 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 183 495 |  |  |  |  | 5 183 495 |  |
-| 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 5 449 461 |  |  |  |  | 5 449 461 |  |
-| 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 004 166 |  |  |  |  | 2 004 166 |  |
+| › 67.01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la Défense - Cabinet du Secrétaire d'Etat aux anciens combattants - Bureau des Officiers Généraux | 33 315 312 |  |  |  |  | 33 315 312 |  |
+| › 67.02 – Contrôle général des armées | 22 238 970 |  |  |  |  | 22 238 970 |  |
+| › 67.03 – Direction Générale du Numérique et des systèmes d'information et de communication (libellé modifié) | 5 500 425 |  |  |  |  | 5 500 425 |  |
+| › 67.04 – Délégation à l'Information et la Communication de la Défense | 10 032 354 |  |  |  |  | 10 032 354 |  |
+| › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 183 495 |  |  |  |  | 5 183 495 |  |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 5 449 461 |  |  |  |  | 5 449 461 |  |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 004 166 |  |  |  |  | 2 004 166 |  |
 | Total | 20 551 944 766 | 968 582 507 | 1 625 258 838 | 19 062 851 | 30 635 335 | 23 195 484 297 | 267 267 220 |
 <!-- /tableau -->
 
@@ -7301,40 +7301,40 @@ La politique volontariste du ministère en faveur du recrutement et du maintien 
 | 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces " | 1 991 994 214 |  |  |  |  | 1 991 994 214 |  |
 | › 53.01 – Soutien aux opérations d'armement | 1 991 994 214 |  |  |  |  | 1 991 994 214 |  |
 | 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 1 272 543 421 |  |  |  |  | 1 272 543 421 |  |
-| 54.01 – Commandement des armées | 113 771 855 |  |  |  |  | 113 771 855 |  |
-| 54.02 – Organismes interarmées à vocation opérationnelle | 211 652 890 |  |  |  |  | 211 652 890 |  |
-| 54.03 – Organismes interarmées à vocation prospective et maîtrise des armements | 47 554 850 |  |  |  |  | 47 554 850 |  |
-| 54.04 – Enseignement interarmées | 49 162 328 |  |  |  |  | 49 162 328 |  |
-| 54.05 – EMA / Relations internationales militaires / PPE | 143 526 788 |  |  |  |  | 143 526 788 |  |
-| 54.06 – Renseignement d'intérêt militaire | 170 633 545 |  |  |  |  | 170 633 545 |  |
-| 54.07 – Systèmes d'information et de communication | 536 241 165 |  |  |  |  | 536 241 165 |  |
+| › 54.01 – Commandement des armées | 113 771 855 |  |  |  |  | 113 771 855 |  |
+| › 54.02 – Organismes interarmées à vocation opérationnelle | 211 652 890 |  |  |  |  | 211 652 890 |  |
+| › 54.03 – Organismes interarmées à vocation prospective et maîtrise des armements | 47 554 850 |  |  |  |  | 47 554 850 |  |
+| › 54.04 – Enseignement interarmées | 49 162 328 |  |  |  |  | 49 162 328 |  |
+| › 54.05 – EMA / Relations internationales militaires / PPE | 143 526 788 |  |  |  |  | 143 526 788 |  |
+| › 54.06 – Renseignement d'intérêt militaire | 170 633 545 |  |  |  |  | 170 633 545 |  |
+| › 54.07 – Systèmes d'information et de communication | 536 241 165 |  |  |  |  | 536 241 165 |  |
 | 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 7 188 750 710 |  |  |  |  | 7 188 750 710 | 1 040 000 |
-| 55.01 – Ressources humaines des forces terrestres | 7 188 750 710 |  |  |  |  | 7 188 750 710 | 1 040 000 |
+| › 55.01 – Ressources humaines des forces terrestres | 7 188 750 710 |  |  |  |  | 7 188 750 710 | 1 040 000 |
 | 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 335 352 642 |  |  |  |  | 2 335 352 642 |  |
-| 56.01 – Ressources humaines des forces navales | 2 335 352 642 |  |  |  |  | 2 335 352 642 |  |
-| 56.02 – Rémunérations des ouvriers de l'Etat de la DCNS |  |  |  |  |  |  |  |
+| › 56.01 – Ressources humaines des forces navales | 2 335 352 642 |  |  |  |  | 2 335 352 642 |  |
+| › 56.02 – Rémunérations des ouvriers de l'Etat de la DCNS |  |  |  |  |  |  |  |
 | 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 493 308 054 |  |  |  |  | 2 493 308 054 |  |
-| 57.01 – Ressources humaines des forces aériennes | 2 493 308 054 |  |  |  |  | 2 493 308 054 |  |
-| 57.02 – Service industriel aéronautique(SIAé) |  |  |  |  |  |  |  |
+| › 57.01 – Ressources humaines des forces aériennes | 2 493 308 054 |  |  |  |  | 2 493 308 054 |  |
+| › 57.02 – Service industriel aéronautique(SIAé) |  |  |  |  |  |  |  |
 | 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 551 080 299 |  |  |  |  | 2 551 080 299 | 274 291 079 |
-| 58.01 – Fonction pétrolière | 123 982 019 |  |  |  |  | 123 982 019 |  |
-| 58.02 – Logistique et soutien interarmées / CICoS | 38 588 034 |  |  |  |  | 38 588 034 |  |
-| 58.03 – Soutiens complémentaires |  |  |  |  |  |  |  |
-| 58.04 – Service interarmées des munitions | 82 718 183 |  |  |  |  | 82 718 183 |  |
-| 58.05 – Service du commissariat des armées | 1 469 033 508 |  |  |  |  | 1 469 033 508 |  |
-| 58.06 – Fonction santé | 836 758 555 |  |  |  |  | 836 758 555 | 274 291 079 |
+| › 58.01 – Fonction pétrolière | 123 982 019 |  |  |  |  | 123 982 019 |  |
+| › 58.02 – Logistique et soutien interarmées / CICoS | 38 588 034 |  |  |  |  | 38 588 034 |  |
+| › 58.03 – Soutiens complémentaires |  |  |  |  |  |  |  |
+| › 58.04 – Service interarmées des munitions | 82 718 183 |  |  |  |  | 82 718 183 |  |
+| › 58.05 – Service du commissariat des armées | 1 469 033 508 |  |  |  |  | 1 469 033 508 |  |
+| › 58.06 – Fonction santé | 836 758 555 |  |  |  |  | 836 758 555 | 274 291 079 |
 | 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 286 000 000 |  |  |  |  | 286 000 000 |  |
-| 59.01 – Surcoûts liés aux opérations extérieures | 245 000 000 |  |  |  |  | 245 000 000 |  |
-| 59.02 – Surcoûts liés aux opérations intérieures | 41 000 000 |  |  |  |  | 41 000 000 |  |
+| › 59.01 – Surcoûts liés aux opérations extérieures | 245 000 000 |  |  |  |  | 245 000 000 |  |
+| › 59.02 – Surcoûts liés aux opérations intérieures | 41 000 000 |  |  |  |  | 41 000 000 |  |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 464 425 044 |  |  |  |  | 464 425 044 |  |
 | 61 – Action sociale, chômage et pensions | 307 787 556 |  |  |  |  | 307 787 556 |  |
-| 61.01 – Actions sociales et autres politiques des ressources humaines | 173 733 246 |  |  |  |  | 173 733 246 |  |
-| 61.02 – Reconversion des personnels militaires - Chômage | 128 406 400 |  |  |  |  | 128 406 400 |  |
-| 61.03 – Reconversion des personnels civils - Chômage | 5 647 910 |  |  |  |  | 5 647 910 |  |
+| › 61.01 – Actions sociales et autres politiques des ressources humaines | 173 733 246 |  |  |  |  | 173 733 246 |  |
+| › 61.02 – Reconversion des personnels militaires - Chômage | 128 406 400 |  |  |  |  | 128 406 400 |  |
+| › 61.03 – Reconversion des personnels civils - Chômage | 5 647 910 |  |  |  |  | 5 647 910 |  |
 | 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | 38 060 246 |  |  |  |  | 38 060 246 |  |
 | 63 – Restructurations - RH | 72 820 420 |  |  |  |  | 72 820 420 |  |
-| 63.01 – Restructurations Personnels civils | 32 856 355 |  |  |  |  | 32 856 355 |  |
-| 63.02 – Restructurations Personnels militaires | 39 964 065 |  |  |  |  | 39 964 065 |  |
+| › 63.01 – Restructurations Personnels civils | 32 856 355 |  |  |  |  | 32 856 355 |  |
+| › 63.02 – Restructurations Personnels militaires | 39 964 065 |  |  |  |  | 39 964 065 |  |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | 402 307 209 |  |  |  |  | 402 307 209 |  |
 | › 64.01 – Personnel du SGA employeur | 296 692 685 |  |  |  |  | 296 692 685 |  |
 | › 64.07 – Personnel de l'action sociale | 57 421 879 |  |  |  |  | 57 421 879 |  |
@@ -7370,36 +7370,36 @@ La politique volontariste du ministère en faveur du recrutement et du maintien 
 | 04 – Politique immobilière |  | 316 482 579 | 1 402 036 898 | 9 640 000 | 16 000 000 | 1 744 159 477 | 18 266 667 |
 | 05 – Systèmes d'information, d'administration et de gestion |  | 95 777 933 | 41 897 018 |  |  | 137 674 951 |  |
 | 06 – Politiques des ressources humaines |  | 152 570 914 | 401 052 | 58 812 |  | 153 030 778 | 2 568 978 |
-| 06.03 – Reconversion |  | 37 036 889 | 297 102 | 58 812 |  | 37 392 803 |  |
-| 06.04 – Action sociale et autres politiques de ressources humaines (hors rémunérations des agents) |  | 115 534 025 | 103 950 |  |  | 115 637 975 | 2 568 978 |
+| › 06.03 – Reconversion |  | 37 036 889 | 297 102 | 58 812 |  | 37 392 803 |  |
+| › 06.04 – Action sociale et autres politiques de ressources humaines (hors rémunérations des agents) |  | 115 534 025 | 103 950 |  |  | 115 637 975 | 2 568 978 |
 | 08 – Politique culturelle et éducative |  | 25 166 472 |  | 620 899 | 11 769 738 | 37 557 109 | 250 000 |
-| 08.01 – Actions culturelles et mise en valeur du patrimoine |  | 21 555 714 |  | 620 899 | 11 769 738 | 33 946 351 | 60 000 |
-| 08.02 – Gestion et communication des archives historiques de la défense |  | 3 610 758 |  |  |  | 3 610 758 | 190 000 |
+| › 08.01 – Actions culturelles et mise en valeur du patrimoine |  | 21 555 714 |  | 620 899 | 11 769 738 | 33 946 351 | 60 000 |
+| › 08.02 – Gestion et communication des archives historiques de la défense |  | 3 610 758 |  |  |  | 3 610 758 | 190 000 |
 | 10 – Restructurations |  | 4 791 155 | 45 784 864 | 14 461 591 | 1 500 000 | 66 537 610 |  |
 | 11 – Pilotage, soutien et communication |  | 349 911 826 | 66 367 488 |  | 3 503 000 | 419 782 314 | 1 582 000 |
 | 50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 568 219 273 |  |  |  |  | 568 219 273 |  |
-| 50.01 – Renseignement extérieur | 447 273 466 |  |  |  |  | 447 273 466 |  |
-| 50.02 – Renseignement de sécurité et de défense | 120 945 807 |  |  |  |  | 120 945 807 |  |
+| › 50.01 – Renseignement extérieur | 447 273 466 |  |  |  |  | 447 273 466 |  |
+| › 50.02 – Renseignement de sécurité et de défense | 120 945 807 |  |  |  |  | 120 945 807 |  |
 | 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 25 279 064 |  |  |  |  | 25 279 064 |  |
-| 51.01 – DGRIS / Administration centrale | 25 279 064 |  |  |  |  | 25 279 064 |  |
+| › 51.01 – DGRIS / Administration centrale | 25 279 064 |  |  |  |  | 25 279 064 |  |
 | 52 – Relations internationales | 86 469 979 |  |  |  |  | 86 469 979 |  |
-| 52.01 – DGA / Soutien aux exportations | 7 717 262 |  |  |  |  | 7 717 262 |  |
-| 52.02 – DGRIS / Diplomatie de défense | 78 752 717 |  |  |  |  | 78 752 717 |  |
+| › 52.01 – DGA / Soutien aux exportations | 7 717 262 |  |  |  |  | 7 717 262 |  |
+| › 52.02 – DGRIS / Diplomatie de défense | 78 752 717 |  |  |  |  | 78 752 717 |  |
 | 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces " | 1 991 994 214 |  |  |  |  | 1 991 994 214 |  |
-| 53.01 – Soutien aux opérations d'armement | 1 991 994 214 |  |  |  |  | 1 991 994 214 |  |
+| › 53.01 – Soutien aux opérations d'armement | 1 991 994 214 |  |  |  |  | 1 991 994 214 |  |
 | 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 1 272 543 421 |  |  |  |  | 1 272 543 421 |  |
-| 54.01 – Commandement des armées | 113 771 855 |  |  |  |  | 113 771 855 |  |
-| 54.02 – Organismes interarmées à vocation opérationnelle | 211 652 890 |  |  |  |  | 211 652 890 |  |
-| 54.03 – Organismes interarmées à vocation prospective et maîtrise des armements | 47 554 850 |  |  |  |  | 47 554 850 |  |
-| 54.04 – Enseignement interarmées | 49 162 328 |  |  |  |  | 49 162 328 |  |
-| 54.05 – EMA / Relations internationales militaires / PPE | 143 526 788 |  |  |  |  | 143 526 788 |  |
-| 54.06 – Renseignement d'intérêt militaire | 170 633 545 |  |  |  |  | 170 633 545 |  |
-| 54.07 – Systèmes d'information et de communication | 536 241 165 |  |  |  |  | 536 241 165 |  |
+| › 54.01 – Commandement des armées | 113 771 855 |  |  |  |  | 113 771 855 |  |
+| › 54.02 – Organismes interarmées à vocation opérationnelle | 211 652 890 |  |  |  |  | 211 652 890 |  |
+| › 54.03 – Organismes interarmées à vocation prospective et maîtrise des armements | 47 554 850 |  |  |  |  | 47 554 850 |  |
+| › 54.04 – Enseignement interarmées | 49 162 328 |  |  |  |  | 49 162 328 |  |
+| › 54.05 – EMA / Relations internationales militaires / PPE | 143 526 788 |  |  |  |  | 143 526 788 |  |
+| › 54.06 – Renseignement d'intérêt militaire | 170 633 545 |  |  |  |  | 170 633 545 |  |
+| › 54.07 – Systèmes d'information et de communication | 536 241 165 |  |  |  |  | 536 241 165 |  |
 | 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 7 188 750 710 |  |  |  |  | 7 188 750 710 | 1 040 000 |
-| 55.01 – Ressources humaines des forces terrestres | 7 188 750 710 |  |  |  |  | 7 188 750 710 | 1 040 000 |
+| › 55.01 – Ressources humaines des forces terrestres | 7 188 750 710 |  |  |  |  | 7 188 750 710 | 1 040 000 |
 | 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 335 352 642 |  |  |  |  | 2 335 352 642 |  |
-| 56.01 – Ressources humaines des forces navales | 2 335 352 642 |  |  |  |  | 2 335 352 642 |  |
-| 56.02 – Rémunérations des ouvriers de l'Etat de la DCNS |  |  |  |  |  |  |  |
+| › 56.01 – Ressources humaines des forces navales | 2 335 352 642 |  |  |  |  | 2 335 352 642 |  |
+| › 56.02 – Rémunérations des ouvriers de l'Etat de la DCNS |  |  |  |  |  |  |  |
 | 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 493 308 054 |  |  |  |  | 2 493 308 054 |  |
 | › 57.01 – Ressources humaines des forces aériennes | 2 493 308 054 |  |  |  |  | 2 493 308 054 |  |
 | › 57.02 – Service industriel aéronautique(SIAé) |  |  |  |  |  |  |  |
@@ -7428,19 +7428,19 @@ La politique volontariste du ministère en faveur du recrutement et du maintien 
 | › 64.08 – Personnel de l'agence de reconversion de la Défense | 48 192 645 |  |  |  |  | 48 192 645 |  |
 | 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | 81 379 853 |  |  |  |  | 81 379 853 |  |
 | 66 – Rayonnement et contribution extérieure | 24 244 882 |  |  |  |  | 24 244 882 |  |
-| 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef |  |  |  |  |  |  |  |
-| 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 23 076 809 |  |  |  |  | 23 076 809 |  |
-| 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef |  |  |  |  |  |  |  |
-| 66.04 – Pilotage, soutien et communication - Présidence de la République |  |  |  |  |  |  |  |
-| 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 168 073 |  |  |  |  | 1 168 073 |  |
+| › 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef |  |  |  |  |  |  |  |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 23 076 809 |  |  |  |  | 23 076 809 |  |
+| › 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef |  |  |  |  |  |  |  |
+| › 66.04 – Pilotage, soutien et communication - Présidence de la République |  |  |  |  |  |  |  |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 168 073 |  |  |  |  | 1 168 073 |  |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 96 933 067 |  |  |  |  | 96 933 067 |  |
-| 67.01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la Défense - Cabinet du Secrétaire d'Etat aux anciens combattants - Bureau des Officiers Généraux | 44 000 637 |  |  |  |  | 44 000 637 |  |
-| 67.02 – Contrôle général des armées | 20 740 862 |  |  |  |  | 20 740 862 |  |
-| 67.03 – Direction Générale du Numérique et des systèmes d'information et de communication (libellé modifié) | 6 741 163 |  |  |  |  | 6 741 163 |  |
-| 67.04 – Délégation à l'Information et la Communication de la Défense | 10 920 642 |  |  |  |  | 10 920 642 |  |
-| 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 4 654 040 |  |  |  |  | 4 654 040 |  |
-| 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 7 510 266 |  |  |  |  | 7 510 266 |  |
-| 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 365 457 |  |  |  |  | 2 365 457 |  |
+| › 67.01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la Défense - Cabinet du Secrétaire d'Etat aux anciens combattants - Bureau des Officiers Généraux | 44 000 637 |  |  |  |  | 44 000 637 |  |
+| › 67.02 – Contrôle général des armées | 20 740 862 |  |  |  |  | 20 740 862 |  |
+| › 67.03 – Direction Générale du Numérique et des systèmes d'information et de communication (libellé modifié) | 6 741 163 |  |  |  |  | 6 741 163 |  |
+| › 67.04 – Délégation à l'Information et la Communication de la Défense | 10 920 642 |  |  |  |  | 10 920 642 |  |
+| › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 4 654 040 |  |  |  |  | 4 654 040 |  |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 7 510 266 |  |  |  |  | 7 510 266 |  |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 365 457 |  |  |  |  | 2 365 457 |  |
 | Total | 20 286 955 933 | 944 700 879 | 1 556 487 320 | 24 781 302 | 32 772 738 | 22 845 698 172 | 297 998 724 |
 <!-- /tableau -->
 
@@ -7551,51 +7551,51 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 | 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces " | 2 010 650 569 | 0 | 2 010 650 569 | 2 010 650 569 | 0 | 2 010 650 569 |
 | › 53-01 – Soutien aux opérations d'armement | 2 010 650 569 | 0 | 2 010 650 569 | 2 010 650 569 | 0 | 2 010 650 569 |
 | 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 1 310 148 863 | 0 | 1 310 148 863 | 1 310 148 863 | 0 | 1 310 148 863 |
-| 54-01 – Commandement des armées | 161 638 039 | 0 | 161 638 039 | 161 638 039 | 0 | 161 638 039 |
-| 54-02 – Organismes interarmées à vocation opérationnelle | 233 231 747 | 0 | 233 231 747 | 233 231 747 | 0 | 233 231 747 |
-| 54-03 – Organismes interarmées à vocation prospective et maîtrise des armements | 16 989 729 | 0 | 16 989 729 | 16 989 729 | 0 | 16 989 729 |
-| 54-04 – Enseignement interarmées | 143 912 591 | 0 | 143 912 591 | 143 912 591 | 0 | 143 912 591 |
-| 54-05 – EMA / Relations internationales militaires / PPE | 86 786 810 | 0 | 86 786 810 | 86 786 810 | 0 | 86 786 810 |
-| 54-06 – Renseignement d'intérêt militaire | 169 802 115 | 0 | 169 802 115 | 169 802 115 | 0 | 169 802 115 |
-| 54-07 – Systèmes d'information et de communication | 497 787 832 | 0 | 497 787 832 | 497 787 832 | 0 | 497 787 832 |
+| › 54-01 – Commandement des armées | 161 638 039 | 0 | 161 638 039 | 161 638 039 | 0 | 161 638 039 |
+| › 54-02 – Organismes interarmées à vocation opérationnelle | 233 231 747 | 0 | 233 231 747 | 233 231 747 | 0 | 233 231 747 |
+| › 54-03 – Organismes interarmées à vocation prospective et maîtrise des armements | 16 989 729 | 0 | 16 989 729 | 16 989 729 | 0 | 16 989 729 |
+| › 54-04 – Enseignement interarmées | 143 912 591 | 0 | 143 912 591 | 143 912 591 | 0 | 143 912 591 |
+| › 54-05 – EMA / Relations internationales militaires / PPE | 86 786 810 | 0 | 86 786 810 | 86 786 810 | 0 | 86 786 810 |
+| › 54-06 – Renseignement d'intérêt militaire | 169 802 115 | 0 | 169 802 115 | 169 802 115 | 0 | 169 802 115 |
+| › 54-07 – Systèmes d'information et de communication | 497 787 832 | 0 | 497 787 832 | 497 787 832 | 0 | 497 787 832 |
 | 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 7 151 721 241 | 0 | 7 151 721 241 | 7 151 721 241 | 0 | 7 151 721 241 |
-| 55-01 – Ressources humaines des forces terrestres | 7 151 721 241 | 0 | 7 151 721 241 | 7 151 721 241 | 0 | 7 151 721 241 |
+| › 55-01 – Ressources humaines des forces terrestres | 7 151 721 241 | 0 | 7 151 721 241 | 7 151 721 241 | 0 | 7 151 721 241 |
 | 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 430 588 284 | 0 | 2 430 588 284 | 2 430 588 284 | 0 | 2 430 588 284 |
-| 56-01 – Ressources humaines des forces navales | 2 430 588 284 | 0 | 2 430 588 284 | 2 430 588 284 | 0 | 2 430 588 284 |
-| 56-02 – Rémunérations des ouvriers de l'Etat de la DCNS | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 56-01 – Ressources humaines des forces navales | 2 430 588 284 | 0 | 2 430 588 284 | 2 430 588 284 | 0 | 2 430 588 284 |
+| › 56-02 – Rémunérations des ouvriers de l'Etat de la DCNS | 0 | 0 | 0 | 0 | 0 | 0 |
 | 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 477 678 633 | 0 | 2 477 678 633 | 2 477 678 633 | 0 | 2 477 678 633 |
-| 57-01 – Ressources humaines des forces aériennes | 2 477 678 633 | 0 | 2 477 678 633 | 2 477 678 633 | 0 | 2 477 678 633 |
-| 57-02 – Service industriel aéronautique(SIAé) | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 57-01 – Ressources humaines des forces aériennes | 2 477 678 633 | 0 | 2 477 678 633 | 2 477 678 633 | 0 | 2 477 678 633 |
+| › 57-02 – Service industriel aéronautique(SIAé) | 0 | 0 | 0 | 0 | 0 | 0 |
 | 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 666 451 914 | 0 | 2 666 451 914 | 2 666 451 914 | 0 | 2 666 451 914 |
-| 58-01 – Fonction pétrolière | 131 039 369 | 0 | 131 039 369 | 131 039 369 | 0 | 131 039 369 |
-| 58-02 – Logistique et soutien interarmées / CICoS | 59 412 751 | 0 | 59 412 751 | 59 412 751 | 0 | 59 412 751 |
-| 58-03 – Soutiens complémentaires | 0 | 0 | 0 | 0 | 0 | 0 |
-| 58-04 – Service interarmées des munitions | 90 872 174 | 0 | 90 872 174 | 90 872 174 | 0 | 90 872 174 |
-| 58-05 – Service du commissariat des armées | 1 501 505 604 | 0 | 1 501 505 604 | 1 501 505 604 | 0 | 1 501 505 604 |
-| 58-06 – Fonction santé | 883 622 016 | 0 | 883 622 016 | 883 622 016 | 0 | 883 622 016 |
+| › 58-01 – Fonction pétrolière | 131 039 369 | 0 | 131 039 369 | 131 039 369 | 0 | 131 039 369 |
+| › 58-02 – Logistique et soutien interarmées / CICoS | 59 412 751 | 0 | 59 412 751 | 59 412 751 | 0 | 59 412 751 |
+| › 58-03 – Soutiens complémentaires | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 58-04 – Service interarmées des munitions | 90 872 174 | 0 | 90 872 174 | 90 872 174 | 0 | 90 872 174 |
+| › 58-05 – Service du commissariat des armées | 1 501 505 604 | 0 | 1 501 505 604 | 1 501 505 604 | 0 | 1 501 505 604 |
+| › 58-06 – Fonction santé | 883 622 016 | 0 | 883 622 016 | 883 622 016 | 0 | 883 622 016 |
 | 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 350 000 000 | 0 | 350 000 000 | 350 000 000 | 0 | 350 000 000 |
-| 59-01 – Surcoûts liés aux opérations extérieures | 250 000 000 | 0 | 250 000 000 | 250 000 000 | 0 | 250 000 000 |
-| 59-02 – Surcoûts liés aux opérations intérieures | 100 000 000 | 0 | 100 000 000 | 100 000 000 | 0 | 100 000 000 |
+| › 59-01 – Surcoûts liés aux opérations extérieures | 250 000 000 | 0 | 250 000 000 | 250 000 000 | 0 | 250 000 000 |
+| › 59-02 – Surcoûts liés aux opérations intérieures | 100 000 000 | 0 | 100 000 000 | 100 000 000 | 0 | 100 000 000 |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 486 347 835 | 0 | 486 347 835 | 486 347 835 | 0 | 486 347 835 |
 | 61 – Action sociale, chômage et pensions | 293 144 861 | 0 | 293 144 861 | 293 144 861 | 0 | 293 144 861 |
-| 61-01 – Actions sociales et autres politiques des ressources humaines | 164 819 549 | 0 | 164 819 549 | 164 819 549 | 0 | 164 819 549 |
-| 61-02 – Reconversion des personnels militaires - Chômage | 122 698 798 | 0 | 122 698 798 | 122 698 798 | 0 | 122 698 798 |
-| 61-03 – Reconversion des personnels civils - Chômage | 5 626 514 | 0 | 5 626 514 | 5 626 514 | 0 | 5 626 514 |
+| › 61-01 – Actions sociales et autres politiques des ressources humaines | 164 819 549 | 0 | 164 819 549 | 164 819 549 | 0 | 164 819 549 |
+| › 61-02 – Reconversion des personnels militaires - Chômage | 122 698 798 | 0 | 122 698 798 | 122 698 798 | 0 | 122 698 798 |
+| › 61-03 – Reconversion des personnels civils - Chômage | 5 626 514 | 0 | 5 626 514 | 5 626 514 | 0 | 5 626 514 |
 | 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | 40 615 311 | 0 | 40 615 311 | 40 615 311 | 0 | 40 615 311 |
 | 63 – Restructurations - RH | 60 753 214 | 0 | 60 753 214 | 60 753 214 | 0 | 60 753 214 |
-| 63-01 – Restructurations Personnels civils | 25 122 698 | 0 | 25 122 698 | 25 122 698 | 0 | 25 122 698 |
-| 63-02 – Restructurations Personnels militaires | 35 630 516 | 0 | 35 630 516 | 35 630 516 | 0 | 35 630 516 |
+| › 63-01 – Restructurations Personnels civils | 25 122 698 | 0 | 25 122 698 | 25 122 698 | 0 | 25 122 698 |
+| › 63-02 – Restructurations Personnels militaires | 35 630 516 | 0 | 35 630 516 | 35 630 516 | 0 | 35 630 516 |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | 396 567 478 | 0 | 396 567 478 | 396 567 478 | 0 | 396 567 478 |
-| 64-01 – Personnel du SGA employeur | 293 580 528 | 0 | 293 580 528 | 293 580 528 | 0 | 293 580 528 |
-| 64-07 – Personnel de l'action sociale | 57 085 724 | 0 | 57 085 724 | 57 085 724 | 0 | 57 085 724 |
-| 64-08 – Personnel de l'agence de reconversion de la Défense | 45 901 226 | 0 | 45 901 226 | 45 901 226 | 0 | 45 901 226 |
+| › 64-01 – Personnel du SGA employeur | 293 580 528 | 0 | 293 580 528 | 293 580 528 | 0 | 293 580 528 |
+| › 64-07 – Personnel de l'action sociale | 57 085 724 | 0 | 57 085 724 | 57 085 724 | 0 | 57 085 724 |
+| › 64-08 – Personnel de l'agence de reconversion de la Défense | 45 901 226 | 0 | 45 901 226 | 45 901 226 | 0 | 45 901 226 |
 | 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | 90 633 552 | 0 | 90 633 552 | 90 633 552 | 0 | 90 633 552 |
 | 66 – Rayonnement et contribution extérieure | 24 827 402 | 0 | 24 827 402 | 24 827 402 | 0 | 24 827 402 |
-| 66-01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 |
-| 66-02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 23 730 417 | 0 | 23 730 417 | 23 730 417 | 0 | 23 730 417 |
-| 66-03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 |
-| 66-04 – Pilotage, soutien et communication - Présidence de la République | 0 | 0 | 0 | 0 | 0 | 0 |
-| 66-05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 096 985 | 0 | 1 096 985 | 1 096 985 | 0 | 1 096 985 |
+| › 66-01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 66-02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 23 730 417 | 0 | 23 730 417 | 23 730 417 | 0 | 23 730 417 |
+| › 66-03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 66-04 – Pilotage, soutien et communication - Présidence de la République | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 66-05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 096 985 | 0 | 1 096 985 | 1 096 985 | 0 | 1 096 985 |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 83 724 183 | 0 | 83 724 183 | 83 724 183 | 0 | 83 724 183 |
 | › 67-01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la Défense - Cabinet du Secrétaire d'Etat aux anciens combattants - Bureau des Officiers Généraux | 33 315 312 | 0 | 33 315 312 | 33 315 312 | 0 | 33 315 312 |
 | › 67-02 – Contrôle général des armées | 22 238 970 | 0 | 22 238 970 | 22 238 970 | 0 | 22 238 970 |
@@ -7847,37 +7847,37 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | › 54-06 – Renseignement d'intérêt militaire | 2 037 |
 | › 54-07 – Systèmes d'information et de communication | 6 964 |
 | 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 106 017 |
-| 55-01 – Ressources humaines des forces terrestres | 106 017 |
+| › 55-01 – Ressources humaines des forces terrestres | 106 017 |
 | 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | 34 681 |
-| 56-01 – Ressources humaines des forces navales | 34 681 |
+| › 56-01 – Ressources humaines des forces navales | 34 681 |
 | 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces" | 38 933 |
-| 57-01 – Ressources humaines des forces aériennes | 34 042 |
-| 57-02 – Service industriel aéronautique(SIAé) | 4 891 |
+| › 57-01 – Ressources humaines des forces aériennes | 34 042 |
+| › 57-02 – Service industriel aéronautique(SIAé) | 4 891 |
 | 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | 43 688 |
-| 58-01 – Fonction pétrolière | 2 076 |
-| 58-02 – Logistique et soutien interarmées / CICoS | 457 |
-| 58-04 – Service interarmées des munitions | 1 395 |
-| 58-05 – Service du commissariat des armées | 24 601 |
-| 58-06 – Fonction santé | 15 159 |
+| › 58-01 – Fonction pétrolière | 2 076 |
+| › 58-02 – Logistique et soutien interarmées / CICoS | 457 |
+| › 58-04 – Service interarmées des munitions | 1 395 |
+| › 58-05 – Service du commissariat des armées | 24 601 |
+| › 58-06 – Fonction santé | 15 159 |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 7 109 |
 | 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | 684 |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | 5 966 |
-| 64-01 – Personnel du SGA employeur | 4 312 |
-| 64-07 – Personnel de l'action sociale | 974 |
-| 64-08 – Personnel de l'agence de reconversion de la Défense | 680 |
+| › 64-01 – Personnel du SGA employeur | 4 312 |
+| › 64-07 – Personnel de l'action sociale | 974 |
+| › 64-08 – Personnel de l'agence de reconversion de la Défense | 680 |
 | 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | 2 159 |
 | 66 – Rayonnement et contribution extérieure | 837 |
-| 66-01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 445 |
-| 66-02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 269 |
-| 66-04 – Pilotage, soutien et communication - Présidence de la République | 123 |
+| › 66-01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 445 |
+| › 66-02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 269 |
+| › 66-04 – Pilotage, soutien et communication - Présidence de la République | 123 |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 1 039 |
-| 67-01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la Défense - Cabinet du Secrétaire d'Etat aux anciens combattants - Bureau des Officiers Généraux | 455 |
-| 67-02 – Contrôle général des armées | 175 |
-| 67-03 – Direction Générale du Numérique et des systèmes d'information et de communication(libellé modifié) | 52 |
-| 67-04 – Délégation à l'Information et la Communication de la Défense | 123 |
-| 67-05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 54 |
-| 67-06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 159 |
-| 67-07 – Direction de la Protection des Installations, moyens et activités de la Défense | 21 |
+| › 67-01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la Défense - Cabinet du Secrétaire d'Etat aux anciens combattants - Bureau des Officiers Généraux | 455 |
+| › 67-02 – Contrôle général des armées | 175 |
+| › 67-03 – Direction Générale du Numérique et des systèmes d'information et de communication(libellé modifié) | 52 |
+| › 67-04 – Délégation à l'Information et la Communication de la Défense | 123 |
+| › 67-05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 54 |
+| › 67-06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 159 |
+| › 67-07 – Direction de la Protection des Installations, moyens et activités de la Défense | 21 |
 | Total | 274 595 |
 <!-- /tableau -->
 
@@ -10641,40 +10641,40 @@ La prévision 2019 et la cible 2020 relatives à l’évolution du devis sont ma
 | › 07.41 – Communiquer - DESCARTES |  |  |  |  |  |
 | › 07.42 – Renseigner, surveiller, acquérir et reconnaître - CERES |  |  |  |  |  |
 | 08 – Projection - mobilité - soutien | 50 273 216 | 2 007 620 244 |  | 2 057 893 460 |  |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) |  | 46 755 377 |  | 46 755 377 |  |
-| 08.43 – Projeter les forces - Autres opérations |  | 27 800 000 |  | 27 800 000 |  |
-| 08.46 – Assurer la mobilité - Rénovation Cougar |  |  |  |  |  |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 325 000 000 90 |  |  |  | 325 000 000 |  |
-| 08.48 – Assurer la mobilité - Autres opérations | 26 953 216 | 204 244 867 |  | 231 198 083 |  |
-| 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) |  |  |  |  |  |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 23 320 000 | 1 403 820 000 |  | 1 427 140 000 |  |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT |  |  |  |  |  |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) |  | 46 755 377 |  | 46 755 377 |  |
+| › 08.43 – Projeter les forces - Autres opérations |  | 27 800 000 |  | 27 800 000 |  |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar |  |  |  |  |  |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 325 000 000 90 |  |  |  | 325 000 000 |  |
+| › 08.48 – Assurer la mobilité - Autres opérations | 26 953 216 | 204 244 867 |  | 231 198 083 |  |
+| › 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) |  |  |  |  |  |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 23 320 000 | 1 403 820 000 |  | 1 427 140 000 |  |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT |  |  |  |  |  |
 | 09 – Engagement et combat | 200 719 516 | 2 645 872 589 | 18 587 563 | 2 865 179 668 | 400 000 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) |  |  |  |  |  |
-| 09.59 – Frapper à distance - RAFALE | 36 458 302 | 50 455 034 |  | 86 913 336 |  |
-| 09.61 – Frapper à distance - Autres opérations | 35 441 349 | 142 445 116 |  | 177 886 465 |  |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) |  |  |  |  |  |
-| 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE |  |  |  |  |  |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) |  |  |  |  |  |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet |  | 216 000 000 |  | 216 000 000 |  |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) |  |  |  |  |  |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda |  | 400 000 000 |  | 400 000 000 |  |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 82 896 182 | 728 080 738 | 18 587 563 | 829 564 483 | 400 000 |
-| 09.77 – Opérer en milieu hostile - SCORPION |  | 1 106 978 214 |  | 1 106 978 214 |  |
-| 09.78 – Frapper à distance - Mirage 2000 | 45 923 683 | 1 913 487 |  | 47 837 170 |  |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP |  |  |  |  |  |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire |  |  |  |  |  |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) |  |  |  |  |  |
+| › 09.59 – Frapper à distance - RAFALE | 36 458 302 | 50 455 034 |  | 86 913 336 |  |
+| › 09.61 – Frapper à distance - Autres opérations | 35 441 349 | 142 445 116 |  | 177 886 465 |  |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) |  |  |  |  |  |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE |  |  |  |  |  |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) |  |  |  |  |  |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet |  | 216 000 000 |  | 216 000 000 |  |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) |  |  |  |  |  |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda |  | 400 000 000 |  | 400 000 000 |  |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 82 896 182 | 728 080 738 | 18 587 563 | 829 564 483 | 400 000 |
+| › 09.77 – Opérer en milieu hostile - SCORPION |  | 1 106 978 214 |  | 1 106 978 214 |  |
+| › 09.78 – Frapper à distance - Mirage 2000 | 45 923 683 | 1 913 487 |  | 47 837 170 |  |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP |  |  |  |  |  |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire |  |  |  |  |  |
 | 10 – Protection et sauvegarde | 32 083 141 | 1 169 865 702 |  | 1 201 948 843 |  |
-| 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'Etat, de la nation et des citoyens | 270 000 | 829 581 110 |  | 829 851 110 |  |
-| 10.80 – Assurer la sûreté des approches - Alerte avancée |  |  |  |  |  |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) |  | 300 000 000 |  | 300 000 000 |  |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | 31 813 141 | 40 284 592 |  | 72 097 733 |  |
+| › 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'Etat, de la nation et des citoyens | 270 000 | 829 581 110 |  | 829 851 110 |  |
+| › 10.80 – Assurer la sûreté des approches - Alerte avancée |  |  |  |  |  |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) |  | 300 000 000 |  | 300 000 000 |  |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | 31 813 141 | 40 284 592 |  | 72 097 733 |  |
 | 11 – Préparation et conduite des opérations d'armement | 192 828 248 | 61 676 646 | 3 266 252 | 257 771 146 | 55 500 000 |
-| 11.89 – Fonctionnement et soutien DGA | 74 156 438 | 1 564 840 | 3 092 673 | 78 813 951 | 55 500 000 |
-| 11.90 – Investissements pour les opérations d'armement | 118 671 810 | 60 111 806 | 173 579 | 178 957 195 |  |
+| › 11.89 – Fonctionnement et soutien DGA | 74 156 438 | 1 564 840 | 3 092 673 | 78 813 951 | 55 500 000 |
+| › 11.90 – Investissements pour les opérations d'armement | 118 671 810 | 60 111 806 | 173 579 | 178 957 195 |  |
 | 12 – Parts étrangères et programmes civils |  |  |  |  |  |
 | › 12.96 – Parts étrangères |  |  |  |  |  |
-| 12.97 – Programmes civils |  |  |  |  |  |
+| › 12.97 – Programmes civils |  |  |  |  |  |
 | Total | 1 314 607 971 | 13 135 752 617 | 21 853 815 | 14 472 214 403 | 68 991 254 |
 <!-- /tableau -->
 
@@ -10714,40 +10714,40 @@ La prévision 2019 et la cible 2020 relatives à l’évolution du devis sont ma
 | › 07.41 – Communiquer - DESCARTES |  | 70 308 678 |  | 70 308 678 |  |
 | › 07.42 – Renseigner, surveiller, acquérir et reconnaître - CERES |  | 56 008 160 |  | 56 008 160 |  |
 | 08 – Projection - mobilité - soutien | 152 301 823 | 1 193 135 422 | 549 909 | 1 345 987 154 |  |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) |  | 81 877 299 |  | 81 877 299 |  |
-| 08.43 – Projeter les forces - Autres opérations | 7 294 500 | 139 293 012 |  | 146 587 512 |  |
-| 08.46 – Assurer la mobilité - Rénovation Cougar | 553 366 | 4 980 292 |  | 5 533 658 |  |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 85 701 389 344 703 236 549 909 90 |  |  |  | 430 954 534 |  |
-| 08.48 – Assurer la mobilité - Autres opérations | 32 759 293 | 160 101 429 |  | 192 860 722 |  |
-| 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | 438 935 | 438 936 |  | 877 871 |  |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 25 554 340 | 98 978 646 |  | 124 532 986 |  |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT |  | 362 762 572 |  | 362 762 572 |  |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) |  | 81 877 299 |  | 81 877 299 |  |
+| › 08.43 – Projeter les forces - Autres opérations | 7 294 500 | 139 293 012 |  | 146 587 512 |  |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar | 553 366 | 4 980 292 |  | 5 533 658 |  |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 85 701 389 344 703 236 549 909 90 |  |  |  | 430 954 534 |  |
+| › 08.48 – Assurer la mobilité - Autres opérations | 32 759 293 | 160 101 429 |  | 192 860 722 |  |
+| › 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | 438 935 | 438 936 |  | 877 871 |  |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 25 554 340 | 98 978 646 |  | 124 532 986 |  |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT |  | 362 762 572 |  | 362 762 572 |  |
 | 09 – Engagement et combat | 581 998 907 | 2 858 377 052 | 15 401 252 | 3 455 777 211 | 400 000 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 40 473 270 | 8 371 465 |  | 48 844 735 |  |
-| 09.59 – Frapper à distance - RAFALE | 62 294 073 | 471 861 970 |  | 534 156 043 |  |
-| 09.61 – Frapper à distance - Autres opérations | 48 909 338 | 229 453 649 |  | 278 362 987 |  |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) |  | 15 727 008 |  | 15 727 008 |  |
-| 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | 17 672 285 | 103 732 301 | 1 193 803 | 122 598 389 |  |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 672 393 | 44 779 291 |  | 45 451 684 |  |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | 18 075 036 | 13 866 294 |  | 31 941 330 |  |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 39 403 123 | 249 915 215 |  | 289 318 338 |  |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda |  | 541 535 130 |  | 541 535 130 |  |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 157 463 383 | 525 575 753 | 14 207 449 | 697 246 585 | 400 000 |
-| 09.77 – Opérer en milieu hostile - SCORPION | 30 040 765 | 367 284 057 |  | 397 324 822 |  |
-| 09.78 – Frapper à distance - Mirage 2000 | 58 070 612 | 75 502 479 |  | 133 573 091 |  |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 53 690 230 | 41 576 314 |  | 95 266 544 |  |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 55 234 399 | 169 196 126 |  | 224 430 525 |  |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 40 473 270 | 8 371 465 |  | 48 844 735 |  |
+| › 09.59 – Frapper à distance - RAFALE | 62 294 073 | 471 861 970 |  | 534 156 043 |  |
+| › 09.61 – Frapper à distance - Autres opérations | 48 909 338 | 229 453 649 |  | 278 362 987 |  |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) |  | 15 727 008 |  | 15 727 008 |  |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | 17 672 285 | 103 732 301 | 1 193 803 | 122 598 389 |  |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 672 393 | 44 779 291 |  | 45 451 684 |  |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | 18 075 036 | 13 866 294 |  | 31 941 330 |  |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 39 403 123 | 249 915 215 |  | 289 318 338 |  |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda |  | 541 535 130 |  | 541 535 130 |  |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 157 463 383 | 525 575 753 | 14 207 449 | 697 246 585 | 400 000 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | 30 040 765 | 367 284 057 |  | 397 324 822 |  |
+| › 09.78 – Frapper à distance - Mirage 2000 | 58 070 612 | 75 502 479 |  | 133 573 091 |  |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 53 690 230 | 41 576 314 |  | 95 266 544 |  |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 55 234 399 | 169 196 126 |  | 224 430 525 |  |
 | 10 – Protection et sauvegarde | 111 690 538 | 284 161 327 | 1 598 779 | 397 450 644 |  |
-| 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'Etat, de la nation et des citoyens | 22 558 129 | 199 004 443 |  | 221 562 572 |  |
-| 10.80 – Assurer la sûreté des approches - Alerte avancée |  |  |  |  |  |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | 49 326 676 | 48 681 451 | 1 598 779 | 99 606 906 |  |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | 39 805 733 | 36 475 433 |  | 76 281 166 |  |
+| › 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'Etat, de la nation et des citoyens | 22 558 129 | 199 004 443 |  | 221 562 572 |  |
+| › 10.80 – Assurer la sûreté des approches - Alerte avancée |  |  |  |  |  |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | 49 326 676 | 48 681 451 | 1 598 779 | 99 606 906 |  |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | 39 805 733 | 36 475 433 |  | 76 281 166 |  |
 | 11 – Préparation et conduite des opérations d'armement | 150 415 337 | 61 813 276 | 1 799 082 | 214 027 695 | 55 500 000 |
-| 11.89 – Fonctionnement et soutien DGA | 77 662 312 | 215 775 | 1 625 503 | 79 503 590 | 55 500 000 |
-| 11.90 – Investissements pour les opérations d'armement | 72 753 025 | 61 597 501 | 173 579 | 134 524 105 |  |
+| › 11.89 – Fonctionnement et soutien DGA | 77 662 312 | 215 775 | 1 625 503 | 79 503 590 | 55 500 000 |
+| › 11.90 – Investissements pour les opérations d'armement | 72 753 025 | 61 597 501 | 173 579 | 134 524 105 |  |
 | 12 – Parts étrangères et programmes civils |  |  |  |  |  |
 | › 12.96 – Parts étrangères |  |  |  |  |  |
-| 12.97 – Programmes civils |  |  |  |  |  |
+| › 12.97 – Programmes civils |  |  |  |  |  |
 | Total | 2 156 224 708 | 8 712 409 068 | 19 349 022 | 10 887 982 798 | 68 991 254 |
 <!-- /tableau -->
 
@@ -10789,40 +10789,40 @@ La prévision 2019 et la cible 2020 relatives à l’évolution du devis sont ma
 | › 07.41 – Communiquer - DESCARTES |  |  |  |  |  |
 | › 07.42 – Renseigner, surveiller, acquérir et reconnaître - CERES |  |  |  |  |  |
 | 08 – Projection - mobilité - soutien | 74 945 713 | 1 046 048 208 |  | 1 120 993 921 |  |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) |  | 49 190 456 |  | 49 190 456 |  |
-| 08.43 – Projeter les forces - Autres opérations |  | 178 418 312 |  | 178 418 312 |  |
-| 08.46 – Assurer la mobilité - Rénovation Cougar |  |  |  |  |  |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 32 300 000 90 |  |  |  | 32 300 000 |  |
-| 08.48 – Assurer la mobilité - Autres opérations | 51 075 713 | 131 371 312 |  | 182 447 025 |  |
-| 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) |  |  |  |  |  |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 23 870 000 | 4 768 128 |  | 28 638 128 |  |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT |  | 650 000 000 |  | 650 000 000 |  |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) |  | 49 190 456 |  | 49 190 456 |  |
+| › 08.43 – Projeter les forces - Autres opérations |  | 178 418 312 |  | 178 418 312 |  |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar |  |  |  |  |  |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 32 300 000 90 |  |  |  | 32 300 000 |  |
+| › 08.48 – Assurer la mobilité - Autres opérations | 51 075 713 | 131 371 312 |  | 182 447 025 |  |
+| › 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) |  |  |  |  |  |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 23 870 000 | 4 768 128 |  | 28 638 128 |  |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT |  | 650 000 000 |  | 650 000 000 |  |
 | 09 – Engagement et combat | 241 543 991 | 4 559 814 342 | 15 840 000 | 4 817 198 333 | 400 000 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) |  |  |  |  |  |
-| 09.59 – Frapper à distance - RAFALE | 37 688 136 | 1 141 281 823 |  | 1 178 969 959 |  |
-| 09.61 – Frapper à distance - Autres opérations | 20 250 969 | 34 696 177 |  | 54 947 146 |  |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) |  |  |  |  |  |
-| 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE |  | 47 270 000 |  | 47 270 000 |  |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) |  | 106 730 000 |  | 106 730 000 |  |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet |  | 130 300 000 |  | 130 300 000 |  |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) |  | 358 530 000 |  | 358 530 000 |  |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda |  | 1 140 000 000 |  | 1 140 000 000 |  |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 138 759 686 | 453 844 461 | 15 840 000 | 608 444 147 | 400 000 |
-| 09.77 – Opérer en milieu hostile - SCORPION |  | 1 001 432 625 |  | 1 001 432 625 |  |
-| 09.78 – Frapper à distance - Mirage 2000 | 44 845 200 | 145 729 256 |  | 190 574 456 |  |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP |  |  |  |  |  |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire |  |  |  |  |  |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) |  |  |  |  |  |
+| › 09.59 – Frapper à distance - RAFALE | 37 688 136 | 1 141 281 823 |  | 1 178 969 959 |  |
+| › 09.61 – Frapper à distance - Autres opérations | 20 250 969 | 34 696 177 |  | 54 947 146 |  |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) |  |  |  |  |  |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE |  | 47 270 000 |  | 47 270 000 |  |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) |  | 106 730 000 |  | 106 730 000 |  |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet |  | 130 300 000 |  | 130 300 000 |  |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) |  | 358 530 000 |  | 358 530 000 |  |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda |  | 1 140 000 000 |  | 1 140 000 000 |  |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 138 759 686 | 453 844 461 | 15 840 000 | 608 444 147 | 400 000 |
+| › 09.77 – Opérer en milieu hostile - SCORPION |  | 1 001 432 625 |  | 1 001 432 625 |  |
+| › 09.78 – Frapper à distance - Mirage 2000 | 44 845 200 | 145 729 256 |  | 190 574 456 |  |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP |  |  |  |  |  |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire |  |  |  |  |  |
 | 10 – Protection et sauvegarde | 42 418 787 | 1 268 555 117 |  | 1 310 973 904 | 740 823 |
-| 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'Etat, de la nation et des citoyens | 129 589 | 1 216 991 506 |  | 1 217 121 095 | 740 823 |
-| 10.80 – Assurer la sûreté des approches - Alerte avancée |  |  |  |  |  |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) |  |  |  |  |  |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | 42 289 198 | 51 563 611 |  | 93 852 809 |  |
+| › 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'Etat, de la nation et des citoyens | 129 589 | 1 216 991 506 |  | 1 217 121 095 | 740 823 |
+| › 10.80 – Assurer la sûreté des approches - Alerte avancée |  |  |  |  |  |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) |  |  |  |  |  |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | 42 289 198 | 51 563 611 |  | 93 852 809 |  |
 | 11 – Préparation et conduite des opérations d'armement | 170 003 761 | 42 695 550 | 2 334 279 | 215 033 590 | 58 500 001 |
-| 11.89 – Fonctionnement et soutien DGA | 69 270 071 | 564 840 | 2 198 679 | 72 033 590 | 58 500 001 |
-| 11.90 – Investissements pour les opérations d'armement | 100 733 690 | 42 130 710 | 135 600 | 143 000 000 |  |
+| › 11.89 – Fonctionnement et soutien DGA | 69 270 071 | 564 840 | 2 198 679 | 72 033 590 | 58 500 001 |
+| › 11.90 – Investissements pour les opérations d'armement | 100 733 690 | 42 130 710 | 135 600 | 143 000 000 |  |
 | 12 – Parts étrangères et programmes civils |  |  |  |  |  |
 | › 12.96 – Parts étrangères |  |  |  |  |  |
-| 12.97 – Programmes civils |  |  |  |  |  |
+| › 12.97 – Programmes civils |  |  |  |  |  |
 | Total | 1 531 133 867 | 12 111 685 304 | 18 174 279 | 13 660 993 450 | 66 701 743 |
 <!-- /tableau -->
 
@@ -10862,40 +10862,40 @@ La prévision 2019 et la cible 2020 relatives à l’évolution du devis sont ma
 | › 07.41 – Communiquer - DESCARTES |  | 60 391 736 |  | 60 391 736 |  |
 | › 07.42 – Renseigner, surveiller, acquérir et reconnaître - CERES |  | 60 125 692 |  | 60 125 692 |  |
 | 08 – Projection - mobilité - soutien | 116 388 903 | 1 281 201 144 | 1 613 782 | 1 399 203 829 |  |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) |  | 189 772 703 | 1 029 374 | 190 802 077 |  |
-| 08.43 – Projeter les forces - Autres opérations | 6 942 107 | 261 229 266 |  | 268 171 373 |  |
-| 08.46 – Assurer la mobilité - Rénovation Cougar | 1 116 141 | 10 045 266 |  | 11 161 407 |  |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 39 372 573 405 753 534 584 408 90 |  |  |  | 445 710 515 |  |
-| 08.48 – Assurer la mobilité - Autres opérations | 33 041 586 | 92 727 009 |  | 125 768 595 |  |
-| 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | 9 347 393 | 9 347 391 |  | 18 694 784 |  |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 26 569 103 | 32 957 507 |  | 59 526 610 |  |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT |  | 279 368 468 |  | 279 368 468 |  |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) |  | 189 772 703 | 1 029 374 | 190 802 077 |  |
+| › 08.43 – Projeter les forces - Autres opérations | 6 942 107 | 261 229 266 |  | 268 171 373 |  |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar | 1 116 141 | 10 045 266 |  | 11 161 407 |  |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 39 372 573 405 753 534 584 408 90 |  |  |  | 445 710 515 |  |
+| › 08.48 – Assurer la mobilité - Autres opérations | 33 041 586 | 92 727 009 |  | 125 768 595 |  |
+| › 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | 9 347 393 | 9 347 391 |  | 18 694 784 |  |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 26 569 103 | 32 957 507 |  | 59 526 610 |  |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT |  | 279 368 468 |  | 279 368 468 |  |
 | 09 – Engagement et combat | 747 919 850 | 2 737 086 695 | 23 485 007 | 3 508 491 552 | 400 000 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) |  | 63 007 824 |  | 63 007 824 |  |
-| 09.59 – Frapper à distance - RAFALE | 147 316 196 | 437 783 245 |  | 585 099 441 |  |
-| 09.61 – Frapper à distance - Autres opérations | 106 383 567 | 319 727 711 |  | 426 111 278 |  |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 18 353 412 | 27 530 119 |  | 45 883 531 |  |
-| 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | 22 668 565 | 190 923 965 | 3 075 456 | 216 667 986 |  |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 639 607 | 51 055 935 |  | 51 695 542 |  |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | 34 508 644 | 12 541 039 |  | 47 049 683 |  |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 34 002 433 | 263 896 882 |  | 297 899 315 |  |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda |  | 563 977 397 |  | 563 977 397 |  |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 211 725 085 | 355 110 108 | 20 409 551 | 587 244 744 | 400 000 |
-| 09.77 – Opérer en milieu hostile - SCORPION | 13 815 280 | 260 502 982 |  | 274 318 262 |  |
-| 09.78 – Frapper à distance - Mirage 2000 | 38 890 862 | 86 722 152 |  | 125 613 014 |  |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 74 340 173 | 24 366 913 |  | 98 707 086 |  |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 45 276 026 | 79 940 423 |  | 125 216 449 |  |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) |  | 63 007 824 |  | 63 007 824 |  |
+| › 09.59 – Frapper à distance - RAFALE | 147 316 196 | 437 783 245 |  | 585 099 441 |  |
+| › 09.61 – Frapper à distance - Autres opérations | 106 383 567 | 319 727 711 |  | 426 111 278 |  |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 18 353 412 | 27 530 119 |  | 45 883 531 |  |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | 22 668 565 | 190 923 965 | 3 075 456 | 216 667 986 |  |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 639 607 | 51 055 935 |  | 51 695 542 |  |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | 34 508 644 | 12 541 039 |  | 47 049 683 |  |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 34 002 433 | 263 896 882 |  | 297 899 315 |  |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda |  | 563 977 397 |  | 563 977 397 |  |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 211 725 085 | 355 110 108 | 20 409 551 | 587 244 744 | 400 000 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | 13 815 280 | 260 502 982 |  | 274 318 262 |  |
+| › 09.78 – Frapper à distance - Mirage 2000 | 38 890 862 | 86 722 152 |  | 125 613 014 |  |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 74 340 173 | 24 366 913 |  | 98 707 086 |  |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 45 276 026 | 79 940 423 |  | 125 216 449 |  |
 | 10 – Protection et sauvegarde | 122 647 523 | 166 520 668 | 886 810 | 290 055 001 | 740 823 |
-| 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'Etat, de la nation et des citoyens | 46 959 639 | 100 521 609 |  | 147 481 248 | 740 823 |
-| 10.80 – Assurer la sûreté des approches - Alerte avancée |  |  |  |  |  |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | 25 103 921 | 19 496 014 | 886 810 | 45 486 745 |  |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | 50 583 963 | 46 503 045 |  | 97 087 008 |  |
+| › 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'Etat, de la nation et des citoyens | 46 959 639 | 100 521 609 |  | 147 481 248 | 740 823 |
+| › 10.80 – Assurer la sûreté des approches - Alerte avancée |  |  |  |  |  |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | 25 103 921 | 19 496 014 | 886 810 | 45 486 745 |  |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | 50 583 963 | 46 503 045 |  | 97 087 008 |  |
 | 11 – Préparation et conduite des opérations d'armement | 150 791 387 | 52 472 140 | 2 175 943 | 205 439 470 | 58 500 001 |
-| 11.89 – Fonctionnement et soutien DGA | 87 062 231 | 3 087 | 2 069 307 | 89 134 625 | 58 500 001 |
-| 11.90 – Investissements pour les opérations d'armement | 63 729 156 | 52 469 053 | 106 636 | 116 304 845 |  |
+| › 11.89 – Fonctionnement et soutien DGA | 87 062 231 | 3 087 | 2 069 307 | 89 134 625 | 58 500 001 |
+| › 11.90 – Investissements pour les opérations d'armement | 63 729 156 | 52 469 053 | 106 636 | 116 304 845 |  |
 | 12 – Parts étrangères et programmes civils |  |  |  |  |  |
 | › 12.96 – Parts étrangères |  |  |  |  |  |
-| 12.97 – Programmes civils |  |  |  |  |  |
+| › 12.97 – Programmes civils |  |  |  |  |  |
 | Total | 2 186 286 354 | 8 026 880 629 | 30 078 159 | 10 243 245 142 | 66 701 743 |
 <!-- /tableau -->
 
@@ -10991,7 +10991,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | › 11-90 – Investissements pour les opérations d'armement |  | 178 957 195 | 178 957 195 |  | 134 524 105 | 134 524 105 |
 | 12 – Parts étrangères et programmes civils |  |  |  |  |  |  |
 | › 12-96 – Parts étrangères |  |  |  |  |  |  |
-| 12-97 – Programmes civils |  |  |  |  |  |  |
+| › 12-97 – Programmes civils |  |  |  |  |  |  |
 | Total |  | 14 472 214 403 | 14 472 214 403 |  | 10 887 982 798 | 10 887 982 798 |
 <!-- /tableau -->
 
