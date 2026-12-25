@@ -1852,72 +1852,51 @@ Une hypothèse plus basse des créations d’emplois attribuables à l’apprent
 <!-- p. 62 -->
 <!-- entete-page: 8 Annexe I -->
 
-<!-- tableau id=p062-t078 pages=62 -->
-| Contrat de professionnalisation | Formation continue (qualification professionnelle). | Contrat à durée déterminée ou à durée indéterminée26. | En cas de contrat à durée déterminée, sa durée minimale est comprise entre 6 et 12 mois et peut être allongée jusqu’à 36 mois28. |  de 16 à 25 ans révolus pour compléter la formation initiale ;  de 26 ans et plus pour les demandeurs d'emploi ;  sans condition d'âge pour les bénéficiaires du revenu de solidarité active, de l’allocation de solidarité spécifique ou de et pour les personnes l’allocation aux adultes handicapés sortant d'un contrat unique d’insertion30. | Durée de formation de 150 heures minimum et comprise entre 15 % et 25 % de la durée totale du contrat32. |
-| --- | --- | --- | --- | --- | --- |
-| Contrat d’apprentissage | Formation initiale (diplôme ou titre professionnel). | Contrat à durée limitée ou à durée indéterminée25. | En cas de contrat à durée limitée, sa durée varie entre 6 mois et 3 ans (4 ans pour les travailleurs handicapés)27. | De 16 à 29 ans et par dérogation :  15 ans si le jeune justifie avoir accompli la scolarité du premier cycle de l’enseignement secondaire ;  jusqu’à 35 ans : o si l'apprenti signe un nouveau contrat pour accéder à un niveau de diplôme supérieur à celui déjà obtenu ; o si le précédent contrat a été rompu pour des raisons indépendantes de sa volonté, ou pour inaptitude physique ; o s’il est reconnu travailleur handicapé ; o s’il envisage de créer ou reprendre une entreprise nécessitant l'obtention d'un diplôme ; o s’il est un sportif de haut niveau ou il n'obtient pas le diplôme ou le titre professionnel visé29. | Durée de formation supérieure à 25 % de la durée du contrat31. |
-| › Caractéristiques | Type de formation | Type de contrat | Durée du contrat | Conditions d’âge | Temps de formation |
-<!-- /tableau -->
-
-<!-- tableau id=p062-t112 pages=62 -->
+<!-- tableau id=p062-t078 pages=62-64 -->
 Tableau 6 : Comparaison des caractéristiques des contrats d’apprentissage et de contrat de professionnalisation
 
-| Contrat de professionnalisation |
-| --- |
-| Formation continue (qualification professionnelle). |
-| Contrat à durée déterminée ou à durée indéterminée26. |
-| En cas de contrat à durée déterminée, sa durée minimale est comprise entre 6 et 12 mois et peut être allongée jusqu’à 36 mois28. |
-<!-- /tableau -->
+| Caractéristiques | Contrat d’apprentissage | Contrat de professionnalisation |
+| --- | --- | --- |
+| Type de formation | Formation initiale (diplôme ou titre professionnel). | Formation continue (qualification professionnelle). |
+| Type de contrat | Contrat à durée limitée ou à durée indéterminée25. | Contrat à durée déterminée ou à durée indéterminée26. |
+| Durée du contrat | En cas de contrat à durée limitée, sa durée varie entre 6 mois et 3 ans (4 ans pour les travailleurs handicapés)27. | En cas de contrat à durée déterminée, sa durée minimale est comprise entre 6 et 12 mois et peut être allongée jusqu’à 36 mois28. |
+| Conditions d’âge | De 16 à 29 ans et par dérogation :  15 ans si le jeune justifie avoir accompli la scolarité du premier cycle de l’enseignement secondaire ;  jusqu’à 35 ans : o si l'apprenti signe un nouveau contrat pour accéder à un niveau de diplôme supérieur à celui déjà obtenu ; o si le précédent contrat a été rompu pour des raisons indépendantes de sa volonté, ou pour inaptitude physique ; o s’il est reconnu travailleur handicapé ; o s’il envisage de créer ou reprendre une entreprise nécessitant l'obtention d'un diplôme ; o s’il est un sportif de haut niveau ou il n'obtient pas le diplôme ou le titre professionnel visé29. |  de 16 à 25 ans révolus pour compléter la formation initiale ;  de 26 ans et plus pour les demandeurs d'emploi ;  sans condition d'âge pour les bénéficiaires du revenu de solidarité active, de l’allocation de solidarité spécifique ou de l’allocation aux adultes handicapés et pour les personnes sortant d'un contrat unique d’insertion30. |
+| Temps de formation | Durée de formation supérieure à 25 % de la durée du contrat31. | Durée de formation de 150 heures minimum et comprise entre 15 % et 25 % de la durée totale du contrat32. |
+| Modalités de prise en charge du contrat | Niveaux de prise en charge comprenant les frais pédagogiques et les charges d’amortissement des équipements dès lors que leur durée n’excède pas trois ans fixés par les branches en fonction du domaine d’activité du titre ou du diplôme, en prenant en compte les recommandations de France compétences33. | Niveaux de prise en charge forfaitaires par contrat fixés par les branches, couvre tout ou partie des frais pédagogiques, des rémunérations et charges sociales légales et conventionnelles des stagiaires, ainsi que des frais de transport et d'hébergement33. |
+| Rémunération | Entre 27 % et 100 % du smic suivant l'âge et le niveau d'études, ou le salaire minimum conventionnel si plus favorable34. | Au moins 55 % du Smic suivant l'âge et le niveau d'études, ou 85 % de la rémunération minimale prévue par la convention collective ou l'accord de branche de l'entreprise si plus favorable. |
+| Exonérations pour l’alternant | Bénéfice de deux exonérations spécifiques :  exonération de cotisations salariales jusqu’à 79 % du smic (exonération totale dans le secteur public non industriel et commercial à l’exclusion des AT-MP) prise en charge par l’État35 ;  exonération de l’impôt sur le revenu dans la limite du smic annuel36. | Pas d’exonération spécifique. |
+| Aides pour l’entreprise | Bénéfice de l’aide unique de l’État sur la période 2023-2024 à hauteur de 6 000 € pour la seule première année du contrat dans les conditions suivantes :  préparation d’un diplôme de niveau 7 ou inférieur ;  conditionné pour les entreprises de plus de 250 salariés à : o l’atteinte du seuil de 5 % de contrats favorisant l’insertion professionnelle ; o ou l’atteinte du seuil de 3 % d’alternants avec une hausse de 10 % en 2024 par rapport à 2023.37 | Bénéfice d’une aide à l’embauche sur la période 2023-204 dans les conditions suivantes :  2 000 € pour un demandeur d’emploi de 26 ans et plus (aide France Travail pour les demandeurs d’emploi de moins de 45 ans ou aide d’État sinon) ;  5 000 € pour une personne handicapée ;  6 000 € pour la seule première année du contrat pour un jeune salarié de moins de 30 ans conditionnée, pour les entreprises de plus de 250 salariés à : o l’atteinte du seuil de 5 % de contrats favorisant l’insertion professionnelle ; o ou atteinte du seuil de 3 % d’alternants avec une hausse de 10 % en 2024 par rapport à 2023.38 |
+| Exonérations pour l’entreprise | Bénéfice de la réduction générale des cotisations et contributions patronales39. | Bénéfice de la réduction générale des cotisations et contributions patronales39. |
 
- de 16 à 25 ans révolus pour compléter la formation initiale ;  de 26 ans et plus pour les demandeurs d'emploi ;  sans condition d'âge pour les bénéficiaires du revenu de
+Source : Mission d’après le code du travail, le code de la sécurité sociale et le code général des impôts.
 
-solidarité active, de l’allocation de solidarité spécifique ou de l’allocation aux adultes handicapés et pour les personnes sortant d'un contrat unique d’insertion30.
+25 Article L. 6222-7 du code du travail.
 
-Durée de formation de 150 heures minimum et comprise entre 15 % et 25 % de la durée totale du contrat32.
+26 Article L. 6325-3 du code du travail.
 
-- 8 -
+27 Article L. 6222-7-1 du code du travail.
 
-<!-- p. 63 -->
-<!-- entete-page: Annexe I 9 -->
+28 Article L. 6325-11 du code du travail.
 
-<!-- tableau id=p063-t078 pages=63 -->
-| Contrat de professionnalisation | Niveaux de prise en charge forfaitaires par contrat fixés par les branches, couvre tout ou partie des frais pédagogiques, des rémunérations et charges sociales légales et conventionnelles des stagiaires, ainsi que des frais de transport et d'hébergement33. | Au moins 55 % du Smic suivant l'âge et le niveau d'études, ou 85 % de la rémunération minimale prévue par la convention collective ou l'accord de branche de l'entreprise si plus favorable. | Pas d’exonération spécifique. | Niveaux de prise en charge comprenant les frais pédagogiques Contrat d’apprentissage et les charges d’amortissement des équipements dès lors que leur durée n’excède pas trois ans fixés par les branches en fonction du domaine d’activité du titre ou du diplôme, en prenant en compte les recommandations de France Entre 27 % et 100 % du smic suivant l'âge et le niveau d'études, ou le salaire minimum conventionnel si plus  exonération de cotisations salariales jusqu’à 79 % du smic (exonération totale dans le secteur public non industriel et commercial à l’exclusion des AT-MP) prise en  exonération de l’impôt sur le revenu dans la limite du smic Bénéfice de l’aide unique de l’État sur la période 2023-2024 à hauteur de 6 000 € pour la seule première année du contrat |
-| --- | --- | --- | --- | --- |
-| Contrat d’apprentissage | Niveaux de prise en charge comprenant les frais pédagogiques et les charges d’amortissement des équipements dès lors que leur durée n’excède pas trois ans fixés par les branches en fonction du domaine d’activité du titre ou du diplôme, en prenant en compte les recommandations de France compétences33. | Entre 27 % et 100 % du smic suivant l'âge et le niveau d'études, ou le salaire minimum conventionnel si plus favorable34. | Bénéfice de deux exonérations spécifiques :  exonération de cotisations salariales jusqu’à 79 % du smic (exonération totale dans le secteur public non industriel et commercial à l’exclusion des AT-MP) prise en charge par l’État35 ;  exonération de l’impôt sur le revenu dans la limite du smic annuel36. | Bénéfice de l’aide unique de l’État sur la période 2023-2024 à hauteur de 6 000 € pour la seule première année du contrat dans les conditions suivantes :  préparation d’un diplôme de niveau 7 ou inférieur ;  conditionné pour les entreprises de plus de 250 salariés à : o l’atteinte du seuil de 5 % de contrats favorisant l’insertion professionnelle ; |
-| › Caractéristiques | Modalités de prise en charge du contrat | Rémunération | Exonérations pour l’alternant | Aides pour l’entreprise |
-<!-- /tableau -->
+29 Articles L. 6222-1 et L. 6222-2 du code du travail.
 
-<!-- tableau id=p063-t086 pages=63 -->
-| Contrat de professionnalisation |
-| --- |
-| Niveaux de prise en charge forfaitaires par contrat fixés par les branches, couvre tout ou partie des frais pédagogiques, des rémunérations et charges sociales légales et conventionnelles des stagiaires, ainsi que des frais de transport et d'hébergement33. |
-| Au moins 55 % du Smic suivant l'âge et le niveau d'études, ou 85 % de la rémunération minimale prévue par la convention collective ou l'accord de branche de l'entreprise si plus favorable. |
-| Pas d’exonération spécifique. |
-| Bénéfice d’une aide à l’embauche sur la période 2023-204 dans les conditions suivantes :  2 000 € pour un demandeur d’emploi de 26 ans et plus (aide France Travail pour les demandeurs d’emploi de moins de 45 ans ou aide d’État sinon) ;  5 000 € pour une personne handicapée ;  6 000 € pour la seule première année du contrat pour un jeune salarié de moins de 30 ans conditionnée, pour les entreprises de plus de 250 salariés à : o l’atteinte du seuil de 5 % de contrats favorisant l’insertion professionnelle ; |
+30 Article L. 6325-1 du code du travail.
+
+31 Article L. 6211-2 du code du travail.
+
+32 Article L. 6325-13 du code du travail.
+
+33 Articles L. 6332-14, D. 6332-78 et D. 6332-85 du code du travail.
+
+34 Article L. 6222-27 du code du travail.
+
+35 Articles L. 6227-8-1, L. 6243-2 et L. 6243-3 du code du travail et article
+
+36 Article 81 bis du code général des impôts.
 <!-- /tableau -->
 
 <!-- p. 64 -->
 <!-- entete-page: 10 Annexe I -->
-
-Caractéristiques
-
-<!-- tableau id=p064-t086 pages=64 -->
-| Contrat d’apprentissage |
-| --- |
-| o ou l’atteinte du seuil de 3 % d’alternants avec une hausse de 10 % en 2024 par rapport à 2023.37 |
-| Bénéfice de la réduction générale des cotisations et contributions patronales39. |
-<!-- /tableau -->
-
-<!-- tableau id=p064-t086-x468 pages=64 -->
-| Contrat de professionnalisation |
-| --- |
-| o ou atteinte du seuil de 3 % d’alternants avec une hausse de 10 % en 2024 par rapport à 2023.38 |
-| Bénéfice de la réduction générale des cotisations et contributions patronales39. |
-<!-- /tableau -->
-
-Exonérations pour l’entreprise
-
-Source : Mission d’après le code du travail, le code de la sécurité sociale et le code général des impôts.
 
 37 Article L. 6243-1 du code du travail et décret n° 2022-1714 du 29 décembre 2022 relatif à l'aide unique aux employeurs d'apprentis et à l'aide exceptionnelle aux employeurs d'apprentis et de salariés en contrat de professionnalisation
 
