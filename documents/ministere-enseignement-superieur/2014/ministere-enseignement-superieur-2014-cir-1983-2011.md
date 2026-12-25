@@ -402,27 +402,37 @@ Dans le CIR la notion d’entreprise indépendante est entendue en référence �
 <!-- tableau id=p026-t097 pages=26 -->
 Tableau 2. Distribution des bénéficiaires, des dépenses déclarées et du CIR par taille d’entreprise, 2011
 
-| Effectif | Entreprises bénéficiaires1 › Nombre | Entreprises bénéficiaires1 › Part › % | Indépendantes2 Montant › % | Indépendantes2 Montant › Millions € | Dépenses déclarées › Indépendantes2 Montant › Millions € | Dépenses déclarées › Part Indépendantes2 › % % | Part Indépendantes2 › % % | Montant › Millions € | Part | Part › % | CIR › Indépendantes2 › % | CIR/ dépenses déclarées % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Moins de 10 | 5 415 | 36,4 |  | 35,4 | 957 | 5,2 | 5,0 | 308 |  | 6,0 | 5,7 | 32,1 |
-| 10 à moins de 50 | 5 181 | 34,8 |  | 30,0 2 | 023 | 11,0 | 9,9 | 621 |  | 12,0 | 10,7 | 30,7 |
-| 50 à moins de 250 | 2 568 | 17,3 |  | 11,1 2 | 205 | 12,0 | 8,2 | 665 |  | 12,9 | 8,8 | 30,2 |
-| Inférieur à 250 | 13 164 | 88,5 |  | 76,4 5 185 |  | 28,2 | 23,1 | 1 594 |  | 30,9 | 25,3 | 30,7 |
-| 250 à moins de 500 | 596 | 4,0 |  | 1,7 1 | 105 | 6,0 | 2,9 | 329 |  | 6,4 | 3,1 | 29,8 |
-| 500 à 1999 | 576 | 3,9 |  | 1,2 3 | 002 | 16,3 | 4,4 | 908 |  | 17,6 | 4,7 | 30,2 |
-| 2000 à 4999 | 114 | 0,8 |  | 0,1 1 | 969 | 10,7 | 1,1 | 596 |  | 11,5 | 1,1 | 30,3 |
-| 5 000 et plus non renseigné3 | 86 | 0,6 |  | 0,0 6 | 960 | 37,9 | 0,4 | 1 685 |  | 32,6 | 0,4 | 24,2 |
-|  | 346 | 2,3 |  | 1,4 | 167 | 0,9 | 0,5 | 54 |  | 1,1 | 0,6 | n.d |
-| Total | 14 882 | 100 |  | 80,9 18 | 388 | 100 | 32,4 | 5 166 |  | 100 | 35,2 | 28,1 |
-| 1. Le nombre de bénéficiaires est inférieur à celui des déclarants car les groupes cumulent le CIR de leurs filiales. Les effectifs sont ceux des bénéficiaires (somme des effectifs |  |  |  |  |  |  |  |  |  |  |  |  |
-| des filiales pour les groupes fiscalement intégrés). 2. Entreprise fiscalement indépendante : voir la définition à l’encadré 1. Lecture : 80,9% des entreprises bénéficiaires sont fiscalement indépendantes. |  |  |  |  |  |  |  |  |  |  |  |  |
-| 3. Le croisement avec | la base Esane de l’INSEE a |  | permis de diviser par quatre le nombre d’entreprises non renseignées persistant après l’interrogation de la base Diane. Source : Base GECIR mai 2013, MESR-DGRI-C1 |  |  |  |  |  |  |  |  |  |
-| Tableau 3. Entreprises |  | ayant une activité interne de R&D et dépenses intérieures de R&D par catégorie d’entreprises en 2010 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  | Nombre d’entreprises* |  | Dépenses de R&D (DIRDE) en Md € | Part dans le total des dépenses de R&D |  |  |  |  |  |
-|  |  | PME |  | 11 000 |  | 4,0 |  | 14,6% |  |  |  |  |
-|  |  | ETI |  | 800 |  | 6,6 |  | 24,1% |  |  |  |  |
-|  |  | Grandes entreprises |  | 200 |  | 16,8 |  | 61,3% |  |  |  |  |
-|  |  | Ensemble |  | 13 000 |  | 27,4 |  | 100% |  |  |  |  |
+| Effectif | Entreprises bénéficiaires1 › Nombre | Entreprises bénéficiaires1 › Part › % | Entreprises bénéficiaires1 › Indépendantes2 › % | Dépenses déclarées › Montant › Millions € | Dépenses déclarées › Part › % | Dépenses déclarées › Indépendantes2 › % | CIR › Montant › Millions € | CIR › Part › % | CIR › Indépendantes2 › % | CIR/ dépenses déclarées % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Moins de 10 | 5 415 | 36,4 | 35,4 | 957 | 5,2 | 5,0 | 308 | 6,0 | 5,7 | 32,1 |
+| 10 à moins de 50 | 5 181 | 34,8 | 30,0 | 2 023 | 11,0 | 9,9 | 621 | 12,0 | 10,7 | 30,7 |
+| 50 à moins de 250 | 2 568 | 17,3 | 11,1 | 2 205 | 12,0 | 8,2 | 665 | 12,9 | 8,8 | 30,2 |
+| Inférieur à 250 | 13 164 | 88,5 | 76,4 | 5 185 | 28,2 | 23,1 | 1 594 | 30,9 | 25,3 | 30,7 |
+| 250 à moins de 500 | 596 | 4,0 | 1,7 | 1 105 | 6,0 | 2,9 | 329 | 6,4 | 3,1 | 29,8 |
+| 500 à 1999 | 576 | 3,9 | 1,2 | 3 002 | 16,3 | 4,4 | 908 | 17,6 | 4,7 | 30,2 |
+| 2000 à 4999 | 114 | 0,8 | 0,1 | 1 969 | 10,7 | 1,1 | 596 | 11,5 | 1,1 | 30,3 |
+| 5 000 et plus | 86 | 0,6 | 0,0 | 6 960 | 37,9 | 0,4 | 1 685 | 32,6 | 0,4 | 24,2 |
+| non renseigné3 | 346 | 2,3 | 1,4 | 167 | 0,9 | 0,5 | 54 | 1,1 | 0,6 | n.d |
+| Total | 14 882 | 100 | 80,9 | 18 388 | 100 | 32,4 | 5 166 | 100 | 35,2 | 28,1 |
+
+\1. Le nombre de bénéficiaires est inférieur à celui des déclarants car les groupes cumulent le CIR de leurs filiales. Les effectifs sont ceux des bénéficiaires (somme des effectifs des filiales pour les groupes fiscalement intégrés).
+
+\2. Entreprise fiscalement indépendante : voir la définition à l’encadré 1. Lecture : 80,9% des entreprises bénéficiaires sont fiscalement indépendantes.
+
+\3. Le croisement avec la base Esane de l’INSEE a permis de diviser par quatre le nombre d’entreprises non renseignées persistant après l’interrogation de la base Diane.
+
+Source : Base GECIR mai 2013, MESR-DGRI-C1
+<!-- /tableau -->
+
+<!-- tableau id=p026-t370 pages=26 -->
+Tableau 3. Entreprises ayant une activité interne de R&D et dépenses intérieures de R&D par catégorie d’entreprises en 2010
+
+|  | Nombre d’entreprises* | Dépenses de R&D (DIRDE) en Md € | Part dans le total des dépenses de R&D |
+| --- | --- | --- | --- |
+| PME | 11 000 | 4,0 | 14,6% |
+| ETI | 800 | 6,6 | 24,1% |
+| Grandes entreprises | 200 | 16,8 | 61,3% |
+| Ensemble | 13 000 | 27,4 | 100% |
 
 * Arrondi à la centaine.
 <!-- /tableau -->
