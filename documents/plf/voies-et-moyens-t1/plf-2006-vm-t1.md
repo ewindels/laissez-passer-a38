@@ -2398,9 +2398,11 @@ Les montants correspondent, principalement, aux reversements des excédents des 
 
 Les chiffres de l’exécution des huit premiers mois suggèrent de réviser à la baisse cette ligne de recette de près de 174 M€, ce qui établit la prévision à 234 M€ en année pleine en 2005. Cette révision tient compte d’une part d’une meilleure appréciation de l’affectation des redevances payées par les sociétés autoroutières à l’AFIT, et d’autre part du transfert du produit des aliénations d’immeubles domaniaux et des biens vacants d’immeuble sur la ligne 2211. Pour 2006, il est fait l’hypothèse d’une faible progression spontanée de ces recettes (1,5%), soit une estimation de 237 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 3.400
+<!-- tableau id=p077-t205 pages=77 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 3.400 |
+<!-- /tableau -->
 
 ### Paiement par les administrations de leurs loyers budgétaires (ligne 2209)
 
@@ -2484,9 +2486,11 @@ Effet des mesures du présent projet de loi de finances pour 2006 -340.000
 
 Cette ligne de recette non fiscale est en grande partie liée au volume des émissions d’impôt sur rôles au profit des collectivités locales. La prévision initiale pour 2005 n’est pas remise en cause. S’agissant de 2006, il est fait l’hypothèse d’une hausse de ces recettes de plus de 6%, en cohérence avec l’évolution des émissions d’impôt sur rôle.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 199.000
+<!-- tableau id=p080-t184 pages=80 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 199.000 |
+<!-- /tableau -->
 
 ### Produit des amendes forfaitaires de la police de la circulation (ligne 2312)
 
@@ -2572,25 +2576,31 @@ Les sommes enregistrées sur cette ligne correspondent à la rémunération des 
 
 Ces recettes correspondent aux rémunérations de prestations réalisées par les services de l’Équipement, de l’Agriculture et de la Police Nationale. L’estimation de la LFI (257 M€) est inchangée au vu des résultats observés en gestion. S’agissant de 2005, il est prévu une légère progression de cette ligne de recette, de l’ordre de 3,8%, soit une cible annuelle qui s’établit à 267 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 10.000
+<!-- tableau id=p082-t140 pages=82 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 10.000 |
+<!-- /tableau -->
 
 ### Frais d’assiette et de recouvrement de la redevance audiovisuelle (ligne 2333)
 
 Outre des frais de gestion et de trésorerie, cette ligne enregistre les frais d’assiette et de recouvrement de la redevance audiovisuelle. Sur la base des encaissements prévus, et dans la perspective d’une efficacité de gestion accrue, cette ligne de recette est évaluée à 65 M€ en 2005 et 24 M€ en 2006. La diminution très soutenue des frais de gestion traduit la rationalisation des coûts de contrôle mise en oeuvre suite à la réforme des modalités de perception de la redevance.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -41.000
+<!-- tableau id=p082-t244 pages=82 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -41.000 |
+<!-- /tableau -->
 
 ### Versement au Trésor des produits visés par l’article 5 dernier alinéa de l’ordonnance n°45-14 du 6 janvier 1945 (ligne 2335)
 
 Ces recettes correspondent aux prélèvements pour frais de perception de taxes additionnelles au profit des communes et des départements. L’évaluation révisée tient compte des résultats à la fin du premier semestre 2005 qui représentent l’essentiel des recettes annuelles. Il est fait l’hypothèse d’une progression de ces recettes de 2,5% entre 2005 et 2006.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 500
+<!-- tableau id=p082-t365 pages=82 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 500 |
+<!-- /tableau -->
 
 ### Redevances versées par les entreprises dont les emprunts bénéficient de la garantie de l’Etat (ligne 2337)
 
@@ -2598,9 +2608,11 @@ Effet de l'évolution spontanée 500
 
 Cette ligne de recettes a été créée en LFI 2003 suite à la budgétisation du produit de la taxe d’aide au commerce et à l’artisanat (TACA) à compter du 1er janvier 2003. En contrepartie, les dépenses de solidarité en faveur des commerçants et des artisans (dotations du fonds d’intervention pour la sauvegarde du commerce et de l’artisanat, indemnités d’aide à la cession d’activité des commerçants et des artisans, etc.) sont depuis cette date inscrites directement sur le budget de l’État. L’évaluation de cette recette pour 2005 a été modifiée par rapport à la LFI (+600 M€). En effet, suite à la non perception en 2004 de la taxe due au titre de l’exercice correspondant en raison d’un retard de publication du décret d’application, il est prévu de recouvrer en 2005 à la fois la taxe due pour l’année en cours mais aussi celle du au titre de 2004. Dans ce cadre, cette ligne de recette est estimée à 1 200 M€ pour 2005. En 2006, cette ligne de recette devrait retrouver un rythme d’évolution stable, ce qui porte l’estimation à 600 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -600.000
+<!-- tableau id=p082-t606 pages=82 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -600.000 |
+<!-- /tableau -->
 
 ### Produit de la redevance sur les consommations d’eau (ligne 2341)
 
@@ -2610,9 +2622,11 @@ La budgétisation du compte d’affectation spéciale n°902-00 (“ Fonds natio
 <!-- entete-page: PLF 2006 Voies et Moyens -->
 <!-- pied-page: 83 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -41.200
+<!-- tableau id=p083-t79 pages=83 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -41.200 |
+<!-- /tableau -->
 
 ### Prélèvement de solidarité pour l’eau (ligne 2342)
 
@@ -2979,9 +2993,11 @@ Effet des mesures du présent projet de loi de finances pour 2006 -2.739.500
 
 Les prélèvements sur le solde de trésorerie du compte de l'Etat à Natexis-Banques Populaires font l'objet d'une évaluation en loi de finances. Après un prélèvement de 520 M€ en 2004 et de 230 M€ en 2005 (inchangé par rapport à la LFI), il est prévu de revenir en 2006 à un montant plus modéré de 180 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -50.000
+<!-- tableau id=p096-t364 pages=96 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -50.000 |
+<!-- /tableau -->
 
 ### Reversements de la Compagnie française d’assurance pour le commerce extérieur (ligne 2812)
 
@@ -2991,9 +3007,11 @@ L’évaluation du prélèvement prévu pour 2005 en LFI a été révisée à la
 
 Les versements annuels de la CADES au budget de l’État ont été portés à 3 000 M€ de 2002 à 2005 par l’article 38 de la LFI 2002 qui prévoyait la fin de ces versements en 2005. En 2006, cette ligne de recette devient donc sans objet.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -3.000.000
+<!-- tableau id=p096-t557 pages=96 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -3.000.000 |
+<!-- /tableau -->
 
 ### Recettes en atténuation de trésorerie du Fonds de stabilisation des changes (ligne 2817)
 
@@ -3121,9 +3139,11 @@ Le montant de cette dotation, dissociée de la DGF depuis 1986, est indexé comm
 <!-- entete-page: PLF 2006 Voies et Moyens -->
 <!-- pied-page: 102 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -38.362
+<!-- tableau id=p102-t79 pages=102 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -38.362 |
+<!-- /tableau -->
 
 ### Prélèvement sur les recettes de l’Etat au profit du fonds national de péréquation de la taxe professionnelle (ligne 3104)
 
@@ -3273,9 +3293,11 @@ Ventilation du prélèvement pour 2006
 | Prélèvement total | 17 995 |
 <!-- /tableau -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 655.000
+<!-- tableau id=p105-t734 pages=105 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 655.000 |
+<!-- /tableau -->
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->

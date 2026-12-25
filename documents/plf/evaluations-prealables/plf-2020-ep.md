@@ -656,11 +656,14 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
+<!-- tableau id=p016-t803 pages=16 -->
 Application éventuelle dans les collectivités d’outre-mer :
 
-Saint-Barthélemy NON
-
-Saint-Martin NON
+|  |  |
+| --- | --- |
+| Saint-Barthélemy | NON |
+| Saint-Martin | NON |
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2020 ÉVALUATIONS PRÉALABLES Projet de loi de finances 17 -->

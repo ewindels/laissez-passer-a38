@@ -620,9 +620,11 @@ La loi de finances initiale pour 2006 prévoyait un montant de recouvrements de 
 
 En 2007, il est fait l’hypothèse d’une légère progression des recouvrements d’impôts d’État sur rôles et sur avis de mise en recouvrement (+ 2,0%). En effet, l’effet de la disparition de l’IS sur rôles est amené à se résorber progressivement.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 120 000
+<!-- tableau id=p027-t618 pages=27 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 120 000 |
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2007 Voies et Moyens -->
@@ -1255,9 +1257,11 @@ L’évaluation proposée pour 2006 était de 7,27 Md€, soit - 0,9 % par rappo
 
 L’estimation proposée pour 2007 est de 7,42 Md€, soit un niveau supérieur de 0,22 Md€ par rapport à celui retenu pour le révisé 2006.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 216 000
+<!-- tableau id=p049-t204 pages=49 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 216 000 |
+<!-- /tableau -->
 
 ### Taxe spéciale sur les conventions d’assurance (ligne 1714)
 
@@ -1948,9 +1952,11 @@ L’évaluation des recettes pour 2006 est en ligne par rapport à celle de la L
 
 Les acomptes de la contribution de la Caisse des dépôts et consignations représentative de l’impôt sur les sociétés versés au titre de l’exercice 2006 laissent envisager au final un versement plus important que ce qui était prévu en LFI. Cette révision tient compte de la tendance observée en gestion qui porte en définitive la prévision à 418 M€ pour 2006. En 2007, cette ligne de recette s’inscrirait en baisse pour atteindre 300 M€, soit une baisse de 28,2% par rapport à 2006.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -118 000
+<!-- tableau id=p067-t330 pages=67 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -118 000 |
+<!-- /tableau -->
 
 ### Produits des jeux exploités par la Française des jeux (ligne 2114)
 
@@ -1972,9 +1978,11 @@ Sont désormais retracés sur cette ligne les dividendes reçus de la SOVAFIM, c
 <!-- entete-page: PLF 2007 Voies et Moyens -->
 <!-- pied-page: 68 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 1 947 600
+<!-- tableau id=p068-t79 pages=68 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 1 947 600 |
+<!-- /tableau -->
 
 ### Versements des budgets annexes (ligne 2129)
 
@@ -2010,9 +2018,11 @@ Les montants correspondent, principalement, aux reversements des excédents des 
 
 S’agissant de 2006, les chiffres de l’exécution des huit premiers mois n’amènent pas à envisager une modification de l’évaluation proposée en LFI. Pour 2007, il est fait l’hypothèse d’une progression spontanée de ces recettes de l’ordre de 33 M€, soit une estimation de 270 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 33 000
+<!-- tableau id=p071-t184 pages=71 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 33 000 |
+<!-- /tableau -->
 
 ### Paiement par les administrations de leurs loyers budgétaires (ligne 2209)
 
@@ -2091,17 +2101,21 @@ Cette ligne retrace la part du produit de la vente d’éléments du patrimoine 
 
 Cette ligne de recette non fiscale est en grande partie liée au volume des émissions d’impôts sur rôles au profit des collectivités locales. Au regard de l’évolution de la fiscalité locale, la prévision initiale pour 2006 est portée à 3578 M€. S’agissant de 2007, il est fait l’hypothèse d’une hausse de ces recettes de près de 4%, en cohérence avec l’évolution des émissions d’impôt sur rôle.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 153 200
+<!-- tableau id=p074-t194 pages=74 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 153 200 |
+<!-- /tableau -->
 
 ### Produit des amendes forfaitaires de la police de la circulation (ligne 2312)
 
 La loi de finances pour 2006 a disposé l’affectation de 40% du produit des amendes des radars automatiques, dans la limite de 100 M€, à l’Agence de Financement des Infrastructures de Transport de France pour financer des travaux liés à la sécurité routière et du solde de 60%, dans la limite de 140 M€, au compte d’affectation spéciale « Contrôle et sanction automatisés des infractions au code de la route » qui prend désormais en charge des dépenses liées au fonctionnement et au développement de la chaîne de contrôle sanction automatisé. Est par conséquent retracé sur cette ligne le produit des amendes forfaitaires de la police de la circulation, à l’exclusion des amendes des radars automatiques. Les données constatées en exécution sur cette ligne ne justifient pas de réviser, à ce jour, l’évaluation initialement retenue pour 2006, soit un montant de 620 M€. Pour 2007, il est fait l’hypothèse d’une progression de ces recettes de +60 M€ d’un an sur l’autre, soit une estimation qui s’établit à 680 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 60 000
+<!-- tableau id=p074-t414 pages=74 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 60 000 |
+<!-- /tableau -->
 
 ### Produit des autres amendes et condamnations pécuniaires (ligne 2313)
 
@@ -2121,9 +2135,11 @@ Les recettes enregistrées au cours des premiers mois de l’année amènent à 
 <!-- entete-page: PLF 2007 Voies et Moyens -->
 <!-- pied-page: 75 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 9 760
+<!-- tableau id=p075-t79 pages=75 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 9 760 |
+<!-- /tableau -->
 
 ### Prélèvements sur le pari mutuel (ligne 2315)
 
@@ -2167,9 +2183,11 @@ Ces recettes correspondent aux rémunérations de prestations réalisées par le
 <!-- entete-page: PLF 2007 Voies et Moyens -->
 <!-- pied-page: 76 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 11 000
+<!-- tableau id=p076-t79 pages=76 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 11 000 |
+<!-- /tableau -->
 
 ### Frais d’assiette et de recouvrement de la redevance audiovisuelle (ligne 2333)
 
@@ -2179,25 +2197,31 @@ Outre des frais de gestion et de trésorerie, cette ligne enregistre les frais d
 
 Ces recettes correspondent aux prélèvements pour frais de perception de taxes additionnelles au profit des communes et des départements. L’évaluation révisée tient compte des résultats à la fin du premier semestre 2006 qui représentent l’essentiel des recettes annuelles. Il est fait l’hypothèse d’une diminution de ces recettes de 10% entre 2006 et 2007.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -2 000
+<!-- tableau id=p076-t280 pages=76 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -2 000 |
+<!-- /tableau -->
 
 ### Redevances d’usage des fréquences radioélectriques (ligne 2339)
 
 Cette ligne de recette retrace le produit des taxes et redevances acquittées, pour l'essentiel, par les opérateurs de télécommunications à raison de l'utilisation des fréquences qui leur sont attribuées. La révision importante de la recette attendue pour 2006 (+ 205 M€ par rapport à la LFI) tient compte du produit enregistré à l'issue de la procédure d'appel d'offres organisée par l'Autorité de régulation des communications électroniques et des postes (ARCEP) sur l'attribution des licences Wimax. Il est, par ailleurs, tenu compte de l'entrée en vigueur des nouvelles conditions financières applicables aux licences détenues par certains opérateurs de téléphonie mobile en 2006. La recette attendue pour 2007 s'élèverait ainsi à 250 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -71 000
+<!-- tableau id=p076-t451 pages=76 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -71 000 |
+<!-- /tableau -->
 
 ### Reversement à l’État de la taxe d’aide au commerce et à l’artisanat (ligne 2340)
 
 Cette ligne de recettes a été créée en LFI 2003 suite à la budgétisation du produit de la taxe d’aide au commerce et à l’artisanat (TACA) à compter du 1er janvier 2003. En contrepartie, les dépenses de solidarité en faveur des commerçants et des artisans (dotations du fonds d’intervention pour la sauvegarde du commerce et de l’artisanat, indemnités d’aide à la cession d’activité des commerçants et des artisans, etc.) sont depuis cette date inscrites directement sur le budget de l’État. L’évaluation de cette recette pour 2006 a été modifiée par rapport à la LFI (+33 M€) au vu du montant effectivement recouvré. En 2007, cette ligne de recette devrait retrouver un rythme d’évolution stable, ce qui porte l’estimation à 600 M€, soit une progression de 3,3%.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 19 000
+<!-- tableau id=p076-t620 pages=76 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 19 000 |
+<!-- /tableau -->
 
 ### Produit de la redevance sur les consommations d’eau (ligne 2341)
 
@@ -2207,9 +2231,11 @@ La budgétisation du compte d’affectation spéciale n°902-00 (“ Fonds natio
 <!-- entete-page: PLF 2007 Voies et Moyens -->
 <!-- pied-page: 77 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -3 000
+<!-- tableau id=p077-t79 pages=77 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -3 000 |
+<!-- /tableau -->
 
 ### Prélèvement de solidarité pour l’eau (ligne 2342)
 
@@ -2277,9 +2303,11 @@ Les modalités de rémunération de l’État par les établissements publics à
 
 Les recettes de cette ligne correspondent, pour l’essentiel, d’une part aux intérêts de prêts en vue de favoriser le développement économique et, d’autre part, aux intérêts de prêts consentis par le Trésor français à des Etats étrangers dans le cadre des négociations pour la consolidation de leurs dettes. Si les premiers sont relativement stables dans le temps (de l’ordre de 200 M€ par an), les seconds dépendent des calendriers et du résultat de négociations bilatérales et multilatérales et sont d'une grande volatilité. Les évaluations, révisées légèrement à la baisse pour 2006 (-36,6 M€) et celles initiales pour 2007, sont construites en cohérence avec les prévisions de recettes et de dépenses des anciens comptes de prêts 903-07 (“ Prêts du Trésor à des États étrangers et à l’Agence française de développement ”) et 903-17 (“ prêts du Trésor à des États étrangers pour la consolidation de dettes envers la France ”), maintenant retracées dans les programmes 851, 852 et 853.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 230 000
+<!-- tableau id=p079-t364 pages=79 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 230 000 |
+<!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2007 Voies et Moyens -->
@@ -2321,9 +2349,11 @@ Il a été décidé en LFI 2006 d’affecter la totalité de cette recette au Co
 
 Les évolutions des marchés immobiliers (niveaux et volume des transactions) déterminent l’essentiel de cette recette. Les évaluations pour 2006 et 2007 s’appuient essentiellement sur la tendance observée en gestion.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 30 000
+<!-- tableau id=p081-t307 pages=81 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 30 000 |
+<!-- /tableau -->
 
 ### Contribution de diverses administrations au Fonds spécial de retraite des ouvriers des établissements industriels de l’État (ligne 2507)
 
@@ -2368,9 +2398,11 @@ La prévision de recette pour 2006 est maintenue par rapport à la LFI  au regar
 
 Chaque État membre bénéficie du remboursement des frais de perception des ressources propres traditionnelles qu’il recouvre au profit de l’Union européenne (prélèvements agricoles, droits de douane, cotisations sur le sucre et l’isoglucose). Selon les termes de la décision du Conseil des Communautés européennes (2000/597/CE, Euratom), le taux de remboursement est fixé à 25 % du produit collecté. Pour 2006, l’évaluation est en légère baisse par rapport à la LFI (-32 M€) en raison d’une baisse des recouvrements de la cotisation sucre. Il est fait l’hypothèse d’une hausse du produit de cette ligne en 2007 (+88 M€ par rapport au révisé pour 2006) en cohérence avec les effets attendus de la réforme de l’isoglucose.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 88 000
+<!-- tableau id=p083-t284 pages=83 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 88 000 |
+<!-- /tableau -->
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2007 Voies et Moyens -->
@@ -2478,9 +2510,11 @@ Les prélèvements sur le solde de trésorerie du compte de l'État à Natexis-B
 <!-- entete-page: PLF 2007 Voies et Moyens -->
 <!-- pied-page: 88 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -130 000
+<!-- tableau id=p088-t85 pages=88 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -130 000 |
+<!-- /tableau -->
 
 ### Reversements de la Compagnie française d’assurance pour le commerce extérieur (ligne 2812)
 
@@ -2510,9 +2544,11 @@ En 2006, les recettes de cette ligne s’élèveraient à 2320,7 M€, en baisse
 
 Pour le reste, cette ligne enregistre, notamment, le remboursement des avances à l’aviation civile pour un montant de l’ordre de 0,2 Md€ par an. En 2007, les recettes de cette ligne s’établiraient à 837,9 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -1 482 800
+<!-- tableau id=p088-t699 pages=88 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -1 482 800 |
+<!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2007 Voies et Moyens -->
@@ -2591,9 +2627,11 @@ Le montant de cette dotation, dissociée de la DGF depuis 1986, est indexé comm
 <!-- entete-page: PLF 2007 Voies et Moyens -->
 <!-- pied-page: 92 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -47 512
+<!-- tableau id=p092-t79 pages=92 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -47 512 |
+<!-- /tableau -->
 
 ### Dotation de compensation des pertes de bases de la taxe professionnelle et de redevance des mines des communes et de leurs groupements (ligne 3104)
 
@@ -2603,17 +2641,21 @@ L’article 53 de la loi de finances pour 2004 (n°2003-1311 du 30 décembre 200
 
 Les diverses composantes de la DCTP s’élèvent à un montant total de 1.071,655 millions € en PLF 2007. La part principale de la DCTP est inscrite à hauteur de 986 millions € en PLF 2007. Ce montant est déterminé conformément à la règle d’évolution de l’enveloppe normée des concours de l’État aux collectivités locales qui fait de la DCTP la variable d’ajustement de l’enveloppe. Ce prélèvement sur recette comprend également la dotation de compensation pour création d’établissement (RCE), ancienne dotation de réduction pour embauche et investissement (REI), dont le montant en PLF 2007 est inscrit à hauteur de 77,9 millions €. Enfin, au titre des majorations exceptionnelles liées à la prise en compte des rôles supplémentaires dans le calcul des compensations, le PLF 2007 reconduit l’inscription de +7,5 millions €  au titre de la compensation forfaitaire de 30 millions € instituée de 2004 à 2007 par l’article 1er de la loi de finances rectificative pour 2004.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -122 039
+<!-- tableau id=p092-t414 pages=92 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -122 039 |
+<!-- /tableau -->
 
 ### Prélèvement sur les recettes de l’État au profit du fonds de compensation pour la taxe sur la valeur ajoutée (ligne 3106)
 
 Le montant du fonds de compensation pour la TVA est estimé à 4.711 millions €, compte tenu de l’évolution des dépenses d’équipement en 2005 et 2007 et d’une réactualisation à la hausse de la prévision de consommation pour 2006. En effet, les dépenses réelles d’investissement prises en compte pour l’attribution du FCTVA au titre d’une année déterminée sont celles afférentes à la pénultième année, à l’exception des communautés de communes et d’agglomération, qui bénéficient d’attributions du fonds l’année de réalisation de la dépense éligible. L’investissement local, principal déterminant de la dépense, a progressé de 7% en 2005 et devrait rester dynamique en 2007.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 179 334
+<!-- tableau id=p092-t564 pages=92 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 179 334 |
+<!-- /tableau -->
 
 ### Prélèvement sur les recettes de l’État au titre de la compensation d’exonérations relatives à la fiscalité locale (ligne 3107)
 
@@ -2625,9 +2667,11 @@ Ce prélèvement a été institué par la loi de finances pour 1992 pour compens
 
 82 millions € au titre des compensations d’exonérations de taxe professionnelle résultant de diverses dispositions législatives en faveur de l’aménagement du territoire ; 70 millions € au titre des compensations en Corse des allégements de base de taxe professionnelle et de taxe foncière sur les propriétés non bâties agricoles ainsi qu’au titre des exonérations de taxe professionnelle dans le cadre de la zone franche. Au total, ce prélèvement s’établit à 2.753,66 millions € en PLF 2007.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 76 220
+<!-- tableau id=p093-t178 pages=93 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 76 220 |
+<!-- /tableau -->
 
 ### Dotation élu local (ligne 3108)
 
@@ -2643,9 +2687,11 @@ En application de la loi relative au statut de l’élu local, une dotation de 3
 
 La loi du 27 décembre 1994 portant statut fiscal de la Corse a institué un prélèvement sur les recettes de l’État égal à 10 % du produit de la taxe intérieure perçue sur les produits pétroliers mis à la consommation en Corse pour la collectivité territoriale de Corse et à 1,5 % de ce produit pour chaque département. Par ailleurs, la loi n°2002-92 du 22 janvier 2002 relative à la Corse prévoit l’affectation de 8 points supplémentaires de TIPP à la collectivité territoriale de Corse au titre de la compensation des transferts de compétences et de la suppression des droits de consommation sur les alcools. Le montant de ce prélèvement est évalué à 30,594 millions € en PLF 2007.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 541
+<!-- tableau id=p093-t459 pages=93 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 541 |
+<!-- /tableau -->
 
 ### Compensation de la suppression de la part salaire de la taxe professionnelle (ligne 3110)
 
@@ -2727,9 +2773,11 @@ Ventilation du prélèvement pour 2007
 | Prélèvement total | 18 696 |
 <!-- /tableau -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 905 000
+<!-- tableau id=p096-t244 pages=96 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 905 000 |
+<!-- /tableau -->
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2007 Voies et Moyens -->
