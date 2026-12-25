@@ -5045,63 +5045,28 @@ L’année 2021 sera marquée par :
 
 - la poursuite de la modernisation du MCO avec un effort particulier sur l’innovation et la simplification.
 
-<!-- tableau id=p133-t548 pages=133 -->
-| Description | Prévision de crédits 2021 › AE HTF | Prévision de crédits 2021 › Total AE | Prévision de crédits 2021 › CP | Unité d'œuvre | Volume |
-| --- | --- | --- | --- | --- | --- |
-| Démantèlement milieu terrestre | 1 800 000 | 1 800 000 | 1 800 000 | - | - |
-| EPM matériel terrestre* | 400 844 961 | 400 844 961 | 431 872 691 | Matériels majeurs | 24 000 |
-| EPM Mat. Ter : GRIFFON | 3 120 754 | 3 120 754 | 3 120 754 | - | - |
-| EPM Mat. Ter : JAGUAR | 52 831 | 52 831 | 52 831 | - | - |
-| EPM Mat. Ter : VBMR lég. | - | - | - | - | - |
-| EPM Autre matériel terrestre scorpion* | 1 326 415 | 1 326 415 | 1 326 415 | - | - |
-| EPM munitions terrestres | - | - | - | - | - |
-| Démantèlement milieu aérien | 283 088 | 283 088 | 283 088 | - | - |
-| EPM flottes aéroterrestres** | 275 546 905 | 275 546 905 | 201 417 148 | Nombre d'engins | 185 |
-| EPM munitions aériennes | - | - | - | - | - |
-| EPM Milieu naval ADT | 11 932 819 | 11 932 819 | 6 630 214 | - | - |
-<!-- /tableau -->
-
-TBF1r Niveau
-
-Ratio (en
-
-CP)
-
-OB ND
-
-OB
-
-ACT ND
-
-ACT ND
-
-ACT ND
-
-ACT ND
-
-OB ND
-
-OB ND
-
-OB 1 088 741
-
-OB ND
-
-OB ND
-
-[^17]: 17 995
-
-<!-- p. 134 -->
-<!-- entete-page: 134 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
-
-<!-- tableau id=p134-t114 pages=134 -->
+<!-- tableau id=p133-t548 pages=133-134 -->
 | TBF1r Niveau | Description | Prévision de crédits 2021 › AE HTF | Prévision de crédits 2021 › Total AE | Prévision de crédits 2021 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| OB | Démantèlement milieu terrestre | 1 800 000 | 1 800 000 | 1 800 000 | - | - | ND |
+| OB | EPM matériel terrestre* | 400 844 961 | 400 844 961 | 431 872 691 | Matériels majeurs | 24 000 | 17 995 |
+| ACT | EPM Mat. Ter : GRIFFON | 3 120 754 | 3 120 754 | 3 120 754 | - | - | ND |
+| ACT | EPM Mat. Ter : JAGUAR | 52 831 | 52 831 | 52 831 | - | - | ND |
+| ACT | EPM Mat. Ter : VBMR lég. | - | - | - | - | - | ND |
+| ACT | EPM Autre matériel terrestre scorpion* | 1 326 415 | 1 326 415 | 1 326 415 | - | - | ND |
+| OB | EPM munitions terrestres | - | - | - | - | - | ND |
+| OB | Démantèlement milieu aérien | 283 088 | 283 088 | 283 088 | - | - | ND |
+| OB | EPM flottes aéroterrestres** | 275 546 905 | 275 546 905 | 201 417 148 | Nombre d'engins | 185 | 1 088 741 |
+| OB | EPM munitions aériennes | - | - | - | - | - | ND |
+| OB | EPM Milieu naval ADT | 11 932 819 | 11 932 819 | 6 630 214 | - | - | ND |
 | ACT | EPM matériel terrestre : Leclerc | 375 810 000 | 375 810 000 | 85 821 735 | Nombre d'engins | 222 | 386 584 |
 | ACT | EPM aéroterrestre : NH 90 | 90 000 000 | 90 000 000 | 90 000 000 | Nombre d'engins | 49 | 1 836 735 |
 | ACT | EPM aéroterrestre : TIGRE | 250 000 000 | 250 000 000 | 120 000 000 | Nombre d'engins | 68 | 1 764 706 |
 | Total |  | 1 410 717 773 | 1 410 717 773 | 942 324 876 |  |  |  |
 <!-- /tableau -->
+
+<!-- p. 134 -->
+<!-- entete-page: 134 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 * Hors Leclerc
 
@@ -7108,38 +7073,33 @@ Les dépenses de fonctionnement des programmes de la mission défense sont répa
 
 L’OS AOP concerne l’essentiel de l’activité « cœur de métier » du SSA, avec notamment les approvisionnements en produits de santé, le fonctionnement hospitalier, ainsi que les frais de formation pour le personnel médical ou paramédical.
 
-<!-- tableau id=p176-t486 pages=176 -->
 L’OS FAS regroupe les activités support du fonctionnement des établissements du service, tant au profit du personnel que des structures.
 
+<!-- tableau id=p176-t486 pages=176-177 -->
 | TBF1r OS | OB | Prévisions de crédits 2021 › AE | Prévisions de crédits 2021 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | AOP | Activités et entraînement des forces | 14 796 940 | 11 796 940 | - | - | ND |
-| › | Alimentation | 1 868 543 | 1 868 543 | nombre de repas | 408 024 | 5 |
-| › | Soutien santé - fonctionnement et activités | 93 249 180 | 93 249 181 | nombre de séjours MCO | - | ND |
-| › | Systèmes d'information et de commandement | - | - | - | - | ND |
-| › | Soutien santé – ravitaillement | 102 649 429 | 100 993 689 | nombre de séjours MCO | - | ND |
-| › | Déplacements et transports | 6 274 386 | 6 274 386 | nombre de jours de déplacement | - | ND |
+|  | Alimentation | 1 868 543 | 1 868 543 | nombre de repas | 408 024 | 5 |
+|  | Soutien santé - fonctionnement et activités | 93 249 180 | 93 249 181 | nombre de séjours MCO | - | ND |
+|  | Systèmes d'information et de commandement | - | - | - | - | ND |
+|  | Soutien santé – ravitaillement | 102 649 429 | 100 993 689 | nombre de séjours MCO | - | ND |
+|  | Déplacements et transports | 6 274 386 | 6 274 386 | nombre de jours de déplacement | - | ND |
 |  | Sous-total AOP | 218 838 478 | 214 182 739 |  |  |  |
-| › FAS | Mobilité personnels | 2 033 000 | 1 984 534 | Nombre de mutation avec changement de résidence | 552 | 3 595 |
-| › | Subventions et transferts | 438 762 | 438 762 | - | - | ND |
-| › | Communication et relations publiques | 749 416 | 749 416 | - | - | ND |
-| › | Fonctionnement courant | 9 479 175 | 9 979 175 | Effectifs soutenus | - | ND |
-| › | Location de logements familiaux | 253 450 | 253 450 | Nombre de jours de location | - | ND |
-| › | Prestations intellectuelles | 1 120 867 | 1 120 867 | Nombre de prestations de conseil ou | - | ND |
+| FAS | Mobilité personnels | 2 033 000 | 1 984 534 | Nombre de mutation avec changement de résidence | 552 | 3 595 |
+|  | Subventions et transferts | 438 762 | 438 762 | - | - | ND |
+|  | Communication et relations publiques | 749 416 | 749 416 | - | - | ND |
+|  | Fonctionnement courant | 9 479 175 | 9 979 175 | Effectifs soutenus | - | ND |
+|  | Location de logements familiaux | 253 450 | 253 450 | Nombre de jours de location | - | ND |
+|  | Prestations intellectuelles | 1 120 867 | 1 120 867 | Nombre de prestations de conseil ou d'AMOA | - | ND |
+|  | Soutien courant des structures | 36 762 207 | 31 149 212 | M2 SHOD | 1 174 182 | 27 |
+|  | Soutien des matériels communs | 121 568 | 121 568 | - | - | ND |
+|  | Soutien des ressources humaines | 2 247 551 | 2 247 551 | nombre de jours de formation | - | ND |
+|  | Sous-total FAS | 53 205 996 | 48 044 535 |  |  |  |
+|  | Total Agrégat fonctionnement | 272 044 474 | 262 227 274 |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 177 -->
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 177 -->
-
-<!-- tableau id=p177-t114 pages=177 -->
-|  |  |  | d'AMOA |  |  |
-| --- | --- | --- | --- | --- | --- |
-| Soutien courant des structures | 36 762 207 | 31 149 212 | M2 SHOD | 1 174 182 | 27 |
-| Soutien des matériels communs | 121 568 | 121 568 | - | - | ND |
-| Soutien des ressources humaines | 2 247 551 | 2 247 551 | nombre de jours de formation | - | ND |
-| Sous-total FAS | 53 205 996 | 48 044 535 |  |  |  |
-| Total Agrégat fonctionnement | 272 044 474 | 262 227 274 |  |  |  |
-<!-- /tableau -->
 
 Le tableau ci-dessus comprend des attributions de produits du service de santé des armées. En revanche, il n'intègre pas les autorisations d’engagements supplémentaires accordés au service pour lui permettre d'amorcer, dès le début de la gestion, des opérations qui ont vocation à être couvertes ultérieurement par des attributions de produits.
 
