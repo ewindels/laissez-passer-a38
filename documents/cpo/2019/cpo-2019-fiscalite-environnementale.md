@@ -5164,122 +5164,86 @@ Annexe n° 1 : Recettes de fiscalité environnementale au périmètre de la comp
 Annexe n° 2 : Récapitulatif des scénarios et variantes simulés
 
 <!-- p. 218 -->
+<!-- entete-page: 206 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
-206                                                                                                                                                                                            CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES Annexe n° 1 Recettes de fiscalité environnementale au périmètre de la
+# Annexe n° 1 Recettes de fiscalité environnementale au périmètre de la comptabilité nationale
 
-# comptabilité nationale
-
-<!-- tableau id=p218-t225 pages=218 -->
-comptabilité nationale
-
+<!-- tableau id=p218-t225 pages=218-220 -->
 | En M€ | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Énergie | 23 766 | 24 636 | 25 158 | 26 237 | 26 704 | 26 404 | 25 317 | 27 540 | 27 477 | 28 700 | 28 537 | 28 936 |
-| - Autres taxes sur l'énergie | 805 | 779 | 819 | 976 | 975 | 973 | 987 | 975 | 611 | 517 | 528 | 504 |
-| - Contribution des distributeurs d'énergie électrique basse tension | 277 | 271 | 285 | 272 | 291 | 288 | 276 | 278 | 317 | 323 | 326 | 335 |
-| - Imposition sur les pylônes | 95 | 104 | 113 | 126 | 124 | 128 | 135 | 140 | 149 | 160 | 167 | 174 |
-| - Impositions forfaitaires sur les entreprises de réseaux | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| - Impôt sur énergie électrique | 1 291 | 1 395 | 1 359 | 1 207 | 1 245 | 1 285 | 1 235 | 1 320 | 1 310 | 1 357 | 1 396 | 1 507 |
-| - Taxe intérieure de consommation des produits énergétiques | 21 093 | 21 870 | 22 354 | 23 423 | 23 825 | 23 471 | 22 425 | 23 295 | 23 601 | 24 439 | 24 084 | 24 490 |
-| - Taxe intérieure sur la consommation de gaz naturel | 118 | 125 | 136 | 141 | 145 | 155 | 152 | 156 | 160 | 142 | 187 | 99 |
-<!-- /tableau -->
-
-<!-- p. 219 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-<!-- tableau id=p219-t162 pages=219 -->
-LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE                                                                                                        207
-
-| En M€ | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| - Taxe sur les mises à disposition de produits pétroliers pour le stockage stratégique | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| - Taxe sur l'utilisation des voies navigables (dont taxe hydraulique) | 87 | 92 | 92 | 92 | 99 | 104 | 107 | 113 | 112 | 107 | 155 | 157 |
-| - Taxes pour le fonds du service public de production d'électricité | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 263 | 1 217 | 1 655 | 1 694 | 1 670 |
+| › - Autres taxes sur l'énergie | 805 | 779 | 819 | 976 | 975 | 973 | 987 | 975 | 611 | 517 | 528 | 504 |
+| › - Contribution des distributeurs d'énergie électrique basse tension | 277 | 271 | 285 | 272 | 291 | 288 | 276 | 278 | 317 | 323 | 326 | 335 |
+| › - Imposition sur les pylônes | 95 | 104 | 113 | 126 | 124 | 128 | 135 | 140 | 149 | 160 | 167 | 174 |
+| › - Impositions forfaitaires sur les entreprises de réseaux | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › - Impôt sur énergie électrique | 1 291 | 1 395 | 1 359 | 1 207 | 1 245 | 1 285 | 1 235 | 1 320 | 1 310 | 1 357 | 1 396 | 1 507 |
+| › - Taxe intérieure de consommation des produits énergétiques | 21 093 | 21 870 | 22 354 | 23 423 | 23 825 | 23 471 | 22 425 | 23 295 | 23 601 | 24 439 | 24 084 | 24 490 |
+| › - Taxe intérieure sur la consommation de gaz naturel | 118 | 125 | 136 | 141 | 145 | 155 | 152 | 156 | 160 | 142 | 187 | 99 |
+| › - Taxe sur les mises à disposition de produits pétroliers pour le stockage stratégique | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › - Taxe sur l'utilisation des voies navigables (dont taxe hydraulique) | 87 | 92 | 92 | 92 | 99 | 104 | 107 | 113 | 112 | 107 | 155 | 157 |
+| › - Taxes pour le fonds du service public de production d'électricité | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 263 | 1 217 | 1 655 | 1 694 | 1 670 |
 | Pollution et ressources | 1 755 | 1 951 | 1 585 | 1 623 | 1 733 | 2 014 | 2 156 | 2 372 | 2 193 | 2 130 | 2 123 | 2 196 |
 | › - Autres taxes sur la pollution et les ressources | 1 528 | 1 704 | 1 345 | 1 379 | 1 483 | 1 752 | 1 898 | 2 099 | 1 913 | 1 840 | 1 856 | 1 705 |
 | › - Redevances sur les prélèvements de l'eau | 227 | 247 | 240 | 244 | 250 | 262 | 258 | 273 | 280 | 290 | 267 | 281 |
 | › - Taxes au profit de l'ADEME (Agence de l'environnement et de la maîtrise de l'énergie) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 210 |
 | Transport | 5 002 | 5 436 | 4 928 | 5 179 | 4 779 | 3 605 | 2 666 | 2 697 | 2 557 | 4 506 | 4 771 | 5 044 |
-| - Droit annuel de francisation et de navigation | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| - Taxe additionnelle sur les assurances automobile | 740 | 752 | 724 | 732 | 51 | 51 | 9 | 0 | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
-
-<!-- p. 220 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-<!-- tableau id=p220-t162 pages=220 -->
-208                                                                                                                                                           CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
-
-| En M€ | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| - Taxe due par les entreprises de transport public aérien et maritime (Corse, DOM) | 19 | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 27 | 26 |
-| - Taxe spéciale sur les véhicules routiers (taxe à l'essieu) | 69 | 71 | 71 | 71 | 127 | 223 | 226 | 227 | 184 | 216 | 205 | 215 |
-| - Taxe sur les certificats d'immatriculation des véhicules | 1 133 | 1 235 | 1 170 | 1 262 | 1 313 | 1 373 | 1 412 | 1 503 | 1 427 | 1 479 | 1 623 | 1 832 |
-| - Taxe sur les véhicules (partie ménages) | 1 839 | 1 917 | 1 588 | 1 608 | 1 652 | 126 | 0 | 0 | 0 | 0 | 0 | 0 |
-| - Taxe sur les véhicules de tourisme des sociétés | 416 | 440 | 440 | 508 | 551 | 644 | 0 | 0 | 0 | 843 | 867 | 1 126 |
-| - Taxe sur primes d'assurance automobile | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 935 | 995 | 901 |
-| - Autres taxes sur les transports | 326 | 516 | 538 | 596 | 672 | 775 | 770 | 762 | 798 | 904 | 909 | 925 |
-| - Taxes sur les véhicules à moteur payées par les producteurs | 460 | 479 | 397 | 402 | 413 | 413 | 249 | 205 | 148 | 129 | 145 | 19 |
+| › - Droit annuel de francisation et de navigation | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › - Taxe additionnelle sur les assurances automobile | 740 | 752 | 724 | 732 | 51 | 51 | 9 | 0 | 0 | 0 | 0 | 0 |
+| › - Taxe due par les entreprises de transport public aérien et maritime (Corse, DOM) | 19 | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 27 | 26 |
+| › - Taxe spéciale sur les véhicules routiers (taxe à l'essieu) | 69 | 71 | 71 | 71 | 127 | 223 | 226 | 227 | 184 | 216 | 205 | 215 |
+| › - Taxe sur les certificats d'immatriculation des véhicules | 1 133 | 1 235 | 1 170 | 1 262 | 1 313 | 1 373 | 1 412 | 1 503 | 1 427 | 1 479 | 1 623 | 1 832 |
+| › - Taxe sur les véhicules (partie ménages) | 1 839 | 1 917 | 1 588 | 1 608 | 1 652 | 126 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › - Taxe sur les véhicules de tourisme des sociétés | 416 | 440 | 440 | 508 | 551 | 644 | 0 | 0 | 0 | 843 | 867 | 1 126 |
+| › - Taxe sur primes d'assurance automobile | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 935 | 995 | 901 |
+| › - Autres taxes sur les transports | 326 | 516 | 538 | 596 | 672 | 775 | 770 | 762 | 798 | 904 | 909 | 925 |
+| › - Taxes sur les véhicules à moteur payées par les producteurs | 460 | 479 | 397 | 402 | 413 | 413 | 249 | 205 | 148 | 129 | 145 | 19 |
 | Total général | 30 523 | 32 023 | 31 671 | 33 039 | 33 216 | 32 023 | 30 139 | 32 609 | 32 227 | 35 336 | 35 431 | 36 176 |
 <!-- /tableau -->
 
-<!-- p. 221 -->
+<!-- p. 220 -->
+<!-- entete-page: 208 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
-<!-- tableau id=p221-t162 pages=221 -->
-LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE                                                                                                        209
+<!-- p. 221 -->
+<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 209 -->
+<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
+<!-- tableau id=p221-t162 pages=221-223 -->
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Énergie | 28 657 | 28 450 | 28 384 | 29 999 | 31 278 | 32 102 | 34 052 | 34 614 | 38 537 | 41 204 | 43 966 | 46 571 |
-| - Autres taxes sur l'énergie | 506 | 488 | 512 | 517 | 514 | 503 | 519 | 505 | 509 | 547 | 554 | 566 |
-| - Contribution des distributeurs d'énergie électrique basse tension | 408 | 344 | 346 | 324 | 354 | 349 | 374 | 376 | 375 | 377 | 378 | 377 |
-| - Imposition sur les pylônes | 183 | 190 | 190 | 213 | 223 | 233 | 244 | 214 | 231 | 241 | 251 | 256 |
-| - Impositions forfaitaires sur les entreprises de réseaux | 0 | 0 | 0 | 1 223 | 1 085 | 1 142 | 1 206 | 1 272 | 1 297 | 1 324 | 1 329 | 1 346 |
-| - Impôt sur énergie électrique | 1 524 | 1 611 | 1 734 | 1 781 | 1 896 | 1 946 | 2 107 | 2 060 | 2 040 | 2 083 | 2 130 | 2 126 |
-| - Taxe intérieure de consommation des produits énergétiques | 24 264 | 23 835 | 23 547 | 23 577 | 23 923 | 23 564 | 23 693 | 23 794 | 26 238 | 27 926 | 29 587 | 31 824 |
-| - Taxe intérieure sur la consommation de gaz naturel | 149 | 179 | 228 | 259 | 226 | 197 | 204 | 189 | 622 | 901 | 1 319 | 1 803 |
-| - Taxe sur les mises à disposition de produits pétroliers pour le stockage stratégique | 0 | 0 | 0 | 0 | 0 | 354 | 367 | 393 | 379 | 364 | 377 | 386 |
-<!-- /tableau -->
-
-<!-- p. 222 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-<!-- tableau id=p222-t162 pages=222 -->
-210                                                                                                                                                           CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
-
-| En M€ | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| - Taxe sur l'utilisation des voies navigables (dont taxe hydraulique) | 157 | 165 | 171 | 169 | 175 | 187 | 192 | 187 | 183 | 174 | 178 | 177 |
-| - Taxes pour le fonds du service public de production d'électricité | 1 466 | 1 638 | 1 656 | 1 936 | 2 882 | 3 627 | 5 146 | 5 624 | 6 663 | 7 267 | 7 863 | 7 710 |
+| › - Autres taxes sur l'énergie | 506 | 488 | 512 | 517 | 514 | 503 | 519 | 505 | 509 | 547 | 554 | 566 |
+| › - Contribution des distributeurs d'énergie électrique basse tension | 408 | 344 | 346 | 324 | 354 | 349 | 374 | 376 | 375 | 377 | 378 | 377 |
+| › - Imposition sur les pylônes | 183 | 190 | 190 | 213 | 223 | 233 | 244 | 214 | 231 | 241 | 251 | 256 |
+| › - Impositions forfaitaires sur les entreprises de réseaux | 0 | 0 | 0 | 1 223 | 1 085 | 1 142 | 1 206 | 1 272 | 1 297 | 1 324 | 1 329 | 1 346 |
+| › - Impôt sur énergie électrique | 1 524 | 1 611 | 1 734 | 1 781 | 1 896 | 1 946 | 2 107 | 2 060 | 2 040 | 2 083 | 2 130 | 2 126 |
+| › - Taxe intérieure de consommation des produits énergétiques | 24 264 | 23 835 | 23 547 | 23 577 | 23 923 | 23 564 | 23 693 | 23 794 | 26 238 | 27 926 | 29 587 | 31 824 |
+| › - Taxe intérieure sur la consommation de gaz naturel | 149 | 179 | 228 | 259 | 226 | 197 | 204 | 189 | 622 | 901 | 1 319 | 1 803 |
+| › - Taxe sur les mises à disposition de produits pétroliers pour le stockage stratégique | 0 | 0 | 0 | 0 | 0 | 354 | 367 | 393 | 379 | 364 | 377 | 386 |
+| › - Taxe sur l'utilisation des voies navigables (dont taxe hydraulique) | 157 | 165 | 171 | 169 | 175 | 187 | 192 | 187 | 183 | 174 | 178 | 177 |
+| › - Taxes pour le fonds du service public de production d'électricité | 1 466 | 1 638 | 1 656 | 1 936 | 2 882 | 3 627 | 5 146 | 5 624 | 6 663 | 7 267 | 7 863 | 7 710 |
 | Pollution et ressources | 2 412 | 2 470 | 2 304 | 2 282 | 2 582 | 2 861 | 2 986 | 3 209 | 3 083 | 3 205 | 3 152 | 3 061 |
 | › - Autres taxes sur la pollution et les ressources | 1 827 | 1 819 | 1 612 | 1 489 | 1 799 | 2 066 | 2 183 | 2 456 | 2 330 | 2 452 | 2 399 | 2 757 |
 | › - Redevances sur les prélèvements de l'eau | 317 | 338 | 305 | 304 | 304 | 304 | 304 | 304 | 304 | 304 | 304 | 304 |
 | › - Taxes au profit de l'ADEME (Agence de l'environnement et de la maîtrise de l'énergie) | 268 | 313 | 387 | 489 | 479 | 491 | 499 | 449 | 449 | 449 | 449 | 0 |
 | Transport | 5 379 | 5 808 | 5 512 | 5 414 | 5 754 | 5 983 | 5 859 | 5 893 | 5 873 | 5 716 | 5 818 | 6 317 |
-| - Droit annuel de francisation et de navigation | 0 | 37 | 37 | 39 | 39 | 37 | 37 | 37 | 37 | 39 | 38 | 38 |
-| - Taxe additionnelle sur les assurances automobile | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| - Taxe due par les entreprises de transport public aérien et maritime (Corse, DOM) | 27 | 29 | 29 | 37 | 41 | 38 | 40 | 39 | 37 | 41 | 42 | 43 |
+| › - Droit annuel de francisation et de navigation | 0 | 37 | 37 | 39 | 39 | 37 | 37 | 37 | 37 | 39 | 38 | 38 |
+| › - Taxe additionnelle sur les assurances automobile | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › - Taxe due par les entreprises de transport public aérien et maritime (Corse, DOM) | 27 | 29 | 29 | 37 | 41 | 38 | 40 | 39 | 37 | 41 | 42 | 43 |
+| › - Taxe spéciale sur les véhicules routiers (taxe à l'essieu) | 216 | 226 | 172 | 168 | 170 | 172 | 171 | 170 | 169 | 167 | 100 | 102 |
+| › - Taxe sur les certificats d'immatriculation des véhicules | 1 939 | 1 968 | 1 917 | 1 917 | 2 080 | 2 117 | 2 042 | 2 077 | 2 086 | 2 187 | 2 229 | 2 326 |
+| › - Taxe sur les véhicules (partie ménages) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › - Taxe sur les véhicules de tourisme des sociétés | 1 140 | 1 086 | 1 098 | 992 | 927 | 983 | 876 | 827 | 753 | 692 | 638 | 751 |
+| › - Taxe sur primes d'assurance automobile | 960 | 952 | 951 | 954 | 975 | 1 030 | 1 051 | 1 020 | 1 101 | 1 030 | 985 | 1 019 |
+| › - Autres taxes sur les transports | 1 097 | 1 510 | 1 308 | 1 307 | 1 522 | 1 606 | 1 642 | 1 723 | 1 690 | 1 560 | 1 786 | 2 038 |
+| › - Taxes sur les véhicules à moteur payées par les producteurs | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total général | 36 448 | 36 728 | 36 200 | 37 695 | 39 614 | 40 946 | 42 897 | 43 716 | 47 493 | 50 125 | 52 936 | 55 949 |
 <!-- /tableau -->
 
 <!-- p. 223 -->
+<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 211 -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-<!-- tableau id=p223-t162 pages=223 -->
-LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE                                                                                                        211
-
-| En M€ | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| - Taxe spéciale sur les véhicules routiers (taxe à l'essieu) | 216 | 226 | 172 | 168 | 170 | 172 | 171 | 170 | 169 | 167 | 100 | 102 |
-| - Taxe sur les certificats d'immatriculation des véhicules | 1 939 | 1 968 | 1 917 | 1 917 | 2 080 | 2 117 | 2 042 | 2 077 | 2 086 | 2 187 | 2 229 | 2 326 |
-| - Taxe sur les véhicules (partie ménages) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| - Taxe sur les véhicules de tourisme des sociétés | 1 140 | 1 086 | 1 098 | 992 | 927 | 983 | 876 | 827 | 753 | 692 | 638 | 751 |
-| - Taxe sur primes d'assurance automobile | 960 | 952 | 951 | 954 | 975 | 1 030 | 1 051 | 1 020 | 1 101 | 1 030 | 985 | 1 019 |
-| - Autres taxes sur les transports | 1 097 | 1 510 | 1 308 | 1 307 | 1 522 | 1 606 | 1 642 | 1 723 | 1 690 | 1 560 | 1 786 | 2 038 |
-| - Taxes sur les véhicules à moteur payées par les producteurs | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Total général | 36 448 | 36 728 | 36 200 | 37 695 | 39 614 | 40 946 | 42 897 | 43 716 | 47 493 | 50 125 | 52 936 | 55 949 |
-<!-- /tableau -->
 
 Source : Eurostat, Insee.
 
