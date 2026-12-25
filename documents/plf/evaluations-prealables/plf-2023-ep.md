@@ -6714,7 +6714,9 @@ III. – Au titre de l’année 2023, la société mentionnée à l’article L.
 
 Les ressources du FNAP sont notamment constituées par une fraction des cotisations versées par les bailleurs sociaux à la CGLLS. La contribution annuelle de la CGLLS au FNAP, fixée à 375 M€ à compter de 2018 (article L 435-1 du CCH), a été ramenée à 75 M€ entre 2020 et 2022 par l’article 223 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, permettant une réduction à due concurrence, via un aménagement du dispositif de modulation, des cotisations des bailleurs, conformément au pacte d’investissement pour le logement social du 25 avril 2019. Le groupe Action Logement s’est engagé dans le même cadre à compenser cette réduction de la contribution de la CGLLS auprès du FNAP par un versement annuel de 300 M€ sur la même période, venant s’ajouter aux 50 M€ par an initialement prévus par la convention quinquennale 2018-2022.
 
-1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification 1° Le dispositif de modulation est prévu à l’article L. 452-4 du CCH. Il a été créé par l’article 126 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018. Par dérogation pour les années 2020 à 2022, l’article 223 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 a modifié les paramètres de modulation afin que la somme totale des majorations prévues soit inférieure de 300 M€ à celle des réductions.
+##### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
+
+1° Le dispositif de modulation est prévu à l’article L. 452-4 du CCH. Il a été créé par l’article 126 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018. Par dérogation pour les années 2020 à 2022, l’article 223 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 a modifié les paramètres de modulation afin que la somme totale des majorations prévues soit inférieure de 300 M€ à celle des réductions.
 
 <!-- p. 166 -->
 <!-- entete-page: 166 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
@@ -6725,7 +6727,9 @@ Les ressources du FNAP sont notamment constituées par une fraction des cotisati
 
 Le nouvel équilibre financier du secteur du logement social tel qu’issu du pacte d’investissement conclu le 25 avril 2019 repose sur un allègement de 300 M€ de la cotisation des bailleurs sociaux à la CGLLS, prévu à titre dérogatoire pour les années 2020 à 2022 seulement en l’état du droit. La reconduction de cet allègement des cotisations à la CGLLS, et par conséquent de la contribution de la CGLLS au FNAP, déséquilibrerait fortement les modalités de financement des aides à la pierre en l’absence de reconduction de la contribution d’Action Logement.
 
-1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention) La mesure vise à conforter le nouvel équilibre financier du secteur du logement social issu du pacte d’investissement de 2019, en reconduisant pour 2023 l’allègement de 300 M€ des bailleurs sociaux à la CGLLS. Dans le même temps, la mesure sécurise les modalités de financement des aides à la pierre en prévoyant un nouveau versement d’Action Logement au FNAP à hauteur de 300 M€ en 2023, dans l’attente de l’issue des négociations de la convention quinquennale 2023-2027.
+##### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
+
+La mesure vise à conforter le nouvel équilibre financier du secteur du logement social issu du pacte d’investissement de 2019, en reconduisant pour 2023 l’allègement de 300 M€ des bailleurs sociaux à la CGLLS. Dans le même temps, la mesure sécurise les modalités de financement des aides à la pierre en prévoyant un nouveau versement d’Action Logement au FNAP à hauteur de 300 M€ en 2023, dans l’attente de l’issue des négociations de la convention quinquennale 2023-2027.
 
 #### 2. Options possibles et nécessité de légiférer
 
