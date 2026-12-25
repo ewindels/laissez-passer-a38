@@ -167,7 +167,7 @@ Le PTZ est un prêt sans intérêt, accordé aux primo-accédants, et venant en 
 
 Enfin, comme souvent en France, le prêt à taux zéro, conçu à la fois pour solvabiliser la demande et pour soutenir la construction de logement neufs, est un produit hybride. Ainsi, le programme a-t-il été conçu de telle sorte que ce soient principalement des ménages souhaitant acheter un logement neuf qui puissent y avoir accès. L’obtention d’un PTZ pour l’achat d’un logement existant était, pour les dates qui nous concernent, soumise à l’obligation d’effectuer des travaux d’amélioration à hauteur d’au moins 40 % de la valeur totale d’achat, soit 66 % de la valeur du logement sans travaux, ce qui élimi-nait de fait l’ancien du champ du PTZ.
 
-\2.  D’après les réponses du ministère de l’Équipement au premier questionnaire de la commission des ﬁnances, de l’économie générale et du plan de l’Assemblée nationale (PLF 1996). 3.  En revanche, les aides personnelles aux locataires, l’allocation logement (AL) et l’aide personnalisée au logement (APL), sont relativement bien ciblées, à cause de leur relation directe au revenu courant des ménages. Pour une comparaison du ciblage des aides personnelles et des transferts implicites dus aux HLM, voir Le Blanc, Laferrère et Pigois (1999).
+\2.  D’après les réponses du ministère de l’Équipement au premier questionnaire de la commission des finances, de l’économie générale et du plan de l’Assemblée nationale (PLF 1996). 3.  En revanche, les aides personnelles aux locataires, l’allocation logement (AL) et l’aide personnalisée au logement (APL), sont relativement bien ciblées, à cause de leur relation directe au revenu courant des ménages. Pour une comparaison du ciblage des aides personnelles et des transferts implicites dus aux HLM, voir Le Blanc, Laferrère et Pigois (1999).
 
 Environ 600 000 ménages ont bénéficié du PTZ entre 1996 et 1999. Ceci représente environ 35 % des flux vers l’accession à la propriété au cours de cette période. La valeur moyenne des prêts accordés était alors de l’ordre de 15 000 euros.
 
@@ -214,7 +214,7 @@ Afin de se représenter les effets du PTZ sur le comportement des ménages, il e
 
 Pour ce qui est du long terme, la principale question est celle de l’existence d’un effet net positif sur l’accession, autrement dit :
 
-\4.  Les aides de ce type sont souvent appelées « frontales », tra-duction de l’anglais upfront, pour traduire leur caractère ponctuel et limité à la date d’acquisition du logement, par opposition à des subventions comme les boniﬁcations de taux d’intérêt qui por-tent sur toute la durée du remboursement du prêt.
+\4.  Les aides de ce type sont souvent appelées « frontales », tra-duction de l’anglais upfront, pour traduire leur caractère ponctuel et limité à la date d’acquisition du logement, par opposition à des subventions comme les bonifications de taux d’intérêt qui por-tent sur toute la durée du remboursement du prêt.
 
 <!-- p. 7 -->
 <!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 69 -->
@@ -295,7 +295,7 @@ n 1996, 54 % des ménages étaient proprié-taires de leur résidence principale
 
 Les ménages retenus dans l’enquête Logement (locataires du secteur privé en 1992) représentent environ 3,3 millions de ménages. À peu près la moitié d’entre eux (1,6 millions) ont déménagé au cours de la période considérée (1992-1996). Le taux de mobilité correspondant est de 12 %. Il est plus élevé que celui de l’ensemble de la popu-lation, qui est d’environ 8 %. Cette différence est en partie due à un effet d’âge. La mobilité décroît fortement avec l’âge et les locataires sont, en moyenne, plus jeunes que les propriétaires.
 
-\5.  La richesse utilisée dans les statistiques descriptives de cette partie du texte a été imputée sur la base d’équations jointes de revenu et de richesse estimées sur l’échantillon de l’enquête Patrimoine uniquement. 6.  Depuis 1989, le loyer est ﬁxé librement lors de l’entrée dans les lieux, mais ne peut évoluer plus vite que l’indice du coût à la construction (ICC) en cours de bail. En conséquence, on observe que le loyer des ménages décroît avec leur ancienneté dans le logement, à caractéristiques du logement égales.
+\5.  La richesse utilisée dans les statistiques descriptives de cette partie du texte a été imputée sur la base d’équations jointes de revenu et de richesse estimées sur l’échantillon de l’enquête Patrimoine uniquement. 6.  Depuis 1989, le loyer est fixé librement lors de l’entrée dans les lieux, mais ne peut évoluer plus vite que l’indice du coût à la construction (ICC) en cours de bail. En conséquence, on observe que le loyer des ménages décroît avec leur ancienneté dans le logement, à caractéristiques du logement égales.
 
 <!-- p. 10 -->
 <!-- pied-page: 72 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
@@ -399,7 +399,7 @@ e modèle utilisé s’inscrit dans le cadre général présenté plus haut, les
 
 Par la suite, c’est la proportion prédite par le modèle de ménages contraints (c’est-à-dire, les ménages pour lesquels la contrainte de revenu ou d’apport personnel conduirait en cas d’acces-sion à l’achat d’un logement moins grand que le logement souhaité) dans la population des loca-taires qui est évaluée. Ce chiffre est de 53 %. Cette proportion est plus grande parmi les loca-taires que dans l’ensemble de la population. Des versions préliminaires du modèle incluant éga-
 
-\7.  De manière équivalente, la contrainte d’apport personnel peut être déﬁnie par la part maximale de la valeur du logement que le ménage peut emprunter, appelée de manière courante en anglais loan-to-value (LTV) ratio. 8.  L’utilisation de contraintes d’emprunt sous cette forme est courante dans la littérature anglo-saxonne (cf. encadré 2). Cependant, l’application au cas français d’une contrainte de taux d’apport personnel sous cette forme mérite discussion. En effet, les prêteurs français s’intéressent peu à la valeur réelle du loge-ment et négligent le plus souvent (presque toujours) d’estimer la valeur du bien acquis : ils cherchent pour l’essentiel à évaluer la capacité de remboursement de l’emprunteur. Le comportement des prêteurs français est donc différent de celui des prêteurs anglo-saxons, qui sont avant tout des prêteurs sur gage et exi-gent, au moins en théorie, un taux d’apport minimal. En revan-che, les prêteurs français cherchent à s’assurer de la stabilité des revenus des emprunteurs : il est donc très difﬁcile à un ménage de salariés en CDD, intérimaires, et plus généralement dont le revenu peut être considéré comme irrégulier ou la situation à l’égard de l’emploi comme incertaine, de contracter un emprunt. C’est là sans doute une contrainte plus forte que la contrainte de taux d’apport minimal. Malheureusement, il est pratiquement impossible d’incorporer l’irrégularité des revenus futurs dans un modèle estimable à partir des données dont nous disposons.
+\7.  De manière équivalente, la contrainte d’apport personnel peut être définie par la part maximale de la valeur du logement que le ménage peut emprunter, appelée de manière courante en anglais loan-to-value (LTV) ratio. 8.  L’utilisation de contraintes d’emprunt sous cette forme est courante dans la littérature anglo-saxonne (cf. encadré 2). Cependant, l’application au cas français d’une contrainte de taux d’apport personnel sous cette forme mérite discussion. En effet, les prêteurs français s’intéressent peu à la valeur réelle du loge-ment et négligent le plus souvent (presque toujours) d’estimer la valeur du bien acquis : ils cherchent pour l’essentiel à évaluer la capacité de remboursement de l’emprunteur. Le comportement des prêteurs français est donc différent de celui des prêteurs anglo-saxons, qui sont avant tout des prêteurs sur gage et exi-gent, au moins en théorie, un taux d’apport minimal. En revan-che, les prêteurs français cherchent à s’assurer de la stabilité des revenus des emprunteurs : il est donc très difficile à un ménage de salariés en CDD, intérimaires, et plus généralement dont le revenu peut être considéré comme irrégulier ou la situation à l’égard de l’emploi comme incertaine, de contracter un emprunt. C’est là sans doute une contrainte plus forte que la contrainte de taux d’apport minimal. Malheureusement, il est pratiquement impossible d’incorporer l’irrégularité des revenus futurs dans un modèle estimable à partir des données dont nous disposons.
 
 Une fois connus le revenu et le patrimoine du ménage ainsi que le taux d’intérêt des prêts immobiliers, ces deux contraintes définissent le montant maximal que le ménage peut emprunter et donc, la valeur maximale du logement qu’ils peuvent financer. Cette valeur est notée Vmax par la suite.
 
@@ -553,7 +553,7 @@ restrictive pour plus de 90 % des ménages. Quand le taux d’effort maximal aug
 
 d’apport est la plus restrictive pour plus de 30 % des ménages dont le chef est âgé de moins de 40 ans. Cependant, il est difficile de déterminer a priori quels ménages seront le plus affectés dans leur décision de mobilité et de choix de statut par des changements des paramètres e et a.
 
-Graphique A Valeur moyenne de la richesse, de la valeur maximale ﬁnançable et de la valeur d’achat du logement des propriétaires par classe d’âge
+Graphique A Valeur moyenne de la richesse, de la valeur maximale finançable et de la valeur d’achat du logement des propriétaires par classe d’âge
 
 En milliers de francs
 
@@ -592,7 +592,7 @@ Lecture : pour les locataires du parc privé dont la personne de référence ava
 
 Des simulations portent sur des changements du taux d’apport personnel minimal, a, et du taux d’effort maximal, e. Une hausse du taux d’apport minimal de 20 à 25 % a un impact négatif important sur l’accession, le flux d’accédants diminuant de 10 % (soit environ 15 000 ménages par an). La proportion de ménages contraints dans l’échantillon aug-mente de 4,4 points. 70 % des ménages margi-naux choisissent de ne pas changer de loge-ment pendant la période, et 30 % choisissent de déménager pour louer. Le passage du taux d’effort maximal de 30 à 35 % se traduit par une augmentation du flux d’accédants de 1,7 %, alors que la proportion de ménages con-traints tombe de 1,3 points. Parmi les accédants « supplémentaires » du fait de ce relâchement de la contrainte, 70 % seraient restés dans leur logement et 30 % se reporteraient de la loca-tion vers l’accession (cf. tableau 4B et 4C).
 
-\10.  Dans l’étude de Zorn (1989) sur les États-Unis, une augmen-tation de 10 % de Vmax induit une augmentation de 5 % du ﬂux d’accédants, un sixième se reportant de la location vers la pro-priété et cinq sixièmes étant incités à déménager et accéder à la propriété.
+\10.  Dans l’étude de Zorn (1989) sur les États-Unis, une augmen-tation de 10 % de Vmax induit une augmentation de 5 % du flux d’accédants, un sixième se reportant de la location vers la pro-priété et cinq sixièmes étant incités à déménager et accéder à la propriété.
 
 Encadré 5 (fin)
 
@@ -643,7 +643,7 @@ Selon le modèle le plus complet, l’introduction du prêt à taux zéro de l�
 
 Une deuxième difficulté tient à la modélisation de l’évolution des revenus des ménages entre la date où ces revenus sont pris en compte pour déterminer l’éligibilité à la mesure (pour la période retenue ici, il s’agissait des revenus rela-tifs à l’année N - 2, N désignant l’année d’acces-sion) et la date d’accession. Des statistiques cor-respondantes sont disponibles pour les ménages ayant bénéficié de la mesure, grâce au fichier de suivi des bénéficiaires géré par la SGFGAS (Société de gestion du fonds de garantie à l’accession sociale). Mais ces évolutions ne sont
 
-\11.  Aujourd’hui, la technique du lissage du prêt principal s’est généralisée : elle consiste à « emboîter » le PTZ dans le prêt prin-cipal qui devient alors un prêt à paliers, de façon que la mensua-lité totale (PTZ + prêt principal) soit constante. Dans le cas d’un PTZ sans différé, la mensualité initiale totale est ainsi plus faible que si l’on empilait purement et simplement les deux prêts. En 1995-1996, le lissage n’était pas encore pratiqué par les établis-sement prêteurs. La durée du prêt principal était censée être ajustée à la durée du différé lorsque le PTZ en comportait un. Par la suite, la baisse des taux a rendu de plus en plus efﬁcace l’allon-gement de la durée du prêt principal, en termes de baisse des mensualités et c’est pour pouvoir conjuguer cet avantage à celui du PTZ que le lissage a été introduit.
+\11.  Aujourd’hui, la technique du lissage du prêt principal s’est généralisée : elle consiste à « emboîter » le PTZ dans le prêt prin-cipal qui devient alors un prêt à paliers, de façon que la mensua-lité totale (PTZ + prêt principal) soit constante. Dans le cas d’un PTZ sans différé, la mensualité initiale totale est ainsi plus faible que si l’on empilait purement et simplement les deux prêts. En 1995-1996, le lissage n’était pas encore pratiqué par les établis-sement prêteurs. La durée du prêt principal était censée être ajustée à la durée du différé lorsque le PTZ en comportait un. Par la suite, la baisse des taux a rendu de plus en plus efficace l’allon-gement de la durée du prêt principal, en termes de baisse des mensualités et c’est pour pouvoir conjuguer cet avantage à celui du PTZ que le lissage a été introduit.
 
 <!-- tableau id=p018-t402 pages=18 -->
 Tableau 3 Résultats d’estimation : ajustement du modèle aux données
@@ -705,22 +705,22 @@ A - ... une augmentation uniforme de la valeur maximale de 10 %
 | Ménages non mobiles |  |  |  |  |  |  |
 | › Effectif simulé | - 27 700 | - 7 100 | - 6 200 | - 3 900 | - 5 600 | - 5 000 |
 | › Valeur du logement désirée (en francs) | - 5 500 | - 7 300 | - 7 800 | - 6 400 | - 5 200 | - 2 100 |
-| › Valeur maximale ﬁnançable (en francs) | 73 000 | 64 000 | 80 000 | 80 000 | 78 000 | 69 000 |
+| › Valeur maximale finançable (en francs) | 73 000 | 64 000 | 80 000 | 80 000 | 78 000 | 69 000 |
 | › Part des ménages contraints (points) | - 3,6 | - 3,8 | - 3,6 | - 3,5 | - 3,3 | - 3,6 |
 | Ménages mobiles choisissant la location |  |  |  |  |  |  |
 | › Effectif simulé | - 10 500 | - 5 600 | - 2 500 | - 1 100 | - 900 | - 400 |
 | › Valeur du logement désirée (en francs) | - 3 200 | - 3 600 | - 4 100 | - 2 900 | - 2 300 | - 700 |
-| › Valeur maximale ﬁnançable (en francs) | 70 000 | 66 000 | 85 000 | 74 000 | 69 000 | 65 000 |
+| › Valeur maximale finançable (en francs) | 70 000 | 66 000 | 85 000 | 74 000 | 69 000 | 65 000 |
 | › Part des ménages contraints (points) | - 3,7 | - 3,9 | - 3,9 | - 3,6 | - 3,2 | - 3,5 |
 | Ménages mobiles choisissant la propriété |  |  |  |  |  |  |
 | › Effectif simulé | 38 300 | 12 700 | 8 700 | 5 100 | 6 500 | 5 400 |
 | › Valeur du logement désirée (en francs) | - 3 300 | - 1 300 | - 5 300 | - 2 900 | - 3 400 | - 4 300 |
-| › Valeur maximale ﬁnançable (en francs) | 70 300 | 62 400 | 77 400 | 76 400 | 77 000 | 59 600 |
+| › Valeur maximale finançable (en francs) | 70 300 | 62 400 | 77 400 | 76 400 | 77 000 | 59 600 |
 | › Valeur d’achat (en francs) | 9 400 | 11 500 | 11 800 | 8 800 | 8 200 | 1 400 |
 | › Part des ménages contraints (points) | - 2,2 | - 2,3 | - 2,5 | - 1,8 | - 1,9 | - 1,7 |
 | Total |  |  |  |  |  |  |
 | › Valeur du logement désirée (en francs) | 0 | 0 | 0 | 0 | 0 | 0 |
-| › Valeur maximale ﬁnançable (en francs) | 78 000 | 71 000 | 90 000 | 87 000 | 84 000 | 71 000 |
+| › Valeur maximale finançable (en francs) | 78 000 | 71 000 | 90 000 | 87 000 | 84 000 | 71 000 |
 | › Part des ménages contraints (points) | - 3,5 | - 3,6 | - 3,6 | - 3,4 | - 3,2 | - 3,5 |
 <!-- /tableau -->
 
@@ -792,32 +792,32 @@ logements achetés par les accédants à la suite de l’introduction du PTZ. (1
 
 Pour expliquer ce résultat, il est intéressant de regarder plus en détail l’effet du PTZ sur les con-traintes d’emprunt rencontrées par différents types de ménages. Les ménages accédants à la propriété en présence du PTZ sont donc ici sépa-rés, selon leurs choix en l’absence de PTZ (rester dans le logement précédent, déménager vers la location ou déménager vers la propriété). Le PTZ augmente en moyenne la valeur maximale du logement de ces ménages de respectivement 25 %, 11 %, et seulement 3 %. Ainsi, l’effet sol-vabilisateur sur les ménages supra-marginaux est faible. En termes d’investissement supplémen-taire dans le logement, la valeur des logements achetés par les ménages supramarginaux aug-mente en moyenne de 3 % (2 800 euros). La valeur moyenne des logements des ménages « déclenchés » par le PTZ se situe autour de
 
-\12.  Ces effets opposés sont bien connus dans d’autres domai-nes (cf. entre autres Bjorklund et Mofﬁt, 1987) pour un exemple sur l’effet des programmes d’assistance sociale sur les salaires.
+\12.  Ces effets opposés sont bien connus dans d’autres domai-nes (cf. entre autres Bjorklund et Moffit, 1987) pour un exemple sur l’effet des programmes d’assistance sociale sur les salaires.
 
 <!-- tableau id=p021-t442 pages=21 -->
-Tableau 5 Effets du prêt à taux zéro sur les ﬂux de mobilité, le choix de statut d’occupation et les valeurs des logements
+Tableau 5 Effets du prêt à taux zéro sur les flux de mobilité, le choix de statut d’occupation et les valeurs des logements
 
 |  | Ensemble de l’échantillon | Classe d’âge › Moins de 30 ans | Classe d’âge › De 30 à 34 ans | Classe d’âge › De 35 à 39 ans | Classe d’âge › De 40 à 49 ans | Classe d’âge › De 50 ans et plus |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ménages non mobiles |  |  |  |  |  |  |
 | › Effectif simulé | - 52 600 | - 14 600 | - 11 000 | - 7 100 | - 9 200 | - 10 672 |
 | › Valeur du logement désirée (en francs) | - 4 800 | - 7 300 | - 4 300 | - 4 600 | - 2 700 | - 2 030 |
-| › Valeur maximale ﬁnançable (en francs) | 58 300 | 66 200 | 68 300 | 61 100 | 55 400 | 52 700 |
+| › Valeur maximale finançable (en francs) | 58 300 | 66 200 | 68 300 | 61 100 | 55 400 | 52 700 |
 | › Part des ménages contraints (points) | - 8,0 | - 7,8 | - 6,3 | - 6,5 | - 6,0 | - 9,8 |
 | Ménages mobiles choisissant la location |  |  |  |  |  |  |
 | › Effectif simulé | - 20 800 | - 11 800 | - 4 200 | - 2 100 | - 1 800 | - 900 |
 | › Valeur du logement désirée (en francs) | - 3 200 | - 3 900 | - 2 400 | - 2 700 | - 1 900 | - 900 |
-| › Valeur maximale ﬁnançable (en francs) | 54 400 | 57 300 | 55 900 | 53 300 | 49 500 | 49 300 |
+| › Valeur maximale finançable (en francs) | 54 400 | 57 300 | 55 900 | 53 300 | 49 500 | 49 300 |
 | › Part des ménages contraints (points) | - 8,4 | - 8,4 | - 6,9 | - 8,1 | - 7,9 | - 11,0 |
 | Ménages mobiles choisissant la propriété |  |  |  |  |  |  |
 | › Effectif simulé | 73 400 | 26 300 | 15 250 | 9 200 | 10 950 | 11 600 |
 | › Valeur du logement désirée (en francs) | - 24 900 | - 17 800 | - 25 400 | - 25 300 | - 27 400 | - 30 200 |
-| › Valeur maximale ﬁnançable (en francs) | - 71 000 | - 44 800 | - 60 900 | - 93 100 | - 88 900 | - 112 000 |
+| › Valeur maximale finançable (en francs) | - 71 000 | - 44 800 | - 60 900 | - 93 100 | - 88 900 | - 112 000 |
 | › Valeur d’achat (en francs) | - 21 100 | - 12 900 | - 19 800 | - 25 900 | - 27 000 | - 28 400 |
 | › Part des ménages contraints (points) | 1,2 | 0,8 | 0,9 | 1,6 | 1,9 | 1,5 |
 | Total |  |  |  |  |  |  |
 | › Valeur du logement désirée (en francs) | 0 | 0 | 0 | 0 | 0 | 0 |
-| › Valeur maximale ﬁnançable (en francs) | 43 000 | 45 000 | 41 000 | 42 000 | 41 000 | 45 000 |
+| › Valeur maximale finançable (en francs) | 43 000 | 45 000 | 41 000 | 42 000 | 41 000 | 45 000 |
 | › Part des ménages contraints (points) | - 6,4 | - 6,1 | - 4,5 | - 5,6 | - 5,3 | - 9,0 |
 <!-- /tableau -->
 
@@ -836,9 +836,9 @@ L’interprétation de ce résultat, extérieure au modèle, peut se faire d’a
 
 À ce point de l’exposé, quelques réponses aux trois premières questions posées (cf. p. 68) sont apportées. Concernant les 6e et 7e questions, aucun résultat empirique n’est connu au sujet de l’impact du PTZ sur le prix des logements. Cependant, on considère généralement que cet impact n’a pas été négligeable. Une raison sou-vent invoquée est la segmentation du marché du logement. Seuls les ménages relativement peu aisés (au moins relativement aux autres accé-dants) sont éligibles au PTZ, de sorte qu’il est possible pour les promoteurs de cibler des « produits PTZ » destinés à ce segment de clien-tèle et de capturer ainsi une partie de la rente constituée par l’aide (14). Nous avons simulé, dans une des versions du modèle ne comprenant que les choix discrets de mobilité et de choix entre location et propriété, une hausse uniforme de 5 % du prix des logements, ce qui semble rai-sonnable pour une période de quatre ans. Les effets du PTZ en termes d’augmentation du flux d’accédants sont alors divisés par deux. Par con-séquent, les résultats présentés ci-dessus doi-vent être pris comme une limite supérieure des effets du PTZ.
 
-\13.  Cette valeur peut sembler très basse, même dans les zones où le marché est peu tendu. Cependant, les ménages « déclenchés » sont les moins aisés des utilisateurs du PTZ et il s’agit ici d’accession dans le bas de gamme. Il est probable que ces ménages « déclenchés » soient concentrés encore plus net-tement que l’ensemble des accédants PTZ dans les zones périur-baines lointaines ou rurales, où les prix sont moins élevés. 14.  Le PTZ ﬁnance la quasi-totalité de la construction des mai-sons individuelles d’entrée de gamme (Welhoff, 2004).
+\13.  Cette valeur peut sembler très basse, même dans les zones où le marché est peu tendu. Cependant, les ménages « déclenchés » sont les moins aisés des utilisateurs du PTZ et il s’agit ici d’accession dans le bas de gamme. Il est probable que ces ménages « déclenchés » soient concentrés encore plus net-tement que l’ensemble des accédants PTZ dans les zones périur-baines lointaines ou rurales, où les prix sont moins élevés. 14.  Le PTZ finance la quasi-totalité de la construction des mai-sons individuelles d’entrée de gamme (Welhoff, 2004).
 
-Tableau 6 Effets du prêt à taux zéro sur la valeur souhaitée, la valeur maximale ﬁnançable et la valeur d’achat pour les ménages mobiles accédants, selon leurs choix en l’absence du PTZ
+Tableau 6 Effets du prêt à taux zéro sur la valeur souhaitée, la valeur maximale finançable et la valeur d’achat pour les ménages mobiles accédants, selon leurs choix en l’absence du PTZ
 
 <!-- tableau id=p022-t676 pages=22 -->
 En francs
@@ -916,7 +916,7 @@ Enfin, les questions sur les effets de long terme demeurent posées. Dans quelle
 
 Les choix de modélisation ont conduit à exclure du champ de l’étude les locataires HLM. Cependant, l’étude de cette sous-popula-tion se révèlerait sans doute intéressante. Dans
 
-\19.  Les accédants bénéﬁciaires du PTZ ouvrent droit (sous con-ditions de ressources) à l’allocation logement « accession », d’un montant moins intéressant que l’allocation logement ou l’aide personnalisée au logement « locative ». Ces aides toutefois préexistaient au PTZ, de telle sorte que l’on peut penser qu’elles sont implicitement prises en compte par le modèle via le choix entre location et propriété. 20.  C’est également le cas de la politique du Brutering poursui-vie aux Pays-Bas, consistant à augmenter les loyers des locatai-res HLM aisés pour les envoyer vers l’accession.
+\19.  Les accédants bénéficiaires du PTZ ouvrent droit (sous con-ditions de ressources) à l’allocation logement « accession », d’un montant moins intéressant que l’allocation logement ou l’aide personnalisée au logement « locative ». Ces aides toutefois préexistaient au PTZ, de telle sorte que l’on peut penser qu’elles sont implicitement prises en compte par le modèle via le choix entre location et propriété. 20.  C’est également le cas de la politique du Brutering poursui-vie aux Pays-Bas, consistant à augmenter les loyers des locatai-res HLM aisés pour les envoyer vers l’accession.
 
 ■
 

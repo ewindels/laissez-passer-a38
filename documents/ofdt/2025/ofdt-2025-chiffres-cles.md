@@ -384,7 +384,7 @@ I nt o xic ati o ns ai g u ës
 
 Un verre standard d’alcool (10 g) est taxé à hauteur de 0,004 € pour un vin, 0,10 € pour une bière, et 0,31 € pour un spiritueux (2024) [7].
 
-Eﬀets àlongter me del’alcoolisation
+Effets àlongter me del’alcoolisation
 
 ### Réponses publiques
 
@@ -736,7 +736,7 @@ Détention-acquisition
 
 Usage
 
-3 316 autres ILS 59 Traﬁcs (import, export)
+3 316 autres ILS 59 Trafics (import, export)
 
 ### Offre et marché
 

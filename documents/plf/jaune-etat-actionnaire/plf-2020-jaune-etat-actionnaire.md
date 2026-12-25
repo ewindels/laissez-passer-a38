@@ -1316,15 +1316,15 @@ Les investissements totaux d’EDF hors cessions ont été de 14Md€ en 2018. C
 
 Dettes nettes au 31 décembre 2016
 
-Capacité d’autoﬁnancement
+Capacité d’autofinancement
 
-Acquisition d’actif ﬁnanciers
+Acquisition d’actif financiers
 
 Variation BFR
 
 Acquisition immo incorp et corp
 
-Cession d’actif ﬁnanciers
+Cession d’actif financiers
 
 Augmentation de capital
 

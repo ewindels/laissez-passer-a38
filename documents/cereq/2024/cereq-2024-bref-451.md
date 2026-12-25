@@ -287,7 +287,7 @@ L’accès à la formation des salariés face à leur aspiration et leur organis
 
 [4] C. Frétigné, L’appétence pour la formation. Une entreprise de rationalisation du flou, Paris, Michel Houdiard Éditeur, 2007.
 
-#### Salarié en emploi qualiﬁé (EQ) Salarié en emploi non qualiﬁé (ENQ)
+#### Salarié en emploi qualifié (EQ) Salarié en emploi non qualifié (ENQ)
 
 Lecture : les salariés en emploi non qualifié qui aspirent à se former ont en moyenne 6 % de chance en moins d’accèder à une formation que les salariés en emploi qualifié qui aspirent à se former. Champ : ensemble des salariés au 12/2013 des entreprises du champ Defis, exceptés les salariés encore en formation initiale au 01/2014 et ceux partant à la retraite entre le 12/2013 et 2019. Source : CNEFP-France compé-tences-Céreq, dispositif Defis - enquêtes 2015, 2016, 2017, 2018 et 2019.
 

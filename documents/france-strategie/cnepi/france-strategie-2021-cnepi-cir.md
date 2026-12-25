@@ -3403,7 +3403,7 @@ Contact presse Matthias Le Fur, directeur du service Édition/Communication/Év�
 
 ###### StrategieGouv
 
-Les opinions exprimées dans ce rapport engagent leurs auteurs et n’ont pas vocation à reﬂéter la position du gouvernement.
+Les opinions exprimées dans ce rapport engagent leurs auteurs et n’ont pas vocation à refléter la position du gouvernement.
 
 Institution autonome placée auprès du Premier ministre, France Stratégie contribue à l’action publique par ses analyses et ses propositions. Elle anime le débat public et éclaire les choix collectifs sur les enjeux sociaux, économiques et environnementaux. Elle produit également des évaluations de politiques publiques à la demande du gouvernement. Les résultats de ses travaux s’adressent aux pouvoirs publics, à la société civile et aux citoyens.
 

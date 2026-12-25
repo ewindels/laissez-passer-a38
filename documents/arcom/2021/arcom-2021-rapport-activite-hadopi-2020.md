@@ -1448,9 +1448,9 @@ Le lundi 7 décembre 2020, l’Hadopi a lancé une campagne de communication nat
 
 Après un peu plus d’un mois, la campagne de communication a généré des résultats très posi-tifs avec plus de 15 millions d’impressions de la cam-pagne de communication sur les réseaux sociaux, 1,5 million de vues pour les vidéos des jeunes talents partenaires, un trafic supplémentaire de 70 % sur la page du formulaire offre légale du site et près de 30 % des internautes qui ont cliqué pour se diri-ger sur le formulaire offre légale du site.
 
-Découvrez plus de 450 oﬀres légales sur hadopi.fr
+Découvrez plus de 450 offres légales sur hadopi.fr
 
-Découvrez plus de 450 oﬀres légales sur hadopi.fr
+Découvrez plus de 450 offres légales sur hadopi.fr
 
 Avec le soutien du
 
@@ -1484,15 +1484,15 @@ Cette campagne s’adresse principalement aux consommateurs de 15 à 35 ans, ave
 
 ###### On a tous de bonnes raisons d’arrêter de pirater.
 
-Découvrez plus de 450 oﬀres légales sur hadopi.fr
+Découvrez plus de 450 offres légales sur hadopi.fr
 
-Découvrez plus de 450 oﬀres légales sur hadopi.fr
-
-Avec le soutien du
+Découvrez plus de 450 offres légales sur hadopi.fr
 
 Avec le soutien du
 
-Découvrez plus de 450 oﬀres légales sur hadopi.fr
+Avec le soutien du
+
+Découvrez plus de 450 offres légales sur hadopi.fr
 
 Avec le soutien du
 

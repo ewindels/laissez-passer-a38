@@ -23,7 +23,7 @@ errata: []
 
 ## Task Force « Réforme du Financement du système de santé »
 
-# Réformes des modes de ﬁnancement et de régulation
+# Réformes des modes de financement et de régulation
 
 # Vers un modèle de paiement combiné
 

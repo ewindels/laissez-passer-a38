@@ -2752,7 +2752,7 @@ la décote, alignement des durées d’assurance requises), ainsi que l’augmen
 
 Tous secteurs Secteur privé Secteur public
 
-###### En % du salaire de ﬁn de carrière
+###### En % du salaire de fin de carrière
 
 82
 

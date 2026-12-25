@@ -234,10 +234,10 @@ Effectif des hôpitaux publics*
 | Personnel médical | 128 888 | 136 318 | 145 407 |
 | dont médecins et assimilés | 88 788 | 90 877 | 95 476 |
 | Personnel non-médical soignant | 645 100 | 638 606 | 647 446 |
-| dont inﬁrmiers | 257 978 | 263 105 | 264 711 |
+| dont infirmiers | 257 978 | 263 105 | 264 711 |
 | Personnel non-médical non-soignant | 272 996 | 273 442 | 283 883 |
-| dont ﬁlière administrative | 105 844 | 105 450 | 110 404 |
-| Eﬀectif total | 1 046 984 | 1 048 366 | 1 076 736 |
+| dont filière administrative | 105 844 | 105 450 | 110 404 |
+| Effectif total | 1 046 984 | 1 048 366 | 1 076 736 |
 <!-- /tableau -->
 
 Synthèse du Rapport public thématique de la Cour des comptes

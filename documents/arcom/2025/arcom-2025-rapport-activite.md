@@ -1280,7 +1280,7 @@ En 2025, l’Arcom n’a pas engagé d’enquêtes ni d’actions répressives a
 
 ###### / SCHÉMA DE LA PROCÉDURE DE RÉPONSE GRADUÉE
 
-Saisine de l’Arcom Vériﬁcation des éléments transmis par les ayants droit
+Saisine de l’Arcom Vérification des éléments transmis par les ayants droit
 
 ###### Constatation des faits
 
@@ -1292,7 +1292,7 @@ Saisine de l’Arcom Vériﬁcation des éléments transmis par les ayants droit
 
 Rédaction d’un procès verbal
 
-Demande d’identiﬁcation du titulaire
+Demande d’identification du titulaire
 
 d’un abonnement à internet
 
@@ -1308,7 +1308,7 @@ En cas de nouvelle constatation des faits dans les 6 mois suivant le premier
 
 avertissement, envoi par mail et par lettre remise contre signature
 
-Lettre de notiﬁcation Constat de négligence caractérisée
+Lettre de notification Constat de négligence caractérisée
 
 En cas de constatation dans les 12 mois suivant la date de présentation de la deuxième recommandation, envoi d’un mail et d’une lettre remise contre
 
@@ -1358,7 +1358,7 @@ L’Arcom a reçu et traité 2 349 courriels et courriers postaux ainsi que 1 55
 
 ###### Saisine de l’Arcom par les titulaires
 
-###### Vériﬁcation
+###### Vérification
 
 ###### par les services de l’Arcom
 
@@ -1382,7 +1382,7 @@ L’Arcom a reçu et traité 2 349 courriels et courriers postaux ainsi que 1 55
 
 Durant toute la durée de la décision
 
-###### Après identiﬁcation
+###### Après identification
 
 ###### Décision prise par le collège
 
@@ -1416,7 +1416,7 @@ Décision prise par le président ou le membre
 
 ###### Procédure
 
-###### Après identiﬁcation
+###### Après identification
 
 Durant toute la durée de la compétition
 
@@ -1458,11 +1458,11 @@ En outre, l’Arcom a traité des saisines émanant de trois ayants droit, pour 
 | 2022 | 2023 | 2024 | 2025 |
 <!-- /tableau -->
 
-Services sportifs notiﬁés
+Services sportifs notifiés
 
 6 000
 
-Services culturels notiﬁés
+Services culturels notifiés
 
 4 000
 
@@ -1493,7 +1493,7 @@ Au sein de cet ensemble, la part des services de vidéo à la demande et celle d
 
 ###### (impliqués depuis 2023)
 
-Google, Cloudﬂare, Quad9, et depuis décembre 2025 :
+Google, Cloudflare, Quad9, et depuis décembre 2025 :
 
 ###### NordVPN, ExpressVPN, CyberGhost,
 
@@ -1930,7 +1930,7 @@ Total 51 260 596,52 €
 
 48 401 674,64 € 52 214 925,71 € --954 329,19 € --1,8 %
 
-Résultat / bénéﬁce 2 539 710,99 € 809 377,32 €
+Résultat / bénéfice 2 539 710,99 € 809 377,32 €
 
 <!-- tableau id=p065-t502 pages=65 -->
 Charges 2023 Charges 2024 Évolution Soit Charges 2025
@@ -1952,7 +1952,7 @@ Dotations --24,3 %
 
 Total --9,4 %
 
-Résultat / bénéﬁce
+Résultat / bénéfice
 
 <!-- p. 66 -->
 <!-- pied-page: Rapport d’activité 2025 66 -->

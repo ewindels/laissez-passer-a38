@@ -25,9 +25,9 @@ errata: []
 
 Octobre 2023
 
-# Comité d’évaluation des réformes de la ﬁscalité du capital
+# Comité d’évaluation des réformes de la fiscalité du capital
 
-# Rapport ﬁnal
+# Rapport final
 
 <!-- p. 3 -->
 
@@ -8625,7 +8625,7 @@ Contact presse Matthias Le Fur, directeur du service Édition/Communication/Év�
 
 StrategieGouv
 
-Ce rapport est publié sous la responsabilité éditoriale du commissaire général de France Stratégie. Les opinions exprimées engagent leurs auteurs et n’ont pas vocation à reﬂéter la position du gouvernement.
+Ce rapport est publié sous la responsabilité éditoriale du commissaire général de France Stratégie. Les opinions exprimées engagent leurs auteurs et n’ont pas vocation à refléter la position du gouvernement.
 
 Institution autonome placée auprès de la Première ministre, France Stratégie contribue à l’action publique par ses analyses et ses propositions. Elle anime le débat public et éclaire les choix collectifs sur les enjeux sociaux, économiques et environnementaux. Elle produit également des évaluations de politiques publiques à la demande du gouvernement. Les résultats de ses travaux s’adressent aux pouvoirs publics, à la société civile et aux citoyens.
 

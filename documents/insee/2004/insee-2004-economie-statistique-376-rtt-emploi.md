@@ -93,7 +93,7 @@ Des hypothèses favorables aux salariés en matière de compensation salariale (
 <!-- tableau id=p003-t578 pages=3 -->
 Effets de cinq variantes élémentaires à l’horizon de 5 ans
 
-|  | PIB (en %) | Emploi (en milliers) | Prix à la consommation (en %) | Salaire horaire réel (en %) | Capacité de ﬁnancement administrations (en points de PIB) |
+|  | PIB (en %) | Emploi (en milliers) | Prix à la consommation (en %) | Salaire horaire réel (en %) | Capacité de financement administrations (en points de PIB) |
 | --- | --- | --- | --- | --- | --- |
 | RTT pure (sans compensation salariale, ni gains de productivité et réorganisations) (1) | - 0,5 | 308 | 0,7 | 0,5 | - 0,1 |
 | Compensation salariale (2) | - 1,0 | - 145 | 4,4 | 1,7 | - 0,1 |
@@ -126,7 +126,7 @@ Parmi eux, les scénarios « d’équilibre » respec-tent la stabilité à la f
 
 Ainsi, dans l’élaboration des différents scéna-rios de réduction du temps de travail, calculés à l’aide de modèles macroéconométriques, les conditions qui permettent la plus grande neutra-
 
-\1.  Les effets en retour, tant sur la diminution des dépenses de chômage que sur les hausses des ressources ﬁscales ne sont pas les mêmes selon que la politique menée proﬁte essentiellement à un seul segment ciblé de l’offre de travail, par exemple les non-qualiﬁés, ou indifféremment, à l’ensemble de l’offre. Les travaux réalisés ex ante se placent dans cette seconde hypothèse.
+\1.  Les effets en retour, tant sur la diminution des dépenses de chômage que sur les hausses des ressources fiscales ne sont pas les mêmes selon que la politique menée profite essentiellement à un seul segment ciblé de l’offre de travail, par exemple les non-qualifiés, ou indifféremment, à l’ensemble de l’offre. Les travaux réalisés ex ante se placent dans cette seconde hypothèse.
 
 <!-- p. 5 -->
 <!-- entete-page: Encadré 2 -->
@@ -209,7 +209,7 @@ Quelques exemples d’équilibre en matière d’aide et de salaire (Baisse de l
 |  | Cas 1 | Cas 2 | Cas 3 | Cas 4 | Cas 5 |
 | --- | --- | --- | --- | --- | --- |
 | Gains de productivité (en %) | 3,33 | 0,0 | 5,0 | 3,33 | 3,33 |
-| Coefﬁcient de ﬂexion moyen (en %) | 20 | 20 | 20 | 30 | 20 |
+| Coefficient de flexion moyen (en %) | 20 | 20 | 20 | 30 | 20 |
 | Coût annuel moyen du chômeur (en euros) (en francs) | 6 860 | 6 860 | 6 860 | 6 860 | 15 250 |
 | + | 45 000 | 45 000 | 45 000 | 45 000 | 100 000 |
 | Point d'équilibre |  |  |  |  |  |
@@ -275,8 +275,8 @@ Dans les scénarios où la RTT n’est pas accompagnée de réorganisations et o
 | OFCE | Février 1993 | - 10,3 % (39 à 35 heures) | 1,8 à 2,5 millions à 5 ans (1,4 à 2 pour le secteur privé) | Ensemble des emplois, y com-pris publics et temps partiels | Effets sur l’emploi maximum sous l’équili-bre des coûts obtenu par compensation partielle sauf au Smic, et réduction des cotisations sociales de 4 points et avec réorganisations très importantes. Absence de gains de productivité du travail. |
 | Cette Taddei | 1994 | - 5,1 % (39 à 37 heures) | 300 000 à 5 ans | Secteur privé |  |
 | DARES OFCE-BDF | Janvier 1998 | - 10,3 % (39 à 35 heures) | 700 000 à 3 ans | Ensemble des entreprises Salariés à temps complet (9 millions) | Conditions de succès : équilibre durable des coûts assuré par les gains de produc-tivité (1/3 de la RTT), la modération sala-riale et les aides. |
-| OFCE | Janvier 1998 | - 10,3 % (39 à 35 heures) | 450 000 à 3 ans | Entreprises de plus de 20 salariés (7,5 millions de salariés) | Idem (gains de productivité de 5,1 %). D’autres scénarios (230 à 120) sont possi-bles s’il y a de l’inﬂation par exemple. |
-| Direction de la Prévision | Printemps 1998 | - 10,3 % (39 à 35 heures) | 510 000 à 3 ans | Entreprises de plus de 20 salariés (7,5 millions) | Dans le cas favorable où toutes les entre-prises réduisent leur durée du travail et avec modération salariale. Divers scénarios nettement moins favora-bles si la RTT est moins diffusée et si la modération salariale est insufﬁsante. |
+| OFCE | Janvier 1998 | - 10,3 % (39 à 35 heures) | 450 000 à 3 ans | Entreprises de plus de 20 salariés (7,5 millions de salariés) | Idem (gains de productivité de 5,1 %). D’autres scénarios (230 à 120) sont possi-bles s’il y a de l’inflation par exemple. |
+| Direction de la Prévision | Printemps 1998 | - 10,3 % (39 à 35 heures) | 510 000 à 3 ans | Entreprises de plus de 20 salariés (7,5 millions) | Dans le cas favorable où toutes les entre-prises réduisent leur durée du travail et avec modération salariale. Divers scénarios nettement moins favora-bles si la RTT est moins diffusée et si la modération salariale est insuffisante. |
 | OCDE | Janvier 1999 | - 10,3 % (39 à 35 heures) | 0,3 % à 2,2 % à 5 ans (70 à 500 000) | Champ de la loi | Divers scénarios avec, en 2003, 80 % des salariés des entreprises de plus de 20 et 75 % des moins de 20 dans le cas le plus optimiste et 50 % et 33 % dans le cas le plus pessimiste. Divers hypothèses sur gains de productivité et salaires. |
 <!-- /tableau -->
 
@@ -410,7 +410,7 @@ D’autre part, si certains salariés à temps partiel ont pu réduire leur dur�
 
 Au total, la durée effective a ainsi moins baissé que ne l’indique la durée collective des seuls salariés à temps complet issue de l’enquête Acemo, soit 8 % entre 1998 et 2002 (cf. graphique I). Selon un indicateur synthéti-que de la Dares qui tient compte de la durée du temps partiel et du changement du mode de cal-cul de la durée, la baisse imputable à la RTT serait ainsi d’un peu moins de 5 % sur cette période. Selon les comptes nationaux de l’Insee, qui intègrent aussi d’autres facteurs comme le
 
-\3.  La loi « Aubry 2 » du 19 janvier 2000 a déﬁni le temps de tra-vail effectif comme le temps pendant lequel le salarié est à la dis-position de son employeur et doit se conformer à ses directives sans pouvoir vaquer à des occupations personnelles. À l’occa-sion de RTT, cette nouvelle déﬁnition permet d’exclure certaines pauses ou jours de congés auparavant intégrés dans le calcul de la durée collective du travail.
+\3.  La loi « Aubry 2 » du 19 janvier 2000 a défini le temps de tra-vail effectif comme le temps pendant lequel le salarié est à la dis-position de son employeur et doit se conformer à ses directives sans pouvoir vaquer à des occupations personnelles. À l’occa-sion de RTT, cette nouvelle définition permet d’exclure certaines pauses ou jours de congés auparavant intégrés dans le calcul de la durée collective du travail.
 
 <!-- p. 14 -->
 <!-- pied-page: 38 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
@@ -423,7 +423,7 @@ Les entreprises ayant bénéficié d’un des disposi-tifs incitatifs « Robien 
 
 #### De fait, l’évolution de l’emploi dans les volets offensifs de ces deux dispositifs (4) a dépassé
 
-\4.  Le volet défensif de ces deux dispositifs a souvent été exclu du champ de l’analyse. Il concernait les entreprises en phase de plan de licenciement économique, avec en conséquence des caractéristiques très particulières ; il est donc difﬁcile de détermi-ner des entreprises « semblables ». Les conventions défensives ne représentaient toutefois que 8 % des salariés concernés par le dispositif « Aubry 1», les éventuels biais d’estimation liés à la non-prise en compte de ces entreprises sont donc limités.
+\4.  Le volet défensif de ces deux dispositifs a souvent été exclu du champ de l’analyse. Il concernait les entreprises en phase de plan de licenciement économique, avec en conséquence des caractéristiques très particulières ; il est donc difficile de détermi-ner des entreprises « semblables ». Les conventions défensives ne représentaient toutefois que 8 % des salariés concernés par le dispositif « Aubry 1», les éventuels biais d’estimation liés à la non-prise en compte de ces entreprises sont donc limités.
 
 ### Des effets sur l’emploi importants...
 
@@ -874,7 +874,7 @@ la vision des effets directs mesurés à l’aide des données microéconomiques
 
 Artus (2002), Baron et al. (2003), Husson (2002) ont cherché à mesurer les effets de la réduction du temps de travail en recourant aux équations d’emploi habituelles. En mesurant directement la contribution de la durée ou en comparant l’évolu-tion simulée à celle observée ex post, ces calculs conduisent à des effets sur l’emploi attribués à la baisse de la durée du travail de l’ordre de 400 000 à 500 000 à court terme ou « cohérents avec les ordres de grandeur [...] fréquemment retenus dans les exercices d’évaluation des effets de la RTT » (Baron et al., 2003).
 
-Graphique  IV L'équilibre « emploi-ﬁnancement » des 35 heures selon le dispositif concerné En %
+Graphique  IV L'équilibre « emploi-financement » des 35 heures selon le dispositif concerné En %
 
 14
 

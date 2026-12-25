@@ -273,7 +273,7 @@ Figure 1. Décomposition du prix d’un paquet de 20 cigarettes à 13 € a
 
 7,15 € 1,47 € 1,08 € 2,17 € 1,03 €
 
-Accise proportionnelle Accise ﬁxe TVA Buraliste Fabricant
+Accise proportionnelle Accise fixe TVA Buraliste Fabricant
 
 ###### Taxes
 

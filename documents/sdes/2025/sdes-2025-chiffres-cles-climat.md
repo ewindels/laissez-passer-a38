@@ -1224,7 +1224,7 @@ CH4
 
 N2O
 
-Gaz ﬂuorés
+Gaz fluorés
 
 74
 
@@ -1942,7 +1942,7 @@ En Mt CO2 éq
 
 0 1990 1995 2000 2005 2010 2015
 
-Aérien Maritime et ﬂuvial Ferroviaire Autres Routier (axe de droite) Maritime international (axe de droite) Aérien international (axe de droite)
+Aérien Maritime et fluvial Ferroviaire Autres Routier (axe de droite) Maritime international (axe de droite) Aérien international (axe de droite)
 
 Note : les émissions des transports internationaux (y compris entre deux pays de l’UE à 27) maritimes et aériens sont exclues des totaux présentés en p. 44. Source : Format CCNUCC – AEE, 2025 Les émissions de GES liées aux transports ont augmenté de 18 % entre 1990 et 2023 (hors transport international). Cette croissance s’explique par celle du trafic routier. Les émissions causées par ce mode augmentent de 22 % depuis 1990, tout comme celles de l’aérien (+ 16 %), alors que celles liées aux autres modes diminuent (- 28 % pour le maritime et le fluvial, - 74 % pour le ferroviaire). La majorité des pays membres ont vu leurs émissions liées aux transports augmenter, mais de manière très inégale, par exemple + 229 % pour la Pologne, + 129 % pour l’Irlande, + 50 % pour l’Espagne. D’autres pays augmentent légèrement, comme l’Italie (+ 7 %), ou stagnent, comme la France. Quelques-uns diminuent, notamment la Suède (- 30 %) et l’Allemagne (- 11 %).
 
@@ -2156,7 +2156,7 @@ En Mt CO2 éq
 
 1990 1995 2000 2005 2010 2015 2020 2024
 
-Production d’électricité Chauffage urbain Rafﬁnage du pétrole Extraction, transformation et distribution de combustibles
+Production d’électricité Chauffage urbain Raffinage du pétrole Extraction, transformation et distribution de combustibles
 
 Autres (valorisation des déchets, charbon de bois)
 
@@ -2480,7 +2480,7 @@ En Mt CO2 éq
 
 Terres cultivées Barrages Zones humides Autres terres Produits bois Prairies Forêt Total UTCATF
 
-Zones artiﬁcialisées
+Zones artificialisées
 
 Note : le Citepa ne réalise pas d’estimations provisoires pour l’UTCATF ; les données s’arrêtent donc à 2023. Source : Format Secten – Citepa, 2025
 
@@ -2557,7 +2557,7 @@ En Mt CO En Mt CO2 éq éq
 | --- | --- |
 | soit 8,2 tonnes par habitant Émissions associées |  |
 | › aux importations pour consommations intermédiaires | 369 Mt CO2 éq |
-| ›› Émissions associées aux importations pour usage ﬁnal | soit 5,4 tonnes par habitant Émissions associées aux exportations |
+| ›› Émissions associées aux importations pour usage final | soit 5,4 tonnes par habitant Émissions associées aux exportations |
 | ›› Émissions de la production intérieure hors exportations | Émissions de la production intérieure hors exportations |
 | Émissions directes des ménages | Émissions directes des ménages |
 | › Empreinte carbone | Inventaire national |
@@ -3010,7 +3010,7 @@ En Mt CO2 éq
 
 |  |  |
 | --- | --- |
-| 2015 | 2016 2017 2018 2019 2020 2021 2022 2023 2024 Combustion Rafﬁnage Acier Ciment Chimie Autre |
+| 2015 | 2016 2017 2018 2019 2020 2021 2022 2023 2024 Combustion Raffinage Acier Ciment Chimie Autre |
 <!-- /tableau -->
 
 800

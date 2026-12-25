@@ -295,7 +295,7 @@ d'intérêt
 
 Investissement des
 
-ﬁrmes
+firmes
 
 Consommation et investissement des
 
@@ -325,7 +325,7 @@ Coûts de production
 
 Revenu des
 
-Proﬁt
+Profit
 
 ménages
 
@@ -333,7 +333,7 @@ Démographie
 
 Taxes
 
-Politique ﬁscale
+Politique fiscale
 
 Source : https://www.threeme.org/documentation
 
@@ -613,7 +613,7 @@ points de PIB
 
 0,2
 
-Écart du ratio déﬁcit primaire /PIB en points de PIB avec celui
+Écart du ratio déficit primaire /PIB en points de PIB avec celui
 
 du scénario stationnaire de ThreeME (sans choc de prix)
 
@@ -678,7 +678,7 @@ Pendant la période où le bouclier tarifaire est effectif, nous avons constaté
 
 ##### (en écart relatif par rapport au scénario de référence)
 
-points d’inﬂation
+points d’inflation
 
 0,80
 

@@ -75,7 +75,7 @@ Enfin, une troisième partie présente, conformément à l'article L. 143-9 du 
 
 ##### 1re chambre
 
-Compétences économiques et ﬁnancières de l’État, ﬁnancement de l’économie et institutions ﬁnancières publiques, ﬁnances publiques, industrie,
+Compétences économiques et financières de l’État, financement de l’économie et institutions financières publiques, finances publiques, industrie,
 
 ##### 3e chambre
 
@@ -109,13 +109,13 @@ Compétences économiques et ﬁnancières de l’État, ﬁnancement de l’éc
 
 ##### 5e chambre Travail et emploi, ville et logement, cohésion des territoires, immigration
 
-###### Défense, sécurité intérieure, justice, aﬀaires étrangères, pouvoirs publics constitutionnels, services du Premier
+###### Défense, sécurité intérieure, justice, affaires étrangères, pouvoirs publics constitutionnels, services du Premier
 
 ###### Sécurité sociale,
 
 ###### santé, secteur médico-social
 
-###### ministre, ﬁnances publiques locales
+###### ministre, finances publiques locales
 
 ###### et intégration, cohésion sociale et solidarité, générosité publique
 
@@ -126,11 +126,11 @@ Compétences économiques et ﬁnancières de l’État, ﬁnancement de l’éc
 
 ##### 13 chambres régionales en métropole 5 chambres régionales en outre-mer 5 chambres territoriales en outre-mer
 
-349 rapports 1 990 recommandations émises dans les rapports d’observations déﬁnitives en 2021
+349 rapports 1 990 recommandations émises dans les rapports d’observations définitives en 2021
 
 143
 
-###### Nombre de recommandations eﬀectivement suivies
+###### Nombre de recommandations effectivement suivies
 
 1 990
 
@@ -465,7 +465,7 @@ Elles constituent des propositions d’amélioration ou des pistes de changement
 
 Les recommandations proposées par les rapporteurs qui réalisent l’enquête doivent être précises, réalisables et mesurables. Elles sont présentées aux décideurs publics concernés au cours de l’entretien qui clôt la phase d’instruction.
 
-###### Délibéré d’analyse des réponses et formulation des observations déﬁnitives et des recommanda- tions associées
+###### Délibéré d’analyse des réponses et formulation des observations définitives et des recommanda- tions associées
 
 Dans ce cadre et à l’occasion des rapports qu’elles rendent publics1, les juridictions financières formulent des recommandations destinées à aider les décideurs publics à améliorer leur gestion ou la conduite des politiques publiques examinées.
 
@@ -562,9 +562,9 @@ Pour les CRTC, la loi du 7 août 2015 portant nouvelle organisation territoriale
 
 ###### Établissements de santé privés
 
-###### Sécurité sociale Organismes privés bénéﬁciant de concours publics nationaux Organismes faisant appel à la générosité publique
+###### Sécurité sociale Organismes privés bénéficiant de concours publics nationaux Organismes faisant appel à la générosité publique
 
-###### Organismes privés bénéﬁciant de concours publics locaux (ex : associations)
+###### Organismes privés bénéficiant de concours publics locaux (ex : associations)
 
 ###### Établissements sociaux et médico-sociaux privés
 
@@ -638,7 +638,7 @@ Pour la Cour comme pour les CRTC, un mécanisme de cotation rend compte des suit
 
 ###### MISE EN ŒUVRE PARTIELLE
 
-→Les actions entreprises peuvent être jugées satisfaisantes au regard des objectifs ﬁxés, même lorsque tous leurs eﬀets ne se sont pas encore manifestés.
+→Les actions entreprises peuvent être jugées satisfaisantes au regard des objectifs fixés, même lorsque tous leurs effets ne se sont pas encore manifestés.
 
 ###### NON MISE EN ŒUVRE
 
@@ -650,7 +650,7 @@ Un certain nombre de recommandations peuvent également être considérées comm
 
 Le taux global de mise en œuvre des recommandations par les organismes contrôlés (Cour et CRTC) est resté stable depuis 2018, avec près de 80 % de recommandations complètement ou partiellement mises en œuvre.
 
-→ L’organisme contrôlé indique ne pas avoir pris les dispositions nécessaires mais aﬃrme avoir la volonté de le faire ; pour autant, aucun commencement d’exécution n’est mis en avant, ni étayé. → La mise en œuvre est très insuﬃsante. →L’organisme contrôlé indique ne pas avoir pris les dispositions nécessaires et ne précise pas avoir le souhait de le faire à l’avenir. →Il refuse expressément la recom-mandation.
+→ L’organisme contrôlé indique ne pas avoir pris les dispositions nécessaires mais affirme avoir la volonté de le faire ; pour autant, aucun commencement d’exécution n’est mis en avant, ni étayé. → La mise en œuvre est très insuffisante. →L’organisme contrôlé indique ne pas avoir pris les dispositions nécessaires et ne précise pas avoir le souhait de le faire à l’avenir. →Il refuse expressément la recom-mandation.
 
 La baisse de la proportion de « recommandations complètement suivies d’effet  » et la hausse symétrique de celle des recommandations dont la mise en œuvre est partielle est l’illustration d’une temporalité de mise en œuvre assez différente selon la nature de la recommandation.
 
@@ -1061,7 +1061,7 @@ Gouvernance et organisation
 
 18 %
 
-Situation ﬁnancière
+Situation financière
 
 GRH
 
@@ -1267,7 +1267,7 @@ En ce qui concerne le dispositif opérationnel, l’enquête a révélé des lac
 
 ###### Prévention (déchet évité)
 
-###### Réemploi (non déchet) Oﬀre des acteurs
+###### Réemploi (non déchet) Offre des acteurs
 
 ###### économiques
 
@@ -1439,7 +1439,7 @@ Chaque rapport adressé aux organismes locaux contrôlés déclinait ces différ
 
 ###### Répartition des recommandations formulées en 2021 dans le cadre de l’enquête sur la prévention, la collecte et le traitement des déchets ménagers
 
-23 % Recommandations sur la programmation des investissements, la prévention et la coordination entre gestionnaires des déchets Recommandations participant à la transformation des cycles de collecte et de traitement Recommandations relatives aux états ﬁnanciers et au suivi des ressources du service de gestion des déchets ménagers Recommandations celles visant à améliorer la gestion des moyens du service, ses achats et sa GRH
+23 % Recommandations sur la programmation des investissements, la prévention et la coordination entre gestionnaires des déchets Recommandations participant à la transformation des cycles de collecte et de traitement Recommandations relatives aux états financiers et au suivi des ressources du service de gestion des déchets ménagers Recommandations celles visant à améliorer la gestion des moyens du service, ses achats et sa GRH
 
 33 %
 
@@ -1482,11 +1482,11 @@ Services centraux et déconcentrés de l’État
 
 - Contrôle des autoroutes concédées (9 000 km)
 
-Réseau scientiﬁque et technique de l’État
+Réseau scientifique et technique de l’État
 
 - Gestion des autres routes nationales (12 000 km) par 11 DIR
 
-###### Ensemble du réseau sur lequel les diﬀérents services doivent
+###### Ensemble du réseau sur lequel les différents services doivent
 
 pouvoir s’appuyer pour leurs besoins
 
@@ -1857,7 +1857,7 @@ Les différentes étapes de fabrication, d’utilisation dans les réacteurs nuc
 
 ###### (9,85 tML)
 
-###### Colis vitriﬁés : 870 Colis compactés : 700
+###### Colis vitrifiés : 870 Colis compactés : 700
 
 ###### Plutonium
 
@@ -2253,7 +2253,7 @@ Source : Cour des comptes - Rapport public annuel 2019
 
 ###### I Sit
 
-###### École d’aﬀaires publiques et de journalisme (fusion prévue en 2019)
+###### École d’affaires publiques et de journalisme (fusion prévue en 2019)
 
 <!-- p. 65 -->
 <!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 67 -->
@@ -2721,7 +2721,7 @@ La Cour formulait pour y remédier une série de neuf recommandations visant, d�
 
 4
 
-Calcul et versement AAH par la CAF ou la MSA, alimentée par le budget de l’État (via l’ACOSS) après vériﬁcation de la situation personnelle du demandeur
+Calcul et versement AAH par la CAF ou la MSA, alimentée par le budget de l’État (via l’ACOSS) après vérification de la situation personnelle du demandeur
 
 3
 
@@ -2948,7 +2948,7 @@ Source : Cour des comptes
 
 ##### Gestion
 
-###### Auparavant, des comptes insincères et partiels. → Aujourd’hui, une activité enﬁn décrite comptablement.
+###### Auparavant, des comptes insincères et partiels. → Aujourd’hui, une activité enfin décrite comptablement.
 
 ###### Produits d’exploitation : 89 919 616 €*
 
@@ -2978,7 +2978,7 @@ Source : Cour des comptes
 
 04
 
-Des missions insuﬃsamment adaptées : publicité des décisions de radiation ou de suspension d’exercer, lutte contre le refus de soins, etc.
+Des missions insuffisamment adaptées : publicité des décisions de radiation ou de suspension d’exercer, lutte contre le refus de soins, etc.
 
 *Comptes combinés
 
@@ -3180,7 +3180,7 @@ La tarification actuelle aboutit à une situation dans laquelle les petites et m
 
 Certaines recommandations formulées en 2018 ont été mises en œuvre. Cependant les biais les plus structurels de la tarification des accidents du travail et des maladies professionnelles défavorables aux petites et moyennes entreprises, n’ont pas été corrigés. La tarification n’est pas devenue plus incitative pour les employeurs, alors même que le nombre et la gravité des sinistres restent préoccupants et que des politiques de prévention plus efficaces, soutenues par une tarification adaptée, pourraient tout à la fois réduire les pres­ tations versées et améliorer les conditions de sécurité dans lesquelles œuvrent les salariés. Il revient à l’État de tirer les conséquences de l’inertie des acteurs et de faire évoluer les règles de tarification des AT-MP.
 
-##### Quelques chiﬀres
+##### Quelques chiffres
 
 ###### 741 241 nouvelles déclarations au titre des accidents du travail, de trajets et des maladies professionnelles (- 4,1 % par rapport à 2017)
 
@@ -3190,7 +3190,7 @@ Certaines recommandations formulées en 2018 ont été mises en œuvre. Cependan
 
 ###### 1 164 décès (1 127 en 2017)
 
-##### Éléments sur la tariﬁcation : part dans les dépenses et dans les cotisations
+##### Éléments sur la tarification : part dans les dépenses et dans les cotisations
 
 ###### Part des cotisations Part des dépenses
 
@@ -3208,7 +3208,7 @@ Certaines recommandations formulées en 2018 ont été mises en œuvre. Cependan
 
 13,3 %
 
-###### Type de tariﬁcation :
+###### Type de tarification :
 
 ###### Individuelle
 
@@ -3275,7 +3275,7 @@ L’ordonnance n° 2022-408 du 23 mars 2022 a instauré un nouveau régime de r
 
 ###### 2023 Suppression RPP et CDBF Création du nouveau régime
 
-de responsabilité des gestionnaires publics * Responsabilité personnelle et pécuniaire des comptables publics ** Cour de discipline budgétaire et ﬁnancière
+de responsabilité des gestionnaires publics * Responsabilité personnelle et pécuniaire des comptables publics ** Cour de discipline budgétaire et financière
 
 ###### Fondement de la RPP*
 
@@ -3301,7 +3301,7 @@ Schéma simplifié de l’organisation juridictionnelle
 | --- |
 | Procureur général près la Cour des comptes ENGAGEMENT → Déférés Cour des comptes et CRTC DES POURSUITES → Déférés autorités extérieures → Pouvoir d’initiative |
 | Chambre du contentieux PREMIÈRE INSTANCE de la Cour des comptes |
-| Cour d’appel ﬁnancière Présidée par le Premier président de la Cour des comptes, APPEL 4 membres du Conseil d’État, 4 membres de la Cour des comptes, 2 personnalités qualiﬁées |
+| Cour d’appel financière Présidée par le Premier président de la Cour des comptes, APPEL 4 membres du Conseil d’État, 4 membres de la Cour des comptes, 2 personnalités qualifiées |
 | › Conseil d’État CASSATION |
 | Source : Parquet général près la Cour des comptes |
 <!-- /tableau -->
@@ -3398,7 +3398,7 @@ Deux tiers de ces signalements concernent des collectivités territoriales (52 
 
 ###### 451 signalements du 6 septembre 2022 au 31 décembre 2022
 
-###### Autres Inexécution des décisions de Justice déﬁnitives condamnant
+###### Autres Inexécution des décisions de Justice définitives condamnant
 
 130
 
@@ -3422,7 +3422,7 @@ Deux tiers de ces signalements concernent des collectivités territoriales (52 
 
 41
 
-###### d’emploi ou du temps de travail Situation de conﬂit d’intérêts
+###### d’emploi ou du temps de travail Situation de conflit d’intérêts
 
 56
 
@@ -3541,13 +3541,13 @@ Toujours d’après cette étude, les qualifications pénales les plus courammen
 
 ###### Banqueroute
 
-###### Faits non qualiﬁés
+###### Faits non qualifiés
 
-###### Traﬁc d’inﬂuence
+###### Trafic d’influence
 
-###### Conﬂits d’intérêts Corruption Non renseigné Escroquerie
+###### Conflits d’intérêts Corruption Non renseigné Escroquerie
 
-###### Faux en écriture publique Conclusion Abus de conﬁance Abus de biens sociaux Prise illégale d’intérêts
+###### Faux en écriture publique Conclusion Abus de confiance Abus de biens sociaux Prise illégale d’intérêts
 
 ###### Détournement de fonds publics Favoritisme
 

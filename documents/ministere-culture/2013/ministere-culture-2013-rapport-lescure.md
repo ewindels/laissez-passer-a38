@@ -3446,7 +3446,7 @@ Par ailleurs, les plateformes diffusent de plus en plus de contenus professionne
 
 ###### 1.3.2 CHAMP GÉOGRAPHIQUE : LE PRINCIPE DU PAYS D'ORIGINE
 
-Le principe du “pays d’origine”, au cœur de la directive SMA, dispose qu’un éditeur de services en ligne relève, pour l’ensemble des services qu’il propose, de la compétence de l’État membre dans lequel sont prises les décisions relauves à la programmauon et dans lequel son siège social eﬀecuf est établi. Il est le pendant du principe de “liberté de réception”, qui permet aux entreprises souhaitant s’adresser au marché européen de s’installer dans le pays de leur choix. Aucune infrastructure locale n’est en eﬀet nécessaire pour assurer la récepuon d’un service spéciﬁque sur un territoire donné. Le principe, qui a été posé à l'origine de la directive TVSF en 1989, lorsque celle-ci ne réglementait que des services de télévision diffusés par voie hertzienne terrestre, par le satellite ou le câble, visait à permettre des économies d'échelle et à accélérer l'intégration du marché de l'audiovisuel à l'échelle européenne.
+Le principe du “pays d’origine”, au cœur de la directive SMA, dispose qu’un éditeur de services en ligne relève, pour l’ensemble des services qu’il propose, de la compétence de l’État membre dans lequel sont prises les décisions relauves à la programmauon et dans lequel son siège social effecuf est établi. Il est le pendant du principe de “liberté de réception”, qui permet aux entreprises souhaitant s’adresser au marché européen de s’installer dans le pays de leur choix. Aucune infrastructure locale n’est en effet nécessaire pour assurer la récepuon d’un service spécifique sur un territoire donné. Le principe, qui a été posé à l'origine de la directive TVSF en 1989, lorsque celle-ci ne réglementait que des services de télévision diffusés par voie hertzienne terrestre, par le satellite ou le câble, visait à permettre des économies d'échelle et à accélérer l'intégration du marché de l'audiovisuel à l'échelle européenne.
 
 Le principe du pays d’origine crée une asymétrie de régulation entre les éditeurs de services s’adressant aux mêmes publics, qui vient s’ajouter aux asymétries fiscales (cf. fiche A-7). Les pouvoirs publics nauonaux, privé de la possibilité d’agir sur un acteur installé dans un autre État membre et visant leurs administrés, perdent la maîtrise de la régulation du secteur audiovisuel. La délocalisation, particulièrement aisée s’agissant de services dématérialisés, permet aux éditeurs de services d’opérer une forme de « forum shopping » en se tournant vers les pays les moins contraignants d’un point de vue réglementaire ou fiscal16. Il en découle un risque d’harmonisation par le bas des dispositifs nationaux de régulation. En pratique, les grands acteurs extracommunautaires (Google, Amazon, Apple…), disposant des ressources suffisantes pour choisir librement leur pays d’implantation, sont les principaux bénéficiaires du principe du pays d’origine.
 
@@ -9272,13 +9272,13 @@ L’ampleur de ce recul diverge selon les sources et les méthodes d’estimatio
 
 [^20]: 20 « Biens culturels et usages d'Internet : pratiques et perceptions des internautes français - 2ème vague barométrique – Rapport dit T1 », mai 2011
 
-[^21]: 21 Audience des sites 6 500 proposant des liens vers des ﬁchiers et applications P2P. Source : IFPI / Nielsen, « Digital Music Report 2012 », Janvier 2012
+[^21]: 21 Audience des sites 6 500 proposant des liens vers des fichiers et applications P2P. Source : IFPI / Nielsen, « Digital Music Report 2012 », Janvier 2012
 
 [^22]: 22 Cumul d’audience dédupliquée sur 4 écosystèmes P2P (µTorrent, BitTorrent, eMule, LimeWire). Source : Panel Mediametrie // NetRatings
 
-[^23]: 23 Nombre de téléchargements initiés, sur un échantillon de 200 à 300 ﬁlms récents (en rotation). Source : Peer Media Technologies. Février 2012.
+[^23]: 23 Nombre de téléchargements initiés, sur un échantillon de 200 à 300 films récents (en rotation). Source : Peer Media Technologies. Février 2012.
 
-[^24]: 24 Nombre de téléchargements effectués. Sur un échantillon de 10 ﬁlms les plus partagés sur les réseaux P2P (en rotation). Source : ALPA / TMG. Février 2012
+[^24]: 24 Nombre de téléchargements effectués. Sur un échantillon de 10 films les plus partagés sur les réseaux P2P (en rotation). Source : ALPA / TMG. Février 2012
 
 <!-- p. 376 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->

@@ -386,9 +386,9 @@ En 2023, le FNE-Formation a été transformé pour mieux appréhender les mutati
 
 En 2024, les 192 M€ de crédits ouverts initialement en Loi de Finances pour 2024 ont été réduits à 96 M€ après le décret d’annulation de crédits du 21 février 2024 Les principaux paramètres et indicateurs du FNE Formation en 2023 En 2023, le FNE-Formation ne s’inscrivant plus dans une situation d’urgence liée à la crise sanitaire, les cibles d’éligibilité au dispositif ont été revues, comme certains indicateurs.
 
-### Les chiﬀres consolidés en inter OPCO font état de 235 M€ engagés, représentant plus de 96 % des montants conventionnés (hors frais de gestion).
+### Les chiffres consolidés en inter OPCO font état de 235 M€ engagés, représentant plus de 96 % des montants conventionnés (hors frais de gestion).
 
-### Plus de la moitié des actions ﬁnancées l’ont été au titre de la transition numérique (51%) contre 39% pour la transition écologique.
+### Plus de la moitié des actions financées l’ont été au titre de la transition numérique (51%) contre 39% pour la transition écologique.
 
 Transition Alimentaire
 
@@ -408,12 +408,12 @@ Transition Ecologique
 
 39,0 %
 
-Les secteurs relevant de l’industrie manufacturière, de l’automobile, des activités scientiﬁques et technologiques, de la construction et des secteurs de l’information et de la communication demeurent les secteurs ayant le plus sollicité le FNE-Formation avec près de 75% cumulés des actions coﬁnancées.
+Les secteurs relevant de l’industrie manufacturière, de l’automobile, des activités scientifiques et technologiques, de la construction et des secteurs de l’information et de la communication demeurent les secteurs ayant le plus sollicité le FNE-Formation avec près de 75% cumulés des actions cofinancées.
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2025 Formation professionnelle 21 -->
 
-### Des entreprises de toute taille ont ﬁnancé des projets de formation à l’aide du FNE-Formation, avec une légère majorité (54%) d’entreprises de moins de 250 salariés.
+### Des entreprises de toute taille ont financé des projets de formation à l’aide du FNE-Formation, avec une légère majorité (54%) d’entreprises de moins de 250 salariés.
 
 1 à moins de 11
 
@@ -435,9 +435,9 @@ Les secteurs relevant de l’industrie manufacturière, de l’automobile, des a
 
 21,9%
 
-### Les stagiaires ayant bénéﬁcié du dispositif sont des hommes à 65% contre 35% de femmes. La priorité donnée à la prise en charge de formations pour les séniors a permis de ﬁnancer 12,5% du total des actions pour les salariés de 55 ans et plus.
+### Les stagiaires ayant bénéficié du dispositif sont des hommes à 65% contre 35% de femmes. La priorité donnée à la prise en charge de formations pour les séniors a permis de financer 12,5% du total des actions pour les salariés de 55 ans et plus.
 
-### Les ingénieurs et cadres sont les stagiaires ayant majoritairement bénéﬁcié du FNE-Formation avec 35,6% des actions ﬁnancées, les ouvriers non qualiﬁés ne représentant que 4,6%.
+### Les ingénieurs et cadres sont les stagiaires ayant majoritairement bénéficié du FNE-Formation avec 35,6% des actions financées, les ouvriers non qualifiés ne représentant que 4,6%.
 
 ### Catégorie socio-professionnelle
 
@@ -464,7 +464,7 @@ Ouvriers qualifiés
 <!-- p. 22 -->
 <!-- entete-page: PLF 2025 Formation professionnelle 22 -->
 
-### Les formations en présentiel demeurent très largement les modalités pédagogiques les plus répandues avec plus de 73% des actions ﬁnancées.
+### Les formations en présentiel demeurent très largement les modalités pédagogiques les plus répandues avec plus de 73% des actions financées.
 
 ### Modalité pédagogique
 
@@ -1958,7 +1958,7 @@ Les ressources dont disposent les AT Pro pour l’accomplissement de leurs missi
 
 -Une dotation permet la prise en charge des PTP relevant du fonds d’investissement pour prévention de l’usure professionnelle. Elle permet de financer des PTP pour les salariés concernés par les risques professionnels ergonomiques. - Une dotation permet la prise en charge des demandes relative au dispositif « Prévention usure – Reconversion » (PUR). Tout salarié qui respecte les conditions d’éligibilité et de financement du dispositif (droits inscrits au C2P) a droit au financement de sa formation. En 2022, les AT Pro avaient perçu 538 M€ destinés à l’accomplissement de leurs missions. En 2023, les AT Pro ont reçu 530M€15 de France compétences pour assurer leurs missions. En moyenne, en métropole, le taux de frais de gestion des AT Pro représente 10% de la dotation qu’ils ont reçue. Les frais de gestion de l’ensemble des AT Pro sont en hausse par rapport à 2022, alors que leur niveau d’activité est relativement stable.
 
-15 A noter que les données peuvent diﬀérer des chiﬀres présentés dans les comptes de France compétences en raison de méthodes de comptabilisation et des modalités de versement.
+15 A noter que les données peuvent différer des chiffres présentés dans les comptes de France compétences en raison de méthodes de comptabilisation et des modalités de versement.
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2025 Formation professionnelle 76 -->
@@ -2088,7 +2088,7 @@ Au 31 décembre 202317, plus de 12 000 demandes d’enregistrement ont été dé
 
 Ce sont au total 500 organismes de formation qui ont fait l’objet d’un contrôle initié en 2023. Les premiers résultats de cette opération sont encore à confirmer en 2024, car seulement
 
-[^16]: 16 Cette certification atteste de la qualité du processus mis en œuvre par l’organisme de formation, elle permet aussi une plus grande lisibilité de l’offre de formation. 17 Cumul chiﬀré depuis le 6 octobre 2022. 18 Au nombre de 2 893 sur l’année 2023.
+[^16]: 16 Cette certification atteste de la qualité du processus mis en œuvre par l’organisme de formation, elle permet aussi une plus grande lisibilité de l’offre de formation. 17 Cumul chiffré depuis le 6 octobre 2022. 18 Au nombre de 2 893 sur l’année 2023.
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2025 Formation professionnelle 81 -->
@@ -2115,7 +2115,7 @@ France compétences a versé 7 036,98 millions d’euros depuis le démarrage du
 
 Pour l’année 2023, les ressources disponibles présentées dans le tableau ci-après comprennent les appels de fonds des mois d’octobre, de novembre et de décembre destinés à payer toutes les dépenses jusqu’à fin décembre inclus. Elles englobent également la constitution d’une réserve de nature à éviter toute rupture de paiements, dont le montant équivaut à deux semaines de trésorerie.
 
-19 Données observées au 02/01/2024. 20 Une formation peut comporter plusieurs sessions de formation avec des durées et des prix diﬀérents.
+19 Données observées au 02/01/2024. 20 Une formation peut comporter plusieurs sessions de formation avec des durées et des prix différents.
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2025 Formation professionnelle 82 -->
@@ -5816,7 +5816,7 @@ Ces financements ont permis l’ouverture de cinq nouvelles écoles et de trente
 
 Avec l’objectif de poursuivre le développement de ce dispositif, 29,5M€ sont inscrits en PLF 2025 sur le programme 102 en autorisations d’engagement et en crédits de paiement.
 
-56 Données ﬁnancières 2022.
+56 Données financières 2022.
 
 <!-- p. 209 -->
 <!-- entete-page: PLF 2025 Formation professionnelle 209 -->

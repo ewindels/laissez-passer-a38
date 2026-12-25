@@ -1392,11 +1392,11 @@ Les investissements du groupe RATP s’élèvent avant subvention à 1,6Md€ et
 
 ###### Dettes nettes au 31 décembre 2016
 
-###### Capacité d’autoﬁnancement
+###### Capacité d’autofinancement
 
 ###### Acquisition immo incorp et corp
 
-###### Acquisition d’actif ﬁnanciers
+###### Acquisition d’actif financiers
 
 ###### Variation BFR
 

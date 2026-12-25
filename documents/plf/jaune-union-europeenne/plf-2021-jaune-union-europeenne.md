@@ -1885,11 +1885,11 @@ Le Conseil, en l’absence d’accord sur le cadre financier 2021-2027, a retrav
 
 Ainsi, la position provisoire du Conseil prévoit un budget de 161,4  Md€ en engagements et 164,2 Md€ en paiements, soit respectivement -1,7 Mds€ et +2,3 Mds€ par rapport à la proposition de la Commission.
 
-Les modifications prévues par le Conseil permettent de reﬂéter ﬁdèlement l’accord sur le CFP 2021-2027 obtenu lors du Conseil européen de juillet 2020 sur les points suivants :
+Les modifications prévues par le Conseil permettent de refléter fidèlement l’accord sur le CFP 2021-2027 obtenu lors du Conseil européen de juillet 2020 sur les points suivants :
 
--en l’absence de lettre rectiﬁcative de la Commission, une « baseline » technique pour la négociation avait été construite par le Secrétariat général du Conseil, en créant une méthodologie pour procéder à cette « traduction technique » de l’accord en Conseil européen (« facteur de correction » pour le volume des programmes, réduction de 775 M€ au titre de la solution « passerelle » non retenue par le Conseil européen) ;
+-en l’absence de lettre rectificative de la Commission, une « baseline » technique pour la négociation avait été construite par le Secrétariat général du Conseil, en créant une méthodologie pour procéder à cette « traduction technique » de l’accord en Conseil européen (« facteur de correction » pour le volume des programmes, réduction de 775 M€ au titre de la solution « passerelle » non retenue par le Conseil européen) ;
 
--le paragraphe 70 des conclusions du Conseil Européen du 21 juillet (i.e. l’augmentation des taux de préﬁnancement de 1 % à 2 % pour la politique de cohésion) est pris en compte par une augmentation de 3,6 M€ du budget en CP par rapport à la proposition de la Commission ;
+-le paragraphe 70 des conclusions du Conseil Européen du 21 juillet (i.e. l’augmentation des taux de préfinancement de 1 % à 2 % pour la politique de cohésion) est pris en compte par une augmentation de 3,6 M€ du budget en CP par rapport à la proposition de la Commission ;
 
 -le paragraphe 130 des conclusions du Conseil Européen, relatif à la stabilisation du nombre des emplois au niveau de 2020 pour les institutions et agences (à l’exception du Parlement Européen en vertu du « gentlemen’s agreement »), est également prévu ;
 
