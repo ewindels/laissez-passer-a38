@@ -18,7 +18,31 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 30
+    tableau: p030-t110
+    cellule: ["Total P 129", "Evol exéc 2022/2021 › CP"]
+    imprime: "32,8"
+    correct: "-16,1"
+    motif: "total incohérent : 353,4 − 369,5 = −16,1, et les rangées font −17,8 + 1,7 ; 32,8 est l'évolution en AE"
+  - page: 30
+    tableau: p030-t110
+    cellule: ["Total P 308", "Evol exéc 2022/2021 › CP"]
+    imprime: "-0,3"
+    correct: "1,2"
+    motif: "total incohérent : 16,3 − 15,1 = 1,2, comme les rangées ; −0,3 est l'évolution en AE"
+  - page: 30
+    tableau: p030-t110
+    cellule: ["Total P 359", "Evol exéc 2022/2021 › CP"]
+    imprime: "28,3"
+    correct: "80,1"
+    motif: "total incohérent : 86,2 − 6,1 = 80,1 (les rangées font 80,0) ; 28,3 est l'évolution en AE"
+  - page: 30
+    tableau: p030-t110
+    cellule: ["TOTAL MISSION", "Evol exéc 2022/2021 › CP"]
+    imprime: "60,8"
+    correct: "65,1"
+    motif: "total incohérent : 455,8 − 390,7 = 65,1, comme les rangées (63,1 + 2,0) ; 60,8 est l'évolution en AE"
 ---
 
 <!-- p. 1 -->
@@ -910,20 +934,20 @@ Mais la situation est très différente entre les programmes 129 et 308. Le titr
 <!-- tableau id=p030-t110 pages=30 -->
 Tableau n° 8 : exécution des dépenses de fonctionnement
 
-| En € | Caté g | Intitulé | Exéc. 2021 › AE | Exéc. 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | Exéc. 2022 › AE | Exéc. 2022 › CP | AE | Evol exéc 2022/2021 | Evol exéc 2022/2021 › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PRG 129 | 31 | Dépenses de fonctionnement de l'Etat | 276,1 | 335,8 | 242,2 | 264,0 | 307,2 | 318,0 | 31,1 |  | -17,8 |
-| + | 32 | Subventions pour charges de service public | 33,7 | 33,7 | 35,1 | 35,1 | 35,4 | 35,4 | 1,7 |  | 1,7 |
-| + | Total P 129 |  | 309,8 | 369,5 | 277,3 | 299,1 | 342,6 | 353,4 | 33 |  | 32,8 |
-| PRG 308 | 31 | Dépenses de fonctionnement de l'Etat | 16,1 | 15,1 | 15,8 | 16,3 | 15,8 | 16,3 | -0,3 |  | 1,2 |
-| + | 32 | Subventions pour charges de service public | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 |
-| + | Total P 308 |  | 16,1 | 15,1 | 15,8 | 16,3 | 15,8 | 16,3 | 0 |  | -0,3 |
-| PRG 359 | 31 | Dépenses de fonctionnement de l'Etat | 32,2 | 6,1 | 21,1 | 100,3 | 60,4 | 85,8 | 28,3 |  | 79,7 |
-| + | 32 | Subventions pour charges de service public | 0,2 | 0,1 | 0,0 | 0,0 | 0,2 | 0,4 | 0,1 |  | 0,3 |
-| + | Total P 359 |  | 32,3 | 6,1 | 21,1 | 100,3 | 60,6 | 86,2 | 28 |  | 28,3 |
-| MISSIO N | 31 | Dépenses de fonctionnement de l'Etat | 324,3 | 357,0 | 279,1 | 380,6 | 383,4 | 420,1 | 59,1 |  | 63,1 |
-| + | 32 | Subventions pour charges de service public | 33,9 | 33,7 | 35,1 | 35,1 | 35,6 | 35,7 | 1,8 |  | 2,0 |
-| + | TOTAL MISSION |  | 358,2 | 390,7 | 314,2 | 415,7 | 419,0 | 455,8 | 61 |  | 60,8 |
+| En € | Catég | Intitulé | Exéc. 2021 › AE | Exéc. 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | Exéc. 2022 › AE | Exéc. 2022 › CP | Evol exéc 2022/2021 › AE | Evol exéc 2022/2021 › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PRG 129 | 31 | Dépenses de fonctionnement de l'Etat | 276,1 | 335,8 | 242,2 | 264,0 | 307,2 | 318,0 | 31,1 | -17,8 |
+|  | 32 | Subventions pour charges de service public | 33,7 | 33,7 | 35,1 | 35,1 | 35,4 | 35,4 | 1,7 | 1,7 |
+|  | Total P 129 |  | 309,8 | 369,5 | 277,3 | 299,1 | 342,6 | 353,4 | 33 | 32,8 |
+| PRG 308 | 31 | Dépenses de fonctionnement de l'Etat | 16,1 | 15,1 | 15,8 | 16,3 | 15,8 | 16,3 | -0,3 | 1,2 |
+|  | 32 | Subventions pour charges de service public | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+|  | Total P 308 |  | 16,1 | 15,1 | 15,8 | 16,3 | 15,8 | 16,3 | 0 | -0,3 |
+| PRG 359 | 31 | Dépenses de fonctionnement de l'Etat | 32,2 | 6,1 | 21,1 | 100,3 | 60,4 | 85,8 | 28,3 | 79,7 |
+|  | 32 | Subventions pour charges de service public | 0,2 | 0,1 | 0,0 | 0,0 | 0,2 | 0,4 | 0,1 | 0,3 |
+|  | Total P 359 |  | 32,3 | 6,1 | 21,1 | 100,3 | 60,6 | 86,2 | 28 | 28,3 |
+| MISSION | 31 | Dépenses de fonctionnement de l'Etat | 324,3 | 357,0 | 279,1 | 380,6 | 383,4 | 420,1 | 59,1 | 63,1 |
+|  | 32 | Subventions pour charges de service public | 33,9 | 33,7 | 35,1 | 35,1 | 35,6 | 35,7 | 1,8 | 2,0 |
+|  | TOTAL MISSION |  | 358,2 | 390,7 | 314,2 | 415,7 | 419,0 | 455,8 | 61 | 60,8 |
 <!-- /tableau -->
 
 Source : SGG

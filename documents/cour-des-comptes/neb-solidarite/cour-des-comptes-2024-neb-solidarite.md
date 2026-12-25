@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 35
+    tableau: p035-t553
+    cellule: ["Strat. nat. de protection de l’enfance (crédits centraux et crédits déconcentrés)", "Exécution 2024"]
+    imprime: "115 541 67"
+    correct: "115 541 672"
+    motif: "chiffre tombé à l'impression : le Total action 17 (325 439 516) donne 115 541 672"
 ---
 
 <!-- p. 1 -->
@@ -886,16 +892,16 @@ Le taux d’exécution est de 94,6 % en AE et en CP. Cependant, compte tenu des 
 <!-- tableau id=p035-t553 pages=35-36 -->
 Tableau n° 10 :  crédits de l’action 17 protection et accompagnement des enfants, des jeunes et des familles vulnérables (CP) en €.
 
-|  | LFI | LFG |  | Exécution 2024 |
-| --- | --- | --- | --- | --- |
-| GIP enfance protégée | 5 345 538 | 4 915 439 |  | 4 915 439 |
-| MNA | 100 000 000 | 93 903 143 |  | 93 859 249 |
-| Strat. nat. de protection de l’enfance (crédits centraux et crédits déconcentrés) | 140 000 000 | 119 885 165 | 115 541 67 |  |
-| Mesures enfance (plan 1000 premiers jours…) | 14 602 002 | 22 673 324 |  | 21 702 564 |
-| Autres actions nationales | 84 000 000 | 88 641 148 |  | 88 693 267 |
-| Autres actions locales | 0 | 36 065 |  | 467 828 |
-| Frais de justice | 100 000 | 259 500 |  | 259 497 |
-| Total action 17 | 344 047 540 | 330 313 784 |  | 325 439 516 |
+|  | LFI | LFG | Exécution 2024 |
+| --- | --- | --- | --- |
+| GIP enfance protégée | 5 345 538 | 4 915 439 | 4 915 439 |
+| MNA | 100 000 000 | 93 903 143 | 93 859 249 |
+| Strat. nat. de protection de l’enfance (crédits centraux et crédits déconcentrés) | 140 000 000 | 119 885 165 | 115 541 67 |
+| Mesures enfance (plan 1000 premiers jours…) | 14 602 002 | 22 673 324 | 21 702 564 |
+| Autres actions nationales | 84 000 000 | 88 641 148 | 88 693 267 |
+| Autres actions locales | 0 | 36 065 | 467 828 |
+| Frais de justice | 100 000 | 259 500 | 259 497 |
+| Total action 17 | 344 047 540 | 330 313 784 | 325 439 516 |
 <!-- /tableau -->
 
 <!-- p. 36 -->

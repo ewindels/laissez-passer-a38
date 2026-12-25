@@ -1639,18 +1639,17 @@ Le tableau de situation patrimoniale au 31 décembre 2024 reflète une légère 
 
 ###### Tableau n° 17 : tableau de situation patrimoniale au 31 décembre 2024 (en Md€)
 
-<!-- tableau id=p076-t209 pages=76 -->
+<!-- tableau id=p076-t209 pages=76-77 -->
 Tableau n° 17 : tableau de situation patrimoniale au 31 décembre 2024 (en Md€)
 
 | ACTIF (en Md€) | 2024 | 2023 | PASSIF (en Md€) | 2024 | 2023 |
 | --- | --- | --- | --- | --- | --- |
-|  |  | 7,3 |  |  |  |
-| IMMOBILISATIONS | 7,4 |  | FONDS PROPRES | - 93,4 | - 92,2 |
+| IMMOBILISATIONS | 7,4 | 7,3 | FONDS PROPRES | - 93,4 | - 92,2 |
 | Immobilisations non financières | 5,6 | 5,4 | Dotations | 22,0 | 24,6 |
 | › Régime général | 4,7 | 4,6 | Régime général | 8,9 | 10,0 |
 | › Autres régimes | 0,9 | 0,9 | Autres régimes | 10,0 | 9,4 |
-| + |  |  | CADES | 0,2 | 0,2 |
-| + |  |  | FRR | 2,9 | 5,0 |
+|  |  |  | CADES | 0,2 | 0,2 |
+|  |  |  | FRR | 2,9 | 5,0 |
 | Prêts, dépôts de garantie et autres | 1,1 | 1,2 | Réserves | 21,8 | 22,5 |
 | › Régime général | 0,8 | 0,9 | Régime général | 3,8 | 3,7 |
 | › Autres régimes | 0,2 | 0,3 | Autres régimes | 3,4 | 5,2 |
@@ -1660,43 +1659,30 @@ Tableau n° 17 : tableau de situation patrimoniale au 31 décembre 2024 (en Md�
 | › Autres régimes | 0,0 | 0,0 | Autres régimes | 1,7 | 1,1 |
 | › FSV | 0,0 | 0,0 | FSV | 0,0 | 0,8 |
 | › CADES | 0,0 | 0,0 | CADES | - 154,1 | - 163,6 |
-| + |  |  | Résultat de l'exercice | 1,9 | 8,5 |
-| + |  |  | Régime général | - 14,4 | - 10,7 |
-| + |  |  | Autres régimes | - 2,0 | - 1,3 |
+|  |  |  | Résultat de l'exercice | 1,9 | 8,5 |
+|  |  |  | Régime général | - 14,4 | - 10,7 |
+|  |  |  | Autres régimes | - 2,0 | - 1,3 |
 |  |  |  | FSV | 1,1 | 1,1 |
 |  |  |  | CADES | 16,0 | 18,3 |
 |  |  |  | FRR | 1,2 | 1,0 |
-|  |  |  | Écart d’estimation |  |  |
-|  |  |  | (réévaluation des actifs du FRR en valeur de marché) | 1,7 | 1,6 |
+|  |  |  | Écart d’estimation (réévaluation des actifs du FRR en valeur de marché) | 1,7 | 1,6 |
 |  |  |  | PROVISIONS POUR RISQUES ET CHARGES | 18,2 | 17,2 |
-<!-- /tableau -->
-
-<!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
-
-AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR 2024
-
-<!-- tableau id=p077-t176 pages=77 -->
-77
-
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
 | ACTIF FINANCIER | 76,0 | 60,6 | PASSIF FINANCIER | 197,0 | 174,0 |
-| Valeurs mobilières et titres de placement Régime général Autres régimes CADES FRR Encours bancaire Régime général Autres régimes FSV CADES FRR | 59,4 21,3 18,2 0,0 19,9 16,3 5,7 4,0 0,0 6,1 0,5 | 38,2 0,0 17,8 0,0 20,4 20,3 12,7 4,5 0,0 2,5 0,5 | Dettes représentées par un titre (obligations, billets de trésorerie, ECP) | 186,5 | 164,7 |
-| + |  |  | Régime général | 39,3 | 13,8 |
-| + |  |  | CADES | 147,2 | 150,9 |
-| + |  |  | Dettes à l'égard d'établissements de crédits | 6,8 | 5,6 |
-|  |  |  | Régime général (y compris prêts CDC) | 5,9 | 4,6 |
-|  |  |  | Autres régimes (y compris prêts CDC) | 0,1 | 0,1 |
-|  |  |  | FSV | 0,0 | 0,0 |
-|  |  |  | CADES | 0,8 | 0,8 |
-|  |  |  | FRR | 0,0 | 0,0 |
-|  |  |  | Dépôts reçus | 0,0 | 0,2 |
-|  |  |  | Régime général | 0,0 | 0,2 |
-| Créances nettes au titre des instruments financiers |  | 2,2 | Dettes nettes au titre des instruments financiers | 0,2 | 0,0 |
-| + | 0,3 |  | Autres | 3,4 | 3,5 |
-| CADES | 0,3 | 1,9 | Autres régimes | 1,8 | 3,0 |
-| FRR | 0,0 | 0,3 | CADES | 1,6 | 0,5 |
+| Valeurs mobilières et titres de placement | 59,4 | 38,2 | Dettes représentées par un titre (obligations, billets de trésorerie, ECP) | 186,5 | 164,7 |
+| › Régime général | 21,3 | 0,0 | Régime général | 39,3 | 13,8 |
+| › Autres régimes | 18,2 | 17,8 | CADES | 147,2 | 150,9 |
+| › CADES | 0,0 | 0,0 | Dettes à l'égard d'établissements de crédits | 6,8 | 5,6 |
+| › FRR | 19,9 | 20,4 | Régime général (y compris prêts CDC) | 5,9 | 4,6 |
+| Encours bancaire | 16,3 | 20,3 | Autres régimes (y compris prêts CDC) | 0,1 | 0,1 |
+| › Régime général | 5,7 | 12,7 | FSV | 0,0 | 0,0 |
+| › Autres régimes | 4,0 | 4,5 | CADES | 0,8 | 0,8 |
+| › FSV | 0,0 | 0,0 | FRR | 0,0 | 0,0 |
+| › CADES | 6,1 | 2,5 | Dépôts reçus | 0,0 | 0,2 |
+| › FRR | 0,5 | 0,5 | Régime général | 0,0 | 0,2 |
+| Créances nettes au titre des instruments financiers | 0,3 | 2,2 | Dettes nettes au titre des instruments financiers | 0,2 | 0,0 |
+| › CADES | 0,3 | 1,9 | Autres | 3,4 | 3,5 |
+| › FRR | 0,0 | 0,3 | Autres régimes | 1,8 | 3,0 |
+|  |  |  | CADES | 1,6 | 0,5 |
 | ACTIF CIRCULANT | 115,1 | 109,3 | PASSIF CIRCULANT | 76,8 | 78,1 |
 | Créances de prestations | 10,3 | 9,2 | Dettes à l'égard des bénéficiaires | 39,1 | 42,4 |
 | Créances de cotisations, contributions sociales et d'impôts de sécurité sociale | 9,2 | 9,6 | Dettes à l'égard des cotisants | 5,0 | 4,9 |
@@ -1706,6 +1692,10 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE S
 | Autres actifs | 8,6 | 7,4 | Autres passifs | 12,1 | 10,9 |
 | TOTAL DE L'ACTIF | 198,5 | 177,2 | TOTAL DU PASSIF | 198,5 | 177,2 |
 <!-- /tableau -->
+
+<!-- p. 77 -->
+<!-- entete-page: AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR 2024 77 -->
+<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Note : Les sous-totaux et totaux affichés ne correspondent pas systématiquement à la somme des montants, en raison de l’application des règles d’arrondis. Source : DSS
 
