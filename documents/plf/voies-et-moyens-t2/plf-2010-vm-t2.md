@@ -224,22 +224,16 @@ DÉPENSES FISCALES PAR MISSION
 | Travail et emploi | 10 864 | 32 |
 | Ville et logement | 11 693 | 64 |
 | Total | 74 788 | 506* |
+
+*NB : à noter que ce chiffre de 506 prend en compte l’ensemble des dépenses fiscales recensées dans la partie V de la présente annexe et inclut donc :
+
+\- 37 dépenses fiscales qui ont un impact budgétaire sur les années 2008 ou 2009 mais ne représentent plus un coût pour les finances publiques en 2010 (dont 24 dépenses fiscales supprimées depuis le PLF 2009 ou qu’il est proposé de supprimer dans le présent PLF) - la dépense fiscale 110254 (correspondant au crédit d’impôt au titre des revenus 2008 accordé dans le cadre du plan de relance en faveur des revenus modestes) qui ne représente un coût pour les finances publiques que pour l’année 2009
 <!-- /tableau -->
-
-<!-- p. 14 -->
-<!-- entete-page: 14 Chiffres-clés Voies et Moyens II COÛT DES DÉPENSES FISCALES POUR PLF -->
-
-<!-- p. 13 -->
-<!-- entete-page: PLF COÛT DES DÉPENSES FISCALES POUR Voies et Moyens II Chiffres-clés 13 -->
 
 [^8]: 8 Le coût total des dépenses fiscales constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques. Il ne prend pas en compte les dispositifs inférieurs à 0,5M€. Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable, le montant pris en compte dans le total correspond au dernier chiffrage connu. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur.
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Chiffres-clés Voies et Moyens II COÛT DES DÉPENSES FISCALES POUR PLF -->
-
-*NB : à noter que ce chiffre de 506 prend en compte l’ensemble des dépenses fiscales recensées dans la partie V de la présente annexe et inclut donc :
-
-- 37 dépenses fiscales qui ont un impact budgétaire sur les années 2008 ou 2009 mais ne représentent plus un coût pour les finances publiques en 2010 (dont 24 dépenses fiscales supprimées depuis le PLF 2009 ou qu’il est proposé de supprimer dans le présent PLF) - la dépense fiscale 110254 (correspondant au crédit d’impôt au titre des revenus 2008 accordé dans le cadre du plan de relance en faveur des revenus modestes) qui ne représente un coût pour les finances publiques que pour l’année 2009
 
 <!-- p. 15 -->
 <!-- entete-page: PLF COÛT DES DÉPENSES FISCALES POUR Voies et Moyens II Chiffres-clés 15 -->

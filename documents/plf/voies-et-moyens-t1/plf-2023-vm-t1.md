@@ -3879,7 +3879,8 @@ Organismes d'administration centrale
 | - Taxe sur les déclarations et notifications de produit du tabac Décret du 22 aout 2016 | 510 |  |  |
 | INAO - Institut national de l'origine et de la qualité | Néant | 6 100 | 6 100 |
 | - Droit sur les produits bénéficiant d'une appellation d'origine ou d'une indication géographique protégée (INAO) Art. L642-13 du Code rural et de la pêche maritime | Néant | 6 100 | 6 100 |
-| FranceAgriMer - Certificats sanitaires et phytosanitaires Art. 103 de la LFR-2 2014 | Néant Néant | Néant Néant | Néant Néant |
+| FranceAgriMer | Néant | Néant | Néant |
+| - Certificats sanitaires et phytosanitaires Art. 103 de la LFR-2 2014 | Néant | Néant | Néant |
 | ASP - Agence de services et de paiement | 27 000 | 27 000 | 27 000 |
 | - Taxe sur la cession à titre onéreux des terrains nus ou des droits relatifs à des terrains nus rendus constructibles du fait de leur classement Art. 1605 nonies du CGI | 23 000 | 24 000 | 24 000 |
 | - Indemnité de défrichement Art. L. 341-6 du Code forestier | 4 000 | 3 000 | 3 000 |
@@ -3901,12 +3902,10 @@ Organismes d'administration centrale
 | - Imposition forfaitaire sur le matériel roulant circulant sur le réseau de transport ferroviaire et guidé géré par la RATP - IFER-STIF RATP b) du III du A de l'art. 158 de la LFI 2013 | 68 504 | 75 200 | 76 700 |
 | - Taxe sur les surfaces de stationnement Art. 1599 Quater C du CGI | 12 706 | 14 200 | 14 600 |
 | - Taxe additionnelle régionale de 15% à la taxe de séjour IDF Art. L.2531-17 CGCT | 8 407 | 15 000 | 20 000 |
-| - Taxe spéciale d'équipement au profit de l'établissement public Société du Grand Paris | 73 271 | 67 100 | 67 100 |
-| Art. 1609 G du CGI (créée à compter de 2011) |  |  |  |
+| - Taxe spéciale d'équipement au profit de l'établissement public Société du Grand Paris Art. 1609 G du CGI (créée à compter de 2011) | 73 271 | 67 100 | 67 100 |
 | AFITF - Agence de financement des infrastructures de transport de France | 1 851 667 | 2 012 500 | 2 751 403 |
 | - Taxe de solidarité sur les billets d'avion art.... du code général des impôts | Néant | 110 000 | 163 000 |
-| - Fraction affectée du produit du relèvement du tarif de taxe intérieure de consommation sur les produits énergétiques (TICPE) sur le carburant gazole | 1 285 000 | 1 247 500 | 1 908 403 |
-| Art. 36 de la LFI 2015 |  |  |  |
+| - Fraction affectée du produit du relèvement du tarif de taxe intérieure de consommation sur les produits énergétiques (TICPE) sur le carburant gazole Art. 36 de la LFI 2015 | 1 285 000 | 1 247 500 | 1 908 403 |
 | - Taxe due par les concessionnaires d'autoroutes Art 302 bis ZB du CGI | 566 667 | 655 000 | 680 000 |
 | OFB - Office français de la biodiversité | 1 574 | 1 500 | 1 500 |
 | - Droit d'examen du permis de chasse Art. L423-6 du Code l'environnement | 611 | 600 | 600 |
@@ -3970,7 +3969,8 @@ Organismes d'administration centrale
 | ANSP - Agence nationale de santé publique | 5 000 | 5 000 | 5 000 |
 | - Fraction des Prélèvements sociaux sur les jeux prévus aux art. L137-20 à L137-22 du Code de la sécurité sociale Art. L137-24 du Code de la sécurité sociale | 5 000 | 5 000 | 5 000 |
 | Autres personnes morales de droit public dépendant de l’État | 397 282 | 411 052 | 415 510 |
-| Fonds national de compensation de l'énergie éolienne en mer (Communes, Comité national de la pêche, activités maritimes) - IFER éoliennes Art. 1519 B et C du CGI | Néant Néant | Néant Néant | Néant Néant |
+| Fonds national de compensation de l'énergie éolienne en mer (Communes, Comité national de la pêche, activités maritimes) | Néant | Néant | Néant |
+| - IFER éoliennes Art. 1519 B et C du CGI | Néant | Néant | Néant |
 | Groupements d'intérêt public "Objectif Meuse" et "Haute-Marne" et Communes concernées | 57 060 | 57 810 | 57 810 |
 | - TA-TINB - Taxe additionnelle à la taxe sur les installations nucléaires de base dite "Accompagnement" V de l'art. 43 de la LFI 2000 modifié par l'art. 21 de la loi n°2006-739 du 28 juin 2006 | 57 060 | 57 810 | 57 810 |
 | H3C - Haut conseil du commissariat aux comptes | 16 122 | 16 242 | 16 000 |

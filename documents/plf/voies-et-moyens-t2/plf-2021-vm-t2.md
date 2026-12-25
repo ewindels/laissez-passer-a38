@@ -14614,7 +14614,12 @@ La liste suivante correspond à l'onglet "Références juridiques" du support d�
 | BOFIP : BOI-RSA-PENS-10-30 | 120142 |
 | BOI-BNC-SECT-40 | 160301 |
 | BOI-BNC-SECT-40 | 160302 |
-| BOI-RPPM-PVBMI-10-30-10 150704 Lois Dépense fiscale |  |
+| BOI-RPPM-PVBMI-10-30-10 | 150704 |
+<!-- /tableau -->
+
+<!-- tableau id=p252-t654 pages=252 -->
+| Lois | Dépense fiscale |
+| --- | --- |
 | Article 20 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 | 210327 |
 | Article 23 de la loi n°2015-1786 de finances rectificative pour 2015 | 190211 |
 | Article 32-II-A, C-1°, D de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 | 830204 |

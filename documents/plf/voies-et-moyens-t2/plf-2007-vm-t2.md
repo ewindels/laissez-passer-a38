@@ -314,799 +314,563 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 | 39 bis, 39 bis A | 230403 |
 | 39 bis A, 39 bis | 230403 |
 | 39 ter | 230404 |
-| 39 ter B | 230405 15 |
-|  | Voies et Moyens II |
-| Articles du CGI et de ses annexes, N° dépenses fiscales Articles du Code des Douanes PLF 2007 |  |
-| › 62, 154 bis, 154 bis-0 A 190101 |  |
-| › 62, 83-2° quater, 83-2° quinquies 120301 |  |
-| › 63, 93 quater-I, 238 bis G, 39 terdecies-1, 39 quindecies-I-1 190207 |  |
-| › 75-0 A | 170306 |
-| › 80 bis, 150-0 A (II,§1), 150-0 D (§8), 163 bis C, 200 A (6) | 120503 |
-| › 80 quinquies | 120204 |
-| › 80 sexies | 120501 |
-| › 80 quaterdecies, 200 A (6 bis) | 120506 |
-| › 81-2°, 81-14° et 81-14° bis | 120202 |
-| › 81-2° in fine | 120205 |
-| › 81-2° bis | 120201 |
-| › 81-2° ter | 120114 |
-| › 81-3° | 120101 |
-| › 81-4° (a et b), 81-12° | 120126 |
-| › 81-7° | 120104 |
-| › 81-8° | 120117 |
-| › 81-9° | 120203 |
-| › 81-9° ter | 120206 |
-| › 81-9° quater et quinquies | 120207 |
-| › 81-12°, 81-4° (a et b) | 120126 |
-| › 81-14°, 81-14° bis et 81-2° | 120202 |
-| › 81-14° bis, 81-2° et 81-14° | 120202 |
-| › 81-17°, DM, art. 7 de la loi n°2005-159 du 23 février 2005 | 120127 |
-| › 81-17° bis à 81-18° bis, 81 ter, 157-16° bis, 157-17°, 163 bis AA et 163 bis B | 120108 |
-| › 81-19° | 120111 |
-| › 81-19° bis | 120112 |
-| › 81-22° | 120115 |
-| › 81-24° | 120121 |
-| › 81-29° | 120123 |
-| › 81-33° bis | 120133 |
-| › 81-34° | 120130 |
-| › 81-35° | 120129 |
-| › 81-36° | 120132 |
-| › 81-37° | 120134 |
-| › 81 bis | 120109 |
-| › 81 ter, 157-16° bis, 157-17°, 163 bis AA, 163 bis B et 81-17° bis à 81-18° bis | 120108 |
-| › 81 A | 120124 |
-| › 81 B | 120131 |
-| › 83-2° quater, 83-2° quinquies, 62 | 120301 |
-| › 83-2° quinquies, 62, 83-2° quater | 120301 |
-| › 83-3° 5ème et 6ème alinéas | 120306 |
-| › 83 bis, 83 ter | 120307 |
-| › 83 ter, 83 bis | 120307 |
-| › 84 A, 100 bis | 110307 |
-| › 93 | 160303 |
-| › 93-2 | 160102 |
-| › 93-7 | 160203 |
-| › 93-9 | 160406 |
-| › 93 quater-I, 238 bis G, 39 terdecies-1, 39 quindecies-I-1, 63 | 190207 |
-| › 93 quater-I ter | 160104 |
-| › 93 quater-IV | 160403 |
-| 100 bis, 84 A | 110307 17 |
-|  | Voies et Moyens II |
-| Articles du CGI et de ses annexes, N° dépenses fiscales Articles du Code des Douanes PLF 2007 |  |
-| › 125-0 A 140119 |  |
-| › 125-0 A 140120 |  |
-| › 125-0 A 140202 |  |
-| › 135, 157-3° 140107 |  |
-| › 150-0 A, 164 B-I.f, 200 A-7 150512 |  |
-| › 150-0 A 150702 |  |
-| › 150-0 A (I,§3) 150709 |  |
-| › 150-0 A (II,§1), 150-0 D (§8), 163 bis C, 200 A (6), 80 bis 120503 |  |
-| › 150-0 A (III,§1) 150706 |  |
-| › 150-0 A (III,§1 bis) 150710 |  |
-| › 150-0 A (II,§2), 157-5° bis 140117 |  |
-| › 150-0 A (III,§2 et 3) 150705 |  |
-| › 150-0 A (III,§4) 150701 |  |
-| › 150-0 C 150506 |  |
-| › 150-0 D (§8), 163 bis C, 200 A (6), 80 bis, 150-0 A (II,§1) 120503 |  |
-| › 150-0 D ter 150515 |  |
-| › 156-I bis 160103 |  |
-| › 156-II-1° ter 100102 |  |
-| › 156-II-2° ter 100105 |  |
-| › 156-II-5° 100101 |  |
-| › 157-3°, 135 140107 |  |
-| › 157-5° bis 150708 |  |
-| › 157-5° bis, 150-0 A (II,§2) 140117 |  |
-| › 157-5° ter, 157-22° 120128 |  |
-| › 157-6° | 120116 |
-| › 157-7° | 140102 |
-| › 157-7° ter | 140105 |
-| › 157-7° quater | 140106 |
-| › 157-9° bis | 140101 |
-| › 157-9° quater | 140104 |
-| › 157-9° quinquies | 140110 |
-| › 157-9° sexies | 140125 |
-| › 157-16° bis, 157-17°, 163 bis AA, 163 bis B, 81-17° bis à 81-18° bis et 81 ter | 120108 |
-| › 157-17°, 163 bis AA, 163 bis B, 81-17° bis à 81-18° bis, 81 ter et 157-16° bis | 120108 |
-| › 157-19° | 180101 |
-| › 157-19° bis | 180104 |
-| › 157-22°, 157-5° ter | 120128 |
-| › 157-22° | 140123 |
-| › 157 bis | 100201 |
-| › 158-3-2° | 140203 |
-| › 158-3-5° | 140201 |
-| › 158-5-a | 120401 |
-| › 163-0 A bis, deuxième et troisième alinéas | 120505 |
-| › 163 A | 120507 |
-| › 163 bis AA, 163 bis B, 81-17° bis à 81-18° bis, 81 ter, 157-16° bis et 157-17° | 120108 |
-| › 163 bis AA, 163 bis B | 140109 |
-| › 163 bis B, 81-17° bis à 81-18° bis, 81 ter, 157-16° bis, 157-17° et 163 bis AA | 120108 |
-| › 163 bis B, 163 bis AA | 140109 |
-| › 163 bis C, 200 A (6), 80 bis, 150-0 A (II,§1), 150-0 D (§8) | 120503 |
-| › 163 bis G | 120504 |
-| › 163 quinquies B, 163 quinquies C | 140122 |
-| › 163 quinquies C, 163 quinquies B | 140122 |
-| › 163 quinquies C | 140306 |
-| › 163 quinquies C bis | 140124 |
-| › 163 septdecies | 100106 |
-| › 163 octodecies A | 100108 |
-| › 163 duovicies, 238 bis HO, 238 bis HP | 100110 |
-| › 163 tervicies | 100111 |
-| › 163 quatervicies | 100112 |
-| › 163 quinvicies | 100113 |
-| › 164 B-I.f, 200 A-7, 150-0 A | 150512 |
-| › 194 | 110107 |
-| › 194-II | 110110 |
-| › 195-1-a,b,e, 197-I-2 | 110102 |
-| › 195-1-c, 195-1-f, 195-6 | 110103 |
-| › 195-1-c,d,d bis, 195-3, 195-4, 195-5 | 110104 |
-| › 195-1-f, 195-6, 195-1-c | 110103 |
-| › 195-2, 196 A bis | 110109 |
-| › 195-3, 195-4, 195-5, 195-1-c,d,d bis | 110104 |
-| › 195-4, 195-5, 195-1-c,d,d bis, 195-3 | 110104 |
-| › 195-5, 195-1-c,d,d bis, 195-3, 195-4 | 110104 |
-| 195-6, 195-1-c, 195-1-f | 110103 19 |
-|  | Voies et Moyens II |
-| Articles du CGI et de ses annexes, N° dépenses fiscales Articles du Code des Douanes PLF 2007 |  |
-| › 197-I-2, 195-1-a,b,e 110102 |  |
-| › 197-I-3 110302 |  |
-| › 200 A-7, 150-0 A, 164 B-I.f | 150512 |
-| › 206 | 320116 |
-| › 206-5 | 300201 |
-| › 206-5 bis | 320115 |
-| › 207-1-1° bis | 300109 |
-| › 207-1-2°, 3° et 3° bis | 300101 |
-| › 207-1-4° et 221 bis | 300102 |
-| › 207-1-4° quater | 300110 |
-| › 207-1-6° bis | 300205 |
-| › 207-1-9°, 10° et 11° | 300208 |
-| › 208-1° ter | 300105 |
-| › 208-3° quater, quinquies et sexies | 300106 |
-| › 208-3° septies | 300203 |
-| › 208-B | 300202 |
-| › 208-C | 300206 |
-| › 208-D | 300207 |
-| › 208 quater | 300302 |
-| › 209 | 300108 |
-| › 209-0 B | 320119 |
-| › 209 quinquies | 330103 |
-| › 210 E | 320123 |
-| › 210 E-III | 320125 |
-| › 214-1-8° | 320122 |
-| › 217 bis | 320102 |
-| › 217 septies | 310201 |
-| › 217 decies, 238 bis HO, 238 bis HP | 310202 |
-| › 217 undecies et 217 duodecies | 320113 |
-| › 217 duodecies et 217 undecies | 320113 |
-| › 217 terdecies | 310204 |
-| › 217 quaterdecies | 310205 |
-| › 217 quindecies, 238 bis HV à HZ | 320126 |
-| › 217 sexdecies | 320127 |
-| › 219-I-a, a bis, a ter et a quater et 39 terdecies-1 | 320103 |
-| › 219 bis | 320105 |
-| › 219 bis-II | 320106 |
-| › 219 bis-III | 320107 |
-| › 219 quater | 320108 |
-| › 220 D , 223 O-1-d, 244 quater E, 199 ter D | 210305 |
-| › 220 F, 220 sexies | 320121 |
-| › 220 F, 220 sexies | 320129 |
-| › 220 H, 223 O, 244 quater G, 199 ter F | 210311 |
-| › 220 I, 244 quater H et 199 ter G | 210312 |
-| › 220 K, 244 quater J et 199 ter I | 210313 |
-| › 220 L, 244 quater K et 199 ter J | 210314 |
-| › 220 quater, 220 quater A | 320109 |
-| › 220 quater A, 220 quater | 320109 |
-| › 220 sexies, 220 F | 320121 |
-| › 220 sexies, 220 F | 320129 |
-| › 220 septies | 320111 |
-| 220 octies | 320128 21 |
-|  | Voies et Moyens II |
-| Articles du CGI et de ses annexes, N° dépenses fiscales Articles du Code des Douanes PLF 2007 |  |
-| › 231-1 410104 |  |
-| › 231-1 410108 |  |
-| › 231-1 410109 |  |
-| › 231-1 410110 |  |
-| › 231-2 bis (2e alinéa) et 5 410201 |  |
-| › 231-3-a 410103 |  |
-| › 236-I bis 230603 |  |
-| › 236-II 210102 |  |
-| › 244 quater L | 210316 |
-| › 244 quater M | 210315 |
-| › 244 quater N | 210317 |
-| › 244 quater O | 210318 |
-| › 248 E | 230508 |
-| › 248 F, 248 G | 150507 |
-| › 248 G, 248 F | 150507 |
-| › 256-B, 260-A | 720202 |
-| › 260-A, 256-B | 720202 |
-| › 261-2-3° | 720205 |
-| › 261-2-4° | 720206 |
-| › 261-4-10° | 720204 |
-| › 261-5-1° | 720102 |
-| › 261-5-2° | 720101 |
-| › 261-7-1° | 740105 |
-| › 261-7-1° bis | 720106 |
-| › 261-7-1° ter | 720107 |
-| › 261-7-3° | 720104 |
-| › 262-II-6° | 700104 |
-| › 262-II-11° | 720201 |
-| › 278 bis-4°, 278 bis-5° | 730212 |
-| › 278 bis-5°, 278 bis-4° | 730212 |
-| › 278 quinquies | 730203 |
-| › 278 sexies I-1 | 730204 |
-| › 278 sexies I-2, 3, 3 bis, 3 ter, 4 et 5 | 730210 |
-| › 278 sexies I-6 | 730216 |
-| › 279-a (1er alinéa) | 730205 |
-| › 279-a (3ème alinéa) | 730206 |
-| › 279-a bis | 730207 |
-| › 279-a quinquies | 730208 |
-| › 279-b septies | 730215 |
-| › 279-b decies | 730218 |
-| › 279-f | 730209 |
-| › 279-i | 730214 |
-| › 279-0 bis | 730213 |
-| › 281 quater, 89 ter de l'annexe III | 730301 |
-| › 281 sexies | 730302 |
-| › 281 octies 1er et 2ème alinéas | 730303 |
-| › 281 nonies | 730304 |
-| › 291-II-2° | 700103 |
-| › 291-II-8° | 700102 |
-| › 293 B-III-1° | 740102 |
-| › 293 B-III-2° | 740103 |
-| › 295-1-1° | 710101 |
-| › 295-1-5° et 6° | 710102 |
-| › 296 | 710103 |
-| › 297 | 730306 |
-| › 297 A-III | 730103 |
-| › 298 septies | 730305 |
-| 298 duodecies | 720203 23 |
-|  | Voies et Moyens II |
-| Articles du CGI et de ses annexes, N° dépenses fiscales Articles du Code des Douanes PLF 2007 |  |
-| › 726-I-2° 530207 |  |
-| › 733-2° 530209 |  |
-| › 778, 782, 777 (2e al.) 520302 |  |
-| › 779-III 520201 |  |
-| › 780, 781, 783 520301 |  |
-| › 781, 783, 780 520301 |  |
-| › 782, 777 (2e al.), 778 520302 |  |
-| › 783, 780, 781 520301 |  |
-| › 793-1-3° et 4°,793-2-2° et 3° 520109 |  |
-| › 793-2 520118 |  |
-| › 793-2-2° et 3°, 793-1-3° et 4° 520109 |  |
-| › 793-2-4° à 6°, 793 ter 520107 |  |
-| › 794, 795-2°, 4°, 5° et 11° 520104 |  |
-| › 795, 990 I-I 590201 |  |
-| › 795-2°, 4°, 5° et 11°, 794 520104 |  |
-| › 809-I-3°, 810-III 570101 |  |
-| › 809-I-bis 570102 |  |
-| › 810-III, 809-I-3° 570101 |  |
-| › 828-I-2° et 3° 570202 |  |
-| › 885 I quater | 400112 |
-| › 885 L | 400107 |
-| › 885 P, 885 Q, 885 A | 400101 |
-| › 885 Q, 885 A, 885 P | 400101 |
-| › 885 T | 400301 |
-| › 885 V | 400201 |
-| › 980, 980 bis | 590101 |
-| › 980 bis, 980 | 590101 |
-| › 990 I-I, 795 | 590201 |
-| › 995 à 1000 | 560103 |
-| › 995-2°, 15° et 16°, 999 | 560104 |
-| › 999, 995-2°, 15° et 16° | 560104 |
-| › 1020 | 530102 |
-| › 1028 ter | 530208 |
-| › 1030, 1031 | 500101 |
-| › 1031, 1030 | 500101 |
-| › 1042 | 530202 |
-| › 1043 A | 500102 |
-| › 1051-1° | 530101 |
-| › 1052-II-1°et 2°, 1087 (1er alinéa) | 570204 |
-| › 1087 (1er alinéa), 1052-II-1°et 2° | 570204 |
-| › 1131 | 510101 |
-| › 1133 bis | 550103 |
-| › 1135 | 540101 |
-| › 1135 bis | 520112 |
-| › 1382-6°-a | 050105 |
-| › 1383 B | 050103 |
-| › 1383 C | 050104 |
-| › 1383 C bis | 050108 |
-| › 1384, 1384 A à D | 050102 |
-| › 1384 A à D, 1384 | 050102 |
-| › 1388 bis | 050106 |
-| › 1388 ter | 050107 |
-| › 1390, 1391 | 050101 |
-| › 1391, 1390 | 050101 |
-| › 1391 B | 050201 |
-| › 1391 C | 050202 |
-| › 1391 D | 050203 |
-| › 1391 E | 050204 |
-| › 1394 B | 060104 |
-| › 1394 B bis | 060102 |
-| › 1395 | 060103 |
-| › 1395 D | 060105 |
-| › 1395 E | 060106 |
-| › 1395 F | 060107 |
-| › 1398 | 060201 |
-| › 1398 A | 060202 |
-| › 1414-I | 070101 |
-| › 1414-II | 070201 |
-| 1414-III | 070202 25 |
-|  | Voies et Moyens II |
-| Articles du CGI et de ses annexes, N° dépenses fiscales Articles du Code des Douanes PLF 2007 |  |
-| › 1647-00 bis 060203 |  |
-| › 1679-A 410202 |  |
-| › DA 120110 |  |
-| › DA 120113 |  |
-| › DA 150704 |  |
-| › DA 160201 |  |
-| › DA 160301 |  |
-| › DA 410102 |  |
-| › DA 410111 |  |
-| › DM 160302 |  |
-| › DM 300104 |  |
-| › DM 710104 |  |
-| › DM, art. 7 de la loi n°2005-159 du 23 février 2005, 81-17° 120127 |  |
-| › 165-B-2 Code des Douanes 800102 |  |
-| › 223, 224 Code des Douanes 940101 |  |
-| › 223, 238 Code des Douanes 940103 |  |
-| › 224, 223 Code des Douanes 940101 |  |
-| › 238, 223 Code des Douanes 940103 |  |
-| › 265 sexies Code des Douanes | 800103 |
-| › 265 sexies Code des Douanes | 800104 |
-| › 265 sexies Code des Douanes | 800402 |
-| › 265 septies Code des Douanes | 800403 |
-| › 265 octies Code des Douanes | 800404 |
-| › 266 quinquies - 3 Code des Douanes | 800105 |
-| › 266 quinquies - 3 Code des Douanes | 800106 |
-| › 266 quinquies A Code des Douanes | 800108 |
-| › 267 Code des Douanes | 800401 |
-| › Non codifié par le législateur | 320124 |
-| › Non codifié par le législateur | 520115 |
-
-39 quinquies 230101
-
-39 quinquies D 200206
-
-39 quinquies DA 200207
-
-39 quinquies E, 39 quinquies F, 39 quinquies FC 200213
-
-39 quinquies F, 39 quinquies FC, 39 quinquies E 200213
-
-39 quinquies FA 230303
-
-39 quinquies FC, 39 quinquies E, 39 quinquies F 200213
-
-39 quinquies FD 200215
-
-39 quinquies G, 39 quinquies GA, 39 quinquies GB, 39 quinquies 230410 GC
-
-39 quinquies GA, 39 quinquies GB, 39 quinquies GC, 39 quinquies 230410 G
-
-39 quinquies GB, 39 quinquies GC, 39 quinquies G, 39 quinquies 230410 GA
-
-39 quinquies GC, 39 quinquies G, 39 quinquies GA, 39 quinquies 230410 GB
-
-39 quinquies H 230408
-
-39 octies A-II, 39 octies D-I et D-IV 310101
-
-39 octies D-I et D-IV, 39 octies A-II 310101
-
-39 octies E 180306
-
-39 octies F 180307
-
-39 nonies 230102
-
-39 terdecies-1, 219-I-a, a bis, a ter et a quater 320103
-
-39 terdecies-1, 39 quindecies-I-1, 63, 93 quater-I, 238 bis G 190207
-
-39 terdecies-4, 39 terdecies-5 230601
-
-39 terdecies-5, 39 terdecies-4 230601
-
-39 quaterdecies-1 bis 230503
-
-39 quaterdecies-1 quater 230509
-
-39 quaterdecies-1 ter, 39 quindecies-I-1 (4° alinéa) 210302
-
-39 quindecies-I-1, 63, 93 quater-I, 238 bis G, 39 terdecies-1 190207
-
-39 quindecies-I-1 (4° alinéa), 39 quaterdecies-1 ter 210302
-
-40 quinquies 200305
-
-40 sexies (2° et 3° alinéas) 230504
-
-41 190203
-
-41 bis 230506
-
-42 septies 210304
-
-44 sexies 230602
-
-44 sexies A 230604
-
-44 septies 300111
-
-44 octies 220101
-
-44 nonies 180304
-
-44 decies 200304
-
-44 undecies 200308
-
-64 170501
-
-72 B, 72 B bis 170104
-
-72 B bis, 72 B 170104
-
-72 D 170103
-
-72 D bis 170105
-
-73 B 170201
-
-125 A et D 140302
-
-125 A-II bis 140103
-
-125 A-III, 131 quater 140121
-
-131 quater, 125 A-III 140121
-
-137 bis-I 140305
-
-139 ter 140113
-
-150 ter, 150 octies, 150 nonies, 150 decies, 150 undecies, 244 bis C 150707
-
-150 octies, 150 nonies, 150 decies, 150 undecies, 244 bis C, 150 ter 150707
-
-150 nonies, 150 decies, 150 undecies, 244 bis C, 150 ter, 150 octies 150707
-
-150 decies, 150 undecies, 244 bis C, 150 ter, 150 octies, 150 nonies 150707
-
-150 undecies, 244 bis C, 150 ter, 150 octies, 150 nonies, 150 decies 150707
-
-150 U-II-2° 150114
-
-150 U-II-7° 150118
-
-150 U-III 150117
-
-150 VC-II 150514
-
-150 VJ 1°, 2° et 3° 150403
-
-150 VJ 5° et 6° 150405
-
-151 ter 160204
-
-151 septies 190204
-
-151 septies A 190208
-
-151 septies B 190209
-
-151 octies, 151 octies A 190205
-
-151 octies A, 151 octies 190205
-
-151 nonies II-1 190206
-
-154 bis, 154 bis-0 A, 62 190101
-
-154 bis-0 A, 62, 154 bis 190101
-
-196 A bis, 195-2 110109
-
-196 B 100202
-
-199 ter D , 220 D , 223 O-1-d, 244 quater E 210305
-
-199 ter E, 244 quater F 210308
-
-199 ter F, 220 H, 223 O, 244 quater G 210311
-
-199 ter G, 220 I et 244 quater H 210312
-
-199 ter I, 220 K et 244 quater J 210313
-
-199 ter J, 220 L et 244 quater K 210314
-
-199 quater B 110211
-
-199 quater C 110202
-
-199 quater F 110215
-
-199 quater F 110242
-
-199 septies 110205
-
-199 decies E, 199 decies EA, 199 decies F, 199 decies G 110221
-
-199 decies EA, 199 decies F, 199 decies G, 199 decies E 110221
-
-199 decies F, 199 decies G, 199 decies E, 199 decies EA 110221
-
-199 decies G, 199 decies E, 199 decies EA, 199 decies F 110221
-
-199 decies H 110226
-
-199 undecies A 110210
-
-199 undecies B 110224
-
-199 undecies B I bis 180305
-
-199 terdecies-0 A 110216
-
-199 terdecies-0 A VI 110218
-
-199 terdecies-0 A VI bis 110228
-
-199 terdecies-0 B 110229
-
-199 quindecies 110213
-
-199 sexdecies 110214
-
-199 octodecies 110223
-
-199 novodecies 110230
-
-199 vicies 110231
-
-199 vicies A 110239
-
-200 110201
-
-200 quater 110222
-
-200 quater A 110236
-
-200 quater B 110203
-
-200 quinquies 110225
-
-200 sexies 110227
-
-200 septies 110232
-
-200 septies 420104
-
-200 octies 110233
-
-200 nonies 110234
-
-200 decies 110235
-
-200 decies A 110241
-
-200 undecies 110240
-
-200 duodecies 110237
-
-200 terdecies 110238
-
-200 A (6), 80 bis, 150-0 A (II,§1), 150-0 D (§8), 163 bis C 120503
-
-200 A (6 bis), 80 quaterdecies 120506
-
-223 O, 244 quater G, 199 ter F, 220 H 210311
-
-223 O-1-d, 244 quater E, 199 ter D, 220 D 210305
-
-223 septies avant dernier et dernier alinéas, 223 nonies 340105
-
-223 octies 340101
-
-223 nonies 340104
-
-223 nonies, 223 septies avant dernier et dernier alinéas 340105
-
-231 bis L 410105
-
-231 bis N 410112
-
-231 bis P 410101
-
-231 bis R 410113
-
-234 nonies-III 350101
-
-234 nonies-III-1° 240101
-
-237 bis A-II et III 230409
-
-237 ter 230103
-
-237 quater 210307
-
-238 bis-1 et 4 210309
-
-238 bis-0 A 320118
-
-238 bis-0 AB 210306
-
-238 bis AB 210203
-
-238 bis G, 39 terdecies-1, 39 quindecies-I-1, 63, 93 quater-I 190207
-
-238 bis HO, 238 bis HP, 163 duovicies 100110
-
-238 bis HO, 238 bis HP, 217 decies 310202
-
-238 bis HP, 163 duovicies, 238 bis HO 100110
-
-238 bis HP, 217 decies, 238 bis HO 310202
-
-238 bis HV à HZ, 217 quindecies 320126
-
-238 bis JA 320120
-
-238 quater 230507
-
-238 quaterdecies 220201
-
-238 quindecies 220202
-
-239 bis AA 200306
-
-239 bis B 140304
-
-239 octies 300204
-
-244 bis C, 150 ter, 150 octies, 150 nonies, 150 decies, 150 undecies 150707
-
-244 quater B 200302
-
-244 quater C 210303
-
-244 quater D 230202
-
-244 quater E , 199 ter D , 220 D , 223 O-1-d 210305
-
-244 quater F, 199 ter E 210308
-
-244 quater G, 199 ter F, 220 H, 223 O 210311
-
-244 quater H, 199 ter G et 220 I 210312
-
-244 quater J, 199 ter I et 220 K 210313
-
-244 quater K, 199 ter J et 220 L 210314
-
-302 bis KA 920101
-
-721 530204
-
-722 530205
-
-722 bis 530206
-
-724 bis 530210
-
-730 quater 530203
-
-749 A 550102
-
-750 bis A 550101
-
-764 A 520205
-
-775 bis 520106
-
-777 (2e al.), 778, 782 520302
-
-787 B, 787 C 520110
-
-787 C, 787 B 520110
-
-788 III 520114
-
-790 520305
-
-790 A 520202
-
-790 A bis 520117
-
-790 B 520203
-
-790 C 520206
-
-790 D 520207
-
-793 ter, 793-2-4° à 6° 520107
-
-795 520111
-
-795 A 520105
-
-796 520108
-
-796 I 520116
-
-885 A, 885 P, 885 Q 400101
-
-885 D, 885 H 400108
-
-885 H, 885 D 400108
-
-885 I 400109
-
-885 I bis 400111
-
-885 I ter 400110
-
-1450 080101
-
-1465 A 080102
-
-1466 A I ter 080103
-
-1466 A I quater et quinquies 080104
-
-1466 B 080105
-
-1466 C 080106
-
-1472 A ter, 1586 bis et 1599 bis 080107
-
-1586 bis, 1599 bis et 1472 A ter 080107
-
-1586 D, 1599 ter D 060101
-
-1599 bis, 1472 A ter et 1586 bis 080107
-
-1599 ter D, 1586 D 060101
-
-1647 B sexies 080207
-
-1647 C 080201
-
-1647 C bis 080202
-
-1647 C ter 080203
-
-1647 C quater 080204
-
-1647 C quinquies 080205
-
-1647 C sexies 080206
-
-1655 bis 300303
-
-1663 bis 160405
-
-242 A de l'annexe II 700101
-
-89 ter de l'annexe III, 281 quater 730301
-
-190 Code des Douanes 800101
-
-223 Code des Douanes 940102
-
-265 (tableau B) Code des Douanes 800201
-
-265 (tableau B) Code des Douanes 800203
-
-265 (tableau B) Code des Douanes 800204
-
-265 (tableau B) Code des Douanes 800206
-
-265 bis 1-b Code des Douanes 800109
-
-265 bis A Code des Douanes 800107
-
-265 quater Code des Douanes 800111
-
-265 quinquies Code des Douanes 800302
+| 39 ter B | 230405 |
+| 39 quinquies | 230101 |
+| 39 quinquies D | 200206 |
+| 39 quinquies DA | 200207 |
+| 39 quinquies E, 39 quinquies F, 39 quinquies FC | 200213 |
+| 39 quinquies F, 39 quinquies FC, 39 quinquies E | 200213 |
+| 39 quinquies FA | 230303 |
+| 39 quinquies FC, 39 quinquies E, 39 quinquies F | 200213 |
+| 39 quinquies FD | 200215 |
+| 39 quinquies G, 39 quinquies GA, 39 quinquies GB, 39 quinquies GC | 230410 |
+| 39 quinquies GA, 39 quinquies GB, 39 quinquies GC, 39 quinquies G | 230410 |
+| 39 quinquies GB, 39 quinquies GC, 39 quinquies G, 39 quinquies GA | 230410 |
+| 39 quinquies GC, 39 quinquies G, 39 quinquies GA, 39 quinquies GB | 230410 |
+| 39 quinquies H | 230408 |
+| 39 octies A-II, 39 octies D-I et D-IV | 310101 |
+| 39 octies D-I et D-IV, 39 octies A-II | 310101 |
+| 39 octies E | 180306 |
+| 39 octies F | 180307 |
+| 39 nonies | 230102 |
+| 39 terdecies-1, 219-I-a, a bis, a ter et a quater | 320103 |
+| 39 terdecies-1, 39 quindecies-I-1, 63, 93 quater-I, 238 bis G | 190207 |
+| 39 terdecies-4, 39 terdecies-5 | 230601 |
+| 39 terdecies-5, 39 terdecies-4 | 230601 |
+| 39 quaterdecies-1 bis | 230503 |
+| 39 quaterdecies-1 quater | 230509 |
+| 39 quaterdecies-1 ter, 39 quindecies-I-1 (4° alinéa) | 210302 |
+| 39 quindecies-I-1, 63, 93 quater-I, 238 bis G, 39 terdecies-1 | 190207 |
+| 39 quindecies-I-1 (4° alinéa), 39 quaterdecies-1 ter | 210302 |
+| 40 quinquies | 200305 |
+| 40 sexies (2° et 3° alinéas) | 230504 |
+| 41 | 190203 |
+| 41 bis | 230506 |
+| 42 septies | 210304 |
+| 44 sexies | 230602 |
+| 44 sexies A | 230604 |
+| 44 septies | 300111 |
+| 44 octies | 220101 |
+| 44 nonies | 180304 |
+| 44 decies | 200304 |
+| 44 undecies | 200308 |
+| 62, 154 bis, 154 bis-0 A | 190101 |
+| 62, 83-2° quater, 83-2° quinquies | 120301 |
+| 63, 93 quater-I, 238 bis G, 39 terdecies-1, 39 quindecies-I-1 | 190207 |
+| 64 | 170501 |
+| 72 B, 72 B bis | 170104 |
+| 72 B bis, 72 B | 170104 |
+| 72 D | 170103 |
+| 72 D bis | 170105 |
+| 73 B | 170201 |
+| 75-0 A | 170306 |
+| 80 bis, 150-0 A (II,§1), 150-0 D (§8), 163 bis C, 200 A (6) | 120503 |
+| 80 quinquies | 120204 |
+| 80 sexies | 120501 |
+| 80 quaterdecies, 200 A (6 bis) | 120506 |
+| 81-2°, 81-14° et 81-14° bis | 120202 |
+| 81-2° in fine | 120205 |
+| 81-2° bis | 120201 |
+| 81-2° ter | 120114 |
+| 81-3° | 120101 |
+| 81-4° (a et b), 81-12° | 120126 |
+| 81-7° | 120104 |
+| 81-8° | 120117 |
+| 81-9° | 120203 |
+| 81-9° ter | 120206 |
+| 81-9° quater et quinquies | 120207 |
+| 81-12°, 81-4° (a et b) | 120126 |
+| 81-14°, 81-14° bis et 81-2° | 120202 |
+| 81-14° bis, 81-2° et 81-14° | 120202 |
+| 81-17°, DM, art. 7 de la loi n°2005-159 du 23 février 2005 | 120127 |
+| 81-17° bis à 81-18° bis, 81 ter, 157-16° bis, 157-17°, 163 bis AA et 163 bis B | 120108 |
+| 81-19° | 120111 |
+| 81-19° bis | 120112 |
+| 81-22° | 120115 |
+| 81-24° | 120121 |
+| 81-29° | 120123 |
+| 81-33° bis | 120133 |
+| 81-34° | 120130 |
+| 81-35° | 120129 |
+| 81-36° | 120132 |
+| 81-37° | 120134 |
+| 81 bis | 120109 |
+| 81 ter, 157-16° bis, 157-17°, 163 bis AA, 163 bis B et 81-17° bis à 81-18° bis | 120108 |
+| 81 A | 120124 |
+| 81 B | 120131 |
+| 83-2° quater, 83-2° quinquies, 62 | 120301 |
+| 83-2° quinquies, 62, 83-2° quater | 120301 |
+| 83-3° 5ème et 6ème alinéas | 120306 |
+| 83 bis, 83 ter | 120307 |
+| 83 ter, 83 bis | 120307 |
+| 84 A, 100 bis | 110307 |
+| 93 | 160303 |
+| 93-2 | 160102 |
+| 93-7 | 160203 |
+| 93-9 | 160406 |
+| 93 quater-I, 238 bis G, 39 terdecies-1, 39 quindecies-I-1, 63 | 190207 |
+| 93 quater-I ter | 160104 |
+| 93 quater-IV | 160403 |
+| 100 bis, 84 A | 110307 |
+| 125-0 A | 140119 |
+| 125-0 A | 140120 |
+| 125-0 A | 140202 |
+| 125 A et D | 140302 |
+| 125 A-II bis | 140103 |
+| 125 A-III, 131 quater | 140121 |
+| 131 quater, 125 A-III | 140121 |
+| 135, 157-3° | 140107 |
+| 137 bis-I | 140305 |
+| 139 ter | 140113 |
+| 150 ter, 150 octies, 150 nonies, 150 decies, 150 undecies, 244 bis C | 150707 |
+| 150 octies, 150 nonies, 150 decies, 150 undecies, 244 bis C, 150 ter | 150707 |
+| 150 nonies, 150 decies, 150 undecies, 244 bis C, 150 ter, 150 octies | 150707 |
+| 150 decies, 150 undecies, 244 bis C, 150 ter, 150 octies, 150 nonies | 150707 |
+| 150 undecies, 244 bis C, 150 ter, 150 octies, 150 nonies, 150 decies | 150707 |
+| 150-0 A, 164 B-I.f, 200 A-7 | 150512 |
+| 150-0 A | 150702 |
+| 150-0 A (I,§3) | 150709 |
+| 150-0 A (II,§1), 150-0 D (§8), 163 bis C, 200 A (6), 80 bis | 120503 |
+| 150-0 A (III,§1) | 150706 |
+| 150-0 A (III,§1 bis) | 150710 |
+| 150-0 A (II,§2), 157-5° bis | 140117 |
+| 150-0 A (III,§2 et 3) | 150705 |
+| 150-0 A (III,§4) | 150701 |
+| 150-0 C | 150506 |
+| 150-0 D (§8), 163 bis C, 200 A (6), 80 bis, 150-0 A (II,§1) | 120503 |
+| 150-0 D ter | 150515 |
+| 150 U-II-2° | 150114 |
+| 150 U-II-7° | 150118 |
+| 150 U-III | 150117 |
+| 150 VC-II | 150514 |
+| 150 VJ 1°, 2° et 3° | 150403 |
+| 150 VJ 5° et 6° | 150405 |
+| 151 ter | 160204 |
+| 151 septies | 190204 |
+| 151 septies A | 190208 |
+| 151 septies B | 190209 |
+| 151 octies, 151 octies A | 190205 |
+| 151 octies A, 151 octies | 190205 |
+| 151 nonies II-1 | 190206 |
+| 154 bis, 154 bis-0 A, 62 | 190101 |
+| 154 bis-0 A, 62, 154 bis | 190101 |
+| 156-I bis | 160103 |
+| 156-II-1° ter | 100102 |
+| 156-II-2° ter | 100105 |
+| 156-II-5° | 100101 |
+| 157-3°, 135 | 140107 |
+| 157-5° bis | 150708 |
+| 157-5° bis, 150-0 A (II,§2) | 140117 |
+| 157-5° ter, 157-22° | 120128 |
+| 157-6° | 120116 |
+| 157-7° | 140102 |
+| 157-7° ter | 140105 |
+| 157-7° quater | 140106 |
+| 157-9° bis | 140101 |
+| 157-9° quater | 140104 |
+| 157-9° quinquies | 140110 |
+| 157-9° sexies | 140125 |
+| 157-16° bis, 157-17°, 163 bis AA, 163 bis B, 81-17° bis à 81-18° bis et 81 ter | 120108 |
+| 157-17°, 163 bis AA, 163 bis B, 81-17° bis à 81-18° bis, 81 ter et 157-16° bis | 120108 |
+| 157-19° | 180101 |
+| 157-19° bis | 180104 |
+| 157-22°, 157-5° ter | 120128 |
+| 157-22° | 140123 |
+| 157 bis | 100201 |
+| 158-3-2° | 140203 |
+| 158-3-5° | 140201 |
+| 158-5-a | 120401 |
+| 163-0 A bis, deuxième et troisième alinéas | 120505 |
+| 163 A | 120507 |
+| 163 bis AA, 163 bis B, 81-17° bis à 81-18° bis, 81 ter, 157-16° bis et 157-17° | 120108 |
+| 163 bis AA, 163 bis B | 140109 |
+| 163 bis B, 81-17° bis à 81-18° bis, 81 ter, 157-16° bis, 157-17° et 163 bis AA | 120108 |
+| 163 bis B, 163 bis AA | 140109 |
+| 163 bis C, 200 A (6), 80 bis, 150-0 A (II,§1), 150-0 D (§8) | 120503 |
+| 163 bis G | 120504 |
+| 163 quinquies B, 163 quinquies C | 140122 |
+| 163 quinquies C, 163 quinquies B | 140122 |
+| 163 quinquies C | 140306 |
+| 163 quinquies C bis | 140124 |
+| 163 septdecies | 100106 |
+| 163 octodecies A | 100108 |
+| 163 duovicies, 238 bis HO, 238 bis HP | 100110 |
+| 163 tervicies | 100111 |
+| 163 quatervicies | 100112 |
+| 163 quinvicies | 100113 |
+| 164 B-I.f, 200 A-7, 150-0 A | 150512 |
+| 194 | 110107 |
+| 194-II | 110110 |
+| 195-1-a,b,e, 197-I-2 | 110102 |
+| 195-1-c, 195-1-f, 195-6 | 110103 |
+| 195-1-c,d,d bis, 195-3, 195-4, 195-5 | 110104 |
+| 195-1-f, 195-6, 195-1-c | 110103 |
+| 195-2, 196 A bis | 110109 |
+| 195-3, 195-4, 195-5, 195-1-c,d,d bis | 110104 |
+| 195-4, 195-5, 195-1-c,d,d bis, 195-3 | 110104 |
+| 195-5, 195-1-c,d,d bis, 195-3, 195-4 | 110104 |
+| 195-6, 195-1-c, 195-1-f | 110103 |
+| 196 A bis, 195-2 | 110109 |
+| 196 B | 100202 |
+| 197-I-2, 195-1-a,b,e | 110102 |
+| 197-I-3 | 110302 |
+| 199 ter D , 220 D , 223 O-1-d, 244 quater E | 210305 |
+| 199 ter E, 244 quater F | 210308 |
+| 199 ter F, 220 H, 223 O, 244 quater G | 210311 |
+| 199 ter G, 220 I et 244 quater H | 210312 |
+| 199 ter I, 220 K et 244 quater J | 210313 |
+| 199 ter J, 220 L et 244 quater K | 210314 |
+| 199 quater B | 110211 |
+| 199 quater C | 110202 |
+| 199 quater F | 110215 |
+| 199 quater F | 110242 |
+| 199 septies | 110205 |
+| 199 decies E, 199 decies EA, 199 decies F, 199 decies G | 110221 |
+| 199 decies EA, 199 decies F, 199 decies G, 199 decies E | 110221 |
+| 199 decies F, 199 decies G, 199 decies E, 199 decies EA | 110221 |
+| 199 decies G, 199 decies E, 199 decies EA, 199 decies F | 110221 |
+| 199 decies H | 110226 |
+| 199 undecies A | 110210 |
+| 199 undecies B | 110224 |
+| 199 undecies B I bis | 180305 |
+| 199 terdecies-0 A | 110216 |
+| 199 terdecies-0 A VI | 110218 |
+| 199 terdecies-0 A VI bis | 110228 |
+| 199 terdecies-0 B | 110229 |
+| 199 quindecies | 110213 |
+| 199 sexdecies | 110214 |
+| 199 octodecies | 110223 |
+| 199 novodecies | 110230 |
+| 199 vicies | 110231 |
+| 199 vicies A | 110239 |
+| 200 | 110201 |
+| 200 quater | 110222 |
+| 200 quater A | 110236 |
+| 200 quater B | 110203 |
+| 200 quinquies | 110225 |
+| 200 sexies | 110227 |
+| 200 septies | 110232 |
+| 200 septies | 420104 |
+| 200 octies | 110233 |
+| 200 nonies | 110234 |
+| 200 decies | 110235 |
+| 200 decies A | 110241 |
+| 200 undecies | 110240 |
+| 200 duodecies | 110237 |
+| 200 terdecies | 110238 |
+| 200 A (6), 80 bis, 150-0 A (II,§1), 150-0 D (§8), 163 bis C | 120503 |
+| 200 A (6 bis), 80 quaterdecies | 120506 |
+| 200 A-7, 150-0 A, 164 B-I.f | 150512 |
+| 206 | 320116 |
+| 206-5 | 300201 |
+| 206-5 bis | 320115 |
+| 207-1-1° bis | 300109 |
+| 207-1-2°, 3° et 3° bis | 300101 |
+| 207-1-4° et 221 bis | 300102 |
+| 207-1-4° quater | 300110 |
+| 207-1-6° bis | 300205 |
+| 207-1-9°, 10° et 11° | 300208 |
+| 208-1° ter | 300105 |
+| 208-3° quater, quinquies et sexies | 300106 |
+| 208-3° septies | 300203 |
+| 208-B | 300202 |
+| 208-C | 300206 |
+| 208-D | 300207 |
+| 208 quater | 300302 |
+| 209 | 300108 |
+| 209-0 B | 320119 |
+| 209 quinquies | 330103 |
+| 210 E | 320123 |
+| 210 E-III | 320125 |
+| 214-1-8° | 320122 |
+| 217 bis | 320102 |
+| 217 septies | 310201 |
+| 217 decies, 238 bis HO, 238 bis HP | 310202 |
+| 217 undecies et 217 duodecies | 320113 |
+| 217 duodecies et 217 undecies | 320113 |
+| 217 terdecies | 310204 |
+| 217 quaterdecies | 310205 |
+| 217 quindecies, 238 bis HV à HZ | 320126 |
+| 217 sexdecies | 320127 |
+| 219-I-a, a bis, a ter et a quater et 39 terdecies-1 | 320103 |
+| 219 bis | 320105 |
+| 219 bis-II | 320106 |
+| 219 bis-III | 320107 |
+| 219 quater | 320108 |
+| 220 D , 223 O-1-d, 244 quater E, 199 ter D | 210305 |
+| 220 F, 220 sexies | 320121 |
+| 220 F, 220 sexies | 320129 |
+| 220 H, 223 O, 244 quater G, 199 ter F | 210311 |
+| 220 I, 244 quater H et 199 ter G | 210312 |
+| 220 K, 244 quater J et 199 ter I | 210313 |
+| 220 L, 244 quater K et 199 ter J | 210314 |
+| 220 quater, 220 quater A | 320109 |
+| 220 quater A, 220 quater | 320109 |
+| 220 sexies, 220 F | 320121 |
+| 220 sexies, 220 F | 320129 |
+| 220 septies | 320111 |
+| 220 octies | 320128 |
+| 223 O, 244 quater G, 199 ter F, 220 H | 210311 |
+| 223 O-1-d, 244 quater E, 199 ter D, 220 D | 210305 |
+| 223 septies avant dernier et dernier alinéas, 223 nonies | 340105 |
+| 223 octies | 340101 |
+| 223 nonies | 340104 |
+| 223 nonies, 223 septies avant dernier et dernier alinéas | 340105 |
+| 231-1 | 410104 |
+| 231-1 | 410108 |
+| 231-1 | 410109 |
+| 231-1 | 410110 |
+| 231-2 bis (2e alinéa) et 5 | 410201 |
+| 231-3-a | 410103 |
+| 231 bis L | 410105 |
+| 231 bis N | 410112 |
+| 231 bis P | 410101 |
+| 231 bis R | 410113 |
+| 234 nonies-III | 350101 |
+| 234 nonies-III-1° | 240101 |
+| 236-I bis | 230603 |
+| 236-II | 210102 |
+| 237 bis A-II et III | 230409 |
+| 237 ter | 230103 |
+| 237 quater | 210307 |
+| 238 bis-1 et 4 | 210309 |
+| 238 bis-0 A | 320118 |
+| 238 bis-0 AB | 210306 |
+| 238 bis AB | 210203 |
+| 238 bis G, 39 terdecies-1, 39 quindecies-I-1, 63, 93 quater-I | 190207 |
+| 238 bis HO, 238 bis HP, 163 duovicies | 100110 |
+| 238 bis HO, 238 bis HP, 217 decies | 310202 |
+| 238 bis HP, 163 duovicies, 238 bis HO | 100110 |
+| 238 bis HP, 217 decies, 238 bis HO | 310202 |
+| 238 bis HV à HZ, 217 quindecies | 320126 |
+| 238 bis JA | 320120 |
+| 238 quater | 230507 |
+| 238 quaterdecies | 220201 |
+| 238 quindecies | 220202 |
+| 239 bis AA | 200306 |
+| 239 bis B | 140304 |
+| 239 octies | 300204 |
+| 244 bis C, 150 ter, 150 octies, 150 nonies, 150 decies, 150 undecies | 150707 |
+| 244 quater B | 200302 |
+| 244 quater C | 210303 |
+| 244 quater D | 230202 |
+| 244 quater E , 199 ter D , 220 D , 223 O-1-d | 210305 |
+| 244 quater F, 199 ter E | 210308 |
+| 244 quater G, 199 ter F, 220 H, 223 O | 210311 |
+| 244 quater H, 199 ter G et 220 I | 210312 |
+| 244 quater J, 199 ter I et 220 K | 210313 |
+| 244 quater K, 199 ter J et 220 L | 210314 |
+| 244 quater L | 210316 |
+| 244 quater M | 210315 |
+| 244 quater N | 210317 |
+| 244 quater O | 210318 |
+| 248 E | 230508 |
+| 248 F, 248 G | 150507 |
+| 248 G, 248 F | 150507 |
+| 256-B, 260-A | 720202 |
+| 260-A, 256-B | 720202 |
+| 261-2-3° | 720205 |
+| 261-2-4° | 720206 |
+| 261-4-10° | 720204 |
+| 261-5-1° | 720102 |
+| 261-5-2° | 720101 |
+| 261-7-1° | 740105 |
+| 261-7-1° bis | 720106 |
+| 261-7-1° ter | 720107 |
+| 261-7-3° | 720104 |
+| 262-II-6° | 700104 |
+| 262-II-11° | 720201 |
+| 278 bis-4°, 278 bis-5° | 730212 |
+| 278 bis-5°, 278 bis-4° | 730212 |
+| 278 quinquies | 730203 |
+| 278 sexies I-1 | 730204 |
+| 278 sexies I-2, 3, 3 bis, 3 ter, 4 et 5 | 730210 |
+| 278 sexies I-6 | 730216 |
+| 279-a (1er alinéa) | 730205 |
+| 279-a (3ème alinéa) | 730206 |
+| 279-a bis | 730207 |
+| 279-a quinquies | 730208 |
+| 279-b septies | 730215 |
+| 279-b decies | 730218 |
+| 279-f | 730209 |
+| 279-i | 730214 |
+| 279-0 bis | 730213 |
+| 281 quater, 89 ter de l'annexe III | 730301 |
+| 281 sexies | 730302 |
+| 281 octies 1er et 2ème alinéas | 730303 |
+| 281 nonies | 730304 |
+| 291-II-2° | 700103 |
+| 291-II-8° | 700102 |
+| 293 B-III-1° | 740102 |
+| 293 B-III-2° | 740103 |
+| 295-1-1° | 710101 |
+| 295-1-5° et 6° | 710102 |
+| 296 | 710103 |
+| 297 | 730306 |
+| 297 A-III | 730103 |
+| 298 septies | 730305 |
+| 298 duodecies | 720203 |
+| 302 bis KA | 920101 |
+| 721 | 530204 |
+| 722 | 530205 |
+| 722 bis | 530206 |
+| 724 bis | 530210 |
+| 726-I-2° | 530207 |
+| 730 quater | 530203 |
+| 733-2° | 530209 |
+| 749 A | 550102 |
+| 750 bis A | 550101 |
+| 764 A | 520205 |
+| 775 bis | 520106 |
+| 777 (2e al.), 778, 782 | 520302 |
+| 778, 782, 777 (2e al.) | 520302 |
+| 779-III | 520201 |
+| 780, 781, 783 | 520301 |
+| 781, 783, 780 | 520301 |
+| 782, 777 (2e al.), 778 | 520302 |
+| 783, 780, 781 | 520301 |
+| 787 B, 787 C | 520110 |
+| 787 C, 787 B | 520110 |
+| 788 III | 520114 |
+| 790 | 520305 |
+| 790 A | 520202 |
+| 790 A bis | 520117 |
+| 790 B | 520203 |
+| 790 C | 520206 |
+| 790 D | 520207 |
+| 793-1-3° et 4°,793-2-2° et 3° | 520109 |
+| 793-2 | 520118 |
+| 793-2-2° et 3°, 793-1-3° et 4° | 520109 |
+| 793-2-4° à 6°, 793 ter | 520107 |
+| 793 ter, 793-2-4° à 6° | 520107 |
+| 794, 795-2°, 4°, 5° et 11° | 520104 |
+| 795 | 520111 |
+| 795, 990 I-I | 590201 |
+| 795-2°, 4°, 5° et 11°, 794 | 520104 |
+| 795 A | 520105 |
+| 796 | 520108 |
+| 796 I | 520116 |
+| 809-I-3°, 810-III | 570101 |
+| 809-I-bis | 570102 |
+| 810-III, 809-I-3° | 570101 |
+| 828-I-2° et 3° | 570202 |
+| 885 A, 885 P, 885 Q | 400101 |
+| 885 D, 885 H | 400108 |
+| 885 H, 885 D | 400108 |
+| 885 I | 400109 |
+| 885 I bis | 400111 |
+| 885 I ter | 400110 |
+| 885 I quater | 400112 |
+| 885 L | 400107 |
+| 885 P, 885 Q, 885 A | 400101 |
+| 885 Q, 885 A, 885 P | 400101 |
+| 885 T | 400301 |
+| 885 V | 400201 |
+| 980, 980 bis | 590101 |
+| 980 bis, 980 | 590101 |
+| 990 I-I, 795 | 590201 |
+| 995 à 1000 | 560103 |
+| 995-2°, 15° et 16°, 999 | 560104 |
+| 999, 995-2°, 15° et 16° | 560104 |
+| 1020 | 530102 |
+| 1028 ter | 530208 |
+| 1030, 1031 | 500101 |
+| 1031, 1030 | 500101 |
+| 1042 | 530202 |
+| 1043 A | 500102 |
+| 1051-1° | 530101 |
+| 1052-II-1°et 2°, 1087 (1er alinéa) | 570204 |
+| 1087 (1er alinéa), 1052-II-1°et 2° | 570204 |
+| 1131 | 510101 |
+| 1133 bis | 550103 |
+| 1135 | 540101 |
+| 1135 bis | 520112 |
+| 1382-6°-a | 050105 |
+| 1383 B | 050103 |
+| 1383 C | 050104 |
+| 1383 C bis | 050108 |
+| 1384, 1384 A à D | 050102 |
+| 1384 A à D, 1384 | 050102 |
+| 1388 bis | 050106 |
+| 1388 ter | 050107 |
+| 1390, 1391 | 050101 |
+| 1391, 1390 | 050101 |
+| 1391 B | 050201 |
+| 1391 C | 050202 |
+| 1391 D | 050203 |
+| 1391 E | 050204 |
+| 1394 B | 060104 |
+| 1394 B bis | 060102 |
+| 1395 | 060103 |
+| 1395 D | 060105 |
+| 1395 E | 060106 |
+| 1395 F | 060107 |
+| 1398 | 060201 |
+| 1398 A | 060202 |
+| 1414-I | 070101 |
+| 1414-II | 070201 |
+| 1414-III | 070202 |
+| 1450 | 080101 |
+| 1465 A | 080102 |
+| 1466 A I ter | 080103 |
+| 1466 A I quater et quinquies | 080104 |
+| 1466 B | 080105 |
+| 1466 C | 080106 |
+| 1472 A ter, 1586 bis et 1599 bis | 080107 |
+| 1586 bis, 1599 bis et 1472 A ter | 080107 |
+| 1586 D, 1599 ter D | 060101 |
+| 1599 bis, 1472 A ter et 1586 bis | 080107 |
+| 1599 ter D, 1586 D | 060101 |
+| 1647-00 bis | 060203 |
+| 1647 B sexies | 080207 |
+| 1647 C | 080201 |
+| 1647 C bis | 080202 |
+| 1647 C ter | 080203 |
+| 1647 C quater | 080204 |
+| 1647 C quinquies | 080205 |
+| 1647 C sexies | 080206 |
+| 1655 bis | 300303 |
+| 1663 bis | 160405 |
+| 1679-A | 410202 |
+| DA | 120110 |
+| DA | 120113 |
+| DA | 150704 |
+| DA | 160201 |
+| DA | 160301 |
+| DA | 410102 |
+| DA | 410111 |
+| DM | 160302 |
+| DM | 300104 |
+| DM | 710104 |
+| DM, art. 7 de la loi n°2005-159 du 23 février 2005, 81-17° | 120127 |
+| 242 A de l'annexe II | 700101 |
+| 89 ter de l'annexe III, 281 quater | 730301 |
+| 165-B-2 Code des Douanes | 800102 |
+| 190 Code des Douanes | 800101 |
+| 223 Code des Douanes | 940102 |
+| 223, 224 Code des Douanes | 940101 |
+| 223, 238 Code des Douanes | 940103 |
+| 224, 223 Code des Douanes | 940101 |
+| 238, 223 Code des Douanes | 940103 |
+| 265 (tableau B) Code des Douanes | 800201 |
+| 265 (tableau B) Code des Douanes | 800203 |
+| 265 (tableau B) Code des Douanes | 800204 |
+| 265 (tableau B) Code des Douanes | 800206 |
+| 265 bis 1-b Code des Douanes | 800109 |
+| 265 bis A Code des Douanes | 800107 |
+| 265 quater Code des Douanes | 800111 |
+| 265 quinquies Code des Douanes | 800302 |
+| 265 sexies Code des Douanes | 800103 |
+| 265 sexies Code des Douanes | 800104 |
+| 265 sexies Code des Douanes | 800402 |
+| 265 septies Code des Douanes | 800403 |
+| 265 octies Code des Douanes | 800404 |
+| 266 quinquies - 3 Code des Douanes | 800105 |
+| 266 quinquies - 3 Code des Douanes | 800106 |
+| 266 quinquies A Code des Douanes | 800108 |
+| 267 Code des Douanes | 800401 |
+| Non codifié par le législateur | 320124 |
+| Non codifié par le législateur | 520115 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -11441,735 +11205,445 @@ Classement des dépenses fiscales par nature d'impôt
 
 ### Mesures par missions et programmes concernés
 
-<!-- tableau id=p201-t140 pages=201 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la | Mesure et évaluation pour 2007 |
-| --- | --- |
-| mesure |  |
-<!-- /tableau -->
-
-#### Agriculture, pêche, forêt et affaires rurales Gestion durable de l’agriculture, de la pêche et développement rural
-
-Exonération en faveur des bâtiments liés à certaines activités équestres :  2 millions €. 050105
-
-Exonération de la part communale et intercommunale en faveur des terres agricoles à concurrence de 20% :  166 millions €. 060102
-
-Pertes de récoltes ou de bétail :  41 millions €. 060201
-
-Dégrèvement d'office jeunes agriculteurs :  14 millions €. 060203
-
-Exonération au titre de certaines activités équestres :  2 millions €. 080101
-
-Taux du plafonnement en fonction de la valeur ajoutée fixé à 1,5 % pour les entreprises de travaux agricoles ruraux et forestiers : Non significatif. 080207
-
-Déduction des souscriptions en numéraire au capital de sociétés agréées ayant pour objet le financement de la pêche artisanale (SOFIPECHE) : Coût Nul. 100110
-
-Réduction d'impôt sur le revenu à raison des intérêts perçus au titre du différé de paiement accordé à des exploitants agricoles :  2 millions €. 110239
-
-Crédit d'impôt au titre des dépenses engagées par les exploitants agricoles pour assurer leur remplacement :  50 millions €. 110240
-
-Exonération du salaire différé de l'héritier d'un exploitant agricole : 1 million €. 120101
-
-Déduction forfaitaire sur les revenus des propriétés rurales. 130202
-
-Abattement spécial sur les plus-values réalisées lors de la cession d'un cheval de course ou de sport :  2 millions €. 150514
-
-Déduction spécifique à l'investissement :  130 millions €. 170103
-
-Abattement sur les bénéfices réalisés par les jeunes agriculteurs :  10 millions €. 170201
-
-Rattachement du revenu exceptionnel d'un exploitant agricole soumis à un régime réel d'imposition par fractions égales, aux résultats de l'exercice de sa réalisation et des six exercices suivants :  100 millions €. 170306
-
-Exonération des bénéfices forfaitaires issus de la culture d'arbres truffiers pendant quinze ans à compter de la plantation : 1 million €. 170501
-
-Abattement de 50 % sur le bénéfice imposable des jeunes pêcheurs qui s'installent entre le 01/01/1997 et le 31/12/2010 : Non significatif. 180304
-
-Amortissement exceptionnel sur douze mois des dépenses d'amélioration exposées dans les immeubles achevés depuis deux ans en vue de l'hébergement des salariés agricoles et des apprentis :  2 millions €. 200215
-
-Crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique :  15 millions €. 210316
-
-Etalement des plus-values à court terme réalisées par les entreprises de pêche maritime lors de la cession de navires de pêche ou de parts de copropriété de tels navires avant le 31 décembre 2010 : Non significatif. 230509
-
-Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription au capital des sociétés agréées pour le financement de la pêche artisanale (SOFIPECHE) : Coût Nul. 310202
-
-Déduction pour les groupements d'employeurs des sommes inscrites à un compte d'affectation spéciale et destinées à couvrir leur responsabilité solidaire pour le paiement des dettes salariales : Non significatif. 320122
-
-Exonération des cessions réalisées par les SAFER : Non significatif. 530208
-
-Exonération des opérations réalisées dans le cadre de la législation relative à l'entraide agricole : Non chiffré. 720205
-
-Exonération des produits de leur pêche vendus par les marins-pêcheurs et armateurs à la pêche en mer :  60 millions €. 720206
-
-Exonération de TIPP pour les produits pétroliers utilisés par certains bateaux :  210 millions €. 800101
-
-Exonération pour les navires de pêche et de commerce de tout tonnage : Non chiffré. 940102
-
-#### Valorisation des produits, orientation et régulation des marchés
-
-Exonération des parts départementales et régionales en faveur des terres agricoles :  325 millions €. 060101
-
-Association foncière pastorale : Non chiffré. 060202
-
-Déduction immédiate des charges correspondant aux stocks agricoles à rotation lente. 170104
-
-<!-- p. 202 -->
-<!-- entete-page: P.L.F 204 2007 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p202-t137 pages=202 -->
+<!-- tableau id=p201-t140 pages=201-220 -->
 Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2007 |
 | --- | --- |
-| 170105 | Déduction pour aléas : Non significatif. |
-| 170401 | Neutralisation des conséquences fiscales pour l'exploitant de l'entreposage chez un tiers de produits agricoles : Non chiffré. |
-| 300101 | Exonération sous certaines conditions : - des coopératives agricoles et de leurs unions ; - des coopératives artisanales et de leurs unions ; - des coopératives d'entreprises de transport ; - des coopératives artisanales de transport fluvial ; - des coopératives maritimes et de leurs unions : Non chiffré. |
-| 400301 | Prise en compte des stocks de vins et d'alcools pour leur valeur comptable : Non chiffré. |
-| 410103 | Exonération de certains employeurs agricoles : 2 millions €. |
-| 500101 | Exonération de droits d'enregistrement et de timbre des sociétés coopératives agricoles de céréales, d'insémination artificielle et d'utilisation de matériel agricole : Non chiffré. |
-| 730212 | Taux de 5,5 % applicable aux éléments constitutifs des aliments pour le bétail et à certains produits et engrais à usage agricole : 50 millions €. |
-| 730302 | Taux de 2,10 % applicable aux ventes d'animaux de boucherie et de charcuterie à des personnes non assujetties à la TVA : 5 millions €. |
-| 800107 | Exonération plafonnée de TIPP pour les esters méthyliques d'huiles végétales, les esters méthyliques d'huile animale, les biogazoles de synthèse, les esters éthyliques d'huile végétale incorporés au gazole ou au fioul domestique, le contenu en alcool des dérivés de l'alcool éthylique et l'alcool éthylique d'origine agricole incorporé directement aux supercarburants : 610 millions €. |
-| 800111 | Exonération de taxe intérieure de consommation sur les produits pétroliers pour les huiles végétales pures utilisées comme carburant agricole : 5 millions €. |
-| 800201 | Taux réduit de TIPP applicable au fioul domestique utilisé comme carburant diesel : 1 450 millions €. |
-|  | Forêt |
-| 060103 | Exonération en faveur des terrains plantés en bois : 7 millions €. |
-| 110226 | Réduction d'impôt sur le revenu pour investissement forestier : 3 millions €. |
-| 110241 | Réduction d'impôt au titre des cotisations versées aux associations syndicales autorisées ayant pour objet la réalisation de travaux de prévention en vue de la défense des forêts contre les incendies sur des terrains inclus dans les bois classés : 1 million €. |
-| 200214 | Majoration de l'amortissement dégressif pour certains matériels des entreprises de première transformation du bois : Coût Nul. |
-| 230507 | Taxation au taux réduit de 6 % libératoire de l'impôt sur le revenu, ou de 8 % libératoire de l'impôt sur les sociétés, des plus-values réalisées à l'occasion d'apports à un groupement forestier : Non significatif. |
-| 310204 | Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription de parts de sociétés d'épargne forestière : Non significatif. |
-| 400108 | Exonération partielle des bois et forêts et des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA : 40 millions €. |
-| 520109 | Exonération partielle des bois et forêts et des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA : 60 millions €. |
-| 730215 | Taux de 5,5 % pour les travaux sylvicoles et d'exploitation forestière réalisés au profit d'exploitants agricoles : 2 millions €. |
-| › | Aide publique au développement |
+|  | Agriculture, pêche, forêt et affaires rurales |
+| › | Gestion durable de l’agriculture, de la pêche et développement rural |
+| ›› 050105 | Exonération en faveur des bâtiments liés à certaines activités équestres : 2 millions €. |
+| ›› 060102 | Exonération de la part communale et intercommunale en faveur des terres agricoles à concurrence de 20% : 166 millions €. |
+| ›› 060201 | Pertes de récoltes ou de bétail : 41 millions €. |
+| ›› 060203 | Dégrèvement d'office jeunes agriculteurs : 14 millions €. |
+| ›› 080101 | Exonération au titre de certaines activités équestres : 2 millions €. |
+| ›› 080207 | Taux du plafonnement en fonction de la valeur ajoutée fixé à 1,5 % pour les entreprises de travaux agricoles ruraux et forestiers : Non significatif. |
+| ›› 100110 | Déduction des souscriptions en numéraire au capital de sociétés agréées ayant pour objet le financement de la pêche artisanale (SOFIPECHE) : Coût Nul. |
+| ›› 110239 | Réduction d'impôt sur le revenu à raison des intérêts perçus au titre du différé de paiement accordé à des exploitants agricoles : 2 millions €. |
+| ›› 110240 | Crédit d'impôt au titre des dépenses engagées par les exploitants agricoles pour assurer leur remplacement : 50 millions €. |
+| ›› 120101 | Exonération du salaire différé de l'héritier d'un exploitant agricole : 1 million €. |
+| ›› 130202 | Déduction forfaitaire sur les revenus des propriétés rurales. |
+| ›› 150514 | Abattement spécial sur les plus-values réalisées lors de la cession d'un cheval de course ou de sport : 2 millions €. |
+| ›› 170103 | Déduction spécifique à l'investissement : 130 millions €. |
+| ›› 170201 | Abattement sur les bénéfices réalisés par les jeunes agriculteurs : 10 millions €. |
+| ›› 170306 | Rattachement du revenu exceptionnel d'un exploitant agricole soumis à un régime réel d'imposition par fractions égales, aux résultats de l'exercice de sa réalisation et des six exercices suivants : 100 millions €. |
+| ›› 170501 | Exonération des bénéfices forfaitaires issus de la culture d'arbres truffiers pendant quinze ans à compter de la plantation : 1 million €. |
+| ›› 180304 | Abattement de 50 % sur le bénéfice imposable des jeunes pêcheurs qui s'installent entre le 01/01/1997 et le 31/12/2010 : Non significatif. |
+| ›› 200215 | Amortissement exceptionnel sur douze mois des dépenses d'amélioration exposées dans les immeubles achevés depuis deux ans en vue de l'hébergement des salariés agricoles et des apprentis : 2 millions €. |
+| ›› 210316 | Crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique : 15 millions €. |
+| ›› 230509 | Etalement des plus-values à court terme réalisées par les entreprises de pêche maritime lors de la cession de navires de pêche ou de parts de copropriété de tels navires avant le 31 décembre 2010 : Non significatif. |
+| ›› 310202 | Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription au capital des sociétés agréées pour le financement de la pêche artisanale (SOFIPECHE) : Coût Nul. |
+| ›› 320122 | Déduction pour les groupements d'employeurs des sommes inscrites à un compte d'affectation spéciale et destinées à couvrir leur responsabilité solidaire pour le paiement des dettes salariales : Non significatif. |
+| ›› 530208 | Exonération des cessions réalisées par les SAFER : Non significatif. |
+| ›› 720205 | Exonération des opérations réalisées dans le cadre de la législation relative à l'entraide agricole : Non chiffré. |
+| ›› 720206 | Exonération des produits de leur pêche vendus par les marins-pêcheurs et armateurs à la pêche en mer : 60 millions €. |
+| ›› 800101 | Exonération de TIPP pour les produits pétroliers utilisés par certains bateaux : 210 millions €. |
+| ›› 940102 | Exonération pour les navires de pêche et de commerce de tout tonnage : Non chiffré. |
+| › | Valorisation des produits, orientation et régulation des marchés |
+| ›› 060101 | Exonération des parts départementales et régionales en faveur des terres agricoles : 325 millions €. |
+| ›› 060202 | Association foncière pastorale : Non chiffré. |
+| ›› 170104 | Déduction immédiate des charges correspondant aux stocks agricoles à rotation lente. |
+| ›› 170105 | Déduction pour aléas : Non significatif. |
+| ›› 170401 | Neutralisation des conséquences fiscales pour l'exploitant de l'entreposage chez un tiers de produits agricoles : Non chiffré. |
+| ›› 300101 | Exonération sous certaines conditions : - des coopératives agricoles et de leurs unions ; - des coopératives artisanales et de leurs unions ; - des coopératives d'entreprises de transport ; - des coopératives artisanales de transport fluvial ; - des coopératives maritimes et de leurs unions : Non chiffré. |
+| ›› 400301 | Prise en compte des stocks de vins et d'alcools pour leur valeur comptable : Non chiffré. |
+| ›› 410103 | Exonération de certains employeurs agricoles : 2 millions €. |
+| ›› 500101 | Exonération de droits d'enregistrement et de timbre des sociétés coopératives agricoles de céréales, d'insémination artificielle et d'utilisation de matériel agricole : Non chiffré. |
+| ›› 730212 | Taux de 5,5 % applicable aux éléments constitutifs des aliments pour le bétail et à certains produits et engrais à usage agricole : 50 millions €. |
+| ›› 730302 | Taux de 2,10 % applicable aux ventes d'animaux de boucherie et de charcuterie à des personnes non assujetties à la TVA : 5 millions €. |
+| ›› 800107 | Exonération plafonnée de TIPP pour les esters méthyliques d'huiles végétales, les esters méthyliques d'huile animale, les biogazoles de synthèse, les esters éthyliques d'huile végétale incorporés au gazole ou au fioul domestique, le contenu en alcool des dérivés de l'alcool éthylique et l'alcool éthylique d'origine agricole incorporé directement aux supercarburants : 610 millions €. |
+| ›› 800111 | Exonération de taxe intérieure de consommation sur les produits pétroliers pour les huiles végétales pures utilisées comme carburant agricole : 5 millions €. |
+| ›› 800201 | Taux réduit de TIPP applicable au fioul domestique utilisé comme carburant diesel : 1 450 millions €. |
+| › | Forêt |
+| ›› 060103 | Exonération en faveur des terrains plantés en bois : 7 millions €. |
+| ›› 110226 | Réduction d'impôt sur le revenu pour investissement forestier : 3 millions €. |
+| ›› 110241 | Réduction d'impôt au titre des cotisations versées aux associations syndicales autorisées ayant pour objet la réalisation de travaux de prévention en vue de la défense des forêts contre les incendies sur des terrains inclus dans les bois classés : 1 million €. |
+| ›› 200214 | Majoration de l'amortissement dégressif pour certains matériels des entreprises de première transformation du bois : Coût Nul. |
+| ›› 230507 | Taxation au taux réduit de 6 % libératoire de l'impôt sur le revenu, ou de 8 % libératoire de l'impôt sur les sociétés, des plus-values réalisées à l'occasion d'apports à un groupement forestier : Non significatif. |
+| ›› 310204 | Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription de parts de sociétés d'épargne forestière : Non significatif. |
+| ›› 400108 | Exonération partielle des bois et forêts et des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA : 40 millions €. |
+| ›› 520109 | Exonération partielle des bois et forêts et des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA : 60 millions €. |
+| ›› 730215 | Taux de 5,5 % pour les travaux sylvicoles et d'exploitation forestière réalisés au profit d'exploitants agricoles : 2 millions €. |
+|  | Aide publique au développement |
 | › | Aide économique et financière au développement |
-| 100113 | Déduction plafonnée des sommes versées annuellement sur un compte épargne codéveloppement : 5 millions €. |
-| › | Culture |
+| ›› 100113 | Déduction plafonnée des sommes versées annuellement sur un compte épargne codéveloppement : 5 millions €. |
+|  | Culture |
 | › | Patrimoines |
-| › 100102 | Déduction des charges foncières afférentes aux monuments historiques : 10 millions €. |
-| 130207 | Déduction des dépenses exposées dans les secteurs sauvegardés et les zones de protection du patrimoine architectural, urbain et paysager : dispositif MALRAUX : 50 millions €. |
-<!-- /tableau -->
-
-<!-- p. 203 -->
-<!-- entete-page: P.L.F 2007 Voies et Moyens II 205 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p203-t137 pages=203 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la mesure | Mesure et évaluation pour 2007 |
-| --- | --- |
-| 150403 | Exonération de la taxe forfaitaire sur les bijoux, objets d'art, de collection et d'antiquité en cas de vente aux musées bénéficiaires de l'appellation "musée de France" ou aux services d'archives et bibliothèques de l'Etat, d'une collectivité territoriale ou d'une autre personne publique : Non significatif. |
-| 150405 | Exonération de la taxe forfaitaire sur les bijoux, objets d'art, de collection et d'antiquité lors des cessions et des exportations réalisées par des non-résidents : 5 millions €. |
-| 210306 | Réduction de l'impôt au titre des sommes consacrées par les entreprises à l'achat d'un trésor national : Non significatif. |
-| 320118 | Réduction d'impôt sur les sociétés pour les entreprises ayant effectué des versements en faveur de l'achat de Trésors Nationaux et autres biens culturels spécifiques : 5 millions €. |
-| 400109 | Exonération des objets d'antiquité, d'art ou de collection, des droits de propriété littéraire et artistique et des droits de propriété industrielle pour leur inventeur : Non chiffré. |
-| 510101 | Exonération des mutations à titre gratuit ou onéreux portant sur des oeuvres d'art, livres, objets de collection ou documents de haute valeur artistique ou historique et agréés, dont le nouveau propriétaire fait don à l'Etat : Coût Nul. |
-| 520105 | Exonération des monuments historiques classés ou inscrits et des parts de SCI familiales détenant des biens de cette nature : Non chiffré. |
-| 580102 | Suppression du prélèvement de 20% sur les capitaux décès lorsque le bénéficiaire est exonéré de droits de mutation à titre gratuit en cas de dons aux associations culturelles : Non significatif. |
-| 700102 | Exonération de TVA sur les objets d'art, de collection et d'antiquité, importés par les établissements agréés par le ministre chargé des affaires culturelles : Non significatif. |
-|  | Création |
-| 110307 | Imposition des salaires ou des bénéfices des écrivains, des artistes et des sportifs selon une moyenne triennale ou quinquennale : Non chiffré. |
-| 160201 | Exonération des prix littéraires, artistiques et scientifiques : Non chiffré. |
-| 160406 | Abattement de 50% sur le bénéfice imposable des jeunes artistes de la création plastique : 1 million €. |
-| 210203 | Déduction sur cinq ans du prix d'acquisition des oeuvres originales d'artistes vivants : 1 million €. |
-| 210318 | Crédit d'impôt pour dépenses de conception de nouveaux produits exposés par les entreprises exerçant les métiers de l'art : 10 millions €. |
-| 320128 | Crédit d'impôt pour dépenses de production d'œuvres phonographiques : 10 millions €. |
-| 730103 | Imposition des livraisons d'oeuvres d'art sur une base forfaitaire lorsqu'il n'est pas possible de déterminer avec précision le prix d'achat payé par l'assujetti-revendeur : Non chiffré. |
-| 730301 | Taux de 2,10 % applicable aux droits d'entrée des 140 premières représentations de certains spectacles : 45 millions €. |
-| 740103 | Franchise en base pour les auteurs et les interprètes des oeuvres de l'esprit dont le chiffre d'affaires n'excède pas 37 400 euros : 5 millions €. |
-| › | Défense |
+| ›› 100102 | Déduction des charges foncières afférentes aux monuments historiques : 10 millions €. |
+| ›› 130207 | Déduction des dépenses exposées dans les secteurs sauvegardés et les zones de protection du patrimoine architectural, urbain et paysager : dispositif MALRAUX : 50 millions €. |
+| ›› 150403 | Exonération de la taxe forfaitaire sur les bijoux, objets d'art, de collection et d'antiquité en cas de vente aux musées bénéficiaires de l'appellation "musée de France" ou aux services d'archives et bibliothèques de l'Etat, d'une collectivité territoriale ou d'une autre personne publique : Non significatif. |
+| ›› 150405 | Exonération de la taxe forfaitaire sur les bijoux, objets d'art, de collection et d'antiquité lors des cessions et des exportations réalisées par des non-résidents : 5 millions €. |
+| ›› 210306 | Réduction de l'impôt au titre des sommes consacrées par les entreprises à l'achat d'un trésor national : Non significatif. |
+| ›› 320118 | Réduction d'impôt sur les sociétés pour les entreprises ayant effectué des versements en faveur de l'achat de Trésors Nationaux et autres biens culturels spécifiques : 5 millions €. |
+| ›› 400109 | Exonération des objets d'antiquité, d'art ou de collection, des droits de propriété littéraire et artistique et des droits de propriété industrielle pour leur inventeur : Non chiffré. |
+| ›› 510101 | Exonération des mutations à titre gratuit ou onéreux portant sur des oeuvres d'art, livres, objets de collection ou documents de haute valeur artistique ou historique et agréés, dont le nouveau propriétaire fait don à l'Etat : Coût Nul. |
+| ›› 520105 | Exonération des monuments historiques classés ou inscrits et des parts de SCI familiales détenant des biens de cette nature : Non chiffré. |
+| ›› 580102 | Suppression du prélèvement de 20% sur les capitaux décès lorsque le bénéficiaire est exonéré de droits de mutation à titre gratuit en cas de dons aux associations culturelles : Non significatif. |
+| ›› 700102 | Exonération de TVA sur les objets d'art, de collection et d'antiquité, importés par les établissements agréés par le ministre chargé des affaires culturelles : Non significatif. |
+| › | Création |
+| ›› 110307 | Imposition des salaires ou des bénéfices des écrivains, des artistes et des sportifs selon une moyenne triennale ou quinquennale : Non chiffré. |
+| ›› 160201 | Exonération des prix littéraires, artistiques et scientifiques : Non chiffré. |
+| ›› 160406 | Abattement de 50% sur le bénéfice imposable des jeunes artistes de la création plastique : 1 million €. |
+| ›› 210203 | Déduction sur cinq ans du prix d'acquisition des oeuvres originales d'artistes vivants : 1 million €. |
+| ›› 210318 | Crédit d'impôt pour dépenses de conception de nouveaux produits exposés par les entreprises exerçant les métiers de l'art : 10 millions €. |
+| ›› 320128 | Crédit d'impôt pour dépenses de production d'œuvres phonographiques : 10 millions €. |
+| ›› 730103 | Imposition des livraisons d'oeuvres d'art sur une base forfaitaire lorsqu'il n'est pas possible de déterminer avec précision le prix d'achat payé par l'assujetti-revendeur : Non chiffré. |
+| ›› 730301 | Taux de 2,10 % applicable aux droits d'entrée des 140 premières représentations de certains spectacles : 45 millions €. |
+| ›› 740103 | Franchise en base pour les auteurs et les interprètes des oeuvres de l'esprit dont le chiffre d'affaires n'excède pas 37 400 euros : 5 millions €. |
+|  | Défense |
 | › | Préparation et emploi des forces |
-| › 120127 | Exonération des indemnités versées aux réservistes en période d'instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale ou un volontariat associatif : 20 millions €. |
-| 210317 | Crédit d'impôt en faveur des employeurs du secteur privé favorisant l'activité des réservistes : 2 millions €. |
-| › | Développement et régulation économiques |
+| ›› 120127 | Exonération des indemnités versées aux réservistes en période d'instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale ou un volontariat associatif : 20 millions €. |
+| ›› 210317 | Crédit d'impôt en faveur des employeurs du secteur privé favorisant l'activité des réservistes : 2 millions €. |
+|  | Développement et régulation économiques |
 | › | Développement des entreprises |
-| › 080205 | Dégrèvement pour investissements nouveaux (DIN) : 1 480 millions €. |
-| › 100108 | Déduction des pertes en capital subies par les créateurs d'entreprises : 5 millions €. |
-| › 110216 | Réduction d'impôt au titre de l'ensemble des souscriptions en numéraire au capital initial ou aux augmentations de capital de sociétés : 135 millions €. |
-| › 110228 | Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP) : 30 millions €. |
-| 110229 | Réduction d'impôt au titre des intérêts d'emprunts souscrits par une personne physique en vue de financer la reprise d'une entreprise exploitée sous forme de société soumise à l'impôt sur les sociétés : 1 million €. |
-<!-- /tableau -->
-
-<!-- p. 204 -->
-<!-- entete-page: P.L.F 206 2007 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p204-t137 pages=204 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la mesure | Mesure et évaluation pour 2007 |
-| --- | --- |
-| 110232 | Crédit d'impôt sur certains revenus distribués de sociétés françaises ou étrangères : 500 millions €. |
-| 120124 | Exonération totale ou partielle des sommes versées aux salariés détachés à l'étranger : 120 millions €. |
-| 120131 | Exonération des suppléments de rémunération versés aux salariés et mandataires sociaux au titre de l'exercice temporaire d'une activité professionnelle en France (primes d'impatriation) et, sur option, de la fraction de leur rémunération correspondant à l'activité exercée à l'étranger : 100 millions €. |
-| 120134 | Exonération de l'aide financière versée par l'employeur ou par le comité d'entreprise en faveur des salariés afin de financer des services à la personne : 2 millions €. |
-| 120301 | Déduction des intérêts d'emprunt contractés par les salariés et les gérants de sociétés pour souscrire au capital d'une société nouvelle qui les emploie : 1 million €. |
-| 120307 | Déduction des intérêts d'emprunt contractés par les salariés dans le cadre du rachat de leur entreprise : Non significatif. |
-| 120504 | Régime fiscal des plus-values mobilières pour les profits correspondant aux cessions des titres attachés aux bons de souscriptions de parts de créateurs d'entreprises : 20 millions €. |
-| 140104 | Exonération des intérêts des CODEVI : 90 millions €. |
-| 140117 | Exonération des dividendes et avoirs fiscaux (avant leur suppression) capitalisés sur un plan d'épargne en actions : 250 millions €. |
-| 140122 | Exonération, sous certaines conditions, des revenus des parts de fonds communs de placement à risques (FCPR) et des produits distribués des sociétés de capital risque (SCR) : 10 millions €. |
-| 140201 | Abattement sur certains revenus de capitaux mobiliers : 280 millions €. |
-| 140203 | Abattement de 50% puis de 40% à compter des revenus 2006 sur certains revenus distribués de sociétés françaises ou étrangères : 1 450 millions €. |
-| 140304 | Taxation à 15 % (libératoire) de la distribution des plus-values de liquidation et des réserves en cas de dissolution (ou transformation) de sociétés ayant pour but l'assainissement du marché. |
-| 140306 | Taxation réduite des distributions prélevées par les sociétés de capital risque sur les plus-values provenant du portefeuille : 5 millions €. |
-| 150506 | Report d'imposition des plus-values de cessions de droits sociaux et de valeurs mobilières en cas de remploi dans les PME nouvelles : Coût Nul. |
-| 150515 | Abattement pour durée de détention applicable aux cessions de titres ou droits par les dirigeants de PME partant à la retraite : 5 millions €. |
-| 150708 | Exonération des gains de cessions de valeurs mobilières réalisés dans le cadre d'un plan d'épargne en actions : 1 000 millions €. |
-| 150709 | Exonération des plus-values réalisées à l'occasion de la cession de droits sociaux à l'intérieur d'un groupe familial : Non chiffré. |
-| 150710 | Exonération, sous certaines conditions, des gains nets réalisés lors des cessions à titre onéreux de titres de sociétés de capital-risque (SCR) : Non chiffré. |
-| 160203 | Exonération dans la limite de 1 550 € des rémunérations perçues par l'ancien chef d'entreprise individuelle pour la formation du repreneur : 1 million €. |
-| 160405 | Paiement fractionné de l'impôt correspondant aux créances acquises des contribuables qui deviennent associés d'une société : Non chiffré. |
-| 180104 | Exonération de la prime de transmission versée aux adhérents des caisses d'assurance vieillesse des travailleurs non salariés des professions artisanales et des professions industrielles et commerciales : 10 millions €. |
-| 180306 | Provision pour investissement : 80 millions €. |
-| 190203 | Report d'imposition des plus-values constatées à l'occasion de la transmission à titre gratuit d'une entreprise soumise à l'impôt sur le revenu. Exonération définitive des plus-values en report en cas de poursuite de l'activité par le nouvel exploitant : 10 millions €. |
-| 190204 | Exonération totale ou partielle des plus-values réalisées par les entreprises dont les recettes n'excèdent pas 350 000 € s'il s'agit d'entreprises d'achat-revente, de restauration et fourniture de logement, ou d'entreprises agricoles, et 126 000 € s'il s'agit d'autres entreprises ou de titulaires de bénéfices non commerciaux : 500 millions €. |
-<!-- /tableau -->
-
-<!-- p. 205 -->
-<!-- entete-page: P.L.F 2007 Voies et Moyens II 207 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p205-t137 pages=205 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la mesure | Mesure et évaluation pour 2007 |
-| --- | --- |
-| 190205 | Report d'imposition des plus-values d'apport réalisées par une société civile professionnelle à l'occasion d'une fusion et d'opérations assimilées, et régime spécial d'imposition des plus-values constatées lors de l'apport d'une entreprise individuelle : Non chiffré. |
-| 190206 | Exonération définitive des plus-values professionnelles sur cessions de titres de sociétés de personnes lorsque l'activité est poursuivie pendant au moins cinq ans à compter de la date de transmission à titre gratuit : 20 millions €. |
-| 190208 | Exonération des plus-values professionnelles en cas de cession à titre onéreux d'une entreprise individuelle dans le cadre du départ à la retraite du cédant : 20 millions €. |
-| 190209 | Abattement par durée de détention sur les plus-values immobilières professionnelles à long terme réalisées par les entreprises relevant de l'impôt sur le revenu : 5 millions €. |
-| 200102 | Provision pour risques afférents aux opérations de crédit à moyen et long terme ainsi qu'aux crédits à moyen terme résultant de ventes ou de travaux effectués à l'étranger : Non chiffré. |
-| 200301 | Etalement de l'imposition du profit résultant de l'encaissement de certaines indemnités d'assurances : Non chiffré. |
-| 200303 | Report d'imposition des plus-values réalisées à l'occasion d'échanges d'actions ou de titres issus du démembrement d'actions effectués dans le cadre d'une offre publique d'échange (OPE) : Non chiffré. |
-| 200305 | Exonération des plus-values résultant de la cession des actions ou parts de sociétés conventionnées, sous condition de réemploi et d'affectation à l'amortissement de nouvelles participations : Non chiffré. |
-| 200306 | Option des SARL de famille pour le régime fiscal des sociétés de personnes : Non chiffré. |
-| 200307 | Application du taux réduit d'imposition aux répartitions d'actifs effectuées pour certains fonds communs de placement à risques (FCPR) : Non chiffré. |
-| 210101 | Amortissements dégressifs : Coût Nul. |
-| 210102 | Amortissement exceptionnel des logiciels acquis par les entreprises : Non chiffré. |
-| 210109 | Amortissement exceptionnel des terminaux permettant l'accès à l'internet haut débit par satellite acquis entre le 1er janvier 2004 et le 31 décembre 2006 : Coût Nul. |
-| 210302 | Report de taxation des plus-values nettes à long terme et étalement des plus-values nettes à court terme réalisées à la suite de la perception d'indemnités d'assurances ou de l'expropriation d'immeubles : Non chiffré. |
-| 210304 | Etalement de l'imposition des subventions d'équipement versées par l'Etat ou les collectivités publiques : Non chiffré. |
-| 210307 | Exonération des dons reçus par une entreprise ayant subi un sinistre survenu à la suite d'une catastrophe naturelle ou d'un événement ayant des conséquences dommageables : Non chiffré. |
-| 210312 | Crédit d'impôt pour dépenses de prospection commerciale : 30 millions €. |
-| 210314 | Crédit d'impôt pour investissement dans les technologies de l'information : 5 millions €. |
-| 220201 | Exonération des plus-values professionnelles réalisées entre le 16 juin 2004 et le 31 décembre 2005 à l'occasion de la cession d'une branche complète d'activité dont la valeur taxable aux droits d'enregistrement n'excède pas 300 000 €. |
-| 220202 | Exonération des plus-values professionnelles réalisées à l'occasion de la transmission d'une entreprise individuelle ou d'une branche complète d'activité : 200 millions €. |
-| 230202 | Crédit d'impôt pour adhésion à un groupement de prévention agréé : Non significatif. |
-| 230405 | Provision pour reconstitution des gisements de substances minérales solides : Non significatif. |
-| 230408 | Provision pour aides à l'installation consenties par les entreprises à leurs salariés sous forme de prêts ou de souscription au capital de l'entreprise créée : Non significatif. |
-| 230409 | Provision pour investissement des sommes excédant l'obligation légale de la participation et portées à la réserve spéciale de participation : 135 millions €. |
-| 230410 | Provision pour charges exceptionnelles ou pour risques afférents aux opérations d'assurance crédit des entreprises d'assurance et de réassurance : Non chiffré. |
-| 230501 | Report d'imposition des plus-values réalisées à l'occasion de l'échange de titres consécutif à la fusion de SICAV et FCP : Non chiffré. |
-| 230503 | Etalement sur 10 ans des plus-values à court terme réalisées à l'occasion d'opérations de reconversion : Non chiffré. |
-| 230601 | Imposition des produits distribués aux actionnaires de sociétés de capital risque au taux de 16 % : 1 million €. |
-<!-- /tableau -->
-
-<!-- p. 206 -->
-<!-- entete-page: P.L.F 208 2007 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p206-t137 pages=206 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la mesure | Mesure et évaluation pour 2007 |
-| --- | --- |
-| 300106 | Exonération des sociétés immobilières pour le commerce et l'industrie, des sociétés agréées pour le financement des télécommunications, des sociétés agréées pour le financement des installations ou matériels destinés à économiser l'énergie : Non chiffré. |
-| 300111 | Exonération des bénéfices réalisés, au cours des 24 mois suivant leur création, par les sociétés créées pour reprendre une entreprise ou des établissements industriels en difficulté ou des branches complètes et autonomes : Non chiffré. |
-| 300203 | Exonération des sociétés de capital-risque (SCR) : 10 millions €. |
-| 300204 | Exonération d'impôt sur les sociétés de la valeur nette de l'avantage en nature consenti par les personnes morales qui ont pour objet de transférer gratuitement à leurs membres la jouissance d'un bien meuble ou immeuble : Non chiffré. |
-| 300206 | Exonérations des produits retirés par les sociétés d'investissements immobiliers cotées et provenant de la location d'immeubles et de certaines plus-values de cession, sous conditions de distribution : Coût Nul. |
-| 310101 | Provision pour implantation à l'étranger réalisée sous la forme d'un établissement ou d'une filiale : Non chiffré. |
-| 310203 | Amortissement dégressif, accordé sur agrément aux biens loués ou mis à disposition par une société, une copropriété ou un groupement non soumis à l'impôt sur les sociétés : 85 millions €. |
-| 320103 | Taxation réduite des plus-values à long terme provenant des cessions de titres de participation et de certaines parts de FCPR et de SCR, et des produits de concession de brevet. Taxation à 0 % sous réserve d'une quote-part de 5 % des plus-values provenant de la cession de certains titres de participation réalisée dans le cadre d'une admission aux négociations sur certains marchés d'instruments financiers : 2 300 millions €. |
-| 320109 | Crédit d'impôt à la société créée par les membres du personnel d'une entreprise soumise à l'impôt sur les sociétés, pour reprendre le capital de cette dernière afin d'en assurer la direction. Ces dispositions s'appliquent aux rachats effectués avant le 31 décembre 1991 : Non significatif. |
-| 320120 | Imposition au taux réduit de 16,5 % de la plus-value nette afférente à la réévaluation des immeubles et des titres de sociétés à prépondérance immobilière, réalisée du 1er janvier 2004 au 31 décembre 2007 : 5 millions €. |
-| 320123 | Imposition temporaire au taux de 16,5 % de certaines plus-values sur cessions d'immeubles : Non chiffré. |
-| 320126 | Amortissement exceptionnel égal à 50 % de la souscription au capital de société d'approvisionnement en électricité : Non significatif. |
-| 330103 | Régime du bénéfice mondial ou consolidé. Application sur agrément, de l'impôt sur les sociétés de l'ensemble des résultats des exploitations françaises et étrangères sous déduction des prélèvements étrangers : 750 millions €. |
-| 340105 | Exonération de l'imposition forfaitaire annuelle pour les entreprises nouvelles exonérées d'impôt sur les sociétés, certaines sociétés pour leurs trois premières années d'activité et les sociétés en liquidation judiciaire : 90 millions €. |
-| 400101 | Exonération des biens professionnels : Non chiffré. |
-| 400110 | Exonération des titres reçus en contrepartie de la souscription au capital de certaines petites et moyennes entreprises : 2 millions €. |
-| 400111 | Exonération partielle des parts ou actions de sociétés objets d'un engagement collectif de conservation : 55 millions €. |
-| 400112 | Exonération partielle des titres détenus par les salariés et mandataires sociaux : 60 millions €. |
-| 420104 | Crédit d'impôt attaché aux dividendes de source française transféré aux non-résidents : 50 millions €. |
-| 520110 | Exonération partielle, sous certaines conditions, de droits de mutation à titre gratuit lors de la transmission d'entreprises exploitées sous la forme individuelle ou détenues sous forme sociale : 20 millions €. |
-| 520117 | Exonération totale dans la limite de 30 000 euros des dons de sommes d'argent consentis entre le 1er janvier 2006 et le 31 décembre 2010 au profit d'un membre de la famille pour la création ou la reprise d'une entreprise : 5 millions €. |
-| 520202 | Exonération des droits de mutation à titre gratuit de donation d'entreprises aux salariés si la valeur des actifs est inférieure à 300 000 € : 1 million €. |
-| 520205 | Déduction de la dépréciation des titres de sociétés non cotées ou d'actifs incorporels transmis par l'effet du décès du dirigeant ou de l'entrepreneur : Non significatif. |
-| 530203 | Exonération des cessions de parts de fonds communs de placement à risques : 10 millions €. |
-| 530210 | Exonération des droits de mutation à titre onéreux sur les cessions de branche complète d'activité et réalisées entre le 16 juin 2004 et le 31 décembre 2005 pour une valeur taxable inférieure à 300 000 €. |
-<!-- /tableau -->
-
-<!-- p. 207 -->
-<!-- entete-page: P.L.F 2007 Voies et Moyens II 209 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p207-t137 pages=207 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la mesure | Mesure et évaluation pour 2007 |
-| --- | --- |
-| 570101 | Exonération, sous certaines conditions, du droit proportionnel ou progressif dû : - pour les apports purs et simples faits à une personne morale passible de l'impôt sur les sociétés par une personne non passible de cet impôt - lorsqu'une personne morale non passible de l'impôt sur les sociétés devient passible de cet impôt : Non chiffré. |
-| 570102 | Exonération du droit proportionnel ou progressif de mutation sur les apports à titre onéreux d'entreprises individuelles faits à des sociétés passibles de l'impôt sur les sociétés : Non chiffré. |
-| 570204 | Enregistrement gratis des constitutions et dissolutions - de sociétés de bains-douches et organismes de jardins familiaux - de sociétés coopératives artisanales - de sociétés mutualistes : Non chiffré. |
-| 700101 | Régime de la suspension de taxe pour les opérations effectuées sur le plateau continental : Non chiffré. |
-| 800102 | Exonération pour auto-consommation des produits pétroliers dans les raffineries : 120 millions €. |
-| 800106 | Exonération du gaz naturel utilisé comme matière première ou comme combustible pour la fabrication en usine exercée des huiles minérales visées aux tableaux B et C de l'article 265 du Code des Douanes. |
-|  | Contrôle et prévention des risques technologiques et développement industriel |
-| 050203 | Dépenses engagées à raison de travaux dans le cadre de la prévention des risques technologiques : Non chiffré. |
-| › | Écologie et développement durable |
+| ›› 080205 | Dégrèvement pour investissements nouveaux (DIN) : 1 480 millions €. |
+| ›› 100108 | Déduction des pertes en capital subies par les créateurs d'entreprises : 5 millions €. |
+| ›› 110216 | Réduction d'impôt au titre de l'ensemble des souscriptions en numéraire au capital initial ou aux augmentations de capital de sociétés : 135 millions €. |
+| ›› 110228 | Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP) : 30 millions €. |
+| ›› 110229 | Réduction d'impôt au titre des intérêts d'emprunts souscrits par une personne physique en vue de financer la reprise d'une entreprise exploitée sous forme de société soumise à l'impôt sur les sociétés : 1 million €. |
+| ›› 110232 | Crédit d'impôt sur certains revenus distribués de sociétés françaises ou étrangères : 500 millions €. |
+| ›› 120124 | Exonération totale ou partielle des sommes versées aux salariés détachés à l'étranger : 120 millions €. |
+| ›› 120131 | Exonération des suppléments de rémunération versés aux salariés et mandataires sociaux au titre de l'exercice temporaire d'une activité professionnelle en France (primes d'impatriation) et, sur option, de la fraction de leur rémunération correspondant à l'activité exercée à l'étranger : 100 millions €. |
+| ›› 120134 | Exonération de l'aide financière versée par l'employeur ou par le comité d'entreprise en faveur des salariés afin de financer des services à la personne : 2 millions €. |
+| ›› 120301 | Déduction des intérêts d'emprunt contractés par les salariés et les gérants de sociétés pour souscrire au capital d'une société nouvelle qui les emploie : 1 million €. |
+| ›› 120307 | Déduction des intérêts d'emprunt contractés par les salariés dans le cadre du rachat de leur entreprise : Non significatif. |
+| ›› 120504 | Régime fiscal des plus-values mobilières pour les profits correspondant aux cessions des titres attachés aux bons de souscriptions de parts de créateurs d'entreprises : 20 millions €. |
+| ›› 140104 | Exonération des intérêts des CODEVI : 90 millions €. |
+| ›› 140117 | Exonération des dividendes et avoirs fiscaux (avant leur suppression) capitalisés sur un plan d'épargne en actions : 250 millions €. |
+| ›› 140122 | Exonération, sous certaines conditions, des revenus des parts de fonds communs de placement à risques (FCPR) et des produits distribués des sociétés de capital risque (SCR) : 10 millions €. |
+| ›› 140201 | Abattement sur certains revenus de capitaux mobiliers : 280 millions €. |
+| ›› 140203 | Abattement de 50% puis de 40% à compter des revenus 2006 sur certains revenus distribués de sociétés françaises ou étrangères : 1 450 millions €. |
+| ›› 140304 | Taxation à 15 % (libératoire) de la distribution des plus-values de liquidation et des réserves en cas de dissolution (ou transformation) de sociétés ayant pour but l'assainissement du marché. |
+| ›› 140306 | Taxation réduite des distributions prélevées par les sociétés de capital risque sur les plus-values provenant du portefeuille : 5 millions €. |
+| ›› 150506 | Report d'imposition des plus-values de cessions de droits sociaux et de valeurs mobilières en cas de remploi dans les PME nouvelles : Coût Nul. |
+| ›› 150515 | Abattement pour durée de détention applicable aux cessions de titres ou droits par les dirigeants de PME partant à la retraite : 5 millions €. |
+| ›› 150708 | Exonération des gains de cessions de valeurs mobilières réalisés dans le cadre d'un plan d'épargne en actions : 1 000 millions €. |
+| ›› 150709 | Exonération des plus-values réalisées à l'occasion de la cession de droits sociaux à l'intérieur d'un groupe familial : Non chiffré. |
+| ›› 150710 | Exonération, sous certaines conditions, des gains nets réalisés lors des cessions à titre onéreux de titres de sociétés de capital-risque (SCR) : Non chiffré. |
+| ›› 160203 | Exonération dans la limite de 1 550 € des rémunérations perçues par l'ancien chef d'entreprise individuelle pour la formation du repreneur : 1 million €. |
+| ›› 160405 | Paiement fractionné de l'impôt correspondant aux créances acquises des contribuables qui deviennent associés d'une société : Non chiffré. |
+| ›› 180104 | Exonération de la prime de transmission versée aux adhérents des caisses d'assurance vieillesse des travailleurs non salariés des professions artisanales et des professions industrielles et commerciales : 10 millions €. |
+| ›› 180306 | Provision pour investissement : 80 millions €. |
+| ›› 190203 | Report d'imposition des plus-values constatées à l'occasion de la transmission à titre gratuit d'une entreprise soumise à l'impôt sur le revenu. Exonération définitive des plus-values en report en cas de poursuite de l'activité par le nouvel exploitant : 10 millions €. |
+| ›› 190204 | Exonération totale ou partielle des plus-values réalisées par les entreprises dont les recettes n'excèdent pas 350 000 € s'il s'agit d'entreprises d'achat-revente, de restauration et fourniture de logement, ou d'entreprises agricoles, et 126 000 € s'il s'agit d'autres entreprises ou de titulaires de bénéfices non commerciaux : 500 millions €. |
+| ›› 190205 | Report d'imposition des plus-values d'apport réalisées par une société civile professionnelle à l'occasion d'une fusion et d'opérations assimilées, et régime spécial d'imposition des plus-values constatées lors de l'apport d'une entreprise individuelle : Non chiffré. |
+| ›› 190206 | Exonération définitive des plus-values professionnelles sur cessions de titres de sociétés de personnes lorsque l'activité est poursuivie pendant au moins cinq ans à compter de la date de transmission à titre gratuit : 20 millions €. |
+| ›› 190208 | Exonération des plus-values professionnelles en cas de cession à titre onéreux d'une entreprise individuelle dans le cadre du départ à la retraite du cédant : 20 millions €. |
+| ›› 190209 | Abattement par durée de détention sur les plus-values immobilières professionnelles à long terme réalisées par les entreprises relevant de l'impôt sur le revenu : 5 millions €. |
+| ›› 200102 | Provision pour risques afférents aux opérations de crédit à moyen et long terme ainsi qu'aux crédits à moyen terme résultant de ventes ou de travaux effectués à l'étranger : Non chiffré. |
+| ›› 200301 | Etalement de l'imposition du profit résultant de l'encaissement de certaines indemnités d'assurances : Non chiffré. |
+| ›› 200303 | Report d'imposition des plus-values réalisées à l'occasion d'échanges d'actions ou de titres issus du démembrement d'actions effectués dans le cadre d'une offre publique d'échange (OPE) : Non chiffré. |
+| ›› 200305 | Exonération des plus-values résultant de la cession des actions ou parts de sociétés conventionnées, sous condition de réemploi et d'affectation à l'amortissement de nouvelles participations : Non chiffré. |
+| ›› 200306 | Option des SARL de famille pour le régime fiscal des sociétés de personnes : Non chiffré. |
+| ›› 200307 | Application du taux réduit d'imposition aux répartitions d'actifs effectuées pour certains fonds communs de placement à risques (FCPR) : Non chiffré. |
+| ›› 210101 | Amortissements dégressifs : Coût Nul. |
+| ›› 210102 | Amortissement exceptionnel des logiciels acquis par les entreprises : Non chiffré. |
+| ›› 210109 | Amortissement exceptionnel des terminaux permettant l'accès à l'internet haut débit par satellite acquis entre le 1er janvier 2004 et le 31 décembre 2006 : Coût Nul. |
+| ›› 210302 | Report de taxation des plus-values nettes à long terme et étalement des plus-values nettes à court terme réalisées à la suite de la perception d'indemnités d'assurances ou de l'expropriation d'immeubles : Non chiffré. |
+| ›› 210304 | Etalement de l'imposition des subventions d'équipement versées par l'Etat ou les collectivités publiques : Non chiffré. |
+| ›› 210307 | Exonération des dons reçus par une entreprise ayant subi un sinistre survenu à la suite d'une catastrophe naturelle ou d'un événement ayant des conséquences dommageables : Non chiffré. |
+| ›› 210312 | Crédit d'impôt pour dépenses de prospection commerciale : 30 millions €. |
+| ›› 210314 | Crédit d'impôt pour investissement dans les technologies de l'information : 5 millions €. |
+| ›› 220201 | Exonération des plus-values professionnelles réalisées entre le 16 juin 2004 et le 31 décembre 2005 à l'occasion de la cession d'une branche complète d'activité dont la valeur taxable aux droits d'enregistrement n'excède pas 300 000 €. |
+| ›› 220202 | Exonération des plus-values professionnelles réalisées à l'occasion de la transmission d'une entreprise individuelle ou d'une branche complète d'activité : 200 millions €. |
+| ›› 230202 | Crédit d'impôt pour adhésion à un groupement de prévention agréé : Non significatif. |
+| ›› 230405 | Provision pour reconstitution des gisements de substances minérales solides : Non significatif. |
+| ›› 230408 | Provision pour aides à l'installation consenties par les entreprises à leurs salariés sous forme de prêts ou de souscription au capital de l'entreprise créée : Non significatif. |
+| ›› 230409 | Provision pour investissement des sommes excédant l'obligation légale de la participation et portées à la réserve spéciale de participation : 135 millions €. |
+| ›› 230410 | Provision pour charges exceptionnelles ou pour risques afférents aux opérations d'assurance crédit des entreprises d'assurance et de réassurance : Non chiffré. |
+| ›› 230501 | Report d'imposition des plus-values réalisées à l'occasion de l'échange de titres consécutif à la fusion de SICAV et FCP : Non chiffré. |
+| ›› 230503 | Etalement sur 10 ans des plus-values à court terme réalisées à l'occasion d'opérations de reconversion : Non chiffré. |
+| ›› 230601 | Imposition des produits distribués aux actionnaires de sociétés de capital risque au taux de 16 % : 1 million €. |
+| ›› 300106 | Exonération des sociétés immobilières pour le commerce et l'industrie, des sociétés agréées pour le financement des télécommunications, des sociétés agréées pour le financement des installations ou matériels destinés à économiser l'énergie : Non chiffré. |
+| ›› 300111 | Exonération des bénéfices réalisés, au cours des 24 mois suivant leur création, par les sociétés créées pour reprendre une entreprise ou des établissements industriels en difficulté ou des branches complètes et autonomes : Non chiffré. |
+| ›› 300203 | Exonération des sociétés de capital-risque (SCR) : 10 millions €. |
+| ›› 300204 | Exonération d'impôt sur les sociétés de la valeur nette de l'avantage en nature consenti par les personnes morales qui ont pour objet de transférer gratuitement à leurs membres la jouissance d'un bien meuble ou immeuble : Non chiffré. |
+| ›› 300206 | Exonérations des produits retirés par les sociétés d'investissements immobiliers cotées et provenant de la location d'immeubles et de certaines plus-values de cession, sous conditions de distribution : Coût Nul. |
+| ›› 310101 | Provision pour implantation à l'étranger réalisée sous la forme d'un établissement ou d'une filiale : Non chiffré. |
+| ›› 310203 | Amortissement dégressif, accordé sur agrément aux biens loués ou mis à disposition par une société, une copropriété ou un groupement non soumis à l'impôt sur les sociétés : 85 millions €. |
+| ›› 320103 | Taxation réduite des plus-values à long terme provenant des cessions de titres de participation et de certaines parts de FCPR et de SCR, et des produits de concession de brevet. Taxation à 0 % sous réserve d'une quote-part de 5 % des plus-values provenant de la cession de certains titres de participation réalisée dans le cadre d'une admission aux négociations sur certains marchés d'instruments financiers : 2 300 millions €. |
+| ›› 320109 | Crédit d'impôt à la société créée par les membres du personnel d'une entreprise soumise à l'impôt sur les sociétés, pour reprendre le capital de cette dernière afin d'en assurer la direction. Ces dispositions s'appliquent aux rachats effectués avant le 31 décembre 1991 : Non significatif. |
+| ›› 320120 | Imposition au taux réduit de 16,5 % de la plus-value nette afférente à la réévaluation des immeubles et des titres de sociétés à prépondérance immobilière, réalisée du 1er janvier 2004 au 31 décembre 2007 : 5 millions €. |
+| ›› 320123 | Imposition temporaire au taux de 16,5 % de certaines plus-values sur cessions d'immeubles : Non chiffré. |
+| ›› 320126 | Amortissement exceptionnel égal à 50 % de la souscription au capital de société d'approvisionnement en électricité : Non significatif. |
+| ›› 330103 | Régime du bénéfice mondial ou consolidé. Application sur agrément, de l'impôt sur les sociétés de l'ensemble des résultats des exploitations françaises et étrangères sous déduction des prélèvements étrangers : 750 millions €. |
+| ›› 340105 | Exonération de l'imposition forfaitaire annuelle pour les entreprises nouvelles exonérées d'impôt sur les sociétés, certaines sociétés pour leurs trois premières années d'activité et les sociétés en liquidation judiciaire : 90 millions €. |
+| ›› 400101 | Exonération des biens professionnels : Non chiffré. |
+| ›› 400110 | Exonération des titres reçus en contrepartie de la souscription au capital de certaines petites et moyennes entreprises : 2 millions €. |
+| ›› 400111 | Exonération partielle des parts ou actions de sociétés objets d'un engagement collectif de conservation : 55 millions €. |
+| ›› 400112 | Exonération partielle des titres détenus par les salariés et mandataires sociaux : 60 millions €. |
+| ›› 420104 | Crédit d'impôt attaché aux dividendes de source française transféré aux non-résidents : 50 millions €. |
+| ›› 520110 | Exonération partielle, sous certaines conditions, de droits de mutation à titre gratuit lors de la transmission d'entreprises exploitées sous la forme individuelle ou détenues sous forme sociale : 20 millions €. |
+| ›› 520117 | Exonération totale dans la limite de 30 000 euros des dons de sommes d'argent consentis entre le 1er janvier 2006 et le 31 décembre 2010 au profit d'un membre de la famille pour la création ou la reprise d'une entreprise : 5 millions €. |
+| ›› 520202 | Exonération des droits de mutation à titre gratuit de donation d'entreprises aux salariés si la valeur des actifs est inférieure à 300 000 € : 1 million €. |
+| ›› 520205 | Déduction de la dépréciation des titres de sociétés non cotées ou d'actifs incorporels transmis par l'effet du décès du dirigeant ou de l'entrepreneur : Non significatif. |
+| ›› 530203 | Exonération des cessions de parts de fonds communs de placement à risques : 10 millions €. |
+| ›› 530210 | Exonération des droits de mutation à titre onéreux sur les cessions de branche complète d'activité et réalisées entre le 16 juin 2004 et le 31 décembre 2005 pour une valeur taxable inférieure à 300 000 €. |
+| ›› 570101 | Exonération, sous certaines conditions, du droit proportionnel ou progressif dû : - pour les apports purs et simples faits à une personne morale passible de l'impôt sur les sociétés par une personne non passible de cet impôt - lorsqu'une personne morale non passible de l'impôt sur les sociétés devient passible de cet impôt : Non chiffré. |
+| ›› 570102 | Exonération du droit proportionnel ou progressif de mutation sur les apports à titre onéreux d'entreprises individuelles faits à des sociétés passibles de l'impôt sur les sociétés : Non chiffré. |
+| ›› 570204 | Enregistrement gratis des constitutions et dissolutions - de sociétés de bains-douches et organismes de jardins familiaux - de sociétés coopératives artisanales - de sociétés mutualistes : Non chiffré. |
+| ›› 700101 | Régime de la suspension de taxe pour les opérations effectuées sur le plateau continental : Non chiffré. |
+| ›› 800102 | Exonération pour auto-consommation des produits pétroliers dans les raffineries : 120 millions €. |
+| ›› 800106 | Exonération du gaz naturel utilisé comme matière première ou comme combustible pour la fabrication en usine exercée des huiles minérales visées aux tableaux B et C de l'article 265 du Code des Douanes. |
+| › | Contrôle et prévention des risques technologiques et développement industriel |
+| ›› 050203 | Dépenses engagées à raison de travaux dans le cadre de la prévention des risques technologiques : Non chiffré. |
+|  | Écologie et développement durable |
 | › | Prévention des risques et lutte contre les pollutions |
-| › 110225 | Crédit d'impôt pour dépenses d'acquisition d'un véhicule fonctionnant au moyen du gaz de pétrole liquéfié (GPL) ou de gaz naturel véhicule (GNV) ou de l'énergie électrique, ou pour dépenses de transformation d'un véhicule de moins de trois ans destinées à permettre son fonctionnement au moyen du GPL : 5 millions €. |
-| › 200205 | Amortissement exceptionnel des matériels spécifiquement destinés à l'approvisionnement en GPL et GNV et à la charge des véhicules électriques : Non chiffré. |
-| › 200207 | Amortissement exceptionnel des matériels destinés à réduire le bruit : Non chiffré. |
-| › 200212 | Amortissement exceptionnel des véhicules fonctionnant exclusivement ou non au moyen de l'électricité, de gaz de pétrole liquéfié (GPL) ou de gaz naturel (GNV) ainsi que des batteries et des équipements spécifiques : Coût Nul. |
-| › 200213 | Amortissement exceptionnel des immeubles et des investissements destinés à l'épuration des eaux industrielles et à la lutte contre la pollution atmosphérique : Non chiffré. |
-| › 800108 | Exonération de TIPP ou de TICGN pendant 5 ans pour le gaz naturel , le gaz de raffinerie et le fioul lourd à basse teneur en soufre ou à haute teneur en soufre désulfuré, utilisés dans les installations de cogénération mises en service jusqu'au 31 décembre 2005. |
-| › 800402 | Remboursement de la taxe intérieure de consommation sur le gaz naturel et sur le gaz de pétrole liquéfié carburant aux exploitants de transport public et de bennes de ramassage des déchets ménagers dans la limite d'un contingent annuel : 2 millions €. |
+| ›› 110225 | Crédit d'impôt pour dépenses d'acquisition d'un véhicule fonctionnant au moyen du gaz de pétrole liquéfié (GPL) ou de gaz naturel véhicule (GNV) ou de l'énergie électrique, ou pour dépenses de transformation d'un véhicule de moins de trois ans destinées à permettre son fonctionnement au moyen du GPL : 5 millions €. |
+| ›› 200205 | Amortissement exceptionnel des matériels spécifiquement destinés à l'approvisionnement en GPL et GNV et à la charge des véhicules électriques : Non chiffré. |
+| ›› 200207 | Amortissement exceptionnel des matériels destinés à réduire le bruit : Non chiffré. |
+| ›› 200212 | Amortissement exceptionnel des véhicules fonctionnant exclusivement ou non au moyen de l'électricité, de gaz de pétrole liquéfié (GPL) ou de gaz naturel (GNV) ainsi que des batteries et des équipements spécifiques : Coût Nul. |
+| ›› 200213 | Amortissement exceptionnel des immeubles et des investissements destinés à l'épuration des eaux industrielles et à la lutte contre la pollution atmosphérique : Non chiffré. |
+| ›› 800108 | Exonération de TIPP ou de TICGN pendant 5 ans pour le gaz naturel , le gaz de raffinerie et le fioul lourd à basse teneur en soufre ou à haute teneur en soufre désulfuré, utilisés dans les installations de cogénération mises en service jusqu'au 31 décembre 2005. |
+| ›› 800402 | Remboursement de la taxe intérieure de consommation sur le gaz naturel et sur le gaz de pétrole liquéfié carburant aux exploitants de transport public et de bennes de ramassage des déchets ménagers dans la limite d'un contingent annuel : 2 millions €. |
 | › | Gestion des milieux et biodiversité |
-| › 060105 | Exonération en faveur des zones humides : Non significatif. |
-| › 060106 | Exonération en faveur des parcelles NATURA 2000 : 1 million €. |
-| › 060107 | Exonération en faveur de certains terrains situés dans le coeur d'un parc national sis dans un DOM : Non chiffré. |
-| › 130213 | Déduction pour travaux de restauration et de gros entretien effectués sur certains espaces naturels (NATURA 2000, cœurs de parc nationaux, réserves naturelles, sites classés et espaces remarquables du littoral) : Coût Nul. |
-| › 520111 | Exonération des dons et legs consentis à des associations d'utilité publique de protection de l'environnement et de la défense des animaux : Non significatif. |
-| › 520118 | Transmission à titre gratuit des propriétés non bâties incluses dans les sites NATURA 2000, des cœurs de parc nationaux, des réserves naturelles, des sites classés ou des espaces remarquables du littoral : 2 millions €. |
+| ›› 060105 | Exonération en faveur des zones humides : Non significatif. |
+| ›› 060106 | Exonération en faveur des parcelles NATURA 2000 : 1 million €. |
+| ›› 060107 | Exonération en faveur de certains terrains situés dans le coeur d'un parc national sis dans un DOM : Non chiffré. |
+| ›› 130213 | Déduction pour travaux de restauration et de gros entretien effectués sur certains espaces naturels (NATURA 2000, cœurs de parc nationaux, réserves naturelles, sites classés et espaces remarquables du littoral) : Coût Nul. |
+| ›› 520111 | Exonération des dons et legs consentis à des associations d'utilité publique de protection de l'environnement et de la défense des animaux : Non significatif. |
+| ›› 520118 | Transmission à titre gratuit des propriétés non bâties incluses dans les sites NATURA 2000, des cœurs de parc nationaux, des réserves naturelles, des sites classés ou des espaces remarquables du littoral : 2 millions €. |
 | › | Conduite et pilotage des politiques environnementales et développement durable |
-| › 050204 | Dégrèvement égal au quart des dépenses à raison des travaux d'économie d'énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM : Non chiffré. |
-| 200201 | Amortissement exceptionnel des matériels destinés à économiser l'énergie et des équipements de production d'énergies renouvelables acquis ou fabriqués avant le 1er janvier 2007 : Non chiffré. |
-<!-- /tableau -->
-
-<!-- p. 208 -->
-<!-- entete-page: P.L.F 210 2007 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p208-t140 pages=208 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la | Mesure et évaluation pour 2007 |
-| --- | --- |
-| mesure |  |
-<!-- /tableau -->
-
-210103
-
-Majoration d'un demi-point des coefficients de l'amortissement dégressif pour les matériels destinés à économiser l'énergie et les équipements de production d'énergies renouvelables acquis ou fabriqués entre le 1er janvier 2001 et le 1er janvier 2003 : Non chiffré.
-
-<!-- tableau id=p208-t226 pages=208 -->
-Application du taux réduit de la TVA à la fourniture par réseaux d'énergie d'origine renouvelable :  40 millions €. 730218
-
-|  |  |
-| --- | --- |
-| 800203 | Taux réduit de TIPP pour les butanes et propanes utilisés comme carburant sous condition d'emploi : 7 millions €. |
-| 800206 | Taux réduit de TIPP applicable aux émulsions d'eau dans du gazole utilisé sous conditions d'emploi : Non significatif. |
-<!-- /tableau -->
-
-#### Engagements financiers de l’État Épargne
-
-Déduction des cotisations versées au titre de l'épargne retraite individuelle et facultative ( PERP ) :  450 millions €. 100112
-
-Réduction d'impôt au titre de certaines primes d'assurances :  10 millions €. 110205
-
-Exonération des sommes versées au titre de la participation, de l'intéressement et de l'abondement aux plans d'épargne salariale :  900 millions €. 120108
-
-Exonération de la rente viagère lorsqu'un PEA ou un PEP se dénoue après 8 ans : 1 million €. 120128
-
-Application du régime fiscal des plus-values de cession de valeurs mobilières aux gains sur options de souscription ou d'achat d'actions levées depuis le 1er janvier 1990 :  50 millions €. 120503
-
-Imposition au taux forfaitaire de 30% de l'avantage (« gain d'acquisition ») résultant de l'attribution d'actions gratuites. 120506
-
-Exonération des intérêts des livrets A :  200 millions €. 140102
-
-Exonération partielle des intérêts des livrets bleus :  10 millions €. 140103
-
-Exonération des intérêts des livrets d'épargne populaire :  70 millions €. 140105
-
-Exonération des intérêts du livret jeune :  20 millions €. 140106
-
-Exonération des lots d'obligations et primes de remboursement attachées à des emprunts négociables émis avant le 1er janvier 1992 : Non chiffré. 140107
-
-Exonération des revenus provenant de l'épargne salariale (participation et plan d'épargne salariale) :  300 millions €. 140109
-
-Exonération des intérêts des livrets d'épargne entreprise : Non significatif. 140110
-
-Exonération ou imposition réduite des produits attachés aux bons ou contrats de capitalisation et d'assurance-vie : 2 600 millions €. 140119
-
-Exonération des produits attachés à certains contrats d'assurance investis en actions : Non chiffré. 140120
-
-Exonération du prélèvement libératoire pour les produits des emprunts contractés hors de France et pour les intérêts des obligations et des titres de créances négociables souscrits par un non-résident : Non chiffré. 140121
-
-Exonération des produits des plans d'épargne populaire :  400 millions €. 140123
-
-Abattement sur les produits imposables attachés aux bons ou contrats de capitalisation et d'assurance-vie d'une durée au moins égale à 8 ans :  25 millions €. 140202
-
-Prélèvement libératoire sur les produits de placements à revenu fixe :  500 millions €. 140302
-
-En cas d'absorption d'un fonds commun de placement (FCP) par un autre OPCVM, report de l'imposition des sommes non distribuées jusqu'à la date de distribution par l'OPCVM absorbant : Non chiffré. 140305
-
-150701
-
-Exonération des gains réalisés lors des cessions à titre onéreux de titres acquis dans le cadre des dispositifs d'épargne salariale (participation aux résultats de l'entreprise, plan d'épargne d'entreprise, actionnariat salarié régi par la loi du 27 décembre 1973) :  500 millions €.
-
-Exonération des gains réalisés lorsque le montant annuel des cessions ne dépasse pas un certain montant :  60 millions €. 150702
-
-Exonération des gains retirés d'opérations de bourse effectuées par les clubs d'investissement durant leur existence. Création d'un régime simplifié d'imposition : Non chiffré. 150704
-
-Exonération conditionnelle des gains réalisés par les fonds communs de placement dans le cadre de leur gestion : Non chiffré. 150705
-
-<!-- p. 209 -->
-<!-- entete-page: P.L.F 2007 Voies et Moyens II 211 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p209-t140 pages=209 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la | Mesure et évaluation pour 2007 |
-| --- | --- |
-| mesure |  |
-| › 150706 | Exonération des plus-values réalisées à l'occasion de la cession ou du rachat de parts de fonds communs de placement à risques sous certaines conditions : Non chiffré. |
+| ›› 050204 | Dégrèvement égal au quart des dépenses à raison des travaux d'économie d'énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM : Non chiffré. |
+| ›› 200201 | Amortissement exceptionnel des matériels destinés à économiser l'énergie et des équipements de production d'énergies renouvelables acquis ou fabriqués avant le 1er janvier 2007 : Non chiffré. |
+| ›› 210103 | Majoration d'un demi-point des coefficients de l'amortissement dégressif pour les matériels destinés à économiser l'énergie et les équipements de production d'énergies renouvelables acquis ou fabriqués entre le 1er janvier 2001 et le 1er janvier 2003 : Non chiffré. |
+| ›› 730218 | Application du taux réduit de la TVA à la fourniture par réseaux d'énergie d'origine renouvelable : 40 millions €. |
+| ›› 800203 | Taux réduit de TIPP pour les butanes et propanes utilisés comme carburant sous condition d'emploi : 7 millions €. |
+| ›› 800206 | Taux réduit de TIPP applicable aux émulsions d'eau dans du gazole utilisé sous conditions d'emploi : Non significatif. |
+|  | Engagements financiers de l’État |
+| › | Épargne |
+| ›› 100112 | Déduction des cotisations versées au titre de l'épargne retraite individuelle et facultative ( PERP ) : 450 millions €. |
+| ›› 110205 | Réduction d'impôt au titre de certaines primes d'assurances : 10 millions €. |
+| ›› 120108 | Exonération des sommes versées au titre de la participation, de l'intéressement et de l'abondement aux plans d'épargne salariale : 900 millions €. |
+| ›› 120128 | Exonération de la rente viagère lorsqu'un PEA ou un PEP se dénoue après 8 ans : 1 million €. |
+| ›› 120503 | Application du régime fiscal des plus-values de cession de valeurs mobilières aux gains sur options de souscription ou d'achat d'actions levées depuis le 1er janvier 1990 : 50 millions €. |
+| ›› 120506 | Imposition au taux forfaitaire de 30% de l'avantage (« gain d'acquisition ») résultant de l'attribution d'actions gratuites. |
+| ›› 140102 | Exonération des intérêts des livrets A : 200 millions €. |
+| ›› 140103 | Exonération partielle des intérêts des livrets bleus : 10 millions €. |
+| ›› 140105 | Exonération des intérêts des livrets d'épargne populaire : 70 millions €. |
+| ›› 140106 | Exonération des intérêts du livret jeune : 20 millions €. |
+| ›› 140107 | Exonération des lots d'obligations et primes de remboursement attachées à des emprunts négociables émis avant le 1er janvier 1992 : Non chiffré. |
+| ›› 140109 | Exonération des revenus provenant de l'épargne salariale (participation et plan d'épargne salariale) : 300 millions €. |
+| ›› 140110 | Exonération des intérêts des livrets d'épargne entreprise : Non significatif. |
+| ›› 140119 | Exonération ou imposition réduite des produits attachés aux bons ou contrats de capitalisation et d'assurance-vie : 2 600 millions €. |
+| ›› 140120 | Exonération des produits attachés à certains contrats d'assurance investis en actions : Non chiffré. |
+| ›› 140121 | Exonération du prélèvement libératoire pour les produits des emprunts contractés hors de France et pour les intérêts des obligations et des titres de créances négociables souscrits par un non-résident : Non chiffré. |
+| ›› 140123 | Exonération des produits des plans d'épargne populaire : 400 millions €. |
+| ›› 140202 | Abattement sur les produits imposables attachés aux bons ou contrats de capitalisation et d'assurance-vie d'une durée au moins égale à 8 ans : 25 millions €. |
+| ›› 140302 | Prélèvement libératoire sur les produits de placements à revenu fixe : 500 millions €. |
+| ›› 140305 | En cas d'absorption d'un fonds commun de placement (FCP) par un autre OPCVM, report de l'imposition des sommes non distribuées jusqu'à la date de distribution par l'OPCVM absorbant : Non chiffré. |
+| ›› 150701 | Exonération des gains réalisés lors des cessions à titre onéreux de titres acquis dans le cadre des dispositifs d'épargne salariale (participation aux résultats de l'entreprise, plan d'épargne d'entreprise, actionnariat salarié régi par la loi du 27 décembre 1973) : 500 millions €. |
+| ›› 150702 | Exonération des gains réalisés lorsque le montant annuel des cessions ne dépasse pas un certain montant : 60 millions €. |
+| ›› 150704 | Exonération des gains retirés d'opérations de bourse effectuées par les clubs d'investissement durant leur existence. Création d'un régime simplifié d'imposition : Non chiffré. |
+| ›› 150705 | Exonération conditionnelle des gains réalisés par les fonds communs de placement dans le cadre de leur gestion : Non chiffré. |
+| ›› 150706 | Exonération des plus-values réalisées à l'occasion de la cession ou du rachat de parts de fonds communs de placement à risques sous certaines conditions : Non chiffré. |
 | ›› 150707 | Exonération des gains de cessions de valeurs mobilières et des profits réalisés par les non-résidents sur les marchés à terme et d'options négociables, sur les bons d'option et sur les parts de fonds communs d'intervention sur les marchés à terme : Non chiffré. |
 | ›› 230103 | Déduction du bénéfice des sommes versées en application d'un plan d'épargne d'entreprise : 460 millions €. |
 | ›› 300108 | Exonération des droits d'adhésion perçus par les sociétés d'assurance mutuelles : 30 millions €. |
 | ›› 400107 | Exonération des placements financiers des personnes physiques qui n'ont pas en France de domicile fiscal : 75 millions €. |
-| › 410104 | Exonération des sommes versées au titre de la participation, de l'intéressement et de l'abondement aux plans d'épargne salariale : 10 millions €. |
-<!-- /tableau -->
-
-Exonérations diverses : Non chiffré. 590101
-
-#### Enseignement scolaire Enseignement scolaire public du second degré
-
-Exonération des indemnités de stage en entreprise versées aux élèves et étudiants :  30 millions €. 120110
-
-#### Vie de l’élève
-
-Réduction d'impôt pour frais de scolarité dans l'enseignement secondaire :  225 millions €. 110215
-
-#### Gestion et contrôle des finances publiques Gestion fiscale et financière de l'État et du secteur public local
-
-Réduction d'impôt pour frais de comptabilité et d'adhésion à un centre de gestion ou une association agréés :  30 millions €. 110211
-
-Réduction d'impôt pour télédéclaration et paiement par prélèvement ou par voie électronique :  110 millions €. 110230
-
-Déduction forfaitaire de 3 % pour la détermination du résultat de l'année d'adhésion à une association agréée :  5 millions €. 160302
-
-Franchise de taxe pour certaines importations dépourvues de caractère commercial effectuées par des personnes physiques ou morales : Non chiffré. 700103
-
-#### Justice Accès au droit et à la justice
-
-Taux de 5,5 % applicable aux prestations réalisées par les avocats et les avoués dans le cadre de l'aide juridictionnelle : 50 millions €. 730209
-
-Franchise en base pour les avocats et les avoués dont le chiffre d'affaires n'excède pas 37 400 euros :  10 millions €. 740102
-
-#### Conduite et pilotage de la politique de la justice et organismes rattachés
-
-Exonération du traitement attaché à la légion d'honneur et à la médaille militaire : Non significatif. 120104
-
-#### Médias Presse
-
-Déduction spéciale prévue en faveur des entreprises de presse : Non significatif. 230403
-
-Taux de 2,10 % applicable aux publications de presse :  210 millions €. 730305
-
-#### Anciens combattants, mémoire et liens avec la nation Mémoire, reconnaissance et réparation en faveur du monde combattant
-
-Déduction des versements effectués en vue de la retraite mutualiste du combattant :  70 millions €. 100101
-
-Demi-part supplémentaire pour les contribuables (et leurs veuves) de plus de 75 ans titulaires de la carte du combattant : 200 millions €. 110103
-
-120126
-
-Exonération de la retraite du combattant, des pensions militaires d'invalidité, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre et de l'allocation de reconnaissance servie aux anciens membres des formations supplétives de l'armée française en Algérie (harkis) et à leurs veuves :  250 millions €.
-
-Exonération de droits pour les successions des victimes d'opérations militaires ou d'actes de terrorisme : Non chiffré. 520108
-
-Réduction de droits en raison de la qualité du donataire ou de l'héritier (mutilé, etc.) : Non significatif. 520302
-
-<!-- p. 210 -->
-<!-- entete-page: P.L.F 212 2007 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p210-t137 pages=210 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la mesure | Mesure et évaluation pour 2007 |
-| --- | --- |
-| 720204 | Exonération de certains travaux portant sur des monuments aux morts et cimetières militaires effectués pour les collectivités publiques et les organismes sans but lucratif : Non chiffré. |
-| › | Outre-mer |
+| ›› 410104 | Exonération des sommes versées au titre de la participation, de l'intéressement et de l'abondement aux plans d'épargne salariale : 10 millions €. |
+| ›› 590101 | Exonérations diverses : Non chiffré. |
+|  | Enseignement scolaire |
+| › | Enseignement scolaire public du second degré |
+| ›› 120110 | Exonération des indemnités de stage en entreprise versées aux élèves et étudiants : 30 millions €. |
+| › | Vie de l’élève |
+| ›› 110215 | Réduction d'impôt pour frais de scolarité dans l'enseignement secondaire : 225 millions €. |
+|  | Gestion et contrôle des finances publiques |
+| › | Gestion fiscale et financière de l'État et du secteur public local |
+| ›› 110211 | Réduction d'impôt pour frais de comptabilité et d'adhésion à un centre de gestion ou une association agréés : 30 millions €. |
+| ›› 110230 | Réduction d'impôt pour télédéclaration et paiement par prélèvement ou par voie électronique : 110 millions €. |
+| ›› 160302 | Déduction forfaitaire de 3 % pour la détermination du résultat de l'année d'adhésion à une association agréée : 5 millions €. |
+| ›› 700103 | Franchise de taxe pour certaines importations dépourvues de caractère commercial effectuées par des personnes physiques ou morales : Non chiffré. |
+|  | Justice |
+| › | Accès au droit et à la justice |
+| ›› 730209 | Taux de 5,5 % applicable aux prestations réalisées par les avocats et les avoués dans le cadre de l'aide juridictionnelle : 50 millions €. |
+| ›› 740102 | Franchise en base pour les avocats et les avoués dont le chiffre d'affaires n'excède pas 37 400 euros : 10 millions €. |
+| › | Conduite et pilotage de la politique de la justice et organismes rattachés |
+| ›› 120104 | Exonération du traitement attaché à la légion d'honneur et à la médaille militaire : Non significatif. |
+|  | Médias |
+| › | Presse |
+| ›› 230403 | Déduction spéciale prévue en faveur des entreprises de presse : Non significatif. |
+| ›› 730305 | Taux de 2,10 % applicable aux publications de presse : 210 millions €. |
+|  | Anciens combattants, mémoire et liens avec la nation |
+| › | Mémoire, reconnaissance et réparation en faveur du monde combattant |
+| ›› 100101 | Déduction des versements effectués en vue de la retraite mutualiste du combattant : 70 millions €. |
+| ›› 110103 | Demi-part supplémentaire pour les contribuables (et leurs veuves) de plus de 75 ans titulaires de la carte du combattant : 200 millions €. |
+| ›› 120126 | Exonération de la retraite du combattant, des pensions militaires d'invalidité, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre et de l'allocation de reconnaissance servie aux anciens membres des formations supplétives de l'armée française en Algérie (harkis) et à leurs veuves : 250 millions €. |
+| ›› 520108 | Exonération de droits pour les successions des victimes d'opérations militaires ou d'actes de terrorisme : Non chiffré. |
+| ›› 520302 | Réduction de droits en raison de la qualité du donataire ou de l'héritier (mutilé, etc.) : Non significatif. |
+| ›› 720204 | Exonération de certains travaux portant sur des monuments aux morts et cimetières militaires effectués pour les collectivités publiques et les organismes sans but lucratif : Non chiffré. |
+|  | Outre-mer |
 | › | Emploi outre-mer |
-| › 180305 | Imputation sur le revenu global, sur agrément, des déficits industriels et commerciaux non professionnels provenant de la location d'un hôtel, d'une résidence de tourisme ou d'un village de vacances classé, situé dans les DOM, et ayant fait l'objet de travaux de rénovation ou de réhabilitation : 3 millions €. |
-| › 300302 | Exonération, sur agrément, des bénéfices en cas de création d'activité nouvelle dans les départements d'outre-mer : Coût Nul. |
-| › 300303 | Exonération, sur agrément, des bénéfices réinvestis dans l'entreprise pour les sociétés de recherche et d'exploitation minière dans les départements d'outre-mer : 1 million €. |
-| › 320102 | Prise en compte sur une base réduite des résultats provenant d'exploitations situées dans les départements d'outre-mer. Dispositions applicables jusqu'au 31 décembre 2017 : 80 millions €. |
-| › 410112 | Exonération des rémunérations versées dans le cadre des contrats emploi-solidarité, emploi-consolidé, emploi-jeune, des contrats d'avenir, d'accompagnement dans l'emploi et de celles versées dans le cadre des contrats d'insertion par l'activité conclu avec les personnes titulaires dans les départements d'Outre-mer du revenu minimum d'insertion : Non chiffré. |
-| › 410201 | Diminution du taux de la taxe sur les salaires dans les DOM (taux applicables : 2,95 % dans les départements de la Guadeloupe, de la Martinique et de la Réunion, 2,55 % pour la Guyane) : 5 millions €. |
-| › 710102 | Exonération de TVA de certains produits et matières premières ainsi que des produits pétroliers dans les départements de la Guadeloupe, de la Martinique et de la Réunion : 120 millions €. |
-| › 710104 | Régime particulier des départements d'outre-mer. Déductibilité de la TVA afférente à certains produits exonérés : 200 millions €. |
+| ›› 180305 | Imputation sur le revenu global, sur agrément, des déficits industriels et commerciaux non professionnels provenant de la location d'un hôtel, d'une résidence de tourisme ou d'un village de vacances classé, situé dans les DOM, et ayant fait l'objet de travaux de rénovation ou de réhabilitation : 3 millions €. |
+| ›› 300302 | Exonération, sur agrément, des bénéfices en cas de création d'activité nouvelle dans les départements d'outre-mer : Coût Nul. |
+| ›› 300303 | Exonération, sur agrément, des bénéfices réinvestis dans l'entreprise pour les sociétés de recherche et d'exploitation minière dans les départements d'outre-mer : 1 million €. |
+| ›› 320102 | Prise en compte sur une base réduite des résultats provenant d'exploitations situées dans les départements d'outre-mer. Dispositions applicables jusqu'au 31 décembre 2017 : 80 millions €. |
+| ›› 410112 | Exonération des rémunérations versées dans le cadre des contrats emploi-solidarité, emploi-consolidé, emploi-jeune, des contrats d'avenir, d'accompagnement dans l'emploi et de celles versées dans le cadre des contrats d'insertion par l'activité conclu avec les personnes titulaires dans les départements d'Outre-mer du revenu minimum d'insertion : Non chiffré. |
+| ›› 410201 | Diminution du taux de la taxe sur les salaires dans les DOM (taux applicables : 2,95 % dans les départements de la Guadeloupe, de la Martinique et de la Réunion, 2,55 % pour la Guyane) : 5 millions €. |
+| ›› 710102 | Exonération de TVA de certains produits et matières premières ainsi que des produits pétroliers dans les départements de la Guadeloupe, de la Martinique et de la Réunion : 120 millions €. |
+| ›› 710104 | Régime particulier des départements d'outre-mer. Déductibilité de la TVA afférente à certains produits exonérés : 200 millions €. |
 | › | Conditions de vie outre-mer |
-| › 050107 | Abattement en faveur des immeubles anti-sismiques DOM : Non significatif. |
-| › 100111 | Déduction des investissements productifs réalisés dans les départements, territoires et collectivités territoriales d'outre-mer. |
-| › 110210 | Réduction d'impôt au titre des investissements locatifs et de la réhabilitation de logements situés dans les D.O.M., à Saint-Pierre-et-Miquelon, à Mayotte, en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et les Terres australes et antarctiques françaises : 170 millions €. |
-| › 110224 | Réduction d'impôt sur le revenu à raison des investissements productifs réalisés dans les départements, territoires et collectivités territoriales d'outre-mer, avant le 31 décembre 2017 : 410 millions €. |
-| › 110302 | Réduction, dans la limite d'un certain montant, pour les contribuables des D.O.M. de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et Réunion, et 40 % en Guyane) : 230 millions €. |
-| › 150512 | Réduction de l'imposition forfaitaire au taux de 16% des plus-values réalisées dans les DOM-TOM par certains associés à l'occasion de la cession de droits sociaux : 2 millions €. |
-| › 320113 | Déduction des investissements productifs réalisés dans les départements, territoires et collectivités territoriales d'outre-mer et des souscriptions au capital de sociétés qui réalisent de tels investissements - dispositif applicable jusqu'au 31 décembre 2017 : 170 millions €. |
-| › 500102 | Réduction de 50% des tarifs des droits d'enregistrement et de timbre en Guyane : 2 millions €. |
-| › 710101 | Exonération de TVA des transports maritimes de personnes et de marchandises dans la limite de chacun des départements de la Guadeloupe, de la Martinique et de la Réunion : Non chiffré. |
-| › 710103 | Régime des départements de la Guadeloupe, de la Martinique et de la Réunion ; fixation des taux de TVA à : - 8,5 % pour le taux normal ; - 2,1 % pour le taux réduit : 990 millions €. |
-| 800401 | Exclusion des DOM du champ d'application de la TIPP : 130 millions €. |
-| › | Politique des territoires |
-|  | Aménagement, urbanisme et ingénierie publique |
-<!-- /tableau -->
-
-<!-- p. 211 -->
-<!-- entete-page: P.L.F 2007 Voies et Moyens II 213 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p211-t140 pages=211 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la | Mesure et évaluation pour 2007 |
-| --- | --- |
-| mesure |  |
-| › 300205 | Exonération des établissements publics et des sociétés d'économie mixte chargés de l'aménagement par une convention contractée, en application du deuxième alinéa de l'article L. 300-4 du code de l'urbanisme ainsi que des sociétés d'habitations à loyer modéré régies par l'article L. 411-2 du code de la construction et de l'habitation, pour les résultats provenant des opérations réalisées dans le cadre d'une zone d'aménagement concerté : Non chiffré. |
+| ›› 050107 | Abattement en faveur des immeubles anti-sismiques DOM : Non significatif. |
+| ›› 100111 | Déduction des investissements productifs réalisés dans les départements, territoires et collectivités territoriales d'outre-mer. |
+| ›› 110210 | Réduction d'impôt au titre des investissements locatifs et de la réhabilitation de logements situés dans les D.O.M., à Saint-Pierre-et-Miquelon, à Mayotte, en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et les Terres australes et antarctiques françaises : 170 millions €. |
+| ›› 110224 | Réduction d'impôt sur le revenu à raison des investissements productifs réalisés dans les départements, territoires et collectivités territoriales d'outre-mer, avant le 31 décembre 2017 : 410 millions €. |
+| ›› 110302 | Réduction, dans la limite d'un certain montant, pour les contribuables des D.O.M. de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et Réunion, et 40 % en Guyane) : 230 millions €. |
+| ›› 150512 | Réduction de l'imposition forfaitaire au taux de 16% des plus-values réalisées dans les DOM-TOM par certains associés à l'occasion de la cession de droits sociaux : 2 millions €. |
+| ›› 320113 | Déduction des investissements productifs réalisés dans les départements, territoires et collectivités territoriales d'outre-mer et des souscriptions au capital de sociétés qui réalisent de tels investissements - dispositif applicable jusqu'au 31 décembre 2017 : 170 millions €. |
+| ›› 500102 | Réduction de 50% des tarifs des droits d'enregistrement et de timbre en Guyane : 2 millions €. |
+| ›› 710101 | Exonération de TVA des transports maritimes de personnes et de marchandises dans la limite de chacun des départements de la Guadeloupe, de la Martinique et de la Réunion : Non chiffré. |
+| ›› 710103 | Régime des départements de la Guadeloupe, de la Martinique et de la Réunion ; fixation des taux de TVA à : - 8,5 % pour le taux normal ; - 2,1 % pour le taux réduit : 990 millions €. |
+| ›› 800401 | Exclusion des DOM du champ d'application de la TIPP : 130 millions €. |
+|  | Politique des territoires |
+| › | Aménagement, urbanisme et ingénierie publique |
+| ›› 300205 | Exonération des établissements publics et des sociétés d'économie mixte chargés de l'aménagement par une convention contractée, en application du deuxième alinéa de l'article L. 300-4 du code de l'urbanisme ainsi que des sociétés d'habitations à loyer modéré régies par l'article L. 411-2 du code de la construction et de l'habitation, pour les résultats provenant des opérations réalisées dans le cadre d'une zone d'aménagement concerté : Non chiffré. |
 | ›› 530202 | Exonération des acquisitions d'actions de sociétés d'économie mixte par les collectivités locales : 5 millions €. |
 | ›› 720102 | Exonération des opérations immobilières non destinées à la construction: - opérations de lotissement effectuées par les départements, communes et établissements publics ; - opérations de lotissement effectuées par les sociétés coopératives de construction, par les sociétés d'économie mixte de construction immobilière, par les groupements de castors ; - opérations immobilières réalisées par les SAFER : Non chiffré. |
 | › | Tourisme |
-| › 110221 | Réduction d'impôt au titre des investissements dans le secteur du tourisme : 20 millions €. |
-<!-- /tableau -->
-
-<!-- tableau id=p211-t318 pages=211 -->
-|  |  |
-| --- | --- |
-| 120112 | Exonération de la contribution patronale au financement des chèques vacances : 20 millions €. |
-| 410110 | Exonération sous condition de la contribution de l'employeur et d'organismes à caractère social, notamment du comité d'entreprise, au financement des chèques-vacances : Non significatif. |
-| 730205 | Taux de 5,5 % sur l'hôtellerie : 1 600 millions €. |
-| 730206 | Taux de 5,5 % sur l'hébergement en campings classés : 30 millions €. |
-| 940101 | Exonération en faveur de certaines catégories de navires de plaisance : 1 million €. |
-|  | Aménagement du territoire |
-<!-- /tableau -->
-
-<!-- tableau id=p211-t422 pages=211 -->
-|  |  |
-| --- | --- |
-| 050106 | Abattement en faveur des immeubles en ZUS : 101 millions €. |
-| 060104 | Exonération totale en faveur des terres agricoles situées en Corse : 2 millions €. |
-| 080102 | Exonération en faveur de certaines opérations réalisées dans les ZRR : 13 millions €. |
-| 080103 | Exonération en faveur des établissements existants ou créés dans les ZRU : 11 millions €. |
-<!-- /tableau -->
-
-<!-- tableau id=p211-t505 pages=211 -->
-Exonération en faveur des établissements dans la Zone Franche Corse : 1 million €. 080105
-
-|  |  |
-| --- | --- |
-| 080106 | Exonération en faveur des investissements PME en Corse : 2 millions €. |
-| 080107 | Réduction de 25% des bases imposées en Corse au profit des communes et des EPCI. Suppression des parts départementales et régionales : 65 millions €. |
-| 080206 | Crédit d'impôt "anti-délocalisation" pour les entreprises implantées dans des zones d'emploi en grande difficulté : 200 millions €. |
-| 120121 | Exonération des primes et indemnités versées par l'Etat aux agents publics et aux salariés dans le cadre de la délocalisation : Non significatif. |
-| 200206 | Amortissement exceptionnel des immeubles à usage industriel ou commercial construits dans les zones de revitalisation rurale ou de redynamisation urbaine : 1 million €. |
-| 200304 | Exonération plafonnée à 61 000 euros de bénéfice pour les entreprises qui exercent des activités en Corse : 1 million €. |
-| 210305 | Crédit d'impôt pour investissement en Corse : 45 millions €. |
-| 230303 | Majoration de la base de calcul des amortissements des immobilisations acquises au moyen de primes de développement régional, de développement artisanal ou d'aménagement du territoire : 5 millions €. |
-| 230602 | Exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent entre le 1er janvier 1995 et le 31 décembre 2009 dans les zones prioritaires d'aménagement du territoire : 50 millions €. |
-| 300105 | Exonération des sociétés de développement régional : 10 millions €. |
-| 310205 | Amortissement exceptionnel égal à 25 % du montant des sommes versées pour la souscription au capital des sociétés d'investissement régional : Coût Nul. |
-| 320111 | Crédit d'impôt pour l'investissement en faveur des sociétés créées dans certaines zones : Non significatif. |
-| 520112 | Exonération temporaire des mutations par décès portant sur des immeubles et des droits immobiliers situés en Corse : 2 millions €. |
-<!-- /tableau -->
-
-<!-- p. 212 -->
-<!-- entete-page: P.L.F 214 2007 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p212-t137 pages=212 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la mesure | Mesure et évaluation pour 2007 |
-| --- | --- |
-| 530204 | Réduction du droit de mutation pour les acquisitions de fonds de commerce en faveur de l'aménagement du territoire : 1 million €. |
-| 530206 | Exonération du droit budgétaire de 4 % de mutation pour les acquisitions de fonds de commerce dans certaines zones prioritaires d'aménagement du territoire : 10 millions €. |
-| 540101 | Exonération des procurations et attestations notariées établies en vue du règlement d'une indivision successorale de biens immobiliers situés en Corse : Non significatif. |
-| 550101 | Exonération du droit de 1 % des actes de partage de succession et des licitations de biens héréditaires à hauteur de la valeur des immeubles situés en Corse : Non significatif. |
-| 720201 | Exonération de la partie du trajet effectué à l'intérieur de l'espace maritime national pour les transports aériens ou maritimes de personnes et de marchandises en provenance ou à destination de la Corse : 5 millions €. |
-| 720202 | Exonération de la fourniture d'eau dans les communes ou groupements de communes de moins de 3000 habitants, avec faculté de renoncer à l'exonération : 10 millions €. |
-| 730306 | Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse : 155 millions €. |
-| 800104 | Exonération de TIPP pour les carburants utilisés par certains commerçants sédentaires qui effectuent des ventes ambulantes, dans la limite de 1500 litres par an : 5 millions €. |
-| 800302 | Détaxe applicable aux supercarburants et essences consommés en Corse : 1 million €. |
-| 940103 | Réduction du taux du droit de francisation et de navigation ainsi que du droit de passeport applicables aux navires attachés en Corse : 1 million €. |
-| › | Recherche et enseignement supérieur |
+| ›› 110221 | Réduction d'impôt au titre des investissements dans le secteur du tourisme : 20 millions €. |
+| ›› 120112 | Exonération de la contribution patronale au financement des chèques vacances : 20 millions €. |
+| ›› 410110 | Exonération sous condition de la contribution de l'employeur et d'organismes à caractère social, notamment du comité d'entreprise, au financement des chèques-vacances : Non significatif. |
+| ›› 730205 | Taux de 5,5 % sur l'hôtellerie : 1 600 millions €. |
+| ›› 730206 | Taux de 5,5 % sur l'hébergement en campings classés : 30 millions €. |
+| ›› 940101 | Exonération en faveur de certaines catégories de navires de plaisance : 1 million €. |
+| › | Aménagement du territoire |
+| ›› 050106 | Abattement en faveur des immeubles en ZUS : 101 millions €. |
+| ›› 060104 | Exonération totale en faveur des terres agricoles situées en Corse : 2 millions €. |
+| ›› 080102 | Exonération en faveur de certaines opérations réalisées dans les ZRR : 13 millions €. |
+| ›› 080103 | Exonération en faveur des établissements existants ou créés dans les ZRU : 11 millions €. |
+| ›› 080105 | Exonération en faveur des établissements dans la Zone Franche Corse : 1 million €. |
+| ›› 080106 | Exonération en faveur des investissements PME en Corse : 2 millions €. |
+| ›› 080107 | Réduction de 25% des bases imposées en Corse au profit des communes et des EPCI. Suppression des parts départementales et régionales : 65 millions €. |
+| ›› 080206 | Crédit d'impôt "anti-délocalisation" pour les entreprises implantées dans des zones d'emploi en grande difficulté : 200 millions €. |
+| ›› 120121 | Exonération des primes et indemnités versées par l'Etat aux agents publics et aux salariés dans le cadre de la délocalisation : Non significatif. |
+| ›› 200206 | Amortissement exceptionnel des immeubles à usage industriel ou commercial construits dans les zones de revitalisation rurale ou de redynamisation urbaine : 1 million €. |
+| ›› 200304 | Exonération plafonnée à 61 000 euros de bénéfice pour les entreprises qui exercent des activités en Corse : 1 million €. |
+| ›› 210305 | Crédit d'impôt pour investissement en Corse : 45 millions €. |
+| ›› 230303 | Majoration de la base de calcul des amortissements des immobilisations acquises au moyen de primes de développement régional, de développement artisanal ou d'aménagement du territoire : 5 millions €. |
+| ›› 230602 | Exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent entre le 1er janvier 1995 et le 31 décembre 2009 dans les zones prioritaires d'aménagement du territoire : 50 millions €. |
+| ›› 300105 | Exonération des sociétés de développement régional : 10 millions €. |
+| ›› 310205 | Amortissement exceptionnel égal à 25 % du montant des sommes versées pour la souscription au capital des sociétés d'investissement régional : Coût Nul. |
+| ›› 320111 | Crédit d'impôt pour l'investissement en faveur des sociétés créées dans certaines zones : Non significatif. |
+| ›› 520112 | Exonération temporaire des mutations par décès portant sur des immeubles et des droits immobiliers situés en Corse : 2 millions €. |
+| ›› 530204 | Réduction du droit de mutation pour les acquisitions de fonds de commerce en faveur de l'aménagement du territoire : 1 million €. |
+| ›› 530206 | Exonération du droit budgétaire de 4 % de mutation pour les acquisitions de fonds de commerce dans certaines zones prioritaires d'aménagement du territoire : 10 millions €. |
+| ›› 540101 | Exonération des procurations et attestations notariées établies en vue du règlement d'une indivision successorale de biens immobiliers situés en Corse : Non significatif. |
+| ›› 550101 | Exonération du droit de 1 % des actes de partage de succession et des licitations de biens héréditaires à hauteur de la valeur des immeubles situés en Corse : Non significatif. |
+| ›› 720201 | Exonération de la partie du trajet effectué à l'intérieur de l'espace maritime national pour les transports aériens ou maritimes de personnes et de marchandises en provenance ou à destination de la Corse : 5 millions €. |
+| ›› 720202 | Exonération de la fourniture d'eau dans les communes ou groupements de communes de moins de 3000 habitants, avec faculté de renoncer à l'exonération : 10 millions €. |
+| ›› 730306 | Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse : 155 millions €. |
+| ›› 800104 | Exonération de TIPP pour les carburants utilisés par certains commerçants sédentaires qui effectuent des ventes ambulantes, dans la limite de 1500 litres par an : 5 millions €. |
+| ›› 800302 | Détaxe applicable aux supercarburants et essences consommés en Corse : 1 million €. |
+| ›› 940103 | Réduction du taux du droit de francisation et de navigation ainsi que du droit de passeport applicables aux navires attachés en Corse : 1 million €. |
+|  | Recherche et enseignement supérieur |
 | › | Vie étudiante |
-| › 110238 | Crédit d'impôt à raison des intérêts des prêts souscrits entre le 1er septembre 2005 et le 31 décembre 2008 en vue du financement de leurs études par les personnes âgées de vingt-cinq ans au plus : 5 millions €. |
-| › 110242 | Réduction d'impôt pour frais de scolarité dans l'enseignement supérieur : 165 millions €. |
-| › 120132 | Exonération des salaires perçus par les jeunes exerçant une activité pendant leurs congés scolaires ou universitaires : 30 millions €. |
+| ›› 110238 | Crédit d'impôt à raison des intérêts des prêts souscrits entre le 1er septembre 2005 et le 31 décembre 2008 en vue du financement de leurs études par les personnes âgées de vingt-cinq ans au plus : 5 millions €. |
+| ›› 110242 | Réduction d'impôt pour frais de scolarité dans l'enseignement supérieur : 165 millions €. |
+| ›› 120132 | Exonération des salaires perçus par les jeunes exerçant une activité pendant leurs congés scolaires ou universitaires : 30 millions €. |
 | › | Orientation et pilotage de la recherche |
-| › 080204 | Dégrèvement afférent aux immobilisations affectées à la recherche : 11 millions €. |
-| › 200302 | Crédit d'impôt en faveur de la recherche : 900 millions €. |
-| › 300208 | Exonération des établissements publics de recherche, des établissements publics d'enseignement supérieur, des personnes morales créées pour la gestion d'un pôle de recherche et d'enseignement supérieur et des fondations d'utilité publique du secteur de la recherche pour leurs revenus tirés d'activités relevant d'une mission de service public : 5 millions €. |
+| ›› 080204 | Dégrèvement afférent aux immobilisations affectées à la recherche : 11 millions €. |
+| ›› 200302 | Crédit d'impôt en faveur de la recherche : 900 millions €. |
+| ›› 300208 | Exonération des établissements publics de recherche, des établissements publics d'enseignement supérieur, des personnes morales créées pour la gestion d'un pôle de recherche et d'enseignement supérieur et des fondations d'utilité publique du secteur de la recherche pour leurs revenus tirés d'activités relevant d'une mission de service public : 5 millions €. |
 | › | Recherche dans le domaine de l'énergie |
-| › 230404 | Provision pour reconstitution des gisements d'hydrocarbures : Non chiffré. |
+| ›› 230404 | Provision pour reconstitution des gisements d'hydrocarbures : Non chiffré. |
 | › | Recherche industrielle |
-| › 110218 | Réduction d'impôt au titre de la souscription de parts de fonds communs de placement dans l'innovation : 100 millions €. |
-| › 140124 | Exonération des dividendes perçus par l'associé unique d'une société unipersonnelle d'investissement à risque (SUIR) : Non significatif. |
-| › 160102 | Abattement de 30 % sur les produits de cession de licences autres que ceux taxés au taux forfaitaire de 16 % : Non chiffré. |
-| › 160103 | Imputation sur le revenu global du déficit provenant des frais de prise de brevet et de maintenance : Non chiffré. |
-| › 160104 | Report d'imposition de la plus-value réalisée lors de l'apport, par un inventeur personne physique, d'un brevet, d'une invention brevetable ou d'un procédé de fabrication industriel à une société chargée de l'exploiter : Non chiffré. |
-| › 190207 | Taxation réduite des plus-values professionnelles à long terme et de certains produits de la propriété industrielle : 500 millions €. |
-| 200308 | Exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de recherche et de développement et implantées dans une zone de recherche et de développement : 50 millions €. |
-<!-- /tableau -->
-
-<!-- p. 213 -->
-<!-- entete-page: P.L.F 2007 Voies et Moyens II 215 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p213-t137 pages=213 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la mesure | Mesure et évaluation pour 2007 |
-| --- | --- |
-| 210108 | Amortissement dégressif majoré pour les investissements de recherche scientifique et technique acquis ou fabriqués à compter du 1er janvier 2004 : 5 millions €. |
-| 230504 | Exonération des plus-values de cession : - d'actions ou de parts de sociétés agréées pour la recherche scientifique ou technique ; - de titres de sociétés financières d'innovation conventionnées : Non chiffré. |
-| 230603 | Etalement de l'imposition de certaines subventions afférentes à des dépenses de recherche immobilisées : Non chiffré. |
-| 230604 | Exonération totale ou partielle des bénéfices réalisés par les jeunes entreprises innovantes existantes au 1er janvier 2004 ou créées entre le 1er janvier 2004 et le 31 décembre 2013 : 30 millions €. |
-| 300207 | Exonération des sociétés unipersonnelles d'investissement à risque (SUIR) : Non significatif. |
-| 320124 | Réduction d'impôt au titre des versements faits au profit d'établissements, d'organismes sans but lucratif de recherche et de petites et moyennes entreprises innovantes. |
-|  | Enseignement supérieur et recherche agricoles |
-| 300201 | Exonération des revenus patrimoniaux des établissements publics scientifiques d'enseignement et d'assistance pour leurs revenus fonciers agricoles et mobiliers : Non chiffré. |
-| › | Santé |
+| ›› 110218 | Réduction d'impôt au titre de la souscription de parts de fonds communs de placement dans l'innovation : 100 millions €. |
+| ›› 140124 | Exonération des dividendes perçus par l'associé unique d'une société unipersonnelle d'investissement à risque (SUIR) : Non significatif. |
+| ›› 160102 | Abattement de 30 % sur les produits de cession de licences autres que ceux taxés au taux forfaitaire de 16 % : Non chiffré. |
+| ›› 160103 | Imputation sur le revenu global du déficit provenant des frais de prise de brevet et de maintenance : Non chiffré. |
+| ›› 160104 | Report d'imposition de la plus-value réalisée lors de l'apport, par un inventeur personne physique, d'un brevet, d'une invention brevetable ou d'un procédé de fabrication industriel à une société chargée de l'exploiter : Non chiffré. |
+| ›› 190207 | Taxation réduite des plus-values professionnelles à long terme et de certains produits de la propriété industrielle : 500 millions €. |
+| ›› 200308 | Exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de recherche et de développement et implantées dans une zone de recherche et de développement : 50 millions €. |
+| ›› 210108 | Amortissement dégressif majoré pour les investissements de recherche scientifique et technique acquis ou fabriqués à compter du 1er janvier 2004 : 5 millions €. |
+| ›› 230504 | Exonération des plus-values de cession : - d'actions ou de parts de sociétés agréées pour la recherche scientifique ou technique ; - de titres de sociétés financières d'innovation conventionnées : Non chiffré. |
+| ›› 230603 | Etalement de l'imposition de certaines subventions afférentes à des dépenses de recherche immobilisées : Non chiffré. |
+| ›› 230604 | Exonération totale ou partielle des bénéfices réalisés par les jeunes entreprises innovantes existantes au 1er janvier 2004 ou créées entre le 1er janvier 2004 et le 31 décembre 2013 : 30 millions €. |
+| ›› 300207 | Exonération des sociétés unipersonnelles d'investissement à risque (SUIR) : Non significatif. |
+| ›› 320124 | Réduction d'impôt au titre des versements faits au profit d'établissements, d'organismes sans but lucratif de recherche et de petites et moyennes entreprises innovantes. |
+| › | Enseignement supérieur et recherche agricoles |
+| ›› 300201 | Exonération des revenus patrimoniaux des établissements publics scientifiques d'enseignement et d'assistance pour leurs revenus fonciers agricoles et mobiliers : Non chiffré. |
+|  | Santé |
 | › | Santé publique et prévention |
-| › 120117 | Exonération des indemnités et prestations servies aux victimes d'accidents du travail et de maladies professionnelles : 500 millions €. |
-| › 120204 | Exonération des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses" : 180 millions €. |
-| › 230102 | Déduction des dépenses d'aménagement en cas de reconversion des débits de boissons : Coût Nul. |
-| › 230506 | Exonération des plus-values réalisées à l'occasion de la reconversion des débits de boissons : 1 million €. |
-| › 520106 | Exonération des indemnités versées ou dues aux transfusés, aux hémophiles, ainsi qu'aux personnes contaminées dans l'exercice de leur activité professionnelle par le virus d'immunodéficience humaine et aux personnes atteintes par la maladie de Creutzfeldt-Jakob ainsi qu'aux victimes de l'amiante : Non chiffré. |
-| › 530205 | Réduction de taux pour les mutations à titre onéreux de débits de boissons de 3e ou 4e catégorie qui se transforment en 1re ou 2e catégorie (taux de 2 %) : Non significatif. |
-| › 920101 | Exonération de taxe sur les messages passés pour le compte d'oeuvres d'utilité publique à l'occasion de grandes campagnes nationales : Non chiffré. |
+| ›› 120117 | Exonération des indemnités et prestations servies aux victimes d'accidents du travail et de maladies professionnelles : 500 millions €. |
+| ›› 120204 | Exonération des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses" : 180 millions €. |
+| ›› 230102 | Déduction des dépenses d'aménagement en cas de reconversion des débits de boissons : Coût Nul. |
+| ›› 230506 | Exonération des plus-values réalisées à l'occasion de la reconversion des débits de boissons : 1 million €. |
+| ›› 520106 | Exonération des indemnités versées ou dues aux transfusés, aux hémophiles, ainsi qu'aux personnes contaminées dans l'exercice de leur activité professionnelle par le virus d'immunodéficience humaine et aux personnes atteintes par la maladie de Creutzfeldt-Jakob ainsi qu'aux victimes de l'amiante : Non chiffré. |
+| ›› 530205 | Réduction de taux pour les mutations à titre onéreux de débits de boissons de 3e ou 4e catégorie qui se transforment en 1re ou 2e catégorie (taux de 2 %) : Non significatif. |
+| ›› 920101 | Exonération de taxe sur les messages passés pour le compte d'oeuvres d'utilité publique à l'occasion de grandes campagnes nationales : Non chiffré. |
 | › | Offre de soins et qualité du système de soins |
-| › 080202 | Dégrèvement en faveur des entreprises de transport sanitaire : 2 millions €. |
-| › 160204 | Exonération d'impôt sur le revenu, à hauteur de 60 jours par an, de la rémunération perçue au titre de la permanence des soins par les médecins ou leurs remplaçants installés dans certaines zones rurales ou urbaines : 2 millions €. |
-| › 160301 | Déduction forfaitaire au titre du groupe III, pour les médecins conventionnés : 20 millions €. |
-| › 730208 | Taux de 5,5 % pour les prestations de soins dispensées par les établissements thermaux autorisés : 50 millions €. |
-| 730303 | Taux de 2,10 % applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins : 1 130 millions €. |
-| › | Sécurité civile |
+| ›› 080202 | Dégrèvement en faveur des entreprises de transport sanitaire : 2 millions €. |
+| ›› 160204 | Exonération d'impôt sur le revenu, à hauteur de 60 jours par an, de la rémunération perçue au titre de la permanence des soins par les médecins ou leurs remplaçants installés dans certaines zones rurales ou urbaines : 2 millions €. |
+| ›› 160301 | Déduction forfaitaire au titre du groupe III, pour les médecins conventionnés : 20 millions €. |
+| ›› 730208 | Taux de 5,5 % pour les prestations de soins dispensées par les établissements thermaux autorisés : 50 millions €. |
+| ›› 730303 | Taux de 2,10 % applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins : 1 130 millions €. |
+|  | Sécurité civile |
 | › | Intervention des services opérationnels |
-| › 520116 | Exonération des successions des sapeurs-pompiers décédés en opération de secours : Non significatif. |
+| ›› 520116 | Exonération des successions des sapeurs-pompiers décédés en opération de secours : Non significatif. |
 | › | Coordination des moyens de secours |
-| 120123 | Exonération des vacations horaires et des avantages retraite servis aux sapeurs-pompiers volontaires : 25 millions €. |
-| › | Sécurité sanitaire |
+| ›› 120123 | Exonération des vacations horaires et des avantages retraite servis aux sapeurs-pompiers volontaires : 25 millions €. |
+|  | Sécurité sanitaire |
 | › | Sécurité et qualité sanitaires de l’alimentation |
-| 180307 | Provision pour dépenses de mise en conformité en matière de sécurité alimentaire : 20 millions €. |
-<!-- /tableau -->
-
-#### Solidarité et intégration
-
-<!-- p. 214 -->
-<!-- entete-page: P.L.F 216 2007 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p214-t137 pages=214 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la mesure | Mesure et évaluation pour 2007 |
-| --- | --- |
-|  | Politiques en faveur de l'inclusion sociale |
-| 070202 | Dégrèvement d'office en faveur des bénéficiaires du RMI : 345 millions €. |
-| 120203 | Exonération des allocations, indemnités et prestations d'assistance et d'assurance : 15 millions €. |
-|  | Actions en faveur des familles vulnérables |
-| 100202 | Abattement en faveur des contribuables ayant des enfants mariés à charge du fait de leur rattachement au foyer fiscal : 5 millions €. |
-| 110102 | Demi-part supplémentaire pour les contribuables vivant effectivement seuls ayant eu un ou plusieurs enfants à charge (avantage plafonné) : 1 560 millions €. |
-| 110107 | Maintien du quotient conjugal pour les contribuables veufs ayant des enfants à charge : 60 millions €. |
-| 110110 | Demi-part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée des enfants à charge, accordée aux parents isolés : 370 millions €. |
-| 110203 | Réduction d'impôt jusqu’au 31 décembre 2004, puis crédit d’impôt à compter du 1er janvier 2005 pour frais de garde des enfants âgés de moins de 6 ans : 660 millions €. |
-| 110223 | Réduction d'impôt au titre de la prestation compensatoire versée sous forme d'argent ou d'attributions de biens ou de droits ou sous forme de capital se substituant à des rentes : 25 millions €. |
-| 120114 | Exonération des majorations de retraite ou de pension des personnes ayant eu ou élevé au moins trois enfants : 550 millions €. |
-| 120202 | Exonération des prestations familiales, de l'allocation aux adultes handicapés ou des pensions d'orphelin, de l'aide à la famille pour l'emploi d'une assistante maternelle agréée, de l'allocation de garde d'enfant à domicile, et, depuis le 1er janvier 2004, la prestation d'accueil du jeune enfant : 1 800 millions €. |
-| 120501 | Régime spécial d'imposition des assistants maternels et des assistants familiaux régis par les articles L. 421-1 et suivants du code de l'action sociale et des familles et par les articles L. 773-1 et suivants du code du travail : 140 millions €. |
-| 210308 | Crédit d'impôt famille : 35 millions €. |
-| 400201 | Réduction de droits en raison du nombre d'enfants du déclarant : 20 millions €. |
-|  | Handicap et dépendance |
-| 050101 | Exonération en faveur des personnes âgées ou de condition modeste : 275 millions €. |
-| 050201 | Dégrèvement d'office en faveur des personnes de condition modeste 65-75 ans : 65 millions €. |
-| 050202 | Dépenses pour faciliter l'accessibilité pour personnes handicapées : Non chiffré. |
-| 070101 | Exonération en faveur des personnes âgées, handicapées ou de condition modeste : 1 235 millions €. |
-| 100105 | Déduction des avantages en nature consentis en l'absence d'obligation alimentaire à des personnes âgées de plus de 75 ans, de condition modeste, qui vivent sous le toit du contribuable : 1 million €. |
-| 100201 | Abattement en faveur des personnes âgées ou invalides de condition modeste : 250 millions €. |
-| 110104 | Demi-part supplémentaire pour les contribuables invalides : 350 millions €. |
-| 110109 | Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge titulaire de la carte d'invalidité ou part supplémentaire par personne rattachée au foyer fiscal titulaire de la carte d'invalidité : 90 millions €. |
-| 110213 | Réduction d'impôt au titre des frais de dépendance des personnes hébergées en établissement spécialisé, et des frais d'hébergement des personnes hébergées au 31 décembre 2002 dans une unité de soins de longue durée non conventionnée : 55 millions €. |
-| 120205 | Exonération de l'allocation personnalisée d'autonomie (APA) : 220 millions €. |
-| 120206 | Exonération de la prestation de compensation servie aux personnes handicapées en application de l'article L. 245-1 du code de l'action sociale et des familles : 10 millions €. |
-| 120401 | Abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites : 2 360 millions €. |
-| 120505 | Imposition selon un quotient spécifique des sommes versées au titre de la reconstitution de carrière de certains fonctionnaires ayant servi en Afrique du Nord et des sommes versées aux anciens sociétaires du régime de retraite complémentaire institué par la mutuelle retraite de la fonction publique (CREF/Force Plus) : 2 millions €. |
-<!-- /tableau -->
-
-<!-- p. 215 -->
-<!-- entete-page: P.L.F 2007 Voies et Moyens II 217 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p215-t137 pages=215 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la mesure | Mesure et évaluation pour 2007 |
-| --- | --- |
-| 150117 | Exonération des plus-values de cession réalisées par les titulaires de pensions de vieillesse ou de la carte d'invalidité dont les revenus n'excèdent pas certaines limites : 15 millions €. |
-| 180101 | Exonération de l'aide spéciale compensatrice (ou pécule de départ), allouée aux commerçants et artisans âgés, de condition modeste, au moment de la cessation de leur activité : Non chiffré. |
-| 520201 | Abattement effectué sur l'actif taxable revenant à tout héritier, légataire ou donataire handicapé physique ou mental : 25 millions €. |
-| 720104 | Exonération des ventes portant sur les articles fabriqués par des groupements d'aveugles ou de travailleurs handicapés : Non chiffré. |
-| 730203 | Taux de 5,5 % pour les ventes portant sur certains appareillages, ascenseurs et équipements spéciaux pour les handicapés : 320 millions €. |
-|  | Protection maladie |
-| 120133 | Exonération des indemnités versées aux victimes de l'amiante : 10 millions €. |
-| 190101 | Déduction du revenu imposable des cotisations de retraite ou de prévoyance complémentaire versées à titre facultatif par les non-salariés et leurs conjoints collaborateurs : 500 millions €. |
-| 560103 | Exonérations prévues en faveur de certains organismes et de certains contrats : Non chiffré. |
-| 560104 | Exonération en faveur de certains contrats d'assurance maladie complémentaire : 1 500 millions €. |
-| › | Sport, jeunesse et vie associative |
+| ›› 180307 | Provision pour dépenses de mise en conformité en matière de sécurité alimentaire : 20 millions €. |
+|  | Solidarité et intégration |
+| › | Politiques en faveur de l'inclusion sociale |
+| ›› 070202 | Dégrèvement d'office en faveur des bénéficiaires du RMI : 345 millions €. |
+| ›› 120203 | Exonération des allocations, indemnités et prestations d'assistance et d'assurance : 15 millions €. |
+| › | Actions en faveur des familles vulnérables |
+| ›› 100202 | Abattement en faveur des contribuables ayant des enfants mariés à charge du fait de leur rattachement au foyer fiscal : 5 millions €. |
+| ›› 110102 | Demi-part supplémentaire pour les contribuables vivant effectivement seuls ayant eu un ou plusieurs enfants à charge (avantage plafonné) : 1 560 millions €. |
+| ›› 110107 | Maintien du quotient conjugal pour les contribuables veufs ayant des enfants à charge : 60 millions €. |
+| ›› 110110 | Demi-part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée des enfants à charge, accordée aux parents isolés : 370 millions €. |
+| ›› 110203 | Réduction d'impôt jusqu’au 31 décembre 2004, puis crédit d’impôt à compter du 1er janvier 2005 pour frais de garde des enfants âgés de moins de 6 ans : 660 millions €. |
+| ›› 110223 | Réduction d'impôt au titre de la prestation compensatoire versée sous forme d'argent ou d'attributions de biens ou de droits ou sous forme de capital se substituant à des rentes : 25 millions €. |
+| ›› 120114 | Exonération des majorations de retraite ou de pension des personnes ayant eu ou élevé au moins trois enfants : 550 millions €. |
+| ›› 120202 | Exonération des prestations familiales, de l'allocation aux adultes handicapés ou des pensions d'orphelin, de l'aide à la famille pour l'emploi d'une assistante maternelle agréée, de l'allocation de garde d'enfant à domicile, et, depuis le 1er janvier 2004, la prestation d'accueil du jeune enfant : 1 800 millions €. |
+| ›› 120501 | Régime spécial d'imposition des assistants maternels et des assistants familiaux régis par les articles L. 421-1 et suivants du code de l'action sociale et des familles et par les articles L. 773-1 et suivants du code du travail : 140 millions €. |
+| ›› 210308 | Crédit d'impôt famille : 35 millions €. |
+| ›› 400201 | Réduction de droits en raison du nombre d'enfants du déclarant : 20 millions €. |
+| › | Handicap et dépendance |
+| ›› 050101 | Exonération en faveur des personnes âgées ou de condition modeste : 275 millions €. |
+| ›› 050201 | Dégrèvement d'office en faveur des personnes de condition modeste 65-75 ans : 65 millions €. |
+| ›› 050202 | Dépenses pour faciliter l'accessibilité pour personnes handicapées : Non chiffré. |
+| ›› 070101 | Exonération en faveur des personnes âgées, handicapées ou de condition modeste : 1 235 millions €. |
+| ›› 100105 | Déduction des avantages en nature consentis en l'absence d'obligation alimentaire à des personnes âgées de plus de 75 ans, de condition modeste, qui vivent sous le toit du contribuable : 1 million €. |
+| ›› 100201 | Abattement en faveur des personnes âgées ou invalides de condition modeste : 250 millions €. |
+| ›› 110104 | Demi-part supplémentaire pour les contribuables invalides : 350 millions €. |
+| ›› 110109 | Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge titulaire de la carte d'invalidité ou part supplémentaire par personne rattachée au foyer fiscal titulaire de la carte d'invalidité : 90 millions €. |
+| ›› 110213 | Réduction d'impôt au titre des frais de dépendance des personnes hébergées en établissement spécialisé, et des frais d'hébergement des personnes hébergées au 31 décembre 2002 dans une unité de soins de longue durée non conventionnée : 55 millions €. |
+| ›› 120205 | Exonération de l'allocation personnalisée d'autonomie (APA) : 220 millions €. |
+| ›› 120206 | Exonération de la prestation de compensation servie aux personnes handicapées en application de l'article L. 245-1 du code de l'action sociale et des familles : 10 millions €. |
+| ›› 120401 | Abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites : 2 360 millions €. |
+| ›› 120505 | Imposition selon un quotient spécifique des sommes versées au titre de la reconstitution de carrière de certains fonctionnaires ayant servi en Afrique du Nord et des sommes versées aux anciens sociétaires du régime de retraite complémentaire institué par la mutuelle retraite de la fonction publique (CREF/Force Plus) : 2 millions €. |
+| ›› 150117 | Exonération des plus-values de cession réalisées par les titulaires de pensions de vieillesse ou de la carte d'invalidité dont les revenus n'excèdent pas certaines limites : 15 millions €. |
+| ›› 180101 | Exonération de l'aide spéciale compensatrice (ou pécule de départ), allouée aux commerçants et artisans âgés, de condition modeste, au moment de la cessation de leur activité : Non chiffré. |
+| ›› 520201 | Abattement effectué sur l'actif taxable revenant à tout héritier, légataire ou donataire handicapé physique ou mental : 25 millions €. |
+| ›› 720104 | Exonération des ventes portant sur les articles fabriqués par des groupements d'aveugles ou de travailleurs handicapés : Non chiffré. |
+| ›› 730203 | Taux de 5,5 % pour les ventes portant sur certains appareillages, ascenseurs et équipements spéciaux pour les handicapés : 320 millions €. |
+| › | Protection maladie |
+| ›› 120133 | Exonération des indemnités versées aux victimes de l'amiante : 10 millions €. |
+| ›› 190101 | Déduction du revenu imposable des cotisations de retraite ou de prévoyance complémentaire versées à titre facultatif par les non-salariés et leurs conjoints collaborateurs : 500 millions €. |
+| ›› 560103 | Exonérations prévues en faveur de certains organismes et de certains contrats : Non chiffré. |
+| ›› 560104 | Exonération en faveur de certains contrats d'assurance maladie complémentaire : 1 500 millions €. |
+|  | Sport, jeunesse et vie associative |
 | › | Sport |
-| › 160303 | Déduction des dépenses exposées par les sportifs en vue de l'obtention d'un diplôme ou d'une qualification pour leur insertion ou conversion professionnelle : Non chiffré. |
+| ›› 160303 | Déduction des dépenses exposées par les sportifs en vue de l'obtention d'un diplôme ou d'une qualification pour leur insertion ou conversion professionnelle : Non chiffré. |
 | › | Jeunesse et vie associative |
-| › 110201 | Réduction d'impôt au titre des dons : 800 millions €. |
-| › 210309 | Réduction d'impôt au titre des dons faits par les entreprises à des œuvres ou organismes d'intérêt général : 150 millions €. |
-| › 320105 | Taxation à un taux réduit des produits de titres de créances négociables sur un marché réglementé, perçus par des organismes sans but lucratif : 10 millions €. |
-| › 320106 | Franchise et décote applicables à l'impôt dû par les organismes sans but lucratif : Non chiffré. |
-| › 320107 | Abattement de 50 000 € puis exonération totale en matière d'impôt sur les sociétés pour les fondations reconnues d'utilité publique : 10 millions €. |
-| › 320115 | Taxation au taux réduit des associations conventionnées (art L 322-4-16-3 du code du travail) et des associations agréées de services aux personnes (art L 129-1 du code du travail) : Non chiffré. |
-| › 320116 | Franchise d'IS pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas 60 000 € : Non chiffré. |
-| › 340101 | Exonération de l'imposition forfaitaire annuelle des associations qui participent à l'animation de la vie sociale locale, des centres de gestion et associations agréés et des groupements d'employeurs : Non chiffré. |
-| › 410105 | Exonération des rémunérations versées au personnel recruté pour les manifestations annuelles de bienfaisance exonérées de TVA : Non significatif. |
-| › 520104 | Exonération des mutations en faveur de certaines collectivités locales, de certains organismes ou établissements publics ou d'utilité publique : Non chiffré. |
-| › 520114 | Abattement sur l'actif de succession du montant des dons effectués au profit de fondations, de certaines associations et de certains organismes reconnus d'utilité publique : Non significatif. |
-| › 530209 | Exonération du droit d'enregistrement de 1,10% pour les ventes publiques d'objet d'art, d'antiquité ou de collection réalisées au profit de certains organismes d'intérêt général ayant une vocation humanitaire d'assistance ou de bienfaisance : Non significatif. |
-| › 720203 | Exonération des publications des collectivités publiques et des organismes à but non lucratif : 1 million €. |
-| 740105 | Franchise en base pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas 60 000 euros : Non chiffré. |
-<!-- /tableau -->
-
-#### Stratégie économique et pilotage des finances publiques
-
-<!-- p. 216 -->
-<!-- entete-page: P.L.F 218 2007 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p216-t140 pages=216 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la | Mesure et évaluation pour 2007 |
-| --- | --- |
-| mesure |  |
+| ›› 110201 | Réduction d'impôt au titre des dons : 800 millions €. |
+| ›› 210309 | Réduction d'impôt au titre des dons faits par les entreprises à des œuvres ou organismes d'intérêt général : 150 millions €. |
+| ›› 320105 | Taxation à un taux réduit des produits de titres de créances négociables sur un marché réglementé, perçus par des organismes sans but lucratif : 10 millions €. |
+| ›› 320106 | Franchise et décote applicables à l'impôt dû par les organismes sans but lucratif : Non chiffré. |
+| ›› 320107 | Abattement de 50 000 € puis exonération totale en matière d'impôt sur les sociétés pour les fondations reconnues d'utilité publique : 10 millions €. |
+| ›› 320115 | Taxation au taux réduit des associations conventionnées (art L 322-4-16-3 du code du travail) et des associations agréées de services aux personnes (art L 129-1 du code du travail) : Non chiffré. |
+| ›› 320116 | Franchise d'IS pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas 60 000 € : Non chiffré. |
+| ›› 340101 | Exonération de l'imposition forfaitaire annuelle des associations qui participent à l'animation de la vie sociale locale, des centres de gestion et associations agréés et des groupements d'employeurs : Non chiffré. |
+| ›› 410105 | Exonération des rémunérations versées au personnel recruté pour les manifestations annuelles de bienfaisance exonérées de TVA : Non significatif. |
+| ›› 520104 | Exonération des mutations en faveur de certaines collectivités locales, de certains organismes ou établissements publics ou d'utilité publique : Non chiffré. |
+| ›› 520114 | Abattement sur l'actif de succession du montant des dons effectués au profit de fondations, de certaines associations et de certains organismes reconnus d'utilité publique : Non significatif. |
+| ›› 530209 | Exonération du droit d'enregistrement de 1,10% pour les ventes publiques d'objet d'art, d'antiquité ou de collection réalisées au profit de certains organismes d'intérêt général ayant une vocation humanitaire d'assistance ou de bienfaisance : Non significatif. |
+| ›› 720203 | Exonération des publications des collectivités publiques et des organismes à but non lucratif : 1 million €. |
+| ›› 740105 | Franchise en base pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas 60 000 euros : Non chiffré. |
+|  | Stratégie économique et pilotage des finances publiques |
 | › | Stratégie économique et financière et réforme de l'État |
 | ›› 110231 | Réduction d'impôt au titre des intérêts payés en 2004 et 2005 au titre de prêts à la consommation conclus entre le 1er mai 2004 et le 31 mai 2005. |
 | ›› 140125 | Exonération des intérêts des prêts familiaux : 3 millions €. |
@@ -12180,207 +11654,134 @@ Mesures par missions et programmes concernés
 | ›› 520207 | Abattement apllicable aux donations réalisées en faveur des arrières petits enfants : 1 million €. |
 | ›› 520301 | Réduction de droits en raison du nombre d'enfants du donataire ou de l'héritier : 40 millions €. |
 | ›› 520305 | Réduction de droits pour les donations : 350 millions €. |
-| › 530102 | Application d'un droit fixe au lieu de la taxe de publicité foncière sur la transmission de biens appartenant à un organisme d'intérêt public au profit d'un établissement reconnu d'utilité publique effectuée dans un but d'intérêt général ou de bonne administration : Non chiffré. |
-<!-- /tableau -->
-
-Exonération des droits d'enregistrement pour les actes portant changement de régime matrimonial :  5 millions €. 550103
-
-#### Transports Transports terrestres et maritimes
-
-<!-- tableau id=p216-t440 pages=216 -->
-Transports Transports terrestres et maritimes
-
-|  |  |
-| --- | --- |
-| 080201 | Dégrèvement en faveur des entreprises disposant de véhicules routiers ou de bateaux : 241 millions €. |
-| 300104 | Exonération des chambres de commerce maritime : Non chiffré. |
-| 700104 | Exonération de TVA sur les produits pétroliers utilisés par certains bateaux : Non significatif. |
-| 800103 | Exonération de TIPP pour les carburants utilisés par les chauffeurs de taxi dans la limite d'un contingent annuel : 80 millions €. |
-| 800403 | Remboursement d'une fraction de TIPP sur le gazole utilisé par certains véhicules routiers : 210 millions €. |
-| 800404 | Remboursement d'une fraction de TIPP sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs : 19 millions €. |
-|  | Sécurité et affaires maritimes |
-<!-- /tableau -->
-
-<!-- tableau id=p216-t571 pages=216 -->
-|  |  |
-| --- | --- |
-| 080203 | Dégrèvement en faveur des entreprises d'armement au commerce : 23 millions €. |
-| 320119 | Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires : 155 millions €. |
-<!-- /tableau -->
-
-#### Transports aériens
-
-Exonération de TIPP pour les carburéacteurs utilisés à bord des aéronefs : 1 430 millions €. 800109
-
-Taux réduit de TIPP applicable aux carburéacteurs utilisés sous condition d'emploi : Non significatif. 800204
-
-#### Travail et emploi Développement de l'emploi
-
-<!-- tableau id=p216-t684 pages=216 -->
-Travail et emploi Développement de l'emploi
-
-|  |  |
-| --- | --- |
-| 110214 | Réduction d'impôt au titre de l'emploi, par les particuliers, d'un salarié à domicile : 2 000 millions €. |
-| 110233 | Réduction d'impôt pour les tuteurs de chômeurs qui créent ou reprennent une entreprise : 25 millions €. |
-| 110235 | Crédit d'impôt en faveur des jeunes de moins de vingt-six ans s'orientant vers un emploi qui connaît des difficultés de recrutement : 100 millions €. |
-| 120129 | Exonération de l'aide financière versée par l'Etat aux créateurs ou repreneurs d'entreprises (prime EDEN) : Non significatif. |
-| 410101 | Exonération sous conditions des rémunérations versées par les particuliers aux salariés à domicile et aux assistantes maternelles : 30 millions €. |
-<!-- /tableau -->
-
-<!-- p. 217 -->
-<!-- entete-page: P.L.F 2007 Voies et Moyens II 219 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p217-t137 pages=217 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la mesure | Mesure et évaluation pour 2007 |
-| --- | --- |
-| 410108 | Exonération de taxe sur les salaires de l'aide versée, soit par le comité d'entreprise soit directement par l'entreprise à défaut de celui-ci, pour les emplois de service aux particuliers : Non significatif. |
-| 720107 | Exonération des services rendus aux personnes physiques par les associations agréées en application de l'article L. 129-1 du code du travail : 400 millions €. |
-| 730214 | Taux de 5,5 % pour les services d'aide à la personne fournis par les entreprises agréées en application de l'article L. 129-1 du code du travail : 25 millions €. |
-|  | Accès et retour à l'emploi |
-| 110227 | Prime pour l'emploi en faveur des contribuables modestes déclarant des revenus d'activité : 3 700 millions €. |
-| 110237 | Crédit d'impôt en cas de déménagement pour reprise d'une activité salariée : 100 millions €. |
-| 120130 | Exonération du revenu minimum d'activité (RMA). |
-| 120207 | Exonération des primes d'intéressement à la reprise d'un emploi des titulaires de minima sociaux : 10 millions €. |
-| 120306 | Déduction forfaitaire minimale pour frais professionnels prévue pour les demandeurs d'emploi depuis plus d'un an : 5 millions €. |
-| 130212 | Déduction supplémentaire égale à 10% des revenus tirés de la location de l'ancienne habitation principale en cas de mobilité professionnelle : 5 millions €. |
-| 720106 | Exonération des associations intermédiaires conventionnées, visées à l'article L. 322-4-16-3 du code du travail dont la gestion est désintéressée : 40 millions €. |
-|  | Accompagnement des mutations économiques, sociales et démographiques |
-| 120109 | Exonération du salaire des apprentis : 220 millions €. |
-| 120115 | Exonération des indemnités de départ en retraite ou en préretraite : 30 millions €. |
-| 120507 | Etalement sur quatre ans de l'imposition de la fraction imposable des indemnités de départ volontaire en retraite ou de mise à la retraite : Non significatif. |
-| 210303 | Crédit d'impôt en faveur de la formation. |
-| 210311 | Crédit d'impôt en faveur de l'apprentissage : 450 millions €. |
-| 210315 | Crédit d'impôt au titre des dépenses engagées pour la formation du chef d'entreprise : 5 millions €. |
-| 410113 | Exonération des rémunérations des enseignants des centres de formation des apprentis : 5 millions €. |
-|  | Amélioration de la qualité de l'emploi et des relations du travail |
-| 110202 | Réduction d'impôt au titre des cotisations versées aux organisations syndicales représentatives de salariés : 115 millions €. |
-| 120111 | Exonération de la participation des employeurs au financement des titres-restaurant : 200 millions €. |
-| 120113 | Exonération d'une partie des primes de transport versées par les employeurs à leurs salariés : 60 millions €. |
-| 120116 | Exonération des gratifications allouées à l'occasion de la remise de la médaille d'honneur du travail : 5 millions €. |
-| 300109 | Exonération des syndicats professionnels et de leurs unions pour leurs activités portant sur l'étude et la défense des droits et des intérêts collectifs matériels ou moraux de leurs membres ou des personnes qu'ils représentent : Non significatif. |
-| 410102 | Exonération de la taxe sur les salaires afférente au personnel des cantines : 1 million €. |
-| 410109 | Exonération de la participation des employeurs au financement des titres-restaurant : 1 million €. |
-| 410111 | Exonération d'une partie des primes de transport versées par les employeurs à leurs salariés : 1 million €. |
-| 410202 | Abattement sur la taxe sur les salaires due par les associations, les syndicats et les mutuelles régies par le code de la mutualité qui emploient moins de 30 salariés : 10 millions €. |
-| 730207 | Taux de 5,5 % pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA : 780 millions €. |
-| › | Ville et logement |
-|  | Rénovation urbaine |
-<!-- /tableau -->
-
-<!-- p. 218 -->
-<!-- entete-page: P.L.F 220 2007 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p218-t137 pages=218 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la mesure | Mesure et évaluation pour 2007 |
-| --- | --- |
-| 730216 | Taux de 5,5 % applicable aux logements en accession sociale à la propriété dans les quartiers en rénovation urbaine : 300 millions €. |
-|  | Équité sociale et territoriale et soutien |
-| 050103 | Exonération en faveur des immeubles situés dans les ZFU créées en 1996 : 5 millions €. |
-| 050104 | Exonération en faveur des immeubles situées dans les ZFU créées en 2003 : 6 millions €. |
-| 050108 | Exonération en faveur des immeubles situés dans les ZFU créées en 2006 : Non chiffré. |
-| 080104 | Exonération en faveur des établissements existants ou créés dans les ZFU : 56 millions €. |
-| 220101 | Exonération plafonnée à 61 000 euros de bénéfice pour les entreprises qui exercent une activité en zone franche urbaine : 170 millions €. |
-| 320127 | Déduction des versements effectués dans le cadre de souscriptions en numéraire au capital des petites et moyennes entreprises situées dans les ZFU : 5 millions €. |
-| 340104 | Exonération de l'imposition forfaitaire annuelle des sociétés exonérées d'impôt sur les sociétés qui exercent la totalité de leur activité dans les zones franches urbaines ou en Corse : 5 millions €. |
-|  | Développement et amélioration de l’offre de logement |
-| 050102 | Exonération en faveur des immeubles à caractère social : 4 millions €. |
-| 070201 | Dégrèvement d'office gestionnaire de foyers et OSBL agréés pour les logements loués à des personnes défavorisées : 12 millions €. |
-| 110234 | Crédit d'impôt prime d'assurance contre les impayés de loyers : 5 millions €. |
-| 120201 | Exonération de l'allocation logement et de l'aide personnalisée au logement : 30 millions €. |
-| 130101 | Exonération du revenu des logements loués à certaines personnes défavorisées. |
-| 180103 | Exonération des revenus tirés des locations de logements meublés à des personnes défavorisées : Non chiffré. |
-|  | Développement et amélioration de l’offre de logement |
-| 110222 | Crédit d'impôt pour dépenses d'équipements de l'habitation principale en faveur des économies d'énergie et du développement durable : 1 000 millions €. |
-| 110236 | Crédit d'impôt pour dépenses d'équipements de l'habitation principale en faveur de l'aide aux personnes : 30 millions €. |
-| 130201 | Déduction des dépenses de grosses réparations et d'amélioration : 1 000 millions €. |
-| 130203 | Déduction spécifique sur les revenus des logements loués sous conditions de loyer et de ressources du locataire : dispositif BESSON ancien : 50 millions €. |
-| 130204 | Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale (sous conditions de loyer et de ressources du locataire à compter du 01/01/1999) : dispositif PERISSOL : 60 millions €. |
-| 130205 | Déduction des dépenses de démolition et de reconstitution de toitures ou des murs extérieurs effectuées dans les zones franches urbaines. |
-| 130206 | Déduction spécifique majorée sur les revenus des logements loués à des personnes modestes. Dispositif LIENEMANN : 5 millions €. |
-| 130208 | Déduction dégressive sur les revenus des logements loués à usage d'habitation principale pour les investissements réalisés à compter du 3 avril 2003 : dispositif ROBIEN : 400 millions €. |
-| 130209 | Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale ( sous conditions de loyer et de ressources du locataire à compter du 01/01/1999) pour les investissements réalisés jusqu'au 3 avril 2003 : Dispositif BESSON : 110 millions €. |
-| 130210 | Déduction dégressive sur les revenus et déduction forfaitaire majorée sur les revenus de logements loués à des personnes modestes : dispositif ROBIEN social ou DAUBRESSE. |
-| 130211 | Déduction sur les revenus des logements loués à usage d'habitation principale dans les zones de revitalisation rurale : dispositif ROBIEN ZRR : 5 millions €. |
-| 130214 | Déduction spécifique sur les revenus des logements neufs à usage d'habitation principale (sous conditions de loyer et de ressources du locataire) : dispositif BORLOO populaire : 10 millions €. |
-<!-- /tableau -->
-
-<!-- p. 219 -->
-<!-- entete-page: P.L.F 2007 Voies et Moyens II 221 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p219-t137 pages=219 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la mesure | Mesure et évaluation pour 2007 |
-| --- | --- |
-| 130215 | Déduction spécifique sur les revenus des logements donnés en location dans le cadre d'une convention ANAH sans travaux : Non significatif. |
-| 130216 | Déduction spécifique sur les revenus des logements ayant donné lieu au paiement de la taxe sur les logements vacants l'année qui précède celle de la conclusion du bail (bail conclu entre le 01/01/2006 et le 31/12/2007) : 5 millions €. |
-| 140101 | Exonération des intérêts et primes versés dans le cadre de l'épargne logement : 900 millions €. |
-| 140113 | Exonération de retenue à la source pour les dividendes et autres produits distribués par les sociétés immobilières d'investissement et par les sociétés immobilières de gestion : Non significatif. |
-| 150114 | Exonération des plus-values immobilières relatives aux deux premières cessions de l'habitation en France des personnes physiques, non résidentes en France, ressortissantes d'un Etat membre de la Communauté européenne : 15 millions €. |
-| 150118 | Exonération des plus-values immobilières réalisées à l'occasion des cessions d'immeubles au profit des organismes concourant au logement social : 10 millions €. |
-| 160403 | Report d'imposition de la plus-value réalisée lors de la levée d'option d'un immeuble pris en crédit-bail et donné en sous-location à un tiers : Non chiffré. |
-| 180102 | Exonération accordée sous certaines conditions, aux personnes louant ou sous-louant en meublé, une partie de leur habitation principale : Non chiffré. |
-| 210313 | Crédit d'impôt au titre d'une avance remboursable ne portant pas intérêt : 770 millions €. |
-| 230101 | Déduction des versements à fonds perdus effectués en faveur de certains organismes de construction : Non chiffré. |
-| 240101 | Exonération de contribution sur les revenus locatifs pour les loyers inférieurs à un certain plafond. |
-| 300102 | Exonération des organismes d'HLM et des offices publics d'aménagement et de construction (OPAC) : 300 millions €. |
-| 300110 | Exonération des unions d'économie sociale : Non significatif. |
-| 300202 | Exonération des produits retirés par les sociétés immobilières d'investissement de leurs participations dans des sociétés civiles constituées en vue de la construction et de la gestion d'immeubles affectés à l'habitation : Non chiffré. |
-| 320125 | Imposition au taux réduit de 16,5 % de la plus-value réalisée lors de la cession de biens immobiliers bâtis ou non bâtis à des bailleurs sociaux réalisée avant le 31 décembre 2007 : 10 millions €. |
-| 350101 | Exonération de contribution sur les revenus locatifs pour les loyers inférieurs à un certain plafond : 5 millions €. |
-| 520107 | Exonération sous certaines conditions et dans certaines limites des immeubles neufs acquis entre le 1er juin 1993 et le 31 décembre 1994 ou entre le 1er août et le 31 décembre 1995, et des immeubles anciens acquis entre le 1er août 1995 et le 31 décembre 1996 : Non chiffré. |
-| 530101 | Exonération des transferts de biens de toute nature opérés entre organismes HLM et sociétés de crédit immobilier ou leurs unions en matière de droit proportionnel : Non chiffré. |
-| 530207 | Application du droit réduit de 1% sur les cessions d'actions de sociétés d'économie mixte exerçant une activité de construction ou de gestion de logements sociaux et d'organismes d'HLM : Non significatif. |
-| 550102 | Exonération du droit de 1 % sur les actes de partage des copropriétés : Non significatif. |
-| 570202 | Droit fixe pour les personnes morales suivantes : - sociétés transparentes; - sociétés civiles visées à l'article L. 322-12 du Code de l'urbanisme : Non chiffré. |
-| 720101 | Exonération des cessions de terrains par les collectivités locales aux offices publics d'HLM : Non significatif. |
-| 730204 | Taux de 5,5 % applicable aux terrains à bâtir achetés par des organismes d'HLM ou des personnes bénéficiaires de prêts spécifiques pour la construction de logements sociaux à usage locatif : 50 millions €. |
-| 730210 | Taux de 5,5 % pour les livraisons à soi-même d'opérations de construction de logements sociaux à usage locatif ou destinés à la location-accession ; pour les livraisons à soi-même de travaux d'amélioration, de transformation, d'aménagement et d'entretien de logements sociaux à usage locatif ; pour la vente de logements sociaux neufs à usage locatif ou destinés à la location-accession, les apports des immeubles sociaux neufs aux sociétés civiles immobilières d'accession progressive à la propriété : 840 millions €. |
-| 730213 | Taux de 5,5 % pour les travaux d'amélioration, de transformation, d'aménagement et d'entretien portant sur des logements achevés depuis plus de deux ans : 5 000 millions €. |
-| 800105 | Exonération du gaz naturel utilisé pour le chauffage des immeubles à usage principal d'habitation. |
-<!-- /tableau -->
-
-<!-- p. 220 -->
-<!-- entete-page: P.L.F 222 2007 -->
-
-### Mesures par missions et programmes concernés
-
-<!-- tableau id=p220-t140 pages=220 -->
-Mesures par missions et programmes concernés
-
-| Numéro de la | Mesure et évaluation pour 2007 |
-| --- | --- |
-| mesure |  |
-| › | Cinéma, audiovisuel et expression radiophonique locale |
+| ›› 530102 | Application d'un droit fixe au lieu de la taxe de publicité foncière sur la transmission de biens appartenant à un organisme d'intérêt public au profit d'un établissement reconnu d'utilité publique effectuée dans un but d'intérêt général ou de bonne administration : Non chiffré. |
+| ›› 550103 | Exonération des droits d'enregistrement pour les actes portant changement de régime matrimonial : 5 millions €. |
+|  | Transports |
+| › | Transports terrestres et maritimes |
+| ›› 080201 | Dégrèvement en faveur des entreprises disposant de véhicules routiers ou de bateaux : 241 millions €. |
+| ›› 300104 | Exonération des chambres de commerce maritime : Non chiffré. |
+| ›› 700104 | Exonération de TVA sur les produits pétroliers utilisés par certains bateaux : Non significatif. |
+| ›› 800103 | Exonération de TIPP pour les carburants utilisés par les chauffeurs de taxi dans la limite d'un contingent annuel : 80 millions €. |
+| ›› 800403 | Remboursement d'une fraction de TIPP sur le gazole utilisé par certains véhicules routiers : 210 millions €. |
+| ›› 800404 | Remboursement d'une fraction de TIPP sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs : 19 millions €. |
+| › | Sécurité et affaires maritimes |
+| ›› 080203 | Dégrèvement en faveur des entreprises d'armement au commerce : 23 millions €. |
+| ›› 320119 | Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires : 155 millions €. |
+| › | Transports aériens |
+| ›› 800109 | Exonération de TIPP pour les carburéacteurs utilisés à bord des aéronefs : 1 430 millions €. |
+| ›› 800204 | Taux réduit de TIPP applicable aux carburéacteurs utilisés sous condition d'emploi : Non significatif. |
+|  | Travail et emploi |
+| › | Développement de l'emploi |
+| ›› 110214 | Réduction d'impôt au titre de l'emploi, par les particuliers, d'un salarié à domicile : 2 000 millions €. |
+| ›› 110233 | Réduction d'impôt pour les tuteurs de chômeurs qui créent ou reprennent une entreprise : 25 millions €. |
+| ›› 110235 | Crédit d'impôt en faveur des jeunes de moins de vingt-six ans s'orientant vers un emploi qui connaît des difficultés de recrutement : 100 millions €. |
+| ›› 120129 | Exonération de l'aide financière versée par l'Etat aux créateurs ou repreneurs d'entreprises (prime EDEN) : Non significatif. |
+| ›› 410101 | Exonération sous conditions des rémunérations versées par les particuliers aux salariés à domicile et aux assistantes maternelles : 30 millions €. |
+| ›› 410108 | Exonération de taxe sur les salaires de l'aide versée, soit par le comité d'entreprise soit directement par l'entreprise à défaut de celui-ci, pour les emplois de service aux particuliers : Non significatif. |
+| ›› 720107 | Exonération des services rendus aux personnes physiques par les associations agréées en application de l'article L. 129-1 du code du travail : 400 millions €. |
+| ›› 730214 | Taux de 5,5 % pour les services d'aide à la personne fournis par les entreprises agréées en application de l'article L. 129-1 du code du travail : 25 millions €. |
+| › | Accès et retour à l'emploi |
+| ›› 110227 | Prime pour l'emploi en faveur des contribuables modestes déclarant des revenus d'activité : 3 700 millions €. |
+| ›› 110237 | Crédit d'impôt en cas de déménagement pour reprise d'une activité salariée : 100 millions €. |
+| ›› 120130 | Exonération du revenu minimum d'activité (RMA). |
+| ›› 120207 | Exonération des primes d'intéressement à la reprise d'un emploi des titulaires de minima sociaux : 10 millions €. |
+| ›› 120306 | Déduction forfaitaire minimale pour frais professionnels prévue pour les demandeurs d'emploi depuis plus d'un an : 5 millions €. |
+| ›› 130212 | Déduction supplémentaire égale à 10% des revenus tirés de la location de l'ancienne habitation principale en cas de mobilité professionnelle : 5 millions €. |
+| ›› 720106 | Exonération des associations intermédiaires conventionnées, visées à l'article L. 322-4-16-3 du code du travail dont la gestion est désintéressée : 40 millions €. |
+| › | Accompagnement des mutations économiques, sociales et démographiques |
+| ›› 120109 | Exonération du salaire des apprentis : 220 millions €. |
+| ›› 120115 | Exonération des indemnités de départ en retraite ou en préretraite : 30 millions €. |
+| ›› 120507 | Etalement sur quatre ans de l'imposition de la fraction imposable des indemnités de départ volontaire en retraite ou de mise à la retraite : Non significatif. |
+| ›› 210303 | Crédit d'impôt en faveur de la formation. |
+| ›› 210311 | Crédit d'impôt en faveur de l'apprentissage : 450 millions €. |
+| ›› 210315 | Crédit d'impôt au titre des dépenses engagées pour la formation du chef d'entreprise : 5 millions €. |
+| ›› 410113 | Exonération des rémunérations des enseignants des centres de formation des apprentis : 5 millions €. |
+| › | Amélioration de la qualité de l'emploi et des relations du travail |
+| ›› 110202 | Réduction d'impôt au titre des cotisations versées aux organisations syndicales représentatives de salariés : 115 millions €. |
+| ›› 120111 | Exonération de la participation des employeurs au financement des titres-restaurant : 200 millions €. |
+| ›› 120113 | Exonération d'une partie des primes de transport versées par les employeurs à leurs salariés : 60 millions €. |
+| ›› 120116 | Exonération des gratifications allouées à l'occasion de la remise de la médaille d'honneur du travail : 5 millions €. |
+| ›› 300109 | Exonération des syndicats professionnels et de leurs unions pour leurs activités portant sur l'étude et la défense des droits et des intérêts collectifs matériels ou moraux de leurs membres ou des personnes qu'ils représentent : Non significatif. |
+| ›› 410102 | Exonération de la taxe sur les salaires afférente au personnel des cantines : 1 million €. |
+| ›› 410109 | Exonération de la participation des employeurs au financement des titres-restaurant : 1 million €. |
+| ›› 410111 | Exonération d'une partie des primes de transport versées par les employeurs à leurs salariés : 1 million €. |
+| ›› 410202 | Abattement sur la taxe sur les salaires due par les associations, les syndicats et les mutuelles régies par le code de la mutualité qui emploient moins de 30 salariés : 10 millions €. |
+| ›› 730207 | Taux de 5,5 % pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA : 780 millions €. |
+|  | Ville et logement |
+| › | Rénovation urbaine |
+| ›› 730216 | Taux de 5,5 % applicable aux logements en accession sociale à la propriété dans les quartiers en rénovation urbaine : 300 millions €. |
+| › | Équité sociale et territoriale et soutien |
+| ›› 050103 | Exonération en faveur des immeubles situés dans les ZFU créées en 1996 : 5 millions €. |
+| ›› 050104 | Exonération en faveur des immeubles situées dans les ZFU créées en 2003 : 6 millions €. |
+| ›› 050108 | Exonération en faveur des immeubles situés dans les ZFU créées en 2006 : Non chiffré. |
+| ›› 080104 | Exonération en faveur des établissements existants ou créés dans les ZFU : 56 millions €. |
+| ›› 220101 | Exonération plafonnée à 61 000 euros de bénéfice pour les entreprises qui exercent une activité en zone franche urbaine : 170 millions €. |
+| ›› 320127 | Déduction des versements effectués dans le cadre de souscriptions en numéraire au capital des petites et moyennes entreprises situées dans les ZFU : 5 millions €. |
+| ›› 340104 | Exonération de l'imposition forfaitaire annuelle des sociétés exonérées d'impôt sur les sociétés qui exercent la totalité de leur activité dans les zones franches urbaines ou en Corse : 5 millions €. |
+| › | Développement et amélioration de l’offre de logement |
+| ›› 050102 | Exonération en faveur des immeubles à caractère social : 4 millions €. |
+| ›› 070201 | Dégrèvement d'office gestionnaire de foyers et OSBL agréés pour les logements loués à des personnes défavorisées : 12 millions €. |
+| ›› 110234 | Crédit d'impôt prime d'assurance contre les impayés de loyers : 5 millions €. |
+| ›› 120201 | Exonération de l'allocation logement et de l'aide personnalisée au logement : 30 millions €. |
+| ›› 130101 | Exonération du revenu des logements loués à certaines personnes défavorisées. |
+| ›› 180103 | Exonération des revenus tirés des locations de logements meublés à des personnes défavorisées : Non chiffré. |
+| › | Développement et amélioration de l’offre de logement |
+| ›› 110222 | Crédit d'impôt pour dépenses d'équipements de l'habitation principale en faveur des économies d'énergie et du développement durable : 1 000 millions €. |
+| ›› 110236 | Crédit d'impôt pour dépenses d'équipements de l'habitation principale en faveur de l'aide aux personnes : 30 millions €. |
+| ›› 130201 | Déduction des dépenses de grosses réparations et d'amélioration : 1 000 millions €. |
+| ›› 130203 | Déduction spécifique sur les revenus des logements loués sous conditions de loyer et de ressources du locataire : dispositif BESSON ancien : 50 millions €. |
+| ›› 130204 | Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale (sous conditions de loyer et de ressources du locataire à compter du 01/01/1999) : dispositif PERISSOL : 60 millions €. |
+| ›› 130205 | Déduction des dépenses de démolition et de reconstitution de toitures ou des murs extérieurs effectuées dans les zones franches urbaines. |
+| ›› 130206 | Déduction spécifique majorée sur les revenus des logements loués à des personnes modestes. Dispositif LIENEMANN : 5 millions €. |
+| ›› 130208 | Déduction dégressive sur les revenus des logements loués à usage d'habitation principale pour les investissements réalisés à compter du 3 avril 2003 : dispositif ROBIEN : 400 millions €. |
+| ›› 130209 | Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale ( sous conditions de loyer et de ressources du locataire à compter du 01/01/1999) pour les investissements réalisés jusqu'au 3 avril 2003 : Dispositif BESSON : 110 millions €. |
+| ›› 130210 | Déduction dégressive sur les revenus et déduction forfaitaire majorée sur les revenus de logements loués à des personnes modestes : dispositif ROBIEN social ou DAUBRESSE. |
+| ›› 130211 | Déduction sur les revenus des logements loués à usage d'habitation principale dans les zones de revitalisation rurale : dispositif ROBIEN ZRR : 5 millions €. |
+| ›› 130214 | Déduction spécifique sur les revenus des logements neufs à usage d'habitation principale (sous conditions de loyer et de ressources du locataire) : dispositif BORLOO populaire : 10 millions €. |
+| ›› 130215 | Déduction spécifique sur les revenus des logements donnés en location dans le cadre d'une convention ANAH sans travaux : Non significatif. |
+| ›› 130216 | Déduction spécifique sur les revenus des logements ayant donné lieu au paiement de la taxe sur les logements vacants l'année qui précède celle de la conclusion du bail (bail conclu entre le 01/01/2006 et le 31/12/2007) : 5 millions €. |
+| ›› 140101 | Exonération des intérêts et primes versés dans le cadre de l'épargne logement : 900 millions €. |
+| ›› 140113 | Exonération de retenue à la source pour les dividendes et autres produits distribués par les sociétés immobilières d'investissement et par les sociétés immobilières de gestion : Non significatif. |
+| ›› 150114 | Exonération des plus-values immobilières relatives aux deux premières cessions de l'habitation en France des personnes physiques, non résidentes en France, ressortissantes d'un Etat membre de la Communauté européenne : 15 millions €. |
+| ›› 150118 | Exonération des plus-values immobilières réalisées à l'occasion des cessions d'immeubles au profit des organismes concourant au logement social : 10 millions €. |
+| ›› 160403 | Report d'imposition de la plus-value réalisée lors de la levée d'option d'un immeuble pris en crédit-bail et donné en sous-location à un tiers : Non chiffré. |
+| ›› 180102 | Exonération accordée sous certaines conditions, aux personnes louant ou sous-louant en meublé, une partie de leur habitation principale : Non chiffré. |
+| ›› 210313 | Crédit d'impôt au titre d'une avance remboursable ne portant pas intérêt : 770 millions €. |
+| ›› 230101 | Déduction des versements à fonds perdus effectués en faveur de certains organismes de construction : Non chiffré. |
+| ›› 240101 | Exonération de contribution sur les revenus locatifs pour les loyers inférieurs à un certain plafond. |
+| ›› 300102 | Exonération des organismes d'HLM et des offices publics d'aménagement et de construction (OPAC) : 300 millions €. |
+| ›› 300110 | Exonération des unions d'économie sociale : Non significatif. |
+| ›› 300202 | Exonération des produits retirés par les sociétés immobilières d'investissement de leurs participations dans des sociétés civiles constituées en vue de la construction et de la gestion d'immeubles affectés à l'habitation : Non chiffré. |
+| ›› 320125 | Imposition au taux réduit de 16,5 % de la plus-value réalisée lors de la cession de biens immobiliers bâtis ou non bâtis à des bailleurs sociaux réalisée avant le 31 décembre 2007 : 10 millions €. |
+| ›› 350101 | Exonération de contribution sur les revenus locatifs pour les loyers inférieurs à un certain plafond : 5 millions €. |
+| ›› 520107 | Exonération sous certaines conditions et dans certaines limites des immeubles neufs acquis entre le 1er juin 1993 et le 31 décembre 1994 ou entre le 1er août et le 31 décembre 1995, et des immeubles anciens acquis entre le 1er août 1995 et le 31 décembre 1996 : Non chiffré. |
+| ›› 530101 | Exonération des transferts de biens de toute nature opérés entre organismes HLM et sociétés de crédit immobilier ou leurs unions en matière de droit proportionnel : Non chiffré. |
+| ›› 530207 | Application du droit réduit de 1% sur les cessions d'actions de sociétés d'économie mixte exerçant une activité de construction ou de gestion de logements sociaux et d'organismes d'HLM : Non significatif. |
+| ›› 550102 | Exonération du droit de 1 % sur les actes de partage des copropriétés : Non significatif. |
+| ›› 570202 | Droit fixe pour les personnes morales suivantes : - sociétés transparentes; - sociétés civiles visées à l'article L. 322-12 du Code de l'urbanisme : Non chiffré. |
+| ›› 720101 | Exonération des cessions de terrains par les collectivités locales aux offices publics d'HLM : Non significatif. |
+| ›› 730204 | Taux de 5,5 % applicable aux terrains à bâtir achetés par des organismes d'HLM ou des personnes bénéficiaires de prêts spécifiques pour la construction de logements sociaux à usage locatif : 50 millions €. |
+| ›› 730210 | Taux de 5,5 % pour les livraisons à soi-même d'opérations de construction de logements sociaux à usage locatif ou destinés à la location-accession ; pour les livraisons à soi-même de travaux d'amélioration, de transformation, d'aménagement et d'entretien de logements sociaux à usage locatif ; pour la vente de logements sociaux neufs à usage locatif ou destinés à la location-accession, les apports des immeubles sociaux neufs aux sociétés civiles immobilières d'accession progressive à la propriété : 840 millions €. |
+| ›› 730213 | Taux de 5,5 % pour les travaux d'amélioration, de transformation, d'aménagement et d'entretien portant sur des logements achevés depuis plus de deux ans : 5 000 millions €. |
+| ›› 800105 | Exonération du gaz naturel utilisé pour le chauffage des immeubles à usage principal d'habitation. |
+|  | Cinéma, audiovisuel et expression radiophonique locale |
 | › | Industries cinématographiques |
 | ›› 100106 | Déduction des souscriptions en numéraire au capital de sociétés anonymes agréées ayant pour seule activité le financement d'oeuvres cinématographiques ou audiovisuelles : 20 millions €. |
 | ›› 310201 | Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription de titres de sociétés anonymes dont l'activité exclusive est le financement en capital de certaines oeuvres cinématographiques ou audiovisuelles : Non significatif. |
 | ›› 320121 | Crédit d'impôt pour dépenses de production d'œuvres cinématographiques : 55 millions €. |
-|  | Industries audiovisuelles |
+| › | Industries audiovisuelles |
+| ›› 320129 | Crédit d'impôt pour dépenses de production d'œuvres audiovisuelles : 55 millions €. |
+|  | Participations financières de l'État |
+| › | Participations financières de l'État |
+| ›› 150507 | Modalité particulière d'imposition des plus-values résultant d'échanges de titres réalisés dans le cadre des lois de privatisation du 6 août 1986 et du 19 juillet 1993 : Non chiffré. |
+| ›› 230508 | Report d'imposition des plus-values réalisées lors de l'échange de titres participatifs, certificats d'investissement ou certificats pétroliers contre des actions de sociétés privatisées : Non chiffré. |
+|  | Avances à l'audiovisuel public |
+| › | Télévision |
+| ›› 730304 | Taux de 2,10 % applicable à la redevance audiovisuelle : 290 millions €. |
 <!-- /tableau -->
 
-Crédit d'impôt pour dépenses de production d'œuvres audiovisuelles :  55 millions €. 320129
-
-#### Participations financières de l'État Participations financières de l'État
-
-Modalité particulière d'imposition des plus-values résultant d'échanges de titres réalisés dans le cadre des lois de privatisation du 6 août 1986 et du 19 juillet 1993 : Non chiffré. 150507
-
-Report d'imposition des plus-values réalisées lors de l'échange de titres participatifs, certificats d'investissement ou certificats pétroliers contre des actions de sociétés privatisées : Non chiffré. 230508
-
-#### Avances à l'audiovisuel public Télévision
-
-Taux de 2,10 % applicable à la redevance audiovisuelle :  290 millions €. 730304
+<!-- p. 220 -->
+<!-- entete-page: P.L.F 222 2007 -->
 
 <!-- p. 221 -->
 <!-- entete-page: Voies et moyens II 223 -->
