@@ -55,15 +55,16 @@ Aides versées aux employeurs d’apprentis à partir de 2019 selon la date de 
 
 | Année du contrat | Première année | Deuxième année | Troisième année |
 | --- | --- | --- | --- |
-| Période Éligibilité Montant | du 1er janvier 2019 au 30 juin 2020 Apprentis préparant une formation de niveau inférieur ou égal au baccalauréat pour la France métropolitaine, inférieur ou égal à bac+2 pour les DROM, établissements de moins de 250 salariés. 4 125 € | du 1er janvier 2019 au 31 décembre 2022 Apprentis préparant une formation de niveau inférieur ou égal au baccalauréat pour la France métropolitaine, inférieur ou égal à bac+2 pour les DROM, établissements de moins de 250 salariés. |  |
-| › Période Éligibilité Montant | du 1er juillet 2020 au 31 décembre 2022 Tous les apprentis1 8 000 € pour un majeur, 5 000 € pour un mineur | 2 000 € | 1 200 € |
+| Période | du 1er janvier 2019 au 30 juin 2020 | du 1er janvier 2019 au 31 décembre 2022 |  |
+| Éligibilité | Apprentis préparant une formation de niveau inférieur ou égal au baccalauréat pour la France métropolitaine, inférieur ou égal à bac+2 pour les DROM, établissements de moins de 250 salariés. | Apprentis préparant une formation de niveau inférieur ou égal au baccalauréat pour la France métropolitaine, inférieur ou égal à bac+2 pour les DROM, établissements de moins de 250 salariés. |  |
+| Montant | 4 125 € |  |  |
+| Période | du 1er juillet 2020 au 31 décembre 2022 |  |  |
+| Éligibilité | Tous les apprentis1 |  |  |
+| Montant | 8 000 € pour un majeur, 5 000 € pour un mineur | 2 000 € | 1 200 € |
+| Période | du 1er janvier 2023 au 31 décembre 2024 |  |  |
+| Éligibilité | Tous les apprentis1 |  |  |
+| Montant | 6 000 € | Pas d’aide |  |
 <!-- /tableau -->
-
-Période du 1er janvier 2023 au 31 décembre 2024
-
-Éligibilité Tous les apprentis1
-
-Montant 6 000 € Pas d’aide
 
 [^1]: 1 Depuis le 1er juillet 2020, les employeurs de 250 salariés ou plus peuvent bénéficier de l’aide s’ils ont atteint le taux de 5 % de contrats favorisant l’insertion professionnelle (contrats d’alternance, contrats CIFRE et VIE) ou au moins 3 % d’alternants et une progression significative du nombre d’alternants. Note : Les critères d’attribution des aides et les montants définis dans cette figure sont à date de décembre 2024. Champ : France. Source : Journal officiel.
 

@@ -1147,26 +1147,24 @@ Cette prévision repose sur les hypothèses suivantes :
 
 - l’assujettissement à la TVA des loyers du Conseil d’État (+1,26 million d’euros).
 
-<!-- tableau id=p044-t383 pages=44 -->
-|  | - l’affectation à l’État d’une partie de la TVA brute collectée par les fabricants de lunettes (+148,4 millions |
+- l’affectation à l’État d’une partie de la TVA brute collectée par les fabricants de lunettes (+148,4 millions d’euros) auparavant affectée à la caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS), en compensation de la budgétisation du financement l’agence française de sécurité sanitaire des produits de santé (AFSSAPS), du centre national de gestion des essais des produits de santé (CENGEPS) et des comités de protection des personnes (CPP). Les recettes auparavant affectées à ces trois établissements sont transférées à la CNAMTS.
+
+<!-- tableau id=p044-t383 pages=44 unite="En milliers d'euros" -->
+|  |  |
 | --- | --- |
-|  | d’euros) auparavant affectée à la caisse nationale d’assurance maladie des travailleurs salariés |
-|  | (CNAMTS), en compensation de la budgétisation du financement l’agence française de sécurité sanitaire des produits de santé (AFSSAPS), du centre national de gestion des essais des produits de santé |
-|  | (CENGEPS) et des comités de protection des personnes (CPP). Les recettes auparavant affectées à ces trois établissements sont transférées à la CNAMTS. |
-|  | En milliers d'euros |
-| Effet de l'évolution spontanée de la TVA brute 7 582 970 |  |
-|  | Mesures nouvelles, de périmètre ou de transfert 227 520 |
-| › ♦ | Compensation de TVA au titre de l’externalisation des activités de maintien en conditions opérationnelles 670 (MCO) du ministère de la défense. |
-| › ♦ | Révision du régime de TVA de Réseau Ferré de France. 74 480 |
-| ›› ♦ | Prise en compte de la TVA pour le déménagement et les loyers de l’administration centrale du ministère 2 700 de l’intérieur. |
-| › ♦ | Transfert d’une part de la TVA affectée à la CNAMTS en compensation de la dépense effectuée par le 148 410 budget général au titre du financement de l’AFSSAPS, du CENGEPS et des CPP.. |
-| ›› ♦ | Assujettissement à la TVA des loyers du Conseil d’État. 1 260 |
-| › | Mesures antérieures au présent PLF -254 000 |
-|  | Mesures de la loi de finances initiale pour 2011 |
-| › ♦ | Application du taux réduit de TVA (5,5 %) aux livres sur tout type de support physique; y compris ceux -4 000 fournis par téléchargement. Disposition applicable aux opérations dont le fait générateur intervient à compter du 1er janvier 2012. Modification du 6° de l’article 278 bis du CGI |
-| ›› ♦ | Contrecoup d’une mesure de transfert: Pour 2011, limitation à 1.100 M€ du montant de la TVA brute -230 000 collectée par plusieurs secteurs d’activité (fabricants de lunettes, activités des médecins généralistes, établissements et services hospitaliers, sociétés d’ambulance, etc.) à la CNAMTSdu régime général. Décomposition: transfert de 135 M€ au titre de la réforme des retraites et diminution de la TVA transférée de 365 M€ en raison du transfert des droits sur le tabac. Modification du code de la sécurité sociale |
-|  | Mesures de la loi de modernisation de l’économie |
-| › ♦ | Actualisation annuelle du seuil de la franchise en base de TVA (bénéfices industriels et commerciaux et -20 000 bénéfices non commerciaux) dans la même proportion que l’actualisation du barème de l’impôt sur le revenu. Modification des articles 293 B et 293 G du CGI. |
+| Effet de l'évolution spontanée de la TVA brute | 7 582 970 |
+| Mesures nouvelles, de périmètre ou de transfert | 227 520 |
+| › ♦ Compensation de TVA au titre de l’externalisation des activités de maintien en conditions opérationnelles (MCO) du ministère de la défense. | 670 |
+| › ♦ Révision du régime de TVA de Réseau Ferré de France. | 74 480 |
+| › ♦ Prise en compte de la TVA pour le déménagement et les loyers de l’administration centrale du ministère de l’intérieur. | 2 700 |
+| › ♦ Transfert d’une part de la TVA affectée à la CNAMTS en compensation de la dépense effectuée par le budget général au titre du financement de l’AFSSAPS, du CENGEPS et des CPP.. | 148 410 |
+| › ♦ Assujettissement à la TVA des loyers du Conseil d’État. | 1 260 |
+| Mesures antérieures au présent PLF | -254 000 |
+| › Mesures de la loi de finances initiale pour 2011 |  |
+| ›› ♦ Application du taux réduit de TVA (5,5 %) aux livres sur tout type de support physique; y compris ceux fournis par téléchargement. Disposition applicable aux opérations dont le fait générateur intervient à compter du 1er janvier 2012. Modification du 6° de l’article 278 bis du CGI | -4 000 |
+| ›› ♦ Contrecoup d’une mesure de transfert: Pour 2011, limitation à 1.100 M€ du montant de la TVA brute collectée par plusieurs secteurs d’activité (fabricants de lunettes, activités des médecins généralistes, établissements et services hospitaliers, sociétés d’ambulance, etc.) à la CNAMTSdu régime général. Décomposition: transfert de 135 M€ au titre de la réforme des retraites et diminution de la TVA transférée de 365 M€ en raison du transfert des droits sur le tabac. Modification du code de la sécurité sociale | -230 000 |
+| › Mesures de la loi de modernisation de l’économie |  |
+| ›› ♦ Actualisation annuelle du seuil de la franchise en base de TVA (bénéfices industriels et commerciaux et bénéfices non commerciaux) dans la même proportion que l’actualisation du barème de l’impôt sur le revenu. Modification des articles 293 B et 293 G du CGI. | -20 000 |
 <!-- /tableau -->
 
 <!-- p. 45 -->

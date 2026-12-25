@@ -15,7 +15,82 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+- page: 46
+  tableau: p046-t540
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 56
+  tableau: p056-t626
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 82
+  tableau: p082-t375
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 86
+  tableau: p086-t540
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 88
+  tableau: p088-t624
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 92
+  tableau: p092-t144
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 104
+  tableau: p104-t524
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 108
+  tableau: p108-t144
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 108
+  tableau: p108-t327
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 116
+  tableau: p116-t155
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 116
+  tableau: p116-t366
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 136
+  tableau: p136-t586
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 148
+  tableau: p148-t166
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 172
+  tableau: p172-t155
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
+- page: 172
+  tableau: p172-t562
+  imprime: "Ε"
+  correct: "ε"
+  motif: epsilon imprimé en capitale grecque (Ε)
 ---
 
 <!-- p. 1 -->

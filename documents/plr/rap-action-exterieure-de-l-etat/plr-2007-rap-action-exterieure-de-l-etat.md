@@ -3299,29 +3299,37 @@ Le nombre d’élèves scolarisés dans les établissements d’enseignement fra
 <!-- tableau id=p110-t224 pages=110 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action |  |  | Autorisations d’engagement | Autorisations d’engagement › de personnel | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) |  | y.c. FDC et ADP | Total y.c. FDC et ADP | Crédits de paiement | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › de personnel | Crédits de paiement › Autres titres (*) | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 Animation du réseau |  | Prévision LFI |  |  | 19 371 663 | 2 743 948 |  |  | 22 115 611 |  | 19 371 | 663 | 2 743 948 | 22 115 611 |
-| + |  | Consommation |  |  | 24 859 283 | 3 320 937 |  |  | 28 180 220 |  | 24 859 | 283 | 3 105 260 | 27 964 543 |
-| 02 Langue et culture française, diversité linguistique et culturelle |  | Prévision LFI |  |  | 50 933 797 | 59 559 465 |  |  | 110 603 262 |  | 50 933 | 797 | 59 559 465 | 110 603 262 |
-| + |  | Consommation |  |  | 47 953 992 | 55 276 262 |  |  | 103 230 254 |  | 47 953 | 992 | 56 007 974 | 103 961 966 |
-| 04 Renforcement des échanges scientifiques, techniques et universitaires |  | Prévision LFI |  |  | 19 601 345 | 43 470 225 |  |  | 65 111 570 |  | 19 601 | 345 | 43 470 225 | 65 111 570 |
-| + |  | Consommation |  |  | 18 425 903 | 44 429 247 |  |  | 62 855 150 |  | 18 425 | 903 | 44 106 727 | 62 532 630 |
-| 05 Service public d’enseignement à l’étranger |  | Prévision LFI |  |  |  | 283 435 633 |  |  | 283 435 633 |  |  |  | 283 435 633 | 283 435 633 |
-| + |  | Consommation |  |  |  | 281 611 669 |  |  | 281 611 669 |  |  |  | 281 611 669 | 281 611 669 |
-| Totaux des crédits prévus en LFI |  |  |  |  | 89 906 805 | 389 209 271 |  |  | 481 266 076 |  | 89 906 | 805 | 389 209 271 | 481 266 076 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  | \+3 811 858 | -4 405 985 |  |  | -594 127 |  | \+3 811 | 858 | -3 633 335 | \+178 523 |
-| Totaux des crédits ouverts |  |  |  |  | 93 718 663 | 384 803 286 |  |  | 478 521 949 |  | 93 718 | 663 | 385 575 936 | 479 294 599 |
-| Totaux des crédits consommés |  |  |  |  | 91 239 178 | 384 638 115 |  |  | 475 877 293 |  | 91 239 | 178 | 384 831 630 | 476 070 808 |
-| Crédits consommés - crédits ouverts (*) hors FDC et ADP pour les montants de la DÉPENSES DE PERSONNEL | LFI | Prévision LFI |  |  | -2 479 485 | -165 171 |  |  | -2 644 656 |  | -2 479 | 485 | -744 306 | -3 223 791 |
-| + |  | Consommation |  |  |  | Emplois exprimés en |  |  | ETPT |  |  |  |  | Dépenses |
-| › Catégorie d’emplois |  | Prévision LFI |  |  |  | Réalisation |  | LFI | Transferts |  | Réalisation |  | Écart à la LFI 2007 | Réalisation |
-| + |  | Consommation |  |  |  | 2006 | 2007 de gestion |  |  |  | 2007 |  | (après transferts) | 2007 |
-| › Titulaires et CDI en administration centrale |  |  |  |  |  | 113 |  |  | 94 |  | 139 |  | \+45 | 9 076 001 |
-| › Titulaires et CDI dans le réseau |  |  |  |  |  | 71 |  |  | 60 |  |  | 65 | \+5 | 8 268 812 |
-| › CDD et volontaires internationaux |  |  |  |  |  | 872 |  |  | 950 |  | 868 |  | -82 | 66 387 642 |
-| › Agents de droit local |  |  |  |  |  | 245 |  |  | 246 |  | 245 |  | -1 | 7 506 723 |
-| Totaux |  |  |  |  |  | 1 301 |  | 1 | 350 |  | 1 317 |  | -33 | 91 239 178 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Animation du réseau | Prévision LFI | 19 371 663 | 2 743 948 | 22 115 611 | 19 371 663 | 2 743 948 | 22 115 611 |
+| + |  | Consommation | 24 859 283 | 3 320 937 | 28 180 220 | 24 859 283 | 3 105 260 | 27 964 543 |
+| 02 | Langue et culture française, diversité linguistique et culturelle | Prévision LFI | 50 933 797 | 59 559 465 | 110 603 262 | 50 933 797 | 59 559 465 | 110 603 262 |
+| + |  | Consommation | 47 953 992 | 55 276 262 | 103 230 254 | 47 953 992 | 56 007 974 | 103 961 966 |
+| 04 | Renforcement des échanges scientifiques, techniques et universitaires | Prévision LFI | 19 601 345 | 43 470 225 | 65 111 570 | 19 601 345 | 43 470 225 | 65 111 570 |
+| + |  | Consommation | 18 425 903 | 44 429 247 | 62 855 150 | 18 425 903 | 44 106 727 | 62 532 630 |
+| 05 | Service public d’enseignement à l’étranger | Prévision LFI |  | 283 435 633 | 283 435 633 |  | 283 435 633 | 283 435 633 |
+| + |  | Consommation |  | 281 611 669 | 281 611 669 |  | 281 611 669 | 281 611 669 |
+| Totaux des crédits prévus en LFI |  |  | 89 906 805 | 389 209 271 | 481 266 076 | 89 906 805 | 389 209 271 | 481 266 076 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+3 811 858 | -4 405 985 | -594 127 | \+3 811 858 | -3 633 335 | \+178 523 |
+| Totaux des crédits ouverts |  |  | 93 718 663 | 384 803 286 | 478 521 949 | 93 718 663 | 385 575 936 | 479 294 599 |
+| Totaux des crédits consommés |  |  | 91 239 178 | 384 638 115 | 475 877 293 | 91 239 178 | 384 831 630 | 476 070 808 |
+| Crédits consommés - crédits ouverts |  |  | -2 479 485 | -165 171 | -2 644 656 | -2 479 485 | -744 306 | -3 223 791 |
+
+(*) hors FDC et ADP pour les montants de la LFI
+<!-- /tableau -->
+
+#### DÉPENSES DE PERSONNEL
+
+<!-- tableau id=p110-t522 pages=110 -->
+DÉPENSES DE PERSONNEL
+
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Titulaires et CDI en administration centrale | 113 | 94 |  | 139 | \+45 | 9 076 001 |
+| Titulaires et CDI dans le réseau | 71 | 60 |  | 65 | \+5 | 8 268 812 |
+| CDD et volontaires internationaux | 872 | 950 |  | 868 | -82 | 66 387 642 |
+| Agents de droit local | 245 | 246 |  | 245 | -1 | 7 506 723 |
+| Totaux | 1 301 | 1 350 |  | 1 317 | -33 | 91 239 178 |
 <!-- /tableau -->
 
 <!-- tableau id=p110-t650 pages=110 -->

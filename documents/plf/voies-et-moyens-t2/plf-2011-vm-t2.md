@@ -14977,8 +14977,10 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 - **Fiabilité :** Bonne
 - **Création / modification :** 2005 / 2005
 - **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 234 nonies-III 5 La convention de chiffrage de la mesure particulière n° 320103 est modifiée dans le présent Voies et Moyens tome II. La perte pour l’Etat est désormais estimée à partir du taux appliqué aux plus-values au moment de la réforme, soit 19% en 2004. Ce taux est en effet plus pertinent que le taux normal de 33 1/3 % de l’impôt sur les sociétés qui servait jusqu’alors de référence pour ce calcul alors qu’il ne s’appliquait plus depuis de nombreuses années à ces revenus Le coût de la mesure aurait été estimé à 6 Md€ en 2009 et 3,8 Md€ en 2010 avec l’ancienne convention de chiffrage. La nouvelle méthode, pas plus que l’ancienne, ne tient compte de l’impact de la fiscalité sur la localisation des holdings.
+- **Réf. CGI :** 234 nonies-III
 <!-- /champs -->
+
+[^5]: 5 La convention de chiffrage de la mesure particulière n° 320103 est modifiée dans le présent Voies et Moyens tome II. La perte pour l’Etat est désormais estimée à partir du taux appliqué aux plus-values au moment de la réforme, soit 19% en 2004. Ce taux est en effet plus pertinent que le taux normal de 33 1/3 % de l’impôt sur les sociétés qui servait jusqu’alors de référence pour ce calcul alors qu’il ne s’appliquait plus depuis de nombreuses années à ces revenus Le coût de la mesure aurait été estimé à 6 Md€ en 2009 et 3,8 Md€ en 2010 avec l’ancienne convention de chiffrage. La nouvelle méthode, pas plus que l’ancienne, ne tient compte de l’impact de la fiscalité sur la localisation des holdings.
 
 <!-- p. 241 -->
 <!-- entete-page: PLF 2011 MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 241 -->
