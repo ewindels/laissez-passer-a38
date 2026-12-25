@@ -20073,8 +20073,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendri
 | Opérations | C/L | Avant 2025 | 2025 | 2026 | Après 2026 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
 | M2000D | Commandes | 55 |  |  |  | 55 |
-| Rénovation à mi- |  |  |  |  |  |  |
-| › vie | Livraisons | 43 | 12 |  |  | 55 |
+| › Rénovation à mi-vie | Livraisons | 43 | 12 |  |  | 55 |
 <!-- /tableau -->
 
 V – ASPECTS FINANCIERS
@@ -21874,8 +21873,7 @@ La maîtrise d’œuvre est attribuée à la société KNDS Ammo France qui prod
 | › | Commandes | 8 |  |  |  | 8 |
 | › DSABC (inc 1.1) – Lanceurs VL MICA | Livraisons |  |  |  | 8 | 8 |
 | › DSABC (inc 1.1) – | Commandes | 8 |  |  |  | 8 |
-| › Systèmes SIMBAD- |  |  |  |  |  |  |
-| › RC | Livraisons |  |  | 1 | 7 | 8 |
+| › Systèmes SIMBAD-RC | Livraisons |  |  | 1 | 7 | 8 |
 | › DSABC (inc 1.1) – | Commandes | 30 |  |  |  | 30 |
 | Systèmes ATLAS |  |  |  |  |  |  |
 | › RC | Livraisons |  |  |  | 30 | 30 |

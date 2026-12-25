@@ -21813,8 +21813,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 | › DSABC (inc 1.1) – Lanceurs VL MICA | Commandes | 8 |  |  |  | 8 |
 | ›› | Livraisons |  |  |  | 8 | 8 |
 | › DSABC (inc 1.1) – | Commandes | 10 |  |  |  | 10 |
-| › Systèmes SIMBAD- |  |  |  |  |  |  |
-| › RC | Livraisons |  | 1 | 1 | 8 | 10 |
+| › Systèmes SIMBAD-RC | Livraisons |  | 1 | 1 | 8 | 10 |
 | ›› DSABC (inc 1.1) – | Commandes | 30 |  |  |  | 30 |
 | Systèmes ATLAS |  |  |  |  |  |  |
 | › RC | Livraisons |  |  |  | 30 | 30 |

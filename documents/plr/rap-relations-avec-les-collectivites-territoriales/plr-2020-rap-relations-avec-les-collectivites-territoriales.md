@@ -2143,11 +2143,8 @@ INDICATEUR 2.1 : Volumes financiers relatifs consacrés à la péréquation vert
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2018 réalisation | 2019 réalisation | 2020 prévision PAP 2020 | 2020 prévision actualisée | 2020 réalisation | 2020 cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Péréquation verticale communale (en % de la somme de la DGF des communes et des EPCI) | % |  |  | 32,73 |  |  |  |  |  |
-| + |  | so | Progression |  | 34,09 | 35,23 | 35,27 | 35,279 | so |
-| Péréquation verticale |  |  |  |  |  |  |  |  |  |
-| départementale (en % de la somme de la DGF des communes et des EPCI) | % |  |  |  | 17,47 |  |  |  |  |
-| + |  | so | Progression | 17,34 |  | 17,58 | 17,79 | 17,79 | so |
+| Péréquation verticale communale (en % de la somme de la DGF des communes et des EPCI) | % | so | Progression | 32,73 | 34,09 | 35,23 | 35,27 | 35,279 | so |
+| Péréquation verticale départementale (en % de la somme de la DGF des communes et des EPCI) | % | so | Progression | 17,34 | 17,47 | 17,58 | 17,79 | 17,79 | so |
 | Péréquation verticale régionale (en % de la somme de la DGF des régions) | % | so | Indicateur supprimé en 2021 | so | so | so | so | so | so |
 <!-- /tableau -->
 
@@ -2168,12 +2165,9 @@ INDICATEUR 2.2 : Volumes financiers relatifs consacrés à la péréquation hori
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2018 réalisation | 2019 réalisation | 2020 prévision PAP 2020 | 2020 prévision actualisée | 2020 réalisation | 2020 cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Péréquation horizontale communale (en % de la somme des potentiels financiers agrégés) | % |  |  | 1,83 |  |  |  |  |  |
-| + |  | so | Diminution |  | 1,81 | 1,8 | 1,79 | 1,79 | so |
-| Péréquation horizontale départementale (en % de la somme des potentiels financiers) | % |  | Diminution en 2021 |  | 4,04 |  |  |  |  |
-| + |  | so |  | 3,2 |  | 2,8 | 4,49 | 4,49 | so |
-| Péréquation horizontale |  |  | Diminution |  |  |  |  |  |  |
-| communale (en % de la somme des produits post taxe professionnelle des régions) | % | so | en 2021 (mesure de périmètre) | 1,66 | 2,37 | 1,7 | 1,73 | 1,73 | so |
+| Péréquation horizontale communale (en % de la somme des potentiels financiers agrégés) | % | so | Diminution | 1,83 | 1,81 | 1,8 | 1,79 | 1,79 | so |
+| Péréquation horizontale départementale (en % de la somme des potentiels financiers) | % | so | Diminution en 2021 | 3,2 | 4,04 | 2,8 | 4,49 | 4,49 | so |
+| Péréquation horizontale communale (en % de la somme des produits post taxe professionnelle des régions) | % | so | Diminution en 2021 (mesure de périmètre) | 1,66 | 2,37 | 1,7 | 1,73 | 1,73 | so |
 <!-- /tableau -->
 
 <!-- p. 66 -->

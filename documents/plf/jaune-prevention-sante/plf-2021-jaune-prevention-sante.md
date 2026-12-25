@@ -4933,10 +4933,7 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Site Internet pour ré-pondre aux questions sur les produits chi-miques : "Agir pour bébé" | ANSP / Santé publique France | 267 622,88 € | 193 710,10 € | 250 000,00 € | 250 000,00 € | ° | ° | DSS |
-| Actions sur les Pro- |  |  |  |  |  |  |  |  |
-| duits chimiques (y |  |  |  |  |  | 600 000 € | 600 000 € | Programme |
-| › | DGS / EA | 621 000 € | 621 000 € | 700 000 € | 700 000 € |  |  |  |
-| › compris toxicovigi-lance) |  |  |  |  |  |  |  | 204 |
+| Actions sur les Produits chimiques (y compris toxicovigilance) | DGS / EA | 621 000 € | 621 000 € | 700 000 € | 700 000 € | 600 000 € | 600 000 € | Programme 204 |
 | Total |  | 888 622,88 € | 814 710,10 € | 950 000,00 € | 950 000,00 € | 600 000,00 € | 600 000,00 € |  |
 <!-- /tableau -->
 
@@ -5210,9 +5207,7 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 | Actions sur l'Activité phy-sique et sportive | DGS / EA | ACTIVITE PHYSIQUE ET SPORTIVE | 10 000 € | 10 000 € | ° | ° | 46 000 € | 46 000 € | Programme 204 |
 | Actions sur le Cancer | DGS / EA | CANCER | 15 000 € | 15 000 € | 120 000 € | 120 000 € | 150 000 € | 150 000 € | Programme 204 |
 | Actions sur la Nutrition | DGS / EA | NUTRITION | 798 343 € | 706 043 € | 1 117 000 € | 1 112 300 € | 1 088 000 € | 1 088 000 € | Programme 204 |
-| Actions sur les Produits chi- |  | SUBSTANCE CHIMIQUE |  |  |  |  | 600 000 € | 600 000 € | Programme |
-| miques (y compris toxicovigi- | DGS / EA |  | 621 000 € | 621 000 € | 700 000 € | 700 000 € |  |  |  |
-| lance) |  |  |  |  |  |  |  |  | 204 |
+| Actions sur les Produits chimiques (y compris toxicovigilance) | DGS / EA | SUBSTANCE CHIMIQUE | 621 000 € | 621 000 € | 700 000 € | 700 000 € | 600 000 € | 600 000 € | Programme |
 | Actions sur les Risques audi-tifs | DGS / EA | RISQUE AUDITIF | 74 000 € | 74 000 € | 59 000 € | 59 000 € | 90 000 € | 90 000 € | Programme 204 |
 | Actions sur la Santé-environ-nement | DGS / EA | SANTE ENVIRONNEMENT | 1 497 100 € | 1 478 100 € | 941 000 € | 941 000 € | 1 208 000 € | 1 208 000 € | Programme 204 |
 | PNSE4 - Action sur la Santé-environnement | DGS / EA | SANTE ENVIRONNEMENT | 6 500 € | 6 500 € | 100 000 € | 100 000 € | 200 000 € | 200 000 € | Programme 204 |

@@ -6065,8 +6065,7 @@ Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le premi
 | + |  |  |  |  |  | 29 700 |
 | (EANA) |  |  |  |  |  |  |
 | Effectifs d’EANA en |  |  |  |  |  |  |
-| UPE2A et UPE2A- | 16 022 | nd | 16 928 | nd | 18 702 |  |
-| NSA |  |  |  |  |  | 18 072 |
+| UPE2A et UPE2A-NSA | 16 022 | nd | 16 928 | nd | 18 702 | 18 072 |
 | Effectifs d’élèves en modules de suivi FLS | nd | nd | nd | nd | 7 624 |  |
 | + |  |  |  |  |  | 6 772 |
 <!-- /tableau -->
@@ -6324,8 +6323,7 @@ Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le secon
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’élèves allophones nouvellement arrivés (EANA) | 23 613 | nd | 27 000 | nd | 30 970 * | 32 921 |
 | Effectifs d’EANA en |  |  |  |  |  |  |
-| UPE2A et UPE2A- | 21 232 | nd | 18 600 | nd | 21 755 |  |
-| NSA |  |  |  |  |  | 22 200 |
+| UPE2A et UPE2A-NSA | 21 232 | nd | 18 600 | nd | 21 755 | 22 200 |
 | Effectifs d’élèves en modules de suivi FLS | nd | nd | nd | nd | 6 577 | 7 255 |
 <!-- /tableau -->
 

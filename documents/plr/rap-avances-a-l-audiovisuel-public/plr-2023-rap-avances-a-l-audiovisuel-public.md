@@ -2617,8 +2617,7 @@ Indicateur de suivi 2-1-1 : Évolution de la notoriété de France 24 et RFI
 | › – Cadres & | % | 93 | 91 | 96 | 90 | 90 | 90 | 91 |  |  |
 | › Dirigeants) |  |  |  |  |  |  |  |  | 91 |  |
 | RFI |  |  |  |  |  |  |  |  |  |  |
-| › Afrique francophone (Kantar – Africascope- |  |  |  |  |  |  |  |  |  | Stable |
-| › Cadres & Dirigeants) | % | 99 | 99 | 99 | 99 | 99 | 99 | 98 | 99 |  |
+| › Afrique francophone (Kantar – Africascope-Cadres & Dirigeants) | % | 99 | 99 | 99 | 99 | 99 | 99 | 98 | 99 | Stable |
 <!-- /tableau -->
 
 Indicateur 2021 de notoriété totale (population leaders d’opinion) pour France 24 en Afrique francophone hors Mali : 98,5 %.

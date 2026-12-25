@@ -3549,8 +3549,7 @@ Tableau n° 29 : évolution entre 2017 et 2019 des paramétrages des matières p
 | --- | --- | --- | --- | --- | --- | --- |
 | LV1 | 0,12 | 0,15 | 0,15 | 0,07 | 0,10 | 0,10 |
 | EPS | 0,05 | 0,06 | 0,06 | 0,01 | 0,04 | 0,04 |
-| Histoire- | 0,10 | 0,15 |  | 0,06 | 0,09 |  |
-| Géographie |  |  | 0,14 |  |  | 0,09 |
+| Histoire-Géographie | 0,10 | 0,15 | 0,14 | 0,06 | 0,09 | 0,09 |
 | LV2 | 0,10 | 0,12 | 0,12 | 0,05 | 0,08 | 0,07 |
 | Mathématiques | 0,15 | 0,19 | 0,18 | 0,12 | 0,13 | 0,13 |
 | Philosophie | 0,11 | 0,15 | 0,15 | 0,08 | 0,10 | 0,10 |
@@ -3564,9 +3563,7 @@ Tableau n° 29 : évolution entre 2017 et 2019 des paramétrages des matières p
 | Économie-Droit | 0,07 | 0,10 | 0,10 | 0,05 | 0,07 | 0,07 |
 | Enseignement technologique et professionnel | 0,09 | 0,12 |  | 0,04 | 0,09 |  |
 | + |  |  | 0,12 |  |  | 0,09 |
-| Prévention- | 0,03 | 0,06 |  | 0,01 | 0,05 |  |
-| Santé- |  |  | 0,07 |  |  | 0,05 |
-| Environnement |  |  |  |  |  |  |
+| Prévention-Santé-Environnement | 0,03 | 0,06 | 0,07 | 0,01 | 0,05 | 0,05 |
 <!-- /tableau -->
 
 Source : Cour des comptes, par recoupements de données issues d’APB 2017 et de Parcoursup 2018 et 2019 (tables g_can, c_can_grp, i_bul_sco, i_mat et i_can_epr_bac). Les matières ici analysées correspondent aux quinze premières matières en terme de nombre de candidats triés (la variable i_ip_cod de c_can_grp est à valeur dans {4,5}) et pour lesquels au moins une moyenne est renseignée. Les poids des matières sont obtenus à partir des tables relatives à l’aide à la décision, d_moy, d_moy_sco, d_inc_moy et d_mat_moy.

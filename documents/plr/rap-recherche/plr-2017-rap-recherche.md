@@ -20615,8 +20615,7 @@ ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Recherche duale | PLF | 0 | 7 775 100 | 7 775 100 | 0 | 0 | 0 | 7 775 100 |
 |  |  | PLR | 266 091 | 7 239 950 | 7 506 041 | 0 | 0 | 0 | 7 506 041 |
-| Ecarts (PLR- |  |  |  |  |  |  |  |  | -269 059 |
-| PLF) |  |  | 266 091 | -535 150 | -269 059 | 0 | 0 | 0 |  |
+| Ecarts (PLR-PLF) |  |  | 266 091 | -535 150 | -269 059 | 0 | 0 | 0 | -269 059 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

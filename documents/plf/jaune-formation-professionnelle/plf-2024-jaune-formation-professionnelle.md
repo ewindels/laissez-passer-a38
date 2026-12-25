@@ -1042,8 +1042,7 @@ Tableau 3. Structure des dépenses de chaque Région pour la formation professio
 | Région | Formation professionnelle continue | Dont Dépenses de fonctionnement en faveur des PRE | Apprentissage | Formations sanitaires et sociales | Dépenses non ventilable s | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
 | Auvergne-Rhône-Alpes | 46,0 | 28,8 | 8,3 | 45,6 | 0,1 | 100,0 |
-| Bourgogne-Franche- |  |  |  |  |  | 100,0 |
-| Comté | 70,8 | 42,2 | 7,1 | 21,7 | 0,5 |  |
+| Bourgogne-Franche-Comté | 70,8 | 42,2 | 7,1 | 21,7 | 0,5 | 100,0 |
 | Bretagne | 53,0 | 47,8 | 5,6 | 28,0 | 13,4 | 100,0 |
 | Centre-Val de Loire | 64,7 | 32,9 | 8,9 | 26,2 | 0,3 | 100,0 |
 | Corse | 68,3 | 67,2 | 9,3 | 22,3 | 0,0 | 100,0 |

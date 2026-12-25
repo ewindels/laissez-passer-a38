@@ -1383,8 +1383,7 @@ Source : Enquête annuelle auprès des Régions, Dares Champ : France entière h
 | Languedoc-Roussillon | 47,9 | 32,1 | 3,0 | 16,9 | 0,0 | 100,0 |
 | Midi-Pyrénées | 47,5 | 26,3 | 3,2 | 22,7 | 0,2 | 100,0 |
 | Pays-de-la-Loire | 38,5 | 46,1 | 1,1 | 14,2 | 0,1 | 100,0 |
-| Provence-Alpes-Côte- |  |  |  |  |  |  |
-| d'Azur | 44,3 | 25,2 | 4,2 | 26,0 | 0,3 | 100,0 |
+| Provence-Alpes-Côte-d'Azur | 44,3 | 25,2 | 4,2 | 26,0 | 0,3 | 100,0 |
 | Total France métropolitaine (hors Alsace, Champagne-Ardenne et Poitou-Charentes) | 41,1 | 34,8 | 3,1 | 20,9 | 0,1 | 100,0 |
 | Guadeloupe | 49,6 | 46,7 | 3,6 | 0,0 | 0,0 | 100,0 |
 | Guyane | 74,0 | 16,5 | 0,0 | 9,5 | 0,0 | 100,0 |

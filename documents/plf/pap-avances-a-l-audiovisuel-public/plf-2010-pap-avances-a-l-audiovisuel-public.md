@@ -1404,8 +1404,7 @@ Le budget 2010 présenté ci-dessous est modifié par rapport aux lignes financi
 | Recettes Totales | 220,4 | 233,7 | 241,4 | 7,6 | 3,3% |
 | Programmes | 116,5 | 117,2 | 123,4 | 6,1 | 5,2% |
 | Dont plan de production et d'achats | 100,8 | 100,1 | 105,3 | 5,2 | 5,2% |
-| Dont autres dépenses de programmes (artistes- |  |  |  |  |  |
-| interprètes, droits d'auteurs, compte de soutien) | 15,6 | 17,2 | 18,1 | 0,9 | 5,5% |
+| Dont autres dépenses de programmes (artistes-interprètes, droits d'auteurs, compte de soutien) | 15,6 | 17,2 | 18,1 | 0,9 | 5,5% |
 | Dépenses liées aux programmes | 27,7 | 37,5 | 37,9 | 0,3 | 0,8% |
 | Dont Diffusion numérique | 3,8 | 5,4 | 5,9 | 0,5 | 8,8% |
 | Dont GIP | 0,1 | 0,7 | 4,4 | 3,7 | 570,8% |

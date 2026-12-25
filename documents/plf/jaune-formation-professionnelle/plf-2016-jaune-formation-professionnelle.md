@@ -2563,8 +2563,7 @@ En 2014, 158 600 jeunes de moins de 26 ans ont bénéficié d’une formation fi
 | Total Métropole (hors Ile-de-France, Champagne-Ardenne, Poitou-Charentes) | 407 782 | 149 839 | 36,7 |
 | Total DOM (hors Guyane) | 16 530 | 8 808 | 53,3 |
 | France entière (hors Ile-de-France, |  |  |  |
-| Champagne-Ardenne, Poitou- |  |  |  |
-| Charentes, Guyane) | 424 312*** | 158 647 | 37,4 |
+| Champagne-Ardenne, Poitou-Charentes, Guyane) | 424 312*** | 158 647 | 37,4 |
 <!-- /tableau -->
 
 Source : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Ile-de-France, Champagne-Ardenne, Poitou-Charentes, Guyane.
