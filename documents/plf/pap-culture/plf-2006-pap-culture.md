@@ -4462,41 +4462,36 @@ Consolidation des emplois
 
 #### Tableau des emplois des opérateurs – année 2004
 
-<!-- tableau id=p097-t557 pages=97 -->
+<!-- tableau id=p097-t557 pages=97-98 -->
 Tableau des emplois des opérateurs – année 2004
 
-|  | Détail des emplois 2004 rémunérés par les opérateurs | Emplois en ETPT |
-| --- | --- | --- |
-| Bibliothèque publique d’information |  | 14,6 |
-| Centre national du livre |  | 39 |
-| Comédie française |  | 373,94 |
-| Théâtre national de Chaillot |  | 137,2 |
-| Théâtre national de l’Odéon |  | 115 |
-| Théâtre national de la Colline |  | 95,5 |
-| Théâtre national de Strasbourg |  | 96,65 |
-| Opéra Comique |  | 104,9 |
-| Opéra national de Paris |  | 1537 |
-| Centre national de la Danse |  | 67 |
-| Ecole de danse de Nanterre |  | 47 |
-| Cité de la Musique |  | 199 |
-| Centre national de la chanson, des variétés et du jazz |  | 17,25 |
+| Détail des emplois 2004 rémunérés par les opérateurs | Emplois en ETPT |
+| --- | --- |
+| Bibliothèque publique d’information | 14,6 |
+| Centre national du livre | 39 |
+| Comédie française | 373,94 |
+| Théâtre national de Chaillot | 137,2 |
+| Théâtre national de l’Odéon | 115 |
+| Théâtre national de la Colline | 95,5 |
+| Théâtre national de Strasbourg | 96,65 |
+| Opéra Comique | 104,9 |
+| Opéra national de Paris | 1537 |
+| Centre national de la Danse | 67 |
+| Ecole de danse de Nanterre | 47 |
+| Cité de la Musique | 199 |
+| Centre national de la chanson, des variétés et du jazz | 17,25 |
+| Centre national de la cinématographie | 98 |
+| Centre national des arts plastiques | 0 |
+| Etablissement public du parc et de la grande halle de la Villette | 202 |
+| Ensemble intercontemporain | 49,5 |
+| Orchestre de Paris | 150 |
+| Centre national des arts du cirque | 40 |
+| Total | 3383,54 |
 <!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: PLF 2006 Programme 131 : Création -->
 <!-- pied-page: 98 -->
-
-<!-- tableau id=p098-t078 pages=98 -->
-|  | Détail des emplois 2004 rémunérés par les opérateurs | Emplois en ETPT | Emplois en ETPT |
-| --- | --- | --- | --- |
-| Centre national de la cinématographie |  |  | 98 |
-| Centre national des arts plastiques |  |  | 0 |
-| Etablissement public du parc et de la grande halle de la Villette |  |  | 202 |
-| Ensemble intercontemporain |  |  | 49,5 |
-| Orchestre de Paris |  |  | 150 |
-| Centre national des arts du cirque |  |  | 40 |
-|  | Total |  | 3383,54 |
-<!-- /tableau -->
 
 ### Présentation des principaux opérateurs
 
