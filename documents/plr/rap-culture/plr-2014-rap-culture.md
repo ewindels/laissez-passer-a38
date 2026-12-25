@@ -9465,22 +9465,23 @@ Titres 2 et hors titre 2, les écarts par rapport à la consommation par action,
 <!-- tableau id=p239-t148 pages=239 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 | Emplois (ETPT) | Réalisation › 2013 | Réalisation › 2013 |  | LFI › 2014 |  | Transferts de gestion 2014 | Transferts de gestion 2014 | Réalisation | Réalisation › 2014 | Réalisation | Écart à LFI › 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 1 |  | 2 |  |  | 3 |  | 4 |  |  | 5 |  | 5 - (3 + 4) |  |  |
-| Filière administrative |  |  | -25 |  | 4 108 |  |  | 4 262 |  | -22 |  |  | 4 161 |  | -79 | 250 822 105 |
-| Filière technique et d'enseignement |  |  | -3 |  | 2 648 |  |  | 2 579 |  | -3 |  |  | 2 641 |  | \+65 | 159 203 521 |
-| Filière d'accueil, de surveillance et magasinage |  |  |  |  | 1 843 |  |  | 1 933 |  |  |  |  | 1 906 |  | -27 | 114 913 826 |
-| Filière scientifique |  |  | -4 |  | 2 159 |  |  | 2 158 |  | -4 |  |  | 2 125 |  | -29 | 128 122 793 |
-| Total |  |  | -32 |  | 10 758 |  |  | 10 932 |  | -29 |  |  | 10 833 |  | -70 | 653 062 245 |
-| Catégorie d’emplois |  |  | Mesures de transfert |  | Mesures de périmètre |  |  | Corrections techniques |  | Total schéma d’emplois |  |  | dont EAP du schéma d’emplois |  |  | dont impact du schéma d’emplois |
-|  |  |  | en LFI |  | en LFI |  |  |  |  |  |  |  | 2013 sur |  | 2014 | 2014 sur 2014 |
-|  |  |  |  | 6 |  | 7 |  |  | 8 | (5-4)-(2-1)-(6+7+8) |  |  |  | (9) |  | (10) |
-| Filière administrative |  |  |  | \+16 |  | 0 |  |  | \+6 |  | \+28 |  |  | \+83 |  | -55 |
-| Filière technique et d'enseignement |  |  |  | \+38 |  | 0 |  |  | \+4 |  | -49 |  |  | -34 |  | -15 |
-| Filière d'accueil, de surveillance et magasinage |  |  |  | 0 |  | 0 |  |  | \+42 |  | \+21 |  |  | \+25 |  | -4 |
-| Filière scientifique |  |  |  | 0 |  | 0 |  |  | 0 |  | -34 |  |  | -13 |  | -21 |
-| Total |  |  |  | \+54 |  | 0 |  |  | \+52 |  | -34 |  |  | \+61 |  | -95 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Filière administrative | -25 | 4 108 | 4 262 | -22 | 4 161 | -79 | 250 822 105 |
+| Filière technique et d'enseignement | -3 | 2 648 | 2 579 | -3 | 2 641 | \+65 | 159 203 521 |
+| Filière d'accueil, de surveillance et magasinage |  | 1 843 | 1 933 |  | 1 906 | -27 | 114 913 826 |
+| Filière scientifique | -4 | 2 159 | 2 158 | -4 | 2 125 | -29 | 128 122 793 |
+| Total | -32 | 10 758 | 10 932 | -29 | 10 833 | -70 | 653 062 245 |
+<!-- /tableau -->
+
+<!-- tableau id=p239-t309 pages=239 -->
+| Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Filière administrative | \+16 | 0 | \+6 | \+28 | \+83 | -55 |
+| Filière technique et d'enseignement | \+38 | 0 | \+4 | -49 | -34 | -15 |
+| Filière d'accueil, de surveillance et magasinage | 0 | 0 | \+42 | \+21 | \+25 | -4 |
+| Filière scientifique | 0 | 0 | 0 | -34 | -13 | -21 |
+| Total | \+54 | 0 | \+52 | -34 | \+61 | -95 |
 <!-- /tableau -->
 
 Précisions méthodologiques

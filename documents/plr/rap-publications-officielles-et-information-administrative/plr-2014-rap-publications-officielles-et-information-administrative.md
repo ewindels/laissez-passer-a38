@@ -1747,24 +1747,25 @@ JUSTIFICATION AU PREMIER EURO
 <!-- /tableau -->
 
 <!-- tableau id=p058-t272 pages=58 -->
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 | Réalisation | LFI › 2014 |  | Transferts de gestion 2014 |  | Réalisation › 2014 | Réalisation › 2014 | Réalisation | 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses | Dépenses › Réalisation › 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 1 |  |  |  | 2 |  | 3 |  | 4 |  |  | 5 |  |  | 5 - (3 + 4) |  |  |
-| Catégorie A+ |  |  |  |  |  |  | 4 |  | 4 |  |  |  |  | 4 |  | 0 |  | 741 569 |
-| Catégorie A |  |  |  |  |  |  | 31 |  | 31 |  |  |  |  | 33 |  | \+2 |  | 3 222 214 |
-| Catégorie B |  |  |  |  |  |  | 16 |  | 16 |  |  |  |  | 16 |  | 0 |  | 1 039 894 |
-| Catégorie C |  |  |  |  |  |  | 45 |  | 50 |  |  |  |  | 45 |  | -5 |  | 2 482 031 |
-| Contractuels |  |  |  |  |  |  | 229 |  | 279 |  |  |  |  | 235 |  | -44 |  | 17 622 300 |
-| Total |  |  |  |  |  |  | 325 |  | 380 |  |  |  |  | 333 |  | -47 |  | 25 108 008 |
-| Catégorie d’emplois |  |  | Mesures de transfert |  |  |  | Mesures de périmètre |  | Corrections techniques |  | Total schéma d’emplois |  |  | dont EAP du schéma d’emplois |  |  | dont impact du schéma d’emplois |  |
-|  |  |  | en LFI |  |  |  | en LFI |  |  |  |  |  |  | 2013 sur 2014 |  |  | 2014 sur 2014 |  |
-|  |  |  |  | 6 |  |  |  | 7 |  | 8 | (5-4)-(2-1)-(6+7+8) |  |  |  |  | (9) |  | (10) |
-| Catégorie A+ |  |  |  |  |  |  |  |  |  |  |  | 0 |  |  |  |  |  |  |
-| Catégorie A |  |  |  |  |  |  |  |  |  |  |  | \+2 |  |  |  |  |  | \+2 |
-| Catégorie B |  |  |  |  |  |  |  |  |  |  |  | 0 |  |  |  |  |  |  |
-| Catégorie C |  |  |  |  |  |  |  |  |  |  |  | 0 |  |  |  |  |  |  |
-| Contractuels |  |  |  |  |  |  |  |  |  |  |  | \+6 |  |  |  |  |  | \+6 |
-| Total |  |  |  |  |  |  |  |  |  |  |  | \+8 |  |  |  |  |  | \+8 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ |  | 4 | 4 |  | 4 | 0 | 741 569 |
+| Catégorie A |  | 31 | 31 |  | 33 | \+2 | 3 222 214 |
+| Catégorie B |  | 16 | 16 |  | 16 | 0 | 1 039 894 |
+| Catégorie C |  | 45 | 50 |  | 45 | -5 | 2 482 031 |
+| Contractuels |  | 229 | 279 |  | 235 | -44 | 17 622 300 |
+| Total |  | 325 | 380 |  | 333 | -47 | 25 108 008 |
+<!-- /tableau -->
+
+<!-- tableau id=p058-t423 pages=58 -->
+| Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Catégorie A+ |  |  |  | 0 |  |  |
+| Catégorie A |  |  |  | \+2 |  | \+2 |
+| Catégorie B |  |  |  | 0 |  |  |
+| Catégorie C |  |  |  | 0 |  |  |
+| Contractuels |  |  |  | \+6 |  | \+6 |
+| Total |  |  |  | \+8 |  | \+8 |
 <!-- /tableau -->
 
 Précisions méthodologiques
