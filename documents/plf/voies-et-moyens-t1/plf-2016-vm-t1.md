@@ -122,12 +122,16 @@ Pour chacune des recettes, le document comprend trois parties : le retour sur l�
 Les prévisions de recettes de l’État pour 2015 et 2016 s’établissent comme suit dans le présent PLF. Les écarts à la prévision de la loi de finances initiale s’expliquent notamment par le rebasage découlant des résultats de l’exécution 2014 et par la révision à la baisse de l’élasticité des recettes fiscales nettes, qui passe de 0,9 à 0,8. Au total, le Gouvernement estime que les prévisions de recettes ainsi soumises à l’approbation de la représentation nationale sont prudentes.
 
 <!-- tableau id=p007-t428 pages=7 -->
-| En Md€ | Exécution 2014 | LFI 2015 Révisé 2015 Écarts LFI [1] [2] [2] - [1] | PLF 2016 (courant) [3] |
-| --- | --- | --- | --- |
-| Impôt net sur le revenu 69,2 68,9 69,6 0,7 72,3 Impôt net sur les sociétés 35,3 33,7 33,5 -0,3 32,9 Taxe intérieure de consommation sur les produits énergétiques 13,2 14,0 13,9 -0,1 15,6 Taxe sur la valeur ajoutée nette 138,4 142,6 141,5 -1,1 144,7 Autres recettes fiscales 18,2 19,8 19,7 -0,1 20,5 |  |  |  |
-| RECETTES FISCALES NETTES [1] | 274,3 | 279,1 278,2 -0,9 | 286,0 |
-| RECETTES NON FISCALES [2] | 13,9 | 14,2 14,1 -0,2 | 15,7 |
-| RECETTES DE L'ETAT [1] + [2] | 288,3 | 293,3 292,3 -1,0 | 301,7 |
+| En Md€ | Exécution 2014 | LFI 2015 [1] | Révisé 2015 [2] | Écarts LFI [2] - [1] | PLF 2016 (courant) [3] |
+| --- | --- | --- | --- | --- | --- |
+| Impôt net sur le revenu | 69,2 | 68,9 | 69,6 | 0,7 | 72,3 |
+| Impôt net sur les sociétés | 35,3 | 33,7 | 33,5 | -0,3 | 32,9 |
+| Taxe intérieure de consommation sur les produits énergétiques | 13,2 | 14,0 | 13,9 | -0,1 | 15,6 |
+| Taxe sur la valeur ajoutée nette | 138,4 | 142,6 | 141,5 | -1,1 | 144,7 |
+| Autres recettes fiscales | 18,2 | 19,8 | 19,7 | -0,1 | 20,5 |
+| RECETTES FISCALES NETTES [1] | 274,3 | 279,1 | 278,2 | -0,9 | 286,0 |
+| RECETTES NON FISCALES [2] | 13,9 | 14,2 | 14,1 | -0,2 | 15,7 |
+| RECETTES DE L'ETAT [1] + [2] | 288,3 | 293,3 | 292,3 | -1,0 | 301,7 |
 <!-- /tableau -->
 
 <!-- tableau id=p007-t593 pages=7 -->

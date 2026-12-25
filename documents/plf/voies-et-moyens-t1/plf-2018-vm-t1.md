@@ -116,12 +116,16 @@ Pour chacune des recettes, le document comprend trois éléments : le retour sur
 Les prévisions de recettes de l’État pour 2017 et 2018 s’établissent comme suit dans le présent PLF. Les écarts à la prévision de la loi de finances initiale s’expliquent notamment par le rebasage découlant des résultats de l’exécution 2016 et par la révision à la baisse des recettes issues de la lutte contre la fraude dans le cadre du Service de traitement des déclarations rectificatives (STDR). Au total, le Gouvernement estime que les prévisions de recettes ainsi soumises à l’approbation de la représentation nationale sont prudentes.
 
 <!-- tableau id=p007-t442 pages=7 -->
-| Md€ | Exécution 2016 | Révisé 2017 LFI 2017 (1) Écart (2) - (1) (2) | PLF 2018 courant |
-| --- | --- | --- | --- |
-| Impôt net sur le revenu 71,8 73,4 72,6 -0,8 72,7 Impôt net sur les sociétés 30,0 29,1 28,4 -0,7 25,3 Taxe intérieure de consommation sur les produits énergétiques (brute) 15,9 10,6 10,4 -0,2 13,3 Taxe sur la valeur ajoutée nette 144,4 149,3 150,5 1,2 152,8 Autres recettes fiscales nettes 22,0 30,0 28,2 -1,8 24,6 |  |  |  |
-| Recettes fiscales nettes (1) | 284,1 | 292,3 290,1 -2,3 | 288,8 |
-| Recettes non fiscales (2) | 16,2 | 14,5 13,0 -1,5 | 13,2 |
-| Recettes de l'État (1) + (2) | 300,3 | 306,9 303,1 -3,8 | 302,0 |
+| Md€ | Exécution 2016 | LFI 2017 (1) | Révisé 2017 (2) | Écart (2) - (1) | PLF 2018 courant |
+| --- | --- | --- | --- | --- | --- |
+| Impôt net sur le revenu | 71,8 | 73,4 | 72,6 | -0,8 | 72,7 |
+| Impôt net sur les sociétés | 30,0 | 29,1 | 28,4 | -0,7 | 25,3 |
+| Taxe intérieure de consommation sur les produits énergétiques (brute) | 15,9 | 10,6 | 10,4 | -0,2 | 13,3 |
+| Taxe sur la valeur ajoutée nette | 144,4 | 149,3 | 150,5 | 1,2 | 152,8 |
+| Autres recettes fiscales nettes | 22,0 | 30,0 | 28,2 | -1,8 | 24,6 |
+| Recettes fiscales nettes (1) | 284,1 | 292,3 | 290,1 | -2,3 | 288,8 |
+| Recettes non fiscales (2) | 16,2 | 14,5 | 13,0 | -1,5 | 13,2 |
+| Recettes de l'État (1) + (2) | 300,3 | 306,9 | 303,1 | -3,8 | 302,0 |
 <!-- /tableau -->
 
 <!-- tableau id=p007-t619 pages=7 -->

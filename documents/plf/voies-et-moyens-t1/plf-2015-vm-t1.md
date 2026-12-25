@@ -122,12 +122,16 @@ Pour chacune des recettes, le document comprend trois parties : le retour sur l�
 Les prévisions de recettes de l’État pour 2014 et 2015 s’établissent comme suit dans le présent PLF. Les écarts à la prévision de la loi de finances initiale s’expliquent notamment par le rebasage découlant des résultats de l’exécution 2013 et par la révision à la baisse des prévisions de croissance et d’inflation. Au total, le Gouvernement estime que les prévisions de recettes ainsi soumises à l’approbation de la représentation nationale sont prudentes.
 
 <!-- tableau id=p007-t430 pages=7 -->
-| En Md€ | LFR 2014 Révisé 2014 Écarts LFR [1] [2] [2] - [1] | PLF 2015 Evolution [3] [3] - [2] |
-| --- | --- | --- |
-| Impôt net sur le revenu 71,2 68,9 -2,3 69,5 0,6 Impôt net sur les sociétés 36,0 35,4 -0,5 33,1 -2,3 Taxe intérieure de consommation sur les produits énergétiques 13,6 13,4 -0,2 14,6 1,2 Taxe sur la valeur ajoutée nette 140,0 137,8 -2,2 142,6 4,8 Autres recettes fiscales 18,3 17,7 -0,6 19,1 1,4 |  |  |
-| › RECETTES FISCALES NETTES [1] | 279,0 273,2 -5,8 | 278,9 5,6 |
-| ›› RECETTES NON FISCALES [2] | 14,4 14,1 -0,3 | 13,7 -0,3 |
-| › RECETTES DE L'ETAT [1] + [2] | 293,4 287,3 -6,1 | 292,6 5,3 |
+| En Md€ | LFR 2014 [1] | Révisé 2014 [2] | Écarts LFR [2] - [1] | PLF 2015 [3] | Evolution [3] - [2] |
+| --- | --- | --- | --- | --- | --- |
+| Impôt net sur le revenu | 71,2 | 68,9 | -2,3 | 69,5 | 0,6 |
+| Impôt net sur les sociétés | 36,0 | 35,4 | -0,5 | 33,1 | -2,3 |
+| Taxe intérieure de consommation sur les produits énergétiques | 13,6 | 13,4 | -0,2 | 14,6 | 1,2 |
+| Taxe sur la valeur ajoutée nette | 140,0 | 137,8 | -2,2 | 142,6 | 4,8 |
+| Autres recettes fiscales | 18,3 | 17,7 | -0,6 | 19,1 | 1,4 |
+| RECETTES FISCALES NETTES [1] | 279,0 | 273,2 | -5,8 | 278,9 | 5,6 |
+| RECETTES NON FISCALES [2] | 14,4 | 14,1 | -0,3 | 13,7 | -0,3 |
+| RECETTES DE L'ETAT [1] + [2] | 293,4 | 287,3 | -6,1 | 292,6 | 5,3 |
 <!-- /tableau -->
 
 <!-- tableau id=p007-t597 pages=7 -->
