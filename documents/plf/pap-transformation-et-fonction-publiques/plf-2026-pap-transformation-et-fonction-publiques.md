@@ -1138,31 +1138,31 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p037-t674 pages=37-38 -->
+<!-- tableau id=p037-t674 pages=37-38 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre › LFI 2025 › PLF 2026 › Prévision indicative 2027 › Prévision indicative 2028 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 1 500 000 |  | 1 500 000 |  |
-| + | 1 500 000 |  | 1 500 000 |  |
-| + | 1 500 000 |  | 1 500 000 |  |
-| + | 1 500 000 |  | 1 500 000 |  |
-| 3 - Dépenses de fonctionnement | 45 592 318 |  | 49 784 424 |  |
-| + | 36 260 000 |  | 29 260 000 |  |
-| + | 15 260 000 |  | 17 260 000 |  |
-| + | 15 260 000 |  | 15 260 000 |  |
-| 5 - Dépenses d’investissement | 6 274 052 |  | 21 173 216 |  |
-| + | 5 500 000 |  | 8 500 000 |  |
-| + | 2 500 000 |  | 2 500 000 |  |
-| + | 2 500 000 |  | 2 500 000 |  |
-| 6 - Dépenses d’intervention | 17 650 000 |  | 30 650 000 |  |
-| + | 690 000 |  | 690 000 |  |
-| + | 690 000 |  | 690 000 |  |
-| + | 690 000 |  | 690 000 |  |
-| Totaux | 71 016 370 |  | 103 107 640 |  |
-| + | 43 950 000 |  | 39 950 000 |  |
-| + | 19 950 000 |  | 21 950 000 |  |
-| + | 19 950 000 |  | 19 950 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2025 | 1 500 000 |  | 1 500 000 |  |
+| + | PLF 2026 | 1 500 000 |  | 1 500 000 |  |
+| + | Prévision indicative 2027 | 1 500 000 |  | 1 500 000 |  |
+| + | Prévision indicative 2028 | 1 500 000 |  | 1 500 000 |  |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 45 592 318 |  | 49 784 424 |  |
+| + | PLF 2026 | 36 260 000 |  | 29 260 000 |  |
+| + | Prévision indicative 2027 | 15 260 000 |  | 17 260 000 |  |
+| + | Prévision indicative 2028 | 15 260 000 |  | 15 260 000 |  |
+| 5 - Dépenses d’investissement | LFI 2025 | 6 274 052 |  | 21 173 216 |  |
+| + | PLF 2026 | 5 500 000 |  | 8 500 000 |  |
+| + | Prévision indicative 2027 | 2 500 000 |  | 2 500 000 |  |
+| + | Prévision indicative 2028 | 2 500 000 |  | 2 500 000 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 17 650 000 |  | 30 650 000 |  |
+| + | PLF 2026 | 690 000 |  | 690 000 |  |
+| + | Prévision indicative 2027 | 690 000 |  | 690 000 |  |
+| + | Prévision indicative 2028 | 690 000 |  | 690 000 |  |
+| Totaux | LFI 2025 | 71 016 370 |  | 103 107 640 |  |
+| + | PLF 2026 | 43 950 000 |  | 39 950 000 |  |
+| + | Prévision indicative 2027 | 19 950 000 |  | 21 950 000 |  |
+| + | Prévision indicative 2028 | 19 950 000 |  | 19 950 000 |  |
 <!-- /tableau -->
 
 <!-- p. 38 -->
