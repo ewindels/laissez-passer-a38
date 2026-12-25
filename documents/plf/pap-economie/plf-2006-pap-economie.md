@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 62
+    tableau: p062-t103
+    cellule: [Totaux, "LFI 2005 › Autorisations d’engagement"]
+    imprime: "62 022 679"
+    correct: "62 022 769"
+    motif: total incohérent (23 330 585 + 38 692 184 = 62 022 769)
 ---
 
 <!-- p. 1 -->
@@ -2620,16 +2626,16 @@ Elles mettent en œuvre un plan stratégique baptisé OSEM (Orientations straté
 <!-- tableau id=p062-t103 pages=62 -->
 Financements de l’État
 
-|  | Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n° 05 : Offre de formation aux entreprises |  |  |  |  | 23 330 585 |  | 24 830 585 |  | 25 122 615 | 24 872 615 |
-| Subventions pour charges de service public (hors personnels pris en charge sur le budget de l’État) |  |  |  | 20 986 585 22 486 585 |  |  |  | 22 742 585 22 492 585 |  |  |
-| › Transferts ou dotations |  |  |  |  | 2 344 000 |  | 2 344 000 |  | 2 380 030 | 2 380 030 |
-| › | Programme192:Recherche industrielle |  |  | 38 692 184 |  | 38 692 184 |  | 42 477 802 |  | 42 477 802 |
-| › | Action n° 01 : Recherche publique sur les technologies de base |  |  | 38 692 184 |  | 38 692 184 |  | 42 477 802 |  | 42 477 802 |
-| › | Subventions pour charges de service public |  |  | 34 516 878 |  | 34 516 878 |  | 42 477 802 |  | 42 477 802 |
-| › | Transferts ou dotations |  |  |  | 4 175 306 |  | 4 175 306 |  | 0 | 0 |
-|  | Totaux |  |  |  | 62 022 679 |  | 63 522 769 |  | 67 600 417 | 67 350 417 |
+| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n° 05 : Offre de formation aux entreprises |  |  | 23 330 585 | 24 830 585 | 25 122 615 | 24 872 615 |
+| › Subventions pour charges de service public (hors personnels pris en charge sur le budget de l’État) |  |  | 20 986 585 | 22 486 585 | 22 742 585 | 22 492 585 |
+| › Transferts ou dotations |  |  | 2 344 000 | 2 344 000 | 2 380 030 | 2 380 030 |
+| Programme 192 : Recherche industrielle |  |  | 38 692 184 | 38 692 184 | 42 477 802 | 42 477 802 |
+| › Action n° 01 : Recherche publique sur les technologies de base |  |  | 38 692 184 | 38 692 184 | 42 477 802 | 42 477 802 |
+| ›› Subventions pour charges de service public |  |  | 34 516 878 | 34 516 878 | 42 477 802 | 42 477 802 |
+| ›› Transferts ou dotations |  |  | 4 175 306 | 4 175 306 | 0 | 0 |
+| Totaux |  |  | 62 022 679 | 63 522 769 | 67 600 417 | 67 350 417 |
 <!-- /tableau -->
 
 ###### Budget de l’opérateur (2005)
