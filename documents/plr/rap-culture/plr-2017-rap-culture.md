@@ -1480,15 +1480,15 @@ La construction du centre de conservation et de ressources (CCR) du Musée des c
 
 Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse suite à la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l’issue de celui-ci en 2037.
 
-<!-- tableau id=p054-t565 pages=54 -->
-| AE CP | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 700 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 3 600 000 | 3 700 000 | 1 200 000 | 1 200 000 | 1 200 000 | 1 100 000 | 1 200 000 | 1 200 000 | 21 500 000 |
-| Fonctionnement | 3 030 000 | 2 780 000 | 1 200 000 | 1 550 000 | 1 330 000 | 1 230 000 | 1 330 000 | 1 330 000 | 27 400 000 |
-| + | 3 030 000 | 2 780 000 | 1 200 000 | 1 550 000 | 1 330 000 | 1 230 000 | 1 330 000 | 1 330 000 | 27 400 000 |
-| Financement | 2 620 000 | 2 610 000 | 870 000 | 880 000 | 870 000 | 870 000 | 870 000 | 870 000 | 15 780 000 |
-| + | 2 620 000 | 2 610 000 | 870 000 | 880 000 | 870 000 | 870 000 | 870 000 | 870 000 | 15 780 000 |
+<!-- tableau id=p054-t565 pages=54 lignes=AE|CP -->
+|  |  | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 34 700 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 3 600 000 | 3 700 000 | 1 200 000 | 1 200 000 | 1 200 000 | 1 100 000 | 1 200 000 | 1 200 000 | 21 500 000 |
+| Fonctionnement | AE | 3 030 000 | 2 780 000 | 1 200 000 | 1 550 000 | 1 330 000 | 1 230 000 | 1 330 000 | 1 330 000 | 27 400 000 |
+| + | CP | 3 030 000 | 2 780 000 | 1 200 000 | 1 550 000 | 1 330 000 | 1 230 000 | 1 330 000 | 1 330 000 | 27 400 000 |
+| Financement | AE | 2 620 000 | 2 610 000 | 870 000 | 880 000 | 870 000 | 870 000 | 870 000 | 870 000 | 15 780 000 |
+| + | CP | 2 620 000 | 2 610 000 | 870 000 | 880 000 | 870 000 | 870 000 | 870 000 | 870 000 | 15 780 000 |
 <!-- /tableau -->
 
 <!-- p. 55 -->

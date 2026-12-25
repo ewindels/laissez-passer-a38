@@ -185,17 +185,17 @@ L’Institut national de la statistique et des études économiques (INSEE) dév
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p010-t241 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t241 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 19 : Soutenir le déploiement du très haut débit | 0 | 3 |
-| + | 0 | 440 |
-| Déploiement du très haut débit ( Ancrer la compétitivité sur l’innovation ) | 0 | 3 |
-| + | 0 | 440 |
-| Total | 0 | 3 |
-| + | 0 | 440 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 19 : Soutenir le déploiement du très haut débit | AE | 0 | 3 |
+| + | CP | 0 | 440 |
+| Déploiement du très haut débit ( Ancrer la compétitivité sur l’innovation ) | AE | 0 | 3 |
+| + | CP | 0 | 440 |
+| Total | AE | 0 | 3 |
+| + | CP | 0 | 440 |
 <!-- /tableau -->
 
 Le Grand plan d’investissement (Initiative 19) poursuit le soutien au déploiement du réseau très haut débit sur tout le territoire à horizon 2022. Comme l’indique le rapport remis par M. Pisani-Ferry au Premier   ministre en septembre 2017, il s’agit dans un premier temps, d’engager les crédits restants et d’assurer les décaissements sur le programme 343. Dans un second temps, il s’agira « de déterminer les besoins complémentaires d’investissements, au-delà de l’objectif de 2022 et de l’enveloppe initiale de 3,3 milliards d’euros, afin de finaliser la couverture en très haut débit. Cette discussion se fera avec les collectivités territoriales, les cofinanceurs publics, les opérateurs télécoms et les partenaires privés. Les nouveaux projets capitaliseront sur les exemples passés pour proposer des modèles de financement durables, à fort effet de levier.»

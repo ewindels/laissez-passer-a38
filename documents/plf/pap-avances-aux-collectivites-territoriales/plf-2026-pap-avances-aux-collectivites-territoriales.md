@@ -298,19 +298,19 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p015-t239 pages=15 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités | 6 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
-| + | 6 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
-| régies par l’article 74 de la Constitution |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 6 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
-| + | 6 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, | 134 087 586 081 | 134 087 586 081 |  | 134 087 586 081 | 135 395 446 995 |
-| + | 134 087 586 081 | 134 087 586 081 |  | 134 087 586 081 | 135 395 446 995 |
-| établissements et divers organismes |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 134 087 586 081 | 134 087 586 081 |  | 134 087 586 081 | 135 395 446 995 |
-| + | 134 087 586 081 | 134 087 586 081 |  | 134 087 586 081 | 135 395 446 995 |
+<!-- tableau id=p015-t239 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités | AE | 6 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
+| + | CP | 6 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
+| régies par l’article 74 de la Constitution |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 6 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
+| + | CP | 6 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, | AE | 134 087 586 081 | 134 087 586 081 |  | 134 087 586 081 | 135 395 446 995 |
+| + | CP | 134 087 586 081 | 134 087 586 081 |  | 134 087 586 081 | 135 395 446 995 |
+| établissements et divers organismes |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 134 087 586 081 | 134 087 586 081 |  | 134 087 586 081 | 135 395 446 995 |
+| + | CP | 134 087 586 081 | 134 087 586 081 |  | 134 087 586 081 | 135 395 446 995 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

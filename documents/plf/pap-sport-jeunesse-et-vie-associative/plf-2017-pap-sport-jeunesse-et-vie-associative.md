@@ -1092,15 +1092,15 @@ Ce PPP, signé le 21 décembre 2006 par l’État et le groupement Sport Partena
 <!-- p. 44 -->
 <!-- entete-page: 44 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-<!-- tableau id=p044-t139 pages=44 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 84,4 | 0 | 0 | 0 | 0 | 13,5 | 97,9 |
-| + | 35 | 1,5 | 1,6 | 1,7 | 1,8 | 45,5 | 87,1 |
-| Fonctionnement | 61,2 | 8,8 | 9,2 | 9,2 | 9,2 | 156,7 | 254,3 |
-| + | 60,7 | 9 | 9,4 | 9,4 | 9,2 | 156,7 | 254,3 |
-| Financement | 16,2 | 2,8 | 2,7 | 2,6 | 2,5 | 27,6 | 54,4 |
-| + | 16,2 | 2,8 | 2,7 | 2,6 | 2,5 | 27,6 | 54,4 |
+<!-- tableau id=p044-t139 pages=44 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 84,4 | 0 | 0 | 0 | 0 | 13,5 | 97,9 |
+| + | Crédits de paiement | 35 | 1,5 | 1,6 | 1,7 | 1,8 | 45,5 | 87,1 |
+| Fonctionnement | Autorisations d’engagement | 61,2 | 8,8 | 9,2 | 9,2 | 9,2 | 156,7 | 254,3 |
+| + | Crédits de paiement | 60,7 | 9 | 9,4 | 9,4 | 9,2 | 156,7 | 254,3 |
+| Financement | Autorisations d’engagement | 16,2 | 2,8 | 2,7 | 2,6 | 2,5 | 27,6 | 54,4 |
+| + | Crédits de paiement | 16,2 | 2,8 | 2,7 | 2,6 | 2,5 | 27,6 | 54,4 |
 <!-- /tableau -->
 
 ### Périmètre et état d’avancement du projet

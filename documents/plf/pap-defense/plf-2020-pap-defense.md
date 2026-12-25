@@ -9281,17 +9281,17 @@ Le montant total du contrat, c'est-à-dire le cumul des redevances sur vingt-sep
 
 Les travaux des deux phases (construction du bâtiment ministère et rénovation de bâtiments de la parcelle Est) ont été menés à bien. Ils sont finalisés depuis 2018.
 
-<!-- tableau id=p259-t490 pages=259 unite="(en millions d'euros)" -->
+<!-- tableau id=p259-t490 pages=259 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 Les crédits 2019 et ceux programmés en 2020 portent sur le financement des différentes redevances (exploitation, mobilières et immobilières) et divers travaux d’adaptation des locaux.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0,0 | 762,4 | 10,1 | 0,0 | 0,0 | 0,0 | 772,5 |
-| + | 0,0 | 0,0 | 50,1 | 722,4 | 0,0 | 0,0 | 772,5 |
-| Fonctionnement | 0,0 | 183,6 | 143,6 | 0,0 | 0,0 | 0,0 | 327,2 |
-| + | 0,0 | 0,0 | 143,8 | 183,4 | 0,0 | 0,0 | 327,2 |
-| Financement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 0,0 | 762,4 | 10,1 | 0,0 | 0,0 | 0,0 | 772,5 |
+| + | Crédits de paiement | 0,0 | 0,0 | 50,1 | 722,4 | 0,0 | 0,0 | 772,5 |
+| Fonctionnement | Autorisations d'engagement | 0,0 | 183,6 | 143,6 | 0,0 | 0,0 | 0,0 | 327,2 |
+| + | Crédits de paiement | 0,0 | 0,0 | 143,8 | 183,4 | 0,0 | 0,0 | 327,2 |
+| Financement | Autorisations d'engagement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| + | Crédits de paiement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 <!-- /tableau -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)

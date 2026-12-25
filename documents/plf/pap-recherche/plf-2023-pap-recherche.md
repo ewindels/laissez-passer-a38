@@ -1105,45 +1105,45 @@ Les prévisions indiquées dans le tableau ci-dessus ont été établies en tena
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
-<!-- tableau id=p031-t250 pages=31 -->
-| Programme ou type de dépense AE CP | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 150 – Formations supérieures et recherche universitaire | 14 157 715 162 | 14 160 219 812 | 30 000 000 | 14 190 219 812 | 15 205 807 643 |
-| + | 14 210 333 162 | 14 212 837 812 | 30 000 000 | 14 242 837 812 | 14 907 800 643 |
-| › Dépenses de personnel (Titre 2) | 416 934 735 | 416 934 735 |  | 416 934 735 | 422 468 964 |
-| + | 416 934 735 | 416 934 735 |  | 416 934 735 | 422 468 964 |
-| › Autres dépenses (Hors titre 2) | 13 740 780 427 | 13 743 285 077 | 30 000 000 | 13 773 285 077 | 14 783 338 679 |
-| + | 13 793 398 427 | 13 795 903 077 | 30 000 000 | 13 825 903 077 | 14 485 331 679 |
-| 231 – Vie étudiante | 3 088 989 689 | 3 088 988 669 | 85 645 174 | 3 174 633 843 | 3 136 414 445 |
-| + | 3 079 959 689 | 3 079 958 669 | 85 645 174 | 3 165 603 843 | 3 130 191 945 |
-| › Autres dépenses (Hors titre 2) | 3 088 989 689 | 3 088 988 669 | 85 645 174 | 3 174 633 843 | 3 136 414 445 |
-| + | 3 079 959 689 | 3 079 958 669 | 85 645 174 | 3 165 603 843 | 3 130 191 945 |
-| 172 – Recherches scientifiques et technologiques pluridisciplinaires | 7 720 460 044 | 7 740 247 222 | 80 000 000 | 7 820 247 222 | 8 070 807 751 |
-| + | 7 483 388 186 | 7 503 175 364 | 80 000 000 | 7 583 175 364 | 7 833 527 751 |
-| › Autres dépenses (Hors titre 2) | 7 720 460 044 | 7 740 247 222 | 80 000 000 | 7 820 247 222 | 8 070 807 751 |
-| + | 7 483 388 186 | 7 503 175 364 | 80 000 000 | 7 583 175 364 | 7 833 527 751 |
-| 193 – Recherche spatiale | 1 662 286 109 | 1 642 286 109 | 16 381 885 | 1 658 667 994 | 1 865 683 825 |
-| + | 1 662 286 109 | 1 642 286 109 | 16 381 885 | 1 658 667 994 | 1 865 683 825 |
-| › Autres dépenses (Hors titre 2) | 1 662 286 109 | 1 642 286 109 | 16 381 885 | 1 658 667 994 | 1 865 683 825 |
-| + | 1 662 286 109 | 1 642 286 109 | 16 381 885 | 1 658 667 994 | 1 865 683 825 |
-| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 1 614 122 374 | 1 614 122 374 | 12 099 982 | 1 626 222 356 | 1 675 829 878 |
-| + | 1 729 120 775 | 1 729 120 775 | 12 099 982 | 1 741 220 757 | 1 800 829 878 |
-| › Autres dépenses (Hors titre 2) | 1 614 122 374 | 1 614 122 374 | 12 099 982 | 1 626 222 356 | 1 675 829 878 |
-| + | 1 729 120 775 | 1 729 120 775 | 12 099 982 | 1 741 220 757 | 1 800 829 878 |
-| 192 – Recherche et enseignement supérieur en matière économique et industrielle | 619 580 262 | 619 580 262 | 7 147 011 | 626 727 273 | 681 599 180 |
-| + | 692 485 405 | 692 485 405 | 7 147 011 | 699 632 416 | 693 736 238 |
-| › Autres dépenses (Hors titre 2) | 619 580 262 | 619 580 262 | 7 147 011 | 626 727 273 | 681 599 180 |
-| + | 692 485 405 | 692 485 405 | 7 147 011 | 699 632 416 | 693 736 238 |
-| 191 – Recherche duale (civile et militaire) |  |  |  |  | 150 019 167 |
-| + |  |  |  |  | 150 019 167 |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 150 019 167 |
-| + |  |  |  |  | 150 019 167 |
-| 142 – Enseignement supérieur et recherche agricoles | 382 498 634 | 382 498 634 | 3 435 263 | 385 933 897 | 426 488 676 |
-| + | 377 978 973 | 377 978 973 | 3 435 263 | 381 414 236 | 424 396 462 |
-| › Dépenses de personnel (Titre 2) | 238 091 238 | 238 091 238 |  | 238 091 238 | 251 492 994 |
-| + | 238 091 238 | 238 091 238 |  | 238 091 238 | 251 492 994 |
-| › Autres dépenses (Hors titre 2) | 144 407 396 | 144 407 396 | 3 435 263 | 147 842 659 | 174 995 682 |
-| + | 139 887 735 | 139 887 735 | 3 435 263 | 143 322 998 | 172 903 468 |
+<!-- tableau id=p031-t250 pages=31 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 150 – Formations supérieures et recherche universitaire | AE | 14 157 715 162 | 14 160 219 812 | 30 000 000 | 14 190 219 812 | 15 205 807 643 |
+| + | CP | 14 210 333 162 | 14 212 837 812 | 30 000 000 | 14 242 837 812 | 14 907 800 643 |
+| › Dépenses de personnel (Titre 2) | AE | 416 934 735 | 416 934 735 |  | 416 934 735 | 422 468 964 |
+| + | CP | 416 934 735 | 416 934 735 |  | 416 934 735 | 422 468 964 |
+| › Autres dépenses (Hors titre 2) | AE | 13 740 780 427 | 13 743 285 077 | 30 000 000 | 13 773 285 077 | 14 783 338 679 |
+| + | CP | 13 793 398 427 | 13 795 903 077 | 30 000 000 | 13 825 903 077 | 14 485 331 679 |
+| 231 – Vie étudiante | AE | 3 088 989 689 | 3 088 988 669 | 85 645 174 | 3 174 633 843 | 3 136 414 445 |
+| + | CP | 3 079 959 689 | 3 079 958 669 | 85 645 174 | 3 165 603 843 | 3 130 191 945 |
+| › Autres dépenses (Hors titre 2) | AE | 3 088 989 689 | 3 088 988 669 | 85 645 174 | 3 174 633 843 | 3 136 414 445 |
+| + | CP | 3 079 959 689 | 3 079 958 669 | 85 645 174 | 3 165 603 843 | 3 130 191 945 |
+| 172 – Recherches scientifiques et technologiques pluridisciplinaires | AE | 7 720 460 044 | 7 740 247 222 | 80 000 000 | 7 820 247 222 | 8 070 807 751 |
+| + | CP | 7 483 388 186 | 7 503 175 364 | 80 000 000 | 7 583 175 364 | 7 833 527 751 |
+| › Autres dépenses (Hors titre 2) | AE | 7 720 460 044 | 7 740 247 222 | 80 000 000 | 7 820 247 222 | 8 070 807 751 |
+| + | CP | 7 483 388 186 | 7 503 175 364 | 80 000 000 | 7 583 175 364 | 7 833 527 751 |
+| 193 – Recherche spatiale | AE | 1 662 286 109 | 1 642 286 109 | 16 381 885 | 1 658 667 994 | 1 865 683 825 |
+| + | CP | 1 662 286 109 | 1 642 286 109 | 16 381 885 | 1 658 667 994 | 1 865 683 825 |
+| › Autres dépenses (Hors titre 2) | AE | 1 662 286 109 | 1 642 286 109 | 16 381 885 | 1 658 667 994 | 1 865 683 825 |
+| + | CP | 1 662 286 109 | 1 642 286 109 | 16 381 885 | 1 658 667 994 | 1 865 683 825 |
+| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | AE | 1 614 122 374 | 1 614 122 374 | 12 099 982 | 1 626 222 356 | 1 675 829 878 |
+| + | CP | 1 729 120 775 | 1 729 120 775 | 12 099 982 | 1 741 220 757 | 1 800 829 878 |
+| › Autres dépenses (Hors titre 2) | AE | 1 614 122 374 | 1 614 122 374 | 12 099 982 | 1 626 222 356 | 1 675 829 878 |
+| + | CP | 1 729 120 775 | 1 729 120 775 | 12 099 982 | 1 741 220 757 | 1 800 829 878 |
+| 192 – Recherche et enseignement supérieur en matière économique et industrielle | AE | 619 580 262 | 619 580 262 | 7 147 011 | 626 727 273 | 681 599 180 |
+| + | CP | 692 485 405 | 692 485 405 | 7 147 011 | 699 632 416 | 693 736 238 |
+| › Autres dépenses (Hors titre 2) | AE | 619 580 262 | 619 580 262 | 7 147 011 | 626 727 273 | 681 599 180 |
+| + | CP | 692 485 405 | 692 485 405 | 7 147 011 | 699 632 416 | 693 736 238 |
+| 191 – Recherche duale (civile et militaire) | AE |  |  |  |  | 150 019 167 |
+| + | CP |  |  |  |  | 150 019 167 |
+| › Autres dépenses (Hors titre 2) | AE |  |  |  |  | 150 019 167 |
+| + | CP |  |  |  |  | 150 019 167 |
+| 142 – Enseignement supérieur et recherche agricoles | AE | 382 498 634 | 382 498 634 | 3 435 263 | 385 933 897 | 426 488 676 |
+| + | CP | 377 978 973 | 377 978 973 | 3 435 263 | 381 414 236 | 424 396 462 |
+| › Dépenses de personnel (Titre 2) | AE | 238 091 238 | 238 091 238 |  | 238 091 238 | 251 492 994 |
+| + | CP | 238 091 238 | 238 091 238 |  | 238 091 238 | 251 492 994 |
+| › Autres dépenses (Hors titre 2) | AE | 144 407 396 | 144 407 396 | 3 435 263 | 147 842 659 | 174 995 682 |
+| + | CP | 139 887 735 | 139 887 735 | 3 435 263 | 143 322 998 | 172 903 468 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -3046,17 +3046,17 @@ MESURES CATÉGORIELLES
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "RECHERCHE - CITE SCIENTIFIQUE"
 
-<!-- tableau id=p079-t298 pages=79 unite="(en millions d'euros)" -->
+<!-- tableau id=p079-t298 pages=79 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "RECHERCHE - CITE SCIENTIFIQUE"
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 39,54 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 39,54 |
-| + | 2,73 | 1,47 | 1,34 | 1,34 | 1,32 | 31,35 | 39,54 |
-| Fonctionnement | 2,78 | 0,35 | 0,41 | 0,42 | 0,49 | 17,33 | 21,78 |
-| + | 2,78 | 0,35 | 0,41 | 0,42 | 0,49 | 17,33 | 21,78 |
-| Financement | 1,26 | 0,91 | 1,07 | 0,86 | 0,83 | 12,53 | 17,47 |
-| + | 1,26 | 0,91 | 1,07 | 0,86 | 0,83 | 12,53 | 17,47 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 39,54 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 39,54 |
+| + | CP | 2,73 | 1,47 | 1,34 | 1,34 | 1,32 | 31,35 | 39,54 |
+| Fonctionnement | AE | 2,78 | 0,35 | 0,41 | 0,42 | 0,49 | 17,33 | 21,78 |
+| + | CP | 2,78 | 0,35 | 0,41 | 0,42 | 0,49 | 17,33 | 21,78 |
+| Financement | AE | 1,26 | 0,91 | 1,07 | 0,86 | 0,83 | 12,53 | 17,47 |
+| + | CP | 1,26 | 0,91 | 1,07 | 0,86 | 0,83 | 12,53 | 17,47 |
 <!-- /tableau -->
 
 Le contrat de partenariat « recherche-cité scientifique » fait partie de l’Opération Campus Grand Lille financée sur crédits budgétaires. Il a été signé par la COMUE Université Lille Nord de France en octobre 2016 pour une durée de travaux de 31 mois et d’exploitation de 25 ans. Depuis la dissolution de la COMUE Université Lille Nord de France fin 2019, le marché est porté par l’université de Lille.
@@ -3080,17 +3080,17 @@ En 2023, les crédits à verser par le MESR sont estimés à 1,34 M€ en CP po
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR PARIS-EST
 
-<!-- tableau id=p080-t164 pages=80 unite="(en millions d'euros)" -->
+<!-- tableau id=p080-t164 pages=80 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR PARIS-EST
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 55,42 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 55,42 |
-| + | 2,03 | 1,85 | 1,87 | 1,97 | 1,97 | 45,73 | 55,42 |
-| Fonctionnement | 1,07 | 0,54 | 0,49 | 0,55 | 0,55 | 11,55 | 14,74 |
-| + | 1,07 | 0,54 | 0,49 | 0,55 | 0,55 | 11,55 | 14,74 |
-| Financement | 1,24 | 0,55 | 0,67 | 0,70 | 0,70 | 11,18 | 15,03 |
-| + | 1,24 | 0,55 | 0,67 | 0,70 | 0,70 | 11,18 | 15,03 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 55,42 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 55,42 |
+| + | CP | 2,03 | 1,85 | 1,87 | 1,97 | 1,97 | 45,73 | 55,42 |
+| Fonctionnement | AE | 1,07 | 0,54 | 0,49 | 0,55 | 0,55 | 11,55 | 14,74 |
+| + | CP | 1,07 | 0,54 | 0,49 | 0,55 | 0,55 | 11,55 | 14,74 |
+| Financement | AE | 1,24 | 0,55 | 0,67 | 0,70 | 0,70 | 11,18 | 15,03 |
+| + | CP | 1,24 | 0,55 | 0,67 | 0,70 | 0,70 | 11,18 | 15,03 |
 <!-- /tableau -->
 
 L’opération campus prometteur Paris-Est s’est traduite par la signature d’un contrat de partenariat par l’université Paris-Est-Marne-la-Vallée (UPEMV) le 25 juillet 2016 avec la société Univallée (groupement Demathieu et Bard immobilier / FIDEPPP2 / Demathieu et Bard groupe / IDEX énergie) pour une durée de 28 ans (36 mois de travaux et 25 ans d’exploitation).
@@ -3105,17 +3105,17 @@ En 2023, les crédits à verser par le MESR sont estimés à 1,97 M€ en CP po
 
 ##### MARCHÉ DE PARTENARIAT / MUSEUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
 
-<!-- tableau id=p080-t568 pages=80 unite="(en millions d'euros)" -->
+<!-- tableau id=p080-t568 pages=80 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / MUSEUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 30,00 |
-| + | 30,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 30,00 |
-| Fonctionnement | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| Financement | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 30,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 30,00 |
+| + | CP | 30,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 30,00 |
+| Fonctionnement | AE | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| + | CP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Financement | AE | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| + | CP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
 
 Le contrat de partenariat portant sur la rénovation du parc zoologique de Paris implanté dans le bois de Vincennes est un « PPP historique ». Il a été signé par le MNHN le 24 février 2010 avec la société CHRYSALYS SAS composée, lors de la signature du contrat, des filiales du groupe Bouygues (Bouygues Bâtiment Île de F rance, SODEARIF, Exprimm), le Fideppp, la Caisse des dépôts, Icade) pour une phase d’exploitation de 25 ans.
@@ -3129,17 +3129,17 @@ Après une période de travaux démarrée en septembre 2011, le parc zoologique 
 
 ##### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
 
-<!-- tableau id=p081-t282 pages=81 unite="(en millions d'euros)" -->
+<!-- tableau id=p081-t282 pages=81 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 165,08 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 165,08 |
-| + | 43,01 | 4,23 | 4,25 | 4,50 | 4,60 | 104,49 | 165,08 |
-| Fonctionnement | 19,76 | 2,48 | 2,46 | 2,30 | 2,40 | 44,10 | 73,50 |
-| + | 19,76 | 2,48 | 2,46 | 2,30 | 2,40 | 44,10 | 73,50 |
-| Financement | 40,89 | 4,66 | 4,70 | 4,90 | 4,90 | 85,75 | 145,81 |
-| + | 40,89 | 4,66 | 4,70 | 4,90 | 4,90 | 85,75 | 145,81 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 165,08 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 165,08 |
+| + | CP | 43,01 | 4,23 | 4,25 | 4,50 | 4,60 | 104,49 | 165,08 |
+| Fonctionnement | AE | 19,76 | 2,48 | 2,46 | 2,30 | 2,40 | 44,10 | 73,50 |
+| + | CP | 19,76 | 2,48 | 2,46 | 2,30 | 2,40 | 44,10 | 73,50 |
+| Financement | AE | 40,89 | 4,66 | 4,70 | 4,90 | 4,90 | 85,75 | 145,81 |
+| + | CP | 40,89 | 4,66 | 4,70 | 4,90 | 4,90 | 85,75 | 145,81 |
 <!-- /tableau -->
 
 Le contrat de partenariat signé le 24 juillet 2009 d’une durée de 30 ans, par l’université Denis Diderot (fusionnée depuis le 1er janvier 2020 avec l’université Paris V-Descartes et l’IPG au sein de l’université Paris Cité) est un « PPP historique ». Il a été confié au groupement UNICITE, composé lors de la signature du contrat de filiales de VINCI Construction France (GTM Bâtiment et SICRA), de GDF-Suez (Cofely), de Barclays Private Équity et de FIDEPPP (Caisses d’Épargne).
@@ -3152,17 +3152,17 @@ En 2023, les crédits à verser par le MESR sont estimés à 4,5 M€ en CP pou
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - UFR "MIM"
 
-<!-- tableau id=p081-t670 pages=81 unite="(en millions d'euros)" -->
+<!-- tableau id=p081-t670 pages=81 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - UFR "MIM"
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 36,84 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 36,84 |
-| + | 4,57 | 1,34 | 1,36 | 1,60 | 1,58 | 26,39 | 36,84 |
-| Fonctionnement | 2,56 | 0,57 | 0,57 | 0,51 | 0,52 | 12,59 | 17,31 |
-| + | 2,56 | 0,57 | 0,57 | 0,51 | 0,52 | 12,59 | 17,31 |
-| Financement | 2,00 | 0,56 | 0,55 | 0,56 | 0,56 | 4,91 | 9,13 |
-| + | 2,00 | 0,56 | 0,55 | 0,56 | 0,56 | 4,91 | 9,13 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 36,84 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 36,84 |
+| + | CP | 4,57 | 1,34 | 1,36 | 1,60 | 1,58 | 26,39 | 36,84 |
+| Fonctionnement | AE | 2,56 | 0,57 | 0,57 | 0,51 | 0,52 | 12,59 | 17,31 |
+| + | CP | 2,56 | 0,57 | 0,57 | 0,51 | 0,52 | 12,59 | 17,31 |
+| Financement | AE | 2,00 | 0,56 | 0,55 | 0,56 | 0,56 | 4,91 | 9,13 |
+| + | CP | 2,00 | 0,56 | 0,55 | 0,56 | 0,56 | 4,91 | 9,13 |
 <!-- /tableau -->
 
 <!-- p. 82 -->
@@ -3180,17 +3180,17 @@ En 2023, les crédits à verser par le MESR sont estimés à 1,60 M€ en CP po
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR CLERMONT-FERRAND(LMV)
 
-<!-- tableau id=p082-t374 pages=82 unite="(en millions d'euros)" -->
+<!-- tableau id=p082-t374 pages=82 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR CLERMONT-FERRAND(LMV)
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 16,35 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 16,35 |
-| + | 1,73 | 0,24 | 0,37 | 0,42 | 0,49 | 13,11 | 16,35 |
-| Fonctionnement | 2,03 | 0,18 | 0,29 | 0,29 | 0,30 | 5,12 | 8,20 |
-| + | 2,03 | 0,18 | 0,29 | 0,29 | 0,30 | 5,12 | 8,20 |
-| Financement | 2,31 | 0,25 | 0,41 | 0,33 | 0,27 | 2,78 | 6,35 |
-| + | 2,31 | 0,25 | 0,41 | 0,33 | 0,27 | 2,78 | 6,35 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 16,35 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 16,35 |
+| + | CP | 1,73 | 0,24 | 0,37 | 0,42 | 0,49 | 13,11 | 16,35 |
+| Fonctionnement | AE | 2,03 | 0,18 | 0,29 | 0,29 | 0,30 | 5,12 | 8,20 |
+| + | CP | 2,03 | 0,18 | 0,29 | 0,29 | 0,30 | 5,12 | 8,20 |
+| Financement | AE | 2,31 | 0,25 | 0,41 | 0,33 | 0,27 | 2,78 | 6,35 |
+| + | CP | 2,31 | 0,25 | 0,41 | 0,33 | 0,27 | 2,78 | 6,35 |
 <!-- /tableau -->
 
 Le contrat de partenariat « Laboratoire Magmas et Volcans - LMV » fait partie de l’Opération Campus Prometteur de Clermont-Ferrand. Il a été signé le 13 septembre 2013 avec le groupement GCC pour une durée d’exploitation de 25 ans.
@@ -3208,17 +3208,17 @@ En 2023, les crédits à verser par le MESR sont estimés à 0,42 M€ en CP po
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "FORMATION-INNOVATION"
 
-<!-- tableau id=p083-t164 pages=83 unite="(en millions d'euros)" -->
+<!-- tableau id=p083-t164 pages=83 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "FORMATION-INNOVATION"
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 51,86 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 51,86 |
-| + | 5,97 | 1,82 | 1,42 | 1,44 | 1,46 | 39,75 | 51,86 |
-| Fonctionnement | 3,99 | 0,85 | 1,37 | 1,29 | 1,33 | 31,16 | 39,99 |
-| + | 3,99 | 0,85 | 1,37 | 1,29 | 1,33 | 31,16 | 39,99 |
-| Financement | 4,65 | 0,81 | 0,73 | 0,57 | 0,55 | 5,32 | 12,63 |
-| + | 4,65 | 0,81 | 0,73 | 0,57 | 0,55 | 5,32 | 12,63 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 51,86 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 51,86 |
+| + | CP | 5,97 | 1,82 | 1,42 | 1,44 | 1,46 | 39,75 | 51,86 |
+| Fonctionnement | AE | 3,99 | 0,85 | 1,37 | 1,29 | 1,33 | 31,16 | 39,99 |
+| + | CP | 3,99 | 0,85 | 1,37 | 1,29 | 1,33 | 31,16 | 39,99 |
+| Financement | AE | 4,65 | 0,81 | 0,73 | 0,57 | 0,55 | 5,32 | 12,63 |
+| + | CP | 4,65 | 0,81 | 0,73 | 0,57 | 0,55 | 5,32 | 12,63 |
 <!-- /tableau -->
 
 Le contrat de partenariat « formation-innovation » fait partie de l’Opération Campus Grand Lille qui est financée sur crédits du programme 150. Il a été signé le 23 décembre 2013 avec le groupement Eiffage SA. Depuis la dissolution de la COMUE Université Lille Nord de France fin 2019, le marché est porté par l’université de Lille.
@@ -3237,17 +3237,17 @@ En 2023, les crédits à verser par le MESR sont estimés à 1,44 M€ en CP po
 
 ##### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-SORBONNE (PARIS IV)
 
-<!-- tableau id=p083-t618 pages=83 unite="(en millions d'euros)" -->
+<!-- tableau id=p083-t618 pages=83 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-SORBONNE (PARIS IV)
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 61,31 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 61,31 |
-| + | 18,34 | 1,13 | 1,15 | 1,25 | 1,25 | 38,19 | 61,31 |
-| Fonctionnement | 22,92 | 2,56 | 2,56 | 2,65 | 2,67 | 54,50 | 87,85 |
-| + | 22,92 | 2,56 | 2,56 | 2,65 | 2,67 | 54,50 | 87,85 |
-| Financement | 15,35 | 1,85 | 1,85 | 1,75 | 1,75 | 29,70 | 52,24 |
-| + | 15,35 | 1,85 | 1,85 | 1,85 | 1,75 | 29,70 | 52,34 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 61,31 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 61,31 |
+| + | CP | 18,34 | 1,13 | 1,15 | 1,25 | 1,25 | 38,19 | 61,31 |
+| Fonctionnement | AE | 22,92 | 2,56 | 2,56 | 2,65 | 2,67 | 54,50 | 87,85 |
+| + | CP | 22,92 | 2,56 | 2,56 | 2,65 | 2,67 | 54,50 | 87,85 |
+| Financement | AE | 15,35 | 1,85 | 1,85 | 1,75 | 1,75 | 29,70 | 52,24 |
+| + | CP | 15,35 | 1,85 | 1,85 | 1,85 | 1,75 | 29,70 | 52,34 |
 <!-- /tableau -->
 
 Le contrat de partenariat de Sorbonne université est un « PPP historique ». Il a été signé le 29 juillet 2009 avec la société SOPHI (Bouygues Bâtiment Île-de-France, Exprimm – filiales de Bouygues Construction –, le fonds SEIEF et Dexia Crédit local) pour une durée de 28 ans (dont 25 ans d’exploitation).
@@ -3265,17 +3265,17 @@ En 2023, les crédits à verser par le MESR sont estimés à 1,25 M€ en CP po
 
 ##### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE TOULOUSE-LE-MIRAIL (TOULOUSE II)
 
-<!-- tableau id=p084-t372 pages=84 unite="(en millions d'euros)" -->
+<!-- tableau id=p084-t372 pages=84 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE TOULOUSE-LE-MIRAIL (TOULOUSE II)
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 208,77 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 208,77 |
-| + | 34,00 | 6,17 | 5,58 | 5,70 | 5,89 | 151,43 | 208,77 |
-| Fonctionnement | 9,57 | 0,87 | 1,65 | 1,12 | 1,15 | 38,15 | 52,50 |
-| + | 9,57 | 0,87 | 1,65 | 1,12 | 1,15 | 38,15 | 52,50 |
-| Financement | 33,47 | 5,64 | 5,80 | 5,46 | 5,24 | 50,59 | 106,19 |
-| + | 33,47 | 5,64 | 5,80 | 5,46 | 5,24 | 50,59 | 106,19 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 208,77 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 208,77 |
+| + | CP | 34,00 | 6,17 | 5,58 | 5,70 | 5,89 | 151,43 | 208,77 |
+| Fonctionnement | AE | 9,57 | 0,87 | 1,65 | 1,12 | 1,15 | 38,15 | 52,50 |
+| + | CP | 9,57 | 0,87 | 1,65 | 1,12 | 1,15 | 38,15 | 52,50 |
+| Financement | AE | 33,47 | 5,64 | 5,80 | 5,46 | 5,24 | 50,59 | 106,19 |
+| + | CP | 33,47 | 5,64 | 5,80 | 5,46 | 5,24 | 50,59 | 106,19 |
 <!-- /tableau -->
 
 Le contrat de partenariat concernant la rénovation du campus du Mirail, d’une durée de 30 ans, a été signé le 21 décembre 2012 par l’université Jean-Jaurès Toulouse 2 avec la société Miralis constituée avec Vinci Construction.
@@ -3295,17 +3295,17 @@ En 2023, les crédits à verser par le MESR sont estimés à 5,7 M€ en CP pou
 
 ##### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE VERSAILLES-SAINT-QUENTIN
 
-<!-- tableau id=p085-t164 pages=85 unite="(en millions d'euros)" -->
+<!-- tableau id=p085-t164 pages=85 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE VERSAILLES-SAINT-QUENTIN
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 28,91 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 28,91 |
-| + | 9,39 | 0,85 | 1,01 | 1,10 | 1,10 | 15,46 | 28,91 |
-| Fonctionnement | 10,78 | 1,69 | 1,42 | 1,67 | 1,79 | 31,55 | 48,90 |
-| + | 10,78 | 1,69 | 1,42 | 1,67 | 1,79 | 31,55 | 48,90 |
-| Financement | 4,87 | 0,51 | 0,45 | 0,42 | 0,39 | 2,85 | 9,50 |
-| + | 4,87 | 0,51 | 0,45 | 0,42 | 0,39 | 2,85 | 9,50 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 28,91 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 28,91 |
+| + | CP | 9,39 | 0,85 | 1,01 | 1,10 | 1,10 | 15,46 | 28,91 |
+| Fonctionnement | AE | 10,78 | 1,69 | 1,42 | 1,67 | 1,79 | 31,55 | 48,90 |
+| + | CP | 10,78 | 1,69 | 1,42 | 1,67 | 1,79 | 31,55 | 48,90 |
+| Financement | AE | 4,87 | 0,51 | 0,45 | 0,42 | 0,39 | 2,85 | 9,50 |
+| + | CP | 4,87 | 0,51 | 0,45 | 0,42 | 0,39 | 2,85 | 9,50 |
 <!-- /tableau -->
 
 Le contrat de partenariat de l’Université de Versailles-Saint-Quentin (UVSQ) est un « PPP historique ». D’une durée de 25 ans à compter de la mise à disposition de l’ouvrage, il a été signé le 20 novembre 2009 avec la société ORIGO, constituée par les filiales du groupe Bouygues (Bouygues Bâtiment Île-de-France, SODEARIF, Exprimm), SEIEF et Dexia Crédit local.
@@ -3320,17 +3320,17 @@ En 2023, les crédits à verser par le MESR sont estimés à 1,10 M€ en CP po
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS INNOVANT UNIVERSITÉ DE BOURGOGNE
 
-<!-- tableau id=p085-t568 pages=85 unite="(en millions d'euros)" -->
+<!-- tableau id=p085-t568 pages=85 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS INNOVANT UNIVERSITÉ DE BOURGOGNE
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 24,56 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 24,56 |
-| + | 3,91 | 0,69 | 0,66 | 0,65 | 0,63 | 18,03 | 24,56 |
-| Fonctionnement | 1,16 | 0,09 | 0,20 | 0,27 | 0,35 | 5,77 | 7,82 |
-| + | 1,16 | 0,09 | 0,20 | 0,27 | 0,35 | 5,77 | 7,82 |
-| Financement | 4,47 | 0,85 | 0,81 | 0,77 | 0,74 | 8,13 | 15,76 |
-| + | 4,47 | 0,85 | 0,81 | 0,77 | 0,74 | 8,13 | 15,76 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 24,56 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 24,56 |
+| + | CP | 3,91 | 0,69 | 0,66 | 0,65 | 0,63 | 18,03 | 24,56 |
+| Fonctionnement | AE | 1,16 | 0,09 | 0,20 | 0,27 | 0,35 | 5,77 | 7,82 |
+| + | CP | 1,16 | 0,09 | 0,20 | 0,27 | 0,35 | 5,77 | 7,82 |
+| Financement | AE | 4,47 | 0,85 | 0,81 | 0,77 | 0,74 | 8,13 | 15,76 |
+| + | CP | 4,47 | 0,85 | 0,81 | 0,77 | 0,74 | 8,13 | 15,76 |
 <!-- /tableau -->
 
 Le contrat de partenariat du campus innovant porté par l’université de Bourgogne, d’une durée d’exploitation de 25 ans, a été signé le 18 juillet 2013 avec la société PRISMA 21, filiale de la société Bouygues.
@@ -3348,17 +3348,17 @@ En 2023, les crédits à verser par le MESR sont estimés à 0,65 M€ en CP po
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - BIOLOGIE-SANTE BRABOIS
 
-<!-- tableau id=p086-t308 pages=86 unite="(en millions d'euros)" -->
+<!-- tableau id=p086-t308 pages=86 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - BIOLOGIE-SANTE BRABOIS
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 53,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 53,00 |
-| + | 3,82 | 1,58 | 1,73 | 1,74 | 1,82 | 42,33 | 53,00 |
-| Fonctionnement | 3,08 | 0,61 | 0,62 | 0,63 | 0,64 | 14,93 | 20,51 |
-| + | 3,08 | 0,61 | 0,62 | 0,63 | 0,64 | 14,93 | 20,51 |
-| Financement | 2,76 | 1,14 | 1,01 | 0,79 | 0,82 | 11,11 | 17,61 |
-| + | 2,76 | 1,14 | 1,01 | 0,79 | 0,82 | 11,11 | 17,61 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 53,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 53,00 |
+| + | CP | 3,82 | 1,58 | 1,73 | 1,74 | 1,82 | 42,33 | 53,00 |
+| Fonctionnement | AE | 3,08 | 0,61 | 0,62 | 0,63 | 0,64 | 14,93 | 20,51 |
+| + | CP | 3,08 | 0,61 | 0,62 | 0,63 | 0,64 | 14,93 | 20,51 |
+| Financement | AE | 2,76 | 1,14 | 1,01 | 0,79 | 0,82 | 11,11 | 17,61 |
+| + | CP | 2,76 | 1,14 | 1,01 | 0,79 | 0,82 | 11,11 | 17,61 |
 <!-- /tableau -->
 
 Le contrat de partenariat « biologie-santé Brabois » fait partie de l’Opération Campus Lorrain financée sur crédits budgétaires. Il a été signé par l’université de Lorraine le 28 janvier 2016 avec le groupement EIFFAGE pour une durée de 27 ans et 4 mois (28 mois de travaux et 25 ans d’exploitation).
@@ -3376,17 +3376,17 @@ En 2023, les crédits à verser par le MESR sont estimés à 1,74 M€ en CP po
 
 ##### MARCHÉ DE PARTENARIAT / UNIVERSITÉ EUROPÉENNE DE BRETAGNE (UEB C@MPUS)
 
-<!-- tableau id=p087-t164 pages=87 unite="(en millions d'euros)" -->
+<!-- tableau id=p087-t164 pages=87 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ EUROPÉENNE DE BRETAGNE (UEB C@MPUS)
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 41,06 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 41,06 |
-| + | 4,43 | 1,01 | 1,05 | 1,05 | 1,08 | 32,44 | 41,06 |
-| Fonctionnement | 4,98 | 0,65 | 0,60 | 0,62 | 0,63 | 9,70 | 17,16 |
-| + | 4,98 | 0,65 | 0,60 | 0,62 | 0,63 | 9,70 | 17,16 |
-| Financement | 5,63 | 0,89 | 0,92 | 0,93 | 0,90 | 7,93 | 17,19 |
-| + | 5,63 | 0,89 | 0,92 | 0,93 | 0,90 | 7,93 | 17,19 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 41,06 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 41,06 |
+| + | CP | 4,43 | 1,01 | 1,05 | 1,05 | 1,08 | 32,44 | 41,06 |
+| Fonctionnement | AE | 4,98 | 0,65 | 0,60 | 0,62 | 0,63 | 9,70 | 17,16 |
+| + | CP | 4,98 | 0,65 | 0,60 | 0,62 | 0,63 | 9,70 | 17,16 |
+| Financement | AE | 5,63 | 0,89 | 0,92 | 0,93 | 0,90 | 7,93 | 17,19 |
+| + | CP | 5,63 | 0,89 | 0,92 | 0,93 | 0,90 | 7,93 | 17,19 |
 <!-- /tableau -->
 
 Le contrat de partenariat du campus numérique de l’université européenne de Bretagne a été signé le 25  novembre 2013 avec la société Breizh Connect avec un volet numérique d’une durée d’exploitation de 10  ans et d’un volet immobilier d’une durée d’exploitation de 25 ans. Il est porté depuis le 1 er janvier 2020 par le GIP numérique de Bretagne en raison de la dissolution de la COMUE.
@@ -3401,17 +3401,17 @@ En 2023, les crédits à verser par le MESR sont estimés à 1,05 M€ en CP po
 
 ##### MARCHÉ DE PARTENARIAT / PRÉSENTATION GÉNÉRALE
 
-<!-- tableau id=p087-t580 pages=87 unite="(en millions d'euros)" -->
+<!-- tableau id=p087-t580 pages=87 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / PRÉSENTATION GÉNÉRALE
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 812,70 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 812,70 |
-| + | 133,92 | 22,37 | 21,78 | 22,76 | 23,18 | 588,69 | 812,70 |
-| Fonctionnement | 84,67 | 11,42 | 12,63 | 12,31 | 12,80 | 276,44 | 410,26 |
-| + | 84,67 | 11,42 | 12,63 | 12,31 | 12,80 | 276,44 | 410,26 |
-| Financement | 118,88 | 18,62 | 18,96 | 18,04 | 17,63 | 232,77 | 424,90 |
-| + | 118,88 | 18,62 | 18,96 | 18,14 | 17,63 | 232,77 | 425,00 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 812,70 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 812,70 |
+| + | CP | 133,92 | 22,37 | 21,78 | 22,76 | 23,18 | 588,69 | 812,70 |
+| Fonctionnement | AE | 84,67 | 11,42 | 12,63 | 12,31 | 12,80 | 276,44 | 410,26 |
+| + | CP | 84,67 | 11,42 | 12,63 | 12,31 | 12,80 | 276,44 | 410,26 |
+| Financement | AE | 118,88 | 18,62 | 18,96 | 18,04 | 17,63 | 232,77 | 424,90 |
+| + | CP | 118,88 | 18,62 | 18,96 | 18,14 | 17,63 | 232,77 | 425,00 |
 <!-- /tableau -->
 
 Les treize marchés de partenariat conclus dans le domaine de compétence du ministère chargé de l’enseignement supérieur et financés sur le programme 150 ont été signés entre 2009 et 2016 :

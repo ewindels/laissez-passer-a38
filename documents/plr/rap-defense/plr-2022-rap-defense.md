@@ -250,17 +250,17 @@ Dans le cadre de l’ambition opérationnelle 2030 fixée par la LPM 2019-2025, 
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p012-t149 pages=12 unite="(en millions d'euros)" -->
+<!-- tableau id=p012-t149 pages=12 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Indépendance et compétitivité | 0 | 0 |
-| + | 0 | 98 |
-| 146 Équipement des forces | 0 | 0 |
-| + | 0 | 98 |
-| Total | 0 | 0 |
-| + | 0 | 98 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Indépendance et compétitivité | AE | 0 | 0 |
+| + | CP | 0 | 98 |
+| 146 Équipement des forces | AE | 0 | 0 |
+| + | CP | 0 | 98 |
+| Total | AE | 0 | 0 |
+| + | CP | 0 | 98 |
 <!-- /tableau -->
 
 Le plan de relance de l’État (PRE) a permis au ministère des armées d’accroître sa performance environnementale, via le lancement de 666 chantiers de rénovation énergétique engagés les années précédentes, et le renforcement de l’innovation ministérielle dans les domaines du numérique et du cyber.
@@ -14688,15 +14688,15 @@ ACTION 52 – Relations internationales
 
 #### 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
-<!-- tableau id=p336-t664 pages=336 -->
+<!-- tableau id=p336-t664 pages=336 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 7 277 199 019 |  | 7 277 199 019 | 7 277 199 019 |  | 7 277 199 019 |
-| + | 7 421 998 817 |  | 7 421 998 817 | 7 421 998 817 |  | 7 421 998 817 |
-| › 55.01 – Ressources humaines des forces terrestres | 7 277 199 019 |  | 7 277 199 019 | 7 277 199 019 |  | 7 277 199 019 |
-| + | 7 421 998 817 |  | 7 421 998 817 | 7 421 998 817 |  | 7 421 998 817 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI y.c. FdC et AdP | 7 277 199 019 |  | 7 277 199 019 | 7 277 199 019 |  | 7 277 199 019 |
+| + | Réalisation | 7 421 998 817 |  | 7 421 998 817 | 7 421 998 817 |  | 7 421 998 817 |
+| › 55.01 – Ressources humaines des forces terrestres | Prévision LFI y.c. FdC et AdP | 7 277 199 019 |  | 7 277 199 019 | 7 277 199 019 |  | 7 277 199 019 |
+| + | Réalisation | 7 421 998 817 |  | 7 421 998 817 | 7 421 998 817 |  | 7 421 998 817 |
 <!-- /tableau -->
 
 <!-- p. 337 -->

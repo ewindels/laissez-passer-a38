@@ -320,13 +320,13 @@ DIE et de mutualisation des bonnes pratiques a nécessité la mobilisation et la
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p017-t239 pages=17 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
-| + | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
-| › Autres dépenses (Hors titre 2) | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
-| + | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
+<!-- tableau id=p017-t239 pages=17 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | AE | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
+| + | CP | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
+| + | CP | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
 <!-- /tableau -->
 
 <!-- p. 19 -->

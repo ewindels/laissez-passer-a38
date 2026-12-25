@@ -2581,15 +2581,15 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 
 · faciliter l’exercice des missions de service public par l’exploitant.
 
-<!-- tableau id=p069-t466 pages=69 -->
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 232 300 000 | 232 311 391 | 0 | 0 | 66 000 000 | 0 | 0 | 0 | 0 |
-| + | 27 500 000 | 27 550 000 | 6 000 000 | 6 034 800 | 5 700 000 | 5 744 382 | 73 500 000 | 4 800 000 | 165 800 000 |
-| Fonctionnement | 19 800 000 | 19 586 000 | 9 200 000 | 9 210 000 | 10 100 000 | 9 314 250 | 10 500 000 | 12 600 000 | 390 800 000 |
-| + | 19 800 000 | 19 586 000 | 9 200 000 | 9 210 000 | 10 100 000 | 9 314 250 | 10 500 000 | 12 600 000 | 390 800 000 |
-| Financement | 30 300 000 | 30 289 000 | 12 700 000 | 12 710 000 | 12 700 000 | 12 720 925 | 12 400 000 | 11 300 000 | 147 100 000 |
-| + | 30 300 000 | 30 289 000 | 12 700 000 | 12 710 000 | 12 700 000 | 12 720 925 | 12 400 000 | 11 300 000 | 147 100 000 |
+<!-- tableau id=p069-t466 pages=69 lignes=AE|CP -->
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 232 300 000 | 232 311 391 | 0 | 0 | 66 000 000 | 0 | 0 | 0 | 0 |
+| + | CP | 27 500 000 | 27 550 000 | 6 000 000 | 6 034 800 | 5 700 000 | 5 744 382 | 73 500 000 | 4 800 000 | 165 800 000 |
+| Fonctionnement | AE | 19 800 000 | 19 586 000 | 9 200 000 | 9 210 000 | 10 100 000 | 9 314 250 | 10 500 000 | 12 600 000 | 390 800 000 |
+| + | CP | 19 800 000 | 19 586 000 | 9 200 000 | 9 210 000 | 10 100 000 | 9 314 250 | 10 500 000 | 12 600 000 | 390 800 000 |
+| Financement | AE | 30 300 000 | 30 289 000 | 12 700 000 | 12 710 000 | 12 700 000 | 12 720 925 | 12 400 000 | 11 300 000 | 147 100 000 |
+| + | CP | 30 300 000 | 30 289 000 | 12 700 000 | 12 710 000 | 12 700 000 | 12 720 925 | 12 400 000 | 11 300 000 | 147 100 000 |
 <!-- /tableau -->
 
 Les écarts constatés entre les prévisions de dépenses et l’exécution en 2021 découlent d’un décalage de plusieurs commandes de prestations non comprises dans le prix du contrat de partenariat initial (dépenses d’investissement) qui ont été engagées en 2021 et dont le paiement interviendra en 2022 et d’une surévaluation du coût de l’électricité nécessaire au fonctionnement de l’autoroute (dépenses de fonctionnement).
@@ -2644,17 +2644,17 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qua
 
 - pérennité des ouvrages afin d’assurer à l’État un investissement durable.
 
-<!-- tableau id=p071-t288 pages=71 -->
+<!-- tableau id=p071-t288 pages=71 lignes=AE|CP -->
 L’atteinte des performances par le futur titulaire s’apprécie par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 216 000 000 | 216 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 65 100 000 | 65 100 000 | 5 200 000 | 5 200 000 | 6 200 000 | 6 200 000 | 7 300 000 | 7 800 000 | 123 100 000 |
-| Fonctionnement | 76 400 000 | 76 400 000 | 11 700 000 | 11 700 000 | 10 900 000 | 11 114 000 | 11 000 000 | 12 300 000 | 285 200 000 |
-| + | 76 400 000 | 76 400 000 | 11 700 000 | 11 700 000 | 10 900 000 | 11 114 000 | 11 000 000 | 12 300 000 | 285 200 000 |
-| Financement | 75 000 000 | 75 000 000 | 8 200 000 | 8 200 000 | 8 000 000 | 8 000 000 | 7 200 000 | 5 800 000 | 73 000 000 |
-| + | 75 000 000 | 75 000 000 | 8 200 000 | 8 200 000 | 8 000 000 | 8 000 000 | 7 200 000 | 5 800 000 | 73 300 000 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 216 000 000 | 216 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 65 100 000 | 65 100 000 | 5 200 000 | 5 200 000 | 6 200 000 | 6 200 000 | 7 300 000 | 7 800 000 | 123 100 000 |
+| Fonctionnement | AE | 76 400 000 | 76 400 000 | 11 700 000 | 11 700 000 | 10 900 000 | 11 114 000 | 11 000 000 | 12 300 000 | 285 200 000 |
+| + | CP | 76 400 000 | 76 400 000 | 11 700 000 | 11 700 000 | 10 900 000 | 11 114 000 | 11 000 000 | 12 300 000 | 285 200 000 |
+| Financement | AE | 75 000 000 | 75 000 000 | 8 200 000 | 8 200 000 | 8 000 000 | 8 000 000 | 7 200 000 | 5 800 000 | 73 000 000 |
+| + | CP | 75 000 000 | 75 000 000 | 8 200 000 | 8 200 000 | 8 000 000 | 8 000 000 | 7 200 000 | 5 800 000 | 73 300 000 |
 <!-- /tableau -->
 
 <!-- p. 72 -->
@@ -20784,17 +20784,17 @@ Les travaux de régénération de cet immeuble ont fait l’objet d’un bail em
 
 La signature des contrats a été réalisée le 30 septembre 2014, avec la société Eiffage/Armanéo, pour 292,72 M€.
 
-<!-- tableau id=p520-t321 pages=520 -->
+<!-- tableau id=p520-t321 pages=520 lignes=AE|CP -->
 Le coût global du contrat sur l’ensemble de la période est de 352,42 M€.
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 251 951 652 | 251 951 652 | -3 914 904 | -3 914 904 | -3 341 371 | 0 | -2 771 555 | -2 196 844 | -8 797 063 |
-| + | 31 627 945 | 31 627 945 | 9 499 226 | 9 499 226 | 10 053 524 | 10 053 524 | 10 638 437 | 11 228 069 | 157 878 170 |
-| Fonctionnement | 8 332 645 | 10 566 545 | 3 127 799 | 3 338 728 | 3 126 016 | 3 329 564 | 3 113 061 | 3 105 427 | 32 879 527 |
-| + | 8 332 645 | 10 491 753 | 3 127 799 | 3 280 658 | 3 126 016 | 3 231 414 | 3 113 061 | 3 105 427 | 32 879 527 |
-| Financement | 14 636 281 | 14 677 384 | 5 919 247 | 5 919 247 | 5 559 954 | 5 559 954 | 5 183 394 | 4 799 192 | 31 707 548 |
-| + | 14 636 281 | 14 677 384 | 5 919 247 | 5 919 247 | 5 559 954 | 5 559 954 | 5 183 394 | 4 799 192 | 31 707 548 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 251 951 652 | 251 951 652 | -3 914 904 | -3 914 904 | -3 341 371 | 0 | -2 771 555 | -2 196 844 | -8 797 063 |
+| + | CP | 31 627 945 | 31 627 945 | 9 499 226 | 9 499 226 | 10 053 524 | 10 053 524 | 10 638 437 | 11 228 069 | 157 878 170 |
+| Fonctionnement | AE | 8 332 645 | 10 566 545 | 3 127 799 | 3 338 728 | 3 126 016 | 3 329 564 | 3 113 061 | 3 105 427 | 32 879 527 |
+| + | CP | 8 332 645 | 10 491 753 | 3 127 799 | 3 280 658 | 3 126 016 | 3 231 414 | 3 113 061 | 3 105 427 | 32 879 527 |
+| Financement | AE | 14 636 281 | 14 677 384 | 5 919 247 | 5 919 247 | 5 559 954 | 5 559 954 | 5 183 394 | 4 799 192 | 31 707 548 |
+| + | CP | 14 636 281 | 14 677 384 | 5 919 247 | 5 919 247 | 5 559 954 | 5 559 954 | 5 183 394 | 4 799 192 | 31 707 548 |
 <!-- /tableau -->
 
 La consommation est conforme à la prévision pour le remboursement de l’investissement et du financement des intérêts. Le léger dépassement constaté sur le fonctionnement résulte des modalités de calcul de la refacturation.
@@ -20805,17 +20805,17 @@ La Tour Séquoia est située à proximité immédiate de l’Arche, et a été l
 
 L’option d’achat prévue dans le bail civil a été levée le 30 juin 2015, et le crédit-bail pour l’acquisition de cette tour a été signé pour un montant de 541,08 M€. Le partenaire retenu au terme de la procédure est composé de l’alliance de deux sociétés : la Banque Postale Crédit Entreprise (LBPCE) et la Deutsche Pfandbriefbank AG (DP AG).
 
-<!-- tableau id=p520-t644 pages=520 -->
+<!-- tableau id=p520-t644 pages=520 lignes=AE|CP -->
 Le crédit-bail doit se terminer le 31 janvier 2033 et le coût global du contrat sur l’ensemble de la période est de 622,24 M€.
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 479 776 002 | 501 521 193 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 92 536 677 | 92 536 677 | 23 479 862 | 23 479 862 | 24 412 424 | 24 412 424 | 25 349 628 | 26 311 772 | 287 685 639 |
-| Fonctionnement | 13 404 220 | 12 245 452 | 2 675 756 | 2 401 141 | 2 715 892 | 2 715 892 | 2 746 433 | 2 777 387 | 29 302 289 |
-| + | 13 404 220 | 12 036 433 | 2 675 756 | 2 401 141 | 2 715 892 | 4 271 037 | 2 746 433 | 2 777 387 | 29 302 289 |
-| Financement | 40 682 448 | 40 682 448 | 2 377 501 | 2 377 501 | 6 758 819 | 6 651 596 | 6 286 797 | 5 796 733 | 26 937 884 |
-| + | 35 826 952 | 35 510 362 | 7 232 997 | 7 232 997 | 6 758 819 | 6 651 596 | 6 286 797 | 5 796 733 | 26 937 884 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 479 776 002 | 501 521 193 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 92 536 677 | 92 536 677 | 23 479 862 | 23 479 862 | 24 412 424 | 24 412 424 | 25 349 628 | 26 311 772 | 287 685 639 |
+| Fonctionnement | AE | 13 404 220 | 12 245 452 | 2 675 756 | 2 401 141 | 2 715 892 | 2 715 892 | 2 746 433 | 2 777 387 | 29 302 289 |
+| + | CP | 13 404 220 | 12 036 433 | 2 675 756 | 2 401 141 | 2 715 892 | 4 271 037 | 2 746 433 | 2 777 387 | 29 302 289 |
+| Financement | AE | 40 682 448 | 40 682 448 | 2 377 501 | 2 377 501 | 6 758 819 | 6 651 596 | 6 286 797 | 5 796 733 | 26 937 884 |
+| + | CP | 35 826 952 | 35 510 362 | 7 232 997 | 7 232 997 | 6 758 819 | 6 651 596 | 6 286 797 | 5 796 733 | 26 937 884 |
 <!-- /tableau -->
 
 La consommation est conforme à la prévision pour le remboursement de l’investissement, du fonctionnement (fiscalité et assurances) ainsi que du financement des intérêts.

@@ -154,22 +154,21 @@ Enfin, l’État assume une mission d’aide aux collectivités confrontées à 
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p008-t596 pages=8 unite="(en millions d'euros)" -->
+<!-- tableau id=p008-t596 pages=8 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI | Prévision | Exécution |
-| --- | --- | --- |
-| AE CP |  |  |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 100 | 85 |
-| + | 65 | 74 |
-| Rénovation thermique des bâtiments publics des collectivités territoriales | 100 | 85 |
-| (Accélérer la transition écologique) | 65 | 74 |
-| Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | 100 | 112 |
-| + | 65 | 51 |
-| Développement de transports publics durables | 100 | 112 |
-| (Accélérer la transition écologique) | 65 | 51 |
-| Total | 200 | 197 |
-| + | 129 | 124 |
+| Initiative / Action GPI |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 100 | 85 |
+| + | CP | 65 | 74 |
+| Rénovation thermique des bâtiments publics des collectivités territoriales |  | 100 | 85 |
+| (Accélérer la transition écologique) |  | 65 | 74 |
+| Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | AE | 100 | 112 |
+| + | CP | 65 | 51 |
+| Développement de transports publics durables |  | 100 | 112 |
+| (Accélérer la transition écologique) |  | 65 | 51 |
+| Total | AE | 200 | 197 |
+| + | CP | 129 | 124 |
 <!-- /tableau -->
 
 L'objectif de contribution de la dotation de soutien à l’investissement local (part classique et abondement exceptionnel) au "Grand Plan d’investissement" a été largement atteint en 2020. Au total, 200 M€ devaient être fléchés vers deux axes du GPI concernés.

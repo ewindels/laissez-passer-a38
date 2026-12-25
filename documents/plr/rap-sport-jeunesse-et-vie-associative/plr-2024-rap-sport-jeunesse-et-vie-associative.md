@@ -2342,19 +2342,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p066-t151 pages=66 unite="(en milliers d'euros)" -->
+<!-- tableau id=p066-t151 pages=66 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Développement des pratiques | 8 286 | 180 | 180 | 322 524 | 389 498 | 0 | 0 | 330 990 | 397 964 |
-| + | 0 | 30 | 79 | 308 882 | 298 476 | 0 | 0 | 308 912 | 298 554 |
-| Frais de structure | 0 | 3 449 | 3 876 | 0 | 0 | 85 | 438 | 3 534 | 4 314 |
-| + | 7 771 | 2 892 | 3 442 | 0 | 0 | 21 | 219 | 10 683 | 11 432 |
-| Haute performance | 0 | 8 021 | 8 021 | 106 026 | 120 885 | 0 | 0 | 114 047 | 128 906 |
-| + | 0 | 6 188 | 6 230 | 103 712 | 115 966 | 0 | 0 | 109 901 | 122 196 |
-| Total | 8 286 | 11 650 | 12 077 | 428 550 | 510 383 | 85 | 438 | 448 571 | 531 184 |
-| + | 7 771 | 9 110 | 9 751 | 412 594 | 414 442 | 21 | 219 | 429 496 | 432 182 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Développement des pratiques | Budget initial | 8 286 | 180 | 180 | 322 524 | 389 498 | 0 | 0 | 330 990 | 397 964 |
+| + | Compte financier * | 0 | 30 | 79 | 308 882 | 298 476 | 0 | 0 | 308 912 | 298 554 |
+| Frais de structure | Budget initial | 0 | 3 449 | 3 876 | 0 | 0 | 85 | 438 | 3 534 | 4 314 |
+| + | Compte financier * | 7 771 | 2 892 | 3 442 | 0 | 0 | 21 | 219 | 10 683 | 11 432 |
+| Haute performance | Budget initial | 0 | 8 021 | 8 021 | 106 026 | 120 885 | 0 | 0 | 114 047 | 128 906 |
+| + | Compte financier * | 0 | 6 188 | 6 230 | 103 712 | 115 966 | 0 | 0 | 109 901 | 122 196 |
+| Total | Budget initial | 8 286 | 11 650 | 12 077 | 428 550 | 510 383 | 85 | 438 | 448 571 | 531 184 |
+| + | Compte financier * | 7 771 | 9 110 | 9 751 | 412 594 | 414 442 | 21 | 219 | 429 496 | 432 182 |
 
 * Voté
 <!-- /tableau -->
@@ -2783,45 +2783,39 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p075-t424 pages=75-76 unite="(en milliers d'euros)" -->
+<!-- tableau id=p075-t424 pages=75-76 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AA - développement des partenariats | 0 | 20 | 20 | 0 | 0 | 0 | 0 | 20 | 20 |
-| + | 0 | 20 | 20 | 0 | 0 | 0 | 0 | 20 | 20 |
-| AA - gestion de l'évènementiel | 403 | 508 | 502 | 0 | 0 | 0 | 0 | 911 | 905 |
-| + | 403 | 508 | 502 | 0 | 0 | 0 | 0 | 911 | 905 |
-| AA - gestion de la boutique | 54 | 29 | 29 | 0 | 0 | 0 | 0 | 83 | 83 |
-| + | 54 | 29 | 29 | 0 | 0 | 0 | 0 | 83 | 83 |
-| AA - organisation commerciale des | 378 | 737 | 730 | 0 | 0 | 0 | 0 | 1 115 | 1 107 |
-| + | 378 | 737 | 730 | 0 | 0 | 0 | 0 | 1 115 | 1 107 |
-| espaces pour l'extérieur |  |  |  |  |  |  |  |  |  |
-| AA - soins pour le patient extérieur | 1 426 | 175 | 173 | 0 | 0 | 0 | 0 | 1 600 | 1 598 |
-| + | 1 426 | 175 | 173 | 0 | 0 | 46 | 46 | 1 646 | 1 644 |
-| Assure la formation et la préparation du SHN | 6 512 | 4 803 | 4 753 | 0 | 0 | 1 373 | 2 335 | 12 689 | 13 600 |
-| + | 6 619 | 5 075 | 5 024 | 0 | 0 | 1 496 | 2 458 | 13 190 | 14 101 |
-| Concourt à des programmes de | 4 636 | 5 044 | 4 990 | 0 | 0 | 294 | 294 | 9 974 | 9 920 |
-| + | 4 636 | 5 350 | 5 296 | 0 | 0 | 609 | 609 | 10 595 | 10 541 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Favorise la mise en commun de ressources | 264 | 194 | 192 | 0 | 0 | 0 | 0 | 458 | 456 |
-| + | 264 | 194 | 192 | 0 | 0 | 0 | 0 | 458 | 456 |
-| et d'activités au sein d'un réseau national |  |  |  |  |  |  |  |  |  |
-| Fonction support | 2 404 | 4 203 | 4 159 | 0 | 0 | 600 | 620 | 7 207 | 7 183 |
-| + | 2 512 | 4 490 | 4 445 | 0 | 0 | 82 | 240 | 7 083 | 7 197 |
-| Fonction support - management | 2 131 | 479 | 474 | 0 | 0 | 0 | 0 | 2 610 | 2 605 |
-| + | 1 888 | 478 | 474 | 0 | 0 | 0 | 0 | 2 367 | 2 362 |
-| Mène des actions en matière de relations | 290 | 403 | 398 | 0 | 0 | 0 | 0 | 692 | 688 |
-| + | 290 | 442 | 438 | 0 | 0 | 0 | 0 | 732 | 728 |
-| internationales et de coopération |  |  |  |  |  |  |  |  |  |
-| Participe aux actions de formation initiale et | 3 158 | 486 | 481 | 0 | 0 | 0 | 0 | 3 643 | 3 638 |
-| + | 3 158 | 486 | 481 | 0 | 0 | 0 | 0 | 3 643 | 3 638 |
-| continue des acteurs du développement du sport |  |  |  |  |  |  |  |  |  |
-| Produit et diffuse des connaissances et | 806 | 92 | 91 | 0 | 0 | 0 | 0 | 898 | 897 |
-| + | 806 | 92 | 91 | 0 | 0 | 0 | 0 | 898 | 897 |
-| valorise ses ressources documentaires |  |  |  |  |  |  |  |  |  |
-| Total | 22 460 | 17 172 | 16 991 | 0 | 0 | 2 267 | 3 249 | 41 900 | 42 701 |
-| + | 22 432 | 18 076 | 17 895 | 0 | 0 | 2 233 | 3 354 | 42 741 | 43 680 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AA - développement des partenariats | Budget initial | 0 | 20 | 20 | 0 | 0 | 0 | 0 | 20 | 20 |
+| + | Compte financier * | 0 | 20 | 20 | 0 | 0 | 0 | 0 | 20 | 20 |
+| AA - gestion de l'évènementiel | Budget initial | 403 | 508 | 502 | 0 | 0 | 0 | 0 | 911 | 905 |
+| + | Compte financier * | 403 | 508 | 502 | 0 | 0 | 0 | 0 | 911 | 905 |
+| AA - gestion de la boutique | Budget initial | 54 | 29 | 29 | 0 | 0 | 0 | 0 | 83 | 83 |
+| + | Compte financier * | 54 | 29 | 29 | 0 | 0 | 0 | 0 | 83 | 83 |
+| AA - organisation commerciale des espaces pour l'extérieur | Budget initial | 378 | 737 | 730 | 0 | 0 | 0 | 0 | 1 115 | 1 107 |
+| + | Compte financier * | 378 | 737 | 730 | 0 | 0 | 0 | 0 | 1 115 | 1 107 |
+| AA - soins pour le patient extérieur | Budget initial | 1 426 | 175 | 173 | 0 | 0 | 0 | 0 | 1 600 | 1 598 |
+| + | Compte financier * | 1 426 | 175 | 173 | 0 | 0 | 46 | 46 | 1 646 | 1 644 |
+| Assure la formation et la préparation du SHN | Budget initial | 6 512 | 4 803 | 4 753 | 0 | 0 | 1 373 | 2 335 | 12 689 | 13 600 |
+| + | Compte financier * | 6 619 | 5 075 | 5 024 | 0 | 0 | 1 496 | 2 458 | 13 190 | 14 101 |
+| Concourt à des programmes de recherche | Budget initial | 4 636 | 5 044 | 4 990 | 0 | 0 | 294 | 294 | 9 974 | 9 920 |
+| + | Compte financier * | 4 636 | 5 350 | 5 296 | 0 | 0 | 609 | 609 | 10 595 | 10 541 |
+| Favorise la mise en commun de ressources et d'activités au sein d'un réseau national | Budget initial | 264 | 194 | 192 | 0 | 0 | 0 | 0 | 458 | 456 |
+| + | Compte financier * | 264 | 194 | 192 | 0 | 0 | 0 | 0 | 458 | 456 |
+| Fonction support | Budget initial | 2 404 | 4 203 | 4 159 | 0 | 0 | 600 | 620 | 7 207 | 7 183 |
+| + | Compte financier * | 2 512 | 4 490 | 4 445 | 0 | 0 | 82 | 240 | 7 083 | 7 197 |
+| Fonction support - management | Budget initial | 2 131 | 479 | 474 | 0 | 0 | 0 | 0 | 2 610 | 2 605 |
+| + | Compte financier * | 1 888 | 478 | 474 | 0 | 0 | 0 | 0 | 2 367 | 2 362 |
+| Mène des actions en matière de relations internationales et de coopération | Budget initial | 290 | 403 | 398 | 0 | 0 | 0 | 0 | 692 | 688 |
+| + | Compte financier * | 290 | 442 | 438 | 0 | 0 | 0 | 0 | 732 | 728 |
+| Participe aux actions de formation initiale et continue des acteurs du développement du sport | Budget initial | 3 158 | 486 | 481 | 0 | 0 | 0 | 0 | 3 643 | 3 638 |
+| + | Compte financier * | 3 158 | 486 | 481 | 0 | 0 | 0 | 0 | 3 643 | 3 638 |
+| Produit et diffuse des connaissances et valorise ses ressources documentaires | Budget initial | 806 | 92 | 91 | 0 | 0 | 0 | 0 | 898 | 897 |
+| + | Compte financier * | 806 | 92 | 91 | 0 | 0 | 0 | 0 | 898 | 897 |
+| Total | Budget initial | 22 460 | 17 172 | 16 991 | 0 | 0 | 2 267 | 3 249 | 41 900 | 42 701 |
+| + | Compte financier * | 22 432 | 18 076 | 17 895 | 0 | 0 | 2 233 | 3 354 | 42 741 | 43 680 |
 
 * Voté
 <!-- /tableau -->
@@ -3023,22 +3017,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p080-t141 pages=80 unite="(en milliers d'euros)" -->
+<!-- tableau id=p080-t141 pages=80 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accueil du public | 522 | 687 | 515 | 0 | 0 | 224 | 396 | 1 433 | 1 433 |
-| + | 24 | 713 | 598 | 0 | 0 | 104 | 434 | 841 | 1 056 |
-| Activités commerciales | 50 | 95 | 95 | 0 | 0 | 0 | 0 | 145 | 145 |
-| + | 0 | 73 | 72 | 0 | 0 | 0 | 0 | 73 | 72 |
-| Conservation, activités scientifiques et mise en | 253 | 54 | 54 | 0 | 0 | 94 | 94 | 401 | 401 |
-| + | 20 | 75 | 52 | 0 | 0 | 111 | 47 | 206 | 119 |
-| valeur du patrimoine |  |  |  |  |  |  |  |  |  |
-| Support | 611 | 1 025 | 1 258 | 0 | 0 | 118 | 118 | 1 754 | 1 987 |
-| + | 1 355 | 1 055 | 1 230 | 0 | 0 | 85 | 57 | 2 495 | 2 642 |
-| Total | 1 436 | 1 861 | 1 922 | 0 | 0 | 436 | 608 | 3 734 | 3 966 |
-| + | 1 399 | 1 916 | 1 952 | 0 | 0 | 300 | 539 | 3 615 | 3 890 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accueil du public | Budget initial | 522 | 687 | 515 | 0 | 0 | 224 | 396 | 1 433 | 1 433 |
+| + | Compte financier * | 24 | 713 | 598 | 0 | 0 | 104 | 434 | 841 | 1 056 |
+| Activités commerciales | Budget initial | 50 | 95 | 95 | 0 | 0 | 0 | 0 | 145 | 145 |
+| + | Compte financier * | 0 | 73 | 72 | 0 | 0 | 0 | 0 | 73 | 72 |
+| Conservation, activités scientifiques et mise en valeur du patrimoine | Budget initial | 253 | 54 | 54 | 0 | 0 | 94 | 94 | 401 | 401 |
+| + | Compte financier * | 20 | 75 | 52 | 0 | 0 | 111 | 47 | 206 | 119 |
+| Support | Budget initial | 611 | 1 025 | 1 258 | 0 | 0 | 118 | 118 | 1 754 | 1 987 |
+| + | Compte financier * | 1 355 | 1 055 | 1 230 | 0 | 0 | 85 | 57 | 2 495 | 2 642 |
+| Total | Budget initial | 1 436 | 1 861 | 1 922 | 0 | 0 | 436 | 608 | 3 734 | 3 966 |
+| + | Compte financier * | 1 399 | 1 916 | 1 952 | 0 | 0 | 300 | 539 | 3 615 | 3 890 |
 
 * Voté
 <!-- /tableau -->
@@ -4861,37 +4854,33 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p131-t610 pages=131-132 unite="(en milliers d'euros)" -->
+<!-- tableau id=p131-t610 pages=131-132 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Animation territoriale, contrôle et évaluation | 0 | 350 | 300 | 0 | 0 | 0 | 0 | 350 | 300 |
-| + | 0 | 300 | 358 | 0 | 0 | 0 | 0 | 300 | 358 |
-| Communication pour la promotion du Service | 0 | 7 500 | 7 000 | 0 | 0 | 0 | 0 | 7 500 | 7 000 |
-| + | 0 | 7 500 | 7 106 | 0 | 0 | 0 | 0 | 7 500 | 7 106 |
-| civique |  |  |  |  |  |  |  |  |  |
-| Développement quantitatif et qualitatif | 0 | 2 300 | 1 800 | 8 280 | 8 086 | 0 | 0 | 10 580 | 9 886 |
-| + | 0 | 2 135 | 1 760 | 5 583 | 2 617 | 0 | 0 | 7 718 | 4 376 |
-| de l'offre de mission |  |  |  |  |  |  |  |  |  |
-| Fonctions transversales | 5 347 | 4 097 | 3 840 | 0 | 0 | 1 750 | 1 537 | 11 195 | 10 724 |
-| + | 6 085 | 3 834 | 3 104 | 0 | 0 | 1 915 | 1 344 | 11 834 | 10 533 |
-| Indemnisation des volontaires et des | 0 | 6 000 | 6 000 | 535 992 | 535 992 | 0 | 0 | 541 992 | 541 992 |
-| + | 0 | 6 000 | 5 934 | 515 801 | 515 801 | 0 | 0 | 521 801 | 521 735 |
-| structures d'accueil en |  |  |  |  |  |  |  |  |  |
-| SC |  |  |  |  |  |  |  |  |  |
-| UE- Corps européen de solidarité | 0 | 1 896 | 2 188 | 9 225 | 8 240 | 0 | 0 | 11 120 | 10 428 |
-| + | 170 | 4 058 | 3 663 | 15 459 | 12 287 | 0 | 0 | 19 687 | 16 120 |
-| UE- Mobilité des jeunes | 0 | 2 652 | 2 576 | 9 681 | 10 255 | 0 | 0 | 12 333 | 12 830 |
-| + | 0 | 0 | 0 | 20 530 | 17 855 | 0 | 0 | 20 530 | 17 855 |
-| UE- Salto Euromed | 0 | 213 | 300 | 0 | 0 | 0 | 0 | 213 | 300 |
-| + | 254 | 250 | 282 | 0 | 0 | 0 | 0 | 505 | 536 |
-| UE- Stratégie et politiques de jeunesse | 0 | 0 | 0 | 19 352 | 15 781 | 0 | 0 | 19 352 | 15 781 |
-| + | 139 | 1 770 | 1 654 | 14 228 | 12 254 | 0 | 0 | 16 137 | 14 047 |
-| UE- Support Erasmus+ | 3 954 | 877 | 850 | 0 | 0 | 0 | 37 | 4 831 | 4 841 |
-| JS | 2 647 | 881 | 1 161 | 0 | 0 | 32 | 22 | 3 559 | 3 830 |
-| Total | 9 302 | 25 885 | 24 854 | 582 530 | 578 355 | 1 750 | 1 573 | 619 466 | 614 083 |
-| + | 9 294 | 26 729 | 25 022 | 571 601 | 560 814 | 1 947 | 1 366 | 609 571 | 596 496 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Animation territoriale, contrôle et évaluation | Budget initial | 0 | 350 | 300 | 0 | 0 | 0 | 0 | 350 | 300 |
+| + | Compte financier * | 0 | 300 | 358 | 0 | 0 | 0 | 0 | 300 | 358 |
+| Communication pour la promotion du Service civique | Budget initial | 0 | 7 500 | 7 000 | 0 | 0 | 0 | 0 | 7 500 | 7 000 |
+| + | Compte financier * | 0 | 7 500 | 7 106 | 0 | 0 | 0 | 0 | 7 500 | 7 106 |
+| Développement quantitatif et qualitatif de l'offre de mission | Budget initial | 0 | 2 300 | 1 800 | 8 280 | 8 086 | 0 | 0 | 10 580 | 9 886 |
+| + | Compte financier * | 0 | 2 135 | 1 760 | 5 583 | 2 617 | 0 | 0 | 7 718 | 4 376 |
+| Fonctions transversales | Budget initial | 5 347 | 4 097 | 3 840 | 0 | 0 | 1 750 | 1 537 | 11 195 | 10 724 |
+| + | Compte financier * | 6 085 | 3 834 | 3 104 | 0 | 0 | 1 915 | 1 344 | 11 834 | 10 533 |
+| Indemnisation des volontaires et des structures d'accueil en SC | Budget initial | 0 | 6 000 | 6 000 | 535 992 | 535 992 | 0 | 0 | 541 992 | 541 992 |
+| + | Compte financier * | 0 | 6 000 | 5 934 | 515 801 | 515 801 | 0 | 0 | 521 801 | 521 735 |
+| UE- Corps européen de solidarité | Budget initial | 0 | 1 896 | 2 188 | 9 225 | 8 240 | 0 | 0 | 11 120 | 10 428 |
+| + | Compte financier * | 170 | 4 058 | 3 663 | 15 459 | 12 287 | 0 | 0 | 19 687 | 16 120 |
+| UE- Mobilité des jeunes | Budget initial | 0 | 2 652 | 2 576 | 9 681 | 10 255 | 0 | 0 | 12 333 | 12 830 |
+| + | Compte financier * | 0 | 0 | 0 | 20 530 | 17 855 | 0 | 0 | 20 530 | 17 855 |
+| UE- Salto Euromed | Budget initial | 0 | 213 | 300 | 0 | 0 | 0 | 0 | 213 | 300 |
+| + | Compte financier * | 254 | 250 | 282 | 0 | 0 | 0 | 0 | 505 | 536 |
+| UE- Stratégie et politiques de jeunesse | Budget initial | 0 | 0 | 0 | 19 352 | 15 781 | 0 | 0 | 19 352 | 15 781 |
+| + | Compte financier * | 139 | 1 770 | 1 654 | 14 228 | 12 254 | 0 | 0 | 16 137 | 14 047 |
+| UE- Support Erasmus+ |  | 3 954 | 877 | 850 | 0 | 0 | 0 | 37 | 4 831 | 4 841 |
+| JS |  | 2 647 | 881 | 1 161 | 0 | 0 | 32 | 22 | 3 559 | 3 830 |
+| Total | Budget initial | 9 302 | 25 885 | 24 854 | 582 530 | 578 355 | 1 750 | 1 573 | 619 466 | 614 083 |
+| + | Compte financier * | 9 294 | 26 729 | 25 022 | 571 601 | 560 814 | 1 947 | 1 366 | 609 571 | 596 496 |
 
 * Voté
 <!-- /tableau -->

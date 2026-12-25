@@ -188,17 +188,17 @@ Enfin, le ministère de l’économie et des finances s’est engagé en 2018 da
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p011-t152 pages=11 unite="(en millions d’euros)" -->
+<!-- tableau id=p011-t152 pages=11 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Prévision | 2018 Exécution |
-| --- | --- | --- |
-| Initiative 19 : Soutenir le déploiement du très haut débit | 208 | 159 |
-| + |  | -11 |
-| › Plan France très haut débit (Ancrer la compétitivité sur l’innovation) | 208 | 159 |
-| + |  | -11 |
-| Total | 208 | 159 |
-| + |  | -11 |
+| Initiative / Action GPI |  | 2018 Prévision | 2018 Exécution |
+| --- | --- | --- | --- |
+| Initiative 19 : Soutenir le déploiement du très haut débit | AE | 208 | 159 |
+| + | CP |  | -11 |
+| › Plan France très haut débit (Ancrer la compétitivité sur l’innovation) | AE | 208 | 159 |
+| + | CP |  | -11 |
+| Total | AE | 208 | 159 |
+| + | CP |  | -11 |
 <!-- /tableau -->
 
 Le programme 343 contribue dans son intégralité à la mise en œuvre de l’initiative 19 (Soutenir le déploiement du Très Haut Débit) du Grand plan d’investissement (GPI). La consommation de CP s’explique par l’annulation nette de 11 M€ prévue par la loi de finances rectificative pour 2018 et résultant de la contraction de deux mouvements. D'une part, une ouverture à hauteur de 2,1 M€ en AE et en CP liée à un redéploiement de crédits à partir de l’action « Innovation numérique pour l'excellence éducative (INEE) » vers les nouveaux engagements pris dans le cadre de l’appel à projets « Collèges numériques ruraux ». D'autre part, une annulation de 13 M€ en AE et CP dans le cadre de l'utilisation des reliquats de l'ancien dispositif du PIA 1 « Concours mondial d’innovation » remplacé par les concours d’innovation du PIA 3 pour financer les prochaines sessions 2018 et 2019. Sur les 3,3 milliards d’euros prévus par le gouvernement pour la Plan France Très Haut débit (PFTHD), les engagements cumulés de l’État se sont élevés, au 31 décembre 2018, à 3,2 milliards d’euros : 900 M€ au titre du Fonds national pour la société numérique (FSN - PIA I) et 2,3 milliards d’euros sur le programme 343. 391 M€ de subventions du Fonds national pour la société numérique ont déjà été versés pour 45 projets.

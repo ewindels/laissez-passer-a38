@@ -203,21 +203,21 @@ Note : la prévision pour 2020 et 2021 est cependant affectée par un changement
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p010-t249 pages=10 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 198 – Régimes sociaux et de retraite des transports terrestres | 4 200 966 603 | 4 200 966 603 |  | 4 200 966 603 | 4 195 016 143 |
-| + | 4 200 966 603 | 4 200 966 603 |  | 4 200 966 603 | 4 195 016 143 |
-| › Autres dépenses (Hors titre 2) | 4 200 966 603 | 4 200 966 603 |  | 4 200 966 603 | 4 195 016 143 |
-| + | 4 200 966 603 | 4 200 966 603 |  | 4 200 966 603 | 4 195 016 143 |
-| 197 – Régimes de retraite et de sécurité sociale des marins | 823 409 938 | 823 189 938 |  | 823 189 938 | 809 591 379 |
-| + | 823 409 938 | 823 189 938 |  | 823 189 938 | 809 591 379 |
-| › Autres dépenses (Hors titre 2) | 823 409 938 | 823 189 938 |  | 823 189 938 | 809 591 379 |
-| + | 823 409 938 | 823 189 938 |  | 823 189 938 | 809 591 379 |
-| 195 – Régimes de retraite des mines, de la SEITA et divers | 1 203 372 966 | 1 203 372 966 |  | 1 203 372 966 | 1 148 714 460 |
-| + | 1 203 372 966 | 1 203 372 966 |  | 1 203 372 966 | 1 148 714 460 |
-| › Autres dépenses (Hors titre 2) | 1 203 372 966 | 1 203 372 966 |  | 1 203 372 966 | 1 148 714 460 |
-| + | 1 203 372 966 | 1 203 372 966 |  | 1 203 372 966 | 1 148 714 460 |
+<!-- tableau id=p010-t249 pages=10 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 198 – Régimes sociaux et de retraite des transports terrestres | AE | 4 200 966 603 | 4 200 966 603 |  | 4 200 966 603 | 4 195 016 143 |
+| + | CP | 4 200 966 603 | 4 200 966 603 |  | 4 200 966 603 | 4 195 016 143 |
+| › Autres dépenses (Hors titre 2) | AE | 4 200 966 603 | 4 200 966 603 |  | 4 200 966 603 | 4 195 016 143 |
+| + | CP | 4 200 966 603 | 4 200 966 603 |  | 4 200 966 603 | 4 195 016 143 |
+| 197 – Régimes de retraite et de sécurité sociale des marins | AE | 823 409 938 | 823 189 938 |  | 823 189 938 | 809 591 379 |
+| + | CP | 823 409 938 | 823 189 938 |  | 823 189 938 | 809 591 379 |
+| › Autres dépenses (Hors titre 2) | AE | 823 409 938 | 823 189 938 |  | 823 189 938 | 809 591 379 |
+| + | CP | 823 409 938 | 823 189 938 |  | 823 189 938 | 809 591 379 |
+| 195 – Régimes de retraite des mines, de la SEITA et divers | AE | 1 203 372 966 | 1 203 372 966 |  | 1 203 372 966 | 1 148 714 460 |
+| + | CP | 1 203 372 966 | 1 203 372 966 |  | 1 203 372 966 | 1 148 714 460 |
+| › Autres dépenses (Hors titre 2) | AE | 1 203 372 966 | 1 203 372 966 |  | 1 203 372 966 | 1 148 714 460 |
+| + | CP | 1 203 372 966 | 1 203 372 966 |  | 1 203 372 966 | 1 148 714 460 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

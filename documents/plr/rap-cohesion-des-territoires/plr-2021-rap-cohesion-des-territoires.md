@@ -319,17 +319,17 @@ D’un point de vue organisationnel, l’année 2021 a été marquée par la cr�
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p014-t352 pages=14 unite="(en millions d'euros)" -->
+<!-- tableau id=p014-t352 pages=14 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Cohésion sociale et territoriale | 116 | 114 |
-| + | 45 | 42 |
-| 112 Impulsion et coordination de la politique d'aménagement du territoire | 116 | 114 |
-| + | 45 | 42 |
-| Total | 116 | 114 |
-| + | 45 | 42 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Cohésion sociale et territoriale | AE | 116 | 114 |
+| + | CP | 45 | 42 |
+| 112 Impulsion et coordination de la politique d'aménagement du territoire | AE | 116 | 114 |
+| + | CP | 45 | 42 |
+| Total | AE | 116 | 114 |
+| + | CP | 45 | 42 |
 <!-- /tableau -->
 
 Le programme 112 « Impulsion et coordination de la politique d'aménagement du territoire » a fait l'objet de transferts de crédits en provenance du programme 364 « Cohésion » de la mission « Plan de relance », à hauteur de 115,5 M€ en AE et 44,6 M€ en CP. Ces crédits ont fait l’objet d’une exécution à hauteur de 78,72 M€ en AE et 17,6 M€ de CP en faveur des CPER 2021-2027 qui ont fait l’objet d’un abondement complémentaire ce qui a permis de renforcer le financement de certaines thématiques d'action (développement économique, soutien au numérique, valorisation du patrimoine culturel et naturel, actions en faveur de la montagne ou du littoral…) et à hauteur de 35,43  M€ en AE et 24,12 M€ en CP en faveur du soutien au développement des tiers-lieux, du plan de transformation et d’investissement pour la Corse et à l’appui au déploiement des mesures de l’Agenda rural.

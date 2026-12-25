@@ -11298,24 +11298,23 @@ Outre les subventions pour charges de service public versées aux cinq opérateu
 
 ### DE FILE
 
-<!-- tableau id=p309-t524 pages=309 -->
+<!-- tableau id=p309-t524 pages=309 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CEREQ - Centre d'Etudes et de Recherches sur les Qualifications |  | 102 103 | 2 1 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  | 0 | 111 | 4 |  |  | 110 | 6 |  |
-| CIEP - Centre international d'études pédagogiques |  | 225 227 |  |  |  |  |  |  |  |  |  |  |
-| + | 4 |  |  |  | 4 | 229 | 5 |  | 4 | 229 | 9 |  |
-| CNED - Centre national d'enseignement à distance |  | 1 670 1 650 | 1 1 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 1 072 | 25 |  |  | 1 067 | 36 |  |
-| ONISEP - Office national d'information sur les |  | 478 | 0 | 0 |  |  |  |  |  |  |  |  |
-| + | 9 | 486 | 0 | 0 | 14 | 500 | 1 |  | 14 | 494 | 11 |  |
-| enseignements et les professions |  |  |  |  |  |  |  |  |  |  |  |  |
-| Réseau Canopé |  | 1 508 1 465 | 87 63 | 46 42 |  |  |  |  |  |  |  |  |
-|  | 4 |  |  |  | 0 | 1 596 | 63 | 36 |  | 1 538 | 85 | 47 |
-| Total ETP |  | 3 983 | 90 | 46 |  |  |  |  |  |  |  |  |
-| Total ETPT | 17 | 3 931 | 65 | 42 | 18 | 3 508 | 98 | 36 | 18 | 3 438 | 147 | 47 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CEREQ - Centre d'Etudes et de Recherches sur les Qualifications | ETP |  | 102 103 | 2 1 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  | 0 | 111 | 4 |  |  | 110 | 6 |  |
+| CIEP - Centre international d'études pédagogiques | ETP |  | 225 227 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 4 |  |  |  | 4 | 229 | 5 |  | 4 | 229 | 9 |  |
+| CNED - Centre national d'enseignement à distance | ETP |  | 1 670 1 650 | 1 1 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 1 072 | 25 |  |  | 1 067 | 36 |  |
+| ONISEP - Office national d'information sur les enseignements et les professions | ETP |  | 478 | 0 | 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 9 | 486 | 0 | 0 | 14 | 500 | 1 |  | 14 | 494 | 11 |  |
+| Réseau Canopé | ETP |  | 1 508 1 465 | 87 63 | 46 42 |  |  |  |  |  |  |  |  |
+| + | ETPT | 4 |  |  |  | 0 | 1 596 | 63 | 36 |  | 1 538 | 85 | 47 |
+| Total ETP |  |  | 3 983 | 90 | 46 |  |  |  |  |  |  |  |  |
+| Total ETPT |  | 17 | 3 931 | 65 | 42 | 18 | 3 508 | 98 | 36 | 18 | 3 438 | 147 | 47 |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.

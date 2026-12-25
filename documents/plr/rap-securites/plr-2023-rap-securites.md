@@ -1709,67 +1709,60 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p047-t254 pages=47-48 -->
+<!-- tableau id=p047-t254 pages=47-48 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI › Consommation | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la souveraineté | 1 488 463 529 |  | 1 488 463 529 | 1 488 463 529 |  | 1 488 463 529 |
-| + | 1 570 003 156 | 173 612 | 1 570 176 767 | 1 570 003 156 | 173 612 | 1 570 176 767 |
-| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale | 76 804 719 |  | 76 804 719 | 76 804 719 |  | 76 804 719 |
-| + | 64 901 096 | 143 601 | 65 044 696 | 64 901 096 | 143 601 | 65 044 696 |
-| › et cabinets |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors administration | 1 411 658 810 |  | 1 411 658 810 | 1 411 658 810 |  | 1 411 658 810 |
-| + | 1 505 102 060 | 30 011 | 1 505 132 071 | 1 505 102 060 | 30 011 | 1 505 132 071 |
-| › centrale et cabinets |  |  |  |  |  |  |
-| 02 – Sécurité et paix publiques | 2 831 071 118 |  | 2 831 071 118 | 2 831 071 118 |  | 2 831 071 118 |
-| + | 3 466 577 057 | 996 | 3 466 578 053 | 3 466 577 057 | 996 | 3 466 578 053 |
-| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | 146 083 270 |  | 146 083 270 | 146 083 270 |  | 146 083 270 |
-| + | 186 319 725 | 996 | 186 320 721 | 186 319 725 | 996 | 186 320 721 |
-| › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | 2 684 987 848 |  | 2 684 987 848 | 2 684 987 848 |  | 2 684 987 848 |
-| + | 3 280 257 332 |  | 3 280 257 332 | 3 280 257 332 |  | 3 280 257 332 |
-| 03 – Sécurité routière | 398 355 293 |  | 398 355 293 | 398 355 293 |  | 398 355 293 |
-| + | 380 031 584 | 190 | 380 031 774 | 380 031 584 | 190 | 380 031 774 |
-| › 03.01 – Sécurité routière - Administration centrale et cabinet | 20 555 133 |  | 20 555 133 | 20 555 133 |  | 20 555 133 |
-| + | 20 569 910 | 190 | 20 570 100 | 20 569 910 | 190 | 20 570 100 |
-| › 03.02 – Sécurité routière - Hors administration centrale et cabinets | 377 800 160 |  | 377 800 160 | 377 800 160 |  | 377 800 160 |
-| + | 359 461 674 |  | 359 461 674 | 359 461 674 |  | 359 461 674 |
-| 04 – Police des étrangers et sûreté des transports internationaux | 1 046 278 161 |  | 1 046 278 161 | 1 046 278 161 |  | 1 046 278 161 |
-| + | 1 048 585 731 | 35 211 | 1 048 620 942 | 1 048 585 731 | 35 251 | 1 048 620 982 |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des | 53 987 953 |  | 53 987 953 | 53 987 953 |  | 53 987 953 |
-| + | 793 011 358 | 35 211 | 793 046 569 | 793 011 358 | 35 251 | 793 046 609 |
-| › transports internationaux - |  |  |  |  |  |  |
-| › Administration centrale et cabinets |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des | 992 290 208 |  | 992 290 208 | 992 290 208 |  | 992 290 208 |
-| + | 255 574 373 |  | 255 574 373 | 255 574 373 |  | 255 574 373 |
-| › transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |
-| 05 – Missions de police judiciaire et concours à la justice | 2 765 912 363 |  | 2 765 912 363 | 2 765 912 363 |  | 2 765 912 363 |
-| + | 3 344 371 002 |  | 3 344 371 002 | 3 344 371 002 |  | 3 344 371 002 |
-| › 05.01 – Missions de police judiciaire et concours à la justice - Administration | 142 721 081 |  | 142 721 081 | 142 721 081 |  | 142 721 081 |
-| + | 163 636 361 |  | 163 636 361 | 163 636 361 |  | 163 636 361 |
-| › centrale et cabinets |  |  |  |  |  |  |
-| › 05.02 – Missions de police judiciaire et concours à la justice - Hors | 2 623 191 282 |  | 2 623 191 282 | 2 623 191 282 |  | 2 623 191 282 |
-| + | 3 180 734 641 |  | 3 180 734 641 | 3 180 734 641 |  | 3 180 734 641 |
-| › administration centrale et cabinets |  |  |  |  |  |  |
-| 06 – Commandement, ressources humaines et logistique | 2 303 571 017 | 1 869 148 557 | 4 188 577 589 | 2 303 571 017 | 1 539 275 479 | 3 858 704 511 |
-| + | 956 198 730 | 1 776 853 565 | 2 733 052 295 | 956 198 730 | 1 610 192 261 | 2 566 390 991 |
-| › 06.01 – Formation |  | 43 299 666 | 43 299 666 |  | 43 299 666 | 43 299 666 |
-| + |  | 30 567 551 | 30 567 551 |  | 30 118 635 | 30 118 635 |
-| › 06.02 – Action sociale |  | 35 495 184 | 35 995 184 |  | 34 625 184 | 35 125 184 |
-| + |  | 67 245 231 | 67 245 231 |  | 62 592 403 | 62 592 403 |
-| › 06.03 – Immobilier |  | 478 883 870 | 478 883 870 |  | 228 692 729 | 228 692 729 |
-| + |  | 232 929 738 | 232 929 738 |  | 246 419 175 | 246 419 175 |
-| › 06.05 – Système d'information et de communication |  | 168 482 942 | 168 482 942 |  | 174 963 280 | 174 963 280 |
-| + |  | 118 726 702 | 118 726 702 |  | 122 588 678 | 122 588 678 |
-| › 06.07 – Soutien (autres dépenses) |  | 1 142 986 895 | 1 158 344 910 |  | 1 057 694 620 | 1 073 052 635 |
-| + | 251 788 811 | 1 327 281 410 | 1 579 070 221 | 251 788 811 | 1 148 421 965 | 1 400 210 776 |
-| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | 2 303 571 017 |  | 2 303 571 017 | 2 303 571 017 |  | 2 303 571 017 |
-| + | 704 409 919 | 102 933 | 704 512 852 | 704 409 919 | 51 405 | 704 461 324 |
-| Total des crédits prévus en LFI * | 10 833 651 481 | 1 869 148 557 | 12 702 800 038 | 10 833 651 481 | 1 539 275 479 | 12 372 926 960 |
-| Ouvertures / annulations y.c. FdC et AdP | -9 525 860 | \+123 315 730 | \+113 789 870 | -9 525 860 | \+151 440 834 | \+141 914 974 |
-| Total des crédits ouverts | 10 824 125 621 | 1 992 464 287 | 12 816 589 908 | 10 824 125 621 | 1 690 716 313 | 12 514 841 934 |
-| Total des crédits consommés | 10 765 767 260 | 1 777 063 574 | 12 542 830 834 | 10 765 767 260 | 1 610 402 310 | 12 376 169 570 |
-| Crédits ouverts - crédits consommés | \+58 358 361 | \+215 400 714 | \+273 759 075 | \+58 358 361 | \+80 314 004 | \+138 672 365 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI | 1 488 463 529 |  | 1 488 463 529 | 1 488 463 529 |  | 1 488 463 529 |
+| + | Consommation | 1 570 003 156 | 173 612 | 1 570 176 767 | 1 570 003 156 | 173 612 | 1 570 176 767 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | Prévision LFI | 76 804 719 |  | 76 804 719 | 76 804 719 |  | 76 804 719 |
+| + | Consommation | 64 901 096 | 143 601 | 65 044 696 | 64 901 096 | 143 601 | 65 044 696 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | Prévision LFI | 1 411 658 810 |  | 1 411 658 810 | 1 411 658 810 |  | 1 411 658 810 |
+| + | Consommation | 1 505 102 060 | 30 011 | 1 505 132 071 | 1 505 102 060 | 30 011 | 1 505 132 071 |
+| 02 – Sécurité et paix publiques | Prévision LFI | 2 831 071 118 |  | 2 831 071 118 | 2 831 071 118 |  | 2 831 071 118 |
+| + | Consommation | 3 466 577 057 | 996 | 3 466 578 053 | 3 466 577 057 | 996 | 3 466 578 053 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | Prévision LFI | 146 083 270 |  | 146 083 270 | 146 083 270 |  | 146 083 270 |
+| + | Consommation | 186 319 725 | 996 | 186 320 721 | 186 319 725 | 996 | 186 320 721 |
+| › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI | 2 684 987 848 |  | 2 684 987 848 | 2 684 987 848 |  | 2 684 987 848 |
+| + | Consommation | 3 280 257 332 |  | 3 280 257 332 | 3 280 257 332 |  | 3 280 257 332 |
+| 03 – Sécurité routière | Prévision LFI | 398 355 293 |  | 398 355 293 | 398 355 293 |  | 398 355 293 |
+| + | Consommation | 380 031 584 | 190 | 380 031 774 | 380 031 584 | 190 | 380 031 774 |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI | 20 555 133 |  | 20 555 133 | 20 555 133 |  | 20 555 133 |
+| + | Consommation | 20 569 910 | 190 | 20 570 100 | 20 569 910 | 190 | 20 570 100 |
+| › 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI | 377 800 160 |  | 377 800 160 | 377 800 160 |  | 377 800 160 |
+| + | Consommation | 359 461 674 |  | 359 461 674 | 359 461 674 |  | 359 461 674 |
+| 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI | 1 046 278 161 |  | 1 046 278 161 | 1 046 278 161 |  | 1 046 278 161 |
+| + | Consommation | 1 048 585 731 | 35 211 | 1 048 620 942 | 1 048 585 731 | 35 251 | 1 048 620 982 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI | 53 987 953 |  | 53 987 953 | 53 987 953 |  | 53 987 953 |
+| + | Consommation | 793 011 358 | 35 211 | 793 046 569 | 793 011 358 | 35 251 | 793 046 609 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Prévision LFI | 992 290 208 |  | 992 290 208 | 992 290 208 |  | 992 290 208 |
+| + | Consommation | 255 574 373 |  | 255 574 373 | 255 574 373 |  | 255 574 373 |
+| 05 – Missions de police judiciaire et concours à la justice | Prévision LFI | 2 765 912 363 |  | 2 765 912 363 | 2 765 912 363 |  | 2 765 912 363 |
+| + | Consommation | 3 344 371 002 |  | 3 344 371 002 | 3 344 371 002 |  | 3 344 371 002 |
+| › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI | 142 721 081 |  | 142 721 081 | 142 721 081 |  | 142 721 081 |
+| + | Consommation | 163 636 361 |  | 163 636 361 | 163 636 361 |  | 163 636 361 |
+| › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | Prévision LFI | 2 623 191 282 |  | 2 623 191 282 | 2 623 191 282 |  | 2 623 191 282 |
+| + | Consommation | 3 180 734 641 |  | 3 180 734 641 | 3 180 734 641 |  | 3 180 734 641 |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI | 2 303 571 017 | 1 869 148 557 | 4 188 577 589 | 2 303 571 017 | 1 539 275 479 | 3 858 704 511 |
+| + | Consommation | 956 198 730 | 1 776 853 565 | 2 733 052 295 | 956 198 730 | 1 610 192 261 | 2 566 390 991 |
+| › 06.01 – Formation | Prévision LFI |  | 43 299 666 | 43 299 666 |  | 43 299 666 | 43 299 666 |
+| + | Consommation |  | 30 567 551 | 30 567 551 |  | 30 118 635 | 30 118 635 |
+| › 06.02 – Action sociale | Prévision LFI |  | 35 495 184 | 35 995 184 |  | 34 625 184 | 35 125 184 |
+| + | Consommation |  | 67 245 231 | 67 245 231 |  | 62 592 403 | 62 592 403 |
+| › 06.03 – Immobilier | Prévision LFI |  | 478 883 870 | 478 883 870 |  | 228 692 729 | 228 692 729 |
+| + | Consommation |  | 232 929 738 | 232 929 738 |  | 246 419 175 | 246 419 175 |
+| › 06.05 – Système d'information et de communication | Prévision LFI |  | 168 482 942 | 168 482 942 |  | 174 963 280 | 174 963 280 |
+| + | Consommation |  | 118 726 702 | 118 726 702 |  | 122 588 678 | 122 588 678 |
+| › 06.07 – Soutien (autres dépenses) | Prévision LFI |  | 1 142 986 895 | 1 158 344 910 |  | 1 057 694 620 | 1 073 052 635 |
+| + | Consommation | 251 788 811 | 1 327 281 410 | 1 579 070 221 | 251 788 811 | 1 148 421 965 | 1 400 210 776 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI | 2 303 571 017 |  | 2 303 571 017 | 2 303 571 017 |  | 2 303 571 017 |
+| + | Consommation | 704 409 919 | 102 933 | 704 512 852 | 704 409 919 | 51 405 | 704 461 324 |
+| Total des crédits prévus en LFI * |  | 10 833 651 481 | 1 869 148 557 | 12 702 800 038 | 10 833 651 481 | 1 539 275 479 | 12 372 926 960 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -9 525 860 | \+123 315 730 | \+113 789 870 | -9 525 860 | \+151 440 834 | \+141 914 974 |
+| Total des crédits ouverts |  | 10 824 125 621 | 1 992 464 287 | 12 816 589 908 | 10 824 125 621 | 1 690 716 313 | 12 514 841 934 |
+| Total des crédits consommés |  | 10 765 767 260 | 1 777 063 574 | 12 542 830 834 | 10 765 767 260 | 1 610 402 310 | 12 376 169 570 |
+| Crédits ouverts - crédits consommés |  | \+58 358 361 | \+215 400 714 | \+273 759 075 | \+58 358 361 | \+80 314 004 | \+138 672 365 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -2698,32 +2691,32 @@ En 2023, le calendrier prévisionnel de la solution MCIC2 prévoit le déploieme
 
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant actualisé de 17 M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011. La convention-cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
-<!-- tableau id=p071-t228 pages=71 -->
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 8 000 000 | 8 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 048 506 | 1 047 912 | 140 738 | 141 332 | 150 986 | 113 917 | 196 165 | 167 722 | 6 295 883 |
-| Fonctionnement | 1 000 000 | 1 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 367 912 | 403 225 | 20 244 | 21 363 | 20 851 | 16 322 | 27 531 | 22 560 | 540 902 |
-| Financement | 8 000 000 | 8 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 2 926 102 | 2 925 101 | 248 682 | 244 569 | 246 607 | 183 322 | 302 158 | 235 660 | 4 040 791 |
+<!-- tableau id=p071-t228 pages=71 lignes=AE|CP -->
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 8 000 000 | 8 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 1 048 506 | 1 047 912 | 140 738 | 141 332 | 150 986 | 113 917 | 196 165 | 167 722 | 6 295 883 |
+| Fonctionnement | AE | 1 000 000 | 1 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 367 912 | 403 225 | 20 244 | 21 363 | 20 851 | 16 322 | 27 531 | 22 560 | 540 902 |
+| Financement | AE | 8 000 000 | 8 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 2 926 102 | 2 925 101 | 248 682 | 244 569 | 246 607 | 183 322 | 302 158 | 235 660 | 4 040 791 |
 <!-- /tableau -->
 
 ##### AOT-LOA / MEAUX
 
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique pour 257 agents et d’un cantonnement de CRS de 155 chambres. Les bâtiments, de plus de 8 810 m² de surface hors œuvre nette (SHON), ont été livrés en septembre 2008 pour un coût global de 63,7 M€ TTC. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p071-t485 pages=71 -->
+<!-- tableau id=p071-t485 pages=71 lignes=AE|CP -->
 Les évolutions constatées correspondent à des révisions de prix.
 
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 285 824 | 34 285 824 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 20 215 527 | 20 794 773 | 2 262 822 | 2 185 882 | 2 382 250 | 2 382 250 | 2 492 725 | 2 501 062 | 4 431 438 |
-| Fonctionnement | 9 927 458 | 10 165 317 | 929 915 | 896 341 | 764 843 | 1 132 064 | 980 839 | 951 557 | 717 582 |
-| + | 9 927 458 | 10 165 317 | 929 915 | 896 341 | 764 843 | 1 132 064 | 980 839 | 951 557 | 717 582 |
-| Financement | 13 896 636 | 13 823 615 | 480 364 | 457 508 | 381 409 | 381 409 | 274 121 | 159 527 | 38 910 |
-| + | 13 896 636 | 13 823 615 | 480 364 | 457 508 | 381 409 | 381 409 | 274 121 | 159 527 | 38 910 |
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 34 285 824 | 34 285 824 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 20 215 527 | 20 794 773 | 2 262 822 | 2 185 882 | 2 382 250 | 2 382 250 | 2 492 725 | 2 501 062 | 4 431 438 |
+| Fonctionnement | AE | 9 927 458 | 10 165 317 | 929 915 | 896 341 | 764 843 | 1 132 064 | 980 839 | 951 557 | 717 582 |
+| + | CP | 9 927 458 | 10 165 317 | 929 915 | 896 341 | 764 843 | 1 132 064 | 980 839 | 951 557 | 717 582 |
+| Financement | AE | 13 896 636 | 13 823 615 | 480 364 | 457 508 | 381 409 | 381 409 | 274 121 | 159 527 | 38 910 |
+| + | CP | 13 896 636 | 13 823 615 | 480 364 | 457 508 | 381 409 | 381 409 | 274 121 | 159 527 | 38 910 |
 <!-- /tableau -->
 
 ##### AOT-LOA / SAINT LOUIS
@@ -2733,32 +2726,32 @@ L’opération de Saint-Louis correspond à la construction d’un hôtel de pol
 <!-- p. 72 -->
 <!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
-<!-- tableau id=p072-t127 pages=72 -->
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 5 050 000 | 5 050 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 815 994 | 913 283 | 106 263 | 106 263 | 112 617 | 83 848 | 148 121 | 126 488 | 3 740 517 |
-| Fonctionnement | 1 821 840 | 1 821 840 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 698 775 | 698 775 | 72 959 | 72 959 | 77 920 | 59 100 | 104 804 | 91 062 | 776 320 |
-| Financement | 5 000 000 | 5 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 2 546 339 | 2 599 000 | 207 130 | 207 130 | 200 776 | 202 399 | 243 619 | 186 905 | 1 615 231 |
+<!-- tableau id=p072-t127 pages=72 lignes=AE|CP -->
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 5 050 000 | 5 050 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 815 994 | 913 283 | 106 263 | 106 263 | 112 617 | 83 848 | 148 121 | 126 488 | 3 740 517 |
+| Fonctionnement | AE | 1 821 840 | 1 821 840 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 698 775 | 698 775 | 72 959 | 72 959 | 77 920 | 59 100 | 104 804 | 91 062 | 776 320 |
+| Financement | AE | 5 000 000 | 5 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 2 546 339 | 2 599 000 | 207 130 | 207 130 | 200 776 | 202 399 | 243 619 | 186 905 | 1 615 231 |
 <!-- /tableau -->
 
 ##### AOT-LOA / SAINT-CYR AU MONT-D'OR
 
 L’opération de Saint-Cyr au Mont-d’or, d’une surface totale de 1 962 m² de surface hors œuvre nette (SHON), comprend 50 chambres pour la partie résidence, 2 salles de 30 places (modulables) et un amphithéâtre de 50 places pour la partie formation. Le coût global est de 15,5 M€ TTC.
 
-<!-- tableau id=p072-t410 pages=72 -->
+<!-- tableau id=p072-t410 pages=72 lignes=AE|CP -->
 La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 8 532 500 | 8 532 500 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 6 862 936 | 5 861 192 | 367 046 | 584 914 | 367 046 | 457 484 | 311 824 | 311 824 | 311 824 |
-| Fonctionnement | 2 074 954 | 1 872 293 | 246 397 | 243 332 | 226 110 | 223 159 | 220 746 | 198 246 | 176 090 |
-| + | 2 074 954 | 1 872 293 | 246 397 | 243 332 | 226 110 | 223 159 | 220 746 | 198 246 | 176 090 |
-| Financement | 3 534 060 | 3 385 716 | 129 911 | 129 911 | 129 911 | 0 | 0 | 0 | 0 |
-| + | 3 534 060 | 3 385 716 | 129 911 | 129 911 | 129 911 | 0 | 0 | 0 | 0 |
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 8 532 500 | 8 532 500 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 6 862 936 | 5 861 192 | 367 046 | 584 914 | 367 046 | 457 484 | 311 824 | 311 824 | 311 824 |
+| Fonctionnement | AE | 2 074 954 | 1 872 293 | 246 397 | 243 332 | 226 110 | 223 159 | 220 746 | 198 246 | 176 090 |
+| + | CP | 2 074 954 | 1 872 293 | 246 397 | 243 332 | 226 110 | 223 159 | 220 746 | 198 246 | 176 090 |
+| Financement | AE | 3 534 060 | 3 385 716 | 129 911 | 129 911 | 129 911 | 0 | 0 | 0 | 0 |
+| + | CP | 3 534 060 | 3 385 716 | 129 911 | 129 911 | 129 911 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 ##### AOT-LOA / MONTEREAU, CHATEAU-THIERRY, VOIRON ET MEYZIEU
@@ -2772,32 +2765,32 @@ L’opération de Voiron, pour un montant total de 15,3 M€ TTC, comprend la co
 <!-- p. 73 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
-<!-- tableau id=p073-t127 pages=73 -->
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 41 019 970 | 41 019 970 | 0 | 284 | 300 | 0 | 0 | 0 | 217 511 |
-| + | 24 212 156 | 24 212 156 | 2 797 445 | 2 880 161 | 300 | 3 027 710 | 2 568 528 | 2 567 529 | 9 091 823 |
-| Fonctionnement | 7 474 583 | 7 558 684 | 623 575 | 787 017 | 625 857 | 789 310 | 749 563 | 738 878 | 1 341 392 |
-| + | 7 474 583 | 7 608 690 | 623 575 | 787 017 | 625 857 | 789 310 | 749 563 | 738 878 | 1 341 392 |
-| Financement | 12 169 975 | 12 172 730 | 761 464 | 478 373 | 636 571 | 421 932 | 336 374 | 277 226 | 381 750 |
-| + | 12 170 275 | 12 213 348 | 761 464 | 478 373 | 636 571 | 421 932 | 336 374 | 277 226 | 381 450 |
+<!-- tableau id=p073-t127 pages=73 lignes=AE|CP -->
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 41 019 970 | 41 019 970 | 0 | 284 | 300 | 0 | 0 | 0 | 217 511 |
+| + | CP | 24 212 156 | 24 212 156 | 2 797 445 | 2 880 161 | 300 | 3 027 710 | 2 568 528 | 2 567 529 | 9 091 823 |
+| Fonctionnement | AE | 7 474 583 | 7 558 684 | 623 575 | 787 017 | 625 857 | 789 310 | 749 563 | 738 878 | 1 341 392 |
+| + | CP | 7 474 583 | 7 608 690 | 623 575 | 787 017 | 625 857 | 789 310 | 749 563 | 738 878 | 1 341 392 |
+| Financement | AE | 12 169 975 | 12 172 730 | 761 464 | 478 373 | 636 571 | 421 932 | 336 374 | 277 226 | 381 750 |
+| + | CP | 12 170 275 | 12 213 348 | 761 464 | 478 373 | 636 571 | 421 932 | 336 374 | 277 226 | 381 450 |
 <!-- /tableau -->
 
 ##### AOT-LOA / MULHOUSE
 
 L’opération de Mulhouse, dont le coût global est de 82,8 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8 383 m² de surface hors œuvre nette (SHON) a été effectuée le 3 octobre 2011.
 
-<!-- tableau id=p073-t398 pages=73 -->
+<!-- tableau id=p073-t398 pages=73 lignes=AE|CP -->
 La convention-cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30 700 000 | 30 700 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 3 650 485 | 3 667 980 | 465 507 | 475 171 | 491 620 | 497 406 | 538 245 | 564 886 | 24 989 257 |
-| Fonctionnement | 9 656 944 | 9 656 944 | 0 | 0 | 0 | 0 | 0 | 0 | 1 985 258 |
-| + | 2 056 770 | 2 059 319 | 190 263 | 195 282 | 201 140 | 211 153 | 229 101 | 248 575 | 8 716 353 |
-| Financement | 40 500 000 | 40 500 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 12 211 159 | 12 211 159 | 1 223 137 | 1 218 911 | 1 208 320 | 1 212 547 | 1 189 456 | 1 182 489 | 23 485 439 |
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 30 700 000 | 30 700 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 3 650 485 | 3 667 980 | 465 507 | 475 171 | 491 620 | 497 406 | 538 245 | 564 886 | 24 989 257 |
+| Fonctionnement | AE | 9 656 944 | 9 656 944 | 0 | 0 | 0 | 0 | 0 | 0 | 1 985 258 |
+| + | CP | 2 056 770 | 2 059 319 | 190 263 | 195 282 | 201 140 | 211 153 | 229 101 | 248 575 | 8 716 353 |
+| Financement | AE | 40 500 000 | 40 500 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 12 211 159 | 12 211 159 | 1 223 137 | 1 218 911 | 1 208 320 | 1 212 547 | 1 189 456 | 1 182 489 | 23 485 439 |
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -3782,25 +3775,25 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p099-t151 pages=99 unite="(en milliers d'euros)" -->
+<!-- tableau id=p099-t151 pages=99 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration | 1 875 | 76 | 76 | 0 | 0 | 0 | 0 | 1 951 | 1 951 |
-| + | 1 874 | 113 | 96 | 0 | 0 | 2 | 2 | 1 989 | 1 972 |
-| Classe Prépa talents du service public | 0 | 337 | 344 | 0 | 0 | 0 | 0 | 337 | 344 |
-| + | 0 | 299 | 231 | 0 | 0 | 4 | 4 | 303 | 235 |
-| Formations | 10 893 | 3 771 | 3 787 | 0 | 0 | 0 | 0 | 14 664 | 14 680 |
-| + | 10 095 | 3 503 | 3 481 | 0 | 0 | 0 | 0 | 13 598 | 13 576 |
-| Recherche | 842 | 197 | 197 | 0 | 0 | 0 | 0 | 1 039 | 1 039 |
-| + | 679 | 161 | 251 | 0 | 0 | 9 | 9 | 849 | 940 |
-| Soutien et logistique | 7 578 | 7 239 | 7 418 | 0 | 0 | 1 235 | 1 235 | 16 052 | 16 230 |
-| + | 7 648 | 7 322 | 6 585 | 0 | 0 | 3 249 | 1 094 | 18 219 | 15 327 |
-| Travaux sur recettes exeptionnelles | 0 | 0 | 0 | 0 | 0 | 1 262 | 2 936 | 1 262 | 2 936 |
-| + | 0 | 0 | 0 | 0 | 0 | 378 | 1 426 | 378 | 1 426 |
-| Total | 21 189 | 11 619 | 11 821 | 0 | 0 | 2 497 | 4 170 | 35 305 | 37 180 |
-| + | 20 296 | 11 397 | 10 645 | 0 | 0 | 3 642 | 2 535 | 35 335 | 33 475 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration | Budget initial | 1 875 | 76 | 76 | 0 | 0 | 0 | 0 | 1 951 | 1 951 |
+| + | Compte financier * | 1 874 | 113 | 96 | 0 | 0 | 2 | 2 | 1 989 | 1 972 |
+| Classe Prépa talents du service public | Budget initial | 0 | 337 | 344 | 0 | 0 | 0 | 0 | 337 | 344 |
+| + | Compte financier * | 0 | 299 | 231 | 0 | 0 | 4 | 4 | 303 | 235 |
+| Formations | Budget initial | 10 893 | 3 771 | 3 787 | 0 | 0 | 0 | 0 | 14 664 | 14 680 |
+| + | Compte financier * | 10 095 | 3 503 | 3 481 | 0 | 0 | 0 | 0 | 13 598 | 13 576 |
+| Recherche | Budget initial | 842 | 197 | 197 | 0 | 0 | 0 | 0 | 1 039 | 1 039 |
+| + | Compte financier * | 679 | 161 | 251 | 0 | 0 | 9 | 9 | 849 | 940 |
+| Soutien et logistique | Budget initial | 7 578 | 7 239 | 7 418 | 0 | 0 | 1 235 | 1 235 | 16 052 | 16 230 |
+| + | Compte financier * | 7 648 | 7 322 | 6 585 | 0 | 0 | 3 249 | 1 094 | 18 219 | 15 327 |
+| Travaux sur recettes exeptionnelles | Budget initial | 0 | 0 | 0 | 0 | 0 | 1 262 | 2 936 | 1 262 | 2 936 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 378 | 1 426 | 378 | 1 426 |
+| Total | Budget initial | 21 189 | 11 619 | 11 821 | 0 | 0 | 2 497 | 4 170 | 35 305 | 37 180 |
+| + | Compte financier * | 20 296 | 11 397 | 10 645 | 0 | 0 | 3 642 | 2 535 | 35 335 | 33 475 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -5889,17 +5882,17 @@ Date de signature des documents contractuels : septembre 2012. Durée du contrat
 
 Coût total de l’opération sur la durée du contrat : 127,8 M€ courants. Mise à disposition du bien immobilier : 22/10/2015. Partenaire : SA HLM ERILIA.
 
-<!-- tableau id=p147-t351 pages=147 -->
+<!-- tableau id=p147-t351 pages=147 lignes=AE|CP -->
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 44 783 982 | 44 783 982 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 5 209 637 | 5 592 433 | 0 | 1 052 862 | 0 | 1 079 774 | 1 123 457 | 1 169 974 | 1 214 350 |
-| Fonctionnement | 6 419 912 | 5 857 832 | 1 094 531 | 1 138 833 | 1 182 583 | 1 081 852 | 1 126 070 | 1 159 082 | 1 193 063 |
-| + | 6 419 912 | 5 864 386 | 1 094 531 | 1 138 833 | 1 182 583 | 1 081 852 | 1 126 070 | 1 159 082 | 1 193 063 |
-| Financement | 11 300 543 | 11 626 433 | 1 794 897 | 1 561 497 | 1 528 195 | 1 534 585 | 1 490 901 | 1 444 385 | 1 400 008 |
-| + | 11 300 543 | 11 626 433 | 1 794 897 | 1 561 497 | 1 528 195 | 1 534 585 | 1 490 901 | 1 444 385 | 1 400 008 |
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 44 783 982 | 44 783 982 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 5 209 637 | 5 592 433 | 0 | 1 052 862 | 0 | 1 079 774 | 1 123 457 | 1 169 974 | 1 214 350 |
+| Fonctionnement | AE | 6 419 912 | 5 857 832 | 1 094 531 | 1 138 833 | 1 182 583 | 1 081 852 | 1 126 070 | 1 159 082 | 1 193 063 |
+| + | CP | 6 419 912 | 5 864 386 | 1 094 531 | 1 138 833 | 1 182 583 | 1 081 852 | 1 126 070 | 1 159 082 | 1 193 063 |
+| Financement | AE | 11 300 543 | 11 626 433 | 1 794 897 | 1 561 497 | 1 528 195 | 1 534 585 | 1 490 901 | 1 444 385 | 1 400 008 |
+| + | CP | 11 300 543 | 11 626 433 | 1 794 897 | 1 561 497 | 1 528 195 | 1 534 585 | 1 490 901 | 1 444 385 | 1 400 008 |
 <!-- /tableau -->
 
 ##### AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -5910,17 +5903,17 @@ Date de signature des documents contractuels : 18 février 2008. Durée du contr
 
 Mise à disposition du bien immobilier : 8 janvier 2010. Partenaire : DEXIA.
 
-<!-- tableau id=p147-t676 pages=147 -->
+<!-- tableau id=p147-t676 pages=147 lignes=AE|CP -->
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 31 587 139 | 31 587 139 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 8 170 515 | 8 170 515 | 0 | 886 736 | 0 | 925 027 | 964 972 | 1 006 642 | 1 050 110 |
-| Fonctionnement | 5 838 756 | 6 142 716 | 24 735 | 21 521 | 21 970 | 21 970 | 22 191 | 22 415 | 22 643 |
-| + | 5 838 756 | 3 485 550 | 24 735 | 259 730 | 21 970 | 270 877 | 281 602 | 285 907 | 290 279 |
-| Financement | 14 244 699 | 14 244 699 | 981 199 | 981 199 | 942 907 | 942 907 | 902 963 | 861 293 | 817 824 |
-| + | 14 244 699 | 14 244 699 | 981 199 | 981 199 | 942 907 | 942 907 | 902 963 | 861 293 | 817 824 |
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 31 587 139 | 31 587 139 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 8 170 515 | 8 170 515 | 0 | 886 736 | 0 | 925 027 | 964 972 | 1 006 642 | 1 050 110 |
+| Fonctionnement | AE | 5 838 756 | 6 142 716 | 24 735 | 21 521 | 21 970 | 21 970 | 22 191 | 22 415 | 22 643 |
+| + | CP | 5 838 756 | 3 485 550 | 24 735 | 259 730 | 21 970 | 270 877 | 281 602 | 285 907 | 290 279 |
+| Financement | AE | 14 244 699 | 14 244 699 | 981 199 | 981 199 | 942 907 | 942 907 | 902 963 | 861 293 | 817 824 |
+| + | CP | 14 244 699 | 14 244 699 | 981 199 | 981 199 | 942 907 | 942 907 | 902 963 | 861 293 | 817 824 |
 <!-- /tableau -->
 
 <!-- p. 148 -->
@@ -5932,17 +5925,17 @@ Cette AOT concerne un ensemble immobilier à usage de locaux de service et techn
 
 Date de signature des documents contractuels : 18 juillet 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 138,3 M€ courants.
 
-<!-- tableau id=p148-t282 pages=148 -->
+<!-- tableau id=p148-t282 pages=148 lignes=AE|CP -->
 Mise à disposition du bien immobilier : 6 mai 2011. Partenaire : SAS Claude Decaen. Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 58 687 093 | 58 687 093 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 13 651 901 | 13 651 901 | 0 | 1 606 950 | 0 | 1 669 214 | 1 733 902 | 1 801 109 | 1 870 935 |
-| Fonctionnement | 16 300 740 | 16 358 297 | 652 474 | 1 349 161 | 664 940 | 670 209 | 690 877 | 706 753 | 722 993 |
-| + | 16 300 740 | 10 269 797 | 652 474 | 1 028 914 | 664 940 | 1 065 853 | 1 101 774 | 1 129 000 | 1 156 905 |
-| Financement | 21 854 156 | 21 854 156 | 1 774 912 | 1 774 912 | 1 712 649 | 1 712 649 | 1 647 961 | 1 580 753 | 1 510 927 |
-| + | 21 854 156 | 21 854 156 | 1 774 912 | 1 774 912 | 1 712 649 | 1 712 649 | 1 647 961 | 1 580 753 | 1 510 927 |
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 58 687 093 | 58 687 093 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 13 651 901 | 13 651 901 | 0 | 1 606 950 | 0 | 1 669 214 | 1 733 902 | 1 801 109 | 1 870 935 |
+| Fonctionnement | AE | 16 300 740 | 16 358 297 | 652 474 | 1 349 161 | 664 940 | 670 209 | 690 877 | 706 753 | 722 993 |
+| + | CP | 16 300 740 | 10 269 797 | 652 474 | 1 028 914 | 664 940 | 1 065 853 | 1 101 774 | 1 129 000 | 1 156 905 |
+| Financement | AE | 21 854 156 | 21 854 156 | 1 774 912 | 1 774 912 | 1 712 649 | 1 712 649 | 1 647 961 | 1 580 753 | 1 510 927 |
+| + | CP | 21 854 156 | 21 854 156 | 1 774 912 | 1 774 912 | 1 712 649 | 1 712 649 | 1 647 961 | 1 580 753 | 1 510 927 |
 <!-- /tableau -->
 
 ##### AOT-LOA / AOT DE CHÂTEAUROUX – CONSTRUCTION DE LOGEMENTS ET D’HÉBERGEMENTS AU PROFIT DES UNITÉS DU GROUPEMENT DE GENDARMERIE DÉPARTEMENTALE
@@ -5951,17 +5944,17 @@ Cette AOT concerne un ensemble immobilier à usage de logements (194 logements e
 
 Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 90,9 M€ courants. Mise à disposition du bien immobilier : 19 janvier 2010.
 
-<!-- tableau id=p148-t646 pages=148 -->
+<!-- tableau id=p148-t646 pages=148 lignes=AE|CP -->
 Partenaire : Centor 36 SNC. Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 650 414 | 34 650 414 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 2 802 414 | 2 802 413 | 0 | 670 366 | 0 | 761 018 | 853 641 | 959 903 | 1 068 943 |
-| Fonctionnement | 7 472 324 | 7 474 683 | 687 162 | 697 944 | 739 044 | 739 044 | 761 904 | 772 849 | 783 952 |
-| + | 7 472 324 | 7 310 878 | 687 162 | 697 944 | 739 044 | 739 044 | 761 904 | 772 849 | 783 952 |
-| Financement | 18 152 800 | 18 151 971 | 1 424 969 | 1 424 969 | 1 394 454 | 1 394 454 | 1 363 697 | 1 321 069 | 1 277 492 |
-| + | 18 152 800 | 18 151 971 | 1 424 969 | 1 424 969 | 1 394 454 | 1 394 454 | 1 363 697 | 1 321 069 | 1 277 492 |
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 34 650 414 | 34 650 414 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 2 802 414 | 2 802 413 | 0 | 670 366 | 0 | 761 018 | 853 641 | 959 903 | 1 068 943 |
+| Fonctionnement | AE | 7 472 324 | 7 474 683 | 687 162 | 697 944 | 739 044 | 739 044 | 761 904 | 772 849 | 783 952 |
+| + | CP | 7 472 324 | 7 310 878 | 687 162 | 697 944 | 739 044 | 739 044 | 761 904 | 772 849 | 783 952 |
+| Financement | AE | 18 152 800 | 18 151 971 | 1 424 969 | 1 424 969 | 1 394 454 | 1 394 454 | 1 363 697 | 1 321 069 | 1 277 492 |
+| + | CP | 18 152 800 | 18 151 971 | 1 424 969 | 1 424 969 | 1 394 454 | 1 394 454 | 1 363 697 | 1 321 069 | 1 277 492 |
 <!-- /tableau -->
 
 <!-- p. 149 -->
@@ -5973,17 +5966,17 @@ Cette AOT concerne une caserne comprenant notamment le groupe de commandement de
 
 Date de signature des documents contractuels : 24 mars 2010. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 58,7 M€ courants.
 
-<!-- tableau id=p149-t335 pages=149 -->
+<!-- tableau id=p149-t335 pages=149 lignes=AE|CP -->
 Mise à disposition du bien immobilier : Mai 2012 Partenaire : SAS Auréa. Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 20 359 449 | 20 359 449 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 3 764 013 | 3 764 013 | 0 | 495 627 | 0 | 520 086 | 545 754 | 572 688 | 600 952 |
-| Fonctionnement | 4 962 576 | 5 146 563 | 535 017 | 538 032 | 551 754 | 567 523 | 583 344 | 594 207 | 605 280 |
-| + | 4 962 576 | 5 148 996 | 535 017 | 538 032 | 551 754 | 567 523 | 583 344 | 594 207 | 605 280 |
-| Financement | 9 460 793 | 9 460 793 | 860 763 | 860 763 | 836 304 | 836 304 | 810 636 | 783 702 | 755 439 |
-| + | 9 460 793 | 9 460 793 | 860 763 | 860 763 | 836 304 | 836 304 | 810 636 | 783 702 | 755 439 |
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 20 359 449 | 20 359 449 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 3 764 013 | 3 764 013 | 0 | 495 627 | 0 | 520 086 | 545 754 | 572 688 | 600 952 |
+| Fonctionnement | AE | 4 962 576 | 5 146 563 | 535 017 | 538 032 | 551 754 | 567 523 | 583 344 | 594 207 | 605 280 |
+| + | CP | 4 962 576 | 5 148 996 | 535 017 | 538 032 | 551 754 | 567 523 | 583 344 | 594 207 | 605 280 |
+| Financement | AE | 9 460 793 | 9 460 793 | 860 763 | 860 763 | 836 304 | 836 304 | 810 636 | 783 702 | 755 439 |
+| + | CP | 9 460 793 | 9 460 793 | 860 763 | 860 763 | 836 304 | 836 304 | 810 636 | 783 702 | 755 439 |
 <!-- /tableau -->
 
 ##### AOT-LOA / AOT DE SATHONAY-CAMP - CONSTRUCTION DU PÔLE REGIONAL LYONNAIS DE LA GENDARMERIE
@@ -5997,15 +5990,15 @@ Partenaire : Sathonay Camp Services SAS. Modification du contrat : le contrat n�
 <!-- p. 150 -->
 <!-- entete-page: 150 PLR – RAP – Budget général / Budget annexe -->
 
-<!-- tableau id=p150-t127 pages=150 -->
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 176 276 149 | 176 276 149 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 33 996 522 | 33 996 522 | 0 | 4 469 969 | 0 | 4 649 402 | 4 821 147 | 5 031 237 | 5 235 174 |
-| Fonctionnement | 42 040 519 | 41 917 333 | 1 119 791 | 1 147 513 | 1 184 821 | 1 187 900 | 1 220 895 | 1 245 313 | 1 270 219 |
-| + | 42 040 519 | 25 067 751 | 1 119 791 | 2 796 375 | 1 184 821 | 2 913 201 | 3 020 577 | 3 084 949 | 3 150 779 |
-| Financement | 61 492 653 | 61 492 653 | 5 853 185 | 5 853 185 | 5 673 752 | 5 673 752 | 5 502 007 | 5 291 917 | 5 087 980 |
-| + | 61 492 653 | 61 492 653 | 5 853 185 | 5 853 185 | 5 673 752 | 5 673 752 | 5 502 007 | 5 291 917 | 5 087 980 |
+<!-- tableau id=p150-t127 pages=150 lignes=AE|CP -->
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 176 276 149 | 176 276 149 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 33 996 522 | 33 996 522 | 0 | 4 469 969 | 0 | 4 649 402 | 4 821 147 | 5 031 237 | 5 235 174 |
+| Fonctionnement | AE | 42 040 519 | 41 917 333 | 1 119 791 | 1 147 513 | 1 184 821 | 1 187 900 | 1 220 895 | 1 245 313 | 1 270 219 |
+| + | CP | 42 040 519 | 25 067 751 | 1 119 791 | 2 796 375 | 1 184 821 | 2 913 201 | 3 020 577 | 3 084 949 | 3 150 779 |
+| Financement | AE | 61 492 653 | 61 492 653 | 5 853 185 | 5 853 185 | 5 673 752 | 5 673 752 | 5 502 007 | 5 291 917 | 5 087 980 |
+| + | CP | 61 492 653 | 61 492 653 | 5 853 185 | 5 853 185 | 5 673 752 | 5 673 752 | 5 502 007 | 5 291 917 | 5 087 980 |
 <!-- /tableau -->
 
 <!-- p. 151 -->
@@ -9832,23 +9825,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p260-t151 pages=260 unite="(en milliers d'euros)" -->
+<!-- tableau id=p260-t151 pages=260 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration générale | 0 | 858 | 1 345 | 0 | 0 | 0 | 0 | 858 | 1 345 |
-| + | 0 | 592 | 1 126 | 0 | 0 | 3 | 3 | 595 | 1 129 |
-| MAD/Conctributeur | 0 | 2 140 | 1 893 | 0 | 0 | 0 | 0 | 2 140 | 1 893 |
-| + | 0 | 1 078 | 1 237 | 0 | 0 | 0 | 0 | 1 078 | 1 237 |
-| Personnel | 1 493 | 0 | 0 | 0 | 0 | 0 | 0 | 1 493 | 1 493 |
-| + | 1 200 | 0 | 0 | 0 | 0 | 0 | 0 | 1 200 | 1 200 |
-| Projet NexSIS | 0 | 2 844 | 2 289 | 0 | 0 | 11 755 | 12 489 | 14 599 | 14 778 |
-| + | 0 | 4 182 | 3 959 | 0 | 0 | 17 946 | 15 521 | 22 127 | 19 480 |
-| SECOURIR | 0 | 2 859 | 2 859 | 0 | 0 | 1 337 | 2 497 | 4 196 | 5 356 |
-| + | 0 | 1 248 | 1 210 | 0 | 0 | 885 | 3 802 | 2 133 | 5 012 |
-| Total | 1 493 | 8 701 | 8 386 | 0 | 0 | 13 092 | 14 986 | 23 286 | 24 865 |
-| + | 1 200 | 7 100 | 7 532 | 0 | 0 | 18 833 | 19 326 | 27 134 | 28 059 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration générale | Budget initial | 0 | 858 | 1 345 | 0 | 0 | 0 | 0 | 858 | 1 345 |
+| + | Compte financier * | 0 | 592 | 1 126 | 0 | 0 | 3 | 3 | 595 | 1 129 |
+| MAD/Conctributeur | Budget initial | 0 | 2 140 | 1 893 | 0 | 0 | 0 | 0 | 2 140 | 1 893 |
+| + | Compte financier * | 0 | 1 078 | 1 237 | 0 | 0 | 0 | 0 | 1 078 | 1 237 |
+| Personnel | Budget initial | 1 493 | 0 | 0 | 0 | 0 | 0 | 0 | 1 493 | 1 493 |
+| + | Compte financier * | 1 200 | 0 | 0 | 0 | 0 | 0 | 0 | 1 200 | 1 200 |
+| Projet NexSIS | Budget initial | 0 | 2 844 | 2 289 | 0 | 0 | 11 755 | 12 489 | 14 599 | 14 778 |
+| + | Compte financier * | 0 | 4 182 | 3 959 | 0 | 0 | 17 946 | 15 521 | 22 127 | 19 480 |
+| SECOURIR | Budget initial | 0 | 2 859 | 2 859 | 0 | 0 | 1 337 | 2 497 | 4 196 | 5 356 |
+| + | Compte financier * | 0 | 1 248 | 1 210 | 0 | 0 | 885 | 3 802 | 2 133 | 5 012 |
+| Total | Budget initial | 1 493 | 8 701 | 8 386 | 0 | 0 | 13 092 | 14 986 | 23 286 | 24 865 |
+| + | Compte financier * | 1 200 | 7 100 | 7 532 | 0 | 0 | 18 833 | 19 326 | 27 134 | 28 059 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

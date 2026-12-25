@@ -2696,15 +2696,15 @@ En 2022, l’État a conclu une transaction avec la SRL2 concernant les litiges 
 
 Les chroniques indiquées ci-dessous ne tiennent pas compte de l’impact - à partir de 2024 - du transfert de la L2 au Conseil départemental des Bouches-du-Rhône dans le cadre de la loi 3DS actuellement en cours de discussions.
 
-<!-- tableau id=p073-t642 pages=73 -->
-| AE CP | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 247 007 000 | 232 311 391 | 0 | 0 | 51 293 000 | 51 293 092 | 3 000 000 | 0 | 0 |
-| + | 33 584 800 | 33 584 800 | 5 270 000 | 5 744 382 | 58 950 000 | 58 955 337 | 7 840 000 | 4 720 000 | 160 990 000 |
-| Fonctionnement | 28 796 000 | 28 796 000 | 9 280 000 | 9 314 250 | 10 020 000 | 9 636 924 | 12 530 000 | 13 600 000 | 326 700 000 |
-| + | 28 796 000 | 28 796 000 | 9 280 000 | 9 314 250 | 10 020 000 | 9 636 924 | 12 530 000 | 13 600 000 | 326 700 000 |
-| Financement | 42 999 000 | 42 999 000 | 12 720 925 | 12 720 925 | 12 370 000 | 12 370 000 | 11 320 000 | 10 780 000 | 136 250 000 |
-| + | 42 999 000 | 42 999 000 | 12 720 925 | 12 720 925 | 12 370 000 | 12 370 000 | 11 320 000 | 10 780 000 | 136 250 000 |
+<!-- tableau id=p073-t642 pages=73 lignes=AE|CP -->
+|  |  | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 247 007 000 | 232 311 391 | 0 | 0 | 51 293 000 | 51 293 092 | 3 000 000 | 0 | 0 |
+| + | CP | 33 584 800 | 33 584 800 | 5 270 000 | 5 744 382 | 58 950 000 | 58 955 337 | 7 840 000 | 4 720 000 | 160 990 000 |
+| Fonctionnement | AE | 28 796 000 | 28 796 000 | 9 280 000 | 9 314 250 | 10 020 000 | 9 636 924 | 12 530 000 | 13 600 000 | 326 700 000 |
+| + | CP | 28 796 000 | 28 796 000 | 9 280 000 | 9 314 250 | 10 020 000 | 9 636 924 | 12 530 000 | 13 600 000 | 326 700 000 |
+| Financement | AE | 42 999 000 | 42 999 000 | 12 720 925 | 12 720 925 | 12 370 000 | 12 370 000 | 11 320 000 | 10 780 000 | 136 250 000 |
+| + | CP | 42 999 000 | 42 999 000 | 12 720 925 | 12 720 925 | 12 370 000 | 12 370 000 | 11 320 000 | 10 780 000 | 136 250 000 |
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -2755,17 +2755,17 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qu
 
 - pérennité des ouvrages afin d’assurer à l’État un investissement durable.
 
-<!-- tableau id=p075-t260 pages=75 -->
+<!-- tableau id=p075-t260 pages=75 lignes=AE|CP -->
 L’atteinte des performances par le futur titulaire s’apprécie par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
-| AE CP | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 216 000 000 | 216 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 70 300 000 | 70 300 000 | 6 200 000 | 6 200 000 | 7 300 000 | 7 300 000 | 7 800 000 | 6 200 000 | 117 000 000 |
-| Fonctionnement | 88 100 000 | 88 100 000 | 11 114 000 | 11 114 000 | 11 500 000 | 11 114 000 | 12 500 000 | 13 900 000 | 276 700 000 |
-| + | 88 100 000 | 88 100 000 | 11 114 000 | 11 114 000 | 11 500 000 | 11 114 000 | 12 500 000 | 13 900 000 | 276 700 000 |
-| Financement | 83 200 000 | 83 200 000 | 8 000 000 | 8 000 000 | 7 200 000 | 7 200 000 | 5 800 000 | 6 500 000 | 66 800 000 |
-| + | 83 200 000 | 83 200 000 | 8 000 000 | 8 000 000 | 7 200 000 | 7 200 000 | 5 800 000 | 6 500 000 | 66 800 000 |
+|  |  | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 216 000 000 | 216 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 70 300 000 | 70 300 000 | 6 200 000 | 6 200 000 | 7 300 000 | 7 300 000 | 7 800 000 | 6 200 000 | 117 000 000 |
+| Fonctionnement | AE | 88 100 000 | 88 100 000 | 11 114 000 | 11 114 000 | 11 500 000 | 11 114 000 | 12 500 000 | 13 900 000 | 276 700 000 |
+| + | CP | 88 100 000 | 88 100 000 | 11 114 000 | 11 114 000 | 11 500 000 | 11 114 000 | 12 500 000 | 13 900 000 | 276 700 000 |
+| Financement | AE | 83 200 000 | 83 200 000 | 8 000 000 | 8 000 000 | 7 200 000 | 7 200 000 | 5 800 000 | 6 500 000 | 66 800 000 |
+| + | CP | 83 200 000 | 83 200 000 | 8 000 000 | 8 000 000 | 7 200 000 | 7 200 000 | 5 800 000 | 6 500 000 | 66 800 000 |
 <!-- /tableau -->
 
 <!-- p. 76 -->
@@ -21684,17 +21684,17 @@ La Tour Séquoia (auparavant appelée tour Esplanade) est située à proximité 
 
 L’option d’achat prévue dans le bail civil a été levée le 30 juin 2015, et le crédit-bail pour l’acquisition de cette tour a été signé pour un montant de 541,08 M€. Le partenaire retenu au terme de la procédure est composé de l’alliance de deux sociétés : la Banque Postale Crédit Entreprise (LBPCE) et la Deutsche Pfandbriefbank AG (DP AG).
 
-<!-- tableau id=p551-t371 pages=551 -->
+<!-- tableau id=p551-t371 pages=551 lignes=AE|CP -->
 Le crédit-bail doit se terminer le 31 janvier 2033 et le coût global du contrat sur l’ensemble de la période est de 622,24 M€.
 
-| AE CP | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 501 521 193 | 501 521 193 | 0 | 0 | 0 | 0 | 0 | 0 | -21 745 191 |
-| + | 116 016 539 | 116 016 539 | 24 412 424 | 24 412 424 | 25 349 628 | 25 349 628 | 26 311 772 | 27 284 626 | 260 401 013 |
-| Fonctionnement | 14 646 593 | 14 646 593 | 2 715 892 | 2 715 892 | 2 746 433 | 2 630 418 | 2 777 387 | 2 808 761 | 27 926 912 |
-| + | 14 646 593 | 14 437 574 | 2 715 892 | 4 271 037 | 2 746 433 | 2 627 563 | 2 777 387 | 2 808 761 | 27 926 912 |
-| Financement | 43 059 949 | 43 059 949 | 6 651 596 | 6 651 596 | 6 286 797 | 6 286 798 | 5 796 733 | 5 302 956 | 21 742 151 |
-| + | 42 743 359 | 42 743 359 | 6 651 596 | 6 651 596 | 6 286 797 | 6 286 797 | 5 796 733 | 5 302 956 | 22 058 741 |
+|  |  | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 501 521 193 | 501 521 193 | 0 | 0 | 0 | 0 | 0 | 0 | -21 745 191 |
+| + | CP | 116 016 539 | 116 016 539 | 24 412 424 | 24 412 424 | 25 349 628 | 25 349 628 | 26 311 772 | 27 284 626 | 260 401 013 |
+| Fonctionnement | AE | 14 646 593 | 14 646 593 | 2 715 892 | 2 715 892 | 2 746 433 | 2 630 418 | 2 777 387 | 2 808 761 | 27 926 912 |
+| + | CP | 14 646 593 | 14 437 574 | 2 715 892 | 4 271 037 | 2 746 433 | 2 627 563 | 2 777 387 | 2 808 761 | 27 926 912 |
+| Financement | AE | 43 059 949 | 43 059 949 | 6 651 596 | 6 651 596 | 6 286 797 | 6 286 798 | 5 796 733 | 5 302 956 | 21 742 151 |
+| + | CP | 42 743 359 | 42 743 359 | 6 651 596 | 6 651 596 | 6 286 797 | 6 286 797 | 5 796 733 | 5 302 956 | 22 058 741 |
 <!-- /tableau -->
 
 ##### MARCHÉ DE PARTENARIAT / BEA DE RÉNOVATION DE LA GRANDE ARCHE DE LA DÉFENSE
@@ -21707,17 +21707,17 @@ La procédure de dialogue compétitif a été lancée en mars 2013. Ce dialogue 
 
 La signature des contrats a été réalisée le 30 septembre 2014, avec la société Eiffage/Armanéo, pour 292,72 M€.
 
-<!-- tableau id=p551-t649 pages=551 -->
+<!-- tableau id=p551-t649 pages=551 lignes=AE|CP -->
 Le coût global du contrat sur l’ensemble de la période est de 352,42 M€.
 
-| AE CP | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 248 036 748 | 248 036 748 | -3 341 371 | 0 | -2 771 555 | -2 771 555 | -2 196 844 | -1 610 026 | -7 191 580 |
-| + | 41 127 171 | 41 127 171 | 10 053 524 | 10 053 524 | 10 638 437 | 10 638 437 | 11 228 069 | 11 791 638 | 146 086 533 |
-| Fonctionnement | 13 905 273 | 13 905 273 | 3 329 564 | 3 329 564 | 3 113 061 | 3 659 677 | 3 105 427 | 3 094 502 | 27 136 648 |
-| + | 13 905 273 | 13 772 411 | 3 329 564 | 3 231 414 | 3 113 061 | 3 613 887 | 3 105 427 | 3 094 502 | 27 136 648 |
-| Financement | 20 596 631 | 20 596 631 | 5 559 954 | 5 559 954 | 5 183 394 | 5 183 394 | 4 799 192 | 4 447 134 | 27 219 312 |
-| + | 20 596 631 | 20 596 631 | 5 559 954 | 5 559 954 | 5 183 394 | 5 183 394 | 4 799 192 | 4 447 134 | 27 219 312 |
+|  |  | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 248 036 748 | 248 036 748 | -3 341 371 | 0 | -2 771 555 | -2 771 555 | -2 196 844 | -1 610 026 | -7 191 580 |
+| + | CP | 41 127 171 | 41 127 171 | 10 053 524 | 10 053 524 | 10 638 437 | 10 638 437 | 11 228 069 | 11 791 638 | 146 086 533 |
+| Fonctionnement | AE | 13 905 273 | 13 905 273 | 3 329 564 | 3 329 564 | 3 113 061 | 3 659 677 | 3 105 427 | 3 094 502 | 27 136 648 |
+| + | CP | 13 905 273 | 13 772 411 | 3 329 564 | 3 231 414 | 3 113 061 | 3 613 887 | 3 105 427 | 3 094 502 | 27 136 648 |
+| Financement | AE | 20 596 631 | 20 596 631 | 5 559 954 | 5 559 954 | 5 183 394 | 5 183 394 | 4 799 192 | 4 447 134 | 27 219 312 |
+| + | CP | 20 596 631 | 20 596 631 | 5 559 954 | 5 559 954 | 5 183 394 | 5 183 394 | 4 799 192 | 4 447 134 | 27 219 312 |
 <!-- /tableau -->
 
 <!-- p. 552 -->

@@ -302,23 +302,23 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Programme ou type de dépense AE CP | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 110 – Aide économique et financière au développement | 3 213 712 000 | 3 213 712 000 |  | 3 213 712 000 | 3 836 895 132 |
-| + | 1 862 035 176 | 1 862 035 176 |  | 1 862 035 176 | 2 337 910 235 |
-| › Autres dépenses (Hors titre 2) | 3 213 712 000 | 3 213 712 000 |  | 3 213 712 000 | 3 836 895 132 |
-| + | 1 862 035 176 | 1 862 035 176 |  | 1 862 035 176 | 2 337 910 235 |
-| 365 – Renforcement des fonds propres de l'Agence française de développement | 190 000 000 | 190 000 000 |  | 190 000 000 | 150 000 000 |
-| + | 190 000 000 | 190 000 000 |  | 190 000 000 | 150 000 000 |
-| › Autres dépenses (Hors titre 2) | 190 000 000 | 190 000 000 |  | 190 000 000 | 150 000 000 |
-| + | 190 000 000 | 190 000 000 |  | 190 000 000 | 150 000 000 |
-| 209 – Solidarité à l'égard des pays en développement | 3 217 811 021 | 3 217 811 021 |  | 3 217 811 021 | 4 054 811 568 |
-| + | 3 052 917 270 | 3 052 917 270 |  | 3 052 917 270 | 3 436 015 377 |
-| › Dépenses de personnel (Titre 2) | 157 678 170 | 157 678 170 |  | 157 678 170 | 161 428 965 |
-| + | 157 678 170 | 157 678 170 |  | 157 678 170 | 161 428 965 |
-| › Autres dépenses (Hors titre 2) | 3 060 132 851 | 3 060 132 851 |  | 3 060 132 851 | 3 893 382 603 |
-| + | 2 895 239 100 | 2 895 239 100 |  | 2 895 239 100 | 3 274 586 412 |
+<!-- tableau id=p013-t250 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 110 – Aide économique et financière au développement | AE | 3 213 712 000 | 3 213 712 000 |  | 3 213 712 000 | 3 836 895 132 |
+| + | CP | 1 862 035 176 | 1 862 035 176 |  | 1 862 035 176 | 2 337 910 235 |
+| › Autres dépenses (Hors titre 2) | AE | 3 213 712 000 | 3 213 712 000 |  | 3 213 712 000 | 3 836 895 132 |
+| + | CP | 1 862 035 176 | 1 862 035 176 |  | 1 862 035 176 | 2 337 910 235 |
+| 365 – Renforcement des fonds propres de l'Agence française de développement | AE | 190 000 000 | 190 000 000 |  | 190 000 000 | 150 000 000 |
+| + | CP | 190 000 000 | 190 000 000 |  | 190 000 000 | 150 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 190 000 000 | 190 000 000 |  | 190 000 000 | 150 000 000 |
+| + | CP | 190 000 000 | 190 000 000 |  | 190 000 000 | 150 000 000 |
+| 209 – Solidarité à l'égard des pays en développement | AE | 3 217 811 021 | 3 217 811 021 |  | 3 217 811 021 | 4 054 811 568 |
+| + | CP | 3 052 917 270 | 3 052 917 270 |  | 3 052 917 270 | 3 436 015 377 |
+| › Dépenses de personnel (Titre 2) | AE | 157 678 170 | 157 678 170 |  | 157 678 170 | 161 428 965 |
+| + | CP | 157 678 170 | 157 678 170 |  | 157 678 170 | 161 428 965 |
+| › Autres dépenses (Hors titre 2) | AE | 3 060 132 851 | 3 060 132 851 |  | 3 060 132 851 | 3 893 382 603 |
+| + | CP | 2 895 239 100 | 2 895 239 100 |  | 2 895 239 100 | 3 274 586 412 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

@@ -294,18 +294,18 @@ Pour rappel, ce projet de loi de finances comporte un article prévoyant la réf
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p015-t239 pages=15 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 793 – Électrification rurale | 357 000 000 | 357 000 000 |  | 357 000 000 | 357 000 000 |
-| + | 357 000 000 | 357 000 000 |  | 357 000 000 | 357 000 000 |
-| › Autres dépenses (Hors titre 2) | 357 000 000 | 357 000 000 |  | 357 000 000 | 357 000 000 |
-| + | 357 000 000 | 357 000 000 |  | 357 000 000 | 357 000 000 |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| + | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| + | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+<!-- tableau id=p015-t239 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 793 – Électrification rurale | AE | 357 000 000 | 357 000 000 |  | 357 000 000 | 357 000 000 |
+| + | CP | 357 000 000 | 357 000 000 |  | 357 000 000 | 357 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 357 000 000 | 357 000 000 |  | 357 000 000 | 357 000 000 |
+| + | CP | 357 000 000 | 357 000 000 |  | 357 000 000 | 357 000 000 |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | AE | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| + | CP | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| + | CP | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

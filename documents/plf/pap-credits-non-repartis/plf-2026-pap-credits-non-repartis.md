@@ -125,17 +125,17 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p009-t239 pages=9 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 551 – Provision relative aux rémunérations publiques | 70 000 000 | 100 000 000 |  | 100 000 000 | 350 000 000 |
-| + | 70 000 000 | 100 000 000 |  | 100 000 000 | 350 000 000 |
-| › Dépenses de personnel (Titre 2) | 70 000 000 | 100 000 000 |  | 100 000 000 | 350 000 000 |
-| + | 70 000 000 | 100 000 000 |  | 100 000 000 | 350 000 000 |
-| 552 – Dépenses accidentelles et imprévisibles | 425 000 000 | 425 000 000 |  | 425 000 000 | 425 000 000 |
-| + | 125 000 000 | 125 000 000 |  | 125 000 000 | 125 000 000 |
-| › Autres dépenses (Hors titre 2) | 425 000 000 | 425 000 000 |  | 425 000 000 | 425 000 000 |
-| + | 125 000 000 | 125 000 000 |  | 125 000 000 | 125 000 000 |
+<!-- tableau id=p009-t239 pages=9 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 551 – Provision relative aux rémunérations publiques | AE | 70 000 000 | 100 000 000 |  | 100 000 000 | 350 000 000 |
+| + | CP | 70 000 000 | 100 000 000 |  | 100 000 000 | 350 000 000 |
+| › Dépenses de personnel (Titre 2) | AE | 70 000 000 | 100 000 000 |  | 100 000 000 | 350 000 000 |
+| + | CP | 70 000 000 | 100 000 000 |  | 100 000 000 | 350 000 000 |
+| 552 – Dépenses accidentelles et imprévisibles | AE | 425 000 000 | 425 000 000 |  | 425 000 000 | 425 000 000 |
+| + | CP | 125 000 000 | 125 000 000 |  | 125 000 000 | 125 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 425 000 000 | 425 000 000 |  | 425 000 000 | 425 000 000 |
+| + | CP | 125 000 000 | 125 000 000 |  | 125 000 000 | 125 000 000 |
 <!-- /tableau -->
 
 <!-- p. 11 -->

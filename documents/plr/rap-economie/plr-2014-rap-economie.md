@@ -3335,30 +3335,29 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p091-t598 pages=91-92 -->
+<!-- tableau id=p091-t598 pages=91-92 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AFII - Agence française pour les investissements internationaux |  | 145 143 |  |  |  | 150 150 |  |  |  | 148 145 |  |  |
-| + |  |  |  |  | 0 |  |  |  |  |  |  |  |
-| ANFr - Agence nationale des fréquences |  | 305 | 3 |  |  | 315 | 3 |  |  | 303 | 3 |  |
-| + |  | 308 |  |  |  | 314 |  |  |  | 300 |  |  |
-| Atout-France |  | 310 321 | 20 21 | 21 |  | 316 316 | 60 60 |  |  | 305 305 | 27 27 |  |
-| + |  |  |  |  | 38 |  |  |  | 38 |  |  |  |
-| EPARECA - Etablissement public national pour l'aménagement et la restructuration des espaces |  | 38 | 4 | 1 |  | 38 | 4 | 1 |  | 38 | 2 | 2 |
-| + |  | 38 | 3 | 1 |  | 38 | 4 | 2 |  | 38 | 2 | 2 |
-| commerciaux et artisanaux |  |  |  |  |  |  |  |  |  |  |  |  |
-| FNPCA - Fonds national de promotion du commerce et de l'artisanat |  | 4 |  |  |  | 4 |  |  |  | 4 |  |  |
-| + |  | 4 |  |  |  | 4 |  |  |  | 4 |  |  |
-| INPI - Institut national de la propriété industrielle |  | 747 | 3 | 3 |  | 769 |  |  |  | 736 | 3 | 3 |
-| + |  | 747 | 3 | 3 |  | 769 |  |  |  | 736 | 3 | 3 |
-| LNE - Laboratoire national de métrologie et d'essais |  | 298 | 463 |  |  | 295 | 482 |  |  | 290 | 477 |  |
-| + |  | 300 | 473 |  |  | 295 | 478 |  |  | 292 | 473 |  |
-| UBIFRANCE - Agence française pour le développement international des entreprises |  | 1 378 1 393 | 0 | 0 |  | 1 385 1 385 |  |  |  | 1 376 1 382 |  |  |
-| + | 0 |  |  |  |  |  |  |  |  |  |  |  |
-| Total ETP Total ETPT |  | 3 225 3 254 | 493 500 | 4 25 |  | 3 272 3 271 | 549 542 | 1 2 |  | 3 200 3 202 | 512 505 | 5 5 |
-| + | 0 |  |  |  | 38 |  |  |  | 38 |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AFII - Agence française pour les investissements internationaux | ETP |  | 145 143 |  |  |  | 150 150 |  |  |  | 148 145 |  |  |
+| + | ETPT |  |  |  |  | 0 |  |  |  |  |  |  |  |
+| ANFr - Agence nationale des fréquences | ETP |  | 305 | 3 |  |  | 315 | 3 |  |  | 303 | 3 |  |
+| + | ETPT |  | 308 |  |  |  | 314 |  |  |  | 300 |  |  |
+| Atout-France | ETP |  | 310 321 | 20 21 | 21 |  | 316 316 | 60 60 |  |  | 305 305 | 27 27 |  |
+| + | ETPT |  |  |  |  | 38 |  |  |  | 38 |  |  |  |
+| EPARECA - Etablissement public national pour l'aménagement et la restructuration des espaces commerciaux et artisanaux | ETP |  | 38 | 4 | 1 |  | 38 | 4 | 1 |  | 38 | 2 | 2 |
+| + | ETPT |  | 38 | 3 | 1 |  | 38 | 4 | 2 |  | 38 | 2 | 2 |
+| FNPCA - Fonds national de promotion du commerce et de l'artisanat | ETP |  | 4 |  |  |  | 4 |  |  |  | 4 |  |  |
+| + | ETPT |  | 4 |  |  |  | 4 |  |  |  | 4 |  |  |
+| INPI - Institut national de la propriété industrielle | ETP |  | 747 | 3 | 3 |  | 769 |  |  |  | 736 | 3 | 3 |
+| + | ETPT |  | 747 | 3 | 3 |  | 769 |  |  |  | 736 | 3 | 3 |
+| LNE - Laboratoire national de métrologie et d'essais | ETP |  | 298 | 463 |  |  | 295 | 482 |  |  | 290 | 477 |  |
+| + | ETPT |  | 300 | 473 |  |  | 295 | 478 |  |  | 292 | 473 |  |
+| UBIFRANCE - Agence française pour le développement international des entreprises | ETP |  | 1 378 1 393 | 0 | 0 |  | 1 385 1 385 |  |  |  | 1 376 1 382 |  |  |
+| + | ETPT | 0 |  |  |  |  |  |  |  |  |  |  |  |
+| Total ETP Total ETPT | ETP |  | 3 225 3 254 | 493 500 | 4 25 |  | 3 272 3 271 | 549 542 | 1 2 |  | 3 200 3 202 | 512 505 | 5 5 |
+| + | ETPT | 0 |  |  |  | 38 |  |  |  | 38 |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 92 -->

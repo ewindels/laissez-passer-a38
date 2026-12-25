@@ -310,17 +310,17 @@ Ces actions et dispositifs ont vocation à continuer à se déployer sur l’ens
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p015-t169 pages=15 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 180 – Presse et médias | 377 705 399 | 377 705 399 |  | 377 705 399 | 366 704 756 |
-| + | 376 665 279 | 376 665 279 |  | 376 665 279 | 365 664 636 |
-| › Autres dépenses (Hors titre 2) | 377 705 399 | 377 705 399 |  | 377 705 399 | 366 704 756 |
-| + | 376 665 279 | 376 665 279 |  | 376 665 279 | 365 664 636 |
-| 334 – Livre et industries culturelles | 364 169 976 | 364 169 976 |  | 364 169 976 | 361 334 738 |
-| + | 359 282 643 | 359 282 643 |  | 359 282 643 | 357 994 738 |
-| › Autres dépenses (Hors titre 2) | 364 169 976 | 364 169 976 |  | 364 169 976 | 361 334 738 |
-| + | 359 282 643 | 359 282 643 |  | 359 282 643 | 357 994 738 |
+<!-- tableau id=p015-t169 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 180 – Presse et médias | AE | 377 705 399 | 377 705 399 |  | 377 705 399 | 366 704 756 |
+| + | CP | 376 665 279 | 376 665 279 |  | 376 665 279 | 365 664 636 |
+| › Autres dépenses (Hors titre 2) | AE | 377 705 399 | 377 705 399 |  | 377 705 399 | 366 704 756 |
+| + | CP | 376 665 279 | 376 665 279 |  | 376 665 279 | 365 664 636 |
+| 334 – Livre et industries culturelles | AE | 364 169 976 | 364 169 976 |  | 364 169 976 | 361 334 738 |
+| + | CP | 359 282 643 | 359 282 643 |  | 359 282 643 | 357 994 738 |
+| › Autres dépenses (Hors titre 2) | AE | 364 169 976 | 364 169 976 |  | 364 169 976 | 361 334 738 |
+| + | CP | 359 282 643 | 359 282 643 |  | 359 282 643 | 357 994 738 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

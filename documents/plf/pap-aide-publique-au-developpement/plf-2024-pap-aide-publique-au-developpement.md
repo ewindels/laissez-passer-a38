@@ -308,27 +308,27 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 202
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 110 – Aide économique et financière au développement | 3 836 895 132 | 3 836 895 132 |  | 3 836 895 132 | 2 727 128 248 |
-| + | 2 337 910 235 | 2 337 910 235 |  | 2 337 910 235 | 2 337 910 235 |
-| › Autres dépenses (Hors titre 2) | 3 836 895 132 | 3 836 895 132 |  | 3 836 895 132 | 2 727 128 248 |
-| + | 2 337 910 235 | 2 337 910 235 |  | 2 337 910 235 | 2 337 910 235 |
-| 365 – Renforcement des fonds propres de l'Agence française de développement | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
-| + | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
-| › Autres dépenses (Hors titre 2) | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
-| + | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
-| 209 – Solidarité à l'égard des pays en développement | 4 054 811 568 | 4 054 811 568 |  | 4 054 811 568 | 3 409 385 144 |
-| + | 3 436 015 377 | 3 436 015 377 |  | 3 436 015 377 | 3 434 910 974 |
-| › Dépenses de personnel (Titre 2) | 161 428 965 | 161 428 965 |  | 161 428 965 | 169 447 597 |
-| + | 161 428 965 | 161 428 965 |  | 161 428 965 | 169 447 597 |
-| › Autres dépenses (Hors titre 2) | 3 893 382 603 | 3 893 382 603 |  | 3 893 382 603 | 3 239 937 547 |
-| + | 3 274 586 412 | 3 274 586 412 |  | 3 274 586 412 | 3 265 463 377 |
-| 370 – Restitution des "biens mal acquis" |  |  |  |  | 6 100 806 |
-| + |  |  |  |  | 6 100 806 |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 6 100 806 |
-| + |  |  |  |  | 6 100 806 |
+<!-- tableau id=p013-t250 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 110 – Aide économique et financière au développement | AE | 3 836 895 132 | 3 836 895 132 |  | 3 836 895 132 | 2 727 128 248 |
+| + | CP | 2 337 910 235 | 2 337 910 235 |  | 2 337 910 235 | 2 337 910 235 |
+| › Autres dépenses (Hors titre 2) | AE | 3 836 895 132 | 3 836 895 132 |  | 3 836 895 132 | 2 727 128 248 |
+| + | CP | 2 337 910 235 | 2 337 910 235 |  | 2 337 910 235 | 2 337 910 235 |
+| 365 – Renforcement des fonds propres de l'Agence française de développement | AE | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
+| + | CP | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
+| + | CP | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
+| 209 – Solidarité à l'égard des pays en développement | AE | 4 054 811 568 | 4 054 811 568 |  | 4 054 811 568 | 3 409 385 144 |
+| + | CP | 3 436 015 377 | 3 436 015 377 |  | 3 436 015 377 | 3 434 910 974 |
+| › Dépenses de personnel (Titre 2) | AE | 161 428 965 | 161 428 965 |  | 161 428 965 | 169 447 597 |
+| + | CP | 161 428 965 | 161 428 965 |  | 161 428 965 | 169 447 597 |
+| › Autres dépenses (Hors titre 2) | AE | 3 893 382 603 | 3 893 382 603 |  | 3 893 382 603 | 3 239 937 547 |
+| + | CP | 3 274 586 412 | 3 274 586 412 |  | 3 274 586 412 | 3 265 463 377 |
+| 370 – Restitution des "biens mal acquis" | AE |  |  |  |  | 6 100 806 |
+| + | CP |  |  |  |  | 6 100 806 |
+| › Autres dépenses (Hors titre 2) | AE |  |  |  |  | 6 100 806 |
+| + | CP |  |  |  |  | 6 100 806 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

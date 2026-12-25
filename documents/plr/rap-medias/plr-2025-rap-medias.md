@@ -2721,21 +2721,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p087-t151 pages=87 unite="(en milliers d'euros)" -->
+<!-- tableau id=p087-t151 pages=87 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Diffusion valorisation | 55 157 | 7 142 | 7 772 | 0 | 0 | 6 442 | 6 354 | 68 740 | 69 282 |
-| + | 54 332 | 6 707 | 6 780 | 0 | 0 | 4 487 | 3 937 | 65 526 | 65 049 |
-| Fonctions support | 35 554 | 37 499 | 37 679 | 0 | 0 | 3 349 | 4 213 | 76 402 | 77 446 |
-| + | 35 023 | 37 312 | 35 403 | 0 | 0 | 3 003 | 4 196 | 75 338 | 74 621 |
-| Patrimoine collection | 75 579 | 7 582 | 7 735 | 0 | 0 | 13 624 | 15 186 | 96 786 | 98 501 |
-| + | 74 450 | 7 211 | 7 298 | 0 | 0 | 10 090 | 13 271 | 91 751 | 95 019 |
-| Patrimoine Immobilier | 2 360 | 9 366 | 8 408 | 0 | 0 | 37 578 | 21 026 | 49 304 | 31 794 |
-| + | 2 324 | 8 129 | 8 424 | 0 | 0 | 24 885 | 16 618 | 35 339 | 27 366 |
-| Total | 168 650 | 61 589 | 61 593 | 0 | 0 | 60 993 | 46 779 | 291 232 | 277 023 |
-| + | 166 129 | 59 359 | 57 904 | 0 | 0 | 42 466 | 38 022 | 267 953 | 262 055 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Diffusion valorisation | Budget initial | 55 157 | 7 142 | 7 772 | 0 | 0 | 6 442 | 6 354 | 68 740 | 69 282 |
+| + | Compte financier * | 54 332 | 6 707 | 6 780 | 0 | 0 | 4 487 | 3 937 | 65 526 | 65 049 |
+| Fonctions support | Budget initial | 35 554 | 37 499 | 37 679 | 0 | 0 | 3 349 | 4 213 | 76 402 | 77 446 |
+| + | Compte financier * | 35 023 | 37 312 | 35 403 | 0 | 0 | 3 003 | 4 196 | 75 338 | 74 621 |
+| Patrimoine collection | Budget initial | 75 579 | 7 582 | 7 735 | 0 | 0 | 13 624 | 15 186 | 96 786 | 98 501 |
+| + | Compte financier * | 74 450 | 7 211 | 7 298 | 0 | 0 | 10 090 | 13 271 | 91 751 | 95 019 |
+| Patrimoine Immobilier | Budget initial | 2 360 | 9 366 | 8 408 | 0 | 0 | 37 578 | 21 026 | 49 304 | 31 794 |
+| + | Compte financier * | 2 324 | 8 129 | 8 424 | 0 | 0 | 24 885 | 16 618 | 35 339 | 27 366 |
+| Total | Budget initial | 168 650 | 61 589 | 61 593 | 0 | 0 | 60 993 | 46 779 | 291 232 | 277 023 |
+| + | Compte financier * | 166 129 | 59 359 | 57 904 | 0 | 0 | 42 466 | 38 022 | 267 953 | 262 055 |
 
 * Voté
 <!-- /tableau -->
@@ -2965,23 +2965,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p092-t675 pages=92-93 unite="(en milliers d'euros)" -->
+<!-- tableau id=p092-t675 pages=92-93 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accueil des publics | 0 | 332 | 332 | 0 | 0 | 187 | 187 | 519 | 519 |
-| + | 0 | 317 | 331 | 0 | 0 | 42 | 42 | 359 | 373 |
-| Coopération | 0 | 292 | 285 | 0 | 0 | 119 | 119 | 411 | 404 |
-| + | 0 | 268 | 241 | 0 | 0 | 128 | 128 | 396 | 369 |
-| Offre documentaire | 0 | 1 744 | 1 744 | 0 | 0 | 100 | 100 | 1 843 | 1 843 |
-| + | 0 | 1 579 | 1 595 | 0 | 0 | 87 | 97 | 1 666 | 1 692 |
-| Support | 2 656 | 1 939 | 6 139 | 0 | 0 | 386 | 1 111 | 4 981 | 9 906 |
-| + | 2 509 | 1 563 | 5 943 | 0 | 0 | 1 242 | 2 532 | 5 314 | 10 984 |
-| Valorisation de l'offre documentaire | 246 | 745 | 760 | 0 | 0 | 12 | 12 | 1 003 | 1 018 |
-| + | 260 | 872 | 862 | 0 | 0 | 17 | 19 | 1 148 | 1 140 |
-| Total | 2 902 | 5 051 | 9 259 | 0 | 0 | 804 | 1 529 | 8 757 | 13 690 |
-| + | 2 769 | 4 598 | 8 971 | 0 | 0 | 1 516 | 2 818 | 8 883 | 14 558 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accueil des publics | Budget initial | 0 | 332 | 332 | 0 | 0 | 187 | 187 | 519 | 519 |
+| + | Compte financier * | 0 | 317 | 331 | 0 | 0 | 42 | 42 | 359 | 373 |
+| Coopération | Budget initial | 0 | 292 | 285 | 0 | 0 | 119 | 119 | 411 | 404 |
+| + | Compte financier * | 0 | 268 | 241 | 0 | 0 | 128 | 128 | 396 | 369 |
+| Offre documentaire | Budget initial | 0 | 1 744 | 1 744 | 0 | 0 | 100 | 100 | 1 843 | 1 843 |
+| + | Compte financier * | 0 | 1 579 | 1 595 | 0 | 0 | 87 | 97 | 1 666 | 1 692 |
+| Support | Budget initial | 2 656 | 1 939 | 6 139 | 0 | 0 | 386 | 1 111 | 4 981 | 9 906 |
+| + | Compte financier * | 2 509 | 1 563 | 5 943 | 0 | 0 | 1 242 | 2 532 | 5 314 | 10 984 |
+| Valorisation de l'offre documentaire | Budget initial | 246 | 745 | 760 | 0 | 0 | 12 | 12 | 1 003 | 1 018 |
+| + | Compte financier * | 260 | 872 | 862 | 0 | 0 | 17 | 19 | 1 148 | 1 140 |
+| Total | Budget initial | 2 902 | 5 051 | 9 259 | 0 | 0 | 804 | 1 529 | 8 757 | 13 690 |
+| + | Compte financier * | 2 769 | 4 598 | 8 971 | 0 | 0 | 1 516 | 2 818 | 8 883 | 14 558 |
 
 * Voté
 <!-- /tableau -->
@@ -3215,27 +3215,27 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p098-t675 pages=98-99 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t675 pages=98-99 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accompagnement financier de la filière | 3 172 | 0 | 0 | 117 839 | 117 839 | 0 | 0 | 121 011 | 121 011 |
-| + | 4 212 | 0 | 0 | 95 456 | 95 697 | 0 | 0 | 99 668 | 99 910 |
-| Accompagnement non financier de la filière | 3 172 | 2 210 | 2 210 | 0 | 0 | 0 | 0 | 5 382 | 5 382 |
-| + | 2 197 | 6 494 | 6 494 | 0 | 0 | 0 | 0 | 8 691 | 8 691 |
-| Edition | 0 | 140 | 140 | 0 | 0 | 0 | 0 | 140 | 140 |
-| + | 0 | 86 | 97 | 0 | 0 | 0 | 0 | 86 | 97 |
-| Formation | 714 | 377 | 377 | 0 | 0 | 0 | 0 | 1 091 | 1 091 |
-| + | 689 | 275 | 294 | 0 | 0 | 0 | 0 | 963 | 982 |
-| Local commercial | 0 | 220 | 220 | 0 | 0 | 65 | 65 | 285 | 285 |
-| + | 0 | 125 | 122 | 0 | 0 | 36 | 197 | 162 | 319 |
-| Partenariat | 0 | 430 | 430 | 0 | 0 | 0 | 0 | 430 | 430 |
-| + | 0 | 355 | 413 | 0 | 0 | 0 | 0 | 355 | 413 |
-| Support | 3 172 | 5 223 | 5 223 | 0 | 0 | 845 | 845 | 9 240 | 9 240 |
-| + | 3 028 | 4 834 | 4 783 | 0 | 0 | 221 | 324 | 8 083 | 8 135 |
-| Total | 10 230 | 8 600 | 8 600 | 117 839 | 117 839 | 910 | 910 | 137 579 | 137 579 |
-| + | 10 126 | 12 169 | 12 204 | 95 456 | 95 697 | 257 | 521 | 118 009 | 118 548 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accompagnement financier de la filière | Budget initial | 3 172 | 0 | 0 | 117 839 | 117 839 | 0 | 0 | 121 011 | 121 011 |
+| + | Compte financier * | 4 212 | 0 | 0 | 95 456 | 95 697 | 0 | 0 | 99 668 | 99 910 |
+| Accompagnement non financier de la filière | Budget initial | 3 172 | 2 210 | 2 210 | 0 | 0 | 0 | 0 | 5 382 | 5 382 |
+| + | Compte financier * | 2 197 | 6 494 | 6 494 | 0 | 0 | 0 | 0 | 8 691 | 8 691 |
+| Edition | Budget initial | 0 | 140 | 140 | 0 | 0 | 0 | 0 | 140 | 140 |
+| + | Compte financier * | 0 | 86 | 97 | 0 | 0 | 0 | 0 | 86 | 97 |
+| Formation | Budget initial | 714 | 377 | 377 | 0 | 0 | 0 | 0 | 1 091 | 1 091 |
+| + | Compte financier * | 689 | 275 | 294 | 0 | 0 | 0 | 0 | 963 | 982 |
+| Local commercial | Budget initial | 0 | 220 | 220 | 0 | 0 | 65 | 65 | 285 | 285 |
+| + | Compte financier * | 0 | 125 | 122 | 0 | 0 | 36 | 197 | 162 | 319 |
+| Partenariat | Budget initial | 0 | 430 | 430 | 0 | 0 | 0 | 0 | 430 | 430 |
+| + | Compte financier * | 0 | 355 | 413 | 0 | 0 | 0 | 0 | 355 | 413 |
+| Support | Budget initial | 3 172 | 5 223 | 5 223 | 0 | 0 | 845 | 845 | 9 240 | 9 240 |
+| + | Compte financier * | 3 028 | 4 834 | 4 783 | 0 | 0 | 221 | 324 | 8 083 | 8 135 |
+| Total | Budget initial | 10 230 | 8 600 | 8 600 | 117 839 | 117 839 | 910 | 910 | 137 579 | 137 579 |
+| + | Compte financier * | 10 126 | 12 169 | 12 204 | 95 456 | 95 697 | 257 | 521 | 118 009 | 118 548 |
 
 * Voté
 <!-- /tableau -->
@@ -3476,21 +3476,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p104-t727 pages=104-105 unite="(en milliers d'euros)" -->
+<!-- tableau id=p104-t727 pages=104-105 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonction support | 5 465 | 1 422 | 1 377 | 0 | 0 | 128 | 736 | 7 015 | 7 578 |
-| + | 5 279 | 1 272 | 1 139 | 0 | 0 | 125 | 685 | 6 676 | 7 103 |
-| Soutien à la création | 0 | 501 | 501 | 10 363 | 11 058 | 0 | 0 | 10 864 | 11 559 |
-| + | 0 | 325 | 346 | 10 144 | 10 768 | 0 | 0 | 10 469 | 11 113 |
-| Soutien à la diffusion | 0 | 232 | 232 | 5 435 | 5 435 | 0 | 0 | 5 667 | 5 667 |
-| + | 0 | 490 | 487 | 5 424 | 5 169 | 0 | 0 | 5 914 | 5 657 |
-| Valorisation | 0 | 2 241 | 2 358 | 4 131 | 4 131 | 0 | 0 | 6 372 | 6 489 |
-| + | 0 | 1 895 | 2 261 | 3 904 | 3 926 | 0 | 0 | 5 799 | 6 187 |
-| Total | 5 465 | 4 396 | 4 467 | 19 929 | 20 624 | 128 | 736 | 29 917 | 31 292 |
-| + | 5 279 | 3 982 | 4 233 | 19 473 | 19 863 | 125 | 685 | 28 858 | 30 060 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fonction support | Budget initial | 5 465 | 1 422 | 1 377 | 0 | 0 | 128 | 736 | 7 015 | 7 578 |
+| + | Compte financier * | 5 279 | 1 272 | 1 139 | 0 | 0 | 125 | 685 | 6 676 | 7 103 |
+| Soutien à la création | Budget initial | 0 | 501 | 501 | 10 363 | 11 058 | 0 | 0 | 10 864 | 11 559 |
+| + | Compte financier * | 0 | 325 | 346 | 10 144 | 10 768 | 0 | 0 | 10 469 | 11 113 |
+| Soutien à la diffusion | Budget initial | 0 | 232 | 232 | 5 435 | 5 435 | 0 | 0 | 5 667 | 5 667 |
+| + | Compte financier * | 0 | 490 | 487 | 5 424 | 5 169 | 0 | 0 | 5 914 | 5 657 |
+| Valorisation | Budget initial | 0 | 2 241 | 2 358 | 4 131 | 4 131 | 0 | 0 | 6 372 | 6 489 |
+| + | Compte financier * | 0 | 1 895 | 2 261 | 3 904 | 3 926 | 0 | 0 | 5 799 | 6 187 |
+| Total | Budget initial | 5 465 | 4 396 | 4 467 | 19 929 | 20 624 | 128 | 736 | 29 917 | 31 292 |
+| + | Compte financier * | 5 279 | 3 982 | 4 233 | 19 473 | 19 863 | 125 | 685 | 28 858 | 30 060 |
 
 * Voté
 <!-- /tableau -->
@@ -3724,29 +3724,27 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p110-t424 pages=110 unite="(en milliers d'euros)" -->
+<!-- tableau id=p110-t424 pages=110 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autres soutiens aux industries | 1 644 | 8 729 | 8 495 | 49 568 | 59 513 | 0 | 0 | 59 941 | 69 652 |
-| + | 2 170 | 16 338 | 16 166 | 63 808 | 56 410 | 0 | 0 | 82 316 | 74 746 |
-| cinématographiques et audiovisuelles |  |  |  |  |  |  |  |  |  |
-| Distribution, diffusion et promotion du cinéma et | 7 515 | 3 284 | 2 410 | 191 344 | 169 919 | 40 288 | 40 211 | 242 432 | 220 055 |
-| + | 8 101 | 1 302 | 1 413 | 200 053 | 195 374 | 54 357 | 54 338 | 263 812 | 259 226 |
-| de l'audiovisuel |  |  |  |  |  |  |  |  |  |
-| Fonction support | 15 640 | 14 708 | 14 088 | 0 | 0 | 8 474 | 6 395 | 38 822 | 36 123 |
-| + | 16 308 | 14 492 | 13 155 | 0 | 0 | 7 496 | 8 159 | 38 296 | 37 622 |
-| Industries techniques et innovation | 1 038 | 0 | 0 | 32 918 | 25 784 | 0 | 0 | 33 956 | 26 822 |
-| + | 1 251 | 0 | 0 | 33 500 | 30 339 | 0 | 0 | 34 751 | 31 590 |
-| Plan numérique | 6 009 | 2 329 | 2 679 | 3 950 | 4 453 | 235 | 902 | 12 523 | 14 043 |
-| + | 4 371 | 2 132 | 1 554 | 3 291 | 3 022 | 124 | 111 | 9 919 | 9 059 |
-| Production et création audiovisuelles | 3 524 | 190 | 168 | 264 607 | 242 023 | 15 000 | 15 000 | 283 321 | 260 715 |
-| + | 3 244 | 5 | 89 | 270 389 | 271 760 | 15 698 | 15 665 | 289 335 | 290 758 |
-| Production et création cinématographiques | 3 713 | 330 | 296 | 102 944 | 100 158 | 21 623 | 21 613 | 128 610 | 125 780 |
-| + | 3 055 | 135 | 242 | 102 338 | 101 167 | 23 357 | 22 701 | 128 885 | 127 165 |
-| Total | 39 083 | 29 571 | 28 136 | 645 331 | 601 849 | 85 620 | 84 121 | 799 605 | 753 189 |
-| + | 38 499 | 34 404 | 32 619 | 673 379 | 658 071 | 101 032 | 100 975 | 847 314 | 830 164 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autres soutiens aux industries cinématographiques et audiovisuelles | Budget initial | 1 644 | 8 729 | 8 495 | 49 568 | 59 513 | 0 | 0 | 59 941 | 69 652 |
+| + | Compte financier * | 2 170 | 16 338 | 16 166 | 63 808 | 56 410 | 0 | 0 | 82 316 | 74 746 |
+| Distribution, diffusion et promotion du cinéma et de l'audiovisuel | Budget initial | 7 515 | 3 284 | 2 410 | 191 344 | 169 919 | 40 288 | 40 211 | 242 432 | 220 055 |
+| + | Compte financier * | 8 101 | 1 302 | 1 413 | 200 053 | 195 374 | 54 357 | 54 338 | 263 812 | 259 226 |
+| Fonction support | Budget initial | 15 640 | 14 708 | 14 088 | 0 | 0 | 8 474 | 6 395 | 38 822 | 36 123 |
+| + | Compte financier * | 16 308 | 14 492 | 13 155 | 0 | 0 | 7 496 | 8 159 | 38 296 | 37 622 |
+| Industries techniques et innovation | Budget initial | 1 038 | 0 | 0 | 32 918 | 25 784 | 0 | 0 | 33 956 | 26 822 |
+| + | Compte financier * | 1 251 | 0 | 0 | 33 500 | 30 339 | 0 | 0 | 34 751 | 31 590 |
+| Plan numérique | Budget initial | 6 009 | 2 329 | 2 679 | 3 950 | 4 453 | 235 | 902 | 12 523 | 14 043 |
+| + | Compte financier * | 4 371 | 2 132 | 1 554 | 3 291 | 3 022 | 124 | 111 | 9 919 | 9 059 |
+| Production et création audiovisuelles | Budget initial | 3 524 | 190 | 168 | 264 607 | 242 023 | 15 000 | 15 000 | 283 321 | 260 715 |
+| + | Compte financier * | 3 244 | 5 | 89 | 270 389 | 271 760 | 15 698 | 15 665 | 289 335 | 290 758 |
+| Production et création cinématographiques | Budget initial | 3 713 | 330 | 296 | 102 944 | 100 158 | 21 623 | 21 613 | 128 610 | 125 780 |
+| + | Compte financier * | 3 055 | 135 | 242 | 102 338 | 101 167 | 23 357 | 22 701 | 128 885 | 127 165 |
+| Total | Budget initial | 39 083 | 29 571 | 28 136 | 645 331 | 601 849 | 85 620 | 84 121 | 799 605 | 753 189 |
+| + | Compte financier * | 38 499 | 34 404 | 32 619 | 673 379 | 658 071 | 101 032 | 100 975 | 847 314 | 830 164 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

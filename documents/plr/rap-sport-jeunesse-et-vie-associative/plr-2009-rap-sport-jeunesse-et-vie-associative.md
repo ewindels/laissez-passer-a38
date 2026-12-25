@@ -1299,14 +1299,13 @@ Le Centre national pour le développement du sport (CNDS), établissement public
 
 Présentation : Le contrat signé le 21 décembre 2006 porte sur la rénovation et l’exploitation de 12 bâtiments situés dans la partie nord du site de l’INSEP et des espaces extérieurs. Ces bâtiments, d’une surface de 34 000 m², sont destinés essentiellement à l’hébergement, à la restauration, à la formation, à la recherche, aux services médicaux et à l’administration. La maîtrise d’ouvrage relève de la société Sport Partenariat (40% GTM Construction, 60% BEIL-Barclays European Infrastructure Limited) et la maîtrise d’œuvre du cabinet Barthélémy & Griño. Le coût de construction initial assumé par les co-contractants s’élève à 77,165 M€ y compris les frais financiers et annexes, toutes taxes comprises. L’Etat s’engage de son côté à verser pendant trente ans un loyer annuel, dont le montant évolue jusqu’à la mise en œuvre de l’ensemble des prestations contractuelles : en 2010, première année prévue pour la livraison de l’ensemble des prestations après l’achèvement des travaux, le loyer devrait s’établir à 11,195 M€ TTC (valeur décembre 2006). Le loyer d’investissement est fixe ; les loyers de prestations font l’objet d’actualisations annuelles en fonction de l’évolution des indices de coûts retenus contractuellement.
 
-<!-- tableau id=p045-t396 pages=45 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2008 › Prévision | 2008 › Consommation | 2009 › Prévision | 2009 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 60 | 88 | 1 | 2 | 0 | 0 |
-| + | 20 | 20 | 2 | 2 | 3 | 3 |
-| Fonctionnement | 0 | 0 | 2 | 2 | 5 | 7 |
-| + | 0 | 0 | 2 | 2 | 5 | 7 |
-| Financement |  |  |  |  |  |  |
+<!-- tableau id=p045-t396 pages=45 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2008 › Prévision | 2008 › Consommation | 2009 › Prévision | 2009 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 60 | 88 | 1 | 2 | 0 | 0 |
+| + | Crédits de paiement | 20 | 20 | 2 | 2 | 3 | 3 |
+| Fonctionnement Financement | Autorisations d’engagement | 0 | 0 | 2 | 2 | 5 | 7 |
+| + | Crédits de paiement | 0 | 0 | 2 | 2 | 5 | 7 |
 <!-- /tableau -->
 
 Justification des écarts : S’agissant du déroulement normal du contrat, le retard dans la livraison des bâtiments conditionnant la mise en place des prestations a entraîné un coût moindre des loyers de fonctionnement et d’investissement. Par ailleurs, des avenants au contrat ont été signés pour :

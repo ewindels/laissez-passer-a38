@@ -272,27 +272,27 @@ La prévision de 500 M€ de recettes sur la ligne 09 correspond au remboursemen
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p012-t249 pages=12 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| › Autres dépenses (Hors titre 2) | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| 862 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 925 000 000 | 1 000 000 000 | 75 000 000 |
-| + | 75 000 000 | 75 000 000 | 925 000 000 | 1 000 000 000 | 75 000 000 |
-| › Autres dépenses (Hors titre 2) | 75 000 000 | 75 000 000 | 925 000 000 | 1 000 000 000 | 75 000 000 |
-| + | 75 000 000 | 75 000 000 | 925 000 000 | 1 000 000 000 | 75 000 000 |
-| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir |  | 200 000 000 |  | 200 000 000 |  |
-| + |  | 100 000 000 |  | 100 000 000 | 26 000 000 |
-| › Autres dépenses (Hors titre 2) |  | 200 000 000 |  | 200 000 000 |  |
-| + |  | 100 000 000 |  | 100 000 000 | 26 000 000 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 450 000 000 | 450 000 000 |  | 450 000 000 | 416 000 000 |
-| › Autres dépenses (Hors titre 2) | 450 000 000 | 450 000 000 |  | 450 000 000 | 416 000 000 |
-| 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 |  |  | 500 000 000 | 500 000 000 |  |
-| + |  |  | 500 000 000 | 500 000 000 |  |
-| › Autres dépenses (Hors titre 2) |  |  | 500 000 000 | 500 000 000 |  |
-| + |  |  | 500 000 000 | 500 000 000 |  |
+<!-- tableau id=p012-t249 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | AE | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + | CP | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| › Autres dépenses (Hors titre 2) | AE | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + | CP | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| 862 – Prêts pour le développement économique et social | AE | 75 000 000 | 75 000 000 | 925 000 000 | 1 000 000 000 | 75 000 000 |
+| + | CP | 75 000 000 | 75 000 000 | 925 000 000 | 1 000 000 000 | 75 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 75 000 000 | 75 000 000 | 925 000 000 | 1 000 000 000 | 75 000 000 |
+| + | CP | 75 000 000 | 75 000 000 | 925 000 000 | 1 000 000 000 | 75 000 000 |
+| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | AE |  | 200 000 000 |  | 200 000 000 |  |
+| + | CP |  | 100 000 000 |  | 100 000 000 | 26 000 000 |
+| › Autres dépenses (Hors titre 2) | AE |  | 200 000 000 |  | 200 000 000 |  |
+| + | CP |  | 100 000 000 |  | 100 000 000 | 26 000 000 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  | 450 000 000 | 450 000 000 |  | 450 000 000 | 416 000 000 |
+| › Autres dépenses (Hors titre 2) |  | 450 000 000 | 450 000 000 |  | 450 000 000 | 416 000 000 |
+| 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 | AE |  |  | 500 000 000 | 500 000 000 |  |
+| + | CP |  |  | 500 000 000 | 500 000 000 |  |
+| › Autres dépenses (Hors titre 2) | AE |  |  | 500 000 000 | 500 000 000 |  |
+| + | CP |  |  | 500 000 000 | 500 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 13 -->

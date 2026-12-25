@@ -238,18 +238,17 @@ Elle permettra de contribuer à une meilleure insertion professionnelle des jeun
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p011-t574 pages=11 unite="(en millions d'euros)" -->
+<!-- tableau id=p011-t574 pages=11 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| AE CP |  |  |
-| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | 6 | 13 |
-| + | 4 | 13 |
-| Crédits de la direction interministérielle de la transformation publique (DITP) ( Construire l’État de l’âge numérique ) | 6 | 13 |
-| + | 4 | 13 |
-| Total | 6 | 13 |
-| + | 4 | 13 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | AE | 6 | 13 |
+| + | CP | 4 | 13 |
+| Crédits de la direction interministérielle de la transformation publique (DITP) ( Construire l’État de l’âge numérique ) | AE | 6 | 13 |
+| + | CP | 4 | 13 |
+| Total | AE | 6 | 13 |
+| + | CP | 4 | 13 |
 <!-- /tableau -->
 
 L’intégralité des crédits hors T2 de la Direction interministérielle de la transformation publique en 2020, soit 12,6 M€ en AE et CP, seront dédiés au «Grand plan d’investissement», en faveur du 4ème axe «construire l’État de l’âge du numérique», en son initiative 22 «renforcer les dispositifs d’accompagnement des réformes». Cette initiative doit permettre de renforcer la capacité d’accompagnement des administrations et des agents dans les réformes d’action en cours et de s’assurer ainsi de leur réussite.

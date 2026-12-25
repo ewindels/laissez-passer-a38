@@ -383,24 +383,23 @@ Ainsi, afin de clarifier le suivi du remboursement de ce prêt, il paraît plus 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p016-t250 pages=16 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| › Autres dépenses (Hors titre 2) | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| 862 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
-| + | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
-| › Autres dépenses (Hors titre 2) | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
-| + | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
-| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | 31 000 000 | 31 000 000 |  | 31 000 000 | 11 000 000 |
-| › Autres dépenses (Hors titre 2) | 31 000 000 | 31 000 000 |  | 31 000 000 | 11 000 000 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de | 200 000 000 | 200 000 000 |  | 200 000 000 | 300 000 000 |
-| + | 388 400 000 | 388 400 000 |  | 388 400 000 | 367 200 000 |
-| › Gaulle |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 200 000 000 | 200 000 000 |  | 200 000 000 | 300 000 000 |
-| + | 388 400 000 | 388 400 000 |  | 388 400 000 | 367 200 000 |
+<!-- tableau id=p016-t250 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | AE | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + | CP | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| › Autres dépenses (Hors titre 2) | AE | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + | CP | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| 862 – Prêts pour le développement économique et social | AE | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
+| + | CP | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
+| + | CP | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
+| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir |  | 31 000 000 | 31 000 000 |  | 31 000 000 | 11 000 000 |
+| › Autres dépenses (Hors titre 2) |  | 31 000 000 | 31 000 000 |  | 31 000 000 | 11 000 000 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | AE | 200 000 000 | 200 000 000 |  | 200 000 000 | 300 000 000 |
+| + | CP | 388 400 000 | 388 400 000 |  | 388 400 000 | 367 200 000 |
+| › Autres dépenses (Hors titre 2) | AE | 200 000 000 | 200 000 000 |  | 200 000 000 | 300 000 000 |
+| + | CP | 388 400 000 | 388 400 000 |  | 388 400 000 | 367 200 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

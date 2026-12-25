@@ -645,27 +645,27 @@ En application de l’article 15 de la LFSS pour 2024, les allocations surcompl�
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p027-t239 pages=27 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 66 072 951 625 | 66 656 468 653 |  | 66 656 468 653 | 66 628 110 439 |
-| + | 66 072 951 625 | 66 656 468 653 |  | 66 656 468 653 | 66 628 110 439 |
-| › Dépenses de personnel (Titre 2) | 66 070 001 625 | 66 653 518 653 |  | 66 653 518 653 | 66 627 810 439 |
-| + | 66 070 001 625 | 66 653 518 653 |  | 66 653 518 653 | 66 627 810 439 |
-| › Autres dépenses (Hors titre 2) | 2 950 000 | 2 950 000 |  | 2 950 000 | 300 000 |
-| + | 2 950 000 | 2 950 000 |  | 2 950 000 | 300 000 |
-| 742 – Ouvriers des établissements industriels de l'État | 2 083 676 578 | 2 102 708 800 |  | 2 102 708 800 | 2 075 491 072 |
-| + | 2 083 676 578 | 2 102 708 800 |  | 2 102 708 800 | 2 075 491 072 |
-| › Dépenses de personnel (Titre 2) | 2 076 784 345 | 2 095 816 567 |  | 2 095 816 567 | 2 068 400 087 |
-| + | 2 076 784 345 | 2 095 816 567 |  | 2 095 816 567 | 2 068 400 087 |
-| › Autres dépenses (Hors titre 2) | 6 892 233 | 6 892 233 |  | 6 892 233 | 7 090 985 |
-| + | 6 892 233 | 6 892 233 |  | 6 892 233 | 7 090 985 |
-| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 170 423 721 | 1 170 423 721 |  | 1 170 423 721 | 1 094 301 072 |
-| + | 1 170 423 721 | 1 170 423 721 |  | 1 170 423 721 | 1 094 301 072 |
-| › Dépenses de personnel (Titre 2) | 17 700 000 | 17 700 000 |  | 17 700 000 | 17 700 000 |
-| + | 17 700 000 | 17 700 000 |  | 17 700 000 | 17 700 000 |
-| › Autres dépenses (Hors titre 2) | 1 152 723 721 | 1 152 723 721 |  | 1 152 723 721 | 1 076 601 072 |
-| + | 1 152 723 721 | 1 152 723 721 |  | 1 152 723 721 | 1 076 601 072 |
+<!-- tableau id=p027-t239 pages=27 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | AE | 66 072 951 625 | 66 656 468 653 |  | 66 656 468 653 | 66 628 110 439 |
+| + | CP | 66 072 951 625 | 66 656 468 653 |  | 66 656 468 653 | 66 628 110 439 |
+| › Dépenses de personnel (Titre 2) | AE | 66 070 001 625 | 66 653 518 653 |  | 66 653 518 653 | 66 627 810 439 |
+| + | CP | 66 070 001 625 | 66 653 518 653 |  | 66 653 518 653 | 66 627 810 439 |
+| › Autres dépenses (Hors titre 2) | AE | 2 950 000 | 2 950 000 |  | 2 950 000 | 300 000 |
+| + | CP | 2 950 000 | 2 950 000 |  | 2 950 000 | 300 000 |
+| 742 – Ouvriers des établissements industriels de l'État | AE | 2 083 676 578 | 2 102 708 800 |  | 2 102 708 800 | 2 075 491 072 |
+| + | CP | 2 083 676 578 | 2 102 708 800 |  | 2 102 708 800 | 2 075 491 072 |
+| › Dépenses de personnel (Titre 2) | AE | 2 076 784 345 | 2 095 816 567 |  | 2 095 816 567 | 2 068 400 087 |
+| + | CP | 2 076 784 345 | 2 095 816 567 |  | 2 095 816 567 | 2 068 400 087 |
+| › Autres dépenses (Hors titre 2) | AE | 6 892 233 | 6 892 233 |  | 6 892 233 | 7 090 985 |
+| + | CP | 6 892 233 | 6 892 233 |  | 6 892 233 | 7 090 985 |
+| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | AE | 1 170 423 721 | 1 170 423 721 |  | 1 170 423 721 | 1 094 301 072 |
+| + | CP | 1 170 423 721 | 1 170 423 721 |  | 1 170 423 721 | 1 094 301 072 |
+| › Dépenses de personnel (Titre 2) | AE | 17 700 000 | 17 700 000 |  | 17 700 000 | 17 700 000 |
+| + | CP | 17 700 000 | 17 700 000 |  | 17 700 000 | 17 700 000 |
+| › Autres dépenses (Hors titre 2) | AE | 1 152 723 721 | 1 152 723 721 |  | 1 152 723 721 | 1 076 601 072 |
+| + | CP | 1 152 723 721 | 1 152 723 721 |  | 1 152 723 721 | 1 076 601 072 |
 <!-- /tableau -->
 
 <!-- p. 29 -->

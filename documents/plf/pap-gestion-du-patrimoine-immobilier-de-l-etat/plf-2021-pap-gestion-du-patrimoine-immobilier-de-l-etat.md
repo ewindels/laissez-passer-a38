@@ -315,13 +315,13 @@ Par ailleurs, au 31 décembre 2019, 9 biens ont été cédés à l'euro symboliq
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p016-t249 pages=16 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 428 000 000 | 428 000 000 |  | 428 000 000 | 285 000 000 |
-| + | 447 000 000 | 447 000 000 |  | 447 000 000 | 275 000 000 |
-| › Autres dépenses (Hors titre 2) | 428 000 000 | 428 000 000 |  | 428 000 000 | 285 000 000 |
-| + | 447 000 000 | 447 000 000 |  | 447 000 000 | 275 000 000 |
+<!-- tableau id=p016-t249 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | AE | 428 000 000 | 428 000 000 |  | 428 000 000 | 285 000 000 |
+| + | CP | 447 000 000 | 447 000 000 |  | 447 000 000 | 275 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 428 000 000 | 428 000 000 |  | 428 000 000 | 285 000 000 |
+| + | CP | 447 000 000 | 447 000 000 |  | 447 000 000 | 275 000 000 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION

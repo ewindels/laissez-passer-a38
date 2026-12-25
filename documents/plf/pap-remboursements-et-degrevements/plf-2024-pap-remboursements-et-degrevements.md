@@ -265,17 +265,17 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p012-t250 pages=12 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | 123 763 110 332 | 127 055 014 673 |  | 127 055 014 673 | 135 959 561 424 |
-| + | 123 763 110 332 | 127 055 014 673 |  | 127 055 014 673 | 135 959 561 424 |
-| › Autres dépenses (Hors titre 2) | 123 763 110 332 | 127 055 014 673 |  | 127 055 014 673 | 135 959 561 424 |
-| + | 123 763 110 332 | 127 055 014 673 |  | 127 055 014 673 | 135 959 561 424 |
-| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | 4 582 985 108 | 4 586 985 108 |  | 4 586 985 108 | 4 291 000 000 |
-| + | 4 582 985 108 | 4 586 985 108 |  | 4 586 985 108 | 4 291 000 000 |
-| › Autres dépenses (Hors titre 2) | 4 582 985 108 | 4 586 985 108 |  | 4 586 985 108 | 4 291 000 000 |
-| + | 4 582 985 108 | 4 586 985 108 |  | 4 586 985 108 | 4 291 000 000 |
+<!-- tableau id=p012-t250 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | AE | 123 763 110 332 | 127 055 014 673 |  | 127 055 014 673 | 135 959 561 424 |
+| + | CP | 123 763 110 332 | 127 055 014 673 |  | 127 055 014 673 | 135 959 561 424 |
+| › Autres dépenses (Hors titre 2) | AE | 123 763 110 332 | 127 055 014 673 |  | 127 055 014 673 | 135 959 561 424 |
+| + | CP | 123 763 110 332 | 127 055 014 673 |  | 127 055 014 673 | 135 959 561 424 |
+| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | AE | 4 582 985 108 | 4 586 985 108 |  | 4 586 985 108 | 4 291 000 000 |
+| + | CP | 4 582 985 108 | 4 586 985 108 |  | 4 586 985 108 | 4 291 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 4 582 985 108 | 4 586 985 108 |  | 4 586 985 108 | 4 291 000 000 |
+| + | CP | 4 582 985 108 | 4 586 985 108 |  | 4 586 985 108 | 4 291 000 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->

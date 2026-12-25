@@ -235,39 +235,39 @@ Le programme 352 poursuivra la dynamique initiée depuis 2019 en faveur de l'inn
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p011-t249 pages=11 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 348 – Rénovation des cités administratives et autres sites domaniaux multi-occupants | 277 487 334 | 266 430 438 | -15 198 944 | 251 231 494 | 266 430 438 |
-| › Autres dépenses (Hors titre 2) | 277 487 334 | 266 430 438 | -15 198 944 | 251 231 494 | 266 430 438 |
-| 349 – Transformation publique | 50 000 000 | 40 000 000 | -2 265 401 | 37 734 599 | 95 900 000 |
-| + | 158 743 689 | 148 743 689 | -2 265 401 | 146 478 288 | 184 643 689 |
-| › Dépenses de personnel (Titre 2) | 5 000 000 | 5 000 000 |  | 5 000 000 | 3 500 000 |
-| + | 5 000 000 | 5 000 000 |  | 5 000 000 | 3 500 000 |
-| › Autres dépenses (Hors titre 2) | 45 000 000 | 35 000 000 | -2 265 401 | 32 734 599 | 92 400 000 |
-| + | 153 743 689 | 143 743 689 | -2 265 401 | 141 478 288 | 181 143 689 |
-| 351 – Fonds d'accompagnement interministériel | 50 000 000 |  |  |  |  |
-| Ressources humaines | 50 000 000 |  |  |  |  |
-| Dépenses de personnel (Titre 2) | 40 000 000 |  |  |  |  |
-| + | 40 000 000 |  |  |  |  |
-| Autres dépenses (Hors titre 2) | 10 000 000 |  |  |  |  |
-| + | 10 000 000 |  |  |  |  |
-| 352 – Innovation et transformation numériques | 10 600 000 | 10 600 000 | -119 776 | 10 480 224 | 10 600 000 |
-| + | 10 600 000 | 10 600 000 | -119 776 | 10 480 224 | 12 100 000 |
-| › Dépenses de personnel (Titre 2) | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| + | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| › Autres dépenses (Hors titre 2) | 7 600 000 | 7 600 000 | -119 776 | 7 480 224 | 7 600 000 |
-| + | 7 600 000 | 7 600 000 | -119 776 | 7 480 224 | 9 100 000 |
-| 148 – Fonction publique | 224 487 100 | 272 823 571 |  | 272 823 571 | 297 577 510 |
-| + | 217 366 100 | 265 702 571 |  | 265 702 571 | 288 328 259 |
-| › Dépenses de personnel (Titre 2) | 290 000 | 33 290 000 |  | 33 290 000 | 12 290 000 |
-| + | 290 000 | 33 290 000 |  | 33 290 000 | 12 290 000 |
-| › Autres dépenses (Hors titre 2) | 224 197 100 | 239 533 571 |  | 239 533 571 | 285 287 510 |
-| + | 217 076 100 | 232 412 571 |  | 232 412 571 | 276 038 259 |
-| 368 – Conduite et pilotage de la transformation et de la fonction publiques |  |  |  |  | 36 924 759 |
-| + |  |  |  |  | 36 924 759 |
-| › Dépenses de personnel (Titre 2) |  |  |  |  | 36 924 759 |
-| + |  |  |  |  | 36 924 759 |
+<!-- tableau id=p011-t249 pages=11 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 348 – Rénovation des cités administratives et autres sites domaniaux multi-occupants |  | 277 487 334 | 266 430 438 | -15 198 944 | 251 231 494 | 266 430 438 |
+| › Autres dépenses (Hors titre 2) |  | 277 487 334 | 266 430 438 | -15 198 944 | 251 231 494 | 266 430 438 |
+| 349 – Transformation publique | AE | 50 000 000 | 40 000 000 | -2 265 401 | 37 734 599 | 95 900 000 |
+| + | CP | 158 743 689 | 148 743 689 | -2 265 401 | 146 478 288 | 184 643 689 |
+| › Dépenses de personnel (Titre 2) | AE | 5 000 000 | 5 000 000 |  | 5 000 000 | 3 500 000 |
+| + | CP | 5 000 000 | 5 000 000 |  | 5 000 000 | 3 500 000 |
+| › Autres dépenses (Hors titre 2) | AE | 45 000 000 | 35 000 000 | -2 265 401 | 32 734 599 | 92 400 000 |
+| + | CP | 153 743 689 | 143 743 689 | -2 265 401 | 141 478 288 | 181 143 689 |
+| 351 – Fonds d'accompagnement interministériel |  | 50 000 000 |  |  |  |  |
+| Ressources humaines |  | 50 000 000 |  |  |  |  |
+| Dépenses de personnel (Titre 2) | AE | 40 000 000 |  |  |  |  |
+| + | CP | 40 000 000 |  |  |  |  |
+| Autres dépenses (Hors titre 2) | AE | 10 000 000 |  |  |  |  |
+| + | CP | 10 000 000 |  |  |  |  |
+| 352 – Innovation et transformation numériques | AE | 10 600 000 | 10 600 000 | -119 776 | 10 480 224 | 10 600 000 |
+| + | CP | 10 600 000 | 10 600 000 | -119 776 | 10 480 224 | 12 100 000 |
+| › Dépenses de personnel (Titre 2) | AE | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| + | CP | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 7 600 000 | 7 600 000 | -119 776 | 7 480 224 | 7 600 000 |
+| + | CP | 7 600 000 | 7 600 000 | -119 776 | 7 480 224 | 9 100 000 |
+| 148 – Fonction publique | AE | 224 487 100 | 272 823 571 |  | 272 823 571 | 297 577 510 |
+| + | CP | 217 366 100 | 265 702 571 |  | 265 702 571 | 288 328 259 |
+| › Dépenses de personnel (Titre 2) | AE | 290 000 | 33 290 000 |  | 33 290 000 | 12 290 000 |
+| + | CP | 290 000 | 33 290 000 |  | 33 290 000 | 12 290 000 |
+| › Autres dépenses (Hors titre 2) | AE | 224 197 100 | 239 533 571 |  | 239 533 571 | 285 287 510 |
+| + | CP | 217 076 100 | 232 412 571 |  | 232 412 571 | 276 038 259 |
+| 368 – Conduite et pilotage de la transformation et de la fonction publiques | AE |  |  |  |  | 36 924 759 |
+| + | CP |  |  |  |  | 36 924 759 |
+| › Dépenses de personnel (Titre 2) | AE |  |  |  |  | 36 924 759 |
+| + | CP |  |  |  |  | 36 924 759 |
 <!-- /tableau -->
 
 <!-- p. 12 -->

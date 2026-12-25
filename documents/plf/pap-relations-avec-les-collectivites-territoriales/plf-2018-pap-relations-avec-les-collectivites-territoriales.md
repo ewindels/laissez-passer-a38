@@ -138,23 +138,23 @@ Plafonds de la mission (hors contribution de l’État au CAS pensions) (en mill
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p009-t152 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t152 pages=9 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Priorité / Action GPI AE CP | 2018 |
-| --- | --- |
-| Accélérer la transition écologique | 200 |
-| + | 28 |
-| › Développement de transports publics durables (Transports et équipements collectifs locaux) | 100 |
-| + | 14 |
-| › Rénovation thermique des bâtiments publics des collectivités territoriales | 100 |
-| › (Transition écologique et énergique) | 14 |
-| Construire l’État de l’âge numérique | 50 |
-| + | 7 |
-| › Aides à la modernisation des collectivités territoriales (Modernisation des administrations) | 50 |
-| + | 7 |
-| Total | 250 |
-| + | 35 |
+| Priorité / Action GPI |  | 2018 |
+| --- | --- | --- |
+| Accélérer la transition écologique | AE | 200 |
+| + | CP | 28 |
+| › Développement de transports publics durables (Transports et équipements collectifs locaux) | AE | 100 |
+| + | CP | 14 |
+| › Rénovation thermique des bâtiments publics des collectivités territoriales |  | 100 |
+| › (Transition écologique et énergique) |  | 14 |
+| Construire l’État de l’âge numérique | AE | 50 |
+| + | CP | 7 |
+| › Aides à la modernisation des collectivités territoriales (Modernisation des administrations) | AE | 50 |
+| + | CP | 7 |
+| Total | AE | 250 |
+| + | CP | 35 |
 <!-- /tableau -->
 
 Le grand plan d’investissement (GPI) doit être un facteur puissant de transformation des territoires. Les collectivités territoriales trouveront toute leur place dans la mise en œuvre de ce plan. Ces investissements pourront prendre la forme de dotations mobilisées pour concourir aux finalités du plan (dotation de soutien à l’investissement local), d'instruments financiers de la Caisse des dépôts et des consignations, d'investissements dans le cadre du plan de formation, etc.

@@ -198,17 +198,17 @@ L’année 2021 a été une année de préparation de la présidence française 
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p011-t149 pages=11 unite="(en millions d'euros)" -->
+<!-- tableau id=p011-t149 pages=11 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Indépendance et compétitivité | 25 | 21 |
-| + | 25 | 21 |
-| 129 Coordination du travail gouvernemental | 25 | 21 |
-| + | 25 | 21 |
-| Total | 25 | 21 |
-| + | 25 | 21 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Indépendance et compétitivité | AE | 25 | 21 |
+| + | CP | 25 | 21 |
+| 129 Coordination du travail gouvernemental | AE | 25 | 21 |
+| + | CP | 25 | 21 |
+| Total | AE | 25 | 21 |
+| + | CP | 25 | 21 |
 <!-- /tableau -->
 
 En cours de gestion 2021, le programme 129 a été bénéficiaire de crédits issus de la mission «  Plan de relance » par voie de transferts pour un montant total de 24,9 M€ en AE et CP. Ces crédits ont bénéficié :

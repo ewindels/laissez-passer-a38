@@ -1105,15 +1105,15 @@ Dans le tableau ci-dessous, qui présente la dépense complète par nature, la c
 <!-- p. 45 -->
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 45 -->
 
-<!-- tableau id=p045-t135 pages=45 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 83,8 | 0 | 0 | 0 | 0 | 14 | 97,8 |
-| + | 36,6 | 1,6 | 1,7 | 1,8 | 1,8 | 43,6 | 87,1 |
-| Fonctionnement | 70,1 | 8,9 | 9,4 | 9,5 | 9,7 | 136,4 | 244,1 |
-| + | 69,8 | 9,1 | 9,5 | 9,5 | 9,7 | 136,4 | 244,1 |
-| Financement | 19 | 2,7 | 2,6 | 2,5 | 2,5 | 25,1 | 54,4 |
-| + | 19 | 2,7 | 2,6 | 2,5 | 2,5 | 25,1 | 54,4 |
+<!-- tableau id=p045-t135 pages=45 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 83,8 | 0 | 0 | 0 | 0 | 14 | 97,8 |
+| + | Crédits de paiement | 36,6 | 1,6 | 1,7 | 1,8 | 1,8 | 43,6 | 87,1 |
+| Fonctionnement | Autorisations d’engagement | 70,1 | 8,9 | 9,4 | 9,5 | 9,7 | 136,4 | 244,1 |
+| + | Crédits de paiement | 69,8 | 9,1 | 9,5 | 9,5 | 9,7 | 136,4 | 244,1 |
+| Financement | Autorisations d’engagement | 19 | 2,7 | 2,6 | 2,5 | 2,5 | 25,1 | 54,4 |
+| + | Crédits de paiement | 19 | 2,7 | 2,6 | 2,5 | 2,5 | 25,1 | 54,4 |
 <!-- /tableau -->
 
 ### Périmètre et état d’avancement du projet

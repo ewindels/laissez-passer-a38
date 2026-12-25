@@ -3378,34 +3378,34 @@ Enfin, les crédits de titre 5 sont essentiellement destinés à la mise aux nor
 
 ### AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-<!-- tableau id=p100-t188 pages=100 unite="(en millions d’euros)" -->
+<!-- tableau id=p100-t188 pages=100 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 190,1 | 0 | 0 | 0 |  | 20,6 | 210,7 |
-| + | 31,2 | 5,7 | 6,4 | 7,3 | 8,2 | 152 | 210,7 |
-| Fonctionnement | 22,6 | 3,7 | 3,6 | 3,7 | 3,8 | 41,3 | 78,7 |
-| + | 22,6 | 3,7 | 3,6 | 3,7 | 3,8 | 41,3 | 78,7 |
-| Financement | 110,6 | 12,8 | 12,3 | 11,9 | 11,4 | 63,4 | 222,3 |
-| + | 110,6 | 12,8 | 12,3 | 11,9 | 11,4 | 63,4 | 222,3 |
+|  |  | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 190,1 | 0 | 0 | 0 |  | 20,6 | 210,7 |
+| + | Crédits de paiement | 31,2 | 5,7 | 6,4 | 7,3 | 8,2 | 152 | 210,7 |
+| Fonctionnement | Autorisations d’engagement | 22,6 | 3,7 | 3,6 | 3,7 | 3,8 | 41,3 | 78,7 |
+| + | Crédits de paiement | 22,6 | 3,7 | 3,6 | 3,7 | 3,8 | 41,3 | 78,7 |
+| Financement | Autorisations d’engagement | 110,6 | 12,8 | 12,3 | 11,9 | 11,4 | 63,4 | 222,3 |
+| + | Crédits de paiement | 110,6 | 12,8 | 12,3 | 11,9 | 11,4 | 63,4 | 222,3 |
 <!-- /tableau -->
 
 En application du schéma pluriannuel de stratégie immobilière du ministère, la direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006.
 
 ### AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-<!-- tableau id=p100-t381 pages=100 unite="(en millions d’euros)" -->
+<!-- tableau id=p100-t381 pages=100 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161,1 | 0 | 0 | 0 |  |  | 161,1 |
-| + | 7,9 | 2,7 | 2,8 | 3 | 3,1 | 141,6 | 161,1 |
-| Fonctionnement | 11,3 | 3,9 | 4 | 4 | 4,1 | 122,5 | 149,9 |
-| + | 11,3 | 3,9 | 4 | 4 | 4,1 | 122,5 | 149,9 |
-| Financement | 21,6 | 6,6 | 6,5 | 6,4 | 6,2 | 91,7 | 138,9 |
-| + | 21,6 | 6,6 | 6,5 | 6,4 | 6,2 | 91,7 | 138,9 |
+|  |  | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 161,1 | 0 | 0 | 0 |  |  | 161,1 |
+| + | Crédits de paiement | 7,9 | 2,7 | 2,8 | 3 | 3,1 | 141,6 | 161,1 |
+| Fonctionnement | Autorisations d’engagement | 11,3 | 3,9 | 4 | 4 | 4,1 | 122,5 | 149,9 |
+| + | Crédits de paiement | 11,3 | 3,9 | 4 | 4 | 4,1 | 122,5 | 149,9 |
+| Financement | Autorisations d’engagement | 21,6 | 6,6 | 6,5 | 6,4 | 6,2 | 91,7 | 138,9 |
+| + | Crédits de paiement | 21,6 | 6,6 | 6,5 | 6,4 | 6,2 | 91,7 | 138,9 |
 <!-- /tableau -->
 
 Le ministère de la défense a signé, en 2008, une autorisation d’occupation temporaire – location avec option d’achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA, portée par le programme 152 « Gendarmerie nationale », a été transférée en 2012 sur le programme 216 dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale. L’engagement pluriannuel a été effectué en 2011 pour un montant de 160,55 M€ en AE sur le programme 152, puis basculé au 1er janvier 2012 sur le programme 216. Par ailleurs, les montants ont été ajustés en 2014 pour tenir compte de l’évolution du taux de TVA.

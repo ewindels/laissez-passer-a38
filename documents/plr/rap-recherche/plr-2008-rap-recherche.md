@@ -3825,46 +3825,45 @@ Tableau de variation 2008/2007
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p111-t510 pages=111-112 unite="(en milliers d’euros)" -->
+<!-- tableau id=p111-t510 pages=111-112 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| 101 Formation initiale et continue du baccalauréat à la licence | 8 545 | 3 380 |  | 803 | 12 728 |
-| + | 9 243 | 3 306 |  | 742 | 13 291 |
-| 102 Formation initiale et continue de niveau master | 19 292 | 16 883 |  | 2 340 | 38 515 |
-| + | 20 282 | 17 820 |  | 2 036 | 40 138 |
-| 103 Formation initiale et continue de niveau doctorat | 1 858 | 2 245 |  | 252 | 4 355 |
-| + | 1 940 | 2 047 |  | 243 | 4 230 |
-| 105 Bibliothèques et documentation | 801 | 3 716 |  | 179 | 4 696 |
-| + | 679 | 3 286 |  | 96 | 4 061 |
-| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | 1 034 | 253 |  | 45 | 1 332 |
-| + | 1 035 | 267 |  | 101 | 1 403 |
-| 107 Recherche universitaire en mathématiques, sciences et techniques de l’information et de la | 775 | 514 |  | 168 | 1 457 |
-| + | 1 065 | 726 |  | 202 | 1 993 |
-| communication, micro et nanotechnologies |  |  |  |  |  |
-| 108 Recherche universitaire en physique, chimie et sciences pour l’ingénieur | 2 053 | 0 |  |  | 2 053 |
-| + | 2 053 |  |  |  | 2 053 |
-| 110 Recherche universitaire en sciences de la terre, de l’univers et de l’environnement | 587 | 30 |  |  | 617 |
-| + | 587 | 11 |  |  | 598 |
-| 111 Recherche universitaire en sciences de l’homme et de la société | 4 071 | 3 949 |  | 210 | 8 230 |
-| + | 5 391 | 4 948 |  | 438 | 10 777 |
-| 112 Recherche universitaire interdisciplinaire et transversale | 241 | 14 769 |  | 2 485 | 17 495 |
-| + | 146 | 14 206 |  | 1 379 | 15 731 |
-| 113 Diffusion des savoirs et musées | 2 107 | 5 930 |  | 433 | 8 470 |
-| + | 2 192 | 5 755 |  | 432 | 8 379 |
-| 114 Immobilier | 1 675 | 22 520 |  | 4 906 | 29 101 |
-| + | 1 763 | 21 773 |  | 5 025 | 28 561 |
-| 115 Pilotage et support | 12 777 | 11 584 |  | 1 343 | 25 704 |
-| + | 11 565 | 14 271 |  | 1 304 | 27 140 |
-| 201 Aides directes | 7 | 216 |  | 2 | 225 |
-| + |  | 924 |  | 4 | 928 |
-| 202 Aides indirectes | 130 | 104 |  | 3 | 237 |
-| + | 156 | 87 |  | 17 | 260 |
-| 203 Santé des étudiants et activités associatives, culturelles et sportives | 46 | 77 |  | 27 | 150 |
-| + | 31 | 35 |  | 9 | 75 |
-| Total des crédits prévus | 55 999 | 86 170 |  | 13 196 | 155 365 |
-| Total des crédits consommés | 58 128 | 89 462 |  | 12 028 | 159 618 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| 101 Formation initiale et continue du baccalauréat à la licence | Prévision | 8 545 | 3 380 |  | 803 | 12 728 |
+| + | Consommation | 9 243 | 3 306 |  | 742 | 13 291 |
+| 102 Formation initiale et continue de niveau master | Prévision | 19 292 | 16 883 |  | 2 340 | 38 515 |
+| + | Consommation | 20 282 | 17 820 |  | 2 036 | 40 138 |
+| 103 Formation initiale et continue de niveau doctorat | Prévision | 1 858 | 2 245 |  | 252 | 4 355 |
+| + | Consommation | 1 940 | 2 047 |  | 243 | 4 230 |
+| 105 Bibliothèques et documentation | Prévision | 801 | 3 716 |  | 179 | 4 696 |
+| + | Consommation | 679 | 3 286 |  | 96 | 4 061 |
+| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | Prévision | 1 034 | 253 |  | 45 | 1 332 |
+| + | Consommation | 1 035 | 267 |  | 101 | 1 403 |
+| 107 Recherche universitaire en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | Prévision | 775 | 514 |  | 168 | 1 457 |
+| + | Consommation | 1 065 | 726 |  | 202 | 1 993 |
+| 108 Recherche universitaire en physique, chimie et sciences pour l’ingénieur | Prévision | 2 053 | 0 |  |  | 2 053 |
+| + | Consommation | 2 053 |  |  |  | 2 053 |
+| 110 Recherche universitaire en sciences de la terre, de l’univers et de l’environnement | Prévision | 587 | 30 |  |  | 617 |
+| + | Consommation | 587 | 11 |  |  | 598 |
+| 111 Recherche universitaire en sciences de l’homme et de la société | Prévision | 4 071 | 3 949 |  | 210 | 8 230 |
+| + | Consommation | 5 391 | 4 948 |  | 438 | 10 777 |
+| 112 Recherche universitaire interdisciplinaire et transversale | Prévision | 241 | 14 769 |  | 2 485 | 17 495 |
+| + | Consommation | 146 | 14 206 |  | 1 379 | 15 731 |
+| 113 Diffusion des savoirs et musées | Prévision | 2 107 | 5 930 |  | 433 | 8 470 |
+| + | Consommation | 2 192 | 5 755 |  | 432 | 8 379 |
+| 114 Immobilier | Prévision | 1 675 | 22 520 |  | 4 906 | 29 101 |
+| + | Consommation | 1 763 | 21 773 |  | 5 025 | 28 561 |
+| 115 Pilotage et support | Prévision | 12 777 | 11 584 |  | 1 343 | 25 704 |
+| + | Consommation | 11 565 | 14 271 |  | 1 304 | 27 140 |
+| 201 Aides directes | Prévision | 7 | 216 |  | 2 | 225 |
+| + | Consommation |  | 924 |  | 4 | 928 |
+| 202 Aides indirectes | Prévision | 130 | 104 |  | 3 | 237 |
+| + | Consommation | 156 | 87 |  | 17 | 260 |
+| 203 Santé des étudiants et activités associatives, culturelles et sportives | Prévision | 46 | 77 |  | 27 | 150 |
+| + | Consommation | 31 | 35 |  | 9 | 75 |
+| Total des crédits prévus |  | 55 999 | 86 170 |  | 13 196 | 155 365 |
+| Total des crédits consommés |  | 58 128 | 89 462 |  | 12 028 | 159 618 |
 <!-- /tableau -->
 
 <!-- p. 112 -->
@@ -4115,35 +4114,35 @@ Tableau de variation 2008/2007
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p115-t317 pages=115 unite="(en milliers d’euros)" -->
+<!-- tableau id=p115-t317 pages=115 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| 102 Formation initiale et continue de niveau master | 145 | 230 |  | 71 | 446 |
-| + | 185 | 552 |  | 95 | 832 |
-| 103 Formation initiale et continue de niveau doctorat | 3 | 50 |  |  | 53 |
-| + | 0 | 51 |  | 3 | 54 |
-| 105 Bibliothèques et documentation | 775 | 2 635 |  | 353 | 3 763 |
-| + | 849 | 2 656 |  | 208 | 3 713 |
-| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | 1 386 | 1 372 |  | 473 | 3 231 |
-| + | 1 731 | 1 587 |  | 509 | 3 827 |
-| 110 Recherche universitaire en sciences de la terre, de l’univers et de l’environnement | 2 259 | 5 379 |  | 3 404 | 11 042 |
-| + | 3 801 | 6 610 |  | 3 863 | 14 274 |
-| 111 Recherche universitaire en sciences de l’homme et de la société | 317 | 310 |  | 120 | 747 |
-| + | 539 | 922 |  | 100 | 1 561 |
-| 112 Recherche universitaire interdisciplinaire et transversale | 712 | 549 |  | 566 | 1 827 |
-| + | 709 | 350 |  | 231 | 1 290 |
-| 113 Diffusion des savoirs et musées | 7 663 | 7 565 |  | 2 302 | 17 530 |
-| + | 8 526 | 8 315 |  | 1 851 | 18 692 |
-| 114 Immobilier | 1 647 | 13 186 |  | 17 394 | 32 227 |
-| + | 1 656 | 14 054 |  | 14 747 | 30 457 |
-| 115 Pilotage et support | 2 913 | 6 868 |  | 675 | 10 456 |
-| + | 2 181 | 7 663 |  | 594 | 10 438 |
-| 201 Aides directes |  | 75 |  |  | 75 |
-| + |  | 63 |  |  | 63 |
-| Total des crédits prévus | 17 820 | 38 219 |  | 25 358 | 81 397 |
-| Total des crédits consommés | 20 177 | 42 823 |  | 22 201 | 85 201 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| 102 Formation initiale et continue de niveau master | Prévision | 145 | 230 |  | 71 | 446 |
+| + | Consommation | 185 | 552 |  | 95 | 832 |
+| 103 Formation initiale et continue de niveau doctorat | Prévision | 3 | 50 |  |  | 53 |
+| + | Consommation | 0 | 51 |  | 3 | 54 |
+| 105 Bibliothèques et documentation | Prévision | 775 | 2 635 |  | 353 | 3 763 |
+| + | Consommation | 849 | 2 656 |  | 208 | 3 713 |
+| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | Prévision | 1 386 | 1 372 |  | 473 | 3 231 |
+| + | Consommation | 1 731 | 1 587 |  | 509 | 3 827 |
+| 110 Recherche universitaire en sciences de la terre, de l’univers et de l’environnement | Prévision | 2 259 | 5 379 |  | 3 404 | 11 042 |
+| + | Consommation | 3 801 | 6 610 |  | 3 863 | 14 274 |
+| 111 Recherche universitaire en sciences de l’homme et de la société | Prévision | 317 | 310 |  | 120 | 747 |
+| + | Consommation | 539 | 922 |  | 100 | 1 561 |
+| 112 Recherche universitaire interdisciplinaire et transversale | Prévision | 712 | 549 |  | 566 | 1 827 |
+| + | Consommation | 709 | 350 |  | 231 | 1 290 |
+| 113 Diffusion des savoirs et musées | Prévision | 7 663 | 7 565 |  | 2 302 | 17 530 |
+| + | Consommation | 8 526 | 8 315 |  | 1 851 | 18 692 |
+| 114 Immobilier | Prévision | 1 647 | 13 186 |  | 17 394 | 32 227 |
+| + | Consommation | 1 656 | 14 054 |  | 14 747 | 30 457 |
+| 115 Pilotage et support | Prévision | 2 913 | 6 868 |  | 675 | 10 456 |
+| + | Consommation | 2 181 | 7 663 |  | 594 | 10 438 |
+| 201 Aides directes | Prévision |  | 75 |  |  | 75 |
+| + | Consommation |  | 63 |  |  | 63 |
+| Total des crédits prévus |  | 17 820 | 38 219 |  | 25 358 | 81 397 |
+| Total des crédits consommés |  | 20 177 | 42 823 |  | 22 201 | 85 201 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -4386,48 +4385,47 @@ Tableau de variation 2008/2007
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p118-t674 pages=118-119 unite="(en milliers d’euros)" -->
+<!-- tableau id=p118-t674 pages=118-119 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| 101 Formation initiale et continue du baccalauréat à la licence | 25 378 | 8 281 |  | 2 156 | 35 815 |
-| + | 25 161 | 7 778 |  | 1 567 | 34 506 |
-| 102 Formation initiale et continue de niveau master | 65 047 | 44 063 |  | 15 576 | 124 686 |
-| + | 64 004 | 41 361 |  | 15 389 | 120 754 |
-| 103 Formation initiale et continue de niveau doctorat | 2 809 | 2 448 |  | 460 | 5 717 |
-| + | 2 201 | 2 080 |  | 193 | 4 474 |
-| 105 Bibliothèques et documentation | 1 182 | 5 506 |  | 658 | 7 346 |
-| + | 1 150 | 5 719 |  | 505 | 7 374 |
-| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | 2 380 | 5 807 |  | 2 413 | 10 600 |
-| + | 2 168 | 3 824 |  | 1 785 | 7 777 |
-| 107 Recherche universitaire en mathématiques, sciences et techniques de l’information et de la | 14 012 | 22 605 |  | 11 660 | 48 277 |
-| + | 14 800 | 17 138 |  | 8 132 | 40 070 |
-| communication, micro et nanotechnologies |  |  |  |  |  |
-| 108 Recherche universitaire en physique, chimie et sciences pour l’ingénieur | 26 008 | 42 135 |  | 22 778 | 90 921 |
-| + | 27 499 | 29 771 |  | 19 968 | 77 238 |
-| 109 Recherche universitaire en physique nucléaire et des hautes énergies | 598 | 316 |  | 202 | 1 116 |
-| + | 618 | 321 |  | 183 | 1 122 |
-| 110 Recherche universitaire en sciences de la terre, de l’univers et de l’environnement | 234 | 281 |  | 179 | 694 |
-| + | 549 | 403 |  | 298 | 1 250 |
-| 111 Recherche universitaire en sciences de l’homme et de la société | 1 468 | 1 711 |  | 325 | 3 504 |
-| + | 1 519 | 885 |  | 87 | 2 491 |
-| 112 Recherche universitaire interdisciplinaire et transversale | 3 926 | 3 846 |  | 1 245 | 9 017 |
-| + | 4 070 | 3 806 |  | 1 377 | 9 253 |
-| 113 Diffusion des savoirs et musées | 163 | 732 |  | 61 | 956 |
-| + | 173 | 842 |  | 9 | 1 024 |
-| 114 Immobilier | 3 254 | 49 757 |  | 45 142 | 98 153 |
-| + | 4 103 | 51 496 |  | 37 787 | 93 386 |
-| 115 Pilotage et support | 32 377 | 43 956 |  | 5 047 | 81 380 |
-| + | 30 537 | 41 193 |  | 4 657 | 76 387 |
-| 201 Aides directes | 42 | 6 657 |  | 23 | 6 722 |
-| + | 4 | 6 869 |  | 50 | 6 923 |
-| 202 Aides indirectes | 1 838 | 18 363 |  | 1 854 | 22 055 |
-| + | 1 624 | 17 030 |  | 977 | 19 631 |
-| 203 Santé des étudiants et activités associatives, culturelles et sportives | 726 | 2 742 |  | 104 | 3 572 |
-| + | 984 | 2 584 |  | 217 | 3 785 |
-| Total des crédits prévus | 181 442 | 259 206 |  | 109 883 | 550 531 |
-| Total des crédits consommés | 181 164 | 233 100 |  | 93 181 | 507 445 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| 101 Formation initiale et continue du baccalauréat à la licence | Prévision | 25 378 | 8 281 |  | 2 156 | 35 815 |
+| + | Consommation | 25 161 | 7 778 |  | 1 567 | 34 506 |
+| 102 Formation initiale et continue de niveau master | Prévision | 65 047 | 44 063 |  | 15 576 | 124 686 |
+| + | Consommation | 64 004 | 41 361 |  | 15 389 | 120 754 |
+| 103 Formation initiale et continue de niveau doctorat | Prévision | 2 809 | 2 448 |  | 460 | 5 717 |
+| + | Consommation | 2 201 | 2 080 |  | 193 | 4 474 |
+| 105 Bibliothèques et documentation | Prévision | 1 182 | 5 506 |  | 658 | 7 346 |
+| + | Consommation | 1 150 | 5 719 |  | 505 | 7 374 |
+| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | Prévision | 2 380 | 5 807 |  | 2 413 | 10 600 |
+| + | Consommation | 2 168 | 3 824 |  | 1 785 | 7 777 |
+| 107 Recherche universitaire en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | Prévision | 14 012 | 22 605 |  | 11 660 | 48 277 |
+| + | Consommation | 14 800 | 17 138 |  | 8 132 | 40 070 |
+| 108 Recherche universitaire en physique, chimie et sciences pour l’ingénieur | Prévision | 26 008 | 42 135 |  | 22 778 | 90 921 |
+| + | Consommation | 27 499 | 29 771 |  | 19 968 | 77 238 |
+| 109 Recherche universitaire en physique nucléaire et des hautes énergies | Prévision | 598 | 316 |  | 202 | 1 116 |
+| + | Consommation | 618 | 321 |  | 183 | 1 122 |
+| 110 Recherche universitaire en sciences de la terre, de l’univers et de l’environnement | Prévision | 234 | 281 |  | 179 | 694 |
+| + | Consommation | 549 | 403 |  | 298 | 1 250 |
+| 111 Recherche universitaire en sciences de l’homme et de la société | Prévision | 1 468 | 1 711 |  | 325 | 3 504 |
+| + | Consommation | 1 519 | 885 |  | 87 | 2 491 |
+| 112 Recherche universitaire interdisciplinaire et transversale | Prévision | 3 926 | 3 846 |  | 1 245 | 9 017 |
+| + | Consommation | 4 070 | 3 806 |  | 1 377 | 9 253 |
+| 113 Diffusion des savoirs et musées | Prévision | 163 | 732 |  | 61 | 956 |
+| + | Consommation | 173 | 842 |  | 9 | 1 024 |
+| 114 Immobilier | Prévision | 3 254 | 49 757 |  | 45 142 | 98 153 |
+| + | Consommation | 4 103 | 51 496 |  | 37 787 | 93 386 |
+| 115 Pilotage et support | Prévision | 32 377 | 43 956 |  | 5 047 | 81 380 |
+| + | Consommation | 30 537 | 41 193 |  | 4 657 | 76 387 |
+| 201 Aides directes | Prévision | 42 | 6 657 |  | 23 | 6 722 |
+| + | Consommation | 4 | 6 869 |  | 50 | 6 923 |
+| 202 Aides indirectes | Prévision | 1 838 | 18 363 |  | 1 854 | 22 055 |
+| + | Consommation | 1 624 | 17 030 |  | 977 | 19 631 |
+| 203 Santé des étudiants et activités associatives, culturelles et sportives | Prévision | 726 | 2 742 |  | 104 | 3 572 |
+| + | Consommation | 984 | 2 584 |  | 217 | 3 785 |
+| Total des crédits prévus |  | 181 442 | 259 206 |  | 109 883 | 550 531 |
+| Total des crédits consommés |  | 181 164 | 233 100 |  | 93 181 | 507 445 |
 <!-- /tableau -->
 
 <!-- p. 119 -->
@@ -4658,26 +4656,26 @@ Dépenses CF 2007 CF 2008 Variation Recettes CF 2007 CF 2008 Variation
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p122-t183 pages=122 unite="(en milliers d’euros)" -->
+<!-- tableau id=p122-t183 pages=122 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  |  | 1 420 |  | 100 | 1 520 |
-| 102 Formation initiale et continue de niveau master | 90 | 0 |  | 0 | 90 |
-| + | 79 |  |  |  | 79 |
-| 103 Formation initiale et continue de niveau doctorat | 3 241 | 583 |  |  | 3 824 |
-| + | 3 220 | 448 |  |  | 3 668 |
-| 105 Bibliothèques et documentation | 2 411 | 633 |  | 332 | 3 376 |
-| + | 2 320 | 656 |  | 417 | 3 393 |
-| 111 Recherche universitaire en sciences de l’homme et de la société | 14 023 | 4 611 |  | 235 | 18 869 |
-| + | 13 384 | 4 604 |  | 20 | 18 008 |
-| 114 Immobilier | 594 | 1 493 |  | 4 393 | 6 480 |
-| + | 601 | 1 386 |  | 3 279 | 5 266 |
-| 115 Pilotage et support | 4 153 | 1 225 |  | 106 | 5 484 |
-| + | 3 910 | 1 037 |  | 91 | 5 038 |
-| Total des crédits prévus | 24 512 | 9 965 |  | 5 166 | 39 643 |
-| Total des crédits consommés | 23 514 | 8 131 |  | 3 807 | 35 452 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 1 420 |  | 100 | 1 520 |
+| 102 Formation initiale et continue de niveau master | Prévision | 90 | 0 |  | 0 | 90 |
+| + | Consommation | 79 |  |  |  | 79 |
+| 103 Formation initiale et continue de niveau doctorat | Prévision | 3 241 | 583 |  |  | 3 824 |
+| + | Consommation | 3 220 | 448 |  |  | 3 668 |
+| 105 Bibliothèques et documentation | Prévision | 2 411 | 633 |  | 332 | 3 376 |
+| + | Consommation | 2 320 | 656 |  | 417 | 3 393 |
+| 111 Recherche universitaire en sciences de l’homme et de la société | Prévision | 14 023 | 4 611 |  | 235 | 18 869 |
+| + | Consommation | 13 384 | 4 604 |  | 20 | 18 008 |
+| 114 Immobilier | Prévision | 594 | 1 493 |  | 4 393 | 6 480 |
+| + | Consommation | 601 | 1 386 |  | 3 279 | 5 266 |
+| 115 Pilotage et support | Prévision | 4 153 | 1 225 |  | 106 | 5 484 |
+| + | Consommation | 3 910 | 1 037 |  | 91 | 5 038 |
+| Total des crédits prévus |  | 24 512 | 9 965 |  | 5 166 | 39 643 |
+| Total des crédits consommés |  | 23 514 | 8 131 |  | 3 807 | 35 452 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -5303,31 +5301,31 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 <!-- p. 131 -->
 <!-- entete-page: PLR 2008 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 131 -->
 
-<!-- tableau id=p131-t127 pages=131 unite="(en milliers d’euros)" -->
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| 103 Formation initiale et continue de niveau doctorat | 1 722 | 264 |  | 50 | 2 036 |
-| + | 1 797 | 253 |  | 35 | 2 085 |
-| 105 Bibliothèques et documentation | 6 705 | 2 651 |  | 139 | 9 495 |
-| + | 7 030 | 2 559 |  | 296 | 9 885 |
-| 111 Recherche universitaire en sciences de l’homme et de la société | 13 700 | 5 165 |  | 72 | 18 937 |
-| + | 14 599 | 6 327 |  | 174 | 21 100 |
-| 112 Recherche universitaire interdisciplinaire et transversale | 83 | 564 |  | 150 | 797 |
-| + | 60 | 395 |  |  | 455 |
-| 113 Diffusion des savoirs et musées | 192 | 417 |  | 0 | 609 |
-| + | 171 | 412 |  |  | 583 |
-| 114 Immobilier | 320 | 13 281 |  | 5 835 | 19 436 |
-| + | 331 | 14 408 |  | 3 027 | 17 766 |
-| 115 Pilotage et support | 15 994 | 6 769 |  | 2 444 | 25 207 |
-| + | 16 848 | 6 501 |  | 1 516 | 24 865 |
-| 201 Aides directes | 390 | 6 687 |  | 5 | 7 082 |
-| + | 773 | 7 305 |  | 55 | 8 133 |
-| 202 Aides indirectes | 9 | 142 |  | 0 | 151 |
-| + | 17 | 202 |  |  | 219 |
-| 203 Santé des étudiants et activités associatives, culturelles et sportives | 45 | 277 |  | 2 | 324 |
-| + | 181 | 267 |  | 70 | 518 |
-| Total des crédits prévus | 71 115 | 45 494 |  | 9 665 | 126 274 |
-| Total des crédits consommés | 72 458 | 48 582 |  | 6 011 | 127 051 |
+<!-- tableau id=p131-t127 pages=131 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| 103 Formation initiale et continue de niveau doctorat | Prévision | 1 722 | 264 |  | 50 | 2 036 |
+| + | Consommation | 1 797 | 253 |  | 35 | 2 085 |
+| 105 Bibliothèques et documentation | Prévision | 6 705 | 2 651 |  | 139 | 9 495 |
+| + | Consommation | 7 030 | 2 559 |  | 296 | 9 885 |
+| 111 Recherche universitaire en sciences de l’homme et de la société | Prévision | 13 700 | 5 165 |  | 72 | 18 937 |
+| + | Consommation | 14 599 | 6 327 |  | 174 | 21 100 |
+| 112 Recherche universitaire interdisciplinaire et transversale | Prévision | 83 | 564 |  | 150 | 797 |
+| + | Consommation | 60 | 395 |  |  | 455 |
+| 113 Diffusion des savoirs et musées | Prévision | 192 | 417 |  | 0 | 609 |
+| + | Consommation | 171 | 412 |  |  | 583 |
+| 114 Immobilier | Prévision | 320 | 13 281 |  | 5 835 | 19 436 |
+| + | Consommation | 331 | 14 408 |  | 3 027 | 17 766 |
+| 115 Pilotage et support | Prévision | 15 994 | 6 769 |  | 2 444 | 25 207 |
+| + | Consommation | 16 848 | 6 501 |  | 1 516 | 24 865 |
+| 201 Aides directes | Prévision | 390 | 6 687 |  | 5 | 7 082 |
+| + | Consommation | 773 | 7 305 |  | 55 | 8 133 |
+| 202 Aides indirectes | Prévision | 9 | 142 |  | 0 | 151 |
+| + | Consommation | 17 | 202 |  |  | 219 |
+| 203 Santé des étudiants et activités associatives, culturelles et sportives | Prévision | 45 | 277 |  | 2 | 324 |
+| + | Consommation | 181 | 267 |  | 70 | 518 |
+| Total des crédits prévus |  | 71 115 | 45 494 |  | 9 665 | 126 274 |
+| Total des crédits consommés |  | 72 458 | 48 582 |  | 6 011 | 127 051 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -9844,27 +9842,27 @@ Les subventions de l’État s’entendent hors ITER (transfert relevant du titr
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p257-t588 pages=257 unite="(en milliers d’euros)" -->
+<!-- tableau id=p257-t588 pages=257 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Démantèlement - fonds civil |  |  | 169 502 |  | 21 398 | 190 900 |
-| + |  |  | 169 083 |  | 22 517 | 191 600 |
-| Démantèlement - fonds Défense | 29 446 |  | 165 361 |  | 24 593 | 219 400 |
-| + | 28 874 |  | 164 742 |  | 25 784 | 219 400 |
-| Démantèlement - hors fonds | 25 200 |  | 41 800 |  | 39 900 | 106 900 |
-| + | 25 500 |  | 34 600 |  | 26 100 | 86 200 |
-| Programmes - Energie | 315 132 |  | 169 902 |  | 90 766 | 575 800 |
-| + | 326 489 |  | 159 846 |  | 98 965 | 585 300 |
-| Programmes - Enseignement | 9 230 |  | 17 431 |  | 339 | 27 000 |
-| + | 9 227 |  | 18 410 |  | 263 | 27 900 |
-| Programmes - NRBC | 4 084 |  | 5 861 |  | 1 355 | 11 300 |
-| + | 3 954 |  | 4 846 |  | 2 100 | 10 900 |
-| Programmes - TGE | 16 908 |  | 40 270 |  | 6 522 | 63 700 |
-| + | 18 042 |  | 42 427 |  | 2 231 | 62 700 |
-| Programmes - TIS | 195 385 |  | 123 928 |  | 67 387 | 386 700 |
-| + | 195 580 |  | 136 787 |  | 52 633 | 385 000 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Démantèlement - fonds civil | Prévision |  |  | 169 502 |  | 21 398 | 190 900 |
+| + | Consommation |  |  | 169 083 |  | 22 517 | 191 600 |
+| Démantèlement - fonds Défense | Prévision | 29 446 |  | 165 361 |  | 24 593 | 219 400 |
+| + | Consommation | 28 874 |  | 164 742 |  | 25 784 | 219 400 |
+| Démantèlement - hors fonds | Prévision | 25 200 |  | 41 800 |  | 39 900 | 106 900 |
+| + | Consommation | 25 500 |  | 34 600 |  | 26 100 | 86 200 |
+| Programmes - Energie | Prévision | 315 132 |  | 169 902 |  | 90 766 | 575 800 |
+| + | Consommation | 326 489 |  | 159 846 |  | 98 965 | 585 300 |
+| Programmes - Enseignement | Prévision | 9 230 |  | 17 431 |  | 339 | 27 000 |
+| + | Consommation | 9 227 |  | 18 410 |  | 263 | 27 900 |
+| Programmes - NRBC | Prévision | 4 084 |  | 5 861 |  | 1 355 | 11 300 |
+| + | Consommation | 3 954 |  | 4 846 |  | 2 100 | 10 900 |
+| Programmes - TGE | Prévision | 16 908 |  | 40 270 |  | 6 522 | 63 700 |
+| + | Consommation | 18 042 |  | 42 427 |  | 2 231 | 62 700 |
+| Programmes - TIS | Prévision | 195 385 |  | 123 928 |  | 67 387 | 386 700 |
+| + | Consommation | 195 580 |  | 136 787 |  | 52 633 | 385 000 |
 <!-- /tableau -->
 
 <!-- p. 258 -->
@@ -10088,19 +10086,19 @@ COMPTE FINANCIER 2008 DE L’EPST
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p263-t608 pages=263 unite="(en milliers d’euros)" -->
+<!-- tableau id=p263-t608 pages=263 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Agrégat 1 : activité conduite par les unités de recherche | 1 817 838 | 615 591 |  | 0 | 2 433 429 |
-| + | 1 870 344 | 548 774 |  | 0 | 2 419 118 |
-| Agrégat 2 : actions communes | 72 617 | 185 955 |  | 0 | 258 572 |
-| + | 44 465 | 194 048 |  | 0 | 238 513 |
-| Agrégat 3 : fonctions support | 133 474 | 76 159 |  | 29 475 | 239 108 |
-| + | 132 692 | 50 791 |  | 40 870 | 224 353 |
-| Total des crédits prévus | 2 023 929 | 877 705 |  | 29 475 | 2 931 109 |
-| Total des crédits consommés | 2 047 501 | 793 613 |  | 40 870 | 2 881 984 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Agrégat 1 : activité conduite par les unités de recherche | Prévision | 1 817 838 | 615 591 |  | 0 | 2 433 429 |
+| + | Consommation | 1 870 344 | 548 774 |  | 0 | 2 419 118 |
+| Agrégat 2 : actions communes | Prévision | 72 617 | 185 955 |  | 0 | 258 572 |
+| + | Consommation | 44 465 | 194 048 |  | 0 | 238 513 |
+| Agrégat 3 : fonctions support | Prévision | 133 474 | 76 159 |  | 29 475 | 239 108 |
+| + | Consommation | 132 692 | 50 791 |  | 40 870 | 224 353 |
+| Total des crédits prévus |  | 2 023 929 | 877 705 |  | 29 475 | 2 931 109 |
+| Total des crédits consommés |  | 2 047 501 | 793 613 |  | 40 870 | 2 881 984 |
 <!-- /tableau -->
 
 <!-- p. 264 -->
@@ -10697,25 +10695,25 @@ Les montants présentés dans les tableaux « Compte de résultat » et « Table
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p283-t588 pages=283 unite="(en milliers d’euros)" -->
+<!-- tableau id=p283-t588 pages=283 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANR et contrats européens | 53 |  | 20 |  |  | 73 |
-| + | 172 |  | 303 |  | 27 | 502 |
-| Navire "Marion Dufresne II" | 239 |  | 8 745 |  | 294 | 9 278 |
-| + | 201 |  | 9 884 |  | 112 | 10 197 |
-| Programmes scientifiques | 500 |  | 912 |  | 494 | 1 906 |
-| + | 512 |  | 849 |  | 523 | 1 884 |
-| Station polaire "Concordia" | 910 |  | 2 021 |  | 1 192 | 4 123 |
-| + | 1 081 |  | 2 254 |  | 1 040 | 4 375 |
-| Support général | 383 |  | 3 150 |  | 113 | 3 646 |
-| + | 365 |  | 3 133 |  | 99 | 3 597 |
-| Support logistique et technique | 1 416 |  | 4 308 |  | 476 | 6 200 |
-| + | 1 287 |  | 4 468 |  | 471 | 6 226 |
-| Total des crédits prévus | 3 501 |  | 19 156 |  | 2 569 | 25 226 |
-| Total des crédits consommés | 3 618 |  | 20 891 |  | 2 272 | 26 781 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANR et contrats européens | Prévision | 53 |  | 20 |  |  | 73 |
+| + | Consommation | 172 |  | 303 |  | 27 | 502 |
+| Navire "Marion Dufresne II" | Prévision | 239 |  | 8 745 |  | 294 | 9 278 |
+| + | Consommation | 201 |  | 9 884 |  | 112 | 10 197 |
+| Programmes scientifiques | Prévision | 500 |  | 912 |  | 494 | 1 906 |
+| + | Consommation | 512 |  | 849 |  | 523 | 1 884 |
+| Station polaire "Concordia" | Prévision | 910 |  | 2 021 |  | 1 192 | 4 123 |
+| + | Consommation | 1 081 |  | 2 254 |  | 1 040 | 4 375 |
+| Support général | Prévision | 383 |  | 3 150 |  | 113 | 3 646 |
+| + | Consommation | 365 |  | 3 133 |  | 99 | 3 597 |
+| Support logistique et technique | Prévision | 1 416 |  | 4 308 |  | 476 | 6 200 |
+| + | Consommation | 1 287 |  | 4 468 |  | 471 | 6 226 |
+| Total des crédits prévus |  | 3 501 |  | 19 156 |  | 2 569 | 25 226 |
+| Total des crédits consommés |  | 3 618 |  | 20 891 |  | 2 272 | 26 781 |
 <!-- /tableau -->
 
 <!-- p. 284 -->
@@ -12207,21 +12205,21 @@ Conformément à la présentation de ses comptes par l’établissement, les chi
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p327-t645 pages=327 unite="(en milliers d’euros)" -->
+<!-- tableau id=p327-t645 pages=327 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Activités de service | 12 109 |  | 7 893 |  |  | 20 002 |
-| + | 15 466 |  | 10 953 |  |  | 26 419 |
-| Après mine | 800 |  | 22 600 |  |  | 23 400 |
-| + | 570 |  | 22 630 |  |  | 23 200 |
-| Recherche scientifique | 25 820 |  | 16 832 |  |  | 42 652 |
-| + | 23 989 |  | 16 989 |  |  | 40 978 |
-| Service public | 22 971 |  | 14 975 |  |  | 37 946 |
-| + | 24 185 |  | 17 128 |  |  | 41 313 |
-| Total des crédits prévus | 61 700 |  | 62 300 |  |  | 124 000 |
-| Total des crédits consommés | 64 210 |  | 67 700 |  |  | 131 910 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Activités de service | Prévision | 12 109 |  | 7 893 |  |  | 20 002 |
+| + | Consommation | 15 466 |  | 10 953 |  |  | 26 419 |
+| Après mine | Prévision | 800 |  | 22 600 |  |  | 23 400 |
+| + | Consommation | 570 |  | 22 630 |  |  | 23 200 |
+| Recherche scientifique | Prévision | 25 820 |  | 16 832 |  |  | 42 652 |
+| + | Consommation | 23 989 |  | 16 989 |  |  | 40 978 |
+| Service public | Prévision | 22 971 |  | 14 975 |  |  | 37 946 |
+| + | Consommation | 24 185 |  | 17 128 |  |  | 41 313 |
+| Total des crédits prévus |  | 61 700 |  | 62 300 |  |  | 124 000 |
+| Total des crédits consommés |  | 64 210 |  | 67 700 |  |  | 131 910 |
 <!-- /tableau -->
 
 <!-- p. 328 -->
@@ -12680,25 +12678,25 @@ Un écart est constaté entre les montants présentés dans le compte de résult
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p343-t419 pages=343 unite="(en milliers d’euros)" -->
+<!-- tableau id=p343-t419 pages=343 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Circulation et écosystèmes marins, mécanismes, évolution et prévision | 10 374 | 5 916 |  | 3 443 | 19 733 |
-| + | 9 512 | 5 034 |  | 2 935 | 17 481 |
-| Exploration, connaissance et exploitation des fonds océaniques et de leur biodiversité | 18 753 | 6 698 |  | 2 911 | 28 362 |
-| + | 18 391 | 7 023 |  | 2 853 | 28 267 |
-| Grands équipements au service de l’océanographie | 10 988 | 33 904 |  | 7 645 | 52 537 |
-| + | 12 350 | 37 171 |  | 13 849 | 63 370 |
-| Ressources halieutiques, exploitation durable et valorisation | 16 867 | 7 851 |  | 2 240 | 26 958 |
-| + | 18 327 | 6 889 |  | 1 965 | 27 181 |
-| Surveillance, usage et mise en valeur des mers côtières | 24 190 | 10 507 |  | 3 463 | 38 160 |
-| + | 25 522 | 10 726 |  | 3 231 | 39 479 |
-| Surveillance et optimisation des ressources aquacoles | 20 679 | 6 015 |  | 2 197 | 28 891 |
-| + | 21 826 | 6 378 |  | 2 083 | 30 287 |
-| Total des crédits prévus | 101 851 | 70 891 |  | 21 899 | 194 641 |
-| Total des crédits consommés | 105 928 | 73 221 |  | 26 916 | 206 065 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Circulation et écosystèmes marins, mécanismes, évolution et prévision | Prévision | 10 374 | 5 916 |  | 3 443 | 19 733 |
+| + | Consommation | 9 512 | 5 034 |  | 2 935 | 17 481 |
+| Exploration, connaissance et exploitation des fonds océaniques et de leur biodiversité | Prévision | 18 753 | 6 698 |  | 2 911 | 28 362 |
+| + | Consommation | 18 391 | 7 023 |  | 2 853 | 28 267 |
+| Grands équipements au service de l’océanographie | Prévision | 10 988 | 33 904 |  | 7 645 | 52 537 |
+| + | Consommation | 12 350 | 37 171 |  | 13 849 | 63 370 |
+| Ressources halieutiques, exploitation durable et valorisation | Prévision | 16 867 | 7 851 |  | 2 240 | 26 958 |
+| + | Consommation | 18 327 | 6 889 |  | 1 965 | 27 181 |
+| Surveillance, usage et mise en valeur des mers côtières | Prévision | 24 190 | 10 507 |  | 3 463 | 38 160 |
+| + | Consommation | 25 522 | 10 726 |  | 3 231 | 39 479 |
+| Surveillance et optimisation des ressources aquacoles | Prévision | 20 679 | 6 015 |  | 2 197 | 28 891 |
+| + | Consommation | 21 826 | 6 378 |  | 2 083 | 30 287 |
+| Total des crédits prévus |  | 101 851 | 70 891 |  | 21 899 | 194 641 |
+| Total des crédits consommés |  | 105 928 | 73 221 |  | 26 916 | 206 065 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

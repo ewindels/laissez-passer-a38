@@ -280,17 +280,17 @@ La mission « Développement agricole et rural » a pour objectif de favoriser e
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p014-t225 pages=14 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 775 – Développement et transfert en agriculture | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
-| + | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
-| › Autres dépenses (Hors titre 2) | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
-| + | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
-| 776 – Recherche appliquée et innovation en agriculture | 78 070 000 | 78 070 000 |  | 78 070 000 | 103 070 000 |
-| + | 78 070 000 | 78 070 000 |  | 78 070 000 | 103 070 000 |
-| › Autres dépenses (Hors titre 2) | 78 070 000 | 78 070 000 |  | 78 070 000 | 103 070 000 |
-| + | 78 070 000 | 78 070 000 |  | 78 070 000 | 103 070 000 |
+<!-- tableau id=p014-t225 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | AE | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
+| + | CP | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
+| › Autres dépenses (Hors titre 2) | AE | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
+| + | CP | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
+| 776 – Recherche appliquée et innovation en agriculture | AE | 78 070 000 | 78 070 000 |  | 78 070 000 | 103 070 000 |
+| + | CP | 78 070 000 | 78 070 000 |  | 78 070 000 | 103 070 000 |
+| › Autres dépenses (Hors titre 2) | AE | 78 070 000 | 78 070 000 |  | 78 070 000 | 103 070 000 |
+| + | CP | 78 070 000 | 78 070 000 |  | 78 070 000 | 103 070 000 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -412,34 +412,32 @@ La poursuite de cette dynamique est étroitement corrélée au montant de subven
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p020-t251 pages=20 -->
+<!-- tableau id=p020-t251 pages=20 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Développement et transfert | 0 | 67 855 600 | 67 855 600 | 0 |
-| + | 0 | 67 900 000 | 67 900 000 | 0 |
-| 02 – Fonction support | 74 400 | 0 | 74 400 | 0 |
-| + | 30 000 | 0 | 30 000 | 0 |
-| Totaux | 74 400 | 67 855 600 | 67 930 000 | 0 |
-| + | 30 000 | 67 900 000 | 67 930 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | LFI 2025 | 0 | 67 855 600 | 67 855 600 | 0 |
+| + | PLF 2026 | 0 | 67 900 000 | 67 900 000 | 0 |
+| 02 – Fonction support | LFI 2025 | 74 400 | 0 | 74 400 | 0 |
+| + | PLF 2026 | 30 000 | 0 | 30 000 | 0 |
+| Totaux | LFI 2025 | 74 400 | 67 855 600 | 67 930 000 | 0 |
+| + | PLF 2026 | 30 000 | 67 900 000 | 67 930 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p020-t395 pages=20 -->
+<!-- tableau id=p020-t395 pages=20 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Développement et transfert | 0 | 67 855 600 | 67 855 600 | 0 |
-| + | 0 | 67 900 000 | 67 900 000 | 0 |
-| 02 – Fonction support | 74 400 | 0 | 74 400 | 0 |
-| + | 30 000 | 0 | 30 000 | 0 |
-| Totaux | 74 400 | 67 855 600 | 67 930 000 | 0 |
-| + | 30 000 | 67 900 000 | 67 930 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | LFI 2025 | 0 | 67 855 600 | 67 855 600 | 0 |
+| + | PLF 2026 | 0 | 67 900 000 | 67 900 000 | 0 |
+| 02 – Fonction support | LFI 2025 | 74 400 | 0 | 74 400 | 0 |
+| + | PLF 2026 | 30 000 | 0 | 30 000 | 0 |
+| Totaux | LFI 2025 | 74 400 | 67 855 600 | 67 930 000 | 0 |
+| + | PLF 2026 | 30 000 | 67 900 000 | 67 930 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -824,34 +822,32 @@ En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p036-t251 pages=36 -->
+<!-- tableau id=p036-t251 pages=36 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Recherche appliquée et innovation | 0 | 77 570 000 | 77 570 000 | 0 |
-| + | 0 | 102 570 000 | 102 570 000 | 0 |
-| 02 – Fonction support | 500 000 | 0 | 500 000 | 0 |
-| + | 500 000 | 0 | 500 000 | 0 |
-| Totaux | 500 000 | 77 570 000 | 78 070 000 | 0 |
-| + | 500 000 | 102 570 000 | 103 070 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | LFI 2025 | 0 | 77 570 000 | 77 570 000 | 0 |
+| + | PLF 2026 | 0 | 102 570 000 | 102 570 000 | 0 |
+| 02 – Fonction support | LFI 2025 | 500 000 | 0 | 500 000 | 0 |
+| + | PLF 2026 | 500 000 | 0 | 500 000 | 0 |
+| Totaux | LFI 2025 | 500 000 | 77 570 000 | 78 070 000 | 0 |
+| + | PLF 2026 | 500 000 | 102 570 000 | 103 070 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p036-t395 pages=36 -->
+<!-- tableau id=p036-t395 pages=36 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Recherche appliquée et innovation | 0 | 77 570 000 | 77 570 000 | 0 |
-| + | 0 | 102 570 000 | 102 570 000 | 0 |
-| 02 – Fonction support | 500 000 | 0 | 500 000 | 0 |
-| + | 500 000 | 0 | 500 000 | 0 |
-| Totaux | 500 000 | 77 570 000 | 78 070 000 | 0 |
-| + | 500 000 | 102 570 000 | 103 070 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | LFI 2025 | 0 | 77 570 000 | 77 570 000 | 0 |
+| + | PLF 2026 | 0 | 102 570 000 | 102 570 000 | 0 |
+| 02 – Fonction support | LFI 2025 | 500 000 | 0 | 500 000 | 0 |
+| + | PLF 2026 | 500 000 | 0 | 500 000 | 0 |
+| Totaux | LFI 2025 | 500 000 | 77 570 000 | 78 070 000 | 0 |
+| + | PLF 2026 | 500 000 | 102 570 000 | 103 070 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 37 -->

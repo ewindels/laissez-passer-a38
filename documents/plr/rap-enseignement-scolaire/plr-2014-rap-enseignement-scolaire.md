@@ -11980,23 +11980,23 @@ Par ailleurs, 0,5 M€ ont été inscrits en dotation en fonds propres (catégor
 
 #### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p303-t688 pages=303-304 -->
+<!-- tableau id=p303-t688 pages=303-304 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CEREQ - Centre d'Etudes et de Recherches sur les Qualifications |  | 102 102 | 0 |  |  | 129 129 | 4 4 | 4 4 |  | 102 103 | 2 1 |  |
-| + | 0 |  |  |  | 1 |  |  |  |  |  |  |  |
-| CIEP - Centre international d'études pédagogiques |  | 229 230 | 0 0 |  |  | 229 229 | 5 5 |  |  | 225 227 |  |  |
-| + | 4 |  |  |  | 4 |  |  |  | 4 |  |  |  |
-| CNED - Centre national d'enseignement à distance |  | 1 698 | 66 |  |  | 1 770 | 75 |  |  | 1 670 | 1 |  |
-| + |  | 1 618 | 60 |  |  | 1 770 | 75 |  |  | 1 650 | 1 |  |
-| ONISEP - Office national d'information sur les enseignements et les professions |  | 499 499 | 5 5 |  |  | 540 540 | 35 35 | 0 0 |  | 478 486 | 0 0 | 0 0 |
-| + | 14 |  |  |  | 16 |  |  |  | 9 |  |  |  |
-| SCEREN - Service culture, éditions, ressources pour l'éducation nationale |  | 1 563 1 561 | 82 82 | 43 43 |  | 1 745 1 745 | 162 162 | 50 50 |  | 1 508 1 465 | 87 63 | 46 42 |
-| + |  |  |  |  | 4 |  |  |  | 4 |  |  |  |
-| Total ETP Total ETPT |  | 4 091 4 010 | 153 147 | 43 43 |  | 4 413 4 413 | 281 281 | 54 54 |  | 3 983 3 931 | 90 65 | 46 42 |
-| + | 18 |  |  |  | 25 |  |  |  | 17 |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CEREQ - Centre d'Etudes et de Recherches sur les Qualifications | ETP |  | 102 102 | 0 |  |  | 129 129 | 4 4 | 4 4 |  | 102 103 | 2 1 |  |
+| + | ETPT | 0 |  |  |  | 1 |  |  |  |  |  |  |  |
+| CIEP - Centre international d'études pédagogiques | ETP |  | 229 230 | 0 0 |  |  | 229 229 | 5 5 |  |  | 225 227 |  |  |
+| + | ETPT | 4 |  |  |  | 4 |  |  |  | 4 |  |  |  |
+| CNED - Centre national d'enseignement à distance | ETP |  | 1 698 | 66 |  |  | 1 770 | 75 |  |  | 1 670 | 1 |  |
+| + | ETPT |  | 1 618 | 60 |  |  | 1 770 | 75 |  |  | 1 650 | 1 |  |
+| ONISEP - Office national d'information sur les enseignements et les professions | ETP |  | 499 499 | 5 5 |  |  | 540 540 | 35 35 | 0 0 |  | 478 486 | 0 0 | 0 0 |
+| + | ETPT | 14 |  |  |  | 16 |  |  |  | 9 |  |  |  |
+| SCEREN - Service culture, éditions, ressources pour l'éducation nationale | ETP |  | 1 563 1 561 | 82 82 | 43 43 |  | 1 745 1 745 | 162 162 | 50 50 |  | 1 508 1 465 | 87 63 | 46 42 |
+| + | ETPT |  |  |  |  | 4 |  |  |  | 4 |  |  |  |
+| Total ETP Total ETPT | ETP |  | 4 091 4 010 | 153 147 | 43 43 |  | 4 413 4 413 | 281 281 | 54 54 |  | 3 983 3 931 | 90 65 | 46 42 |
+| + | ETPT | 18 |  |  |  | 25 |  |  |  | 17 |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 304 -->

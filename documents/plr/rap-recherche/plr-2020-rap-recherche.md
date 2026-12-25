@@ -3097,15 +3097,15 @@ La mise à disposition des locaux, effectuée de façon échelonnée à partir d
 <!-- p. 84 -->
 <!-- entete-page: 84 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-<!-- tableau id=p084-t126 pages=84 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 51 900 000 | 51 863 603 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 3 300 000 | 3 272 607 | 1 500 000 | 1 455 000 | 1 300 000 | 1 246 000 | 1 823 000 | 1 415 000 | 42 650 996 |
-| Fonctionnement | 2 600 000 | 2 495 132 | 700 000 | 679 000 | 1 300 000 | 817 000 | 848 000 | 1 373 000 | 29 960 000 |
-| + | 2 600 000 | 2 495 132 | 700 000 | 679 000 | 1 300 000 | 817 000 | 848 000 | 1 373 000 | 29 960 000 |
-| Financement | 2 800 000 | 2 800 000 | 900 000 | 900 000 | 1 400 000 | 950 000 | 809 000 | 730 000 | 7 100 000 |
-| + | 2 800 000 | 2 800 000 | 900 000 | 900 000 | 1 400 000 | 950 000 | 809 000 | 730 000 | 7 100 000 |
+<!-- tableau id=p084-t126 pages=84 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 51 900 000 | 51 863 603 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 3 300 000 | 3 272 607 | 1 500 000 | 1 455 000 | 1 300 000 | 1 246 000 | 1 823 000 | 1 415 000 | 42 650 996 |
+| Fonctionnement | AE | 2 600 000 | 2 495 132 | 700 000 | 679 000 | 1 300 000 | 817 000 | 848 000 | 1 373 000 | 29 960 000 |
+| + | CP | 2 600 000 | 2 495 132 | 700 000 | 679 000 | 1 300 000 | 817 000 | 848 000 | 1 373 000 | 29 960 000 |
+| Financement | AE | 2 800 000 | 2 800 000 | 900 000 | 900 000 | 1 400 000 | 950 000 | 809 000 | 730 000 | 7 100 000 |
+| + | CP | 2 800 000 | 2 800 000 | 900 000 | 900 000 | 1 400 000 | 950 000 | 809 000 | 730 000 | 7 100 000 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "RECHERCHE - CITE SCIENTIFIQUE"
@@ -3124,15 +3124,15 @@ Le coût global de l’investissement augmenté du dédit a été couvert en 201
 
 La mise à disposition des locaux a été échelonnée entre 2018 et 2019. Le versement des premières redevances est intervenu à partir de 2018. En 2020, la participation du MESRI au financement des redevances a représenté un montant de 1,44 M€ en CP pour la part investissement et un montant de 0,314 M€ en AE et CP pour la part fonctionnement (0,79 M€) et frais financiers (0,235 M€).
 
-<!-- tableau id=p084-t610 pages=84 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 39 639 000 | 39 541 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 300 000 | 294 000 | 1 000 000 | 994 000 | 1 100 000 | 1 441 000 | 1 469 000 | 1 343 000 | 34 000 000 |
-| Fonctionnement | 1 400 000 | 1 358 000 | 1 200 000 | 1 345 000 | 1 300 000 | 79 000 | 342 000 | 408 000 | 16 290 000 |
-| + | 1 400 000 | 1 358 000 | 1 200 000 | 1 345 000 | 1 300 000 | 79 000 | 342 000 | 408 000 | 16 290 000 |
-| Financement | 200 000 | 200 000 | 1 000 000 | 826 000 | 1 200 000 | 235 000 | 923 000 | 1 073 000 | 16 105 000 |
-| + | 200 000 | 200 000 | 1 000 000 | 826 000 | 1 200 000 | 235 000 | 923 000 | 1 073 000 | 16 105 000 |
+<!-- tableau id=p084-t610 pages=84 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 39 639 000 | 39 541 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 300 000 | 294 000 | 1 000 000 | 994 000 | 1 100 000 | 1 441 000 | 1 469 000 | 1 343 000 | 34 000 000 |
+| Fonctionnement | AE | 1 400 000 | 1 358 000 | 1 200 000 | 1 345 000 | 1 300 000 | 79 000 | 342 000 | 408 000 | 16 290 000 |
+| + | CP | 1 400 000 | 1 358 000 | 1 200 000 | 1 345 000 | 1 300 000 | 79 000 | 342 000 | 408 000 | 16 290 000 |
+| Financement | AE | 200 000 | 200 000 | 1 000 000 | 826 000 | 1 200 000 | 235 000 | 923 000 | 1 073 000 | 16 105 000 |
+| + | CP | 200 000 | 200 000 | 1 000 000 | 826 000 | 1 200 000 | 235 000 | 923 000 | 1 073 000 | 16 105 000 |
 <!-- /tableau -->
 
 <!-- p. 85 -->
@@ -3151,15 +3151,15 @@ La mise à disposition de locaux, intervenue entre mai et juin 2015, a impliqué
 <!-- p. 86 -->
 <!-- entete-page: 86 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-<!-- tableau id=p086-t126 pages=86 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 24 600 000 | 24 558 495 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 2 600 000 | 2 574 754 | 700 000 | 660 000 | 700 000 | 675 000 | 686 000 | 656 000 | 19 306 741 |
-| Fonctionnement | 1 000 000 | 1 012 904 | 100 000 | 100 000 | 200 000 | 44 000 | 77 000 | 195 000 | 6 187 000 |
-| + | 1 000 000 | 1 012 904 | 100 000 | 100 000 | 200 000 | 44 000 | 77 000 | 195 000 | 6 187 000 |
-| Financement | 2 700 000 | 2 675 462 | 900 000 | 902 000 | 800 000 | 888 000 | 860 000 | 807 000 | 8 887 000 |
-| + | 2 700 000 | 2 675 462 | 900 000 | 902 000 | 800 000 | 888 000 | 860 000 | 807 000 | 8 887 000 |
+<!-- tableau id=p086-t126 pages=86 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 24 600 000 | 24 558 495 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 2 600 000 | 2 574 754 | 700 000 | 660 000 | 700 000 | 675 000 | 686 000 | 656 000 | 19 306 741 |
+| Fonctionnement | AE | 1 000 000 | 1 012 904 | 100 000 | 100 000 | 200 000 | 44 000 | 77 000 | 195 000 | 6 187 000 |
+| + | CP | 1 000 000 | 1 012 904 | 100 000 | 100 000 | 200 000 | 44 000 | 77 000 | 195 000 | 6 187 000 |
+| Financement | AE | 2 700 000 | 2 675 462 | 900 000 | 902 000 | 800 000 | 888 000 | 860 000 | 807 000 | 8 887 000 |
+| + | CP | 2 700 000 | 2 675 462 | 900 000 | 902 000 | 800 000 | 888 000 | 860 000 | 807 000 | 8 887 000 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - BIOLOGIE-SANTE BRABOIS
@@ -3170,15 +3170,15 @@ Ce projet a permis de créer, sur le campus Brabois dans l’agglomération nanc
 
 La mise à disposition des locaux, intervenue en mai 2018, a impliqué le versement des redevances à partir de 2018. En 2020, la participation du MESRI au financement des redevances a représenté un montant de 1,57  M€ en CP pour la part investissement et un montant de 1,76 M€ en AE et CP pour la part fonctionnement (0,6 M€) et frais financiers (1,16 M€).
 
-<!-- tableau id=p086-t514 pages=86 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 53 000 000 | 53 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 700 000 | 702 000 | 1 500 000 | 1 548 000 | 1 600 000 | 1 566 000 | 1 575 000 | 1 729 000 | 45 880 000 |
-| Fonctionnement | 1 900 000 | 1 867 000 | 600 000 | 613 000 | 1 100 000 | 601 000 | 611 000 | 620 000 | 17 100 000 |
-| + | 1 900 000 | 1 867 000 | 600 000 | 613 000 | 1 100 000 | 601 000 | 611 000 | 620 000 | 17 100 000 |
-| Financement | 700 000 | 700 000 | 900 000 | 900 000 | 1 100 000 | 1 155 000 | 1 137 000 | 1 006 000 | 14 200 000 |
-| + | 700 000 | 700 000 | 900 000 | 900 000 | 1 100 000 | 1 155 000 | 1 137 000 | 1 006 000 | 14 200 000 |
+<!-- tableau id=p086-t514 pages=86 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 53 000 000 | 53 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 700 000 | 702 000 | 1 500 000 | 1 548 000 | 1 600 000 | 1 566 000 | 1 575 000 | 1 729 000 | 45 880 000 |
+| Fonctionnement | AE | 1 900 000 | 1 867 000 | 600 000 | 613 000 | 1 100 000 | 601 000 | 611 000 | 620 000 | 17 100 000 |
+| + | CP | 1 900 000 | 1 867 000 | 600 000 | 613 000 | 1 100 000 | 601 000 | 611 000 | 620 000 | 17 100 000 |
+| Financement | AE | 700 000 | 700 000 | 900 000 | 900 000 | 1 100 000 | 1 155 000 | 1 137 000 | 1 006 000 | 14 200 000 |
+| + | CP | 700 000 | 700 000 | 900 000 | 900 000 | 1 100 000 | 1 155 000 | 1 137 000 | 1 006 000 | 14 200 000 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - UFR "MIM"
@@ -3194,15 +3194,15 @@ Le projet a permis le transfert de l’UFR MIM (Mathématiques - Informatique - 
 
 La mise en service des locaux est effective depuis l’été 2017, date des premiers versements de redevances. En 2020, la participation du MESRI au financement des redevances a représenté un montant de 1,33  M€ en CP pour la part investissement et un montant de 1,13 M€ en AE et CP pour la part fonctionnement (0,56 M€) et frais financiers (0,55 M€).
 
-<!-- tableau id=p087-t242 pages=87 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 36 800 000 | 36 840 945 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 900 000 | 1 917 110 | 1 300 000 | 1 317 000 | 1 400 000 | 1 333 000 | 1 341 000 | 1 363 000 | 29 599 835 |
-| Fonctionnement | 1 500 000 | 1 464 992 | 500 000 | 529 000 | 800 000 | 569 000 | 567 000 | 567 000 | 14 800 000 |
-| + | 1 500 000 | 1 464 992 | 500 000 | 529 000 | 800 000 | 569 000 | 567 000 | 567 000 | 14 800 000 |
-| Financement | 800 000 | 843 000 | 600 000 | 600 000 | 800 000 | 555 000 | 560 000 | 546 000 | 5 850 000 |
-| + | 800 000 | 843 000 | 600 000 | 600 000 | 800 000 | 555 000 | 560 000 | 546 000 | 5 850 000 |
+<!-- tableau id=p087-t242 pages=87 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 36 800 000 | 36 840 945 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 1 900 000 | 1 917 110 | 1 300 000 | 1 317 000 | 1 400 000 | 1 333 000 | 1 341 000 | 1 363 000 | 29 599 835 |
+| Fonctionnement | AE | 1 500 000 | 1 464 992 | 500 000 | 529 000 | 800 000 | 569 000 | 567 000 | 567 000 | 14 800 000 |
+| + | CP | 1 500 000 | 1 464 992 | 500 000 | 529 000 | 800 000 | 569 000 | 567 000 | 567 000 | 14 800 000 |
+| Financement | AE | 800 000 | 843 000 | 600 000 | 600 000 | 800 000 | 555 000 | 560 000 | 546 000 | 5 850 000 |
+| + | CP | 800 000 | 843 000 | 600 000 | 600 000 | 800 000 | 555 000 | 560 000 | 546 000 | 5 850 000 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR CLERMONT-FERRAND(LMV)
@@ -3213,15 +3213,15 @@ Le projet a consisté en la construction d’un nouveau bâtiment sur le campus 
 
 Le paiement des redevances a débuté en 2016, les locaux ayant été mis à disposition au 1er trimestre 2016. En 2020, la participation du MESRI au financement des redevances a représenté un montant de 0,35  M€ en CP pour la part investissement et un montant de 0,75 M€ en AE et CP pour la part fonctionnement (0,44 M€) et frais financiers (0,31 M€).
 
-<!-- tableau id=p087-t642 pages=87 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 16 400 000 | 16 350 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 000 000 | 1 026 530 | 400 000 | 347 000 | 400 000 | 352 000 | 235 000 | 368 000 | 14 021 470 |
-| Fonctionnement | 1 300 000 | 1 255 740 | 300 000 | 329 000 | 500 000 | 441 000 | 177 000 | 286 000 | 5 404 000 |
-| + | 1 300 000 | 1 255 740 | 300 000 | 329 000 | 500 000 | 441 000 | 177 000 | 286 000 | 5 404 000 |
-| Financement | 1 600 000 | 1 600 000 | 400 000 | 400 000 | 500 000 | 309 000 | 250 000 | 412 000 | 3 117 000 |
-| + | 1 600 000 | 1 600 000 | 400 000 | 400 000 | 500 000 | 309 000 | 250 000 | 412 000 | 3 117 000 |
+<!-- tableau id=p087-t642 pages=87 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 16 400 000 | 16 350 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 1 000 000 | 1 026 530 | 400 000 | 347 000 | 400 000 | 352 000 | 235 000 | 368 000 | 14 021 470 |
+| Fonctionnement | AE | 1 300 000 | 1 255 740 | 300 000 | 329 000 | 500 000 | 441 000 | 177 000 | 286 000 | 5 404 000 |
+| + | CP | 1 300 000 | 1 255 740 | 300 000 | 329 000 | 500 000 | 441 000 | 177 000 | 286 000 | 5 404 000 |
+| Financement | AE | 1 600 000 | 1 600 000 | 400 000 | 400 000 | 500 000 | 309 000 | 250 000 | 412 000 | 3 117 000 |
+| + | CP | 1 600 000 | 1 600 000 | 400 000 | 400 000 | 500 000 | 309 000 | 250 000 | 412 000 | 3 117 000 |
 <!-- /tableau -->
 
 <!-- p. 88 -->
@@ -3237,15 +3237,15 @@ Une AE de 55,42 M€ a été ouverte en 2016 sur le programme 150 pour financer
 
 Les travaux ont été réalisés en trois phases avec une mise à disposition des locaux à partir de 2019, année où ont été versées les premières redevances. En 2020, la participation du MESRI au financement des redevances a représenté un montant de 1,32 M€ en CP pour la part investissement et un montant de 1,22 M€ en AE et CP pour la part fonctionnement (0,48 M€) et frais financiers (0,74 M€).
 
-<!-- tableau id=p088-t370 pages=88 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 55 400 000 | 55 420 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 700 000 | 705 000 | 2 000 000 | 1 321 000 | 1 850 000 | 1 867 000 | 49 677 000 |
-| Fonctionnement | 300 000 | 260 000 | 300 000 | 327 000 | 800 000 | 479 000 | 464 000 | 490 000 | 16 602 000 |
-| + | 300 000 | 260 000 | 300 000 | 327 000 | 800 000 | 479 000 | 464 000 | 490 000 | 16 602 000 |
-| Financement | 0 | 0 | 500 000 | 500 000 | 800 000 | 737 000 | 616 000 | 667 000 | 5 710 000 |
-| + | 0 | 0 | 500 000 | 500 000 | 800 000 | 737 000 | 616 000 | 667 000 | 5 710 000 |
+<!-- tableau id=p088-t370 pages=88 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 55 400 000 | 55 420 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 700 000 | 705 000 | 2 000 000 | 1 321 000 | 1 850 000 | 1 867 000 | 49 677 000 |
+| Fonctionnement | AE | 300 000 | 260 000 | 300 000 | 327 000 | 800 000 | 479 000 | 464 000 | 490 000 | 16 602 000 |
+| + | CP | 300 000 | 260 000 | 300 000 | 327 000 | 800 000 | 479 000 | 464 000 | 490 000 | 16 602 000 |
+| Financement | AE | 0 | 0 | 500 000 | 500 000 | 800 000 | 737 000 | 616 000 | 667 000 | 5 710 000 |
+| + | CP | 0 | 0 | 500 000 | 500 000 | 800 000 | 737 000 | 616 000 | 667 000 | 5 710 000 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / MUSEUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
@@ -3259,15 +3259,15 @@ Après une période de travaux lancée en septembre 2011, le parc zoologique est
 <!-- p. 89 -->
 <!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 89 -->
 
-<!-- tableau id=p089-t126 pages=89 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30 000 000 | 30 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 30 000 000 | 30 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+<!-- tableau id=p089-t126 pages=89 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 30 000 000 | 30 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 30 000 000 | 30 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / PRÉSENTATION GÉNÉRALE
@@ -3299,15 +3299,15 @@ En 2020, le montant total des crédits versés par le MESRI pour les douze march
 <!-- p. 90 -->
 <!-- entete-page: 90 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-<!-- tableau id=p090-t126 pages=90 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 812 900 000 | 812 669 256 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 122 500 000 | 122 450 133 | 20 800 000 | 20 691 000 | 21 500 000 | 20 778 000 | 22 371 000 | 21 779 000 | 604 629 726 |
-| Fonctionnement | 91 500 000 | 62 769 558 | 10 800 000 | 10 938 000 | 18 600 000 | 10 963 000 | 11 251 000 | 12 630 000 | 387 200 000 |
-| + | 91 500 000 | 62 769 558 | 10 800 000 | 10 938 000 | 18 600 000 | 10 963 000 | 11 251 000 | 12 630 000 | 387 200 000 |
-| Financement | 111 800 000 | 80 572 292 | 19 600 000 | 19 414 000 | 18 200 000 | 18 896 000 | 18 784 000 | 18 962 000 | 311 700 000 |
-| + | 111 800 000 | 80 572 292 | 19 600 000 | 19 414 000 | 18 200 000 | 18 896 000 | 18 784 000 | 18 962 000 | 311 700 000 |
+<!-- tableau id=p090-t126 pages=90 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 812 900 000 | 812 669 256 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 122 500 000 | 122 450 133 | 20 800 000 | 20 691 000 | 21 500 000 | 20 778 000 | 22 371 000 | 21 779 000 | 604 629 726 |
+| Fonctionnement | AE | 91 500 000 | 62 769 558 | 10 800 000 | 10 938 000 | 18 600 000 | 10 963 000 | 11 251 000 | 12 630 000 | 387 200 000 |
+| + | CP | 91 500 000 | 62 769 558 | 10 800 000 | 10 938 000 | 18 600 000 | 10 963 000 | 11 251 000 | 12 630 000 | 387 200 000 |
+| Financement | AE | 111 800 000 | 80 572 292 | 19 600 000 | 19 414 000 | 18 200 000 | 18 896 000 | 18 784 000 | 18 962 000 | 311 700 000 |
+| + | CP | 111 800 000 | 80 572 292 | 19 600 000 | 19 414 000 | 18 200 000 | 18 896 000 | 18 784 000 | 18 962 000 | 311 700 000 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
@@ -3318,15 +3318,15 @@ Le projet, qui a permis d’achever l’implantation de l’université sur la Z
 
 Les redevances sont financées par crédits budgétaires depuis la livraison du premier bâtiment, intervenue en novembre 2011, du second bâtiment en mai 2012 et des deux derniers en septembre 2012. En 2020, la participation du MESRI au financement des redevances a représenté un montant de 3,81 M€ en CP pour la part investissement et un montant de 6,89 M€ en AE et CP pour la part fonctionnement (2,2 M€) et frais financiers (4,69 M€).
 
-<!-- tableau id=p090-t501 pages=90 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 165 100 000 | 165 079 592 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 34 400 000 | 34 404 319 | 4 800 000 | 4 804 000 | 3 900 000 | 3 806 000 | 4 233 000 | 4 246 000 | 113 586 273 |
-| Fonctionnement | 15 600 000 | 15 590 738 | 2 000 000 | 1 970 000 | 4 100 000 | 2 200 000 | 2 452 000 | 2 454 000 | 49 431 000 |
-| + | 15 600 000 | 15 590 738 | 2 000 000 | 1 970 000 | 4 100 000 | 2 200 000 | 2 452 000 | 2 464 000 | 49 431 000 |
-| Financement | 31 500 000 | 31 500 000 | 4 700 000 | 4 700 000 | 4 100 000 | 4 694 000 | 4 690 000 | 4 690 000 | 94 289 000 |
-| + | 31 500 000 | 31 500 000 | 4 700 000 | 4 700 000 | 4 100 000 | 4 694 000 | 4 690 000 | 4 690 000 | 94 289 000 |
+<!-- tableau id=p090-t501 pages=90 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 165 100 000 | 165 079 592 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 34 400 000 | 34 404 319 | 4 800 000 | 4 804 000 | 3 900 000 | 3 806 000 | 4 233 000 | 4 246 000 | 113 586 273 |
+| Fonctionnement | AE | 15 600 000 | 15 590 738 | 2 000 000 | 1 970 000 | 4 100 000 | 2 200 000 | 2 452 000 | 2 454 000 | 49 431 000 |
+| + | CP | 15 600 000 | 15 590 738 | 2 000 000 | 1 970 000 | 4 100 000 | 2 200 000 | 2 452 000 | 2 464 000 | 49 431 000 |
+| Financement | AE | 31 500 000 | 31 500 000 | 4 700 000 | 4 700 000 | 4 100 000 | 4 694 000 | 4 690 000 | 4 690 000 | 94 289 000 |
+| + | CP | 31 500 000 | 31 500 000 | 4 700 000 | 4 700 000 | 4 100 000 | 4 694 000 | 4 690 000 | 4 690 000 | 94 289 000 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-SORBONNE (PARIS IV)
@@ -3342,15 +3342,15 @@ Le projet de reconstruction du site Sorbonne-Clignancourt situé rue Francis de 
 
 Les redevances sont financées par le biais de crédits budgétaires depuis la livraison de la 1 ère tranche de travaux intervenue en juillet 2011 et de la 2ème tranche au printemps 2013. En 2020, la participation du MESRI au financement des redevances a représenté un montant de 1,17 M€ en CP pour la part investissement et un montant de 4,38 M€ en AE et CP pour la part fonctionnement (2,536 M€) et frais financiers (1,846 M€).
 
-<!-- tableau id=p091-t229 pages=91 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 61 300 000 | 61 313 154 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 16 000 000 | 16 012 248 | 1 200 000 | 1 165 000 | 1 000 000 | 1 165 000 | 1 129 000 | 1 150 000 | 40 691 906 |
-| Fonctionnement | 17 800 000 | 17 871 613 | 2 500 000 | 2 510 000 | 2 400 000 | 2 536 000 | 2 559 000 | 2 560 000 | 38 748 000 |
-| + | 17 800 000 | 17 871 613 | 2 500 000 | 2 510 000 | 2 400 000 | 2 536 000 | 2 559 000 | 2 560 000 | 38 748 000 |
-| Financement | 11 700 000 | 11 700 000 | 1 800 000 | 1 800 000 | 2 400 000 | 1 846 000 | 1 846 000 | 1 850 000 | 28 002 000 |
-| + | 11 700 000 | 11 700 000 | 1 800 000 | 1 800 000 | 2 400 000 | 1 846 000 | 1 846 000 | 1 850 000 | 28 002 000 |
+<!-- tableau id=p091-t229 pages=91 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 61 300 000 | 61 313 154 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 16 000 000 | 16 012 248 | 1 200 000 | 1 165 000 | 1 000 000 | 1 165 000 | 1 129 000 | 1 150 000 | 40 691 906 |
+| Fonctionnement | AE | 17 800 000 | 17 871 613 | 2 500 000 | 2 510 000 | 2 400 000 | 2 536 000 | 2 559 000 | 2 560 000 | 38 748 000 |
+| + | CP | 17 800 000 | 17 871 613 | 2 500 000 | 2 510 000 | 2 400 000 | 2 536 000 | 2 559 000 | 2 560 000 | 38 748 000 |
+| Financement | AE | 11 700 000 | 11 700 000 | 1 800 000 | 1 800 000 | 2 400 000 | 1 846 000 | 1 846 000 | 1 850 000 | 28 002 000 |
+| + | CP | 11 700 000 | 11 700 000 | 1 800 000 | 1 800 000 | 2 400 000 | 1 846 000 | 1 846 000 | 1 850 000 | 28 002 000 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE TOULOUSE-LE-MIRAIL (TOULOUSE II)
@@ -3366,15 +3366,15 @@ Le paiement de redevances a débuté en 2015 avec la mise à disposition de la p
 <!-- p. 92 -->
 <!-- entete-page: 92 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-<!-- tableau id=p092-t126 pages=92 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 208 000 000 | 208 766 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 22 600 000 | 22 557 789 | 5 600 000 | 5 632 000 | 6 000 000 | 5 807 000 | 6 167 000 | 5 580 000 | 163 022 211 |
-| Fonctionnement | 7 500 000 | 7 541 979 | 800 000 | 812 000 | 3 600 000 | 1 217 000 | 873 000 | 1 645 000 | 37 000 000 |
-| + | 7 500 000 | 7 541 979 | 800 000 | 812 000 | 3 600 000 | 1 217 000 | 873 000 | 1 645 000 | 37 000 000 |
-| Financement | 21 300 000 | 21 300 000 | 6 200 000 | 6 200 000 | 3 600 000 | 5 967 000 | 5 633 000 | 5 798 000 | 62 000 000 |
-| + | 21 300 000 | 21 300 000 | 6 200 000 | 6 200 000 | 3 600 000 | 5 967 000 | 5 633 000 | 5 798 000 | 62 000 000 |
+<!-- tableau id=p092-t126 pages=92 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 208 000 000 | 208 766 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 22 600 000 | 22 557 789 | 5 600 000 | 5 632 000 | 6 000 000 | 5 807 000 | 6 167 000 | 5 580 000 | 163 022 211 |
+| Fonctionnement | AE | 7 500 000 | 7 541 979 | 800 000 | 812 000 | 3 600 000 | 1 217 000 | 873 000 | 1 645 000 | 37 000 000 |
+| + | CP | 7 500 000 | 7 541 979 | 800 000 | 812 000 | 3 600 000 | 1 217 000 | 873 000 | 1 645 000 | 37 000 000 |
+| Financement | AE | 21 300 000 | 21 300 000 | 6 200 000 | 6 200 000 | 3 600 000 | 5 967 000 | 5 633 000 | 5 798 000 | 62 000 000 |
+| + | CP | 21 300 000 | 21 300 000 | 6 200 000 | 6 200 000 | 3 600 000 | 5 967 000 | 5 633 000 | 5 798 000 | 62 000 000 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE VERSAILLES-SAINT-QUENTIN
@@ -3387,15 +3387,15 @@ Compte-tenu des financements des collectivités (6 M€ de la communauté d’a
 
 La livraison du bâtiment est intervenue fin juin 2012 impliquant le paiement des redevances à partir de cette date. En 2020, la participation du MESRI au financement des redevances a représenté un montant de 1,09  M€ en CP pour la part investissement et un montant de 1,910 M€ en AE et CP pour la part fonctionnement (1,375 M€) et frais financiers (0,535 M€).
 
-<!-- tableau id=p092-t528 pages=92 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 28 900 000 | 28 907 070 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 7 200 000 | 7 180 004 | 1 110 000 | 1 117 000 | 1 100 000 | 1 089 000 | 851 000 | 1 012 000 | 17 658 066 |
-| Fonctionnement | 6 700 000 | 8 132 000 | 1 300 000 | 1 269 000 | 1 500 000 | 1 375 000 | 1 696 000 | 1 422 000 | 35 000 000 |
-| + | 6 700 000 | 8 132 000 | 1 300 000 | 1 269 000 | 1 500 000 | 1 375 000 | 1 696 000 | 1 422 000 | 35 000 000 |
-| Financement | 5 000 000 | 3 753 800 | 600 000 | 586 000 | 500 000 | 535 000 | 504 000 | 454 000 | 3 950 000 |
-| + | 5 000 000 | 3 753 800 | 600 000 | 586 000 | 500 000 | 535 000 | 504 000 | 454 000 | 3 950 000 |
+<!-- tableau id=p092-t528 pages=92 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 28 900 000 | 28 907 070 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 7 200 000 | 7 180 004 | 1 110 000 | 1 117 000 | 1 100 000 | 1 089 000 | 851 000 | 1 012 000 | 17 658 066 |
+| Fonctionnement | AE | 6 700 000 | 8 132 000 | 1 300 000 | 1 269 000 | 1 500 000 | 1 375 000 | 1 696 000 | 1 422 000 | 35 000 000 |
+| + | CP | 6 700 000 | 8 132 000 | 1 300 000 | 1 269 000 | 1 500 000 | 1 375 000 | 1 696 000 | 1 422 000 | 35 000 000 |
+| Financement | AE | 5 000 000 | 3 753 800 | 600 000 | 586 000 | 500 000 | 535 000 | 504 000 | 454 000 | 3 950 000 |
+| + | CP | 5 000 000 | 3 753 800 | 600 000 | 586 000 | 500 000 | 535 000 | 504 000 | 454 000 | 3 950 000 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / UNIVERSITÉ EUROPÉENNE DE BRETAGNE (UEB C@MPUS)
@@ -3414,15 +3414,15 @@ Le premier versement de redevances est intervenu en 2015 à la mise à dispositi
 <!-- p. 94 -->
 <!-- entete-page: 94 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-<!-- tableau id=p094-t126 pages=94 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 41 100 000 | 41 060 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 2 500 000 | 2 508 772 | 1 000 000 | 947 000 | 1 000 000 | 977 000 | 1 012 000 | 1 050 000 | 34 565 228 |
-| Fonctionnement | 3 900 000 | 3 919 460 | 500 000 | 455 000 | 1 000 000 | 605 000 | 585 000 | 600 000 | 13 000 000 |
-| + | 3 900 000 | 3 919 460 | 500 000 | 455 000 | 1 000 000 | 605 000 | 585 000 | 600 000 | 13 000 000 |
-| Financement | 3 500 000 | 3 500 000 | 1 100 000 | 1 100 000 | 1 000 000 | 1 025 000 | 956 000 | 919 000 | 11 600 000 |
-| + | 3 500 000 | 3 500 000 | 1 100 000 | 1 100 000 | 1 000 000 | 1 025 000 | 956 000 | 919 000 | 11 600 000 |
+<!-- tableau id=p094-t126 pages=94 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 41 100 000 | 41 060 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 2 500 000 | 2 508 772 | 1 000 000 | 947 000 | 1 000 000 | 977 000 | 1 012 000 | 1 050 000 | 34 565 228 |
+| Fonctionnement | AE | 3 900 000 | 3 919 460 | 500 000 | 455 000 | 1 000 000 | 605 000 | 585 000 | 600 000 | 13 000 000 |
+| + | CP | 3 900 000 | 3 919 460 | 500 000 | 455 000 | 1 000 000 | 605 000 | 585 000 | 600 000 | 13 000 000 |
+| Financement | AE | 3 500 000 | 3 500 000 | 1 100 000 | 1 100 000 | 1 000 000 | 1 025 000 | 956 000 | 919 000 | 11 600 000 |
+| + | CP | 3 500 000 | 3 500 000 | 1 100 000 | 1 100 000 | 1 000 000 | 1 025 000 | 956 000 | 919 000 | 11 600 000 |
 <!-- /tableau -->
 
 <!-- p. 95 -->

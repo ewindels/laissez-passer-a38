@@ -254,17 +254,17 @@ Dans le cadre de l’ambition opérationnelle 2030 fixée par la LPM 2019-2025, 
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p012-t149 pages=12 unite="(en millions d'euros)" -->
+<!-- tableau id=p012-t149 pages=12 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Indépendance et compétitivité | 0 | 384 |
-| + | 139 | 127 |
-| 146 Équipement des forces | 0 | 384 |
-| + | 139 | 127 |
-| Total | 0 | 384 |
-| + | 139 | 127 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Indépendance et compétitivité | AE | 0 | 384 |
+| + | CP | 139 | 127 |
+| 146 Équipement des forces | AE | 0 | 384 |
+| + | CP | 139 | 127 |
+| Total | AE | 0 | 384 |
+| + | CP | 139 | 127 |
 <!-- /tableau -->
 
 Le plan de relance de l’État (PRE) a permis au ministère des armées d’accroître sa performance environnementale, via 677 chantiers de rénovation énergétique engagés sur l’exercice, et le renforcement de l’innovation ministérielle dans les domaines du numérique et du cyber. Concernant le Plan de soutien à l’aéronautique (PSAé), le plan d’engagements du ministère a été respecté en 2021 (avec notamment la commande de 8 hélicoptères Caracal).
@@ -13153,16 +13153,16 @@ Autorisation d’engagement Crédits de paiement
 
 ##### MARCHÉ DE PARTENARIAT / PPP BALARD
 
-<!-- tableau id=p300-t469 pages=300 -->
+<!-- tableau id=p300-t469 pages=300 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / PPP BALARD
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0 0 | 1 083 060 00 0 340 000 000 | 15 177 857 49 145 790 | 5 459 231 29 351 061 | 13 236 171 28 335 571 | 14 595 441 29 807 318 | 26 994 298 30 411 976 | 23 950 000 27 119 715 | 0 697 368 900 |
-| Fonctionnement | 0 | 944 890 000 | 137 243 935 | 137 831 879 | 157 788 396 | 160 528 207 | 150 805 018 | 127 930 000 | 0 |
-| + | 0 | 770 850 000 | 141 500 869 | 160 664 415 | 160 664 415 | 160 340 804 | 158 937 096 | 167 590 000 | 122 960 408 |
-| Financement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement |  | 0 0 | 1 083 060 00 0 340 000 000 | 15 177 857 49 145 790 | 5 459 231 29 351 061 | 13 236 171 28 335 571 | 14 595 441 29 807 318 | 26 994 298 30 411 976 | 23 950 000 27 119 715 | 0 697 368 900 |
+| Fonctionnement | AE | 0 | 944 890 000 | 137 243 935 | 137 831 879 | 157 788 396 | 160 528 207 | 150 805 018 | 127 930 000 | 0 |
+| + | CP | 0 | 770 850 000 | 141 500 869 | 160 664 415 | 160 664 415 | 160 340 804 | 158 937 096 | 167 590 000 | 122 960 408 |
+| Financement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CONTRAT DE PARTENARIAT / PPP « BALARD »
@@ -14675,15 +14675,15 @@ ACTION 52 – Relations internationales
 
 #### 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
-<!-- tableau id=p334-t174 pages=334 -->
+<!-- tableau id=p334-t174 pages=334 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 7 063 715 859 |  | 7 063 715 859 | 7 063 715 859 |  | 7 063 715 859 |
-| + | 7 142 041 845 |  | 7 142 041 845 | 7 142 041 845 |  | 7 142 041 845 |
-| › 55.01 – Ressources humaines des forces terrestres | 7 063 715 859 |  | 7 063 715 859 | 7 063 715 859 |  | 7 063 715 859 |
-| + | 7 142 041 845 |  | 7 142 041 845 | 7 142 041 845 |  | 7 142 041 845 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI y.c. FdC et AdP | 7 063 715 859 |  | 7 063 715 859 | 7 063 715 859 |  | 7 063 715 859 |
+| + | Réalisation | 7 142 041 845 |  | 7 142 041 845 | 7 142 041 845 |  | 7 142 041 845 |
+| › 55.01 – Ressources humaines des forces terrestres | Prévision LFI y.c. FdC et AdP | 7 063 715 859 |  | 7 063 715 859 | 7 063 715 859 |  | 7 063 715 859 |
+| + | Réalisation | 7 142 041 845 |  | 7 142 041 845 | 7 142 041 845 |  | 7 142 041 845 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

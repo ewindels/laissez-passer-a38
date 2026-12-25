@@ -1244,16 +1244,15 @@ Les principales évolutions concernant le présent programme sont les suivantes 
 
 Un contrat de partenariat public-privé, signé le 21 décembre 2006 par l’État et le groupement Sport Partenariat (12 % Vinci Construction France, 88 % BEIL-Barclays European Infrasctrure Projects au 1er octobre 2011), est entré en vigueur le 9 janvier 2007 pour une durée de trente ans. Ce contrat porte sur le financement, la conception, la réhabilitation et l’exploitation technique de la partie Nord de l’INSEP ainsi que sur la maintenance/service, la gestion partielle des bâtiments et la gestion des espaces extérieurs de l’ensemble du site de l’INSEP. Le loyer correspondant est financé sur le programme « Sport ».
 
-<!-- tableau id=p041-t289 pages=41 unite="(en millions d’euros)" -->
-| Autorisations d’engagement | 2013 et avant | 2014 | 2015 et après | Total |
-| --- | --- | --- | --- | --- |
-| Crédits de paiement |  |  |  |  |
-| › Investissement | 84 | 0 | 15 | 99 |
-| + | 33 | 1 | 55 | 89 |
-| ›› Fonctionnement | 39 | 8 | 176 | 223 |
-| + | 39 | 8 | 176 | 223 |
-| ›› Financement | 12 | 3 | 41 | 56 |
-| + | 12 | 3 | 41 | 56 |
+<!-- tableau id=p041-t289 pages=41 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2013 et avant | 2014 | 2015 et après | Total |
+| --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 84 | 0 | 15 | 99 |
+| + | Crédits de paiement | 33 | 1 | 55 | 89 |
+| › Fonctionnement | Autorisations d’engagement | 39 | 8 | 176 | 223 |
+| + | Crédits de paiement | 39 | 8 | 176 | 223 |
+| › Financement | Autorisations d’engagement | 12 | 3 | 41 | 56 |
+| + | Crédits de paiement | 12 | 3 | 41 | 56 |
 <!-- /tableau -->
 
 La colonne « 2013 et avant » du tableau comprend les dépenses réalisées des années 2006 à 2013. Á noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit (cf. texte ci-après). Périmètre du projet et son état d’avancement

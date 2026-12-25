@@ -2788,17 +2788,17 @@ En 2013, les crédits de premier équipement pour la seconde tranche ont été v
 
 Les crédits nécessaires à la couverture des loyers d’investissement se sont élevés à 0,8 M€ en CP.
 
-<!-- tableau id=p073-t225 pages=73 unite="(en millions d’euros)" -->
+<!-- tableau id=p073-t225 pages=73 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 Les frais financiers et de fonctionnement, relatifs à la première phase de mise en service à la rentrée 2011, ont été financés à hauteur de 4,2 M€ en AE et CP en 2013.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2012 › Prévision | 2012 › Consommation | 2013 › Prévision | 2013 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 57 | 60,1 |  | 2,1 |  |  |
-| + | 1,5 | 6 | 2,3 | 0,6 | 3,7 | 2,9 |
-| Fonctionnement | 1,7 | 1,3 | 1,2 | 1,6 | 2,2 | 2,2 |
-| + | 1,7 | 1,3 | 1,2 | 1,6 | 2,2 | 2,2 |
-| Financement |  |  | 1,4 | 1,6 | 2,2 | 2 |
-| + |  |  | 1,4 | 1,6 | 2,2 | 2 |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2012 › Prévision | 2012 › Consommation | 2013 › Prévision | 2013 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 57 | 60,1 |  | 2,1 |  |  |
+| + | Crédits de paiement | 1,5 | 6 | 2,3 | 0,6 | 3,7 | 2,9 |
+| Fonctionnement | Autorisations d’engagement | 1,7 | 1,3 | 1,2 | 1,6 | 2,2 | 2,2 |
+| + | Crédits de paiement | 1,7 | 1,3 | 1,2 | 1,6 | 2,2 | 2,2 |
+| Financement | Autorisations d’engagement |  |  | 1,4 | 1,6 | 2,2 | 2 |
+| + | Crédits de paiement |  |  | 1,4 | 1,6 | 2,2 | 2 |
 <!-- /tableau -->
 
 #### CONTRAT DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
@@ -2837,17 +2837,17 @@ Le projet n’a pas connu d’aléas en cours de réalisation. La livraison du b
 
 En 2013, les crédits nécessaires à la couverture des loyers d’investissement se sont élevés à 1,2 M€ en CP.
 
-<!-- tableau id=p074-t300 pages=74 unite="(en millions d’euros)" -->
+<!-- tableau id=p074-t300 pages=74 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 Les frais financiers et de fonctionnement ont été financés à hauteur de 1,9 M€ en AE et CP en 2013.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2012 › Prévision | 2012 › Consommation | 2013 › Prévision | 2013 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 27 | 29 |  |  |  |  |
-| Investissement |  |  | 0,5 | 0,5 | 6,2 | 1,2 |
-| + |  |  | 0,5 | 0,5 | 1,1 | 1 |
-| Fonctionnement |  |  | 0,5 | 0,5 | 1,1 | 1 |
-| + |  |  | 0,9 | 0,5 | 1,6 | 0 ,9 |
-| Financement |  |  | 0,9 | 0,5 | 1,6 | 0,9 |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2012 › Prévision | 2012 › Consommation | 2013 › Prévision | 2013 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 27 | 29 |  |  |  |  |
+| Investissement | Autorisations d’engagement |  |  | 0,5 | 0,5 | 6,2 | 1,2 |
+| + | Crédits de paiement |  |  | 0,5 | 0,5 | 1,1 | 1 |
+| Fonctionnement | Autorisations d’engagement |  |  | 0,5 | 0,5 | 1,1 | 1 |
+| + | Crédits de paiement |  |  | 0,9 | 0,5 | 1,6 | 0 ,9 |
+| Financement |  |  |  | 0,9 | 0,5 | 1,6 | 0,9 |
 <!-- /tableau -->
 
 #### CONTRAT DE PARTENARIAT / MUSÉUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
@@ -12640,33 +12640,33 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p293-t341 pages=293 unite="(en milliers d’euros)" -->
+<!-- tableau id=p293-t341 pages=293 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Démantèlement - Assainissement | 210 033 | 226 920 |  | 84 747 | 521 700 |
-| + | 67 235 | 404 693 |  | 47 517 | 519 445 |
-| Energie | 364 266 | 393 554 |  | 146 980 | 904 800 |
-| + | 322 082 | 234 676 |  | 216 116 | 772 874 |
-| Enseignement (INSTN) | 12 762 | 13 788 |  | 5 150 | 31 700 |
-| + | 25 228 | 4 480 |  | 347 | 30 055 |
-| Lutte contre le terrorisme (programme NRBC) | 4 549 | 4 915 |  | 1 836 | 11 300 |
-| + | 5 258 | 5 182 |  | 820 | 11 260 |
-| Programmes défense exécutés par les unités civiles | 40 | 60 |  |  | 100 |
-| + | 12 455 | -15 298 |  | 1 881 | -962 |
-| Projet ITER |  | 43 480 |  | 56 520 | 100 000 |
-| + | 4 418 | 86 557 |  | 13 053 | 104 028 |
-| Soutien général : frais de structure | 151 858 | 164 068 |  | 61 274 | 377 200 |
-| + | 304 696 | 51 717 |  | 7 580 | 363 993 |
-| Soutien général : patrimoine | 59 342 | 64 113 |  | 23 945 | 147 400 |
-| + | 23 874 | 82 740 |  | 31 925 | 138 539 |
-| Technologies pour l’information et la santé | 197 673 | 213 567 |  | 79 760 | 491 000 |
-| + | 228 954 | 166 335 |  | 72 909 | 468 198 |
-| Très grands équipements d’accueil, TGIR, TGCC, | 67 877 | 73 335 |  | 27 388 | 168 600 |
-| Cratanem | 78 500 | 101 918 |  | 17 552 | 197 970 |
-| Total des crédits prévus | 1 068 400 | 1 197 800 |  | 487 600 | 2 753 800 |
-| Total des crédits consommés | 1 072 700 | 1 123 000 |  | 409 700 | 2 605 400 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Démantèlement - Assainissement | Prévision | 210 033 | 226 920 |  | 84 747 | 521 700 |
+| + | Consommation | 67 235 | 404 693 |  | 47 517 | 519 445 |
+| Energie | Prévision | 364 266 | 393 554 |  | 146 980 | 904 800 |
+| + | Consommation | 322 082 | 234 676 |  | 216 116 | 772 874 |
+| Enseignement (INSTN) | Prévision | 12 762 | 13 788 |  | 5 150 | 31 700 |
+| + | Consommation | 25 228 | 4 480 |  | 347 | 30 055 |
+| Lutte contre le terrorisme (programme NRBC) | Prévision | 4 549 | 4 915 |  | 1 836 | 11 300 |
+| + | Consommation | 5 258 | 5 182 |  | 820 | 11 260 |
+| Programmes défense exécutés par les unités civiles | Prévision | 40 | 60 |  |  | 100 |
+| + | Consommation | 12 455 | -15 298 |  | 1 881 | -962 |
+| Projet ITER | Prévision |  | 43 480 |  | 56 520 | 100 000 |
+| + | Consommation | 4 418 | 86 557 |  | 13 053 | 104 028 |
+| Soutien général : frais de structure | Prévision | 151 858 | 164 068 |  | 61 274 | 377 200 |
+| + | Consommation | 304 696 | 51 717 |  | 7 580 | 363 993 |
+| Soutien général : patrimoine | Prévision | 59 342 | 64 113 |  | 23 945 | 147 400 |
+| + | Consommation | 23 874 | 82 740 |  | 31 925 | 138 539 |
+| Technologies pour l’information et la santé | Prévision | 197 673 | 213 567 |  | 79 760 | 491 000 |
+| + | Consommation | 228 954 | 166 335 |  | 72 909 | 468 198 |
+| Très grands équipements d’accueil, TGIR, TGCC, |  | 67 877 | 73 335 |  | 27 388 | 168 600 |
+| Cratanem |  | 78 500 | 101 918 |  | 17 552 | 197 970 |
+| Total des crédits prévus |  | 1 068 400 | 1 197 800 |  | 487 600 | 2 753 800 |
+| Total des crédits consommés |  | 1 072 700 | 1 123 000 |  | 409 700 | 2 605 400 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

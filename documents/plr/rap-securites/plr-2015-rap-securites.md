@@ -2270,15 +2270,15 @@ Les grands fichiers de police dédiés à l’identification et à l’investiga
 
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant de 15,5 M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011. La convention cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
-<!-- tableau id=p059-t664 pages=59 unite="(en euros)" -->
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 5 000 000 | 8 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 134 707 |  | 49 348 |  | 110 950 | 115 578 | 120 228 | 7 469 189 |
-| Fonctionnement | 0 | 1 000 000 | 0 | 0 | 0 | 16 243 | 16 661 | 16 911 |  |
-| + | 0 | 198 682 |  | 79 473 |  | 16 243 | 16 661 | 16 911 | 671 950 |
-| Financement | 0 | 8 000 000 | 0 | 0 | 0 | 272 290 | 269 779 | 266 103 | 0 |
-| + | 1 000 000 | 823 410 |  | 271 093 |  | 272 290 | 269 779 | 266 103 | 6 097 325 |
+<!-- tableau id=p059-t664 pages=59 unite="(en euros)" lignes=AE|CP -->
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 5 000 000 | 8 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 134 707 |  | 49 348 |  | 110 950 | 115 578 | 120 228 | 7 469 189 |
+| Fonctionnement | AE | 0 | 1 000 000 | 0 | 0 | 0 | 16 243 | 16 661 | 16 911 |  |
+| + | CP | 0 | 198 682 |  | 79 473 |  | 16 243 | 16 661 | 16 911 | 671 950 |
+| Financement | AE | 0 | 8 000 000 | 0 | 0 | 0 | 272 290 | 269 779 | 266 103 | 0 |
+| + | CP | 1 000 000 | 823 410 |  | 271 093 |  | 272 290 | 269 779 | 266 103 | 6 097 325 |
 <!-- /tableau -->
 
 <!-- p. 60 -->
@@ -2288,30 +2288,30 @@ L’opération de Sélestat concerne la construction d’un hôtel de police pou
 
 L’opération de Saint Louis correspond à la construction d’un hôtel de police pour 65 agents. Cet immeuble de 1 700 m² de surface hors œuvre nette, pour un montant total de 11 M€, a été livré le 1er mars 2011. La convention cadre a été signée en 2007 et la LOA est conclue jusqu’en 2041.
 
-<!-- tableau id=p060-t198 pages=60 unite="(en euros)" -->
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 5 050 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 161 910 |  | 65 810 |  | 70 766 | 74 998 | 79 482 | 4 597 034 |
-| Fonctionnement | 0 | 1 821 840 | 0 | 0 | 0 | 62 939 | 63 569 | 64 205 | 0 |
-| + | 0 | 160 000 |  | 65 477 |  | 62 939 | 63 569 | 64 205 | 1 405 650 |
-| Financement |  | 5 000 000 | 0 | 0 | 0 | 242 627 |  |  | 0 |
-| + |  | 697 035 |  | 247 581 |  | 242 627 | 237 195 | 233 910 | 3 341 652 |
+<!-- tableau id=p060-t198 pages=60 unite="(en euros)" lignes=AE|CP -->
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE |  | 5 050 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 161 910 |  | 65 810 |  | 70 766 | 74 998 | 79 482 | 4 597 034 |
+| Fonctionnement | AE | 0 | 1 821 840 | 0 | 0 | 0 | 62 939 | 63 569 | 64 205 | 0 |
+| + | CP | 0 | 160 000 |  | 65 477 |  | 62 939 | 63 569 | 64 205 | 1 405 650 |
+| Financement | AE |  | 5 000 000 | 0 | 0 | 0 | 242 627 |  |  | 0 |
+| + | CP |  | 697 035 |  | 247 581 |  | 242 627 | 237 195 | 233 910 | 3 341 652 |
 <!-- /tableau -->
 
 ### AOT-LOA / MEAUX
 
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique, pour 257 agents, et d’un cantonnement de CRS de 155 chambres. Les bâtiments, d’un coût global de 61,7 M€ TTC, de plus de 8 810 m² de surface hors œuvre nette (SHON), ont été livrés en septembre 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p060-t422 pages=60 unite="(en euros)" -->
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 33 905 134 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + |  | 6 000 000 |  | 1 572 372 |  | 1 651 760 | 1 713 434 | 1 792 709 | 21 174 859 |
-| Fonctionnement |  | 4 000 000 |  | 694 287 |  | 688 499 | 758 683 | 784 858 | 7 043 674 |
-| + |  | 4 000 000 |  | 694 287 |  | 688 499 | 758 683 | 784 858 | 7 043 674 |
-| Financement |  | 6 972 040 |  | 1 097 225 |  | 1 027 478 | 966 678 | 897 402 | 4 159 177 |
-| + |  | 6 972 040 |  | 1 097 225 |  | 1 027 478 | 966 678 | 897 402 | 4 159 177 |
+<!-- tableau id=p060-t422 pages=60 unite="(en euros)" lignes=AE|CP -->
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE |  | 33 905 134 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP |  | 6 000 000 |  | 1 572 372 |  | 1 651 760 | 1 713 434 | 1 792 709 | 21 174 859 |
+| Fonctionnement | AE |  | 4 000 000 |  | 694 287 |  | 688 499 | 758 683 | 784 858 | 7 043 674 |
+| + | CP |  | 4 000 000 |  | 694 287 |  | 688 499 | 758 683 | 784 858 | 7 043 674 |
+| Financement | AE |  | 6 972 040 |  | 1 097 225 |  | 1 027 478 | 966 678 | 897 402 | 4 159 177 |
+| + | CP |  | 6 972 040 |  | 1 097 225 |  | 1 027 478 | 966 678 | 897 402 | 4 159 177 |
 <!-- /tableau -->
 
 ### AOT-LOA / MONTEREAU, CHATEAU-THIERRY, VOIRON ET MEYZIEU
@@ -2327,45 +2327,45 @@ L’opération de Meyzieu concerne la construction d’un commissariat de police
 <!-- p. 61 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 61 -->
 
-<!-- tableau id=p061-t123 pages=61 unite="(en euros)" -->
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 42 353 335 | 0 | 0 | 0 |  | 0 | 0 | 26 205 |
-| + |  | 7 747 317 |  | 1 801 346 |  | 1 855 719 | 1 957 482 | 2 085 676 | 26 905 795 |
-| Fonctionnement |  | 2 822 637 |  | 578 766 |  | 585 984 | 608 369 | 625 017 | 5 189 227 |
-| + |  | 2 822 637 |  | 578 766 |  | 585 984 | 608 369 | 625 017 | 5 189 227 |
-| Financement |  | 5 096 431 |  | 1 028 822 |  | 1 149 914 | 1 098 371 | 1 017 567 | 6 438 897 |
-| + |  | 5 096 431 |  | 1 028 822 |  | 1 149 914 | 1 098 371 | 1 017 567 | 6 438 897 |
+<!-- tableau id=p061-t123 pages=61 unite="(en euros)" lignes=AE|CP -->
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE |  | 42 353 335 | 0 | 0 | 0 |  | 0 | 0 | 26 205 |
+| + | CP |  | 7 747 317 |  | 1 801 346 |  | 1 855 719 | 1 957 482 | 2 085 676 | 26 905 795 |
+| Fonctionnement | AE |  | 2 822 637 |  | 578 766 |  | 585 984 | 608 369 | 625 017 | 5 189 227 |
+| + | CP |  | 2 822 637 |  | 578 766 |  | 585 984 | 608 369 | 625 017 | 5 189 227 |
+| Financement | AE |  | 5 096 431 |  | 1 028 822 |  | 1 149 914 | 1 098 371 | 1 017 567 | 6 438 897 |
+| + | CP |  | 5 096 431 |  | 1 028 822 |  | 1 149 914 | 1 098 371 | 1 017 567 | 6 438 897 |
 <!-- /tableau -->
 
 ### AOT-LOA / SAINT-CYR AU MONT-D'OR
 
 L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² de SHON, comprend 50 chambres pour la partie résidence, 2 salles de 30 places (modulables) et un amphithéâtre de 50 places pour la partie formation. Le coût global est de 14,5 M€ TTC La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p061-t359 pages=61 unite="(en euros)" -->
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 8 532 500 | 0 |  | 0 |  | 0 | 0 | 0 |
-| + |  | 1 961 048 |  | 413 407 |  | 429 155 | 336 320 | 349 790 | 5 042 780 |
-| Fonctionnement | 0 | 579 837 |  | 114 881 |  | 120 000 | 116 197 | 116 889 | 1 322 196 |
-| + | 0 | 579 837 |  | 114 881 |  | 120 000 | 116 197 | 116 889 | 1 322 196 |
-| Financement |  | 1 701 412 |  | 264 390 |  | 370 000 | 231 354 | 213 508 | 809 336 |
-| + |  | 1 701 412 |  | 264 390 |  | 370 000 | 231 354 | 213 508 | 809 336 |
+<!-- tableau id=p061-t359 pages=61 unite="(en euros)" lignes=AE|CP -->
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE |  | 8 532 500 | 0 |  | 0 |  | 0 | 0 | 0 |
+| + | CP |  | 1 961 048 |  | 413 407 |  | 429 155 | 336 320 | 349 790 | 5 042 780 |
+| Fonctionnement | AE | 0 | 579 837 |  | 114 881 |  | 120 000 | 116 197 | 116 889 | 1 322 196 |
+| + | CP | 0 | 579 837 |  | 114 881 |  | 120 000 | 116 197 | 116 889 | 1 322 196 |
+| Financement | AE |  | 1 701 412 |  | 264 390 |  | 370 000 | 231 354 | 213 508 | 809 336 |
+| + | CP |  | 1 701 412 |  | 264 390 |  | 370 000 | 231 354 | 213 508 | 809 336 |
 <!-- /tableau -->
 
 ### AOT-LOA / MULHOUSE
 
 L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8.383 m 2 de surface hors œuvre nette (SHON) a été effectuée le 3 octobre 2011. La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
-<!-- tableau id=p061-t582 pages=61 unite="(en euros)" -->
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 24 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 800 000 |  | 145 500 |  | 364 951 | 382 449 | 392 428 | 21 914 672 |
-| Fonctionnement |  | 9 483 297 | 0 | 0 | 0 | 173 647 | 180 856 | 183 569 | 1 978 631 |
-| + |  | 360 000 |  | 351 100 |  | 173 647 | 180 856 | 183 569 | 10 750 828 |
-| Financement |  | 40 500 000 | 0 |  | 0 |  | 0 | 0 | 0 |
-| + |  | 2 506 170 |  | 1 095 485 |  | 1 307 495 | 1 297 157 | 1 289 941 | 33 003 752 |
+<!-- tableau id=p061-t582 pages=61 unite="(en euros)" lignes=AE|CP -->
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE |  | 24 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 800 000 |  | 145 500 |  | 364 951 | 382 449 | 392 428 | 21 914 672 |
+| Fonctionnement | AE |  | 9 483 297 | 0 | 0 | 0 | 173 647 | 180 856 | 183 569 | 1 978 631 |
+| + | CP |  | 360 000 |  | 351 100 |  | 173 647 | 180 856 | 183 569 | 10 750 828 |
+| Financement | AE |  | 40 500 000 | 0 |  | 0 |  | 0 | 0 | 0 |
+| + | CP |  | 2 506 170 |  | 1 095 485 |  | 1 307 495 | 1 297 157 | 1 289 941 | 33 003 752 |
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -2772,17 +2772,17 @@ La direction générale de la police nationale, qui assure la tutelle de l’ENS
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p074-t488 pages=74 -->
+<!-- tableau id=p074-t488 pages=74 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ENSPolice - Ecole nationale supérieure de la police |  | 283 281 | 2 2 | 0 0 |  |  |  |  |  |  |  |  |
-| + | 2 |  |  |  | 0 | 272 | 1 | 0 | 0 | 243 | 5 | 3 |
-| INPS - Institut national de police scientifique |  | 0 0 | 0 0 | 0 0 |  |  |  |  |  |  |  |  |
-|  | 733 |  |  |  | 731 | 0 | 0 | 0 | 744 |  |  |  |
-| Total ETP Total ETPT |  | 283 281 | 2 2 | 0 0 |  |  |  |  |  |  |  |  |
-| + | 735 |  |  |  | 731 | 272 | 1 | 0 | 744 | 243 | 5 | 3 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSPolice - Ecole nationale supérieure de la police | ETP |  | 283 281 | 2 2 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 2 |  |  |  | 0 | 272 | 1 | 0 | 0 | 243 | 5 | 3 |
+| INPS - Institut national de police scientifique | ETP |  | 0 0 | 0 0 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 733 |  |  |  | 731 | 0 | 0 | 0 | 744 |  |  |  |
+| Total ETP Total ETPT | ETP |  | 283 281 | 2 2 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 735 |  |  |  | 731 | 272 | 1 | 0 | 744 | 243 | 5 | 3 |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
@@ -4807,17 +4807,17 @@ Mise à disposition du bien immobilier : 19 janvier 2010.
 
 Partenaire : CENTOR 36 SNC
 
-<!-- tableau id=p120-t599 pages=120 unite="(en euros)" -->
+<!-- tableau id=p120-t599 pages=120 unite="(en euros)" lignes=AE|CP -->
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 36 980 759 | 34 650 414 | 619 416 | 0 | 628 314 | 0 | 0 | 0 | 0 |
-| + | 2 424 181 | 93 837 | 741 423 | 122 007 | 804 039 | 175 725 | 228 936 | 294 589 | 33 735 320 |
-| Fonctionnement | 0 | 2 330 344 | 0 | 619 416 | 0 | 622 112 | 631 049 | 640 115 | 16 705 192 |
-| + | 0 | 2 330 344 | 0 | 619 416 | 0 | 622 112 | 631 049 | 640 115 | 16 705 192 |
-| Financement | 6 061 726 | 6 061 726 | 1 548 871 | 1 548 871 | 1 543 103 | 1 543 103 | 1 539 222 | 1 524 315 | 22 739 741 |
-| + | 6 061 726 | 6 061 726 | 1 548 871 | 1 548 871 | 1 543 103 | 1 543 103 | 1 539 222 | 1 524 315 | 22 739 741 |
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 36 980 759 | 34 650 414 | 619 416 | 0 | 628 314 | 0 | 0 | 0 | 0 |
+| + | CP | 2 424 181 | 93 837 | 741 423 | 122 007 | 804 039 | 175 725 | 228 936 | 294 589 | 33 735 320 |
+| Fonctionnement | AE | 0 | 2 330 344 | 0 | 619 416 | 0 | 622 112 | 631 049 | 640 115 | 16 705 192 |
+| + | CP | 0 | 2 330 344 | 0 | 619 416 | 0 | 622 112 | 631 049 | 640 115 | 16 705 192 |
+| Financement | AE | 6 061 726 | 6 061 726 | 1 548 871 | 1 548 871 | 1 543 103 | 1 543 103 | 1 539 222 | 1 524 315 | 22 739 741 |
+| + | CP | 6 061 726 | 6 061 726 | 1 548 871 | 1 548 871 | 1 543 103 | 1 543 103 | 1 539 222 | 1 524 315 | 22 739 741 |
 <!-- /tableau -->
 
 En application de la norme 18 du recueil des normes comptables de l’État et de la norme AFNOR FDX 60000, les loyers GER (gros entretien renouvellement - investissement) des AOT ne sont plus immobilisables, et doivent désormais être comptabilisés en titre 3 et non en titre 5.  Cette nouvelle disposition explique les écarts constatés entre le PAP 2015 et le RAP 2015.
@@ -4839,17 +4839,17 @@ Mise à disposition du bien immobilier : 8 janvier 2010.
 
 Partenaire : DEXIA
 
-<!-- tableau id=p121-t281 pages=121 unite="(en euros)" -->
+<!-- tableau id=p121-t281 pages=121 unite="(en euros)" lignes=AE|CP -->
 Modification du contrat  le contrat n’a pas été modifié depuis sa signature.
 
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 36 564 499 | 31 587 139 | 0 | 632 285 | 0 | 659 589 | 0 | 0 | 0 |
-| + | 3 076 167 | 2 278 021 | 842 612 | 632 285 | 873 224 | 659 589 | 688 071 | 717 784 | 26 611 389 |
-| Fonctionnement | 73 986 | 5 143 856 | 19 404 | 19 404 | 19 592 | 19 609 | 19 800 | 19 993 | 2 838 128 |
-| + | 73 986 | 872 132 | 19 404 | 229 731 | 19 592 | 230 723 | 234 234 | 237 800 | 6 256 170 |
-| Financement | 5 193 717 | 5 193 717 | 1 235 649 | 1 235 649 | 1 208 346 | 1 208 346 | 1 179 863 | 1 150 151 | 14 483 174 |
-| + | 5 193 717 | 5 193 717 | 1 235 649 | 1 235 649 | 1 208 346 | 1 208 346 | 1 179 863 | 1 150 151 | 14 483 174 |
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 36 564 499 | 31 587 139 | 0 | 632 285 | 0 | 659 589 | 0 | 0 | 0 |
+| + | CP | 3 076 167 | 2 278 021 | 842 612 | 632 285 | 873 224 | 659 589 | 688 071 | 717 784 | 26 611 389 |
+| Fonctionnement | AE | 73 986 | 5 143 856 | 19 404 | 19 404 | 19 592 | 19 609 | 19 800 | 19 993 | 2 838 128 |
+| + | CP | 73 986 | 872 132 | 19 404 | 229 731 | 19 592 | 230 723 | 234 234 | 237 800 | 6 256 170 |
+| Financement | AE | 5 193 717 | 5 193 717 | 1 235 649 | 1 235 649 | 1 208 346 | 1 208 346 | 1 179 863 | 1 150 151 | 14 483 174 |
+| + | CP | 5 193 717 | 5 193 717 | 1 235 649 | 1 235 649 | 1 208 346 | 1 208 346 | 1 179 863 | 1 150 151 | 14 483 174 |
 <!-- /tableau -->
 
 En application de la norme 18 du recueil des normes comptables de l’État et de la norme AFNOR FDX 60000, les loyers GER (gros entretien renouvellement - investissement) des AOT ne sont plus immobilisables, et doivent désormais être comptabilisés en titre 3 et non en titre 5.  Cette nouvelle disposition explique les écarts constatés entre le PAP 2015 et le RAP 2015.
@@ -4868,17 +4868,17 @@ Mise à disposition du bien immobilier : 6 mai 2011.
 
 Partenaire : SAS Claude Decaen
 
-<!-- tableau id=p121-t675 pages=121 unite="(en euros)" -->
+<!-- tableau id=p121-t675 pages=121 unite="(en euros)" lignes=AE|CP -->
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature
 
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 68 387 601 | 56 687 093 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 3 613 777 | 2 774 992 | 1 533 548 | 1 185 849 | 1 589 036 | 1 231 732 | 1 279 398 | 1 328 918 | 50 886 204 |
-| Fonctionnement | 1 444 371 | 11 171 275 | 585 891 | 580 549 | 599 421 | 583 470 | 591 737 | 605 335 | 23 365 223 |
-| + | 1 444 371 | 2 283 156 | 585 891 | 923 350 | 599 421 | 925 304 | 937 474 | 960 622 | 30 867 683 |
-| Financement | 5 675 950 | 5 675 950 | 2 195 791 | 2 195 791 | 2 150 130 | 2 150 130 | 2 102 464 | 2 052 945 | 28 023 918 |
-| + | 5 675 950 | 5 675 950 | 2 195 791 | 2 195 791 | 2 150 130 | 2 150 130 | 2 102 464 | 2 052 945 | 28 023 918 |
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 68 387 601 | 56 687 093 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 3 613 777 | 2 774 992 | 1 533 548 | 1 185 849 | 1 589 036 | 1 231 732 | 1 279 398 | 1 328 918 | 50 886 204 |
+| Fonctionnement | AE | 1 444 371 | 11 171 275 | 585 891 | 580 549 | 599 421 | 583 470 | 591 737 | 605 335 | 23 365 223 |
+| + | CP | 1 444 371 | 2 283 156 | 585 891 | 923 350 | 599 421 | 925 304 | 937 474 | 960 622 | 30 867 683 |
+| Financement | AE | 5 675 950 | 5 675 950 | 2 195 791 | 2 195 791 | 2 150 130 | 2 150 130 | 2 102 464 | 2 052 945 | 28 023 918 |
+| + | CP | 5 675 950 | 5 675 950 | 2 195 791 | 2 195 791 | 2 150 130 | 2 150 130 | 2 102 464 | 2 052 945 | 28 023 918 |
 <!-- /tableau -->
 
 <!-- p. 122 -->
@@ -4900,17 +4900,17 @@ Mise à disposition du bien immobilier : 27 juillet 2012.
 
 Partenaire : Sathonay Camp Services SAS
 
-<!-- tableau id=p122-t420 pages=122 unite="(en euros)" -->
+<!-- tableau id=p122-t420 pages=122 unite="(en euros)" lignes=AE|CP -->
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature
 
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 185 205 627 | 176 276 149 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 5 765 073 | 3 905 785 | 4 790 122 | 3 275 399 | 4 954 097 | 3 404 428 | 3 519 720 | 3 677 840 | 158 492 977 |
-| Fonctionnement | 1 331 013 | 9 911 679 | 1 080 184 | 8 184 970 | 1 102 515 | 16 399 128 | 1 064 459 | 1 085 748 | 63 546 177 |
-| + | 1 331 013 | 3 188 768 | 1 080 184 | 2 575 735 | 1 102 515 | 2 563 504 | 2 583 357 | 2 638 400 | 86 642 397 |
-| Financement | 8 998 158 | 8 998 158 | 7 047 755 | 7 047 755 | 6 918 726 | 6 918 726 | 6 803 434 | 6 645 314 | 97 005 081 |
-| + | 8 998 158 | 8 998 158 | 7 047 755 | 7 047 755 | 6 918 726 | 6 918 726 | 6 803 434 | 6 645 314 | 97 005 081 |
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 185 205 627 | 176 276 149 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 5 765 073 | 3 905 785 | 4 790 122 | 3 275 399 | 4 954 097 | 3 404 428 | 3 519 720 | 3 677 840 | 158 492 977 |
+| Fonctionnement | AE | 1 331 013 | 9 911 679 | 1 080 184 | 8 184 970 | 1 102 515 | 16 399 128 | 1 064 459 | 1 085 748 | 63 546 177 |
+| + | CP | 1 331 013 | 3 188 768 | 1 080 184 | 2 575 735 | 1 102 515 | 2 563 504 | 2 583 357 | 2 638 400 | 86 642 397 |
+| Financement | AE | 8 998 158 | 8 998 158 | 7 047 755 | 7 047 755 | 6 918 726 | 6 918 726 | 6 803 434 | 6 645 314 | 97 005 081 |
+| + | CP | 8 998 158 | 8 998 158 | 7 047 755 | 7 047 755 | 6 918 726 | 6 918 726 | 6 803 434 | 6 645 314 | 97 005 081 |
 <!-- /tableau -->
 
 En application de la norme 18 du recueil des normes comptables de l’État et de la norme AFNOR FDX 60000, les loyers GER (gros entretien renouvellement - investissement) des AOT ne sont plus immobilisables, et doivent désormais être comptabilisés en titre 3 et non en titre 5.  Cette nouvelle disposition explique les écarts constatés entre le PAP 2015 et le RAP 2015.
@@ -4932,17 +4932,17 @@ Mise à disposition du bien immobilier : 31 mars 2012
 
 Partenaire : SAS AUREA
 
-<!-- tableau id=p123-t163 pages=123 unite="(en euros)" -->
+<!-- tableau id=p123-t163 pages=123 unite="(en euros)" lignes=AE|CP -->
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 21 265 517 | 20 359 449 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 870 473 | 552 261 | 521 360 | 337 121 | 541 365 | 353 759 | 321 217 | 389 537 | 18 355 553 |
-| Fonctionnement | 515 763 | 1 179 777 | 298 944 | 298 944 | 303 261 | 322 081 | 491 325 | 501 278 | 15 463 930 |
-| + | 515 763 | 833 976 | 298 944 | 483 183 | 303 261 | 484 453 | 491 325 | 500 468 | 15 463 930 |
-| Financement | 1 821 422 | 1 821 422 | 1 019 269 | 1 019 269 | 1 002 632 | 1 002 632 | 985 173 | 966 853 | 14 536 910 |
-| + | 1 821 422 | 1 821 422 | 1 019 269 | 1 019 269 | 1 002 632 | 1 002 632 | 985 173 | 966 853 | 14 536 910 |
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 21 265 517 | 20 359 449 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 870 473 | 552 261 | 521 360 | 337 121 | 541 365 | 353 759 | 321 217 | 389 537 | 18 355 553 |
+| Fonctionnement | AE | 515 763 | 1 179 777 | 298 944 | 298 944 | 303 261 | 322 081 | 491 325 | 501 278 | 15 463 930 |
+| + | CP | 515 763 | 833 976 | 298 944 | 483 183 | 303 261 | 484 453 | 491 325 | 500 468 | 15 463 930 |
+| Financement | AE | 1 821 422 | 1 821 422 | 1 019 269 | 1 019 269 | 1 002 632 | 1 002 632 | 985 173 | 966 853 | 14 536 910 |
+| + | CP | 1 821 422 | 1 821 422 | 1 019 269 | 1 019 269 | 1 002 632 | 1 002 632 | 985 173 | 966 853 | 14 536 910 |
 <!-- /tableau -->
 
 En application de la norme 18 du recueil des normes comptables de l’État et de la norme AFNOR FDX 60000, les loyers GER (gros entretien renouvellement - investissement) des AOT ne sont plus immobilisables, et doivent désormais être comptabilisés en titre 3 et non en titre 5.  Cette nouvelle disposition explique les écarts constatés entre le PAP 2015 et le RAP 2015.
@@ -4961,17 +4961,17 @@ Mise à disposition du bien immobilier : 2015
 
 Partenaire : SA HLM ERILIA
 
-<!-- tableau id=p123-t569 pages=123 unite="(en euros)" -->
+<!-- tableau id=p123-t569 pages=123 unite="(en euros)" lignes=AE|CP -->
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature
 
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 48 290 000 | 44 783 982 | 0 | 0 | 96 544 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 291 243 | 244 459 | 893 916 | 980 828 | 42 664 778 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 141 424 | 241 988 | 897 930 | 1 003 633 | 43 328 257 |
-| + | 0 | 0 | 0 | 0 | 141 424 | 241 988 | 897 930 | 1 003 633 | 43 328 257 |
-| Financement | 0 | 0 | 0 | 0 | 540 035 | 438 421 | 1 541 984 | 1 750 693 | 33 134 937 |
-| + | 0 | 0 | 0 | 0 | 540 035 | 438 421 | 1 541 984 | 1 750 693 | 33 134 937 |
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 48 290 000 | 44 783 982 | 0 | 0 | 96 544 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 291 243 | 244 459 | 893 916 | 980 828 | 42 664 778 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 141 424 | 241 988 | 897 930 | 1 003 633 | 43 328 257 |
+| + | CP | 0 | 0 | 0 | 0 | 141 424 | 241 988 | 897 930 | 1 003 633 | 43 328 257 |
+| Financement | AE | 0 | 0 | 0 | 0 | 540 035 | 438 421 | 1 541 984 | 1 750 693 | 33 134 937 |
+| + | CP | 0 | 0 | 0 | 0 | 540 035 | 438 421 | 1 541 984 | 1 750 693 | 33 134 937 |
 <!-- /tableau -->
 
 En application de la norme 18 du recueil des normes comptables de l’État et de la norme AFNOR FDX 60000, les loyers GER (gros entretien renouvellement - investissement) des AOT ne sont plus immobilisables, et doivent désormais être comptabilisés en titre 3 et non en titre 5.  Cette nouvelle disposition explique les écarts constatés entre le PAP 2015 et le RAP 2015.

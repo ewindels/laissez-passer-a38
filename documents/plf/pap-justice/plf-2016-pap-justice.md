@@ -2139,17 +2139,17 @@ L’action sociale de la mission Justice est entièrement financée par le progr
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
-<!-- tableau id=p057-t324 pages=57 unite="(en millions d’euros)" -->
+<!-- tableau id=p057-t324 pages=57 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 889,5 |  |  |  |  |  | 889,5 |
-| + |  |  |  | 6,3 | 16,7 | 702,6 | 725,5 |
-| Fonctionnement |  |  |  | 8 | 24,3 | 927,1 | 959,4 |
-| + |  |  |  | 8 | 24,3 | 927,1 | 959,4 |
-| Financement |  |  |  | 12,7 | 34 | 596,1 | 642,8 |
-| + |  |  |  | 12,7 | 34 | 596,1 | 642,8 |
+|  |  | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 889,5 |  |  |  |  |  | 889,5 |
+| + | Crédits de paiement |  |  |  | 6,3 | 16,7 | 702,6 | 725,5 |
+| Fonctionnement | Autorisations d’engagement |  |  |  | 8 | 24,3 | 927,1 | 959,4 |
+| + | Crédits de paiement |  |  |  | 8 | 24,3 | 927,1 | 959,4 |
+| Financement | Autorisations d’engagement |  |  |  | 12,7 | 34 | 596,1 | 642,8 |
+| + | Crédits de paiement |  |  |  | 12,7 | 34 | 596,1 | 642,8 |
 <!-- /tableau -->
 
 La construction du futur palais de justice de Paris répond, d’une part, à l’éclatement actuel des services du tribunal de grande instance de Paris, dispersé sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Le bâtiment du futur palais de justice de Paris accueillera le tribunal de grande instance de Paris, le service du procureur financier à compétence nationale, le tribunal de police, les tribunaux d’instance parisiens et les services de l’officier du ministère public.
@@ -2160,17 +2160,17 @@ S'agissant des coûts de fonctionnement et financement, l’échéancier de règ
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-<!-- tableau id=p057-t638 pages=57 unite="(en millions d’euros)" -->
+<!-- tableau id=p057-t638 pages=57 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 40,1 |  |  |  |  |  | 40,1 |
-| + |  | 0,2 | 0,6 | 0,6 | 0,7 | 33,9 | 36 |
-| Fonctionnement |  | 0,6 | 1,4 | 1,4 | 1,4 | 47,9 | 52,7 |
-| + |  | 0,6 | 1,4 | 1,4 | 1,4 | 47,9 | 52,7 |
-| Financement |  | 0,8 | 2 | 2 | 1,9 | 27,7 | 34,4 |
-| + |  | 0,8 | 2 | 2 | 1,9 | 27,7 | 34,4 |
+|  |  | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 40,1 |  |  |  |  |  | 40,1 |
+| + | Crédits de paiement |  | 0,2 | 0,6 | 0,6 | 0,7 | 33,9 | 36 |
+| Fonctionnement | Autorisations d’engagement |  | 0,6 | 1,4 | 1,4 | 1,4 | 47,9 | 52,7 |
+| + | Crédits de paiement |  | 0,6 | 1,4 | 1,4 | 1,4 | 47,9 | 52,7 |
+| Financement | Autorisations d’engagement |  | 0,8 | 2 | 2 | 1,9 | 27,7 | 34,4 |
+| + | Crédits de paiement |  | 0,8 | 2 | 2 | 1,9 | 27,7 | 34,4 |
 <!-- /tableau -->
 
 Construit sur le site de la Presqu'île, le nouveau palais de justice de Caen regroupe le tribunal de grande instance et le tribunal d’instance. Le scénario d'une construction neuve s'était révélé moins coûteux que celui d'une réhabilitation du palais Fontette, bâtiment du 18è siècle qui abritait jusqu'alors le tribunal d'instance. C’est donc l’option qui a été retenue.

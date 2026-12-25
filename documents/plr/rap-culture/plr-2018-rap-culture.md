@@ -1175,15 +1175,15 @@ La construction du centre de conservation et de ressources (CCR) du Musée des c
 
 Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse suite à la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l’issue de celui-ci en 2037.
 
-<!-- tableau id=p047-t451 pages=47 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 700 000 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
-| + | 4 800 000 | 4 900 000 | 1 200 000 | 1 100 000 | 1 200 000 | 1 200 000 | 1 200 000 | 1 200 000 | 20 300 000 |
-| Fonctionnement | 4 230 000 | 4 330 000 | 1 330 000 | 1 230 000 | 1 330 000 | 1 460 000 | 1 330 000 | 1 330 000 | 26 070 000 |
-| + | 4 230 000 | 4 330 000 | 1 330 000 | 1 230 000 | 1 330 000 | 1 460 000 | 1 330 000 | 1 330 000 | 26 070 000 |
-| Financement | 3 500 000 | 3 490 000 | 870 000 | 870 000 | 870 000 | 880 000 | 870 000 | 870 000 | 14 900 000 |
-| + | 3 500 000 | 3 490 000 | 870 000 | 870 000 | 870 000 | 880 000 | 870 000 | 870 000 | 14 900 000 |
+<!-- tableau id=p047-t451 pages=47 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 34 700 000 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
+| + | CP | 4 800 000 | 4 900 000 | 1 200 000 | 1 100 000 | 1 200 000 | 1 200 000 | 1 200 000 | 1 200 000 | 20 300 000 |
+| Fonctionnement | AE | 4 230 000 | 4 330 000 | 1 330 000 | 1 230 000 | 1 330 000 | 1 460 000 | 1 330 000 | 1 330 000 | 26 070 000 |
+| + | CP | 4 230 000 | 4 330 000 | 1 330 000 | 1 230 000 | 1 330 000 | 1 460 000 | 1 330 000 | 1 330 000 | 26 070 000 |
+| Financement | AE | 3 500 000 | 3 490 000 | 870 000 | 870 000 | 870 000 | 880 000 | 870 000 | 870 000 | 14 900 000 |
+| + | CP | 3 500 000 | 3 490 000 | 870 000 | 870 000 | 870 000 | 880 000 | 870 000 | 870 000 | 14 900 000 |
 <!-- /tableau -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)

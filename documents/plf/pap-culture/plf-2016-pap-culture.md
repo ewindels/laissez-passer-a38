@@ -1087,15 +1087,15 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
 
 La construction du centre de conservation et de ressources (CCR) du Musée des civilisations de l’Europe et de la Méditerranée (MuCEM), dédié au stockage et à l'étude des collections, a fait l'objet d'un partenariat public-privé (PPP) avec la société civile immobilière 2C Marseille (ICADE) conclu le 9 décembre 2009, pour une durée de 25 ans à compter de la prise de possession du bâtiment. Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse suite à la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l'issue de celui-ci en 2037.
 
-<!-- tableau id=p042-t628 pages=42 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34,7 | 0 | 0 | 0 | 0 | 0 | 34,7 |
-| + | 2,4 | 1,2 | 1,2 | 1,2 | 1,2 | 22,7 | 29,9 |
-| Fonctionnement | 2 | 1 | 1,2 | 1,2 | 1,2 | 29 | 35,6 |
-| + | 2 | 1 | 1,2 | 1,2 | 1,2 | 29 | 35,6 |
-| Financement | 1,9 | 0,7 | 0,9 | 0,9 | 0,9 | 16,7 | 21,9 |
-| + | 1,9 | 0,7 | 0,9 | 0,9 | 0,9 | 16,7 | 21,9 |
+<!-- tableau id=p042-t628 pages=42 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 34,7 | 0 | 0 | 0 | 0 | 0 | 34,7 |
+| + | Crédits de paiement | 2,4 | 1,2 | 1,2 | 1,2 | 1,2 | 22,7 | 29,9 |
+| Fonctionnement | Autorisations d’engagement | 2 | 1 | 1,2 | 1,2 | 1,2 | 29 | 35,6 |
+| + | Crédits de paiement | 2 | 1 | 1,2 | 1,2 | 1,2 | 29 | 35,6 |
+| Financement | Autorisations d’engagement | 1,9 | 0,7 | 0,9 | 0,9 | 0,9 | 16,7 | 21,9 |
+| + | Crédits de paiement | 1,9 | 0,7 | 0,9 | 0,9 | 0,9 | 16,7 | 21,9 |
 <!-- /tableau -->
 
 Les coûts du PPP se répartissent comme suit :
@@ -2535,52 +2535,49 @@ Le montant 2016 des subventions pour charges de service public inscrit intègre 
 
 ### DE FILE
 
-<!-- tableau id=p076-t512 pages=76-77 -->
+<!-- tableau id=p076-t512 pages=76-77 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CAPA - Cité de l'architecture et du patrimoine |  | 133 133 | 6 6 | 3 3 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 134 | 4 | 4 |  | 134 | 4 | 4 |
-| CMN - Centre des monuments nationaux |  | 941 941 | 15 15 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 908 | 30 | 30 |  | 935 | 30 | 30 |
-| CNAC-GP - Centre national d'art et de culture - Georges |  | 1 014 | 15 | 12 |  |  |  |  |  |  |  |  |
-| + |  | 1 014 | 15 | 12 |  | 1 033 | 18 | 13 |  | 1 026 | 18 | 13 |
-| Pompidou |  |  |  |  |  |  |  |  |  |  |  |  |
-| › EPMQB - Etablissement public du musée du quai Branly |  | 252 252 |  |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 253 |  |  |  | 249 |  |  |
-| ›› EPV - Etablissement public du musée et du domaine national de |  | 306 | 67 | 16 |  |  |  |  |  |  |  |  |
-| + |  | 306 | 67 | 16 |  | 305 | 64 | 18 |  | 304 | 64 |  |
-| Versailles |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Etablissement public du château de Fontainebleau |  | 4 4 | 1 1 | 1 1 |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 4 | 6 | 6 |  | 4 | 6 | 6 |
-| ›› Etablissement public du domaine de Chambord |  | 111 111 | 16 16 | 16 16 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 117 | 4 |  |  | 116 | 30 | 30 |
-| ›› INRAP - Institut national de recherches archéologiques |  | 1 960 | 1 |  |  |  |  |  |  |  |  |  |
-| + |  | 1 960 | 1 |  |  | 2 089 | 4 | 4 |  | 2 080 |  |  |
-| ›› préventives |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› Musée des arts décoratifs |  | 259 259 | 30 30 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 271 | 42 | 1 |  | 270 | 42 |  |
-| ›› MuCEM - Musée des civilisations de l’Europe et de la Méditerranée |  | 61 61 | 24 24 | 23 23 |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 63 | 19 | 19 |  | 63 | 19 | 19 |
-| ›› Musée d'Orsay et musée de l'Orangerie |  | 208 208 | 21 21 | 17 17 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 204 | 24 | 20 |  | 208 | 24 | 20 |
-| ›› Musée du Louvre |  | 1 939 1 939 | 110 110 | 53 53 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 1 996 | 121 | 58 |  | 2 006 | 121 | 58 |
-| ›› Musée Guimet |  | 56 56 | 0 0 |  |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 55 | 4 | 4 |  | 54 | 4 |  |
-| ›› Musée Henner |  | 2 2 |  |  |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 2 |  |  |  | 3 |  |  |
-| ›› Musée Moreau |  | 4 4 |  |  |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 3 |  |  |  | 1 |  |  |
-| ›› Musée Picasso |  | 31 31 | 3 3 | 3 3 |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 38 | 8 | 8 |  | 39 | 8 | 8 |
-| ›› Rmn- Grand Palais - Réunion des musées nationaux et du |  | 941 | 155 | 52 |  |  |  |  |  |  |  |  |
-| + |  | 941 | 155 | 52 |  | 977 | 125 | 58 |  | 972 | 125 |  |
-| Grand Palais des Champs |  |  |  |  |  |  |  |  |  |  |  |  |
-| Elysées |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total ETP |  | 8 222 | 464 | 196 |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 8 222 | 464 | 196 |  | 8 452 | 473 | 243 |  | 8 464 | 495 | 188 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CAPA - Cité de l'architecture et du patrimoine | ETP |  | 133 133 | 6 6 | 3 3 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 134 | 4 | 4 |  | 134 | 4 | 4 |
+| CMN - Centre des monuments nationaux | ETP |  | 941 941 | 15 15 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 908 | 30 | 30 |  | 935 | 30 | 30 |
+| CNAC-GP - Centre national d'art et de culture - Georges | ETP |  | 1 014 | 15 | 12 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 1 014 | 15 | 12 |  | 1 033 | 18 | 13 |  | 1 026 | 18 | 13 |
+| Pompidou |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › EPMQB - Etablissement public du musée du quai Branly | ETP |  | 252 252 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 253 |  |  |  | 249 |  |  |
+| ›› EPV - Etablissement public du musée et du domaine national de | ETP |  | 306 | 67 | 16 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 306 | 67 | 16 |  | 305 | 64 | 18 |  | 304 | 64 |  |
+| Versailles |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Etablissement public du château de Fontainebleau | ETP |  | 4 4 | 1 1 | 1 1 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 4 | 6 | 6 |  | 4 | 6 | 6 |
+| ›› Etablissement public du domaine de Chambord | ETP |  | 111 111 | 16 16 | 16 16 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 117 | 4 |  |  | 116 | 30 | 30 |
+| ›› INRAP - Institut national de recherches archéologiques préventives | ETP |  | 1 960 | 1 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 1 960 | 1 |  |  | 2 089 | 4 | 4 |  | 2 080 |  |  |
+| ›› Musée des arts décoratifs | ETP |  | 259 259 | 30 30 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 271 | 42 | 1 |  | 270 | 42 |  |
+| ›› MuCEM - Musée des civilisations de l’Europe et de la Méditerranée | ETP |  | 61 61 | 24 24 | 23 23 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 63 | 19 | 19 |  | 63 | 19 | 19 |
+| ›› Musée d'Orsay et musée de l'Orangerie | ETP |  | 208 208 | 21 21 | 17 17 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 204 | 24 | 20 |  | 208 | 24 | 20 |
+| ›› Musée du Louvre | ETP |  | 1 939 1 939 | 110 110 | 53 53 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 1 996 | 121 | 58 |  | 2 006 | 121 | 58 |
+| ›› Musée Guimet | ETP |  | 56 56 | 0 0 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 55 | 4 | 4 |  | 54 | 4 |  |
+| ›› Musée Henner | ETP |  | 2 2 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 2 |  |  |  | 3 |  |  |
+| ›› Musée Moreau | ETP |  | 4 4 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 3 |  |  |  | 1 |  |  |
+| ›› Musée Picasso | ETP |  | 31 31 | 3 3 | 3 3 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 38 | 8 | 8 |  | 39 | 8 | 8 |
+| ›› Rmn- Grand Palais - Réunion des musées nationaux et du Grand Palais des Champs Elysées | ETP |  | 941 | 155 | 52 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 941 | 155 | 52 |  | 977 | 125 | 58 |  | 972 | 125 |  |
+| Total ETP |  |  | 8 222 | 464 | 196 |  |  |  |  |  |  |  |  |
+| Total ETPT |  |  | 8 222 | 464 | 196 |  | 8 452 | 473 | 243 |  | 8 464 | 495 | 188 |
 <!-- /tableau -->
 
 <!-- p. 77 -->
@@ -5971,45 +5968,44 @@ La caisse nationale de retraite de l’Opéra national de Paris ainsi que la cai
 
 ### DE FILE
 
-<!-- tableau id=p168-t500 pages=168-169 -->
+<!-- tableau id=p168-t500 pages=168-169 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Centre national de la danse |  | 97 97 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 105 | 1 | 1 |  | 105 | 2 |  |
-| Etablissement public de la Cité de la musique – Philharmonie de |  | 268 | 6 | 6 |  |  |  |  |  |  |  |  |
-| + |  | 268 | 6 | 6 |  | 352 | 6 | 6 |  | 339 | 6 |  |
-| Paris |  |  |  |  |  |  |  |  |  |  |  |  |
-| › CNAP - Centre national des arts plastiques |  | 23 23 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 23 | 2 | 2 |  | 24 | 2 |  |
-| ›› CNV - Centre national de la chanson, des variétés et du jazz |  | 26 26 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 26 |  |  |  | 28 |  |  |
-| ›› Comédie Française |  | 408 408 |  |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 413 |  |  |  | 411 |  |  |
-| ›› Ensemble intercontemporain |  | 46 46 |  |  |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 50 |  |  |  | 50 |  |  |
-| ›› EPPGHV - Etablissement public du parc et de la grande halle de |  | 211 | 4 | 4 |  |  |  |  |  |  |  |  |
-| + |  | 211 | 4 | 4 |  | 209 | 6 | 6 |  | 208 | 6 |  |
-| ›› la Villette |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› Etablissement public Cité de la céramique - Sèvres et Limoges |  | 30 30 | 16 16 | 3 3 |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 31 | 15 | 13 |  | 33 | 15 |  |
-| ›› Opéra comique |  | 85 85 | 3 3 | 1 1 |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 87 | 7 | 7 |  | 87 | 7 |  |
-| ›› Opéra national de Paris |  | 1 731 1 731 |  |  |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 1 721 |  |  |  | 1 711 |  |  |
-| ›› Orchestre de Paris |  | 148 148 |  |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 148 |  |  |  | 148 |  |  |
-| ›› Théâtre national de Chaillot |  | 130 130 | 3 3 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 140 |  |  |  | 139 |  |  |
-| ›› Théâtre national de la Colline |  | 88 88 | 7 7 | 7 7 |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 95 |  |  |  | 95 |  |  |
-| ›› Théâtre national de l'Odéon |  | 129 129 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 129 |  |  |  | 131 | 2 |  |
-| ›› TNS - Théâtre national de Strasbourg |  | 98 98 |  |  |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 98 |  |  |  | 98 |  |  |
-| Total ETP |  | 3 518 | 47 | 29 |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 3 518 | 47 | 29 |  | 3 627 | 37 | 35 |  | 3 607 | 40 |  |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Centre national de la danse | ETP |  | 97 97 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 105 | 1 | 1 |  | 105 | 2 |  |
+| Etablissement public de la Cité de la musique – Philharmonie de | ETP |  | 268 | 6 | 6 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 268 | 6 | 6 |  | 352 | 6 | 6 |  | 339 | 6 |  |
+| Paris |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › CNAP - Centre national des arts plastiques | ETP |  | 23 23 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 23 | 2 | 2 |  | 24 | 2 |  |
+| ›› CNV - Centre national de la chanson, des variétés et du jazz | ETP |  | 26 26 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 26 |  |  |  | 28 |  |  |
+| ›› Comédie Française | ETP |  | 408 408 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 413 |  |  |  | 411 |  |  |
+| ›› Ensemble intercontemporain | ETP |  | 46 46 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 50 |  |  |  | 50 |  |  |
+| ›› EPPGHV - Etablissement public du parc et de la grande halle de la Villette | ETP |  | 211 | 4 | 4 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 211 | 4 | 4 |  | 209 | 6 | 6 |  | 208 | 6 |  |
+| ›› Etablissement public Cité de la céramique - Sèvres et Limoges | ETP |  | 30 30 | 16 16 | 3 3 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 31 | 15 | 13 |  | 33 | 15 |  |
+| ›› Opéra comique | ETP |  | 85 85 | 3 3 | 1 1 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 87 | 7 | 7 |  | 87 | 7 |  |
+| ›› Opéra national de Paris | ETP |  | 1 731 1 731 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 1 721 |  |  |  | 1 711 |  |  |
+| ›› Orchestre de Paris | ETP |  | 148 148 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 148 |  |  |  | 148 |  |  |
+| ›› Théâtre national de Chaillot | ETP |  | 130 130 | 3 3 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 140 |  |  |  | 139 |  |  |
+| ›› Théâtre national de la Colline | ETP |  | 88 88 | 7 7 | 7 7 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 95 |  |  |  | 95 |  |  |
+| ›› Théâtre national de l'Odéon | ETP |  | 129 129 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 129 |  |  |  | 131 | 2 |  |
+| ›› TNS - Théâtre national de Strasbourg | ETP |  | 98 98 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 98 |  |  |  | 98 |  |  |
+| Total ETP |  |  | 3 518 | 47 | 29 |  |  |  |  |  |  |  |  |
+| Total ETPT |  |  | 3 518 | 47 | 29 |  | 3 627 | 37 | 35 |  | 3 607 | 40 |  |
 <!-- /tableau -->
 
 <!-- p. 169 -->
@@ -9338,50 +9334,43 @@ L’écart entre les montants présentés dans cette partie et les montants de l
 
 ### DE FILE
 
-<!-- tableau id=p257-t475 pages=257-258 -->
+<!-- tableau id=p257-t475 pages=257-258 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AFR - Académie de France à Rome |  | 45 45 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 48 |  |  |  | 48 |  |  |
-| Centre national des arts du cirque |  | 34 34 | 8 8 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 37 |  |  |  | 37 |  |  |
-| CNSAD - Conservatoire national supérieur d'art dramatique |  | 39 39 | 1 1 | 1 1 |  |  |  |  |  |  |  |  |
-|  | 18 |  |  |  | 19 | 42 |  |  | 19 | 42 | 1 | 1 |
-| CNSMD Lyon - Conservatoire national supérieur de musique et |  | 207 | 1 | 1 |  |  |  |  |  |  |  |  |
-| + |  | 207 | 1 | 1 |  | 207 |  |  |  | 207 | 1 | 1 |
-| de danse de Lyon |  |  |  |  |  |  |  |  |  |  |  |  |
-| CNSMD Paris - Conservatoire national supérieur de musique et |  | 347 |  |  |  |  |  |  |  |  |  |  |
-| + | 92 | 347 |  |  | 97 | 354 |  |  | 98 | 353 |  |  |
-| de danse de Paris |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ecole du Louvre |  | 39 39 | 3 3 |  |  |  |  |  |  |  |  |  |
-|  | 45 |  |  |  | 45 | 39 |  |  | 51 | 35 | 3 | 3 |
-| Ecoles d'architecture - Ecoles nationales supérieures |  | 938 | 64 | 41 |  |  |  |  |  |  |  |  |
-| + | 1 622 | 938 | 64 | 41 | 1 624 | 1 030 | 46 | 46 | 1 654 | 1 001 | 46 | 46 |
-| d'architecture |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ecoles d'art en Région |  | 112 112 | 9 9 | 9 9 |  |  |  |  |  |  |  |  |
-| + | 252 |  |  |  | 253 | 112 | 9 | 9 | 261 | 104 | 9 | 9 |
-| ENSAD - Ecole nationale supérieure des arts décoratifs |  | 167 167 | 1 1 |  |  |  |  |  |  |  |  |  |
-| + | 59 |  |  |  | 61 | 174 |  |  | 61 | 173 | 1 | 1 |
-| ENSBA - Ecole nationale supérieure des beaux-arts |  | 106 106 |  |  |  |  |  |  |  |  |  |  |
-| + | 91 |  |  |  | 100 | 113 |  |  | 100 | 112 |  |  |
-| ENSCI - Ecole nationale supérieure de création |  | 60 | 5 |  |  |  |  |  |  |  |  |  |
-| + |  | 60 | 5 |  |  | 60 |  |  |  | 60 |  |  |
-| industrielle |  |  |  |  |  |  |  |  |  |  |  |  |
-| ENSMIS - Ecole nationale supérieure des métiers de |  | 59 | 1 |  |  |  |  |  |  |  |  |  |
-| + |  | 59 | 1 |  |  | 61 | 1 |  |  | 61 | 1 |  |
-| l'image et du son |  |  |  |  |  |  |  |  |  |  |  |  |
-| EPPD - Etablissement public du palais de la porte Dorée (Cité |  | 69 |  |  |  |  |  |  |  |  |  |  |
-| + | 25 | 69 |  |  | 15 | 75 |  |  | 24 | 75 |  |  |
-| nationale de l'histoire de l'immigration et aquarium) |  |  |  |  |  |  |  |  |  |  |  |  |
-| INP - Institut national du patrimoine |  | 50 50 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
-|  | 13 |  |  |  | 13 | 54 | 2 | 2 | 18 | 49 | 2 | 2 |
-| OPPIC - Opérateur du patrimoine et des projets immobiliers de la |  | 108 | 3 | 2 |  |  |  |  |  |  |  |  |
-| + |  | 108 | 3 | 2 |  | 112 | 8 | 7 |  | 111 | 8 | 7 |
-| Culture |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total ETP |  | 2 380 | 98 | 56 |  |  |  |  |  |  |  |  |
-| Total ETPT | 2 217 | 2 380 | 98 | 56 | 2 227 | 2 518 | 66 | 64 | 2 286 | 2 468 | 72 | 70 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AFR - Académie de France à Rome | ETP |  | 45 45 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 48 |  |  |  | 48 |  |  |
+| Centre national des arts du cirque | ETP |  | 34 34 | 8 8 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 37 |  |  |  | 37 |  |  |
+| CNSAD - Conservatoire national supérieur d'art dramatique | ETP |  | 39 39 | 1 1 | 1 1 |  |  |  |  |  |  |  |  |
+| + | ETPT | 18 |  |  |  | 19 | 42 |  |  | 19 | 42 | 1 | 1 |
+| CNSMD Lyon - Conservatoire national supérieur de musique et de danse de Lyon | ETP |  | 207 | 1 | 1 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 207 | 1 | 1 |  | 207 |  |  |  | 207 | 1 | 1 |
+| CNSMD Paris - Conservatoire national supérieur de musique et de danse de Paris | ETP |  | 347 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 92 | 347 |  |  | 97 | 354 |  |  | 98 | 353 |  |  |
+| Ecole du Louvre | ETP |  | 39 39 | 3 3 |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 45 |  |  |  | 45 | 39 |  |  | 51 | 35 | 3 | 3 |
+| Ecoles d'architecture - Ecoles nationales supérieures d'architecture | ETP |  | 938 | 64 | 41 |  |  |  |  |  |  |  |  |
+| + | ETPT | 1 622 | 938 | 64 | 41 | 1 624 | 1 030 | 46 | 46 | 1 654 | 1 001 | 46 | 46 |
+| Ecoles d'art en Région | ETP |  | 112 112 | 9 9 | 9 9 |  |  |  |  |  |  |  |  |
+| + | ETPT | 252 |  |  |  | 253 | 112 | 9 | 9 | 261 | 104 | 9 | 9 |
+| ENSAD - Ecole nationale supérieure des arts décoratifs | ETP |  | 167 167 | 1 1 |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 59 |  |  |  | 61 | 174 |  |  | 61 | 173 | 1 | 1 |
+| ENSBA - Ecole nationale supérieure des beaux-arts | ETP |  | 106 106 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 91 |  |  |  | 100 | 113 |  |  | 100 | 112 |  |  |
+| ENSCI - Ecole nationale supérieure de création industrielle | ETP |  | 60 | 5 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 60 | 5 |  |  | 60 |  |  |  | 60 |  |  |
+| ENSMIS - Ecole nationale supérieure des métiers de l'image et du son | ETP |  | 59 | 1 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 59 | 1 |  |  | 61 | 1 |  |  | 61 | 1 |  |
+| EPPD - Etablissement public du palais de la porte Dorée (Cité nationale de l'histoire de l'immigration et aquarium) | ETP |  | 69 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 25 | 69 |  |  | 15 | 75 |  |  | 24 | 75 |  |  |
+| INP - Institut national du patrimoine | ETP |  | 50 50 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
+| + | ETPT | 13 |  |  |  | 13 | 54 | 2 | 2 | 18 | 49 | 2 | 2 |
+| OPPIC - Opérateur du patrimoine et des projets immobiliers de la Culture | ETP |  | 108 | 3 | 2 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 108 | 3 | 2 |  | 112 | 8 | 7 |  | 111 | 8 | 7 |
+| Total ETP |  |  | 2 380 | 98 | 56 |  |  |  |  |  |  |  |  |
+| Total ETPT |  | 2 217 | 2 380 | 98 | 56 | 2 227 | 2 518 | 66 | 64 | 2 286 | 2 468 | 72 | 70 |
 <!-- /tableau -->
 
 <!-- p. 258 -->

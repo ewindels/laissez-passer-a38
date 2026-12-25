@@ -3534,17 +3534,15 @@ Concernant le programme 216, les crédits relevant du titre 3 sont consacrés à
 
 ### AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-<!-- tableau id=p100-t567 pages=100 unite="(en millions d’euros)" -->
+<!-- tableau id=p100-t567 pages=100 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-| Autorisations d’engagement | 2013 et avant | 2014 | 2015 et après | Total |  |
-| --- | --- | --- | --- | --- | --- |
-| Crédits de paiement |  |  |  |  |  |
-| › Investissement | 189 | 0 | 21 |  | 210 |
-| + | 26 | 5 | 179 |  | 210 |
-| ›› Fonctionnement | 98 | 13 | 111 |  | 222 |
-| + | 98 | 13 | 111 |  | 222 |
-| Financement |  |  |  |  |  |
+|  |  | 2013 et avant | 2014 | 2015 et après | Total |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 189 | 0 | 21 |  | 210 |
+| + | Crédits de paiement | 26 | 5 | 179 |  | 210 |
+| › Fonctionnement Financement | Autorisations d’engagement | 98 | 13 | 111 |  | 222 |
+| + | Crédits de paiement | 98 | 13 | 111 |  | 222 |
 <!-- /tableau -->
 
 En application du schéma pluriannuel de stratégie immobilière du ministère, la direction centrale du renseignement intérieur est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de LOA engagée en 2006. Les crédits consacrés au financement de l’opération sont compris dans les crédits de fonctionnement.
@@ -3554,17 +3552,17 @@ En application du schéma pluriannuel de stratégie immobilière du ministère, 
 
 ### AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-<!-- tableau id=p101-t135 pages=101 unite="(en millions d’euros)" -->
+<!-- tableau id=p101-t135 pages=101 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |
-| --- | --- | --- | --- | --- |
-| Investissement | 161 | 0 | 0 | 161 |
-| + | 5 | 3 | 153 | 161 |
-| Fonctionnement | 8 | 3 | 114 | 125 |
-| + | 8 | 3 | 114 | 125 |
-| Financement | 15 | 7 | 116 | 138 |
-| + | 15 | 7 | 116 | 138 |
+|  |  | 2013 et avant | 2014 | 2015 et après | Total |
+| --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 161 | 0 | 0 | 161 |
+| + | Crédits de paiement | 5 | 3 | 153 | 161 |
+| Fonctionnement | Autorisations d’engagement | 8 | 3 | 114 | 125 |
+| + | Crédits de paiement | 8 | 3 | 114 | 125 |
+| Financement | Autorisations d’engagement | 15 | 7 | 116 | 138 |
+| + | Crédits de paiement | 15 | 7 | 116 | 138 |
 <!-- /tableau -->
 
 Le ministère de la défense a signé, en 2008, une AOT-LOA pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA, portée par le programme 152 « Gendarmerie nationale », a été transférée en 2012 sur le programme 216 dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale. L’engagement pluriannuel a été effectué en 2011 pour un montant de 160,55 M€ sur le programme 152, puis basculé au 1er janvier 2012 sur le programme 216.

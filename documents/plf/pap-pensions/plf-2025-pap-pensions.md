@@ -603,27 +603,27 @@ Il s’agit de signaler qu’en application de l’article 15 de la LFSS pour 20
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p026-t180 pages=26 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 64 234 342 692 | 64 234 342 692 |  | 64 234 342 692 | 65 143 656 244 |
-| + | 64 234 342 692 | 64 234 342 692 |  | 64 234 342 692 | 65 143 656 244 |
-| › Dépenses de personnel (Titre 2) | 64 231 092 692 | 64 231 092 692 |  | 64 231 092 692 | 65 140 406 244 |
-| + | 64 231 092 692 | 64 231 092 692 |  | 64 231 092 692 | 65 140 406 244 |
-| › Autres dépenses (Hors titre 2) | 3 250 000 | 3 250 000 |  | 3 250 000 | 3 250 000 |
-| + | 3 250 000 | 3 250 000 |  | 3 250 000 | 3 250 000 |
-| 742 – Ouvriers des établissements industriels de l'État | 2 052 182 942 | 2 052 182 942 |  | 2 052 182 942 | 2 090 010 904 |
-| + | 2 052 182 942 | 2 052 182 942 |  | 2 052 182 942 | 2 090 010 904 |
-| › Dépenses de personnel (Titre 2) | 2 045 324 902 | 2 045 324 902 |  | 2 045 324 902 | 2 082 609 533 |
-| + | 2 045 324 902 | 2 045 324 902 |  | 2 045 324 902 | 2 082 609 533 |
-| › Autres dépenses (Hors titre 2) | 6 858 040 | 6 858 040 |  | 6 858 040 | 7 401 371 |
-| + | 6 858 040 | 6 858 040 |  | 6 858 040 | 7 401 371 |
-| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 297 212 623 | 1 297 179 775 |  | 1 297 179 775 | 1 249 961 691 |
-| + | 1 297 212 623 | 1 297 179 775 |  | 1 297 179 775 | 1 249 961 691 |
-| › Dépenses de personnel (Titre 2) | 16 000 000 | 16 000 000 |  | 16 000 000 | 17 000 000 |
-| + | 16 000 000 | 16 000 000 |  | 16 000 000 | 17 000 000 |
-| › Autres dépenses (Hors titre 2) | 1 281 212 623 | 1 281 179 775 |  | 1 281 179 775 | 1 232 961 691 |
-| + | 1 281 212 623 | 1 281 179 775 |  | 1 281 179 775 | 1 232 961 691 |
+<!-- tableau id=p026-t180 pages=26 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | AE | 64 234 342 692 | 64 234 342 692 |  | 64 234 342 692 | 65 143 656 244 |
+| + | CP | 64 234 342 692 | 64 234 342 692 |  | 64 234 342 692 | 65 143 656 244 |
+| › Dépenses de personnel (Titre 2) | AE | 64 231 092 692 | 64 231 092 692 |  | 64 231 092 692 | 65 140 406 244 |
+| + | CP | 64 231 092 692 | 64 231 092 692 |  | 64 231 092 692 | 65 140 406 244 |
+| › Autres dépenses (Hors titre 2) | AE | 3 250 000 | 3 250 000 |  | 3 250 000 | 3 250 000 |
+| + | CP | 3 250 000 | 3 250 000 |  | 3 250 000 | 3 250 000 |
+| 742 – Ouvriers des établissements industriels de l'État | AE | 2 052 182 942 | 2 052 182 942 |  | 2 052 182 942 | 2 090 010 904 |
+| + | CP | 2 052 182 942 | 2 052 182 942 |  | 2 052 182 942 | 2 090 010 904 |
+| › Dépenses de personnel (Titre 2) | AE | 2 045 324 902 | 2 045 324 902 |  | 2 045 324 902 | 2 082 609 533 |
+| + | CP | 2 045 324 902 | 2 045 324 902 |  | 2 045 324 902 | 2 082 609 533 |
+| › Autres dépenses (Hors titre 2) | AE | 6 858 040 | 6 858 040 |  | 6 858 040 | 7 401 371 |
+| + | CP | 6 858 040 | 6 858 040 |  | 6 858 040 | 7 401 371 |
+| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | AE | 1 297 212 623 | 1 297 179 775 |  | 1 297 179 775 | 1 249 961 691 |
+| + | CP | 1 297 212 623 | 1 297 179 775 |  | 1 297 179 775 | 1 249 961 691 |
+| › Dépenses de personnel (Titre 2) | AE | 16 000 000 | 16 000 000 |  | 16 000 000 | 17 000 000 |
+| + | CP | 16 000 000 | 16 000 000 |  | 16 000 000 | 17 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 1 281 212 623 | 1 281 179 775 |  | 1 281 179 775 | 1 232 961 691 |
+| + | CP | 1 281 212 623 | 1 281 179 775 |  | 1 281 179 775 | 1 232 961 691 |
 <!-- /tableau -->
 
 <!-- p. 27 -->

@@ -11449,17 +11449,17 @@ NB. La consommation au titre de ce dispositif comprend 0,04M€ en AE et en CP i
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p305-t545 pages=305 -->
+<!-- tableau id=p305-t545 pages=305 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ENA - Ecole nationale d'administration |  | 507 | 7 | 2 |  | 514 | 8 | 4 |  | 473 | 12 | 7 |
-| + |  | 497 | 7 | 2 |  | 514 | 8 | 4 |  | 489 | 9 | 5 |
-| Instituts régionaux d'administration |  | 765 |  |  |  | 845 |  |  |  | 751 |  |  |
-| + |  | 765 |  |  |  | 845 |  |  |  | 744 |  |  |
-| Total ETP |  | 1 272 | 7 | 2 |  | 1 359 | 8 | 4 |  | 1 224 | 12 | 7 |
-| Total ETPT |  | 1 262 | 7 | 2 |  | 1 359 | 8 | 4 |  | 1 233 | 9 | 5 |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ENA - Ecole nationale d'administration | ETP |  | 507 | 7 | 2 |  | 514 | 8 | 4 |  | 473 | 12 | 7 |
+| + | ETPT |  | 497 | 7 | 2 |  | 514 | 8 | 4 |  | 489 | 9 | 5 |
+| Instituts régionaux d'administration | ETP |  | 765 |  |  |  | 845 |  |  |  | 751 |  |  |
+| + | ETPT |  | 765 |  |  |  | 845 |  |  |  | 744 |  |  |
+| Total ETP |  |  | 1 272 | 7 | 2 |  | 1 359 | 8 | 4 |  | 1 224 | 12 | 7 |
+| Total ETPT |  |  | 1 262 | 7 | 2 |  | 1 359 | 8 | 4 |  | 1 233 | 9 | 5 |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.

@@ -1737,17 +1737,17 @@ Ce PPP, signé le 21 décembre 2006 par l’État et le groupement Sport Partena
 
 Le deuxième tableau ci-dessus présente un bilan de l’opération en termes de durée de contrat, d’investissement et de loyers moyens, le coût complet pour l’État étant estimé à 408 M€ (en euros courants) sur l’ensemble de la période. Le montant des loyers moyens indiqué correspond au coût annuel moyen, tous loyers confondus (L1 – investissement et financement, L2, L3 et L4 – fonctionnement).
 
-<!-- tableau id=p061-t627 pages=61 unite="(en millions d'euros)" -->
+<!-- tableau id=p061-t627 pages=61 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 Enfin, dans le tableau ci-dessous, qui présente la dépense complète par nature, il est à noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 84,4 | 0,0 | 1,3 | 0,5 | 0,5 | 13,5 | 100,2 |
-| + | 38,2 | 1,7 | 3,0 | 2,3 | 2,4 | 41,7 | 89,4 |
-| Fonctionnement | 79,1 | 8,9 | 9,5 | 9,2 | 9,4 | 137,5 | 253,5 |
-| + | 78,8 | 9,2 | 9,5 | 9,2 | 9,4 | 137,5 | 253,5 |
-| Financement | 21,7 | 2,6 | 2,5 | 2,5 | 2,4 | 22,8 | 54,4 |
-| + | 21,7 | 2,6 | 2,5 | 2,5 | 2,4 | 22,8 | 54,4 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 84,4 | 0,0 | 1,3 | 0,5 | 0,5 | 13,5 | 100,2 |
+| + | Crédits de paiement | 38,2 | 1,7 | 3,0 | 2,3 | 2,4 | 41,7 | 89,4 |
+| Fonctionnement | Autorisations d'engagement | 79,1 | 8,9 | 9,5 | 9,2 | 9,4 | 137,5 | 253,5 |
+| + | Crédits de paiement | 78,8 | 9,2 | 9,5 | 9,2 | 9,4 | 137,5 | 253,5 |
+| Financement | Autorisations d'engagement | 21,7 | 2,6 | 2,5 | 2,5 | 2,4 | 22,8 | 54,4 |
+| + | Crédits de paiement | 21,7 | 2,6 | 2,5 | 2,5 | 2,4 | 22,8 | 54,4 |
 <!-- /tableau -->
 
 ### Périmètre et état d’avancement du projet

@@ -343,27 +343,27 @@ Le PIA 4 sera intégré dans le mode de calcul quand son modèle de facturation 
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 421 – Soutien des progrès de l'enseignement et de la recherche | 380 000 000 | 380 000 000 |  | 380 000 000 | 245 000 000 |
-| › Autres dépenses (Hors titre 2) | 380 000 000 | 380 000 000 |  | 380 000 000 | 245 000 000 |
-| 422 – Valorisation de la recherche |  |  | -50 000 000 | -50 000 000 |  |
-| + | 660 000 000 | 660 000 000 | -50 000 000 | 610 000 000 | 846 000 000 |
-| › Autres dépenses (Hors titre 2) |  |  | -50 000 000 | -50 000 000 |  |
-| + | 660 000 000 | 660 000 000 | -50 000 000 | 610 000 000 | 846 000 000 |
-| 423 – Accélération de la modernisation des entreprises |  |  | 4 000 000 | 4 000 000 |  |
-| + | 874 000 000 | 874 000 000 | 4 000 000 | 878 000 000 | 418 500 000 |
-| › Autres dépenses (Hors titre 2) |  |  | 4 000 000 | 4 000 000 |  |
-| + | 874 000 000 | 874 000 000 | 4 000 000 | 878 000 000 | 418 500 000 |
-| 424 – Financement des investissements stratégiques | 12 500 000 000 | 12 500 000 000 |  | 12 500 000 000 |  |
-| + | 1 500 000 000 | 1 500 000 000 |  | 1 500 000 000 | 1 500 000 000 |
-| › Autres dépenses (Hors titre 2) | 12 500 000 000 | 12 500 000 000 |  | 12 500 000 000 |  |
-| + | 1 500 000 000 | 1 500 000 000 |  | 1 500 000 000 | 1 500 000 000 |
-| 425 – Financement structurel des écosystèmes d'innovation | 4 062 500 000 | 4 062 500 000 |  | 4 062 500 000 | 11 000 000 |
-| + | 562 500 000 | 562 500 000 |  | 562 500 000 | 495 821 863 |
-| › Autres dépenses (Hors titre 2) | 4 062 500 000 | 4 062 500 000 |  | 4 062 500 000 | 11 000 000 |
-| + | 562 500 000 | 562 500 000 |  | 562 500 000 | 495 821 863 |
+<!-- tableau id=p013-t249 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 421 – Soutien des progrès de l'enseignement et de la recherche |  | 380 000 000 | 380 000 000 |  | 380 000 000 | 245 000 000 |
+| › Autres dépenses (Hors titre 2) |  | 380 000 000 | 380 000 000 |  | 380 000 000 | 245 000 000 |
+| 422 – Valorisation de la recherche | AE |  |  | -50 000 000 | -50 000 000 |  |
+| + | CP | 660 000 000 | 660 000 000 | -50 000 000 | 610 000 000 | 846 000 000 |
+| › Autres dépenses (Hors titre 2) | AE |  |  | -50 000 000 | -50 000 000 |  |
+| + | CP | 660 000 000 | 660 000 000 | -50 000 000 | 610 000 000 | 846 000 000 |
+| 423 – Accélération de la modernisation des entreprises | AE |  |  | 4 000 000 | 4 000 000 |  |
+| + | CP | 874 000 000 | 874 000 000 | 4 000 000 | 878 000 000 | 418 500 000 |
+| › Autres dépenses (Hors titre 2) | AE |  |  | 4 000 000 | 4 000 000 |  |
+| + | CP | 874 000 000 | 874 000 000 | 4 000 000 | 878 000 000 | 418 500 000 |
+| 424 – Financement des investissements stratégiques | AE | 12 500 000 000 | 12 500 000 000 |  | 12 500 000 000 |  |
+| + | CP | 1 500 000 000 | 1 500 000 000 |  | 1 500 000 000 | 1 500 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 12 500 000 000 | 12 500 000 000 |  | 12 500 000 000 |  |
+| + | CP | 1 500 000 000 | 1 500 000 000 |  | 1 500 000 000 | 1 500 000 000 |
+| 425 – Financement structurel des écosystèmes d'innovation | AE | 4 062 500 000 | 4 062 500 000 |  | 4 062 500 000 | 11 000 000 |
+| + | CP | 562 500 000 | 562 500 000 |  | 562 500 000 | 495 821 863 |
+| › Autres dépenses (Hors titre 2) | AE | 4 062 500 000 | 4 062 500 000 |  | 4 062 500 000 | 11 000 000 |
+| + | CP | 562 500 000 | 562 500 000 |  | 562 500 000 | 495 821 863 |
 <!-- /tableau -->
 
 <!-- p. 14 -->

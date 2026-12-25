@@ -219,24 +219,23 @@ Des réflexions sur la mise en place d’éléments de comptabilité analytique 
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p011-t561 pages=11 unite="(en millions d'euros)" -->
+<!-- tableau id=p011-t561 pages=11 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI | Prévision | Exécution |
-| --- | --- | --- |
-| AE CP |  |  |
-| Initiative 11 : Former et accompagner vers l’emploi 1 million de chômeurs faiblement qualifiés | 586 | 674 |
-| + | 579 | 681 |
-| Plan d'investissement dans les compétences - P102 | 586 | 674 |
-| (Édifier une société de compétences) | 579 | 681 |
-| Initiative 12 : Former et accompagner vers l’emploi 1 million de jeunes décrocheurs | 860 | 2 300 |
-| + | 400 | 1 642 |
-| Plan d'investissement dans les compétences - P103 | 849 | 2 283 |
-| (Édifier une société de compétences) | 388 | 1 635 |
-| Plan d'investissement dans les compétences - P155 | 12 | 17 |
-| (Édifier une société de compétences) | 12 | 7 |
-| Total | 1 447 | 2 974 |
-| + | 979 | 2 323 |
+| Initiative / Action GPI |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Initiative 11 : Former et accompagner vers l’emploi 1 million de chômeurs faiblement qualifiés | AE | 586 | 674 |
+| + | CP | 579 | 681 |
+| Plan d'investissement dans les compétences - P102 |  | 586 | 674 |
+| (Édifier une société de compétences) |  | 579 | 681 |
+| Initiative 12 : Former et accompagner vers l’emploi 1 million de jeunes décrocheurs | AE | 860 | 2 300 |
+| + | CP | 400 | 1 642 |
+| Plan d'investissement dans les compétences - P103 |  | 849 | 2 283 |
+| (Édifier une société de compétences) |  | 388 | 1 635 |
+| Plan d'investissement dans les compétences - P155 |  | 12 | 17 |
+| (Édifier une société de compétences) |  | 12 | 7 |
+| Total | AE | 1 447 | 2 974 |
+| + | CP | 979 | 2 323 |
 <!-- /tableau -->
 
 Le ministère du Travail porte la partie de ce plan qui vise à rehausser le niveau de qualification en édifiant une société de compétences : le plan d’investissement dans les compétences (PIC). Doté de 14 Md€ sur la période 2018-2022, ce plan doit permettre de former et accompagner 2 millions de jeunes et demandeurs d’emploi peu ou pas qualifiés, tout en accélérant par l’investissement la transformation du système de formation professionnelle continue. Ce plan est accompagné d’actions visant à :

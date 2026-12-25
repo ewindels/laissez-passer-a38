@@ -5206,55 +5206,47 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p133-t666 pages=133-134 unite="(en milliers d'euros)" -->
+<!-- tableau id=p133-t666 pages=133-134 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D101 - Formation initiale et continue de niveau Licence | 3 568 950 | 237 788 | 239 318 | 0 | 0 | 81 329 | 79 062 | 3 888 067 | 3 887 330 |
-| + | 3 594 634 | 175 722 | 170 724 | 0 | 0 | 66 407 | 65 678 | 3 836 764 | 3 831 036 |
-| D102 - Formation initiale et continue de niveau Master | 1 563 267 | 214 065 | 211 629 | 0 | 0 | 45 216 | 44 957 | 1 822 548 | 1 819 853 |
-| + | 1 520 645 | 176 842 | 172 108 | 0 | 0 | 34 084 | 35 476 | 1 731 571 | 1 728 229 |
-| D103 - Formation initiale et continue de niveau Doctorat | 176 642 | 27 562 | 27 168 | 0 | 0 | 2 016 | 1 821 | 206 221 | 205 632 |
-| + | 183 839 | 25 434 | 25 113 | 0 | 0 | 3 184 | 3 323 | 212 456 | 212 275 |
-| D105 - Bibliothèque et documentation | 243 347 | 114 458 | 113 055 | 0 | 0 | 5 256 | 5 462 | 363 061 | 361 863 |
-| + | 299 637 | 109 796 | 110 967 | 0 | 0 | 5 627 | 4 582 | 415 060 | 415 187 |
-| D106 - Recherche universitaire en | 866 003 | 217 879 | 196 088 | 0 | 0 | 76 248 | 61 587 | 1 160 130 | 1 123 678 |
-| + | 945 348 | 181 053 | 172 914 | 0 | 0 | 88 144 | 80 154 | 1 214 544 | 1 198 415 |
-| sciences de la vie, biotechnologie et santé |  |  |  |  |  |  |  |  |  |
-| D107 - Recherche universitaire en | 492 117 | 61 265 | 54 876 | 0 | 0 | 26 150 | 24 890 | 579 531 | 571 883 |
-| + | 484 506 | 56 694 | 55 713 | 0 | 0 | 22 345 | 28 218 | 563 546 | 568 436 |
-| mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |  |
-| D108 - Recherche universitaire en | 627 904 | 98 826 | 90 090 | 0 | 0 | 53 062 | 60 084 | 779 791 | 778 077 |
-| + | 614 270 | 85 869 | 84 377 | 0 | 0 | 74 910 | 70 173 | 775 049 | 768 820 |
-| physique, chimie et sciences pour l'ingénieur |  |  |  |  |  |  |  |  |  |
-| D109 - Recherche universitaire en | 16 453 | 509 | 509 | 0 | 0 | 76 | 74 | 17 039 | 17 036 |
-| + | 26 311 | 1 518 | 1 496 | 0 | 0 | 444 | 983 | 28 272 | 28 790 |
-| physique nucléaire et des hautes énergies |  |  |  |  |  |  |  |  |  |
-| D110 - Recherche universitaire en | 223 316 | 55 000 | 49 688 | 0 | 0 | 19 716 | 17 200 | 298 032 | 290 204 |
-| + | 214 285 | 46 965 | 46 182 | 0 | 0 | 19 207 | 17 997 | 280 458 | 278 464 |
-| sciences de la terre, de l'univers et de l'environnement |  |  |  |  |  |  |  |  |  |
-| D111 - Recherche universitaire en | 913 206 | 100 425 | 96 157 | 0 | 0 | 12 266 | 12 026 | 1 025 898 | 1 021 389 |
-| + | 1 102 214 | 100 725 | 99 564 | 0 | 0 | 11 883 | 9 606 | 1 214 823 | 1 211 384 |
-| sciences de l'homme et de la société |  |  |  |  |  |  |  |  |  |
-| D112 - Recherche universitaire | 348 142 | 267 278 | 286 992 | 0 | 0 | 107 354 | 100 107 | 722 774 | 735 242 |
-| + | 225 304 | 143 734 | 95 718 | 0 | 0 | 17 698 | 20 704 | 386 737 | 341 726 |
-| interdisciplinaire et transversale |  |  |  |  |  |  |  |  |  |
-| D113 - Diffusion des savoirs et musées | 22 233 | 11 314 | 11 079 | 0 | 0 | 25 509 | 25 532 | 59 055 | 58 844 |
-| + | 22 077 | 11 335 | 11 339 | 0 | 0 | 626 | 524 | 34 037 | 33 940 |
-| D114 - Immobilier | 263 083 | 906 999 | 855 196 | 0 | 0 | 1 084 099 | 1 145 838 | 2 254 182 | 2 264 117 |
-| + | 299 004 | 836 690 | 815 282 | 0 | 0 | 1 119 551 | 859 604 | 2 255 245 | 1 973 890 |
-| D115 - Pilotage et support | 3 726 293 | 961 013 | 894 294 | 0 | 0 | 200 538 | 186 393 | 4 887 843 | 4 806 980 |
-| + | 3 002 796 | 723 848 | 693 580 | 0 | 0 | 97 545 | 104 499 | 3 824 189 | 3 800 875 |
-| D201 - Aides directes aux étudiants | 49 165 | 31 728 | 30 873 | 0 | 0 | 1 374 | 1 379 | 82 268 | 81 418 |
-| + | 13 201 | 27 154 | 26 891 | 0 | 0 | 546 | 902 | 40 901 | 40 994 |
-| D202 - Aides indirectes | 26 176 | 19 248 | 15 884 | 0 | 0 | 3 846 | 4 471 | 49 270 | 46 530 |
-| + | 12 828 | 17 558 | 17 428 | 0 | 0 | 2 121 | 2 507 | 32 506 | 32 763 |
-| D203 - Santé des étudiants et activités | 103 539 | 55 196 | 55 574 | 0 | 0 | 13 710 | 12 853 | 172 445 | 171 966 |
-| + | 104 393 | 51 654 | 51 599 | 0 | 0 | 7 883 | 5 914 | 163 930 | 161 906 |
-| associatives, culturelles et sportives |  |  |  |  |  |  |  |  |  |
-| Total | 13 229 837 | 3 380 554 | 3 228 471 | 0 | 0 | 1 757 764 | 1 783 737 | 18 368 154 | 18 242 044 |
-| + | 12 665 291 | 2 772 590 | 2 650 995 | 0 | 0 | 1 572 206 | 1 310 843 | 17 010 088 | 16 627 130 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| D101 - Formation initiale et continue de niveau Licence | Budget initial | 3 568 950 | 237 788 | 239 318 | 0 | 0 | 81 329 | 79 062 | 3 888 067 | 3 887 330 |
+| + | Compte financier * | 3 594 634 | 175 722 | 170 724 | 0 | 0 | 66 407 | 65 678 | 3 836 764 | 3 831 036 |
+| D102 - Formation initiale et continue de niveau Master | Budget initial | 1 563 267 | 214 065 | 211 629 | 0 | 0 | 45 216 | 44 957 | 1 822 548 | 1 819 853 |
+| + | Compte financier * | 1 520 645 | 176 842 | 172 108 | 0 | 0 | 34 084 | 35 476 | 1 731 571 | 1 728 229 |
+| D103 - Formation initiale et continue de niveau Doctorat | Budget initial | 176 642 | 27 562 | 27 168 | 0 | 0 | 2 016 | 1 821 | 206 221 | 205 632 |
+| + | Compte financier * | 183 839 | 25 434 | 25 113 | 0 | 0 | 3 184 | 3 323 | 212 456 | 212 275 |
+| D105 - Bibliothèque et documentation | Budget initial | 243 347 | 114 458 | 113 055 | 0 | 0 | 5 256 | 5 462 | 363 061 | 361 863 |
+| + | Compte financier * | 299 637 | 109 796 | 110 967 | 0 | 0 | 5 627 | 4 582 | 415 060 | 415 187 |
+| D106 - Recherche universitaire en sciences de la vie, biotechnologie et santé | Budget initial | 866 003 | 217 879 | 196 088 | 0 | 0 | 76 248 | 61 587 | 1 160 130 | 1 123 678 |
+| + | Compte financier * | 945 348 | 181 053 | 172 914 | 0 | 0 | 88 144 | 80 154 | 1 214 544 | 1 198 415 |
+| D107 - Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Budget initial | 492 117 | 61 265 | 54 876 | 0 | 0 | 26 150 | 24 890 | 579 531 | 571 883 |
+| + | Compte financier * | 484 506 | 56 694 | 55 713 | 0 | 0 | 22 345 | 28 218 | 563 546 | 568 436 |
+| D108 - Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Budget initial | 627 904 | 98 826 | 90 090 | 0 | 0 | 53 062 | 60 084 | 779 791 | 778 077 |
+| + | Compte financier * | 614 270 | 85 869 | 84 377 | 0 | 0 | 74 910 | 70 173 | 775 049 | 768 820 |
+| D109 - Recherche universitaire en physique nucléaire et des hautes énergies | Budget initial | 16 453 | 509 | 509 | 0 | 0 | 76 | 74 | 17 039 | 17 036 |
+| + | Compte financier * | 26 311 | 1 518 | 1 496 | 0 | 0 | 444 | 983 | 28 272 | 28 790 |
+| D110 - Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Budget initial | 223 316 | 55 000 | 49 688 | 0 | 0 | 19 716 | 17 200 | 298 032 | 290 204 |
+| + | Compte financier * | 214 285 | 46 965 | 46 182 | 0 | 0 | 19 207 | 17 997 | 280 458 | 278 464 |
+| D111 - Recherche universitaire en sciences de l'homme et de la société | Budget initial | 913 206 | 100 425 | 96 157 | 0 | 0 | 12 266 | 12 026 | 1 025 898 | 1 021 389 |
+| + | Compte financier * | 1 102 214 | 100 725 | 99 564 | 0 | 0 | 11 883 | 9 606 | 1 214 823 | 1 211 384 |
+| D112 - Recherche universitaire interdisciplinaire et transversale | Budget initial | 348 142 | 267 278 | 286 992 | 0 | 0 | 107 354 | 100 107 | 722 774 | 735 242 |
+| + | Compte financier * | 225 304 | 143 734 | 95 718 | 0 | 0 | 17 698 | 20 704 | 386 737 | 341 726 |
+| D113 - Diffusion des savoirs et musées | Budget initial | 22 233 | 11 314 | 11 079 | 0 | 0 | 25 509 | 25 532 | 59 055 | 58 844 |
+| + | Compte financier * | 22 077 | 11 335 | 11 339 | 0 | 0 | 626 | 524 | 34 037 | 33 940 |
+| D114 - Immobilier | Budget initial | 263 083 | 906 999 | 855 196 | 0 | 0 | 1 084 099 | 1 145 838 | 2 254 182 | 2 264 117 |
+| + | Compte financier * | 299 004 | 836 690 | 815 282 | 0 | 0 | 1 119 551 | 859 604 | 2 255 245 | 1 973 890 |
+| D115 - Pilotage et support | Budget initial | 3 726 293 | 961 013 | 894 294 | 0 | 0 | 200 538 | 186 393 | 4 887 843 | 4 806 980 |
+| + | Compte financier * | 3 002 796 | 723 848 | 693 580 | 0 | 0 | 97 545 | 104 499 | 3 824 189 | 3 800 875 |
+| D201 - Aides directes aux étudiants | Budget initial | 49 165 | 31 728 | 30 873 | 0 | 0 | 1 374 | 1 379 | 82 268 | 81 418 |
+| + | Compte financier * | 13 201 | 27 154 | 26 891 | 0 | 0 | 546 | 902 | 40 901 | 40 994 |
+| D202 - Aides indirectes | Budget initial | 26 176 | 19 248 | 15 884 | 0 | 0 | 3 846 | 4 471 | 49 270 | 46 530 |
+| + | Compte financier * | 12 828 | 17 558 | 17 428 | 0 | 0 | 2 121 | 2 507 | 32 506 | 32 763 |
+| D203 - Santé des étudiants et activités associatives, culturelles et sportives | Budget initial | 103 539 | 55 196 | 55 574 | 0 | 0 | 13 710 | 12 853 | 172 445 | 171 966 |
+| + | Compte financier * | 104 393 | 51 654 | 51 599 | 0 | 0 | 7 883 | 5 914 | 163 930 | 161 906 |
+| Total | Budget initial | 13 229 837 | 3 380 554 | 3 228 471 | 0 | 0 | 1 757 764 | 1 783 737 | 18 368 154 | 18 242 044 |
+| + | Compte financier * | 12 665 291 | 2 772 590 | 2 650 995 | 0 | 0 | 1 572 206 | 1 310 843 | 17 010 088 | 16 627 130 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5602,58 +5594,47 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p142-t666 pages=142-143 unite="(en milliers d'euros)" -->
+<!-- tableau id=p142-t666 pages=142-143 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 101 Formation initiale et continue de niveau | 76 552 | 1 771 | 1 765 | 0 | 0 | 606 | 606 | 78 929 | 78 923 |
-| + | 11 227 | 1 504 | 1 442 | 0 | 0 | 692 | 317 | 13 424 | 12 986 |
-| Licence |  |  |  |  |  |  |  |  |  |
-| 102 Formation initiale et continue de niveau | 384 166 | 72 348 | 72 416 | 0 | 0 | 22 675 | 23 464 | 479 189 | 480 045 |
-| + | 400 607 | 58 900 | 57 624 | 0 | 0 | 14 723 | 14 374 | 474 230 | 472 605 |
-| Master |  |  |  |  |  |  |  |  |  |
-| 103 Formation initiale et continue de niveau | 12 713 | 1 950 | 1 908 | 0 | 0 | 1 500 | 1 624 | 16 163 | 16 245 |
-| + | 13 164 | 1 372 | 1 348 | 0 | 0 | 955 | 843 | 15 490 | 15 355 |
-| Doctorat |  |  |  |  |  |  |  |  |  |
-| 105 Bibliothèque et documentation | 8 459 | 5 144 | 5 190 | 0 | 0 | 60 | 60 | 13 663 | 13 709 |
-| + | 9 251 | 4 788 | 4 803 | 0 | 0 | 88 | 128 | 14 127 | 14 182 |
-| 106 Recherche universitaire en science | 40 477 | 10 727 | 11 130 | 0 | 0 | 8 243 | 9 407 | 59 447 | 61 014 |
-| + | 28 250 | 5 523 | 5 543 | 0 | 0 | 3 419 | 2 607 | 37 192 | 36 400 |
-| de la vie, biotechnologie et santé |  |  |  |  |  |  |  |  |  |
-| 107 Recherche universitaire en | 80 467 | 14 734 | 15 155 | 0 | 0 | 8 022 | 8 031 | 103 223 | 103 652 |
-| + | 74 437 | 7 973 | 7 887 | 0 | 0 | 4 500 | 5 003 | 86 910 | 87 327 |
-| mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |  |
-| 108 Recherche universitaire en | 155 654 | 53 081 | 51 790 | 0 | 0 | 31 394 | 33 119 | 240 129 | 240 563 |
-| + | 177 070 | 34 199 | 34 029 | 0 | 0 | 27 051 | 25 391 | 238 321 | 236 489 |
-| physique, chimie et sciences pour l'ingénieur |  |  |  |  |  |  |  |  |  |
-| 109 Recherche universitaire en | 390 | 168 | 168 | 0 | 0 | 33 | 68 | 591 | 626 |
-| + | 399 | 54 | 57 | 0 | 0 | 0 | 0 | 453 | 456 |
-| physique nucléaire et des hautes énergies |  |  |  |  |  |  |  |  |  |
-| 110 Recherche universitaire en | 269 | 329 | 344 | 0 | 0 | 37 | 37 | 636 | 651 |
-| + | 384 | 181 | 173 | 0 | 0 | 41 | 43 | 606 | 600 |
-| sciences de la terre, de l'univers et de l'environnement |  |  |  |  |  |  |  |  |  |
-| 111 Recherche universitaire en | 3 442 | 393 | 393 | 0 | 0 | 53 | 53 | 3 888 | 3 888 |
-| + | 7 557 | 388 | 342 | 0 | 0 | 38 | 41 | 7 983 | 7 940 |
-| sciences de l'homme et de la société |  |  |  |  |  |  |  |  |  |
-| 112 Recherche universitaire | 50 221 | 12 493 | 7 942 | 0 | 0 | 5 043 | 5 683 | 67 757 | 63 846 |
-| + | 41 984 | 29 646 | 7 463 | 0 | 0 | 8 467 | 3 299 | 80 097 | 52 746 |
-| interdisciplinaire et transversale |  |  |  |  |  |  |  |  |  |
-| 113 Diffusion des savoirs et musées | 589 | 1 399 | 1 501 | 0 | 0 | 54 | 54 | 2 042 | 2 144 |
-| + | 767 | 696 | 684 | 0 | 0 | 41 | 41 | 1 504 | 1 492 |
-| 114 Immobilier | 35 541 | 89 130 | 90 173 | 0 | 0 | 117 699 | 115 341 | 242 370 | 241 055 |
-| + | 40 300 | 86 103 | 81 302 | 0 | 0 | 89 894 | 116 827 | 216 296 | 238 429 |
-| 115 Pilotage et support | 173 748 | 100 247 | 101 118 | 0 | 0 | 17 971 | 16 654 | 291 967 | 291 520 |
-| + | 175 764 | 91 242 | 96 246 | 0 | 0 | 12 412 | 13 095 | 279 418 | 285 105 |
-| 201 Aides directes aux étudiants | 259 | 5 957 | 5 924 | 0 | 0 | 5 | 12 | 6 221 | 6 195 |
-| + | 264 | 5 840 | 5 843 | 0 | 0 | 12 | 26 | 6 116 | 6 133 |
-| 202 Aides indirectes | 6 803 | 11 182 | 11 120 | 0 | 0 | 286 | 314 | 18 271 | 18 237 |
-| + | 6 158 | 11 982 | 12 344 | 0 | 0 | 171 | 171 | 18 311 | 18 673 |
-| 203 Santé des étudiants et activités | 3 571 | 3 270 | 3 183 | 0 | 0 | 178 | 100 | 7 019 | 6 854 |
-| + | 2 739 | 2 774 | 2 244 | 0 | 0 | 48 | 57 | 5 561 | 5 040 |
-| associatives, culturelles et sportives |  |  |  |  |  |  |  |  |  |
-| Total | 1 033 321 | 384 325 | 381 219 | 0 | 0 | 213 858 | 214 626 | 1 631 505 | 1 629 166 |
-| + | 990 322 | 343 166 | 319 374 | 0 | 0 | 162 553 | 182 264 | 1 496 041 | 1 491 960 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 101 Formation initiale et continue de niveau Licence | Budget initial | 76 552 | 1 771 | 1 765 | 0 | 0 | 606 | 606 | 78 929 | 78 923 |
+| + | Compte financier * | 11 227 | 1 504 | 1 442 | 0 | 0 | 692 | 317 | 13 424 | 12 986 |
+| 102 Formation initiale et continue de niveau Master | Budget initial | 384 166 | 72 348 | 72 416 | 0 | 0 | 22 675 | 23 464 | 479 189 | 480 045 |
+| + | Compte financier * | 400 607 | 58 900 | 57 624 | 0 | 0 | 14 723 | 14 374 | 474 230 | 472 605 |
+| 103 Formation initiale et continue de niveau Doctorat | Budget initial | 12 713 | 1 950 | 1 908 | 0 | 0 | 1 500 | 1 624 | 16 163 | 16 245 |
+| + | Compte financier * | 13 164 | 1 372 | 1 348 | 0 | 0 | 955 | 843 | 15 490 | 15 355 |
+| 105 Bibliothèque et documentation | Budget initial | 8 459 | 5 144 | 5 190 | 0 | 0 | 60 | 60 | 13 663 | 13 709 |
+| + | Compte financier * | 9 251 | 4 788 | 4 803 | 0 | 0 | 88 | 128 | 14 127 | 14 182 |
+| 106 Recherche universitaire en science de la vie, biotechnologie et santé | Budget initial | 40 477 | 10 727 | 11 130 | 0 | 0 | 8 243 | 9 407 | 59 447 | 61 014 |
+| + | Compte financier * | 28 250 | 5 523 | 5 543 | 0 | 0 | 3 419 | 2 607 | 37 192 | 36 400 |
+| 107 Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Budget initial | 80 467 | 14 734 | 15 155 | 0 | 0 | 8 022 | 8 031 | 103 223 | 103 652 |
+| + | Compte financier * | 74 437 | 7 973 | 7 887 | 0 | 0 | 4 500 | 5 003 | 86 910 | 87 327 |
+| 108 Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Budget initial | 155 654 | 53 081 | 51 790 | 0 | 0 | 31 394 | 33 119 | 240 129 | 240 563 |
+| + | Compte financier * | 177 070 | 34 199 | 34 029 | 0 | 0 | 27 051 | 25 391 | 238 321 | 236 489 |
+| 109 Recherche universitaire en physique nucléaire et des hautes énergies | Budget initial | 390 | 168 | 168 | 0 | 0 | 33 | 68 | 591 | 626 |
+| + | Compte financier * | 399 | 54 | 57 | 0 | 0 | 0 | 0 | 453 | 456 |
+| 110 Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Budget initial | 269 | 329 | 344 | 0 | 0 | 37 | 37 | 636 | 651 |
+| + | Compte financier * | 384 | 181 | 173 | 0 | 0 | 41 | 43 | 606 | 600 |
+| 111 Recherche universitaire en sciences de l'homme et de la société | Budget initial | 3 442 | 393 | 393 | 0 | 0 | 53 | 53 | 3 888 | 3 888 |
+| + | Compte financier * | 7 557 | 388 | 342 | 0 | 0 | 38 | 41 | 7 983 | 7 940 |
+| 112 Recherche universitaire interdisciplinaire et transversale | Budget initial | 50 221 | 12 493 | 7 942 | 0 | 0 | 5 043 | 5 683 | 67 757 | 63 846 |
+| + | Compte financier * | 41 984 | 29 646 | 7 463 | 0 | 0 | 8 467 | 3 299 | 80 097 | 52 746 |
+| 113 Diffusion des savoirs et musées | Budget initial | 589 | 1 399 | 1 501 | 0 | 0 | 54 | 54 | 2 042 | 2 144 |
+| + | Compte financier * | 767 | 696 | 684 | 0 | 0 | 41 | 41 | 1 504 | 1 492 |
+| 114 Immobilier | Budget initial | 35 541 | 89 130 | 90 173 | 0 | 0 | 117 699 | 115 341 | 242 370 | 241 055 |
+| + | Compte financier * | 40 300 | 86 103 | 81 302 | 0 | 0 | 89 894 | 116 827 | 216 296 | 238 429 |
+| 115 Pilotage et support | Budget initial | 173 748 | 100 247 | 101 118 | 0 | 0 | 17 971 | 16 654 | 291 967 | 291 520 |
+| + | Compte financier * | 175 764 | 91 242 | 96 246 | 0 | 0 | 12 412 | 13 095 | 279 418 | 285 105 |
+| 201 Aides directes aux étudiants | Budget initial | 259 | 5 957 | 5 924 | 0 | 0 | 5 | 12 | 6 221 | 6 195 |
+| + | Compte financier * | 264 | 5 840 | 5 843 | 0 | 0 | 12 | 26 | 6 116 | 6 133 |
+| 202 Aides indirectes | Budget initial | 6 803 | 11 182 | 11 120 | 0 | 0 | 286 | 314 | 18 271 | 18 237 |
+| + | Compte financier * | 6 158 | 11 982 | 12 344 | 0 | 0 | 171 | 171 | 18 311 | 18 673 |
+| 203 Santé des étudiants et activités associatives, culturelles et sportives | Budget initial | 3 571 | 3 270 | 3 183 | 0 | 0 | 178 | 100 | 7 019 | 6 854 |
+| + | Compte financier * | 2 739 | 2 774 | 2 244 | 0 | 0 | 48 | 57 | 5 561 | 5 040 |
+| Total | Budget initial | 1 033 321 | 384 325 | 381 219 | 0 | 0 | 213 858 | 214 626 | 1 631 505 | 1 629 166 |
+| + | Compte financier * | 990 322 | 343 166 | 319 374 | 0 | 0 | 162 553 | 182 264 | 1 496 041 | 1 491 960 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6029,47 +6010,45 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p152-t424 pages=152-153 unite="(en milliers d'euros)" -->
+<!-- tableau id=p152-t424 pages=152-153 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D101 - Formation initiale et continue de niveau Licence | 94 445 | 12 723 | 12 653 | 0 | 0 | 2 658 | 2 658 | 109 825 | 109 756 |
-| + | 89 312 | 10 742 | 10 980 | 0 | 0 | 2 965 | 2 935 | 103 018 | 103 227 |
-| D102 - Formation initiale et continue de niveau Master | 279 631 | 26 669 | 26 571 | 0 | 0 | 2 728 | 2 681 | 309 028 | 308 883 |
-| + | 289 037 | 40 548 | 28 758 | 0 | 0 | 2 283 | 1 967 | 331 868 | 319 761 |
-| D103 - Formation initiale et continue de niveau Doctorat | 35 783 | 50 447 | 54 538 | 0 | 0 | 166 | 166 | 86 397 | 90 488 |
-| + | 33 265 | 36 414 | 39 676 | 0 | 0 | 86 | 86 | 69 765 | 73 027 |
-| D105 - Bibliothèque et documentation | 36 877 | 14 627 | 14 679 | 0 | 0 | 1 090 | 1 088 | 52 595 | 52 645 |
-| + | 36 788 | 14 069 | 14 503 | 0 | 0 | 943 | 989 | 51 799 | 52 280 |
-| D106 - Recherche universitaire en sciences de la vie, biotechnologie et santé | 26 633 | 8 131 | 8 166 | 0 | 0 | 1 505 | 1 475 | 36 268 | 36 274 |
-| + | 26 013 | 8 660 | 8 474 | 0 | 0 | 2 257 | 1 519 | 36 930 | 36 006 |
-| D107 - Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | 15 571 | 4 233 | 3 353 | 0 | 0 | 952 | 946 | 20 755 | 19 869 |
-| + | 16 177 | 3 569 | 3 603 | 0 | 0 | 381 | 428 | 20 127 | 20 208 |
-| D108 - Recherche universitaire en physique, chimie et sciences pour l'ingénieur | 31 520 | 9 007 | 9 347 | 0 | 0 | 6 005 | 8 718 | 46 532 | 49 586 |
-| + | 30 006 | 7 605 | 7 196 | 0 | 0 | 5 001 | 7 530 | 42 612 | 44 732 |
-| D110 - Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | 38 260 | 11 231 | 11 317 | 0 | 0 | 5 205 | 5 202 | 54 697 | 54 779 |
-| + | 36 155 | 9 606 | 9 923 | 0 | 0 | 5 684 | 4 926 | 51 446 | 51 005 |
-| D111 - Recherche universitaire en sciences de l'homme et de la société | 129 477 | 28 579 | 27 792 | 0 | 0 | 1 908 | 1 975 | 159 964 | 159 244 |
-| + | 126 337 | 26 831 | 26 746 | 0 | 0 | 1 165 | 1 129 | 154 333 | 154 212 |
-| D112 - Recherche universitaire | 16 444 | 7 877 | 7 931 | 0 | 0 | 3 902 | 3 673 | 28 223 | 28 047 |
-| + | 13 936 | 4 102 | 4 178 | 0 | 0 | 1 423 | 1 671 | 19 461 | 19 785 |
-| interdisciplinaire et transversale |  |  |  |  |  |  |  |  |  |
-| D113 - Diffusion des savoirs et musées | 18 136 | 12 198 | 11 330 | 0 | 0 | 692 | 692 | 31 026 | 30 159 |
-| + | 17 396 | 12 308 | 11 321 | 0 | 0 | 2 951 | 1 553 | 32 655 | 30 270 |
-| D114 - Immobilier | 26 413 | 134 496 | 111 019 | 0 | 0 | 55 331 | 99 966 | 216 240 | 237 399 |
-| + | 26 164 | 131 655 | 106 111 | 0 | 0 | 31 605 | 51 780 | 189 424 | 184 055 |
-| D115 - Pilotage et support | 246 417 | 145 406 | 147 157 | 0 | 0 | 52 377 | 54 638 | 444 200 | 448 213 |
-| + | 227 943 | 142 369 | 149 578 | 0 | 0 | 46 180 | 42 409 | 416 492 | 419 930 |
-| D201 - Aides directes aux étudiants | 3 837 | 21 524 | 21 631 | 0 | 0 | 100 | 100 | 25 461 | 25 568 |
-| + | 10 743 | 19 784 | 19 843 | 0 | 0 | 67 | 34 | 30 595 | 30 621 |
-| D202 - Aides indirectes | 1 736 | 970 | 878 | 0 | 0 | 0 | 0 | 2 706 | 2 614 |
-| + | 120 | 957 | 976 | 0 | 0 | 49 | 4 | 1 126 | 1 101 |
-| D203 - Santé des étudiants et activités | 2 558 | 2 838 | 2 713 | 0 | 0 | 508 | 508 | 5 904 | 5 779 |
-| + | 2 050 | 2 761 | 2 616 | 0 | 0 | 377 | 254 | 5 188 | 4 920 |
-| associatives, culturelles et sportives |  |  |  |  |  |  |  |  |  |
-| Total | 1 003 737 | 490 957 | 471 076 | 0 | 0 | 135 126 | 184 487 | 1 629 820 | 1 659 300 |
-| + | 981 442 | 471 978 | 444 483 | 0 | 0 | 103 417 | 119 214 | 1 556 838 | 1 545 140 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| D101 - Formation initiale et continue de niveau Licence | Budget initial | 94 445 | 12 723 | 12 653 | 0 | 0 | 2 658 | 2 658 | 109 825 | 109 756 |
+| + | Compte financier * | 89 312 | 10 742 | 10 980 | 0 | 0 | 2 965 | 2 935 | 103 018 | 103 227 |
+| D102 - Formation initiale et continue de niveau Master | Budget initial | 279 631 | 26 669 | 26 571 | 0 | 0 | 2 728 | 2 681 | 309 028 | 308 883 |
+| + | Compte financier * | 289 037 | 40 548 | 28 758 | 0 | 0 | 2 283 | 1 967 | 331 868 | 319 761 |
+| D103 - Formation initiale et continue de niveau Doctorat | Budget initial | 35 783 | 50 447 | 54 538 | 0 | 0 | 166 | 166 | 86 397 | 90 488 |
+| + | Compte financier * | 33 265 | 36 414 | 39 676 | 0 | 0 | 86 | 86 | 69 765 | 73 027 |
+| D105 - Bibliothèque et documentation | Budget initial | 36 877 | 14 627 | 14 679 | 0 | 0 | 1 090 | 1 088 | 52 595 | 52 645 |
+| + | Compte financier * | 36 788 | 14 069 | 14 503 | 0 | 0 | 943 | 989 | 51 799 | 52 280 |
+| D106 - Recherche universitaire en sciences de la vie, biotechnologie et santé | Budget initial | 26 633 | 8 131 | 8 166 | 0 | 0 | 1 505 | 1 475 | 36 268 | 36 274 |
+| + | Compte financier * | 26 013 | 8 660 | 8 474 | 0 | 0 | 2 257 | 1 519 | 36 930 | 36 006 |
+| D107 - Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Budget initial | 15 571 | 4 233 | 3 353 | 0 | 0 | 952 | 946 | 20 755 | 19 869 |
+| + | Compte financier * | 16 177 | 3 569 | 3 603 | 0 | 0 | 381 | 428 | 20 127 | 20 208 |
+| D108 - Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Budget initial | 31 520 | 9 007 | 9 347 | 0 | 0 | 6 005 | 8 718 | 46 532 | 49 586 |
+| + | Compte financier * | 30 006 | 7 605 | 7 196 | 0 | 0 | 5 001 | 7 530 | 42 612 | 44 732 |
+| D110 - Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Budget initial | 38 260 | 11 231 | 11 317 | 0 | 0 | 5 205 | 5 202 | 54 697 | 54 779 |
+| + | Compte financier * | 36 155 | 9 606 | 9 923 | 0 | 0 | 5 684 | 4 926 | 51 446 | 51 005 |
+| D111 - Recherche universitaire en sciences de l'homme et de la société | Budget initial | 129 477 | 28 579 | 27 792 | 0 | 0 | 1 908 | 1 975 | 159 964 | 159 244 |
+| + | Compte financier * | 126 337 | 26 831 | 26 746 | 0 | 0 | 1 165 | 1 129 | 154 333 | 154 212 |
+| D112 - Recherche universitaire interdisciplinaire et transversale | Budget initial | 16 444 | 7 877 | 7 931 | 0 | 0 | 3 902 | 3 673 | 28 223 | 28 047 |
+| + | Compte financier * | 13 936 | 4 102 | 4 178 | 0 | 0 | 1 423 | 1 671 | 19 461 | 19 785 |
+| D113 - Diffusion des savoirs et musées | Budget initial | 18 136 | 12 198 | 11 330 | 0 | 0 | 692 | 692 | 31 026 | 30 159 |
+| + | Compte financier * | 17 396 | 12 308 | 11 321 | 0 | 0 | 2 951 | 1 553 | 32 655 | 30 270 |
+| D114 - Immobilier | Budget initial | 26 413 | 134 496 | 111 019 | 0 | 0 | 55 331 | 99 966 | 216 240 | 237 399 |
+| + | Compte financier * | 26 164 | 131 655 | 106 111 | 0 | 0 | 31 605 | 51 780 | 189 424 | 184 055 |
+| D115 - Pilotage et support | Budget initial | 246 417 | 145 406 | 147 157 | 0 | 0 | 52 377 | 54 638 | 444 200 | 448 213 |
+| + | Compte financier * | 227 943 | 142 369 | 149 578 | 0 | 0 | 46 180 | 42 409 | 416 492 | 419 930 |
+| D201 - Aides directes aux étudiants | Budget initial | 3 837 | 21 524 | 21 631 | 0 | 0 | 100 | 100 | 25 461 | 25 568 |
+| + | Compte financier * | 10 743 | 19 784 | 19 843 | 0 | 0 | 67 | 34 | 30 595 | 30 621 |
+| D202 - Aides indirectes | Budget initial | 1 736 | 970 | 878 | 0 | 0 | 0 | 0 | 2 706 | 2 614 |
+| + | Compte financier * | 120 | 957 | 976 | 0 | 0 | 49 | 4 | 1 126 | 1 101 |
+| D203 - Santé des étudiants et activités associatives, culturelles et sportives | Budget initial | 2 558 | 2 838 | 2 713 | 0 | 0 | 508 | 508 | 5 904 | 5 779 |
+| + | Compte financier * | 2 050 | 2 761 | 2 616 | 0 | 0 | 377 | 254 | 5 188 | 4 920 |
+| Total | Budget initial | 1 003 737 | 490 957 | 471 076 | 0 | 0 | 135 126 | 184 487 | 1 629 820 | 1 659 300 |
+| + | Compte financier * | 981 442 | 471 978 | 444 483 | 0 | 0 | 103 417 | 119 214 | 1 556 838 | 1 545 140 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6330,26 +6309,25 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p159-t424 pages=159 unite="(en milliers d'euros)" -->
+<!-- tableau id=p159-t424 pages=159 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D105 - Bibliothèque et documentation | 3 180 | 119 952 | 59 095 | 0 | 0 | 118 | 764 | 123 250 | 63 039 |
-| + | 2 941 | 155 840 | 58 623 | 0 | 0 | 600 | 741 | 159 381 | 62 305 |
-| D112 - Recherche universitaire | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 3 748 | 3 749 | 0 | 0 | 0 | 0 | 3 748 | 3 749 |
-| interdisciplinaire et transversale |  |  |  |  |  |  |  |  |  |
-| D113 - Diffusion des savoirs et musées | 394 | 2 404 | 2 476 | 0 | 0 | 8 | 8 | 2 805 | 2 878 |
-| + | 240 | 319 | 437 | 0 | 0 | 19 | 31 | 577 | 708 |
-| D114 - Immobilier | 684 | 12 906 | 34 181 | 0 | 0 | 4 812 | 4 723 | 18 402 | 39 589 |
-| + | 577 | 13 061 | 33 712 | 0 | 0 | 2 931 | 2 824 | 16 569 | 37 114 |
-| D115 - Pilotage et support | 40 621 | 525 638 | 532 046 | 0 | 0 | 13 826 | 14 742 | 580 085 | 587 409 |
-| + | 37 214 | 526 940 | 489 702 | 0 | 0 | 10 367 | 11 764 | 574 521 | 538 679 |
-| D201 - Aides directes aux étudiants | 0 | 966 | 966 | 0 | 0 | 0 | 0 | 966 | 966 |
-| + | 0 | 963 | 963 | 0 | 0 | 0 | 0 | 963 | 963 |
-| Total | 44 880 | 661 865 | 628 764 | 0 | 0 | 18 764 | 20 237 | 725 509 | 693 880 |
-| + | 40 972 | 700 871 | 587 186 | 0 | 0 | 13 917 | 15 360 | 755 759 | 643 517 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| D105 - Bibliothèque et documentation | Budget initial | 3 180 | 119 952 | 59 095 | 0 | 0 | 118 | 764 | 123 250 | 63 039 |
+| + | Compte financier * | 2 941 | 155 840 | 58 623 | 0 | 0 | 600 | 741 | 159 381 | 62 305 |
+| D112 - Recherche universitaire interdisciplinaire et transversale | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 3 748 | 3 749 | 0 | 0 | 0 | 0 | 3 748 | 3 749 |
+| D113 - Diffusion des savoirs et musées | Budget initial | 394 | 2 404 | 2 476 | 0 | 0 | 8 | 8 | 2 805 | 2 878 |
+| + | Compte financier * | 240 | 319 | 437 | 0 | 0 | 19 | 31 | 577 | 708 |
+| D114 - Immobilier | Budget initial | 684 | 12 906 | 34 181 | 0 | 0 | 4 812 | 4 723 | 18 402 | 39 589 |
+| + | Compte financier * | 577 | 13 061 | 33 712 | 0 | 0 | 2 931 | 2 824 | 16 569 | 37 114 |
+| D115 - Pilotage et support | Budget initial | 40 621 | 525 638 | 532 046 | 0 | 0 | 13 826 | 14 742 | 580 085 | 587 409 |
+| + | Compte financier * | 37 214 | 526 940 | 489 702 | 0 | 0 | 10 367 | 11 764 | 574 521 | 538 679 |
+| D201 - Aides directes aux étudiants | Budget initial | 0 | 966 | 966 | 0 | 0 | 0 | 0 | 966 | 966 |
+| + | Compte financier * | 0 | 963 | 963 | 0 | 0 | 0 | 0 | 963 | 963 |
+| Total | Budget initial | 44 880 | 661 865 | 628 764 | 0 | 0 | 18 764 | 20 237 | 725 509 | 693 880 |
+| + | Compte financier * | 40 972 | 700 871 | 587 186 | 0 | 0 | 13 917 | 15 360 | 755 759 | 643 517 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6553,21 +6531,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p164-t620 pages=164 unite="(en milliers d'euros)" -->
+<!-- tableau id=p164-t620 pages=164 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autres moyens généraux | 0 | 372 | 514 | 0 | 0 | 0 | 0 | 372 | 514 |
-| + | 0 | 439 | 513 | 0 | 0 | 22 | 179 | 462 | 692 |
-| Etudes générales et conseil | 0 | 140 | 170 | 0 | 0 | 0 | 0 | 140 | 170 |
-| + | 0 | 84 | 78 | 0 | 0 | 0 | 0 | 84 | 78 |
-| Immobilier | 0 | 946 | 1 983 | 0 | 0 | 0 | 0 | 946 | 1 983 |
-| + | 0 | 1 303 | 2 408 | 0 | 0 | 55 | 276 | 1 359 | 2 684 |
-| Ressources humaines | 7 108 | 372 | 388 | 0 | 0 | 0 | 0 | 7 480 | 7 496 |
-| + | 6 724 | 302 | 270 | 0 | 0 | 0 | 0 | 7 026 | 6 994 |
-| Total | 7 108 | 1 830 | 3 054 | 0 | 0 | 0 | 0 | 8 938 | 10 162 |
-| + | 6 724 | 2 128 | 3 268 | 0 | 0 | 78 | 455 | 8 930 | 10 447 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autres moyens généraux | Budget initial | 0 | 372 | 514 | 0 | 0 | 0 | 0 | 372 | 514 |
+| + | Compte financier * | 0 | 439 | 513 | 0 | 0 | 22 | 179 | 462 | 692 |
+| Etudes générales et conseil | Budget initial | 0 | 140 | 170 | 0 | 0 | 0 | 0 | 140 | 170 |
+| + | Compte financier * | 0 | 84 | 78 | 0 | 0 | 0 | 0 | 84 | 78 |
+| Immobilier | Budget initial | 0 | 946 | 1 983 | 0 | 0 | 0 | 0 | 946 | 1 983 |
+| + | Compte financier * | 0 | 1 303 | 2 408 | 0 | 0 | 55 | 276 | 1 359 | 2 684 |
+| Ressources humaines | Budget initial | 7 108 | 372 | 388 | 0 | 0 | 0 | 0 | 7 480 | 7 496 |
+| + | Compte financier * | 6 724 | 302 | 270 | 0 | 0 | 0 | 0 | 7 026 | 6 994 |
+| Total | Budget initial | 7 108 | 1 830 | 3 054 | 0 | 0 | 0 | 0 | 8 938 | 10 162 |
+| + | Compte financier * | 6 724 | 2 128 | 3 268 | 0 | 0 | 78 | 455 | 8 930 | 10 447 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -6837,57 +6815,48 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p170-t666 pages=170-171 unite="(en milliers d'euros)" -->
+<!-- tableau id=p170-t666 pages=170-171 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D101 - Formation initiale et continue de niveau Licence | 73 | 1 420 | 1 420 | 0 | 0 | 0 | 0 | 1 492 | 1 492 |
-| + | 166 | 1 413 | 1 527 | 0 | 0 | 0 | 0 | 1 579 | 1 693 |
-| D102 Formation initiale et continue de niveau | 964 | 665 | 669 | 0 | 0 | 107 | 110 | 1 736 | 1 743 |
-| + | 826 | 705 | 663 | 0 | 0 | 464 | 313 | 1 996 | 1 802 |
-| Master |  |  |  |  |  |  |  |  |  |
-| D103 Formation initiale et continue de niveau | 9 642 | 2 414 | 2 578 | 0 | 0 | 25 | 25 | 12 081 | 12 245 |
-| + | 10 404 | 2 592 | 2 749 | 0 | 0 | 492 | 188 | 13 488 | 13 341 |
-| Doctorat |  |  |  |  |  |  |  |  |  |
-| › D105 Bibliothèque et documentation | 269 | 1 911 | 2 111 | 0 | 0 | 16 | 16 | 2 195 | 2 395 |
-| + | 157 | 1 834 | 1 734 | 0 | 0 | 7 | 7 | 1 998 | 1 898 |
-| › D106 - Recherche universitaire en | 1 460 | 1 275 | 1 259 | 0 | 0 | 247 | 247 | 2 982 | 2 967 |
-| + | 1 454 | 1 418 | 1 421 | 0 | 0 | 335 | 359 | 3 208 | 3 234 |
-| › sciences de la vie, biotechnologie et santé |  |  |  |  |  |  |  |  |  |
-| › D107 Recherche universitaire en | 1 232 | 320 | 320 | 0 | 0 | 27 | 27 | 1 578 | 1 578 |
-| + | 928 | 259 | 297 | 0 | 0 | 19 | 15 | 1 206 | 1 240 |
-| › mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  |  |  |  |  |  |  |  |
-| › D108 - Recherche universitaire en | 6 323 | 6 016 | 6 025 | 0 | 0 | 4 525 | 4 811 | 16 864 | 17 160 |
-| + | 4 107 | 3 276 | 2 943 | 0 | 0 | 3 563 | 2 566 | 10 947 | 9 617 |
-| › physique, chimie et sciences pour l'ingénieur |  |  |  |  |  |  |  |  |  |
-| › D109 - Recherche universitaire en | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 |
-| › physique nucléaire et des hautes énergies |  |  |  |  |  |  |  |  |  |
-| › D110 - Recherche universitaire en | 90 | 98 | 99 | 0 | 0 | 80 | 80 | 268 | 269 |
-| + | 170 | 112 | 111 | 0 | 0 | 75 | 104 | 357 | 385 |
-| › sciences de la terre, de l'univers et de l'environnement |  |  |  |  |  |  |  |  |  |
-| › D111 - Recherche universitaire en | 551 | 682 | 682 | 0 | 0 | 179 | 145 | 1 412 | 1 379 |
-| + | 450 | 428 | 463 | 0 | 0 | 171 | 171 | 1 050 | 1 084 |
-| › sciences de l'homme et de la société |  |  |  |  |  |  |  |  |  |
-| › D112 - Recherche universitaire | 9 392 | 14 402 | 13 643 | 0 | 0 | 1 469 | 1 467 | 25 263 | 24 503 |
-| + | 5 788 | 11 127 | 10 839 | 0 | 0 | 1 599 | 1 914 | 18 515 | 18 542 |
-| › interdisciplinaire et transversale |  |  |  |  |  |  |  |  |  |
-| › D113 - Diffusion des savoirs et musées | 985 | 587 | 664 | 0 | 0 | 2 | 2 | 1 574 | 1 651 |
-| + | 689 | 788 | 687 | 0 | 0 | 1 | 2 | 1 478 | 1 378 |
-| › D114 - Immobilier | 2 497 | 53 427 | 63 847 | 0 | 0 | 15 516 | 31 638 | 71 440 | 97 982 |
-| + | 2 244 | 58 577 | 41 209 | 0 | 0 | 8 177 | 25 945 | 68 998 | 69 399 |
-| › D115 - Pilotage et support | 28 283 | 23 475 | 33 990 | 0 | 0 | 3 316 | 3 979 | 55 075 | 66 252 |
-| + | 23 242 | 24 830 | 29 111 | 0 | 0 | 2 023 | 2 022 | 50 095 | 54 374 |
-| › D201 - Aides directes aux étudiants | 185 | 1 045 | 1 370 | 0 | 0 | 0 | 0 | 1 229 | 1 555 |
-| + | 7 | 1 484 | 1 855 | 0 | 0 | 0 | 17 | 1 492 | 1 880 |
-| › D202 - Aides indirectes | 521 | 532 | 623 | 0 | 0 | 0 | 5 | 1 053 | 1 149 |
-| + | 178 | 208 | 267 | 0 | 0 | 0 | 6 | 386 | 451 |
-| › D203 - Santé des étudiants et activités | 2 334 | 1 079 | 1 156 | 0 | 0 | 624 | 632 | 4 037 | 4 121 |
-| + | 3 451 | 1 180 | 1 135 | 0 | 0 | 590 | 491 | 5 221 | 5 076 |
-| › associatives, culturelles et sportives |  |  |  |  |  |  |  |  |  |
-| Total | 64 801 | 109 346 | 130 455 | 0 | 0 | 26 132 | 43 184 | 200 279 | 238 440 |
-| + | 54 262 | 110 233 | 97 013 | 0 | 0 | 17 518 | 34 121 | 182 013 | 185 395 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| D101 - Formation initiale et continue de niveau Licence | Budget initial | 73 | 1 420 | 1 420 | 0 | 0 | 0 | 0 | 1 492 | 1 492 |
+| + | Compte financier * | 166 | 1 413 | 1 527 | 0 | 0 | 0 | 0 | 1 579 | 1 693 |
+| D102 Formation initiale et continue de niveau Master | Budget initial | 964 | 665 | 669 | 0 | 0 | 107 | 110 | 1 736 | 1 743 |
+| + | Compte financier * | 826 | 705 | 663 | 0 | 0 | 464 | 313 | 1 996 | 1 802 |
+| D103 Formation initiale et continue de niveau | Budget initial | 9 642 | 2 414 | 2 578 | 0 | 0 | 25 | 25 | 12 081 | 12 245 |
+| + | Compte financier * | 10 404 | 2 592 | 2 749 | 0 | 0 | 492 | 188 | 13 488 | 13 341 |
+| Doctorat |  |  |  |  |  |  |  |  |  |  |
+| › D105 Bibliothèque et documentation | Budget initial | 269 | 1 911 | 2 111 | 0 | 0 | 16 | 16 | 2 195 | 2 395 |
+| + | Compte financier * | 157 | 1 834 | 1 734 | 0 | 0 | 7 | 7 | 1 998 | 1 898 |
+| › D106 - Recherche universitaire en sciences de la vie, biotechnologie et santé | Budget initial | 1 460 | 1 275 | 1 259 | 0 | 0 | 247 | 247 | 2 982 | 2 967 |
+| + | Compte financier * | 1 454 | 1 418 | 1 421 | 0 | 0 | 335 | 359 | 3 208 | 3 234 |
+| › D107 Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Budget initial | 1 232 | 320 | 320 | 0 | 0 | 27 | 27 | 1 578 | 1 578 |
+| + | Compte financier * | 928 | 259 | 297 | 0 | 0 | 19 | 15 | 1 206 | 1 240 |
+| › D108 - Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Budget initial | 6 323 | 6 016 | 6 025 | 0 | 0 | 4 525 | 4 811 | 16 864 | 17 160 |
+| + | Compte financier * | 4 107 | 3 276 | 2 943 | 0 | 0 | 3 563 | 2 566 | 10 947 | 9 617 |
+| › D109 - Recherche universitaire en physique nucléaire et des hautes énergies | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 |
+| › D110 - Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Budget initial | 90 | 98 | 99 | 0 | 0 | 80 | 80 | 268 | 269 |
+| + | Compte financier * | 170 | 112 | 111 | 0 | 0 | 75 | 104 | 357 | 385 |
+| › D111 - Recherche universitaire en sciences de l'homme et de la société | Budget initial | 551 | 682 | 682 | 0 | 0 | 179 | 145 | 1 412 | 1 379 |
+| + | Compte financier * | 450 | 428 | 463 | 0 | 0 | 171 | 171 | 1 050 | 1 084 |
+| › D112 - Recherche universitaire interdisciplinaire et transversale | Budget initial | 9 392 | 14 402 | 13 643 | 0 | 0 | 1 469 | 1 467 | 25 263 | 24 503 |
+| + | Compte financier * | 5 788 | 11 127 | 10 839 | 0 | 0 | 1 599 | 1 914 | 18 515 | 18 542 |
+| › D113 - Diffusion des savoirs et musées | Budget initial | 985 | 587 | 664 | 0 | 0 | 2 | 2 | 1 574 | 1 651 |
+| + | Compte financier * | 689 | 788 | 687 | 0 | 0 | 1 | 2 | 1 478 | 1 378 |
+| › D114 - Immobilier | Budget initial | 2 497 | 53 427 | 63 847 | 0 | 0 | 15 516 | 31 638 | 71 440 | 97 982 |
+| + | Compte financier * | 2 244 | 58 577 | 41 209 | 0 | 0 | 8 177 | 25 945 | 68 998 | 69 399 |
+| › D115 - Pilotage et support | Budget initial | 28 283 | 23 475 | 33 990 | 0 | 0 | 3 316 | 3 979 | 55 075 | 66 252 |
+| + | Compte financier * | 23 242 | 24 830 | 29 111 | 0 | 0 | 2 023 | 2 022 | 50 095 | 54 374 |
+| › D201 - Aides directes aux étudiants | Budget initial | 185 | 1 045 | 1 370 | 0 | 0 | 0 | 0 | 1 229 | 1 555 |
+| + | Compte financier * | 7 | 1 484 | 1 855 | 0 | 0 | 0 | 17 | 1 492 | 1 880 |
+| › D202 - Aides indirectes | Budget initial | 521 | 532 | 623 | 0 | 0 | 0 | 5 | 1 053 | 1 149 |
+| + | Compte financier * | 178 | 208 | 267 | 0 | 0 | 0 | 6 | 386 | 451 |
+| › D203 - Santé des étudiants et activités associatives, culturelles et sportives | Budget initial | 2 334 | 1 079 | 1 156 | 0 | 0 | 624 | 632 | 4 037 | 4 121 |
+| + | Compte financier * | 3 451 | 1 180 | 1 135 | 0 | 0 | 590 | 491 | 5 221 | 5 076 |
+| Total | Budget initial | 64 801 | 109 346 | 130 455 | 0 | 0 | 26 132 | 43 184 | 200 279 | 238 440 |
+| + | Compte financier * | 54 262 | 110 233 | 97 013 | 0 | 0 | 17 518 | 34 121 | 182 013 | 185 395 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -8916,22 +8885,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p229-t410 pages=229 unite="(en milliers d'euros)" -->
+<!-- tableau id=p229-t410 pages=229 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Aides directes | 42 624 | 3 492 | 3 572 | 0 | 0 | 796 | 796 | 46 912 | 46 991 |
-| + | 43 825 | 4 989 | 5 053 | 0 | 0 | 18 | 94 | 48 831 | 48 972 |
-| Aides indirectes | 429 408 | 575 350 | 662 675 | 0 | 0 | 311 394 | 259 429 | 1 316 152 | 1 351 512 |
-| + | 422 890 | 657 776 | 668 215 | 0 | 0 | 265 444 | 185 586 | 1 346 109 | 1 276 691 |
-| Pilotage et animation du programme | 122 931 | 95 023 | 94 514 | 0 | 0 | 18 930 | 18 609 | 236 883 | 236 053 |
-| + | 118 978 | 59 586 | 53 299 | 0 | 0 | 44 023 | 29 537 | 222 587 | 201 814 |
-| Santé des étudiants et activités associatives, | 5 986 | 23 115 | 25 404 | 0 | 0 | 5 875 | 7 997 | 34 975 | 39 386 |
-| + | 6 151 | 21 902 | 19 622 | 0 | 0 | 4 388 | 6 196 | 32 441 | 31 969 |
-| culturelles et sportives |  |  |  |  |  |  |  |  |  |
-| Total | 600 948 | 696 980 | 786 165 | 0 | 0 | 336 995 | 286 830 | 1 634 923 | 1 673 943 |
-| + | 591 844 | 744 252 | 746 189 | 0 | 0 | 313 873 | 221 413 | 1 649 969 | 1 559 446 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aides directes | Budget initial | 42 624 | 3 492 | 3 572 | 0 | 0 | 796 | 796 | 46 912 | 46 991 |
+| + | Compte financier * | 43 825 | 4 989 | 5 053 | 0 | 0 | 18 | 94 | 48 831 | 48 972 |
+| Aides indirectes | Budget initial | 429 408 | 575 350 | 662 675 | 0 | 0 | 311 394 | 259 429 | 1 316 152 | 1 351 512 |
+| + | Compte financier * | 422 890 | 657 776 | 668 215 | 0 | 0 | 265 444 | 185 586 | 1 346 109 | 1 276 691 |
+| Pilotage et animation du programme | Budget initial | 122 931 | 95 023 | 94 514 | 0 | 0 | 18 930 | 18 609 | 236 883 | 236 053 |
+| + | Compte financier * | 118 978 | 59 586 | 53 299 | 0 | 0 | 44 023 | 29 537 | 222 587 | 201 814 |
+| Santé des étudiants et activités associatives, culturelles et sportives | Budget initial | 5 986 | 23 115 | 25 404 | 0 | 0 | 5 875 | 7 997 | 34 975 | 39 386 |
+| + | Compte financier * | 6 151 | 21 902 | 19 622 | 0 | 0 | 4 388 | 6 196 | 32 441 | 31 969 |
+| Total | Budget initial | 600 948 | 696 980 | 786 165 | 0 | 0 | 336 995 | 286 830 | 1 634 923 | 1 673 943 |
+| + | Compte financier * | 591 844 | 744 252 | 746 189 | 0 | 0 | 313 873 | 221 413 | 1 649 969 | 1 559 446 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -9745,38 +9713,38 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p253-t703 pages=253-254 -->
+<!-- tableau id=p253-t703 pages=253-254 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI 2024 › Consommation 2024 | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › yc FdCetAdP › . . prévus en LFI |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et animation | 208 142 475 | 39 755 881 | 98 179 278 |  | 346 077 634 |  | 346 077 634 |
-| + | 137 890 520 | 24 274 998 | 116 618 027 | 3 120 940 | 281 904 486 |  |  |
-| 02 – Agence nationale de la recherche | 40 000 000 |  | 1 046 000 000 |  | 1 086 000 000 |  | 1 086 000 000 |
-| + | 38 938 000 |  | 925 265 622 |  | 964 203 622 |  |  |
-| 11 – Recherches interdisciplinaires et transversales | 82 765 740 |  |  |  | 82 765 740 | 82 765 740 |  |
-| + | 80 709 767 |  |  |  | 80 709 767 |  |  |
-| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | 171 520 900 |  |  |  | 171 520 900 | 171 520 900 |  |
-| + | 167 818 260 |  |  |  | 167 818 260 |  |  |
-| 13 – Grandes infrastructures de recherche | 241 780 000 | 40 000 000 | 15 925 000 | 20 000 000 | 317 705 000 | 317 705 000 |  |
-| + | 236 334 662 | 38 840 000 | 15 049 125 | 19 850 000 | 310 073 787 |  |  |
-| 14 – Moyens généraux et d'appui à la recherche | 1 140 064 180 |  |  |  | 1 140 064 180 | 1 140 064 180 |  |
-| + | 1 105 168 700 | 1 500 000 |  |  | 1 106 668 700 |  |  |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | 1 253 622 000 |  | 111 093 106 |  | 1 364 715 106 | 1 364 715 106 |  |
-| + | 1 216 958 388 |  | 108 890 360 |  | 1 325 848 748 |  |  |
-| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | 1 102 940 400 |  | 626 000 |  | 1 103 566 400 | 1 103 566 400 |  |
-| + | 1 076 941 185 |  | 601 000 |  | 1 077 542 185 |  |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | 420 550 400 |  | 479 006 926 |  | 899 557 326 | 899 557 326 |  |
-| + | 410 066 264 |  | 365 082 854 |  | 775 149 118 |  |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | 1 169 058 160 |  | 69 389 968 |  | 1 238 448 128 | 1 238 448 128 |  |
-| + | 1 140 925 724 |  | 67 848 920 |  | 1 208 774 644 |  |  |
-| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | 449 760 220 |  | 1 221 000 |  | 450 981 220 | 450 981 220 |  |
-| + | 436 835 070 |  | 1 172 000 |  | 438 007 070 |  |  |
-| Total des CP prévus en LFI 6 280 204 475 79 755 881 1 821 441 278 20 000 000 |  |  |  |  | 8 201 401 634 | 8 201 401 634 |  |
-| Ouvertures / annulations par FdC et AdP |  | \+439 204 (hors titre 2) |  |  | \+439 204 |  |  |
-| Ouvertures / annulations hors FdC et AdP |  | -456 989 282 (hors titre 2) |  |  | -456 989 282 |  |  |
-| Total des CP ouverts |  | 7 744 851 556 (hors titre 2) |  |  | 7 744 851 556 |  |  |
-| Total des CP consommés 6 048 586 540 64 614 998 1 600 527 907 22 970 940 |  |  |  |  | 7 736 700 386 |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › yc FdCetAdP › . . prévus en LFI |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et animation | Prévision LFI 2024 | 208 142 475 | 39 755 881 | 98 179 278 |  | 346 077 634 |  | 346 077 634 |
+| + | Consommation 2024 | 137 890 520 | 24 274 998 | 116 618 027 | 3 120 940 | 281 904 486 |  |  |
+| 02 – Agence nationale de la recherche | Prévision LFI 2024 | 40 000 000 |  | 1 046 000 000 |  | 1 086 000 000 |  | 1 086 000 000 |
+| + | Consommation 2024 | 38 938 000 |  | 925 265 622 |  | 964 203 622 |  |  |
+| 11 – Recherches interdisciplinaires et transversales | Prévision LFI 2024 | 82 765 740 |  |  |  | 82 765 740 | 82 765 740 |  |
+| + | Consommation 2024 | 80 709 767 |  |  |  | 80 709 767 |  |  |
+| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI 2024 | 171 520 900 |  |  |  | 171 520 900 | 171 520 900 |  |
+| + | Consommation 2024 | 167 818 260 |  |  |  | 167 818 260 |  |  |
+| 13 – Grandes infrastructures de recherche | Prévision LFI 2024 | 241 780 000 | 40 000 000 | 15 925 000 | 20 000 000 | 317 705 000 | 317 705 000 |  |
+| + | Consommation 2024 | 236 334 662 | 38 840 000 | 15 049 125 | 19 850 000 | 310 073 787 |  |  |
+| 14 – Moyens généraux et d'appui à la recherche | Prévision LFI 2024 | 1 140 064 180 |  |  |  | 1 140 064 180 | 1 140 064 180 |  |
+| + | Consommation 2024 | 1 105 168 700 | 1 500 000 |  |  | 1 106 668 700 |  |  |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | Prévision LFI 2024 | 1 253 622 000 |  | 111 093 106 |  | 1 364 715 106 | 1 364 715 106 |  |
+| + | Consommation 2024 | 1 216 958 388 |  | 108 890 360 |  | 1 325 848 748 |  |  |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | Prévision LFI 2024 | 1 102 940 400 |  | 626 000 |  | 1 103 566 400 | 1 103 566 400 |  |
+| + | Consommation 2024 | 1 076 941 185 |  | 601 000 |  | 1 077 542 185 |  |  |
+| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | Prévision LFI 2024 | 420 550 400 |  | 479 006 926 |  | 899 557 326 | 899 557 326 |  |
+| + | Consommation 2024 | 410 066 264 |  | 365 082 854 |  | 775 149 118 |  |  |
+| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | Prévision LFI 2024 | 1 169 058 160 |  | 69 389 968 |  | 1 238 448 128 | 1 238 448 128 |  |
+| + | Consommation 2024 | 1 140 925 724 |  | 67 848 920 |  | 1 208 774 644 |  |  |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | Prévision LFI 2024 | 449 760 220 |  | 1 221 000 |  | 450 981 220 | 450 981 220 |  |
+| + | Consommation 2024 | 436 835 070 |  | 1 172 000 |  | 438 007 070 |  |  |
+| Total des CP prévus en LFI 6 280 204 475 79 755 881 1 821 441 278 20 000 000 |  |  |  |  |  | 8 201 401 634 | 8 201 401 634 |  |
+| Ouvertures / annulations par FdC et AdP |  |  | \+439 204 (hors titre 2) |  |  | \+439 204 |  |  |
+| Ouvertures / annulations hors FdC et AdP |  |  | -456 989 282 (hors titre 2) |  |  | -456 989 282 |  |  |
+| Total des CP ouverts |  |  | 7 744 851 556 (hors titre 2) |  |  | 7 744 851 556 |  |  |
+| Total des CP consommés 6 048 586 540 64 614 998 1 600 527 907 22 970 940 |  |  |  |  |  | 7 736 700 386 |  |  |
 <!-- /tableau -->
 
 <!-- p. 254 -->
@@ -12041,20 +12009,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p310-t424 pages=310 unite="(en milliers d'euros)" -->
+<!-- tableau id=p310-t424 pages=310 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Diffusion de la culture technique et | 190 | 210 | 210 | 0 | 0 | 15 | 15 | 415 | 415 |
-| + | 172 | 164 | 156 | 0 | 0 | 29 | 33 | 365 | 361 |
-| technologique |  |  |  |  |  |  |  |  |  |
-| Fonction support | 340 | 269 | 704 | 0 | 0 | 10 | 10 | 619 | 1 054 |
-| + | 263 | 373 | 739 | 0 | 0 | 10 | 10 | 646 | 1 012 |
-| Production Académique | 190 | 385 | 385 | 0 | 0 | 0 | 0 | 575 | 575 |
-| + | 219 | 362 | 346 | 0 | 0 | 0 | 0 | 581 | 565 |
-| Total | 720 | 864 | 1 299 | 0 | 0 | 25 | 25 | 1 609 | 2 044 |
-| + | 654 | 899 | 1 241 | 0 | 0 | 39 | 43 | 1 592 | 1 938 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Diffusion de la culture technique et technologique | Budget initial | 190 | 210 | 210 | 0 | 0 | 15 | 15 | 415 | 415 |
+| + | Compte financier * | 172 | 164 | 156 | 0 | 0 | 29 | 33 | 365 | 361 |
+| Fonction support | Budget initial | 340 | 269 | 704 | 0 | 0 | 10 | 10 | 619 | 1 054 |
+| + | Compte financier * | 263 | 373 | 739 | 0 | 0 | 10 | 10 | 646 | 1 012 |
+| Production Académique | Budget initial | 190 | 385 | 385 | 0 | 0 | 0 | 0 | 575 | 575 |
+| + | Compte financier * | 219 | 362 | 346 | 0 | 0 | 0 | 0 | 581 | 565 |
+| Total | Budget initial | 720 | 864 | 1 299 | 0 | 0 | 25 | 25 | 1 609 | 2 044 |
+| + | Compte financier * | 654 | 899 | 1 241 | 0 | 0 | 39 | 43 | 1 592 | 1 938 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -12289,23 +12256,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p315-t600 pages=315 unite="(en milliers d'euros)" -->
+<!-- tableau id=p315-t600 pages=315 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AAP Générique | 9 012 | 1 907 | 2 006 | 806 476 | 639 003 | 0 | 0 | 817 395 | 650 021 |
-| + | 6 765 | 1 573 | 1 734 | 806 959 | 668 303 | 0 | 0 | 815 297 | 676 802 |
-| AAP spécifique - Hors | 2 929 | 316 | 332 | 133 473 | 105 756 | 0 | 0 | 136 718 | 109 017 |
-| Carnot | 2 973 | 236 | 273 | 120 912 | 105 081 | 0 | 0 | 124 120 | 108 327 |
-| Fonctions support | 15 064 | 13 468 | 17 575 | 0 | 0 | 3 667 | 3 667 | 32 199 | 36 306 |
-| + | 15 288 | 12 297 | 16 753 | 0 | 0 | 2 725 | 2 963 | 30 310 | 35 004 |
-| Hors AAP - Dont | 1 097 | 1 121 | 1 006 | 474 292 | 320 540 | 0 | 0 | 476 510 | 322 643 |
-| Carnot | 1 113 | 897 | 650 | 460 236 | 250 747 | 0 | 0 | 462 246 | 252 511 |
-| PIA / France | 5 712 | 3 819 | 3 628 | 0 | 0 | 0 | 0 | 9 531 | 9 340 |
-| 2030DGPIE | 5 796 | 3 045 | 3 023 | 0 | 0 | 0 | 0 | 8 841 | 8 819 |
-| Total | 33 815 | 20 631 | 24 547 | 1 414 241 | 1 065 298 | 3 667 | 3 667 | 1 472 353 | 1 127 326 |
-| + | 31 936 | 18 048 | 22 432 | 1 388 106 | 1 024 131 | 2 725 | 2 963 | 1 440 815 | 1 081 463 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AAP Générique | Budget initial | 9 012 | 1 907 | 2 006 | 806 476 | 639 003 | 0 | 0 | 817 395 | 650 021 |
+| + | Compte financier * | 6 765 | 1 573 | 1 734 | 806 959 | 668 303 | 0 | 0 | 815 297 | 676 802 |
+| AAP spécifique - Hors |  | 2 929 | 316 | 332 | 133 473 | 105 756 | 0 | 0 | 136 718 | 109 017 |
+| Carnot |  | 2 973 | 236 | 273 | 120 912 | 105 081 | 0 | 0 | 124 120 | 108 327 |
+| Fonctions support | Budget initial | 15 064 | 13 468 | 17 575 | 0 | 0 | 3 667 | 3 667 | 32 199 | 36 306 |
+| + | Compte financier * | 15 288 | 12 297 | 16 753 | 0 | 0 | 2 725 | 2 963 | 30 310 | 35 004 |
+| Hors AAP - Dont |  | 1 097 | 1 121 | 1 006 | 474 292 | 320 540 | 0 | 0 | 476 510 | 322 643 |
+| Carnot |  | 1 113 | 897 | 650 | 460 236 | 250 747 | 0 | 0 | 462 246 | 252 511 |
+| PIA / France |  | 5 712 | 3 819 | 3 628 | 0 | 0 | 0 | 0 | 9 531 | 9 340 |
+| 2030DGPIE |  | 5 796 | 3 045 | 3 023 | 0 | 0 | 0 | 0 | 8 841 | 8 819 |
+| Total | Budget initial | 33 815 | 20 631 | 24 547 | 1 414 241 | 1 065 298 | 3 667 | 3 667 | 1 472 353 | 1 127 326 |
+| + | Compte financier * | 31 936 | 18 048 | 22 432 | 1 388 106 | 1 024 131 | 2 725 | 2 963 | 1 440 815 | 1 081 463 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -13725,19 +13692,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p351-t600 pages=351 unite="(en milliers d'euros)" -->
+<!-- tableau id=p351-t600 pages=351 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D01 SCIENCES | 89 971 | 44 909 | 42 366 | 0 | 0 | 18 367 | 26 014 | 153 247 | 158 351 |
-| + | 87 816 | 33 930 | 33 196 | 0 | 0 | 11 101 | 12 757 | 132 847 | 133 770 |
-| D02 SUPPORT | 26 814 | 27 349 | 26 863 | 0 | 0 | 9 938 | 9 224 | 64 101 | 62 902 |
-| + | 23 704 | 22 380 | 21 520 | 0 | 0 | 4 879 | 5 049 | 50 963 | 50 273 |
-| D04 FLOTTE | 8 254 | 69 648 | 69 446 | 0 | 0 | 12 483 | 30 708 | 90 385 | 108 408 |
-| + | 7 552 | 67 684 | 65 590 | 0 | 0 | 9 642 | 19 985 | 84 878 | 93 126 |
-| Total | 125 040 | 141 906 | 138 675 | 0 | 0 | 40 787 | 65 946 | 307 733 | 329 660 |
-| + | 119 073 | 123 993 | 120 306 | 0 | 0 | 25 622 | 37 790 | 268 688 | 277 169 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| D01 SCIENCES | Budget initial | 89 971 | 44 909 | 42 366 | 0 | 0 | 18 367 | 26 014 | 153 247 | 158 351 |
+| + | Compte financier * | 87 816 | 33 930 | 33 196 | 0 | 0 | 11 101 | 12 757 | 132 847 | 133 770 |
+| D02 SUPPORT | Budget initial | 26 814 | 27 349 | 26 863 | 0 | 0 | 9 938 | 9 224 | 64 101 | 62 902 |
+| + | Compte financier * | 23 704 | 22 380 | 21 520 | 0 | 0 | 4 879 | 5 049 | 50 963 | 50 273 |
+| D04 FLOTTE | Budget initial | 8 254 | 69 648 | 69 446 | 0 | 0 | 12 483 | 30 708 | 90 385 | 108 408 |
+| + | Compte financier * | 7 552 | 67 684 | 65 590 | 0 | 0 | 9 642 | 19 985 | 84 878 | 93 126 |
+| Total | Budget initial | 125 040 | 141 906 | 138 675 | 0 | 0 | 40 787 | 65 946 | 307 733 | 329 660 |
+| + | Compte financier * | 119 073 | 123 993 | 120 306 | 0 | 0 | 25 622 | 37 790 | 268 688 | 277 169 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -14972,21 +14939,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p380-t600 pages=380 unite="(en milliers d'euros)" -->
+<!-- tableau id=p380-t600 pages=380 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| IR Concordia | 2 006 | 3 680 | 5 180 | 0 | 0 | 1 550 | 1 550 | 7 236 | 8 736 |
-| + | 1 853 | 4 190 | 6 429 | 0 | 0 | 723 | 823 | 6 767 | 9 105 |
-| Moyens généraux et d'appui à la recherche | 2 041 | 1 138 | 1 138 | 0 | 0 | 68 | 68 | 3 247 | 3 247 |
-| + | 1 908 | 1 109 | 1 108 | 0 | 0 | 77 | 120 | 3 094 | 3 136 |
-| Support logistique et technique | 1 715 | 5 271 | 5 271 | 0 | 0 | 2 414 | 1 714 | 9 400 | 8 700 |
-| + | 2 200 | 5 742 | 5 659 | 0 | 0 | 937 | 868 | 8 879 | 8 728 |
-| Support scientifique | 670 | 1 150 | 1 150 | 0 | 0 | 252 | 252 | 2 072 | 2 072 |
-| + | 521 | 1 045 | 1 025 | 0 | 0 | 194 | 186 | 1 760 | 1 732 |
-| Total | 6 433 | 11 239 | 12 739 | 0 | 0 | 4 284 | 3 584 | 21 955 | 22 755 |
-| + | 6 483 | 12 087 | 14 220 | 0 | 0 | 1 931 | 1 998 | 20 500 | 22 701 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| IR Concordia | Budget initial | 2 006 | 3 680 | 5 180 | 0 | 0 | 1 550 | 1 550 | 7 236 | 8 736 |
+| + | Compte financier * | 1 853 | 4 190 | 6 429 | 0 | 0 | 723 | 823 | 6 767 | 9 105 |
+| Moyens généraux et d'appui à la recherche | Budget initial | 2 041 | 1 138 | 1 138 | 0 | 0 | 68 | 68 | 3 247 | 3 247 |
+| + | Compte financier * | 1 908 | 1 109 | 1 108 | 0 | 0 | 77 | 120 | 3 094 | 3 136 |
+| Support logistique et technique | Budget initial | 1 715 | 5 271 | 5 271 | 0 | 0 | 2 414 | 1 714 | 9 400 | 8 700 |
+| + | Compte financier * | 2 200 | 5 742 | 5 659 | 0 | 0 | 937 | 868 | 8 879 | 8 728 |
+| Support scientifique | Budget initial | 670 | 1 150 | 1 150 | 0 | 0 | 252 | 252 | 2 072 | 2 072 |
+| + | Compte financier * | 521 | 1 045 | 1 025 | 0 | 0 | 194 | 186 | 1 760 | 1 732 |
+| Total | Budget initial | 6 433 | 11 239 | 12 739 | 0 | 0 | 4 284 | 3 584 | 21 955 | 22 755 |
+| + | Compte financier * | 6 483 | 12 087 | 14 220 | 0 | 0 | 1 931 | 1 998 | 20 500 | 22 701 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -16568,23 +16535,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p422-t600 pages=422 unite="(en milliers d'euros)" -->
+<!-- tableau id=p422-t600 pages=422 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Défense et autonomie stratégique | 73 754 | 647 990 | 461 081 | 0 | 0 | 17 877 | 14 294 | 739 621 | 549 129 |
-| + | 72 308 | 618 786 | 385 979 | 0 | 0 | 16 528 | 15 604 | 707 622 | 473 891 |
-| Expertise et moyens techniques | 6 649 | 88 275 | 81 627 | 0 | 0 | 9 719 | 7 761 | 104 643 | 96 037 |
-| + | 7 534 | 84 510 | 83 432 | 0 | 0 | 5 030 | 4 991 | 97 074 | 95 957 |
-| Fonction support | 94 925 | 183 827 | 176 849 | 0 | 0 | 55 678 | 33 835 | 334 430 | 305 609 |
-| + | 102 536 | 178 484 | 183 470 | 0 | 0 | 26 480 | 26 346 | 307 500 | 312 352 |
-| Préparation du futur | 54 269 | 613 466 | 506 809 | 0 | 0 | 499 | 806 | 668 234 | 561 884 |
-| + | 48 085 | 715 440 | 424 766 | 0 | 0 | 2 185 | 2 584 | 765 710 | 475 435 |
-| Sciences | 41 371 | 184 856 | 178 861 | 0 | 0 | 307 | 1 155 | 226 534 | 221 387 |
-| + | 37 437 | 206 395 | 173 968 | 0 | 0 | 5 651 | 3 720 | 249 483 | 215 125 |
-| Total | 270 968 | 1 718 414 | 1 405 227 | 0 | 0 | 84 080 | 57 851 | 2 073 462 | 1 734 046 |
-| + | 267 900 | 1 803 615 | 1 251 615 | 0 | 0 | 55 874 | 53 245 | 2 127 389 | 1 572 760 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Défense et autonomie stratégique | Budget initial | 73 754 | 647 990 | 461 081 | 0 | 0 | 17 877 | 14 294 | 739 621 | 549 129 |
+| + | Compte financier * | 72 308 | 618 786 | 385 979 | 0 | 0 | 16 528 | 15 604 | 707 622 | 473 891 |
+| Expertise et moyens techniques | Budget initial | 6 649 | 88 275 | 81 627 | 0 | 0 | 9 719 | 7 761 | 104 643 | 96 037 |
+| + | Compte financier * | 7 534 | 84 510 | 83 432 | 0 | 0 | 5 030 | 4 991 | 97 074 | 95 957 |
+| Fonction support | Budget initial | 94 925 | 183 827 | 176 849 | 0 | 0 | 55 678 | 33 835 | 334 430 | 305 609 |
+| + | Compte financier * | 102 536 | 178 484 | 183 470 | 0 | 0 | 26 480 | 26 346 | 307 500 | 312 352 |
+| Préparation du futur | Budget initial | 54 269 | 613 466 | 506 809 | 0 | 0 | 499 | 806 | 668 234 | 561 884 |
+| + | Compte financier * | 48 085 | 715 440 | 424 766 | 0 | 0 | 2 185 | 2 584 | 765 710 | 475 435 |
+| Sciences | Budget initial | 41 371 | 184 856 | 178 861 | 0 | 0 | 307 | 1 155 | 226 534 | 221 387 |
+| + | Compte financier * | 37 437 | 206 395 | 173 968 | 0 | 0 | 5 651 | 3 720 | 249 483 | 215 125 |
+| Total | Budget initial | 270 968 | 1 718 414 | 1 405 227 | 0 | 0 | 84 080 | 57 851 | 2 073 462 | 1 734 046 |
+| + | Compte financier * | 267 900 | 1 803 615 | 1 251 615 | 0 | 0 | 55 874 | 53 245 | 2 127 389 | 1 572 760 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -19038,40 +19005,37 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p493-t151 pages=493 unite="(en milliers d'euros)" -->
+<!-- tableau id=p493-t151 pages=493 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 001 - Sûreté radioprotection des | 67 463 | 21 744 | 29 810 | 0 | 0 | 8 701 | 5 967 | 97 908 | 103 240 |
-| + | 64 715 | 36 402 | 31 744 | 0 | 0 | 8 093 | 6 223 | 109 210 | 102 682 |
-| installations |  |  |  |  |  |  |  |  |  |
-| 002 - Sécurité, non-prolifération | 8 192 | 3 220 | 2 644 | 0 | 0 | 95 | 95 | 11 507 | 10 930 |
-| + | 7 620 | 3 307 | 2 013 | 0 | 0 | 451 | 308 | 11 378 | 9 941 |
-| 003 - Radioprotection homme environnement | 38 954 | 19 298 | 20 170 | 0 | 0 | 4 235 | 7 910 | 62 488 | 67 034 |
-| + | 38 157 | 23 377 | 23 027 | 0 | 0 | 9 904 | 6 543 | 71 438 | 67 727 |
-| 004 - Crise et post-accidentel | 5 406 | 2 496 | 2 517 | 0 | 0 | 1 140 | 1 940 | 9 042 | 9 863 |
-| + | 5 327 | 3 606 | 3 451 | 0 | 0 | 376 | 726 | 9 309 | 9 504 |
-| 005 - Transparence, ouv société, culture | 4 121 | 2 953 | 2 863 | 0 | 0 | 25 | 25 | 7 099 | 7 009 |
-| + | 4 713 | 5 358 | 3 358 | 0 | 0 | 15 | 8 | 10 086 | 8 079 |
-| sûreté |  |  |  |  |  |  |  |  |  |
-| 006 - Stratégie, excellence scientif. et | 4 460 | 1 542 | 1 662 | 0 | 0 | 0 | 0 | 6 002 | 6 122 |
-| + | 3 584 | 1 228 | 1 568 | 0 | 0 | 1 | 1 | 4 813 | 5 153 |
-| tech. |  |  |  |  |  |  |  |  |  |
-| 007 - Mises à disposition | 4 039 | 0 | 0 | 0 | 0 | 0 | 0 | 4 039 | 4 039 |
-| + | 4 230 | 0 | 0 | 0 | 0 | 0 | 0 | 4 230 | 4 230 |
-| CDC - Autre immobilier | 1 910 | 24 055 | 21 375 | 0 | 0 | 4 336 | 2 181 | 30 300 | 25 465 |
-| + | 2 688 | 26 026 | 21 437 | 0 | 0 | 1 815 | 698 | 30 529 | 24 823 |
-| CDC - Feusmétal | 102 | 200 | 800 | 0 | 0 | 0 | 0 | 302 | 902 |
-| + | 0 | 675 | 1 240 | 0 | 0 | 27 | 0 | 702 | 1 240 |
-| CDC - Fonctionnement et support | 29 803 | 13 543 | 12 411 | 0 | 0 | 647 | 1 148 | 43 993 | 43 362 |
-| + | 42 919 | 12 843 | 13 244 | 0 | 0 | 117 | 345 | 55 879 | 56 508 |
-| CDC - Informatique | 2 968 | 23 999 | 13 360 | 0 | 0 | 1 450 | 1 190 | 28 417 | 17 518 |
-| + | 3 286 | 22 165 | 20 709 | 0 | 0 | 478 | 347 | 25 929 | 24 342 |
-| CDC - Schéma directeur immobilier | 335 | 795 | 1 647 | 0 | 0 | 0 | 9 830 | 1 130 | 11 812 |
-| + | 431 | 950 | 1 839 | 0 | 0 | 1 233 | 10 425 | 2 614 | 12 695 |
-| Total | 167 754 | 113 844 | 109 257 | 0 | 0 | 20 629 | 30 286 | 302 227 | 307 297 |
-| + | 177 670 | 135 937 | 123 630 | 0 | 0 | 22 510 | 25 624 | 336 117 | 326 924 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 001 - Sûreté radioprotection des installations | Budget initial | 67 463 | 21 744 | 29 810 | 0 | 0 | 8 701 | 5 967 | 97 908 | 103 240 |
+| + | Compte financier * | 64 715 | 36 402 | 31 744 | 0 | 0 | 8 093 | 6 223 | 109 210 | 102 682 |
+| 002 - Sécurité, non-prolifération | Budget initial | 8 192 | 3 220 | 2 644 | 0 | 0 | 95 | 95 | 11 507 | 10 930 |
+| + | Compte financier * | 7 620 | 3 307 | 2 013 | 0 | 0 | 451 | 308 | 11 378 | 9 941 |
+| 003 - Radioprotection homme environnement | Budget initial | 38 954 | 19 298 | 20 170 | 0 | 0 | 4 235 | 7 910 | 62 488 | 67 034 |
+| + | Compte financier * | 38 157 | 23 377 | 23 027 | 0 | 0 | 9 904 | 6 543 | 71 438 | 67 727 |
+| 004 - Crise et post-accidentel | Budget initial | 5 406 | 2 496 | 2 517 | 0 | 0 | 1 140 | 1 940 | 9 042 | 9 863 |
+| + | Compte financier * | 5 327 | 3 606 | 3 451 | 0 | 0 | 376 | 726 | 9 309 | 9 504 |
+| 005 - Transparence, ouv société, culture sûreté | Budget initial | 4 121 | 2 953 | 2 863 | 0 | 0 | 25 | 25 | 7 099 | 7 009 |
+| + | Compte financier * | 4 713 | 5 358 | 3 358 | 0 | 0 | 15 | 8 | 10 086 | 8 079 |
+| 006 - Stratégie, excellence scientif. et tech. | Budget initial | 4 460 | 1 542 | 1 662 | 0 | 0 | 0 | 0 | 6 002 | 6 122 |
+| + | Compte financier * | 3 584 | 1 228 | 1 568 | 0 | 0 | 1 | 1 | 4 813 | 5 153 |
+| 007 - Mises à disposition | Budget initial | 4 039 | 0 | 0 | 0 | 0 | 0 | 0 | 4 039 | 4 039 |
+| + | Compte financier * | 4 230 | 0 | 0 | 0 | 0 | 0 | 0 | 4 230 | 4 230 |
+| CDC - Autre immobilier | Budget initial | 1 910 | 24 055 | 21 375 | 0 | 0 | 4 336 | 2 181 | 30 300 | 25 465 |
+| + | Compte financier * | 2 688 | 26 026 | 21 437 | 0 | 0 | 1 815 | 698 | 30 529 | 24 823 |
+| CDC - Feusmétal | Budget initial | 102 | 200 | 800 | 0 | 0 | 0 | 0 | 302 | 902 |
+| + | Compte financier * | 0 | 675 | 1 240 | 0 | 0 | 27 | 0 | 702 | 1 240 |
+| CDC - Fonctionnement et support | Budget initial | 29 803 | 13 543 | 12 411 | 0 | 0 | 647 | 1 148 | 43 993 | 43 362 |
+| + | Compte financier * | 42 919 | 12 843 | 13 244 | 0 | 0 | 117 | 345 | 55 879 | 56 508 |
+| CDC - Informatique | Budget initial | 2 968 | 23 999 | 13 360 | 0 | 0 | 1 450 | 1 190 | 28 417 | 17 518 |
+| + | Compte financier * | 3 286 | 22 165 | 20 709 | 0 | 0 | 478 | 347 | 25 929 | 24 342 |
+| CDC - Schéma directeur immobilier | Budget initial | 335 | 795 | 1 647 | 0 | 0 | 0 | 9 830 | 1 130 | 11 812 |
+| + | Compte financier * | 431 | 950 | 1 839 | 0 | 0 | 1 233 | 10 425 | 2 614 | 12 695 |
+| Total | Budget initial | 167 754 | 113 844 | 109 257 | 0 | 0 | 20 629 | 30 286 | 302 227 | 307 297 |
+| + | Compte financier * | 177 670 | 135 937 | 123 630 | 0 | 0 | 22 510 | 25 624 | 336 117 | 326 924 |
 
 * Voté
 <!-- /tableau -->
@@ -20273,23 +20237,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p528-t403 pages=528 unite="(en milliers d'euros)" -->
+<!-- tableau id=p528-t403 pages=528 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ENSEIGNEMENT | 10 245 | 2 619 | 2 619 | 0 | 0 | 0 | 0 | 12 864 | 12 864 |
-| + | 9 410 | 3 216 | 2 945 | 0 | 0 | 0 | 0 | 12 626 | 12 355 |
-| FONCTION SUPPORT | 6 147 | 4 737 | 4 312 | 0 | 0 | 1 157 | 789 | 12 041 | 11 248 |
-| + | 5 550 | 3 570 | 3 870 | 0 | 0 | 996 | 583 | 10 116 | 10 004 |
-| FORMATION | 1 014 | 122 | 122 | 0 | 0 | 0 | 0 | 1 136 | 1 136 |
-| CONTINUE | 1 075 | 111 | 111 | 0 | 0 | 0 | 0 | 1 186 | 1 186 |
-| IMMOBILIER | 0 | 1 439 | 1 830 | 0 | 0 | 241 | 512 | 1 680 | 2 342 |
-| + | 0 | 1 254 | 1 475 | 0 | 0 | 0 | 59 | 1 254 | 1 534 |
-| RECHERCHE | 6 154 | 1 475 | 1 514 | 0 | 0 | 77 | 77 | 7 706 | 7 745 |
-| + | 6 312 | 1 022 | 971 | 0 | 0 | 96 | 104 | 7 429 | 7 386 |
-| Total | 23 560 | 10 392 | 10 397 | 0 | 0 | 1 475 | 1 378 | 35 427 | 35 335 |
-| + | 22 347 | 9 173 | 9 372 | 0 | 0 | 1 092 | 745 | 32 611 | 32 464 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSEIGNEMENT | Budget initial | 10 245 | 2 619 | 2 619 | 0 | 0 | 0 | 0 | 12 864 | 12 864 |
+| + | Compte financier * | 9 410 | 3 216 | 2 945 | 0 | 0 | 0 | 0 | 12 626 | 12 355 |
+| FONCTION SUPPORT | Budget initial | 6 147 | 4 737 | 4 312 | 0 | 0 | 1 157 | 789 | 12 041 | 11 248 |
+| + | Compte financier * | 5 550 | 3 570 | 3 870 | 0 | 0 | 996 | 583 | 10 116 | 10 004 |
+| FORMATION |  | 1 014 | 122 | 122 | 0 | 0 | 0 | 0 | 1 136 | 1 136 |
+| CONTINUE |  | 1 075 | 111 | 111 | 0 | 0 | 0 | 0 | 1 186 | 1 186 |
+| IMMOBILIER | Budget initial | 0 | 1 439 | 1 830 | 0 | 0 | 241 | 512 | 1 680 | 2 342 |
+| + | Compte financier * | 0 | 1 254 | 1 475 | 0 | 0 | 0 | 59 | 1 254 | 1 534 |
+| RECHERCHE | Budget initial | 6 154 | 1 475 | 1 514 | 0 | 0 | 77 | 77 | 7 706 | 7 745 |
+| + | Compte financier * | 6 312 | 1 022 | 971 | 0 | 0 | 96 | 104 | 7 429 | 7 386 |
+| Total | Budget initial | 23 560 | 10 392 | 10 397 | 0 | 0 | 1 475 | 1 378 | 35 427 | 35 335 |
+| + | Compte financier * | 22 347 | 9 173 | 9 372 | 0 | 0 | 1 092 | 745 | 32 611 | 32 464 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -20599,21 +20563,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p536-t410 pages=536 unite="(en milliers d'euros)" -->
+<!-- tableau id=p536-t410 pages=536 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Formation | 108 720 | 30 956 | 32 314 | 0 | 0 | 1 948 | 1 931 | 141 624 | 142 965 |
-| + | 105 935 | 31 290 | 30 767 | 0 | 0 | 1 194 | 1 057 | 138 418 | 137 759 |
-| Recherche et innovation | 171 446 | 37 171 | 33 897 | 0 | 0 | 13 026 | 13 821 | 221 643 | 219 164 |
-| + | 158 801 | 34 603 | 34 603 | 0 | 0 | 11 227 | 10 967 | 204 630 | 204 370 |
-| Support | 51 781 | 50 286 | 53 906 | 0 | 0 | 34 694 | 30 806 | 136 761 | 136 493 |
-| + | 49 200 | 54 885 | 50 874 | 0 | 0 | 31 979 | 25 015 | 136 064 | 125 089 |
-| Vie étudiante | 2 782 | 9 652 | 9 544 | 5 852 | 5 852 | 740 | 3 223 | 19 026 | 21 401 |
-| + | 3 441 | 8 271 | 8 634 | 6 722 | 6 722 | 780 | 3 378 | 19 214 | 22 175 |
-| Total | 334 729 | 128 065 | 129 661 | 5 852 | 5 852 | 50 409 | 49 781 | 519 054 | 520 023 |
-| + | 317 376 | 129 048 | 124 879 | 6 722 | 6 722 | 45 180 | 40 417 | 498 326 | 489 393 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Formation | Budget initial | 108 720 | 30 956 | 32 314 | 0 | 0 | 1 948 | 1 931 | 141 624 | 142 965 |
+| + | Compte financier * | 105 935 | 31 290 | 30 767 | 0 | 0 | 1 194 | 1 057 | 138 418 | 137 759 |
+| Recherche et innovation | Budget initial | 171 446 | 37 171 | 33 897 | 0 | 0 | 13 026 | 13 821 | 221 643 | 219 164 |
+| + | Compte financier * | 158 801 | 34 603 | 34 603 | 0 | 0 | 11 227 | 10 967 | 204 630 | 204 370 |
+| Support | Budget initial | 51 781 | 50 286 | 53 906 | 0 | 0 | 34 694 | 30 806 | 136 761 | 136 493 |
+| + | Compte financier * | 49 200 | 54 885 | 50 874 | 0 | 0 | 31 979 | 25 015 | 136 064 | 125 089 |
+| Vie étudiante | Budget initial | 2 782 | 9 652 | 9 544 | 5 852 | 5 852 | 740 | 3 223 | 19 026 | 21 401 |
+| + | Compte financier * | 3 441 | 8 271 | 8 634 | 6 722 | 6 722 | 780 | 3 378 | 19 214 | 22 175 |
+| Total | Budget initial | 334 729 | 128 065 | 129 661 | 5 852 | 5 852 | 50 409 | 49 781 | 519 054 | 520 023 |
+| + | Compte financier * | 317 376 | 129 048 | 124 879 | 6 722 | 6 722 | 45 180 | 40 417 | 498 326 | 489 393 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -22919,27 +22883,27 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p598-t656 pages=598-599 unite="(en milliers d'euros)" -->
+<!-- tableau id=p598-t656 pages=598-599 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Formation initiale | 20 409 | 19 434 | 19 099 | 0 | 0 | 2 052 | 2 095 | 41 895 | 41 604 |
-| + | 19 151 | 17 264 | 15 784 | 0 | 0 | 1 191 | 1 212 | 37 606 | 36 146 |
-| Gouvernance | 12 113 | 21 237 | 20 863 | 0 | 0 | 5 643 | 7 321 | 38 993 | 40 297 |
-| + | 12 796 | 22 106 | 21 330 | 0 | 0 | 3 658 | 4 870 | 38 560 | 38 997 |
-| Immobilier | 1 787 | 36 265 | 34 415 | 0 | 0 | 37 520 | 39 501 | 75 572 | 75 702 |
-| + | 1 954 | 32 637 | 33 186 | 0 | 0 | 12 404 | 21 747 | 46 995 | 56 887 |
-| Plateau technique | 15 854 | 15 977 | 15 998 | 0 | 0 | 5 374 | 5 822 | 37 206 | 37 675 |
-| + | 16 147 | 16 090 | 15 185 | 0 | 0 | 3 792 | 2 215 | 36 029 | 33 546 |
-| Prestations de service | 11 576 | 19 855 | 19 832 | 0 | 0 | 1 079 | 1 164 | 32 510 | 32 572 |
-| + | 10 152 | 18 813 | 18 543 | 0 | 0 | 1 900 | 1 038 | 30 865 | 29 733 |
-| Recherche | 19 112 | 14 484 | 14 598 | 0 | 0 | 3 686 | 3 797 | 37 282 | 37 507 |
-| + | 16 805 | 12 079 | 10 691 | 0 | 0 | 1 769 | 2 828 | 30 653 | 30 323 |
-| Vie étudiante | 114 | 1 306 | 1 273 | 0 | 0 | 0 | 0 | 1 420 | 1 387 |
-| + | 136 | 1 769 | 1 524 | 0 | 0 | 2 | 1 | 1 906 | 1 661 |
-| Total | 80 966 | 128 559 | 126 079 | 0 | 0 | 55 354 | 59 700 | 264 878 | 266 744 |
-| + | 77 139 | 120 758 | 116 244 | 0 | 0 | 24 717 | 33 909 | 222 614 | 227 292 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Formation initiale | Budget initial | 20 409 | 19 434 | 19 099 | 0 | 0 | 2 052 | 2 095 | 41 895 | 41 604 |
+| + | Compte financier * | 19 151 | 17 264 | 15 784 | 0 | 0 | 1 191 | 1 212 | 37 606 | 36 146 |
+| Gouvernance | Budget initial | 12 113 | 21 237 | 20 863 | 0 | 0 | 5 643 | 7 321 | 38 993 | 40 297 |
+| + | Compte financier * | 12 796 | 22 106 | 21 330 | 0 | 0 | 3 658 | 4 870 | 38 560 | 38 997 |
+| Immobilier | Budget initial | 1 787 | 36 265 | 34 415 | 0 | 0 | 37 520 | 39 501 | 75 572 | 75 702 |
+| + | Compte financier * | 1 954 | 32 637 | 33 186 | 0 | 0 | 12 404 | 21 747 | 46 995 | 56 887 |
+| Plateau technique | Budget initial | 15 854 | 15 977 | 15 998 | 0 | 0 | 5 374 | 5 822 | 37 206 | 37 675 |
+| + | Compte financier * | 16 147 | 16 090 | 15 185 | 0 | 0 | 3 792 | 2 215 | 36 029 | 33 546 |
+| Prestations de service | Budget initial | 11 576 | 19 855 | 19 832 | 0 | 0 | 1 079 | 1 164 | 32 510 | 32 572 |
+| + | Compte financier * | 10 152 | 18 813 | 18 543 | 0 | 0 | 1 900 | 1 038 | 30 865 | 29 733 |
+| Recherche | Budget initial | 19 112 | 14 484 | 14 598 | 0 | 0 | 3 686 | 3 797 | 37 282 | 37 507 |
+| + | Compte financier * | 16 805 | 12 079 | 10 691 | 0 | 0 | 1 769 | 2 828 | 30 653 | 30 323 |
+| Vie étudiante | Budget initial | 114 | 1 306 | 1 273 | 0 | 0 | 0 | 0 | 1 420 | 1 387 |
+| + | Compte financier * | 136 | 1 769 | 1 524 | 0 | 0 | 2 | 1 | 1 906 | 1 661 |
+| Total | Budget initial | 80 966 | 128 559 | 126 079 | 0 | 0 | 55 354 | 59 700 | 264 878 | 266 744 |
+| + | Compte financier * | 77 139 | 120 758 | 116 244 | 0 | 0 | 24 717 | 33 909 | 222 614 | 227 292 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

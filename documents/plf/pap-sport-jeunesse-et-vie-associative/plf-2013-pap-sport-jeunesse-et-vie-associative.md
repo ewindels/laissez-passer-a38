@@ -1083,16 +1083,15 @@ Les montants présentés ci-après par action intègrent ces transferts.
 
 Un contrat de partenariat public-privé, signé par l’État et le groupement Sport Partenariat le 21 décembre 2006, est entré en vigueur le 9 janvier 2007 pour une durée de trente ans. Ce contrat porte sur la rénovation, l’exploitation, la gestion et la maintenance des bâtiments de la partie nord de l’INSEP.
 
-<!-- tableau id=p039-t253 pages=39 unite="(en millions d’euros)" -->
-| Autorisations d’engagement | 2012 et avant | 2013 | 2014 et après | Total |
-| --- | --- | --- | --- | --- |
-| Crédits de paiement |  |  |  |  |
-| › Investissement | 84 | 0 | 15 | 99 |
-| + | 32 | 1 | 56 | 89 |
-| ›› Fonctionnement | 31 | 8 | 184 | 223 |
-| + | 31 | 8 | 184 | 223 |
-| ›› Financement | 9 | 3 | 44 | 56 |
-| + | 9 | 3 | 44 | 56 |
+<!-- tableau id=p039-t253 pages=39 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2012 et avant | 2013 | 2014 et après | Total |
+| --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 84 | 0 | 15 | 99 |
+| + | Crédits de paiement | 32 | 1 | 56 | 89 |
+| › Fonctionnement | Autorisations d’engagement | 31 | 8 | 184 | 223 |
+| + | Crédits de paiement | 31 | 8 | 184 | 223 |
+| › Financement | Autorisations d’engagement | 9 | 3 | 44 | 56 |
+| + | Crédits de paiement | 9 | 3 | 44 | 56 |
 <!-- /tableau -->
 
 La colonne « 2012 et avant » du tableau comprend les dépenses réalisées des années 2006 à 2012. A noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit (cf. texte ci-après). Périmètre du projet et son état d’avancement

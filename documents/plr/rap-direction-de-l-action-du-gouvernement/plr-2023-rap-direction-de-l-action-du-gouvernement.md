@@ -188,17 +188,17 @@ L’Autorité de régulation de la communication audiovisuelle et numérique (AR
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p009-t619 pages=9 unite="(en millions d'euros)" -->
+<!-- tableau id=p009-t619 pages=9 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Indépendance et compétitivité | 0 | 1 |
-| + | 0 | 2 |
-| 129 Coordination du travail gouvernemental | 0 | 1 |
-| + | 0 | 2 |
-| Total | 0 | 1 |
-| + | 0 | 2 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Indépendance et compétitivité | AE | 0 | 1 |
+| + | CP | 0 | 2 |
+| 129 Coordination du travail gouvernemental | AE | 0 | 1 |
+| + | CP | 0 | 2 |
+| Total | AE | 0 | 1 |
+| + | CP | 0 | 2 |
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -3856,21 +3856,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p099-t141 pages=99 unite="(en milliers d'euros)" -->
+<!-- tableau id=p099-t141 pages=99 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fédérer la communauté | 0 | 0 | 0 | 30 | 30 | 0 | 0 | 30 | 30 |
-| + | 0 | 0 | 0 | 30 | 30 | 0 | 0 | 30 | 30 |
-| Former | 0 | 3 577 | 3 712 | 0 | 0 | 0 | 0 | 3 577 | 3 712 |
-| + | 0 | 3 867 | 3 540 | 0 | 0 | 0 | 0 | 3 867 | 3 540 |
-| Gérer | 5 796 | 2 238 | 2 258 | 0 | 0 | 185 | 185 | 8 219 | 8 239 |
-| + | 5 716 | 2 181 | 2 206 | 0 | 0 | 153 | 180 | 8 050 | 8 102 |
-| Informer | 0 | 105 | 105 | 8 | 8 | 0 | 0 | 113 | 113 |
-| + | 0 | 135 | 118 | 6 | 6 | 0 | 0 | 141 | 124 |
-| Total | 5 796 | 5 919 | 6 074 | 38 | 38 | 185 | 185 | 11 939 | 12 093 |
-| + | 5 716 | 6 184 | 5 864 | 36 | 36 | 153 | 180 | 12 088 | 11 796 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fédérer la communauté | Budget initial | 0 | 0 | 0 | 30 | 30 | 0 | 0 | 30 | 30 |
+| + | Compte financier * | 0 | 0 | 0 | 30 | 30 | 0 | 0 | 30 | 30 |
+| Former | Budget initial | 0 | 3 577 | 3 712 | 0 | 0 | 0 | 0 | 3 577 | 3 712 |
+| + | Compte financier * | 0 | 3 867 | 3 540 | 0 | 0 | 0 | 0 | 3 867 | 3 540 |
+| Gérer | Budget initial | 5 796 | 2 238 | 2 258 | 0 | 0 | 185 | 185 | 8 219 | 8 239 |
+| + | Compte financier * | 5 716 | 2 181 | 2 206 | 0 | 0 | 153 | 180 | 8 050 | 8 102 |
+| Informer | Budget initial | 0 | 105 | 105 | 8 | 8 | 0 | 0 | 113 | 113 |
+| + | Compte financier * | 0 | 135 | 118 | 6 | 6 | 0 | 0 | 141 | 124 |
+| Total | Budget initial | 5 796 | 5 919 | 6 074 | 38 | 38 | 185 | 185 | 11 939 | 12 093 |
+| + | Compte financier * | 5 716 | 6 184 | 5 864 | 36 | 36 | 153 | 180 | 12 088 | 11 796 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4091,19 +4091,19 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p104-t397 pages=104 unite="(en milliers d'euros)" -->
+<!-- tableau id=p104-t397 pages=104 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Observation | 1 706 | 671 | 1 938 | 0 | 0 | 0 | 0 | 2 377 | 3 644 |
-| + | 1 320 | 747 | 1 812 | 0 | 0 | 0 | 0 | 2 067 | 3 133 |
-| Support | 273 | 333 | 333 | 0 | 0 | 300 | 300 | 905 | 905 |
-| + | 372 | 555 | 322 | 0 | 0 | 173 | 113 | 1 099 | 807 |
-| Valorisation | 485 | 107 | 107 | 0 | 0 | 0 | 0 | 592 | 592 |
-| + | 609 | 92 | 91 | 0 | 0 | 0 | 0 | 700 | 699 |
-| Total | 2 464 | 1 111 | 2 378 | 0 | 0 | 300 | 300 | 3 874 | 5 142 |
-| + | 2 300 | 1 394 | 2 225 | 0 | 0 | 173 | 113 | 3 867 | 4 639 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Observation | Budget initial | 1 706 | 671 | 1 938 | 0 | 0 | 0 | 0 | 2 377 | 3 644 |
+| + | Compte financier * | 1 320 | 747 | 1 812 | 0 | 0 | 0 | 0 | 2 067 | 3 133 |
+| Support | Budget initial | 273 | 333 | 333 | 0 | 0 | 300 | 300 | 905 | 905 |
+| + | Compte financier * | 372 | 555 | 322 | 0 | 0 | 173 | 113 | 1 099 | 807 |
+| Valorisation | Budget initial | 485 | 107 | 107 | 0 | 0 | 0 | 0 | 592 | 592 |
+| + | Compte financier * | 609 | 92 | 91 | 0 | 0 | 0 | 0 | 700 | 699 |
+| Total | Budget initial | 2 464 | 1 111 | 2 378 | 0 | 0 | 300 | 300 | 3 874 | 5 142 |
+| + | Compte financier * | 2 300 | 1 394 | 2 225 | 0 | 0 | 173 | 113 | 3 867 | 4 639 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

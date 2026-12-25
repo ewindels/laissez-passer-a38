@@ -1518,15 +1518,15 @@ Le deuxième tableau ci-dessus présente un bilan de l’opération en termes de
 
 Dans le tableau ci-dessous, qui présente la dépense complète par nature, la colonne «2015 et avant» comprend les dépenses réalisées des années 2006 à 2015. À noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit (cf. texte ci-après).
 
-<!-- tableau id=p049-t654 pages=49 -->
-| AE CP | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 84 438 799 | 84 438 799 | 0 | 0 | 0 |  | 0 | 0 | 13 464 362 |
-| + | 35 027 866 | 35 027 866 | 1 544 884 | 1 544 884 | 1 614 698 | 1 614 698 | 1 687 872 | 1 764 565 | 45 463 276 |
-| Fonctionnement | 61 157 447 | 61 157 447 | 8 907 233 | 8 907 233 | 8 884 083 | 8 884 083 | 8 492 943 | 8 492 943 | 144 380 031 |
-| + | 60 707 447 | 60 707 447 | 9 057 233 | 9 057 233 | 9 034 083 | 9 034 083 | 8 642 943 | 8 492 943 | 144 380 031 |
-| Financement | 16 216 694 | 16 216 694 | 2 752 714 | 2 752 714 | 2 682 899 | 2 682 899 | 2 609 725 | 2 533 033 | 27 595 885 |
-| + | 16 216 694 | 16 216 694 | 2 752 714 | 2 752 714 | 2 682 899 | 2 682 899 | 2 609 725 | 2 533 033 | 27 595 885 |
+<!-- tableau id=p049-t654 pages=49 lignes=AE|CP -->
+|  |  | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 84 438 799 | 84 438 799 | 0 | 0 | 0 |  | 0 | 0 | 13 464 362 |
+| + | CP | 35 027 866 | 35 027 866 | 1 544 884 | 1 544 884 | 1 614 698 | 1 614 698 | 1 687 872 | 1 764 565 | 45 463 276 |
+| Fonctionnement | AE | 61 157 447 | 61 157 447 | 8 907 233 | 8 907 233 | 8 884 083 | 8 884 083 | 8 492 943 | 8 492 943 | 144 380 031 |
+| + | CP | 60 707 447 | 60 707 447 | 9 057 233 | 9 057 233 | 9 034 083 | 9 034 083 | 8 642 943 | 8 492 943 | 144 380 031 |
+| Financement | AE | 16 216 694 | 16 216 694 | 2 752 714 | 2 752 714 | 2 682 899 | 2 682 899 | 2 609 725 | 2 533 033 | 27 595 885 |
+| + | CP | 16 216 694 | 16 216 694 | 2 752 714 | 2 752 714 | 2 682 899 | 2 682 899 | 2 609 725 | 2 533 033 | 27 595 885 |
 <!-- /tableau -->
 
 <!-- p. 50 -->

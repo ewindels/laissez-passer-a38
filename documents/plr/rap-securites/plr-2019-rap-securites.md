@@ -2414,15 +2414,15 @@ L’opération de Meaux comprend la construction d’une annexe des services de 
 <!-- p. 66 -->
 <!-- entete-page: 66 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-<!-- tableau id=p066-t126 pages=66 -->
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 285 824 | 34 285 824 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 12 716 826 | 12 716 826 | 1 882 726 | 1 882 726 | 1 964 955 | 1 971 526 | 2 058 592 | 2 157 740 | 13 542 260 |
-| Fonctionnement | 6 763 918 | 6 763 918 | 697 420 | 697 420 | 839 947 | 839 946 | 868 925 | 898 903 | 2 701 097 |
-| + | 6 763 918 | 6 763 918 | 697 420 | 697 420 | 839 947 | 839 946 | 868 925 | 898 903 | 2 701 097 |
-| Financement | 10 992 231 | 10 992 231 | 846 521 | 846 521 | 745 758 | 745 757 | 662 731 | 574 407 | 1 925 593 |
-| + | 10 992 231 | 10 992 231 | 846 521 | 846 521 | 745 758 | 745 757 | 662 731 | 574 407 | 1 925 593 |
+<!-- tableau id=p066-t126 pages=66 lignes=AE|CP -->
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 34 285 824 | 34 285 824 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 12 716 826 | 12 716 826 | 1 882 726 | 1 882 726 | 1 964 955 | 1 971 526 | 2 058 592 | 2 157 740 | 13 542 260 |
+| Fonctionnement | AE | 6 763 918 | 6 763 918 | 697 420 | 697 420 | 839 947 | 839 946 | 868 925 | 898 903 | 2 701 097 |
+| + | CP | 6 763 918 | 6 763 918 | 697 420 | 697 420 | 839 947 | 839 946 | 868 925 | 898 903 | 2 701 097 |
+| Financement | AE | 10 992 231 | 10 992 231 | 846 521 | 846 521 | 745 758 | 745 757 | 662 731 | 574 407 | 1 925 593 |
+| + | CP | 10 992 231 | 10 992 231 | 846 521 | 846 521 | 745 758 | 745 757 | 662 731 | 574 407 | 1 925 593 |
 <!-- /tableau -->
 
 ### AOT-LOA / MONTEREAU, CHATEAU-THIERRY, VOIRON ET MEYZIEU
@@ -2435,15 +2435,15 @@ L’opération de Voiron, pour un montant total de 15,3 M€ TTC, comprend la co
 
 L’opération de Meyzieu concerne la construction d’un commissariat de police de 2 324 m² de SHON, pour 90 agents, pour une dépense totale de 16,3M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
-<!-- tableau id=p066-t565 pages=66 -->
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 41 019 970 | 41 019 970 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 15 006 719 | 15 006 719 | 228 957 | 1 704 186 | 2 409 026 | 2 276 389 | 2 493 358 | 2 504 555 | 16 395 445 |
-| Fonctionnement | 5 274 058 | 5 274 058 | 583 475 | 435 732 | 560 103 | 593 568 | 601 040 | 613 756 | 3 586 244 |
-| + | 5 274 058 | 5 274 058 | 583 475 | 435 732 | 560 103 | 593 568 | 601 040 | 613 756 | 3 586 244 |
-| Financement | 9 029 090 | 9 029 090 | 950 211 | 696 351 | 857 566 | 887 695 | 853 665 | 808 239 | 2 891 761 |
-| + | 9 029 090 | 9 029 090 | 950 211 | 696 351 | 857 566 | 887 695 | 853 665 | 808 239 | 2 891 761 |
+<!-- tableau id=p066-t565 pages=66 lignes=AE|CP -->
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 41 019 970 | 41 019 970 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 15 006 719 | 15 006 719 | 228 957 | 1 704 186 | 2 409 026 | 2 276 389 | 2 493 358 | 2 504 555 | 16 395 445 |
+| Fonctionnement | AE | 5 274 058 | 5 274 058 | 583 475 | 435 732 | 560 103 | 593 568 | 601 040 | 613 756 | 3 586 244 |
+| + | CP | 5 274 058 | 5 274 058 | 583 475 | 435 732 | 560 103 | 593 568 | 601 040 | 613 756 | 3 586 244 |
+| Financement | AE | 9 029 090 | 9 029 090 | 950 211 | 696 351 | 857 566 | 887 695 | 853 665 | 808 239 | 2 891 761 |
+| + | CP | 9 029 090 | 9 029 090 | 950 211 | 696 351 | 857 566 | 887 695 | 853 665 | 808 239 | 2 891 761 |
 <!-- /tableau -->
 
 ### AOT-LOA / MULHOUSE
@@ -2453,51 +2453,51 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à
 <!-- p. 67 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 67 -->
 
-<!-- tableau id=p067-t140 pages=67 -->
+<!-- tableau id=p067-t140 pages=67 lignes=AE|CP -->
 La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30 700 000 | 30 700 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 2 069 318 | 2 069 318 | 406 573 | 406 573 | 420 580 | 315 011 | 530 499 | 429 800 | 26 970 200 |
-| Fonctionnement | 10 005 375 | 10 005 375 | 0 | 0 | 183 397 | 273 298 | 182 199 | 182 199 | 1 217 801 |
-| + | 1 233 178 | 1 233 178 | 179 384 | 179 384 | 183 397 | 273 298 | 182 199 | 182 199 | 10 017 801 |
-| Financement | 40 500 000 | 40 500 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 7 496 248 | 7 496 248 | 1 271 611 | 1 271 611 | 1 259 434 | 945 739 | 1 570 750 | 1 240 506 | 27 959 494 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 30 700 000 | 30 700 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 2 069 318 | 2 069 318 | 406 573 | 406 573 | 420 580 | 315 011 | 530 499 | 429 800 | 26 970 200 |
+| Fonctionnement | AE | 10 005 375 | 10 005 375 | 0 | 0 | 183 397 | 273 298 | 182 199 | 182 199 | 1 217 801 |
+| + | CP | 1 233 178 | 1 233 178 | 179 384 | 179 384 | 183 397 | 273 298 | 182 199 | 182 199 | 10 017 801 |
+| Financement | AE | 40 500 000 | 40 500 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 7 496 248 | 7 496 248 | 1 271 611 | 1 271 611 | 1 259 434 | 945 739 | 1 570 750 | 1 240 506 | 27 959 494 |
 <!-- /tableau -->
 
 ### AOT-LOA / SAINT LOUIS
 
 L’opération de Saint Louis correspond à la construction d’un hôtel de police pour 65 agents. Cet immeuble de 1  700 m² de surface hors œuvre nette, pour un montant de 11,8 M€ a été livré le 1er mars 2011.
 
-<!-- tableau id=p067-t389 pages=67 -->
+<!-- tableau id=p067-t389 pages=67 lignes=AE|CP -->
 La convention cadre a été signée en 2007 et la LOA est conclue jusqu’en 2041.
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 5 050 000 | 5 050 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 452 966 | 452 966 | 84 235 | 84 235 | 89 272 | 157 034 | 93 246 | 98 822 | 4 201 178 |
-| Fonctionnement | 1 821 840 | 1 821 840 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 414 811 | 414 811 | 64 603 | 64 603 | 64 089 | 66 431 | 67 040 | 67 040 | 1 132 960 |
-| Financement | 5 000 000 | 5 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 658 348 | 1 658 348 | 229 158 | 229 158 | 224 121 | 225 408 | 274 325 | 213 125 | 2 486 875 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 5 050 000 | 5 050 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 452 966 | 452 966 | 84 235 | 84 235 | 89 272 | 157 034 | 93 246 | 98 822 | 4 201 178 |
+| Fonctionnement | AE | 1 821 840 | 1 821 840 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 414 811 | 414 811 | 64 603 | 64 603 | 64 089 | 66 431 | 67 040 | 67 040 | 1 132 960 |
+| Financement | AE | 5 000 000 | 5 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 1 658 348 | 1 658 348 | 229 158 | 229 158 | 224 121 | 225 408 | 274 325 | 213 125 | 2 486 875 |
 <!-- /tableau -->
 
 ### AOT-LOA / SAINT-CYR AU MONT-D'OR
 
 L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² de SHON, comprend 50 chambres pour la partie résidence, 2 salles de 30 places (modulables) et un amphithéâtre de 50 places pour la partie formation. Le coût global est de 14,5 M€ TTC
 
-<!-- tableau id=p067-t661 pages=67 -->
+<!-- tableau id=p067-t661 pages=67 lignes=AE|CP -->
 La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 8 532 500 | 8 532 500 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 3 604 640 | 3 604 640 | 377 754 | 377 754 | 562 299 | 562 299 | 618 529 | 489 462 | 2 710 538 |
-| Fonctionnement | 1 195 584 | 1 195 584 | 311 320 | 311 320 | 175 091 | 302 389 | 153 163 | 129 911 | 470 089 |
-| + | 1 195 584 | 1 195 584 | 311 320 | 311 320 | 175 091 | 302 389 | 153 163 | 129 911 | 470 089 |
-| Financement | 2 703 122 | 2 703 122 | 412 623 | 412 623 | 140 060 | 140 060 | 137 060 | 134 060 | 365 940 |
-| + | 2 703 122 | 2 703 122 | 412 623 | 412 623 | 140 060 | 140 060 | 137 060 | 134 060 | 365 940 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 8 532 500 | 8 532 500 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 3 604 640 | 3 604 640 | 377 754 | 377 754 | 562 299 | 562 299 | 618 529 | 489 462 | 2 710 538 |
+| Fonctionnement | AE | 1 195 584 | 1 195 584 | 311 320 | 311 320 | 175 091 | 302 389 | 153 163 | 129 911 | 470 089 |
+| + | CP | 1 195 584 | 1 195 584 | 311 320 | 311 320 | 175 091 | 302 389 | 153 163 | 129 911 | 470 089 |
+| Financement | AE | 2 703 122 | 2 703 122 | 412 623 | 412 623 | 140 060 | 140 060 | 137 060 | 134 060 | 365 940 |
+| + | CP | 2 703 122 | 2 703 122 | 412 623 | 412 623 | 140 060 | 140 060 | 137 060 | 134 060 | 365 940 |
 <!-- /tableau -->
 
 <!-- p. 68 -->
@@ -2507,17 +2507,17 @@ La notification du contrat est intervenue en mai 2006 et le bâtiment a été li
 
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant actualisé de 17  M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011.
 
-<!-- tableau id=p068-t215 pages=68 -->
+<!-- tableau id=p068-t215 pages=68 lignes=AE|CP -->
 La convention cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 8 000 000 | 8 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 532 287 | 532 287 | 121 546 | 121 546 | 125 814 | 63 347 | 190 659 | 132 824 | 6 967 176 |
-| Fonctionnement | 1 000 000 | 1 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 327 263 | 327 263 | 16 244 | 16 244 | 16 239 | 8 161 | 24 602 | 16 401 | 583 599 |
-| Financement | 8 000 000 | 8 000 000 | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
-| + | 1 902 675 | 1 902 675 | 262 988 | 262 988 | 259 694 | 129 208 | 387 435 | 252 572 | 5 047 428 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 8 000 000 | 8 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 532 287 | 532 287 | 121 546 | 121 546 | 125 814 | 63 347 | 190 659 | 132 824 | 6 967 176 |
+| Fonctionnement | AE | 1 000 000 | 1 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 327 263 | 327 263 | 16 244 | 16 244 | 16 239 | 8 161 | 24 602 | 16 401 | 583 599 |
+| Financement | AE | 8 000 000 | 8 000 000 | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
+| + | CP | 1 902 675 | 1 902 675 | 262 988 | 262 988 | 259 694 | 129 208 | 387 435 | 252 572 | 5 047 428 |
 <!-- /tableau -->
 
 <!-- p. 69 -->
@@ -5980,17 +5980,17 @@ Mise à disposition du bien immobilier : 6 mai 2011 ;
 
 Partenaire : SAS Claude Decaen ;
 
-<!-- tableau id=p147-t672 pages=147 -->
+<!-- tableau id=p147-t672 pages=147 lignes=AE|CP -->
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 58 687 093 | 58 687 093 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 7 800 889 | 7 800 889 | 1 380 363 | 1 380 363 | 1 433 809 | 1 433 809 | 1 489 334 | 1 547 019 | 45 035 679 |
-| Fonctionnement | 13 762 052 | 13 762 052 | 607 519 | 604 519 | 616 337 | 671 014 | 630 498 | 644 984 | 21 076 418 |
-| + | 6 229 183 | 6 229 183 | 959 668 | 955 668 | 974 379 | 1 027 625 | 998 431 | 1 023 081 | 27 155 497 |
-| Financement | 14 177 280 | 14 177 280 | 2 001 450 | 2 001 450 | 1 948 054 | 1 948 054 | 1 892 529 | 1 834 843 | 20 346 993 |
-| + | 14 177 280 | 14 177 280 | 2 001 450 | 2 001 450 | 1 948 054 | 1 948 054 | 1 892 529 | 1 834 843 | 20 346 993 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 58 687 093 | 58 687 093 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 7 800 889 | 7 800 889 | 1 380 363 | 1 380 363 | 1 433 809 | 1 433 809 | 1 489 334 | 1 547 019 | 45 035 679 |
+| Fonctionnement | AE | 13 762 052 | 13 762 052 | 607 519 | 604 519 | 616 337 | 671 014 | 630 498 | 644 984 | 21 076 418 |
+| + | CP | 6 229 183 | 6 229 183 | 959 668 | 955 668 | 974 379 | 1 027 625 | 998 431 | 1 023 081 | 27 155 497 |
+| Financement | AE | 14 177 280 | 14 177 280 | 2 001 450 | 2 001 450 | 1 948 054 | 1 948 054 | 1 892 529 | 1 834 843 | 20 346 993 |
+| + | CP | 14 177 280 | 14 177 280 | 2 001 450 | 2 001 450 | 1 948 054 | 1 948 054 | 1 892 529 | 1 834 843 | 20 346 993 |
 <!-- /tableau -->
 
 <!-- p. 148 -->
@@ -6010,17 +6010,17 @@ Mise à disposition du bien immobilier : 19 janvier 2010 ;
 
 Partenaire : Centor 36 SNC ;
 
-<!-- tableau id=p148-t388 pages=148 -->
+<!-- tableau id=p148-t388 pages=148 lignes=AE|CP -->
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 650 414 | 34 650 414 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 915 094 | 915 094 | 360 350 | 360 350 | 430 579 | 324 226 | 501 367 | 585 238 | 31 964 139 |
-| Fonctionnement | 4 835 021 | 4 835 021 | 637 825 | 639 176 | 655 220 | 655 220 | 664 633 | 674 181 | 13 839 295 |
-| + | 4 835 021 | 4 835 021 | 637 825 | 639 176 | 655 220 | 491 415 | 664 633 | 674 181 | 14 003 100 |
-| Financement | 12 217 237 | 12 217 237 | 1 510 757 | 1 510 757 | 1 494 229 | 1 494 229 | 1 478 687 | 1 451 643 | 16 804 425 |
-| + | 12 217 237 | 12 217 237 | 1 510 757 | 1 510 757 | 1 494 229 | 1 119 380 | 1 478 687 | 1 451 643 | 17 179 274 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 34 650 414 | 34 650 414 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 915 094 | 915 094 | 360 350 | 360 350 | 430 579 | 324 226 | 501 367 | 585 238 | 31 964 139 |
+| Fonctionnement | AE | 4 835 021 | 4 835 021 | 637 825 | 639 176 | 655 220 | 655 220 | 664 633 | 674 181 | 13 839 295 |
+| + | CP | 4 835 021 | 4 835 021 | 637 825 | 639 176 | 655 220 | 491 415 | 664 633 | 674 181 | 14 003 100 |
+| Financement | AE | 12 217 237 | 12 217 237 | 1 510 757 | 1 510 757 | 1 494 229 | 1 494 229 | 1 478 687 | 1 451 643 | 16 804 425 |
+| + | CP | 12 217 237 | 12 217 237 | 1 510 757 | 1 510 757 | 1 494 229 | 1 119 380 | 1 478 687 | 1 451 643 | 17 179 274 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE LA VALETTE DU VAR – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -6042,15 +6042,15 @@ Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 <!-- p. 149 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 149 -->
 
-<!-- tableau id=p149-t126 pages=149 -->
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 44 783 982 | 44 783 982 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 2 107 323 | 2 107 323 | 779 854 | 779 854 | 816 399 | 816 399 | 853 191 | 895 930 | 39 331 285 |
-| Fonctionnement | 2 431 029 | 2 431 029 | 1 003 633 | 960 413 | 1 003 058 | 254 758 | 1 033 077 | 1 063 360 | 39 732 476 |
-| + | 2 431 029 | 2 431 029 | 1 003 633 | 960 413 | 1 003 058 | 255 311 | 1 033 077 | 1 063 360 | 39 731 923 |
-| Financement | 3 731 098 | 3 731 098 | 1 951 667 | 1 951 667 | 1 915 122 | 2 662 389 | 1 878 329 | 1 835 590 | 25 554 229 |
-| + | 3 731 098 | 3 731 098 | 1 951 667 | 1 951 667 | 1 915 122 | 2 662 389 | 1 878 329 | 1 835 590 | 25 554 229 |
+<!-- tableau id=p149-t126 pages=149 lignes=AE|CP -->
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 44 783 982 | 44 783 982 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 2 107 323 | 2 107 323 | 779 854 | 779 854 | 816 399 | 816 399 | 853 191 | 895 930 | 39 331 285 |
+| Fonctionnement | AE | 2 431 029 | 2 431 029 | 1 003 633 | 960 413 | 1 003 058 | 254 758 | 1 033 077 | 1 063 360 | 39 732 476 |
+| + | CP | 2 431 029 | 2 431 029 | 1 003 633 | 960 413 | 1 003 058 | 255 311 | 1 033 077 | 1 063 360 | 39 731 923 |
+| Financement | AE | 3 731 098 | 3 731 098 | 1 951 667 | 1 951 667 | 1 915 122 | 2 662 389 | 1 878 329 | 1 835 590 | 25 554 229 |
+| + | CP | 3 731 098 | 3 731 098 | 1 951 667 | 1 951 667 | 1 915 122 | 2 662 389 | 1 878 329 | 1 835 590 | 25 554 229 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -6067,17 +6067,17 @@ Mise à disposition du bien immobilier : 8 janvier 2010 ;
 
 Partenaire : DEXIA ;
 
-<!-- tableau id=p149-t517 pages=149 -->
+<!-- tableau id=p149-t517 pages=149 lignes=AE|CP -->
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 31 587 139 | 31 587 139 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 4 975 750 | 4 975 750 | 748 779 | 748 779 | 781 113 | 781 113 | 814 843 | 850 030 | 23 416 624 |
-| Fonctionnement | 5 474 758 | 5 474 458 | 20 346 | 20 953 | 20 738 | 333 447 | 20 738 | 21 152 | 2 648 442 |
-| + | 2 039 212 | 2 039 212 | 238 045 | 237 981 | 241 759 | 392 111 | 245 441 | 249 180 | 5 355 471 |
-| Financement | 9 967 726 | 9 967 726 | 1 119 155 | 1 119 155 | 1 086 822 | 1 086 822 | 1 053 091 | 1 017 905 | 10 206 203 |
-| + | 9 967 726 | 9 967 726 | 1 119 155 | 1 119 155 | 1 086 822 | 1 086 822 | 1 053 091 | 1 017 905 | 10 206 203 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 31 587 139 | 31 587 139 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 4 975 750 | 4 975 750 | 748 779 | 748 779 | 781 113 | 781 113 | 814 843 | 850 030 | 23 416 624 |
+| Fonctionnement | AE | 5 474 758 | 5 474 458 | 20 346 | 20 953 | 20 738 | 333 447 | 20 738 | 21 152 | 2 648 442 |
+| + | CP | 2 039 212 | 2 039 212 | 238 045 | 237 981 | 241 759 | 392 111 | 245 441 | 249 180 | 5 355 471 |
+| Financement | AE | 9 967 726 | 9 967 726 | 1 119 155 | 1 119 155 | 1 086 822 | 1 086 822 | 1 053 091 | 1 017 905 | 10 206 203 |
+| + | CP | 9 967 726 | 9 967 726 | 1 119 155 | 1 119 155 | 1 086 822 | 1 086 822 | 1 053 091 | 1 017 905 | 10 206 203 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE MULHOUSE - CONSTRUCTION D'UNE CASERNE DE GENDARMERIE
@@ -6097,17 +6097,17 @@ Mise à disposition du bien immobilier : Mai 2012 ;
 
 Partenaire : SAS Auréa ;
 
-<!-- tableau id=p150-t282 pages=150 -->
+<!-- tableau id=p150-t282 pages=150 lignes=AE|CP -->
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 20 359 449 | 20 359 449 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 2 003 895 | 2 003 895 | 408 762 | 408 762 | 428 935 | 428 935 | 450 104 | 472 317 | 16 595 436 |
-| Fonctionnement | 2 893 034 | 2 893 034 | 499 337 | 497 752 | 509 619 | 536 941 | 515 629 | 525 230 | 13 094 318 |
-| + | 2 893 034 | 2 893 034 | 499 337 | 497 752 | 509 619 | 536 941 | 515 629 | 525 230 | 13 094 138 |
-| Financement | 5 795 350 | 5 795 350 | 947 628 | 947 628 | 927 455 | 927 455 | 906 287 | 884 073 | 10 871 468 |
-| + | 5 795 350 | 5 795 350 | 947 628 | 947 628 | 927 455 | 927 455 | 906 287 | 884 073 | 10 871 468 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 20 359 449 | 20 359 449 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 2 003 895 | 2 003 895 | 408 762 | 408 762 | 428 935 | 428 935 | 450 104 | 472 317 | 16 595 436 |
+| Fonctionnement | AE | 2 893 034 | 2 893 034 | 499 337 | 497 752 | 509 619 | 536 941 | 515 629 | 525 230 | 13 094 318 |
+| + | CP | 2 893 034 | 2 893 034 | 499 337 | 497 752 | 509 619 | 536 941 | 515 629 | 525 230 | 13 094 138 |
+| Financement | AE | 5 795 350 | 5 795 350 | 947 628 | 947 628 | 927 455 | 927 455 | 906 287 | 884 073 | 10 871 468 |
+| + | CP | 5 795 350 | 5 795 350 | 947 628 | 947 628 | 927 455 | 927 455 | 906 287 | 884 073 | 10 871 468 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE SATHONAY-CAMP - CONSTRUCTION DU PÔLE REGIONAL LYONNAIS DE LA GENDARMERIE
@@ -6129,15 +6129,15 @@ Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 <!-- p. 151 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 151 -->
 
-<!-- tableau id=p151-t126 pages=151 -->
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 176 276 149 | 176 276 149 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 17 783 172 | 17 783 172 | 3 823 594 | 3 823 594 | 3 975 472 | 3 975 472 | 4 116 343 | 4 297 940 | 142 279 628 |
-| Fonctionnement | 37 150 475 | 37 150 475 | 2 064 500 | 1 077 171 | 1 094 261 | 1 312 460 | 1 116 146 | 1 138 469 | 59 851 197 |
-| + | 14 007 353 | 14 007 353 | 4 274 048 | 2 607 896 | 2 656 361 | 2 871 614 | 2 712 961 | 2 770 769 | 76 675 325 |
-| Financement | 36 413 387 | 36 413 387 | 6 499 560 | 6 499 560 | 6 347 682 | 6 347 682 | 6 206 811 | 6 025 213 | 71 925 819 |
-| + | 36 413 387 | 36 413 387 | 6 499 560 | 6 499 560 | 6 347 682 | 6 347 682 | 6 206 811 | 6 025 213 | 71 925 819 |
+<!-- tableau id=p151-t126 pages=151 lignes=AE|CP -->
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 176 276 149 | 176 276 149 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 17 783 172 | 17 783 172 | 3 823 594 | 3 823 594 | 3 975 472 | 3 975 472 | 4 116 343 | 4 297 940 | 142 279 628 |
+| Fonctionnement | AE | 37 150 475 | 37 150 475 | 2 064 500 | 1 077 171 | 1 094 261 | 1 312 460 | 1 116 146 | 1 138 469 | 59 851 197 |
+| + | CP | 14 007 353 | 14 007 353 | 4 274 048 | 2 607 896 | 2 656 361 | 2 871 614 | 2 712 961 | 2 770 769 | 76 675 325 |
+| Financement | AE | 36 413 387 | 36 413 387 | 6 499 560 | 6 499 560 | 6 347 682 | 6 347 682 | 6 206 811 | 6 025 213 | 71 925 819 |
+| + | CP | 36 413 387 | 36 413 387 | 6 499 560 | 6 499 560 | 6 347 682 | 6 347 682 | 6 206 811 | 6 025 213 | 71 925 819 |
 <!-- /tableau -->
 
 <!-- p. 152 -->

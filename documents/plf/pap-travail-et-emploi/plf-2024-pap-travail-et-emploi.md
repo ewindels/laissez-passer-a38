@@ -530,27 +530,27 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p020-t250 pages=20 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 102 – Accès et retour à l'emploi | 7 630 406 970 | 7 640 406 970 |  | 7 640 406 970 | 7 425 866 323 |
-| + | 7 433 076 187 | 7 443 076 187 |  | 7 443 076 187 | 7 432 175 317 |
-| › Autres dépenses (Hors titre 2) | 7 630 406 970 | 7 640 406 970 |  | 7 640 406 970 | 7 425 866 323 |
-| + | 7 433 076 187 | 7 443 076 187 |  | 7 443 076 187 | 7 432 175 317 |
-| 103 – Accompagnement des mutations économiques et développement de l'emploi | 11 898 191 930 | 11 888 191 930 |  | 11 888 191 930 | 14 555 906 927 |
-| + | 12 652 360 273 | 12 642 360 273 |  | 12 642 360 273 | 14 319 732 364 |
-| › Autres dépenses (Hors titre 2) | 11 898 191 930 | 11 888 191 930 |  | 11 888 191 930 | 14 555 906 927 |
-| + | 12 652 360 273 | 12 642 360 273 |  | 12 642 360 273 | 14 319 732 364 |
-| 111 – Amélioration de la qualité de l'emploi et des relations du travail | 73 747 840 | 73 747 840 |  | 73 747 840 | 184 617 840 |
-| + | 110 456 293 | 110 456 293 |  | 110 456 293 | 110 036 293 |
-| › Autres dépenses (Hors titre 2) | 73 747 840 | 73 747 840 |  | 73 747 840 | 184 617 840 |
-| + | 110 456 293 | 110 456 293 |  | 110 456 293 | 110 036 293 |
-| 155 – Conception, gestion et évaluation des politiques de l'emploi et du travail | 686 610 253 | 686 610 253 |  | 686 610 253 | 700 313 241 |
-| + | 681 074 041 | 681 074 041 |  | 681 074 041 | 699 040 576 |
-| › Dépenses de personnel (Titre 2) | 582 957 628 | 582 957 628 |  | 582 957 628 | 597 633 990 |
-| + | 582 957 628 | 582 957 628 |  | 582 957 628 | 597 633 990 |
-| › Autres dépenses (Hors titre 2) | 103 652 625 | 103 652 625 |  | 103 652 625 | 102 679 251 |
-| + | 98 116 413 | 98 116 413 |  | 98 116 413 | 101 406 586 |
+<!-- tableau id=p020-t250 pages=20 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 102 – Accès et retour à l'emploi | AE | 7 630 406 970 | 7 640 406 970 |  | 7 640 406 970 | 7 425 866 323 |
+| + | CP | 7 433 076 187 | 7 443 076 187 |  | 7 443 076 187 | 7 432 175 317 |
+| › Autres dépenses (Hors titre 2) | AE | 7 630 406 970 | 7 640 406 970 |  | 7 640 406 970 | 7 425 866 323 |
+| + | CP | 7 433 076 187 | 7 443 076 187 |  | 7 443 076 187 | 7 432 175 317 |
+| 103 – Accompagnement des mutations économiques et développement de l'emploi | AE | 11 898 191 930 | 11 888 191 930 |  | 11 888 191 930 | 14 555 906 927 |
+| + | CP | 12 652 360 273 | 12 642 360 273 |  | 12 642 360 273 | 14 319 732 364 |
+| › Autres dépenses (Hors titre 2) | AE | 11 898 191 930 | 11 888 191 930 |  | 11 888 191 930 | 14 555 906 927 |
+| + | CP | 12 652 360 273 | 12 642 360 273 |  | 12 642 360 273 | 14 319 732 364 |
+| 111 – Amélioration de la qualité de l'emploi et des relations du travail | AE | 73 747 840 | 73 747 840 |  | 73 747 840 | 184 617 840 |
+| + | CP | 110 456 293 | 110 456 293 |  | 110 456 293 | 110 036 293 |
+| › Autres dépenses (Hors titre 2) | AE | 73 747 840 | 73 747 840 |  | 73 747 840 | 184 617 840 |
+| + | CP | 110 456 293 | 110 456 293 |  | 110 456 293 | 110 036 293 |
+| 155 – Conception, gestion et évaluation des politiques de l'emploi et du travail | AE | 686 610 253 | 686 610 253 |  | 686 610 253 | 700 313 241 |
+| + | CP | 681 074 041 | 681 074 041 |  | 681 074 041 | 699 040 576 |
+| › Dépenses de personnel (Titre 2) | AE | 582 957 628 | 582 957 628 |  | 582 957 628 | 597 633 990 |
+| + | CP | 582 957 628 | 582 957 628 |  | 582 957 628 | 597 633 990 |
+| › Autres dépenses (Hors titre 2) | AE | 103 652 625 | 103 652 625 |  | 103 652 625 | 102 679 251 |
+| + | CP | 98 116 413 | 98 116 413 |  | 98 116 413 | 101 406 586 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

@@ -272,23 +272,23 @@ Plafonds de la mission * (en millions d’euros)
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p012-t286 pages=12 unite="(en millions d’euros)" -->
+<!-- tableau id=p012-t286 pages=12 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Exécution au 30 juin 2018 | 2019 |
-| --- | --- | --- |
-| Initiative 5 : Moderniser les réseaux routiers et ferroviaires | 147 | 515 |
-| + | 147 | 515 |
-| › Accélérer la rénovation du réseau ferré (Transition écologique et solidaire) (Accélérer la transition écologique) | 97 | 365 |
-| + | 97 | 365 |
-| › Soutenir la rénovation du réseau routier et des voies navigables (Transition écologique et solidaire) (Accélérer la transition écologique) | 50 | 150 |
-| + | 50 | 150 |
-| Initiative 8 : Développer des modèles de rupture pour la ville de demain | 82 | 158 |
-| + | 82 | 158 |
-| › Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) (Transition écologique et solidaire) (Accélérer la transition écologique) | 82 | 158 |
-| + | 82 | 158 |
-| Total | 229 | 673 |
-| + | 229 | 673 |
+| Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
+| --- | --- | --- | --- |
+| Initiative 5 : Moderniser les réseaux routiers et ferroviaires | AE | 147 | 515 |
+| + | CP | 147 | 515 |
+| › Accélérer la rénovation du réseau ferré (Transition écologique et solidaire) (Accélérer la transition écologique) | AE | 97 | 365 |
+| + | CP | 97 | 365 |
+| › Soutenir la rénovation du réseau routier et des voies navigables (Transition écologique et solidaire) (Accélérer la transition écologique) | AE | 50 | 150 |
+| + | CP | 50 | 150 |
+| Initiative 8 : Développer des modèles de rupture pour la ville de demain | AE | 82 | 158 |
+| + | CP | 82 | 158 |
+| › Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) (Transition écologique et solidaire) (Accélérer la transition écologique) | AE | 82 | 158 |
+| + | CP | 82 | 158 |
+| Total | AE | 229 | 673 |
+| + | CP | 229 | 673 |
 <!-- /tableau -->
 
 A l’échelle du quinquennat, le grand plan d’investissement vise à accélérer la transition écologique. L’enjeu est de mobiliser tous les acteurs, citoyens, entreprises, territoires, pour placer l’économie française sur une trajectoire d’investissements permettant d’atteindre l’objectif de neutralité carbone en 2050. À cette fin, le grand plan d’investissement pourra mobiliser 20,1 Md€.
@@ -1404,15 +1404,15 @@ L’atteinte des performances par le futur titulaire s’apprécie par rapport a
 
 L’échéancier AE/CP est issu de la prise en compte des points suivants : · l’avenant n°1 notifié le 30 avril 2015 du contrat signé en 2010 a notamment modifié l’annexe 13 bis révisée du détail des différentes redevances par ouvrages. Des erreurs matérielles ont ainsi pu être corrigées et le décalage de la livraison du 63ème et dernier CEI (Trégueux) a été pris en compte par cette annexe modifiée ; · l’application des formules de révisions de prix pour les redevances d’entretien-maintenance (R3) et de GER (R4) a été effectuée telle que prévue par le contrat signé ; ·le montant de la redevance énergie et fluides (R5) a été revu à la hausse suivant les consommations réelles des CEI par rapport aux prévisions initiales du contrat (environ 0,6 M€ par an) ; · la cotisation sur la valeur ajoutée des entreprises complète la redevance impôts et taxes (R6) par rapport aux prévisions initiales du contrat (environ 0,2 M€ par an) ; · le taux de TVA est actualisé à 20 % de la redevance HT à partir de 2014 par rapport au contrat. En tenant compte de l’ensemble des éléments précités qui ont une incidence sur la part fonctionnement, la redevance totale pour 2019 se monte à 25,43 M€ TTC. Le montant prévisionnel total des redevances 2018-2020 à payer s’établit à 25,5 M€ par an en moyenne. Sur cette base, la répartition entre les trois postes de dépenses est de l’ordre au global de 23 % pour l’investissement, 45 % pour le fonctionnement et 32 % pour le financement.
 
-<!-- tableau id=p052-t492 pages=52 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 216 | 0 | 0 | 0 | 0 | 0 | 216 |
-| + | 47,1 | 6,1 | 6,5 | 5,4 | 5,2 | 144,4 | 214,7 |
-| Fonctionnement | 45,5 | 9,4 | 10,3 | 11,8 | 12,2 | 344,3 | 433,5 |
-| + | 45,5 | 9,4 | 10,3 | 11,8 | 12,2 | 344,3 | 433,5 |
-| Financement | 49,9 | 9 | 8 | 8,1 | 8,2 | 94,3 | 177,5 |
-| + | 49,9 | 9 | 8 | 8,1 | 8,2 | 94,3 | 177,5 |
+<!-- tableau id=p052-t492 pages=52 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 216 | 0 | 0 | 0 | 0 | 0 | 216 |
+| + | Crédits de paiement | 47,1 | 6,1 | 6,5 | 5,4 | 5,2 | 144,4 | 214,7 |
+| Fonctionnement | Autorisations d’engagement | 45,5 | 9,4 | 10,3 | 11,8 | 12,2 | 344,3 | 433,5 |
+| + | Crédits de paiement | 45,5 | 9,4 | 10,3 | 11,8 | 12,2 | 344,3 | 433,5 |
+| Financement | Autorisations d’engagement | 49,9 | 9 | 8 | 8,1 | 8,2 | 94,3 | 177,5 |
+| + | Crédits de paiement | 49,9 | 9 | 8 | 8,1 | 8,2 | 94,3 | 177,5 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / ROCADE L2 À MARSEILLE
@@ -1455,15 +1455,15 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 <!-- p. 54 -->
 <!-- entete-page: 54 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-<!-- tableau id=p054-t126 pages=54 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 227,1 | 3,4 | 2,2 | 0 | 0 | 0 | 232,7 |
-| + | 0 | 11,6 | 5,1 | 8,4 | 5,4 | 181,3 | 211,8 |
-| Fonctionnement | 0 | 3,7 | 9 | 10,3 | 10,4 | 424,1 | 457,5 |
-| + | 0 | 3,7 | 9 | 10,3 | 10,4 | 424,1 | 457,5 |
-| Financement | 0 | 3 | 13,9 | 13,4 | 12,7 | 183,5 | 226,5 |
-| + | 0 | 3 | 13,9 | 13,4 | 12,7 | 183,5 | 226,5 |
+<!-- tableau id=p054-t126 pages=54 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 227,1 | 3,4 | 2,2 | 0 | 0 | 0 | 232,7 |
+| + | Crédits de paiement | 0 | 11,6 | 5,1 | 8,4 | 5,4 | 181,3 | 211,8 |
+| Fonctionnement | Autorisations d’engagement | 0 | 3,7 | 9 | 10,3 | 10,4 | 424,1 | 457,5 |
+| + | Crédits de paiement | 0 | 3,7 | 9 | 10,3 | 10,4 | 424,1 | 457,5 |
+| Financement | Autorisations d’engagement | 0 | 3 | 13,9 | 13,4 | 12,7 | 183,5 | 226,5 |
+| + | Crédits de paiement | 0 | 3 | 13,9 | 13,4 | 12,7 | 183,5 | 226,5 |
 <!-- /tableau -->
 
 L’échéancier ci-dessus a été mis à jour en tenant compte de l’évolution favorable pour l’État des indices entre 2013 et 2018. Les dépenses pour 2017 et les années antérieures ont été inférieures aux prévisions du fait du retard constaté pour la mise à disposition de la L2 Est (certaines dépenses envisagées en 2017 ayant notamment été reportées à 2018), de l’évolution favorable à l’État des indices permettant le calcul du montant indexé des concours publics, de la commande de prestations complémentaires non comprises dans le prix du contrat de partenariat initial (dépenses d’investissement), et d’une estimation initiale des coûts de fonctionnement supérieure à ce qui a été constaté. La prise en compte de l’évolution réelle des indices en période de construction avant 2016 et ses conséquences sur les indices après 2017 explique la différence entre les AE pour l’investissement, définies en 2013, et les CP pour l’investissement calculé chaque année.
@@ -13880,15 +13880,15 @@ Ce bail a pour objet la rénovation de la paroi sud de la Grande Arche, proprié
 * cette date constitue la livraison du bâtiment (2017), l’échéancier des paiements s’étalant quant à lui jusqu’en 2034.
 <!-- /tableau -->
 
-<!-- tableau id=p407-t678 pages=407 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 290,8 | -29,7 | -4,9 | -4,3 | -3,9 | -17,1 | 230,9 |
-| + | 0 | 14,7 | 8 | 8,9 | 9,5 | 189,8 | 230,9 |
-| Fonctionnement | 1,9 | 1,1 | 4,3 | 3,2 | 3,1 | 42,2 | 55,9 |
-| + | 1,9 | 1,1 | 4,3 | 3,2 | 3,1 | 42,2 | 55,9 |
-| Financement | 0 | 2,4 | 6 | 6,2 | 5,9 | 47,3 | 67,8 |
-| + | 0 | 2,4 | 6 | 6,2 | 5,9 | 47,3 | 67,8 |
+<!-- tableau id=p407-t678 pages=407 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 290,8 | -29,7 | -4,9 | -4,3 | -3,9 | -17,1 | 230,9 |
+| + | Crédits de paiement | 0 | 14,7 | 8 | 8,9 | 9,5 | 189,8 | 230,9 |
+| Fonctionnement | Autorisations d’engagement | 1,9 | 1,1 | 4,3 | 3,2 | 3,1 | 42,2 | 55,9 |
+| + | Crédits de paiement | 1,9 | 1,1 | 4,3 | 3,2 | 3,1 | 42,2 | 55,9 |
+| Financement | Autorisations d’engagement | 0 | 2,4 | 6 | 6,2 | 5,9 | 47,3 | 67,8 |
+| + | Crédits de paiement | 0 | 2,4 | 6 | 6,2 | 5,9 | 47,3 | 67,8 |
 <!-- /tableau -->
 
 <!-- p. 408 -->
@@ -13912,15 +13912,15 @@ Le crédit-bail doit se terminer le 31 janvier 2033 et le coût global du contra
 * Cette date constitue la livraison du bâtiment, l’échéancier des paiements s’étalant jusqu’en 2033.
 <!-- /tableau -->
 
-<!-- tableau id=p408-t482 pages=408 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 479,8 | 0 | 0 | 0 | 0 | 0 | 479,8 |
-| + | 34,6 | 13,5 | 21,7 | 22,6 | 23,5 | 363,8 | 479,8 |
-| Fonctionnement | 5,7 | 2,2 | 2,4 | 2,5 | 2,7 | 37,5 | 53 |
-| + | 5,1 | 2,3 | 2,6 | 2,7 | 2,7 | 37,5 | 53 |
-| Financement | 40,7 | 0 | 0 | 0 | 2,4 | 45,8 | 88,8 |
-| + | 11,7 | 8,4 | 8,1 | 7,7 | 7,2 | 45,8 | 88,8 |
+<!-- tableau id=p408-t482 pages=408 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 479,8 | 0 | 0 | 0 | 0 | 0 | 479,8 |
+| + | Crédits de paiement | 34,6 | 13,5 | 21,7 | 22,6 | 23,5 | 363,8 | 479,8 |
+| Fonctionnement | Autorisations d’engagement | 5,7 | 2,2 | 2,4 | 2,5 | 2,7 | 37,5 | 53 |
+| + | Crédits de paiement | 5,1 | 2,3 | 2,6 | 2,7 | 2,7 | 37,5 | 53 |
+| Financement | Autorisations d’engagement | 40,7 | 0 | 0 | 0 | 2,4 | 45,8 | 88,8 |
+| + | Crédits de paiement | 11,7 | 8,4 | 8,1 | 7,7 | 7,2 | 45,8 | 88,8 |
 <!-- /tableau -->
 
 ### SUBVENTIONS AUX OPÉRATEURS

@@ -335,17 +335,17 @@ Par convention et eu égard à l’imprévisibilité des recettes et des dépens
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p017-t225 pages=17 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 731 – Opérations en capital intéressant les participations financières de l'État | 4 415 500 000 | 4 415 500 000 |  | 4 415 500 000 | 5 421 152 655 |
-| + | 4 415 500 000 | 4 415 500 000 |  | 4 415 500 000 | 5 421 152 655 |
-| › Autres dépenses (Hors titre 2) | 4 415 500 000 | 4 415 500 000 |  | 4 415 500 000 | 5 421 152 655 |
-| + | 4 415 500 000 | 4 415 500 000 |  | 4 415 500 000 | 5 421 152 655 |
-| 732 – Désendettement de l'État et d'établissements publics de l'État | 5 153 480 084 |  |  |  |  |
-| + | 5 153 480 084 |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 5 153 480 084 |  |  |  |  |
-| + | 5 153 480 084 |  |  |  |  |
+<!-- tableau id=p017-t225 pages=17 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 731 – Opérations en capital intéressant les participations financières de l'État | AE | 4 415 500 000 | 4 415 500 000 |  | 4 415 500 000 | 5 421 152 655 |
+| + | CP | 4 415 500 000 | 4 415 500 000 |  | 4 415 500 000 | 5 421 152 655 |
+| › Autres dépenses (Hors titre 2) | AE | 4 415 500 000 | 4 415 500 000 |  | 4 415 500 000 | 5 421 152 655 |
+| + | CP | 4 415 500 000 | 4 415 500 000 |  | 4 415 500 000 | 5 421 152 655 |
+| 732 – Désendettement de l'État et d'établissements publics de l'État | AE | 5 153 480 084 |  |  |  |  |
+| + | CP | 5 153 480 084 |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 5 153 480 084 |  |  |  |  |
+| + | CP | 5 153 480 084 |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->

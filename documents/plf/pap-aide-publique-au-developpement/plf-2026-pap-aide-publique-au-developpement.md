@@ -298,29 +298,29 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p012-t239 pages=12 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 110 – Aide économique et financière au développement | 2 519 229 419 | 2 461 229 419 |  | 2 461 229 419 | 1 352 435 000 |
-| + | 1 720 674 817 | 1 512 674 817 |  | 1 512 674 817 | 1 289 107 524 |
-| › Autres dépenses (Hors titre 2) | 2 519 229 419 | 2 461 229 419 |  | 2 461 229 419 | 1 352 435 000 |
-| + | 1 720 674 817 | 1 512 674 817 |  | 1 512 674 817 | 1 289 107 524 |
-| 365 – Renforcement des fonds propres de l'Agence française de développement | 145 000 000 | 145 000 000 |  | 145 000 000 | 100 000 000 |
-| + | 145 000 000 | 145 000 000 |  | 145 000 000 | 100 000 000 |
-| › Autres dépenses (Hors titre 2) | 145 000 000 | 145 000 000 |  | 145 000 000 | 100 000 000 |
-| + | 145 000 000 | 145 000 000 |  | 145 000 000 | 100 000 000 |
-| 209 – Solidarité à l'égard des pays en développement | 2 131 148 051 | 1 748 068 051 |  | 1 748 068 051 | 1 129 960 856 |
-| + | 2 409 963 376 | 1 976 928 976 |  | 1 976 928 976 | 1 541 928 976 |
-| › Autres dépenses (Hors titre 2) | 2 131 148 051 | 1 748 068 051 |  | 1 748 068 051 | 1 129 960 856 |
-| + | 2 409 963 376 | 1 976 928 976 |  | 1 976 928 976 | 1 541 928 976 |
-| 370 – Restitution des « biens mal acquis » | 140 327 750 | 32 000 000 |  | 32 000 000 |  |
-| + | 140 327 750 |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 140 327 750 | 32 000 000 |  | 32 000 000 |  |
-| + | 140 327 750 |  |  |  |  |
-| 384 – Fonds de solidarité pour le développement | 738 000 000 | 738 000 000 |  | 738 000 000 | 1 843 685 704 |
-| + | 738 000 000 | 738 000 000 |  | 738 000 000 | 738 000 000 |
-| › Autres dépenses (Hors titre 2) | 738 000 000 | 738 000 000 |  | 738 000 000 | 1 843 685 704 |
-| + | 738 000 000 | 738 000 000 |  | 738 000 000 | 738 000 000 |
+<!-- tableau id=p012-t239 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 110 – Aide économique et financière au développement | AE | 2 519 229 419 | 2 461 229 419 |  | 2 461 229 419 | 1 352 435 000 |
+| + | CP | 1 720 674 817 | 1 512 674 817 |  | 1 512 674 817 | 1 289 107 524 |
+| › Autres dépenses (Hors titre 2) | AE | 2 519 229 419 | 2 461 229 419 |  | 2 461 229 419 | 1 352 435 000 |
+| + | CP | 1 720 674 817 | 1 512 674 817 |  | 1 512 674 817 | 1 289 107 524 |
+| 365 – Renforcement des fonds propres de l'Agence française de développement | AE | 145 000 000 | 145 000 000 |  | 145 000 000 | 100 000 000 |
+| + | CP | 145 000 000 | 145 000 000 |  | 145 000 000 | 100 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 145 000 000 | 145 000 000 |  | 145 000 000 | 100 000 000 |
+| + | CP | 145 000 000 | 145 000 000 |  | 145 000 000 | 100 000 000 |
+| 209 – Solidarité à l'égard des pays en développement | AE | 2 131 148 051 | 1 748 068 051 |  | 1 748 068 051 | 1 129 960 856 |
+| + | CP | 2 409 963 376 | 1 976 928 976 |  | 1 976 928 976 | 1 541 928 976 |
+| › Autres dépenses (Hors titre 2) | AE | 2 131 148 051 | 1 748 068 051 |  | 1 748 068 051 | 1 129 960 856 |
+| + | CP | 2 409 963 376 | 1 976 928 976 |  | 1 976 928 976 | 1 541 928 976 |
+| 370 – Restitution des « biens mal acquis » | AE | 140 327 750 | 32 000 000 |  | 32 000 000 |  |
+| + | CP | 140 327 750 |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 140 327 750 | 32 000 000 |  | 32 000 000 |  |
+| + | CP | 140 327 750 |  |  |  |  |
+| 384 – Fonds de solidarité pour le développement | AE | 738 000 000 | 738 000 000 |  | 738 000 000 | 1 843 685 704 |
+| + | CP | 738 000 000 | 738 000 000 |  | 738 000 000 | 738 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 738 000 000 | 738 000 000 |  | 738 000 000 | 1 843 685 704 |
+| + | CP | 738 000 000 | 738 000 000 |  | 738 000 000 | 738 000 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->

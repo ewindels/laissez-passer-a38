@@ -2021,34 +2021,33 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p065-t598 pages=65-66 -->
+<!-- tableau id=p065-t598 pages=65-66 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ABM - Agence de biomédecine |  | 254 258 | 11 11 | 0 0 |  | 256 256 | 15 15 | 0 |  | 249 252 | 13 11 | 0 |
-| + | 0 |  |  |  |  |  |  |  |  |  |  |  |
-| ADALIS - Addictions Drogues Alcool Info Service |  | 37 38 | 0 0 | 0 0 |  | 37 37 | 0 | 0 |  | 37 39 |  |  |
-| + | 0 |  |  |  | 0 |  |  |  |  |  |  |  |
-| ANSM - Agence nationale de sécurité du médicament et des produits de santé |  | 1 008 1 007 | 16 10 | 4 4 |  | 1 003 1 003 | 6 6 | 4 4 |  | 1 003 995 | 2 4 | 2 4 |
-| + | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
-| ATIH - Agence technique de l'information et de l'hospitalisation |  | 113 107 | 0 0 | 0 0 |  | 112 112 | 2 2 | 0 |  | 110 110 | 2 2 | 0 |
-| + | 0 |  |  |  |  |  |  |  |  |  |  |  |
-| CNG - Centre national de gestion des praticiens hospitaliers et des personnels de direction de la |  | 117 | 0 | 0 |  | 119 | 0 | 0 |  | 116 |  |  |
-| + | 0 | 116 | 0 | 0 |  | 119 | 0 | 0 |  | 116 |  |  |
-| fonction publique hospitalière |  |  |  |  |  |  |  |  |  |  |  |  |
-| EHESP - Ecole des hautes études en santé publique |  | 338 338 | 62 62 | 3 3 |  | 337 337 | 65 65 | 7 7 |  | 327 327 | 60 60 | 6 |
-| + | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
-| EPRUS - Etablissement de préparation et de réponse aux urgences sanitaires |  | 33 34 | 0 0 | 0 0 |  | 30 30 | 0 0 | 0 0 |  | 30 30 | 0 0 | 0 0 |
-|  | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
-| INCa - Institut National du Cancer |  | 157 155 | 8 10 | 0 0 |  | 154 154 | 10 10 | 0 0 |  | 153 154 | 6 7 | 0 0 |
-| + | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
-| INPES - Institut national de prévention et d'éducation pour la santé |  | 135 136 | 4 4 | 0 0 |  | 129 129 | 0 4 | 0 |  | 128 126 | 4 4 |  |
-| + | 0 |  |  |  |  |  |  |  |  |  |  |  |
-| InVS - Institut de veille sanitaire |  | 403 377 | 5 6 | 0 0 |  | 402 402 | 9 9 | 0 0 |  | 400 400 | 8 8 | 0 0 |
-| + | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
-| Total ETP Total ETPT |  | 2 595 2 566 | 106 103 | 7 7 |  | 2 579 2 579 | 107 111 | 11 11 |  | 2 553 2 549 | 95 96 | 2 10 |
-| + | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ABM - Agence de biomédecine | ETP |  | 254 258 | 11 11 | 0 0 |  | 256 256 | 15 15 | 0 |  | 249 252 | 13 11 | 0 |
+| + | ETPT | 0 |  |  |  |  |  |  |  |  |  |  |  |
+| ADALIS - Addictions Drogues Alcool Info Service | ETP |  | 37 38 | 0 0 | 0 0 |  | 37 37 | 0 | 0 |  | 37 39 |  |  |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  |  |  |  |  |
+| ANSM - Agence nationale de sécurité du médicament et des produits de santé | ETP |  | 1 008 1 007 | 16 10 | 4 4 |  | 1 003 1 003 | 6 6 | 4 4 |  | 1 003 995 | 2 4 | 2 4 |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
+| ATIH - Agence technique de l'information et de l'hospitalisation | ETP |  | 113 107 | 0 0 | 0 0 |  | 112 112 | 2 2 | 0 |  | 110 110 | 2 2 | 0 |
+| + | ETPT | 0 |  |  |  |  |  |  |  |  |  |  |  |
+| CNG - Centre national de gestion des praticiens hospitaliers et des personnels de direction de la fonction publique hospitalière | ETP |  | 117 | 0 | 0 |  | 119 | 0 | 0 |  | 116 |  |  |
+| + | ETPT | 0 | 116 | 0 | 0 |  | 119 | 0 | 0 |  | 116 |  |  |
+| EHESP - Ecole des hautes études en santé publique | ETP |  | 338 338 | 62 62 | 3 3 |  | 337 337 | 65 65 | 7 7 |  | 327 327 | 60 60 | 6 |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
+| EPRUS - Etablissement de préparation et de réponse aux urgences sanitaires | ETP |  | 33 34 | 0 0 | 0 0 |  | 30 30 | 0 0 | 0 0 |  | 30 30 | 0 0 | 0 0 |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
+| INCa - Institut National du Cancer | ETP |  | 157 155 | 8 10 | 0 0 |  | 154 154 | 10 10 | 0 0 |  | 153 154 | 6 7 | 0 0 |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
+| INPES - Institut national de prévention et d'éducation pour la santé | ETP |  | 135 136 | 4 4 | 0 0 |  | 129 129 | 0 4 | 0 |  | 128 126 | 4 4 |  |
+| + | ETPT | 0 |  |  |  |  |  |  |  |  |  |  |  |
+| InVS - Institut de veille sanitaire | ETP |  | 403 377 | 5 6 | 0 0 |  | 402 402 | 9 9 | 0 0 |  | 400 400 | 8 8 | 0 0 |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
+| Total ETP Total ETPT | ETP |  | 2 595 2 566 | 106 103 | 7 7 |  | 2 579 2 579 | 107 111 | 11 11 |  | 2 553 2 549 | 95 96 | 2 10 |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 66 -->

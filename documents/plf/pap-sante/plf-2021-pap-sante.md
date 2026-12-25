@@ -278,19 +278,19 @@ Cet indicateur synthétique permet d’apprécier dans quelle mesure les années
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p012-t249 pages=12 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 204 – Prévention, sécurité sanitaire et offre de soins | 197 841 993 | 197 624 173 | 5 000 000 | 202 624 173 | 254 946 603 |
-| + | 201 141 993 | 200 924 173 | 5 000 000 | 205 924 173 | 260 246 603 |
-| › Dépenses de personnel (Titre 2) | 1 442 239 | 1 442 239 |  | 1 442 239 | 1 442 239 |
-| + | 1 442 239 | 1 442 239 |  | 1 442 239 | 1 442 239 |
-| › Autres dépenses (Hors titre 2) | 196 399 754 | 196 181 934 | 5 000 000 | 201 181 934 | 253 504 364 |
-| + | 199 699 754 | 199 481 934 | 5 000 000 | 204 481 934 | 258 804 364 |
-| 183 – Protection maladie | 942 390 779 | 927 350 938 |  | 927 350 938 | 1 069 000 000 |
-| + | 942 390 779 | 927 350 938 |  | 927 350 938 | 1 069 000 000 |
-| › Autres dépenses (Hors titre 2) | 942 390 779 | 927 350 938 |  | 927 350 938 | 1 069 000 000 |
-| + | 942 390 779 | 927 350 938 |  | 927 350 938 | 1 069 000 000 |
+<!-- tableau id=p012-t249 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 204 – Prévention, sécurité sanitaire et offre de soins | AE | 197 841 993 | 197 624 173 | 5 000 000 | 202 624 173 | 254 946 603 |
+| + | CP | 201 141 993 | 200 924 173 | 5 000 000 | 205 924 173 | 260 246 603 |
+| › Dépenses de personnel (Titre 2) | AE | 1 442 239 | 1 442 239 |  | 1 442 239 | 1 442 239 |
+| + | CP | 1 442 239 | 1 442 239 |  | 1 442 239 | 1 442 239 |
+| › Autres dépenses (Hors titre 2) | AE | 196 399 754 | 196 181 934 | 5 000 000 | 201 181 934 | 253 504 364 |
+| + | CP | 199 699 754 | 199 481 934 | 5 000 000 | 204 481 934 | 258 804 364 |
+| 183 – Protection maladie | AE | 942 390 779 | 927 350 938 |  | 927 350 938 | 1 069 000 000 |
+| + | CP | 942 390 779 | 927 350 938 |  | 927 350 938 | 1 069 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 942 390 779 | 927 350 938 |  | 927 350 938 | 1 069 000 000 |
+| + | CP | 942 390 779 | 927 350 938 |  | 927 350 938 | 1 069 000 000 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

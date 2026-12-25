@@ -1209,45 +1209,45 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p034-t225 pages=34 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 150 – Formations supérieures et recherche universitaire | 15 217 011 402 | 15 365 475 722 |  | 15 365 475 722 | 15 628 183 638 |
-| + | 15 279 678 402 | 15 428 142 722 |  | 15 428 142 722 | 15 585 143 424 |
-| › Dépenses de personnel (Titre 2) | 438 692 629 | 438 692 629 |  | 438 692 629 | 451 377 966 |
-| + | 438 692 629 | 438 692 629 |  | 438 692 629 | 451 377 966 |
-| › Autres dépenses (Hors titre 2) | 14 778 318 773 | 14 926 783 093 |  | 14 926 783 093 | 15 176 805 672 |
-| + | 14 840 985 773 | 14 989 450 093 |  | 14 989 450 093 | 15 133 765 458 |
-| 231 – Vie étudiante | 3 280 409 211 | 3 280 409 211 |  | 3 280 409 211 | 3 238 826 359 |
-| + | 3 249 641 878 | 3 249 641 878 |  | 3 249 641 878 | 3 223 989 026 |
-| › Autres dépenses (Hors titre 2) | 3 280 409 211 | 3 280 409 211 |  | 3 280 409 211 | 3 238 826 359 |
-| + | 3 249 641 878 | 3 249 641 878 |  | 3 249 641 878 | 3 223 989 026 |
-| 172 – Recherches scientifiques et technologiques pluridisciplinaires | 8 701 105 312 | 8 609 378 571 |  | 8 609 378 571 | 8 563 913 527 |
-| + | 8 259 807 441 | 8 168 080 700 |  | 8 168 080 700 | 8 212 392 870 |
-| › Autres dépenses (Hors titre 2) | 8 701 105 312 | 8 609 378 571 |  | 8 609 378 571 | 8 563 913 527 |
-| + | 8 259 807 441 | 8 168 080 700 |  | 8 168 080 700 | 8 212 392 870 |
-| 193 – Recherche spatiale | 1 915 679 541 | 1 809 190 845 |  | 1 809 190 845 | 1 847 679 541 |
-| + | 1 915 679 541 | 1 809 190 845 |  | 1 809 190 845 | 1 847 679 541 |
-| › Autres dépenses (Hors titre 2) | 1 915 679 541 | 1 809 190 845 |  | 1 809 190 845 | 1 847 679 541 |
-| + | 1 915 679 541 | 1 809 190 845 |  | 1 809 190 845 | 1 847 679 541 |
-| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 1 638 605 399 | 1 419 281 533 |  | 1 419 281 533 | 1 477 776 585 |
-| + | 1 628 195 137 | 1 408 871 271 |  | 1 408 871 271 | 1 485 846 635 |
-| › Autres dépenses (Hors titre 2) | 1 638 605 399 | 1 419 281 533 |  | 1 419 281 533 | 1 477 776 585 |
-| + | 1 628 195 137 | 1 408 871 271 |  | 1 408 871 271 | 1 485 846 635 |
-| 192 – Recherche et enseignement supérieur en matière économique et industrielle | 367 158 599 | 346 806 987 |  | 346 806 987 | 538 162 635 |
-| + | 371 158 599 | 350 806 987 |  | 350 806 987 | 542 162 635 |
-| › Autres dépenses (Hors titre 2) | 367 158 599 | 346 806 987 |  | 346 806 987 | 538 162 635 |
-| + | 371 158 599 | 350 806 987 |  | 350 806 987 | 542 162 635 |
-| 191 – Recherche duale (civile et militaire) | 150 019 167 | 72 656 092 |  | 72 656 092 | 150 019 167 |
-| + | 150 019 167 | 72 656 092 |  | 72 656 092 | 150 019 167 |
-| › Autres dépenses (Hors titre 2) | 150 019 167 | 72 656 092 |  | 72 656 092 | 150 019 167 |
-| + | 150 019 167 | 72 656 092 |  | 72 656 092 | 150 019 167 |
-| 142 – Enseignement supérieur et recherche agricoles | 433 619 971 | 424 137 610 |  | 424 137 610 | 469 408 586 |
-| + | 431 527 757 | 421 859 182 |  | 421 859 182 | 428 039 194 |
-| › Dépenses de personnel (Titre 2) | 261 080 027 | 260 315 452 |  | 260 315 452 | 269 260 623 |
-| + | 261 080 027 | 260 315 452 |  | 260 315 452 | 269 260 623 |
-| › Autres dépenses (Hors titre 2) | 172 539 944 | 163 822 158 |  | 163 822 158 | 200 147 963 |
-| + | 170 447 730 | 161 543 730 |  | 161 543 730 | 158 778 571 |
+<!-- tableau id=p034-t225 pages=34 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 150 – Formations supérieures et recherche universitaire | AE | 15 217 011 402 | 15 365 475 722 |  | 15 365 475 722 | 15 628 183 638 |
+| + | CP | 15 279 678 402 | 15 428 142 722 |  | 15 428 142 722 | 15 585 143 424 |
+| › Dépenses de personnel (Titre 2) | AE | 438 692 629 | 438 692 629 |  | 438 692 629 | 451 377 966 |
+| + | CP | 438 692 629 | 438 692 629 |  | 438 692 629 | 451 377 966 |
+| › Autres dépenses (Hors titre 2) | AE | 14 778 318 773 | 14 926 783 093 |  | 14 926 783 093 | 15 176 805 672 |
+| + | CP | 14 840 985 773 | 14 989 450 093 |  | 14 989 450 093 | 15 133 765 458 |
+| 231 – Vie étudiante | AE | 3 280 409 211 | 3 280 409 211 |  | 3 280 409 211 | 3 238 826 359 |
+| + | CP | 3 249 641 878 | 3 249 641 878 |  | 3 249 641 878 | 3 223 989 026 |
+| › Autres dépenses (Hors titre 2) | AE | 3 280 409 211 | 3 280 409 211 |  | 3 280 409 211 | 3 238 826 359 |
+| + | CP | 3 249 641 878 | 3 249 641 878 |  | 3 249 641 878 | 3 223 989 026 |
+| 172 – Recherches scientifiques et technologiques pluridisciplinaires | AE | 8 701 105 312 | 8 609 378 571 |  | 8 609 378 571 | 8 563 913 527 |
+| + | CP | 8 259 807 441 | 8 168 080 700 |  | 8 168 080 700 | 8 212 392 870 |
+| › Autres dépenses (Hors titre 2) | AE | 8 701 105 312 | 8 609 378 571 |  | 8 609 378 571 | 8 563 913 527 |
+| + | CP | 8 259 807 441 | 8 168 080 700 |  | 8 168 080 700 | 8 212 392 870 |
+| 193 – Recherche spatiale | AE | 1 915 679 541 | 1 809 190 845 |  | 1 809 190 845 | 1 847 679 541 |
+| + | CP | 1 915 679 541 | 1 809 190 845 |  | 1 809 190 845 | 1 847 679 541 |
+| › Autres dépenses (Hors titre 2) | AE | 1 915 679 541 | 1 809 190 845 |  | 1 809 190 845 | 1 847 679 541 |
+| + | CP | 1 915 679 541 | 1 809 190 845 |  | 1 809 190 845 | 1 847 679 541 |
+| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | AE | 1 638 605 399 | 1 419 281 533 |  | 1 419 281 533 | 1 477 776 585 |
+| + | CP | 1 628 195 137 | 1 408 871 271 |  | 1 408 871 271 | 1 485 846 635 |
+| › Autres dépenses (Hors titre 2) | AE | 1 638 605 399 | 1 419 281 533 |  | 1 419 281 533 | 1 477 776 585 |
+| + | CP | 1 628 195 137 | 1 408 871 271 |  | 1 408 871 271 | 1 485 846 635 |
+| 192 – Recherche et enseignement supérieur en matière économique et industrielle | AE | 367 158 599 | 346 806 987 |  | 346 806 987 | 538 162 635 |
+| + | CP | 371 158 599 | 350 806 987 |  | 350 806 987 | 542 162 635 |
+| › Autres dépenses (Hors titre 2) | AE | 367 158 599 | 346 806 987 |  | 346 806 987 | 538 162 635 |
+| + | CP | 371 158 599 | 350 806 987 |  | 350 806 987 | 542 162 635 |
+| 191 – Recherche duale (civile et militaire) | AE | 150 019 167 | 72 656 092 |  | 72 656 092 | 150 019 167 |
+| + | CP | 150 019 167 | 72 656 092 |  | 72 656 092 | 150 019 167 |
+| › Autres dépenses (Hors titre 2) | AE | 150 019 167 | 72 656 092 |  | 72 656 092 | 150 019 167 |
+| + | CP | 150 019 167 | 72 656 092 |  | 72 656 092 | 150 019 167 |
+| 142 – Enseignement supérieur et recherche agricoles | AE | 433 619 971 | 424 137 610 |  | 424 137 610 | 469 408 586 |
+| + | CP | 431 527 757 | 421 859 182 |  | 421 859 182 | 428 039 194 |
+| › Dépenses de personnel (Titre 2) | AE | 261 080 027 | 260 315 452 |  | 260 315 452 | 269 260 623 |
+| + | CP | 261 080 027 | 260 315 452 |  | 260 315 452 | 269 260 623 |
+| › Autres dépenses (Hors titre 2) | AE | 172 539 944 | 163 822 158 |  | 163 822 158 | 200 147 963 |
+| + | CP | 170 447 730 | 161 543 730 |  | 161 543 730 | 158 778 571 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -12206,38 +12206,36 @@ La cible de l’indicateur est fixée à un niveau correspondant au financement 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p364-t251 pages=364 -->
+<!-- tableau id=p364-t251 pages=364 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Recherche duale en lutte contre la menace NRBC-E | 4 308 000 | 0 | 4 308 000 | 0 |
-| + | 12 000 000 | 0 | 12 000 000 | 0 |
-| 03 – Recherche duale dans le domaine aérospatial | 64 643 920 | 0 | 64 643 920 | 0 |
-| + | 114 931 022 | 12 770 114 | 127 701 136 | 0 |
-| 04 – Autres recherches et développements technologiques duaux | 3 704 172 | 0 | 3 704 172 | 0 |
-| + | 10 318 031 | 0 | 10 318 031 | 0 |
-| Totaux | 72 656 092 | 0 | 72 656 092 | 0 |
-| + | 137 249 053 | 12 770 114 | 150 019 167 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche duale en lutte contre la menace NRBC-E | LFI 2025 | 4 308 000 | 0 | 4 308 000 | 0 |
+| + | PLF 2026 | 12 000 000 | 0 | 12 000 000 | 0 |
+| 03 – Recherche duale dans le domaine aérospatial | LFI 2025 | 64 643 920 | 0 | 64 643 920 | 0 |
+| + | PLF 2026 | 114 931 022 | 12 770 114 | 127 701 136 | 0 |
+| 04 – Autres recherches et développements technologiques duaux | LFI 2025 | 3 704 172 | 0 | 3 704 172 | 0 |
+| + | PLF 2026 | 10 318 031 | 0 | 10 318 031 | 0 |
+| Totaux | LFI 2025 | 72 656 092 | 0 | 72 656 092 | 0 |
+| + | PLF 2026 | 137 249 053 | 12 770 114 | 150 019 167 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p364-t415 pages=364 -->
+<!-- tableau id=p364-t415 pages=364 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Recherche duale en lutte contre la menace NRBC-E | 4 308 000 | 0 | 4 308 000 | 0 |
-| + | 12 000 000 | 0 | 12 000 000 | 0 |
-| 03 – Recherche duale dans le domaine aérospatial | 64 643 920 | 0 | 64 643 920 | 0 |
-| + | 114 931 022 | 12 770 114 | 127 701 136 | 0 |
-| 04 – Autres recherches et développements technologiques duaux | 3 704 172 | 0 | 3 704 172 | 0 |
-| + | 10 318 031 | 0 | 10 318 031 | 0 |
-| Totaux | 72 656 092 | 0 | 72 656 092 | 0 |
-| + | 137 249 053 | 12 770 114 | 150 019 167 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche duale en lutte contre la menace NRBC-E | LFI 2025 | 4 308 000 | 0 | 4 308 000 | 0 |
+| + | PLF 2026 | 12 000 000 | 0 | 12 000 000 | 0 |
+| 03 – Recherche duale dans le domaine aérospatial | LFI 2025 | 64 643 920 | 0 | 64 643 920 | 0 |
+| + | PLF 2026 | 114 931 022 | 12 770 114 | 127 701 136 | 0 |
+| 04 – Autres recherches et développements technologiques duaux | LFI 2025 | 3 704 172 | 0 | 3 704 172 | 0 |
+| + | PLF 2026 | 10 318 031 | 0 | 10 318 031 | 0 |
+| Totaux | LFI 2025 | 72 656 092 | 0 | 72 656 092 | 0 |
+| + | PLF 2026 | 137 249 053 | 12 770 114 | 150 019 167 | 0 |
 <!-- /tableau -->
 
 <!-- p. 365 -->

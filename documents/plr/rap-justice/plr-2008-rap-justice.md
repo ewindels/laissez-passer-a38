@@ -2406,25 +2406,25 @@ Les recettes et ressources autres que celles de l’État se décomposent de la 
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p074-t183 pages=74 unite="(en milliers d’euros)" -->
+<!-- tableau id=p074-t183 pages=74 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| ACTION 1 : Assurer le recrutement des auditeurs de justice | 2 600 | 640 |  |  | 3 240 |
-| + | 2 416 | 631 |  |  | 3 047 |
-| ACTION 2 : Assurer la formation initiale des auditeurs de justice | 29 200 | 900 |  |  | 30 100 |
-| + | 32 221 | 1 507 |  | 208 | 33 936 |
-| ACTION 3 : Assurer la formation continue des magistrats français | 2 000 | 2 000 |  |  | 4 000 |
-| + | 1 670 | 786 |  |  | 2 456 |
-| ACTION 4 : Assurer la formation des magistrats étrangers | 350 | 330 |  |  | 680 |
-| + | 654 | 315 |  |  | 969 |
-| ACTION 5 : Assurer la formation initiale et continue des collaborateurs de justice | 400 | 180 |  |  | 580 |
-| + | 151 | 120 |  |  | 271 |
-| ACTION 6 : Action soutien | 3 040 | 2 730 |  | 932 | 6 702 |
-| + | 4 385 | 2 127 |  | 740 | 7 252 |
-| Total des crédits prévus | 37 590 | 6 780 |  | 932 | 45 302 |
-| Total des crédits consommés | 41 497 | 5 486 |  | 948 | 47 931 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| ACTION 1 : Assurer le recrutement des auditeurs de justice | Prévision | 2 600 | 640 |  |  | 3 240 |
+| + | Consommation | 2 416 | 631 |  |  | 3 047 |
+| ACTION 2 : Assurer la formation initiale des auditeurs de justice | Prévision | 29 200 | 900 |  |  | 30 100 |
+| + | Consommation | 32 221 | 1 507 |  | 208 | 33 936 |
+| ACTION 3 : Assurer la formation continue des magistrats français | Prévision | 2 000 | 2 000 |  |  | 4 000 |
+| + | Consommation | 1 670 | 786 |  |  | 2 456 |
+| ACTION 4 : Assurer la formation des magistrats étrangers | Prévision | 350 | 330 |  |  | 680 |
+| + | Consommation | 654 | 315 |  |  | 969 |
+| ACTION 5 : Assurer la formation initiale et continue des collaborateurs de justice | Prévision | 400 | 180 |  |  | 580 |
+| + | Consommation | 151 | 120 |  |  | 271 |
+| ACTION 6 : Action soutien | Prévision | 3 040 | 2 730 |  | 932 | 6 702 |
+| + | Consommation | 4 385 | 2 127 |  | 740 | 7 252 |
+| Total des crédits prévus |  | 37 590 | 6 780 |  | 932 | 45 302 |
+| Total des crédits consommés |  | 41 497 | 5 486 |  | 948 | 47 931 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -3727,17 +3727,17 @@ Il est utile de souligner que, dans le cadre des travaux préparatoires au dépl
 
 ### AOT-LOA / CONSTRUCTION D’ÉTABLISSEMENTS PÉNITENTIAIRES
 
-<!-- tableau id=p114-t677 pages=114 unite="(en millions d’euros)" -->
+<!-- tableau id=p114-t677 pages=114 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / CONSTRUCTION D’ÉTABLISSEMENTS PÉNITENTIAIRES
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2007 › Prévision | 2007 › Consommation | 2008 › Prévision | 2008 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 403 | 382 | 695 | 446 | 684 | 326 |
-| + | 0 | 0 | 0 | 0 | 2 | 0 |
-| Fonctionnement | 7 | 7 | 12 | 8 | 12 | 6 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 11 | 11 | 22 | 14 | 49 | 24 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2007 › Prévision | 2007 › Consommation | 2008 › Prévision | 2008 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 403 | 382 | 695 | 446 | 684 | 326 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 2 | 0 |
+| Fonctionnement | Autorisations d’engagement | 7 | 7 | 12 | 8 | 12 | 6 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | Autorisations d’engagement | 11 | 11 | 22 | 14 | 49 | 24 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 115 -->

@@ -88,17 +88,17 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p008-t249 pages=8 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 551 – Provision relative aux rémunérations publiques | 198 500 000 | 198 500 000 |  | 198 500 000 | 323 667 000 |
-| + | 198 500 000 | 198 500 000 |  | 198 500 000 | 323 667 000 |
-| › Dépenses de personnel (Titre 2) | 198 500 000 | 198 500 000 |  | 198 500 000 | 323 667 000 |
-| + | 198 500 000 | 198 500 000 |  | 198 500 000 | 323 667 000 |
-| 552 – Dépenses accidentelles et imprévisibles | 424 000 000 | 424 000 000 | 1 500 000 000 | 1 924 000 000 | 424 000 000 |
-| + | 124 000 000 | 124 000 000 | 1 500 000 000 | 1 624 000 000 | 124 000 000 |
-| › Autres dépenses (Hors titre 2) | 424 000 000 | 424 000 000 | 1 500 000 000 | 1 924 000 000 | 424 000 000 |
-| + | 124 000 000 | 124 000 000 | 1 500 000 000 | 1 624 000 000 | 124 000 000 |
+<!-- tableau id=p008-t249 pages=8 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 551 – Provision relative aux rémunérations publiques | AE | 198 500 000 | 198 500 000 |  | 198 500 000 | 323 667 000 |
+| + | CP | 198 500 000 | 198 500 000 |  | 198 500 000 | 323 667 000 |
+| › Dépenses de personnel (Titre 2) | AE | 198 500 000 | 198 500 000 |  | 198 500 000 | 323 667 000 |
+| + | CP | 198 500 000 | 198 500 000 |  | 198 500 000 | 323 667 000 |
+| 552 – Dépenses accidentelles et imprévisibles | AE | 424 000 000 | 424 000 000 | 1 500 000 000 | 1 924 000 000 | 424 000 000 |
+| + | CP | 124 000 000 | 124 000 000 | 1 500 000 000 | 1 624 000 000 | 124 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 424 000 000 | 424 000 000 | 1 500 000 000 | 1 924 000 000 | 424 000 000 |
+| + | CP | 124 000 000 | 124 000 000 | 1 500 000 000 | 1 624 000 000 | 124 000 000 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION

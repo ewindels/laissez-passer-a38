@@ -1433,15 +1433,15 @@ Six autres avenants pris lors de la phase de rénovation ont précisé les condi
 
 Un avenant n° 8 a été signé courant 2012 : le service de la restauration, après deux ans de phase d’exploitation, a été adapté au nouvel environnement. Deux autres avenants ont été signés en 2013 concernant les recettes de valorisation et le périmètre de nettoyage de certaines parties de l’INSEP. L’avenant n° 9 relatif aux recettes de valorisation permet de régler définitivement la situation contractuelle issue d’une double commercialisation de l’INSEP (par un prestataire du partenaire privé et par l’INSEP en tant que tel). Ainsi, l’INSEP peut continuer à dégager des ressources propres grâce à une complète exploitation multimodale de ses bâtiments (unification du patrimoine). L'avenant n° 10 relatif aux prestations de nettoyage (et à leur périmètre) est sans incidence financière.
 
-<!-- tableau id=p048-t480 pages=48 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 84 | 84 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 31 | 31 |  | 1 | 1 |  | 1 | 1 |
-| Fonctionnement |  | 23 | 23 |  | 8 | 8 |  | 8 | 10 |
-| + |  | 23 | 23 |  | 8 | 8 |  | 8 | 9 |
-| Financement |  | 9 | 9 |  | 0 | 0 |  | 3 | 3 |
-| + |  | 6 | 6 |  | 3 | 3 |  | 3 | 3 |
+<!-- tableau id=p048-t480 pages=48 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 84 | 84 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 31 | 31 |  | 1 | 1 |  | 1 | 1 |
+| Fonctionnement | Autorisations d’engagement |  | 23 | 23 |  | 8 | 8 |  | 8 | 10 |
+| + | Crédits de paiement |  | 23 | 23 |  | 8 | 8 |  | 8 | 9 |
+| Financement | Autorisations d’engagement |  | 9 | 9 |  | 0 | 0 |  | 3 | 3 |
+| + | Crédits de paiement |  | 6 | 6 |  | 3 | 3 |  | 3 | 3 |
 <!-- /tableau -->
 
 Les colonnes « Années antérieures » du tableau comprennent les dépenses réalisées des années 2006 à 2011. Á noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit.

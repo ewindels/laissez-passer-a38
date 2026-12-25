@@ -233,17 +233,17 @@ En outre, en 2018, le PITE finance une nouvelle action, « Plan littoral 21 », 
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p012-t215 pages=12 unite="(en millions d’euros)" -->
+<!-- tableau id=p012-t215 pages=12 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Prévision | 2018 Exécution |
-| --- | --- | --- |
-| Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | 110 | 110 |
-| + | 110 | 110 |
-| › Rénovation thermique des logements (ANAH) (Accélérer la transition écologique) | 110 | 110 |
-| + | 110 | 110 |
-| Total | 110 | 110 |
-| + | 110 | 110 |
+| Initiative / Action GPI |  | 2018 Prévision | 2018 Exécution |
+| --- | --- | --- | --- |
+| Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | AE | 110 | 110 |
+| + | CP | 110 | 110 |
+| › Rénovation thermique des logements (ANAH) (Accélérer la transition écologique) | AE | 110 | 110 |
+| + | CP | 110 | 110 |
+| Total | AE | 110 | 110 |
+| + | CP | 110 | 110 |
 <!-- /tableau -->
 
 A l’échelle du quinquennat, le grand plan d’investissement vise comme premier objectif à accélérer la transition écologique. L’enjeu est de mobiliser tous les acteurs, citoyens, entreprises, territoires, pour placer l’économie française sur une trajectoire d’investissements permettant d’atteindre l’objectif de neutralité carbone en 2050. À cette fin, le grand plan d’investissement prévoit de mobiliser 20,8 Md€, dont 9,0 Md€ pour le volet visant à amplifier l’effort de rénovation énergétique des bâtiments.

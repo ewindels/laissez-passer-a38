@@ -1220,15 +1220,15 @@ La construction du centre de conservation et de ressources (CCR) du Musée des c
 
 Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse suite à la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l’issue de celui-ci en 2037.
 
-<!-- tableau id=p041-t445 pages=41 unite="(en millions d'euros)" -->
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34,7 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 34,7 |
-| + | 6,0 | 1,2 | 1,2 | 1,2 | 1,2 | 19,1 | 29,9 |
-| Fonctionnement | 5,6 | 1,3 | 1,3 | 1,3 | 1,3 | 24,8 | 35,6 |
-| + | 5,6 | 1,3 | 1,3 | 1,3 | 1,3 | 24,8 | 35,6 |
-| Financement | 4,4 | 0,9 | 0,9 | 0,9 | 0,9 | 14,0 | 21,9 |
-| + | 4,4 | 0,9 | 0,9 | 0,9 | 0,9 | 14,0 | 21,9 |
+<!-- tableau id=p041-t445 pages=41 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 34,7 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 34,7 |
+| + | Crédits de paiement | 6,0 | 1,2 | 1,2 | 1,2 | 1,2 | 19,1 | 29,9 |
+| Fonctionnement | Autorisations d'engagement | 5,6 | 1,3 | 1,3 | 1,3 | 1,3 | 24,8 | 35,6 |
+| + | Crédits de paiement | 5,6 | 1,3 | 1,3 | 1,3 | 1,3 | 24,8 | 35,6 |
+| Financement | Autorisations d'engagement | 4,4 | 0,9 | 0,9 | 0,9 | 0,9 | 14,0 | 21,9 |
+| + | Crédits de paiement | 4,4 | 0,9 | 0,9 | 0,9 | 0,9 | 14,0 | 21,9 |
 <!-- /tableau -->
 
 Les coûts du PPP se répartissent comme suit :

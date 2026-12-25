@@ -2359,17 +2359,15 @@ Le projet consiste à reloger le tribunal de grande instance et le tribunal d’
 
 Le contrat de partenariat public privé a été signé le 18 décembre 2012. Dans ce cadre, la somme de 43 076 711 € d’autorisations d’engagement a été engagée pour financer cette opération. Les crédits de paiement seront nécessaires à partir de la prise de possession du bâtiment, fin 2016.
 
-<!-- tableau id=p061-t647 pages=61 unite="(en millions d’euros)" -->
-|  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  |  |  |  |  |  |  |
-| Crédits de paiement |  |  |  |  |  |  |  |  |
-| › Investissement |  | 0 | 0 |  | 0 | 0 | 95 900 000 | 43 076 711 |
-| + |  | 0 | 0 |  | 0 | 0 | 0 | 0 |
-| ›› Fonctionnement |  | 0 | 0 |  | 0 | 0 | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 | 0 | 0 |
-| ›› Financement |  | 0 | 0 |  | 0 | 0 | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 | 0 | 0 |
+<!-- tableau id=p061-t647 pages=61 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 | 95 900 000 | 43 076 711 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 | 0 | 0 |
+| › Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 | 0 | 0 |
+| › Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -2379,17 +2377,15 @@ Le contrat de partenariat public privé a été signé le 18 décembre 2012. Dan
 
 La construction du futur palais de justice de Paris répond, d’une part, à l’éclatement actuel des services du tribunal de grande instance de Paris, dispersé sur six sites et, d’autre part, à la saturation du palais de justice de l’Île de la Cité. Le bâtiment du futur palais de justice de Paris accueillera le tribunal de grande instance de Paris, le tribunal de police, les tribunaux d’instance parisiens, les services de l’officier du ministère public. La signature du contrat de partenariat est intervenue le 15 février 2012. Un montant de 986 146 590 € d’autorisations d’engagement a été engagé en 2012 au titre du financement du contrat de partenariat public-privé en vue de la construction de ce palais de justice. Les crédits de paiement associés à l’opération seront nécessaires à partir de la prise de possession du bâtiment en 2017.
 
-<!-- tableau id=p062-t254 pages=62 unite="(en millions d’euros)" -->
-|  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  |  |  |  |  |  |  |  |
-| Crédits de paiement |  |  |  |  |  |  |  |  |  |
-| › Investissement |  | 0 | 0 |  | 0 | 0 |  | 1 140 000 000 | 986 146 590 |
-| + |  | 0 | 0 |  | 0 |  |  | 0 | 0 |
-| ›› Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| ›› Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+<!-- tableau id=p062-t254 pages=62 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 1 140 000 000 | 986 146 590 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 |  |  | 0 | 0 |
+| › Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| › Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX

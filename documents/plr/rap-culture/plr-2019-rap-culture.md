@@ -1526,17 +1526,17 @@ Concernant la Guadeloupe, la Guyane, la Martinique, Mayotte et la Réunion, les 
 
 ### MARCHÉ DE PARTENARIAT / CENTRE DE CONSERVATION ET DE RESSOURCES DU MUSÉE DES CIVILISATIONS DE L’EUROPE ET DE LA MÉDITERRANÉE (MUCEM)
 
-<!-- tableau id=p050-t208 pages=50 -->
+<!-- tableau id=p050-t208 pages=50 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CENTRE DE CONSERVATION ET DE RESSOURCES DU MUSÉE DES CIVILISATIONS DE L’EUROPE ET DE LA MÉDITERRANÉE (MUCEM)
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 700 000 | 29 900 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 6 000 000 | 6 000 000 | 1 200 000 | 1 200 000 | 1 200 000 | 1 200 000 | 1 200 000 | 1 200 000 | 19 100 000 |
-| Fonctionnement | 5 560 000 | 5 560 000 | 1 330 000 | 1 460 000 | 1 330 000 | 1 330 000 | 1 330 000 | 1 330 000 | 24 750 000 |
-| + | 5 560 000 | 5 560 000 | 1 330 000 | 1 460 000 | 1 330 000 | 1 330 000 | 1 330 000 | 1 330 000 | 24 750 000 |
-| Financement | 4 370 000 | 4 360 000 | 870 000 | 880 000 | 870 000 | 870 000 | 870 000 | 870 000 | 14 030 000 |
-| + | 4 370 000 | 4 360 000 | 870 000 | 880 000 | 870 000 | 870 000 | 870 000 | 870 000 | 14 030 000 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 34 700 000 | 29 900 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 6 000 000 | 6 000 000 | 1 200 000 | 1 200 000 | 1 200 000 | 1 200 000 | 1 200 000 | 1 200 000 | 19 100 000 |
+| Fonctionnement | AE | 5 560 000 | 5 560 000 | 1 330 000 | 1 460 000 | 1 330 000 | 1 330 000 | 1 330 000 | 1 330 000 | 24 750 000 |
+| + | CP | 5 560 000 | 5 560 000 | 1 330 000 | 1 460 000 | 1 330 000 | 1 330 000 | 1 330 000 | 1 330 000 | 24 750 000 |
+| Financement | AE | 4 370 000 | 4 360 000 | 870 000 | 880 000 | 870 000 | 870 000 | 870 000 | 870 000 | 14 030 000 |
+| + | CP | 4 370 000 | 4 360 000 | 870 000 | 880 000 | 870 000 | 870 000 | 870 000 | 870 000 | 14 030 000 |
 <!-- /tableau -->
 
 La construction du centre de conservation et de ressources (CCR) du Musée des civilisations de l’Europe et de la Méditerranée (MuCEM), dédié au stockage et à l’étude des collections, a fait l’objet d’un partenariat public-privé (PPP) avec la société civile immobilière 2C Marseille (ICADE) conclu le 9 décembre 2009, pour une durée de 25 ans à compter de la prise de possession du bâtiment.

@@ -126,17 +126,17 @@ Le programme 792 « Contribution au financement de l'attribution d'aides au retr
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p009-t500 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t500 pages=9 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Exécution au 30 juin 2018 | 2019 |
-| --- | --- | --- |
-| Initiative 3 : Accompagner le remplacement de 500 000 véhicules polluants | 115 | 306 |
-| + | 115 | 306 |
-| › Mettre en place une prime à la conversion automobile (Transition écologique et énergétique) (Accélérer la transition écologique) | 115 | 306 |
-| + | 115 | 306 |
-| Total | 115 | 306 |
-| + | 115 | 306 |
+| Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
+| --- | --- | --- | --- |
+| Initiative 3 : Accompagner le remplacement de 500 000 véhicules polluants | AE | 115 | 306 |
+| + | CP | 115 | 306 |
+| › Mettre en place une prime à la conversion automobile (Transition écologique et énergétique) (Accélérer la transition écologique) | AE | 115 | 306 |
+| + | CP | 115 | 306 |
+| Total | AE | 115 | 306 |
+| + | CP | 115 | 306 |
 <!-- /tableau -->
 
 ### Le secteur des transports est responsable du tiers des émissions de gaz à effet de serre et de polluants atmosphériques (oxydes d'azote, particules…)

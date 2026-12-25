@@ -457,19 +457,19 @@ Ces revalorisations ont notamment permis le déploiement de la prime Grenelle d'
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p020-t493 pages=20 unite="(en millions d'euros)" -->
+<!-- tableau id=p020-t493 pages=20 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Cohésion sociale et territoriale | 33 | 31 |
-| + | 33 | 31 |
-| 141 Enseignement scolaire public du second degré | 29 | 27 |
-| + | 29 | 27 |
-| 139 Enseignement privé du premier et du second degrés | 5 | 4 |
-| + | 5 | 4 |
-| Total | 33 | 31 |
-| + | 33 | 31 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Cohésion sociale et territoriale | AE | 33 | 31 |
+| + | CP | 33 | 31 |
+| 141 Enseignement scolaire public du second degré | AE | 29 | 27 |
+| + | CP | 29 | 27 |
+| 139 Enseignement privé du premier et du second degrés | AE | 5 | 4 |
+| + | CP | 5 | 4 |
+| Total | AE | 33 | 31 |
+| + | CP | 33 | 31 |
 <!-- /tableau -->
 
 <!-- p. 21 -->

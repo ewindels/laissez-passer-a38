@@ -144,21 +144,21 @@ Plafonds de la mission * (en millions d’euros)
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p009-t152 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t152 pages=9 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Exécution au 30 juin 2018 | 2019 |
-| --- | --- | --- |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 51 | 100 |
-| + | 0 | 34 |
-| › Rénovation thermique des bâtiments publics des collectivités territoriales (Accélérer la transition écologique) | 51 | 100 |
-| + | 0 | 34 |
-| Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | 51 | 100 |
-| + | 0 | 34 |
-| › Développement de transports publics durables (Accélérer la transition écologique) | 51 | 100 |
-| + | 0 | 34 |
-| Total | 102 | 200 |
-| + | 0 | 67 |
+| Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 51 | 100 |
+| + | CP | 0 | 34 |
+| › Rénovation thermique des bâtiments publics des collectivités territoriales (Accélérer la transition écologique) | AE | 51 | 100 |
+| + | CP | 0 | 34 |
+| Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | AE | 51 | 100 |
+| + | CP | 0 | 34 |
+| › Développement de transports publics durables (Accélérer la transition écologique) | AE | 51 | 100 |
+| + | CP | 0 | 34 |
+| Total | AE | 102 | 200 |
+| + | CP | 0 | 67 |
 <!-- /tableau -->
 
 Comme en 2018, 200 M€ de la dotation de soutien à l'investissement local (DSIL) seront consacrés à soutenir en 2019 les collectivités territoriales dans la mise en œuvre des initiatives retenues dans le cadre du Grand plan d'investissement, soit  35 % des enveloppes régionales déléguées aux préfets en 2019.

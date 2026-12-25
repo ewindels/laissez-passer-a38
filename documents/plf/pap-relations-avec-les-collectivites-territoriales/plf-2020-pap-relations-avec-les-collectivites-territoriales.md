@@ -145,22 +145,21 @@ Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p009-t150 pages=9 unite="(en millions d'euros)" -->
+<!-- tableau id=p009-t150 pages=9 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| AE CP |  |  |
-| Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | 15 | 100 |
-| + | 3 | 65 |
-| Développement de transports publics durables ( Accélérer la transition écologique ) | 15 | 100 |
-| + | 3 | 65 |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 33 | 100 |
-| + | 9 | 65 |
-| Rénovation thermique des bâtiments publics des collectivités territoriales ( Accélérer la transition écologique ) | 33 | 100 |
-| + | 9 | 65 |
-| Total | 48 | 200 |
-| + | 12 | 129 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | AE | 15 | 100 |
+| + | CP | 3 | 65 |
+| Développement de transports publics durables ( Accélérer la transition écologique ) | AE | 15 | 100 |
+| + | CP | 3 | 65 |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 33 | 100 |
+| + | CP | 9 | 65 |
+| Rénovation thermique des bâtiments publics des collectivités territoriales ( Accélérer la transition écologique ) | AE | 33 | 100 |
+| + | CP | 9 | 65 |
+| Total | AE | 48 | 200 |
+| + | CP | 12 | 129 |
 <!-- /tableau -->
 
 Comme depuis 2018, 200 M€ de la dotation de soutien à l’investissement local (DSIL) seront consacrés à soutenir en 2020 les collectivités territoriales dans la mise en œuvre des initiatives retenues dans le cadre du Grand plan d’investissement, soit 35 % des enveloppes régionales déléguées aux préfets en 2020.

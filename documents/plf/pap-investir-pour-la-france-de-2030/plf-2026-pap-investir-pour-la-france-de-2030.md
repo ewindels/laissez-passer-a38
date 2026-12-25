@@ -459,21 +459,21 @@ Dans leur conception, les actions du PIA et de France 2030 visent à financer de
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p016-t225 pages=16 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 421 – Soutien des progrès de l'enseignement et de la recherche | 219 000 000 | 172 909 030 |  | 172 909 030 | 200 693 126 |
-| › Autres dépenses (Hors titre 2) | 219 000 000 | 172 909 030 |  | 172 909 030 | 200 693 126 |
-| 422 – Valorisation de la recherche | 243 200 000 | 206 869 977 |  | 206 869 977 | 32 161 600 |
-| › Autres dépenses (Hors titre 2) | 243 200 000 | 206 869 977 |  | 206 869 977 | 32 161 600 |
-| 423 – Accélération de la modernisation des entreprises | 185 760 000 | 149 400 459 |  | 149 400 459 | 136 660 000 |
-| › Autres dépenses (Hors titre 2) | 185 760 000 | 149 400 459 |  | 149 400 459 | 136 660 000 |
-| 424 – Financement des investissements stratégiques | 4 373 405 899 | 3 957 472 275 |  | 3 957 472 275 | 3 753 875 009 |
-| › Autres dépenses (Hors titre 2) | 4 373 405 899 | 3 957 472 275 |  | 3 957 472 275 | 3 753 875 009 |
-| 425 – Financement structurel des écosystèmes d'innovation |  |  |  |  | 450 000 000 |
-| + | 778 634 101 | 778 634 101 |  | 778 634 101 | 1 374 439 597 |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 450 000 000 |
-| + | 778 634 101 | 778 634 101 |  | 778 634 101 | 1 374 439 597 |
+<!-- tableau id=p016-t225 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 421 – Soutien des progrès de l'enseignement et de la recherche |  | 219 000 000 | 172 909 030 |  | 172 909 030 | 200 693 126 |
+| › Autres dépenses (Hors titre 2) |  | 219 000 000 | 172 909 030 |  | 172 909 030 | 200 693 126 |
+| 422 – Valorisation de la recherche |  | 243 200 000 | 206 869 977 |  | 206 869 977 | 32 161 600 |
+| › Autres dépenses (Hors titre 2) |  | 243 200 000 | 206 869 977 |  | 206 869 977 | 32 161 600 |
+| 423 – Accélération de la modernisation des entreprises |  | 185 760 000 | 149 400 459 |  | 149 400 459 | 136 660 000 |
+| › Autres dépenses (Hors titre 2) |  | 185 760 000 | 149 400 459 |  | 149 400 459 | 136 660 000 |
+| 424 – Financement des investissements stratégiques |  | 4 373 405 899 | 3 957 472 275 |  | 3 957 472 275 | 3 753 875 009 |
+| › Autres dépenses (Hors titre 2) |  | 4 373 405 899 | 3 957 472 275 |  | 3 957 472 275 | 3 753 875 009 |
+| 425 – Financement structurel des écosystèmes d'innovation | AE |  |  |  |  | 450 000 000 |
+| + | CP | 778 634 101 | 778 634 101 |  | 778 634 101 | 1 374 439 597 |
+| › Autres dépenses (Hors titre 2) | AE |  |  |  |  | 450 000 000 |
+| + | CP | 778 634 101 | 778 634 101 |  | 778 634 101 | 1 374 439 597 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -2279,50 +2279,48 @@ France 2030 a pour objectif de soutenir l’industrialisation dans les filières
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p082-t251 pages=82 -->
+<!-- tableau id=p082-t251 pages=82 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Programmes et équipements prioritaires de recherche | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 02 – Maturation de technologies, R&D, valorisation de la recherche | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 03 – Démonstration en conditions réelles, amorçage et premières commerciales | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 04 – Soutien au déploiement | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 05 – Accélération de la croissance (fonds propres) | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 06 – Industrialisation et déploiement | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| Totaux | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Programmes et équipements prioritaires de recherche | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 02 – Maturation de technologies, R&D, valorisation de la recherche | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 03 – Démonstration en conditions réelles, amorçage et premières commerciales | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 04 – Soutien au déploiement | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 05 – Accélération de la croissance (fonds propres) | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 06 – Industrialisation et déploiement | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| Totaux | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p082-t503 pages=82 -->
+<!-- tableau id=p082-t503 pages=82 lignes="LFI 2025|PLF 2026" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Programmes et équipements prioritaires de recherche | 0 | 11 000 000 | 11 000 000 | 0 |
-| + | 0 | 240 000 000 | 240 000 000 | 0 |
-| 02 – Maturation de technologies, R&D, valorisation de la recherche | 0 | 114 000 000 | 114 000 000 | 0 |
-| + | 0 | 356 400 000 | 356 400 000 | 0 |
-| 03 – Démonstration en conditions réelles, amorçage et premières commerciales | 0 | 670 000 000 | 670 000 000 | 0 |
-| + | 0 | 799 142 700 | 799 142 700 | 0 |
-| 04 – Soutien au déploiement | 0 | 821 224 637 | 821 224 637 | 0 |
-| + | 0 | 1 484 390 000 | 1 484 390 000 | 0 |
-| 05 – Accélération de la croissance (fonds propres) | 810 005 899 | 0 | 810 005 899 | 0 |
-| + | 435 563 445 | 0 | 435 563 445 | 0 |
-| 06 – Industrialisation et déploiement | 0 | 1 531 241 739 | 1 531 241 739 | 0 |
-| + | 0 | 438 378 864 | 438 378 864 | 0 |
-| Totaux | 810 005 899 | 3 147 466 376 | 3 957 472 275 | 0 |
-| + | 435 563 445 | 3 318 311 564 | 3 753 875 009 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Programmes et équipements prioritaires de recherche | LFI 2025 | 0 | 11 000 000 | 11 000 000 | 0 |
+| + | PLF 2026 | 0 | 240 000 000 | 240 000 000 | 0 |
+| 02 – Maturation de technologies, R&D, valorisation de la recherche | LFI 2025 | 0 | 114 000 000 | 114 000 000 | 0 |
+| + | PLF 2026 | 0 | 356 400 000 | 356 400 000 | 0 |
+| 03 – Démonstration en conditions réelles, amorçage et premières commerciales | LFI 2025 | 0 | 670 000 000 | 670 000 000 | 0 |
+| + | PLF 2026 | 0 | 799 142 700 | 799 142 700 | 0 |
+| 04 – Soutien au déploiement | LFI 2025 | 0 | 821 224 637 | 821 224 637 | 0 |
+| + | PLF 2026 | 0 | 1 484 390 000 | 1 484 390 000 | 0 |
+| 05 – Accélération de la croissance (fonds propres) | LFI 2025 | 810 005 899 | 0 | 810 005 899 | 0 |
+| + | PLF 2026 | 435 563 445 | 0 | 435 563 445 | 0 |
+| 06 – Industrialisation et déploiement | LFI 2025 | 0 | 1 531 241 739 | 1 531 241 739 | 0 |
+| + | PLF 2026 | 0 | 438 378 864 | 438 378 864 | 0 |
+| Totaux | LFI 2025 | 810 005 899 | 3 147 466 376 | 3 957 472 275 | 0 |
+| + | PLF 2026 | 435 563 445 | 3 318 311 564 | 3 753 875 009 | 0 |
 <!-- /tableau -->
 
 <!-- p. 83 -->
@@ -2985,38 +2983,36 @@ France 2030 a pour ambition de sélectionner les meilleurs projets innovants, l�
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p104-t251 pages=104 -->
+<!-- tableau id=p104-t251 pages=104 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Financements de l'écosystème ESRI et valorisation | 0 | 0 | 0 | 0 |
-| + | 0 | 450 000 000 | 450 000 000 | 0 |
-| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 03 – Aides à l’innovation « bottom-up » (fonds propres) | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| Totaux | 0 | 0 | 0 | 0 |
-| + | 0 | 450 000 000 | 450 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Financements de l'écosystème ESRI et valorisation | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 450 000 000 | 450 000 000 | 0 |
+| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 03 – Aides à l’innovation « bottom-up » (fonds propres) | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| Totaux | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 450 000 000 | 450 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p104-t432 pages=104 -->
+<!-- tableau id=p104-t432 pages=104 lignes="LFI 2025|PLF 2026" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Financements de l'écosystème ESRI et valorisation | 0 | 120 000 000 | 120 000 000 | 0 |
-| + | 0 | 642 172 197 | 642 172 197 | 0 |
-| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) | 0 | 463 634 101 | 463 634 101 | 0 |
-| + | 0 | 647 267 400 | 647 267 400 | 0 |
-| 03 – Aides à l’innovation « bottom-up » (fonds propres) | 195 000 000 | 0 | 195 000 000 | 0 |
-| + | 85 000 000 | 0 | 85 000 000 | 0 |
-| Totaux | 195 000 000 | 583 634 101 | 778 634 101 | 0 |
-| + | 85 000 000 | 1 289 439 597 | 1 374 439 597 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Financements de l'écosystème ESRI et valorisation | LFI 2025 | 0 | 120 000 000 | 120 000 000 | 0 |
+| + | PLF 2026 | 0 | 642 172 197 | 642 172 197 | 0 |
+| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) | LFI 2025 | 0 | 463 634 101 | 463 634 101 | 0 |
+| + | PLF 2026 | 0 | 647 267 400 | 647 267 400 | 0 |
+| 03 – Aides à l’innovation « bottom-up » (fonds propres) | LFI 2025 | 195 000 000 | 0 | 195 000 000 | 0 |
+| + | PLF 2026 | 85 000 000 | 0 | 85 000 000 | 0 |
+| Totaux | LFI 2025 | 195 000 000 | 583 634 101 | 778 634 101 | 0 |
+| + | PLF 2026 | 85 000 000 | 1 289 439 597 | 1 374 439 597 | 0 |
 <!-- /tableau -->
 
 <!-- p. 105 -->

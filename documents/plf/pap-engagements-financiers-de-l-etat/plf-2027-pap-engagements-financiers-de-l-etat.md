@@ -342,35 +342,35 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p017-t239 pages=17 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | 58 615 000 000 | 58 615 000 000 |  | 58 615 000 000 | 72 373 000 000 |
-| + | 58 615 000 000 | 58 615 000 000 |  | 58 615 000 000 | 72 373 000 000 |
-| › Autres dépenses (Hors titre 2) | 58 615 000 000 | 58 615 000 000 |  | 58 615 000 000 | 72 373 000 000 |
-| + | 58 615 000 000 | 58 615 000 000 |  | 58 615 000 000 | 72 373 000 000 |
-| 355 – Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) | 661 000 000 | 661 000 000 |  | 661 000 000 | 561 000 000 |
-| + | 661 000 000 | 661 000 000 |  | 661 000 000 | 561 000 000 |
-| › Autres dépenses (Hors titre 2) | 661 000 000 | 661 000 000 |  | 661 000 000 | 561 000 000 |
-| + | 661 000 000 | 661 000 000 |  | 661 000 000 | 561 000 000 |
-| 114 – Appels en garantie de l'État (crédits évaluatifs) | 790 362 961 | 790 362 961 |  | 790 362 961 | 1 120 547 282 |
-| + | 790 362 961 | 790 362 961 |  | 790 362 961 | 1 120 547 282 |
-| › Autres dépenses (Hors titre 2) | 790 362 961 | 790 362 961 |  | 790 362 961 | 1 120 547 282 |
-| + | 790 362 961 | 790 362 961 |  | 790 362 961 | 1 120 547 282 |
-| 145 – Épargne | 96 166 608 | 96 166 608 |  | 96 166 608 | 84 112 341 |
-| + | 96 166 608 | 96 166 608 |  | 96 166 608 | 84 112 341 |
-| › Autres dépenses (Hors titre 2) | 96 166 608 | 96 166 608 |  | 96 166 608 | 84 112 341 |
-| + | 96 166 608 | 96 166 608 |  | 96 166 608 | 84 112 341 |
-| 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 178 679 630 | 178 679 630 |  | 178 679 630 | 175 490 116 |
-| › Autres dépenses (Hors titre 2) | 178 679 630 | 178 679 630 |  | 178 679 630 | 175 490 116 |
-| 387 – Soutien financier au nouveau nucléaire français |  |  |  |  | 137 820 000 |
-| + |  |  |  |  | 137 820 000 |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 137 820 000 |
-| + |  |  |  |  | 137 820 000 |
-| 336 – Dotation du Mécanisme européen de stabilité | 37 460 000 |  |  |  |  |
-| + | 37 460 000 |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 37 460 000 |  |  |  |  |
-| + | 37 460 000 |  |  |  |  |
+<!-- tableau id=p017-t239 pages=17 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | AE | 58 615 000 000 | 58 615 000 000 |  | 58 615 000 000 | 72 373 000 000 |
+| + | CP | 58 615 000 000 | 58 615 000 000 |  | 58 615 000 000 | 72 373 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 58 615 000 000 | 58 615 000 000 |  | 58 615 000 000 | 72 373 000 000 |
+| + | CP | 58 615 000 000 | 58 615 000 000 |  | 58 615 000 000 | 72 373 000 000 |
+| 355 – Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) | AE | 661 000 000 | 661 000 000 |  | 661 000 000 | 561 000 000 |
+| + | CP | 661 000 000 | 661 000 000 |  | 661 000 000 | 561 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 661 000 000 | 661 000 000 |  | 661 000 000 | 561 000 000 |
+| + | CP | 661 000 000 | 661 000 000 |  | 661 000 000 | 561 000 000 |
+| 114 – Appels en garantie de l'État (crédits évaluatifs) | AE | 790 362 961 | 790 362 961 |  | 790 362 961 | 1 120 547 282 |
+| + | CP | 790 362 961 | 790 362 961 |  | 790 362 961 | 1 120 547 282 |
+| › Autres dépenses (Hors titre 2) | AE | 790 362 961 | 790 362 961 |  | 790 362 961 | 1 120 547 282 |
+| + | CP | 790 362 961 | 790 362 961 |  | 790 362 961 | 1 120 547 282 |
+| 145 – Épargne | AE | 96 166 608 | 96 166 608 |  | 96 166 608 | 84 112 341 |
+| + | CP | 96 166 608 | 96 166 608 |  | 96 166 608 | 84 112 341 |
+| › Autres dépenses (Hors titre 2) | AE | 96 166 608 | 96 166 608 |  | 96 166 608 | 84 112 341 |
+| + | CP | 96 166 608 | 96 166 608 |  | 96 166 608 | 84 112 341 |
+| 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque |  | 178 679 630 | 178 679 630 |  | 178 679 630 | 175 490 116 |
+| › Autres dépenses (Hors titre 2) |  | 178 679 630 | 178 679 630 |  | 178 679 630 | 175 490 116 |
+| 387 – Soutien financier au nouveau nucléaire français | AE |  |  |  |  | 137 820 000 |
+| + | CP |  |  |  |  | 137 820 000 |
+| › Autres dépenses (Hors titre 2) | AE |  |  |  |  | 137 820 000 |
+| + | CP |  |  |  |  | 137 820 000 |
+| 336 – Dotation du Mécanisme européen de stabilité | AE | 37 460 000 |  |  |  |  |
+| + | CP | 37 460 000 |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 37 460 000 |  |  |  |  |
+| + | CP | 37 460 000 |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->

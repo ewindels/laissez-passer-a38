@@ -4652,34 +4652,34 @@ L’accompagnement social des agents du ministère de l’intérieur s’effectu
 
 ### AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-<!-- tableau id=p121-t230 pages=121 unite="(en millions d’euros)" -->
+<!-- tableau id=p121-t230 pages=121 unite="(en millions d’euros)" lignes=AE|CP -->
 AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 192 | 190 | 0 | 0 | 0 | 1 | 0 | 0 | 21 |
-| + | 22 | 22 | 4 | 4 | 5 | 5 | 6 | 6 | 167 |
-| Fonctionnement | 16 | 16 | 3 | 3 | 3 | 3 | 3 | 4 | 49 |
-| + | 16 | 16 | 3 | 3 | 3 | 3 | 3 | 4 | 49 |
-| Financement | 84 | 84 | 13 | 13 | 13 | 13 | 13 | 12 | 87 |
-| + | 84 | 84 | 13 | 13 | 13 | 13 | 13 | 12 | 87 |
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 192 | 190 | 0 | 0 | 0 | 1 | 0 | 0 | 21 |
+| + | CP | 22 | 22 | 4 | 4 | 5 | 5 | 6 | 6 | 167 |
+| Fonctionnement | AE | 16 | 16 | 3 | 3 | 3 | 3 | 3 | 4 | 49 |
+| + | CP | 16 | 16 | 3 | 3 | 3 | 3 | 3 | 4 | 49 |
+| Financement | AE | 84 | 84 | 13 | 13 | 13 | 13 | 13 | 12 | 87 |
+| + | CP | 84 | 84 | 13 | 13 | 13 | 13 | 13 | 12 | 87 |
 <!-- /tableau -->
 
 En application du schéma pluriannuel de stratégie immobilière du ministère, la direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006.
 
 ### AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-<!-- tableau id=p121-t444 pages=121 unite="(en millions d’euros)" -->
+<!-- tableau id=p121-t444 pages=121 unite="(en millions d’euros)" lignes=AE|CP -->
 AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161 | 161 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
-| + | 3 | 3 | 2 | 2 | 3 | 3 | 3 | 3 | 148 |
-| Fonctionnement | 5 | 5 | 3 | 4 | 3 | 4 | 4 | 4 | 130 |
-| + | 5 | 5 | 3 | 4 | 3 | 4 | 4 | 4 | 130 |
-| Financement | 8 | 8 | 7 | 7 | 7 | 7 | 7 | 6 | 104 |
-| + | 8 | 8 | 7 | 7 | 7 | 7 | 7 | 6 | 104 |
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 161 | 161 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| + | CP | 3 | 3 | 2 | 2 | 3 | 3 | 3 | 3 | 148 |
+| Fonctionnement | AE | 5 | 5 | 3 | 4 | 3 | 4 | 4 | 4 | 130 |
+| + | CP | 5 | 5 | 3 | 4 | 3 | 4 | 4 | 4 | 130 |
+| Financement | AE | 8 | 8 | 7 | 7 | 7 | 7 | 7 | 6 | 104 |
+| + | CP | 8 | 8 | 7 | 7 | 7 | 7 | 7 | 6 | 104 |
 <!-- /tableau -->
 
 Le ministère de la défense a signé, en 2008, une AOT-LOA pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA, portée par le programme 152 « Gendarmerie nationale », a été transférée en 2012 sur le programme 216 dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale.

@@ -2007,15 +2007,15 @@ Les deux premiers contrats de partenariat public-privé touchant le ministère d
 
 Dans le cas de Paris IV, il s’agit d’un contrat de partenariat dont les loyers seront financés par le budget du ministère de l’enseignement supérieur et de la recherche, d’une durée de 28 ans, afin de restructurer le site de la rue Francis de Croisset dans le 18ème arrondissement. Il s’agit de porter au meilleur standard de qualité les conditions d’enseignement du site Sorbonne-Clignancourt. L’opération s’élève à un montant d’investissement de 66 M€ (y compris 12 M€ de crédits CPER) et sera achevée à la rentrée universitaire 2013. Le programme fonctionnel comprend la démolition des bâtiments existants et la construction phasée du nouveau bâtiment de 21.000 m². 8 amphithéâtres dont un amphithéâtre de 500 places, une bibliothèque de 4.500 m², un ensemble sportif de 1.500 m², un important pôle de musicologie et une cafétéria composent les parties significatives du programme. La ministre a signé, pour ce projet, un contrat avec le groupement Bouygues.
 
-<!-- tableau id=p076-t259 pages=76 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 54 |  |  |  |  | 54 |
-| + |  |  |  | 0 | 1 | 1 | 2 |
-| Fonctionnement |  |  |  | 1 | 2 | 0 | 3 |
-| + |  | 1 |  | 1 | 2 | 0 | 4 |
-| Financement |  | 1 |  | 1 | 2 | 0 | 4 |
-| + |  |  |  | 1 | 2 | 0 | 3 |
+<!-- tableau id=p076-t259 pages=76 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 54 |  |  |  |  | 54 |
+| + | Crédits de paiement |  |  |  | 0 | 1 | 1 | 2 |
+| Fonctionnement | Autorisations d’engagement |  |  |  | 1 | 2 | 0 | 3 |
+| + | Crédits de paiement |  | 1 |  | 1 | 2 | 0 | 4 |
+| Financement | Autorisations d’engagement |  | 1 |  | 1 | 2 | 0 | 4 |
+| + | Crédits de paiement |  |  |  | 1 | 2 | 0 | 3 |
 <!-- /tableau -->
 
 #### Programmation 2008-2013 (En Millions d’Euros) :
@@ -2037,15 +2037,15 @@ Programmation 2008-2013 (En Millions d’Euros) :
 
 Dans le cas de Paris VII, il s’agit d’un contrat de partenariat d’une durée de 30 ans, qui vise à parachever l’implantation de l’université Paris VII dans la ZAC Tolbiac. Ce contrat permettra le financement, la conception, la construction et la grande maintenance, sur la ZAC Paris Rive Gauche, de quatre nouveaux bâtiments universitaires pour un montant d’investissement de 158 millions d’euros dont les loyers seront financés par le budget du ministère de l’enseignement supérieur et de la recherche. Ce projet d’une surface globale de 44.550 m² sera terminé à la rentrée 2012.
 
-<!-- tableau id=p076-t634 pages=76 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 157 |  |  |  |  | 157 |
-| + |  |  |  |  | 2 | 3 | 5 |
-| Fonctionnement |  | 2 |  |  | 1 | 2 | 5 |
-| + |  | 2 |  |  | 1 | 2 | 5 |
-| Financement |  |  |  |  | 5 | 7 | 12 |
-| + |  |  |  |  | 5 | 7 | 12 |
+<!-- tableau id=p076-t634 pages=76 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 157 |  |  |  |  | 157 |
+| + | Crédits de paiement |  |  |  |  | 2 | 3 | 5 |
+| Fonctionnement | Autorisations d’engagement |  | 2 |  |  | 1 | 2 | 5 |
+| + | Crédits de paiement |  | 2 |  |  | 1 | 2 | 5 |
+| Financement | Autorisations d’engagement |  |  |  |  | 5 | 7 | 12 |
+| + | Crédits de paiement |  |  |  |  | 5 | 7 | 12 |
 <!-- /tableau -->
 
 <!-- p. 77 -->
@@ -2068,15 +2068,15 @@ Programmation 2008-2013 (En Millions d’Euros) :
 
 La restructuration de l’UFR de Médecine de l’Université de Versailles-Saint-Quentin prévoit la construction d’un ouvrage neuf destiné à accueillir un pôle d’enseignement et un pôle de recherche. La communauté d’agglomération de Saint-Quentin a cédé gracieusement un terrain de 4.700 m² à l’université et apporté une subvention de 6 millions d’euros. Le conseil général des Yvelines attribue de son côté une subvention de 7 millions d’euros au projet. Le contrat de partenariat conclu pour une période de 25 ans, qui pourrait être signé en 2009, permettra la livraison de l’ouvrage pour la rentrée universitaire 2012. Le montant à financer, incluant les subventions ci-dessus énumérées (13 M€) ainsi que les crédits du CPER (10 M€), est de l’ordre de 41 M€.
 
-<!-- tableau id=p077-t399 pages=77 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 41 |  |  |  |  | 41 |
-| + |  |  |  |  |  |  | 0 |
-| Fonctionnement |  |  |  |  |  |  | 0 |
-| + |  |  |  |  |  |  | 0 |
-| Financement |  |  |  |  |  |  | 0 |
-| + |  |  |  |  |  |  | 0 |
+<!-- tableau id=p077-t399 pages=77 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 41 |  |  |  |  | 41 |
+| + | Crédits de paiement |  |  |  |  |  |  | 0 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  |  |  | 0 |
+| + | Crédits de paiement |  |  |  |  |  |  | 0 |
+| Financement | Autorisations d’engagement |  |  |  |  |  |  | 0 |
+| + | Crédits de paiement |  |  |  |  |  |  | 0 |
 <!-- /tableau -->
 
 NB : le contrat étant en cours de négociation, les flux de loyers ne sont pas encore arrêtés. Le montant figurant dans ce tableau est estimatif et pourrait varier pendant la phase de mise au point du contrat de partenariat.
@@ -2085,15 +2085,15 @@ NB : le contrat étant en cours de négociation, les flux de loyers ne sont pas 
 
 Le parc zoologique de Paris, communément appelé Zoo de Vincennes, est une composante du Muséum national d’histoire naturelle. Installé en 1931, le Zoo s’étend sur 15 hectares et nécessite une véritable réhabilitation. Le projet comprend la conception et la réalisation d’un ensemble de 5 biozones, une 6ème étant prévue ultérieurement. La signature du contrat est prévue pour début 2010. L’échéancier comporte 19 mois pour l’obtention de toutes les autorisations administratives nécessaires, 27 mois de travaux suivis d’une phase d’exploitation de 25 ans. Le projet, évalué à 150 millions d’euros, est principalement financé par les ressources issues de l’exploitation du parc, l’État intervenant pour un montant forfaitaire de 30 M€.
 
-<!-- tableau id=p077-t678 pages=77 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  |  | 30 |  |  |  | 30 |
-| + |  |  |  |  |  |  | 0 |
-| Fonctionnement |  |  |  |  |  |  | 0 |
-| + |  |  |  |  |  |  | 0 |
-| Financement |  |  |  |  |  |  | 0 |
-| + |  |  |  |  |  |  | 0 |
+<!-- tableau id=p077-t678 pages=77 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  |  | 30 |  |  |  | 30 |
+| + | Crédits de paiement |  |  |  |  |  |  | 0 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  |  |  | 0 |
+| + | Crédits de paiement |  |  |  |  |  |  | 0 |
+| Financement | Autorisations d’engagement |  |  |  |  |  |  | 0 |
+| + | Crédits de paiement |  |  |  |  |  |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 78 -->

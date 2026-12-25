@@ -5234,43 +5234,42 @@ En 2024, la cible de 0 jour entre la date prévue et la date réelle de mise à 
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p152-t707 pages=152-153 -->
+<!-- tableau id=p152-t707 pages=152-153 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI 2024 › Consommation 2024 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › yc FdCetAdP › . . prévus en LFI |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services |  | 14 816 060 |  |  | 14 816 060 |  | 14 816 060 |
-| + |  | 22 585 100 | 1 108 947 | 1 109 600 | 24 803 648 |  |  |
-| 11 – Systèmes d'information |  | 62 826 235 |  | 1 362 000 | 64 188 235 |  | 64 188 235 |
-| + |  | 71 225 736 | 526 911 | 1 780 000 | 73 532 647 |  |  |
-| 12 – Affaires immobilières |  | 65 545 789 | 35 694 737 |  | 101 240 526 | 101 240 526 |  |
-| + |  | 58 726 670 | 25 645 763 |  | 84 372 433 |  |  |
-| 14 – Communication |  | 12 585 444 |  |  | 12 585 444 | 12 585 444 |  |
-| + |  | 12 544 311 |  |  | 12 544 311 |  |  |
-| 15 – Affaires européennes et internationales |  | 289 956 |  | 3 600 000 | 3 889 956 | 3 889 956 |  |
-| + |  | 200 568 |  | 5 082 032 | 5 282 600 |  |  |
-| 16 – Statistiques, études et recherche |  | 10 141 480 |  | 1 100 000 | 11 241 480 | 11 241 480 |  |
-| + |  | 12 642 551 |  | 767 360 | 13 409 911 |  |  |
-| 17 – Financement des agences régionales de santé |  | 621 781 144 | 8 439 172 |  | 630 220 316 | 630 220 316 |  |
-| + |  | 609 140 936 |  |  | 609 140 936 |  |  |
-| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | 288 940 854 |  |  |  | 288 940 854 | 288 940 854 |  |
-| + | 273 900 062 |  |  |  | 273 900 062 |  |  |
-| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | 15 075 870 |  |  |  | 15 075 870 | 15 075 870 |  |
-| + | 15 285 829 |  |  |  | 15 285 829 |  |  |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | 52 578 231 |  |  |  | 52 578 231 | 52 578 231 |  |
-| + | 54 352 490 |  |  |  | 54 352 490 |  |  |
-| l'hébergement |  |  |  |  |  |  |  |
-| 22 – Personnels transversaux et de soutien | 94 028 242 |  |  |  | 94 028 242 | 94 028 242 |  |
-| + | 90 326 559 |  |  |  | 90 326 559 |  |  |
-| 23 – Politique des ressources humaines |  | 26 883 720 |  |  | 26 883 720 | 27 003 720 |  |
-| + |  | 21 377 234 |  | 205 788 | 21 583 022 |  |  |
-| 26 – Formations à des métiers de la santé et du soin |  |  |  | 38 963 000 | 38 963 000 | 38 963 000 |  |
-| + |  |  |  | 12 633 000 | 12 633 000 |  |  |
-| Total des CP prévus en LFI 450 623 197 814 869 828 44 133 909 45 025 000 |  |  |  |  | 1 354 651 934 | 1 354 771 934 |  |
-| Ouvertures / annulations par FdC et AdP +3 802 034 +11 348 018 (hors titre 2) |  |  |  |  | \+15 150 053 |  |  |
-| Ouvertures / annulations -14 157 187 -26 328 487 (hors titre 2) hors FdC et AdP |  |  |  |  | -40 485 674 |  |  |
-| Total des CP ouverts 440 268 044 889 048 268 (hors titre 2) |  |  |  |  | 1 329 316 313 |  |  |
-| Total des CP consommés 433 864 941 808 443 106 27 281 622 21 577 779 |  |  |  |  | 1 291 167 448 |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › yc FdCetAdP › . . prévus en LFI |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | Prévision LFI 2024 |  | 14 816 060 |  |  | 14 816 060 |  | 14 816 060 |
+| + | Consommation 2024 |  | 22 585 100 | 1 108 947 | 1 109 600 | 24 803 648 |  |  |
+| 11 – Systèmes d'information | Prévision LFI 2024 |  | 62 826 235 |  | 1 362 000 | 64 188 235 |  | 64 188 235 |
+| + | Consommation 2024 |  | 71 225 736 | 526 911 | 1 780 000 | 73 532 647 |  |  |
+| 12 – Affaires immobilières | Prévision LFI 2024 |  | 65 545 789 | 35 694 737 |  | 101 240 526 | 101 240 526 |  |
+| + | Consommation 2024 |  | 58 726 670 | 25 645 763 |  | 84 372 433 |  |  |
+| 14 – Communication | Prévision LFI 2024 |  | 12 585 444 |  |  | 12 585 444 | 12 585 444 |  |
+| + | Consommation 2024 |  | 12 544 311 |  |  | 12 544 311 |  |  |
+| 15 – Affaires européennes et internationales | Prévision LFI 2024 |  | 289 956 |  | 3 600 000 | 3 889 956 | 3 889 956 |  |
+| + | Consommation 2024 |  | 200 568 |  | 5 082 032 | 5 282 600 |  |  |
+| 16 – Statistiques, études et recherche | Prévision LFI 2024 |  | 10 141 480 |  | 1 100 000 | 11 241 480 | 11 241 480 |  |
+| + | Consommation 2024 |  | 12 642 551 |  | 767 360 | 13 409 911 |  |  |
+| 17 – Financement des agences régionales de santé | Prévision LFI 2024 |  | 621 781 144 | 8 439 172 |  | 630 220 316 | 630 220 316 |  |
+| + | Consommation 2024 |  | 609 140 936 |  |  | 609 140 936 |  |  |
+| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | Prévision LFI 2024 | 288 940 854 |  |  |  | 288 940 854 | 288 940 854 |  |
+| + | Consommation 2024 | 273 900 062 |  |  |  | 273 900 062 |  |  |
+| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI 2024 | 15 075 870 |  |  |  | 15 075 870 | 15 075 870 |  |
+| + | Consommation 2024 | 15 285 829 |  |  |  | 15 285 829 |  |  |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI 2024 | 52 578 231 |  |  |  | 52 578 231 | 52 578 231 |  |
+| + | Consommation 2024 | 54 352 490 |  |  |  | 54 352 490 |  |  |
+| 22 – Personnels transversaux et de soutien | Prévision LFI 2024 | 94 028 242 |  |  |  | 94 028 242 | 94 028 242 |  |
+| + | Consommation 2024 | 90 326 559 |  |  |  | 90 326 559 |  |  |
+| 23 – Politique des ressources humaines | Prévision LFI 2024 |  | 26 883 720 |  |  | 26 883 720 | 27 003 720 |  |
+| + | Consommation 2024 |  | 21 377 234 |  | 205 788 | 21 583 022 |  |  |
+| 26 – Formations à des métiers de la santé et du soin | Prévision LFI 2024 |  |  |  | 38 963 000 | 38 963 000 | 38 963 000 |  |
+| + | Consommation 2024 |  |  |  | 12 633 000 | 12 633 000 |  |  |
+| Total des CP prévus en LFI 450 623 197 814 869 828 44 133 909 45 025 000 |  |  |  |  |  | 1 354 651 934 | 1 354 771 934 |  |
+| Ouvertures / annulations par FdC et AdP +3 802 034 +11 348 018 (hors titre 2) |  |  |  |  |  | \+15 150 053 |  |  |
+| Ouvertures / annulations -14 157 187 -26 328 487 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -40 485 674 |  |  |
+| Total des CP ouverts 440 268 044 889 048 268 (hors titre 2) |  |  |  |  |  | 1 329 316 313 |  |  |
+| Total des CP consommés 433 864 941 808 443 106 27 281 622 21 577 779 |  |  |  |  |  | 1 291 167 448 |  |  |
 <!-- /tableau -->
 
 <!-- p. 153 -->
@@ -7677,30 +7676,29 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p211-t424 pages=211 unite="(en milliers d'euros)" -->
+<!-- tableau id=p211-t424 pages=211 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autres dépenses liées au personnel | 17 606 | 10 594 | 10 806 | 0 | 0 | 0 | 0 | 28 200 | 28 412 |
-| + | 19 104 | 11 092 | 11 078 | 0 | 0 | 0 | 0 | 30 196 | 30 182 |
-| Dépenses de personnel hors plafond | 9 547 | 8 928 | 8 836 | 0 | 0 | 10 | 10 | 18 485 | 18 393 |
-| + | 9 211 | 10 169 | 10 188 | 0 | 0 | 0 | 0 | 19 380 | 19 398 |
-| Frais de strucutre | 0 | 16 368 | 17 163 | 0 | 0 | 2 164 | 2 214 | 18 532 | 19 377 |
-| + | 0 | 17 505 | 18 161 | 0 | 0 | 3 815 | 4 059 | 21 321 | 22 220 |
-| Immobilier | 0 | 32 015 | 53 587 | 0 | 0 | 4 150 | 4 466 | 36 165 | 58 053 |
-| + | 0 | 26 414 | 53 534 | 0 | 0 | 3 704 | 3 578 | 30 117 | 57 113 |
-| Masse salariale sous plafond | 688 413 | 0 | 0 | 0 | 0 | 0 | 0 | 688 413 | 688 413 |
-| + | 682 677 | 0 | 0 | 0 | 0 | 0 | 0 | 682 677 | 682 677 |
-| Médico-social hors FIR | 2 415 | 63 | 63 | 23 | 23 | 0 | 0 | 2 501 | 2 501 |
-| + | 4 214 | 102 | 100 | 5 | 7 | 0 | 0 | 4 321 | 4 321 |
-| Réseaux, télécommunications et | 0 | 10 839 | 10 811 | 0 | 0 | 4 103 | 4 474 | 14 942 | 15 285 |
-| + | 0 | 11 049 | 11 295 | 0 | 0 | 4 872 | 5 202 | 15 922 | 16 498 |
-| informatique |  |  |  |  |  |  |  |  |  |
-| Santé publique hors | 641 | 245 | 245 | 660 | 668 | 0 | 0 | 1 546 | 1 554 |
-| FIR | 531 | 402 | 436 | 1 853 | 1 773 | 0 | 0 | 2 786 | 2 739 |
-| Total | 718 622 | 79 052 | 101 511 | 683 | 691 | 10 427 | 11 164 | 808 784 | 831 988 |
-| + | 715 738 | 76 733 | 104 792 | 1 858 | 1 780 | 12 391 | 12 840 | 806 719 | 835 149 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autres dépenses liées au personnel | Budget initial | 17 606 | 10 594 | 10 806 | 0 | 0 | 0 | 0 | 28 200 | 28 412 |
+| + | Compte financier * | 19 104 | 11 092 | 11 078 | 0 | 0 | 0 | 0 | 30 196 | 30 182 |
+| Dépenses de personnel hors plafond | Budget initial | 9 547 | 8 928 | 8 836 | 0 | 0 | 10 | 10 | 18 485 | 18 393 |
+| + | Compte financier * | 9 211 | 10 169 | 10 188 | 0 | 0 | 0 | 0 | 19 380 | 19 398 |
+| Frais de strucutre | Budget initial | 0 | 16 368 | 17 163 | 0 | 0 | 2 164 | 2 214 | 18 532 | 19 377 |
+| + | Compte financier * | 0 | 17 505 | 18 161 | 0 | 0 | 3 815 | 4 059 | 21 321 | 22 220 |
+| Immobilier | Budget initial | 0 | 32 015 | 53 587 | 0 | 0 | 4 150 | 4 466 | 36 165 | 58 053 |
+| + | Compte financier * | 0 | 26 414 | 53 534 | 0 | 0 | 3 704 | 3 578 | 30 117 | 57 113 |
+| Masse salariale sous plafond | Budget initial | 688 413 | 0 | 0 | 0 | 0 | 0 | 0 | 688 413 | 688 413 |
+| + | Compte financier * | 682 677 | 0 | 0 | 0 | 0 | 0 | 0 | 682 677 | 682 677 |
+| Médico-social hors FIR | Budget initial | 2 415 | 63 | 63 | 23 | 23 | 0 | 0 | 2 501 | 2 501 |
+| + | Compte financier * | 4 214 | 102 | 100 | 5 | 7 | 0 | 0 | 4 321 | 4 321 |
+| Réseaux, télécommunications et informatique | Budget initial | 0 | 10 839 | 10 811 | 0 | 0 | 4 103 | 4 474 | 14 942 | 15 285 |
+| + | Compte financier * | 0 | 11 049 | 11 295 | 0 | 0 | 4 872 | 5 202 | 15 922 | 16 498 |
+| Santé publique hors |  | 641 | 245 | 245 | 660 | 668 | 0 | 0 | 1 546 | 1 554 |
+| FIR |  | 531 | 402 | 436 | 1 853 | 1 773 | 0 | 0 | 2 786 | 2 739 |
+| Total | Budget initial | 718 622 | 79 052 | 101 511 | 683 | 691 | 10 427 | 11 164 | 808 784 | 831 988 |
+| + | Compte financier * | 715 738 | 76 733 | 104 792 | 1 858 | 1 780 | 12 391 | 12 840 | 806 719 | 835 149 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

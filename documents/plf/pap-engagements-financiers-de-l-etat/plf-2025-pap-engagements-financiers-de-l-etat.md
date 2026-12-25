@@ -346,29 +346,29 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P1
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p014-t180 pages=14 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | 51 375 000 000 | 51 375 000 000 |  | 51 375 000 000 | 54 207 000 000 |
-| + | 51 375 000 000 | 51 375 000 000 |  | 51 375 000 000 | 54 207 000 000 |
-| › Autres dépenses (Hors titre 2) | 51 375 000 000 | 51 375 000 000 |  | 51 375 000 000 | 54 207 000 000 |
-| + | 51 375 000 000 | 51 375 000 000 |  | 51 375 000 000 | 54 207 000 000 |
-| 114 – Appels en garantie de l'État (crédits évaluatifs) | 1 902 436 463 | 1 902 436 463 |  | 1 902 436 463 | 985 272 597 |
-| + | 1 902 436 463 | 1 902 436 463 |  | 1 902 436 463 | 985 272 597 |
-| › Autres dépenses (Hors titre 2) | 1 902 436 463 | 1 902 436 463 |  | 1 902 436 463 | 985 272 597 |
-| + | 1 902 436 463 | 1 902 436 463 |  | 1 902 436 463 | 985 272 597 |
-| 145 – Épargne | 71 066 322 | 71 066 322 |  | 71 066 322 | 119 375 049 |
-| + | 71 066 322 | 71 066 322 |  | 71 066 322 | 119 375 049 |
-| › Autres dépenses (Hors titre 2) | 71 066 322 | 71 066 322 |  | 71 066 322 | 119 375 049 |
-| + | 71 066 322 | 71 066 322 |  | 71 066 322 | 119 375 049 |
-| 355 – Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) |  | 807 000 000 |  | 807 000 000 | 692 000 000 |
-| + |  | 807 000 000 |  | 807 000 000 | 692 000 000 |
-| › Autres dépenses (Hors titre 2) |  | 807 000 000 |  | 807 000 000 | 692 000 000 |
-| + |  | 807 000 000 |  | 807 000 000 | 692 000 000 |
-| 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 187 669 310 | 187 669 310 |  | 187 669 310 | 181 036 599 |
-| › Autres dépenses (Hors titre 2) | 187 669 310 | 187 669 310 |  | 187 669 310 | 181 036 599 |
-| 369 – Amortissement de la dette de l'État liée à la covid-19 | 6 474 951 599 | 6 474 951 599 |  | 6 474 951 599 | 5 153 480 084 |
-| › Autres dépenses (Hors titre 2) | 6 474 951 599 | 6 474 951 599 |  | 6 474 951 599 | 5 153 480 084 |
+<!-- tableau id=p014-t180 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | AE | 51 375 000 000 | 51 375 000 000 |  | 51 375 000 000 | 54 207 000 000 |
+| + | CP | 51 375 000 000 | 51 375 000 000 |  | 51 375 000 000 | 54 207 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 51 375 000 000 | 51 375 000 000 |  | 51 375 000 000 | 54 207 000 000 |
+| + | CP | 51 375 000 000 | 51 375 000 000 |  | 51 375 000 000 | 54 207 000 000 |
+| 114 – Appels en garantie de l'État (crédits évaluatifs) | AE | 1 902 436 463 | 1 902 436 463 |  | 1 902 436 463 | 985 272 597 |
+| + | CP | 1 902 436 463 | 1 902 436 463 |  | 1 902 436 463 | 985 272 597 |
+| › Autres dépenses (Hors titre 2) | AE | 1 902 436 463 | 1 902 436 463 |  | 1 902 436 463 | 985 272 597 |
+| + | CP | 1 902 436 463 | 1 902 436 463 |  | 1 902 436 463 | 985 272 597 |
+| 145 – Épargne | AE | 71 066 322 | 71 066 322 |  | 71 066 322 | 119 375 049 |
+| + | CP | 71 066 322 | 71 066 322 |  | 71 066 322 | 119 375 049 |
+| › Autres dépenses (Hors titre 2) | AE | 71 066 322 | 71 066 322 |  | 71 066 322 | 119 375 049 |
+| + | CP | 71 066 322 | 71 066 322 |  | 71 066 322 | 119 375 049 |
+| 355 – Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) | AE |  | 807 000 000 |  | 807 000 000 | 692 000 000 |
+| + | CP |  | 807 000 000 |  | 807 000 000 | 692 000 000 |
+| › Autres dépenses (Hors titre 2) | AE |  | 807 000 000 |  | 807 000 000 | 692 000 000 |
+| + | CP |  | 807 000 000 |  | 807 000 000 | 692 000 000 |
+| 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque |  | 187 669 310 | 187 669 310 |  | 187 669 310 | 181 036 599 |
+| › Autres dépenses (Hors titre 2) |  | 187 669 310 | 187 669 310 |  | 187 669 310 | 181 036 599 |
+| 369 – Amortissement de la dette de l'État liée à la covid-19 |  | 6 474 951 599 | 6 474 951 599 |  | 6 474 951 599 | 5 153 480 084 |
+| › Autres dépenses (Hors titre 2) |  | 6 474 951 599 | 6 474 951 599 |  | 6 474 951 599 | 5 153 480 084 |
 <!-- /tableau -->
 
 <!-- p. 15 -->

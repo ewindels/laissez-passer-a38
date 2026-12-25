@@ -1972,38 +1972,35 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p063-t727 pages=63-64 unite="(en milliers d'euros)" -->
+<!-- tableau id=p063-t727 pages=63-64 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01- Observation et évaluation en santé publique | 1 864 | 5 067 | 2 087 | 990 | 6 810 | 470 | 465 | 8 391 | 11 226 |
-| + | 2 003 | 4 499 | 2 530 | 185 | 6 833 | 126 | 138 | 6 813 | 11 504 |
-| 02-Prévention/Dépistage | 1 199 | 1 508 | 1 515 | 9 750 | 4 012 | 0 | 0 | 12 457 | 6 726 |
-| + | 1 220 | 915 | 986 | 7 291 | 4 090 | 0 | 0 | 9 425 | 6 296 |
-| 03- Organisation et qualité des soins 04- | 1 910 | 843 | 793 | 1 362 | 1 257 | 0 | 0 | 4 116 | 3 960 |
-| + | 1 785 | 487 | 530 | 354 | 907 | 0 | 0 | 2 625 | 3 222 |
-| Innovations thérapeutiques |  |  |  |  |  |  |  |  |  |
-| 04- Innovations thérapeutiques | 942 | 13 | 13 | 2 650 | 4 935 | 0 | 0 | 3 605 | 5 890 |
-| + | 970 | 8 | 21 | 3 235 | 4 055 | 0 | 0 | 4 213 | 5 046 |
-| 05- Recherche translationnelle et | 730 | 163 | 163 | 7 433 | 11 106 | 0 | 0 | 8 326 | 11 999 |
-| + | 792 | 115 | 136 | 9 949 | 12 617 | 0 | 0 | 10 856 | 13 546 |
-| clinique |  |  |  |  |  |  |  |  |  |
-| 06- Recherche en sciences humaines et | 616 | 2 948 | 1 586 | 5 605 | 8 487 | 0 | 0 | 9 169 | 10 689 |
-| + | 624 | 1 648 | 411 | 5 884 | 8 194 | 0 | 0 | 8 155 | 9 228 |
-| sociale, épidémiologie et santé publique |  |  |  |  |  |  |  |  |  |
-| 07- Recherche intégrée | 855 | 465 | 477 | 31 800 | 27 543 | 0 | 0 | 33 119 | 28 874 |
-| + | 803 | 398 | 406 | 24 989 | 23 749 | 121 | 77 | 26 311 | 25 035 |
-| 08- Recherche fondementale | 0 | 28 | 28 | 30 000 | 19 281 | 0 | 0 | 30 028 | 19 309 |
-| + | 0 | 23 | 23 | 29 998 | 24 889 | 0 | 0 | 30 020 | 24 912 |
-| 09- Information des publics | 1 669 | 13 590 | 13 850 | 100 | 100 | 100 | 50 | 15 458 | 15 669 |
-| + | 1 676 | 10 630 | 10 081 | 100 | 100 | 0 | 3 | 12 406 | 11 859 |
-| 10- Autres fonctions d'appui aux métiers | 1 577 | 1 626 | 1 709 | 60 | 54 | 58 | 58 | 3 321 | 3 397 |
-| + | 1 601 | 1 918 | 1 776 | 60 | 54 | 0 | 0 | 3 579 | 3 431 |
-| 11- Fonctions de pilotage et de soutien | 4 139 | 4 969 | 7 307 | 70 | 70 | 557 | 595 | 9 735 | 12 111 |
-| + | 4 205 | 4 676 | 6 807 | 40 | 45 | 280 | 306 | 9 201 | 11 363 |
-| Total | 15 500 | 31 220 | 29 527 | 89 820 | 83 655 | 1 185 | 1 168 | 137 725 | 129 850 |
-| + | 15 678 | 25 317 | 23 706 | 82 083 | 85 533 | 526 | 525 | 123 604 | 125 443 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01- Observation et évaluation en santé publique | Budget initial | 1 864 | 5 067 | 2 087 | 990 | 6 810 | 470 | 465 | 8 391 | 11 226 |
+| + | Compte financier * | 2 003 | 4 499 | 2 530 | 185 | 6 833 | 126 | 138 | 6 813 | 11 504 |
+| 02-Prévention/Dépistage | Budget initial | 1 199 | 1 508 | 1 515 | 9 750 | 4 012 | 0 | 0 | 12 457 | 6 726 |
+| + | Compte financier * | 1 220 | 915 | 986 | 7 291 | 4 090 | 0 | 0 | 9 425 | 6 296 |
+| 03- Organisation et qualité des soins 04-Innovations thérapeutiques | Budget initial | 1 910 | 843 | 793 | 1 362 | 1 257 | 0 | 0 | 4 116 | 3 960 |
+| + | Compte financier * | 1 785 | 487 | 530 | 354 | 907 | 0 | 0 | 2 625 | 3 222 |
+| 04- Innovations thérapeutiques | Budget initial | 942 | 13 | 13 | 2 650 | 4 935 | 0 | 0 | 3 605 | 5 890 |
+| + | Compte financier * | 970 | 8 | 21 | 3 235 | 4 055 | 0 | 0 | 4 213 | 5 046 |
+| 05- Recherche translationnelle et clinique | Budget initial | 730 | 163 | 163 | 7 433 | 11 106 | 0 | 0 | 8 326 | 11 999 |
+| + | Compte financier * | 792 | 115 | 136 | 9 949 | 12 617 | 0 | 0 | 10 856 | 13 546 |
+| 06- Recherche en sciences humaines et sociale, épidémiologie et santé publique | Budget initial | 616 | 2 948 | 1 586 | 5 605 | 8 487 | 0 | 0 | 9 169 | 10 689 |
+| + | Compte financier * | 624 | 1 648 | 411 | 5 884 | 8 194 | 0 | 0 | 8 155 | 9 228 |
+| 07- Recherche intégrée | Budget initial | 855 | 465 | 477 | 31 800 | 27 543 | 0 | 0 | 33 119 | 28 874 |
+| + | Compte financier * | 803 | 398 | 406 | 24 989 | 23 749 | 121 | 77 | 26 311 | 25 035 |
+| 08- Recherche fondementale | Budget initial | 0 | 28 | 28 | 30 000 | 19 281 | 0 | 0 | 30 028 | 19 309 |
+| + | Compte financier * | 0 | 23 | 23 | 29 998 | 24 889 | 0 | 0 | 30 020 | 24 912 |
+| 09- Information des publics | Budget initial | 1 669 | 13 590 | 13 850 | 100 | 100 | 100 | 50 | 15 458 | 15 669 |
+| + | Compte financier * | 1 676 | 10 630 | 10 081 | 100 | 100 | 0 | 3 | 12 406 | 11 859 |
+| 10- Autres fonctions d'appui aux métiers | Budget initial | 1 577 | 1 626 | 1 709 | 60 | 54 | 58 | 58 | 3 321 | 3 397 |
+| + | Compte financier * | 1 601 | 1 918 | 1 776 | 60 | 54 | 0 | 0 | 3 579 | 3 431 |
+| 11- Fonctions de pilotage et de soutien | Budget initial | 4 139 | 4 969 | 7 307 | 70 | 70 | 557 | 595 | 9 735 | 12 111 |
+| + | Compte financier * | 4 205 | 4 676 | 6 807 | 40 | 45 | 280 | 306 | 9 201 | 11 363 |
+| Total | Budget initial | 15 500 | 31 220 | 29 527 | 89 820 | 83 655 | 1 185 | 1 168 | 137 725 | 129 850 |
+| + | Compte financier * | 15 678 | 25 317 | 23 706 | 82 083 | 85 533 | 526 | 525 | 123 604 | 125 443 |
 
 * Voté
 <!-- /tableau -->

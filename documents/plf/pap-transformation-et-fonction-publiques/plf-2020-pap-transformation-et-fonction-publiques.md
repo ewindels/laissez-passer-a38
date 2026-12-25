@@ -191,28 +191,27 @@ Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p010-t346 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t346 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| AE CP |  |  |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 3 | 80 |
-| + | 2 | 168 |
-| Rénovation des cités administratives et autres sites domaniaux multi-occupants ( Accélérer la transition écologique ) | 3 | 80 |
-| + | 2 | 168 |
-| Initiative 20 : Créer un fonds pour la transformation publique | 8 | 200 |
-| + | 12 | 206 |
-| Fonds pour la transformation de l'action publique ( Construire l’État de l’âge numérique ) | 8 | 200 |
-| + | 12 | 206 |
-| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | 3 | 59 |
-| + | 2 | 61 |
-| Fonds d'accompagnement interministériel RH ( Construire l’État de l’âge numérique ) | 0 | 50 |
-| + | 0 | 50 |
-| Fonds pour l'accélération du financement des startups d'État ( Construire l’État de l’âge numérique ) | 3 | 9 |
-| + | 2 | 11 |
-| Total | 14 | 339 |
-| + | 16 | 435 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 3 | 80 |
+| + | CP | 2 | 168 |
+| Rénovation des cités administratives et autres sites domaniaux multi-occupants ( Accélérer la transition écologique ) | AE | 3 | 80 |
+| + | CP | 2 | 168 |
+| Initiative 20 : Créer un fonds pour la transformation publique | AE | 8 | 200 |
+| + | CP | 12 | 206 |
+| Fonds pour la transformation de l'action publique ( Construire l’État de l’âge numérique ) | AE | 8 | 200 |
+| + | CP | 12 | 206 |
+| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | AE | 3 | 59 |
+| + | CP | 2 | 61 |
+| Fonds d'accompagnement interministériel RH ( Construire l’État de l’âge numérique ) | AE | 0 | 50 |
+| + | CP | 0 | 50 |
+| Fonds pour l'accélération du financement des startups d'État ( Construire l’État de l’âge numérique ) | AE | 3 | 9 |
+| + | CP | 2 | 11 |
+| Total | AE | 14 | 339 |
+| + | CP | 16 | 435 |
 <!-- /tableau -->
 
 L'ensemble des crédits de la mission "Action et transformation publiques" est labellisé au titre du Grand plan d'investissement.

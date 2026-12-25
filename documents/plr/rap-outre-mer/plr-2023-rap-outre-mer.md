@@ -147,17 +147,17 @@ Le ministère chargé des outre-mer a ainsi engagé 3,14 Mds€ d’AE et 2,98 M
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p009-t150 pages=9 unite="(en millions d'euros)" -->
+<!-- tableau id=p009-t150 pages=9 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Verdissement | 0 | 0 |
-| + | 0 | 14 |
-| 123 Conditions de vie outre-mer | 0 | 0 |
-| + | 0 | 14 |
-| Total | 0 | 0 |
-| + | 0 | 14 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Verdissement | AE | 0 | 0 |
+| + | CP | 0 | 14 |
+| 123 Conditions de vie outre-mer | AE | 0 | 0 |
+| + | CP | 0 | 14 |
+| Total | AE | 0 | 0 |
+| + | CP | 0 | 14 |
 <!-- /tableau -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
@@ -2327,19 +2327,19 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p071-t397 pages=71 unite="(en milliers d'euros)" -->
+<!-- tableau id=p071-t397 pages=71 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Charges de personnel | 0 | 0 | 0 | 14 080 | 12 035 | 0 | 0 | 14 080 | 12 035 |
-| + | 9 363 | 0 | 0 | 0 | 0 | 0 | 0 | 9 363 | 9 363 |
-| Formation professionnelle | 9 544 | 3 737 | 3 806 | 45 765 | 46 917 | 88 | 1 405 | 59 134 | 61 672 |
-| + | 0 | 0 | 0 | 53 793 | 53 526 | 0 | 0 | 53 793 | 53 526 |
-| Frais généraux | 295 | 116 | 118 | 783 | 783 | 3 | 43 | 1 196 | 1 239 |
-| + | 0 | 3 851 | 3 432 | 0 | 0 | 801 | 1 043 | 4 652 | 4 475 |
-| Total | 9 839 | 3 852 | 3 924 | 60 628 | 59 735 | 91 | 1 449 | 74 410 | 74 946 |
-| + | 9 363 | 3 851 | 3 432 | 53 793 | 53 526 | 801 | 1 043 | 67 808 | 67 364 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Charges de personnel | Budget initial | 0 | 0 | 0 | 14 080 | 12 035 | 0 | 0 | 14 080 | 12 035 |
+| + | Compte financier * | 9 363 | 0 | 0 | 0 | 0 | 0 | 0 | 9 363 | 9 363 |
+| Formation professionnelle | Budget initial | 9 544 | 3 737 | 3 806 | 45 765 | 46 917 | 88 | 1 405 | 59 134 | 61 672 |
+| + | Compte financier * | 0 | 0 | 0 | 53 793 | 53 526 | 0 | 0 | 53 793 | 53 526 |
+| Frais généraux | Budget initial | 295 | 116 | 118 | 783 | 783 | 3 | 43 | 1 196 | 1 239 |
+| + | Compte financier * | 0 | 3 851 | 3 432 | 0 | 0 | 801 | 1 043 | 4 652 | 4 475 |
+| Total | Budget initial | 9 839 | 3 852 | 3 924 | 60 628 | 59 735 | 91 | 1 449 | 74 410 | 74 946 |
+| + | Compte financier * | 9 363 | 3 851 | 3 432 | 53 793 | 53 526 | 801 | 1 043 | 67 808 | 67 364 |
 
 * Voté
 <!-- /tableau -->

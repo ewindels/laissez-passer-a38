@@ -170,25 +170,25 @@ Plafonds de la mission * (en millions d’euros)
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p010-t152 pages=10 unite="(en millions d’euros)" -->
+<!-- tableau id=p010-t152 pages=10 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Exécution au 30 juin 2018 | 2019 |
-| --- | --- | --- |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 1 | 900 |
-| + | 0 | 100 |
-| › Rénovation des cités administratives et autres sites domaniaux multi-occupants | 1 | 900 |
-| › (Accélérer la transition écologique) | 0 | 100 |
-| Initiative 20 : Créer un fonds pour la transformation publique | 0 | 250 |
-| + | 0 | 160 |
-| › Fonds pour la transformation de l'action publique (Construire l’État de l’âge numérique) | 0 | 250 |
-| + | 0 | 160 |
-| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | 0 | 50 |
-| + | 0 | 50 |
-| › Fonds d'accompagnement interministériel RH (Construire l’État de l’âge numérique) | 0 | 50 |
-| + | 0 | 50 |
-| Total | 1 | 1 200 |
-| + | 0 | 310 |
+| Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 1 | 900 |
+| + | CP | 0 | 100 |
+| › Rénovation des cités administratives et autres sites domaniaux multi-occupants |  | 1 | 900 |
+| › (Accélérer la transition écologique) |  | 0 | 100 |
+| Initiative 20 : Créer un fonds pour la transformation publique | AE | 0 | 250 |
+| + | CP | 0 | 160 |
+| › Fonds pour la transformation de l'action publique (Construire l’État de l’âge numérique) | AE | 0 | 250 |
+| + | CP | 0 | 160 |
+| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | AE | 0 | 50 |
+| + | CP | 0 | 50 |
+| › Fonds d'accompagnement interministériel RH (Construire l’État de l’âge numérique) | AE | 0 | 50 |
+| + | CP | 0 | 50 |
+| Total | AE | 1 | 1 200 |
+| + | CP | 0 | 310 |
 <!-- /tableau -->
 
 L’ensemble des crédits de la mission « Action et transformation publiques » est labellisé au titre du Grand plan d’investissement.

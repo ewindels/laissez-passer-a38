@@ -544,43 +544,43 @@ La lutte contre la criminalité organisée doit conduire la PJJ à réexaminer s
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p019-t225 pages=19 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 166 – Justice judiciaire | 4 584 616 923 | 4 659 756 765 |  | 4 659 756 765 | 4 699 736 966 |
-| + | 4 567 111 867 | 4 642 251 709 |  | 4 642 251 709 | 4 764 293 600 |
-| › Dépenses de personnel (Titre 2) | 3 033 479 792 | 3 055 505 768 |  | 3 055 505 768 | 3 225 994 681 |
-| + | 3 033 479 792 | 3 055 505 768 |  | 3 055 505 768 | 3 225 994 681 |
-| › Autres dépenses (Hors titre 2) | 1 551 137 131 | 1 604 250 997 |  | 1 604 250 997 | 1 473 742 285 |
-| + | 1 533 632 075 | 1 586 745 941 |  | 1 586 745 941 | 1 538 298 919 |
-| 107 – Administration pénitentiaire | 4 739 613 495 | 4 874 586 302 |  | 4 874 586 302 | 5 202 016 490 |
-| + | 5 242 413 691 | 5 327 386 498 |  | 5 327 386 498 | 5 548 908 621 |
-| › Dépenses de personnel (Titre 2) | 3 347 629 537 | 3 342 663 294 |  | 3 342 663 294 | 3 577 268 990 |
-| + | 3 347 629 537 | 3 342 663 294 |  | 3 342 663 294 | 3 577 268 990 |
-| › Autres dépenses (Hors titre 2) | 1 391 983 958 | 1 531 923 008 |  | 1 531 923 008 | 1 624 747 500 |
-| + | 1 894 784 154 | 1 984 723 204 |  | 1 984 723 204 | 1 971 639 631 |
-| 182 – Protection judiciaire de la jeunesse | 1 160 648 380 | 1 170 429 335 |  | 1 170 429 335 | 1 167 369 035 |
-| + | 1 140 954 285 | 1 150 735 240 |  | 1 150 735 240 | 1 159 590 897 |
-| › Dépenses de personnel (Titre 2) | 686 414 310 | 686 195 265 |  | 686 195 265 | 709 749 261 |
-| + | 686 414 310 | 686 195 265 |  | 686 195 265 | 709 749 261 |
-| › Autres dépenses (Hors titre 2) | 474 234 070 | 484 234 070 |  | 484 234 070 | 457 619 774 |
-| + | 454 539 975 | 464 539 975 |  | 464 539 975 | 449 841 636 |
-| 101 – Accès au droit et à la justice | 798 130 559 | 802 430 559 |  | 802 430 559 | 808 493 251 |
-| + | 798 130 559 | 802 430 559 |  | 802 430 559 | 808 493 251 |
-| › Autres dépenses (Hors titre 2) | 798 130 559 | 802 430 559 |  | 802 430 559 | 808 493 251 |
-| + | 798 130 559 | 802 430 559 |  | 802 430 559 | 808 493 251 |
-| 310 – Conduite et pilotage de la politique de la justice | 640 492 354 | 689 696 126 |  | 689 696 126 | 794 682 623 |
-| + | 704 566 938 | 753 770 710 |  | 753 770 710 | 767 090 572 |
-| › Dépenses de personnel (Titre 2) | 247 631 536 | 247 504 314 |  | 247 504 314 | 260 250 459 |
-| + | 247 631 536 | 247 504 314 |  | 247 504 314 | 260 250 459 |
-| › Autres dépenses (Hors titre 2) | 392 860 818 | 442 191 812 |  | 442 191 812 | 534 432 164 |
-| + | 456 935 402 | 506 266 396 |  | 506 266 396 | 506 840 113 |
-| 335 – Conseil supérieur de la magistrature | 4 832 456 | 5 194 687 |  | 5 194 687 | 5 498 542 |
-| + | 5 915 249 | 6 277 480 |  | 6 277 480 | 6 489 147 |
-| › Dépenses de personnel (Titre 2) | 3 469 933 | 3 632 164 |  | 3 632 164 | 3 978 491 |
-| + | 3 469 933 | 3 632 164 |  | 3 632 164 | 3 978 491 |
-| › Autres dépenses (Hors titre 2) | 1 362 523 | 1 562 523 |  | 1 562 523 | 1 520 051 |
-| + | 2 445 316 | 2 645 316 |  | 2 645 316 | 2 510 656 |
+<!-- tableau id=p019-t225 pages=19 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 166 – Justice judiciaire | AE | 4 584 616 923 | 4 659 756 765 |  | 4 659 756 765 | 4 699 736 966 |
+| + | CP | 4 567 111 867 | 4 642 251 709 |  | 4 642 251 709 | 4 764 293 600 |
+| › Dépenses de personnel (Titre 2) | AE | 3 033 479 792 | 3 055 505 768 |  | 3 055 505 768 | 3 225 994 681 |
+| + | CP | 3 033 479 792 | 3 055 505 768 |  | 3 055 505 768 | 3 225 994 681 |
+| › Autres dépenses (Hors titre 2) | AE | 1 551 137 131 | 1 604 250 997 |  | 1 604 250 997 | 1 473 742 285 |
+| + | CP | 1 533 632 075 | 1 586 745 941 |  | 1 586 745 941 | 1 538 298 919 |
+| 107 – Administration pénitentiaire | AE | 4 739 613 495 | 4 874 586 302 |  | 4 874 586 302 | 5 202 016 490 |
+| + | CP | 5 242 413 691 | 5 327 386 498 |  | 5 327 386 498 | 5 548 908 621 |
+| › Dépenses de personnel (Titre 2) | AE | 3 347 629 537 | 3 342 663 294 |  | 3 342 663 294 | 3 577 268 990 |
+| + | CP | 3 347 629 537 | 3 342 663 294 |  | 3 342 663 294 | 3 577 268 990 |
+| › Autres dépenses (Hors titre 2) | AE | 1 391 983 958 | 1 531 923 008 |  | 1 531 923 008 | 1 624 747 500 |
+| + | CP | 1 894 784 154 | 1 984 723 204 |  | 1 984 723 204 | 1 971 639 631 |
+| 182 – Protection judiciaire de la jeunesse | AE | 1 160 648 380 | 1 170 429 335 |  | 1 170 429 335 | 1 167 369 035 |
+| + | CP | 1 140 954 285 | 1 150 735 240 |  | 1 150 735 240 | 1 159 590 897 |
+| › Dépenses de personnel (Titre 2) | AE | 686 414 310 | 686 195 265 |  | 686 195 265 | 709 749 261 |
+| + | CP | 686 414 310 | 686 195 265 |  | 686 195 265 | 709 749 261 |
+| › Autres dépenses (Hors titre 2) | AE | 474 234 070 | 484 234 070 |  | 484 234 070 | 457 619 774 |
+| + | CP | 454 539 975 | 464 539 975 |  | 464 539 975 | 449 841 636 |
+| 101 – Accès au droit et à la justice | AE | 798 130 559 | 802 430 559 |  | 802 430 559 | 808 493 251 |
+| + | CP | 798 130 559 | 802 430 559 |  | 802 430 559 | 808 493 251 |
+| › Autres dépenses (Hors titre 2) | AE | 798 130 559 | 802 430 559 |  | 802 430 559 | 808 493 251 |
+| + | CP | 798 130 559 | 802 430 559 |  | 802 430 559 | 808 493 251 |
+| 310 – Conduite et pilotage de la politique de la justice | AE | 640 492 354 | 689 696 126 |  | 689 696 126 | 794 682 623 |
+| + | CP | 704 566 938 | 753 770 710 |  | 753 770 710 | 767 090 572 |
+| › Dépenses de personnel (Titre 2) | AE | 247 631 536 | 247 504 314 |  | 247 504 314 | 260 250 459 |
+| + | CP | 247 631 536 | 247 504 314 |  | 247 504 314 | 260 250 459 |
+| › Autres dépenses (Hors titre 2) | AE | 392 860 818 | 442 191 812 |  | 442 191 812 | 534 432 164 |
+| + | CP | 456 935 402 | 506 266 396 |  | 506 266 396 | 506 840 113 |
+| 335 – Conseil supérieur de la magistrature | AE | 4 832 456 | 5 194 687 |  | 5 194 687 | 5 498 542 |
+| + | CP | 5 915 249 | 6 277 480 |  | 6 277 480 | 6 489 147 |
+| › Dépenses de personnel (Titre 2) | AE | 3 469 933 | 3 632 164 |  | 3 632 164 | 3 978 491 |
+| + | CP | 3 469 933 | 3 632 164 |  | 3 632 164 | 3 978 491 |
+| › Autres dépenses (Hors titre 2) | AE | 1 362 523 | 1 562 523 |  | 1 562 523 | 1 520 051 |
+| + | CP | 2 445 316 | 2 645 316 |  | 2 645 316 | 2 510 656 |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -3657,37 +3657,37 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p096-t588 pages=96-97 -->
+<!-- tableau id=p096-t588 pages=96-97 lignes="LFI 2025|PLF 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie › LFI 2025 › PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 3 342 663 294 | 0 | 3 342 663 294 | 0 |
-| + | 3 577 268 990 | 0 | 3 577 268 990 | 0 |
-| 21 – Rémunérations d’activité | 1 937 448 127 | 0 | 1 937 448 127 | 0 |
-| + | 2 062 258 814 | 0 | 2 062 258 814 | 0 |
-| 22 – Cotisations et contributions sociales | 1 381 471 469 | 0 | 1 381 471 469 | 0 |
-| + | 1 488 763 541 | 0 | 1 488 763 541 | 0 |
-| 23 – Prestations sociales et allocations diverses | 23 743 698 | 0 | 23 743 698 | 0 |
-| + | 26 246 635 | 0 | 26 246 635 | 0 |
-| 3 – Dépenses de fonctionnement | 1 001 397 069 | 400 000 | 1 287 260 989 | 400 000 |
-| + | 930 724 870 | 400 000 | 1 331 617 001 | 400 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 965 198 286 | 400 000 | 1 251 062 206 | 400 000 |
-| + | 894 526 087 | 400 000 | 1 295 418 218 | 400 000 |
-| 32 – Subventions pour charges de service public | 36 198 783 | 0 | 36 198 783 | 0 |
-| + | 36 198 783 | 0 | 36 198 783 | 0 |
-| 5 – Dépenses d’investissement | 515 503 309 | 1 215 600 | 682 439 585 | 1 215 600 |
-| + | 679 000 000 | 937 350 | 625 000 000 | 937 350 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 515 503 309 | 1 215 600 | 682 439 585 | 1 215 600 |
-| + | 679 000 000 | 937 350 | 625 000 000 | 937 350 |
-| 6 – Dépenses d’intervention | 15 022 630 | 0 | 15 022 630 | 0 |
-| + | 15 022 630 | 0 | 15 022 630 | 0 |
-| 61 – Transferts aux ménages | 7 022 630 | 0 | 7 022 630 | 0 |
-| + | 7 022 630 | 0 | 7 022 630 | 0 |
-| 64 – Transferts aux autres collectivités | 8 000 000 | 0 | 8 000 000 | 0 |
-| + | 8 000 000 | 0 | 8 000 000 | 0 |
-| Totaux | 4 874 586 302 | 1 615 600 | 5 327 386 498 | 1 615 600 |
-| + | 5 202 016 490 | 1 337 350 | 5 548 908 621 | 1 337 350 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2025 | 3 342 663 294 | 0 | 3 342 663 294 | 0 |
+| + | PLF 2026 | 3 577 268 990 | 0 | 3 577 268 990 | 0 |
+| 21 – Rémunérations d’activité | LFI 2025 | 1 937 448 127 | 0 | 1 937 448 127 | 0 |
+| + | PLF 2026 | 2 062 258 814 | 0 | 2 062 258 814 | 0 |
+| 22 – Cotisations et contributions sociales | LFI 2025 | 1 381 471 469 | 0 | 1 381 471 469 | 0 |
+| + | PLF 2026 | 1 488 763 541 | 0 | 1 488 763 541 | 0 |
+| 23 – Prestations sociales et allocations diverses | LFI 2025 | 23 743 698 | 0 | 23 743 698 | 0 |
+| + | PLF 2026 | 26 246 635 | 0 | 26 246 635 | 0 |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 1 001 397 069 | 400 000 | 1 287 260 989 | 400 000 |
+| + | PLF 2026 | 930 724 870 | 400 000 | 1 331 617 001 | 400 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 965 198 286 | 400 000 | 1 251 062 206 | 400 000 |
+| + | PLF 2026 | 894 526 087 | 400 000 | 1 295 418 218 | 400 000 |
+| 32 – Subventions pour charges de service public | LFI 2025 | 36 198 783 | 0 | 36 198 783 | 0 |
+| + | PLF 2026 | 36 198 783 | 0 | 36 198 783 | 0 |
+| 5 – Dépenses d’investissement | LFI 2025 | 515 503 309 | 1 215 600 | 682 439 585 | 1 215 600 |
+| + | PLF 2026 | 679 000 000 | 937 350 | 625 000 000 | 937 350 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2025 | 515 503 309 | 1 215 600 | 682 439 585 | 1 215 600 |
+| + | PLF 2026 | 679 000 000 | 937 350 | 625 000 000 | 937 350 |
+| 6 – Dépenses d’intervention | LFI 2025 | 15 022 630 | 0 | 15 022 630 | 0 |
+| + | PLF 2026 | 15 022 630 | 0 | 15 022 630 | 0 |
+| 61 – Transferts aux ménages | LFI 2025 | 7 022 630 | 0 | 7 022 630 | 0 |
+| + | PLF 2026 | 7 022 630 | 0 | 7 022 630 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 8 000 000 | 0 | 8 000 000 | 0 |
+| + | PLF 2026 | 8 000 000 | 0 | 8 000 000 | 0 |
+| Totaux | LFI 2025 | 4 874 586 302 | 1 615 600 | 5 327 386 498 | 1 615 600 |
+| + | PLF 2026 | 5 202 016 490 | 1 337 350 | 5 548 908 621 | 1 337 350 |
 <!-- /tableau -->
 
 <!-- p. 97 -->
@@ -8843,15 +8843,15 @@ Le ministère de la Justice a acquis, sous la forme d’un crédit-bail immobili
 
 Cette acquisition a permis la mise en œuvre du projet de regroupement des services centraux du ministère (secrétariat général, direction des services judiciaires, direction de l’administration pénitentiaire, direction de la protection judiciaire de la jeunesse) dans le parc du Millénaire à partir de septembre 2015, et la relocalisation des directions normatives (direction des affaires civiles et du sceau, direction des affaires criminelles et des grâces) sur le site historique place Vendôme.
 
-<!-- tableau id=p237-t447 pages=237 unite="(en millions d’euros)" -->
-| AE CP | 2023 et années précédentes › Exécution | 2024 › Exécution | 2025 › Prévision | 2026 › Prévision | 2027 › Prévision | 2028 et années suivantes › Prévision | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| Fonctionnement | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| Financement | 215,53 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 215,53 |
-| + | 98,39 | 13,79 | 14,03 | 14,26 | 14,51 | 60,55 | 215,53 |
+<!-- tableau id=p237-t447 pages=237 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2023 et années précédentes › Exécution | 2024 › Exécution | 2025 › Prévision | 2026 › Prévision | 2027 › Prévision | 2028 et années suivantes › Prévision | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| + | CP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Fonctionnement | AE | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| + | CP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Financement | AE | 215,53 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 215,53 |
+| + | CP | 98,39 | 13,79 | 14,03 | 14,26 | 14,51 | 60,55 | 215,53 |
 <!-- /tableau -->
 
 <!-- p. 238 -->

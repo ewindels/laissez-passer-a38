@@ -325,27 +325,27 @@ Indicateur 5.1 : Taux de féminisation dans les primo-nominations (P354)
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p012-t249 pages=12 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 354 – Administration territoriale de l'État | 2 459 536 032 | 2 456 904 059 |  | 2 456 904 059 | 2 366 508 687 |
-| + | 2 327 881 626 | 2 325 249 653 |  | 2 325 249 653 | 2 365 079 518 |
-| › Dépenses de personnel (Titre 2) | 1 777 247 953 | 1 777 043 812 |  | 1 777 043 812 | 1 825 070 410 |
-| + | 1 777 247 953 | 1 777 043 812 |  | 1 777 043 812 | 1 825 070 410 |
-| › Autres dépenses (Hors titre 2) | 682 288 079 | 679 860 247 |  | 679 860 247 | 541 438 277 |
-| + | 550 633 673 | 548 205 841 |  | 548 205 841 | 540 009 108 |
-| 232 – Vie politique, cultuelle et associative | 242 179 401 | 241 145 458 | 14 700 000 | 255 845 458 | 438 448 516 |
-| + | 237 005 715 | 235 971 772 | 14 700 000 | 250 671 772 | 437 394 516 |
-| › Dépenses de personnel (Titre 2) | 20 782 239 | 20 782 239 |  | 20 782 239 | 40 790 750 |
-| + | 20 782 239 | 20 782 239 |  | 20 782 239 | 40 790 750 |
-| › Autres dépenses (Hors titre 2) | 221 397 162 | 220 363 219 | 14 700 000 | 235 063 219 | 397 657 766 |
-| + | 216 223 476 | 215 189 533 | 14 700 000 | 229 889 533 | 396 603 766 |
-| 216 – Conduite et pilotage des politiques de l'intérieur | 1 351 003 657 | 1 347 948 045 |  | 1 347 948 045 | 1 387 910 808 |
-| + | 1 412 198 976 | 1 409 143 364 |  | 1 409 143 364 | 1 408 606 322 |
-| › Dépenses de personnel (Titre 2) | 758 937 449 | 758 937 449 |  | 758 937 449 | 753 133 098 |
-| + | 758 937 449 | 758 937 449 |  | 758 937 449 | 753 133 098 |
-| › Autres dépenses (Hors titre 2) | 592 066 208 | 589 010 596 |  | 589 010 596 | 634 777 710 |
-| + | 653 261 527 | 650 205 915 |  | 650 205 915 | 655 473 224 |
+<!-- tableau id=p012-t249 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 354 – Administration territoriale de l'État | AE | 2 459 536 032 | 2 456 904 059 |  | 2 456 904 059 | 2 366 508 687 |
+| + | CP | 2 327 881 626 | 2 325 249 653 |  | 2 325 249 653 | 2 365 079 518 |
+| › Dépenses de personnel (Titre 2) | AE | 1 777 247 953 | 1 777 043 812 |  | 1 777 043 812 | 1 825 070 410 |
+| + | CP | 1 777 247 953 | 1 777 043 812 |  | 1 777 043 812 | 1 825 070 410 |
+| › Autres dépenses (Hors titre 2) | AE | 682 288 079 | 679 860 247 |  | 679 860 247 | 541 438 277 |
+| + | CP | 550 633 673 | 548 205 841 |  | 548 205 841 | 540 009 108 |
+| 232 – Vie politique, cultuelle et associative | AE | 242 179 401 | 241 145 458 | 14 700 000 | 255 845 458 | 438 448 516 |
+| + | CP | 237 005 715 | 235 971 772 | 14 700 000 | 250 671 772 | 437 394 516 |
+| › Dépenses de personnel (Titre 2) | AE | 20 782 239 | 20 782 239 |  | 20 782 239 | 40 790 750 |
+| + | CP | 20 782 239 | 20 782 239 |  | 20 782 239 | 40 790 750 |
+| › Autres dépenses (Hors titre 2) | AE | 221 397 162 | 220 363 219 | 14 700 000 | 235 063 219 | 397 657 766 |
+| + | CP | 216 223 476 | 215 189 533 | 14 700 000 | 229 889 533 | 396 603 766 |
+| 216 – Conduite et pilotage des politiques de l'intérieur | AE | 1 351 003 657 | 1 347 948 045 |  | 1 347 948 045 | 1 387 910 808 |
+| + | CP | 1 412 198 976 | 1 409 143 364 |  | 1 409 143 364 | 1 408 606 322 |
+| › Dépenses de personnel (Titre 2) | AE | 758 937 449 | 758 937 449 |  | 758 937 449 | 753 133 098 |
+| + | CP | 758 937 449 | 758 937 449 |  | 758 937 449 | 753 133 098 |
+| › Autres dépenses (Hors titre 2) | AE | 592 066 208 | 589 010 596 |  | 589 010 596 | 634 777 710 |
+| + | CP | 653 261 527 | 650 205 915 |  | 650 205 915 | 655 473 224 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
@@ -5122,17 +5122,17 @@ Le programme ANEF (SI AEF et SI ANF) permettra de réaliser, à compter de 2023,
 
 ### AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-<!-- tableau id=p129-t487 pages=129 unite="(en millions d'euros)" -->
+<!-- tableau id=p129-t487 pages=129 unite="(en millions d'euros)" lignes=AE|CP -->
 AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-| AE CP | 2018 et années précédentes | 2019 | 2020 | 2021 | 2022 | 2023 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161,07 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 161,07 |
-| + | 19,51 | 3,23 | 3,36 | 3,52 | 3,67 | 127,78 | 161,07 |
-| Fonctionnement | 26,69 | 4,05 | 4,13 | 4,20 | 4,27 | 108,25 | 151,59 |
-| + | 26,69 | 4,05 | 4,13 | 4,20 | 4,27 | 108,25 | 151,59 |
-| Financement | 47,28 | 6,10 | 5,97 | 5,81 | 5,66 | 68,13 | 138,95 |
-| + | 47,28 | 6,10 | 5,97 | 5,81 | 5,66 | 68,13 | 138,95 |
+|  |  | 2018 et années précédentes | 2019 | 2020 | 2021 | 2022 | 2023 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 161,07 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 161,07 |
+| + | CP | 19,51 | 3,23 | 3,36 | 3,52 | 3,67 | 127,78 | 161,07 |
+| Fonctionnement | AE | 26,69 | 4,05 | 4,13 | 4,20 | 4,27 | 108,25 | 151,59 |
+| + | CP | 26,69 | 4,05 | 4,13 | 4,20 | 4,27 | 108,25 | 151,59 |
+| Financement | AE | 47,28 | 6,10 | 5,97 | 5,81 | 5,66 | 68,13 | 138,95 |
+| + | CP | 47,28 | 6,10 | 5,97 | 5,81 | 5,66 | 68,13 | 138,95 |
 <!-- /tableau -->
 
 Le ministère de la défense a signé, en 2008, une autorisation d’occupation temporaire – location avec option d’achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA relève du programme 216 depuis son transfert en 2012 par le programme 152 « Gendarmerie nationale », dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale du ministère de l’intérieur
@@ -5144,30 +5144,30 @@ Le ministère de la défense a signé, en 2008, une autorisation d’occupation 
 
 La direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006. Cette option d’achat a été levée le 30 décembre 2016 par le recours à un crédit-bail immobilier dont l’échéancier est détaillé dans le tableau suivant :
 
-<!-- tableau id=p130-t226 pages=130 unite="(en millions d'euros)" -->
-| AE CP | 2018 et années précédentes | 2019 | 2020 | 2021 | 2022 | 2023 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 183,70 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 183,70 |
-| + | 30,02 | 15,49 | 15,95 | 16,41 | 16,89 | 88,94 | 183,70 |
-| Fonctionnement | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| Financement | 5,39 | 0,00 | 0,00 | 0,00 | 0,78 | 1,81 | 7,97 |
-| + | 2,30 | 1,15 | 1,03 | 0,91 | 0,78 | 1,81 | 7,97 |
+<!-- tableau id=p130-t226 pages=130 unite="(en millions d'euros)" lignes=AE|CP -->
+|  |  | 2018 et années précédentes | 2019 | 2020 | 2021 | 2022 | 2023 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 183,70 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 183,70 |
+| + | CP | 30,02 | 15,49 | 15,95 | 16,41 | 16,89 | 88,94 | 183,70 |
+| Fonctionnement | AE | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| + | CP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Financement | AE | 5,39 | 0,00 | 0,00 | 0,00 | 0,78 | 1,81 | 7,97 |
+| + | CP | 2,30 | 1,15 | 1,03 | 0,91 | 0,78 | 1,81 | 7,97 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT / CRÉDIT BAIL IMMOBILIER GARANCE
 
-<!-- tableau id=p130-t462 pages=130 unite="(en millions d'euros)" -->
+<!-- tableau id=p130-t462 pages=130 unite="(en millions d'euros)" lignes=AE|CP -->
 L’acquisition de l’immeuble « Le Garance » (Paris 20ème), livré en 2015 et occupé par sept services du ministère de l’intérieur, fait l’objet d’un crédit-bail immobilier (CBI) signé en 2014.
 
-| AE CP | 2018 et années précédentes | 2019 | 2020 | 2021 | 2022 | 2023 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 140,96 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 140,96 |
-| + | 26,20 | 8,63 | 8,92 | 9,21 | 9,51 | 78,49 | 140,96 |
-| Fonctionnement | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| Financement | 16,89 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 16,89 |
-| + | 6,83 | 1,83 | 1,69 | 1,55 | 1,41 | 3,58 | 16,89 |
+|  |  | 2018 et années précédentes | 2019 | 2020 | 2021 | 2022 | 2023 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 140,96 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 140,96 |
+| + | CP | 26,20 | 8,63 | 8,92 | 9,21 | 9,51 | 78,49 | 140,96 |
+| Fonctionnement | AE | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| + | CP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Financement | AE | 16,89 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 16,89 |
+| + | CP | 6,83 | 1,83 | 1,69 | 1,55 | 1,41 | 3,58 | 16,89 |
 <!-- /tableau -->
 
 <!-- p. 131 -->

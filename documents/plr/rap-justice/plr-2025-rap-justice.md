@@ -2542,16 +2542,16 @@ En 2025, un montant de 1,62 M€ en AE a été engagé au titre de la part finan
 
 ##### MARCHÉ DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
 
-<!-- tableau id=p066-t736 pages=66-67 -->
+<!-- tableau id=p066-t736 pages=66-67 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
 
-| AE CP | 2023 et avant › Prévision | 2023 et avant › Exécution | 2024 › Prévision | 2024 › Exécution | 2025 › Prévision | 2025 › Exécution | 2026 › Prévision | 2027 › Prévision | 2028 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 931 450 692 | 931 450 692 | -6 577 799 | -6 577 799 | -6 727 564 | -6 727 564 | -6 926 319 | -7 207 115 | -179 190 216 |
-| + | 114 562 070 | 114 562 070 | 20 522 547 | 20 522 547 | 21 128 855 | 21 128 855 | 21 985 425 | 22 052 355 | 524 570 427 |
-| Fonctionnemen t | 144 727 892 144 723 320 | 144 730 814 144 723 320 | 29 391 111 29 398 606 | 27 106 666 27 114 161 | 28 929 283 28 929 283 | 27 333 354 27 333 354 | 29 742 692 29 742 692 | 30 581 094 30 581 094 | 662 881 678 662 881 678 |
-| Financement | 186 702 696 | 186 702 696 | 26 790 413 | 26 790 413 | 26 184 105 | 26 184 105 | 25 327 448 | 25 260 489 | 267 506 560 |
-| + | 186 702 696 | 186 702 696 | 26 790 413 | 26 790 413 | 26 184 105 | 26 184 105 | 25 327 448 | 25 260 489 | 267 506 560 |
+|  |  | 2023 et avant › Prévision | 2023 et avant › Exécution | 2024 › Prévision | 2024 › Exécution | 2025 › Prévision | 2025 › Exécution | 2026 › Prévision | 2027 › Prévision | 2028 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 931 450 692 | 931 450 692 | -6 577 799 | -6 577 799 | -6 727 564 | -6 727 564 | -6 926 319 | -7 207 115 | -179 190 216 |
+| + | CP | 114 562 070 | 114 562 070 | 20 522 547 | 20 522 547 | 21 128 855 | 21 128 855 | 21 985 425 | 22 052 355 | 524 570 427 |
+| Fonctionnemen t |  | 144 727 892 144 723 320 | 144 730 814 144 723 320 | 29 391 111 29 398 606 | 27 106 666 27 114 161 | 28 929 283 28 929 283 | 27 333 354 27 333 354 | 29 742 692 29 742 692 | 30 581 094 30 581 094 | 662 881 678 662 881 678 |
+| Financement | AE | 186 702 696 | 186 702 696 | 26 790 413 | 26 790 413 | 26 184 105 | 26 184 105 | 25 327 448 | 25 260 489 | 267 506 560 |
+| + | CP | 186 702 696 | 186 702 696 | 26 790 413 | 26 790 413 | 26 184 105 | 26 184 105 | 25 327 448 | 25 260 489 | 267 506 560 |
 <!-- /tableau -->
 
 <!-- p. 67 -->
@@ -3473,30 +3473,25 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p093-t424 pages=93 unite="(en milliers d'euros)" -->
+<!-- tableau id=p093-t424 pages=93 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| N°1 : Assurer le recrutement élèves | 3 258 | 680 | 710 | 25 | 25 | 0 | 0 | 3 963 | 3 993 |
-| + | 3 000 | 793 | 764 | 15 | 15 | 0 | 0 | 3 808 | 3 779 |
-| magistrats |  |  |  |  |  |  |  |  |  |
-| N°2 : Assurer la formation initiale des | 10 437 | 6 847 | 6 847 | 0 | 0 | 0 | 0 | 17 284 | 17 284 |
-| + | 10 940 | 6 275 | 6 259 | 0 | 0 | 0 | 0 | 17 215 | 17 199 |
-| élèves magistrats |  |  |  |  |  |  |  |  |  |
-| N°3 : Assurer la formation continue des | 5 304 | 1 034 | 1 034 | 0 | 0 | 0 | 0 | 6 338 | 6 338 |
-| + | 3 959 | 713 | 723 | 0 | 0 | 0 | 0 | 4 672 | 4 682 |
-| magistrats français |  |  |  |  |  |  |  |  |  |
-| N°4 : Assurer la formation internationale | 1 852 | 796 | 796 | 113 | 113 | 0 | 0 | 2 760 | 2 760 |
-| + | 1 252 | 696 | 704 | 113 | 113 | 0 | 0 | 2 061 | 2 069 |
-| et développer la coopération internationale |  |  |  |  |  |  |  |  |  |
-| N°5 : Assurer la formation initiale et | 2 404 | 545 | 545 | 0 | 0 | 0 | 0 | 2 949 | 2 949 |
-| + | 2 908 | 313 | 312 | 0 | 0 | 0 | 0 | 3 221 | 3 220 |
-| continue des juges non professionnels |  |  |  |  |  |  |  |  |  |
-| N°6 : Action soutien | 10 279 | 4 986 | 6 048 | 85 | 85 | 1 538 | 1 600 | 16 888 | 18 012 |
-| + | 8 901 | 4 282 | 4 450 | 77 | 77 | 1 340 | 776 | 14 600 | 14 204 |
-| Total | 33 534 | 14 888 | 15 980 | 223 | 223 | 1 538 | 1 600 | 50 182 | 51 336 |
-| + | 30 960 | 13 072 | 13 212 | 205 | 205 | 1 340 | 776 | 45 577 | 45 153 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| N°1 : Assurer le recrutement élèves magistrats | Budget initial | 3 258 | 680 | 710 | 25 | 25 | 0 | 0 | 3 963 | 3 993 |
+| + | Compte financier * | 3 000 | 793 | 764 | 15 | 15 | 0 | 0 | 3 808 | 3 779 |
+| N°2 : Assurer la formation initiale des élèves magistrats | Budget initial | 10 437 | 6 847 | 6 847 | 0 | 0 | 0 | 0 | 17 284 | 17 284 |
+| + | Compte financier * | 10 940 | 6 275 | 6 259 | 0 | 0 | 0 | 0 | 17 215 | 17 199 |
+| N°3 : Assurer la formation continue des magistrats français | Budget initial | 5 304 | 1 034 | 1 034 | 0 | 0 | 0 | 0 | 6 338 | 6 338 |
+| + | Compte financier * | 3 959 | 713 | 723 | 0 | 0 | 0 | 0 | 4 672 | 4 682 |
+| N°4 : Assurer la formation internationale et développer la coopération internationale | Budget initial | 1 852 | 796 | 796 | 113 | 113 | 0 | 0 | 2 760 | 2 760 |
+| + | Compte financier * | 1 252 | 696 | 704 | 113 | 113 | 0 | 0 | 2 061 | 2 069 |
+| N°5 : Assurer la formation initiale et continue des juges non professionnels | Budget initial | 2 404 | 545 | 545 | 0 | 0 | 0 | 0 | 2 949 | 2 949 |
+| + | Compte financier * | 2 908 | 313 | 312 | 0 | 0 | 0 | 0 | 3 221 | 3 220 |
+| N°6 : Action soutien | Budget initial | 10 279 | 4 986 | 6 048 | 85 | 85 | 1 538 | 1 600 | 16 888 | 18 012 |
+| + | Compte financier * | 8 901 | 4 282 | 4 450 | 77 | 77 | 1 340 | 776 | 14 600 | 14 204 |
+| Total | Budget initial | 33 534 | 14 888 | 15 980 | 223 | 223 | 1 538 | 1 600 | 50 182 | 51 336 |
+| + | Compte financier * | 30 960 | 13 072 | 13 212 | 205 | 205 | 1 340 | 776 | 45 577 | 45 153 |
 
 * Voté
 <!-- /tableau -->
@@ -6368,21 +6363,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p170-t700 pages=170-171 unite="(en milliers d'euros)" -->
+<!-- tableau id=p170-t700 pages=170-171 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Formation continue | 0 | 745 | 772 | 0 | 0 | 0 | 0 | 745 | 772 |
-| + | 0 | 637 | 628 | 0 | 0 | 4 | 4 | 641 | 632 |
-| Formation initiale | 0 | 6 404 | 6 388 | 0 | 0 | 55 | 55 | 6 459 | 6 443 |
-| + | 0 | 4 826 | 4 816 | 0 | 0 | 76 | 96 | 4 902 | 4 912 |
-| Recherche et échanges | 0 | 586 | 466 | 0 | 0 | 16 | 16 | 601 | 481 |
-| + | 0 | 498 | 368 | 45 | 15 | 7 | 6 | 550 | 389 |
-| Support | 20 373 | 7 386 | 8 082 | 0 | 0 | 1 008 | 1 586 | 28 767 | 30 041 |
-| + | 20 224 | 7 266 | 7 476 | 25 | 25 | 1 018 | 1 234 | 28 533 | 28 959 |
-| Total | 20 373 | 15 121 | 15 708 | 0 | 0 | 1 078 | 1 656 | 36 572 | 37 737 |
-| + | 20 224 | 13 227 | 13 287 | 70 | 40 | 1 106 | 1 341 | 34 626 | 34 892 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Formation continue | Budget initial | 0 | 745 | 772 | 0 | 0 | 0 | 0 | 745 | 772 |
+| + | Compte financier * | 0 | 637 | 628 | 0 | 0 | 4 | 4 | 641 | 632 |
+| Formation initiale | Budget initial | 0 | 6 404 | 6 388 | 0 | 0 | 55 | 55 | 6 459 | 6 443 |
+| + | Compte financier * | 0 | 4 826 | 4 816 | 0 | 0 | 76 | 96 | 4 902 | 4 912 |
+| Recherche et échanges | Budget initial | 0 | 586 | 466 | 0 | 0 | 16 | 16 | 601 | 481 |
+| + | Compte financier * | 0 | 498 | 368 | 45 | 15 | 7 | 6 | 550 | 389 |
+| Support | Budget initial | 20 373 | 7 386 | 8 082 | 0 | 0 | 1 008 | 1 586 | 28 767 | 30 041 |
+| + | Compte financier * | 20 224 | 7 266 | 7 476 | 25 | 25 | 1 018 | 1 234 | 28 533 | 28 959 |
+| Total | Budget initial | 20 373 | 15 121 | 15 708 | 0 | 0 | 1 078 | 1 656 | 36 572 | 37 737 |
+| + | Compte financier * | 20 224 | 13 227 | 13 287 | 70 | 40 | 1 106 | 1 341 | 34 626 | 34 892 |
 
 * Voté
 <!-- /tableau -->
@@ -11713,14 +11708,14 @@ Par ailleurs, en rendant possible la dématérialisation de nombreuses opératio
 
 Le ministère de la Justice a acquis, sous la forme d’un crédit-bail immobilier ayant débuté en avril 2015, un nouveau bâtiment baptisé « Olympe de Gouges » dans le parc du Millénaire (Paris 19e). Cette acquisition a permis la mise en œuvre du projet de regroupement des services centraux du ministère (secrétariat général, direction des services judiciaires, direction de l’administration pénitentiaire, direction de la protection judiciaire de la jeunesse) dans le parc du Millénaire à partir de septembre 2015, et la relocalisation des directions normatives (direction des affaires civiles et du sceau, direction des affaires criminelles et des grâces) sur le site historique de Vendôme.
 
-<!-- tableau id=p313-t283 pages=313 -->
-| AE CP | 2023 et avant › Prévision | 2023 et avant › Exécution | 2024 › Prévision | 2024 › Exécution | 2025 › Prévision | 2025 › Exécution | 2026 › Prévision | 2027 › Prévision | 2028 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Fonctionnemen t | 0 0 | 0 0 | 0 0 | 0 0 | 0 0 | 0 0 | 0 0 | 0 0 | 0 0 |
-| Financement | 215,53 | 215,53 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 98,39 | 98,39 | 13,79 | 13,79 | 14,03 | 14,03 | 14,26 | 14,51 | 60,55 |
+<!-- tableau id=p313-t283 pages=313 lignes=AE|CP -->
+|  |  | 2023 et avant › Prévision | 2023 et avant › Exécution | 2024 › Prévision | 2024 › Exécution | 2025 › Prévision | 2025 › Exécution | 2026 › Prévision | 2027 › Prévision | 2028 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Fonctionnemen t |  | 0 0 | 0 0 | 0 0 | 0 0 | 0 0 | 0 0 | 0 0 | 0 0 | 0 0 |
+| Financement | AE | 215,53 | 215,53 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 98,39 | 98,39 | 13,79 | 13,79 | 14,03 | 14,03 | 14,26 | 14,51 | 60,55 |
 <!-- /tableau -->
 
 Le coût total du bâtiment est de 241,5 M€ et se décompose comme suit :
@@ -12811,21 +12806,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p342-t151 pages=342 unite="(en milliers d'euros)" -->
+<!-- tableau id=p342-t151 pages=342 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D1 Charges communes | 6 600 | 11 800 | 2 600 | 11 721 | 11 721 | 500 | 689 | 30 621 | 21 610 |
-| + | 6 607 | 11 093 | 2 115 | 11 703 | 11 703 | 483 | 382 | 29 886 | 20 806 |
-| D2 Assistance | 0 | 1 750 | 1 750 | 0 | 0 | 0 | 0 | 1 750 | 1 750 |
-| + | 0 | 1 589 | 1 424 | 0 | 0 | 0 | 0 | 1 589 | 1 424 |
-| D3 Actif immobilier | 0 | 4 500 | 4 600 | 0 | 0 | 0 | 0 | 4 500 | 4 600 |
-| + | 0 | 4 415 | 4 302 | 0 | 0 | 0 | 0 | 4 415 | 4 302 |
-| D4 Actif mobilier | 0 | 450 | 450 | 0 | 0 | 0 | 0 | 450 | 450 |
-| + | 0 | 102 | 148 | 0 | 0 | 0 | 0 | 102 | 148 |
-| Total | 6 600 | 18 500 | 9 400 | 11 721 | 11 721 | 500 | 689 | 37 321 | 28 410 |
-| + | 6 607 | 17 199 | 7 988 | 11 703 | 11 703 | 483 | 382 | 35 991 | 26 679 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| D1 Charges communes | Budget initial | 6 600 | 11 800 | 2 600 | 11 721 | 11 721 | 500 | 689 | 30 621 | 21 610 |
+| + | Compte financier * | 6 607 | 11 093 | 2 115 | 11 703 | 11 703 | 483 | 382 | 29 886 | 20 806 |
+| D2 Assistance | Budget initial | 0 | 1 750 | 1 750 | 0 | 0 | 0 | 0 | 1 750 | 1 750 |
+| + | Compte financier * | 0 | 1 589 | 1 424 | 0 | 0 | 0 | 0 | 1 589 | 1 424 |
+| D3 Actif immobilier | Budget initial | 0 | 4 500 | 4 600 | 0 | 0 | 0 | 0 | 4 500 | 4 600 |
+| + | Compte financier * | 0 | 4 415 | 4 302 | 0 | 0 | 0 | 0 | 4 415 | 4 302 |
+| D4 Actif mobilier | Budget initial | 0 | 450 | 450 | 0 | 0 | 0 | 0 | 450 | 450 |
+| + | Compte financier * | 0 | 102 | 148 | 0 | 0 | 0 | 0 | 102 | 148 |
+| Total | Budget initial | 6 600 | 18 500 | 9 400 | 11 721 | 11 721 | 500 | 689 | 37 321 | 28 410 |
+| + | Compte financier * | 6 607 | 17 199 | 7 988 | 11 703 | 11 703 | 483 | 382 | 35 991 | 26 679 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -13094,23 +13089,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p348-t151 pages=348 unite="(en milliers d'euros)" -->
+<!-- tableau id=p348-t151 pages=348 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A- Fonctions support | 366 | 2 181 | 2 098 | 0 | 0 | 338 | 338 | 2 885 | 2 801 |
-| + | 347 | 2 241 | 2 132 | 0 | 0 | 265 | 252 | 2 853 | 2 732 |
-| B- Immobilier | 0 | 983 | 2 379 | 0 | 0 | 106 | 106 | 1 089 | 2 485 |
-| + | 0 | 735 | 2 115 | 0 | 0 | 154 | 67 | 889 | 2 182 |
-| C- Autres charges | 0 | 3 | 3 | 0 | 0 | 0 | 0 | 3 | 3 |
-| + | 0 | 22 | 22 | 0 | 0 | 1 | 1 | 23 | 23 |
-| D- Études | 0 | 10 | 10 | 0 | 0 | 0 | 0 | 10 | 10 |
-| + | 0 | 60 | 0 | 0 | 0 | 0 | 0 | 60 | 0 |
-| E- Masse salariale | 14 300 | 0 | 0 | 0 | 0 | 0 | 0 | 14 300 | 14 300 |
-| + | 13 588 | 0 | 0 | 0 | 0 | 0 | 0 | 13 588 | 13 588 |
-| Total | 14 666 | 3 177 | 4 489 | 0 | 0 | 444 | 444 | 18 287 | 19 599 |
-| + | 13 935 | 3 058 | 4 269 | 0 | 0 | 419 | 320 | 17 413 | 18 524 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A- Fonctions support | Budget initial | 366 | 2 181 | 2 098 | 0 | 0 | 338 | 338 | 2 885 | 2 801 |
+| + | Compte financier * | 347 | 2 241 | 2 132 | 0 | 0 | 265 | 252 | 2 853 | 2 732 |
+| B- Immobilier | Budget initial | 0 | 983 | 2 379 | 0 | 0 | 106 | 106 | 1 089 | 2 485 |
+| + | Compte financier * | 0 | 735 | 2 115 | 0 | 0 | 154 | 67 | 889 | 2 182 |
+| C- Autres charges | Budget initial | 0 | 3 | 3 | 0 | 0 | 0 | 0 | 3 | 3 |
+| + | Compte financier * | 0 | 22 | 22 | 0 | 0 | 1 | 1 | 23 | 23 |
+| D- Études | Budget initial | 0 | 10 | 10 | 0 | 0 | 0 | 0 | 10 | 10 |
+| + | Compte financier * | 0 | 60 | 0 | 0 | 0 | 0 | 0 | 60 | 0 |
+| E- Masse salariale | Budget initial | 14 300 | 0 | 0 | 0 | 0 | 0 | 0 | 14 300 | 14 300 |
+| + | Compte financier * | 13 588 | 0 | 0 | 0 | 0 | 0 | 0 | 13 588 | 13 588 |
+| Total | Budget initial | 14 666 | 3 177 | 4 489 | 0 | 0 | 444 | 444 | 18 287 | 19 599 |
+| + | Compte financier * | 13 935 | 3 058 | 4 269 | 0 | 0 | 419 | 320 | 17 413 | 18 524 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

@@ -127,25 +127,25 @@ Enfin, l’État assume une mission d’aide aux collectivités confrontées à 
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p008-t486 pages=8 unite="(en millions d’euros)" -->
+<!-- tableau id=p008-t486 pages=8 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Prévision | 2018 Exécution |
-| --- | --- | --- |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 100 | 129 |
-| + | 14 | 8 |
-| › Rénovation thermique des bâtiments publics des collectivités territoriales (Accélérer la transition écologique) | 100 | 129 |
-| + | 14 | 8 |
-| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | 50 |  |
-| + | 7 |  |
-| › Aides à la modernisation des collectivités territoriales (Construire l’État de l’âge numérique) | 50 |  |
-| + | 7 |  |
-| Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | 100 | 77 |
-| + | 14 | 3 |
-| › Développement de transports publics durables (Accélérer la transition écologique) | 100 | 77 |
-| + | 14 | 3 |
-| Total | 250 | 206 |
-| + | 35 | 11 |
+| Initiative / Action GPI |  | 2018 Prévision | 2018 Exécution |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 100 | 129 |
+| + | CP | 14 | 8 |
+| › Rénovation thermique des bâtiments publics des collectivités territoriales (Accélérer la transition écologique) | AE | 100 | 129 |
+| + | CP | 14 | 8 |
+| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | AE | 50 |  |
+| + | CP | 7 |  |
+| › Aides à la modernisation des collectivités territoriales (Construire l’État de l’âge numérique) | AE | 50 |  |
+| + | CP | 7 |  |
+| Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | AE | 100 | 77 |
+| + | CP | 14 | 3 |
+| › Développement de transports publics durables (Accélérer la transition écologique) | AE | 100 | 77 |
+| + | CP | 14 | 3 |
+| Total | AE | 250 | 206 |
+| + | CP | 35 | 11 |
 <!-- /tableau -->
 
 Les crédits GPI sont intégrés dans la dotation de soutien à l’investissement local portée par le programme 119. Lorsque l'enveloppe 2018 de la DSIL était proposée à 665 M€ en PLF 2018, il était prévu que 250 M€ en AE et 35 M€ en CP soient consacrés au GPI, aux termes du jaune budgétaire dédié. Après transfert de 50 M€ à la DETR en cours de discussion parlementaire, il a été considéré que le montant des crédits du GPI portés par la DSIL étaient ramenés à 200 M€ en AE et proportionnellement à 28 M€ en CP.

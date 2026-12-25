@@ -1213,55 +1213,52 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (5)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p036-t291 pages=36-37 -->
+<!-- tableau id=p036-t291 pages=36-37 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI › Consommation | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – PMI, droits et soutien aux invalides |  | 826 074 042 | 826 224 042 |  | 835 234 042 | 835 384 042 |
-| + |  | 878 706 918 | 878 706 918 |  | 867 184 279 | 867 184 279 |
-| › 02.21 – Droits dérivés liés à l'invalidité |  | 38 761 732 | 38 911 732 |  | 38 761 732 | 38 911 732 |
-| + |  | 43 663 632 | 43 663 632 |  | 43 651 798 | 43 651 798 |
-| › 02.22 – Remboursement des réductions de transport accordées aux invalides |  | 1 680 000 | 1 680 000 |  | 1 680 000 | 1 680 000 |
-| + |  | 2 351 987 | 2 351 987 |  | 2 351 987 | 2 351 987 |
-| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides |  | 80 849 642 | 80 849 642 |  | 80 849 642 | 80 849 642 |
-| + |  | 80 319 099 | 80 319 099 |  | 80 319 099 | 80 319 099 |
-| › 02.24 – PMI et allocations rattachées |  | 690 347 441 | 690 347 441 |  | 690 347 441 | 690 347 441 |
-| + |  | 719 893 487 | 719 893 487 |  | 719 893 487 | 719 893 487 |
-| › 02.25 – Institution nationale des invalides : subventions |  | 14 435 227 | 14 435 227 |  | 23 595 227 | 23 595 227 |
-| + |  | 32 478 714 | 32 478 714 |  | 20 967 909 | 20 967 909 |
-| 03 – Reconnaissance envers le monde combattant |  | 823 365 041 | 823 365 041 |  | 823 365 041 | 823 365 041 |
-| + |  | 836 788 851 | 836 788 851 |  | 836 788 851 | 836 788 851 |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de |  | 194 955 926 | 194 955 926 |  | 194 955 926 | 194 955 926 |
-| + |  | 207 460 777 | 207 460 777 |  | 207 460 777 | 207 460 777 |
-| › guerre |  |  |  |  |  |  |
-| › 03.32 – Subventions aux associations et oeuvres diverses |  | 360 000 | 360 000 |  | 360 000 | 360 000 |
-| + |  | 543 870 | 543 870 |  | 543 870 | 543 870 |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens |  | 29 000 000 | 29 000 000 |  | 29 000 000 | 29 000 000 |
-| + |  | 25 800 000 | 25 800 000 |  | 25 800 000 | 25 800 000 |
-| › combattants (ONAC) |  |  |  |  |  |  |
-| › 03.35 – Office national des anciens combattants (ONAC) : subventions |  | 62 560 485 | 62 560 485 |  | 62 560 485 | 62 560 485 |
-| + |  | 62 560 485 | 62 560 485 |  | 62 560 485 | 62 560 485 |
-| › 03.38 – Allocation de reconnaissance du combattant |  | 536 438 630 | 536 438 630 |  | 536 438 630 | 536 438 630 |
-| + |  | 540 373 719 | 540 373 719 |  | 540 373 719 | 540 373 719 |
-| 07 – Actions en faveur des rapatriés |  | 112 202 301 | 112 202 301 |  | 112 202 301 | 112 202 301 |
-| + |  | 109 694 301 | 109 694 301 |  | 109 694 301 | 109 694 301 |
-| 08 – Liens armées-jeunesse |  | 26 085 874 | 47 734 874 |  | 26 085 874 | 47 734 874 |
-| + |  | 36 949 900 | 36 949 900 |  | 34 848 622 | 34 848 622 |
-| 09 – Politique de mémoire |  | 42 429 366 | 42 504 366 |  | 42 429 366 | 42 504 366 |
-| + |  | 33 754 332 | 33 754 332 |  | 33 677 229 | 33 677 229 |
-| › 09.01 – Mémoire & patrimoine mémoriel |  | 40 690 000 | 40 765 000 |  | 40 690 000 | 40 765 000 |
-| + |  | 32 014 966 | 32 014 966 |  | 31 937 863 | 31 937 863 |
-| › 09.02 – Conseil national des communes compagnons de la libération - |  | 1 739 366 | 1 739 366 |  | 1 739 366 | 1 739 366 |
-| + |  | 1 739 366 | 1 739 366 |  | 1 739 366 | 1 739 366 |
-| › Subventions |  |  |  |  |  |  |
-| Total des crédits prévus en LFI * | 0 | 1 830 156 624 | 1 830 156 624 | 0 | 1 839 316 624 | 1 839 316 624 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+85 358 455 | \+85 358 455 |  | \+66 226 128 | \+66 226 128 |
-| Total des crédits ouverts | 0 | 1 915 515 079 | 1 915 515 079 | 0 | 1 905 542 752 | 1 905 542 752 |
-| Total des crédits consommés | 0 | 1 895 894 302 | 1 895 894 302 | 0 | 1 882 193 283 | 1 882 193 283 |
-| Crédits ouverts - crédits consommés |  | \+19 620 777 | \+19 620 777 |  | \+23 349 469 | \+23 349 469 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – PMI, droits et soutien aux invalides | Prévision LFI |  | 826 074 042 | 826 224 042 |  | 835 234 042 | 835 384 042 |
+| + | Consommation |  | 878 706 918 | 878 706 918 |  | 867 184 279 | 867 184 279 |
+| › 02.21 – Droits dérivés liés à l'invalidité | Prévision LFI |  | 38 761 732 | 38 911 732 |  | 38 761 732 | 38 911 732 |
+| + | Consommation |  | 43 663 632 | 43 663 632 |  | 43 651 798 | 43 651 798 |
+| › 02.22 – Remboursement des réductions de transport accordées aux invalides | Prévision LFI |  | 1 680 000 | 1 680 000 |  | 1 680 000 | 1 680 000 |
+| + | Consommation |  | 2 351 987 | 2 351 987 |  | 2 351 987 | 2 351 987 |
+| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides | Prévision LFI |  | 80 849 642 | 80 849 642 |  | 80 849 642 | 80 849 642 |
+| + | Consommation |  | 80 319 099 | 80 319 099 |  | 80 319 099 | 80 319 099 |
+| › 02.24 – PMI et allocations rattachées | Prévision LFI |  | 690 347 441 | 690 347 441 |  | 690 347 441 | 690 347 441 |
+| + | Consommation |  | 719 893 487 | 719 893 487 |  | 719 893 487 | 719 893 487 |
+| › 02.25 – Institution nationale des invalides : subventions | Prévision LFI |  | 14 435 227 | 14 435 227 |  | 23 595 227 | 23 595 227 |
+| + | Consommation |  | 32 478 714 | 32 478 714 |  | 20 967 909 | 20 967 909 |
+| 03 – Reconnaissance envers le monde combattant | Prévision LFI |  | 823 365 041 | 823 365 041 |  | 823 365 041 | 823 365 041 |
+| + | Consommation |  | 836 788 851 | 836 788 851 |  | 836 788 851 | 836 788 851 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI |  | 194 955 926 | 194 955 926 |  | 194 955 926 | 194 955 926 |
+| + | Consommation |  | 207 460 777 | 207 460 777 |  | 207 460 777 | 207 460 777 |
+| › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI |  | 360 000 | 360 000 |  | 360 000 | 360 000 |
+| + | Consommation |  | 543 870 | 543 870 |  | 543 870 | 543 870 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + | Consommation |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI |  | 29 000 000 | 29 000 000 |  | 29 000 000 | 29 000 000 |
+| + | Consommation |  | 25 800 000 | 25 800 000 |  | 25 800 000 | 25 800 000 |
+| › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI |  | 62 560 485 | 62 560 485 |  | 62 560 485 | 62 560 485 |
+| + | Consommation |  | 62 560 485 | 62 560 485 |  | 62 560 485 | 62 560 485 |
+| › 03.38 – Allocation de reconnaissance du combattant | Prévision LFI |  | 536 438 630 | 536 438 630 |  | 536 438 630 | 536 438 630 |
+| + | Consommation |  | 540 373 719 | 540 373 719 |  | 540 373 719 | 540 373 719 |
+| 07 – Actions en faveur des rapatriés | Prévision LFI |  | 112 202 301 | 112 202 301 |  | 112 202 301 | 112 202 301 |
+| + | Consommation |  | 109 694 301 | 109 694 301 |  | 109 694 301 | 109 694 301 |
+| 08 – Liens armées-jeunesse | Prévision LFI |  | 26 085 874 | 47 734 874 |  | 26 085 874 | 47 734 874 |
+| + | Consommation |  | 36 949 900 | 36 949 900 |  | 34 848 622 | 34 848 622 |
+| 09 – Politique de mémoire | Prévision LFI |  | 42 429 366 | 42 504 366 |  | 42 429 366 | 42 504 366 |
+| + | Consommation |  | 33 754 332 | 33 754 332 |  | 33 677 229 | 33 677 229 |
+| › 09.01 – Mémoire & patrimoine mémoriel | Prévision LFI |  | 40 690 000 | 40 765 000 |  | 40 690 000 | 40 765 000 |
+| + | Consommation |  | 32 014 966 | 32 014 966 |  | 31 937 863 | 31 937 863 |
+| › 09.02 – Conseil national des communes compagnons de la libération - Subventions | Prévision LFI |  | 1 739 366 | 1 739 366 |  | 1 739 366 | 1 739 366 |
+| + | Consommation |  | 1 739 366 | 1 739 366 |  | 1 739 366 | 1 739 366 |
+| Total des crédits prévus en LFI * |  | 0 | 1 830 156 624 | 1 830 156 624 | 0 | 1 839 316 624 | 1 839 316 624 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+85 358 455 | \+85 358 455 |  | \+66 226 128 | \+66 226 128 |
+| Total des crédits ouverts |  | 0 | 1 915 515 079 | 1 915 515 079 | 0 | 1 905 542 752 | 1 905 542 752 |
+| Total des crédits consommés |  | 0 | 1 895 894 302 | 1 895 894 302 | 0 | 1 882 193 283 | 1 882 193 283 |
+| Crédits ouverts - crédits consommés |  |  | \+19 620 777 | \+19 620 777 |  | \+23 349 469 | \+23 349 469 |
 
 * hors FdC et AdP pour les montants de la LFI AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNEE 2024 (EN M€)
 <!-- /tableau -->
@@ -3234,21 +3231,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p082-t151 pages=82 unite="(en milliers d'euros)" -->
+<!-- tableau id=p082-t151 pages=82 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses générales | 0 | 2 872 | 2 952 | 0 | 0 | 0 | 0 | 2 872 | 2 952 |
-| + | 0 | 2 446 | 2 391 | 0 | 0 | 0 | 0 | 2 446 | 2 391 |
-| Dépenses médicales | 0 | 6 097 | 6 097 | 0 | 0 | 17 036 | 16 069 | 23 133 | 22 167 |
-| + | 0 | 5 583 | 5 274 | 0 | 0 | 3 352 | 6 881 | 8 935 | 12 155 |
-| Études et formations | 0 | 596 | 596 | 0 | 0 | 41 | 41 | 636 | 636 |
-| + | 0 | 583 | 512 | 0 | 0 | 41 | 86 | 624 | 598 |
-| Ressources humaines | 31 800 | 0 | 0 | 0 | 0 | 0 | 0 | 31 800 | 31 800 |
-| + | 30 397 | 0 | 0 | 0 | 0 | 0 | 0 | 30 397 | 30 397 |
-| Total | 31 800 | 9 565 | 9 645 | 0 | 0 | 17 076 | 16 110 | 58 441 | 57 555 |
-| + | 30 397 | 8 612 | 8 177 | 0 | 0 | 3 393 | 6 968 | 42 402 | 45 542 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses générales | Budget initial | 0 | 2 872 | 2 952 | 0 | 0 | 0 | 0 | 2 872 | 2 952 |
+| + | Compte financier * | 0 | 2 446 | 2 391 | 0 | 0 | 0 | 0 | 2 446 | 2 391 |
+| Dépenses médicales | Budget initial | 0 | 6 097 | 6 097 | 0 | 0 | 17 036 | 16 069 | 23 133 | 22 167 |
+| + | Compte financier * | 0 | 5 583 | 5 274 | 0 | 0 | 3 352 | 6 881 | 8 935 | 12 155 |
+| Études et formations | Budget initial | 0 | 596 | 596 | 0 | 0 | 41 | 41 | 636 | 636 |
+| + | Compte financier * | 0 | 583 | 512 | 0 | 0 | 41 | 86 | 624 | 598 |
+| Ressources humaines | Budget initial | 31 800 | 0 | 0 | 0 | 0 | 0 | 0 | 31 800 | 31 800 |
+| + | Compte financier * | 30 397 | 0 | 0 | 0 | 0 | 0 | 0 | 30 397 | 30 397 |
+| Total | Budget initial | 31 800 | 9 565 | 9 645 | 0 | 0 | 17 076 | 16 110 | 58 441 | 57 555 |
+| + | Compte financier * | 30 397 | 8 612 | 8 177 | 0 | 0 | 3 393 | 6 968 | 42 402 | 45 542 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -3466,29 +3463,27 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p087-t151 pages=87 unite="(en milliers d'euros)" -->
+<!-- tableau id=p087-t151 pages=87 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action en faveur des rapatriés | 2 021 | 341 | 515 | 42 090 | 42 097 | 0 | 0 | 44 452 | 44 632 |
-| + | 1 960 | 293 | 427 | 58 404 | 58 405 | 0 | 0 | 60 657 | 60 792 |
-| Action mémorielle | 8 588 | 11 084 | 11 349 | 1 440 | 1 596 | 0 | 0 | 21 112 | 21 533 |
-| + | 8 329 | 5 065 | 8 126 | 1 491 | 1 440 | 0 | 0 | 14 885 | 17 895 |
-| Action sociale | 9 599 | 1 195 | 1 373 | 25 500 | 25 500 | 21 | 21 | 36 315 | 36 492 |
-| + | 9 309 | 1 026 | 1 139 | 28 533 | 28 790 | 2 | 2 | 38 870 | 39 239 |
-| Droit à réparation et reconnaissance | 9 599 | 1 195 | 1 373 | 0 | 0 | 0 | 0 | 10 794 | 10 971 |
-| + | 9 309 | 1 026 | 1 139 | 0 | 0 | 0 | 0 | 10 335 | 10 447 |
-| Relations institutionnelles et | 5 557 | 683 | 858 | 0 | 0 | 0 | 0 | 6 240 | 6 415 |
-| + | 5 389 | 586 | 712 | 0 | 0 | 0 | 0 | 5 976 | 6 101 |
-| associatives |  |  |  |  |  |  |  |  |  |
-| Réparation des préjudices subis par les | 200 | 100 | 100 | 66 310 | 66 310 | 0 | 0 | 66 610 | 66 610 |
-| + | 400 | 44 | 57 | 56 170 | 59 707 | 0 | 0 | 56 613 | 60 164 |
-| rapatriés LES HARKIS |  |  |  |  |  |  |  |  |  |
-| Soutien | 15 156 | 13 655 | 13 040 | 0 | 0 | 855 | 1 005 | 29 666 | 29 201 |
-| + | 14 698 | 11 726 | 10 816 | 0 | 0 | 943 | 914 | 27 367 | 26 429 |
-| Total | 50 720 | 28 253 | 28 607 | 135 340 | 135 503 | 876 | 1 026 | 215 189 | 215 856 |
-| + | 49 394 | 19 766 | 22 415 | 144 598 | 148 342 | 945 | 916 | 214 702 | 221 067 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action en faveur des rapatriés | Budget initial | 2 021 | 341 | 515 | 42 090 | 42 097 | 0 | 0 | 44 452 | 44 632 |
+| + | Compte financier * | 1 960 | 293 | 427 | 58 404 | 58 405 | 0 | 0 | 60 657 | 60 792 |
+| Action mémorielle | Budget initial | 8 588 | 11 084 | 11 349 | 1 440 | 1 596 | 0 | 0 | 21 112 | 21 533 |
+| + | Compte financier * | 8 329 | 5 065 | 8 126 | 1 491 | 1 440 | 0 | 0 | 14 885 | 17 895 |
+| Action sociale | Budget initial | 9 599 | 1 195 | 1 373 | 25 500 | 25 500 | 21 | 21 | 36 315 | 36 492 |
+| + | Compte financier * | 9 309 | 1 026 | 1 139 | 28 533 | 28 790 | 2 | 2 | 38 870 | 39 239 |
+| Droit à réparation et reconnaissance | Budget initial | 9 599 | 1 195 | 1 373 | 0 | 0 | 0 | 0 | 10 794 | 10 971 |
+| + | Compte financier * | 9 309 | 1 026 | 1 139 | 0 | 0 | 0 | 0 | 10 335 | 10 447 |
+| Relations institutionnelles et associatives | Budget initial | 5 557 | 683 | 858 | 0 | 0 | 0 | 0 | 6 240 | 6 415 |
+| + | Compte financier * | 5 389 | 586 | 712 | 0 | 0 | 0 | 0 | 5 976 | 6 101 |
+| Réparation des préjudices subis par les rapatriés LES HARKIS | Budget initial | 200 | 100 | 100 | 66 310 | 66 310 | 0 | 0 | 66 610 | 66 610 |
+| + | Compte financier * | 400 | 44 | 57 | 56 170 | 59 707 | 0 | 0 | 56 613 | 60 164 |
+| Soutien | Budget initial | 15 156 | 13 655 | 13 040 | 0 | 0 | 855 | 1 005 | 29 666 | 29 201 |
+| + | Compte financier * | 14 698 | 11 726 | 10 816 | 0 | 0 | 943 | 914 | 27 367 | 26 429 |
+| Total | Budget initial | 50 720 | 28 253 | 28 607 | 135 340 | 135 503 | 876 | 1 026 | 215 189 | 215 856 |
+| + | Compte financier * | 49 394 | 19 766 | 22 415 | 144 598 | 148 342 | 945 | 916 | 214 702 | 221 067 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -3704,17 +3699,17 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p092-t151 pages=92 unite="(en milliers d'euros)" -->
+<!-- tableau id=p092-t151 pages=92 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SSMusée | 396 | 405 | 405 | 0 | 0 | 95 | 95 | 896 | 896 |
-| + | 355 | 535 | 535 | 0 | 0 | 211 | 211 | 1 101 | 1 101 |
-| Support | 611 | 537 | 567 | 0 | 0 | 638 | 638 | 1 785 | 1 815 |
-| + | 622 | 403 | 403 | 0 | 0 | 229 | 229 | 1 253 | 1 253 |
-| Total | 1 007 | 942 | 972 | 0 | 0 | 733 | 733 | 2 681 | 2 711 |
-| + | 976 | 938 | 938 | 0 | 0 | 440 | 440 | 2 355 | 2 355 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SSMusée | Budget initial | 396 | 405 | 405 | 0 | 0 | 95 | 95 | 896 | 896 |
+| + | Compte financier * | 355 | 535 | 535 | 0 | 0 | 211 | 211 | 1 101 | 1 101 |
+| Support | Budget initial | 611 | 537 | 567 | 0 | 0 | 638 | 638 | 1 785 | 1 815 |
+| + | Compte financier * | 622 | 403 | 403 | 0 | 0 | 229 | 229 | 1 253 | 1 253 |
+| Total | Budget initial | 1 007 | 942 | 972 | 0 | 0 | 733 | 733 | 2 681 | 2 711 |
+| + | Compte financier * | 976 | 938 | 938 | 0 | 0 | 440 | 440 | 2 355 | 2 355 |
 
 * Voté
 <!-- /tableau -->

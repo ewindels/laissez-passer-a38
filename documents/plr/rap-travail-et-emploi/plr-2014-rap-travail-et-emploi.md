@@ -2449,19 +2449,19 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 #### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p069-t599 pages=69 -->
+<!-- tableau id=p069-t599 pages=69 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EPIDe - Etablissement public d'insertion de la défense |  | 951 | 0 | 0 |  | 938 | 0 | 0 |  | 926 |  |  |
-| + |  | 0 |  |  |  | 936 |  |  |  | 917 |  |  |
-| Fonds de solidarité |  | 15 |  |  |  | 15 |  |  |  | 13 |  |  |
-| + |  | 15 |  |  |  | 15 |  |  |  | 13 |  |  |
-| Pôle emploi |  | 46 094 | 3 219 |  |  | 46 742 | 2 680 |  |  | 46 634 | 3 486 | 1 372 |
-| + |  | 46 094 | 3 219 |  |  | 46 742 | 2 680 |  |  | 46 634 | 3 486 | 1 372 |
-| Total ETP |  | 47 060 | 3 219 | 0 |  | 47 695 | 2 680 | 0 |  | 47 573 | 3 486 | 1 372 |
-| Total ETPT |  | 46 109 | 3 219 |  |  | 47 693 | 2 680 |  |  | 47 564 | 3 486 | 1 372 |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EPIDe - Etablissement public d'insertion de la défense | ETP |  | 951 | 0 | 0 |  | 938 | 0 | 0 |  | 926 |  |  |
+| + | ETPT |  | 0 |  |  |  | 936 |  |  |  | 917 |  |  |
+| Fonds de solidarité | ETP |  | 15 |  |  |  | 15 |  |  |  | 13 |  |  |
+| + | ETPT |  | 15 |  |  |  | 15 |  |  |  | 13 |  |  |
+| Pôle emploi | ETP |  | 46 094 | 3 219 |  |  | 46 742 | 2 680 |  |  | 46 634 | 3 486 | 1 372 |
+| + | ETPT |  | 46 094 | 3 219 |  |  | 46 742 | 2 680 |  |  | 46 634 | 3 486 | 1 372 |
+| Total ETP |  |  | 47 060 | 3 219 | 0 |  | 47 695 | 2 680 | 0 |  | 47 573 | 3 486 | 1 372 |
+| Total ETPT |  |  | 46 109 | 3 219 |  |  | 47 693 | 2 680 |  |  | 47 564 | 3 486 | 1 372 |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.

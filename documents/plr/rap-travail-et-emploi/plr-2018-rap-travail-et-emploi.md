@@ -152,21 +152,21 @@ Le chantier de restructuration des branches s’est poursuivi en 2018 avec un ac
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p011-t165 pages=11 unite="(en millions d’euros)" -->
+<!-- tableau id=p011-t165 pages=11 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Prévision | 2018 Exécution |
-| --- | --- | --- |
-| Initiative 11 : Former et accompagner vers l’emploi 1 million de chômeurs faiblement qualifiés | 515 | 482 |
-| + | 503 | 464 |
-| › Plan d'investissement dans les compétences (Édifier une société de compétences) | 515 | 482 |
-| + | 503 | 464 |
-| Initiative 12 : Former et accompagner vers l’emploi 1 million de jeunes décrocheurs | 1 002 | 917 |
-| + | 678 | 392 |
-| › Plan d'investissement dans les compétences (Édifier une société de compétences) | 1 002 | 917 |
-| + | 678 | 392 |
-| Total | 1 516 | 1 398 |
-| + | 1 181 | 856 |
+| Initiative / Action GPI |  | 2018 Prévision | 2018 Exécution |
+| --- | --- | --- | --- |
+| Initiative 11 : Former et accompagner vers l’emploi 1 million de chômeurs faiblement qualifiés | AE | 515 | 482 |
+| + | CP | 503 | 464 |
+| › Plan d'investissement dans les compétences (Édifier une société de compétences) | AE | 515 | 482 |
+| + | CP | 503 | 464 |
+| Initiative 12 : Former et accompagner vers l’emploi 1 million de jeunes décrocheurs | AE | 1 002 | 917 |
+| + | CP | 678 | 392 |
+| › Plan d'investissement dans les compétences (Édifier une société de compétences) | AE | 1 002 | 917 |
+| + | CP | 678 | 392 |
+| Total | AE | 1 516 | 1 398 |
+| + | CP | 1 181 | 856 |
 <!-- /tableau -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION

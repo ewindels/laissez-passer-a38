@@ -2789,23 +2789,23 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p091-t541 pages=91 unite="(en milliers d’euros)" -->
+<!-- tableau id=p091-t541 pages=91 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Information des publics | 1 088 |  | 10 475 | 624 | 26 | 12 213 |
-| + | 1 008 |  | 9 685 | 462 | 0 | 11 155 |
-| Pilotage et support | 4 503 |  | 6 925 | 80 | 623 | 12 131 |
-| + | 4 596 |  | 7 065 | 64 | 780 | 12 505 |
-| Qualité des soins | 2 188 |  | 3 865 | 9 064 | 0 | 15 117 |
-| + | 2 210 |  | 1 606 | 7 839 | 0 | 11 655 |
-| Recherche | 3 342 |  | 1 520 | 48 553 | 16 | 53 431 |
-| + | 2 684 |  | 659 | 42 331 | 0 | 45 674 |
-| Santé publique | 2 716 |  | 3 258 | 6 918 |  | 12 892 |
-| + | 2 402 |  | 1 185 | 6 253 |  | 9 840 |
-| Total des crédits prévus | 13 837 |  | 26 043 | 65 239 | 665 | 105 784 |
-| Total des crédits consommés | 12 900 |  | 20 200 | 56 949 | 780 | 90 829 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Information des publics | Prévision | 1 088 |  | 10 475 | 624 | 26 | 12 213 |
+| + | Consommation | 1 008 |  | 9 685 | 462 | 0 | 11 155 |
+| Pilotage et support | Prévision | 4 503 |  | 6 925 | 80 | 623 | 12 131 |
+| + | Consommation | 4 596 |  | 7 065 | 64 | 780 | 12 505 |
+| Qualité des soins | Prévision | 2 188 |  | 3 865 | 9 064 | 0 | 15 117 |
+| + | Consommation | 2 210 |  | 1 606 | 7 839 | 0 | 11 655 |
+| Recherche | Prévision | 3 342 |  | 1 520 | 48 553 | 16 | 53 431 |
+| + | Consommation | 2 684 |  | 659 | 42 331 | 0 | 45 674 |
+| Santé publique | Prévision | 2 716 |  | 3 258 | 6 918 |  | 12 892 |
+| + | Consommation | 2 402 |  | 1 185 | 6 253 |  | 9 840 |
+| Total des crédits prévus |  | 13 837 |  | 26 043 | 65 239 | 665 | 105 784 |
+| Total des crédits consommés |  | 12 900 |  | 20 200 | 56 949 | 780 | 90 829 |
 <!-- /tableau -->
 
 <!-- p. 92 -->

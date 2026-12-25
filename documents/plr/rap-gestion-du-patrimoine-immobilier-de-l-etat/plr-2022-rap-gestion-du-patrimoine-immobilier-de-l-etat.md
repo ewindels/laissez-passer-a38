@@ -195,17 +195,17 @@ En 2022, il n’a pas été acté d’évolution de la réglementation ou de l�
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p010-t510 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t510 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Verdissement | 0 | 0 |
-| + | 0 | 1 |
-| 723 Opérations immobilières et entretien des bâtiments de l'État | 0 | 0 |
-| + | 0 | 1 |
-| Total | 0 | 0 |
-| + | 0 | 1 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Verdissement | AE | 0 | 0 |
+| + | CP | 0 | 1 |
+| 723 Opérations immobilières et entretien des bâtiments de l'État | AE | 0 | 0 |
+| + | CP | 0 | 1 |
+| Total | AE | 0 | 0 |
+| + | CP | 0 | 1 |
 <!-- /tableau -->
 
 La dépense de crédits dédiés au plan de relance est résiduelle, aucune opération relance n’ayant été programmée sur le programme 723 en 2022.

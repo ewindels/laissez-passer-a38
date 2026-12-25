@@ -2704,15 +2704,15 @@ L’action sociale de la mission Justice est entièrement financée par le progr
 
 La construction du futur palais de justice de Paris répond, d’une part, à l’éclatement actuel des services du tribunal de grande instance de Paris, dispersé sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Le bâtiment du futur palais de justice de Paris accueillera le tribunal de grande instance de Paris, le service du procureur financier à compétence nationale, le tribunal de police, les tribunaux d’instance parisiens, les services de l’officier du ministère public.
 
-<!-- tableau id=p068-t279 pages=68 unite="(en euros)" -->
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 1 203 700 000 | 986 100 000 | 0 | -96 600 000 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 280 303 | 719 252 677 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 007 189 | 951 430 509 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 007 198 | 951 430 509 |
-| Financement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 724 460 | 630 085 522 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 724 460 | 630 085 522 |
+<!-- tableau id=p068-t279 pages=68 unite="(en euros)" lignes=AE|CP -->
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 1 203 700 000 | 986 100 000 | 0 | -96 600 000 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 280 303 | 719 252 677 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 007 189 | 951 430 509 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 007 198 | 951 430 509 |
+| Financement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 724 460 | 630 085 522 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 724 460 | 630 085 522 |
 <!-- /tableau -->
 
 À la signature intervenue le 15 février 2012 du contrat de partenariat public-privé destiné au financement de ce projet immobilier, la somme de 986,1 M€ a été engagée. Les premiers versements de CP interviendront en 2017, lors de la prise de possession du bâtiment. À la suite de la fixation contractuelle des taux du contrat de partenariat, intervenue le 28 mai 2014, un retrait de 96,6 M€   d’autorisations d’engagement a été effectué, ramenant la somme des AE du contrat de partenariat à 889,5 M€. À compter de la date de prise de possession, une partie des AE (164,0 M€), correspondant aux indemnités de dédit et aux aléas après signature prévus dans le contrat, bien que restant actuellement engagée, sera retraitée et ne fera donc pas, en principe, l’objet d’une couverture en CP (cf. la partie « suivi des crédits de paiement associés à la consommation des autorisations d’engagements (hors titre 2) »).
@@ -2721,17 +2721,17 @@ Le début de l’année 2015 a été marqué par le lancement des travaux de gro
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-<!-- tableau id=p068-t625 pages=68 unite="(en euros)" -->
+<!-- tableau id=p068-t625 pages=68 unite="(en euros)" lignes=AE|CP -->
 La construction du palais de justice de Caen permet de reloger le tribunal de grande instance et le tribunal d’instance dans un bâtiment sur le site de la presqu’île à Caen.
 
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 105 200 000 | 43 100 000 | 0 | -3 000 000 | 0 | -57 145 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 660 947 | 222 872 | 597 163 | 1 631 660 | 35 170 304 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 529 301 | 557 773 | 1 377 043 | 1 472 173 | 49 343 590 |
-| + | 0 | 0 | 0 | 0 | 529 301 | 557 773 | 1 377 043 | 1 472 173 | 49 343 590 |
-| Financement | 0 | 0 | 0 | 0 | 374 133 | 762 208 | 2 010 403 | 1 975 905 | 29 665 408 |
-| + | 0 | 0 | 0 | 0 | 374 133 | 762 208 | 2 010 403 | 1 975 905 | 29 665 408 |
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 105 200 000 | 43 100 000 | 0 | -3 000 000 | 0 | -57 145 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 660 947 | 222 872 | 597 163 | 1 631 660 | 35 170 304 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 529 301 | 557 773 | 1 377 043 | 1 472 173 | 49 343 590 |
+| + | CP | 0 | 0 | 0 | 0 | 529 301 | 557 773 | 1 377 043 | 1 472 173 | 49 343 590 |
+| Financement | AE | 0 | 0 | 0 | 0 | 374 133 | 762 208 | 2 010 403 | 1 975 905 | 29 665 408 |
+| + | CP | 0 | 0 | 0 | 0 | 374 133 | 762 208 | 2 010 403 | 1 975 905 | 29 665 408 |
 <!-- /tableau -->
 
 À la signature du contrat de partenariat public privé intervenue le 18 décembre 2012, la somme de 43,1 M€ d’AE a été engagée. À la suite de la fixation contractuelle des taux du contrat de partenariat, intervenue le 21 janvier 2014, un retrait de 3,0 M€ d’AE a été effectué, ramenant la somme des autorisations d’engagement du contrat de partenariat à 40,1 M€. La prise de possession du bâtiment est intervenue comme prévu le 16 juillet 2015 et les premiers loyers ont été réglés en 2015. Une partie des AE (4,0 M€), correspondant aux indemnités de dédit prévues dans le contrat, bien que restant actuellement engagée, doit être retraitée annuellement et ne fera donc pas, en principe, l’objet d’une couverture en CP (cf. la partie « suivi des crédits de paiement associés à la consommation des autorisations d’engagements (hors titre 2) »). En 2015, 0,06 M€ d’AE ont ainsi été désengagées.
@@ -10914,19 +10914,19 @@ La différence entre les dépenses de catégorie 32 et le total des subventions 
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p275-t488 pages=275 -->
+<!-- tableau id=p275-t488 pages=275 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| APIJ - Agence publique pour l'immobilier de la Justice |  | 109 108 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 107 | 2 | 2 |  | 104 | 2 | 2 |
-| EPPJP - Etablissement Public du Palais de Justice de Paris |  | 0 0 | 0 0 | 0 0 |  |  |  |  |  |  |  |  |
-|  | 0 |  |  |  |  |  |  |  |  |  |  |  |
-| Mission de recherche "Droit et Justice" |  | 0 0 | 0 0 | 0 0 |  |  |  |  |  |  |  |  |
-|  | 3 |  |  |  | 5 | 1 |  |  | 5 | 0 | 0 | 0 |
-| Total ETP Total ETPT |  | 109 108 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
-| + | 3 |  |  |  | 5 | 108 | 2 | 2 | 5 | 104 | 2 | 2 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| APIJ - Agence publique pour l'immobilier de la Justice | ETP |  | 109 108 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 107 | 2 | 2 |  | 104 | 2 | 2 |
+| EPPJP - Etablissement Public du Palais de Justice de Paris | ETP |  | 0 0 | 0 0 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 0 |  |  |  |  |  |  |  |  |  |  |  |
+| Mission de recherche "Droit et Justice" | ETP |  | 0 0 | 0 0 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 3 |  |  |  | 5 | 1 |  |  | 5 | 0 | 0 | 0 |
+| Total ETP Total ETPT | ETP |  | 109 108 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
+| + | ETPT | 3 |  |  |  | 5 | 108 | 2 | 2 | 5 | 104 | 2 | 2 |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.

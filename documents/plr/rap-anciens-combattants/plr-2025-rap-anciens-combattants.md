@@ -3099,21 +3099,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p079-t424 pages=79 unite="(en milliers d'euros)" -->
+<!-- tableau id=p079-t424 pages=79 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses générales | 0 | 2 703 | 2 703 | 0 | 0 | 281 | 281 | 2 985 | 2 985 |
-| + | 0 | 5 833 | 5 823 | 0 | 0 | 5 002 | 8 188 | 10 836 | 14 012 |
-| Dépenses médicales | 0 | 6 034 | 6 034 | 0 | 0 | 22 976 | 25 055 | 29 010 | 31 089 |
-| + | 0 | 2 879 | 2 822 | 0 | 0 | 30 | 76 | 2 909 | 2 898 |
-| Études et formations | 0 | 864 | 864 | 0 | 0 | 84 | 84 | 948 | 948 |
-| + | 0 | 513 | 506 | 0 | 0 | 117 | 147 | 630 | 654 |
-| Ressources humaines | 31 147 | 0 | 0 | 0 | 0 | 0 | 0 | 31 147 | 31 147 |
-| + | 30 063 | 0 | 0 | 0 | 0 | 0 | 0 | 30 063 | 30 063 |
-| Total | 31 147 | 9 602 | 9 602 | 0 | 0 | 23 341 | 25 419 | 64 089 | 66 168 |
-| + | 30 063 | 9 225 | 9 152 | 0 | 0 | 5 149 | 8 412 | 44 437 | 47 627 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses générales | Budget initial | 0 | 2 703 | 2 703 | 0 | 0 | 281 | 281 | 2 985 | 2 985 |
+| + | Compte financier * | 0 | 5 833 | 5 823 | 0 | 0 | 5 002 | 8 188 | 10 836 | 14 012 |
+| Dépenses médicales | Budget initial | 0 | 6 034 | 6 034 | 0 | 0 | 22 976 | 25 055 | 29 010 | 31 089 |
+| + | Compte financier * | 0 | 2 879 | 2 822 | 0 | 0 | 30 | 76 | 2 909 | 2 898 |
+| Études et formations | Budget initial | 0 | 864 | 864 | 0 | 0 | 84 | 84 | 948 | 948 |
+| + | Compte financier * | 0 | 513 | 506 | 0 | 0 | 117 | 147 | 630 | 654 |
+| Ressources humaines | Budget initial | 31 147 | 0 | 0 | 0 | 0 | 0 | 0 | 31 147 | 31 147 |
+| + | Compte financier * | 30 063 | 0 | 0 | 0 | 0 | 0 | 0 | 30 063 | 30 063 |
+| Total | Budget initial | 31 147 | 9 602 | 9 602 | 0 | 0 | 23 341 | 25 419 | 64 089 | 66 168 |
+| + | Compte financier * | 30 063 | 9 225 | 9 152 | 0 | 0 | 5 149 | 8 412 | 44 437 | 47 627 |
 
 * Voté
 <!-- /tableau -->
@@ -3347,31 +3347,29 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p085-t151 pages=85 unite="(en milliers d'euros)" -->
+<!-- tableau id=p085-t151 pages=85 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action en faveur des rapatriés | 2 030 | 351 | 477 | 57 030 | 57 030 | 0 | 0 | 59 411 | 59 537 |
-| + | 1 492 | 208 | 163 | 56 522 | 56 506 | 0 | 0 | 58 221 | 58 161 |
-| Action mémorielle | 8 626 | 11 716 | 10 321 | 1 859 | 1 960 | 0 | 0 | 22 201 | 20 906 |
-| + | 16 413 | 8 210 | 4 986 | 2 543 | 2 396 | 0 | 0 | 27 166 | 23 795 |
-| Action sociale | 9 641 | 1 229 | 1 273 | 27 239 | 27 239 | 0 | 0 | 38 109 | 38 153 |
-| + | 10 444 | 1 539 | 1 204 | 26 326 | 25 925 | 2 | 2 | 38 312 | 37 575 |
-| Droit à réparation et reconnaissance | 9 641 | 1 229 | 1 273 | 0 | 0 | 0 | 0 | 10 870 | 10 913 |
-| + | 5 968 | 865 | 684 | 0 | 0 | 0 | 0 | 6 833 | 6 652 |
-| Relations institutionnelles et | 5 581 | 702 | 796 | 0 | 0 | 0 | 0 | 6 284 | 6 377 |
-| + | 4 974 | 675 | 521 | 0 | 0 | 0 | 0 | 5 648 | 5 494 |
-| associatives |  |  |  |  |  |  |  |  |  |
-| Réparation des préjudices subis par les | 200 | 100 | 100 | 66 191 | 66 201 | 0 | 0 | 66 491 | 66 501 |
-| + | 384 | 9 | 9 | 76 665 | 62 489 | 0 | 0 | 77 058 | 62 882 |
-| harkis |  |  |  |  |  |  |  |  |  |
-| Soutien | 14 972 | 9 739 | 6 347 | 0 | 0 | 841 | 1 056 | 25 552 | 22 375 |
-| + | 10 174 | 7 981 | 8 059 | 0 | 0 | 775 | 915 | 18 929 | 19 147 |
-| Soutien ATHOS (Aides aux blessés) | 250 | 4 307 | 5 745 | 0 | 0 | 0 | 0 | 4 557 | 5 995 |
-| + | 271 | 6 028 | 5 645 | 0 | 0 | 0 | 0 | 6 299 | 5 916 |
-| Total | 50 940 | 29 373 | 26 331 | 152 319 | 152 430 | 841 | 1 056 | 233 473 | 230 757 |
-| + | 50 120 | 25 514 | 21 270 | 162 056 | 147 316 | 776 | 916 | 238 466 | 219 622 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action en faveur des rapatriés | Budget initial | 2 030 | 351 | 477 | 57 030 | 57 030 | 0 | 0 | 59 411 | 59 537 |
+| + | Compte financier * | 1 492 | 208 | 163 | 56 522 | 56 506 | 0 | 0 | 58 221 | 58 161 |
+| Action mémorielle | Budget initial | 8 626 | 11 716 | 10 321 | 1 859 | 1 960 | 0 | 0 | 22 201 | 20 906 |
+| + | Compte financier * | 16 413 | 8 210 | 4 986 | 2 543 | 2 396 | 0 | 0 | 27 166 | 23 795 |
+| Action sociale | Budget initial | 9 641 | 1 229 | 1 273 | 27 239 | 27 239 | 0 | 0 | 38 109 | 38 153 |
+| + | Compte financier * | 10 444 | 1 539 | 1 204 | 26 326 | 25 925 | 2 | 2 | 38 312 | 37 575 |
+| Droit à réparation et reconnaissance | Budget initial | 9 641 | 1 229 | 1 273 | 0 | 0 | 0 | 0 | 10 870 | 10 913 |
+| + | Compte financier * | 5 968 | 865 | 684 | 0 | 0 | 0 | 0 | 6 833 | 6 652 |
+| Relations institutionnelles et associatives | Budget initial | 5 581 | 702 | 796 | 0 | 0 | 0 | 0 | 6 284 | 6 377 |
+| + | Compte financier * | 4 974 | 675 | 521 | 0 | 0 | 0 | 0 | 5 648 | 5 494 |
+| Réparation des préjudices subis par les harkis | Budget initial | 200 | 100 | 100 | 66 191 | 66 201 | 0 | 0 | 66 491 | 66 501 |
+| + | Compte financier * | 384 | 9 | 9 | 76 665 | 62 489 | 0 | 0 | 77 058 | 62 882 |
+| Soutien | Budget initial | 14 972 | 9 739 | 6 347 | 0 | 0 | 841 | 1 056 | 25 552 | 22 375 |
+| + | Compte financier * | 10 174 | 7 981 | 8 059 | 0 | 0 | 775 | 915 | 18 929 | 19 147 |
+| Soutien ATHOS (Aides aux blessés) | Budget initial | 250 | 4 307 | 5 745 | 0 | 0 | 0 | 0 | 4 557 | 5 995 |
+| + | Compte financier * | 271 | 6 028 | 5 645 | 0 | 0 | 0 | 0 | 6 299 | 5 916 |
+| Total | Budget initial | 50 940 | 29 373 | 26 331 | 152 319 | 152 430 | 841 | 1 056 | 233 473 | 230 757 |
+| + | Compte financier * | 50 120 | 25 514 | 21 270 | 162 056 | 147 316 | 776 | 916 | 238 466 | 219 622 |
 
 * Voté
 <!-- /tableau -->
@@ -3577,17 +3575,17 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p090-t151 pages=90 unite="(en milliers d'euros)" -->
+<!-- tableau id=p090-t151 pages=90 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Musée | 400 | 195 | 195 | 0 | 0 | 523 | 523 | 1 118 | 1 118 |
-| + | 363 | 50 | 50 | 0 | 0 | 57 | 57 | 470 | 470 |
-| Support | 656 | 727 | 757 | 0 | 0 | 73 | 73 | 1 456 | 1 486 |
-| + | 679 | 761 | 760 | 0 | 0 | 341 | 341 | 1 780 | 1 780 |
-| Total | 1 056 | 921 | 951 | 0 | 0 | 596 | 596 | 2 573 | 2 603 |
-| + | 1 042 | 811 | 810 | 0 | 0 | 398 | 398 | 2 250 | 2 250 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Musée | Budget initial | 400 | 195 | 195 | 0 | 0 | 523 | 523 | 1 118 | 1 118 |
+| + | Compte financier * | 363 | 50 | 50 | 0 | 0 | 57 | 57 | 470 | 470 |
+| Support | Budget initial | 656 | 727 | 757 | 0 | 0 | 73 | 73 | 1 456 | 1 486 |
+| + | Compte financier * | 679 | 761 | 760 | 0 | 0 | 341 | 341 | 1 780 | 1 780 |
+| Total | Budget initial | 1 056 | 921 | 951 | 0 | 0 | 596 | 596 | 2 573 | 2 603 |
+| + | Compte financier * | 1 042 | 811 | 810 | 0 | 0 | 398 | 398 | 2 250 | 2 250 |
 
 * Voté
 <!-- /tableau -->

@@ -347,13 +347,13 @@ Depuis 2016, la DIE a entrepris une politique de dynamisation des redevances de 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p015-t659 pages=15 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 480 000 000 | 480 000 000 |  | 480 000 000 | 340 000 000 |
-| + | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
-| › Autres dépenses (Hors titre 2) | 480 000 000 | 480 000 000 |  | 480 000 000 | 340 000 000 |
-| + | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
+<!-- tableau id=p015-t659 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | AE | 480 000 000 | 480 000 000 |  | 480 000 000 | 340 000 000 |
+| + | CP | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 480 000 000 | 480 000 000 |  | 480 000 000 | 340 000 000 |
+| + | CP | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

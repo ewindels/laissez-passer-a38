@@ -216,23 +216,23 @@ L'année 2019 sera en outre caractérisée par le renforcement de la lutte contr
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p011-t576 pages=11 unite="(en millions d’euros)" -->
+<!-- tableau id=p011-t576 pages=11 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Exécution au 30 juin 2018 | 2019 |
-| --- | --- | --- |
-| Initiative 11 : Former et accompagner vers l’emploi 1 million de chômeurs faiblement qualifiés | 308 | 586 |
-| + | 245 | 579 |
-| › Plan d'investissement dans les compétences - P102 (Édifier une société de compétences) | 308 | 586 |
-| + | 245 | 579 |
-| Initiative 12 : Former et accompagner vers l’emploi 1 million de jeunes décrocheurs | 542 | 860 |
-| + | 54 | 400 |
-| › Plan d'investissement dans les compétences - P103 (Édifier une société de compétences) | 542 | 849 |
-| + | 54 | 388 |
-| › Plan d'investissement dans les compétences - P155 (Édifier une société de compétences) | 0 | 12 |
-| + | 0 | 12 |
-| Total | 850 | 1 447 |
-| + | 299 | 979 |
+| Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
+| --- | --- | --- | --- |
+| Initiative 11 : Former et accompagner vers l’emploi 1 million de chômeurs faiblement qualifiés | AE | 308 | 586 |
+| + | CP | 245 | 579 |
+| › Plan d'investissement dans les compétences - P102 (Édifier une société de compétences) | AE | 308 | 586 |
+| + | CP | 245 | 579 |
+| Initiative 12 : Former et accompagner vers l’emploi 1 million de jeunes décrocheurs | AE | 542 | 860 |
+| + | CP | 54 | 400 |
+| › Plan d'investissement dans les compétences - P103 (Édifier une société de compétences) | AE | 542 | 849 |
+| + | CP | 54 | 388 |
+| › Plan d'investissement dans les compétences - P155 (Édifier une société de compétences) | AE | 0 | 12 |
+| + | CP | 0 | 12 |
+| Total | AE | 850 | 1 447 |
+| + | CP | 299 | 979 |
 <!-- /tableau -->
 
 <!-- p. 12 -->

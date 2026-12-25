@@ -2057,30 +2057,30 @@ Le déploiement de la nouvelle main courante informatisée (NMCI), qui elle auss
 
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant de 16,5 M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011. La convention cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
-<!-- tableau id=p053-t395 pages=53 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 5 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
-| Fonctionnement | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| Financement | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
+<!-- tableau id=p053-t395 pages=53 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 5 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
+| Fonctionnement | AE | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| Financement | AE | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 <!-- /tableau -->
 
 ### AOT-LOA / SAINT LOUIS
 
 L’opération de Saint Louis correspond à la construction d’un hôtel de police pour 65 agents. Cet immeuble de 1 700 m² de surface hors œuvre nette, pour un montant total de 11,6 M€, a été livré le 1er mars 2011. La convention cadre a été signée en 2007 et la LOA est conclue jusqu’en 2041.
 
-<!-- tableau id=p053-t624 pages=53 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
-| Fonctionnement | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| Financement | 2 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+<!-- tableau id=p053-t624 pages=53 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
+| Fonctionnement | AE | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| Financement | AE | 2 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -2090,15 +2090,15 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique, pour 257 agents, et d’un cantonnement de CRS de 155 chambres. Les bâtiments, d’un coût global de 63 M€ TTC, de plus de 8 810 m² de surface hors œuvre nette (SHON), ont été livrés en septembre 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p054-t217 pages=54 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 5 | 5 | 1 | 1 | 2 | 2 | 2 | 2 | 23 |
-| Fonctionnement | 3 | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 9 |
-| + | 3 | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 9 |
-| Financement | 6 | 6 | 1 | 1 | 1 | 1 | 1 | 1 | 5 |
-| + | 6 | 6 | 1 | 1 | 1 | 1 | 1 | 1 | 5 |
+<!-- tableau id=p054-t217 pages=54 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 34 | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 5 | 5 | 1 | 1 | 2 | 2 | 2 | 2 | 23 |
+| Fonctionnement | AE | 3 | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 9 |
+| + | CP | 3 | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 9 |
+| Financement | AE | 6 | 6 | 1 | 1 | 1 | 1 | 1 | 1 | 5 |
+| + | CP | 6 | 6 | 1 | 1 | 1 | 1 | 1 | 1 | 5 |
 <!-- /tableau -->
 
 ### AOT-LOA / MONTEREAU, CHATEAU-THIERRY, VOIRON ET MEYZIEU
@@ -2111,15 +2111,15 @@ L’opération de Voiron, pour un montant total de 15,3 M€ TTC, comprend la co
 
 L’opération de Meyzieu concerne la construction d’un commissariat de police de 2 324 m² de SHON, pour 90 agents, pour une dépense totale de 16,3 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
-<!-- tableau id=p054-t595 pages=54 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 41 | 41 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 6 | 6 | 2 | 2 | 2 | 2 | 2 | 2 | 27 |
-| Fonctionnement | 1 | 3 | 1 | 0 | 1 | 1 | 1 | 1 | 8 |
-| + | 1 | 3 | 1 | 0 | 1 | 1 | 1 | 1 | 8 |
-| Financement | 4 | 4 | 1 | 0 | 1 | 1 | 1 | 1 | 8 |
-| + | 4 | 4 | 1 | 0 | 1 | 1 | 1 | 1 | 8 |
+<!-- tableau id=p054-t595 pages=54 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 41 | 41 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 6 | 6 | 2 | 2 | 2 | 2 | 2 | 2 | 27 |
+| Fonctionnement | AE | 1 | 3 | 1 | 0 | 1 | 1 | 1 | 1 | 8 |
+| + | CP | 1 | 3 | 1 | 0 | 1 | 1 | 1 | 1 | 8 |
+| Financement | AE | 4 | 4 | 1 | 0 | 1 | 1 | 1 | 1 | 8 |
+| + | CP | 4 | 4 | 1 | 0 | 1 | 1 | 1 | 1 | 8 |
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -2129,30 +2129,30 @@ L’opération de Meyzieu concerne la construction d’un commissariat de police
 
 L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² SHON, comprend 50 chambres pour la partie résidence, 2 salles de 30 places (modulables) et un amphithéâtre de 50 places pour la partie formation. Le coût global est de 14,5 M€ TTC La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p055-t242 pages=55 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 9 | 9 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
-| + | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 7 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| Financement | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| + | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+<!-- tableau id=p055-t242 pages=55 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 9 | 9 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| + | CP | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 7 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| Financement | AE | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| + | CP | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 <!-- /tableau -->
 
 ### AOT-LOA / MULHOUSE
 
 L’opération de Mulhouse, dont le coût global est de 76,5 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8.383 m 2 de surface hors œuvre nette (SHON) a été effectuée le 3 octobre 2011. La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
-<!-- tableau id=p055-t483 pages=55 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 24 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 32 |
-| Fonctionnement | 12 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
-| Financement | 41 | 41 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 35 |
+<!-- tableau id=p055-t483 pages=55 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 24 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 32 |
+| Fonctionnement | AE | 12 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
+| Financement | AE | 41 | 41 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 35 |
 <!-- /tableau -->
 
 ### GRANDS PROJETS
@@ -2611,17 +2611,17 @@ Il convient de souligner que le montant total exécuté en subvention pour charg
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p067-t202 pages=67 -->
+<!-- tableau id=p067-t202 pages=67 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ENSPolice - Ecole nationale supérieure de la police |  | 287 285 | 1 1 | 0 0 |  | 307 307 | 2 1 | 0 0 |  | 283 281 | 2 2 | 0 0 |
-| + | 2 |  |  |  | 2 |  |  |  | 2 |  |  |  |
-| INPS - Institut national de police scientifique |  | 0 0 | 1 0 | 0 0 |  | 0 0 | 0 0 | 0 0 |  | 0 0 | 0 0 | 0 0 |
-|  | 709 |  |  |  | 676 |  |  |  | 733 |  |  |  |
-| Total ETP Total ETPT |  | 287 285 | 2 1 | 0 0 |  | 307 307 | 2 1 | 0 0 |  | 283 281 | 2 2 | 0 0 |
-| + | 711 |  |  |  | 678 |  |  |  | 735 |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSPolice - Ecole nationale supérieure de la police | ETP |  | 287 285 | 1 1 | 0 0 |  | 307 307 | 2 1 | 0 0 |  | 283 281 | 2 2 | 0 0 |
+| + | ETPT | 2 |  |  |  | 2 |  |  |  | 2 |  |  |  |
+| INPS - Institut national de police scientifique | ETP |  | 0 0 | 1 0 | 0 0 |  | 0 0 | 0 0 | 0 0 |  | 0 0 | 0 0 | 0 0 |
+| + | ETPT | 709 |  |  |  | 676 |  |  |  | 733 |  |  |  |
+| Total ETP Total ETPT | ETP |  | 287 285 | 2 1 | 0 0 |  | 307 307 | 2 1 | 0 0 |  | 283 281 | 2 2 | 0 0 |
+| + | ETPT | 711 |  |  |  | 678 |  |  |  | 735 |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
@@ -4664,15 +4664,15 @@ Date de signature des documents contractuels : 19 décembre 2007. Durée du cont
 <!-- p. 115 -->
 <!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 115 -->
 
-<!-- tableau id=p115-t123 pages=115 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 36 | 36 | 1 | 1 | 1 | 1 | 1 | 1 | 17 |
-| + | 2 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 51 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 5 | 5 | 2 | 2 | 2 | 2 | 2 | 2 | 24 |
-| + | 5 | 5 | 2 | 2 | 2 | 2 | 2 | 2 | 24 |
+<!-- tableau id=p115-t123 pages=115 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 36 | 36 | 1 | 1 | 1 | 1 | 1 | 1 | 17 |
+| + | CP | 2 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 51 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 5 | 5 | 2 | 2 | 2 | 2 | 2 | 2 | 24 |
+| + | CP | 5 | 5 | 2 | 2 | 2 | 2 | 2 | 2 | 24 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -4681,15 +4681,15 @@ L’AOT concerne le groupement de gendarmerie départementale et ses unités sub
 
 Date de signature des documents contractuels : 18 février 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 64 M€ courants. Mise à disposition du bien immobilier : 8 janvier 2010.
 
-<!-- tableau id=p115-t400 pages=115 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 37 | 37 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| + | 2 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 33 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| Financement | 4 | 4 | 1 | 1 | 1 | 1 | 1 | 1 | 16 |
-| + | 4 | 4 | 1 | 1 | 1 | 1 | 1 | 1 | 16 |
+<!-- tableau id=p115-t400 pages=115 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 37 | 37 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| + | CP | 2 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 33 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| Financement | AE | 4 | 4 | 1 | 1 | 1 | 1 | 1 | 1 | 16 |
+| + | CP | 4 | 4 | 1 | 1 | 1 | 1 | 1 | 1 | 16 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE CAEN – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -4698,15 +4698,15 @@ L’AOT concerne un ensemble immobilier à usage de locaux de service et techniq
 
 Date de signature des documents contractuels : 18 juillet 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 140 M€ courants. Mise à disposition du bien immobilier : 6 mai 2011.
 
-<!-- tableau id=p115-t683 pages=115 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 68 | 68 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
-| + | 2 | 2 | 1 | 1 | 2 | 2 | 2 | 2 | 65 |
-| Fonctionnement | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 20 |
-| + | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 20 |
-| Financement | 3 | 3 | 2 | 2 | 2 | 2 | 2 | 2 | 30 |
-| + | 3 | 3 | 2 | 2 | 2 | 2 | 2 | 2 | 30 |
+<!-- tableau id=p115-t683 pages=115 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 68 | 68 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
+| + | CP | 2 | 2 | 1 | 1 | 2 | 2 | 2 | 2 | 65 |
+| Fonctionnement | AE | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 20 |
+| + | CP | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 20 |
+| Financement | AE | 3 | 3 | 2 | 2 | 2 | 2 | 2 | 2 | 30 |
+| + | CP | 3 | 3 | 2 | 2 | 2 | 2 | 2 | 2 | 30 |
 <!-- /tableau -->
 
 <!-- p. 116 -->
@@ -4716,30 +4716,30 @@ Date de signature des documents contractuels : 18 juillet 2008. Durée du contra
 
 L’AOT concerne un ensemble immobilier au profit du nouveau pôle régional de la gendarmerie sur l’emprise du quartier Maréchal de Castellane à Sathonay-Camp (Rhône). Cet ensemble comprend des zones de bureaux, de locaux techniques (ateliers, magasins de stockage, station de carburants, stand de tir, station de lavage, stationnement, cabine de peinture, soute à munitions, chenil), des logements (422 logements et 102 hébergements pour les gendarmes adjoints volontaires) et des locaux d’environnement (centre médical, gymnase, pôle alimentation, hôtellerie, aires de sports). Date de signature des documents contractuels : 27 mai 2009. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 415 M€ courants. Mise à disposition du bien immobilier : 27 juillet 2012.
 
-<!-- tableau id=p116-t305 pages=116 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 185 | 185 | 0 | 0 | 7 | 7 | 0 | 0 | 45 |
-| + | 1 | 1 | 5 | 5 | 5 | 5 | 5 | 5 | 216 |
-| Fonctionnement | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 37 |
-| + | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 37 |
-| Financement | 2 | 2 | 7 | 7 | 7 | 7 | 7 | 7 | 104 |
-| + | 2 | 2 | 7 | 7 | 7 | 7 | 7 | 7 | 104 |
+<!-- tableau id=p116-t305 pages=116 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 185 | 185 | 0 | 0 | 7 | 7 | 0 | 0 | 45 |
+| + | CP | 1 | 1 | 5 | 5 | 5 | 5 | 5 | 5 | 216 |
+| Fonctionnement | AE | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 37 |
+| + | CP | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 37 |
+| Financement | AE | 2 | 2 | 7 | 7 | 7 | 7 | 7 | 7 | 104 |
+| + | CP | 2 | 2 | 7 | 7 | 7 | 7 | 7 | 7 | 104 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE MULHOUSE - CONSTRUCTION D'UNE CASERNE DE GENDARMERIE
 
 L’AOT concerne une caserne comprenant notamment le groupe de commandement de la compagnie de gendarmerie et de ses unités subordonnées (brigade territoriale, brigade de recherches, brigade motorisée, peloton de surveillance et d’intervention de la gendarmerie, brigade départementale de renseignements et d’investigations judiciaires), la construction de logements (67 logements et 24 hébergements pour les gendarmes adjoints volontaires), des zones de bureaux et de locaux techniques (garage, magasins de stockage, station de carburants, station de lavage, stationnement, soute à munitions, chenil). Date de signature des documents contractuels : 24 mars 2010. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 60 M€ courants. Mise à disposition du bien immobilier : Mai 2012
 
-<!-- tableau id=p116-t621 pages=116 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 21 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
-| + | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 25 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
-| Financement | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 16 |
-| + | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 16 |
+<!-- tableau id=p116-t621 pages=116 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 21 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
+| + | CP | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 25 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
+| Financement | AE | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 16 |
+| + | CP | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 16 |
 <!-- /tableau -->
 
 <!-- p. 117 -->
@@ -4749,15 +4749,15 @@ L’AOT concerne une caserne comprenant notamment le groupe de commandement de l
 
 L’AOT concerne une caserne de la gendarmerie nationale comprenant notamment le commandement du groupement de gendarmerie départementale du Var et ses unités subordonnées (brigade de recherches, peloton de surveillance et d’intervention de la gendarmerie, brigade départementale de renseignements et d’investigations judiciaires, brigade de prévention de la délinquance juvénile, escadron départementale de sécurité routière). Les locaux de service et techniques correspondants ainsi que 120 logements y seront construits. Date de signature des documents contractuels : septembre 2012. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 130 M€ courants. Mise à disposition du bien immobilier : 2015
 
-<!-- tableau id=p117-t293 pages=117 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 48 | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 18 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 65 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 26 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 26 |
-| Financement | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 37 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 37 |
+<!-- tableau id=p117-t293 pages=117 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 48 | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 18 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 65 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 26 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 26 |
+| Financement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 37 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 37 |
 <!-- /tableau -->
 
 <!-- p. 118 -->

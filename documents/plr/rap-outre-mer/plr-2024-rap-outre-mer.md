@@ -2376,23 +2376,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p073-t151 pages=73 unite="(en milliers d'euros)" -->
+<!-- tableau id=p073-t151 pages=73 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Charges de personnel | 11 800 | 0 | 0 | 0 | 0 | 0 | 0 | 11 800 | 11 800 |
-| + | 10 576 | 0 | 0 | 0 | 0 | 0 | 0 | 10 576 | 10 576 |
-| collectivités | 0 | 0 | 0 | 7 274 | 7 214 | 0 | 0 | 7 274 | 7 214 |
-| + | 0 | 0 | 0 | 4 493 | 4 431 | 0 | 0 | 4 493 | 4 431 |
-| Formation professionnelle | 0 | 0 | 0 | 11 812 | 11 433 | 0 | 0 | 11 812 | 11 433 |
-| + | 0 | 0 | 0 | 6 519 | 6 466 | 0 | 0 | 6 519 | 6 466 |
-| Frais généraux | 0 | 7 495 | 4 840 | 0 | 0 | 2 594 | 2 114 | 10 089 | 6 954 |
-| + | 0 | 4 697 | 4 524 | 0 | 0 | 2 585 | 2 100 | 7 282 | 6 624 |
-| Transport | 0 | 0 | 0 | 54 953 | 54 953 | 0 | 0 | 54 953 | 54 953 |
-| + | 0 | 0 | 0 | 50 410 | 50 410 | 0 | 0 | 50 410 | 50 410 |
-| Total | 11 800 | 7 495 | 4 840 | 74 039 | 73 600 | 2 594 | 2 114 | 95 928 | 92 354 |
-| + | 10 576 | 4 697 | 4 524 | 61 422 | 61 307 | 2 585 | 2 100 | 79 280 | 78 507 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Charges de personnel | Budget initial | 11 800 | 0 | 0 | 0 | 0 | 0 | 0 | 11 800 | 11 800 |
+| + | Compte financier * | 10 576 | 0 | 0 | 0 | 0 | 0 | 0 | 10 576 | 10 576 |
+| collectivités | Budget initial | 0 | 0 | 0 | 7 274 | 7 214 | 0 | 0 | 7 274 | 7 214 |
+| + | Compte financier * | 0 | 0 | 0 | 4 493 | 4 431 | 0 | 0 | 4 493 | 4 431 |
+| Formation professionnelle | Budget initial | 0 | 0 | 0 | 11 812 | 11 433 | 0 | 0 | 11 812 | 11 433 |
+| + | Compte financier * | 0 | 0 | 0 | 6 519 | 6 466 | 0 | 0 | 6 519 | 6 466 |
+| Frais généraux | Budget initial | 0 | 7 495 | 4 840 | 0 | 0 | 2 594 | 2 114 | 10 089 | 6 954 |
+| + | Compte financier * | 0 | 4 697 | 4 524 | 0 | 0 | 2 585 | 2 100 | 7 282 | 6 624 |
+| Transport | Budget initial | 0 | 0 | 0 | 54 953 | 54 953 | 0 | 0 | 54 953 | 54 953 |
+| + | Compte financier * | 0 | 0 | 0 | 50 410 | 50 410 | 0 | 0 | 50 410 | 50 410 |
+| Total | Budget initial | 11 800 | 7 495 | 4 840 | 74 039 | 73 600 | 2 594 | 2 114 | 95 928 | 92 354 |
+| + | Compte financier * | 10 576 | 4 697 | 4 524 | 61 422 | 61 307 | 2 585 | 2 100 | 79 280 | 78 507 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

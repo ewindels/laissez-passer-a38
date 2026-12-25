@@ -1588,15 +1588,15 @@ Les opérations lancées en AOT/LOA permettent, dans un contexte budgétaire con
 
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant de 16,5 M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011. La convention cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
-<!-- tableau id=p053-t505 pages=53 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| + | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 4 | 4 |
-| + | 0 | 0 | 0 | 0 | 0 | 4 | 4 |
-| Financement | 0 | 0 | 1 | 0 | 0 | 6 | 7 |
-| + | 0 | 0 | 1 | 0 | 0 | 6 | 7 |
+<!-- tableau id=p053-t505 pages=53 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 4 | 4 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 4 | 4 |
+| Financement | Autorisations d’engagement | 0 | 0 | 1 | 0 | 0 | 6 | 7 |
+| + | Crédits de paiement | 0 | 0 | 1 | 0 | 0 | 6 | 7 |
 <!-- /tableau -->
 
 Le tableau ne peut être renseigné pour des montants inférieurs à 1 million d’euros, les montants annuels en AE et en CP ont été arrondis au million le plus proche en préservant en priorité l’équilibre global et le reste à payer après 2014.
@@ -1608,45 +1608,45 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 <!-- p. 54 -->
 <!-- entete-page: 54 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-<!-- tableau id=p054-t123 pages=54 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| + | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
-| + | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
-| Financement | 0 | 0 | 1 | 0 | 0 | 4 | 5 |
-| + | 0 | 0 | 1 | 0 | 0 | 4 | 5 |
+<!-- tableau id=p054-t123 pages=54 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
+| Financement | Autorisations d’engagement | 0 | 0 | 1 | 0 | 0 | 4 | 5 |
+| + | Crédits de paiement | 0 | 0 | 1 | 0 | 0 | 4 | 5 |
 <!-- /tableau -->
 
 ### AOT-LOA / MEAUX
 
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique pour 257 agents et d’un cantonnement de CRS de 155 chambres. Cette opération d’un coût global de 63 M€ TTC, de plus de 8 810 m² de surface hors œuvre nette (SHON), a été livrée en septembre 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p054-t329 pages=54 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 | 0 | 0 | 0 | 0 | 0 | 34 |
-| + | 3 | 1 | 1 | 1 | 2 | 26 | 34 |
-| Fonctionnement | 1 | 1 | 1 | 1 | 1 | 9 | 14 |
-| + | 1 | 1 | 1 | 1 | 1 | 9 | 14 |
-| Financement | 4 | 1 | 1 | 1 | 1 | 7 | 15 |
-| + | 4 | 1 | 1 | 1 | 1 | 7 | 15 |
+<!-- tableau id=p054-t329 pages=54 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 34 | 0 | 0 | 0 | 0 | 0 | 34 |
+| + | Crédits de paiement | 3 | 1 | 1 | 1 | 2 | 26 | 34 |
+| Fonctionnement | Autorisations d’engagement | 1 | 1 | 1 | 1 | 1 | 9 | 14 |
+| + | Crédits de paiement | 1 | 1 | 1 | 1 | 1 | 9 | 14 |
+| Financement | Autorisations d’engagement | 4 | 1 | 1 | 1 | 1 | 7 | 15 |
+| + | Crédits de paiement | 4 | 1 | 1 | 1 | 1 | 7 | 15 |
 <!-- /tableau -->
 
 ### AOT-LOA / VOIRON, MEYZIEU, CHATEAU-THIERRY ET MONTEREAU
 
 L’opération de Montereau dont le coût global est de 19 M€ TTC recouvre la construction d’un commissariat de police de 2 154 m² de SHON pour un effectif de 96 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Château-Thierry concerne la construction d’un commissariat de police de 1 879 m² pour 77 agents pour un montant global de 18 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Voiron pour un montant total de 15,3 M€ TTC comprend la construction d’un commissariat de police de 1 590 m² de SHON pour 90 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Meyzieu comprend la construction d’un commissariat de police de 2 324 m² de SHON pour 90 agents pour une dépense totale de 16,3 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
-<!-- tableau id=p054-t673 pages=54 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 41 | 0 | 0 | 0 | 0 | 0 | 41 |
-| + | 3 | 1 | 2 | 2 | 2 | 31 | 41 |
-| Fonctionnement | 1 | 0 | 0 | 1 | 1 | 9 | 12 |
-| + | 1 | 0 | 0 | 1 | 1 | 9 | 12 |
-| Financement | 2 | 1 | 1 | 1 | 1 | 10 | 16 |
-| + | 2 | 1 | 1 | 1 | 1 | 10 | 16 |
+<!-- tableau id=p054-t673 pages=54 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 41 | 0 | 0 | 0 | 0 | 0 | 41 |
+| + | Crédits de paiement | 3 | 1 | 2 | 2 | 2 | 31 | 41 |
+| Fonctionnement | Autorisations d’engagement | 1 | 0 | 0 | 1 | 1 | 9 | 12 |
+| + | Crédits de paiement | 1 | 0 | 0 | 1 | 1 | 9 | 12 |
+| Financement | Autorisations d’engagement | 2 | 1 | 1 | 1 | 1 | 10 | 16 |
+| + | Crédits de paiement | 2 | 1 | 1 | 1 | 1 | 10 | 16 |
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1656,30 +1656,30 @@ L’opération de Montereau dont le coût global est de 19 M€ TTC recouvre la 
 
 L’opération de Saint-Cyr-au-Mont-d’Or, d’une surface totale de 1 962 m² SHON comprend 50 chambres pour la partie résidence, 2 salles de 30 places (modulables) et un amphithéâtre de 50 places pour la partie formation. Le coût global est de 14,5 M€ TTC La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p055-t220 pages=55 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 9 | 0 | 0 | 0 | 0 | 0 | 9 |
-| + | 1 |  |  |  | 1 | 7 | 9 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
-| + | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
-| Financement | 1 | 1 | 0 | 0 | 0 | 2 | 4 |
-| + | 1 | 1 | 0 | 0 | 0 | 2 | 4 |
+<!-- tableau id=p055-t220 pages=55 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 9 | 0 | 0 | 0 | 0 | 0 | 9 |
+| + | Crédits de paiement | 1 |  |  |  | 1 | 7 | 9 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
+| Financement | Autorisations d’engagement | 1 | 1 | 0 | 0 | 0 | 2 | 4 |
+| + | Crédits de paiement | 1 | 1 | 0 | 0 | 0 | 2 | 4 |
 <!-- /tableau -->
 
 ### AOT-LOA / MULHOUSE
 
 L’opération de Mulhouse, dont le coût global est de 76,5 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8 383 m2 de SHON est prévue au 4ème trimestre 2011. La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
-<!-- tableau id=p055-t439 pages=55 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 24 | 0 | 0 | 0 | 0 | 0 | 24 |
-| + | 0 | 0 | 0 | 0 | 1 | 23 | 24 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 12 | 12 |
-| + | 0 | 0 | 0 | 0 | 0 | 12 | 12 |
-| Financement | 0 | 1 | 1 | 1 | 1 | 36 | 40 |
-| + | 0 | 1 | 1 | 1 | 1 | 36 | 40 |
+<!-- tableau id=p055-t439 pages=55 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 24 | 0 | 0 | 0 | 0 | 0 | 24 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 1 | 23 | 24 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 12 | 12 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 12 | 12 |
+| Financement | Autorisations d’engagement | 0 | 1 | 1 | 1 | 1 | 36 | 40 |
+| + | Crédits de paiement | 0 | 1 | 1 | 1 | 1 | 36 | 40 |
 <!-- /tableau -->
 
 ### AUTRES GRANDS PROJETS
@@ -3912,15 +3912,15 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 
 Date de signature des documents contractuels : 19 décembre 2007. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 90,83 M€ courants. Mise à disposition du bien immobilier : 19 janvier 2010.
 
-<!-- tableau id=p121-t422 pages=121 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 35 | 0 | 0 | 0 | 0 | 0 | 35 |
-| + | 0 | 0 | 0 | 0 | 0 | 35 | 35 |
-| Fonctionnement | 1 | 1 | 2 | 2 | 2 | 27 | 35 |
-| + | 1 | 1 | 2 | 2 | 2 | 27 | 35 |
-| Financement | 0 | 0 | 1 | 1 | 1 | 18 | 21 |
-| + | 0 | 0 | 1 | 1 | 1 | 18 | 21 |
+<!-- tableau id=p121-t422 pages=121 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 35 | 0 | 0 | 0 | 0 | 0 | 35 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 35 | 35 |
+| Fonctionnement | Autorisations d’engagement | 1 | 1 | 2 | 2 | 2 | 27 | 35 |
+| + | Crédits de paiement | 1 | 1 | 2 | 2 | 2 | 27 | 35 |
+| Financement | Autorisations d’engagement | 0 | 0 | 1 | 1 | 1 | 18 | 21 |
+| + | Crédits de paiement | 0 | 0 | 1 | 1 | 1 | 18 | 21 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -3929,15 +3929,15 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 
 Date de signature des documents contractuels : 18 février 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 64 M€ courants. Mise à disposition du bien immobilier : 12 janvier 2010.
 
-<!-- tableau id=p121-t671 pages=121 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 37 | 0 | 0 | 0 | 0 | 0 | 37 |
-| + | 0 | 1 | 1 | 1 | 1 | 33 | 37 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 3 | 3 |
-| + | 0 | 0 | 0 | 0 | 0 | 3 | 3 |
-| Financement | 1 | 1 | 1 | 1 | 1 | 18 | 23 |
-| + | 1 | 1 | 1 | 1 | 1 | 18 | 23 |
+<!-- tableau id=p121-t671 pages=121 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 37 | 0 | 0 | 0 | 0 | 0 | 37 |
+| + | Crédits de paiement | 0 | 1 | 1 | 1 | 1 | 33 | 37 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 3 | 3 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 3 | 3 |
+| Financement | Autorisations d’engagement | 1 | 1 | 1 | 1 | 1 | 18 | 23 |
+| + | Crédits de paiement | 1 | 1 | 1 | 1 | 1 | 18 | 23 |
 <!-- /tableau -->
 
 <!-- p. 122 -->
@@ -3949,15 +3949,15 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 
 Date de signature des documents contractuels : 18 juillet 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 145,80 M€ courants. Mise à disposition du bien immobilier : 6 mai 2011.
 
-<!-- tableau id=p122-t251 pages=122 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 68 | 0 | 0 | 0 |  | 0 | 68 |
-| + | 0 | 1 | 1 | 1 | 1 | 64 | 68 |
-| Fonctionnement | 0 | 0 | 1 | 1 | 1 | 32 | 35 |
-| + | 0 | 0 | 1 | 1 | 1 | 32 | 35 |
-| Financement | 0 | 1 | 2 | 2 | 2 | 34 | 41 |
-| + | 0 | 1 | 2 | 2 | 2 | 34 | 41 |
+<!-- tableau id=p122-t251 pages=122 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 68 | 0 | 0 | 0 |  | 0 | 68 |
+| + | Crédits de paiement | 0 | 1 | 1 | 1 | 1 | 64 | 68 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 1 | 1 | 1 | 32 | 35 |
+| + | Crédits de paiement | 0 | 0 | 1 | 1 | 1 | 32 | 35 |
+| Financement | Autorisations d’engagement | 0 | 1 | 2 | 2 | 2 | 34 | 41 |
+| + | Crédits de paiement | 0 | 1 | 2 | 2 | 2 | 34 | 41 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE SATHONAY-CAMP - CONSTRUCTION DU PÔLE REGIONAL LYONNAIS DE LA
@@ -3968,15 +3968,15 @@ La gendarmerie implantera son nouveau pôle régional sur l’emprise du quartie
 
 Date de signature des documents contractuels : 27 mai 2009. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 396,59 M€ courants. Mise à disposition du bien immobilier : juillet 2012.
 
-<!-- tableau id=p122-t536 pages=122 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 158 | 20 | 0 | 0 | 0 | 0 | 178 |
-| + | 0 | 0 | 2 | 3 | 3 | 170 | 178 |
-| Fonctionnement | 0 | 0 | 0 | 1 | 1 | 27 | 29 |
-| + | 0 | 0 | 0 | 1 | 1 | 27 | 29 |
-| Financement | 0 | 0 | 4 | 9 | 9 | 166 | 188 |
-| + | 0 | 0 | 4 | 9 | 9 | 166 | 188 |
+<!-- tableau id=p122-t536 pages=122 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 158 | 20 | 0 | 0 | 0 | 0 | 178 |
+| + | Crédits de paiement | 0 | 0 | 2 | 3 | 3 | 170 | 178 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 1 | 1 | 27 | 29 |
+| + | Crédits de paiement | 0 | 0 | 0 | 1 | 1 | 27 | 29 |
+| Financement | Autorisations d’engagement | 0 | 0 | 4 | 9 | 9 | 166 | 188 |
+| + | Crédits de paiement | 0 | 0 | 4 | 9 | 9 | 166 | 188 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE MULHOUSE - CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -3988,15 +3988,15 @@ Cette opération porte sur le financement, la conception, la construction, l’e
 
 Date de signature des documents contractuels : 24 mars 2010. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 55,01 M€ courants. Mise à disposition du bien immobilier : 2013.
 
-<!-- tableau id=p123-t186 pages=123 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 21 | 0 | 0 | 0 | 0 | 0 | 21 |
-| + | 0 | 0 | 0 | 0 | 0 | 21 | 21 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 17 | 17 |
-| + | 0 | 0 | 0 | 0 | 0 | 17 | 17 |
-| Financement | 0 | 0 | 0 | 0 | 0 | 16 | 16 |
-| + | 0 | 0 | 0 | 0 | 0 | 16 | 16 |
+<!-- tableau id=p123-t186 pages=123 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 21 | 0 | 0 | 0 | 0 | 0 | 21 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 21 | 21 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 17 | 17 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 17 | 17 |
+| Financement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 16 | 16 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 16 | 16 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE LA VALETTE DU VAR – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -4005,15 +4005,15 @@ Cette opération porte sur le financement, la conception, la construction, l'ent
 
 Date de signature des documents contractuels : septembre 2012. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 113 M€ courants. Mise à disposition du bien immobilier : 2014.
 
-<!-- tableau id=p123-t484 pages=123 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0 | 0 | 40 | 0 | 0 | 0 | 40 |
-| + | 0 | 0 | 1 | 1 | 1 | 37 | 40 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 23 | 23 |
-| + | 0 | 0 | 0 | 0 | 0 | 23 | 23 |
-| Financement | 0 | 0 | 0 | 0 | 0 | 50 | 50 |
-| + | 0 | 0 | 0 | 0 | 0 | 50 | 50 |
+<!-- tableau id=p123-t484 pages=123 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 0 | 0 | 40 | 0 | 0 | 0 | 40 |
+| + | Crédits de paiement | 0 | 0 | 1 | 1 | 1 | 37 | 40 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 23 | 23 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 23 | 23 |
+| Financement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 50 | 50 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 50 | 50 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE ISSY-LES-MOULINEAUX – CONSTRUCTION DU NOUVEAU SIÈGE DE LA DIRECTION

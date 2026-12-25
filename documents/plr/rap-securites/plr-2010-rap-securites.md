@@ -1839,30 +1839,30 @@ Les dépenses hors personnel des services d’activité pluridisciplinaire, des 
 
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique pour 257 agents et un cantonnement de CRS de 155 chambres. Cette opération d’un coût global de 63 M€ TTC, de plus de 8 810 m² de surface hors œuvre nette (SHON), a été livrée en septembre 2008. La LOA (location avec option d’achat) est conclue jusqu’en 2026.
 
-<!-- tableau id=p052-t274 pages=52 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2009 › Prévision | 2009 › Consommation | 2010 › Prévision | 2010 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 | 34 | 0 | 0 | 0 | 0 |
-| + | 1 | 1 | 1 | 1 | 1 | 1 |
-| Fonctionnement | 0 | 0 | 1 | 1 | 1 | 1 |
-| + | 0 | 0 | 1 | 1 | 1 | 1 |
-| Financement | 1 | 1 | 1 | 1 | 1 | 1 |
-| + | 1 | 1 | 1 | 1 | 1 | 1 |
+<!-- tableau id=p052-t274 pages=52 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2009 › Prévision | 2009 › Consommation | 2010 › Prévision | 2010 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 34 | 34 | 0 | 0 | 0 | 0 |
+| + | Crédits de paiement | 1 | 1 | 1 | 1 | 1 | 1 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 1 | 1 | 1 | 1 |
+| + | Crédits de paiement | 0 | 0 | 1 | 1 | 1 | 1 |
+| Financement | Autorisations d’engagement | 1 | 1 | 1 | 1 | 1 | 1 |
+| + | Crédits de paiement | 1 | 1 | 1 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 ### AOT-LOA / LOA DE VOIRON, MEYZIEU, CHATEAU-THIERRY ET MONTEREAU
 
 L’opération de Montereau, dont le coût global est de 19 M€ TTC, recouvre la construction d’un commissariat de police de 2 154 m² de SHON pour un effectif de 96 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Château-Thierry concerne la construction d’un commissariat de police de 1 879 m² pour 77 agents pour un montant global de 18 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Voiron, pour un montant total de 15,3 M€ TTC, comprend la construction d’un commissariat de police de 1 590 m² de SHON pour 90 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Meyzieu comprend la construction d’un commissariat de police de 2 324 m² de SHON pour 90 agents pour une dépense totale de 16,3 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
-<!-- tableau id=p052-t625 pages=52 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2009 › Prévision | 2009 › Consommation | 2010 › Prévision | 2010 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 | 29 | 7 | 12 | 0 | 0 |
-| + | 0 | 0 | 1 | 1 | 1 | 1 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 1 |
-| + | 0 | 0 | 0 | 0 | 0 | 1 |
-| Financement | 0 | 0 | 0 | 1 | 1 | 1 |
-| + | 0 | 0 | 0 | 1 | 1 | 1 |
+<!-- tableau id=p052-t625 pages=52 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2009 › Prévision | 2009 › Consommation | 2010 › Prévision | 2010 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 34 | 29 | 7 | 12 | 0 | 0 |
+| + | Crédits de paiement | 0 | 0 | 1 | 1 | 1 | 1 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 1 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 1 |
+| Financement | Autorisations d’engagement | 0 | 0 | 0 | 1 | 1 | 1 |
+| + | Crédits de paiement | 0 | 0 | 0 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- p. 53 -->
@@ -4535,17 +4535,17 @@ Le budget 2010 est adossé à la loi d’orientation et de programmation pour la
 
 ### DES UNITÉS DU GROUPEMENT DE GENDARMERIE DÉPARTEMENTALE
 
-<!-- tableau id=p131-t436 pages=131 unite="(en millions d’euros)" -->
+<!-- tableau id=p131-t436 pages=131 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 DES UNITÉS DU GROUPEMENT DE GENDARMERIE DÉPARTEMENTALE
 
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 34 | 34 |  | 0 | 0 |  | 0 | 1 |
-| + |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 1 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 1 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 1 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 1 |
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 34 | 34 |  | 0 | 0 |  | 0 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 1 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 1 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 1 |
 <!-- /tableau -->
 
 - Objet du contrat : conception, financement, construction, entretien et maintenance d’un ensemble immobilier à usage de logements (194 logements et 30 hébergements pour les gendarmes adjoints volontaires) au profit du groupement de gendarmerie départementale, de ses unités subordonnées et d’un escadron de gendarmerie mobile à Châteauroux (36).
@@ -4563,17 +4563,17 @@ DES UNITÉS DU GROUPEMENT DE GENDARMERIE DÉPARTEMENTALE
 
 ### AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
-<!-- tableau id=p132-t142 pages=132 unite="(en millions d’euros)" -->
+<!-- tableau id=p132-t142 pages=132 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 36 | 36 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 2 | 1 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 2 | 1 |
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 36 | 36 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 2 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 2 | 1 |
 <!-- /tableau -->
 
 - Objet du contrat : conception, financement, construction, entretien et maintenance d’un groupement de gendarmerie départementale et de ses unités subordonnées ainsi que des logements (92 logements et 30 hébergements pour les gendarmes adjoints volontaires) à Laval (53).
@@ -4588,17 +4588,17 @@ AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
 ### AOT-LOA / AOT DE CAEN – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
-<!-- tableau id=p132-t410 pages=132 unite="(en millions d’euros)" -->
+<!-- tableau id=p132-t410 pages=132 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / AOT DE CAEN – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 68 | 68 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 68 | 68 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 - Objet du contrat : conception, financement, construction, entretien et maintenance d’un ensemble immobilier à usage de locaux de service et techniques et de logements (162 logements et 60 hébergements pour les gendarmes adjoints volontaires) au profit de la région de gendarmerie, du groupement de gendarmerie départementale et de ses unités subordonnées à Caen (14).
@@ -4616,17 +4616,17 @@ AOT-LOA / AOT DE CAEN – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
 ### AOT-LOA / AOT DGGN – TRANSFERT DU SIÈGE DE LA DGGN A ISSY-LES-MOULINEAUX
 
-<!-- tableau id=p133-t142 pages=133 unite="(en millions d’euros)" -->
+<!-- tableau id=p133-t142 pages=133 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / AOT DGGN – TRANSFERT DU SIÈGE DE LA DGGN A ISSY-LES-MOULINEAUX
 
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 156 | 156 |  | 0 | 2 |  | 0 | 3 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 156 | 156 |  | 0 | 2 |  | 0 | 3 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 - Objet du contrat : conception, financement, construction, entretien et maintenance du siège de la Direction Générale de la Gendarmerie Nationale à Issy-les-Moulineaux (92).
@@ -4641,17 +4641,17 @@ AOT-LOA / AOT DGGN – TRANSFERT DU SIÈGE DE LA DGGN A ISSY-LES-MOULINEAUX
 
 ### AOT-LOA / AOT DE SATHONAY-CAMP – CONSTRUCTION D’UN PÔLE REGIONAL DE LA GENDARMERIE
 
-<!-- tableau id=p133-t398 pages=133 unite="(en millions d’euros)" -->
+<!-- tableau id=p133-t398 pages=133 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / AOT DE SATHONAY-CAMP – CONSTRUCTION D’UN PÔLE REGIONAL DE LA GENDARMERIE
 
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 0 | 0 |  | 158 | 158 |  | 2 | 1 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 0 | 0 |  | 158 | 158 |  | 2 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 La gendarmerie implantera son nouveau pôle régional sur l’emprise du quartier Maréchal de Castellane à Sathonay-Camp (Rhône). Il comprendra une zone de bureaux, une zone de locaux techniques (ateliers, magasins de stockage, station de carburants, stand de tir, station de lavage, stationnement, cabine de peinture, soute à munitions, chenil), une zone de logements (422 logements et 102 hébergements pour les gendarmes adjoints volontaires) et une zone de locaux d’environnement (centre médical, gymnase, pôle alimentation, hôtellerie, aires de sports).
@@ -4669,17 +4669,17 @@ La gendarmerie implantera son nouveau pôle régional sur l’emprise du quartie
 
 ### AOT-LOA / AOT DE MULHOUSE – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
-<!-- tableau id=p134-t142 pages=134 unite="(en millions d’euros)" -->
+<!-- tableau id=p134-t142 pages=134 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / AOT DE MULHOUSE – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 0 | 0 |  | 21 | 0 |  | 0 | 20 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 0 | 0 |  | 21 | 0 |  | 0 | 20 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 Cette opération porte sur le financement, la conception, la construction, l’entretien et la maintenance d’une caserne de gendarmerie nationale comprenant notamment le groupe de commandement de la compagnie de gendarmerie et de ses unités subordonnées (brigade territoriale, brigade de recherches, brigade motorisée, peloton de surveillance et d’intervention de la gendarmerie, brigade départementale de renseignements et d’investigations judiciaires), la construction de logements (67 logements et 24 hébergements pour les gendarmes adjoints volontaires), une zone de bureaux et une zone de locaux techniques (garage, magasins de stockage, station de carburants, station de lavage, stationnement, soute à munitions, chenil).

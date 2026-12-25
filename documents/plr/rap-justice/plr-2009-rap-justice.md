@@ -3012,25 +3012,25 @@ Les recettes et ressources autres que celles de l’État se décomposent de la 
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p088-t183 pages=88 unite="(en milliers d’euros)" -->
+<!-- tableau id=p088-t183 pages=88 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action 1: Assurer le recrutement des auditeurs de justice | 2 426 | 1 027 |  |  | 3 453 |
-| + | 2 458 | 752 |  |  | 3 210 |
-| Action 2: Assurer la formation initiale des auditeurs de justice | 31 832 | 1 264 |  | 105 | 33 201 |
-| + | 27 736 | 1 284 |  | 99 | 29 119 |
-| Action 3: Assurer la formation continue des magistrats français | 1 852 | 1 622 |  |  | 3 474 |
-| + | 2 138 | 862 |  |  | 3 000 |
-| Action 4: Assurer la formation des magistrats étrangers | 586 | 464 |  |  | 1 050 |
-| + | 897 | 585 |  |  | 1 482 |
-| Action 5 : Assurer la formation initiale et continue des collaborateurs de justice | 270 | 253 |  |  | 523 |
-| + | 436 | 119 |  |  | 555 |
-| Action 6: Soutien | 4 012 | 3 961 |  | 1 768 | 9 741 |
-| + | 3 796 | 1 812 |  | 1 313 | 6 921 |
-| Total des crédits prévus | 40 978 | 8 591 |  | 1 873 | 51 442 |
-| Total des crédits consommés | 37 461 | 5 414 |  | 1 412 | 44 287 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action 1: Assurer le recrutement des auditeurs de justice | Prévision | 2 426 | 1 027 |  |  | 3 453 |
+| + | Consommation | 2 458 | 752 |  |  | 3 210 |
+| Action 2: Assurer la formation initiale des auditeurs de justice | Prévision | 31 832 | 1 264 |  | 105 | 33 201 |
+| + | Consommation | 27 736 | 1 284 |  | 99 | 29 119 |
+| Action 3: Assurer la formation continue des magistrats français | Prévision | 1 852 | 1 622 |  |  | 3 474 |
+| + | Consommation | 2 138 | 862 |  |  | 3 000 |
+| Action 4: Assurer la formation des magistrats étrangers | Prévision | 586 | 464 |  |  | 1 050 |
+| + | Consommation | 897 | 585 |  |  | 1 482 |
+| Action 5 : Assurer la formation initiale et continue des collaborateurs de justice | Prévision | 270 | 253 |  |  | 523 |
+| + | Consommation | 436 | 119 |  |  | 555 |
+| Action 6: Soutien | Prévision | 4 012 | 3 961 |  | 1 768 | 9 741 |
+| + | Consommation | 3 796 | 1 812 |  | 1 313 | 6 921 |
+| Total des crédits prévus |  | 40 978 | 8 591 |  | 1 873 | 51 442 |
+| Total des crédits consommés |  | 37 461 | 5 414 |  | 1 412 | 44 287 |
 <!-- /tableau -->
 
 La ventilation par action résulte de la somme des prévisions et résultats d’exécution des différents services de l’ENM qui composent les actions par sous direction (ex : formation initiale, formation continue) et par l’application d’une clé de répartition pour les dépenses d’activité et de structure. Action n° 1 : Assurer le recrutement des auditeurs de justice. L’action couvre l’ensemble des moyens humains et budgétaires permettant d’assurer le recrutement et la validation des compétences des auditeurs de justice. Elle couvre également les moyens alloués aux classes préparatoires et aux cycles préparatoires. Les moyens humains se composent de l’ensemble des personnels du service « recrutement et validation des compétences » de l’ENM et des membres des jurys de concours. Ils comprennent également les coordonnateurs et enseignants des classes préparatoires. La masse salariale comprend les salaires des personnels magistrats et non magistrats, les vacations versées aux enseignants et aux membres des jurys ainsi qu’aux stagiaires en cycles préparatoires de Paris et Grenoble. Les bourses des étudiants en classes préparatoires figurent aussi à ce poste. Les dépenses de fonctionnement recouvrent les frais liés à l’organisation des trois concours d’accès à l’ENM, les cycles préparatoires (les IEJ), les frais de déplacement des personnels, des jurys et des enseignants des classes préparatoires. La prévision de dépenses de personnel a été adaptée à la consommation constatée en 2008 (2 416 K€). L’exécution 2009 est stable dans la mesure où le pôle recrutement de l’ENM n’a pas connu de changement majeur. S’agissant des dépenses de fonctionnement, l’écart constaté entre la prévision et la réalisation est la conséquence d’une baisse significative du coût des locations de structures. En effet, malgré l’annonce de la fin des cycles préparatoires pour 2010 susceptible de générer une augmentation des candidatures, l’année 2009 a connu un nombre de candidats aux cycles moins important que prévu. Action n° 2 : Assurer la formation initiale des auditeurs de justice.

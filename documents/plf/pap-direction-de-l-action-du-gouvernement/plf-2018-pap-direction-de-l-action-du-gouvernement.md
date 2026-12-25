@@ -173,17 +173,17 @@ Plafonds de la mission (hors contribution de l’État au CAS pensions) (en mill
 
 #### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p010-t152 pages=10 unite="(en millions d’euros)" -->
+<!-- tableau id=p010-t152 pages=10 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Priorité / Action GPI AE CP | 2018 |
-| --- | --- |
-| Construire l’État de l’âge numérique | 55 |
-| + | 55 |
-| › Crédits du secrétariat général pour la modernisation de l’action publique | 55 |
-| › (Modernisation des administrations) | 55 |
-| Total | 55 |
-| + | 55 |
+| Priorité / Action GPI |  | 2018 |
+| --- | --- | --- |
+| Construire l’État de l’âge numérique | AE | 55 |
+| + | CP | 55 |
+| › Crédits du secrétariat général pour la modernisation de l’action publique |  | 55 |
+| › (Modernisation des administrations) |  | 55 |
+| Total | AE | 55 |
+| + | CP | 55 |
 <!-- /tableau -->
 
 L'ensemble des crédits de l'action 16 du programme 129 seront déployés sous le label "Grand plan d'investissement" pour la période 2018-2022. Ils contribueront plus particulièrement à la poursuite du quatrième objectif du plan relatif à l' « État de l'âge numérique », visant à faire de la France un pays de référence en matière d'administration numérique.

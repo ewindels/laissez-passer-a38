@@ -494,46 +494,46 @@ Compte tenu de ce qui précède, la prévision globale des recettes retenue pour
 
 ### RÉCAPITULATION DES CRÉDITS
 
-<!-- tableau id=p019-t252 pages=19 -->
-| Programme / Action / Section AE CP | Crédits › LFI 2021 | Crédits › PLF 2022 | Crédits › FdC et AdP 2022 | Emplois › ETPT |
-| --- | --- | --- | --- | --- |
-| 623 – Édition et diffusion | 49 440 000 | 51 222 646 |  |  |
-| + | 44 947 000 | 45 052 510 |  |  |
-| 01 – Accès au droit et diffusion légale | 5 050 000 | 33 278 393 |  |  |
-| + | 5 050 000 | 28 920 497 |  |  |
-| › Section des opérations courantes | 5 050 000 | 20 623 393 |  |  |
-| + | 5 050 000 | 21 040 497 |  |  |
-| › Section des opérations en capital |  | 12 655 000 |  |  |
-| + |  | 7 880 000 |  |  |
-| 02 – Information administrative et vie publique | 44 390 000 | 17 944 253 |  |  |
-| + | 39 897 000 | 16 132 013 |  |  |
-| Section des opérations courantes | 29 123 000 | 9 996 584 |  |  |
-| + | 24 480 000 | 9 553 344 |  |  |
-| Section des opérations en capital | 15 267 000 | 7 947 669 |  |  |
-| + | 15 417 000 | 6 578 669 |  |  |
-| 624 – Pilotage et ressources humaines | 107 691 055 | 104 314 355 |  | 564 |
-| + | 107 391 055 | 104 455 540 |  |  |
-| 01 – Pilotage, modernisation et activités numériques | 9 000 000 | 8 558 215 |  |  |
-| + | 8 700 000 | 8 699 400 |  |  |
-| › Section des opérations courantes | 8 000 000 | 7 258 215 |  |  |
-| + | 7 400 000 | 6 864 400 |  |  |
-| › Section des opérations en capital | 1 000 000 | 1 300 000 |  |  |
-| + | 1 300 000 | 1 835 000 |  |  |
-| 02 – Promotion et distribution des publications |  |  |  |  |
-| › Section des opérations courantes |  |  |  |  |
-| › Section des opérations en capital |  |  |  |  |
-| › 03 – Dépenses de personnel | 62 731 055 | 62 896 140 |  | 564 |
-| + | 62 731 055 | 62 896 140 |  |  |
-| ›› Section des opérations courantes | 62 731 055 | 62 896 140 |  |  |
-| + | 62 731 055 | 62 896 140 |  |  |
-| ›› Section des opérations en capital |  |  |  |  |
-| › 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | 35 960 000 | 32 860 000 |  |  |
-| + | 35 960 000 | 32 860 000 |  |  |
-| ›› Section des opérations courantes | 35 960 000 | 32 860 000 |  |  |
-| + | 35 960 000 | 32 860 000 |  |  |
-| Section des opérations en capital |  |  |  |  |
-| Total | 157 131 055 | 155 537 001 |  | 564 |
-| + | 152 338 055 | 149 508 050 |  |  |
+<!-- tableau id=p019-t252 pages=19 lignes=AE|CP -->
+| Programme / Action / Section |  | Crédits › LFI 2021 | Crédits › PLF 2022 | Crédits › FdC et AdP 2022 | Emplois › ETPT |
+| --- | --- | --- | --- | --- | --- |
+| 623 – Édition et diffusion | AE | 49 440 000 | 51 222 646 |  |  |
+| + | CP | 44 947 000 | 45 052 510 |  |  |
+| 01 – Accès au droit et diffusion légale | AE | 5 050 000 | 33 278 393 |  |  |
+| + | CP | 5 050 000 | 28 920 497 |  |  |
+| › Section des opérations courantes | AE | 5 050 000 | 20 623 393 |  |  |
+| + | CP | 5 050 000 | 21 040 497 |  |  |
+| › Section des opérations en capital | AE |  | 12 655 000 |  |  |
+| + | CP |  | 7 880 000 |  |  |
+| 02 – Information administrative et vie publique | AE | 44 390 000 | 17 944 253 |  |  |
+| + | CP | 39 897 000 | 16 132 013 |  |  |
+| Section des opérations courantes | AE | 29 123 000 | 9 996 584 |  |  |
+| + | CP | 24 480 000 | 9 553 344 |  |  |
+| Section des opérations en capital | AE | 15 267 000 | 7 947 669 |  |  |
+| + | CP | 15 417 000 | 6 578 669 |  |  |
+| 624 – Pilotage et ressources humaines | AE | 107 691 055 | 104 314 355 |  | 564 |
+| + | CP | 107 391 055 | 104 455 540 |  |  |
+| 01 – Pilotage, modernisation et activités numériques | AE | 9 000 000 | 8 558 215 |  |  |
+| + | CP | 8 700 000 | 8 699 400 |  |  |
+| › Section des opérations courantes | AE | 8 000 000 | 7 258 215 |  |  |
+| + | CP | 7 400 000 | 6 864 400 |  |  |
+| › Section des opérations en capital | AE | 1 000 000 | 1 300 000 |  |  |
+| + | CP | 1 300 000 | 1 835 000 |  |  |
+| 02 – Promotion et distribution des publications |  |  |  |  |  |
+| › Section des opérations courantes |  |  |  |  |  |
+| › Section des opérations en capital |  |  |  |  |  |
+| › 03 – Dépenses de personnel | AE | 62 731 055 | 62 896 140 |  | 564 |
+| + | CP | 62 731 055 | 62 896 140 |  |  |
+| ›› Section des opérations courantes | AE | 62 731 055 | 62 896 140 |  |  |
+| + | CP | 62 731 055 | 62 896 140 |  |  |
+| ›› Section des opérations en capital |  |  |  |  |  |
+| › 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | AE | 35 960 000 | 32 860 000 |  |  |
+| + | CP | 35 960 000 | 32 860 000 |  |  |
+| ›› Section des opérations courantes | AE | 35 960 000 | 32 860 000 |  |  |
+| + | CP | 35 960 000 | 32 860 000 |  |  |
+| Section des opérations en capital |  |  |  |  |  |
+| Total | AE | 157 131 055 | 155 537 001 |  | 564 |
+| + | CP | 152 338 055 | 149 508 050 |  |  |
 <!-- /tableau -->
 
 <!-- p. 20 -->

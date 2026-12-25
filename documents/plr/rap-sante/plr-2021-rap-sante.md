@@ -207,17 +207,17 @@ Compte tenu de la crise sanitaire, des mesures exceptionnelles ont été prises 
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p011-t149 pages=11 unite="(en millions d'euros)" -->
+<!-- tableau id=p011-t149 pages=11 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Cohésion sociale et territoriale | 0 | 5 |
-| + | 0 | 5 |
-| 204 Prévention, sécurité sanitaire et offre de soins | 0 | 5 |
-| + | 0 | 5 |
-| Total | 0 | 5 |
-| + | 0 | 5 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Cohésion sociale et territoriale | AE | 0 | 5 |
+| + | CP | 0 | 5 |
+| 204 Prévention, sécurité sanitaire et offre de soins | AE | 0 | 5 |
+| + | CP | 0 | 5 |
+| Total | AE | 0 | 5 |
+| + | CP | 0 | 5 |
 <!-- /tableau -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION

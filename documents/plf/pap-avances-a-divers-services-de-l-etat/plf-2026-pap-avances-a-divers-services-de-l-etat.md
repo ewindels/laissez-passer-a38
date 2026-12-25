@@ -544,31 +544,31 @@ Le montant total de remboursement par FranceAgriMer attendu en 2028 s’élève 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p018-t239 pages=18 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 9 000 000 000 |
-| + | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 9 000 000 000 |
-| communautaires de la politique agricole commune |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 9 000 000 000 |
-| + | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 9 000 000 000 |
-| 823 – Avances à des organismes distincts de l'État et gérant des services publics | 260 000 000 | 260 000 000 |  | 260 000 000 | 210 000 000 |
-| + | 260 000 000 | 260 000 000 |  | 260 000 000 | 210 000 000 |
-| › Autres dépenses (Hors titre 2) | 260 000 000 | 260 000 000 |  | 260 000 000 | 210 000 000 |
-| + | 260 000 000 | 260 000 000 |  | 260 000 000 | 210 000 000 |
-| 824 – Prêts et avances à des services de l'État | 73 164 171 | 73 164 171 |  | 73 164 171 | 30 000 000 |
-| + | 73 164 171 | 73 164 171 |  | 73 164 171 | 30 000 000 |
-| › Autres dépenses (Hors titre 2) | 73 164 171 | 73 164 171 |  | 73 164 171 | 30 000 000 |
-| + | 73 164 171 | 73 164 171 |  | 73 164 171 | 30 000 000 |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| + | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| + | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | 70 000 000 | 70 000 000 |  | 70 000 000 | 40 000 000 |
-| + | 70 000 000 | 70 000 000 |  | 70 000 000 | 40 000 000 |
-| › Autres dépenses (Hors titre 2) | 70 000 000 | 70 000 000 |  | 70 000 000 | 40 000 000 |
-| + | 70 000 000 | 70 000 000 |  | 70 000 000 | 40 000 000 |
+<!-- tableau id=p018-t239 pages=18 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | AE | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 9 000 000 000 |
+| + | CP | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 9 000 000 000 |
+| communautaires de la politique agricole commune |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 9 000 000 000 |
+| + | CP | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 9 000 000 000 |
+| 823 – Avances à des organismes distincts de l'État et gérant des services publics | AE | 260 000 000 | 260 000 000 |  | 260 000 000 | 210 000 000 |
+| + | CP | 260 000 000 | 260 000 000 |  | 260 000 000 | 210 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 260 000 000 | 260 000 000 |  | 260 000 000 | 210 000 000 |
+| + | CP | 260 000 000 | 260 000 000 |  | 260 000 000 | 210 000 000 |
+| 824 – Prêts et avances à des services de l'État | AE | 73 164 171 | 73 164 171 |  | 73 164 171 | 30 000 000 |
+| + | CP | 73 164 171 | 73 164 171 |  | 73 164 171 | 30 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 73 164 171 | 73 164 171 |  | 73 164 171 | 30 000 000 |
+| + | CP | 73 164 171 | 73 164 171 |  | 73 164 171 | 30 000 000 |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des | AE | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + | CP | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + | CP | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | AE | 70 000 000 | 70 000 000 |  | 70 000 000 | 40 000 000 |
+| + | CP | 70 000 000 | 70 000 000 |  | 70 000 000 | 40 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 70 000 000 | 70 000 000 |  | 70 000 000 | 40 000 000 |
+| + | CP | 70 000 000 | 70 000 000 |  | 70 000 000 | 40 000 000 |
 <!-- /tableau -->
 
 <!-- p. 19 -->

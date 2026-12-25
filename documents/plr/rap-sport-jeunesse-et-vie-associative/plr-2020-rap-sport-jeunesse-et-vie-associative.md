@@ -2144,15 +2144,15 @@ Enfin, dans le tableau ci-dessous, qui présente la dépense complète par natur
 <!-- p. 62 -->
 <!-- entete-page: 62 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-<!-- tableau id=p062-t126 pages=62 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 93 356 663 | 84 438 799 | 1 252 130 | 1 252 130 | 500 000 | 49 519 | 0 | 0 | 0 |
-| + | 47 105 312 | 39 875 320 | 1 200 541 | 1 200 541 | 2 344 945 | 1 894 463 | 1 900 000 | 2 000 000 | 39 700 000 |
-| Fonctionnement | 87 987 985 | 87 987 985 | 8 857 864 | 8 857 864 | 9 222 299 | 9 038 681 | 9 222 299 | 9 222 299 | 154 000 000 |
-| + | 87 987 985 | 87 987 985 | 8 857 864 | 8 741 853 | 9 222 299 | 9 100 324 | 9 222 299 | 9 222 299 | 154 000 000 |
-| Financement | 30 570 171 | 24 262 032 | 2 533 033 | 2 533 033 | 2 452 651 | 2 452 651 | 2 368 404 | 2 300 000 | 20 400 000 |
-| + | 30 811 529 | 24 262 032 | 2 533 033 | 2 533 033 | 2 452 651 | 2 452 651 | 2 368 404 | 2 300 000 | 20 400 000 |
+<!-- tableau id=p062-t126 pages=62 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 93 356 663 | 84 438 799 | 1 252 130 | 1 252 130 | 500 000 | 49 519 | 0 | 0 | 0 |
+| + | CP | 47 105 312 | 39 875 320 | 1 200 541 | 1 200 541 | 2 344 945 | 1 894 463 | 1 900 000 | 2 000 000 | 39 700 000 |
+| Fonctionnement | AE | 87 987 985 | 87 987 985 | 8 857 864 | 8 857 864 | 9 222 299 | 9 038 681 | 9 222 299 | 9 222 299 | 154 000 000 |
+| + | CP | 87 987 985 | 87 987 985 | 8 857 864 | 8 741 853 | 9 222 299 | 9 100 324 | 9 222 299 | 9 222 299 | 154 000 000 |
+| Financement | AE | 30 570 171 | 24 262 032 | 2 533 033 | 2 533 033 | 2 452 651 | 2 452 651 | 2 368 404 | 2 300 000 | 20 400 000 |
+| + | CP | 30 811 529 | 24 262 032 | 2 533 033 | 2 533 033 | 2 452 651 | 2 452 651 | 2 368 404 | 2 300 000 | 20 400 000 |
 <!-- /tableau -->
 
 2020 a été marquée par la mise en œuvre en année pleine de l’avenant n°23 (prestation restauration). L’INSEP et la direction des sports ont jugé prioritaire d’apporter des modifications au service de restauration afin que la prestation prenne mieux en compte les exigences d’une pratique sportive de haut niveau et les spécificités propres à chaque discipline sportive dans le champ de la nutrition.

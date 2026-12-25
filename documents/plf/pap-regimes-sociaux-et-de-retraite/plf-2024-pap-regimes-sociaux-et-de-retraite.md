@@ -282,21 +282,21 @@ Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation d
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p012-t250 pages=12 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 198 – Régimes sociaux et de retraite des transports terrestres | 4 278 605 877 | 4 278 605 877 |  | 4 278 605 877 | 4 365 695 818 |
-| + | 4 278 605 877 | 4 278 605 877 |  | 4 278 605 877 | 4 365 695 818 |
-| › Autres dépenses (Hors titre 2) | 4 278 605 877 | 4 278 605 877 |  | 4 278 605 877 | 4 365 695 818 |
-| + | 4 278 605 877 | 4 278 605 877 |  | 4 278 605 877 | 4 365 695 818 |
-| 197 – Régimes de retraite et de sécurité sociale des marins | 802 009 370 | 802 009 370 |  | 802 009 370 | 787 337 160 |
-| + | 802 009 370 | 802 009 370 |  | 802 009 370 | 787 337 160 |
-| › Autres dépenses (Hors titre 2) | 802 009 370 | 802 009 370 |  | 802 009 370 | 787 337 160 |
-| + | 802 009 370 | 802 009 370 |  | 802 009 370 | 787 337 160 |
-| 195 – Régimes de retraite des mines, de la SEITA et divers | 1 056 304 524 | 1 056 304 524 |  | 1 056 304 524 | 1 075 655 467 |
-| + | 1 056 304 524 | 1 056 304 524 |  | 1 056 304 524 | 1 075 655 467 |
-| › Autres dépenses (Hors titre 2) | 1 056 304 524 | 1 056 304 524 |  | 1 056 304 524 | 1 075 655 467 |
-| + | 1 056 304 524 | 1 056 304 524 |  | 1 056 304 524 | 1 075 655 467 |
+<!-- tableau id=p012-t250 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 198 – Régimes sociaux et de retraite des transports terrestres | AE | 4 278 605 877 | 4 278 605 877 |  | 4 278 605 877 | 4 365 695 818 |
+| + | CP | 4 278 605 877 | 4 278 605 877 |  | 4 278 605 877 | 4 365 695 818 |
+| › Autres dépenses (Hors titre 2) | AE | 4 278 605 877 | 4 278 605 877 |  | 4 278 605 877 | 4 365 695 818 |
+| + | CP | 4 278 605 877 | 4 278 605 877 |  | 4 278 605 877 | 4 365 695 818 |
+| 197 – Régimes de retraite et de sécurité sociale des marins | AE | 802 009 370 | 802 009 370 |  | 802 009 370 | 787 337 160 |
+| + | CP | 802 009 370 | 802 009 370 |  | 802 009 370 | 787 337 160 |
+| › Autres dépenses (Hors titre 2) | AE | 802 009 370 | 802 009 370 |  | 802 009 370 | 787 337 160 |
+| + | CP | 802 009 370 | 802 009 370 |  | 802 009 370 | 787 337 160 |
+| 195 – Régimes de retraite des mines, de la SEITA et divers | AE | 1 056 304 524 | 1 056 304 524 |  | 1 056 304 524 | 1 075 655 467 |
+| + | CP | 1 056 304 524 | 1 056 304 524 |  | 1 056 304 524 | 1 075 655 467 |
+| › Autres dépenses (Hors titre 2) | AE | 1 056 304 524 | 1 056 304 524 |  | 1 056 304 524 | 1 075 655 467 |
+| + | CP | 1 056 304 524 | 1 056 304 524 |  | 1 056 304 524 | 1 075 655 467 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

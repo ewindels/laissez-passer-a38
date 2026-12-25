@@ -1361,15 +1361,15 @@ Un avenant n° 8 a été signé courant 2012 : le service de la restauration, ap
 
 Dans le tableau ci-dessous, qui présente la dépense complète par nature, la colonne « 2012 et années antérieures » comprend les dépenses réalisées des années 2006 à 2012. À noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit (cf. texte ci-dessus).
 
-<!-- tableau id=p043-t663 pages=43 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 84 | 84 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
-| + | 32 | 32 | 1 | 1 | 1 | 1 | 2 | 2 | 51 |
-| Fonctionnement | 31 | 31 | 8 | 10 | 8 | 8 | 9 | 9 | 171 |
-| + | 31 | 31 | 8 | 9 | 9 | 9 | 9 | 9 | 171 |
-| Financement | 9 | 9 | 3 | 3 | 3 | 3 | 3 | 3 | 35 |
-| + | 9 | 9 | 3 | 3 | 3 | 3 | 3 | 3 | 35 |
+<!-- tableau id=p043-t663 pages=43 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 84 | 84 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
+| + | CP | 32 | 32 | 1 | 1 | 1 | 1 | 2 | 2 | 51 |
+| Fonctionnement | AE | 31 | 31 | 8 | 10 | 8 | 8 | 9 | 9 | 171 |
+| + | CP | 31 | 31 | 8 | 9 | 9 | 9 | 9 | 9 | 171 |
+| Financement | AE | 9 | 9 | 3 | 3 | 3 | 3 | 3 | 3 | 35 |
+| + | CP | 9 | 9 | 3 | 3 | 3 | 3 | 3 | 3 | 35 |
 <!-- /tableau -->
 
 <!-- p. 44 -->
@@ -2031,23 +2031,23 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p060-t336 pages=60 -->
+<!-- tableau id=p060-t336 pages=60 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Centres de ressources, d’expertise et de performance sportives |  | 1 045 | 85 | 85 |  | 1 065 |  |  |  | 1 024 | 113 | 113 |
-| + |  |  |  |  |  | 1 071 | 102 | 102 |  | 1 009 | 98 | 98 |
-| CNDS - Centre national pour le développement du sport |  | 21 22 | 0 0 | 0 0 |  | 25 25 | 0 | 0 |  | 24 24 | 0 0 | 0 0 |
-| + | 0 |  |  |  |  |  |  |  | 0 |  |  |  |
-| Ecoles nationales des sports |  | 195 | 6 | 6 |  | 196 |  |  |  | 193 | 6 | 6 |
-| + |  |  |  |  |  | 198 | 6 | 6 |  | 194 | 6 | 6 |
-| INSEP - Institut national du sport, de l'expertise et de la performance |  | 292 | 3 | 3 |  | 293 |  |  |  | 293 | 6 | 6 |
-| + |  |  |  |  |  | 295 | 6 | 6 |  | 283 | 6 | 6 |
-| MNS - Musée national du sport |  | 15 |  |  |  | 19 |  |  |  | 17 |  |  |
-| + |  |  |  |  |  | 19 | 0 | 0 |  | 17 | 0 | 0 |
-| Total ETP Total ETPT |  | 1 568 22 | 94 0 | 94 0 |  | 1 598 1 608 | 114 | 114 |  | 1 551 1 527 | 125 110 | 125 110 |
-| + | 0 |  |  |  |  |  |  |  | 0 |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Centres de ressources, d’expertise et de performance sportives | ETP |  | 1 045 | 85 | 85 |  | 1 065 |  |  |  | 1 024 | 113 | 113 |
+| + | ETPT |  |  |  |  |  | 1 071 | 102 | 102 |  | 1 009 | 98 | 98 |
+| CNDS - Centre national pour le développement du sport | ETP |  | 21 22 | 0 0 | 0 0 |  | 25 25 | 0 | 0 |  | 24 24 | 0 0 | 0 0 |
+| + | ETPT | 0 |  |  |  |  |  |  |  | 0 |  |  |  |
+| Ecoles nationales des sports | ETP |  | 195 | 6 | 6 |  | 196 |  |  |  | 193 | 6 | 6 |
+| + | ETPT |  |  |  |  |  | 198 | 6 | 6 |  | 194 | 6 | 6 |
+| INSEP - Institut national du sport, de l'expertise et de la performance | ETP |  | 292 | 3 | 3 |  | 293 |  |  |  | 293 | 6 | 6 |
+| + | ETPT |  |  |  |  |  | 295 | 6 | 6 |  | 283 | 6 | 6 |
+| MNS - Musée national du sport | ETP |  | 15 |  |  |  | 19 |  |  |  | 17 |  |  |
+| + | ETPT |  |  |  |  |  | 19 | 0 | 0 |  | 17 | 0 | 0 |
+| Total ETP Total ETPT | ETP |  | 1 568 22 | 94 0 | 94 0 |  | 1 598 1 608 | 114 | 114 |  | 1 551 1 527 | 125 110 | 125 110 |
+| + | ETPT | 0 |  |  |  |  |  |  |  | 0 |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
@@ -3794,17 +3794,17 @@ S'agissant des subventions pour charges de service public, l'exécution 2014 des
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p106-t539 pages=106 -->
+<!-- tableau id=p106-t539 pages=106 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ASC - Agence du Service Civique |  | 16 | 0 |  |  | 16 | 3 |  |  | 15 | 1 | 1 |
-| + |  | 16 |  |  |  | 16 | 3 | 3 |  | 15 | 1 | 1 |
-| INJEP - Institut national de la jeunesse et de l'éducation populaire |  | 40 | 21 |  |  | 39 | 21 |  |  | 39 | 21 |  |
-| + |  | 39 | 21 |  |  | 39 | 21 |  |  | 38 | 21 |  |
-| Total ETP |  | 56 | 21 |  |  | 55 | 24 |  |  | 54 | 22 | 1 |
-| Total ETPT |  | 55 | 21 |  |  | 55 | 24 | 3 |  | 53 | 22 | 1 |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ASC - Agence du Service Civique | ETP |  | 16 | 0 |  |  | 16 | 3 |  |  | 15 | 1 | 1 |
+| + | ETPT |  | 16 |  |  |  | 16 | 3 | 3 |  | 15 | 1 | 1 |
+| INJEP - Institut national de la jeunesse et de l'éducation populaire | ETP |  | 40 | 21 |  |  | 39 | 21 |  |  | 39 | 21 |  |
+| + | ETPT |  | 39 | 21 |  |  | 39 | 21 |  |  | 38 | 21 |  |
+| Total ETP |  |  | 56 | 21 |  |  | 55 | 24 |  |  | 54 | 22 | 1 |
+| Total ETPT |  |  | 55 | 21 |  |  | 55 | 24 | 3 |  | 53 | 22 | 1 |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.

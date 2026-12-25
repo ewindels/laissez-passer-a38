@@ -207,23 +207,23 @@ L’année 2018 est également la première année de portage des crédits de l�
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p011-t152 pages=11 unite="(en millions d’euros)" -->
+<!-- tableau id=p011-t152 pages=11 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Prévision | 2018 Exécution |
-| --- | --- | --- |
-| Initiative 5 : Moderniser les réseaux routiers et ferroviaires | 340 | 243 |
-| + | 340 | 243 |
-| › Accélérer la rénovation du réseau ferré (Accélérer la transition écologique) | 240 | 143 |
-| + | 240 | 143 |
-| › Soutenir la rénovation du réseau routier et des voies navigables (Accélérer la transition écologique) | 100 | 100 |
-| + | 100 | 100 |
-| Initiative 6 : Augmenter notre production d’énergie renouvelable | 164 | 164 |
-| + | 164 | 164 |
-| › Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) | 164 | 164 |
-| › (Accélérer la transition écologique) | 164 | 164 |
-| Total | 504 | 407 |
-| + | 504 | 407 |
+| Initiative / Action GPI |  | 2018 Prévision | 2018 Exécution |
+| --- | --- | --- | --- |
+| Initiative 5 : Moderniser les réseaux routiers et ferroviaires | AE | 340 | 243 |
+| + | CP | 340 | 243 |
+| › Accélérer la rénovation du réseau ferré (Accélérer la transition écologique) | AE | 240 | 143 |
+| + | CP | 240 | 143 |
+| › Soutenir la rénovation du réseau routier et des voies navigables (Accélérer la transition écologique) | AE | 100 | 100 |
+| + | CP | 100 | 100 |
+| Initiative 6 : Augmenter notre production d’énergie renouvelable | AE | 164 | 164 |
+| + | CP | 164 | 164 |
+| › Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) |  | 164 | 164 |
+| › (Accélérer la transition écologique) |  | 164 | 164 |
+| Total | AE | 504 | 407 |
+| + | CP | 504 | 407 |
 <!-- /tableau -->
 
 La gouvernance stratégique des trois volets du GPI Transition écologique (amplifier l’effort de rénovation énergétique des bâtiments,  développer des transports durables et adaptés au quotidien et développer les énergies renouvelables et l’innovation environnementale) s’organise autour de trois comités de pilotage, présidés par le Ministre d’État, regroupant les ministères et opérateurs portant les différentes actions constituant le grand plan, et des personnalités qualifiées extérieures à l’administration. Ces comités de pilotage s’attachent à évaluer périodiquement (tous les semestres) le bon avancement des actions et leur impact transformant.
@@ -1801,15 +1801,15 @@ L’atteinte des performances par le futur titulaire s’apprécie par rapport a
 <!-- p. 54 -->
 <!-- entete-page: 54 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-<!-- tableau id=p054-t114 pages=54 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 216 000 000 | 216 000 000 | 0 |  | 0 |  | 0 | 0 | 0 |
-| + | 47 200 000 | 47 200 000 | 6 100 000 | 6 100 000 | 6 400 000 | 6 400 000 | 5 400 000 | 5 200 000 | 144 400 000 |
-| Fonctionnement | 45 200 000 | 45 200 000 | 9 400 000 | 9 400 000 | 10 500 000 | 10 300 000 | 11 800 000 | 12 200 000 | 332 100 000 |
-| + | 45 200 000 | 45 200 000 | 9 400 000 | 9 400 000 | 10 500 000 | 10 300 000 | 11 800 000 | 12 200 000 | 332 100 000 |
-| Financement | 49 900 000 | 49 900 000 | 9 000 000 | 9 000 000 | 8 000 000 | 8 000 000 | 8 100 000 | 8 200 000 | 94 300 000 |
-| + | 49 900 000 | 49 900 000 | 9 000 000 | 9 000 000 | 8 000 000 | 8 000 000 | 8 100 000 | 8 200 000 | 94 300 000 |
+<!-- tableau id=p054-t114 pages=54 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 216 000 000 | 216 000 000 | 0 |  | 0 |  | 0 | 0 | 0 |
+| + | CP | 47 200 000 | 47 200 000 | 6 100 000 | 6 100 000 | 6 400 000 | 6 400 000 | 5 400 000 | 5 200 000 | 144 400 000 |
+| Fonctionnement | AE | 45 200 000 | 45 200 000 | 9 400 000 | 9 400 000 | 10 500 000 | 10 300 000 | 11 800 000 | 12 200 000 | 332 100 000 |
+| + | CP | 45 200 000 | 45 200 000 | 9 400 000 | 9 400 000 | 10 500 000 | 10 300 000 | 11 800 000 | 12 200 000 | 332 100 000 |
+| Financement | AE | 49 900 000 | 49 900 000 | 9 000 000 | 9 000 000 | 8 000 000 | 8 000 000 | 8 100 000 | 8 200 000 | 94 300 000 |
+| + | CP | 49 900 000 | 49 900 000 | 9 000 000 | 9 000 000 | 8 000 000 | 8 000 000 | 8 100 000 | 8 200 000 | 94 300 000 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / ROCADE L2 À MARSEILLE
@@ -1853,15 +1853,15 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 
 - faciliter l’exercice des missions de service public par l’exploitant.
 
-<!-- tableau id=p055-t533 pages=55 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 227 136 391 | 227 136 391 | 0 | 3 375 000 | 0 | 1 800 000 | 0 | 0 | 0 |
-| + | 17 753 008 | 0 | 11 600 000 | 16 700 000 | 4 900 000 | 4 700 000 | 8 400 000 | 5 400 000 | 181 300 000 |
-| Fonctionnement | 1 615 000 | 0 | 4 105 000 | 3 736 000 | 11 000 000 | 6 800 000 | 10 300 000 | 10 400 000 | 424 100 000 |
-| + | 16 150 000 | 0 | 4 105 000 | 3 736 000 | 11 000 000 | 6 800 000 | 10 300 000 | 10 400 000 | 443 200 000 |
-| Financement | 532 000 | 0 | 2 508 000 | 3 039 000 | 13 900 000 | 13 900 000 | 13 400 000 | 12 700 000 | 183 500 000 |
-| + | 532 000 | 0 | 2 508 000 | 3 039 000 | 13 900 000 | 13 900 000 | 13 400 000 | 12 700 000 | 183 500 000 |
+<!-- tableau id=p055-t533 pages=55 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 227 136 391 | 227 136 391 | 0 | 3 375 000 | 0 | 1 800 000 | 0 | 0 | 0 |
+| + | CP | 17 753 008 | 0 | 11 600 000 | 16 700 000 | 4 900 000 | 4 700 000 | 8 400 000 | 5 400 000 | 181 300 000 |
+| Fonctionnement | AE | 1 615 000 | 0 | 4 105 000 | 3 736 000 | 11 000 000 | 6 800 000 | 10 300 000 | 10 400 000 | 424 100 000 |
+| + | CP | 16 150 000 | 0 | 4 105 000 | 3 736 000 | 11 000 000 | 6 800 000 | 10 300 000 | 10 400 000 | 443 200 000 |
+| Financement | AE | 532 000 | 0 | 2 508 000 | 3 039 000 | 13 900 000 | 13 900 000 | 13 400 000 | 12 700 000 | 183 500 000 |
+| + | CP | 532 000 | 0 | 2 508 000 | 3 039 000 | 13 900 000 | 13 900 000 | 13 400 000 | 12 700 000 | 183 500 000 |
 <!-- /tableau -->
 
 Les écarts constatés entre les prévisions de dépense et l’exécution en 2018 sont la conséquence du retard constaté pour la mise à disposition de la L2 Nord (certaines dépenses envisagées en 2018 devront être reportées à 2019), de l’évolution favorable à l’État des indices permettant le calcul du montant indexé des concours publics, de la commande de prestations non comprises dans le prix du contrat de partenariat initial (dépenses d’investissement), et d’une estimation initiale des coûts de fonctionnement supérieure à ce qui a été constaté.
@@ -18248,15 +18248,15 @@ Le coût global du contrat sur l’ensemble de la période est de 358,2 M€.
 <!-- p. 467 -->
 <!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 467 -->
 
-<!-- tableau id=p467-t114 pages=467 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 290 797 457 | 290 797 457 | -29 715 431 | -29 715 431 | -4 871 850 | -4 871 850 | -4 258 524 | -3 914 904 | -17 086 833 |
-| + | 0 | 0 | 14 718 364 | 14 718 364 | 7 961 024 | 7 961 024 | 8 948 557 | 9 499 226 | 189 798 200 |
-| Fonctionnement | 1 926 650 | 1 926 650 | 1 713 574 | 1 147 984 | 4 452 939 | 4 325 248 | 3 357 387 | 3 321 775 | 44 718 570 |
-| + | 1 926 650 | 1 926 650 | 1 713 574 | 1 147 984 | 4 452 939 | 4 250 456 | 3 357 387 | 3 321 775 | 44 718 570 |
-| Financement | 0 |  | 2 439 651 | 2 439 651 | 5 951 174 | 5 992 277 | 6 245 456 | 5 919 247 | 47 250 089 |
-| + | 0 |  | 2 439 651 | 2 439 651 | 5 951 174 | 5 992 277 | 6 245 456 | 5 919 247 | 47 250 089 |
+<!-- tableau id=p467-t114 pages=467 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 290 797 457 | 290 797 457 | -29 715 431 | -29 715 431 | -4 871 850 | -4 871 850 | -4 258 524 | -3 914 904 | -17 086 833 |
+| + | CP | 0 | 0 | 14 718 364 | 14 718 364 | 7 961 024 | 7 961 024 | 8 948 557 | 9 499 226 | 189 798 200 |
+| Fonctionnement | AE | 1 926 650 | 1 926 650 | 1 713 574 | 1 147 984 | 4 452 939 | 4 325 248 | 3 357 387 | 3 321 775 | 44 718 570 |
+| + | CP | 1 926 650 | 1 926 650 | 1 713 574 | 1 147 984 | 4 452 939 | 4 250 456 | 3 357 387 | 3 321 775 | 44 718 570 |
+| Financement | AE | 0 |  | 2 439 651 | 2 439 651 | 5 951 174 | 5 992 277 | 6 245 456 | 5 919 247 | 47 250 089 |
+| + | CP | 0 |  | 2 439 651 | 2 439 651 | 5 951 174 | 5 992 277 | 6 245 456 | 5 919 247 | 47 250 089 |
 <!-- /tableau -->
 
 La consommation correspond à la prévision pour l’investissement et le financement. Elle est en retrait pour le fonctionnement du fait d’une surestimation de la composante fiscale dans l’échéancier du BEA.
@@ -18287,15 +18287,15 @@ Le crédit-bail doit se terminer le 31 janvier 2033 et le coût global du contra
 * Cette date constitue la livraison du bâtiment, l’échéancier des paiements s’étalant jusqu’en 2033.
 <!-- /tableau -->
 
-<!-- tableau id=p467-t632 pages=467 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 479 776 002 | 479 776 002 | 0 | 0 | 0 | 21 745 191 | 0 | 0 | 0 |
-| + | 34 647 167 | 34 647 167 | 13 533 374 | 13 533 374 | 21 745 191 | 21 745 191 | 22 610 945 | 23 479 862 | 363 759 463 |
-| Fonctionnement | 6 075 681 | 5 681 598 | 2 418 580 | 2 158 335 | 2 442 766 | 2 173 602 | 2 467 194 | 2 675 756 | 37 542 001 |
-| + | 5 513 811 | 5 109 535 | 2 597 715 | 2 337 470 | 2 626 675 | 2 357 511 | 2 656 020 | 2 685 757 | 37 542 001 |
-| Financement | 40 682 448 | 40 682 448 | 0 | 0 | 0 | 0 | 0 | 2 377 501 | 45 780 233 |
-| + | 11 718 333 | 11 718 333 | 8 387 491 | 8 387 491 | 8 070 900 | 8 070 900 | 7 650 229 | 7 232 997 | 45 780 233 |
+<!-- tableau id=p467-t632 pages=467 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 479 776 002 | 479 776 002 | 0 | 0 | 0 | 21 745 191 | 0 | 0 | 0 |
+| + | CP | 34 647 167 | 34 647 167 | 13 533 374 | 13 533 374 | 21 745 191 | 21 745 191 | 22 610 945 | 23 479 862 | 363 759 463 |
+| Fonctionnement | AE | 6 075 681 | 5 681 598 | 2 418 580 | 2 158 335 | 2 442 766 | 2 173 602 | 2 467 194 | 2 675 756 | 37 542 001 |
+| + | CP | 5 513 811 | 5 109 535 | 2 597 715 | 2 337 470 | 2 626 675 | 2 357 511 | 2 656 020 | 2 685 757 | 37 542 001 |
+| Financement | AE | 40 682 448 | 40 682 448 | 0 | 0 | 0 | 0 | 0 | 2 377 501 | 45 780 233 |
+| + | CP | 11 718 333 | 11 718 333 | 8 387 491 | 8 387 491 | 8 070 900 | 8 070 900 | 7 650 229 | 7 232 997 | 45 780 233 |
 <!-- /tableau -->
 
 La consommation correspond à la prévision pour l’investissement et le financement. Elle est en retrait pour le fonctionnement compte-tenu principalement d’une surestimation de la composante fiscale dans l’échéancier du BEA.

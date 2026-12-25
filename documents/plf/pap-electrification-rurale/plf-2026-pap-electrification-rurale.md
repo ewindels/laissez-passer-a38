@@ -294,18 +294,18 @@ La différence entre le niveau de recettes et de dépenses du CAS est affectée 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p015-t239 pages=15 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 793 – Électrification rurale | 357 000 000 | 362 300 000 |  | 362 300 000 | 362 300 000 |
-| + | 357 000 000 | 362 300 000 |  | 362 300 000 | 362 300 000 |
-| › Autres dépenses (Hors titre 2) | 357 000 000 | 362 300 000 |  | 362 300 000 | 362 300 000 |
-| + | 357 000 000 | 362 300 000 |  | 362 300 000 | 362 300 000 |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| + | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| + | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+<!-- tableau id=p015-t239 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 793 – Électrification rurale | AE | 357 000 000 | 362 300 000 |  | 362 300 000 | 362 300 000 |
+| + | CP | 357 000 000 | 362 300 000 |  | 362 300 000 | 362 300 000 |
+| › Autres dépenses (Hors titre 2) | AE | 357 000 000 | 362 300 000 |  | 362 300 000 | 362 300 000 |
+| + | CP | 357 000 000 | 362 300 000 |  | 362 300 000 | 362 300 000 |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | AE | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| + | CP | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| + | CP | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

@@ -531,33 +531,33 @@ La trajectoire est stabilisée à 97 % à l'horizon 2023. Ce niveau de cible a 
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p018-t249 pages=18 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 156 – Gestion fiscale et financière de l'État et du secteur public local | 7 779 218 862 | 7 772 996 933 |  | 7 772 996 933 | 7 651 750 481 |
-| + | 7 703 858 785 | 7 697 636 856 |  | 7 697 636 856 | 7 591 255 173 |
-| › Dépenses de personnel (Titre 2) | 6 801 988 633 | 6 801 988 633 |  | 6 801 988 633 | 6 688 444 802 |
-| + | 6 801 988 633 | 6 801 988 633 |  | 6 801 988 633 | 6 688 444 802 |
-| › Autres dépenses (Hors titre 2) | 977 230 229 | 971 008 300 |  | 971 008 300 | 963 305 679 |
-| + | 901 870 152 | 895 648 223 |  | 895 648 223 | 902 810 371 |
-| 218 – Conduite et pilotage des politiques économiques et financières | 933 085 849 | 929 601 035 |  | 929 601 035 | 946 200 387 |
-| + | 951 055 616 | 947 570 802 |  | 947 570 802 | 942 455 906 |
-| › Dépenses de personnel (Titre 2) | 517 278 428 | 517 278 428 |  | 517 278 428 | 517 353 856 |
-| + | 517 278 428 | 517 278 428 |  | 517 278 428 | 517 353 856 |
-| › Autres dépenses (Hors titre 2) | 415 807 421 | 412 322 607 |  | 412 322 607 | 428 846 531 |
-| + | 433 777 188 | 430 292 374 |  | 430 292 374 | 425 102 050 |
-| 302 – Facilitation et sécurisation des échanges | 1 587 961 611 | 1 585 795 984 |  | 1 585 795 984 | 1 576 201 411 |
-| + | 1 590 969 452 | 1 588 803 825 |  | 1 588 803 825 | 1 568 521 549 |
-| › Dépenses de personnel (Titre 2) | 1 270 405 401 | 1 270 405 401 |  | 1 270 405 401 | 1 262 038 691 |
-| + | 1 270 405 401 | 1 270 405 401 |  | 1 270 405 401 | 1 262 038 691 |
-| › Autres dépenses (Hors titre 2) | 317 556 210 | 315 390 583 |  | 315 390 583 | 314 162 720 |
-| + | 320 564 051 | 318 398 424 |  | 318 398 424 | 306 482 858 |
-| 148 – Fonction publique | 211 209 202 |  |  |  |  |
-| + | 211 209 202 |  |  |  |  |
-| › Dépenses de personnel (Titre 2) | 290 000 |  |  |  |  |
-| + | 290 000 |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 210 919 202 |  |  |  |  |
-| + | 210 919 202 |  |  |  |  |
+<!-- tableau id=p018-t249 pages=18 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 156 – Gestion fiscale et financière de l'État et du secteur public local | AE | 7 779 218 862 | 7 772 996 933 |  | 7 772 996 933 | 7 651 750 481 |
+| + | CP | 7 703 858 785 | 7 697 636 856 |  | 7 697 636 856 | 7 591 255 173 |
+| › Dépenses de personnel (Titre 2) | AE | 6 801 988 633 | 6 801 988 633 |  | 6 801 988 633 | 6 688 444 802 |
+| + | CP | 6 801 988 633 | 6 801 988 633 |  | 6 801 988 633 | 6 688 444 802 |
+| › Autres dépenses (Hors titre 2) | AE | 977 230 229 | 971 008 300 |  | 971 008 300 | 963 305 679 |
+| + | CP | 901 870 152 | 895 648 223 |  | 895 648 223 | 902 810 371 |
+| 218 – Conduite et pilotage des politiques économiques et financières | AE | 933 085 849 | 929 601 035 |  | 929 601 035 | 946 200 387 |
+| + | CP | 951 055 616 | 947 570 802 |  | 947 570 802 | 942 455 906 |
+| › Dépenses de personnel (Titre 2) | AE | 517 278 428 | 517 278 428 |  | 517 278 428 | 517 353 856 |
+| + | CP | 517 278 428 | 517 278 428 |  | 517 278 428 | 517 353 856 |
+| › Autres dépenses (Hors titre 2) | AE | 415 807 421 | 412 322 607 |  | 412 322 607 | 428 846 531 |
+| + | CP | 433 777 188 | 430 292 374 |  | 430 292 374 | 425 102 050 |
+| 302 – Facilitation et sécurisation des échanges | AE | 1 587 961 611 | 1 585 795 984 |  | 1 585 795 984 | 1 576 201 411 |
+| + | CP | 1 590 969 452 | 1 588 803 825 |  | 1 588 803 825 | 1 568 521 549 |
+| › Dépenses de personnel (Titre 2) | AE | 1 270 405 401 | 1 270 405 401 |  | 1 270 405 401 | 1 262 038 691 |
+| + | CP | 1 270 405 401 | 1 270 405 401 |  | 1 270 405 401 | 1 262 038 691 |
+| › Autres dépenses (Hors titre 2) | AE | 317 556 210 | 315 390 583 |  | 315 390 583 | 314 162 720 |
+| + | CP | 320 564 051 | 318 398 424 |  | 318 398 424 | 306 482 858 |
+| 148 – Fonction publique | AE | 211 209 202 |  |  |  |  |
+| + | CP | 211 209 202 |  |  |  |  |
+| › Dépenses de personnel (Titre 2) | AE | 290 000 |  |  |  |  |
+| + | CP | 290 000 |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 210 919 202 |  |  |  |  |
+| + | CP | 210 919 202 |  |  |  |  |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

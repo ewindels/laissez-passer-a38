@@ -3182,26 +3182,25 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p088-t607 pages=88-89 -->
+<!-- tableau id=p088-t607 pages=88-89 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AFII - Agence française pour les investissements internationaux |  | 148 145 |  |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  | 0 | 149 |  |  |  |  |  |  |
-| ANFr - Agence nationale des fréquences |  | 303 300 | 3 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 302 |  |  |  | 299 |  |  |
-| › EPARECA - Etablissement public national pour l'aménagement et la restructuration des espaces |  | 38 | 2 | 2 |  |  |  |  |  |  |  |  |
-| + |  | 38 | 2 | 2 |  | 43 | 4 | 2 |  | 43 | 4 | 2 |
-| › commerciaux et artisanaux |  |  |  |  |  |  |  |  |  |  |  |  |
-| FNPCA - Fonds national de promotion du commerce et de l'artisanat |  | 4 4 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 4 |  |  |  | 4 |  |  |
-| INPI - Institut national de la propriété industrielle |  | 736 736 | 3 3 | 3 3 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 764 |  |  |  | 715 | 3 | 3 |
-| UBIFRANCE - Agence française pour le développement international des entreprises |  | 1 376 1 382 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 1 375 |  |  |  | 1 521 |  |  |
-| Total ETP Total ETPT |  | 2 605 2 605 | 8 5 | 5 5 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 0 | 2 637 | 4 | 2 |  | 2 582 | 7 | 5 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AFII - Agence française pour les investissements internationaux | ETP |  | 148 145 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  | 0 | 149 |  |  |  |  |  |  |
+| ANFr - Agence nationale des fréquences | ETP |  | 303 300 | 3 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 302 |  |  |  | 299 |  |  |
+| › EPARECA - Etablissement public national pour l'aménagement et la restructuration des espaces commerciaux et artisanaux | ETP |  | 38 | 2 | 2 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 38 | 2 | 2 |  | 43 | 4 | 2 |  | 43 | 4 | 2 |
+| FNPCA - Fonds national de promotion du commerce et de l'artisanat | ETP |  | 4 4 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 4 |  |  |  | 4 |  |  |
+| INPI - Institut national de la propriété industrielle | ETP |  | 736 736 | 3 3 | 3 3 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 764 |  |  |  | 715 | 3 | 3 |
+| UBIFRANCE - Agence française pour le développement international des entreprises | ETP |  | 1 376 1 382 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 1 375 |  |  |  | 1 521 |  |  |
+| Total ETP Total ETPT | ETP |  | 2 605 2 605 | 8 5 | 5 5 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  | 0 | 2 637 | 4 | 2 |  | 2 582 | 7 | 5 |
 <!-- /tableau -->
 
 <!-- p. 89 -->

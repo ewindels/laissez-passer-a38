@@ -1379,15 +1379,15 @@ La construction du centre de conservation et de ressources du Musée des civilis
 <!-- p. 47 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 47 -->
 
-<!-- tableau id=p047-t123 pages=47 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 33 |  |  |  |  |  | 33 |
-| + |  |  | 1 | 1 | 1 | 30 | 33 |
-| Fonctionnement |  |  | 1 | 1 | 1 | 31 | 34 |
-| + |  |  | 1 | 1 | 1 | 31 | 34 |
-| Financement |  |  | 1 | 1 | 1 | 24 | 27 |
-| + |  |  | 1 | 1 | 1 | 24 | 27 |
+<!-- tableau id=p047-t123 pages=47 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 33 |  |  |  |  |  | 33 |
+| + | Crédits de paiement |  |  | 1 | 1 | 1 | 30 | 33 |
+| Fonctionnement | Autorisations d’engagement |  |  | 1 | 1 | 1 | 31 | 34 |
+| + | Crédits de paiement |  |  | 1 | 1 | 1 | 31 | 34 |
+| Financement | Autorisations d’engagement |  |  | 1 | 1 | 1 | 24 | 27 |
+| + | Crédits de paiement |  |  | 1 | 1 | 1 | 24 | 27 |
 <!-- /tableau -->
 
 Les coûts se répartissent comme suit :

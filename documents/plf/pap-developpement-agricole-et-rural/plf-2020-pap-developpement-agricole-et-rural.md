@@ -153,17 +153,17 @@ Le programme 776 finance quant à lui des programmes annuels de développement a
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p010-t187 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t187 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 26 : Stimuler la transformation des filières agricoles et agroalimentaires | 0 | 24 |
-| + | 0 | 24 |
-| Recherche appliquée et innovation ( Ancrer la compétitivité sur l’innovation ) | 0 | 24 |
-| + | 0 | 24 |
-| Total | 0 | 24 |
-| + | 0 | 24 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 26 : Stimuler la transformation des filières agricoles et agroalimentaires | AE | 0 | 24 |
+| + | CP | 0 | 24 |
+| Recherche appliquée et innovation ( Ancrer la compétitivité sur l’innovation ) | AE | 0 | 24 |
+| + | CP | 0 | 24 |
+| Total | AE | 0 | 24 |
+| + | CP | 0 | 24 |
 <!-- /tableau -->
 
 ### Programmation budgétaire 2020

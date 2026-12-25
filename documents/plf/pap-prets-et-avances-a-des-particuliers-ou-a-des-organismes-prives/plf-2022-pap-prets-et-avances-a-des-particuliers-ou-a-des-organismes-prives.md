@@ -276,25 +276,25 @@ La quatrième section comporte une unique action : « Avances remboursables et 
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p012-t249 pages=12 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| › Autres dépenses (Hors titre 2) | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| 862 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 600 000 000 | 675 000 000 | 75 000 000 |
-| + | 75 000 000 | 75 000 000 | 600 000 000 | 675 000 000 | 75 000 000 |
-| › Autres dépenses (Hors titre 2) | 75 000 000 | 75 000 000 | 600 000 000 | 675 000 000 | 75 000 000 |
-| + | 75 000 000 | 75 000 000 | 600 000 000 | 675 000 000 | 75 000 000 |
-| 878 – Soutien à la filière nickel en Nouvelle Calédonie |  | 200 000 000 |  | 200 000 000 | 220 000 000 |
-| + |  | 200 000 000 |  | 200 000 000 | 220 000 000 |
-| › Autres dépenses (Hors titre 2) |  | 200 000 000 |  | 200 000 000 | 220 000 000 |
-| + |  | 200 000 000 |  | 200 000 000 | 220 000 000 |
-| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | 26 000 000 | 26 000 000 |  | 26 000 000 | 32 000 000 |
-| › Autres dépenses (Hors titre 2) | 26 000 000 | 26 000 000 |  | 26 000 000 | 32 000 000 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 416 000 000 | 416 000 000 |  | 416 000 000 | 383 000 000 |
-| › Autres dépenses (Hors titre 2) | 416 000 000 | 416 000 000 |  | 416 000 000 | 383 000 000 |
+<!-- tableau id=p012-t249 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | AE | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + | CP | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| › Autres dépenses (Hors titre 2) | AE | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + | CP | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| 862 – Prêts pour le développement économique et social | AE | 75 000 000 | 75 000 000 | 600 000 000 | 675 000 000 | 75 000 000 |
+| + | CP | 75 000 000 | 75 000 000 | 600 000 000 | 675 000 000 | 75 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 75 000 000 | 75 000 000 | 600 000 000 | 675 000 000 | 75 000 000 |
+| + | CP | 75 000 000 | 75 000 000 | 600 000 000 | 675 000 000 | 75 000 000 |
+| 878 – Soutien à la filière nickel en Nouvelle Calédonie | AE |  | 200 000 000 |  | 200 000 000 | 220 000 000 |
+| + | CP |  | 200 000 000 |  | 200 000 000 | 220 000 000 |
+| › Autres dépenses (Hors titre 2) | AE |  | 200 000 000 |  | 200 000 000 | 220 000 000 |
+| + | CP |  | 200 000 000 |  | 200 000 000 | 220 000 000 |
+| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir |  | 26 000 000 | 26 000 000 |  | 26 000 000 | 32 000 000 |
+| › Autres dépenses (Hors titre 2) |  | 26 000 000 | 26 000 000 |  | 26 000 000 | 32 000 000 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  | 416 000 000 | 416 000 000 |  | 416 000 000 | 383 000 000 |
+| › Autres dépenses (Hors titre 2) |  | 416 000 000 | 416 000 000 |  | 416 000 000 | 383 000 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->

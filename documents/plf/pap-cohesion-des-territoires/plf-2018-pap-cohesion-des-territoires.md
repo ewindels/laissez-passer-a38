@@ -213,17 +213,17 @@ Plafonds de la mission (hors contribution de l’État au CAS pensions) (en mill
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p010-t545 pages=10 unite="(en millions d’euros)" -->
+<!-- tableau id=p010-t545 pages=10 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Priorité / Action GPI AE CP | 2018 |
-| --- | --- |
-| Accélérer la transition écologique | 110 |
-| + | 110 |
-| › Rénovation thermique des logements (ANAH) (Transition écologique et énergique) | 110 |
-| + | 110 |
-| Total | 110 |
-| + | 110 |
+| Priorité / Action GPI |  | 2018 |
+| --- | --- | --- |
+| Accélérer la transition écologique | AE | 110 |
+| + | CP | 110 |
+| › Rénovation thermique des logements (ANAH) (Transition écologique et énergique) | AE | 110 |
+| + | CP | 110 |
+| Total | AE | 110 |
+| + | CP | 110 |
 <!-- /tableau -->
 
 Conformément à l’objectif présidentiel de faire disparaître les « passoires » thermiques des propriétaires les plus précaires en 10 ans, une partie du grand plan d’investissement sera mobilisée via l’Agence nationale de l’habitat (ANAH). 1,2 Md€ seront ainsi mobilisés sur la durée du quinquennat via le programme « Habiter Mieux » de l’Agence, afin de rénover les « passoires » thermiques occupées par des ménages modestes.

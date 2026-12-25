@@ -210,19 +210,19 @@ Enfin, en matière de stratégie immobilière, le ministère poursuit ses effort
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p010-t149 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t149 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Indépendance et compétitivité | 57 | 41 |
-| + | 63 | 26 |
-| 216 Conduite et pilotage des politiques de l'intérieur | 51 | 36 |
-| + | 57 | 21 |
-| 354 Administration territoriale de l'État | 6 | 5 |
-| + | 6 | 5 |
-| Total | 57 | 41 |
-| + | 63 | 26 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Indépendance et compétitivité | AE | 57 | 41 |
+| + | CP | 63 | 26 |
+| 216 Conduite et pilotage des politiques de l'intérieur | AE | 51 | 36 |
+| + | CP | 57 | 21 |
+| 354 Administration territoriale de l'État | AE | 6 | 5 |
+| + | CP | 6 | 5 |
+| Total | AE | 57 | 41 |
+| + | CP | 63 | 26 |
 <!-- /tableau -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
@@ -6131,15 +6131,15 @@ Le programme ANEF (SI AEF et SI ANF) permettra de réaliser, à compter de 2023,
 
 Le ministère de la Défense a signé, en 2008, une AOT-LOA pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA, portée par le programme 152 « Gendarmerie nationale », a été transférée en 2012 sur le programme 216 dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale.
 
-<!-- tableau id=p151-t620 pages=151 -->
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161 068 645 | 161 068 645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 22 743 423 | 22 743 423 | 3 356 488 | 3 356 488 | 2 637 234 | 2 637 234 | 4 553 957 | 3 831 674 | 123 945 869 |
-| Fonctionnement | 30 126 599 | 30 126 600 | 3 299 829 | 3 299 829 | 4 242 769 | 4 242 769 | 4 412 114 | 4 486 607 | 107 429 639 |
-| + | 30 126 599 | 30 126 600 | 3 299 829 | 3 299 829 | 4 242 769 | 4 242 769 | 4 412 114 | 4 486 607 | 107 429 639 |
-| Financement | 53 376 361 | 53 376 001 | 5 972 608 | 5 972 608 | 5 809 878 | 5 809 878 | 5 657 011 | 5 497 366 | 62 634 931 |
-| + | 53 376 361 | 53 376 001 | 5 972 608 | 5 972 608 | 4 359 546 | 4 359 546 | 7 107 343 | 5 497 366 | 62 634 931 |
+<!-- tableau id=p151-t620 pages=151 lignes=AE|CP -->
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 161 068 645 | 161 068 645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 22 743 423 | 22 743 423 | 3 356 488 | 3 356 488 | 2 637 234 | 2 637 234 | 4 553 957 | 3 831 674 | 123 945 869 |
+| Fonctionnement | AE | 30 126 599 | 30 126 600 | 3 299 829 | 3 299 829 | 4 242 769 | 4 242 769 | 4 412 114 | 4 486 607 | 107 429 639 |
+| + | CP | 30 126 599 | 30 126 600 | 3 299 829 | 3 299 829 | 4 242 769 | 4 242 769 | 4 412 114 | 4 486 607 | 107 429 639 |
+| Financement | AE | 53 376 361 | 53 376 001 | 5 972 608 | 5 972 608 | 5 809 878 | 5 809 878 | 5 657 011 | 5 497 366 | 62 634 931 |
+| + | CP | 53 376 361 | 53 376 001 | 5 972 608 | 5 972 608 | 4 359 546 | 4 359 546 | 7 107 343 | 5 497 366 | 62 634 931 |
 <!-- /tableau -->
 
 <!-- p. 152 -->
@@ -6149,30 +6149,30 @@ Le ministère de la Défense a signé, en 2008, une AOT-LOA pour la construction
 
 La direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006. Cette option d’achat a été levée le 30 décembre 2016 par le recours à un crédit-bail immobilier dont l’échéancier est détaillé dans le tableau suivant :
 
-<!-- tableau id=p152-t212 pages=152 -->
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 183 701 117 | 183 701 117 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 49 486 230 | 49 486 230 | 11 972 655 | 11 972 655 | 16 413 356 | 16 413 356 | 16 889 148 | 17 375 610 | 71 564 118 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 5 392 401 | 5 392 401 | 0 | 0 | 0 | 0 | 776 145 | 642 990 | 1 162 576 |
-| + | 3 725 002 | 3 725 002 | 761 841 | 761 841 | 905 558 | 905 558 | 776 145 | 642 990 | 1 162 576 |
+<!-- tableau id=p152-t212 pages=152 lignes=AE|CP -->
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 183 701 117 | 183 701 117 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 49 486 230 | 49 486 230 | 11 972 655 | 11 972 655 | 16 413 356 | 16 413 356 | 16 889 148 | 17 375 610 | 71 564 118 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 5 392 401 | 5 392 401 | 0 | 0 | 0 | 0 | 776 145 | 642 990 | 1 162 576 |
+| + | CP | 3 725 002 | 3 725 002 | 761 841 | 761 841 | 905 558 | 905 558 | 776 145 | 642 990 | 1 162 576 |
 <!-- /tableau -->
 
 ##### MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT/CREDIT BAIL IMMOBILIER GARANCE
 
 L’acquisition de l’immeuble « Le Garance », dans le XX e arrondissement, livré en 2015 et occupé par sept services du ministère de l’Intérieur, fait l’objet d’un crédit-bail immobilier (CBI) signé en 2014.
 
-<!-- tableau id=p152-t446 pages=152 -->
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 140 960 155 | 140 960 155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 34 834 020 | 34 834 020 | 8 920 685 | 8 920 685 | 9 211 303 | 9 211 303 | 9 508 625 | 9 812 785 | 68 672 737 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 16 894 292 | 16 894 292 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 8 662 989 | 8 662 989 | 1 692 898 | 1 692 898 | 1 552 184 | 1 552 184 | 1 406 913 | 1 256 980 | 2 322 329 |
+<!-- tableau id=p152-t446 pages=152 lignes=AE|CP -->
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 140 960 155 | 140 960 155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 34 834 020 | 34 834 020 | 8 920 685 | 8 920 685 | 9 211 303 | 9 211 303 | 9 508 625 | 9 812 785 | 68 672 737 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 16 894 292 | 16 894 292 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 8 662 989 | 8 662 989 | 1 692 898 | 1 692 898 | 1 552 184 | 1 552 184 | 1 406 913 | 1 256 980 | 2 322 329 |
 <!-- /tableau -->
 
 <!-- p. 153 -->

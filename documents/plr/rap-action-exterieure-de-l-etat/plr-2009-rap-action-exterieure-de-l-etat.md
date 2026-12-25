@@ -5126,21 +5126,21 @@ Les données des colonnes « budget prévisionnel  2009 » font référence à l
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p145-t509 pages=145 unite="(en milliers d’euros)" -->
+<!-- tableau id=p145-t509 pages=145 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| programme 151 |  |  |  | 81 820 |  | 81 820 |
-| + |  |  |  | 86 098 |  | 86 098 |
-| programme 185 EGD | 84 877 |  | 168 696 |  | 36 516 | 290 089 |
-| + | 85 374 |  | 147 201 |  | 16 682 | 249 257 |
-| programme 185 hors EGD | 513 019 |  | 28 422 |  | 50 483 | 591 924 |
-| + | 509 973 |  | 28 593 |  | 34 172 | 572 738 |
-| programme 209 |  |  | 3 434 |  |  | 3 434 |
-| + |  |  | 3 434 |  |  | 3 434 |
-| Total des crédits prévus | 597 896 |  | 200 552 | 81 820 | 86 999 | 967 267 |
-| Total des crédits consommés | 595 347 |  | 179 228 | 86 098 | 50 854 | 911 527 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| programme 151 | Prévision |  |  |  | 81 820 |  | 81 820 |
+| + | Consommation |  |  |  | 86 098 |  | 86 098 |
+| programme 185 EGD | Prévision | 84 877 |  | 168 696 |  | 36 516 | 290 089 |
+| + | Consommation | 85 374 |  | 147 201 |  | 16 682 | 249 257 |
+| programme 185 hors EGD | Prévision | 513 019 |  | 28 422 |  | 50 483 | 591 924 |
+| + | Consommation | 509 973 |  | 28 593 |  | 34 172 | 572 738 |
+| programme 209 | Prévision |  |  | 3 434 |  |  | 3 434 |
+| + | Consommation |  |  | 3 434 |  |  | 3 434 |
+| Total des crédits prévus |  | 597 896 |  | 200 552 | 81 820 | 86 999 | 967 267 |
+| Total des crédits consommés |  | 595 347 |  | 179 228 | 86 098 | 50 854 | 911 527 |
 <!-- /tableau -->
 
 Cette répartition tient compte uniquement des charges décaissables, donc hors compte 68 (15.234 K€ en prévisionnel et 17.121 K€ en réalisé).

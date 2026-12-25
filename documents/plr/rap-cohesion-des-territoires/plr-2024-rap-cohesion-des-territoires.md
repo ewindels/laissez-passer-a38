@@ -274,17 +274,17 @@ L’administration commune au ministère de l’aménagement du territoire et de
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p012-t699 pages=12 unite="(en millions d'euros)" -->
+<!-- tableau id=p012-t699 pages=12 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Cohésion sociale et territoriale | 0 | 0 |
-| + | 0 | 23 |
-| 112 Impulsion et coordination de la politique d'aménagement du territoire | 0 | 0 |
-| + | 0 | 23 |
-| Total | 0 | 0 |
-| + | 0 | 23 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Cohésion sociale et territoriale | AE | 0 | 0 |
+| + | CP | 0 | 23 |
+| 112 Impulsion et coordination de la politique d'aménagement du territoire | AE | 0 | 0 |
+| + | CP | 0 | 23 |
+| Total | AE | 0 | 0 |
+| + | CP | 0 | 23 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -4841,20 +4841,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p151-t622 pages=151 unite="(en milliers d'euros)" -->
+<!-- tableau id=p151-t622 pages=151 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Expertise, étude, assistance et | 0 | 16 984 | 19 544 | 1 300 | 1 300 | 0 | 0 | 18 284 | 20 844 |
-| + | 0 | 16 411 | 13 250 | 6 558 | 6 863 | 0 | 0 | 22 969 | 20 113 |
-| évaluation |  |  |  |  |  |  |  |  |  |
-| Gestion des aides publiques | 0 | 67 591 | 66 214 | 6 199 300 | 3 809 000 | 0 | 0 | 6 266 891 | 3 875 214 |
-| + | 0 | 44 787 | 49 299 | 3 808 216 | 2 249 234 | 0 | 0 | 3 853 002 | 2 298 533 |
-| Soutien et management | 21 915 | 55 470 | 49 788 | 0 | 0 | 32 800 | 27 900 | 110 185 | 99 603 |
-| + | 21 988 | 53 859 | 49 149 | 0 | 0 | 29 855 | 25 371 | 105 702 | 96 507 |
-| Total | 21 915 | 140 045 | 135 545 | 6 200 600 | 3 810 300 | 32 800 | 27 900 | 6 395 360 | 3 995 660 |
-| + | 21 988 | 115 056 | 111 698 | 3 814 774 | 2 256 097 | 29 855 | 25 371 | 3 981 673 | 2 415 154 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Expertise, étude, assistance et évaluation | Budget initial | 0 | 16 984 | 19 544 | 1 300 | 1 300 | 0 | 0 | 18 284 | 20 844 |
+| + | Compte financier * | 0 | 16 411 | 13 250 | 6 558 | 6 863 | 0 | 0 | 22 969 | 20 113 |
+| Gestion des aides publiques | Budget initial | 0 | 67 591 | 66 214 | 6 199 300 | 3 809 000 | 0 | 0 | 6 266 891 | 3 875 214 |
+| + | Compte financier * | 0 | 44 787 | 49 299 | 3 808 216 | 2 249 234 | 0 | 0 | 3 853 002 | 2 298 533 |
+| Soutien et management | Budget initial | 21 915 | 55 470 | 49 788 | 0 | 0 | 32 800 | 27 900 | 110 185 | 99 603 |
+| + | Compte financier * | 21 988 | 53 859 | 49 149 | 0 | 0 | 29 855 | 25 371 | 105 702 | 96 507 |
+| Total | Budget initial | 21 915 | 140 045 | 135 545 | 6 200 600 | 3 810 300 | 32 800 | 27 900 | 6 395 360 | 3 995 660 |
+| + | Compte financier * | 21 988 | 115 056 | 111 698 | 3 814 774 | 2 256 097 | 29 855 | 25 371 | 3 981 673 | 2 415 154 |
 
 * Voté
 <!-- /tableau -->
@@ -5110,25 +5109,25 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p157-t581 pages=157 unite="(en milliers d'euros)" -->
+<!-- tableau id=p157-t581 pages=157 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Aides | 0 | 0 | 0 | 26 800 | 35 000 | 0 | 0 | 26 800 | 35 000 |
-| + | 0 | 0 | 0 | 13 820 | 34 133 | 0 | 0 | 13 820 | 34 133 |
-| Concours Fede/Assoc | 0 | 0 | 0 | 1 900 | 12 669 | 0 | 0 | 1 900 | 12 669 |
-| + | 0 | 0 | 0 | 1 745 | 13 034 | 0 | 0 | 1 745 | 13 034 |
-| Fonctions Support | 3 374 | 2 204 | 2 512 | 0 | 0 | 284 | 284 | 5 862 | 6 170 |
-| + | 2 881 | 1 581 | 1 849 | 0 | 0 | 77 | 211 | 4 540 | 4 942 |
-| Fonds Etat/ANRU | 0 | 0 | 0 | 292 096 | 292 096 | 0 | 0 | 292 096 | 292 096 |
-| + | 0 | 0 | 0 | 292 096 | 292 096 | 0 | 0 | 292 096 | 292 096 |
-| Garanties | 0 | 0 | 0 | 550 | 550 | 0 | 0 | 550 | 550 |
-| + | 0 | 0 | 0 | 285 | 353 | 0 | 0 | 285 | 353 |
-| Recouvrement | 0 | 377 | 388 | 64 509 | 64 509 | 160 | 160 | 65 046 | 65 057 |
-| Cotis/Harmonia/DIv | 0 | 288 | 336 | 67 805 | 69 474 | 159 | 250 | 68 252 | 70 060 |
-| Total | 3 374 | 2 581 | 2 900 | 385 855 | 404 824 | 444 | 444 | 392 254 | 411 542 |
-| + | 2 881 | 1 869 | 2 185 | 375 752 | 409 090 | 236 | 462 | 380 738 | 414 618 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aides | Budget initial | 0 | 0 | 0 | 26 800 | 35 000 | 0 | 0 | 26 800 | 35 000 |
+| + | Compte financier * | 0 | 0 | 0 | 13 820 | 34 133 | 0 | 0 | 13 820 | 34 133 |
+| Concours Fede/Assoc | Budget initial | 0 | 0 | 0 | 1 900 | 12 669 | 0 | 0 | 1 900 | 12 669 |
+| + | Compte financier * | 0 | 0 | 0 | 1 745 | 13 034 | 0 | 0 | 1 745 | 13 034 |
+| Fonctions Support | Budget initial | 3 374 | 2 204 | 2 512 | 0 | 0 | 284 | 284 | 5 862 | 6 170 |
+| + | Compte financier * | 2 881 | 1 581 | 1 849 | 0 | 0 | 77 | 211 | 4 540 | 4 942 |
+| Fonds Etat/ANRU | Budget initial | 0 | 0 | 0 | 292 096 | 292 096 | 0 | 0 | 292 096 | 292 096 |
+| + | Compte financier * | 0 | 0 | 0 | 292 096 | 292 096 | 0 | 0 | 292 096 | 292 096 |
+| Garanties | Budget initial | 0 | 0 | 0 | 550 | 550 | 0 | 0 | 550 | 550 |
+| + | Compte financier * | 0 | 0 | 0 | 285 | 353 | 0 | 0 | 285 | 353 |
+| Recouvrement |  | 0 | 377 | 388 | 64 509 | 64 509 | 160 | 160 | 65 046 | 65 057 |
+| Cotis/Harmonia/DIv |  | 0 | 288 | 336 | 67 805 | 69 474 | 159 | 250 | 68 252 | 70 060 |
+| Total | Budget initial | 3 374 | 2 581 | 2 900 | 385 855 | 404 824 | 444 | 444 | 392 254 | 411 542 |
+| + | Compte financier * | 2 881 | 1 869 | 2 185 | 375 752 | 409 090 | 236 | 462 | 380 738 | 414 618 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5557,35 +5556,31 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p167-t424 pages=167 unite="(en milliers d'euros)" -->
+<!-- tableau id=p167-t424 pages=167 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Actions annexes | 0 | 0 | 0 | 7 286 | 7 286 | 0 | 0 | 7 286 | 7 286 |
-| + | 0 | 0 | 0 | 7 286 | 1 196 | 0 | 0 | 7 286 | 1 196 |
-| Aides à la pierre (hors enveloppe : actions | 0 | 0 | 0 | 389 546 | 286 012 | 0 | 0 | 389 546 | 286 012 |
-| + | 0 | 0 | 0 | 382 253 | 212 418 | 0 | 0 | 382 253 | 212 418 |
-| annexes, études préalables à la préemption, bonus acquisition) |  |  |  |  |  |  |  |  |  |
-| Aléas contentieux sur recettes | 0 | 0 | 0 | 1 000 | 1 000 | 0 | 0 | 1 000 | 1 000 |
-| + | 0 | 0 | 0 | 285 | 285 | 0 | 0 | 285 | 285 |
-| Bonus sobriété foncière | 0 | 0 | 0 | 45 000 | 45 000 | 0 | 0 | 45 000 | 45 000 |
-| + | 0 | 0 | 0 | 45 000 | 45 000 | 0 | 0 | 45 000 | 45 000 |
-| Droit de préemption urbain du préfet pour | 0 | 0 | 0 | 10 000 | 10 000 | 0 | 0 | 10 000 | 10 000 |
-| + | 0 | 0 | 0 | 10 000 | 10 000 | 0 | 0 | 10 000 | 10 000 |
-| des opérations en communes carencées |  |  |  |  |  |  |  |  |  |
-| (DPU) |  |  |  |  |  |  |  |  |  |
-| Financement logements très | 0 | 0 | 0 | 46 421 | 1 252 | 0 | 0 | 46 421 | 1 252 |
-| + | 0 | 0 | 0 | 45 869 | 0 | 0 | 0 | 45 869 | 0 |
-| sociaux+IML |  |  |  |  |  |  |  |  |  |
-| PLUS étudiants Île-de- | 0 | 0 | 0 | 2 040 | 2 040 | 0 | 0 | 2 040 | 2 040 |
-| France | 0 | 0 | 0 | 2 040 | 2 040 | 0 | 0 | 2 040 | 2 040 |
-| Rénovation énergétique | 0 | 0 | 0 | 0 | 27 000 | 0 | 0 | 0 | 27 000 |
-| + | 0 | 0 | 0 | 0 | 17 032 | 0 | 0 | 0 | 17 032 |
-| Support | 0 | 10 | 10 | 0 | 0 | 0 | 0 | 10 | 10 |
-| + | 0 | 5 | 5 | 0 | 0 | 0 | 0 | 5 | 5 |
-| Total | 0 | 10 | 10 | 501 294 | 379 590 | 0 | 0 | 501 304 | 379 600 |
-| + | 0 | 5 | 5 | 492 733 | 287 971 | 0 | 0 | 492 738 | 287 976 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Actions annexes | Budget initial | 0 | 0 | 0 | 7 286 | 7 286 | 0 | 0 | 7 286 | 7 286 |
+| + | Compte financier * | 0 | 0 | 0 | 7 286 | 1 196 | 0 | 0 | 7 286 | 1 196 |
+| Aides à la pierre (hors enveloppe : actions annexes, études préalables à la préemption, bonus acquisition) | Budget initial | 0 | 0 | 0 | 389 546 | 286 012 | 0 | 0 | 389 546 | 286 012 |
+| + | Compte financier * | 0 | 0 | 0 | 382 253 | 212 418 | 0 | 0 | 382 253 | 212 418 |
+| Aléas contentieux sur recettes | Budget initial | 0 | 0 | 0 | 1 000 | 1 000 | 0 | 0 | 1 000 | 1 000 |
+| + | Compte financier * | 0 | 0 | 0 | 285 | 285 | 0 | 0 | 285 | 285 |
+| Bonus sobriété foncière | Budget initial | 0 | 0 | 0 | 45 000 | 45 000 | 0 | 0 | 45 000 | 45 000 |
+| + | Compte financier * | 0 | 0 | 0 | 45 000 | 45 000 | 0 | 0 | 45 000 | 45 000 |
+| Droit de préemption urbain du préfet pour des opérations en communes carencées (DPU) | Budget initial | 0 | 0 | 0 | 10 000 | 10 000 | 0 | 0 | 10 000 | 10 000 |
+| + | Compte financier * | 0 | 0 | 0 | 10 000 | 10 000 | 0 | 0 | 10 000 | 10 000 |
+| Financement logements très sociaux+IML | Budget initial | 0 | 0 | 0 | 46 421 | 1 252 | 0 | 0 | 46 421 | 1 252 |
+| + | Compte financier * | 0 | 0 | 0 | 45 869 | 0 | 0 | 0 | 45 869 | 0 |
+| PLUS étudiants Île-de- |  | 0 | 0 | 0 | 2 040 | 2 040 | 0 | 0 | 2 040 | 2 040 |
+| France |  | 0 | 0 | 0 | 2 040 | 2 040 | 0 | 0 | 2 040 | 2 040 |
+| Rénovation énergétique | Budget initial | 0 | 0 | 0 | 0 | 27 000 | 0 | 0 | 0 | 27 000 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 17 032 | 0 | 0 | 0 | 17 032 |
+| Support | Budget initial | 0 | 10 | 10 | 0 | 0 | 0 | 0 | 10 | 10 |
+| + | Compte financier * | 0 | 5 | 5 | 0 | 0 | 0 | 0 | 5 | 5 |
+| Total | Budget initial | 0 | 10 | 10 | 501 294 | 379 590 | 0 | 0 | 501 304 | 379 600 |
+| + | Compte financier * | 0 | 5 | 5 | 492 733 | 287 971 | 0 | 0 | 492 738 | 287 976 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -7374,29 +7369,29 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p217-t151 pages=217 unite="(en milliers d'euros)" -->
+<!-- tableau id=p217-t151 pages=217 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Europe | 0 | 13 303 | 11 459 | 193 | 3 292 | 1 500 | 2 350 | 14 996 | 17 100 |
-| + | 0 | 12 403 | 9 548 | 1 263 | 2 285 | 1 912 | 2 660 | 15 577 | 14 494 |
-| Ingénierie | 0 | 27 375 | 27 375 | 12 625 | 12 625 | 0 | 0 | 40 000 | 40 000 |
-| + | 0 | 30 460 | 19 543 | 12 610 | 11 880 | 0 | 0 | 43 070 | 31 423 |
-| Masse salariale | 33 019 | 0 | 0 | 0 | 0 | 0 | 0 | 33 019 | 33 019 |
-| + | 30 810 | 0 | 0 | 0 | 0 | 0 | 0 | 30 810 | 30 810 |
-| Plan France Relance | 0 | 58 | 2 487 | 50 778 | 51 327 | 0 | 0 | 50 836 | 53 815 |
-| + | 0 | 3 407 | 8 376 | 58 754 | 26 189 | 0 | 2 058 | 62 161 | 36 622 |
-| Programmes nationaux | 0 | 18 497 | 21 221 | 7 048 | 7 323 | 4 320 | 4 104 | 29 865 | 32 648 |
-| + | 0 | 13 022 | 13 109 | 2 072 | 2 202 | 4 981 | 3 975 | 20 075 | 19 286 |
-| Projets immobiliers | 0 | 2 043 | 2 043 | 0 | 0 | 14 651 | 13 549 | 16 694 | 15 591 |
-| + | 0 | 2 384 | 2 343 | 0 | 0 | 10 692 | 9 816 | 13 076 | 12 159 |
-| Support | 0 | 8 055 | 8 706 | 0 | 0 | 155 | 133 | 8 210 | 8 839 |
-| + | 0 | 7 163 | 6 552 | 0 | 0 | 140 | 160 | 7 302 | 6 712 |
-| Veille et alerte / prospective | 0 | 782 | 1 034 | 424 | 395 | 0 | 0 | 1 205 | 1 430 |
-| + | 0 | 871 | 677 | 45 | 45 | 0 | 0 | 916 | 722 |
-| Total | 33 019 | 70 112 | 74 325 | 71 067 | 74 962 | 20 626 | 20 136 | 194 825 | 202 442 |
-| + | 30 810 | 69 710 | 60 148 | 74 744 | 42 601 | 17 725 | 18 668 | 192 989 | 152 228 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Europe | Budget initial | 0 | 13 303 | 11 459 | 193 | 3 292 | 1 500 | 2 350 | 14 996 | 17 100 |
+| + | Compte financier * | 0 | 12 403 | 9 548 | 1 263 | 2 285 | 1 912 | 2 660 | 15 577 | 14 494 |
+| Ingénierie | Budget initial | 0 | 27 375 | 27 375 | 12 625 | 12 625 | 0 | 0 | 40 000 | 40 000 |
+| + | Compte financier * | 0 | 30 460 | 19 543 | 12 610 | 11 880 | 0 | 0 | 43 070 | 31 423 |
+| Masse salariale | Budget initial | 33 019 | 0 | 0 | 0 | 0 | 0 | 0 | 33 019 | 33 019 |
+| + | Compte financier * | 30 810 | 0 | 0 | 0 | 0 | 0 | 0 | 30 810 | 30 810 |
+| Plan France Relance | Budget initial | 0 | 58 | 2 487 | 50 778 | 51 327 | 0 | 0 | 50 836 | 53 815 |
+| + | Compte financier * | 0 | 3 407 | 8 376 | 58 754 | 26 189 | 0 | 2 058 | 62 161 | 36 622 |
+| Programmes nationaux | Budget initial | 0 | 18 497 | 21 221 | 7 048 | 7 323 | 4 320 | 4 104 | 29 865 | 32 648 |
+| + | Compte financier * | 0 | 13 022 | 13 109 | 2 072 | 2 202 | 4 981 | 3 975 | 20 075 | 19 286 |
+| Projets immobiliers | Budget initial | 0 | 2 043 | 2 043 | 0 | 0 | 14 651 | 13 549 | 16 694 | 15 591 |
+| + | Compte financier * | 0 | 2 384 | 2 343 | 0 | 0 | 10 692 | 9 816 | 13 076 | 12 159 |
+| Support | Budget initial | 0 | 8 055 | 8 706 | 0 | 0 | 155 | 133 | 8 210 | 8 839 |
+| + | Compte financier * | 0 | 7 163 | 6 552 | 0 | 0 | 140 | 160 | 7 302 | 6 712 |
+| Veille et alerte / prospective | Budget initial | 0 | 782 | 1 034 | 424 | 395 | 0 | 0 | 1 205 | 1 430 |
+| + | Compte financier * | 0 | 871 | 677 | 45 | 45 | 0 | 0 | 916 | 722 |
+| Total | Budget initial | 33 019 | 70 112 | 74 325 | 71 067 | 74 962 | 20 626 | 20 136 | 194 825 | 202 442 |
+| + | Compte financier * | 30 810 | 69 710 | 60 148 | 74 744 | 42 601 | 17 725 | 18 668 | 192 989 | 152 228 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

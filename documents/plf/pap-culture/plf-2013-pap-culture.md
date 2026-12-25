@@ -814,16 +814,15 @@ Sont également poursuivies les politiques d'investissement territoriales, en fa
 
 La construction du centre de conservation et de ressources (CCR) du Musée des civilisations de l’Europe et de la Méditerranée (MuCEM), dédié au stockage et à l'étude des collections, a fait l'objet d'un partenariat public-privé (PPP) avec la société civile immobilière 2C Marseille (ICADE). Le bâtiment du CCR du MuCEM sera livré en septembre 2012. Le versement des loyers a démarré en 2012 et durera 26 ans. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,32 M€ en AE et 29,96 M€ en CP), des frais financiers (22 M€) et du fonctionnement pendant 26 années du contrat (34,60 M€), soit un coût total de 90,92 M€ à l'issue de celui-ci en 2037. Pour mémoire, le projet du MuCEM est inscrit sur l’action 01 “ Patrimoine monumental ” pour la restauration des bâtiments classés, principalement le Fort Saint-Jean, et il est inscrit sur  l’action 03 “ Patrimoine des musées de France ” pour le reste, y compris le centre de conservation et de ressources.
 
-<!-- tableau id=p035-t574 pages=35 unite="(en millions d’euros)" -->
-| Autorisations d’engagement | 2012 et avant | 2013 | 2014 et après | Total |
-| --- | --- | --- | --- | --- |
-| Crédits de paiement |  |  |  |  |
-| › Investissement | 34 |  |  | 34 |
-| + | 1 | 1 | 28 | 30 |
-| ›› Fonctionnement | 1 | 1 | 33 | 35 |
-| + | 1 | 1 | 33 | 35 |
-| ›› Financement | 1 | 1 | 21 | 23 |
-| + | 1 | 1 | 21 | 23 |
+<!-- tableau id=p035-t574 pages=35 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2012 et avant | 2013 | 2014 et après | Total |
+| --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 34 |  |  | 34 |
+| + | Crédits de paiement | 1 | 1 | 28 | 30 |
+| › Fonctionnement | Autorisations d’engagement | 1 | 1 | 33 | 35 |
+| + | Crédits de paiement | 1 | 1 | 33 | 35 |
+| › Financement | Autorisations d’engagement | 1 | 1 | 21 | 23 |
+| + | Crédits de paiement | 1 | 1 | 21 | 23 |
 <!-- /tableau -->
 
 Les coûts du PPP se répartissent comme suit :

@@ -586,27 +586,27 @@ Il convient de noter que l’essentiel de la fréquentation est concentré sur u
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
-<!-- tableau id=p019-t250 pages=19 -->
-| Programme ou type de dépense AE CP | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 175 – Patrimoines | 1 035 099 343 | 1 034 666 547 | 18 842 510 | 1 053 509 057 | 1 110 683 198 |
-| + | 1 022 662 444 | 1 022 229 648 | 18 842 510 | 1 041 072 158 | 1 099 016 198 |
-| › Autres dépenses (Hors titre 2) | 1 035 099 343 | 1 034 666 547 | 18 842 510 | 1 053 509 057 | 1 110 683 198 |
-| + | 1 022 662 444 | 1 022 229 648 | 18 842 510 | 1 041 072 158 | 1 099 016 198 |
-| 131 – Création | 921 773 137 | 921 732 976 | 17 989 607 | 939 722 583 | 1 010 988 722 |
-| + | 914 874 024 | 914 833 863 | 17 989 607 | 932 823 470 | 1 006 161 609 |
-| › Autres dépenses (Hors titre 2) | 921 773 137 | 921 732 976 | 17 989 607 | 939 722 583 | 1 010 988 722 |
-| + | 914 874 024 | 914 833 863 | 17 989 607 | 932 823 470 | 1 006 161 609 |
-| 361 – Transmission des savoirs et démocratisation de la culture | 756 386 793 | 756 347 824 | 14 614 882 | 770 962 706 | 800 679 000 |
-| + | 747 929 511 | 747 890 542 | 14 614 882 | 762 505 424 | 798 181 718 |
-| › Autres dépenses (Hors titre 2) | 756 386 793 | 756 347 824 | 14 614 882 | 770 962 706 | 800 679 000 |
-| + | 747 929 511 | 747 890 542 | 14 614 882 | 762 505 424 | 798 181 718 |
-| 224 – Soutien aux politiques du ministère de la culture | 777 382 109 | 777 340 443 | 1 982 842 | 779 323 285 | 813 457 157 |
-| + | 775 455 660 | 775 413 994 | 1 982 842 | 777 396 836 | 811 530 708 |
-| › Dépenses de personnel (Titre 2) | 682 837 805 | 683 272 805 |  | 683 272 805 | 713 384 098 |
-| + | 682 837 805 | 683 272 805 |  | 683 272 805 | 713 384 098 |
-| › Autres dépenses (Hors titre 2) | 94 544 304 | 94 067 638 | 1 982 842 | 96 050 480 | 100 073 059 |
-| + | 92 617 855 | 92 141 189 | 1 982 842 | 94 124 031 | 98 146 610 |
+<!-- tableau id=p019-t250 pages=19 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 175 – Patrimoines | AE | 1 035 099 343 | 1 034 666 547 | 18 842 510 | 1 053 509 057 | 1 110 683 198 |
+| + | CP | 1 022 662 444 | 1 022 229 648 | 18 842 510 | 1 041 072 158 | 1 099 016 198 |
+| › Autres dépenses (Hors titre 2) | AE | 1 035 099 343 | 1 034 666 547 | 18 842 510 | 1 053 509 057 | 1 110 683 198 |
+| + | CP | 1 022 662 444 | 1 022 229 648 | 18 842 510 | 1 041 072 158 | 1 099 016 198 |
+| 131 – Création | AE | 921 773 137 | 921 732 976 | 17 989 607 | 939 722 583 | 1 010 988 722 |
+| + | CP | 914 874 024 | 914 833 863 | 17 989 607 | 932 823 470 | 1 006 161 609 |
+| › Autres dépenses (Hors titre 2) | AE | 921 773 137 | 921 732 976 | 17 989 607 | 939 722 583 | 1 010 988 722 |
+| + | CP | 914 874 024 | 914 833 863 | 17 989 607 | 932 823 470 | 1 006 161 609 |
+| 361 – Transmission des savoirs et démocratisation de la culture | AE | 756 386 793 | 756 347 824 | 14 614 882 | 770 962 706 | 800 679 000 |
+| + | CP | 747 929 511 | 747 890 542 | 14 614 882 | 762 505 424 | 798 181 718 |
+| › Autres dépenses (Hors titre 2) | AE | 756 386 793 | 756 347 824 | 14 614 882 | 770 962 706 | 800 679 000 |
+| + | CP | 747 929 511 | 747 890 542 | 14 614 882 | 762 505 424 | 798 181 718 |
+| 224 – Soutien aux politiques du ministère de la culture | AE | 777 382 109 | 777 340 443 | 1 982 842 | 779 323 285 | 813 457 157 |
+| + | CP | 775 455 660 | 775 413 994 | 1 982 842 | 777 396 836 | 811 530 708 |
+| › Dépenses de personnel (Titre 2) | AE | 682 837 805 | 683 272 805 |  | 683 272 805 | 713 384 098 |
+| + | CP | 682 837 805 | 683 272 805 |  | 683 272 805 | 713 384 098 |
+| › Autres dépenses (Hors titre 2) | AE | 94 544 304 | 94 067 638 | 1 982 842 | 96 050 480 | 100 073 059 |
+| + | CP | 92 617 855 | 92 141 189 | 1 982 842 | 94 124 031 | 98 146 610 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
@@ -1449,15 +1449,15 @@ La construction du centre de conservation et de ressources (CCR) du Musée des c
 
 Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse à la suite de la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l’issue de celui-ci en 2037.
 
-<!-- tableau id=p043-t436 pages=43 unite="(en millions d'euros)" -->
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 29,90 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 29,90 |
-| + | 8,40 | 1,20 | 1,20 | 1,20 | 0,00 | 0,00 | 12,00 |
-| Fonctionnement | 8,35 | 1,33 | 1,33 | 1,33 | 0,00 | 0,00 | 12,34 |
-| + | 8,35 | 1,33 | 1,33 | 1,33 | 0,00 | 0,00 | 12,34 |
-| Financement | 6,11 | 0,87 | 0,87 | 0,87 | 0,00 | 0,00 | 8,72 |
-| + | 6,11 | 0,87 | 0,87 | 0,87 | 0,00 | 0,00 | 8,72 |
+<!-- tableau id=p043-t436 pages=43 unite="(en millions d'euros)" lignes=AE|CP -->
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 29,90 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 29,90 |
+| + | CP | 8,40 | 1,20 | 1,20 | 1,20 | 0,00 | 0,00 | 12,00 |
+| Fonctionnement | AE | 8,35 | 1,33 | 1,33 | 1,33 | 0,00 | 0,00 | 12,34 |
+| + | CP | 8,35 | 1,33 | 1,33 | 1,33 | 0,00 | 0,00 | 12,34 |
+| Financement | AE | 6,11 | 0,87 | 0,87 | 0,87 | 0,00 | 0,00 | 8,72 |
+| + | CP | 6,11 | 0,87 | 0,87 | 0,87 | 0,00 | 0,00 | 8,72 |
 <!-- /tableau -->
 
 Les coûts du PPP se répartissent comme suit :

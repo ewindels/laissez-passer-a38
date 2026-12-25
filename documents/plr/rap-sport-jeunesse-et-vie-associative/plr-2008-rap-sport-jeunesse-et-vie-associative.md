@@ -1068,14 +1068,13 @@ Le contrat signé le 21 décembre 2006 porte sur la rénovation  de 12 bâtiment
 <!-- p. 38 -->
 <!-- entete-page: 38 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-<!-- tableau id=p038-t232 pages=38 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2007 › Prévision | 2007 › Consommation | 2008 › Prévision | 2008 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 60 | 88 |  |  |  | 2 |
-| + |  |  | 20 | 20 | 1 | 2 |
-| Fonctionnement |  |  |  | 1 | 3 | 2 |
-| + |  |  | 0 | 0 | 3 | 2 |
-| Financement |  |  |  |  |  |  |
+<!-- tableau id=p038-t232 pages=38 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2007 › Prévision | 2007 › Consommation | 2008 › Prévision | 2008 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 60 | 88 |  |  |  | 2 |
+| + | Crédits de paiement |  |  | 20 | 20 | 1 | 2 |
+| Fonctionnement Financement | Autorisations d’engagement |  |  |  | 1 | 3 | 2 |
+| + | Crédits de paiement |  |  | 0 | 0 | 3 | 2 |
 <!-- /tableau -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
@@ -1755,19 +1754,19 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p057-t528 pages=57 unite="(en milliers d’euros)" -->
+<!-- tableau id=p057-t528 pages=57 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Formation | 3 046 |  | 4 066 |  | 559 | 7 671 |
-| + | 2 833 |  | 4 286 |  | 519 | 7 638 |
-| Non ventillé | 3 224 |  | 2 841 |  | 1 148 | 7 213 |
-| + | 3 001 |  | 3 132 |  | 878 | 7 011 |
-| Sport de haut niveau | 428 |  | 437 |  | 182 | 1 047 |
-| + | 402 |  | 504 |  | 189 | 1 095 |
-| Total des crédits prévus | 6 698 |  | 7 344 |  | 1 889 | 15 931 |
-| Total des crédits consommés | 6 236 |  | 7 922 |  | 1 586 | 15 744 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Formation | Prévision | 3 046 |  | 4 066 |  | 559 | 7 671 |
+| + | Consommation | 2 833 |  | 4 286 |  | 519 | 7 638 |
+| Non ventillé | Prévision | 3 224 |  | 2 841 |  | 1 148 | 7 213 |
+| + | Consommation | 3 001 |  | 3 132 |  | 878 | 7 011 |
+| Sport de haut niveau | Prévision | 428 |  | 437 |  | 182 | 1 047 |
+| + | Consommation | 402 |  | 504 |  | 189 | 1 095 |
+| Total des crédits prévus |  | 6 698 |  | 7 344 |  | 1 889 | 15 931 |
+| Total des crédits consommés |  | 6 236 |  | 7 922 |  | 1 586 | 15 744 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -1853,19 +1852,19 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p059-t654 pages=59 unite="(en milliers d’euros)" -->
+<!-- tableau id=p059-t654 pages=59 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | I | nvestissement | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Formation | 391 |  | 3 391 |  |  | 1 572 | 5 354 |
-| + | 299 |  | 2 795 |  |  | 1 075 | 4 169 |
-| Non ventillé | 130 |  | 1 130 |  |  | 524 | 1 784 |
-| + | 100 |  | 932 |  |  | 358 | 1 390 |
-| Sport de haut niveau | 783 |  | 6 782 |  |  | 3 144 | 10 709 |
-| + | 598 |  | 5 590 |  |  | 2 149 | 8 337 |
-| Total des crédits prévus | 1 304 |  | 11 303 |  |  | 5 240 | 17 847 |
-| Total des crédits consommés | 997 |  | 9 317 |  |  | 3 582 | 13 896 |
+| Destination |  | Personnel | F | onctionnement | Intervention | I | nvestissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Formation | Prévision | 391 |  | 3 391 |  |  | 1 572 | 5 354 |
+| + | Consommation | 299 |  | 2 795 |  |  | 1 075 | 4 169 |
+| Non ventillé | Prévision | 130 |  | 1 130 |  |  | 524 | 1 784 |
+| + | Consommation | 100 |  | 932 |  |  | 358 | 1 390 |
+| Sport de haut niveau | Prévision | 783 |  | 6 782 |  |  | 3 144 | 10 709 |
+| + | Consommation | 598 |  | 5 590 |  |  | 2 149 | 8 337 |
+| Total des crédits prévus |  | 1 304 |  | 11 303 |  |  | 5 240 | 17 847 |
+| Total des crédits consommés |  | 997 |  | 9 317 |  |  | 3 582 | 13 896 |
 <!-- /tableau -->
 
 <!-- p. 60 -->

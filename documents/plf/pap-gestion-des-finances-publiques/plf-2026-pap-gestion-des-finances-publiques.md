@@ -493,27 +493,27 @@ Calculé par l’application Delphes (outil de valorisation des données comptab
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p018-t239 pages=18 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 156 – Gestion fiscale et financière de l'État et du secteur public local | 8 255 484 171 | 8 183 480 441 |  | 8 183 480 441 | 8 299 787 952 |
-| + | 8 209 484 171 | 8 137 480 441 |  | 8 137 480 441 | 8 229 943 005 |
-| › Dépenses de personnel (Titre 2) | 6 971 364 631 | 6 948 475 042 |  | 6 948 475 042 | 6 964 133 632 |
-| + | 6 971 364 631 | 6 948 475 042 |  | 6 948 475 042 | 6 964 133 632 |
-| › Autres dépenses (Hors titre 2) | 1 284 119 540 | 1 235 005 399 |  | 1 235 005 399 | 1 335 654 320 |
-| + | 1 238 119 540 | 1 189 005 399 |  | 1 189 005 399 | 1 265 809 373 |
-| 218 – Conduite et pilotage des politiques économiques et financières | 999 272 686 | 979 733 845 |  | 979 733 845 | 1 047 246 634 |
-| + | 983 840 667 | 964 301 826 |  | 964 301 826 | 998 860 691 |
-| › Dépenses de personnel (Titre 2) | 528 087 085 | 526 494 616 |  | 526 494 616 | 540 525 394 |
-| + | 528 087 085 | 526 494 616 |  | 526 494 616 | 540 525 394 |
-| › Autres dépenses (Hors titre 2) | 471 185 601 | 453 239 229 |  | 453 239 229 | 506 721 240 |
-| + | 455 753 582 | 437 807 210 |  | 437 807 210 | 458 335 297 |
-| 302 – Facilitation et sécurisation des échanges | 1 810 187 881 | 1 789 526 189 |  | 1 789 526 189 | 1 839 606 057 |
-| + | 1 778 187 883 | 1 757 526 191 |  | 1 757 526 191 | 1 820 892 617 |
-| › Dépenses de personnel (Titre 2) | 1 375 492 598 | 1 370 967 930 |  | 1 370 967 930 | 1 386 809 629 |
-| + | 1 375 492 598 | 1 370 967 930 |  | 1 370 967 930 | 1 386 809 629 |
-| › Autres dépenses (Hors titre 2) | 434 695 283 | 418 558 259 |  | 418 558 259 | 452 796 428 |
-| + | 402 695 285 | 386 558 261 |  | 386 558 261 | 434 082 988 |
+<!-- tableau id=p018-t239 pages=18 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 156 – Gestion fiscale et financière de l'État et du secteur public local | AE | 8 255 484 171 | 8 183 480 441 |  | 8 183 480 441 | 8 299 787 952 |
+| + | CP | 8 209 484 171 | 8 137 480 441 |  | 8 137 480 441 | 8 229 943 005 |
+| › Dépenses de personnel (Titre 2) | AE | 6 971 364 631 | 6 948 475 042 |  | 6 948 475 042 | 6 964 133 632 |
+| + | CP | 6 971 364 631 | 6 948 475 042 |  | 6 948 475 042 | 6 964 133 632 |
+| › Autres dépenses (Hors titre 2) | AE | 1 284 119 540 | 1 235 005 399 |  | 1 235 005 399 | 1 335 654 320 |
+| + | CP | 1 238 119 540 | 1 189 005 399 |  | 1 189 005 399 | 1 265 809 373 |
+| 218 – Conduite et pilotage des politiques économiques et financières | AE | 999 272 686 | 979 733 845 |  | 979 733 845 | 1 047 246 634 |
+| + | CP | 983 840 667 | 964 301 826 |  | 964 301 826 | 998 860 691 |
+| › Dépenses de personnel (Titre 2) | AE | 528 087 085 | 526 494 616 |  | 526 494 616 | 540 525 394 |
+| + | CP | 528 087 085 | 526 494 616 |  | 526 494 616 | 540 525 394 |
+| › Autres dépenses (Hors titre 2) | AE | 471 185 601 | 453 239 229 |  | 453 239 229 | 506 721 240 |
+| + | CP | 455 753 582 | 437 807 210 |  | 437 807 210 | 458 335 297 |
+| 302 – Facilitation et sécurisation des échanges | AE | 1 810 187 881 | 1 789 526 189 |  | 1 789 526 189 | 1 839 606 057 |
+| + | CP | 1 778 187 883 | 1 757 526 191 |  | 1 757 526 191 | 1 820 892 617 |
+| › Dépenses de personnel (Titre 2) | AE | 1 375 492 598 | 1 370 967 930 |  | 1 370 967 930 | 1 386 809 629 |
+| + | CP | 1 375 492 598 | 1 370 967 930 |  | 1 370 967 930 | 1 386 809 629 |
+| › Autres dépenses (Hors titre 2) | AE | 434 695 283 | 418 558 259 |  | 418 558 259 | 452 796 428 |
+| + | CP | 402 695 285 | 386 558 261 |  | 386 558 261 | 434 082 988 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

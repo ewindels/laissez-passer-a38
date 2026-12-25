@@ -1951,25 +1951,25 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p065-t151 pages=65 unite="(en milliers d'euros)" -->
+<!-- tableau id=p065-t151 pages=65 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Centre d'appels | 0 | 6 249 | 6 249 | 0 | 0 | 0 | 0 | 6 249 | 6 249 |
-| + | 0 | 6 033 | 4 977 | 0 | 0 | 0 | 0 | 6 033 | 4 977 |
-| Editique | 0 | 75 940 | 76 054 | 0 | 0 | 1 200 | 1 506 | 77 140 | 77 561 |
-| + | 0 | 72 143 | 68 390 | 0 | 0 | 742 | 662 | 72 885 | 69 053 |
-| Equipement PVe | 0 | 7 825 | 2 476 | 0 | 0 | 0 | 0 | 7 825 | 2 476 |
-| + | 0 | 16 | 1 224 | 0 | 0 | 0 | 0 | 16 | 1 224 |
-| Exploitation informatique | 0 | 27 540 | 34 907 | 0 | 0 | 27 127 | 28 087 | 54 666 | 62 994 |
-| + | 0 | 26 317 | 32 957 | 0 | 0 | 26 397 | 24 811 | 52 713 | 57 768 |
-| Gestion du bâtiment | 0 | 3 944 | 4 008 | 0 | 0 | 8 050 | 8 129 | 11 993 | 12 137 |
-| + | 0 | 3 498 | 3 216 | 0 | 0 | 977 | 508 | 4 475 | 3 724 |
-| Pilotage support | 7 579 | 3 513 | 4 784 | 0 | 0 | 65 | 127 | 11 158 | 12 490 |
-| + | 6 843 | 3 669 | 4 678 | 0 | 0 | 162 | 112 | 10 674 | 11 633 |
-| Total | 7 579 | 125 010 | 128 478 | 0 | 0 | 36 441 | 37 849 | 169 031 | 173 906 |
-| + | 6 843 | 111 675 | 115 442 | 0 | 0 | 28 277 | 26 093 | 146 796 | 148 378 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Centre d'appels | Budget initial | 0 | 6 249 | 6 249 | 0 | 0 | 0 | 0 | 6 249 | 6 249 |
+| + | Compte financier * | 0 | 6 033 | 4 977 | 0 | 0 | 0 | 0 | 6 033 | 4 977 |
+| Editique | Budget initial | 0 | 75 940 | 76 054 | 0 | 0 | 1 200 | 1 506 | 77 140 | 77 561 |
+| + | Compte financier * | 0 | 72 143 | 68 390 | 0 | 0 | 742 | 662 | 72 885 | 69 053 |
+| Equipement PVe | Budget initial | 0 | 7 825 | 2 476 | 0 | 0 | 0 | 0 | 7 825 | 2 476 |
+| + | Compte financier * | 0 | 16 | 1 224 | 0 | 0 | 0 | 0 | 16 | 1 224 |
+| Exploitation informatique | Budget initial | 0 | 27 540 | 34 907 | 0 | 0 | 27 127 | 28 087 | 54 666 | 62 994 |
+| + | Compte financier * | 0 | 26 317 | 32 957 | 0 | 0 | 26 397 | 24 811 | 52 713 | 57 768 |
+| Gestion du bâtiment | Budget initial | 0 | 3 944 | 4 008 | 0 | 0 | 8 050 | 8 129 | 11 993 | 12 137 |
+| + | Compte financier * | 0 | 3 498 | 3 216 | 0 | 0 | 977 | 508 | 4 475 | 3 724 |
+| Pilotage support | Budget initial | 7 579 | 3 513 | 4 784 | 0 | 0 | 65 | 127 | 11 158 | 12 490 |
+| + | Compte financier * | 6 843 | 3 669 | 4 678 | 0 | 0 | 162 | 112 | 10 674 | 11 633 |
+| Total | Budget initial | 7 579 | 125 010 | 128 478 | 0 | 0 | 36 441 | 37 849 | 169 031 | 173 906 |
+| + | Compte financier * | 6 843 | 111 675 | 115 442 | 0 | 0 | 28 277 | 26 093 | 146 796 | 148 378 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

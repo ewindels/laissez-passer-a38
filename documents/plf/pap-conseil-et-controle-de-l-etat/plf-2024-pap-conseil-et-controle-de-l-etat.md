@@ -375,27 +375,27 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 202
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 165 – Conseil d'État et autres juridictions administratives | 611 889 278 | 611 889 278 |  | 611 889 278 | 519 133 207 |
-| + | 525 021 818 | 525 021 818 |  | 525 021 818 | 583 402 714 |
-| › Dépenses de personnel (Titre 2) | 406 659 583 | 406 659 583 |  | 406 659 583 | 436 743 672 |
-| + | 406 659 583 | 406 659 583 |  | 406 659 583 | 436 743 672 |
-| › Autres dépenses (Hors titre 2) | 205 229 695 | 205 229 695 |  | 205 229 695 | 82 389 535 |
-| + | 118 362 235 | 118 362 235 |  | 118 362 235 | 146 659 042 |
-| 126 – Conseil économique, social et environnemental | 45 137 172 | 45 137 172 |  | 45 137 172 | 44 907 172 |
-| + | 45 137 172 | 45 137 172 |  | 45 137 172 | 44 907 172 |
-| › Dépenses de personnel (Titre 2) | 35 959 665 | 35 959 665 |  | 35 959 665 | 35 829 665 |
-| + | 35 959 665 | 35 959 665 |  | 35 959 665 | 35 829 665 |
-| › Autres dépenses (Hors titre 2) | 9 177 507 | 9 177 507 |  | 9 177 507 | 9 077 507 |
-| + | 9 177 507 | 9 177 507 |  | 9 177 507 | 9 077 507 |
-| 164 – Cour des comptes et autres juridictions financières | 247 445 493 | 247 445 493 |  | 247 445 493 | 254 479 945 |
-| + | 247 416 003 | 247 416 003 |  | 247 416 003 | 255 247 223 |
-| › Dépenses de personnel (Titre 2) | 219 285 567 | 219 285 567 |  | 219 285 567 | 227 855 284 |
-| + | 219 285 567 | 219 285 567 |  | 219 285 567 | 227 855 284 |
-| › Autres dépenses (Hors titre 2) | 28 159 926 | 28 159 926 |  | 28 159 926 | 26 624 661 |
-| + | 28 130 436 | 28 130 436 |  | 28 130 436 | 27 391 939 |
+<!-- tableau id=p014-t250 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 165 – Conseil d'État et autres juridictions administratives | AE | 611 889 278 | 611 889 278 |  | 611 889 278 | 519 133 207 |
+| + | CP | 525 021 818 | 525 021 818 |  | 525 021 818 | 583 402 714 |
+| › Dépenses de personnel (Titre 2) | AE | 406 659 583 | 406 659 583 |  | 406 659 583 | 436 743 672 |
+| + | CP | 406 659 583 | 406 659 583 |  | 406 659 583 | 436 743 672 |
+| › Autres dépenses (Hors titre 2) | AE | 205 229 695 | 205 229 695 |  | 205 229 695 | 82 389 535 |
+| + | CP | 118 362 235 | 118 362 235 |  | 118 362 235 | 146 659 042 |
+| 126 – Conseil économique, social et environnemental | AE | 45 137 172 | 45 137 172 |  | 45 137 172 | 44 907 172 |
+| + | CP | 45 137 172 | 45 137 172 |  | 45 137 172 | 44 907 172 |
+| › Dépenses de personnel (Titre 2) | AE | 35 959 665 | 35 959 665 |  | 35 959 665 | 35 829 665 |
+| + | CP | 35 959 665 | 35 959 665 |  | 35 959 665 | 35 829 665 |
+| › Autres dépenses (Hors titre 2) | AE | 9 177 507 | 9 177 507 |  | 9 177 507 | 9 077 507 |
+| + | CP | 9 177 507 | 9 177 507 |  | 9 177 507 | 9 077 507 |
+| 164 – Cour des comptes et autres juridictions financières | AE | 247 445 493 | 247 445 493 |  | 247 445 493 | 254 479 945 |
+| + | CP | 247 416 003 | 247 416 003 |  | 247 416 003 | 255 247 223 |
+| › Dépenses de personnel (Titre 2) | AE | 219 285 567 | 219 285 567 |  | 219 285 567 | 227 855 284 |
+| + | CP | 219 285 567 | 219 285 567 |  | 219 285 567 | 227 855 284 |
+| › Autres dépenses (Hors titre 2) | AE | 28 159 926 | 28 159 926 |  | 28 159 926 | 26 624 661 |
+| + | CP | 28 130 436 | 28 130 436 |  | 28 130 436 | 27 391 939 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

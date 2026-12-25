@@ -327,17 +327,17 @@ Deux ans après le lancement des premiers dispositifs, plus de 25 appels à cand
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p015-t250 pages=15 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 180 – Presse et médias | 372 049 399 | 372 049 399 |  | 372 049 399 | 377 705 399 |
-| + | 371 009 279 | 371 009 279 |  | 371 009 279 | 376 665 279 |
-| › Autres dépenses (Hors titre 2) | 372 049 399 | 372 049 399 |  | 372 049 399 | 377 705 399 |
-| + | 371 009 279 | 371 009 279 |  | 371 009 279 | 376 665 279 |
-| 334 – Livre et industries culturelles | 330 337 709 | 330 337 709 |  | 330 337 709 | 364 169 976 |
-| + | 333 851 042 | 333 851 042 |  | 333 851 042 | 359 282 643 |
-| › Autres dépenses (Hors titre 2) | 330 337 709 | 330 337 709 |  | 330 337 709 | 364 169 976 |
-| + | 333 851 042 | 333 851 042 |  | 333 851 042 | 359 282 643 |
+<!-- tableau id=p015-t250 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 180 – Presse et médias | AE | 372 049 399 | 372 049 399 |  | 372 049 399 | 377 705 399 |
+| + | CP | 371 009 279 | 371 009 279 |  | 371 009 279 | 376 665 279 |
+| › Autres dépenses (Hors titre 2) | AE | 372 049 399 | 372 049 399 |  | 372 049 399 | 377 705 399 |
+| + | CP | 371 009 279 | 371 009 279 |  | 371 009 279 | 376 665 279 |
+| 334 – Livre et industries culturelles | AE | 330 337 709 | 330 337 709 |  | 330 337 709 | 364 169 976 |
+| + | CP | 333 851 042 | 333 851 042 |  | 333 851 042 | 359 282 643 |
+| › Autres dépenses (Hors titre 2) | AE | 330 337 709 | 330 337 709 |  | 330 337 709 | 364 169 976 |
+| + | CP | 333 851 042 | 333 851 042 |  | 333 851 042 | 359 282 643 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

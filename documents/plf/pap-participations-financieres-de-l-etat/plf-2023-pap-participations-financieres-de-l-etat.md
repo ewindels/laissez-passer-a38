@@ -373,17 +373,17 @@ Cependant comme les années précédentes, la prévision de recettes est une pr�
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
-<!-- tableau id=p016-t250 pages=16 -->
-| Programme ou type de dépense AE CP | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 731 – Opérations en capital intéressant les participations financières de l'État | 7 047 000 000 | 7 707 000 000 | 12 732 000 000 | 20 439 000 000 | 10 531 000 000 |
-| + | 7 047 000 000 | 7 707 000 000 | 12 732 000 000 | 20 439 000 000 | 10 531 000 000 |
-| › Autres dépenses (Hors titre 2) | 7 047 000 000 | 7 707 000 000 | 12 732 000 000 | 20 439 000 000 | 10 531 000 000 |
-| + | 7 047 000 000 | 7 707 000 000 | 12 732 000 000 | 20 439 000 000 | 10 531 000 000 |
-| 732 – Désendettement de l'État et d'établissements publics de l'État | 1 885 050 000 | 1 885 050 000 |  | 1 885 050 000 | 6 586 486 312 |
-| + | 1 885 050 000 | 1 885 050 000 |  | 1 885 050 000 | 6 586 486 312 |
-| › Autres dépenses (Hors titre 2) | 1 885 050 000 | 1 885 050 000 |  | 1 885 050 000 | 6 586 486 312 |
-| + | 1 885 050 000 | 1 885 050 000 |  | 1 885 050 000 | 6 586 486 312 |
+<!-- tableau id=p016-t250 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 731 – Opérations en capital intéressant les participations financières de l'État | AE | 7 047 000 000 | 7 707 000 000 | 12 732 000 000 | 20 439 000 000 | 10 531 000 000 |
+| + | CP | 7 047 000 000 | 7 707 000 000 | 12 732 000 000 | 20 439 000 000 | 10 531 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 7 047 000 000 | 7 707 000 000 | 12 732 000 000 | 20 439 000 000 | 10 531 000 000 |
+| + | CP | 7 047 000 000 | 7 707 000 000 | 12 732 000 000 | 20 439 000 000 | 10 531 000 000 |
+| 732 – Désendettement de l'État et d'établissements publics de l'État | AE | 1 885 050 000 | 1 885 050 000 |  | 1 885 050 000 | 6 586 486 312 |
+| + | CP | 1 885 050 000 | 1 885 050 000 |  | 1 885 050 000 | 6 586 486 312 |
+| › Autres dépenses (Hors titre 2) | AE | 1 885 050 000 | 1 885 050 000 |  | 1 885 050 000 | 6 586 486 312 |
+| + | CP | 1 885 050 000 | 1 885 050 000 |  | 1 885 050 000 | 6 586 486 312 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

@@ -2771,25 +2771,25 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p074-t623 pages=74-75 -->
+<!-- tableau id=p074-t623 pages=74-75 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CIFAD - Centre Interministériel de |  | 0 |  |  |  |  |  |  |  |  |  |  |
-| Formation Anti Drogue |  | 0 | 0 |  |  | 0 | 0 |  |  |  |  |  |
-| Conseil national des communes « |  | 9 |  |  |  | 14 |  |  |  | 10 |  |  |
-| Compagnon de la Libération » |  | 12 |  |  |  | 14 |  |  |  | 10 |  |  |
-| Grande Chancellerie de la Légion d'Honneur |  | 364 |  |  |  | 408 |  |  |  | 362 |  |  |
-| + |  | 370 |  |  |  | 408 |  |  |  | 366 |  |  |
-| IHEDN - Institut des hautes études de Défense nationale |  | 91 |  |  |  | 98 |  |  |  | 94 |  |  |
-| + |  | 96 |  |  |  | 100 |  |  |  | 90 |  |  |
-| INHES-J - Institut national des hautes études de la sécurité et de la justice |  | 75 |  |  |  | 79 | 1 |  |  | 69 | 1 |  |
-| + |  | 72 |  |  |  | 79 | 1 |  |  | 66 | 1 |  |
-| OFDT - Observatoire Français des |  | 29 | 2 |  |  | 29 | 2 |  |  | 27 | 1 |  |
-| Drogues et des Toxicomanies |  | 29 | 2 |  |  | 29 | 2 |  |  | 26 | 1 |  |
-| Total ETP |  | 568 | 2 |  |  | 628 | 3 |  |  | 562 | 2 |  |
-| Total ETPT |  | 579 | 2 |  |  | 630 | 3 |  |  | 558 | 2 |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CIFAD - Centre Interministériel de |  |  | 0 |  |  |  |  |  |  |  |  |  |  |
+| Formation Anti Drogue |  |  | 0 | 0 |  |  | 0 | 0 |  |  |  |  |  |
+| Conseil national des communes « |  |  | 9 |  |  |  | 14 |  |  |  | 10 |  |  |
+| Compagnon de la Libération » |  |  | 12 |  |  |  | 14 |  |  |  | 10 |  |  |
+| Grande Chancellerie de la Légion d'Honneur | ETP |  | 364 |  |  |  | 408 |  |  |  | 362 |  |  |
+| + | ETPT |  | 370 |  |  |  | 408 |  |  |  | 366 |  |  |
+| IHEDN - Institut des hautes études de Défense nationale | ETP |  | 91 |  |  |  | 98 |  |  |  | 94 |  |  |
+| + | ETPT |  | 96 |  |  |  | 100 |  |  |  | 90 |  |  |
+| INHES-J - Institut national des hautes études de la sécurité et de la justice | ETP |  | 75 |  |  |  | 79 | 1 |  |  | 69 | 1 |  |
+| + | ETPT |  | 72 |  |  |  | 79 | 1 |  |  | 66 | 1 |  |
+| OFDT - Observatoire Français des |  |  | 29 | 2 |  |  | 29 | 2 |  |  | 27 | 1 |  |
+| Drogues et des Toxicomanies |  |  | 29 | 2 |  |  | 29 | 2 |  |  | 26 | 1 |  |
+| Total ETP |  |  | 568 | 2 |  |  | 628 | 3 |  |  | 562 | 2 |  |
+| Total ETPT |  |  | 579 | 2 |  |  | 630 | 3 |  |  | 558 | 2 |  |
 <!-- /tableau -->
 
 <!-- p. 75 -->

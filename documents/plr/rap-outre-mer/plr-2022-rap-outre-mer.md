@@ -162,21 +162,21 @@ Les moyens de la loi de finances initiale ont par ailleurs été abondés par la
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p009-t149 pages=9 unite="(en millions d'euros)" -->
+<!-- tableau id=p009-t149 pages=9 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Verdissement | 0 | 0 |
-| + | 0 | 7 |
-| 123 Conditions de vie outre-mer | 0 | 0 |
-| + | 0 | 7 |
-| › Cohésion sociale et territoriale | 0 | 0 |
-| + | 0 | 1 |
-| 123 Conditions de vie outre-mer | 0 | 0 |
-| + | 0 | 1 |
-| Total | 0 | 0 |
-| + | 0 | 8 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Verdissement | AE | 0 | 0 |
+| + | CP | 0 | 7 |
+| 123 Conditions de vie outre-mer | AE | 0 | 0 |
+| + | CP | 0 | 7 |
+| › Cohésion sociale et territoriale | AE | 0 | 0 |
+| + | CP | 0 | 1 |
+| 123 Conditions de vie outre-mer | AE | 0 | 0 |
+| + | CP | 0 | 1 |
+| Total | AE | 0 | 0 |
+| + | CP | 0 | 8 |
 <!-- /tableau -->
 
 Les projets financés par le plan de relance ont continué à être mis en œuvre au cours de l’exercice 2022.

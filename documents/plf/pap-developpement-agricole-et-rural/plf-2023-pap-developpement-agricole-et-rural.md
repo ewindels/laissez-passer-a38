@@ -282,17 +282,17 @@ Les études de cas et le développement d’une culture de l’impact au niveau 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
-<!-- tableau id=p015-t250 pages=15 -->
-| Programme ou type de dépense AE CP | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 775 – Développement et transfert en agriculture | 60 480 000 | 60 480 000 |  | 60 480 000 | 60 480 000 |
-| + | 60 480 000 | 60 480 000 |  | 60 480 000 | 60 480 000 |
-| › Autres dépenses (Hors titre 2) | 60 480 000 | 60 480 000 |  | 60 480 000 | 60 480 000 |
-| + | 60 480 000 | 60 480 000 |  | 60 480 000 | 60 480 000 |
-| 776 – Recherche appliquée et innovation en agriculture | 65 520 000 | 65 520 000 |  | 65 520 000 | 65 520 000 |
-| + | 65 520 000 | 65 520 000 |  | 65 520 000 | 65 520 000 |
-| › Autres dépenses (Hors titre 2) | 65 520 000 | 65 520 000 |  | 65 520 000 | 65 520 000 |
-| + | 65 520 000 | 65 520 000 |  | 65 520 000 | 65 520 000 |
+<!-- tableau id=p015-t250 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | AE | 60 480 000 | 60 480 000 |  | 60 480 000 | 60 480 000 |
+| + | CP | 60 480 000 | 60 480 000 |  | 60 480 000 | 60 480 000 |
+| › Autres dépenses (Hors titre 2) | AE | 60 480 000 | 60 480 000 |  | 60 480 000 | 60 480 000 |
+| + | CP | 60 480 000 | 60 480 000 |  | 60 480 000 | 60 480 000 |
+| 776 – Recherche appliquée et innovation en agriculture | AE | 65 520 000 | 65 520 000 |  | 65 520 000 | 65 520 000 |
+| + | CP | 65 520 000 | 65 520 000 |  | 65 520 000 | 65 520 000 |
+| › Autres dépenses (Hors titre 2) | AE | 65 520 000 | 65 520 000 |  | 65 520 000 | 65 520 000 |
+| + | CP | 65 520 000 | 65 520 000 |  | 65 520 000 | 65 520 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

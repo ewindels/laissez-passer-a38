@@ -4227,19 +4227,19 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 #### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p143-t503 pages=143 -->
+<!-- tableau id=p143-t503 pages=143 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ANAH - Agence nationale de l'habitat |  | 119 |  |  |  | 118 |  |  |  | 118 |  |  |
-| + |  | 119 |  |  |  | 118 | 0 | 0 |  | 118 |  |  |
-| CGLLS - Caisse de garantie du logement locatif social |  | 29 |  |  |  | 29 |  |  |  | 28 |  |  |
-| + |  | 29 |  |  |  | 29 |  |  |  | 29 |  |  |
-| SGP - Société du Grand Paris |  | 104 | 3 | 3 |  | 128 |  |  |  | 127 | 7 | 7 |
-| + |  | 106 | 1 | 1 |  | 128 |  |  |  | 122 | 4 | 4 |
-| Total ETP |  | 252 | 3 | 3 |  | 275 |  |  |  | 273 | 7 | 7 |
-| Total ETPT |  | 254 | 1 | 1 |  | 275 | 0 | 0 |  | 269 | 4 | 4 |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ANAH - Agence nationale de l'habitat | ETP |  | 119 |  |  |  | 118 |  |  |  | 118 |  |  |
+| + | ETPT |  | 119 |  |  |  | 118 | 0 | 0 |  | 118 |  |  |
+| CGLLS - Caisse de garantie du logement locatif social | ETP |  | 29 |  |  |  | 29 |  |  |  | 28 |  |  |
+| + | ETPT |  | 29 |  |  |  | 29 |  |  |  | 29 |  |  |
+| SGP - Société du Grand Paris | ETP |  | 104 | 3 | 3 |  | 128 |  |  |  | 127 | 7 | 7 |
+| + | ETPT |  | 106 | 1 | 1 |  | 128 |  |  |  | 122 | 4 | 4 |
+| Total ETP |  |  | 252 | 3 | 3 |  | 275 |  |  |  | 273 | 7 | 7 |
+| Total ETPT |  |  | 254 | 1 | 1 |  | 275 | 0 | 0 |  | 269 | 4 | 4 |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
@@ -6235,17 +6235,17 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 #### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p200-t442 pages=200 -->
+<!-- tableau id=p200-t442 pages=200 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ACSE - Agence nationale pour la cohésion sociale et l'égalité des chances |  | 113 |  |  |  | 70 |  |  |  | 35 |  |  |
-| + |  | 113 |  |  |  | 121 |  |  |  | 70 |  |  |
-| ANRU - Agence nationale pour la rénovation urbaine |  | 83 | 5 |  |  | 81 | 4 |  |  | 79 | 7 |  |
-| + |  | 85 |  |  |  | 82 | 5 |  |  | 84 | 8 |  |
-| Total ETP |  | 196 | 5 |  |  | 151 | 4 |  |  | 114 | 7 |  |
-| Total ETPT |  | 198 |  |  |  | 203 | 5 |  |  | 154 | 8 |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ACSE - Agence nationale pour la cohésion sociale et l'égalité des chances | ETP |  | 113 |  |  |  | 70 |  |  |  | 35 |  |  |
+| + | ETPT |  | 113 |  |  |  | 121 |  |  |  | 70 |  |  |
+| ANRU - Agence nationale pour la rénovation urbaine | ETP |  | 83 | 5 |  |  | 81 | 4 |  |  | 79 | 7 |  |
+| + | ETPT |  | 85 |  |  |  | 82 | 5 |  |  | 84 | 8 |  |
+| Total ETP |  |  | 196 | 5 |  |  | 151 | 4 |  |  | 114 | 7 |  |
+| Total ETPT |  |  | 198 |  |  |  | 203 | 5 |  |  | 154 | 8 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.

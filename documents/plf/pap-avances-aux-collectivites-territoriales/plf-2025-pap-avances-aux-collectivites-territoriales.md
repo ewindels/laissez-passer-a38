@@ -295,19 +295,19 @@ La mission « Avances aux collectivités territoriales » retrace :
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p014-t520 pages=14 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| + | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| régies par l’article 74 de la Constitution |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| + | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, | 132 428 502 964 | 132 894 352 566 |  | 132 894 352 566 | 134 087 586 081 |
-| + | 132 428 502 964 | 132 894 352 566 |  | 132 894 352 566 | 134 087 586 081 |
-| établissements et divers organismes |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 132 428 502 964 | 132 894 352 566 |  | 132 894 352 566 | 134 087 586 081 |
-| + | 132 428 502 964 | 132 894 352 566 |  | 132 894 352 566 | 134 087 586 081 |
+<!-- tableau id=p014-t520 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités | AE | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| + | CP | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| régies par l’article 74 de la Constitution |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| + | CP | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, | AE | 132 428 502 964 | 132 894 352 566 |  | 132 894 352 566 | 134 087 586 081 |
+| + | CP | 132 428 502 964 | 132 894 352 566 |  | 132 894 352 566 | 134 087 586 081 |
+| établissements et divers organismes |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 132 428 502 964 | 132 894 352 566 |  | 132 894 352 566 | 134 087 586 081 |
+| + | CP | 132 428 502 964 | 132 894 352 566 |  | 132 894 352 566 | 134 087 586 081 |
 <!-- /tableau -->
 
 <!-- p. 15 -->

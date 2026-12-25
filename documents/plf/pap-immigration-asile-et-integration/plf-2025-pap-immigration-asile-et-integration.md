@@ -469,17 +469,17 @@ En 2023, le taux d’éloignement a continué à être impacté par les mesures 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p018-t180 pages=18 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 303 – Immigration et asile | 1 333 126 696 | 1 333 426 696 |  | 1 333 426 696 | 1 360 646 008 |
-| + | 1 724 843 750 | 1 725 143 750 |  | 1 725 143 750 | 1 681 331 079 |
-| › Autres dépenses (Hors titre 2) | 1 333 126 696 | 1 333 426 696 |  | 1 333 426 696 | 1 360 646 008 |
-| + | 1 724 843 750 | 1 725 143 750 |  | 1 725 143 750 | 1 681 331 079 |
-| 104 – Intégration et accès à la nationalité française | 431 211 365 | 431 411 365 |  | 431 411 365 | 369 408 842 |
-| + | 431 158 922 | 431 358 922 |  | 431 358 922 | 366 422 831 |
-| › Autres dépenses (Hors titre 2) | 431 211 365 | 431 411 365 |  | 431 411 365 | 369 408 842 |
-| + | 431 158 922 | 431 358 922 |  | 431 358 922 | 366 422 831 |
+<!-- tableau id=p018-t180 pages=18 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 303 – Immigration et asile | AE | 1 333 126 696 | 1 333 426 696 |  | 1 333 426 696 | 1 360 646 008 |
+| + | CP | 1 724 843 750 | 1 725 143 750 |  | 1 725 143 750 | 1 681 331 079 |
+| › Autres dépenses (Hors titre 2) | AE | 1 333 126 696 | 1 333 426 696 |  | 1 333 426 696 | 1 360 646 008 |
+| + | CP | 1 724 843 750 | 1 725 143 750 |  | 1 725 143 750 | 1 681 331 079 |
+| 104 – Intégration et accès à la nationalité française | AE | 431 211 365 | 431 411 365 |  | 431 411 365 | 369 408 842 |
+| + | CP | 431 158 922 | 431 358 922 |  | 431 358 922 | 366 422 831 |
+| › Autres dépenses (Hors titre 2) | AE | 431 211 365 | 431 411 365 |  | 431 411 365 | 369 408 842 |
+| + | CP | 431 158 922 | 431 358 922 |  | 431 358 922 | 366 422 831 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

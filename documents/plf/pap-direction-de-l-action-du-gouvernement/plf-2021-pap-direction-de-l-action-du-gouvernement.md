@@ -255,25 +255,25 @@ La stratégie de la mission « Direction de l’action du Gouvernement » s'ar
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p011-t249 pages=11 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 129 – Coordination du travail gouvernemental | 712 923 850 | 710 389 516 |  | 710 389 516 | 723 186 115 |
-| + | 692 565 556 | 690 031 222 |  | 690 031 222 | 709 665 821 |
-| › Dépenses de personnel (Titre 2) | 225 370 136 | 225 370 136 |  | 225 370 136 | 236 548 927 |
-| + | 225 370 136 | 225 370 136 |  | 225 370 136 | 236 548 927 |
-| › Autres dépenses (Hors titre 2) | 487 553 714 | 485 019 380 |  | 485 019 380 | 486 637 188 |
-| + | 467 195 420 | 464 661 086 |  | 464 661 086 | 473 116 894 |
-| 308 – Protection des droits et libertés | 100 666 939 | 100 500 936 |  | 100 500 936 | 104 111 852 |
-| + | 101 085 665 | 100 919 662 |  | 100 919 662 | 103 238 723 |
-| › Dépenses de personnel (Titre 2) | 48 405 597 | 48 405 597 |  | 48 405 597 | 50 779 259 |
-| + | 48 405 597 | 48 405 597 |  | 48 405 597 | 50 779 259 |
-| › Autres dépenses (Hors titre 2) | 52 261 342 | 52 095 339 |  | 52 095 339 | 53 332 593 |
-| + | 52 680 068 | 52 514 065 |  | 52 514 065 | 52 459 464 |
-| 359 – Présidence française du Conseil de l'Union européenne en 2022 |  |  |  |  | 126 599 049 |
-| + |  |  |  |  | 47 439 494 |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 126 599 049 |
-| + |  |  |  |  | 47 439 494 |
+<!-- tableau id=p011-t249 pages=11 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 129 – Coordination du travail gouvernemental | AE | 712 923 850 | 710 389 516 |  | 710 389 516 | 723 186 115 |
+| + | CP | 692 565 556 | 690 031 222 |  | 690 031 222 | 709 665 821 |
+| › Dépenses de personnel (Titre 2) | AE | 225 370 136 | 225 370 136 |  | 225 370 136 | 236 548 927 |
+| + | CP | 225 370 136 | 225 370 136 |  | 225 370 136 | 236 548 927 |
+| › Autres dépenses (Hors titre 2) | AE | 487 553 714 | 485 019 380 |  | 485 019 380 | 486 637 188 |
+| + | CP | 467 195 420 | 464 661 086 |  | 464 661 086 | 473 116 894 |
+| 308 – Protection des droits et libertés | AE | 100 666 939 | 100 500 936 |  | 100 500 936 | 104 111 852 |
+| + | CP | 101 085 665 | 100 919 662 |  | 100 919 662 | 103 238 723 |
+| › Dépenses de personnel (Titre 2) | AE | 48 405 597 | 48 405 597 |  | 48 405 597 | 50 779 259 |
+| + | CP | 48 405 597 | 48 405 597 |  | 48 405 597 | 50 779 259 |
+| › Autres dépenses (Hors titre 2) | AE | 52 261 342 | 52 095 339 |  | 52 095 339 | 53 332 593 |
+| + | CP | 52 680 068 | 52 514 065 |  | 52 514 065 | 52 459 464 |
+| 359 – Présidence française du Conseil de l'Union européenne en 2022 | AE |  |  |  |  | 126 599 049 |
+| + | CP |  |  |  |  | 47 439 494 |
+| › Autres dépenses (Hors titre 2) | AE |  |  |  |  | 126 599 049 |
+| + | CP |  |  |  |  | 47 439 494 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

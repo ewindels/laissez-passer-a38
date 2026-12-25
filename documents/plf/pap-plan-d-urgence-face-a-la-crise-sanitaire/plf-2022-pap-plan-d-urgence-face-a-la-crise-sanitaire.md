@@ -178,27 +178,27 @@ Comme indiqué dans l’exposé général des motifs du premier PLFR de 2020, ce
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p009-t249 pages=9 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 356 – Prise en charge du chômage partiel et financement des aides d’urgence aux employeurs |  |  | 2 200 000 000 | 2 200 000 000 |  |
-| + |  |  | 2 200 000 000 | 2 200 000 000 |  |
-| › et aux actifs précaires à la suite de la crise sanitaire |  |  |  |  |  |
-| ›› Autres dépenses (Hors titre 2) |  |  | 2 200 000 000 | 2 200 000 000 |  |
-| + |  |  | 2 200 000 000 | 2 200 000 000 |  |
-| 357 – Fonds de solidarité pour les entreprises à la suite de la crise sanitaire |  | 5 600 000 000 | 3 603 000 000 | 9 203 000 000 |  |
-| + |  | 5 600 000 000 | 3 603 000 000 | 9 203 000 000 |  |
-| › Autres dépenses (Hors titre 2) |  | 5 600 000 000 | 3 603 000 000 | 9 203 000 000 |  |
-| + |  | 5 600 000 000 | 3 603 000 000 | 9 203 000 000 |  |
-| › 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises |  |  | 4 000 000 000 | 4 000 000 000 |  |
-| + |  |  | 4 000 000 000 | 4 000 000 000 |  |
-| › les plus touchées par la crise sanitaire |  |  |  |  |  |
-| ›› Autres dépenses (Hors titre 2) |  |  | 4 000 000 000 | 4 000 000 000 |  |
-| + |  |  | 4 000 000 000 | 4 000 000 000 |  |
-| 366 – Matériels sanitaires pour faire face à la crise de la Covid-19 |  | 430 000 000 |  | 430 000 000 | 200 000 000 |
-| + |  | 430 000 000 |  | 430 000 000 | 200 000 000 |
-| › Autres dépenses (Hors titre 2) |  | 430 000 000 |  | 430 000 000 | 200 000 000 |
-| + |  | 430 000 000 |  | 430 000 000 | 200 000 000 |
+<!-- tableau id=p009-t249 pages=9 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 356 – Prise en charge du chômage partiel et financement des aides d’urgence aux employeurs | AE |  |  | 2 200 000 000 | 2 200 000 000 |  |
+| + | CP |  |  | 2 200 000 000 | 2 200 000 000 |  |
+| › et aux actifs précaires à la suite de la crise sanitaire |  |  |  |  |  |  |
+| ›› Autres dépenses (Hors titre 2) | AE |  |  | 2 200 000 000 | 2 200 000 000 |  |
+| + | CP |  |  | 2 200 000 000 | 2 200 000 000 |  |
+| 357 – Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | AE |  | 5 600 000 000 | 3 603 000 000 | 9 203 000 000 |  |
+| + | CP |  | 5 600 000 000 | 3 603 000 000 | 9 203 000 000 |  |
+| › Autres dépenses (Hors titre 2) | AE |  | 5 600 000 000 | 3 603 000 000 | 9 203 000 000 |  |
+| + | CP |  | 5 600 000 000 | 3 603 000 000 | 9 203 000 000 |  |
+| › 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises | AE |  |  | 4 000 000 000 | 4 000 000 000 |  |
+| + | CP |  |  | 4 000 000 000 | 4 000 000 000 |  |
+| › les plus touchées par la crise sanitaire |  |  |  |  |  |  |
+| ›› Autres dépenses (Hors titre 2) | AE |  |  | 4 000 000 000 | 4 000 000 000 |  |
+| + | CP |  |  | 4 000 000 000 | 4 000 000 000 |  |
+| 366 – Matériels sanitaires pour faire face à la crise de la Covid-19 | AE |  | 430 000 000 |  | 430 000 000 | 200 000 000 |
+| + | CP |  | 430 000 000 |  | 430 000 000 | 200 000 000 |
+| › Autres dépenses (Hors titre 2) | AE |  | 430 000 000 |  | 430 000 000 | 200 000 000 |
+| + | CP |  | 430 000 000 |  | 430 000 000 | 200 000 000 |
 <!-- /tableau -->
 
 <!-- p. 10 -->

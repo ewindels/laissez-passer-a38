@@ -1323,18 +1323,17 @@ L’action sociale de la mission « Justice » est entièrement financée par le
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
-<!-- tableau id=p048-t643 pages=48 unite="(en millions d’euros)" -->
+<!-- tableau id=p048-t643 pages=48 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
-| Autorisations d’engagement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Crédits de paiement |  |  |  |  |  |  |  |  |
-| › Investissement | 986,1 | -96,6 |  |  |  |  |  | 889,5 |
-| + |  |  |  |  | 6,3 | 719,3 |  | 725,5 |
-| ›› Fonctionnement |  |  |  |  | 8 | 951,4 |  | 959,4 |
-| + |  |  |  |  | 8 | 951,4 |  | 959,4 |
-| ›› Financement |  |  |  |  | 12,7 | 630,1 |  | 642,8 |
-| + |  |  |  |  | 12,7 | 630,1 |  | 642,8 |
+|  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 986,1 | -96,6 |  |  |  |  |  | 889,5 |
+| + | Crédits de paiement |  |  |  |  | 6,3 | 719,3 |  | 725,5 |
+| › Fonctionnement | Autorisations d’engagement |  |  |  |  | 8 | 951,4 |  | 959,4 |
+| + | Crédits de paiement |  |  |  |  | 8 | 951,4 |  | 959,4 |
+| › Financement | Autorisations d’engagement |  |  |  |  | 12,7 | 630,1 |  | 642,8 |
+| + | Crédits de paiement |  |  |  |  | 12,7 | 630,1 |  | 642,8 |
 <!-- /tableau -->
 
 La construction du futur palais de justice de Paris répond, d’une part, à l’éclatement actuel des services du tribunal de grande instance de Paris, dispersé sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Le bâtiment du futur palais de justice de Paris accueillera le tribunal de grande instance de Paris, le service du procureur financier à compétence nationale, le tribunal de police, les tribunaux d’instance parisiens et les services de l’officier du ministère public. À la signature du contrat de partenariat public-privé intervenue le 15 février 2012, la somme de 986 146 590 € a été engagée, au titre de la part « investissement ». Les premiers paiements interviendront en 2017, lors de la prise de possession du bâtiment. À la suite de la fixation contractuelle des taux du contrat de partenariat intervenue le 28 mai 2014, un retrait de 96 647  946 € d’autorisations d’engagement a été permis, ramenant la somme des autorisations d’engagement du contrat de partenariat à 889 498 644 €. À compter de la date de prise de possession, une partie des autorisations d’engagement (163 M€), correspondant aux indemnités de dédit et à l’enveloppe pour aléas, sera retraitée et ne fera donc pas l’objet d’une couverture en CP (voir tableau ci-dessus).
@@ -1344,18 +1343,17 @@ La construction du futur palais de justice de Paris répond, d’une part, à l�
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-<!-- tableau id=p049-t272 pages=49 unite="(en millions d’euros)" -->
+<!-- tableau id=p049-t272 pages=49 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-| Autorisations d’engagement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Crédits de paiement |  |  |  |  |  |  |  |  |
-| › Investissement | 43,1 | -3 |  |  |  |  |  | 40,1 |
-| + |  |  | 0,7 | 1,3 | 1,3 | 32,7 |  | 36 |
-| ›› Fonctionnement |  |  | 0,5 | 1,5 | 1,5 | 52,1 |  | 55,5 |
-| + |  |  | 0,5 | 1,5 | 1,5 | 52,1 |  | 55,5 |
-| ›› Financement |  |  | 0,4 | 1,3 | 1,3 | 31,5 |  | 34,4 |
-| + |  |  | 0,4 | 1,3 | 1,3 | 31,5 |  | 34,4 |
+|  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 43,1 | -3 |  |  |  |  |  | 40,1 |
+| + | Crédits de paiement |  |  | 0,7 | 1,3 | 1,3 | 32,7 |  | 36 |
+| › Fonctionnement | Autorisations d’engagement |  |  | 0,5 | 1,5 | 1,5 | 52,1 |  | 55,5 |
+| + | Crédits de paiement |  |  | 0,5 | 1,5 | 1,5 | 52,1 |  | 55,5 |
+| › Financement | Autorisations d’engagement |  |  | 0,4 | 1,3 | 1,3 | 31,5 |  | 34,4 |
+| + | Crédits de paiement |  |  | 0,4 | 1,3 | 1,3 | 31,5 |  | 34,4 |
 <!-- /tableau -->
 
 Le projet de construction du futur palais de justice de Caen consiste à reloger le tribunal de grande instance et le tribunal d’instance dans un bâtiment neuf à construire sur le site de la presqu’île à Caen, compte tenu de la situation d’urgence due à l’importante dégradation du palais Fontette, bâtiment du 18è siècle, qui abrite actuellement le tribunal d’instance de Caen. À la signature du contrat de partenariat public privé intervenue le 18 décembre 2012, la somme de 43 076 711 € d’autorisations d’engagement a été engagée. Les premiers paiements interviendront au dernier trimestre 2015, lors de la prise de possession du bâtiment. À la suite de la fixation contractuelle des taux du contrat de partenariat, intervenue le 21 janvier 2014, un retrait de 2 971 936 € d’autorisations d’engagement a été permis, ramenant la somme des autorisations d’engagement du contrat de partenariat à 40 104  775 €. À compter de la date de prise de possession, une partie des autorisations d’engagement (4 M€), correspondant aux indemnités de dédit et à l’enveloppe pour aléas, sera retraitée et ne fera donc pas l’objet d’une couverture en CP (voir tableau ci-dessus). COÛTS SYNTHÉTIQUES TRANSVERSAUX

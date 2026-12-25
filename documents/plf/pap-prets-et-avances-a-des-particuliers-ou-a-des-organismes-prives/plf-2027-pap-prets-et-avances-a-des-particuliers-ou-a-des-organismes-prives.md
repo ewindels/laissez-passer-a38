@@ -369,23 +369,23 @@ Les recettes correspondent :
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p015-t239 pages=15 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| › Autres dépenses (Hors titre 2) | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| 862 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 |  | 75 000 000 | 100 000 000 |
-| + | 75 000 000 | 75 000 000 |  | 75 000 000 | 100 000 000 |
-| › Autres dépenses (Hors titre 2) | 75 000 000 | 75 000 000 |  | 75 000 000 | 100 000 000 |
-| + | 75 000 000 | 75 000 000 |  | 75 000 000 | 100 000 000 |
-| 878 – Soutien à la filière nickel en Nouvelle Calédonie |  | 290 000 000 |  | 290 000 000 | 130 000 000 |
-| + |  | 290 000 000 |  | 290 000 000 | 130 000 000 |
-| › Autres dépenses (Hors titre 2) |  | 290 000 000 |  | 290 000 000 | 130 000 000 |
-| + |  | 290 000 000 |  | 290 000 000 | 130 000 000 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris - Charles-de-Gaulle | 150 000 000 | 150 000 000 |  | 150 000 000 | 121 785 310 |
-| › Autres dépenses (Hors titre 2) | 150 000 000 | 150 000 000 |  | 150 000 000 | 121 785 310 |
+<!-- tableau id=p015-t239 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | AE | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + | CP | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| › Autres dépenses (Hors titre 2) | AE | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + | CP | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| 862 – Prêts pour le développement économique et social | AE | 75 000 000 | 75 000 000 |  | 75 000 000 | 100 000 000 |
+| + | CP | 75 000 000 | 75 000 000 |  | 75 000 000 | 100 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 75 000 000 | 75 000 000 |  | 75 000 000 | 100 000 000 |
+| + | CP | 75 000 000 | 75 000 000 |  | 75 000 000 | 100 000 000 |
+| 878 – Soutien à la filière nickel en Nouvelle Calédonie | AE |  | 290 000 000 |  | 290 000 000 | 130 000 000 |
+| + | CP |  | 290 000 000 |  | 290 000 000 | 130 000 000 |
+| › Autres dépenses (Hors titre 2) | AE |  | 290 000 000 |  | 290 000 000 | 130 000 000 |
+| + | CP |  | 290 000 000 |  | 290 000 000 | 130 000 000 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris - Charles-de-Gaulle |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 121 785 310 |
+| › Autres dépenses (Hors titre 2) |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 121 785 310 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

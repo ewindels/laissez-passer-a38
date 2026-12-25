@@ -1275,15 +1275,15 @@ Le taux d‘insertion est en augmentation de 2,7 points par rapport à 2009 ce q
 
 Un contrat de partenariat public-privé a été signé par l’État et le groupement Sport Partenariat le 21 décembre 2006 pour une durée de trente ans. Ce contrat porte sur la construction, la réhabilitation puis l’exploitation et la gestion des bâtiments de la partie nord de l’INSEP.
 
-<!-- tableau id=p047-t535 pages=47 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 84 | 0 | 0 | 0 | 0 | 15 | 99 |
-| + | 30 | 1 | 1 | 1 | 1 | 55 | 89 |
-| Fonctionnement | 15 | 8 | 8 | 8 | 8 | 173 | 220 |
-| + | 15 | 8 | 8 | 8 | 8 | 173 | 220 |
-| Financement | 9 | 0 | 0 | 3 | 3 | 41 | 56 |
-| + | 3 | 3 | 3 | 3 | 3 | 41 | 56 |
+<!-- tableau id=p047-t535 pages=47 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 84 | 0 | 0 | 0 | 0 | 15 | 99 |
+| + | Crédits de paiement | 30 | 1 | 1 | 1 | 1 | 55 | 89 |
+| Fonctionnement | Autorisations d’engagement | 15 | 8 | 8 | 8 | 8 | 173 | 220 |
+| + | Crédits de paiement | 15 | 8 | 8 | 8 | 8 | 173 | 220 |
+| Financement | Autorisations d’engagement | 9 | 0 | 0 | 3 | 3 | 41 | 56 |
+| + | Crédits de paiement | 3 | 3 | 3 | 3 | 3 | 41 | 56 |
 <!-- /tableau -->
 
 La présentation de ce tableau a été modifiée par rapport aux PAP précédents pour identifier les charges liées au financement depuis 2010. La colonne « 2010 » comprend les dépenses réalisées des années 2006 à 2010. A noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit (cf. texte ci-après). Périmètre du projet et son état d’avancement

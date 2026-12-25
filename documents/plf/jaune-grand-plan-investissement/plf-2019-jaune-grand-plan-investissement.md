@@ -261,22 +261,22 @@ Le placement sur un compte au Trésor permet d’assurer un rendement certain sa
 
 #### (en millions d’euros)
 
-<!-- tableau id=p015-t161 pages=15 -->
+<!-- tableau id=p015-t161 pages=15 lignes=AE|CP -->
 (en millions d’euros)
 
-| Initiative / Action GPI AE CP | 2018 Exécution au 30 juin 2018 | 2019 |
-| --- | --- | --- |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 1 | 900 |
-| + | 0 | 100 |
-| › Rénovation des cités administratives et autres sites domaniaux multi-occupants (Accélérer la transition écologique) | 1 0 | 900 100 |
-| Initiative 20 : Créer un fonds pour la transformation publique | 0 | 250 |
-| + | 0 | 160 |
-| › Fonds pour la transformation de l'action publique (Construire l’État de l’âge numérique) | 0 0 | 250 160 |
-| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | 0 | 50 |
-| + | 0 | 50 |
-| Fonds d'accompagnement interministériel RH (Construire l’État de l’âge numérique) | 0 0 | 50 50 |
-| Total | 1 | 1 200 |
-| + | 0 | 310 |
+| Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 1 | 900 |
+| + | CP | 0 | 100 |
+| › Rénovation des cités administratives et autres sites domaniaux multi-occupants (Accélérer la transition écologique) |  | 1 0 | 900 100 |
+| Initiative 20 : Créer un fonds pour la transformation publique | AE | 0 | 250 |
+| + | CP | 0 | 160 |
+| › Fonds pour la transformation de l'action publique (Construire l’État de l’âge numérique) |  | 0 0 | 250 160 |
+| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | AE | 0 | 50 |
+| + | CP | 0 | 50 |
+| Fonds d'accompagnement interministériel RH (Construire l’État de l’âge numérique) |  | 0 0 | 50 50 |
+| Total | AE | 1 | 1 200 |
+| + | CP | 0 | 310 |
 <!-- /tableau -->
 
 L’ensemble des crédits de la mission « Action et transformation publiques » est labellisé au titre du Grand plan d’investissement.
@@ -359,22 +359,22 @@ L’ensemble des crédits de l’action Accompagnement interministériel « Ress
 
 #### (en millions d’euros)
 
-<!-- tableau id=p018-t161 pages=18 -->
+<!-- tableau id=p018-t161 pages=18 lignes=AE|CP -->
 (en millions d’euros)
 
-| Initiative / Action GPI AE CP | 2018 Exécution au 30 juin 2018 | 2019 |
-| --- | --- | --- |
-| Initiative : Stimuler la transformation des filières agricoles et agroalimentaires | 136 103 | 158 216 |
-| Fonds avenir bio (Ancrer la compétitivité sur l’innovation) | 0 | 8 |
-| + | 0 | 8 |
-| MAEC-Bio (Ancrer la compétitivité sur l’innovation) | 69 | 63 |
-| + | 56 | 104 |
-| Mesures forêt (Ancrer la compétitivité sur l’innovation) | 11 | 26 |
-| + | 3 | 21 |
-| Modernisation (Ancrer la compétitivité sur l’innovation) | 56 | 62 |
-| + | 45 | 84 |
-| Total | 136 | 158 |
-| + | 103 | 216 |
+| Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
+| --- | --- | --- | --- |
+| Initiative : Stimuler la transformation des filières agricoles et agroalimentaires |  | 136 103 | 158 216 |
+| Fonds avenir bio (Ancrer la compétitivité sur l’innovation) | AE | 0 | 8 |
+| + | CP | 0 | 8 |
+| MAEC-Bio (Ancrer la compétitivité sur l’innovation) | AE | 69 | 63 |
+| + | CP | 56 | 104 |
+| Mesures forêt (Ancrer la compétitivité sur l’innovation) | AE | 11 | 26 |
+| + | CP | 3 | 21 |
+| Modernisation (Ancrer la compétitivité sur l’innovation) | AE | 56 | 62 |
+| + | CP | 45 | 84 |
+| Total | AE | 136 | 158 |
+| + | CP | 103 | 216 |
 <!-- /tableau -->
 
 Le Grand Plan d’Investissement (GPI) comporte un volet agricole, qui a vocation à accompagner les filières agricoles et agro-alimentaires et la filière forêt-bois dans leur recherche de meilleures valorisations et leur transition écologique. Il complète les dispositions prévues dans le projet de loi « pour l’équilibre des relations commerciales dans le secteur agricole et une alimentation saine et durable ». Le volet agricole du GPI mobilise et complète les programmes européens et nationaux existants, en introduisant de nouveaux outils tels que des fonds de garantie, des offres de prêts sans garantie et des apports en fonds propres afin de maximiser l’effet de levier des financements publics. La mobilisation de fonds privés est également encouragée en complémentarité de ces interventions et des contributions apportées par les porteurs de projets. Le volet agricole du GPI s’articule autour de 3 axes structurants pour répondre à la fois aux besoins d’investissements des acteurs économiques de l’amont et de l’aval des filières, mais également soutenir les dynamiques d’innovation associant les acteurs dans les filières et les territoires. L'Axe 1 « Transformation de l’amont agricole et forestier » regroupe :
@@ -491,21 +491,21 @@ L’action 135-04, « Réglementation, politique technique et qualité de la con
 
 #### (en millions d’euros)
 
-<!-- tableau id=p023-t161 pages=23 -->
+<!-- tableau id=p023-t161 pages=23 lignes=AE|CP -->
 (en millions d’euros)
 
-| Initiative / Action GPI AE CP | 2018 Exécution au 30 juin 2018 | 2019 |
-| --- | --- | --- |
-| Initiative 5 : Moderniser les réseaux routiers et ferroviaires | 147 | 515 |
-| + | 147 | 515 |
-| Accélérer la rénovation du réseau ferré (Accélérer la transition écologique) | 97 | 365 |
-| + | 97 | 365 |
-| Soutenir la rénovation du réseau routier et des voies navigables (Accélérer la transition écologique) | 50 50 | 150 150 |
-| Initiative 8 : Développer des modèles de rupture pour la ville de demain | 82 | 158 |
-| + | 82 | 158 |
-| Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) (Accélérer la transition écologique) | 82 82 | 158 158 |
-| Total | 229 | 673 |
-| + | 229 | 673 |
+| Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
+| --- | --- | --- | --- |
+| Initiative 5 : Moderniser les réseaux routiers et ferroviaires | AE | 147 | 515 |
+| + | CP | 147 | 515 |
+| Accélérer la rénovation du réseau ferré (Accélérer la transition écologique) | AE | 97 | 365 |
+| + | CP | 97 | 365 |
+| Soutenir la rénovation du réseau routier et des voies navigables (Accélérer la transition écologique) |  | 50 50 | 150 150 |
+| Initiative 8 : Développer des modèles de rupture pour la ville de demain | AE | 82 | 158 |
+| + | CP | 82 | 158 |
+| Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) (Accélérer la transition écologique) |  | 82 82 | 158 158 |
+| Total | AE | 229 | 673 |
+| + | CP | 229 | 673 |
 <!-- /tableau -->
 
 À l’échelle du quinquennat, le grand plan d’investissement vise à accélérer la transition écologique. L’enjeu est de mobiliser tous les acteurs, citoyens, entreprises, territoires, pour placer l’économie française sur une trajectoire d’investissements permettant d’atteindre l’objectif de neutralité carbone en 2050. À cette fin, le grand plan d’investissement pourra mobiliser 20,1 Md€. Dans le cadre des actions en lien direct avec la mission « Écologie, développement et mobilités durables », le grand plan d’investissement prévoit notamment :

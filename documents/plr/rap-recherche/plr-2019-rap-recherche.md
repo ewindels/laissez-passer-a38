@@ -3136,17 +3136,17 @@ A l’issue de la 1ère année des CCT Outre-Mer les crédits mis en place s’
 
 ### MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "FORMATION-INNOVATION"
 
-<!-- tableau id=p083-t656 pages=83 -->
+<!-- tableau id=p083-t656 pages=83 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "FORMATION-INNOVATION"
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 53 100 000 | 51 863 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 3 500 000 | 2 148 607 | 1 000 000 | 1 124 000 | 1 000 000 | 1 455 000 | 1 335 000 | 1 333 000 | 44 667 193 |
-| Fonctionnement | 1 900 000 | 1 985 132 | 1 200 000 | 610 000 | 1 200 000 | 679 000 | 1 340 000 | 1 430 000 | 29 483 000 |
-| + | 1 900 000 | 1 985 132 | 1 200 000 | 610 000 | 1 200 000 | 679 000 | 1 340 000 | 1 430 000 | 29 483 000 |
-| Financement | 1 750 000 | 1 600 000 | 1 100 000 | 1 100 000 | 1 100 000 | 900 000 | 1 335 000 | 1 425 000 | 29 483 000 |
-| + | 1 750 000 | 1 600 000 | 1 100 000 | 1 100 000 | 1 100 000 | 900 000 | 1 335 000 | 1 425 000 | 29 483 000 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 53 100 000 | 51 863 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 3 500 000 | 2 148 607 | 1 000 000 | 1 124 000 | 1 000 000 | 1 455 000 | 1 335 000 | 1 333 000 | 44 667 193 |
+| Fonctionnement | AE | 1 900 000 | 1 985 132 | 1 200 000 | 610 000 | 1 200 000 | 679 000 | 1 340 000 | 1 430 000 | 29 483 000 |
+| + | CP | 1 900 000 | 1 985 132 | 1 200 000 | 610 000 | 1 200 000 | 679 000 | 1 340 000 | 1 430 000 | 29 483 000 |
+| Financement | AE | 1 750 000 | 1 600 000 | 1 100 000 | 1 100 000 | 1 100 000 | 900 000 | 1 335 000 | 1 425 000 | 29 483 000 |
+| + | CP | 1 750 000 | 1 600 000 | 1 100 000 | 1 100 000 | 1 100 000 | 900 000 | 1 335 000 | 1 425 000 | 29 483 000 |
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -3170,17 +3170,17 @@ Le contrat de partenariat a été transféré à l’université de Lille à par
 
 ### MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "RECHERCHE - CITE SCIENTIFIQUE"
 
-<!-- tableau id=p084-t420 pages=84 -->
+<!-- tableau id=p084-t420 pages=84 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "RECHERCHE - CITE SCIENTIFIQUE"
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 39 540 000 | 39 541 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 294 000 | 700 000 | 994 000 | 1 085 000 | 700 000 | 36 468 000 |
-| Fonctionnement | 1 260 000 | 0 | 0 | 98 000 | 1 000 000 | 1 171 000 | 1 300 000 | 1 490 000 | 32 680 000 |
-| + | 1 260 000 | 0 | 0 | 98 000 | 1 000 000 | 1 171 000 | 1 300 000 | 1 490 000 | 32 680 000 |
-| Financement | 0 | 0 | 0 | 200 000 | 1 000 000 | 1 000 000 | 1 200 000 | 1 490 000 | 32 680 000 |
-| + | 0 | 0 | 0 | 200 000 | 1 000 000 | 1 000 000 | 1 200 000 | 1 490 000 | 32 680 000 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 39 540 000 | 39 541 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 294 000 | 700 000 | 994 000 | 1 085 000 | 700 000 | 36 468 000 |
+| Fonctionnement | AE | 1 260 000 | 0 | 0 | 98 000 | 1 000 000 | 1 171 000 | 1 300 000 | 1 490 000 | 32 680 000 |
+| + | CP | 1 260 000 | 0 | 0 | 98 000 | 1 000 000 | 1 171 000 | 1 300 000 | 1 490 000 | 32 680 000 |
+| Financement | AE | 0 | 0 | 0 | 200 000 | 1 000 000 | 1 000 000 | 1 200 000 | 1 490 000 | 32 680 000 |
+| + | CP | 0 | 0 | 0 | 200 000 | 1 000 000 | 1 000 000 | 1 200 000 | 1 490 000 | 32 680 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat « recherche – cité scientifique » a été signé par la COMUE Université Lille Nord de France le 28 octobre 2016 pour une durée de travaux de 31 mois et d’exploitation de 25 ans.
@@ -3206,17 +3206,17 @@ Le contrat de partenariat a été transféré à l’université de Lille à par
 
 ### MARCHÉ DE PARTENARIAT / CAMPUS INNOVANT UNIVERSITÉ DE BOURGOGNE
 
-<!-- tableau id=p085-t150 pages=85 -->
+<!-- tableau id=p085-t150 pages=85 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS INNOVANT UNIVERSITÉ DE BOURGOGNE
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 24 600 000 | 24 558 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 900 000 | 1 924 754 | 650 000 | 650 000 | 690 000 | 660 000 | 690 000 | 685 000 | 19 948 741 |
-| Fonctionnement | 1 800 000 | 1 012 904 | 500 000 | 0 | 200 000 | 100 000 | 238 000 | 441 000 | 10 652 000 |
-| + | 1 800 000 | 1 012 904 | 500 000 | 0 | 200 000 | 100 000 | 238 000 | 441 000 | 10 652 000 |
-| Financement | 1 600 000 | 1 769 462 | 500 000 | 906 000 | 760 000 | 902 000 | 500 000 | 500 000 | 10 652 000 |
-| + | 1 600 000 | 1 769 462 | 500 000 | 906 000 | 760 000 | 902 000 | 500 000 | 500 000 | 10 652 000 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 24 600 000 | 24 558 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 1 900 000 | 1 924 754 | 650 000 | 650 000 | 690 000 | 660 000 | 690 000 | 685 000 | 19 948 741 |
+| Fonctionnement | AE | 1 800 000 | 1 012 904 | 500 000 | 0 | 200 000 | 100 000 | 238 000 | 441 000 | 10 652 000 |
+| + | CP | 1 800 000 | 1 012 904 | 500 000 | 0 | 200 000 | 100 000 | 238 000 | 441 000 | 10 652 000 |
+| Financement | AE | 1 600 000 | 1 769 462 | 500 000 | 906 000 | 760 000 | 902 000 | 500 000 | 500 000 | 10 652 000 |
+| + | CP | 1 600 000 | 1 769 462 | 500 000 | 906 000 | 760 000 | 902 000 | 500 000 | 500 000 | 10 652 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat du campus innovant porté par l’université de Bourgogne, d’une durée d’exploitation de 25 ans, a été signé le 18 juillet 2013 avec la société PRISMA 21, filiale de la société Bouygues.
@@ -3229,17 +3229,17 @@ La mise à disposition de locaux, intervenue entre mai et juin 2015, a impliqué
 
 ### MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - BIOLOGIE-SANTE BRABOIS
 
-<!-- tableau id=p085-t510 pages=85 -->
+<!-- tableau id=p085-t510 pages=85 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - BIOLOGIE-SANTE BRABOIS
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 53 000 000 | 53 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 800 000 | 702 000 | 1 800 000 | 1 548 000 | 1 550 000 | 1 595 000 | 47 605 000 |
-| Fonctionnement | 900 000 | 1 450 000 | 500 000 | 417 000 | 1 300 000 | 613 000 | 1 100 000 | 880 000 | 21 710 000 |
-| + | 900 000 | 1 450 000 | 500 000 | 417 000 | 1 300 000 | 613 000 | 1 100 000 | 880 000 | 21 710 000 |
-| Financement | 0 | 0 | 500 000 | 700 000 | 1 200 000 | 900 000 | 1 050 000 | 875 000 | 21 710 000 |
-| + | 0 | 0 | 500 000 | 700 000 | 1 200 000 | 900 000 | 1 050 000 | 875 000 | 21 710 000 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 53 000 000 | 53 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 800 000 | 702 000 | 1 800 000 | 1 548 000 | 1 550 000 | 1 595 000 | 47 605 000 |
+| Fonctionnement | AE | 900 000 | 1 450 000 | 500 000 | 417 000 | 1 300 000 | 613 000 | 1 100 000 | 880 000 | 21 710 000 |
+| + | CP | 900 000 | 1 450 000 | 500 000 | 417 000 | 1 300 000 | 613 000 | 1 100 000 | 880 000 | 21 710 000 |
+| Financement | AE | 0 | 0 | 500 000 | 700 000 | 1 200 000 | 900 000 | 1 050 000 | 875 000 | 21 710 000 |
+| + | CP | 0 | 0 | 500 000 | 700 000 | 1 200 000 | 900 000 | 1 050 000 | 875 000 | 21 710 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat « biologie-santé Brabois » a été signé par l’université de Lorraine le 28 janvier 2016 avec le groupement EIFFAGE pour une durée de 27 ans et 4 mois (28 mois de travaux et 25 ans d'exploitation).
@@ -3255,17 +3255,17 @@ La mise à disposition des locaux, intervenue en mai 2018, a impliqué le versem
 
 ### MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - UFR "MIM"
 
-<!-- tableau id=p086-t150 pages=86 -->
+<!-- tableau id=p086-t150 pages=86 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - UFR "MIM"
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 36 840 000 | 36 840 945 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 800 000 | 670 110 | 1 400 000 | 1 247 000 | 1 200 000 | 1 317 000 | 1 350 000 | 1 350 000 | 30 906 835 |
-| Fonctionnement | 1 290 000 | 964 992 | 1 150 000 | 500 000 | 700 000 | 529 000 | 800 000 | 560 000 | 16 732 500 |
-| + | 1 290 000 | 964 992 | 1 150 000 | 500 000 | 700 000 | 529 000 | 800 000 | 560 000 | 16 732 500 |
-| Financement | 500 000 | 300 000 | 1 100 000 | 543 000 | 700 000 | 600 000 | 750 000 | 555 000 | 16 732 500 |
-| + | 500 000 | 300 000 | 1 100 000 | 543 000 | 700 000 | 600 000 | 750 000 | 555 000 | 16 732 500 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 36 840 000 | 36 840 945 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 800 000 | 670 110 | 1 400 000 | 1 247 000 | 1 200 000 | 1 317 000 | 1 350 000 | 1 350 000 | 30 906 835 |
+| Fonctionnement | AE | 1 290 000 | 964 992 | 1 150 000 | 500 000 | 700 000 | 529 000 | 800 000 | 560 000 | 16 732 500 |
+| + | CP | 1 290 000 | 964 992 | 1 150 000 | 500 000 | 700 000 | 529 000 | 800 000 | 560 000 | 16 732 500 |
+| Financement | AE | 500 000 | 300 000 | 1 100 000 | 543 000 | 700 000 | 600 000 | 750 000 | 555 000 | 16 732 500 |
+| + | CP | 500 000 | 300 000 | 1 100 000 | 543 000 | 700 000 | 600 000 | 750 000 | 555 000 | 16 732 500 |
 <!-- /tableau -->
 
 Le contrat de partenariat relatif à la construction à Metz de l’UFR « Mathématiques – informatique – Mécanique » a été signé par l’université de Lorraine le 27 février 2015 avec le groupement EIFFAGE pour une durée de 27 ans et 3 mois : 27 mois de travaux et 25 ans d'exploitation.
@@ -3278,17 +3278,17 @@ La mise en service des locaux est effective depuis l’été 2017 et implique le
 
 ### MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR CLERMONT-FERRAND(LMV)
 
-<!-- tableau id=p086-t510 pages=86 -->
+<!-- tableau id=p086-t510 pages=86 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR CLERMONT-FERRAND(LMV)
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 16 900 000 | 16 350 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 260 000 | 692 530 | 400 000 | 334 000 | 400 000 | 347 000 | 355 000 | 360 000 | 14 261 470 |
-| Fonctionnement | 1 050 000 | 1 017 740 | 400 000 | 238 000 | 400 000 | 329 000 | 460 000 | 490 000 | 7 530 500 |
-| + | 1 050 000 | 1 017 740 | 400 000 | 238 000 | 400 000 | 329 000 | 460 000 | 490 000 | 7 530 500 |
-| Financement | 1 100 000 | 1 100 000 | 400 000 | 500 000 | 400 000 | 400 000 | 500 000 | 480 000 | 7 530 500 |
-| + | 1 100 000 | 1 100 000 | 400 000 | 500 000 | 400 000 | 400 000 | 500 000 | 480 000 | 7 530 500 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 16 900 000 | 16 350 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 1 260 000 | 692 530 | 400 000 | 334 000 | 400 000 | 347 000 | 355 000 | 360 000 | 14 261 470 |
+| Fonctionnement | AE | 1 050 000 | 1 017 740 | 400 000 | 238 000 | 400 000 | 329 000 | 460 000 | 490 000 | 7 530 500 |
+| + | CP | 1 050 000 | 1 017 740 | 400 000 | 238 000 | 400 000 | 329 000 | 460 000 | 490 000 | 7 530 500 |
+| Financement | AE | 1 100 000 | 1 100 000 | 400 000 | 500 000 | 400 000 | 400 000 | 500 000 | 480 000 | 7 530 500 |
+| + | CP | 1 100 000 | 1 100 000 | 400 000 | 500 000 | 400 000 | 400 000 | 500 000 | 480 000 | 7 530 500 |
 <!-- /tableau -->
 
 Le contrat de partenariat pour le Laboratoire Magmas et Volcans a été signé le 13  septembre 2013 avec le groupement GCC pour une durée d’exploitation de 25 ans.
@@ -3304,17 +3304,17 @@ Le paiement des redevances a débuté en 2016, les locaux ayant été mis à dis
 
 ### MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR PARIS-EST
 
-<!-- tableau id=p087-t150 pages=87 -->
+<!-- tableau id=p087-t150 pages=87 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR PARIS-EST
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 55 420 000 | 55 420 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 800 000 | 705 000 | 2 000 000 | 2 000 000 | 50 715 000 |
-| Fonctionnement | 0 | 100 000 | 0 | 160 000 | 400 000 | 327 000 | 800 000 | 860 000 | 24 445 000 |
-| + | 0 | 100 000 | 0 | 160 000 | 400 000 | 327 000 | 800 000 | 860 000 | 24 445 000 |
-| Financement | 0 | 0 | 0 | 0 | 300 000 | 500 000 | 800 000 | 850 000 | 24 445 000 |
-| + | 0 | 0 | 0 | 0 | 300 000 | 500 000 | 800 000 | 850 000 | 24 445 000 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 55 420 000 | 55 420 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 800 000 | 705 000 | 2 000 000 | 2 000 000 | 50 715 000 |
+| Fonctionnement | AE | 0 | 100 000 | 0 | 160 000 | 400 000 | 327 000 | 800 000 | 860 000 | 24 445 000 |
+| + | CP | 0 | 100 000 | 0 | 160 000 | 400 000 | 327 000 | 800 000 | 860 000 | 24 445 000 |
+| Financement | AE | 0 | 0 | 0 | 0 | 300 000 | 500 000 | 800 000 | 850 000 | 24 445 000 |
+| + | CP | 0 | 0 | 0 | 0 | 300 000 | 500 000 | 800 000 | 850 000 | 24 445 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat portant sur la réhabilitation et rénovation thermique du bâtiment Copernic a été signé par l’université Paris-Est-Marne-la-Vallée (UPEMV) le 25 juillet 2016 avec la société Univallée (groupement Demathieu et Bard immobilier / FIDEPPP2 / Demathieu et Bard groupe / IDEX énergie) pour une durée de 28 ans (36 mois de travaux et 25 ans d'exploitation).
@@ -3329,17 +3329,17 @@ Nota : l'université Paris-Est-Marne-la-Vallée devient, à partir du 1er janvie
 
 ### MARCHÉ DE PARTENARIAT / MUSEUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
 
-<!-- tableau id=p087-t526 pages=87 -->
+<!-- tableau id=p087-t526 pages=87 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / MUSEUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30 000 000 | 30 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 30 000 000 | 30 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 30 000 000 | 30 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 30 000 000 | 30 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 Le contrat de partenariat portant sur la rénovation du parc zoologique de Vincennes a été signé par le MNHN le 24 février 2010 avec la société CHRYSALYS SAS composée, au moment de la signature du contrat, des filiales du groupe Bouygues (Bouygues Bâtiment Ile de France, SODEARIF, Exprimm), le Fideppp, la Caisse des dépôts, Icade) pour une phase d’exploitation de 25 ans.
@@ -3353,17 +3353,17 @@ Après une période de travaux démarrée en septembre 2011, le parc zoologique 
 
 ### MARCHÉ DE PARTENARIAT / PRÉSENTATION GÉNÉRALE
 
-<!-- tableau id=p088-t150 pages=88 -->
+<!-- tableau id=p088-t150 pages=88 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / PRÉSENTATION GÉNÉRALE
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 822 100 000 | 812 669 256 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 113 700 000 | 106 044 133 | 16 500 000 | 16 406 000 | 19 300 000 | 20 691 000 | 20 360 000 | 19 613 000 | 627 168 923 |
-| Fonctionnement | 57 700 000 | 52 232 358 | 16 000 000 | 9 391 000 | 17 300 000 | 10 750 000 | 18 303 000 | 14 657 000 | 354 466 000 |
-| + | 57 700 000 | 52 232 358 | 16 000 000 | 9 391 000 | 17 300 000 | 10 750 000 | 18 303 000 | 14 657 000 | 354 466 000 |
-| Financement | 58 800 000 | 62 369 462 | 15 400 000 | 19 349 000 | 17 000 000 | 19 602 000 | 18 302 000 | 14 656 000 | 354 466 000 |
-| + | 58 800 000 | 62 369 462 | 15 400 000 | 19 349 000 | 17 000 000 | 19 602 000 | 18 302 000 | 14 656 000 | 354 466 000 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 822 100 000 | 812 669 256 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 113 700 000 | 106 044 133 | 16 500 000 | 16 406 000 | 19 300 000 | 20 691 000 | 20 360 000 | 19 613 000 | 627 168 923 |
+| Fonctionnement | AE | 57 700 000 | 52 232 358 | 16 000 000 | 9 391 000 | 17 300 000 | 10 750 000 | 18 303 000 | 14 657 000 | 354 466 000 |
+| + | CP | 57 700 000 | 52 232 358 | 16 000 000 | 9 391 000 | 17 300 000 | 10 750 000 | 18 303 000 | 14 657 000 | 354 466 000 |
+| Financement | AE | 58 800 000 | 62 369 462 | 15 400 000 | 19 349 000 | 17 000 000 | 19 602 000 | 18 302 000 | 14 656 000 | 354 466 000 |
+| + | CP | 58 800 000 | 62 369 462 | 15 400 000 | 19 349 000 | 17 000 000 | 19 602 000 | 18 302 000 | 14 656 000 | 354 466 000 |
 <!-- /tableau -->
 
 Les treize contrats de partenariat public-privé conclus dans le domaine de compétence du ministère chargé de l’enseignement supérieur et financés sur le programme 150 ont été signés entre 2009 et 2016 :
@@ -3384,17 +3384,17 @@ Les écarts entre la prévision arrêtée lors de la budgétisation des crédits
 
 ### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
 
-<!-- tableau id=p088-t578 pages=88 -->
+<!-- tableau id=p088-t578 pages=88 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 165 100 000 | 165 079 592 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 28 000 000 | 30 661 319 | 3 800 000 | 3 743 000 | 3 800 000 | 4 804 000 | 3 915 000 | 4 034 000 | 117 922 273 |
-| Fonctionnement | 16 700 000 | 13 338 738 | 3 900 000 | 2 252 000 | 4 000 000 | 1 970 000 | 4 100 000 | 4 230 000 | 69 650 000 |
-| + | 16 700 000 | 13 338 738 | 3 900 000 | 2 252 000 | 4 000 000 | 1 970 000 | 4 100 000 | 4 230 000 | 69 650 000 |
-| Financement | 26 100 000 | 26 200 000 | 3 800 000 | 5 300 000 | 4 000 000 | 4 700 000 | 4 100 000 | 4 216 000 | 69 650 000 |
-| + | 26 100 000 | 26 200 000 | 3 800 000 | 5 300 000 | 4 000 000 | 4 700 000 | 4 100 000 | 4 216 000 | 69 650 000 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 165 100 000 | 165 079 592 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 28 000 000 | 30 661 319 | 3 800 000 | 3 743 000 | 3 800 000 | 4 804 000 | 3 915 000 | 4 034 000 | 117 922 273 |
+| Fonctionnement | AE | 16 700 000 | 13 338 738 | 3 900 000 | 2 252 000 | 4 000 000 | 1 970 000 | 4 100 000 | 4 230 000 | 69 650 000 |
+| + | CP | 16 700 000 | 13 338 738 | 3 900 000 | 2 252 000 | 4 000 000 | 1 970 000 | 4 100 000 | 4 230 000 | 69 650 000 |
+| Financement | AE | 26 100 000 | 26 200 000 | 3 800 000 | 5 300 000 | 4 000 000 | 4 700 000 | 4 100 000 | 4 216 000 | 69 650 000 |
+| + | CP | 26 100 000 | 26 200 000 | 3 800 000 | 5 300 000 | 4 000 000 | 4 700 000 | 4 100 000 | 4 216 000 | 69 650 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat, d’une durée de 30 ans, signé le 24 juillet 2009 par l’université Denis Diderot, a été confié au groupement UNICITE, composé au moment de la signature du contrat de filiales de VINCI Construction France (GTM Bâtiment et SICRA), de GDF-Suez (Cofely), de Barclays Private Equity et de FIDEPPP (Caisses d’Epargne).
@@ -3410,17 +3410,17 @@ Nota : l'université Paris-VII devient, à partir du 1er janvier 2020, l'univers
 
 ### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-SORBONNE (PARIS IV)
 
-<!-- tableau id=p089-t242 pages=89 -->
+<!-- tableau id=p089-t242 pages=89 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-SORBONNE (PARIS IV)
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 62 200 000 | 61 313 154 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 15 100 000 | 14 889 248 | 1 000 000 | 1 123 000 | 1 000 000 | 1 165 000 | 1 030 000 | 1 125 000 | 41 980 906 |
-| Fonctionnement | 14 900 000 | 15 431 613 | 2 300 000 | 2 440 000 | 2 400 000 | 2 510 000 | 2 410 000 | 2 250 000 | 39 844 500 |
-| + | 14 900 000 | 15 431 613 | 2 300 000 | 2 440 000 | 2 400 000 | 2 510 000 | 2 410 000 | 2 250 000 | 39 844 500 |
-| Financement | 13 400 000 | 9 800 000 | 2 200 000 | 1 900 000 | 2 300 000 | 1 800 000 | 2 400 000 | 2 250 000 | 39 844 500 |
-| + | 13 400 000 | 9 800 000 | 2 200 000 | 1 900 000 | 2 300 000 | 1 800 000 | 2 400 000 | 2 250 000 | 39 844 500 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 62 200 000 | 61 313 154 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 15 100 000 | 14 889 248 | 1 000 000 | 1 123 000 | 1 000 000 | 1 165 000 | 1 030 000 | 1 125 000 | 41 980 906 |
+| Fonctionnement | AE | 14 900 000 | 15 431 613 | 2 300 000 | 2 440 000 | 2 400 000 | 2 510 000 | 2 410 000 | 2 250 000 | 39 844 500 |
+| + | CP | 14 900 000 | 15 431 613 | 2 300 000 | 2 440 000 | 2 400 000 | 2 510 000 | 2 410 000 | 2 250 000 | 39 844 500 |
+| Financement | AE | 13 400 000 | 9 800 000 | 2 200 000 | 1 900 000 | 2 300 000 | 1 800 000 | 2 400 000 | 2 250 000 | 39 844 500 |
+| + | CP | 13 400 000 | 9 800 000 | 2 200 000 | 1 900 000 | 2 300 000 | 1 800 000 | 2 400 000 | 2 250 000 | 39 844 500 |
 <!-- /tableau -->
 
 Le contrat concernant Sorbonne université a été signé le 29 juillet 2009 avec la société SOPHI (Bouygues Bâtiment Île-de-France, Exprimm – filiales de Bouygues Construction –, le fonds SEIEF et Dexia Crédit local) pour une durée de 28 ans (dont 25 ans d’exploitation). Il consiste en la reconstruction du site de la rue Francis de Croisset dans le 18ème arrondissement de Paris afin de porter au meilleur standard de qualité les conditions d’enseignement du site Sorbonne-Clignancourt.
@@ -3431,17 +3431,17 @@ Les redevances sont financées par le biais de crédits budgétaires depuis la l
 
 ### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE TOULOUSE-LE-MIRAIL (TOULOUSE II)
 
-<!-- tableau id=p089-t590 pages=89 -->
+<!-- tableau id=p089-t590 pages=89 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE TOULOUSE-LE-MIRAIL (TOULOUSE II)
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 213 500 000 | 208 766 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 22 600 000 | 17 347 789 | 5 400 000 | 5 210 000 | 5 800 000 | 5 632 000 | 6 000 000 | 6 150 000 | 168 426 211 |
-| Fonctionnement | 10 400 000 | 6 577 979 | 4 100 000 | 964 000 | 3 700 000 | 812 000 | 3 600 000 | 3 000 000 | 66 825 000 |
-| + | 10 400 000 | 6 577 979 | 4 100 000 | 964 000 | 3 700 000 | 812 000 | 3 600 000 | 3 000 000 | 66 825 000 |
-| Financement | 7 100 000 | 14 900 000 | 4 000 000 | 6 400 000 | 3 700 000 | 6 200 000 | 3 600 000 | 3 450 000 | 66 825 000 |
-| + | 7 100 000 | 14 900 000 | 4 000 000 | 6 400 000 | 3 700 000 | 6 200 000 | 3 600 000 | 3 450 000 | 66 825 000 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 213 500 000 | 208 766 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 22 600 000 | 17 347 789 | 5 400 000 | 5 210 000 | 5 800 000 | 5 632 000 | 6 000 000 | 6 150 000 | 168 426 211 |
+| Fonctionnement | AE | 10 400 000 | 6 577 979 | 4 100 000 | 964 000 | 3 700 000 | 812 000 | 3 600 000 | 3 000 000 | 66 825 000 |
+| + | CP | 10 400 000 | 6 577 979 | 4 100 000 | 964 000 | 3 700 000 | 812 000 | 3 600 000 | 3 000 000 | 66 825 000 |
+| Financement | AE | 7 100 000 | 14 900 000 | 4 000 000 | 6 400 000 | 3 700 000 | 6 200 000 | 3 600 000 | 3 450 000 | 66 825 000 |
+| + | CP | 7 100 000 | 14 900 000 | 4 000 000 | 6 400 000 | 3 700 000 | 6 200 000 | 3 600 000 | 3 450 000 | 66 825 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat concernant la rénovation du campus du Mirail, d’une durée de 30 ans, a été signé le 21 décembre 2012 par l’Université Jean Jaurès avec la société Miralis constituée avec Vinci Construction.
@@ -3459,17 +3459,17 @@ L’opération a été réalisée en plusieurs phases de travaux avec des mises 
 
 ### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE VERSAILLES-SAINT-QUENTIN
 
-<!-- tableau id=p090-t290 pages=90 -->
+<!-- tableau id=p090-t290 pages=90 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE VERSAILLES-SAINT-QUENTIN
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 28 900 000 | 28 907 070 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 6 400 000 | 5 981 004 | 1 200 000 | 1 199 000 | 1 100 000 | 1 117 000 | 1 100 000 | 855 000 | 18 655 066 |
-| Fonctionnement | 5 400 000 | 5 781 800 | 900 000 | 1 104 000 | 900 000 | 1 255 000 | 1 000 000 | 1 200 000 | 17 757 500 |
-| + | 5 400 000 | 5 781 800 | 900 000 | 1 104 000 | 900 000 | 1 255 000 | 1 000 000 | 1 200 000 | 17 757 500 |
-| Financement | 5 100 000 | 4 400 000 | 850 000 | 600 000 | 1 000 000 | 600 000 | 980 000 | 1 165 000 | 17 757 500 |
-| + | 5 100 000 | 4 400 000 | 850 000 | 600 000 | 1 000 000 | 600 000 | 980 000 | 1 165 000 | 17 757 500 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 28 900 000 | 28 907 070 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 6 400 000 | 5 981 004 | 1 200 000 | 1 199 000 | 1 100 000 | 1 117 000 | 1 100 000 | 855 000 | 18 655 066 |
+| Fonctionnement | AE | 5 400 000 | 5 781 800 | 900 000 | 1 104 000 | 900 000 | 1 255 000 | 1 000 000 | 1 200 000 | 17 757 500 |
+| + | CP | 5 400 000 | 5 781 800 | 900 000 | 1 104 000 | 900 000 | 1 255 000 | 1 000 000 | 1 200 000 | 17 757 500 |
+| Financement | AE | 5 100 000 | 4 400 000 | 850 000 | 600 000 | 1 000 000 | 600 000 | 980 000 | 1 165 000 | 17 757 500 |
+| + | CP | 5 100 000 | 4 400 000 | 850 000 | 600 000 | 1 000 000 | 600 000 | 980 000 | 1 165 000 | 17 757 500 |
 <!-- /tableau -->
 
 Le contrat de partenariat de l’Université de Versailles-Saint-Quentin, d’une durée de 25 ans à compter de la mise à disposition de l’ouvrage, a été signé le 20 novembre 2009 avec la société ORIGO, constituée par les filiales du groupe Bouygues (Bouygues Bâtiment Ile de France, SODEARIF, Exprimm), SEIEF et Dexia Crédit local.
@@ -3480,17 +3480,17 @@ La livraison du bâtiment est intervenue fin juin 2012 impliquant le paiement de
 
 ### MARCHÉ DE PARTENARIAT / UNIVERSITÉ EUROPÉENNE DE BRETAGNE (UEB C@MPUS)
 
-<!-- tableau id=p090-t612 pages=90 -->
+<!-- tableau id=p090-t612 pages=90 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ EUROPÉENNE DE BRETAGNE (UEB C@MPUS)
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 43 100 000 | 41 060 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 4 130 000 | 1 728 772 | 800 000 | 780 000 | 1 000 000 | 947 000 | 980 000 | 1 012 000 | 35 612 228 |
-| Fonctionnement | 2 020 000 | 3 311 460 | 1 000 000 | 608 000 | 800 000 | 455 000 | 1 000 000 | 555 000 | 17 306 000 |
-| + | 2 020 000 | 3 311 460 | 1 000 000 | 608 000 | 800 000 | 455 000 | 1 000 000 | 555 000 | 17 306 000 |
-| Financement | 2 060 000 | 2 300 000 | 900 000 | 1 200 000 | 800 000 | 1 100 000 | 1 020 000 | 1 000 000 | 17 306 000 |
-| + | 2 060 000 | 2 300 000 | 900 000 | 1 200 000 | 800 000 | 1 100 000 | 1 020 000 | 1 000 000 | 17 306 000 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 43 100 000 | 41 060 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 4 130 000 | 1 728 772 | 800 000 | 780 000 | 1 000 000 | 947 000 | 980 000 | 1 012 000 | 35 612 228 |
+| Fonctionnement | AE | 2 020 000 | 3 311 460 | 1 000 000 | 608 000 | 800 000 | 455 000 | 1 000 000 | 555 000 | 17 306 000 |
+| + | CP | 2 020 000 | 3 311 460 | 1 000 000 | 608 000 | 800 000 | 455 000 | 1 000 000 | 555 000 | 17 306 000 |
+| Financement | AE | 2 060 000 | 2 300 000 | 900 000 | 1 200 000 | 800 000 | 1 100 000 | 1 020 000 | 1 000 000 | 17 306 000 |
+| + | CP | 2 060 000 | 2 300 000 | 900 000 | 1 200 000 | 800 000 | 1 100 000 | 1 020 000 | 1 000 000 | 17 306 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat du campus numérique de l’université européenne de Bretagne a été signé le 25  novembre 2013 avec la société Breizh connect avec un volet numérique d’une durée d’exploitation de 10 ans et d’un volet immobilier d’une durée d’exploitation de 25 ans.

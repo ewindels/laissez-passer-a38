@@ -310,27 +310,27 @@ Cet indicateur se mesure selon la moyenne des frais généraux consolidés au p�
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p016-t239 pages=16 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 110 – Aide économique et financière au développement | 1 352 435 000 | 1 301 608 758 |  | 1 301 608 758 | 678 408 758 |
-| + | 1 289 107 524 | 1 238 281 282 |  | 1 238 281 282 | 1 090 913 775 |
-| › Autres dépenses (Hors titre 2) | 1 352 435 000 | 1 301 608 758 |  | 1 301 608 758 | 678 408 758 |
-| + | 1 289 107 524 | 1 238 281 282 |  | 1 238 281 282 | 1 090 913 775 |
-| 365 – Renforcement des fonds propres de l'Agence française de développement | 100 000 000 | 100 000 000 |  | 100 000 000 | 115 000 000 |
-| + | 100 000 000 | 100 000 000 |  | 100 000 000 | 115 000 000 |
-| › Autres dépenses (Hors titre 2) | 100 000 000 | 100 000 000 |  | 100 000 000 | 115 000 000 |
-| + | 100 000 000 | 100 000 000 |  | 100 000 000 | 115 000 000 |
-| 209 – Solidarité à l'égard des pays en développement | 1 129 960 856 | 1 081 134 613 |  | 1 081 134 613 | 769 194 672 |
-| + | 1 541 928 976 | 1 493 102 733 |  | 1 493 102 733 | 1 226 866 646 |
-| › Autres dépenses (Hors titre 2) | 1 129 960 856 | 1 081 134 613 |  | 1 081 134 613 | 769 194 672 |
-| + | 1 541 928 976 | 1 493 102 733 |  | 1 493 102 733 | 1 226 866 646 |
-| 370 – Restitution des « biens mal acquis » |  |  |  |  | 22 000 000 |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 22 000 000 |
-| 384 – Fonds de solidarité pour le développement | 1 843 685 704 | 1 843 685 704 |  | 1 843 685 704 | 887 151 885 |
-| + | 738 000 000 | 738 000 000 |  | 738 000 000 | 738 000 000 |
-| › Autres dépenses (Hors titre 2) | 1 843 685 704 | 1 843 685 704 |  | 1 843 685 704 | 887 151 885 |
-| + | 738 000 000 | 738 000 000 |  | 738 000 000 | 738 000 000 |
+<!-- tableau id=p016-t239 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 110 – Aide économique et financière au développement | AE | 1 352 435 000 | 1 301 608 758 |  | 1 301 608 758 | 678 408 758 |
+| + | CP | 1 289 107 524 | 1 238 281 282 |  | 1 238 281 282 | 1 090 913 775 |
+| › Autres dépenses (Hors titre 2) | AE | 1 352 435 000 | 1 301 608 758 |  | 1 301 608 758 | 678 408 758 |
+| + | CP | 1 289 107 524 | 1 238 281 282 |  | 1 238 281 282 | 1 090 913 775 |
+| 365 – Renforcement des fonds propres de l'Agence française de développement | AE | 100 000 000 | 100 000 000 |  | 100 000 000 | 115 000 000 |
+| + | CP | 100 000 000 | 100 000 000 |  | 100 000 000 | 115 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 100 000 000 | 100 000 000 |  | 100 000 000 | 115 000 000 |
+| + | CP | 100 000 000 | 100 000 000 |  | 100 000 000 | 115 000 000 |
+| 209 – Solidarité à l'égard des pays en développement | AE | 1 129 960 856 | 1 081 134 613 |  | 1 081 134 613 | 769 194 672 |
+| + | CP | 1 541 928 976 | 1 493 102 733 |  | 1 493 102 733 | 1 226 866 646 |
+| › Autres dépenses (Hors titre 2) | AE | 1 129 960 856 | 1 081 134 613 |  | 1 081 134 613 | 769 194 672 |
+| + | CP | 1 541 928 976 | 1 493 102 733 |  | 1 493 102 733 | 1 226 866 646 |
+| 370 – Restitution des « biens mal acquis » |  |  |  |  |  | 22 000 000 |
+| › Autres dépenses (Hors titre 2) |  |  |  |  |  | 22 000 000 |
+| 384 – Fonds de solidarité pour le développement | AE | 1 843 685 704 | 1 843 685 704 |  | 1 843 685 704 | 887 151 885 |
+| + | CP | 738 000 000 | 738 000 000 |  | 738 000 000 | 738 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 1 843 685 704 | 1 843 685 704 |  | 1 843 685 704 | 887 151 885 |
+| + | CP | 738 000 000 | 738 000 000 |  | 738 000 000 | 738 000 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

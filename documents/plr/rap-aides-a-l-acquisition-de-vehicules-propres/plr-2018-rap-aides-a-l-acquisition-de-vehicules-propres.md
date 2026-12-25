@@ -114,17 +114,17 @@ Le compte retrace :
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p009-t253 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t253 pages=9 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Prévision | 2018 Exécution |
-| --- | --- | --- |
-| Initiative 3 : Accompagner le remplacement de 500 000 véhicules polluants | 127 | 365 |
-| + | 127 | 365 |
-| › Mettre en place une prime à la conversion automobile (Accélérer la transition écologique) | 127 | 365 |
-| + | 127 | 365 |
-| Total | 127 | 365 |
-| + | 127 | 365 |
+| Initiative / Action GPI |  | 2018 Prévision | 2018 Exécution |
+| --- | --- | --- | --- |
+| Initiative 3 : Accompagner le remplacement de 500 000 véhicules polluants | AE | 127 | 365 |
+| + | CP | 127 | 365 |
+| › Mettre en place une prime à la conversion automobile (Accélérer la transition écologique) | AE | 127 | 365 |
+| + | CP | 127 | 365 |
+| Total | AE | 127 | 365 |
+| + | CP | 127 | 365 |
 <!-- /tableau -->
 
 À l’échelle du quinquennat, le grand plan d’investissement vise comme premier objectif d’accélérer la transition écologique. L’enjeu est de mobiliser tous les acteurs, citoyens, entreprises, territoires, pour placer l’économie française sur une trajectoire d’investissements permettant d’atteindre l’objectif de neutralité carbone en 2050. La gouvernance stratégique de ce volet Transports mobilités du GPI s’organise autour d’un comité de pilotage, présidé par le Ministre d’État, Ministre de la transition écologique et solidaire, regroupant les ministères et opérateurs participant à cette action du GPI, le Secrétariat général pour l’investissement, et des personnalités qualifiées extérieures à l’administration. Ce comité de pilotage s’attache à évaluer périodiquement (tous les semestres) le bon avancement de l’action. Ainsi, le dispositif de prime à la conversion automobile s’inscrit depuis 2018 dans ce nouveau cadre de gouvernance stratégique, au sein de l’initiative 3Accompagner le remplacement des véhicules polluants du GPI.
@@ -532,16 +532,15 @@ Laurent MICHEL Directeur général de l'énergie et du climat Responsable du pro
 
 De façon complémentaire aux aides définies dans le programme 791, le dispositif de « prime à la conversion » a pour objectif d’accélérer le renouvellement du parc automobile afin de retirer de ce parc les véhicules les plus anciens qui sont aussi les plus polluants. Ce dispositif est encadré par les articles D. 251-3 à D. 251-13 du code de l’énergie, instituant une aide à l’acquisition et à la location d’un véhicule peu polluant en échange de la mise au rebut d’un vieux véhicule. Cette aide, dans sa version modifiée au 1er janvier 2018, est accordée pour la mise au rebut d’un véhicule immatriculé avant le 1er janvier 2006 pour un ménage non imposable ou avant le 1er janvier 2001 pour un ménage imposable s’il s’agit d’un véhicule diesel ou avant le 1er janvier 1997 s’il s’agit d’un véhicule essence. L’achat ou la location de longue durée d’un véhicule électrique neuf peut ainsi être aidé à hauteur de 8 500 € en cumulant bonus et prime à la conversion. Pour les véhicules thermiques, l’aide de la prime à la conversion est de 1 000 ou 2 000 € (ménages imposables et non imposables respectivement). La gestion du programme 792 repose, comme pour le programme 791, sur l’Agence de services et de paiement (ASP), chargée du suivi des dossiers de demandes d’aides dont le financement repose sur ce compte d’affectation spéciale. L’indicateur du programme 792, « Nombre de véhicules bénéficiaires d’aides au retrait de véhicules polluants », très dépendant des barèmes et par conséquent soumis à de fréquentes modifications, a été supprimé pour l’année 2016. Aucun nouvel indicateur n’a été mis en place en 2018. CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p026-t536 pages=26 -->
-| Axe 1 – Accélérer la transition écologique | 2018 Exécution (en millions d’euros) |
-| --- | --- |
-| AE CP |  |
-| Initiative 3 : Accompagner le remplacement de véhicules polluants | 365 |
-| + | 365 |
-| › Mettre en place une prime à la conversion automobile | 365 |
-| + | 365 |
-| Total | 365 |
-| + | 365 |
+<!-- tableau id=p026-t536 pages=26 lignes=AE|CP -->
+| Axe 1 – Accélérer la transition écologique |  | 2018 Exécution (en millions d’euros) |
+| --- | --- | --- |
+| Initiative 3 : Accompagner le remplacement de véhicules polluants | AE | 365 |
+| + | CP | 365 |
+| › Mettre en place une prime à la conversion automobile | AE | 365 |
+| + | CP | 365 |
+| Total | AE | 365 |
+| + | CP | 365 |
 <!-- /tableau -->
 
 À l’échelle du quinquennat, le grand plan d’investissement vise comme premier objectif d’accélérer la transition écologique. L’enjeu est de mobiliser tous les acteurs, citoyens, entreprises, territoires, pour placer l’économie française sur une trajectoire d’investissements permettant d’atteindre l’objectif de neutralité carbone en 2050. La gouvernance stratégique de ce volet Transports mobilités du GPI s’organise autour d’un comité de pilotage, présidé par le Ministre d’État, Ministre de la transition écologique et solidaire, regroupant les ministères et opérateurs participant à cette action du GPI, le Secrétariat général pour l’investissement, et des personnalités qualifiées extérieures à l’administration. Ce comité de pilotage s’attache à évaluer périodiquement (tous les semestres) le bon avancement de l’action.

@@ -319,17 +319,17 @@ Ainsi, comme pour le PLF pour 2024, le financement en recettes de l’ensemble d
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p016-t239 pages=16 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 731 – Opérations en capital intéressant les participations financières de l'État | 3 387 000 000 | 3 387 000 000 |  | 3 387 000 000 | 4 415 500 000 |
-| + | 3 387 000 000 | 3 387 000 000 |  | 3 387 000 000 | 4 415 500 000 |
-| › Autres dépenses (Hors titre 2) | 3 387 000 000 | 3 387 000 000 |  | 3 387 000 000 | 4 415 500 000 |
-| + | 3 387 000 000 | 3 387 000 000 |  | 3 387 000 000 | 4 415 500 000 |
-| 732 – Désendettement de l'État et d'établissements publics de l'État | 6 474 951 599 | 6 474 951 599 |  | 6 474 951 599 | 5 153 480 084 |
-| + | 6 474 951 599 | 6 474 951 599 |  | 6 474 951 599 | 5 153 480 084 |
-| › Autres dépenses (Hors titre 2) | 6 474 951 599 | 6 474 951 599 |  | 6 474 951 599 | 5 153 480 084 |
-| + | 6 474 951 599 | 6 474 951 599 |  | 6 474 951 599 | 5 153 480 084 |
+<!-- tableau id=p016-t239 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 731 – Opérations en capital intéressant les participations financières de l'État | AE | 3 387 000 000 | 3 387 000 000 |  | 3 387 000 000 | 4 415 500 000 |
+| + | CP | 3 387 000 000 | 3 387 000 000 |  | 3 387 000 000 | 4 415 500 000 |
+| › Autres dépenses (Hors titre 2) | AE | 3 387 000 000 | 3 387 000 000 |  | 3 387 000 000 | 4 415 500 000 |
+| + | CP | 3 387 000 000 | 3 387 000 000 |  | 3 387 000 000 | 4 415 500 000 |
+| 732 – Désendettement de l'État et d'établissements publics de l'État | AE | 6 474 951 599 | 6 474 951 599 |  | 6 474 951 599 | 5 153 480 084 |
+| + | CP | 6 474 951 599 | 6 474 951 599 |  | 6 474 951 599 | 5 153 480 084 |
+| › Autres dépenses (Hors titre 2) | AE | 6 474 951 599 | 6 474 951 599 |  | 6 474 951 599 | 5 153 480 084 |
+| + | CP | 6 474 951 599 | 6 474 951 599 |  | 6 474 951 599 | 5 153 480 084 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

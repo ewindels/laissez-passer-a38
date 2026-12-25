@@ -3696,17 +3696,17 @@ L’action sociale, collective ou individuelle, vise à améliorer les condition
 
 ##### AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-<!-- tableau id=p108-t215 pages=108 unite="(en millions d’euros)" -->
+<!-- tableau id=p108-t215 pages=108 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-| Autorisations d’engagement Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 189 | 0 | 3 | 3 | 4 | 11 | 210 |
-| + | 12 | 3 | 3 | 4 | 4 | 184 | 210 |
-| Fonctionnement | 42 | 14 | 14 | 14 | 14 | 124 | 222 |
-| + | 42 | 14 | 14 | 14 | 14 | 124 | 222 |
-| Financement |  |  | 0 | 0 | 0 | 0 | 0 |
-| + |  | 0 |  |  |  |  | 0 |
+|  |  | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 189 | 0 | 3 | 3 | 4 | 11 | 210 |
+| + | Crédits de paiement | 12 | 3 | 3 | 4 | 4 | 184 | 210 |
+| Fonctionnement | Autorisations d’engagement | 42 | 14 | 14 | 14 | 14 | 124 | 222 |
+| + | Crédits de paiement | 42 | 14 | 14 | 14 | 14 | 124 | 222 |
+| Financement | Autorisations d’engagement |  |  | 0 | 0 | 0 | 0 | 0 |
+| + | Crédits de paiement |  | 0 |  |  |  |  | 0 |
 <!-- /tableau -->
 
 Afin de mettre en œuvre le schéma pluriannuel de stratégie immobilière du ministère, la direction centrale du renseignement intérieur a été installée dans un immeuble situé sur la commune de Levallois-Perret dans les Hauts-de-Seine où avaient été préalablement regroupés plusieurs directions et services spécialisés. Cet immeuble a fait l’objet d’une procédure d’AOT-LOA engagée en 2006. Les crédits consacrés au financement de l’opération sont compris dans les crédits de fonctionnement.

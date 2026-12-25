@@ -2755,23 +2755,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p082-t151 pages=82 unite="(en milliers d'euros)" -->
+<!-- tableau id=p082-t151 pages=82 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accueillir | 0 | 8 251 | 8 224 | 12 949 | 12 949 | 98 | 98 | 21 297 | 21 270 |
-| + | 0 | 9 243 | 9 038 | 12 758 | 12 750 | 102 | 103 | 22 104 | 21 891 |
-| Fonction support | 0 | 5 961 | 6 392 | 0 | 0 | 555 | 555 | 6 516 | 6 947 |
-| + | 0 | 6 417 | 5 020 | 0 | 0 | 361 | 64 | 6 778 | 5 084 |
-| Formation | 0 | 13 258 | 13 298 | 874 | 874 | 718 | 1 344 | 14 850 | 15 516 |
-| + | 0 | 12 208 | 11 337 | 1 035 | 1 031 | 736 | 1 147 | 13 978 | 13 516 |
-| Humain | 57 134 | 3 715 | 3 850 | 0 | 0 | 1 075 | 1 375 | 61 923 | 62 358 |
-| + | 56 973 | 4 020 | 3 694 | 0 | 0 | 1 554 | 1 530 | 62 547 | 62 197 |
-| Immobilier | 0 | 11 158 | 22 707 | 0 | 0 | 42 629 | 32 119 | 53 787 | 54 826 |
-| + | 0 | 9 415 | 21 358 | 0 | 0 | 11 115 | 13 269 | 20 531 | 34 627 |
-| Total | 57 134 | 42 343 | 54 471 | 13 823 | 13 823 | 45 073 | 35 490 | 158 373 | 160 918 |
-| + | 56 973 | 41 304 | 50 448 | 13 793 | 13 782 | 13 868 | 16 114 | 125 938 | 137 316 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accueillir | Budget initial | 0 | 8 251 | 8 224 | 12 949 | 12 949 | 98 | 98 | 21 297 | 21 270 |
+| + | Compte financier * | 0 | 9 243 | 9 038 | 12 758 | 12 750 | 102 | 103 | 22 104 | 21 891 |
+| Fonction support | Budget initial | 0 | 5 961 | 6 392 | 0 | 0 | 555 | 555 | 6 516 | 6 947 |
+| + | Compte financier * | 0 | 6 417 | 5 020 | 0 | 0 | 361 | 64 | 6 778 | 5 084 |
+| Formation | Budget initial | 0 | 13 258 | 13 298 | 874 | 874 | 718 | 1 344 | 14 850 | 15 516 |
+| + | Compte financier * | 0 | 12 208 | 11 337 | 1 035 | 1 031 | 736 | 1 147 | 13 978 | 13 516 |
+| Humain | Budget initial | 57 134 | 3 715 | 3 850 | 0 | 0 | 1 075 | 1 375 | 61 923 | 62 358 |
+| + | Compte financier * | 56 973 | 4 020 | 3 694 | 0 | 0 | 1 554 | 1 530 | 62 547 | 62 197 |
+| Immobilier | Budget initial | 0 | 11 158 | 22 707 | 0 | 0 | 42 629 | 32 119 | 53 787 | 54 826 |
+| + | Compte financier * | 0 | 9 415 | 21 358 | 0 | 0 | 11 115 | 13 269 | 20 531 | 34 627 |
+| Total | Budget initial | 57 134 | 42 343 | 54 471 | 13 823 | 13 823 | 45 073 | 35 490 | 158 373 | 160 918 |
+| + | Compte financier * | 56 973 | 41 304 | 50 448 | 13 793 | 13 782 | 13 868 | 16 114 | 125 938 | 137 316 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -7986,27 +7986,25 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p228-t151 pages=228 unite="(en milliers d'euros)" -->
+<!-- tableau id=p228-t151 pages=228 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Capitalisation | 5 836 | 1 636 | 1 465 | 0 | 0 | 0 | 0 | 7 472 | 7 301 |
-| + | 4 705 | 628 | 436 | 0 | 0 | 0 | 0 | 5 333 | 5 141 |
-| Déploiement et diffusion | 6 923 | 1 130 | 1 130 | 0 | 0 | 0 | 0 | 8 053 | 8 053 |
-| + | 5 581 | 746 | 593 | 0 | 0 | 0 | 0 | 6 327 | 6 174 |
-| Expériementations | 5 836 | 4 | 4 | 0 | 0 | 0 | 0 | 5 839 | 5 839 |
-| + | 4 705 | 329 | 225 | 0 | 0 | 0 | 0 | 5 034 | 4 930 |
-| Fonctions support et frais généraux | 4 826 | 4 205 | 4 891 | 0 | 0 | 413 | 444 | 9 444 | 10 161 |
-| + | 3 889 | 3 961 | 4 483 | 0 | 0 | 355 | 366 | 8 205 | 8 738 |
-| Fonds pour l'amélioration des | 0 | 0 | 0 | 1 800 | 3 427 | 0 | 0 | 1 800 | 3 427 |
-| + | 0 | 0 | 0 | 2 521 | 1 890 | 0 | 0 | 2 521 | 1 890 |
-| conditions de travail |  |  |  |  |  |  |  |  |  |
-| (FACT) |  |  |  |  |  |  |  |  |  |
-| Prévention en santé au travail (loi n°2021-1018) | 1 550 | 7 599 | 4 773 | 4 100 | 1 875 | 510 | 510 | 13 759 | 8 708 |
-| + | 1 177 | 2 520 | 1 722 | 1 643 | 444 | 301 | 211 | 5 640 | 3 553 |
-| Total | 24 971 | 14 574 | 12 263 | 5 900 | 5 302 | 923 | 954 | 46 367 | 43 489 |
-| + | 20 057 | 8 183 | 7 460 | 4 164 | 2 334 | 655 | 576 | 33 060 | 30 427 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Capitalisation | Budget initial | 5 836 | 1 636 | 1 465 | 0 | 0 | 0 | 0 | 7 472 | 7 301 |
+| + | Compte financier * | 4 705 | 628 | 436 | 0 | 0 | 0 | 0 | 5 333 | 5 141 |
+| Déploiement et diffusion | Budget initial | 6 923 | 1 130 | 1 130 | 0 | 0 | 0 | 0 | 8 053 | 8 053 |
+| + | Compte financier * | 5 581 | 746 | 593 | 0 | 0 | 0 | 0 | 6 327 | 6 174 |
+| Expériementations | Budget initial | 5 836 | 4 | 4 | 0 | 0 | 0 | 0 | 5 839 | 5 839 |
+| + | Compte financier * | 4 705 | 329 | 225 | 0 | 0 | 0 | 0 | 5 034 | 4 930 |
+| Fonctions support et frais généraux | Budget initial | 4 826 | 4 205 | 4 891 | 0 | 0 | 413 | 444 | 9 444 | 10 161 |
+| + | Compte financier * | 3 889 | 3 961 | 4 483 | 0 | 0 | 355 | 366 | 8 205 | 8 738 |
+| Fonds pour l'amélioration des conditions de travail (FACT) | Budget initial | 0 | 0 | 0 | 1 800 | 3 427 | 0 | 0 | 1 800 | 3 427 |
+| + | Compte financier * | 0 | 0 | 0 | 2 521 | 1 890 | 0 | 0 | 2 521 | 1 890 |
+| Prévention en santé au travail (loi n°2021-1018) | Budget initial | 1 550 | 7 599 | 4 773 | 4 100 | 1 875 | 510 | 510 | 13 759 | 8 708 |
+| + | Compte financier * | 1 177 | 2 520 | 1 722 | 1 643 | 444 | 301 | 211 | 5 640 | 3 553 |
+| Total | Budget initial | 24 971 | 14 574 | 12 263 | 5 900 | 5 302 | 923 | 954 | 46 367 | 43 489 |
+| + | Compte financier * | 20 057 | 8 183 | 7 460 | 4 164 | 2 334 | 655 | 576 | 33 060 | 30 427 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

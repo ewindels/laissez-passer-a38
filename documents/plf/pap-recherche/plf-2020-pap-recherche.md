@@ -325,18 +325,17 @@ Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p014-t190 pages=14 unite="(en millions d'euros)" -->
+<!-- tableau id=p014-t190 pages=14 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| AE CP |  |  |
-| Initiative 18 : Soutenir les filières stratégiques | 18 | 135 |
-| + | 36 | 110 |
-| Recherche et développement dans le domaine de l'aéronautique ( Ancrer la compétitivité sur l’innovation ) | 18 | 135 |
-| + | 36 | 110 |
-| Total | 18 | 135 |
-| + | 36 | 110 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 18 : Soutenir les filières stratégiques | AE | 18 | 135 |
+| + | CP | 36 | 110 |
+| Recherche et développement dans le domaine de l'aéronautique ( Ancrer la compétitivité sur l’innovation ) | AE | 18 | 135 |
+| + | CP | 36 | 110 |
+| Total | AE | 18 | 135 |
+| + | CP | 36 | 110 |
 <!-- /tableau -->
 
 L'action 14 du programme 190 « Recherche dans le domaine de l'aéronautique civile » relève intégralement depuis 2018 et pour la durée du quinquennat de l'action 18 du Grand plan d'investissement (GPI) « Soutenir les filières stratégiques ».
@@ -2972,17 +2971,17 @@ Ce projet, implanté sur la cité scientifique de Villeneuve d’Ascq, comprend 
 
 Le coût global de l’investissement augmenté du dédit a été couvert en 2016 par une AE sur le programme 150 d’un montant de 39,54 M€. Les frais de procédure ont été intégralement payés en 2016 pour un montant de 1,26 M€ en AE et CP.
 
-<!-- tableau id=p083-t435 pages=83 unite="(en millions d'euros)" -->
+<!-- tableau id=p083-t435 pages=83 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 La mise à disposition des locaux étant échelonnée de 2018 à 2019, un 1 er versement des redevances est intervenu dès 2018.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 39,5 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 39,5 |
-| + | 0,0 | 0,0 | 0,7 | 1,1 | 0,7 | 0,0 | 2,5 |
-| Fonctionnement | 1,3 | 0,0 | 1,0 | 1,3 | 1,5 | 0,0 | 5,1 |
-| + | 1,3 | 0,0 | 1,0 | 1,3 | 1,5 | 0,0 | 5,1 |
-| Financement | 0,0 | 0,0 | 1,0 | 1,2 | 1,5 | 0,0 | 3,7 |
-| + | 0,0 | 0,0 | 1,0 | 1,2 | 1,5 | 0,0 | 3,7 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 39,5 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 39,5 |
+| + | Crédits de paiement | 0,0 | 0,0 | 0,7 | 1,1 | 0,7 | 0,0 | 2,5 |
+| Fonctionnement | Autorisations d'engagement | 1,3 | 0,0 | 1,0 | 1,3 | 1,5 | 0,0 | 5,1 |
+| + | Crédits de paiement | 1,3 | 0,0 | 1,0 | 1,3 | 1,5 | 0,0 | 5,1 |
+| Financement | Autorisations d'engagement | 0,0 | 0,0 | 1,0 | 1,2 | 1,5 | 0,0 | 3,7 |
+| + | Crédits de paiement | 0,0 | 0,0 | 1,0 | 1,2 | 1,5 | 0,0 | 3,7 |
 <!-- /tableau -->
 
 En 2020, les crédits nécessaires à la couverture des loyers d’investissement sont estimés à 1,09 M€ en CP et ceux correspondant aux frais financiers et de fonctionnement pour 2,5 M€ en AE et CP.
@@ -3000,15 +2999,15 @@ La mise à disposition des locaux, après des travaux réalisés en trois phases
 <!-- p. 84 -->
 <!-- entete-page: 84 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-<!-- tableau id=p084-t127 pages=84 unite="(en millions d'euros)" -->
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 55,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 55,4 |
-| + | 0,0 | 0,0 | 0,8 | 2,0 | 2,0 | 0,0 | 4,8 |
-| Fonctionnement | 0,0 | 0,0 | 0,4 | 0,8 | 0,9 | 0,0 | 2,1 |
-| + | 0,0 | 0,0 | 0,4 | 0,8 | 0,9 | 0,0 | 2,1 |
-| Financement | 0,0 | 0,0 | 0,3 | 0,8 | 0,9 | 0,0 | 2,0 |
-| + | 0,0 | 0,0 | 0,3 | 0,8 | 0,9 | 0,0 | 2,0 |
+<!-- tableau id=p084-t127 pages=84 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 55,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 55,4 |
+| + | Crédits de paiement | 0,0 | 0,0 | 0,8 | 2,0 | 2,0 | 0,0 | 4,8 |
+| Fonctionnement | Autorisations d'engagement | 0,0 | 0,0 | 0,4 | 0,8 | 0,9 | 0,0 | 2,1 |
+| + | Crédits de paiement | 0,0 | 0,0 | 0,4 | 0,8 | 0,9 | 0,0 | 2,1 |
+| Financement | Autorisations d'engagement | 0,0 | 0,0 | 0,3 | 0,8 | 0,9 | 0,0 | 2,0 |
+| + | Crédits de paiement | 0,0 | 0,0 | 0,3 | 0,8 | 0,9 | 0,0 | 2,0 |
 <!-- /tableau -->
 
 En 2020, les crédits nécessaires à la couverture des loyers d’investissement sont estimés à 2 M€ en CP et ceux correspondant aux frais financiers et de fonctionnement pour 1,6 M€ en AE et CP.
@@ -3019,17 +3018,17 @@ Le contrat de partenariat portant sur la rénovation du parc zoologique de Vince
 
 La vétusté des installations du parc zoologique, créé en 1931, a conduit à sa fermeture en 2008 et a imposé une profonde rénovation avec la conception et la réalisation d’un ensemble de cinq biozones, une sixième étant prévue ultérieurement. Le contrat, d’un montant de 136 M€ HT, est principalement financé par les ressources issues de l’exploitation du parc, l’État intervenant pour un montant forfaitaire de 30 M€, soldé en 2013.
 
-<!-- tableau id=p084-t444 pages=84 unite="(en millions d'euros)" -->
+<!-- tableau id=p084-t444 pages=84 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 Après une période de travaux démarrée en septembre 2011, le parc zoologique est à nouveau en exploitation depuis 2014.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 |
-| + | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 |
-| Fonctionnement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| Financement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 |
+| + | Crédits de paiement | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 |
+| Fonctionnement | Autorisations d'engagement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| + | Crédits de paiement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Financement | Autorisations d'engagement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| + | Crédits de paiement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
@@ -3043,15 +3042,15 @@ Les redevances sont financées par crédits budgétaires depuis les mises à dis
 <!-- p. 85 -->
 <!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 85 -->
 
-<!-- tableau id=p085-t127 pages=85 unite="(en millions d'euros)" -->
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 165,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 165,1 |
-| + | 28,0 | 3,8 | 3,8 | 3,9 | 4,0 | 0,0 | 43,5 |
-| Fonctionnement | 16,7 | 3,9 | 4,0 | 4,1 | 4,2 | 0,0 | 32,9 |
-| + | 16,7 | 3,9 | 4,0 | 4,1 | 4,2 | 0,0 | 32,9 |
-| Financement | 26,1 | 3,8 | 4,0 | 4,1 | 4,2 | 0,0 | 42,2 |
-| + | 26,1 | 3,8 | 4,0 | 4,1 | 4,2 | 0,0 | 42,2 |
+<!-- tableau id=p085-t127 pages=85 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 165,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 165,1 |
+| + | Crédits de paiement | 28,0 | 3,8 | 3,8 | 3,9 | 4,0 | 0,0 | 43,5 |
+| Fonctionnement | Autorisations d'engagement | 16,7 | 3,9 | 4,0 | 4,1 | 4,2 | 0,0 | 32,9 |
+| + | Crédits de paiement | 16,7 | 3,9 | 4,0 | 4,1 | 4,2 | 0,0 | 32,9 |
+| Financement | Autorisations d'engagement | 26,1 | 3,8 | 4,0 | 4,1 | 4,2 | 0,0 | 42,2 |
+| + | Crédits de paiement | 26,1 | 3,8 | 4,0 | 4,1 | 4,2 | 0,0 | 42,2 |
 <!-- /tableau -->
 
 En 2020, les crédits nécessaires à la couverture des loyers d’investissement sont estimés à 3,92 M€ en CP et ceux correspondant aux frais financiers et de fonctionnement à 8,2 M€ en AE et CP.
@@ -3064,17 +3063,17 @@ Le projet permet le transfert de l’UFR MIM et de 5 laboratoires qui lui sont a
 
 Le coût global de l’investissement s’élève à 32,55 M€ HT dont 31,41 M€ HT financé par l’Etat. Ce montant augmenté du dédit a été couvert par une AE de 36,84 M€ sur le programme 150 en 2015. Les frais de procédure engagés en 2014 ont été intégralement payés en 2014, soit 0,690 M€ en AE et CP.
 
-<!-- tableau id=p085-t472 pages=85 unite="(en millions d'euros)" -->
+<!-- tableau id=p085-t472 pages=85 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 Des redevances ont été versées à partir de 2017, la mise à disposition des locaux étant intervenue en septembre 2017.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 36,8 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 36,8 |
-| + | 0,8 | 1,4 | 1,2 | 1,4 | 1,4 | 0,0 | 6,1 |
-| Fonctionnement | 1,3 | 1,2 | 0,7 | 0,8 | 0,8 | 0,0 | 4,7 |
-| + | 1,3 | 1,2 | 0,7 | 0,8 | 0,8 | 0,0 | 4,7 |
-| Financement | 0,5 | 1,1 | 0,7 | 0,8 | 0,8 | 0,0 | 3,8 |
-| + | 0,5 | 1,1 | 0,7 | 0,8 | 0,8 | 0,0 | 3,8 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 36,8 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 36,8 |
+| + | Crédits de paiement | 0,8 | 1,4 | 1,2 | 1,4 | 1,4 | 0,0 | 6,1 |
+| Fonctionnement | Autorisations d'engagement | 1,3 | 1,2 | 0,7 | 0,8 | 0,8 | 0,0 | 4,7 |
+| + | Crédits de paiement | 1,3 | 1,2 | 0,7 | 0,8 | 0,8 | 0,0 | 4,7 |
+| Financement | Autorisations d'engagement | 0,5 | 1,1 | 0,7 | 0,8 | 0,8 | 0,0 | 3,8 |
+| + | Crédits de paiement | 0,5 | 1,1 | 0,7 | 0,8 | 0,8 | 0,0 | 3,8 |
 <!-- /tableau -->
 
 En 2020, des crédits nécessaires à la couverture des loyers d’investissement sont prévus à hauteur de 1,35 M€ en CP et ceux correspondant aux frais financiers et de fonctionnement pour 1,55 M€ en AE et CP.
@@ -3092,15 +3091,15 @@ Le paiement des redevances a débuté en 2016, les locaux ayant été mis à dis
 <!-- p. 86 -->
 <!-- entete-page: 86 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-<!-- tableau id=p086-t127 pages=86 unite="(en millions d'euros)" -->
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 16,9 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 16,9 |
-| + | 1,3 | 0,4 | 0,4 | 0,4 | 0,4 | 0,0 | 2,8 |
-| Fonctionnement | 1,1 | 0,4 | 0,4 | 0,5 | 0,5 | 0,0 | 2,8 |
-| + | 1,1 | 0,4 | 0,4 | 0,5 | 0,5 | 0,0 | 2,8 |
-| Financement | 1,1 | 0,4 | 0,4 | 0,5 | 0,5 | 0,0 | 2,8 |
-| + | 1,1 | 0,4 | 0,4 | 0,5 | 0,5 | 0,0 | 2,8 |
+<!-- tableau id=p086-t127 pages=86 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 16,9 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 16,9 |
+| + | Crédits de paiement | 1,3 | 0,4 | 0,4 | 0,4 | 0,4 | 0,0 | 2,8 |
+| Fonctionnement | Autorisations d'engagement | 1,1 | 0,4 | 0,4 | 0,5 | 0,5 | 0,0 | 2,8 |
+| + | Crédits de paiement | 1,1 | 0,4 | 0,4 | 0,5 | 0,5 | 0,0 | 2,8 |
+| Financement | Autorisations d'engagement | 1,1 | 0,4 | 0,4 | 0,5 | 0,5 | 0,0 | 2,8 |
+| + | Crédits de paiement | 1,1 | 0,4 | 0,4 | 0,5 | 0,5 | 0,0 | 2,8 |
 <!-- /tableau -->
 
 En 2020, les crédits nécessaires à la couverture des loyers d’investissement sont estimés à 0,36  M€ en CP et ceux correspondants aux frais financiers et de fonctionnement pour 0,96 M€ en AE et CP.
@@ -3117,17 +3116,17 @@ Ce projet a permis une optimisation du patrimoine utilisé par les universités 
 
 Le montant global de l’investissement s’élève à 53,2 M€ HT. Après prise en compte d’une subvention d’investissement de 12 M€ des collectivités territoriales et du dédit, la part à la charge de l’Etat a été couverte par une AE de 51,8  M€ ouverte en 2013. A cette AE s’ajoutent les frais de procédure, qui ont été engagés et payés en 2013 à hauteur de 1,3 M€.
 
-<!-- tableau id=p086-t522 pages=86 unite="(en millions d'euros)" -->
+<!-- tableau id=p086-t522 pages=86 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 La mise à disposition des locaux, réalisée de façon échelonnée à partir de mi 2016, a impliqué le versement de redevances dès 2016.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 53,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 53,1 |
-| + | 3,5 | 1,0 | 1,0 | 1,3 | 1,4 | 0,0 | 8,2 |
-| Fonctionnement | 1,9 | 1,2 | 1,2 | 1,4 | 1,3 | 0,0 | 7,0 |
-| + | 1,9 | 1,2 | 1,2 | 1,4 | 1,3 | 0,0 | 7,0 |
-| Financement | 1,8 | 1,1 | 1,1 | 1,3 | 1,3 | 0,0 | 6,6 |
-| + | 1,8 | 1,1 | 1,1 | 1,3 | 1,3 | 0,0 | 6,6 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 53,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 53,1 |
+| + | Crédits de paiement | 3,5 | 1,0 | 1,0 | 1,3 | 1,4 | 0,0 | 8,2 |
+| Fonctionnement | Autorisations d'engagement | 1,9 | 1,2 | 1,2 | 1,4 | 1,3 | 0,0 | 7,0 |
+| + | Crédits de paiement | 1,9 | 1,2 | 1,2 | 1,4 | 1,3 | 0,0 | 7,0 |
+| Financement | Autorisations d'engagement | 1,8 | 1,1 | 1,1 | 1,3 | 1,3 | 0,0 | 6,6 |
+| + | Crédits de paiement | 1,8 | 1,1 | 1,1 | 1,3 | 1,3 | 0,0 | 6,6 |
 <!-- /tableau -->
 
 En 2020, les crédits nécessaires à la couverture des loyers d’investissement sont prévus à hauteur de 1,33 M€ en CP et ceux correspondant aux frais financiers et de fonctionnement pour 2,68 M€ en AE et CP.
@@ -3143,17 +3142,17 @@ Le projet comprend la démolition des bâtiments existants et la construction en
 
 12 M€ de crédits CPER), comprenant un surcoût de 3,2 M€ pour la dépollution des sols et le premier équipement pour 4,4 M€.
 
-<!-- tableau id=p087-t178 pages=87 unite="(en millions d'euros)" -->
+<!-- tableau id=p087-t178 pages=87 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 Les redevances sont financées par le biais de crédits budgétaires depuis la livraison de la 1 ère tranche de travaux intervenue en juillet 2011 et celle de la 2ème tranche au printemps 2013.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 62,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 62,2 |
-| + | 15,1 | 1,0 | 1,0 | 1,0 | 1,4 | 0,0 | 19,5 |
-| Fonctionnement | 14,9 | 2,3 | 2,4 | 2,4 | 2,5 | 0,0 | 24,5 |
-| + | 14,9 | 2,3 | 2,4 | 2,4 | 2,5 | 0,0 | 24,5 |
-| Financement | 13,4 | 2,2 | 2,3 | 2,4 | 2,5 | 0,0 | 22,8 |
-| + | 13,4 | 2,2 | 2,3 | 2,4 | 2,5 | 0,0 | 22,8 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 62,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 62,2 |
+| + | Crédits de paiement | 15,1 | 1,0 | 1,0 | 1,0 | 1,4 | 0,0 | 19,5 |
+| Fonctionnement | Autorisations d'engagement | 14,9 | 2,3 | 2,4 | 2,4 | 2,5 | 0,0 | 24,5 |
+| + | Crédits de paiement | 14,9 | 2,3 | 2,4 | 2,4 | 2,5 | 0,0 | 24,5 |
+| Financement | Autorisations d'engagement | 13,4 | 2,2 | 2,3 | 2,4 | 2,5 | 0,0 | 22,8 |
+| + | Crédits de paiement | 13,4 | 2,2 | 2,3 | 2,4 | 2,5 | 0,0 | 22,8 |
 <!-- /tableau -->
 
 En 2020, les crédits nécessaires à la couverture des loyers d’investissement sont estimés à 1,03 M€ en CP et ceux correspondant aux frais financiers et de fonctionnement à 4,81 M€ en AE et CP.
@@ -3168,17 +3167,17 @@ Une AE de 202 M€ a été mise en place au moment de la signature du contrat c
 
 Des crédits d’ingénierie (travaux d’assistance) et de procédure (indemnités dues aux candidats non retenus) ont également été versés à l’université à hauteur de 4,7 M€ ainsi qu’une dotation de 1 er équipement de 6,8 M€ couverte en CP sur 3 ans (3,1 M€ en 2014, 2,7 M€ en 2015 et le solde en 2016).
 
-<!-- tableau id=p087-t535 pages=87 unite="(en millions d'euros)" -->
+<!-- tableau id=p087-t535 pages=87 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 Les mises en service des locaux se sont étalées de mars 2015 à fin 2016. La première mise à disposition de locaux intervenue en mars 2015 a impliqué le paiement de redevances à partir de cette date.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 213,5 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 213,5 |
-| + | 22,6 | 5,4 | 5,8 | 6,0 | 6,4 | 0,0 | 46,2 |
-| Fonctionnement | 10,4 | 4,1 | 3,7 | 3,6 | 3,4 | 0,0 | 25,2 |
-| + | 10,4 | 4,1 | 3,7 | 3,6 | 3,4 | 0,0 | 25,2 |
-| Financement | 7,1 | 4,0 | 3,7 | 3,6 | 3,4 | 0,0 | 21,8 |
-| + | 7,1 | 4,0 | 3,7 | 3,6 | 3,4 | 0,0 | 21,8 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 213,5 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 213,5 |
+| + | Crédits de paiement | 22,6 | 5,4 | 5,8 | 6,0 | 6,4 | 0,0 | 46,2 |
+| Fonctionnement | Autorisations d'engagement | 10,4 | 4,1 | 3,7 | 3,6 | 3,4 | 0,0 | 25,2 |
+| + | Crédits de paiement | 10,4 | 4,1 | 3,7 | 3,6 | 3,4 | 0,0 | 25,2 |
+| Financement | Autorisations d'engagement | 7,1 | 4,0 | 3,7 | 3,6 | 3,4 | 0,0 | 21,8 |
+| + | Crédits de paiement | 7,1 | 4,0 | 3,7 | 3,6 | 3,4 | 0,0 | 21,8 |
 <!-- /tableau -->
 
 En 2020, les crédits nécessaires à la couverture des loyers d’investissement sont estimés à 6 M€ en CP et ceux correspondant aux frais financiers et de fonctionnement à 7,2 M€ en AE et CP.
@@ -3194,17 +3193,17 @@ Le projet a consisté en la construction d’un bâtiment de 14 000 m² destin
 
 7 M€ du conseil général des Yvelines) et des crédits Etat inscrits au CPER 2007-2014 (10  M€), le montant d’investissement à financer par l’Etat a été limité à 29 M€.
 
-<!-- tableau id=p088-t166 pages=88 unite="(en millions d'euros)" -->
+<!-- tableau id=p088-t166 pages=88 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 La livraison du bâtiment est intervenue fin juin 2012 impliquant le paiement des redevances à partir de cette date.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 28,9 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 28,9 |
-| + | 6,4 | 1,2 | 1,1 | 1,1 | 0,9 | 0,0 | 10,7 |
-| Fonctionnement | 5,4 | 0,9 | 0,9 | 1,0 | 1,2 | 0,0 | 9,4 |
-| + | 5,4 | 0,9 | 0,9 | 1,0 | 1,2 | 0,0 | 9,4 |
-| Financement | 5,1 | 0,9 | 1,0 | 1,0 | 1,2 | 0,0 | 9,1 |
-| + | 5,1 | 0,9 | 1,0 | 1,0 | 1,2 | 0,0 | 9,1 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 28,9 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 28,9 |
+| + | Crédits de paiement | 6,4 | 1,2 | 1,1 | 1,1 | 0,9 | 0,0 | 10,7 |
+| Fonctionnement | Autorisations d'engagement | 5,4 | 0,9 | 0,9 | 1,0 | 1,2 | 0,0 | 9,4 |
+| + | Crédits de paiement | 5,4 | 0,9 | 0,9 | 1,0 | 1,2 | 0,0 | 9,4 |
+| Financement | Autorisations d'engagement | 5,1 | 0,9 | 1,0 | 1,0 | 1,2 | 0,0 | 9,1 |
+| + | Crédits de paiement | 5,1 | 0,9 | 1,0 | 1,0 | 1,2 | 0,0 | 9,1 |
 <!-- /tableau -->
 
 En 2020, les crédits nécessaires à la couverture des loyers d’investissement sont estimés à 1,1 M€ en CP et ceux correspondant aux frais financiers et de fonctionnement à 1,98 M€ en AE et CP.
@@ -3217,17 +3216,17 @@ Cette opération comprend la rénovation énergétique du bâtiment Mirande, la 
 
 L’Etat a mis en place lors de la signature du contrat une AE d’un montant de 24 M€ correspond à sa participation (22 M€ sur un coût global de l’investissement de 24,8 M€) et au dédit. En outre, l’université a bénéficié de crédits d’ingénierie pour financer les prestations d’assistance à la personne publique durant les études, les travaux et la phase de mise en service à hauteur de 0,2 M€ en AE et CP (dont 0,1 M€ en 2015) ainsi que de crédits de procédure (indemnités dues aux candidats non retenus) à hauteur de 0,4 M€ (l’AE ouverte en 2011 était de 0,5 M€).
 
-<!-- tableau id=p088-t509 pages=88 unite="(en millions d'euros)" -->
+<!-- tableau id=p088-t509 pages=88 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 La mise à disposition de locaux étant intervenue entre mai et juin 2015, le paiement de redevances a commencé à partir du 2ème trimestre 2015.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 24,6 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,6 |
-| + | 1,9 | 0,7 | 0,7 | 0,7 | 0,7 | 0,0 | 4,7 |
-| Fonctionnement | 1,8 | 0,5 | 0,5 | 0,5 | 0,5 | 0,0 | 3,8 |
-| + | 1,8 | 0,5 | 0,5 | 0,5 | 0,5 | 0,0 | 3,8 |
-| Financement | 1,6 | 0,5 | 0,5 | 0,5 | 0,5 | 0,0 | 3,5 |
-| + | 1,6 | 0,5 | 0,5 | 0,5 | 0,5 | 0,0 | 3,5 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 24,6 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,6 |
+| + | Crédits de paiement | 1,9 | 0,7 | 0,7 | 0,7 | 0,7 | 0,0 | 4,7 |
+| Fonctionnement | Autorisations d'engagement | 1,8 | 0,5 | 0,5 | 0,5 | 0,5 | 0,0 | 3,8 |
+| + | Crédits de paiement | 1,8 | 0,5 | 0,5 | 0,5 | 0,5 | 0,0 | 3,8 |
+| Financement | Autorisations d'engagement | 1,6 | 0,5 | 0,5 | 0,5 | 0,5 | 0,0 | 3,5 |
+| + | Crédits de paiement | 1,6 | 0,5 | 0,5 | 0,5 | 0,5 | 0,0 | 3,5 |
 <!-- /tableau -->
 
 En 2020, les crédits nécessaires à la couverture des loyers d’investissement sont estimés à 0,69  M€ en CP et ceux correspondant aux frais financiers et de fonctionnement à 0,96 M€ en AE et CP.
@@ -3243,17 +3242,17 @@ Le coût global de l’investissement s’élève à 43,67 M€ HT dont 43,15 M�
 <!-- p. 89 -->
 <!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 89 -->
 
-<!-- tableau id=p089-t152 pages=89 unite="(en millions d'euros)" -->
+<!-- tableau id=p089-t152 pages=89 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 La mise à disposition des locaux est intervenue en mai 2018, impliquant le versement des redevances à partir de cette date.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 53,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 53,0 |
-| + | 0,0 | 0,8 | 1,8 | 1,6 | 1,6 | 0,0 | 5,8 |
-| Fonctionnement | 0,9 | 0,5 | 1,3 | 1,1 | 1,1 | 0,0 | 4,9 |
-| + | 0,9 | 0,5 | 1,3 | 1,1 | 1,1 | 0,0 | 4,9 |
-| Financement | 0,0 | 0,5 | 1,2 | 1,1 | 1,1 | 0,0 | 3,8 |
-| + | 0,0 | 0,5 | 1,2 | 1,1 | 1,1 | 0,0 | 3,8 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 53,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 53,0 |
+| + | Crédits de paiement | 0,0 | 0,8 | 1,8 | 1,6 | 1,6 | 0,0 | 5,8 |
+| Fonctionnement | Autorisations d'engagement | 0,9 | 0,5 | 1,3 | 1,1 | 1,1 | 0,0 | 4,9 |
+| + | Crédits de paiement | 0,9 | 0,5 | 1,3 | 1,1 | 1,1 | 0,0 | 4,9 |
+| Financement | Autorisations d'engagement | 0,0 | 0,5 | 1,2 | 1,1 | 1,1 | 0,0 | 3,8 |
+| + | Crédits de paiement | 0,0 | 0,5 | 1,2 | 1,1 | 1,1 | 0,0 | 3,8 |
 <!-- /tableau -->
 
 En 2020, les crédits nécessaires à la couverture des loyers d’investissement sont prévus à hauteur de 1,55 M€ en CP et ceux correspondant aux frais financiers et de fonctionnement pour 2,15 M€ en AE et CP.
@@ -3266,17 +3265,17 @@ Le projet UEB C@mpus vise à permettre le partage, entre tous les établissement
 
 L’Etat finance sur le programme 150 uniquement le volet immobilier du contrat pour un montant d’investissement de 36,1 M€. Ce montant augmenté du dédit a été couvert par une AE de 41,06 M€ ouverte en 2013 au moment de la signature du contrat. Les dépenses concernant les frais de procédure et d’ingénierie d’un montant initial de 1,8  M€ ont été complétés à hauteur de 0,15 M€ en 2014 et de 0,2 M€ en 2015.
 
-<!-- tableau id=p089-t483 pages=89 unite="(en millions d'euros)" -->
+<!-- tableau id=p089-t483 pages=89 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 Le premier versement de redevances est intervenu fin 2015 à la mise à disposition des locaux.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 43,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 43,1 |
-| + | 4,1 | 0,8 | 1,0 | 1,0 | 1,0 | 0,0 | 7,9 |
-| Fonctionnement | 2,0 | 1,0 | 0,8 | 1,0 | 1,0 | 0,0 | 5,8 |
-| + | 2,0 | 1,0 | 0,8 | 1,0 | 1,0 | 0,0 | 5,8 |
-| Financement | 2,1 | 0,9 | 0,8 | 1,0 | 1,0 | 0,0 | 5,8 |
-| + | 2,1 | 0,9 | 0,8 | 1,0 | 1,0 | 0,0 | 5,8 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 43,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 43,1 |
+| + | Crédits de paiement | 4,1 | 0,8 | 1,0 | 1,0 | 1,0 | 0,0 | 7,9 |
+| Fonctionnement | Autorisations d'engagement | 2,0 | 1,0 | 0,8 | 1,0 | 1,0 | 0,0 | 5,8 |
+| + | Crédits de paiement | 2,0 | 1,0 | 0,8 | 1,0 | 1,0 | 0,0 | 5,8 |
+| Financement | Autorisations d'engagement | 2,1 | 0,9 | 0,8 | 1,0 | 1,0 | 0,0 | 5,8 |
+| + | Crédits de paiement | 2,1 | 0,9 | 0,8 | 1,0 | 1,0 | 0,0 | 5,8 |
 <!-- /tableau -->
 
 En 2020, les crédits nécessaires à la couverture des loyers d’investissement sont estimés à 0,98 M€ en CP et ceux correspondant aux frais financiers et de fonctionnement à 2,02 M€ en AE et CP.
@@ -3300,15 +3299,15 @@ Dans le domaine de compétence du ministère chargé de l’enseignement supéri
 
 - trois en 2016 : Campus Lorrain (opération biologie-santé sur le site Brabois à Nancy), Campus prometteur Paris-Est (réhabilitation énergétique du bâtiment Copernic de l’université Paris-Est Marne-la-Vallée) et Campus Grand Lille (recherche –cité scientifique).
 
-<!-- tableau id=p090-t190 pages=90 unite="(en millions d'euros)" -->
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 822,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 822,1 |
-| + | 113,7 | 16,5 | 19,3 | 21,5 | 21,8 | 0,0 | 192,8 |
-| Fonctionnement | 57,7 | 16,0 | 17,3 | 18,5 | 18,8 | 0,0 | 128,3 |
-| + | 57,7 | 16,0 | 17,3 | 18,5 | 18,8 | 0,0 | 128,3 |
-| Financement | 58,8 | 15,4 | 17,0 | 18,3 | 18,7 | 0,0 | 128,2 |
-| + | 58,8 | 15,4 | 17,0 | 18,3 | 18,7 | 0,0 | 128,2 |
+<!-- tableau id=p090-t190 pages=90 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 822,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 822,1 |
+| + | Crédits de paiement | 113,7 | 16,5 | 19,3 | 21,5 | 21,8 | 0,0 | 192,8 |
+| Fonctionnement | Autorisations d'engagement | 57,7 | 16,0 | 17,3 | 18,5 | 18,8 | 0,0 | 128,3 |
+| + | Crédits de paiement | 57,7 | 16,0 | 17,3 | 18,5 | 18,8 | 0,0 | 128,3 |
+| Financement | Autorisations d'engagement | 58,8 | 15,4 | 17,0 | 18,3 | 18,7 | 0,0 | 128,2 |
+| + | Crédits de paiement | 58,8 | 15,4 | 17,0 | 18,3 | 18,7 | 0,0 | 128,2 |
 <!-- /tableau -->
 
 Au total, en 2020, le coût de financement des 13 PPP signés dans le domaine de compétence du ministère chargé de l’enseignement supérieur et pris en charge sur des crédits du programme 150  s’élève à 36,61 M€ en AE et 58,00 M€ en CP  dont :

@@ -1363,15 +1363,15 @@ Après révision des opérations dont la réalisation était initialement prévu
 <!-- p. 44 -->
 <!-- entete-page: 44 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-<!-- tableau id=p044-t113 pages=44 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2012 et avant | 2013 | 2014 et après | Total |  |
-| --- | --- | --- | --- | --- | --- |
-| Investissement | 986 |  |  |  | 986 |
-| + |  |  | 824 |  | 824 |
-| Fonctionnement |  |  | 952 |  | 952 |
-| + |  |  | 952 |  | 952 |
-| Financement |  |  | 1 090 |  | 1 090 |
-| + |  |  | 1 090 |  | 1 090 |
+<!-- tableau id=p044-t113 pages=44 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2012 et avant | 2013 | 2014 et après | Total |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 986 |  |  |  | 986 |
+| + | Crédits de paiement |  |  | 824 |  | 824 |
+| Fonctionnement | Autorisations d’engagement |  |  | 952 |  | 952 |
+| + | Crédits de paiement |  |  | 952 |  | 952 |
+| Financement | Autorisations d’engagement |  |  | 1 090 |  | 1 090 |
+| + | Crédits de paiement |  |  | 1 090 |  | 1 090 |
 <!-- /tableau -->
 
 Si la question du mode de financement d’un nouveau palais de justice à Paris se pose au regard des contraintes budgétaires liées au PPP, le besoin d’un nouveau palais de justice répond, d’une part, à l’éclatement actuel des services du tribunal de grande instance de Paris, dispersé sur six sites et, d’autre part, à la saturation du palais de justice de l’Île de la Cité.

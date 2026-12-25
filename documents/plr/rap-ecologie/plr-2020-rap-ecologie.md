@@ -442,33 +442,31 @@ Les réflexions s’appuieront sur des compétences financières et une vision m
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p015-t150 pages=15 unite="(en millions d'euros)" -->
+<!-- tableau id=p015-t150 pages=15 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI | Prévision | Exécution |
-| --- | --- | --- |
-| AE CP |  |  |
-| Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | 390 | 575 |
-| + | 390 | 455 |
-| Transformer le crédit d’impôt pour la transition énergétique en une prime immédiatement perceptible (Accélérer la transition écologique) | 390 | 575 |
-| + | 390 | 455 |
-| Initiative 3 : Accompagner le remplacement de véhicules polluants | 405 | 405 |
-| + | 405 | 405 |
-| Accompagner le remplacement de véhicules polluants (Accélérer la transition écologique) | 405 | 405 |
-| + | 405 | 405 |
-| Initiative 5 : Moderniser les réseaux routiers et ferroviaires | 638 | 538 |
-| + | 638 | 538 |
-| Accélérer la rénovation du réseau ferré (Accélérer la transition écologique) | 488 | 388 |
-| + | 488 | 388 |
-| Soutenir la rénovation du réseau routier et des voies navigables (Transition écologique et solidaire) (Accélérer la transition écologique) | 150 | 150 |
-| + | 150 | 150 |
-| Initiative 8 : Développer des modèles de rupture pour la ville de demain | 158 | 158 |
-| + | 158 | 158 |
-| Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) (Transition écologique et solidaire) | 158 | 158 |
-| + | 158 | 158 |
-| (Accélérer la transition écologique) |  |  |
-| Total | 1 591 | 1 676 |
-| + | 1 591 | 1 556 |
+| Initiative / Action GPI |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | AE | 390 | 575 |
+| + | CP | 390 | 455 |
+| Transformer le crédit d’impôt pour la transition énergétique en une prime immédiatement perceptible (Accélérer la transition écologique) | AE | 390 | 575 |
+| + | CP | 390 | 455 |
+| Initiative 3 : Accompagner le remplacement de véhicules polluants | AE | 405 | 405 |
+| + | CP | 405 | 405 |
+| Accompagner le remplacement de véhicules polluants (Accélérer la transition écologique) | AE | 405 | 405 |
+| + | CP | 405 | 405 |
+| Initiative 5 : Moderniser les réseaux routiers et ferroviaires | AE | 638 | 538 |
+| + | CP | 638 | 538 |
+| Accélérer la rénovation du réseau ferré (Accélérer la transition écologique) | AE | 488 | 388 |
+| + | CP | 488 | 388 |
+| Soutenir la rénovation du réseau routier et des voies navigables (Transition écologique et solidaire) (Accélérer la transition écologique) | AE | 150 | 150 |
+| + | CP | 150 | 150 |
+| Initiative 8 : Développer des modèles de rupture pour la ville de demain | AE | 158 | 158 |
+| + | CP | 158 | 158 |
+| Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) (Transition écologique et solidaire) (Accélérer la transition écologique) | AE | 158 | 158 |
+| + | CP | 158 | 158 |
+| Total | AE | 1 591 | 1 676 |
+| + | CP | 1 591 | 1 556 |
 <!-- /tableau -->
 
 Le grand plan d’investissement (GPI) prévu pour être mobilisé de 2018 à 2022, avait comme premier objectif d’accélérer la transition écologique. L’enjeu est de mobiliser tous les acteurs, citoyens, entreprises, territoires, pour placer l’économie sur une trajectoire d’investissements permettant d’atteindre l’objectif de neutralité carbone en 2050.
@@ -2184,15 +2182,15 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 
 - faciliter l’exercice des missions de service public par l’exploitant.
 
-<!-- tableau id=p059-t336 pages=59 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 227 136 391 | 232 311 391 | 0 | 0 | 66 000 000 | 0 | 2 201 173 | 0 | 0 |
-| + | 34 253 008 | 21 400 000 | 6 900 000 | 6 150 000 | 7 500 000 | 6 034 800 | 5 744 382 | 7 675 545 | 170 545 628 |
-| Fonctionnement | 16 720 000 | 10 536 000 | 9 300 000 | 9 050 000 | 9 500 000 | 9 210 000 | 10 222 767 | 10 446 962 | 358 893 038 |
-| + | 16 720 000 | 10 536 000 | 9 300 000 | 9 050 000 | 9 500 000 | 9 210 000 | 10 071 491 | 10 598 238 | 358 893 038 |
-| Financement | 16 940 000 | 16 939 000 | 13 400 000 | 13 350 000 | 12 700 000 | 12 710 000 | 12 720 000 | 12 369 335 | 158 350 665 |
-| + | 16 940 000 | 16 939 000 | 13 400 000 | 13 350 000 | 12 700 000 | 12 710 000 | 12 720 000 | 12 369 335 | 158 350 665 |
+<!-- tableau id=p059-t336 pages=59 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 227 136 391 | 232 311 391 | 0 | 0 | 66 000 000 | 0 | 2 201 173 | 0 | 0 |
+| + | CP | 34 253 008 | 21 400 000 | 6 900 000 | 6 150 000 | 7 500 000 | 6 034 800 | 5 744 382 | 7 675 545 | 170 545 628 |
+| Fonctionnement | AE | 16 720 000 | 10 536 000 | 9 300 000 | 9 050 000 | 9 500 000 | 9 210 000 | 10 222 767 | 10 446 962 | 358 893 038 |
+| + | CP | 16 720 000 | 10 536 000 | 9 300 000 | 9 050 000 | 9 500 000 | 9 210 000 | 10 071 491 | 10 598 238 | 358 893 038 |
+| Financement | AE | 16 940 000 | 16 939 000 | 13 400 000 | 13 350 000 | 12 700 000 | 12 710 000 | 12 720 000 | 12 369 335 | 158 350 665 |
+| + | CP | 16 940 000 | 16 939 000 | 13 400 000 | 13 350 000 | 12 700 000 | 12 710 000 | 12 720 000 | 12 369 335 | 158 350 665 |
 <!-- /tableau -->
 
 Les écarts constatés entre les prévisions de dépense et l’exécution en 2020 sont la conséquence d’un décalage de plusieurs commandes de prestations non comprises dans le prix du contrat de partenariat initial (dépenses d’investissement) qui devraient finalement intervenir en 2021 et d’une surévaluation du coût de l’électricité nécessaire au fonctionnement de l’autoroute (dépenses de fonctionnement).
@@ -2242,17 +2240,17 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qua
 
 L’atteinte des performances par le futur titulaire s’apprécie par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
-<!-- tableau id=p060-t558 pages=60 -->
+<!-- tableau id=p060-t558 pages=60 lignes=AE|CP -->
 La redevance totale pour 2020 s’élève à 25,1 M€ TTC pour une prévision de 25,4 M€ TTC.
 
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 216 000 000 | 216 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 59 700 000 | 59 700 000 | 5 400 000 | 5 400 000 | 5 200 000 | 5 200 000 | 6 200 000 | 7 300 000 | 131 000 000 |
-| Fonctionnement | 64 900 000 | 64 900 000 | 11 500 000 | 11 500 000 | 12 000 000 | 11 700 000 | 11 300 000 | 11 200 000 | 303 900 000 |
-| + | 64 900 000 | 64 900 000 | 11 500 000 | 11 500 000 | 12 000 000 | 11 700 000 | 11 300 000 | 11 200 000 | 303 900 000 |
-| Financement | 66 900 000 | 66 900 000 | 8 100 000 | 8 100 000 | 8 200 000 | 8 200 000 | 8 000 000 | 7 200 000 | 79 100 000 |
-| + | 66 900 000 | 66 900 000 | 8 100 000 | 8 100 000 | 8 200 000 | 8 200 000 | 8 000 000 | 7 200 000 | 79 100 000 |
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 216 000 000 | 216 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 59 700 000 | 59 700 000 | 5 400 000 | 5 400 000 | 5 200 000 | 5 200 000 | 6 200 000 | 7 300 000 | 131 000 000 |
+| Fonctionnement | AE | 64 900 000 | 64 900 000 | 11 500 000 | 11 500 000 | 12 000 000 | 11 700 000 | 11 300 000 | 11 200 000 | 303 900 000 |
+| + | CP | 64 900 000 | 64 900 000 | 11 500 000 | 11 500 000 | 12 000 000 | 11 700 000 | 11 300 000 | 11 200 000 | 303 900 000 |
+| Financement | AE | 66 900 000 | 66 900 000 | 8 100 000 | 8 100 000 | 8 200 000 | 8 200 000 | 8 000 000 | 7 200 000 | 79 100 000 |
+| + | CP | 66 900 000 | 66 900 000 | 8 100 000 | 8 100 000 | 8 200 000 | 8 200 000 | 8 000 000 | 7 200 000 | 79 100 000 |
 <!-- /tableau -->
 
 <!-- p. 61 -->
@@ -19380,17 +19378,17 @@ La procédure de dialogue compétitif a été lancée en mars 2013. Ce dialogue 
 
 La signature des contrats a été réalisée le 30 septembre 2014, avec la société Eiffage/Armanéo, pour 292,72 M€.
 
-<!-- tableau id=p495-t378 pages=495 -->
+<!-- tableau id=p495-t378 pages=495 lignes=AE|CP -->
 Le coût global du contrat sur l’ensemble de la période est de 352,42 M€.
 
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 256 210 177 | 256 210 176 | -4 258 524 | -4 258 524 | -3 914 904 | -3 914 904 | -3 341 371 | -2 771 555 | -10 993 907 |
-| + | 22 679 388 | 22 679 388 | 8 948 557 | 8 948 557 | 9 499 226 | 9 499 226 | 10 053 524 | 10 638 437 | 169 106 239 |
-| Fonctionnement | 5 171 443 | 7 399 882 | 3 161 203 | 3 166 663 | 3 127 799 | 3 338 728 | 3 126 016 | 3 113 061 | 35 984 954 |
-| + | 5 171 443 | 7 325 090 | 3 161 203 | 3 166 663 | 3 127 799 | 3 280 658 | 3 126 016 | 3 113 061 | 35 984 954 |
-| Financement | 8 390 825 | 8 431 928 | 6 245 456 | 6 245 456 | 5 919 247 | 5 919 247 | 5 559 954 | 5 183 394 | 36 506 741 |
-| + | 8 390 825 | 8 431 928 | 6 245 456 | 6 245 456 | 5 919 247 | 5 919 247 | 5 559 954 | 5 183 394 | 36 506 741 |
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 256 210 177 | 256 210 176 | -4 258 524 | -4 258 524 | -3 914 904 | -3 914 904 | -3 341 371 | -2 771 555 | -10 993 907 |
+| + | CP | 22 679 388 | 22 679 388 | 8 948 557 | 8 948 557 | 9 499 226 | 9 499 226 | 10 053 524 | 10 638 437 | 169 106 239 |
+| Fonctionnement | AE | 5 171 443 | 7 399 882 | 3 161 203 | 3 166 663 | 3 127 799 | 3 338 728 | 3 126 016 | 3 113 061 | 35 984 954 |
+| + | CP | 5 171 443 | 7 325 090 | 3 161 203 | 3 166 663 | 3 127 799 | 3 280 658 | 3 126 016 | 3 113 061 | 35 984 954 |
+| Financement | AE | 8 390 825 | 8 431 928 | 6 245 456 | 6 245 456 | 5 919 247 | 5 919 247 | 5 559 954 | 5 183 394 | 36 506 741 |
+| + | CP | 8 390 825 | 8 431 928 | 6 245 456 | 6 245 456 | 5 919 247 | 5 919 247 | 5 559 954 | 5 183 394 | 36 506 741 |
 <!-- /tableau -->
 
 La consommation correspond à la prévision pour l’investissement et le financement. Pour le fonctionnement, elle est en hausse compte-tenu principalement d’une sous-estimation de la composante fiscale dans l’échéancier du BEA.
@@ -19406,15 +19404,15 @@ Le crédit-bail doit se terminer le 31 janvier 2033 et le coût global du contra
 <!-- p. 496 -->
 <!-- entete-page: 496 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-<!-- tableau id=p496-t126 pages=496 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 479 776 002 | 501 521 193 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 69 925 732 | 69 925 732 | 22 610 945 | 22 610 945 | 23 479 862 | 23 479 862 | 24 412 424 | 25 349 628 | 313 997 411 |
-| Fonctionnement | 10 937 027 | 10 013 535 | 2 467 194 | 2 231 917 | 2 675 756 | 2 401 141 | 2 715 892 | 2 746 433 | 32 079 676 |
-| + | 10 937 027 | 9 804 516 | 2 467 194 | 2 231 917 | 2 675 756 | 2 401 141 | 2 715 892 | 2 746 433 | 32 079 676 |
-| Financement | 40 682 448 | 40 682 448 | 0 | 0 | 2 377 501 | 2 377 501 | 6 758 819 | 6 286 797 | 32 734 617 |
-| + | 28 176 724 | 27 860 133 | 7 650 229 | 7 650 229 | 7 232 997 | 7 232 997 | 6 758 819 | 6 286 797 | 32 734 617 |
+<!-- tableau id=p496-t126 pages=496 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 479 776 002 | 501 521 193 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 69 925 732 | 69 925 732 | 22 610 945 | 22 610 945 | 23 479 862 | 23 479 862 | 24 412 424 | 25 349 628 | 313 997 411 |
+| Fonctionnement | AE | 10 937 027 | 10 013 535 | 2 467 194 | 2 231 917 | 2 675 756 | 2 401 141 | 2 715 892 | 2 746 433 | 32 079 676 |
+| + | CP | 10 937 027 | 9 804 516 | 2 467 194 | 2 231 917 | 2 675 756 | 2 401 141 | 2 715 892 | 2 746 433 | 32 079 676 |
+| Financement | AE | 40 682 448 | 40 682 448 | 0 | 0 | 2 377 501 | 2 377 501 | 6 758 819 | 6 286 797 | 32 734 617 |
+| + | CP | 28 176 724 | 27 860 133 | 7 650 229 | 7 650 229 | 7 232 997 | 7 232 997 | 6 758 819 | 6 286 797 | 32 734 617 |
 <!-- /tableau -->
 
 La consommation correspond à la prévision pour l’investissement et le financement. Elle est en retrait pour le fonctionnement du fait de la composante fiscale.

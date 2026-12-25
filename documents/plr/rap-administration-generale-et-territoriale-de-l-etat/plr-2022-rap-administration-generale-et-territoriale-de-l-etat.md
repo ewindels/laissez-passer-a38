@@ -210,19 +210,19 @@ Enfin, en matière de stratégie immobilière, le ministère poursuit ses effort
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p010-t293 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t293 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Indépendance et compétitivité | 0 | 204 |
-| + | 0 | 75 |
-| 216 Conduite et pilotage des politiques de l'intérieur | 0 | 186 |
-| + | 0 | 59 |
-| 354 Administration territoriale de l'État | 0 | 17 |
-| + | 0 | 17 |
-| Total | 0 | 204 |
-| + | 0 | 75 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Indépendance et compétitivité | AE | 0 | 204 |
+| + | CP | 0 | 75 |
+| 216 Conduite et pilotage des politiques de l'intérieur | AE | 0 | 186 |
+| + | CP | 0 | 59 |
+| 354 Administration territoriale de l'État | AE | 0 | 17 |
+| + | CP | 0 | 17 |
+| Total | AE | 0 | 204 |
+| + | CP | 0 | 75 |
 <!-- /tableau -->
 
 Le décret du 23 mars 2022 a transféré 219,5 M€ en AE et 217,6 M€ en CP sur les programmes de la mission « Administration générale et territoriale de l’État » depuis le programme 363 du plan de relance. Sur ces crédits, la consommation s’élève à 203,6 M€ en AE et 75,5 M€ en CP.
@@ -6208,30 +6208,30 @@ Le programme ANEF (SI AEF et SI ANF) permettra de réaliser, à compter de 2023,
 
 Le ministère de la Défense a signé, en 2008, une AOT-LOA pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA, portée par le programme 152 « gendarmerie nationale », a été transférée en 2012 sur le programme 216 dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration
 
-<!-- tableau id=p153-t273 pages=153 -->
-| AE CP | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161 068 645 | 161 068 645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 26 099 911 | 26 099 911 | 2 637 234 | 2 637 234 | 4 553 957 | 4 553 957 | 3 831 674 | 3 983 119 | 119 962 750 |
-| Fonctionnement | 33 426 429 | 33 426 429 | 4 242 769 | 4 242 769 | 4 426 275 | 4 455 382 | 4 486 607 | 4 557 682 | 102 871 957 |
-| + | 33 426 429 | 33 426 429 | 4 242 769 | 4 242 769 | 4 426 275 | 4 455 382 | 4 486 607 | 4 557 682 | 102 871 957 |
-| Financement | 59 348 609 | 59 348 609 | 5 809 878 | 5 809 878 | 5 657 011 | 5 657 011 | 5 497 366 | 5 345 921 | 57 289 010 |
-| + | 59 348 609 | 59 348 609 | 4 359 546 | 4 359 546 | 7 107 343 | 7 107 343 | 5 497 366 | 5 345 921 | 57 289 010 |
+<!-- tableau id=p153-t273 pages=153 lignes=AE|CP -->
+|  |  | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 161 068 645 | 161 068 645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 26 099 911 | 26 099 911 | 2 637 234 | 2 637 234 | 4 553 957 | 4 553 957 | 3 831 674 | 3 983 119 | 119 962 750 |
+| Fonctionnement | AE | 33 426 429 | 33 426 429 | 4 242 769 | 4 242 769 | 4 426 275 | 4 455 382 | 4 486 607 | 4 557 682 | 102 871 957 |
+| + | CP | 33 426 429 | 33 426 429 | 4 242 769 | 4 242 769 | 4 426 275 | 4 455 382 | 4 486 607 | 4 557 682 | 102 871 957 |
+| Financement | AE | 59 348 609 | 59 348 609 | 5 809 878 | 5 809 878 | 5 657 011 | 5 657 011 | 5 497 366 | 5 345 921 | 57 289 010 |
+| + | CP | 59 348 609 | 59 348 609 | 4 359 546 | 4 359 546 | 7 107 343 | 7 107 343 | 5 497 366 | 5 345 921 | 57 289 010 |
 <!-- /tableau -->
 
 ##### MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT / CRÉDIT-BAIL IMMOBILIER POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
 La direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006. Cette option d’achat a été levée le 30 décembre 2016 par le recours à un crédit-bail immobilier dont l’échéancier est détaillé dans le tableau suivant :
 
-<!-- tableau id=p153-t544 pages=153 -->
-| AE CP | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 183 701 117 | 183 701 117 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 61 458 885 | 61 458 885 | 16 413 356 | 16 413 356 | 16 889 148 | 21 220 365 | 13 044 393 | 17 872 964 | 53 691 154 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 5 392 401 | 5 392 401 | 0 | 0 | 776 145 | 1 419 133 | 0 | 506 007 | 656 570 |
-| + | 4 486 843 | 4 486 843 | 905 558 | 905 558 | 776 145 | 949 577 | 469 556 | 506 007 | 656 570 |
+<!-- tableau id=p153-t544 pages=153 lignes=AE|CP -->
+|  |  | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 183 701 117 | 183 701 117 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 61 458 885 | 61 458 885 | 16 413 356 | 16 413 356 | 16 889 148 | 21 220 365 | 13 044 393 | 17 872 964 | 53 691 154 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 5 392 401 | 5 392 401 | 0 | 0 | 776 145 | 1 419 133 | 0 | 506 007 | 656 570 |
+| + | CP | 4 486 843 | 4 486 843 | 905 558 | 905 558 | 776 145 | 949 577 | 469 556 | 506 007 | 656 570 |
 <!-- /tableau -->
 
 <!-- p. 154 -->
@@ -6241,15 +6241,15 @@ La direction générale de la sécurité intérieure est installée dans un imme
 
 L’acquisition de l’immeuble « Le Garance », dans le XXe arrondissement, livré en 2015 et occupé par sept services du ministère de l’Intérieur, fait l’objet d’un crédit-bail immobilier (CBI) signé en 2014.
 
-<!-- tableau id=p154-t201 pages=154 -->
-| AE CP | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 140 960 155 | 140 960 155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 43 754 705 | 43 754 705 | 9 211 303 | 9 211 303 | 9 508 625 | 11 937 867 | 7 383 544 | 10 123 922 | 58 548 816 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 16 894 292 | 16 894 292 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 10 355 887 | 10 355 887 | 1 552 184 | 1 552 184 | 1 406 913 | 1 735 371 | 928 523 | 1 102 278 | 1 220 051 |
+<!-- tableau id=p154-t201 pages=154 lignes=AE|CP -->
+|  |  | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 140 960 155 | 140 960 155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 43 754 705 | 43 754 705 | 9 211 303 | 9 211 303 | 9 508 625 | 11 937 867 | 7 383 544 | 10 123 922 | 58 548 816 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 16 894 292 | 16 894 292 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 10 355 887 | 10 355 887 | 1 552 184 | 1 552 184 | 1 406 913 | 1 735 371 | 928 523 | 1 102 278 | 1 220 051 |
 <!-- /tableau -->
 
 <!-- p. 155 -->

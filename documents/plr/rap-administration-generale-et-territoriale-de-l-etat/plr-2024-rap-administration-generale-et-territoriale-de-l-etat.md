@@ -3521,39 +3521,39 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p090-t424 pages=90 unite="(en milliers d'euros)" -->
+<!-- tableau id=p090-t424 pages=90 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration générale | 0 | 4 214 | 5 974 | 0 | 0 | 1 598 | 1 598 | 5 812 | 7 572 |
-| + | 11 | 3 584 | 6 018 | 0 | 0 | 1 168 | 814 | 4 763 | 6 843 |
-| CNI | 0 | 59 255 | 59 492 | 550 | 550 | 3 649 | 3 511 | 63 455 | 63 553 |
-| + | 0 | 61 351 | 63 433 | 480 | 480 | 3 241 | 4 890 | 65 072 | 68 803 |
-| IDNUM | 0 | 1 286 | 1 286 | 0 | 0 | 13 824 | 13 824 | 15 110 | 15 110 |
-| + | 0 | 2 299 | 7 178 | 0 | 0 | 12 202 | 14 828 | 14 501 | 22 005 |
-| Masse salariale | 10 800 | 0 | 0 | 0 | 0 | 0 | 0 | 10 800 | 10 800 |
-| + | 10 407 | 0 | 0 | 0 | 0 | 0 | 0 | 10 407 | 10 407 |
-| Permis Bateau | 0 | 422 | 422 | 0 | 0 | 0 | 0 | 422 | 422 |
-| + | 0 | 359 | 402 | 0 | 0 | 0 | 0 | 359 | 402 |
-| Permis de conduire | 0 | 33 453 | 33 281 | 0 | 0 | 2 178 | 1 840 | 35 631 | 35 121 |
-| + | 0 | 24 826 | 25 275 | 0 | 0 | 1 202 | 1 369 | 26 027 | 26 644 |
-| PSB | 0 | 94 303 | 94 547 | 550 | 550 | 3 599 | 3 461 | 98 453 | 98 558 |
-| + | 0 | 96 403 | 98 338 | 480 | 480 | 3 241 | 4 890 | 100 124 | 103 707 |
-| Relations usagers | 0 | 26 744 | 27 080 | 0 | 0 | 2 218 | 2 014 | 28 962 | 29 094 |
-| + | 0 | 28 982 | 28 255 | 0 | 0 | 1 261 | 1 138 | 30 243 | 29 394 |
-| Service de confiance | 0 | 5 007 | 4 744 | 0 | 0 | 1 697 | 1 774 | 6 704 | 6 518 |
-| + | 0 | 3 544 | 4 178 | 0 | 0 | 1 068 | 497 | 4 612 | 4 675 |
-| SIV | 0 | 60 003 | 62 473 | 0 | 0 | 14 635 | 18 927 | 74 638 | 81 400 |
-| + | 0 | 66 513 | 68 438 | 0 | 0 | 9 168 | 14 993 | 75 682 | 83 432 |
-| Téléservices | 0 | 7 479 | 6 291 | 3 700 | 3 700 | 3 800 | 4 321 | 14 978 | 14 311 |
-| + | 0 | 7 034 | 7 663 | 3 776 | 3 776 | 1 482 | 3 663 | 12 292 | 15 102 |
-| TSVE | 0 | 19 453 | 19 453 | 0 | 0 | 0 | 0 | 19 453 | 19 453 |
-| + | 0 | 19 506 | 19 509 | 0 | 0 | 0 | 0 | 19 506 | 19 509 |
-| VISA | 0 | 2 821 | 2 821 | 0 | 0 | 0 | 0 | 2 821 | 2 821 |
-| + | 0 | 2 666 | 2 666 | 0 | 0 | 0 | 0 | 2 666 | 2 666 |
-| Total | 10 800 | 314 440 | 317 863 | 4 800 | 4 800 | 47 198 | 51 270 | 377 238 | 384 733 |
-| + | 10 418 | 317 067 | 331 353 | 4 736 | 4 736 | 34 033 | 47 081 | 366 254 | 393 588 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration générale | Budget initial | 0 | 4 214 | 5 974 | 0 | 0 | 1 598 | 1 598 | 5 812 | 7 572 |
+| + | Compte financier * | 11 | 3 584 | 6 018 | 0 | 0 | 1 168 | 814 | 4 763 | 6 843 |
+| CNI | Budget initial | 0 | 59 255 | 59 492 | 550 | 550 | 3 649 | 3 511 | 63 455 | 63 553 |
+| + | Compte financier * | 0 | 61 351 | 63 433 | 480 | 480 | 3 241 | 4 890 | 65 072 | 68 803 |
+| IDNUM | Budget initial | 0 | 1 286 | 1 286 | 0 | 0 | 13 824 | 13 824 | 15 110 | 15 110 |
+| + | Compte financier * | 0 | 2 299 | 7 178 | 0 | 0 | 12 202 | 14 828 | 14 501 | 22 005 |
+| Masse salariale | Budget initial | 10 800 | 0 | 0 | 0 | 0 | 0 | 0 | 10 800 | 10 800 |
+| + | Compte financier * | 10 407 | 0 | 0 | 0 | 0 | 0 | 0 | 10 407 | 10 407 |
+| Permis Bateau | Budget initial | 0 | 422 | 422 | 0 | 0 | 0 | 0 | 422 | 422 |
+| + | Compte financier * | 0 | 359 | 402 | 0 | 0 | 0 | 0 | 359 | 402 |
+| Permis de conduire | Budget initial | 0 | 33 453 | 33 281 | 0 | 0 | 2 178 | 1 840 | 35 631 | 35 121 |
+| + | Compte financier * | 0 | 24 826 | 25 275 | 0 | 0 | 1 202 | 1 369 | 26 027 | 26 644 |
+| PSB | Budget initial | 0 | 94 303 | 94 547 | 550 | 550 | 3 599 | 3 461 | 98 453 | 98 558 |
+| + | Compte financier * | 0 | 96 403 | 98 338 | 480 | 480 | 3 241 | 4 890 | 100 124 | 103 707 |
+| Relations usagers | Budget initial | 0 | 26 744 | 27 080 | 0 | 0 | 2 218 | 2 014 | 28 962 | 29 094 |
+| + | Compte financier * | 0 | 28 982 | 28 255 | 0 | 0 | 1 261 | 1 138 | 30 243 | 29 394 |
+| Service de confiance | Budget initial | 0 | 5 007 | 4 744 | 0 | 0 | 1 697 | 1 774 | 6 704 | 6 518 |
+| + | Compte financier * | 0 | 3 544 | 4 178 | 0 | 0 | 1 068 | 497 | 4 612 | 4 675 |
+| SIV | Budget initial | 0 | 60 003 | 62 473 | 0 | 0 | 14 635 | 18 927 | 74 638 | 81 400 |
+| + | Compte financier * | 0 | 66 513 | 68 438 | 0 | 0 | 9 168 | 14 993 | 75 682 | 83 432 |
+| Téléservices | Budget initial | 0 | 7 479 | 6 291 | 3 700 | 3 700 | 3 800 | 4 321 | 14 978 | 14 311 |
+| + | Compte financier * | 0 | 7 034 | 7 663 | 3 776 | 3 776 | 1 482 | 3 663 | 12 292 | 15 102 |
+| TSVE | Budget initial | 0 | 19 453 | 19 453 | 0 | 0 | 0 | 0 | 19 453 | 19 453 |
+| + | Compte financier * | 0 | 19 506 | 19 509 | 0 | 0 | 0 | 0 | 19 506 | 19 509 |
+| VISA | Budget initial | 0 | 2 821 | 2 821 | 0 | 0 | 0 | 0 | 2 821 | 2 821 |
+| + | Compte financier * | 0 | 2 666 | 2 666 | 0 | 0 | 0 | 0 | 2 666 | 2 666 |
+| Total | Budget initial | 10 800 | 314 440 | 317 863 | 4 800 | 4 800 | 47 198 | 51 270 | 377 238 | 384 733 |
+| + | Compte financier * | 10 418 | 317 067 | 331 353 | 4 736 | 4 736 | 34 033 | 47 081 | 366 254 | 393 588 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -7500,21 +7500,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p199-t418 pages=199 unite="(en milliers d'euros)" -->
+<!-- tableau id=p199-t418 pages=199 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Conseil et assistance | 0 | 22 | 33 | 0 | 0 | 0 | 0 | 22 | 33 |
-| + | 0 | 43 | 47 | 0 | 0 | 0 | 0 | 43 | 47 |
-| Disciplinaire | 0 | 304 | 329 | 0 | 0 | 111 | 111 | 415 | 440 |
-| + | 0 | 264 | 273 | 0 | 0 | 5 | 5 | 269 | 278 |
-| Police administrative | 0 | 739 | 963 | 0 | 0 | 1 195 | 1 320 | 1 934 | 2 283 |
-| + | 0 | 594 | 719 | 0 | 0 | 1 546 | 579 | 2 140 | 1 298 |
-| Soutien | 14 200 | 7 836 | 3 275 | 0 | 0 | 30 | 30 | 22 066 | 17 505 |
-| + | 14 083 | 2 712 | 3 083 | 0 | 0 | 105 | 121 | 16 901 | 17 288 |
-| Total | 14 200 | 8 900 | 4 600 | 0 | 0 | 1 336 | 1 461 | 24 436 | 20 261 |
-| + | 14 083 | 3 612 | 4 122 | 0 | 0 | 1 657 | 705 | 19 352 | 18 911 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Conseil et assistance | Budget initial | 0 | 22 | 33 | 0 | 0 | 0 | 0 | 22 | 33 |
+| + | Compte financier * | 0 | 43 | 47 | 0 | 0 | 0 | 0 | 43 | 47 |
+| Disciplinaire | Budget initial | 0 | 304 | 329 | 0 | 0 | 111 | 111 | 415 | 440 |
+| + | Compte financier * | 0 | 264 | 273 | 0 | 0 | 5 | 5 | 269 | 278 |
+| Police administrative | Budget initial | 0 | 739 | 963 | 0 | 0 | 1 195 | 1 320 | 1 934 | 2 283 |
+| + | Compte financier * | 0 | 594 | 719 | 0 | 0 | 1 546 | 579 | 2 140 | 1 298 |
+| Soutien | Budget initial | 14 200 | 7 836 | 3 275 | 0 | 0 | 30 | 30 | 22 066 | 17 505 |
+| + | Compte financier * | 14 083 | 2 712 | 3 083 | 0 | 0 | 105 | 121 | 16 901 | 17 288 |
+| Total | Budget initial | 14 200 | 8 900 | 4 600 | 0 | 0 | 1 336 | 1 461 | 24 436 | 20 261 |
+| + | Compte financier * | 14 083 | 3 612 | 4 122 | 0 | 0 | 1 657 | 705 | 19 352 | 18 911 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -7773,21 +7773,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p205-t151 pages=205 unite="(en milliers d'euros)" -->
+<!-- tableau id=p205-t151 pages=205 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AMO | 0 | 5 181 | 5 181 | 0 | 0 | 0 | 0 | 5 181 | 5 181 |
-| + | 0 | 9 315 | 8 495 | 0 | 0 | 0 | 0 | 9 315 | 8 495 |
-| Conception | 3 380 | 37 986 | 22 124 | 0 | 0 | 53 819 | 96 922 | 95 185 | 122 426 |
-| + | 1 968 | 13 994 | 1 855 | 0 | 0 | 27 911 | 46 559 | 43 874 | 50 383 |
-| Déploiement territorial | 3 054 | 1 327 | 1 327 | 0 | 0 | 0 | 0 | 4 381 | 4 381 |
-| + | 931 | 296 | 273 | 0 | 0 | 0 | 0 | 1 227 | 1 205 |
-| Fonctions support | 1 227 | 1 431 | 1 431 | 0 | 0 | 262 | 262 | 2 920 | 2 920 |
-| + | 992 | 1 506 | 2 639 | 0 | 0 | 1 441 | 1 496 | 3 939 | 5 126 |
-| Total | 7 661 | 45 925 | 30 063 | 0 | 0 | 54 081 | 97 184 | 107 667 | 134 908 |
-| + | 3 891 | 25 111 | 13 262 | 0 | 0 | 29 353 | 48 055 | 58 354 | 65 208 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AMO | Budget initial | 0 | 5 181 | 5 181 | 0 | 0 | 0 | 0 | 5 181 | 5 181 |
+| + | Compte financier * | 0 | 9 315 | 8 495 | 0 | 0 | 0 | 0 | 9 315 | 8 495 |
+| Conception | Budget initial | 3 380 | 37 986 | 22 124 | 0 | 0 | 53 819 | 96 922 | 95 185 | 122 426 |
+| + | Compte financier * | 1 968 | 13 994 | 1 855 | 0 | 0 | 27 911 | 46 559 | 43 874 | 50 383 |
+| Déploiement territorial | Budget initial | 3 054 | 1 327 | 1 327 | 0 | 0 | 0 | 0 | 4 381 | 4 381 |
+| + | Compte financier * | 931 | 296 | 273 | 0 | 0 | 0 | 0 | 1 227 | 1 205 |
+| Fonctions support | Budget initial | 1 227 | 1 431 | 1 431 | 0 | 0 | 262 | 262 | 2 920 | 2 920 |
+| + | Compte financier * | 992 | 1 506 | 2 639 | 0 | 0 | 1 441 | 1 496 | 3 939 | 5 126 |
+| Total | Budget initial | 7 661 | 45 925 | 30 063 | 0 | 0 | 54 081 | 97 184 | 107 667 | 134 908 |
+| + | Compte financier * | 3 891 | 25 111 | 13 262 | 0 | 0 | 29 353 | 48 055 | 58 354 | 65 208 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

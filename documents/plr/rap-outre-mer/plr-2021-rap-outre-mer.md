@@ -149,21 +149,21 @@ Concernant la performance, la mission « Outre-mer » a obtenu pour 2021 des r
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p008-t621 pages=8 unite="(en millions d'euros)" -->
+<!-- tableau id=p008-t621 pages=8 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Verdissement | 65 | 65 |
-| + | 29 | 15 |
-| 123 Conditions de vie outre-mer | 65 | 65 |
-| + | 29 | 15 |
-| Cohésion sociale et territoriale | 5 | 5 |
-| + | 2 | 0 |
-| 123 Conditions de vie outre-mer | 5 | 5 |
-| + | 2 | 0 |
-| Total | 70 | 70 |
-| + | 30 | 15 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Verdissement | AE | 65 | 65 |
+| + | CP | 29 | 15 |
+| 123 Conditions de vie outre-mer | AE | 65 | 65 |
+| + | CP | 29 | 15 |
+| Cohésion sociale et territoriale | AE | 5 | 5 |
+| + | CP | 2 | 0 |
+| 123 Conditions de vie outre-mer | AE | 5 | 5 |
+| + | CP | 2 | 0 |
+| Total | AE | 70 | 70 |
+| + | CP | 30 | 15 |
 <!-- /tableau -->
 
 ##### L'intégralité des AE ouvertes par le plan de relance a été engagée au cours de la gestion 2021.

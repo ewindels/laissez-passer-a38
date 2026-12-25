@@ -1644,17 +1644,17 @@ Ce PPP, signé le 21 décembre 2006 par l’État et le groupement Sport Partena
 
 Le tableau ci-dessus présente un bilan de l’opération en termes de durée de contrat, d’investissement et de loyers moyens, le coût complet pour l’État étant estimé à 410 M€ (en euros courants) sur l’ensemble de la période. Le montant des loyers moyens indiqué correspond au coût annuel moyen, tous loyers confondus (L1 – investissement et financement, L2, L3 et L4 – fonctionnement).
 
-<!-- tableau id=p047-t230 pages=47 -->
+<!-- tableau id=p047-t230 pages=47 lignes=AE|CP -->
 Enfin, dans le tableau ci-dessous, qui présente la dépense complète par nature, il est à noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit.
 
-| AE CP | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 63 390 000 | 85 740 448 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 19 760 000 | 42 970 324 | 1 929 192 | 1 929 192 | 2 017 493 | 2 017 493 | 2 110 000 | 2 210 000 | 35 350 000 |
-| Fonctionnement | 107 040 000 | 105 884 530 | 9 897 158 | 9 897 158 | 11 944 295 | 12 130 746 | 9 010 000 | 9 190 000 | 125 720 000 |
-| + | 107 040 000 | 105 830 162 | 9 897 158 | 9 897 158 | 11 944 295 | 9 313 931 | 9 010 000 | 9 190 000 | 125 720 000 |
-| Financement | 49 250 000 | 29 247 716 | 2 368 404 | 2 368 404 | 2 280 106 | 2 280 105 | 2 190 000 | 2 090 000 | 16 220 000 |
-| + | 49 250 000 | 29 247 716 | 2 368 404 | 2 368 404 | 2 280 106 | 2 280 105 | 2 190 000 | 2 090 000 | 16 220 000 |
+|  |  | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 63 390 000 | 85 740 448 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 19 760 000 | 42 970 324 | 1 929 192 | 1 929 192 | 2 017 493 | 2 017 493 | 2 110 000 | 2 210 000 | 35 350 000 |
+| Fonctionnement | AE | 107 040 000 | 105 884 530 | 9 897 158 | 9 897 158 | 11 944 295 | 12 130 746 | 9 010 000 | 9 190 000 | 125 720 000 |
+| + | CP | 107 040 000 | 105 830 162 | 9 897 158 | 9 897 158 | 11 944 295 | 9 313 931 | 9 010 000 | 9 190 000 | 125 720 000 |
+| Financement | AE | 49 250 000 | 29 247 716 | 2 368 404 | 2 368 404 | 2 280 106 | 2 280 105 | 2 190 000 | 2 090 000 | 16 220 000 |
+| + | CP | 49 250 000 | 29 247 716 | 2 368 404 | 2 368 404 | 2 280 106 | 2 280 105 | 2 190 000 | 2 090 000 | 16 220 000 |
 <!-- /tableau -->
 
 <!-- p. 48 -->

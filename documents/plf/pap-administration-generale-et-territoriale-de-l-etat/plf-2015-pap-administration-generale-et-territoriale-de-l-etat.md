@@ -3407,18 +3407,17 @@ Concernant le programme 216, les crédits relevant du titre 3 sont consacrés à
 
 ### AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-<!-- tableau id=p098-t559 pages=98 unite="(en millions d’euros)" -->
+<!-- tableau id=p098-t559 pages=98 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-| Autorisations d’engagement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Crédits de paiement |  |  |  |  |  |  |  |  |
-| › Investissement | 189,5 | 0,6 | 0 | 0 | 0 | 20,6 |  | 210,7 |
-| + | 26,2 | 4,9 | 5,7 | 6,4 | 7,3 | 160,2 |  | 210,7 |
-| ›› Fonctionnement | 19,3 | 3,3 | 3,4 | 3,6 | 3,7 | 44,8 |  | 78,1 |
-| + | 19,3 | 3,3 | 3,4 | 3,6 | 3,7 | 44,8 |  | 78,1 |
-| ›› Financement | 97,8 | 13,1 | 12,8 | 12,3 | 11,9 | 74,7 |  | 222,6 |
-| + | 97,8 | 13,1 | 12,8 | 12,3 | 11,9 | 74,7 |  | 222,6 |
+|  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 189,5 | 0,6 | 0 | 0 | 0 | 20,6 |  | 210,7 |
+| + | Crédits de paiement | 26,2 | 4,9 | 5,7 | 6,4 | 7,3 | 160,2 |  | 210,7 |
+| › Fonctionnement | Autorisations d’engagement | 19,3 | 3,3 | 3,4 | 3,6 | 3,7 | 44,8 |  | 78,1 |
+| + | Crédits de paiement | 19,3 | 3,3 | 3,4 | 3,6 | 3,7 | 44,8 |  | 78,1 |
+| › Financement | Autorisations d’engagement | 97,8 | 13,1 | 12,8 | 12,3 | 11,9 | 74,7 |  | 222,6 |
+| + | Crédits de paiement | 97,8 | 13,1 | 12,8 | 12,3 | 11,9 | 74,7 |  | 222,6 |
 <!-- /tableau -->
 
 En application du schéma pluriannuel de stratégie immobilière du ministère, la direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006.
@@ -3430,18 +3429,17 @@ En 2014, les montants ont été ajustés pour tenir compte de l’évolution du 
 
 ### AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-<!-- tableau id=p099-t135 pages=99 unite="(en millions d’euros)" -->
+<!-- tableau id=p099-t135 pages=99 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-| Autorisations d’engagement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Crédits de paiement |  |  |  |  |  |  |  |  |
-| › Investissement | 160,5 | 0 | 0 | 0 | 0 | 0 |  | 160,5 |
-| + | 5,3 | 2,5 | 2,7 | 2,8 | 3 | 144,2 |  | 160,5 |
-| ›› Fonctionnement | 9 | 3,8 | 3,9 | 3,9 | 4 | 121 |  | 145,5 |
-| + | 9 | 3,8 | 3,9 | 3,9 | 4 | 121 |  | 145,5 |
-| ›› Financement | 14,9 | 6,7 | 6,6 | 6,5 | 6,4 | 97,9 |  | 138,9 |
-| + | 14,9 | 6,7 | 6,6 | 6,5 | 6,4 | 97,9 |  | 138,9 |
+|  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 160,5 | 0 | 0 | 0 | 0 | 0 |  | 160,5 |
+| + | Crédits de paiement | 5,3 | 2,5 | 2,7 | 2,8 | 3 | 144,2 |  | 160,5 |
+| › Fonctionnement | Autorisations d’engagement | 9 | 3,8 | 3,9 | 3,9 | 4 | 121 |  | 145,5 |
+| + | Crédits de paiement | 9 | 3,8 | 3,9 | 3,9 | 4 | 121 |  | 145,5 |
+| › Financement | Autorisations d’engagement | 14,9 | 6,7 | 6,6 | 6,5 | 6,4 | 97,9 |  | 138,9 |
+| + | Crédits de paiement | 14,9 | 6,7 | 6,6 | 6,5 | 6,4 | 97,9 |  | 138,9 |
 <!-- /tableau -->
 
 Le ministère de la défense a signé, en 2008, une autorisation d’occupation temporaire – location avec option d’achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA, portée par le programme 152 « Gendarmerie nationale », a été transférée en 2012 sur le programme 216 dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale.

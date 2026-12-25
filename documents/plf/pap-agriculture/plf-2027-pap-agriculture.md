@@ -488,25 +488,25 @@ Les cibles annuelles 2026 et 2027 sont calculées suivant une trajectoire linéa
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p020-t239 pages=20 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 149 – Compétitivité et durabilité de l'agriculture et de l'agroalimentaire | 1 962 488 837 | 2 163 980 928 |  | 2 163 980 928 | 2 057 056 982 |
-| + | 2 056 447 002 | 2 188 026 962 |  | 2 188 026 962 | 2 111 239 345 |
-| › Autres dépenses (Hors titre 2) | 1 962 488 837 | 2 163 980 928 |  | 2 163 980 928 | 2 057 056 982 |
-| + | 2 056 447 002 | 2 188 026 962 |  | 2 188 026 962 | 2 111 239 345 |
-| 206 – Sécurité et qualité sanitaires de l'alimentation | 839 725 962 | 833 796 454 |  | 833 796 454 | 822 700 202 |
-| + | 838 604 272 | 832 757 173 |  | 832 757 173 | 819 608 657 |
-| › Dépenses de personnel (Titre 2) | 369 807 303 | 369 807 303 |  | 369 807 303 | 376 024 122 |
-| + | 369 807 303 | 369 807 303 |  | 369 807 303 | 376 024 122 |
-| › Autres dépenses (Hors titre 2) | 469 918 659 | 463 989 151 |  | 463 989 151 | 446 676 080 |
-| + | 468 796 969 | 462 949 870 |  | 462 949 870 | 443 584 535 |
-| 215 – Conduite et pilotage des politiques de l'agriculture | 647 230 656 | 641 701 673 |  | 641 701 673 | 637 989 867 |
-| + | 661 770 785 | 656 072 054 |  | 656 072 054 | 653 940 810 |
-| › Dépenses de personnel (Titre 2) | 571 180 877 | 566 607 893 |  | 566 607 893 | 563 897 853 |
-| + | 571 180 877 | 566 607 893 |  | 566 607 893 | 563 897 853 |
-| › Autres dépenses (Hors titre 2) | 76 049 779 | 75 093 780 |  | 75 093 780 | 74 092 014 |
-| + | 90 589 908 | 89 464 161 |  | 89 464 161 | 90 042 957 |
+<!-- tableau id=p020-t239 pages=20 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 149 – Compétitivité et durabilité de l'agriculture et de l'agroalimentaire | AE | 1 962 488 837 | 2 163 980 928 |  | 2 163 980 928 | 2 057 056 982 |
+| + | CP | 2 056 447 002 | 2 188 026 962 |  | 2 188 026 962 | 2 111 239 345 |
+| › Autres dépenses (Hors titre 2) | AE | 1 962 488 837 | 2 163 980 928 |  | 2 163 980 928 | 2 057 056 982 |
+| + | CP | 2 056 447 002 | 2 188 026 962 |  | 2 188 026 962 | 2 111 239 345 |
+| 206 – Sécurité et qualité sanitaires de l'alimentation | AE | 839 725 962 | 833 796 454 |  | 833 796 454 | 822 700 202 |
+| + | CP | 838 604 272 | 832 757 173 |  | 832 757 173 | 819 608 657 |
+| › Dépenses de personnel (Titre 2) | AE | 369 807 303 | 369 807 303 |  | 369 807 303 | 376 024 122 |
+| + | CP | 369 807 303 | 369 807 303 |  | 369 807 303 | 376 024 122 |
+| › Autres dépenses (Hors titre 2) | AE | 469 918 659 | 463 989 151 |  | 463 989 151 | 446 676 080 |
+| + | CP | 468 796 969 | 462 949 870 |  | 462 949 870 | 443 584 535 |
+| 215 – Conduite et pilotage des politiques de l'agriculture | AE | 647 230 656 | 641 701 673 |  | 641 701 673 | 637 989 867 |
+| + | CP | 661 770 785 | 656 072 054 |  | 656 072 054 | 653 940 810 |
+| › Dépenses de personnel (Titre 2) | AE | 571 180 877 | 566 607 893 |  | 566 607 893 | 563 897 853 |
+| + | CP | 571 180 877 | 566 607 893 |  | 566 607 893 | 563 897 853 |
+| › Autres dépenses (Hors titre 2) | AE | 76 049 779 | 75 093 780 |  | 75 093 780 | 74 092 014 |
+| + | CP | 90 589 908 | 89 464 161 |  | 89 464 161 | 90 042 957 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

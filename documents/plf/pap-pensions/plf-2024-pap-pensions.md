@@ -719,27 +719,27 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p026-t250 pages=26 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 60 999 767 833 | 60 999 767 833 |  | 60 999 767 833 | 64 234 342 692 |
-| + | 60 999 767 833 | 60 999 767 833 |  | 60 999 767 833 | 64 234 342 692 |
-| › Dépenses de personnel (Titre 2) | 60 996 717 833 | 60 996 717 833 |  | 60 996 717 833 | 64 231 092 692 |
-| + | 60 996 717 833 | 60 996 717 833 |  | 60 996 717 833 | 64 231 092 692 |
-| › Autres dépenses (Hors titre 2) | 3 050 000 | 3 050 000 |  | 3 050 000 | 3 250 000 |
-| + | 3 050 000 | 3 050 000 |  | 3 050 000 | 3 250 000 |
-| 742 – Ouvriers des établissements industriels de l'État | 2 028 565 234 | 2 028 565 234 |  | 2 028 565 234 | 2 052 182 942 |
-| + | 2 028 565 234 | 2 028 565 234 |  | 2 028 565 234 | 2 052 182 942 |
-| › Dépenses de personnel (Titre 2) | 2 021 113 973 | 2 021 113 973 |  | 2 021 113 973 | 2 045 324 902 |
-| + | 2 021 113 973 | 2 021 113 973 |  | 2 021 113 973 | 2 045 324 902 |
-| › Autres dépenses (Hors titre 2) | 7 451 261 | 7 451 261 |  | 7 451 261 | 6 858 040 |
-| + | 7 451 261 | 7 451 261 |  | 7 451 261 | 6 858 040 |
-| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 331 282 564 | 1 331 282 564 |  | 1 331 282 564 | 1 297 212 623 |
-| + | 1 331 282 564 | 1 331 282 564 |  | 1 331 282 564 | 1 297 212 623 |
-| › Dépenses de personnel (Titre 2) | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
-| + | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
-| › Autres dépenses (Hors titre 2) | 1 315 282 564 | 1 315 282 564 |  | 1 315 282 564 | 1 281 212 623 |
-| + | 1 315 282 564 | 1 315 282 564 |  | 1 315 282 564 | 1 281 212 623 |
+<!-- tableau id=p026-t250 pages=26 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | AE | 60 999 767 833 | 60 999 767 833 |  | 60 999 767 833 | 64 234 342 692 |
+| + | CP | 60 999 767 833 | 60 999 767 833 |  | 60 999 767 833 | 64 234 342 692 |
+| › Dépenses de personnel (Titre 2) | AE | 60 996 717 833 | 60 996 717 833 |  | 60 996 717 833 | 64 231 092 692 |
+| + | CP | 60 996 717 833 | 60 996 717 833 |  | 60 996 717 833 | 64 231 092 692 |
+| › Autres dépenses (Hors titre 2) | AE | 3 050 000 | 3 050 000 |  | 3 050 000 | 3 250 000 |
+| + | CP | 3 050 000 | 3 050 000 |  | 3 050 000 | 3 250 000 |
+| 742 – Ouvriers des établissements industriels de l'État | AE | 2 028 565 234 | 2 028 565 234 |  | 2 028 565 234 | 2 052 182 942 |
+| + | CP | 2 028 565 234 | 2 028 565 234 |  | 2 028 565 234 | 2 052 182 942 |
+| › Dépenses de personnel (Titre 2) | AE | 2 021 113 973 | 2 021 113 973 |  | 2 021 113 973 | 2 045 324 902 |
+| + | CP | 2 021 113 973 | 2 021 113 973 |  | 2 021 113 973 | 2 045 324 902 |
+| › Autres dépenses (Hors titre 2) | AE | 7 451 261 | 7 451 261 |  | 7 451 261 | 6 858 040 |
+| + | CP | 7 451 261 | 7 451 261 |  | 7 451 261 | 6 858 040 |
+| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | AE | 1 331 282 564 | 1 331 282 564 |  | 1 331 282 564 | 1 297 212 623 |
+| + | CP | 1 331 282 564 | 1 331 282 564 |  | 1 331 282 564 | 1 297 212 623 |
+| › Dépenses de personnel (Titre 2) | AE | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
+| + | CP | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 1 315 282 564 | 1 315 282 564 |  | 1 315 282 564 | 1 281 212 623 |
+| + | CP | 1 315 282 564 | 1 315 282 564 |  | 1 315 282 564 | 1 281 212 623 |
 <!-- /tableau -->
 
 <!-- p. 27 -->

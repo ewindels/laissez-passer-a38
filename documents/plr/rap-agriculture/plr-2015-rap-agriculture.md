@@ -2163,25 +2163,25 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p066-t641 pages=66-67 -->
+<!-- tableau id=p066-t641 pages=66-67 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ASP - Agence de services et de paiement |  | 1 814 1 825 | 265 333 | 18 14 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 1 835 | 329 | 20 |  | 1 772 | 243 | 16 |
-| FranceAgriMer |  | 1 135 1 205 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 1 172 | 1 |  |  | 1 176 |  |  |
-| GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique |  | 14 14 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 15 |  |  |  | 14 |  |  |
-| IFCE - Institut français du cheval et de l'équitation |  | 862 886 | 33 35 | 30 32 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 886 | 40 | 37 | 0 | 857 | 29 | 26 |
-| INAO - Institut national de l'origine et de la qualité |  | 239 238 |  |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 243 |  |  |  | 235 |  |  |
-| ODEADOM - Office de développement de l'économie agricole d'Outre-mer |  | 39 40 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 41 |  |  |  | 40 |  |  |
-| Total ETP Total ETPT |  | 4 103 4 208 | 298 368 | 48 46 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 4 192 | 370 | 57 | 0 | 4 094 | 272 | 42 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ASP - Agence de services et de paiement | ETP |  | 1 814 1 825 | 265 333 | 18 14 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 1 835 | 329 | 20 |  | 1 772 | 243 | 16 |
+| FranceAgriMer | ETP |  | 1 135 1 205 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 1 172 | 1 |  |  | 1 176 |  |  |
+| GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique | ETP |  | 14 14 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 15 |  |  |  | 14 |  |  |
+| IFCE - Institut français du cheval et de l'équitation | ETP |  | 862 886 | 33 35 | 30 32 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 886 | 40 | 37 | 0 | 857 | 29 | 26 |
+| INAO - Institut national de l'origine et de la qualité | ETP |  | 239 238 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 243 |  |  |  | 235 |  |  |
+| ODEADOM - Office de développement de l'économie agricole d'Outre-mer | ETP |  | 39 40 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 41 |  |  |  | 40 |  |  |
+| Total ETP Total ETPT | ETP |  | 4 103 4 208 | 298 368 | 48 46 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 4 192 | 370 | 57 | 0 | 4 094 | 272 | 42 |
 <!-- /tableau -->
 
 <!-- p. 67 -->
@@ -4122,17 +4122,17 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p114-t617 pages=114 -->
+<!-- tableau id=p114-t617 pages=114 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CNPF - Centre national de la propriété forestière |  | 371 373 | 110 109 | 0 0 |  |  |  |  |  |  |  |  |
-| + | 0 |  |  |  | 0 | 368 | 111 | 2 | 0 | 366 | 109 | 0 |
-| ONF - Office national des forêts |  | 8 737 8 961 | 200 164 | 200 164 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 9 157 | 218 | 218 |  | 8 825 | 241 | 241 |
-| Total ETP Total ETPT |  | 9 108 9 334 | 310 273 | 200 164 |  |  |  |  |  |  |  |  |
-| + | 0 |  |  |  | 0 | 9 525 | 329 | 220 | 0 | 9 191 | 350 | 241 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CNPF - Centre national de la propriété forestière | ETP |  | 371 373 | 110 109 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 0 |  |  |  | 0 | 368 | 111 | 2 | 0 | 366 | 109 | 0 |
+| ONF - Office national des forêts | ETP |  | 8 737 8 961 | 200 164 | 200 164 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 9 157 | 218 | 218 |  | 8 825 | 241 | 241 |
+| Total ETP Total ETPT | ETP |  | 9 108 9 334 | 310 273 | 200 164 |  |  |  |  |  |  |  |  |
+| + | ETPT | 0 |  |  |  | 0 | 9 525 | 329 | 220 | 0 | 9 191 | 350 | 241 |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.

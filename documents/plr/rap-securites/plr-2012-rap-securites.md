@@ -1709,15 +1709,15 @@ Les valeurs étant exprimées en M€, les données inférieures à 0,6 M€ res
 
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant de 16,5 M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011. La convention cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
-<!-- tableau id=p049-t625 pages=49 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 5 | 5 |  | 0 | 3 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 1 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 7 |  | 1 | 1 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
+<!-- tableau id=p049-t625 pages=49 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 5 | 5 |  | 0 | 3 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 1 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 7 |  | 1 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
 <!-- /tableau -->
 
 <!-- p. 50 -->
@@ -1727,30 +1727,30 @@ L’opération de Sélestat concerne la construction d’un hôtel de police pou
 
 L’opération de Saint Louis correspond à la construction d’un hôtel de police pour 65 agents. Cette construction de 1 700 m² de surface hors œuvre nette, pour un montant total de 11,6 M€, a été livrée le 1er mars 2011. La convention cadre a été signée en 2007 et la LOA est conclue jusqu’en 2041.
 
-<!-- tableau id=p050-t194 pages=50 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 5 | 5 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 2 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 1 | 4 |  | 1 | 1 |
-| + |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
+<!-- tableau id=p050-t194 pages=50 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 5 | 5 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 2 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 1 | 4 |  | 1 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
 <!-- /tableau -->
 
 ### AOT-LOA / MEAUX
 
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique pour 257 agents et d’un cantonnement de CRS de 155 chambres. Cette opération d’un coût global de 63 M€ TTC, de plus de 8 810 m² de surface hors œuvre nette (SHON), a été livrée en septembre 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p050-t409 pages=50 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 34 | 34 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 3 | 3 |  | 1 | 1 |  | 1 | 1 |
-| Fonctionnement |  | 1 | 1 |  | 1 | 1 |  | 1 | 1 |
-| + |  | 1 | 1 |  | 1 | 1 |  | 1 | 1 |
-| Financement |  | 4 | 4 |  | 1 | 1 |  | 1 | 1 |
-| + |  | 4 | 4 |  | 1 | 1 |  | 1 | 1 |
+<!-- tableau id=p050-t409 pages=50 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 34 | 34 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 3 | 3 |  | 1 | 1 |  | 1 | 1 |
+| Fonctionnement | Autorisations d’engagement |  | 1 | 1 |  | 1 | 1 |  | 1 | 1 |
+| + | Crédits de paiement |  | 1 | 1 |  | 1 | 1 |  | 1 | 1 |
+| Financement | Autorisations d’engagement |  | 4 | 4 |  | 1 | 1 |  | 1 | 1 |
+| + | Crédits de paiement |  | 4 | 4 |  | 1 | 1 |  | 1 | 1 |
 <!-- /tableau -->
 
 ### AOT-LOA / VOIRON, MEYZIEU, CHATEAU-THIERRY ET MONTEREAU
@@ -1760,45 +1760,45 @@ L’opération de Montereau dont le coût global est de 19 M€ TTC recouvre la 
 <!-- p. 51 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 51 -->
 
-<!-- tableau id=p051-t120 pages=51 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 41 | 41 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 3 | 3 |  | 1 | 1 |  | 2 | 2 |
-| Fonctionnement |  | 1 | 1 |  | 0 | 1 |  | 0 | 1 |
-| + |  | 1 | 1 |  | 0 | 1 |  | 0 | 1 |
-| Financement |  | 2 | 2 |  | 1 | 1 |  | 1 | 1 |
-| + |  | 2 | 2 |  | 1 | 1 |  | 1 | 2 |
+<!-- tableau id=p051-t120 pages=51 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 41 | 41 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 3 | 3 |  | 1 | 1 |  | 2 | 2 |
+| Fonctionnement | Autorisations d’engagement |  | 1 | 1 |  | 0 | 1 |  | 0 | 1 |
+| + | Crédits de paiement |  | 1 | 1 |  | 0 | 1 |  | 0 | 1 |
+| Financement | Autorisations d’engagement |  | 2 | 2 |  | 1 | 1 |  | 1 | 1 |
+| + | Crédits de paiement |  | 2 | 2 |  | 1 | 1 |  | 1 | 2 |
 <!-- /tableau -->
 
 ### AOT-LOA / SAINT-CYR AU MONT-D’OR
 
 L’opération de Saint-Cyr-au-Mont-d’Or, d’une surface totale de 1 962 m² SHON comprend 50 chambres pour la partie résidence, 2 salles de 30 places (modulables) et un amphithéâtre de 50 places pour la partie formation. Le coût global est de 14,5 M€ TTC La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p051-t361 pages=51 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 9 | 9 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 1 | 1 |  | 0 | 0 |  | 0 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 1 | 1 |  | 1 | 0 |  | 0 | 0 |
-| + |  | 1 | 1 |  | 1 | 0 |  | 0 | 0 |
+<!-- tableau id=p051-t361 pages=51 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 9 | 9 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 1 | 1 |  | 0 | 0 |  | 0 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 1 | 1 |  | 1 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 1 | 1 |  | 1 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 ### AOT-LOA / MULHOUSE
 
 L’opération de Mulhouse, dont le coût global est de 76,5 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8 383 m2 de SHON a eu lieu le 26 septembre 2011. La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
-<!-- tableau id=p051-t589 pages=51 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 24 | 24 |  | 0 | 9 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 12 | 9 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 1 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 40 | 40 |  | 1 | 1 |
-| + |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
+<!-- tableau id=p051-t589 pages=51 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 24 | 24 |  | 0 | 9 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 12 | 9 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 1 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 40 | 40 |  | 1 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
 <!-- /tableau -->
 
 <!-- p. 52 -->
@@ -4421,17 +4421,15 @@ L’AOT concerne un ensemble immobilier à usage de logements (194 logements et 
 
 - Mise à disposition du bien immobilier : 19 janvier 2010.
 
-<!-- tableau id=p125-t331 pages=125 unite="(en millions d’euros)" -->
-|  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  |  |  |  |  |  |  |  |
-| Crédits de paiement |  |  |  |  |  |  |  |  |  |
-| › Investissement |  | 35 | 35 |  | 0 | 0 |  | 0 | 1 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 1 |
-| ›› Fonctionnement |  | 1 | 1 |  | 1 | 1 |  | 2 | 0 |
-| + |  | 1 | 1 |  | 1 | 1 |  | 2 | 0 |
-| ›› Financement |  | 0 | 0 |  | 0 | 2 |  | 1 | 2 |
-| + |  | 0 | 0 |  | 0 | 2 |  | 1 | 2 |
+<!-- tableau id=p125-t331 pages=125 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 35 | 35 |  | 0 | 0 |  | 0 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 1 |
+| › Fonctionnement | Autorisations d’engagement |  | 1 | 1 |  | 1 | 1 |  | 2 | 0 |
+| + | Crédits de paiement |  | 1 | 1 |  | 1 | 1 |  | 2 | 0 |
+| › Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 2 |  | 1 | 2 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 2 |  | 1 | 2 |
 <!-- /tableau -->
 
 Le loyer d'une AOT se décompose comme suit :
@@ -4457,15 +4455,15 @@ L’AOT concerne le groupement de gendarmerie départementale et ses unités sub
 <!-- p. 126 -->
 <!-- entete-page: 126 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-<!-- tableau id=p126-t120 pages=126 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 37 | 37 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 1 | 1 |  | 1 | 2 |  | 1 | 1 |
-| + |  | 1 | 1 |  | 1 | 2 |  | 1 | 1 |
+<!-- tableau id=p126-t120 pages=126 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 37 | 37 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 1 | 1 |  | 1 | 2 |  | 1 | 1 |
+| + | Crédits de paiement |  | 1 | 1 |  | 1 | 2 |  | 1 | 1 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE CAEN – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -4480,15 +4478,15 @@ L’AOT concerne un ensemble immobilier à usage de locaux de service et techniq
 
 - Mise à disposition du bien immobilier : 6 mai 2011.
 
-<!-- tableau id=p126-t400 pages=126 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 68 | 68 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 1 | 0 |  | 0 | 1 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 1 |  | 1 | 1 |
-| + |  | 0 | 0 |  | 0 | 1 |  | 1 | 1 |
-| Financement |  | 0 | 0 |  | 1 | 1 |  | 2 | 2 |
-| + |  | 0 | 0 |  | 1 | 1 |  | 2 | 2 |
+<!-- tableau id=p126-t400 pages=126 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 68 | 68 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 1 | 0 |  | 0 | 1 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 1 |  | 1 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 1 |  | 1 | 1 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 1 | 1 |  | 2 | 2 |
+| + | Crédits de paiement |  | 0 | 0 |  | 1 | 1 |  | 2 | 2 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE SATHONAY-CAMP - CONSTRUCTION DU PÔLE REGIONAL LYONNAIS DE LA
@@ -4508,15 +4506,15 @@ L’AOT concerne un ensemble immobilier au profit du nouveau pôle régional de 
 <!-- p. 127 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 127 -->
 
-<!-- tableau id=p127-t120 pages=127 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 158 | 158 |  | 20 | 20 |  | 0 | 1 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 2 | 1 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 4 | 2 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 4 | 2 |
+<!-- tableau id=p127-t120 pages=127 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 158 | 158 |  | 20 | 20 |  | 0 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 2 | 1 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 4 | 2 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 4 | 2 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE MULHOUSE - CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -4531,15 +4529,15 @@ L’AOT concerne une caserne comprenant notamment le groupe de commandement de l
 
 - Mise à disposition du bien immobilier : mai 2012
 
-<!-- tableau id=p127-t442 pages=127 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 21 | 21 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 1 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 1 |
+<!-- tableau id=p127-t442 pages=127 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 21 | 21 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 1 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE LA VALETTE DU VAR – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -4557,15 +4555,15 @@ L’AOT concerne une caserne de la gendarmerie nationale comprenant notamment le
 <!-- p. 128 -->
 <!-- entete-page: 128 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-<!-- tableau id=p128-t120 pages=128 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 0 | 0 |  | 0 | 0 |  | 40 | 48 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 1 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+<!-- tableau id=p128-t120 pages=128 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 40 | 48 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 1 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 ### GRANDS PROJETS

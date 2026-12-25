@@ -1019,15 +1019,15 @@ Opération Acteur public Pouvoir adjudicateur Type de contrat Partenaire Date de
 
 Ce PPP, signé le 21 décembre 2006 par l’État et le groupement Sport Partenariat (à hauteur de 12 % pour Vinci Construction France et 88 % pour Barclays Infrastructure Funds au 1er octobre 2011), est entré en vigueur le 9 janvier 2007 pour une durée de trente ans. Ce contrat porte sur le financement, la conception, la réhabilitation et l’exploitation technique de la partie Nord de l’Institut national du sport, de l’expertise et de la performance (INSEP) ainsi que sur la maintenance/service, la gestion partielle des bâtiments et la gestion des espaces extérieurs de l’ensemble du site de l’INSEP. Le loyer correspondant est financé sur le programme « Sport ». Le deuxie tableau ci-dessus présente un bilan de l’opération en termes de durée de contrat, d’investissement et de loyers moyens, le coût complet pour l’État étant de 384 M€ (en euros courants) sur l’ensemble de la période. Le montant des loyers moyens indiqué correspond au coût annuel moyen, tous loyers confondus (L1 – investissement et financement, L2, L3 et L4 – fonctionnement). Dans le tableau ci-dessous, qui présente la dépense complète par nature, la colonne «années antérieures» comprend les dépenses réalisées des années 2006 à 2014. A noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit (cf. texte ci-après).
 
-<!-- tableau id=p042-t697 pages=42 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 83,4 | 0,3 | 0 | 0 | 0 | 15 | 98,7 |
-| + | 33,3 | 1,8 | 1,5 | 1,6 | 1,7 | 48 | 87,9 |
-| Fonctionnement | 52,6 | 8,6 | 8,8 | 8,9 | 8,9 | 153,4 | 241,2 |
-| + | 52 | 8,8 | 8,9 | 9 | 9,1 | 153,4 | 241,2 |
-| Financement | 13,4 | 2,8 | 2,8 | 2,7 | 2,6 | 30,1 | 54,4 |
-| + | 13,4 | 2,8 | 2,8 | 2,7 | 2,6 | 30,1 | 54,4 |
+<!-- tableau id=p042-t697 pages=42 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 83,4 | 0,3 | 0 | 0 | 0 | 15 | 98,7 |
+| + | Crédits de paiement | 33,3 | 1,8 | 1,5 | 1,6 | 1,7 | 48 | 87,9 |
+| Fonctionnement | Autorisations d’engagement | 52,6 | 8,6 | 8,8 | 8,9 | 8,9 | 153,4 | 241,2 |
+| + | Crédits de paiement | 52 | 8,8 | 8,9 | 9 | 9,1 | 153,4 | 241,2 |
+| Financement | Autorisations d’engagement | 13,4 | 2,8 | 2,8 | 2,7 | 2,6 | 30,1 | 54,4 |
+| + | Crédits de paiement | 13,4 | 2,8 | 2,8 | 2,7 | 2,6 | 30,1 | 54,4 |
 <!-- /tableau -->
 
 <!-- p. 43 -->

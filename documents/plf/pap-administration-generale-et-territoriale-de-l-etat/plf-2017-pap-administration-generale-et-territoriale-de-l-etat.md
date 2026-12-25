@@ -3861,17 +3861,17 @@ Deux gains qualitatifs sont attendus en matière d’éco-responsabilité :
 
 ### AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-<!-- tableau id=p106-t664 pages=106 unite="(en millions d’euros)" -->
+<!-- tableau id=p106-t664 pages=106 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 190,1 | 0 |  |  |  |  | 190,1 |
-| + | 36,8 | 6,4 |  |  |  |  | 43,3 |
-| Fonctionnement | 26,2 | 3,7 |  |  |  |  | 29,8 |
-| + | 26,2 | 3,7 |  |  |  |  | 29,8 |
-| Financement | 123,3 | 12,3 |  |  |  |  | 135,7 |
-| + | 123,3 | 12,3 |  |  |  |  | 135,7 |
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 190,1 | 0 |  |  |  |  | 190,1 |
+| + | Crédits de paiement | 36,8 | 6,4 |  |  |  |  | 43,3 |
+| Fonctionnement | Autorisations d’engagement | 26,2 | 3,7 |  |  |  |  | 29,8 |
+| + | Crédits de paiement | 26,2 | 3,7 |  |  |  |  | 29,8 |
+| Financement | Autorisations d’engagement | 123,3 | 12,3 |  |  |  |  | 135,7 |
+| + | Crédits de paiement | 123,3 | 12,3 |  |  |  |  | 135,7 |
 <!-- /tableau -->
 
 <!-- p. 107 -->
@@ -3881,33 +3881,32 @@ La direction générale de la sécurité intérieure (DGSI) est installée dans 
 
 ### AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-<!-- tableau id=p107-t216 pages=107 unite="(en millions d’euros)" -->
+<!-- tableau id=p107-t216 pages=107 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161,1 | 0 | 0 |  |  |  | 161,1 |
-| + | 10,6 | 2,8 | 3 | 3,1 | 3,2 | 138,3 | 161,1 |
-| Fonctionnement | 15,2 | 4 | 4 | 4,1 | 4,1 | 118,6 | 150 |
-| + | 15,2 | 4 | 4 | 4,1 | 4,1 | 118,6 | 150 |
-| Financement | 28,2 | 6,5 | 6,4 | 6,2 | 6,1 | 85,6 | 138,9 |
-| + | 28,2 | 6,5 | 6,4 | 6,2 | 6,1 | 85,6 | 138,9 |
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 161,1 | 0 | 0 |  |  |  | 161,1 |
+| + | Crédits de paiement | 10,6 | 2,8 | 3 | 3,1 | 3,2 | 138,3 | 161,1 |
+| Fonctionnement | Autorisations d’engagement | 15,2 | 4 | 4 | 4,1 | 4,1 | 118,6 | 150 |
+| + | Crédits de paiement | 15,2 | 4 | 4 | 4,1 | 4,1 | 118,6 | 150 |
+| Financement | Autorisations d’engagement | 28,2 | 6,5 | 6,4 | 6,2 | 6,1 | 85,6 | 138,9 |
+| + | Crédits de paiement | 28,2 | 6,5 | 6,4 | 6,2 | 6,1 | 85,6 | 138,9 |
 <!-- /tableau -->
 
 Le ministère de la défense a signé, en 2008, une autorisation d’occupation temporaire – location avec option d’achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA relève du programme 216 depuis son transfert en 2012 par le programme 152 « Gendarmerie nationale », dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale.
 
 ### CONTRAT DE PARTENARIAT / CONTRAT DE PARTENARIAT/CREDIT BAIL IMMOBILIER GARANCE
 
-<!-- tableau id=p107-t443 pages=107 unite="(en millions d’euros)" -->
+<!-- tableau id=p107-t443 pages=107 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / CONTRAT DE PARTENARIAT/CREDIT BAIL IMMOBILIER GARANCE
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 141 |  |  |  |  |  | 141 |
-| + | 1,9 | 7,8 | 8,1 | 8,4 | 8,6 | 106,1 | 141 |
-| Fonctionnement |  |  |  |  |  |  |  |
-| Financement | 16,9 |  |  |  |  | 1,8 | 18,7 |
-| + | 0,6 | 2,2 | 2,1 | 2 | 1,8 | 10,1 | 18,7 |
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement Fonctionnement | Autorisations d’engagement | 141 |  |  |  |  |  | 141 |
+| + | Crédits de paiement | 1,9 | 7,8 | 8,1 | 8,4 | 8,6 | 106,1 | 141 |
+| Financement | Autorisations d’engagement | 16,9 |  |  |  |  | 1,8 | 18,7 |
+| + | Crédits de paiement | 0,6 | 2,2 | 2,1 | 2 | 1,8 | 10,1 | 18,7 |
 <!-- /tableau -->
 
 L’acquisition de l’immeuble « Le Garance » (Paris 20ème), livré en 2015 et occupé par sept services du ministère de l’intérieur, fait l’objet d’un crédit-bail immobilier (CBI) signé en 2014.

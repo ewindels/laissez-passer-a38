@@ -332,13 +332,13 @@ S’agissant des redevances domaniales, la loi de finances pour 2020 revue par l
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p016-t249 pages=16 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 285 000 000 | 285 000 000 |  | 285 000 000 | 370 000 000 |
-| + | 275 000 000 | 275 000 000 |  | 275 000 000 | 420 000 000 |
-| › Autres dépenses (Hors titre 2) | 285 000 000 | 285 000 000 |  | 285 000 000 | 370 000 000 |
-| + | 275 000 000 | 275 000 000 |  | 275 000 000 | 420 000 000 |
+<!-- tableau id=p016-t249 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | AE | 285 000 000 | 285 000 000 |  | 285 000 000 | 370 000 000 |
+| + | CP | 275 000 000 | 275 000 000 |  | 275 000 000 | 420 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 285 000 000 | 285 000 000 |  | 285 000 000 | 370 000 000 |
+| + | CP | 275 000 000 | 275 000 000 |  | 275 000 000 | 420 000 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

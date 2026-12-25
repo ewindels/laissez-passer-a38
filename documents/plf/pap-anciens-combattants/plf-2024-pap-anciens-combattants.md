@@ -305,20 +305,20 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p012-t250 pages=12 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | 1 832 613 254 | 1 832 613 254 |  | 1 832 613 254 | 1 826 156 624 |
-| + | 1 839 320 397 | 1 839 320 397 |  | 1 839 320 397 | 1 835 316 624 |
-| › Autres dépenses (Hors titre 2) | 1 832 613 254 | 1 832 613 254 |  | 1 832 613 254 | 1 826 156 624 |
-| + | 1 839 320 397 | 1 839 320 397 |  | 1 839 320 397 | 1 835 316 624 |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | 91 551 101 | 91 551 101 |  | 91 551 101 | 88 140 835 |
-| + | 91 551 101 | 91 551 101 |  | 91 551 101 | 88 140 835 |
-| seconde guerre mondiale |  |  |  |  |  |
-| › Dépenses de personnel (Titre 2) | 1 441 930 | 1 441 930 |  | 1 441 930 | 1 467 031 |
-| + | 1 441 930 | 1 441 930 |  | 1 441 930 | 1 467 031 |
-| › Autres dépenses (Hors titre 2) | 90 109 171 | 90 109 171 |  | 90 109 171 | 86 673 804 |
-| + | 90 109 171 | 90 109 171 |  | 90 109 171 | 86 673 804 |
+<!-- tableau id=p012-t250 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | AE | 1 832 613 254 | 1 832 613 254 |  | 1 832 613 254 | 1 826 156 624 |
+| + | CP | 1 839 320 397 | 1 839 320 397 |  | 1 839 320 397 | 1 835 316 624 |
+| › Autres dépenses (Hors titre 2) | AE | 1 832 613 254 | 1 832 613 254 |  | 1 832 613 254 | 1 826 156 624 |
+| + | CP | 1 839 320 397 | 1 839 320 397 |  | 1 839 320 397 | 1 835 316 624 |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | AE | 91 551 101 | 91 551 101 |  | 91 551 101 | 88 140 835 |
+| + | CP | 91 551 101 | 91 551 101 |  | 91 551 101 | 88 140 835 |
+| seconde guerre mondiale |  |  |  |  |  |  |
+| › Dépenses de personnel (Titre 2) | AE | 1 441 930 | 1 441 930 |  | 1 441 930 | 1 467 031 |
+| + | CP | 1 441 930 | 1 441 930 |  | 1 441 930 | 1 467 031 |
+| › Autres dépenses (Hors titre 2) | AE | 90 109 171 | 90 109 171 |  | 90 109 171 | 86 673 804 |
+| + | CP | 90 109 171 | 90 109 171 |  | 90 109 171 | 86 673 804 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

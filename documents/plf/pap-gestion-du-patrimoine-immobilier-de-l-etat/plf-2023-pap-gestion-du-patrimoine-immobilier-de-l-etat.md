@@ -359,13 +359,13 @@ S’agissant des redevances domaniales, la loi de finances pour 2022 prévoyait 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
-<!-- tableau id=p016-t637 pages=16 -->
-| Programme ou type de dépense AE CP | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 370 000 000 | 365 606 827 |  | 365 606 827 | 480 000 000 |
-| + | 420 000 000 | 415 606 827 |  | 415 606 827 | 340 000 000 |
-| › Autres dépenses (Hors titre 2) | 370 000 000 | 365 606 827 |  | 365 606 827 | 480 000 000 |
-| + | 420 000 000 | 415 606 827 |  | 415 606 827 | 340 000 000 |
+<!-- tableau id=p016-t637 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | AE | 370 000 000 | 365 606 827 |  | 365 606 827 | 480 000 000 |
+| + | CP | 420 000 000 | 415 606 827 |  | 415 606 827 | 340 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 370 000 000 | 365 606 827 |  | 365 606 827 | 480 000 000 |
+| + | CP | 420 000 000 | 415 606 827 |  | 415 606 827 | 340 000 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

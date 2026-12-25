@@ -4349,21 +4349,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p111-t151 pages=111 unite="(en milliers d'euros)" -->
+<!-- tableau id=p111-t151 pages=111 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fédérer la communauté | 0 | 0 | 0 | 35 | 35 | 0 | 0 | 35 | 35 |
-| + | 0 | 0 | 0 | 35 | 35 | 0 | 0 | 35 | 35 |
-| Former | 0 | 4 357 | 4 272 | 0 | 0 | 0 | 0 | 4 357 | 4 272 |
-| + | 0 | 4 104 | 3 813 | 0 | 0 | 0 | 0 | 4 104 | 3 813 |
-| Gérer | 0 | 155 | 176 | 6 | 6 | 0 | 0 | 161 | 182 |
-| + | 0 | 172 | 189 | 8 | 8 | 0 | 0 | 180 | 197 |
-| Informer | 5 610 | 2 448 | 2 473 | 0 | 0 | 228 | 228 | 8 286 | 8 311 |
-| + | 5 557 | 2 453 | 2 411 | 0 | 0 | 172 | 164 | 8 182 | 8 132 |
-| Total | 5 610 | 6 960 | 6 921 | 41 | 41 | 228 | 228 | 12 839 | 12 800 |
-| + | 5 557 | 6 729 | 6 413 | 43 | 43 | 172 | 164 | 12 501 | 12 177 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fédérer la communauté | Budget initial | 0 | 0 | 0 | 35 | 35 | 0 | 0 | 35 | 35 |
+| + | Compte financier * | 0 | 0 | 0 | 35 | 35 | 0 | 0 | 35 | 35 |
+| Former | Budget initial | 0 | 4 357 | 4 272 | 0 | 0 | 0 | 0 | 4 357 | 4 272 |
+| + | Compte financier * | 0 | 4 104 | 3 813 | 0 | 0 | 0 | 0 | 4 104 | 3 813 |
+| Gérer | Budget initial | 0 | 155 | 176 | 6 | 6 | 0 | 0 | 161 | 182 |
+| + | Compte financier * | 0 | 172 | 189 | 8 | 8 | 0 | 0 | 180 | 197 |
+| Informer | Budget initial | 5 610 | 2 448 | 2 473 | 0 | 0 | 228 | 228 | 8 286 | 8 311 |
+| + | Compte financier * | 5 557 | 2 453 | 2 411 | 0 | 0 | 172 | 164 | 8 182 | 8 132 |
+| Total | Budget initial | 5 610 | 6 960 | 6 921 | 41 | 41 | 228 | 228 | 12 839 | 12 800 |
+| + | Compte financier * | 5 557 | 6 729 | 6 413 | 43 | 43 | 172 | 164 | 12 501 | 12 177 |
 
 * Voté
 <!-- /tableau -->
@@ -4637,19 +4637,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p117-t151 pages=117 unite="(en milliers d'euros)" -->
+<!-- tableau id=p117-t151 pages=117 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Observation | 1 321 | 1 607 | 1 682 | 0 | 0 | 0 | 0 | 2 928 | 3 003 |
-| + | 1 242 | 2 214 | 1 924 | 0 | 0 | 0 | 0 | 3 456 | 3 166 |
-| Support | 856 | 297 | 387 | 0 | 0 | 120 | 169 | 1 273 | 1 412 |
-| + | 856 | 409 | 444 | 0 | 0 | 239 | 225 | 1 504 | 1 525 |
-| Valorisation | 511 | 112 | 112 | 0 | 0 | 0 | 0 | 623 | 623 |
-| + | 438 | 145 | 123 | 0 | 0 | 0 | 0 | 583 | 561 |
-| Total | 2 688 | 2 016 | 2 181 | 0 | 0 | 120 | 169 | 4 824 | 5 038 |
-| + | 2 536 | 2 768 | 2 491 | 0 | 0 | 239 | 225 | 5 543 | 5 252 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Observation | Budget initial | 1 321 | 1 607 | 1 682 | 0 | 0 | 0 | 0 | 2 928 | 3 003 |
+| + | Compte financier * | 1 242 | 2 214 | 1 924 | 0 | 0 | 0 | 0 | 3 456 | 3 166 |
+| Support | Budget initial | 856 | 297 | 387 | 0 | 0 | 120 | 169 | 1 273 | 1 412 |
+| + | Compte financier * | 856 | 409 | 444 | 0 | 0 | 239 | 225 | 1 504 | 1 525 |
+| Valorisation | Budget initial | 511 | 112 | 112 | 0 | 0 | 0 | 0 | 623 | 623 |
+| + | Compte financier * | 438 | 145 | 123 | 0 | 0 | 0 | 0 | 583 | 561 |
+| Total | Budget initial | 2 688 | 2 016 | 2 181 | 0 | 0 | 120 | 169 | 4 824 | 5 038 |
+| + | Compte financier * | 2 536 | 2 768 | 2 491 | 0 | 0 | 239 | 225 | 5 543 | 5 252 |
 
 * Voté
 <!-- /tableau -->
@@ -4882,30 +4882,27 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p121-t686 pages=121-122 unite="(en milliers d'euros)" -->
+<!-- tableau id=p121-t686 pages=121-122 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Actions internationales et européennes | 1 822 | 1 291 | 1 230 | 0 | 0 | 0 | 0 | 3 114 | 3 052 |
-| + | 1 580 | 1 148 | 1 037 | 0 | 0 | 0 | 0 | 2 728 | 2 617 |
-| Formations continues | 3 265 | 2 908 | 2 769 | 0 | 0 | 0 | 0 | 6 173 | 6 034 |
-| + | 3 104 | 3 048 | 3 167 | 0 | 0 | 0 | 0 | 6 152 | 6 271 |
-| Formations des élèves de l'ENA en formation | 14 200 | 1 725 | 1 643 | 0 | 0 | 6 | 6 | 15 931 | 15 849 |
-| + | 14 114 | 2 112 | 2 108 | 0 | 0 | 6 | 6 | 16 232 | 16 228 |
-| initiale |  |  |  |  |  |  |  |  |  |
-| Préparation aux concours de | 7 278 | 1 101 | 1 049 | 0 | 0 | 0 | 0 | 8 379 | 8 327 |
-| + | 6 599 | 913 | 857 | 0 | 0 | 0 | 0 | 7 512 | 7 456 |
-| l'encadrement supérieur |  |  |  |  |  |  |  |  |  |
-| Recherche et publications | 1 945 | 1 078 | 1 027 | 0 | 0 | 0 | 0 | 3 023 | 2 972 |
-| + | 1 939 | 623 | 738 | 0 | 0 | 0 | 0 | 2 562 | 2 677 |
-| Recrutement des élèves de l'ENA (3 | 1 089 | 618 | 589 | 0 | 0 | 0 | 0 | 1 707 | 1 677 |
-| + | 1 605 | 858 | 845 | 0 | 0 | 0 | 0 | 2 463 | 2 450 |
-| concours) |  |  |  |  |  |  |  |  |  |
-| Support | 6 763 | 4 781 | 4 553 | 0 | 0 | 1 828 | 1 741 | 13 372 | 13 057 |
-| + | 6 364 | 4 456 | 4 083 | 0 | 0 | 973 | 1 785 | 11 793 | 12 232 |
-| Total | 36 362 | 13 502 | 12 859 | 0 | 0 | 1 834 | 1 747 | 51 698 | 50 968 |
-| + | 35 305 | 13 158 | 12 835 | 0 | 0 | 979 | 1 791 | 49 442 | 49 931 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Actions internationales et européennes | Budget initial | 1 822 | 1 291 | 1 230 | 0 | 0 | 0 | 0 | 3 114 | 3 052 |
+| + | Compte financier * | 1 580 | 1 148 | 1 037 | 0 | 0 | 0 | 0 | 2 728 | 2 617 |
+| Formations continues | Budget initial | 3 265 | 2 908 | 2 769 | 0 | 0 | 0 | 0 | 6 173 | 6 034 |
+| + | Compte financier * | 3 104 | 3 048 | 3 167 | 0 | 0 | 0 | 0 | 6 152 | 6 271 |
+| Formations des élèves de l'ENA en formation initiale | Budget initial | 14 200 | 1 725 | 1 643 | 0 | 0 | 6 | 6 | 15 931 | 15 849 |
+| + | Compte financier * | 14 114 | 2 112 | 2 108 | 0 | 0 | 6 | 6 | 16 232 | 16 228 |
+| Préparation aux concours de l'encadrement supérieur | Budget initial | 7 278 | 1 101 | 1 049 | 0 | 0 | 0 | 0 | 8 379 | 8 327 |
+| + | Compte financier * | 6 599 | 913 | 857 | 0 | 0 | 0 | 0 | 7 512 | 7 456 |
+| Recherche et publications | Budget initial | 1 945 | 1 078 | 1 027 | 0 | 0 | 0 | 0 | 3 023 | 2 972 |
+| + | Compte financier * | 1 939 | 623 | 738 | 0 | 0 | 0 | 0 | 2 562 | 2 677 |
+| Recrutement des élèves de l'ENA (3 concours) | Budget initial | 1 089 | 618 | 589 | 0 | 0 | 0 | 0 | 1 707 | 1 677 |
+| + | Compte financier * | 1 605 | 858 | 845 | 0 | 0 | 0 | 0 | 2 463 | 2 450 |
+| Support | Budget initial | 6 763 | 4 781 | 4 553 | 0 | 0 | 1 828 | 1 741 | 13 372 | 13 057 |
+| + | Compte financier * | 6 364 | 4 456 | 4 083 | 0 | 0 | 973 | 1 785 | 11 793 | 12 232 |
+| Total | Budget initial | 36 362 | 13 502 | 12 859 | 0 | 0 | 1 834 | 1 747 | 51 698 | 50 968 |
+| + | Compte financier * | 35 305 | 13 158 | 12 835 | 0 | 0 | 979 | 1 791 | 49 442 | 49 931 |
 
 * Voté
 <!-- /tableau -->

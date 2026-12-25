@@ -3803,17 +3803,17 @@ Le coût des ressources internes mobilisées pour la conduite de ce projet, s’
 
 ### AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-<!-- tableau id=p099-t582 pages=99 unite="(en millions d’euros)" -->
+<!-- tableau id=p099-t582 pages=99 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161,1 | 0 |  |  |  |  | 161,1 |
-| + | 13,4 | 3 | 3,1 | 3,2 | 3,4 | 135 | 161,1 |
-| Fonctionnement | 18,9 | 3,8 | 4 | 4,1 | 4,1 | 112,5 | 147,3 |
-| + | 18,9 | 3,8 | 4 | 4,1 | 4,1 | 112,5 | 147,3 |
-| Financement | 34,7 | 6,4 | 6,2 | 6,1 | 6 | 79,6 | 138,9 |
-| + | 34,7 | 6,4 | 6,2 | 6,1 | 6 | 79,6 | 138,9 |
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 161,1 | 0 |  |  |  |  | 161,1 |
+| + | Crédits de paiement | 13,4 | 3 | 3,1 | 3,2 | 3,4 | 135 | 161,1 |
+| Fonctionnement | Autorisations d’engagement | 18,9 | 3,8 | 4 | 4,1 | 4,1 | 112,5 | 147,3 |
+| + | Crédits de paiement | 18,9 | 3,8 | 4 | 4,1 | 4,1 | 112,5 | 147,3 |
+| Financement | Autorisations d’engagement | 34,7 | 6,4 | 6,2 | 6,1 | 6 | 79,6 | 138,9 |
+| + | Crédits de paiement | 34,7 | 6,4 | 6,2 | 6,1 | 6 | 79,6 | 138,9 |
 <!-- /tableau -->
 
 Le ministère de la défense a signé, en 2008, une autorisation d’occupation temporaire – location avec option d’achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA relève du programme 216 depuis son transfert en 2012 par le programme 152 « Gendarmerie nationale », dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale du ministère de l’intérieur.
@@ -3823,16 +3823,15 @@ Le ministère de la défense a signé, en 2008, une autorisation d’occupation 
 
 ### CONTRAT DE PARTENARIAT / CONTRAT DE PARTENARIAT/CREDIT BAIL IMMOBILIER GARANCE
 
-<!-- tableau id=p100-t162 pages=100 unite="(en millions d’euros)" -->
+<!-- tableau id=p100-t162 pages=100 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / CONTRAT DE PARTENARIAT/CREDIT BAIL IMMOBILIER GARANCE
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 141 |  |  |  |  |  | 141 |
-| + | 9,8 | 8,1 | 8,4 | 8,6 | 8,9 | 97,2 | 141 |
-| Fonctionnement |  |  |  |  |  |  |  |
-| Financement | 16,9 |  |  |  |  |  | 16,9 |
-| + | 2,8 | 2,1 | 2 | 1,8 | 1,7 | 6,5 | 16,9 |
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement Fonctionnement | Autorisations d’engagement | 141 |  |  |  |  |  | 141 |
+| + | Crédits de paiement | 9,8 | 8,1 | 8,4 | 8,6 | 8,9 | 97,2 | 141 |
+| Financement | Autorisations d’engagement | 16,9 |  |  |  |  |  | 16,9 |
+| + | Crédits de paiement | 2,8 | 2,1 | 2 | 1,8 | 1,7 | 6,5 | 16,9 |
 <!-- /tableau -->
 
 L’acquisition de l’immeuble « Le Garance » (Paris 20ème), livré en 2015 et occupé par sept services du ministère de l’intérieur, fait l’objet d’un crédit-bail immobilier (CBI) signé en 2014.
@@ -3841,14 +3840,13 @@ L’acquisition de l’immeuble « Le Garance » (Paris 20ème), livré en 2015 
 
 La direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006. Cette option d’achat a été levée le 30 décembre 2016 par le recours à un crédit-bail immobilier dont l’échéancier est détaillé dans le tableau suivant :
 
-<!-- tableau id=p100-t448 pages=100 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 183,7 |  |  |  |  |  | 183,7 |
-| + |  | 15 | 15 | 15,5 | 16 | 122,2 | 183,7 |
-| Fonctionnement |  |  |  |  |  |  |  |
-| Financement | 5,4 |  |  |  |  | 2,6 | 8 |
-| + |  | 1 | 1,3 | 1,2 | 1 | 2,5 | 7 |
+<!-- tableau id=p100-t448 pages=100 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement Fonctionnement | Autorisations d’engagement | 183,7 |  |  |  |  |  | 183,7 |
+| + | Crédits de paiement |  | 15 | 15 | 15,5 | 16 | 122,2 | 183,7 |
+| Financement | Autorisations d’engagement | 5,4 |  |  |  |  | 2,6 | 8 |
+| + | Crédits de paiement |  | 1 | 1,3 | 1,2 | 1 | 2,5 | 7 |
 <!-- /tableau -->
 
 ### SUBVENTIONS AUX OPÉRATEURS

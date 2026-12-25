@@ -4972,19 +4972,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p145-t634 pages=145 unite="(en milliers d'euros)" -->
+<!-- tableau id=p145-t634 pages=145 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Formation continue | 541 | 1 644 | 1 644 | 0 | 0 | 0 | 0 | 2 185 | 2 185 |
-| + | 562 | 1 563 | 1 553 | 0 | 0 | 0 | 0 | 2 124 | 2 114 |
-| Formation initiale | 29 765 | 3 723 | 4 072 | 0 | 0 | 0 | 0 | 33 488 | 33 837 |
-| + | 29 645 | 3 214 | 3 353 | 0 | 0 | 0 | 0 | 32 858 | 32 998 |
-| Soutien | 10 652 | 3 482 | 3 218 | 0 | 0 | 5 524 | 4 816 | 19 658 | 18 686 |
-| + | 10 005 | 3 120 | 2 845 | 0 | 0 | 4 631 | 4 487 | 17 756 | 17 337 |
-| Total | 40 958 | 8 849 | 8 934 | 0 | 0 | 5 524 | 4 816 | 55 331 | 54 707 |
-| + | 40 211 | 7 897 | 7 751 | 0 | 0 | 4 631 | 4 487 | 52 739 | 52 449 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Formation continue | Budget initial | 541 | 1 644 | 1 644 | 0 | 0 | 0 | 0 | 2 185 | 2 185 |
+| + | Compte financier * | 562 | 1 563 | 1 553 | 0 | 0 | 0 | 0 | 2 124 | 2 114 |
+| Formation initiale | Budget initial | 29 765 | 3 723 | 4 072 | 0 | 0 | 0 | 0 | 33 488 | 33 837 |
+| + | Compte financier * | 29 645 | 3 214 | 3 353 | 0 | 0 | 0 | 0 | 32 858 | 32 998 |
+| Soutien | Budget initial | 10 652 | 3 482 | 3 218 | 0 | 0 | 5 524 | 4 816 | 19 658 | 18 686 |
+| + | Compte financier * | 10 005 | 3 120 | 2 845 | 0 | 0 | 4 631 | 4 487 | 17 756 | 17 337 |
+| Total | Budget initial | 40 958 | 8 849 | 8 934 | 0 | 0 | 5 524 | 4 816 | 55 331 | 54 707 |
+| + | Compte financier * | 40 211 | 7 897 | 7 751 | 0 | 0 | 4 631 | 4 487 | 52 739 | 52 449 |
 
 * Voté
 <!-- /tableau -->

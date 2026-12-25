@@ -192,17 +192,17 @@ Pour les victimes d’infractions pénales, plusieurs actions importantes ont ma
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p011-t360 pages=11 unite="(en millions d’euros)" -->
+<!-- tableau id=p011-t360 pages=11 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Prévision | 2018 Exécution |
-| --- | --- | --- |
-| Initiative 21 : Objectif 100 % des services publiques numérisés | 328 | 84 |
-| + | 65 | 62 |
-| › Crédits d'investissement informatique pour la modernisation du ministère de la justice | 328 | 84 |
-| › (Construire l’État de l’âge numérique) | 65 | 62 |
-| Total | 328 | 84 |
-| + | 65 | 62 |
+| Initiative / Action GPI |  | 2018 Prévision | 2018 Exécution |
+| --- | --- | --- | --- |
+| Initiative 21 : Objectif 100 % des services publiques numérisés | AE | 328 | 84 |
+| + | CP | 65 | 62 |
+| › Crédits d'investissement informatique pour la modernisation du ministère de la justice |  | 328 | 84 |
+| › (Construire l’État de l’âge numérique) |  | 65 | 62 |
+| Total | AE | 328 | 84 |
+| + | CP | 65 | 62 |
 <!-- /tableau -->
 
 Le ministère de la Justice s’est engagé dans une démarche d’adaptation du service public de la justice à la transition numérique. La garde des sceaux, en conformité avec la volonté du Président de la République de développer un « État-plateforme », a inscrit en tête des cinq chantiers de la justice, celui de la transformation numérique. L’objectif majeur est de construire le service public numérique de la justice autour de 3 axes : Axe 1 : adaptation du socle technique et des outils de travail ; Axe 2 : évolutions applicatives ; Axe 3 : soutien aux utilisateurs. Ce plan de transformation numérique (PTN) est retenu comme grand plan d’investissement (GPI). Le taux de consommation des AE en 2018 (25 %) sur la brique investissement est faible, en raison de la part importante des crédits ayant seulement fait l’objet d’affectation sur tranche fonctionnelle (299 M€). La consommation en AE intègre par ailleurs des engagements réalisés sur tranches fonctionnelles à partir des reports d’AE affectées et non engagées. S’agissant de l’écart de consommation entre la prévision et l’exécution des CP en 2018, soit 4 M€, 2,7 M€ ont été mobilisés au bénéfice du projet PNIJ pour résorber les dettes fournisseurs constatées en décembre 2017 et 1,3 M€ non-consommés ont été demandés en reports sur l’exercice 2019. Cette contribution tient compte du montant exécuté sur la brique fonctionnement informatique pour la location de logiciels (1,7 M€ en AE et 0,6 M€ en CP).
@@ -2344,17 +2344,17 @@ Le RIFSEEP pour les agents des greffes, directeurs des services de greffe judici
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU TRIBUNAL DE PARIS
 
-<!-- tableau id=p062-t480 pages=62 -->
+<!-- tableau id=p062-t480 pages=62 lignes=AE|CP -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU TRIBUNAL DE PARIS
 
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 889 498 644 |  | 0 |  | 0 | -1 065 103 | 0 | 0 | 0 |
-| + |  |  | 6 280 303 | 4 316 487 | 16 666 306 | 15 688 895 | 16 914 708 | 17 812 130 | 667 859 533 |
-| Fonctionnement |  |  | 5 681 430 | 3 476 854 | 22 378 551 | 19 187 456 | 24 531 633 | 25 211 035 | 857 985 982 |
-| + |  |  | 5 681 430 | 3 476 854 | 22 378 551 | 19 187 456 | 24 531 633 | 25 211 035 | 857 985 982 |
-| Financement |  |  | 12 724 460 | 8 766 502 | 34 013 063 | 32 561 674 | 33 764 661 | 32 867 239 | 529 440 560 |
-| + |  |  | 12 724 460 | 8 766 502 | 34 013 063 | 32 561 674 | 33 764 661 | 32 867 239 | 529 440 560 |
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 889 498 644 |  | 0 |  | 0 | -1 065 103 | 0 | 0 | 0 |
+| + | CP |  |  | 6 280 303 | 4 316 487 | 16 666 306 | 15 688 895 | 16 914 708 | 17 812 130 | 667 859 533 |
+| Fonctionnement | AE |  |  | 5 681 430 | 3 476 854 | 22 378 551 | 19 187 456 | 24 531 633 | 25 211 035 | 857 985 982 |
+| + | CP |  |  | 5 681 430 | 3 476 854 | 22 378 551 | 19 187 456 | 24 531 633 | 25 211 035 | 857 985 982 |
+| Financement | AE |  |  | 12 724 460 | 8 766 502 | 34 013 063 | 32 561 674 | 33 764 661 | 32 867 239 | 529 440 560 |
+| + | CP |  |  | 12 724 460 | 8 766 502 | 34 013 063 | 32 561 674 | 33 764 661 | 32 867 239 | 529 440 560 |
 <!-- /tableau -->
 
 La construction du tribunal de Paris a permis de répondre, d’une part, à l’éclatement antérieur des services du tribunal de grande instance (TGI) de Paris, dispersés sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Ce bâtiment accueille le TGI de Paris, le parquet national financier, le tribunal de police, le tribunal d’instance et le tribunal des affaires de sécurité sociale (TASS). La prise de possession est effective depuis le 11 août 2017 et la mise en service depuis le 9 avril 2018.
@@ -2385,17 +2385,17 @@ Dans le cadre du contrat de partenariat du tribunal de Paris, des travaux compl�
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-<!-- tableau id=p063-t566 pages=63 -->
+<!-- tableau id=p063-t566 pages=63 lignes=AE|CP -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 39 895 244 | 39 895 244 | 0 | -152 387 | 0 | -152 387 | 0 |  |  |
-| + | 820 035 | 820 035 | 631 660 | 631 660 | 668 150 | 668 150 | 706 748 | 747 575 | 32 416 171 |
-| Fonctionnement | 1 912 030 | 1 810 658 | 1 395 117 | 1 083 968 | 1 430 839 | 1 082 813 | 1 467 605 | 1 505 526 | 44 359 810 |
-| + | 1 912 030 | 1 810 658 | 1 395 117 | 1 083 968 | 1 430 839 | 1 082 813 | 1 467 605 | 1 505 526 | 44 359 810 |
-| Financement | 2 772 611 | 2 772 611 | 1 975 905 | 1 975 905 | 1 939 415 | 1 939 415 | 1 900 818 | 1 859 990 | 23 965 185 |
-| + | 2 772 611 | 2 772 611 | 1 975 905 | 1 975 905 | 1 939 415 | 1 939 415 | 1 900 818 | 1 859 990 | 23 965 185 |
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 39 895 244 | 39 895 244 | 0 | -152 387 | 0 | -152 387 | 0 |  |  |
+| + | CP | 820 035 | 820 035 | 631 660 | 631 660 | 668 150 | 668 150 | 706 748 | 747 575 | 32 416 171 |
+| Fonctionnement | AE | 1 912 030 | 1 810 658 | 1 395 117 | 1 083 968 | 1 430 839 | 1 082 813 | 1 467 605 | 1 505 526 | 44 359 810 |
+| + | CP | 1 912 030 | 1 810 658 | 1 395 117 | 1 083 968 | 1 430 839 | 1 082 813 | 1 467 605 | 1 505 526 | 44 359 810 |
+| Financement | AE | 2 772 611 | 2 772 611 | 1 975 905 | 1 975 905 | 1 939 415 | 1 939 415 | 1 900 818 | 1 859 990 | 23 965 185 |
+| + | CP | 2 772 611 | 2 772 611 | 1 975 905 | 1 975 905 | 1 939 415 | 1 939 415 | 1 900 818 | 1 859 990 | 23 965 185 |
 <!-- /tableau -->
 
 Construit sur la presqu'île de Caen, le nouveau palais de justice de Caen regroupe le tribunal de grande instance et le tribunal d’instance. Le scénario d'une construction neuve s'était révélé moins coûteux que celui d'une réhabilitation du palais Fontette, bâtiment du 18è siècle qui abritait jusqu’alors le tribunal d'instance.
@@ -9587,15 +9587,15 @@ Coût détaillé par nature (en millions d’euros)
 
 Le ministère de la justice a acquis, sous la forme d'un crédit-bail immobilier ayant débuté en avril 2015, un nouveau bâtiment baptisé « Olympe de Gouges » dans le parc du Millénaire (Paris 19 e). Cette acquisition a permis la mise en œuvre du projet de regroupement des services centraux du ministère (secrétariat général, direction des services judiciaires, direction de l’administration pénitentiaire, direction de la protection judiciaire de la jeunesse) dans le parc du Millénaire à partir de septembre 2015, et la relocalisation des directions normatives (direction des affaires civiles et du sceau, direction des affaires criminelles et des grâces) sur le site historique place Vendôme.
 
-<!-- tableau id=p245-t612 pages=245 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0 |  | 0 |  | 0 |  | 0 | 0 | 0 |
-| + | 0 |  | 0 |  | 0 |  | 0 | 0 | 0 |
-| Fonctionnement | 0 |  | 0 |  | 0 |  | 0 | 0 | 0 |
-| + | 0 |  | 0 |  | 0 |  | 0 | 0 | 0 |
-| Financement | 207 962 208 | 207 962 208 | 0 | 0 | 7 569 700 | 7 569 700 | 0 | 0 | 0 |
-| + | 8 121 036 | 8 121 036 | 12 251 808 | 12 251 808 | 12 460 596 | 12 460 596 | 12 672 954 | 12 888 943 | 157 136 569 |
+<!-- tableau id=p245-t612 pages=245 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 0 |  | 0 |  | 0 |  | 0 | 0 | 0 |
+| + | CP | 0 |  | 0 |  | 0 |  | 0 | 0 | 0 |
+| Fonctionnement | AE | 0 |  | 0 |  | 0 |  | 0 | 0 | 0 |
+| + | CP | 0 |  | 0 |  | 0 |  | 0 | 0 | 0 |
+| Financement | AE | 207 962 208 | 207 962 208 | 0 | 0 | 7 569 700 | 7 569 700 | 0 | 0 | 0 |
+| + | CP | 8 121 036 | 8 121 036 | 12 251 808 | 12 251 808 | 12 460 596 | 12 460 596 | 12 672 954 | 12 888 943 | 157 136 569 |
 <!-- /tableau -->
 
 Le coût total d'acquisition du bâtiment est de 241,5 M€ et se décompose comme suit :

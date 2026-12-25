@@ -534,43 +534,43 @@ L’augmentation des effectifs en maison d’arrêt (MA) / quartier maison d’a
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p023-t239 pages=23 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 166 – Justice judiciaire | 4 699 736 966 | 4 676 346 716 |  | 4 676 346 716 | 4 761 866 801 |
-| + | 4 764 293 600 | 4 742 409 588 |  | 4 742 409 588 | 4 813 406 204 |
-| › Dépenses de personnel (Titre 2) | 3 225 994 681 | 3 237 994 681 |  | 3 237 994 681 | 3 311 159 651 |
-| + | 3 225 994 681 | 3 237 994 681 |  | 3 237 994 681 | 3 311 159 651 |
-| › Autres dépenses (Hors titre 2) | 1 473 742 285 | 1 438 352 035 |  | 1 438 352 035 | 1 450 707 150 |
-| + | 1 538 298 919 | 1 504 414 907 |  | 1 504 414 907 | 1 502 246 553 |
-| 107 – Administration pénitentiaire | 5 202 016 490 | 5 163 002 256 |  | 5 163 002 256 | 5 030 867 512 |
-| + | 5 548 908 621 | 5 505 481 850 |  | 5 505 481 850 | 5 790 230 570 |
-| › Dépenses de personnel (Titre 2) | 3 577 268 990 | 3 577 268 990 |  | 3 577 268 990 | 3 653 929 610 |
-| + | 3 577 268 990 | 3 577 268 990 |  | 3 577 268 990 | 3 653 929 610 |
-| › Autres dépenses (Hors titre 2) | 1 624 747 500 | 1 585 733 266 |  | 1 585 733 266 | 1 376 937 902 |
-| + | 1 971 639 631 | 1 928 212 860 |  | 1 928 212 860 | 2 136 300 960 |
-| 182 – Protection judiciaire de la jeunesse | 1 167 369 035 | 1 156 380 495 |  | 1 156 380 495 | 1 195 031 764 |
-| + | 1 159 590 897 | 1 149 682 851 |  | 1 149 682 851 | 1 173 355 630 |
-| › Dépenses de personnel (Titre 2) | 709 749 261 | 709 749 261 |  | 709 749 261 | 728 284 568 |
-| + | 709 749 261 | 709 749 261 |  | 709 749 261 | 728 284 568 |
-| › Autres dépenses (Hors titre 2) | 457 619 774 | 446 631 234 |  | 446 631 234 | 466 747 196 |
-| + | 449 841 636 | 439 933 590 |  | 439 933 590 | 445 071 062 |
-| 101 – Accès au droit et à la justice | 808 493 251 | 806 477 202 |  | 806 477 202 | 832 771 821 |
-| + | 808 493 251 | 806 651 453 |  | 806 651 453 | 832 851 612 |
-| › Autres dépenses (Hors titre 2) | 808 493 251 | 806 477 202 |  | 806 477 202 | 832 771 821 |
-| + | 808 493 251 | 806 651 453 |  | 806 651 453 | 832 851 612 |
-| 310 – Conduite et pilotage de la politique de la justice | 794 682 623 | 781 839 515 |  | 781 839 515 | 886 358 448 |
-| + | 767 090 572 | 755 917 817 |  | 755 917 817 | 815 572 013 |
-| › Dépenses de personnel (Titre 2) | 260 250 459 | 260 250 459 |  | 260 250 459 | 286 490 788 |
-| + | 260 250 459 | 260 250 459 |  | 260 250 459 | 286 490 788 |
-| › Autres dépenses (Hors titre 2) | 534 432 164 | 521 589 056 |  | 521 589 056 | 599 867 660 |
-| + | 506 840 113 | 495 667 358 |  | 495 667 358 | 529 081 225 |
-| 335 – Conseil supérieur de la magistrature | 5 498 542 | 5 462 042 |  | 5 462 042 | 5 441 208 |
-| + | 6 489 147 | 6 433 848 |  | 6 433 848 | 6 382 776 |
-| › Dépenses de personnel (Titre 2) | 3 978 491 | 3 978 491 |  | 3 978 491 | 3 860 818 |
-| + | 3 978 491 | 3 978 491 |  | 3 978 491 | 3 860 818 |
-| › Autres dépenses (Hors titre 2) | 1 520 051 | 1 483 551 |  | 1 483 551 | 1 580 390 |
-| + | 2 510 656 | 2 455 357 |  | 2 455 357 | 2 521 958 |
+<!-- tableau id=p023-t239 pages=23 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 166 – Justice judiciaire | AE | 4 699 736 966 | 4 676 346 716 |  | 4 676 346 716 | 4 761 866 801 |
+| + | CP | 4 764 293 600 | 4 742 409 588 |  | 4 742 409 588 | 4 813 406 204 |
+| › Dépenses de personnel (Titre 2) | AE | 3 225 994 681 | 3 237 994 681 |  | 3 237 994 681 | 3 311 159 651 |
+| + | CP | 3 225 994 681 | 3 237 994 681 |  | 3 237 994 681 | 3 311 159 651 |
+| › Autres dépenses (Hors titre 2) | AE | 1 473 742 285 | 1 438 352 035 |  | 1 438 352 035 | 1 450 707 150 |
+| + | CP | 1 538 298 919 | 1 504 414 907 |  | 1 504 414 907 | 1 502 246 553 |
+| 107 – Administration pénitentiaire | AE | 5 202 016 490 | 5 163 002 256 |  | 5 163 002 256 | 5 030 867 512 |
+| + | CP | 5 548 908 621 | 5 505 481 850 |  | 5 505 481 850 | 5 790 230 570 |
+| › Dépenses de personnel (Titre 2) | AE | 3 577 268 990 | 3 577 268 990 |  | 3 577 268 990 | 3 653 929 610 |
+| + | CP | 3 577 268 990 | 3 577 268 990 |  | 3 577 268 990 | 3 653 929 610 |
+| › Autres dépenses (Hors titre 2) | AE | 1 624 747 500 | 1 585 733 266 |  | 1 585 733 266 | 1 376 937 902 |
+| + | CP | 1 971 639 631 | 1 928 212 860 |  | 1 928 212 860 | 2 136 300 960 |
+| 182 – Protection judiciaire de la jeunesse | AE | 1 167 369 035 | 1 156 380 495 |  | 1 156 380 495 | 1 195 031 764 |
+| + | CP | 1 159 590 897 | 1 149 682 851 |  | 1 149 682 851 | 1 173 355 630 |
+| › Dépenses de personnel (Titre 2) | AE | 709 749 261 | 709 749 261 |  | 709 749 261 | 728 284 568 |
+| + | CP | 709 749 261 | 709 749 261 |  | 709 749 261 | 728 284 568 |
+| › Autres dépenses (Hors titre 2) | AE | 457 619 774 | 446 631 234 |  | 446 631 234 | 466 747 196 |
+| + | CP | 449 841 636 | 439 933 590 |  | 439 933 590 | 445 071 062 |
+| 101 – Accès au droit et à la justice | AE | 808 493 251 | 806 477 202 |  | 806 477 202 | 832 771 821 |
+| + | CP | 808 493 251 | 806 651 453 |  | 806 651 453 | 832 851 612 |
+| › Autres dépenses (Hors titre 2) | AE | 808 493 251 | 806 477 202 |  | 806 477 202 | 832 771 821 |
+| + | CP | 808 493 251 | 806 651 453 |  | 806 651 453 | 832 851 612 |
+| 310 – Conduite et pilotage de la politique de la justice | AE | 794 682 623 | 781 839 515 |  | 781 839 515 | 886 358 448 |
+| + | CP | 767 090 572 | 755 917 817 |  | 755 917 817 | 815 572 013 |
+| › Dépenses de personnel (Titre 2) | AE | 260 250 459 | 260 250 459 |  | 260 250 459 | 286 490 788 |
+| + | CP | 260 250 459 | 260 250 459 |  | 260 250 459 | 286 490 788 |
+| › Autres dépenses (Hors titre 2) | AE | 534 432 164 | 521 589 056 |  | 521 589 056 | 599 867 660 |
+| + | CP | 506 840 113 | 495 667 358 |  | 495 667 358 | 529 081 225 |
+| 335 – Conseil supérieur de la magistrature | AE | 5 498 542 | 5 462 042 |  | 5 462 042 | 5 441 208 |
+| + | CP | 6 489 147 | 6 433 848 |  | 6 433 848 | 6 382 776 |
+| › Dépenses de personnel (Titre 2) | AE | 3 978 491 | 3 978 491 |  | 3 978 491 | 3 860 818 |
+| + | CP | 3 978 491 | 3 978 491 |  | 3 978 491 | 3 860 818 |
+| › Autres dépenses (Hors titre 2) | AE | 1 520 051 | 1 483 551 |  | 1 483 551 | 1 580 390 |
+| + | CP | 2 510 656 | 2 455 357 |  | 2 455 357 | 2 521 958 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -2342,17 +2342,17 @@ Au total, le loyer du contrat de partenariat du palais de justice de Caen s’é
 
 ##### MARCHÉ DE PARTENARIAT / CONSTRUCTION DU TRIBUNAL DE PARIS
 
-<!-- tableau id=p067-t636 pages=67 -->
+<!-- tableau id=p067-t636 pages=67 lignes="Autorisations d’engagement|Crédits de paiement" -->
 MARCHÉ DE PARTENARIAT / CONSTRUCTION DU TRIBUNAL DE PARIS
 
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | 2025 | 2026 | 2027 | 2028 | 2029 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 924,9 | -6,7 | -6,9 | - | - | - | 911,2 |
-| + | 135,1 | 21,1 | 22,0 | 22,1 | 22,7 | 501,7 | 724,8 |
-| Fonctionnement | 171,8 | 28,9 | 29,7 | 30,6 | 31,4 | 631,4 | 924 |
-| + | 171,8 | 28,9 | 29,7 | 30,6 | 31,4 | 631,4 | 924 |
-| Financement | 213,5 | 26,2 | 25,3 | 25,3 | 24,6 | 242,9 | 557,8 |
-| + | 213,5 | 26,2 | 25,3 | 25,3 | 24,6 | 242,9 | 557,8 |
+|  |  | Années antérieures | 2025 | 2026 | 2027 | 2028 | 2029 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 924,9 | -6,7 | -6,9 | - | - | - | 911,2 |
+| + | Crédits de paiement | 135,1 | 21,1 | 22,0 | 22,1 | 22,7 | 501,7 | 724,8 |
+| Fonctionnement | Autorisations d’engagement | 171,8 | 28,9 | 29,7 | 30,6 | 31,4 | 631,4 | 924 |
+| + | Crédits de paiement | 171,8 | 28,9 | 29,7 | 30,6 | 31,4 | 631,4 | 924 |
+| Financement | Autorisations d’engagement | 213,5 | 26,2 | 25,3 | 25,3 | 24,6 | 242,9 | 557,8 |
+| + | Crédits de paiement | 213,5 | 26,2 | 25,3 | 25,3 | 24,6 | 242,9 | 557,8 |
 <!-- /tableau -->
 
 La construction du tribunal de Paris, dans le cadre d’un contrat de partenariat signé le 15 février 2012, a permis de répondre, d’une part, à l’éclatement antérieur des services du tribunal judiciaire de Paris, dispersés sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Le tribunal de Paris accueille le tribunal judiciaire, le service du procureur financier à compétence nationale, le parquet national anti-terroriste et le tribunal de police. La prise de possession est effective depuis le 11 août 2017 et la mise en service depuis le 9 avril 2018.

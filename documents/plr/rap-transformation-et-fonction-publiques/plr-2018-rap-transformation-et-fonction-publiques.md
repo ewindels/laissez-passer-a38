@@ -146,21 +146,21 @@ Le FTAP s'inscrit entièrement dans le Grand plan d'investissement.
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p009-t389 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t389 pages=9 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Prévision | 2018 Exécution |
-| --- | --- | --- |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 20 | 6 |
-| + | 20 | 2 |
-| › Rénovation des cités administratives (Accélérer la transition écologique) | 20 | 6 |
-| + | 20 | 2 |
-| Initiative 20 : Créer un fonds pour la transformation publique | 200 | 20 |
-| + | 0 | 0 |
-| › Fonds pour la transformation de l'action publique (Construire l’État de l’âge numérique) | 200 | 20 |
-| + | 0 | 0 |
-| Total | 220 | 26 |
-| + | 20 | 2 |
+| Initiative / Action GPI |  | 2018 Prévision | 2018 Exécution |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 20 | 6 |
+| + | CP | 20 | 2 |
+| › Rénovation des cités administratives (Accélérer la transition écologique) | AE | 20 | 6 |
+| + | CP | 20 | 2 |
+| Initiative 20 : Créer un fonds pour la transformation publique | AE | 200 | 20 |
+| + | CP | 0 | 0 |
+| › Fonds pour la transformation de l'action publique (Construire l’État de l’âge numérique) | AE | 200 | 20 |
+| + | CP | 0 | 0 |
+| Total | AE | 220 | 26 |
+| + | CP | 20 | 2 |
 <!-- /tableau -->
 
 L’ensemble des crédits de la mission « Action et transformation publiques » est labellisé au titre du Grand plan d’investissement.

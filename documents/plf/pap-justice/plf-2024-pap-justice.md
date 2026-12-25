@@ -635,43 +635,43 @@ Cet indicateur est relativement stable sur la période observée. Les résultats
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p021-t250 pages=21 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 166 – Justice judiciaire | 4 516 356 450 | 4 516 356 450 |  | 4 516 356 450 | 4 753 946 619 |
-| + | 4 148 805 671 | 4 148 805 671 |  | 4 148 805 671 | 4 544 008 245 |
-| › Dépenses de personnel (Titre 2) | 2 745 253 859 | 2 745 253 859 |  | 2 745 253 859 | 2 986 657 137 |
-| + | 2 745 253 859 | 2 745 253 859 |  | 2 745 253 859 | 2 986 657 137 |
-| › Autres dépenses (Hors titre 2) | 1 771 102 591 | 1 771 102 591 |  | 1 771 102 591 | 1 767 289 482 |
-| + | 1 403 551 812 | 1 403 551 812 |  | 1 403 551 812 | 1 557 351 108 |
-| 107 – Administration pénitentiaire | 5 409 946 458 | 5 409 946 458 |  | 5 409 946 458 | 6 813 981 632 |
-| + | 4 927 411 859 | 4 927 411 859 |  | 4 927 411 859 | 5 002 950 814 |
-| › Dépenses de personnel (Titre 2) | 3 066 113 201 | 3 066 113 201 |  | 3 066 113 201 | 3 225 380 273 |
-| + | 3 066 113 201 | 3 066 113 201 |  | 3 066 113 201 | 3 225 380 273 |
-| › Autres dépenses (Hors titre 2) | 2 343 833 257 | 2 343 833 257 |  | 2 343 833 257 | 3 588 601 359 |
-| + | 1 861 298 658 | 1 861 298 658 |  | 1 861 298 658 | 1 777 570 541 |
-| 182 – Protection judiciaire de la jeunesse | 1 103 663 261 | 1 109 063 261 |  | 1 109 063 261 | 1 160 761 152 |
-| + | 1 087 265 816 | 1 092 665 816 |  | 1 092 665 816 | 1 125 947 340 |
-| › Dépenses de personnel (Titre 2) | 644 687 864 | 644 687 864 |  | 644 687 864 | 670 006 160 |
-| + | 644 687 864 | 644 687 864 |  | 644 687 864 | 670 006 160 |
-| › Autres dépenses (Hors titre 2) | 458 975 397 | 464 375 397 |  | 464 375 397 | 490 754 992 |
-| + | 442 577 952 | 447 977 952 |  | 447 977 952 | 455 941 180 |
-| 101 – Accès au droit et à la justice | 712 482 275 | 713 982 275 |  | 713 982 275 | 734 234 297 |
-| + | 712 482 275 | 713 982 275 |  | 713 982 275 | 734 234 297 |
-| › Autres dépenses (Hors titre 2) | 712 482 275 | 713 982 275 |  | 713 982 275 | 734 234 297 |
-| + | 712 482 275 | 713 982 275 |  | 713 982 275 | 734 234 297 |
-| 310 – Conduite et pilotage de la politique de la justice | 764 462 906 | 764 462 906 |  | 764 462 906 | 768 281 245 |
-| + | 682 463 430 | 682 463 430 |  | 682 463 430 | 747 085 247 |
-| › Dépenses de personnel (Titre 2) | 220 578 577 | 220 578 577 |  | 220 578 577 | 245 737 534 |
-| + | 220 578 577 | 220 578 577 |  | 220 578 577 | 245 737 534 |
-| › Autres dépenses (Hors titre 2) | 543 884 329 | 543 884 329 |  | 543 884 329 | 522 543 711 |
-| + | 461 884 853 | 461 884 853 |  | 461 884 853 | 501 347 713 |
-| 335 – Conseil supérieur de la magistrature | 4 082 297 | 4 082 297 |  | 4 082 297 | 4 638 029 |
-| + | 4 974 238 | 4 974 238 |  | 4 974 238 | 5 720 822 |
-| › Dépenses de personnel (Titre 2) | 3 106 298 | 3 106 298 |  | 3 106 298 | 3 275 506 |
-| + | 3 106 298 | 3 106 298 |  | 3 106 298 | 3 275 506 |
-| › Autres dépenses (Hors titre 2) | 975 999 | 975 999 |  | 975 999 | 1 362 523 |
-| + | 1 867 940 | 1 867 940 |  | 1 867 940 | 2 445 316 |
+<!-- tableau id=p021-t250 pages=21 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 166 – Justice judiciaire | AE | 4 516 356 450 | 4 516 356 450 |  | 4 516 356 450 | 4 753 946 619 |
+| + | CP | 4 148 805 671 | 4 148 805 671 |  | 4 148 805 671 | 4 544 008 245 |
+| › Dépenses de personnel (Titre 2) | AE | 2 745 253 859 | 2 745 253 859 |  | 2 745 253 859 | 2 986 657 137 |
+| + | CP | 2 745 253 859 | 2 745 253 859 |  | 2 745 253 859 | 2 986 657 137 |
+| › Autres dépenses (Hors titre 2) | AE | 1 771 102 591 | 1 771 102 591 |  | 1 771 102 591 | 1 767 289 482 |
+| + | CP | 1 403 551 812 | 1 403 551 812 |  | 1 403 551 812 | 1 557 351 108 |
+| 107 – Administration pénitentiaire | AE | 5 409 946 458 | 5 409 946 458 |  | 5 409 946 458 | 6 813 981 632 |
+| + | CP | 4 927 411 859 | 4 927 411 859 |  | 4 927 411 859 | 5 002 950 814 |
+| › Dépenses de personnel (Titre 2) | AE | 3 066 113 201 | 3 066 113 201 |  | 3 066 113 201 | 3 225 380 273 |
+| + | CP | 3 066 113 201 | 3 066 113 201 |  | 3 066 113 201 | 3 225 380 273 |
+| › Autres dépenses (Hors titre 2) | AE | 2 343 833 257 | 2 343 833 257 |  | 2 343 833 257 | 3 588 601 359 |
+| + | CP | 1 861 298 658 | 1 861 298 658 |  | 1 861 298 658 | 1 777 570 541 |
+| 182 – Protection judiciaire de la jeunesse | AE | 1 103 663 261 | 1 109 063 261 |  | 1 109 063 261 | 1 160 761 152 |
+| + | CP | 1 087 265 816 | 1 092 665 816 |  | 1 092 665 816 | 1 125 947 340 |
+| › Dépenses de personnel (Titre 2) | AE | 644 687 864 | 644 687 864 |  | 644 687 864 | 670 006 160 |
+| + | CP | 644 687 864 | 644 687 864 |  | 644 687 864 | 670 006 160 |
+| › Autres dépenses (Hors titre 2) | AE | 458 975 397 | 464 375 397 |  | 464 375 397 | 490 754 992 |
+| + | CP | 442 577 952 | 447 977 952 |  | 447 977 952 | 455 941 180 |
+| 101 – Accès au droit et à la justice | AE | 712 482 275 | 713 982 275 |  | 713 982 275 | 734 234 297 |
+| + | CP | 712 482 275 | 713 982 275 |  | 713 982 275 | 734 234 297 |
+| › Autres dépenses (Hors titre 2) | AE | 712 482 275 | 713 982 275 |  | 713 982 275 | 734 234 297 |
+| + | CP | 712 482 275 | 713 982 275 |  | 713 982 275 | 734 234 297 |
+| 310 – Conduite et pilotage de la politique de la justice | AE | 764 462 906 | 764 462 906 |  | 764 462 906 | 768 281 245 |
+| + | CP | 682 463 430 | 682 463 430 |  | 682 463 430 | 747 085 247 |
+| › Dépenses de personnel (Titre 2) | AE | 220 578 577 | 220 578 577 |  | 220 578 577 | 245 737 534 |
+| + | CP | 220 578 577 | 220 578 577 |  | 220 578 577 | 245 737 534 |
+| › Autres dépenses (Hors titre 2) | AE | 543 884 329 | 543 884 329 |  | 543 884 329 | 522 543 711 |
+| + | CP | 461 884 853 | 461 884 853 |  | 461 884 853 | 501 347 713 |
+| 335 – Conseil supérieur de la magistrature | AE | 4 082 297 | 4 082 297 |  | 4 082 297 | 4 638 029 |
+| + | CP | 4 974 238 | 4 974 238 |  | 4 974 238 | 5 720 822 |
+| › Dépenses de personnel (Titre 2) | AE | 3 106 298 | 3 106 298 |  | 3 106 298 | 3 275 506 |
+| + | CP | 3 106 298 | 3 106 298 |  | 3 106 298 | 3 275 506 |
+| › Autres dépenses (Hors titre 2) | AE | 975 999 | 975 999 |  | 975 999 | 1 362 523 |
+| + | CP | 1 867 940 | 1 867 940 |  | 1 867 940 | 2 445 316 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -10374,15 +10374,15 @@ Le ministère de la justice a acquis, sous la forme d’un crédit-bail immobili
 
 Cette acquisition a permis la mise en œuvre du projet de regroupement des services centraux du ministère (secrétariat général, direction des services judiciaires, direction de l’administration pénitentiaire, direction de la protection judiciaire de la jeunesse) dans le parc du Millénaire à partir de septembre 2015, et la relocalisation des directions normatives (direction des affaires civiles et du sceau, direction des affaires criminelles et des grâces) sur le site historique place Vendôme.
 
-<!-- tableau id=p272-t686 pages=272 unite="(en millions d’euros)" -->
-| AE CP | 2021 et années précédentes | 2022 | 2023 | 2024 | 2025 | 2026 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| Fonctionnement | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| Financement | 215,53 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 215,53 |
-| + | 71,50 | 13,33 | 13,56 | 13,79 | 14,03 | 89,32 | 215,53 |
+<!-- tableau id=p272-t686 pages=272 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2021 et années précédentes | 2022 | 2023 | 2024 | 2025 | 2026 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| + | CP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Fonctionnement | AE | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| + | CP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Financement | AE | 215,53 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 215,53 |
+| + | CP | 71,50 | 13,33 | 13,56 | 13,79 | 14,03 | 89,32 | 215,53 |
 <!-- /tableau -->
 
 <!-- p. 273 -->

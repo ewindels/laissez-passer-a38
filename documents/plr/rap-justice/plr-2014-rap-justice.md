@@ -2386,15 +2386,15 @@ La ligne « Autres » intègre les risques maladie, les allocations d'éducation
 
 La construction du futur palais de justice de Paris répond, d’une part, à l’éclatement actuel des services du tribunal de grande instance de Paris, dispersé sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Le bâtiment du futur palais de justice de Paris accueillera le tribunal de grande instance de Paris, le service du procureur financier à compétence nationale, le tribunal de police, les tribunaux d’instance parisiens, les services de l’officier du ministère public.
 
-<!-- tableau id=p057-t662 pages=57 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 986 | 986 | 0 | 0 | 0 | -97 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 726 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 959 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 959 |
-| Financement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 643 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 643 |
+<!-- tableau id=p057-t662 pages=57 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 986 | 986 | 0 | 0 | 0 | -97 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 726 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 959 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 959 |
+| Financement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 643 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 643 |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -2408,15 +2408,15 @@ Le début de l’année 2015 marquera le lancement des travaux de gros-œuvre. L
 
 Le projet de construction du futur palais de justice de Caen consiste à reloger le tribunal de grande instance et le tribunal d’instance dans un bâtiment à construire sur le site de la presqu’île à Caen, compte tenu de la situation d’urgence due à l’importante dégradation du palais Fontette, bâtiment du 18 è siècle, qui abrite actuellement le tribunal de grande instance de Caen.
 
-<!-- tableau id=p058-t352 pages=58 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 43 | 43 | 0 | 0 | 0 | -3 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 34 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 54 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 54 |
-| Financement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 33 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 33 |
+<!-- tableau id=p058-t352 pages=58 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 43 | 43 | 0 | 0 | 0 | -3 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 34 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 54 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 54 |
+| Financement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 33 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 33 |
 <!-- /tableau -->
 
 À la signature du contrat de partenariat public privé intervenue le 18 décembre 2012, la somme de 43,1 M€ d’autorisations d’engagement a été engagée. Les premiers versements de crédits de paiement interviendron t au 3è et 4è trimestre 2015 (31 août et 30 novembre 2015), à la suite de la prise de possession du bâtiment prévue le 16 juillet 2015. À la suite de la fixation contractuelle des taux du contrat de partenariat, intervenue le 21 janvier 2014, un retrait de 3,0 M€ d’autorisations d’engagement a été effectué, ramenant la somme des autorisations d’engagement du contrat de partenariat à 4,1 M€. À compter de la date de prise de possession prévue le 16 juillet 2015, une partie des autorisations d’engagement (4,0 M€) bien que restant actuellement engagée, sera retraitée et ne fera donc pas l’objet d’une couverture en CP (cf. la partie « suivi des crédits de paiement associés à la consommation des autorisations d’engagements (hors titre 2) »).
@@ -11091,19 +11091,19 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p273-t442 pages=273 -->
+<!-- tableau id=p273-t442 pages=273 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| APIJ - Agence publique pour l'immobilier de la Justice |  | 109 111 | 2 1 | 2 1 |  | 109 109 | 2 2 | 2 2 |  | 109 108 | 2 2 | 2 2 |
-| + | 0 |  |  |  |  |  |  |  |  |  |  |  |
-| EPPJP - Etablissement Public du Palais de Justice de Paris |  | 0 0 | 0 0 | 0 0 |  | 0 0 | 0 0 | 0 0 |  | 0 0 | 0 0 | 0 0 |
-|  | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
-| Mission de recherche "Droit et Justice" |  | 0 1 | 0 0 | 0 0 |  | 1 1 | 0 0 | 0 0 |  | 0 0 | 0 0 | 0 0 |
-|  | 4 |  |  |  | 4 |  |  |  | 3 |  |  |  |
-| Total ETP Total ETPT |  | 109 112 | 2 1 | 2 1 |  | 110 110 | 2 2 | 2 2 |  | 109 108 | 2 2 | 2 2 |
-| + | 4 |  |  |  | 4 |  |  |  | 3 |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| APIJ - Agence publique pour l'immobilier de la Justice | ETP |  | 109 111 | 2 1 | 2 1 |  | 109 109 | 2 2 | 2 2 |  | 109 108 | 2 2 | 2 2 |
+| + | ETPT | 0 |  |  |  |  |  |  |  |  |  |  |  |
+| EPPJP - Etablissement Public du Palais de Justice de Paris | ETP |  | 0 0 | 0 0 | 0 0 |  | 0 0 | 0 0 | 0 0 |  | 0 0 | 0 0 | 0 0 |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
+| Mission de recherche "Droit et Justice" | ETP |  | 0 1 | 0 0 | 0 0 |  | 1 1 | 0 0 | 0 0 |  | 0 0 | 0 0 | 0 0 |
+| + | ETPT | 4 |  |  |  | 4 |  |  |  | 3 |  |  |  |
+| Total ETP Total ETPT | ETP |  | 109 112 | 2 1 | 2 1 |  | 110 110 | 2 2 | 2 2 |  | 109 108 | 2 2 | 2 2 |
+| + | ETPT | 4 |  |  |  | 4 |  |  |  | 3 |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.

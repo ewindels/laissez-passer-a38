@@ -355,17 +355,17 @@ Seul le premier indicateur est retenu au niveau de la mission.
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p014-t249 pages=14 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 303 – Immigration et asile | 1 324 534 853 | 1 319 832 079 |  | 1 319 832 079 | 1 558 528 486 |
-| + | 1 415 637 192 | 1 410 934 418 |  | 1 410 934 418 | 1 461 546 851 |
-| › Autres dépenses (Hors titre 2) | 1 324 534 853 | 1 319 832 079 |  | 1 319 832 079 | 1 558 528 486 |
-| + | 1 415 637 192 | 1 410 934 418 |  | 1 410 934 418 | 1 461 546 851 |
-| 104 – Intégration et accès à la nationalité française | 433 267 416 | 430 899 578 | -9 656 530 | 421 243 048 | 438 660 818 |
-| + | 433 328 747 | 430 960 909 | -9 656 530 | 421 304 379 | 438 722 149 |
-| › Autres dépenses (Hors titre 2) | 433 267 416 | 430 899 578 | -9 656 530 | 421 243 048 | 438 660 818 |
-| + | 433 328 747 | 430 960 909 | -9 656 530 | 421 304 379 | 438 722 149 |
+<!-- tableau id=p014-t249 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 303 – Immigration et asile | AE | 1 324 534 853 | 1 319 832 079 |  | 1 319 832 079 | 1 558 528 486 |
+| + | CP | 1 415 637 192 | 1 410 934 418 |  | 1 410 934 418 | 1 461 546 851 |
+| › Autres dépenses (Hors titre 2) | AE | 1 324 534 853 | 1 319 832 079 |  | 1 319 832 079 | 1 558 528 486 |
+| + | CP | 1 415 637 192 | 1 410 934 418 |  | 1 410 934 418 | 1 461 546 851 |
+| 104 – Intégration et accès à la nationalité française | AE | 433 267 416 | 430 899 578 | -9 656 530 | 421 243 048 | 438 660 818 |
+| + | CP | 433 328 747 | 430 960 909 | -9 656 530 | 421 304 379 | 438 722 149 |
+| › Autres dépenses (Hors titre 2) | AE | 433 267 416 | 430 899 578 | -9 656 530 | 421 243 048 | 438 660 818 |
+| + | CP | 433 328 747 | 430 960 909 | -9 656 530 | 421 304 379 | 438 722 149 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
