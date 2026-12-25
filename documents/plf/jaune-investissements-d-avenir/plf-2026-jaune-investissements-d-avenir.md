@@ -1327,35 +1327,31 @@ Le montant total cumulé sur la période 2011-2024 pour l’ensemble des retours
 <!-- entete-page: PLF 2026 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 43 -->
 
 <!-- tableau id=p045-t114 pages=45 -->
-| 2024 | Prévision exercice 2025* (A+B) 28 842 130 49 496 453 49 496 453 39 177 149 10 319 304 28 842 130 49 496 453 49 496 453 39 177 149 10 319 304 - 12 041 733 807 536 548 732 548 732 548 732 - - - 231 105 806 290 570 381 290 570 381 146 048 017 144 522 364 170 516 770 375 278 012 65 479 974 79 177 870 73 449 877 3 031 029 70 418 848 5 727 992 71 867 962 71 387 394 192 388 206 103 869 427 29 964 213 73 905 214 88 518 778 303 410 050 822 772 612 532 612 532 414 230 198 302 195 467 701 243 203 496 243 203 496 74 687 426 168 516 070 - 186 771 161 2025 › Prévision 01/01/25-31/12/25 (A+B+C) |  | Execution 01/01/25-30/06/25 (A) | PIA 1/2/3 prévision 01/07/25-31/12/25 (B) | Prévision FR2030 01/07/25-31/12/25 ** (C ) (pour information) | 2026 › Prévision 01/01/26-31/12/26 |
-| --- | --- | --- | --- | --- | --- | --- |
-| ADEME | 49 496 453 |  |  |  |  | 12 041 733 12 041 733 375 278 012 71 867 962 303 410 050 186 771 161 |
-| › Remboursements d'avances remboursables | 49 496 453 |  |  |  | - |  |
-| ANRU | 548 732 |  |  |  | - |  |
-| › Produits de cession et assimilés | 90 946 |  |  |  | 170 516 770 |  |
-| › Remboursements d'avances remboursables 70 000 |  |  |  |  |  |  |
-| › Reversement d’intérêts sur comptes bloqués | 457 786 |  |  |  |  |  |
-| BPI | 290 570 381 |  |  |  |  |  |
-|  | 367 846 |  |  |  |  |  |
-| Produits de cession et assimilés | 79 177 870 |  |  |  | 5 727 992 |  |
-| Remboursements d'avances remboursables | 192 388 206 |  |  |  | 88 518 778 76 270 000 |  |
-| Remboursements de prets | 112 270 699 |  |  |  |  |  |
-| Reversement d’intérêts sur comptes bloqués | 612 532 |  |  |  |  |  |
-| CDC | 243 203 496 |  |  |  | - |  |
-| › Dividendes et produits assimilés 171 713 592 | 210 470 830 | 210 470 830 | 59 536 198 | 150 934 632 |  | 157 965 509 |
-| › Remboursements de prets 19 080 027 | 21 227 728 | 21 227 728 | 8 950 975 | 12 276 753 |  | 23 362 997 |
-| › Reversement d’intérêts sur |  |  |  |  |  |  |
-| › comptes bloqués 4 674 082 | 11 504 938 | 11 504 938 | 6 200 253 | 5 304 685 |  | 5 442 656 |
-| CNES 450 584 | 604 758 | 604 758 | 604 758 |  |  | 260 824 |
-| › Autres produits (redevances, |  |  |  |  |  |  |
-| › royalties et autres recettes) 450 584 | 604 758 | 604 758 | 604 758 | - |  | 260 824 |
-| FAM 3 200 732 | 7 104 884 | 7 104 884 | 2 247 900 | 4 856 984 |  | 2 069 677 |
-| › Autres produits (redevances, |  |  |  |  |  |  |
-| › royalties et autres recettes) 3 200 732 | 7 104 884 | 7 104 884 | 2 247 900 | 4 856 984 |  | 2 069 677 |
-| ONERA 55 386 936 | 55 328 014 | 55 327 014 | 59 266 | 55 267 748 |  | 29 685 191 |
-| › Remboursements d'avances |  |  |  |  |  |  |
-| › remboursables 55 386 936 | 55 328 014 | 55 327 014 | 59 266 | 55 267 748 |  | 29 685 191 |
-| Total général 515 261 425 | 817 373 489 | 646 855 718 | 151 203 303 | 383 482 471 | 170 516 770 | 708 907 253 |
+|  | 2024 | 2025 › Prévision 01/01/25-31/12/25 (A+B+C) | 2025 › Prévision exercice 2025* (A+B) | 2025 › Execution 01/01/25-30/06/25 (A) | 2025 › PIA 1/2/3 prévision 01/07/25-31/12/25 (B) | 2025 › Prévision FR2030 01/07/25-31/12/25 ** (C ) (pour information) | 2026 › Prévision 01/01/26-31/12/26 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ADEME | 28 842 130 | 49 496 453 | 49 496 453 | 39 177 149 | 10 319 304 |  | 12 041 733 |
+| › Remboursements d'avances remboursables | 28 842 130 | 49 496 453 | 49 496 453 | 39 177 149 | 10 319 304 | - | 12 041 733 |
+| ANRU | 807 536 | 548 732 | 548 732 | 548 732 | - | - |  |
+| › Produits de cession et assimilés | 196 541 | 90 946 | 90 946 | 90 946 |  |  |  |
+| › Remboursements d'avances remboursables | 70 000 |  | - |  |  |  |  |
+| › Reversement d’intérêts sur comptes bloqués | 540 995 | 457 786 | 457 786 | 457 786 |  |  |  |
+| BPI | 231 105 806 | 290 570 381 | 290 570 381 | 146 048 017 | 144 522 364 | 170 516 770 | 375 278 012 |
+| › Dividendes et produits assimilés | 128 315 | 367 846 | 367 846 | 367 846 | - |  |  |
+| › Produits de cession et assimilés | 65 479 974 | 79 177 870 | 73 449 877 | 3 031 029 | 70 418 848 | 5 727 992 | 71 867 962 |
+| › Remboursements d'avances remboursables | 71 387 394 | 192 388 206 | 103 869 427 | 29 964 213 | 73 905 214 | 88 518 778 | 303 410 050 |
+| › Remboursements de prets | 93 287 350 | 112 270 699 | 112 270 699 | 112 270 699 |  | 76 270 000 |  |
+| › Reversement d’intérêts sur comptes bloqués | 822 772 | 612 532 | 612 532 | 414 230 | 198 302 |  |  |
+| CDC | 195 467 701 | 243 203 496 | 243 203 496 | 74 687 426 | 168 516 070 | - | 186 771 161 |
+| › Dividendes et produits assimilés | 171 713 592 | 210 470 830 | 210 470 830 | 59 536 198 | 150 934 632 |  | 157 965 509 |
+| › Remboursements de prets | 19 080 027 | 21 227 728 | 21 227 728 | 8 950 975 | 12 276 753 |  | 23 362 997 |
+| › Reversement d’intérêts sur comptes bloqués | 4 674 082 | 11 504 938 | 11 504 938 | 6 200 253 | 5 304 685 |  | 5 442 656 |
+| CNES | 450 584 | 604 758 | 604 758 | 604 758 |  |  | 260 824 |
+| › Autres produits (redevances, royalties et autres recettes) | 450 584 | 604 758 | 604 758 | 604 758 | - |  | 260 824 |
+| FAM | 3 200 732 | 7 104 884 | 7 104 884 | 2 247 900 | 4 856 984 |  | 2 069 677 |
+| › Autres produits (redevances, royalties et autres recettes) | 3 200 732 | 7 104 884 | 7 104 884 | 2 247 900 | 4 856 984 |  | 2 069 677 |
+| ONERA | 55 386 936 | 55 328 014 | 55 327 014 | 59 266 | 55 267 748 |  | 29 685 191 |
+| › Remboursements d'avances remboursables | 55 386 936 | 55 328 014 | 55 327 014 | 59 266 | 55 267 748 |  | 29 685 191 |
+| Total général | 515 261 425 | 817 373 489 | 646 855 718 | 151 203 303 | 383 482 471 | 170 516 770 | 708 907 253 |
 <!-- /tableau -->
 
 Par ailleurs, l’année 2025 serait marquée par la remontée au budget général des dotations non consommables (DNC) non dévolues, dont la convention arrive à échéance au 31/12/2025, dans l’hypothèse où la remontée serait effectivement rattachée à l’exercice 2025. Le montant évalué de recettes, au 30 juin 2025, s’élève à 6 852 M€ (inclut la dévolution à venir pour Paris Saclay à hauteur de 92 M€).
@@ -1874,30 +1870,24 @@ o AAP « Industrie Zéro Fossile Volet 1 (BCIAT) » : production de chaleur bas 
 
 o AAP « Industrie Zéro Fossile Volet 2 (DECARB IND) » : efficacité énergétique et décarbonation des procédés.
 
-<!-- tableau id=p062-t760 pages=62 -->
 o AAP « Industrie Zéro Fossile Volet 3 (DECARB FLASH) » : déploiement rapide de la décarbonation dans les entreprises industrielles au moyen d’achat d’équipements bas carbone.
 
+<!-- tableau id=p062-t760 pages=62-63 -->
 | Action | Enveloppe (M€) | Engagé au 30/06/2025 (M€) | Taux d’engagement |
 | --- | --- | --- | --- |
 | PEPR | 70 | 52 | 74% |
+| AAP "Maturation - Pré-maturation" | 30 | 22 | 73% |
+| AAP "DEMIBac" | 110 | 34 | 31% |
+| AAP "IBAC PME" | 10 | 6 | 55% |
+| AAP "SOLINBac" | 27 | 27 | 100% |
+| AAP "ZIBac" | 175 | 35 | 20% |
+| Décarbonation de grands projets (« Industrie zéro fossile ») | 4 038 | 1 389 | 34% |
+| Autres - études de faisabilité | 26 | - | 0% |
+| Total | 4 486 | 1 565 | 35% |
 <!-- /tableau -->
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2026 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 61 -->
-
-<!-- tableau id=p063-t114 pages=63 -->
-|  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| AAP "Maturation - Pré-maturation" |  |  | 30 |  | 22 |  | 73% |
-|  | AAP "DEMIBac" |  | 110 |  | 34 |  | 31% |
-| AAP "IBAC PME" |  |  | 10 |  | 6 |  | 55% |
-|  | AAP "SOLINBac" |  | 27 |  | 27 |  | 100% |
-| AAP "ZIBac" |  |  | 175 |  | 35 |  | 20% |
-| › | Décarbonation de grands projets | 4 038 |  | 1 389 |  | 34% |  |
-| › | (« Industrie zéro fossile ») |  |  |  |  |  |  |
-| Autres - études de faisabilité |  |  | 26 |  | - |  | 0% |
-|  | Total |  | 4 486 |  | 1 565 |  | 35% |
-<!-- /tableau -->
 
 ### Le déploiement de la stratégie de décarbonation de l’industrie s’est poursuivi à partir de 2023 avec le lancement de nouveaux dispositifs pour accélérer la décarbonation des entreprises industrielles, dont les 50 sites :
 

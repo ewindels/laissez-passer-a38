@@ -3251,74 +3251,56 @@ Résultats des fonds de garantie au 31 décembre 2025 (k€)
 
 ##### Situation comptable des fonds de garantie Région au 31 décembre 2025 (k€)
 
-Soldes des fonds de garantie au 31 décembre
-
-Soldes des fonds de garantie au 31 décembre
-
-Clients Commissions perçues d'avance
-
-2024 Dotations Remboursements et
-
-Contentieux et intérêts à payer
-
-Actifs comptables des
-
-Fonds de garantie
-
-redéploiements Résultats
-
-fonds de garantie
-
-2025
+<!-- tableau id=p091-t036 pages=90-91 -->
+| Fonds de garantie | Soldes des fonds de garantie au 31 décembre 2024 | Dotations | Remboursements et redéploiements | Résultats | Soldes des fonds de garantie au 31 décembre 2025 | Contentieux et intérêts à payer | Clients Commissions perçues d'avance | Actifs comptables des fonds de garantie |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Midi-Pyrénées | 9 600 | 0 | 0 | 2 | 9 602 | 1 060 | 27 | 10 689 |
+| Région Haut-Rhin | 43 | 0 | 0 | 9 | 52 | 55 | 0 | 107 |
+| Région PACA | 16 200 | 0 | -616 | 75 | 15 659 | 4 108 | -15 | 19 752 |
+| Auvergne | 1 151 | 0 | 0 | 19 | 1 170 | 547 | -13 | 1 704 |
+| Pays de loire | 32 402 | 3 352 | -12 617 | -1 566 | 21 571 | 6 294 | 463 | 28 328 |
+| Poitou-Charentes | 1 936 | 0 | 0 | 89 | 2 025 | 561 | -22 | 2 564 |
+| Champagne-Ardenne | 1 070 | 0 | 0 | 11 | 1 081 | 716 | -3 | 1 794 |
+| Seine et Marne | 282 | 0 | 0 | 4 | 286 | 6 | 0 | 292 |
+| Gironde fac33 | 61 | 0 | 0 | 1 | 62 | 48 | 0 | 110 |
+| Picardie | 2 558 | 0 | -483 | -24 | 2 051 | 616 | 1 | 2 668 |
+| Région Centre | 3 785 | 0 | 0 | -94 | 3 691 | 1 284 | -11 | 4 964 |
+| Centre-Val de Loire | 4 330 | 0 | 0 | -869 | 3 461 | 1 722 | 282 | 5 465 |
+| Lorraine | 9 759 | 0 | 0 | 126 | 9 885 | 2 498 | 20 | 12 403 |
+| Corse | 6 024 | 0 | -4 541 | 65 | 1 548 | 645 | 13 | 2 206 |
+| Alsace | 1 280 | 0 | 0 | 10 | 1 290 | 529 | 0 | 1 819 |
+| Haute-Normandie | 4 632 | 0 | -565 | -7 | 4 060 | 662 | -4 | 4 718 |
+| Franche-Comté | 3 850 | 0 | -2 063 | 81 | 1 868 | 1 025 | 1 | 2 894 |
+| Moselle | 50 | 0 | 0 | 0 | 50 | 33 | 0 | 83 |
+| Ile-de-France | 87 068 | 0 | 0 | -9 805 | 77 263 | 73 094 | 8 279 | 158 636 |
+| Sarthe | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Aquitaine | 2 492 | 0 | 0 | 24 | 2 516 | 316 | 3 | 2 835 |
+| Paris | 5 494 | 0 | -5 227 | 136 | 403 | 403 | 3 | 809 |
+| Basse-Normandie | 7 617 | 0 | -2 557 | 10 | 5 070 | 1 830 | 1 | 6 901 |
+| Languedoc-Roussillon | 1 462 | 0 | 0 | -6 | 1 456 | 479 | -1 | 1 934 |
+| Région Bas-Rhin | 1 631 | 0 | 0 | 24 | 1 655 | 72 | 0 | 1 727 |
+| Région Bretagne | 18 962 | 0 | 0 | -457 | 18 505 | 4 468 | 392 | 23 365 |
+| Bourgogne | 2 392 | 0 | -1 422 | 34 | 1 004 | 614 | -7 | 1 611 |
+| Nord-Pas-de-calais | 5 336 | 0 | -2 439 | -482 | 2 415 | 3 591 | -31 | 5 975 |
+| Rhône-Alpes | 7 039 | 0 | 0 | 421 | 7 460 | 2 075 | -85 | 9 450 |
+| Limousin | 3 376 | 0 | 0 | 116 | 3 492 | 595 | 7 | 4 094 |
+| Assurance des fds reg | 60 172 | 74 | 0 | 2 833 | 63 079 | 0 | 0 | 63 079 |
+| Fip Franche-Comté | 330 | 0 | 0 | 1 | 331 | 0 | 0 | 331 |
+| Rhône-Alpes FRERA | 150 | 0 | 0 | 126 | 276 | 168 | -3 | 441 |
+| Hauts-de-France | 18 689 | 2 100 | 7 524 | -2 577 | 25 736 | 8 538 | 1 297 | 35 571 |
+| Normandie | 4 300 | 900 | 6 122 | -473 | 10 849 | 2 070 | 256 | 13 175 |
+| Auvergne Rhône-Alpes | 23 509 | 0 | 0 | -2 926 | 20 583 | 6 532 | 1 643 | 28 758 |
+| Occitanie | 13 535 | 0 | 0 | -1 364 | 12 171 | 5 547 | 715 | 18 433 |
+| Bourgogne Franche-Comté | 8 979 | 265 | 3 485 | -1 705 | 11 024 | 3 746 | 461 | 15 231 |
+| Grand Est | 11 829 | 0 | 3 000 | -383 | 14 446 | 2 126 | 522 | 17 094 |
+| Nouvelle Aquitaine | 13 995 | 0 | 0 | -2 793 | 11 202 | 7 418 | 1 252 | 19 872 |
+| Réunion | 977 | 0 | 0 | 17 | 994 | 146 | 41 | 1 181 |
+| Guadeloupe | 9 548 | 0 | 0 | 189 | 9 737 | 558 | 0 | 10 295 |
+| Total | 407 895 | 6 691 | -12 399 | -21 108 | 381 079 | 146 795 | 15 484 | 543 358 |
+<!-- /tableau -->
 
 <!-- p. 91 -->
 <!-- pied-page: 91 -->
-
-<!-- tableau id=p091-t036 pages=91 -->
-|  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Région PACA | 16 200 | 0 | -616 | 75 | 15 659 | 4 108 | -15 |
-| Auvergne | 1 151 | 0 | 0 | 19 | 1 170 | 547 | -13 |
-| Pays de loire | 32 402 | 3 352 | -12 617 | -1 566 | 21 571 | 6 294 | 463 |
-| Poitou-Charentes | 1 936 | 0 | 0 | 89 | 2 025 | 561 | -22 |
-| Champagne-Ardenne | 1 070 | 0 | 0 | 11 | 1 081 | 716 | -3 |
-| Seine et Marne | 282 | 0 | 0 | 4 | 286 | 6 | 0 |
-| Gironde fac33 | 61 | 0 | 0 | 1 | 62 | 48 | 0 |
-| Picardie | 2 558 | 0 | -483 | -24 | 2 051 | 616 | 1 |
-| Région Centre | 3 785 | 0 | 0 | -94 | 3 691 | 1 284 | -11 |
-| Centre-Val de Loire | 4 330 | 0 | 0 | -869 | 3 461 | 1 722 | 282 |
-| Lorraine | 9 759 | 0 | 0 | 126 | 9 885 | 2 498 | 20 |
-| Corse | 6 024 | 0 | -4 541 | 65 | 1 548 | 645 | 13 |
-| Alsace | 1 280 | 0 | 0 | 10 | 1 290 | 529 | 0 |
-| Haute-Normandie | 4 632 | 0 | -565 | -7 | 4 060 | 662 | -4 |
-| Franche-Comté | 3 850 | 0 | -2 063 | 81 | 1 868 | 1 025 | 1 |
-| Moselle | 50 | 0 | 0 | 0 | 50 | 33 | 0 |
-| Ile-de-France | 87 068 | 0 | 0 | -9 805 | 77 263 | 73 094 | 8 279 |
-| Sarthe | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Aquitaine | 2 492 | 0 | 0 | 24 | 2 516 | 316 | 3 |
-| Paris | 5 494 | 0 | -5 227 | 136 | 403 | 403 | 3 |
-| Basse-Normandie | 7 617 | 0 | -2 557 | 10 | 5 070 | 1 830 | 1 |
-| Languedoc-Roussillon | 1 462 | 0 | 0 | -6 | 1 456 | 479 | -1 |
-| Région Bas-Rhin | 1 631 | 0 | 0 | 24 | 1 655 | 72 | 0 |
-| Région Bretagne | 18 962 | 0 | 0 | -457 | 18 505 | 4 468 | 392 |
-| Bourgogne | 2 392 | 0 | -1 422 | 34 | 1 004 | 614 | -7 |
-| Nord-Pas-de-calais | 5 336 | 0 | -2 439 | -482 | 2 415 | 3 591 | -31 |
-| Rhône-Alpes | 7 039 | 0 | 0 | 421 | 7 460 | 2 075 | -85 |
-| Limousin | 3 376 | 0 | 0 | 116 | 3 492 | 595 | 7 |
-| Assurance des fds reg | 60 172 | 74 | 0 | 2 833 | 63 079 | 0 | 0 |
-| Fip Franche-Comté | 330 | 0 | 0 | 1 | 331 | 0 | 0 |
-| Rhône-Alpes FRERA | 150 | 0 | 0 | 126 | 276 | 168 | -3 |
-| Hauts-de-France | 18 689 | 2 100 | 7 524 | -2 577 | 25 736 | 8 538 | 1 297 |
-| Normandie | 4 300 | 900 | 6 122 | -473 | 10 849 | 2 070 | 256 |
-| Auvergne Rhône-Alpes | 23 509 | 0 | 0 | -2 926 | 20 583 | 6 532 | 1 643 |
-| Occitanie | 13 535 | 0 | 0 | -1 364 | 12 171 | 5 547 | 715 |
-| Bourgogne Franche-Comté | 8 979 | 265 | 3 485 | -1 705 | 11 024 | 3 746 | 461 |
-| Grand Est | 11 829 | 0 | 3 000 | -383 | 14 446 | 2 126 | 522 |
-| Nouvelle Aquitaine | 13 995 | 0 | 0 | -2 793 | 11 202 | 7 418 | 1 252 |
-| Réunion | 977 | 0 | 0 | 17 | 994 | 146 | 41 |
-| Guadeloupe | 9 548 | 0 | 0 | 189 | 9 737 | 558 | 0 |
-| Total | 407 895 | 6 691 | -12 399 | -21 108 | 381 079 | 146 795 | 15 484 |
-<!-- /tableau -->
 
 ##### Résultat des fonds de garantie Région au 31 décembre 2025
 

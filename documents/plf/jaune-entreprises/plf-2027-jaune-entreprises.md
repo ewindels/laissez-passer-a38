@@ -1741,8 +1741,7 @@ Annexe 3 : Liste des aides financières
 | Fonds national de Gestion des Risques en Agriculture (FNGRA) - dont cofinancement national PAC | ASP - Agence de services et de paiement; CCR (caisse centrale de réassurance) | Garantie | P1 | 280 |
 | Fonds de soutien du Cente National du Cinéma (CNC) - Avances | CNC - Centre national du cinéma et de l’image animée | Avances | P1 | 84 |
 | Assurance prospection | 114 - Appels en garantie de l’État (crédits évaluatifs) | Garantie | P1 | 72 |
-| Action Logement - Prêts personnes morales - HLM, entreprises (ex : prêts pour la construction et la réhabilitation de logements | Action Logement Services | Prêts | P2 |  |
-| sociaux et intermédiaires) |  |  |  | 63 |
+| Action Logement - Prêts personnes morales - HLM, entreprises (ex : prêts pour la construction et la réhabilitation de logements sociaux et intermédiaires) | Action Logement Services | Prêts | P2 | 63 |
 | Appels en garantie CDC (programme industriel confidentiel) | 114 - Appels en garantie de l’État (crédits évaluatifs) | Garantie | P1 | 25 |
 | Soutien à l’agriculture - Prêt relais OCM Viticulture | FranceAgriMer - Etablissement national des produits de l’agriculture et de la mer | Prêts | P1 | 14 |
 | Prêts participatifs relance et obligations relances (PPR-OR) | 114 - Appels en garantie de l’État (crédits évaluatifs) | Garantie | P1 | 11 |

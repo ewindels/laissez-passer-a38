@@ -1883,44 +1883,80 @@ En 2025, la France a bénéficié de 2,9 Md€ de paiements au titre de la rubri
 <!-- tableau id=p070-t097 pages=70 -->
 Retours par État membre en valeur absolue et en valeur relative en 2025
 
-| Total des retours en 2025 › Rang | Total des retours en 2025 › Pays | Total des retours en 2025 › Montant en M€ | Total des retours en 2025 › En % du total |  | Retours par habitant en 2025 › Rang | Retours par habitant en 2025 › Pays | Retours par habitant en 2025 › Montant en M€ | Retours par habitant en 2025 › €/hab |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | France | 2 894 | 14,3% |  | 1 | Luxembourg | 416 | 609,8 € |
-| 2 | Allemagne | 2 738 | 13,5% |  | 2 | Belgique | 2 208 | 185,8 € |
-| 3 | Belgique | 2 208 | 10,9% |  | 3 | Danemark | 763 | 127,3 € |
-| 4 | Italie | 2 115 | 10,5% |  | 4 | Estonie | 111 | 80,9 € |
-| 5 | Espagne | 1 864 | 9,2% |  | 5 | Chypre | 72 | 72,8 € |
-| 6 | Pays-Bas | 1 039 | 5,1% |  | 6 | Lettonie | 129 | 69,3 € |
-| 7 | Danemark | 763 | 3,8% |  | 7 | Finlande | 386 | 68,5 € |
-| 8 | Grèce | 490 | 2,4% |  | 8 | Irlande | 364 | 66,9 € |
-| 9 | Autriche | 472 | 2,3% |  | 9 | Pays-Bas | 1 039 | 57,6 € |
-| 10 | Luxembourg | 416 | 2,1% |  | 10 | Autriche | 472 | 51,3 € |
-| 11 | Suède | 390 | 1,9% |  | 11 | Slovénie | 105 | 49,1 € |
-| 12 | Finlande | 386 | 1,9% |  | 12 | Grèce | 490 | 47,2 € |
-| 13 | Irlande | 364 | 1,8% |  | 13 | France | 2 894 | 42,0 € |
-| 14 | Portugal | 297 | 1,5% |  | 14 | Espagne | 1 864 | 37,9 € |
-| 15 | Pologne | 237 | 1,2% |  | 15 | Suède | 390 | 36,8 € |
-| 16 | République tchèque | 232 | 1,1% |  | 16 | Italie | 2 115 | 35,9 € |
-| 17 | Roumanie | 157 | 0,8% |  | 17 | Allemagne | 2 738 | 32,8 € |
-| 18 | Lettonie | 129 | 0,6% |  | 18 | Portugal | 297 | 26,1 € |
-| 19 | Estonie | 111 | 0,5% |  | 19 | Lituanie | 70 | 24,3 € |
-| 20 | Slovénie | 105 | 0,5% |  | 20 | Malte | 13 | 23,1 € |
-| 21 | Hongrie | 96 | 0,5% |  | 21 | République tchèque | 232 | 21,2 € |
-| 22 | Slovaquie | 79 | 0,4% |  | 22 | Croatie | 57 | 14,7 € |
-| 23 | Chypre | 72 | 0,4% |  | 23 | Slovaquie | 79 | 14,6 € |
-| 24 | Lituanie | 70 | 0,3% |  | 24 | Hongrie | 96 | 10,1 € |
-| 25 | Bulgarie | 59 | 0,3% |  | 25 | Bulgarie | 59 | 9,2 € |
-| 26 | Croatie | 57 | 0,3% |  | 26 | Roumanie | 157 | 8,2 € |
-| 27 | Malte | 13 | 0,1% |  | 27 | Pologne | 237 | 6,5 € |
-| 28 | Royaume-Uni | 0 | 0,0% |  | 28 | Royaume-Uni | 0 | 0,0 € |
-| Total UE-27 |  | 17 849 | 88,3% |  | Total UE-27 |  | 17 849 | 39,6 € |
-| Moyenne UE-27 |  | 661 | 3,3% | Source : Commission européenne, Rapport financier 2025, Eurosta |  |  |  |  |
-| / | Etats tiers | 1 419 | 7,0% |  |  |  |  |  |
-| / | Autres | 957 | 4,7% |  |  |  |  |  |
-| Total |  | 20 225 | 100% |  |  |  |  |  |
+| Total des retours en 2025 › Rang | Total des retours en 2025 › Pays | Total des retours en 2025 › Montant en M€ | Total des retours en 2025 › En % du total |
+| --- | --- | --- | --- |
+| 1 | France | 2 894 | 14,3% |
+| 2 | Allemagne | 2 738 | 13,5% |
+| 3 | Belgique | 2 208 | 10,9% |
+| 4 | Italie | 2 115 | 10,5% |
+| 5 | Espagne | 1 864 | 9,2% |
+| 6 | Pays-Bas | 1 039 | 5,1% |
+| 7 | Danemark | 763 | 3,8% |
+| 8 | Grèce | 490 | 2,4% |
+| 9 | Autriche | 472 | 2,3% |
+| 10 | Luxembourg | 416 | 2,1% |
+| 11 | Suède | 390 | 1,9% |
+| 12 | Finlande | 386 | 1,9% |
+| 13 | Irlande | 364 | 1,8% |
+| 14 | Portugal | 297 | 1,5% |
+| 15 | Pologne | 237 | 1,2% |
+| 16 | République tchèque | 232 | 1,1% |
+| 17 | Roumanie | 157 | 0,8% |
+| 18 | Lettonie | 129 | 0,6% |
+| 19 | Estonie | 111 | 0,5% |
+| 20 | Slovénie | 105 | 0,5% |
+| 21 | Hongrie | 96 | 0,5% |
+| 22 | Slovaquie | 79 | 0,4% |
+| 23 | Chypre | 72 | 0,4% |
+| 24 | Lituanie | 70 | 0,3% |
+| 25 | Bulgarie | 59 | 0,3% |
+| 26 | Croatie | 57 | 0,3% |
+| 27 | Malte | 13 | 0,1% |
+| 28 | Royaume-Uni | 0 | 0,0% |
+| Total UE-27 |  | 17 849 | 88,3% |
+| Moyenne UE-27 |  | 661 | 3,3% |
+| / | Etats tiers | 1 419 | 7,0% |
+| / | Autres | 957 | 4,7% |
+| Total |  | 20 225 | 100% |
+<!-- /tableau -->
 
 Source : Commission européenne, Rapport financier 2025
+
+<!-- tableau id=p070-t097-x312 pages=70 -->
+| Retours par habitant en 2025 › Rang | Retours par habitant en 2025 › Pays | Retours par habitant en 2025 › Montant en M€ | Retours par habitant en 2025 › €/hab |
+| --- | --- | --- | --- |
+| 1 | Luxembourg | 416 | 609,8 € |
+| 2 | Belgique | 2 208 | 185,8 € |
+| 3 | Danemark | 763 | 127,3 € |
+| 4 | Estonie | 111 | 80,9 € |
+| 5 | Chypre | 72 | 72,8 € |
+| 6 | Lettonie | 129 | 69,3 € |
+| 7 | Finlande | 386 | 68,5 € |
+| 8 | Irlande | 364 | 66,9 € |
+| 9 | Pays-Bas | 1 039 | 57,6 € |
+| 10 | Autriche | 472 | 51,3 € |
+| 11 | Slovénie | 105 | 49,1 € |
+| 12 | Grèce | 490 | 47,2 € |
+| 13 | France | 2 894 | 42,0 € |
+| 14 | Espagne | 1 864 | 37,9 € |
+| 15 | Suède | 390 | 36,8 € |
+| 16 | Italie | 2 115 | 35,9 € |
+| 17 | Allemagne | 2 738 | 32,8 € |
+| 18 | Portugal | 297 | 26,1 € |
+| 19 | Lituanie | 70 | 24,3 € |
+| 20 | Malte | 13 | 23,1 € |
+| 21 | République tchèque | 232 | 21,2 € |
+| 22 | Croatie | 57 | 14,7 € |
+| 23 | Slovaquie | 79 | 14,6 € |
+| 24 | Hongrie | 96 | 10,1 € |
+| 25 | Bulgarie | 59 | 9,2 € |
+| 26 | Roumanie | 157 | 8,2 € |
+| 27 | Pologne | 237 | 6,5 € |
+| 28 | Royaume-Uni | 0 | 0,0 € |
+| Total UE-27 |  | 17 849 | 39,6 € |
 <!-- /tableau -->
+
+Source : Commission européenne, Rapport financier 2025, Eurostat
 
 En 2025, la France se situe, en montant, au premier rang des États bénéficiaires des politiques de compétitivité et d’innovation devant l’Allemagne. Elle perçoit un montant par habitant supérieur à la moyenne européenne (42,0 €/habitant contre 39,6 €/habitant pour la moyenne européenne).
 
@@ -2427,45 +2463,47 @@ Retours français au titre de la rubrique 2b (en M€) de 2021 à 2025
 <!-- tableau id=p086-t100 pages=86 -->
 Retours par État membre en valeur absolue et en valeur relative en 2025
 
-| Total des retours en 2025 › Rang | Total des retours en 2025 › Pays | Total des retours en 2025 › Montant en M€ | Total des retours en 2025 › Montant en M€ | En % du total | En % du total |
-| --- | --- | --- | --- | --- | --- |
-| 1 | France |  | 737 |  | 6,6% |
-| 2 | Italie |  | 720 |  | 6,4% |
-| 3 | Allemagne |  | 682 |  | 6,1% |
-| 4 | Belgique |  | 680 |  | 6,1% |
-| 5 | Pays-Bas |  | 351 |  | 3,1% |
-| 6 | Pologne |  | 271 |  | 2,4% |
-| 7 | Espagne |  | 268 |  | 2,4% |
-| 8 | Roumanie |  | 204 |  | 1,8% |
-| 9 | Suède |  | 178 |  | 1,6% |
-| 10 | Luxembourg |  | 166 |  | 1,5% |
-| 11 | Irlande |  | 166 |  | 1,5% |
-| 12 | Grèce |  | 163 |  | 1,5% |
-| 13 | Portugal |  | 157 |  | 1,4% |
-| 14 | Autriche |  | 143 |  | 1,3% |
-| 15 | Danemark |  | 113 |  | 1,0% |
-| 16 | Bulgarie |  | 113 |  | 1,0% |
-| 17 | Finlande |  | 108 |  | 1,0% |
-| 18 | République tchèque |  | 107 |  | 1,0% |
-| 19 | Hongrie |  | 101 |  | 0,9% |
-| 20 | Lituanie |  | 85 |  | 0,8% |
-| 21 | Chypre |  | 80 |  | 0,7% |
-| 22 | Slovaquie |  | 79 |  | 0,7% |
-| 23 | Croatie |  | 77 |  | 0,7% |
-| 24 | Slovénie |  | 71 |  | 0,6% |
-| 25 | Lettonie |  | 50 |  | 0,4% |
-| 26 | Estonie |  | 30 |  | 0,3% |
-| 27 | Malte |  | 29 |  | 0,3% |
-| 28 | Royaume-Uni |  | 0 |  | 0,0% |
-|  | Total UE-27 |  | 5 927 |  | 53,1% |
-|  | Moyenne UE-27 |  | 220 |  | 2,0% |
-| / | Etats tiers |  | 272 |  | 2,4% |
-| / | Autres |  | 4 973 |  | 44,5% |
-|  | Total |  | 11 172 |  | 100% |
+| Total des retours en 2025 › Rang | Total des retours en 2025 › Pays | Total des retours en 2025 › Montant en M€ | Total des retours en 2025 › En % du total |
+| --- | --- | --- | --- |
+| 1 | France | 737 | 6,6% |
+| 2 | Italie | 720 | 6,4% |
+| 3 | Allemagne | 682 | 6,1% |
+| 4 | Belgique | 680 | 6,1% |
+| 5 | Pays-Bas | 351 | 3,1% |
+| 6 | Pologne | 271 | 2,4% |
+| 7 | Espagne | 268 | 2,4% |
+| 8 | Roumanie | 204 | 1,8% |
+| 9 | Suède | 178 | 1,6% |
+| 10 | Luxembourg | 166 | 1,5% |
+| 11 | Irlande | 166 | 1,5% |
+| 12 | Grèce | 163 | 1,5% |
+| 13 | Portugal | 157 | 1,4% |
+| 14 | Autriche | 143 | 1,3% |
+| 15 | Danemark | 113 | 1,0% |
+| 16 | Bulgarie | 113 | 1,0% |
+| 17 | Finlande | 108 | 1,0% |
+| 18 | République tchèque | 107 | 1,0% |
+| 19 | Hongrie | 101 | 0,9% |
+| 20 | Lituanie | 85 | 0,8% |
+| 21 | Chypre | 80 | 0,7% |
+| 22 | Slovaquie | 79 | 0,7% |
+| 23 | Croatie | 77 | 0,7% |
+| 24 | Slovénie | 71 | 0,6% |
+| 25 | Lettonie | 50 | 0,4% |
+| 26 | Estonie | 30 | 0,3% |
+| 27 | Malte | 29 | 0,3% |
+| 28 | Royaume-Uni | 0 | 0,0% |
+| Total UE-27 |  | 5 927 | 53,1% |
+| Moyenne UE-27 |  | 220 | 2,0% |
+| / | Etats tiers | 272 | 2,4% |
+| / | Autres | 4 973 | 44,5% |
+| Total |  | 11 172 | 100% |
 <!-- /tableau -->
 
+Source : Commission européenne, Rapport financier 2025
+
 <!-- tableau id=p086-t100-x312 pages=86 -->
-| Retours par habitant en 2025 › Rang | Retours par habitant en 2025 › Pays | Retours par habitant en 2025 › Montant en M€ | €/hab |
+| Retours par habitant en 2025 › Rang | Retours par habitant en 2025 › Pays | Retours par habitant en 2025 › Montant en M€ | Retours par habitant en 2025 › €/hab |
 | --- | --- | --- | --- |
 | 1 | Luxembourg | 166 | 243,8 € |
 | 2 | Chypre | 80 | 81,7 € |
@@ -2495,12 +2533,10 @@ Retours par État membre en valeur absolue et en valeur relative en 2025
 | 26 | Pologne | 271 | 7,4 € |
 | 27 | Espagne | 268 | 5,4 € |
 | 28 | Royaume-Uni | 0 | 0,0 € |
-|  | Total UE-27 | 5 927 | 13,1 € |
+| Total UE-27 |  | 5 927 | 13,1 € |
 <!-- /tableau -->
 
 Source : Commission européenne, Rapport financier 2025, Eurostat
-
-Source : Commission européenne, Rapport financier 2025
 
 <!-- p. 87 -->
 <!-- entete-page: Partie 2 Les politiques de l’Union et évolution des retours français -->
@@ -2620,43 +2656,78 @@ Source : Commission européenne, Rapports financiers 2021 à 2025. *Les lignes "
 <!-- tableau id=p091-t270 pages=91 -->
 Retours par État membre en valeur absolue et en valeur relative en 2025
 
-| Total des retours en 2025 › Rang | Total des retours en 2025 › Pays | Total des retours en 2025 › Montant en M€ | Total des retours en 2025 › En % du total |  | Retours par habitant en 2025 › Rang | Retours par habitant en 2025 › Pays | Retours par habitant en 2025 › Montant en M€ | Retours par habitant en 2025 › €/hab |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Italie | 10 162 | 24,3% |  | 1 | Grèce | 3 612 | 348,3 € |
-| 2 | Espagne | 7 471 | 17,9% |  | 2 | Croatie | 1 064 | 274,8 € |
-| 3 | Grèce | 3 612 | 8,7% |  | 3 | Bulgarie | 1 470 | 228,3 € |
-| 4 | Pologne | 2 397 | 5,7% |  | 4 | Autriche | 1 998 | 217,3 € |
-| 5 | France | 2 244 | 5,4% |  | 5 | Chypre | 172 | 175,5 € |
-| 6 | Autriche | 1 998 | 4,8% |  | 6 | Italie | 10 162 | 172,4 € |
-| 7 | Bulgarie | 1 470 | 3,5% |  | 7 | Lettonie | 320 | 171,9 € |
-| 8 | Suède | 1 446 | 3,5% |  | 8 | Espagne | 7 471 | 152,1 € |
-| 9 | Belgique | 1 402 | 3,4% |  | 9 | Slovénie | 317 | 149,0 € |
-| 10 | Portugal | 1 338 | 3,2% |  | 10 | Suède | 1 446 | 136,6 € |
-| 11 | République tchèque | 1 321 | 3,2% |  | 11 | République tchèque | 1 321 | 121,1 € |
-| 12 | Pays-Bas | 1 129 | 2,7% |  | 12 | Finlande | 679 | 120,4 € |
-| 13 | Croatie | 1 064 | 2,6% |  | 13 | Belgique | 1 402 | 118,0 € |
-| 14 | Finlande | 679 | 1,6% |  | 14 15 | Portugal | 1 338 | 117,5 € |
-| 15 | Slovaquie | 557 | 1,3% |  |  | Slovaquie | 557 | 102,9 € |
-| 16 | Allemagne | 345 | 0,8% |  | 16 | Estonie | 117 | 85,4 € |
-| 17 | Lettonie | 320 | 0,8% |  | 17 | Pologne | 2 397 | 65,7 € |
-| 18 | Slovénie | 317 | 0,8% |  | 18 | Pays-Bas | 1 129 | 62,6 € |
-| 19 | Irlande | 292 | 0,7% |  | 19 | Malte | 34 | 59,9 € |
-| 20 | Chypre | 172 | 0,4% |  | 20 | Irlande | 292 | 53,7 € |
-| 21 | Danemark | 137 | 0,3% |  | 21 | France | 2 244 | 32,6 € |
-| 22 | Roumanie | 132 | 0,3% |  | 22 | Lituanie | 82 | 28,4 € |
-| 23 | Estonie | 117 | 0,3% |  | 23 | Danemark | 137 | 22,8 € |
-| 24 | Lituanie | 82 | 0,2% |  | 24 | Luxembourg | 12 | 17,6 € |
-| 25 | Malte | 34 | 0,1% |  | 25 | Roumanie | 132 | 6,9 € |
-| 26 | Luxembourg | 12 | 0,0% |  | 26 | Allemagne | 345 | 4,1 € |
-| 27 | Hongrie | 3 | 0,0% |  | 27 | Hongrie | 3 | 0,4 € |
-| Total UE-27 |  | 40 257 | 96,4% |  | Total UE-27 |  | 40 257 | 89,2 € |
-| Moyenne UE-27 |  | 1 491 | 3,6% | Source : Commission européenne, Rapport financier 2025, Eurostat |  |  |  |  |
-| Etats tiers |  | 53 | 0,1% |  |  |  |  |  |
-| Autres |  | 1 429 | 3,4% |  |  |  |  |  |
-| Total |  | 41 739 | 100% |  |  |  |  |  |
+| Total des retours en 2025 › Rang | Total des retours en 2025 › Pays | Total des retours en 2025 › Montant en M€ | Total des retours en 2025 › En % du total |
+| --- | --- | --- | --- |
+| 1 | Italie | 10 162 | 24,3% |
+| 2 | Espagne | 7 471 | 17,9% |
+| 3 | Grèce | 3 612 | 8,7% |
+| 4 | Pologne | 2 397 | 5,7% |
+| 5 | France | 2 244 | 5,4% |
+| 6 | Autriche | 1 998 | 4,8% |
+| 7 | Bulgarie | 1 470 | 3,5% |
+| 8 | Suède | 1 446 | 3,5% |
+| 9 | Belgique | 1 402 | 3,4% |
+| 10 | Portugal | 1 338 | 3,2% |
+| 11 | République tchèque | 1 321 | 3,2% |
+| 12 | Pays-Bas | 1 129 | 2,7% |
+| 13 | Croatie | 1 064 | 2,6% |
+| 14 | Finlande | 679 | 1,6% |
+| 15 | Slovaquie | 557 | 1,3% |
+| 16 | Allemagne | 345 | 0,8% |
+| 17 | Lettonie | 320 | 0,8% |
+| 18 | Slovénie | 317 | 0,8% |
+| 19 | Irlande | 292 | 0,7% |
+| 20 | Chypre | 172 | 0,4% |
+| 21 | Danemark | 137 | 0,3% |
+| 22 | Roumanie | 132 | 0,3% |
+| 23 | Estonie | 117 | 0,3% |
+| 24 | Lituanie | 82 | 0,2% |
+| 25 | Malte | 34 | 0,1% |
+| 26 | Luxembourg | 12 | 0,0% |
+| 27 | Hongrie | 3 | 0,0% |
+| Total UE-27 |  | 40 257 | 96,4% |
+| Moyenne UE-27 |  | 1 491 | 3,6% |
+| Etats tiers |  | 53 | 0,1% |
+| Autres |  | 1 429 | 3,4% |
+| Total |  | 41 739 | 100% |
+<!-- /tableau -->
 
 Source : Commission européenne, Rapport financier 2025
+
+<!-- tableau id=p091-t270-x310 pages=91 -->
+| Retours par habitant en 2025 › Rang | Retours par habitant en 2025 › Pays | Retours par habitant en 2025 › Montant en M€ | Retours par habitant en 2025 › €/hab |
+| --- | --- | --- | --- |
+| 1 | Grèce | 3 612 | 348,3 € |
+| 2 | Croatie | 1 064 | 274,8 € |
+| 3 | Bulgarie | 1 470 | 228,3 € |
+| 4 | Autriche | 1 998 | 217,3 € |
+| 5 | Chypre | 172 | 175,5 € |
+| 6 | Italie | 10 162 | 172,4 € |
+| 7 | Lettonie | 320 | 171,9 € |
+| 8 | Espagne | 7 471 | 152,1 € |
+| 9 | Slovénie | 317 | 149,0 € |
+| 10 | Suède | 1 446 | 136,6 € |
+| 11 | République tchèque | 1 321 | 121,1 € |
+| 12 | Finlande | 679 | 120,4 € |
+| 13 | Belgique | 1 402 | 118,0 € |
+| 14 | Portugal | 1 338 | 117,5 € |
+| 15 | Slovaquie | 557 | 102,9 € |
+| 16 | Estonie | 117 | 85,4 € |
+| 17 | Pologne | 2 397 | 65,7 € |
+| 18 | Pays-Bas | 1 129 | 62,6 € |
+| 19 | Malte | 34 | 59,9 € |
+| 20 | Irlande | 292 | 53,7 € |
+| 21 | France | 2 244 | 32,6 € |
+| 22 | Lituanie | 82 | 28,4 € |
+| 23 | Danemark | 137 | 22,8 € |
+| 24 | Luxembourg | 12 | 17,6 € |
+| 25 | Roumanie | 132 | 6,9 € |
+| 26 | Allemagne | 345 | 4,1 € |
+| 27 | Hongrie | 3 | 0,4 € |
+| Total UE-27 |  | 40 257 | 89,2 € |
 <!-- /tableau -->
+
+Source : Commission européenne, Rapport financier 2025, Eurostat
 
 En 2025, la France se situe, en montant, au cinquième rang des États bénéficiaires NextGenerationEU. Elle perçoit un montant par habitant inférieur à la moyenne européenne (32,6 €/habitant).
 
@@ -2883,43 +2954,78 @@ Si la France reste le premier Etat membre bénéficiaire de la PAC, cette situat
 <!-- tableau id=p100-t106 pages=100 -->
 Retours par État membre en valeur absolue et en valeur relative en 2025
 
-| Rang | Total des retours en 2025 pour la PAC › Pays | Total des retours en 2025 pour la PAC › Montant en M€ | Total des retours en 2025 pour la PAC › En % du total | Rang | Retours par habitant en 2025 pour la PAC › Pays | Retours par habitant en 2025 pour la PAC › Montant en M€ | Retours par habitant en 2025 pour la PAC › €/hab |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | France | 9 379 | 17,2% | 1 | Lituanie | 888 | 307,7 € |
-| 2 | Espagne | 6 928 | 12,7% | 2 | Irlande | 1 459 | 272,6 € |
-| 3 | Italie | 6 181 | 11,4% | 3 | Grèce | 2 434 | 234,6 € |
-| 4 | Allemagne | 6 013 | 11,1% | 4 | Lettonie | 412 | 219,3 € |
-| 5 | Pologne | 4 816 | 8,9% | 5 | Estonie | 267 | 194,6 € |
-| 6 | Roumanie | 3 029 | 5,6% | 6 | Bulgarie | 1 209 | 187,6 € |
-| 7 | Grèce | 2 434 | 4,5% | 7 | Croatie | 670 | 173,4 € |
-| 8 | Hongrie | 1 622 | 3,0% | 8 | Hongrie | 1 622 | 169,2 € |
-| 9 | Irlande | 1 459 | 2,7% | 9 | Danemark | 988 | 165,8 € |
-| 10 | Bulgarie | 1 209 | 2,2% | 10 | Slovaquie | 877 | 161,6 € |
-| 11 | Autriche | 1 162 | 2,1% | 11 | Roumanie | 3 029 | 158,9 € |
-| 12 | Portugal | 1 074 | 2,0% | 12 | Finlande | 842 | 150,2 € |
-| 13 | République tchèque | 1 055 | 1,9% | 13 | Espagne | 6 928 | 142,5 € |
-| 14 | Pays-Bas | 1 015 | 1,9% | 14 | France | 9 379 | 136,6 € |
-| 15 | Danemark | 988 | 1,8% | 15 | Pologne | 4 816 | 131,5 € |
-| 16 | Suède | 894 | 1,6% | 16 | Autriche | 1 162 | 126,9 € |
-| 17 | Lituanie | 888 | 1,6% | 17 | Slovénie | 237 | 111,5 € |
-| 18 | Slovaquie | 877 | 1,6% | 18 | Italie | 6 181 | 104,8 € |
-| 19 | Finlande | 842 | 1,5% | 19 | République tchèque | 1 055 | 96,7 € |
-| 20 | Belgique | 731 | 1,3% | 20 | Chypre | 93 | 96,0 € |
-| 21 | Croatie | 670 | 1,2% | 21 | Portugal | 1 074 | 95,9 € |
-| 22 | Lettonie | 412 | 0,8% | 22 | Malte | 51 | 90,6 € |
-| 23 | Estonie | 267 | 0,5% | 23 | Suède | 894 | 84,7 € |
-| 24 | Slovénie | 237 | 0,4% | 24 | Luxembourg | 49 | 73,3 € |
-| 25 | Chypre | 93 | 0,2% | 25 | Allemagne | 6 013 | 72,0 € |
-| 26 | Malte | 51 | 0,1% | 26 | Belgique | 731 | 61,8 € |
-| 27 | Luxembourg | 49 | 0,1% | 27 | Pays-Bas | 1 015 | 56,6 € |
-|  | Total UE-27 | 54 375 | 100,0% |  | Total UE-27 | 54 375 | 120,8 € |
-|  | Moyenne UE-27 | 2 014 |  | Source : Commission européenne, rapport financier 2025 |  |  |  |
-| / | Etats tiers | 9 | 0,0% |  |  |  |  |
-| / | Autres | 3 | 0,0% |  |  |  |  |
-|  | Total | 54 387 | 100% |  |  |  |  |
+| Total des retours en 2025 pour la PAC › Rang | Total des retours en 2025 pour la PAC › Pays | Total des retours en 2025 pour la PAC › Montant en M€ | Total des retours en 2025 pour la PAC › En % du total |
+| --- | --- | --- | --- |
+| 1 | France | 9 379 | 17,2% |
+| 2 | Espagne | 6 928 | 12,7% |
+| 3 | Italie | 6 181 | 11,4% |
+| 4 | Allemagne | 6 013 | 11,1% |
+| 5 | Pologne | 4 816 | 8,9% |
+| 6 | Roumanie | 3 029 | 5,6% |
+| 7 | Grèce | 2 434 | 4,5% |
+| 8 | Hongrie | 1 622 | 3,0% |
+| 9 | Irlande | 1 459 | 2,7% |
+| 10 | Bulgarie | 1 209 | 2,2% |
+| 11 | Autriche | 1 162 | 2,1% |
+| 12 | Portugal | 1 074 | 2,0% |
+| 13 | République tchèque | 1 055 | 1,9% |
+| 14 | Pays-Bas | 1 015 | 1,9% |
+| 15 | Danemark | 988 | 1,8% |
+| 16 | Suède | 894 | 1,6% |
+| 17 | Lituanie | 888 | 1,6% |
+| 18 | Slovaquie | 877 | 1,6% |
+| 19 | Finlande | 842 | 1,5% |
+| 20 | Belgique | 731 | 1,3% |
+| 21 | Croatie | 670 | 1,2% |
+| 22 | Lettonie | 412 | 0,8% |
+| 23 | Estonie | 267 | 0,5% |
+| 24 | Slovénie | 237 | 0,4% |
+| 25 | Chypre | 93 | 0,2% |
+| 26 | Malte | 51 | 0,1% |
+| 27 | Luxembourg | 49 | 0,1% |
+| Total UE-27 |  | 54 375 | 100,0% |
+| Moyenne UE-27 |  | 2 014 |  |
+| / | Etats tiers | 9 | 0,0% |
+| / | Autres | 3 | 0,0% |
+| Total |  | 54 387 | 100% |
 <!-- /tableau -->
 
 Source : Commission européenne, rapport financier 2025
+
+<!-- tableau id=p100-t106-x317 pages=100 -->
+| Retours par habitant en 2025 pour la PAC › Rang | Retours par habitant en 2025 pour la PAC › Pays | Retours par habitant en 2025 pour la PAC › Montant en M€ | Retours par habitant en 2025 pour la PAC › €/hab |
+| --- | --- | --- | --- |
+| 1 | Lituanie | 888 | 307,7 € |
+| 2 | Irlande | 1 459 | 272,6 € |
+| 3 | Grèce | 2 434 | 234,6 € |
+| 4 | Lettonie | 412 | 219,3 € |
+| 5 | Estonie | 267 | 194,6 € |
+| 6 | Bulgarie | 1 209 | 187,6 € |
+| 7 | Croatie | 670 | 173,4 € |
+| 8 | Hongrie | 1 622 | 169,2 € |
+| 9 | Danemark | 988 | 165,8 € |
+| 10 | Slovaquie | 877 | 161,6 € |
+| 11 | Roumanie | 3 029 | 158,9 € |
+| 12 | Finlande | 842 | 150,2 € |
+| 13 | Espagne | 6 928 | 142,5 € |
+| 14 | France | 9 379 | 136,6 € |
+| 15 | Pologne | 4 816 | 131,5 € |
+| 16 | Autriche | 1 162 | 126,9 € |
+| 17 | Slovénie | 237 | 111,5 € |
+| 18 | Italie | 6 181 | 104,8 € |
+| 19 | République tchèque | 1 055 | 96,7 € |
+| 20 | Chypre | 93 | 96,0 € |
+| 21 | Portugal | 1 074 | 95,9 € |
+| 22 | Malte | 51 | 90,6 € |
+| 23 | Suède | 894 | 84,7 € |
+| 24 | Luxembourg | 49 | 73,3 € |
+| 25 | Allemagne | 6 013 | 72,0 € |
+| 26 | Belgique | 731 | 61,8 € |
+| 27 | Pays-Bas | 1 015 | 56,6 € |
+| Total UE-27 |  | 54 375 | 120,8 € |
+<!-- /tableau -->
+
+Source : Commission européenne, rapport financier 2025,
 
 L’appréciation des retours par pays peut être nuancée en rapportant leur volume à la population de chaque État membre. La Lituanie est ainsi le premier État bénéficiaire en termes d’allocation par habitant avec 307,7 € par habitant en 2025 (près de trois fois la moyenne européenne). Les principaux bénéficiaires après la Lituanie sont l’Irlande (272,6 € par habitant), la Grèce (234,6 € par habitant), la Lettonie (219,5 € par habitant) et l’Estonie (194,6 € par habitant). La France se classe au 14ème rang avec 136,6 € par habitant.
 
@@ -3216,43 +3322,78 @@ Retours français au titre de la rubrique 5 (en M€) de 2021 à 2025
 <!-- tableau id=p111-t097 pages=111 -->
 Retours par État membre en valeur absolue et en valeur relative en 2025
 
-| Total des retours en 2025 › Rang | Total des retours en 2025 › Pays | Total des retours en 2025 › Montant en M€ | Total des retours en 2025 › En % du total |  | Retours par habitant en 2025 › Rang | Retours par habitant en 2025 › Pays | Retours par habitant en 2025 › Montant en M€ | Retours par habitant en 2025 › €/hab |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | France | 308 | 16,9% |  | 1 | Luxembourg | 39 | 56,9 € |
-| 2 | Allemagne | 236 | 13,0% |  | 2 | Estonie | 57 | 41,7 € |
-| 3 | Espagne | 159 | 8,8% |  | 3 | Lituanie | 119 | 41,2 € |
-| 4 | Belgique | 159 | 8,8% |  | 4 | Chypre | 16 | 16,6 € |
-| 5 | Lituanie | 119 | 6,5% |  | 5 | Lettonie | 29 | 15,5 € |
-| 6 | Pays-Bas | 114 | 6,3% |  | 6 | Belgique | 159 | 13,4 € |
-| 7 | Italie | 99 | 5,4% |  | 7 | Malte | 6 | 9,7 € |
-| 8 | Estonie | 57 | 3,1% |  | 8 | Finlande | 44 | 7,8 € |
-| 9 | Hongrie | 50 | 2,8% |  | 9 | Pays-Bas | 114 | 6,3 € |
-| 10 | Suède | 50 | 2,8% |  | 10 | Hongrie | 50 | 5,3 € |
-| 11 | Finlande | 44 | 2,4% |  | 11 | Suède | 50 | 4,8 € |
-| 12 | Portugal | 43 | 2,4% |  | 12 | Slovénie | 10 | 4,7 € |
-| 13 | Grèce | 39 | 2,1% |  | 13 | France | 308 | 4,5 € |
-| 14 | Luxembourg | 39 | 2,1% |  | 14 | Slovaquie | 22 | 4,1 € |
-| 15 | Pologne | 37 | 2,0% |  | 15 | Portugal | 43 | 3,8 € |
-| 16 | Lettonie | 29 | 1,6% |  | 16 | Grèce | 39 | 3,8 € |
-| 17 | Slovaquie | 22 | 1,2% |  | 17 | Espagne | 159 | 3,2 € |
-| 18 | Autriche | 19 | 1,1% |  | 18 | Allemagne | 236 | 2,8 € |
-| 19 | Chypre | 16 | 0,9% |  | 19 | Croatie | 10 | 2,6 € |
-| 20 | Roumanie | 14 | 0,8% |  | 20 | Danemark | 14 | 2,3 € |
-| 21 | Danemark | 14 | 0,8% |  | 21 | Autriche | 19 | 2,1 € |
-| 22 | Bulgarie | 12 | 0,7% |  | 22 | Bulgarie | 12 | 1,9 € |
-| 23 | République tchèque | 12 | 0,6% |  | 23 | Italie | 99 | 1,7 € |
-| 24 | Slovénie | 10 | 0,5% |  | 24 | Irlande | 9 | 1,6 € |
-| 25 | Croatie | 10 | 0,5% |  | 25 | République tchèque | 12 | 1,1 € |
-| 26 | Irlande | 9 | 0,5% |  | 26 | Pologne | 37 | 1,0 € |
-| 27 | Malte | 6 | 0,3% |  | 27 | Roumanie | 14 | 0,8 € |
-| Total UE-27 |  | 1 727 | 94,9% |  | Total UE-27 |  | 1 727 | 3,8 € |
-| Moyenne UE-27 |  | 64 | 3,5% | Source : Commission européenne, Rapport financier 2025, Eurosta |  |  |  |  |
-| / | Etats tiers | 58 | 3,2% |  |  |  |  |  |
-| / | Autres | 34 | 1,9% |  |  |  |  |  |
-| Total |  | 1 819 | 100% |  |  |  |  |  |
+| Total des retours en 2025 › Rang | Total des retours en 2025 › Pays | Total des retours en 2025 › Montant en M€ | Total des retours en 2025 › En % du total |
+| --- | --- | --- | --- |
+| 1 | France | 308 | 16,9% |
+| 2 | Allemagne | 236 | 13,0% |
+| 3 | Espagne | 159 | 8,8% |
+| 4 | Belgique | 159 | 8,8% |
+| 5 | Lituanie | 119 | 6,5% |
+| 6 | Pays-Bas | 114 | 6,3% |
+| 7 | Italie | 99 | 5,4% |
+| 8 | Estonie | 57 | 3,1% |
+| 9 | Hongrie | 50 | 2,8% |
+| 10 | Suède | 50 | 2,8% |
+| 11 | Finlande | 44 | 2,4% |
+| 12 | Portugal | 43 | 2,4% |
+| 13 | Grèce | 39 | 2,1% |
+| 14 | Luxembourg | 39 | 2,1% |
+| 15 | Pologne | 37 | 2,0% |
+| 16 | Lettonie | 29 | 1,6% |
+| 17 | Slovaquie | 22 | 1,2% |
+| 18 | Autriche | 19 | 1,1% |
+| 19 | Chypre | 16 | 0,9% |
+| 20 | Roumanie | 14 | 0,8% |
+| 21 | Danemark | 14 | 0,8% |
+| 22 | Bulgarie | 12 | 0,7% |
+| 23 | République tchèque | 12 | 0,6% |
+| 24 | Slovénie | 10 | 0,5% |
+| 25 | Croatie | 10 | 0,5% |
+| 26 | Irlande | 9 | 0,5% |
+| 27 | Malte | 6 | 0,3% |
+| Total UE-27 |  | 1 727 | 94,9% |
+| Moyenne UE-27 |  | 64 | 3,5% |
+| / | Etats tiers | 58 | 3,2% |
+| / | Autres | 34 | 1,9% |
+| Total |  | 1 819 | 100% |
+<!-- /tableau -->
 
 Source : Commission européenne, Rapport financier 2025
+
+<!-- tableau id=p111-t097-x311 pages=111 -->
+| Retours par habitant en 2025 › Rang | Retours par habitant en 2025 › Pays | Retours par habitant en 2025 › Montant en M€ | Retours par habitant en 2025 › €/hab |
+| --- | --- | --- | --- |
+| 1 | Luxembourg | 39 | 56,9 € |
+| 2 | Estonie | 57 | 41,7 € |
+| 3 | Lituanie | 119 | 41,2 € |
+| 4 | Chypre | 16 | 16,6 € |
+| 5 | Lettonie | 29 | 15,5 € |
+| 6 | Belgique | 159 | 13,4 € |
+| 7 | Malte | 6 | 9,7 € |
+| 8 | Finlande | 44 | 7,8 € |
+| 9 | Pays-Bas | 114 | 6,3 € |
+| 10 | Hongrie | 50 | 5,3 € |
+| 11 | Suède | 50 | 4,8 € |
+| 12 | Slovénie | 10 | 4,7 € |
+| 13 | France | 308 | 4,5 € |
+| 14 | Slovaquie | 22 | 4,1 € |
+| 15 | Portugal | 43 | 3,8 € |
+| 16 | Grèce | 39 | 3,8 € |
+| 17 | Espagne | 159 | 3,2 € |
+| 18 | Allemagne | 236 | 2,8 € |
+| 19 | Croatie | 10 | 2,6 € |
+| 20 | Danemark | 14 | 2,3 € |
+| 21 | Autriche | 19 | 2,1 € |
+| 22 | Bulgarie | 12 | 1,9 € |
+| 23 | Italie | 99 | 1,7 € |
+| 24 | Irlande | 9 | 1,6 € |
+| 25 | République tchèque | 12 | 1,1 € |
+| 26 | Pologne | 37 | 1,0 € |
+| 27 | Roumanie | 14 | 0,8 € |
+| Total UE-27 |  | 1 727 | 3,8 € |
 <!-- /tableau -->
+
+Source : Commission européenne, Rapport financier 2025, Eurostat
 
 En 2025, la France maintient son rang en tant que premier État bénéficiaire des politiques de sécurité et de défense en volume. Elle perçoit un montant par habitant supérieur à la moyenne européenne (4,5 €/habitant contre 3,8 €/habitant pour la moyenne européenne).
 
@@ -5527,8 +5668,7 @@ Répartition par organisme payeur des dépenses agricoles financées par le FEAD
 | (en M€) | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Prévision 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ASP | 7 156 | 8 951 | 8 918 | 8 955 | 8 674 | 8 574 | 7 657 | 8 723 | 8 767 | 9 016 | 8 349 |
-| FRANCE | 468 | 510 | 498 | 377 | 381 | 401 | 504 | 264 | 494 | 462 | 484 |
-| AGRIMER |  |  |  |  |  |  |  |  |  |  |  |
+| FRANCE AGRIMER | 468 | 510 | 498 | 377 | 381 | 401 | 504 | 264 | 494 | 462 | 484 |
 | ODEADOM | 262 | 263 | 263 | 261 | 263 | 261 | 264 | 417 | 262 | 265 | 265 |
 | ODARC | 1 | 23 | 18 | 17 | 19 | 21 | 20 | 23 | 20 | 24 | 30 |
 | TOTAL | 7 888 | 9 747 | 9 698 | 9 609 | 9 337 | 9 257 | 9 445 | 9 427 | 9 543 | 9 767 | 9 129 |
@@ -6044,17 +6184,21 @@ Le RAL a augmenté fortement depuis 2007 passant de 138,7 Md€ à 302,6 Md€ �
 <!-- pied-page: 205 -->
 
 <!-- tableau id=p205-t093 pages=205 -->
-| volume (en M€) | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rubrique 1a | 15 810 | 16 607 | 19 516 | 22 479 | 23 855 | 26 554 | 29 657 |  |  |
-| Rubrique 1b | 91 709 | 103 190 | 117 384 | 127 988 | 135 851 | 139 717 | 137 105 |  |  |
-| Rubrique 2 | 9 905 | 14 123 | 19 541 | 22 963 | 25 302 | 26 886 | 27 978 |  |  |
-| Rubrique 3 | 1 354 | 1 535 | 1 662 | 1 911 | 2 130 | 2 317 | 3 092 |  |  |
-| Rubrique 4 | 19 250 | 18 840 | 18 462 | 18 332 | 19 567 | 21 429 | 23 285 |  |  |
-| Rubrique 5 | 712 | 750 | 707 | 722 | 736 | 908 | 892 |  |  |
-| Instruments spéciaux |  |  |  |  |  |  | 401 |  |  |
-| Total | 138 740 | 155 045 | 177 272 | 194 395 | 207 441 | 217 811 | 222 420 |  |  |
+| volume (en M€) | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Rubrique 1a | 15 810 | 16 607 | 19 516 | 22 479 | 23 855 | 26 554 | 29 657 |
+| Rubrique 1b | 91 709 | 103 190 | 117 384 | 127 988 | 135 851 | 139 717 | 137 105 |
+| Rubrique 2 | 9 905 | 14 123 | 19 541 | 22 963 | 25 302 | 26 886 | 27 978 |
+| Rubrique 3 | 1 354 | 1 535 | 1 662 | 1 911 | 2 130 | 2 317 | 3 092 |
+| Rubrique 4 | 19 250 | 18 840 | 18 462 | 18 332 | 19 567 | 21 429 | 23 285 |
+| Rubrique 5 | 712 | 750 | 707 | 722 | 736 | 908 | 892 |
+| Instruments spéciaux |  |  |  |  |  |  | 401 |
+| Total | 138 740 | 155 045 | 177 272 | 194 395 | 207 441 | 217 811 | 222 420 |
+<!-- /tableau -->
+
+<!-- tableau id=p205-t257 pages=205 -->
 | volume (en M€) | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Variation 2007 - 2020 | Moyenne annuelle |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rubrique 1a | 33 532 | 34 455 | 35 622 | 35 576 | 37 006 | 40 300 | 44 598 | \+ 182% | \+ 8% |
 | Rubrique 1b | 109 477 | 126 372 | 139 316 | 161 260 | 169 985 | 180 329 | 180 170 | \+ 96% | \+ 5% |
 | Rubrique 2 | 19 382 | 28 191 | 33 947 | 37 883 | 40 037 | 40 874 | 40 982 | \+ 314% | \+ 12% |

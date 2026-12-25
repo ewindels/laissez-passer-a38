@@ -737,23 +737,21 @@ et décarbonation des mobilités, • Produits biosourcés – Carburants durabl
 <!-- tableau id=p031-t153 pages=31 -->
 TRAVAIL, PLEIN EMPLOI et INSERTION
 
-| En M€ |  | En M€ | Exécution 2021 › AE | Exécution 2021 › AE | Exécution 2021 › CP | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP |  | PLF 2023 › AE | PLF 2023 | PLF 2023 › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TRAVAIL, PLEIN EMPLOI ET INSERTION |  |  |  |  |  |  |  |  |  |  |  |  |
-| Mission Travail et emploi |  |  |  |  |  |  |  |  |  |  |  |  |
-| Programme 102 - Accès et retour à l'emploi |  |  |  | 1 113,45 |  | 812,89 | 1 016,75 |  | 884,13 | 643,81 |  | 579,71 |
-| 1. Actions destinées spécifiquement aux PME |  |  |  | 0,00 |  | 0,00 | 0,00 |  | 0,00 | 0,00 |  | 0,00 |
-| 2. Actions bénéficiant à l'ensemble des entreprises |  |  |  | 1 113,45 |  | 812,89 | 1 016,75 |  | 884,13 | 643,81 |  | 579,71 |
-|  | Programme 103 - Accompagnement des mutations économique et développement de l'emploi |  | 3 492,27 |  | 2 575,31 |  | 3 243,21 | 2 593,47 |  | 1 820,67 |  | 1 661,33 |
-| 1. Actions destinées spécifiquement aux PME |  |  |  | 776,63 |  | 315,81 | 1 376,95 |  | 630,93 | 190,15 |  | 122,08 |
-| 2. Actions bénéficiant à l'ensemble des entreprises |  |  |  | 2 715,64 |  | 2 259,50 | 1 866,26 | 1 962,54 |  | 1 630,52 |  | 1 539,25 |
-|  | Programme 111 - Amélioration de la qualité de l'emploi et des relations du travail |  | 11,77 |  | 11,77 |  | 19,66 | 19,66 |  | 22,00 |  | 22,00 |
-| 1. Actions destinées spécifiquement aux PME |  |  |  | 0,00 |  | 0,00 | 0,00 |  | 0,00 | 0,00 |  | 0,00 |
-| 2. Actions bénéficiant à l'ensemble des entreprises |  |  |  | 11,77 |  | 11,77 | 19,66 |  | 19,66 | 22,00 |  | 22,00 |
-| TOTAL MINISTERE |  |  |  | 4 617,49 |  | 3 399,97 | 4 279,62 | 3 497,26 |  | 2 486,48 |  | 2 263,04 |
-|  |  | Exécution 2021 |  |  |  | LFI 2022 |  |  | PLF 2023 |  |  |  |
-|  |  | AE |  | CP |  | AE | CP |  | AE |  | CP |  |
-| Plan d’urgence face à la crise sanitaire P 364 |  | 7 748,23 |  | 5 066,17 |  | 420,00 | 2401,60 |  |  | 0,00 |  | 20,00 |
+| En M€ | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | PLF 2023 › AE | PLF 2023 › CP |
+| --- | --- | --- | --- | --- | --- | --- |
+| TRAVAIL, PLEIN EMPLOI ET INSERTION |  |  |  |  |  |  |
+| Mission Travail et emploi |  |  |  |  |  |  |
+| Programme 102 - Accès et retour à l'emploi | 1 113,45 | 812,89 | 1 016,75 | 884,13 | 643,81 | 579,71 |
+| 1. Actions destinées spécifiquement aux PME | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 2. Actions bénéficiant à l'ensemble des entreprises | 1 113,45 | 812,89 | 1 016,75 | 884,13 | 643,81 | 579,71 |
+| Programme 103 - Accompagnement des mutations économique et développement de l'emploi | 3 492,27 | 2 575,31 | 3 243,21 | 2 593,47 | 1 820,67 | 1 661,33 |
+| 1. Actions destinées spécifiquement aux PME | 776,63 | 315,81 | 1 376,95 | 630,93 | 190,15 | 122,08 |
+| 2. Actions bénéficiant à l'ensemble des entreprises | 2 715,64 | 2 259,50 | 1 866,26 | 1 962,54 | 1 630,52 | 1 539,25 |
+| Programme 111 - Amélioration de la qualité de l'emploi et des relations du travail | 11,77 | 11,77 | 19,66 | 19,66 | 22,00 | 22,00 |
+| 1. Actions destinées spécifiquement aux PME | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 2. Actions bénéficiant à l'ensemble des entreprises | 11,77 | 11,77 | 19,66 | 19,66 | 22,00 | 22,00 |
+| TOTAL MINISTERE | 4 617,49 | 3 399,97 | 4 279,62 | 3 497,26 | 2 486,48 | 2 263,04 |
+| Plan d’urgence face à la crise sanitaire P 364 | 7 748,23 | 5 066,17 | 420,00 | 2401,60 | 0,00 | 20,00 |
 <!-- /tableau -->
 
 #### Programme 102- Accès et retour à l’emploi

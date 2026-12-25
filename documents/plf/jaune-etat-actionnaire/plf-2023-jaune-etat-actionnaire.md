@@ -2913,11 +2913,12 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 
 ###### (en M€)
 
-<!-- tableau id=p098-t168 pages=98 -->
+<!-- tableau id=p098-t168 pages=98-99 -->
 (en M€)
 
-| Entreprises Renault | % détenu par l’État fin 2021 15,01 % | Chiffre d’affaires 46 213 | Résultat d’exploita-tion 1 398 | Résultat net part du groupe 888 | Capitaux propres part du groupe 27 320 | Dettes financières nettes 1 622 | Capacité d’auto-finance-ment 4 822 | Divi-dendes versés - |
+| Entreprises | % détenu par l’État fin 2021 | Chiffre d’affaires | Résultat d’exploitation | Résultat net part du groupe | Capitaux propres part du groupe | Dettes financières nettes | Capacité d’autofinancement | Dividendes versés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Renault | 15,01 % | 46 213 | 1 398 | 888 | 27 320 | 1 622 | 4 822 | - |
 | Airbus | 10,92 % | 52 149 | 5 342 | 459 | 9 466 | - 7 643 | 3 572 | - |
 | Sogepa | 100 % | - | - 0 | - 0 | 3 522 | - 11 | - | - |
 | DCI | 55,56 % | 202 | 12 | 12 | 224 | - 184 | 16 | 5 |
@@ -2941,7 +2942,7 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 | Aéroport de Paris | 50,63 % | 2 777 | 41 | - 248 | 3 515 | 8 730 | 611 | - |
 | Aéroport de Bordeaux-Mérignac | 60 % | 50 | - 3 | 0 | 49 | - 17 | 12 | - |
 | Aéroport de Martinique | 60 % | 38 | 1 | 2 | 44 | 38 | 7 | - |
-| Aéroport de Montpellier-60 % Méditerranée |  | 22 | 1 | 1 | 15 | 18 | 6 | - |
+| Aéroport de Montpellier-Méditerranée | 60 % | 22 | 1 | 1 | 15 | 18 | 6 | - |
 | Aéroport de Marseille-Provence | 60 % | 96 | - 1 | - 1 | 72 | 27 | 30 | - |
 | Aéroport de Guadeloupe | 60 % | 44 | - 1 | - 1 | 50 | - 6 | 6 | - |
 | Aéroport de La Réunion | 60 % | 49 | - 1 | - 2 | 53 | 38 | 9 | - |
@@ -2954,37 +2955,36 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 | RATP | 100% | 5 854 | 340 | 207 | 5 013 | 5 774 | 1 123 | - |
 | Grand Port Maritime de Bordeaux | 100 % | 37 | 2 | 1 | 218 | 3 | 8 | - |
 | Grand Port Maritime de Dunkerque | 100 % | 84 | - 6 | - 6 | 1 281 | 22 | 38 | - |
-| Grand Port Maritime 100 % de Martinique |  | 27 | 5 | 5 | 263 | - 31 | 7 | - |
+| Grand Port Maritime de Martinique | 100 % | 27 | 5 | 5 | 263 | - 31 | 7 | - |
 | Grand Port Maritime de Marseille | 100 % | 163 | 3 | - | 1 856 | 129 | 41 | - |
-| Grand Port Maritime de Nantes 100 % Saint-Nazaire |  | 75 | - 3 | - 5 | 412 | 32 | 16 | - |
+| Grand Port Maritime de Nantes Saint-Nazaire | 100 % | 75 | - 3 | - 5 | 412 | 32 | 16 | - |
+| Grand Port Maritime de Guadeloupe | 100 % | 44 | 2 | 5 | 246 | - 7 | 8 | - |
+| Grand Port Maritime de La Rochelle | 100% | 25 | 4 | 3 | 245 | - 20 | 11 | - |
+| Grand Port Maritime de La Réunion | 100 % | 53 | 7 | 4 | 295 | 20 | 15 | - |
+| HAROPA Port | 100 % | 362 | 40 | 42 | 3 630 | 135 | 114 | - |
+| Arte France | 25 % | 213 | - 4 | 5 | 93 | - 106 | - 91 | - |
+| France Télévisions | 100 % | 3 002 | - 26 | - 12 | 416 | - 116 | 46 | - |
+| France Médias Monde | 100 % | 273 | 2 | 2 | 9 | - 77 | 5 | - |
+| Radio France | 100 % | 661 | 4 | 4 | 302 | - 20 | 33 | - |
+| IN Groupe | 100 % | 453 | 10 | 5 | 283 | 182 | 56 | - |
+| La Française des Jeux | 20,46 % | 2 256 | 392 | 60 | 829 | - 85 | 522 | 167 |
+| Orange | 13,39 % | 42 522 | 2 521 | 233 | 32 341 | 24 269 | 11 414 | 2 127 |
+| EPIC Bpifrance | 100 % | - | - 15 | 1 107 | 26 121 | 5 886 | 458 | 215 |
+| Dexia | 46,81 % | - | - | - 156 | 6 511 | - | - | - |
+| SPPE | 100 % | - | - 0 | - 0 | 0 | - | - | - |
+| La Poste | 34 % | 26 617 | 3 431 | 703 | 20 932 | 6 473 | 5 394 | - |
+| Semmaris | 33,34 % | 140 | 29 | 19 | 136 | 83 | 54 | 10 |
+| Société pour le Logement Intermédiaire | 100 % | - | - 3 | 8 | 386 | - 2 | 8 | 7 |
+| CDR | 100 % | - | 66 | 59 | 118 | - 141 | - 11 | - |
+| Total comptes publiés |  | 423 522 | 29 635 | 10 642 | 274 011 | 162 178 | 66 802 | 4 831 |
+| Neutralisation des société mises en équivalence |  | - 281 124 | - 21 071 | 462 | - 124 003 | - 53 050 | - 41 147 | - 4 200 |
+| Homogénéisation et retraitements de combinaison |  | 2 | 89 | - 1 783 | - 16 663 | 108 | 233 | - 20 |
+| Elimination intragroupes |  | - 1 808 | - 584 | - | - | - | - | - |
+| Total comptes combinés |  | 140 592 | 8 069 | 9 321 | 133 345 | 109 236 | 25 888 | 611 |
 <!-- /tableau -->
 
 <!-- p. 99 -->
 <!-- entete-page: Annexes 99 -->
-
-<!-- tableau id=p099-t213 pages=99 -->
-| Entreprises › Grand Port Maritime 100 % 44 2 5 246 - 7 8 - de Guadeloupe › Grand Port Maritime 100% 25 4 3 245 - 20 11 - de La Rochelle › Grand Port Maritime 100 % 53 7 4 295 20 15 - de La Réunion › HAROPA Port 100 % 362 40 42 3 630 135 114 - | % détenu par l’État fin 2021 › Grand Port Maritime 100 % 44 2 5 246 - 7 8 - de Guadeloupe › Grand Port Maritime 100% 25 4 3 245 - 20 11 - de La Rochelle › Grand Port Maritime 100 % 53 7 4 295 20 15 - de La Réunion › HAROPA Port 100 % 362 40 42 3 630 135 114 - | Chiffre d’affaires › Grand Port Maritime 100 % 44 2 5 246 - 7 8 - de Guadeloupe › Grand Port Maritime 100% 25 4 3 245 - 20 11 - de La Rochelle › Grand Port Maritime 100 % 53 7 4 295 20 15 - de La Réunion › HAROPA Port 100 % 362 40 42 3 630 135 114 - | Résultat d’exploita-tion › Grand Port Maritime 100 % 44 2 5 246 - 7 8 - de Guadeloupe › Grand Port Maritime 100% 25 4 3 245 - 20 11 - de La Rochelle › Grand Port Maritime 100 % 53 7 4 295 20 15 - de La Réunion › HAROPA Port 100 % 362 40 42 3 630 135 114 - | Résultat net part du groupe › Grand Port Maritime 100 % 44 2 5 246 - 7 8 - de Guadeloupe › Grand Port Maritime 100% 25 4 3 245 - 20 11 - de La Rochelle › Grand Port Maritime 100 % 53 7 4 295 20 15 - de La Réunion › HAROPA Port 100 % 362 40 42 3 630 135 114 - | Capitaux propres part du groupe › Grand Port Maritime 100 % 44 2 5 246 - 7 8 - de Guadeloupe › Grand Port Maritime 100% 25 4 3 245 - 20 11 - de La Rochelle › Grand Port Maritime 100 % 53 7 4 295 20 15 - de La Réunion › HAROPA Port 100 % 362 40 42 3 630 135 114 - | Dettes financières nettes › Grand Port Maritime 100 % 44 2 5 246 - 7 8 - de Guadeloupe › Grand Port Maritime 100% 25 4 3 245 - 20 11 - de La Rochelle › Grand Port Maritime 100 % 53 7 4 295 20 15 - de La Réunion › HAROPA Port 100 % 362 40 42 3 630 135 114 - | Capacité d’auto-finance-ment › Grand Port Maritime 100 % 44 2 5 246 - 7 8 - de Guadeloupe › Grand Port Maritime 100% 25 4 3 245 - 20 11 - de La Rochelle › Grand Port Maritime 100 % 53 7 4 295 20 15 - de La Réunion › HAROPA Port 100 % 362 40 42 3 630 135 114 - | Divi-dendes versés › Grand Port Maritime 100 % 44 2 5 246 - 7 8 - de Guadeloupe › Grand Port Maritime 100% 25 4 3 245 - 20 11 - de La Rochelle › Grand Port Maritime 100 % 53 7 4 295 20 15 - de La Réunion › HAROPA Port 100 % 362 40 42 3 630 135 114 - |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Arte France 25 % 213 - 4 5 93 - 106 - 91 - |  |  |  |  |  |  |  |  |
-| France Télévisions 100 % 3 002 - 26 - 12 416 - 116 46 - |  |  |  |  |  |  |  |  |
-| France Médias Monde 100 % 273 2 2 9 - 77 5 - |  |  |  |  |  |  |  |  |
-| Radio France 100 % 661 4 4 302 - 20 33 - |  |  |  |  |  |  |  |  |
-| IN Groupe 100 % 453 10 5 283 182 56 - |  |  |  |  |  |  |  |  |
-| La Française des Jeux 20,46 % 2 256 392 60 829 - 85 522 167 |  |  |  |  |  |  |  |  |
-| Orange 13,39 % 42 522 2 521 233 32 341 24 269 11 414 2 127 |  |  |  |  |  |  |  |  |
-| EPIC Bpifrance 100 % - - 15 1 107 26 121 5 886 458 215 |  |  |  |  |  |  |  |  |
-| Dexia 46,81 % - - - 156 6 511 - - - |  |  |  |  |  |  |  |  |
-| SPPE 100 % - - 0 - 0 0 - - - |  |  |  |  |  |  |  |  |
-| La Poste 34 % 26 617 3 431 703 20 932 6 473 5 394 - |  |  |  |  |  |  |  |  |
-| Semmaris 33,34 % 140 29 19 136 83 54 10 |  |  |  |  |  |  |  |  |
-| Société pour le Logement 100 % - - 3 8 386 - 2 8 7 Intermédiaire |  |  |  |  |  |  |  |  |
-| CDR 100 % - 66 59 118 - 141 - 11 - |  |  |  |  |  |  |  |  |
-| Total comptes publiés |  | 423 522 | 29 635 | 10 642 | 274 011 | 162 178 | 66 802 | 4 831 |
-| Neutralisation des société mises - 281 124 - 21 071 462 - 124 003 - 53 050 - 41 147 - 4 200 en équivalence |  |  |  |  |  |  |  |  |
-| Homogénéisation et retraitements 2 89 - 1 783 - 16 663 108 233 - 20 de combinaison |  |  |  |  |  |  |  |  |
-| Elimination intragroupes - 1 808 - 584 - - - - - |  |  |  |  |  |  |  |  |
-| Total comptes combinés |  | 140 592 | 8 069 | 9 321 | 133 345 | 109 236 | 25 888 | 611 |
-<!-- /tableau -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Rapport d’activité 2021 – 2022 de l’APE -->

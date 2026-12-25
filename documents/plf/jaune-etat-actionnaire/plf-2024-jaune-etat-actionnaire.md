@@ -3064,11 +3064,12 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 
 ###### (en M€)
 
-<!-- tableau id=p098-t168 pages=98 -->
+<!-- tableau id=p098-t168 pages=98-99 -->
 (en M€)
 
-| Entreprises Areva | % détenu par l’État fin 2022 99,88 % | Chiffre d’affaires 4 | Marge opé-rationnelle (EBE) - 251 | Résultat net part du groupe - 174 | Capitaux propres part du groupe 40 | Dettes financières nettes - 367 | Capacité d’auto-finance-ment - 265 | Dividendes versés - |
+| Entreprises | % détenu par l’État fin 2022 | Chiffre d’affaires | Marge opérationnelle (EBE) | Résultat net part du groupe | Capitaux propres part du groupe | Dettes financières nettes | Capacité d’autofinancement | Dividendes versés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Areva | 99,88 % | 4 | - 251 | - 174 | 40 | - 367 | - 265 | - |
 | EDF | 80,22 % | 143 476 | - 4 771 | - 17 940 | 34 340 | 60 291 | - 11 246 | 72 |
 | Engie | 23,64 % | 93 865 | 4 309 | 216 | 34 253 | 21 179 | 12 415 | 2 082 |
 | Eramet | 27,13 % | 5 014 | 1 280 | 740 | 1 781 | 253 | 1 116 | 72 |
@@ -3100,42 +3101,41 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 | Orange | 13,39 % | 43 471 | 4 801 | 2 146 | 31 784 | 25 298 | 12 027 | 1 861 |
 | Radio France | 100 % | 682 | 18 | 1 | 312 | - 5 | 18 | - |
 | Semmaris | 33,34 % | 140 | 33 | 24 | 153 | 120 | 59 | 12 |
-| Société pour le Logement 100 % Intermédiaire |  | - | - 3 | 6 | 953 | - 24 | 6 | 6 |
+| Société pour le Logement Intermédiaire | 100 % | - | - 3 | 6 | 953 | - 24 | 6 | 6 |
 | SPPE | 100 % | - | - 0 | - 0 | 0 | - | - | - |
 | Aéroport de Bordeaux-Mérignac | 60 % | 78 | 20 | 4 | 53 | - 28 | 20 | - |
 | Aéroport de Guadeloupe | 60 % | 58 | 11 | 4 | 52 | 29 | 10 | - |
 | Aéroport de Marseille-Provence | 60 % | 152 | 58 | 26 | 98 | 38 | 58 | - |
 | Aéroport de Martinique | 60 % | 50 | 14 | 4 | 48 | 49 | 13 | - |
-| Aéroport de Montpellier-60 % Méditerranée |  | 30 | 9 | 4 | 19 | 13 | 8 | - |
+| Aéroport de Montpellier-Méditerranée | 60 % | 30 | 9 | 4 | 19 | 13 | 8 | - |
 | Aéroport de La Réunion | 60 % | 72 | 29 | 9 | 62 | 31 | 27 | - |
 | Aéroport de Strasbourg-Entzheim | 62,87 % | 18 | 2 | - 1 | 48 | 12 | 2 | - |
+| Air France-KLM | 28,60 % | 26 393 | 1 193 | 728 | - 3 004 | 2 284 | 2 888 | - |
+| ATMB | 67,30 % | 218 | 133 | 78 | 569 | - 112 | 134 | 8 |
+| Caisse Nationale des Autoroutes | 100 % | 0 | - | - | 0 | - | - | - |
+| FDPITMA | 100 % | - | - | 26 | 380 | - | - | - |
+| Grand Port Maritime de Bordeaux | 100 % | 41 | 5 | 2 | 221 | 1 | 5 | - |
+| Grand Port Maritime de Dunkerque | 100 % | 102 | 52 | 7 | 1 288 | 17 | 52 | - |
+| Grand Port Maritime de Guadeloupe | 100 % | 46 | 16 | 5 | 252 | - 22 | 15 | - |
+| Grand Port Maritime de La Rochelle | 100 % | 28 | 10 | 2 | 246 | - 24 | 10 | - |
+| Grand Port Maritime de Marseille | 100 % | 190 | 53 | 5 | 1 871 | 101 | 49 | - |
+| Grand Port Maritime de Martinique | 100 % | 30 | 6 | 4 | 265 | - 24 | 6 | - |
+| Grand Port Maritime de Nantes Saint-Nazaire | 100 % | 95 | 24 | 1 | 422 | 21 | 22 | - |
+| Grand Port Maritime de La Réunion | 100 % | 56 | 13 | 4 | 305 | 32 | 11 | - |
+| Groupe ADP | 50,63 % | 4 688 | 1 575 | 516 | 4 025 | 8 306 | 1 332 | - |
+| HAROPA Port | 100 % | 389 | 124 | 18 | 3 712 | 151 | 116 | - |
+| RATP | 100 % | 6 076 | 788 | - 26 | 5 395 | 6 076 | 1 004 | - |
+| SFTRF | 99,94 % | 169 | 142 | 59 | 277 | 764 | 116 | - |
+| SNCF | 100 % | 41 449 | 6 552 | 2 425 | 27 548 | 36 168 | 6 027 | 394 |
+| Total comptes publiés |  | 555 059 | 30 680 | - 5 606 | 270 738 | 169 727 | 48 903 | 7 691 |
+| Neutralisation des sociétés mises en équivalence |  | - 345 046 | - 25 059 | - 6 405 | - 119 654 | - 40 796 | - 49 713 | - 6 719 |
+| Homogénéisation et retraitements de combinaison |  | 2 | 244 | - 498 | - 19 793 | 99 | 237 | - 3 |
+| Élimination intragroupes |  | - 2 531 | - | - | - | - | - | - |
+| Total comptes combinés |  | 207 484 | 5 865 | - 12 510 | 131 291 | 129 030 | - 573 | 969 |
 <!-- /tableau -->
 
 <!-- p. 99 -->
 <!-- entete-page: Annexes 99 -->
-
-<!-- tableau id=p099-t230 pages=99 -->
-| Entreprises › Air France-KLM 28,60 % 26 393 1 193 728 - 3 004 2 284 2 888 - › ATMB 67,30 % 218 133 78 569 - 112 134 8 › Caisse Nationale des Autoroutes 100 % 0 - - 0 - - - › FDPITMA 100 % - - 26 380 - - - | % détenu par l’État fin 2022 › Air France-KLM 28,60 % 26 393 1 193 728 - 3 004 2 284 2 888 - › ATMB 67,30 % 218 133 78 569 - 112 134 8 › Caisse Nationale des Autoroutes 100 % 0 - - 0 - - - › FDPITMA 100 % - - 26 380 - - - | Chiffre d’affaires › Air France-KLM 28,60 % 26 393 1 193 728 - 3 004 2 284 2 888 - › ATMB 67,30 % 218 133 78 569 - 112 134 8 › Caisse Nationale des Autoroutes 100 % 0 - - 0 - - - › FDPITMA 100 % - - 26 380 - - - | Marge opé-rationnelle (EBE) › Air France-KLM 28,60 % 26 393 1 193 728 - 3 004 2 284 2 888 - › ATMB 67,30 % 218 133 78 569 - 112 134 8 › Caisse Nationale des Autoroutes 100 % 0 - - 0 - - - › FDPITMA 100 % - - 26 380 - - - | Résultat net part du groupe › Air France-KLM 28,60 % 26 393 1 193 728 - 3 004 2 284 2 888 - › ATMB 67,30 % 218 133 78 569 - 112 134 8 › Caisse Nationale des Autoroutes 100 % 0 - - 0 - - - › FDPITMA 100 % - - 26 380 - - - | Capitaux propres part du groupe › Air France-KLM 28,60 % 26 393 1 193 728 - 3 004 2 284 2 888 - › ATMB 67,30 % 218 133 78 569 - 112 134 8 › Caisse Nationale des Autoroutes 100 % 0 - - 0 - - - › FDPITMA 100 % - - 26 380 - - - | Dettes financières nettes › Air France-KLM 28,60 % 26 393 1 193 728 - 3 004 2 284 2 888 - › ATMB 67,30 % 218 133 78 569 - 112 134 8 › Caisse Nationale des Autoroutes 100 % 0 - - 0 - - - › FDPITMA 100 % - - 26 380 - - - | Capacité d’auto-finance-ment › Air France-KLM 28,60 % 26 393 1 193 728 - 3 004 2 284 2 888 - › ATMB 67,30 % 218 133 78 569 - 112 134 8 › Caisse Nationale des Autoroutes 100 % 0 - - 0 - - - › FDPITMA 100 % - - 26 380 - - - | Dividendes versés › Air France-KLM 28,60 % 26 393 1 193 728 - 3 004 2 284 2 888 - › ATMB 67,30 % 218 133 78 569 - 112 134 8 › Caisse Nationale des Autoroutes 100 % 0 - - 0 - - - › FDPITMA 100 % - - 26 380 - - - |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Grand Port Maritime de Bordeaux 100 % 41 5 2 221 1 5 - |  |  |  |  |  |  |  |  |
-| Grand Port Maritime de Dunkerque 100 % 102 52 7 1 288 17 52 - |  |  |  |  |  |  |  |  |
-| Grand Port Maritime 100 % 46 16 5 252 - 22 15 - de Guadeloupe |  |  |  |  |  |  |  |  |
-| Grand Port Maritime 100 % 28 10 2 246 - 24 10 - de La Rochelle |  |  |  |  |  |  |  |  |
-| Grand Port Maritime de Marseille 100 % 190 53 5 1 871 101 49 - |  |  |  |  |  |  |  |  |
-| Grand Port Maritime 100 % 30 6 4 265 - 24 6 - de Martinique |  |  |  |  |  |  |  |  |
-| Grand Port Maritime de Nantes 100 % 95 24 1 422 21 22 - Saint-Nazaire |  |  |  |  |  |  |  |  |
-| Grand Port Maritime 100 % 56 13 4 305 32 11 - de La Réunion |  |  |  |  |  |  |  |  |
-| Groupe ADP 50,63 % 4 688 1 575 516 4 025 8 306 1 332 - |  |  |  |  |  |  |  |  |
-| HAROPA Port 100 % 389 124 18 3 712 151 116 - |  |  |  |  |  |  |  |  |
-| RATP 100 % 6 076 788 - 26 5 395 6 076 1 004 - |  |  |  |  |  |  |  |  |
-| SFTRF 99,94 % 169 142 59 277 764 116 - |  |  |  |  |  |  |  |  |
-| SNCF 100 % 41 449 6 552 2 425 27 548 36 168 6 027 394 |  |  |  |  |  |  |  |  |
-| Total comptes publiés |  | 555 059 | 30 680 | - 5 606 | 270 738 | 169 727 | 48 903 | 7 691 |
-| Neutralisation des sociétés mises - 345 046 - 25 059 - 6 405 - 119 654 - 40 796 - 49 713 - 6 719 en équivalence |  |  |  |  |  |  |  |  |
-| Homogénéisation et retraitements 2 244 - 498 - 19 793 99 237 - 3 de combinaison |  |  |  |  |  |  |  |  |
-| Élimination intragroupes - 2 531 - - - - - - |  |  |  |  |  |  |  |  |
-| Total comptes combinés |  | 207 484 | 5 865 | - 12 510 | 131 291 | 129 030 | - 573 | 969 |
-<!-- /tableau -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Rapport d’activité 2022 – 2023 de l’APE -->

@@ -1553,43 +1553,78 @@ En 2024, la France a bénéficié de 3,4 Md€ de paiements au titre de la rubri
 <!-- tableau id=p064-t110 pages=64 -->
 Retours par État membre en valeur absolue et en valeur relative en 2024
 
-| Total des retours en 2024 › Rang | Total des retours en 2024 › Pays | Total des retours en 2024 › Montant en M€ | Total des retours en 2024 › En % du total |  | Rang Pays Montant en M€ €/hab 1 2 3 4 5 6 7 8 9 10 11 12 13 14 Retours par habitant en 2024 |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | France | 3 392 | 16,2% |  |  | Luxembourg | 423 | 629,1 € |
-| 2 | Allemagne | 2 823 | 13,5% |  |  | Belgique | 2 487 | 210,4 € |
-| 3 | Belgique | 2 487 | 11,9% |  |  | Estonie | 186 | 135,3 € |
-| 4 | Espagne | 1 689 | 8,1% |  |  | Chypre | 83 | 85,8 € |
-| 5 | Italie | 1 586 | 7,6% |  |  | Finlande | 461 | 82,2 € |
-| 6 | Pays-Bas | 1 168 | 5,6% |  |  | Lettonie | 144 | 76,9 € |
-| 7 | Grèce | 565 | 2,7% |  |  | Danemark | 450 | 75,4 € |
-| 8 | Suède | 472 | 2,3% |  |  | Pays-Bas | 1 168 | 65,1 € |
-| 9 | Finlande | 461 | 2,2% |  |  | Lituanie | 171 | 59,2 € |
-| 10 | Danemark | 450 | 2,2% |  |  | Slovénie | 125 | 59,0 € |
-| 11 | Luxembourg | 423 | 2,0% |  |  | Irlande | 297 | 55,4 € |
-| 12 | Autriche | 419 | 2,0% |  |  | Grèce | 565 | 54,3 € |
-| 13 | Pologne | 398 | 1,9% |  |  | France | 3 392 | 49,5 € |
-| 14 | Portugal | 357 | 1,7% |  |  | Autriche | 419 | 45,7 € |
-| 15 | Irlande | 297 | 1,4% |  | 15 | Suède | 472 | 44,7 € |
-| 16 | Roumanie République tchèque | 265 214 | 1,3% 1,0% |  | 16 | Espagne | 1 689 | 34,7 € |
-| 17 |  |  |  |  | 17 | Allemagne | 2 823 | 33,8 € |
-| 18 | Estonie | 186 | 0,9% |  | 18 | Portugal | 357 | 33,6 € |
-| 19 | Lituanie | 171 | 0,8% |  | 19 | Italie | 1 586 | 26,9 € |
-| 20 | Lettonie | 144 | 0,7% |  | 20 | Malte République tchèque | 12 214 | 21,3 € 19,7 € |
-| 21 | Slovénie | 125 | 0,6% |  | 21 |  |  |  |
-| 22 | Hongrie | 84 | 0,4% |  | 22 | Roumanie | 265 | 13,9 € |
-| 23 | Chypre | 83 | 0,4% |  | 23 | Slovaquie | 61 | 11,3 € |
-| 24 | Slovaquie | 61 | 0,3% |  | 24 | Pologne | 398 | 10,9 € |
-| 25 | Bulgarie | 54 | 0,3% |  | 25 | Croatie | 40 | 10,4 € |
-| 26 | Croatie | 40 | 0,2% |  | 26 | Hongrie | 84 | 8,7 € |
-| 27 | Malte | 12 | 0,1% |  | 27 | Bulgarie | 54 | 8,4 € |
-| Total UE-27 |  | 18 425 | 88,3% |  | Total UE-27 |  | 18 425 | 41,0 € |
-| Moyenne UE-27 |  | 682 | 3,3% | Source : Commission européenne, Rapport financier 2024, Eurostat |  |  |  |  |
-| Etats tiers |  | 1 420 | 6,8% |  |  |  |  |  |
-| Autres |  | 1 031 | 4,9% |  |  |  |  |  |
-| Total |  | 20 876 | 100% |  |  |  |  |  |
+| Total des retours en 2024 › Rang | Total des retours en 2024 › Pays | Total des retours en 2024 › Montant en M€ | Total des retours en 2024 › En % du total |
+| --- | --- | --- | --- |
+| 1 | France | 3 392 | 16,2% |
+| 2 | Allemagne | 2 823 | 13,5% |
+| 3 | Belgique | 2 487 | 11,9% |
+| 4 | Espagne | 1 689 | 8,1% |
+| 5 | Italie | 1 586 | 7,6% |
+| 6 | Pays-Bas | 1 168 | 5,6% |
+| 7 | Grèce | 565 | 2,7% |
+| 8 | Suède | 472 | 2,3% |
+| 9 | Finlande | 461 | 2,2% |
+| 10 | Danemark | 450 | 2,2% |
+| 11 | Luxembourg | 423 | 2,0% |
+| 12 | Autriche | 419 | 2,0% |
+| 13 | Pologne | 398 | 1,9% |
+| 14 | Portugal | 357 | 1,7% |
+| 15 | Irlande | 297 | 1,4% |
+| 16 | Roumanie | 265 | 1,3% |
+| 17 | République tchèque | 214 | 1,0% |
+| 18 | Estonie | 186 | 0,9% |
+| 19 | Lituanie | 171 | 0,8% |
+| 20 | Lettonie | 144 | 0,7% |
+| 21 | Slovénie | 125 | 0,6% |
+| 22 | Hongrie | 84 | 0,4% |
+| 23 | Chypre | 83 | 0,4% |
+| 24 | Slovaquie | 61 | 0,3% |
+| 25 | Bulgarie | 54 | 0,3% |
+| 26 | Croatie | 40 | 0,2% |
+| 27 | Malte | 12 | 0,1% |
+| Total UE-27 |  | 18 425 | 88,3% |
+| Moyenne UE-27 |  | 682 | 3,3% |
+| Etats tiers |  | 1 420 | 6,8% |
+| Autres |  | 1 031 | 4,9% |
+| Total |  | 20 876 | 100% |
+<!-- /tableau -->
 
 Source : Commission européenne, Rapport financier 2024
+
+<!-- tableau id=p064-t110-x312 pages=64 -->
+| Retours par habitant en 2024 › Rang | Retours par habitant en 2024 › Pays | Retours par habitant en 2024 › Montant en M€ | Retours par habitant en 2024 › €/hab |
+| --- | --- | --- | --- |
+| 1 | Luxembourg | 423 | 629,1 € |
+| 2 | Belgique | 2 487 | 210,4 € |
+| 3 | Estonie | 186 | 135,3 € |
+| 4 | Chypre | 83 | 85,8 € |
+| 5 | Finlande | 461 | 82,2 € |
+| 6 | Lettonie | 144 | 76,9 € |
+| 7 | Danemark | 450 | 75,4 € |
+| 8 | Pays-Bas | 1 168 | 65,1 € |
+| 9 | Lituanie | 171 | 59,2 € |
+| 10 | Slovénie | 125 | 59,0 € |
+| 11 | Irlande | 297 | 55,4 € |
+| 12 | Grèce | 565 | 54,3 € |
+| 13 | France | 3 392 | 49,5 € |
+| 14 | Autriche | 419 | 45,7 € |
+| 15 | Suède | 472 | 44,7 € |
+| 16 | Espagne | 1 689 | 34,7 € |
+| 17 | Allemagne | 2 823 | 33,8 € |
+| 18 | Portugal | 357 | 33,6 € |
+| 19 | Italie | 1 586 | 26,9 € |
+| 20 | Malte | 12 | 21,3 € |
+| 21 | République tchèque | 214 | 19,7 € |
+| 22 | Roumanie | 265 | 13,9 € |
+| 23 | Slovaquie | 61 | 11,3 € |
+| 24 | Pologne | 398 | 10,9 € |
+| 25 | Croatie | 40 | 10,4 € |
+| 26 | Hongrie | 84 | 8,7 € |
+| 27 | Bulgarie | 54 | 8,4 € |
+| Total UE-27 |  | 18 425 | 41,0 € |
 <!-- /tableau -->
+
+Source : Commission européenne, Rapport financier 2024, Eurostat
 
 En 2024, la France se situe, en montant, au premier rang des États bénéficiaires des politiques de compétitivité et d’innovation. Elle perçoit un montant par habitant supérieur à la moyenne européenne (49,5 €/habitant contre 41 €/habitant pour la moyenne européenne).
 
@@ -1801,7 +1836,7 @@ Retours français au titre de la politique de cohésion (hors FTJ)
 <!-- /tableau -->
 
 <!-- tableau id=p072-t599 pages=72 -->
-| Retours français (M€) | Total | 2021 › France | % du total | Total | 2022 › France | % du total | Total | 2023 › France | % du total | Total | 2024 › France | % du total |
+| Retours français (M€) | 2021 › Total | 2021 › France | 2021 › % du total | 2022 › Total | 2022 › France | 2022 › % du total | 2023 › Total | 2023 › France | 2023 › % du total | 2024 › Total | 2024 › France | 2024 › % du total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonds européen de développement régional | 37 379 | 1 324 | 3,5% | 32 176 | 1 513 | 4,7% | 25 599 | 1 483 | 5,8% | 15 903 | 867 | 5,4% |
 | Fonds social européen + | 16 956 | 1 017 | 6,0% | 14 085 | 836 | 5,9% | 12 006 | 793 | 6,6% | 6 074 | 484 | 8,0% |
