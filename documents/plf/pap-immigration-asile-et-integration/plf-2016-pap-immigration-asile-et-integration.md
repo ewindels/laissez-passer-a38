@@ -42,19 +42,25 @@ errata: []
 
 Cette annexe au projet de loi de finances est prévue par l’article 51-5° de la loi organique du 1 er août 2001 relative aux lois de finances (LOLF). Conformément aux dispositions de la loi organique, ce document développe l’ensemble des moyens regroupés au sein d’une mission et alloués à une politique publique. Il comprend les projets annuels de performances (PAP) des programmes qui lui sont associés.
 
-### Cette annexe par mission récapitule les crédits (y compris les fonds de concours et attributions de produits attendus) et les emplois demandés pour 2016 en les détaillant par programme, action, titre et catégorie.
+Cette annexe par mission récapitule les crédits (y compris les fonds de concours et attributions de produits attendus) et les emplois demandés pour 2016 en les détaillant par programme, action, titre et catégorie.
 
 Elle inclut une présentation de la programmation pluriannuelle des crédits de la mission, de leur évolution et des principales réformes sur la période 2013-2015.
 
 Suite aux modifications apportées à la maquette missions/programmes/actions dans le cadre de la construction du projet de loi de finances pour 2016 et afin de permettre une analyse des écarts avec la loi de finances pour 2015 il a été décidé de retraiter, lorsque cela était nécessaire, les données de la loi de finances pour 2015 dans les documents budgétaires annexés au projet de loi de finances pour 2016.
 
-### Chaque programme constitutif de la mission est ensuite détaillé. Les parties relatives aux programmes comprennent les éléments suivants :
+Chaque programme constitutif de la mission est ensuite détaillé. Les parties relatives aux programmes comprennent les éléments suivants :
 
 ### La présentation des crédits et des dépenses fiscales associées
 
 Les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). L’évaluation des fonds de concours et attributions de produits attendus en 2016 est précisée. Le cas échéant, les dépenses fiscales rattachées au programme sont indiquées ainsi que leur évaluation (qui figure également dans le tome 2 de l’annexe Voies et moyens).
 
-Le projet annuel de performances qui regroupe – la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+### Le projet annuel de performances qui regroupe
+
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -115,15 +121,15 @@ IMMIGRATION, ASILE ET INTÉGRATION
 
 La mise en œuvre de la politique de l’immigration, de l’asile et de l’intégration est portée par la mission « Immigration, asile et intégration » qui est composée des programmes 303 « Immigration et asile » et 104 « Intégration et accès à la nationalité française ». La mission « Immigration, asile et intégration » se structure autour de trois grands axes d’action : la maîtrise des flux migratoires, l’intégration des personnes immigrées en situation régulière et la garantie du droit d’asile.
 
-### 1- Une approche adaptée et équilibrée de l’immigration
+1- Une approche adaptée et équilibrée de l’immigration
 
 Il s’agit d’adapter l’immigration régulière à la réalité économique et sociale de notre pays et à la nécessité de renforcer son attractivité comme de veiller au respect de la législation en matière d’entrée et de séjour des étrangers. Cela demande d’ajuster la délivrance des titres de séjour mais aussi de lutter, avec l’appui de nos partenaires européens, contre l’immigration irrégulière. L’accent est mis, sur ce point, sur l’amélioration des contrôles avec, par exemple, l’introduction de la biométrie dans les visas, ou encore la lutte contre le détournement des procédures. La priorité est donnée à la lutte contre les filières qui exploitent la précarité et la fragilité des personnes souhaitant s’établir sur notre territoire, participant ainsi à la traite des êtres humains.
 
-### 2- L’intégration des immigrés en situation régulière
+2- L’intégration des immigrés en situation régulière
 
 La politique d’intégration des personnes immigrées en situation régulière repose à titre principal sur l’apprentissage linguistique, la connaissance des valeurs et usages de notre société et l’accès à l’emploi. Elle vise également à l’intégration de publics spécifiques tels que les réfugiés, les femmes immigrées ou les personnes âgées immigrées. Le parcours d’intégration commence avec la signature du contrat d’accueil et d’intégration (CAI). Les personnes immigrées ont à ce titre l’obligation de suivre diverses formations et sessions d’informations telles que la journée de formation civique destinée à les initier aux institutions, à l’organisation et aux valeurs de la République française ou encore, selon leur niveau de connaissance du français, une formation linguistique.
 
-### 3- La garantie du droit d’asile
+3- La garantie du droit d’asile
 
 La France a une tradition historique et ancienne d’accueil des demandeurs d’asile. Le droit d’asile est à la fois une exigence constitutionnelle, un engagement international au titre de la convention de Genève et une obligation communautaire. La France a su conforter un système d’asile qui garantit l’examen impartial de la demande par un établissement indépendant sous le contrôle d’une juridiction administrative et assure aux demandeurs d’asile un droit au séjour (sauf exceptions limitativement énumérées) ainsi qu’un droit à l’hébergement et à une prise en charge sociale. La hausse continue de la demande depuis 2008 qui fait aujourd’hui de la France le quatrième pays d’accueil des demandeurs d’asile au niveau européen, a contribué à augmenter les délais de traitement des dossiers et les besoins sur les dispositifs d’hébergement dédiés à ce public. Le gouvernement est particulièrement mobilisé pour faire face à l’évolution de la demande d’asile conformément à la tradition républicaine et dans le strict respect du droit. Pour garantir ce droit d’asile, l’enjeu consiste donc en premier lieu à s’engager dans des actions de réduction des délais de traitement et à rationaliser les moyens financiers consacrés à la prise en charge des demandeurs d’asile.
 
@@ -151,20 +157,16 @@ La réforme concernant la politique d’accueil et d’intégration des étrange
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
-### L’objectif de réduction du délai d'examen d'une demande d'asile est établi en premier lieu au regard des conséquences humaines pour les demandeurs. Une personne en besoin de protection doit pouvoir bénéficier d'une décision rapide
+L’objectif de réduction du délai d'examen d'une demande d'asile est établi en premier lieu au regard des conséquences humaines pour les demandeurs. Une personne en besoin de protection doit pouvoir bénéficier d'une décision rapide
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Immigration, asile et intégration Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 pour pouvoir s’insérer dans les meilleures conditions en France. Simultanément, des délais de procédure courts contribuent à faire diminuer la demande étrangère à un besoin de protection. Pendant toute la durée de l'instruction des dossiers, les demandeurs d'asile bénéficiant soit d’un hébergement accompagné en centre d’accueil pour demandeurs d’asile (CADA) s’ils remplissent les conditions d’accès à ce dispositif, soit du versement d’une prestation financière, l’allocation temporaire d’attente (ATA) qui peut être associée à un hébergement d’urgence, la réduction du délai d'examen recèle également un enjeu budgétaire important. En 2014, les moyens mis en œuvre ont permis à l’OFPRA de réduire les stocks de dossiers en attente de traitement ainsi que le délai moyen de traitement d’un dossier (205 jours en 2013). Les résultats de cet indicateur doivent être associés aux délais d‘instruction de la Cour nationale du droit d’asile (CNDA), qui est rattachée au Conseil d’État et dont les moyens relèvent du programme 165 « Conseil d’État et autres juridictions administratives ». La maîtrise de la langue française est un facteur d'intégration incontestable pour un étranger dans notre société. L’efficience de la formation linguistique traduit l’ambition que porte le projet de loi relatif au droit des étrangers du relèvement d’exigence de maîtrise de la langue française à laquelle sera désormais liée la délivrance des titres de séjour. La mesure de l’objectif s’appuie désormais sur deux indicateurs :
 
-- le taux d’assiduité aux formations linguistiques est cohérent avec le projet de loi relatif au droit des
+- le taux d’assiduité aux formations linguistiques est cohérent avec le projet de loi relatif au droit des étrangers qui prévoit l’engagement des migrants dans un parcours de progression linguistique vers le niveau A1 au bout d’un an, période à l’issue de laquelle la délivrance du titre pluriannuel sera conditionnée à l’assiduité aux formations prescrites, puis à l’atteinte d’un niveau A2 au bout de 5 ans, qui conditionnera pour sa part la délivrance de la carte de résident ;
 
-étrangers qui prévoit l’engagement des migrants dans un parcours de progression linguistique vers le niveau A1 au bout d’un an, période à l’issue de laquelle la délivrance du titre pluriannuel sera conditionnée à l’assiduité aux formations prescrites, puis à l’atteinte d’un niveau A2 au bout de 5 ans, qui conditionnera pour sa part la délivrance de la carte de résident ;
-
-- le choix d’un indicateur de coût moyen des formations linguistiques s’inscrit dans le cadre de la
-
-recherche d’une plus grande efficience de la dépense publique portée par le programme 104, nécessaire pour conduire un effort supplémentaire de formation linguistique des migrants, tel que le prévoit le projet de loi. Le coût de formation est calculé sur la base des heures réalisées en année n et inclut le coût des personnels en charge du suivi du marché de la formation linguistique aux niveaux central et territorial.
+- le choix d’un indicateur de coût moyen des formations linguistiques s’inscrit dans le cadre de la recherche d’une plus grande efficience de la dépense publique portée par le programme 104, nécessaire pour conduire un effort supplémentaire de formation linguistique des migrants, tel que le prévoit le projet de loi. Le coût de formation est calculé sur la base des heures réalisées en année n et inclut le coût des personnels en charge du suivi du marché de la formation linguistique aux niveaux central et territorial.
 
 ### OBJECTIF MIA.1 (P303.2) :
 
@@ -235,9 +237,9 @@ recherche d’une plus grande efficience de la dépense publique portée par le 
 | › Titre 3. Dépenses de fonctionnement | 11 577 893 | 15 848 558 |  | 12 140 893 | 15 702 643 |  |
 | › Titre 6. Dépenses d’intervention | 46 436 626 | 54 520 900 | 22 072 666 | 46 436 626 | 54 520 900 | 22 072 666 |
 | Total pour la mission dont : | 641 856 727 | 703 632 270 | 57 616 161 | 651 993 727 | 702 902 273 | 57 616 161 |
-| Titre 3. Dépenses de fonctionnement | 127 503 033 | 146 211 370 | 14 517 840 | 126 466 614 | 145 031 373 | 14 517 840 |
-| Titre 5. Dépenses d’investissement | 3 479 000 | 3 000 000 | 810 146 | 14 652 419 | 3 450 000 | 810 146 |
-| Titre 6. Dépenses d’intervention | 510 874 694 | 554 420 900 | 42 288 175 | 510 874 694 | 554 420 900 | 42 288 175 |
+| › Titre 3. Dépenses de fonctionnement | 127 503 033 | 146 211 370 | 14 517 840 | 126 466 614 | 145 031 373 | 14 517 840 |
+| › Titre 5. Dépenses d’investissement | 3 479 000 | 3 000 000 | 810 146 | 14 652 419 | 3 450 000 | 810 146 |
+| › Titre 6. Dépenses d’intervention | 510 874 694 | 554 420 900 | 42 288 175 | 510 874 694 | 554 420 900 | 42 288 175 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -246,7 +248,7 @@ recherche d’une plus grande efficience de la dépense publique portée par le 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p013-t243 pages=13 -->
-| Numéro et intitulé du programme | LFI 2015 › ETPT | LFI 2015 › ETPT opérateurs rémunérés par le programme | LFI 2015 › par sous plafond | LFI 2015 › ETPT rémunérés les opérateurs hors plafond | LFI 2015 › Total | PLF 2016 › ETPT | PLF 2016 › ETPT opérateurs rémunérés par le programme | PLF 2016 › par sous plafond | PLF 2016 › ETPT rémunérés les opérateurs hors plafond | PLF 2016 › Total |
+| Numéro et intitulé du programme | LFI 2015 › ETPT | LFI 2015 › ETPT opérateurs rémunérés par le programme | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › Total | PLF 2016 › ETPT | PLF 2016 › ETPT opérateurs rémunérés par le programme | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 303 – Immigration et asile |  | 0 | 525 |  | 525 |  |  | 545 |  | 545 |
 | 104 – Intégration et accès à la nationalité française |  | 0 | 801 |  | 801 |  | 0 | 841 |  | 841 |
@@ -305,9 +307,13 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 <!-- p. 16 -->
 <!-- entete-page: 16 Immigration, asile et intégration Mission ANALYSE DES COÛTS PLF 2016 -->
 
-1)     Les déversements internes au ministère de l’intérieur. Les programmes 303 « Immigration et Asile » et 104 « Intégration et accès à la nationalité française » bénéficient de déversements de crédits de titre 2 du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’Etat » au prorata des ETPT par action. L’action 04 «Soutien » du programme 303 se déverse entièrement en direction des actions de politique publique des programmes 303 et 104 par application d’une clé de répartition basée sur les ETPT.
+1)     Les déversements internes au ministère de l’intérieur.
 
-2)     Les déversements extérieurs. Les actions 02 « Garantie de l’exercice du droit d’asile » et 03 « Lutte contre l’immigration irrégulière » du programme 303 et les actions 12 «Actions d’intégration des étrangers en situation régulière » et 15 «Actions d’intégration des réfugiés » du programme 104 bénéficient de déversements du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et la vie associative » de la mission « Solidarité insertion et égalité des chances » proportionnellement aux crédits déconcentrés du programme. Les actions 01 « Circulation des étrangers et politique des visas » et 03 « Lutte contre l’immigration irrégulière » du programme 303 bénéficient de déversements du programme 155 « Conception, gestion et évaluation des politiques de l'emploi et du travail » rattaché au ministère du travail, de l'emploi, de la formation professionnelle et du dialogue social. Le programme 309 « Entretien des bâtiments de l'État » relatif à la mission « Gestion des finances publiques et des ressources humaines » rattaché au ministère de l’économie et des finances déverse ses crédits hors titre 2 en direction des programmes 303 et 104 par application d’une autre clé de répartition basée sur les ETPT.
+Les programmes 303 « Immigration et Asile » et 104 « Intégration et accès à la nationalité française » bénéficient de déversements de crédits de titre 2 du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’Etat » au prorata des ETPT par action. L’action 04 «Soutien » du programme 303 se déverse entièrement en direction des actions de politique publique des programmes 303 et 104 par application d’une clé de répartition basée sur les ETPT.
+
+2)     Les déversements extérieurs.
+
+Les actions 02 « Garantie de l’exercice du droit d’asile » et 03 « Lutte contre l’immigration irrégulière » du programme 303 et les actions 12 «Actions d’intégration des étrangers en situation régulière » et 15 «Actions d’intégration des réfugiés » du programme 104 bénéficient de déversements du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et la vie associative » de la mission « Solidarité insertion et égalité des chances » proportionnellement aux crédits déconcentrés du programme. Les actions 01 « Circulation des étrangers et politique des visas » et 03 « Lutte contre l’immigration irrégulière » du programme 303 bénéficient de déversements du programme 155 « Conception, gestion et évaluation des politiques de l'emploi et du travail » rattaché au ministère du travail, de l'emploi, de la formation professionnelle et du dialogue social. Le programme 309 « Entretien des bâtiments de l'État » relatif à la mission « Gestion des finances publiques et des ressources humaines » rattaché au ministère de l’économie et des finances déverse ses crédits hors titre 2 en direction des programmes 303 et 104 par application d’une autre clé de répartition basée sur les ETPT.
 
 <!-- p. 17 -->
 <!-- entete-page: PROGRAMME 303 -->
@@ -414,7 +420,10 @@ La prise en charge des demandeurs d’asile intervient sous la forme d’un héb
 
 Dans le cadre de la loi du 29 juillet 2015, qui réforme le droit de l’asile, plusieurs leviers seront utilisés et conjugués pour optimiser la prise en charge des demandeurs d’asile dont le nombre constitue une donnée exogène que l’État ne maîtrise pas. :
 
--la réduction à 3 mois des délais d’instruction des demandes d’asile par l’Office français de protection des réfugiés et apatrides à la fin 2016, et de ceux de la Cour nationale du droit d’asile à 6 mois à la fin 2017 doit permettre la réduction des durées de séjour dans les structures dédiées à l’asile et, en conséquence d’accroître le nombre de personnes hébergées annuellement ; - la création de 10 500 places de CADA dans le cadre du triennal 2015 – 2017 afin de généraliser le modèle des centres d’accueil pour demandeurs d’asile comme principal mode d’hébergement des demandeurs d’asile ; - la mise en place d’un schéma national d’accueil décliné par région. Ce schéma prévoit une orientation nationale et directive des demandeurs vers les lieux d’hébergement qui garantira une meilleure régulation ; - la création d’une nouvelle allocation, l’allocation pour demandeur d’asile (ADA), qui se substitue à l’allocation temporaire d’attente (ATA) et à l’allocation mensuelle de subsistance (AMS), et qui prend en compte la composition familiale dans le calcul de l’allocation. L’allocation pour demandeur d’asile n’a pas d’impact sur les résultats des indicateurs mentionnés ci-dessous. En revanche, elle participe également à une prise en charge optimisée des demandeurs d’asile.
+- la réduction à 3 mois des délais d’instruction des demandes d’asile par l’Office français de protection des réfugiés et apatrides à la fin 2016, et de ceux de la Cour nationale du droit d’asile à 6 mois à la fin 2017 doit permettre la réduction des durées de séjour dans les structures dédiées à l’asile et, en conséquence d’accroître le nombre de personnes hébergées annuellement ;
+- la création de 10 500 places de CADA dans le cadre du triennal 2015 – 2017 afin de généraliser le modèle des centres d’accueil pour demandeurs d’asile comme principal mode d’hébergement des demandeurs d’asile ;
+- la mise en place d’un schéma national d’accueil décliné par région. Ce schéma prévoit une orientation nationale et directive des demandeurs vers les lieux d’hébergement qui garantira une meilleure régulation ;
+- la création d’une nouvelle allocation, l’allocation pour demandeur d’asile (ADA), qui se substitue à l’allocation temporaire d’attente (ATA) et à l’allocation mensuelle de subsistance (AMS), et qui prend en compte la composition familiale dans le calcul de l’allocation. L’allocation pour demandeur d’asile n’a pas d’impact sur les résultats des indicateurs mentionnés ci-dessous. En revanche, elle participe également à une prise en charge optimisée des demandeurs d’asile.
 
 ### INDICATEUR 1.1 Part des demandeurs d'asile et autres personnes autorisées hébergées
 
@@ -431,7 +440,29 @@ Dans le cadre de la loi du 29 juillet 2015, qui réforme le droit de l’asile, 
 
 Précisions méthodologiques
 
-Evolution de l’indicateur : l’indicateur 1.1 est modifié et prend désormais en compte tous les modes d’hébergement (CADA et hébergement d’urgence financé sur le programme 303) et tous les publics qui peuvent avoir accès aux lieux d’hébergement, y compris les demandeurs d’asile sous procédure dite « Dublin » (dont la responsabilité du traitement de la demande incombe à un autre État européen) ou faisant l’objet d’une procédure prioritaire (« accélérée » à partir du 1er novembre 2015). Auparavant, ces deux publics ne remplissaient pas les conditions d’accès au CADA et n’étaient pas pris en compte (les personnes relevant de la procédure « Dublin » demeurent expressément exclues de l‘hébergement en CADA). De même, seul le mode d’hébergement en CADA était pris en compte dans le calcul de l’indicateur. En conséquence, les données pour la période 2013-2015 ne sont pas renseignées (elles peuvent être consultées en se reportant au PAP 2015). Source des données : Les données proviennent du système d’information (DN@) géré par l'Office français de l'immigration et de l'intégration (OFII) et des enquêtes réalisées auprès des services déconcentrés en charge de l’hébergement. Mode de calcul : Le pourcentage est établi de la manière suivante : Numérateur : nombre de demandeurs d’asile hébergés (en CADA et dans le dispositif de l’hébergement d’urgence) au 31 décembre. Dénominateur : nombre de demandeurs d’asile en cours de procédure au 31 décembre et ayant demandé à être hébergés. Modalités d’interprétation : Cet indicateur permet d’apprécier la part des demandeurs d’asile hébergés en CADA ou dans le dispositif de l’hébergement d’urgence dédié aux demandeurs d’asile sur l’ensemble des demandeurs d’asile en cours de procédure ayant sollicité un hébergement. Il traduit une amélioration de la prise en charge si le pourcentage de demandeurs hébergés augmente. Une amélioration du pourcentage peut s’expliquer par une augmentation du nombre de personnes hébergées ou par une baisse du nombre de demandeurs d’asile (le dénominateur). Cet indicateur est également sensible à l’évolution du flux des délais de traitement des dossiers de demande d’asile par l'OFPRA et la CNDA. Risque lié à la fiabilité de l’indicateur : Les données relatives à l’hébergement d’urgence sont en partie déclaratives. En effet, seule une partie des places d’hébergement d’urgence est intégrée dans le DN@.
+Evolution de l’indicateur : l’indicateur 1.1 est modifié et prend désormais en compte tous les modes d’hébergement (CADA et hébergement d’urgence financé sur le programme 303) et tous les publics qui peuvent avoir accès aux lieux d’hébergement, y compris les demandeurs d’asile sous procédure dite « Dublin » (dont la responsabilité du traitement de la demande incombe à un autre État européen) ou faisant l’objet d’une procédure prioritaire (« accélérée » à partir du 1er novembre 2015). Auparavant, ces deux publics ne remplissaient pas les conditions d’accès au CADA et n’étaient pas pris en compte (les personnes relevant de la procédure « Dublin » demeurent expressément exclues de l‘hébergement en CADA). De même, seul le mode d’hébergement en CADA était pris en compte dans le calcul de l’indicateur. En conséquence, les données pour la période 2013-2015 ne sont pas renseignées (elles peuvent être consultées en se reportant au PAP 2015).
+
+Source des données :
+
+Les données proviennent du système d’information (DN@) géré par l'Office français de l'immigration et de l'intégration (OFII) et des enquêtes réalisées auprès des services déconcentrés en charge de l’hébergement.
+
+Mode de calcul :
+
+Le pourcentage est établi de la manière suivante :
+
+Numérateur : nombre de demandeurs d’asile hébergés (en CADA et dans le dispositif de l’hébergement d’urgence) au 31 décembre.
+
+Dénominateur : nombre de demandeurs d’asile en cours de procédure au 31 décembre et ayant demandé à être hébergés.
+
+Modalités d’interprétation :
+
+Cet indicateur permet d’apprécier la part des demandeurs d’asile hébergés en CADA ou dans le dispositif de l’hébergement d’urgence dédié aux demandeurs d’asile sur l’ensemble des demandeurs d’asile en cours de procédure ayant sollicité un hébergement.
+
+Il traduit une amélioration de la prise en charge si le pourcentage de demandeurs hébergés augmente. Une amélioration du pourcentage peut s’expliquer par une augmentation du nombre de personnes hébergées ou par une baisse du nombre de demandeurs d’asile (le dénominateur). Cet indicateur est également sensible à l’évolution du flux des délais de traitement des dossiers de demande d’asile par l'OFPRA et la CNDA.
+
+Risque lié à la fiabilité de l’indicateur :
+
+Les données relatives à l’hébergement d’urgence sont en partie déclaratives. En effet, seule une partie des places d’hébergement d’urgence est intégrée dans le DN@.
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -451,7 +482,13 @@ Précisions méthodologiques
 
 La source des données de l'indicateur est le système d’information (DN@) géré par l'Office français de l’immigration et de l’intégration (OFII).
 
-Mode de calcul : Cet indicateur est calculé de la manière suivante : Numérateur : nombre de demandeurs d’asile en cours de procédure et autres personnes autorisées hébergés en CADA au 31 décembre. Dénominateur : nombre total de places de CADA occupées au 31 décembre.
+Mode de calcul :
+
+Cet indicateur est calculé de la manière suivante :
+
+Numérateur : nombre de demandeurs d’asile en cours de procédure et autres personnes autorisées hébergés en CADA au 31 décembre.
+
+Dénominateur : nombre total de places de CADA occupées au 31 décembre.
 
 L’indicateur porte sur le nombre de places occupées par des demandeurs d’asile mais également, pendant une durée de six mois maximum après la notification de la décision positive, par des bénéficiaires de la protection conventionnelle et, pendant une durée de 1 mois maximum après la notification de la décision négative, par des personnes déboutées ; ces deux dernières modalités de prise en charge sont prévues par l’article R.348-3 du code de l’action sociale et des familles (ces dispositions sont reprises dans le projet d’article R. 744-12 du code de l’entrée et du séjour et du droit d’asile).
 
@@ -466,7 +503,9 @@ L’un des axes de la loi du 29 juillet 2015 relative à la réforme du droit d�
 <!-- p. 23 -->
 <!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 23 -->
 
-Toute diminution du nombre des personnes en présence indue (déboutés et réfugiés en dehors des délais de sortie des CADA fixés par les textes réglementaires) se traduit par une augmentation de la valeur de l’indicateur et inversement. L’amélioration de la cible est subordonnée, d’une part pour les étrangers déboutés de leur demande d’asile et qui ne sont pas admis au séjour à un autre titre, à la capacité à organiser dans les meilleurs délais leur sortie du lieu d’hébergement, et d’autre part, pour les bénéficiaires d’une protection internationale, à faciliter leur accès à un logement social en favorisant leur accès aux droits sociaux et à l’emploi.
+Toute diminution du nombre des personnes en présence indue (déboutés et réfugiés en dehors des délais de sortie des CADA fixés par les textes réglementaires) se traduit par une augmentation de la valeur de l’indicateur et inversement.
+
+L’amélioration de la cible est subordonnée, d’une part pour les étrangers déboutés de leur demande d’asile et qui ne sont pas admis au séjour à un autre titre, à la capacité à organiser dans les meilleurs délais leur sortie du lieu d’hébergement, et d’autre part, pour les bénéficiaires d’une protection internationale, à faciliter leur accès à un logement social en favorisant leur accès aux droits sociaux et à l’emploi.
 
 ### OBJECTIF N° 2 Réduire les délais de traitement de la demande d'asile
 
@@ -518,7 +557,9 @@ L’indicateur relatif aux reconduites à la frontière des étrangers permet d�
 
 - les remises de ressortissants de pays tiers à un autre État membre de l’UE ;
 
-- les retours spontanés enregistrés. Il ne comprend donc pas les retours aidés, ni les renvois aidés. S’il n’est plus affiché d’objectif chiffré à l’unité près, l’exécution des mesures d’éloignements demeure un axe important de la gestion maîtrisée des flux migratoires.
+- les retours spontanés enregistrés.
+
+Il ne comprend donc pas les retours aidés, ni les renvois aidés. S’il n’est plus affiché d’objectif chiffré à l’unité près, l’exécution des mesures d’éloignements demeure un axe important de la gestion maîtrisée des flux migratoires.
 
 La directive 2008/115/CE dite directive « Retour » fixe comme principe, pour les ressortissants de pays tiers, le retour hors de l’Union européenne et de l’espace Schengen. De ce fait, un nouveau sous-indicateur « Part des retours hors UE » a été créé en 2015. Ce sous-indicateur est plus représentatif de l’efficacité de l’action des services contre l’immigration irrégulière de ressortissants non européens, car l’accomplissement de ces retours comporte plus d’aléas (notamment lorsque doit être obtenu un laissez-passer auprès des consulats), et ils présentent un caractère plus durable que les renvois au sein de l’UE, espace de libre circulation. C’est la raison pour laquelle ne sont désormais plus pris en compte les cas de remise Schengen ayant été précédés d’une obligation de quitter le territoire français (OQTF). Par ailleurs, seuls les éloignements des ressortissants de pays tiers hors UE sont éligibles aux financements européens issus du « Fonds asile, migration, intégration » (FAMI).
 
@@ -540,7 +581,13 @@ Précisions méthodologiques
 
 * les prévisions 2015 et 2016 ainsi que la cible 2017 dépendent des variations de la pression migratoire et de la réponse qui peut y être apportée et ne peuvent pas de ce fait être articulées avec une précision très fine. Cet indicateur est notamment tributaire des annulations de procédure par le juge judiciaire ou le juge administratif, des mesures de délivrance des laissez-passer consulaires dans les délais nécessaires, et du libre choix des individus de bénéficier ou non du dispositif de retours volontaires.
 
-Source des données : ministère de l’intérieur – direction centrale de la police aux frontières (DCPAF) (application base GESTEL) Mode de calcul : En 2014, l'indicateur a été modifié dans son intitulé et sa base de calcul. Sont comptabilisés dans le nombre de mesures de reconduites à la frontière exécutées les étrangers effectivement éloignés du territoire national (hors outre-mer) en application d’une mesure d’éloignement administrative (arrêté préfectoral de reconduite à la frontière, obligation de quitter le territoire français, expulsion, réadmission), ou judiciaire (interdiction temporaire ou définitive du territoire) hors toute forme de retours aidés, qui sont financés par l’OFII. Les éloignements non aidés comprennent pour les ressortissants de l’Union européenne les renvois forcés et les renvois volontaires et pour les ressortissants des pays tiers les retours forcés hors UE, les retours spontanés hors UE ainsi que les remises Schengen et Dublin. La part des retours hors Union européenne correspond au pourcentage des retours forcés en dehors de l’Union des ressortissants des pays tiers dans les éloignements non aidés hors retours spontanés et renvois volontaires. Ce sous-indicateur a été corrigé à la baisse pour 2014 afin de ne pas tenir compte de remises Schengen opérées cette année-là suite à des OQTF à l’encontre de ressortissants de pays tiers, ne s’agissant pas de retours hors de l’UE. Cela a conduit à réduire les prévisions et cibles pour les années suivantes.
+Source des données : ministère de l’intérieur – direction centrale de la police aux frontières (DCPAF) (application base GESTEL)
+
+Mode de calcul :
+
+En 2014, l'indicateur a été modifié dans son intitulé et sa base de calcul. Sont comptabilisés dans le nombre de mesures de reconduites à la frontière exécutées les étrangers effectivement éloignés du territoire national (hors outre-mer) en application d’une mesure d’éloignement administrative (arrêté préfectoral de reconduite à la frontière, obligation de quitter le territoire français, expulsion, réadmission), ou judiciaire (interdiction temporaire ou définitive du territoire) hors toute forme de retours aidés, qui sont financés par l’OFII. Les éloignements non aidés comprennent pour les ressortissants de l’Union européenne les renvois forcés et les renvois volontaires et pour les ressortissants des pays tiers les retours forcés hors UE, les retours spontanés hors UE ainsi que les remises Schengen et Dublin.
+
+La part des retours hors Union européenne correspond au pourcentage des retours forcés en dehors de l’Union des ressortissants des pays tiers dans les éloignements non aidés hors retours spontanés et renvois volontaires. Ce sous-indicateur a été corrigé à la baisse pour 2014 afin de ne pas tenir compte de remises Schengen opérées cette année-là suite à des OQTF à l’encontre de ressortissants de pays tiers, ne s’agissant pas de retours hors de l’UE. Cela a conduit à réduire les prévisions et cibles pour les années suivantes.
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -862,7 +909,6 @@ La dotation prévue au PLF 2016, 111,5 M€, diminue sensiblement par rapport à
 Environ 34 % des places (soit 6 660 places) feront l’objet d’un conventionnement central entre le ministère de l’intérieur et des opérateurs de l’asile, à titre principal la société anonyme d’économie mixte Adoma. Ces places seront destinées majoritairement :
 
 - à l’hébergement de demandeurs d’asile arrivant en Île-de-France afin d’éviter la constitution de campements ;
-
 - à l’accueil des migrants issus du Calaisis déposant une demande d’asile en France.
 
 <!-- p. 35 -->
@@ -888,7 +934,9 @@ Cette réduction des délais de traitement devrait en outre entraîner une plus 
 
 Selon les modalités actuelles de versement, la dotation inscrite au PLF permettra de couvrir un versement de l’allocation à :
 
--44 800 bénéficiaires pour une période moyenne de versement de 12 mois, compte tenu des hypothèses retenues en matière de progression du flux des demandes d’asile et de la durée moyenne de prise en charge de chaque demandeur, sur la base des sous-jacents suivants : - un montant moyen de l’allocation journalière de 8,39 €/personne, susceptible d’évoluer en fonction de la composition familiale des ménages de demandeurs d’asile et du nombre de personnes non hébergées ; - des frais de gestion de l’allocation perçus par l’Agence de service et de paiements, en charge des mandatements pour le compte de l’OFII.
+- 44 800 bénéficiaires pour une période moyenne de versement de 12 mois, compte tenu des hypothèses retenues en matière de progression du flux des demandes d’asile et de la durée moyenne de prise en charge de chaque demandeur, sur la base des sous-jacents suivants :
+- un montant moyen de l’allocation journalière de 8,39 €/personne, susceptible d’évoluer en fonction de la composition familiale des ménages de demandeurs d’asile et du nombre de personnes non hébergées ;
+- des frais de gestion de l’allocation perçus par l’Agence de service et de paiements, en charge des mandatements pour le compte de l’OFII.
 
 ### Fonds de concours :
 
@@ -1112,7 +1160,9 @@ EURODAC (base de données des empreintes des demandeurs d'asile et immigrants il
 
 - la maintenance du parc des bornes déjà installées, en CRA, à la frontière et en préfecture ;
 
-- le déploiement de nouvelles bornes dans le cadre du plan « répondre au défi des migrations : respecter les droits – faire respecter le droit ». SICC (gestion des données financières et administratives des Centres d’Accueil pour Demandeurs d’Asile) 0,12 M€ en AE et 0,15 M€ en CP Pour 2016, le financement couvre :
+- le déploiement de nouvelles bornes dans le cadre du plan « répondre au défi des migrations : respecter les droits – faire respecter le droit ».
+
+SICC (gestion des données financières et administratives des Centres d’Accueil pour Demandeurs d’Asile) 0,12 M€ en AE et 0,15 M€ en CP Pour 2016, le financement couvre :
 
 - l’infogérance de l’hébergement ;
 
@@ -1226,15 +1276,23 @@ AUTRES DOMAINES DONT ASILE 1,00 M€ en AE et  1,00 M€ en CP Pour 2016, le fin
 
 - le développement du système et son hébergement.
 
-5)  Assistance au fonctionnement du département 1,20 M€ en AE et  1,21 M€ en CP Pour 2016, le financement couvre :
+### 5) Assistance au fonctionnement du département
+
+1,20 M€ en AE et  1,21 M€ en CP Pour 2016, le financement couvre :
 
 - l’assistance au pilotage pour les applications et projets de la DGEF ;
 
 - l’assistance pour la gestion des fonds européens.
 
-6)  Soutien informatique de la DGEF 0,04 M€ en AE et 0,04 M€ en CP Pour 2016, le financement couvre :
+### 6) Soutien informatique de la DGEF
 
-- les droits d’usage, la maintenance des logiciels et applicatifs liées au fonctionnement des services et non transférés à la DSIC. Les crédits de soutien informatique général sont, pour le reste, transférés à la DSIC qui en reprend la responsabilité. 3 - Fonds de concours
+0,04 M€ en AE et 0,04 M€ en CP Pour 2016, le financement couvre :
+
+- les droits d’usage, la maintenance des logiciels et applicatifs liées au fonctionnement des services et non transférés à la DSIC.
+
+Les crédits de soutien informatique général sont, pour le reste, transférés à la DSIC qui en reprend la responsabilité.
+
+### 3 - Fonds de concours
 
 ### Prévision de rattachement : 11 977 813 € en AE et CP
 
@@ -1266,9 +1324,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
-
-### DE FILE
+### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 <!-- tableau id=p044-t426 pages=44 -->
 DE FILE
@@ -1279,11 +1335,11 @@ DE FILE
 | protection des réfugiés et apatrides |  | 463 |  |  | 0 | 525 |  | 0 |  | 545 |  |  |
 | Total ETP |  | 468 |  |  |  |  |  |  |  |  |  |  |
 | Total ETPT |  | 463 |  |  | 0 | 525 |  | 0 |  | 545 |  |  |
-<!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014.
 
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
+<!-- /tableau -->
 
 ### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
@@ -1294,9 +1350,13 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRA
 | --- | --- | --- | --- |
 | OFPRA - Office français de protection des réfugiés et apatrides | 17 | 18 | 18 |
 | Total ETPT (2) | 17 | 18 | 18 |
-<!-- /tableau -->
 
-(1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
+(1)  La réalisation 2014 reprend la présentation du RAP 2014.
+
+(2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
+
+(3)  La LFI 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2016 OPÉRATEURS Immigration et asile Programme n° 303 45 -->
@@ -1319,7 +1379,7 @@ PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 | Emplois sous plafond PLF 2016 (9) | 545 |
 <!-- /tableau -->
 
-Rappel du schéma d’emplois 2016 en ETP (10)
+### Rappel du schéma d’emplois 2016 en ETP (10)
 
 L’OFPRA bénéficie d’un renfort d’effectifs de 20 ETPT afin de mettre en œuvre les mesures décidées dans le cadre du plan « Migrants ».
 
@@ -1346,7 +1406,9 @@ L’OFPRA a trois missions principales :
 
 Pour remplir ces missions, les services de l’OFPRA sont organisés autour de quatre divisions géographiques, de services d’appui à l’instruction (affaires juridiques, information, documentation et recherche, affaires européennes et internationales) et de services support sur le plan administratif et financier.
 
-Un plan d’action pour la réforme de l’OFPRA qui couvre l’ensemble des missions et des activités de l’établissement est mis en œuvre depuis le 1er septembre 2013. La quasi-totalité des mesures sont aujourd’hui en vigueur : création d’un comité d’harmonisation, de groupes thématiques concernant les vulnérabilités, d’un portail métier rassemblant les outils d’aide à l’instruction et à la protection, mutualisation des cinq principaux flux représentant 30 % de la demande, instauration d’un traitement adapté de la demande d’asile, octroi de la délégation de signature à des officiers de protection, généralisation de la numérisation des dossiers, modernisation du management, développement de la mobilité et de la transparence des postes, enrichissement des tâches et des parcours des agents de catégorie B et C. Ainsi, le plan d’action a permis de préparer l’Office à aborder dans les meilleures conditions les objectifs de la réforme de l’asile adoptée par le Parlement en juillet 2015. Actualité de l’activité et objectifs 2015 de l’opérateur
+Un plan d’action pour la réforme de l’OFPRA qui couvre l’ensemble des missions et des activités de l’établissement est mis en œuvre depuis le 1er septembre 2013. La quasi-totalité des mesures sont aujourd’hui en vigueur : création d’un comité d’harmonisation, de groupes thématiques concernant les vulnérabilités, d’un portail métier rassemblant les outils d’aide à l’instruction et à la protection, mutualisation des cinq principaux flux représentant 30 % de la demande, instauration d’un traitement adapté de la demande d’asile, octroi de la délégation de signature à des officiers de protection, généralisation de la numérisation des dossiers, modernisation du management, développement de la mobilité et de la transparence des postes, enrichissement des tâches et des parcours des agents de catégorie B et C. Ainsi, le plan d’action a permis de préparer l’Office à aborder dans les meilleures conditions les objectifs de la réforme de l’asile adoptée par le Parlement en juillet 2015.
+
+### Actualité de l’activité et objectifs 2015 de l’opérateur
 
 Un contrat d’objectifs et de performance (COP) pour les années 2013-2015 a été signé le 3 septembre 2013. Il s’inscrit dans les objectifs fixés par le président de la République, puis précisés par le ministre de l’intérieur, de ramener à 9 mois le délai de traitement global de la demande d’asile (3 mois pour l’OFPRA et 6 mois pour la CNDA). Il prévoit notamment de réduire le délai moyen d’instruction d’un dossier conformément à l’objectif précité et fixe le nombre de décisions rendues dans l’année par ETP instructeur à un niveau compris entre 412 et 420 en 2015. Ce dernier prend en compte l’impact sur la durée des entretiens des garanties nouvelles (accueil d’un tiers et enregistrement sonore) introduites par la loi du 29 juillet 2015 relative à la réforme de l’asile.
 
@@ -1371,7 +1433,9 @@ Les objectifs assignés au directeur général de l'OFPRA dans sa lettre de miss
 
 D’ores et déjà, le nombre de décisions rendues en 2014 s’est accru de 12 % par rapport à 2013. Cette évolution résulte de la conjonction de deux facteurs : les gains de productivité issus de la mise en œuvre depuis l’été 2013 du plan d’action pour la réforme de l’OFPRA et le renforcement des moyens de l’Office. Concomitamment, le nombre de dossiers en stock et le délai moyen de traitement ont été stabilisés pour la première fois depuis plusieurs années.
 
-Le nombre de décisions a de nouveau progressé de 8,4 % au premier semestre 2015 par rapport à la même période de 2014. Ce résultat s’inscrit dans la dynamique engagée, alors même que les 50 nouveaux officiers de protection recrutés en janvier 2015 n’auront pleinement achevé leur formation qu’au second semestre 2015 et que cette dernière a mobilisé de nombreux officiers de protection instructeurs confirmés pour assurer leur tutorat. Pilotage stratégique de l’opérateur
+Le nombre de décisions a de nouveau progressé de 8,4 % au premier semestre 2015 par rapport à la même période de 2014. Ce résultat s’inscrit dans la dynamique engagée, alors même que les 50 nouveaux officiers de protection recrutés en janvier 2015 n’auront pleinement achevé leur formation qu’au second semestre 2015 et que cette dernière a mobilisé de nombreux officiers de protection instructeurs confirmés pour assurer leur tutorat.
+
+### Pilotage stratégique de l’opérateur
 
 Conformément à l’annexe 4 de la circulaire du Premier ministre relative au pilotage stratégique des opérateurs de l’Etat du 26 mars 2010, les objectifs se déclinent en trois groupes :
 
@@ -1391,7 +1455,9 @@ Concernant le renforcement des obligations de transparence, outre la transmissio
 
 L’opérateur coordonne ses activités avec celles de la direction générale des étrangers en France (DGEF) en termes de communication, mais également de stratégie des systèmes d’information. Ces synergies seront renforcées dans le cadre de la mise en œuvre de la loi du 29 juillet 2015 relative à la réforme de l’asile.
 
-Concernant la maîtrise des dépenses de personnel et la modernisation de la gestion des ressources humaines, la rémunération des équipes dirigeantes comprend désormais une part variable. L’établissement est engagé dans une politique de diversité et d’égalité sociale dans la limite de son plafond d’emplois et du renouvellement des équipes. Par ailleurs, l’opérateur mène une stratégie de maîtrise des dépenses de fonctionnement et s’est doté d’un schéma pluriannuel de stratégie immobilière (SPSI) validé par France Domaine. Enfin, l’établissement a mis en place un contrôle interne comptable et financier avec l’appui du ministère de l’intérieur. Les outils proposés par le guide d’auto-évaluation des opérateurs, réalisé par la direction du budget, sont déployés au sein de l’établissement. Moyens de l’opérateur
+Concernant la maîtrise des dépenses de personnel et la modernisation de la gestion des ressources humaines, la rémunération des équipes dirigeantes comprend désormais une part variable. L’établissement est engagé dans une politique de diversité et d’égalité sociale dans la limite de son plafond d’emplois et du renouvellement des équipes. Par ailleurs, l’opérateur mène une stratégie de maîtrise des dépenses de fonctionnement et s’est doté d’un schéma pluriannuel de stratégie immobilière (SPSI) validé par France Domaine. Enfin, l’établissement a mis en place un contrôle interne comptable et financier avec l’appui du ministère de l’intérieur. Les outils proposés par le guide d’auto-évaluation des opérateurs, réalisé par la direction du budget, sont déployés au sein de l’établissement.
+
+### Moyens de l’opérateur
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Immigration et asile Programme n° 303 OPÉRATEURS PLF 2016 -->
@@ -1421,7 +1487,7 @@ Compte de résultat (en milliers d’euros)
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
 | Personnel | 27 802 | 32 174 | Ressources de l’État | 39 300 | 46 000 |
-| dont charges de pensions civiles | 5 803 | 7 208 | - subventions de l’État | 39 300 | 46 000 |
+| › dont charges de pensions civiles | 5 803 | 7 208 | - subventions de l’État | 39 300 | 46 000 |
 | Fonctionnement | 12 563 | 14 591 | - ressources fiscales |  |  |
 | Intervention |  |  | Autres subventions | 995 | 942 |
 |  |  |  | Ressources propres et autres | 159 | 100 |
@@ -1453,10 +1519,8 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
-Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
-
 <!-- tableau id=p049-t370 pages=49 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1572,7 +1636,7 @@ Près d’un tiers des 110 000 étrangers primo-arrivants signataires de l’act
 | Coût moyen de gestion des formations linguistiques | € | ND | ND |  | ND | 1 000 | 1 000 |
 <!-- /tableau -->
 
-Précisions méthodologiques
+### Précisions méthodologiques
 
 Source des données : Office français de l’immigration et de l’intégration (OFII)
 
@@ -1614,11 +1678,17 @@ Or, cette inversion ajoutée à l’augmentation des stocks due à l’augmentat
 <!-- p. 56 -->
 <!-- entete-page: 56 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
-Précisions méthodologiques
+### Précisions méthodologiques
 
 Source des données : Ministère de l’Intérieur– direction de l’accueil, de l’accompagnement des étrangers et de la nationalité (DAAEN) – sous-direction de l’accès à la nationalité française (SDANF) – Logiciel PRENAT
 
-Mode de calcul : La durée moyenne d’instruction d’un dossier de naturalisation est établie de la manière suivante : Numérateur : somme des délais de traitement des dossiers de demande de naturalisation. Dénominateur : nombre total de dossier traités
+Mode de calcul :
+
+La durée moyenne d’instruction d’un dossier de naturalisation est établie de la manière suivante :
+
+Numérateur : somme des délais de traitement des dossiers de demande de naturalisation.
+
+Dénominateur : nombre total de dossier traités
 
 Le départ officiel du délai est le dépôt du dossier en préfecture attesté par la délivrance d’un récépissé. Sa date limite est la date de décision défavorable du préfet ou favorable du ministre (décret).
 
@@ -1726,9 +1796,11 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### DÉPENSES FISCALES3
 
-Avertissement
+### Avertissement
 
-Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
+Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales.
+
+Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
 ### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
@@ -1737,7 +1809,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
-| 120208 | Exonération d'impôt sur le revenu de l'aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d'origine Impôt sur le revenu Objectif : Aider les anciens migrants à se réinsérer dans leur pays d'origine Bénéficiaires 2014 : 0 ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Très bonne - Création : 2007 - Dernière modification : 2013 - Fin d'incidence budgétaire : 2014 - Fin du fait générateur : 2013 - CGI : 81-9° septies | 0 | - | - |
+| 120208 | Exonération d'impôt sur le revenu de l'aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d'origine<br>Impôt sur le revenu<br>Objectif : Aider les anciens migrants à se réinsérer dans leur pays d'origine<br>Bénéficiaires 2014 : 0 ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Très bonne - Création : 2007 - Dernière modification : 2013 - Fin d'incidence budgétaire : 2014 - Fin du fait générateur : 2013 - CGI : 81-9° septies | 0 | - | - |
 | Coût total des dépenses fiscales4 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
@@ -1923,7 +1995,9 @@ Par l’action 12, l’État garantit la déclinaison territoriale de la politiq
 
 ### 1. Les actions d’accompagnement du parcours individualisé des primo-arrivants
 
-### Autorisations d’engagement : 24 708 000 € Crédits de paiement : 24 708 000 €
+### Autorisations d’engagement : 24 708 000 €
+
+### Crédits de paiement : 24 708 000 €
 
 Les dépenses d’intervention pour l’accompagnement des étrangers primo-arrivants s’inscrivent dans la réforme de la politique d’accueil et d’intégration des étrangers en situation régulière afin d’adapter les dispositifs actuels à l’évolution des besoins et des profils des migrants tout en renforçant leur engagement dans le respect d’un véritable parcours d’intégration républicaine.
 
@@ -2024,7 +2098,9 @@ L’action 15 soutient l’accès au logement et à l’emploi des réfugiés et
 
 ### 1. Les centres provisoires d’hébergement des réfugiés (CPH)
 
-### Autorisations d’engagement : 16 305 400 € Crédits de paiement : 16 305 400 €
+### Autorisations d’engagement : 16 305 400 €
+
+### Crédits de paiement : 16 305 400 €
 
 Ces dépenses constituent des transferts aux autres collectivités. Pour répondre aux obligations de la Convention de Genève, la France s’est dotée d’un dispositif spécifique d’hébergement pour l’accueil des réfugiés, comportant 28 centres provisoires d’hébergement disposant de 1 136 places dont la mission principale est de favoriser l’accompagnement des réfugiés présentant des difficultés et nécessitant une prise en charge complète dans les premiers mois après l’obtention de leur statut. Ces structures sont considérées comme des centres d’hébergement de réinsertion sociale (CHRS). Les crédits nécessaires à leur financement sont mis à disposition des préfets de région. Les principaux éléments constitutifs des coûts sont l’hébergement, l’accompagnement administratif pour l’ouverture des droits sociaux, l’accompagnement social pour faciliter l’accès au logement, à l’emploi et à la formation. Ces établissements sont des structures hétérogènes dont le coût varie en fonction de plusieurs paramètres :
 
@@ -2130,17 +2206,15 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
-
-### DE FILE
+### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 <!-- tableau id=p070-t395 pages=70 -->
-DE FILE
+EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| OFII - Office français de l'immigration et de l'intégration |  | 785 801 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 0 | 801 |  |  | 0 | 841 |  |  |
+| OFII - Office français de l'immigration et de l'intégration |  | 785 |  |  |  |  |  |  |  |  |  |  |
+|  |  | 801 |  |  | 0 | 801 |  |  | 0 | 841 |  |  |
 | Total ETP |  | 785 |  |  |  |  |  |  |  |  |  |  |
 | Total ETPT |  | 801 |  |  | 0 | 801 |  |  | 0 | 841 |  |  |
 <!-- /tableau -->
@@ -2211,17 +2285,20 @@ L’OFII reçoit le dépôt des demandes de regroupement familial et effectue le
 
 Une réflexion est en cours pour que l'implication de l’OFII dans le contrôle médical des personnes primo-arrivantes sur notre territoire soit recentrée sur des objectifs de santé publique.
 
-#### 3 - Accueil des demandeurs d'asile
+3 - Accueil des demandeurs d'asile
 
 En matière d’accueil des demandeurs d’asile, la loi n° 2015-925 du 29 juillet 2015 portant réforme du droit d’asile confie à l’OFII les missions suivantes :
 
--l’information des demandeurs d’asile sur les conditions matérielles d’accueil (L744-1 du CESEDA) -la gestion des flux dans les centres relevant du dispositif national d’accueil (DNA) des demandeurs d’asile et des réfugiés (L744-3 du CESEDA). -l’évaluation des besoins particuliers des demandeurs d’asile (L744-6 du CESEDA) -la gestion de l’allocation versée aux demandeurs d’asile (L744-9 du CESEDA)
+- l’information des demandeurs d’asile sur les conditions matérielles d’accueil (L744-1 du CESEDA)
+- la gestion des flux dans les centres relevant du dispositif national d’accueil (DNA) des demandeurs d’asile et des réfugiés (L744-3 du CESEDA).
+- l’évaluation des besoins particuliers des demandeurs d’asile (L744-6 du CESEDA)
+- la gestion de l’allocation versée aux demandeurs d’asile (L744-9 du CESEDA)
 
 Pour la mise en œuvre de certaines activités d’accueil (pré-accueil, accompagnement social et administratif des demandeurs d’asile non hébergés par le DNA ou en attente de l’être), l’OFII passe convention avec des personnes morales de droit privé (L744-1).
 
 Par ailleurs, l’OFII gère les admissions des réfugiés dans les Centres Provisoires d’Hébergement  (L349-3 du CASF) et  organise pour le compte du ministère chargé de l’asile les opérations spécifiques d’accueil telles que le prévoient le plan « respecter les droits – faire respecter le droit » dit plan « Migrants » (circulaire du ministère de l’Intérieur du 22 juillet 2015) et les programmes de réinstallation des réfugiés (syriens et irakiens par exemple).
 
-#### 4 - Aides au retour et à la réinsertion
+4 - Aides au retour et à la réinsertion
 
 Conformément à l’article R 512-1-2 du CESEDA donnant compétence au Ministre de l’intérieur pour fixer les conditions d’octroi et le montant des aides au retour versées aux ressortissants étrangers par l’OFII, après avis de son Conseil d’Administration du 26 mars 2015, l’arrêté en date du 17 avril 2015 (publié au JO le 23 avril 2015) détermine le nouveau régime des aides au retour et à la réinsertion applicable pour les demandes d’aides au retour et à la réinsertion déposées, en directions territoriales, à compter du 1er mai 2015.
 
@@ -2312,10 +2389,9 @@ La totalité des fonds de concours dont bénéficie l’OFII est inscrit à son 
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
-Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
+Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
 <!-- tableau id=p075-t180 pages=75 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
