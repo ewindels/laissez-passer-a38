@@ -10977,21 +10977,17 @@ Un contrat a été passé pour assurer la continuité du soutien des terminaux p
 <!-- tableau id=p237-t302 pages=237 -->
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MIDS et suivi en |  |  |  |  | 229,51 | 2,56 |  | 2,56 |  |  | 232,07 |
-| + | 203,31 | 26,20 |  |  |  |  |  |  |  |  |  |
-| service |  |  |  |  |  |  |  |  |  |  |  |
+| MIDS et suivi en service | 203,31 | 26,20 |  |  | 229,51 | 2,56 |  | 2,56 |  |  | 232,07 |
 | terminaux MIDS terre | 53,84 | 1,3 |  |  | 55,14 | 10,6 |  | 10,6 |  |  | 65,74 |
 | TOTAL | 257,15 | 27,5 |  |  | 284,65 | 13,16 |  | 13,16 |  |  | 297,81 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
-| MIDS et suivi en |  |  |  |  | 229,51 | 1,63 | 0,93 | 2,56 | 12,72 | 23,41 | 232,07 |
-| + | 179,14 | 1,3 | 11,09 | 22,48 |  |  |  |  |  |  |  |
-| service |  |  |  |  |  |  |  |  |  |  |  |
+<!-- /tableau -->
+
+<!-- tableau id=p237-t400 pages=237 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MIDS et suivi en service | 179,14 | 1,3 | 11,09 | 22,48 | 229,51 | 1,63 | 0,93 | 2,56 | 12,72 | 23,41 | 232,07 |
 | terminaux MIDS terre | 42,09 | 7,11 | 3,26 | 2,68 | 55,14 | 5,01 | 5,59 | 10,6 | 8,27 | 8,27 | 65,74 |
 | TOTAL | 221,23 | 23,91 | 14,35 | 25,16 | 284,65 | 6,64 | 6,52 | 13,16 | 20,99 | 31,68 | 297,81 |
 <!-- /tableau -->

@@ -3761,8 +3761,11 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- tableau id=p099-t482 pages=99 unite="(en milliers d'euros)" -->
 COMPTE DE RÉSULTAT
 
-| Charges › Personnel dont charges de pensions civiles | Budget initial 2019 | Compte financier 2019 * | Produits › Subventions de l'État – subventions pour charges de service public – crédits d'intervention( transfert) | Budget initial 2019 › 8 246 8 246 | Compte financier 2019 * › 8 471 8 471 |
+| Charges | Budget initial 2019 | Compte financier 2019 * | Produits | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- | --- | --- | --- |
+| Personnel |  |  | Subventions de l'État | 8 246 | 8 471 |
+| dont charges de pensions civiles |  |  | – subventions pour charges de service public | 8 246 | 8 471 |
+|  |  |  | – crédits d'intervention( transfert) |  |  |
 | Fonctionnement autre que les charges de personnel | 14 703 | 14 744 | Fiscalité affectée |  |  |
 | Intervention (le cas échéant) |  |  | Autres subventions | 107 | 12 |
 | Opérations d'ordre (incluses dans Fonctionnement et/ou Intervention) | 1 750 | 1 940 | Autres produits | 5 600 | 7 479 |

@@ -750,13 +750,14 @@ La ministre s’est appuyée sur les recommandations de la mission pour proposer
 L’année 2012 a été la dernière année avant le passage de l’ensemble des universités au régime des responsabilités et compétences élargies. Ce processus s’est en effet achevé le 1er janvier 2013 avec les universités d’Antilles-Guyane, de La Réunion et de Polynésie. Pour pallier certaines difficultés budgétaires et économiques rencontrées par certains établissements en sus du dispositif dit de « double déficit », le ministère a mis en place en 2012 un dispositif de suivi, d’alerte et d’accompagnement. Un comité d’accompagnement reposant sur l’inspection générale de l’administration de l’éducation nationale et de la recherche est chargé d’établir des diagnostics « flash » de la situation financière de ces établissements, et, dans le cas de difficultés structurelles, des audits approfondis, visant à analyser le fonctionnement de l’établissement en rapport avec l’allocation des ressources et les activités de formation et de recherche. Une quinzaine d’établissements a ainsi bénéficié d’un audit en 2012. En outre un dispositif de formation-action associant les équipes dirigeantes des établissements et les contrôleurs budgétaires correspondants complète ce dispositif d’accompagnement. Celui-ci doit encore évoluer dans la perspective d’un dispositif global et dans une optique de soutenabilité générale.
 
 <!-- tableau id=p023-t653 pages=23 -->
-| RÉCAPITULATION DES | RÉCAPITULATION DES | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |
-| --- | --- | --- | --- |
-|  | OBJECTIF 1 | Répondre aux besoins de qualification supérieure |  |
-| › INDICATEUR 1.1 |  | Pourcentage d’une classe d’âge titulaire d’un diplôme | de l’enseignement supérieur |
-| ›› INDICATEUR 1.2 |  | Insertion professionnelle des jeunes diplômés (L/M/D) | trois ans après leur sortie de formation |
-| ››› |  | initiale |  |
-| ››› INDICATEUR 1.3 |  | Pourcentage d’une classe d’âge diplômée aux l’enseignement supérieur | différents niveaux de diplôme de |
+RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+
+|  |  |
+| --- | --- |
+| OBJECTIF 1 | Répondre aux besoins de qualification supérieure |
+| › INDICATEUR 1.1 | Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur |
+| › INDICATEUR 1.2 | Insertion professionnelle des jeunes diplômés (L/M/D) trois ans après leur sortie de formation initiale |
+| › INDICATEUR 1.3 | Pourcentage d’une classe d’âge diplômée aux différents niveaux de diplôme de l’enseignement supérieur |
 <!-- /tableau -->
 
 <!-- p. 24 -->
