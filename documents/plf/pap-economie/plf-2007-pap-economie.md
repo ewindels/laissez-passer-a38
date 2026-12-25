@@ -2168,9 +2168,15 @@ Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions dotations et recettes de fonctionnement | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
-| 34 617 | 4 823 |  | 110 181 | 149 621 |
-| › Personnel | Fonctionnement | Investissement | Total | Dépenses de l’opérateur (En milliers d’euros) |
-| ›› 33 312 | 8 110 * | 3 750 | 148 731 |  |
+| 34 617 | 4 823 | 0 | 110 181 | 149 621 |
+<!-- /tableau -->
+
+<!-- tableau id=p075-t688 pages=75 -->
+Dépenses de l’opérateur (En milliers d’euros)
+
+| Personnel | Fonctionnement | Investissement | Total |
+| --- | --- | --- | --- |
+| 33 312 | 8 110 * | 3 750 | 148 731 |
 
 * Les frais globaux de fonctionnement incluant les frais de personnel sont de l’ordre de 41,42 millions d’euros.
 <!-- /tableau -->
