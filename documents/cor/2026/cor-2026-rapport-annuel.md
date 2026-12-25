@@ -581,23 +581,35 @@ La baisse des pensions entraîne une diminution immédiate du revenu disponible 
 <!-- tableau id=p023-t103 pages=23 -->
 de différentes mesures de consolidation En écart au compte central
 
-| Modération des pensions de 6 milliards d'euros | Court terme 2 ans | Court terme 2 ans | Moyen terme 10 ans | Moyen terme 10 ans | Long terme 20 ans | Long terme 20 ans |
-| --- | --- | --- | --- | --- | --- | --- |
-| PIB (en %) |  | - - 0,1 à 0,2 |  | - - 0,1 à 0,2 |  | - 0,1 |
-| Emploi (en milliers) |  | - - 10 à 20 |  | - - 10 à 25 |  | - - 5 à 10 |
-| Solde primaire des APU (en pts de PIB) |  | \+0,1 |  | \+0,1 |  | \+0,1 |
-| Hausse des cotisations sociales retraite employeurs de 6 milliards d'euros | Court terme 2 ans |  | Moyen terme 10 ans |  | Long terme 20 ans |  |
-| › PIB (en %) |  | - 0,1 |  | - - 0,1 à 0,3 |  | - - 0,1 à 0,3 |
-| › Emploi (en milliers) |  | - - 25 à 50 |  | - - 20 à 75 |  | - - 15 à 80 |
-| › Solde primaire des APU (en pts de PIB) |  | \+0,1 | 0 à +0,1 |  | 0 à +0,1 |  |
-| Hausse des cotisations sociales retraite salariés de 6 milliards d'euros | Court terme 2 ans |  | Moyen terme 10 ans |  | Long terme 20 ans |  |
-| › PIB (en %) |  | - - 0,1 à 0,2 |  | - - 0,1 à 0,2 |  | - - 0,1 à 0,3 |
-| › Emploi (en milliers) |  | - - 15 à 30 |  | - - 20 à 70 |  | - - 15 à 80 |
-| › Solde primaire des APU (en pts de PIB) |  | \+0,1 |  | \+0,1 | \+0,05 à +0,1 |  |
-| Augmentation d'1 an de l'AOD | Court terme 2 ans |  | Moyen terme 10 ans |  | Long terme 20 ans |  |
-| › PIB (en %) |  | \+0,1 à +0,5 |  | \+0,5 à +0,7 |  | \+0,1 à +0,8 |
-| › Emploi (en milliers) |  | \+50 à +140 |  | \+160 à +250 |  | \+200 à +240 |
-| Solde primaire des APU (en pts de PIB) |  | \+0,05 à +0,4 |  | \+0,3 à +0,6 |  | \+0,3 à +0,65 |
+| Modération des pensions de 6 milliards d'euros | Court terme 2 ans | Moyen terme 10 ans | Long terme 20 ans |
+| --- | --- | --- | --- |
+| PIB (en %) | - 0,1 à - 0,2 | - 0,1 à - 0,2 | - 0,1 |
+| Emploi (en milliers) | - 10 à - 20 | - 10 à - 25 | - 5 à - 10 |
+| Solde primaire des APU (en pts de PIB) | \+0,1 | \+0,1 | \+0,1 |
+<!-- /tableau -->
+
+<!-- tableau id=p023-t201 pages=23 -->
+| Hausse des cotisations sociales retraite employeurs de 6 milliards d'euros | Court terme 2 ans | Moyen terme 10 ans | Long terme 20 ans |
+| --- | --- | --- | --- |
+| PIB (en %) | - 0,1 | - 0,1 à - 0,3 | - 0,1 à - 0,3 |
+| Emploi (en milliers) | - 25 à - 50 | - 20 à - 75 | - 15 à - 80 |
+| Solde primaire des APU (en pts de PIB) | \+0,1 | 0 à +0,1 | 0 à +0,1 |
+<!-- /tableau -->
+
+<!-- tableau id=p023-t299 pages=23 -->
+| Hausse des cotisations sociales retraite salariés de 6 milliards d'euros | Court terme 2 ans | Moyen terme 10 ans | Long terme 20 ans |
+| --- | --- | --- | --- |
+| PIB (en %) | - 0,1 à - 0,2 | - 0,1 à - 0,2 | - 0,1 à - 0,3 |
+| Emploi (en milliers) | - 15 à - 30 | - 20 à - 70 | - 15 à - 80 |
+| Solde primaire des APU (en pts de PIB) | \+0,1 | \+0,1 | \+0,05 à +0,1 |
+<!-- /tableau -->
+
+<!-- tableau id=p023-t398 pages=23 -->
+| Augmentation d'1 an de l'AOD | Court terme 2 ans | Moyen terme 10 ans | Long terme 20 ans |
+| --- | --- | --- | --- |
+| PIB (en %) | \+0,1 à +0,5 | \+0,5 à +0,7 | \+0,1 à +0,8 |
+| Emploi (en milliers) | \+50 à +140 | \+160 à +250 | \+200 à +240 |
+| Solde primaire des APU (en pts de PIB) | \+0,05 à +0,4 | \+0,3 à +0,6 | \+0,3 à +0,65 |
 <!-- /tableau -->
 
 Source : SG COR d’après les simulations de la DG Trésor (Mésange et modèle comptable), I-MIP (modèle CepreHANK) et OFCE (modèle EmeRaude).
@@ -2952,23 +2964,35 @@ Une hausse des cotisations sociales salariales se traduit à court terme, quant 
 <!-- tableau id=p125-t256 pages=125 -->
 de différentes mesures de consolidation En écart au compte central
 
-| Modération des pensions de 6 milliards d'euros | Court terme 2 ans | Court terme 2 ans | Moyen terme 10 ans | Moyen terme 10 ans | Long terme 20 ans | Long terme 20 ans |
-| --- | --- | --- | --- | --- | --- | --- |
-| PIB (en %) |  | - - 0,1 à 0,2 |  | - - 0,1 à 0,2 |  | - 0,1 |
-| Emploi (en milliers) |  | - - 10 à 20 |  | - - 10 à 25 |  | - - 5 à 10 |
-| Solde primaire des APU (en pts de PIB) |  | \+0,1 |  | \+0,1 |  | \+0,1 |
-| Hausse des cotisations sociales retraite employeurs de 6 milliards d'euros | Court terme 2 ans |  | Moyen terme 10 ans |  | Long terme 20 ans |  |
-| › PIB (en %) |  | - 0,1 |  | - - 0,1 à 0,3 |  | - - 0,1 à 0,3 |
-| › Emploi (en milliers) |  | - - 25 à 50 |  | - - 20 à 75 |  | - - 15 à 80 |
-| › Solde primaire des APU (en pts de PIB) |  | \+0,1 | 0 à +0,1 |  | 0 à +0,1 |  |
-| Hausse des cotisations sociales retraite salariés de 6 milliards d'euros | Court terme 2 ans |  | Moyen terme 10 ans |  | Long terme 20 ans |  |
-| › PIB (en %) |  | - - 0,1 à 0,2 |  | - - 0,1 à 0,2 |  | - - 0,1 à 0,3 |
-| › Emploi (en milliers) |  | - - 15 à 30 |  | - - 20 à 70 |  | - - 15 à 80 |
-| › Solde primaire des APU (en pts de PIB) |  | \+0,1 |  | \+0,1 | \+0,05 à +0,1 |  |
-| Augmentation d'1 an de l'AOD | Court terme 2 ans |  | Moyen terme 10 ans |  | Long terme 20 ans |  |
-| › PIB (en %) |  | \+0,1 à +0,5 |  | \+0,5 à +0,7 |  | \+0,1 à +0,8 |
-| › Emploi (en milliers) |  | \+50 à +140 |  | \+160 à +250 |  | \+200 à +240 |
-| Solde primaire des APU (en pts de PIB) |  | \+0,05 à +0,4 |  | \+0,3 à +0,6 |  | \+0,3 à +0,65 |
+| Modération des pensions de 6 milliards d'euros | Court terme 2 ans | Moyen terme 10 ans | Long terme 20 ans |
+| --- | --- | --- | --- |
+| PIB (en %) | - 0,1 à - 0,2 | - 0,1 à - 0,2 | - 0,1 |
+| Emploi (en milliers) | - 10 à - 20 | - 10 à - 25 | - 5 à - 10 |
+| Solde primaire des APU (en pts de PIB) | \+0,1 | \+0,1 | \+0,1 |
+<!-- /tableau -->
+
+<!-- tableau id=p125-t354 pages=125 -->
+| Hausse des cotisations sociales retraite employeurs de 6 milliards d'euros | Court terme 2 ans | Moyen terme 10 ans | Long terme 20 ans |
+| --- | --- | --- | --- |
+| PIB (en %) | - 0,1 | - 0,1 à - 0,3 | - 0,1 à - 0,3 |
+| Emploi (en milliers) | - 25 à - 50 | - 20 à - 75 | - 15 à - 80 |
+| Solde primaire des APU (en pts de PIB) | \+0,1 | 0 à +0,1 | 0 à +0,1 |
+<!-- /tableau -->
+
+<!-- tableau id=p125-t453 pages=125 -->
+| Hausse des cotisations sociales retraite salariés de 6 milliards d'euros | Court terme 2 ans | Moyen terme 10 ans | Long terme 20 ans |
+| --- | --- | --- | --- |
+| PIB (en %) | - 0,1 à - 0,2 | - 0,1 à - 0,2 | - 0,1 à - 0,3 |
+| Emploi (en milliers) | - 15 à - 30 | - 20 à - 70 | - 15 à - 80 |
+| Solde primaire des APU (en pts de PIB) | \+0,1 | \+0,1 | \+0,05 à +0,1 |
+<!-- /tableau -->
+
+<!-- tableau id=p125-t551 pages=125 -->
+| Augmentation d'1 an de l'AOD | Court terme 2 ans | Moyen terme 10 ans | Long terme 20 ans |
+| --- | --- | --- | --- |
+| PIB (en %) | \+0,1 à +0,5 | \+0,5 à +0,7 | \+0,1 à +0,8 |
+| Emploi (en milliers) | \+50 à +140 | \+160 à +250 | \+200 à +240 |
+| Solde primaire des APU (en pts de PIB) | \+0,05 à +0,4 | \+0,3 à +0,6 | \+0,3 à +0,65 |
 <!-- /tableau -->
 
 Source : SG COR d’après les simulations de la DG Trésor (Mésange et modèle comptable), I-MIP (modèle CepreHANK) et OFCE (modèle EmeRaude).
