@@ -4985,27 +4985,20 @@ Il est précisé que :
 | › - Nombre d'opérations (ligne 3 + ligne 12) | 15 | 52 010 | 51 615 | 51 572 | 51 441 | 52 337 | 52 378 | 51 740 | 50 168 | 48 871 | -2,6 % |
 | › - Droits simples rappelés (ligne 10 + ligne 13) | 16 | 7 118 | 7 606 | 7 954 | 8 349 | 9 077 | 8 465 | 7 976 | 8 666 | 7 992 | -7,8 % |
 | › - Pénalités (ligne 11 + ligne 14) | 17 | 2 445 | 2 329 | 2 446 | 2 466 | 3 235 | 3 127 | 2 908 | 3 769 | 2 778 | -26,3 % |
-| › B. Contrôle sur pièces a ) Nombre Impôt sur les sociétés (en dossiers) |  | 108 054 | 94 898 | 77 781 | 71 487 | 75 024 | 78 408 | 71 178 | 67 210 | 70 729 | 5,2 % |
-| › Impôt sur le revenu (en articles) |  | 810 123 | 742 511 | 697 513 | 686 442 | 658 298 | 683 080 | 635 507 | 628 113 | 569 221 | -9,4 % |
-| › Redevables rectifiés en taxes sur le chiffre d'affaires b |  | 81 109 | 77 046 | 69 832 | 63 570 | 61 143 | 60 078 | 55 322 | 57 545 | 50 755 | -11,8 % |
-| › Droits simples rappelés |  |  |  |  |  |  |  |  |  |  |  |
-| ) |  |  |  |  |  |  |  |  |  |  |  |
-| › I Impôt sur les sociétés | 18 | 650 | 569 | 501 | 425 | 493 | 451 | 680 | 581 | 685 | 17,9 % |
-| › . |  |  |  |  |  |  |  |  |  |  |  |
-| › I Impôt sur le revenu2 | 19 | 1261 | 1 248 | 1 221 | 1 199 | 1 235 | 1 316 | 1 463 | 1 844 | 1 904 | 3,3 % |
-| › I |  |  |  |  |  |  |  |  |  |  |  |
-| › I Taxes sur le chiffre d'affaires | 20 | 606 | 555 | 502 | 444 | 462 | 482 | 463 | 466 | 441 | -5,4 % |
-| › I |  |  |  |  |  |  |  |  |  |  |  |
-| › I Demandes de remboursement de crédits rejetées |  | 1246 | 861 | 1 375 | 1 210 | 1 127 | 1 490 | 1 106 | 1 318 | 1 449 | 9,9 % |
-| › I |  |  |  |  |  |  |  |  |  |  |  |
-| › I Droits d'enregistrement3 | 21 | 1560 | 1 267 | 1 298 | 1 363 | 1 382 | 1 339 | 1 904 | 1 581 | 1 494 | -5,5 % |
-| › V |  |  |  |  |  |  |  |  |  |  |  |
-| › V Impôts divers 4 | 22 | 24 | 17 | 11 | 238 | 314 | 384 | 579 | 698 | 753 | 7,9 % |
-| › . |  |  |  |  |  |  |  |  |  |  |  |
-| › V Impôt de solidarité sur la fortune 5 et 6 | 23 | 273 | 257 | 251 | 252 | 279 | 358 | 1 163 | 967 | 574 | -40,6 % |
+| B. Contrôle sur pièces |  |  |  |  |  |  |  |  |  |  |  |
+| › a) Nombre |  |  |  |  |  |  |  |  |  |  |  |
+| ›› Impôt sur les sociétés (en dossiers) |  | 108 054 | 94 898 | 77 781 | 71 487 | 75 024 | 78 408 | 71 178 | 67 210 | 70 729 | 5,2 % |
+| ›› Impôt sur le revenu (en articles) |  | 810 123 | 742 511 | 697 513 | 686 442 | 658 298 | 683 080 | 635 507 | 628 113 | 569 221 | -9,4 % |
+| ›› Redevables rectifiés en taxes sur le chiffre d'affaires |  | 81 109 | 77 046 | 69 832 | 63 570 | 61 143 | 60 078 | 55 322 | 57 545 | 50 755 | -11,8 % |
+| › b) Droits simples rappelés |  |  |  |  |  |  |  |  |  |  |  |
+| ›› I. Impôt sur les sociétés | 18 | 650 | 569 | 501 | 425 | 493 | 451 | 680 | 581 | 685 | 17,9 % |
+| ›› II Impôt sur le revenu2 | 19 | 1261 | 1 248 | 1 221 | 1 199 | 1 235 | 1 316 | 1 463 | 1 844 | 1 904 | 3,3 % |
+| ›› II Taxes sur le chiffre d'affaires | 20 | 606 | 555 | 502 | 444 | 462 | 482 | 463 | 466 | 441 | -5,4 % |
+| ›› II Demandes de remboursement de crédits rejetées |  | 1246 | 861 | 1 375 | 1 210 | 1 127 | 1 490 | 1 106 | 1 318 | 1 449 | 9,9 % |
+| ›› IV Droits d'enregistrement3 | 21 | 1560 | 1 267 | 1 298 | 1 363 | 1 382 | 1 339 | 1 904 | 1 581 | 1 494 | -5,5 % |
+| ›› V. Impôts divers 4 | 22 | 24 | 17 | 11 | 238 | 314 | 384 | 579 | 698 | 753 | 7,9 % |
+| ›› VI Impôt de solidarité sur la fortune 5 et 6 | 23 | 273 | 257 | 251 | 252 | 279 | 358 | 1 163 | 967 | 574 | -40,6 % |
 <!-- /tableau -->
-
-I
 
 <!-- p. 181 -->
 <!-- entete-page: PLF 2018 Résultats du contrôle fiscal Voies et Moyens I 181 -->
@@ -5013,12 +5006,11 @@ I
 <!-- tableau id=p181-t113 pages=181 -->
 |  |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | % Evolution 2016/2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pénalités appliquées (tous c impôts) ) |  | 450 | 441 | 443 | 463 | 532 | 587 | 1 056 | 1 303 | 1 397 | 7,2 % |
-| Récapitulation des résultats du |  | 5 620 | 4 774 | 5 159 | 5131 | 5292 | 5 821 | 7 357 | 7 456 | 7 300 | -2,1 % |
-| contrôle sur pièces (droits simples lignes 18 à 23) | 24 |  |  |  |  |  |  |  |  |  |  |
-| Récapitulation des résultats du contrôle sur place et sur pièces 25 (droits simples lignes 16 + 24): |  | 12 738 | 12 379 | 13 113 | 13 480 | 14 369 | 14 286 | 15 334 | 16 121 | 15 292 | -5,1 % |
-| Total des droits et pénalités du 25 bis contrôle sur place et sur pièces7 |  | 15 633 | 15 150 | 16 002 | 16 409 | 18 136 | 18 000 | 19 300 | 21 194 | 19 467 | -8,1 % |
-| Indice d'évolution en euros constants 26 |  | 106 | 103 | 109 | 112 | 120 | 119 | 124 | 125 |  |  |
+| c) Pénalités appliquées (tous impôts) |  | 450 | 441 | 443 | 463 | 532 | 587 | 1 056 | 1 303 | 1 397 | 7,2 % |
+| Récapitulation des résultats du contrôle sur pièces (droits simples lignes 18 à 23) | 24 | 5 620 | 4 774 | 5 159 | 5131 | 5292 | 5 821 | 7 357 | 7 456 | 7 300 | -2,1 % |
+| Récapitulation des résultats du contrôle sur place et sur pièces (droits simples lignes 16 + 24): | 25 | 12 738 | 12 379 | 13 113 | 13 480 | 14 369 | 14 286 | 15 334 | 16 121 | 15 292 | -5,1 % |
+| Total des droits et pénalités du contrôle sur place et sur pièces 7 | 25 bis | 15 633 | 15 150 | 16 002 | 16 409 | 18 136 | 18 000 | 19 300 | 21 194 | 19 467 | -8,1 % |
+| Indice d'évolution en euros constants | 26 | 106 | 103 | 109 | 112 | 120 | 119 | 124 | 125 |  |  |
 <!-- /tableau -->
 
 (1) Les chiffres indiqués sont nets des réductions de déficits pour l’impôt sur les sociétés et l’impôt sur le revenu. (2) (3) (6) et (7) Résultats inclus du STDR pour les années 2014, 2015 et 2016. (4) Contrôle sur pièces de TVA immobilière et prélèvement sur les profits immobiliers, et plus-values immobilières inclus. À partir de 2011, les contributions sociales et les taxes suivantes sont incluses : taxe d’apprentissage, taxe sur les salaires, TVS, PEEC, FPC, CAP, cotisation minimale TP, TASCOM, CAP et CVAE. (5) Y compris la relance des défaillants.

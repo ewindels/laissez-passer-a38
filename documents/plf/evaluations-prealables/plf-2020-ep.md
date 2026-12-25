@@ -26159,10 +26159,9 @@ L’exonération de cotisation est totale pour les revenus jusqu’à 30 000 �
 
 | Niveau d’exonération | 12 premiers mois (4 trimestres civils pour les micro-entrepreneurs) | 12 mois suivants (4 trimestres civils pour les micro-entrepreneurs) | 12 mois suivants (4 trimestres civils pour les micro-entrepreneurs) |
 | --- | --- | --- | --- |
-|  |  | - | - |
-| › réel | Toutes les cotisations sociales (sauf cotisation de retraite complémentaire et CSG-CRDS) |  |  |
-| ›› Micro-fiscaux non micro-sociaux | Toutes les cotisations sociales (sauf cotisation de retraite complémentaire et CSG-CRDS) | Prolongation de 2/3 des montants exonérés | Prolongation de 1/3 des montants exonérés |
-| ››› Micro-fiscaux micro-sociaux | 3/4 du taux global applicable au CA | 1/2 du taux global applicable au CA | 1/4 du taux global applicable au CA |
+| Travailleurs indépendants au réel | Toutes les cotisations sociales (sauf cotisation de retraite complémentaire et CSG-CRDS) | - | - |
+| Micro-fiscaux non micro-sociaux | Toutes les cotisations sociales (sauf cotisation de retraite complémentaire et CSG-CRDS) | Prolongation de 2/3 des montants exonérés | Prolongation de 1/3 des montants exonérés |
+| Micro-fiscaux micro-sociaux | 3/4 du taux global applicable au CA | 1/2 du taux global applicable au CA | 1/4 du taux global applicable au CA |
 <!-- /tableau -->
 
 <!-- p. 559 -->

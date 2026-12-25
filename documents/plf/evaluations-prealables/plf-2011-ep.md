@@ -10421,6 +10421,8 @@ Sans objet.
 
 ###### 3.4° Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
+Les nouvelles dispositions prévues s’appliqueraient pour les impositions établies à compter du 1er janvier 2011.
+
 <!-- tableau id=p296-t374 pages=296 -->
 | Modalités d’application dans les départements et régions d’outre-mer : | Modalités d’application dans les départements et régions d’outre-mer : |
 | --- | --- |
