@@ -3770,50 +3770,33 @@ En confortant le financement des TET et l’exercice par l’État de ses nouvel
 <!-- tableau id=p105-t177 pages=105 -->
 Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
-|  | 2012 | 2013 | 2014 |
-| --- | --- | --- | --- |
-| État |  |  |  |
-| › Dépenses de personnel (AE=CP) [1] |  |  |  |
-| › Dépenses hors personnel : AE [2] | 70 | 70 | 70 |
-| › Dépenses hors personnel : CP [3] | 70 | 70 | 70 |
-| Total pour l’État : AE = [1]+[2] | 70 | 70 | 70 |
-| Total pour l’État : CP [4] = [1]+[3] | 70 | 70 | 70 |
-| Collectivités territoriales [5] Sécurité sociale [6] Autres administrations publiques [7] |  |  |  |
-| Total pour l’ensemble des APU [4]+[5]+[6]+[7] | 70 | 70 | 70 |
+|  | 2012 | 2013 | 2014 | Coût pérenne ou économie pérenne (-) |
+| --- | --- | --- | --- | --- |
+| État |  |  |  |  |
+| › Dépenses de personnel (AE=CP) [1] |  |  |  |  |
+| › Dépenses hors personnel : AE [2] | 70 | 70 | 70 | 70 |
+| › Dépenses hors personnel : CP [3] | 70 | 70 | 70 | 70 |
+| Total pour l’État : AE = [1]+[2] | 70 | 70 | 70 | 70 |
+| Total pour l’État : CP [4] = [1]+[3] | 70 | 70 | 70 | 70 |
+| Collectivités territoriales [5] |  |  |  |  |
+| Sécurité sociale [6] |  |  |  |  |
+| Autres administrations publiques [7] |  |  |  |  |
+| Total pour l’ensemble des APU [4]+[5]+[6]+[7] | 70 | 70 | 70 | 70 |
 <!-- /tableau -->
-
-Coût pérenne
-
-ou économie pérenne (-)
-
-70
-
-70
-
-70
-
-70
-
-70
 
 ##### Disposition fiscale :
 
 <!-- tableau id=p105-t396 pages=105 -->
 Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
-|  | 2012 | 2013 | 2014 |
-| --- | --- | --- | --- |
-| État Collectivités territoriales Sécurité sociale Autres administrations publiques | 70 | 70 | 70 |
-| Total pour l’ensemble des APU | 70 | 70 | 70 |
+|  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
+| --- | --- | --- | --- | --- |
+| État | 70 | 70 | 70 | 70 |
+| Collectivités territoriales |  |  |  |  |
+| Sécurité sociale |  |  |  |  |
+| Autres administrations publiques |  |  |  |  |
+| Total pour l’ensemble des APU | 70 | 70 | 70 | 70 |
 <!-- /tableau -->
-
-Augmentation pérenne (+)
-
-ou diminution pérenne (-)
-
-70
-
-70
 
 La recette fiscale supplémentaire de 70 M€ couvre strictement le financement de la dépense supplémentaire liée à l’avis rendu par l’ARAF sur le barème des redevances de circulation des trains TET. Globalement, la mesure est donc neutre pour l’Etat.
 

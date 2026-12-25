@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 28
+    tableau: p028-t130
+    cellule: ["Jusqu'à 48 637", Déciles des foyers fiscaux perdants]
+    imprime: "88 620"
+    correct: "88 260"
+    motif: "coquille : les déciles sont égaux, et le total 882 600 vaut 10 × 88 260"
 ---
 
 <!-- p. 1 -->
@@ -954,19 +960,19 @@ er janvier 2014.
 <!-- tableau id=p028-t130 pages=28 -->
 Répartition des déciles de foyers fiscaux concernés par la mesure en fonction du revenu fiscal de référence (RFR)
 
-| Borne inférieure Borne supérieure de RFR de RFR | Déciles des foyers fiscaux perdants | Gain budgétaire (en M€) |
-| --- | --- | --- |
-| Jusqu'à 48 637 | 88 620 | 26 |
-| 48 637 66 596 | 88 260 | 31 |
-| › 66 596 73 083 | 88 260 | 28 |
-| 73 083 79 203 | 88 260 | 43 |
-| 79 203 87 377 | 88 260 | 45 |
-| 87 377 96 578 | 88 260 | 50 |
-| 96 578 110 030 | 88 260 | 59 |
-| 110 030 132 255 | 88 260 | 66 |
-| 132 255 180 517 | 88 260 | 71 |
-| › Plus de 180 517 | 88 260 | 73 |
-| Total | 882 600 | 490 |
+| Borne inférieure de RFR | Borne supérieure de RFR | Déciles des foyers fiscaux perdants | Gain budgétaire (en M€) |
+| --- | --- | --- | --- |
+|  | Jusqu'à 48 637 | 88 620 | 26 |
+| 48 637 | 66 596 | 88 260 | 31 |
+| 66 596 | 73 083 | 88 260 | 28 |
+| 73 083 | 79 203 | 88 260 | 43 |
+| 79 203 | 87 377 | 88 260 | 45 |
+| 87 377 | 96 578 | 88 260 | 50 |
+| 96 578 | 110 030 | 88 260 | 59 |
+| 110 030 | 132 255 | 88 260 | 66 |
+| 132 255 | 180 517 | 88 260 | 71 |
+| Plus de 180 517 |  | 88 260 | 73 |
+| Total |  | 882 600 | 490 |
 <!-- /tableau -->
 
 Elle n’aura pas d’impact sur les foyers bénéficiant d’un avantage en impôt dérogatoire sous forme de demi-part supplémentaire en raison de la situation spécifique de l’un des membres du foyer (invalide, ancien combattant, veuve de guerre, parent isolé, vieux parent).
