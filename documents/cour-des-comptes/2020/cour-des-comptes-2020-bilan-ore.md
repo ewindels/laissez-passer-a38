@@ -3562,8 +3562,8 @@ Tableau n° 29 : évolution entre 2017 et 2019 des paramétrages des matières p
 | Mathématiques de spécialité | 0,08 | 0,16 |  | 0,04 | 0,11 |  |
 | + |  |  | 0,16 |  |  | 0,11 |
 | Économie-Droit | 0,07 | 0,10 | 0,10 | 0,05 | 0,07 | 0,07 |
-| Enseignement | 0,09 | 0,12 |  | 0,04 | 0,09 |  |
-| technologique et professionnel |  |  | 0,12 |  |  | 0,09 |
+| Enseignement technologique et professionnel | 0,09 | 0,12 |  | 0,04 | 0,09 |  |
+| + |  |  | 0,12 |  |  | 0,09 |
 | Prévention- | 0,03 | 0,06 |  | 0,01 | 0,05 |  |
 | Santé- |  |  | 0,07 |  |  | 0,05 |
 | Environnement |  |  |  |  |  |  |

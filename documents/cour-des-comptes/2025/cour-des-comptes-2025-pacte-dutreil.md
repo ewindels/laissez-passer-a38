@@ -2411,8 +2411,8 @@ ANNEXES
 | La présence d’une holding + La fonction de direction |  |  |  | 1 |
 | + |  | 1 |  |  |
 | La complexité générale du dispositif (texte et/ou doctrine administrative) + La |  |  |  |  |
-| présence d’une holding + La présence |  |  |  | 1 |
-| d’actifs patrimoniaux dans la société |  |  | 1 |  |
+| présence d’une holding + La présence d’actifs patrimoniaux dans la société |  |  |  | 1 |
+| + |  |  | 1 |  |
 | (trésorerie, immobilier etc.) + La fonction de direction |  |  |  |  |
 | La présence d’actifs patrimoniaux dans la société (trésorerie, immobilier etc.) |  |  |  | 1 |
 | + |  |  | 1 |  |

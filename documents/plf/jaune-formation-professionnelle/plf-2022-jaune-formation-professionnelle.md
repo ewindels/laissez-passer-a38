@@ -3071,8 +3071,8 @@ Répartition des bénéficiaires suivant la catégorie socio-professionnelle 202
 | Professions intermédiaires- Agents de maitrises-techniciens | 1 182 | 632 |  |  |
 | + |  |  | 1 745 | 941 |
 | Pourcentage (%) | 7,50% | 53,50% | 9,60% | 5,2% |
-| Cadres Supérieurs et professions | 910 | 500 |  |  |
-| intellectuelles |  |  | 1 130 | 673 |
+| Cadres Supérieurs et professions intellectuelles | 910 | 500 |  |  |
+| + |  |  | 1 130 | 673 |
 | Pourcentage (%) | 5,80% | 54,90% | 6,20% | 3,7% |
 | Non répartis | 571 | 292 | 61 | 31 |
 | Pourcentage (%) | 3,60% | 51,10% | 0,30% | 0,2% |

@@ -4481,8 +4481,8 @@ Figure 1 : Effectifs en formation et nombre de jours de formation par ministère
 | Transition écologique et solidaire | 8 200 | 102 800 | 2,2 | 93 200 | 140 100 | 3,0 | 101 400 | 242 900 | 5,3 |
 | Formation interministériell e | 1 700 | 98 100 | - | 79 700 | 199 800 | - | 81 400 | 297 900 | - |
 | Ensemble, hors |  | 3 322 |  |  | 2 282 |  |  |  |  |
-| Éducation | 462 600 |  | 5,4 | 1 360 000 |  | 3,7 | 1 822 500 | 5 604 800 | 9,1 |
-| nationale |  | 300 |  |  | 500 |  |  |  |  |
+| Éducation nationale | 462 600 |  | 5,4 | 1 360 000 |  | 3,7 | 1 822 500 | 5 604 800 | 9,1 |
+| + |  | 300 |  |  | 500 |  |  |  |  |
 | Ensemble, y compris Éducation nationale (1) | 586 200 | 3 502 200 | 2,1 | 2 535 600 | 4 061 500 | 2,4 | 3 121 900 | 7 563 600 | 4,5 |
 | Évolution 2022/2021(3) | 6% | 0% | -1% | 17% | 18% | 16% | 15% | 8% | 7% |
 <!-- /tableau -->

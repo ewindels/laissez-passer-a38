@@ -177,8 +177,8 @@ INDICATEUR 2.1 : Évolution de l’indice de Gini mesurant l’effet de la pér�
 | Indice de Gini des communes après péréquation verticale | Nombre | so |  | 0,137648 | 0,134245 |  | 0,133382 |  |  |
 | Efficacité de la péréquation verticale (évolution de l’indice de Gini) | Pourcentag e | % | Diminution | -7,4 % | -7,6 % | -7,6 % | -7,9 % | -8,2 % | -8,5 % |
 | › Indice de Gini |  |  |  |  |  |  |  |  |  |
-| › des EPCI |  |  |  | 0,169102 |  |  |  |  |  |
-| › avant péréquation | Nombre | so |  |  | 0,161230 |  | 0,157248 |  |  |
+| › des EPCI avant péréquation | Nombre |  |  | 0,169102 |  |  |  |  |  |
+| + |  | so |  |  | 0,161230 |  | 0,157248 |  |  |
 | › Indice de Gini des EPCI après péréquation verticale | Nombre | so |  | 0,160510 | 0,152106 |  | 0,147281 |  |  |
 | Efficacité de la péréquation verticale (évolution de l’indice de Gini) | Pourcentag e | % | Diminution | -5,1 % | -5,7 % | -5,7 % | -6,3 % | -6,9 % | -7,2 % |
 | › Indice de Gini |  |  |  |  |  |  |  |  |  |
@@ -189,8 +189,8 @@ INDICATEUR 2.1 : Évolution de l’indice de Gini mesurant l’effet de la pér�
 | + |  | so |  |  | 0,043470 |  | 0,040581 |  |  |
 | Efficacité de la péréquation verticale (évolution de l’indice de Gini) | Pourcentag e | % | Hausse | -20,5 % | -21,9 % | -21,9 % | -27,5 % | -21,9 % | -21,9 % |
 | › Indice de Gini des |  |  |  |  |  |  |  |  |  |
-| › départements |  |  |  | 0,027869 | 0,026367 |  |  |  |  |
-| › après péréquation verticale et horizontale | Nombre | so |  |  |  |  | 0,021390 |  |  |
+| › départements après péréquation verticale et horizontale | Nombre |  |  | 0,027869 | 0,026367 |  |  |  |  |
+| + |  | so |  |  |  |  | 0,021390 |  |  |
 | Efficacité de la péréquation verticale et horizontale (évolution de l’indice de Gini) | Pourcentage |  | Stabilisation | -41,7 % | -39,3 % | -40 % | -47,3 % | -47,3 % | -47,3 % |
 <!-- /tableau -->
 
@@ -1667,8 +1667,8 @@ INDICATEUR 2.2 : Évolution de l’indice de Gini mesurant l’effet de la pér�
 | Indice de Gini des communes après péréquation verticale | Nombre | so |  | 0,137648 | 0,134245 |  | 0,133382 |  |  |
 | Efficacité de la péréquation verticale (évolution de l’indice de Gini) | Pourcentag e | % | Diminution | -7,4 % | -7,6 % | -7,6 % | -7,9 % | -8,2 % | -8,5 % |
 | › Indice de Gini |  |  |  |  |  |  |  |  |  |
-| › des EPCI |  |  |  | 0,169102 |  |  |  |  |  |
-| › avant péréquation | Nombre | so |  |  | 0,161230 |  | 0,157248 |  |  |
+| › des EPCI avant péréquation | Nombre |  |  | 0,169102 |  |  |  |  |  |
+| + |  | so |  |  | 0,161230 |  | 0,157248 |  |  |
 | › Indice de Gini des EPCI après péréquation verticale | Nombre | so |  | 0,160510 | 0,152106 |  | 0,147281 |  |  |
 | Efficacité de la péréquation verticale (évolution de l’indice de Gini) | Pourcentag e | % | Diminution | -5,1 % | -5,7 % | -5,7 % | -6,3 % | -6,9 % | -7,2 % |
 | › Indice de Gini |  |  |  |  |  |  |  |  |  |
@@ -1679,8 +1679,8 @@ INDICATEUR 2.2 : Évolution de l’indice de Gini mesurant l’effet de la pér�
 | + |  | so |  |  | 0,043470 |  | 0,040581 |  |  |
 | Efficacité de la péréquation verticale (évolution de l’indice de Gini) | Pourcentag e | % | Hausse | -20,5 % | -21,9 % | -21,9 % | -27,5 % | -21,9 % | -21,9 % |
 | › Indice de Gini des |  |  |  |  |  |  |  |  |  |
-| › départements |  |  |  | 0,027869 | 0,026367 |  |  |  |  |
-| › après péréquation verticale et horizontale | Nombre | so |  |  |  |  | 0,021390 |  |  |
+| › départements après péréquation verticale et horizontale | Nombre |  |  | 0,027869 | 0,026367 |  |  |  |  |
+| + |  | so |  |  |  |  | 0,021390 |  |  |
 | Efficacité de la péréquation verticale et horizontale (évolution de l’indice de Gini) | Pourcentage |  | Stabilisation | -41,7 % | -39,3 % | -40 % | -47,3 % | -47,3 % | -47,3 % |
 <!-- /tableau -->
 

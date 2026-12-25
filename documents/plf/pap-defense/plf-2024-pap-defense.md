@@ -2479,8 +2479,8 @@ SYNTHÈSE PAR OS ET PAR TITRE
 
 | OS | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Activités |  |  |  |  |  |  |  |  |  | 1,51 |
-| opérationnelles | 1,51 | - | - | - | 1,51 | 1,51 | - | - | - |  |
+| Activités opérationnelles |  |  |  |  |  |  |  |  |  | 1,51 |
+| + | 1,51 | - | - | - | 1,51 | 1,51 | - | - | - |  |
 | Fonctionnement et activités spécifiques |  |  |  |  |  |  |  |  |  | 41,39 |
 | + | 3,74 | - | 37,65 | - | 41,39 | 3,74 | - | 37,65 | - |  |
 | Prospective et préparation de l’avenir |  |  |  |  |  |  |  |  |  | 1,30 |

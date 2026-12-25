@@ -2142,8 +2142,8 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | ›› | - Coordination des moyens de secours |  | 231 592 644,78 |  |  |  | 9 144 578,22 |
 | › | Solidarité, insertion et égalité des chances | 12 592 833 121,04 |  |  |  | 5 806 493,96 |  |
 | › | - Lutte contre la pauvreté : revenu de |  |  |  |  |  |  |
-| › | solidarité active et expérimentations |  |  |  |  |  | 1 073 099,18 |
-| › | sociales |  | 1 481 048 668,82 |  |  |  |  |
+| › | solidarité active et expérimentations sociales |  |  |  |  |  | 1 073 099,18 |
+| + |  |  | 1 481 048 668,82 |  |  |  |  |
 | › | - Actions en faveur des familles vulnérables |  | 406 185 744,50 |  |  |  | 114 199,50 |
 | › | - Handicap et dépendance |  | 9 487 866 272,26 |  |  |  | 0,74 |
 | › | - Égalité entre les hommes et les femmes |  | 27 793 749,73 |  |  |  | 650 421,27 |

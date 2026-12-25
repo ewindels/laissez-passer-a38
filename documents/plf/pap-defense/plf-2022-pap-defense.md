@@ -2143,8 +2143,8 @@ SYNTHÈSE PAR OS ET PAR TITRE (EN M€)
 
 | TBF1n › OS | AE › Titre3 | AE › Titre5 | AE › Titre6 | AE › Titre7 | AE › Total | CP › Titre3 | CP › Titre5 | CP › Titre6 | CP › Titre7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Activités |  |  |  |  |  |  |  |  |  | 1,48 |
-| opérationnelles | 1,48 | - | - | - | 1,48 | 1,48 | - | - | - |  |
+| Activités opérationnelles |  |  |  |  |  |  |  |  |  | 1,48 |
+| + | 1,48 | - | - | - | 1,48 | 1,48 | - | - | - |  |
 | Fonctionnement et activités spécifiques |  |  |  |  |  |  |  |  |  | 38,33 |
 | + | 3,23 | - | 35,10 | - | 38,33 | 3,23 | - | 35,10 | - |  |
 | Prospective et préparation de l'avenir |  |  |  |  |  |  |  |  |  | 1,50 |

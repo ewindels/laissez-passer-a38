@@ -2477,8 +2477,8 @@ La prévision s’établit à 979 M€ en 2022, en hausse de +180 M€ par rap
 | Répartition des remboursements et dégrèvements | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et |  | 122 442 905 |  |  |  |  |  |  |
-| 200 dégrèvements d'impôts | 128 092 512 |  | 122 878 124 | -1 416 200 | 1 448 017 | 1 072 000 |  | 123 981 941 |
-| d'État (crédits évaluatifs) |  | 122 244 830 |  |  |  |  |  |  |
+| 200 dégrèvements d'impôts d'État (crédits évaluatifs) | 128 092 512 |  | 122 878 124 | -1 416 200 | 1 448 017 | 1 072 000 |  | 123 981 941 |
+| + |  | 122 244 830 |  |  |  |  |  |  |
 | Remboursements et 11 restitutions liés à la mécanique de l'impôt | 85 077 508 | 84 893 458 | 85 164 034 | 687 499 |  |  |  | 85 851 533 |
 | 01 Impôts sur les sociétés | 13 400 938 | 16 377 452 | 14 805 574 | -2 327 508 |  |  |  | 12 478 066 |
 | 02 Taxe sur la valeur ajoutée | 59 960 465 | 57 611 770 | 60 515 513 | 2 960 388 |  |  |  | 63 475 901 |
@@ -2507,8 +2507,8 @@ La prévision s’établit à 979 M€ en 2022, en hausse de +180 M€ par rap
 | ›› Autres remboursements et dégrèvements liés à la gestion des 08 produits de l'État - Dations en paiement, intérêts moratoires, remises de débets | 2 017 648 | 1 256 000 | 871 680 | -191 500 | 98 820 |  |  | 779 000 |
 | ›› Prélèvement à la source (PAS) : 09 dégrèvements et restitutions | 261 164 | 259 400 | 200 000 |  |  |  |  | 200 000 |
 | ›› Remboursements et |  | 6 890 786 |  |  |  |  |  |  |
-| › 201 dégrèvements d'impôts | 22 928 799 |  | 7 771 000 | -502 000 | -643 000 |  |  | 6 626 000 |
-| › locaux (crédits évaluatifs) |  | 7 094 000 |  |  |  |  |  |  |
+| › 201 dégrèvements d'impôts locaux (crédits évaluatifs) | 22 928 799 |  | 7 771 000 | -502 000 | -643 000 |  |  | 6 626 000 |
+| + |  | 7 094 000 |  |  |  |  |  |  |
 | › Taxe professionnelle et contribution économique territoriale et autres impôts 01 économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | 6 117 848 | 3 960 786 | 4 756 000 | -503 000 | -643 000 |  |  | 3 610 000 |
 | › Taxe professionnelle et contribution économique territoriale et autres 01 impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | 6 117 848 | 3 960 786 | 4 756 000 | -503 000 | -643 000 |  |  | 3 610 000 |
 | › 02 Taxes foncières | 1 884 012 | 1 668 000 | 1 792 000 |  |  |  |  | 1 792 000 |

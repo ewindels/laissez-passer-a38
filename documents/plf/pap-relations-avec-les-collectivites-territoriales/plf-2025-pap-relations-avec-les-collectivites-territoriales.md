@@ -1477,8 +1477,8 @@ INDICATEUR 2.2 : Contribution de la péréquation verticale à la réduction des
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2022 réalisation | 2023 réalisation | 2024 prévision PAP 2024 | 2024 prévision actualisée | 2025 prévision | 2026 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | % de communes dont le potentiel |  |  |  |  |  |  |  |  |  |
-| financier par habitant cesse d’être |  |  |  | 10,1 |  |  |  |  |  |
-| inférieur à 75 % de la moyenne de la strate après intervention de la péréquation verticale | % | so | Progression |  | 10,1 | 9,9 | 9,3 | 9,5 | 9,7 |
+| financier par habitant cesse d’être inférieur à 75 % de la moyenne de la strate après intervention de la péréquation verticale | % |  |  | 10,1 |  |  |  |  |  |
+| + |  | so | Progression |  | 10,1 | 9,9 | 9,3 | 9,5 | 9,7 |
 | Nombre de départements dont le pfi/hab. cesse d’être |  |  |  |  |  |  |  |  |  |
 | inférieur à 90 % de la moyenne nationale après intervention de la péréquation verticale | Nombr e |  |  |  |  | 6 |  |  |  |
 | + |  | so | Progression | 5 | 6 |  | 6 | 6 | 6 |

@@ -1992,8 +1992,8 @@ Autorisations d’engagement et crédits de paiement (en €)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PMI, pensions d'ayant- |  |  |  |  |  |  |  |  |  | pensionnés Nb | 4 |
 | + | 850 859 |  |  |  | 850 859 |  |  |  | 178 | (effectif moyen) | 762 |
-| ACT |  |  | 856 650 569 | 5 790 701 |  |  | 856 650 569 | 5 790 701 |  |  |  |
-| cause, allocations diverses | 868 |  |  |  | 868 |  |  |  | 862 |  |  |
+| ACT cause, allocations diverses |  |  | 856 650 569 | 5 790 701 |  |  | 856 650 569 | 5 790 701 |  |  |  |
+| + | 868 |  |  |  | 868 |  |  |  | 862 |  |  |
 | Total | 850 859 868 |  | 856 650 569 | 5 790 701 | 850 859 868 |  | 856 650 569 | 5 790 701 |  |  |  |
 <!-- /tableau -->
 

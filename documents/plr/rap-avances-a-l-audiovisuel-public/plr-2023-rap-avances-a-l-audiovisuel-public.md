@@ -2696,8 +2696,8 @@ Indicateur de suivi 2-2-1 : suivi des audiences sur les médias traditionnels (T
 
 |  | Unité |  | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| France 24 | millions | / |  |  |  |  | 97,8 | 101,7 | 99,3 |
-|  | semaines |  | 61,2 | 79,8 | 87,1 | 98,5 |  |  |  |
+| France 24 | millions semaines | / |  |  |  |  | 97,8 | 101,7 | 99,3 |
+| + |  |  | 61,2 | 79,8 | 87,1 | 98,5 |  |  |  |
 | Afrique francophone / Océan Indien | millions semaines | / | 26,0 | 27,9 | 26,2 | 27,8 | 28,1 | 27,6 | 34,1 |
 | Afrique non francophone | millions semaines | / | 3,2 | 3,0 | 8,9 | 11,3 | 11,4 | 12,4 | 12,7 |
 | Afrique du Nord et Moyen-Orient | millions semaines | / | 23,6 | 26,1 | 23,9 | 26,6 | 23,4 | 21 | 22,4 |

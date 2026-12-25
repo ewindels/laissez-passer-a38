@@ -1700,8 +1700,8 @@ Exécution par action et sous-action en hors titre 2
 | + |  |  |  |  | 2,52 | 2,58 |  |  |
 | › 02-01 Promotion du Français | 16,56 | 16,60 | 18,77 | 18,80 |  |  | 13,3% | 13,3% |
 | + |  |  |  |  | 2,21 | 2,20 |  |  |
-| › 02-05 Coopération | 55,15 | 55,14 | 50,41 | 50,35 | - | - | -8,6% | -8,7% |
-| › culturelle |  |  |  |  | 4,74 | 4,79 |  |  |
+| › 02-05 Coopération culturelle | 55,15 | 55,14 | 50,41 | 50,35 | - | - | -8,6% | -8,7% |
+| + |  |  |  |  | 4,74 | 4,79 |  |  |
 | 03 Objectifs et développement durable | 2,28 | 2,28 | 1,54 | 1,54 | - | - | - | - |
 | + |  |  |  |  | 0,74 | 0,74 | 32,5% | 32,5% |
 | 04 Enseignement supérieur et recherche | 81,47 | 81,47 | 76,13 | 76,13 | - | - | -6,6% | -6,6% |

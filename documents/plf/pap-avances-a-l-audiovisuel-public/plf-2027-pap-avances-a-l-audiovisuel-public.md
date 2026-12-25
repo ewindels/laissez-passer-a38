@@ -2151,8 +2151,8 @@ Indicateur de suivi 2-2-1 : suivi des audiences broadcast (radio / TV) par zone 
 | Afrique non francophone | millions / semaines | 11,2 | 11,0 | 11,0 | 5,8 | 6,5 | 6,9 | 7,1 | stable | stable |
 | Europe | millions / semaines | 1,5 | 1,3 | 1,5 | 2,4 | 2,2 | 2,2 | 2,3 | stable | stable |
 |  | millions / |  |  |  |  | 2,6 | 1,5 | 0,4** | stable | stable |
-| Maghreb | semaines | 0,9 | 2,0 | 2,3 | 1,8 |  |  |  |  |  |
-|  | millions / semaines |  |  |  |  | 0,1 | 0 | 0 | Stable | stable |
+| Maghreb | millions / semaines | 0,9 | 2,0 | 2,3 | 1,8 |  |  |  |  |  |
+| + |  |  |  |  |  | 0,1 | 0 | 0 | Stable | stable |
 | Asie |  | 1,4 | 1 | 0,1 | 0,1 |  |  |  |  |  |
 | Amérique latine / Caraïbes | millions / semaines | 3,4 | 13,0 | 13,0 | 16,6 | 16,6 | 28,4 | 28,4 | stable | stable |
 | MCD | millions / semaines | 9,8 | 9,3 | 10,4 | 9,2 | 7,6 | 5,5 | 4,5 | stable | stable |

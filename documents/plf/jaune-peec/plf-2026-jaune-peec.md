@@ -408,8 +408,8 @@ Aides aux personnes physiques :
 |  | AFL NPNRU (Prêts) | 40 | 40 | 60 | 70 | 90 |  |
 |  | AFL Digneo (Prêts) | 20 | 20 | 20 | 20 | 20 |  |
 |  | Prêts PM Logement social | 440 | 400 | 400 | 400 | 390 |  |
-|  | Prêts PM Logement |  |  |  |  |  | 2 230 |
-|  | intermédiaire | 50 | 40 | 40 | 40 | 30 |  |
+|  | Prêts PM Logement intermédiaire |  |  |  |  |  | 2 230 |
+| + |  | 50 | 40 | 40 | 40 | 30 |  |
 |  | Prêts PM DROM | 152 | 157 | 157 | 157 | 157 | 780 |
 |  | Innovation - Ingénierie territoriale | 10 | 14 | 14 | 14 | 13 | 65 |
 |  | TOTAL Personnes morales | 1097 | 1071 | 1091 | 1106 | 1110 | 5 475 |

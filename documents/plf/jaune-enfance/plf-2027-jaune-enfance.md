@@ -2338,8 +2338,8 @@ Elle s’articule avec la stratégie nationale TND/autisme 2023-2027, qui couvre
 | ›› CAMSP | 50 | 7 |  | 11 |  | 19 |
 | › - Dont plateforme de coordination et d'orientation |  |  | 0 |  | 0 |  |
 | + | 55 | 11 |  | 19 |  | 35 |
-| › Stratégie Nationale pour Autisme | 0 |  |  |  | 0 |  |
-| › (2023-2027) |  | 0 | 4 | 2 |  | 4 |
+| › Stratégie Nationale pour Autisme (2023-2027) | 0 |  |  |  | 0 |  |
+| + |  | 0 | 4 | 2 |  | 4 |
 | › Dont Service accompagnement | 0 | 0 |  |  | 0 |  |
 | ›› Autisme |  |  | 4 | 2 |  | 4 |
 | Total | 910 | 262 | 4 | 487 | 0 | 791 |
