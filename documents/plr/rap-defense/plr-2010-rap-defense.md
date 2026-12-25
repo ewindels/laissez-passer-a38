@@ -8856,7 +8856,7 @@ Les indicateurs actuels ne permettent pas de traduire et de mesurer suffisamment
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p216-t254 pages=216 lignes="Prévision LFI 2010|Consommation 2010" -->
+<!-- tableau id=p216-t254 pages=216-217 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
@@ -8904,20 +8904,15 @@ Les indicateurs actuels ne permettent pas de traduire et de mesurer suffisamment
 | + |  | Consommation 2010 |  | 36 089 974 | 357 748 623 |  |  | 393 838 597 |  |
 | › 10-03 | Accompagnement économique des restructurations | Prévision LFI 2010 |  | 500 000 |  | 48 240 804 |  | 48 740 804 | 48 740 804 |
 | + |  | Consommation 2010 |  | 2 186 221 |  | 17 042 788 |  | 19 229 009 |  |
+| Total des AE prévues en LFI |  |  | 895 453 747 | 713 293 145 | 1 356 146 243 | 48 676 183 | 5 800 000 | 3 019 369 318 | 3 024 521 276 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+2 762 257 |  |  |  | \+2 762 257 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | \+63 966 866 | \+211 031 390 |  |  |  | \+274 998 256 |  |
+| Total des AE ouvertes |  |  | 959 420 613 | 2 337 709 218 |  |  |  | 3 297 129 831 |  |
+| Total des AE consommées |  |  | 959 420 360 | 1 235 677 345 | 696 814 488 | 23 054 059 | 5 800 000 | 2 910 790 636 |  |
 <!-- /tableau -->
 
 <!-- p. 217 -->
 <!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 217 -->
-
-<!-- tableau id=p217-t113 pages=217 -->
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total des AE prévues en LFI | 895 453 747 | 713 293 145 | 1 356 146 243 | 48 676 183 | 5 800 000 | 3 019 369 318 | 3 024 521 276 |
-| Ouvertures par voie de FDC et ADP | 0 | \+2 762 257 |  |  |  | \+2 762 257 |  |
-| Ouvertures/annulations (hors FDC et ADP) | \+63 966 866 | \+211 031 390 |  |  |  | \+274 998 256 |  |
-| Total des AE ouvertes | 959 420 613 | 2 337 709 218 |  |  |  | 3 297 129 831 |  |
-| Total des AE consommées | 959 420 360 | 1 235 677 345 | 696 814 488 | 23 054 059 | 5 800 000 | 2 910 790 636 |  |
-<!-- /tableau -->
 
 Consommations sur le titre 1 : -9976830
 
@@ -8928,7 +8923,7 @@ Consommations sur le titre 4 : 1214
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p218-t254 pages=218 lignes="Prévision LFI 2010|Consommation 2010" -->
+<!-- tableau id=p218-t254 pages=218-219 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
@@ -8977,20 +8972,15 @@ Consommations sur le titre 4 : 1214
 | + |  | Consommation 2010 |  | 25 205 776 | 92 696 059 |  |  | 117 901 835 |  |
 | › 10-03 | Accompagnement économique des restructurations | Prévision LFI 2010 |  | 500 000 |  | 13 932 850 |  | 14 432 850 | 14 432 850 |
 | + |  | Consommation 2010 |  | 1 147 986 |  | 1 694 945 |  | 2 842 931 |  |
+| Total des CP prévus en LFI |  |  | 895 453 747 | 762 661 819 | 789 024 555 | 26 783 523 | 5 800 000 | 2 479 723 644 | 2 484 875 602 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+2 762 257 |  |  |  | \+2 762 257 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | \+63 966 866 | \+322 110 534 |  |  |  | \+386 077 400 |  |
+| Total des CP ouverts |  |  | 959 420 613 | 1 909 142 688 |  |  |  | 2 868 563 301 |  |
+| Total des CP consommés |  |  | 959 420 360 | 1 135 417 638 | 575 106 917 | 15 715 885 | 5 800 000 | 2 691 696 204 |  |
 <!-- /tableau -->
 
 <!-- p. 219 -->
 <!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 219 -->
-
-<!-- tableau id=p219-t113 pages=219 -->
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total des CP prévus en LFI | 895 453 747 | 762 661 819 | 789 024 555 | 26 783 523 | 5 800 000 | 2 479 723 644 | 2 484 875 602 |
-| Ouvertures par voie de FDC et ADP | 0 | \+2 762 257 |  |  |  | \+2 762 257 |  |
-| Ouvertures/annulations (hors FDC et ADP) | \+63 966 866 | \+322 110 534 |  |  |  | \+386 077 400 |  |
-| Total des CP ouverts | 959 420 613 | 1 909 142 688 |  |  |  | 2 868 563 301 |  |
-| Total des CP consommés | 959 420 360 | 1 135 417 638 | 575 106 917 | 15 715 885 | 5 800 000 | 2 691 696 204 |  |
-<!-- /tableau -->
 
 Consommations sur le titre 1 : 234190
 
