@@ -3533,7 +3533,7 @@ Dispositif temporaire dépendant de la durée de versement des prestations conce
 
 ### opération extérieure
 
-#### I. – L’article 796 du code général des impôts est ainsi modifié :
+I. – L’article 796 du code général des impôts est ainsi modifié :
 
 #### A. – Après le 2° du I, il est inséré un 2° bis ainsi rédigé :
 
@@ -3541,7 +3541,7 @@ Dispositif temporaire dépendant de la durée de versement des prestations conce
 
 #### B. – Dans le 1° du III, la référence : « et 2° » est remplacée par les références : « , 2° et 2° bis » et les mots : « pendant la guerre » sont remplacés par les mots : « pendant, selon le cas, la guerre ou l’opération extérieure ».
 
-#### II. – Les dispositions du I s’appliquent aux successions ouvertes à compter du 1er janvier 2008. »
+II. – Les dispositions du I s’appliquent aux successions ouvertes à compter du 1er janvier 2008. »
 
 #### Évaluation préalable de l’article :
 
@@ -5180,7 +5180,7 @@ II. - Le même article est complété par un III ainsi rédigé : « III. - 1° 
 <!-- p. 180 -->
 <!-- entete-page: 180 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2010 -->
 
-#### III. - Au sixième alinéa du II de l’article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, les mots : « et du I de l’article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 » sont remplacés par les mots : « et du I et du III de l’article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 ».
+III. - Au sixième alinéa du II de l’article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, les mots : « et du I de l’article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 » sont remplacés par les mots : « et du I et du III de l’article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 ».
 
 <!-- p. 181 -->
 <!-- entete-page: PLF 2010 ÉVALUATIONS PRÉALABLES Projet de loi de finances 181 -->
@@ -7454,7 +7454,7 @@ I. - Pour 2010, le plafond des autorisations d’emplois des agents de droit loc
 | Total | 3 400 |
 <!-- /tableau -->
 
-#### II. - Ce plafond s'applique exclusivement aux agents de droit local recrutés à durée indéterminée.
+II. - Ce plafond s'applique exclusivement aux agents de droit local recrutés à durée indéterminée.
 
 #### Évaluation préalable de l’article : 1. Diagnostic des difficultés à résoudre et objectifs de la réforme envisagée
 
@@ -8076,7 +8076,7 @@ Aucune autre formalité ne sera nécessaire. 6.3 Modalités de suivi de la dispo
 
 ### d’emprunt d’acquisition de l’habitation principale
 
-#### I. – Le dernier alinéa du V de l'article 200 quaterdecies du code général des impôts est remplacé par six alinéas ainsi rédigés :
+I. – Le dernier alinéa du V de l'article 200 quaterdecies du code général des impôts est remplacé par six alinéas ainsi rédigés :
 
 #### « Toutefois, pour les logements acquis neufs, en l'état futur d'achèvement ou que le contribuable fait construire :
 
@@ -9080,11 +9080,11 @@ Un bilan du dispositif pourra être engagé après la mise en services des premi
 
 ### volontaire à la retraite
 
-#### I. – Au premier alinéa du 1 de l’article 80 duodecies du code général des impôts, les mots : « de l’exonération prévue au 22° de l’article 81 et » sont supprimés ;
+I. – Au premier alinéa du 1 de l’article 80 duodecies du code général des impôts, les mots : « de l’exonération prévue au 22° de l’article 81 et » sont supprimés ;
 
-#### II. – Le 22° de l’article 81 du même code est supprimé.
+II. – Le 22° de l’article 81 du même code est supprimé.
 
-#### III. – Les I et II s’appliquent aux indemnités de départ volontaire à la retraite versées à compter du 1er janvier 2010.
+III. – Les I et II s’appliquent aux indemnités de départ volontaire à la retraite versées à compter du 1er janvier 2010.
 
 #### Évaluation préalable de l’article : 1. Diagnostic des difficultés à résoudre et objectifs de la réforme envisagée
 

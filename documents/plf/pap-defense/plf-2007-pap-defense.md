@@ -3547,12 +3547,28 @@ INDICATEUR 8.1 : Taux de satisfaction global du soutien pétrolier
 | Taux de dysfonctionnement (hors OPEX) | % | 0,20 | 0,20 | 0.10 | 0,20 | 0.20 | 0,15 |
 <!-- /tableau -->
 
-Cet indicateur permet de mesurer la qualité du soutien pétrolier opérationnel dont la responsabilité incombe au SEA, en métropole et sur les théâtres d’opérations (OPEX) dans le cadre du contrat opérationnel du SEA : assurer le ravitaillement pétrolier des forces terrestres (35 000 hommes) et aériennes (75 avions de combat). Cette projection doit être réalisée avec le personnel militaire mis également à contribution pour le ravitaillement opérationnel en métropole (dissuasion, protection et prévention). Pour assurer les prestations nécessaires aux forces armées en opérations, le Service a développé une organisation modulaire qui repose sur la polyvalence de son personnel. Il peut ainsi répondre avec souplesse aux besoins spécifiques de chaque opération à partir de détachements de circonstance, créés à la demande en fonction des réalités du terrain. Si le résultat obtenu en 2005 hors OPEX est conjoncturel, des mesures d’organisation et de formation des personnels sont prises pour améliorer les taux sur le moyen terme. Précisions méthodologiques : Source des données : la section Contrôle de gestion de la DCSEA est responsable de la production de l’indicateur. Explications sur la construction de l’indicateur : 1.Taux de satisfaction en OPEX Évaluation du soutien pétrolier par les autorités du théâtre d’opérations, sur la base d’une grille d’évaluation comportant une vingtaine de questions notées sur 20. La note moyenne caractérise l’OPEX considérée. Le taux présenté est la moyenne des notes obtenues par les différentes OPEX de l’année exprimée en %.
+Cet indicateur permet de mesurer la qualité du soutien pétrolier opérationnel dont la responsabilité incombe au SEA, en métropole et sur les théâtres d’opérations (OPEX) dans le cadre du contrat opérationnel du SEA : assurer le ravitaillement pétrolier des forces terrestres (35 000 hommes) et aériennes (75 avions de combat). Cette projection doit être réalisée avec le personnel militaire mis également à contribution pour le ravitaillement opérationnel en métropole (dissuasion, protection et prévention).
+
+Pour assurer les prestations nécessaires aux forces armées en opérations, le Service a développé une organisation modulaire qui repose sur la polyvalence de son personnel. Il peut ainsi répondre avec souplesse aux besoins spécifiques de chaque opération à partir de détachements de circonstance, créés à la demande en fonction des réalités du terrain.
+
+Si le résultat obtenu en 2005 hors OPEX est conjoncturel, des mesures d’organisation et de formation des personnels sont prises pour améliorer les taux sur le moyen terme.
+
+Précisions méthodologiques :
+
+Source des données : la section Contrôle de gestion de la DCSEA est responsable de la production de l’indicateur.
+
+Explications sur la construction de l’indicateur :
+
+#### 1.Taux de satisfaction en OPEX
+
+Évaluation du soutien pétrolier par les autorités du théâtre d’opérations, sur la base d’une grille d’évaluation comportant une vingtaine de questions notées sur 20. La note moyenne caractérise l’OPEX considérée. Le taux présenté est la moyenne des notes obtenues par les différentes OPEX de l’année exprimée en %.
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-2.Taux de dysfonctionnement hors OPEX Évaluation du soutien pétrolier fondée sur le ratio du nombre d’opérations de livraison défaillantes sur le nombre d’opérations effectuées. Le taux exprimé en pourcentage caractérise la qualité des prestations en métropole et dans les DOM-TOM, sur l’ensemble de l’année considérée.
+#### 2.Taux de dysfonctionnement hors OPEX
+
+Évaluation du soutien pétrolier fondée sur le ratio du nombre d’opérations de livraison défaillantes sur le nombre d’opérations effectuées. Le taux exprimé en pourcentage caractérise la qualité des prestations en métropole et dans les DOM-TOM, sur l’ensemble de l’année considérée.
 
 ### INDICATEUR 8.2 : Taux de disponibilité des réseaux et systèmes d’information (non-interruption de service)
 
@@ -4322,7 +4338,11 @@ Cette fonction regroupe les crédits des sous-actions 10 (définition du cadre d
 
 ### 1. CONTENU DE LA FONCTION "COMMANDEMENT ET RESSOURCES HUMAINES"
 
-1.1 Sous-action 10 - définition du cadre d'emploi a. Besoins opérationnels Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est la suivante :
+#### 1.1 Sous-action 10 - définition du cadre d'emploi
+
+#### a. Besoins opérationnels
+
+Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est la suivante :
 
 - préparer et conduire les opérations militaires, à l’échelon central dans un cadre national ou multinational ;
 
@@ -4372,7 +4392,9 @@ Internationales :
 
 - formation des cadres dirigeants des armées françaises et étrangères ;
 
-- définition des concepts et doctrines d'emploi des forces dans un contexte interarmées. 1.2 Sous-action 13 - commandement interarmées
+- définition des concepts et doctrines d'emploi des forces dans un contexte interarmées.
+
+#### 1.2 Sous-action 13 - commandement interarmées
 
 <!-- p. 129 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 129 -->
@@ -4941,7 +4963,9 @@ FONCTION COMMANDEMENT ET RESSOURCES HUMAINES
 
 ### 1. CONTENU DE LA FONCTION "COMMANDEMENT ET RESSOURCES HUMAINES"
 
-Les unités de la fonction "commandement et ressources humaines" contribuent directement à la préparation opérationnelle de l’armée de terre. Le commandement de la force logistique terrestre (CFLT) et le commandement de la force d’action terrestre (CFAT) disposent des crédits destinés à leur propre entraînement, à celui des états-majors des brigades interarmes et aux exercices internationaux. Les organismes de formation (ODF) dispensent la formation initiale, de spécialisation et la formation continue de tous les personnels de l’armée de terre. Cette formation renouvelée en permanence répond particulièrement aux exigences d’adaptation, à la mise en œuvre de nouveaux matériels et aux conditions d’engagement. Par ailleurs, la formation tactique et à la conduite des opérations est effectuée en partenariat avec les forces lors d’exercices conjoints d’entraînement. Les unités de cette fonction gèrent, par ailleurs, les effectifs en personnel les plus nombreux du ministère de la défense parmi lesquels un flux annuel de recrutement de 15 000 personnels militaires et de départ en reconversion de plus de 7 000 autres. Dans le cadre de l’étude commandement central futur, la réorganisation de l’état-major de l'armée de terre (EMAT) et des commandements régionaux est envisagée. Elle est cependant étroitement liée à l’effectivité des réorganisations en cours à l’EMA et au sein du ministère de la défense, et à la nature des nouvelles relations qu’il sera nécessaire d’établir. 1.1 Sous-action 20 - commandement – forces terrestres
+Les unités de la fonction "commandement et ressources humaines" contribuent directement à la préparation opérationnelle de l’armée de terre. Le commandement de la force logistique terrestre (CFLT) et le commandement de la force d’action terrestre (CFAT) disposent des crédits destinés à leur propre entraînement, à celui des états-majors des brigades interarmes et aux exercices internationaux. Les organismes de formation (ODF) dispensent la formation initiale, de spécialisation et la formation continue de tous les personnels de l’armée de terre. Cette formation renouvelée en permanence répond particulièrement aux exigences d’adaptation, à la mise en œuvre de nouveaux matériels et aux conditions d’engagement. Par ailleurs, la formation tactique et à la conduite des opérations est effectuée en partenariat avec les forces lors d’exercices conjoints d’entraînement. Les unités de cette fonction gèrent, par ailleurs, les effectifs en personnel les plus nombreux du ministère de la défense parmi lesquels un flux annuel de recrutement de 15 000 personnels militaires et de départ en reconversion de plus de 7 000 autres. Dans le cadre de l’étude commandement central futur, la réorganisation de l’état-major de l'armée de terre (EMAT) et des commandements régionaux est envisagée. Elle est cependant étroitement liée à l’effectivité des réorganisations en cours à l’EMA et au sein du ministère de la défense, et à la nature des nouvelles relations qu’il sera nécessaire d’établir.
+
+#### 1.1 Sous-action 20 - commandement – forces terrestres
 
 <!-- p. 141 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 141 -->
@@ -4956,7 +4980,13 @@ Cette sous-action regroupe l'état-major de l'armée de terre, l'état-major de 
 
 #### c. Activités principales des forces prévues en 2007
 
-Il s'agit principalement du commandement et de l'inspection des forces, de la programmation et de la gestion des activités et du soutien des forces. Le CFAT et le CFLT programment et participent à des exercices d’entraînement opérationnel en France (Antarès, Aurige, Davout, Opera, FAT SIC, FAT EXTEL) et à l’étranger dans le cadre de l’OTAN, de la défense européenne et de la coopération (Pearl of the West, Trident d’Or, Recamp 6, Retex Amitié, Catalyst formula, Carpatina, Joint engineer conference, Cooperative lantern, Cathode emission). 1.2 Sous-action 26 - formation du personnel – forces terrestres a. Besoins opérationnels Cette sous-action comprend l'ensemble des organismes dont la finalité est de former le personnel militaire aux métiers spécifiques nécessaires aux compétences de l'armée de terre. Les organismes de formation concourent directement à la préparation opérationnelle des forces en formant des personnels militaires aptes à être projetés en intervention extérieure ou sur le territoire.
+Il s'agit principalement du commandement et de l'inspection des forces, de la programmation et de la gestion des activités et du soutien des forces. Le CFAT et le CFLT programment et participent à des exercices d’entraînement opérationnel en France (Antarès, Aurige, Davout, Opera, FAT SIC, FAT EXTEL) et à l’étranger dans le cadre de l’OTAN, de la défense européenne et de la coopération (Pearl of the West, Trident d’Or, Recamp 6, Retex Amitié, Catalyst formula, Carpatina, Joint engineer conference, Cooperative lantern, Cathode emission).
+
+#### 1.2 Sous-action 26 - formation du personnel – forces terrestres
+
+#### a. Besoins opérationnels
+
+Cette sous-action comprend l'ensemble des organismes dont la finalité est de former le personnel militaire aux métiers spécifiques nécessaires aux compétences de l'armée de terre. Les organismes de formation concourent directement à la préparation opérationnelle des forces en formant des personnels militaires aptes à être projetés en intervention extérieure ou sur le territoire.
 
 #### b. Unités concernées
 
@@ -4964,7 +4994,9 @@ Cette sous-action regroupe un centre d'enseignement supérieur, une école d'ét
 
 #### c. Activités principales des forces prévues en 2007
 
-Les activités principales des organismes de formation comprennent en particulier le semestre international de la formation initiale des officiers à Coëtquidan, les exercices de postes de commandement, les camps des divisions d'application des armes, les stages de spécialisation en outre-mer et à l’étranger. 1.3 Sous-action 27 - gestion, recrutement, fidélisation et reconversion des ressources humaines – forces terrestres
+Les activités principales des organismes de formation comprennent en particulier le semestre international de la formation initiale des officiers à Coëtquidan, les exercices de postes de commandement, les camps des divisions d'application des armes, les stages de spécialisation en outre-mer et à l’étranger.
+
+#### 1.3 Sous-action 27 - gestion, recrutement, fidélisation et reconversion des ressources humaines – forces terrestres
 
 #### a. Besoins opérationnels
 
@@ -5064,7 +5096,11 @@ Les unités de la fonction "logistique" contribuent directement à la préparati
 <!-- p. 144 -->
 <!-- entete-page: 144 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-1.1 Sous-action 28 - soutien des matériels tactiques a. Besoins opérationnels Cette sous-action a pour vocation la gestion, le maintien en condition opérationnelle des matériels terrestres et munitions de l'armée de terre, en métropole et outre-mer comme en opérations.
+#### 1.1 Sous-action 28 - soutien des matériels tactiques
+
+#### a. Besoins opérationnels
+
+Cette sous-action a pour vocation la gestion, le maintien en condition opérationnelle des matériels terrestres et munitions de l'armée de terre, en métropole et outre-mer comme en opérations.
 
 #### b. Unités concernées
 
@@ -5086,7 +5122,11 @@ Les organismes de la sous-action 28 soutiennent plus de 45 000 matériels terres
 | Total | 30 286 |  |
 <!-- /tableau -->
 
-1.2 Sous-action 30 - soutien des matériels aéronautiques – forces terrestres a. Besoins opérationnels Cette sous-action a pour vocation la gestion, le maintien en condition opérationnelle des matériels aériens de l'armée de terre, en métropole et outre-mer comme en opérations, tant en mode centralisé qu'auprès des forces.
+#### 1.2 Sous-action 30 - soutien des matériels aéronautiques – forces terrestres
+
+#### a. Besoins opérationnels
+
+Cette sous-action a pour vocation la gestion, le maintien en condition opérationnelle des matériels aériens de l'armée de terre, en métropole et outre-mer comme en opérations, tant en mode centralisé qu'auprès des forces.
 
 #### b. Unités concernées
 
@@ -5101,7 +5141,11 @@ c. Activités principales des forces prévues en 2007
 | Avions | 15 | 22 |
 <!-- /tableau -->
 
-1.3 Sous-action 33 - soutien de l'homme a. Besoins opérationnels Cette sous-action regroupe l'ensemble des organismes dont la finalité est de soutenir le personnel de l'armée de terre dans les domaines de l'administration, des finances et du soutien de l'homme (alimentation, habillement, approvisionnement et stationnement opérationnel), tant en métropole et outre-mer qu'en opérations, de manière centralisée comme au niveau local près des formations des forces.
+#### 1.3 Sous-action 33 - soutien de l'homme
+
+#### a. Besoins opérationnels
+
+Cette sous-action regroupe l'ensemble des organismes dont la finalité est de soutenir le personnel de l'armée de terre dans les domaines de l'administration, des finances et du soutien de l'homme (alimentation, habillement, approvisionnement et stationnement opérationnel), tant en métropole et outre-mer qu'en opérations, de manière centralisée comme au niveau local près des formations des forces.
 
 #### b. Unités concernées
 
@@ -5112,7 +5156,13 @@ Cette sous-action comprend les unités du commissariat, soit une direction centr
 
 #### c. Activités principales des forces prévues en 2007
 
-Les activités principales du commissariat de l’armée de terre comprennent le soutien administratif de l’ensemble du personnel militaire et civil de l’armée de terre ainsi que le soutien des matériels opérationnels de stationnement (modules 150), de production alimentaire (chaud et froid), d'hygiène, de protection balistique et d’habillement. 1.3 Sous-action 34 - autres soutiens des forces terrestres a. Besoins opérationnels Les ressources de cette sous-action ont pour finalité d'assurer les moyens de fonctionnement d'organismes gouvernementaux centraux soutenus par les forces terrestres, des organismes de gestion et de maintien en condition des matériels de télécommunications, de communication et d'information de l'armée de terre hors moyens transférés (à hauteur d'environ 19 M€) à la DIRISI (P178, action 1, sous-action 14) dans le cadre de la montée en puissance de cette direction interarmées. En outre, elle comprend une partie des crédits de transport de matériel de l’armée de terre.
+Les activités principales du commissariat de l’armée de terre comprennent le soutien administratif de l’ensemble du personnel militaire et civil de l’armée de terre ainsi que le soutien des matériels opérationnels de stationnement (modules 150), de production alimentaire (chaud et froid), d'hygiène, de protection balistique et d’habillement.
+
+#### 1.3 Sous-action 34 - autres soutiens des forces terrestres
+
+#### a. Besoins opérationnels
+
+Les ressources de cette sous-action ont pour finalité d'assurer les moyens de fonctionnement d'organismes gouvernementaux centraux soutenus par les forces terrestres, des organismes de gestion et de maintien en condition des matériels de télécommunications, de communication et d'information de l'armée de terre hors moyens transférés (à hauteur d'environ 19 M€) à la DIRISI (P178, action 1, sous-action 14) dans le cadre de la montée en puissance de cette direction interarmées. En outre, elle comprend une partie des crédits de transport de matériel de l’armée de terre.
 
 #### b. Unités concernées
 
@@ -5336,7 +5386,13 @@ FONCTION ACTIVITE DES FORCES
 
 ### 1. CONTENU DE LA FONCTION "ACTIVITE DES FORCES"
 
-La fonction "activité des forces" regroupe les états-majors des forces, à l’exception du CFAT et du CFLT, et les régiments. Elle contribue à l’atteinte des objectifs de la loi de programmation militaire (LPM) et du projet annuel de performance (PAP) relatifs aux jours d’activité et aux heures de vol des pilotes d’hélicoptère, ainsi qu’à la réalisation de son contrat opérationnel en matière d’intervention extérieure et de protection du territoire. Les crédits alloués au PLF 2007 correspondent à 96 jours d’activités. S’agissant du fonctionnement courant, l’armée de terre poursuivra ses efforts d’amélioration de productivité en 2007, comme en 2006. 1.1 Sous-action 21 - activités des brigades interarmes a. Besoins opérationnels Cette sous-action comprend l'ensemble des unités dont la finalité est d'emporter la décision par l'engagement de contact sur un théâtre d'opération dans un cadre national ou multinational.
+La fonction "activité des forces" regroupe les états-majors des forces, à l’exception du CFAT et du CFLT, et les régiments. Elle contribue à l’atteinte des objectifs de la loi de programmation militaire (LPM) et du projet annuel de performance (PAP) relatifs aux jours d’activité et aux heures de vol des pilotes d’hélicoptère, ainsi qu’à la réalisation de son contrat opérationnel en matière d’intervention extérieure et de protection du territoire. Les crédits alloués au PLF 2007 correspondent à 96 jours d’activités. S’agissant du fonctionnement courant, l’armée de terre poursuivra ses efforts d’amélioration de productivité en 2007, comme en 2006.
+
+#### 1.1 Sous-action 21 - activités des brigades interarmes
+
+#### a. Besoins opérationnels
+
+Cette sous-action comprend l'ensemble des unités dont la finalité est d'emporter la décision par l'engagement de contact sur un théâtre d'opération dans un cadre national ou multinational.
 
 #### b. Unités concernées
 
@@ -5344,7 +5400,11 @@ Cette sous-action regroupe, outre la brigade franco-allemande, 9 brigades intera
 
 #### c. Activités principales des forces prévues en 2007
 
-Les brigades interarmes sont prévues pour participer à des exercices interalliés (OTAN), multinationaux et nationaux d’entraînement de la force d'action terrestre parmi lesquels : Pearl of the west, Trident d’Or, Recamp 6, Retex amitié, Cooperative lantern, Opera, Davout, FAT EXTEL, Antarès, Aurige. 1.2 Sous-action 22 - activités des brigades d'appui spécialisées a. Besoins opérationnels
+Les brigades interarmes sont prévues pour participer à des exercices interalliés (OTAN), multinationaux et nationaux d’entraînement de la force d'action terrestre parmi lesquels : Pearl of the west, Trident d’Or, Recamp 6, Retex amitié, Cooperative lantern, Opera, Davout, FAT EXTEL, Antarès, Aurige.
+
+#### 1.2 Sous-action 22 - activités des brigades d'appui spécialisées
+
+#### a. Besoins opérationnels
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
@@ -5357,7 +5417,13 @@ Cette sous-action regroupe les 4 brigades d'appui spécialisées (artillerie, g�
 
 #### c. Activités principales des forces prévues en 2007
 
-Les brigades d’appui spécialisées sont prévues pour participer aux exercices interalliés (OTAN), multinationaux et nationaux d’entraînement de la force d'action terrestre. Elles participeront plus particulièrement aux exercices Carpatina, CWID, Joint engineer conference, Catalyst formula et FAT SIC. 1.3 Sous-action 23 - activités des brigades logistique a. Besoins opérationnels Cette sous-action comprend l'ensemble des unités dont la finalité est le soutien logistique opérationnel de niveau supérieur à la brigade des unités de contact sur un théâtre d'opération dans un cadre national ou multinational.
+Les brigades d’appui spécialisées sont prévues pour participer aux exercices interalliés (OTAN), multinationaux et nationaux d’entraînement de la force d'action terrestre. Elles participeront plus particulièrement aux exercices Carpatina, CWID, Joint engineer conference, Catalyst formula et FAT SIC.
+
+#### 1.3 Sous-action 23 - activités des brigades logistique
+
+#### a. Besoins opérationnels
+
+Cette sous-action comprend l'ensemble des unités dont la finalité est le soutien logistique opérationnel de niveau supérieur à la brigade des unités de contact sur un théâtre d'opération dans un cadre national ou multinational.
 
 #### b. Unités concernées
 
@@ -5365,7 +5431,13 @@ Cette sous-action regroupe les 2 brigades logistiques qui assurent l'acheminemen
 
 #### c. Activités principales des forces prévues en 2007
 
-Les brigades logistiques sont concernées par les exercices interalliés (OTAN), multinationaux, nationaux d’entraînement de la Force d'action terrestre et de la force logistique terrestre : Pearl of the West, Trident d’Or, Recamp 6, Retex Amitié, Cooperative lantern, Davout, Opera, FAT EXTEL, Aurige, Antarès. 1.4 Sous-action 24 - activités des autres forces terrestres a. Besoins opérationnel Cette sous-action comprend l'ensemble des unités dont la finalité est d'assurer le dispositif de présence et de souveraineté outre-mer et à l'étranger ainsi que l'entraînement spécialisé.
+Les brigades logistiques sont concernées par les exercices interalliés (OTAN), multinationaux, nationaux d’entraînement de la Force d'action terrestre et de la force logistique terrestre : Pearl of the West, Trident d’Or, Recamp 6, Retex Amitié, Cooperative lantern, Davout, Opera, FAT EXTEL, Aurige, Antarès.
+
+#### 1.4 Sous-action 24 - activités des autres forces terrestres
+
+#### a. Besoins opérationnel
+
+Cette sous-action comprend l'ensemble des unités dont la finalité est d'assurer le dispositif de présence et de souveraineté outre-mer et à l'étranger ainsi que l'entraînement spécialisé.
 
 #### b. Unités concernées
 
@@ -5373,7 +5445,13 @@ Cette sous-action regroupe les régiments et bataillons prépositionnés (Séné
 
 #### c. Activités principales des forces prévues en 2007
 
-Les unités prépositionnées sont prévues pour participer à des exercices multinationaux et interarmées dans leurs zones de stationnement respectives, en Océan Indien, Antilles-Guyane, Pacifique et Afrique (Recamp 6). 1.4 Sous-action 25 - activités du niveau supérieur au niveau brigade a. Besoins opérationnel Cette sous-action comprend l'ensemble des organismes destinés à assurer le commandement d'une force opérationnelle terrestre de niveau d'un corps d'armée ou d'une division, dans un cadre national ou multinational, ainsi que leurs soutiens.
+Les unités prépositionnées sont prévues pour participer à des exercices multinationaux et interarmées dans leurs zones de stationnement respectives, en Océan Indien, Antilles-Guyane, Pacifique et Afrique (Recamp 6).
+
+#### 1.4 Sous-action 25 - activités du niveau supérieur au niveau brigade
+
+#### a. Besoins opérationnel
+
+Cette sous-action comprend l'ensemble des organismes destinés à assurer le commandement d'une force opérationnelle terrestre de niveau d'un corps d'armée ou d'une division, dans un cadre national ou multinational, ainsi que leurs soutiens.
 
 #### b. Unités concernées
 
@@ -5597,7 +5675,11 @@ FONCTION COMMANDEMENT ET RESSOURCES HUMAINES
 
 ### 1. CONTENU DE LA FONCTION "COMMANDEMENT ET RESSOURCES HUMAINES"
 
-1.1 Sous-action 40 - commandement – forces navales a. Besoins opérationnels La sous-action "commandement – forces navales" a pour objectif l'exercice, au niveau central (état-major de la marine), du commandement organique de la marine, l'exercice du commandement et du contrôle opérationnels des zones maritimes, l'exercice du commandement territorial de la marine, ainsi que l'exercice de leurs attributions par les préfets maritimes de métropole. Elle inclut également l'exercice du commandement organique des éléments terrestres de forces maritimes qui relèvent des commandements précédents.
+#### 1.1 Sous-action 40 - commandement – forces navales
+
+#### a. Besoins opérationnels
+
+La sous-action "commandement – forces navales" a pour objectif l'exercice, au niveau central (état-major de la marine), du commandement organique de la marine, l'exercice du commandement et du contrôle opérationnels des zones maritimes, l'exercice du commandement territorial de la marine, ainsi que l'exercice de leurs attributions par les préfets maritimes de métropole. Elle inclut également l'exercice du commandement organique des éléments terrestres de forces maritimes qui relèvent des commandements précédents.
 
 #### b. Unités concernées
 
@@ -5608,7 +5690,13 @@ Sont rattachés à cette sous-action : l'état-major de la marine (EMM) ; les di
 
 #### c. Activités principales des forces prévues en 2007
 
-Exercice du commandement organique au niveau central ; exercice des attributions déléguées dans le cadre de l'action de l'Etat en mer, mise en oeuvre des moyens spécifiques associés et coordination des moyens des administrations ; veille, police, assistance en mer et lutte anti-pollution ; exercice du commandement de zone maritime ; exercice du commandement au niveau territorial et coordination des actions de soutien à apporter aux forces. 1.2 Sous-action 46 - formation du personnel – forces navales a. Besoins opérationnels Dispenser au personnel de la marine la formation nécessaire et suffisante, initiale et continue, pour répondre aux besoins de compétences exigées par les emplois de la marine et ceux tenus par des marins au sein des autres programmes employant des personnels de cette armée.
+Exercice du commandement organique au niveau central ; exercice des attributions déléguées dans le cadre de l'action de l'Etat en mer, mise en oeuvre des moyens spécifiques associés et coordination des moyens des administrations ; veille, police, assistance en mer et lutte anti-pollution ; exercice du commandement de zone maritime ; exercice du commandement au niveau territorial et coordination des actions de soutien à apporter aux forces.
+
+#### 1.2 Sous-action 46 - formation du personnel – forces navales
+
+#### a. Besoins opérationnels
+
+Dispenser au personnel de la marine la formation nécessaire et suffisante, initiale et continue, pour répondre aux besoins de compétences exigées par les emplois de la marine et ceux tenus par des marins au sein des autres programmes employant des personnels de cette armée.
 
 #### b. Unités concernées
 
@@ -5616,7 +5704,9 @@ Les unités concernées sont les écoles et organismes de formation, dont les pl
 
 #### c. Activités principales des forces prévues en 2007
 
-Au cours de l'année 2007, les écoles formeront 770 officiers, 1 800 officiers-mariniers, 1 800 quartiers-maîtres et matelots, et 900 volontaires. La formation spécifique à l'appontage sur porte-avions est assurée aux Etats-Unis par l'US Navy. Elle concernera 10 pilotes stagiaires. 1.3 Sous-action 47 - gestion, recrutement, fidélisation et reconversion des ressources humaines – forces navales
+Au cours de l'année 2007, les écoles formeront 770 officiers, 1 800 officiers-mariniers, 1 800 quartiers-maîtres et matelots, et 900 volontaires. La formation spécifique à l'appontage sur porte-avions est assurée aux Etats-Unis par l'US Navy. Elle concernera 10 pilotes stagiaires.
+
+#### 1.3 Sous-action 47 - gestion, recrutement, fidélisation et reconversion des ressources humaines – forces navales
 
 #### a. Besoins opérationnels
 
@@ -5738,7 +5828,11 @@ FONCTION LOGISTIQUE
 
 ### 1. CONTENU DE LA FONCTION "LOGISTIQUE"
 
-1.1 Sous-action 48 - soutien de la force d'action navale a. Besoins opérationnels Afin d'assurer la disponibilité de la force d’action navale, constituée de l'ensemble des bâtiments de surface, les crédits destinés au soutien technique de ces navires ont été regroupés dans cette sous-action. Les principales dépenses effectuées pour le soutien technique concernent les opérations programmées de maintenance et l'entretien courant des navires, des systèmes d'armes, des équipements, des munitions et des missiles embarqués (essentiellement missile Crotale et Exocet).
+#### 1.1 Sous-action 48 - soutien de la force d'action navale
+
+#### a. Besoins opérationnels
+
+Afin d'assurer la disponibilité de la force d’action navale, constituée de l'ensemble des bâtiments de surface, les crédits destinés au soutien technique de ces navires ont été regroupés dans cette sous-action. Les principales dépenses effectuées pour le soutien technique concernent les opérations programmées de maintenance et l'entretien courant des navires, des systèmes d'armes, des équipements, des munitions et des missiles embarqués (essentiellement missile Crotale et Exocet).
 
 #### b. Unités concernées
 
@@ -5768,7 +5862,11 @@ c. Activités principales prévues en 2007 - Fonctionnement permanent des bases 
 
 - Opérations d’arrêts techniques majeurs (ATM) des bâtiments, correspondant aux anciennes indisponibilités périodiques et de réparation (IPER) et indisponibilités pour entretien intermédiaire (IEI) ;
 
-- Opérations d’indisponibilité pour entretien (IE). 1.2. Sous-action 49 - soutien des forces sous-marines a. Besoins opérationnels
+- Opérations d’indisponibilité pour entretien (IE).
+
+#### 1.2. Sous-action 49 - soutien des forces sous-marines
+
+#### a. Besoins opérationnels
 
 <!-- p. 160 -->
 <!-- entete-page: 160 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
@@ -5790,7 +5888,13 @@ c. Activités principales prévues en 2007 - Fonctionnement permanent des bases 
 
 - Poursuite de l’entretien majeur d’un SNLE (commencé en 2006, prévu jusqu'en 2008) ;
 
-- Fin d’un entretien majeur de SNA et début d’un autre. 1.3. Sous-action 50 - soutien de l'aéronautique navale a. Besoins opérationnels L’objectif de cette sous-action est d’assurer les opérations de maintenance et de maintien en condition opérationnelle d’un parc de 233 aéronefs d’armes.
+- Fin d’un entretien majeur de SNA et début d’un autre.
+
+#### 1.3. Sous-action 50 - soutien de l'aéronautique navale
+
+#### a. Besoins opérationnels
+
+L’objectif de cette sous-action est d’assurer les opérations de maintenance et de maintien en condition opérationnelle d’un parc de 233 aéronefs d’armes.
 
 #### b. Unités concernées
 
@@ -5808,7 +5912,13 @@ Sont rattachés à cette sous-action les établissements et ateliers de l’aér
 
 #### c. Activités principales prévues en 2007
 
-L'entretien du parc des aéronefs de l’aéronautique navale et des matériels aéronautiques "sol" (matériels aéronautiques d’environnement, simulateurs, communication des plates-formes aéronautiques...). 1.4. Sous-action 51 - soutien de la force des fusiliers marins et commandos a. Besoins opérationnels Dans le cadre de leur formation et de leur entraînement, les fusiliers marins et les commandos marine doivent pouvoir disposer de locaux et d’installations techniques. Par ailleurs, les missions de protection des bases navales, des bases d’aéronautique navale et des points sensibles de la marine par les fusiliers marins, et les opérations particulières ordonnées aux commandos marine imposent des besoins d’équipements et de soutien pour les armes d’infanterie et/ou de petits calibres.
+L'entretien du parc des aéronefs de l’aéronautique navale et des matériels aéronautiques "sol" (matériels aéronautiques d’environnement, simulateurs, communication des plates-formes aéronautiques...).
+
+#### 1.4. Sous-action 51 - soutien de la force des fusiliers marins et commandos
+
+#### a. Besoins opérationnels
+
+Dans le cadre de leur formation et de leur entraînement, les fusiliers marins et les commandos marine doivent pouvoir disposer de locaux et d’installations techniques. Par ailleurs, les missions de protection des bases navales, des bases d’aéronautique navale et des points sensibles de la marine par les fusiliers marins, et les opérations particulières ordonnées aux commandos marine imposent des besoins d’équipements et de soutien pour les armes d’infanterie et/ou de petits calibres.
 
 b. Unités concernées
 
@@ -5819,7 +5929,13 @@ La base des fusiliers marins et commandos, implantée à Lorient, ainsi que tout
 
 c. Activités principales prévues en 2007 - Fonctionnement permanent de la base des fusiliers-marins et des commandos ;
 
-- Satisfaction des besoins dans le domaine des "armes et munitions" de la force des fusiliers marins et des commandos, et également des divers besoins en matériels d’infanterie des autres forces de la marine (il s'agit notamment de l’entretien des stocks de munitions d’infanterie, d’artifices de sécurité ou d’exercice, d’obus de moyens calibres pour les navires et d’explosifs ; du renouvellement d’armes d’infanterie et de matériels opto-électroniques ; de la fourniture de missiles portables destinés aux commandos). 1.5. Sous-action 54 - soutiens transverses des forces navales a. Besoins opérationnels De nombreuses prestations de soutien viennent en complément des actions de soutien aux forces détaillées dans les autres sous-actions et sont traitées de façon globale dans un souci d’optimisation. Elles sont menées par les directions et services de la marine au profit de l’ensemble des composantes des forces navales et des éléments de forces maritimes installés à terre, d’où le vocable "soutien transverse". C’est en particulier le cas des activités de soutien des équipements de servitude portuaire, des formations à terre d’usage général qui concourent directement à la disponibilité générale des navires, ainsi que les 48 sémaphores qui concourent directement à la posture de sauvegarde. Sont également intégrées d'autres activités de soutien qui relèvent plus d'une logique de métier et qui sont difficilement dissociables pour les forces, comme la maintenance des systèmes informatiques opérationnels ou celle des munitions, destinées aussi bien aux bâtiments de la flotte, qu’aux sous-marins et aux aéronefs.
+- Satisfaction des besoins dans le domaine des "armes et munitions" de la force des fusiliers marins et des commandos, et également des divers besoins en matériels d’infanterie des autres forces de la marine (il s'agit notamment de l’entretien des stocks de munitions d’infanterie, d’artifices de sécurité ou d’exercice, d’obus de moyens calibres pour les navires et d’explosifs ; du renouvellement d’armes d’infanterie et de matériels opto-électroniques ; de la fourniture de missiles portables destinés aux commandos).
+
+#### 1.5. Sous-action 54 - soutiens transverses des forces navales
+
+#### a. Besoins opérationnels
+
+De nombreuses prestations de soutien viennent en complément des actions de soutien aux forces détaillées dans les autres sous-actions et sont traitées de façon globale dans un souci d’optimisation. Elles sont menées par les directions et services de la marine au profit de l’ensemble des composantes des forces navales et des éléments de forces maritimes installés à terre, d’où le vocable "soutien transverse". C’est en particulier le cas des activités de soutien des équipements de servitude portuaire, des formations à terre d’usage général qui concourent directement à la disponibilité générale des navires, ainsi que les 48 sémaphores qui concourent directement à la posture de sauvegarde. Sont également intégrées d'autres activités de soutien qui relèvent plus d'une logique de métier et qui sont difficilement dissociables pour les forces, comme la maintenance des systèmes informatiques opérationnels ou celle des munitions, destinées aussi bien aux bâtiments de la flotte, qu’aux sous-marins et aux aéronefs.
 
 #### b. Unités concernées
 
@@ -5980,7 +6096,13 @@ Besoins opérationnels de la fonction : Les activités des forces soutenues par 
 
 - Les activités d'entraînement supérieur : grands exercices ;
 
-- Les activités destinées à l'acquisition par les unités de leur qualification opérationnelle : essais, stages de mise en condition, ainsi que entraînement élémentaire pour la force d'action navale de la SA 41 (acquisition par les pilotes et les équipages de leurs qualifications aéronautique et opérationnelle et maintien dans le temps de ces qualifications) et les forces sous-marines (SA 42), et cours de commandement pour les forces sous-marines ; Dans le domaine opérationnel, les moyens déployés (SA 41, 42 et 43) peuvent accomplir des missions qui servent simultanément plusieurs fonctions stratégiques. Par ailleurs, toutes les unités à la mer (SA 41 et 43) concourent à la sauvegarde maritime, quelle que soit leur activité. 1.1 Sous-action 41 - activités de la force d'action navale a. Unités concernées 1 porte-avions, 3 frégates de défense aérienne, 22 frégates multi-missions, 21 bâtiments de souveraineté, 14 bâtiments de guerre des mines, 5 bâtiments amphibies, 5 bâtiments de soutien logistique, 42 bâtiments de police et de surveillance, 23 autres bâtiments de sauvegarde maritime, 19 dromes amphibie, 14 bâtiments d’entraînement et de formation, 3 bâtiments d’expérimentation, l'état-major de la force d'action navale.
+- Les activités destinées à l'acquisition par les unités de leur qualification opérationnelle : essais, stages de mise en condition, ainsi que entraînement élémentaire pour la force d'action navale de la SA 41 (acquisition par les pilotes et les équipages de leurs qualifications aéronautique et opérationnelle et maintien dans le temps de ces qualifications) et les forces sous-marines (SA 42), et cours de commandement pour les forces sous-marines ; Dans le domaine opérationnel, les moyens déployés (SA 41, 42 et 43) peuvent accomplir des missions qui servent simultanément plusieurs fonctions stratégiques. Par ailleurs, toutes les unités à la mer (SA 41 et 43) concourent à la sauvegarde maritime, quelle que soit leur activité.
+
+#### 1.1 Sous-action 41 - activités de la force d'action navale
+
+#### a. Unités concernées
+
+1 porte-avions, 3 frégates de défense aérienne, 22 frégates multi-missions, 21 bâtiments de souveraineté, 14 bâtiments de guerre des mines, 5 bâtiments amphibies, 5 bâtiments de soutien logistique, 42 bâtiments de police et de surveillance, 23 autres bâtiments de sauvegarde maritime, 19 dromes amphibie, 14 bâtiments d’entraînement et de formation, 3 bâtiments d’expérimentation, l'état-major de la force d'action navale.
 
 #### b. Activités principales des forces prévues en 2007
 
@@ -6009,17 +6131,35 @@ La force d'action navale a pour objectif en 2007 la réalisation des activités 
 
 - 90 stages de mise ou remise en condition opérationnelle ;
 
-- Entraînement des forces dans les domaines spécifiques conformément à la norme fixée par la LPM (13 exercices, dont 4 exercices amphibies, 3 exercices de guerre des mines et 2 sorties du groupe aéronaval). Interarmées : Exercice de contre-terrorisme maritime Armor 1.2. Sous-action 42 - activités des forces sous-marines a. Unités concernées Les forces sous-marines sont composées de 2 escadrilles de sous-marins. L'une est constituée des 4 sous-marins nucléaires lanceur d'engins (SNLE) de la force océanique stratégique (FOST), l'autre est constituée des 6 sous-marins nucléaires d'attaque (SNA) de type RUBIS. L'état-major de la force et escadrilles des SNLE (ESNLE) est à Brest et celui des SNA (ESNA) à Toulon. On compte 3 organismes associés : 1 centre d'interprétation et de reconnaissance acoustique (CIRA) et 2 centres de transmissions.
+- Entraînement des forces dans les domaines spécifiques conformément à la norme fixée par la LPM (13 exercices, dont 4 exercices amphibies, 3 exercices de guerre des mines et 2 sorties du groupe aéronaval). Interarmées : Exercice de contre-terrorisme maritime Armor
+
+#### 1.2. Sous-action 42 - activités des forces sous-marines
+
+#### a. Unités concernées
+
+Les forces sous-marines sont composées de 2 escadrilles de sous-marins. L'une est constituée des 4 sous-marins nucléaires lanceur d'engins (SNLE) de la force océanique stratégique (FOST), l'autre est constituée des 6 sous-marins nucléaires d'attaque (SNA) de type RUBIS. L'état-major de la force et escadrilles des SNLE (ESNLE) est à Brest et celui des SNA (ESNA) à Toulon. On compte 3 organismes associés : 1 centre d'interprétation et de reconnaissance acoustique (CIRA) et 2 centres de transmissions.
 
 #### b. Activités principales des forces prévues en 2007
 
-SNLE : un SNLE en permanence à la mer. SNA : patrouilles dans nos approches dans le cadre de la sûreté de la FOST ; patrouilles dans les zones d'intérêt de la France ; stages de mise en condition opérationnelle. 1.3. Sous-action 43 - activités de l'aviation navale a. Unités concernées Aéronefs en ligne dans les formations : 63 aéronefs embarqués (dont 34 avions et 29 hélicoptères), 14 aéronefs de patrouille maritime, 21 aéronefs de surveillance maritime et de service public, 19 aéronefs de soutien, 31 aéronefs de formation, l'état-major et 6 bases d'aéronautique navale.
+SNLE : un SNLE en permanence à la mer. SNA : patrouilles dans nos approches dans le cadre de la sûreté de la FOST ; patrouilles dans les zones d'intérêt de la France ; stages de mise en condition opérationnelle.
+
+#### 1.3. Sous-action 43 - activités de l'aviation navale
+
+#### a. Unités concernées
+
+Aéronefs en ligne dans les formations : 63 aéronefs embarqués (dont 34 avions et 29 hélicoptères), 14 aéronefs de patrouille maritime, 21 aéronefs de surveillance maritime et de service public, 19 aéronefs de soutien, 31 aéronefs de formation, l'état-major et 6 bases d'aéronautique navale.
 
 b. Activités principales des forces prévues en 2007 - Missions d'action de l'Etat en mer assurées par les avions et hélicoptères en métropole et outre-mer ;
 
 - Participation à la majorité des missions de la force d'action navale (FAN) par détachements d'hélicoptères embarqués ;
 
-- Entraînement des pilotes et équipages conformément à la norme d'entraînement requise par la LPM. 1.4. Sous-action 44 - activités de la force des fusiliers marins et commandos a. Unités concernées 5 commandos marine, 2 groupements de fusiliers marins, 7 compagnies de fusiliers marins et l'état-major.
+- Entraînement des pilotes et équipages conformément à la norme d'entraînement requise par la LPM.
+
+#### 1.4. Sous-action 44 - activités de la force des fusiliers marins et commandos
+
+#### a. Unités concernées
+
+5 commandos marine, 2 groupements de fusiliers marins, 7 compagnies de fusiliers marins et l'état-major.
 
 b. Activités principales des forces incluses dans la sous-action prévues en 2007 - Opérations spéciales sur les théâtres actifs (Afghanistan, Côte d'Ivoire) ;
 
@@ -6189,7 +6329,11 @@ FONCTION COMMANDEMENT ET RESSOURCES HUMAINES
 
 ### 1. CONTENU DE LA FONCTION "COMMANDEMENT ET RESSOURCES HUMAINES"
 
-1.1 Sous-action 60 - commandement – forces aériennes a. Besoins opérationnels Cette sous-action intègre le haut commandement de l'armée de l'air ainsi que l'ensemble des unités ayant en charge la sûreté et la défense aérienne, la conduite des opérations aériennes et la coordination des activités air. En outre, ces dernières réglementent et organisent la circulation aérienne militaire, conduisent et coordonnent les opérations de recherche et de sauvetage en cas d'accident aérien civil ou militaire. Elles se caractérisent par l'absence de moyens aériens propres.
+#### 1.1 Sous-action 60 - commandement – forces aériennes
+
+#### a. Besoins opérationnels
+
+Cette sous-action intègre le haut commandement de l'armée de l'air ainsi que l'ensemble des unités ayant en charge la sûreté et la défense aérienne, la conduite des opérations aériennes et la coordination des activités air. En outre, ces dernières réglementent et organisent la circulation aérienne militaire, conduisent et coordonnent les opérations de recherche et de sauvetage en cas d'accident aérien civil ou militaire. Elles se caractérisent par l'absence de moyens aériens propres.
 
 #### b. Unités concernées
 
@@ -6216,7 +6360,13 @@ Internationales : Participer au commandement et au contrôle de la composante ai
 <!-- p. 171 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 171 -->
 
-- Assurer le commandement et le contrôle de la composante air des forces en mission intérieure. 1.2 Sous-action 66 - formation du personnel – forces aériennes a. Besoins opérationnels Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est de conduire les actions de formation pour satisfaire aux besoins de l'armée de l'air (et des autres armées) en personnel militaire qualifié.
+- Assurer le commandement et le contrôle de la composante air des forces en mission intérieure.
+
+#### 1.2 Sous-action 66 - formation du personnel – forces aériennes
+
+#### a. Besoins opérationnels
+
+Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est de conduire les actions de formation pour satisfaire aux besoins de l'armée de l'air (et des autres armées) en personnel militaire qualifié.
 
 #### b. Unités concernées
 
@@ -6234,7 +6384,9 @@ Internationales :
 
 - Assurer la formation du personnel (officier PN + PNN ; sous-officier PN + PNN ; MTA (militaires techniciens de l'air) et volontaires ; le tout dans le cadre de leurs formations initiales militaires et professionnelles, mais aussi complémentaires, promotionnelles…) ;
 
-- Respecter les flux et les durées de formation, et offrir des formations adaptées au juste besoin. Interarmées : Mutualiser les formations (une trentaine de cursus de formations PNN externalisés ou en interarmées ; des stages et des formations proposés aux autres armées ; une vingtaine de personnels navigants des autres armées formés dans les écoles du PN de l'armée de l'air). 1.3 Sous-action 67 - gestion, recrutement, fidélisation et reconversion des ressources humaines – forces aériennes
+- Respecter les flux et les durées de formation, et offrir des formations adaptées au juste besoin. Interarmées : Mutualiser les formations (une trentaine de cursus de formations PNN externalisés ou en interarmées ; des stages et des formations proposés aux autres armées ; une vingtaine de personnels navigants des autres armées formés dans les écoles du PN de l'armée de l'air).
+
+#### 1.3 Sous-action 67 - gestion, recrutement, fidélisation et reconversion des ressources humaines – forces aériennes
 
 #### a. Besoins opérationnels
 
@@ -6316,7 +6468,11 @@ FONCTION LOGISTIQUE
 
 ### 1. CONTENU DE LA FONCTION "LOGISTIQUE"
 
-1.1 Sous-action 70 - soutien des matériels aéronautiques – forces aériennes a. Besoins opérationnels Cette sous-action regroupe l'ensemble des moyens dont la finalité est d'optimiser la disponibilité des aéronefs et des matériels aéronautiques associés tout en assurant la cohérence des actions de maintien en condition opérationnelle.
+#### 1.1 Sous-action 70 - soutien des matériels aéronautiques – forces aériennes
+
+#### a. Besoins opérationnels
+
+Cette sous-action regroupe l'ensemble des moyens dont la finalité est d'optimiser la disponibilité des aéronefs et des matériels aéronautiques associés tout en assurant la cohérence des actions de maintien en condition opérationnelle.
 
 #### b. Unités concernées
 
@@ -6324,7 +6480,13 @@ Cette sous-action regroupe les crédits destinés à financer l'activité de la 
 
 #### c. Activités principales des forces prévues en 2007
 
-Nationales : Respect des contrats de disponibilité. Interarmées : Optimiser la disponibilité des flottes d'aéronefs de l'armée de terre, de la marine, de la gendarmerie et de la délégation générale pour l'armement, en respectant les contrats fixés par les états-majors. 1.2 Sous-action 72 - soutien des matériels non aéronautiques – forces aériennes a. Besoins opérationnels Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est d'assurer le soutien en matière de commissariat (soutien de l'homme), de matériels techniques et d'infrastructure.
+Nationales : Respect des contrats de disponibilité. Interarmées : Optimiser la disponibilité des flottes d'aéronefs de l'armée de terre, de la marine, de la gendarmerie et de la délégation générale pour l'armement, en respectant les contrats fixés par les états-majors.
+
+#### 1.2 Sous-action 72 - soutien des matériels non aéronautiques – forces aériennes
+
+#### a. Besoins opérationnels
+
+Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est d'assurer le soutien en matière de commissariat (soutien de l'homme), de matériels techniques et d'infrastructure.
 
 #### b. Unités concernées
 
@@ -6337,7 +6499,13 @@ et 1 établissement central de l'infrastructure de l'air. Ces unités comprennen
 
 #### c. Activités principales des forces prévues en 2007
 
-Approvisionnement en effets d'habillement et en équipements individuels, équipements de restauration, mobiliers et matériels de soutien de l'homme de projection. 1.3 Sous-action 74 - soutien du réseau des bases des forces aériennes a. Besoins opérationnels Cette sous-action regroupe l'ensemble des unités dont la finalité est de soutenir les bases aériennes situées en métropole ou éventuellement projetées sur un théâtre extérieur.
+Approvisionnement en effets d'habillement et en équipements individuels, équipements de restauration, mobiliers et matériels de soutien de l'homme de projection.
+
+#### 1.3 Sous-action 74 - soutien du réseau des bases des forces aériennes
+
+#### a. Besoins opérationnels
+
+Cette sous-action regroupe l'ensemble des unités dont la finalité est de soutenir les bases aériennes situées en métropole ou éventuellement projetées sur un théâtre extérieur.
 
 #### b. Unités concernées
 
@@ -6455,7 +6623,11 @@ Entretien programmé du personnel : Les crédits sont destinés à l’approvisi
 
 ### 1. CONTENU DE LA FONCTION "ACTIVITE DES FORCES"
 
-1.1 Sous-action 61 - activités des forces aériennes de combat a. Besoins opérationnels Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est la préparation et l'entraînement des forces aériennes de combat dans le but d'honorer les contrats opérationnels.
+#### 1.1 Sous-action 61 - activités des forces aériennes de combat
+
+#### a. Besoins opérationnels
+
+Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est la préparation et l'entraînement des forces aériennes de combat dans le but d'honorer les contrats opérationnels.
 
 #### b. Unités concernées
 
@@ -6469,7 +6641,13 @@ Internationales : 50 activités programmées (exercices, échanges, visites). Na
 
 - Honorer les contrats capacitaires liés à la Nato Response Force, à la force de réaction immédiate, à la force de réaction rapide, à la force d'action à temps et à l'Union européenne ;
 
-- Former les personnels au niveau pour les contrats considérés : 4 exercices VOLFAC, 1 stage chef de mission (durée 3 semaines), 5 à 6 stages pratiques CFAA (durée 15 jours) nationaux et en Allemagne, 5 à 6 campagnes de tir Air/Air à Solenzara, 4 campagnes de tir Air/Sol à Cazaux (durée 2 à 4 semaines), 3 campagnes AGL à Solenzara (durée 15 jours). 1.2 Sous-action 62 - activités des forces aériennes stratégiques a. Besoins opérationnels Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est de mettre en condition les forces aériennes stratégiques afin de pouvoir planifier, programmer et conduire les opérations nucléaires.
+- Former les personnels au niveau pour les contrats considérés : 4 exercices VOLFAC, 1 stage chef de mission (durée 3 semaines), 5 à 6 stages pratiques CFAA (durée 15 jours) nationaux et en Allemagne, 5 à 6 campagnes de tir Air/Air à Solenzara, 4 campagnes de tir Air/Sol à Cazaux (durée 2 à 4 semaines), 3 campagnes AGL à Solenzara (durée 15 jours).
+
+#### 1.2 Sous-action 62 - activités des forces aériennes stratégiques
+
+#### a. Besoins opérationnels
+
+Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est de mettre en condition les forces aériennes stratégiques afin de pouvoir planifier, programmer et conduire les opérations nucléaires.
 
 #### b. Unités concernées
 
@@ -6484,7 +6662,13 @@ Internationales : 8 exercices internationaux programmés et diverses présentati
 
 - Assurer la réalisation des contrats gouvernementaux en matière de dissuasion nucléaire, de posture permanente de sûreté ainsi que des contrats de projection (force de réaction immédiate, force de réaction rapide et force de réaction à temps) ;
 
-- 21 exercices nationaux air programmés pour 2007. 1.3 Sous-action 63 - activités des forces aériennes de projection a. Besoins opérationnels Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est de projeter les forces, assurer leur soutien et participer à la manœuvre. Contrats de projection : aptitude à projeter 10 avions de transport équipés pour des missions tactiques avec la structure de commandement et le soutien requis, dans un cadre national (force de réaction immédiate) ou multinational (Nato response force), aptitude à projeter la FRI air (1 500 h + 1,5 t/h de fret) dans un délai de 72 heures, sur un théâtre situé à 5 000 km, aptitude à projeter la FRI terre.
+- 21 exercices nationaux air programmés pour 2007.
+
+#### 1.3 Sous-action 63 - activités des forces aériennes de projection
+
+#### a. Besoins opérationnels
+
+Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est de projeter les forces, assurer leur soutien et participer à la manœuvre. Contrats de projection : aptitude à projeter 10 avions de transport équipés pour des missions tactiques avec la structure de commandement et le soutien requis, dans un cadre national (force de réaction immédiate) ou multinational (Nato response force), aptitude à projeter la FRI air (1 500 h + 1,5 t/h de fret) dans un délai de 72 heures, sur un théâtre situé à 5 000 km, aptitude à projeter la FRI terre.
 
 #### b. Unités concernées
 
@@ -6492,7 +6676,13 @@ Cette sous-action regroupe le commandement des forces aériennes de projection (
 
 #### c. Activités principales des forces prévues en 2007
 
-Internationales : 3 exercices programmés. Nationales : Réaliser les contrats de projection et les contrats opérationnels liés à la recherche et sauvetage de combat (RESCO), au commandement des opérations spéciales (COS), à la "search and rescue" (SAR), aux mesures actives de sûreté aériennes (MASA) et la recherche et sauvetage par aéro-largage (RESAL). Interarmées : Réaliser les contrats opérationnels en vigueur avec les organismes externes (COS, TAP, OPEX, outre-mer, SAR). 1.3 Sous-action 64 - activités des forces de projection a. Besoins opérationnels Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est de former, entraîner et équiper le personnel concourant à la protection défense, à la sécurité incendie, à la sécurité nucléaire des points sensibles de l'armée de l'air, ainsi que celui des unités chargées de l'intervention dans le cadre des opérations intérieures, des opérations extérieures, des opérations spéciales et d'évènements à caractère NRBC.
+Internationales : 3 exercices programmés. Nationales : Réaliser les contrats de projection et les contrats opérationnels liés à la recherche et sauvetage de combat (RESCO), au commandement des opérations spéciales (COS), à la "search and rescue" (SAR), aux mesures actives de sûreté aériennes (MASA) et la recherche et sauvetage par aéro-largage (RESAL). Interarmées : Réaliser les contrats opérationnels en vigueur avec les organismes externes (COS, TAP, OPEX, outre-mer, SAR).
+
+#### 1.3 Sous-action 64 - activités des forces de projection
+
+#### a. Besoins opérationnels
+
+Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est de former, entraîner et équiper le personnel concourant à la protection défense, à la sécurité incendie, à la sécurité nucléaire des points sensibles de l'armée de l'air, ainsi que celui des unités chargées de l'intervention dans le cadre des opérations intérieures, des opérations extérieures, des opérations spéciales et d'évènements à caractère NRBC.
 
 #### b. Unités concernées
 
@@ -6511,7 +6701,13 @@ Nationales :
 
 - Maintien en condition opérationnelle des personnels ;
 
-- 2 exercices nationaux air programmés. 1.3 Sous-action 65 - activités des forces de détection a. Besoins opérationnels Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est d'assurer l'appui électronique aux forces. A ce titre, elle assure la mise en oeuvre et le soutien des systèmes fixes et mobiles de surveillance et de contrôle de la circulation aérienne militaire, de communication et d'information, de commandement et de conduite des opérations aériennes, de défense sol-air, de surveillance et de protection.
+- 2 exercices nationaux air programmés.
+
+#### 1.3 Sous-action 65 - activités des forces de détection
+
+#### a. Besoins opérationnels
+
+Cette sous-action regroupe l'ensemble des unités dont la finalité opérationnelle est d'assurer l'appui électronique aux forces. A ce titre, elle assure la mise en oeuvre et le soutien des systèmes fixes et mobiles de surveillance et de contrôle de la circulation aérienne militaire, de communication et d'information, de commandement et de conduite des opérations aériennes, de défense sol-air, de surveillance et de protection.
 
 #### b. Unités concernées
 

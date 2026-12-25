@@ -3018,8 +3018,6 @@ Dispositions pérennes.
 
 ### Article 12 : Prorogation et durcissement du malus automobile
 
-#### I.- Le III de l’article 1011 bis du code général des impôts est ainsi modifié : a) Le tableau annexé au a est remplacé par le tableau suivant :
-
 <!-- tableau id=p087-t245 pages=87 -->
 I.- Le III de l’article 1011 bis du code général des impôts est ainsi modifié : a) Le tableau annexé au a est remplacé par le tableau suivant :
 
@@ -3053,7 +3051,7 @@ b) Le tableau annexé au b est remplacé par le tableau suivant :
 | puissance fiscale >16 | 6 000 |
 <!-- /tableau -->
 
-#### II.- Le I s'applique aux véhicules immatriculés à compter du 1er janvier 2013.
+II.- Le I s'applique aux véhicules immatriculés à compter du 1er janvier 2013.
 
 #### Évaluation préalable de l’article :
 
@@ -5540,8 +5538,6 @@ I. - L’article 52 de la loi n° 2004-1484 du 30 décembre 2004 de finances pou
 <!-- p. 150 -->
 <!-- entete-page: 150 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
-#### II. - L’article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est ainsi modifié : 1° Le tableau du I est remplacé par le tableau suivant :
-
 <!-- tableau id=p150-t441 pages=150 -->
 II. - L’article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est ainsi modifié : 1° Le tableau du I est remplacé par le tableau suivant :
 
@@ -6055,7 +6051,7 @@ Les diminutions réalisées en application du b. du 1., des b. et c. du 2. et du
 <!-- p. 164 -->
 <!-- entete-page: 164 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
-#### III. – Le III de l’article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 est abrogé.
+III. – Le III de l’article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 est abrogé.
 
 <!-- p. 165 -->
 <!-- entete-page: PLF 2013 ÉVALUATIONS PRÉALABLES Projet de loi de finances 165 -->
@@ -10624,7 +10620,7 @@ I. - Pour 2013, le plafond des autorisations d’emplois des agents de droit loc
 | TOTAL | 3 600 |
 <!-- /tableau -->
 
-#### II. - Ce plafond s'applique exclusivement aux agents de droit local recrutés à durée indéterminée.
+II. - Ce plafond s'applique exclusivement aux agents de droit local recrutés à durée indéterminée.
 
 #### Évaluation préalable de l’article :
 
@@ -15100,7 +15096,7 @@ Les modalités de financement à retenir pour les années suivantes en ce qui co
 
 ### Article 71 : Abrogation de l’exonération de cotisations sociales pour les salariés créateurs ou repreneurs d’entreprise
 
-#### I. - L’article L.161-1-2 du code de la sécurité sociale est abrogé. II.- L’article L. 161-1-2 du code la sécurité sociale reste applicable aux revenus perçus au titre des périodes antérieures au 1er janvier 2013.
+I. - L’article L.161-1-2 du code de la sécurité sociale est abrogé. II.- L’article L. 161-1-2 du code la sécurité sociale reste applicable aux revenus perçus au titre des périodes antérieures au 1er janvier 2013.
 
 #### Évaluation préalable de l’article :
 

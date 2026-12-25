@@ -1545,9 +1545,7 @@ Quant à l’éditeur de musique, “[il] devient plus l’agent de l’œuvre q
 
 ###### DE CONTRAINTES
 
-2.1 L’OBLIGATION D’EXPLOITATION, APPRÉCIÉE EN FONCTION DES CIRCONSTANCES, N’A PAS
-
-DE PORTÉE ABSOLUE
+###### 2.1 L’OBLIGATION D’EXPLOITATION, APPRÉCIÉE EN FONCTION DES CIRCONSTANCES, N’A PAS DE PORTÉE ABSOLUE
 
 La jurisprudence considère qu’une exploitation peut être interrompue lorsque des arbitrages économiques l’imposent22. De manière générale, l’obligation d’exploiter ne pèse qu’aussi longtemps que l’œuvre est susceptible d’intéresser un public23. La jurisprudence a par exemple pu décider que l’éditeur était seul juge de l’opportunité d’une réédition lorsque l’œuvre se vendait mal24 ou que, “compte tenu de la diminution de l’intérêt du public [...] passé les premières années de succès”25, il ne saurait être reproché à un éditeur de ne pas avoir engagé de nouveaux investissements promotionnels. Par ailleurs, un producteur audiovisuel ayant réalisé des démarches utiles à la commercialisation d'un film, spécialement auprès des chaînes de télévision, a rempli ses obligations légales dès lors, d'une part, que l'échec rencontré est imputable à la durée trop longue du film en cause et à son sujet, et d'autre part, que le producteur a respecté son obligation en obtenant le financement nécessaire à la production26).
 
@@ -2657,9 +2655,7 @@ D’autre part, la définition opérationnelle des règles de territorialité do
 
 La mission rejoint donc l’analyse de la mission d’expertise sur la fiscalité du numérique et la déclaration des ministres de l’économie et du redressement productif exigeant des Etats membres de l’Union européenne un strict respect du calendrier. Le règlement du 7 octobre 2010 prévoit que la Commission soumettra, au plus tard le 1er novembre 2013, au Conseil et au Parlement, un rapport sur son application (art. 59). La pression doit être maintenue de façon ferme et continue au niveau européen, tant vis-à-vis de la Commission que des autres Etats membres.
 
-1.2 L’ADAPTATION DES RÈGLES D’IMPOSITION SUR LES BÉNÉFICES AUX SPÉCIFICITÉS DE L’ÉCONOMIE
-
-NUMÉRIQUE EST UN CHANTIER DE LONG TERME
+###### 1.2 L’ADAPTATION DES RÈGLES D’IMPOSITION SUR LES BÉNÉFICES AUX SPÉCIFICITÉS DE L’ÉCONOMIE NUMÉRIQUE EST UN CHANTIER DE LONG TERME
 
 Ce point a été développé de manière détaillée par la mission d’expertise sur la fiscalité de l’économie numérique. On se bornera ici à rappeler les principaux éléments d’inadaptation des règles fiscales identifiés dans ce rapport :
 
@@ -2815,9 +2811,7 @@ La structure de dépense des services culturels numériques se caractérise par 
 
 Or, les dispositifs de financement existants s’avèrent partiellement inadaptés à ces enjeux : certains sont davantage centrés sur la production de contenus culturels, d’autres sont mal adaptés à ce nouveau type d’innovation qui se démarque de la recherche et développement, ou ne prennent pas en compte les spécificités des petites entreprises culturelles du numérique ; d’autres, enfin, ne sont pas dotés de moyens financiers insuffisants.
 
-1.1 L’INTERPRÉTATION RESTRICTIVE DU DROIT EUROPÉEN ENTRAVE LA MISE EN ŒUVRE DE SOUTIENS
-
-À LA DIFFUSION NUMÉRIQUE
+###### 1.1 L’INTERPRÉTATION RESTRICTIVE DU DROIT EUROPÉEN ENTRAVE LA MISE EN ŒUVRE DE SOUTIENS À LA DIFFUSION NUMÉRIQUE
 
 Le droit communautaire pose un principe général de l’interdiction des aides d’Etat « qui faussent ou qui menacent de fausser la concurrence en favorisant certaines entreprises ou certaines productions » (dans la mesure où elles affectent les échanges entre États membres). Des dérogations à ce principe sont toutefois prévues, notamment dans le domaine culturel : selon l’article 107.3.d) du traité sur le fonctionnement de l’Union Européenne, les aides destinées à promouvoir la culture et la conservation du patrimoine peuvent être considérées comme compatibles avec le marché intérieur « quand elles n'altèrent pas les conditions des échanges et de la concurrence dans l'Union dans une mesure contraire à l'intérêt commun ».
 
@@ -4174,9 +4168,7 @@ La mission a examiné chacun de ces scénarios en tenant compte de plusieurs cri
 
 - le calendrier des négociations qui s’ouvriront au niveau européen et les informations disponibles sur les positions des États membres (évaluation des rapports de force et des chances de succès).
 
-3.1 L’IMPACT D’UNE RÉDUCTION DE TAUX DE TVA SUR LA CONSOMMATION NE DOIT PAS ÊTRE
-
-SURESTIMÉ
+###### 3.1 L’IMPACT D’UNE RÉDUCTION DE TAUX DE TVA SUR LA CONSOMMATION NE DOIT PAS ÊTRE SURESTIMÉ
 
 L’impact d’une baisse de la TVA dépend de deux facteurs : le comportement des acteurs économiques (producteurs, distributeurs, détaillants) qui peuvent choisir de répercuter cette baisse sur les prix ou en profiter pour accroître ou reconstituer leurs marges ; l’élasticité-prix du bien ou service en cause, c’est-à-dire la sensibilité de la demande à une évolution du prix. Si la baisse de la TVA est répercutée sur les prix et que cette baisse des prix pousse les consommateurs à accroître leurs achats, l’effet-volume peut compenser l’effet-taux, et limiter (et même, en théorie, annuler voire inverser) la perte de recettes pour l’État.
 
@@ -4494,9 +4486,7 @@ Enfin, en ce qui concerne la presse, les bibliothèques achètent des bases de d
 
 ###### CULTURELS NUMÉRIQUES
 
-2.1 L’OBJECTIF : ASSURER LE DÉVELOPPEMENT D’UNE OFFRE NUMÉRIQUE EN BIBLIOTHÈQUE
-
-RESPECTUEUSE DE TOUS LES ACTEURS DE LA CHAÎNE
+###### 2.1 L’OBJECTIF : ASSURER LE DÉVELOPPEMENT D’UNE OFFRE NUMÉRIQUE EN BIBLIOTHÈQUE RESPECTUEUSE DE TOUS LES ACTEURS DE LA CHAÎNE
 
 En brouillant la distinction traditionnelle entre le circuit commercial et le prêt en bibliothèque, l’offre de livres numériques en bibliothèque suscite les craintes des éditeurs et des libraires. En effet, la dématérialisation des livres efface la logique de non-simultanéité du prêt de livre imprimé. Alors que dans l’univers numérique, l’expérience de lecture devient la même pour l’usager des bibliothèques et l’usager hors bibliothèque, les éditeurs craignent en effet que les marchés B-to-C et B-to-B ne puissent durablement coexister, et redoutent une forme de « cannibalisation » des ventes physiques et numériques. Si le lecteur peut avoir accès à l’ensemble des livres numériques en permanence, instantanément, sans se déplacer et moyennant un abonnement peu coûteux à une bibliothèque, des incertitudes existent en effet sur le développement simultané de l’offre commerciale. Dans ce contexte, il paraît nécessaire que soient posés les termes techniques, juridiques et économiques d’une coexistence harmonieuse entre l’offre marchande et l’offre en bibliothèque, respectueuse de la place de chacun des maillons constituant la chaîne du livre.
 
@@ -6304,7 +6294,7 @@ La CJUE sera par ailleurs amenée à apporter d’autres précisions sur la perc
 
 Enfin, une démarche d’harmonisation plus poussée pourrait voir le jour à la suite de la mission de médiation de M. Vitorino sur les redevances pour copie et reproduction privée. Celui-ci appelle à une plus grande cohérence dans le processus de fixation des redevances, notamment en définissant de manière uniforme la notion de préjudice et en simplifiant les procédures de fixation des redevances d’une manière qui garantisse leur objectivité. Le commissaire au marché intérieur a indiqué qu’il veillerait à ce que ces recommandations soient prises en compte, notamment dans le cadre du réexamen en cours des règles communautaires sur le droit d’auteur. La Commission a annoncé l’ouverture d’une consultation des Etats membres sur le sujet et le Parlement européen devrait adopter, sur la base d’un rapport parlementaire, une résolution d’ici la fin de l’année.
 
-1.2 UN ENJEU FINANCIER IMPORTANT POUR LES CRÉATEURS
+###### 1.2 UN ENJEU FINANCIER IMPORTANT POUR LES CRÉATEURS
 
 En France, l’exception de copie privée et la rémunération correspondantes sont antérieures à la directive n°2001/29/CE du 22 mai 2001.
 
@@ -6900,9 +6890,7 @@ En définitive, le débat sur la méthode d’évaluation du préjudice mérite 
 
 ###### 2 PROPOSITIONS
 
-2.1 A COURT TERME, RÉFORMER LA GOUVERNANCE, RENFORCER LA TRANSPARENCE ET PRENDRE EN
-
-COMPTE LES NOUVEAU USAGES
+###### 2.1 A COURT TERME, RÉFORMER LA GOUVERNANCE, RENFORCER LA TRANSPARENCE ET PRENDRE EN COMPTE LES NOUVEAU USAGES
 
 ###### 2.1.1 FIXER LES BARÈMES PAR DÉCRET, SUR AVIS CONFORME DE LA COMMISSION
 
@@ -7002,9 +6990,7 @@ Ces craintes sont en grande partie infondées et procèdent d’un malentendu. E
 
 La mission propose de clarifier, dans le code de la propriété intellectuelle, la prise en compte, dans le calcul de la rémunération pour copie privée, des copies effectuées sur des supports à partir de services de cloud computing, selon les principes dégagés dans l’avis du CSPLA. En outre, elle suggère de lancer sans attendre une étude d’usage permettant d’évaluer précisément la réalité de ces pratiques.
 
-2.2 A MOYEN TERME, ENGAGER UNE REFONTE PROFONDE DU MODE DE PERCEPTION DE LA
-
-RÉMUNÉRATION POUR COPIE PRIVÉE
+###### 2.2 A MOYEN TERME, ENGAGER UNE REFONTE PROFONDE DU MODE DE PERCEPTION DE LA RÉMUNÉRATION POUR COPIE PRIVÉE
 
 Le mécanisme de la RCP a été conçu en 1985, à une époque où la copie, effectuée sur des supports quasi-exclusivement dédiés à cette fin (cassettes audio ou VHS), était relativement malaisée et entraînait une dégradation de la qualité de l’œuvre. Au début des années 2000, le mécanisme a été adapté à la généralisation des technologies numériques (dématérialisation des œuvres, téléchargement) qui ont permis la reproduction illimitée, quasi instantanée, sans perte de qualité, sans détérioration avec le temps. Une part de plus en plus importante des copies est effectuée sur des appareils polyvalents (disques durs externes, smartphones, tablettes…) plutôt que sur des supports dédiés ; ces appareils, souvent très coûteux, représentent donc logiquement une part de plus en plus importante de la RCP.
 
@@ -8706,13 +8692,13 @@ http://www.lefigaro.fr/entrepreneur/2012/10/26/09007-20121026ARTFIG00332-les-don
 
 ###### 3 LES LIMITES ACTUELLES DU CROWDFUNDING
 
-3.1 UN POTENTIEL ÉCONOMIQUE ENCORE LIMITÉ
+###### 3.1 UN POTENTIEL ÉCONOMIQUE ENCORE LIMITÉ
 
 Le crowdfunding ne constitue à ce stade qu’une source de financement complémentaire pour la création. Malgré des campagnes d’envergure menées avec succès et les très forts taux de croissance constatés, elle devrait rester limitée, au regard du chiffre d’affaires global des industries culturelles. Le financement des projets les plus coûteux devrait également rester rare.
 
 Les dirigeants de MyMajorCompany considèrent eux-mêmes que le crowdfunding est un modèle parmi d'autres pour financer la création. Les talents découverts dans le cadre de projets de crowdfunding réintègrent en général des circuits de production plus classiques s’ils souhaitent développer leur carrière. Le savoir-faire des intermédiaires traditionnels, éditeurs et producteurs, reste crucial. Il convient enfin de souligner que le taux d’échec des projets de crowdfunding est élevé : sur ulule.com, par exemple, seuls 40 % des dossiers seraient acceptés et moins de la moitié d’entre eux atteindraient leur objectif de financement13.
 
-3.2 UN CADRE JURIDIQUE À CLARIFIER
+###### 3.2 UN CADRE JURIDIQUE À CLARIFIER
 
 Au-delà de ces limites intrinsèques, le développement du crowdfunding est contraint par l’absence d’un cadre juridique adapté, particulièrement pour les plateformes spécialisées dans le prêt et l’investissement en capital et relevant à ce titre au Code monétaire et financier. La spécificité de leur activité n’étant pas encore reconnue, elles sont soumises à des règles prudentielles équivalentes à celles des établissements bancaires, notamment en termes de collecte et conservation d’argent et de contrôle de qualification des investisseurs. Le nombre de personnes pouvant investir sur un projet donné est, dans certains cas, limité à 99. L’éventuelle qualification des opérations effectuées en opérations de banque les oblige à demander des agréments de banque ou d’établissement financier, sauf à nouer des partenariats avec des opérateurs bancaires.
 
@@ -10862,7 +10848,7 @@ Ces nouvelles pratiques pédagogiques, qui contribuent à faire connaître les a
 <!-- entete-page: Mission Culture – Acte II Fiche C-10 -->
 <!-- pied-page: 434 -->
 
-1.2 UN ENJEU DE POLITIQUE NATIONALE
+###### 1.2 UN ENJEU DE POLITIQUE NATIONALE
 
 En décembre 2007, le rapport sur « l'éducation artistique et culturelle : un enjeu reformulé, une responsabilité devenue commune »1 remis par Eric Gros aux ministres de la culture et de la communication et de l’éducation nationale insistait sur l’importance d’une mise en œuvre effective de l’exception pédagogique, afin de permettre le développement de l'offre de ressources numériques, notamment à travers l'usage pédagogique d'extraits d'œuvres protégées par le droit d'auteur.
 
@@ -10928,7 +10914,7 @@ L’exception pédagogique s’applique, en droit, aussi bien à l’enseignemen
 
 Enfin et surtout, pour tenir compte des conséquences économiques de l’exception, la loi prévoit qu’elle est compensée par une rémunération9. Distincte de celle qui est versée par ailleurs au titre du droit de photocopie, elle est calculée de manière forfaitaire, en l’absence de base de calcul permettant une rémunération proportionnelle. Elle est négociée entre les ministères concernés et les ayants droit, et prévue dans les accords sectoriels précités. Faute d’accord prévoyant une rémunération (soit que l’établissement relève d’un ministère non signataire10, soit que l’œuvre ne figure pas au répertoire des sociétés de gestion collective signataires), l’exception ne s’applique donc pas.
 
-2.2 LES ACCORDS SECTORIELS
+###### 2.2 LES ACCORDS SECTORIELS
 
 Signés en 2006 et reconduits en 2009 puis en 2012, les accords sectoriels conclus entre les ministères de l’éducation nationale, de l’enseignement supérieur et de la recherche et les représentants des titulaires de droits11 :
 
@@ -11470,7 +11456,7 @@ L’Open Database Commons (ODC-by) autorise la reproduction, la redistribution, 
 
 L’Open Database License (ODC-ODbl) autorise la reproduction, la redistribution, la modification, l’agrégation ou l’intégration des données au sein d’autres bases de données, à condition que l’auteur de la base de données originale soit toujours mentionné et que toute base de données dérivée soit mise à disposition du public sous les mêmes conditions établies par la licence originale.
 
-1.2 LES LICENCES CREATIVE COMMONS
+###### 1.2 LES LICENCES CREATIVE COMMONS
 
 Les licences Creative Commons permettent aux titulaires de droits d'autoriser par avance certaines utilisations de leurs œuvres, plutôt que de soumettre tout acte ne relevant pas des exceptions légales à leur autorisation préalable. Ces différents contrats se distinguent par le degré de liberté accordé sur la distribution et la réutilisation des œuvres.
 

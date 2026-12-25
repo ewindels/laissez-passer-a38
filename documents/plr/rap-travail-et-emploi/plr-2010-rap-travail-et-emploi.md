@@ -4891,7 +4891,7 @@ La consommation de l’ensemble du périmètre activité partielle et restructur
 
 En 2010, l'exécution totale des dispositifs d’activité partielle s'établit à 342,76 M€ en autorisations d’engagement et 349,61 M€ en crédits de paiement, dont 99,45 M€ en autorisations d’engagement et 110,58 M€ en crédits de paiement issus des crédits du plan de relance. Les éléments de justification de ces crédits figurent dans la partie « prise en charge par le plan de relance de l’activité partielle ».
 
-3.1. L’ALLOCATION TEMPORAIRE DÉGRESSIVE (ATD)
+### 3.1. L’ALLOCATION TEMPORAIRE DÉGRESSIVE (ATD)
 
 L’ATD favorise le reclassement extérieur d’un salarié qui accepte un emploi dont la rémunération est inférieure à son salaire antérieur, au moyen d’une compensation différentielle dégressive octroyée sur deux ans et cofinancée par l’ancienne entreprise au minimum à 25 % sous forme de fonds de concours. Les crédits ouverts en LFI pour 2010 s’élevaient à 11 M€ en autorisations d’engagement et en crédits de paiement. La dépense de l’Etat au titre de l’ATD s’est élevée à 12,25 M€ en autorisations d’engagement et à 9,89 M€ en crédits de paiement. Le nombre d’adhésions annuelles est de l’ordre de 5.000 bénéficiaires. Cette dépense constitue, en nomenclature, un transfert aux ménages, aux entreprises et aux autres collectivités, en fonction de la nature des entreprises.
 
@@ -4902,7 +4902,7 @@ L’ATD favorise le reclassement extérieur d’un salarié qui accepte un emplo
 
 Il s’agit d’un instrument d’aide aux entreprises, qui l’utilisent en cas de retournement brutal de la conjoncture économique ou lors de difficultés exceptionnelles liées à des fermetures pour travaux ou des intempéries. Une allocation spéciale est alors avancée par l’entreprise et remboursée par l’Etat. La LFI pour 2010 a doté cette mesure à hauteur de 60 M€ en autorisations d’engagement et en crédits de paiement. La dépense s’est élevée à 189,14 M€ en autorisations d’engagement et à 190,49 M€ en crédits de paiement en 2010, dont 16,18 M€ en autorisations d’engagement  et 18,37 M€ en crédits de paiement issus des crédits du plan de relance. Cette dépense a été couverte en partie par des reports de crédits relance non consommés en 2009, à hauteur de 49,16 M€ en AE et 65,24 M€ en CP. La dépense a couvert un flux moyen mensuel d’heures autorisées de 9.411.286 heures. Cette dépense constitue, en nomenclature, un transfert aux ménages, aux entreprises et aux autres collectivités.
 
-3.3. L’ACTIVITÉ PARTIELLE DE LONGUE DURÉE (APLD)
+### 3.3. L’ACTIVITÉ PARTIELLE DE LONGUE DURÉE (APLD)
 
 Face aux difficultés économiques rencontrées par les entreprises, il a été prévu de mettre en œuvre un dispositif alternatif au chômage partiel dit d’activité partielle de longue durée. Cette activité partielle de longue durée est définie par les articles D.5122-43 jusqu’à D.5122-50 du code du travail. La dépense s’est élevée en 2010 à 80,6 M€ en autorisations d’engagement et 86,17 M€ en crédits de paiement. Les éléments de justification de ces crédits figurent dans la partie « prise en charge par le plan de relance de l’activité partielle de longue durée ». Cette dépense constitue, en nomenclature, un transfert aux ménages, aux entreprises et aux collectivités territoriales.
 

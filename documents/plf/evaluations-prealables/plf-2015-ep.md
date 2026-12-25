@@ -10794,7 +10794,7 @@ Dans ce cadre ils s’assureront que les nouvelles recettes attendues sont confo
 
 ### Article 57 : Suppression de l’aide à la rénovation des hôtels situés dans les départements d’outre-mer, à Saint-Martin et à Saint-Pierre-et-Miquelon
 
-#### I. - L’article 26 de la loi n° 2009-594 du 27 mai 2009 pour le développement économique des outre-mer est abrogé. II. - Cet article demeure applicable aux demandes d’aide déposées au plus tard le 31 décembre 2014.
+I. - L’article 26 de la loi n° 2009-594 du 27 mai 2009 pour le développement économique des outre-mer est abrogé. II. - Cet article demeure applicable aux demandes d’aide déposées au plus tard le 31 décembre 2014.
 
 #### Évaluation préalable de l’article :
 

@@ -1306,7 +1306,9 @@ Ces crédits financent :
 
 Les crédits hors T2 sont en augmentation de +52 k€ afin de couvrir l’évolution tendancielle de la dépense.
 
-2) La qualification en travail social : 1,39 M€ en hors titre 2 Les crédits visent à soutenir prioritairement :
+##### 2) La qualification en travail social : 1,39 M€ en hors titre 2
+
+Les crédits visent à soutenir prioritairement :
 
 - Les acteurs de la formation en travail social (tête de réseaux) dans leur rôle de représentation, coordination, animation et accompagnement des membres dans l’appropriation et la mise en œuvre des réformes et politiques publiques du champ du travail social ;
 
@@ -2475,13 +2477,17 @@ Le Plan interministériel pour l’égalité entre les femmes et les hommes « T
 
 Les moyens du programme 137 ont été multipliés par trois en cinq ans, passant de 30 M€ en loi de finances initiale (LFI) 2020 à 98,65 M€ en LFI 2026. En 2027, le budget du programme 137 atteindra 106,28 M€, soit une augmentation de 7,63 M€ par rapport à la LFI 2026.
 
-##### Les actions portées par le programme 137 sont conduites dans le cadre de partenariats et les crédits ont vocation à servir de levier en engageant différents acteurs et financements locaux, nationaux et européens. LA PRÉVENTION ET LA LUTTE CONTRE LES VIOLENCES FAITES AUX FEMMES
+Les actions portées par le programme 137 sont conduites dans le cadre de partenariats et les crédits ont vocation à servir de levier en engageant différents acteurs et financements locaux, nationaux et européens.
 
-##### La prévention et la lutte contre les violences sexistes et sexuelles est une priorité nationale, notamment concrétisée par les mesures adoptées à la suite du Grenelle de lutte contre les violences conjugales et dans le cadre du Plan « Toutes et tous égaux ».
+##### LA PRÉVENTION ET LA LUTTE CONTRE LES VIOLENCES FAITES AUX FEMMES
+
+La prévention et la lutte contre les violences sexistes et sexuelles est une priorité nationale, notamment concrétisée par les mesures adoptées à la suite du Grenelle de lutte contre les violences conjugales et dans le cadre du Plan « Toutes et tous égaux ».
 
 En 2027, la priorité sera donnée au financement des actions de cette politique prioritaire. Les crédits du programme 137 soutiennent en premier lieu les associations qui portent les dispositifs d’information, d’orientation et d’accompagnement des femmes victimes de toutes formes de violences, et contribuent à la prise en charge des auteurs de violences conjugales.
 
-La plateforme nationale d’écoute téléphonique pour les femmes victimes de violences 3919 est en service 24h/24 et 7j/7 depuis 2021. Les dispositifs locaux ont été renforcés pour le repérage, l’accueil et l’orientation des victimes et leur mise en sécurité, notamment grâce au développement des dispositifs « d’aller vers » pour toucher les femmes isolées.
+La plateforme nationale d’écoute téléphonique pour les femmes victimes de violences 3919 est en service 24h/24 et 7j/7 depuis 2021.
+
+Les dispositifs locaux ont été renforcés pour le repérage, l’accueil et l’orientation des victimes et leur mise en sécurité, notamment grâce au développement des dispositifs « d’aller vers » pour toucher les femmes isolées.
 
 Expérimenté actuellement dans douze départements et en cours de déploiement dans d’autres territoires, le « Pack nouveau départ » vise à lever les obstacles à la séparation d’un conjoint violent et à sécuriser le parcours de sortie des violences. L’aide universelle d’urgence pour les victimes de violences conjugales connait une forte dynamique depuis son entrée en vigueur fin 2023 et a déjà été versée, en juillet 2026, à près de 90 000 bénéficiaires.
 

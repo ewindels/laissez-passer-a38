@@ -2090,7 +2090,7 @@ Cette exposition différente au relèvement de la TVA doit néanmoins être mise
 
 Par ailleurs, les évolutions du pouvoir d’achat des ménages sont fortement dépendantes du degré de répercussion de la hausse de TVA dans les prix. Une augmentation étalée dans le temps par petits paliers a plus de chances d’être absorbée dans les marges des entreprises.
 
-3.1.2. Les possibilités de taxation indirecte de l’économie numérique restent à approfondir sans être à l’échelle des pertes de recettes attendues
+##### 3.1.2. Les possibilités de taxation indirecte de l’économie numérique restent à approfondir sans être à l’échelle des pertes de recettes attendues
 
 Comme évoqué au chapitre I, la fiscalité de l’énergie a, à l’origine, été conçue comme une fiscalité de rendement. Le choix de faire porter une accise sur les carburants ne résultait pas d’une logique environnementale mais de la volonté d’assurer un rendement important et stable en faisant porter une taxation lourde sur des produits dont la consommation était, faute d’alternative, peu sensible au prix.
 
@@ -2114,7 +2114,7 @@ La fiscalité des carburants joue aujourd’hui un rôle important dans la tarif
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 137 -->
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
-3.2.1. Des externalités négatives du transport routier en baisse mais moins bien couvertes par la fiscalité après la décarbonation
+##### 3.2.1. Des externalités négatives du transport routier en baisse mais moins bien couvertes par la fiscalité après la décarbonation
 
 À l’usage de la route106 sont attachées différentes externalités négatives : pollution, bruit, dégradation des infrastructures, accidents107. D’après des calculs de la direction générale du Trésor108, le coût externe marginal était de 9 ct € par véhicule-kilomètre (vkm), en moyenne, sur l’ensemble du parc routier (poids lourds, véhicules particuliers, utilitaires légers, bus et cars) et 87 % des externalités de la route étaient couvertes par la tarification en 2020.
 
