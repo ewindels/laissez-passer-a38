@@ -589,7 +589,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p027-t221 pages=27 lignes="Prévision LFI|Consommation" -->
+<!-- tableau id=p027-t221 pages=27-28 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
@@ -632,24 +632,19 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + |  | Consommation |  | 959 130 572 | 959 130 572 |  | 938 040 502 | 938 040 502 |
 | › 13-07 | Autres remboursements et dégrèvements liés à la gestion des produits de l’Etat - Admissions en non valeur - Créances liées aux impôts (nouveau) | Prévision LFI |  | 460 000 000 | 460 000 000 |  | 460 000 000 | 460 000 000 |
 | + |  | Consommation |  | 2 143 350 131 | 2 143 350 131 |  | 2 146 352 867 | 2 146 352 867 |
+| › 13-08 | Autres remboursements et dégrèvements liés à la gestion des produits de l’Etat - Dations en paiement, intérêts moratoires, remises de débets (nouveau) | Prévision LFI |  | 209 051 000 | 209 051 000 |  | 209 051 000 | 209 051 000 |
+| + |  | Consommation |  | 222 249 668 | 222 249 668 |  | 220 886 555 | 220 886 555 |
+| Total des crédits prévus en LFI |  |  |  | 75 153 430 000 | 75 153 430 000 |  | 75 153 430 000 | 75 153 430 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+5 148 427 000 | \+5 148 427 000 |  | \+5 148 427 000 | \+5 148 427 000 |
+| Total des crédits ouverts |  |  |  | 80 301 857 000 | 80 301 857 000 |  | 80 301 857 000 | 80 301 857 000 |
+| Total des crédits consommés |  |  |  | 79 119 519 639 | 79 119 519 639 |  | 79 093 009 185 | 79 093 009 185 |
+| Crédits ouverts - crédits consommés |  |  |  | \+1 182 337 361 | \+1 182 337 361 |  | \+1 208 847 815 | \+1 208 847 815 |
+
+(*) hors FDC et ADP pour les montants de la LFI
 <!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
-
-<!-- tableau id=p028-t113 pages=28 -->
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13-08 Autres remboursements et |  | 209 051 000 | 209 051 000 |  | 209 051 000 | 209 051 000 |
-| dégrèvements liés à la gestion des produits de l’Etat - Dations en paiement, intérêts moratoires, remises de débets (nouveau) |  | 222 249 668 | 222 249 668 |  | 220 886 555 | 220 886 555 |
-| Total des crédits prévus en LFI |  | 75 153 430 000 | 75 153 430 000 |  | 75 153 430 000 | 75 153 430 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+5 148 427 000 | \+5 148 427 000 |  | \+5 148 427 000 | \+5 148 427 000 |
-| Total des crédits ouverts |  | 80 301 857 000 | 80 301 857 000 |  | 80 301 857 000 | 80 301 857 000 |
-| Total des crédits consommés |  | 79 119 519 639 | 79 119 519 639 |  | 79 093 009 185 | 79 093 009 185 |
-| Crédits ouverts - crédits consommés |  | \+1 182 337 361 | \+1 182 337 361 |  | \+1 208 847 815 | \+1 208 847 815 |
-<!-- /tableau -->
-
-(*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 29 -->
 <!-- entete-page: PLR 2012 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
