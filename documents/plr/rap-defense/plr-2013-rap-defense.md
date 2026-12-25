@@ -15720,7 +15720,7 @@ S’agissant des intérêts moratoires, les résultats 2013 mettent en évidence
 | + |  | Consommation 2012 |  | 482 570 | 234 615 390 |  |  | 235 097 960 |
 | › 06-16 | Assurer la crédibilité technique de la dissuasion - Mirage 2000 N - K3 | Prévision LFI 2012 |  | 2 086 894 | 6 213 714 |  | 8 300 608 | 8 300 608 |
 | + |  | Consommation 2012 |  | 2 840 531 | -2 793 548 |  |  | 46 983 |
-| › 06-17 | Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) |  |  | 12 196 914 | -15 679 228 |  |  | -3 482 314 |
+| › 06-17 | Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) | Consommation 2012 |  | 12 196 914 | -15 679 228 |  |  | -3 482 314 |
 | › 06-18 | Assurer la crédibilité technique de la dissuasion Simulation | Prévision LFI 2012 |  |  | 620 779 711 |  | 620 779 711 | 620 779 711 |
 | + |  | Consommation 2012 |  |  | 620 780 389 |  |  | 620 780 389 |
 | › 06-19 | Assurer la crédibilité technique de la dissuasion - Autres opérations | Prévision LFI 2012 |  | 67 407 710 | 418 520 309 |  | 485 928 019 | 485 928 019 |
@@ -15753,7 +15753,7 @@ S’agissant des intérêts moratoires, les résultats 2013 mettent en évidence
 | + |  | Consommation 2012 |  | -5 867 614 | 1 240 407 |  |  | -4 627 207 |
 | › 07-39 | Renseigner, surveiller, acquérir et reconnaître - Autres opérations | Prévision LFI 2012 |  | 74 632 709 | 519 743 894 |  | 594 376 603 | 594 376 603 |
 | + |  | Consommation 2012 |  | 99 868 381 | -51 312 942 |  |  | 48 555 439 |
-| › 07-40 | Renseigner, surveiller, acquérir et reconnaître - MUSIS |  |  | 31 772 | 356 080 080 | 0 |  | 356 111 852 |
+| › 07-40 | Renseigner, surveiller, acquérir et reconnaître - MUSIS | Consommation 2012 |  | 31 772 | 356 080 080 | 0 |  | 356 111 852 |
 | 08 | Projection - mobilité - soutien | Prévision LFI 2012 |  | 500 519 000 | 1 237 084 791 | 3 000 000 | 1 740 603 791 | 1 740 603 791 |
 | + |  | Consommation 2012 |  | 305 311 483 | 166 459 945 | 25 500 000 |  | 497 271 428 |
 | › 08-42 | Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2012 |  | 348 000 000 | 160 863 178 |  | 508 863 178 | 508 863 178 |
@@ -15762,21 +15762,22 @@ S’agissant des intérêts moratoires, les résultats 2013 mettent en évidence
 | + |  | Consommation 2012 |  | 53 940 268 | 6 525 232 |  |  | 60 465 500 |
 | › 08-46 | Assurer la mobilité - Rénovation Cougar | Prévision LFI 2012 |  |  | 21 871 975 |  | 21 871 975 | 21 871 975 |
 | + |  | Consommation 2012 |  | 1 495 812 | -688 314 |  |  | 807 498 |
-| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 |  |  | 56 940 000 69 433 425 | 775 180 000 59 212 297 | 3 000 000 3 000 000 | 835 120 000 | 835 120 000 131 645 722 |
+| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2012 |  | 56 940 000 | 775 180 000 | 3 000 000 | 835 120 000 | 835 120 000 |
+| + |  | Consommation 2012 |  | 69 433 425 | 59 212 297 | 3 000 000 |  | 131 645 722 |
 | › 08-48 | Assurer la mobilité - Autres opérations | Prévision LFI 2012 |  |  | 183 392 510 |  | 183 392 510 | 183 392 510 |
 | + |  | Consommation 2012 |  | 7 011 698 | 12 512 985 |  |  | 19 524 683 |
 | › 08-51 | Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2012 |  |  | 2 127 128 |  | 2 127 128 | 2 127 128 |
 | + |  | Consommation 2012 |  | 201 448 | 0 |  |  | 201 448 |
 | › 08-53 | Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2012 |  | 22 200 000 |  |  | 22 200 000 | 22 200 000 |
 | + |  | Consommation 2012 |  | 22 839 978 | 7 153 401 |  |  | 29 993 379 |
-| › 08-54 | Projeter les forces - Bâtiment de projection et de commandement (BPC) (libellé modifié) |  |  | 95 432 | -5 545 279 |  |  | -5 449 847 |
+| › 08-54 | Projeter les forces - Bâtiment de projection et de commandement (BPC) (libellé modifié) | Consommation 2012 |  | 95 432 | -5 545 279 |  |  | -5 449 847 |
 | 09 | Engagement et combat | Prévision LFI 2012 |  | 199 756 216 | 1 948 349 438 |  | 2 148 105 654 | 2 148 355 654 |
 | + |  | Consommation 2012 |  | 503 324 497 | 832 167 029 | 17 714 468 |  | 1 353 205 994 |
-| › 09-56 | Frapper à distance - Missile de croisière naval (MDCN) |  |  | 8 863 917 | 34 890 453 | 204 000 |  | 43 958 370 |
-| › 09-58 | Frapper à distance - Armement air-sol modulaire (AASM) |  |  | -1 025 323 | -3 319 019 | 60 000 |  | -4 284 342 |
+| › 09-56 | Frapper à distance - Missile de croisière naval (MDCN) | Consommation 2012 |  | 8 863 917 | 34 890 453 | 204 000 |  | 43 958 370 |
+| › 09-58 | Frapper à distance - Armement air-sol modulaire (AASM) | Consommation 2012 |  | -1 025 323 | -3 319 019 | 60 000 |  | -4 284 342 |
 | › 09-59 | Frapper à distance - RAFALE | Prévision LFI 2012 |  | 18 244 022 | 96 159 453 |  | 114 403 475 | 114 403 475 |
 | + |  | Consommation 2012 |  | 229 529 767 | 81 040 602 |  |  | 310 570 369 |
-| › 09-60 | Frapper à distance - Automoteur à roues de 155mm/52 cal. (CAESAR) |  |  | 112 412 |  |  |  | 112 412 |
+| › 09-60 | Frapper à distance - Automoteur à roues de 155mm/52 cal. (CAESAR) | Consommation 2012 |  | 112 412 |  |  |  | 112 412 |
 | › 09-61 | Frapper à distance - Autres opérations | Prévision LFI 2012 |  | 68 644 131 | 298 710 376 |  | 367 354 507 | 367 354 507 |
 | + |  | Consommation 2012 |  | 64 991 379 | 403 039 444 | 1 134 000 |  | 469 164 823 |
 | › 09-65 | Opérer en milieu hostile - Fantassin à équipement et liaisons intégrés (FELIN) | Prévision LFI 2012 |  |  | 46 239 931 |  | 46 239 931 | 46 239 931 |
@@ -15787,7 +15788,8 @@ S’agissant des intérêts moratoires, les résultats 2013 mettent en évidence
 | + |  | Consommation 2012 |  | 8 073 452 | 19 742 087 | 0 |  | 27 815 539 |
 | › 09-69 | Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2012 |  |  | 20 043 638 |  | 20 043 638 | 20 043 638 |
 | + |  | Consommation 2012 |  | 257 245 | 98 989 |  |  | 356 234 |
-| › 09-70 | Opérer en milieu hostile - Torpille MU 90 |  |  | 36 440 | -153 810 |  |  | 250 000 -117 370 |
+| › 09-70 | Opérer en milieu hostile - Torpille MU 90 | Prévision LFI 2012 |  |  |  |  |  | 250 000 |
+| + |  | Consommation 2012 |  | 36 440 | -153 810 |  |  | -117 370 |
 | › 09-71 | Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2012 |  |  | 13 000 000 |  | 13 000 000 | 13 000 000 |
 | + |  | Consommation 2012 |  | 11 477 629 | -1 699 548 |  |  | 9 778 081 |
 | › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) | Prévision LFI 2012 |  |  | 6 234 264 |  | 6 234 264 | 6 234 264 |
@@ -15798,12 +15800,12 @@ S’agissant des intérêts moratoires, les résultats 2013 mettent en évidence
 | + |  | Consommation 2012 |  | 1 000 917 | 77 690 125 |  |  | 78 691 042 |
 | › 09-75 | Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2012 |  | 92 563 518 | 1 222 928 181 |  | 1 315 491 699 | 1 315 491 699 |
 | + |  | Consommation 2012 |  | 101 405 792 | 105 468 259 | 14 578 000 |  | 221 452 051 |
-| › 09-76 | Opérer en milieu hostile - CARACAL (libellé modifié) |  |  | -550 025 | -1 865 442 |  |  | -2 415 467 |
+| › 09-76 | Opérer en milieu hostile - CARACAL (libellé modifié) | Consommation 2012 |  | -550 025 | -1 865 442 |  |  | -2 415 467 |
 | › 09-77 | Opérer en milieu hostile - SCORPION | Prévision LFI 2012 |  |  | 8 860 069 |  | 8 860 069 | 8 860 069 |
 | + |  | Consommation 2012 |  | 819 257 | 1 368 480 |  |  | 2 187 737 |
 | 10 | Protection et sauvegarde | Prévision LFI 2012 |  | 24 603 834 | 1 160 606 425 |  | 1 185 210 259 | 1 185 210 259 |
 | + |  | Consommation 2012 |  | 24 965 568 | 17 847 414 | 7 690 219 |  | 50 503 201 |
-| › 10-78 | Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA) |  |  | 1 522 013 | 8 167 293 |  |  | 9 689 306 |
+| › 10-78 | Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA) | Consommation 2012 |  | 1 522 013 | 8 167 293 |  |  | 9 689 306 |
 | › 10-79 | Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l’Etat, de la nation et des citoyens | Prévision LFI 2012 |  | 11 793 834 | 707 463 683 |  | 719 257 517 | 719 257 517 |
 | + |  | Consommation 2012 |  | -2 193 874 | -18 988 718 | 2 870 219 |  | -18 312 373 |
 | › 10-82 | Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI 2012 |  |  | 331 830 000 |  | 331 830 000 | 331 830 000 |
@@ -15830,9 +15832,9 @@ S’agissant des intérêts moratoires, les résultats 2013 mettent en évidence
 | + |  | Consommation 2012 | 16 428 436 | 778 670 |  |  |  | 17 207 106 |
 | › 11-95 | Soutien - Expérimentation Air | Prévision LFI 2012 | 56 140 745 | 1 327 750 |  |  | 57 468 495 | 57 468 495 |
 | + |  | Consommation 2012 | 47 873 209 | 1 338 812 |  |  |  | 49 212 021 |
-| 12 | Parts étrangères et programmes civils |  |  | 8 362 349 | 5 251 019 |  |  | 13 613 368 |
-| › 12-96 | Parts étrangères |  |  | 23 763 | -549 149 |  |  | -525 386 |
-| › 12-97 | Programmes civils |  |  | 8 338 586 | 5 800 168 |  |  | 14 138 754 |
+| 12 | Parts étrangères et programmes civils | Consommation 2012 |  | 8 362 349 | 5 251 019 |  |  | 13 613 368 |
+| › 12-96 | Parts étrangères | Consommation 2012 |  | 23 763 | -549 149 |  |  | -525 386 |
+| › 12-97 | Programmes civils | Consommation 2012 |  | 8 338 586 | 5 800 168 |  |  | 14 138 754 |
 | Total des AE prévues en LFI |  |  | 1 893 664 546 | 1 765 393 528 | 8 119 586 341 | 4 900 000 | 11 783 544 415 | 11 864 913 347 |
 | Total des AE consommées |  |  | 1 904 099 866 | 1 315 947 879 | 3 198 525 238 | 53 104 418 |  | 6 471 677 401 |
 <!-- /tableau -->

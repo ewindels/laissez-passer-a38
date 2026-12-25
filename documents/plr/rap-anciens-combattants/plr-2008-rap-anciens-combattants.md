@@ -339,7 +339,8 @@ Le programme « Liens entre la nation et son armée » comprend les politiques c
 | + |  | Consommation 2008 | 24 623 565 | 4 198 272 |  |  |  | 28 821 837 |  |
 | › 03-02 | Actions culturelles et mise en valeur du patrimoine (nouveau) | Prévision LFI 2008 |  | 13 057 387 |  | 160 000 |  | 13 217 387 | 13 217 387 |
 | + |  | Consommation 2008 |  | 14 912 909 |  | 230 248 | 7 125 200 | 22 268 357 |  |
-| 04 | Communication |  | 12 256 000 11 588 762 | 28 684 909 27 397 173 | 383 850 423 199 |  |  | 41 324 759 39 409 134 | 41 478 759 |
+| 04 | Communication | Prévision LFI 2008 | 12 256 000 | 28 684 909 | 383 850 |  |  | 41 324 759 | 41 478 759 |
+| + |  | Consommation 2008 | 11 588 762 | 27 397 173 | 423 199 |  |  | 39 409 134 |  |
 | Total des CP prévus en LFI |  |  | 163 463 281 | 78 256 954 | 2 668 204 | 5 843 206 | 7 580 000 | 257 811 645 | 258 573 409 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+1 208 906 |  |  |  | \+1 208 906 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  |  | -1 579 588 | -3 057 762 |  |  |  | -4 637 350 |  |

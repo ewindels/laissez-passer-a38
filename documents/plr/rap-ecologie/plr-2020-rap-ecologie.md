@@ -4044,27 +4044,28 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contributions L14 entre | Budget initial | 0 | 0 | 0 | 735 697 | 522 932 | 0 | 0 | 735 697 | 522 932 |
-| Saint-Lazare et MSO + Plan de mobilisation + impacts indirects sur les réseaux existants | Budget initial | 0 | 0 | 41 | 659 602 | 508 854 | 0 | 0 | 659 602 | 508 895 |
+| Contributions L14 entre Saint-Lazare et MSO + Plan de mobilisation + impacts indirects sur les réseaux existants | Budget initial | 0 | 0 | 0 | 735 697 | 522 932 | 0 | 0 | 735 697 | 522 932 |
+| + | Compte financier * | 0 | 0 | 41 | 659 602 | 508 854 | 0 | 0 | 659 602 | 508 895 |
 | Dépenses non répartissables | Budget initial | 70 259 | 208 765 | 191 994 | 0 | 0 | 31 483 | 27 839 | 310 506 | 290 091 |
 | + | Compte financier * | 67 252 | 219 791 | 180 442 | 0 | 0 | 20 192 | 34 877 | 307 235 | 282 571 |
-| Le Bourget / Le Mesnil- | Budget initial | 0 | 14 668 | 5 024 | 0 | 0 | 136 928 | 139 358 | 151 596 | 144 381 |
-| Amelot (Ligne 17 Nord) | Budget initial | 0 | 1 081 | 1 075 | 0 | 0 | 51 536 | 104 989 | 52 616 | 106 064 |
+| Le Bourget / Le Mesnil-Amelot (Ligne 17 Nord) | Budget initial | 0 | 14 668 | 5 024 | 0 | 0 | 136 928 | 139 358 | 151 596 | 144 381 |
+| + | Compte financier * | 0 | 1 081 | 1 075 | 0 | 0 | 51 536 | 104 989 | 52 616 | 106 064 |
 | Maîtrise foncière | Budget initial | 0 | 12 999 | 41 871 | 0 | 0 | 235 616 | 222 794 | 248 615 | 264 665 |
 | + | Compte financier * | 0 | 17 665 | 45 561 | 0 | 0 | 118 134 | 111 008 | 135 799 | 156 569 |
 | Matériel roulant et véhicule de maintenance industrielle | Budget initial | 0 | 44 367 | 70 451 | 0 | 0 | 9 159 | 3 140 | 53 525 | 73 590 |
 | + | Compte financier * | 0 | 25 973 | 52 859 | 0 | 0 | 199 | 90 | 26 172 | 52 948 |
-| Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | Budget initial | 0 0 | 100 822 56 211 60 245 17 358 |  | 0 0 0 0 |  | 1 231 929 900 363 620 917 662 291 |  | 1 332 752 956 574 681 162 679 649 |  |
-| Olympiades / Orly (Ligne | Budget initial | 0 | 41 689 | 36 278 | 0 | 0 | 142 465 | 590 307 | 184 154 | 626 585 |
-| 14 Sud) | Budget initial | 0 | 59 358 | 23 890 | 0 | 0 | 117 825 | 446 745 | 177 183 | 470 635 |
-| Orly / Versailles (Ligne | Budget initial | 0 | 7 665 | 5 684 | 0 | 0 | 1 524 811 | 126 813 | 1 532 476 | 132 497 |
-| 18) | Budget initial | 0 | 2 809 | 1 289 | 0 | 0 | 1 110 790 | 168 897 | 1 113 599 | 170 185 |
-| Pont de Sèves / Noisy- | Budget initial | 0 | 36 176 | 41 632 | 0 | 0 | 940 636 | 1 007 179 | 976 812 | 1 048 811 |
-| Champs (Ligne 15 sud) | Budget initial | 0 | 28 839 | 35 890 | 0 | 0 | 564 861 | 1 041 958 | 593 700 | 1 077 848 |
-| Pont de Sèvres / Saint- | Budget initial | 0 | 62 527 | 64 430 | 0 | 0 | 61 911 | 35 139 | 124 438 | 99 569 |
-| Denis Pleyel (Ligne 15 Ouest) | Budget initial | 0 | 746 | 3 355 | 0 | 0 | 25 658 | 16 233 | 26 404 | 19 589 |
-| Saint-Denis Pleyel - | Budget initial | 0 | 5 077 | 5 705 | 0 | 0 | 74 394 | 22 264 | 79 471 | 27 969 |
-| Champigny (Ligne 15 Est) | Budget initial | 0 | 3 756 | 5 090 | 0 | 0 | 11 613 | 19 518 | 15 369 | 24 609 |
+| Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | Budget initial | 0 | 100 822 | 56 211 | 0 | 0 | 1 231 929 | 900 363 | 1 332 752 | 956 574 |
+| + | Compte financier * | 0 | 60 245 | 17 358 | 0 | 0 | 620 917 | 662 291 | 681 162 | 679 649 |
+| Olympiades / Orly (Ligne 14 Sud) | Budget initial | 0 | 41 689 | 36 278 | 0 | 0 | 142 465 | 590 307 | 184 154 | 626 585 |
+| + | Compte financier * | 0 | 59 358 | 23 890 | 0 | 0 | 117 825 | 446 745 | 177 183 | 470 635 |
+| Orly / Versailles (Ligne 18) | Budget initial | 0 | 7 665 | 5 684 | 0 | 0 | 1 524 811 | 126 813 | 1 532 476 | 132 497 |
+| + | Compte financier * | 0 | 2 809 | 1 289 | 0 | 0 | 1 110 790 | 168 897 | 1 113 599 | 170 185 |
+| Pont de Sèves / Noisy-Champs (Ligne 15 sud) | Budget initial | 0 | 36 176 | 41 632 | 0 | 0 | 940 636 | 1 007 179 | 976 812 | 1 048 811 |
+| + | Compte financier * | 0 | 28 839 | 35 890 | 0 | 0 | 564 861 | 1 041 958 | 593 700 | 1 077 848 |
+| Pont de Sèvres / Saint-Denis Pleyel (Ligne 15 Ouest) | Budget initial | 0 | 62 527 | 64 430 | 0 | 0 | 61 911 | 35 139 | 124 438 | 99 569 |
+| + | Compte financier * | 0 | 746 | 3 355 | 0 | 0 | 25 658 | 16 233 | 26 404 | 19 589 |
+| Saint-Denis Pleyel - Champigny (Ligne 15 Est) | Budget initial | 0 | 5 077 | 5 705 | 0 | 0 | 74 394 | 22 264 | 79 471 | 27 969 |
+| + | Compte financier * | 0 | 3 756 | 5 090 | 0 | 0 | 11 613 | 19 518 | 15 369 | 24 609 |
 | Total | Budget initial | 70 259 | 534 755 | 519 280 | 735 697 | 522 932 | 4 389 331 | 3 075 193 | 5 730 042 | 4 187 664 |
 | + | Compte financier * | 67 252 | 420 261 | 366 850 | 659 602 | 508 854 | 2 641 726 | 2 606 606 | 3 788 841 | 3 549 562 |
 

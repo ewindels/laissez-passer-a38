@@ -3699,19 +3699,20 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 0 | 0 | 0 | 165 340 | 486 120 | 0 | 0 | 165 340 | 486 120 |
 | Dépenses non répartissables | Budget initial | 45 909 | 150 254 | 133 298 | 0 | 0 | 20 976 | 44 536 | 217 139 | 223 743 |
 | + | Compte financier * | 38 670 | 114 690 | 99 710 | 0 | 0 | 24 860 | 28 580 | 178 220 | 166 960 |
-| Ligne 14 Sud | Budget initial | 0 | 0 | 138 | 0 | 0 | 650 488 | 605 000 | 650 488 | 605 138 |
-| (Olympiades-Orly) | Budget initial | 0 | 0 | -122 510 | 0 | 0 | 608 370 | 584 490 | 608 370 | 461 980 |
-| Ligne 15 Est (Saint- | Budget initial | 0 | 2 041 | 2 145 | 0 | 0 | 133 146 | 54 775 | 135 187 | 56 920 |
-| Denis Pleyel - Champigny) | Budget initial | 0 | 4 940 | 1 440 | 0 | 0 | 25 260 | 19 220 | 30 200 | 20 660 |
-| Ligne 15 Ouest (Pont de | Budget initial | 0 | 10 493 | 26 482 | 0 | 0 | 58 908 | 70 638 | 69 401 | 97 120 |
-| Sèvres - Saint-Denis) | Budget initial | 0 | 16 500 | 14 310 | 0 | 0 | 20 630 | 15 810 | 37 130 | 30 120 |
-| Ligne 15 Sud (Pont de | Budget initial | 0 | 0 | 52 773 | 0 | 0 | 580 235 | 1 134 252 | 580 235 | 1 187 025 |
-| Sèvres - Noisy-Champs) | Budget initial | 0 | 6 110 | 41 050 | 0 | 0 | 406 870 | 982 100 | 412 980 | 1 023 150 |
-| Ligne 17 Nord (Le | Budget initial | 0 | 0 | 0 | 0 | 0 | 586 057 | 111 878 | 586 057 | 111 878 |
-| Bourget RER - Le Mesnil-Amelot) | Budget initial | 0 | 1 100 | 940 | 0 | 0 | 473 320 | 62 740 | 474 420 | 63 680 |
-| Ligne 18 (Orly - | Budget initial | 0 | 1 514 | 917 | 0 | 0 | 910 549 | 79 722 | 912 063 | 80 639 |
-| Versailles) | Budget initial | 0 | 1 010 | 1 440 | 0 | 0 | 48 050 | 32 090 | 49 060 | 33 530 |
-| Lignes 14 Nord, 16 et 17 Sud (Noisy-Champs - Le Bourget RER - Saint-Denis Pleyel - Mairie de Saint-Ouen) | Budget initial | 0 0 | 40 726 16 291 2 720 4 700 |  | 0 0 0 0 |  | 751 355 714 103 126 690 527 860 |  | 792 081 730 394 129 410 532 560 |  |
+| Ligne 14 Sud (Olympiades-Orly) | Budget initial | 0 | 0 | 138 | 0 | 0 | 650 488 | 605 000 | 650 488 | 605 138 |
+| + | Compte financier * | 0 | 0 | -122 510 | 0 | 0 | 608 370 | 584 490 | 608 370 | 461 980 |
+| Ligne 15 Est (Saint-Denis Pleyel - Champigny) | Budget initial | 0 | 2 041 | 2 145 | 0 | 0 | 133 146 | 54 775 | 135 187 | 56 920 |
+| + | Compte financier * | 0 | 4 940 | 1 440 | 0 | 0 | 25 260 | 19 220 | 30 200 | 20 660 |
+| Ligne 15 Ouest (Pont de Sèvres - Saint-Denis) | Budget initial | 0 | 10 493 | 26 482 | 0 | 0 | 58 908 | 70 638 | 69 401 | 97 120 |
+| + | Compte financier * | 0 | 16 500 | 14 310 | 0 | 0 | 20 630 | 15 810 | 37 130 | 30 120 |
+| Ligne 15 Sud (Pont de Sèvres - Noisy-Champs) | Budget initial | 0 | 0 | 52 773 | 0 | 0 | 580 235 | 1 134 252 | 580 235 | 1 187 025 |
+| + | Compte financier * | 0 | 6 110 | 41 050 | 0 | 0 | 406 870 | 982 100 | 412 980 | 1 023 150 |
+| Ligne 17 Nord (Le Bourget RER - Le Mesnil-Amelot) | Budget initial | 0 | 0 | 0 | 0 | 0 | 586 057 | 111 878 | 586 057 | 111 878 |
+| + | Compte financier * | 0 | 1 100 | 940 | 0 | 0 | 473 320 | 62 740 | 474 420 | 63 680 |
+| Ligne 18 (Orly - Versailles) | Budget initial | 0 | 1 514 | 917 | 0 | 0 | 910 549 | 79 722 | 912 063 | 80 639 |
+| + | Compte financier * | 0 | 1 010 | 1 440 | 0 | 0 | 48 050 | 32 090 | 49 060 | 33 530 |
+| Lignes 14 Nord, 16 et 17 Sud (Noisy-Champs - Le Bourget RER - Saint-Denis Pleyel - Mairie de Saint-Ouen) | Budget initial | 0 | 40 726 | 16 291 | 0 | 0 | 751 355 | 714 103 | 792 081 | 730 394 |
+| + | Compte financier * | 0 | 2 720 | 4 700 | 0 | 0 | 126 690 | 527 860 | 129 410 | 532 560 |
 | Matériel roulant | Budget initial | 0 | 113 594 | 51 216 | 0 | 0 | 0 | 557 | 113 594 | 51 773 |
 | + | Compte financier * | 0 | 103 010 | 31 040 | 0 | 0 | 0 | 0 | 103 010 | 31 040 |
 | Total | Budget initial | 45 909 | 380 739 | 342 419 | 480 907 | 546 000 | 3 850 097 | 2 966 302 | 4 757 652 | 3 900 630 |
