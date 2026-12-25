@@ -2830,15 +2830,15 @@ Indicateur de suivi 2-2-1 : suivi des audiences sur les médias traditionnels (T
 | › Afrique non francophone | millions semaines | / | 4,7 | 4,5 | 11,2 | 11,0 | 11 | 5,8 | 6,5 | 6,9 |  |
 | › Europe | millions semaines | / | 1,4 | 1,4 | 1,5 | 1,3 | 1,5 | 2,4 | 2,2 | 2,2 |  |
 | › | millions | / |  |  |  |  | 2,3 | 1,8 | 2,6 | 1,5 |  |
-| › Maghreb | semaines millions |  | 0,2 | 0,3 | 0,9 | 2,0 |  |  |  |  |  |
+| › Maghreb | millions semaines |  | 0,2 | 0,3 | 0,9 | 2,0 |  |  |  |  |  |
 | + |  | / |  |  |  |  | 0,1 | 0,1 | 0,1 | 0 |  |
 | › Asie | semaines |  | 1,4 | 1,4 | 1,4 | 1 |  |  |  |  |  |
 | › Amérique latine / | millions | / |  |  |  |  | 13 | 16,6 | 16,6 | 28,4 |  |
-| › Caraïbes | semaines millions |  | 3,4 | 3,4 | 3,4 | 13,0 |  |  |  |  |  |
+| › Caraïbes | millions semaines |  | 3,4 | 3,4 | 3,4 | 13,0 |  |  |  |  |  |
 | + |  | / |  |  |  |  | 10,4 | 9,2 | 7,6 | 5,5 | Non déterminé |
-| MCD | semaines millions |  | 5,4 | 9,2 | 9,8 | 9,3 |  |  |  |  |  |
+| MCD | millions semaines |  | 5,4 | 9,2 | 9,8 | 9,3 |  |  |  |  |  |
 | + |  | / |  |  |  |  | 6,3 | 5,9 | 4,4 | 3,4 |  |
-| › Moyen-Orient | semaines millions |  | 3,6 | 7,5 | 7 | 5,4 |  |  |  |  |  |
+| › Moyen-Orient | millions semaines |  | 3,6 | 7,5 | 7 | 5,4 |  |  |  |  |  |
 | + |  | / |  |  |  |  | 4 | 3,3* | 3,2* | 2,2 |  |
 | › Maghreb-Afrique | semaines |  | 1,7 | 1,7 | 2,6 | 3,8 |  |  |  |  |  |
 

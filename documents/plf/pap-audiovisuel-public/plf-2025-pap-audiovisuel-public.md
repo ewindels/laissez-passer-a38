@@ -2100,22 +2100,22 @@ Indicateur de suivi 2-2-1 : suivi des audiences broadcast (radio / TV) par zone 
 | mesurées (Asie, Amérique latine, |  |  |  |  |  | 21,6 |  |  |  |  |
 | Canada principalement) | millions / semaines | 21,6 | 25,3 | 25,7 | 30,7 |  |  |  |  |  |
 |  | millions / |  |  |  |  | 60,8 | Stable | ND | ND | ND |
-| RFI | semaines millions / | 46,5 | 58,1 | 61,4 | 59,5 |  |  |  |  |  |
+| RFI | millions / semaines | 46,5 | 58,1 | 61,4 | 59,5 |  |  |  |  |  |
 | + |  |  |  |  |  | 32,8 |  |  |  |  |
 | Afrique |  |  |  |  |  |  |  | ND | ND | ND |
 | francophone | semaines | 28,2 | 29 ,8 | 33,6 | 32,8 |  | Stable |  |  |  |
 | Afrique non francophone | millions / semaines |  |  |  |  | 6,5 | Stable | ND | ND | ND |
 | + |  | 11,2 | 11,0 | 11,0 | 5,8 |  |  |  |  |  |
 |  | millions / |  |  |  |  | 2,2 | Stable | ND | ND | ND |
-| Europe | semaines millions / | 1,5 | 1,3 | 1,5 | 2,4 |  |  |  |  |  |
+| Europe | millions / semaines | 1,5 | 1,3 | 1,5 | 2,4 |  |  |  |  |  |
 | + |  |  |  |  |  | 2,6 | Stable | ND | ND | ND |
-| Maghreb | semaines millions / | 0,9 | 2,0 | 2,3 | 1,8 |  |  |  |  |  |
+| Maghreb | millions / semaines | 0,9 | 2,0 | 2,3 | 1,8 |  |  |  |  |  |
 | + |  |  |  |  |  | 0,1 | Stable | ND | ND | ND |
 | Asie | semaines | 1,4 | 1 | 0,1 | 0,1 |  |  |  |  |  |
 | Amérique latine / | millions / |  |  |  |  | 16,6 | Stable | ND | ND | ND |
-| Caraïbes | semaines millions / | 3,4 | 13,0 | 13,0 | 16,6 |  |  |  |  |  |
+| Caraïbes | millions / semaines | 3,4 | 13,0 | 13,0 | 16,6 |  |  |  |  |  |
 | + |  |  |  |  |  | 7,6 | Stable | ND | ND | ND |
-| MCD | semaines millions / | 9,8 | 9,3 | 10,4 | 9,2 |  |  |  |  |  |
+| MCD | millions / semaines | 9,8 | 9,3 | 10,4 | 9,2 |  |  |  |  |  |
 | + |  |  |  |  |  | 4,4 | Stable | ND | ND | ND |
 | › Moyen-Orient | semaines | 7 | 5,4 | 6,3 | 5,9 |  |  |  |  |  |
 | › | millions / |  |  |  |  | 3,2* |  | ND | ND | ND |
