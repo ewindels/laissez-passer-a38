@@ -6921,7 +6921,9 @@ Exécution 2009
 <!-- entete-page: 196 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p196-t130 pages=196 -->
-| Prévision 2010 › Récapitulatif mineurs délinquants | Unité | Volume 2010 | Prix 2010 | Dépenses 2010 |
+Prévision 2010
+
+| Récapitulatif mineurs délinquants | Unité | Volume 2010 | Prix 2010 | Dépenses 2010 |
 | --- | --- | --- | --- | --- |
 | Centres Éducatifs Fermés | journée | 25 650 | 69 | 1 748 640 |
 | Centres Éducatifs Renforcés | journée | 4 696 | 106 | 498 163 |
@@ -6930,8 +6932,14 @@ Exécution 2009
 | Milieu Ouvert et investigations | journée | 15 356 106 | 1,02 | 15 718 947 |
 | Milieu Fermé |  |  |  | 1 365 000 |
 | Activité de Jour | heure | 2 013 500 | 3,63 | 7 303 837 |
-| Exécution 2010 | Total Action 1 |  |  | 42 842 553 |
+| Total Action 1 |  |  |  | 42 842 553 |
+<!-- /tableau -->
+
+<!-- tableau id=p196-t272 pages=196 -->
+Exécution 2010
+
 | Récapitulatif mineurs délinquants | Unité | Volume 2010 | Prix 2010 | Dépenses 2010 |
+| --- | --- | --- | --- | --- |
 | Centres Éducatifs Fermés | journée | 22 593 | 55,3 | 1 248 660 |
 | Centres Éducatifs Renforcés | journée | 4 733 | 81,1 | 383 826 |
 | Unités Educatives Hébergement collectif | journée | 228 344 | 42,5 | 9 694 372 |
@@ -6939,8 +6947,14 @@ Exécution 2009
 | Milieu Ouvert et investigations | journée | 16 660 598 | 0,96 | 15 988 289 |
 | Milieu Fermé |  | - | - | 902 496 |
 | Activité de Jour | heure | - | - | 6 696 740 |
-| Ecart entre exécution et prévision 2010 | Total Action 1 |  |  | 39 250 452 |
+| Total Action 1 |  |  |  | 39 250 452 |
+<!-- /tableau -->
+
+<!-- tableau id=p196-t418 pages=196 -->
+Ecart entre exécution et prévision 2010
+
 | Récapitulatif mineurs délinquants | Unité | Volume | Prix | Coûts |
+| --- | --- | --- | --- | --- |
 | Centres Éducatifs Fermés | journée | -11,92% | -19,86% | -28,59% |
 | Centres Éducatifs Renforcés | journée | 0,79% | -23,49% | -22,95% |
 | Unités Educatives Hébergement collectif | journée | -6,22% | -15,00% | -21,13% |
@@ -6948,7 +6962,7 @@ Exécution 2009
 | Milieu Ouvert et investigations | journée | 8,49% | -5,88% | 1,71% |
 | Milieu Fermé |  | - | - | -33,88% |
 | Activité de Jour | heure | - | - | -8,31% |
-|  | Total Action 1 |  |  |  |
+| Total Action 1 |  |  |  |  |
 <!-- /tableau -->
 
 <!-- tableau id=p196-t574 pages=196 -->
