@@ -8108,9 +8108,8 @@ En outre, la DGAFP va entreprendre dès septembre 2021 une campagne interminist�
 | ›› 67.03 – Direction Générale du Numérique | 7 221 513 | 0 | 0 | 0 | 0 | 7 221 513 | 0 |
 | ›› 67.04 – Délégation à l'Information et la Communication de la Défense | 11 411 711 | 0 | 0 | 0 | 0 | 11 411 711 | 0 |
 | ›› 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 087 220 | 0 | 0 | 0 | 0 | 5 087 220 | 0 |
-| ›› 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - | 5 363 482 | 0 | 0 | 0 | 0 | 5 363 482 | 0 |
-| › Agence Comptable des Services Industriels de l'Armement |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 775 994 | 0 | 0 | 0 | 0 | 2 775 994 | 0 |
+| ›› 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 5 363 482 | 0 | 0 | 0 | 0 | 5 363 482 | 0 |
+| ›› 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 775 994 | 0 | 0 | 0 | 0 | 2 775 994 | 0 |
 | Total | 20 752 135 200 | 727 169 630 | 593 270 892 | 13 999 681 | 10 584 074 | 22 097 159 477 | 274 521 667 |
 <!-- /tableau -->
 

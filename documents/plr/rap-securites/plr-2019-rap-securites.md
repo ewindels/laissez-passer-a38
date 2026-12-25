@@ -1206,9 +1206,8 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la | Prévision LFI 2018 | 1 270 510 246 |  |  |  |  |  | 1 270 510 246 | 1 270 510 246 |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI 2018 | 1 270 510 246 |  |  |  |  |  | 1 270 510 246 | 1 270 510 246 |
 | + | Consommation 2018 | 1 323 638 819 |  |  |  |  |  |  | 1 323 638 819 |
-| souveraineté |  |  |  |  |  |  |  |  |  |
 | › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | Prévision LFI 2018 | 1 270 510 246 |  |  |  |  |  | 1 270 510 246 | 1 270 510 246 |
 | + | Consommation 2018 | 1 323 638 819 |  |  |  |  |  |  | 1 323 638 819 |
 | › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
@@ -1222,21 +1221,18 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 | › 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI 2018 | 453 589 427 |  |  |  |  |  | 453 589 427 | 453 589 427 |
 | + | Consommation 2018 | 416 660 688 |  |  |  |  |  |  | 416 660 688 |
 | › 03.02 – Sécurité routière - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
-| 04 – Police des étrangers et sûreté des transports | Prévision LFI 2018 | 904 572 678 |  |  |  |  |  | 904 572 678 | 904 572 678 |
+| 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2018 | 904 572 678 |  |  |  |  |  | 904 572 678 | 904 572 678 |
 | + | Consommation 2018 | 871 681 649 | 368 |  |  |  |  |  | 871 682 017 |
-| internationaux |  |  |  |  |  |  |  |  |  |
 | › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI 2018 | 904 572 678 |  |  |  |  |  | 904 572 678 | 904 572 678 |
 | + | Consommation 2018 | 871 681 649 | 368 |  |  |  |  |  | 871 682 017 |
 | › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
-| 05 – Missions de police judiciaire et concours à la | Prévision LFI 2018 | 2 782 755 285 |  |  |  |  |  | 2 782 755 285 | 2 782 755 285 |
+| 05 – Missions de police judiciaire et concours à la justice | Prévision LFI 2018 | 2 782 755 285 |  |  |  |  |  | 2 782 755 285 | 2 782 755 285 |
 | + | Consommation 2018 | 2 863 392 330 |  |  |  |  |  |  | 2 863 392 330 |
-| justice |  |  |  |  |  |  |  |  |  |
 | › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI 2018 | 2 782 755 285 |  |  |  |  |  | 2 782 755 285 | 2 782 755 285 |
 | + | Consommation 2018 | 2 863 392 330 |  |  |  |  |  |  | 2 863 392 330 |
 | › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
-| 06 – Commandement, ressources humaines et | Prévision LFI 2018 | 1 036 014 869 | 1 109 535 859 |  | 323 290 860 | 39 574 668 |  | 2 508 416 256 | 2 535 016 256 |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI 2018 | 1 036 014 869 | 1 109 535 859 |  | 323 290 860 | 39 574 668 |  | 2 508 416 256 | 2 535 016 256 |
 | + | Consommation 2018 | 921 700 902 | 1 142 069 490 | -302 | 230 592 463 | 34 450 303 | 899 824 |  | 2 329 712 680 |
-| logistique |  |  |  |  |  |  |  |  |  |
 | › 06.01 – Formation | Prévision LFI 2018 | 1 036 014 869 | 1 109 535 859 |  | 323 290 860 | 39 574 668 |  | 2 508 416 256 | 2 535 016 256 |
 | + | Consommation 2018 | 921 700 902 | 1 142 069 490 | -302 | 230 592 463 | 34 450 303 | 899 824 |  | 2 329 712 680 |
 | › 06.02 – Action sociale |  |  |  |  |  |  |  |  |  |
@@ -1244,7 +1240,7 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 | › 06.04 – Système d'information et de communication : ACROPOL |  |  |  |  |  |  |  |  |  |
 | › 06.05 – Système d'information et de communication : hors ACROPOL |  |  |  |  |  |  |  |  |  |
 | › 06.07 – Soutien (autres dépenses) |  |  |  |  |  |  |  |  |  |
-| 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets |  |  |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 9 369 517 608 | 1 109 535 859 |  | 323 290 860 | 39 574 668 |  | 10 841 918 995 | 10 868 518 995 |
 | Total des AE consommées |  | 9 400 808 077 | 1 142 069 858 | -302 | 230 592 463 | 34 450 303 | 899 824 |  | 10 808 820 223 |
 <!-- /tableau -->

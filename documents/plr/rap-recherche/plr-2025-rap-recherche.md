@@ -16155,24 +16155,23 @@ Selon les données d’avril 2025 issues des plans de moyen terme (PMT) des prin
 | + | -3 776 598 |  | 15 331 116 |  |  | 11 554 518 |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | 1 551 198 |  |  | 1 551 198 |  | 1 551 198 |
 | + | 1 452 762 | 329 277 |  |  |  | 1 782 039 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail | 1 551 198 |  |  | 1 551 198 |  | 1 551 198 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | 1 551 198 |  |  | 1 551 198 |  | 1 551 198 |
 | + | 1 452 762 |  |  |  |  | 1 452 762 |
-| (ANSES) |  |  |  |  |  |  |
-| 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  | 0 |  | 0 |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  | 0 |  | 0 |
 | + |  |  |  |  |  | 0 |
-| 13.04 – Recherche en matière de transport (PREDIT) |  |  |  | 0 |  | 0 |
+| › 13.04 – Recherche en matière de transport (PREDIT) |  |  |  | 0 |  | 0 |
 | + |  |  |  |  |  | 0 |
-| 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  |  | 0 |  | 0 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  |  | 0 |  | 0 |
 | + |  |  |  |  |  | 0 |
-| 13.06 – Urbanisme et territoire (PUCA, MUTS) |  |  |  | 0 |  | 0 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) |  |  |  | 0 |  | 0 |
 | + |  |  |  |  |  | 0 |
-| 13.07 – Changement global (GMES, adaptation au changement climatique) |  |  |  | 0 |  | 0 |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) |  |  |  | 0 |  | 0 |
 | + |  |  |  |  |  | 0 |
-| 13.08 – Risque, santé, environnement |  |  |  | 0 |  | 0 |
+| › 13.08 – Risque, santé, environnement |  |  |  | 0 |  | 0 |
 | + |  | 329 277 |  |  |  | 329 277 |
-| 13.09 – Biodiversité |  |  |  | 0 |  | 0 |
+| › 13.09 – Biodiversité |  |  |  | 0 |  | 0 |
 | + |  |  |  |  |  | 0 |
-| 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  |  |  | 0 |  | 0 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  |  |  | 0 |  | 0 |
 | + |  |  |  |  |  | 0 |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile |  | 59 500 000 | 10 500 000 | 70 000 000 |  | 70 000 000 |
 | + |  | 52 960 807 |  |  |  | 52 960 807 |

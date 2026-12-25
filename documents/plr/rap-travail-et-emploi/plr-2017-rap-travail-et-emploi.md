@@ -3546,13 +3546,12 @@ Cette évolution peut également être liée à la progression de la durée de l
 | --- | --- | --- | --- | --- | --- |
 | 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI 2017 | 8 010 706 | 4 045 569 199 | 4 053 579 905 | 4 053 579 905 |
 | + | Consommation 2017 | 273 270 | 2 421 246 648 | 2 421 519 918 |  |
-| › 01.01 – Développement de l’emploi en |  | 7 920 000 | 3 661 956 180 | 3 669 876 180 | 3 669 876 180 |
-| TPE-PME |  | -215 290 | 2 123 953 147 | 2 123 737 857 |  |
-| 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2017 | 90 706 | 383 613 019 | 383 703 725 | 383 703 725 |
+| › 01.01 – Développement de l’emploi en TPE-PME | Prévision LFI 2017 | 7 920 000 | 3 661 956 180 | 3 669 876 180 | 3 669 876 180 |
+| + | Consommation 2017 | -215 290 | 2 123 953 147 | 2 123 737 857 |  |
+| › 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2017 | 90 706 | 383 613 019 | 383 703 725 | 383 703 725 |
 | + | Consommation 2017 | 488 560 | 297 293 501 | 297 782 061 |  |
-| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des | Prévision LFI 2017 | 12 735 966 | 1 693 588 322 | 1 706 324 288 | 2 056 324 288 |
+| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences | Prévision LFI 2017 | 12 735 966 | 1 693 588 322 | 1 706 324 288 | 2 056 324 288 |
 | + | Consommation 2017 | 7 501 446 | 2 260 034 004 | 2 267 535 450 |  |
-| qualifications et la reconnaissance des compétences |  |  |  |  |  |
 | › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI 2017 |  | 1 920 000 | 1 920 000 | 1 920 000 |
 | + | Consommation 2017 | -2 | 607 837 | 607 835 |  |
 | › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI 2017 | 12 735 966 | 1 691 668 322 | 1 704 404 288 | 2 054 404 288 |
@@ -3582,13 +3581,12 @@ Cette évolution peut également être liée à la progression de la durée de l
 | --- | --- | --- | --- | --- | --- |
 | 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI 2017 | 8 010 706 | 2 324 328 454 | 2 332 339 160 | 2 332 339 160 |
 | + | Consommation 2017 | 3 968 871 | 1 920 045 976 | 1 924 014 847 |  |
-| › 01.01 – Développement de l’emploi en |  | 7 920 000 | 1 970 368 658 | 1 978 288 658 | 1 978 288 658 |
-| TPE-PME |  | 3 455 048 | 1 618 301 161 | 1 621 756 209 |  |
-| 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2017 | 90 706 | 353 959 796 | 354 050 502 | 354 050 502 |
+| › 01.01 – Développement de l’emploi en TPE-PME | Prévision LFI 2017 | 7 920 000 | 1 970 368 658 | 1 978 288 658 | 1 978 288 658 |
+| + | Consommation 2017 | 3 455 048 | 1 618 301 161 | 1 621 756 209 |  |
+| › 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2017 | 90 706 | 353 959 796 | 354 050 502 | 354 050 502 |
 | + | Consommation 2017 | 513 823 | 301 744 815 | 302 258 638 |  |
-| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des | Prévision LFI 2017 | 12 735 966 | 1 831 565 498 | 1 844 301 464 | 2 194 301 464 |
+| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences | Prévision LFI 2017 | 12 735 966 | 1 831 565 498 | 1 844 301 464 | 2 194 301 464 |
 | + | Consommation 2017 | 8 542 266 | 2 406 174 688 | 2 414 716 954 |  |
-| qualifications et la reconnaissance des compétences |  |  |  |  |  |
 | › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI 2017 |  | 1 920 000 | 1 920 000 | 1 920 000 |
 | + | Consommation 2017 | 0 | 788 028 | 788 028 |  |
 | › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI 2017 | 12 735 966 | 1 829 645 498 | 1 842 381 464 | 2 192 381 464 |
@@ -3870,13 +3868,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI |  | 4 053 579 905 | 4 053 579 905 |  | 2 332 339 160 | 2 332 339 160 |
 | + | Consommation |  | 2 421 519 918 | 2 421 519 918 |  | 1 924 014 847 | 1 924 014 847 |
-| › 01.01 – Développement de l’emploi en |  |  | 3 669 876 180 | 3 669 876 180 |  | 1 978 288 658 | 1 978 288 658 |
-| TPE-PME |  |  | 2 123 737 857 | 2 123 737 857 |  | 1 621 756 209 | 1 621 756 209 |
-| 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI |  | 383 703 725 | 383 703 725 |  | 354 050 502 | 354 050 502 |
+| › 01.01 – Développement de l’emploi en TPE-PME | Prévision LFI |  | 3 669 876 180 | 3 669 876 180 |  | 1 978 288 658 | 1 978 288 658 |
+| + | Consommation |  | 2 123 737 857 | 2 123 737 857 |  | 1 621 756 209 | 1 621 756 209 |
+| › 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI |  | 383 703 725 | 383 703 725 |  | 354 050 502 | 354 050 502 |
 | + | Consommation |  | 297 782 061 | 297 782 061 |  | 302 258 638 | 302 258 638 |
-| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des | Prévision LFI |  | 1 706 324 288 | 2 056 324 288 |  | 1 844 301 464 | 2 194 301 464 |
+| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences | Prévision LFI |  | 1 706 324 288 | 2 056 324 288 |  | 1 844 301 464 | 2 194 301 464 |
 | + | Consommation |  | 2 267 535 450 | 2 267 535 450 |  | 2 414 716 954 | 2 414 716 954 |
-| qualifications et la reconnaissance des compétences |  |  |  |  |  |  |  |
 | › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI |  | 1 920 000 | 1 920 000 |  | 1 920 000 | 1 920 000 |
 | + | Consommation |  | 607 835 | 607 835 |  | 788 028 | 788 028 |
 | › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI |  | 1 704 404 288 | 2 054 404 288 |  | 1 842 381 464 | 2 192 381 464 |

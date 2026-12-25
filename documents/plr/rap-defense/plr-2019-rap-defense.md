@@ -14280,14 +14280,14 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2019 une au
 | › 08.43 – Projeter les forces - Autres opérations | Prévision LFI 2019 |  | 27 800 000 |  |  | 27 800 000 | 27 800 000 |
 | + | Consommation 2019 | 25 571 685 | 46 429 115 | 15 000 |  | 72 015 800 |  |
 | › 08.46 – Assurer la mobilité - Rénovation Cougar |  | -13 862 | 589 352 |  |  | 575 490 |  |
-| › 08.47 – Assurer la mobilité - Hélicoptère NH |  |  | 325 000 000 |  |  | 325 000 000 | 325 000 000 |
-| 90 |  | 5 648 302 | 53 509 810 |  |  | 59 158 111 |  |
-| 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2019 | 26 953 216 | 204 244 867 |  |  | 231 198 083 | 231 198 083 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2019 |  | 325 000 000 |  |  | 325 000 000 | 325 000 000 |
+| + | Consommation 2019 | 5 648 302 | 53 509 810 |  |  | 59 158 111 |  |
+| › 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2019 | 26 953 216 | 204 244 867 |  |  | 231 198 083 | 231 198 083 |
 | + | Consommation 2019 | 89 151 429 | 232 157 941 |  |  | 321 309 370 |  |
-| 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) |  | -37 324 | 224 500 |  |  | 187 176 |  |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2019 | 23 320 000 | 1 403 820 000 |  |  | 1 427 140 000 | 1 427 140 000 |
+| › 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) |  | -37 324 | 224 500 |  |  | 187 176 |  |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2019 | 23 320 000 | 1 403 820 000 |  |  | 1 427 140 000 | 1 427 140 000 |
 | + | Consommation 2019 | 26 081 512 | 1 842 318 706 | 7 000 000 |  | 1 875 400 218 |  |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT |  | 9 020 697 | 25 350 902 |  |  | 34 371 599 |  |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT |  | 9 020 697 | 25 350 902 |  |  | 34 371 599 |  |
 | 09 – Engagement et combat | Prévision LFI 2019 | 200 719 516 | 2 645 872 589 | 18 587 563 |  | 2 865 179 668 | 2 865 579 668 |
 | + | Consommation 2019 | 497 267 006 | 2 152 446 971 | 15 733 000 |  | 2 665 446 976 |  |
 | › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) |  | 54 630 309 | -1 567 603 | 83 000 |  | 53 145 705 |  |
@@ -14398,15 +14398,15 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2019 une au
 | + | Consommation 2019 | 54 465 290 | 90 126 928 | 22 000 |  | 144 614 217 |  |
 | › 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI 2019 | 553 366 | 4 980 292 |  |  | 5 533 658 | 5 533 658 |
 | + | Consommation 2019 | 2 023 442 | 3 176 118 |  |  | 5 199 560 |  |
-| › 08.47 – Assurer la mobilité - Hélicoptère NH |  | 85 701 389 | 344 703 236 | 549 909 |  | 430 954 534 | 430 954 534 |
-| 90 |  | 78 882 775 | 296 972 823 | 854 308 |  | 376 709 905 |  |
-| 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2019 | 32 759 293 | 160 101 429 |  |  | 192 860 722 | 192 860 722 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2019 | 85 701 389 | 344 703 236 | 549 909 |  | 430 954 534 | 430 954 534 |
+| + | Consommation 2019 | 78 882 775 | 296 972 823 | 854 308 |  | 376 709 905 |  |
+| › 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2019 | 32 759 293 | 160 101 429 |  |  | 192 860 722 | 192 860 722 |
 | + | Consommation 2019 | 80 979 265 | 78 850 779 |  |  | 159 830 044 |  |
-| 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2019 | 438 935 | 438 936 |  |  | 877 871 | 877 871 |
+| › 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2019 | 438 935 | 438 936 |  |  | 877 871 | 877 871 |
 | + | Consommation 2019 | 1 542 668 | 224 500 |  |  | 1 767 169 |  |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2019 | 25 554 340 | 98 978 646 |  |  | 124 532 986 | 124 532 986 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2019 | 25 554 340 | 98 978 646 |  |  | 124 532 986 | 124 532 986 |
 | + | Consommation 2019 | 101 458 522 | 30 466 323 | 3 757 989 |  | 135 682 834 |  |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI 2019 |  | 362 762 572 |  |  | 362 762 572 | 362 762 572 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI 2019 |  | 362 762 572 |  |  | 362 762 572 | 362 762 572 |
 | + | Consommation 2019 | 30 509 419 | 352 122 107 |  |  | 382 631 526 |  |
 | 09 – Engagement et combat | Prévision LFI 2019 | 581 998 907 | 2 858 377 052 | 15 401 252 |  | 3 455 777 211 | 3 456 177 211 |
 | + | Consommation 2019 | 771 212 280 | 2 935 812 053 | 21 176 122 |  | 3 728 200 455 |  |
@@ -14934,15 +14934,15 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 72 015 800 | 72 015 800 |  | 144 614 217 | 144 614 217 |
 | › 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI |  |  |  |  | 5 533 658 | 5 533 658 |
 | + | Consommation |  | 575 490 | 575 490 |  | 5 199 560 | 5 199 560 |
-| › 08.47 – Assurer la mobilité - Hélicoptère NH |  |  | 325 000 000 | 325 000 000 |  | 430 954 534 | 430 954 534 |
-| 90 |  |  | 59 158 111 | 59 158 111 |  | 376 709 905 | 376 709 905 |
-| 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI |  | 231 198 083 | 231 198 083 |  | 192 860 722 | 192 860 722 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI |  | 325 000 000 | 325 000 000 |  | 430 954 534 | 430 954 534 |
+| + | Consommation |  | 59 158 111 | 59 158 111 |  | 376 709 905 | 376 709 905 |
+| › 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI |  | 231 198 083 | 231 198 083 |  | 192 860 722 | 192 860 722 |
 | + | Consommation |  | 321 309 370 | 321 309 370 |  | 159 830 044 | 159 830 044 |
-| 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI |  |  |  |  | 877 871 | 877 871 |
+| › 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI |  |  |  |  | 877 871 | 877 871 |
 | + | Consommation |  | 187 176 | 187 176 |  | 1 767 169 | 1 767 169 |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI |  | 1 427 140 000 | 1 427 140 000 |  | 124 532 986 | 124 532 986 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI |  | 1 427 140 000 | 1 427 140 000 |  | 124 532 986 | 124 532 986 |
 | + | Consommation |  | 1 875 400 218 | 1 875 400 218 |  | 135 682 834 | 135 682 834 |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI |  |  |  |  | 362 762 572 | 362 762 572 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI |  |  |  |  | 362 762 572 | 362 762 572 |
 | + | Consommation |  | 34 371 599 | 34 371 599 |  | 382 631 526 | 382 631 526 |
 | 09 – Engagement et combat | Prévision LFI |  | 2 865 179 668 | 2 865 579 668 |  | 3 455 777 211 | 3 456 177 211 |
 | + | Consommation |  | 2 665 446 976 | 2 665 446 976 |  | 3 728 200 455 | 3 728 200 455 |

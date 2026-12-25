@@ -913,22 +913,21 @@ L’amélioration de la performance de traitement des demandes d’exportation d
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 03 – Recherche et exploitation du renseignement intéressant la sécurité | Prévision LFI 2022 | 208 834 530 | 200 402 626 | 235 000 |  | 409 472 156 | 409 832 156 |
+| 03 – Recherche et exploitation du renseignement intéressant la sécurité de la France | Prévision LFI 2022 | 208 834 530 | 200 402 626 | 235 000 |  | 409 472 156 | 409 832 156 |
 | + | Consommation 2022 | 253 841 560 | 228 738 790 | 340 800 |  | 482 921 150 |  |
-| de la France |  |  |  |  |  |  |  |
 | › 03.31 – Renseignement extérieur | Prévision LFI 2022 | 196 512 604 | 177 303 273 | 235 000 |  | 374 050 877 | 374 350 877 |
 | + | Consommation 2022 | 236 299 450 | 210 201 403 | 272 400 |  | 446 773 253 |  |
 | › 03.32 – Renseignement de sécurité de défense | Prévision LFI 2022 | 12 321 926 | 23 099 353 |  |  | 35 421 279 | 35 481 279 |
 | + | Consommation 2022 | 17 542 111 | 18 537 387 | 68 400 |  | 36 147 897 |  |
 | 07 – Prospective de défense | Prévision LFI 2022 | 1 309 636 605 |  | 11 603 903 | 6 416 707 | 1 327 657 215 | 1 328 657 215 |
 | + | Consommation 2022 | 1 214 834 356 | 4 356 657 | 94 055 192 | 6 416 707 | 1 319 662 911 |  |
-| › 07.01 – Analyse stratégique |  | 8 293 336 |  | 370 000 |  | 8 663 336 | 8 663 336 |
-| 7 102 587 440 500 |  |  |  |  |  | 7 543 087 |  |
-| 07.02 – Prospective des systèmes de forces | Prévision LFI 2022 | 22 562 620 |  |  |  | 22 562 620 | 22 562 620 |
+| › 07.01 – Analyse stratégique 7 102 587 440 500 | Prévision LFI 2022 | 8 293 336 |  | 370 000 |  | 8 663 336 | 8 663 336 |
+| + | Consommation 2022 |  |  |  |  | 7 543 087 |  |
+| › 07.02 – Prospective des systèmes de forces | Prévision LFI 2022 | 22 562 620 |  |  |  | 22 562 620 | 22 562 620 |
 | + | Consommation 2022 | 16 990 053 |  | 328 000 |  | 17 318 053 |  |
-| 07.03 – Etudes amont | Prévision LFI 2022 | 998 723 371 |  | 3 084 000 |  | 1 001 807 371 | 1 002 807 371 |
+| › 07.03 – Etudes amont | Prévision LFI 2022 | 998 723 371 |  | 3 084 000 |  | 1 001 807 371 | 1 002 807 371 |
 | + | Consommation 2022 | 906 541 912 | 4 356 657 | 84 948 421 |  | 995 846 990 |  |
-| 07.04 – Gestion des moyens et subventions | Prévision LFI 2022 | 280 057 278 |  | 8 149 903 | 6 416 707 | 294 623 888 | 294 623 888 |
+| › 07.04 – Gestion des moyens et subventions | Prévision LFI 2022 | 280 057 278 |  | 8 149 903 | 6 416 707 | 294 623 888 | 294 623 888 |
 | + | Consommation 2022 | 284 199 804 |  | 8 338 271 | 6 416 707 | 298 954 782 |  |
 | 08 – Relations internationales et diplomatie de défense | Prévision LFI 2022 | 4 710 258 |  | 36 596 008 |  | 41 306 266 | 41 306 266 |
 | + | Consommation 2022 | 4 140 013 |  | 33 223 470 |  | 37 363 483 |  |
@@ -14694,10 +14693,10 @@ ACTION 52 – Relations internationales
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 55 – Préparation des forces terrestres | 7 277 199 019 |  | 7 277 199 019 | 7 277 199 019 |  | 7 277 199 019 |
-| - Personnel travaillant pour le programme "Préparation et emploi des forces" | 7 421 998 817 |  | 7 421 998 817 | 7 421 998 817 |  | 7 421 998 817 |
-| 55.01 – Ressources humaines des | 7 277 199 019 |  | 7 277 199 019 | 7 277 199 019 |  | 7 277 199 019 |
-| forces terrestres | 7 421 998 817 |  | 7 421 998 817 | 7 421 998 817 |  | 7 421 998 817 |
+| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 7 277 199 019 |  | 7 277 199 019 | 7 277 199 019 |  | 7 277 199 019 |
+| + | 7 421 998 817 |  | 7 421 998 817 | 7 421 998 817 |  | 7 421 998 817 |
+| › 55.01 – Ressources humaines des forces terrestres | 7 277 199 019 |  | 7 277 199 019 | 7 277 199 019 |  | 7 277 199 019 |
+| + | 7 421 998 817 |  | 7 421 998 817 | 7 421 998 817 |  | 7 421 998 817 |
 <!-- /tableau -->
 
 <!-- p. 337 -->
@@ -14729,11 +14728,11 @@ ACTION 52 – Relations internationales
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 56 – Préparation des forces navales - |  | 2 568 687 795 |  | 2 568 687 795 | 2 568 687 795 |  | 2 568 687 795 |
-| Personnel travaillant pour le programme "Préparation et emploi des forces" |  | 2 615 302 992 |  | 2 615 302 992 | 2 615 302 992 |  | 2 615 302 992 |
-| 56.01 – Ressources humaines des forces navales | Prévision LFI y.c. FdC et AdP | 2 568 687 795 |  | 2 568 687 795 | 2 568 687 795 |  | 2 568 687 795 |
+| 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI y.c. FdC et AdP | 2 568 687 795 |  | 2 568 687 795 | 2 568 687 795 |  | 2 568 687 795 |
+| + | Réalisation | 2 615 302 992 |  | 2 615 302 992 | 2 615 302 992 |  | 2 615 302 992 |
+| › 56.01 – Ressources humaines des forces navales | Prévision LFI y.c. FdC et AdP | 2 568 687 795 |  | 2 568 687 795 | 2 568 687 795 |  | 2 568 687 795 |
 | + | Réalisation | 2 610 274 780 |  | 2 610 274 780 | 2 610 274 780 |  | 2 610 274 780 |
-| 56.02 – Rémunérations des ouvriers de l'Etat de la DCNS | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| › 56.02 – Rémunérations des ouvriers de l'Etat de la DCNS | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
 | + | Réalisation | 5 028 212 |  | 5 028 212 | 5 028 212 |  | 5 028 212 |
 <!-- /tableau -->
 
@@ -14881,11 +14880,11 @@ Les dépenses imputées sur la sous-action « 0212-57-02 » (487 126 €) ag
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 59 – Surcoûts liés aux opérations - |  | 350 000 000 |  | 350 000 000 | 350 000 000 |  | 350 000 000 |
-| Personnel travaillant pour le programme "Préparation et emploi des forces" |  | 323 731 935 |  | 323 731 935 | 323 731 935 |  | 323 731 935 |
-| 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI y.c. FdC et AdP | 250 000 000 |  | 250 000 000 | 250 000 000 |  | 250 000 000 |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI y.c. FdC et AdP | 350 000 000 |  | 350 000 000 | 350 000 000 |  | 350 000 000 |
+| + | Réalisation | 323 731 935 |  | 323 731 935 | 323 731 935 |  | 323 731 935 |
+| › 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI y.c. FdC et AdP | 250 000 000 |  | 250 000 000 | 250 000 000 |  | 250 000 000 |
 | + | Réalisation | 255 880 990 |  | 255 880 990 | 255 880 990 |  | 255 880 990 |
-| 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI y.c. FdC et AdP | 100 000 000 |  | 100 000 000 | 100 000 000 |  | 100 000 000 |
+| › 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI y.c. FdC et AdP | 100 000 000 |  | 100 000 000 | 100 000 000 |  | 100 000 000 |
 | + | Réalisation | 67 850 944 |  | 67 850 944 | 67 850 944 |  | 67 850 944 |
 <!-- /tableau -->
 
@@ -17561,18 +17560,18 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 | + | Consommation 2021 | 9 497 434 | 30 790 298 | 5 000 |  | 40 292 732 |
 | › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI 2021 | 253 154 | 299 778 668 |  | 300 031 822 | 300 031 822 |
 | + | Consommation 2021 | 51 314 736 | 274 151 054 | 1 385 223 |  | 326 851 012 |
-| › 09.74 – Opérer en milieu hostile - SNA Barracuda 8 186 939 710 693 551 |  |  |  |  | 718 880 490 | 718 880 490 |
-| 6 662 962 754 993 398 |  |  |  |  |  | 761 656 360 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et 195 809 817 198 096 860 13 674 014 conduire des opérations spéciales 302 223 665 213 859 041 16 047 000 |  |  |  |  | 407 580 691 | 407 580 691 532 129 706 |
-| 09.77 – Opérer en milieu hostile - SCORPION 59 000 225 777 837 390 70 911 562 679 366 992 |  |  |  |  | 836 837 615 | 836 837 615 750 278 553 |
-| 09.78 – Frapper à distance - Mirage 2000 32 976 980 85 829 277 39 238 843 55 072 998 |  |  |  |  | 118 806 257 | 118 806 257 94 311 840 |
-| 09.79 – Opérer en milieu hostile - Plateformes 57 170 665 132 398 776 33 107 886 143 964 271 |  |  |  |  | 189 569 441 | 189 969 441 177 072 157 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de 7 284 627 29 138 508 combat terrestre principal |  |  |  |  | 36 423 135 | 36 423 135 0 |
-| 09.84 – Opérer en milieu hostile - MAST-F 1 021 871 92 509 31 734 894 1 701 653 |  |  |  |  | 1 021 871 | 1 021 871 33 529 056 |
-| 09.85 – Opérer en milieu hostile - SLAMF 23 067 142 86 465 568 161 195 1 180 950 103 186 999 |  |  |  |  | 109 693 905 | 109 693 905 104 367 949 |
-| 09.86 – Opérer en milieu hostile - ATL2 20 720 923 62 906 414 37 561 134 57 666 810 |  |  |  |  | 83 627 337 | 83 627 337 95 227 944 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée 48 103 933 8 797 098 MMP 40 448 918 19 377 583 |  |  |  |  | 56 901 031 | 56 901 031 59 826 501 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille 152 299 745 intermédiaire 4 556 152 218 588 504 |  |  |  |  | 152 299 745 | 152 299 745 223 144 656 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda 8 186 939 710 693 551 6 662 962 754 993 398 | Prévision LFI 2021 |  |  |  | 718 880 490 | 718 880 490 |
+| + | Consommation 2021 |  |  |  |  | 761 656 360 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et 195 809 817 198 096 860 13 674 014 conduire des opérations spéciales 302 223 665 213 859 041 16 047 000 |  |  |  |  | 407 580 691 | 407 580 691 532 129 706 |
+| › 09.77 – Opérer en milieu hostile - SCORPION 59 000 225 777 837 390 70 911 562 679 366 992 |  |  |  |  | 836 837 615 | 836 837 615 750 278 553 |
+| › 09.78 – Frapper à distance - Mirage 2000 32 976 980 85 829 277 39 238 843 55 072 998 |  |  |  |  | 118 806 257 | 118 806 257 94 311 840 |
+| › 09.79 – Opérer en milieu hostile - Plateformes 57 170 665 132 398 776 33 107 886 143 964 271 |  |  |  |  | 189 569 441 | 189 969 441 177 072 157 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de 7 284 627 29 138 508 combat terrestre principal |  |  |  |  | 36 423 135 | 36 423 135 0 |
+| › 09.84 – Opérer en milieu hostile - MAST-F 1 021 871 92 509 31 734 894 1 701 653 |  |  |  |  | 1 021 871 | 1 021 871 33 529 056 |
+| › 09.85 – Opérer en milieu hostile - SLAMF 23 067 142 86 465 568 161 195 1 180 950 103 186 999 |  |  |  |  | 109 693 905 | 109 693 905 104 367 949 |
+| › 09.86 – Opérer en milieu hostile - ATL2 20 720 923 62 906 414 37 561 134 57 666 810 |  |  |  |  | 83 627 337 | 83 627 337 95 227 944 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée 48 103 933 8 797 098 MMP 40 448 918 19 377 583 |  |  |  |  | 56 901 031 | 56 901 031 59 826 501 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille 152 299 745 intermédiaire 4 556 152 218 588 504 |  |  |  |  | 152 299 745 | 152 299 745 223 144 656 |
 | 10 – Protection et sauvegarde 87 861 195 433 349 176 111 103 681 350 613 949 1 483 223 |  |  |  |  | 521 210 371 | 521 210 371 463 200 853 |
 | › 10.74 – Assurer la sûreté des approches, la sécurité de 11 907 505 16 109 170 l'Etat, de la nation et des citoyens - SECOIA 3 238 818 18 282 902 |  |  |  |  | 28 016 675 | 28 016 675 21 521 720 |
 | › 10.75 – Assurer la sûreté des approches, la sécurité de 39 457 922 l'Etat, de la nation et des citoyens - Patrouilleur futur 1 240 174 50 022 444 |  |  |  |  | 39 457 922 | 39 457 922 51 262 619 |
@@ -19055,52 +19054,52 @@ ACTION 07 – Commandement et maîtrise de l'information
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 07 – Commandement et maîtrise de l'information | Prévision LFI y.c. FdC et AdP |  | 2 965 102 525 | 2 965 102 525 |  | 2 628 743 460 | 2 628 743 460 |
 | + | Réalisation |  | 2 145 561 657 | 2 145 561 657 |  | 2 404 973 421 | 2 404 973 421 |
-| › 07.23 – Commander et conduire - |  |  | 19 000 000 | 19 000 000 |  | 17 690 190 | 17 690 190 |
-| ARTEMIS IA |  |  | 41 259 716 | 41 259 716 |  | 5 392 606 | 5 392 606 |
-| 07.24 – Commander et conduire - |  |  | 924 206 858 | 924 206 858 |  | 236 087 292 | 236 087 292 |
-| Système de commandement et de conduite des opérations aériennes |  |  | 431 058 282 | 431 058 282 |  | 245 828 482 | 245 828 482 |
-| 07.25 – Commander et conduire - (SCCOA) |  |  | 28 423 973 | 28 423 973 |  | 57 864 048 | 57 864 048 |
-| Système d'information TERRE |  |  | 45 327 710 | 45 327 710 |  | 65 423 215 | 65 423 215 |
-| 07.27 – Commander et conduire - |  |  | 5 000 000 | 5 000 000 |  | 85 077 797 | 85 077 797 |
-| Géographie numérique |  |  | 38 022 620 | 38 022 620 |  | 73 894 768 | 73 894 768 |
-| 07.28 – Commander et conduire - Autres opérations | Prévision LFI y.c. FdC et AdP |  | 27 789 683 | 27 789 683 |  | 50 924 212 | 50 924 212 |
+| › 07.23 – Commander et conduire - ARTEMIS IA | Prévision LFI y.c. FdC et AdP |  | 19 000 000 | 19 000 000 |  | 17 690 190 | 17 690 190 |
+| + | Réalisation |  | 41 259 716 | 41 259 716 |  | 5 392 606 | 5 392 606 |
+| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes | Prévision LFI y.c. FdC et AdP |  | 924 206 858 | 924 206 858 |  | 236 087 292 | 236 087 292 |
+| + | Réalisation |  | 431 058 282 | 431 058 282 |  | 245 828 482 | 245 828 482 |
+| › 07.25 – Commander et conduire - (SCCOA) Système d'information TERRE | Prévision LFI y.c. FdC et AdP |  | 28 423 973 | 28 423 973 |  | 57 864 048 | 57 864 048 |
+| + | Réalisation |  | 45 327 710 | 45 327 710 |  | 65 423 215 | 65 423 215 |
+| › 07.27 – Commander et conduire - Géographie numérique | Prévision LFI y.c. FdC et AdP |  | 5 000 000 | 5 000 000 |  | 85 077 797 | 85 077 797 |
+| + | Réalisation |  | 38 022 620 | 38 022 620 |  | 73 894 768 | 73 894 768 |
+| › 07.28 – Commander et conduire - Autres opérations | Prévision LFI y.c. FdC et AdP |  | 27 789 683 | 27 789 683 |  | 50 924 212 | 50 924 212 |
 | + | Réalisation |  | 10 251 783 | 10 251 783 |  | 31 580 140 | 31 580 140 |
-| 07.29 – Commander et conduire - |  |  | 70 640 000 | 70 640 000 |  | 96 143 703 | 96 143 703 |
-| Système d'information des armées (SIA) |  |  | 91 397 060 | 91 397 060 |  | 79 059 958 | 79 059 958 |
-| 07.30 – Communiquer - Cyber | Prévision LFI y.c. FdC et AdP |  | 259 560 502 | 259 560 502 |  | 98 701 310 | 98 701 310 |
+| › 07.29 – Commander et conduire - Système d'information des armées (SIA) | Prévision LFI y.c. FdC et AdP |  | 70 640 000 | 70 640 000 |  | 96 143 703 | 96 143 703 |
+| + | Réalisation |  | 91 397 060 | 91 397 060 |  | 79 059 958 | 79 059 958 |
+| › 07.30 – Communiquer - Cyber | Prévision LFI y.c. FdC et AdP |  | 259 560 502 | 259 560 502 |  | 98 701 310 | 98 701 310 |
 | + | Réalisation |  | 99 173 615 | 99 173 615 |  | 123 870 187 | 123 870 187 |
-| 07.35 – Communiquer - Autres opérations | Prévision LFI y.c. FdC et AdP |  | 117 550 014 | 117 550 014 |  | 184 634 251 | 184 634 251 |
+| › 07.35 – Communiquer - Autres opérations | Prévision LFI y.c. FdC et AdP |  | 117 550 014 | 117 550 014 |  | 184 634 251 | 184 634 251 |
 | + | Réalisation |  | 175 389 654 | 175 389 654 |  | 170 279 483 | 170 279 483 |
-| 07.36 – Communiquer - CONTACT | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 273 076 124 | 273 076 124 |
+| › 07.36 – Communiquer - CONTACT | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 273 076 124 | 273 076 124 |
 | + | Réalisation |  | 101 260 163 | 101 260 163 |  | 120 114 186 | 120 114 186 |
-| 07.37 – Communiquer - DESCARTES | Prévision LFI y.c. FdC et AdP |  | 114 300 000 | 114 300 000 |  | 70 702 772 | 70 702 772 |
+| › 07.37 – Communiquer - DESCARTES | Prévision LFI y.c. FdC et AdP |  | 114 300 000 | 114 300 000 |  | 70 702 772 | 70 702 772 |
 | + | Réalisation |  | 52 012 528 | 52 012 528 |  | 59 501 572 | 59 501 572 |
-| 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 28 369 345 | 28 369 345 |
+| › 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 28 369 345 | 28 369 345 |
 | + | Réalisation |  | 32 413 763 | 32 413 763 |  | 27 035 106 | 27 035 106 |
-| 07.43 – Espace - Communiquer - |  |  | 249 024 582 | 249 024 582 |  | 583 762 318 | 583 762 318 |
-| Moyens de communication satellitaire |  |  | 414 318 376 | 414 318 376 |  | 509 685 131 | 509 685 131 |
-| 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | Prévision LFI y.c. FdC et AdP |  | 211 000 000 | 211 000 000 |  | 89 083 316 | 89 083 316 |
+| › 07.43 – Espace - Communiquer - Moyens de communication satellitaire | Prévision LFI y.c. FdC et AdP |  | 249 024 582 | 249 024 582 |  | 583 762 318 | 583 762 318 |
+| + | Réalisation |  | 414 318 376 | 414 318 376 |  | 509 685 131 | 509 685 131 |
+| › 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | Prévision LFI y.c. FdC et AdP |  | 211 000 000 | 211 000 000 |  | 89 083 316 | 89 083 316 |
 | + | Réalisation |  | 134 194 941 | 134 194 941 |  | 128 429 341 | 128 429 341 |
-| 07.45 – Espace - Maîtrise de l'Espace | Prévision LFI y.c. FdC et AdP |  | 110 000 000 | 110 000 000 |  | 12 248 661 | 12 248 661 |
+| › 07.45 – Espace - Maîtrise de l'Espace | Prévision LFI y.c. FdC et AdP |  | 110 000 000 | 110 000 000 |  | 12 248 661 | 12 248 661 |
 | + | Réalisation |  | 7 813 858 | 7 813 858 |  | 19 075 821 | 19 075 821 |
-| 07.46 – Espace - Commander et conduire - OMEGA | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 44 033 776 | 44 033 776 |
+| › 07.46 – Espace - Commander et conduire - OMEGA | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 44 033 776 | 44 033 776 |
 | + | Réalisation |  | 25 200 214 | 25 200 214 |  | 51 517 998 | 51 517 998 |
-| 07.50 – Communiquer - Transmission | Prévision LFI y.c. FdC et AdP |  | 432 600 000 | 432 600 000 |  | 25 708 535 | 25 708 535 |
+| › 07.50 – Communiquer - Transmission | Prévision LFI y.c. FdC et AdP |  | 432 600 000 | 432 600 000 |  | 25 708 535 | 25 708 535 |
 | + | Réalisation |  | 92 236 448 | 92 236 448 |  | 14 580 434 | 14 580 434 |
-| 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 23 687 308 | 23 687 308 |
+| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 23 687 308 | 23 687 308 |
 | + | Réalisation |  | 14 244 543 | 14 244 543 |  | 17 404 440 | 17 404 440 |
-| 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 129 428 614 | 129 428 614 |
+| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 129 428 614 | 129 428 614 |
 | + | Réalisation |  | 37 397 510 | 37 397 510 |  | 120 847 951 | 120 847 951 |
-| 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | Prévision LFI y.c. FdC et AdP |  | 57 000 000 | 57 000 000 |  | 265 917 398 | 265 917 398 |
+| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | Prévision LFI y.c. FdC et AdP |  | 57 000 000 | 57 000 000 |  | 265 917 398 | 265 917 398 |
 | + | Réalisation |  | 186 523 854 | 186 523 854 |  | 295 944 242 | 295 944 242 |
-| 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | Prévision LFI y.c. FdC et AdP |  | 500 000 | 500 000 |  | 55 927 402 | 55 927 402 |
+| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | Prévision LFI y.c. FdC et AdP |  | 500 000 | 500 000 |  | 55 927 402 | 55 927 402 |
 | + | Réalisation |  | 9 244 073 | 9 244 073 |  | 72 737 447 | 72 737 447 |
-| 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI y.c. FdC et AdP |  | 265 507 420 | 265 507 420 |  | 90 158 014 | 90 158 014 |
+| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI y.c. FdC et AdP |  | 265 507 420 | 265 507 420 |  | 90 158 014 | 90 158 014 |
 | + | Réalisation |  | 7 345 977 | 7 345 977 |  | 80 079 015 | 80 079 015 |
-| 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 51 490 673 | 51 490 673 |
+| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 51 490 673 | 51 490 673 |
 | + | Réalisation |  | 10 256 865 | 10 256 865 |  | 30 885 991 | 30 885 991 |
-| 07.68 – Renseigner, surveiller, acquérir - |  |  | 72 999 493 | 72 999 493 |  | 58 026 401 | 58 026 401 |
-| Autres opérations |  |  | 89 218 106 | 89 218 106 |  | 61 805 910 | 61 805 910 |
+| › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Prévision LFI y.c. FdC et AdP |  | 72 999 493 | 72 999 493 |  | 58 026 401 | 58 026 401 |
+| + | Réalisation |  | 89 218 106 | 89 218 106 |  | 61 805 910 | 61 805 910 |
 <!-- /tableau -->
 
 <!-- p. 430 -->
@@ -24424,22 +24423,22 @@ ACTION 09 – Engagement et combat
 | + | Réalisation |  | 1 477 575 113 | 1 477 575 113 |  | 45 321 743 | 45 321 743 |
 | › 09.63 – Frapper à distance - Porte-avions | Prévision LFI y.c. FdC et AdP |  | 1 023 640 000 | 1 023 640 000 |  | 158 208 684 | 158 208 684 |
 | + | Réalisation |  | 100 070 589 | 100 070 589 |  | 167 233 863 | 167 233 863 |
-| › 09.66 – Opérer en milieu hostile - |  |  |  | 0 |  | 7 977 336 | 7 977 336 |
-| Véhicule blindé de combat d'infanterie (VBCI) |  |  | 756 461 | 756 461 |  | 5 624 232 | 5 624 232 |
-| 09.68 – Opérer en milieu hostile - |  |  |  | 0 |  | 175 043 742 | 175 043 742 |
-| Hélicoptère TIGRE |  |  | 119 396 198 | 119 396 198 |  | 266 414 318 | 266 414 318 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 40 271 509 | 40 271 509 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 7 977 336 | 7 977 336 |
+| + | Réalisation |  | 756 461 | 756 461 |  | 5 624 232 | 5 624 232 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 175 043 742 | 175 043 742 |
+| + | Réalisation |  | 119 396 198 | 119 396 198 |  | 266 414 318 | 266 414 318 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 40 271 509 | 40 271 509 |
 | + | Réalisation |  | 9 571 619 | 9 571 619 |  | 32 726 224 | 32 726 224 |
-| 09.71 – Opérer en milieu hostile - |  |  |  | 0 |  | 62 775 475 | 62 775 475 |
-| Evolution Exocet |  |  | 1 634 182 | 1 634 182 |  | 32 073 191 | 32 073 191 |
-| 09.73 – Opérer en milieu hostile - |  |  | 27 400 000 | 27 400 000 |  | 427 938 204 | 427 938 204 |
-| Frégates multi-missions (FREMM) |  |  | 113 209 497 | 113 209 497 |  | 402 367 961 | 402 367 961 |
-| 09.74 – Opérer en milieu hostile - SNA |  |  | 497 695 627 | 497 695 627 |  | 772 696 446 | 772 696 446 |
-| Barracuda |  |  | 676 055 454 | 676 055 454 |  | 916 283 172 | 916 283 172 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI y.c. FdC et AdP |  | 393 607 220 | 393 607 220 |  | 405 927 686 | 405 927 686 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 62 775 475 | 62 775 475 |
+| + | Réalisation |  | 1 634 182 | 1 634 182 |  | 32 073 191 | 32 073 191 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI y.c. FdC et AdP |  | 27 400 000 | 27 400 000 |  | 427 938 204 | 427 938 204 |
+| + | Réalisation |  | 113 209 497 | 113 209 497 |  | 402 367 961 | 402 367 961 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI y.c. FdC et AdP |  | 497 695 627 | 497 695 627 |  | 772 696 446 | 772 696 446 |
+| + | Réalisation |  | 676 055 454 | 676 055 454 |  | 916 283 172 | 916 283 172 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI y.c. FdC et AdP |  | 393 607 220 | 393 607 220 |  | 405 927 686 | 405 927 686 |
 | + | Réalisation |  | 409 086 182 | 409 086 182 |  | 518 109 384 | 518 109 384 |
-| 09.77 – Opérer en milieu hostile - |  |  | 3 020 500 000 | 3 020 500 000 |  | 1 058 220 630 | 1 058 220 630 |
-| SCORPION |  |  | 1 556 739 179 | 1 556 739 179 |  | 857 560 292 | 857 560 292 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI y.c. FdC et AdP |  | 3 020 500 000 | 3 020 500 000 |  | 1 058 220 630 | 1 058 220 630 |
+| + | Réalisation |  | 1 556 739 179 | 1 556 739 179 |  | 857 560 292 | 857 560 292 |
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation 09.78 – Frapper à distance - Mirage 2000 09.79 – Opérer en milieu hostile - Plateformes 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal 09.84 – Opérer en milieu hostile - MAST-F 09.85 – Opérer en milieu hostile - SLAMF 09.86 – Opérer en milieu hostile - ATL2 09.88 – Opérer en milieu hostile - missile moyenne portée MMP 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire |  | Titre 2 Autres titres 70 132 331 62 196 101 204 300 000 118 100 608 240 000 000 96 148 450 4 200 000 15 103 088 13 000 000 17 224 136 37 006 311 10 383 402 |  | Total 70 132 331 62 196 101 204 300 000 118 100 608 0 0 240 000 000 96 148 450 4 200 000 15 103 088 13 000 000 17 224 136 0 37 006 311 0 10 383 402 | Titre 2 Autres titres 90 023 800 144 984 344 167 449 755 151 699 915 39 123 880 36 430 877 130 774 214 46 332 987 63 366 379 49 867 572 44 142 587 41 486 527 355 977 920 325 917 975 |  | Total 90 023 800 144 984 344 167 449 755 151 699 915 0 0 39 123 880 36 430 877 130 774 214 46 332 987 63 366 379 49 867 572 44 142 587 41 486 527 355 977 920 325 917 975 |
 <!-- /tableau -->
 
