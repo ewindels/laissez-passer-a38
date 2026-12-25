@@ -251,28 +251,28 @@ Tableau n° 1 : La programmation initiale des crédits (CP en M€)
 | T2 hors CAS | 431,52 |  |  | -9,52 |  |  |  | 422,00 |
 | CAS Pensions | 182,94 |  |  | -6,08 |  |  |  | 176,86 |
 | HT2 | 11 836,46 | 70,72 |  | 595,14 |  | -116,66 |  | 12 385,66 |
-| Allocations spécifiques | 2 210,09 | -159,57 |  | 252,41 |  |  |  | 2 302,93 |
-| FIE : contrats aidés/IAE | 1 490,05 |  |  | -235,21 |  | 118,35 |  | 1 373,19 |
-| Insertion par l'activité économique (hors FIE) | 53,39 |  |  | -3,18 |  |  |  | 50,21 |
-| Dispositifs en faveur des TH | 400,04 |  |  |  |  | 7,43 |  | 407,47 |
-| Mesures "jeunes" | 806,21 | -41,63 |  |  |  | 65,84 |  | 830,41 |
-| Opérateurs Etat et SPE | 1 480,19 |  |  | 4,90 |  | -136,79 |  | 1 348,30 |
-| Dispositifs en extinction sous total 102 | 0,18 |  |  | -0,18 |  |  |  | 0,00 |
-| + | 6 440,15 | -201,20 |  | 18,74 |  | 54,83 |  | 6 312,51 |
-| Actions en faveur de la formation | 509,22 | -2,86 |  | -7,11 |  |  |  | 499,25 |
-| Actions en faveur du reclassement des salariés | 139,40 | -49,50 |  | 2,38 |  |  |  | 92,28 |
-| Alternance | 420,16 | 329,50 |  | -79,49 |  |  |  | 670,17 |
-| Baisse du coût du travail | 3 882,86 |  |  | 734,86 |  | -200,00 |  | 4 417,72 |
-| Développement de l'emploi en TPE-PME | 141,28 | -0,33 |  | -79,23 |  | 28,51 |  | 90,23 |
-| Dispositifs spécifiques outre-mer | 6,92 |  |  | 7,46 |  |  |  | 14,38 |
-| Mesures d'âge | 29,43 |  |  | -22,10 |  |  |  | 7,33 |
-| Anticipation des mutations économiques | 50,61 |  |  | 4,80 |  |  |  | 55,41 |
-| CPER | 34,55 |  |  | -0,33 |  |  |  | 34,22 |
-| Promotion de l'activité | 19,70 |  |  | 4,30 |  |  |  | 24,00 |
-| Dispositifs en extinction/décentralisés |  |  |  |  |  |  |  | 0,00 |
-| sous total 103 | 5 234,13 | 276,81 |  | 565,54 |  | -171,49 |  | 5 904,99 |
-| programme 111 | 87,99 |  |  | 11,10 |  |  |  | 99,09 |
-| programme 155 (hors titre 2) | 74,19 | -4,89 |  | -0,24 |  |  |  | 69,06 |
+| › Allocations spécifiques | 2 210,09 | -159,57 |  | 252,41 |  |  |  | 2 302,93 |
+| › FIE : contrats aidés/IAE | 1 490,05 |  |  | -235,21 |  | 118,35 |  | 1 373,19 |
+| › Insertion par l'activité économique (hors FIE) | 53,39 |  |  | -3,18 |  |  |  | 50,21 |
+| › Dispositifs en faveur des TH | 400,04 |  |  |  |  | 7,43 |  | 407,47 |
+| › Mesures "jeunes" | 806,21 | -41,63 |  |  |  | 65,84 |  | 830,41 |
+| › Opérateurs Etat et SPE | 1 480,19 |  |  | 4,90 |  | -136,79 |  | 1 348,30 |
+| › Dispositifs en extinction | 0,18 |  |  | -0,18 |  |  |  | 0,00 |
+| › sous total 102 | 6 440,15 | -201,20 |  | 18,74 |  | 54,83 |  | 6 312,51 |
+| › Actions en faveur de la formation | 509,22 | -2,86 |  | -7,11 |  |  |  | 499,25 |
+| › Actions en faveur du reclassement des salariés | 139,40 | -49,50 |  | 2,38 |  |  |  | 92,28 |
+| › Alternance | 420,16 | 329,50 |  | -79,49 |  |  |  | 670,17 |
+| › Baisse du coût du travail | 3 882,86 |  |  | 734,86 |  | -200,00 |  | 4 417,72 |
+| › Développement de l'emploi en TPE-PME | 141,28 | -0,33 |  | -79,23 |  | 28,51 |  | 90,23 |
+| › Dispositifs spécifiques outre-mer | 6,92 |  |  | 7,46 |  |  |  | 14,38 |
+| › Mesures d'âge | 29,43 |  |  | -22,10 |  |  |  | 7,33 |
+| › Anticipation des mutations économiques | 50,61 |  |  | 4,80 |  |  |  | 55,41 |
+| › CPER | 34,55 |  |  | -0,33 |  |  |  | 34,22 |
+| › Promotion de l'activité | 19,70 |  |  | 4,30 |  |  |  | 24,00 |
+| › Dispositifs en extinction/décentralisés |  |  |  |  |  |  |  | 0,00 |
+| › sous total 103 | 5 234,13 | 276,81 |  | 565,54 |  | -171,49 |  | 5 904,99 |
+| › programme 111 | 87,99 |  |  | 11,10 |  |  |  | 99,09 |
+| › programme 155 (hors titre 2) | 74,19 | -4,89 |  | -0,24 |  |  |  | 69,06 |
 | Total mission | 12 450,92 | 70,72 |  | 579,54 |  | -116,66 |  | 12 984,52 |
 | Total mission hors CAS | 12 267,98 | 70,72 |  | 585,62 |  | -116,66 |  | 12 807,66 |
 <!-- /tableau -->
@@ -387,8 +387,9 @@ Les crédits de paiement finalement exécutés s’établissent à 14 736 M€ e
 <!-- tableau id=p022-t305 pages=22 -->
 Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
 
-| En M€ LFI | Programme AE 6 344,78 | 102 CP 6 312,51 | Programme AE 6 648,45 | 103 CP 5 904,99 | Programme AE 69,45 | 111 CP 99,09 | Programme AE 668,95 | 155 CP 667,91 | Total AE 13 731,63 | Mission CP 12 984,50 |
+| En M€ | Programme 102 › AE | Programme 102 › CP | Programme 103 › AE | Programme 103 › CP | Programme 111 › AE | Programme 111 › CP | Programme 155 › AE | Programme 155 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| LFI | 6 344,78 | 6 312,51 | 6 648,45 | 5 904,99 | 69,45 | 99,09 | 668,95 | 667,91 | 13 731,63 | 12 984,50 |
 | LFR1 |  |  |  |  |  |  |  |  |  |  |
 | LFR2 |  |  |  |  |  |  |  |  |  |  |
 | LFR3 | 744,00 | 160,00 | 1 407,00 | 307,00 |  |  |  |  | 2 151,00 | 467,00 |

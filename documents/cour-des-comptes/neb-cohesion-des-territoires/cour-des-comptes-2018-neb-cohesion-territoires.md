@@ -1469,9 +1469,8 @@ Or, sur la période considérée, le nombre de MSAP labellisées a dépassé l�
 <!-- tableau id=p080-t211 pages=80 -->
 Tableau n° 18 : Répartition des financements des MSAP entre l’État et le fonds inter-opérateur
 
-|  |  |  |  |
+| En M€ | 2016 (136) | 2017 | 2018 |
 | --- | --- | --- | --- |
-| En M€ | 2016136 | 2017 | 2018 |
 | Financement État par le FNADT | 5,56 | 8,1 | 9,4 |
 | Financement FIO | 2 | 8,6 | 7,7 |
 | Total financé par année | 7,6 | 16,7 | 17,1 |

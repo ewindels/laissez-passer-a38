@@ -386,7 +386,7 @@ Source : DGMIC
 <!-- tableau id=p016-t212 pages=16 -->
 Tableau n° 4 : réserve de précaution en crédits de paiement (en euros)
 
-| CP en M€ | LFI 2015 › HT2 | Mise en réserve initiale* › HT2 | État de la réserve avant le décret d'avance fin novembre* › HT2 | Crédits annulés par le décret d'avance de fin novembre › HT2 | % de l'annula tion prise dans la réserve › HT2 |
+| CP en M€ | LFI 2015 › HT2 | Mise en réserve initiale* › HT2 | État de la réserve avant le décret d'avance fin novembre* › HT2 | Crédits annulés par le décret d'avance de fin novembre › HT2 | % de l'annulation prise dans la réserve › HT2 |
 | --- | --- | --- | --- | --- | --- |
 | presse | 256 348 614 | 20 500 649 | 20 500 649 | - | - |
 | livre et industries culturelles | 268 932 027 | 11 439 838 | 1 086 228 | 1 086 228 | 38% |

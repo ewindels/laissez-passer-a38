@@ -1875,7 +1875,7 @@ MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 95
 
 #### Annexe n° 4 : : Les transferts prévisionnels 2021 de la mission Solidarité
 
-<!-- tableau id=p095-t195 pages=95 -->
+<!-- tableau id=p095-t195 pages=95-96 -->
 Annexe n° 4 :  : Les transferts prévisionnels 2021 de la mission Solidarité
 
 | PAP 2021 | Prog Source / cible | Total | HT2 | T2 | ETPT | Intitulé |
@@ -1903,22 +1903,23 @@ Annexe n° 4 :  : Les transferts prévisionnels 2021 de la mission Solidarité
 | SORTANT | ► 214 | - 100 000 | - 100 000 |  |  | OTE J&S MENJ Etudes statistiques |
 | SORTANT | ► 214 | - 173 162 218 |  | - 173 162 218 | - 2 350 | OTE J&S MENJ Transferts des personnels |
 | Total SORTANT ► 214 |  | - 186 163 458 | - 13 001 240 | - 173 162 218 | - 2 350 |  |
+| SORTANT | ► 354 | - 679 110 |  | - 679 110 | - 10 | Transferts des emplois relatifs au suivi de la politique de la ville |
+| SORTANT | ► 354 | - 721 834 |  | - 721 834 | - 13 | Transferts des agents de la DDD des DRDJSCS métropole |
+| SORTANT | ► 354 | - 705 134 |  | - 705 134 | - 9 | OTE Guyane - transferts des agents hors DATE |
+| SORTANT | ► 354 | - 319 949 |  | - 319 949 | - 2 | OTE Guyane - emplois DATE |
+| SORTANT | ► 354 | - 1 419 896 |  | - 1 419 896 | - 21 | Transferts des agents dans le cadre de la création des SGC en Outre-mer (DJSCS) |
+| SORTANT | ► 354 | - 1 333 887 |  | - 1 333 887 | - 23 | SGC métropole - transferts complémentaires |
+| Total SORTANT ► 354 |  | - 5 179 810 | - | - 5 179 810 | - 78 |  |
+| PROGRAMME 157 |  | - 269 702 457 | - 269 702 457 | - |  |  |
+| › MESURE SORTANTE |  | - 269 702 457 | - 269 702 457 | - |  | Extension des crédits de fonctionnement du programme 333 aux territoires ultra-marins |
+| PROGRAMME 304 |  | 51 541 564 | 51 541 564 | - |  |  |
+| › MESURE ENTRANTE |  | 60 407 676 | 60 407 676 |  |  | RSA centralisé |
+| › MESURE SORTANTE |  | - 8 866 112 | - 8 866 112 | - |  | Transfert aux CAF des compétences résiduelles en matière de famille que porte la DGCS sur le P304 |
+| TOTAL DES MESURES |  | - 413 385 566 | - 231 009 179 | - 182 376 387 |  |  |
 <!-- /tableau -->
 
 <!-- p. 96 -->
-
-<!-- tableau id=p096-t171 pages=96 -->
-96 COUR DES COMPTES
-
-| Prog Source / cible SORTANT ► 354 SORTANT ► 354 SORTANT ► 354 SORTANT ► 354 SORTANT ► 354 SORTANT ► 354 Total SORTANT ► 354 | Total - 679 110 - 721 834 - 705 134 - 319 949 - 1 419 896 - 1 333 887 - 5 179 810 | HT2 - | T2 - 679 110 - 721 834 - 705 134 - 319 949 - 1 419 896 - 1 333 887 - 5 179 810 | ETPT - 10 - 13 - 9 - 2 - 21 - 23 - 78 | Intitulé Transferts des emplois relatifs au suivi de la politique de la ville Transferts des agents de la DDD des DRDJSCS métropole OTE Guyane - transferts des agents hors DATE OTE Guyane - emplois DATE Transferts des agents dans le cadre de la création des SGC en Outre-mer (DJSCS) SGC métropole - transferts complémentaires |
-| --- | --- | --- | --- | --- | --- |
-| PROGRAMME 157 | - 269 702 457 | - 269 702 457 | - |  |  |
-| › MESURE SORTANTE | - 269 702 457 | - 269 702 457 | - |  | Extension des crédits de fonctionnement du programme 333 aux territoires ultra-marins |
-| PROGRAMME 304 | 51 541 564 | 51 541 564 | - |  |  |
-| › MESURE ENTRANTE | 60 407 676 | 60 407 676 |  |  | RSA centralisé Transfert aux CAF des compétences résiduelles en matière de famille que porte la DGCS sur le P304 |
-| › MESURE SORTANTE | - 8 866 112 | - 8 866 112 | - |  |  |
-| TOTAL DES MESURES | - 413 385 566 | - 231 009 179 | - 182 376 387 |  |  |
-<!-- /tableau -->
+<!-- entete-page: 96 COUR DES COMPTES -->
 
 Source : Projet annuel de performances 2021
 

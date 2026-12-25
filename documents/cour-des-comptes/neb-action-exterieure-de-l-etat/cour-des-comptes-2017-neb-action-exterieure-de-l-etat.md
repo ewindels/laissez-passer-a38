@@ -1162,15 +1162,17 @@ Recommandation n° 1 (réitérée) : Mettre à profit la création d’un outil 
 | En M€ | En M€ | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 1 899,4 | 1 903,0 | 715,4 | 715,4 | 387,3 | 387,3 | 3 002,1 | 3 005,7 |
-| LFR | Ouverture Annulations | 0,013 | 0,013 |  |  |  |  |  |  |
+| LFR | Ouverture | 0,013 | 0,013 |  |  |  |  |  |  |
+|  | Annulations |  |  |  |  |  |  |  |  |
 | Total des mouvements de crédits dont : |  | -94,7 | -108,4 | -44,4 | -39,4 | -11,6 | -10,5 | -150,7 | -158,3 |
 | Reports (hors fonds de concours et att. de produits) |  | 18,8 | 13,9 | 0,7 | 5,8 | 0,0 | 1,9 | 19,5 | 21,5 |
-|  | Ouverture | 0,5 | 0,5 | 5,5 | 5,5 |  |  | 0,6 | 0,6 |
-| Virements |  |  |  |  |  |  |  |  |  |
-| › | Annulations |  |  |  |  | -5,3 | -5,3 |  |  |
-| › Transferts | Ouverture Annulations | 1,6 | 1,6 | 8,1 | 8,1 | 0,4 | 0,4 | 10,1 | 10,1 |
-| › Décrets d’avances | Ouverture Annulations | -115,5 | -124,4 | -58,7 | -58,7 | -6,7 | -7,4 | -180,9 | -190,5 |
-| › Fonds de concours / att. de produits (incl. reports) |  | 9,6 | 9,8 | 3,4 | 3,4 | 1,9 | 1,9 | 14,9 | 15,2 |
+| Virements | Ouverture | 0,5 | 0,5 | 5,5 | 5,5 |  |  | 0,6 | 0,6 |
+|  | Annulations |  |  |  |  | -5,3 | -5,3 |  |  |
+| Transferts | Ouverture | 1,6 | 1,6 | 8,1 | 8,1 | 0,4 | 0,4 | 10,1 | 10,1 |
+|  | Annulations |  |  |  |  |  |  |  |  |
+| Décrets d’avances | Ouverture |  |  |  |  |  |  |  |  |
+|  | Annulations | -115,5 | -124,4 | -58,7 | -58,7 | -6,7 | -7,4 | -180,9 | -190,5 |
+| Fonds de concours / att. de produits (incl. reports) |  | 9,6 | 9,8 | 3,4 | 3,4 | 1,9 | 1,9 | 14,9 | 15,2 |
 | Total des crédits ouverts |  | 1 814,2 | 1 804,4 | 674,4 | 679,5 | 377,6 | 378,8 | 2 866,3 | 2 862,7 |
 | Mise en réserve |  | 1,1 | 1,1 | 1,1 | 1,1 | 2,1 | 2,1 | 4,3 | 4,3 |
 | Réserve initiale |  | 104,6 | 104,9 | 26,6 | 26,6 | 13,5 | 13,5 | 144,8 | 145,1 |

@@ -1212,16 +1212,16 @@ Source : Dépafi et DGEF, février 2017
 <!-- tableau id=p056-t234 pages=56 -->
 Annexe n° 2 :  Comparaison entre la LFI 2016 et l’annuité 2016 du budget triennal par action
 
-| en M€ › PG | en M€ › Action | en M€ › Action | LPFP 2015-2017 | LPFP 2015-2017 › Annuité 2016 retraitée › AE | LPFP 2015-2017 › Annuité 2016 retraitée | LPFP 2015-2017 › Annuité 2016 retraitée › CP | Exécution 2016 | Exécution 2016 › AE | Exécution 2016 | Exécution 2016 › CP | écart (exécution / LPFP) 2016 | écart (exécution / LPFP) 2016 › AE | écart (exécution / LPFP) 2016 | écart (exécution / LPFP) 2016 › CP | écart (exécution / LPFP) 2016 | écart (exécution / LPFP) 2016 › AE | écart (exécution / LPFP) 2016 | écart (exécution / LPFP) 2016 › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 03 |  | Action 01 Circulation des étrangers et politique des visas | 0,56 |  | 0,56 |  | 0,33 |  | 0,33 |  | -0,23 |  | -0,23 |  | -40,28% |  | -40,28% |  |
-| › |  | Action 02 Garantie de l'exercice du droit d'asile | 517,89 |  | 517,89 |  | 793,86 |  | 793,41 |  | 275,98 |  | 275,52 |  | 53,29% |  | 53,20% |  |
-| › |  | Action 03 Lutte contre l'immigration irrégulière | 63,65 |  | 63,65 |  | 82,43 |  | 79,58 |  | 18,78 |  | 15,93 |  | 29,51% |  | 25,04% |  |
-| › |  | Action 04 Soutien | 22,84 |  | 22,18 |  | 28,87 |  | 26,07 |  | 6,03 |  | 3,89 |  | 26,40% |  | 17,55% |  |
-| › |  | Réserve parlementaire |  |  |  |  | 0,18 |  | 0,18 |  | 0,18 |  | 0,18 |  |  |  |  |  |
-| Total P303 avec FDC |  |  |  |  |  |  | 920,75 |  |  | 912,90 |  |  |  |  |  |  |  |  |
-| TOTAL FONDS DE CONCOURS |  |  |  |  |  |  | 15,08 |  |  | 13,32 |  |  |  |  |  |  |  |  |
-| TOTAL P303 HORS FDC |  |  |  | 604,93 |  | 604,27 |  | 905,67 |  | 899,58 |  | 300,74 |  | 295,31 |  | 49,72% |  | 48,87% |
+| en M€ › PG | en M€ › Action | LPFP 2015-2017 › Annuité 2016 retraitée › AE | LPFP 2015-2017 › Annuité 2016 retraitée › CP | Exécution 2016 › AE | Exécution 2016 › CP | écart (exécution / LPFP) 2016 › AE | écart (exécution / LPFP) 2016 › CP | écart (exécution / LPFP) 2016 › AE | écart (exécution / LPFP) 2016 › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 | Action 01 Circulation des étrangers et politique des visas | 0,56 | 0,56 | 0,33 | 0,33 | -0,23 | -0,23 | -40,28% | -40,28% |
+|  | Action 02 Garantie de l'exercice du droit d'asile | 517,89 | 517,89 | 793,86 | 793,41 | 275,98 | 275,52 | 53,29% | 53,20% |
+|  | Action 03 Lutte contre l'immigration irrégulière | 63,65 | 63,65 | 82,43 | 79,58 | 18,78 | 15,93 | 29,51% | 25,04% |
+|  | Action 04 Soutien | 22,84 | 22,18 | 28,87 | 26,07 | 6,03 | 3,89 | 26,40% | 17,55% |
+|  | Réserve parlementaire |  |  | 0,18 | 0,18 | 0,18 | 0,18 |  |  |
+|  | Total P303 avec FDC |  |  | 920,75 | 912,90 |  |  |  |  |
+|  | TOTAL FONDS DE CONCOURS |  |  | 15,08 | 13,32 |  |  |  |  |
+|  | TOTAL P303 HORS FDC | 604,93 | 604,27 | 905,67 | 899,58 | 300,74 | 295,31 | 49,72% | 48,87% |
 <!-- /tableau -->
 
 Source : Dépafi et DGEF, février 2017

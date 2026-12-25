@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 18
+    tableau: p018-t300
+    cellule: ["Dégels pour besoins de gestion", "T2"]
+    imprime: "3183"
+    correct: "31,83"
+    motif: "coquille : virgule perdue ; le Total des utilisations T2 est 31,83 et le texte dit 70 % des 45,01 M€ mis en réserve"
 ---
 
 <!-- p. 1 -->

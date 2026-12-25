@@ -1168,16 +1168,16 @@ Le fonctionnement de la mission n’appelle pas d’observations en matière de 
 <!-- tableau id=p054-t234 pages=54 -->
 Tableau n°21 :  Objectifs et indicateurs de la mission Economie
 
-|  |  | 2013 | 2013 |  | LFI › 2014 |  | Exé 2014 PLF › 2015 |  | Evolution › 2013-15 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Objectifs | P134 | 6 |  | 6 |  | 4 |  | -33% |  |
-| › | P220 | 5 |  | 5 |  | 4 |  | -20% |  |
-| › | P305 | 5 |  | 5 |  | 4 |  | -20% |  |
-| Total |  |  | 16 |  | 16 |  | 12 |  | -25% |
-| › Indicateurs | P134 | 13 |  | 11 |  | 670 |  | -54% |  |
-| › | P220 | 5 |  | 5 |  | 4 |  | -20% |  |
-| › | P305 | 8 |  | 8 |  | 8 |  | 0% |  |
-| Total |  |  | 26 |  | 24 |  | 18 |  | -31% |
+|  |  | 2013 | LFI 2014 | Exé 2014 PLF 2015 | Evolution 2013-15 |
+| --- | --- | --- | --- | --- | --- |
+| Objectifs | P134 | 6 | 6 | 4 | -33% |
+|  | P220 | 5 | 5 | 4 | -20% |
+|  | P305 | 5 | 5 | 4 | -20% |
+| Total |  | 16 | 16 | 12 | -25% |
+| Indicateurs | P134 | 13 | 11 | 6 (70) | -54% |
+|  | P220 | 5 | 5 | 4 | -20% |
+|  | P305 | 8 | 8 | 8 | 0% |
+| Total |  | 26 | 24 | 18 | -31% |
 <!-- /tableau -->
 
 Source : Cour des comptes
@@ -1421,13 +1421,13 @@ MISSION INTERMINISTERIELLE ECONOMIE 67 ANNEXE 2 : Montants par actions PIA2
 Source : Cour des comptes, y compris rétablissement de crédits PIA1 sur l’action projet structurant des pôles de compétitivité.
 
 <!-- p. 69 -->
+<!-- entete-page: MISSION INTERMINISTERIELLE ECONOMIE 69 -->
 
 <!-- tableau id=p069-t176 pages=69 -->
-MISSION INTERMINISTERIELLE ECONOMIE 69 ANNEXE 3 : Principaux agrégats financiers de la mission (Consommation de CP, M€) après retraitement
+ANNEXE 3 : Principaux agrégats financiers de la mission (Consommation de CP, M€) après retraitement
 
-|  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Exé 2013 | 134 | 220 | 305 | Mission | Exé 2014 | 134 | 220 | 305 | Mission | Variation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | 391,44 | 375,24 | 146,24 | 912,92 | T2 | 397,15 | 374,03 | 146,17 | 917,35 | 0,5% |
 | T3 | 203,32 | 59,1 | 338,28 | 600,7 | T3 | 206,94 | 56,95 | 322,19 | 586,08 | -2,4% |
 | T5 |  | 2,23 | 1,27 | 3,5 | T5 | 0,48 | 4,12 | 0,46 | 5,06 | 44,6% |
@@ -1436,9 +1436,8 @@ MISSION INTERMINISTERIELLE ECONOMIE 69 ANNEXE 3 : Principaux agrégats financier
 <!-- /tableau -->
 
 <!-- tableau id=p069-t252 pages=69 -->
-|  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2014 | 134 | 220 | 305 | Mission | Exé 2014 | 134 | 220 | 305 | Mission | Variation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | 414,15 | 382,6 | 152,3 | 949,05 | T2 | 397,15 | 374,03 | 146,17 | 917,35 | -3,3% |
 | T3 | 223,4 | 48,1 | 336,48 | 607,98 | T3 | 206,94 | 56,95 | 322,19 | 586,08 | -3,6% |
 | T5 | 0 | 1,9 | 1,5 | 3,4 | T5 | 0,48 | 4,12 | 0,46 | 5,06 | 48,8% |
@@ -1447,9 +1446,8 @@ MISSION INTERMINISTERIELLE ECONOMIE 69 ANNEXE 3 : Principaux agrégats financier
 <!-- /tableau -->
 
 <!-- tableau id=p069-t330 pages=69 -->
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | LFI 2013 | 134 | 220 | 305 | Mission |
+| --- | --- | --- | --- | --- |
 | T2 | 407,98 | 384,3 | 151,8 | 944,08 |
 | T3 | 225,68 | 47,9 | 353,7 | 627,28 |
 | T5 |  | 1,6 | 1,7 | 3,3 |
@@ -1458,9 +1456,8 @@ MISSION INTERMINISTERIELLE ECONOMIE 69 ANNEXE 3 : Principaux agrégats financier
 <!-- /tableau -->
 
 <!-- tableau id=p069-t330-x424 pages=69 -->
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
 | LFI 2014 | 134 | 220 | 305 | Mission | Variation |
+| --- | --- | --- | --- | --- | --- |
 | T2 | 414,15 | 382,6 | 152,3 | 949,05 | 0,5% |
 | T3 | 223,4 | 48,1 | 336,48 | 607,98 | -3,1% |
 | T5 | 0 | 1,9 | 1,5 | 3,4 | 3,0% |
@@ -1469,9 +1466,8 @@ MISSION INTERMINISTERIELLE ECONOMIE 69 ANNEXE 3 : Principaux agrégats financier
 <!-- /tableau -->
 
 <!-- tableau id=p069-t409 pages=69 -->
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | HT2 | 134 | 220 | 305 | Mission |
+| --- | --- | --- | --- | --- |
 | Exécution 2013 | 399,42 | 83,58 | 341,14 | 824,1 |
 | LFI 2014 | 409 | 74,4 | 339,28 | 822,7 |
 | Exécution 2014 | 401,82 | 85,26 | 323,85 | 810,9 |

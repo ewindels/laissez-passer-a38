@@ -297,35 +297,35 @@ Tableau n° 1 : La programmation initiale des crédits (CP en M€)
 | T2 hors CAS | 433,83 | 0,97 |  | -3,28 |  |  |  |  |  | 431,52 |
 | CAS Pensions | 188,61 | 0,28 |  | -5,95 |  |  |  |  |  | 182,94 |
 | HT2 | 14 739,10 | -802,79 |  | -2 262,52 |  | 248,16 |  | -85,47 |  | 11 836,48 |
-| dont contrats aidés / PEC (y compris DOM) | 1 454,29 | -124,00 |  | -729,83 |  |  |  |  |  | 600,46 |
-| insertion par l'activité économique | 1 078,95 | -193,00 |  | 57,22 |  |  |  |  |  | 943,17 |
-| dispositifs travailleurs handicapés | 376,89 |  |  | 23,15 |  |  |  |  |  | 400,04 |
-| Mesures jeunes (Garantie-jeune, missions locales, E2C) | 748,40 |  |  | 16,17 |  |  |  |  |  | 764,57 |
-| SCSP Pôle emploi | 1 457,39 |  |  |  |  |  |  | -84,69 |  | 1 372,70 |
-| ASS | 2 449,18 |  |  | -402,91 |  |  |  |  |  | 2 046,27 |
-| autres allocations | 147,42 | 68,84 |  | -10,80 |  |  |  |  |  | 205,46 |
-| autres dispositifs du programme 102 | 120,81 |  |  | -13,32 |  |  |  |  |  | 107,49 |
-| sous total 102 | 7 833,33 | -248,16 |  | -1 060,32 |  | 0,00 |  | -84,69 |  | 6 440,16 |
-| Prime embauche TPE-PME | 1 105,80 |  |  | -1 015,73 |  |  |  |  |  | 90,07 |
-| Contrat de génération | 67,68 |  |  | -40,05 |  |  |  |  |  | 27,63 |
-| Aide TPE jeunes apprentis | 195,06 |  |  | -2,36 |  |  |  |  |  | 192,70 |
-| Emplois francs | 11,72 |  |  |  |  | 39,50 |  |  |  | 51,22 |
-| Exonérations contrats d'apprentissage et de professionnalisation | 1 286,84 | -862,96 |  | 43,86 |  |  |  |  |  | 467,74 |
-| Aide unique aux employeurs d'apprentis | 0,00 | 213,00 |  |  |  | 7,96 |  |  |  | 220,96 |
-| Plan 500 000 formations et sa prolongation en 2017 | 224,75 |  |  | -224,75 |  |  |  |  |  | 0,00 |
-| Plan d'investissement dans les compétences | 428,20 | -11,80 |  | -28,69 |  |  |  |  |  | 387,71 |
-| AFPA | 110,00 |  |  |  |  |  |  |  |  | 110,00 |
-| Autres actions en faveur de la formation | 26,57 |  |  | 1,39 |  |  |  |  |  | 27,96 |
-| Activité partielle | 110,80 |  |  | -22,30 |  |  |  |  |  | 88,50 |
-| Exonération de cotisations sociales aide à domicile | 1 780,48 | 97,00 |  | -8,21 |  |  |  |  |  | 1 869,27 |
-| Exonérations TEPA | 511,53 |  |  | 2,11 |  |  |  |  |  | 513,64 |
-| Déduction forfaitaire pour les particuliers employeurs | 402,56 |  |  | -14,52 |  |  |  |  |  | 388,04 |
-| Contrat de sécurisation professionnelle | 69,29 |  |  | -19,79 |  |  |  |  |  | 49,50 |
-| Exonérations ACCRE | 217,09 |  |  | 110,46 |  | 200,00 |  |  |  | 527,55 |
-| Autres dispositifs du programme 103 | 210,00 |  |  | 11,65 |  |  |  |  |  | 221,65 |
-| sous total 103 | 6 758,37 | -564,76 |  | -1 206,93 |  | 247,46 |  | 0,00 |  | 5 234,14 |
-| programme 111 | 86,52 |  |  | 1,55 |  | 0,70 |  | -0,78 |  | 87,99 |
-| programme 155 (hors T2) | 60,88 | 10,13 |  | 3,18 |  | 0,00 |  | 0,00 |  | 74,19 |
+| › dont contrats aidés / PEC (y compris DOM) | 1 454,29 | -124,00 |  | -729,83 |  |  |  |  |  | 600,46 |
+| › insertion par l'activité économique | 1 078,95 | -193,00 |  | 57,22 |  |  |  |  |  | 943,17 |
+| › dispositifs travailleurs handicapés | 376,89 |  |  | 23,15 |  |  |  |  |  | 400,04 |
+| › Mesures jeunes (Garantie-jeune, missions locales, E2C) | 748,40 |  |  | 16,17 |  |  |  |  |  | 764,57 |
+| › SCSP Pôle emploi | 1 457,39 |  |  |  |  |  |  | -84,69 |  | 1 372,70 |
+| › ASS | 2 449,18 |  |  | -402,91 |  |  |  |  |  | 2 046,27 |
+| › autres allocations | 147,42 | 68,84 |  | -10,80 |  |  |  |  |  | 205,46 |
+| › autres dispositifs du programme 102 | 120,81 |  |  | -13,32 |  |  |  |  |  | 107,49 |
+| › sous total 102 | 7 833,33 | -248,16 |  | -1 060,32 |  | 0,00 |  | -84,69 |  | 6 440,16 |
+| › Prime embauche TPE-PME | 1 105,80 |  |  | -1 015,73 |  |  |  |  |  | 90,07 |
+| › Contrat de génération | 67,68 |  |  | -40,05 |  |  |  |  |  | 27,63 |
+| › Aide TPE jeunes apprentis | 195,06 |  |  | -2,36 |  |  |  |  |  | 192,70 |
+| › Emplois francs | 11,72 |  |  |  |  | 39,50 |  |  |  | 51,22 |
+| › Exonérations contrats d'apprentissage et de professionnalisation | 1 286,84 | -862,96 |  | 43,86 |  |  |  |  |  | 467,74 |
+| › Aide unique aux employeurs d'apprentis | 0,00 | 213,00 |  |  |  | 7,96 |  |  |  | 220,96 |
+| › Plan 500 000 formations et sa prolongation en 2017 | 224,75 |  |  | -224,75 |  |  |  |  |  | 0,00 |
+| › Plan d'investissement dans les compétences | 428,20 | -11,80 |  | -28,69 |  |  |  |  |  | 387,71 |
+| › AFPA | 110,00 |  |  |  |  |  |  |  |  | 110,00 |
+| › Autres actions en faveur de la formation | 26,57 |  |  | 1,39 |  |  |  |  |  | 27,96 |
+| › Activité partielle | 110,80 |  |  | -22,30 |  |  |  |  |  | 88,50 |
+| › Exonération de cotisations sociales aide à domicile | 1 780,48 | 97,00 |  | -8,21 |  |  |  |  |  | 1 869,27 |
+| › Exonérations TEPA | 511,53 |  |  | 2,11 |  |  |  |  |  | 513,64 |
+| › Déduction forfaitaire pour les particuliers employeurs | 402,56 |  |  | -14,52 |  |  |  |  |  | 388,04 |
+| › Contrat de sécurisation professionnelle | 69,29 |  |  | -19,79 |  |  |  |  |  | 49,50 |
+| › Exonérations ACCRE | 217,09 |  |  | 110,46 |  | 200,00 |  |  |  | 527,55 |
+| › Autres dispositifs du programme 103 | 210,00 |  |  | 11,65 |  |  |  |  |  | 221,65 |
+| › sous total 103 | 6 758,37 | -564,76 |  | -1 206,93 |  | 247,46 |  | 0,00 |  | 5 234,14 |
+| › programme 111 | 86,52 |  |  | 1,55 |  | 0,70 |  | -0,78 |  | 87,99 |
+| › programme 155 (hors T2) | 60,88 | 10,13 |  | 3,18 |  | 0,00 |  | 0,00 |  | 74,19 |
 | Total mission | 15 361,54 | -801,54 |  | -2 271,75 |  | 249,41 |  | -85,47 |  | 12 450,94 |
 | Total mission hors CAS | 15 172,93 | -801,82 |  | -2 265,80 |  | 249,13 |  | -85,47 |  | 12 268,00 |
 <!-- /tableau -->

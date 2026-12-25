@@ -223,10 +223,9 @@ Tableau n° 1 : Effort financier de l’État en faveur du secteur de la culture
 | Sous-total des crédits budgétaires (budget général et budgets annexes) |  | 6 798,0 | 55% | 7 701,0 | 58% | 7 320,0 | 56% |
 | Avances à l'audiovisuel public (comptes de concours financiers) |  | 3 290,4 | 27% | 3 447,7 | 26% | 3 551,1 | 27% |
 | Taxes affectées |  | 908,1 | 7% | 862,6 | 6% | 892,0 | 7% |
-|  | Mission "Culture" | 438,5 | 4% | 393,7 | 3% | 400,4 | 3% |
-| Dépenses fiscales à finalité d'ordre | Mission "Médias" | 257,0 | 2% | 176,0 | 1% | 150,0 | 1% |
-| culturel | CST "avances à |  |  |  |  |  |  |
-|  | l'audiovisuel" | 669,0 | 5% | 701,0 | 5% | 713,0 | 5% |
+| Dépenses fiscales à finalité d'ordre culturel | Mission "Culture" | 438,5 | 4% | 393,7 | 3% | 400,4 | 3% |
+|  | Mission "Médias" | 257,0 | 2% | 176,0 | 1% | 150,0 | 1% |
+|  | CST "avances à l'audiovisuel" | 669,0 | 5% | 701,0 | 5% | 713,0 | 5% |
 |  | Sous-total | 1 364,5 | 11% | 1 270,7 | 10% | 1 263,4 | 10% |
 | Sous-total des taxes affectées et dépenses fiscales |  | 2 272,6 | 18% | 2 133,3 | 16% | 2 155,4 | 17% |
 | Effort financier global en faveur de la culture et de la communication |  | 12 360,6 | 100% | 13 282,3 | 100% | 13 026,4 | 100% |
