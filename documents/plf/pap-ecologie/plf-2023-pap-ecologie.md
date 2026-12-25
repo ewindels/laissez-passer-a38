@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 460
+    tableau: p460-t534
+    cellule: ["Total dépenses de fonctionnement", "Autorisations d’engagement"]
+    imprime: "1 374 500"
+    correct: "1 523 500"
+    motif: "total incohérent (149 000 + 1 374 500 = 1 523 500 ; le Total général 9 199 261 le confirme)"
+  - page: 460
+    tableau: p460-t534
+    cellule: ["Total dépenses de fonctionnement", "Crédits de paiement"]
+    imprime: "1 374 500"
+    correct: "1 523 500"
+    motif: "total incohérent (149 000 + 1 374 500 = 1 523 500 ; le Total général 9 199 261 le confirme)"
 ---
 
 <!-- p. 1 -->
@@ -2624,12 +2636,12 @@ Le coût final est celui de l’opération à la mise en service, intégrant une
 |  | RN 124 - Déviation de Gimont | 97,5 | 102 | \+4,62 % |
 |  | A86/A4-Pont de Nogent | 51,7 | 49,9 | -3,48 % |
 |  | Total opérations routières | 198,4 | 203,1 | \+2,31 % |
-| › 2022 (prévisions actualisées) | RN 124 - Déviation de Gimont | 97,5 | 102 | \+4,62 % |
+| 2022 (prévisions actualisées) | RN 124 - Déviation de Gimont | 97,5 | 102 | \+4,62 % |
 |  | RN164-Mise à 2x2 voies de la section de Chateauneuf-du-Faou | 60,8 | 60,1 | -1,15 % |
 |  | RN27-Manéhouville-Dieppe | 73,9 | 111,5 | \+50,88 % |
 |  | RN162-Déviation de Moulay-Mayenne phase 3 | 22 | 18,6 | -15,45 % |
 |  | Total opérations routières | 254,2 | 292,2 | \+14,95 % |
-| › 2023 (prévisions) | RN 122 - Déviation de Sansac de Marmiesse | 49,2 | 63,97 | \+30,02 % |
+| 2023 (prévisions) | RN 122 - Déviation de Sansac de Marmiesse | 49,2 | 63,97 | \+30,02 % |
 |  | RN164-Mise à 2x2 voies de la section de Merdrignac section Est | 30,3 | 33,1 | \+9,24 % |
 |  | A104 - Contournement Est de Roissy | 224 | 231,2 | \+3,21 % |
 |  | Aménagement du système d’échangeurs Pleyel (A86) et Porte de Paris (A1) phase 1 | 107,3 | 107,3 | \+0,00 % |

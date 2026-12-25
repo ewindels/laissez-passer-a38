@@ -6723,32 +6723,43 @@ source consommation chorus
 Le coût moyen en 2012 intégrant l’ensemble des dépenses, s’élevait à 3 089 €/agent se répartissant ainsi 2 751 €/ETPT pour les DDPP, 2 961 €/ETPT pour les DDCSPP, 3 179€/ETPT pour les DDT et 3 039€/ETPT pour les DDCS. En 2013, le calcul des coûts moyens par DDI n’intègre pas les dépenses imputées sur les unités opérationnelles mutualisées (87€/agent) et les dépenses réalisées sur le BOP central pour le compte des DDI (36 €/agent). Le coût moyen des unités opérationnelles mutualisées (87 €/agent) est inclus dans les ratios des BOP dans le tableau ci-dessous. .
 
 <!-- tableau id=p188-t392 pages=188 -->
-| Coût moyen › Régions | par agent et par Nettoyage et gardiennage | région (CP en € / ETPT) › Acquisition de véhicules | région (CP en € / ETPT) › Fonctionnement courant | Total Action 1 | Années | Déclinaison du ratio par agent (CP en € / ETPT) › Nettoyage Gardiennage | Déclinaison du ratio par agent (CP en € / ETPT) › Acquisitions de véhicules | Déclinaison du ratio par agent (CP en € / ETPT) › Fonctionnement courant | Total action 01 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Alsace | 891 | 358 | 2 457 | 3 706 | 2012 | 428 | 357 | 2 304 | 3 089 |
-| Aquitaine | 514 | 481 | 2 344 | 3 339 | 2013 | 456 | 390 | 2 431 | 3 278 |
-| Auvergne | 421 | 648 | 2 441 | 3 510 |  |  |  |  |  |
-| Basse-Normandie | 441 | 518 | 2 257 | 3 216 |  |  |  |  |  |
-| Bourgogne | 326 | 655 | 2 615 | 3 597 |  |  |  |  |  |
-| Bretagne | 379 | 372 | 2 341 | 3 092 |  |  |  |  |  |
-| Centre | 365 | 335 | 2 252 | 2 952 |  |  |  |  |  |
-| Champagne-Ardenne | 398 | 468 | 2 495 | 3 361 |  |  |  |  |  |
-| Corse | 344 | 495 | 2 926 | 3 766 |  |  |  |  |  |
-| Franche-Comté | 439 | 410 | 2 411 | 3 260 |  |  |  |  |  |
-| Haute-Normandie | 429 | 324 | 2 273 | 3 026 |  |  |  |  |  |
-| Ile-de-France | 790 | 181 | 1 792 | 2 763 |  |  |  |  |  |
-| Languedoc-Roussillon | 348 | 396 | 2 551 | 3 296 |  |  |  |  |  |
-| Limousin | 929 | 654 | 2 627 | 4 211 |  |  |  |  |  |
-| Lorraine | 412 | 260 | 2 592 | 3 265 |  |  |  |  |  |
-| Midi-Pyrénées | 407 | 338 | 2 479 | 3 224 |  |  |  |  |  |
-| Nord-Pas-de-Calais | 453 | 327 | 2 172 | 2 952 |  |  |  |  |  |
-| Pays-de-la-Loire | 407 | 460 | 2 472 | 3 339 |  |  |  |  |  |
-| Picardie | 390 | 409 | 2 528 | 3 327 |  |  |  |  |  |
-| Poitou-Charentes | 433 | 383 | 2 382 | 3 197 |  |  |  |  |  |
-| Provence-Alpes-Côte d’Azur | 425 | 307 | 2 590 | 3 322 |  |  |  |  |  |
-| Rhône-Alpes | 378 | 345 | 2 494 | 3 216 |  |  |  |  |  |
-| BOP Central - Dépenses mutualisées | - | - | 36 | 36 |  |  |  |  |  |
-| Total | 456 | 390 | 2 431 | 3 278 |  |  |  |  |  |
+Coût moyen par agent et par région (CP en € / ETPT)
+
+| Régions | Nettoyage et gardiennage | Acquisition de véhicules | Fonctionnement courant | Total Action 1 |
+| --- | --- | --- | --- | --- |
+| Alsace | 891 | 358 | 2 457 | 3 706 |
+| Aquitaine | 514 | 481 | 2 344 | 3 339 |
+| Auvergne | 421 | 648 | 2 441 | 3 510 |
+| Basse-Normandie | 441 | 518 | 2 257 | 3 216 |
+| Bourgogne | 326 | 655 | 2 615 | 3 597 |
+| Bretagne | 379 | 372 | 2 341 | 3 092 |
+| Centre | 365 | 335 | 2 252 | 2 952 |
+| Champagne-Ardenne | 398 | 468 | 2 495 | 3 361 |
+| Corse | 344 | 495 | 2 926 | 3 766 |
+| Franche-Comté | 439 | 410 | 2 411 | 3 260 |
+| Haute-Normandie | 429 | 324 | 2 273 | 3 026 |
+| Ile-de-France | 790 | 181 | 1 792 | 2 763 |
+| Languedoc-Roussillon | 348 | 396 | 2 551 | 3 296 |
+| Limousin | 929 | 654 | 2 627 | 4 211 |
+| Lorraine | 412 | 260 | 2 592 | 3 265 |
+| Midi-Pyrénées | 407 | 338 | 2 479 | 3 224 |
+| Nord-Pas-de-Calais | 453 | 327 | 2 172 | 2 952 |
+| Pays-de-la-Loire | 407 | 460 | 2 472 | 3 339 |
+| Picardie | 390 | 409 | 2 528 | 3 327 |
+| Poitou-Charentes | 433 | 383 | 2 382 | 3 197 |
+| Provence-Alpes-Côte d’Azur | 425 | 307 | 2 590 | 3 322 |
+| Rhône-Alpes | 378 | 345 | 2 494 | 3 216 |
+| BOP Central - Dépenses mutualisées | - | - | 36 | 36 |
+| Total | 456 | 390 | 2 431 | 3 278 |
+<!-- /tableau -->
+
+<!-- tableau id=p188-t393 pages=188 -->
+Déclinaison du ratio par agent (CP en € / ETPT)
+
+| Années | Nettoyage Gardiennage | Acquisitions de véhicules | Fonctionnement courant | Total action 01 |
+| --- | --- | --- | --- | --- |
+| 2012 | 428 | 357 | 2 304 | 3 089 |
+| 2013 | 456 | 390 | 2 431 | 3 278 |
 <!-- /tableau -->
 
 source : consommation chorus

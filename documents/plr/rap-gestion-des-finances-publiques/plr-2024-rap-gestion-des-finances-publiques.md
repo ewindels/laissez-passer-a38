@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 157
+    tableau: p157-t694
+    cellule: ["TOTAL", "Consommation 2024 › AE"]
+    imprime: "10 459 350"
+    correct: "10 577 301"
+    motif: "total incohérent (117 951 + 10 459 350 = 10 577 301, comme le tableau au-dessus et l'écart -3 030 101)"
+  - page: 157
+    tableau: p157-t694
+    cellule: ["TOTAL", "Consommation 2024 › CP"]
+    imprime: "2 484"
+    correct: "3 348"
+    motif: "total incohérent (864 + 2 484 = 3 348, comme le tableau au-dessus et l'écart 5 078 897)"
 ---
 
 <!-- p. 1 -->
@@ -6165,12 +6177,16 @@ Par ailleurs, 2024 a été marquée par la stabilisation de l’activité du Ber
 <!-- tableau id=p157-t624 pages=157 -->
 DATACENTER : 10,58 M€ EN AE ET 0,003 M€ EN CP
 
-| AE CP | AE CP | AE CP | AE CP | AE CP | AE CP | AE CP |
+|  | AE | CP |
+| --- | --- | --- |
+| DÉPENSES DE FONCTIONNEMENT | 117 951 | 864 |
+| DÉPENSES D’INVESTISSEMENT | 10 459 350 | 2 484 |
+| Total | 10 577 301 | 3 348 |
+<!-- /tableau -->
+
+<!-- tableau id=p157-t694 pages=157 -->
+| DATACENTER › Nature des dépenses | Prévision PAP 2024 › AE | Prévision PAP 2024 › CP | Consommation 2024 › AE | Consommation 2024 › CP | Écart › AE | Écart › CP |
 | --- | --- | --- | --- | --- | --- | --- |
-| DÉPENSES DE FONCTIONNEMENT |  | 117 951 | 864 |  |  |  |
-| DÉPENSES D’INVESTISSEMENT |  | 10 459 350 | 2 484 |  |  |  |
-| Total DATACENTER | AE | 10 577 301 CP | 3 348 AE | CP | AE | CP |
-| Nature des dépenses | Prévision PAP 2024 |  | Consommation 2024 |  | Écart |  |
 | Dépenses de fonctionnement | 0 | 0 | 117 951 | 864 | -117 951 | -864 |
 | Dépenses d’investissement | 7 547 200 | 5 082 245 | 10 459 350 | 2 484 | -2 912 150 | 5 079 761 |
 |  |  |  |  |  | 0 | 0 |

@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 80
+    tableau: p080-t555
+    cellule: ["Diffusion, actions territoriales et internationales, recherche", "Totaux"]
+    imprime: "4 580"
+    correct: "22 410"
+    motif: "total incohérent (6 200 + 11 630 + 4 580 = 22 410 ; la colonne Totaux fait alors 125 160)"
+  - page: 80
+    tableau: p080-t555
+    cellule: ["Totaux", "Investissement"]
+    imprime: "34 410"
+    correct: "27 910"
+    motif: "total incohérent (21 180 + 4 580 + 2 150 = 27 910 ; la rangée Totaux fait alors 125 160)"
 ---
 
 <!-- p. 1 -->
@@ -1148,11 +1160,14 @@ Ces crédits sont déconcentrés dans les DRAC et sont destinés en priorité au
 <!-- entete-page: 50 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p050-t179 pages=50 -->
-| Montant de la part Etat › Opérations inférieures à 0,05 M€ | Nombre d’opérationS › 2016 |
+| Montant de la part Etat | Nombre d’opérationS |
 | --- | --- |
+| Opérations inférieures à 0,05 M€ | 2016 |
 | Opérations comprises entre 0,05 et 0,10 M€ | 408 |
 | opérations supérieures à 0,10 M€ | 605 |
-| Total (Opérations vivantes) Source Accord LOLF 2006 | 3029 |
+| Total (Opérations vivantes) | 3029 |
+
+Source Accord LOLF 2006
 <!-- /tableau -->
 
 ### CREDITS MONUMENTS HISTORIQUES « GRANDS PROJETS »
