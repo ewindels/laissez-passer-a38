@@ -4160,32 +4160,31 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p104-t582 pages=104-105 unite="(en milliers d'euros)" -->
+<!-- tableau id=p104-t582 pages=104-105 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contributions L14 entre | 0 | 0 | 0 | 85 923 | 149 828 | 0 | 0 | 85 923 | 149 828 |
-| Saint-Lazare et MSO + | 0 | 0 | 0 | 69 413 | 121 846 | 0 | 0 | 69 413 | 121 846 |
-| Plan de mobilisation + impacts indirects sur les réseaux existants |  |  |  |  |  |  |  |  |  |
-| Dépenses non répartissables | 124 344 | 387 338 | 379 144 | 0 | 0 | 26 110 | 25 484 | 537 792 | 528 972 |
-| + | 123 560 | 325 487 | 326 122 | 0 | 0 | 18 809 | 15 435 | 467 856 | 465 117 |
-| Le Bourget / Le Mesnil- | 0 | 4 576 | 2 444 | 0 | 0 | 795 258 | 294 427 | 799 834 | 296 871 |
-| Amelot (Ligne 17 Nord) | 0 | 8 692 | 2 335 | 0 | 0 | 677 651 | 249 512 | 686 343 | 251 847 |
-| Maîtrise foncière | 0 | 23 825 | 47 254 | 0 | 0 | 186 243 | 171 258 | 210 068 | 218 512 |
-| + | 0 | 67 396 | 59 109 | 0 | 0 | 126 104 | 114 027 | 193 499 | 173 137 |
-| Matériel roulant et véhicule de | 0 | 58 890 | 327 020 | 0 | 0 | 127 066 | 20 495 | 185 956 | 347 515 |
-| + | 0 | 31 260 | 190 134 | 0 | 0 | 101 024 | 5 915 | 132 283 | 196 050 |
-| maintenance industrielle |  |  |  |  |  |  |  |  |  |
-| Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | 0 0 | 71 591 67 078 59 107 43 273 |  | 0 0 0 0 |  | 406 875 1 085 850 283 029 851 722 |  | 478 466 1 152 928 342 136 894 995 |  |
-| Olympiades / Orly (Ligne 14 Sud) | 0 | 249 | 65 207 | 0 | 0 | 30 952 | 215 024 | 31 201 | 280 231 |
-| + | 0 | 1 623 | 54 564 | 0 | 0 | 57 960 | 264 756 | 59 583 | 319 320 |
-| Orly / Versailles (Ligne | 0 | 18 027 | 13 630 | 0 | 0 | 485 463 | 612 936 | 503 490 | 626 566 |
-| 18) | 0 | 18 552 | 11 914 | 0 | 0 | 457 192 | 563 378 | 475 744 | 575 292 |
-| Pont de Sèves / Noisy- | 0 | 140 253 | 120 434 | 0 | 0 | 7 489 097 | 1 636 982 | 7 629 350 | 1 757 416 |
-| Champs (Ligne 15 sud) | 0 | 90 615 | 82 222 | 0 | 0 | 5 199 419 | 1 397 266 | 5 290 034 | 1 479 488 |
-| Total | 124 344 | 704 749 | 1 022 211 | 85 923 | 149 828 | 9 547 064 | 4 062 456 | 10 462 080 | 5 358 839 |
-| + | 123 560 | 602 731 | 769 673 | 69 413 | 121 846 | 6 921 187 | 3 462 013 | 7 716 891 | 4 477 092 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Contributions L14 entre Saint-Lazare et MSO + Plan de mobilisation + impacts indirects sur les réseaux existants | Budget initial | 0 | 0 | 0 | 85 923 | 149 828 | 0 | 0 | 85 923 | 149 828 |
+| + | Compte financier * | 0 | 0 | 0 | 69 413 | 121 846 | 0 | 0 | 69 413 | 121 846 |
+| Dépenses non répartissables | Budget initial | 124 344 | 387 338 | 379 144 | 0 | 0 | 26 110 | 25 484 | 537 792 | 528 972 |
+| + | Compte financier * | 123 560 | 325 487 | 326 122 | 0 | 0 | 18 809 | 15 435 | 467 856 | 465 117 |
+| Le Bourget / Le Mesnil-Amelot (Ligne 17 Nord) | Budget initial | 0 | 4 576 | 2 444 | 0 | 0 | 795 258 | 294 427 | 799 834 | 296 871 |
+| + | Compte financier * | 0 | 8 692 | 2 335 | 0 | 0 | 677 651 | 249 512 | 686 343 | 251 847 |
+| Maîtrise foncière | Budget initial | 0 | 23 825 | 47 254 | 0 | 0 | 186 243 | 171 258 | 210 068 | 218 512 |
+| + | Compte financier * | 0 | 67 396 | 59 109 | 0 | 0 | 126 104 | 114 027 | 193 499 | 173 137 |
+| Matériel roulant et véhicule de maintenance industrielle | Budget initial | 0 | 58 890 | 327 020 | 0 | 0 | 127 066 | 20 495 | 185 956 | 347 515 |
+| + | Compte financier * | 0 | 31 260 | 190 134 | 0 | 0 | 101 024 | 5 915 | 132 283 | 196 050 |
+| Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | Budget initial | 0 | 71 591 | 67 078 | 0 | 0 | 406 875 | 1 085 850 | 478 466 | 1 152 928 |
+| + | Compte financier * | 0 | 59 107 | 43 273 | 0 | 0 | 283 029 | 851 722 | 342 136 | 894 995 |
+| Olympiades / Orly (Ligne 14 Sud) | Budget initial | 0 | 249 | 65 207 | 0 | 0 | 30 952 | 215 024 | 31 201 | 280 231 |
+| + | Compte financier * | 0 | 1 623 | 54 564 | 0 | 0 | 57 960 | 264 756 | 59 583 | 319 320 |
+| Orly / Versailles (Ligne 18) | Budget initial | 0 | 18 027 | 13 630 | 0 | 0 | 485 463 | 612 936 | 503 490 | 626 566 |
+| + | Compte financier * | 0 | 18 552 | 11 914 | 0 | 0 | 457 192 | 563 378 | 475 744 | 575 292 |
+| Pont de Sèves / Noisy-Champs (Ligne 15 sud) | Budget initial | 0 | 140 253 | 120 434 | 0 | 0 | 7 489 097 | 1 636 982 | 7 629 350 | 1 757 416 |
+| + | Compte financier * | 0 | 90 615 | 82 222 | 0 | 0 | 5 199 419 | 1 397 266 | 5 290 034 | 1 479 488 |
+| Total | Budget initial | 124 344 | 704 749 | 1 022 211 | 85 923 | 149 828 | 9 547 064 | 4 062 456 | 10 462 080 | 5 358 839 |
+| + | Compte financier * | 123 560 | 602 731 | 769 673 | 69 413 | 121 846 | 6 921 187 | 3 462 013 | 7 716 891 | 4 477 092 |
 
 * Voté
 <!-- /tableau -->

@@ -9173,24 +9173,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p249-t151 pages=249 unite="(en milliers d'euros)" -->
+<!-- tableau id=p249-t151 pages=249 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1- Formation initiale | 116 | 1 012 | 1 012 | 0 | 0 | 0 | 0 | 1 128 | 1 128 |
-| + | 119 | 886 | 902 | 0 | 0 | 0 | 0 | 1 005 | 1 022 |
-| 2- Formation continue | 206 | 512 | 512 | 0 | 0 | 0 | 0 | 717 | 717 |
-| + | 184 | 361 | 369 | 0 | 0 | 0 | 0 | 544 | 553 |
-| 3- Galatée | 0 | 7 | 7 | 0 | 0 | 0 | 0 | 7 | 7 |
-| + | 0 | 8 | 6 | 0 | 0 | 2 | 2 | 9 | 7 |
-| 4- Fonctions support | 7 | 456 | 467 | 0 | 0 | 437 | 461 | 899 | 935 |
-| + | 6 | 535 | 400 | 0 | 0 | 356 | 308 | 897 | 714 |
-| 5-Production et | 3 | 45 | 39 | 0 | 0 | 0 | 0 | 48 | 42 |
-| Administration de | 2 | 30 | 21 | 0 | 0 | 0 | 0 | 32 | 23 |
-| Ressources FOAD |  |  |  |  |  |  |  |  |  |
-| Total | 331 | 2 031 | 2 037 | 0 | 0 | 437 | 461 | 2 800 | 2 829 |
-| + | 311 | 1 819 | 1 698 | 0 | 0 | 357 | 309 | 2 488 | 2 318 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1- Formation initiale | Budget initial | 116 | 1 012 | 1 012 | 0 | 0 | 0 | 0 | 1 128 | 1 128 |
+| + | Compte financier * | 119 | 886 | 902 | 0 | 0 | 0 | 0 | 1 005 | 1 022 |
+| 2- Formation continue | Budget initial | 206 | 512 | 512 | 0 | 0 | 0 | 0 | 717 | 717 |
+| + | Compte financier * | 184 | 361 | 369 | 0 | 0 | 0 | 0 | 544 | 553 |
+| 3- Galatée | Budget initial | 0 | 7 | 7 | 0 | 0 | 0 | 0 | 7 | 7 |
+| + | Compte financier * | 0 | 8 | 6 | 0 | 0 | 2 | 2 | 9 | 7 |
+| 4- Fonctions support | Budget initial | 7 | 456 | 467 | 0 | 0 | 437 | 461 | 899 | 935 |
+| + | Compte financier * | 6 | 535 | 400 | 0 | 0 | 356 | 308 | 897 | 714 |
+| 5-Production et Administration de Ressources FOAD | Budget initial | 3 | 45 | 39 | 0 | 0 | 0 | 0 | 48 | 42 |
+| + | Compte financier * | 2 | 30 | 21 | 0 | 0 | 0 | 0 | 32 | 23 |
+| Total | Budget initial | 331 | 2 031 | 2 037 | 0 | 0 | 437 | 461 | 2 800 | 2 829 |
+| + | Compte financier * | 311 | 1 819 | 1 698 | 0 | 0 | 357 | 309 | 2 488 | 2 318 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
