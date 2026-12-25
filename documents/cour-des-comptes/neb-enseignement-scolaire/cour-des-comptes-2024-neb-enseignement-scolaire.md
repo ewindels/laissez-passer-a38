@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 37
+    tableau: p037-t105
+    cellule: ["Total MEN", "Entrées"]
+    imprime: "52 825"
+    correct: "54 089"
+    motif: "total incohérent : les programmes font 54 089, et Sorties 53 250 + schéma d'emplois exécuté 839 = 54 089"
 ---
 
 <!-- p. 1 -->

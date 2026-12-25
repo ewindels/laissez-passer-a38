@@ -565,7 +565,7 @@ Tableau n° 6 : exécution des dépenses d’intervention de la mission
 | Accompagnement sanitaire des retenus | 20,1 | 16,5 | 20,1 | 16,7 |
 | Actions d'intégration des étrangers en situation régulière | 74,7 | 50,8 | 39,2 | 48,1 |
 | Foyers de travailleurs migrants | 9,3 | 1 | 1,3 | 1,1 |
-| › Aides et secours aux réfugiés | 9 | 5,2 | 4 | 1,6 |
+| Aides et secours aux réfugiés | 9 | 5,2 | 4 | 1,6 |
 | Crédits intervention OFII (retour et réinstallation) | 10 | 17 | 17 | 16,1 |
 | Total dépenses discrétionnaires | 616 | 674,9 | 519,8 | 566,7 |
 | Cada | 389,6 | 393,2 | 394,2 | 395,5 |

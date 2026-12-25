@@ -514,29 +514,53 @@ crédits disponibles et exécution 2025 (M€)
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 <!-- tableau id=p023-t231 pages=23 -->
-| CP |  |  |  | P180 |  | P334 | Total mission | Total mission | Total mission | Total mission |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Exécution 2024 |  |  |  | 363,78 |  | 347,76 |  |  | 711,54 |  |
-| LFI 2025 |  |  |  | 369,16 |  | 350,84 |  |  | 720 |  |
-| Reports 2024 / 2025 |  |  |  | 0 |  | 0 |  |  |  | 0 |
-| Crédits ouverts / annulés en gestion |  |  |  | -13,20 |  | -7,87 |  |  | -21,07 |  |
-| Total crédits disponibles |  |  |  | 355,96 |  | 342,96 |  |  | 698,92 |  |
-| Exécution 2025 |  |  |  | 350,58 |  | 342,91 |  |  | 693,49 |  |
-| Reliquat 2025 |  |  |  | 5,38 |  | 0,06 |  |  | 5,44 |  |
-| Taux d'exécution crédits disponibles |  |  |  | 98,5 % |  | 100 % |  |  | 99,2 | % |
-| Source : Cour des comptes | d’après les données du ministère de |  |  |  | la culture |  |  |  |  |  |
-| › À l’échelle de la mission, le taux de consommation 2025 |  |  |  |  |  | des crédits atteint |  |  | 99,2 | % |
-| › E et CP, niveau stable par rapport à ceux |  |  |  | des exercices | précédents : 99% en 2024, |  |  |  |  | 98 |
-| 97% en 2022, 95% en 2021, 96% en 2020, 99 % en 2019. |  |  |  |  |  |  |  |  |  |  |
-| - Analyse de l’évolution de |  |  | la dépense et de ses |  |  |  | co | mp | osa | n |
-| Graphique n° 4 : exécution 2019-2025 (M€) |  |  |  |  |  |  |  |  |  |  |
-| 1400 |  |  |  |  |  |  |  |  |  |  |
-| 1200 | 1147,3 |  |  |  |  |  |  |  |  |  |
-| 1000 |  |  |  |  |  |  |  |  |  |  |
-| 800 |  | 764,6 |  |  |  |  |  |  |  |  |
-| 553,5 600 1146,5 400 745,5 576,6 200 0 2019 2020 2021 |  |  |  | 627,5 625,9 2022 | 731,7 707,6 725,6 711,5 2023 2024 |  | 699,7 693,5 2025 |  |  |  |
-|  |  |  |  | CP AE |  |  |  |  |  |  |
+| CP | P180 | P334 | Total mission |
+| --- | --- | --- | --- |
+| Exécution 2024 | 363,78 | 347,76 | 711,54 |
+| LFI 2025 | 369,16 | 350,84 | 720 |
+| Reports 2024 / 2025 | 0 | 0 | 0 |
+| Crédits ouverts / annulés en gestion | -13,20 | -7,87 | -21,07 |
+| Total crédits disponibles | 355,96 | 342,96 | 698,92 |
+| Exécution 2025 | 350,58 | 342,91 | 693,49 |
+| Reliquat 2025 | 5,38 | 0,06 | 5,44 |
+| Taux d'exécution crédits disponibles | 98,5 % | 100 % | 99,2 % |
 <!-- /tableau -->
+
+Source : Cour des comptes d’après les données du ministère de la culture
+
+À l’échelle de la mission, le taux de consommation 2025 des crédits atteint 99,2 % pour les AE et CP, niveau stable par rapport à ceux des exercices précédents : 99% en 2024, 98% en 2023, 97% en 2022, 95% en 2021, 96% en 2020, 99 % en 2019.
+
+### III - Analyse de l’évolution de la dépense et de ses composantes
+
+###### Graphique n° 4 : exécution 2019-2025 (M€)
+
+1400
+
+1200 1147,3
+
+1000
+
+764,6
+
+800
+
+627,5 731,7 707,6 699,7
+
+553,5
+
+600 1146,5
+
+400 745,5 725,6 711,5 693,5
+
+576,6 625,9
+
+200
+
+0
+
+2019 2020 2021 2022 2023 2024 2025
+
+CP AE
 
 Source : Cour des comptes à partir des données du ministère de la culture
 

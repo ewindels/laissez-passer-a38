@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 27
+    tableau: p027-t576
+    cellule: ["Total des crédits ouverts", "Programme 204 › AE"]
+    imprime: "462,4"
+    correct: "1 248,9"
+    motif: "total recopié du tableau du P204 au-dessus : LFI 1 248,9 sans autre mouvement, et crédits disponibles 1 248,9 sans réserve"
+  - page: 27
+    tableau: p027-t576
+    cellule: ["Total des crédits ouverts", "Programme 204 › CP"]
+    imprime: "508,8"
+    correct: "1 248,9"
+    motif: "total recopié du tableau du P204 au-dessus : LFI 1 248,9 sans autre mouvement, et crédits disponibles 1 248,9 sans réserve"
 ---
 
 <!-- p. 1 -->
