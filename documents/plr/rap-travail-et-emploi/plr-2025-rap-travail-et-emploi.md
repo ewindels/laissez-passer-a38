@@ -5328,18 +5328,23 @@ La consommation des crédits s’est élevée à 20 M € en autorisations d’e
 
 #### ACTION 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi
 
-<!-- tableau id=p152-t620 pages=152-153 -->
+<!-- tableau id=p152-t620 pages=152-153 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi
 
-|  | Autorisations d'engagement | Autorisations d'engagement | Autorisations d'engagement | Crédits de paiement | Crédits de paiement | Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- |
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Titre 2 | Autres titres | Total | Titre 2 | Autres titres | Total |
-| › 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi 03.01 – Activité partielle 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements 03.03 – Anticipation des besoins en compétences 03.04 – Evaluation et certification des compétences | 311 324 378 128 551 989 154 900 000 121 925 992 2 300 000 4 625 484 43 124 378 29 567 080 3 000 000 2 590 108 |  | 311 324 378 128 551 989 154 900 000 121 925 992 2 300 000 4 625 484 43 124 378 29 567 080 3 000 000 2 590 108 | 351 805 310 295 277 442 154 900 000 121 925 992 2 300 000 4 865 754 43 085 049 34 561 016 42 398 059 42 782 932 |  | 351 805 310 295 277 442 154 900 000 121 925 992 2 300 000 4 865 754 43 085 049 34 561 016 42 398 059 42 782 932 |
-| › Action / Sous-action | Titre 2 | Autres titres | Total | Titre 2 | Autres titres | Total |
-| Prévision LFI y.c. FdC et AdP |  |  |  |  |  |  |
-| Réalisation |  |  |  |  |  |  |
-| › 03.05 – Formation des salariés |  | 108 000 000 | 108 000 000 |  | 109 122 202 | 109 122 202 |
-| + |  | -30 156 675 | -30 156 675 |  | 91 141 749 | 91 141 749 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI y.c. FdC et AdP |  | 311 324 378 | 311 324 378 |  | 351 805 310 | 351 805 310 |
+| + | Réalisation |  | 128 551 989 | 128 551 989 |  | 295 277 442 | 295 277 442 |
+| › 03.01 – Activité partielle | Prévision LFI y.c. FdC et AdP |  | 154 900 000 | 154 900 000 |  | 154 900 000 | 154 900 000 |
+| + | Réalisation |  | 121 925 992 | 121 925 992 |  | 121 925 992 | 121 925 992 |
+| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | Prévision LFI y.c. FdC et AdP |  | 2 300 000 | 2 300 000 |  | 2 300 000 | 2 300 000 |
+| + | Réalisation |  | 4 625 484 | 4 625 484 |  | 4 865 754 | 4 865 754 |
+| › 03.03 – Anticipation des besoins en compétences | Prévision LFI y.c. FdC et AdP |  | 43 124 378 | 43 124 378 |  | 43 085 049 | 43 085 049 |
+| + | Réalisation |  | 29 567 080 | 29 567 080 |  | 34 561 016 | 34 561 016 |
+| › 03.04 – Evaluation et certification des compétences | Prévision LFI y.c. FdC et AdP |  | 3 000 000 | 3 000 000 |  | 42 398 059 | 42 398 059 |
+| + | Réalisation |  | 2 590 108 | 2 590 108 |  | 42 782 932 | 42 782 932 |
+| › 03.05 – Formation des salariés | Prévision LFI y.c. FdC et AdP |  | 108 000 000 | 108 000 000 |  | 109 122 202 | 109 122 202 |
+| + | Réalisation |  | -30 156 675 | -30 156 675 |  | 91 141 749 | 91 141 749 |
 <!-- /tableau -->
 
 <!-- p. 153 -->
