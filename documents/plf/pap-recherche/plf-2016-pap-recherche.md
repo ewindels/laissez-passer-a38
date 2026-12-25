@@ -3392,28 +3392,24 @@ Au total, les ressources en provenance du programme 150 représentent 70,1 % des
 
 ### DE FILE
 
-<!-- tableau id=p107-t580 pages=107-108 -->
-DE FILE
+<!-- tableau id=p107-t580 pages=107-108 lignes="ETP|ETPT" -->
+EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Universités et assimilés |  | 134 072 134 072 | 19 396 19 396 | 384 384 |  |  |  |  |  |  |  |  |
-| + | 163 |  |  |  | 185 | 143 408 | 19 395 | 490 | 203 | 144 18 6 | 19 931 | 451 |
-| Ecoles et formations d'ingénieurs |  | 6 349 6 349 | 2 440 2 440 | 30 30 |  |  |  |  |  |  |  |  |
-|  | 3 653 |  |  |  | 3 885 | 7 095 | 2 508 | 22 | 2 352 | 8 905 | 2 483 | 36 |
-| Autres opérateurs d'enseignement supérieur et de |  | 9 799 | 2 561 | 8 |  |  |  |  |  |  |  |  |
-| + | 3 204 | 9 799 | 2 561 | 8 | 3 579 | 10 575 | 2 443 | 15 | 3 602 | 10 575 | 2 565 | 8 |
-| recherche |  |  |  |  |  |  |  |  |  |  |  |  |
-| Opérateurs de soutien à l'enseignement supérieur et à la |  | 90 | 298 |  |  |  |  |  |  |  |  |  |
-| + | 624 | 90 | 298 |  | 710 | 81 | 293 |  | 714 | 90 | 298 |  |
-| recherche |  |  |  |  |  |  |  |  |  |  |  |  |
-| EPAURIF - Etablissement public d'aménagement universitaire de |  | 65 |  |  |  |  |  |  |  |  |  |  |
-| + |  | 65 |  |  |  | 69 |  |  |  | 69 |  |  |
-| la région Ile-de-France |  |  |  |  |  |  |  |  |  |  |  |  |
-| Communautés d'universités et d'établissements |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | 0 |  |  |  | 0 |  |  |  | 133 | 8 |  |  |
-| Total ETP |  | 150 375 | 24 695 | 422 |  |  |  |  |  |  |  |  |
-| Total ETPT | 7 644 | 150 375 | 24 695 | 422 | 8 359 | 161 228 | 24 639 | 527 | 7 004 | 163 83 3 | 25 277 | 495 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Universités et assimilés | ETP |  | 134 072 | 19 396 | 384 |  |  |  |  |  |  |  |  |
+| + | ETPT | 163 | 134 072 | 19 396 | 384 | 185 | 143 408 | 19 395 | 490 | 203 | 144 186 | 19 931 | 451 |
+| Ecoles et formations d'ingénieurs | ETP |  | 6 349 | 2 440 | 30 |  |  |  |  |  |  |  |  |
+| + | ETPT | 3 653 | 6 349 | 2 440 | 30 | 3 885 | 7 095 | 2 508 | 22 | 2 352 | 8 905 | 2 483 | 36 |
+| Autres opérateurs d'enseignement supérieur et de recherche | ETP |  | 9 799 | 2 561 | 8 |  |  |  |  |  |  |  |  |
+| + | ETPT | 3 204 | 9 799 | 2 561 | 8 | 3 579 | 10 575 | 2 443 | 15 | 3 602 | 10 575 | 2 565 | 8 |
+| Opérateurs de soutien à l'enseignement supérieur et à la recherche | ETP |  | 90 | 298 |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 624 | 90 | 298 |  | 710 | 81 | 293 |  | 714 | 90 | 298 |  |
+| EPAURIF - Etablissement public d'aménagement universitaire de la région Ile-de-France | ETP |  | 65 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 65 |  |  |  | 69 |  |  |  | 69 |  |  |
+| Communautés d'universités et d'établissements | ETPT | 0 |  |  |  | 0 |  |  |  | 133 | 8 |  |  |
+| Total ETP | ETP |  | 150 375 | 24 695 | 422 |  |  |  |  |  |  |  |  |
+| Total ETPT | ETPT | 7 644 | 150 375 | 24 695 | 422 | 8 359 | 161 228 | 24 639 | 527 | 7 004 | 163 833 | 25 277 | 495 |
 <!-- /tableau -->
 
 <!-- p. 108 -->

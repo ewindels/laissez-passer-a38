@@ -4597,25 +4597,24 @@ Le montant total des crédits versés par la DGESIP aux opérateurs de l'État s
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p129-t198 pages=129 -->
+<!-- tableau id=p129-t198 pages=129 lignes="ETP|ETPT" -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Universités et assimilés |  | 134 072 134 072 | 19 396 19 396 | 384 384 |  |  |  |  |  |  |  |  |
-| + | 163 |  |  |  | 185 | 143 408 | 19 395 | 490 | 181 | 134 288 | 19 944 | 452 |
-| Ecoles et formations d'ingénieurs |  | 6 349 6 349 | 2 440 2 440 | 30 30 |  |  |  |  |  |  |  |  |
-|  | 3 653 |  |  |  | 3 885 | 7 095 | 2 508 | 22 | 2 231 | 7 668 | 2 468 | 44 |
-| Autres opérateurs d'enseignement supérieur et de recherche |  | 9 799 9 799 | 2 561 2 561 | 8 8 |  |  |  |  |  |  |  |  |
-|  | 3 204 |  |  |  | 3 579 | 10 575 | 2 443 | 15 | 3 239 | 9 822 | 2 715 | 27 |
-| Opérateurs de soutien à l'enseignement supérieur et à la recherche |  | 90 90 | 298 298 |  |  |  |  |  |  |  |  |  |
-| + | 624 |  |  |  | 710 | 81 | 293 |  | 621 | 103 | 278 | 2 |
-| EPAURIF - Etablissement public d'aménagement universitaire de la région Ile-de-France |  | 65 65 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 69 |  |  |  | 62 |  |  |
-| Communautés d'universités et d'établissements |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | 0 |  |  |  |  |  |  |  | 31 | 47 | 922 |  |
-| Total ETP Total ETPT |  | 150 375 150 375 | 24 695 24 695 | 422 422 |  |  |  |  |  |  |  |  |
-| + | 7 644 |  |  |  | 8 359 | 161 228 | 24 639 | 527 | 6 303 | 151 990 | 26 327 | 525 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Universités et assimilés | ETP |  | 134 072 | 19 396 | 384 |  |  |  |  |  |  |  |  |
+| + | ETPT | 163 | 134 072 | 19 396 | 384 | 185 | 143 408 | 19 395 | 490 | 181 | 134 288 | 19 944 | 452 |
+| Ecoles et formations d'ingénieurs | ETP |  | 6 349 | 2 440 | 30 |  |  |  |  |  |  |  |  |
+| + | ETPT | 3 653 | 6 349 | 2 440 | 30 | 3 885 | 7 095 | 2 508 | 22 | 2 231 | 7 668 | 2 468 | 44 |
+| Autres opérateurs d'enseignement supérieur et de recherche | ETP |  | 9 799 | 2 561 | 8 |  |  |  |  |  |  |  |  |
+| + | ETPT | 3 204 | 9 799 | 2 561 | 8 | 3 579 | 10 575 | 2 443 | 15 | 3 239 | 9 822 | 2 715 | 27 |
+| Opérateurs de soutien à l'enseignement supérieur et à la recherche | ETP |  | 90 | 298 |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 624 | 90 | 298 |  | 710 | 81 | 293 |  | 621 | 103 | 278 | 2 |
+| EPAURIF - Etablissement public d'aménagement universitaire de la région Ile-de-France | ETP |  | 65 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 65 |  |  |  | 69 |  |  |  | 62 |  |  |
+| Communautés d'universités et d'établissements | ETPT | 0 |  |  |  |  |  |  |  | 31 | 47 | 922 |  |
+| Total ETP | ETP |  | 150 375 | 24 695 | 422 |  |  |  |  |  |  |  |  |
+| Total ETPT | ETPT | 7 644 | 150 375 | 24 695 | 422 | 8 359 | 161 228 | 24 639 | 527 | 6 303 | 151 990 | 26 327 | 525 |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.

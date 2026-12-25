@@ -2447,25 +2447,22 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### DE FILE
 
-<!-- tableau id=p079-t426 pages=79 -->
-DE FILE
+<!-- tableau id=p079-t426 pages=79 lignes="ETP|ETPT" -->
+EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ANFr - Agence nationale des fréquences |  | 303 | 3 |  |  |  |  |  |  |  |  |  |
-| + |  | 300 |  |  |  | 307 |  |  |  | 305 | 2 |  |
-| EPARECA - Etablissement public national pour l'aménagement et |  | 38 | 2 | 2 |  |  |  |  |  |  |  |  |
-| + |  | 38 | 2 | 2 |  | 38 | 4 | 2 |  | 43 | 4 | 2 |
-| la restructuration des espaces commerciaux et artisanaux |  |  |  |  |  |  |  |  |  |  |  |  |
-| FNPCA - Fonds national de promotion du commerce et de |  | 4 |  |  |  |  |  |  |  |  |  |  |
-| + |  | 4 |  |  |  | 4 |  |  |  | 4 |  |  |
-| l'artisanat |  |  |  |  |  |  |  |  |  |  |  |  |
-| INPI - Institut national de la propriété industrielle |  | 736 | 3 | 3 |  |  |  |  |  |  |  |  |
-| + |  | 736 | 3 | 3 |  | 764 |  |  |  | 744 |  |  |
-| Business France |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  | 1 532 |  |  |
-| Total ETP |  | 1 081 | 8 | 5 |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 1 078 | 5 | 5 |  | 1 113 | 4 | 2 |  | 2 628 | 6 | 2 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ANFr - Agence nationale des fréquences | ETP |  | 303 | 3 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 300 |  |  |  | 307 |  |  |  | 305 | 2 |  |
+| EPARECA - Etablissement public national pour l'aménagement et la restructuration des espaces commerciaux et artisanaux | ETP |  | 38 | 2 | 2 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 38 | 2 | 2 |  | 38 | 4 | 2 |  | 43 | 4 | 2 |
+| FNPCA - Fonds national de promotion du commerce et de l'artisanat | ETP |  | 4 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 4 |  |  |  | 4 |  |  |  | 4 |  |  |
+| INPI - Institut national de la propriété industrielle | ETP |  | 736 | 3 | 3 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 736 | 3 | 3 |  | 764 |  |  |  | 744 |  |  |
+| Business France | ETPT |  |  |  |  |  |  |  |  |  | 1 532 |  |  |
+| Total ETP | ETP |  | 1 081 | 8 | 5 |  |  |  |  |  |  |  |  |
+| Total ETPT | ETPT |  | 1 078 | 5 | 5 |  | 1 113 | 4 | 2 |  | 2 628 | 6 | 2 |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014.
