@@ -2473,10 +2473,11 @@ en millions d’euros
 | Contribution des OC au financement forfaitaire des médecins traitants | 300 | 30,2 | 365 | 21,8 | 296 | -18,9 | 296 | -0,1 |
 | Contributions sur avantages de retraite et de préretraite | 329 | -4,2 | 283 | -14,2 | 258 | -8,5 | 240 | -7,1 |
 | Droits de plaidorie | 95 | 9,5 | 108 | 12,9 | 123 | 13,6 | 140 | 14,0 |
-| Redevance au titre de l'utilisation des fréquences (licence UMTS) Contribution exceptionnelle à la prise en charge des dépenses liées à la Covid-19 | 18 -24,6 - 0 - |  | 12 -34,2 971 ++ |  | 11 -4,2 500 -48,5 |  | 11 0,0 - -- |  |
+| Redevance au titre de l'utilisation des fréquences (licence UMTS) | 18 | -24,6 | 12 | -34,2 | 11 | -4,2 | 11 | 0,0 |
+| Contribution exceptionnelle à la prise en charge des dépenses liées à la Covid-19 | - 0 | - | 971 | \++ | 500 | -48,5 | - | -- |
 | Prélèvement social et de solidarité sur le capital | 16 | -- | - 23 | -- | - | \++ | - | - |
-| Taxes sur les produits alimentaires Autres contributions, impôts et taxes | 132 15 | -31,1 -- | 8 - 76 | -- | - | \++ | - | - |
-|  |  |  |  | \++ | 79 | 3,7 | 78 | -0,5 |
+| Taxes sur les produits alimentaires | 132 | -31,1 | - 8 | -- | - | \++ | - | - |
+| Autres contributions, impôts et taxes | 15 | -- | 76 | \++ | 79 | 3,7 | 78 | -0,5 |
 
 Source:DSS/SDEPF/6A
 <!-- /tableau -->

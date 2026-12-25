@@ -375,23 +375,26 @@ En effet, les restes à payer fin 2019, à la fois issus des engagements du 11e 
 - TABLEAU 6 : Autorisations budgétaires annuelles (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- tableau id=p022-t249 pages=22 -->
-| Les 6 agences de l'eau › Dépenses › Personnel (AE=CP) dont charges de pensions civiles (AE=CP) › Fonctionnement | BI 2019 › AE › 124 599 699 3 469 686 › 55 359 280 2 116 625 660 | BI 2019 › CP › 124 599 699 3 469 686 › 55 555 389 2 129 101 601 | BR 2019 › AE › 124 525 014 3 469 686 › 63 359 280 2 099 599 454 | BR 2019 › CP › 124 525 014 3 469 686 › 63 555 389 2 162 454 001 | CF 2019 › AE › 121 104 332 3 610 125 › 43 293 775 1 965 530 693 | CF 2019 › CP › 121 150 775 3 610 125 › 43 363 561 1 932 112 641 |
+| Les 6 agences de l'eau › Dépenses | BI 2019 › AE | BI 2019 › CP | BR 2019 › AE | BR 2019 › CP | CF 2019 › AE | CF 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
-| Intervention |  |  |  |  |  |  |
+| Personnel (AE=CP) | 124 599 699 | 124 599 699 | 124 525 014 | 124 525 014 | 121 104 332 | 121 150 775 |
+| dont charges de pensions civiles (AE=CP) | 3 469 686 | 3 469 686 | 3 469 686 | 3 469 686 | 3 610 125 | 3 610 125 |
+| Fonctionnement | 55 359 280 | 55 555 389 | 63 359 280 | 63 555 389 | 43 293 775 | 43 363 561 |
+| Intervention | 2 116 625 660 | 2 129 101 601 | 2 099 599 454 | 2 162 454 001 | 1 965 530 693 | 1 932 112 641 |
 | Investissement | 20 720 655 | 20 485 863 | 19 990 655 | 22 404 358 | 13 471 852 | 12 997 223 |
 | Total des dépenses AE et CP | 2 317 305 294 | 2 329 742 552 | 2 307 474 403 | 2 372 938 763 | 2 143 400 652 | 2 109 624 200 |
 | SOLDE BUDGETAIRE (excédent) |  |  |  |  | 69 621 918 |  |
 | Recettes |  |  |  |  |  |  |
 | Recettes globalisées | 2 165 967 270 |  | 2 167 967 270 |  | 2 179 246 119 |  |
-| Subventions pour charges de service public | 0 0 2 155 620 356 600 000 |  | 0 0 2 155 620 356 600 000 |  | 0 0 2 165 096 698 253 820 |  |
-| Autres financements de l'Etat |  |  |  |  |  |  |
-| › Fiscalité affectée |  |  |  |  |  |  |
-| Autres financements publics |  |  |  |  |  |  |
+| › Subventions pour charges de service public | 0 |  | 0 |  | 0 |  |
+| › Autres financements de l'Etat | 0 |  | 0 |  | 0 |  |
+| › Fiscalité affectée | 2 155 620 356 |  | 2 155 620 356 |  | 2 165 096 698 |  |
+| › Autres financements publics | 600 000 |  | 600 000 |  | 253 820 |  |
 | › Recettes propres | 9 746 914 |  | 11 746 914 |  | 13 895 601 |  |
-| › Recettes fléchées* | 0 |  | 0 |  | 0 |  |
-| ›› Financements de l'Etat fléchés | 0 0 0 |  | 0 0 0 |  | 0 0 0 |  |
-| Autres financements publics fléchés |  |  |  |  |  |  |
-| › Recettes propres fléchées |  |  |  |  |  |  |
+| Recettes fléchées* | 0 |  | 0 |  | 0 |  |
+| › Financements de l'Etat fléchés | 0 |  | 0 |  | 0 |  |
+| › Autres financements publics fléchés | 0 |  | 0 |  | 0 |  |
+| › Recettes propres fléchées | 0 |  | 0 |  | 0 |  |
 | Total des recettes | 2 165 967 270 |  | 2 167 967 270 |  | 2 179 246 119 |  |
 | SOLDE BUDGETAIRE (déficit) | 163 775 282 |  | 204 971 493 |  |  |  |
 <!-- /tableau -->
@@ -760,9 +763,15 @@ Le prélèvement sur le fonds de roulement, quant à lui, s’établit à 6,3 M�
 | SOLDE BUDGETAIRE (excédent) |  |  |  |  |  |  |
 | Recettes |  |  |  |  |  |  |
 | Recettes globalisées | 287 430 289 |  | 287 430 289 |  | 287 403 731 |  |
-| Subventions pour charges de service public Autres financements de l'Etat Fiscalité affectée Autres financements publics Recettes propres | 287 080 575 349 714 |  | 287 080 575 349 714 |  | 286 802 873 600 858 |  |
+| › Subventions pour charges de service public |  |  |  |  |  |  |
+| › Autres financements de l'Etat |  |  |  |  |  |  |
+| › Fiscalité affectée | 287 080 575 |  | 287 080 575 |  | 286 802 873 |  |
+| › Autres financements publics |  |  |  |  |  |  |
+| › Recettes propres | 349 714 |  | 349 714 |  | 600 858 |  |
 | Recettes fléchées* | 0 |  | 0 |  | 0 |  |
-| › Financements de l'Etat fléchés Autres financements publics fléchés Recettes propres fléchées |  |  |  |  |  |  |
+| › Financements de l'Etat fléchés |  |  |  |  |  |  |
+| › Autres financements publics fléchés |  |  |  |  |  |  |
+| › Recettes propres fléchées |  |  |  |  |  |  |
 | Total des recettes | 287 430 289 |  | 287 430 289 |  | 287 403 731 |  |
 | SOLDE BUDGETAIRE (déficit) | 23 853 244 |  | 43 853 244 |  | 24 472 743 |  |
 <!-- /tableau -->
@@ -1016,9 +1025,15 @@ Au vu des recettes et dépenses budgétaires présentées ci-dessus, l’exercic
 | SOLDE BUDGETAIRE (excédent) | 487 290 |  | 14 869 059 |  |
 | Recettes |  |  |  |  |
 | Recettes globalisées | 151 006 000 |  | 145 134 302 |  |
-| Subventions pour charges de service public Autres financements de l'Etat Fiscalité affectée Autres financements publics Recettes propres | 148 281 500 300 000 2 424 500 |  | 142 947 482 0 2 186 819 |  |
+| › Subventions pour charges de service public |  |  |  |  |
+| › Autres financements de l'Etat |  |  |  |  |
+| › Fiscalité affectée | 148 281 500 |  | 142 947 482 |  |
+| › Autres financements publics | 300 000 |  | 0 |  |
+| › Recettes propres | 2 424 500 |  | 2 186 819 |  |
 | Recettes fléchées* | 0 |  | 0 |  |
-| › Financements de l'Etat fléchés Autres financements publics fléchés Recettes propres fléchées |  |  |  |  |
+| › Financements de l'Etat fléchés |  |  |  |  |
+| › Autres financements publics fléchés |  |  |  |  |
+| › Recettes propres fléchées |  |  |  |  |
 | Total des recettes | 151 006 000 |  | 145 134 302 |  |
 | SOLDE BUDGETAIRE (déficit) |  |  |  |  |
 <!-- /tableau -->
@@ -1320,9 +1335,15 @@ Les 3 tableaux ci-après illustrent les données 2019 relatives aux recettes et 
 | SOLDE BUDGETAIRE (excédent) |  |  |  |  |  |  |
 | Recettes |  |  |  |  |  |  |
 | Recettes globalisées | 359 201 000 |  | 359 201 000 |  | 351 310 871 |  |
-| Subventions pour charges de service public Autres financements de l'Etat Fiscalité affectée Autres financements publics Recettes propres | 358 581 000 620 000 |  | 358 581 000 620 000 |  | 349 996 862 1 314 009 |  |
+| › Subventions pour charges de service public |  |  |  |  |  |  |
+| › Autres financements de l'Etat |  |  |  |  |  |  |
+| › Fiscalité affectée | 358 581 000 |  | 358 581 000 |  | 349 996 862 |  |
+| › Autres financements publics |  |  |  |  |  |  |
+| › Recettes propres | 620 000 |  | 620 000 |  | 1 314 009 |  |
 | Recettes fléchées* | 0 |  | 0 |  | 0 |  |
-| › Financements de l'Etat fléchés Autres financements publics fléchés Recettes propres fléchées |  |  |  |  |  |  |
+| › Financements de l'Etat fléchés |  |  |  |  |  |  |
+| › Autres financements publics fléchés |  |  |  |  |  |  |
+| › Recettes propres fléchées |  |  |  |  |  |  |
 | Total des recettes | 359 201 000 |  | 359 201 000 |  | 351 310 871 |  |
 | SOLDE BUDGETAIRE (déficit) | 23 888 200 |  | 40 968 992 |  | 14 899 606 |  |
 <!-- /tableau -->
@@ -1584,9 +1605,15 @@ La situation patrimoniale, tenant compte des charges (y compris les dotations au
 | SOLDE BUDGETAIRE (excédent) |  |  |  |  | 10 820 332 |  |
 | Recettes |  |  |  |  |  |  |
 | Recettes globalisées | 157 311 400 |  | 157 311 400 |  | 156 556 709 |  |
-| Subventions pour charges de service public Autres financements de l'Etat Fiscalité affectée Autres financements publics Recettes propres | 155 811 400 1 500 000 |  | 155 811 400 1 500 000 |  | 154 122 408 2 434 301 |  |
+| › Subventions pour charges de service public |  |  |  |  |  |  |
+| › Autres financements de l'Etat |  |  |  |  |  |  |
+| › Fiscalité affectée | 155 811 400 |  | 155 811 400 |  | 154 122 408 |  |
+| › Autres financements publics |  |  |  |  |  |  |
+| › Recettes propres | 1 500 000 |  | 1 500 000 |  | 2 434 301 |  |
 | Recettes fléchées* | 0 |  | 0 |  | 0 |  |
-| › Financements de l'Etat fléchés Autres financements publics fléchés Recettes propres fléchées |  |  |  |  |  |  |
+| › Financements de l'Etat fléchés |  |  |  |  |  |  |
+| › Autres financements publics fléchés |  |  |  |  |  |  |
+| › Recettes propres fléchées |  |  |  |  |  |  |
 | Total des recettes | 157 311 400 |  | 157 311 400 |  | 156 556 709 |  |
 | SOLDE BUDGETAIRE (déficit) | 6 069 770 |  | 4 783 869 |  |  |  |
 <!-- /tableau -->
@@ -2098,9 +2125,15 @@ Le résultat comptable est de 64 M€, et l’apport au fonds de roulement s’�
 | SOLDE BUDGETAIRE (excédent) |  |  |  |  | 47 238 169 |  |
 | Recettes |  |  |  |  |  |  |
 | Recettes globalisées | 690 165 281 |  | 692 165 281 |  | 701 764 159 |  |
-| Subventions pour charges de service public Autres financements de l'Etat Fiscalité affectée Autres financements publics Recettes propres | 686 662 281 3 503 000 |  | 686 662 281 5 503 000 |  | 696 547 757 5 216 401 |  |
+| › Subventions pour charges de service public |  |  |  |  |  |  |
+| › Autres financements de l'Etat |  |  |  |  |  |  |
+| › Fiscalité affectée | 686 662 281 |  | 686 662 281 |  | 696 547 757 |  |
+| › Autres financements publics |  |  |  |  |  |  |
+| › Recettes propres | 3 503 000 |  | 5 503 000 |  | 5 216 401 |  |
 | Recettes fléchées* | 0 |  | 0 |  | 0 |  |
-| › Financements de l'Etat fléchés Autres financements publics fléchés Recettes propres fléchées |  |  |  |  |  |  |
+| › Financements de l'Etat fléchés |  |  |  |  |  |  |
+| › Autres financements publics fléchés |  |  |  |  |  |  |
+| › Recettes propres fléchées |  |  |  |  |  |  |
 | Total des recettes | 690 165 281 |  | 692 165 281 |  | 701 764 159 |  |
 | SOLDE BUDGETAIRE (déficit) | 45 169 220 |  | 27 589 362 |  |  |  |
 <!-- /tableau -->
