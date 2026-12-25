@@ -2527,9 +2527,9 @@ Transferts financiers de l'Etat aux collectivités territoriales en loi de finan
 | Dotation globale de décentralisation (DGD) Formation Professionnelle (1) | 1 703 | 1 703 | 1 703 |
 | Enveloppe des concours de l'Etat stabilisée | 50 528 | 50 615 | 50 504 |
 | PSR hors enveloppe issus de la réforme de la fiscalité directe locale | 3 862 | 3 735 | 3 735 |
-| Dotation de compensation de la réforme de la Taxe professionnelle (DCRTP) | 3 429 | 3 324 | 3 325 |
-| Dotation de garantie des reversements des FDPTP | 430 | 408 | 408 |
-| Dotation de compensation des produits syndicaux fiscalisés | 3 | 2 | 2 |
+| › Dotation de compensation de la réforme de la Taxe professionnelle (DCRTP) | 3 429 | 3 324 | 3 325 |
+| › Dotation de garantie des reversements des FDPTP | 430 | 408 | 408 |
+| › Dotation de compensation des produits syndicaux fiscalisés | 3 | 2 | 2 |
 | Compensation relais de la réforme de la taxe professionnelle | 0 | 0 | 69 |
 | Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) | 5 627 | 5 627 | 5 575 |
 | Total PSR hors enveloppe | 9 489 | 9 362 | 9 379 |
