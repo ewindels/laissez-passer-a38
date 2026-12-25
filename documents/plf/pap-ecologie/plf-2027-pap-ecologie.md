@@ -582,54 +582,54 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2027 | 10 749 607 515 | \+6,54 % |  | 9 491 607 515 | -0,96 % |  |
 | 09 – Soutien aux énergies renouvelables électriques en métropole continentale | LFI 2026 | 7 302 830 175 |  |  | 7 286 110 696 |  |  |
 | + | PLF 2027 | 7 380 796 653 | \+1,07 % |  | 7 320 796 653 | \+0,48 % |  |
-| 09-01 – Éolien terrestre | LFI 2026 | 1 132 182 860 |  |  | 1 132 182 860 |  |  |
+| › 09-01 – Éolien terrestre | LFI 2026 | 1 132 182 860 |  |  | 1 132 182 860 |  |  |
 | + | PLF 2027 | 1 401 379 306 | \+23,78 % |  | 1 341 379 306 | \+18,48 % |  |
-| 09-02 – Éolien en mer | LFI 2026 | 892 570 680 |  |  | 892 570 680 |  |  |
+| › 09-02 – Éolien en mer | LFI 2026 | 892 570 680 |  |  | 892 570 680 |  |  |
 | + | PLF 2027 | 1 293 523 865 | \+44,92 % |  | 1 293 523 865 | \+44,92 % |  |
-| 09-03 – Solaire photovoltaïque | LFI 2026 | 4 302 351 539 |  |  | 4 285 632 060 |  |  |
+| › 09-03 – Solaire photovoltaïque | LFI 2026 | 4 302 351 539 |  |  | 4 285 632 060 |  |  |
 | + | PLF 2027 | 3 593 825 926 | -16,47 % |  | 3 593 825 926 | -16,14 % |  |
-| 09-04 – Bio-énergies | LFI 2026 | 844 436 582 |  |  | 844 436 582 |  |  |
+| › 09-04 – Bio-énergies | LFI 2026 | 844 436 582 |  |  | 844 436 582 |  |  |
 | + | PLF 2027 | 869 137 060 | \+2,93 % |  | 869 137 060 | \+2,93 % |  |
-| 09-05 – Autres énergies | LFI 2026 | 131 288 514 |  |  | 131 288 514 |  |  |
+| › 09-05 – Autres énergies | LFI 2026 | 131 288 514 |  |  | 131 288 514 |  |  |
 | + | PLF 2027 | 222 930 496 | \+69,80 % |  | 222 930 496 | \+69,80 % |  |
 | 10 – Soutien à l'injection de biométhane | LFI 2026 | 1 307 213 948 |  |  | 1 305 983 888 |  |  |
 | + | PLF 2027 | 1 294 890 941 | -0,94 % |  | 1 294 890 941 | -0,85 % |  |
-| 10-01 – Soutien à l'injection de biométhane | LFI 2026 | 1 307 213 948 |  |  | 1 305 983 888 |  |  |
+| › 10-01 – Soutien à l'injection de biométhane | LFI 2026 | 1 307 213 948 |  |  | 1 305 983 888 |  |  |
 | + | PLF 2027 | 1 294 890 941 | -0,94 % |  | 1 294 890 941 | -0,85 % |  |
 | 11 – Soutien dans les zones non interconnectées au réseau métropolitain | LFI 2026 | 113 960 910 |  |  | 113 698 131 |  |  |
 | + | PLF 2027 | 123 251 276 | \+8,15 % |  | 123 251 276 | \+8,40 % |  |
-| 11-01 – Soutien à la transition énergétique dans les ZNI | LFI 2026 | 13 381 917 |  |  | 13 351 060 |  |  |
+| › 11-01 – Soutien à la transition énergétique dans les ZNI | LFI 2026 | 13 381 917 |  |  | 13 351 060 |  |  |
 | + | PLF 2027 | 12 997 544 | -2,87 % |  | 12 997 544 | -2,65 % |  |
-| 11-02 – Mécanismes de solidarité avec les ZNI | LFI 2026 | 100 578 993 |  |  | 100 347 071 |  |  |
+| › 11-02 – Mécanismes de solidarité avec les ZNI | LFI 2026 | 100 578 993 |  |  | 100 347 071 |  |  |
 | + | PLF 2027 | 110 253 732 | \+9,62 % |  | 110 253 732 | \+9,87 % |  |
 | 12 – Soutien à la cogénération au gaz naturel et autres moyens thermiques | LFI 2026 | 659 391 098 |  |  | 658 664 103 |  |  |
 | + | PLF 2027 | 600 022 015 | -9,00 % |  | 600 022 015 | -8,90 % |  |
-| 12-01 – Soutien à la cogénération au gaz naturel et autres moyens thermiques | LFI 2026 | 659 391 098 |  |  | 658 664 103 |  |  |
+| › 12-01 – Soutien à la cogénération au gaz naturel et autres moyens thermiques | LFI 2026 | 659 391 098 |  |  | 658 664 103 |  |  |
 | + | PLF 2027 | 600 022 015 | -9,00 % |  | 600 022 015 | -8,90 % |  |
 | 13 – Soutien aux effacements de consommation | LFI 2026 | 146 632 978 |  |  | 146 294 861 |  |  |
 | + | PLF 2027 | 95 550 110 | -34,84 % |  | 95 550 110 | -34,69 % |  |
-| 13-01 – Soutien aux effacements | LFI 2026 | 146 632 978 |  |  | 146 294 861 |  |  |
+| › 13-01 – Soutien aux effacements | LFI 2026 | 146 632 978 |  |  | 146 294 861 |  |  |
 | + | PLF 2027 | 95 550 110 | -34,84 % |  | 95 550 110 | -34,69 % |  |
 | 14 – Dispositions sociales pour les consommateurs en situation de précarité énergétique | LFI 2026 | 36 318 282 |  |  | 36 234 537 |  |  |
 | + | PLF 2027 | 38 288 412 | \+5,42 % |  | 38 288 412 | \+5,67 % |  |
-| 14-01 – Compensation des versements au fond de solidarité logement | LFI 2026 | 30 817 400 |  |  | 30 733 655 |  |  |
+| › 14-01 – Compensation des versements au fond de solidarité logement | LFI 2026 | 30 817 400 |  |  | 30 733 655 |  |  |
 | + | PLF 2027 | 31 265 291 | \+1,45 % |  | 31 265 291 | \+1,73 % |  |
-| 14-02 – Dispositif d'affichage déporté de la consommation d'énergie | LFI 2026 | 2 167 994 |  |  | 2 167 994 |  |  |
+| › 14-02 – Dispositif d'affichage déporté de la consommation d'énergie | LFI 2026 | 2 167 994 |  |  | 2 167 994 |  |  |
 | + | PLF 2027 | 3 420 075 | \+57,75 % |  | 3 420 075 | \+57,75 % |  |
-| 14-03 – Autres dispositifs de lutte contre la précarité énergétique | LFI 2026 | 3 332 888 |  |  | 3 332 888 |  |  |
+| › 14-03 – Autres dispositifs de lutte contre la précarité énergétique | LFI 2026 | 3 332 888 |  |  | 3 332 888 |  |  |
 | + | PLF 2027 | 3 603 046 | \+8,11 % |  | 3 603 046 | \+8,11 % |  |
 | 15 – Frais divers | PLF 2027 | 13 537 917 |  |  | 13 537 917 |  |  |
-| 15-01 – Frais financiers et de gestion des contrats | PLF 2027 | 12 927 650 |  |  | 12 927 650 |  |  |
-| 15-02 – Frais d'intermédiation | PLF 2027 | 610 267 |  |  | 610 267 |  |  |
+| › 15-01 – Frais financiers et de gestion des contrats | PLF 2027 | 12 927 650 |  |  | 12 927 650 |  |  |
+| › 15-02 – Frais d'intermédiation | PLF 2027 | 610 267 |  |  | 610 267 |  |  |
 | 17 – Mesures exceptionnelles de protection des consommateurs | LFI 2026 | 33 467 664 |  |  | 33 390 492 |  |  |
 | + | PLF 2027 | 3 270 191 | -90,23 % |  | 3 270 191 | -90,21 % |  |
-| 17-01 – Mesures à destination des consommateurs d'électricité | LFI 2026 | 23 874 561 |  |  | 23 797 389 |  |  |
+| › 17-01 – Mesures à destination des consommateurs d'électricité | LFI 2026 | 23 874 561 |  |  | 23 797 389 |  |  |
 | + | PLF 2027 | 2 272 618 | -90,48 % |  | 2 272 618 | -90,45 % |  |
-| 17-02 – Mesures à destination des consommateurs de gaz | LFI 2026 | 9 593 103 |  |  | 9 593 103 |  |  |
+| › 17-02 – Mesures à destination des consommateurs de gaz | LFI 2026 | 9 593 103 |  |  | 9 593 103 |  |  |
 | + | PLF 2027 | 997 573 | -89,60 % |  | 997 573 | -89,60 % |  |
 | 18 – Soutien hydrogène | LFI 2026 | 490 000 000 |  |  | 3 300 000 |  |  |
 | + | PLF 2027 | 1 200 000 000 | \+144,90 % |  | 2 000 000 | -39,39 % |  |
-| 18-01 – Soutien hydrogène | LFI 2026 | 490 000 000 |  |  | 3 300 000 |  |  |
+| › 18-01 – Soutien hydrogène | LFI 2026 | 490 000 000 |  |  | 3 300 000 |  |  |
 | + | PLF 2027 | 1 200 000 000 | \+144,90 % |  | 2 000 000 | -39,39 % |  |
 | 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | LFI 2026 | 3 147 975 022 |  | 16 500 000 | 3 199 291 630 |  | 16 500 000 |
 | + | PLF 2027 | 3 142 628 296 | -0,17 % | 16 000 000 | 3 198 232 258 | -0,03 % | 16 000 000 |
@@ -11756,7 +11756,7 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 997 573 | 997 573 | 0 |
 | › 18 – Soutien hydrogène | LFI 2026 | 0 | 490 000 000 | 490 000 000 | 0 |
 | + | PLF 2027 | 0 | 1 200 000 000 | 1 200 000 000 | 0 |
-| › 18.01 – Soutien hydrogène | LFI 2026 | 0 | 490 000 000 | 490 000 000 | 0 |
+| ›› 18.01 – Soutien hydrogène | LFI 2026 | 0 | 490 000 000 | 490 000 000 | 0 |
 | + | PLF 2027 | 0 | 1 200 000 000 | 1 200 000 000 | 0 |
 | Totaux | LFI 2026 | 0 | 10 089 815 055 | 10 089 815 055 | 0 |
 | + | PLF 2027 | 60 000 000 | 10 689 607 515 | 10 749 607 515 | 0 |

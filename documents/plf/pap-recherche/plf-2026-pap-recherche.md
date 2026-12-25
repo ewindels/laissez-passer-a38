@@ -997,33 +997,33 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 | 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | LFI 2025 | 1 419 281 533 |  |  | 1 408 871 271 |  |  |
 | + | PLF 2026 | 1 477 776 585 | \+4,12 % |  | 1 485 846 635 | \+5,46 % |  |
 | 11 – Recherche dans le domaine des risques | LFI 2025 | 6 204 801 | -100,00 % |  | 6 204 801 | -100,00 % |  |
-| 11-01 – Institut national de l’environnement industriel et des risques (INERIS) | LFI 2025 | 6 204 801 |  |  | 6 204 801 |  |  |
+| › 11-01 – Institut national de l’environnement industriel et des risques (INERIS) | LFI 2025 | 6 204 801 |  |  | 6 204 801 |  |  |
 | + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | LFI 2025 | 97 932 561 |  |  | 97 932 561 |  |  |
 | + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
-| 12-01 – Université Gustave Eiffel | LFI 2025 | 83 110 054 | -100,00 % |  | 83 110 054 | -100,00 % |  |
-| 12-03 – Centre scientifique et technique du bâtiment (CSTB) | LFI 2025 | 14 822 507 |  |  | 14 822 507 |  |  |
+| › 12-01 – Université Gustave Eiffel | LFI 2025 | 83 110 054 | -100,00 % |  | 83 110 054 | -100,00 % |  |
+| › 12-03 – Centre scientifique et technique du bâtiment (CSTB) | LFI 2025 | 14 822 507 |  |  | 14 822 507 |  |  |
 | + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2025 | 1 509 222 |  |  | 1 509 222 |  |  |
 | + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
-| 13-01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | LFI 2025 | 1 509 222 |  |  | 1 509 222 |  |  |
+| › 13-01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | LFI 2025 | 1 509 222 |  |  | 1 509 222 |  |  |
 | + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2025 | 61 700 000 |  |  | 51 289 738 |  |  |
 | + | PLF 2026 | 50 000 000 | -18,96 % |  | 58 070 050 | \+13,22 % |  |
-| 14-01 – Recherches en amont | LFI 2025 | 45 181 481 |  |  | 32 126 227 |  |  |
+| › 14-01 – Recherches en amont | LFI 2025 | 45 181 481 |  |  | 32 126 227 |  |  |
 | + | PLF 2026 | 50 000 000 | \+10,66 % |  | 58 070 050 | \+80,76 % |  |
-| 14-03 – Equipementier | LFI 2025 | 16 518 519 | -100,00 % |  | 19 163 511 | -100,00 % |  |
+| › 14-03 – Equipementier | LFI 2025 | 16 518 519 | -100,00 % |  | 19 163 511 | -100,00 % |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | LFI 2025 | 589 676 114 |  |  | 589 676 114 |  |  |
 | + | PLF 2026 | 780 000 000 | \+32,28 % |  | 780 000 000 | \+32,28 % |  |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | LFI 2025 | 480 819 909 |  |  | 480 819 909 |  |  |
 | + | PLF 2026 | 465 819 909 | -3,12 % |  | 465 819 909 | -3,12 % |  |
-| 16-01 – Soutien aux activités nucléaires du CEA | LFI 2025 | 480 819 909 |  |  | 480 819 909 |  |  |
+| › 16-01 – Soutien aux activités nucléaires du CEA | LFI 2025 | 480 819 909 |  |  | 480 819 909 |  |  |
 | + | PLF 2026 | 465 819 909 | -3,12 % |  | 465 819 909 | -3,12 % |  |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2025 | 181 438 926 |  |  | 181 438 926 |  |  |
 | + | PLF 2026 | 181 956 676 | \+0,29 % |  | 181 956 676 | \+0,29 % |  |
-| 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2025 | 61 000 000 |  |  | 61 000 000 |  |  |
+| › 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2025 | 61 000 000 |  |  | 61 000 000 |  |  |
 | + | PLF 2026 | 61 000 000 |  |  | 61 000 000 |  |  |
-| 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2025 | 120 438 926 |  |  | 120 438 926 |  |  |
+| › 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2025 | 120 438 926 |  |  | 120 438 926 |  |  |
 | + | PLF 2026 | 120 956 676 | \+0,43 % |  | 120 956 676 | \+0,43 % |  |
 | 192 – Recherche et enseignement supérieur en matière économique et industrielle | LFI 2025 | 346 806 987 |  |  | 350 806 987 |  |  |
 | + | PLF 2026 | 538 162 635 | \+55,18 % |  | 542 162 635 | \+54,55 % |  |

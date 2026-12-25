@@ -597,9 +597,9 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2023 ET 2024
 | + | PLF 2024 | 10 308 509 | \+85,78 % |  | 6 259 674 | \+4,84 % |  |
 | 06 – Autres autorités indépendantes | LFI 2023 | 5 440 447 |  |  | 5 440 447 |  |  |
 | + | PLF 2024 | 5 034 765 | -7,46 % |  | 5 034 765 | -7,46 % |  |
-| 06-01 – Commission d'accès aux documents administratifs | PLF 2024 | 1 895 350 |  |  | 1 895 350 |  |  |
-| 06-02 – Comité consultatif national d'éthique | PLF 2024 | 1 574 833 |  |  | 1 574 833 |  |  |
-| 06-03 – Commission nationale consultative des droits de l'homme | PLF 2024 | 1 564 582 |  |  | 1 564 582 |  |  |
+| › 06-01 – Commission d'accès aux documents administratifs | PLF 2024 | 1 895 350 |  |  | 1 895 350 |  |  |
+| › 06-02 – Comité consultatif national d'éthique | PLF 2024 | 1 574 833 |  |  | 1 574 833 |  |  |
+| › 06-03 – Commission nationale consultative des droits de l'homme | PLF 2024 | 1 564 582 |  |  | 1 564 582 |  |  |
 | 09 – Défenseur des droits | LFI 2023 | 27 357 762 |  |  | 27 357 762 |  |  |
 | + | PLF 2024 | 30 107 399 | \+10,05 % |  | 30 107 399 | \+10,05 % |  |
 | 10 – Haute autorité pour la transparence de la vie publique | LFI 2023 | 9 661 426 |  |  | 9 661 426 |  |  |
@@ -5442,11 +5442,11 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 4 930 591 | 5 377 918 | 0 | 0 | 10 308 509 | 0 |
 | 06 – Autres autorités indépendantes | LFI 2023 | 3 883 560 | 1 486 887 | 0 | 70 000 | 5 440 447 | 0 |
 | + | PLF 2024 | 3 517 878 | 1 446 887 | 0 | 70 000 | 5 034 765 | 0 |
-| 06.01 – Commission d'accès aux documents administratifs | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 06.01 – Commission d'accès aux documents administratifs | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 1 641 765 | 253 585 | 0 | 0 | 1 895 350 | 0 |
-| 06.02 – Comité consultatif national d'éthique | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 06.02 – Comité consultatif national d'éthique | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 751 705 | 823 128 | 0 | 0 | 1 574 833 | 0 |
-| 06.03 – Commission nationale consultative des droits de l'homme | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 06.03 – Commission nationale consultative des droits de l'homme | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 1 124 408 | 370 174 | 0 | 70 000 | 1 564 582 | 0 |
 | 09 – Défenseur des droits | LFI 2023 | 19 097 856 | 8 259 906 | 0 | 0 | 27 357 762 | 0 |
 | + | PLF 2024 | 20 772 177 | 9 335 222 | 0 | 0 | 30 107 399 | 0 |
@@ -5475,11 +5475,11 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 4 930 591 | 1 329 083 | 0 | 0 | 6 259 674 | 0 |
 | 06 – Autres autorités indépendantes | LFI 2023 | 3 883 560 | 1 486 887 | 0 | 70 000 | 5 440 447 | 0 |
 | + | PLF 2024 | 3 517 878 | 1 446 887 | 0 | 70 000 | 5 034 765 | 0 |
-| 06.01 – Commission d'accès aux documents administratifs | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 06.01 – Commission d'accès aux documents administratifs | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 1 641 765 | 253 585 | 0 | 0 | 1 895 350 | 0 |
-| 06.02 – Comité consultatif national d'éthique | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 06.02 – Comité consultatif national d'éthique | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 751 705 | 823 128 | 0 | 0 | 1 574 833 | 0 |
-| 06.03 – Commission nationale consultative des droits de l'homme | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 06.03 – Commission nationale consultative des droits de l'homme | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 1 124 408 | 370 174 | 0 | 70 000 | 1 564 582 | 0 |
 | 09 – Défenseur des droits | LFI 2023 | 19 097 856 | 8 259 906 | 0 | 0 | 27 357 762 | 0 |
 | + | PLF 2024 | 20 772 177 | 9 335 222 | 0 | 0 | 30 107 399 | 0 |
@@ -5687,9 +5687,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | 03 – Autorité de régulation de la communication audiovisuelle et numérique | 0,00 |
 | 05 – Contrôleur général des lieux de privation de liberté | 37,00 |
 | 06 – Autres autorités indépendantes | 39,00 |
-| 06.01 – Commission d'accès aux documents administratifs | 20,00 |
-| 06.02 – Comité consultatif national d'éthique | 10,00 |
-| 06.03 – Commission nationale consultative des droits de l'homme | 9,00 |
+| › 06.01 – Commission d'accès aux documents administratifs | 20,00 |
+| › 06.02 – Comité consultatif national d'éthique | 10,00 |
+| › 06.03 – Commission nationale consultative des droits de l'homme | 9,00 |
 | 09 – Défenseur des droits | 256,00 |
 | 10 – Haute autorité pour la transparence de la vie publique | 71,00 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | 28,00 |

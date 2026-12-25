@@ -554,11 +554,11 @@ Indicateur 2.1 : Nombre total de contrôles des installations classées sur eff
 | + | PLF 2023 | 12 000 000 000 | \+42,02 % |  | 12 000 000 000 | \+42,02 % |  |
 | 09 – Soutien aux énergies renouvelables électriques en métropole continentale | LFI 2022 | 4 738 296 249 |  |  | 4 738 296 249 |  |  |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| 09-01 – Eolien terrestre | LFI 2022 | 1 174 609 053 | -100,00 % |  | 1 174 609 053 | -100,00 % |  |
-| 09-02 – Eolien en mer | LFI 2022 | 75 678 324 | -100,00 % |  | 75 678 324 | -100,00 % |  |
-| 09-03 – Solaire photovoltaïque | LFI 2022 | 2 719 412 526 | -100,00 % |  | 2 719 412 526 | -100,00 % |  |
-| 09-04 – Bio-énergies | LFI 2022 | 574 357 118 | -100,00 % |  | 574 357 118 | -100,00 % |  |
-| 09-05 – Autres énergies | LFI 2022 | 194 239 228 | -100,00 % |  | 194 239 228 | -100,00 % |  |
+| › 09-01 – Eolien terrestre | LFI 2022 | 1 174 609 053 | -100,00 % |  | 1 174 609 053 | -100,00 % |  |
+| › 09-02 – Eolien en mer | LFI 2022 | 75 678 324 | -100,00 % |  | 75 678 324 | -100,00 % |  |
+| › 09-03 – Solaire photovoltaïque | LFI 2022 | 2 719 412 526 | -100,00 % |  | 2 719 412 526 | -100,00 % |  |
+| › 09-04 – Bio-énergies | LFI 2022 | 574 357 118 | -100,00 % |  | 574 357 118 | -100,00 % |  |
+| › 09-05 – Autres énergies | LFI 2022 | 194 239 228 | -100,00 % |  | 194 239 228 | -100,00 % |  |
 | 10 – Soutien à l'injection de biométhane | LFI 2022 | 712 949 736 |  |  | 712 949 736 |  |  |
 | + | PLF 2023 | 34 349 736 | -95,18 % |  | 34 349 736 | -95,18 % |  |
 | › 10-01 – Soutien à l'injection de biométhane | LFI 2022 | 712 949 736 |  |  | 712 949 736 |  |  |
@@ -579,10 +579,10 @@ Indicateur 2.1 : Nombre total de contrôles des installations classées sur eff
 | + | PLF 2023 | 72 000 000 | \+80,00 % |  | 72 000 000 | \+80,00 % |  |
 | 14 – Dispositions sociales pour les consommateurs en situation de précarité énergétique | LFI 2022 | 30 904 431 |  |  | 30 904 431 |  |  |
 | + | PLF 2023 | 43 928 130 | \+42,14 % |  | 43 928 130 | \+42,14 % |  |
-| 14-01 – Compensation des versements au fond de solidarité logement | LFI 2022 | 24 134 069 |  |  | 24 134 069 |  |  |
+| › 14-01 – Compensation des versements au fond de solidarité logement | LFI 2022 | 24 134 069 |  |  | 24 134 069 |  |  |
 | + | PLF 2023 | 29 199 004 | \+20,99 % |  | 29 199 004 | \+20,99 % |  |
-| 14-02 – Dispositif d'affichage déporté de la consommation d'énergie | PLF 2023 | 200 000 7 116 500 | \+3 458,25 % |  | 200 000 7 116 500 | \+3 458,25 % |  |
-| 14-03 – Autres dispositifs de lutte contre la précarité énergétique | LFI 2022 | 6 570 362 |  |  | 6 570 362 |  |  |
+| › 14-02 – Dispositif d'affichage déporté de la consommation d'énergie | PLF 2023 | 200 000 7 116 500 | \+3 458,25 % |  | 200 000 7 116 500 | \+3 458,25 % |  |
+| › 14-03 – Autres dispositifs de lutte contre la précarité énergétique | LFI 2022 | 6 570 362 |  |  | 6 570 362 |  |  |
 | + | PLF 2023 | 7 612 626 | \+15,86 % |  | 7 612 626 | \+15,86 % |  |
 | 15 – Frais divers | LFI 2022 | 117 455 114 |  |  | 117 455 114 |  |  |
 | + | PLF 2023 | 73 274 265 | -37,62 % |  | 73 274 265 | -37,62 % |  |

@@ -268,19 +268,19 @@ La réduction progressive des délais de traitement demeure un objectif priorita
 | + | PLF 2026 | 14 539 000 | -32,81 % |  | 21 919 500 | -14,81 % |  |
 | 03 – Reconnaissance envers le monde combattant | LFI 2025 | 812 332 430 |  |  | 812 332 430 |  |  |
 | + | PLF 2026 | 759 640 562 | -6,49 % |  | 759 640 562 | -6,49 % |  |
-| 03-31 – Majoration des rentes mutualistes des combattants et victimes de guerre | LFI 2025 | 211 506 262 |  |  | 211 506 262 |  |  |
+| › 03-31 – Majoration des rentes mutualistes des combattants et victimes de guerre | LFI 2025 | 211 506 262 |  |  | 211 506 262 |  |  |
 | + | PLF 2026 | 204 073 226 | -3,51 % |  | 204 073 226 | -3,51 % |  |
-| 03-32 – Subventions aux associations et œuvres diverses | LFI 2025 | 360 000 |  |  | 360 000 |  |  |
+| › 03-32 – Subventions aux associations et œuvres diverses | LFI 2025 | 360 000 |  |  | 360 000 |  |  |
 | + | PLF 2026 | 368 000 | \+2,22 % |  | 368 000 | \+2,22 % |  |
-| 03-33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2025 | 50 000 |  |  | 50 000 |  |  |
+| › 03-33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2025 | 50 000 |  |  | 50 000 |  |  |
 | + | PLF 2026 | 50 000 |  |  | 50 000 |  |  |
-| 03-34 – Action sociale en faveur du monde combattant : Office national des combattants (ONaC-VG) | LFI 2025 | 29 000 000 |  |  | 29 000 000 |  |  |
+| › 03-34 – Action sociale en faveur du monde combattant : Office national des combattants (ONaC-VG) | LFI 2025 | 29 000 000 |  |  | 29 000 000 |  |  |
 | + | PLF 2026 | 24 000 000 | -17,24 % |  | 24 000 000 | -17,24 % |  |
-| 03-35 – Office national des combattants (ONaC-VG) : subventions | LFI 2025 | 66 366 169 |  |  | 66 366 169 |  |  |
+| › 03-35 – Office national des combattants (ONaC-VG) : subventions | LFI 2025 | 66 366 169 |  |  | 66 366 169 |  |  |
 | + | PLF 2026 | 61 086 169 | -7,96 % |  | 61 086 169 | -7,96 % |  |
-| 03-38 – Allocation de reconnaissance du combattant | LFI 2025 | 505 049 999 |  |  | 505 049 999 |  |  |
+| › 03-38 – Allocation de reconnaissance du combattant | LFI 2025 | 505 049 999 |  |  | 505 049 999 |  |  |
 | + | PLF 2026 | 463 983 167 | -8,13 % |  | 463 983 167 | -8,13 % |  |
-| 03-39 – IGESA - Maisons ATHOS | PLF 2026 | 6 080 000 |  |  | 6 080 000 |  |  |
+| › 03-39 – IGESA - Maisons ATHOS | PLF 2026 | 6 080 000 |  |  | 6 080 000 |  |  |
 | 07 – Actions en faveur des rapatriés | LFI 2025 | 123 532 530 |  |  | 123 532 530 |  |  |
 | + | PLF 2026 | 118 219 010 | -4,30 % |  | 118 219 010 | -4,30 % |  |
 | 08 – Liens armées-jeunesse | LFI 2025 | 41 046 893 |  | 13 760 000 | 41 046 893 |  | 13 760 000 |

@@ -12309,18 +12309,18 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | › 13.09 – Biodiversité | 0 | 0 | 0 | 0 | 0 | 0 |
 | › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | 0 | 0 | 0 | 0 | 0 | 0 |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | 0 | 0 | 0 | 0 | 114 998 401 | 114 998 401 |
-| 14.01 – Recherches en amont | 0 | 0 | 0 | 0 | 101 025 600 | 101 025 600 |
-| 14.02 – Subventions à des organismes de recherche | 0 | 0 | 0 | 0 | 0 | 0 |
-| 14.03 – Equipementier | 0 | 0 | 0 | 0 | 13 972 801 | 13 972 801 |
-| 14.04 – Avions | 0 | 0 | 0 | 0 | 0 | 0 |
-| 14.05 – Moteurs | 0 | 0 | 0 | 0 | 0 | 0 |
-| 14.06 – Hélicoptères | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 14.01 – Recherches en amont | 0 | 0 | 0 | 0 | 101 025 600 | 101 025 600 |
+| › 14.02 – Subventions à des organismes de recherche | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 14.03 – Equipementier | 0 | 0 | 0 | 0 | 13 972 801 | 13 972 801 |
+| › 14.04 – Avions | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 14.05 – Moteurs | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 14.06 – Hélicoptères | 0 | 0 | 0 | 0 | 0 | 0 |
 | 15 – Charges nucléaires de long terme des installations du CEA | 0 | 740 000 000 | 740 000 000 | 0 | 740 000 000 | 740 000 000 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | 0 | 419 185 791 | 419 185 791 | 0 | 419 185 791 | 419 185 791 |
-| 16.01 – Soutien aux activités nucléaires du CEA | 0 | 419 185 791 | 419 185 791 | 0 | 419 185 791 | 419 185 791 |
+| › 16.01 – Soutien aux activités nucléaires du CEA | 0 | 419 185 791 | 419 185 791 | 0 | 419 185 791 | 419 185 791 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 0 | 174 335 096 | 174 335 096 | 0 | 174 335 096 | 174 335 096 |
-| 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 0 | 51 000 000 | 51 000 000 | 0 | 51 000 000 | 51 000 000 |
-| 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 0 | 123 335 096 | 123 335 096 | 0 | 123 335 096 | 123 335 096 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 0 | 51 000 000 | 51 000 000 | 0 | 51 000 000 | 51 000 000 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 0 | 123 335 096 | 123 335 096 | 0 | 123 335 096 | 123 335 096 |
 | Total | 0 | 1 614 122 374 | 1 614 122 374 | 0 | 1 729 120 775 | 1 729 120 775 |
 <!-- /tableau -->
 

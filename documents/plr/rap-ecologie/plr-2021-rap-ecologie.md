@@ -18432,10 +18432,10 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 | + | Consommation 2021 |  | 789 676 | 789 676 |  |
 | 15 – Frais divers | Prévision LFI 2021 |  | 72 419 229 | 72 419 229 | 72 419 229 |
 | + | Consommation 2021 | 154 712 | 43 182 792 | 43 337 504 |  |
-| 15.01 – Frais financiers et de gestion des contrats | Prévision LFI 2021 | 71 683 257 | 71 683 257 |  | 71 683 257 |
+| › 15.01 – Frais financiers et de gestion des contrats | Prévision LFI 2021 | 71 683 257 | 71 683 257 |  | 71 683 257 |
 | + | Consommation 2021 | 42 601 532 | 42 601 532 |  |  |
-| 15.02 – Frais d'intermédiation 735 972 154 712 581 260 |  |  | 735 972 735 972 |  | 735 972 |
-| 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2021 |  | 0 |  | 0 |
+| › 15.02 – Frais d'intermédiation 735 972 154 712 581 260 |  |  | 735 972 735 972 |  | 735 972 |
+| › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2021 |  | 0 |  | 0 |
 | + | Consommation 2021 |  | 0 |  |  |
 | Total des CP prévus en LFI 0 9 149 375 430 |  |  | 9 149 375 430 |  | 9 149 375 430 |
 | Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
@@ -18490,7 +18490,7 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 | 15 – Frais divers |  |  | 0 0 0 |
 | › 15.01 – Frais financiers et de gestion des contrats |  |  | 0 0 0 |
 | › 15.02 – Frais d'intermédiation |  |  | 0 0 0 |
-| 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique |  |  | 0 0 0 |
+| › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique |  |  | 0 0 0 |
 | Total des AE prévues en LFI |  |  | 0 0 |
 | Total des AE consommées |  |  | 0 |
 <!-- /tableau -->

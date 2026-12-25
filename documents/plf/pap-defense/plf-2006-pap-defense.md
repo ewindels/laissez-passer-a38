@@ -2025,18 +2025,18 @@ Crédits de paiement
 | › 01-14 Systèmes d’information et de communication |  | 113.493.648 | 24.814.035 | 10.251.000 |  | 148.558.683 |  |
 | › 01-15 Soutien - autres programmes |  | 4.456.248 |  |  |  | 4.456.248 |  |
 | 02 Préparation des forces terrestres |  | 7.488.588.004 | 1.609.414.976 | 193.835.850 | 350.000 | 9.292.188.830 | 11.455.555 |
-| 02-20 Commandement - forces terrestres |  | 698.997.642 | 93.379.582 |  |  | 792.377.224 | 2.170.000 |
-| 02-21 Activités des brigades interarmes |  | 2.237.227.322 | 287.876.060 | 559.000 |  | 2.525.662.382 |  |
-| 02-22 Activités des brigades d’appui spécialisées |  | 1.083.357.057 | 68.502.855 |  |  | 1.151.859.912 |  |
-| 02-23 Activités des brigades logistiques |  | 762.442.800 | 51.752.124 |  |  | 814.194.924 |  |
-| 02-24 Activités des autres forces terrestres |  | 700.368.200 | 64.116.959 |  |  | 764.485.159 |  |
-| 02-25 Activités du niveau supérieur au niveau brigade |  | 104.427.123 | 12.148.164 |  |  | 116.575.287 |  |
-| 02-26 Formation du personnel - forces terrestres |  | 816.585.024 | 91.137.478 |  |  | 907.722.502 | 200.000 |
-| 02-27 Gestion, recrutement, fidélisation et reconversion des ressources humaines - forces terrestres |  | 198.223.023 | 76.448.526 |  |  | 274.671.549 |  |
-| 02-28 Soutien des matériels tactiques |  | 302.471.777 | 372.890.185 | 7.765.000 |  | 683.126.962 | 3.868.555 |
-| 02-30 Soutien des matériels aéronautiques - forces terrestres |  | 2.834.157 | 197.424.000 |  |  | 200.258.157 | 4.767.000 |
-| 02-33 Soutien de l’homme |  | 362.008.159 | 211.596.129 | 42.988.000 |  | 616.592.288 | 450.000 |
-| 02-34 Autres soutiens des forces terrestres |  | 219.645.720 | 82.142.914 | 142.523.850 | 350.000 | 444.662.484 |  |
+| › 02-20 Commandement - forces terrestres |  | 698.997.642 | 93.379.582 |  |  | 792.377.224 | 2.170.000 |
+| › 02-21 Activités des brigades interarmes |  | 2.237.227.322 | 287.876.060 | 559.000 |  | 2.525.662.382 |  |
+| › 02-22 Activités des brigades d’appui spécialisées |  | 1.083.357.057 | 68.502.855 |  |  | 1.151.859.912 |  |
+| › 02-23 Activités des brigades logistiques |  | 762.442.800 | 51.752.124 |  |  | 814.194.924 |  |
+| › 02-24 Activités des autres forces terrestres |  | 700.368.200 | 64.116.959 |  |  | 764.485.159 |  |
+| › 02-25 Activités du niveau supérieur au niveau brigade |  | 104.427.123 | 12.148.164 |  |  | 116.575.287 |  |
+| › 02-26 Formation du personnel - forces terrestres |  | 816.585.024 | 91.137.478 |  |  | 907.722.502 | 200.000 |
+| › 02-27 Gestion, recrutement, fidélisation et reconversion des ressources humaines - forces terrestres |  | 198.223.023 | 76.448.526 |  |  | 274.671.549 |  |
+| › 02-28 Soutien des matériels tactiques |  | 302.471.777 | 372.890.185 | 7.765.000 |  | 683.126.962 | 3.868.555 |
+| › 02-30 Soutien des matériels aéronautiques - forces terrestres |  | 2.834.157 | 197.424.000 |  |  | 200.258.157 | 4.767.000 |
+| › 02-33 Soutien de l’homme |  | 362.008.159 | 211.596.129 | 42.988.000 |  | 616.592.288 | 450.000 |
+| › 02-34 Autres soutiens des forces terrestres |  | 219.645.720 | 82.142.914 | 142.523.850 | 350.000 | 444.662.484 |  |
 | 03 | Préparation des forces navales | 2.834.893.325 | 1.494.269.393 | 119.400.601 |  | 4.448.563.319 | 73.531.250 |
 | 03-40 Commandement - forces navales |  | 243.240.149 | 48.623.179 |  |  | 291.863.328 | 800.000 |
 | 03-41 Activités de la force d’action navale |  | 763.009.016 | 104.724.902 |  |  | 867.733.918 |  |
@@ -3231,16 +3231,16 @@ Cet indicateur est élaboré à partir des informations remontées par les unit�
 | › 02-33 Soutien de l’homme |  | 362.008.159 | 286.723.346 | 648.731.505 |  | 362.008.159 | 254.584.129 | 616.592.288 |
 | › 02-34 Autres soutiens des forces terrestres |  | 219.645.720 | 199.168.512 | 418.814.232 |  | 219.645.720 | 225.016.764 | 444.662.484 |
 | 03 Préparation des forces navales |  | 2.834.893.325 | 1.789.016.436 | 4.623.909.761 |  | 2.834.893.325 | 1.613.669.994 | 4.448.563.319 |
-| 03-40 Commandement - forces navales |  | 243.240.149 | 50.682.203 | 293.922.352 |  | 243.240.149 | 48.623.179 | 291.863.328 |
-| 03-41 Activités de la force d’action navale |  | 763.009.016 | 109.159.641 | 872.168.657 |  | 763.009.016 | 104.724.902 | 867.733.918 |
-| 03-42 Activités des forces sous-marines |  | 203.938.602 | 8.505.765 | 212.444.367 |  | 203.938.602 | 8.160.209 | 212.098.811 |
-| 03-43 Activités de l’aviation navale |  | 404.539.746 | 39.657.520 | 444.197.266 |  | 404.539.746 | 38.046.386 | 442.586.132 |
-| 03-44 Activités de la force des fusiliers marins et commandos |  | 108.125.169 | 3.239.282 | 111.364.451 |  | 108.125.169 | 3.107.682 | 111.232.851 |
-| 03-46 Formation du personnel - forces navales |  | 328.957.961 | 41.081.625 | 370.039.586 |  | 328.957.961 | 37.207.370 | 366.165.331 |
-| 03-47 Gestion, recrutement, fidélisation et reconversion des ressources humaines - forces navales |  | 99.885.574 | 68.447.702 | 168.333.276 |  | 99.885.574 | 65.666.934 | 165.552.508 |
-| 03-48 Soutien de la force d’action navale |  | 143.662.311 | 342.339.484 | 486.001.795 |  | 143.662.311 | 279.665.568 | 423.327.879 |
-| 03-49 Soutien de la force sous-marine |  | 274.309.600 | 395.713.964 | 670.023.564 |  | 274.309.600 | 374.883.343 | 649.192.943 |
-| 03-50 Soutien de l’aviation navale |  | 35.310.703 | 360.114.649 | 395.425.352 |  | 35.310.703 | 314.474.511 | 349.785.214 |
+| › 03-40 Commandement - forces navales |  | 243.240.149 | 50.682.203 | 293.922.352 |  | 243.240.149 | 48.623.179 | 291.863.328 |
+| › 03-41 Activités de la force d’action navale |  | 763.009.016 | 109.159.641 | 872.168.657 |  | 763.009.016 | 104.724.902 | 867.733.918 |
+| › 03-42 Activités des forces sous-marines |  | 203.938.602 | 8.505.765 | 212.444.367 |  | 203.938.602 | 8.160.209 | 212.098.811 |
+| › 03-43 Activités de l’aviation navale |  | 404.539.746 | 39.657.520 | 444.197.266 |  | 404.539.746 | 38.046.386 | 442.586.132 |
+| › 03-44 Activités de la force des fusiliers marins et commandos |  | 108.125.169 | 3.239.282 | 111.364.451 |  | 108.125.169 | 3.107.682 | 111.232.851 |
+| › 03-46 Formation du personnel - forces navales |  | 328.957.961 | 41.081.625 | 370.039.586 |  | 328.957.961 | 37.207.370 | 366.165.331 |
+| › 03-47 Gestion, recrutement, fidélisation et reconversion des ressources humaines - forces navales |  | 99.885.574 | 68.447.702 | 168.333.276 |  | 99.885.574 | 65.666.934 | 165.552.508 |
+| › 03-48 Soutien de la force d’action navale |  | 143.662.311 | 342.339.484 | 486.001.795 |  | 143.662.311 | 279.665.568 | 423.327.879 |
+| › 03-49 Soutien de la force sous-marine |  | 274.309.600 | 395.713.964 | 670.023.564 |  | 274.309.600 | 374.883.343 | 649.192.943 |
+| › 03-50 Soutien de l’aviation navale |  | 35.310.703 | 360.114.649 | 395.425.352 |  | 35.310.703 | 314.474.511 | 349.785.214 |
 <!-- /tableau -->
 
 <!-- p. 79 -->
@@ -8661,27 +8661,27 @@ Autorisations d’engagement
 | › 03-63 Autres opérations d’armement des forces navales |  |  | 6.031.000 | 10.173.000 | 16.204.000 |  |
 | › 03-64 Soutien des forces navales |  | 16.426.161 | 156.815 |  | 16.582.976 |  |
 | 04 Équipement des forces aériennes |  | 58.831.243 | 39.247.314 | 1.238.051.000 | 1.336.129.557 | 8.124.000 |
-| 04-65 Dissuasion - forces aériennes |  |  | 609.000 | 139.028.000 | 139.637.000 |  |
-| 04-66 Projection de forces - TLRA |  |  |  | 0 | 0 |  |
-| 04-67 Projection de forces - A400M |  |  |  | 0 | 0 |  |
-| 04-68 Projection de forces |  |  |  | 25.071.000 | 25.071.000 |  |
-| 04-69 Frappe dans la profondeur - RAFALE |  |  |  | 585.584.000 | 585.584.000 |  |
-| 04-70 Frappe dans la profondeur - MIRAGE 2000 D |  |  |  | 0 | 0 |  |
-| 04-71 Frappe dans la profondeur - AASM |  |  |  | 15.631.000 | 15.631.000 |  |
-| 04-72 Frappe dans la profondeur - APACHE |  |  |  | 0 | 0 |  |
-| 04-73 Frappe dans la profondeur - SCALP EG |  |  |  | 13.601.000 | 13.601.000 | 5.424.000 |
-| 04-74 Frappe dans la profondeur |  |  | 10.150.000 |  | 10.150.000 |  |
-| 04-75 Resco |  |  |  | 0 | 0 |  |
-| 04-76 Sûreté du domaine aérien et spatial - MIRAGE 2000-5 |  |  |  | 0 | 0 |  |
-| 04-77 Sûreté du domaine aérien et spatial - SCCOA |  |  |  | 57.349.000 | 57.349.000 |  |
-| 04-78 Sûreté du domaine aérien et spatial - MICA |  |  |  | 64.148.000 | 64.148.000 |  |
-| 04-79 Sûreté du domaine aérien et spatial - FSAF |  |  |  | 11.200.000 | 11.200.000 |  |
-| 04-80 Sûreté du domaine aérien et spatial |  |  |  | 15.048.000 | 15.048.000 |  |
-| 04-81 Systèmes d’information et de communication - MTBA |  |  | 25.375.000 |  | 25.375.000 |  |
-| 04-82 Systèmes d’information et de communication des forces aériennes |  |  | 1.523.000 | 39.990.000 | 41.513.000 |  |
-| 04-83 Renseignement des forces aériennes |  |  |  | 27.354.000 | 27.354.000 | 1.200.000 |
-| 04-84 Autres opérations d’armement des forces aériennes |  |  |  | 244.047.000 | 244.047.000 | 1.500.000 |
-| 04-85 Soutien des forces aériennes |  | 58.831.243 | 1.590.314 |  | 60.421.557 |  |
+| › 04-65 Dissuasion - forces aériennes |  |  | 609.000 | 139.028.000 | 139.637.000 |  |
+| › 04-66 Projection de forces - TLRA |  |  |  | 0 | 0 |  |
+| › 04-67 Projection de forces - A400M |  |  |  | 0 | 0 |  |
+| › 04-68 Projection de forces |  |  |  | 25.071.000 | 25.071.000 |  |
+| › 04-69 Frappe dans la profondeur - RAFALE |  |  |  | 585.584.000 | 585.584.000 |  |
+| › 04-70 Frappe dans la profondeur - MIRAGE 2000 D |  |  |  | 0 | 0 |  |
+| › 04-71 Frappe dans la profondeur - AASM |  |  |  | 15.631.000 | 15.631.000 |  |
+| › 04-72 Frappe dans la profondeur - APACHE |  |  |  | 0 | 0 |  |
+| › 04-73 Frappe dans la profondeur - SCALP EG |  |  |  | 13.601.000 | 13.601.000 | 5.424.000 |
+| › 04-74 Frappe dans la profondeur |  |  | 10.150.000 |  | 10.150.000 |  |
+| › 04-75 Resco |  |  |  | 0 | 0 |  |
+| › 04-76 Sûreté du domaine aérien et spatial - MIRAGE 2000-5 |  |  |  | 0 | 0 |  |
+| › 04-77 Sûreté du domaine aérien et spatial - SCCOA |  |  |  | 57.349.000 | 57.349.000 |  |
+| › 04-78 Sûreté du domaine aérien et spatial - MICA |  |  |  | 64.148.000 | 64.148.000 |  |
+| › 04-79 Sûreté du domaine aérien et spatial - FSAF |  |  |  | 11.200.000 | 11.200.000 |  |
+| › 04-80 Sûreté du domaine aérien et spatial |  |  |  | 15.048.000 | 15.048.000 |  |
+| › 04-81 Systèmes d’information et de communication - MTBA |  |  | 25.375.000 |  | 25.375.000 |  |
+| › 04-82 Systèmes d’information et de communication des forces aériennes |  |  | 1.523.000 | 39.990.000 | 41.513.000 |  |
+| › 04-83 Renseignement des forces aériennes |  |  |  | 27.354.000 | 27.354.000 | 1.200.000 |
+| › 04-84 Autres opérations d’armement des forces aériennes |  |  |  | 244.047.000 | 244.047.000 | 1.500.000 |
+| › 04-85 Soutien des forces aériennes |  | 58.831.243 | 1.590.314 |  | 60.421.557 |  |
 | 05 | Préparation et conduite des |  |  |  |  |  |
 |  | opérations d’armement | 886.457.721 | 154.672.273 | 1.042.087.000 | 2.083.216.994 | 68.159.994 |
 | 05-86 Conduite des opérations d’armement |  | 0 |  | 36.143.000 | 36.143.000 | 1.750.000 |
@@ -8715,51 +8715,51 @@ Crédits de paiement
 | › 01-19 Autres opérations d’armement interarmées |  | 5.075.000 | 144.697.629 | 149.772.629 |  |
 | › 01-20 Soutien interarmées | 0 | 31.132 |  | 31.132 |  |
 | 02 Équipement des forces terrestres | 50.282.405 | 31.313.735 | 1.688.472.000 | 1.770.068.140 | 15.104.991 |
-| 02-21 Aéromobilité - NH 90 |  |  | 20.539.000 | 20.539.000 | 240.000 |
-| 02-22 Aéromobilité - TIGRE |  |  | 192.771.000 | 192.771.000 |  |
-| 02-23 Aéromobilité |  |  | 57.681.000 | 57.681.000 | 12.546.220 |
-| 02-24 Combat embarqué - Char LECLERC |  |  | 239.251.000 | 239.251.000 |  |
-| 02-25 Combat embarqué |  |  | 115.967.000 | 115.967.000 |  |
-| 02-26 Combat débarqué - FELIN |  |  | 54.678.000 | 54.678.000 |  |
-| 02-27 Combat débarqué - VBCI |  |  | 60.304.000 | 60.304.000 |  |
-| 02-28 Combat débarqué |  |  | 164.631.000 | 164.631.000 |  |
-| 02-29 Défense sol-air - FSAF |  |  | 137.313.000 | 137.313.000 | 240.000 |
-| 02-30 Défense sol-air |  |  | 43.910.000 | 43.910.000 |  |
-| 02-31 Frappes dans la profondeur - COBRA |  |  | 34.774.000 | 34.774.000 |  |
-| 02-32 Frappes dans la profondeur |  |  | 115.598.000 | 115.598.000 |  |
-| 02-33 Guerre électronique |  |  | 20.441.000 | 20.441.000 |  |
-| 02-34 Simulation |  |  | 17.138.000 | 17.138.000 | 1.078.771 |
-| 02-35 Systèmes d’information et de communication - PR4G |  | 7.917.000 | 51.091.000 | 59.008.000 | 1.000.000 |
-| 02-36 Systèmes d’information et de communication des forces terrestres |  | 18.879.000 | 230.978.000 | 249.857.000 |  |
-| 02-37 Renseignement forces terrestres |  |  | 26.703.000 | 26.703.000 |  |
-| 02-38 Mobilité logistique |  |  | 9.957.000 | 9.957.000 |  |
-| 02-39 Agencement de l’espace terrestre |  |  | 66.291.000 | 66.291.000 |  |
-| 02-40 Autres opérations d’armement des forces terrestres |  |  | 28.456.000 | 28.456.000 |  |
-| 02-41 Soutien des forces terrestres | 50.282.405 | 4.517.735 |  | 54.800.140 |  |
+| › 02-21 Aéromobilité - NH 90 |  |  | 20.539.000 | 20.539.000 | 240.000 |
+| › 02-22 Aéromobilité - TIGRE |  |  | 192.771.000 | 192.771.000 |  |
+| › 02-23 Aéromobilité |  |  | 57.681.000 | 57.681.000 | 12.546.220 |
+| › 02-24 Combat embarqué - Char LECLERC |  |  | 239.251.000 | 239.251.000 |  |
+| › 02-25 Combat embarqué |  |  | 115.967.000 | 115.967.000 |  |
+| › 02-26 Combat débarqué - FELIN |  |  | 54.678.000 | 54.678.000 |  |
+| › 02-27 Combat débarqué - VBCI |  |  | 60.304.000 | 60.304.000 |  |
+| › 02-28 Combat débarqué |  |  | 164.631.000 | 164.631.000 |  |
+| › 02-29 Défense sol-air - FSAF |  |  | 137.313.000 | 137.313.000 | 240.000 |
+| › 02-30 Défense sol-air |  |  | 43.910.000 | 43.910.000 |  |
+| › 02-31 Frappes dans la profondeur - COBRA |  |  | 34.774.000 | 34.774.000 |  |
+| › 02-32 Frappes dans la profondeur |  |  | 115.598.000 | 115.598.000 |  |
+| › 02-33 Guerre électronique |  |  | 20.441.000 | 20.441.000 |  |
+| › 02-34 Simulation |  |  | 17.138.000 | 17.138.000 | 1.078.771 |
+| › 02-35 Systèmes d’information et de communication - PR4G |  | 7.917.000 | 51.091.000 | 59.008.000 | 1.000.000 |
+| › 02-36 Systèmes d’information et de communication des forces terrestres |  | 18.879.000 | 230.978.000 | 249.857.000 |  |
+| › 02-37 Renseignement forces terrestres |  |  | 26.703.000 | 26.703.000 |  |
+| › 02-38 Mobilité logistique |  |  | 9.957.000 | 9.957.000 |  |
+| › 02-39 Agencement de l’espace terrestre |  |  | 66.291.000 | 66.291.000 |  |
+| › 02-40 Autres opérations d’armement des forces terrestres |  |  | 28.456.000 | 28.456.000 |  |
+| › 02-41 Soutien des forces terrestres | 50.282.405 | 4.517.735 |  | 54.800.140 |  |
 | 03 Équipement des forces navales | 16.426.161 | 44.684.114 | 2.352.396.000 | 2.413.506.275 | 3.489.400 |
-| 03-42 Dissuasion - SNLE NG |  |  | 537.875.000 | 537.875.000 |  |
-| 03-43 Dissuasion - forces navales |  | 28.630.000 | 108.333.000 | 136.963.000 |  |
-| 03-44 Sauvegarde |  |  | 14.838.000 | 14.838.000 | 500.000 |
-| 03-45 Action contre la terre depuis la mer - PA2 |  |  | 52.627.000 | 52.627.000 |  |
-| 03-46 Action contre la terre depuis la mer - RAFALE |  |  | 539.407.000 | 539.407.000 |  |
-| 03-47 Action contre la terre depuis la mer - SCALP EG |  |  | 13.195.000 | 13.195.000 |  |
-| 03-48 Action contre la terre depuis la mer - AASM |  |  | 12.521.000 | 12.521.000 |  |
-| 03-49 Action contre la terre depuis la mer |  |  | 93.078.000 | 93.078.000 |  |
-| 03-50 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - NH 90 |  |  | 88.819.000 | 88.819.000 |  |
-| 03-51 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - TORPILLE MU 90 |  |  | 28.442.000 | 28.442.000 |  |
-| 03-52 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - MICA |  |  | 37.941.000 | 37.941.000 |  |
-| 03-53 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - BARRACUDA |  |  | 159.097.000 | 159.097.000 |  |
-| 03-54 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - FREMM |  |  | 199.320.000 | 199.320.000 |  |
-| 03-55 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - PAAMS |  |  | 37.408.000 | 37.408.000 |  |
-| 03-56 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - HORIZON |  |  | 90.707.000 | 90.707.000 |  |
-| 03-57 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - FSAF |  |  | 35.785.000 | 35.785.000 |  |
-| 03-58 Lutte sur mer contre menaces aériennes, maritimes et sous-marines |  |  | 130.333.000 | 130.333.000 | 2.989.400 |
-| 03-59 Lutte contre les mines |  | 2.967.000 | 5.282.000 | 8.249.000 |  |
-| 03-60 Mobilité et déploiement - BPC |  |  | 36.207.000 | 36.207.000 |  |
-| 03-61 Mobilité et déploiement |  |  | 0 | 0 |  |
-| 03-62 C4ISR des forces navales |  |  | 123.565.000 | 123.565.000 |  |
-| 03-63 Autres opérations d’armement des forces navales |  | 12.950.000 | 7.616.000 | 20.566.000 |  |
-| 03-64 Soutien des forces navales | 16.426.161 | 137.114 |  | 16.563.275 |  |
+| › 03-42 Dissuasion - SNLE NG |  |  | 537.875.000 | 537.875.000 |  |
+| › 03-43 Dissuasion - forces navales |  | 28.630.000 | 108.333.000 | 136.963.000 |  |
+| › 03-44 Sauvegarde |  |  | 14.838.000 | 14.838.000 | 500.000 |
+| › 03-45 Action contre la terre depuis la mer - PA2 |  |  | 52.627.000 | 52.627.000 |  |
+| › 03-46 Action contre la terre depuis la mer - RAFALE |  |  | 539.407.000 | 539.407.000 |  |
+| › 03-47 Action contre la terre depuis la mer - SCALP EG |  |  | 13.195.000 | 13.195.000 |  |
+| › 03-48 Action contre la terre depuis la mer - AASM |  |  | 12.521.000 | 12.521.000 |  |
+| › 03-49 Action contre la terre depuis la mer |  |  | 93.078.000 | 93.078.000 |  |
+| › 03-50 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - NH 90 |  |  | 88.819.000 | 88.819.000 |  |
+| › 03-51 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - TORPILLE MU 90 |  |  | 28.442.000 | 28.442.000 |  |
+| › 03-52 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - MICA |  |  | 37.941.000 | 37.941.000 |  |
+| › 03-53 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - BARRACUDA |  |  | 159.097.000 | 159.097.000 |  |
+| › 03-54 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - FREMM |  |  | 199.320.000 | 199.320.000 |  |
+| › 03-55 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - PAAMS |  |  | 37.408.000 | 37.408.000 |  |
+| › 03-56 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - HORIZON |  |  | 90.707.000 | 90.707.000 |  |
+| › 03-57 Lutte sur mer contre menaces aériennes, maritimes et sous-marines - FSAF |  |  | 35.785.000 | 35.785.000 |  |
+| › 03-58 Lutte sur mer contre menaces aériennes, maritimes et sous-marines |  |  | 130.333.000 | 130.333.000 | 2.989.400 |
+| › 03-59 Lutte contre les mines |  | 2.967.000 | 5.282.000 | 8.249.000 |  |
+| › 03-60 Mobilité et déploiement - BPC |  |  | 36.207.000 | 36.207.000 |  |
+| › 03-61 Mobilité et déploiement |  |  | 0 | 0 |  |
+| › 03-62 C4ISR des forces navales |  |  | 123.565.000 | 123.565.000 |  |
+| › 03-63 Autres opérations d’armement des forces navales |  | 12.950.000 | 7.616.000 | 20.566.000 |  |
+| › 03-64 Soutien des forces navales | 16.426.161 | 137.114 |  | 16.563.275 |  |
 | 04 Équipement des forces aériennes | 58.831.243 | 45.348.518 | 2.335.166.000 | 2.439.345.761 | 8.124.000 |
 | › 04-65 Dissuasion - forces aériennes |  | 681.000 | 92.343.000 | 93.024.000 |  |
 | › 04-66 Projection de forces - TLRA |  | 4.613.000 | 0 | 4.613.000 |  |
@@ -9755,33 +9755,33 @@ Une cible de 90 % permet de garantir la réalisation de ces autres opérations d
 | › 03-63 Autres opérations d’armement des forces navales |  |  | 16.204.000 | 16.204.000 |  | 20.566.000 | 20.566.000 |
 | › 03-64 Soutien des forces navales |  | 16.426.161 | 156.815 | 16.582.976 | 16.426.161 | 137.114 | 16.563.275 |
 | 04 Équipement des forces aériennes |  | 58.831.243 | 1.277.298.314 | 1.336.129.557 | 58.831.243 | 2.380.514.518 | 2.439.345.761 |
-| 04-65 Dissuasion - forces aériennes |  |  | 139.637.000 | 139.637.000 |  | 93.024.000 | 93.024.000 |
-| 04-66 Projection de forces - TLRA |  |  | 0 | 0 |  | 4.613.000 | 4.613.000 |
-| 04-67 Projection de forces - A400M |  |  | 0 | 0 |  | 326.052.000 | 326.052.000 |
-| 04-68 Projection de forces |  |  | 25.071.000 | 25.071.000 |  | 2.744.000 | 2.744.000 |
-| 04-69 Frappe dans la profondeur - RAFALE |  |  | 585.584.000 | 585.584.000 |  | 1.098.469.000 | 1.098.469.000 |
-| 04-70 Frappe dans la profondeur - MIRAGE 2000 D |  |  | 0 | 0 |  | 11.804.000 | 11.804.000 |
-| 04-71 Frappe dans la profondeur - AASM |  |  | 15.631.000 | 15.631.000 |  | 21.504.000 | 21.504.000 |
-| 04-72 Frappe dans la profondeur - APACHE |  |  | 0 | 0 |  | 0 | 0 |
-| 04-73 Frappe dans la profondeur - SCALP EG |  |  | 13.601.000 | 13.601.000 |  | 52.922.000 | 52.922.000 |
-| 04-74 Frappe dans la profondeur |  |  | 10.150.000 | 10.150.000 |  | 18.627.000 | 18.627.000 |
-| 04-75 Resco |  |  | 0 | 0 |  | 26.502.000 | 26.502.000 |
-| 04-76 Sûreté du domaine aérien et spatial - MIRAGE 2000-5 |  |  | 0 | 0 |  | 5.166.000 | 5.166.000 |
-| 04-77 Sûreté du domaine aérien et spatial - SCCOA |  |  | 57.349.000 | 57.349.000 |  | 176.662.000 | 176.662.000 |
-| 04-78 Sûreté du domaine aérien et spatial - MICA |  |  | 64.148.000 | 64.148.000 |  | 83.924.000 | 83.924.000 |
-| 04-79 Sûreté du domaine aérien et spatial - FSAF |  |  | 11.200.000 | 11.200.000 |  | 44.888.000 | 44.888.000 |
-| 04-80 Sûreté du domaine aérien et spatial |  |  | 15.048.000 | 15.048.000 |  | 53.400.000 | 53.400.000 |
-| 04-81 Systèmes d’information et de communication - MTBA |  |  | 25.375.000 | 25.375.000 |  | 30.906.000 | 30.906.000 |
-| 04-82 Systèmes d’information et de communication des forces aériennes |  |  | 41.513.000 | 41.513.000 |  | 27.955.000 | 27.955.000 |
-| 04-83 Renseignement des forces aériennes |  |  | 27.354.000 | 27.354.000 |  | 37.218.000 | 37.218.000 |
-| 04-84 Autres opérations d’armement des forces aériennes |  |  | 244.047.000 | 244.047.000 |  | 262.744.000 | 262.744.000 |
-| 04-85 Soutien des forces aériennes |  | 58.831.243 | 1.590.314 | 60.421.557 | 58.831.243 | 1.390.518 | 60.221.761 |
+| › 04-65 Dissuasion - forces aériennes |  |  | 139.637.000 | 139.637.000 |  | 93.024.000 | 93.024.000 |
+| › 04-66 Projection de forces - TLRA |  |  | 0 | 0 |  | 4.613.000 | 4.613.000 |
+| › 04-67 Projection de forces - A400M |  |  | 0 | 0 |  | 326.052.000 | 326.052.000 |
+| › 04-68 Projection de forces |  |  | 25.071.000 | 25.071.000 |  | 2.744.000 | 2.744.000 |
+| › 04-69 Frappe dans la profondeur - RAFALE |  |  | 585.584.000 | 585.584.000 |  | 1.098.469.000 | 1.098.469.000 |
+| › 04-70 Frappe dans la profondeur - MIRAGE 2000 D |  |  | 0 | 0 |  | 11.804.000 | 11.804.000 |
+| › 04-71 Frappe dans la profondeur - AASM |  |  | 15.631.000 | 15.631.000 |  | 21.504.000 | 21.504.000 |
+| › 04-72 Frappe dans la profondeur - APACHE |  |  | 0 | 0 |  | 0 | 0 |
+| › 04-73 Frappe dans la profondeur - SCALP EG |  |  | 13.601.000 | 13.601.000 |  | 52.922.000 | 52.922.000 |
+| › 04-74 Frappe dans la profondeur |  |  | 10.150.000 | 10.150.000 |  | 18.627.000 | 18.627.000 |
+| › 04-75 Resco |  |  | 0 | 0 |  | 26.502.000 | 26.502.000 |
+| › 04-76 Sûreté du domaine aérien et spatial - MIRAGE 2000-5 |  |  | 0 | 0 |  | 5.166.000 | 5.166.000 |
+| › 04-77 Sûreté du domaine aérien et spatial - SCCOA |  |  | 57.349.000 | 57.349.000 |  | 176.662.000 | 176.662.000 |
+| › 04-78 Sûreté du domaine aérien et spatial - MICA |  |  | 64.148.000 | 64.148.000 |  | 83.924.000 | 83.924.000 |
+| › 04-79 Sûreté du domaine aérien et spatial - FSAF |  |  | 11.200.000 | 11.200.000 |  | 44.888.000 | 44.888.000 |
+| › 04-80 Sûreté du domaine aérien et spatial |  |  | 15.048.000 | 15.048.000 |  | 53.400.000 | 53.400.000 |
+| › 04-81 Systèmes d’information et de communication - MTBA |  |  | 25.375.000 | 25.375.000 |  | 30.906.000 | 30.906.000 |
+| › 04-82 Systèmes d’information et de communication des forces aériennes |  |  | 41.513.000 | 41.513.000 |  | 27.955.000 | 27.955.000 |
+| › 04-83 Renseignement des forces aériennes |  |  | 27.354.000 | 27.354.000 |  | 37.218.000 | 37.218.000 |
+| › 04-84 Autres opérations d’armement des forces aériennes |  |  | 244.047.000 | 244.047.000 |  | 262.744.000 | 262.744.000 |
+| › 04-85 Soutien des forces aériennes |  | 58.831.243 | 1.590.314 | 60.421.557 | 58.831.243 | 1.390.518 | 60.221.761 |
 | 05 Préparation et conduite des opérations d’armement |  | 886.457.721 | 1.196.759.273 | 2.083.216.994 | 886.457.721 | 1.205.574.373 | 2.092.032.094 |
-| 05-86 Conduite des opérations d’armement |  | 0 | 36.143.000 | 36.143.000 | 0 | 34.734.000 | 34.734.000 |
-| 05-87 Investissements techniques et essais |  | 0 | 130.102.000 | 130.102.000 | 0 | 116.949.000 | 116.949.000 |
-| 05-89 Soutien direction générale de l’armement |  | 885.063.059 | 146.672.273 | 1.031.735.332 | 885.063.059 | 128.245.373 | 1.013.308.432 |
-| 05-90 Nucléaire: simulation, sécurité et matière |  | 0 | 883.842.000 | 883.842.000 | 0 | 925.646.000 | 925.646.000 |
-| 05-91 Soutien - autres programmes |  | 1.394.662 | 0 | 1.394.662 | 1.394.662 | 0 | 1.394.662 |
+| › 05-86 Conduite des opérations d’armement |  | 0 | 36.143.000 | 36.143.000 | 0 | 34.734.000 | 34.734.000 |
+| › 05-87 Investissements techniques et essais |  | 0 | 130.102.000 | 130.102.000 | 0 | 116.949.000 | 116.949.000 |
+| › 05-89 Soutien direction générale de l’armement |  | 885.063.059 | 146.672.273 | 1.031.735.332 | 885.063.059 | 128.245.373 | 1.013.308.432 |
+| › 05-90 Nucléaire: simulation, sécurité et matière |  | 0 | 883.842.000 | 883.842.000 | 0 | 925.646.000 | 925.646.000 |
+| › 05-91 Soutien - autres programmes |  | 1.394.662 | 0 | 1.394.662 | 1.394.662 | 0 | 1.394.662 |
 |  | Total | 1.011.997.530 | 9.516.050.501 | 10.528.048.031 | 1.011.997.530 | 9.597.681.501 | 10.609.679.031 |
 <!-- /tableau -->
 

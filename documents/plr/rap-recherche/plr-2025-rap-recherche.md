@@ -16039,13 +16039,13 @@ Selon les données d’avril 2025 issues des plans de moyen terme (PMT) des prin
 | + | Consommation 2025 | 761 492 210 |  |  | 761 492 210 |  |
 | › 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2025 | 480 819 909 |  |  | 480 819 909 | 480 819 909 |
 | + | Consommation 2025 | 486 061 802 |  |  | 486 061 802 |  |
-| › 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2025 | 480 819 909 |  |  | 480 819 909 | 480 819 909 |
+| ›› 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2025 | 480 819 909 |  |  | 480 819 909 | 480 819 909 |
 | + | Consommation 2025 | 486 061 802 |  |  | 486 061 802 |  |
 | › 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI 2025 | 181 438 926 |  |  | 181 438 926 | 181 438 926 |
 | + | Consommation 2025 | 178 635 024 |  |  | 178 635 024 |  |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI 2025 | 61 000 000 |  |  | 61 000 000 | 61 000 000 |
+| ›› 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI 2025 | 61 000 000 |  |  | 61 000 000 | 61 000 000 |
 | + | Consommation 2025 | 61 000 000 |  |  | 61 000 000 |  |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2025 | 120 438 926 |  |  | 120 438 926 | 120 438 926 |
+| ›› 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2025 | 120 438 926 |  |  | 120 438 926 | 120 438 926 |
 | + | Consommation 2025 | 117 635 024 |  |  | 117 635 024 |  |
 | Total des AE prévues en LFI 1 342 759 026 45 181 481 31 341 026 |  |  |  |  | 1 419 281 533 | 1 419 281 533 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
@@ -16143,19 +16143,19 @@ Selon les données d’avril 2025 issues des plans de moyen terme (PMT) des prin
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Recherche dans le domaine des risques | 188 988 778 |  |  |  | 188 988 778 | 188 988 778 |
 | + | 192 093 412 |  |  |  |  | 192 093 412 |
-| 11.01 – Institut national de l’environnement industriel et des risques (INERIS) | 6 373 110 |  |  |  | 6 373 110 | 6 373 110 |
+| › 11.01 – Institut national de l’environnement industriel et des risques (INERIS) | 6 373 110 |  |  |  | 6 373 110 | 6 373 110 |
 | + | 5 977 784 |  |  |  |  | 5 977 784 |
-| 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | 182 615 668 |  |  |  | 182 615 668 | 182 615 668 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | 182 615 668 |  |  |  | 182 615 668 | 182 615 668 |
 | + | 186 115 628 |  |  |  |  | 186 115 628 |
 | 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | 85 310 044 |  | 16 223 403 | 101 533 447 |  | 101 533 447 |
 | + | 78 920 735 |  | 15 331 116 |  |  | 94 251 851 |
-| 12.01 – Université Gustave Eiffel | 85 310 044 |  |  | 85 310 044 |  | 85 310 044 |
+| › 12.01 – Université Gustave Eiffel | 85 310 044 |  |  | 85 310 044 |  | 85 310 044 |
 | + | 82 697 333 |  |  |  |  | 82 697 333 |
-| 12.03 – Centre scientifique et technique du bâtiment (CSTB) |  |  | 16 223 403 | 16 223 403 |  | 16 223 403 |
+| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) |  |  | 16 223 403 | 16 223 403 |  | 16 223 403 |
 | + | -3 776 598 |  | 15 331 116 |  |  | 11 554 518 |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | 1 551 198 |  |  | 1 551 198 |  | 1 551 198 |
 | + | 1 452 762 | 329 277 |  |  |  | 1 782 039 |
-| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail | 1 551 198 |  |  | 1 551 198 |  | 1 551 198 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail | 1 551 198 |  |  | 1 551 198 |  | 1 551 198 |
 | + | 1 452 762 |  |  |  |  | 1 452 762 |
 | (ANSES) |  |  |  |  |  |  |
 | 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  | 0 |  | 0 |
@@ -16176,29 +16176,29 @@ Selon les données d’avril 2025 issues des plans de moyen terme (PMT) des prin
 | + |  |  |  |  |  | 0 |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile |  | 59 500 000 | 10 500 000 | 70 000 000 |  | 70 000 000 |
 | + |  | 52 960 807 |  |  |  | 52 960 807 |
-| 14.01 – Recherches en amont |  | 59 500 000 |  | 59 500 000 |  | 59 500 000 |
+| › 14.01 – Recherches en amont |  | 59 500 000 |  | 59 500 000 |  | 59 500 000 |
 | + |  | 52 960 807 |  |  |  | 52 960 807 |
-| 14.02 – Subventions à des organismes de recherche |  |  |  | 0 |  | 0 |
+| › 14.02 – Subventions à des organismes de recherche |  |  |  | 0 |  | 0 |
 | + |  |  |  |  |  | 0 |
-| 14.03 – Équipementier |  |  | 10 500 000 | 10 500 000 |  | 10 500 000 |
+| › 14.03 – Équipementier |  |  | 10 500 000 | 10 500 000 |  | 10 500 000 |
 | + |  |  |  |  |  | 0 |
-| 14.04 – Avions |  |  |  | 0 |  | 0 |
+| › 14.04 – Avions |  |  |  | 0 |  | 0 |
 | + |  |  |  |  |  | 0 |
-| 14.05 – Moteurs |  |  |  | 0 |  | 0 |
+| › 14.05 – Moteurs |  |  |  | 0 |  | 0 |
 | + |  |  |  |  |  | 0 |
-| 14.06 – Hélicoptères |  |  |  | 0 |  | 0 |
+| › 14.06 – Hélicoptères |  |  |  | 0 |  | 0 |
 | + |  |  |  |  |  | 0 |
 | 15 – Charges nucléaires de long terme des installations du CEA | 780 000 000 |  |  | 780 000 000 |  | 780 000 000 |
 | + | 752 252 856 |  |  |  |  | 752 252 856 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | 558 293 105 |  |  | 558 293 105 |  | 558 293 105 |
 | + | 609 471 492 |  |  |  |  | 609 471 492 |
-| 16.01 – Soutien aux activités nucléaires du CEA | 558 293 105 |  |  | 558 293 105 |  | 558 293 105 |
+| › 16.01 – Soutien aux activités nucléaires du CEA | 558 293 105 |  |  | 558 293 105 |  | 558 293 105 |
 | + | 609 471 492 |  |  |  |  | 609 471 492 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 188 216 691 |  |  | 188 216 691 |  | 188 216 691 |
 | + | 183 249 721 |  |  |  |  | 183 249 721 |
-| 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 61 000 000 |  |  | 61 000 000 |  | 61 000 000 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 61 000 000 |  |  | 61 000 000 |  | 61 000 000 |
 | + | 61 000 000 |  |  |  |  | 61 000 000 |
-| 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 127 216 691 |  |  | 127 216 691 |  | 127 216 691 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 127 216 691 |  |  | 127 216 691 |  | 127 216 691 |
 | + | 122 249 721 |  |  |  |  | 122 249 721 |
 | Total des AE prévues en LFI 1 802 359 816 59 500 000 26 723 403 |  |  |  | 1 888 583 219 |  | 1 888 583 219 |
 | Total des AE consommées 1 817 440 978 53 290 084 15 331 116 |  |  |  |  |  | 1 886 062 178 |
@@ -16267,13 +16267,13 @@ Selon les données d’avril 2025 issues des plans de moyen terme (PMT) des prin
 | + | Consommation 2024 | 752 252 856 |  |  |  | 752 252 856 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2024 | 558 293 105 |  |  | 558 293 105 | 558 293 105 |
 | + | Consommation 2024 | 609 471 492 |  |  |  | 609 471 492 |
-| 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2024 | 558 293 105 |  |  | 558 293 105 | 558 293 105 |
+| › 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2024 | 558 293 105 |  |  | 558 293 105 | 558 293 105 |
 | + | Consommation 2024 | 609 471 492 |  |  |  | 609 471 492 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI 2024 | 188 216 691 |  |  | 188 216 691 | 188 216 691 |
 | + | Consommation 2024 | 183 249 721 |  |  |  | 183 249 721 |
-| 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI 2024 | 61 000 000 |  |  | 61 000 000 | 61 000 000 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI 2024 | 61 000 000 |  |  | 61 000 000 | 61 000 000 |
 | + | Consommation 2024 | 61 000 000 |  |  |  | 61 000 000 |
-| 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2024 | 127 216 691 |  |  | 127 216 691 | 127 216 691 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2024 | 127 216 691 |  |  | 127 216 691 | 127 216 691 |
 | + | Consommation 2024 | 122 249 721 |  |  |  | 122 249 721 |
 | Total des CP prévus en LFI 1 802 359 816 110 415 000 35 708 403 |  |  |  |  | 1 948 483 219 | 1 948 483 219 |
 | Total des CP consommés 1 817 748 294 204 560 558 16 847 750 |  |  |  |  |  | 2 039 156 602 |

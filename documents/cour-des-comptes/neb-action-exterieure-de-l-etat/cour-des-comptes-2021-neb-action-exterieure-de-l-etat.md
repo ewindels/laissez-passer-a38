@@ -1523,8 +1523,8 @@ Exécution par action et sous-action en hors titre 2
 | › 06 - 11 Politique immobilière | 15,97 | 23,73 | 15,95 | 20,80 | -0,02 | -2,93 | -0,1% | -12,4% |
 | › 06 - 12 Sécurité diplomatique | 10,05 | 10,97 | 12,78 | 13,09 | 2,73 | 2,12 | 27,2% | 19,4% |
 | 07 Réseau diplomatique | 197,53 | 195,66 | 209,61 | 223,72 | 12,08 | 28,06 | 6,1% | 14,3% |
-| 07 - 01 Fonctionnement du réseau diplomatique MEAE | 190,94 | 189,16 | 204,08 | 218,08 | 13,14 | 28,92 | 6,9% | 15,3% |
-| 07 - 03 Fonctionnement du réseau diplomatique hors MEAE | 6,59 | 6,50 | 5,53 | 5,64 | -1,06 | -0,86 | -16,1% | -13,2% |
+| › 07 - 01 Fonctionnement du réseau diplomatique MEAE | 190,94 | 189,16 | 204,08 | 218,08 | 13,14 | 28,92 | 6,9% | 15,3% |
+| › 07 - 03 Fonctionnement du réseau diplomatique hors MEAE | 6,59 | 6,50 | 5,53 | 5,64 | -1,06 | -0,86 | -16,1% | -13,2% |
 | Programme 151 | 170,65 | 170,67 | 126,60 | 124,77 | -44,05 | -45,90 | -25,8% | -26,9% |
 | 01 Offre d'un service public de qualité aux français de l'étranger | 29,67 | 29,72 | 45,99 | 44,13 | 16,32 | 14,41 | 55,0% | 48,5% |
 | › 01 - 02 Services publics administratifs Français de l'étranger | 6,40 | 6,47 | 11,13 | 9,25 | 4,73 | 2,78 | 73,9% | 43,0% |
@@ -1548,8 +1548,8 @@ Exécution par action et sous-action en hors titre 2
 | Programme 185 | 688,02 | 688,14 | 639,86 | 639,75 | -48,16 | -48,39 | -7,0% | -7,0% |
 | 01 Appui au réseau | 44,70 | 44,85 | 41,03 | 40,86 | -3,67 | -3,99 | -8,2% | -8,9% |
 | 02 Coopération culturelle et promotion du français | 643,32 | 643,29 | 68,41 | 68,46 | -574,91 | -574,83 | -89,4% | -89,4% |
-| 02 - 01 Promotion du français | 18,77 | 18,80 | 18,07 | 18,07 | -0,70 | -0,73 | -3,7% | -3,9% |
-| 02 - 05 Coopération culturelle | 50,41 | 50,35 | 50,34 | 50,39 | -0,06 | 0,05 | -0,1% | 0,1% |
+| › 02 - 01 Promotion du français | 18,77 | 18,80 | 18,07 | 18,07 | -0,70 | -0,73 | -3,7% | -3,9% |
+| › 02 - 05 Coopération culturelle | 50,41 | 50,35 | 50,34 | 50,39 | -0,06 | 0,05 | -0,1% | 0,1% |
 | 03 Objectifs et développement durable | 1,54 | 1,54 | 1,38 | 1,38 | -0,16 | -0,16 | -10,6% | -10,6% |
 | 04 Enseignement supérieur et recherche | 76,13 | 76,13 | 71,48 | 71,48 | -4,66 | -4,65 | -6,1% | -6,1% |
 | 05 AEFE | 454,57 | 454,57 | 423,95 | 423,95 | -30,62 | -30,62 | -6,7% | -6,7% |

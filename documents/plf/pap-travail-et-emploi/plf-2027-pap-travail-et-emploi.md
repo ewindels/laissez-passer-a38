@@ -1341,21 +1341,21 @@ CREDITS DE PAIEMENTS
 | + | PLF 2027 | 57 345 317 | 17 105 262 | 0 | 74 450 579 | 0 |
 | 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | LFI 2026 | 2 155 062 | 0 | 1 952 437 263 | 1 954 592 325 | 50 000 000 |
 | + | PLF 2027 | 2 800 000 | 0 | 1 855 599 369 | 1 858 399 369 | 50 000 000 |
-| 03.01 – Insertion dans l'emploi au moyen de contrats aidés | LFI 2026 | 0 | 0 | 35 598 313 | 35 598 313 | 0 |
+| › 03.01 – Insertion dans l'emploi au moyen de contrats aidés | LFI 2026 | 0 | 0 | 35 598 313 | 35 598 313 | 0 |
 | + | PLF 2027 | 0 | 0 | 31 068 342 | 31 068 342 | 0 |
-| 03.02 – Insertion par l'activité économique | LFI 2026 | 0 | 0 | 1 413 771 061 | 1 413 771 061 | 0 |
+| › 03.02 – Insertion par l'activité économique | LFI 2026 | 0 | 0 | 1 413 771 061 | 1 413 771 061 | 0 |
 | + | PLF 2027 | 0 | 0 | 1 317 080 913 | 1 317 080 913 | 0 |
-| 03.04 – Inclusion dans l'emploi des personnes en situation de handicap | LFI 2026 | 0 | 0 | 426 905 264 | 426 905 264 | 50 000 000 |
+| › 03.04 – Inclusion dans l'emploi des personnes en situation de handicap | LFI 2026 | 0 | 0 | 426 905 264 | 426 905 264 | 50 000 000 |
 | + | PLF 2027 | 0 | 0 | 436 668 127 | 436 668 127 | 50 000 000 |
-| 03.05 – Autres structures d'insertion dans l'emploi | LFI 2026 | 2 155 062 | 0 | 65 816 329 | 67 971 391 | 0 |
+| › 03.05 – Autres structures d'insertion dans l'emploi | LFI 2026 | 2 155 062 | 0 | 65 816 329 | 67 971 391 | 0 |
 | + | PLF 2027 | 2 800 000 | 0 | 60 262 845 | 63 062 845 | 0 |
-| 03.06 – Exonérations liées aux structures agréées | LFI 2026 | 0 | 0 | 10 346 296 | 10 346 296 | 0 |
+| › 03.06 – Exonérations liées aux structures agréées | LFI 2026 | 0 | 0 | 10 346 296 | 10 346 296 | 0 |
 | + | PLF 2027 | 0 | 0 | 10 519 142 | 10 519 142 | 0 |
 | 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes (CEJ) | LFI 2026 | 73 909 440 | 17 025 603 | 850 268 284 | 941 203 327 | 0 |
 | + | PLF 2027 | 75 460 752 | 16 898 677 | 799 715 342 | 892 074 771 | 0 |
-| 04.01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi | LFI 2026 | 0 | 0 | 802 572 288 | 802 572 288 | 0 |
+| › 04.01 – Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi | LFI 2026 | 0 | 0 | 802 572 288 | 802 572 288 | 0 |
 | + | PLF 2027 | 0 | 0 | 750 450 200 | 750 450 200 | 0 |
-| 04.02 – Structures d'accompagnement des jeunes vers l'emploi | LFI 2026 | 73 909 440 | 17 025 603 | 47 695 996 | 138 631 039 | 0 |
+| › 04.02 – Structures d'accompagnement des jeunes vers l'emploi | LFI 2026 | 73 909 440 | 17 025 603 | 47 695 996 | 138 631 039 | 0 |
 | + | PLF 2027 | 75 460 752 | 16 898 677 | 49 265 142 | 141 624 571 | 0 |
 | Totaux | LFI 2026 | 1 277 018 573 | 31 594 153 | 5 577 977 271 | 6 886 589 997 | 50 000 000 |
 | + | PLF 2027 | 1 087 969 141 | 34 003 939 | 5 357 174 329 | 6 479 147 409 | 50 000 000 |

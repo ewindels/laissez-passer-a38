@@ -1930,11 +1930,11 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | 13 – Ordre de la Légion d'honneur | 0,00 |
 | 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | 19,00 |
 | 16 – Coordination de la politique numérique | 255,00 |
-| 16.01 – Produits interministériels | 0,00 |
-| 16.02 – Innovation | 0,00 |
-| 16.03 – Valorisation des données | 0,00 |
-| 16.04 – Fonds | 0,00 |
-| 16.05 – Appui ministères et actions diverses | 255,00 |
+| › 16.01 – Produits interministériels | 0,00 |
+| › 16.02 – Innovation | 0,00 |
+| › 16.03 – Valorisation des données | 0,00 |
+| › 16.04 – Fonds | 0,00 |
+| › 16.05 – Appui ministères et actions diverses | 255,00 |
 | 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | 28,00 |
 | Total | 3 266,00 |
 <!-- /tableau -->
@@ -5001,9 +5001,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | 03 – Autorité de régulation de la communication audiovisuelle et numérique | 0,00 |
 | 05 – Contrôleur général des lieux de privation de liberté | 38,00 |
 | 06 – Autres autorités indépendantes | 40,00 |
-| 06.01 – Commission d'accès aux documents administratifs | 21,00 |
-| 06.02 – Comité consultatif national d'éthique | 10,00 |
-| 06.03 – Commission nationale consultative des droits de l'homme | 9,00 |
+| › 06.01 – Commission d'accès aux documents administratifs | 21,00 |
+| › 06.02 – Comité consultatif national d'éthique | 10,00 |
+| › 06.03 – Commission nationale consultative des droits de l'homme | 9,00 |
 | 09 – Défenseur des droits | 264,00 |
 | 10 – Haute autorité pour la transparence de la vie publique | 79,00 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | 29,00 |

@@ -4719,61 +4719,61 @@ La hausse de la part relative des véhicules à faible émission du Service du c
 | + | Consommation 2025 | 24 004 544 |  | 9 353 240 |  |  | 33 357 784 |  |
 | 02 – Préparation des forces terrestres | Prévision LFI 2025 | 1 975 856 931 |  | 226 850 744 | 7 900 000 |  | 2 210 607 675 | 2 216 604 675 |
 | + | Consommation 2025 | 2 415 814 510 | 234 | 253 053 942 | 10 374 093 |  | 2 679 242 780 |  |
-| 02.01 – Commandement et activités des forces terrestres | Prévision LFI 2025 | 238 746 665 |  | 1 807 371 |  |  | 240 554 036 | 240 554 036 |
+| › 02.01 – Commandement et activités des forces terrestres | Prévision LFI 2025 | 238 746 665 |  | 1 807 371 |  |  | 240 554 036 | 240 554 036 |
 | + | Consommation 2025 | 368 311 721 | 234 | 26 408 223 | 10 524 |  | 394 730 702 |  |
-| 02.05 – Ressources humaines des forces terrestres | Prévision LFI 2025 | 128 079 718 |  | 10 253 951 |  |  | 138 333 669 | 138 333 669 |
+| › 02.05 – Ressources humaines des forces terrestres | Prévision LFI 2025 | 128 079 718 |  | 10 253 951 |  |  | 138 333 669 | 138 333 669 |
 | + | Consommation 2025 | 157 097 865 |  | 5 168 548 | 65 616 |  | 162 332 029 |  |
-| 02.07 – Maintien en condition opérationnelle du matériel des forces terrestres | Prévision LFI 2025 | 1 465 083 026 |  |  |  |  | 1 465 083 026 | 1 468 110 026 |
+| › 02.07 – Maintien en condition opérationnelle du matériel des forces terrestres | Prévision LFI 2025 | 1 465 083 026 |  |  |  |  | 1 465 083 026 | 1 468 110 026 |
 | + | Consommation 2025 | 1 585 054 721 |  | 33 504 268 | 408 712 |  | 1 618 967 701 |  |
-| 02.08 – Environnement opérationnel des forces terrestres | Prévision LFI 2025 | 143 947 522 |  | 107 232 893 | 7 900 000 |  | 259 080 415 | 262 050 415 |
+| › 02.08 – Environnement opérationnel des forces terrestres | Prévision LFI 2025 | 143 947 522 |  | 107 232 893 | 7 900 000 |  | 259 080 415 | 262 050 415 |
 | + | Consommation 2025 | 266 065 499 |  | 91 088 928 | 9 889 241 |  | 367 043 668 |  |
-| 02.11 – Infrastructures terrestres | Prévision LFI 2025 |  |  | 107 556 529 |  |  | 107 556 529 | 107 556 529 |
+| › 02.11 – Infrastructures terrestres | Prévision LFI 2025 |  |  | 107 556 529 |  |  | 107 556 529 | 107 556 529 |
 | + | Consommation 2025 | 39 284 705 |  | 96 883 975 |  |  | 136 168 680 |  |
 | 03 – Préparation des forces navales | Prévision LFI 2025 | 2 855 142 208 |  | 960 934 007 |  |  | 3 816 076 215 | 3 830 576 215 |
 | + | Consommation 2025 | 3 685 484 124 | 570 | 478 491 485 | 1 563 621 |  | 4 165 539 799 |  |
-| 03.01 – Commandement et activités des forces navales | Prévision LFI 2025 | 524 555 080 |  | 1 455 170 |  |  | 526 010 250 | 531 789 417 |
+| › 03.01 – Commandement et activités des forces navales | Prévision LFI 2025 | 524 555 080 |  | 1 455 170 |  |  | 526 010 250 | 531 789 417 |
 | + | Consommation 2025 | 430 851 085 | 570 | 5 711 795 | 17 836 |  | 436 581 286 |  |
-| 03.05 – Ressources humaines des forces navales | Prévision LFI 2025 | 83 848 874 |  | 3 870 233 |  |  | 87 719 107 | 89 219 107 |
+| › 03.05 – Ressources humaines des forces navales | Prévision LFI 2025 | 83 848 874 |  | 3 870 233 |  |  | 87 719 107 | 89 219 107 |
 | + | Consommation 2025 | 84 376 152 |  | 6 122 466 |  |  | 90 498 618 |  |
-| 03.07 – Maintien en condition opérationnelle du matériel des forces navales | Prévision LFI 2025 | 2 142 315 038 |  | 605 234 967 |  |  | 2 747 550 005 | 2 754 770 838 |
+| › 03.07 – Maintien en condition opérationnelle du matériel des forces navales | Prévision LFI 2025 | 2 142 315 038 |  | 605 234 967 |  |  | 2 747 550 005 | 2 754 770 838 |
 | + | Consommation 2025 | 2 807 905 254 |  | 157 741 688 | 1 377 586 |  | 2 967 024 528 |  |
-| 03.08 – Environnement opérationnel des forces navales | Prévision LFI 2025 | 104 423 216 |  | 2 898 727 |  |  | 107 321 943 | 107 321 943 |
+| › 03.08 – Environnement opérationnel des forces navales | Prévision LFI 2025 | 104 423 216 |  | 2 898 727 |  |  | 107 321 943 | 107 321 943 |
 | + | Consommation 2025 | 229 423 231 |  | 58 775 689 | 168 198 |  | 288 367 118 |  |
-| 03.11 – Infrastructures maritimes | Prévision LFI 2025 |  |  | 347 474 910 |  |  | 347 474 910 | 347 474 910 |
+| › 03.11 – Infrastructures maritimes | Prévision LFI 2025 |  |  | 347 474 910 |  |  | 347 474 910 | 347 474 910 |
 | + | Consommation 2025 | 132 928 402 |  | 250 139 847 |  |  | 383 068 249 |  |
 | 04 – Préparation des forces aériennes | Prévision LFI 2025 | 3 271 312 624 |  | 267 699 221 |  |  | 3 539 011 845 | 3 713 611 845 |
 | + | Consommation 2025 | 3 566 424 876 |  | 217 781 166 | 6 383 414 |  | 3 790 589 456 |  |
-| 04.02 – Commandement et activités centralisées des forces aériennes | Prévision LFI 2025 | 28 933 672 |  | 4 162 930 |  |  | 33 096 602 | 33 096 602 |
+| › 04.02 – Commandement et activités centralisées des forces aériennes | Prévision LFI 2025 | 28 933 672 |  | 4 162 930 |  |  | 33 096 602 | 33 096 602 |
 | + | Consommation 2025 | 37 491 532 |  | 1 085 931 | 4 814 882 |  | 43 392 344 |  |
-| 04.03 – Activités des forces aériennes | Prévision LFI 2025 | 514 973 394 |  |  |  |  | 514 973 394 | 531 289 601 |
+| › 04.03 – Activités des forces aériennes | Prévision LFI 2025 | 514 973 394 |  |  |  |  | 514 973 394 | 531 289 601 |
 | + | Consommation 2025 | 431 573 323 |  | 55 485 | 455 200 |  | 432 084 009 |  |
-| 04.04 – Activités des forces aériennes stratégiques | Prévision LFI 2025 | 265 355 896 |  |  |  |  | 265 355 896 | 265 355 896 |
+| › 04.04 – Activités des forces aériennes stratégiques | Prévision LFI 2025 | 265 355 896 |  |  |  |  | 265 355 896 | 265 355 896 |
 | + | Consommation 2025 | 246 422 083 |  | 27 024 |  |  | 246 449 107 |  |
-| 04.05 – Ressources humaines des forces aériennes | Prévision LFI 2025 | 119 156 974 |  | 500 000 |  |  | 119 656 974 | 119 879 896 |
+| › 04.05 – Ressources humaines des forces aériennes | Prévision LFI 2025 | 119 156 974 |  | 500 000 |  |  | 119 656 974 | 119 879 896 |
 | + | Consommation 2025 | 166 193 902 |  | 270 000 | 7 628 |  | 166 471 531 |  |
-| 04.06 – Entretien et équipements des forces aériennes | Prévision LFI 2025 | 2 286 102 662 |  | 131 451 882 |  |  | 2 417 554 544 | 2 575 615 415 |
+| › 04.06 – Entretien et équipements des forces aériennes | Prévision LFI 2025 | 2 286 102 662 |  | 131 451 882 |  |  | 2 417 554 544 | 2 575 615 415 |
 | + | Consommation 2025 | 2 588 658 368 |  | 103 003 596 | 647 980 |  | 2 692 309 944 |  |
-| 04.09 – Service industriel aéronautique (SIAé) | Prévision LFI 2025 |  |  |  |  |  | 0 | 0 |
+| › 04.09 – Service industriel aéronautique (SIAé) | Prévision LFI 2025 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2025 | -66 773 |  |  |  |  | -66 773 |  |
-| 04.11 – Infrastructures aériennes | Prévision LFI 2025 |  |  | 131 584 409 |  |  | 131 584 409 | 131 584 409 |
+| › 04.11 – Infrastructures aériennes | Prévision LFI 2025 |  |  | 131 584 409 |  |  | 131 584 409 | 131 584 409 |
 | + | Consommation 2025 | 44 610 164 |  | 112 391 873 |  |  | 157 002 038 |  |
-| 04.12 – Activités spatiales | Prévision LFI 2025 | 56 790 026 |  |  |  |  | 56 790 026 | 56 790 026 |
+| › 04.12 – Activités spatiales | Prévision LFI 2025 | 56 790 026 |  |  |  |  | 56 790 026 | 56 790 026 |
 | + | Consommation 2025 | 51 542 276 |  | 947 255 | 457 724 |  | 52 947 256 |  |
 | 05 – Logistique et soutien interarmées | Prévision LFI 2025 | 2 290 629 210 |  | 574 039 722 | 376 700 |  | 2 865 045 632 | 3 077 029 286 |
 | + | Consommation 2025 | 2 932 170 305 |  | 375 813 486 | 111 931 |  | 3 308 095 722 |  |
-| 05.11 – Infrastructures de santé | Prévision LFI 2025 |  |  | 61 039 587 |  |  | 61 039 587 | 61 039 587 |
+| › 05.11 – Infrastructures de santé | Prévision LFI 2025 |  |  | 61 039 587 |  |  | 61 039 587 | 61 039 587 |
 | + | Consommation 2025 | 9 557 158 |  | 22 234 733 |  |  | 31 791 891 |  |
-| 05.80 – Fonction santé | Prévision LFI 2025 | 166 261 285 |  | 90 211 481 | 376 700 |  | 256 849 466 | 427 749 466 |
+| › 05.80 – Fonction santé | Prévision LFI 2025 | 166 261 285 |  | 90 211 481 | 376 700 |  | 256 849 466 | 427 749 466 |
 | + | Consommation 2025 | 412 669 488 |  | 78 750 081 | 111 931 |  | 491 531 500 |  |
-| 05.82 – Soutien des forces par les bases de défense | Prévision LFI 2025 | 1 137 920 456 |  | 16 937 875 |  |  | 1 154 858 331 | 1 165 048 331 |
+| › 05.82 – Soutien des forces par les bases de défense | Prévision LFI 2025 | 1 137 920 456 |  | 16 937 875 |  |  | 1 154 858 331 | 1 165 048 331 |
 | + | Consommation 2025 | 1 332 537 011 |  | 8 592 101 |  |  | 1 341 129 113 |  |
-| 05.83 – Soutiens complémentaires | Prévision LFI 2025 | 168 804 965 |  |  |  |  | 168 804 965 | 168 804 965 |
+| › 05.83 – Soutiens complémentaires | Prévision LFI 2025 | 168 804 965 |  |  |  |  | 168 804 965 | 168 804 965 |
 | + | Consommation 2025 | 139 256 269 |  | 6 752 486 |  |  | 146 008 756 |  |
-| 05.84 – Service interarmées des munitions | Prévision LFI 2025 | 8 276 544 |  | 11 853 184 |  |  | 20 129 728 | 20 429 728 |
+| › 05.84 – Service interarmées des munitions | Prévision LFI 2025 | 8 276 544 |  | 11 853 184 |  |  | 20 129 728 | 20 429 728 |
 | + | Consommation 2025 | 13 377 005 |  | 6 972 760 |  |  | 20 349 765 |  |
-| 05.85 – Service du commissariat aux armées | Prévision LFI 2025 | 809 365 960 |  | 120 304 313 |  |  | 929 670 273 | 960 263 927 |
+| › 05.85 – Service du commissariat aux armées | Prévision LFI 2025 | 809 365 960 |  | 120 304 313 |  |  | 929 670 273 | 960 263 927 |
 | + | Consommation 2025 | 992 284 784 |  | 143 774 094 |  |  | 1 136 058 878 |  |
-| 05.89 – Infrastructure des soutiens | Prévision LFI 2025 |  |  | 273 693 282 |  |  | 273 693 282 | 273 693 282 |
+| › 05.89 – Infrastructure des soutiens | Prévision LFI 2025 |  |  | 273 693 282 |  |  | 273 693 282 | 273 693 282 |
 | + | Consommation 2025 | 32 488 590 |  | 108 737 230 |  |  | 141 225 820 |  |
 | 06 – Surcoûts liés aux opérations extérieures | Prévision LFI 2025 | 540 000 000 |  |  | 30 000 000 |  | 570 000 000 | 570 000 000 |
 | + | Consommation 2025 | 239 388 562 |  | 1 514 612 | 46 974 568 |  | 287 877 742 |  |
@@ -4822,49 +4822,49 @@ La hausse de la part relative des véhicules à faible émission du Service du c
 | + | Consommation 2024 | 33 016 927 | 59 757 749 |  |  |  | 92 774 675 |
 | 03 – Préparation des forces navales | Prévision LFI 2024 | 3 202 349 806 | 508 081 080 |  |  | 3 710 430 886 | 3 731 930 886 |
 | + | Consommation 2024 | 2 994 940 412 | 412 902 833 | 1 920 073 |  |  | 3 409 763 317 |
-| 03.01 – Commandement et activités des forces navales | Prévision LFI 2024 | 430 641 861 |  |  |  | 430 641 861 | 435 441 861 |
+| › 03.01 – Commandement et activités des forces navales | Prévision LFI 2024 | 430 641 861 |  |  |  | 430 641 861 | 435 441 861 |
 | + | Consommation 2024 | 365 867 615 | 2 261 051 | 159 764 |  |  | 368 288 430 |
-| 03.05 – Ressources humaines des forces navales | Prévision LFI 2024 | 70 346 714 | 16 328 875 |  |  | 86 675 589 | 88 675 589 |
+| › 03.05 – Ressources humaines des forces navales | Prévision LFI 2024 | 70 346 714 | 16 328 875 |  |  | 86 675 589 | 88 675 589 |
 | + | Consommation 2024 | 76 282 043 | 3 955 877 |  |  |  | 80 237 920 |
-| 03.07 – Maintien en condition opérationnelle du matériel des forces navales | Prévision LFI 2024 | 2 590 999 903 | 156 962 230 |  |  | 2 747 962 133 | 2 762 662 133 |
+| › 03.07 – Maintien en condition opérationnelle du matériel des forces navales | Prévision LFI 2024 | 2 590 999 903 | 156 962 230 |  |  | 2 747 962 133 | 2 762 662 133 |
 | + | Consommation 2024 | 2 237 471 735 | 154 909 218 |  |  |  | 2 392 380 953 |
-| 03.08 – Environnement opérationnel des forces navales | Prévision LFI 2024 | 110 361 328 | 5 495 302 |  |  | 115 856 630 | 115 856 630 |
+| › 03.08 – Environnement opérationnel des forces navales | Prévision LFI 2024 | 110 361 328 | 5 495 302 |  |  | 115 856 630 | 115 856 630 |
 | + | Consommation 2024 | 191 970 814 | 48 987 185 | 1 760 309 |  |  | 242 718 308 |
-| 03.11 – Infrastructures maritimes | Prévision LFI 2024 |  | 329 294 673 |  |  | 329 294 673 | 329 294 673 |
+| › 03.11 – Infrastructures maritimes | Prévision LFI 2024 |  | 329 294 673 |  |  | 329 294 673 | 329 294 673 |
 | + | Consommation 2024 | 123 348 204 | 202 789 502 |  |  |  | 326 137 706 |
 | 04 – Préparation des forces aériennes | Prévision LFI 2024 | 4 536 728 573 | 310 070 678 |  |  | 4 846 799 251 | 5 014 626 188 |
 | + | Consommation 2024 | 3 894 227 478 | 169 027 086 | 1 292 250 | 2 400 |  | 4 064 549 214 |
-| 04.02 – Commandement et activités centralisées des forces aériennes | Prévision LFI 2024 | 27 557 501 |  |  |  | 27 557 501 | 27 557 501 |
+| › 04.02 – Commandement et activités centralisées des forces aériennes | Prévision LFI 2024 | 27 557 501 |  |  |  | 27 557 501 | 27 557 501 |
 | + | Consommation 2024 | 35 917 425 | 528 730 | 43 028 |  |  | 36 489 183 |
-| 04.03 – Activités des forces aériennes | Prévision LFI 2024 | 616 965 545 |  |  |  | 616 965 545 | 714 365 545 |
+| › 04.03 – Activités des forces aériennes | Prévision LFI 2024 | 616 965 545 |  |  |  | 616 965 545 | 714 365 545 |
 | + | Consommation 2024 | 455 336 586 | 118 710 | 504 796 | 2 400 |  | 455 962 492 |
-| 04.04 – Activités des forces aériennes stratégiques | Prévision LFI 2024 | 90 017 483 |  |  |  | 90 017 483 | 90 017 483 |
+| › 04.04 – Activités des forces aériennes stratégiques | Prévision LFI 2024 | 90 017 483 |  |  |  | 90 017 483 | 90 017 483 |
 | + | Consommation 2024 | 83 799 348 | 926 850 |  |  |  | 84 726 198 |
-| 04.05 – Ressources humaines des forces aériennes | Prévision LFI 2024 | 171 376 969 | 339 523 |  |  | 171 716 492 | 171 916 492 |
+| › 04.05 – Ressources humaines des forces aériennes | Prévision LFI 2024 | 171 376 969 | 339 523 |  |  | 171 716 492 | 171 916 492 |
 | + | Consommation 2024 | 160 513 274 | 464 158 |  |  |  | 160 977 432 |
-| 04.06 – Entretien et équipements des forces aériennes | Prévision LFI 2024 | 3 586 613 947 | 162 790 417 |  |  | 3 749 404 364 | 3 819 631 301 |
+| › 04.06 – Entretien et équipements des forces aériennes | Prévision LFI 2024 | 3 586 613 947 | 162 790 417 |  |  | 3 749 404 364 | 3 819 631 301 |
 | + | Consommation 2024 | 3 066 980 600 | 95 919 020 | 34 274 |  |  | 3 162 933 894 |
-| 04.09 – Service industriel aéronautique (SIAé) | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 04.09 – Service industriel aéronautique (SIAé) | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 | 144 565 |  |  |  |  | 144 565 |
-| 04.11 – Infrastructures aériennes | Prévision LFI 2024 |  | 146 940 738 |  |  | 146 940 738 | 146 940 738 |
+| › 04.11 – Infrastructures aériennes | Prévision LFI 2024 |  | 146 940 738 |  |  | 146 940 738 | 146 940 738 |
 | + | Consommation 2024 | 51 028 975 | 70 832 823 |  |  |  | 121 861 798 |
-| 04.12 – Activités spatiales | Prévision LFI 2024 | 44 197 128 |  |  |  | 44 197 128 | 44 197 128 |
+| › 04.12 – Activités spatiales | Prévision LFI 2024 | 44 197 128 |  |  |  | 44 197 128 | 44 197 128 |
 | + | Consommation 2024 | 40 506 706 | 236 796 | 710 151 |  |  | 41 453 653 |
 | 05 – Logistique et soutien interarmées | Prévision LFI 2024 | 3 039 690 877 | 390 508 165 | 191 117 |  | 3 430 390 159 | 3 650 396 192 |
 | + | Consommation 2024 | 3 545 257 236 | 295 616 745 | 2 453 917 |  |  | 3 843 327 898 |
-| 05.11 – Infrastructures de santé | Prévision LFI 2024 |  | 55 058 650 |  |  | 55 058 650 | 55 058 650 |
+| › 05.11 – Infrastructures de santé | Prévision LFI 2024 |  | 55 058 650 |  |  | 55 058 650 | 55 058 650 |
 | + | Consommation 2024 | 8 125 890 | 29 684 982 |  |  |  | 37 810 872 |
-| 05.80 – Fonction santé | Prévision LFI 2024 | 161 517 453 | 57 337 844 | 191 117 |  | 219 046 414 | 396 976 414 |
+| › 05.80 – Fonction santé | Prévision LFI 2024 | 161 517 453 | 57 337 844 | 191 117 |  | 219 046 414 | 396 976 414 |
 | + | Consommation 2024 | 414 586 904 | 47 170 936 | 2 449 094 |  |  | 464 206 934 |
-| 05.82 – Soutien des forces par les bases de défense | Prévision LFI 2024 | 1 881 843 679 | 25 199 630 |  |  | 1 907 043 309 | 1 917 523 309 |
+| › 05.82 – Soutien des forces par les bases de défense | Prévision LFI 2024 | 1 881 843 679 | 25 199 630 |  |  | 1 907 043 309 | 1 917 523 309 |
 | + | Consommation 2024 | 1 768 719 672 | 10 685 423 | 4 823 |  |  | 1 779 409 918 |
-| 05.83 – Soutiens complémentaires | Prévision LFI 2024 | 161 196 798 |  |  |  | 161 196 798 | 161 196 798 |
+| › 05.83 – Soutiens complémentaires | Prévision LFI 2024 | 161 196 798 |  |  |  | 161 196 798 | 161 196 798 |
 | + | Consommation 2024 | 153 168 588 | 5 536 476 |  |  |  | 158 705 063 |
-| 05.84 – Service interarmées des munitions | Prévision LFI 2024 | 11 000 178 | 11 088 283 |  |  | 22 088 461 | 22 388 461 |
+| › 05.84 – Service interarmées des munitions | Prévision LFI 2024 | 11 000 178 | 11 088 283 |  |  | 22 088 461 | 22 388 461 |
 | + | Consommation 2024 | 21 294 568 | 6 941 279 |  |  |  | 28 235 847 |
-| 05.85 – Service du commissariat aux armées | Prévision LFI 2024 | 824 132 769 | 87 372 923 |  |  | 911 505 692 | 942 801 725 |
+| › 05.85 – Service du commissariat aux armées | Prévision LFI 2024 | 824 132 769 | 87 372 923 |  |  | 911 505 692 | 942 801 725 |
 | + | Consommation 2024 | 1 145 082 994 | 111 359 086 |  |  |  | 1 256 442 080 |
-| 05.89 – Infrastructure des soutiens | Prévision LFI 2024 |  | 154 450 835 |  |  | 154 450 835 | 154 450 835 |
+| › 05.89 – Infrastructure des soutiens | Prévision LFI 2024 |  | 154 450 835 |  |  | 154 450 835 | 154 450 835 |
 | + | Consommation 2024 | 34 278 620 | 84 238 564 |  |  |  | 118 517 184 |
 | 06 – Surcoûts liés aux opérations extérieures | Prévision LFI 2024 | 540 000 000 |  | 30 000 000 |  | 570 000 000 | 570 000 000 |
 | + | Consommation 2024 | 310 696 430 | 1 741 081 | 39 193 060 |  |  | 351 630 571 |
@@ -4923,37 +4923,37 @@ La hausse de la part relative des véhicules à faible émission du Service du c
 | + | Consommation 2024 | 120 632 890 | 169 692 975 |  |  |  | 290 325 864 |
 | 04 – Préparation des forces aériennes | Prévision LFI 2024 | 3 224 063 189 | 269 115 930 |  |  | 3 493 179 119 | 3 661 006 056 |
 | + | Consommation 2024 | 3 551 242 140 | 212 666 979 | 1 022 986 | 2 400 |  | 3 764 934 504 |
-| 04.02 – Commandement et activités centralisées des forces aériennes | Prévision LFI 2024 | 21 783 983 |  |  |  | 21 783 983 | 21 783 983 |
+| › 04.02 – Commandement et activités centralisées des forces aériennes | Prévision LFI 2024 | 21 783 983 |  |  |  | 21 783 983 | 21 783 983 |
 | + | Consommation 2024 | 34 721 167 | 974 417 |  |  |  | 35 695 584 |
-| 04.03 – Activités des forces aériennes | Prévision LFI 2024 | 424 340 616 |  |  |  | 424 340 616 | 521 740 616 |
+| › 04.03 – Activités des forces aériennes | Prévision LFI 2024 | 424 340 616 |  |  |  | 424 340 616 | 521 740 616 |
 | + | Consommation 2024 | 451 714 725 | 154 954 | 504 796 | 2 400 |  | 452 376 875 |
-| 04.04 – Activités des forces aériennes stratégiques | Prévision LFI 2024 | 203 835 171 |  |  |  | 203 835 171 | 203 835 171 |
+| › 04.04 – Activités des forces aériennes stratégiques | Prévision LFI 2024 | 203 835 171 |  |  |  | 203 835 171 | 203 835 171 |
 | + | Consommation 2024 | 229 422 519 |  |  |  |  | 229 422 519 |
-| 04.05 – Ressources humaines des forces aériennes | Prévision LFI 2024 | 157 555 464 | 339 523 |  |  | 157 894 987 | 158 094 987 |
+| › 04.05 – Ressources humaines des forces aériennes | Prévision LFI 2024 | 157 555 464 | 339 523 |  |  | 157 894 987 | 158 094 987 |
 | + | Consommation 2024 | 155 670 350 | 580 181 |  |  |  | 156 250 531 |
-| 04.06 – Entretien et équipements des forces aériennes | Prévision LFI 2024 | 2 380 355 288 | 127 261 670 |  |  | 2 507 616 958 | 2 577 843 895 |
+| › 04.06 – Entretien et équipements des forces aériennes | Prévision LFI 2024 | 2 380 355 288 | 127 261 670 |  |  | 2 507 616 958 | 2 577 843 895 |
 | + | Consommation 2024 | 2 604 293 892 | 106 012 768 | 417 661 |  |  | 2 710 724 322 |
-| 04.09 – Service industriel aéronautique (SIAé) | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 04.09 – Service industriel aéronautique (SIAé) | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 | 138 937 |  |  |  |  | 138 937 |
-| 04.11 – Infrastructures aériennes | Prévision LFI 2024 |  | 141 514 737 |  |  | 141 514 737 | 141 514 737 |
+| › 04.11 – Infrastructures aériennes | Prévision LFI 2024 |  | 141 514 737 |  |  | 141 514 737 | 141 514 737 |
 | + | Consommation 2024 | 44 535 060 | 103 984 609 |  |  |  | 148 519 669 |
-| 04.12 – Activités spatiales | Prévision LFI 2024 | 36 192 667 |  |  |  | 36 192 667 | 36 192 667 |
+| › 04.12 – Activités spatiales | Prévision LFI 2024 | 36 192 667 |  |  |  | 36 192 667 | 36 192 667 |
 | + | Consommation 2024 | 30 745 489 | 960 050 | 100 528 |  |  | 31 806 068 |
 | 05 – Logistique et soutien interarmées | Prévision LFI 2024 | 2 421 671 686 | 371 909 988 | 191 117 |  | 2 793 772 791 | 3 013 778 824 |
 | + | Consommation 2024 | 2 919 891 150 | 304 588 407 | 2 458 417 |  |  | 3 226 937 974 |
-| 05.11 – Infrastructures de santé | Prévision LFI 2024 |  | 65 664 007 |  |  | 65 664 007 | 65 664 007 |
+| › 05.11 – Infrastructures de santé | Prévision LFI 2024 |  | 65 664 007 |  |  | 65 664 007 | 65 664 007 |
 | + | Consommation 2024 | 10 469 452 | 23 978 347 |  |  |  | 34 447 799 |
-| 05.80 – Fonction santé | Prévision LFI 2024 | 170 132 582 | 47 430 973 | 191 117 |  | 217 754 672 | 395 684 672 |
+| › 05.80 – Fonction santé | Prévision LFI 2024 | 170 132 582 | 47 430 973 | 191 117 |  | 217 754 672 | 395 684 672 |
 | + | Consommation 2024 | 383 761 675 | 56 288 575 | 2 453 594 |  |  | 442 503 845 |
-| 05.82 – Soutien des forces par les bases de défense | Prévision LFI 2024 | 1 329 052 930 | 18 000 000 |  |  | 1 347 052 930 | 1 357 532 930 |
+| › 05.82 – Soutien des forces par les bases de défense | Prévision LFI 2024 | 1 329 052 930 | 18 000 000 |  |  | 1 347 052 930 | 1 357 532 930 |
 | + | Consommation 2024 | 1 350 390 053 | 7 439 020 | 4 823 |  |  | 1 357 833 896 |
-| 05.83 – Soutiens complémentaires | Prévision LFI 2024 | 158 961 154 |  |  |  | 158 961 154 | 158 961 154 |
+| › 05.83 – Soutiens complémentaires | Prévision LFI 2024 | 158 961 154 |  |  |  | 158 961 154 | 158 961 154 |
 | + | Consommation 2024 | 157 965 734 | 9 631 429 |  |  |  | 167 597 163 |
-| 05.84 – Service interarmées des munitions | Prévision LFI 2024 | 10 439 234 | 10 707 433 |  |  | 21 146 667 | 21 446 667 |
+| › 05.84 – Service interarmées des munitions | Prévision LFI 2024 | 10 439 234 | 10 707 433 |  |  | 21 146 667 | 21 446 667 |
 | + | Consommation 2024 | 13 295 112 | 9 537 377 |  |  |  | 22 832 489 |
-| 05.85 – Service du commissariat aux armées | Prévision LFI 2024 | 753 085 786 | 84 541 256 |  |  | 837 627 042 | 868 923 075 |
+| › 05.85 – Service du commissariat aux armées | Prévision LFI 2024 | 753 085 786 | 84 541 256 |  |  | 837 627 042 | 868 923 075 |
 | + | Consommation 2024 | 975 598 078 | 81 624 746 |  |  |  | 1 057 222 824 |
-| 05.89 – Infrastructure des soutiens | Prévision LFI 2024 |  | 145 566 319 |  |  | 145 566 319 | 145 566 319 |
+| › 05.89 – Infrastructure des soutiens | Prévision LFI 2024 |  | 145 566 319 |  |  | 145 566 319 | 145 566 319 |
 | + | Consommation 2024 | 28 411 047 | 116 088 912 |  |  |  | 144 499 959 |
 | 06 – Surcoûts liés aux opérations extérieures | Prévision LFI 2024 | 540 000 000 |  | 30 000 000 |  | 570 000 000 | 570 000 000 |
 | + | Consommation 2024 | 314 657 026 | 2 216 214 | 39 193 060 |  |  | 356 066 300 |
@@ -10091,15 +10091,15 @@ Les résultats détaillés sont les suivants :
 | + | 1 317 671 314 |  |  |  |  | 1 317 671 314 |  |  |
 | 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 150 000 000 |  |  |  |  | 150 000 000 |  | 150 000 000 |
 | + | 203 323 046 |  |  |  |  | 203 323 046 |  |  |
-| 59.01 – Surcoûts liés aux opérations extérieures | 100 000 000 |  |  |  |  | 100 000 000 |  | 100 000 000 |
+| › 59.01 – Surcoûts liés aux opérations extérieures | 100 000 000 |  |  |  |  | 100 000 000 |  | 100 000 000 |
 | + | 130 414 457 |  |  |  |  | 130 414 457 |  |  |
-| 59.02 – Surcoûts liés aux opérations intérieures | 50 000 000 |  |  |  |  | 50 000 000 |  | 50 000 000 |
+| › 59.02 – Surcoûts liés aux opérations intérieures | 50 000 000 |  |  |  |  | 50 000 000 |  | 50 000 000 |
 | + | 72 908 590 |  |  |  |  | 72 908 590 |  |  |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 505 784 654 |  |  |  |  | 505 784 654 |  | 505 784 654 |
 | + | 503 087 726 | 2 030 |  |  |  | 503 089 755 |  |  |
 | 61 – Action sociale, chômage et pensions | 300 032 382 |  |  |  |  | 300 032 382 |  | 300 032 382 |
 | + | 293 421 503 |  |  |  |  | 293 421 503 |  |  |
-| 61.01 – Actions sociales et autres politiques des ressources | 155 259 394 |  |  |  |  | 155 259 394 |  | 155 259 394 |
+| › 61.01 – Actions sociales et autres politiques des ressources | 155 259 394 |  |  |  |  | 155 259 394 |  | 155 259 394 |
 | + | 166 530 895 |  |  |  |  | 166 530 895 |  |  |
 | humaines |  |  |  |  |  |  |  |  |
 | 61.02 – Reconversion des personnels militaires - | 132 631 094 |  |  |  |  | 132 631 094 |  | 132 631 094 |
@@ -10113,9 +10113,9 @@ Les résultats détaillés sont les suivants :
 | Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | 37 486 364 |  |  |  |  | 37 486 364 |  | 37 486 364 |
 | + | 19 307 010 |  |  |  |  | 19 307 010 |  |  |
-| 63.01 – Restructurations Personnels civils | 16 760 194 |  |  |  |  | 16 760 194 |  | 16 760 194 |
+| › 63.01 – Restructurations Personnels civils | 16 760 194 |  |  |  |  | 16 760 194 |  | 16 760 194 |
 | + | 8 140 022 |  |  |  |  | 8 140 022 |  |  |
-| 63.02 – Restructurations Personnels militaires | 20 726 170 |  |  |  |  | 20 726 170 |  | 20 726 170 |
+| › 63.02 – Restructurations Personnels militaires | 20 726 170 |  |  |  |  | 20 726 170 |  | 20 726 170 |
 | + | 11 166 989 |  |  |  |  | 11 166 989 |  |  |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " | 405 942 708 |  |  |  |  | 405 942 708 |  | 405 942 708 |
 | + | 422 565 684 |  |  |  |  | 422 565 684 |  |  |
@@ -10132,7 +10132,7 @@ Les résultats détaillés sont les suivants :
 | "Reconnaissance et réparation en faveur du monde combattant" |  |  |  |  |  |  |  |  |
 | 66 – Rayonnement et contribution extérieure | 45 153 378 |  |  |  |  | 45 153 378 |  | 45 153 378 |
 | + | 133 153 657 |  |  |  |  | 133 153 657 |  |  |
-| 66.01 – Pilotage, soutien et communication - effectifs |  |  |  |  |  | 0 |  | 0 |
+| › 66.01 – Pilotage, soutien et communication - effectifs |  |  |  |  |  | 0 |  | 0 |
 | + | 6 936 939 |  |  |  |  | 6 936 939 |  |  |
 | sortants remboursés sous |  |  |  |  |  |  |  |  |
 | PMEA Mindef |  |  |  |  |  |  |  |  |
@@ -10306,7 +10306,7 @@ Les résultats détaillés sont les suivants :
 | + | 503 087 726 | 2 030 |  |  |  | 503 089 755 |  |  |
 | 61 – Action sociale, chômage et pensions | 300 032 382 |  |  |  |  | 300 032 382 |  | 300 032 382 |
 | + | 293 421 503 |  |  |  |  | 293 421 503 |  |  |
-| 61.01 – Actions sociales et autres politiques des ressources | 155 259 394 |  |  |  |  | 155 259 394 |  | 155 259 394 |
+| › 61.01 – Actions sociales et autres politiques des ressources | 155 259 394 |  |  |  |  | 155 259 394 |  | 155 259 394 |
 | + | 166 530 895 |  |  |  |  | 166 530 895 |  |  |
 | humaines |  |  |  |  |  |  |  |  |
 | 61.02 – Reconversion des personnels militaires - | 132 631 094 |  |  |  |  | 132 631 094 |  | 132 631 094 |
@@ -10320,9 +10320,9 @@ Les résultats détaillés sont les suivants :
 | Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | 37 486 364 |  |  |  |  | 37 486 364 |  | 37 486 364 |
 | + | 19 307 010 |  |  |  |  | 19 307 010 |  |  |
-| 63.01 – Restructurations Personnels civils | 16 760 194 |  |  |  |  | 16 760 194 |  | 16 760 194 |
+| › 63.01 – Restructurations Personnels civils | 16 760 194 |  |  |  |  | 16 760 194 |  | 16 760 194 |
 | + | 8 140 022 |  |  |  |  | 8 140 022 |  |  |
-| 63.02 – Restructurations Personnels militaires | 20 726 170 |  |  |  |  | 20 726 170 |  | 20 726 170 |
+| › 63.02 – Restructurations Personnels militaires | 20 726 170 |  |  |  |  | 20 726 170 |  | 20 726 170 |
 | + | 11 166 989 |  |  |  |  | 11 166 989 |  |  |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " | 405 942 708 |  |  |  |  | 405 942 708 |  | 405 942 708 |
 | + | 422 565 684 |  |  |  |  | 422 565 684 |  |  |
@@ -10339,7 +10339,7 @@ Les résultats détaillés sont les suivants :
 | "Reconnaissance et réparation en faveur du monde combattant" |  |  |  |  |  |  |  |  |
 | 66 – Rayonnement et contribution extérieure | 45 153 378 |  |  |  |  | 45 153 378 |  | 45 153 378 |
 | + | 133 153 657 |  |  |  |  | 133 153 657 |  |  |
-| 66.01 – Pilotage, soutien et communication - effectifs |  |  |  |  |  | 0 |  | 0 |
+| › 66.01 – Pilotage, soutien et communication - effectifs |  |  |  |  |  | 0 |  | 0 |
 | + | 6 936 939 |  |  |  |  | 6 936 939 |  |  |
 | sortants remboursés sous |  |  |  |  |  |  |  |  |
 | PMEA Mindef |  |  |  |  |  |  |  |  |
@@ -10411,13 +10411,13 @@ Les résultats détaillés sont les suivants :
 | + |  | 126 513 518 | 39 084 189 | 20 000 |  |  |  | 165 617 708 |
 | 06 – Politiques des ressources humaines |  | 207 464 579 |  | 40 000 |  | 207 504 579 |  | 207 504 579 |
 | + |  | 195 177 497 | 114 458 | 5 883 459 |  |  |  | 201 175 414 |
-| 06.03 – Reconversion 39 106 735 40 000 27 391 364 114 458 |  |  |  |  |  | 39 146 735 |  | 39 146 735 27 505 822 |
-| 06.04 – Action sociale et inclusion 134 668 957 143 000 097 5 883 459 |  |  |  |  |  | 134 668 957 |  | 134 668 957 148 883 556 |
-| 06.05 – Ressources humaines 33 688 887 civiles 24 786 036 |  |  |  |  |  | 33 688 887 |  | 33 688 887 24 786 036 |
+| › 06.03 – Reconversion 39 106 735 40 000 27 391 364 114 458 |  |  |  |  |  | 39 146 735 |  | 39 146 735 27 505 822 |
+| › 06.04 – Action sociale et inclusion 134 668 957 143 000 097 5 883 459 |  |  |  |  |  | 134 668 957 |  | 134 668 957 148 883 556 |
+| › 06.05 – Ressources humaines 33 688 887 civiles 24 786 036 |  |  |  |  |  | 33 688 887 |  | 33 688 887 24 786 036 |
 | 08 – Politique culturelle et éducative |  | 41 711 768 | 29 380 558 | 1 060 000 |  | 72 152 326 |  | 72 152 326 |
 | + |  | 38 110 599 | 700 000 | 1 117 511 | 3 341 387 |  |  | 43 269 497 |
-| 08.01 – Actions culturelles et mise 36 721 013 29 380 558 1 060 000 en valeur du patrimoine 33 133 889 1 117 511 3 341 387 |  |  |  |  |  | 67 161 571 |  | 67 161 571 37 592 787 |
-| 08.02 – Gestion et communication 4 990 755 des archives historiques de la 4 976 710 700 000 défense |  |  |  |  |  | 4 990 755 |  | 4 990 755 5 676 710 |
+| › 08.01 – Actions culturelles et mise 36 721 013 29 380 558 1 060 000 en valeur du patrimoine 33 133 889 1 117 511 3 341 387 |  |  |  |  |  | 67 161 571 |  | 67 161 571 37 592 787 |
+| › 08.02 – Gestion et communication 4 990 755 des archives historiques de la 4 976 710 700 000 défense |  |  |  |  |  | 4 990 755 |  | 4 990 755 5 676 710 |
 | 10 – Restructurations |  | 801 655 | 4 700 000 | 5 387 163 |  | 10 888 818 |  | 10 888 818 |
 | + |  | 5 260 748 | 1 156 035 | 5 437 614 |  |  |  | 11 854 397 |
 | 11 – Pilotage, soutien et communication |  | 339 805 630 | 20 720 001 |  |  | 360 525 631 |  | 360 525 631 |
@@ -10430,11 +10430,11 @@ Les résultats détaillés sont les suivants :
 | 50.02 – Renseignement de 146 478 536 sécurité et de défense 142 447 763 |  |  |  |  |  | 146 478 536 |  | 146 478 536 142 447 763 |
 | 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 26 131 873 |  |  |  |  | 26 131 873 |  | 26 131 873 |
 | + | 26 416 465 |  |  |  |  |  |  | 26 416 465 |
-| 51.01 – DGRIS / Administration 26 131 873 centrale 26 416 465 |  |  |  |  |  | 26 131 873 |  | 26 131 873 26 416 465 |
+| › 51.01 – DGRIS / Administration 26 131 873 centrale 26 416 465 |  |  |  |  |  | 26 131 873 |  | 26 131 873 26 416 465 |
 | 52 – Relations internationales | 73 896 249 |  |  |  |  | 73 896 249 |  | 73 896 249 |
 | + | 96 349 633 |  |  |  |  |  |  | 96 349 633 |
-| 52.01 – DGA / Soutien aux 5 993 170 exportations 17 624 226 |  |  |  |  |  | 5 993 170 |  | 5 993 170 17 624 226 |
-| 52.02 – DGRIS / Diplomatie de 67 903 079 défense 78 725 407 |  |  |  |  |  | 67 903 079 |  | 67 903 079 78 725 407 |
+| › 52.01 – DGA / Soutien aux 5 993 170 exportations 17 624 226 |  |  |  |  |  | 5 993 170 |  | 5 993 170 17 624 226 |
+| › 52.02 – DGRIS / Diplomatie de 67 903 079 défense 78 725 407 |  |  |  |  |  | 67 903 079 |  | 67 903 079 78 725 407 |
 | 53 – Préparation et conduite des opérations d'armement - | 2 413 571 628 |  |  |  |  | 2 413 571 628 |  | 2 413 571 628 |
 | + | 2 313 134 121 |  |  |  |  |  |  | 2 313 134 121 |
 | Personnel travaillant pour le programme "Équipement des forces " |  |  |  |  |  |  |  |  |
@@ -10505,7 +10505,7 @@ Les résultats détaillés sont les suivants :
 | + | 492 921 856 |  |  |  |  |  |  | 492 921 856 |
 | 61 – Action sociale, chômage et pensions | 282 769 332 |  |  |  |  |  | 282 769 332 | 282 769 332 |
 | + | 295 536 993 |  |  |  |  |  |  | 295 536 993 |
-| 61.01 – Actions sociales et autres politiques des ressources | 151 656 366 |  |  |  |  |  | 151 656 366 | 151 656 366 |
+| › 61.01 – Actions sociales et autres politiques des ressources | 151 656 366 |  |  |  |  |  | 151 656 366 | 151 656 366 |
 | + | 162 258 453 |  |  |  |  |  |  | 162 258 453 |
 | humaines |  |  |  |  |  |  |  |  |
 | 61.02 – Reconversion des personnels militaires - | 120 250 985 |  |  |  |  |  | 120 250 985 | 120 250 985 |
@@ -10519,9 +10519,9 @@ Les résultats détaillés sont les suivants :
 | Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | 52 523 568 |  |  |  |  |  | 52 523 568 | 52 523 568 |
 | + | 24 888 473 |  |  |  |  |  |  | 24 888 473 |
-| 63.01 – Restructurations Personnels civils | 24 393 568 |  |  |  |  |  | 24 393 568 | 24 393 568 |
+| › 63.01 – Restructurations Personnels civils | 24 393 568 |  |  |  |  |  | 24 393 568 | 24 393 568 |
 | + | 8 427 146 |  |  |  |  |  |  | 8 427 146 |
-| 63.02 – Restructurations Personnels militaires | 28 130 000 |  |  |  |  |  | 28 130 000 | 28 130 000 |
+| › 63.02 – Restructurations Personnels militaires | 28 130 000 |  |  |  |  |  | 28 130 000 | 28 130 000 |
 | + | 16 461 327 |  |  |  |  |  |  | 16 461 327 |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " | 396 900 004 |  |  |  |  |  | 396 900 004 | 396 900 004 |
 | + | 415 784 520 |  |  |  |  |  |  | 415 784 520 |
@@ -10538,7 +10538,7 @@ Les résultats détaillés sont les suivants :
 | "Reconnaissance et réparation en faveur du monde combattant" |  |  |  |  |  |  |  |  |
 | 66 – Rayonnement et contribution extérieure | 42 701 347 |  |  |  |  |  | 42 701 347 | 42 701 347 |
 | + | 106 209 402 |  |  |  |  |  |  | 106 209 402 |
-| 66.01 – Pilotage, soutien et communication - effectifs |  |  |  |  |  |  | 0 | 0 |
+| › 66.01 – Pilotage, soutien et communication - effectifs |  |  |  |  |  |  | 0 | 0 |
 | + | 3 210 010 |  |  |  |  |  |  | 3 210 010 |
 | sortants remboursés sous |  |  |  |  |  |  |  |  |
 | PMEA Mindef |  |  |  |  |  |  |  |  |
@@ -10602,7 +10602,7 @@ Les résultats détaillés sont les suivants :
 | + |  | 113 456 709 | 33 938 744 | 20 000 |  |  |  | 147 415 453 |
 | 06 – Politiques des ressources humaines |  | 198 404 194 |  | 40 000 |  |  | 198 444 194 | 198 444 194 |
 | + |  | 179 096 265 | 64 575 | 5 891 059 |  |  |  | 185 051 899 |
-| 06.03 – Reconversion |  | 37 314 321 |  | 40 000 |  |  | 37 354 321 | 37 354 321 |
+| › 06.03 – Reconversion |  | 37 314 321 |  | 40 000 |  |  | 37 354 321 | 37 354 321 |
 | + |  | 28 778 124 | 64 575 |  |  |  |  | 28 842 699 |
 | Consommation 2024 |  |  |  |  |  |  |  |  |
 | 06.04 – Action sociale et inclusion |  | 134 895 041 |  |  |  |  | 134 895 041 | 134 895 041 |
@@ -10611,9 +10611,9 @@ Les résultats détaillés sont les suivants :
 | + |  | 23 152 077 |  | 7 600 |  |  |  | 23 159 677 |
 | 08 – Politique culturelle et éducative |  | 42 361 013 | 35 423 053 | 1 060 000 |  |  | 78 844 066 | 78 844 066 |
 | + |  | 38 791 790 | 129 781 | 1 006 939 | 10 291 609 |  |  | 50 220 119 |
-| 08.01 – Actions culturelles et mise en valeur du patrimoine |  | 36 721 013 | 35 423 053 | 1 060 000 |  |  | 73 204 066 | 73 204 066 |
+| › 08.01 – Actions culturelles et mise en valeur du patrimoine |  | 36 721 013 | 35 423 053 | 1 060 000 |  |  | 73 204 066 | 73 204 066 |
 | + |  | 33 227 861 |  | 1 006 939 | 10 291 609 |  |  | 44 526 408 |
-| 08.02 – Gestion et communication des archives historiques de la |  | 5 640 000 |  |  |  |  | 5 640 000 | 5 640 000 |
+| › 08.02 – Gestion et communication des archives historiques de la |  | 5 640 000 |  |  |  |  | 5 640 000 | 5 640 000 |
 | + |  | 5 563 930 | 129 781 |  |  |  |  | 5 693 710 |
 | défense |  |  |  |  |  |  |  |  |
 | 10 – Restructurations |  | 801 655 | 4 848 807 | 5 147 007 |  |  | 10 797 469 | 10 797 469 |
@@ -10630,13 +10630,13 @@ Les résultats détaillés sont les suivants :
 | + | 142 447 763 |  |  |  |  |  |  | 142 447 763 |
 | 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 26 131 873 |  |  |  |  |  | 26 131 873 | 26 131 873 |
 | + | 26 416 465 |  |  |  |  |  |  | 26 416 465 |
-| 51.01 – DGRIS / Administration centrale | 26 131 873 |  |  |  |  |  | 26 131 873 | 26 131 873 |
+| › 51.01 – DGRIS / Administration centrale | 26 131 873 |  |  |  |  |  | 26 131 873 | 26 131 873 |
 | + | 26 416 465 |  |  |  |  |  |  | 26 416 465 |
 | 52 – Relations internationales | 73 896 249 |  |  |  |  | 73 896 249 |  | 73 896 249 |
 | + | 96 349 633 |  |  |  |  |  |  | 96 349 633 |
-| 52.01 – DGA / Soutien aux exportations | 5 993 170 |  |  |  |  |  | 5 993 170 | 5 993 170 |
+| › 52.01 – DGA / Soutien aux exportations | 5 993 170 |  |  |  |  |  | 5 993 170 | 5 993 170 |
 | + | 17 624 226 |  |  |  |  |  |  | 17 624 226 |
-| 52.02 – DGRIS / Diplomatie de défense | 67 903 079 |  |  |  |  |  | 67 903 079 | 67 903 079 |
+| › 52.02 – DGRIS / Diplomatie de défense | 67 903 079 |  |  |  |  |  | 67 903 079 | 67 903 079 |
 | + | 78 725 407 |  |  |  |  |  |  | 78 725 407 |
 | 53 – Préparation et conduite des opérations d'armement - | 2 413 571 628 |  |  |  |  |  | 2 413 571 628 | 2 413 571 628 |
 | + | 2 313 134 121 |  |  |  |  |  |  | 2 313 134 121 |
@@ -10710,7 +10710,7 @@ Les résultats détaillés sont les suivants :
 | + | 492 921 856 |  |  |  |  |  |  | 492 921 856 |
 | 61 – Action sociale, chômage et pensions | 282 769 332 |  |  |  |  |  | 282 769 332 | 282 769 332 |
 | + | 295 536 993 |  |  |  |  |  |  | 295 536 993 |
-| 61.01 – Actions sociales et autres politiques des ressources | 151 656 366 |  |  |  |  |  | 151 656 366 | 151 656 366 |
+| › 61.01 – Actions sociales et autres politiques des ressources | 151 656 366 |  |  |  |  |  | 151 656 366 | 151 656 366 |
 | + | 162 258 453 |  |  |  |  |  |  | 162 258 453 |
 | humaines |  |  |  |  |  |  |  |  |
 | 61.02 – Reconversion des personnels militaires - | 120 250 985 |  |  |  |  | 120 250 985 |  | 120 250 985 |
@@ -10724,9 +10724,9 @@ Les résultats détaillés sont les suivants :
 | Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | 52 523 568 |  |  |  |  | 52 523 568 |  | 52 523 568 |
 | + | 24 888 473 |  |  |  |  |  |  | 24 888 473 |
-| 63.01 – Restructurations Personnels civils | 24 393 568 |  |  |  |  | 24 393 568 |  | 24 393 568 |
+| › 63.01 – Restructurations Personnels civils | 24 393 568 |  |  |  |  | 24 393 568 |  | 24 393 568 |
 | + | 8 427 146 |  |  |  |  |  |  | 8 427 146 |
-| 63.02 – Restructurations Personnels militaires | 28 130 000 |  |  |  |  | 28 130 000 |  | 28 130 000 |
+| › 63.02 – Restructurations Personnels militaires | 28 130 000 |  |  |  |  | 28 130 000 |  | 28 130 000 |
 | + | 16 461 327 |  |  |  |  |  |  | 16 461 327 |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " | 396 900 004 |  |  |  |  | 396 900 004 |  | 396 900 004 |
 | + | 415 784 520 |  |  |  |  |  |  | 415 784 520 |
@@ -10743,7 +10743,7 @@ Les résultats détaillés sont les suivants :
 | "Reconnaissance et réparation en faveur du monde combattant" |  |  |  |  |  |  |  |  |
 | 66 – Rayonnement et contribution extérieure | 42 701 347 |  |  |  |  | 42 701 347 |  | 42 701 347 |
 | + | 106 209 402 |  |  |  |  |  |  | 106 209 402 |
-| 66.01 – Pilotage, soutien et communication - effectifs |  |  |  |  |  | 0 |  | 0 |
+| › 66.01 – Pilotage, soutien et communication - effectifs |  |  |  |  |  | 0 |  | 0 |
 | + | 3 210 010 |  |  |  |  |  |  | 3 210 010 |
 | sortants remboursés sous |  |  |  |  |  |  |  |  |
 | PMEA Mindef |  |  |  |  |  |  |  |  |
@@ -11079,9 +11079,9 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 | + | 27 661 167 |  | 27 661 167 | 27 661 167 |  | 27 661 167 |
 | 52 – Relations internationales | 78 951 964 |  | 78 951 964 | 78 951 964 |  | 78 951 964 |
 | + | 101 123 599 |  | 101 123 599 | 101 123 599 |  | 101 123 599 |
-| 52.01 – DGA / Soutien aux exportations | 6 553 121 |  | 6 553 121 | 6 553 121 |  | 6 553 121 |
+| › 52.01 – DGA / Soutien aux exportations | 6 553 121 |  | 6 553 121 | 6 553 121 |  | 6 553 121 |
 | + | 18 047 283 |  | 18 047 283 | 18 047 283 |  | 18 047 283 |
-| 52.02 – DGRIS / Diplomatie de défense | 72 398 843 |  | 72 398 843 | 72 398 843 |  | 72 398 843 |
+| › 52.02 – DGRIS / Diplomatie de défense | 72 398 843 |  | 72 398 843 | 72 398 843 |  | 72 398 843 |
 | + | 83 076 317 |  | 83 076 317 | 83 076 317 |  | 83 076 317 |
 | 53 – Préparation et conduite des opérations d'armement - Personnel | 2 416 017 025 |  | 2 416 017 025 | 2 416 017 025 |  | 2 416 017 025 |
 | + | 2 372 628 101 |  | 2 372 628 101 | 2 372 628 101 |  | 2 372 628 101 |
@@ -11179,7 +11179,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 | "Reconnaissance et réparation en faveur du monde combattant" |  |  |  |  |  |  |
 | 66 – Rayonnement et contribution extérieure | 45 153 378 |  | 45 153 378 | 45 153 378 |  | 45 153 378 |
 | + | 133 153 657 |  | 133 153 657 | 133 153 657 |  | 133 153 657 |
-| 66.01 – Pilotage, soutien et communication - effectifs sortants |  |  | 0 |  |  | 0 |
+| › 66.01 – Pilotage, soutien et communication - effectifs sortants |  |  | 0 |  |  | 0 |
 | + | 6 936 939 |  | 6 936 939 | 6 936 939 |  | 6 936 939 |
 | remboursés sous PMEA Mindef |  |  |  |  |  |  |
 | 66.02 – Pilotage, soutien et communication - effectifs sortants non | 15 860 280 |  | 15 860 280 | 15 860 280 |  | 15 860 280 |
@@ -11595,32 +11595,32 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | › 57.01 – Ressources humaines des forces aériennes | 34 492,71 | 34 424,40 |
 | › 57.02 – Service industriel aéronautique(SIAé) | 4 808,87 | 4 933,35 |
 | 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | 40 114,84 | 38 212,34 |
-| 58.01 – Fonction pétrolière et énergies alternatives | 2 079,57 | 2 034,06 |
-| 58.02 – Logistique et soutien interarmées / CICoS | 621,36 | 649,24 |
-| 58.04 – Service interarmées des munitions | 1 364,35 | 1 318,07 |
-| 58.05 – Service du commissariat des armées | 21 304,13 | 19 905,86 |
-| 58.06 – Fonction santé | 14 745,43 | 14 305,11 |
+| › 58.01 – Fonction pétrolière et énergies alternatives | 2 079,57 | 2 034,06 |
+| › 58.02 – Logistique et soutien interarmées / CICoS | 621,36 | 649,24 |
+| › 58.04 – Service interarmées des munitions | 1 364,35 | 1 318,07 |
+| › 58.05 – Service du commissariat des armées | 21 304,13 | 19 905,86 |
+| › 58.06 – Fonction santé | 14 745,43 | 14 305,11 |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 6 516,64 | 6 383,30 |
 | 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | 615,01 | 558,11 |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | 5 235,08 | 5 192,26 |
-| 64.01 – Personnel du SGA employeur | 3 598,27 | 3 628,38 |
-| 64.07 – Personnel de l'action sociale | 1 006,12 | 945,28 |
-| 64.08 – Personnel de l'agence de reconversion de la Défense | 630,69 | 618,60 |
+| › 64.01 – Personnel du SGA employeur | 3 598,27 | 3 628,38 |
+| › 64.07 – Personnel de l'action sociale | 1 006,12 | 945,28 |
+| › 64.08 – Personnel de l'agence de reconversion de la Défense | 630,69 | 618,60 |
 | 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | 2 802,14 | 2 475,80 |
 | 66 – Rayonnement et contribution extérieure | 971,57 | 741,14 |
-| 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 300,41 | 186,52 |
-| 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 289,18 | 227,71 |
-| 66.04 – Pilotage, soutien et communication - Présidence de la République | 68,53 | 70,08 |
-| 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | 313,45 | 256,83 |
+| › 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 300,41 | 186,52 |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 289,18 | 227,71 |
+| › 66.04 – Pilotage, soutien et communication - Présidence de la République | 68,53 | 70,08 |
+| › 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | 313,45 | 256,83 |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 1 031,49 | 7 134,78 |
-| 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | 342,12 | 300,08 |
-| 67.02 – Contrôle général des armées | 162,95 | 163,15 |
-| 67.03 – Direction Générale du Numérique | 58,75 | 6 249,47 |
-| 67.04 – Délégation à l'Information et la Communication de la Défense | 115,32 | 119,82 |
-| 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 56,62 | 55,75 |
-| 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 103,57 | 91,47 |
-| 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 28,23 | 30,64 |
-| 67.08 – Agence ministérielle de l'intelligence artificielle de Défense | 163,93 | 124,40 |
+| › 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | 342,12 | 300,08 |
+| › 67.02 – Contrôle général des armées | 162,95 | 163,15 |
+| › 67.03 – Direction Générale du Numérique | 58,75 | 6 249,47 |
+| › 67.04 – Délégation à l'Information et la Communication de la Défense | 115,32 | 119,82 |
+| › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 56,62 | 55,75 |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 103,57 | 91,47 |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 28,23 | 30,64 |
+| › 67.08 – Agence ministérielle de l'intelligence artificielle de Défense | 163,93 | 124,40 |
 | Total | 271 116,69 | 266 701,17 |
 | Transferts en gestion |  | \+4,42 |
 <!-- /tableau -->
@@ -15864,71 +15864,71 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2025 une au
 | + | Consommation 2025 | 4 313 024 | 203 319 125 | 22 230 853 | 229 863 001 |  |
 | 09 – Engagement et combat | Prévision LFI 2025 | 8 799 012 738 | 9 913 627 857 | 350 559 906 | 19 063 200 501 | 19 063 200 501 |
 | + | Consommation 2025 | 1 476 175 547 | 8 276 959 619 | 55 147 785 | 9 808 282 951 |  |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2025 | 9 635 000 | 13 395 000 | 470 000 | 23 500 000 | 23 500 000 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2025 | 9 635 000 | 13 395 000 | 470 000 | 23 500 000 | 23 500 000 |
 | + | Consommation 2025 | 543 451 | 1 233 140 |  | 1 776 591 |  |
-| 09.59 – Frapper à distance - RAFALE | Prévision LFI 2025 | 149 950 800 | 915 137 200 | 20 288 000 | 1 085 376 000 | 1 085 376 000 |
+| › 09.59 – Frapper à distance - RAFALE | Prévision LFI 2025 | 149 950 800 | 915 137 200 | 20 288 000 | 1 085 376 000 | 1 085 376 000 |
 | + | Consommation 2025 | 93 982 801 | 789 296 447 |  | 883 279 248 |  |
-| 09.61 – Frapper à distance - Autres opérations | Prévision LFI 2025 | 121 640 729 | 303 584 490 | 8 678 066 | 433 903 285 | 433 903 285 |
+| › 09.61 – Frapper à distance - Autres opérations | Prévision LFI 2025 | 121 640 729 | 303 584 490 | 8 678 066 | 433 903 285 | 433 903 285 |
 | + | Consommation 2025 | 202 864 309 | 156 112 727 | 111 476 | 359 088 512 |  |
-| 09.62 – Frapper à distance - SCAF | Prévision LFI 2025 | 813 600 000 |  |  | 813 600 000 | 813 600 000 |
+| › 09.62 – Frapper à distance - SCAF | Prévision LFI 2025 | 813 600 000 |  |  | 813 600 000 | 813 600 000 |
 | + | Consommation 2025 | 28 124 224 | 30 922 922 |  | 59 047 146 |  |
-| 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2025 | 7 176 356 284 | 2 869 662 536 | 204 969 380 | 10 250 988 200 | 10 250 988 200 |
+| › 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2025 | 7 176 356 284 | 2 869 662 536 | 204 969 380 | 10 250 988 200 | 10 250 988 200 |
 | + | Consommation 2025 | 220 993 730 | 4 873 254 162 |  | 5 094 247 892 |  |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 127 716 |  |  | 127 716 |  |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | Prévision LFI 2025 | 24 825 | 461 745 | 9 930 | 496 500 | 496 500 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | Prévision LFI 2025 | 24 825 | 461 745 | 9 930 | 496 500 | 496 500 |
 | + | Consommation 2025 | 1 385 289 | 25 978 518 |  | 27 363 806 |  |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 29 646 347 | 4 158 504 |  | 33 804 851 |  |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2025 | 150 700 000 | 897 900 000 | 21 400 000 | 1 070 000 000 | 1 070 000 000 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2025 | 150 700 000 | 897 900 000 | 21 400 000 | 1 070 000 000 | 1 070 000 000 |
 | + | Consommation 2025 | 74 313 333 | 4 418 640 |  | 78 731 973 |  |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 35 448 | 263 724 |  | 299 172 |  |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI 2025 | 3 026 000 | 985 574 000 | 14 000 000 | 1 002 600 000 | 1 002 600 000 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI 2025 | 3 026 000 | 985 574 000 | 14 000 000 | 1 002 600 000 | 1 002 600 000 |
 | + | Consommation 2025 | 114 435 731 | 799 434 742 |  | 913 870 473 |  |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2025 | 227 197 800 | 260 391 400 | 9 950 800 | 497 540 000 | 497 540 000 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2025 | 227 197 800 | 260 391 400 | 9 950 800 | 497 540 000 | 497 540 000 |
 | + | Consommation 2025 | 258 308 580 | 196 473 482 | 54 017 676 | 508 799 738 |  |
-| 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI 2025 | 13 440 000 | 322 560 000 |  | 336 000 000 | 336 000 000 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI 2025 | 13 440 000 | 322 560 000 |  | 336 000 000 | 336 000 000 |
 | + | Consommation 2025 | 127 776 153 | 471 219 070 | 42 000 | 599 037 222 |  |
-| 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI 2025 | 20 700 000 | 46 920 000 | 1 380 000 | 69 000 000 | 69 000 000 |
+| › 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI 2025 | 20 700 000 | 46 920 000 | 1 380 000 | 69 000 000 | 69 000 000 |
 | + | Consommation 2025 | 48 009 606 | 5 283 939 |  | 53 293 545 |  |
-| 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2025 | 14 630 000 | 79 066 116 | 1 912 165 | 95 608 281 | 95 608 281 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2025 | 14 630 000 | 79 066 116 | 1 912 165 | 95 608 281 | 95 608 281 |
 | + | Consommation 2025 | 74 920 307 | 174 381 003 |  | 249 301 309 |  |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2025 |  | 95 626 670 | 1 951 565 | 97 578 235 | 97 578 235 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2025 |  | 95 626 670 | 1 951 565 | 97 578 235 | 97 578 235 |
 | + | Consommation 2025 |  |  |  | 0 |  |
-| 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 11 907 | 22 162 | 201 633 | 235 702 |  |
-| 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2025 | 40 536 300 | 1 252 773 700 | 26 200 000 | 1 319 510 000 | 1 319 510 000 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2025 | 40 536 300 | 1 252 773 700 | 26 200 000 | 1 319 510 000 | 1 319 510 000 |
 | + | Consommation 2025 | 3 159 307 | 882 863 | 775 000 | 4 817 170 |  |
-| 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2025 | 19 575 000 | 46 575 000 | 1 350 000 | 67 500 000 | 67 500 000 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2025 | 19 575 000 | 46 575 000 | 1 350 000 | 67 500 000 | 67 500 000 |
 | + | Consommation 2025 | 107 417 826 | 4 239 029 |  | 111 656 854 |  |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 82 648 102 | 1 644 961 |  | 84 293 063 |  |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI 2025 | 38 000 000 | 1 824 000 000 | 38 000 000 | 1 900 000 000 | 1 900 000 000 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI 2025 | 38 000 000 | 1 824 000 000 | 38 000 000 | 1 900 000 000 | 1 900 000 000 |
 | + | Consommation 2025 | 7 471 380 | 737 739 587 |  | 745 210 967 |  |
 | 10 – Protection et sauvegarde | Prévision LFI 2025 | 245 736 331 | 1 402 542 596 | 33 480 387 | 1 681 759 314 | 1 681 759 314 |
 | + | Consommation 2025 | 395 763 537 | 643 917 561 | 176 000 | 1 039 857 098 |  |
-| 10.74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - SECOIA | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 10.74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - SECOIA | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 4 074 021 | 6 933 804 |  | 11 007 825 |  |
-| 10.75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Patrouilleur futur | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 10.75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Patrouilleur futur | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 1 593 847 | 15 896 976 |  | 17 490 822 |  |
-| 10.76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Missiles | Prévision LFI 2025 | 93 378 000 | 490 506 000 | 11 916 000 | 595 800 000 | 595 800 000 |
+| › 10.76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Missiles | Prévision LFI 2025 | 93 378 000 | 490 506 000 | 11 916 000 | 595 800 000 | 595 800 000 |
 | + | Consommation 2025 | 210 849 755 | 2 793 580 | 9 000 | 213 652 334 |  |
-| 10.77 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - AVSIMAR | Prévision LFI 2025 | 108 000 | 432 000 |  | 540 000 | 540 000 |
+| › 10.77 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - AVSIMAR | Prévision LFI 2025 | 108 000 | 432 000 |  | 540 000 | 540 000 |
 | + | Consommation 2025 | 67 363 036 | 258 416 410 |  | 325 779 446 |  |
-| 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | Prévision LFI 2025 | 3 441 800 | 542 173 200 | 11 135 000 | 556 750 000 | 556 750 000 |
+| › 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | Prévision LFI 2025 | 3 441 800 | 542 173 200 | 11 135 000 | 556 750 000 | 556 750 000 |
 | + | Consommation 2025 | 8 421 587 | 47 644 040 |  | 56 065 627 |  |
-| 10.80 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens – Alerte Avancée | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 10.80 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens – Alerte Avancée | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 |  |  |  | 0 |  |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 1 305 978 | 104 512 909 | 153 000 | 105 971 888 |  |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI 2025 | 141 608 531 | 369 431 396 | 10 429 387 | 521 469 314 | 521 469 314 |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI 2025 | 141 608 531 | 369 431 396 | 10 429 387 | 521 469 314 | 521 469 314 |
 | + | Consommation 2025 | 91 671 296 | 174 745 875 |  | 266 417 172 |  |
-| 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 3 286 469 | -1 492 |  | 3 284 976 |  |
-| 10.88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | Prévision LFI 2025 | 7 200 000 |  |  | 7 200 000 | 7 200 000 |
+| › 10.88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | Prévision LFI 2025 | 7 200 000 |  |  | 7 200 000 | 7 200 000 |
 | + | Consommation 2025 | 168 316 | 319 458 |  | 487 774 |  |
-| 10.89 – Assurer la protection des forces et des sites - LAD | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 10.89 – Assurer la protection des forces et des sites - LAD | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 7 029 233 | 32 656 001 | 14 000 | 39 699 234 |  |
 | 11 – Préparation et conduite des opérations d'armement | Prévision LFI 2025 | 219 874 400 | 96 080 200 | 3 695 400 | 319 650 000 | 374 155 016 |
 | + | Consommation 2025 | 303 130 326 | 63 908 308 | 4 313 114 | 371 351 748 |  |
@@ -15981,161 +15981,161 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2025 une au
 | + | Consommation 2025 | 1 509 046 | 995 590 489 |  | 997 099 535 |  |
 | 07 – Commandement et maîtrise de l'information | Prévision LFI 2025 | 763 479 421 | 2 356 434 123 | 61 254 739 | 3 181 168 283 | 3 198 568 283 |
 | + | Consommation 2025 | 956 553 906 | 1 450 652 258 | 17 966 896 | 2 425 173 060 |  |
-| 07.22 – Commander et conduire - Hébergerment-Cloud | Prévision LFI 2025 |  | 1 839 230 | 37 536 | 1 876 766 | 1 876 766 |
+| › 07.22 – Commander et conduire - Hébergerment-Cloud | Prévision LFI 2025 |  | 1 839 230 | 37 536 | 1 876 766 | 1 876 766 |
 | + | Consommation 2025 |  |  |  | 0 |  |
-| 07.23 – Commander et conduire - ARTEMIS IA | Prévision LFI 2025 | 8 645 697 | 33 718 221 | 864 571 | 43 228 489 | 43 228 489 |
+| › 07.23 – Commander et conduire - ARTEMIS IA | Prévision LFI 2025 | 8 645 697 | 33 718 221 | 864 571 | 43 228 489 | 43 228 489 |
 | + | Consommation 2025 | 9 488 165 | 18 732 785 |  | 28 220 950 |  |
-| 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | Prévision LFI 2025 | 62 509 805 | 245 832 065 | 6 075 766 | 314 417 636 | 314 417 636 |
+| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | Prévision LFI 2025 | 62 509 805 | 245 832 065 | 6 075 766 | 314 417 636 | 314 417 636 |
 | + | Consommation 2025 | 58 984 977 | 175 076 712 | 51 517 | 234 113 206 |  |
-| 07.25 – Commander et conduire - Système d'information TERRE | Prévision LFI 2025 | 7 314 815 | 47 151 362 | 1 111 553 | 55 577 730 | 55 577 730 |
+| › 07.25 – Commander et conduire - Système d'information TERRE | Prévision LFI 2025 | 7 314 815 | 47 151 362 | 1 111 553 | 55 577 730 | 55 577 730 |
 | + | Consommation 2025 | 45 295 933 | 4 129 063 |  | 49 424 996 |  |
-| 07.27 – Commander et conduire - Géographie numérique | Prévision LFI 2025 | 47 678 916 | 28 272 628 | 642 559 | 76 594 103 | 76 594 103 |
+| › 07.27 – Commander et conduire - Géographie numérique | Prévision LFI 2025 | 47 678 916 | 28 272 628 | 642 559 | 76 594 103 | 76 594 103 |
 | + | Consommation 2025 | 51 078 204 | 240 933 | 6 000 000 | 57 319 137 |  |
-| 07.28 – Commander et conduire - Autres opérations | Prévision LFI 2025 | 11 806 067 | 82 650 844 | 1 927 692 | 96 384 603 | 96 384 603 |
+| › 07.28 – Commander et conduire - Autres opérations | Prévision LFI 2025 | 11 806 067 | 82 650 844 | 1 927 692 | 96 384 603 | 96 384 603 |
 | + | Consommation 2025 | 23 258 997 | 42 067 510 |  | 65 326 506 |  |
-| 07.29 – Commander et conduire - Système d'information des armées (SIA) | Prévision LFI 2025 | 36 612 584 | 65 236 722 | 2 078 558 | 103 927 864 | 103 927 864 |
+| › 07.29 – Commander et conduire - Système d'information des armées (SIA) | Prévision LFI 2025 | 36 612 584 | 65 236 722 | 2 078 558 | 103 927 864 | 103 927 864 |
 | + | Consommation 2025 | 56 383 785 | 24 914 340 |  | 81 298 125 |  |
-| 07.30 – Communiquer - Cyber | Prévision LFI 2025 | 46 774 641 | 175 930 336 | 4 545 000 | 227 249 977 | 227 249 977 |
+| › 07.30 – Communiquer - Cyber | Prévision LFI 2025 | 46 774 641 | 175 930 336 | 4 545 000 | 227 249 977 | 227 249 977 |
 | + | Consommation 2025 | 64 834 563 | 63 246 590 |  | 128 081 152 |  |
-| 07.35 – Communiquer - Autres opérations | Prévision LFI 2025 | 118 360 665 | 70 708 709 | 2 995 539 | 192 064 913 | 192 064 913 |
+| › 07.35 – Communiquer - Autres opérations | Prévision LFI 2025 | 118 360 665 | 70 708 709 | 2 995 539 | 192 064 913 | 192 064 913 |
 | + | Consommation 2025 | 98 814 879 | 69 405 681 |  | 168 220 560 |  |
-| 07.36 – Communiquer - CONTACT | Prévision LFI 2025 | 23 225 541 | 247 821 351 | 5 531 566 | 276 578 458 | 276 578 458 |
+| › 07.36 – Communiquer - CONTACT | Prévision LFI 2025 | 23 225 541 | 247 821 351 | 5 531 566 | 276 578 458 | 276 578 458 |
 | + | Consommation 2025 | 53 799 296 | 134 004 706 | 366 393 | 188 170 395 |  |
-| 07.37 – Communiquer - DESCARTES | Prévision LFI 2025 |  | 86 790 417 | 1 614 869 | 88 405 286 | 88 405 286 |
+| › 07.37 – Communiquer - DESCARTES | Prévision LFI 2025 |  | 86 790 417 | 1 614 869 | 88 405 286 | 88 405 286 |
 | + | Consommation 2025 | 37 659 946 | 68 018 252 |  | 105 678 199 |  |
-| 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI 2025 | 6 468 148 | 9 801 340 | 332 030 | 16 601 518 | 16 601 518 |
+| › 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI 2025 | 6 468 148 | 9 801 340 | 332 030 | 16 601 518 | 16 601 518 |
 | + | Consommation 2025 | 8 775 115 | 1 683 649 |  | 10 458 764 |  |
-| 07.43 – Espace - Communiquer - Moyens de communication satellitaire | Prévision LFI 2025 | 140 474 289 | 237 767 148 | 7 719 213 | 385 960 650 | 396 760 650 |
+| › 07.43 – Espace - Communiquer - Moyens de communication satellitaire | Prévision LFI 2025 | 140 474 289 | 237 767 148 | 7 719 213 | 385 960 650 | 396 760 650 |
 | + | Consommation 2025 | 239 657 313 | 156 116 078 | 2 849 750 | 398 623 141 |  |
-| 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | Prévision LFI 2025 | 19 491 634 | 89 598 194 | 2 226 324 | 111 316 152 | 111 316 152 |
+| › 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | Prévision LFI 2025 | 19 491 634 | 89 598 194 | 2 226 324 | 111 316 152 | 111 316 152 |
 | + | Consommation 2025 | 44 665 780 | 53 685 420 |  | 98 351 200 |  |
-| 07.45 – Espace - Maîtrise de l'Espace | Prévision LFI 2025 | 60 703 101 | 74 499 260 | 2 759 231 | 137 961 592 | 137 961 592 |
+| › 07.45 – Espace - Maîtrise de l'Espace | Prévision LFI 2025 | 60 703 101 | 74 499 260 | 2 759 231 | 137 961 592 | 137 961 592 |
 | + | Consommation 2025 | 3 450 197 | 34 957 607 |  | 38 407 804 |  |
-| 07.46 – Espace - Commander et conduire - OMEGA | Prévision LFI 2025 | 864 107 | 83 818 371 | 1 728 214 | 86 410 692 | 86 410 692 |
+| › 07.46 – Espace - Commander et conduire - OMEGA | Prévision LFI 2025 | 864 107 | 83 818 371 | 1 728 214 | 86 410 692 | 86 410 692 |
 | + | Consommation 2025 | 1 555 648 | 23 471 857 |  | 25 027 505 |  |
-| 07.50 – Communiquer - Transmission | Prévision LFI 2025 | 2 328 682 | 20 532 458 | 466 553 | 23 327 693 | 23 327 693 |
+| › 07.50 – Communiquer - Transmission | Prévision LFI 2025 | 2 328 682 | 20 532 458 | 466 553 | 23 327 693 | 23 327 693 |
 | + | Consommation 2025 | 1 673 | 23 499 |  | 25 172 |  |
-| 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | Prévision LFI 2025 | 3 364 241 | 16 029 617 | 395 793 | 19 789 651 | 19 789 651 |
+| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | Prévision LFI 2025 | 3 364 241 | 16 029 617 | 395 793 | 19 789 651 | 19 789 651 |
 | + | Consommation 2025 | 196 501 | 6 722 204 |  | 6 918 705 |  |
-| 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | Prévision LFI 2025 |  | 114 633 177 | 2 339 454 | 116 972 631 | 116 972 631 |
+| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | Prévision LFI 2025 |  | 114 633 177 | 2 339 454 | 116 972 631 | 116 972 631 |
 | + | Consommation 2025 | 5 020 089 | 104 449 028 |  | 109 469 117 |  |
-| 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | Prévision LFI 2025 | 35 951 338 | 197 262 252 | 4 759 461 | 237 973 051 | 244 573 051 |
+| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | Prévision LFI 2025 | 35 951 338 | 197 262 252 | 4 759 461 | 237 973 051 | 244 573 051 |
 | + | Consommation 2025 | 16 691 754 | 136 420 371 | 8 631 970 | 161 744 095 |  |
-| 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | Prévision LFI 2025 | 28 049 979 | 157 689 299 | 3 751 944 | 189 491 222 | 189 491 222 |
+| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | Prévision LFI 2025 | 28 049 979 | 157 689 299 | 3 751 944 | 189 491 222 | 189 491 222 |
 | + | Consommation 2025 | 26 751 972 | 171 924 163 |  | 198 676 134 |  |
-| 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI 2025 | 63 258 217 | 107 065 875 | 3 476 001 | 173 800 093 | 173 800 093 |
+| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI 2025 | 63 258 217 | 107 065 875 | 3 476 001 | 173 800 093 | 173 800 093 |
 | + | Consommation 2025 | 45 695 911 | 64 764 237 |  | 110 460 148 |  |
-| 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | Prévision LFI 2025 | 4 431 767 | 23 247 731 | 564 887 | 28 244 385 | 28 244 385 |
+| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | Prévision LFI 2025 | 4 431 767 | 23 247 731 | 564 887 | 28 244 385 | 28 244 385 |
 | + | Consommation 2025 | 2 940 753 | 599 793 |  | 3 540 545 |  |
-| 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Prévision LFI 2025 | 29 302 055 | 23 448 846 | 939 953 | 53 690 854 | 53 690 854 |
+| › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Prévision LFI 2025 | 29 302 055 | 23 448 846 | 939 953 | 53 690 854 | 53 690 854 |
 | + | Consommation 2025 | 52 748 998 | 20 624 760 | 67 266 | 73 441 024 |  |
-| 07.69 – Communiquer - réseaux de théâtre | Prévision LFI 2025 | 5 863 132 | 115 088 670 | 2 370 472 | 123 322 274 | 123 322 274 |
+| › 07.69 – Communiquer - réseaux de théâtre | Prévision LFI 2025 | 5 863 132 | 115 088 670 | 2 370 472 | 123 322 274 | 123 322 274 |
 | + | Consommation 2025 | 8 803 458 | 75 373 022 |  | 84 176 479 |  |
 | 08 – Projection - mobilité - soutien | Prévision LFI 2025 | 202 969 313 | 1 432 729 263 | 31 276 933 | 1 666 975 509 | 1 695 175 509 |
 | + | Consommation 2025 | 244 733 923 | 1 717 192 891 | 5 542 237 | 1 967 469 051 |  |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2025 | 7 894 053 | 429 568 346 | 8 372 276 | 445 834 675 | 456 634 675 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2025 | 7 894 053 | 429 568 346 | 8 372 276 | 445 834 675 | 456 634 675 |
 | + | Consommation 2025 | 21 343 775 | 387 394 256 | 2 032 554 | 410 770 585 |  |
-| 08.43 – Projeter les forces - Autres opérations | Prévision LFI 2025 | 34 573 420 | 79 602 340 | 2 330 118 | 116 505 878 | 116 505 878 |
+| › 08.43 – Projeter les forces - Autres opérations | Prévision LFI 2025 | 34 573 420 | 79 602 340 | 2 330 118 | 116 505 878 | 116 505 878 |
 | + | Consommation 2025 | 22 903 351 | 65 174 520 | 15 000 | 88 092 872 |  |
-| 08.44 – Assurer la mobilité - VLTP | Prévision LFI 2025 | 27 283 792 | 64 916 607 | 1 881 641 | 94 082 040 | 94 082 040 |
+| › 08.44 – Assurer la mobilité - VLTP | Prévision LFI 2025 | 27 283 792 | 64 916 607 | 1 881 641 | 94 082 040 | 94 082 040 |
 | + | Consommation 2025 | 3 488 514 | 82 328 117 |  | 85 816 631 |  |
-| 08.45 – Assurer la mobilité - HIL | Prévision LFI 2025 | 550 795 | 164 761 738 | 3 271 968 | 168 584 501 | 168 584 501 |
+| › 08.45 – Assurer la mobilité - HIL | Prévision LFI 2025 | 550 795 | 164 761 738 | 3 271 968 | 168 584 501 | 168 584 501 |
 | + | Consommation 2025 | 23 367 894 | 223 357 429 |  | 246 725 323 |  |
-| 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI 2025 |  | 424 725 | 8 668 | 433 393 | 433 393 |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI 2025 |  | 424 725 | 8 668 | 433 393 | 433 393 |
 | + | Consommation 2025 |  |  |  | 0 |  |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2025 | 338 207 | 234 242 258 | 4 339 680 | 238 920 145 | 248 820 145 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2025 | 338 207 | 234 242 258 | 4 339 680 | 238 920 145 | 248 820 145 |
 | + | Consommation 2025 | 13 628 166 | 196 472 018 | 399 913 | 210 500 096 |  |
-| 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2025 | 57 606 178 | 56 291 368 | 2 174 647 | 116 072 193 | 116 072 193 |
+| › 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2025 | 57 606 178 | 56 291 368 | 2 174 647 | 116 072 193 | 116 072 193 |
 | + | Consommation 2025 | 66 641 550 | 84 774 371 |  | 151 415 922 |  |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI 2025 |  | 54 295 822 | 1 108 078 | 55 403 900 | 55 403 900 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI 2025 |  | 54 295 822 | 1 108 078 | 55 403 900 | 55 403 900 |
 | + | Consommation 2025 | 72 285 | 54 416 266 |  | 54 488 551 |  |
-| 08.51 – Assurer la mobilité - FTLT | Prévision LFI 2025 | 9 881 221 | 10 193 259 | 409 683 | 20 484 163 | 20 484 163 |
+| › 08.51 – Assurer la mobilité - FTLT | Prévision LFI 2025 | 9 881 221 | 10 193 259 | 409 683 | 20 484 163 | 20 484 163 |
 | + | Consommation 2025 | 1 379 988 | 38 950 898 |  | 40 330 886 |  |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2025 | 37 160 605 | 23 747 540 | 572 229 | 61 480 374 | 61 480 374 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2025 | 37 160 605 | 23 747 540 | 572 229 | 61 480 374 | 61 480 374 |
 | + | Consommation 2025 | 59 254 246 | 9 404 175 |  | 68 658 421 |  |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI 2025 | 26 779 477 | 227 233 450 | 5 004 815 | 259 017 742 | 266 517 742 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI 2025 | 26 779 477 | 227 233 450 | 5 004 815 | 259 017 742 | 266 517 742 |
 | + | Consommation 2025 | 29 995 766 | 128 166 929 |  | 158 162 695 |  |
-| 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI 2025 | 901 565 | 87 451 810 | 1 803 130 | 90 156 505 | 90 156 505 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI 2025 | 901 565 | 87 451 810 | 1 803 130 | 90 156 505 | 90 156 505 |
 | + | Consommation 2025 | 2 658 387 | 446 753 910 | 3 094 770 | 452 507 067 |  |
 | 09 – Engagement et combat | Prévision LFI 2025 | 1 688 829 986 | 4 612 668 051 | 114 736 583 | 6 416 234 620 | 6 514 934 620 |
 | + | Consommation 2025 | 1 475 308 231 | 5 561 815 232 | 31 130 089 | 7 068 253 552 |  |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2025 | 4 389 208 | 6 102 070 | 214 108 | 10 705 386 | 10 705 386 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2025 | 4 389 208 | 6 102 070 | 214 108 | 10 705 386 | 10 705 386 |
 | + | Consommation 2025 | 1 986 363 | 3 140 549 |  | 5 126 911 |  |
-| 09.59 – Frapper à distance - RAFALE | Prévision LFI 2025 | 430 255 006 | 1 430 651 038 | 37 627 458 | 1 898 533 502 | 1 959 433 502 |
+| › 09.59 – Frapper à distance - RAFALE | Prévision LFI 2025 | 430 255 006 | 1 430 651 038 | 37 627 458 | 1 898 533 502 | 1 959 433 502 |
 | + | Consommation 2025 | 281 087 499 | 1 609 953 499 |  | 1 891 040 998 |  |
-| 09.61 – Frapper à distance - Autres opérations | Prévision LFI 2025 | 183 123 428 | 176 690 258 | 7 017 953 | 366 831 639 | 366 831 639 |
+| › 09.61 – Frapper à distance - Autres opérations | Prévision LFI 2025 | 183 123 428 | 176 690 258 | 7 017 953 | 366 831 639 | 366 831 639 |
 | + | Consommation 2025 | 208 162 549 | 118 269 266 | 430 916 | 326 862 731 |  |
-| 09.62 – Frapper à distance - SCAF | Prévision LFI 2025 | 295 246 722 |  |  | 295 246 722 | 295 246 722 |
+| › 09.62 – Frapper à distance - SCAF | Prévision LFI 2025 | 295 246 722 |  |  | 295 246 722 | 295 246 722 |
 | + | Consommation 2025 | 53 685 958 | 308 879 894 |  | 362 565 852 |  |
-| 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2025 | 189 985 223 | 76 413 283 | 5 362 634 | 271 761 140 | 271 761 140 |
+| › 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2025 | 189 985 223 | 76 413 283 | 5 362 634 | 271 761 140 | 271 761 140 |
 | + | Consommation 2025 | 143 112 951 | 213 688 346 |  | 356 801 297 |  |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI 2025 | 799 019 | 111 491 | 18 582 | 929 092 | 929 092 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI 2025 | 799 019 | 111 491 | 18 582 | 929 092 | 929 092 |
 | + | Consommation 2025 | 1 345 334 | 45 392 |  | 1 390 726 |  |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | Prévision LFI 2025 | 9 432 116 | 214 336 011 | 4 566 697 | 228 334 824 | 236 734 824 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | Prévision LFI 2025 | 9 432 116 | 214 336 011 | 4 566 697 | 228 334 824 | 236 734 824 |
 | + | Consommation 2025 | 10 457 281 | 239 439 619 | 3 792 701 | 253 689 601 |  |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2025 | 4 808 673 | 12 645 030 | 356 199 | 17 809 902 | 17 809 902 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2025 | 4 808 673 | 12 645 030 | 356 199 | 17 809 902 | 17 809 902 |
 | + | Consommation 2025 | 15 878 913 | 9 413 345 |  | 25 292 258 |  |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2025 | 28 426 607 | 98 346 878 | 2 587 213 | 129 360 698 | 129 360 698 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2025 | 28 426 607 | 98 346 878 | 2 587 213 | 129 360 698 | 129 360 698 |
 | + | Consommation 2025 | 80 891 618 | 15 003 134 |  | 95 894 753 |  |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI 2025 | 484 753 | 3 922 088 |  | 4 406 841 | 4 406 841 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI 2025 | 484 753 | 3 922 088 |  | 4 406 841 | 4 406 841 |
 | + | Consommation 2025 | 92 218 | 10 420 160 |  | 10 512 379 |  |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI 2025 | 2 713 252 | 498 954 934 | 4 700 878 | 506 369 064 | 520 469 064 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI 2025 | 2 713 252 | 498 954 934 | 4 700 878 | 506 369 064 | 520 469 064 |
 | + | Consommation 2025 | 48 939 542 | 1 218 775 831 |  | 1 267 715 373 |  |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2025 | 207 902 979 | 243 486 786 | 8 895 702 | 460 285 467 | 460 285 467 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2025 | 207 902 979 | 243 486 786 | 8 895 702 | 460 285 467 | 460 285 467 |
 | + | Consommation 2025 | 298 355 282 | 174 179 284 | 23 350 000 | 495 884 566 |  |
-| 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI 2025 | 189 516 052 | 1 038 988 333 | 24 058 537 | 1 252 562 922 | 1 252 562 922 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI 2025 | 189 516 052 | 1 038 988 333 | 24 058 537 | 1 252 562 922 | 1 252 562 922 |
 | + | Consommation 2025 | 121 964 869 | 1 007 220 720 | 1 348 452 | 1 130 534 041 |  |
-| 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI 2025 | 48 969 154 | 68 988 560 | 2 407 300 | 120 365 014 | 120 365 014 |
+| › 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI 2025 | 48 969 154 | 68 988 560 | 2 407 300 | 120 365 014 | 120 365 014 |
 | + | Consommation 2025 | 51 666 666 | 20 766 137 |  | 72 432 803 |  |
-| 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2025 | 50 907 547 | 160 901 426 | 4 322 633 | 216 131 606 | 216 131 606 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2025 | 50 907 547 | 160 901 426 | 4 322 633 | 216 131 606 | 216 131 606 |
 | + | Consommation 2025 | 67 827 923 | 174 337 518 |  | 242 165 441 |  |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2025 |  | 14 907 120 | 304 227 | 15 211 347 | 15 211 347 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2025 |  | 14 907 120 | 304 227 | 15 211 347 | 15 211 347 |
 | + | Consommation 2025 |  |  |  | 0 |  |
-| 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2025 |  | 3 623 829 | 73 956 | 3 697 785 | 3 697 785 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2025 |  | 3 623 829 | 73 956 | 3 697 785 | 3 697 785 |
 | + | Consommation 2025 | 555 248 | 127 626 390 | 1 443 025 | 129 624 663 |  |
-| 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2025 | 3 919 502 | 102 798 664 | 2 043 914 | 108 762 080 | 108 762 080 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2025 | 3 919 502 | 102 798 664 | 2 043 914 | 108 762 080 | 108 762 080 |
 | + | Consommation 2025 | 3 300 163 | 63 074 863 | 764 995 | 67 140 020 |  |
-| 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2025 | 11 110 622 | 46 151 442 | 1 168 614 | 58 430 678 | 58 430 678 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2025 | 11 110 622 | 46 151 442 | 1 168 614 | 58 430 678 | 58 430 678 |
 | + | Consommation 2025 | 29 658 763 | 8 355 134 |  | 38 013 896 |  |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI 2025 | 19 811 272 | 77 263 959 | 1 981 127 | 99 056 358 | 99 056 358 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI 2025 | 19 811 272 | 77 263 959 | 1 981 127 | 99 056 358 | 99 056 358 |
 | + | Consommation 2025 | 47 776 640 | 3 052 078 |  | 50 828 718 |  |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI 2025 | 7 028 851 | 337 384 851 | 7 028 851 | 351 442 553 | 366 742 553 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI 2025 | 7 028 851 | 337 384 851 | 7 028 851 | 351 442 553 | 366 742 553 |
 | + | Consommation 2025 | 8 562 451 | 236 174 075 |  | 244 736 526 |  |
 | 10 – Protection et sauvegarde | Prévision LFI 2025 | 372 853 752 | 998 088 251 | 26 988 881 | 1 397 930 884 | 1 403 630 884 |
 | + | Consommation 2025 | 406 970 059 | 943 382 557 | 2 453 742 | 1 352 806 358 |  |
-| 10.74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - SECOIA | Prévision LFI 2025 | 24 286 453 | 21 354 240 | 628 066 | 46 268 759 | 46 268 759 |
+| › 10.74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - SECOIA | Prévision LFI 2025 | 24 286 453 | 21 354 240 | 628 066 | 46 268 759 | 46 268 759 |
 | + | Consommation 2025 | 21 082 581 | 13 613 468 |  | 34 696 049 |  |
-| 10.75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Patrouilleur futur | Prévision LFI 2025 | 53 828 819 | 93 158 392 | 2 999 739 | 149 986 950 | 149 986 950 |
+| › 10.75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Patrouilleur futur | Prévision LFI 2025 | 53 828 819 | 93 158 392 | 2 999 739 | 149 986 950 | 149 986 950 |
 | + | Consommation 2025 | 3 957 034 | 124 566 802 |  | 128 523 836 |  |
-| 10.76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Missiles | Prévision LFI 2025 | 84 626 132 | 132 700 019 | 4 435 227 | 221 761 378 | 227 461 378 |
+| › 10.76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Missiles | Prévision LFI 2025 | 84 626 132 | 132 700 019 | 4 435 227 | 221 761 378 | 227 461 378 |
 | + | Consommation 2025 | 41 786 643 | 88 337 378 |  | 130 124 022 |  |
-| 10.77 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - AVSIMAR | Prévision LFI 2025 | 22 321 220 | 131 189 785 | 2 583 246 | 156 094 251 | 156 094 251 |
+| › 10.77 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - AVSIMAR | Prévision LFI 2025 | 22 321 220 | 131 189 785 | 2 583 246 | 156 094 251 | 156 094 251 |
 | + | Consommation 2025 | 6 061 832 | 160 504 986 |  | 166 566 818 |  |
-| 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | Prévision LFI 2025 | 1 932 890 | 74 880 909 | 1 567 628 | 78 381 427 | 78 381 427 |
+| › 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | Prévision LFI 2025 | 1 932 890 | 74 880 909 | 1 567 628 | 78 381 427 | 78 381 427 |
 | + | Consommation 2025 | 8 835 171 | 52 021 803 |  | 60 856 973 |  |
-| 10.80 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens – Alerte Avancée | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 10.80 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens – Alerte Avancée | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 |  |  |  | 0 |  |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI 2025 | 98 283 581 | 135 007 226 | 4 761 038 | 238 051 845 | 238 051 845 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI 2025 | 98 283 581 | 135 007 226 | 4 761 038 | 238 051 845 | 238 051 845 |
 | + | Consommation 2025 | 206 286 624 | 215 532 967 | 1 555 500 | 423 375 091 |  |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI 2025 | 76 388 363 | 319 691 929 | 8 083 273 | 404 163 565 | 404 163 565 |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI 2025 | 76 388 363 | 319 691 929 | 8 083 273 | 404 163 565 | 404 163 565 |
 | + | Consommation 2025 | 111 763 188 | 246 986 539 | 898 242 | 359 647 969 |  |
-| 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI 2025 |  | 6 464 619 | 131 930 | 6 596 549 | 6 596 549 |
+| › 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI 2025 |  | 6 464 619 | 131 930 | 6 596 549 | 6 596 549 |
 | + | Consommation 2025 | 2 672 224 | 57 756 |  | 2 729 980 |  |
-| 10.88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | Prévision LFI 2025 | 6 689 459 |  |  | 6 689 459 | 6 689 459 |
+| › 10.88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | Prévision LFI 2025 | 6 689 459 |  |  | 6 689 459 | 6 689 459 |
 | + | Consommation 2025 | 118 747 | 179 031 |  | 297 778 |  |
-| 10.89 – Assurer la protection des forces et des sites - LAD | Prévision LFI 2025 | 4 496 835 | 83 641 132 | 1 798 734 | 89 936 701 | 89 936 701 |
+| › 10.89 – Assurer la protection des forces et des sites - LAD | Prévision LFI 2025 | 4 496 835 | 83 641 132 | 1 798 734 | 89 936 701 | 89 936 701 |
 | + | Consommation 2025 | 4 406 015 | 41 581 826 |  | 45 987 841 |  |
 | 11 – Préparation et conduite des opérations d'armement | Prévision LFI 2025 | 202 128 511 | 87 369 233 | 3 475 612 | 292 973 356 | 347 478 372 |
 | + | Consommation 2025 | 265 544 484 | 53 371 195 | 3 720 625 | 322 636 304 |  |
-| 11.89 – Fonctionnement et soutien DGA | Prévision LFI 2025 | 80 122 434 | 7 637 675 |  | 87 760 109 | 142 265 125 |
+| › 11.89 – Fonctionnement et soutien DGA | Prévision LFI 2025 | 80 122 434 | 7 637 675 |  | 87 760 109 | 142 265 125 |
 | + | Consommation 2025 | 147 330 302 | 925 312 | 3 512 625 | 151 768 239 |  |
-| 11.90 – Investissements pour les opérations d'armement | Prévision LFI 2025 | 122 006 077 | 79 731 558 | 3 475 612 | 205 213 247 | 205 213 247 |
+| › 11.90 – Investissements pour les opérations d'armement | Prévision LFI 2025 | 122 006 077 | 79 731 558 | 3 475 612 | 205 213 247 | 205 213 247 |
 | + | Consommation 2025 | 118 214 183 | 52 445 882 | 208 000 | 170 868 065 |  |
 | 12 – Parts étrangères et programmes civils | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 23 407 577 | 3 273 494 |  | 26 681 071 |  |
-| 12.96 – Parts étrangères | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 12.96 – Parts étrangères | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 18 680 776 | 690 964 |  | 19 371 740 |  |
-| 12.97 – Programmes civils | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| › 12.97 – Programmes civils | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 4 726 801 | 2 582 530 |  | 7 309 331 |  |
 | 13 – Soutien à l’effort de défense de pays tiers | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 369 066 502 | -19 080 | 3 227 954 | 372 275 376 |  |
@@ -16181,161 +16181,161 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2025 une au
 | + | Consommation 2024 |  | 1 032 907 | 217 444 921 |  |  | 218 477 828 |
 | 07 – Commandement et maîtrise de l'information | Prévision LFI 2024 |  | 300 877 351 | 4 303 839 348 | 35 117 | 4 604 751 816 | 4 604 751 816 |
 | + | Consommation 2024 |  | 971 175 515 | 1 599 130 425 | 4 321 000 |  | 2 574 626 940 |
-| 07.22 – Commander et conduire - Hébergerment-Cloud | Prévision LFI 2024 |  |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| › 07.22 – Commander et conduire - Hébergerment-Cloud | Prévision LFI 2024 |  |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | + | Consommation 2024 |  |  |  |  |  | 0 |
-| 07.23 – Commander et conduire - ARTEMIS IA | Prévision LFI 2024 |  |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| › 07.23 – Commander et conduire - ARTEMIS IA | Prévision LFI 2024 |  |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | + | Consommation 2024 |  | 8 192 009 | 32 637 470 |  |  | 40 829 479 |
-| 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | Prévision LFI 2024 |  | 6 692 344 | 8 307 656 |  | 15 000 000 | 15 000 000 |
+| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | Prévision LFI 2024 |  | 6 692 344 | 8 307 656 |  | 15 000 000 | 15 000 000 |
 | + | Consommation 2024 |  | 23 910 962 | 23 601 470 |  |  | 47 512 432 |
-| 07.25 – Commander et conduire - Système d'information TERRE | Prévision LFI 2024 |  | 7 000 001 | 26 270 679 |  | 33 270 680 | 33 270 680 |
+| › 07.25 – Commander et conduire - Système d'information TERRE | Prévision LFI 2024 |  | 7 000 001 | 26 270 679 |  | 33 270 680 | 33 270 680 |
 | + | Consommation 2024 |  | 41 331 953 | 6 683 709 | 155 000 |  | 48 170 662 |
-| 07.27 – Commander et conduire - Géographie numérique | Prévision LFI 2024 |  | 4 089 998 |  |  | 4 089 998 | 4 089 998 |
+| › 07.27 – Commander et conduire - Géographie numérique | Prévision LFI 2024 |  | 4 089 998 |  |  | 4 089 998 | 4 089 998 |
 | + | Consommation 2024 |  | 52 887 156 | -12 662 493 |  |  | 40 224 663 |
-| 07.28 – Commander et conduire - Autres opérations | Prévision LFI 2024 |  | 5 566 170 | 142 250 608 |  | 147 816 778 | 147 816 778 |
+| › 07.28 – Commander et conduire - Autres opérations | Prévision LFI 2024 |  | 5 566 170 | 142 250 608 |  | 147 816 778 | 147 816 778 |
 | + | Consommation 2024 |  | 27 311 168 | 69 605 337 |  |  | 96 916 505 |
-| 07.29 – Commander et conduire - Système d'information des armées (SIA) | Prévision LFI 2024 |  | 20 550 000 | 47 950 000 |  | 68 500 000 | 68 500 000 |
+| › 07.29 – Commander et conduire - Système d'information des armées (SIA) | Prévision LFI 2024 |  | 20 550 000 | 47 950 000 |  | 68 500 000 | 68 500 000 |
 | + | Consommation 2024 |  | 59 054 753 | 24 330 674 |  |  | 83 385 427 |
-| 07.30 – Communiquer - Cyber | Prévision LFI 2024 |  | 7 822 022 | 533 277 978 |  | 541 100 000 | 541 100 000 |
+| › 07.30 – Communiquer - Cyber | Prévision LFI 2024 |  | 7 822 022 | 533 277 978 |  | 541 100 000 | 541 100 000 |
 | + | Consommation 2024 |  | 75 170 797 | 127 488 213 |  |  | 202 659 010 |
-| 07.35 – Communiquer - Autres opérations | Prévision LFI 2024 |  | 75 362 329 | 641 737 671 |  | 717 100 000 | 717 100 000 |
+| › 07.35 – Communiquer - Autres opérations | Prévision LFI 2024 |  | 75 362 329 | 641 737 671 |  | 717 100 000 | 717 100 000 |
 | + | Consommation 2024 |  | 114 330 370 | 277 265 468 |  |  | 391 595 837 |
-| 07.36 – Communiquer - CONTACT | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 07.36 – Communiquer - CONTACT | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 27 366 422 | 470 608 513 |  |  | 497 974 934 |
-| 07.37 – Communiquer - DESCARTES | Prévision LFI 2024 |  |  | 230 000 000 |  | 230 000 000 | 230 000 000 |
+| › 07.37 – Communiquer - DESCARTES | Prévision LFI 2024 |  |  | 230 000 000 |  | 230 000 000 | 230 000 000 |
 | + | Consommation 2024 |  | 31 234 055 | 12 485 349 |  |  | 43 719 404 |
-| 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI 2024 |  | 886 305 | 86 903 446 |  | 87 789 751 | 87 789 751 |
+| › 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI 2024 |  | 886 305 | 86 903 446 |  | 87 789 751 | 87 789 751 |
 | + | Consommation 2024 |  | 37 623 240 |  |  |  | 37 623 240 |
-| 07.43 – Espace - Communiquer - Moyens de communication satellitaire | Prévision LFI 2024 |  | 90 147 497 | 9 908 817 |  | 100 056 314 | 100 056 314 |
+| › 07.43 – Espace - Communiquer - Moyens de communication satellitaire | Prévision LFI 2024 |  | 90 147 497 | 9 908 817 |  | 100 056 314 | 100 056 314 |
 | + | Consommation 2024 |  | 242 066 024 | 201 139 097 | 4 000 000 |  | 447 205 120 |
-| 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | Prévision LFI 2024 |  | 3 105 | 6 875 | 20 | 10 000 | 10 000 |
+| › 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | Prévision LFI 2024 |  | 3 105 | 6 875 | 20 | 10 000 | 10 000 |
 | + | Consommation 2024 |  | 67 121 533 | 42 243 377 |  |  | 109 364 910 |
-| 07.45 – Espace - Maîtrise de l'Espace | Prévision LFI 2024 |  |  | 1 210 000 000 |  | 1 210 000 000 | 1 210 000 000 |
+| › 07.45 – Espace - Maîtrise de l'Espace | Prévision LFI 2024 |  |  | 1 210 000 000 |  | 1 210 000 000 | 1 210 000 000 |
 | + | Consommation 2024 |  | 48 622 | 23 539 891 | 166 000 |  | 23 754 513 |
-| 07.46 – Espace - Commander et conduire - OMEGA | Prévision LFI 2024 |  |  | 150 000 000 |  | 150 000 000 | 150 000 000 |
+| › 07.46 – Espace - Commander et conduire - OMEGA | Prévision LFI 2024 |  |  | 150 000 000 |  | 150 000 000 | 150 000 000 |
 | + | Consommation 2024 |  | 6 271 058 | -2 511 881 |  |  | 3 759 178 |
-| 07.50 – Communiquer - Transmission | Prévision LFI 2024 |  |  | 487 000 000 |  | 487 000 000 | 487 000 000 |
+| › 07.50 – Communiquer - Transmission | Prévision LFI 2024 |  |  | 487 000 000 |  | 487 000 000 | 487 000 000 |
 | + | Consommation 2024 |  | 4 539 115 | 73 730 082 |  |  | 78 269 197 |
-| 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 231 827 | 15 543 725 |  |  | 15 775 552 |
-| 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | Prévision LFI 2024 |  |  | 96 400 000 |  | 96 400 000 | 96 400 000 |
+| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | Prévision LFI 2024 |  |  | 96 400 000 |  | 96 400 000 | 96 400 000 |
 | + | Consommation 2024 |  | 9 988 304 | 79 399 357 |  |  | 89 387 661 |
-| 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | Prévision LFI 2024 |  | 12 457 960 | 551 788 417 | 35 097 | 564 281 474 | 564 281 474 |
+| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | Prévision LFI 2024 |  | 12 457 960 | 551 788 417 | 35 097 | 564 281 474 | 564 281 474 |
 | + | Consommation 2024 |  | 26 628 497 | -4 098 246 |  |  | 22 530 250 |
-| 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | Prévision LFI 2024 |  | 990 000 | 8 910 000 |  | 9 900 000 | 9 900 000 |
+| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | Prévision LFI 2024 |  | 990 000 | 8 910 000 |  | 9 900 000 | 9 900 000 |
 | + | Consommation 2024 |  | 30 078 269 | 29 356 864 |  |  | 59 435 133 |
-| 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI 2024 |  | 16 420 442 | 26 379 238 |  | 42 799 680 | 42 799 680 |
+| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI 2024 |  | 16 420 442 | 26 379 238 |  | 42 799 680 | 42 799 680 |
 | + | Consommation 2024 |  | 24 182 234 | 74 012 998 |  |  | 98 195 232 |
-| 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | Prévision LFI 2024 |  | 1 330 000 | 11 970 000 |  | 13 300 000 | 13 300 000 |
+| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | Prévision LFI 2024 |  | 1 330 000 | 11 970 000 |  | 13 300 000 | 13 300 000 |
 | + | Consommation 2024 |  | 2 432 228 | 1 040 701 |  |  | 3 472 928 |
-| 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Prévision LFI 2024 |  | 51 559 178 | 14 777 963 |  | 66 337 141 | 66 337 141 |
+| › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Prévision LFI 2024 |  | 51 559 178 | 14 777 963 |  | 66 337 141 | 66 337 141 |
 | + | Consommation 2024 |  | 59 174 922 | 33 690 751 |  |  | 92 865 672 |
-| 07.69 – Communiquer - réseaux de théâtre | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 07.69 – Communiquer - réseaux de théâtre | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  | 0 |
 | 08 – Projection - mobilité - soutien | Prévision LFI 2024 |  | 103 349 968 | 3 970 397 243 | 6 170 | 4 073 753 381 | 4 073 753 381 |
 | + | Consommation 2024 |  | 630 428 940 | 1 472 863 257 | 13 015 000 |  | 2 116 307 197 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2024 |  | 1 396 562 | 76 286 459 | 6 170 | 77 689 191 | 77 689 191 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2024 |  | 1 396 562 | 76 286 459 | 6 170 | 77 689 191 | 77 689 191 |
 | + | Consommation 2024 |  | 20 227 001 | 209 447 764 | 13 000 000 |  | 242 674 765 |
-| 08.43 – Projeter les forces - Autres opérations | Prévision LFI 2024 |  | 6 543 920 | 4 657 478 |  | 11 201 398 | 11 201 398 |
+| › 08.43 – Projeter les forces - Autres opérations | Prévision LFI 2024 |  | 6 543 920 | 4 657 478 |  | 11 201 398 | 11 201 398 |
 | + | Consommation 2024 |  | 10 635 811 | 18 698 483 | 15 000 |  | 29 349 294 |
-| 08.44 – Assurer la mobilité - VLTP | Prévision LFI 2024 |  | 1 384 224 | 2 103 465 776 |  | 2 104 850 000 | 2 104 850 000 |
+| › 08.44 – Assurer la mobilité - VLTP | Prévision LFI 2024 |  | 1 384 224 | 2 103 465 776 |  | 2 104 850 000 | 2 104 850 000 |
 | + | Consommation 2024 |  | 12 274 301 | 669 124 664 |  |  | 681 398 965 |
-| 08.45 – Assurer la mobilité - HIL | Prévision LFI 2024 |  | 1 268 328 | 37 831 672 |  | 39 100 000 | 39 100 000 |
+| › 08.45 – Assurer la mobilité - HIL | Prévision LFI 2024 |  | 1 268 328 | 37 831 672 |  | 39 100 000 | 39 100 000 |
 | + | Consommation 2024 |  | 4 288 598 | 28 565 993 |  |  | 32 854 591 |
-| 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  | 0 |  |  | 0 |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2024 |  |  | 435 000 000 |  | 435 000 000 | 435 000 000 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2024 |  |  | 435 000 000 |  | 435 000 000 | 435 000 000 |
 | + | Consommation 2024 |  | 123 284 931 | 168 368 682 |  |  | 291 653 614 |
-| 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2024 |  | 54 275 718 | 218 481 356 |  | 272 757 074 | 272 757 074 |
+| › 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2024 |  | 54 275 718 | 218 481 356 |  | 272 757 074 | 272 757 074 |
 | + | Consommation 2024 |  | 49 022 022 | 54 002 239 |  |  | 103 024 261 |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  | 0 |
-| 08.51 – Assurer la mobilité - FTLT | Prévision LFI 2024 |  |  | 125 000 000 |  | 125 000 000 | 125 000 000 |
+| › 08.51 – Assurer la mobilité - FTLT | Prévision LFI 2024 |  |  | 125 000 000 |  | 125 000 000 | 125 000 000 |
 | + | Consommation 2024 |  | 14 550 863 | 119 084 391 |  |  | 133 635 254 |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2024 |  | 38 481 216 | 319 674 502 |  | 358 155 718 | 358 155 718 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2024 |  | 38 481 216 | 319 674 502 |  | 358 155 718 | 358 155 718 |
 | + | Consommation 2024 |  | 390 000 717 | 37 621 200 |  |  | 427 621 917 |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 4 399 440 | 140 452 179 |  |  | 144 851 619 |
-| 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI 2024 |  |  | 650 000 000 |  | 650 000 000 | 650 000 000 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI 2024 |  |  | 650 000 000 |  | 650 000 000 | 650 000 000 |
 | + | Consommation 2024 |  | 1 745 255 | 27 497 662 |  |  | 29 242 916 |
 | 09 – Engagement et combat | Prévision LFI 2024 |  | 361 626 785 | 8 818 919 472 | 282 581 | 9 180 828 838 | 9 180 828 838 |
 | + | Consommation 2024 |  | 1 342 591 806 | 3 919 432 479 | 28 870 217 |  | 5 290 894 502 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 315 466 | 631 507 |  |  | 946 973 |
-| 09.59 – Frapper à distance - RAFALE | Prévision LFI 2024 |  | 34 322 335 | 878 114 845 |  | 912 437 180 | 912 437 180 |
+| › 09.59 – Frapper à distance - RAFALE | Prévision LFI 2024 |  | 34 322 335 | 878 114 845 |  | 912 437 180 | 912 437 180 |
 | + | Consommation 2024 |  | 259 928 746 | 987 103 667 |  |  | 1 247 032 413 |
-| 09.61 – Frapper à distance - Autres opérations | Prévision LFI 2024 |  | 66 434 774 | 949 638 097 | 281 089 | 1 016 353 960 | 1 016 353 960 |
+| › 09.61 – Frapper à distance - Autres opérations | Prévision LFI 2024 |  | 66 434 774 | 949 638 097 | 281 089 | 1 016 353 960 | 1 016 353 960 |
 | + | Consommation 2024 |  | 250 485 899 | 131 401 982 | 4 595 602 |  | 386 483 483 |
-| 09.62 – Frapper à distance - SCAF | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 09.62 – Frapper à distance - SCAF | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 3 855 336 | 18 740 932 |  |  | 22 596 267 |
-| 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2024 |  | 10 258 423 | 496 940 389 |  | 507 198 812 | 507 198 812 |
+| › 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2024 |  | 10 258 423 | 496 940 389 |  | 507 198 812 | 507 198 812 |
 | + | Consommation 2024 |  | 250 548 301 | 761 238 395 |  |  | 1 011 786 695 |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 366 359 | -384 907 |  |  | -18 548 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | Prévision LFI 2024 |  | 107 084 | 31 951 425 | 1 492 | 32 060 001 | 32 060 001 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | Prévision LFI 2024 |  | 107 084 | 31 951 425 | 1 492 | 32 060 001 | 32 060 001 |
 | + | Consommation 2024 |  | 16 210 259 | 15 413 531 |  |  | 31 623 789 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 32 962 997 | 2 768 122 |  |  | 35 731 118 |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2024 |  |  | 1 181 000 000 |  | 1 181 000 000 | 1 181 000 000 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2024 |  |  | 1 181 000 000 |  | 1 181 000 000 | 1 181 000 000 |
 | + | Consommation 2024 |  | 47 022 186 | -4 123 941 | 2 122 000 |  | 45 020 245 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI 2024 |  |  | 22 000 000 |  | 22 000 000 | 22 000 000 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI 2024 |  |  | 22 000 000 |  | 22 000 000 | 22 000 000 |
 | + | Consommation 2024 |  | -57 133 | 10 276 877 |  |  | 10 219 745 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 17 009 810 | 368 731 730 |  |  | 385 741 540 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2024 |  | 183 568 354 | 230 258 630 |  | 413 826 984 | 413 826 984 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2024 |  | 183 568 354 | 230 258 630 |  | 413 826 984 | 413 826 984 |
 | + | Consommation 2024 |  | 201 468 706 | 114 081 790 | 18 938 000 |  | 334 488 495 |
-| 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI 2024 |  |  | 3 388 000 000 |  | 3 388 000 000 | 3 388 000 000 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI 2024 |  |  | 3 388 000 000 |  | 3 388 000 000 | 3 388 000 000 |
 | + | Consommation 2024 |  | 80 496 577 | 1 168 967 510 | 38 000 |  | 1 249 502 087 |
-| 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI 2024 |  | 38 976 142 | 23 023 858 |  | 62 000 000 | 62 000 000 |
+| › 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI 2024 |  | 38 976 142 | 23 023 858 |  | 62 000 000 | 62 000 000 |
 | + | Consommation 2024 |  | 49 088 999 | 8 589 452 |  |  | 57 678 450 |
-| 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2024 |  |  | 305 805 601 |  | 305 805 601 | 305 805 601 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2024 |  |  | 305 805 601 |  | 305 805 601 | 305 805 601 |
 | + | Consommation 2024 |  | 60 110 809 | 198 246 426 |  |  | 258 357 235 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2024 |  | 3 312 000 | 29 808 000 |  | 33 120 000 | 33 120 000 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2024 |  | 3 312 000 | 29 808 000 |  | 33 120 000 | 33 120 000 |
 | + | Consommation 2024 |  |  |  |  |  | 0 |
-| 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 73 922 | 8 884 906 | 328 212 |  | 9 287 040 |
-| 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2024 |  | 714 562 | 1 032 785 438 |  | 1 033 500 000 | 1 033 500 000 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2024 |  | 714 562 | 1 032 785 438 |  | 1 033 500 000 | 1 033 500 000 |
 | + | Consommation 2024 |  | 1 195 874 | 98 622 602 | 2 035 403 |  | 101 853 879 |
-| 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2024 |  | 23 933 111 | 9 593 189 |  | 33 526 300 | 33 526 300 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2024 |  | 23 933 111 | 9 593 189 |  | 33 526 300 | 33 526 300 |
 | + | Consommation 2024 |  | 64 330 795 | 14 545 472 |  |  | 78 876 267 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 2 885 310 | -5 327 569 | 813 000 |  | -1 629 260 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI 2024 |  |  | 240 000 000 |  | 240 000 000 | 240 000 000 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI 2024 |  |  | 240 000 000 |  | 240 000 000 | 240 000 000 |
 | + | Consommation 2024 |  | 4 292 591 | 21 023 995 |  |  | 25 316 586 |
 | 10 – Protection et sauvegarde | Prévision LFI 2024 |  | 49 254 401 | 2 557 868 314 |  | 2 607 122 715 | 2 607 122 715 |
 | + | Consommation 2024 | 461 | 962 462 368 | 1 041 974 035 | 484 000 |  | 2 004 920 864 |
-| 10.74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - SECOIA | Prévision LFI 2024 |  | 4 100 000 | 50 000 000 |  | 54 100 000 | 54 100 000 |
+| › 10.74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - SECOIA | Prévision LFI 2024 |  | 4 100 000 | 50 000 000 |  | 54 100 000 | 54 100 000 |
 | + | Consommation 2024 |  | 35 184 533 | 6 141 127 |  |  | 41 325 660 |
-| 10.75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Patrouilleur futur | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 10.75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Patrouilleur futur | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 2 799 357 | 48 752 094 |  |  | 51 551 451 |
-| 10.76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Missiles | Prévision LFI 2024 |  |  | 496 000 000 |  | 496 000 000 | 496 000 000 |
+| › 10.76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Missiles | Prévision LFI 2024 |  |  | 496 000 000 |  | 496 000 000 | 496 000 000 |
 | + | Consommation 2024 |  | 55 093 309 | 7 460 602 | 128 000 |  | 62 681 912 |
-| 10.77 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - AVSIMAR | Prévision LFI 2024 |  | 792 361 | 1 107 639 |  | 1 900 000 | 1 900 000 |
+| › 10.77 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - AVSIMAR | Prévision LFI 2024 |  | 792 361 | 1 107 639 |  | 1 900 000 | 1 900 000 |
 | + | Consommation 2024 |  | 3 913 236 | 56 340 634 |  |  | 60 253 870 |
-| 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | Prévision LFI 2024 |  | 4 802 973 | 60 103 221 |  | 64 906 194 | 64 906 194 |
+| › 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | Prévision LFI 2024 |  | 4 802 973 | 60 103 221 |  | 64 906 194 | 64 906 194 |
 | + | Consommation 2024 |  | 5 076 569 | 25 521 949 |  |  | 30 598 518 |
-| 10.80 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens – Alerte Avancée | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 10.80 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens – Alerte Avancée | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  | 0 |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI 2024 |  |  | 674 300 000 |  | 674 300 000 | 674 300 000 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI 2024 |  |  | 674 300 000 |  | 674 300 000 | 674 300 000 |
 | + | Consommation 2024 |  | 672 790 087 | 486 112 485 | 350 000 |  | 1 159 252 572 |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI 2024 |  | 37 553 760 | 1 054 262 761 |  | 1 091 816 521 | 1 091 816 521 |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI 2024 |  | 37 553 760 | 1 054 262 761 |  | 1 091 816 521 | 1 091 816 521 |
 | + | Consommation 2024 | 461 | 174 206 509 | 277 684 118 |  |  | 451 891 088 |
-| 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI 2024 |  |  | 17 000 000 |  | 17 000 000 | 17 000 000 |
+| › 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI 2024 |  |  | 17 000 000 |  | 17 000 000 | 17 000 000 |
 | + | Consommation 2024 |  | 846 755 |  |  |  | 846 755 |
-| 10.88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | Prévision LFI 2024 |  | 2 000 000 |  |  | 2 000 000 | 2 000 000 |
+| › 10.88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | Prévision LFI 2024 |  | 2 000 000 |  |  | 2 000 000 | 2 000 000 |
 | + | Consommation 2024 |  | 1 425 | 857 408 |  |  | 858 832 |
-| 10.89 – Assurer la protection des forces et des sites - LAD | Prévision LFI 2024 |  | 5 307 | 205 094 693 |  | 205 100 000 | 205 100 000 |
+| › 10.89 – Assurer la protection des forces et des sites - LAD | Prévision LFI 2024 |  | 5 307 | 205 094 693 |  | 205 100 000 | 205 100 000 |
 | + | Consommation 2024 |  | 12 550 587 | 133 103 618 | 6 000 |  | 145 660 206 |
 | 11 – Préparation et conduite des opérations d'armement | Prévision LFI 2024 |  | 178 116 400 | 65 834 900 | 3 453 700 | 247 405 000 | 301 907 420 |
 | + | Consommation 2024 |  | 274 213 928 | 57 644 356 | 3 243 707 |  | 335 101 991 |
-| 11.89 – Fonctionnement et soutien DGA | Prévision LFI 2024 |  | 82 791 300 | 250 000 | 3 283 700 | 86 325 000 | 140 827 420 |
+| › 11.89 – Fonctionnement et soutien DGA | Prévision LFI 2024 |  | 82 791 300 | 250 000 | 3 283 700 | 86 325 000 | 140 827 420 |
 | + | Consommation 2024 |  | 151 769 784 | 707 005 | 3 035 707 |  | 155 512 496 |
-| 11.90 – Investissements pour les opérations d'armement | Prévision LFI 2024 |  | 95 325 100 | 65 584 900 | 170 000 | 161 080 000 | 161 080 000 |
+| › 11.90 – Investissements pour les opérations d'armement | Prévision LFI 2024 |  | 95 325 100 | 65 584 900 | 170 000 | 161 080 000 | 161 080 000 |
 | + | Consommation 2024 |  | 122 444 145 | 56 937 351 | 208 000 |  | 179 589 495 |
 | 12 – Parts étrangères et programmes civils | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 48 864 624 | 2 586 375 |  |  | 51 450 999 |
-| 12.96 – Parts étrangères | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 12.96 – Parts étrangères | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 45 361 859 | 648 912 |  |  | 46 010 771 |
-| 12.97 – Programmes civils | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 12.97 – Programmes civils | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 3 502 765 | 1 937 463 |  |  | 5 440 228 |
 | 13 – Soutien à l’effort de défense de pays tiers | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 447 406 142 | 45 918 534 | 28 500 000 |  | 521 824 676 |
@@ -16425,73 +16425,73 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2025 une au
 | + | Consommation 2024 |  |  |  |  |  | 0 |
 | 08 – Projection - mobilité - soutien | Prévision LFI 2024 |  | 192 186 588 | 1 132 515 361 | 395 166 | 1 325 097 115 | 1 419 097 115 |
 | + | Consommation 2024 |  | 263 960 281 | 1 269 394 280 | 2 479 280 |  | 1 535 833 841 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2024 |  | 11 487 380 | 283 686 749 | 132 755 | 295 306 884 | 331 306 884 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2024 |  | 11 487 380 | 283 686 749 | 132 755 | 295 306 884 | 331 306 884 |
 | + | Consommation 2024 |  | 4 306 257 | 250 621 316 | 741 160 |  | 255 668 734 |
-| 08.43 – Projeter les forces - Autres opérations | Prévision LFI 2024 |  | 52 819 935 | 42 702 029 |  | 95 521 964 | 95 521 964 |
+| › 08.43 – Projeter les forces - Autres opérations | Prévision LFI 2024 |  | 52 819 935 | 42 702 029 |  | 95 521 964 | 95 521 964 |
 | + | Consommation 2024 |  | 14 296 691 | 52 093 576 | 30 000 |  | 66 420 267 |
-| 08.44 – Assurer la mobilité - VLTP | Prévision LFI 2024 |  | 10 161 287 | 25 441 502 |  | 35 602 789 | 35 602 789 |
+| › 08.44 – Assurer la mobilité - VLTP | Prévision LFI 2024 |  | 10 161 287 | 25 441 502 |  | 35 602 789 | 35 602 789 |
 | + | Consommation 2024 |  | 609 301 | 12 100 086 |  |  | 12 709 387 |
-| 08.45 – Assurer la mobilité - HIL | Prévision LFI 2024 |  | 9 249 536 | 126 382 935 |  | 135 632 471 | 135 632 471 |
+| › 08.45 – Assurer la mobilité - HIL | Prévision LFI 2024 |  | 9 249 536 | 126 382 935 |  | 135 632 471 | 135 632 471 |
 | + | Consommation 2024 |  | 17 462 857 | 161 805 670 |  |  | 179 268 528 |
-| 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  | 0 |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2024 |  |  | 238 209 401 |  | 238 209 401 | 271 209 401 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2024 |  |  | 238 209 401 |  | 238 209 401 | 271 209 401 |
 | + | Consommation 2024 |  | 72 281 482 | 278 305 278 | 302 169 |  | 350 888 929 |
-| 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2024 |  | 45 106 480 | 51 498 283 |  | 96 604 763 | 96 604 763 |
+| › 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2024 |  | 45 106 480 | 51 498 283 |  | 96 604 763 | 96 604 763 |
 | + | Consommation 2024 |  | 77 883 982 | 58 612 939 |  |  | 136 496 921 |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI 2024 |  |  | 62 219 803 |  | 62 219 803 | 62 219 803 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI 2024 |  |  | 62 219 803 |  | 62 219 803 | 62 219 803 |
 | + | Consommation 2024 |  | 12 214 | 67 356 904 |  |  | 67 369 118 |
-| 08.51 – Assurer la mobilité - FTLT | Prévision LFI 2024 |  | 880 004 | 7 920 036 |  | 8 800 040 | 8 800 040 |
+| › 08.51 – Assurer la mobilité - FTLT | Prévision LFI 2024 |  | 880 004 | 7 920 036 |  | 8 800 040 | 8 800 040 |
 | + | Consommation 2024 |  | 97 706 | 1 153 133 |  |  | 1 250 838 |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2024 |  | 57 620 994 | 1 930 526 |  | 59 551 520 | 59 551 520 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2024 |  | 57 620 994 | 1 930 526 |  | 59 551 520 | 59 551 520 |
 | + | Consommation 2024 |  | 43 214 661 | 318 288 |  |  | 43 532 949 |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI 2024 |  | 3 829 146 | 167 178 554 |  | 171 007 700 | 196 007 700 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI 2024 |  | 3 829 146 | 167 178 554 |  | 171 007 700 | 196 007 700 |
 | + | Consommation 2024 |  | 21 941 541 | 250 814 601 |  |  | 272 756 142 |
-| 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI 2024 |  | 1 031 826 | 125 345 543 | 262 411 | 126 639 780 | 126 639 780 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI 2024 |  | 1 031 826 | 125 345 543 | 262 411 | 126 639 780 | 126 639 780 |
 | + | Consommation 2024 |  | 11 853 588 | 136 212 489 | 1 405 951 |  | 149 472 028 |
 | 09 – Engagement et combat | Prévision LFI 2024 |  | 1 123 437 882 | 4 847 771 209 | 6 056 529 | 5 977 265 620 | 6 306 265 620 |
 | + | Consommation 2024 |  | 1 238 954 136 | 4 637 260 671 | 39 111 507 |  | 5 915 326 314 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2024 |  | 7 332 541 | 212 828 |  | 7 545 369 | 7 545 369 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2024 |  | 7 332 541 | 212 828 |  | 7 545 369 | 7 545 369 |
 | + | Consommation 2024 |  | 2 864 535 | 4 284 240 |  |  | 7 148 775 |
-| 09.59 – Frapper à distance - RAFALE | Prévision LFI 2024 |  | 235 323 987 | 1 442 904 507 |  | 1 678 228 494 | 1 881 228 494 |
+| › 09.59 – Frapper à distance - RAFALE | Prévision LFI 2024 |  | 235 323 987 | 1 442 904 507 |  | 1 678 228 494 | 1 881 228 494 |
 | + | Consommation 2024 |  | 289 719 394 | 1 687 042 333 |  |  | 1 976 761 727 |
-| 09.61 – Frapper à distance - Autres opérations | Prévision LFI 2024 |  | 111 134 610 | 287 065 276 | 372 014 | 398 571 900 | 398 571 900 |
+| › 09.61 – Frapper à distance - Autres opérations | Prévision LFI 2024 |  | 111 134 610 | 287 065 276 | 372 014 | 398 571 900 | 398 571 900 |
 | + | Consommation 2024 |  | 168 891 035 | 178 255 743 | 5 521 564 |  | 352 668 342 |
-| 09.62 – Frapper à distance - SCAF | Prévision LFI 2024 |  |  | 306 684 453 |  | 306 684 453 | 306 684 453 |
+| › 09.62 – Frapper à distance - SCAF | Prévision LFI 2024 |  |  | 306 684 453 |  | 306 684 453 | 306 684 453 |
 | + | Consommation 2024 |  | 74 133 566 | 405 619 549 |  |  | 479 753 115 |
-| 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2024 |  | 160 398 724 | 67 259 030 |  | 227 657 754 | 227 657 754 |
+| › 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2024 |  | 160 398 724 | 67 259 030 |  | 227 657 754 | 227 657 754 |
 | + | Consommation 2024 |  | 107 939 062 | 147 785 027 |  |  | 255 724 089 |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI 2024 |  | 2 046 980 | 331 451 |  | 2 378 431 | 2 378 431 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI 2024 |  | 2 046 980 | 331 451 |  | 2 378 431 | 2 378 431 |
 | + | Consommation 2024 |  | 3 237 277 | 120 081 |  |  | 3 357 358 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | Prévision LFI 2024 |  | 131 426 044 | 74 810 334 | 2 556 988 | 208 793 366 | 236 793 366 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | Prévision LFI 2024 |  | 131 426 044 | 74 810 334 | 2 556 988 | 208 793 366 | 236 793 366 |
 | + | Consommation 2024 |  | 12 183 703 | 238 508 073 | 1 985 457 |  | 252 677 233 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2024 |  | 8 998 012 | 24 341 900 |  | 33 339 912 | 33 339 912 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2024 |  | 8 998 012 | 24 341 900 |  | 33 339 912 | 33 339 912 |
 | + | Consommation 2024 |  | 6 082 497 | 14 540 761 |  |  | 20 623 258 |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2024 |  |  | 74 576 131 |  | 74 576 131 | 74 576 131 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2024 |  |  | 74 576 131 |  | 74 576 131 | 74 576 131 |
 | + | Consommation 2024 |  | 49 517 509 | 16 422 036 | 2 122 000 |  | 68 061 546 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI 2024 |  | 616 180 | 15 647 969 | 209 372 | 16 473 521 | 16 473 521 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI 2024 |  | 616 180 | 15 647 969 | 209 372 | 16 473 521 | 16 473 521 |
 | + | Consommation 2024 |  | 375 233 | 9 108 999 | 961 813 |  | 10 446 045 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI 2024 |  | 3 003 843 | 637 573 001 |  | 640 576 844 | 687 576 844 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI 2024 |  | 3 003 843 | 637 573 001 |  | 640 576 844 | 687 576 844 |
 | + | Consommation 2024 |  | 21 663 960 | 515 208 363 |  |  | 536 872 323 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2024 |  | 180 490 965 | 200 181 887 |  | 380 672 852 | 380 672 852 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2024 |  | 180 490 965 | 200 181 887 |  | 380 672 852 | 380 672 852 |
 | + | Consommation 2024 |  | 250 590 407 | 144 015 847 | 22 636 400 |  | 417 242 653 |
-| 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI 2024 |  | 158 749 920 | 947 814 273 |  | 1 106 564 193 | 1 106 564 193 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI 2024 |  | 158 749 920 | 947 814 273 |  | 1 106 564 193 | 1 106 564 193 |
 | + | Consommation 2024 |  | 94 441 785 | 927 161 711 | 2 730 986 |  | 1 024 334 481 |
-| 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI 2024 |  | 40 718 821 | 38 533 702 |  | 79 252 523 | 79 252 523 |
+| › 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI 2024 |  | 40 718 821 | 38 533 702 |  | 79 252 523 | 79 252 523 |
 | + | Consommation 2024 |  | 42 032 370 | 31 288 387 |  |  | 73 320 756 |
-| 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2024 |  | 33 398 067 | 152 347 292 |  | 185 745 359 | 185 745 359 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2024 |  | 33 398 067 | 152 347 292 |  | 185 745 359 | 185 745 359 |
 | + | Consommation 2024 |  | 61 962 258 | 112 075 213 |  |  | 174 037 470 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2024 |  | 9 842 | 88 576 |  | 98 418 | 98 418 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2024 |  | 9 842 | 88 576 |  | 98 418 | 98 418 |
 | + | Consommation 2024 |  |  |  |  |  | 0 |
-| 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2024 |  |  | 105 070 166 | 2 845 014 | 107 915 180 | 107 915 180 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2024 |  |  | 105 070 166 | 2 845 014 | 107 915 180 | 107 915 180 |
 | + | Consommation 2024 |  | 73 430 | 932 533 | 1 590 409 |  | 2 596 371 |
-| 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2024 |  | 2 065 797 | 36 298 916 | 73 141 | 38 437 854 | 38 437 854 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2024 |  | 2 065 797 | 36 298 916 | 73 141 | 38 437 854 | 38 437 854 |
 | + | Consommation 2024 |  | 2 439 373 | 54 264 180 | 749 879 |  | 57 453 431 |
-| 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2024 |  | 25 606 707 | 22 050 350 |  | 47 657 057 | 47 657 057 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2024 |  | 25 606 707 | 22 050 350 |  | 47 657 057 | 47 657 057 |
 | + | Consommation 2024 |  | 19 857 522 | 15 619 769 |  |  | 35 477 291 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI 2024 |  | 14 441 646 | 57 766 581 |  | 72 208 227 | 72 208 227 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI 2024 |  | 14 441 646 | 57 766 581 |  | 72 208 227 | 72 208 227 |
 | + | Consommation 2024 |  | 27 084 266 | 4 801 539 | 813 000 |  | 32 698 805 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI 2024 |  | 7 675 196 | 356 212 586 |  | 363 887 782 | 414 887 782 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI 2024 |  | 7 675 196 | 356 212 586 |  | 363 887 782 | 414 887 782 |
 | + | Consommation 2024 |  | 3 864 957 | 130 206 288 |  |  | 134 071 245 |
 | 10 – Protection et sauvegarde | Prévision LFI 2024 |  | 201 225 716 | 817 274 166 |  | 1 018 499 882 | 1 037 499 882 |
 | + | Consommation 2024 |  | 387 920 789 | 691 615 824 | 9 754 575 |  | 1 089 291 188 |
@@ -16802,97 +16802,97 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 133 398 811 | 133 398 811 |  | 84 176 479 | 84 176 479 |
 | 08 – Projection - mobilité - soutien | Prévision LFI |  | 1 263 133 488 | 1 263 133 488 |  | 1 666 975 509 | 1 695 175 509 |
 | + | Consommation |  | 1 942 607 698 | 1 942 607 698 |  | 1 967 469 051 | 1 967 469 051 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI |  | 12 583 488 | 12 583 488 |  | 445 834 675 | 456 634 675 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI |  | 12 583 488 | 12 583 488 |  | 445 834 675 | 456 634 675 |
 | + | Consommation |  | 197 007 157 | 197 007 157 |  | 410 770 585 | 410 770 585 |
-| 08.43 – Projeter les forces - Autres opérations | Prévision LFI |  | 50 000 000 | 50 000 000 |  | 116 505 878 | 116 505 878 |
+| › 08.43 – Projeter les forces - Autres opérations | Prévision LFI |  | 50 000 000 | 50 000 000 |  | 116 505 878 | 116 505 878 |
 | + | Consommation |  | 28 094 406 | 28 094 406 |  | 88 092 872 | 88 092 872 |
-| 08.44 – Assurer la mobilité - VLTP | Prévision LFI |  | 3 530 000 | 3 530 000 |  | 94 082 040 | 94 082 040 |
+| › 08.44 – Assurer la mobilité - VLTP | Prévision LFI |  | 3 530 000 | 3 530 000 |  | 94 082 040 | 94 082 040 |
 | + | Consommation |  | 40 381 438 | 40 381 438 |  | 85 816 631 | 85 816 631 |
-| 08.45 – Assurer la mobilité - HIL | Prévision LFI |  | 76 000 000 | 76 000 000 |  | 168 584 501 | 168 584 501 |
+| › 08.45 – Assurer la mobilité - HIL | Prévision LFI |  | 76 000 000 | 76 000 000 |  | 168 584 501 | 168 584 501 |
 | + | Consommation |  | 190 145 274 | 190 145 274 |  | 246 725 323 | 246 725 323 |
-| 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI |  |  | 0 |  | 433 393 | 433 393 |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI |  |  | 0 |  | 433 393 | 433 393 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI |  | 45 000 000 | 45 000 000 |  | 238 920 145 | 248 820 145 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI |  | 45 000 000 | 45 000 000 |  | 238 920 145 | 248 820 145 |
 | + | Consommation |  | 143 759 939 | 143 759 939 |  | 210 500 096 | 210 500 096 |
-| 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI |  | 254 810 000 | 254 810 000 |  | 116 072 193 | 116 072 193 |
+| › 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI |  | 254 810 000 | 254 810 000 |  | 116 072 193 | 116 072 193 |
 | + | Consommation |  | 391 396 512 | 391 396 512 |  | 151 415 922 | 151 415 922 |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI |  |  | 0 |  | 55 403 900 | 55 403 900 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI |  |  | 0 |  | 55 403 900 | 55 403 900 |
 | + | Consommation |  | 16 613 491 | 16 613 491 |  | 54 488 551 | 54 488 551 |
-| 08.51 – Assurer la mobilité - FTLT | Prévision LFI |  | 400 000 000 | 400 000 000 |  | 20 484 163 | 20 484 163 |
+| › 08.51 – Assurer la mobilité - FTLT | Prévision LFI |  | 400 000 000 | 400 000 000 |  | 20 484 163 | 20 484 163 |
 | + | Consommation |  | 613 385 439 | 613 385 439 |  | 40 330 886 | 40 330 886 |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI |  | 44 510 000 | 44 510 000 |  | 61 480 374 | 61 480 374 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI |  | 44 510 000 | 44 510 000 |  | 61 480 374 | 61 480 374 |
 | + | Consommation |  | 55 272 776 | 55 272 776 |  | 68 658 421 | 68 658 421 |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI |  | 110 000 000 | 110 000 000 |  | 259 017 742 | 266 517 742 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI |  | 110 000 000 | 110 000 000 |  | 259 017 742 | 266 517 742 |
 | + | Consommation |  | 36 688 266 | 36 688 266 |  | 158 162 695 | 158 162 695 |
-| 08.56 – Maintenir le potentiel ami et autre - Flotte logistique Prévision LFI Consommation | Prévision LFI |  | 266 700 000 | 266 700 000 |  | 90 156 505 | 90 156 505 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique Prévision LFI Consommation | Prévision LFI |  | 266 700 000 | 266 700 000 |  | 90 156 505 | 90 156 505 |
 | + | Consommation |  | 229 863 001 | 229 863 001 |  | 452 507 067 | 452 507 067 |
 | 09 – Engagement et combat | Prévision LFI |  | 19 063 200 501 | 19 063 200 501 |  | 6 416 234 620 | 6 514 934 620 |
 | + | Consommation |  | 9 808 282 951 | 9 808 282 951 |  | 7 068 253 552 | 7 068 253 552 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI |  | 23 500 000 | 23 500 000 |  | 10 705 386 | 10 705 386 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI |  | 23 500 000 | 23 500 000 |  | 10 705 386 | 10 705 386 |
 | + | Consommation |  | 1 776 591 | 1 776 591 |  | 5 126 911 | 5 126 911 |
-| 09.59 – Frapper à distance - RAFALE | Prévision LFI |  | 1 085 376 000 | 1 085 376 000 |  | 1 898 533 502 | 1 959 433 502 |
+| › 09.59 – Frapper à distance - RAFALE | Prévision LFI |  | 1 085 376 000 | 1 085 376 000 |  | 1 898 533 502 | 1 959 433 502 |
 | + | Consommation |  | 883 279 248 | 883 279 248 |  | 1 891 040 998 | 1 891 040 998 |
-| 09.61 – Frapper à distance - Autres opérations | Prévision LFI |  | 433 903 285 | 433 903 285 |  | 366 831 639 | 366 831 639 |
+| › 09.61 – Frapper à distance - Autres opérations | Prévision LFI |  | 433 903 285 | 433 903 285 |  | 366 831 639 | 366 831 639 |
 | + | Consommation |  | 359 088 512 | 359 088 512 |  | 326 862 731 | 326 862 731 |
-| 09.62 – Frapper à distance - SCAF | Prévision LFI |  | 813 600 000 | 813 600 000 |  | 295 246 722 | 295 246 722 |
+| › 09.62 – Frapper à distance - SCAF | Prévision LFI |  | 813 600 000 | 813 600 000 |  | 295 246 722 | 295 246 722 |
 | + | Consommation |  | 59 047 146 | 59 047 146 |  | 362 565 852 | 362 565 852 |
-| 09.63 – Frapper à distance - Porte-avions | Prévision LFI |  | 10 250 988 200 | 10 250 988 200 |  | 271 761 140 | 271 761 140 |
+| › 09.63 – Frapper à distance - Porte-avions | Prévision LFI |  | 10 250 988 200 | 10 250 988 200 |  | 271 761 140 | 271 761 140 |
 | + | Consommation |  | 5 094 247 892 | 5 094 247 892 |  | 356 801 297 | 356 801 297 |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI |  |  | 0 |  | 929 092 | 929 092 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI |  |  | 0 |  | 929 092 | 929 092 |
 | + | Consommation |  | 127 716 | 127 716 |  | 1 390 726 | 1 390 726 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | Prévision LFI |  | 496 500 | 496 500 |  | 228 334 824 | 236 734 824 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | Prévision LFI |  | 496 500 | 496 500 |  | 228 334 824 | 236 734 824 |
 | + | Consommation |  | 27 363 806 | 27 363 806 |  | 253 689 601 | 253 689 601 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI |  |  | 0 |  | 17 809 902 | 17 809 902 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI |  |  | 0 |  | 17 809 902 | 17 809 902 |
 | + | Consommation |  | 33 804 851 | 33 804 851 |  | 25 292 258 | 25 292 258 |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI |  | 1 070 000 000 | 1 070 000 000 |  | 129 360 698 | 129 360 698 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI |  | 1 070 000 000 | 1 070 000 000 |  | 129 360 698 | 129 360 698 |
 | + | Consommation |  | 78 731 973 | 78 731 973 |  | 95 894 753 | 95 894 753 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI |  |  | 0 |  | 4 406 841 | 4 406 841 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI |  |  | 0 |  | 4 406 841 | 4 406 841 |
 | + | Consommation |  | 299 172 | 299 172 |  | 10 512 379 | 10 512 379 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI |  | 1 002 600 000 | 1 002 600 000 |  | 506 369 064 | 520 469 064 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI |  | 1 002 600 000 | 1 002 600 000 |  | 506 369 064 | 520 469 064 |
 | + | Consommation |  | 913 870 473 | 913 870 473 |  | 1 267 715 373 | 1 267 715 373 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI |  | 497 540 000 | 497 540 000 |  | 460 285 467 | 460 285 467 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI |  | 497 540 000 | 497 540 000 |  | 460 285 467 | 460 285 467 |
 | + | Consommation |  | 508 799 738 | 508 799 738 |  | 495 884 566 | 495 884 566 |
-| 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI |  | 336 000 000 | 336 000 000 |  | 1 252 562 922 | 1 252 562 922 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI |  | 336 000 000 | 336 000 000 |  | 1 252 562 922 | 1 252 562 922 |
 | + | Consommation |  | 599 037 222 | 599 037 222 |  | 1 130 534 041 | 1 130 534 041 |
-| 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI |  | 69 000 000 | 69 000 000 |  | 120 365 014 | 120 365 014 |
+| › 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI |  | 69 000 000 | 69 000 000 |  | 120 365 014 | 120 365 014 |
 | + | Consommation |  | 53 293 545 | 53 293 545 |  | 72 432 803 | 72 432 803 |
-| 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI |  | 95 608 281 | 95 608 281 |  | 216 131 606 | 216 131 606 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI |  | 95 608 281 | 95 608 281 |  | 216 131 606 | 216 131 606 |
 | + | Consommation |  | 249 301 309 | 249 301 309 |  | 242 165 441 | 242 165 441 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI |  | 97 578 235 | 97 578 235 |  | 15 211 347 | 15 211 347 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI |  | 97 578 235 | 97 578 235 |  | 15 211 347 | 15 211 347 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI |  |  | 0 |  | 3 697 785 | 3 697 785 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI |  |  | 0 |  | 3 697 785 | 3 697 785 |
 | + | Consommation |  | 235 702 | 235 702 |  | 129 624 663 | 129 624 663 |
-| 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI |  | 1 319 510 000 | 1 319 510 000 |  | 108 762 080 | 108 762 080 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI |  | 1 319 510 000 | 1 319 510 000 |  | 108 762 080 | 108 762 080 |
 | + | Consommation |  | 4 817 170 | 4 817 170 |  | 67 140 020 | 67 140 020 |
-| 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI |  | 67 500 000 | 67 500 000 |  | 58 430 678 | 58 430 678 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI |  | 67 500 000 | 67 500 000 |  | 58 430 678 | 58 430 678 |
 | + | Consommation |  | 111 656 854 | 111 656 854 |  | 38 013 896 | 38 013 896 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI |  |  | 0 |  | 99 056 358 | 99 056 358 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI |  |  | 0 |  | 99 056 358 | 99 056 358 |
 | + | Consommation |  | 84 293 063 | 84 293 063 |  | 50 828 718 | 50 828 718 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI |  | 1 900 000 000 | 1 900 000 000 |  | 351 442 553 | 366 742 553 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI |  | 1 900 000 000 | 1 900 000 000 |  | 351 442 553 | 366 742 553 |
 | + | Consommation |  | 745 210 967 | 745 210 967 |  | 244 736 526 | 244 736 526 |
 | 10 – Protection et sauvegarde | Prévision LFI |  | 1 681 759 314 | 1 681 759 314 |  | 1 397 930 884 | 1 403 630 884 |
 | + | Consommation |  | 1 039 857 098 | 1 039 857 098 |  | 1 352 806 358 | 1 352 806 358 |
-| 10.74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - SECOIA | Prévision LFI |  |  | 0 |  | 46 268 759 | 46 268 759 |
+| › 10.74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - SECOIA | Prévision LFI |  |  | 0 |  | 46 268 759 | 46 268 759 |
 | + | Consommation |  | 11 007 825 | 11 007 825 |  | 34 696 049 | 34 696 049 |
-| 10.75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Patrouilleur futur | Prévision LFI |  |  | 0 |  | 149 986 950 | 149 986 950 |
+| › 10.75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Patrouilleur futur | Prévision LFI |  |  | 0 |  | 149 986 950 | 149 986 950 |
 | + | Consommation |  | 17 490 822 | 17 490 822 |  | 128 523 836 | 128 523 836 |
-| 10.76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Missiles | Prévision LFI |  | 595 800 000 | 595 800 000 |  | 221 761 378 | 227 461 378 |
+| › 10.76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Missiles | Prévision LFI |  | 595 800 000 | 595 800 000 |  | 221 761 378 | 227 461 378 |
 | + | Consommation |  | 213 652 334 | 213 652 334 |  | 130 124 022 | 130 124 022 |
-| 10.77 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - AVSIMAR Prévision LFI Consommation | Prévision LFI |  | 540 000 | 540 000 |  | 156 094 251 | 156 094 251 |
+| › 10.77 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - AVSIMAR Prévision LFI Consommation | Prévision LFI |  | 540 000 | 540 000 |  | 156 094 251 | 156 094 251 |
 | + | Consommation |  | 325 779 446 | 325 779 446 |  | 166 566 818 | 166 566 818 |
-| 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | Prévision LFI |  | 556 750 000 | 556 750 000 |  | 78 381 427 | 78 381 427 |
+| › 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | Prévision LFI |  | 556 750 000 | 556 750 000 |  | 78 381 427 | 78 381 427 |
 | + | Consommation |  | 56 065 627 | 56 065 627 |  | 60 856 973 | 60 856 973 |
-| 10.80 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens – Alerte Avancée | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 10.80 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens – Alerte Avancée | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI |  |  | 0 |  | 238 051 845 | 238 051 845 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI |  |  | 0 |  | 238 051 845 | 238 051 845 |
 | + | Consommation |  | 105 971 888 | 105 971 888 |  | 423 375 091 | 423 375 091 |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI |  | 521 469 314 | 521 469 314 |  | 404 163 565 | 404 163 565 |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI |  | 521 469 314 | 521 469 314 |  | 404 163 565 | 404 163 565 |
 | + | Consommation |  | 266 417 172 | 266 417 172 |  | 359 647 969 | 359 647 969 |
-| 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI |  |  | 0 |  | 6 596 549 | 6 596 549 |
+| › 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI |  |  | 0 |  | 6 596 549 | 6 596 549 |
 | + | Consommation |  | 3 284 976 | 3 284 976 |  | 2 729 980 | 2 729 980 |
-| 10.88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | Prévision LFI |  | 7 200 000 | 7 200 000 |  | 6 689 459 | 6 689 459 |
+| › 10.88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | Prévision LFI |  | 7 200 000 | 7 200 000 |  | 6 689 459 | 6 689 459 |
 | + | Consommation |  | 487 774 | 487 774 |  | 297 778 | 297 778 |
-| 10.89 – Assurer la protection des forces et des sites - LAD | Prévision LFI |  |  | 0 |  | 89 936 701 | 89 936 701 |
+| › 10.89 – Assurer la protection des forces et des sites - LAD | Prévision LFI |  |  | 0 |  | 89 936 701 | 89 936 701 |
 | + | Consommation |  | 39 699 234 | 39 699 234 |  | 45 987 841 | 45 987 841 |
 | 11 – Préparation et conduite des opérations d'armement | Prévision LFI |  | 319 650 000 | 374 155 016 |  | 292 973 356 | 347 478 372 |
 | + | Consommation |  | 371 351 748 | 371 351 748 |  | 322 636 304 | 322 636 304 |
@@ -17904,7 +17904,7 @@ ACTION 07 – Commandement et maîtrise de l'information
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 07 – Commandement et maîtrise de l'information | Prévision LFI y.c. FdC et AdP |  | 2 970 081 276 | 2 970 081 276 |  | 3 198 568 283 | 3 198 568 283 |
 | + | Réalisation |  | 3 489 250 749 | 3 489 250 749 |  | 2 425 173 060 | 2 425 173 060 |
-| 07.22 – Commander et conduire - |  |  |  | 0 |  | 1 876 766 | 1 876 766 |
+| › 07.22 – Commander et conduire - |  |  |  | 0 |  | 1 876 766 | 1 876 766 |
 | Hébergerment-Cloud |  |  | 5 871 798 | 5 871 798 |  |  | 0 |
 | 07.23 – Commander et conduire - |  |  | 56 000 000 | 56 000 000 |  | 43 228 489 | 43 228 489 |
 | ARTEMIS IA |  |  | 16 491 880 | 16 491 880 |  | 28 220 950 | 28 220 950 |
@@ -23031,17 +23031,17 @@ ACTION 09 – Engagement et combat
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09 – Engagement et combat | Prévision LFI y.c. FdC et AdP |  | 19 063 200 501 | 19 063 200 501 |  | 6 514 934 620 | 6 514 934 620 |
 | + | Réalisation |  | 9 808 282 951 | 9 808 282 951 |  | 7 068 253 552 | 7 068 253 552 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI y.c. FdC et AdP |  | 23 500 000 | 23 500 000 |  | 10 705 386 | 10 705 386 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI y.c. FdC et AdP |  | 23 500 000 | 23 500 000 |  | 10 705 386 | 10 705 386 |
 | + | Réalisation |  | 1 776 591 | 1 776 591 |  | 5 126 911 | 5 126 911 |
-| 09.59 – Frapper à distance - RAFALE | Prévision LFI y.c. FdC et AdP |  | 1 085 376 000 | 1 085 376 000 |  | 1 959 433 502 | 1 959 433 502 |
+| › 09.59 – Frapper à distance - RAFALE | Prévision LFI y.c. FdC et AdP |  | 1 085 376 000 | 1 085 376 000 |  | 1 959 433 502 | 1 959 433 502 |
 | + | Réalisation |  | 883 279 248 | 883 279 248 |  | 1 891 040 998 | 1 891 040 998 |
-| 09.61 – Frapper à distance - Autres opérations | Prévision LFI y.c. FdC et AdP |  | 433 903 285 | 433 903 285 |  | 366 831 639 | 366 831 639 |
+| › 09.61 – Frapper à distance - Autres opérations | Prévision LFI y.c. FdC et AdP |  | 433 903 285 | 433 903 285 |  | 366 831 639 | 366 831 639 |
 | + | Réalisation |  | 359 088 512 | 359 088 512 |  | 326 862 731 | 326 862 731 |
-| 09.62 – Frapper à distance - SCAF | Prévision LFI y.c. FdC et AdP |  | 813 600 000 | 813 600 000 |  | 295 246 722 | 295 246 722 |
+| › 09.62 – Frapper à distance - SCAF | Prévision LFI y.c. FdC et AdP |  | 813 600 000 | 813 600 000 |  | 295 246 722 | 295 246 722 |
 | + | Réalisation |  | 59 047 146 | 59 047 146 |  | 362 565 852 | 362 565 852 |
-| 09.63 – Frapper à distance - Porte-avions | Prévision LFI y.c. FdC et AdP |  | 10 250 988 200 | 10 250 988 200 |  | 271 761 140 | 271 761 140 |
+| › 09.63 – Frapper à distance - Porte-avions | Prévision LFI y.c. FdC et AdP |  | 10 250 988 200 | 10 250 988 200 |  | 271 761 140 | 271 761 140 |
 | + | Réalisation |  | 5 094 247 892 | 5 094 247 892 |  | 356 801 297 | 356 801 297 |
-| 09.66 – Opérer en milieu hostile - |  |  |  | 0 |  | 929 092 | 929 092 |
+| › 09.66 – Opérer en milieu hostile - |  |  |  | 0 |  | 929 092 | 929 092 |
 | Véhicule blindé de combat d'infanterie (VBCI) |  |  | 127 716 | 127 716 |  | 1 390 726 | 1 390 726 |
 | 09.68 – Opérer en milieu hostile - |  |  | 496 500 | 496 500 |  | 236 734 824 | 236 734 824 |
 | Hélicoptère TIGRE |  |  | 27 363 806 | 27 363 806 |  | 253 689 601 | 253 689 601 |

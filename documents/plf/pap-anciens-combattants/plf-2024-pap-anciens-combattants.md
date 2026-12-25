@@ -239,15 +239,15 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 | + | PLF 2024 | 26 085 874 | \+6,23 % | 21 649 000 | 26 085 874 | \+6,37 % | 21 649 000 |
 | 09 – Politique de mémoire | LFI 2023 | 22 661 055 |  | 63 809 | 22 661 055 |  | 63 809 |
 | + | PLF 2024 | 42 429 366 | \+87,23 % | 75 000 | 42 429 366 | \+87,23 % | 75 000 |
-| 09-01 – Mémoire & patrimoine mémoriel | PLF 2024 | 40 690 000 |  | 75 000 | 40 690 000 |  | 75 000 |
-| 09-02 – Conseil national des communes compagnons de la libération - Subventions | LFI 2023 | 1 739 366 |  |  | 1 739 366 |  |  |
+| › 09-01 – Mémoire & patrimoine mémoriel | PLF 2024 | 40 690 000 |  | 75 000 | 40 690 000 |  | 75 000 |
+| › 09-02 – Conseil national des communes compagnons de la libération - Subventions | LFI 2023 | 1 739 366 |  |  | 1 739 366 |  |  |
 | + | PLF 2024 | 1 739 366 |  |  | 1 739 366 |  |  |
 | 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | LFI 2023 | 91 551 101 |  |  | 91 551 101 |  |  |
 | + | PLF 2024 | 88 140 835 | -3,72 % |  | 88 140 835 | -3,72 % |  |
 | 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | LFI 2023 | 42 659 381 |  |  | 42 659 381 |  |  |
 | + | PLF 2024 | 40 092 802 | -6,02 % |  | 40 092 802 | -6,02 % |  |
-| 01-01 – Indemnisation des victimes de spoliations | PLF 2024 | 10 800 846 |  |  | 10 800 846 |  |  |
-| 01-02 – Indemnisation des victimes d'actes antisémites | PLF 2024 | 29 291 956 |  |  | 29 291 956 |  |  |
+| › 01-01 – Indemnisation des victimes de spoliations | PLF 2024 | 10 800 846 |  |  | 10 800 846 |  |  |
+| › 01-02 – Indemnisation des victimes d'actes antisémites | PLF 2024 | 29 291 956 |  |  | 29 291 956 |  |  |
 | 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | LFI 2023 | 48 891 720 |  |  | 48 891 720 |  |  |
 | + | PLF 2024 | 48 048 033 | -1,73 % |  | 48 048 033 | -1,73 % |  |
 | Totaux | LFI 2023 | 1 924 164 355 |  | 30 451 345 | 1 930 871 498 |  | 30 451 345 |
@@ -877,9 +877,9 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 25 485 874 | 220 000 | 380 000 | 26 085 874 | 21 649 000 |
 | 09 – Politique de mémoire | LFI 2023 | 8 789 366 | 0 | 13 871 689 | 22 661 055 | 63 809 |
 | + | PLF 2024 | 24 359 366 | 0 | 18 070 000 | 42 429 366 | 75 000 |
-| 09.01 – Mémoire & patrimoine mémoriel | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 09.01 – Mémoire & patrimoine mémoriel | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 22 620 000 | 0 | 18 070 000 | 40 690 000 | 75 000 |
-| 09.02 – Conseil national des communes compagnons de la libération - Subventions | LFI 2023 | 1 739 366 | 0 | 0 | 1 739 366 | 0 |
+| › 09.02 – Conseil national des communes compagnons de la libération - Subventions | LFI 2023 | 1 739 366 | 0 | 0 | 1 739 366 | 0 |
 | + | PLF 2024 | 1 739 366 | 0 | 0 | 1 739 366 | 0 |
 | Totaux | LFI 2023 | 111 324 874 | 0 | 1 721 288 380 | 1 832 613 254 | 30 451 345 |
 | + | PLF 2024 | 131 245 794 | 220 000 | 1 694 690 830 | 1 826 156 624 | 21 874 000 |
@@ -927,9 +927,9 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 25 485 874 | 220 000 | 380 000 | 26 085 874 | 21 649 000 |
 | 09 – Politique de mémoire | LFI 2023 | 8 789 366 | 0 | 13 871 689 | 22 661 055 | 63 809 |
 | + | PLF 2024 | 24 359 366 | 0 | 18 070 000 | 42 429 366 | 75 000 |
-| 09.01 – Mémoire & patrimoine mémoriel | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 09.01 – Mémoire & patrimoine mémoriel | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 22 620 000 | 0 | 18 070 000 | 40 690 000 | 75 000 |
-| 09.02 – Conseil national des communes compagnons de la libération - Subventions | LFI 2023 | 1 739 366 | 0 | 0 | 1 739 366 | 0 |
+| › 09.02 – Conseil national des communes compagnons de la libération - Subventions | LFI 2023 | 1 739 366 | 0 | 0 | 1 739 366 | 0 |
 | + | PLF 2024 | 1 739 366 | 0 | 0 | 1 739 366 | 0 |
 | Totaux | LFI 2023 | 111 292 017 | 6 740 000 | 1 721 288 380 | 1 839 320 397 | 30 451 345 |
 | + | PLF 2024 | 131 245 794 | 9 380 000 | 1 694 690 830 | 1 835 316 624 | 21 874 000 |
@@ -2677,9 +2677,9 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | LFI 2023 | 1 441 930 | 390 857 | 40 826 594 | 42 659 381 | 0 |
 | + | PLF 2024 | 1 467 031 | 386 483 | 38 239 288 | 40 092 802 | 0 |
-| 01.01 – Indemnisation des victimes de spoliations | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 01.01 – Indemnisation des victimes de spoliations | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 1 467 031 | 333 815 | 9 000 000 | 10 800 846 | 0 |
-| 01.02 – Indemnisation des victimes d'actes antisémites | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 01.02 – Indemnisation des victimes d'actes antisémites | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 0 | 52 668 | 29 239 288 | 29 291 956 | 0 |
 | 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | LFI 2023 | 0 | 91 353 | 48 800 367 | 48 891 720 | 0 |
 | + | PLF 2024 | 0 | 87 595 | 47 960 438 | 48 048 033 | 0 |
@@ -2696,9 +2696,9 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | LFI 2023 | 1 441 930 | 390 857 | 40 826 594 | 42 659 381 | 0 |
 | + | PLF 2024 | 1 467 031 | 386 483 | 38 239 288 | 40 092 802 | 0 |
-| 01.01 – Indemnisation des victimes de spoliations | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 01.01 – Indemnisation des victimes de spoliations | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 1 467 031 | 333 815 | 9 000 000 | 10 800 846 | 0 |
-| 01.02 – Indemnisation des victimes d'actes antisémites | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| › 01.02 – Indemnisation des victimes d'actes antisémites | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 0 | 52 668 | 29 239 288 | 29 291 956 | 0 |
 | 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | LFI 2023 | 0 | 91 353 | 48 800 367 | 48 891 720 | 0 |
 | + | PLF 2024 | 0 | 87 595 | 47 960 438 | 48 048 033 | 0 |

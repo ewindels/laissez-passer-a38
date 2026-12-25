@@ -994,37 +994,37 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 | + | PLF 2025 | 1 638 605 399 | -13,24 % |  | 1 628 195 137 | -16,44 % |  |
 | 11 – Recherche dans le domaine des risques | LFI 2024 | 188 988 778 |  |  | 188 988 778 |  |  |
 | + | PLF 2025 | 6 373 110 | -96,63 % |  | 6 373 110 | -96,63 % |  |
-| 11-01 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2024 | 6 373 110 |  |  | 6 373 110 |  |  |
+| › 11-01 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2024 | 6 373 110 |  |  | 6 373 110 |  |  |
 | + | PLF 2025 | 6 373 110 |  |  | 6 373 110 |  |  |
-| 11-02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | LFI 2024 | 182 615 668 |  |  | 182 615 668 |  |  |
+| › 11-02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | LFI 2024 | 182 615 668 |  |  | 182 615 668 |  |  |
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | LFI 2024 | 101 533 447 |  |  | 101 533 447 |  |  |
 | + | PLF 2025 | 101 062 640 | -0,46 % |  | 101 062 640 | -0,46 % |  |
-| 12-01 – Université Gustave Eiffel | LFI 2024 | 85 310 044 |  |  | 85 310 044 |  |  |
+| › 12-01 – Université Gustave Eiffel | LFI 2024 | 85 310 044 |  |  | 85 310 044 |  |  |
 | + | PLF 2025 | 84 839 237 | -0,55 % |  | 84 839 237 | -0,55 % |  |
-| 12-03 – Centre scientifique et technique du bâtiment (CSTB) | LFI 2024 | 16 223 403 |  |  | 16 223 403 |  |  |
+| › 12-03 – Centre scientifique et technique du bâtiment (CSTB) | LFI 2024 | 16 223 403 |  |  | 16 223 403 |  |  |
 | + | PLF 2025 | 16 223 403 |  |  | 16 223 403 |  |  |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2024 | 1 551 198 |  |  | 1 551 198 |  |  |
 | + | PLF 2025 | 1 551 198 |  |  | 1 551 198 |  |  |
-| 13-01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | LFI 2024 | 1 551 198 |  |  | 1 551 198 |  |  |
+| › 13-01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | LFI 2024 | 1 551 198 |  |  | 1 551 198 |  |  |
 | + | PLF 2025 | 1 551 198 |  |  | 1 551 198 |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2024 | 70 000 000 |  |  | 129 900 000 |  |  |
 | + | PLF 2025 | 65 000 000 | -7,14 % |  | 54 589 738 | -57,98 % |  |
-| 14-01 – Recherches en amont | LFI 2024 | 59 500 000 |  |  | 110 415 000 |  |  |
+| › 14-01 – Recherches en amont | LFI 2024 | 59 500 000 |  |  | 110 415 000 |  |  |
 | + | PLF 2025 | 48 481 481 | -18,52 % |  | 35 426 227 | -67,92 % |  |
-| 14-03 – Equipementier | LFI 2024 | 10 500 000 |  |  | 19 485 000 |  |  |
+| › 14-03 – Equipementier | LFI 2024 | 10 500 000 |  |  | 19 485 000 |  |  |
 | + | PLF 2025 | 16 518 519 | \+57,32 % |  | 19 163 511 | -1,65 % |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | LFI 2024 | 780 000 000 |  |  | 780 000 000 |  |  |
 | + | PLF 2025 | 780 000 000 |  |  | 780 000 000 |  |  |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | LFI 2024 | 558 293 105 |  |  | 558 293 105 |  |  |
 | + | PLF 2025 | 499 327 699 | -10,56 % |  | 499 327 699 | -10,56 % |  |
-| 16-01 – Soutien aux activités nucléaires du CEA | LFI 2024 | 558 293 105 |  |  | 558 293 105 |  |  |
+| › 16-01 – Soutien aux activités nucléaires du CEA | LFI 2024 | 558 293 105 |  |  | 558 293 105 |  |  |
 | + | PLF 2025 | 499 327 699 | -10,56 % |  | 499 327 699 | -10,56 % |  |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2024 | 188 216 691 |  |  | 188 216 691 |  |  |
 | + | PLF 2025 | 185 290 752 | -1,55 % |  | 185 290 752 | -1,55 % |  |
-| 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2024 | 61 000 000 |  |  | 61 000 000 |  |  |
+| › 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2024 | 61 000 000 |  |  | 61 000 000 |  |  |
 | + | PLF 2025 | 61 000 000 |  |  | 61 000 000 |  |  |
-| 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2024 | 127 216 691 |  |  | 127 216 691 |  |  |
+| › 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2024 | 127 216 691 |  |  | 127 216 691 |  |  |
 | + | PLF 2025 | 124 290 752 | -2,30 % |  | 124 290 752 | -2,30 % |  |
 | 192 – Recherche et enseignement supérieur en matière économique et industrielle | LFI 2024 | 678 136 541 |  |  | 688 636 541 |  |  |
 | + | PLF 2025 | 367 158 599 | -45,86 % |  | 371 158 599 | -46,10 % |  |

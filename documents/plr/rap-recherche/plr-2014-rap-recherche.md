@@ -17115,37 +17115,37 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 20 099 347 | 20 099 347 |  | 20 099 347 | 20 099 347 |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI |  | 31 686 321 | 31 686 321 |  | 37 686 321 | 37 686 321 |
 | + | Consommation |  | -156 380 995 | -156 380 995 |  | -150 381 524 | -150 381 524 |
-| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI |  | 1 589 283 | 1 589 283 |  | 1 589 283 | 1 589 283 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI |  | 1 589 283 | 1 589 283 |  | 1 589 283 | 1 589 283 |
 | + | Consommation |  | 1 526 839 | 1 526 839 |  | 1 526 839 | 1 526 839 |
-| 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI |  | 26 123 831 | 26 123 831 |  | 26 123 831 | 26 123 831 |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI |  | 26 123 831 | 26 123 831 |  | 26 123 831 | 26 123 831 |
 | + | Consommation |  | -161 360 163 | -161 360 163 |  | -160 748 434 | -160 748 434 |
-| 13.03 – Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |  |  |
-| 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI |  | 945 249 | 945 249 |  | 2 288 402 | 2 288 402 |
+| › 13.03 – Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |  |  |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI |  | 945 249 | 945 249 |  | 2 288 402 | 2 288 402 |
 | + | Consommation |  | 621 462 | 621 462 |  | 1 462 753 | 1 462 753 |
-| 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI |  | 453 827 | 453 827 |  | 1 007 092 | 1 007 092 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI |  | 453 827 | 453 827 |  | 1 007 092 | 1 007 092 |
 | + | Consommation |  | 375 961 | 375 961 |  | 1 182 373 | 1 182 373 |
-| 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI |  | 796 421 | 796 421 |  | 1 877 129 | 1 877 129 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI |  | 796 421 | 796 421 |  | 1 877 129 | 1 877 129 |
 | + | Consommation |  | 625 291 | 625 291 |  | 2 124 721 | 2 124 721 |
-| 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI |  | 378 188 | 378 188 |  | 1 262 107 | 1 262 107 |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI |  | 378 188 | 378 188 |  | 1 262 107 | 1 262 107 |
 | + | Consommation |  | 455 998 | 455 998 |  | 1 218 120 | 1 218 120 |
-| 13.08 – Risque, santé, environnement | Prévision LFI |  | 754 153 | 754 153 |  | 1 391 170 | 1 391 170 |
+| › 13.08 – Risque, santé, environnement | Prévision LFI |  | 754 153 | 754 153 |  | 1 391 170 | 1 391 170 |
 | + | Consommation |  | 600 755 | 600 755 |  | 867 633 | 867 633 |
-| 13.09 – Biodiversité | Prévision LFI |  | 378 189 | 378 189 |  | 1 435 047 | 1 435 047 |
+| › 13.09 – Biodiversité | Prévision LFI |  | 378 189 | 378 189 |  | 1 435 047 | 1 435 047 |
 | + | Consommation |  | 458 933 | 458 933 |  | 1 461 745 | 1 461 745 |
-| 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI |  | 267 180 | 267 180 |  | 712 260 | 712 260 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI |  | 267 180 | 267 180 |  | 712 260 | 712 260 |
 | + | Consommation |  | 313 929 | 313 929 |  | 522 726 | 522 726 |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI |  | 83 088 336 | 333 088 336 |  | 87 088 336 | 337 088 336 |
 | + | Consommation |  | 507 238 304 | 507 238 304 |  | 515 141 862 | 515 141 862 |
-| 14.01 – Recherches en amont | Prévision LFI |  | 59 872 000 | 59 872 000 |  | 63 872 000 | 63 872 000 |
+| › 14.01 – Recherches en amont | Prévision LFI |  | 59 872 000 | 59 872 000 |  | 63 872 000 | 63 872 000 |
 | + | Consommation |  | 243 029 566 | 243 029 566 |  | 245 030 833 | 245 030 833 |
-| 14.02 – Subventions à des organismes de recherche | Prévision LFI |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
 | + | Consommation |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
-| 14.03 – Equipementier | Prévision LFI |  | 23 088 336 | 23 088 336 |  | 23 088 336 | 23 088 336 |
+| › 14.03 – Equipementier | Prévision LFI |  | 23 088 336 | 23 088 336 |  | 23 088 336 | 23 088 336 |
 | + | Consommation |  | 13 017 000 | 13 017 000 |  | 16 671 438 | 16 671 438 |
-| 14.04 – Avions | Prévision LFI |  |  | 250 000 000 |  |  | 250 000 000 |
+| › 14.04 – Avions | Prévision LFI |  |  | 250 000 000 |  |  | 250 000 000 |
 | + | Consommation |  | 251 063 738 | 251 063 738 |  | 252 811 591 | 252 811 591 |
-| 14.05 – Moteurs |  |  |  |  |  |  |  |
-| 14.06 – Hélicoptères |  |  | 0 | 0 |  | 500 000 | 500 000 |
+| › 14.05 – Moteurs |  |  |  |  |  |  |  |
+| › 14.06 – Hélicoptères |  |  | 0 | 0 |  | 500 000 | 500 000 |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI |  | 309 000 000 | 309 000 000 |  | 309 000 000 | 309 000 000 |
 | + | Consommation |  | 309 000 000 | 309 000 000 |  | 309 000 000 | 309 000 000 |
 | Total des crédits prévus en LFI |  |  | 1 380 719 166 | 1 630 719 166 |  | 1 390 719 166 | 1 640 719 166 |

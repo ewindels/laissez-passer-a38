@@ -18540,23 +18540,23 @@ Le dispositif de soutien à la production d’hydrogène décarboné, annoncé d
 | + | Consommation 2024 |  | 4 036 711 | 4 036 711 |  |
 | 15 – Frais divers | Prévision LFI 2024 |  | 404 922 | 404 922 | 404 922 |
 | + | Consommation 2024 | 1 392 237 | 22 708 800 | 24 101 037 |  |
-| 15.01 – Frais financiers et de gestion des contrats | Prévision LFI 2024 |  |  | 0 | 0 |
+| › 15.01 – Frais financiers et de gestion des contrats | Prévision LFI 2024 |  |  | 0 | 0 |
 | + | Consommation 2024 |  | 22 708 800 | 22 708 800 |  |
-| 15.02 – Frais d'intermédiation | Prévision LFI 2024 |  | 404 922 | 404 922 | 404 922 |
+| › 15.02 – Frais d'intermédiation | Prévision LFI 2024 |  | 404 922 | 404 922 | 404 922 |
 | + | Consommation 2024 | 1 392 237 |  | 1 392 237 |  |
-| 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2024 |  |  | 0 | 0 |
+| › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2024 |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  | 0 |  |
 | 17 – Mesures exceptionnelles de protection des consommateurs | Prévision LFI 2024 |  | 1 558 258 647 | 1 558 258 647 | 1 558 258 647 |
 | + | Consommation 2024 | 409 927 | 681 116 733 | 681 526 659 |  |
-| 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI 2024 |  | 1 258 258 647 | 1 258 258 647 | 1 258 258 647 |
+| › 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI 2024 |  | 1 258 258 647 | 1 258 258 647 | 1 258 258 647 |
 | + | Consommation 2024 | 409 927 | 198 111 336 | 198 521 262 |  |
-| 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI 2024 |  | 300 000 000 | 300 000 000 | 300 000 000 |
+| › 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI 2024 |  | 300 000 000 | 300 000 000 | 300 000 000 |
 | + | Consommation 2024 |  | 483 005 397 | 483 005 397 |  |
-| 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI 2024 |  |  | 0 | 0 |
+| › 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI 2024 |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  | 0 |  |
 | 18 – Soutien hydrogène | Prévision LFI 2024 |  | 680 000 000 | 680 000 000 | 680 000 000 |
 | + | Consommation 2024 |  |  | 0 |  |
-| 18.01 – Soutien hydrogène | Prévision LFI 2024 |  | 680 000 000 | 680 000 000 | 680 000 000 |
+| › 18.01 – Soutien hydrogène | Prévision LFI 2024 |  | 680 000 000 | 680 000 000 | 680 000 000 |
 | + | Consommation 2024 |  |  | 0 |  |
 | Total des AE prévues en LFI 0 5 539 000 000 |  |  |  | 5 539 000 000 | 5 539 000 000 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
@@ -18666,49 +18666,49 @@ Le dispositif de soutien à la production d’hydrogène décarboné, annoncé d
 | + |  | 68 131 658 |  |  | 68 131 658 |
 | › 10 – Soutien à l'injection de biométhane |  | 34 349 736 | 34 349 736 |  | 34 349 736 |
 | + |  | 43 159 130 |  |  | 43 159 130 |
-| › 10.01 – Soutien à l'injection de biométhane |  | 34 349 736 | 34 349 736 |  | 34 349 736 |
+| ›› 10.01 – Soutien à l'injection de biométhane |  | 34 349 736 | 34 349 736 |  | 34 349 736 |
 | + |  | 43 159 130 |  |  | 43 159 130 |
 | › 11 – Soutien dans les zones non interconnectées au réseau métropolitain |  | 2 478 057 855 | 2 478 057 855 |  | 2 478 057 855 |
 | + |  | 3 166 061 422 |  |  | 3 166 061 422 |
-| › 11.01 – Soutien à la transition énergétique dans les ZNI |  | 748 150 974 | 748 150 974 |  | 748 150 974 |
+| ›› 11.01 – Soutien à la transition énergétique dans les ZNI |  | 748 150 974 | 748 150 974 |  | 748 150 974 |
 | + |  | 737 028 111 |  |  | 737 028 111 |
-| › 11.02 – Mécanismes de solidarité avec les ZNI |  | 1 729 906 881 | 1 729 906 881 |  | 1 729 906 881 |
+| ›› 11.02 – Mécanismes de solidarité avec les ZNI |  | 1 729 906 881 | 1 729 906 881 |  | 1 729 906 881 |
 | + |  | 2 429 033 311 |  |  | 2 429 033 311 |
 | › 12 – Soutien à la cogénération au gaz naturel et autres moyens thermiques |  | 376 749 591 | 376 749 591 |  | 376 749 591 |
 | + |  | 214 110 942 |  |  | 214 110 942 |
-| › 12.01 – Soutien à la cogénération au gaz naturel et autres moyens thermiques |  | 376 749 591 | 376 749 591 |  | 376 749 591 |
+| ›› 12.01 – Soutien à la cogénération au gaz naturel et autres moyens thermiques |  | 376 749 591 | 376 749 591 |  | 376 749 591 |
 | + |  | 214 110 942 |  |  | 214 110 942 |
 | › 13 – Soutien aux effacements de consommation |  | 72 000 000 | 72 000 000 |  | 72 000 000 |
 | + |  | 63 048 305 |  |  | 63 048 305 |
-| › 13.01 – Soutien aux effacements |  | 72 000 000 | 72 000 000 |  | 72 000 000 |
+| ›› 13.01 – Soutien aux effacements |  | 72 000 000 | 72 000 000 |  | 72 000 000 |
 | + |  | 63 048 305 |  |  | 63 048 305 |
 | › 14 – Dispositions sociales pour les consommateurs en situation de précarité énergétique |  | 43 928 130 | 43 928 130 |  | 43 928 130 |
 | + |  | 50 967 914 |  |  | 50 967 914 |
-| › 14.01 – Compensation des versements au fond de solidarité logement |  | 29 199 004 | 29 199 004 |  | 29 199 004 |
+| ›› 14.01 – Compensation des versements au fond de solidarité logement |  | 29 199 004 | 29 199 004 |  | 29 199 004 |
 | + |  | 29 198 813 |  |  | 29 198 813 |
-| › 14.02 – Dispositif d'affichage déporté de la consommation d'énergie |  | 7 116 500 | 7 116 500 |  | 7 116 500 |
+| ›› 14.02 – Dispositif d'affichage déporté de la consommation d'énergie |  | 7 116 500 | 7 116 500 |  | 7 116 500 |
 | + |  | 14 023 878 |  |  | 14 023 878 |
-| › 14.03 – Autres dispositifs de lutte contre la précarité énergétique |  | 7 612 626 | 7 612 626 |  | 7 612 626 |
+| ›› 14.03 – Autres dispositifs de lutte contre la précarité énergétique |  | 7 612 626 | 7 612 626 |  | 7 612 626 |
 | + |  | 7 745 223 |  |  | 7 745 223 |
 | › 15 – Frais divers |  | 73 274 265 | 73 274 265 |  | 73 274 265 |
 | + | 569 853 | 87 149 793 |  |  | 87 719 646 |
-| › 15.01 – Frais financiers et de gestion des contrats |  | 72 364 658 | 72 364 658 |  | 72 364 658 |
+| ›› 15.01 – Frais financiers et de gestion des contrats |  | 72 364 658 | 72 364 658 |  | 72 364 658 |
 | + |  | 86 146 510 |  |  | 86 146 510 |
-| › 15.02 – Frais d'intermédiation |  | 909 607 | 909 607 |  | 909 607 |
+| ›› 15.02 – Frais d'intermédiation |  | 909 607 | 909 607 |  | 909 607 |
 | + | 569 853 | 1 003 283 |  |  | 1 573 136 |
-| › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique |  |  | 0 |  | 0 |
+| ›› 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique |  |  | 0 |  | 0 |
 | + |  |  |  |  | 0 |
 | › 17 – Mesures exceptionnelles de protection des consommateurs |  | 17 921 640 423 | 17 921 640 423 |  | 17 921 640 423 |
 | + | 43 601 | 15 168 915 279 |  |  | 15 168 958 880 |
-| › 17.01 – Mesures à destination des consommateurs d'électricité |  | 8 879 488 915 | 8 879 488 915 |  | 8 879 488 915 |
+| ›› 17.01 – Mesures à destination des consommateurs d'électricité |  | 8 879 488 915 | 8 879 488 915 |  | 8 879 488 915 |
 | + |  | 9 901 602 216 |  |  | 9 901 602 216 |
-| › 17.02 – Mesures à destination des consommateurs de gaz |  | 9 042 151 508 | 9 042 151 508 |  | 9 042 151 508 |
+| ›› 17.02 – Mesures à destination des consommateurs de gaz |  | 9 042 151 508 | 9 042 151 508 |  | 9 042 151 508 |
 | + | 43 601 | 5 369 613 063 |  |  | 5 369 656 664 |
-| › 17.03 – Mesures à destination des consommateurs de carburants |  |  | 0 |  | 0 |
+| ›› 17.03 – Mesures à destination des consommateurs de carburants |  |  | 0 |  | 0 |
 | + |  | -102 300 000 |  |  | -102 300 000 |
 | › 18 – Soutien hydrogène |  |  | 0 |  | 0 |
 | + |  |  |  |  | 0 |
-| › 18.01 – Soutien hydrogène |  |  | 0 |  | 0 |
+| ›› 18.01 – Soutien hydrogène |  |  | 0 |  | 0 |
 | + |  |  |  |  | 0 |
 | Total des AE prévues en LFI 0 21 000 000 000 |  |  | 21 000 000 000 |  | 21 000 000 000 |
 | Total des AE consommées 613 455 20 169 277 671 |  |  |  |  | 20 169 891 125 |
@@ -18783,7 +18783,7 @@ Le dispositif de soutien à la production d’hydrogène décarboné, annoncé d
 | + | Consommation 2023 |  | -102 300 000 |  | -102 300 000 |
 | › 18 – Soutien hydrogène | Prévision LFI 2023 |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  | 0 |
-| › 18.01 – Soutien hydrogène | Prévision LFI 2023 |  |  | 0 | 0 |
+| ›› 18.01 – Soutien hydrogène | Prévision LFI 2023 |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  | 0 |
 | Total des CP prévus en LFI 0 21 000 000 000 |  |  |  | 21 000 000 000 | 21 000 000 000 |
 | Total des CP consommés 906 527 20 169 277 671 |  |  |  |  | 20 170 184 198 |

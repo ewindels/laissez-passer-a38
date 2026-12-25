@@ -4917,37 +4917,37 @@ Le réalisé est légèrement inférieur à l’objectif prévisionnel en raison
 | + | Consommation 2020 | 82 502 565 | 187 502 116 | 1 670 000 |  | 271 674 681 |  |
 | 04 – Préparation des forces aériennes | Prévision LFI 2020 | 4 810 716 153 | 235 900 789 |  |  | 5 046 616 942 | 5 079 993 531 |
 | + | Consommation 2020 | 2 810 721 248 | 208 980 813 | 8 312 004 | 456 300 | 3 028 470 365 |  |
-| 04.02 – Commandement et activités centralisées des forces aériennes | Prévision LFI 2020 | 18 601 110 |  |  |  | 18 601 110 | 32 760 817 |
+| › 04.02 – Commandement et activités centralisées des forces aériennes | Prévision LFI 2020 | 18 601 110 |  |  |  | 18 601 110 | 32 760 817 |
 | + | Consommation 2020 | 9 112 559 | 80 654 | 1 471 846 |  | 10 665 059 |  |
-| 04.03 – Activités des forces aériennes | Prévision LFI 2020 | 282 552 838 |  |  |  | 282 552 838 | 287 269 342 |
+| › 04.03 – Activités des forces aériennes | Prévision LFI 2020 | 282 552 838 |  |  |  | 282 552 838 | 287 269 342 |
 | + | Consommation 2020 | 291 893 156 | 242 641 | 333 564 |  | 292 469 361 |  |
-| 04.04 – Activités des forces aériennes stratégiques | Prévision LFI 2020 | 123 454 056 |  |  |  | 123 454 056 | 123 454 056 |
+| › 04.04 – Activités des forces aériennes stratégiques | Prévision LFI 2020 | 123 454 056 |  |  |  | 123 454 056 | 123 454 056 |
 | + | Consommation 2020 | 113 834 964 |  |  |  | 113 834 964 |  |
-| 04.05 – Ressources humaines des forces aériennes | Prévision LFI 2020 | 112 815 250 | 460 459 |  |  | 113 275 709 | 113 487 217 |
+| › 04.05 – Ressources humaines des forces aériennes | Prévision LFI 2020 | 112 815 250 | 460 459 |  |  | 113 275 709 | 113 487 217 |
 | + | Consommation 2020 | 116 599 767 | 1 008 574 |  | 456 300 | 118 064 641 |  |
-| 04.06 – Entretien et équipements des forces aériennes | Prévision LFI 2020 | 4 267 989 241 | 76 522 330 |  |  | 4 344 511 571 | 4 358 800 441 |
+| › 04.06 – Entretien et équipements des forces aériennes | Prévision LFI 2020 | 4 267 989 241 | 76 522 330 |  |  | 4 344 511 571 | 4 358 800 441 |
 | + | Consommation 2020 | 2 223 574 188 | 73 534 825 | 6 506 594 |  | 2 303 615 608 |  |
-| 04.09 – Service industriel aéronautique (SIAé) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 04.09 – Service industriel aéronautique (SIAé) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | -1 050 522 |  |  |  | -1 050 522 |  |
-| 04.11 – Infrastructures aériennes | Prévision LFI 2020 |  | 158 918 000 |  |  | 158 918 000 | 158 918 000 |
+| › 04.11 – Infrastructures aériennes | Prévision LFI 2020 |  | 158 918 000 |  |  | 158 918 000 | 158 918 000 |
 | + | Consommation 2020 | 51 513 109 | 134 018 119 |  |  | 185 531 228 |  |
-| 04.12 – Activités spatiales | Prévision LFI 2020 | 5 303 658 |  |  |  | 5 303 658 | 5 303 658 |
+| › 04.12 – Activités spatiales | Prévision LFI 2020 | 5 303 658 |  |  |  | 5 303 658 | 5 303 658 |
 | + | Consommation 2020 | 5 244 026 | 96 000 |  |  | 5 340 026 |  |
 | 05 – Logistique et soutien interarmées | Prévision LFI 2020 | 1 992 342 747 | 423 529 782 | 564 167 |  | 2 416 436 696 | 2 622 108 688 |
 | + | Consommation 2020 | 2 460 394 350 | 211 773 902 | 1 227 248 | 2 522 | 2 673 398 022 |  |
-| 05.11 – Infrastructures de santé | Prévision LFI 2020 |  | 47 204 561 |  |  | 47 204 561 | 47 204 561 |
+| › 05.11 – Infrastructures de santé | Prévision LFI 2020 |  | 47 204 561 |  |  | 47 204 561 | 47 204 561 |
 | + | Consommation 2020 | 3 231 324 | 37 441 472 |  |  | 40 672 796 |  |
-| 05.80 – Fonction santé | Prévision LFI 2020 | 207 711 820 | 10 066 216 | 564 167 |  | 218 342 203 | 394 595 976 |
+| › 05.80 – Fonction santé | Prévision LFI 2020 | 207 711 820 | 10 066 216 | 564 167 |  | 218 342 203 | 394 595 976 |
 | + | Consommation 2020 | 338 340 784 | 19 376 878 | 27 248 | 2 522 | 357 747 432 |  |
-| 05.82 – Soutien des forces par les bases de défense | Prévision LFI 2020 | 978 437 028 | 207 707 905 |  |  | 1 186 144 933 | 1 197 472 152 |
+| › 05.82 – Soutien des forces par les bases de défense | Prévision LFI 2020 | 978 437 028 | 207 707 905 |  |  | 1 186 144 933 | 1 197 472 152 |
 | + | Consommation 2020 | 1 277 478 439 | 30 416 261 |  |  | 1 307 894 699 |  |
-| 05.83 – Soutiens complémentaires | Prévision LFI 2020 | 150 983 421 |  |  |  | 150 983 421 | 150 999 421 |
+| › 05.83 – Soutiens complémentaires | Prévision LFI 2020 | 150 983 421 |  |  |  | 150 983 421 | 150 999 421 |
 | + | Consommation 2020 | 86 398 874 | 818 352 |  |  | 87 217 226 |  |
-| 05.84 – Service interarmées des munitions | Prévision LFI 2020 | 17 701 785 | 12 639 843 |  |  | 30 341 628 | 30 541 628 |
+| › 05.84 – Service interarmées des munitions | Prévision LFI 2020 | 17 701 785 | 12 639 843 |  |  | 30 341 628 | 30 541 628 |
 | + | Consommation 2020 | 8 526 444 | 4 597 395 |  |  | 13 123 840 |  |
-| 05.85 – Service du commissariat aux armées | Prévision LFI 2020 | 637 508 693 | 55 148 268 |  |  | 692 656 961 | 710 531 961 |
+| › 05.85 – Service du commissariat aux armées | Prévision LFI 2020 | 637 508 693 | 55 148 268 |  |  | 692 656 961 | 710 531 961 |
 | + | Consommation 2020 | 721 263 052 | 58 661 295 |  |  | 779 924 347 |  |
-| 05.89 – Infrastructure des soutiens | Prévision LFI 2020 |  | 90 762 989 |  |  | 90 762 989 | 90 762 989 |
+| › 05.89 – Infrastructure des soutiens | Prévision LFI 2020 |  | 90 762 989 |  |  | 90 762 989 | 90 762 989 |
 | + | Consommation 2020 | 25 155 433 | 60 462 249 | 1 200 000 |  | 86 817 682 |  |
 | 06 – Surcoûts liés aux opérations extérieures | Prévision LFI 2020 | 810 000 000 |  | 40 000 000 |  | 850 000 000 | 880 000 000 |
 | + | Consommation 2020 | 410 940 614 | 2 092 938 | 40 556 462 | 691 | 453 590 706 |  |
@@ -5027,19 +5027,19 @@ Le réalisé est légèrement inférieur à l’objectif prévisionnel en raison
 | + | Consommation 2020 | 1 855 720 |  |  |  | 1 855 720 |  |
 | 05 – Logistique et soutien interarmées | Prévision LFI 2020 | 1 607 395 154 | 533 568 317 | 564 167 |  | 2 141 527 638 | 2 347 199 630 |
 | + | Consommation 2020 | 2 186 561 943 | 281 245 616 | 3 227 248 |  | 2 471 034 807 |  |
-| 05.11 – Infrastructures de santé | Prévision LFI 2020 |  | 30 881 579 |  |  | 30 881 579 | 30 881 579 |
+| › 05.11 – Infrastructures de santé | Prévision LFI 2020 |  | 30 881 579 |  |  | 30 881 579 | 30 881 579 |
 | + | Consommation 2020 | 2 431 534 | 21 425 326 |  |  | 23 856 860 |  |
-| 05.80 – Fonction santé | Prévision LFI 2020 | 99 554 357 | 9 868 839 | 564 167 |  | 109 987 363 | 286 241 136 |
+| › 05.80 – Fonction santé | Prévision LFI 2020 | 99 554 357 | 9 868 839 | 564 167 |  | 109 987 363 | 286 241 136 |
 | + | Consommation 2020 | 308 270 991 | 20 054 547 | 2 027 248 |  | 330 352 786 |  |
-| 05.82 – Soutien des forces par les bases de défense | Prévision LFI 2020 | 771 689 937 | 211 334 481 |  |  | 983 024 418 | 994 351 637 |
+| › 05.82 – Soutien des forces par les bases de défense | Prévision LFI 2020 | 771 689 937 | 211 334 481 |  |  | 983 024 418 | 994 351 637 |
 | + | Consommation 2020 | 1 009 444 416 | 29 029 182 |  |  | 1 038 473 599 |  |
-| 05.83 – Soutiens complémentaires | Prévision LFI 2020 | 156 846 562 |  |  |  | 156 846 562 | 156 862 562 |
+| › 05.83 – Soutiens complémentaires | Prévision LFI 2020 | 156 846 562 |  |  |  | 156 846 562 | 156 862 562 |
 | + | Consommation 2020 | 96 129 179 | 4 313 765 |  |  | 100 442 944 |  |
-| 05.84 – Service interarmées des munitions | Prévision LFI 2020 | 13 343 214 | 7 089 755 |  |  | 20 432 969 | 20 632 969 |
+| › 05.84 – Service interarmées des munitions | Prévision LFI 2020 | 13 343 214 | 7 089 755 |  |  | 20 432 969 | 20 632 969 |
 | + | Consommation 2020 | 8 526 651 | 5 824 794 |  |  | 14 351 445 |  |
-| 05.85 – Service du commissariat aux armées | Prévision LFI 2020 | 565 961 084 | 51 113 868 |  |  | 617 074 952 | 634 949 952 |
+| › 05.85 – Service du commissariat aux armées | Prévision LFI 2020 | 565 961 084 | 51 113 868 |  |  | 617 074 952 | 634 949 952 |
 | + | Consommation 2020 | 715 309 988 | 50 824 953 |  |  | 766 134 941 |  |
-| 05.89 – Infrastructure des soutiens | Prévision LFI 2020 |  | 223 279 795 |  |  | 223 279 795 | 223 279 795 |
+| › 05.89 – Infrastructure des soutiens | Prévision LFI 2020 |  | 223 279 795 |  |  | 223 279 795 | 223 279 795 |
 | + | Consommation 2020 | 46 449 184 | 149 773 049 | 1 200 000 |  | 197 422 233 |  |
 | 06 – Surcoûts liés aux opérations extérieures | Prévision LFI 2020 | 810 000 000 |  | 40 000 000 |  | 850 000 000 | 880 000 000 |
 | + | Consommation 2020 | 413 336 535 | 2 251 991 | 40 556 462 | 691 | 456 145 680 |  |
@@ -5088,26 +5088,26 @@ Le réalisé est légèrement inférieur à l’objectif prévisionnel en raison
 | › 03.11 – Infrastructures maritimes | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  |  | 0 |
 | 04 – Préparation des forces aériennes 4 263 915 723 64 647 326 4 344 370 420 51 369 699 3 575 393 2 441 620 |  |  |  |  |  | 4 328 563 049 | 4 405 256 786 4 401 757 132 |
-| 04.02 – Commandement et activités 9 044 647 centralisées des forces aériennes 10 712 004 104 753 1 385 268 |  |  |  |  |  | 9 044 647 | 12 544 647 12 202 026 |
-| 04.03 – Activités des forces aériennes 287 821 912 308 481 720 181 491 220 124 |  |  |  |  |  | 287 821 912 | 309 613 070 308 883 335 |
-| 04.04 – Activités des forces aériennes 477 257 094 stratégiques 462 536 693 |  |  |  |  |  | 477 257 094 | 477 257 094 462 536 693 |
-| 04.05 – Ressources humaines des forces 96 594 498 aériennes 94 890 120 1 970 000 2 441 620 |  |  |  |  |  | 96 594 498 | 96 803 085 99 301 740 |
-| 04.06 – Entretien et équipements des forces 3 393 197 572 64 647 326 aériennes 3 467 536 378 51 083 455 | Prévision LFI 2019 |  |  |  |  | 3 457 844 898 | 3 509 038 890 |
+| › 04.02 – Commandement et activités 9 044 647 centralisées des forces aériennes 10 712 004 104 753 1 385 268 |  |  |  |  |  | 9 044 647 | 12 544 647 12 202 026 |
+| › 04.03 – Activités des forces aériennes 287 821 912 308 481 720 181 491 220 124 |  |  |  |  |  | 287 821 912 | 309 613 070 308 883 335 |
+| › 04.04 – Activités des forces aériennes 477 257 094 stratégiques 462 536 693 |  |  |  |  |  | 477 257 094 | 477 257 094 462 536 693 |
+| › 04.05 – Ressources humaines des forces 96 594 498 aériennes 94 890 120 1 970 000 2 441 620 |  |  |  |  |  | 96 594 498 | 96 803 085 99 301 740 |
+| › 04.06 – Entretien et équipements des forces 3 393 197 572 64 647 326 aériennes 3 467 536 378 51 083 455 | Prévision LFI 2019 |  |  |  |  | 3 457 844 898 | 3 509 038 890 |
 | + | Consommation 2019 |  |  |  |  |  | 3 518 619 833 |
-| 04.09 – Service industriel aéronautique (SIAé) 213 505 |  |  |  |  |  | 0 | 0 213 505 |
-| 04.11 – Infrastructures aériennes | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
+| › 04.09 – Service industriel aéronautique (SIAé) 213 505 |  |  |  |  |  | 0 | 0 213 505 |
+| › 04.11 – Infrastructures aériennes | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  |  | 0 |
-| 04.12 – Activités spatiales | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
+| › 04.12 – Activités spatiales | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  |  | 0 |
 | 05 – Logistique et soutien interarmées 1 495 342 911 71 731 660 457 896 1 717 480 611 62 264 034 71 374 |  |  |  |  |  | 1 567 532 467 | 1 769 770 040 1 779 816 019 |
-| 05.11 – Infrastructures de santé | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
+| › 05.11 – Infrastructures de santé | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  |  | 0 |
-| 05.80 – Fonction santé 157 082 889 28 679 778 457 896 268 357 111 16 230 604 71 374 |  |  |  |  |  | 186 220 563 | 359 040 309 284 659 089 |
-| 05.82 – Soutien des forces par les bases de 660 508 193 4 833 283 défense 628 507 428 20 886 087 |  |  |  |  |  | 665 341 476 | 676 692 303 649 393 515 |
-| 05.83 – Soutiens complémentaires 138 176 953 132 984 526 215 818 |  |  |  |  |  | 138 176 953 | 138 176 953 133 200 344 |
-| 05.84 – Service interarmées des munitions 12 899 226 19 547 102 11 321 829 7 877 772 |  |  |  |  |  | 32 446 328 | 32 646 328 19 199 601 |
-| 05.85 – Service du commissariat aux 526 675 650 18 671 497 armées 676 309 717 17 053 753 |  |  |  |  |  | 545 347 147 | 563 214 147 693 363 470 |
-| 05.89 – Infrastructure des soutiens | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
+| › 05.80 – Fonction santé 157 082 889 28 679 778 457 896 268 357 111 16 230 604 71 374 |  |  |  |  |  | 186 220 563 | 359 040 309 284 659 089 |
+| › 05.82 – Soutien des forces par les bases de 660 508 193 4 833 283 défense 628 507 428 20 886 087 |  |  |  |  |  | 665 341 476 | 676 692 303 649 393 515 |
+| › 05.83 – Soutiens complémentaires 138 176 953 132 984 526 215 818 |  |  |  |  |  | 138 176 953 | 138 176 953 133 200 344 |
+| › 05.84 – Service interarmées des munitions 12 899 226 19 547 102 11 321 829 7 877 772 |  |  |  |  |  | 32 446 328 | 32 646 328 19 199 601 |
+| › 05.85 – Service du commissariat aux 526 675 650 18 671 497 armées 676 309 717 17 053 753 |  |  |  |  |  | 545 347 147 | 563 214 147 693 363 470 |
+| › 05.89 – Infrastructure des soutiens | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  |  | 0 |
 | 06 – Surcoûts liés aux opérations 560 060 671 40 000 000 extérieures 411 301 542 1 245 632 36 554 491 8 020 |  |  |  |  |  | 600 060 671 | 630 060 671 449 109 685 |
 | 07 – Surcoûts liés aux opérations intérieures | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
@@ -5161,14 +5161,14 @@ Le réalisé est légèrement inférieur à l’objectif prévisionnel en raison
 | › 04.12 – Activités spatiales | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  |  | 0 |
 | 05 – Logistique et soutien interarmées 1 406 170 625 55 512 632 457 896 1 726 303 498 65 605 979 1 372 882 |  |  |  |  |  | 1 462 141 153 | 1 664 378 726 1 793 282 360 |
-| 05.11 – Infrastructures de santé | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
+| › 05.11 – Infrastructures de santé | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  |  | 0 |
-| 05.80 – Fonction santé 79 606 714 27 770 268 457 896 269 353 345 19 105 763 1 372 882 |  |  |  |  |  | 107 834 878 | 280 654 624 289 831 990 |
-| 05.82 – Soutien des forces par les bases de 669 170 854 4 833 283 défense 655 715 985 19 371 548 |  |  |  |  |  | 674 004 137 | 685 354 964 675 087 533 |
-| 05.83 – Soutiens complémentaires 145 487 209 139 591 592 3 082 767 |  |  |  |  |  | 145 487 209 | 145 487 209 142 674 359 |
-| 05.84 – Service interarmées des munitions 14 045 649 4 529 182 11 606 055 1 827 161 |  |  |  |  |  | 18 574 831 | 18 774 831 13 433 215 |
-| 05.85 – Service du commissariat aux 497 860 199 18 379 899 armées 650 036 522 22 218 740 |  |  |  |  |  | 516 240 098 | 534 107 098 672 255 262 |
-| 05.89 – Infrastructure des soutiens | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
+| › 05.80 – Fonction santé 79 606 714 27 770 268 457 896 269 353 345 19 105 763 1 372 882 |  |  |  |  |  | 107 834 878 | 280 654 624 289 831 990 |
+| › 05.82 – Soutien des forces par les bases de 669 170 854 4 833 283 défense 655 715 985 19 371 548 |  |  |  |  |  | 674 004 137 | 685 354 964 675 087 533 |
+| › 05.83 – Soutiens complémentaires 145 487 209 139 591 592 3 082 767 |  |  |  |  |  | 145 487 209 | 145 487 209 142 674 359 |
+| › 05.84 – Service interarmées des munitions 14 045 649 4 529 182 11 606 055 1 827 161 |  |  |  |  |  | 18 574 831 | 18 774 831 13 433 215 |
+| › 05.85 – Service du commissariat aux 497 860 199 18 379 899 armées 650 036 522 22 218 740 |  |  |  |  |  | 516 240 098 | 534 107 098 672 255 262 |
+| › 05.89 – Infrastructure des soutiens | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  |  | 0 |
 | 06 – Surcoûts liés aux opérations 560 060 671 40 000 000 extérieures 411 213 651 824 948 36 554 491 8 020 |  |  |  |  |  | 600 060 671 | 630 060 671 448 601 110 |
 | 07 – Surcoûts liés aux opérations intérieures | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
@@ -5445,37 +5445,37 @@ $@FwLOVariable(annee,2020)
 | + | Consommation |  | 271 674 681 | 271 674 681 |  | 178 936 839 | 178 936 839 |
 | 04 – Préparation des forces aériennes | Prévision LFI |  | 5 046 616 942 | 5 079 993 531 |  | 2 281 253 143 | 2 314 629 732 |
 | + | Consommation |  | 3 028 470 365 | 3 028 470 365 |  | 2 430 919 391 | 2 430 919 391 |
-| 04.02 – Commandement et activités centralisées des forces aériennes | Prévision LFI |  | 18 601 110 | 32 760 817 |  | 15 549 360 | 29 709 067 |
+| › 04.02 – Commandement et activités centralisées des forces aériennes | Prévision LFI |  | 18 601 110 | 32 760 817 |  | 15 549 360 | 29 709 067 |
 | + | Consommation |  | 10 665 059 | 10 665 059 |  | 10 096 463 | 10 096 463 |
-| 04.03 – Activités des forces aériennes | Prévision LFI |  | 282 552 838 | 287 269 342 |  | 272 257 038 | 276 973 542 |
+| › 04.03 – Activités des forces aériennes | Prévision LFI |  | 282 552 838 | 287 269 342 |  | 272 257 038 | 276 973 542 |
 | + | Consommation |  | 292 469 361 | 292 469 361 |  | 288 140 906 | 288 140 906 |
-| 04.04 – Activités des forces aériennes stratégiques | Prévision LFI |  | 123 454 056 | 123 454 056 |  | 156 711 951 | 156 711 951 |
+| › 04.04 – Activités des forces aériennes stratégiques | Prévision LFI |  | 123 454 056 | 123 454 056 |  | 156 711 951 | 156 711 951 |
 | + | Consommation |  | 113 834 964 | 113 834 964 |  | 180 527 978 | 180 527 978 |
-| 04.05 – Ressources humaines des forces aériennes | Prévision LFI |  | 113 275 709 | 113 487 217 |  | 104 489 250 | 104 700 758 |
+| › 04.05 – Ressources humaines des forces aériennes | Prévision LFI |  | 113 275 709 | 113 487 217 |  | 104 489 250 | 104 700 758 |
 | + | Consommation |  | 118 064 641 | 118 064 641 |  | 108 304 864 | 108 304 864 |
-| 04.06 – Entretien et équipements des forces aériennes | Prévision LFI |  | 4 344 511 571 | 4 358 800 441 |  | 1 692 991 673 | 1 707 280 543 |
+| › 04.06 – Entretien et équipements des forces aériennes | Prévision LFI |  | 4 344 511 571 | 4 358 800 441 |  | 1 692 991 673 | 1 707 280 543 |
 | + | Consommation |  | 2 303 615 608 | 2 303 615 608 |  | 1 784 832 804 | 1 784 832 804 |
-| 04.09 – Service industriel aéronautique (SIAé) | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 04.09 – Service industriel aéronautique (SIAé) | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | -1 050 522 | -1 050 522 |  | -988 843 | -988 843 |
-| 04.11 – Infrastructures aériennes | Prévision LFI |  | 158 918 000 | 158 918 000 |  | 34 053 871 | 34 053 871 |
+| › 04.11 – Infrastructures aériennes | Prévision LFI |  | 158 918 000 | 158 918 000 |  | 34 053 871 | 34 053 871 |
 | + | Consommation |  | 185 531 228 | 185 531 228 |  | 58 149 500 | 58 149 500 |
-| 04.12 – Activités spatiales | Prévision LFI |  | 5 303 658 | 5 303 658 |  | 5 200 000 | 5 200 000 |
+| › 04.12 – Activités spatiales | Prévision LFI |  | 5 303 658 | 5 303 658 |  | 5 200 000 | 5 200 000 |
 | + | Consommation |  | 5 340 026 | 5 340 026 |  | 1 855 720 | 1 855 720 |
 | 05 – Logistique et soutien interarmées | Prévision LFI |  | 2 416 436 696 | 2 622 108 688 |  | 2 141 527 638 | 2 347 199 630 |
 | + | Consommation |  | 2 673 398 022 | 2 673 398 022 |  | 2 471 034 807 | 2 471 034 807 |
-| 05.11 – Infrastructures de santé | Prévision LFI |  | 47 204 561 | 47 204 561 |  | 30 881 579 | 30 881 579 |
+| › 05.11 – Infrastructures de santé | Prévision LFI |  | 47 204 561 | 47 204 561 |  | 30 881 579 | 30 881 579 |
 | + | Consommation |  | 40 672 796 | 40 672 796 |  | 23 856 860 | 23 856 860 |
-| 05.80 – Fonction santé | Prévision LFI |  | 218 342 203 | 394 595 976 |  | 109 987 363 | 286 241 136 |
+| › 05.80 – Fonction santé | Prévision LFI |  | 218 342 203 | 394 595 976 |  | 109 987 363 | 286 241 136 |
 | + | Consommation |  | 357 747 432 | 357 747 432 |  | 330 352 786 | 330 352 786 |
-| 05.82 – Soutien des forces par les bases de défense | Prévision LFI |  | 1 186 144 933 | 1 197 472 152 |  | 983 024 418 | 994 351 637 |
+| › 05.82 – Soutien des forces par les bases de défense | Prévision LFI |  | 1 186 144 933 | 1 197 472 152 |  | 983 024 418 | 994 351 637 |
 | + | Consommation |  | 1 307 894 699 | 1 307 894 699 |  | 1 038 473 599 | 1 038 473 599 |
-| 05.83 – Soutiens complémentaires | Prévision LFI |  | 150 983 421 | 150 999 421 |  | 156 846 562 | 156 862 562 |
+| › 05.83 – Soutiens complémentaires | Prévision LFI |  | 150 983 421 | 150 999 421 |  | 156 846 562 | 156 862 562 |
 | + | Consommation |  | 87 217 226 | 87 217 226 |  | 100 442 944 | 100 442 944 |
-| 05.84 – Service interarmées des munitions | Prévision LFI |  | 30 341 628 | 30 541 628 |  | 20 432 969 | 20 632 969 |
+| › 05.84 – Service interarmées des munitions | Prévision LFI |  | 30 341 628 | 30 541 628 |  | 20 432 969 | 20 632 969 |
 | + | Consommation |  | 13 123 840 | 13 123 840 |  | 14 351 445 | 14 351 445 |
-| 05.85 – Service du commissariat aux armées | Prévision LFI |  | 692 656 961 | 710 531 961 |  | 617 074 952 | 634 949 952 |
+| › 05.85 – Service du commissariat aux armées | Prévision LFI |  | 692 656 961 | 710 531 961 |  | 617 074 952 | 634 949 952 |
 | + | Consommation |  | 779 924 347 | 779 924 347 |  | 766 134 941 | 766 134 941 |
-| 05.89 – Infrastructure des soutiens | Prévision LFI |  | 90 762 989 | 90 762 989 |  | 223 279 795 | 223 279 795 |
+| › 05.89 – Infrastructure des soutiens | Prévision LFI |  | 90 762 989 | 90 762 989 |  | 223 279 795 | 223 279 795 |
 | + | Consommation |  | 86 817 682 | 86 817 682 |  | 197 422 233 | 197 422 233 |
 | 06 – Surcoûts liés aux opérations extérieures | Prévision LFI |  | 850 000 000 | 880 000 000 |  | 850 000 000 | 880 000 000 |
 | + | Consommation |  | 453 590 706 | 453 590 706 |  | 456 145 680 | 456 145 680 |
@@ -10418,62 +10418,62 @@ Malgré la crise sanitaire et le changement de population prise en compte dans l
 | + | Consommation 2020 | -12 776 047 |  |  |  |  | -12 776 047 |  |
 | 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI 2020 | 2 845 555 928 |  |  |  |  | 2 845 555 928 | 3 093 998 395 |
 | + | Consommation 2020 | 2 843 026 443 |  |  |  |  | 2 843 026 443 |  |
-| 58.01 – Fonction pétrolière | Prévision LFI 2020 | 131 941 704 |  |  |  |  | 131 941 704 | 131 941 704 |
+| › 58.01 – Fonction pétrolière | Prévision LFI 2020 | 131 941 704 |  |  |  |  | 131 941 704 | 131 941 704 |
 | + | Consommation 2020 | 130 215 287 |  |  |  |  | 130 215 287 |  |
-| 58.02 – Logistique et soutien interarmées / CICoS | Prévision LFI 2020 | 63 789 508 |  |  |  |  | 63 789 508 | 63 789 508 |
+| › 58.02 – Logistique et soutien interarmées / CICoS | Prévision LFI 2020 | 63 789 508 |  |  |  |  | 63 789 508 | 63 789 508 |
 | + | Consommation 2020 | 59 406 400 |  |  |  |  | 59 406 400 |  |
-| 58.03 – Soutiens complémentaires | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
+| › 58.03 – Soutiens complémentaires | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 1 942 628 |  |  |  |  | 1 942 628 |  |
-| 58.04 – Service interarmées des munitions | Prévision LFI 2020 | 90 275 680 |  |  |  |  | 90 275 680 | 90 275 680 |
+| › 58.04 – Service interarmées des munitions | Prévision LFI 2020 | 90 275 680 |  |  |  |  | 90 275 680 | 90 275 680 |
 | + | Consommation 2020 | 84 768 720 |  |  |  |  | 84 768 720 |  |
-| 58.05 – Service du commissariat des armées | Prévision LFI 2020 | 1 479 501 003 |  |  |  |  | 1 479 501 003 | 1 479 501 003 |
+| › 58.05 – Service du commissariat des armées | Prévision LFI 2020 | 1 479 501 003 |  |  |  |  | 1 479 501 003 | 1 479 501 003 |
 | + | Consommation 2020 | 1 427 771 677 |  |  |  |  | 1 427 771 677 |  |
-| 58.06 – Fonction santé | Prévision LFI 2020 | 1 080 048 033 |  |  |  |  | 1 080 048 033 | 1 328 490 500 |
+| › 58.06 – Fonction santé | Prévision LFI 2020 | 1 080 048 033 |  |  |  |  | 1 080 048 033 | 1 328 490 500 |
 | + | Consommation 2020 | 1 138 921 731 |  |  |  |  | 1 138 921 731 |  |
 | 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI 2020 | 354 201 203 |  |  |  |  | 354 201 203 | 354 201 203 |
 | + | Consommation 2020 | 369 345 835 |  |  |  |  | 369 345 835 |  |
-| 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI 2020 | 254 201 203 |  |  |  |  | 254 201 203 | 254 201 203 |
+| › 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI 2020 | 254 201 203 |  |  |  |  | 254 201 203 | 254 201 203 |
 | + | Consommation 2020 | 280 494 714 |  |  |  |  | 280 494 714 |  |
-| 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI 2020 | 100 000 000 |  |  |  |  | 100 000 000 | 100 000 000 |
+| › 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI 2020 | 100 000 000 |  |  |  |  | 100 000 000 | 100 000 000 |
 | + | Consommation 2020 | 88 851 122 |  |  |  |  | 88 851 122 |  |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | Prévision LFI 2020 | 457 284 538 |  |  |  |  | 457 284 538 | 457 284 538 |
 | + | Consommation 2020 | 454 638 799 |  |  |  |  | 454 638 799 |  |
 | 61 – Action sociale, chômage et pensions | Prévision LFI 2020 | 277 641 206 |  |  |  |  | 277 641 206 | 277 641 206 |
 | + | Consommation 2020 | 297 712 350 |  |  |  |  | 297 712 350 |  |
-| 61.01 – Actions sociales et autres politiques des ressources humaines | Prévision LFI 2020 | 157 450 768 |  |  |  |  | 157 450 768 | 157 450 768 |
+| › 61.01 – Actions sociales et autres politiques des ressources humaines | Prévision LFI 2020 | 157 450 768 |  |  |  |  | 157 450 768 | 157 450 768 |
 | + | Consommation 2020 | 159 029 300 |  |  |  |  | 159 029 300 |  |
-| 61.02 – Reconversion des personnels militaires - Chômage | Prévision LFI 2020 | 114 116 518 |  |  |  |  | 114 116 518 | 114 116 518 |
+| › 61.02 – Reconversion des personnels militaires - Chômage | Prévision LFI 2020 | 114 116 518 |  |  |  |  | 114 116 518 | 114 116 518 |
 | + | Consommation 2020 | 130 373 837 |  |  |  |  | 130 373 837 |  |
-| 61.03 – Reconversion des personnels civils - Chômage | Prévision LFI 2020 | 6 073 920 |  |  |  |  | 6 073 920 | 6 073 920 |
+| › 61.03 – Reconversion des personnels civils - Chômage | Prévision LFI 2020 | 6 073 920 |  |  |  |  | 6 073 920 | 6 073 920 |
 | + | Consommation 2020 | 8 309 213 |  |  |  |  | 8 309 213 |  |
 | 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" |  | 41 625 934 36 720 652 |  |  |  |  | 41 625 934 36 720 652 | 41 625 934 |
 | 63 – Restructurations - RH | Prévision LFI 2020 | 57 784 997 |  |  |  |  | 57 784 997 | 57 784 997 |
 | + | Consommation 2020 | 48 958 164 |  |  |  |  | 48 958 164 |  |
-| 63.01 – Restructurations Personnels civils | Prévision LFI 2020 | 23 564 287 |  |  |  |  | 23 564 287 | 23 564 287 |
+| › 63.01 – Restructurations Personnels civils | Prévision LFI 2020 | 23 564 287 |  |  |  |  | 23 564 287 | 23 564 287 |
 | + | Consommation 2020 | 20 204 529 |  |  |  |  | 20 204 529 |  |
-| 63.02 – Restructurations Personnels militaires | Prévision LFI 2020 | 34 220 710 |  |  |  |  | 34 220 710 | 34 220 710 |
+| › 63.02 – Restructurations Personnels militaires | Prévision LFI 2020 | 34 220 710 |  |  |  |  | 34 220 710 | 34 220 710 |
 | + | Consommation 2020 | 28 753 635 |  |  |  |  | 28 753 635 |  |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | Prévision LFI 2020 | 397 691 891 |  |  |  |  | 397 691 891 | 397 691 891 |
 | + | Consommation 2020 | 414 531 835 |  |  |  |  | 414 531 835 |  |
-| 64.01 – Personnel du SGA employeur | Prévision LFI 2020 | 301 332 320 |  |  |  |  | 301 332 320 | 301 332 320 |
+| › 64.01 – Personnel du SGA employeur | Prévision LFI 2020 | 301 332 320 |  |  |  |  | 301 332 320 | 301 332 320 |
 | + | Consommation 2020 | 303 972 307 |  |  |  |  | 303 972 307 |  |
-| 64.07 – Personnel de l'action sociale | Prévision LFI 2020 | 46 929 955 |  |  |  |  | 46 929 955 | 46 929 955 |
+| › 64.07 – Personnel de l'action sociale | Prévision LFI 2020 | 46 929 955 |  |  |  |  | 46 929 955 | 46 929 955 |
 | + | Consommation 2020 | 63 693 793 |  |  |  |  | 63 693 793 |  |
-| 64.08 – Personnel de l'agence de reconversion de la Défense | Prévision LFI 2020 | 49 429 616 |  |  |  |  | 49 429 616 | 49 429 616 |
+| › 64.08 – Personnel de l'agence de reconversion de la Défense | Prévision LFI 2020 | 49 429 616 |  |  |  |  | 49 429 616 | 49 429 616 |
 | + | Consommation 2020 | 46 865 735 |  |  |  |  | 46 865 735 |  |
 | 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | Prévision LFI 2020 | 93 689 430 |  |  |  |  | 93 689 430 | 93 689 430 |
 | + | Consommation 2020 | 108 465 277 |  |  |  |  | 108 465 277 |  |
 | 66 – Rayonnement et contribution extérieure | Prévision LFI 2020 | 24 910 262 |  |  |  |  | 24 910 262 | 24 910 262 |
 | + | Consommation 2020 | 73 070 351 |  |  |  |  | 73 070 351 |  |
-| 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
+| › 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 147 070 |  |  |  |  | 147 070 |  |
-| 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | Prévision LFI 2020 | 23 750 403 |  |  |  |  | 23 750 403 | 23 750 403 |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | Prévision LFI 2020 | 23 750 403 |  |  |  |  | 23 750 403 | 23 750 403 |
 | + | Consommation 2020 | 23 543 478 |  |  |  |  | 23 543 478 |  |
-| 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
+| › 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 49 071 452 |  |  |  |  | 49 071 452 |  |
-| 66.04 – Pilotage, soutien et communication - Présidence de la République | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
+| › 66.04 – Pilotage, soutien et communication - Présidence de la République | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | -2 008 305 |  |  |  |  | -2 008 305 |  |
-| 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | Prévision LFI 2020 | 1 159 859 |  |  |  |  | 1 159 859 | 1 159 859 |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | Prévision LFI 2020 | 1 159 859 |  |  |  |  | 1 159 859 | 1 159 859 |
 | + | Consommation 2020 | 2 316 656 |  |  |  |  | 2 316 656 |  |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | Prévision LFI 2020 | 88 712 768 |  |  |  |  | 88 712 768 | 88 712 768 |
 | + | Consommation 2020 | 83 475 338 | 105 |  |  |  | 83 475 443 |  |
@@ -10591,62 +10591,62 @@ Malgré la crise sanitaire et le changement de population prise en compte dans l
 | + | Consommation 2020 | -12 776 047 |  |  |  |  | -12 776 047 |  |
 | 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI 2020 | 2 845 555 928 |  |  |  |  | 2 845 555 928 | 3 093 998 395 |
 | + | Consommation 2020 | 2 843 026 443 |  |  |  |  | 2 843 026 443 |  |
-| 58.01 – Fonction pétrolière | Prévision LFI 2020 | 131 941 704 |  |  |  |  | 131 941 704 | 131 941 704 |
+| › 58.01 – Fonction pétrolière | Prévision LFI 2020 | 131 941 704 |  |  |  |  | 131 941 704 | 131 941 704 |
 | + | Consommation 2020 | 130 215 287 |  |  |  |  | 130 215 287 |  |
-| 58.02 – Logistique et soutien interarmées / CICoS | Prévision LFI 2020 | 63 789 508 |  |  |  |  | 63 789 508 | 63 789 508 |
+| › 58.02 – Logistique et soutien interarmées / CICoS | Prévision LFI 2020 | 63 789 508 |  |  |  |  | 63 789 508 | 63 789 508 |
 | + | Consommation 2020 | 59 406 400 |  |  |  |  | 59 406 400 |  |
-| 58.03 – Soutiens complémentaires | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
+| › 58.03 – Soutiens complémentaires | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 1 942 628 |  |  |  |  | 1 942 628 |  |
-| 58.04 – Service interarmées des munitions | Prévision LFI 2020 | 90 275 680 |  |  |  |  | 90 275 680 | 90 275 680 |
+| › 58.04 – Service interarmées des munitions | Prévision LFI 2020 | 90 275 680 |  |  |  |  | 90 275 680 | 90 275 680 |
 | + | Consommation 2020 | 84 768 720 |  |  |  |  | 84 768 720 |  |
-| 58.05 – Service du commissariat des armées | Prévision LFI 2020 | 1 479 501 003 |  |  |  |  | 1 479 501 003 | 1 479 501 003 |
+| › 58.05 – Service du commissariat des armées | Prévision LFI 2020 | 1 479 501 003 |  |  |  |  | 1 479 501 003 | 1 479 501 003 |
 | + | Consommation 2020 | 1 427 771 677 |  |  |  |  | 1 427 771 677 |  |
-| 58.06 – Fonction santé | Prévision LFI 2020 | 1 080 048 033 |  |  |  |  | 1 080 048 033 | 1 328 490 500 |
+| › 58.06 – Fonction santé | Prévision LFI 2020 | 1 080 048 033 |  |  |  |  | 1 080 048 033 | 1 328 490 500 |
 | + | Consommation 2020 | 1 138 921 731 |  |  |  |  | 1 138 921 731 |  |
 | 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI 2020 | 354 201 203 |  |  |  |  | 354 201 203 | 354 201 203 |
 | + | Consommation 2020 | 369 345 835 |  |  |  |  | 369 345 835 |  |
-| 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI 2020 | 254 201 203 |  |  |  |  | 254 201 203 | 254 201 203 |
+| › 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI 2020 | 254 201 203 |  |  |  |  | 254 201 203 | 254 201 203 |
 | + | Consommation 2020 | 280 494 714 |  |  |  |  | 280 494 714 |  |
-| 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI 2020 | 100 000 000 |  |  |  |  | 100 000 000 | 100 000 000 |
+| › 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI 2020 | 100 000 000 |  |  |  |  | 100 000 000 | 100 000 000 |
 | + | Consommation 2020 | 88 851 122 |  |  |  |  | 88 851 122 |  |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | Prévision LFI 2020 | 457 284 538 |  |  |  |  | 457 284 538 | 457 284 538 |
 | + | Consommation 2020 | 454 638 799 |  |  |  |  | 454 638 799 |  |
 | 61 – Action sociale, chômage et pensions | Prévision LFI 2020 | 277 641 206 |  |  |  |  | 277 641 206 | 277 641 206 |
 | + | Consommation 2020 | 297 712 350 |  |  |  |  | 297 712 350 |  |
-| 61.01 – Actions sociales et autres politiques des ressources humaines | Prévision LFI 2020 | 157 450 768 |  |  |  |  | 157 450 768 | 157 450 768 |
+| › 61.01 – Actions sociales et autres politiques des ressources humaines | Prévision LFI 2020 | 157 450 768 |  |  |  |  | 157 450 768 | 157 450 768 |
 | + | Consommation 2020 | 159 029 300 |  |  |  |  | 159 029 300 |  |
-| 61.02 – Reconversion des personnels militaires - Chômage | Prévision LFI 2020 | 114 116 518 |  |  |  |  | 114 116 518 | 114 116 518 |
+| › 61.02 – Reconversion des personnels militaires - Chômage | Prévision LFI 2020 | 114 116 518 |  |  |  |  | 114 116 518 | 114 116 518 |
 | + | Consommation 2020 | 130 373 837 |  |  |  |  | 130 373 837 |  |
-| 61.03 – Reconversion des personnels civils - Chômage | Prévision LFI 2020 | 6 073 920 |  |  |  |  | 6 073 920 | 6 073 920 |
+| › 61.03 – Reconversion des personnels civils - Chômage | Prévision LFI 2020 | 6 073 920 |  |  |  |  | 6 073 920 | 6 073 920 |
 | + | Consommation 2020 | 8 309 213 |  |  |  |  | 8 309 213 |  |
 | 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" |  | 41 625 934 36 720 652 |  |  |  |  | 41 625 934 36 720 652 | 41 625 934 |
 | 63 – Restructurations - RH | Prévision LFI 2020 | 57 784 997 |  |  |  |  | 57 784 997 | 57 784 997 |
 | + | Consommation 2020 | 48 958 164 |  |  |  |  | 48 958 164 |  |
-| 63.01 – Restructurations Personnels civils | Prévision LFI 2020 | 23 564 287 |  |  |  |  | 23 564 287 | 23 564 287 |
+| › 63.01 – Restructurations Personnels civils | Prévision LFI 2020 | 23 564 287 |  |  |  |  | 23 564 287 | 23 564 287 |
 | + | Consommation 2020 | 20 204 529 |  |  |  |  | 20 204 529 |  |
-| 63.02 – Restructurations Personnels militaires | Prévision LFI 2020 | 34 220 710 |  |  |  |  | 34 220 710 | 34 220 710 |
+| › 63.02 – Restructurations Personnels militaires | Prévision LFI 2020 | 34 220 710 |  |  |  |  | 34 220 710 | 34 220 710 |
 | + | Consommation 2020 | 28 753 635 |  |  |  |  | 28 753 635 |  |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | Prévision LFI 2020 | 397 691 891 |  |  |  |  | 397 691 891 | 397 691 891 |
 | + | Consommation 2020 | 414 531 835 |  |  |  |  | 414 531 835 |  |
-| 64.01 – Personnel du SGA employeur | Prévision LFI 2020 | 301 332 320 |  |  |  |  | 301 332 320 | 301 332 320 |
+| › 64.01 – Personnel du SGA employeur | Prévision LFI 2020 | 301 332 320 |  |  |  |  | 301 332 320 | 301 332 320 |
 | + | Consommation 2020 | 303 972 307 |  |  |  |  | 303 972 307 |  |
-| 64.07 – Personnel de l'action sociale | Prévision LFI 2020 | 46 929 955 |  |  |  |  | 46 929 955 | 46 929 955 |
+| › 64.07 – Personnel de l'action sociale | Prévision LFI 2020 | 46 929 955 |  |  |  |  | 46 929 955 | 46 929 955 |
 | + | Consommation 2020 | 63 693 793 |  |  |  |  | 63 693 793 |  |
-| 64.08 – Personnel de l'agence de reconversion de la Défense | Prévision LFI 2020 | 49 429 616 |  |  |  |  | 49 429 616 | 49 429 616 |
+| › 64.08 – Personnel de l'agence de reconversion de la Défense | Prévision LFI 2020 | 49 429 616 |  |  |  |  | 49 429 616 | 49 429 616 |
 | + | Consommation 2020 | 46 865 735 |  |  |  |  | 46 865 735 |  |
 | 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | Prévision LFI 2020 | 93 689 430 |  |  |  |  | 93 689 430 | 93 689 430 |
 | + | Consommation 2020 | 108 465 277 |  |  |  |  | 108 465 277 |  |
 | 66 – Rayonnement et contribution extérieure | Prévision LFI 2020 | 24 910 262 |  |  |  |  | 24 910 262 | 24 910 262 |
 | + | Consommation 2020 | 73 070 351 |  |  |  |  | 73 070 351 |  |
-| 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
+| › 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 147 070 |  |  |  |  | 147 070 |  |
-| 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | Prévision LFI 2020 | 23 750 403 |  |  |  |  | 23 750 403 | 23 750 403 |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | Prévision LFI 2020 | 23 750 403 |  |  |  |  | 23 750 403 | 23 750 403 |
 | + | Consommation 2020 | 23 543 478 |  |  |  |  | 23 543 478 |  |
-| 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
+| › 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 49 071 452 |  |  |  |  | 49 071 452 |  |
-| 66.04 – Pilotage, soutien et communication - Présidence de la République | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
+| › 66.04 – Pilotage, soutien et communication - Présidence de la République | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | -2 008 305 |  |  |  |  | -2 008 305 |  |
-| 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | Prévision LFI 2020 | 1 159 859 |  |  |  |  | 1 159 859 | 1 159 859 |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | Prévision LFI 2020 | 1 159 859 |  |  |  |  | 1 159 859 | 1 159 859 |
 | + | Consommation 2020 | 2 316 656 |  |  |  |  | 2 316 656 |  |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | Prévision LFI 2020 | 88 712 768 |  |  |  |  | 88 712 768 | 88 712 768 |
 | + | Consommation 2020 | 83 475 338 | 105 |  |  |  | 83 475 443 |  |
@@ -10766,62 +10766,62 @@ Malgré la crise sanitaire et le changement de population prise en compte dans l
 | + | Consommation 2019 | -47 365 102 |  |  |  |  |  | -47 365 102 |
 | 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI 2019 | 2 666 451 914 |  |  |  |  | 2 666 451 914 | 2 924 146 609 |
 | + | Consommation 2019 | 2 807 246 585 | 83 |  |  |  |  | 2 807 246 668 |
-| 58.01 – Fonction pétrolière | Prévision LFI 2019 | 131 039 369 |  |  |  |  | 131 039 369 | 131 039 369 |
+| › 58.01 – Fonction pétrolière | Prévision LFI 2019 | 131 039 369 |  |  |  |  | 131 039 369 | 131 039 369 |
 | + | Consommation 2019 | 128 152 741 |  |  |  |  |  | 128 152 741 |
-| 58.02 – Logistique et soutien interarmées / CICoS | Prévision LFI 2019 | 59 412 751 |  |  |  |  | 59 412 751 | 59 412 751 |
+| › 58.02 – Logistique et soutien interarmées / CICoS | Prévision LFI 2019 | 59 412 751 |  |  |  |  | 59 412 751 | 59 412 751 |
 | + | Consommation 2019 | 58 891 201 |  |  |  |  |  | 58 891 201 |
-| 58.03 – Soutiens complémentaires | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
+| › 58.03 – Soutiens complémentaires | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 | 2 409 212 |  |  |  |  |  | 2 409 212 |
-| 58.04 – Service interarmées des munitions | Prévision LFI 2019 | 90 872 174 |  |  |  |  | 90 872 174 | 90 872 174 |
+| › 58.04 – Service interarmées des munitions | Prévision LFI 2019 | 90 872 174 |  |  |  |  | 90 872 174 | 90 872 174 |
 | + | Consommation 2019 | 83 533 757 |  |  |  |  |  | 83 533 757 |
-| 58.05 – Service du commissariat des armées | Prévision LFI 2019 | 1 501 505 604 |  |  |  |  | 1 501 505 604 | 1 501 505 604 |
+| › 58.05 – Service du commissariat des armées | Prévision LFI 2019 | 1 501 505 604 |  |  |  |  | 1 501 505 604 | 1 501 505 604 |
 | + | Consommation 2019 | 1 430 406 869 | 83 |  |  |  |  | 1 430 406 952 |
-| 58.06 – Fonction santé | Prévision LFI 2019 | 883 622 016 |  |  |  |  | 883 622 016 | 1 141 316 711 |
+| › 58.06 – Fonction santé | Prévision LFI 2019 | 883 622 016 |  |  |  |  | 883 622 016 | 1 141 316 711 |
 | + | Consommation 2019 | 1 103 852 805 |  |  |  |  |  | 1 103 852 805 |
 | 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI 2019 | 350 000 000 |  |  |  |  | 350 000 000 | 350 000 000 |
 | + | Consommation 2019 | 374 098 587 | 483 |  |  |  |  | 374 099 070 |
-| 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI 2019 | 250 000 000 |  |  |  |  | 250 000 000 | 250 000 000 |
+| › 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI 2019 | 250 000 000 |  |  |  |  | 250 000 000 | 250 000 000 |
 | + | Consommation 2019 | 280 169 394 | 483 |  |  |  |  | 280 169 877 |
-| 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI 2019 | 100 000 000 |  |  |  |  | 100 000 000 | 100 000 000 |
+| › 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI 2019 | 100 000 000 |  |  |  |  | 100 000 000 | 100 000 000 |
 | + | Consommation 2019 | 93 929 193 |  |  |  |  |  | 93 929 193 |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | Prévision LFI 2019 | 486 347 835 |  |  |  |  | 486 347 835 | 486 347 835 |
 | + | Consommation 2019 | 451 660 349 | 587 |  |  |  |  | 451 660 935 |
 | 61 – Action sociale, chômage et pensions | Prévision LFI 2019 | 293 144 861 |  |  |  |  | 293 144 861 | 293 144 861 |
 | + | Consommation 2019 | 286 284 307 |  |  |  |  |  | 286 284 307 |
-| 61.01 – Actions sociales et autres politiques des ressources humaines | Prévision LFI 2019 | 164 819 549 |  |  |  |  | 164 819 549 | 164 819 549 |
+| › 61.01 – Actions sociales et autres politiques des ressources humaines | Prévision LFI 2019 | 164 819 549 |  |  |  |  | 164 819 549 | 164 819 549 |
 | + | Consommation 2019 | 165 266 190 |  |  |  |  |  | 165 266 190 |
-| 61.02 – Reconversion des personnels militaires - Chômage | Prévision LFI 2019 | 122 698 798 |  |  |  |  | 122 698 798 | 122 698 798 |
+| › 61.02 – Reconversion des personnels militaires - Chômage | Prévision LFI 2019 | 122 698 798 |  |  |  |  | 122 698 798 | 122 698 798 |
 | + | Consommation 2019 | 114 889 534 |  |  |  |  |  | 114 889 534 |
-| 61.03 – Reconversion des personnels civils - Chômage | Prévision LFI 2019 | 5 626 514 |  |  |  |  | 5 626 514 | 5 626 514 |
+| › 61.03 – Reconversion des personnels civils - Chômage | Prévision LFI 2019 | 5 626 514 |  |  |  |  | 5 626 514 | 5 626 514 |
 | + | Consommation 2019 | 6 128 584 |  |  |  |  |  | 6 128 584 |
 | 62 – Politique culturelle et 40 615 311 éducative - gestion et 36 420 196 communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  | 40 615 311 | 40 615 311 36 420 196 |
 | 63 – Restructurations - RH | Prévision LFI 2019 | 60 753 214 |  |  |  |  | 60 753 214 | 60 753 214 |
 | + | Consommation 2019 | 51 910 271 |  |  |  |  |  | 51 910 271 |
-| 63.01 – Restructurations Personnels civils | Prévision LFI 2019 | 25 122 698 |  |  |  |  | 25 122 698 | 25 122 698 |
+| › 63.01 – Restructurations Personnels civils | Prévision LFI 2019 | 25 122 698 |  |  |  |  | 25 122 698 | 25 122 698 |
 | + | Consommation 2019 | 26 463 444 |  |  |  |  |  | 26 463 444 |
-| 63.02 – Restructurations Personnels militaires | Prévision LFI 2019 | 35 630 516 |  |  |  |  | 35 630 516 | 35 630 516 |
+| › 63.02 – Restructurations Personnels militaires | Prévision LFI 2019 | 35 630 516 |  |  |  |  | 35 630 516 | 35 630 516 |
 | + | Consommation 2019 | 25 446 827 |  |  |  |  |  | 25 446 827 |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | Prévision LFI 2019 | 396 567 478 |  |  |  |  | 396 567 478 | 396 567 478 |
 | + | Consommation 2019 | 417 620 069 |  |  |  |  |  | 417 620 069 |
-| 64.01 – Personnel du SGA employeur | Prévision LFI 2019 | 293 580 528 |  |  |  |  | 293 580 528 | 293 580 528 |
+| › 64.01 – Personnel du SGA employeur | Prévision LFI 2019 | 293 580 528 |  |  |  |  | 293 580 528 | 293 580 528 |
 | + | Consommation 2019 | 308 718 990 |  |  |  |  |  | 308 718 990 |
-| 64.07 – Personnel de l'action sociale | Prévision LFI 2019 | 57 085 724 |  |  |  |  | 57 085 724 | 57 085 724 |
+| › 64.07 – Personnel de l'action sociale | Prévision LFI 2019 | 57 085 724 |  |  |  |  | 57 085 724 | 57 085 724 |
 | + | Consommation 2019 | 62 403 965 |  |  |  |  |  | 62 403 965 |
-| 64.08 – Personnel de l'agence de reconversion de la Défense | Prévision LFI 2019 | 45 901 226 |  |  |  |  | 45 901 226 | 45 901 226 |
+| › 64.08 – Personnel de l'agence de reconversion de la Défense | Prévision LFI 2019 | 45 901 226 |  |  |  |  | 45 901 226 | 45 901 226 |
 | + | Consommation 2019 | 46 497 114 |  |  |  |  |  | 46 497 114 |
 | 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | Prévision LFI 2019 | 90 633 552 |  |  |  |  | 90 633 552 | 90 633 552 |
 | + | Consommation 2019 | 102 217 858 |  |  |  |  |  | 102 217 858 |
 | 66 – Rayonnement et contribution extérieure | Prévision LFI 2019 | 24 827 402 |  |  |  |  | 24 827 402 | 24 827 402 |
 | + | Consommation 2019 | 95 249 177 |  |  |  |  |  | 95 249 177 |
-| 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
+| › 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 | -15 401 072 |  |  |  |  |  | -15 401 072 |
-| 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | Prévision LFI 2019 | 23 730 417 |  |  |  |  | 23 730 417 | 23 730 417 |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | Prévision LFI 2019 | 23 730 417 |  |  |  |  | 23 730 417 | 23 730 417 |
 | + | Consommation 2019 | 20 624 198 |  |  |  |  |  | 20 624 198 |
-| 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
+| › 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 | 88 490 647 |  |  |  |  |  | 88 490 647 |
-| 66.04 – Pilotage, soutien et communication - Présidence de la République | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
+| › 66.04 – Pilotage, soutien et communication - Présidence de la République | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 | -53 120 |  |  |  |  |  | -53 120 |
-| 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | Prévision LFI 2019 | 1 096 985 |  |  |  |  | 1 096 985 | 1 096 985 |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | Prévision LFI 2019 | 1 096 985 |  |  |  |  | 1 096 985 | 1 096 985 |
 | + | Consommation 2019 | 1 588 522 |  |  |  |  |  | 1 588 522 |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | Prévision LFI 2019 | 83 724 183 |  |  |  |  | 83 724 183 | 83 724 183 |
 | + | Consommation 2019 | 88 878 470 | 445 |  |  |  |  | 88 878 916 |
@@ -10936,62 +10936,62 @@ Malgré la crise sanitaire et le changement de population prise en compte dans l
 | + | Consommation 2019 | -47 365 102 |  |  |  |  |  | -47 365 102 |
 | 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI 2019 | 2 666 451 914 |  |  |  |  | 2 666 451 914 | 2 924 146 609 |
 | + | Consommation 2019 | 2 807 246 585 |  |  |  |  |  | 2 807 246 585 |
-| 58.01 – Fonction pétrolière | Prévision LFI 2019 | 131 039 369 |  |  |  |  | 131 039 369 | 131 039 369 |
+| › 58.01 – Fonction pétrolière | Prévision LFI 2019 | 131 039 369 |  |  |  |  | 131 039 369 | 131 039 369 |
 | + | Consommation 2019 | 128 152 741 |  |  |  |  |  | 128 152 741 |
-| 58.02 – Logistique et soutien interarmées / CICoS | Prévision LFI 2019 | 59 412 751 |  |  |  |  | 59 412 751 | 59 412 751 |
+| › 58.02 – Logistique et soutien interarmées / CICoS | Prévision LFI 2019 | 59 412 751 |  |  |  |  | 59 412 751 | 59 412 751 |
 | + | Consommation 2019 | 58 891 201 |  |  |  |  |  | 58 891 201 |
-| 58.03 – Soutiens complémentaires | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
+| › 58.03 – Soutiens complémentaires | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 | 2 409 212 |  |  |  |  |  | 2 409 212 |
-| 58.04 – Service interarmées des munitions | Prévision LFI 2019 | 90 872 174 |  |  |  |  | 90 872 174 | 90 872 174 |
+| › 58.04 – Service interarmées des munitions | Prévision LFI 2019 | 90 872 174 |  |  |  |  | 90 872 174 | 90 872 174 |
 | + | Consommation 2019 | 83 533 757 |  |  |  |  |  | 83 533 757 |
-| 58.05 – Service du commissariat des armées | Prévision LFI 2019 | 1 501 505 604 |  |  |  |  | 1 501 505 604 | 1 501 505 604 |
+| › 58.05 – Service du commissariat des armées | Prévision LFI 2019 | 1 501 505 604 |  |  |  |  | 1 501 505 604 | 1 501 505 604 |
 | + | Consommation 2019 | 1 430 406 869 |  |  |  |  |  | 1 430 406 869 |
-| 58.06 – Fonction santé | Prévision LFI 2019 | 883 622 016 |  |  |  |  | 883 622 016 | 1 141 316 711 |
+| › 58.06 – Fonction santé | Prévision LFI 2019 | 883 622 016 |  |  |  |  | 883 622 016 | 1 141 316 711 |
 | + | Consommation 2019 | 1 103 852 805 |  |  |  |  |  | 1 103 852 805 |
 | 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI 2019 | 350 000 000 |  |  |  |  | 350 000 000 | 350 000 000 |
 | + | Consommation 2019 | 374 098 587 | 483 |  |  |  |  | 374 099 070 |
-| 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI 2019 | 250 000 000 |  |  |  |  | 250 000 000 | 250 000 000 |
+| › 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI 2019 | 250 000 000 |  |  |  |  | 250 000 000 | 250 000 000 |
 | + | Consommation 2019 | 280 169 394 | 483 |  |  |  |  | 280 169 877 |
-| 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI 2019 | 100 000 000 |  |  |  |  | 100 000 000 | 100 000 000 |
+| › 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI 2019 | 100 000 000 |  |  |  |  | 100 000 000 | 100 000 000 |
 | + | Consommation 2019 | 93 929 193 |  |  |  |  |  | 93 929 193 |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | Prévision LFI 2019 | 486 347 835 |  |  |  |  | 486 347 835 | 486 347 835 |
 | + | Consommation 2019 | 451 660 349 | 587 |  |  |  |  | 451 660 935 |
 | 61 – Action sociale, chômage et pensions | Prévision LFI 2019 | 293 144 861 |  |  |  |  | 293 144 861 | 293 144 861 |
 | + | Consommation 2019 | 286 284 307 |  |  |  |  |  | 286 284 307 |
-| 61.01 – Actions sociales et autres politiques des ressources humaines | Prévision LFI 2019 | 164 819 549 |  |  |  |  | 164 819 549 | 164 819 549 |
+| › 61.01 – Actions sociales et autres politiques des ressources humaines | Prévision LFI 2019 | 164 819 549 |  |  |  |  | 164 819 549 | 164 819 549 |
 | + | Consommation 2019 | 165 266 190 |  |  |  |  |  | 165 266 190 |
-| 61.02 – Reconversion des personnels militaires - Chômage | Prévision LFI 2019 | 122 698 798 |  |  |  |  | 122 698 798 | 122 698 798 |
+| › 61.02 – Reconversion des personnels militaires - Chômage | Prévision LFI 2019 | 122 698 798 |  |  |  |  | 122 698 798 | 122 698 798 |
 | + | Consommation 2019 | 114 889 534 |  |  |  |  |  | 114 889 534 |
-| 61.03 – Reconversion des personnels civils - Chômage | Prévision LFI 2019 | 5 626 514 |  |  |  |  | 5 626 514 | 5 626 514 |
+| › 61.03 – Reconversion des personnels civils - Chômage | Prévision LFI 2019 | 5 626 514 |  |  |  |  | 5 626 514 | 5 626 514 |
 | + | Consommation 2019 | 6 128 584 |  |  |  |  |  | 6 128 584 |
 | 62 – Politique culturelle et 40 615 311 éducative - gestion et 36 420 196 communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  | 40 615 311 | 40 615 311 36 420 196 |
 | 63 – Restructurations - RH | Prévision LFI 2019 | 60 753 214 |  |  |  |  | 60 753 214 | 60 753 214 |
 | + | Consommation 2019 | 51 910 271 |  |  |  |  |  | 51 910 271 |
-| 63.01 – Restructurations Personnels civils | Prévision LFI 2019 | 25 122 698 |  |  |  |  | 25 122 698 | 25 122 698 |
+| › 63.01 – Restructurations Personnels civils | Prévision LFI 2019 | 25 122 698 |  |  |  |  | 25 122 698 | 25 122 698 |
 | + | Consommation 2019 | 26 463 444 |  |  |  |  |  | 26 463 444 |
-| 63.02 – Restructurations Personnels militaires | Prévision LFI 2019 | 35 630 516 |  |  |  |  | 35 630 516 | 35 630 516 |
+| › 63.02 – Restructurations Personnels militaires | Prévision LFI 2019 | 35 630 516 |  |  |  |  | 35 630 516 | 35 630 516 |
 | + | Consommation 2019 | 25 446 827 |  |  |  |  |  | 25 446 827 |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | Prévision LFI 2019 | 396 567 478 |  |  |  |  | 396 567 478 | 396 567 478 |
 | + | Consommation 2019 | 417 620 069 |  |  |  |  |  | 417 620 069 |
-| 64.01 – Personnel du SGA employeur | Prévision LFI 2019 | 293 580 528 |  |  |  |  | 293 580 528 | 293 580 528 |
+| › 64.01 – Personnel du SGA employeur | Prévision LFI 2019 | 293 580 528 |  |  |  |  | 293 580 528 | 293 580 528 |
 | + | Consommation 2019 | 308 718 990 |  |  |  |  |  | 308 718 990 |
-| 64.07 – Personnel de l'action sociale | Prévision LFI 2019 | 57 085 724 |  |  |  |  | 57 085 724 | 57 085 724 |
+| › 64.07 – Personnel de l'action sociale | Prévision LFI 2019 | 57 085 724 |  |  |  |  | 57 085 724 | 57 085 724 |
 | + | Consommation 2019 | 62 403 965 |  |  |  |  |  | 62 403 965 |
-| 64.08 – Personnel de l'agence de reconversion de la Défense | Prévision LFI 2019 | 45 901 226 |  |  |  |  | 45 901 226 | 45 901 226 |
+| › 64.08 – Personnel de l'agence de reconversion de la Défense | Prévision LFI 2019 | 45 901 226 |  |  |  |  | 45 901 226 | 45 901 226 |
 | + | Consommation 2019 | 46 497 114 |  |  |  |  |  | 46 497 114 |
 | 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | Prévision LFI 2019 | 90 633 552 |  |  |  |  | 90 633 552 | 90 633 552 |
 | + | Consommation 2019 | 102 217 858 |  |  |  |  |  | 102 217 858 |
 | 66 – Rayonnement et contribution extérieure | Prévision LFI 2019 | 24 827 402 |  |  |  |  | 24 827 402 | 24 827 402 |
 | + | Consommation 2019 | 95 249 177 |  |  |  |  |  | 95 249 177 |
-| 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
+| › 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 | -15 401 072 |  |  |  |  |  | -15 401 072 |
-| 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | Prévision LFI 2019 | 23 730 417 |  |  |  |  | 23 730 417 | 23 730 417 |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | Prévision LFI 2019 | 23 730 417 |  |  |  |  | 23 730 417 | 23 730 417 |
 | + | Consommation 2019 | 20 624 198 |  |  |  |  |  | 20 624 198 |
-| 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
+| › 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 | 88 490 647 |  |  |  |  |  | 88 490 647 |
-| 66.04 – Pilotage, soutien et communication - Présidence de la République | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
+| › 66.04 – Pilotage, soutien et communication - Présidence de la République | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 | -53 120 |  |  |  |  |  | -53 120 |
-| 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | Prévision LFI 2019 | 1 096 985 |  |  |  |  | 1 096 985 | 1 096 985 |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | Prévision LFI 2019 | 1 096 985 |  |  |  |  | 1 096 985 | 1 096 985 |
 | + | Consommation 2019 | 1 588 522 |  |  |  |  |  | 1 588 522 |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | Prévision LFI 2019 | 83 724 183 |  |  |  |  | 83 724 183 | 83 724 183 |
 | + | Consommation 2019 | 88 878 470 | 445 |  |  |  |  | 88 878 916 |
@@ -11369,79 +11369,79 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | + | Consommation | -12 776 047 |  | -12 776 047 | -12 776 047 |  | -12 776 047 |
 | 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI | 2 845 555 928 |  | 3 093 998 395 | 2 845 555 928 |  | 3 093 998 395 |
 | + | Consommation | 2 843 026 443 |  | 2 843 026 443 | 2 843 026 443 |  | 2 843 026 443 |
-| 58.01 – Fonction pétrolière | Prévision LFI | 131 941 704 |  | 131 941 704 | 131 941 704 |  | 131 941 704 |
+| › 58.01 – Fonction pétrolière | Prévision LFI | 131 941 704 |  | 131 941 704 | 131 941 704 |  | 131 941 704 |
 | + | Consommation | 130 215 287 |  | 130 215 287 | 130 215 287 |  | 130 215 287 |
-| 58.02 – Logistique et soutien interarmées / CICoS | Prévision LFI | 63 789 508 |  | 63 789 508 | 63 789 508 |  | 63 789 508 |
+| › 58.02 – Logistique et soutien interarmées / CICoS | Prévision LFI | 63 789 508 |  | 63 789 508 | 63 789 508 |  | 63 789 508 |
 | + | Consommation | 59 406 400 |  | 59 406 400 | 59 406 400 |  | 59 406 400 |
-| 58.03 – Soutiens complémentaires | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 58.03 – Soutiens complémentaires | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation | 1 942 628 |  | 1 942 628 | 1 942 628 |  | 1 942 628 |
-| 58.04 – Service interarmées des munitions | Prévision LFI | 90 275 680 |  | 90 275 680 | 90 275 680 |  | 90 275 680 |
+| › 58.04 – Service interarmées des munitions | Prévision LFI | 90 275 680 |  | 90 275 680 | 90 275 680 |  | 90 275 680 |
 | + | Consommation | 84 768 720 |  | 84 768 720 | 84 768 720 |  | 84 768 720 |
-| 58.05 – Service du commissariat des armées | Prévision LFI | 1 479 501 003 |  | 1 479 501 003 | 1 479 501 003 |  | 1 479 501 003 |
+| › 58.05 – Service du commissariat des armées | Prévision LFI | 1 479 501 003 |  | 1 479 501 003 | 1 479 501 003 |  | 1 479 501 003 |
 | + | Consommation | 1 427 771 677 |  | 1 427 771 677 | 1 427 771 677 |  | 1 427 771 677 |
-| 58.06 – Fonction santé | Prévision LFI | 1 080 048 033 |  | 1 328 490 500 | 1 080 048 033 |  | 1 328 490 500 |
+| › 58.06 – Fonction santé | Prévision LFI | 1 080 048 033 |  | 1 328 490 500 | 1 080 048 033 |  | 1 328 490 500 |
 | + | Consommation | 1 138 921 731 |  | 1 138 921 731 | 1 138 921 731 |  | 1 138 921 731 |
 | 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI | 354 201 203 |  | 354 201 203 | 354 201 203 |  | 354 201 203 |
 | + | Consommation | 369 345 835 |  | 369 345 835 | 369 345 835 |  | 369 345 835 |
-| 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI | 254 201 203 |  | 254 201 203 | 254 201 203 |  | 254 201 203 |
+| › 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI | 254 201 203 |  | 254 201 203 | 254 201 203 |  | 254 201 203 |
 | + | Consommation | 280 494 714 |  | 280 494 714 | 280 494 714 |  | 280 494 714 |
-| 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI | 100 000 000 |  | 100 000 000 | 100 000 000 |  | 100 000 000 |
+| › 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI | 100 000 000 |  | 100 000 000 | 100 000 000 |  | 100 000 000 |
 | + | Consommation | 88 851 122 |  | 88 851 122 | 88 851 122 |  | 88 851 122 |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | Prévision LFI | 457 284 538 |  | 457 284 538 | 457 284 538 |  | 457 284 538 |
 | + | Consommation | 454 638 799 |  | 454 638 799 | 454 638 799 |  | 454 638 799 |
 | 61 – Action sociale, chômage et pensions | Prévision LFI | 277 641 206 |  | 277 641 206 | 277 641 206 |  | 277 641 206 |
 | + | Consommation | 297 712 350 |  | 297 712 350 | 297 712 350 |  | 297 712 350 |
-| 61.01 – Actions sociales et autres politiques des ressources humaines | Prévision LFI | 157 450 768 |  | 157 450 768 | 157 450 768 |  | 157 450 768 |
+| › 61.01 – Actions sociales et autres politiques des ressources humaines | Prévision LFI | 157 450 768 |  | 157 450 768 | 157 450 768 |  | 157 450 768 |
 | + | Consommation | 159 029 300 |  | 159 029 300 | 159 029 300 |  | 159 029 300 |
-| 61.02 – Reconversion des personnels militaires - Chômage | Prévision LFI | 114 116 518 |  | 114 116 518 | 114 116 518 |  | 114 116 518 |
+| › 61.02 – Reconversion des personnels militaires - Chômage | Prévision LFI | 114 116 518 |  | 114 116 518 | 114 116 518 |  | 114 116 518 |
 | + | Consommation | 130 373 837 |  | 130 373 837 | 130 373 837 |  | 130 373 837 |
-| 61.03 – Reconversion des personnels civils - Chômage | Prévision LFI | 6 073 920 |  | 6 073 920 | 6 073 920 |  | 6 073 920 |
+| › 61.03 – Reconversion des personnels civils - Chômage | Prévision LFI | 6 073 920 |  | 6 073 920 | 6 073 920 |  | 6 073 920 |
 | + | Consommation | 8 309 213 |  | 8 309 213 | 8 309 213 |  | 8 309 213 |
 | 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | Prévision LFI | 41 625 934 |  | 41 625 934 | 41 625 934 |  | 41 625 934 |
 | + | Consommation | 36 720 652 |  | 36 720 652 | 36 720 652 |  | 36 720 652 |
 | 63 – Restructurations - RH | Prévision LFI | 57 784 997 |  | 57 784 997 | 57 784 997 |  | 57 784 997 |
 | + | Consommation | 48 958 164 |  | 48 958 164 | 48 958 164 |  | 48 958 164 |
-| 63.01 – Restructurations Personnels civils | Prévision LFI | 23 564 287 |  | 23 564 287 | 23 564 287 |  | 23 564 287 |
+| › 63.01 – Restructurations Personnels civils | Prévision LFI | 23 564 287 |  | 23 564 287 | 23 564 287 |  | 23 564 287 |
 | + | Consommation | 20 204 529 |  | 20 204 529 | 20 204 529 |  | 20 204 529 |
-| 63.02 – Restructurations Personnels militaires | Prévision LFI | 34 220 710 |  | 34 220 710 | 34 220 710 |  | 34 220 710 |
+| › 63.02 – Restructurations Personnels militaires | Prévision LFI | 34 220 710 |  | 34 220 710 | 34 220 710 |  | 34 220 710 |
 | + | Consommation | 28 753 635 |  | 28 753 635 | 28 753 635 |  | 28 753 635 |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | Prévision LFI | 397 691 891 |  | 397 691 891 | 397 691 891 |  | 397 691 891 |
 | + | Consommation | 414 531 835 |  | 414 531 835 | 414 531 835 |  | 414 531 835 |
-| 64.01 – Personnel du SGA employeur | Prévision LFI | 301 332 320 |  | 301 332 320 | 301 332 320 |  | 301 332 320 |
+| › 64.01 – Personnel du SGA employeur | Prévision LFI | 301 332 320 |  | 301 332 320 | 301 332 320 |  | 301 332 320 |
 | + | Consommation | 303 972 307 |  | 303 972 307 | 303 972 307 |  | 303 972 307 |
-| 64.07 – Personnel de l'action sociale | Prévision LFI | 46 929 955 |  | 46 929 955 | 46 929 955 |  | 46 929 955 |
+| › 64.07 – Personnel de l'action sociale | Prévision LFI | 46 929 955 |  | 46 929 955 | 46 929 955 |  | 46 929 955 |
 | + | Consommation | 63 693 793 |  | 63 693 793 | 63 693 793 |  | 63 693 793 |
-| 64.08 – Personnel de l'agence de reconversion de la Défense | Prévision LFI | 49 429 616 |  | 49 429 616 | 49 429 616 |  | 49 429 616 |
+| › 64.08 – Personnel de l'agence de reconversion de la Défense | Prévision LFI | 49 429 616 |  | 49 429 616 | 49 429 616 |  | 49 429 616 |
 | + | Consommation | 46 865 735 |  | 46 865 735 | 46 865 735 |  | 46 865 735 |
 | 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | Prévision LFI | 93 689 430 |  | 93 689 430 | 93 689 430 |  | 93 689 430 |
 | + | Consommation | 108 465 277 |  | 108 465 277 | 108 465 277 |  | 108 465 277 |
 | 66 – Rayonnement et contribution extérieure | Prévision LFI | 24 910 262 |  | 24 910 262 | 24 910 262 |  | 24 910 262 |
 | + | Consommation | 73 070 351 |  | 73 070 351 | 73 070 351 |  | 73 070 351 |
-| 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation | 147 070 |  | 147 070 | 147 070 |  | 147 070 |
-| 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | Prévision LFI | 23 750 403 |  | 23 750 403 | 23 750 403 |  | 23 750 403 |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | Prévision LFI | 23 750 403 |  | 23 750 403 | 23 750 403 |  | 23 750 403 |
 | + | Consommation | 23 543 478 |  | 23 543 478 | 23 543 478 |  | 23 543 478 |
-| 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation | 49 071 452 |  | 49 071 452 | 49 071 452 |  | 49 071 452 |
-| 66.04 – Pilotage, soutien et communication - Présidence de la République | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 66.04 – Pilotage, soutien et communication - Présidence de la République | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation | -2 008 305 |  | -2 008 305 | -2 008 305 |  | -2 008 305 |
-| 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | Prévision LFI | 1 159 859 |  | 1 159 859 | 1 159 859 |  | 1 159 859 |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | Prévision LFI | 1 159 859 |  | 1 159 859 | 1 159 859 |  | 1 159 859 |
 | + | Consommation | 2 316 656 |  | 2 316 656 | 2 316 656 |  | 2 316 656 |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | Prévision LFI | 88 712 768 |  | 88 712 768 | 88 712 768 |  | 88 712 768 |
 | + | Consommation | 83 475 338 | 105 | 83 475 443 | 83 475 338 | 105 | 83 475 443 |
-| 67.01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la Défense - Cabinet du Secrétaire d'État aux anciens combattants - Bureau des Officiers Généraux | Prévision LFI | 37 447 273 |  | 37 447 273 | 37 447 273 |  | 37 447 273 |
+| › 67.01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la Défense - Cabinet du Secrétaire d'État aux anciens combattants - Bureau des Officiers Généraux | Prévision LFI | 37 447 273 |  | 37 447 273 | 37 447 273 |  | 37 447 273 |
 | + | Consommation | 32 732 459 |  | 32 732 459 | 32 732 459 |  | 32 732 459 |
-| 67.02 – Contrôle général des armées | Prévision LFI | 21 123 699 |  | 21 123 699 | 21 123 699 |  | 21 123 699 |
+| › 67.02 – Contrôle général des armées | Prévision LFI | 21 123 699 |  | 21 123 699 | 21 123 699 |  | 21 123 699 |
 | + | Consommation | 21 187 363 |  | 21 187 363 | 21 187 363 |  | 21 187 363 |
-| 67.03 – Direction Générale du Numérique et des systèmes d'information et de communication | Prévision LFI | 6 549 252 |  | 6 549 252 | 6 549 252 |  | 6 549 252 |
+| › 67.03 – Direction Générale du Numérique et des systèmes d'information et de communication | Prévision LFI | 6 549 252 |  | 6 549 252 | 6 549 252 |  | 6 549 252 |
 | + | Consommation | 6 969 602 | 105 | 6 969 707 | 6 969 602 | 105 | 6 969 707 |
-| 67.04 – Délégation à l'Information et la Communication de la Défense | Prévision LFI | 10 287 974 |  | 10 287 974 | 10 287 974 |  | 10 287 974 |
+| › 67.04 – Délégation à l'Information et la Communication de la Défense | Prévision LFI | 10 287 974 |  | 10 287 974 | 10 287 974 |  | 10 287 974 |
 | + | Consommation | 9 216 589 |  | 9 216 589 | 9 216 589 |  | 9 216 589 |
-| 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | Prévision LFI | 5 194 420 |  | 5 194 420 | 5 194 420 |  | 5 194 420 |
+| › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | Prévision LFI | 5 194 420 |  | 5 194 420 | 5 194 420 |  | 5 194 420 |
 | + | Consommation | 5 394 228 |  | 5 394 228 | 5 394 228 |  | 5 394 228 |
-| 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | Prévision LFI | 5 794 059 |  | 5 794 059 | 5 794 059 |  | 5 794 059 |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | Prévision LFI | 5 794 059 |  | 5 794 059 | 5 794 059 |  | 5 794 059 |
 | + | Consommation | 5 456 744 |  | 5 456 744 | 5 456 744 |  | 5 456 744 |
-| 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | Prévision LFI | 2 316 091 |  | 2 316 091 | 2 316 091 |  | 2 316 091 |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | Prévision LFI | 2 316 091 |  | 2 316 091 | 2 316 091 |  | 2 316 091 |
 | + | Consommation | 2 518 354 |  | 2 518 354 | 2 518 354 |  | 2 518 354 |
 | Total des crédits prévus en LFI * |  | 20 659 130 456 | 1 322 395 620 | 21 981 526 076 | 20 659 130 456 | 1 277 974 550 | 21 937 105 006 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+293 748 761 | \+61 606 612 | \+355 355 373 | \+293 748 761 | -73 795 338 | \+219 953 423 |
@@ -11841,17 +11841,17 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | › 57.01 – Ressources humaines des forces aériennes | 33 897,00 | 34 150,00 |
 | › 57.02 – Service industriel aéronautique(SIAé) | 4 751,00 | 4 698,00 |
 | 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | 42 321,00 | 41 739,00 |
-| 58.01 – Fonction pétrolière | 2 036,00 | 2 094,00 |
-| 58.02 – Logistique et soutien interarmées / CICoS | 458,00 | 443,00 |
-| 58.04 – Service interarmées des munitions | 1 346,00 | 1 303,00 |
-| 58.05 – Service du commissariat des armées | 23 567,00 | 23 175,00 |
-| 58.06 – Fonction santé | 14 914,00 | 14 724,00 |
+| › 58.01 – Fonction pétrolière | 2 036,00 | 2 094,00 |
+| › 58.02 – Logistique et soutien interarmées / CICoS | 458,00 | 443,00 |
+| › 58.04 – Service interarmées des munitions | 1 346,00 | 1 303,00 |
+| › 58.05 – Service du commissariat des armées | 23 567,00 | 23 175,00 |
+| › 58.06 – Fonction santé | 14 914,00 | 14 724,00 |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 6 849,00 | 6 553,00 |
 | 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | 656,00 | 611,00 |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | 5 868,00 | 5 900,00 |
-| 64.01 – Personnel du SGA employeur | 4 498,00 | 4 239,00 |
-| 64.07 – Personnel de l'action sociale | 648,00 | 1 010,00 |
-| 64.08 – Personnel de l'agence de reconversion de la Défense | 722,00 | 651,00 |
+| › 64.01 – Personnel du SGA employeur | 4 498,00 | 4 239,00 |
+| › 64.07 – Personnel de l'action sociale | 648,00 | 1 010,00 |
+| › 64.08 – Personnel de l'agence de reconversion de la Défense | 722,00 | 651,00 |
 | 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | 1 956,00 | 1 593,00 |
 | 66 – Rayonnement et contribution extérieure | 782,00 | 616,00 |
 | › 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 423,00 | 317,00 |
@@ -16647,17 +16647,17 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2020 une au
 | + | Consommation 2020 | 43 473 836 | 23 151 188 |  |  | 66 625 024 |  |
 | 08 – Projection - mobilité - soutien | Prévision LFI 2020 | 75 247 267 | 1 897 126 213 |  |  | 1 972 373 480 | 1 972 373 480 |
 | + | Consommation 2020 | 286 628 256 | 791 071 558 | 3 739 009 |  | 1 081 438 822 |  |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2020 |  | 373 644 150 |  |  | 373 644 150 | 373 644 150 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2020 |  | 373 644 150 |  |  | 373 644 150 | 373 644 150 |
 | + | Consommation 2020 | 8 235 405 | 51 385 904 | -966 582 |  | 58 654 727 |  |
-| 08.43 – Projeter les forces - Autres opérations | Prévision LFI 2020 |  | 84 990 000 |  |  | 84 990 000 | 84 990 000 |
+| › 08.43 – Projeter les forces - Autres opérations | Prévision LFI 2020 |  | 84 990 000 |  |  | 84 990 000 | 84 990 000 |
 | + | Consommation 2020 | 24 425 263 | 70 123 769 |  |  | 94 549 033 |  |
-| 08.44 – Assurer la mobilité - VLTP | Prévision LFI 2020 |  | 60 000 000 |  |  | 60 000 000 | 60 000 000 |
+| › 08.44 – Assurer la mobilité - VLTP | Prévision LFI 2020 |  | 60 000 000 |  |  | 60 000 000 | 60 000 000 |
 | + | Consommation 2020 | -1 465 874 | 2 945 090 |  |  | 1 479 215 |  |
-| 08.45 – Assurer la mobilité - HIL | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 08.45 – Assurer la mobilité - HIL | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 76 096 346 | 768 373 |  |  | 76 864 719 |  |
-| 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | -17 232 | 1 181 712 |  |  | 1 164 480 |  |
-| 08.47 – Assurer la mobilité - Hélicoptère NH |  |  | 325 000 000 |  |  | 325 000 000 | 325 000 000 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH |  |  | 325 000 000 |  |  | 325 000 000 | 325 000 000 |
 | 90 |  | 54 026 492 | 300 702 136 | 1 040 444 |  | 355 769 071 |  |
 | 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2020 | 50 347 267 | 111 678 352 |  |  | 162 025 619 | 162 025 619 |
 | + | Consommation 2020 | 77 696 170 | 61 946 914 |  |  | 139 643 084 |  |
@@ -16673,67 +16673,67 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2020 une au
 | + | Consommation 2020 | 1 523 634 | 7 474 229 | 3 665 147 |  | 12 663 010 |  |
 | 09 – Engagement et combat | Prévision LFI 2020 | 268 928 273 | 6 943 370 706 | 34 631 985 |  | 7 246 930 964 | 7 247 330 964 |
 | + | Consommation 2020 | 999 316 378 | 3 163 830 073 | 33 183 251 |  | 4 196 329 702 |  |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 6 350 182 | 77 203 |  |  | 6 427 386 |  |
-| 09.59 – Frapper à distance - RAFALE | Prévision LFI 2020 | 35 291 271 | 431 424 361 |  |  | 466 715 632 | 466 715 632 |
+| › 09.59 – Frapper à distance - RAFALE | Prévision LFI 2020 | 35 291 271 | 431 424 361 |  |  | 466 715 632 | 466 715 632 |
 | + | Consommation 2020 | 93 521 891 | 436 439 435 |  |  | 529 961 326 |  |
-| 09.61 – Frapper à distance - Autres opérations | Prévision LFI 2020 | 27 531 250 | 113 947 150 |  |  | 141 478 400 | 141 478 400 |
+| › 09.61 – Frapper à distance - Autres opérations | Prévision LFI 2020 | 27 531 250 | 113 947 150 |  |  | 141 478 400 | 141 478 400 |
 | + | Consommation 2020 | 101 483 580 | 61 477 855 | 1 358 251 |  | 164 319 686 |  |
-| 09.62 – Frapper à distance - SCAF | Prévision LFI 2020 |  | 1 400 000 000 |  |  | 1 400 000 000 | 1 400 000 000 |
+| › 09.62 – Frapper à distance - SCAF | Prévision LFI 2020 |  | 1 400 000 000 |  |  | 1 400 000 000 | 1 400 000 000 |
 | + | Consommation 2020 |  |  |  |  | 0 |  |
-| 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2020 | 10 000 000 |  |  |  | 10 000 000 | 10 000 000 |
+| › 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2020 | 10 000 000 |  |  |  | 10 000 000 | 10 000 000 |
 | + | Consommation 2020 | 44 920 194 | 8 025 153 |  |  | 52 945 347 |  |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | -209 301 | -610 383 |  |  | -819 684 |  |
-| 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | Prévision LFI 2020 |  | 1 532 900 000 |  |  | 1 532 900 000 | 1 532 900 000 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | Prévision LFI 2020 |  | 1 532 900 000 |  |  | 1 532 900 000 | 1 532 900 000 |
 | + | Consommation 2020 | 544 971 | 56 702 904 |  |  | 57 247 875 |  |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 5 513 265 | 5 124 279 |  |  | 10 637 544 |  |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 1 053 103 | 566 044 | 5 000 |  | 1 624 147 |  |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI 2020 | 16 736 | 541 140 |  |  | 557 876 | 557 876 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI 2020 | 16 736 | 541 140 |  |  | 557 876 | 557 876 |
 | + | Consommation 2020 | 4 537 048 | 48 201 064 |  |  | 52 738 112 |  |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI 2020 | 1 211 519 | 39 172 460 |  |  | 40 383 979 | 40 383 979 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI 2020 | 1 211 519 | 39 172 460 |  |  | 40 383 979 | 40 383 979 |
 | + | Consommation 2020 | 6 014 965 | 334 920 545 |  |  | 340 935 510 |  |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2020 | 117 533 025 | 208 888 292 | 34 631 985 |  | 361 053 302 | 361 053 302 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2020 | 117 533 025 | 208 888 292 | 34 631 985 |  | 361 053 302 | 361 053 302 |
 | + | Consommation 2020 | 334 227 848 | 117 366 582 | 14 795 000 |  | 466 389 430 |  |
-| 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI 2020 |  | 1 957 975 265 |  |  | 1 957 975 265 | 1 957 975 265 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI 2020 |  | 1 957 975 265 |  |  | 1 957 975 265 | 1 957 975 265 |
 | + | Consommation 2020 | 36 874 682 | 1 235 671 075 |  |  | 1 272 545 758 |  |
-| 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI 2020 | 46 815 850 | 74 150 660 |  |  | 120 966 510 | 120 966 510 |
+| › 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI 2020 | 46 815 850 | 74 150 660 |  |  | 120 966 510 | 120 966 510 |
 | + | Consommation 2020 | 38 923 388 | 10 085 733 |  |  | 49 009 122 |  |
-| 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2020 | 30 528 622 | 229 371 378 |  |  | 259 900 000 | 260 300 000 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2020 | 30 528 622 | 229 371 378 |  |  | 259 900 000 | 260 300 000 |
 | + | Consommation 2020 | 96 832 189 | 88 265 548 |  |  | 185 097 737 |  |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |  |
-| 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 177 064 902 | 421 935 920 | 16 600 000 |  | 615 600 822 |  |
-| 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2020 |  | 305 000 000 |  |  | 305 000 000 | 305 000 000 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2020 |  | 305 000 000 |  |  | 305 000 000 | 305 000 000 |
 | + | Consommation 2020 | 4 674 832 | 254 633 366 | 425 000 |  | 259 733 198 |  |
-| 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2020 |  | 108 000 000 |  |  | 108 000 000 | 108 000 000 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2020 |  | 108 000 000 |  |  | 108 000 000 | 108 000 000 |
 | + | Consommation 2020 | 36 809 620 | 29 593 561 |  |  | 66 403 181 |  |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 7 476 736 | 3 997 575 |  |  | 11 474 311 |  |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI 2020 |  | 542 000 000 |  |  | 542 000 000 | 542 000 000 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI 2020 |  | 542 000 000 |  |  | 542 000 000 | 542 000 000 |
 | + | Consommation 2020 | 2 702 282 | 51 356 613 |  |  | 54 058 894 |  |
 | 10 – Protection et sauvegarde | Prévision LFI 2020 | 37 944 751 | 1 364 694 618 |  |  | 1 402 639 369 | 1 402 639 369 |
 | + | Consommation 2020 | 123 810 708 | 1 191 775 877 | 207 463 |  | 1 315 794 049 |  |
-| 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | Prévision LFI 2020 |  | 15 000 000 |  |  | 15 000 000 | 15 000 000 |
+| › 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | Prévision LFI 2020 |  | 15 000 000 |  |  | 15 000 000 | 15 000 000 |
 | + | Consommation 2020 | 180 494 | 2 039 572 |  |  | 2 220 066 |  |
-| 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 934 909 | 8 598 657 |  |  | 9 533 566 |  |
-| 10.76 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Missiles | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 10.76 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Missiles | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 4 242 320 | 3 506 387 | 58 000 |  | 7 806 706 |  |
-| 10.77 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - AVSIMAR | Prévision LFI 2020 |  | 790 000 000 |  |  | 790 000 000 | 790 000 000 |
+| › 10.77 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - AVSIMAR | Prévision LFI 2020 |  | 790 000 000 |  |  | 790 000 000 | 790 000 000 |
 | + | Consommation 2020 | 72 558 768 | 781 342 998 |  |  | 853 901 767 |  |
-| 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'État, de la nation et des citoyens | Prévision LFI 2020 | 2 190 781 | 7 203 124 |  |  | 9 393 905 | 9 393 905 |
+| › 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'État, de la nation et des citoyens | Prévision LFI 2020 | 2 190 781 | 7 203 124 |  |  | 9 393 905 | 9 393 905 |
 | + | Consommation 2020 | 4 592 726 | 65 440 151 |  |  | 70 032 877 |  |
-| 10.80 – Assurer la sûreté des approches - Alerte avancée | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 10.80 – Assurer la sûreté des approches - Alerte avancée | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |  |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI 2020 |  | 500 000 000 |  |  | 500 000 000 | 500 000 000 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI 2020 |  | 500 000 000 |  |  | 500 000 000 | 500 000 000 |
 | + | Consommation 2020 | 5 726 148 | 320 736 800 | 149 463 |  | 326 612 411 |  |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI 2020 | 34 527 506 | 50 403 190 |  |  | 84 930 696 | 84 930 696 |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI 2020 | 34 527 506 | 50 403 190 |  |  | 84 930 696 | 84 930 696 |
 | + | Consommation 2020 | 33 480 381 | 10 111 313 |  |  | 43 591 694 |  |
-| 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI 2020 | 1 226 464 | 2 088 304 |  |  | 3 314 768 | 3 314 768 |
+| › 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI 2020 | 1 226 464 | 2 088 304 |  |  | 3 314 768 | 3 314 768 |
 | + | Consommation 2020 | 2 094 962 |  |  |  | 2 094 962 |  |
 | 11 – Préparation et conduite des opérations d'armement | Prévision LFI 2020 | 177 854 560 | 43 728 159 | 2 617 512 |  | 224 200 231 | 279 100 231 |
 | + | Consommation 2020 | 213 807 214 | 80 669 907 | 2 590 864 |  | 297 067 985 |  |
@@ -16784,63 +16784,63 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2020 une au
 | + | Consommation 2020 | 13 649 140 | 139 188 013 |  |  | 152 837 153 |  |
 | 07 – Commandement et maîtrise de l'information | Prévision LFI 2020 | 492 789 130 | 1 649 616 039 |  |  | 2 142 405 169 | 2 151 853 067 |
 | + | Consommation 2020 | 782 594 562 | 1 366 247 384 | 1 379 824 | 20 000 000 | 2 170 221 770 |  |
-| 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | Prévision LFI 2020 | 27 463 504 | 164 592 684 |  |  | 192 056 188 | 198 624 086 |
+| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | Prévision LFI 2020 | 27 463 504 | 164 592 684 |  |  | 192 056 188 | 198 624 086 |
 | + | Consommation 2020 | 43 854 024 | 109 924 295 |  |  | 153 778 320 |  |
-| 07.25 – Commander et conduire - Système d'information TERRE | Prévision LFI 2020 | 29 750 463 | 27 852 186 |  |  | 57 602 649 | 57 602 649 |
+| › 07.25 – Commander et conduire - Système d'information TERRE | Prévision LFI 2020 | 29 750 463 | 27 852 186 |  |  | 57 602 649 | 57 602 649 |
 | + | Consommation 2020 | 45 268 789 | 13 690 270 |  |  | 58 959 059 |  |
-| 07.27 – Commander et conduire - Géographie numérique | Prévision LFI 2020 | 4 884 108 | 72 476 501 |  |  | 77 360 609 | 77 360 609 |
+| › 07.27 – Commander et conduire - Géographie numérique | Prévision LFI 2020 | 4 884 108 | 72 476 501 |  |  | 77 360 609 | 77 360 609 |
 | + | Consommation 2020 | 59 638 016 | 4 567 953 |  |  | 64 205 969 |  |
-| 07.28 – Commander et conduire - Autres opérations | Prévision LFI 2020 | 9 564 104 | 40 842 454 |  |  | 50 406 558 | 50 406 558 |
+| › 07.28 – Commander et conduire - Autres opérations | Prévision LFI 2020 | 9 564 104 | 40 842 454 |  |  | 50 406 558 | 50 406 558 |
 | + | Consommation 2020 | 15 875 173 | 16 494 290 |  |  | 32 369 463 |  |
-| 07.29 – Commander et conduire - Système d'information des armées (SIA) | Prévision LFI 2020 | 42 395 006 | 63 015 929 |  |  | 105 410 935 | 105 410 935 |
+| › 07.29 – Commander et conduire - Système d'information des armées (SIA) | Prévision LFI 2020 | 42 395 006 | 63 015 929 |  |  | 105 410 935 | 105 410 935 |
 | + | Consommation 2020 | 33 558 055 | 63 947 416 |  |  | 97 505 471 |  |
-| 07.30 – Communiquer - Cyber | Prévision LFI 2020 | 28 293 075 | 39 674 782 |  |  | 67 967 857 | 67 967 857 |
+| › 07.30 – Communiquer - Cyber | Prévision LFI 2020 | 28 293 075 | 39 674 782 |  |  | 67 967 857 | 67 967 857 |
 | + | Consommation 2020 | 34 720 589 | 33 939 885 |  |  | 68 660 474 |  |
-| 07.35 – Communiquer - Autres opérations | Prévision LFI 2020 | 113 320 415 | 54 699 074 |  |  | 168 019 489 | 168 299 489 |
+| › 07.35 – Communiquer - Autres opérations | Prévision LFI 2020 | 113 320 415 | 54 699 074 |  |  | 168 019 489 | 168 299 489 |
 | + | Consommation 2020 | 137 923 447 | 72 064 368 |  |  | 209 987 815 |  |
-| 07.36 – Communiquer - CONTACT | Prévision LFI 2020 | 45 695 947 | 190 176 930 |  |  | 235 872 877 | 235 872 877 |
+| › 07.36 – Communiquer - CONTACT | Prévision LFI 2020 | 45 695 947 | 190 176 930 |  |  | 235 872 877 | 235 872 877 |
 | + | Consommation 2020 | 11 859 785 | 196 811 624 | 244 694 |  | 208 916 103 |  |
-| 07.37 – Communiquer- DESCARTES | Prévision LFI 2020 | 7 275 947 | 119 371 505 |  |  | 126 647 452 | 126 647 452 |
+| › 07.37 – Communiquer- DESCARTES | Prévision LFI 2020 | 7 275 947 | 119 371 505 |  |  | 126 647 452 | 126 647 452 |
 | + | Consommation 2020 | 21 204 072 | 53 198 560 |  |  | 74 402 632 |  |
-| 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI 2020 |  | 35 200 755 |  |  | 35 200 755 | 35 200 755 |
+| › 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI 2020 |  | 35 200 755 |  |  | 35 200 755 | 35 200 755 |
 | + | Consommation 2020 | 3 226 821 | 16 455 158 |  |  | 19 681 979 |  |
-| 07.43 – Espace - Communiquer - Moyens de communication satellitaire | Prévision LFI 2020 | 100 969 822 | 293 909 744 |  |  | 394 879 566 | 394 879 566 |
+| › 07.43 – Espace - Communiquer - Moyens de communication satellitaire | Prévision LFI 2020 | 100 969 822 | 293 909 744 |  |  | 394 879 566 | 394 879 566 |
 | + | Consommation 2020 | 229 540 085 | 296 647 675 |  | 20 000 000 | 546 187 761 |  |
-| 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | Prévision LFI 2020 | 20 289 073 | 62 839 475 |  |  | 83 128 548 | 85 628 548 |
+| › 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | Prévision LFI 2020 | 20 289 073 | 62 839 475 |  |  | 83 128 548 | 85 628 548 |
 | + | Consommation 2020 | 16 757 835 | 66 012 932 | 121 966 |  | 82 892 732 |  |
-| 07.45 – Espace - Maîtrise de l'Espace | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 07.45 – Espace - Maîtrise de l'Espace | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |  |
-| 07.46 – Espace - Commander et conduire - OMEGA | Prévision LFI 2020 |  | 37 128 403 |  |  | 37 128 403 | 37 128 403 |
+| › 07.46 – Espace - Commander et conduire - OMEGA | Prévision LFI 2020 |  | 37 128 403 |  |  | 37 128 403 | 37 128 403 |
 | + | Consommation 2020 | 220 829 | 65 580 990 |  |  | 65 801 819 |  |
-| 07.50 – Communiquer - Transmission | Prévision LFI 2020 | 1 265 917 | 11 523 920 |  |  | 12 789 837 | 12 789 837 |
+| › 07.50 – Communiquer - Transmission | Prévision LFI 2020 | 1 265 917 | 11 523 920 |  |  | 12 789 837 | 12 789 837 |
 | + | Consommation 2020 | 232 380 | 4 801 041 |  |  | 5 033 421 |  |
-| 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | Prévision LFI 2020 |  | 24 067 783 |  |  | 24 067 783 | 24 067 783 |
+| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | Prévision LFI 2020 |  | 24 067 783 |  |  | 24 067 783 | 24 067 783 |
 | + | Consommation 2020 | 1 890 268 | 7 444 214 |  |  | 9 334 482 |  |
-| 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | Prévision LFI 2020 | 2 148 804 | 86 114 877 |  |  | 88 263 681 | 88 263 681 |
+| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | Prévision LFI 2020 | 2 148 804 | 86 114 877 |  |  | 88 263 681 | 88 263 681 |
 | + | Consommation 2020 | 6 080 139 | 140 355 023 |  |  | 146 435 162 |  |
-| 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | Prévision LFI 2020 | 491 095 | 120 457 785 |  |  | 120 948 880 | 120 948 880 |
+| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | Prévision LFI 2020 | 491 095 | 120 457 785 |  |  | 120 948 880 | 120 948 880 |
 | + | Consommation 2020 | 17 169 338 | 43 998 981 | 1 013 164 |  | 62 181 482 |  |
-| 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | Prévision LFI 2020 |  | 53 113 573 |  |  | 53 113 573 | 53 113 573 |
+| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | Prévision LFI 2020 |  | 53 113 573 |  |  | 53 113 573 | 53 113 573 |
 | + | Consommation 2020 | 4 253 572 | 39 922 328 |  |  | 44 175 900 |  |
-| 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI 2020 | 31 433 648 | 70 263 627 |  |  | 101 697 275 | 101 797 275 |
+| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI 2020 | 31 433 648 | 70 263 627 |  |  | 101 697 275 | 101 797 275 |
 | + | Consommation 2020 | 40 593 707 | 37 453 186 |  |  | 78 046 893 |  |
-| 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | Prévision LFI 2020 | 296 978 | 42 014 047 |  |  | 42 311 025 | 42 311 025 |
+| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | Prévision LFI 2020 | 296 978 | 42 014 047 |  |  | 42 311 025 | 42 311 025 |
 | + | Consommation 2020 | 3 462 558 | 42 721 000 |  |  | 46 183 558 |  |
-| 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Prévision LFI 2020 | 27 251 224 | 40 280 005 |  |  | 67 531 229 | 67 531 229 |
+| › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Prévision LFI 2020 | 27 251 224 | 40 280 005 |  |  | 67 531 229 | 67 531 229 |
 | + | Consommation 2020 | 55 265 079 | 40 216 194 |  |  | 95 481 273 |  |
 | 08 – Projection - mobilité - soutien | Prévision LFI 2020 | 136 184 638 | 1 611 944 680 | 787 328 |  | 1 748 916 646 | 1 748 916 646 |
 | + | Consommation 2020 | 318 379 217 | 1 752 110 703 | 8 395 046 |  | 2 078 884 965 |  |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2020 |  | 239 758 559 |  |  | 239 758 559 | 239 758 559 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2020 |  | 239 758 559 |  |  | 239 758 559 | 239 758 559 |
 | + | Consommation 2020 | 13 715 725 | 290 366 524 | 1 918 962 |  | 306 001 212 |  |
-| 08.43 – Projeter les forces - Autres opérations | Prévision LFI 2020 | 7 860 148 | 126 247 862 |  |  | 134 108 010 | 134 108 010 |
+| › 08.43 – Projeter les forces - Autres opérations | Prévision LFI 2020 | 7 860 148 | 126 247 862 |  |  | 134 108 010 | 134 108 010 |
 | + | Consommation 2020 | 33 833 200 | 68 447 516 |  |  | 102 280 716 |  |
-| 08.44 – Assurer la mobilité - VLTP | Prévision LFI 2020 | 10 025 264 | 56 809 834 |  |  | 66 835 098 | 66 835 098 |
+| › 08.44 – Assurer la mobilité - VLTP | Prévision LFI 2020 | 10 025 264 | 56 809 834 |  |  | 66 835 098 | 66 835 098 |
 | + | Consommation 2020 | 2 902 105 | 80 826 921 |  |  | 83 729 025 |  |
-| 08.45 – Assurer la mobilité - HIL | Prévision LFI 2020 |  | 41 576 868 |  |  | 41 576 868 | 41 576 868 |
+| › 08.45 – Assurer la mobilité - HIL | Prévision LFI 2020 |  | 41 576 868 |  |  | 41 576 868 | 41 576 868 |
 | + | Consommation 2020 | 71 123 | 36 101 292 |  |  | 36 172 415 |  |
-| 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI 2020 |  | 4 415 525 |  |  | 4 415 525 | 4 415 525 |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI 2020 |  | 4 415 525 |  |  | 4 415 525 | 4 415 525 |
 | + | Consommation 2020 | 1 242 708 | 4 362 587 |  |  | 5 605 294 |  |
-| 08.47 – Assurer la mobilité - Hélicoptère NH |  | 46 161 807 | 376 647 492 | 787 328 |  | 423 596 627 | 423 596 627 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH |  | 46 161 807 | 376 647 492 | 787 328 |  | 423 596 627 | 423 596 627 |
 | 90 |  | 27 337 733 | 407 073 519 | 694 002 |  | 435 105 253 |  |
 | 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2020 | 37 851 676 | 82 931 669 |  |  | 120 783 345 | 120 783 345 |
 | + | Consommation 2020 | 89 250 661 | 109 478 107 |  |  | 198 728 768 |  |
@@ -16900,35 +16900,35 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2020 une au
 | + | Consommation 2020 | 5 562 576 | 90 706 450 |  |  | 96 269 027 |  |
 | 10 – Protection et sauvegarde | Prévision LFI 2020 | 131 024 993 | 257 864 729 | 1 494 590 |  | 390 384 312 | 390 384 312 |
 | + | Consommation 2020 | 123 933 768 | 322 449 891 | 1 101 849 |  | 447 485 509 |  |
-| 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | Prévision LFI 2020 | 5 971 516 | 8 280 876 |  |  | 14 252 392 | 14 252 392 |
+| › 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | Prévision LFI 2020 | 5 971 516 | 8 280 876 |  |  | 14 252 392 | 14 252 392 |
 | + | Consommation 2020 | 584 191 | 19 263 201 |  |  | 19 847 392 |  |
-| 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur | Prévision LFI 2020 | 6 474 065 | 8 075 626 |  |  | 14 549 691 | 14 549 691 |
+| › 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur | Prévision LFI 2020 | 6 474 065 | 8 075 626 |  |  | 14 549 691 | 14 549 691 |
 | + | Consommation 2020 | 1 587 612 | 23 649 562 |  |  | 25 237 174 |  |
-| 10.76 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Missiles | Prévision LFI 2020 | 22 709 512 | 88 600 618 |  |  | 111 310 130 | 111 310 130 |
+| › 10.76 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Missiles | Prévision LFI 2020 | 22 709 512 | 88 600 618 |  |  | 111 310 130 | 111 310 130 |
 | + | Consommation 2020 | 34 674 483 | 96 732 846 | 58 000 |  | 131 465 329 |  |
-| 10.77 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - AVSIMAR | Prévision LFI 2020 | 20 363 069 | 10 276 116 |  |  | 30 639 185 | 30 639 185 |
+| › 10.77 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - AVSIMAR | Prévision LFI 2020 | 20 363 069 | 10 276 116 |  |  | 30 639 185 | 30 639 185 |
 | + | Consommation 2020 | 24 115 | 10 521 917 |  |  | 10 546 033 |  |
-| 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'État, de la nation et des citoyens | Prévision LFI 2020 | 9 902 796 | 24 395 243 |  |  | 34 298 039 | 34 298 039 |
+| › 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'État, de la nation et des citoyens | Prévision LFI 2020 | 9 902 796 | 24 395 243 |  |  | 34 298 039 | 34 298 039 |
 | + | Consommation 2020 | 3 422 576 | 43 694 293 |  |  | 47 116 870 |  |
-| 10.80 – Assurer la sûreté des approches - Alerte avancée | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 10.80 – Assurer la sûreté des approches - Alerte avancée | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |  |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI 2020 | 22 890 243 | 84 272 219 | 1 494 590 |  | 108 657 052 | 108 657 052 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI 2020 | 22 890 243 | 84 272 219 | 1 494 590 |  | 108 657 052 | 108 657 052 |
 | + | Consommation 2020 | 31 139 184 | 97 289 889 | 1 043 849 |  | 129 472 922 |  |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI 2020 | 42 134 572 | 32 930 036 |  |  | 75 064 608 | 75 064 608 |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI 2020 | 42 134 572 | 32 930 036 |  |  | 75 064 608 | 75 064 608 |
 | + | Consommation 2020 | 51 724 383 | 31 298 183 |  |  | 83 022 566 |  |
-| 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI 2020 | 579 220 | 1 033 995 |  |  | 1 613 215 | 1 613 215 |
+| › 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI 2020 | 579 220 | 1 033 995 |  |  | 1 613 215 | 1 613 215 |
 | + | Consommation 2020 | 777 223 |  |  |  | 777 223 |  |
 | 11 – Préparation et conduite des opérations d'armement | Prévision LFI 2020 | 142 157 218 | 67 767 051 | 1 749 079 |  | 211 673 348 | 266 573 348 |
 | + | Consommation 2020 | 191 921 690 | 79 916 736 | 3 091 526 |  | 274 929 952 |  |
-| 11.89 – Fonctionnement et soutien DGA | Prévision LFI 2020 | 60 122 305 | 1 097 303 | 1 590 145 |  | 62 809 753 | 117 709 753 |
+| › 11.89 – Fonctionnement et soutien DGA | Prévision LFI 2020 | 60 122 305 | 1 097 303 | 1 590 145 |  | 62 809 753 | 117 709 753 |
 | + | Consommation 2020 | 93 884 647 | 1 818 172 | 2 915 526 |  | 98 618 345 |  |
-| 11.90 – Investissements pour les opérations d'armement | Prévision LFI 2020 | 82 034 913 | 66 669 748 | 158 934 |  | 148 863 595 | 148 863 595 |
+| › 11.90 – Investissements pour les opérations d'armement | Prévision LFI 2020 | 82 034 913 | 66 669 748 | 158 934 |  | 148 863 595 | 148 863 595 |
 | + | Consommation 2020 | 98 037 043 | 78 098 564 | 176 000 |  | 176 311 607 |  |
 | 12 – Parts étrangères et programmes civils | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 4 858 123 | 9 460 824 |  |  | 14 318 947 |  |
-| 12.96 – Parts étrangères | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 12.96 – Parts étrangères | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 669 685 | 7 924 821 |  |  | 8 594 505 |  |
-| 12.97 – Programmes civils | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 12.97 – Programmes civils | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 4 188 438 | 1 536 003 |  |  | 5 724 442 |  |
 | Total des CP prévus en LFI |  | 2 299 902 903 | 10 260 741 547 | 27 164 390 | 0 | 12 587 808 840 | 12 654 556 738 |
 | Ouvertures / annulations par FdC et AdP +137 623 479 (hors titre 2) |  |  |  |  |  | \+137 623 479 |  |
@@ -16962,29 +16962,29 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2020 une au
 | › 06.23 – Assurer la crédibilité technique de la posture - toutes 106 871 000 426 691 156 opérations 109 618 099 151 396 989 |  |  |  |  | 533 562 156 | 533 562 156 261 015 089 |
 | › 06.24 – Assurer la crédibilité technique de la dissuasion – SNLE 3G 8 957 953 45 859 118 |  |  |  |  | 0 | 0 54 817 072 |
 | 07 – Commandement et maîtrise de l'information 133 210 675 416 082 987 400 195 407 552 626 301 |  |  |  |  | 549 293 662 | 557 184 916 952 821 708 |
-| 07.24 – Commander et conduire - Système de 4 018 500 18 959 285 commandement et de conduite des opérations aériennes 28 225 076 96 692 147 (SCCOA) |  |  |  |  | 22 977 785 | 28 539 039 124 917 223 |
-| 07.25 – Commander et conduire - Système d'information 15 768 000 169 272 000 TERRE 44 835 102 8 442 937 |  |  |  |  | 185 040 000 | 185 040 000 53 278 040 |
-| 07.27 – Commander et conduire - Géographie numérique 57 277 751 16 556 311 |  |  |  |  | 0 | 0 73 834 063 |
-| 07.28 – Commander et conduire - Autres opérations 5 459 175 94 786 702 14 835 002 231 198 983 |  |  |  |  | 100 245 877 | 102 295 877 246 033 985 |
-| 07.29 – Commander et conduire - Système d'information des armées (SIA) 24 358 090 51 887 956 |  |  |  |  | 0 | 0 76 246 046 |
-| 07.30 – Communiquer - Cyber | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 07.24 – Commander et conduire - Système de 4 018 500 18 959 285 commandement et de conduite des opérations aériennes 28 225 076 96 692 147 (SCCOA) |  |  |  |  | 22 977 785 | 28 539 039 124 917 223 |
+| › 07.25 – Commander et conduire - Système d'information 15 768 000 169 272 000 TERRE 44 835 102 8 442 937 |  |  |  |  | 185 040 000 | 185 040 000 53 278 040 |
+| › 07.27 – Commander et conduire - Géographie numérique 57 277 751 16 556 311 |  |  |  |  | 0 | 0 73 834 063 |
+| › 07.28 – Commander et conduire - Autres opérations 5 459 175 94 786 702 14 835 002 231 198 983 |  |  |  |  | 100 245 877 | 102 295 877 246 033 985 |
+| › 07.29 – Commander et conduire - Système d'information des armées (SIA) 24 358 090 51 887 956 |  |  |  |  | 0 | 0 76 246 046 |
+| › 07.30 – Communiquer - Cyber | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 07.35 – Communiquer - Autres opérations 107 965 000 133 065 000 208 025 701 82 469 304 |  |  |  |  | 241 030 000 | 241 310 000 290 495 005 |
-| 07.36 – Communiquer - CONTACT 17 914 685 37 542 165 |  |  |  |  | 0 | 0 55 456 850 |
-| 07.37 – Communiquer- DESCARTES | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 07.35 – Communiquer - Autres opérations 107 965 000 133 065 000 208 025 701 82 469 304 |  |  |  |  | 241 030 000 | 241 310 000 290 495 005 |
+| › 07.36 – Communiquer - CONTACT 17 914 685 37 542 165 |  |  |  |  | 0 | 0 55 456 850 |
+| › 07.37 – Communiquer- DESCARTES | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM 4 724 000 27 836 498 |  |  |  |  | 0 | 0 32 560 498 |
-| 07.43 – Espace - Communiquer - Moyens de communication satellitaire | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM 4 724 000 27 836 498 |  |  |  |  | 0 | 0 32 560 498 |
+| › 07.43 – Espace - Communiquer - Moyens de communication satellitaire | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 07.45 – Espace - Maîtrise de l'Espace | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 07.45 – Espace - Maîtrise de l'Espace | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 07.46 – Espace - Commander et conduire - OMEGA | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 07.46 – Espace - Commander et conduire - OMEGA | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 07.50 – Communiquer - Transmission | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 07.50 – Communiquer - Transmission | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 07.60 – Renseigner, surveiller, acquérir et reconnaître - |  |  |  |  | 0 | 0 |
+| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - |  |  |  |  | 0 | 0 |
 | ALSR |  |  |  |  |  | 0 |
 | 07.61 – Renseigner, surveiller, acquérir et reconnaître - |  |  |  |  | 0 | 0 |
 | CUGE |  |  |  |  |  | 0 |
@@ -16999,51 +16999,51 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2020 une au
 | 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 08 – Projection - mobilité - soutien 50 273 216 2 007 620 244 156 295 780 2 227 079 079 7 015 000 |  |  |  |  | 2 057 893 460 | 2 057 893 460 2 390 389 859 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) 46 755 377 873 342 26 498 752 |  |  |  |  | 46 755 377 | 46 755 377 27 372 094 |
-| 08.43 – Projeter les forces - Autres opérations 27 800 000 25 571 685 46 429 115 15 000 |  |  |  |  | 27 800 000 | 27 800 000 72 015 800 |
-| 08.44 – Assurer la mobilité - VLTP | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) 46 755 377 873 342 26 498 752 |  |  |  |  | 46 755 377 | 46 755 377 27 372 094 |
+| › 08.43 – Projeter les forces - Autres opérations 27 800 000 25 571 685 46 429 115 15 000 |  |  |  |  | 27 800 000 | 27 800 000 72 015 800 |
+| › 08.44 – Assurer la mobilité - VLTP | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 08.45 – Assurer la mobilité - HIL | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 08.45 – Assurer la mobilité - HIL | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 08.46 – Assurer la mobilité - Rénovation Cougar -13 862 589 352 |  |  |  |  | 0 | 0 575 490 |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 90 325 000 000 5 648 302 53 509 810 |  |  |  |  | 325 000 000 | 325 000 000 59 158 111 |
-| 08.48 – Assurer la mobilité - Autres opérations 26 953 216 204 244 867 89 151 429 232 157 941 |  |  |  |  | 231 198 083 | 231 198 083 321 309 370 |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar -13 862 589 352 |  |  |  |  | 0 | 0 575 490 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 325 000 000 5 648 302 53 509 810 |  |  |  |  | 325 000 000 | 325 000 000 59 158 111 |
+| › 08.48 – Assurer la mobilité - Autres opérations 26 953 216 204 244 867 89 151 429 232 157 941 |  |  |  |  | 231 198 083 | 231 198 083 321 309 370 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) -37 324 224 500 |  |  |  |  | 0 | 0 187 176 |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations 23 320 000 1 403 820 000 26 081 512 1 842 318 706 7 000 000 |  |  |  |  | 1 427 140 000 | 1 427 140 000 1 875 400 218 |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT 9 020 697 25 350 902 |  |  |  |  | 0 | 0 34 371 599 |
-| 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) -37 324 224 500 |  |  |  |  | 0 | 0 187 176 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations 23 320 000 1 403 820 000 26 081 512 1 842 318 706 7 000 000 |  |  |  |  | 1 427 140 000 | 1 427 140 000 1 875 400 218 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT 9 020 697 25 350 902 |  |  |  |  | 0 | 0 34 371 599 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 09 – Engagement et combat 200 719 516 2 645 872 589 18 587 563 497 267 006 2 152 446 971 15 733 000 |  |  |  |  | 2 865 179 668 | 2 865 579 668 2 665 446 976 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) 54 630 309 -1 567 603 83 000 |  |  |  |  | 0 | 0 53 145 705 |
-| 09.59 – Frapper à distance - RAFALE 36 458 302 50 455 034 77 439 383 559 415 384 |  |  |  |  | 86 913 336 | 86 913 336 636 854 768 |
-| 09.61 – Frapper à distance - Autres opérations 35 441 349 142 445 116 55 146 622 104 155 667 906 000 |  |  |  |  | 177 886 465 | 177 886 465 160 208 289 |
-| 09.62 – Frapper à distance - SCAF | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) 54 630 309 -1 567 603 83 000 |  |  |  |  | 0 | 0 53 145 705 |
+| › 09.59 – Frapper à distance - RAFALE 36 458 302 50 455 034 77 439 383 559 415 384 |  |  |  |  | 86 913 336 | 86 913 336 636 854 768 |
+| › 09.61 – Frapper à distance - Autres opérations 35 441 349 142 445 116 55 146 622 104 155 667 906 000 |  |  |  |  | 177 886 465 | 177 886 465 160 208 289 |
+| › 09.62 – Frapper à distance - SCAF | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) 1 657 984 18 778 |  |  |  |  | 0 | 0 1 676 762 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE 563 267 9 749 163 |  |  |  |  | 0 | 0 10 312 430 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) 4 305 894 4 630 248 |  |  |  |  | 0 | 0 8 936 141 |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet 216 000 000 8 090 559 146 275 359 44 000 |  |  |  |  | 216 000 000 | 216 000 000 154 409 918 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) 57 230 300 21 543 079 |  |  |  |  | 0 | 0 78 773 378 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda 400 000 000 -83 245 841 720 462 735 |  |  |  |  | 400 000 000 | 400 000 000 637 216 894 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et 82 896 182 728 080 738 18 587 563 conduire des opérations spéciales 249 265 423 347 000 094 14 700 000 |  |  |  |  | 829 564 483 | 829 964 483 610 965 516 |
-| 09.77 – Opérer en milieu hostile - SCORPION 1 106 978 214 19 803 541 123 413 299 |  |  |  |  | 1 106 978 214 | 1 106 978 214 143 216 840 |
-| 09.78 – Frapper à distance - Mirage 2000 45 923 683 1 913 487 41 773 759 29 785 004 |  |  |  |  | 47 837 170 | 47 837 170 71 558 762 |
-| 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) 1 657 984 18 778 |  |  |  |  | 0 | 0 1 676 762 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE 563 267 9 749 163 |  |  |  |  | 0 | 0 10 312 430 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) 4 305 894 4 630 248 |  |  |  |  | 0 | 0 8 936 141 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet 216 000 000 8 090 559 146 275 359 44 000 |  |  |  |  | 216 000 000 | 216 000 000 154 409 918 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) 57 230 300 21 543 079 |  |  |  |  | 0 | 0 78 773 378 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda 400 000 000 -83 245 841 720 462 735 |  |  |  |  | 400 000 000 | 400 000 000 637 216 894 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et 82 896 182 728 080 738 18 587 563 conduire des opérations spéciales 249 265 423 347 000 094 14 700 000 |  |  |  |  | 829 564 483 | 829 964 483 610 965 516 |
+| › 09.77 – Opérer en milieu hostile - SCORPION 1 106 978 214 19 803 541 123 413 299 |  |  |  |  | 1 106 978 214 | 1 106 978 214 143 216 840 |
+| › 09.78 – Frapper à distance - Mirage 2000 45 923 683 1 913 487 41 773 759 29 785 004 |  |  |  |  | 47 837 170 | 47 837 170 71 558 762 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP 6 577 209 43 225 863 |  |  |  |  | 0 | 0 49 803 072 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire 4 028 597 44 339 903 |  |  |  |  | 0 | 0 48 368 500 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP 6 577 209 43 225 863 |  |  |  |  | 0 | 0 49 803 072 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire 4 028 597 44 339 903 |  |  |  |  | 0 | 0 48 368 500 |
 | 10 – Protection et sauvegarde 32 083 141 1 169 865 702 206 469 326 505 624 452 80 000 |  |  |  |  | 1 201 948 843 | 1 201 948 843 712 173 778 |
 | › 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
@@ -17065,9 +17065,9 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2020 une au
 | › 11.90 – Investissements pour les opérations d'armement 118 671 810 60 111 806 173 579 97 150 834 35 466 619 176 000 |  |  |  |  | 178 957 195 | 178 957 195 132 793 453 |
 | › 12 – Parts étrangères et programmes civils | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 | 3 482 560 | 2 677 692 |  |  | 6 160 252 |
-| › 12.96 – Parts étrangères | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| ›› 12.96 – Parts étrangères | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 | 140 046 | -17 143 |  |  | 122 903 |
-| › 12.97 – Programmes civils | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| ›› 12.97 – Programmes civils | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 | 3 342 514 | 2 694 835 |  |  | 6 037 349 |
 | Total des AE prévues en LFI 1 177 084 707 10 385 943 736 21 853 815 |  |  |  |  | 11 584 882 258 | 11 650 673 512 |
 | Total des AE consommées 2 470 406 780 8 881 972 005 26 071 716 |  |  |  |  |  | 11 378 450 501 |
@@ -17147,54 +17147,54 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2020 une au
 | › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 09 – Engagement et combat 581 998 907 2 858 377 052 15 401 252 771 212 280 2 935 812 053 21 176 122 |  |  |  |  | 3 455 777 211 | 3 456 177 211 3 728 200 455 |
-| 09.56 – Frapper à distance - Missile de croisière naval 40 473 270 8 371 465 (MDCN) 66 944 803 3 361 594 83 000 |  |  |  |  | 48 844 735 | 48 844 735 70 389 396 |
-| 09.59 – Frapper à distance - RAFALE 62 294 073 471 861 970 103 175 385 383 229 390 |  |  |  |  | 534 156 043 | 534 156 043 486 404 775 |
-| 09.61 – Frapper à distance - Autres opérations 48 909 338 229 453 649 100 351 802 171 535 813 979 000 |  |  |  |  | 278 362 987 | 278 362 987 272 866 615 |
-| 09.62 – Frapper à distance - SCAF | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.56 – Frapper à distance - Missile de croisière naval 40 473 270 8 371 465 (MDCN) 66 944 803 3 361 594 83 000 |  |  |  |  | 48 844 735 | 48 844 735 70 389 396 |
+| › 09.59 – Frapper à distance - RAFALE 62 294 073 471 861 970 103 175 385 383 229 390 |  |  |  |  | 534 156 043 | 534 156 043 486 404 775 |
+| › 09.61 – Frapper à distance - Autres opérations 48 909 338 229 453 649 100 351 802 171 535 813 979 000 |  |  |  |  | 278 362 987 | 278 362 987 272 866 615 |
+| › 09.62 – Frapper à distance - SCAF | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.63 – Frapper à distance - Porte-avions | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat 15 727 008 d'infanterie (VBCI) 11 998 309 4 502 991 |  |  |  |  | 15 727 008 | 15 727 008 16 501 300 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD 17 672 285 103 732 301 1 193 803 TIGRE 32 556 834 212 804 685 1 710 918 |  |  |  |  | 122 598 389 | 122 598 389 247 072 437 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) 672 393 44 779 291 22 478 707 20 547 743 |  |  |  |  | 45 451 684 | 45 451 684 43 026 449 |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet 18 075 036 13 866 294 8 736 657 15 596 423 44 000 |  |  |  |  | 31 941 330 | 31 941 330 24 377 080 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions 39 403 123 249 915 215 (FREMM) 39 322 850 193 724 614 2 235 304 |  |  |  |  | 289 318 338 | 289 318 338 235 282 767 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda 541 535 130 2 994 470 693 880 966 |  |  |  |  | 541 535 130 | 541 535 130 696 875 435 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et 157 463 383 525 575 753 14 207 449 conduire des opérations spéciales 267 148 928 488 782 488 16 123 900 |  |  |  |  | 697 246 585 | 697 646 585 772 055 316 |
-| 09.77 – Opérer en milieu hostile - SCORPION 30 040 765 367 284 057 12 010 423 346 146 422 |  |  |  |  | 397 324 822 | 397 324 822 358 156 845 |
-| 09.78 – Frapper à distance - Mirage 2000 58 070 612 75 502 479 38 155 388 99 659 624 |  |  |  |  | 133 573 091 | 133 573 091 137 815 012 |
-| 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat 15 727 008 d'infanterie (VBCI) 11 998 309 4 502 991 |  |  |  |  | 15 727 008 | 15 727 008 16 501 300 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD 17 672 285 103 732 301 1 193 803 TIGRE 32 556 834 212 804 685 1 710 918 |  |  |  |  | 122 598 389 | 122 598 389 247 072 437 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) 672 393 44 779 291 22 478 707 20 547 743 |  |  |  |  | 45 451 684 | 45 451 684 43 026 449 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet 18 075 036 13 866 294 8 736 657 15 596 423 44 000 |  |  |  |  | 31 941 330 | 31 941 330 24 377 080 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions 39 403 123 249 915 215 (FREMM) 39 322 850 193 724 614 2 235 304 |  |  |  |  | 289 318 338 | 289 318 338 235 282 767 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda 541 535 130 2 994 470 693 880 966 |  |  |  |  | 541 535 130 | 541 535 130 696 875 435 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et 157 463 383 525 575 753 14 207 449 conduire des opérations spéciales 267 148 928 488 782 488 16 123 900 |  |  |  |  | 697 246 585 | 697 646 585 772 055 316 |
+| › 09.77 – Opérer en milieu hostile - SCORPION 30 040 765 367 284 057 12 010 423 346 146 422 |  |  |  |  | 397 324 822 | 397 324 822 358 156 845 |
+| › 09.78 – Frapper à distance - Mirage 2000 58 070 612 75 502 479 38 155 388 99 659 624 |  |  |  |  | 133 573 091 | 133 573 091 137 815 012 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée 53 690 230 41 576 314 MMP 63 725 832 42 813 459 |  |  |  |  | 95 266 544 | 95 266 544 106 539 291 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille 55 234 399 169 196 126 intermédiaire 1 611 895 259 225 842 |  |  |  |  | 224 430 525 | 224 430 525 260 837 737 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée 53 690 230 41 576 314 MMP 63 725 832 42 813 459 |  |  |  |  | 95 266 544 | 95 266 544 106 539 291 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille 55 234 399 169 196 126 intermédiaire 1 611 895 259 225 842 |  |  |  |  | 224 430 525 | 224 430 525 260 837 737 |
 | 10 – Protection et sauvegarde 111 690 538 284 161 327 1 598 779 111 124 680 202 887 022 1 137 975 |  |  |  |  | 397 450 644 | 397 450 644 315 149 678 |
-| 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 10.76 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Missiles | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 10.76 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Missiles | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 10.77 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - AVSIMAR | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 10.77 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - AVSIMAR | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 10.79 – Assurer la sûreté des approches - Autres opérations 22 558 129 199 004 443 et assurer la sécurité de l'État, de la nation et des citoyens 43 848 959 122 318 680 |  |  |  |  | 221 562 572 | 221 562 572 166 167 639 |
-| 10.80 – Assurer la sûreté des approches - Alerte avancée | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 10.79 – Assurer la sûreté des approches - Autres opérations 22 558 129 199 004 443 et assurer la sécurité de l'État, de la nation et des citoyens 43 848 959 122 318 680 |  |  |  |  | 221 562 572 | 221 562 572 166 167 639 |
+| › 10.80 – Assurer la sûreté des approches - Alerte avancée | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 10.82 – Assurer la protection des forces et des sites - Famille 49 326 676 48 681 451 1 598 779 de systèmes sol-air futurs (FSAF) 34 620 354 51 927 275 1 137 975 |  |  |  |  | 99 606 906 | 99 606 906 87 685 604 |
-| 10.86 – Assurer la protection des forces et des sites - Autres 39 805 733 36 475 433 opérations et assurer la protection de l'homme 32 655 367 28 641 068 |  |  |  |  | 76 281 166 | 76 281 166 61 296 435 |
-| 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille 49 326 676 48 681 451 1 598 779 de systèmes sol-air futurs (FSAF) 34 620 354 51 927 275 1 137 975 |  |  |  |  | 99 606 906 | 99 606 906 87 685 604 |
+| › 10.86 – Assurer la protection des forces et des sites - Autres 39 805 733 36 475 433 opérations et assurer la protection de l'homme 32 655 367 28 641 068 |  |  |  |  | 76 281 166 | 76 281 166 61 296 435 |
+| › 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 11 – Préparation et conduite des opérations d'armement 150 415 337 61 813 276 1 799 082 228 720 825 51 831 412 3 661 798 |  |  |  |  | 214 027 695 | 269 527 695 284 214 034 |
-| 11.89 – Fonctionnement et soutien DGA | Prévision LFI 2019 | 77 662 312 | 215 775 | 1 625 503 | 79 503 590 | 135 003 590 |
+| › 11.89 – Fonctionnement et soutien DGA | Prévision LFI 2019 | 77 662 312 | 215 775 | 1 625 503 | 79 503 590 | 135 003 590 |
 | + | Consommation 2019 | 132 571 364 | 663 305 | 3 485 798 |  | 136 720 466 |
-| 11.90 – Investissements pour les opérations d'armement | Prévision LFI 2019 | 72 753 025 | 61 597 501 | 173 579 | 134 524 105 | 134 524 105 |
+| › 11.90 – Investissements pour les opérations d'armement | Prévision LFI 2019 | 72 753 025 | 61 597 501 | 173 579 | 134 524 105 | 134 524 105 |
 | + | Consommation 2019 | 96 149 461 | 51 168 107 | 176 000 |  | 147 493 568 |
 | 12 – Parts étrangères et programmes civils | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 | 2 548 873 | 1 329 052 |  |  | 3 877 925 |
@@ -17407,63 +17407,63 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 28 189 724 | 28 189 724 |  | 152 837 153 | 152 837 153 |
 | 07 – Commandement et maîtrise de l'information | Prévision LFI |  | 5 834 962 994 | 5 844 410 892 |  | 2 142 405 169 | 2 151 853 067 |
 | + | Consommation |  | 3 211 437 933 | 3 211 437 933 |  | 2 170 221 770 | 2 170 221 770 |
-| 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | Prévision LFI |  | 389 072 101 | 395 639 999 |  | 192 056 188 | 198 624 086 |
+| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | Prévision LFI |  | 389 072 101 | 395 639 999 |  | 192 056 188 | 198 624 086 |
 | + | Consommation |  | 280 142 966 | 280 142 966 |  | 153 778 320 | 153 778 320 |
-| 07.25 – Commander et conduire - Système d'information TERRE | Prévision LFI |  | 187 620 000 | 187 620 000 |  | 57 602 649 | 57 602 649 |
+| › 07.25 – Commander et conduire - Système d'information TERRE | Prévision LFI |  | 187 620 000 | 187 620 000 |  | 57 602 649 | 57 602 649 |
 | + | Consommation |  | 60 125 686 | 60 125 686 |  | 58 959 059 | 58 959 059 |
-| 07.27 – Commander et conduire - Géographie numérique | Prévision LFI |  |  | 0 |  | 77 360 609 | 77 360 609 |
+| › 07.27 – Commander et conduire - Géographie numérique | Prévision LFI |  |  | 0 |  | 77 360 609 | 77 360 609 |
 | + | Consommation |  | 55 856 100 | 55 856 100 |  | 64 205 969 | 64 205 969 |
-| 07.28 – Commander et conduire - Autres opérations | Prévision LFI |  | 18 515 493 | 18 515 493 |  | 50 406 558 | 50 406 558 |
+| › 07.28 – Commander et conduire - Autres opérations | Prévision LFI |  | 18 515 493 | 18 515 493 |  | 50 406 558 | 50 406 558 |
 | + | Consommation |  | 34 711 211 | 34 711 211 |  | 32 369 463 | 32 369 463 |
-| 07.29 – Commander et conduire - Système d'information des armées (SIA) | Prévision LFI |  | 224 260 000 | 224 260 000 |  | 105 410 935 | 105 410 935 |
+| › 07.29 – Commander et conduire - Système d'information des armées (SIA) | Prévision LFI |  | 224 260 000 | 224 260 000 |  | 105 410 935 | 105 410 935 |
 | + | Consommation |  | 74 635 434 | 74 635 434 |  | 97 505 471 | 97 505 471 |
-| 07.30 – Communiquer - Cyber | Prévision LFI |  | 107 860 000 | 107 860 000 |  | 67 967 857 | 67 967 857 |
+| › 07.30 – Communiquer - Cyber | Prévision LFI |  | 107 860 000 | 107 860 000 |  | 67 967 857 | 67 967 857 |
 | + | Consommation |  | 171 081 071 | 171 081 071 |  | 68 660 474 | 68 660 474 |
-| 07.35 – Communiquer - Autres opérations | Prévision LFI |  | 177 020 000 | 177 300 000 |  | 168 019 489 | 168 299 489 |
+| › 07.35 – Communiquer - Autres opérations | Prévision LFI |  | 177 020 000 | 177 300 000 |  | 168 019 489 | 168 299 489 |
 | + | Consommation |  | 201 058 372 | 201 058 372 |  | 209 987 815 | 209 987 815 |
-| 07.36 – Communiquer - CONTACT | Prévision LFI |  | 27 000 000 | 27 000 000 |  | 235 872 877 | 235 872 877 |
+| › 07.36 – Communiquer - CONTACT | Prévision LFI |  | 27 000 000 | 27 000 000 |  | 235 872 877 | 235 872 877 |
 | + | Consommation |  | 93 802 300 | 93 802 300 |  | 208 916 103 | 208 916 103 |
-| 07.37 – Communiquer- DESCARTES | Prévision LFI |  |  | 0 |  | 126 647 452 | 126 647 452 |
+| › 07.37 – Communiquer- DESCARTES | Prévision LFI |  |  | 0 |  | 126 647 452 | 126 647 452 |
 | + | Consommation |  | 55 413 324 | 55 413 324 |  | 74 402 632 | 74 402 632 |
-| 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI |  |  | 0 |  | 35 200 755 | 35 200 755 |
+| › 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI |  |  | 0 |  | 35 200 755 | 35 200 755 |
 | + | Consommation |  | 10 983 329 | 10 983 329 |  | 19 681 979 | 19 681 979 |
-| 07.43 – Espace - Communiquer - Moyens de communication satellitaire | Prévision LFI |  | 811 300 000 | 811 300 000 |  | 394 879 566 | 394 879 566 |
+| › 07.43 – Espace - Communiquer - Moyens de communication satellitaire | Prévision LFI |  | 811 300 000 | 811 300 000 |  | 394 879 566 | 394 879 566 |
 | + | Consommation |  | 717 599 557 | 717 599 557 |  | 546 187 761 | 546 187 761 |
-| 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | Prévision LFI |  | 36 000 000 | 38 500 000 |  | 83 128 548 | 85 628 548 |
+| › 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | Prévision LFI |  | 36 000 000 | 38 500 000 |  | 83 128 548 | 85 628 548 |
 | + | Consommation |  | 44 969 544 | 44 969 544 |  | 82 892 732 | 82 892 732 |
-| 07.45 – Espace - Maîtrise de l'Espace | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 07.45 – Espace - Maîtrise de l'Espace | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 07.46 – Espace - Commander et conduire - OMEGA | Prévision LFI |  |  | 0 |  | 37 128 403 | 37 128 403 |
+| › 07.46 – Espace - Commander et conduire - OMEGA | Prévision LFI |  |  | 0 |  | 37 128 403 | 37 128 403 |
 | + | Consommation |  | 32 579 633 | 32 579 633 |  | 65 801 819 | 65 801 819 |
-| 07.50 – Communiquer - Transmission | Prévision LFI |  |  | 0 |  | 12 789 837 | 12 789 837 |
+| › 07.50 – Communiquer - Transmission | Prévision LFI |  |  | 0 |  | 12 789 837 | 12 789 837 |
 | + | Consommation |  | 7 463 039 | 7 463 039 |  | 5 033 421 | 5 033 421 |
-| 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | Prévision LFI |  | 42 000 000 | 42 000 000 |  | 24 067 783 | 24 067 783 |
+| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | Prévision LFI |  | 42 000 000 | 42 000 000 |  | 24 067 783 | 24 067 783 |
 | + | Consommation |  | 1 901 581 | 1 901 581 |  | 9 334 482 | 9 334 482 |
-| 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | Prévision LFI |  |  | 0 |  | 88 263 681 | 88 263 681 |
+| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | Prévision LFI |  |  | 0 |  | 88 263 681 | 88 263 681 |
 | + | Consommation |  | 23 757 892 | 23 757 892 |  | 146 435 162 | 146 435 162 |
-| 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | Prévision LFI |  | 2 723 700 000 | 2 723 700 000 |  | 120 948 880 | 120 948 880 |
+| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | Prévision LFI |  | 2 723 700 000 | 2 723 700 000 |  | 120 948 880 | 120 948 880 |
 | + | Consommation |  | 72 636 824 | 72 636 824 |  | 62 181 482 | 62 181 482 |
-| 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | Prévision LFI |  | 970 000 000 | 970 000 000 |  | 53 113 573 | 53 113 573 |
+| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | Prévision LFI |  | 970 000 000 | 970 000 000 |  | 53 113 573 | 53 113 573 |
 | + | Consommation |  | 1 002 066 754 | 1 002 066 754 |  | 44 175 900 | 44 175 900 |
-| 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI |  | 28 815 400 | 28 915 400 |  | 101 697 275 | 101 797 275 |
+| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI |  | 28 815 400 | 28 915 400 |  | 101 697 275 | 101 797 275 |
 | + | Consommation |  | 196 155 288 | 196 155 288 |  | 78 046 893 | 78 046 893 |
-| 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | Prévision LFI |  | 20 000 000 | 20 000 000 |  | 42 311 025 | 42 311 025 |
+| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | Prévision LFI |  | 20 000 000 | 20 000 000 |  | 42 311 025 | 42 311 025 |
 | + | Consommation |  | 7 873 004 | 7 873 004 |  | 46 183 558 | 46 183 558 |
-| 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Prévision LFI |  | 71 800 000 | 71 800 000 |  | 67 531 229 | 67 531 229 |
+| › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Prévision LFI |  | 71 800 000 | 71 800 000 |  | 67 531 229 | 67 531 229 |
 | + | Consommation |  | 66 625 024 | 66 625 024 |  | 95 481 273 | 95 481 273 |
 | 08 – Projection - mobilité - soutien | Prévision LFI |  | 1 972 373 480 | 1 972 373 480 |  | 1 748 916 646 | 1 748 916 646 |
 | + | Consommation |  | 1 081 438 822 | 1 081 438 822 |  | 2 078 884 965 | 2 078 884 965 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI |  | 373 644 150 | 373 644 150 |  | 239 758 559 | 239 758 559 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI |  | 373 644 150 | 373 644 150 |  | 239 758 559 | 239 758 559 |
 | + | Consommation |  | 58 654 727 | 58 654 727 |  | 306 001 212 | 306 001 212 |
-| 08.43 – Projeter les forces - Autres opérations | Prévision LFI |  | 84 990 000 | 84 990 000 |  | 134 108 010 | 134 108 010 |
+| › 08.43 – Projeter les forces - Autres opérations | Prévision LFI |  | 84 990 000 | 84 990 000 |  | 134 108 010 | 134 108 010 |
 | + | Consommation |  | 94 549 033 | 94 549 033 |  | 102 280 716 | 102 280 716 |
-| 08.44 – Assurer la mobilité - VLTP | Prévision LFI |  | 60 000 000 | 60 000 000 |  | 66 835 098 | 66 835 098 |
+| › 08.44 – Assurer la mobilité - VLTP | Prévision LFI |  | 60 000 000 | 60 000 000 |  | 66 835 098 | 66 835 098 |
 | + | Consommation |  | 1 479 215 | 1 479 215 |  | 83 729 025 | 83 729 025 |
-| 08.45 – Assurer la mobilité - HIL | Prévision LFI |  |  | 0 |  | 41 576 868 | 41 576 868 |
+| › 08.45 – Assurer la mobilité - HIL | Prévision LFI |  |  | 0 |  | 41 576 868 | 41 576 868 |
 | + | Consommation |  | 76 864 719 | 76 864 719 |  | 36 172 415 | 36 172 415 |
-| 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI |  |  | 0 |  | 4 415 525 | 4 415 525 |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI |  |  | 0 |  | 4 415 525 | 4 415 525 |
 | + | Consommation |  | 1 164 480 | 1 164 480 |  | 5 605 294 | 5 605 294 |
-| 08.47 – Assurer la mobilité - Hélicoptère NH |  |  | 325 000 000 | 325 000 000 |  | 423 596 627 | 423 596 627 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH |  |  | 325 000 000 | 325 000 000 |  | 423 596 627 | 423 596 627 |
 | 90 |  |  | 355 769 071 | 355 769 071 |  | 435 105 253 | 435 105 253 |
 | 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI |  | 162 025 619 | 162 025 619 |  | 120 783 345 | 120 783 345 |
 | + | Consommation |  | 139 643 084 | 139 643 084 |  | 198 728 768 | 198 728 768 |
@@ -17479,79 +17479,79 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 12 663 010 | 12 663 010 |  | 121 927 978 | 121 927 978 |
 | 09 – Engagement et combat | Prévision LFI |  | 7 246 930 964 | 7 247 330 964 |  | 4 250 128 365 | 4 250 528 365 |
 | + | Consommation |  | 4 196 329 702 | 4 196 329 702 |  | 3 871 221 261 | 3 871 221 261 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI |  |  | 0 |  | 42 002 536 | 42 002 536 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI |  |  | 0 |  | 42 002 536 | 42 002 536 |
 | + | Consommation |  | 6 427 386 | 6 427 386 |  | 20 569 571 | 20 569 571 |
-| 09.59 – Frapper à distance - RAFALE | Prévision LFI |  | 466 715 632 | 466 715 632 |  | 742 666 380 | 742 666 380 |
+| › 09.59 – Frapper à distance - RAFALE | Prévision LFI |  | 466 715 632 | 466 715 632 |  | 742 666 380 | 742 666 380 |
 | + | Consommation |  | 529 961 326 | 529 961 326 |  | 714 953 621 | 714 953 621 |
-| 09.61 – Frapper à distance - Autres opérations | Prévision LFI |  | 141 478 400 | 141 478 400 |  | 217 137 621 | 217 137 621 |
+| › 09.61 – Frapper à distance - Autres opérations | Prévision LFI |  | 141 478 400 | 141 478 400 |  | 217 137 621 | 217 137 621 |
 | + | Consommation |  | 164 319 686 | 164 319 686 |  | 261 795 247 | 261 795 247 |
-| 09.62 – Frapper à distance - SCAF | Prévision LFI |  | 1 400 000 000 | 1 400 000 000 |  | 62 365 302 | 62 365 302 |
+| › 09.62 – Frapper à distance - SCAF | Prévision LFI |  | 1 400 000 000 | 1 400 000 000 |  | 62 365 302 | 62 365 302 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 09.63 – Frapper à distance - Porte-avions | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 15 326 053 | 15 326 053 |
+| › 09.63 – Frapper à distance - Porte-avions | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 15 326 053 | 15 326 053 |
 | + | Consommation |  | 52 945 347 | 52 945 347 |  | 39 875 567 | 39 875 567 |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI |  |  | 0 |  | 18 865 826 | 18 865 826 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI |  |  | 0 |  | 18 865 826 | 18 865 826 |
 | + | Consommation |  | -819 684 | -819 684 |  | 11 174 533 | 11 174 533 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | Prévision LFI |  | 1 532 900 000 | 1 532 900 000 |  | 137 758 024 | 137 758 024 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | Prévision LFI |  | 1 532 900 000 | 1 532 900 000 |  | 137 758 024 | 137 758 024 |
 | + | Consommation |  | 57 247 875 | 57 247 875 |  | 75 673 281 | 75 673 281 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI |  |  | 0 |  | 14 936 165 | 14 936 165 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI |  |  | 0 |  | 14 936 165 | 14 936 165 |
 | + | Consommation |  | 10 637 544 | 10 637 544 |  | 22 287 740 | 22 287 740 |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI |  |  | 0 |  | 45 407 880 | 45 407 880 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI |  |  | 0 |  | 45 407 880 | 45 407 880 |
 | + | Consommation |  | 1 624 147 | 1 624 147 |  | 47 830 818 | 47 830 818 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI |  | 557 876 | 557 876 |  | 180 811 749 | 180 811 749 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI |  | 557 876 | 557 876 |  | 180 811 749 | 180 811 749 |
 | + | Consommation |  | 52 738 112 | 52 738 112 |  | 212 438 161 | 212 438 161 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI |  | 40 383 979 | 40 383 979 |  | 819 498 002 | 819 498 002 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI |  | 40 383 979 | 40 383 979 |  | 819 498 002 | 819 498 002 |
 | + | Consommation |  | 340 935 510 | 340 935 510 |  | 776 248 019 | 776 248 019 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI |  | 361 053 302 | 361 053 302 |  | 421 661 882 | 421 661 882 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI |  | 361 053 302 | 361 053 302 |  | 421 661 882 | 421 661 882 |
 | + | Consommation |  | 466 389 430 | 466 389 430 |  | 473 128 136 | 473 128 136 |
-| 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI |  | 1 957 975 265 | 1 957 975 265 |  | 824 155 302 | 824 155 302 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI |  | 1 957 975 265 | 1 957 975 265 |  | 824 155 302 | 824 155 302 |
 | + | Consommation |  | 1 272 545 758 | 1 272 545 758 |  | 527 396 190 | 527 396 190 |
-| 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI |  | 120 966 510 | 120 966 510 |  | 107 946 450 | 107 946 450 |
+| › 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI |  | 120 966 510 | 120 966 510 |  | 107 946 450 | 107 946 450 |
 | + | Consommation |  | 49 009 122 | 49 009 122 |  | 106 606 009 | 106 606 009 |
-| 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI |  | 259 900 000 | 260 300 000 |  | 177 639 831 | 178 039 831 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI |  | 259 900 000 | 260 300 000 |  | 177 639 831 | 178 039 831 |
 | + | Consommation |  | 185 097 737 | 185 097 737 |  | 225 961 985 | 225 961 985 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI |  |  | 0 |  | 17 917 650 | 17 917 650 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI |  |  | 0 |  | 17 917 650 | 17 917 650 |
 | + | Consommation |  | 615 600 822 | 615 600 822 |  | 50 142 | 50 142 |
-| 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI |  | 305 000 000 | 305 000 000 |  | 47 433 738 | 47 433 738 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI |  | 305 000 000 | 305 000 000 |  | 47 433 738 | 47 433 738 |
 | + | Consommation |  | 259 733 198 | 259 733 198 |  | 44 915 909 | 44 915 909 |
-| 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI |  | 108 000 000 | 108 000 000 |  | 116 915 923 | 116 915 923 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI |  | 108 000 000 | 108 000 000 |  | 116 915 923 | 116 915 923 |
 | + | Consommation |  | 66 403 181 | 66 403 181 |  | 119 051 739 | 119 051 739 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI |  |  | 0 |  | 95 290 220 | 95 290 220 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI |  |  | 0 |  | 95 290 220 | 95 290 220 |
 | + | Consommation |  | 11 474 311 | 11 474 311 |  | 94 995 566 | 94 995 566 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI |  | 542 000 000 | 542 000 000 |  | 144 391 831 | 144 391 831 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI |  | 542 000 000 | 542 000 000 |  | 144 391 831 | 144 391 831 |
 | + | Consommation |  | 54 058 894 | 54 058 894 |  | 96 269 027 | 96 269 027 |
 | 10 – Protection et sauvegarde | Prévision LFI |  | 1 402 639 369 | 1 402 639 369 |  | 390 384 312 | 390 384 312 |
 | + | Consommation |  | 1 315 794 049 | 1 315 794 049 |  | 447 485 509 | 447 485 509 |
-| 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | Prévision LFI |  | 15 000 000 | 15 000 000 |  | 14 252 392 | 14 252 392 |
+| › 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | Prévision LFI |  | 15 000 000 | 15 000 000 |  | 14 252 392 | 14 252 392 |
 | + | Consommation |  | 2 220 066 | 2 220 066 |  | 19 847 392 | 19 847 392 |
-| 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur | Prévision LFI |  |  | 0 |  | 14 549 691 | 14 549 691 |
+| › 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur | Prévision LFI |  |  | 0 |  | 14 549 691 | 14 549 691 |
 | + | Consommation |  | 9 533 566 | 9 533 566 |  | 25 237 174 | 25 237 174 |
-| 10.76 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Missiles | Prévision LFI |  |  | 0 |  | 111 310 130 | 111 310 130 |
+| › 10.76 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Missiles | Prévision LFI |  |  | 0 |  | 111 310 130 | 111 310 130 |
 | + | Consommation |  | 7 806 706 | 7 806 706 |  | 131 465 329 | 131 465 329 |
-| 10.77 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - AVSIMAR | Prévision LFI |  | 790 000 000 | 790 000 000 |  | 30 639 185 | 30 639 185 |
+| › 10.77 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - AVSIMAR | Prévision LFI |  | 790 000 000 | 790 000 000 |  | 30 639 185 | 30 639 185 |
 | + | Consommation |  | 853 901 767 | 853 901 767 |  | 10 546 033 | 10 546 033 |
-| 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'État, de la nation et des citoyens | Prévision LFI |  | 9 393 905 | 9 393 905 |  | 34 298 039 | 34 298 039 |
+| › 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'État, de la nation et des citoyens | Prévision LFI |  | 9 393 905 | 9 393 905 |  | 34 298 039 | 34 298 039 |
 | + | Consommation |  | 70 032 877 | 70 032 877 |  | 47 116 870 | 47 116 870 |
-| 10.80 – Assurer la sûreté des approches - Alerte avancée | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 10.80 – Assurer la sûreté des approches - Alerte avancée | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI |  | 500 000 000 | 500 000 000 |  | 108 657 052 | 108 657 052 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI |  | 500 000 000 | 500 000 000 |  | 108 657 052 | 108 657 052 |
 | + | Consommation |  | 326 612 411 | 326 612 411 |  | 129 472 922 | 129 472 922 |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI |  | 84 930 696 | 84 930 696 |  | 75 064 608 | 75 064 608 |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI |  | 84 930 696 | 84 930 696 |  | 75 064 608 | 75 064 608 |
 | + | Consommation |  | 43 591 694 | 43 591 694 |  | 83 022 566 | 83 022 566 |
-| 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI |  | 3 314 768 | 3 314 768 |  | 1 613 215 | 1 613 215 |
+| › 10.87 – Assurer la protection de l'homme - e-SAN | Prévision LFI |  | 3 314 768 | 3 314 768 |  | 1 613 215 | 1 613 215 |
 | + | Consommation |  | 2 094 962 | 2 094 962 |  | 777 223 | 777 223 |
 | 11 – Préparation et conduite des opérations d'armement | Prévision LFI |  | 224 200 231 | 279 100 231 |  | 211 673 348 | 266 573 348 |
 | + | Consommation |  | 297 067 985 | 297 067 985 |  | 274 929 952 | 274 929 952 |
-| 11.89 – Fonctionnement et soutien DGA | Prévision LFI |  | 61 832 241 | 116 732 241 |  | 62 809 753 | 117 709 753 |
+| › 11.89 – Fonctionnement et soutien DGA | Prévision LFI |  | 61 832 241 | 116 732 241 |  | 62 809 753 | 117 709 753 |
 | + | Consommation |  | 122 000 862 | 122 000 862 |  | 98 618 345 | 98 618 345 |
-| 11.90 – Investissements pour les opérations d'armement | Prévision LFI |  | 162 367 990 | 162 367 990 |  | 148 863 595 | 148 863 595 |
+| › 11.90 – Investissements pour les opérations d'armement | Prévision LFI |  | 162 367 990 | 162 367 990 |  | 148 863 595 | 148 863 595 |
 | + | Consommation |  | 175 067 123 | 175 067 123 |  | 176 311 607 | 176 311 607 |
 | 12 – Parts étrangères et programmes civils | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | 53 261 616 | 53 261 616 |  | 14 318 947 | 14 318 947 |
-| 12.96 – Parts étrangères | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 12.96 – Parts étrangères | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | 40 872 238 | 40 872 238 |  | 8 594 505 | 8 594 505 |
-| 12.97 – Programmes civils | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 12.97 – Programmes civils | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | 12 389 377 | 12 389 377 |  | 5 724 442 | 5 724 442 |
 | Total des crédits prévus en LFI * |  | 0 | 25 352 286 775 | 25 352 286 775 | 0 | 12 587 808 840 | 12 587 808 840 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+14 216 702 634 | \+14 216 702 634 |  | \+36 473 265 | \+36 473 265 |
@@ -23496,17 +23496,17 @@ AUTORISATION D'ENGAGEMENT SUR TRANCHE FONCTIONNELLE (EN M€)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09 – Engagement et combat | Prévision LFI y.c. FdC et AdP |  | 7 247 330 964 | 7 247 330 964 |  | 4 250 528 365 | 4 250 528 365 |
 | + | Réalisation |  | 4 196 329 702 | 4 196 329 702 |  | 3 871 221 261 | 3 871 221 261 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 42 002 536 | 42 002 536 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 42 002 536 | 42 002 536 |
 | + | Réalisation |  | 6 427 386 | 6 427 386 |  | 20 569 571 | 20 569 571 |
-| 09.59 – Frapper à distance - RAFALE | Prévision LFI y.c. FdC et AdP |  | 466 715 632 | 466 715 632 |  | 742 666 380 | 742 666 380 |
+| › 09.59 – Frapper à distance - RAFALE | Prévision LFI y.c. FdC et AdP |  | 466 715 632 | 466 715 632 |  | 742 666 380 | 742 666 380 |
 | + | Réalisation |  | 529 961 326 | 529 961 326 |  | 714 953 621 | 714 953 621 |
-| 09.61 – Frapper à distance - Autres opérations | Prévision LFI y.c. FdC et AdP |  | 141 478 400 | 141 478 400 |  | 217 137 621 | 217 137 621 |
+| › 09.61 – Frapper à distance - Autres opérations | Prévision LFI y.c. FdC et AdP |  | 141 478 400 | 141 478 400 |  | 217 137 621 | 217 137 621 |
 | + | Réalisation |  | 164 319 686 | 164 319 686 |  | 261 795 247 | 261 795 247 |
-| 09.62 – Frapper à distance - SCAF | Prévision LFI y.c. FdC et AdP |  | 1 400 000 000 | 1 400 000 000 |  | 62 365 302 | 62 365 302 |
+| › 09.62 – Frapper à distance - SCAF | Prévision LFI y.c. FdC et AdP |  | 1 400 000 000 | 1 400 000 000 |  | 62 365 302 | 62 365 302 |
 | + | Réalisation |  |  | 0 |  |  | 0 |
-| 09.63 – Frapper à distance - Porte-avions | Prévision LFI y.c. FdC et AdP |  | 10 000 000 | 10 000 000 |  | 15 326 053 | 15 326 053 |
+| › 09.63 – Frapper à distance - Porte-avions | Prévision LFI y.c. FdC et AdP |  | 10 000 000 | 10 000 000 |  | 15 326 053 | 15 326 053 |
 | + | Réalisation |  | 52 945 347 | 52 945 347 |  | 39 875 567 | 39 875 567 |
-| 09.66 – Opérer en milieu hostile - |  |  |  | 0 |  | 18 865 826 | 18 865 826 |
+| › 09.66 – Opérer en milieu hostile - |  |  |  | 0 |  | 18 865 826 | 18 865 826 |
 | Véhicule blindé de combat d'infanterie (VBCI) |  |  | -819 684 | -819 684 |  | 11 174 533 | 11 174 533 |
 | 09.68 – Opérer en milieu hostile - |  |  | 1 532 900 000 | 1 532 900 000 |  | 137 758 024 | 137 758 024 |
 | Hélicoptère HAP/HAD TIGRE |  |  | 57 247 875 | 57 247 875 |  | 75 673 281 | 75 673 281 |
@@ -27643,7 +27643,7 @@ AUTORISATION D'ENGAGEMENT SUR TRANCHE FONCTIONNELLE (EN M€)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Préparation et conduite des opérations d'armement | Prévision LFI y.c. FdC et AdP |  | 279 100 231 | 279 100 231 |  | 266 573 348 | 266 573 348 |
 | + | Réalisation |  | 297 067 985 | 297 067 985 |  | 274 929 952 | 274 929 952 |
-| 11.89 – Fonctionnement et soutien |  |  | 116 732 241 | 116 732 241 |  | 117 709 753 | 117 709 753 |
+| › 11.89 – Fonctionnement et soutien |  |  | 116 732 241 | 116 732 241 |  | 117 709 753 | 117 709 753 |
 | DGA |  |  | 122 000 862 | 122 000 862 |  | 98 618 345 | 98 618 345 |
 | 11.90 – Investissements pour les opérations d'armement | Prévision LFI y.c. FdC et AdP |  | 162 367 990 | 162 367 990 |  | 148 863 595 | 148 863 595 |
 | + | Réalisation |  | 175 067 123 | 175 067 123 |  | 176 311 607 | 176 311 607 |

@@ -353,9 +353,9 @@ S’agissant de l’action de l’inspection du travail, le PNA 2020-2022 arrive
 | + | PLF 2023 | 11 898 191 930 | \+70,84 % | 800 000 000 | 12 652 360 273 | \+107,93 % | 400 000 000 |
 | 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | LFI 2022 | 613 751 657 |  |  | 624 136 511 |  |  |
 | + | PLF 2023 | 1 121 627 907 | \+82,75 % |  | 956 545 179 | \+53,26 % |  |
-| 01-01 – Développement de l'emploi en TPE-PME | LFI 2022 | 590 138 134 |  |  | 390 522 988 |  |  |
+| › 01-01 – Développement de l'emploi en TPE-PME | LFI 2022 | 590 138 134 |  |  | 390 522 988 |  |  |
 | + | PLF 2023 | 707 049 533 | \+19,81 % |  | 537 966 805 | \+37,76 % |  |
-| 01-02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | PLF 2023 | 23 613 523 414 578 374 | \+1 655,68 % |  | 233 613 523 418 578 374 | \+79,18 % |  |
+| › 01-02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | PLF 2023 | 23 613 523 414 578 374 | \+1 655,68 % |  | 233 613 523 418 578 374 | \+79,18 % |  |
 | 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la | LFI 2022 | 2 226 596 765 |  |  | 1 590 349 652 |  |  |
 | + | PLF 2023 | 5 548 569 271 | \+149,20 % |  | 6 746 126 619 | \+324,19 % |  |
 | reconnaissance des compétences |  |  |  |  |  |  |  |
@@ -3824,9 +3824,9 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 1 793 826 125 | 4 951 300 494 | 6 745 126 619 | 0 |
 | 03 – Développement de l'emploi | LFI 2022 | 0 | 3 462 629 170 | 3 462 629 170 | 0 |
 | + | PLF 2023 | 4 500 000 | 3 637 539 252 | 3 642 039 252 | 0 |
-| 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | LFI 2022 | 0 | 2 937 132 989 | 2 937 132 989 | 0 |
+| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | LFI 2022 | 0 | 2 937 132 989 | 2 937 132 989 | 0 |
 | + | PLF 2023 | 0 | 3 121 261 699 | 3 121 261 699 | 0 |
-| 03.02 – Promotion de l'activité | LFI 2022 | 0 | 525 496 181 | 525 496 181 | 0 |
+| › 03.02 – Promotion de l'activité | LFI 2022 | 0 | 525 496 181 | 525 496 181 | 0 |
 | + | PLF 2023 | 4 500 000 | 516 277 553 | 520 777 553 | 0 |
 | 04 – Plan d'investissement des compétences | LFI 2022 | 0 | 407 809 423 | 407 809 423 | 1 684 000 000 |
 | + | PLF 2023 | 0 | 1 307 649 223 | 1 307 649 223 | 400 000 000 |

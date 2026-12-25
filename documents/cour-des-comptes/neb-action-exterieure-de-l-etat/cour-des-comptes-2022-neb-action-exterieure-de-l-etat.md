@@ -1945,29 +1945,29 @@ Source : données MEAE, CDBE, présentation Cour des comptes
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01-16 Centre de crise et de soutien | 5,39 | 5,13 | 6,70 | 6,77 | 1,31 | 1,63 | 24,4% | 31,8% |
 | 02 Action européenne |  |  |  |  | 0,00 | 0,00 |  |  |
-| 02 - 07 Action européenne hors contributions | 0,65 | 0,66 | 0,83 | 0,83 | 0,18 | 0,17 | 27,2% | 26,6% |
-| 02 - 08 Contributions européennes | 80,16 | 80,16 | 101,28 | 101,28 | 21,13 | 21,13 | 26,4% | 26,4% |
+| › 02 - 07 Action européenne hors contributions | 0,65 | 0,66 | 0,83 | 0,83 | 0,18 | 0,17 | 27,2% | 26,6% |
+| › 02 - 08 Contributions européennes | 80,16 | 80,16 | 101,28 | 101,28 | 21,13 | 21,13 | 26,4% | 26,4% |
 | 04 Contributions internationales |  |  |  |  | 0,00 | 0,00 |  |  |
-| 04 - 01 Opérations de maintien de la paix | 290,19 | 290,19 | 287,82 | 287,82 | -2,37 | -2,37 | -0,8% | -0,8% |
-| 04 - 02 Contributions internationales en euros | 173,50 | 175,50 | 188,24 | 188,24 | 14,74 | 12,74 | 8,5% | 7,3% |
-| 04 - 05 Contributions internationales en devises | 197,91 | 197,91 | 197,97 | 197,97 | 0,06 | 0,06 | 0,0% | 0,0% |
+| › 04 - 01 Opérations de maintien de la paix | 290,19 | 290,19 | 287,82 | 287,82 | -2,37 | -2,37 | -0,8% | -0,8% |
+| › 04 - 02 Contributions internationales en euros | 173,50 | 175,50 | 188,24 | 188,24 | 14,74 | 12,74 | 8,5% | 7,3% |
+| › 04 - 05 Contributions internationales en devises | 197,91 | 197,91 | 197,97 | 197,97 | 0,06 | 0,06 | 0,0% | 0,0% |
 | 05 Coopération de sécurité et de défense |  |  |  |  | 0,00 | 0,00 |  |  |
 | › 05 - 01 Formations sécurité - défense - développement | 15,31 | 14,71 | 15,71 | 15,70 | 0,41 | 0,99 | 2,6% | 6,8% |
 | › 05 - 02 Ingénierie sécurité - défense | 15,19 | 13,41 | 14,52 | 13,78 | -0,67 | 0,37 | -4,4% | 2,8% |
 | › 05 - 03 Fonctionnement | 3,65 | 3,58 | 3,13 | 3,18 | -0,51 | -0,40 | -14,0% | -11,3% |
 | › 05-04 | 57,86 | 57,86 | 56,61 | 56,61 | -1,26 | -1,26 | -2,2% | -2,2% |
 | 06 Soutien |  |  |  |  | 0,00 | 0,00 |  |  |
-| 06 - 06 Ressources humaines | 10,67 | 10,65 | 16,56 | 13,95 | 5,89 | 3,30 | 55,2% | 31,0% |
-| 06 - 08 Systèmes d'information | 48,20 | 43,98 | 49,10 | 44,73 | 0,90 | 0,75 | 1,9% | 1,7% |
-| 06 - 10 Logistique diplomatique | 23,50 | 18,67 | 21,59 | 23,30 | -1,91 | 4,63 | -8,1% | 24,8% |
-| 06 - 11 Politique immobilière | 15,95 | 20,80 | 22,88 | 23,39 | 6,93 | 2,59 | 43,5% | 12,5% |
-| 06 - 12 Sécurité diplomatique | 12,78 | 13,09 | 12,43 | 11,70 | -0,35 | -1,38 | -2,8% | -10,6% |
-| 06-14 | 1,69 | 1,69 | 1,83 | 1,83 | 0,14 | 0,14 | 8,2% | 8,2% |
+| › 06 - 06 Ressources humaines | 10,67 | 10,65 | 16,56 | 13,95 | 5,89 | 3,30 | 55,2% | 31,0% |
+| › 06 - 08 Systèmes d'information | 48,20 | 43,98 | 49,10 | 44,73 | 0,90 | 0,75 | 1,9% | 1,7% |
+| › 06 - 10 Logistique diplomatique | 23,50 | 18,67 | 21,59 | 23,30 | -1,91 | 4,63 | -8,1% | 24,8% |
+| › 06 - 11 Politique immobilière | 15,95 | 20,80 | 22,88 | 23,39 | 6,93 | 2,59 | 43,5% | 12,5% |
+| › 06 - 12 Sécurité diplomatique | 12,78 | 13,09 | 12,43 | 11,70 | -0,35 | -1,38 | -2,8% | -10,6% |
+| › 06-14 | 1,69 | 1,69 | 1,83 | 1,83 | 0,14 | 0,14 | 8,2% | 8,2% |
 | 07 Réseau diplomatique |  |  |  |  | 0,00 | 0,00 |  |  |
-| 07 - 01 Fonctionnement du réseau diplomatique MEAE | 204,15 | 218,15 | 243,44 | 243,34 | 39,29 | 25,19 | 19,2% | 11,5% |
-| 07-02 | 338,46 | 338,46 | 347,69 | 347,69 | 9,23 | 9,23 | 2,7% | 2,7% |
-| 07 - 03 Fonctionnement du réseau diplomatique hors MEAE | 5,53 | 5,64 | 7,19 | 7,19 | 1,67 | 1,55 | 30,1% | 27,5% |
-| 07-04 | 2,38 | 2,38 | 1,81 | 1,81 | -0,57 | -0,57 | -24,0% | -24,0% |
+| › 07 - 01 Fonctionnement du réseau diplomatique MEAE | 204,15 | 218,15 | 243,44 | 243,34 | 39,29 | 25,19 | 19,2% | 11,5% |
+| › 07-02 | 338,46 | 338,46 | 347,69 | 347,69 | 9,23 | 9,23 | 2,7% | 2,7% |
+| › 07 - 03 Fonctionnement du réseau diplomatique hors MEAE | 5,53 | 5,64 | 7,19 | 7,19 | 1,67 | 1,55 | 30,1% | 27,5% |
+| › 07-04 | 2,38 | 2,38 | 1,81 | 1,81 | -0,57 | -0,57 | -24,0% | -24,0% |
 | 105-99 | 278,35 | 278,35 | 303,95 | 303,95 | 25,60 | 25,60 | 9,2% | 9,2% |
 | Programme 151 | 350,02 | 348,18 | 377,16 | 378,46 | 27,15 | 30,28 | 7,8% | 8,7% |
 | 01 Offre d'un service public de qualité aux français de l'étranger |  |  |  |  | 0,00 | 0,00 |  |  |
@@ -1985,12 +1985,12 @@ ANNEXES
 | 01 - 02 Services publics administratifs Français de l'étranger | 11,13 | 9,25 | 20,86 | 22,16 | 9,73 | 12,91 | 87,5% | 139,5% |
 | 01 - 12 Animation des postes consulaires | 34,86 | 34,88 | 30,56 | 30,56 | -4,30 | -4,32 | -12,3% | -12,4% |
 | 02 Accès des élèves français au réseau AEFE |  |  |  |  | 0,00 | 0,00 |  |  |
-| 02 - 01 Aide à la scolarité | 80,46 | 80,46 | 83,78 | 83,78 | 3,32 | 3,32 | 4,1% | 4,1% |
-| 02 - 02 Frais de scolarité |  |  |  |  | 0,00 | 0,00 |  |  |
+| › 02 - 01 Aide à la scolarité | 80,46 | 80,46 | 83,78 | 83,78 | 3,32 | 3,32 | 4,1% | 4,1% |
+| › 02 - 02 Frais de scolarité |  |  |  |  | 0,00 | 0,00 |  |  |
 | 03 Instruction des demandes de visa |  |  |  |  | 0,00 | 0,00 |  |  |
-| 03 - 01 Fourniture de services administratifs | 0,01 | 0,01 | 1,84 | 1,84 | 1,83 | 1,83 | 14766,2% | 14766,2% |
-| 03-02 |  |  | 0,00 | 0,00 | 0,00 | 0,00 |  |  |
-| 03 - 03 Introduction de la biométrie et lutte contre la fraude | 0,13 | 0,16 | 0,08 | 0,08 | -0,05 | -0,08 | -36,2% | -48,4% |
+| › 03 - 01 Fourniture de services administratifs | 0,01 | 0,01 | 1,84 | 1,84 | 1,83 | 1,83 | 14766,2% | 14766,2% |
+| › 03-02 |  |  | 0,00 | 0,00 | 0,00 | 0,00 |  |  |
+| › 03 - 03 Introduction de la biométrie et lutte contre la fraude | 0,13 | 0,16 | 0,08 | 0,08 | -0,05 | -0,08 | -36,2% | -48,4% |
 | 151-99 | 223,42 | 223,42 | 240,02 | 240,02 | 16,61 | 16,61 | 7,4% | 7,4% |
 | Programme 185 | 706,71 | 706,60 | 749,43 | 749,49 | 42,71 | 42,89 | 6,0% | 6,1% |
 | 01 Appui au réseau | 41,06 | 40,89 | 42,95 | 43,03 | 1,90 | 2,14 | 4,6% | 5,2% |

@@ -239,10 +239,10 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P1
 | + | PLF 2025 | 684 913 563 | -56,18 % |  | 684 913 563 | -56,18 % |  |
 | 04 – Développement international de l'économie française | LFI 2024 | 111 500 000 |  |  | 111 500 000 |  |  |
 | + | PLF 2025 | 99 900 000 | -10,40 % |  | 99 900 000 | -10,40 % |  |
-| 04-02 – Assurance-prospection | LFI 2024 | 89 500 000 |  |  | 89 500 000 |  |  |
+| › 04-02 – Assurance-prospection | LFI 2024 | 89 500 000 |  |  | 89 500 000 |  |  |
 | + | PLF 2025 | 76 900 000 | -14,08 % |  | 76 900 000 | -14,08 % |  |
-| 04-03 – Garantie de change | PLF 2025 | 1 000 000 |  |  | 1 000 000 |  |  |
-| 04-06 – Garantie du risque exportateur | LFI 2024 | 22 000 000 |  |  | 22 000 000 |  |  |
+| › 04-03 – Garantie de change | PLF 2025 | 1 000 000 |  |  | 1 000 000 |  |  |
+| › 04-06 – Garantie du risque exportateur | LFI 2024 | 22 000 000 |  |  | 22 000 000 |  |  |
 | + | PLF 2025 | 22 000 000 |  |  | 22 000 000 |  |  |
 | 05 – Autres garanties | LFI 2024 | 193 236 463 |  |  | 193 236 463 |  |  |
 | + | PLF 2025 | 173 749 034 | -10,08 % |  | 173 749 034 | -10,08 % |  |

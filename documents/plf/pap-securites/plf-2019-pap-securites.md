@@ -3541,20 +3541,20 @@ Au regard de l’évolution géostratégique, il demeure difficile de fixer une 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre et sécurité publics | 3 450 238 184 |  |  |  | 3 450 238 184 |  |
-| 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet (nouveau) | 3 437 916 670 |  |  |  | 3 437 916 670 |  |
-| 01.02 – Ordre et sécurité publics - administration centrale et cabinet (nouveau) | 12 321 514 |  |  |  | 12 321 514 |  |
+| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet (nouveau) | 3 437 916 670 |  |  |  | 3 437 916 670 |  |
+| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet (nouveau) | 12 321 514 |  |  |  | 12 321 514 |  |
 | 02 – Sécurité routière | 746 123 511 |  |  |  | 746 123 511 |  |
-| 02.01 – Sécurité routière - hors administration centrale et cabinet (nouveau) | 745 762 490 |  |  |  | 745 762 490 |  |
-| 02.02 – Sécurité routière - administration centrale et cabinet (nouveau) | 361 021 |  |  |  | 361 021 |  |
+| › 02.01 – Sécurité routière - hors administration centrale et cabinet (nouveau) | 745 762 490 |  |  |  | 745 762 490 |  |
+| › 02.02 – Sécurité routière - administration centrale et cabinet (nouveau) | 361 021 |  |  |  | 361 021 |  |
 | 03 – Missions de police judiciaire et concours à la justice | 2 081 406 726 |  |  |  | 2 081 406 726 |  |
-| 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet (nouveau) | 2 071 331 400 |  |  |  | 2 071 331 400 |  |
-| 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet (nouveau) | 10 075 326 |  |  |  | 10 075 326 |  |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet (nouveau) | 2 071 331 400 |  |  |  | 2 071 331 400 |  |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet (nouveau) | 10 075 326 |  |  |  | 10 075 326 |  |
 | 04 – Commandement, ressources humaines et logistique | 1 061 055 248 | 1 149 630 095 | 173 958 612 | 6 985 923 | 2 391 629 878 | 34 778 677 |
-| 04.01 – Commandement, ressources humaines et logistique (nouveau) | 899 608 365 | 1 149 630 095 | 173 958 612 | 6 985 923 | 2 230 182 995 | 34 778 677 |
-| 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet (nouveau) | 161 446 883 |  |  |  | 161 446 883 |  |
+| › 04.01 – Commandement, ressources humaines et logistique (nouveau) | 899 608 365 | 1 149 630 095 | 173 958 612 | 6 985 923 | 2 230 182 995 | 34 778 677 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet (nouveau) | 161 446 883 |  |  |  | 161 446 883 |  |
 | 05 – Exercice des missions militaires | 136 047 150 |  |  |  | 136 047 150 |  |
-| 05.01 – Exercice des missions militaires - hors administration centrale et cabinet (nouveau) | 134 893 325 |  |  |  | 134 893 325 |  |
-| 05.02 – Exercice des missions militaires - administration centrale et cabinet (nouveau) | 1 153 825 |  |  |  | 1 153 825 |  |
+| › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet (nouveau) | 134 893 325 |  |  |  | 134 893 325 |  |
+| › 05.02 – Exercice des missions militaires - administration centrale et cabinet (nouveau) | 1 153 825 |  |  |  | 1 153 825 |  |
 | Total | 7 474 870 819 | 1 149 630 095 | 173 958 612 | 6 985 923 | 8 805 445 449 | 34 778 677 |
 <!-- /tableau -->
 

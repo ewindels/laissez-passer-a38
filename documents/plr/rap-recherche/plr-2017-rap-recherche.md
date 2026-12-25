@@ -15812,16 +15812,16 @@ Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Les données de l�
 | + | Consommation 2017 |  |  | 13 445 560 | 13 445 560 |  |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2017 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2017 | 1 461 990 | -281 251 |  | 1 180 739 |  |
-| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2017 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2017 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2017 | 1 507 135 |  |  | 1 507 135 |  |
-| 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  |  |  |  |
-| 13.04 – Recherche en matière de transport (PREDIT) |  | 5 | -37 053 |  | -37 048 |  |
-| 13.05 – Construction (PREBAT, C2D2, RGCU) |  | 0 | -3 896 |  | -3 896 |  |
-| 13.06 – Urbanisme et territoire (PUCA, MUTS) |  | -8 400 | -58 696 |  | -67 096 |  |
-| 13.07 – Changement global (GMES, adaptation au changement climatique) |  |  | -137 224 |  | -137 224 |  |
-| 13.08 – Risque, santé, environnement |  | 0 | 0 |  | 0 |  |
-| 13.09 – Biodiversité |  | 0 | 0 |  | 0 |  |
-| 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  | -36 750 | -44 382 |  | -81 132 |  |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  |  |  |  |
+| › 13.04 – Recherche en matière de transport (PREDIT) |  | 5 | -37 053 |  | -37 048 |  |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) |  | 0 | -3 896 |  | -3 896 |  |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) |  | -8 400 | -58 696 |  | -67 096 |  |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) |  |  | -137 224 |  | -137 224 |  |
+| › 13.08 – Risque, santé, environnement |  | 0 | 0 |  | 0 |  |
+| › 13.09 – Biodiversité |  | 0 | 0 |  | 0 |  |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  | -36 750 | -44 382 |  | -81 132 |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2017 |  | 59 793 448 | 8 495 704 | 68 289 152 | 68 289 152 |
 | + | Consommation 2017 |  | -11 127 552 | 11 119 650 | -7 902 |  |
 | › 14.01 – Recherches en amont | Prévision LFI 2017 |  | 59 665 448 |  | 59 665 448 | 59 665 448 |
@@ -15952,16 +15952,16 @@ Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Les données de l�
 | + | Consommation 2016 |  |  | 13 176 850 |  | 13 176 850 |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2016 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2016 | 1 356 656 | -231 022 |  |  | 1 125 634 |
-| 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2016 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2016 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2016 | 1 483 198 |  |  |  | 1 483 198 |
-| 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  | -108 060 |  |  |  | -108 060 |
-| 13.04 – Recherche en matière de transport (PREDIT) |  | -2 110 | 1 173 |  |  | -937 |
-| 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  | 0 |  |  | 0 |
-| 13.06 – Urbanisme et territoire (PUCA, MUTS) |  | 320 | -99 414 |  |  | -99 094 |
-| 13.07 – Changement global (GMES, adaptation au changement climatique) |  |  | -6 531 |  |  | -6 531 |
-| 13.08 – Risque, santé, environnement |  | 152 | -4 946 |  |  | -4 794 |
-| 13.09 – Biodiversité |  | -16 844 | -102 119 |  |  | -118 963 |
-| 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  | 0 | -19 185 |  |  | -19 185 |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  | -108 060 |  |  |  | -108 060 |
+| › 13.04 – Recherche en matière de transport (PREDIT) |  | -2 110 | 1 173 |  |  | -937 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  | 0 |  |  | 0 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) |  | 320 | -99 414 |  |  | -99 094 |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) |  |  | -6 531 |  |  | -6 531 |
+| › 13.08 – Risque, santé, environnement |  | 152 | -4 946 |  |  | -4 794 |
+| › 13.09 – Biodiversité |  | -16 844 | -102 119 |  |  | -118 963 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  | 0 | -19 185 |  |  | -19 185 |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2016 |  | 59 793 448 | 12 981 920 | 72 775 368 | 102 775 368 |
 | + | Consommation 2016 |  | 63 732 913 | 30 000 000 |  | 93 732 913 |
 | › 14.01 – Recherches en amont | Prévision LFI 2016 |  | 59 665 448 |  | 59 665 448 | 59 665 448 |
@@ -16216,14 +16216,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | -81 132 | -81 132 |  | 337 039 | 337 039 |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI |  | 68 289 152 | 68 289 152 |  | 68 289 152 | 68 289 152 |
 | + | Consommation |  | -7 902 | -7 902 |  | 325 947 302 | 325 947 302 |
-| 14.01 – Recherches en amont | Prévision LFI |  | 59 665 448 | 59 665 448 |  | 59 665 448 | 59 665 448 |
+| › 14.01 – Recherches en amont | Prévision LFI |  | 59 665 448 | 59 665 448 |  | 59 665 448 | 59 665 448 |
 | + | Consommation |  | -7 902 | -7 902 |  | 45 929 347 | 45 929 347 |
-| 14.02 – Subventions à des organismes de recherche |  |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
-| 14.03 – Equipementier | Prévision LFI |  | 8 495 704 | 8 495 704 |  | 8 495 704 | 8 495 704 |
+| › 14.02 – Subventions à des organismes de recherche |  |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
+| › 14.03 – Equipementier | Prévision LFI |  | 8 495 704 | 8 495 704 |  | 8 495 704 | 8 495 704 |
 | + | Consommation |  | 0 | 0 |  | 6 792 485 | 6 792 485 |
-| 14.04 – Avions |  |  | 0 | 0 |  | 273 225 470 | 273 225 470 |
-| 14.05 – Moteurs |  |  |  |  |  |  |  |
-| 14.06 – Hélicoptères |  |  |  |  |  |  |  |
+| › 14.04 – Avions |  |  | 0 | 0 |  | 273 225 470 | 273 225 470 |
+| › 14.05 – Moteurs |  |  |  |  |  |  |  |
+| › 14.06 – Hélicoptères |  |  |  |  |  |  |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI |  | 740 000 000 | 740 000 000 |  | 740 000 000 | 740 000 000 |
 | + | Consommation |  | 740 000 000 | 740 000 000 |  | 740 000 000 | 740 000 000 |
 | Total des crédits prévus en LFI |  |  | 1 706 980 867 | 1 706 980 867 |  | 1 712 980 867 | 1 712 980 867 |

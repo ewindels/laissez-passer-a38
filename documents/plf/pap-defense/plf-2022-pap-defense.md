@@ -3694,22 +3694,22 @@ La prévision prend en compte un renouvellement annuel de 20 % des postes et un
 | › 03.08 – Environnement opérationnel des forces navales | 117 624 897 | 5 960 000 | 0 | 0 | 123 584 897 | 2 300 000 |
 | › 03.11 – Infrastructures maritimes | 0 | 243 979 519 | 0 | 0 | 243 979 519 | 0 |
 | 04 – Préparation des forces aériennes | 2 420 763 914 | 186 515 388 | 0 | 309 523 | 2 607 588 825 | 75 540 595 |
-| 04.02 – Commandement et activités centralisées des forces aériennes | 16 420 716 | 0 | 0 | 0 | 16 420 716 | 0 |
-| 04.03 – Activités des forces aériennes | 266 512 745 | 0 | 0 | 0 | 266 512 745 | 18 719 387 |
-| 04.04 – Activités des forces aériennes stratégiques | 160 909 125 | 0 | 0 | 0 | 160 909 125 | 0 |
-| 04.05 – Ressources humaines des forces aériennes | 122 635 955 | 0 | 0 | 309 523 | 122 945 478 | 211 617 |
-| 04.06 – Entretien et équipements des forces aériennes | 1 826 164 402 | 91 587 578 | 0 | 0 | 1 917 751 980 | 51 609 591 |
-| 04.09 – Service industriel aéronautique (SIAé) | 0 | 0 | 0 | 0 | 0 | 0 |
-| 04.11 – Infrastructures aériennes | 0 | 94 927 810 | 0 | 0 | 94 927 810 | 5 000 000 |
-| 04.12 – Activités spatiales | 28 120 971 | 0 | 0 | 0 | 28 120 971 | 0 |
+| › 04.02 – Commandement et activités centralisées des forces aériennes | 16 420 716 | 0 | 0 | 0 | 16 420 716 | 0 |
+| › 04.03 – Activités des forces aériennes | 266 512 745 | 0 | 0 | 0 | 266 512 745 | 18 719 387 |
+| › 04.04 – Activités des forces aériennes stratégiques | 160 909 125 | 0 | 0 | 0 | 160 909 125 | 0 |
+| › 04.05 – Ressources humaines des forces aériennes | 122 635 955 | 0 | 0 | 309 523 | 122 945 478 | 211 617 |
+| › 04.06 – Entretien et équipements des forces aériennes | 1 826 164 402 | 91 587 578 | 0 | 0 | 1 917 751 980 | 51 609 591 |
+| › 04.09 – Service industriel aéronautique (SIAé) | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 04.11 – Infrastructures aériennes | 0 | 94 927 810 | 0 | 0 | 94 927 810 | 5 000 000 |
+| › 04.12 – Activités spatiales | 28 120 971 | 0 | 0 | 0 | 28 120 971 | 0 |
 | 05 – Logistique et soutien interarmées | 1 646 551 273 | 439 727 295 | 209 583 | 0 | 2 086 488 151 | 215 931 038 |
-| 05.11 – Infrastructures de santé | 0 | 51 447 021 | 0 | 0 | 51 447 021 | 0 |
-| 05.80 – Fonction santé | 111 612 882 | 39 522 249 | 209 583 | 0 | 151 344 714 | 184 498 651 |
-| 05.82 – Soutien des forces par les bases de défense | 779 306 080 | 160 310 766 | 0 | 0 | 939 616 846 | 10 563 579 |
-| 05.83 – Soutiens complémentaires | 126 711 526 | 0 | 0 | 0 | 126 711 526 | 0 |
-| 05.84 – Service interarmées des munitions | 12 179 514 | 2 396 358 | 0 | 0 | 14 575 872 | 200 000 |
-| 05.85 – Service du commissariat aux armées | 616 741 271 | 56 177 934 | 0 | 0 | 672 919 205 | 20 668 808 |
-| 05.89 – Infrastructure des soutiens | 0 | 129 872 967 | 0 | 0 | 129 872 967 | 0 |
+| › 05.11 – Infrastructures de santé | 0 | 51 447 021 | 0 | 0 | 51 447 021 | 0 |
+| › 05.80 – Fonction santé | 111 612 882 | 39 522 249 | 209 583 | 0 | 151 344 714 | 184 498 651 |
+| › 05.82 – Soutien des forces par les bases de défense | 779 306 080 | 160 310 766 | 0 | 0 | 939 616 846 | 10 563 579 |
+| › 05.83 – Soutiens complémentaires | 126 711 526 | 0 | 0 | 0 | 126 711 526 | 0 |
+| › 05.84 – Service interarmées des munitions | 12 179 514 | 2 396 358 | 0 | 0 | 14 575 872 | 200 000 |
+| › 05.85 – Service du commissariat aux armées | 616 741 271 | 56 177 934 | 0 | 0 | 672 919 205 | 20 668 808 |
+| › 05.89 – Infrastructure des soutiens | 0 | 129 872 967 | 0 | 0 | 129 872 967 | 0 |
 | 06 – Surcoûts liés aux opérations extérieures | 770 000 000 | 0 | 50 000 000 | 0 | 820 000 000 | 35 000 000 |
 | 07 – Surcoûts liés aux opérations intérieures | 30 000 000 | 0 | 0 | 0 | 30 000 000 | 0 |
 | Total | 9 017 323 466 | 1 553 207 700 | 226 846 283 | 1 554 523 | 10 798 931 972 | 347 736 133 |
@@ -3748,38 +3748,38 @@ La prévision prend en compte un renouvellement annuel de 20 % des postes et un
 | › 02.08 – Environnement opérationnel des forces terrestres | 0 | 0 | 4 700 000 | 0 | 4 700 000 | 0 |
 | › 02.11 – Infrastructures terrestres | 0 | 132 255 294 | 0 | 0 | 132 255 294 | 0 |
 | 03 – Préparation des forces navales | 3 422 931 775 | 352 133 413 | 0 | 1 245 717 | 3 776 310 905 | 15 000 000 |
-| 03.01 – Commandement et activités des forces navales | 362 660 329 | 0 | 0 | 0 | 362 660 329 | 3 200 000 |
-| 03.05 – Ressources humaines des forces navales | 59 129 725 | 0 | 0 | 0 | 59 129 725 | 2 000 000 |
-| 03.05 – Ressources humaines des forces navales | 0 | 6 657 058 | 0 | 0 | 6 657 058 | 0 |
-| 03.05 – Ressources humaines des forces navales | 0 | 0 | 0 | 1 245 717 | 1 245 717 | 0 |
-| 03.07 – Maintien en condition opérationnelle du matériel des forces navales | 2 873 197 739 | 0 | 0 | 0 | 2 873 197 739 | 7 500 000 |
-| 03.07 – Maintien en condition opérationnelle du matériel des forces navales | 0 | 109 051 754 | 0 | 0 | 109 051 754 | 0 |
-| 03.08 – Environnement opérationnel des forces navales | 127 943 982 | 0 | 0 | 0 | 127 943 982 | 2 300 000 |
-| 03.08 – Environnement opérationnel des forces navales | 0 | 5 925 200 | 0 | 0 | 5 925 200 | 0 |
-| 03.11 – Infrastructures maritimes | 0 | 230 499 401 | 0 | 0 | 230 499 401 | 0 |
+| › 03.01 – Commandement et activités des forces navales | 362 660 329 | 0 | 0 | 0 | 362 660 329 | 3 200 000 |
+| › 03.05 – Ressources humaines des forces navales | 59 129 725 | 0 | 0 | 0 | 59 129 725 | 2 000 000 |
+| › 03.05 – Ressources humaines des forces navales | 0 | 6 657 058 | 0 | 0 | 6 657 058 | 0 |
+| › 03.05 – Ressources humaines des forces navales | 0 | 0 | 0 | 1 245 717 | 1 245 717 | 0 |
+| › 03.07 – Maintien en condition opérationnelle du matériel des forces navales | 2 873 197 739 | 0 | 0 | 0 | 2 873 197 739 | 7 500 000 |
+| › 03.07 – Maintien en condition opérationnelle du matériel des forces navales | 0 | 109 051 754 | 0 | 0 | 109 051 754 | 0 |
+| › 03.08 – Environnement opérationnel des forces navales | 127 943 982 | 0 | 0 | 0 | 127 943 982 | 2 300 000 |
+| › 03.08 – Environnement opérationnel des forces navales | 0 | 5 925 200 | 0 | 0 | 5 925 200 | 0 |
+| › 03.11 – Infrastructures maritimes | 0 | 230 499 401 | 0 | 0 | 230 499 401 | 0 |
 | 04 – Préparation des forces aériennes | 8 815 006 883 | 191 187 983 | 0 | 309 523 | 9 006 504 389 | 48 376 980 |
-| 04.02 – Commandement et activités centralisées des forces aériennes | 20 571 199 | 0 | 0 | 0 | 20 571 199 | 0 |
-| 04.03 – Activités des forces aériennes | 262 503 945 | 0 | 0 | 0 | 262 503 945 | 18 083 182 |
-| 04.04 – Activités des forces aériennes stratégiques | 935 204 177 | 0 | 0 | 0 | 935 204 177 | 0 |
-| 04.05 – Ressources humaines des forces aériennes | 126 849 652 | 0 | 0 | 0 | 126 849 652 | 207 977 |
-| 04.05 – Ressources humaines des forces aériennes | 0 | 0 | 0 | 309 523 | 309 523 | 0 |
-| 04.06 – Entretien et équipements des forces aériennes | 7 443 642 181 | 0 | 0 | 0 | 7 443 642 181 | 30 085 821 |
-| 04.06 – Entretien et équipements des forces aériennes | 0 | 106 772 323 | 0 | 0 | 106 772 323 | 0 |
-| 04.11 – Infrastructures aériennes | 0 | 84 415 660 | 0 | 0 | 84 415 660 | 0 |
-| 04.12 – Activités spatiales | 26 235 729 | 0 | 0 | 0 | 26 235 729 | 0 |
+| › 04.02 – Commandement et activités centralisées des forces aériennes | 20 571 199 | 0 | 0 | 0 | 20 571 199 | 0 |
+| › 04.03 – Activités des forces aériennes | 262 503 945 | 0 | 0 | 0 | 262 503 945 | 18 083 182 |
+| › 04.04 – Activités des forces aériennes stratégiques | 935 204 177 | 0 | 0 | 0 | 935 204 177 | 0 |
+| › 04.05 – Ressources humaines des forces aériennes | 126 849 652 | 0 | 0 | 0 | 126 849 652 | 207 977 |
+| › 04.05 – Ressources humaines des forces aériennes | 0 | 0 | 0 | 309 523 | 309 523 | 0 |
+| › 04.06 – Entretien et équipements des forces aériennes | 7 443 642 181 | 0 | 0 | 0 | 7 443 642 181 | 30 085 821 |
+| › 04.06 – Entretien et équipements des forces aériennes | 0 | 106 772 323 | 0 | 0 | 106 772 323 | 0 |
+| › 04.11 – Infrastructures aériennes | 0 | 84 415 660 | 0 | 0 | 84 415 660 | 0 |
+| › 04.12 – Activités spatiales | 26 235 729 | 0 | 0 | 0 | 26 235 729 | 0 |
 | 05 – Logistique et soutien interarmées | 1 958 230 977 | 601 515 251 | 438 762 | 0 | 2 560 184 990 | 211 049 003 |
-| 05.11 – Infrastructures de santé | 0 | 147 748 459 | 0 | 0 | 147 748 459 | 0 |
-| 05.80 – Fonction santé | 200 188 698 | 0 | 0 | 0 | 200 188 698 | 180 147 082 |
-| 05.80 – Fonction santé | 0 | 23 553 669 | 0 | 0 | 23 553 669 | 0 |
-| 05.80 – Fonction santé | 0 | 0 | 438 762 | 0 | 438 762 | 0 |
-| 05.82 – Soutien des forces par les bases de défense | 990 253 450 | 0 | 0 | 0 | 990 253 450 | 11 578 824 |
-| 05.82 – Soutien des forces par les bases de défense | 0 | 215 857 472 | 0 | 0 | 215 857 472 | 0 |
-| 05.83 – Soutiens complémentaires | 179 857 721 | 0 | 0 | 0 | 179 857 721 | 0 |
-| 05.84 – Service interarmées des munitions | 8 445 259 | 0 | 0 | 0 | 8 445 259 | 200 000 |
-| 05.84 – Service interarmées des munitions | 0 | 7 310 343 | 0 | 0 | 7 310 343 | 0 |
-| 05.85 – Service du commissariat aux armées | 579 485 849 | 0 | 0 | 0 | 579 485 849 | 19 123 097 |
-| 05.85 – Service du commissariat aux armées | 0 | 64 190 335 | 0 | 0 | 64 190 335 | 0 |
-| 05.89 – Infrastructure des soutiens | 0 | 142 854 973 | 0 | 0 | 142 854 973 | 0 |
+| › 05.11 – Infrastructures de santé | 0 | 147 748 459 | 0 | 0 | 147 748 459 | 0 |
+| › 05.80 – Fonction santé | 200 188 698 | 0 | 0 | 0 | 200 188 698 | 180 147 082 |
+| › 05.80 – Fonction santé | 0 | 23 553 669 | 0 | 0 | 23 553 669 | 0 |
+| › 05.80 – Fonction santé | 0 | 0 | 438 762 | 0 | 438 762 | 0 |
+| › 05.82 – Soutien des forces par les bases de défense | 990 253 450 | 0 | 0 | 0 | 990 253 450 | 11 578 824 |
+| › 05.82 – Soutien des forces par les bases de défense | 0 | 215 857 472 | 0 | 0 | 215 857 472 | 0 |
+| › 05.83 – Soutiens complémentaires | 179 857 721 | 0 | 0 | 0 | 179 857 721 | 0 |
+| › 05.84 – Service interarmées des munitions | 8 445 259 | 0 | 0 | 0 | 8 445 259 | 200 000 |
+| › 05.84 – Service interarmées des munitions | 0 | 7 310 343 | 0 | 0 | 7 310 343 | 0 |
+| › 05.85 – Service du commissariat aux armées | 579 485 849 | 0 | 0 | 0 | 579 485 849 | 19 123 097 |
+| › 05.85 – Service du commissariat aux armées | 0 | 64 190 335 | 0 | 0 | 64 190 335 | 0 |
+| › 05.89 – Infrastructure des soutiens | 0 | 142 854 973 | 0 | 0 | 142 854 973 | 0 |
 | 06 – Surcoûts liés aux opérations extérieures | 775 000 000 | 0 | 45 000 000 | 0 | 820 000 000 | 24 000 000 |
 | 07 – Surcoûts liés aux opérations intérieures | 30 000 000 | 0 | 0 | 0 | 30 000 000 | 0 |
 | Total | 17 076 108 735 | 1 724 458 796 | 218 215 596 | 1 555 240 | 19 020 338 367 | 304 449 983 |
@@ -3826,28 +3826,28 @@ La prévision prend en compte un renouvellement annuel de 20 % des postes et un
 | › 03.08 – Environnement opérationnel des forces navales | 0 | 5 615 200 | 0 | 0 | 5 615 200 | 0 |
 | › 03.11 – Infrastructures maritimes | 0 | 178 905 573 | 0 | 0 | 178 905 573 | 0 |
 | 04 – Préparation des forces aériennes | 2 270 929 228 | 187 052 115 | 0 | 309 523 | 2 458 290 866 | 48 376 980 |
-| 04.02 – Commandement et activités centralisées des forces aériennes | 20 167 842 | 0 | 0 | 0 | 20 167 842 | 0 |
-| 04.03 – Activités des forces aériennes | 260 710 018 | 0 | 0 | 0 | 260 710 018 | 18 083 182 |
-| 04.04 – Activités des forces aériennes stratégiques | 158 754 533 | 0 | 0 | 0 | 158 754 533 | 0 |
-| 04.05 – Ressources humaines des forces aériennes | 125 481 679 | 0 | 0 | 0 | 125 481 679 | 207 977 |
-| 04.05 – Ressources humaines des forces aériennes | 0 | 0 | 0 | 309 523 | 309 523 | 0 |
-| 04.06 – Entretien et équipements des forces aériennes | 1 680 093 853 | 0 | 0 | 0 | 1 680 093 853 | 30 085 821 |
-| 04.06 – Entretien et équipements des forces aériennes | 0 | 104 243 900 | 0 | 0 | 104 243 900 | 0 |
-| 04.11 – Infrastructures aériennes | 0 | 82 808 215 | 0 | 0 | 82 808 215 | 0 |
-| 04.12 – Activités spatiales | 25 721 303 | 0 | 0 | 0 | 25 721 303 | 0 |
+| › 04.02 – Commandement et activités centralisées des forces aériennes | 20 167 842 | 0 | 0 | 0 | 20 167 842 | 0 |
+| › 04.03 – Activités des forces aériennes | 260 710 018 | 0 | 0 | 0 | 260 710 018 | 18 083 182 |
+| › 04.04 – Activités des forces aériennes stratégiques | 158 754 533 | 0 | 0 | 0 | 158 754 533 | 0 |
+| › 04.05 – Ressources humaines des forces aériennes | 125 481 679 | 0 | 0 | 0 | 125 481 679 | 207 977 |
+| › 04.05 – Ressources humaines des forces aériennes | 0 | 0 | 0 | 309 523 | 309 523 | 0 |
+| › 04.06 – Entretien et équipements des forces aériennes | 1 680 093 853 | 0 | 0 | 0 | 1 680 093 853 | 30 085 821 |
+| › 04.06 – Entretien et équipements des forces aériennes | 0 | 104 243 900 | 0 | 0 | 104 243 900 | 0 |
+| › 04.11 – Infrastructures aériennes | 0 | 82 808 215 | 0 | 0 | 82 808 215 | 0 |
+| › 04.12 – Activités spatiales | 25 721 303 | 0 | 0 | 0 | 25 721 303 | 0 |
 | 05 – Logistique et soutien interarmées | 1 661 717 699 | 532 342 307 | 438 762 | 0 | 2 194 498 768 | 211 049 003 |
-| 05.11 – Infrastructures de santé | 0 | 48 251 041 | 0 | 0 | 48 251 041 | 0 |
-| 05.80 – Fonction santé | 119 803 052 | 0 | 0 | 0 | 119 803 052 | 180 147 082 |
-| 05.80 – Fonction santé | 0 | 9 781 391 | 0 | 0 | 9 781 391 | 0 |
-| 05.80 – Fonction santé | 0 | 0 | 438 762 | 0 | 438 762 | 0 |
-| 05.82 – Soutien des forces par les bases de défense | 787 191 165 | 0 | 0 | 0 | 787 191 165 | 11 578 824 |
-| 05.82 – Soutien des forces par les bases de défense | 0 | 212 442 769 | 0 | 0 | 212 442 769 | 0 |
-| 05.83 – Soutiens complémentaires | 141 625 216 | 0 | 0 | 0 | 141 625 216 | 0 |
-| 05.84 – Service interarmées des munitions | 8 332 167 | 0 | 0 | 0 | 8 332 167 | 200 000 |
-| 05.84 – Service interarmées des munitions | 0 | 8 389 011 | 0 | 0 | 8 389 011 | 0 |
-| 05.85 – Service du commissariat aux armées | 604 766 099 | 0 | 0 | 0 | 604 766 099 | 19 123 097 |
-| 05.85 – Service du commissariat aux armées | 0 | 65 144 829 | 0 | 0 | 65 144 829 | 0 |
-| 05.89 – Infrastructure des soutiens | 0 | 188 333 266 | 0 | 0 | 188 333 266 | 0 |
+| › 05.11 – Infrastructures de santé | 0 | 48 251 041 | 0 | 0 | 48 251 041 | 0 |
+| › 05.80 – Fonction santé | 119 803 052 | 0 | 0 | 0 | 119 803 052 | 180 147 082 |
+| › 05.80 – Fonction santé | 0 | 9 781 391 | 0 | 0 | 9 781 391 | 0 |
+| › 05.80 – Fonction santé | 0 | 0 | 438 762 | 0 | 438 762 | 0 |
+| › 05.82 – Soutien des forces par les bases de défense | 787 191 165 | 0 | 0 | 0 | 787 191 165 | 11 578 824 |
+| › 05.82 – Soutien des forces par les bases de défense | 0 | 212 442 769 | 0 | 0 | 212 442 769 | 0 |
+| › 05.83 – Soutiens complémentaires | 141 625 216 | 0 | 0 | 0 | 141 625 216 | 0 |
+| › 05.84 – Service interarmées des munitions | 8 332 167 | 0 | 0 | 0 | 8 332 167 | 200 000 |
+| › 05.84 – Service interarmées des munitions | 0 | 8 389 011 | 0 | 0 | 8 389 011 | 0 |
+| › 05.85 – Service du commissariat aux armées | 604 766 099 | 0 | 0 | 0 | 604 766 099 | 19 123 097 |
+| › 05.85 – Service du commissariat aux armées | 0 | 65 144 829 | 0 | 0 | 65 144 829 | 0 |
+| › 05.89 – Infrastructure des soutiens | 0 | 188 333 266 | 0 | 0 | 188 333 266 | 0 |
 | 06 – Surcoûts liés aux opérations extérieures | 775 000 000 | 0 | 45 000 000 | 0 | 820 000 000 | 24 000 000 |
 | 07 – Surcoûts liés aux opérations intérieures | 30 000 000 | 0 | 0 | 0 | 30 000 000 | 0 |
 | Total | 8 596 156 752 | 1 523 203 191 | 216 341 540 | 1 555 240 | 10 337 256 723 | 304 449 983 |
@@ -3942,22 +3942,22 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 | › 03.08 – Environnement opérationnel des forces navales | 0 | 128 246 855 | 128 246 855 | 0 | 123 584 897 | 123 584 897 |
 | › 03.11 – Infrastructures maritimes | 0 | 236 715 109 | 236 715 109 | 0 | 243 979 519 | 243 979 519 |
 | 04 – Préparation des forces aériennes | 0 | 3 882 143 184 | 3 882 143 184 | 0 | 2 607 588 825 | 2 607 588 825 |
-| 04.02 – Commandement et activités centralisées des forces aériennes | 0 | 17 269 132 | 17 269 132 | 0 | 16 420 716 | 16 420 716 |
-| 04.03 – Activités des forces aériennes | 0 | 261 179 796 | 261 179 796 | 0 | 266 512 745 | 266 512 745 |
-| 04.04 – Activités des forces aériennes stratégiques | 0 | 59 959 844 | 59 959 844 | 0 | 160 909 125 | 160 909 125 |
-| 04.05 – Ressources humaines des forces aériennes | 0 | 128 098 812 | 128 098 812 | 0 | 122 945 478 | 122 945 478 |
-| 04.06 – Entretien et équipements des forces aériennes | 0 | 3 201 100 809 | 3 201 100 809 | 0 | 1 917 751 980 | 1 917 751 980 |
-| 04.09 – Service industriel aéronautique (SIAé) | 0 | 0 | 0 | 0 | 0 | 0 |
-| 04.11 – Infrastructures aériennes | 0 | 145 851 400 | 145 851 400 | 0 | 94 927 810 | 94 927 810 |
-| 04.12 – Activités spatiales | 0 | 68 683 391 | 68 683 391 | 0 | 28 120 971 | 28 120 971 |
+| › 04.02 – Commandement et activités centralisées des forces aériennes | 0 | 17 269 132 | 17 269 132 | 0 | 16 420 716 | 16 420 716 |
+| › 04.03 – Activités des forces aériennes | 0 | 261 179 796 | 261 179 796 | 0 | 266 512 745 | 266 512 745 |
+| › 04.04 – Activités des forces aériennes stratégiques | 0 | 59 959 844 | 59 959 844 | 0 | 160 909 125 | 160 909 125 |
+| › 04.05 – Ressources humaines des forces aériennes | 0 | 128 098 812 | 128 098 812 | 0 | 122 945 478 | 122 945 478 |
+| › 04.06 – Entretien et équipements des forces aériennes | 0 | 3 201 100 809 | 3 201 100 809 | 0 | 1 917 751 980 | 1 917 751 980 |
+| › 04.09 – Service industriel aéronautique (SIAé) | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 04.11 – Infrastructures aériennes | 0 | 145 851 400 | 145 851 400 | 0 | 94 927 810 | 94 927 810 |
+| › 04.12 – Activités spatiales | 0 | 68 683 391 | 68 683 391 | 0 | 28 120 971 | 28 120 971 |
 | 05 – Logistique et soutien interarmées | 0 | 2 203 330 527 | 2 203 330 527 | 0 | 2 086 488 151 | 2 086 488 151 |
-| 05.11 – Infrastructures de santé | 0 | 14 783 470 | 14 783 470 | 0 | 51 447 021 | 51 447 021 |
-| 05.80 – Fonction santé | 0 | 244 731 908 | 244 731 908 | 0 | 151 344 714 | 151 344 714 |
-| 05.82 – Soutien des forces par les bases de défense | 0 | 905 623 181 | 905 623 181 | 0 | 939 616 846 | 939 616 846 |
-| 05.83 – Soutiens complémentaires | 0 | 129 245 756 | 129 245 756 | 0 | 126 711 526 | 126 711 526 |
-| 05.84 – Service interarmées des munitions | 0 | 13 286 390 | 13 286 390 | 0 | 14 575 872 | 14 575 872 |
-| 05.85 – Service du commissariat aux armées | 0 | 729 918 796 | 729 918 796 | 0 | 672 919 205 | 672 919 205 |
-| 05.89 – Infrastructure des soutiens | 0 | 165 741 026 | 165 741 026 | 0 | 129 872 967 | 129 872 967 |
+| › 05.11 – Infrastructures de santé | 0 | 14 783 470 | 14 783 470 | 0 | 51 447 021 | 51 447 021 |
+| › 05.80 – Fonction santé | 0 | 244 731 908 | 244 731 908 | 0 | 151 344 714 | 151 344 714 |
+| › 05.82 – Soutien des forces par les bases de défense | 0 | 905 623 181 | 905 623 181 | 0 | 939 616 846 | 939 616 846 |
+| › 05.83 – Soutiens complémentaires | 0 | 129 245 756 | 129 245 756 | 0 | 126 711 526 | 126 711 526 |
+| › 05.84 – Service interarmées des munitions | 0 | 13 286 390 | 13 286 390 | 0 | 14 575 872 | 14 575 872 |
+| › 05.85 – Service du commissariat aux armées | 0 | 729 918 796 | 729 918 796 | 0 | 672 919 205 | 672 919 205 |
+| › 05.89 – Infrastructure des soutiens | 0 | 165 741 026 | 165 741 026 | 0 | 129 872 967 | 129 872 967 |
 | 06 – Surcoûts liés aux opérations extérieures | 0 | 820 000 000 | 820 000 000 | 0 | 820 000 000 | 820 000 000 |
 | 07 – Surcoûts liés aux opérations intérieures | 0 | 30 000 000 | 30 000 000 | 0 | 30 000 000 | 30 000 000 |
 | Total | 0 | 14 893 204 677 | 14 893 204 677 | 0 | 10 798 931 972 | 10 798 931 972 |
@@ -7877,31 +7877,31 @@ En outre, la DGAFP va entreprendre dès septembre 2021 une campagne interminist�
 | 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces " | 2 110 459 810 | 0 | 0 | 0 | 0 | 2 110 459 810 | 0 |
 | › 53.01 – Soutien aux opérations d'armement | 2 110 459 810 | 0 | 0 | 0 | 0 | 2 110 459 810 | 0 |
 | › 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 1 396 436 217 | 0 | 0 | 0 | 0 | 1 396 436 217 | 0 |
-| › 54.01 – Commandement des armées | 179 250 397 | 0 | 0 | 0 | 0 | 179 250 397 | 0 |
-| › 54.02 – Organismes interarmées à vocation opérationnelle | 241 594 588 | 0 | 0 | 0 | 0 | 241 594 588 | 0 |
-| › 54.03 – Organismes interarmées à vocation prospective et maîtrise des armements | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| › 54.04 – Enseignement interarmées | 134 298 899 | 0 | 0 | 0 | 0 | 134 298 899 | 0 |
-| › 54.05 – EMA / Relations internationales militaires / PPE | 144 315 846 | 0 | 0 | 0 | 0 | 144 315 846 | 0 |
-| › 54.06 – Renseignement d'intérêt militaire | 179 416 710 | 0 | 0 | 0 | 0 | 179 416 710 | 0 |
-| › 54.07 – Systèmes d'information et de communication | 517 559 777 | 0 | 0 | 0 | 0 | 517 559 777 | 0 |
+| ›› 54.01 – Commandement des armées | 179 250 397 | 0 | 0 | 0 | 0 | 179 250 397 | 0 |
+| ›› 54.02 – Organismes interarmées à vocation opérationnelle | 241 594 588 | 0 | 0 | 0 | 0 | 241 594 588 | 0 |
+| ›› 54.03 – Organismes interarmées à vocation prospective et maîtrise des armements | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ›› 54.04 – Enseignement interarmées | 134 298 899 | 0 | 0 | 0 | 0 | 134 298 899 | 0 |
+| ›› 54.05 – EMA / Relations internationales militaires / PPE | 144 315 846 | 0 | 0 | 0 | 0 | 144 315 846 | 0 |
+| ›› 54.06 – Renseignement d'intérêt militaire | 179 416 710 | 0 | 0 | 0 | 0 | 179 416 710 | 0 |
+| ›› 54.07 – Systèmes d'information et de communication | 517 559 777 | 0 | 0 | 0 | 0 | 517 559 777 | 0 |
 | › 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 7 276 159 019 | 0 | 0 | 0 | 0 | 7 276 159 019 | 1 040 000 |
-| › 55.01 – Ressources humaines des forces terrestres | 7 276 159 019 | 0 | 0 | 0 | 0 | 7 276 159 019 | 1 040 000 |
+| ›› 55.01 – Ressources humaines des forces terrestres | 7 276 159 019 | 0 | 0 | 0 | 0 | 7 276 159 019 | 1 040 000 |
 | › 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 568 687 795 | 0 | 0 | 0 | 0 | 2 568 687 795 | 0 |
-| › 56.01 – Ressources humaines des forces navales | 2 568 687 795 | 0 | 0 | 0 | 0 | 2 568 687 795 | 0 |
-| › 56.02 – Rémunérations des ouvriers de l'État de la DCNS | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ›› 56.01 – Ressources humaines des forces navales | 2 568 687 795 | 0 | 0 | 0 | 0 | 2 568 687 795 | 0 |
+| ›› 56.02 – Rémunérations des ouvriers de l'État de la DCNS | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | › 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 568 999 556 | 0 | 0 | 0 | 0 | 2 568 999 556 | 0 |
-| › 57.01 – Ressources humaines des forces aériennes | 2 568 999 556 | 0 | 0 | 0 | 0 | 2 568 999 556 | 0 |
-| › 57.02 – Service industriel aéronautique(SIAé) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ›› 57.01 – Ressources humaines des forces aériennes | 2 568 999 556 | 0 | 0 | 0 | 0 | 2 568 999 556 | 0 |
+| ›› 57.02 – Service industriel aéronautique(SIAé) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | › 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 705 170 118 | 0 | 0 | 0 | 0 | 2 705 170 118 | 271 272 954 |
-| › 58.01 – Fonction pétrolière | 135 978 814 | 0 | 0 | 0 | 0 | 135 978 814 | 0 |
-| › 58.02 – Logistique et soutien interarmées / CICoS | 73 482 301 | 0 | 0 | 0 | 0 | 73 482 301 | 0 |
-| › 58.03 – Soutiens complémentaires | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| › 58.04 – Service interarmées des munitions | 91 795 228 | 0 | 0 | 0 | 0 | 91 795 228 | 0 |
-| › 58.05 – Service du commissariat des armées | 1 489 127 944 | 0 | 0 | 0 | 0 | 1 489 127 944 | 0 |
-| › 58.06 – Fonction santé | 914 785 831 | 0 | 0 | 0 | 0 | 914 785 831 | 271 272 954 |
+| ›› 58.01 – Fonction pétrolière | 135 978 814 | 0 | 0 | 0 | 0 | 135 978 814 | 0 |
+| ›› 58.02 – Logistique et soutien interarmées / CICoS | 73 482 301 | 0 | 0 | 0 | 0 | 73 482 301 | 0 |
+| ›› 58.03 – Soutiens complémentaires | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ›› 58.04 – Service interarmées des munitions | 91 795 228 | 0 | 0 | 0 | 0 | 91 795 228 | 0 |
+| ›› 58.05 – Service du commissariat des armées | 1 489 127 944 | 0 | 0 | 0 | 0 | 1 489 127 944 | 0 |
+| ›› 58.06 – Fonction santé | 914 785 831 | 0 | 0 | 0 | 0 | 914 785 831 | 271 272 954 |
 | › 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 350 000 000 | 0 | 0 | 0 | 0 | 350 000 000 | 0 |
-| › 59.01 – Surcoûts liés aux opérations extérieures | 250 000 000 | 0 | 0 | 0 | 0 | 250 000 000 | 0 |
-| › 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 | 0 | 0 | 0 | 0 | 100 000 000 | 0 |
+| ›› 59.01 – Surcoûts liés aux opérations extérieures | 250 000 000 | 0 | 0 | 0 | 0 | 250 000 000 | 0 |
+| ›› 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 | 0 | 0 | 0 | 0 | 100 000 000 | 0 |
 | › 60 – Politique immobilière - Personnel travaillant pour l'action | 487 816 346 | 0 | 0 | 0 | 0 | 487 816 346 | 0 |
 | › "Politique immobilière" |  |  |  |  |  |  |  |
 | 61 – Action sociale, chômage et pensions | 298 821 452 | 0 | 0 | 0 | 0 | 298 821 452 | 0 |
@@ -7989,29 +7989,29 @@ En outre, la DGAFP va entreprendre dès septembre 2021 une campagne interminist�
 | › 58.05 – Service du commissariat des armées | 1 489 127 944 | 0 | 0 | 0 | 0 | 1 489 127 944 | 0 |
 | › 58.06 – Fonction santé | 914 785 831 | 0 | 0 | 0 | 0 | 914 785 831 | 271 272 954 |
 | › 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 350 000 000 | 0 | 0 | 0 | 0 | 350 000 000 | 0 |
-| › 59.01 – Surcoûts liés aux opérations extérieures | 250 000 000 | 0 | 0 | 0 | 0 | 250 000 000 | 0 |
-| › 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 | 0 | 0 | 0 | 0 | 100 000 000 | 0 |
+| ›› 59.01 – Surcoûts liés aux opérations extérieures | 250 000 000 | 0 | 0 | 0 | 0 | 250 000 000 | 0 |
+| ›› 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 | 0 | 0 | 0 | 0 | 100 000 000 | 0 |
 | › 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 487 816 346 | 0 | 0 | 0 | 0 | 487 816 346 | 0 |
 | › 61 – Action sociale, chômage et pensions | 298 821 452 | 0 | 0 | 0 | 0 | 298 821 452 | 0 |
-| › 61.01 – Actions sociales et autres politiques des ressources humaines | 156 042 618 | 0 | 0 | 0 | 0 | 156 042 618 | 0 |
-| › 61.02 – Reconversion des personnels militaires - Chômage | 133 802 356 | 0 | 0 | 0 | 0 | 133 802 356 | 0 |
-| › 61.03 – Reconversion des personnels civils - Chômage | 8 976 478 | 0 | 0 | 0 | 0 | 8 976 478 | 0 |
+| ›› 61.01 – Actions sociales et autres politiques des ressources humaines | 156 042 618 | 0 | 0 | 0 | 0 | 156 042 618 | 0 |
+| ›› 61.02 – Reconversion des personnels militaires - Chômage | 133 802 356 | 0 | 0 | 0 | 0 | 133 802 356 | 0 |
+| ›› 61.03 – Reconversion des personnels civils - Chômage | 8 976 478 | 0 | 0 | 0 | 0 | 8 976 478 | 0 |
 | › 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | 40 989 647 | 0 | 0 | 0 | 0 | 40 989 647 | 0 |
 | › 63 – Restructurations - RH | 52 544 445 | 0 | 0 | 0 | 0 | 52 544 445 | 0 |
-| › 63.01 – Restructurations Personnels civils | 27 140 099 | 0 | 0 | 0 | 0 | 27 140 099 | 0 |
-| › 63.02 – Restructurations Personnels militaires | 25 404 346 | 0 | 0 | 0 | 0 | 25 404 346 | 0 |
+| ›› 63.01 – Restructurations Personnels civils | 27 140 099 | 0 | 0 | 0 | 0 | 27 140 099 | 0 |
+| ›› 63.02 – Restructurations Personnels militaires | 25 404 346 | 0 | 0 | 0 | 0 | 25 404 346 | 0 |
 | › 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | 391 743 719 | 0 | 0 | 0 | 0 | 391 743 719 | 0 |
-| › 64.01 – Personnel du SGA employeur | 276 573 827 | 0 | 0 | 0 | 0 | 276 573 827 | 0 |
-| › 64.07 – Personnel de l'action sociale | 65 974 016 | 0 | 0 | 0 | 0 | 65 974 016 | 0 |
-| › 64.08 – Personnel de l'agence de reconversion de la Défense | 49 195 876 | 0 | 0 | 0 | 0 | 49 195 876 | 0 |
+| ›› 64.01 – Personnel du SGA employeur | 276 573 827 | 0 | 0 | 0 | 0 | 276 573 827 | 0 |
+| ›› 64.07 – Personnel de l'action sociale | 65 974 016 | 0 | 0 | 0 | 0 | 65 974 016 | 0 |
+| ›› 64.08 – Personnel de l'agence de reconversion de la Défense | 49 195 876 | 0 | 0 | 0 | 0 | 49 195 876 | 0 |
 | › 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | 120 341 117 | 0 | 0 | 0 | 0 | 120 341 117 | 0 |
 | › 66 – Rayonnement et contribution extérieure | 41 981 256 | 0 | 0 | 0 | 0 | 41 981 256 | 0 |
-| › 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 15 502 829 | 0 | 0 | 0 | 0 | 15 502 829 | 0 |
-| › 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| › 66.04 – Pilotage, soutien et communication - Présidence de la République | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 395 045 | 0 | 0 | 0 | 0 | 1 395 045 | 0 |
-| › 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | 25 083 382 | 0 | 0 | 0 | 0 | 25 083 382 | 0 |
+| ›› 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ›› 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 15 502 829 | 0 | 0 | 0 | 0 | 15 502 829 | 0 |
+| ›› 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ›› 66.04 – Pilotage, soutien et communication - Présidence de la République | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ›› 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 395 045 | 0 | 0 | 0 | 0 | 1 395 045 | 0 |
+| ›› 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | 25 083 382 | 0 | 0 | 0 | 0 | 25 083 382 | 0 |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 85 554 678 | 0 | 0 | 0 | 0 | 85 554 678 | 0 |
 | › 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | 31 310 161 | 0 | 0 | 0 | 0 | 31 310 161 | 0 |
 | › 67.02 – Contrôle général des armées | 21 826 723 | 0 | 0 | 0 | 0 | 21 826 723 | 0 |
@@ -8087,28 +8087,28 @@ En outre, la DGAFP va entreprendre dès septembre 2021 une campagne interminist�
 | › 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 | 0 | 0 | 0 | 0 | 100 000 000 | 0 |
 | › 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 494 476 024 | 0 | 0 | 0 | 0 | 494 476 024 | 0 |
 | › 61 – Action sociale, chômage et pensions | 290 667 405 | 0 | 0 | 0 | 0 | 290 667 405 | 0 |
-| › 61.01 – Actions sociales et autres politiques des ressources humaines | 156 560 702 | 0 | 0 | 0 | 0 | 156 560 702 | 0 |
-| › 61.02 – Reconversion des personnels militaires - Chômage | 124 821 711 | 0 | 0 | 0 | 0 | 124 821 711 | 0 |
-| › 61.03 – Reconversion des personnels civils - Chômage | 9 284 992 | 0 | 0 | 0 | 0 | 9 284 992 | 0 |
+| ›› 61.01 – Actions sociales et autres politiques des ressources humaines | 156 560 702 | 0 | 0 | 0 | 0 | 156 560 702 | 0 |
+| ›› 61.02 – Reconversion des personnels militaires - Chômage | 124 821 711 | 0 | 0 | 0 | 0 | 124 821 711 | 0 |
+| ›› 61.03 – Reconversion des personnels civils - Chômage | 9 284 992 | 0 | 0 | 0 | 0 | 9 284 992 | 0 |
 | › 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | 41 143 942 | 0 | 0 | 0 | 0 | 41 143 942 | 0 |
 | › 63 – Restructurations - RH | 52 516 708 | 0 | 0 | 0 | 0 | 52 516 708 | 0 |
-| › 63.01 – Restructurations Personnels civils | 26 277 786 | 0 | 0 | 0 | 0 | 26 277 786 | 0 |
-| › 63.02 – Restructurations Personnels militaires | 26 238 922 | 0 | 0 | 0 | 0 | 26 238 922 | 0 |
+| ›› 63.01 – Restructurations Personnels civils | 26 277 786 | 0 | 0 | 0 | 0 | 26 277 786 | 0 |
+| ›› 63.02 – Restructurations Personnels militaires | 26 238 922 | 0 | 0 | 0 | 0 | 26 238 922 | 0 |
 | › 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | 394 384 930 | 0 | 0 | 0 | 0 | 394 384 930 | 0 |
-| › 64.01 – Personnel du SGA employeur | 281 053 454 | 0 | 0 | 0 | 0 | 281 053 454 | 0 |
-| › 64.07 – Personnel de l'action sociale | 59 544 954 | 0 | 0 | 0 | 0 | 59 544 954 | 0 |
-| › 64.08 – Personnel de l'agence de reconversion de la Défense | 53 786 522 | 0 | 0 | 0 | 0 | 53 786 522 | 0 |
+| ›› 64.01 – Personnel du SGA employeur | 281 053 454 | 0 | 0 | 0 | 0 | 281 053 454 | 0 |
+| ›› 64.07 – Personnel de l'action sociale | 59 544 954 | 0 | 0 | 0 | 0 | 59 544 954 | 0 |
+| ›› 64.08 – Personnel de l'agence de reconversion de la Défense | 53 786 522 | 0 | 0 | 0 | 0 | 53 786 522 | 0 |
 | › 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | 88 171 942 | 0 | 0 | 0 | 0 | 88 171 942 | 0 |
 | › 66 – Rayonnement et contribution extérieure | 44 737 929 | 0 | 0 | 0 | 0 | 44 737 929 | 0 |
-| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 43 387 352 | 0 | 0 | 0 | 0 | 43 387 352 | 0 |
-| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 350 577 | 0 | 0 | 0 | 0 | 1 350 577 | 0 |
+| ›› 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 43 387 352 | 0 | 0 | 0 | 0 | 43 387 352 | 0 |
+| ›› 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 350 577 | 0 | 0 | 0 | 0 | 1 350 577 | 0 |
 | › 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 86 057 723 | 0 | 0 | 0 | 0 | 86 057 723 | 0 |
-| › 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | 31 592 245 | 0 | 0 | 0 | 0 | 31 592 245 | 0 |
-| › 67.02 – Contrôle général des armées | 22 605 558 | 0 | 0 | 0 | 0 | 22 605 558 | 0 |
-| › 67.03 – Direction Générale du Numérique | 7 221 513 | 0 | 0 | 0 | 0 | 7 221 513 | 0 |
-| › 67.04 – Délégation à l'Information et la Communication de la Défense | 11 411 711 | 0 | 0 | 0 | 0 | 11 411 711 | 0 |
-| › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 087 220 | 0 | 0 | 0 | 0 | 5 087 220 | 0 |
-| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - | 5 363 482 | 0 | 0 | 0 | 0 | 5 363 482 | 0 |
+| ›› 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | 31 592 245 | 0 | 0 | 0 | 0 | 31 592 245 | 0 |
+| ›› 67.02 – Contrôle général des armées | 22 605 558 | 0 | 0 | 0 | 0 | 22 605 558 | 0 |
+| ›› 67.03 – Direction Générale du Numérique | 7 221 513 | 0 | 0 | 0 | 0 | 7 221 513 | 0 |
+| ›› 67.04 – Délégation à l'Information et la Communication de la Défense | 11 411 711 | 0 | 0 | 0 | 0 | 11 411 711 | 0 |
+| ›› 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 087 220 | 0 | 0 | 0 | 0 | 5 087 220 | 0 |
+| ›› 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - | 5 363 482 | 0 | 0 | 0 | 0 | 5 363 482 | 0 |
 | › Agence Comptable des Services Industriels de l'Armement |  |  |  |  |  |  |  |
 | › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 775 994 | 0 | 0 | 0 | 0 | 2 775 994 | 0 |
 | Total | 20 752 135 200 | 727 169 630 | 593 270 892 | 13 999 681 | 10 584 074 | 22 097 159 477 | 274 521 667 |
@@ -8147,30 +8147,30 @@ En outre, la DGAFP va entreprendre dès septembre 2021 une campagne interminist�
 | › 52.01 – DGA / Soutien aux exportations | 5 895 690 | 0 | 0 | 0 | 0 | 5 895 690 | 0 |
 | › 52.02 – DGRIS / Diplomatie de défense | 62 326 304 | 0 | 0 | 0 | 0 | 62 326 304 | 0 |
 | › 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces " | 2 062 870 883 | 0 | 0 | 0 | 0 | 2 062 870 883 | 0 |
-| › 53.01 – Soutien aux opérations d'armement | 2 062 870 883 | 0 | 0 | 0 | 0 | 2 062 870 883 | 0 |
+| ›› 53.01 – Soutien aux opérations d'armement | 2 062 870 883 | 0 | 0 | 0 | 0 | 2 062 870 883 | 0 |
 | › 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 1 392 744 942 | 0 | 0 | 0 | 0 | 1 392 744 942 | 0 |
-| › 54.01 – Commandement des armées | 165 139 997 | 0 | 0 | 0 | 0 | 165 139 997 | 0 |
-| › 54.02 – Organismes interarmées à vocation opérationnelle | 231 805 490 | 0 | 0 | 0 | 0 | 231 805 490 | 0 |
-| › 54.03 – Organismes interarmées à vocation prospective et maîtrise des armements | 17 347 160 | 0 | 0 | 0 | 0 | 17 347 160 | 0 |
-| › 54.04 – Enseignement interarmées | 148 228 537 | 0 | 0 | 0 | 0 | 148 228 537 | 0 |
-| › 54.05 – EMA / Relations internationales militaires / PPE | 142 843 175 | 0 | 0 | 0 | 0 | 142 843 175 | 0 |
-| › 54.06 – Renseignement d'intérêt militaire | 173 794 020 | 0 | 0 | 0 | 0 | 173 794 020 | 0 |
-| › 54.07 – Systèmes d'information et de communication | 513 586 563 | 0 | 0 | 0 | 0 | 513 586 563 | 0 |
+| ›› 54.01 – Commandement des armées | 165 139 997 | 0 | 0 | 0 | 0 | 165 139 997 | 0 |
+| ›› 54.02 – Organismes interarmées à vocation opérationnelle | 231 805 490 | 0 | 0 | 0 | 0 | 231 805 490 | 0 |
+| ›› 54.03 – Organismes interarmées à vocation prospective et maîtrise des armements | 17 347 160 | 0 | 0 | 0 | 0 | 17 347 160 | 0 |
+| ›› 54.04 – Enseignement interarmées | 148 228 537 | 0 | 0 | 0 | 0 | 148 228 537 | 0 |
+| ›› 54.05 – EMA / Relations internationales militaires / PPE | 142 843 175 | 0 | 0 | 0 | 0 | 142 843 175 | 0 |
+| ›› 54.06 – Renseignement d'intérêt militaire | 173 794 020 | 0 | 0 | 0 | 0 | 173 794 020 | 0 |
+| ›› 54.07 – Systèmes d'information et de communication | 513 586 563 | 0 | 0 | 0 | 0 | 513 586 563 | 0 |
 | › 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 7 062 675 859 | 0 | 0 | 0 | 0 | 7 062 675 859 | 1 040 000 |
-| › 55.01 – Ressources humaines des forces terrestres | 7 062 675 859 | 0 | 0 | 0 | 0 | 7 062 675 859 | 1 040 000 |
+| ›› 55.01 – Ressources humaines des forces terrestres | 7 062 675 859 | 0 | 0 | 0 | 0 | 7 062 675 859 | 1 040 000 |
 | › 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 481 276 063 | 0 | 0 | 0 | 0 | 2 481 276 063 | 0 |
-| › 56.01 – Ressources humaines des forces navales | 2 481 276 063 | 0 | 0 | 0 | 0 | 2 481 276 063 | 0 |
+| ›› 56.01 – Ressources humaines des forces navales | 2 481 276 063 | 0 | 0 | 0 | 0 | 2 481 276 063 | 0 |
 | › 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 512 521 031 | 0 | 0 | 0 | 0 | 2 512 521 031 | 0 |
-| › 57.01 – Ressources humaines des forces aériennes | 2 512 521 031 | 0 | 0 | 0 | 0 | 2 512 521 031 | 0 |
+| ›› 57.01 – Ressources humaines des forces aériennes | 2 512 521 031 | 0 | 0 | 0 | 0 | 2 512 521 031 | 0 |
 | › 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 688 470 445 | 0 | 0 | 0 | 0 | 2 688 470 445 | 250 900 000 |
-| › 58.01 – Fonction pétrolière | 132 987 545 | 0 | 0 | 0 | 0 | 132 987 545 | 0 |
-| › 58.02 – Logistique et soutien interarmées / CICoS | 71 779 386 | 0 | 0 | 0 | 0 | 71 779 386 | 0 |
-| › 58.04 – Service interarmées des munitions | 90 914 513 | 0 | 0 | 0 | 0 | 90 914 513 | 0 |
-| › 58.05 – Service du commissariat des armées | 1 488 776 059 | 0 | 0 | 0 | 0 | 1 488 776 059 | 0 |
-| › 58.06 – Fonction santé | 904 012 942 | 0 | 0 | 0 | 0 | 904 012 942 | 250 900 000 |
+| ›› 58.01 – Fonction pétrolière | 132 987 545 | 0 | 0 | 0 | 0 | 132 987 545 | 0 |
+| ›› 58.02 – Logistique et soutien interarmées / CICoS | 71 779 386 | 0 | 0 | 0 | 0 | 71 779 386 | 0 |
+| ›› 58.04 – Service interarmées des munitions | 90 914 513 | 0 | 0 | 0 | 0 | 90 914 513 | 0 |
+| ›› 58.05 – Service du commissariat des armées | 1 488 776 059 | 0 | 0 | 0 | 0 | 1 488 776 059 | 0 |
+| ›› 58.06 – Fonction santé | 904 012 942 | 0 | 0 | 0 | 0 | 904 012 942 | 250 900 000 |
 | › 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 350 000 000 | 0 | 0 | 0 | 0 | 350 000 000 | 0 |
-| › 59.01 – Surcoûts liés aux opérations extérieures | 250 000 000 | 0 | 0 | 0 | 0 | 250 000 000 | 0 |
-| › 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 | 0 | 0 | 0 | 0 | 100 000 000 | 0 |
+| ›› 59.01 – Surcoûts liés aux opérations extérieures | 250 000 000 | 0 | 0 | 0 | 0 | 250 000 000 | 0 |
+| ›› 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 | 0 | 0 | 0 | 0 | 100 000 000 | 0 |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 494 476 024 | 0 | 0 | 0 | 0 | 494 476 024 | 0 |
 | 61 – Action sociale, chômage et pensions | 290 667 405 | 0 | 0 | 0 | 0 | 290 667 405 | 0 |
 | › 61.01 – Actions sociales et autres politiques des ressources humaines | 156 560 702 | 0 | 0 | 0 | 0 | 156 560 702 | 0 |
@@ -8350,33 +8350,33 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | › 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 | 0 | 100 000 000 | 100 000 000 | 0 | 100 000 000 |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 487 816 346 | 0 | 487 816 346 | 487 816 346 | 0 | 487 816 346 |
 | 61 – Action sociale, chômage et pensions | 298 821 452 | 0 | 298 821 452 | 298 821 452 | 0 | 298 821 452 |
-| 61.01 – Actions sociales et autres politiques des ressources humaines | 156 042 618 | 0 | 156 042 618 | 156 042 618 | 0 | 156 042 618 |
-| 61.02 – Reconversion des personnels militaires - Chômage | 133 802 356 | 0 | 133 802 356 | 133 802 356 | 0 | 133 802 356 |
-| 61.03 – Reconversion des personnels civils - Chômage | 8 976 478 | 0 | 8 976 478 | 8 976 478 | 0 | 8 976 478 |
+| › 61.01 – Actions sociales et autres politiques des ressources humaines | 156 042 618 | 0 | 156 042 618 | 156 042 618 | 0 | 156 042 618 |
+| › 61.02 – Reconversion des personnels militaires - Chômage | 133 802 356 | 0 | 133 802 356 | 133 802 356 | 0 | 133 802 356 |
+| › 61.03 – Reconversion des personnels civils - Chômage | 8 976 478 | 0 | 8 976 478 | 8 976 478 | 0 | 8 976 478 |
 | 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | 40 989 647 | 0 | 40 989 647 | 40 989 647 | 0 | 40 989 647 |
 | 63 – Restructurations - RH | 52 544 445 | 0 | 52 544 445 | 52 544 445 | 0 | 52 544 445 |
-| 63.01 – Restructurations Personnels civils | 27 140 099 | 0 | 27 140 099 | 27 140 099 | 0 | 27 140 099 |
-| 63.02 – Restructurations Personnels militaires | 25 404 346 | 0 | 25 404 346 | 25 404 346 | 0 | 25 404 346 |
+| › 63.01 – Restructurations Personnels civils | 27 140 099 | 0 | 27 140 099 | 27 140 099 | 0 | 27 140 099 |
+| › 63.02 – Restructurations Personnels militaires | 25 404 346 | 0 | 25 404 346 | 25 404 346 | 0 | 25 404 346 |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | 391 743 719 | 0 | 391 743 719 | 391 743 719 | 0 | 391 743 719 |
-| 64.01 – Personnel du SGA employeur | 276 573 827 | 0 | 276 573 827 | 276 573 827 | 0 | 276 573 827 |
-| 64.07 – Personnel de l'action sociale | 65 974 016 | 0 | 65 974 016 | 65 974 016 | 0 | 65 974 016 |
-| 64.08 – Personnel de l'agence de reconversion de la Défense | 49 195 876 | 0 | 49 195 876 | 49 195 876 | 0 | 49 195 876 |
+| › 64.01 – Personnel du SGA employeur | 276 573 827 | 0 | 276 573 827 | 276 573 827 | 0 | 276 573 827 |
+| › 64.07 – Personnel de l'action sociale | 65 974 016 | 0 | 65 974 016 | 65 974 016 | 0 | 65 974 016 |
+| › 64.08 – Personnel de l'agence de reconversion de la Défense | 49 195 876 | 0 | 49 195 876 | 49 195 876 | 0 | 49 195 876 |
 | 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | 120 341 117 | 0 | 120 341 117 | 120 341 117 | 0 | 120 341 117 |
 | 66 – Rayonnement et contribution extérieure | 41 981 256 | 0 | 41 981 256 | 41 981 256 | 0 | 41 981 256 |
-| 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 |
-| 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 15 502 829 | 0 | 15 502 829 | 15 502 829 | 0 | 15 502 829 |
-| 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 |
-| 66.04 – Pilotage, soutien et communication - Présidence de la République | 0 | 0 | 0 | 0 | 0 | 0 |
-| 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 395 045 | 0 | 1 395 045 | 1 395 045 | 0 | 1 395 045 |
-| 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | 25 083 382 | 0 | 25 083 382 | 25 083 382 | 0 | 25 083 382 |
+| › 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 15 502 829 | 0 | 15 502 829 | 15 502 829 | 0 | 15 502 829 |
+| › 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 66.04 – Pilotage, soutien et communication - Présidence de la République | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 395 045 | 0 | 1 395 045 | 1 395 045 | 0 | 1 395 045 |
+| › 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | 25 083 382 | 0 | 25 083 382 | 25 083 382 | 0 | 25 083 382 |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 85 554 678 | 0 | 85 554 678 | 85 554 678 | 0 | 85 554 678 |
-| 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | 31 310 161 | 0 | 31 310 161 | 31 310 161 | 0 | 31 310 161 |
-| 67.02 – Contrôle général des armées | 21 826 723 | 0 | 21 826 723 | 21 826 723 | 0 | 21 826 723 |
-| 67.03 – Direction Générale du Numérique | 8 002 589 | 0 | 8 002 589 | 8 002 589 | 0 | 8 002 589 |
-| 67.04 – Délégation à l'Information et la Communication de la Défense | 10 970 196 | 0 | 10 970 196 | 10 970 196 | 0 | 10 970 196 |
-| 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 170 791 | 0 | 5 170 791 | 5 170 791 | 0 | 5 170 791 |
-| 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 5 440 945 | 0 | 5 440 945 | 5 440 945 | 0 | 5 440 945 |
-| 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 833 273 | 0 | 2 833 273 | 2 833 273 | 0 | 2 833 273 |
+| › 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | 31 310 161 | 0 | 31 310 161 | 31 310 161 | 0 | 31 310 161 |
+| › 67.02 – Contrôle général des armées | 21 826 723 | 0 | 21 826 723 | 21 826 723 | 0 | 21 826 723 |
+| › 67.03 – Direction Générale du Numérique | 8 002 589 | 0 | 8 002 589 | 8 002 589 | 0 | 8 002 589 |
+| › 67.04 – Délégation à l'Information et la Communication de la Défense | 10 970 196 | 0 | 10 970 196 | 10 970 196 | 0 | 10 970 196 |
+| › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 170 791 | 0 | 5 170 791 | 5 170 791 | 0 | 5 170 791 |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 5 440 945 | 0 | 5 440 945 | 5 440 945 | 0 | 5 440 945 |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 833 273 | 0 | 2 833 273 | 2 833 273 | 0 | 2 833 273 |
 | Total | 21 222 499 951 | 1 464 700 430 | 22 687 200 381 | 21 222 499 951 | 1 257 034 973 | 22 479 534 924 |
 <!-- /tableau -->
 
@@ -11857,76 +11857,76 @@ Le programme 146 conserve pour les années à venir l’objectif de 1,5 % maxim
 | › 06.23 – Assurer la crédibilité technique de la posture - toutes opérations | 94 573 646 | 730 201 712 | 0 | 824 775 358 | 0 |
 | › 06.24 – Assurer la crédibilité technique de la dissuasion – SNLE 3G | 0 | 0 | 0 | 0 | 0 |
 | 07 – Commandement et maîtrise de l'information | 447 070 454 | 2 500 621 649 | 0 | 2 947 692 103 | 17 410 422 |
-| 07.23 – Commander et conduire - ARTEMIS IA | 0 | 19 000 000 | 0 | 19 000 000 | 0 |
-| 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | 9 332 235 | 908 819 201 | 0 | 918 151 436 | 6 055 422 |
-| 07.25 – Commander et conduire - Système d'information TERRE | 10 232 630 | 18 191 343 | 0 | 28 423 973 | 0 |
-| 07.27 – Commander et conduire - Géographie numérique | 0 | 5 000 000 | 0 | 5 000 000 | 0 |
-| 07.28 – Commander et conduire - Autres opérations | 8 336 905 | 19 452 778 | 0 | 27 789 683 | 0 |
-| 07.29 – Commander et conduire - Système d'information des armées (SIA) | 28 256 000 | 42 384 000 | 0 | 70 640 000 | 0 |
-| 07.30 – Communiquer - Cyber | 7 648 401 | 251 912 101 | 0 | 259 560 502 | 0 |
-| 07.35 – Communiquer - Autres opérations | 52 887 287 | 64 382 727 | 0 | 117 270 014 | 280 000 |
-| 07.36 – Communiquer - CONTACT | 0 | 0 | 0 | 0 | 0 |
-| 07.37 – Communiquer - DESCARTES | 0 | 114 300 000 | 0 | 114 300 000 | 0 |
-| 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | 0 | 0 | 0 | 0 | 0 |
-| 07.43 – Espace - Communiquer - Moyens de communication satellitaire | 234 896 353 | 3 203 229 | 0 | 238 099 582 | 10 925 000 |
-| 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | 7 000 000 | 204 000 000 | 0 | 211 000 000 | 0 |
-| 07.45 – Espace - Maîtrise de l'Espace | 0 | 110 000 000 | 0 | 110 000 000 | 0 |
-| 07.46 – Espace - Commander et conduire - OMEGA | 0 | 0 | 0 | 0 | 0 |
-| 07.50 – Communiquer - Transmission | 0 | 432 600 000 | 0 | 432 600 000 | 0 |
-| 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | 0 | 0 | 0 | 0 | 0 |
-| 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | 0 | 0 | 0 | 0 | 0 |
-| 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | 10 850 000 | 46 150 000 | 0 | 57 000 000 | 0 |
-| 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | 25 000 | 475 000 | 0 | 500 000 | 0 |
-| 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | 20 260 064 | 245 097 356 | 0 | 265 357 420 | 150 000 |
-| 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | 0 | 0 | 0 | 0 | 0 |
-| 07.68 – Renseigner, surveiller, acquérir - Autres opérations | 57 345 579 | 15 653 914 | 0 | 72 999 493 | 0 |
+| › 07.23 – Commander et conduire - ARTEMIS IA | 0 | 19 000 000 | 0 | 19 000 000 | 0 |
+| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | 9 332 235 | 908 819 201 | 0 | 918 151 436 | 6 055 422 |
+| › 07.25 – Commander et conduire - Système d'information TERRE | 10 232 630 | 18 191 343 | 0 | 28 423 973 | 0 |
+| › 07.27 – Commander et conduire - Géographie numérique | 0 | 5 000 000 | 0 | 5 000 000 | 0 |
+| › 07.28 – Commander et conduire - Autres opérations | 8 336 905 | 19 452 778 | 0 | 27 789 683 | 0 |
+| › 07.29 – Commander et conduire - Système d'information des armées (SIA) | 28 256 000 | 42 384 000 | 0 | 70 640 000 | 0 |
+| › 07.30 – Communiquer - Cyber | 7 648 401 | 251 912 101 | 0 | 259 560 502 | 0 |
+| › 07.35 – Communiquer - Autres opérations | 52 887 287 | 64 382 727 | 0 | 117 270 014 | 280 000 |
+| › 07.36 – Communiquer - CONTACT | 0 | 0 | 0 | 0 | 0 |
+| › 07.37 – Communiquer - DESCARTES | 0 | 114 300 000 | 0 | 114 300 000 | 0 |
+| › 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | 0 | 0 | 0 | 0 | 0 |
+| › 07.43 – Espace - Communiquer - Moyens de communication satellitaire | 234 896 353 | 3 203 229 | 0 | 238 099 582 | 10 925 000 |
+| › 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | 7 000 000 | 204 000 000 | 0 | 211 000 000 | 0 |
+| › 07.45 – Espace - Maîtrise de l'Espace | 0 | 110 000 000 | 0 | 110 000 000 | 0 |
+| › 07.46 – Espace - Commander et conduire - OMEGA | 0 | 0 | 0 | 0 | 0 |
+| › 07.50 – Communiquer - Transmission | 0 | 432 600 000 | 0 | 432 600 000 | 0 |
+| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | 0 | 0 | 0 | 0 | 0 |
+| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | 0 | 0 | 0 | 0 | 0 |
+| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | 10 850 000 | 46 150 000 | 0 | 57 000 000 | 0 |
+| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | 25 000 | 475 000 | 0 | 500 000 | 0 |
+| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | 20 260 064 | 245 097 356 | 0 | 265 357 420 | 150 000 |
+| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | 0 | 0 | 0 | 0 | 0 |
+| › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | 57 345 579 | 15 653 914 | 0 | 72 999 493 | 0 |
 | 08 – Projection - mobilité - soutien | 104 528 615 | 974 851 023 | 0 | 1 079 379 638 | 0 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | 5 610 928 | 5 610 928 | 0 | 11 221 856 | 0 |
-| 08.43 – Projeter les forces - Autres opérations | 34 370 555 | 443 441 665 | 0 | 477 812 220 | 0 |
-| 08.44 – Assurer la mobilité - VLTP | 0 | 56 000 000 | 0 | 56 000 000 | 0 |
-| 08.45 – Assurer la mobilité - HIL | 0 | 500 000 | 0 | 500 000 | 0 |
-| 08.46 – Assurer la mobilité - Rénovation Cougar | 0 | 0 | 0 | 0 | 0 |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 90 | 0 | 112 916 322 | 0 | 112 916 322 | 0 |
-| 08.48 – Assurer la mobilité - Autres opérations | 41 357 132 | 89 382 108 | 0 | 130 739 240 | 0 |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | 0 | 264 000 000 | 0 | 264 000 000 | 0 |
-| 08.51 – Assurer la mobilité - FTLT | 0 | 0 | 0 | 0 | 0 |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 23 190 000 | 3 000 000 | 0 | 26 190 000 | 0 |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | 0 | 0 | 0 | 0 | 0 |
-| 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | 0 | 0 | 0 | 0 | 0 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | 5 610 928 | 5 610 928 | 0 | 11 221 856 | 0 |
+| › 08.43 – Projeter les forces - Autres opérations | 34 370 555 | 443 441 665 | 0 | 477 812 220 | 0 |
+| › 08.44 – Assurer la mobilité - VLTP | 0 | 56 000 000 | 0 | 56 000 000 | 0 |
+| › 08.45 – Assurer la mobilité - HIL | 0 | 500 000 | 0 | 500 000 | 0 |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar | 0 | 0 | 0 | 0 | 0 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | 0 | 112 916 322 | 0 | 112 916 322 | 0 |
+| › 08.48 – Assurer la mobilité - Autres opérations | 41 357 132 | 89 382 108 | 0 | 130 739 240 | 0 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | 0 | 264 000 000 | 0 | 264 000 000 | 0 |
+| › 08.51 – Assurer la mobilité - FTLT | 0 | 0 | 0 | 0 | 0 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 23 190 000 | 3 000 000 | 0 | 26 190 000 | 0 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | 0 | 0 | 0 | 0 | 0 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | 0 | 0 | 0 | 0 | 0 |
 | 09 – Engagement et combat | 307 178 021 | 5 318 575 836 | 69 150 349 | 5 694 904 206 | 93 783 058 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 0 | 0 | 0 | 0 | 0 |
-| 09.59 – Frapper à distance - RAFALE | 24 503 284 | 50 079 730 | 0 | 74 583 014 | 92 530 000 |
-| 09.61 – Frapper à distance - Autres opérations | 62 847 701 | 63 633 422 | 617 949 | 127 099 072 | 0 |
-| 09.62 – Frapper à distance - SCAF | 0 | 0 | 0 | 0 | 0 |
-| 09.63 – Frapper à distance - Porte-avions | 9 051 500 | 1 014 588 500 | 0 | 1 023 640 000 | 0 |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 0 | 0 | 0 | 0 | 0 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 0 | 0 | 0 | 0 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 0 | 0 | 0 | 0 | 0 |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | 0 | 0 | 0 | 0 | 0 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 0 | 27 400 000 | 0 | 27 400 000 | 0 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | 5 702 869 | 491 992 758 | 0 | 497 695 627 | 0 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 142 552 542 | 181 669 220 | 68 532 400 | 392 754 162 | 853 058 |
-| 09.77 – Opérer en milieu hostile - SCORPION | 0 | 3 020 500 000 | 0 | 3 020 500 000 | 0 |
-| 09.78 – Frapper à distance - Mirage 2000 | 49 092 632 | 21 039 699 | 0 | 70 132 331 | 0 |
-| 09.79 – Opérer en milieu hostile - Plateformes | 4 278 000 | 199 622 000 | 0 | 203 900 000 | 400 000 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 0 | 0 | 0 | 0 |
-| 09.84 – Opérer en milieu hostile - MAST-F | 0 | 240 000 000 | 0 | 240 000 000 | 0 |
-| 09.85 – Opérer en milieu hostile - SLAMF | 210 000 | 3 990 000 | 0 | 4 200 000 | 0 |
-| 09.86 – Opérer en milieu hostile - ATL2 | 8 939 493 | 4 060 507 | 0 | 13 000 000 | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 0 | 0 | 0 | 0 | 0 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 0 | 0 | 0 | 0 | 0 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 0 | 0 | 0 | 0 | 0 |
+| › 09.59 – Frapper à distance - RAFALE | 24 503 284 | 50 079 730 | 0 | 74 583 014 | 92 530 000 |
+| › 09.61 – Frapper à distance - Autres opérations | 62 847 701 | 63 633 422 | 617 949 | 127 099 072 | 0 |
+| › 09.62 – Frapper à distance - SCAF | 0 | 0 | 0 | 0 | 0 |
+| › 09.63 – Frapper à distance - Porte-avions | 9 051 500 | 1 014 588 500 | 0 | 1 023 640 000 | 0 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 0 | 0 | 0 | 0 | 0 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 0 | 0 | 0 | 0 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 0 | 0 | 0 | 0 | 0 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | 0 | 0 | 0 | 0 | 0 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 0 | 27 400 000 | 0 | 27 400 000 | 0 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | 5 702 869 | 491 992 758 | 0 | 497 695 627 | 0 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 142 552 542 | 181 669 220 | 68 532 400 | 392 754 162 | 853 058 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | 0 | 3 020 500 000 | 0 | 3 020 500 000 | 0 |
+| › 09.78 – Frapper à distance - Mirage 2000 | 49 092 632 | 21 039 699 | 0 | 70 132 331 | 0 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | 4 278 000 | 199 622 000 | 0 | 203 900 000 | 400 000 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 0 | 0 | 0 | 0 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | 0 | 240 000 000 | 0 | 240 000 000 | 0 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | 210 000 | 3 990 000 | 0 | 4 200 000 | 0 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | 8 939 493 | 4 060 507 | 0 | 13 000 000 | 0 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 0 | 0 | 0 | 0 | 0 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 0 | 0 | 0 | 0 | 0 |
 | 10 – Protection et sauvegarde | 45 484 383 | 796 201 231 | 0 | 841 685 614 | 6 748 020 |
-| 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | 0 | 0 | 0 | 0 | 0 |
-| 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur | 0 | 0 | 0 | 0 | 0 |
-| 10.76 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Missiles | 0 | 15 000 000 | 0 | 15 000 000 | 0 |
-| 10.77 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - AVSIMAR | 158 250 | 3 006 750 | 0 | 3 165 000 | 6 241 000 |
-| 10.79 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Autres opérations | 11 177 533 | 39 021 081 | 0 | 50 198 614 | 507 020 |
-| 10.80 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens – Alerte Avancée | 0 | 0 | 0 | 0 | 0 |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | 0 | 501 200 000 | 0 | 501 200 000 | 0 |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | 33 678 600 | 43 443 400 | 0 | 77 122 000 | 0 |
-| 10.87 – Assurer la protection de l'homme - e-SAN | 470 000 | 7 530 000 | 0 | 8 000 000 | 0 |
-| 10.88 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - BALLASTIERES | 0 | 117 000 000 | 0 | 117 000 000 | 0 |
-| 10.89 – Assurer la protection des forces et des sites - LAD | 0 | 70 000 000 | 0 | 70 000 000 | 0 |
+| › 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | 0 | 0 | 0 | 0 | 0 |
+| › 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur | 0 | 0 | 0 | 0 | 0 |
+| › 10.76 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Missiles | 0 | 15 000 000 | 0 | 15 000 000 | 0 |
+| › 10.77 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - AVSIMAR | 158 250 | 3 006 750 | 0 | 3 165 000 | 6 241 000 |
+| › 10.79 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Autres opérations | 11 177 533 | 39 021 081 | 0 | 50 198 614 | 507 020 |
+| › 10.80 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens – Alerte Avancée | 0 | 0 | 0 | 0 | 0 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | 0 | 501 200 000 | 0 | 501 200 000 | 0 |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | 33 678 600 | 43 443 400 | 0 | 77 122 000 | 0 |
+| › 10.87 – Assurer la protection de l'homme - e-SAN | 470 000 | 7 530 000 | 0 | 8 000 000 | 0 |
+| › 10.88 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - BALLASTIERES | 0 | 117 000 000 | 0 | 117 000 000 | 0 |
+| › 10.89 – Assurer la protection des forces et des sites - LAD | 0 | 70 000 000 | 0 | 70 000 000 | 0 |
 | 11 – Préparation et conduite des opérations d'armement | 183 675 856 | 61 027 012 | 1 678 854 | 246 381 722 | 56 970 000 |
 | › 11.89 – Fonctionnement et soutien DGA | 72 001 860 | 1 210 557 | 1 383 815 | 74 596 232 | 56 970 000 |
 | › 11.90 – Investissements pour les opérations d'armement | 111 673 996 | 59 816 455 | 295 039 | 171 785 490 | 0 |
@@ -11956,64 +11956,64 @@ Le programme 146 conserve pour les années à venir l’objectif de 1,5 % maxim
 | › 06.23 – Assurer la crédibilité technique de la posture - toutes opérations | 138 464 718 | 233 643 789 | 0 | 372 108 507 | 0 |
 | › 06.24 – Assurer la crédibilité technique de la dissuasion – SNLE 3G | 34 193 969 | 301 727 619 | 0 | 335 921 588 | 0 |
 | 07 – Commandement et maîtrise de l'information | 765 381 587 | 1 845 840 542 | 110 909 | 2 611 333 038 | 17 410 422 |
-| 07.23 – Commander et conduire - ARTEMIS IA | 0 | 17 690 190 | 0 | 17 690 190 | 0 |
-| 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | 48 691 907 | 181 339 963 | 0 | 230 031 870 | 6 055 422 |
-| 07.25 – Commander et conduire - Système d'information TERRE | 17 896 445 | 39 967 603 | 0 | 57 864 048 | 0 |
-| 07.27 – Commander et conduire - Géographie numérique | 58 699 259 | 26 378 538 | 0 | 85 077 797 | 0 |
-| 07.28 – Commander et conduire - Autres opérations | 12 765 374 | 38 158 838 | 0 | 50 924 212 | 0 |
-| 07.29 – Commander et conduire - Système d'information des armées (SIA) | 40 430 805 | 55 712 898 | 0 | 96 143 703 | 0 |
-| 07.30 – Communiquer - Cyber | 59 454 754 | 39 246 556 | 0 | 98 701 310 | 0 |
-| 07.35 – Communiquer - Autres opérations | 69 600 496 | 114 753 755 | 0 | 184 354 251 | 280 000 |
-| 07.36 – Communiquer - CONTACT | 9 707 681 | 263 368 443 | 0 | 273 076 124 | 0 |
-| 07.37 – Communiquer - DESCARTES | 22 278 804 | 48 423 968 | 0 | 70 702 772 | 0 |
-| 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | 19 635 013 | 8 734 332 | 0 | 28 369 345 | 0 |
-| 07.43 – Espace - Communiquer - Moyens de communication satellitaire | 230 058 621 | 342 778 697 | 0 | 572 837 318 | 10 925 000 |
-| 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | 24 237 307 | 64 747 113 | 98 896 | 89 083 316 | 0 |
-| 07.45 – Espace - Maîtrise de l'Espace | 1 224 866 | 11 023 795 | 0 | 12 248 661 | 0 |
-| 07.46 – Espace - Commander et conduire - OMEGA | 134 591 | 43 899 185 | 0 | 44 033 776 | 0 |
-| 07.50 – Communiquer - Transmission | 3 090 069 | 22 618 466 | 0 | 25 708 535 | 0 |
-| 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | 8 223 959 | 15 463 349 | 0 | 23 687 308 | 0 |
-| 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | 9 757 120 | 119 671 494 | 0 | 129 428 614 | 0 |
-| 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | 45 088 512 | 220 816 873 | 12 013 | 265 917 398 | 0 |
-| 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | 2 628 684 | 53 298 718 | 0 | 55 927 402 | 0 |
-| 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | 29 080 548 | 60 927 466 | 0 | 90 008 014 | 150 000 |
-| 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | 17 074 578 | 34 416 095 | 0 | 51 490 673 | 0 |
-| 07.68 – Renseigner, surveiller, acquérir - Autres opérations | 35 622 194 | 22 404 207 | 0 | 58 026 401 | 0 |
+| › 07.23 – Commander et conduire - ARTEMIS IA | 0 | 17 690 190 | 0 | 17 690 190 | 0 |
+| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | 48 691 907 | 181 339 963 | 0 | 230 031 870 | 6 055 422 |
+| › 07.25 – Commander et conduire - Système d'information TERRE | 17 896 445 | 39 967 603 | 0 | 57 864 048 | 0 |
+| › 07.27 – Commander et conduire - Géographie numérique | 58 699 259 | 26 378 538 | 0 | 85 077 797 | 0 |
+| › 07.28 – Commander et conduire - Autres opérations | 12 765 374 | 38 158 838 | 0 | 50 924 212 | 0 |
+| › 07.29 – Commander et conduire - Système d'information des armées (SIA) | 40 430 805 | 55 712 898 | 0 | 96 143 703 | 0 |
+| › 07.30 – Communiquer - Cyber | 59 454 754 | 39 246 556 | 0 | 98 701 310 | 0 |
+| › 07.35 – Communiquer - Autres opérations | 69 600 496 | 114 753 755 | 0 | 184 354 251 | 280 000 |
+| › 07.36 – Communiquer - CONTACT | 9 707 681 | 263 368 443 | 0 | 273 076 124 | 0 |
+| › 07.37 – Communiquer - DESCARTES | 22 278 804 | 48 423 968 | 0 | 70 702 772 | 0 |
+| › 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | 19 635 013 | 8 734 332 | 0 | 28 369 345 | 0 |
+| › 07.43 – Espace - Communiquer - Moyens de communication satellitaire | 230 058 621 | 342 778 697 | 0 | 572 837 318 | 10 925 000 |
+| › 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | 24 237 307 | 64 747 113 | 98 896 | 89 083 316 | 0 |
+| › 07.45 – Espace - Maîtrise de l'Espace | 1 224 866 | 11 023 795 | 0 | 12 248 661 | 0 |
+| › 07.46 – Espace - Commander et conduire - OMEGA | 134 591 | 43 899 185 | 0 | 44 033 776 | 0 |
+| › 07.50 – Communiquer - Transmission | 3 090 069 | 22 618 466 | 0 | 25 708 535 | 0 |
+| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | 8 223 959 | 15 463 349 | 0 | 23 687 308 | 0 |
+| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | 9 757 120 | 119 671 494 | 0 | 129 428 614 | 0 |
+| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | 45 088 512 | 220 816 873 | 12 013 | 265 917 398 | 0 |
+| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | 2 628 684 | 53 298 718 | 0 | 55 927 402 | 0 |
+| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | 29 080 548 | 60 927 466 | 0 | 90 008 014 | 150 000 |
+| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | 17 074 578 | 34 416 095 | 0 | 51 490 673 | 0 |
+| › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | 35 622 194 | 22 404 207 | 0 | 58 026 401 | 0 |
 | 08 – Projection - mobilité - soutien | 214 042 065 | 1 440 647 307 | 248 744 | 1 654 938 116 | 0 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | 7 103 191 | 225 029 137 | 0 | 232 132 328 | 0 |
-| 08.43 – Projeter les forces - Autres opérations | 46 773 532 | 120 537 630 | 0 | 167 311 162 | 0 |
-| 08.44 – Assurer la mobilité - VLTP | 6 199 847 | 39 336 481 | 0 | 45 536 328 | 0 |
-| 08.45 – Assurer la mobilité - HIL | 1 908 516 | 143 410 971 | 0 | 145 319 487 | 0 |
-| 08.46 – Assurer la mobilité - Rénovation Cougar | 421 198 | 558 332 | 0 | 979 530 | 0 |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 90 | 18 748 928 | 264 747 898 | 158 962 | 283 655 788 | 0 |
-| 08.48 – Assurer la mobilité - Autres opérations | 42 638 978 | 71 126 684 | 0 | 113 765 662 | 0 |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | 0 | 52 228 527 | 0 | 52 228 527 | 0 |
-| 08.51 – Assurer la mobilité - FTLT | 0 | 0 | 0 | 0 | 0 |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 42 686 068 | 23 152 027 | 0 | 65 838 095 | 0 |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | 47 471 999 | 346 545 608 | 0 | 394 017 607 | 0 |
-| 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | 89 808 | 153 974 012 | 89 782 | 154 153 602 | 0 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | 7 103 191 | 225 029 137 | 0 | 232 132 328 | 0 |
+| › 08.43 – Projeter les forces - Autres opérations | 46 773 532 | 120 537 630 | 0 | 167 311 162 | 0 |
+| › 08.44 – Assurer la mobilité - VLTP | 6 199 847 | 39 336 481 | 0 | 45 536 328 | 0 |
+| › 08.45 – Assurer la mobilité - HIL | 1 908 516 | 143 410 971 | 0 | 145 319 487 | 0 |
+| › 08.46 – Assurer la mobilité - Rénovation Cougar | 421 198 | 558 332 | 0 | 979 530 | 0 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | 18 748 928 | 264 747 898 | 158 962 | 283 655 788 | 0 |
+| › 08.48 – Assurer la mobilité - Autres opérations | 42 638 978 | 71 126 684 | 0 | 113 765 662 | 0 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | 0 | 52 228 527 | 0 | 52 228 527 | 0 |
+| › 08.51 – Assurer la mobilité - FTLT | 0 | 0 | 0 | 0 | 0 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 42 686 068 | 23 152 027 | 0 | 65 838 095 | 0 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | 47 471 999 | 346 545 608 | 0 | 394 017 607 | 0 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | 89 808 | 153 974 012 | 89 782 | 154 153 602 | 0 |
 | 09 – Engagement et combat | 1 272 500 582 | 3 660 777 178 | 24 427 554 | 4 957 705 314 | 93 783 058 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 36 837 833 | 7 498 186 | 0 | 44 336 019 | 0 |
-| 09.59 – Frapper à distance - RAFALE | 114 235 159 | 460 050 096 | 0 | 574 285 255 | 92 530 000 |
-| 09.61 – Frapper à distance - Autres opérations | 87 458 888 | 95 506 140 | 249 933 | 183 214 961 | 0 |
-| 09.62 – Frapper à distance - SCAF | 110 042 723 | 47 161 167 | 0 | 157 203 890 | 0 |
-| 09.63 – Frapper à distance - Porte-avions | 135 969 398 | 22 239 286 | 0 | 158 208 684 | 0 |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 5 902 930 | 2 074 406 | 0 | 7 977 336 | 0 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 11 484 560 | 158 814 066 | 4 745 116 | 175 043 742 | 0 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 17 595 773 | 22 675 736 | 0 | 40 271 509 | 0 |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | 19 077 126 | 43 698 349 | 0 | 62 775 475 | 0 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 28 902 006 | 395 111 044 | 3 925 154 | 427 938 204 | 0 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | 5 488 416 | 767 208 030 | 0 | 772 696 446 | 0 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 225 703 925 | 164 979 128 | 14 391 575 | 405 074 628 | 853 058 |
-| 09.77 – Opérer en milieu hostile - SCORPION | 305 127 432 | 753 093 198 | 0 | 1 058 220 630 | 0 |
-| 09.78 – Frapper à distance - Mirage 2000 | 35 591 543 | 54 432 257 | 0 | 90 023 800 | 0 |
-| 09.79 – Opérer en milieu hostile - Plateformes | 50 632 045 | 116 417 710 | 0 | 167 049 755 | 400 000 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 0 | 0 | 0 | 0 |
-| 09.84 – Opérer en milieu hostile - MAST-F | 9 274 608 | 28 901 473 | 947 799 | 39 123 880 | 0 |
-| 09.85 – Opérer en milieu hostile - SLAMF | 8 734 776 | 121 871 461 | 167 977 | 130 774 214 | 0 |
-| 09.86 – Opérer en milieu hostile - ATL2 | 19 231 390 | 44 134 989 | 0 | 63 366 379 | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 28 511 293 | 15 631 294 | 0 | 44 142 587 | 0 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 16 698 758 | 339 279 162 | 0 | 355 977 920 | 0 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 36 837 833 | 7 498 186 | 0 | 44 336 019 | 0 |
+| › 09.59 – Frapper à distance - RAFALE | 114 235 159 | 460 050 096 | 0 | 574 285 255 | 92 530 000 |
+| › 09.61 – Frapper à distance - Autres opérations | 87 458 888 | 95 506 140 | 249 933 | 183 214 961 | 0 |
+| › 09.62 – Frapper à distance - SCAF | 110 042 723 | 47 161 167 | 0 | 157 203 890 | 0 |
+| › 09.63 – Frapper à distance - Porte-avions | 135 969 398 | 22 239 286 | 0 | 158 208 684 | 0 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 5 902 930 | 2 074 406 | 0 | 7 977 336 | 0 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 11 484 560 | 158 814 066 | 4 745 116 | 175 043 742 | 0 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 17 595 773 | 22 675 736 | 0 | 40 271 509 | 0 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | 19 077 126 | 43 698 349 | 0 | 62 775 475 | 0 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 28 902 006 | 395 111 044 | 3 925 154 | 427 938 204 | 0 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | 5 488 416 | 767 208 030 | 0 | 772 696 446 | 0 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 225 703 925 | 164 979 128 | 14 391 575 | 405 074 628 | 853 058 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | 305 127 432 | 753 093 198 | 0 | 1 058 220 630 | 0 |
+| › 09.78 – Frapper à distance - Mirage 2000 | 35 591 543 | 54 432 257 | 0 | 90 023 800 | 0 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | 50 632 045 | 116 417 710 | 0 | 167 049 755 | 400 000 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 0 | 0 | 0 | 0 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | 9 274 608 | 28 901 473 | 947 799 | 39 123 880 | 0 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | 8 734 776 | 121 871 461 | 167 977 | 130 774 214 | 0 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | 19 231 390 | 44 134 989 | 0 | 63 366 379 | 0 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 28 511 293 | 15 631 294 | 0 | 44 142 587 | 0 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 16 698 758 | 339 279 162 | 0 | 355 977 920 | 0 |
 | 10 – Protection et sauvegarde | 178 873 089 | 519 728 843 | 972 466 | 699 574 398 | 6 748 020 |
 | › 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | 11 624 942 | 8 236 353 | 0 | 19 861 295 | 0 |
 | › 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur | 33 645 | 98 484 691 | 0 | 98 518 336 | 0 |
@@ -12111,70 +12111,70 @@ Le programme 146 conserve pour les années à venir l’objectif de 1,5 % maxim
 | › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | 82 195 000 | 0 | 0 | 82 195 000 | 0 |
 | › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | 0 | 21 705 000 | 0 | 21 705 000 | 0 |
 | 08 – Projection - mobilité - soutien | 106 212 024 | 4 340 835 454 | 609 151 | 4 447 656 629 | 0 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | 7 994 078 | 0 | 0 | 7 994 078 | 0 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | 0 | 1 713 671 | 0 | 1 713 671 | 0 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | 0 | 0 | 609 151 | 609 151 | 0 |
-| 08.43 – Projeter les forces - Autres opérations | 7 050 000 | 0 | 0 | 7 050 000 | 0 |
-| 08.43 – Projeter les forces - Autres opérations | 0 | 106 150 000 | 0 | 106 150 000 | 0 |
-| 08.44 – Assurer la mobilité - VLTP | 0 | 0 | 0 | 0 | 0 |
-| 08.44 – Assurer la mobilité - VLTP | 0 | 0 | 0 | 0 | 0 |
-| 08.45 – Assurer la mobilité - HIL | 0 | 0 | 0 | 0 | 0 |
-| 08.45 – Assurer la mobilité - HIL | 0 | 2 185 000 000 | 0 | 2 185 000 000 | 0 |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 90 | 0 | 0 | 0 | 0 | 0 |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 90 | 0 | 19 100 000 | 0 | 19 100 000 | 0 |
-| 08.48 – Assurer la mobilité - Autres opérations | 60 782 946 | 0 | 0 | 60 782 946 | 0 |
-| 08.48 – Assurer la mobilité - Autres opérations | 0 | 117 746 783 | 0 | 117 746 783 | 0 |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | 0 | 0 | 0 | 0 | 0 |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | 0 | 0 | 0 | 0 | 0 |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 30 385 000 | 0 | 0 | 30 385 000 | 0 |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 0 | 196 225 000 | 0 | 196 225 000 | 0 |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | 0 | 0 | 0 | 0 | 0 |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | 0 | 1 151 300 000 | 0 | 1 151 300 000 | 0 |
-| 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | 0 | 563 600 000 | 0 | 563 600 000 | 0 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | 7 994 078 | 0 | 0 | 7 994 078 | 0 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | 0 | 1 713 671 | 0 | 1 713 671 | 0 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | 0 | 0 | 609 151 | 609 151 | 0 |
+| › 08.43 – Projeter les forces - Autres opérations | 7 050 000 | 0 | 0 | 7 050 000 | 0 |
+| › 08.43 – Projeter les forces - Autres opérations | 0 | 106 150 000 | 0 | 106 150 000 | 0 |
+| › 08.44 – Assurer la mobilité - VLTP | 0 | 0 | 0 | 0 | 0 |
+| › 08.44 – Assurer la mobilité - VLTP | 0 | 0 | 0 | 0 | 0 |
+| › 08.45 – Assurer la mobilité - HIL | 0 | 0 | 0 | 0 | 0 |
+| › 08.45 – Assurer la mobilité - HIL | 0 | 2 185 000 000 | 0 | 2 185 000 000 | 0 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | 0 | 0 | 0 | 0 | 0 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | 0 | 19 100 000 | 0 | 19 100 000 | 0 |
+| › 08.48 – Assurer la mobilité - Autres opérations | 60 782 946 | 0 | 0 | 60 782 946 | 0 |
+| › 08.48 – Assurer la mobilité - Autres opérations | 0 | 117 746 783 | 0 | 117 746 783 | 0 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | 0 | 0 | 0 | 0 | 0 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | 0 | 0 | 0 | 0 | 0 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 30 385 000 | 0 | 0 | 30 385 000 | 0 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 0 | 196 225 000 | 0 | 196 225 000 | 0 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | 0 | 0 | 0 | 0 | 0 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | 0 | 1 151 300 000 | 0 | 1 151 300 000 | 0 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | 0 | 563 600 000 | 0 | 563 600 000 | 0 |
 | 09 – Engagement et combat | 298 839 306 | 6 137 553 194 | 47 174 162 | 6 483 566 662 | 400 000 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 0 | 0 | 0 | 0 | 0 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 0 | 0 | 0 | 0 | 0 |
-| 09.59 – Frapper à distance - RAFALE | 37 564 653 | 0 | 0 | 37 564 653 | 0 |
-| 09.59 – Frapper à distance - RAFALE | 0 | 1 408 317 167 | 0 | 1 408 317 167 | 0 |
-| 09.61 – Frapper à distance - Autres opérations | 54 845 471 | 0 | 0 | 54 845 471 | 0 |
-| 09.61 – Frapper à distance - Autres opérations | 0 | 55 921 774 | 0 | 55 921 774 | 0 |
-| 09.61 – Frapper à distance - Autres opérations | 0 | 0 | 519 362 | 519 362 | 0 |
-| 09.62 – Frapper à distance - SCAF | 0 | 0 | 0 | 0 | 0 |
-| 09.62 – Frapper à distance - SCAF | 0 | 3 000 000 000 | 0 | 3 000 000 000 | 0 |
-| 09.63 – Frapper à distance - Porte-avions | 10 499 499 | 0 | 0 | 10 499 499 | 0 |
-| 09.63 – Frapper à distance - Porte-avions | 0 | 431 900 000 | 0 | 431 900 000 | 0 |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 0 | 0 | 0 | 0 | 0 |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 0 | 0 | 0 | 0 | 0 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 0 | 0 | 0 | 0 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 0 | 0 | 0 | 0 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 0 | 0 | 0 | 0 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 0 | 0 | 0 | 0 | 0 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 0 | 0 | 0 | 0 | 0 |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | 0 | 0 | 0 | 0 | 0 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 0 | 0 | 0 | 0 | 0 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 0 | 200 000 | 0 | 200 000 | 0 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | 3 615 529 | 0 | 0 | 3 615 529 | 0 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | 0 | 428 224 063 | 0 | 428 224 063 | 0 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 130 874 028 | 0 | 0 | 130 874 028 | 0 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 0 | 164 212 658 | 0 | 164 212 658 | 0 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 0 | 0 | 46 654 800 | 46 654 800 | 0 |
-| 09.77 – Opérer en milieu hostile - SCORPION | 0 | 0 | 0 | 0 | 0 |
-| 09.77 – Opérer en milieu hostile - SCORPION | 0 | 15 000 000 | 0 | 15 000 000 | 0 |
-| 09.78 – Frapper à distance - Mirage 2000 | 47 670 126 | 0 | 0 | 47 670 126 | 0 |
-| 09.78 – Frapper à distance - Mirage 2000 | 0 | 11 917 532 | 0 | 11 917 532 | 0 |
-| 09.79 – Opérer en milieu hostile - Plateformes | 0 | 0 | 0 | 0 | 0 |
-| 09.79 – Opérer en milieu hostile - Plateformes | 0 | 101 630 000 | 0 | 101 630 000 | 400 000 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 0 | 0 | 0 | 0 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 200 000 000 | 0 | 200 000 000 | 0 |
-| 09.84 – Opérer en milieu hostile - MAST-F | 0 | 318 000 000 | 0 | 318 000 000 | 0 |
-| 09.85 – Opérer en milieu hostile - SLAMF | 0 | 0 | 0 | 0 | 0 |
-| 09.85 – Opérer en milieu hostile - SLAMF | 0 | 0 | 0 | 0 | 0 |
-| 09.85 – Opérer en milieu hostile - SLAMF | 0 | 0 | 0 | 0 | 0 |
-| 09.86 – Opérer en milieu hostile - ATL2 | 13 770 000 | 0 | 0 | 13 770 000 | 0 |
-| 09.86 – Opérer en milieu hostile - ATL2 | 0 | 1 530 000 | 0 | 1 530 000 | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 0 | 0 | 0 | 0 | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 0 | 0 | 0 | 0 | 0 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 0 | 700 000 | 0 | 700 000 | 0 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 0 | 0 | 0 | 0 | 0 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 0 | 0 | 0 | 0 | 0 |
+| › 09.59 – Frapper à distance - RAFALE | 37 564 653 | 0 | 0 | 37 564 653 | 0 |
+| › 09.59 – Frapper à distance - RAFALE | 0 | 1 408 317 167 | 0 | 1 408 317 167 | 0 |
+| › 09.61 – Frapper à distance - Autres opérations | 54 845 471 | 0 | 0 | 54 845 471 | 0 |
+| › 09.61 – Frapper à distance - Autres opérations | 0 | 55 921 774 | 0 | 55 921 774 | 0 |
+| › 09.61 – Frapper à distance - Autres opérations | 0 | 0 | 519 362 | 519 362 | 0 |
+| › 09.62 – Frapper à distance - SCAF | 0 | 0 | 0 | 0 | 0 |
+| › 09.62 – Frapper à distance - SCAF | 0 | 3 000 000 000 | 0 | 3 000 000 000 | 0 |
+| › 09.63 – Frapper à distance - Porte-avions | 10 499 499 | 0 | 0 | 10 499 499 | 0 |
+| › 09.63 – Frapper à distance - Porte-avions | 0 | 431 900 000 | 0 | 431 900 000 | 0 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 0 | 0 | 0 | 0 | 0 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 0 | 0 | 0 | 0 | 0 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 0 | 0 | 0 | 0 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 0 | 0 | 0 | 0 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 0 | 0 | 0 | 0 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 0 | 0 | 0 | 0 | 0 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 0 | 0 | 0 | 0 | 0 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | 0 | 0 | 0 | 0 | 0 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 0 | 0 | 0 | 0 | 0 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 0 | 200 000 | 0 | 200 000 | 0 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | 3 615 529 | 0 | 0 | 3 615 529 | 0 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | 0 | 428 224 063 | 0 | 428 224 063 | 0 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 130 874 028 | 0 | 0 | 130 874 028 | 0 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 0 | 164 212 658 | 0 | 164 212 658 | 0 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 0 | 0 | 46 654 800 | 46 654 800 | 0 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | 0 | 0 | 0 | 0 | 0 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | 0 | 15 000 000 | 0 | 15 000 000 | 0 |
+| › 09.78 – Frapper à distance - Mirage 2000 | 47 670 126 | 0 | 0 | 47 670 126 | 0 |
+| › 09.78 – Frapper à distance - Mirage 2000 | 0 | 11 917 532 | 0 | 11 917 532 | 0 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | 0 | 0 | 0 | 0 | 0 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | 0 | 101 630 000 | 0 | 101 630 000 | 400 000 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 0 | 0 | 0 | 0 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 200 000 000 | 0 | 200 000 000 | 0 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | 0 | 318 000 000 | 0 | 318 000 000 | 0 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | 0 | 0 | 0 | 0 | 0 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | 0 | 0 | 0 | 0 | 0 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | 0 | 0 | 0 | 0 | 0 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | 13 770 000 | 0 | 0 | 13 770 000 | 0 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | 0 | 1 530 000 | 0 | 1 530 000 | 0 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 0 | 0 | 0 | 0 | 0 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 0 | 0 | 0 | 0 | 0 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 0 | 700 000 | 0 | 700 000 | 0 |
 | 10 – Protection et sauvegarde | 48 997 016 | 1 463 943 407 | 0 | 1 512 940 423 | 0 |
 | › 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | 0 | 0 | 0 | 0 | 0 |
 | › 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | 0 | 0 | 0 | 0 | 0 |
@@ -12270,70 +12270,70 @@ Le programme 146 conserve pour les années à venir l’objectif de 1,5 % maxim
 | › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | 32 687 194 | 0 | 0 | 32 687 194 | 0 |
 | › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | 0 | 26 431 873 | 0 | 26 431 873 | 0 |
 | 08 – Projection - mobilité - soutien | 236 816 483 | 1 556 115 369 | 856 442 | 1 793 788 294 | 0 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | 11 907 965 | 0 | 0 | 11 907 965 | 0 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | 0 | 317 844 539 | 0 | 317 844 539 | 0 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) | 0 | 0 | 856 442 | 856 442 | 0 |
-| 08.43 – Projeter les forces - Autres opérations | 51 397 601 | 0 | 0 | 51 397 601 | 0 |
-| 08.43 – Projeter les forces - Autres opérations | 0 | 100 326 597 | 0 | 100 326 597 | 0 |
-| 08.44 – Assurer la mobilité - VLTP | 10 946 044 | 0 | 0 | 10 946 044 | 0 |
-| 08.44 – Assurer la mobilité - VLTP | 0 | 62 027 584 | 0 | 62 027 584 | 0 |
-| 08.45 – Assurer la mobilité - HIL | 5 151 850 | 0 | 0 | 5 151 850 | 0 |
-| 08.45 – Assurer la mobilité - HIL | 0 | 46 366 652 | 0 | 46 366 652 | 0 |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 90 | 23 215 870 | 0 | 0 | 23 215 870 | 0 |
-| 08.47 – Assurer la mobilité - Hélicoptère NH 90 | 0 | 218 819 237 | 0 | 218 819 237 | 0 |
-| 08.48 – Assurer la mobilité - Autres opérations | 44 526 461 | 0 | 0 | 44 526 461 | 0 |
-| 08.48 – Assurer la mobilité - Autres opérations | 0 | 93 903 697 | 0 | 93 903 697 | 0 |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | 6 879 926 | 0 | 0 | 6 879 926 | 0 |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | 0 | 61 919 330 | 0 | 61 919 330 | 0 |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 31 154 495 | 0 | 0 | 31 154 495 | 0 |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 0 | 49 913 679 | 0 | 49 913 679 | 0 |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | 51 636 271 | 0 | 0 | 51 636 271 | 0 |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | 0 | 477 091 624 | 0 | 477 091 624 | 0 |
-| 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | 0 | 127 902 430 | 0 | 127 902 430 | 0 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | 11 907 965 | 0 | 0 | 11 907 965 | 0 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | 0 | 317 844 539 | 0 | 317 844 539 | 0 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | 0 | 0 | 856 442 | 856 442 | 0 |
+| › 08.43 – Projeter les forces - Autres opérations | 51 397 601 | 0 | 0 | 51 397 601 | 0 |
+| › 08.43 – Projeter les forces - Autres opérations | 0 | 100 326 597 | 0 | 100 326 597 | 0 |
+| › 08.44 – Assurer la mobilité - VLTP | 10 946 044 | 0 | 0 | 10 946 044 | 0 |
+| › 08.44 – Assurer la mobilité - VLTP | 0 | 62 027 584 | 0 | 62 027 584 | 0 |
+| › 08.45 – Assurer la mobilité - HIL | 5 151 850 | 0 | 0 | 5 151 850 | 0 |
+| › 08.45 – Assurer la mobilité - HIL | 0 | 46 366 652 | 0 | 46 366 652 | 0 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | 23 215 870 | 0 | 0 | 23 215 870 | 0 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | 0 | 218 819 237 | 0 | 218 819 237 | 0 |
+| › 08.48 – Assurer la mobilité - Autres opérations | 44 526 461 | 0 | 0 | 44 526 461 | 0 |
+| › 08.48 – Assurer la mobilité - Autres opérations | 0 | 93 903 697 | 0 | 93 903 697 | 0 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | 6 879 926 | 0 | 0 | 6 879 926 | 0 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | 0 | 61 919 330 | 0 | 61 919 330 | 0 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 31 154 495 | 0 | 0 | 31 154 495 | 0 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 0 | 49 913 679 | 0 | 49 913 679 | 0 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | 51 636 271 | 0 | 0 | 51 636 271 | 0 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | 0 | 477 091 624 | 0 | 477 091 624 | 0 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | 0 | 127 902 430 | 0 | 127 902 430 | 0 |
 | 09 – Engagement et combat | 992 627 823 | 3 585 407 861 | 16 488 678 | 4 594 524 362 | 400 000 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 39 008 268 | 0 | 0 | 39 008 268 | 0 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 0 | 2 483 755 | 0 | 2 483 755 | 0 |
-| 09.59 – Frapper à distance - RAFALE | 158 199 756 | 0 | 0 | 158 199 756 | 0 |
-| 09.59 – Frapper à distance - RAFALE | 0 | 540 569 255 | 0 | 540 569 255 | 0 |
-| 09.61 – Frapper à distance - Autres opérations | 89 033 649 | 0 | 0 | 89 033 649 | 0 |
-| 09.61 – Frapper à distance - Autres opérations | 0 | 126 602 489 | 0 | 126 602 489 | 0 |
-| 09.61 – Frapper à distance - Autres opérations | 0 | 0 | 559 038 | 559 038 | 0 |
-| 09.62 – Frapper à distance - SCAF | 109 067 055 | 0 | 0 | 109 067 055 | 0 |
-| 09.62 – Frapper à distance - SCAF | 0 | 46 743 024 | 0 | 46 743 024 | 0 |
-| 09.63 – Frapper à distance - Porte-avions | 123 241 340 | 0 | 0 | 123 241 340 | 0 |
-| 09.63 – Frapper à distance - Porte-avions | 0 | 14 653 258 | 0 | 14 653 258 | 0 |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 2 428 828 | 0 | 0 | 2 428 828 | 0 |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 0 | 9 715 311 | 0 | 9 715 311 | 0 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 11 736 849 | 0 | 0 | 11 736 849 | 0 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 210 595 938 | 0 | 210 595 938 | 0 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 0 | 2 094 431 | 2 094 431 | 0 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 7 337 673 | 0 | 0 | 7 337 673 | 0 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 0 | 29 350 690 | 0 | 29 350 690 | 0 |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | 0 | 59 430 415 | 0 | 59 430 415 | 0 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 253 154 | 0 | 0 | 253 154 | 0 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 0 | 299 778 668 | 0 | 299 778 668 | 0 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | 8 186 939 | 0 | 0 | 8 186 939 | 0 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | 0 | 710 693 551 | 0 | 710 693 551 | 0 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 195 809 817 | 0 | 0 | 195 809 817 | 0 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 0 | 198 096 860 | 0 | 198 096 860 | 0 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 0 | 0 | 13 674 014 | 13 674 014 | 0 |
-| 09.77 – Opérer en milieu hostile - SCORPION | 59 000 225 | 0 | 0 | 59 000 225 | 0 |
-| 09.77 – Opérer en milieu hostile - SCORPION | 0 | 777 837 390 | 0 | 777 837 390 | 0 |
-| 09.78 – Frapper à distance - Mirage 2000 | 32 976 980 | 0 | 0 | 32 976 980 | 0 |
-| 09.78 – Frapper à distance - Mirage 2000 | 0 | 85 829 277 | 0 | 85 829 277 | 0 |
-| 09.79 – Opérer en milieu hostile - Plateformes | 57 170 665 | 0 | 0 | 57 170 665 | 0 |
-| 09.79 – Opérer en milieu hostile - Plateformes | 0 | 132 398 776 | 0 | 132 398 776 | 400 000 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 7 284 627 | 0 | 0 | 7 284 627 | 0 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 29 138 508 | 0 | 29 138 508 | 0 |
-| 09.84 – Opérer en milieu hostile - MAST-F | 0 | 1 021 871 | 0 | 1 021 871 | 0 |
-| 09.85 – Opérer en milieu hostile - SLAMF | 23 067 142 | 0 | 0 | 23 067 142 | 0 |
-| 09.85 – Opérer en milieu hostile - SLAMF | 0 | 86 465 568 | 0 | 86 465 568 | 0 |
-| 09.85 – Opérer en milieu hostile - SLAMF | 0 | 0 | 161 195 | 161 195 | 0 |
-| 09.86 – Opérer en milieu hostile - ATL2 | 20 720 923 | 0 | 0 | 20 720 923 | 0 |
-| 09.86 – Opérer en milieu hostile - ATL2 | 0 | 62 906 414 | 0 | 62 906 414 | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 48 103 933 | 0 | 0 | 48 103 933 | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 0 | 8 797 098 | 0 | 8 797 098 | 0 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 0 | 152 299 745 | 0 | 152 299 745 | 0 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 39 008 268 | 0 | 0 | 39 008 268 | 0 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 0 | 2 483 755 | 0 | 2 483 755 | 0 |
+| › 09.59 – Frapper à distance - RAFALE | 158 199 756 | 0 | 0 | 158 199 756 | 0 |
+| › 09.59 – Frapper à distance - RAFALE | 0 | 540 569 255 | 0 | 540 569 255 | 0 |
+| › 09.61 – Frapper à distance - Autres opérations | 89 033 649 | 0 | 0 | 89 033 649 | 0 |
+| › 09.61 – Frapper à distance - Autres opérations | 0 | 126 602 489 | 0 | 126 602 489 | 0 |
+| › 09.61 – Frapper à distance - Autres opérations | 0 | 0 | 559 038 | 559 038 | 0 |
+| › 09.62 – Frapper à distance - SCAF | 109 067 055 | 0 | 0 | 109 067 055 | 0 |
+| › 09.62 – Frapper à distance - SCAF | 0 | 46 743 024 | 0 | 46 743 024 | 0 |
+| › 09.63 – Frapper à distance - Porte-avions | 123 241 340 | 0 | 0 | 123 241 340 | 0 |
+| › 09.63 – Frapper à distance - Porte-avions | 0 | 14 653 258 | 0 | 14 653 258 | 0 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 2 428 828 | 0 | 0 | 2 428 828 | 0 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 0 | 9 715 311 | 0 | 9 715 311 | 0 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 11 736 849 | 0 | 0 | 11 736 849 | 0 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 210 595 938 | 0 | 210 595 938 | 0 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 0 | 2 094 431 | 2 094 431 | 0 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 7 337 673 | 0 | 0 | 7 337 673 | 0 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 0 | 29 350 690 | 0 | 29 350 690 | 0 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | 0 | 59 430 415 | 0 | 59 430 415 | 0 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 253 154 | 0 | 0 | 253 154 | 0 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 0 | 299 778 668 | 0 | 299 778 668 | 0 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | 8 186 939 | 0 | 0 | 8 186 939 | 0 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | 0 | 710 693 551 | 0 | 710 693 551 | 0 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 195 809 817 | 0 | 0 | 195 809 817 | 0 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 0 | 198 096 860 | 0 | 198 096 860 | 0 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 0 | 0 | 13 674 014 | 13 674 014 | 0 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | 59 000 225 | 0 | 0 | 59 000 225 | 0 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | 0 | 777 837 390 | 0 | 777 837 390 | 0 |
+| › 09.78 – Frapper à distance - Mirage 2000 | 32 976 980 | 0 | 0 | 32 976 980 | 0 |
+| › 09.78 – Frapper à distance - Mirage 2000 | 0 | 85 829 277 | 0 | 85 829 277 | 0 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | 57 170 665 | 0 | 0 | 57 170 665 | 0 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | 0 | 132 398 776 | 0 | 132 398 776 | 400 000 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 7 284 627 | 0 | 0 | 7 284 627 | 0 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 29 138 508 | 0 | 29 138 508 | 0 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | 0 | 1 021 871 | 0 | 1 021 871 | 0 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | 23 067 142 | 0 | 0 | 23 067 142 | 0 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | 0 | 86 465 568 | 0 | 86 465 568 | 0 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | 0 | 0 | 161 195 | 161 195 | 0 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | 20 720 923 | 0 | 0 | 20 720 923 | 0 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | 0 | 62 906 414 | 0 | 62 906 414 | 0 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 48 103 933 | 0 | 0 | 48 103 933 | 0 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 0 | 8 797 098 | 0 | 8 797 098 | 0 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 0 | 152 299 745 | 0 | 152 299 745 | 0 |
 | 10 – Protection et sauvegarde | 87 861 195 | 433 349 176 | 0 | 521 210 371 | 0 |
 | › 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | 11 907 505 | 0 | 0 | 11 907 505 | 0 |
 | › 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | 0 | 16 109 170 | 0 | 16 109 170 | 0 |
@@ -12442,45 +12442,45 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | › 08.55 – Maintenir le potentiel ami et autre - MRTT | 0 | 0 | 0 | 0 | 394 017 607 | 394 017 607 |
 | › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | 0 | 0 | 0 | 0 | 154 153 602 | 154 153 602 |
 | 09 – Engagement et combat | 0 | 5 694 904 206 | 5 694 904 206 | 0 | 4 957 705 314 | 4 957 705 314 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 0 | 0 | 0 | 0 | 44 336 019 | 44 336 019 |
-| 09.59 – Frapper à distance - RAFALE | 0 | 74 583 014 | 74 583 014 | 0 | 574 285 255 | 574 285 255 |
-| 09.61 – Frapper à distance - Autres opérations | 0 | 127 099 072 | 127 099 072 | 0 | 183 214 961 | 183 214 961 |
-| 09.62 – Frapper à distance - SCAF | 0 | 0 | 0 | 0 | 157 203 890 | 157 203 890 |
-| 09.63 – Frapper à distance - Porte-avions | 0 | 1 023 640 000 | 1 023 640 000 | 0 | 158 208 684 | 158 208 684 |
-| 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 0 | 0 | 0 | 0 | 7 977 336 | 7 977 336 |
-| 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 0 | 0 | 0 | 175 043 742 | 175 043 742 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 0 | 0 | 0 | 0 | 40 271 509 | 40 271 509 |
-| 09.71 – Opérer en milieu hostile - Evolution Exocet | 0 | 0 | 0 | 0 | 62 775 475 | 62 775 475 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 0 | 27 400 000 | 27 400 000 | 0 | 427 938 204 | 427 938 204 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | 0 | 497 695 627 | 497 695 627 | 0 | 772 696 446 | 772 696 446 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 0 | 392 754 162 | 392 754 162 | 0 | 405 074 628 | 405 074 628 |
-| 09.77 – Opérer en milieu hostile - SCORPION | 0 | 3 020 500 000 | 3 020 500 000 | 0 | 1 058 220 630 | 1 058 220 630 |
-| 09.78 – Frapper à distance - Mirage 2000 | 0 | 70 132 331 | 70 132 331 | 0 | 90 023 800 | 90 023 800 |
-| 09.79 – Opérer en milieu hostile - Plateformes | 0 | 203 900 000 | 203 900 000 | 0 | 167 049 755 | 167 049 755 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 0 | 0 | 0 | 0 | 0 |
-| 09.84 – Opérer en milieu hostile - MAST-F | 0 | 240 000 000 | 240 000 000 | 0 | 39 123 880 | 39 123 880 |
-| 09.85 – Opérer en milieu hostile - SLAMF | 0 | 4 200 000 | 4 200 000 | 0 | 130 774 214 | 130 774 214 |
-| 09.86 – Opérer en milieu hostile - ATL2 | 0 | 13 000 000 | 13 000 000 | 0 | 63 366 379 | 63 366 379 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 0 | 0 | 0 | 0 | 44 142 587 | 44 142 587 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 0 | 0 | 0 | 0 | 355 977 920 | 355 977 920 |
+| › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 0 | 0 | 0 | 0 | 44 336 019 | 44 336 019 |
+| › 09.59 – Frapper à distance - RAFALE | 0 | 74 583 014 | 74 583 014 | 0 | 574 285 255 | 574 285 255 |
+| › 09.61 – Frapper à distance - Autres opérations | 0 | 127 099 072 | 127 099 072 | 0 | 183 214 961 | 183 214 961 |
+| › 09.62 – Frapper à distance - SCAF | 0 | 0 | 0 | 0 | 157 203 890 | 157 203 890 |
+| › 09.63 – Frapper à distance - Porte-avions | 0 | 1 023 640 000 | 1 023 640 000 | 0 | 158 208 684 | 158 208 684 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 0 | 0 | 0 | 0 | 7 977 336 | 7 977 336 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | 0 | 0 | 0 | 0 | 175 043 742 | 175 043 742 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 0 | 0 | 0 | 0 | 40 271 509 | 40 271 509 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | 0 | 0 | 0 | 0 | 62 775 475 | 62 775 475 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 0 | 27 400 000 | 27 400 000 | 0 | 427 938 204 | 427 938 204 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | 0 | 497 695 627 | 497 695 627 | 0 | 772 696 446 | 772 696 446 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 0 | 392 754 162 | 392 754 162 | 0 | 405 074 628 | 405 074 628 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | 0 | 3 020 500 000 | 3 020 500 000 | 0 | 1 058 220 630 | 1 058 220 630 |
+| › 09.78 – Frapper à distance - Mirage 2000 | 0 | 70 132 331 | 70 132 331 | 0 | 90 023 800 | 90 023 800 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | 0 | 203 900 000 | 203 900 000 | 0 | 167 049 755 | 167 049 755 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | 0 | 240 000 000 | 240 000 000 | 0 | 39 123 880 | 39 123 880 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | 0 | 4 200 000 | 4 200 000 | 0 | 130 774 214 | 130 774 214 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | 0 | 13 000 000 | 13 000 000 | 0 | 63 366 379 | 63 366 379 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 0 | 0 | 0 | 0 | 44 142 587 | 44 142 587 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 0 | 0 | 0 | 0 | 355 977 920 | 355 977 920 |
 | 10 – Protection et sauvegarde | 0 | 841 685 614 | 841 685 614 | 0 | 699 574 398 | 699 574 398 |
-| 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | 0 | 0 | 0 | 0 | 19 861 295 | 19 861 295 |
-| 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur | 0 | 0 | 0 | 0 | 98 518 336 | 98 518 336 |
-| 10.76 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Missiles | 0 | 15 000 000 | 15 000 000 | 0 | 194 619 237 | 194 619 237 |
-| 10.77 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - AVSIMAR | 0 | 3 165 000 | 3 165 000 | 0 | 92 031 506 | 92 031 506 |
-| 10.79 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Autres opérations | 0 | 50 198 614 | 50 198 614 | 0 | 51 985 691 | 51 985 691 |
-| 10.80 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens – Alerte Avancée | 0 | 0 | 0 | 0 | 0 | 0 |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | 0 | 501 200 000 | 501 200 000 | 0 | 139 953 035 | 139 953 035 |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | 0 | 77 122 000 | 77 122 000 | 0 | 76 407 435 | 76 407 435 |
-| 10.87 – Assurer la protection de l'homme - e-SAN | 0 | 8 000 000 | 8 000 000 | 0 | 2 213 316 | 2 213 316 |
-| 10.88 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - BALLASTIERES | 0 | 117 000 000 | 117 000 000 | 0 | 989 033 | 989 033 |
-| 10.89 – Assurer la protection des forces et des sites - LAD | 0 | 70 000 000 | 70 000 000 | 0 | 22 995 514 | 22 995 514 |
+| › 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA | 0 | 0 | 0 | 0 | 19 861 295 | 19 861 295 |
+| › 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur | 0 | 0 | 0 | 0 | 98 518 336 | 98 518 336 |
+| › 10.76 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Missiles | 0 | 15 000 000 | 15 000 000 | 0 | 194 619 237 | 194 619 237 |
+| › 10.77 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - AVSIMAR | 0 | 3 165 000 | 3 165 000 | 0 | 92 031 506 | 92 031 506 |
+| › 10.79 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Autres opérations | 0 | 50 198 614 | 50 198 614 | 0 | 51 985 691 | 51 985 691 |
+| › 10.80 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens – Alerte Avancée | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | 0 | 501 200 000 | 501 200 000 | 0 | 139 953 035 | 139 953 035 |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | 0 | 77 122 000 | 77 122 000 | 0 | 76 407 435 | 76 407 435 |
+| › 10.87 – Assurer la protection de l'homme - e-SAN | 0 | 8 000 000 | 8 000 000 | 0 | 2 213 316 | 2 213 316 |
+| › 10.88 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - BALLASTIERES | 0 | 117 000 000 | 117 000 000 | 0 | 989 033 | 989 033 |
+| › 10.89 – Assurer la protection des forces et des sites - LAD | 0 | 70 000 000 | 70 000 000 | 0 | 22 995 514 | 22 995 514 |
 | 11 – Préparation et conduite des opérations d'armement | 0 | 246 381 722 | 246 381 722 | 0 | 217 207 998 | 217 207 998 |
-| 11.89 – Fonctionnement et soutien DGA | 0 | 74 596 232 | 74 596 232 | 0 | 69 087 754 | 69 087 754 |
-| 11.90 – Investissements pour les opérations d'armement | 0 | 171 785 490 | 171 785 490 | 0 | 148 120 244 | 148 120 244 |
+| › 11.89 – Fonctionnement et soutien DGA | 0 | 74 596 232 | 74 596 232 | 0 | 69 087 754 | 69 087 754 |
+| › 11.90 – Investissements pour les opérations d'armement | 0 | 171 785 490 | 171 785 490 | 0 | 148 120 244 | 148 120 244 |
 | 12 – Parts étrangères et programmes civils | 0 | 0 | 0 | 0 | 0 | 0 |
-| 12.96 – Parts étrangères | 0 | 0 | 0 | 0 | 0 | 0 |
-| 12.97 – Programmes civils | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 12.96 – Parts étrangères | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 12.97 – Programmes civils | 0 | 0 | 0 | 0 | 0 | 0 |
 | Total | 0 | 17 087 541 038 | 17 087 541 038 | 0 | 14 503 558 864 | 14 503 558 864 |
 <!-- /tableau -->
 

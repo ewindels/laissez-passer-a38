@@ -338,53 +338,53 @@ Nombre de tués Nb 3 331 Non déterminé
 | + | PLF 2027 | 3 297 776 377 | \+4,10 % |  | 3 297 776 377 | \+4,10 % |  |
 | 06 – Commandement, ressources humaines et logistique | LFI 2026 | 3 204 716 118 |  | 114 931 762 | 2 753 051 709 |  | 131 222 416 |
 | + | PLF 2027 | 3 111 714 264 | -2,90 % | 80 999 133 | 2 771 797 250 | \+0,68 % | 101 832 051 |
-| 06-01 – Fonctionnement courant des services | LFI 2026 | 359 246 072 |  | 67 618 254 | 352 975 209 |  | 67 618 254 |
+| › 06-01 – Fonctionnement courant des services | LFI 2026 | 359 246 072 |  | 67 618 254 | 352 975 209 |  | 67 618 254 |
 | + | PLF 2027 | 478 377 841 | \+33,16 % | 33 844 926 | 355 733 644 | \+0,78 % | 33 844 926 |
-| 06-02 – Action sociale | LFI 2026 | 35 849 580 |  | 500 000 | 34 971 427 |  | 500 000 |
+| › 06-02 – Action sociale | LFI 2026 | 35 849 580 |  | 500 000 | 34 971 427 |  | 500 000 |
 | + | PLF 2027 | 35 849 580 |  | 1 000 000 | 34 971 427 |  | 1 000 000 |
-| 06-03 – Immobilier | LFI 2026 | 702 046 853 |  | 21 400 000 | 535 541 774 |  | 37 690 654 |
+| › 06-03 – Immobilier | LFI 2026 | 702 046 853 |  | 21 400 000 | 535 541 774 |  | 37 690 654 |
 | + | PLF 2027 | 657 805 194 | -6,30 % | 4 093 769 | 548 410 644 | \+2,40 % | 24 926 687 |
-| 06-05 – Système d'information et de communication | LFI 2026 | 629 070 167 |  | 2 147 838 | 351 296 193 |  | 2 147 838 |
+| › 06-05 – Système d'information et de communication | LFI 2026 | 629 070 167 |  | 2 147 838 | 351 296 193 |  | 2 147 838 |
 | + | PLF 2027 | 441 304 421 | -29,85 % | 19 821 681 | 348 976 193 | -0,66 % | 19 821 681 |
-| 06-07 – Soutien (autres dépenses) | LFI 2026 | 789 546 988 |  |  | 789 546 988 |  |  |
+| › 06-07 – Soutien (autres dépenses) | LFI 2026 | 789 546 988 |  |  | 789 546 988 |  |  |
 | + | PLF 2027 | 797 435 177 | \+1,00 % |  | 797 435 177 | \+1,00 % |  |
-| 06-08 – Soutien (autres dépenses) - Administration centrale et cabinets | LFI 2026 | 192 041 429 |  |  | 192 041 429 |  |  |
+| › 06-08 – Soutien (autres dépenses) - Administration centrale et cabinets | LFI 2026 | 192 041 429 |  |  | 192 041 429 |  |  |
 | + | PLF 2027 | 192 921 476 | \+0,46 % |  | 192 921 476 | \+0,46 % |  |
-| 06-09 – Moyens mobiles | LFI 2026 | 263 562 614 |  | 13 514 510 | 246 160 683 |  | 13 514 510 |
+| › 06-09 – Moyens mobiles | LFI 2026 | 263 562 614 |  | 13 514 510 | 246 160 683 |  | 13 514 510 |
 | + | PLF 2027 | 274 591 328 | \+4,18 % | 13 110 096 | 250 360 683 | \+1,71 % | 13 110 096 |
-| 06-10 – Équipements | LFI 2026 | 159 579 586 |  | 9 751 160 | 176 745 177 |  | 9 751 160 |
+| › 06-10 – Équipements | LFI 2026 | 159 579 586 |  | 9 751 160 | 176 745 177 |  | 9 751 160 |
 | + | PLF 2027 | 154 586 418 | -3,13 % | 9 128 661 | 164 145 177 | -7,13 % | 9 128 661 |
-| 06-11 – Subventions et contributions aux opérateurs | LFI 2026 | 73 772 829 |  |  | 73 772 829 |  |  |
+| › 06-11 – Subventions et contributions aux opérateurs | LFI 2026 | 73 772 829 |  |  | 73 772 829 |  |  |
 | + | PLF 2027 | 78 842 829 | \+6,87 % |  | 78 842 829 | \+6,87 % |  |
 | 152 – Gendarmerie nationale | LFI 2026 | 11 122 701 534 |  | 274 599 277 | 11 054 908 790 |  | 274 599 277 |
 | + | PLF 2027 | 12 451 940 379 | \+11,95 % | 295 473 045 | 11 314 541 261 | \+2,35 % | 295 473 045 |
 | 01 – Ordre et sécurité publics | LFI 2026 | 4 242 221 211 |  |  | 4 242 221 211 |  |  |
 | + | PLF 2027 | 4 093 597 550 | -3,50 % |  | 4 093 597 550 | -3,50 % |  |
-| 01-01 – Ordre et sécurité publics - hors administration centrale et cabinet | LFI 2026 | 4 224 716 481 |  |  | 4 224 716 481 |  |  |
+| › 01-01 – Ordre et sécurité publics - hors administration centrale et cabinet | LFI 2026 | 4 224 716 481 |  |  | 4 224 716 481 |  |  |
 | + | PLF 2027 | 4 076 847 155 | -3,50 % |  | 4 076 847 155 | -3,50 % |  |
-| 01-02 – Ordre et sécurité publics - administration centrale et cabinet | LFI 2026 | 17 504 730 |  |  | 17 504 730 |  |  |
+| › 01-02 – Ordre et sécurité publics - administration centrale et cabinet | LFI 2026 | 17 504 730 |  |  | 17 504 730 |  |  |
 | + | PLF 2027 | 16 750 395 | -4,31 % |  | 16 750 395 | -4,31 % |  |
 | 02 – Sécurité routière | LFI 2026 | 834 536 133 |  |  | 834 536 133 |  |  |
 | + | PLF 2027 | 878 640 946 | \+5,28 % |  | 878 640 946 | \+5,28 % |  |
-| 02-01 – Sécurité routière - hors administration centrale et cabinet | LFI 2026 | 833 184 794 |  |  | 833 184 794 |  |  |
+| › 02-01 – Sécurité routière - hors administration centrale et cabinet | LFI 2026 | 833 184 794 |  |  | 833 184 794 |  |  |
 | + | PLF 2027 | 876 963 573 | \+5,25 % |  | 876 963 573 | \+5,25 % |  |
-| 02-02 – Sécurité routière - administration centrale et cabinet | LFI 2026 | 1 351 339 |  |  | 1 351 339 |  |  |
+| › 02-02 – Sécurité routière - administration centrale et cabinet | LFI 2026 | 1 351 339 |  |  | 1 351 339 |  |  |
 | + | PLF 2027 | 1 677 373 | \+24,13 % |  | 1 677 373 | \+24,13 % |  |
 | 03 – Missions de police judiciaire et concours à la justice | LFI 2026 | 2 693 111 689 |  |  | 2 693 111 689 |  |  |
 | + | PLF 2027 | 2 842 606 290 | \+5,55 % |  | 2 842 606 290 | \+5,55 % |  |
-| 03-01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | LFI 2026 | 2 682 365 177 |  |  | 2 682 365 177 |  |  |
+| › 03-01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | LFI 2026 | 2 682 365 177 |  |  | 2 682 365 177 |  |  |
 | + | PLF 2027 | 2 831 923 148 | \+5,58 % |  | 2 831 923 148 | \+5,58 % |  |
-| 03-02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | LFI 2026 | 10 746 512 |  |  | 10 746 512 |  |  |
+| › 03-02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | LFI 2026 | 10 746 512 |  |  | 10 746 512 |  |  |
 | + | PLF 2027 | 10 683 142 | -0,59 % |  | 10 683 142 | -0,59 % |  |
 | 04 – Commandement, ressources humaines et logistique | LFI 2026 | 3 181 344 900 |  | 274 599 277 | 3 113 552 156 |  | 274 599 277 |
 | + | PLF 2027 | 4 420 567 567 | \+38,95 % | 295 473 045 | 3 283 168 449 | \+5,45 % | 295 473 045 |
-| 04-01 – Commandement, ressources humaines et logistique | LFI 2026 | 3 046 989 269 |  | 274 599 277 | 2 979 196 525 |  | 274 599 277 |
+| › 04-01 – Commandement, ressources humaines et logistique | LFI 2026 | 3 046 989 269 |  | 274 599 277 | 2 979 196 525 |  | 274 599 277 |
 | + | PLF 2027 | 4 280 808 476 | \+40,49 % | 295 473 045 | 3 143 409 358 | \+5,51 % | 295 473 045 |
-| 04-02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | LFI 2026 | 134 355 631 |  |  | 134 355 631 |  |  |
+| › 04-02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | LFI 2026 | 134 355 631 |  |  | 134 355 631 |  |  |
 | + | PLF 2027 | 139 759 091 | \+4,02 % |  | 139 759 091 | \+4,02 % |  |
 | 05 – Exercice des missions militaires | LFI 2026 | 171 487 601 |  |  | 171 487 601 |  |  |
 | + | PLF 2027 | 216 528 026 | \+26,26 % |  | 216 528 026 | \+26,26 % |  |
-| 05-01 – Exercice des missions militaires - hors administration centrale et cabinet | LFI 2026 | 171 487 601 |  |  | 171 487 601 |  |  |
+| › 05-01 – Exercice des missions militaires - hors administration centrale et cabinet | LFI 2026 | 171 487 601 |  |  | 171 487 601 |  |  |
 | + | PLF 2027 | 216 528 026 | \+26,26 % |  | 216 528 026 | \+26,26 % |  |
 | 207 – Sécurité et éducation routières | LFI 2026 | 78 622 634 |  | 120 000 | 77 115 152 |  | 120 000 |
 | + | PLF 2027 | 78 622 634 |  | 290 000 | 77 115 152 |  | 290 000 |

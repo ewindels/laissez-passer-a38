@@ -166,25 +166,25 @@ Les indicateurs retenus pour la performance de la mission sont sélectionnés po
 | + | PLF 2026 | 2 344 941 598 | \+13,16 % |  | 2 344 941 598 | \+13,16 % |  |
 | 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2025 | 16 530 021 000 |  |  | 16 530 021 000 |  |  |
 | + | PLF 2026 | 14 314 316 000 | -13,40 % |  | 14 314 316 000 | -13,40 % |  |
-| 13-01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | LFI 2025 | 2 700 000 000 |  |  | 2 700 000 000 |  |  |
+| › 13-01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | LFI 2025 | 2 700 000 000 |  |  | 2 700 000 000 |  |  |
 | + | PLF 2026 | 2 700 000 000 |  |  | 2 700 000 000 |  |  |
-| 13-02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | LFI 2025 | 1 300 088 000 |  |  | 1 300 088 000 |  |  |
+| › 13-02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | LFI 2025 | 1 300 088 000 |  |  | 1 300 088 000 |  |  |
 | + | PLF 2026 | 1 300 000 000 | -0,01 % |  | 1 300 000 000 | -0,01 % |  |
-| 13-03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | LFI 2025 | 3 299 002 000 |  |  | 3 299 002 000 |  |  |
+| › 13-03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | LFI 2025 | 3 299 002 000 |  |  | 3 299 002 000 |  |  |
 | + | PLF 2026 | 1 948 600 000 | -40,93 % |  | 1 948 600 000 | -40,93 % |  |
-| 13-04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2025 | 3 355 000 000 |  |  | 3 355 000 000 |  |  |
+| › 13-04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2025 | 3 355 000 000 |  |  | 3 355 000 000 |  |  |
 | + | PLF 2026 | 3 339 000 000 | -0,48 % |  | 3 339 000 000 | -0,48 % |  |
-| 13-05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | LFI 2025 | 999 999 000 |  |  | 999 999 000 |  |  |
+| › 13-05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | LFI 2025 | 999 999 000 |  |  | 999 999 000 |  |  |
 | + | PLF 2026 | 500 000 000 | -50,00 % |  | 500 000 000 | -50,00 % |  |
-| 13-06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2025 | 950 000 000 |  |  | 950 000 000 |  |  |
+| › 13-06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2025 | 950 000 000 |  |  | 950 000 000 |  |  |
 | + | PLF 2026 | 1 463 716 000 | \+54,08 % |  | 1 463 716 000 | \+54,08 % |  |
-| 13-07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | LFI 2025 | 3 216 932 000 |  |  | 3 216 932 000 |  |  |
+| › 13-07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | LFI 2025 | 3 216 932 000 |  |  | 3 216 932 000 |  |  |
 | + | PLF 2026 | 2 526 000 000 | -21,48 % |  | 2 526 000 000 | -21,48 % |  |
-| 13-08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de débets | LFI 2025 | 609 000 000 |  |  | 609 000 000 |  |  |
+| › 13-08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de débets | LFI 2025 | 609 000 000 |  |  | 609 000 000 |  |  |
 | + | PLF 2026 | 387 000 000 | -36,45 % |  | 387 000 000 | -36,45 % |  |
-| 13-09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2025 | 100 000 000 |  |  | 100 000 000 |  |  |
+| › 13-09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2025 | 100 000 000 |  |  | 100 000 000 |  |  |
 | + | PLF 2026 | 100 000 000 |  |  | 100 000 000 |  |  |
-| 13-10 – Apurement comptable relatif à la mise en œuvre de l'article 148 du GBCP | PLF 2026 | 50 000 000 |  |  | 50 000 000 |  |  |
+| › 13-10 – Apurement comptable relatif à la mise en œuvre de l'article 148 du GBCP | PLF 2026 | 50 000 000 |  |  | 50 000 000 |  |  |
 | 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | LFI 2025 | 4 728 824 991 |  |  | 4 728 824 991 |  |  |
 | + | PLF 2026 | 4 618 000 000 | -2,34 % |  | 4 618 000 000 | -2,34 % |  |
 | 01 – Contribution économique territoriale et autres impôts économiques | LFI 2025 | 1 421 999 991 |  |  | 1 421 999 991 |  |  |

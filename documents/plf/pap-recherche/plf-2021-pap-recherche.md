@@ -12258,10 +12258,10 @@ Dans le cadre de sa mission d’appui aux autorités et aux services de l’Éta
 | › 14.06 – Hélicoptères | 0 | 0 | 0 | 0 | 0 |
 | › 15 – Charges nucléaires de long terme des installations du CEA | 740 000 000 | 0 | 0 | 740 000 000 | 0 |
 | › 16 – Recherche dans le domaine de l'énergie nucléaire | 450 862 695 | 0 | 0 | 450 862 695 | 0 |
-| › 16.01 – Soutien aux activités nucléaires du CEA | 450 862 695 | 0 | 0 | 450 862 695 | 0 |
+| ›› 16.01 – Soutien aux activités nucléaires du CEA | 450 862 695 | 0 | 0 | 450 862 695 | 0 |
 | › 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 173 745 232 | 0 | 0 | 173 745 232 | 0 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 51 000 000 | 0 | 0 | 51 000 000 | 0 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 122 745 232 | 0 | 0 | 122 745 232 | 0 |
+| ›› 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 51 000 000 | 0 | 0 | 51 000 000 | 0 |
+| ›› 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 122 745 232 | 0 | 0 | 122 745 232 | 0 |
 | Total | 1 630 849 141 | 96 771 660 | 30 750 320 | 1 758 371 121 | 0 |
 <!-- /tableau -->
 

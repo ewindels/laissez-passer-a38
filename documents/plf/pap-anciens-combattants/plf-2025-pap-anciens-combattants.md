@@ -216,9 +216,9 @@ Enfin, le PLF 2025 porte une politique de mémoire ambitieuse, qui permettra en 
 | + | PLF 2025 | 85 354 059 | -3,16 % |  | 85 354 059 | -3,16 % |  |
 | 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | LFI 2024 | 40 092 802 |  |  | 40 092 802 |  |  |
 | + | PLF 2025 | 38 782 839 | -3,27 % |  | 38 782 839 | -3,27 % |  |
-| 01-01 – Indemnisation des victimes de spoliations | LFI 2024 | 10 800 846 |  |  | 10 800 846 |  |  |
+| › 01-01 – Indemnisation des victimes de spoliations | LFI 2024 | 10 800 846 |  |  | 10 800 846 |  |  |
 | + | PLF 2025 | 11 223 071 | \+3,91 % |  | 11 223 071 | \+3,91 % |  |
-| 01-02 – Indemnisation des victimes d'actes antisémites | LFI 2024 | 29 291 956 |  |  | 29 291 956 |  |  |
+| › 01-02 – Indemnisation des victimes d'actes antisémites | LFI 2024 | 29 291 956 |  |  | 29 291 956 |  |  |
 | + | PLF 2025 | 27 559 768 | -5,91 % |  | 27 559 768 | -5,91 % |  |
 | 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | LFI 2024 | 48 048 033 |  |  | 48 048 033 |  |  |
 | + | PLF 2025 | 46 571 220 | -3,07 % |  | 46 571 220 | -3,07 % |  |

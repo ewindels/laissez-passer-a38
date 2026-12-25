@@ -1669,9 +1669,9 @@ Exécution par action et sous-action en hors titre 2
 | + |  |  |  |  | 1,72 | 0,41 |  |  |
 | 07 Réseau diplomatique | 207,79 | 212,91 | 197,53 | 195,66 | - | - | -4,9% | -8,1% |
 | + |  |  |  |  | 10,26 | 17,25 |  |  |
-| 07-01 Fonctionnement du réseau diplomatique MEAE | 201,57 | 206,67 | 190,94 | 189,16 | - | - | -5,3% | -8,5% |
+| › 07-01 Fonctionnement du réseau diplomatique MEAE | 201,57 | 206,67 | 190,94 | 189,16 | - | - | -5,3% | -8,5% |
 | + |  |  |  |  | 10,63 | 17,51 |  |  |
-| 07-03 Fonctionnement du réseau diplomatique hors | 6,22 | 6,24 | 6,59 | 6,50 |  |  | 5,9% | 4,2% |
+| › 07-03 Fonctionnement du réseau diplomatique hors | 6,22 | 6,24 | 6,59 | 6,50 |  |  | 5,9% | 4,2% |
 | + |  |  |  |  | 0,37 | 0,26 |  |  |
 | MEAE |  |  |  |  |  |  |  |  |
 | Programme 151 | 131,75 | 131,68 | 170,65 | 170,67 | 38,90 | 38,99 | 29,5% | 29,6% |
@@ -1689,9 +1689,9 @@ Exécution par action et sous-action en hors titre 2
 | › 02-02 Frais de scolarité | - | - | 0,00 | 0,00 | 0,00 | 0,00 |  |  |
 | 03 Instruction des demandes de visas | 0,36 | 0,35 | 0,18 | 0,15 | - | - | - | - |
 | + |  |  |  |  | 0,18 | 0,20 | 50,0% | 57,1% |
-| 03-01 Fourniture de services administratifs | 0,06 | 0,06 | 0,01 | 0,01 | - | - | - | - |
+| › 03-01 Fourniture de services administratifs | 0,06 | 0,06 | 0,01 | 0,01 | - | - | - | - |
 | + |  |  |  |  | 0,05 | 0,05 | 83,3% | 83,3% |
-| 03-03 Introduction de la biométrie et lutte contre la | 0,29 | 0,29 | 0,16 | 0,14 | - | - | - | - |
+| › 03-03 Introduction de la biométrie et lutte contre la | 0,29 | 0,29 | 0,16 | 0,14 | - | - | - | - |
 | + |  |  |  |  | 0,13 | 0,15 | 44,8% | 51,7% |
 | fraude |  |  |  |  |  |  |  |  |
 | Programme 185 | 618,87 | 618,91 | 688,02 | 688,14 | 69,15 | 69,23 | 11,2% | 11,2% |

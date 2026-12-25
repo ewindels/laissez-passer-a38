@@ -563,48 +563,48 @@ Entre 1990 et 2023, les émissions de gaz à effet de serre brutes en France (ho
 | 345 – Service public de l'énergie | LFI 2024 | 5 539 000 000 |  |  | 4 884 000 000 |  |  |
 | + | PLF 2025 | 7 331 000 000 | \+32,35 % |  | 6 663 500 000 | \+36,44 % |  |
 | 09 – Soutien aux énergies renouvelables électriques en métropole continentale | PLF 2025 | 4 235 590 756 |  |  | 4 235 590 756 |  |  |
-| 09-01 – Eolien terrestre | PLF 2025 | 226 973 498 |  |  | 226 973 498 |  |  |
-| 09-02 – Eolien en mer | PLF 2025 | 592 192 487 |  |  | 592 192 487 |  |  |
-| 09-03 – Solaire photovoltaïque | PLF 2025 | 2 803 677 360 |  |  | 2 803 677 360 |  |  |
-| 09-04 – Bio-énergies | PLF 2025 | 569 430 325 |  |  | 569 430 325 |  |  |
-| 09-05 – Autres énergies | PLF 2025 | 43 317 086 |  |  | 43 317 086 |  |  |
+| › 09-01 – Eolien terrestre | PLF 2025 | 226 973 498 |  |  | 226 973 498 |  |  |
+| › 09-02 – Eolien en mer | PLF 2025 | 592 192 487 |  |  | 592 192 487 |  |  |
+| › 09-03 – Solaire photovoltaïque | PLF 2025 | 2 803 677 360 |  |  | 2 803 677 360 |  |  |
+| › 09-04 – Bio-énergies | PLF 2025 | 569 430 325 |  |  | 569 430 325 |  |  |
+| › 09-05 – Autres énergies | PLF 2025 | 43 317 086 |  |  | 43 317 086 |  |  |
 | 10 – Soutien à l'injection de biométhane | LFI 2024 | 875 509 601 |  |  | 875 509 601 |  |  |
 | + | PLF 2025 | 1 181 467 408 | \+34,95 % |  | 1 181 467 408 | \+34,95 % |  |
-| 10-01 – Soutien à l'injection de biométhane | LFI 2024 | 875 509 601 |  |  | 875 509 601 |  |  |
+| › 10-01 – Soutien à l'injection de biométhane | LFI 2024 | 875 509 601 |  |  | 875 509 601 |  |  |
 | + | PLF 2025 | 1 181 467 408 | \+34,95 % |  | 1 181 467 408 | \+34,95 % |  |
 | 11 – Soutien dans les zones non interconnectées au réseau métropolitain | LFI 2024 | 2 236 439 679 |  |  | 2 236 439 679 |  |  |
 | + | PLF 2025 | 70 000 000 | -96,87 % |  | 70 000 000 | -96,87 % |  |
-| 11-01 – Soutien à la transition énergétique dans les ZNI | LFI 2024 | 1 054 139 679 |  |  | 1 054 139 679 |  |  |
+| › 11-01 – Soutien à la transition énergétique dans les ZNI | LFI 2024 | 1 054 139 679 |  |  | 1 054 139 679 |  |  |
 | + | PLF 2025 | 35 000 000 | -96,68 % |  | 35 000 000 | -96,68 % |  |
-| 11-02 – Mécanismes de solidarité avec les ZNI | LFI 2024 | 1 182 300 000 |  |  | 1 182 300 000 |  |  |
+| › 11-02 – Mécanismes de solidarité avec les ZNI | LFI 2024 | 1 182 300 000 |  |  | 1 182 300 000 |  |  |
 | + | PLF 2025 | 35 000 000 | -97,04 % |  | 35 000 000 | -97,04 % |  |
 | 12 – Soutien à la cogénération au gaz naturel et autres moyens thermiques | LFI 2024 | 80 463 808 |  |  | 80 463 808 |  |  |
 | + | PLF 2025 | 588 097 356 | \+630,88 % |  | 588 097 356 | \+630,88 % |  |
-| 12-01 – Soutien à la cogénération au gaz naturel et autres moyens thermiques | LFI 2024 | 80 463 808 |  |  | 80 463 808 |  |  |
+| › 12-01 – Soutien à la cogénération au gaz naturel et autres moyens thermiques | LFI 2024 | 80 463 808 |  |  | 80 463 808 |  |  |
 | + | PLF 2025 | 588 097 356 | \+630,88 % |  | 588 097 356 | \+630,88 % |  |
 | 13 – Soutien aux effacements de consommation | LFI 2024 | 63 000 000 |  |  | 63 000 000 |  |  |
 | + | PLF 2025 | 187 000 000 | \+196,83 % |  | 187 000 000 | \+196,83 % |  |
-| 13-01 – Soutien aux effacements | LFI 2024 | 63 000 000 |  |  | 63 000 000 |  |  |
+| › 13-01 – Soutien aux effacements | LFI 2024 | 63 000 000 |  |  | 63 000 000 |  |  |
 | + | PLF 2025 | 187 000 000 | \+196,83 % |  | 187 000 000 | \+196,83 % |  |
 | 14 – Dispositions sociales pour les consommateurs en situation de précarité énergétique | LFI 2024 | 44 923 343 |  |  | 44 923 343 |  |  |
 | + | PLF 2025 | 39 762 265 | -11,49 % |  | 39 762 265 | -11,49 % |  |
-| 14-01 – Compensation des versements au fond de solidarité logement | LFI 2024 | 26 723 343 |  |  | 26 723 343 |  |  |
+| › 14-01 – Compensation des versements au fond de solidarité logement | LFI 2024 | 26 723 343 |  |  | 26 723 343 |  |  |
 | + | PLF 2025 | 26 453 706 | -1,01 % |  | 26 453 706 | -1,01 % |  |
-| 14-02 – Dispositif d'affichage déporté de la consommation d'énergie | LFI 2024 | 11 700 000 |  |  | 11 700 000 |  |  |
+| › 14-02 – Dispositif d'affichage déporté de la consommation d'énergie | LFI 2024 | 11 700 000 |  |  | 11 700 000 |  |  |
 | + | PLF 2025 | 6 075 530 | -48,07 % |  | 6 075 530 | -48,07 % |  |
-| 14-03 – Autres dispositifs de lutte contre la précarité énergétique | LFI 2024 | 6 500 000 |  |  | 6 500 000 |  |  |
+| › 14-03 – Autres dispositifs de lutte contre la précarité énergétique | LFI 2024 | 6 500 000 |  |  | 6 500 000 |  |  |
 | + | PLF 2025 | 7 233 029 | \+11,28 % |  | 7 233 029 | \+11,28 % |  |
 | 15 – Frais divers | LFI 2024 | 404 922 | -100,00 % |  | 404 922 | -100,00 % |  |
-| 15-02 – Frais d'intermédiation | LFI 2024 | 404 922 | -100,00 % |  | 404 922 | -100,00 % |  |
+| › 15-02 – Frais d'intermédiation | LFI 2024 | 404 922 | -100,00 % |  | 404 922 | -100,00 % |  |
 | 17 – Mesures exceptionnelles de protection des consommateurs | LFI 2024 | 1 558 258 647 |  |  | 1 558 258 647 |  |  |
 | + | PLF 2025 | 336 582 215 | -78,40 % |  | 336 582 215 | -78,40 % |  |
-| 17-01 – Mesures à destination des consommateurs d'électricité | LFI 2024 | 1 258 258 647 |  |  | 1 258 258 647 |  |  |
+| › 17-01 – Mesures à destination des consommateurs d'électricité | LFI 2024 | 1 258 258 647 |  |  | 1 258 258 647 |  |  |
 | + | PLF 2025 | 222 315 739 | -82,33 % |  | 222 315 739 | -82,33 % |  |
-| 17-02 – Mesures à destination des consommateurs de gaz | LFI 2024 | 300 000 000 |  |  | 300 000 000 |  |  |
+| › 17-02 – Mesures à destination des consommateurs de gaz | LFI 2024 | 300 000 000 |  |  | 300 000 000 |  |  |
 | + | PLF 2025 | 114 266 476 | -61,91 % |  | 114 266 476 | -61,91 % |  |
 | 18 – Soutien hydrogène | LFI 2024 | 680 000 000 |  |  | 25 000 000 |  |  |
 | + | PLF 2025 | 692 500 000 | \+1,84 % |  | 25 000 000 |  |  |
-| 18-01 – Soutien hydrogène | LFI 2024 | 680 000 000 |  |  | 25 000 000 |  |  |
+| › 18-01 – Soutien hydrogène | LFI 2024 | 680 000 000 |  |  | 25 000 000 |  |  |
 | + | PLF 2025 | 692 500 000 | \+1,84 % |  | 25 000 000 |  |  |
 | 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | LFI 2024 | 3 103 517 550 |  | 17 600 000 | 3 095 635 341 |  | 17 600 000 |
 | + | PLF 2025 | 3 226 365 690 | \+3,96 % | 15 052 700 | 3 215 309 878 | \+3,87 % | 15 052 700 |
@@ -11931,7 +11931,7 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 114 266 476 | 0 |
 | › 18 – Soutien hydrogène | LFI 2024 | 25 000 000 | 0 |
 | + | PLF 2025 | 25 000 000 | 0 |
-| › 18.01 – Soutien hydrogène | LFI 2024 | 25 000 000 | 0 |
+| ›› 18.01 – Soutien hydrogène | LFI 2024 | 25 000 000 | 0 |
 | + | PLF 2025 | 25 000 000 | 0 |
 | Totaux | LFI 2024 | 4 884 000 000 | 0 |
 | + | PLF 2025 | 6 663 500 000 | 0 |
@@ -12010,11 +12010,11 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 | › 15.02 – Frais d'intermédiation | 0 | 0 | 0 | 0 | 0 | 0 |
 | › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | 0 | 0 | 0 | 0 | 0 | 0 |
 | 17 – Mesures exceptionnelles de protection des consommateurs | 0 | 336 582 215 | 336 582 215 | 0 | 336 582 215 | 336 582 215 |
-| 17.01 – Mesures à destination des consommateurs d'électricité | 0 | 222 315 739 | 222 315 739 | 0 | 222 315 739 | 222 315 739 |
-| 17.02 – Mesures à destination des consommateurs de gaz | 0 | 114 266 476 | 114 266 476 | 0 | 114 266 476 | 114 266 476 |
-| 17.03 – Mesures à destination des consommateurs de carburants | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 17.01 – Mesures à destination des consommateurs d'électricité | 0 | 222 315 739 | 222 315 739 | 0 | 222 315 739 | 222 315 739 |
+| › 17.02 – Mesures à destination des consommateurs de gaz | 0 | 114 266 476 | 114 266 476 | 0 | 114 266 476 | 114 266 476 |
+| › 17.03 – Mesures à destination des consommateurs de carburants | 0 | 0 | 0 | 0 | 0 | 0 |
 | 18 – Soutien hydrogène | 0 | 692 500 000 | 692 500 000 | 0 | 25 000 000 | 25 000 000 |
-| 18.01 – Soutien hydrogène | 0 | 692 500 000 | 692 500 000 | 0 | 25 000 000 | 25 000 000 |
+| › 18.01 – Soutien hydrogène | 0 | 692 500 000 | 692 500 000 | 0 | 25 000 000 | 25 000 000 |
 | Total | 0 | 7 331 000 000 | 7 331 000 000 | 0 | 6 663 500 000 | 6 663 500 000 |
 <!-- /tableau -->
 

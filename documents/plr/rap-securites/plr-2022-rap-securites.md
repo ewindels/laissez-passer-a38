@@ -1316,29 +1316,29 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 | + | Consommation 2022 | 408 336 481 |  |  |  |  | 408 336 481 |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2022 | 1 060 938 948 |  |  |  |  | 1 060 938 948 | 1 060 938 948 |
 | + | Consommation 2022 | 980 058 037 | 1 126 |  |  |  | 980 059 163 |  |
-| 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI 2022 | 54 744 450 |  |  |  |  | 54 744 450 | 54 744 450 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI 2022 | 54 744 450 |  |  |  |  | 54 744 450 | 54 744 450 |
 | + | Consommation 2022 | 765 766 327 | 1 126 |  |  |  | 765 767 454 |  |
-| 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Prévision LFI 2022 | 1 006 194 498 |  |  |  |  | 1 006 194 498 | 1 006 194 498 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Prévision LFI 2022 | 1 006 194 498 |  |  |  |  | 1 006 194 498 | 1 006 194 498 |
 | + | Consommation 2022 | 214 291 710 |  |  |  |  | 214 291 710 |  |
 | 05 – Missions de police judiciaire et concours à la justice | Prévision LFI 2022 | 3 194 736 209 |  |  |  |  | 3 194 736 209 | 3 194 736 209 |
 | + | Consommation 2022 | 3 250 273 857 |  |  |  |  | 3 250 273 857 |  |
-| 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI 2022 | 164 848 388 |  |  |  |  | 164 848 388 | 164 848 388 |
+| › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI 2022 | 164 848 388 |  |  |  |  | 164 848 388 | 164 848 388 |
 | + | Consommation 2022 | 149 589 274 |  |  |  |  | 149 589 274 |  |
-| 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | Prévision LFI 2022 | 3 029 887 821 |  |  |  |  | 3 029 887 821 | 3 029 887 821 |
+| › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | Prévision LFI 2022 | 3 029 887 821 |  |  |  |  | 3 029 887 821 | 3 029 887 821 |
 | + | Consommation 2022 | 3 100 684 583 |  |  |  |  | 3 100 684 583 |  |
 | 06 – Commandement, ressources humaines et logistique | Prévision LFI 2022 | 757 487 856 | 922 106 453 | 351 007 093 | 33 432 295 | 2 150 000 | 2 066 183 697 | 2 080 047 750 |
 | + | Consommation 2022 | 808 198 184 | 1 119 652 190 | 334 920 867 | 41 305 515 |  | 2 304 076 755 |  |
-| 06.01 – Formation | Prévision LFI 2022 |  | 41 844 509 |  |  |  | 41 844 509 | 41 844 509 |
+| › 06.01 – Formation | Prévision LFI 2022 |  | 41 844 509 |  |  |  | 41 844 509 | 41 844 509 |
 | + | Consommation 2022 | 54 | 22 373 256 | 18 705 |  |  | 22 392 015 |  |
-| 06.02 – Action sociale | Prévision LFI 2022 |  | 36 047 671 |  |  |  | 36 047 671 | 36 547 671 |
+| › 06.02 – Action sociale | Prévision LFI 2022 |  | 36 047 671 |  |  |  | 36 047 671 | 36 547 671 |
 | + | Consommation 2022 |  | 93 859 550 | 3 801 | 495 |  | 93 863 847 |  |
-| 06.03 – Immobilier | Prévision LFI 2022 |  |  | 169 498 537 |  | 2 150 000 | 171 648 537 | 171 648 537 |
+| › 06.03 – Immobilier | Prévision LFI 2022 |  |  | 169 498 537 |  | 2 150 000 | 171 648 537 | 171 648 537 |
 | + | Consommation 2022 |  | 36 965 084 | 145 430 556 |  |  | 182 395 639 |  |
-| 06.05 – Système d'information et de communication : hors ACROPOL | Prévision LFI 2022 |  | 68 790 079 | 25 450 681 |  |  | 94 240 760 | 94 240 760 |
+| › 06.05 – Système d'information et de communication : hors ACROPOL | Prévision LFI 2022 |  | 68 790 079 | 25 450 681 |  |  | 94 240 760 | 94 240 760 |
 | + | Consommation 2022 |  | 73 635 478 | 10 510 164 |  |  | 84 145 642 |  |
-| 06.07 – Soutien (autres dépenses) | Prévision LFI 2022 | 718 401 482 | 775 424 194 | 156 057 875 | 33 432 295 |  | 1 683 315 846 | 1 696 679 899 |
+| › 06.07 – Soutien (autres dépenses) | Prévision LFI 2022 | 718 401 482 | 775 424 194 | 156 057 875 | 33 432 295 |  | 1 683 315 846 | 1 696 679 899 |
 | + | Consommation 2022 | 180 164 029 | 892 818 787 | 178 957 641 | 41 305 020 |  | 1 293 245 476 |  |
-| 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2022 | 39 086 374 |  |  |  |  | 39 086 374 | 39 086 374 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2022 | 39 086 374 |  |  |  |  | 39 086 374 | 39 086 374 |
 | + | Consommation 2022 | 628 034 101 | 35 |  |  |  | 628 034 136 |  |
 | Total des CP prévus en LFI |  | 10 321 786 239 | 922 106 453 | 351 007 093 | 33 432 295 | 2 150 000 | 11 630 482 080 | 11 644 346 133 |
 | Ouvertures / annulations +5 207 395 +54 995 010 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+60 202 404 |  |
@@ -2878,7 +2878,7 @@ ACTION 02 – Sécurité et paix publiques
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Sécurité et paix publiques | Prévision LFI y.c. FdC et AdP | 3 370 144 824 |  | 3 370 144 824 | 3 370 144 824 |  | 3 370 144 824 |
 | + | Réalisation | 3 543 593 285 |  | 3 543 593 285 | 3 543 593 285 |  | 3 543 593 285 |
-| 02.01 – Sécurité et paix publiques - |  | 173 899 472 |  | 173 899 472 | 173 899 472 |  | 173 899 472 |
+| › 02.01 – Sécurité et paix publiques - |  | 173 899 472 |  | 173 899 472 | 173 899 472 |  | 173 899 472 |
 | Administration centrale et cabinets |  | 179 338 917 |  | 179 338 917 | 179 338 917 |  | 179 338 917 |
 | 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 3 196 245 352 |  | 3 196 245 352 | 3 196 245 352 |  | 3 196 245 352 |
 | + | Réalisation | 3 364 254 368 |  | 3 364 254 368 | 3 364 254 368 |  | 3 364 254 368 |
@@ -2939,7 +2939,7 @@ ACTION 03 – Sécurité routière
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03 – Sécurité routière | Prévision LFI y.c. FdC et AdP | 470 684 852 |  | 470 684 852 | 470 684 852 |  | 470 684 852 |
 | + | Réalisation | 430 235 468 |  | 430 235 468 | 430 235 468 |  | 430 235 468 |
-| 03.01 – Sécurité routière - |  | 24 287 339 |  | 24 287 339 | 24 287 339 |  | 24 287 339 |
+| › 03.01 – Sécurité routière - |  | 24 287 339 |  | 24 287 339 | 24 287 339 |  | 24 287 339 |
 | Administration centrale et cabinet |  | 21 898 987 |  | 21 898 987 | 21 898 987 |  | 21 898 987 |
 | 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 446 397 513 |  | 446 397 513 | 446 397 513 |  | 446 397 513 |
 | + | Réalisation | 408 336 481 |  | 408 336 481 | 408 336 481 |  | 408 336 481 |
@@ -4935,27 +4935,27 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 | + | Consommation 2021 | 16 109 624 |  |  |  |  |  | 16 109 624 |
 | 02 – Sécurité routière | Prévision LFI 2021 | 738 490 958 |  |  |  |  | 738 490 958 | 738 490 958 |
 | + | Consommation 2021 | 739 674 424 | 9 476 | 77 976 |  |  |  | 739 761 876 |
-| 02.01 – Sécurité routière - hors administration centrale et cabinet | Prévision LFI 2021 | 738 121 713 |  |  |  |  | 738 121 713 | 738 121 713 |
+| › 02.01 – Sécurité routière - hors administration centrale et cabinet | Prévision LFI 2021 | 738 121 713 |  |  |  |  | 738 121 713 | 738 121 713 |
 | + | Consommation 2021 | 739 448 959 | 9 476 | 77 976 |  |  |  | 739 536 411 |
-| 02.02 – Sécurité routière - administration centrale et cabinet | Prévision LFI 2021 | 369 245 |  |  |  |  | 369 245 | 369 245 |
+| › 02.02 – Sécurité routière - administration centrale et cabinet | Prévision LFI 2021 | 369 245 |  |  |  |  | 369 245 | 369 245 |
 | + | Consommation 2021 | 225 465 |  |  |  |  |  | 225 465 |
 | 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2021 | 2 244 236 443 |  |  |  |  | 2 244 236 443 | 2 244 236 443 |
 | + | Consommation 2021 | 2 271 341 531 | 29 128 |  |  |  |  | 2 271 370 659 |
-| 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | Prévision LFI 2021 | 2 234 234 703 |  |  |  |  | 2 234 234 703 | 2 234 234 703 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | Prévision LFI 2021 | 2 234 234 703 |  |  |  |  | 2 234 234 703 | 2 234 234 703 |
 | + | Consommation 2021 | 2 261 821 031 | 5 699 |  |  |  |  | 2 261 826 730 |
-| 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | Prévision LFI 2021 | 10 001 740 |  |  |  |  | 10 001 740 | 10 001 740 |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | Prévision LFI 2021 | 10 001 740 |  |  |  |  | 10 001 740 | 10 001 740 |
 | + | Consommation 2021 | 9 520 500 | 23 429 |  |  |  |  | 9 543 929 |
 | 04 – Commandement, ressources humaines et logistique | Prévision LFI 2021 | 1 051 672 675 | 1 064 632 535 | 194 652 348 | 14 422 539 |  | 2 325 380 097 | 2 476 759 319 |
 | + | Consommation 2021 | 1 053 190 768 | 1 212 609 098 | 184 577 576 | 2 323 176 |  |  | 2 452 700 619 |
-| 04.01 – Commandement, ressources humaines et logistique | Prévision LFI 2021 | 909 753 185 | 1 064 632 535 | 194 652 348 | 14 422 539 |  | 2 183 460 607 | 2 334 839 829 |
+| › 04.01 – Commandement, ressources humaines et logistique | Prévision LFI 2021 | 909 753 185 | 1 064 632 535 | 194 652 348 | 14 422 539 |  | 2 183 460 607 | 2 334 839 829 |
 | + | Consommation 2021 | 912 491 227 | 1 212 603 032 | 184 577 576 | 2 323 176 |  |  | 2 311 995 011 |
-| 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | Prévision LFI 2021 | 141 919 490 |  |  |  |  | 141 919 490 | 141 919 490 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | Prévision LFI 2021 | 141 919 490 |  |  |  |  | 141 919 490 | 141 919 490 |
 | + | Consommation 2021 | 140 699 541 | 6 066 |  |  |  |  | 140 705 607 |
 | 05 – Exercice des missions militaires | Prévision LFI 2021 | 158 900 785 |  |  |  |  | 158 900 785 | 158 900 785 |
 | + | Consommation 2021 | 146 647 654 |  |  |  |  |  | 146 647 654 |
-| 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI 2021 | 157 777 243 |  |  |  |  | 157 777 243 | 157 777 243 |
+| › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI 2021 | 157 777 243 |  |  |  |  | 157 777 243 | 157 777 243 |
 | + | Consommation 2021 | 146 647 654 |  |  |  |  |  | 146 647 654 |
-| 05.02 – Exercice des missions militaires - administration centrale et cabinet | Prévision LFI 2021 | 1 123 542 |  |  |  |  | 1 123 542 | 1 123 542 |
+| › 05.02 – Exercice des missions militaires - administration centrale et cabinet | Prévision LFI 2021 | 1 123 542 |  |  |  |  | 1 123 542 | 1 123 542 |
 | + | Consommation 2021 |  |  |  |  |  |  | 0 |
 | Total des CP prévus en LFI 7 731 946 546 1 064 632 535 194 652 348 14 422 539 0 |  |  |  |  |  |  | 9 005 653 968 | 9 157 033 190 |
 | Total des CP consommés 7 819 806 972 1 212 657 466 184 876 694 2 328 755 0 |  |  |  |  |  |  |  | 9 219 669 888 |

@@ -2838,11 +2838,11 @@ Les projets menés dans le cadre du Plan d’investissement dans les compétence
 | › 01.01 – Développement de l’emploi en TPE-PME |  | 1 182 030 472 | 1 182 030 472 |  |
 | › 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés |  | 277 533 366 | 277 533 366 |  |
 | 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences | 12 386 722 | 1 835 347 789 | 1 847 734 511 |  |
-| 02.03 – Reconnaissance des compétences acquises par les personnes |  | 1 000 000 | 1 000 000 |  |
-| 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | 12 386 722 | 1 834 347 789 | 1 846 734 511 |  |
+| › 02.03 – Reconnaissance des compétences acquises par les personnes |  | 1 000 000 | 1 000 000 |  |
+| › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | 12 386 722 | 1 834 347 789 | 1 846 734 511 |  |
 | 03 – Développement de l'emploi |  | 3 022 872 537 | 3 022 872 537 |  |
-| 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi |  | 2 784 580 211 | 2 784 580 211 |  |
-| 03.02 – Promotion de l'activité |  | 238 292 326 | 238 292 326 |  |
+| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi |  | 2 784 580 211 | 2 784 580 211 |  |
+| › 03.02 – Promotion de l'activité |  | 238 292 326 | 238 292 326 |  |
 | 04 – Plan d'investissement des compétences |  | 428 204 032 | 428 204 032 | 250 000 000 |
 | Total | 12 386 722 | 6 745 988 196 | 6 758 374 918 | 250 000 000 |
 <!-- /tableau -->

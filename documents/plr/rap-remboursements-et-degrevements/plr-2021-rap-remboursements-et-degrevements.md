@@ -1191,7 +1191,7 @@ ACTION 13 – Remboursements et dégrèvements liés à la gestion des produits 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | Prévision LFI y.c. FdC et AdP |  | 14 245 454 004 | 14 245 454 004 |  | 14 245 454 004 | 14 245 454 004 |
 | + | Réalisation |  | 13 994 039 306 | 13 994 039 306 |  | 13 993 810 438 | 13 993 810 438 |
-| 13.01 – Impôts sur le revenu - |  |  | 1 499 600 000 | 1 499 600 000 |  | 1 499 600 000 | 1 499 600 000 |
+| › 13.01 – Impôts sur le revenu - |  |  | 1 499 600 000 | 1 499 600 000 |  | 1 499 600 000 | 1 499 600 000 |
 | Dégrèvements et restitution de sommes indûment perçues |  |  | 3 094 957 492 | 3 094 957 492 |  | 3 094 944 728 | 3 094 944 728 |
 | 13.02 – Impôts sur les sociétés - |  |  | 2 413 985 966 | 2 413 985 966 |  | 2 413 985 966 | 2 413 985 966 |
 | Dégrèvements et restitution de sommes indûment perçues |  |  | 1 376 519 820 | 1 376 519 820 |  | 1 376 519 820 | 1 376 519 820 |

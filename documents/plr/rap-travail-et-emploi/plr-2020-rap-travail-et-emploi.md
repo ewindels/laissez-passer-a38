@@ -4068,23 +4068,23 @@ Lors du premier confinement, le taux de maintien (partiel ou total) varie sensib
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI 2020 |  | 284 156 943 |  | 284 156 943 | 284 156 943 |
 | + | Consommation 2020 | 1 899 533 | 515 379 517 |  | 517 279 050 |  |
-| 01.01 – Développement de l'emploi en TPE-PME | Prévision LFI 2020 |  | 154 406 417 |  | 154 406 417 | 154 406 417 |
+| › 01.01 – Développement de l'emploi en TPE-PME | Prévision LFI 2020 |  | 154 406 417 |  | 154 406 417 | 154 406 417 |
 | + | Consommation 2020 | 1 879 454 | 394 044 649 |  | 395 924 103 |  |
-| 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2020 |  | 129 750 526 |  | 129 750 526 | 129 750 526 |
+| › 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2020 |  | 129 750 526 |  | 129 750 526 | 129 750 526 |
 | + | Consommation 2020 | 20 079 | 121 334 869 |  | 121 354 947 |  |
 | 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences | Prévision LFI 2020 | 114 103 650 | 1 282 567 681 |  | 1 396 671 331 | 1 396 671 331 |
 | + | Consommation 2020 | 325 751 933 | 1 625 255 752 |  | 1 951 007 685 |  |
-| 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI 2020 |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI 2020 |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
 | + | Consommation 2020 | 17 986 | 321 129 |  | 339 115 |  |
-| 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI 2020 | 114 103 650 | 1 281 567 681 |  | 1 395 671 331 | 1 395 671 331 |
+| › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI 2020 | 114 103 650 | 1 281 567 681 |  | 1 395 671 331 | 1 395 671 331 |
 | + | Consommation 2020 | 325 733 947 | 1 624 934 623 |  | 1 950 668 570 |  |
 | 03 – Développement de l'emploi | Prévision LFI 2020 |  | 3 728 445 111 |  | 3 728 445 111 | 3 728 445 111 |
 | + | Consommation 2020 | 808 650 | 3 810 363 395 |  | 3 811 172 045 |  |
-| 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | Prévision LFI 2020 |  | 2 943 820 242 |  | 2 943 820 242 | 2 943 820 242 |
+| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | Prévision LFI 2020 |  | 2 943 820 242 |  | 2 943 820 242 | 2 943 820 242 |
 | + | Consommation 2020 |  | 2 842 700 055 |  | 2 842 700 055 |  |
-| 03.02 – Promotion de l'activité | Prévision LFI 2020 |  | 784 624 869 |  | 784 624 869 | 784 624 869 |
+| › 03.02 – Promotion de l'activité | Prévision LFI 2020 |  | 784 624 869 |  | 784 624 869 | 784 624 869 |
 | + | Consommation 2020 | 808 650 | 792 655 431 |  | 793 464 080 |  |
-| 03.03 – Aide à l'embauche | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| › 03.03 – Aide à l'embauche | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  | 175 007 909 |  | 175 007 909 |  |
 | 04 – Plan d'investissement des compétences | Prévision LFI 2020 |  | 495 715 212 |  | 495 715 212 | 2 076 891 730 |
 | + | Consommation 2020 | 176 143 045 | 1 206 363 954 | 900 000 | 1 383 406 999 |  |
@@ -4663,7 +4663,7 @@ A noter qu’un travail de retraits d’engagements d’années antérieures a �
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI y.c. FdC et AdP |  | 404 864 918 | 404 864 918 |  | 284 156 943 | 284 156 943 |
 | + | Réalisation |  | -1 425 502 011 | -1 425 502 011 |  | 517 279 050 | 517 279 050 |
-| 01.01 – Développement de l'emploi en |  |  | 281 206 420 | 281 206 420 |  | 154 406 417 | 154 406 417 |
+| › 01.01 – Développement de l'emploi en |  |  | 281 206 420 | 281 206 420 |  | 154 406 417 | 154 406 417 |
 | TPE-PME |  |  | -1 318 902 074 | -1 318 902 074 |  | 395 924 103 | 395 924 103 |
 | 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI y.c. FdC et AdP |  | 123 658 498 | 123 658 498 |  | 129 750 526 | 129 750 526 |
 | + | Réalisation |  | -106 599 937 | -106 599 937 |  | 121 354 947 | 121 354 947 |

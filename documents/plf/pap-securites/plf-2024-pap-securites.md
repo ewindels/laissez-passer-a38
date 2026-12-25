@@ -431,9 +431,9 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2023 ET 2024
 | + | PLF 2024 | 145 513 519 | -0,50 % |  | 145 513 519 | -0,50 % |  |
 | 05 – Exercice des missions militaires | LFI 2023 | 159 753 050 |  |  | 159 753 050 |  |  |
 | + | PLF 2024 | 173 646 218 | \+8,70 % |  | 173 646 218 | \+8,70 % |  |
-| 05-01 – Exercice des missions militaires - hors administration centrale et cabinet | LFI 2023 | 159 753 050 |  |  | 159 753 050 |  |  |
+| › 05-01 – Exercice des missions militaires - hors administration centrale et cabinet | LFI 2023 | 159 753 050 |  |  | 159 753 050 |  |  |
 | + | PLF 2024 | 173 557 077 | \+8,64 % |  | 173 557 077 | \+8,64 % |  |
-| 05-02 – Exercice des missions militaires - administration centrale et cabinet | PLF 2024 | 89 141 |  |  | 89 141 |  |  |
+| › 05-02 – Exercice des missions militaires - administration centrale et cabinet | PLF 2024 | 89 141 |  |  | 89 141 |  |  |
 | 207 – Sécurité et éducation routières | LFI 2023 | 75 270 325 |  | 120 000 | 74 375 325 |  | 120 000 |
 | + | PLF 2024 | 110 387 203 | \+46,65 % | 120 000 | 108 879 721 | \+46,39 % | 120 000 |
 | 01 – Observation, prospective, réglementation et soutien au programme | LFI 2023 | 10 743 342 |  |  | 10 743 342 |  |  |
@@ -1558,23 +1558,23 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 0 | 0 | 0 | 1 087 157 539 | 0 | 1 087 157 539 | 0 |
 | 05 – Missions de police judiciaire et concours à la justice | LFI 2023 | 0 | 0 | 0 | 2 765 912 363 | 0 | 2 765 912 363 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 3 446 764 685 | 0 | 3 446 764 685 | 0 |
-| 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | LFI 2023 | 0 | 0 | 0 | 142 721 081 | 0 | 142 721 081 | 0 |
+| › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | LFI 2023 | 0 | 0 | 0 | 142 721 081 | 0 | 142 721 081 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 178 197 735 | 0 | 178 197 735 | 0 |
-| 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | LFI 2023 | 0 | 0 | 0 | 2 623 191 282 | 0 | 2 623 191 282 | 0 |
+| › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | LFI 2023 | 0 | 0 | 0 | 2 623 191 282 | 0 | 2 623 191 282 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 3 268 566 950 | 0 | 3 268 566 950 | 0 |
 | 06 – Commandement, ressources humaines et logistique | LFI 2023 | 1 044 817 827 | 458 875 357 | 33 432 295 | 2 303 571 017 | 2 150 000 | 3 842 846 496 | 15 858 015 |
 | + | PLF 2024 | 1 238 805 823 | 454 802 307 | 33 770 168 | 841 521 546 | 0 | 2 568 899 844 | 71 527 639 |
-| 06.01 – Formation | LFI 2023 | 43 299 666 | 0 | 0 | 0 | 0 | 43 299 666 | 0 |
+| › 06.01 – Formation | LFI 2023 | 43 299 666 | 0 | 0 | 0 | 0 | 43 299 666 | 0 |
 | + | PLF 2024 | 29 663 737 | 0 | 0 | 0 | 0 | 29 663 737 | 0 |
-| 06.02 – Action sociale | LFI 2023 | 34 625 184 | 0 | 0 | 0 | 0 | 34 625 184 | 500 000 |
+| › 06.02 – Action sociale | LFI 2023 | 34 625 184 | 0 | 0 | 0 | 0 | 34 625 184 | 500 000 |
 | + | PLF 2024 | 43 971 427 | 0 | 0 | 0 | 0 | 43 971 427 | 500 000 |
-| 06.03 – Immobilier | LFI 2023 | 0 | 226 542 729 | 0 | 0 | 2 150 000 | 228 692 729 | 0 |
+| › 06.03 – Immobilier | LFI 2023 | 0 | 226 542 729 | 0 | 0 | 2 150 000 | 228 692 729 | 0 |
 | + | PLF 2024 | 0 | 215 767 520 | 0 | 0 | 0 | 215 767 520 | 0 |
-| 06.05 – Système d'information et de communication | LFI 2023 | 95 457 574 | 79 505 706 | 0 | 0 | 0 | 174 963 280 | 0 |
+| › 06.05 – Système d'information et de communication | LFI 2023 | 95 457 574 | 79 505 706 | 0 | 0 | 0 | 174 963 280 | 0 |
 | + | PLF 2024 | 200 208 887 | 93 922 276 | 0 | 0 | 0 | 294 131 163 | 0 |
-| 06.07 – Soutien (autres dépenses) | LFI 2023 | 871 435 403 | 152 826 922 | 33 432 295 | 0 | 0 | 1 057 694 620 | 15 358 015 |
+| › 06.07 – Soutien (autres dépenses) | LFI 2023 | 871 435 403 | 152 826 922 | 33 432 295 | 0 | 0 | 1 057 694 620 | 15 358 015 |
 | + | PLF 2024 | 964 961 772 | 145 112 511 | 33 770 168 | 664 802 021 | 0 | 1 808 646 472 | 71 027 639 |
-| 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | LFI 2023 | 0 | 0 | 0 | 2 303 571 017 | 0 | 2 303 571 017 | 0 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | LFI 2023 | 0 | 0 | 0 | 2 303 571 017 | 0 | 2 303 571 017 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 176 719 525 | 0 | 176 719 525 | 0 |
 | Totaux | LFI 2023 | 1 044 817 827 | 458 875 357 | 33 432 295 | 10 833 651 481 | 2 150 000 | 12 372 926 960 | 15 858 015 |
 | + | PLF 2024 | 1 238 805 823 | 454 802 307 | 33 770 168 | 11 205 346 827 | 0 | 12 932 725 125 | 71 527 639 |
