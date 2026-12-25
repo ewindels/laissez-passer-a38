@@ -3443,30 +3443,41 @@ Enfin, 1,7 Md€ de crédits budgétaires et taxes affectées répartis au sein 
 
 ##### Détail des classifications environnementales
 
-<!-- tableau id=p121-t511 pages=121 -->
+<!-- tableau id=p121-t511 pages=121-122 -->
 Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification |
-| --- | --- | --- |
-| Énergie | 1 545,0 M€ 1 251,9 M€ 1 427,8 M€ |  |
-| Programme 190 : Recherche dans les domaines de l'énergie, du développement et de la mobilité durables |  |  |
-| › Charges nucléaires de long terme des installations du CEA | 752,3 M€ 589,7 M€ 780,0 M€ 609,5 M€ 480,8 M€ 465,8 M€ 61,0 M€ 61,0 M€ 61,0 M€ 122,2 M€ 120,4 M€ 121,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |
-| ›› Soutien aux activités nucléaires du CEA Soutien aux nouvelles technologies de l'énergie (CEA) Soutien aux nouvelles technologies de l'énergie (IFPEN) |  |  |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Énergie | 1 545,0 M€ | 1 251,9 M€ | 1 427,8 M€ |  |  |  |  |  |  |  |
+| › Programme 190 : Recherche dans les domaines de l'énergie, du développement et de la mobilité durables |  |  |  |  |  |  |  |  |  |  |
+| ›› Charges nucléaires de long terme des installations du CEA | 752,3 M€ | 589,7 M€ | 780,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Soutien aux activités nucléaires du CEA | 609,5 M€ | 480,8 M€ | 465,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Soutien aux nouvelles technologies de l'énergie (CEA) | 61,0 M€ | 61,0 M€ | 61,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Soutien aux nouvelles technologies de l'énergie (IFPEN) | 122,2 M€ | 120,4 M€ | 121,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Transports | 206,1 M€ | 51,3 M€ | 58,1 M€ |  |  |  |  |  |  |  |
+| › Programme 190 : Recherche dans les domaines de l'énergie, du développement et de la mobilité durables |  |  |  |  |  |  |  |  |  |  |
+| ›› Recherches en amont | 204,5 M€ | 32,1 M€ | 58,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Equipementier | 0,0 M€ | 19,2 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Avions | 1,5 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Autres | 3 808,2 M€ | 4 262,0 M€ | 4 173,9 M€ |  |  |  |  |  |  |  |
+| › Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires |  |  |  |  |  |  |  |  |  |  |
+| ›› Agence nationale de la recherche | 964,2 M€ | 1 085,9 M€ | 1 038,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Recherches scientifiques et technologiques dans le domaine de l'énergie | 775,1 M€ | 897,5 M€ | 880,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Recherches scientifiques et technologiques dans le domaine de l'environnement | 1 208,1 M€ | 1 263,6 M€ | 1 261,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 193 : Recherche spatiale |  |  |  |  |  |  |  |  |  |  |
+| ›› Développement de la technologie spatiale au service de l'observation de la terre | 305,0 M€ | 321,2 M€ | 404,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Maîtrise de l'accès à l'espace | 495,6 M€ | 632,9 M€ | 524,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Développement des satellites de météorologie | 60,1 M€ | 61,0 M€ | 65,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Agriculture | 36,6 M€ | 34,4 M€ | 34,1 M€ |  |  |  |  |  |  |  |
+| › Programme 142 : Enseignement supérieur et recherche agricoles |  |  |  |  |  |  |  |  |  |  |
+| ›› Recherche, développement et transfert de technologie | 36,3 M€ | 34,4 M€ | 34,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Risque, santé, environnement | 0,3 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 122 -->
 <!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 <!-- pied-page: 121 -->
 
-<!-- tableau id=p122-t071 pages=122 -->
-| Transports 206,1 M€ 51,3 M€ 58,1 M€ Programme 190 : Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Recherches en amont 204,5 M€ 32,1 M€ 58,1 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable Equipementier 0,0 M€ 19,2 M€ 0,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable Avions 1,5 M€ 0,0 M€ 0,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable Autres 3 808,2 M€ 4 262,0 M€ 4 173,9 M€ Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires Agence nationale de la recherche 964,2 M€ 1 085,9 M€ 1 038,1 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable Recherches scientifiques et technologiques dans le domaine 775,1 M€ 897,5 M€ 880,7 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable de l'énergie Recherches scientifiques et technologiques dans le domaine 1 208,1 M€ 1 263,6 M€ 1 261,2 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable de l'environnement Programme 193 : Recherche spatiale Développement de la technologie spatiale au service de 305,0 M€ 321,2 M€ 404,3 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable l'observation de la terre Maîtrise de l'accès à l'espace 495,6 M€ 632,9 M€ 524,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable Développement des satellites de météorologie 60,1 M€ 61,0 M€ 65,6 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable Agriculture 36,6 M€ 34,4 M€ 34,1 M€ |
-| --- |
-| Recherches scientifiques et technologiques dans le domaine de l'énergie Recherches scientifiques et technologiques dans le domaine de l'environnement Programme 193 : Recherche spatiale Développement de la technologie spatiale au service de l'observation de la terre Maîtrise de l'accès à l'espace Développement des satellites de météorologie |
-| Agriculture |
-| Programme 142 : Enseignement supérieur et recherche agricoles Recherche, développement et transfert de technologie 36,3 M€ 34,4 M€ 34,1 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable Risque, santé, environnement 0,3 M€ 0,0 M€ 0,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |
-| Recherche, développement et transfert de technologie |
-| Risque, santé, environnement |
-<!-- /tableau -->
 
 <!-- p. 123 -->
 <!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->

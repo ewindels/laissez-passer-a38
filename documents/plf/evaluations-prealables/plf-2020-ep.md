@@ -8077,7 +8077,7 @@ La directive ATAD 2 complète la directive ATAD 1 concernant la lutte contre les
 <!-- tableau id=p169-t113 pages=168-169 -->
 Tableau synthétique de la transposition ATAD 2 relative aux dispositifs hybrides
 
-| Catégorie | Définition dispositif hybride | Origine de l’asymétrie | Asymétrie | Neutralisation de l’asymétrie | Disposition applicable | Schéma (exemple) |
+| Catégorie | Définition dispositif hybride | Origine de l’effet de l’asymétrie | Asymétrie | Neutralisation de l’asymétrie | Disposition applicable | Schéma (exemple) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Déduction non-inclusion | Instrument financier hybride (205 B I 1 a) | Qualification de l’instrument financier | Charge déduite dans l’Etat du payeur mais produit non inclus dans l’Etat du bénéficiaire | Non déduction chez payeur ou inclusion chez bénéficiaire | 205 B III 1 a (France payeur) ou b (France bénéficiaire du paiement) | 1 et 1 bis |
 |  | Paiement à une entité hybride située dans un Etat autre que la France (205 B I 1 b) | Qualification de l’entité hybride : opaque ou transparente selon les règles de l’Etat de l’entité hybride ou l’Etat des associés | Charge déduite dans l’Etat du payeur mais produit non inclus ni dans l’Etat de l’entité hybride, ni dans l’Etat des associés | Non déduction chez payeur ou inclusion chez l’associé | 205 B III 1 a (France payeur) ou b (France associé) | 2 |

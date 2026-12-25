@@ -39,9 +39,8 @@ cadrage
 <!-- /tableau -->
 
 <!-- tableau id=p002-t011 feuille=cadrage plage=A11:J12 -->
-|  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Montant de la PPV | Nombre d'établissements versant la PPV | Part des établissements versant la PPV | Nombre de salariés bénéficiaires de la prime PPV | Montant de la prime PPV (DI * seule) | Montant moyen PPV | Taux de couverture des DI * |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Secteur privé (champ des ETE) | 4 397 130 325 | 461 215 | 21,5 % | 5 479 233 | 4 323 720 354 | 789 | 98,3 % |
 <!-- /tableau -->
 

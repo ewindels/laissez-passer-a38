@@ -424,34 +424,6 @@ redressées, le secteur de la construction semble plus que les autres : les entr
 
 ## Graphique 4 : Distribution des redressements
 
-400
-
-<!-- tableau id=p005-t253 pages=5 -->
-|  |
-| --- |
-| Contrôles fiscaux externes (CFE) |
-| Contrôles sur pièces (CSP) |
-| 1er 5e 6e 7e 8e 9e 99e centile décile décile décile décile décile centile |
-<!-- /tableau -->
-
-350
-
-300
-
-250
-
-200
-
-150
-
-100
-
-50
-
-0
-
--50
-
 Note : Le premier centile laisse apparaître des redressements négatifs : en effet un contrôle fiscal peut se solder par une restitution si le service estime payé. Lecture : en 2019, 99 % des redressements de TVA étaient inférieurs à 0,4 M
 
 <!-- tableau id=p005-t471 pages=5 -->

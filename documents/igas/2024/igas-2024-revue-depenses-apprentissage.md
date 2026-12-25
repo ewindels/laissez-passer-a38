@@ -14,7 +14,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 271
+    tableau: p271-t104
+    cellule: [Ensemble des coûts pédagogiques, "2022"]
+    imprime: "1 16 050 k€"
+    correct: "1 116 050 k€"
+    motif: "coquille : un chiffre manque (631 023 + 485 027 = 1 116 050)"
 ---
 
 <!-- p. 1 -->
@@ -3942,47 +3948,27 @@ De fait, un examen des rémunérations servies aux apprentis permet de constater
 <!-- tableau id=p121-t109 pages=121 -->
 Tableau 3 : Rémunérations des apprentis par âge et taille d’entreprises en 2023, en euros
 
-| Moins de 11 salariés | De 11 à 50 salariés | De 51 à 250 salariés |
-| --- | --- | --- |
-| 541 | 578 644 697 | 570 € |
-| 618 | 578 644 697 893 | 645 € |
-| 541 618 691 884 906 | 578 644 697 893 946 | 691 € |
-| 618 691 884 906 951 | 644 697 893 946 004 | 902 € |
-| 691 884 906 951 105 | 697 893 946 004 158 | 974 € |
-| 884 906 951 105 123 | 893 946 1 004 1 158 1 181 | 1 052 € |
-| 906 951 1 105 1 123 1 132 | 946 1 004 1 158 1 181 1 195 | 1 197 € |
-| 951 1 105 1 123 1 132 1 135 | 1 004 1 158 1 181 1 195 1 204 | 1 233 € |
-| 1 105 1 123 1 132 1 135 1 163 | 1 158 1 181 1 195 1 204 1 226 | 1 260 € |
-| 1 123 1 132 1 135 1 163 1 757 | 1 181 1 195 1 204 1 226 1 768 | 1 257 € |
-| 1 132 1 135 1 163 1 757 1 762 | 1 195 1 204 1 226 1 768 1 776 | 1 276 € |
-| 1 135 1 163 1 757 1 762 1 766 | 1 204 1 226 1 768 1 776 1 789 | 1 794 € |
-| 1 163 1 757 1 762 1 766 1 765 | 1 226 1 768 1 776 1 789 1 789 | 1 795 € |
-| 1 757 1 762 1 766 1 765 1 768 | 1 768 1 776 1 789 1 789 1 804 | 1 797 € |
-| 1 762 1 766 1 765 1 768 ion DGEF | 1 776 1 789 1 789 1 804 | 1 805 € |
-| 1 766 1 765 1 768 ion DGEF | 1 789 1 789 1 804 | 1 793 € |
-<!-- /tableau -->
-
-De 1001 à
-
-De 251 à 1000 salariés
-
-De 2001 à 5000 salariés 5001 salariés et plus
-
-Moyenne en
-
-Moyenne en %
-
-Age de l’apprenti
-
-2000 salariés
-
-15 ans 585 657 541 629 551 32 % 16 ans 682 719 614 714 628 37 % 17 ans 685 723 674 752 694 41 % 18 ans 905 921 935 950 894 52 % 19 ans 999 1 021 1 056 1 053 945 55 % 20 ans 1 084 1 138 1 171 1 191 1 023 60 % 21 ans 1 258 1 314 1 350 1 383 1 194 70 % 22 ans 1 307 1 370 1 404 1 432 1 230 72 % 23 ans 1 352 1 407 1 434 1 459 1 255 73 % 24 ans 1 338 1 398 1 419 1 446 1 250 73 % 25 ans 1 350 1 397 1 403 1 433 1 268 74 % 26 ans 1 849 1 886 1 877 1 905 1 806 106 % 27 ans 1 840 1 883 1 886 1 900 1 807 106 % 28 ans 1 832 1 885 1 855 1 892 1 807 106 % 29 ans 1 844 1 867 1 885 1 882 1 808 106 % 30 ans 1 839 1 901 1 889 1 928 1 810 106 %
-
-euros
-
-du SMIC
+| Age de l’apprenti | Moins de 11 salariés | De 11 à 50 salariés | De 51 à 250 salariés | De 251 à 1000 salariés | De 1001 à 2000 salariés | De 2001 à 5000 salariés | 5001 salariés et plus | Moyenne en euros | Moyenne en % du SMIC |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 15 ans | 541 | 578 | 570 € | 585 | 657 | 541 | 629 | 551 | 32 % |
+| 16 ans | 618 | 644 | 645 € | 682 | 719 | 614 | 714 | 628 | 37 % |
+| 17 ans | 691 | 697 | 691 € | 685 | 723 | 674 | 752 | 694 | 41 % |
+| 18 ans | 884 | 893 | 902 € | 905 | 921 | 935 | 950 | 894 | 52 % |
+| 19 ans | 906 | 946 | 974 € | 999 | 1 021 | 1 056 | 1 053 | 945 | 55 % |
+| 20 ans | 951 | 1 004 | 1 052 € | 1 084 | 1 138 | 1 171 | 1 191 | 1 023 | 60 % |
+| 21 ans | 1 105 | 1 158 | 1 197 € | 1 258 | 1 314 | 1 350 | 1 383 | 1 194 | 70 % |
+| 22 ans | 1 123 | 1 181 | 1 233 € | 1 307 | 1 370 | 1 404 | 1 432 | 1 230 | 72 % |
+| 23 ans | 1 132 | 1 195 | 1 260 € | 1 352 | 1 407 | 1 434 | 1 459 | 1 255 | 73 % |
+| 24 ans | 1 135 | 1 204 | 1 257 € | 1 338 | 1 398 | 1 419 | 1 446 | 1 250 | 73 % |
+| 25 ans | 1 163 | 1 226 | 1 276 € | 1 350 | 1 397 | 1 403 | 1 433 | 1 268 | 74 % |
+| 26 ans | 1 757 | 1 768 | 1 794 € | 1 849 | 1 886 | 1 877 | 1 905 | 1 806 | 106 % |
+| 27 ans | 1 762 | 1 776 | 1 795 € | 1 840 | 1 883 | 1 886 | 1 900 | 1 807 | 106 % |
+| 28 ans | 1 766 | 1 789 | 1 797 € | 1 832 | 1 885 | 1 855 | 1 892 | 1 807 | 106 % |
+| 29 ans | 1 765 | 1 789 | 1 805 € | 1 844 | 1 867 | 1 885 | 1 882 | 1 808 | 106 % |
+| 30 ans | 1 768 | 1 804 | 1 793 € | 1 839 | 1 901 | 1 889 | 1 928 | 1 810 | 106 % |
 
 Source : Données DECA, extraction DGEFP.
+<!-- /tableau -->
 
 - 3 -
 
@@ -4100,21 +4086,19 @@ Source : DGEFP.
 
 Le niveau de diplôme est également un déterminant de la rémunération de l’apprenti, même si ce facteur ne peut pas être totalement dissocié de l’âge (cf. tableau 4).
 
-Tableau 4 : Rémunérations versées aux apprentis en 2023 par niveau de diplôme et taille
-
 <!-- tableau id=p123-t138 pages=123 -->
-d’entreprise
+Tableau 4 : Rémunérations versées aux apprentis en 2023 par niveau de diplôme et taille d’entreprise
 
 | Niveaux de diplôme | Moins de 11 salariés | De 11 à 50 salariés | De 51 à 250 salariés | De 251 à 1000 salariés | De 1001 à 2000 salariés | De 2001 à 5000 salariés | 5001 salariés et plus | Moyenne en euros | Moyenne en % du SMIC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Niveau 3 | riés 762 919 909 | 864 | riés 915 977 962 | lariés 1 020 1 042 986 | 000 lariés 1 046 1 093 988 | 000 lariés 1 008 1 024 1 010 | plus 1 138 1 133 1 025 | 815 | 48 % |
-| Niveau 4 | 762 919 909 113 | 864 962 936 171 | 915 977 962 216 | 1 020 1 042 986 1 255 | lariés 1 046 1 093 988 1 300 | lariés 1 008 1 024 1 010 1 337 | 1 138 1 133 1 025 1 336 | 950 | 56 % |
-| Niveau 5 | 762 919 909 113 210 | 864 962 936 171 265 | 915 977 962 216 311 | 020 042 986 255 396 | 046 093 988 300 448 | 1 008 1 024 1 010 1 337 1 486 | 1 138 1 133 1 025 1 336 1 525 | 939 | 55 % |
-| Niveau 6 | 1 113 | 962 936 1 171 1 265 | 977 962 1 216 1 311 | 1 042 986 1 255 1 396 | 1 093 988 1 300 1 448 | 1 024 1 010 1 337 1 486 | 1 133 1 025 1 336 1 525 | 950 939 1 196 1 347 | 70 % |
-| Niveau 7 | 1 210 | 936 1 171 1 265 | 962 1 216 1 311 | 986 1 255 1 396 | 988 1 300 1 448 | 1 010 1 337 1 486 | 1 025 1 336 1 525 | 939 1 196 1 347 | 79 % |
-<!-- /tableau -->
+| Niveau 3 | 762 | 864 | 915 | 1 020 | 1 046 | 1 008 | 1 138 | 815 | 48 % |
+| Niveau 4 | 919 | 962 | 977 | 1 042 | 1 093 | 1 024 | 1 133 | 950 | 56 % |
+| Niveau 5 | 909 | 936 | 962 | 986 | 988 | 1 010 | 1 025 | 939 | 55 % |
+| Niveau 6 | 1 113 | 1 171 | 1 216 | 1 255 | 1 300 | 1 337 | 1 336 | 1 196 | 70 % |
+| Niveau 7 | 1 210 | 1 265 | 1 311 | 1 396 | 1 448 | 1 486 | 1 525 | 1 347 | 79 % |
 
 Source : DGEFP.
+<!-- /tableau -->
 
 ##### 1.1.3. Environ 100 000 apprentis, dont la rémunération dépasse 78 % du SMIC net, peuvent bénéficier de la prime d’activité pour soutenir leur insertion professionnelle
 
@@ -5743,88 +5727,18 @@ Une autre manière de rendre la CSA plus incitative consisterait à augmenter le
 <!-- entete-page: 20 Annexe IV -->
 
 <!-- tableau id=p166-t072 pages=166 -->
-|  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Taux projeté pour le scénario | haut | Entreprises de 2 000 salariés et plus |  |  |  | 0,90 | 0,30 | 0,15 | 0,08 | 0,00 |
-|  |  | Entreprises de | 250 à moins | de 2000 | salariés | 0,60 |  |  |  |  |
-| › Taux projeté pour le scénario | moyen | Entreprises de 2 000 salariés et plus |  |  |  | 0,84 | 0,28 | 0,14 | 0,07 | 0,00 |
-|  |  | Entreprises de | 250 à moins | de 2000 | salariés | 0,56 |  |  |  |  |
-| › Taux projeté pour le scénario | bas | Entreprises de 2 000 salariés et plus |  |  |  | 0,75 | 0,25 | 0,13 | 0,06 | 0,00 |
-|  |  | Entreprises de | 250 à moins | de 2000 | salariés | 0,50 |  |  |  |  |
-| › Taux actuel de la CSA |  | Entreprises de 2 000 salariés et plus |  |  |  | 0,60 | 0,20 | 0,10 | 0,05 | 0,00 |
-|  |  | Entreprises de | 250 à moins | de 2000 | salariés | 0,40 |  |  |  |  |
-| Pourcentage d’alternants |  |  |  |  |  | Moins de 1 % | Entre 1 % et moins de 2 % | Entre 2 % et moins de 3 % | Entre 3 % et moins de 5 % | Plus de 5 % |
-<!-- /tableau -->
-
 Tableau 12 : Scénarios d’évolution du paramétrage de la CSA (en %)
 
-Taux projeté pour le scénario
+| Pourcentage d’alternants | Taux actuel de la CSA › Entreprises de 250 à moins de 2000 salariés | Taux actuel de la CSA › Entreprises de 2 000 salariés et plus | Taux projeté pour le scénario bas › Entreprises de 250 à moins de 2000 salariés | Taux projeté pour le scénario bas › Entreprises de 2 000 salariés et plus | Taux projeté pour le scénario moyen › Entreprises de 250 à moins de 2000 salariés | Taux projeté pour le scénario moyen › Entreprises de 2 000 salariés et plus | Taux projeté pour le scénario haut › Entreprises de 250 à moins de 2000 salariés | Taux projeté pour le scénario haut › Entreprises de 2 000 salariés et plus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Moins de 1 % | 0,40 | 0,60 | 0,50 | 0,75 | 0,56 | 0,84 | 0,60 | 0,90 |
+| Entre 1 % et moins de 2 % | 0,20 |  | 0,25 |  | 0,28 |  | 0,30 |  |
+| Entre 2 % et moins de 3 % | 0,10 |  | 0,13 |  | 0,14 |  | 0,15 |  |
+| Entre 3 % et moins de 5 % | 0,05 |  | 0,06 |  | 0,07 |  | 0,08 |  |
+| Plus de 5 % | 0,00 |  | 0,00 |  | 0,00 |  | 0,00 |  |
 
-Taux projeté pour le scénario
-
-Taux projeté pour le scénario
-
-bas
-
-moyen
-
-haut
-
-Entreprises de
-
-Entreprises de
-
-Entreprises de
-
-Entreprises
-
-Entreprises
-
-Entreprises
-
-250 à moins de 2000 salariés
-
-250 à moins de 2000 salariés
-
-250 à moins de 2000 salariés
-
-de 2 000 salariés et plus
-
-de 2 000 salariés et plus
-
-de 2 000 salariés et plus
-
-<!-- tableau id=p166-t221 pages=166 -->
-Moins de 1 % 0,50 0,75 0,56 0,84 0,60 0,90 de 2 % 0,25 0,28 0,30
-
-|  |
-| --- |
-| 0,13 |
-| 0,06 |
-| 0,00 |
+Source : Mission.
 <!-- /tableau -->
-
-<!-- tableau id=p166-t221-x467 pages=166 -->
-|  |
-| --- |
-| 0,14 |
-| 0,07 |
-| 0,00 |
-<!-- /tableau -->
-
-<!-- tableau id=p166-t221-x619 pages=166 -->
-|  |
-| --- |
-| 0,15 |
-| 0,08 |
-| 0,00 |
-<!-- /tableau -->
-
-de 3 %
-
-de 5 %
-
-Plus de 5 % Source : Mission.
 
 - 20 -
 
@@ -7133,51 +7047,30 @@ Ainsi, s’agissant des principales formations demandées en 2023 (cf. Tableau 8
 <!-- p. 211 -->
 <!-- entete-page: Annexe VI -->
 
+<!-- tableau id=p211-t109 pages=211 -->
 Tableau 8 : Dynamique du nombre de dossiers et des coûts par domaine entre 2022 et 2023
 
-<!-- tableau id=p211-t109 pages=211 -->
-2022 2023 Évolution 2023/2022
-
-| Nombre dossiers (en milliers) | Coût pédagogique |
-| --- | --- |
-| 331,0 | 301,0 M€ |
-| 98,5 | 171,0 M€ |
-| 294,5 | 472,0 M€ |
-| 169,9 | 273,0 M€ |
-| › 29,6 | 34,0 M€ |
-| › 23,1 | 24,0 M€ |
-| › 25,7 | 18,0 M€ |
-| › 56,5 | 92,0 M€ |
-| › 23,1 | 29,0 M€ |
-| › 31,0 | 49,0 M€ |
-| 2 085,4 | 2998,0 M€ |
-<!-- /tableau -->
-
-Nombre dossiers (en
-
-Coût pédagogique
-
-Coût unitaire
-
-Nombre dossiers
-
-Coût unitaire
-
-Coût unitaire
-
-milliers)
-
-Permis B 909,4 € 317,4 288,0 M€ 907 € -4,3 % -0,2 % 1736,0 € 87,0 165,0 M€ 1 897 € -13,2 % 8,5 %
-
-1602,7 € 74,7 121,0 M€ 1 620 € -294,2 % 1,1 %
-
-1606,8 € 72,3 133,0 M€ 1 840 € -135,0 % 12,7 % 1148,6 € 25,7 30,0 M€ 1 167 € -15,2 % 1,6 % 25,6 29,0 M€ 1 133 € 1039,0 € 21,6 23,0 M€ 1 065 € -6,9 % 2,4 %
-
-CACES 700,4 € 21,6 16,0 M€ 741 € -19,0 % 5,4 % 20,5 30,0 M€ 1 463 €
-
-1628,3 € 20,3 40,0 M€ 1 970 € -178,3 % 17,4 % Permis C 19,0 39,0 M€ 2 053 € 1255,4 € 18,1 30,0 M€ 1 657 € -27,6 % 24,3 % 16,0 39,0 M€ 2 438 € 14,3 31,0 M€ 2 168 € 1580,6 € 13,5 26,0 M€ 1 926 € -129,6 % 17,9 % 1437,6 € 1446,1 2253,0 M€ 1 558 € -44,2 % 7,7 %
+| Formations les plus demandées | 2022 › Nombre dossiers (en milliers) | 2022 › Coût pédagogique | 2022 › Coût unitaire | 2023 › Nombre dossiers (en milliers) | 2023 › Coût pédagogique | 2023 › Coût unitaire | Évolution 2023/2022 › Nombre dossiers | Évolution 2023/2022 › Coût unitaire |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Permis B | 331,0 | 301,0 M€ | 909,4 € | 317,4 | 288,0 M€ | 907 € | -4,3 % | -0,2 % |
+| Bilan de compétences | 98,5 | 171,0 M€ | 1736,0 € | 87,0 | 165,0 M€ | 1 897 € | -13,2 % | 8,5 % |
+| Actions de formation aux créateurs et repreneurs d'entreprise | 294,5 | 472,0 M€ | 1602,7 € | 74,7 | 121,0 M€ | 1 620 € | -294,2 % | 1,1 % |
+| Tests TOEIC | 169,9 | 273,0 M€ | 1606,8 € | 72,3 | 133,0 M€ | 1 840 € | -135,0 % | 12,7 % |
+| Accompagnement VAE | 29,6 | 34,0 M€ | 1148,6 € | 25,7 | 30,0 M€ | 1 167 € | -15,2 % | 1,6 % |
+| Habilitation – chauffeur VTC |  |  |  | 25,6 | 29,0 M€ | 1 133 € |  |  |
+| Habilitation pour la conduite - transport de marchandises | 23,1 | 24,0 M€ | 1039,0 € | 21,6 | 23,0 M€ | 1 065 € | -6,9 % | 2,4 % |
+| CACES | 25,7 | 18,0 M€ | 700,4 € | 21,6 | 16,0 M€ | 741 € | -19,0 % | 5,4 % |
+| CAP esthétique cosmétique parfumerie |  |  |  | 20,5 | 30,0 M€ | 1 463 € |  |  |
+| ICDL tableur | 56,5 | 92,0 M€ | 1628,3 € | 20,3 | 40,0 M€ | 1 970 € | -178,3 % | 17,4 % |
+| Permis C |  |  |  | 19,0 | 39,0 M€ | 2 053 € |  |  |
+| TOSA Excel | 23,1 | 29,0 M€ | 1255,4 € | 18,1 | 30,0 M€ | 1 657 € | -27,6 % | 24,3 % |
+| Manager des politiques publiques |  |  |  | 16,0 | 39,0 M€ | 2 438 € |  |  |
+| TP concepteur designer UI |  |  |  | 14,3 | 31,0 M€ | 2 168 € |  |  |
+| ICDL traitement de texte | 31,0 | 49,0 M€ | 1580,6 € | 13,5 | 26,0 M€ | 1 926 € | -129,6 % | 17,9 % |
+| Ensemble | 2 085,4 | 2998,0 M€ | 1437,6 € | 1446,1 | 2253,0 M€ | 1 558 € | -44,2 % | 7,7 % |
 
 Source : données Caisse des dépôts et consignations, calculs mission.27
+<!-- /tableau -->
 
 - 17 -
 
@@ -7944,30 +7837,22 @@ Ainsi, si les budgets votés sont stables depuis 2019 (hormis une augmentation e
 <!-- entete-page: Annexe VII 10 -->
 
 <!-- tableau id=p232-t072 pages=232 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Évolution | \+0,8 % | \+8 % | \+29 % | \+14 % |  | \+9 % |  |  | \+2 % |  |  | \+19 % |  |  | -6 % |  |  | \+16 % |  |
-| › 2023 | 500 000 000 € | 501 000 000 € (p) | 541 819 714 € | 18 233 |  | 32 € |  |  | 8 185 € |  |  | 21 300 € |  |  | 231 € |  |  | 29 716 € |  |
-| › 2022** | 500 000 000 € | 537 169 070 € | 549 752 482 € | 18 648 |  | 31 € |  |  | 8 301 € |  |  | 20 905 € |  |  | 255 € |  |  | 29 481 € |  |
-| › 2021* | 553 672 405 € | 554 586 850 € | 553 362 564 € | 19 919 |  | 26 € |  |  | 8 178 € |  |  | 19 348 € |  |  | 255 € |  |  | 27 781 € |  |
-| › 2020 | 550 000 000 € | 451 821 518 € | 418 533 967 € | 15 954 |  | 29 € |  |  | 8 019 € |  |  | 17 968 € |  |  | 247 € |  |  | 26 234 € |  |
-| › 2019 | 496 000 000 € | 465 042 307 € | N.D. | 18 199 | N.D. |  |  | N.D. |  |  | N.D. |  |  | N.D. |  |  | 25 553 € |  |  |
-|  | Financement France Compétences - budget | Financement France Compétences - réalisé | Montant total des projets de transitions professionnels pris en charge | Nombre de projets | Coût horaire moyen des formations prises en |  | charge | Montant moyen des coûts pédagogiques des |  | projets pris en charge | Montant moyen des rémunérations des projets |  | pris en charge | Montant moyen des frais annexes des projets |  | pris en charge | Montants moyens des projets de transitions |  | professionnels pris en charge |
-<!-- /tableau -->
-
 Tableau 5 : Financement du dispositif PTP par France compétences entre 2019 et 2023
 
-2019 2020 2021* 2022** 2023 Évolution 496 000 000 € 550 000 000 € 553 672 405 € 500 000 000 € 500 000 000 € +0,8 % 465 042 307 € 451 821 518 € 554 586 850 € 537 169 070 €  501 000 000 € (p) +8 % N.D. 418 533 967 € 553 362 564 € 549 752 482 € 541 819 714 € +29 %
+|  | 2019 | 2020 | 2021* | 2022** | 2023 | Évolution |
+| --- | --- | --- | --- | --- | --- | --- |
+| Financement France Compétences - budget | 496 000 000 € | 550 000 000 € | 553 672 405 € | 500 000 000 € | 500 000 000 € | \+0,8 % |
+| Financement France Compétences - réalisé | 465 042 307 € | 451 821 518 € | 554 586 850 € | 537 169 070 € | 501 000 000 € (p) | \+8 % |
+| Montant total des projets de transitions professionnels pris en charge | N.D. | 418 533 967 € | 553 362 564 € | 549 752 482 € | 541 819 714 € | \+29 % |
+| Nombre de projets | 18 199 | 15 954 | 19 919 | 18 648 | 18 233 | \+14 % |
+| Coût horaire moyen des formations prises en charge | N.D. | 29 € | 26 € | 31 € | 32 € | \+9 % |
+| Montant moyen des coûts pédagogiques des projets pris en charge | N.D. | 8 019 € | 8 178 € | 8 301 € | 8 185 € | \+2 % |
+| Montant moyen des rémunérations des projets pris en charge | N.D. | 17 968 € | 19 348 € | 20 905 € | 21 300 € | \+19 % |
+| Montant moyen des frais annexes des projets pris en charge | N.D. | 247 € | 255 € | 255 € | 231 € | -6 % |
+| Montants moyens des projets de transitions professionnels pris en charge | 25 553 € | 26 234 € | 27 781 € | 29 481 € | 29 716 € | \+16 % |
 
-18 199 15 954 19 919 18 648 18 233 +14 % charge N.D. 29 € 26 € 31 € 32 € +9 %
-
-N.D. 8 019 € 8 178 € 8 301 € 8 185 € +2 %
-
-pris en charge N.D. 17 968 € 19 348 € 20 905 € 21 300 € +19 % pris en charge N.D. 247 € 255 € 255 € 231 € -6 %
-
-25 553 € 26 234 € 27 781 € 29 481 € 29 716 € +16 %
-
-Source : DGEFP ; CERIF Pro ; budgets initiaux de France Compétences de 2019 à 2023 ; comptes annuels de France Compétences de 2019 à 2022. *Dont 100 M€ du Plan de relance. ** Dont
+Source : DGEFP ; CERIF Pro ; budgets initiaux de France Compétences de 2019 à 2023 ; comptes annuels de France Compétences de 2019 à 2022. *Dont 100 M€ du Plan de relance. ** Dont 28 M€ de reversements sur contributions tardives de collecte de CUFPA.
+<!-- /tableau -->
 
 - 10 -
 
@@ -8188,62 +8073,21 @@ En 2023, les dépenses évitées par la modulation des taux auraient été les s
 <!-- p. 237 -->
 <!-- entete-page: 15 Annexe VII -->
 
+<!-- tableau id=p237-t123 pages=237 -->
 Tableau 6 : Simulation d’économie sur le financement des PTP selon différents scénarios sur les années 2020 à 2023
 
-<!-- tableau id=p237-t123 pages=237 -->
-2020 2021 2022 2023
+| Modulation des bénéficiaires éligibles | 2020 › Économie | 2020 › Part de la dépense totale des PTP | 2020 › Taux de projets | 2021 › Économie | 2021 › Part de la dépense totale des PTP | 2021 › Taux de projets | 2022 › Économie | 2022 › Part de la dépense total des PTP | 2022 › Taux de projets | 2023 › Économie | 2023 › Part de la dépense totale des PTP | 2023 › Taux de projets |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Exclusion des cadres | 30 903 467 € | 7 % | 6 % | 50 350 843 € | 9 % | 7 % | 55 940 008 € | 10 % | 8 % | 47 889 284 € | 9 % | 7 % |
+| Exclusion des moins de 30 ans | 58 067 682 € | 14 % | 15 % | 79 852 086 € | 14 % | 15 % | 74 065 692 € | 13 % | 14 % | 64 680 723 € | 12 % | 13 % |
+| Exclusion des niveaux master et + | 22 677 904 € | 5 % | 5 % | 36 398 531 € | 6 % | 6 % | 41 444 317 € | 7 % | 6 % | 38 355 499 € | 7 % | 6 % |
+| Prise en charge de la rémunération supérieure à 2 SMIC : |  |  |  |  |  |  |  |  |  |  |  |  |
+| › à 30% | 28 299 020 € | 7 % | 45 % | 40 598 877 € | 7 % | 45 % | 41 686 278 € | 7 % | 47 % | 35 416 851 € | 7 % | 43 % |
+| › à 50% | 20 213 585 € | 5 % |  | 28 999 198 € | 5 % |  | 29 775 913 € | 5 % |  | 25 297 750 € | 5 % |  |
+| › à 75% | 10 106 793 € | 2 % |  | 14 499 599 € | 3 % |  | 14 887 956 € | 3 % |  | 12 648 875 € | 2 % |  |
 
-| Économie | Part de la dépense totale des PTP |
-| --- | --- |
-|  | 7 % |
-| › 58 067 682 € | 14 % |
-| ›› 22 677 904 € | 5 % |
-| ›› à 30% 28 299 020 € | 7 % |
-| ›› à 50% 20 213 585 € | 5 % |
-| › à 75% 10 106 793 € | 2 % |
+Source : Mission.
 <!-- /tableau -->
-
-Part de
-
-Part de
-
-Part de
-
-la dépense
-
-Taux
-
-la dépense
-
-Taux
-
-la dépense
-
-Taux
-
-Économie
-
-de projets
-
-Économie
-
-de projets
-
-Économie
-
-de projets
-
-totale des PTP
-
-total des PTP
-
-totale des PTP
-
-6 % 50 350 843 € 9 % 7 %  55 940 008 € 10 % 8 % 47 889 284 € 9 % 7 % de 30 ans 15 % 79 852 086 € 14 % 15 %  74 065 692 € 13 % 14 % 64 680 723 € 12 % 13 %
-
-Exclusion des 5 % 36 398 531 € 6 % 6 % 41 444 317 € 7 % 6 % 38 355 499 € 7 % 6 %
-
-45 % 40 598 877 € 7 % 45 % 41 686 278 € 7 % 47 % 35 416 851 € 7 % 43 % 28 999 198 € 5 % 29 775 913 € 5 % 25 297 750 € 5 % 14 499 599 € 3 % 14 887 956 € 3 % 12 648 875 € 2 % Source : Mission.
 
 - 15 -
 
@@ -9261,57 +9105,29 @@ Ces augmentations sont portées à la fois par un allongement de la durée des f
 <!-- p. 271 -->
 <!-- entete-page: Annexe IX 13 -->
 
+<!-- tableau id=p271-t104 pages=271 -->
 Tableau 6 : Coûts pédagogiques de formation des demandeurs d’emploi financés par France travail14
 
-<!-- tableau id=p271-t104 pages=271 -->
-| 2018 | 2019 | 2020 |
-| --- | --- | --- |
-| 333 028 | 432 447 |  |
-| 70 263 | 83 512 |  |
-| 262 765 | 347 585 |  |
-| 522 348 k€ | 829 213 k€ |  |
-| 190 749 k€ | 278 937 k€ |  |
-| 0 | 0 |  |
-| 190 749 k€ | 278 937 k€ |  |
-| 37 % | 34 % |  |
-| 2 715 € | 3 340 € |  |
-| 343 h. | 374 h. |  |
-| 7,9 € | 8,8 € |  |
-| 331 599 k€ | 549 696 k€ |  |
-| 1 262 € | 1 581 € |  |
-| 190 h. | 211 h. |  |
-| 6,6 € | 7,5 € |  |
-<!-- /tableau -->
-
-2021 2022 Evol. 2022 à
-
-2018 287 363 347 327 354 540 +4 % hors FOAD 84 677 113 004 145 844 +106 %
-
-POEI, AFPR) 184 684 206 833 208 696 -20 %
-
-1 039 732 k€ 1 16 050 k€ +99 %
-
-collectifs 611 118 k€ 631 023 k€ +167 %
-
-dont FOAD 51 301 k€ 86 192 k€ 87 355 k€ hors FOAD 380 811 k€ 524 926 k€ 543 668 k€ +285 % 53 % 59 %
-
-4 457 € 4 585 € 4 561 € +68 %
-
-collective 462 h. 469 h. 456 h. +33 %
-
-collective 9,6 € 9,7 € 10,0 € +26 %
-
-428 614 k€ 485 027 k€ +46 %
-
-AFPR)
-
-2 125 € 2 072 € 2 324 € +84 %
-
-273 h. 259 h. 256 h. +35 %
-
-7,8 € 8,0 € 9,1 € +37 %
+| Montant en engagement | 2018 | 2019 | 2020 | 2021 | 2022 | Evol. 2022 à 2018 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Volume total formations | 333 028 | 432 447 | 287 363 | 347 327 | 354 540 | \+4 % |
+| › dont formations collectives, hors FOAD | 70 263 | 83 512 | 84 677 | 113 004 | 145 844 | \+106 % |
+| › dont aides individuelles (AIF, POEI, AFPR) | 262 765 | 347 585 | 184 684 | 206 833 | 208 696 | -20 % |
+| Ensemble des coûts pédagogiques | 522 348 k€ | 829 213 k€ | 819 651 k€ | 1 039 732 k€ | 1 16 050 k€ | \+99 % |
+| Coût pédagogique achats collectifs | 190 749 k€ | 278 937 k€ | 432 112 k€ | 611 118 k€ | 631 023 k€ | \+167 % |
+| › dont FOAD | 0 | 0 | 51 301 k€ | 86 192 k€ | 87 355 k€ |  |
+| › hors FOAD | 190 749 k€ | 278 937 k€ | 380 811 k€ | 524 926 k€ | 543 668 k€ | \+285 % |
+| part relative achats collectifs sur total coût pédagogique | 37 % | 34 % | 53 % | 59 % |  |  |
+| Coût unitaire par formation collective, hors FOAD | 2 715 € | 3 340 € | 4 457 € | 4 585 € | 4 561 € | \+68 % |
+| Durée moyenne de formation collective | 343 h. | 374 h. | 462 h. | 469 h. | 456 h. | \+33 % |
+| Coût horaire d'une formation collective | 7,9 € | 8,8 € | 9,6 € | 9,7 € | 10,0 € | \+26 % |
+| Coût pédagogique aides individuelles (AIF, POEI, AFPR) | 331 599 k€ | 549 696 k€ | 388 539 k€ | 428 614 k€ | 485 027 k€ | \+46 % |
+| Coût unitaire par formation en aides individuelles | 1 262 € | 1 581 € | 2 125 € | 2 072 € | 2 324 € | \+84 % |
+| Durée moyenne de formation pour les aides individuelles | 190 h. | 211 h. | 273 h. | 259 h. | 256 h. | \+35 % |
+| Coût horaire d'une formation pour les aides individuelles | 6,6 € | 7,5 € | 7,8 € | 8,0 € | 9,1 € | \+37 % |
 
 Source : France travail.
+<!-- /tableau -->
 
 14 Exprimés en engagement, et non en charges réellement supportées ; données transmises par France travail à la mission.
 
@@ -9656,43 +9472,16 @@ Source : France travail.
 <!-- entete-page: 22 Annexe IX -->
 
 <!-- tableau id=p280-t071 pages=280 -->
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Total entrées en formation |  |  |  | 75 070 | 18 % | 410 880 |
-| Non renseigné |  |  |  | 1 070 | 26 % | 4 090 |
-| POE Collective |  |  |  | 6 950 | 15 % | 46 970 |
-| + |  |  |  | 6 680 | 13 % | 49 990 |
-| Action de | formation | préalable au | recrutement |  |  |  |
-| › POE individuelle |  |  |  | 5 640 | 15 % | 38 780 |
-| + |  |  |  | 33 560 | 23 % | 148 910 |
-| Actions de | formation | conventionnées | (AFC) |  |  |  |
-| › Aides individuelles à la formation (AIF) |  |  |  | 21 170 | 17 % | 122 140 |
-|  |  |  |  | Nombre de demandeurs d'emploi de longue durée inscrits en formation | Part des DELD inscrits en formation | Total des entrées en formation |
-<!-- /tableau -->
-
 Tableau 8 : demandeurs d’emploi inscrits en formation prescrite par France travail (2022)
 
-Actions de
+|  | Aides individuelles à la formation (AIF) | Actions de formation conventionnées (AFC) | POE individuelle | Action de formation préalable au recrutement | POE Collective | Non renseigné | Total entrées en formation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de demandeurs d'emploi de longue durée inscrits en formation | 21 170 | 33 560 | 5 640 | 6 680 | 6 950 | 1 070 | 75 070 |
+| Part des DELD inscrits en formation | 17 % | 23 % | 15 % | 13 % | 15 % | 26 % | 18 % |
+| Total des entrées en formation | 122 140 | 148 910 | 38 780 | 49 990 | 46 970 | 4 090 | 410 880 |
 
-Action de formation préalable au recrutement
-
-Aides individuelles à la formation (AIF)
-
-formation conventionnées
-
-POE individuelle
-
-POE Collective Non renseigné
-
-Total entrées en
-
-formation
-
-(AFC)
-
-21 170 33 560 5 640 6 680 6 950 1 070 75 070
-
-formation 17 % 23 % 15 % 13 % 15 % 26 % 18 % formation 122 140 148 910 38 780 49 990 46 970 4 090 410 880
+Source : France travail, mission.
+<!-- /tableau -->
 
 - 22 -
 
@@ -9810,46 +9599,25 @@ Les coûts unitaires des POEC ont augmenté de 15,7 % entre 2019 et 2023 et vari
 <!-- entete-page: 26 Annexe IX -->
 
 <!-- tableau id=p284-t071 pages=284 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | \+96,48 % | \+28,96 % | \+42,34 % | -60,02 % | \+40,35 % | \+30,29 % | \+152,32 % | -29,79 % | \+49,38 % | N.A. | \+73,60 % | \+32,76 % |
-| › Évolution des | montants | engagés | 2023/2019* |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› |  |  |  | 4 860 | 4 524 | 5 882 | 3 307 | 4 729 | 3 996 | 5 367 | 4 698 | 5 576 | 4 311 | 3 135 | 4 739 |
-| ››› Bilan intermédiaire POEC 2023 | Coût POEC | par | stagiaire |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› | Nombre d'entrées |  |  | 1 885 | 21 046 | 3 338 | 494 | 2 242 | 1 239 | 4 229 | 3 967 | 4 342 | 767 | 2 274 | 45 823 |
-| + |  |  |  | 9 161 013 | 95 214 827 | 19 634 115 | 1 633 683 | 10 601 986 | 4 950 759 | 22 695 601 | 18 637 383 | 24 212 640 | 3 306 298 | 7 129 246 | 217 177 551 |
-| ›› | Montants engagés | (hors frais de | gestion) |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Coût POEC par stagiaire |  |  | 3 879 | 4 002 | 6 216 | 3 411 | 4 166 | 3 023 | 4 457 | 3 918 | 5 034 |  | 2 302 | 4 096 |
-| Bilan intermédiaire POEC 2019 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Nombre d'entrées |  |  | 1 202 | 18 449 | 2 219 | 1 198 | 1 813 | 1 257 | 2 018 | 6 775 | 3 220 |  | 1 784 | 39 935 |
-| + |  |  |  | 4 662 466 | 73 830 553 | 13 794 213 | 4 086 448 | 7 553 794 | 3 799 676 | 8 994 673 | 26 546 012 | 16 208 778 |  | 4 106 659 | 163 583 272 |
-| ›› | Montants engagés | (hors frais de | gestion) |  |  |  |  |  |  |  |  |  |  |  |  |
-| Opco |  |  |  | AFDAS | AKTO | ATLAS | Uniformation | CONSTRUCTYS | OPCAPIAT | Opco 2i | Opco EP | Opco MOBILITES | Opco SANTE | Opco OpcoMMERCE | TOTAL |
-<!-- /tableau -->
-
 Tableau 10 : Montants engagés avec les OCPO pour les POEC
 
-Bilan intermédiaire POEC 2023 Évolution des
+| Opco | Bilan intermédiaire POEC 2019 › Montants engagés (hors frais de gestion) | Bilan intermédiaire POEC 2019 › Nombre d'entrées | Bilan intermédiaire POEC 2019 › Coût POEC par stagiaire | Bilan intermédiaire POEC 2023 › Montants engagés (hors frais de gestion) | Bilan intermédiaire POEC 2023 › Nombre d'entrées | Bilan intermédiaire POEC 2023 › Coût POEC par stagiaire | Évolution des montants engagés 2023/2019* |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AFDAS | 4 662 466 | 1 202 | 3 879 | 9 161 013 | 1 885 | 4 860 | \+96,48 % |
+| AKTO | 73 830 553 | 18 449 | 4 002 | 95 214 827 | 21 046 | 4 524 | \+28,96 % |
+| ATLAS | 13 794 213 | 2 219 | 6 216 | 19 634 115 | 3 338 | 5 882 | \+42,34 % |
+| Uniformation | 4 086 448 | 1 198 | 3 411 | 1 633 683 | 494 | 3 307 | -60,02 % |
+| CONSTRUCTYS | 7 553 794 | 1 813 | 4 166 | 10 601 986 | 2 242 | 4 729 | \+40,35 % |
+| OPCAPIAT | 3 799 676 | 1 257 | 3 023 | 4 950 759 | 1 239 | 3 996 | \+30,29 % |
+| Opco 2i | 8 994 673 | 2 018 | 4 457 | 22 695 601 | 4 229 | 5 367 | \+152,32 % |
+| Opco EP | 26 546 012 | 6 775 | 3 918 | 18 637 383 | 3 967 | 4 698 | -29,79 % |
+| Opco MOBILITES | 16 208 778 | 3 220 | 5 034 | 24 212 640 | 4 342 | 5 576 | \+49,38 % |
+| Opco SANTE |  |  |  | 3 306 298 | 767 | 4 311 | N.A. |
+| Opco OpcoMMERCE | 4 106 659 | 1 784 | 2 302 | 7 129 246 | 2 274 | 3 135 | \+73,60 % |
+| TOTAL | 163 583 272 | 39 935 | 4 096 | 217 177 551 | 45 823 | 4 739 | \+32,76 % |
 
-montants
-
-Montants engagés
-
-Coût POEC
-
-Coût POEC par
-
-Nombre d'entrées
-
-engagés 2023/2019*
-
-par stagiaire AFDAS 3 879 9 161 013 1 885 4 860 +96,48 % AKTO 4 002 95 214 827 21 046 4 524 +28,96 % ATLAS 6 216 19 634 115 3 338 5 882 +42,34 % Uniformation 3 411 1 633 683 494 3 307 -60,02 % CONSTRUCTYS 4 166 10 601 986 2 242 4 729 +40,35 % OPCAPIAT 3 023 4 950 759 1 239 3 996 +30,29 % Opco 2i 4 457 22 695 601 4 229 5 367 +152,32 % Opco EP 3 918 18 637 383 3 967 4 698 -29,79 % 5 034 24 212 640 4 342 5 576 +49,38 % Opco SANTE 3 306 298 767 4 311 N.A. 2 302 7 129 246 2 274 3 135 +73,60 % TOTAL 4 096 217 177 551 45 823 4 739 +32,76 %
-
-(hors frais de
-
-stagiaire
-
-gestion)
+Source : France travail. ; * évolution 2020/2023 pour Opco Santé.
+<!-- /tableau -->
 
 - 26 -
 

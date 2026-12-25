@@ -1834,11 +1834,11 @@ Tableau 4 : Analyse des opérations d’aménagement consommant de l’espace
 
 | Classe de densité | Part dans la production de logements | Nombre de logements produits | Part dans la consommation d’espaces | Nombre d’hectares consommés | Nombre d’opérations concernées |
 | --- | --- | --- | --- | --- | --- |
-| Entre 1 et 5 log /ha | on de nts 7,9 % 1,2 % 6,9 % | ments duits 92 092 31 669 98 295 | mation aces 30,2 % 21,2 % 20,7 % | ctares ommés 29 383 20 635 20 150 | 63 569 |
-| Entre 5 et 8 log /ha | ents 7,9 % 11,2 % 16,9 % 19,8 % | oduits 92 092 131 669 198 295 231 686 | aces 30,2 % 21,2 % 20,7 % 15,8 % | ommés 29 383 20 635 20 150 15 346 | 70 670 |
-| Entre 8 et 12 log /ha | 7,9 % 11,2 % 16,9 % 19,8 % 44,3 % | 92 092 131 669 198 295 231 686 519 196 | 30,2 % 21,2 % 20,7 % 15,8 % 12,0 % | 29 383 20 635 20 150 15 346 11 699 | 79 584 |
-| Entre 12 et 20 log /ha | 11,2 % 16,9 % 19,8 % 44,3 % de logem | 131 669 198 295 231 686 519 196 dans les o | o 21,2 % 20,7 % 15,8 % 12,0 % d’aména | 20 635 20 150 15 346 11 699 t en ext | 57 129 |
-| Plus de 20 log/ha | 16,9 % 19,8 % 44,3 % de logem | 198 295 231 686 519 196 dans les o | o 20,7 % 15,8 % 12,0 % d’aména | 20 150 15 346 11 699 t en ext | 66 337 |
+| Entre 1 et 5 log /ha | 7,9 % | 92 092 | 30,2 % | 29 383 | 63 569 |
+| Entre 5 et 8 log /ha | 11,2 % | 131 669 | 21,2 % | 20 635 | 70 670 |
+| Entre 8 et 12 log /ha | 16,9 % | 198 295 | 20,7 % | 20 150 | 79 584 |
+| Entre 12 et 20 log /ha | 19,8 % | 231 686 | 15,8 % | 15 346 | 57 129 |
+| Plus de 20 log/ha | 44,3 % | 519 196 | 12,0 % | 11 699 | 66 337 |
 <!-- /tableau -->
 
 Source : Rapport d’étude, La densité de logement dans les opérations d’aménagement en extension urbaine, juin 2022, Cerema.
@@ -2141,18 +2141,16 @@ L’étude montre ainsi que la sensibilité des finances communales au ZAN est s
 
 Les auteurs en concluent qu’à sensibilité comparable, il existe dans les faits différentes trajectoires d’artificialisation des sols, beaucoup plus liées à des choix d’efficacité (ou non) de l’artificialisation qu’à la question de la fiscalité et des finances locales. Même si les communes des ceintures urbaines semblent plus particulièrement concernées, la question des effets de l’artificialisation renvoie plus à un modèle de développement urbain, et à des choix politiques sous-jacents, qu’à un enjeu de recettes fiscales.
 
-Tableau 7 : Élasticité des recettes communales à la construction résidentielle et dynamiques
-
 <!-- tableau id=p075-t280 pages=75 -->
-d'artificialisation des sols pour l'habitat
+Tableau 7 : Élasticité des recettes communales à la construction résidentielle et dynamiques d'artificialisation des sols pour l'habitat
 
 | Nombre de communes | Haute-Garonne | Grands centres urbains | Centres urbains interm. et petites villes | Ceintures urbaines | Bourgs ruraux | Rural à habitat dispersé | Rural à habitat très dispersé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 586 0,35 | ns 18 32 | s 13 41 | 54 43 | 67 41 | rsé 265 0,34 | 169 |
-| › Élasticité des Recettes Fiscales (RF - 2023) | 586 0,35 81 % | 18 0,32 60 % | 13 0,41 48 % | 54 0,43 23 % | 67 0,41 06 % | 265 0,34 42 % | 0,31 |
-| ›› Part de la construction neuve dans le stock20 | 0,35 1,81 % | 0,32 1,60 % | 0,41 1,48 % | 0,43 3,23 % | 0,41 2,06 % | 0,34 1,42 % | 0,66 % |
-| › Part du territoire artificialisé pour l’habitat21 | 0,06 % | 0,13 % | 0,06 % | 0,16 % | 0,10 % | 0,04 % | 0,01 % |
-| › Efficacité de l’artificialisation22 | 0,29 ances | lo 1,17 à la co | co 0,41 tion rés | 0,33 elle ? ». | 0,15 pport d | 0,12 2025, p | p 0,08 |
+|  | 586 | 18 | 13 | 54 | 67 | 265 | 169 |
+| Élasticité des Recettes Fiscales (RF - 2023) | 0,35 | 0,32 | 0,41 | 0,43 | 0,41 | 0,34 | 0,31 |
+| Part de la construction neuve dans le stock20 | 1,81 % | 1,60 % | 1,48 % | 3,23 % | 2,06 % | 1,42 % | 0,66 % |
+| Part du territoire artificialisé pour l’habitat21 | 0,06 % | 0,13 % | 0,06 % | 0,16 % | 0,10 % | 0,04 % | 0,01 % |
+| Efficacité de l’artificialisation22 | 0,29 | 1,17 | 0,41 | 0,33 | 0,15 | 0,12 | 0,08 |
 <!-- /tableau -->
 
 Source : « Quelle sensibilité des finances locales à la construction résidentielle ? ». Rapport de mai 2025, page 24.
@@ -4429,23 +4427,25 @@ Un scénario intermédiaire de multiplication par deux de la densité en extensi
 En conservant un facteur de densification de l’extension de deux, et en augmentant la densité du renouvellement par un facteur 1,18 (ou en conservant le facteur de densification du renouvellement de 1,1 et en multipliant la densité en extension par un facteur 2,75), la simulation montre qu’il n’y aurait plus besoin de faire un effort supplémentaire de renouvellement par rapport à ce qui est déjà réalisé aujourd’hui : le coût supplémentaire est alors nul.
 
 <!-- p. 139 -->
-<!-- entete-page: Tableau 12 : Effort financier annuel induit par le renouvellement urbain supplémentaire nécessaire pour atteindre les objectifs intermédiaires du ZAN (en M€) Annexe II 27 -->
+<!-- entete-page: Annexe II 27 -->
 <!-- pied-page: - 27 - -->
 
 <!-- tableau id=p139-t100 pages=139 -->
-|  |  | Effort de densification en extension › × 𝟏𝟏 (+𝟎𝟎 %) | Effort de densification en extension › × 𝟏𝟏, 𝟐𝟐𝟐𝟐 (+𝟐𝟐𝟐𝟐 %) | Effort de densification en extension › × 𝟏𝟏, 𝟓𝟓 (+𝟓𝟓𝟓𝟓 %) | Effort de densification en extension › × 𝟏𝟏, 𝟕𝟕𝟕𝟕 (+𝟕𝟕𝟕𝟕 %) | Effort de densification en extension › × 𝟐𝟐 (+𝟏𝟏𝟏𝟏𝟏𝟏 %) | Effort de densification en extension › × 𝟐𝟐, 𝟐𝟐𝟐𝟐 (+𝟏𝟏𝟏𝟏𝟏𝟏 %) | Effort de densification en extension › × 𝟐𝟐, 𝟓𝟓 (+𝟏𝟏𝟏𝟏𝟏𝟏 %) | Effort de densification en extension › × 𝟐𝟐, 𝟕𝟕𝟕𝟕 (+𝟏𝟏𝟏𝟏𝟏𝟏 %) | Effort de densification en extension › × 𝟑𝟑 (+𝟐𝟐𝟐𝟐𝟐𝟐 %) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | × 𝟏𝟏 (+𝟎𝟎 %) | 3 430 | 3 049 | 2 668 | 2 286 | 1 905 | 1 523 | 1 142 | 761 | 379 |
-|  | × 𝟏𝟏, 𝟎𝟎𝟎𝟎 (+𝟐𝟐 %) | 3 206 | 2 825 | 2 443 | 2 062 | 1 680 | 1 299 | 918 | 536 | 155 |
-|  | × 𝟏𝟏, 𝟎𝟎𝟎𝟎 (+𝟒𝟒 %) | 2 982 | 2 600 | 2 219 | 1 838 | 1 456 | 1 075 | 693 | 312 | 0 |
-|  | × 𝟏𝟏, 𝟎𝟎𝟎𝟎 (+𝟔𝟔 %) | 2 757 | 2 376 | 1 995 | 1 613 | 1 232 | 850 | 469 | 88 | 0 |
-|  | × 𝟏𝟏, 𝟎𝟎𝟎𝟎 (+𝟖𝟖 %) | 2 533 | 2 152 | 1 770 | 1 389 | 1 008 | 626 | 245 | 0 | 0 |
-| › Effort de densification en renouvellement | × 𝟏𝟏, 𝟏𝟏 (+𝟖𝟖 %) × 𝟏𝟏, 𝟏𝟏 (+𝟏𝟏𝟏𝟏 %) × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏%) | 2 533 2 309 2 084 | 1 927 | 1 546 | 1 165 | 783 | 402 | 20 | 0 | 0 |
-|  | × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏 %) × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏 %) × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏%) | 2 309 2 084 1 860 | 1 703 | 1 322 | 940 | 559 | 177 | 0 | 0 | 0 |
-|  | × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏 %) × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏 %) × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏%) | 2 084 1 860 1 636 | 1 479 | 1 097 | 716 | 335 | 0 | 0 | 0 | 0 |
-|  | × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏 %) × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏 %) × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏%) | 1 860 1 636 1 411 | 1 254 | 873 | 492 | 110 | 0 | 0 | 0 | 0 |
-|  | × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏 %) × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏 %) × 𝟏𝟏, 𝟐𝟐 (+𝟐𝟐𝟐𝟐%) | 1 636 1 411 1 187 | 1 030 | 649 | 267 | 0 | 0 | 0 | 0 | 0 |
-| › | × 𝟏𝟏, 𝟐𝟐 (+𝟏𝟏𝟏𝟏 %) × 𝟏𝟏, 𝟐𝟐 (+𝟐𝟐𝟐𝟐 %) e : Mission. vellement | 1 411 1 187 Note de suppléme | 806 | 424 | 43 | 0 | 0 | 0 | 0 | 0 |
+Tableau 12 : Effort financier annuel induit par le renouvellement urbain supplémentaire nécessaire pour atteindre les objectifs intermédiaires du ZAN (en M€)
+
+| Effort de densification en renouvellement | Effort de densification en extension › × 1 (+0 %) | Effort de densification en extension › × 1,25 (+25 %) | Effort de densification en extension › × 1,5 (+50 %) | Effort de densification en extension › × 1,75 (+75 %) | Effort de densification en extension › × 2 (+100 %) | Effort de densification en extension › × 2,25 (+125 %) | Effort de densification en extension › × 2,5 (+150 %) | Effort de densification en extension › × 2,75 (+175 %) | Effort de densification en extension › × 3 (+200 %) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| × 1 (+0 %) | 3 430 | 3 049 | 2 668 | 2 286 | 1 905 | 1 523 | 1 142 | 761 | 379 |
+| × 1,02 (+2 %) | 3 206 | 2 825 | 2 443 | 2 062 | 1 680 | 1 299 | 918 | 536 | 155 |
+| × 1,04 (+4 %) | 2 982 | 2 600 | 2 219 | 1 838 | 1 456 | 1 075 | 693 | 312 | 0 |
+| × 1,06 (+6 %) | 2 757 | 2 376 | 1 995 | 1 613 | 1 232 | 850 | 469 | 88 | 0 |
+| × 1,08 (+8 %) | 2 533 | 2 152 | 1 770 | 1 389 | 1 008 | 626 | 245 | 0 | 0 |
+| × 1,1 (+10 %) | 2 309 | 1 927 | 1 546 | 1 165 | 783 | 402 | 20 | 0 | 0 |
+| × 1,12 (+12 %) | 2 084 | 1 703 | 1 322 | 940 | 559 | 177 | 0 | 0 | 0 |
+| × 1,14 (+14 %) | 1 860 | 1 479 | 1 097 | 716 | 335 | 0 | 0 | 0 | 0 |
+| × 1,16 (+16 %) | 1 636 | 1 254 | 873 | 492 | 110 | 0 | 0 | 0 | 0 |
+| × 1,18 (+18 %) | 1 411 | 1 030 | 649 | 267 | 0 | 0 | 0 | 0 | 0 |
+| × 1,2 (+20 %) | 1 187 | 806 | 424 | 43 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 Source : Mission. Note de lecture : Sans effort sur la densification en renouvellement ou en extension, le besoin en renouvellement supplémentaire induit un surcoût annuel estimé de 3 430 M€ ; en augmentant la densité en extension de 100 %(x2) et celle en renouvellement de 10 %(x1,1), le surcoût annuel estimé est de 783 M€.
