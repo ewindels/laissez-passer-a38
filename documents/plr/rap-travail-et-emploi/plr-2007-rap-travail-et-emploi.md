@@ -2263,29 +2263,28 @@ Dans le prolongement de la loi n° 2005-12 du 11 février 2005 relative à l’�
 
 ##### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p083-t221 pages=83 -->
+<!-- tableau id=p083-t221 pages=83 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Consommation |  |  |  |  |  |  |  |
-| › 01 | Indemnisation des demandeurs |  | 2 729 434 000 | 2 729 434 000 |  | 2 707 934 000 | 2 707 934 000 |
-| + | d’emploi et rapprochement de l’offre et de la demande d’emploi |  | 3 287 221 954 | 3 287 221 954 |  | 3 242 323 826 | 3 242 323 826 |
-| › | 01-01 Indemnisation des demandeurs |  | 1 212 420 000 | 1 212 420 000 |  | 1 212 420 000 | 1 212 420 000 |
-| + | d’emploi |  | 1 960 834 756 | 1 960 834 756 |  | 1 960 816 490 | 1 960 816 490 |
-| › | 01-02 Rapprochement de l’offre et de la |  | 1 517 014 000 | 1 517 014 000 |  | 1 495 514 000 | 1 495 514 000 |
-| + | demande d’emploi |  | 1 326 387 198 | 1 326 387 198 |  | 1 281 507 336 | 1 281 507 336 |
-| ›› 02 | Mise en situation d’emploi des |  | 3 222 121 600 | 3 222 121 600 |  | 3 449 591 600 | 3 449 591 600 |
-| + | publics fragiles |  | 3 644 577 391 | 3 644 577 391 |  | 3 652 090 973 | 3 652 090 973 |
-| › | 02-01 Construction de parcours vers |  | 2 541 789 000 | 2 541 789 000 |  | 2 769 259 000 | 2 769 259 000 |
-| + | l’emploi durable |  | 3 053 947 470 | 3 053 947 470 |  | 3 053 947 470 | 3 053 947 470 |
-| › | 02-02 Accompagnement des publics les |  | 680 332 600 | 680 332 600 |  | 680 332 600 | 680 332 600 |
-| + | plus en difficultés |  | 590 629 921 | 590 629 921 |  | 598 143 503 | 598 143 503 |
-| Totaux des crédits prévus en LFI |  |  | 5 951 555 600 | 5 951 555 600 |  | 6 157 525 600 | 6 157 525 600 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+1 034 961 197 | \+1 034 961 197 | 0 | \+778 961 197 | \+778 961 197 |
-| Totaux des crédits ouverts |  | 0 | 6 986 516 797 | 6 986 516 797 | 0 | 6 936 486 797 | 6 936 486 797 |
-| Totaux des crédits consommés |  |  | 6 931 799 345 | 6 931 799 345 |  | 6 894 414 799 | 6 894 414 799 |
-| Crédits consommés - crédits ouverts |  | 0 | -54 717 452 | -54 717 452 | 0 | -42 071 998 | -42 071 998 |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi | Prévision LFI |  | 2 729 434 000 | 2 729 434 000 |  | 2 707 934 000 | 2 707 934 000 |
+| + |  | Consommation |  | 3 287 221 954 | 3 287 221 954 |  | 3 242 323 826 | 3 242 323 826 |
+| › 01-01 | Indemnisation des demandeurs d’emploi | Prévision LFI |  | 1 212 420 000 | 1 212 420 000 |  | 1 212 420 000 | 1 212 420 000 |
+| + |  | Consommation |  | 1 960 834 756 | 1 960 834 756 |  | 1 960 816 490 | 1 960 816 490 |
+| › 01-02 | Rapprochement de l’offre et de la demande d’emploi | Prévision LFI |  | 1 517 014 000 | 1 517 014 000 |  | 1 495 514 000 | 1 495 514 000 |
+| + |  | Consommation |  | 1 326 387 198 | 1 326 387 198 |  | 1 281 507 336 | 1 281 507 336 |
+| 02 | Mise en situation d’emploi des publics fragiles | Prévision LFI |  | 3 222 121 600 | 3 222 121 600 |  | 3 449 591 600 | 3 449 591 600 |
+| + |  | Consommation |  | 3 644 577 391 | 3 644 577 391 |  | 3 652 090 973 | 3 652 090 973 |
+| › 02-01 | Construction de parcours vers l’emploi durable | Prévision LFI |  | 2 541 789 000 | 2 541 789 000 |  | 2 769 259 000 | 2 769 259 000 |
+| + |  | Consommation |  | 3 053 947 470 | 3 053 947 470 |  | 3 053 947 470 | 3 053 947 470 |
+| › 02-02 | Accompagnement des publics les plus en difficultés | Prévision LFI |  | 680 332 600 | 680 332 600 |  | 680 332 600 | 680 332 600 |
+| + |  | Consommation |  | 590 629 921 | 590 629 921 |  | 598 143 503 | 598 143 503 |
+| Totaux des crédits prévus en LFI |  |  |  | 5 951 555 600 | 5 951 555 600 |  | 6 157 525 600 | 6 157 525 600 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+1 034 961 197 | \+1 034 961 197 | 0 | \+778 961 197 | \+778 961 197 |
+| Totaux des crédits ouverts |  |  | 0 | 6 986 516 797 | 6 986 516 797 | 0 | 6 936 486 797 | 6 936 486 797 |
+| Totaux des crédits consommés |  |  |  | 6 931 799 345 | 6 931 799 345 |  | 6 894 414 799 | 6 894 414 799 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -54 717 452 | -54 717 452 | 0 | -42 071 998 | -42 071 998 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

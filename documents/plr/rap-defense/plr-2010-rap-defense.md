@@ -9741,57 +9741,55 @@ L’indicateur confirme la tendance baissière constatée par rapport aux année
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p241-t221 pages=241 -->
+<!-- tableau id=p241-t221 pages=241 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Consommation |  |  |  |  |  |  |  |
-| › 01 | Direction et pilotage | 52 264 092 | 13 226 249 | 65 490 341 | 52 264 092 | 13 226 249 | 65 490 341 |
-| + |  | 54 729 444 | 11 752 567 | 66 482 011 | 54 729 444 | 13 602 229 | 68 331 673 |
-| ›› 02 | Fonction de contrôle | 27 329 846 | 1 244 622 | 28 574 468 | 27 329 846 | 1 244 622 | 28 574 468 |
-| + |  | 21 580 129 | 1 159 664 | 22 739 793 | 21 580 129 | 1 169 354 | 22 749 483 |
-| ›› 03 | Gestion centrale | 214 600 780 | 184 083 001 | 400 549 826 | 214 600 780 | 244 103 001 | 460 569 826 |
-| + |  | 224 114 441 | 171 007 549 | 395 121 990 | 224 114 441 | 242 031 249 | 466 145 690 |
-| › | 03-01 Gestion centrale - programme | 204 117 918 | 184 083 001 | 390 066 964 | 204 117 918 | 244 103 001 | 450 086 964 |
-| + | "Soutien de la politique de la défense" | 215 714 361 | 170 665 794 | 386 380 155 | 215 714 361 | 241 734 635 | 457 448 996 |
-| › | 03-02 Soutien - autres programmes | 10 482 862 | 0 | 10 482 862 | 10 482 862 | 0 | 10 482 862 |
-| + |  | 8 400 080 | 341 755 | 8 741 835 | 8 400 080 | 296 614 | 8 696 694 |
-| ›› 04 | Politique immobilière | 252 517 765 | 999 827 710 | 1 252 895 475 | 252 517 765 | 708 937 316 | 962 005 081 |
-| + |  | 251 986 563 | 1 055 304 252 | 1 307 290 815 | 251 986 563 | 1 036 190 861 | 1 288 177 424 |
-| › | 04-01 Logement familial |  | 94 286 764 | 94 286 764 |  | 74 286 764 | 74 286 764 |
-| + |  |  | 118 169 170 | 118 169 170 |  | 107 125 737 | 107 125 737 |
-| › | 04-02 Infrastructure | 252 517 765 | 905 540 946 | 1 158 608 711 | 252 517 765 | 568 650 552 | 821 718 317 |
-| + |  | 251 986 563 | 942 792 963 | 1 194 779 526 | 251 986 563 | 880 728 664 | 1 132 715 227 |
-| › | 04-03 Plan de relance - Immobilier défense |  |  |  |  | 66 000 000 | 66 000 000 |
-| + |  |  | -5 657 881 | -5 657 881 |  | 48 336 460 | 48 336 460 |
-| ›› 05 | Systèmes d’information, d’administration et de gestion |  | 143 339 659 | 143 339 659 |  | 147 373 659 | 147 373 659 |
-| + |  |  | 121 600 564 | 121 600 564 |  | 139 662 885 | 139 662 885 |
-| ›› 06 | Accompagnement de la politique des ressources | 252 390 620 | 110 901 450 | 365 553 983 | 252 390 620 | 110 901 450 | 365 553 983 |
-| + |  | 265 104 812 | 104 814 721 | 369 919 533 | 265 104 812 | 107 129 069 | 372 233 881 |
-| ›› | humaines |  |  |  |  |  |  |
-| › | 06-01 Action sociale | 76 265 769 | 81 625 929 | 158 653 611 | 76 265 769 | 81 625 929 | 158 653 611 |
-| + |  | 71 773 482 | 85 090 884 | 156 864 366 | 71 773 482 | 85 437 701 | 157 211 183 |
-| › | 06-02 Autres politiques de ressources humaines | 134 567 712 | 11 927 695 | 147 995 407 | 134 567 712 | 11 927 695 | 147 995 407 |
-| + |  | 160 388 485 | 5 279 582 | 165 668 067 | 160 388 485 | 8 591 257 | 168 979 742 |
-| › | 06-03 Reconversion (nouveau) | 41 557 139 | 17 347 826 | 58 904 965 | 41 557 139 | 17 347 826 | 58 904 965 |
-| + |  | 32 942 845 | 14 444 255 | 47 387 100 | 32 942 845 | 13 100 111 | 46 042 956 |
-| ›› 08 | Promotion et valorisation du patrimoine culturel | 25 344 303 | 27 523 426 | 53 227 729 | 25 344 303 | 28 022 100 | 53 726 403 |
-| + |  | 25 105 906 | 31 321 800 | 56 427 706 | 25 105 906 | 31 679 256 | 56 785 162 |
-| › | 08-01 Actions culturelles et mise en valeur du patrimoine |  | 23 766 099 | 23 826 099 |  | 23 766 099 | 23 826 099 |
-| + |  |  | 27 039 207 | 27 039 207 |  | 27 121 207 | 27 121 207 |
-| › | 08-02 Gestion et communication des archives historiques de la défense | 25 344 303 | 3 757 327 | 29 401 630 | 25 344 303 | 4 256 001 | 29 900 304 |
-| + |  | 25 105 906 | 4 282 593 | 29 388 499 | 25 105 906 | 4 558 049 | 29 663 955 |
-| ›› 09 | Communication | 12 289 141 | 28 849 850 | 41 252 991 | 12 289 141 | 28 849 850 | 41 252 991 |
-| + |  | 11 540 729 | 29 592 770 | 41 133 499 | 11 540 729 | 28 911 524 | 40 452 253 |
-| ›› 10 | Restructurations | 58 717 200 | 614 919 604 | 673 636 804 | 58 717 200 | 301 611 650 | 360 328 850 |
-| + |  | 105 258 336 | 424 816 389 | 530 074 725 | 105 258 336 | 131 899 417 | 237 157 753 |
-| › | 10-01 Accompagnement social des restructurations | 58 717 200 | 19 178 800 | 77 896 000 | 58 717 200 | 19 178 800 | 77 896 000 |
-| + |  | 105 258 336 | 11 748 783 | 117 007 119 | 105 258 336 | 11 154 651 | 116 412 987 |
-| › | 10-02 Mise en oeuvre du nouveau plan de stationnement |  | 547 000 000 | 547 000 000 |  | 268 000 000 | 268 000 000 |
-| + |  |  | 393 838 597 | 393 838 597 |  | 117 901 835 | 117 901 835 |
-| › | 10-03 Accompagnement économique des restructurations |  | 48 740 804 | 48 740 804 |  | 14 432 850 | 14 432 850 |
-| + |  |  | 19 229 009 | 19 229 009 |  | 2 842 931 | 2 842 931 |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Direction et pilotage | Prévision LFI | 52 264 092 | 13 226 249 | 65 490 341 | 52 264 092 | 13 226 249 | 65 490 341 |
+| + |  | Consommation | 54 729 444 | 11 752 567 | 66 482 011 | 54 729 444 | 13 602 229 | 68 331 673 |
+| 02 | Fonction de contrôle | Prévision LFI | 27 329 846 | 1 244 622 | 28 574 468 | 27 329 846 | 1 244 622 | 28 574 468 |
+| + |  | Consommation | 21 580 129 | 1 159 664 | 22 739 793 | 21 580 129 | 1 169 354 | 22 749 483 |
+| 03 | Gestion centrale | Prévision LFI | 214 600 780 | 184 083 001 | 400 549 826 | 214 600 780 | 244 103 001 | 460 569 826 |
+| + |  | Consommation | 224 114 441 | 171 007 549 | 395 121 990 | 224 114 441 | 242 031 249 | 466 145 690 |
+| › 03-01 | Gestion centrale - programme "Soutien de la politique de la défense" | Prévision LFI | 204 117 918 | 184 083 001 | 390 066 964 | 204 117 918 | 244 103 001 | 450 086 964 |
+| + |  | Consommation | 215 714 361 | 170 665 794 | 386 380 155 | 215 714 361 | 241 734 635 | 457 448 996 |
+| › 03-02 | Soutien - autres programmes | Prévision LFI | 10 482 862 | 0 | 10 482 862 | 10 482 862 | 0 | 10 482 862 |
+| + |  | Consommation | 8 400 080 | 341 755 | 8 741 835 | 8 400 080 | 296 614 | 8 696 694 |
+| 04 | Politique immobilière | Prévision LFI | 252 517 765 | 999 827 710 | 1 252 895 475 | 252 517 765 | 708 937 316 | 962 005 081 |
+| + |  | Consommation | 251 986 563 | 1 055 304 252 | 1 307 290 815 | 251 986 563 | 1 036 190 861 | 1 288 177 424 |
+| › 04-01 | Logement familial | Prévision LFI |  | 94 286 764 | 94 286 764 |  | 74 286 764 | 74 286 764 |
+| + |  | Consommation |  | 118 169 170 | 118 169 170 |  | 107 125 737 | 107 125 737 |
+| › 04-02 | Infrastructure | Prévision LFI | 252 517 765 | 905 540 946 | 1 158 608 711 | 252 517 765 | 568 650 552 | 821 718 317 |
+| + |  | Consommation | 251 986 563 | 942 792 963 | 1 194 779 526 | 251 986 563 | 880 728 664 | 1 132 715 227 |
+| › 04-03 | Plan de relance - Immobilier défense | Prévision LFI |  |  |  |  | 66 000 000 | 66 000 000 |
+| + |  | Consommation |  | -5 657 881 | -5 657 881 |  | 48 336 460 | 48 336 460 |
+| 05 | Systèmes d’information, d’administration et de gestion | Prévision LFI |  | 143 339 659 | 143 339 659 |  | 147 373 659 | 147 373 659 |
+| + |  | Consommation |  | 121 600 564 | 121 600 564 |  | 139 662 885 | 139 662 885 |
+| 06 | Accompagnement de la politique des ressources humaines | Prévision LFI | 252 390 620 | 110 901 450 | 365 553 983 | 252 390 620 | 110 901 450 | 365 553 983 |
+| + |  | Consommation | 265 104 812 | 104 814 721 | 369 919 533 | 265 104 812 | 107 129 069 | 372 233 881 |
+| › 06-01 | Action sociale | Prévision LFI | 76 265 769 | 81 625 929 | 158 653 611 | 76 265 769 | 81 625 929 | 158 653 611 |
+| + |  | Consommation | 71 773 482 | 85 090 884 | 156 864 366 | 71 773 482 | 85 437 701 | 157 211 183 |
+| › 06-02 | Autres politiques de ressources humaines | Prévision LFI | 134 567 712 | 11 927 695 | 147 995 407 | 134 567 712 | 11 927 695 | 147 995 407 |
+| + |  | Consommation | 160 388 485 | 5 279 582 | 165 668 067 | 160 388 485 | 8 591 257 | 168 979 742 |
+| › 06-03 | Reconversion (nouveau) | Prévision LFI | 41 557 139 | 17 347 826 | 58 904 965 | 41 557 139 | 17 347 826 | 58 904 965 |
+| + |  | Consommation | 32 942 845 | 14 444 255 | 47 387 100 | 32 942 845 | 13 100 111 | 46 042 956 |
+| 08 | Promotion et valorisation du patrimoine culturel | Prévision LFI | 25 344 303 | 27 523 426 | 53 227 729 | 25 344 303 | 28 022 100 | 53 726 403 |
+| + |  | Consommation | 25 105 906 | 31 321 800 | 56 427 706 | 25 105 906 | 31 679 256 | 56 785 162 |
+| › 08-01 | Actions culturelles et mise en valeur du patrimoine | Prévision LFI |  | 23 766 099 | 23 826 099 |  | 23 766 099 | 23 826 099 |
+| + |  | Consommation |  | 27 039 207 | 27 039 207 |  | 27 121 207 | 27 121 207 |
+| › 08-02 | Gestion et communication des archives historiques de la défense | Prévision LFI | 25 344 303 | 3 757 327 | 29 401 630 | 25 344 303 | 4 256 001 | 29 900 304 |
+| + |  | Consommation | 25 105 906 | 4 282 593 | 29 388 499 | 25 105 906 | 4 558 049 | 29 663 955 |
+| 09 | Communication | Prévision LFI | 12 289 141 | 28 849 850 | 41 252 991 | 12 289 141 | 28 849 850 | 41 252 991 |
+| + |  | Consommation | 11 540 729 | 29 592 770 | 41 133 499 | 11 540 729 | 28 911 524 | 40 452 253 |
+| 10 | Restructurations | Prévision LFI | 58 717 200 | 614 919 604 | 673 636 804 | 58 717 200 | 301 611 650 | 360 328 850 |
+| + |  | Consommation | 105 258 336 | 424 816 389 | 530 074 725 | 105 258 336 | 131 899 417 | 237 157 753 |
+| › 10-01 | Accompagnement social des restructurations | Prévision LFI | 58 717 200 | 19 178 800 | 77 896 000 | 58 717 200 | 19 178 800 | 77 896 000 |
+| + |  | Consommation | 105 258 336 | 11 748 783 | 117 007 119 | 105 258 336 | 11 154 651 | 116 412 987 |
+| › 10-02 | Mise en oeuvre du nouveau plan de stationnement | Prévision LFI |  | 547 000 000 | 547 000 000 |  | 268 000 000 | 268 000 000 |
+| + |  | Consommation |  | 393 838 597 | 393 838 597 |  | 117 901 835 | 117 901 835 |
+| › 10-03 | Accompagnement économique des restructurations | Prévision LFI |  | 48 740 804 | 48 740 804 |  | 14 432 850 | 14 432 850 |
+| + |  | Consommation |  | 19 229 009 | 19 229 009 |  | 2 842 931 | 2 842 931 |
 <!-- /tableau -->
 
 <!-- p. 242 -->

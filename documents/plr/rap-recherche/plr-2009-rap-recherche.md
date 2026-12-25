@@ -23304,44 +23304,42 @@ Les résultats 2009 sont supérieurs aux prévisions, notamment en raison du suc
 
 ###### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p613-t221 pages=613 -->
+<!-- tableau id=p613-t221 pages=613 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Consommation |  |  |  |  |  |  |  |
-| › 01 | Recherche et développement |  | 46 506 341 | 46 506 341 |  | 45 956 341 | 45 956 341 |
-| + | dans le domaine du génie civil et de l’aménagement |  | 46 552 383 | 46 552 383 |  | 45 448 954 | 45 448 954 |
-| › | 01-01 Conception, construction, |  | 2 337 252 | 2 337 252 |  | 1 787 252 | 1 787 252 |
-| + | développement durable (libellé modifié) |  | 2 411 264 | 2 411 264 |  | 1 307 835 | 1 307 835 |
-| › | 01-02 Laboratoire central des ponts et |  | 44 169 089 | 44 169 089 |  | 44 169 089 | 44 169 089 |
-| + | chaussées (LCPC) |  | 44 141 119 | 44 141 119 |  | 44 141 119 | 44 141 119 |
-| ›› 02 | Recherche et développement |  | 281 453 958 | 281 453 958 |  | 205 453 958 | 205 453 958 |
-| + | dans le domaine de l’aéronautique civile |  | 257 987 033 | 257 987 033 |  | 187 251 786 | 187 251 786 |
-| › | 02-01 Recherche en amont et |  | 122 000 000 | 122 000 000 |  | 72 000 000 | 72 000 000 |
-| + | subventions à divers organismes |  | 123 789 033 | 123 789 033 |  | 77 696 102 | 77 696 102 |
-| › | 02-02 Grands programmes et |  | 159 453 958 | 159 453 958 |  | 133 453 958 | 133 453 958 |
-| + | équipements |  | 134 198 000 | 134 198 000 |  | 109 555 684 | 109 555 684 |
-| ›› 03 | Recherche et développement |  | 50 773 068 | 50 773 068 |  | 50 173 068 | 50 173 068 |
-| + | dans le domaine des transports |  | 50 861 404 | 50 861 404 |  | 48 024 993 | 48 024 993 |
-| › | 03-01 Recherche en matière de |  | 5 470 163 | 5 470 163 |  | 5 170 163 | 5 170 163 |
-| + | transports (PREDIT) |  | 6 338 072 | 6 338 072 |  | 3 211 128 | 3 211 128 |
-| › | 03-02 Recherche en matière de |  | 1 989 151 | 1 989 151 |  | 1 689 151 | 1 689 151 |
-| + | transports (autres programmes) |  | 1 245 023 | 1 245 023 |  | 1 535 556 | 1 535 556 |
-| › | 03-03 Institut national de recherche sur |  | 43 313 754 | 43 313 754 |  | 43 313 754 | 43 313 754 |
-| + | les transports et leur sécurité |  | 43 278 309 | 43 278 309 |  | 43 278 309 | 43 278 309 |
-| › | (INRETS) |  |  |  |  |  |  |
-| ›› 04 | Recherche et développement |  | 27 072 340 | 27 102 340 |  | 26 722 340 | 26 752 340 |
-| + | dans le domaine de l’urbanisme et du logement |  | 26 756 313 | 26 756 313 |  | 28 115 662 | 28 115 662 |
-| › | 04-01 Plan urbanisme, construction et |  | 3 132 913 | 3 162 913 |  | 2 782 913 | 2 812 913 |
-| + | architecture (PUCA) |  | 2 674 395 | 2 674 395 |  | 4 033 744 | 4 033 744 |
-| › | 04-02 Centre scientifique et technique du |  | 23 939 427 | 23 939 427 |  | 23 939 427 | 23 939 427 |
-| + | bâtiment |  | 24 081 918 | 24 081 918 |  | 24 081 918 | 24 081 918 |
-| Total des crédits prévus en LFI |  |  | 405 805 707 | 405 835 707 |  | 328 305 707 | 328 335 707 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -6 344 395 | -6 344 395 | 0 | -10 193 611 | -10 193 611 |
-| Total des crédits ouverts |  | 0 | 399 461 312 | 399 461 312 | 0 | 318 112 096 | 318 112 096 |
-| Total des crédits consommés |  |  | 382 157 133 | 382 157 133 |  | 308 841 395 | 308 841 395 |
-| Crédits consommés - crédits ouverts |  | 0 | -17 304 179 | -17 304 179 | 0 | -9 270 701 | -9 270 701 |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | Prévision LFI |  | 46 506 341 | 46 506 341 |  | 45 956 341 | 45 956 341 |
+| + |  | Consommation |  | 46 552 383 | 46 552 383 |  | 45 448 954 | 45 448 954 |
+| › 01-01 | Conception, construction, développement durable (libellé modifié) | Prévision LFI |  | 2 337 252 | 2 337 252 |  | 1 787 252 | 1 787 252 |
+| + |  | Consommation |  | 2 411 264 | 2 411 264 |  | 1 307 835 | 1 307 835 |
+| › 01-02 | Laboratoire central des ponts et chaussées (LCPC) | Prévision LFI |  | 44 169 089 | 44 169 089 |  | 44 169 089 | 44 169 089 |
+| + |  | Consommation |  | 44 141 119 | 44 141 119 |  | 44 141 119 | 44 141 119 |
+| 02 | Recherche et développement dans le domaine de l’aéronautique civile | Prévision LFI |  | 281 453 958 | 281 453 958 |  | 205 453 958 | 205 453 958 |
+| + |  | Consommation |  | 257 987 033 | 257 987 033 |  | 187 251 786 | 187 251 786 |
+| › 02-01 | Recherche en amont et subventions à divers organismes | Prévision LFI |  | 122 000 000 | 122 000 000 |  | 72 000 000 | 72 000 000 |
+| + |  | Consommation |  | 123 789 033 | 123 789 033 |  | 77 696 102 | 77 696 102 |
+| › 02-02 | Grands programmes et équipements | Prévision LFI |  | 159 453 958 | 159 453 958 |  | 133 453 958 | 133 453 958 |
+| + |  | Consommation |  | 134 198 000 | 134 198 000 |  | 109 555 684 | 109 555 684 |
+| 03 | Recherche et développement dans le domaine des transports | Prévision LFI |  | 50 773 068 | 50 773 068 |  | 50 173 068 | 50 173 068 |
+| + |  | Consommation |  | 50 861 404 | 50 861 404 |  | 48 024 993 | 48 024 993 |
+| › 03-01 | Recherche en matière de transports (PREDIT) | Prévision LFI |  | 5 470 163 | 5 470 163 |  | 5 170 163 | 5 170 163 |
+| + |  | Consommation |  | 6 338 072 | 6 338 072 |  | 3 211 128 | 3 211 128 |
+| › 03-02 | Recherche en matière de transports (autres programmes) | Prévision LFI |  | 1 989 151 | 1 989 151 |  | 1 689 151 | 1 689 151 |
+| + |  | Consommation |  | 1 245 023 | 1 245 023 |  | 1 535 556 | 1 535 556 |
+| › 03-03 | Institut national de recherche sur les transports et leur sécurité (INRETS) | Prévision LFI |  | 43 313 754 | 43 313 754 |  | 43 313 754 | 43 313 754 |
+| + |  | Consommation |  | 43 278 309 | 43 278 309 |  | 43 278 309 | 43 278 309 |
+| 04 | Recherche et développement dans le domaine de l’urbanisme et du logement | Prévision LFI |  | 27 072 340 | 27 102 340 |  | 26 722 340 | 26 752 340 |
+| + |  | Consommation |  | 26 756 313 | 26 756 313 |  | 28 115 662 | 28 115 662 |
+| › 04-01 | Plan urbanisme, construction et architecture (PUCA) | Prévision LFI |  | 3 132 913 | 3 162 913 |  | 2 782 913 | 2 812 913 |
+| + |  | Consommation |  | 2 674 395 | 2 674 395 |  | 4 033 744 | 4 033 744 |
+| › 04-02 | Centre scientifique et technique du bâtiment | Prévision LFI |  | 23 939 427 | 23 939 427 |  | 23 939 427 | 23 939 427 |
+| + |  | Consommation |  | 24 081 918 | 24 081 918 |  | 24 081 918 | 24 081 918 |
+| Total des crédits prévus en LFI |  |  |  | 405 805 707 | 405 835 707 |  | 328 305 707 | 328 335 707 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -6 344 395 | -6 344 395 | 0 | -10 193 611 | -10 193 611 |
+| Total des crédits ouverts |  |  | 0 | 399 461 312 | 399 461 312 | 0 | 318 112 096 | 318 112 096 |
+| Total des crédits consommés |  |  |  | 382 157 133 | 382 157 133 |  | 308 841 395 | 308 841 395 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -17 304 179 | -17 304 179 | 0 | -9 270 701 | -9 270 701 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

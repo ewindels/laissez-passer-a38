@@ -3585,57 +3585,52 @@ L’objectif de performance fixé à l’institution nationale des Invalides (IN
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p106-t221 pages=106 -->
+<!-- tableau id=p106-t221 pages=106 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Consommation |  |  |  |  |  |  |  |
-| › 01 | Administration de la dette viagère |  | 2 814 000 000 | 2 814 000 000 |  | 2 814 000 000 | 2 814 000 000 |
-| + |  |  | 2 811 756 000 | 2 811 756 000 |  | 2 811 756 000 | 2 811 756 000 |
-| › | 01-10 Pensions militaires d’invalidité de victimes de guerre et allocations |  | 2 044 000 000 | 2 044 000 000 |  | 2 044 000 000 | 2 044 000 000 |
-| + |  |  | 2 050 334 000 | 2 050 334 000 |  | 2 050 334 000 | 2 050 334 000 |
-| › | rattachées |  |  |  |  |  |  |
-| › | 01-11 Retraite du combattant |  | 770 000 000 | 770 000 000 |  | 770 000 000 | 770 000 000 |
-| + |  |  | 761 422 000 | 761 422 000 |  | 761 422 000 | 761 422 000 |
-| ›› 02 | Gestion des droits liés aux pensions militaires d’invalidité |  | 257 503 309 | 258 103 309 |  | 257 503 309 | 258 103 309 |
-| + |  |  | 251 771 179 | 251 771 179 |  | 258 007 805 | 258 007 805 |
-| › | 02-20 Soins médicaux gratuits et suivi sanitaire des anciens militaires |  | 79 500 000 | 79 500 000 |  | 79 500 000 | 79 500 000 |
-| + |  |  | 71 173 098 | 71 173 098 |  | 71 126 466 | 71 126 466 |
-| › | 02-21 Appareillage des mutilés |  | 9 775 000 | 10 375 000 |  | 9 775 000 | 10 375 000 |
-| + |  |  | 8 720 250 | 8 720 250 |  | 8 639 901 | 8 639 901 |
-| › | 02-22 Remboursement des réductions de transport accordées aux invalides |  | 4 600 000 | 4 600 000 |  | 4 600 000 | 4 600 000 |
-| + |  |  | 5 241 873 | 5 241 873 |  | 5 241 873 | 5 241 873 |
-| › | 02-23 Remboursement des prestations de sécurité sociale aux invalides |  | 163 628 309 | 163 628 309 |  | 163 628 309 | 163 628 309 |
-| + |  |  | 166 635 958 | 166 635 958 |  | 172 999 565 | 172 999 565 |
-| ›› 03 | Solidarité |  | 286 981 562 | 286 981 562 |  | 286 375 562 | 286 375 562 |
-| + |  |  | 287 505 803 | 287 505 803 |  | 286 895 756 | 286 895 756 |
-| › | 03-30 Fonds de solidarité pour les anciens combattants d’Afrique du |  | 8 665 000 | 8 665 000 |  | 8 665 000 | 8 665 000 |
-| + |  |  | 2 625 286 | 2 625 286 |  | 2 647 682 | 2 647 682 |
-| › | Nord et d’Indochine |  |  |  |  |  |  |
-| › | 03-31 Majoration des rentes mutualistes des anciens combattants et |  | 217 400 000 | 217 400 000 |  | 217 400 000 | 217 400 000 |
-| + |  |  | 224 064 754 | 224 064 754 |  | 224 039 510 | 224 039 510 |
-| › | victimes de guerre |  |  |  |  |  |  |
-| › | 03-32 Subventions aux associations et oeuvres diverses |  | 260 000 | 260 000 |  | 260 000 | 260 000 |
-| + |  |  | 273 647 | 273 647 |  | 273 647 | 273 647 |
-| › | 03-33 Indemnités, pécules et frais de voyages sur les tombes |  | 235 224 | 235 224 |  | 235 224 | 235 224 |
-| + |  |  | 120 778 | 120 778 |  | 119 579 | 119 579 |
-| › | 03-34 Action sociale en faveur du monde combattant : Office national des |  | 14 100 000 | 14 100 000 |  | 14 100 000 | 14 100 000 |
-| + |  |  | 14 100 000 | 14 100 000 |  | 14 100 000 | 14 100 000 |
-| › | anciens combattants et victimes de guerre (ONACVG) |  |  |  |  |  |  |
-| › | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 35 969 171 | 35 969 171 |  | 35 969 171 | 35 969 171 |
-| + |  |  | 35 969 171 | 35 969 171 |  | 35 969 171 | 35 969 171 |
-| › | 03-36 Institution nationale des invalides : |  | 10 352 167 | 10 352 167 |  | 9 746 167 | 9 746 167 |
-| + | subventions |  | 10 352 167 | 10 352 167 |  | 9 746 167 | 9 746 167 |
-| ›› 04 | Entretien des lieux de mémoire | 8 833 962 | 1 848 362 | 11 061 324 | 8 833 962 | 1 815 362 | 11 028 324 |
-| + |  | 8 445 502 | 2 221 105 | 10 666 607 | 8 445 502 | 2 218 682 | 10 664 184 |
-| ›› 05 | Soutien | 50 335 456 | 4 704 638 | 55 150 094 | 50 335 456 | 4 627 638 | 55 073 094 |
-| + |  | 46 457 895 | 4 949 292 | 51 407 187 | 46 457 895 | 4 813 241 | 51 271 136 |
-| Totaux des crédits prévus en LFI |  | 59 169 418 | 3 365 037 871 | 3 425 296 289 | 59 169 418 | 3 364 321 871 | 3 424 580 289 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -4 127 761 | -4 477 038 | -8 604 799 | -4 127 761 | \+7 310 183 | \+3 182 422 |
-| Totaux des crédits ouverts |  | 55 041 657 | 3 360 560 833 | 3 415 602 490 | 55 041 657 | 3 371 632 054 | 3 426 673 711 |
-| Totaux des crédits consommés |  | 54 903 397 | 3 358 203 379 | 3 413 106 776 | 54 903 397 | 3 363 691 484 | 3 418 594 881 |
-| Crédits consommés - crédits ouverts |  | -138 260 | -2 357 454 | -2 495 714 | -138 260 | -7 940 570 | -8 078 830 |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Administration de la dette viagère | Prévision LFI |  | 2 814 000 000 | 2 814 000 000 |  | 2 814 000 000 | 2 814 000 000 |
+| + |  | Consommation |  | 2 811 756 000 | 2 811 756 000 |  | 2 811 756 000 | 2 811 756 000 |
+| › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées | Prévision LFI |  | 2 044 000 000 | 2 044 000 000 |  | 2 044 000 000 | 2 044 000 000 |
+| + |  | Consommation |  | 2 050 334 000 | 2 050 334 000 |  | 2 050 334 000 | 2 050 334 000 |
+| › 01-11 | Retraite du combattant | Prévision LFI |  | 770 000 000 | 770 000 000 |  | 770 000 000 | 770 000 000 |
+| + |  | Consommation |  | 761 422 000 | 761 422 000 |  | 761 422 000 | 761 422 000 |
+| 02 | Gestion des droits liés aux pensions militaires d’invalidité | Prévision LFI |  | 257 503 309 | 258 103 309 |  | 257 503 309 | 258 103 309 |
+| + |  | Consommation |  | 251 771 179 | 251 771 179 |  | 258 007 805 | 258 007 805 |
+| › 02-20 | Soins médicaux gratuits et suivi sanitaire des anciens militaires | Prévision LFI |  | 79 500 000 | 79 500 000 |  | 79 500 000 | 79 500 000 |
+| + |  | Consommation |  | 71 173 098 | 71 173 098 |  | 71 126 466 | 71 126 466 |
+| › 02-21 | Appareillage des mutilés | Prévision LFI |  | 9 775 000 | 10 375 000 |  | 9 775 000 | 10 375 000 |
+| + |  | Consommation |  | 8 720 250 | 8 720 250 |  | 8 639 901 | 8 639 901 |
+| › 02-22 | Remboursement des réductions de transport accordées aux invalides | Prévision LFI |  | 4 600 000 | 4 600 000 |  | 4 600 000 | 4 600 000 |
+| + |  | Consommation |  | 5 241 873 | 5 241 873 |  | 5 241 873 | 5 241 873 |
+| › 02-23 | Remboursement des prestations de sécurité sociale aux invalides | Prévision LFI |  | 163 628 309 | 163 628 309 |  | 163 628 309 | 163 628 309 |
+| + |  | Consommation |  | 166 635 958 | 166 635 958 |  | 172 999 565 | 172 999 565 |
+| 03 | Solidarité | Prévision LFI |  | 286 981 562 | 286 981 562 |  | 286 375 562 | 286 375 562 |
+| + |  | Consommation |  | 287 505 803 | 287 505 803 |  | 286 895 756 | 286 895 756 |
+| › 03-30 | Fonds de solidarité pour les anciens combattants d’Afrique du Nord et d’Indochine | Prévision LFI |  | 8 665 000 | 8 665 000 |  | 8 665 000 | 8 665 000 |
+| + |  | Consommation |  | 2 625 286 | 2 625 286 |  | 2 647 682 | 2 647 682 |
+| › 03-31 | Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI |  | 217 400 000 | 217 400 000 |  | 217 400 000 | 217 400 000 |
+| + |  | Consommation |  | 224 064 754 | 224 064 754 |  | 224 039 510 | 224 039 510 |
+| › 03-32 | Subventions aux associations et oeuvres diverses | Prévision LFI |  | 260 000 | 260 000 |  | 260 000 | 260 000 |
+| + |  | Consommation |  | 273 647 | 273 647 |  | 273 647 | 273 647 |
+| › 03-33 | Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI |  | 235 224 | 235 224 |  | 235 224 | 235 224 |
+| + |  | Consommation |  | 120 778 | 120 778 |  | 119 579 | 119 579 |
+| › 03-34 | Action sociale en faveur du monde combattant : Office national des anciens combattants et victimes de guerre (ONACVG) | Prévision LFI |  | 14 100 000 | 14 100 000 |  | 14 100 000 | 14 100 000 |
+| + |  | Consommation |  | 14 100 000 | 14 100 000 |  | 14 100 000 | 14 100 000 |
+| › 03-35 | Office national des anciens combattants (ONAC) : subventions | Prévision LFI |  | 35 969 171 | 35 969 171 |  | 35 969 171 | 35 969 171 |
+| + |  | Consommation |  | 35 969 171 | 35 969 171 |  | 35 969 171 | 35 969 171 |
+| › 03-36 | Institution nationale des invalides : subventions | Prévision LFI |  | 10 352 167 | 10 352 167 |  | 9 746 167 | 9 746 167 |
+| + |  | Consommation |  | 10 352 167 | 10 352 167 |  | 9 746 167 | 9 746 167 |
+| 04 | Entretien des lieux de mémoire | Prévision LFI | 8 833 962 | 1 848 362 | 11 061 324 | 8 833 962 | 1 815 362 | 11 028 324 |
+| + |  | Consommation | 8 445 502 | 2 221 105 | 10 666 607 | 8 445 502 | 2 218 682 | 10 664 184 |
+| 05 | Soutien | Prévision LFI | 50 335 456 | 4 704 638 | 55 150 094 | 50 335 456 | 4 627 638 | 55 073 094 |
+| + |  | Consommation | 46 457 895 | 4 949 292 | 51 407 187 | 46 457 895 | 4 813 241 | 51 271 136 |
+| Totaux des crédits prévus en LFI |  |  | 59 169 418 | 3 365 037 871 | 3 425 296 289 | 59 169 418 | 3 364 321 871 | 3 424 580 289 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -4 127 761 | -4 477 038 | -8 604 799 | -4 127 761 | \+7 310 183 | \+3 182 422 |
+| Totaux des crédits ouverts |  |  | 55 041 657 | 3 360 560 833 | 3 415 602 490 | 55 041 657 | 3 371 632 054 | 3 426 673 711 |
+| Totaux des crédits consommés |  |  | 54 903 397 | 3 358 203 379 | 3 413 106 776 | 54 903 397 | 3 363 691 484 | 3 418 594 881 |
+| Crédits consommés - crédits ouverts |  |  | -138 260 | -2 357 454 | -2 495 714 | -138 260 | -7 940 570 | -8 078 830 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
