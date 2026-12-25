@@ -416,9 +416,15 @@ Les ouvertures de crédits supplémentaires portent sur un total de 9 541 millio
 
 | Budget Général | AE | CP |
 | --- | --- | --- |
-| Budget Général (dont plan de relance de l’économie) | 2 631 (2 323) | 2 549 (2 283) |
-| › Comptes spéciaux | AE | CP |
-| › Comptes de concours financiers (dont prêts à la filière automobile) | 6 911 (6 650) | 6 911 (6 650) |
+| Budget Général | 2 631 | 2 549 |
+| (dont plan de relance de l’économie) | (2 323) | (2 283) |
+<!-- /tableau -->
+
+<!-- tableau id=p016-t279 pages=16 unite="(En millions €)" -->
+| Comptes spéciaux | AE | CP |
+| --- | --- | --- |
+| Comptes de concours financiers | 6 911 | 6 911 |
+| (dont prêts à la filière automobile) | (6 650) | (6 650) |
 <!-- /tableau -->
 
 #### 2.2.2 Les annulations de crédits
@@ -429,8 +435,12 @@ Les annulations de crédits associées à la loi de finances rectificative du 20
 | Budget Général | AE | CP |
 | --- | --- | --- |
 | Budget Général | 268 | 266 |
+<!-- /tableau -->
+
+<!-- tableau id=p016-t415 pages=16 unite="(En millions €)" -->
 | Budgets annexes | AE | CP |
-| › Contrôle et exploitation aériens | 30 | 30 |
+| --- | --- | --- |
+| Contrôle et exploitation aériens | 30 | 30 |
 <!-- /tableau -->
 
 #### 2.3 La loi de finances rectificative n° 2009-1674 d u 30 décembre 2009 2.3.1 Les ouvertures de crédits
@@ -442,9 +452,13 @@ Les ouvertures de crédits supplémentaires portent sur un total de 17 574 milli
 | --- | --- | --- |
 | Budget Général | 16 333 | 16 360 |
 | dont remboursements et dégrèvements d’impôts | (11 087) | (11 087) |
+<!-- /tableau -->
+
+<!-- tableau id=p016-t593 pages=16 unite="(En millions €)" -->
 | Comptes spéciaux | AE | CP |
-| › Comptes d’affectation spéciale | 4 | 4 |
-| › Comptes de concours financiers | 1 237 | 1 237 |
+| --- | --- | --- |
+| Comptes d’affectation spéciale | 4 | 4 |
+| Comptes de concours financiers | 1 237 | 1 237 |
 <!-- /tableau -->
 
 #### 2.3.2 Les décrets d’avance
@@ -480,9 +494,13 @@ S’ajoutant aux annulations de crédits liées aux décrets d’avance, les ann
 | Budget Général | AE | CP |
 | --- | --- | --- |
 | Budget Général | 6 485 | 6 510 |
+<!-- /tableau -->
+
+<!-- tableau id=p017-t462 pages=17 unite="(En millions €)" -->
 | Comptes spéciaux | AE | CP |
-| › Comptes d’affectation spéciale | 5 160 | 5 160 |
-| › (dont Participations financières de l’État) | (4 000) | (4 000) |
+| --- | --- | --- |
+| Comptes d’affectation spéciale | 5 160 | 5 160 |
+| (dont Participations financières de l’État) | (4 000) | (4 000) |
 <!-- /tableau -->
 
 ### 3- EVOLUTION DES PREVISIONS DE SOLDE BUDGETAIRE
