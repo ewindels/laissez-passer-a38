@@ -417,16 +417,14 @@ complémentaire avec le taux de réalisation, d’où la cohérence de maintenir
 | + | PLF 2025 | 3 521 656 | -67,66 % |  | 8 948 728 | -17,12 % |  |
 | 11 – Pilotage, soutien et communication | LFI 2024 | 360 525 631 |  |  | 378 785 039 |  |  |
 | + | PLF 2025 | 370 780 416 | \+2,84 % |  | 400 200 328 | \+5,65 % |  |
-| 50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel | LFI 2024 | 709 227 618 |  |  | 709 227 618 |  |  |
+| 50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | LFI 2024 | 709 227 618 |  |  | 709 227 618 |  |  |
 | + | PLF 2025 | 735 513 728 | \+3,71 % |  | 735 513 728 | \+3,71 % |  |
-| travaillant pour le programme "Environnement et prospective de la politique de défense" |  |  |  |  |  |  |  |
 | › 50-01 – Renseignement extérieur | LFI 2024 | 562 749 082 |  |  | 562 749 082 |  |  |
 | + | PLF 2025 | 586 434 782 | \+4,21 % |  | 586 434 782 | \+4,21 % |  |
 | › 50-02 – Renseignement de sécurité et de défense | LFI 2024 | 146 478 536 |  |  | 146 478 536 |  |  |
 | + | PLF 2025 | 149 078 946 | \+1,78 % |  | 149 078 946 | \+1,78 % |  |
-| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement | LFI 2024 | 26 131 873 |  |  | 26 131 873 |  |  |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | LFI 2024 | 26 131 873 |  |  | 26 131 873 |  |  |
 | + | PLF 2025 | 28 795 217 | \+10,19 % |  | 28 795 217 | \+10,19 % |  |
-| et prospective de la politique de défense" |  |  |  |  |  |  |  |
 | › 51-01 – DGRIS / Administration centrale | LFI 2024 | 26 131 873 |  |  | 26 131 873 |  |  |
 | + | PLF 2025 | 28 795 217 | \+10,19 % |  | 28 795 217 | \+10,19 % |  |
 | 52 – Relations internationales | LFI 2024 | 73 896 249 |  |  | 73 896 249 |  |  |
@@ -435,30 +433,27 @@ complémentaire avec le taux de réalisation, d’où la cohérence de maintenir
 | + | PLF 2025 | 6 570 937 | \+9,64 % |  | 6 570 937 | \+9,64 % |  |
 | › 52-02 – DGRIS / Diplomatie de défense | LFI 2024 | 67 903 079 |  |  | 67 903 079 |  |  |
 | + | PLF 2025 | 72 596 586 | \+6,91 % |  | 72 596 586 | \+6,91 % |  |
-| 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le | LFI 2024 | 2 413 571 628 |  |  | 2 413 571 628 |  |  |
+| 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces " | LFI 2024 | 2 413 571 628 |  |  | 2 413 571 628 |  |  |
 | + | PLF 2025 | 2 422 549 057 | \+0,37 % |  | 2 422 549 057 | \+0,37 % |  |
-| programme "Équipement des forces " |  |  |  |  |  |  |  |
 | › 53-01 – Soutien aux opérations d'armement | LFI 2024 | 2 413 571 628 |  |  | 2 413 571 628 |  |  |
 | + | PLF 2025 | 2 422 549 057 | \+0,37 % |  | 2 422 549 057 | \+0,37 % |  |
-| 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le | LFI 2024 | 1 529 260 516 |  |  | 1 529 260 516 |  |  |
+| 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 1 529 260 516 |  |  | 1 529 260 516 |  |  |
 | + | PLF 2025 | 1 478 342 779 | -3,33 % |  | 1 478 342 779 | -3,33 % |  |
-| programme "Préparation et emploi des forces" |  |  |  |  |  |  |  |
-| 54-01 – Commandement des armées | LFI 2024 | 207 673 960 |  |  | 207 673 960 |  |  |
+| › 54-01 – Commandement des armées | LFI 2024 | 207 673 960 |  |  | 207 673 960 |  |  |
 | + | PLF 2025 | 109 696 313 | -47,18 % |  | 109 696 313 | -47,18 % |  |
-| 54-02 – Organismes interarmées à vocation opérationnelle | LFI 2024 | 271 234 537 |  |  | 271 234 537 |  |  |
+| › 54-02 – Organismes interarmées à vocation opérationnelle | LFI 2024 | 271 234 537 |  |  | 271 234 537 |  |  |
 | + | PLF 2025 | 263 360 303 | -2,90 % |  | 263 360 303 | -2,90 % |  |
-| 54-03 – Commandement de la cyberdéfense | PLF 2025 | 94 853 609 |  |  | 94 853 609 |  |  |
-| 54-04 – EMA/Organismes interarmées /SC Performance | LFI 2024 | 141 891 742 |  |  | 141 891 742 |  |  |
+| › 54-03 – Commandement de la cyberdéfense | PLF 2025 | 94 853 609 |  |  | 94 853 609 |  |  |
+| › 54-04 – EMA/Organismes interarmées /SC Performance | LFI 2024 | 141 891 742 |  |  | 141 891 742 |  |  |
 | + | PLF 2025 | 139 691 144 | -1,55 % |  | 139 691 144 | -1,55 % |  |
-| 54-05 – EMA / Relations internationales militaires / PPE | LFI 2024 | 164 242 974 |  |  | 164 242 974 |  |  |
+| › 54-05 – EMA / Relations internationales militaires / PPE | LFI 2024 | 164 242 974 |  |  | 164 242 974 |  |  |
 | + | PLF 2025 | 161 813 768 | -1,48 % |  | 161 813 768 | -1,48 % |  |
-| 54-06 – Renseignement d'intérêt militaire | LFI 2024 | 194 237 613 |  |  | 194 237 613 |  |  |
+| › 54-06 – Renseignement d'intérêt militaire | LFI 2024 | 194 237 613 |  |  | 194 237 613 |  |  |
 | + | PLF 2025 | 183 010 677 | -5,78 % |  | 183 010 677 | -5,78 % |  |
-| 54-07 – Systèmes d'information et de communication | LFI 2024 | 549 979 690 |  |  | 549 979 690 |  |  |
+| › 54-07 – Systèmes d'information et de communication | LFI 2024 | 549 979 690 |  |  | 549 979 690 |  |  |
 | + | PLF 2025 | 525 916 965 | -4,38 % |  | 525 916 965 | -4,38 % |  |
-| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme | LFI 2024 | 8 077 490 503 |  | 920 000 | 8 077 490 503 |  | 920 000 |
+| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 8 077 490 503 |  | 920 000 | 8 077 490 503 |  | 920 000 |
 | + | PLF 2025 | 8 143 190 661 | \+0,81 % | 920 000 | 8 143 190 661 | \+0,81 % | 920 000 |
-| "Préparation et emploi des forces" |  |  |  |  |  |  |  |
 | › 55-01 – Ressources humaines des forces terrestres | LFI 2024 | 8 077 490 503 |  | 920 000 | 8 077 490 503 |  | 920 000 |
 | + | PLF 2025 | 8 143 190 661 | \+0,81 % | 920 000 | 8 143 190 661 | \+0,81 % | 920 000 |
 | 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 2 877 625 045 |  |  | 2 877 625 045 |  |  |

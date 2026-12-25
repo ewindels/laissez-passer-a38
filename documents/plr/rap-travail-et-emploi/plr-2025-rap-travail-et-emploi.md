@@ -4294,53 +4294,46 @@ Sur la période, plus de 145 000 demandes d’aides à l’embauche de salariés
 | + |  |  | 3 973 377 288 |  |  |  | 3 973 377 288 |
 | › 01.03 – Exonérations liées à l'apprentissage |  |  | 1 696 854 099 |  | 1 696 854 099 |  | 1 696 854 099 |
 | + |  |  | 1 546 653 333 |  |  |  | 1 546 653 333 |
-| › 01.04 – Financement des contrats de professionnalisation dans le cadre |  |  | 273 125 949 |  | 273 125 949 |  | 273 125 949 |
+| › 01.04 – Financement des contrats de professionnalisation dans le cadre d'une formation continue |  |  | 273 125 949 |  | 273 125 949 |  | 273 125 949 |
 | + |  |  | 158 699 693 |  |  |  | 158 699 693 |
-| d'une formation continue |  |  |  |  |  |  |  |
 | 02 – Formation professionnelle des demandeurs d'emploi | 113 243 862 |  | 1 429 730 690 |  | 1 542 974 552 |  | 2 422 974 552 |
 | + | 417 518 961 | 1 999 228 | 1 509 438 651 | 2 795 000 |  |  | 1 931 751 839 |
-| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le | 110 000 000 |  | 1 285 000 549 |  | 1 395 000 549 |  | 2 275 000 549 |
+| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le marché du travail | 110 000 000 |  | 1 285 000 549 |  | 1 395 000 549 |  | 2 275 000 549 |
 | + | 345 710 778 | 1 999 228 | 1 465 364 016 | 2 795 000 |  |  | 1 815 869 022 |
-| marché du travail |  |  |  |  |  |  |  |
-| 02.03 – Formation des demandeurs d'emploi aux compétences numériques |  |  | 27 996 808 |  | 27 996 808 |  | 27 996 808 |
+| › 02.03 – Formation des demandeurs d'emploi aux compétences numériques |  |  | 27 996 808 |  | 27 996 808 |  | 27 996 808 |
 | + |  |  | 486 773 |  |  |  | 486 773 |
-| 02.05 – Formation des demandeurs d'emploi aux compétences clés | 3 243 862 |  | 116 733 333 |  | 119 977 195 |  | 119 977 195 |
+| › 02.05 – Formation des demandeurs d'emploi aux compétences clés | 3 243 862 |  | 116 733 333 |  | 119 977 195 |  | 119 977 195 |
 | + | 71 808 182 |  | 43 587 863 |  |  |  | 115 396 045 |
-| 03 – Anticipation et accompagnement des conséquences des mutations |  |  | 542 578 277 |  | 542 578 277 |  | 542 578 277 |
+| 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi |  |  | 542 578 277 |  | 542 578 277 |  | 542 578 277 |
 | + | 4 018 432 | 28 616 | 349 386 580 |  |  |  | 353 433 628 |
-| économiques sur l'emploi |  |  |  |  |  |  |  |
-| 03.01 – Activité partielle |  |  | 225 882 687 |  | 225 882 687 |  | 225 882 687 |
+| › 03.01 – Activité partielle |  |  | 225 882 687 |  | 225 882 687 |  | 225 882 687 |
 | + |  |  | 162 435 037 |  |  |  | 162 435 037 |
-| 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et |  |  | 2 300 000 |  | 2 300 000 |  | 2 300 000 |
+| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements |  |  | 2 300 000 |  | 2 300 000 |  | 2 300 000 |
 | + |  |  | 6 338 313 |  |  |  | 6 338 313 |
-| sectorielles et accompagnement des licenciements |  |  |  |  |  |  |  |
-| 03.03 – Anticipation des besoins en compétences |  |  | 50 305 590 |  | 50 305 590 |  | 50 305 590 |
+| › 03.03 – Anticipation des besoins en compétences |  |  | 50 305 590 |  | 50 305 590 |  | 50 305 590 |
 | + | 1 872 397 | 28 616 | 35 771 647 |  |  |  | 37 672 659 |
-| 03.04 – Evaluation et certification des compétences |  |  | 19 090 000 |  | 19 090 000 |  | 19 090 000 |
+| › 03.04 – Evaluation et certification des compétences |  |  | 19 090 000 |  | 19 090 000 |  | 19 090 000 |
 | + | 28 859 |  | 21 933 375 |  |  |  | 21 962 235 |
-| 03.05 – Formation des salariés |  |  | 245 000 000 |  | 245 000 000 |  | 245 000 000 |
+| › 03.05 – Formation des salariés |  |  | 245 000 000 |  | 245 000 000 |  | 245 000 000 |
 | + | 2 117 176 |  | 122 908 209 |  |  |  | 125 025 385 |
 | 04 – Financement des structures de la formation professionnelle et de l'emploi | 2 509 326 125 |  | 156 987 032 |  | 2 666 313 157 |  | 2 666 313 157 |
 | + | 1 364 480 570 | 963 000 | 280 637 718 |  |  |  | 1 646 081 288 |
-| 05 – Actions pour favoriser la mise en activité professionnelle des |  |  | 3 995 319 453 |  | 3 995 319 453 |  | 3 995 319 453 |
+| 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs d'emploi |  |  | 3 995 319 453 |  | 3 995 319 453 |  | 3 995 319 453 |
 | + | 309 973 |  | 3 953 217 078 |  |  |  | 3 953 527 051 |
-| demandeurs d'emploi |  |  |  |  |  |  |  |
-| 05.01 – Actions pour lever les freins périphériques à l'emploi |  |  | 44 368 359 |  | 44 368 359 |  | 44 368 359 |
+| › 05.01 – Actions pour lever les freins périphériques à l'emploi |  |  | 44 368 359 |  | 44 368 359 |  | 44 368 359 |
 | + |  |  | 38 859 648 |  |  |  | 38 859 648 |
-| 05.02 – Exonérations TEPA |  |  | 970 089 984 |  | 970 089 984 |  | 970 089 984 |
+| › 05.02 – Exonérations TEPA |  |  | 970 089 984 |  | 970 089 984 |  | 970 089 984 |
 | + |  |  | 844 421 185 |  |  |  | 844 421 185 |
-| 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois |  |  | 73 590 291 |  | 73 590 291 |  | 73 590 291 |
+| › 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de zones géographiques en difficulté |  |  | 73 590 291 |  | 73 590 291 |  | 73 590 291 |
 | + |  |  | 88 852 211 |  |  |  | 88 852 211 |
-| de zones géographiques en difficulté |  |  |  |  |  |  |  |
-| 05.04 – Emplois francs |  |  | 104 049 905 |  | 104 049 905 |  | 104 049 905 |
+| › 05.04 – Emplois francs |  |  | 104 049 905 |  | 104 049 905 |  | 104 049 905 |
 | + |  |  | 107 361 883 |  |  |  | 107 361 883 |
-| 05.05 – Mesures d'accompagnement à la création d'entreprises |  |  | 25 700 000 |  | 25 700 000 |  | 25 700 000 |
+| › 05.05 – Mesures d'accompagnement à la création d'entreprises |  |  | 25 700 000 |  | 25 700 000 |  | 25 700 000 |
 | + | 309 973 |  | 19 983 883 |  |  |  | 20 293 856 |
-| 05.06 – Exonérations de soutien à la création d'entreprise |  |  | 452 759 141 |  | 452 759 141 |  | 452 759 141 |
+| › 05.06 – Exonérations de soutien à la création d'entreprise |  |  | 452 759 141 |  | 452 759 141 |  | 452 759 141 |
 | + |  |  | 407 921 465 |  |  |  | 407 921 465 |
-| 05.07 – Mesures pour favoriser le recrutement par des particuliers |  |  | 2 324 761 773 |  | 2 324 761 773 |  | 2 324 761 773 |
+| › 05.07 – Mesures pour favoriser le recrutement par des particuliers employeurs |  |  | 2 324 761 773 |  | 2 324 761 773 |  | 2 324 761 773 |
 | + |  |  | 2 445 816 804 |  |  |  | 2 445 816 804 |
-| employeurs |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 2 622 943 938 0 11 685 788 426 0 |  |  |  |  | 14 308 732 364 |  | 15 188 732 364 |
 | Total des CP consommés 1 789 077 720 2 990 844 11 774 657 005 2 795 000 |  |  |  |  |  |  | 13 569 520 569 |
 <!-- /tableau -->
@@ -5351,7 +5344,7 @@ ACTION 03 – Anticipation et accompagnement des conséquences des mutations éc
 | Prévision LFI y.c. FdC et AdP |  |  |  |  |  |  |
 | Réalisation |  |  |  |  |  |  |
 | › 03.05 – Formation des salariés |  | 108 000 000 | 108 000 000 |  | 109 122 202 | 109 122 202 |
-| ›› |  | -30 156 675 | -30 156 675 |  | 91 141 749 | 91 141 749 |
+| + |  | -30 156 675 | -30 156 675 |  | 91 141 749 | 91 141 749 |
 <!-- /tableau -->
 
 <!-- p. 153 -->

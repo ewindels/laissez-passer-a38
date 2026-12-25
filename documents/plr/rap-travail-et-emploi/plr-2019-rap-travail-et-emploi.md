@@ -3948,13 +3948,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI |  | 440 088 059 | 440 088 059 |  | 399 169 371 | 399 169 371 |
 | + | Consommation |  | 208 399 919 | 208 399 919 |  | 380 377 343 | 380 377 343 |
-| › 01.01 – Développement de l’emploi en TPE- |  |  | 268 438 389 | 268 438 389 |  | 199 892 150 | 199 892 150 |
-| PME |  |  | 66 418 180 | 66 418 180 |  | 214 136 361 | 214 136 361 |
-| 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI |  | 171 649 670 | 171 649 670 |  | 199 277 221 | 199 277 221 |
+| › 01.01 – Développement de l’emploi en TPE-PME | Prévision LFI |  | 268 438 389 | 268 438 389 |  | 199 892 150 | 199 892 150 |
+| + | Consommation |  | 66 418 180 | 66 418 180 |  | 214 136 361 | 214 136 361 |
+| › 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI |  | 171 649 670 | 171 649 670 |  | 199 277 221 | 199 277 221 |
 | + | Consommation |  | 141 981 739 | 141 981 739 |  | 166 240 981 | 166 240 981 |
-| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la | Prévision LFI |  | 1 653 854 111 | 1 653 854 111 |  | 1 023 462 602 | 1 023 462 602 |
+| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences | Prévision LFI |  | 1 653 854 111 | 1 653 854 111 |  | 1 023 462 602 | 1 023 462 602 |
 | + | Consommation |  | 1 901 323 678 | 1 901 323 678 |  | 1 258 086 021 | 1 258 086 021 |
-| reconnaissance des compétences |  |  |  |  |  |  |  |
 | › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
 | + | Consommation |  | 418 136 | 418 136 |  | 505 523 | 505 523 |
 | › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI |  | 1 652 854 111 | 1 652 854 111 |  | 1 022 462 602 | 1 022 462 602 |

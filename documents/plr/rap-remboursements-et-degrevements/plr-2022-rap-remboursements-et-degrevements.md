@@ -1125,23 +1125,23 @@ ACTION 13 – Remboursements et dégrèvements liés à la gestion des produits 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI y.c. FdC et AdP |  | 14 374 938 689 | 14 374 938 689 |  | 14 374 938 689 | 14 374 938 689 |
 | + | Réalisation |  | 15 006 210 183 | 15 006 210 183 |  | 15 008 849 229 | 15 008 849 229 |
-| › 13.01 – Impôts sur le revenu - |  |  | 1 970 000 000 | 1 970 000 000 |  | 1 970 000 000 | 1 970 000 000 |
-| Dégrèvements et restitution de sommes indûment perçues |  |  | 2 428 346 719 | 2 428 346 719 |  | 2 428 368 983 | 2 428 368 983 |
-| 13.02 – Impôts sur les sociétés - |  |  | 1 425 716 430 | 1 425 716 430 |  | 1 425 716 430 | 1 425 716 430 |
-| Dégrèvements et restitution de sommes indûment perçues |  |  | 1 657 437 419 | 1 657 437 419 |  | 1 657 437 419 | 1 657 437 419 |
-| 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 3 940 000 000 | 3 940 000 000 |  | 3 940 000 000 | 3 940 000 000 |
+| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 1 970 000 000 | 1 970 000 000 |  | 1 970 000 000 | 1 970 000 000 |
+| + | Réalisation |  | 2 428 346 719 | 2 428 346 719 |  | 2 428 368 983 | 2 428 368 983 |
+| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 1 425 716 430 | 1 425 716 430 |  | 1 425 716 430 | 1 425 716 430 |
+| + | Réalisation |  | 1 657 437 419 | 1 657 437 419 |  | 1 657 437 419 | 1 657 437 419 |
+| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 3 940 000 000 | 3 940 000 000 |  | 3 940 000 000 | 3 940 000 000 |
 | + | Réalisation |  | 2 071 414 616 | 2 071 414 616 |  | 2 071 453 785 | 2 071 453 785 |
-| 13.04 – Taxe sur la valeur ajoutée - |  |  | 2 840 222 259 | 2 840 222 259 |  | 2 840 222 259 | 2 840 222 259 |
-| Dégrèvements et restitution de sommes indûment perçues |  |  | 3 819 413 246 | 3 819 413 246 |  | 3 819 455 789 | 3 819 455 789 |
-| 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 700 000 000 | 700 000 000 |  | 700 000 000 | 700 000 000 |
+| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 2 840 222 259 | 2 840 222 259 |  | 2 840 222 259 | 2 840 222 259 |
+| + | Réalisation |  | 3 819 413 246 | 3 819 413 246 |  | 3 819 455 789 | 3 819 455 789 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 700 000 000 | 700 000 000 |  | 700 000 000 | 700 000 000 |
 | + | Réalisation |  | 622 492 218 | 622 492 218 |  | 622 515 604 | 622 515 604 |
-| 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI y.c. FdC et AdP |  | 752 000 000 | 752 000 000 |  | 752 000 000 | 752 000 000 |
+| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI y.c. FdC et AdP |  | 752 000 000 | 752 000 000 |  | 752 000 000 | 752 000 000 |
 | + | Réalisation |  | 1 822 198 687 | 1 822 198 687 |  | 1 824 766 627 | 1 824 766 627 |
-| 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l’État - Admissions en non valeur - Créances liées aux impôts | Prévision LFI y.c. FdC et AdP |  | 1 768 000 000 | 1 768 000 000 |  | 1 768 000 000 | 1 768 000 000 |
+| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l’État - Admissions en non valeur - Créances liées aux impôts | Prévision LFI y.c. FdC et AdP |  | 1 768 000 000 | 1 768 000 000 |  | 1 768 000 000 | 1 768 000 000 |
 | + | Réalisation |  | 1 986 042 639 | 1 986 042 639 |  | 1 986 041 558 | 1 986 041 558 |
-| 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets | Prévision LFI y.c. FdC et AdP |  | 779 000 000 | 779 000 000 |  | 779 000 000 | 779 000 000 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets | Prévision LFI y.c. FdC et AdP |  | 779 000 000 | 779 000 000 |  | 779 000 000 | 779 000 000 |
 | + | Réalisation |  | 498 482 388 | 498 482 388 |  | 498 427 213 | 498 427 213 |
-| 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | Prévision LFI y.c. FdC et AdP |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | Prévision LFI y.c. FdC et AdP |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
 | + | Réalisation |  | 100 382 251 | 100 382 251 |  | 100 382 251 | 100 382 251 |
 <!-- /tableau -->
 

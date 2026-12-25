@@ -14255,10 +14255,10 @@ Au sein des JPE des différentes sous actions, les éléments présentés intèg
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 51 – Prospective de défense - | 24 400 445 |  | 24 400 445 | 24 400 445 |  | 24 400 445 |
-| Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 23 696 351 |  | 23 696 351 | 23 696 351 |  | 23 696 351 |
-| 51.01 – DGRIS / Administration | 24 400 445 |  | 24 400 445 | 24 400 445 |  | 24 400 445 |
-| centrale | 23 696 351 |  | 23 696 351 | 23 696 351 |  | 23 696 351 |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 24 400 445 |  | 24 400 445 | 24 400 445 |  | 24 400 445 |
+| + | 23 696 351 |  | 23 696 351 | 23 696 351 |  | 23 696 351 |
+| › 51.01 – DGRIS / Administration centrale | 24 400 445 |  | 24 400 445 | 24 400 445 |  | 24 400 445 |
+| + | 23 696 351 |  | 23 696 351 | 23 696 351 |  | 23 696 351 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14448,11 +14448,11 @@ Au sein des JPE des différentes sous actions, les éléments présentés intèg
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 56 – Préparation des forces navales - |  | 2 431 721 801 |  | 2 431 721 801 | 2 431 721 801 |  | 2 431 721 801 |
-| Personnel travaillant pour le programme "Préparation et emploi des forces" |  | 2 466 017 800 |  | 2 466 017 800 | 2 466 017 800 |  | 2 466 017 800 |
-| 56.01 – Ressources humaines des forces navales | Prévision LFI y.c. FdC et AdP | 2 431 721 801 |  | 2 431 721 801 | 2 431 721 801 |  | 2 431 721 801 |
+| 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI y.c. FdC et AdP | 2 431 721 801 |  | 2 431 721 801 | 2 431 721 801 |  | 2 431 721 801 |
+| + | Réalisation | 2 466 017 800 |  | 2 466 017 800 | 2 466 017 800 |  | 2 466 017 800 |
+| › 56.01 – Ressources humaines des forces navales | Prévision LFI y.c. FdC et AdP | 2 431 721 801 |  | 2 431 721 801 | 2 431 721 801 |  | 2 431 721 801 |
 | + | Réalisation | 2 471 845 624 |  | 2 471 845 624 | 2 471 845 624 |  | 2 471 845 624 |
-| 56.02 – Rémunérations des ouvriers de l'État de la DCNS | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| › 56.02 – Rémunérations des ouvriers de l'État de la DCNS | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
 | + | Réalisation | -5 827 824 |  | -5 827 824 | -5 827 824 |  | -5 827 824 |
 <!-- /tableau -->
 
@@ -14585,11 +14585,11 @@ Au sein des JPE des différentes sous actions, les éléments présentés intèg
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 59 – Surcoûts liés aux opérations - |  | 354 201 203 |  | 354 201 203 | 354 201 203 |  | 354 201 203 |
-| Personnel travaillant pour le programme "Préparation et emploi des forces" |  | 369 345 835 |  | 369 345 835 | 369 345 835 |  | 369 345 835 |
-| 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI y.c. FdC et AdP | 254 201 203 |  | 254 201 203 | 254 201 203 |  | 254 201 203 |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI y.c. FdC et AdP | 354 201 203 |  | 354 201 203 | 354 201 203 |  | 354 201 203 |
+| + | Réalisation | 369 345 835 |  | 369 345 835 | 369 345 835 |  | 369 345 835 |
+| › 59.01 – Surcoûts liés aux opérations extérieures | Prévision LFI y.c. FdC et AdP | 254 201 203 |  | 254 201 203 | 254 201 203 |  | 254 201 203 |
 | + | Réalisation | 280 494 714 |  | 280 494 714 | 280 494 714 |  | 280 494 714 |
-| 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI y.c. FdC et AdP | 100 000 000 |  | 100 000 000 | 100 000 000 |  | 100 000 000 |
+| › 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI y.c. FdC et AdP | 100 000 000 |  | 100 000 000 | 100 000 000 |  | 100 000 000 |
 | + | Réalisation | 88 851 122 |  | 88 851 122 | 88 851 122 |  | 88 851 122 |
 <!-- /tableau -->
 
@@ -16657,19 +16657,19 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2020 une au
 | + | Consommation 2020 | 76 096 346 | 768 373 |  |  | 76 864 719 |  |
 | › 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | -17 232 | 1 181 712 |  |  | 1 164 480 |  |
-| › 08.47 – Assurer la mobilité - Hélicoptère NH |  |  | 325 000 000 |  |  | 325 000 000 | 325 000 000 |
-| 90 |  | 54 026 492 | 300 702 136 | 1 040 444 |  | 355 769 071 |  |
-| 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2020 | 50 347 267 | 111 678 352 |  |  | 162 025 619 | 162 025 619 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2020 |  | 325 000 000 |  |  | 325 000 000 | 325 000 000 |
+| + | Consommation 2020 | 54 026 492 | 300 702 136 | 1 040 444 |  | 355 769 071 |  |
+| › 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2020 | 50 347 267 | 111 678 352 |  |  | 162 025 619 | 162 025 619 |
 | + | Consommation 2020 | 77 696 170 | 61 946 914 |  |  | 139 643 084 |  |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |  |
-| 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | -327 187 |  |  |  | -327 187 |  |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2020 | 24 900 000 | 19 610 000 |  |  | 44 510 000 | 44 510 000 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2020 | 24 900 000 | 19 610 000 |  |  | 44 510 000 | 44 510 000 |
 | + | Consommation 2020 | 30 805 327 | 12 586 365 |  |  | 43 391 692 |  |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI 2020 |  | 922 203 711 |  |  | 922 203 711 | 922 203 711 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI 2020 |  | 922 203 711 |  |  | 922 203 711 | 922 203 711 |
 | + | Consommation 2020 | 15 629 912 | 281 957 066 |  |  | 297 586 978 |  |
-| 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 1 523 634 | 7 474 229 | 3 665 147 |  | 12 663 010 |  |
 | 09 – Engagement et combat | Prévision LFI 2020 | 268 928 273 | 6 943 370 706 | 34 631 985 |  | 7 246 930 964 | 7 247 330 964 |
 | + | Consommation 2020 | 999 316 378 | 3 163 830 073 | 33 183 251 |  | 4 196 329 702 |  |
@@ -16840,19 +16840,19 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2020 une au
 | + | Consommation 2020 | 71 123 | 36 101 292 |  |  | 36 172 415 |  |
 | › 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI 2020 |  | 4 415 525 |  |  | 4 415 525 | 4 415 525 |
 | + | Consommation 2020 | 1 242 708 | 4 362 587 |  |  | 5 605 294 |  |
-| › 08.47 – Assurer la mobilité - Hélicoptère NH |  | 46 161 807 | 376 647 492 | 787 328 |  | 423 596 627 | 423 596 627 |
-| 90 |  | 27 337 733 | 407 073 519 | 694 002 |  | 435 105 253 |  |
-| 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2020 | 37 851 676 | 82 931 669 |  |  | 120 783 345 | 120 783 345 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI 2020 | 46 161 807 | 376 647 492 | 787 328 |  | 423 596 627 | 423 596 627 |
+| + | Consommation 2020 | 27 337 733 | 407 073 519 | 694 002 |  | 435 105 253 |  |
+| › 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI 2020 | 37 851 676 | 82 931 669 |  |  | 120 783 345 | 120 783 345 |
 | + | Consommation 2020 | 89 250 661 | 109 478 107 |  |  | 198 728 768 |  |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |  |
-| 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| › 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |  |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2020 | 27 509 652 | 84 739 804 |  |  | 112 249 456 | 112 249 456 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2020 | 27 509 652 | 84 739 804 |  |  | 112 249 456 | 112 249 456 |
 | + | Consommation 2020 | 127 255 817 | 5 290 142 |  |  | 132 545 959 |  |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI 2020 |  | 517 697 174 |  |  | 517 697 174 | 517 697 174 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI 2020 |  | 517 697 174 |  |  | 517 697 174 | 517 697 174 |
 | + | Consommation 2020 | 21 830 047 | 634 958 298 |  |  | 656 788 345 |  |
-| 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI 2020 | 6 776 091 | 81 119 893 |  |  | 87 895 984 | 87 895 984 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI 2020 | 6 776 091 | 81 119 893 |  |  | 87 895 984 | 87 895 984 |
 | + | Consommation 2020 | 940 098 | 115 205 797 | 5 782 082 |  | 121 927 978 |  |
 | 09 – Engagement et combat | Prévision LFI 2020 | 615 473 538 | 3 611 521 434 | 23 133 393 |  | 4 250 128 365 | 4 250 528 365 |
 | + | Consommation 2020 | 839 695 534 | 3 010 463 323 | 21 062 405 |  | 3 871 221 261 |  |
@@ -16984,19 +16984,19 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2020 une au
 | + | Consommation 2019 |  |  |  |  | 0 |
 | › 07.50 – Communiquer - Transmission | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - |  |  |  |  | 0 | 0 |
-| ALSR |  |  |  |  |  | 0 |
-| 07.61 – Renseigner, surveiller, acquérir et reconnaître - |  |  |  |  | 0 | 0 |
-| CUGE |  |  |  |  |  | 0 |
-| 07.62 – Renseigner, surveiller, acquérir et reconnaître - |  |  |  |  | 0 | 0 |
-| Drones aériens |  |  |  |  |  | 0 |
-| 07.63 – Renseigner, surveiller, acquérir et reconnaître - |  |  |  |  | 0 | 0 |
-| Hawkeye |  |  |  |  |  | 0 |
-| 07.64 – Renseigner, surveiller, acquérir et reconnaître - |  |  |  |  | 0 | 0 |
-| ROEM |  |  |  |  |  | 0 |
-| 07.67 – Renseigner, surveiller, acquérir et reconnaître - |  |  |  |  | 0 | 0 |
-| SDCA |  |  |  |  |  | 0 |
-| 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 08 – Projection - mobilité - soutien 50 273 216 2 007 620 244 156 295 780 2 227 079 079 7 015 000 |  |  |  |  | 2 057 893 460 | 2 057 893 460 2 390 389 859 |
 | › 08.42 – Projeter les forces - Avion de transport futur (A400M) 46 755 377 873 342 26 498 752 |  |  |  |  | 46 755 377 | 46 755 377 27 372 094 |
@@ -17463,19 +17463,19 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 76 864 719 | 76 864 719 |  | 36 172 415 | 36 172 415 |
 | › 08.46 – Assurer la mobilité - Rénovation Cougar | Prévision LFI |  |  | 0 |  | 4 415 525 | 4 415 525 |
 | + | Consommation |  | 1 164 480 | 1 164 480 |  | 5 605 294 | 5 605 294 |
-| › 08.47 – Assurer la mobilité - Hélicoptère NH |  |  | 325 000 000 | 325 000 000 |  | 423 596 627 | 423 596 627 |
-| 90 |  |  | 355 769 071 | 355 769 071 |  | 435 105 253 | 435 105 253 |
-| 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI |  | 162 025 619 | 162 025 619 |  | 120 783 345 | 120 783 345 |
+| › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI |  | 325 000 000 | 325 000 000 |  | 423 596 627 | 423 596 627 |
+| + | Consommation |  | 355 769 071 | 355 769 071 |  | 435 105 253 | 435 105 253 |
+| › 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI |  | 162 025 619 | 162 025 619 |  | 120 783 345 | 120 783 345 |
 | + | Consommation |  | 139 643 084 | 139 643 084 |  | 198 728 768 | 198 728 768 |
-| 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | -327 187 | -327 187 |  |  | 0 |
-| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI |  | 44 510 000 | 44 510 000 |  | 112 249 456 | 112 249 456 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI |  | 44 510 000 | 44 510 000 |  | 112 249 456 | 112 249 456 |
 | + | Consommation |  | 43 391 692 | 43 391 692 |  | 132 545 959 | 132 545 959 |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI |  | 922 203 711 | 922 203 711 |  | 517 697 174 | 517 697 174 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI |  | 922 203 711 | 922 203 711 |  | 517 697 174 | 517 697 174 |
 | + | Consommation |  | 297 586 978 | 297 586 978 |  | 656 788 345 | 656 788 345 |
-| 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI |  |  | 0 |  | 87 895 984 | 87 895 984 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI |  |  | 0 |  | 87 895 984 | 87 895 984 |
 | + | Consommation |  | 12 663 010 | 12 663 010 |  | 121 927 978 | 121 927 978 |
 | 09 – Engagement et combat | Prévision LFI |  | 7 246 930 964 | 7 247 330 964 |  | 4 250 128 365 | 4 250 528 365 |
 | + | Consommation |  | 4 196 329 702 | 4 196 329 702 |  | 3 871 221 261 | 3 871 221 261 |
@@ -18656,20 +18656,18 @@ ECHÉANCIERS DE PAIEMENTS (EN M€)
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 07 – Commandement et maîtrise de |  | 5 844 410 892 | 5 844 410 892 |  | 2 151 853 067 | 2 151 853 067 |
-| l'information |  | 3 211 437 933 | 3 211 437 933 |  | 2 170 221 770 | 2 170 221 770 |
-| 07.24 – Commander et conduire - |  | 395 639 999 | 395 639 999 |  | 198 624 086 | 198 624 086 |
-| Système de commandement et de conduite des opérations aériennes |  | 280 142 966 | 280 142 966 |  | 153 778 320 | 153 778 320 |
-| (SCCOA) |  |  |  |  |  |  |
-| 07.25 – Commander et conduire - |  | 187 620 000 | 187 620 000 |  | 57 602 649 | 57 602 649 |
-| Système d'information TERRE |  | 60 125 686 | 60 125 686 |  | 58 959 059 | 58 959 059 |
-| 07.27 – Commander et conduire - |  |  | 0 |  | 77 360 609 | 77 360 609 |
-| Géographie numérique |  | 55 856 100 | 55 856 100 |  | 64 205 969 | 64 205 969 |
-| 07.28 – Commander et conduire - |  | 18 515 493 | 18 515 493 |  | 50 406 558 | 50 406 558 |
-| Autres opérations |  | 34 711 211 | 34 711 211 |  | 32 369 463 | 32 369 463 |
-| 07.29 – Commander et conduire - |  | 224 260 000 | 224 260 000 |  | 105 410 935 | 105 410 935 |
-| Système d'information des armées |  | 74 635 434 | 74 635 434 |  | 97 505 471 | 97 505 471 |
-| (SIA) |  |  |  |  |  |  |
+| 07 – Commandement et maîtrise de l'information |  | 5 844 410 892 | 5 844 410 892 |  | 2 151 853 067 | 2 151 853 067 |
+| + |  | 3 211 437 933 | 3 211 437 933 |  | 2 170 221 770 | 2 170 221 770 |
+| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) |  | 395 639 999 | 395 639 999 |  | 198 624 086 | 198 624 086 |
+| + |  | 280 142 966 | 280 142 966 |  | 153 778 320 | 153 778 320 |
+| › 07.25 – Commander et conduire - Système d'information TERRE |  | 187 620 000 | 187 620 000 |  | 57 602 649 | 57 602 649 |
+| + |  | 60 125 686 | 60 125 686 |  | 58 959 059 | 58 959 059 |
+| › 07.27 – Commander et conduire - Géographie numérique |  |  | 0 |  | 77 360 609 | 77 360 609 |
+| + |  | 55 856 100 | 55 856 100 |  | 64 205 969 | 64 205 969 |
+| › 07.28 – Commander et conduire - Autres opérations |  | 18 515 493 | 18 515 493 |  | 50 406 558 | 50 406 558 |
+| + |  | 34 711 211 | 34 711 211 |  | 32 369 463 | 32 369 463 |
+| › 07.29 – Commander et conduire - Système d'information des armées (SIA) |  | 224 260 000 | 224 260 000 |  | 105 410 935 | 105 410 935 |
+| + |  | 74 635 434 | 74 635 434 |  | 97 505 471 | 97 505 471 |
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation 07.30 – Communiquer - Cyber 07.35 – Communiquer - Autres opérations 07.36 – Communiquer - CONTACT 07.37 – Communiquer- DESCARTES 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM 07.43 – Espace - Communiquer - Moyens de communication satellitaire 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM 07.45 – Espace - Maîtrise de l'Espace 07.46 – Espace - Commander et conduire - OMEGA 07.50 – Communiquer - Transmission 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Titre 2 Autres titres 107 860 000 171 081 071 177 300 000 201 058 372 27 000 000 93 802 300 55 413 324 10 983 329 811 300 000 717 599 557 38 500 000 44 969 544 32 579 633 7 463 039 42 000 000 1 901 581 23 757 892 2 723 700 000 72 636 824 970 000 000 1 002 066 754 28 915 400 196 155 288 20 000 000 7 873 004 71 800 000 66 625 024 |  | Total 107 860 000 171 081 071 177 300 000 201 058 372 27 000 000 93 802 300 0 55 413 324 0 10 983 329 811 300 000 717 599 557 38 500 000 44 969 544 0 0 0 32 579 633 0 7 463 039 42 000 000 1 901 581 0 23 757 892 2 723 700 000 72 636 824 970 000 000 1 002 066 754 28 915 400 196 155 288 20 000 000 7 873 004 71 800 000 66 625 024 | Titre 2 Autres titres 67 967 857 68 660 474 168 299 489 209 987 815 235 872 877 208 916 103 126 647 452 74 402 632 35 200 755 19 681 979 394 879 566 546 187 761 85 628 548 82 892 732 37 128 403 65 801 819 12 789 837 5 033 421 24 067 783 9 334 482 88 263 681 146 435 162 120 948 880 62 181 482 53 113 573 44 175 900 101 797 275 78 046 893 42 311 025 46 183 558 67 531 229 95 481 273 |  | Total 67 967 857 68 660 474 168 299 489 209 987 815 235 872 877 208 916 103 126 647 452 74 402 632 35 200 755 19 681 979 394 879 566 546 187 761 85 628 548 82 892 732 0 0 37 128 403 65 801 819 12 789 837 5 033 421 24 067 783 9 334 482 88 263 681 146 435 162 120 948 880 62 181 482 53 113 573 44 175 900 101 797 275 78 046 893 42 311 025 46 183 558 67 531 229 95 481 273 |
 <!-- /tableau -->
 
@@ -23506,38 +23504,38 @@ AUTORISATION D'ENGAGEMENT SUR TRANCHE FONCTIONNELLE (EN M€)
 | + | Réalisation |  |  | 0 |  |  | 0 |
 | › 09.63 – Frapper à distance - Porte-avions | Prévision LFI y.c. FdC et AdP |  | 10 000 000 | 10 000 000 |  | 15 326 053 | 15 326 053 |
 | + | Réalisation |  | 52 945 347 | 52 945 347 |  | 39 875 567 | 39 875 567 |
-| › 09.66 – Opérer en milieu hostile - |  |  |  | 0 |  | 18 865 826 | 18 865 826 |
-| Véhicule blindé de combat d'infanterie (VBCI) |  |  | -819 684 | -819 684 |  | 11 174 533 | 11 174 533 |
-| 09.68 – Opérer en milieu hostile - |  |  | 1 532 900 000 | 1 532 900 000 |  | 137 758 024 | 137 758 024 |
-| Hélicoptère HAP/HAD TIGRE |  |  | 57 247 875 | 57 247 875 |  | 75 673 281 | 75 673 281 |
-| 09.69 – Opérer en milieu hostile - |  |  |  | 0 |  | 14 936 165 | 14 936 165 |
-| Future torpille lourde (FTL) |  |  | 10 637 544 | 10 637 544 |  | 22 287 740 | 22 287 740 |
-| 09.71 – Opérer en milieu hostile - |  |  |  | 0 |  | 45 407 880 | 45 407 880 |
-| Evolution Exocet |  |  | 1 624 147 | 1 624 147 |  | 47 830 818 | 47 830 818 |
-| 09.73 – Opérer en milieu hostile - |  |  | 557 876 | 557 876 |  | 180 811 749 | 180 811 749 |
-| Frégates multi-missions (FREMM) |  |  | 52 738 112 | 52 738 112 |  | 212 438 161 | 212 438 161 |
-| 09.74 – Opérer en milieu hostile - SNA |  |  | 40 383 979 | 40 383 979 |  | 819 498 002 | 819 498 002 |
-| Barracuda |  |  | 340 935 510 | 340 935 510 |  | 776 248 019 | 776 248 019 |
-| 09.75 – Opérer en milieu hostile - |  |  | 361 053 302 | 361 053 302 |  | 421 661 882 | 421 661 882 |
-| Autres opérations et conduire des opérations spéciales |  |  | 466 389 430 | 466 389 430 |  | 473 128 136 | 473 128 136 |
-| 09.77 – Opérer en milieu hostile - |  |  | 1 957 975 265 | 1 957 975 265 |  | 824 155 302 | 824 155 302 |
-| SCORPION |  |  | 1 272 545 758 | 1 272 545 758 |  | 527 396 190 | 527 396 190 |
-| 09.78 – Frapper à distance - Mirage |  |  | 120 966 510 | 120 966 510 |  | 107 946 450 | 107 946 450 |
-| 2000 |  |  | 49 009 122 | 49 009 122 |  | 106 606 009 | 106 606 009 |
-| 09.79 – Opérer en milieu hostile - |  |  | 260 300 000 | 260 300 000 |  | 178 039 831 | 178 039 831 |
-| Plateformes |  |  | 185 097 737 | 185 097 737 |  | 225 961 985 | 225 961 985 |
-| 09.80 – Opérer en milieu hostile - |  |  |  | 0 |  |  | 0 |
-| MGCS Système de combat terrestre principal |  |  |  | 0 |  |  | 0 |
-| 09.84 – Opérer en milieu hostile - |  |  |  | 0 |  | 17 917 650 | 17 917 650 |
-| MAST-F |  |  | 615 600 822 | 615 600 822 |  | 50 142 | 50 142 |
-| 09.85 – Opérer en milieu hostile - |  |  | 305 000 000 | 305 000 000 |  | 47 433 738 | 47 433 738 |
-| SLAMF |  |  | 259 733 198 | 259 733 198 |  | 44 915 909 | 44 915 909 |
-| 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI y.c. FdC et AdP |  | 108 000 000 | 108 000 000 |  | 116 915 923 | 116 915 923 |
+| › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 18 865 826 | 18 865 826 |
+| + | Réalisation |  | -819 684 | -819 684 |  | 11 174 533 | 11 174 533 |
+| › 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | Prévision LFI y.c. FdC et AdP |  | 1 532 900 000 | 1 532 900 000 |  | 137 758 024 | 137 758 024 |
+| + | Réalisation |  | 57 247 875 | 57 247 875 |  | 75 673 281 | 75 673 281 |
+| › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 14 936 165 | 14 936 165 |
+| + | Réalisation |  | 10 637 544 | 10 637 544 |  | 22 287 740 | 22 287 740 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 45 407 880 | 45 407 880 |
+| + | Réalisation |  | 1 624 147 | 1 624 147 |  | 47 830 818 | 47 830 818 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI y.c. FdC et AdP |  | 557 876 | 557 876 |  | 180 811 749 | 180 811 749 |
+| + | Réalisation |  | 52 738 112 | 52 738 112 |  | 212 438 161 | 212 438 161 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI y.c. FdC et AdP |  | 40 383 979 | 40 383 979 |  | 819 498 002 | 819 498 002 |
+| + | Réalisation |  | 340 935 510 | 340 935 510 |  | 776 248 019 | 776 248 019 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI y.c. FdC et AdP |  | 361 053 302 | 361 053 302 |  | 421 661 882 | 421 661 882 |
+| + | Réalisation |  | 466 389 430 | 466 389 430 |  | 473 128 136 | 473 128 136 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI y.c. FdC et AdP |  | 1 957 975 265 | 1 957 975 265 |  | 824 155 302 | 824 155 302 |
+| + | Réalisation |  | 1 272 545 758 | 1 272 545 758 |  | 527 396 190 | 527 396 190 |
+| › 09.78 – Frapper à distance - Mirage 2000 | Prévision LFI y.c. FdC et AdP |  | 120 966 510 | 120 966 510 |  | 107 946 450 | 107 946 450 |
+| + | Réalisation |  | 49 009 122 | 49 009 122 |  | 106 606 009 | 106 606 009 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | Prévision LFI y.c. FdC et AdP |  | 260 300 000 | 260 300 000 |  | 178 039 831 | 178 039 831 |
+| + | Réalisation |  | 185 097 737 | 185 097 737 |  | 225 961 985 | 225 961 985 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 17 917 650 | 17 917 650 |
+| + | Réalisation |  | 615 600 822 | 615 600 822 |  | 50 142 | 50 142 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | Prévision LFI y.c. FdC et AdP |  | 305 000 000 | 305 000 000 |  | 47 433 738 | 47 433 738 |
+| + | Réalisation |  | 259 733 198 | 259 733 198 |  | 44 915 909 | 44 915 909 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | Prévision LFI y.c. FdC et AdP |  | 108 000 000 | 108 000 000 |  | 116 915 923 | 116 915 923 |
 | + | Réalisation |  | 66 403 181 | 66 403 181 |  | 119 051 739 | 119 051 739 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 95 290 220 | 95 290 220 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 95 290 220 | 95 290 220 |
 | + | Réalisation |  | 11 474 311 | 11 474 311 |  | 94 995 566 | 94 995 566 |
-| 09.89 – Opérer en milieu hostile - |  |  | 542 000 000 | 542 000 000 |  | 144 391 831 | 144 391 831 |
-| Frégates de taille intermédiaire |  |  | 54 058 894 | 54 058 894 |  | 96 269 027 | 96 269 027 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | Prévision LFI y.c. FdC et AdP |  | 542 000 000 | 542 000 000 |  | 144 391 831 | 144 391 831 |
+| + | Réalisation |  | 54 058 894 | 54 058 894 |  | 96 269 027 | 96 269 027 |
 <!-- /tableau -->
 
 <!-- p. 512 -->
@@ -27643,9 +27641,9 @@ AUTORISATION D'ENGAGEMENT SUR TRANCHE FONCTIONNELLE (EN M€)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Préparation et conduite des opérations d'armement | Prévision LFI y.c. FdC et AdP |  | 279 100 231 | 279 100 231 |  | 266 573 348 | 266 573 348 |
 | + | Réalisation |  | 297 067 985 | 297 067 985 |  | 274 929 952 | 274 929 952 |
-| › 11.89 – Fonctionnement et soutien |  |  | 116 732 241 | 116 732 241 |  | 117 709 753 | 117 709 753 |
-| DGA |  |  | 122 000 862 | 122 000 862 |  | 98 618 345 | 98 618 345 |
-| 11.90 – Investissements pour les opérations d'armement | Prévision LFI y.c. FdC et AdP |  | 162 367 990 | 162 367 990 |  | 148 863 595 | 148 863 595 |
+| › 11.89 – Fonctionnement et soutien DGA | Prévision LFI y.c. FdC et AdP |  | 116 732 241 | 116 732 241 |  | 117 709 753 | 117 709 753 |
+| + | Réalisation |  | 122 000 862 | 122 000 862 |  | 98 618 345 | 98 618 345 |
+| › 11.90 – Investissements pour les opérations d'armement | Prévision LFI y.c. FdC et AdP |  | 162 367 990 | 162 367 990 |  | 148 863 595 | 148 863 595 |
 | + | Réalisation |  | 175 067 123 | 175 067 123 |  | 176 311 607 | 176 311 607 |
 <!-- /tableau -->
 

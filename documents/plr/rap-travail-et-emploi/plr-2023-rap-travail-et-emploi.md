@@ -4456,9 +4456,9 @@ ACTION 01 – Anticipation et accompagnement des conséquences des mutations éc
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI y.c. FdC et AdP |  | 1 116 627 907 | 1 116 627 907 |  | 951 545 179 | 951 545 179 |
 | + | Réalisation |  | 564 555 065 | 564 555 065 |  | 413 286 803 | 413 286 803 |
-| › 01.01 – Développement de l'emploi en |  |  | 702 049 533 | 702 049 533 |  | 532 966 805 | 532 966 805 |
-| TPE-PME |  |  | 207 554 897 | 207 554 897 |  | 174 558 116 | 174 558 116 |
-| 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI y.c. FdC et AdP |  | 414 578 374 | 414 578 374 |  | 418 578 374 | 418 578 374 |
+| › 01.01 – Développement de l'emploi en TPE-PME | Prévision LFI y.c. FdC et AdP |  | 702 049 533 | 702 049 533 |  | 532 966 805 | 532 966 805 |
+| + | Réalisation |  | 207 554 897 | 207 554 897 |  | 174 558 116 | 174 558 116 |
+| › 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI y.c. FdC et AdP |  | 414 578 374 | 414 578 374 |  | 418 578 374 | 418 578 374 |
 | + | Réalisation |  | 357 000 168 | 357 000 168 |  | 238 728 688 | 238 728 688 |
 <!-- /tableau -->
 

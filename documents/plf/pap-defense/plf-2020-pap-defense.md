@@ -7926,10 +7926,9 @@ Au sein du ministère des Armées, la déléguée nationale handicap (DNH) trava
 | › 66 – Rayonnement et contribution extérieure | 24 910 262 | 0 | 0 | 0 | 0 | 24 910 262 | 0 |
 | ›› 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ›› 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | 23 750 403 | 0 | 0 | 0 | 0 | 23 750 403 | 0 |
-| ›› 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| › PMEA Mindef |  |  |  |  |  |  |  |
-| › 66.04 – Pilotage, soutien et communication - Présidence de la République | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 159 859 | 0 | 0 | 0 | 0 | 1 159 859 | 0 |
+| ›› 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors PMEA Mindef | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ›› 66.04 – Pilotage, soutien et communication - Présidence de la République | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ›› 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 159 859 | 0 | 0 | 0 | 0 | 1 159 859 | 0 |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 88 712 768 | 0 | 0 | 0 | 0 | 88 712 768 | 0 |
 | › 67.01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la Défense - Cabinet du Secrétaire d'Etat aux anciens combattants - Bureau des Officiers Généraux | 37 447 273 | 0 | 0 | 0 | 0 | 37 447 273 | 0 |
 | › 67.02 – Contrôle général des armées | 21 123 699 | 0 | 0 | 0 | 0 | 21 123 699 | 0 |
@@ -8023,9 +8022,8 @@ Au sein du ministère des Armées, la déléguée nationale handicap (DNH) trava
 | ›› 67.03 – Direction Générale du Numérique et des systèmes d'information et de communication | 6 549 252 | 0 | 0 | 0 | 0 | 6 549 252 | 0 |
 | ›› 67.04 – Délégation à l'Information et la Communication de la Défense | 10 287 974 | 0 | 0 | 0 | 0 | 10 287 974 | 0 |
 | ›› 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 194 420 | 0 | 0 | 0 | 0 | 5 194 420 | 0 |
-| ›› 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence | 5 794 059 | 0 | 0 | 0 | 0 | 5 794 059 | 0 |
-| › Comptable des Services Industriels de l'Armement |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 316 091 | 0 | 0 | 0 | 0 | 2 316 091 | 0 |
+| ›› 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 5 794 059 | 0 | 0 | 0 | 0 | 5 794 059 | 0 |
+| ›› 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 316 091 | 0 | 0 | 0 | 0 | 2 316 091 | 0 |
 | Total | 20 659 130 456 | 735 223 061 | 496 371 922 | 18 779 727 | 26 407 721 | 21 935 912 887 | 275 634 134 |
 <!-- /tableau -->
 
@@ -11805,9 +11803,8 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 | › 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | 0 | 0 | 0 | 0 | 0 |
 | › 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | 0 | 0 | 0 | 0 | 0 |
 | › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 23 320 000 | 0 | 0 | 23 320 000 | 0 |
-| › 08.53 – Maintenir le potentiel ami et autre - | 0 | 1 403 820 000 | 0 | 1 403 820 000 | 0 |
-| Autres opérations |  |  |  |  |  |
-| 08.55 – Maintenir le potentiel ami et autre - MRTT | 0 | 0 | 0 | 0 | 0 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 0 | 1 403 820 000 | 0 | 1 403 820 000 | 0 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | 0 | 0 | 0 | 0 | 0 |
 | 09 – Engagement et combat | 200 719 516 | 2 645 872 589 | 18 587 563 | 2 865 179 668 | 400 000 |
 | › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 0 | 0 | 0 | 0 | 0 |
 | › 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 0 | 0 | 0 | 0 | 0 |

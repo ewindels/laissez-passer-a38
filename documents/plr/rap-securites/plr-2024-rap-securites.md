@@ -2887,9 +2887,9 @@ ACTION 02 – Sécurité et paix publiques
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Sécurité et paix publiques | Prévision LFI y.c. FdC et AdP | 3 723 536 751 |  | 3 723 536 751 | 3 723 536 751 |  | 3 723 536 751 |
 | + | Réalisation | 3 981 759 448 |  | 3 981 759 448 | 3 981 759 448 |  | 3 981 759 448 |
-| › 02.01 – Sécurité et paix publiques - |  | 192 134 496 |  | 192 134 496 | 192 134 496 |  | 192 134 496 |
-| Administration centrale et cabinets |  | 173 604 712 |  | 173 604 712 | 173 604 712 |  | 173 604 712 |
-| 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 3 531 402 255 |  | 3 531 402 255 | 3 531 402 255 |  | 3 531 402 255 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 192 134 496 |  | 192 134 496 | 192 134 496 |  | 192 134 496 |
+| + | Réalisation | 173 604 712 |  | 173 604 712 | 173 604 712 |  | 173 604 712 |
+| › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 3 531 402 255 |  | 3 531 402 255 | 3 531 402 255 |  | 3 531 402 255 |
 | + | Réalisation | 3 808 154 736 |  | 3 808 154 736 | 3 808 154 736 |  | 3 808 154 736 |
 <!-- /tableau -->
 
@@ -2947,9 +2947,9 @@ ACTION 03 – Sécurité routière
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03 – Sécurité routière | Prévision LFI y.c. FdC et AdP | 459 419 220 |  | 459 419 220 | 459 419 220 |  | 459 419 220 |
 | + | Réalisation | 425 032 691 |  | 425 032 691 | 425 032 691 |  | 425 032 691 |
-| › 03.01 – Sécurité routière - |  | 23 706 032 |  | 23 706 032 | 23 706 032 |  | 23 706 032 |
-| Administration centrale et cabinet |  | 18 531 425 |  | 18 531 425 | 18 531 425 |  | 18 531 425 |
-| 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 435 713 188 |  | 435 713 188 | 435 713 188 |  | 435 713 188 |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 23 706 032 |  | 23 706 032 | 23 706 032 |  | 23 706 032 |
+| + | Réalisation | 18 531 425 |  | 18 531 425 | 18 531 425 |  | 18 531 425 |
+| › 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 435 713 188 |  | 435 713 188 | 435 713 188 |  | 435 713 188 |
 | + | Réalisation | 406 501 266 |  | 406 501 266 | 406 501 266 |  | 406 501 266 |
 <!-- /tableau -->
 
@@ -4944,19 +4944,16 @@ Le taux de disponibilité des AS 350 et EC 135 reste stable entre 2023 et 2024. 
 | + | 79 902 |  |  |  |  |  | 79 902 |
 | 03 – Missions de police judiciaire et concours à la justice | 2 412 873 179 |  |  |  | 2 412 873 179 |  | 2 412 873 179 |
 | + | 2 453 258 577 | 10 104 |  |  |  |  | 2 453 268 681 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors | 2 402 057 162 |  |  |  | 2 402 057 162 |  | 2 402 057 162 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | 2 402 057 162 |  |  |  | 2 402 057 162 |  | 2 402 057 162 |
 | + | 2 443 717 383 | 10 104 |  |  |  |  | 2 443 727 487 |
-| administration centrale et cabinet |  |  |  |  |  |  |  |
-| 03.02 – Missions de police judiciaire et concours à la justice - administration | 10 816 017 |  |  |  | 10 816 017 |  | 10 816 017 |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | 10 816 017 |  |  |  | 10 816 017 |  | 10 816 017 |
 | + | 9 541 194 |  |  |  |  |  | 9 541 194 |
-| centrale et cabinet |  |  |  |  |  |  |  |
 | 04 – Commandement, ressources humaines et logistique | 1 103 072 495 | 1 287 681 103 | 260 707 734 | 6 779 358 | 2 658 240 690 |  | 2 840 287 469 |
 | + | 1 121 365 130 | 1 479 700 782 | 178 006 346 | 10 075 610 |  |  | 2 789 147 868 |
 | › 04.01 – Commandement, ressources humaines et logistique | 956 828 990 | 1 287 681 103 | 260 707 734 | 6 779 358 | 2 511 997 185 |  | 2 694 043 964 |
 | + | 968 047 253 | 1 479 859 579 | 178 006 346 | 10 075 610 |  |  | 2 635 988 787 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | 146 243 505 |  |  |  | 146 243 505 |  | 146 243 505 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | 146 243 505 |  |  |  | 146 243 505 |  | 146 243 505 |
 | + | 153 317 877 | -158 797 |  |  |  |  | 153 159 080 |
-| centrale et cabinet |  |  |  |  |  |  |  |
 | 05 – Exercice des missions militaires | 159 753 050 |  |  |  | 159 753 050 |  | 159 753 050 |
 | + | 162 067 764 | 1 635 |  |  |  |  | 162 069 399 |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | 159 753 050 |  |  |  | 159 753 050 |  | 159 753 050 |

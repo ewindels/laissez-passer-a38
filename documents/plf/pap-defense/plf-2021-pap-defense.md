@@ -9036,9 +9036,8 @@ La prévision pour 2021 de 7,25% (+0,5%) résulte d'une tendance constatée à l
 | ›› 67.03 – Direction Générale du Numérique | 6 549 252 | 0 | 0 | 0 | 0 | 6 549 252 | 0 |
 | ›› 67.04 – Délégation à l'Information et la Communication de la Défense | 10 287 974 | 0 | 0 | 0 | 0 | 10 287 974 | 0 |
 | ›› 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 194 420 | 0 | 0 | 0 | 0 | 5 194 420 | 0 |
-| ›› 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - | 5 794 059 | 0 | 0 | 0 | 0 | 5 794 059 | 0 |
-| › Agence Comptable des Services Industriels de l'Armement |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 316 091 | 0 | 0 | 0 | 0 | 2 316 091 | 0 |
+| ›› 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 5 794 059 | 0 | 0 | 0 | 0 | 5 794 059 | 0 |
+| ›› 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 316 091 | 0 | 0 | 0 | 0 | 2 316 091 | 0 |
 | Total | 20 659 130 456 | 721 191 974 | 563 287 997 | 14 812 649 | 23 103 000 | 21 981 526 076 | 275 634 134 |
 <!-- /tableau -->
 
@@ -13011,16 +13010,15 @@ La maîtrise de l’évolution des devis repose sur une démarche qualité certi
 | › 07.43 – Espace - Communiquer - Moyens de communication satellitaire | 167 476 478 | 672 492 159 | 0 | 839 968 637 | 10 675 000 |
 | › 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | 4 800 000 | 130 000 000 | 0 | 134 800 000 | 0 |
 | › 07.45 – Espace - Maîtrise de l'Espace | 0 | 140 000 000 | 0 | 140 000 000 | 0 |
-| › 07.46 – Espace - Commander et conduire - | 0 | 0 | 0 | 0 | 0 |
-| OMEGA |  |  |  |  |  |
-| 07.50 – Communiquer - Transmission | 0 | 0 | 0 | 0 | 0 |
-| 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | 0 | 27 000 000 | 0 | 27 000 000 | 0 |
-| 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | 0 | 0 | 0 | 0 | 0 |
-| 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | 4 929 000 | 660 971 000 | 0 | 665 900 000 | 0 |
-| 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | 0 | 915 000 000 | 0 | 915 000 000 | 0 |
-| 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | 28 095 471 | 54 126 909 | 0 | 82 222 380 | 100 000 |
-| 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | 0 | 21 600 000 | 0 | 21 600 000 | 0 |
-| 07.68 – Renseigner, surveiller, acquérir - Autres opérations | 82 195 000 | 21 705 000 | 0 | 103 900 000 | 0 |
+| › 07.46 – Espace - Commander et conduire - OMEGA | 0 | 0 | 0 | 0 | 0 |
+| › 07.50 – Communiquer - Transmission | 0 | 0 | 0 | 0 | 0 |
+| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | 0 | 27 000 000 | 0 | 27 000 000 | 0 |
+| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | 0 | 0 | 0 | 0 | 0 |
+| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | 4 929 000 | 660 971 000 | 0 | 665 900 000 | 0 |
+| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | 0 | 915 000 000 | 0 | 915 000 000 | 0 |
+| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | 28 095 471 | 54 126 909 | 0 | 82 222 380 | 100 000 |
+| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | 0 | 21 600 000 | 0 | 21 600 000 | 0 |
+| › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | 82 195 000 | 21 705 000 | 0 | 103 900 000 | 0 |
 | 08 – Projection - mobilité - soutien | 106 212 024 | 4 340 835 454 | 609 151 | 4 447 656 629 | 0 |
 | › 08.42 – Projeter les forces - Avion de transport futur (A400M) | 7 994 078 | 1 713 671 | 609 151 | 10 316 900 | 0 |
 | › 08.43 – Projeter les forces - Autres opérations | 7 050 000 | 106 150 000 | 0 | 113 200 000 | 0 |
@@ -13150,13 +13148,12 @@ La maîtrise de l’évolution des devis repose sur une démarche qualité certi
 | › 09.77 – Opérer en milieu hostile - SCORPION | 59 000 225 | 777 837 390 | 0 | 836 837 615 | 0 |
 | › 09.78 – Frapper à distance - Mirage 2000 | 32 976 980 | 85 829 277 | 0 | 118 806 257 | 0 |
 | › 09.79 – Opérer en milieu hostile - Plateformes | 57 170 665 | 132 398 776 | 0 | 189 569 441 | 400 000 |
-| › 09.80 – Opérer en milieu hostile - MGCS | 7 284 627 | 29 138 508 | 0 | 36 423 135 | 0 |
-| Système de combat terrestre principal |  |  |  |  |  |
-| 09.84 – Opérer en milieu hostile - MAST-F | 0 | 1 021 871 | 0 | 1 021 871 | 0 |
-| 09.85 – Opérer en milieu hostile - SLAMF | 23 067 142 | 86 465 568 | 161 195 | 109 693 905 | 0 |
-| 09.86 – Opérer en milieu hostile - ATL2 | 20 720 923 | 62 906 414 | 0 | 83 627 337 | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 48 103 933 | 8 797 098 | 0 | 56 901 031 | 0 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 0 | 152 299 745 | 0 | 152 299 745 | 0 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 7 284 627 | 29 138 508 | 0 | 36 423 135 | 0 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | 0 | 1 021 871 | 0 | 1 021 871 | 0 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | 23 067 142 | 86 465 568 | 161 195 | 109 693 905 | 0 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | 20 720 923 | 62 906 414 | 0 | 83 627 337 | 0 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 48 103 933 | 8 797 098 | 0 | 56 901 031 | 0 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 0 | 152 299 745 | 0 | 152 299 745 | 0 |
 | 10 – Protection et sauvegarde | 87 861 195 | 433 349 176 | 0 | 521 210 371 | 0 |
 | › 10.74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - SECOIA | 11 907 505 | 16 109 170 | 0 | 28 016 675 | 0 |
 | › 10.75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Patrouilleur futur | 0 | 39 457 922 | 0 | 39 457 922 | 0 |
@@ -13578,20 +13575,19 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | › 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 0 | 0 | 0 | 0 | 12 144 139 | 12 144 139 |
 | › 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | 0 | 0 | 0 | 0 | 224 427 218 | 224 427 218 |
 | › 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 0 | 0 | 0 | 0 | 36 688 363 | 36 688 363 |
-| › 09.71 – Opérer en milieu hostile - Evolution | 0 | 0 | 0 | 0 | 59 430 415 | 59 430 415 |
-| Exocet |  |  |  |  |  |  |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 0 | 200 000 | 200 000 | 0 | 300 031 822 | 300 031 822 |
-| 09.74 – Opérer en milieu hostile - SNA Barracuda | 0 | 431 839 592 | 431 839 592 | 0 | 718 880 490 | 718 880 490 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 0 | 341 741 486 | 341 741 486 | 0 | 407 580 691 | 407 580 691 |
-| 09.77 – Opérer en milieu hostile - SCORPION | 0 | 15 000 000 | 15 000 000 | 0 | 836 837 615 | 836 837 615 |
-| 09.78 – Frapper à distance - Mirage 2000 | 0 | 59 587 658 | 59 587 658 | 0 | 118 806 257 | 118 806 257 |
-| 09.79 – Opérer en milieu hostile - Plateformes | 0 | 101 630 000 | 101 630 000 | 0 | 189 569 441 | 189 569 441 |
-| 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 200 000 000 | 200 000 000 | 0 | 36 423 135 | 36 423 135 |
-| 09.84 – Opérer en milieu hostile - MAST-F | 0 | 318 000 000 | 318 000 000 | 0 | 1 021 871 | 1 021 871 |
-| 09.85 – Opérer en milieu hostile - SLAMF | 0 | 0 | 0 | 0 | 109 693 905 | 109 693 905 |
-| 09.86 – Opérer en milieu hostile - ATL2 | 0 | 15 300 000 | 15 300 000 | 0 | 83 627 337 | 83 627 337 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 0 | 0 | 0 | 0 | 56 901 031 | 56 901 031 |
-| 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 0 | 700 000 | 700 000 | 0 | 152 299 745 | 152 299 745 |
+| › 09.71 – Opérer en milieu hostile - Evolution Exocet | 0 | 0 | 0 | 0 | 59 430 415 | 59 430 415 |
+| › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | 0 | 200 000 | 200 000 | 0 | 300 031 822 | 300 031 822 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | 0 | 431 839 592 | 431 839 592 | 0 | 718 880 490 | 718 880 490 |
+| › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | 0 | 341 741 486 | 341 741 486 | 0 | 407 580 691 | 407 580 691 |
+| › 09.77 – Opérer en milieu hostile - SCORPION | 0 | 15 000 000 | 15 000 000 | 0 | 836 837 615 | 836 837 615 |
+| › 09.78 – Frapper à distance - Mirage 2000 | 0 | 59 587 658 | 59 587 658 | 0 | 118 806 257 | 118 806 257 |
+| › 09.79 – Opérer en milieu hostile - Plateformes | 0 | 101 630 000 | 101 630 000 | 0 | 189 569 441 | 189 569 441 |
+| › 09.80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | 0 | 200 000 000 | 200 000 000 | 0 | 36 423 135 | 36 423 135 |
+| › 09.84 – Opérer en milieu hostile - MAST-F | 0 | 318 000 000 | 318 000 000 | 0 | 1 021 871 | 1 021 871 |
+| › 09.85 – Opérer en milieu hostile - SLAMF | 0 | 0 | 0 | 0 | 109 693 905 | 109 693 905 |
+| › 09.86 – Opérer en milieu hostile - ATL2 | 0 | 15 300 000 | 15 300 000 | 0 | 83 627 337 | 83 627 337 |
+| › 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 0 | 0 | 0 | 0 | 56 901 031 | 56 901 031 |
+| › 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | 0 | 700 000 | 700 000 | 0 | 152 299 745 | 152 299 745 |
 | 10 – Protection et sauvegarde | 0 | 1 512 940 423 | 1 512 940 423 | 0 | 521 210 371 | 521 210 371 |
 | › 10.74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - SECOIA | 0 | 0 | 0 | 0 | 28 016 675 | 28 016 675 |
 | › 10.75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Patrouilleur futur | 0 | 0 | 0 | 0 | 39 457 922 | 39 457 922 |

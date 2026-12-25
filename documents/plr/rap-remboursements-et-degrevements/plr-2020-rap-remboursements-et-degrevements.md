@@ -1173,15 +1173,15 @@ In fine, le montant exécuté s’établit à environ 0,2 Md€.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI y.c. FdC et AdP |  | 14 152 474 617 | 14 152 474 617 |  | 14 152 474 617 | 14 152 474 617 |
 | + | Réalisation |  | 19 510 894 338 | 19 510 894 338 |  | 19 516 324 391 | 19 516 324 391 |
-| › 13.01 – Impôts sur le revenu - |  |  | 1 500 000 000 | 1 500 000 000 |  | 1 500 000 000 | 1 500 000 000 |
-| Dégrèvements et restitution de sommes indûment perçues |  |  | 4 386 865 401 | 4 386 865 401 |  | 4 387 040 372 | 4 387 040 372 |
-| 13.02 – Impôts sur les sociétés - |  |  | 1 919 239 359 | 1 919 239 359 |  | 1 919 239 359 | 1 919 239 359 |
-| Dégrèvements et restitution de sommes indûment perçues |  |  | 3 030 620 029 | 3 030 620 029 |  | 3 030 620 029 | 3 030 620 029 |
-| 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 2 720 000 000 | 2 720 000 000 |  | 2 720 000 000 | 2 720 000 000 |
+| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 1 500 000 000 | 1 500 000 000 |  | 1 500 000 000 | 1 500 000 000 |
+| + | Réalisation |  | 4 386 865 401 | 4 386 865 401 |  | 4 387 040 372 | 4 387 040 372 |
+| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 1 919 239 359 | 1 919 239 359 |  | 1 919 239 359 | 1 919 239 359 |
+| + | Réalisation |  | 3 030 620 029 | 3 030 620 029 |  | 3 030 620 029 | 3 030 620 029 |
+| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 2 720 000 000 | 2 720 000 000 |  | 2 720 000 000 | 2 720 000 000 |
 | + | Réalisation |  | 3 818 523 417 | 3 818 523 417 |  | 3 818 448 874 | 3 818 448 874 |
-| 13.04 – Taxe sur la valeur ajoutée - |  |  | 2 496 235 258 | 2 496 235 258 |  | 2 496 235 258 | 2 496 235 258 |
-| Dégrèvements et restitution de sommes indûment perçues |  |  | 2 840 222 259 | 2 840 222 259 |  | 2 840 222 259 | 2 840 222 259 |
-| 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 800 000 000 | 800 000 000 |  | 800 000 000 | 800 000 000 |
+| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 2 496 235 258 | 2 496 235 258 |  | 2 496 235 258 | 2 496 235 258 |
+| + | Réalisation |  | 2 840 222 259 | 2 840 222 259 |  | 2 840 222 259 | 2 840 222 259 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 800 000 000 | 800 000 000 |  | 800 000 000 | 800 000 000 |
 | + | Réalisation |  | 739 425 034 | 739 425 034 |  | 739 032 414 | 739 032 414 |
 <!-- /tableau -->
 

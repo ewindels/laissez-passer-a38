@@ -457,14 +457,12 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2027 | 23 384 630 | \+349,54 % |  | 23 384 630 | \+349,54 % |  |
 | › 52-02 – DGRIS / Diplomatie de défense | LFI 2026 | 69 695 955 |  |  | 69 695 955 |  |  |
 | + | PLF 2027 | 90 936 628 | \+30,48 % |  | 90 936 628 | \+30,48 % |  |
-| 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le | LFI 2026 | 2 547 358 112 |  |  | 2 547 358 112 |  |  |
+| 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces " | LFI 2026 | 2 547 358 112 |  |  | 2 547 358 112 |  |  |
 | + | PLF 2027 | 2 478 665 841 | -2,70 % |  | 2 478 665 841 | -2,70 % |  |
-| programme "Équipement des forces " |  |  |  |  |  |  |  |
-| 53-01 – Soutien aux opérations d'armement | LFI 2026 | 2 547 358 112 |  |  | 2 547 358 112 |  |  |
+| › 53-01 – Soutien aux opérations d'armement | LFI 2026 | 2 547 358 112 |  |  | 2 547 358 112 |  |  |
 | + | PLF 2027 | 2 478 665 841 | -2,70 % |  | 2 478 665 841 | -2,70 % |  |
-| 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le | LFI 2026 | 1 027 158 207 |  |  | 1 027 158 207 |  |  |
+| 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 1 027 158 207 |  |  | 1 027 158 207 |  |  |
 | + | PLF 2027 | 1 051 086 480 | \+2,33 % |  | 1 051 086 480 | \+2,33 % |  |
-| programme "Préparation et emploi des forces" |  |  |  |  |  |  |  |
 | › 54-01 – Commandement des armées | LFI 2026 | 199 292 694 |  |  | 199 292 694 |  |  |
 | + | PLF 2027 | 184 530 885 | -7,41 % |  | 184 530 885 | -7,41 % |  |
 | › 54-02 – Organismes interarmées à vocation opérationnelle | LFI 2026 | 255 959 087 |  |  | 255 959 087 |  |  |
@@ -477,24 +475,20 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2027 | 182 333 520 | \+6,69 % |  | 182 333 520 | \+6,69 % |  |
 | › 54-06 – Renseignement d'intérêt militaire | LFI 2026 | 179 270 979 |  |  | 179 270 979 |  |  |
 | + | PLF 2027 | 200 968 254 | \+12,10 % |  | 200 968 254 | \+12,10 % |  |
-| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et | LFI 2026 | 8 222 359 732 |  |  | 8 222 359 732 |  |  |
+| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 8 222 359 732 |  |  | 8 222 359 732 |  |  |
 | + | PLF 2027 | 8 345 801 201 | \+1,50 % | 920 000 | 8 345 801 201 | \+1,50 % | 920 000 |
-| emploi des forces" |  |  |  |  |  |  |  |
 | › 55-01 – Ressources humaines des forces terrestres | LFI 2026 | 8 222 359 732 |  |  | 8 222 359 732 |  |  |
 | + | PLF 2027 | 8 345 801 201 | \+1,50 % | 920 000 | 8 345 801 201 | \+1,50 % | 920 000 |
-| 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et | LFI 2026 | 2 949 684 395 |  |  | 2 949 684 395 |  |  |
+| 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 2 949 684 395 |  |  | 2 949 684 395 |  |  |
 | + | PLF 2027 | 3 014 194 828 | \+2,19 % |  | 3 014 194 828 | \+2,19 % |  |
-| emploi des forces" |  |  |  |  |  |  |  |
 | › 56-01 – Ressources humaines des forces navales | LFI 2026 | 2 949 684 395 |  |  | 2 949 684 395 |  |  |
 | + | PLF 2027 | 3 014 194 828 | \+2,19 % |  | 3 014 194 828 | \+2,19 % |  |
-| 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et | LFI 2026 | 2 940 023 517 |  |  | 2 940 023 517 |  |  |
+| 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 2 940 023 517 |  |  | 2 940 023 517 |  |  |
 | + | PLF 2027 | 2 908 891 356 | -1,06 % |  | 2 908 891 356 | -1,06 % |  |
-| emploi des forces" |  |  |  |  |  |  |  |
 | › 57-01 – Ressources humaines des forces aériennes | LFI 2026 | 2 940 023 517 |  |  | 2 940 023 517 |  |  |
 | + | PLF 2027 | 2 908 891 356 | -1,06 % |  | 2 908 891 356 | -1,06 % |  |
-| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et | LFI 2026 | 2 886 650 110 |  |  | 2 886 650 110 |  |  |
+| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 2 886 650 110 |  |  | 2 886 650 110 |  |  |
 | + | PLF 2027 | 2 983 675 569 | \+3,36 % | 260 207 544 | 2 983 675 569 | \+3,36 % | 260 207 544 |
-| emploi des forces" |  |  |  |  |  |  |  |
 | › 58-01 – Fonction pétrolière et énergies alternatives | LFI 2026 | 147 044 222 |  |  | 147 044 222 |  |  |
 | + | PLF 2027 | 168 637 502 | \+14,68 % |  | 168 637 502 | \+14,68 % |  |
 | › 58-02 – Logistique et soutien interarmées / CICoS | LFI 2026 | 98 110 266 |  |  | 98 110 266 |  |  |

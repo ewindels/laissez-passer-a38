@@ -438,25 +438,23 @@ CONTRIBUTION AU PLAN DE RELANCE
 | + | PLF 2024 | 5 993 170 | -8,10 % |  | 5 993 170 | -8,10 % |  |
 | › 52-02 – DGRIS / Diplomatie de défense | LFI 2023 | 67 348 313 |  |  | 67 348 313 |  |  |
 | + | PLF 2024 | 67 903 079 | \+0,82 % |  | 67 903 079 | \+0,82 % |  |
-| 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le | LFI 2023 | 2 245 664 703 |  |  | 2 245 664 703 |  |  |
+| 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces " | LFI 2023 | 2 245 664 703 |  |  | 2 245 664 703 |  |  |
 | + | PLF 2024 | 2 413 571 628 | \+7,48 % |  | 2 413 571 628 | \+7,48 % |  |
-| programme "Équipement des forces " |  |  |  |  |  |  |  |
-| 53-01 – Soutien aux opérations d'armement | LFI 2023 | 2 245 664 703 |  |  | 2 245 664 703 |  |  |
+| › 53-01 – Soutien aux opérations d'armement | LFI 2023 | 2 245 664 703 |  |  | 2 245 664 703 |  |  |
 | + | PLF 2024 | 2 413 571 628 | \+7,48 % |  | 2 413 571 628 | \+7,48 % |  |
-| 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le | LFI 2023 | 1 477 506 572 |  |  | 1 477 506 572 |  |  |
+| 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2023 | 1 477 506 572 |  |  | 1 477 506 572 |  |  |
 | + | PLF 2024 | 1 529 260 516 | \+3,50 % |  | 1 529 260 516 | \+3,50 % |  |
-| programme "Préparation et emploi des forces" |  |  |  |  |  |  |  |
-| 54-01 – Commandement des armées | LFI 2023 | 192 599 095 |  |  | 192 599 095 |  |  |
+| › 54-01 – Commandement des armées | LFI 2023 | 192 599 095 |  |  | 192 599 095 |  |  |
 | + | PLF 2024 | 207 673 960 | \+7,83 % |  | 207 673 960 | \+7,83 % |  |
-| 54-02 – Organismes interarmées à vocation opérationnelle | LFI 2023 | 257 848 616 |  |  | 257 848 616 |  |  |
+| › 54-02 – Organismes interarmées à vocation opérationnelle | LFI 2023 | 257 848 616 |  |  | 257 848 616 |  |  |
 | + | PLF 2024 | 271 234 537 | \+5,19 % |  | 271 234 537 | \+5,19 % |  |
-| 54-04 – EMA/Organismes interarmées /SC Performance | LFI 2023 | 140 206 785 |  |  | 140 206 785 |  |  |
+| › 54-04 – EMA/Organismes interarmées /SC Performance | LFI 2023 | 140 206 785 |  |  | 140 206 785 |  |  |
 | + | PLF 2024 | 141 891 742 | \+1,20 % |  | 141 891 742 | \+1,20 % |  |
-| 54-05 – EMA / Relations internationales militaires / PPE | LFI 2023 | 154 015 026 |  |  | 154 015 026 |  |  |
+| › 54-05 – EMA / Relations internationales militaires / PPE | LFI 2023 | 154 015 026 |  |  | 154 015 026 |  |  |
 | + | PLF 2024 | 164 242 974 | \+6,64 % |  | 164 242 974 | \+6,64 % |  |
-| 54-06 – Renseignement d'intérêt militaire | LFI 2023 | 187 539 973 |  |  | 187 539 973 |  |  |
+| › 54-06 – Renseignement d'intérêt militaire | LFI 2023 | 187 539 973 |  |  | 187 539 973 |  |  |
 | + | PLF 2024 | 194 237 613 | \+3,57 % |  | 194 237 613 | \+3,57 % |  |
-| 54-07 – Systèmes d'information et de communication | LFI 2023 | 545 297 077 |  |  | 545 297 077 |  |  |
+| › 54-07 – Systèmes d'information et de communication | LFI 2023 | 545 297 077 |  |  | 545 297 077 |  |  |
 | + | PLF 2024 | 549 979 690 | \+0,86 % |  | 549 979 690 | \+0,86 % |  |
 | 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2023 | 7 805 231 022 |  | 920 000 | 7 805 231 022 |  | 920 000 |
 | + | PLF 2024 | 8 077 490 503 | \+3,49 % | 920 000 | 8 077 490 503 | \+3,49 % | 920 000 |
@@ -466,14 +464,12 @@ CONTRIBUTION AU PLAN DE RELANCE
 | + | PLF 2024 | 2 877 625 045 | \+5,25 % |  | 2 877 625 045 | \+5,25 % |  |
 | › 56-01 – Ressources humaines des forces navales | LFI 2023 | 2 733 984 398 |  |  | 2 733 984 398 |  |  |
 | + | PLF 2024 | 2 877 625 045 | \+5,25 % |  | 2 877 625 045 | \+5,25 % |  |
-| 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et | LFI 2023 | 2 720 662 680 |  |  | 2 720 662 680 |  |  |
+| 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2023 | 2 720 662 680 |  |  | 2 720 662 680 |  |  |
 | + | PLF 2024 | 2 896 156 878 | \+6,45 % |  | 2 896 156 878 | \+6,45 % |  |
-| emploi des forces" |  |  |  |  |  |  |  |
 | › 57-01 – Ressources humaines des forces aériennes | LFI 2023 | 2 720 662 680 |  |  | 2 720 662 680 |  |  |
 | + | PLF 2024 | 2 896 156 878 | \+6,45 % |  | 2 896 156 878 | \+6,45 % |  |
-| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et | LFI 2023 | 2 795 364 490 |  | 263 215 896 | 2 795 364 490 |  | 263 215 896 |
+| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2023 | 2 795 364 490 |  | 263 215 896 | 2 795 364 490 |  | 263 215 896 |
 | + | PLF 2024 | 2 859 760 825 | \+2,30 % | 263 437 610 | 2 859 760 825 | \+2,30 % | 263 437 610 |
-| emploi des forces" |  |  |  |  |  |  |  |
 | › 58-01 – Fonction pétrolière et énergies alternatives | LFI 2023 | 141 976 652 |  |  | 141 976 652 |  |  |
 | + | PLF 2024 | 146 294 721 | \+3,04 % |  | 146 294 721 | \+3,04 % |  |
 | › 58-02 – Logistique et soutien interarmées / CICoS | LFI 2023 | 97 706 703 |  |  | 97 706 703 |  |  |
@@ -484,9 +480,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | + | PLF 2024 | 1 534 206 858 | \+1,72 % |  | 1 534 206 858 | \+1,72 % |  |
 | › 58-06 – Fonction santé | LFI 2023 | 950 755 933 |  | 263 215 896 | 950 755 933 |  | 263 215 896 |
 | + | PLF 2024 | 979 216 571 | \+2,99 % | 263 437 610 | 979 216 571 | \+2,99 % | 263 437 610 |
-| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et | LFI 2023 | 350 000 000 |  |  | 350 000 000 |  |  |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2023 | 350 000 000 |  |  | 350 000 000 |  |  |
 | + | PLF 2024 | 200 000 000 | -42,86 % |  | 200 000 000 | -42,86 % |  |
-| emploi des forces" |  |  |  |  |  |  |  |
 | › 59-01 – Surcoûts liés aux opérations extérieures | LFI 2023 | 250 000 000 |  |  | 250 000 000 |  |  |
 | + | PLF 2024 | 100 000 000 | -60,00 % |  | 100 000 000 | -60,00 % |  |
 | › 59-02 – Surcoûts liés aux opérations intérieures | LFI 2023 | 100 000 000 |  |  | 100 000 000 |  |  |

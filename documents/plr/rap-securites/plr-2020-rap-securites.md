@@ -1141,14 +1141,14 @@ L’enjeu pour les forces de l’ordre est donc de faciliter le passage en commi
 | + | Consommation 2020 | 1 449 392 714 |  |  |  |  | 1 449 392 714 |  |
 | 02 – Sécurité et paix publiques | Prévision LFI 2020 | 3 222 234 811 |  |  |  |  | 3 222 234 811 | 3 222 234 811 |
 | + | Consommation 2020 | 3 138 913 649 |  |  |  |  | 3 138 913 649 |  |
-| › 02.01 – Sécurité et paix publiques - |  | 151 445 036 |  |  |  |  | 151 445 036 | 151 445 036 |
-| Administration centrale et cabinets |  |  |  |  |  |  | 0 |  |
-| 02.02 – Sécurité et paix publiques - |  | 3 070 789 775 |  |  |  |  | 3 070 789 775 | 3 070 789 775 |
-| Hors administration centrale et cabinet |  | 3 138 913 649 |  |  |  |  | 3 138 913 649 |  |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | Prévision LFI 2020 | 151 445 036 |  |  |  |  | 151 445 036 | 151 445 036 |
+| + | Consommation 2020 |  |  |  |  |  | 0 |  |
+| › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI 2020 | 3 070 789 775 |  |  |  |  | 3 070 789 775 | 3 070 789 775 |
+| + | Consommation 2020 | 3 138 913 649 |  |  |  |  | 3 138 913 649 |  |
 | 03 – Sécurité routière | Prévision LFI 2020 | 449 708 805 |  |  |  |  | 449 708 805 | 449 708 805 |
 | + | Consommation 2020 | 440 999 052 |  |  |  |  | 440 999 052 |  |
-| › 03.01 – Sécurité routière - |  | 21 136 314 |  |  |  |  | 21 136 314 | 21 136 314 |
-| › Administration centrale et cabinet |  |  |  |  |  |  | 0 |  |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI 2020 | 21 136 314 |  |  |  |  | 21 136 314 | 21 136 314 |
+| + | Consommation 2020 |  |  |  |  |  | 0 |  |
 | › 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI 2020 | 428 572 491 |  |  |  |  | 428 572 491 | 428 572 491 |
 | + | Consommation 2020 | 440 999 052 |  |  |  |  | 440 999 052 |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2020 | 1 014 778 423 |  |  |  |  | 1 014 778 423 | 1 014 778 423 |
@@ -1177,8 +1177,8 @@ L’enjeu pour les forces de l’ordre est donc de faciliter le passage en commi
 | + | Consommation 2020 |  | 48 069 011 | 17 575 869 |  |  | 65 644 880 |  |
 | › 06.07 – Soutien (autres dépenses) | Prévision LFI 2020 | 771 926 886 | 716 458 913 | 54 962 438 | 33 618 273 | 3 814 433 | 1 580 780 943 | 1 603 585 682 |
 | + | Consommation 2020 | 147 858 669 | 747 290 181 | 92 333 015 | 35 949 778 | 3 991 848 | 1 027 423 492 |  |
-| › 06.08 – Soutien (autres dépenses) - |  | 38 069 846 |  |  |  |  | 38 069 846 | 38 069 846 |
-| Administration centrale et cabinets |  | 566 503 995 |  |  |  |  | 566 503 995 |  |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2020 | 38 069 846 |  |  |  |  | 38 069 846 | 38 069 846 |
+| + | Consommation 2020 | 566 503 995 |  |  |  |  | 566 503 995 |  |
 | Total des AE prévues en LFI |  | 9 954 390 637 | 855 952 721 | 217 302 058 | 33 618 273 | 4 814 433 | 11 066 078 122 | 11 092 856 843 |
 | Ouvertures / annulations +358 301 +38 424 077 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+38 782 378 |  |
 | Ouvertures / annulations -49 322 876 +83 610 881 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+34 288 005 |  |
@@ -1204,14 +1204,14 @@ L’enjeu pour les forces de l’ordre est donc de faciliter le passage en commi
 | + | Consommation 2020 | 1 449 392 714 |  |  |  |  | 1 449 392 714 |  |
 | 02 – Sécurité et paix publiques | Prévision LFI 2020 | 3 222 234 811 |  |  |  |  | 3 222 234 811 | 3 222 234 811 |
 | + | Consommation 2020 | 3 138 913 649 |  |  |  |  | 3 138 913 649 |  |
-| › 02.01 – Sécurité et paix publiques - |  | 151 445 036 |  |  |  |  | 151 445 036 | 151 445 036 |
-| Administration centrale et cabinets |  |  |  |  |  |  | 0 |  |
-| 02.02 – Sécurité et paix publiques - |  | 3 070 789 775 |  |  |  |  | 3 070 789 775 | 3 070 789 775 |
-| Hors administration centrale et cabinet |  | 3 138 913 649 |  |  |  |  | 3 138 913 649 |  |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | Prévision LFI 2020 | 151 445 036 |  |  |  |  | 151 445 036 | 151 445 036 |
+| + | Consommation 2020 |  |  |  |  |  | 0 |  |
+| › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI 2020 | 3 070 789 775 |  |  |  |  | 3 070 789 775 | 3 070 789 775 |
+| + | Consommation 2020 | 3 138 913 649 |  |  |  |  | 3 138 913 649 |  |
 | 03 – Sécurité routière | Prévision LFI 2020 | 449 708 805 |  |  |  |  | 449 708 805 | 449 708 805 |
 | + | Consommation 2020 | 440 999 052 |  |  |  |  | 440 999 052 |  |
-| › 03.01 – Sécurité routière - |  | 21 136 314 |  |  |  |  | 21 136 314 | 21 136 314 |
-| › Administration centrale et cabinet |  |  |  |  |  |  | 0 |  |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI 2020 | 21 136 314 |  |  |  |  | 21 136 314 | 21 136 314 |
+| + | Consommation 2020 |  |  |  |  |  | 0 |  |
 | › 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI 2020 | 428 572 491 |  |  |  |  | 428 572 491 | 428 572 491 |
 | + | Consommation 2020 | 440 999 052 |  |  |  |  | 440 999 052 |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2020 | 1 014 778 423 |  |  |  |  | 1 014 778 423 | 1 014 778 423 |
@@ -1240,8 +1240,8 @@ L’enjeu pour les forces de l’ordre est donc de faciliter le passage en commi
 | + | Consommation 2020 |  | 41 490 964 | 14 251 145 |  |  | 55 742 109 |  |
 | › 06.07 – Soutien (autres dépenses) | Prévision LFI 2020 | 771 926 886 | 691 713 811 | 54 962 438 | 33 618 273 | 3 814 433 | 1 556 035 841 | 1 578 840 580 |
 | + | Consommation 2020 | 147 858 669 | 745 957 040 | 89 390 568 | 36 358 786 | 4 612 084 | 1 024 177 147 |  |
-| › 06.08 – Soutien (autres dépenses) - |  | 38 069 846 |  |  |  |  | 38 069 846 | 38 069 846 |
-| › Administration centrale et cabinets |  | 566 503 995 |  |  |  |  | 566 503 995 |  |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2020 | 38 069 846 |  |  |  |  | 38 069 846 | 38 069 846 |
+| + | Consommation 2020 | 566 503 995 |  |  |  |  | 566 503 995 |  |
 | Total des CP prévus en LFI |  | 9 954 390 637 | 770 439 879 | 200 865 881 | 33 618 273 | 4 814 433 | 10 964 129 103 | 10 990 907 824 |
 | Ouvertures / annulations +358 301 +38 424 077 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+38 782 378 |  |
 | Ouvertures / annulations -49 322 876 +25 479 891 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -23 842 985 |  |
