@@ -1494,36 +1494,36 @@ L’augmentation sur le programme 235 N Sûreté nucléaire et radioprotection O
 <!-- pied-page: 45 -->
 
 <!-- tableau id=p046-t152 pages=46 -->
-| (en M€) | (en M€) | Prévisions des lois de finances initiale et de fin de gestion | Prévisions des lois de finances initiale et de fin de gestion | Décrets d'annulation n° 2025-317 du 4 avril 2025 | Décrets d'annulation n° 2025-317 du 4 avril 2025 | Reports de la gestion précédente | Reports de la gestion précédente | Virements › Ouvertures | Virements › Ouvertures | Virements › Annulations | Virements › Annulations | Transferts › Ouvertures | Transferts › Ouvertures | Transferts › Annulations | Transferts › Annulations |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| I. Autorisations d'engagement |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | BUDGET GÉNÉRAL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Dépenses brutes |  | 608 822 |  | - 2 916 |  | 52 520 |  | 266 |  | - 266 |  | 527 |  | - 527 |
-| › | A déduire : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Remboursements et dégrèvements d'impôts |  | 140 466 |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total des dépenses du budget général |  |  | 468 357 |  | - 2 916 |  | 52 520 |  | 266 |  | - 266 |  | 527 |  | - 527 |
-|  | BUDGETS ANNEXES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total des dépenses des budgets annexes |  |  | 2 498 |  | - 72 |  | 205 |  |  |  |  |  |  |  |  |
-|  | COMPTES SPÉCIAUX |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Comptes d'affectation spéciale |  | 76 470 |  |  |  | 4 646 |  | 11 |  | - 11 |  |  |  |  |
-| › | Comptes de concours financiers |  | 147 373 |  | - 63 |  | 175 |  |  |  |  |  |  |  |  |
-| Total des dépenses des comptes spéciaux |  |  | 223 843 |  | - 63 |  | 4 821 |  | 11 |  | - 11 |  | 0 |  | 0 |
-|  | TOTAL GÉNÉRAL DES AUTORISATIONS D'ENGAGEMENT |  | 694 697 |  | - 3 051 |  | 57 546 |  | 276 |  | - 276 |  | 527 |  | - 527 |
-| II. Crédits de paiement |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | BUDGET GÉNÉRAL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Dépenses brutes |  | 575 316 |  | - 2 564 |  | 11 534 |  | 285 |  | - 285 |  | 666 |  | - 666 |
-| › | A déduire : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Remboursements et dégrèvements d'impôts |  | 140 466 |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total des dépenses du budget général |  |  | 434 850 |  | - 2 564 |  | 11 534 |  | 285 |  | - 285 |  | 666 |  | - 666 |
-|  | BUDGETS ANNEXES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total des dépenses des budgets annexes |  |  | 2 464 |  | - 32 |  | 21 |  |  |  |  |  |  |  |  |
-|  | COMPTES SPÉCIAUX |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Comptes d'affectation spéciale |  | 76 470 |  |  |  | 5 073 |  | 11 |  | - 11 |  |  |  |  |
-| › | Comptes de concours financiers |  | 146 648 |  | - 63 |  | 175 |  |  |  |  |  |  |  |  |
-| › | Comptes de commerce (solde) |  | 564 |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Comptes d'opérations monétaires (solde) |  | - 96 |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total des dépenses des comptes spéciaux |  |  | 223 586 |  | - 63 |  | 5 248 |  | 11 |  | - 11 |  | 0 |  | 0 |
-|  | TOTAL GÉNÉRAL DES CRÉDITS DE PAIEMENT |  | 660 900 |  | - 2 660 |  | 16 803 |  | 295 |  | - 295 |  | 666 |  | - 666 |
+| (en M€) | Prévisions des lois de finances initiale et de fin de gestion | Décrets d'annulation n° 2025-317 du 4 avril 2025 | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| I. Autorisations d'engagement |  |  |  |  |  |  |  |
+| BUDGET GÉNÉRAL |  |  |  |  |  |  |  |
+| Dépenses brutes | 608 822 | - 2 916 | 52 520 | 266 | - 266 | 527 | - 527 |
+| A déduire : |  |  |  |  |  |  |  |
+| Remboursements et dégrèvements d'impôts | 140 466 |  |  |  |  |  |  |
+| Total des dépenses du budget général | 468 357 | - 2 916 | 52 520 | 266 | - 266 | 527 | - 527 |
+| BUDGETS ANNEXES |  |  |  |  |  |  |  |
+| Total des dépenses des budgets annexes | 2 498 | - 72 | 205 |  |  |  |  |
+| COMPTES SPÉCIAUX |  |  |  |  |  |  |  |
+| Comptes d'affectation spéciale | 76 470 |  | 4 646 | 11 | - 11 |  |  |
+| Comptes de concours financiers | 147 373 | - 63 | 175 |  |  |  |  |
+| Total des dépenses des comptes spéciaux | 223 843 | - 63 | 4 821 | 11 | - 11 | 0 | 0 |
+| TOTAL GÉNÉRAL DES AUTORISATIONS D'ENGAGEMENT | 694 697 | - 3 051 | 57 546 | 276 | - 276 | 527 | - 527 |
+| II. Crédits de paiement |  |  |  |  |  |  |  |
+| BUDGET GÉNÉRAL |  |  |  |  |  |  |  |
+| Dépenses brutes | 575 316 | - 2 564 | 11 534 | 285 | - 285 | 666 | - 666 |
+| A déduire : |  |  |  |  |  |  |  |
+| Remboursements et dégrèvements d'impôts | 140 466 |  |  |  |  |  |  |
+| Total des dépenses du budget général | 434 850 | - 2 564 | 11 534 | 285 | - 285 | 666 | - 666 |
+| BUDGETS ANNEXES |  |  |  |  |  |  |  |
+| Total des dépenses des budgets annexes | 2 464 | - 32 | 21 |  |  |  |  |
+| COMPTES SPÉCIAUX |  |  |  |  |  |  |  |
+| Comptes d'affectation spéciale | 76 470 |  | 5 073 | 11 | - 11 |  |  |
+| Comptes de concours financiers | 146 648 | - 63 | 175 |  |  |  |  |
+| Comptes de commerce (solde) | 564 |  |  |  |  |  |  |
+| Comptes d'opérations monétaires (solde) | - 96 |  |  |  |  |  |  |
+| Total des dépenses des comptes spéciaux | 223 586 | - 63 | 5 248 | 11 | - 11 | 0 | 0 |
+| TOTAL GÉNÉRAL DES CRÉDITS DE PAIEMENT | 660 900 | - 2 660 | 16 803 | 295 | - 295 | 666 | - 666 |
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -3557,34 +3557,34 @@ III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 202
 | Désignation des comptes spéciaux | Soldes au 31 décembre 2025 (en euros) › Débiteurs | Soldes au 31 décembre 2025 (en euros) › Créditeurs |
 | --- | --- | --- |
 | Comptes d'affectation spéciale |  | 6 050 648 338,43 |
-| Contrôle de la circulation et du stationnement routiers |  | 1 227 149 861,60 |
-| Développement agricole et rural |  | 153 379 887,95 |
-| Financement des aides aux collectivités pour l'électrification rurale |  | 511 156 184,94 |
-| Gestion du patrimoine immobilier de l'État |  | 862 400 466,49 |
-| Participation de la France au désendettement de la Grèce |  |  |
-| Participations financières de l'État |  | 692 982 179,39 |
-| Pensions |  | 2 603 579 758,06 |
+| › Contrôle de la circulation et du stationnement routiers |  | 1 227 149 861,60 |
+| › Développement agricole et rural |  | 153 379 887,95 |
+| › Financement des aides aux collectivités pour l'électrification rurale |  | 511 156 184,94 |
+| › Gestion du patrimoine immobilier de l'État |  | 862 400 466,49 |
+| › Participation de la France au désendettement de la Grèce |  |  |
+| › Participations financières de l'État |  | 692 982 179,39 |
+| › Pensions |  | 2 603 579 758,06 |
 | Comptes de concours financiers | 23 006 246 843,11 | 3 985 419,26 |
-| Accords monétaires internationaux |  |  |
-| Avances à l'audiovisuel public |  | 3 985 419,26 |
-| Avances aux collectivités territoriales et aux collectivités régies par les articles 73, 74 et 76 de la Constitution | 163 791 342,64 |  |
-| Prêts à des États étrangers | 13 190 043 056,84 |  |
-| Prêts et avances à des particuliers ou à des organismes privés | 4 758 057 951,53 |  |
-| Prêts et avances à divers services de l'État ou organismes gérant des services publics | 4 894 354 492,10 |  |
+| › Accords monétaires internationaux |  |  |
+| › Avances à l'audiovisuel public |  | 3 985 419,26 |
+| › Avances aux collectivités territoriales et aux collectivités régies par les articles 73, 74 et 76 de la Constitution | 163 791 342,64 |  |
+| › Prêts à des États étrangers | 13 190 043 056,84 |  |
+| › Prêts et avances à des particuliers ou à des organismes privés | 4 758 057 951,53 |  |
+| › Prêts et avances à divers services de l'État ou organismes gérant des services publics | 4 894 354 492,10 |  |
 | Comptes de commerce | 10 957 982,78 | 9 548 430 698,36 |
-| Approvisionnement de l'État et des forces armées en produits pétroliers et énergies alternatives, biens et services complémentaires |  | 14 231 926,11 |
-| Cantine et travail des détenus dans le cadre pénitentiaire | 10 957 982,76 |  |
-| Couverture des risques financiers de l'État | 0,02 |  |
-| Exploitations industrielles des ateliers aéronautiques de l'État |  | 34 262 583,17 |
-| Gestion de la dette et de la trésorerie de l'État |  | 4 023 522 072,14 |
-| Lancement de certains matériels de guerre et matériels assimilés |  | 102 477 093,93 |
-| Opérations commerciales des domaines |  | 314 374 339,93 |
-| Régie industrielle des établissements pénitentiaires |  | 39 795 553,85 |
-| Soutien financier au commerce extérieur |  | 5 019 767 129,23 |
+| › Approvisionnement de l'État et des forces armées en produits pétroliers et énergies alternatives, biens et services complémentaires |  | 14 231 926,11 |
+| › Cantine et travail des détenus dans le cadre pénitentiaire | 10 957 982,76 |  |
+| › Couverture des risques financiers de l'État | 0,02 |  |
+| › Exploitations industrielles des ateliers aéronautiques de l'État |  | 34 262 583,17 |
+| › Gestion de la dette et de la trésorerie de l'État |  | 4 023 522 072,14 |
+| › Lancement de certains matériels de guerre et matériels assimilés |  | 102 477 093,93 |
+| › Opérations commerciales des domaines |  | 314 374 339,93 |
+| › Régie industrielle des établissements pénitentiaires |  | 39 795 553,85 |
+| › Soutien financier au commerce extérieur |  | 5 019 767 129,23 |
 | Comptes d'opérations monétaires | 17 175 475 014,45 | 487 167 559,74 |
-| Émission des monnaies métalliques |  | 487 167 559,74 |
-| Opérations avec le Fonds monétaire international | 17 011 593 257,10 |  |
-| Pertes et bénéfices de change | 163 881 757,35 |  |
+| › Émission des monnaies métalliques |  | 487 167 559,74 |
+| › Opérations avec le Fonds monétaire international | 17 011 593 257,10 |  |
+| › Pertes et bénéfices de change | 163 881 757,35 |  |
 | Total des comptes spéciaux | 40 192 679 840,34 | 16 086 246 596,53 |
 <!-- /tableau -->
 

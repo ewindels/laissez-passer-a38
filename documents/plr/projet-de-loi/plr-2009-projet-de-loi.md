@@ -1835,175 +1835,175 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 4
 
 <!-- tableau id=p064-t180 pages=64-68 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Action extérieure de l'État |  | 2 625 207 417,74 |  |  |  | 2 012 354,26 |
-| › | - Action de la France en Europe et dans le monde |  | 1 720 042 200,50 |  |  |  | 1,50 |
-| › | - Rayonnement culturel et scientifique |  | 592 596 547,90 |  |  |  | 909 044,10 |
-| › | - Français à l'étranger et affaires consulaires |  | 312 568 669,34 |  |  |  | 1 103 308,66 |
-|  | Administration générale et territoriale de l'État | 2 561 981 618,76 |  |  |  | 35 358 546,24 |  |
-|  | - Administration territoriale |  | 1 635 605 776,37 |  |  |  | 19 746 722,63 |
-|  | - Administration territoriale : expérimentation Chorus |  | 106 265 910,98 |  |  |  | 1 605 774,02 |
-|  | - Vie politique, cultuelle et associative |  | 205 242 191,85 |  |  |  | 12 612 007,15 |
-|  | - Conduite et pilotage des politiques de l'intérieur |  | 614 867 739,56 |  |  |  | 1 394 042,44 |
-|  | Agriculture, pêche, alimentation, forêt et affaires rurales | 4 216 658 162,18 |  |  |  | 6 666 790,82 |  |
-| › | - Économie et développement durable de l'agriculture, de la pêche et des territoires |  | 2 282 166 947,18 |  |  |  | 800 795,82 |
-| › | - Forêt |  | 397 192 529,87 |  |  |  | 0,13 |
-| › | - Sécurité et qualité sanitaires de l'alimentation |  | 712 240 080,66 |  |  |  | 1 398 479,34 |
-| › | - Conduite et pilotage des politiques de l'agriculture |  | 825 058 604,47 |  |  |  | 4 467 515,53 |
-| › | Aide publique au développement | 3 218 173 419,74 |  |  |  | 9 351 716,26 |  |
-|  | - Aide économique et financière au développement |  | 1 024 694 708,26 |  |  |  | 7 291 715,74 |
-|  | - Solidarité à l'égard des pays en développement |  | 2 170 169 441,33 |  |  |  | 972 558,67 |
-|  | - Développement solidaire et migrations |  | 23 309 270,15 |  |  |  | 1 087 441,85 |
-|  | Anciens combattants, mémoire et liens avec la | 3 467 264 164,66 |  |  |  | 7 275 448,34 |  |
-|  | Nation |  |  |  |  |  |  |
-| › | - Liens entre la nation et son armée |  | 154 318 811,57 |  |  |  | 6 039 460,43 |
-| › | - Mémoire, reconnaissance et réparation en faveur du monde combattant |  | 3 187 743 887,22 |  |  |  | 1 130 414,78 |
-| › | - Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale |  | 125 201 465,87 |  |  |  | 105 573,13 |
-| ›› Conseil et contrôle de l'État |  |  | 533 091 235,19 |  |  |  | 10 400 578,81 |
-| ›› | - Conseil d'État et autres juridictions administratives |  | 297 114 969,86 |  |  |  | 5 376 957,14 |
-| › | - Conseil économique, social et environnemental |  | 36 732 097,00 |  |  |  | 212 224,00 |
-| › | - Cour des comptes et autres juridictions financières |  | 199 244 168,33 |  |  |  | 4 811 397,67 |
-| › | Culture |  | 2 903 342 156,84 |  |  |  | 5 552 658,16 |
-| ›› | - Patrimoines |  | 1 260 747 095,12 |  |  |  | 2 748 555,88 |
-| ›› | - Création |  | 821 762 261,49 |  |  |  | 27 331,51 |
-| ›› | - Transmission des savoirs et démocratisation de la culture |  | 820 832 800,23 |  |  |  | 2 776 770,77 |
-| › | Défense |  | 40 465 186 386,18 |  |  |  | 8 646 920,82 |
-| - Environnement et prospective de la politique de défense |  | 1 830 793 803,05 22 877 429 373,16 2 188 275 783,29 13 568 687 426,68 |  |  |  | 505 753,95 5 313 661,84 1 845 596,71 981 908,32 |  |
-| › | - Préparation et emploi des forces |  |  |  |  |  |  |
-| - Soutien de la politique de la défense - Équipement des forces |  |  |  |  |  |  |  |
-| › | Direction de l'action du | 508 700 131,93 |  |  |  | 15 727 797,07 |  |
-|  | Gouvernement |  |  |  |  |  |  |
-| › | - Coordination du travail gouvernemental |  | 396 497 766,28 |  |  |  | 7 410 945,72 |
-| › | - Présidence française de l'Union européenne |  | 35 987 065,37 |  |  |  | 6 544 704,63 |
-| › | - Protection des droits et libertés |  | 76 215 300,28 |  |  |  | 1 772 146,72 |
-| › | Écologie, développement et aménagement durables | 12 304 216 642,20 |  |  |  | 45 662 098,80 |  |
-| › | - Infrastructures et services de transports |  | 6 582 434 381,66 |  |  |  | 13 043 879,34 |
-| › | - Sécurité et circulation routières |  | 59 589 057,44 |  |  |  | 178 409,56 |
-| › | - Sécurité et affaires maritimes |  | 112 942 829,81 |  |  |  | 617 571,19 |
-| › | - Météorologie |  | 184 300 000,00 |  |  |  |  |
-| › | - Urbanisme, paysages, eau et biodiversité |  | 317 996 875,57 |  |  |  | 0,43 |
-| ›› | - Information géographique et cartographique |  | 80 304 012,48 |  |  |  | 129 151,52 |
-| ›› | - Prévention des risques |  | 245 273 176,54 |  |  |  | 775 537,46 |
-| ›› | - Énergies et après-mines |  | 838 919 733,08 |  |  |  | 205 414,92 |
-| ›› | - Conduite et pilotage des politiques de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire |  | 3 882 456 575,62 |  |  |  | 30 712 134,38 |
-| ›› | Économie |  | 2 163 659 332,29 |  |  |  | 7 292 449,71 |
-| ›› | - Développement des entreprises et de l'emploi |  | 1 297 200 580,84 |  |  |  | 4 062 789,16 |
-| ›› | - Tourisme |  | 65 700 424,09 |  |  |  | 0,91 |
-| ›› | - Statistiques et études économiques |  | 435 125 532,84 |  |  |  | 1,16 |
-| ›› | - Stratégie économique et fiscale |  | 365 632 794,52 |  |  |  | 3 229 658,48 |
-| › | Engagements financiers de l'État | 39 186 389 161,94 |  |  |  | 131 737 886,06 |  |
-| ›› | - Charge de la dette et trésorerie de l'État (crédits évaluatifs) |  | 37 625 022 255,82 |  |  |  | 42 238 501,18 |
-| › | - Appels en garantie de l'État (crédits évaluatifs) |  | 189 830 801,06 |  |  |  | 88 969 198,94 |
-| › | - Épargne |  | 1 162 500 000,00 |  |  |  |  |
-| › | - Majoration de rentes |  | 209 036 105,06 |  |  |  | 530 185,94 |
-| › | Enseignement scolaire |  | 59 958 319 197,93 |  |  |  | 43 482 550,07 |
-| ›› | - Enseignement scolaire public du premier degré |  | 17 244 087 575,29 |  |  |  | 3 667 527,71 |
-| ››› | - Enseignement scolaire public du second degré |  | 28 604 314 030,24 |  |  |  | 26 856 967,76 |
-| ››› | - Vie de l'élève |  | 3 717 074 342,99 |  |  |  | 5 120 207,01 |
-| ››› | - Enseignement privé du premier et du second degrés |  | 7 004 835 622,65 |  |  |  | 855 293,35 |
-| ›› | - Soutien de la politique de l'éducation nationale |  | 2 109 279 821,11 |  |  |  | 1 903 527,89 |
-| ›› | - Enseignement technique agricole |  | 1 278 727 805,65 |  |  |  | 5 079 026,35 |
-| ›› | Gestion des finances publiques et des ressources humaines | 11 373 191 879,05 |  |  |  | 37 945 039,95 |  |
-| ›› | - Gestion fiscale et financière de l'État et du secteur public local |  | 8 293 408 497,79 |  |  |  | 23 919 780,21 |
-| ›› | - Gestion fiscale et financière de l'État et du secteur public local : expérimentations Chorus |  | 15 892 472,92 |  |  |  | 0,08 |
-| › | - Stratégie des finances publiques et modernisation de l'Etat |  | 331 265 993,94 |  |  |  | 15 305,06 |
-| › | - Conduite et pilotage des politiques économique et financière |  | 885 115 204,03 |  |  |  | 0,97 |
-| › | - Facilitation et sécurisation des échanges |  | 1 532 899 819,71 |  |  |  | 1,29 |
-| › | - Fonction publique |  | 205 357 590,84 |  |  |  | 6 562 252,16 |
-| › | - Entretien des bâtiments de l'État |  | 109 252 299,82 |  |  |  | 7 447 700,18 |
-| › | Immigration,asile et intégration | 588 433 240,49 |  |  |  | 3 554 856,51 |  |
-| › | - Immigration et asile |  | 512 654 926,32 |  |  |  | 2 130 388,68 |
-| › | - Intégration et accès à la nationalité française |  | 75 778 314,17 |  |  |  | 1 424 467,83 |
-| › | Justice |  | 6 701 545 475,77 |  | 168 213,46 |  | 5 021 082,69 |
-| ›› | - Justice judiciaire |  | 2 865 180 795,85 |  |  |  | 3 121 203,15 |
-| ››› | - Administration pénitentiaire |  | 2 501 691 791,12 |  |  |  | 0,88 |
-| ››› | - Protection judiciaire de la jeunesse |  | 765 616 899,94 |  |  |  | 1,06 |
-| ››› | - Accès au droit et à la justice |  | 318 908 009,84 |  |  |  | 0,16 |
-| ››› | - Conduite et pilotage de la politique de la justice : expérimentations Chorus |  | 241 165 987,25 |  | 168 213,46 |  | 0,21 |
-| ››› | - Conduite et pilotage de la politique de la justice |  | 8 981 991,77 |  |  |  | 1 899 877,23 |
-| ›› | Médias |  | 1 168 261 658,70 |  |  |  | 3 000,30 |
-| ›› | - Presse |  | 435 716 547,94 |  |  |  | 0,06 |
-| ›› | - Soutien à l'expression radiophonique locale |  | 27 575 110,76 |  |  |  | 3 000,24 |
-| ›› | - Contribution au financement de l'audiovisuel public |  | 458 000 000,00 |  |  |  |  |
-| ›› | - Action audiovisuelle extérieure |  | 246 970 000,00 |  |  |  |  |
-| › | Outre-mer |  | 2 531 575 087,90 |  |  |  | 10 749 856,10 |
-| ›› | - Emploi Outre-mer |  | 1 713 521 285,76 |  |  |  | 2 314 306,24 |
-| ›› | - Conditions de vie Outre-mer |  | 818 053 802,14 |  |  |  | 8 435 549,86 |
-| ››› Plan de relance de l'économie |  |  | 8 041 613 287,63 |  |  |  | 0,37 |
-| ›› | - Programme exceptionnel d'investissement public |  | 694 424 000,00 |  |  |  |  |
-| ›› | - Soutien exceptionnel à l'activité économique et à l'emploi |  | 5 432 158 802,63 |  |  |  | 0,37 |
-| ›› | - Effort exceptionnel en faveur du logement et de la solidarité |  | 1 915 030 485,00 |  |  |  |  |
-| ›› | Politique des territoires |  | 524 479 651,79 |  |  |  | 2 165 471,21 |
-| ››› | - Impulsion et coordination de la politique d'aménagement du territoire |  | 420 672 215,32 |  |  |  | 618 173,68 |
-| ››› | - Interventions territoriales de l'État |  | 103 807 436,47 |  |  |  | 1 547 297,53 |
-| › | Pouvoirs publics |  | 1 017 200 374,00 |  |  |  | 5 525 346,00 |
-| ›› | - Présidence de la République |  | 112 335 666,00 |  |  |  |  |
-| ›› | - Assemblée nationale |  | 533 910 000,00 |  |  |  |  |
-| ›› | - Sénat |  | 322 282 151,11 |  |  |  | 5 411 848,89 |
-| ›› | - La Chaîne parlementaire |  | 30 735 000,00 |  |  |  |  |
-| ›› | - Indemnités des représentants français au Parlement européen |  | 4 745 974,00 |  |  |  |  |
-| ›› | - Conseil constitutionnel |  | 12 460 000,00 |  |  |  |  |
-| ›› | - Haute Cour |  |  |  |  |  |  |
-| ›› | - Cour de justice de la République |  | 731 582,89 |  |  |  | 113 497,11 |
-| › | Provisions |  |  |  |  |  | 13 899 000,00 |
-| ›› - Provision relative aux rémunérations publiques - Dépenses accidentelles et imprévisibles |  |  |  |  |  |  | 13 899 000,00 |
-| ›› | Recherche et enseignement supérieur | 24 306 597 426,47 |  |  |  | 43 184 394,53 |  |
-| ›› | - Formations supérieures et recherche universitaire |  | 11 986 029 565,75 |  |  |  | 40 205 546,25 |
-| › | - Vie étudiante |  | 2 092 937 375,40 |  |  |  | 286 922,60 |
-| › | - Recherches scientifiques et |  |  |  |  |  |  |
-| › | technologiques pluridisciplinaires |  | 4 994 169 839,52 |  |  |  | 0,48 |
-| › | - Recherche dans le domaine de |  |  |  |  |  |  |
-| › | la gestion des milieux et des ressources |  | 1 223 943 212,00 |  |  |  |  |
-| › | - Recherche spatiale |  | 1 270 016 621,00 |  |  |  |  |
-| › | - Recherche dans le domaine des risques et des pollutions |  | 295 392 692,97 |  |  |  | 0,03 |
-| › | - Recherche dans le domaine de l'énergie |  | 656 052 632,71 |  |  |  | 0,29 |
-| › | - Recherche et enseignement supérieur en matière économique et industrielle |  | 832 496 142,10 |  |  |  | 681 937,90 |
-| ›› | - Recherche dans le domaine des transports, de l'équipement et de l'habitat |  | 308 841 394,30 |  |  |  | 0,70 |
-| ›› | - Recherche duale (civile et militaire) |  | 200 000 000,00 |  |  |  |  |
-| ›› | - Recherche culturelle et culture scientifique |  | 154 421 364,88 |  |  |  | 718 402,12 |
-| ›› | - Enseignement supérieur et recherche agricoles |  | 292 296 585,84 |  |  |  | 1 291 584,16 |
-| ›› Régimes sociaux et de retraite |  |  | 5 087 578 732,36 |  |  |  | 25 952 267,64 |
-| › | - Régimes sociaux et de retraite des transports terrestres |  | 3 633 215 541,36 |  |  |  | 4 054 458,64 |
-| › | - Régimes de retraite et de sécurité sociale des marins |  | 739 999 228,00 |  |  |  | 772,00 |
-| › | - Régime de retraite des mines, de la SEITA et divers |  | 714 363 963,00 |  |  |  | 21 897 037,00 |
-| › | Relations avec les collectivités territoriales | 2 523 409 038,97 |  |  |  | 4 462 755,03 |  |
-| ›› | - Concours financiers aux communes et groupements de communes |  | 740 927 043,58 |  |  |  | 59,42 |
-| › | - Concours financiers aux départements |  | 488 792 355,60 |  |  |  | 4 298 574,40 |
-| › | - Concours financiers aux régions |  | 812 485 620,00 |  |  |  |  |
-| › | - Concours spécifiques et administration |  | 481 204 019,79 |  |  |  | 164 121,21 |
-| ›› | Remboursements et dégrèvements | 111 668 790 013,45 |  |  |  | 2 483 089 986,55 |  |
-| - Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) |  | 93 868 881 033,76 17 799 908 979,69 |  |  |  | 2 222 998 966,24 260 091 020,31 |  |
-| › | - Remboursements et dégrèvements d'impôts locaux |  |  |  |  |  |  |
-| › | (crédits évaluatifs) |  |  |  |  |  |  |
-| › | Santé |  | 1 954 862 160,10 |  |  |  | 100 391 717,90 |
-| ›› | - Prévention et sécurité sanitaire |  | 915 090 323,94 |  |  |  | 99 137 000,06 |
-| ›› | - Offre de soins et qualité du système de soins |  | 121 258 282,35 |  |  |  | 704,65 |
-| ›› | - Protection maladie |  | 918 513 553,81 |  |  |  | 1 254 013,19 |
-| › | Sécurité |  | 16 398 387 722,37 |  |  |  | 2 530 426,63 |
-| ›› | - Police nationale |  | 8 717 354 817,00 |  |  |  | 2 530 426,00 |
-| ›› | - Gendarmerie nationale |  | 7 681 032 905,37 |  |  |  | 0,63 |
-| › | Sécurité civile |  | 419 365 874,75 |  |  |  | 3 999 157,25 |
-| ›› | - Interventions des services opérationnels |  | 236 014 673,81 |  |  |  | 2 746 424,19 |
-| ››› | - Coordination des moyens de secours |  | 183 351 200,94 |  |  |  | 1 252 733,06 |
-| ›› | Solidarité, insertion et égalité des chances | 11 463 573 589,96 |  |  |  | 7 372 328,04 |  |
-| › | - Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales |  | 441 167 020,09 |  |  |  | 733 648,91 |
-| › | - Actions en faveur des familles vulnérables |  | 910 725 526,90 |  |  |  | 0,10 |
-| › | - Handicap et dépendance |  | 9 036 208 588,55 |  |  |  | 24 125,45 |
-| › | - Égalité entre les hommes et les femmes |  | 26 524 075,54 |  |  |  | 384 432,46 |
-| › | - Conduite et soutien des politiques sanitaires et sociales |  | 1 048 948 378,88 |  |  |  | 6 230 121,12 |
-| › | Sport, jeunesse et vie associative | 825 513 650,48 |  |  |  | 4 530 728,52 |  |
-| › | - Sport |  | 246 668 315,11 |  |  |  | 0,89 |
-| › | - Jeunesse et vie associative |  | 144 919 459,78 |  |  |  | 207 694,22 |
-| › | - Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative |  | 433 925 875,59 |  |  |  | 4 323 033,41 |
-| › | Travail et emploi |  | 13 650 698 780,14 |  |  |  | 7 745 670,86 |
-| - Accès et retour à l'emploi - Accompagnement des mutations économiques et développement de l'emploi - Amélioration de la qualité de l'emploi et des relations du travail - Conception, gestion et évaluation des politiques de l'emploi et du travail |  | 6 182 063 901,84 6 597 183 359,21 84 457 834,47 786 993 684,62 |  |  |  | 0,16 0,79 3 661 300,53 4 084 369,38 |  |
-| › | Ville et logement |  | 8 236 389 344,86 |  |  |  | 13 764 111,14 |
-| ›› | - Prévention de l'exclusion et insertion des personnes vulnérables |  | 1 295 230 365,89 |  |  |  | 1 513 196,11 |
-| ›› | - Politique de la ville |  | 788 398 417,47 |  |  |  | 2 457 823,53 |
-| ›› | - Aide à l'accès au logement |  | 5 504 060 624,00 |  |  |  |  |
-| ›› | - Développement et amélioration de l'offre de logement |  | 648 699 937,50 |  |  |  | 9 793 091,50 |
-|  | TOTAL |  | 402 593 656 016,82 |  | 168 213,46 |  | 3 105 054 992,64 |
+| Désignation des missions et des programmes | Dépenses (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
+| --- | --- | --- | --- |
+| Action extérieure de l'État | 2 625 207 417,74 |  | 2 012 354,26 |
+| › - Action de la France en Europe et dans le monde | 1 720 042 200,50 |  | 1,50 |
+| › - Rayonnement culturel et scientifique | 592 596 547,90 |  | 909 044,10 |
+| › - Français à l'étranger et affaires consulaires | 312 568 669,34 |  | 1 103 308,66 |
+| Administration générale et territoriale de l'État | 2 561 981 618,76 |  | 35 358 546,24 |
+| › - Administration territoriale | 1 635 605 776,37 |  | 19 746 722,63 |
+| › - Administration territoriale : expérimentation Chorus | 106 265 910,98 |  | 1 605 774,02 |
+| › - Vie politique, cultuelle et associative | 205 242 191,85 |  | 12 612 007,15 |
+| › - Conduite et pilotage des politiques de l'intérieur | 614 867 739,56 |  | 1 394 042,44 |
+| Agriculture, pêche, alimentation, forêt et affaires rurales | 4 216 658 162,18 |  | 6 666 790,82 |
+| › - Économie et développement durable de l'agriculture, de la pêche et des territoires | 2 282 166 947,18 |  | 800 795,82 |
+| › - Forêt | 397 192 529,87 |  | 0,13 |
+| › - Sécurité et qualité sanitaires de l'alimentation | 712 240 080,66 |  | 1 398 479,34 |
+| › - Conduite et pilotage des politiques de l'agriculture | 825 058 604,47 |  | 4 467 515,53 |
+| Aide publique au développement | 3 218 173 419,74 |  | 9 351 716,26 |
+| › - Aide économique et financière au développement | 1 024 694 708,26 |  | 7 291 715,74 |
+| › - Solidarité à l'égard des pays en développement | 2 170 169 441,33 |  | 972 558,67 |
+| › - Développement solidaire et migrations | 23 309 270,15 |  | 1 087 441,85 |
+| Anciens combattants, mémoire et liens avec la Nation | 3 467 264 164,66 |  | 7 275 448,34 |
+| › - Liens entre la nation et son armée | 154 318 811,57 |  | 6 039 460,43 |
+| › - Mémoire, reconnaissance et réparation en faveur du monde combattant | 3 187 743 887,22 |  | 1 130 414,78 |
+| › - Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale | 125 201 465,87 |  | 105 573,13 |
+| Conseil et contrôle de l'État | 533 091 235,19 |  | 10 400 578,81 |
+| › - Conseil d'État et autres juridictions administratives | 297 114 969,86 |  | 5 376 957,14 |
+| › - Conseil économique, social et environnemental | 36 732 097,00 |  | 212 224,00 |
+| › - Cour des comptes et autres juridictions financières | 199 244 168,33 |  | 4 811 397,67 |
+| Culture | 2 903 342 156,84 |  | 5 552 658,16 |
+| › - Patrimoines | 1 260 747 095,12 |  | 2 748 555,88 |
+| › - Création | 821 762 261,49 |  | 27 331,51 |
+| › - Transmission des savoirs et démocratisation de la culture | 820 832 800,23 |  | 2 776 770,77 |
+| Défense | 40 465 186 386,18 |  | 8 646 920,82 |
+| › - Environnement et prospective de la politique de défense | 1 830 793 803,05 |  | 505 753,95 |
+| › - Préparation et emploi des forces | 22 877 429 373,16 |  | 5 313 661,84 |
+| › - Soutien de la politique de la défense | 2 188 275 783,29 |  | 1 845 596,71 |
+| › - Équipement des forces | 13 568 687 426,68 |  | 981 908,32 |
+| Direction de l'action du Gouvernement | 508 700 131,93 |  | 15 727 797,07 |
+| › - Coordination du travail gouvernemental | 396 497 766,28 |  | 7 410 945,72 |
+| › - Présidence française de l'Union européenne | 35 987 065,37 |  | 6 544 704,63 |
+| › - Protection des droits et libertés | 76 215 300,28 |  | 1 772 146,72 |
+| Écologie, développement et aménagement durables | 12 304 216 642,20 |  | 45 662 098,80 |
+| › - Infrastructures et services de transports | 6 582 434 381,66 |  | 13 043 879,34 |
+| › - Sécurité et circulation routières | 59 589 057,44 |  | 178 409,56 |
+| › - Sécurité et affaires maritimes | 112 942 829,81 |  | 617 571,19 |
+| › - Météorologie | 184 300 000,00 |  |  |
+| › - Urbanisme, paysages, eau et biodiversité | 317 996 875,57 |  | 0,43 |
+| › - Information géographique et cartographique | 80 304 012,48 |  | 129 151,52 |
+| › - Prévention des risques | 245 273 176,54 |  | 775 537,46 |
+| › - Énergies et après-mines | 838 919 733,08 |  | 205 414,92 |
+| › - Conduite et pilotage des politiques de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire | 3 882 456 575,62 |  | 30 712 134,38 |
+| Économie | 2 163 659 332,29 |  | 7 292 449,71 |
+| › - Développement des entreprises et de l'emploi | 1 297 200 580,84 |  | 4 062 789,16 |
+| › - Tourisme | 65 700 424,09 |  | 0,91 |
+| › - Statistiques et études économiques | 435 125 532,84 |  | 1,16 |
+| › - Stratégie économique et fiscale | 365 632 794,52 |  | 3 229 658,48 |
+| Engagements financiers de l'État | 39 186 389 161,94 |  | 131 737 886,06 |
+| › - Charge de la dette et trésorerie de l'État (crédits évaluatifs) | 37 625 022 255,82 |  | 42 238 501,18 |
+| › - Appels en garantie de l'État (crédits évaluatifs) | 189 830 801,06 |  | 88 969 198,94 |
+| › - Épargne | 1 162 500 000,00 |  |  |
+| › - Majoration de rentes | 209 036 105,06 |  | 530 185,94 |
+| Enseignement scolaire | 59 958 319 197,93 |  | 43 482 550,07 |
+| › - Enseignement scolaire public du premier degré | 17 244 087 575,29 |  | 3 667 527,71 |
+| › - Enseignement scolaire public du second degré | 28 604 314 030,24 |  | 26 856 967,76 |
+| › - Vie de l'élève | 3 717 074 342,99 |  | 5 120 207,01 |
+| › - Enseignement privé du premier et du second degrés | 7 004 835 622,65 |  | 855 293,35 |
+| › - Soutien de la politique de l'éducation nationale | 2 109 279 821,11 |  | 1 903 527,89 |
+| › - Enseignement technique agricole | 1 278 727 805,65 |  | 5 079 026,35 |
+| Gestion des finances publiques et des ressources humaines | 11 373 191 879,05 |  | 37 945 039,95 |
+| › - Gestion fiscale et financière de l'État et du secteur public local | 8 293 408 497,79 |  | 23 919 780,21 |
+| › - Gestion fiscale et financière de l'État et du secteur public local : expérimentations Chorus | 15 892 472,92 |  | 0,08 |
+| › - Stratégie des finances publiques et modernisation de l'Etat | 331 265 993,94 |  | 15 305,06 |
+| › - Conduite et pilotage des politiques économique et financière | 885 115 204,03 |  | 0,97 |
+| › - Facilitation et sécurisation des échanges | 1 532 899 819,71 |  | 1,29 |
+| › - Fonction publique | 205 357 590,84 |  | 6 562 252,16 |
+| › - Entretien des bâtiments de l'État | 109 252 299,82 |  | 7 447 700,18 |
+| Immigration,asile et intégration | 588 433 240,49 |  | 3 554 856,51 |
+| › - Immigration et asile | 512 654 926,32 |  | 2 130 388,68 |
+| › - Intégration et accès à la nationalité française | 75 778 314,17 |  | 1 424 467,83 |
+| Justice | 6 701 545 475,77 | 168 213,46 | 5 021 082,69 |
+| › - Justice judiciaire | 2 865 180 795,85 |  | 3 121 203,15 |
+| › - Administration pénitentiaire | 2 501 691 791,12 |  | 0,88 |
+| › - Protection judiciaire de la jeunesse | 765 616 899,94 |  | 1,06 |
+| › - Accès au droit et à la justice | 318 908 009,84 |  | 0,16 |
+| › - Conduite et pilotage de la politique de la justice : expérimentations Chorus | 241 165 987,25 | 168 213,46 | 0,21 |
+| › - Conduite et pilotage de la politique de la justice | 8 981 991,77 |  | 1 899 877,23 |
+| Médias | 1 168 261 658,70 |  | 3 000,30 |
+| › - Presse | 435 716 547,94 |  | 0,06 |
+| › - Soutien à l'expression radiophonique locale | 27 575 110,76 |  | 3 000,24 |
+| › - Contribution au financement de l'audiovisuel public | 458 000 000,00 |  |  |
+| › - Action audiovisuelle extérieure | 246 970 000,00 |  |  |
+| Outre-mer | 2 531 575 087,90 |  | 10 749 856,10 |
+| › - Emploi Outre-mer | 1 713 521 285,76 |  | 2 314 306,24 |
+| › - Conditions de vie Outre-mer | 818 053 802,14 |  | 8 435 549,86 |
+| Plan de relance de l'économie | 8 041 613 287,63 |  | 0,37 |
+| › - Programme exceptionnel d'investissement public | 694 424 000,00 |  |  |
+| › - Soutien exceptionnel à l'activité économique et à l'emploi | 5 432 158 802,63 |  | 0,37 |
+| › - Effort exceptionnel en faveur du logement et de la solidarité | 1 915 030 485,00 |  |  |
+| Politique des territoires | 524 479 651,79 |  | 2 165 471,21 |
+| › - Impulsion et coordination de la politique d'aménagement du territoire | 420 672 215,32 |  | 618 173,68 |
+| › - Interventions territoriales de l'État | 103 807 436,47 |  | 1 547 297,53 |
+| Pouvoirs publics | 1 017 200 374,00 |  | 5 525 346,00 |
+| › - Présidence de la République | 112 335 666,00 |  |  |
+| › - Assemblée nationale | 533 910 000,00 |  |  |
+| › - Sénat | 322 282 151,11 |  | 5 411 848,89 |
+| › - La Chaîne parlementaire | 30 735 000,00 |  |  |
+| › - Indemnités des représentants français au Parlement européen | 4 745 974,00 |  |  |
+| › - Conseil constitutionnel | 12 460 000,00 |  |  |
+| › - Haute Cour |  |  |  |
+| › - Cour de justice de la République | 731 582,89 |  | 113 497,11 |
+| Provisions |  |  | 13 899 000,00 |
+| › - Provision relative aux rémunérations publiques |  |  |  |
+| › - Dépenses accidentelles et imprévisibles |  |  | 13 899 000,00 |
+| Recherche et enseignement supérieur | 24 306 597 426,47 |  | 43 184 394,53 |
+| › - Formations supérieures et recherche universitaire | 11 986 029 565,75 |  | 40 205 546,25 |
+| › - Vie étudiante | 2 092 937 375,40 |  | 286 922,60 |
+| › - Recherches scientifiques et technologiques pluridisciplinaires | 4 994 169 839,52 |  | 0,48 |
+| › - Recherche dans le domaine de la gestion des milieux et des ressources | 1 223 943 212,00 |  |  |
+| › - Recherche spatiale | 1 270 016 621,00 |  |  |
+| › - Recherche dans le domaine des risques et des pollutions | 295 392 692,97 |  | 0,03 |
+| › - Recherche dans le domaine de l'énergie | 656 052 632,71 |  | 0,29 |
+| › - Recherche et enseignement supérieur en matière économique et industrielle | 832 496 142,10 |  | 681 937,90 |
+| › - Recherche dans le domaine des transports, de l'équipement et de l'habitat | 308 841 394,30 |  | 0,70 |
+| › - Recherche duale (civile et militaire) | 200 000 000,00 |  |  |
+| › - Recherche culturelle et culture scientifique | 154 421 364,88 |  | 718 402,12 |
+| › - Enseignement supérieur et recherche agricoles | 292 296 585,84 |  | 1 291 584,16 |
+| Régimes sociaux et de retraite | 5 087 578 732,36 |  | 25 952 267,64 |
+| › - Régimes sociaux et de retraite des transports terrestres | 3 633 215 541,36 |  | 4 054 458,64 |
+| › - Régimes de retraite et de sécurité sociale des marins | 739 999 228,00 |  | 772,00 |
+| › - Régime de retraite des mines, de la SEITA et divers | 714 363 963,00 |  | 21 897 037,00 |
+| Relations avec les collectivités territoriales | 2 523 409 038,97 |  | 4 462 755,03 |
+| › - Concours financiers aux communes et groupements de communes | 740 927 043,58 |  | 59,42 |
+| › - Concours financiers aux départements | 488 792 355,60 |  | 4 298 574,40 |
+| › - Concours financiers aux régions | 812 485 620,00 |  |  |
+| › - Concours spécifiques et administration | 481 204 019,79 |  | 164 121,21 |
+| Remboursements et dégrèvements | 111 668 790 013,45 |  | 2 483 089 986,55 |
+| › - Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | 93 868 881 033,76 |  | 2 222 998 966,24 |
+| › - Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | 17 799 908 979,69 |  | 260 091 020,31 |
+| Santé | 1 954 862 160,10 |  | 100 391 717,90 |
+| › - Prévention et sécurité sanitaire | 915 090 323,94 |  | 99 137 000,06 |
+| › - Offre de soins et qualité du système de soins | 121 258 282,35 |  | 704,65 |
+| › - Protection maladie | 918 513 553,81 |  | 1 254 013,19 |
+| Sécurité | 16 398 387 722,37 |  | 2 530 426,63 |
+| › - Police nationale | 8 717 354 817,00 |  | 2 530 426,00 |
+| › - Gendarmerie nationale | 7 681 032 905,37 |  | 0,63 |
+| Sécurité civile | 419 365 874,75 |  | 3 999 157,25 |
+| › - Interventions des services opérationnels | 236 014 673,81 |  | 2 746 424,19 |
+| › - Coordination des moyens de secours | 183 351 200,94 |  | 1 252 733,06 |
+| Solidarité, insertion et égalité des chances | 11 463 573 589,96 |  | 7 372 328,04 |
+| › - Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales | 441 167 020,09 |  | 733 648,91 |
+| › - Actions en faveur des familles vulnérables | 910 725 526,90 |  | 0,10 |
+| › - Handicap et dépendance | 9 036 208 588,55 |  | 24 125,45 |
+| › - Égalité entre les hommes et les femmes | 26 524 075,54 |  | 384 432,46 |
+| › - Conduite et soutien des politiques sanitaires et sociales | 1 048 948 378,88 |  | 6 230 121,12 |
+| Sport, jeunesse et vie associative | 825 513 650,48 |  | 4 530 728,52 |
+| › - Sport | 246 668 315,11 |  | 0,89 |
+| › - Jeunesse et vie associative | 144 919 459,78 |  | 207 694,22 |
+| › - Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative | 433 925 875,59 |  | 4 323 033,41 |
+| Travail et emploi | 13 650 698 780,14 |  | 7 745 670,86 |
+| › - Accès et retour à l'emploi | 6 182 063 901,84 |  | 0,16 |
+| › - Accompagnement des mutations économiques et développement de l'emploi | 6 597 183 359,21 |  | 0,79 |
+| › - Amélioration de la qualité de l'emploi et des relations du travail | 84 457 834,47 |  | 3 661 300,53 |
+| › - Conception, gestion et évaluation des politiques de l'emploi et du travail | 786 993 684,62 |  | 4 084 369,38 |
+| Ville et logement | 8 236 389 344,86 |  | 13 764 111,14 |
+| › - Prévention de l'exclusion et insertion des personnes vulnérables | 1 295 230 365,89 |  | 1 513 196,11 |
+| › - Politique de la ville | 788 398 417,47 |  | 2 457 823,53 |
+| › - Aide à l'accès au logement | 5 504 060 624,00 |  |  |
+| › - Développement et amélioration de l'offre de logement | 648 699 937,50 |  | 9 793 091,50 |
+| TOTAL | 402 593 656 016,82 | 168 213,46 | 3 105 054 992,64 |
 <!-- /tableau -->
 
 <!-- p. 68 -->

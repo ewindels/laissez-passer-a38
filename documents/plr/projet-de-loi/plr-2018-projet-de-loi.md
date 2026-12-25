@@ -1180,36 +1180,36 @@ A. Les modifications liées aux mesures législatives
 
 | (en M€) | Loi de finances initiale n° 2017-1837 du 30 décembre 2017 | Loi de finances rectificative n°2018-1104 du 10 décembre 2018 › Ouvertures | Loi de finances rectificative n°2018-1104 du 10 décembre 2018 › Annulations | Loi de finances rectificative n°2018-1104 du 10 décembre 2018 › Total net | Total des lois de finances |
 | --- | --- | --- | --- | --- | --- |
-| I. A uto risatio ns d'engagement |  |  |  |  |  |
-| B UD GET GÉN ÉR A L |  |  |  |  |  |
+| I. Autorisations d'engagement |  |  |  |  |  |
+| BUDGET GÉNÉRAL |  |  |  |  |  |
 | Dépenses brutes | 450 240 | 7 686 | 1 887 | 5 799 | 456 039 |
 | A déduire : Remboursements et dégrèvements d'impôts | 119 967 | 4 648 |  | 4 648 | 124 615 |
 | Dépenses nettes | 330 273 | 3 038 | 1 887 | 1 151 | 331 424 |
 | Fonds de concours | 3 216 | 250 |  | 250 | 3 466 |
-| T o tal des dépenses du budget général y co mpris fo nds de co nco urs | 333 489 | 3 288 | 1 887 | 1 401 | 334 890 |
-| B UD GET S A N N EXES |  |  |  |  | 0 |
-| T o tal des dépenses des budgets annexes y co mpris fo nds de co nco urs | 2 372 | 16 | 33 | -17 | 2 355 |
-| C OM P T ES SP ÉC IA UX |  |  |  |  | 0 |
+| Total des dépenses du budget général y compris fonds de concours | 333 489 | 3 288 | 1 887 | 1 401 | 334 890 |
+| BUDGETS ANNEXES |  |  |  |  | 0 |
+| Total des dépenses des budgets annexes y compris fonds de concours | 2 372 | 16 | 33 | -17 | 2 355 |
+| COMPTES SPÉCIAUX |  |  |  |  | 0 |
 | Comptes d'affectation spéciale | 75 505 | 134 | 594 | -460 | 75 045 |
 | Comptes de concours financiers | 131 051 |  | 775 | -775 | 130 276 |
-| T o tal des dépenses des co mptes spéciaux | 206 556 | 134 | 1 369 | -1 235 | 205 321 |
-| T OT A L GÉN ÉR A L D ES A UT OR ISA T ION S D 'EN GA GEM EN T | 542 417 | 3 438 | 3 289 | 149 | 542 566 |
-| II. C rédits de paiement |  |  |  |  | 0 |
-| B UD GET GÉN ÉR A L |  |  |  |  | 0 |
+| Total des dépenses des comptes spéciaux | 206 556 | 134 | 1 369 | -1 235 | 205 321 |
+| TOTAL GÉNÉRAL DES AUTORISATIONS D'ENGAGEMENT | 542 417 | 3 438 | 3 289 | 149 | 542 566 |
+| II. Crédits de paiement |  |  |  |  | 0 |
+| BUDGET GÉNÉRAL |  |  |  |  | 0 |
 | Dépenses brutes | 446 248 | 6 778 | 2 050 | 4 728 | 450 976 |
 | A déduire : Remboursements et dégrèvements d'impôts | 119 967 | 4 648 |  | 4 648 | 124 615 |
 | Dépenses nettes | 326 281 | 2 130 | 2 050 | 80 | 326 361 |
 | Fonds de concours | 3 332 | 250 |  | 250 | 3 582 |
-| T o tal des dépenses du budget général y co mpris fo nds de co nco urs | 329 613 | 2 380 | 2 050 | 330 | 329 943 |
-| B UD GET S A N N EXES |  |  |  |  | 0 |
-| T o tal des dépenses des budgets annexes y co mpris fo nds de co nco urs | 2 362 | 16 | 32 | -16 | 2 346 |
-| C OM P T ES SP ÉC IA UX |  |  |  |  |  |
+| Total des dépenses du budget général y compris fonds de concours | 329 613 | 2 380 | 2 050 | 330 | 329 943 |
+| BUDGETS ANNEXES |  |  |  |  | 0 |
+| Total des dépenses des budgets annexes y compris fonds de concours | 2 362 | 16 | 32 | -16 | 2 346 |
+| COMPTES SPÉCIAUX |  |  |  |  |  |
 | Comptes d'affectation spéciale | 75 581 | 132 | 633 | -501 | 75 080 |
 | Comptes de concours financiers | 129 392 |  | 492 | -492 | 128 900 |
 | Comptes de commerce (solde) | -45 |  |  |  | -45 |
 | Comptes d'opérations monétaires (solde) | -62 |  |  |  | -62 |
-| T o tal des dépenses des co mptes spéciaux | 204 866 | 132 | 1 125 | -993 | 203 873 |
-| T OT A L GÉN ÉR A L D ES C R ÉD IT S D E P A IEM EN T | 536 841 | 2 528 | 3 207 | -679 | 536 162 |
+| Total des dépenses des comptes spéciaux | 204 866 | 132 | 1 125 | -993 | 203 873 |
+| TOTAL GÉNÉRAL DES CRÉDITS DE PAIEMENT | 536 841 | 2 528 | 3 207 | -679 | 536 162 |
 <!-- /tableau -->
 
 ###### 1. La loi n° 2018-1104 du 10 décembre 2018 de finances rectificative pour 2018
@@ -1280,32 +1280,32 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 |  | Prévisions des lois de finances initiale et rectificative | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
 | I. Autorisations d'engagement |  |  |  |  |  |  |
-| B UD GET GÉN ÉR A L |  |  |  |  |  |  |
+| BUDGET GÉNÉRAL |  |  |  |  |  |  |
 | Dépenses brutes | 456 039 | 23 236 | 320 | - 320 | 304 | - 304 |
 | A déduire : |  |  |  |  |  |  |
 | Remboursements et dégrèvements d'impôts | 124 615 |  |  |  |  |  |
-| T o tal des dépenses du budget général | 331 424 | 23 236 | 320 | - 320 | 304 | - 304 |
-| B UD GET S A N N EXES |  |  |  |  |  |  |
-| T o tal des dépenses des budgets annexes | 2 298 | 57 |  |  |  |  |
-| C OM P T ES SP ÉC IA UX |  |  |  |  |  |  |
+| Total des dépenses du budget général | 331 424 | 23 236 | 320 | - 320 | 304 | - 304 |
+| BUDGETS ANNEXES |  |  |  |  |  |  |
+| Total des dépenses des budgets annexes | 2 298 | 57 |  |  |  |  |
+| COMPTES SPÉCIAUX |  |  |  |  |  |  |
 | Comptes d'affectation spéciale | 75 045 | 5 768 |  |  |  |  |
 | Comptes de concours financiers | 130 276 | 3 |  |  |  |  |
-| T o tal des dépenses des co mptes spéciaux | 205 321 | 5 771 |  |  |  |  |
+| Total des dépenses des comptes spéciaux | 205 321 | 5 771 |  |  |  |  |
 | T OTA L GÉN ÉR A L D ES A UT OR ISA T ION S D 'EN GA GEM EN T | 539 043 | 29 064 | 320 | - 320 | 304 | - 304 |
 | II. Crédits de paiement |  |  |  |  |  |  |
-| B UD GET GÉN ÉR A L |  |  |  |  |  |  |
+| BUDGET GÉNÉRAL |  |  |  |  |  |  |
 | Dépenses brutes | 450 975 | 1 764 | 205 | - 205 | 310 | - 310 |
 | A déduire : |  |  |  |  |  |  |
 | Remboursements et dégrèvements d'impôts | 124 615 |  |  |  |  |  |
-| T o tal des dépenses du budget général | 326 361 | 1 764 | 205 | - 205 | 310 | - 310 |
-| B UD GET S A N N EXES |  |  |  |  |  |  |
-| T o tal des dépenses des budgets annexes | 2 288 | 23 |  |  |  |  |
-| C OM P T ES SP ÉC IA UX |  |  |  |  |  |  |
+| Total des dépenses du budget général | 326 361 | 1 764 | 205 | - 205 | 310 | - 310 |
+| BUDGETS ANNEXES |  |  |  |  |  |  |
+| Total des dépenses des budgets annexes | 2 288 | 23 |  |  |  |  |
+| COMPTES SPÉCIAUX |  |  |  |  |  |  |
 | Comptes d'affectation spéciale | 75 080 | 6 369 |  |  |  |  |
 | Comptes de concours financiers | 128 900 | 3 |  |  |  |  |
 | Comptes de commerce (solde) | - 45 |  |  |  |  |  |
 | Comptes d'opérations monétaires (solde) | - 62 |  |  |  |  |  |
-| T o tal des dépenses des co mptes spéciaux | 203 873 | 6 372 |  |  |  |  |
+| Total des dépenses des comptes spéciaux | 203 873 | 6 372 |  |  |  |  |
 | T OTA L GÉN ÉR A L D ES C R ÉD IT S D E P A IEM EN T | 532 522 | 8 159 | 205 | - 205 | 310 | - 310 |
 <!-- /tableau -->
 
