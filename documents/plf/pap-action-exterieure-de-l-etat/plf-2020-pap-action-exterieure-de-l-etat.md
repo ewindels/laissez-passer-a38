@@ -1530,18 +1530,17 @@ Le montant prévu au titre du versement de l'allocation d'aide au retour à l'em
 
 ### ÉLÉMENTS SALARIAUX
 
-(en millions d'euros)
-
-Principaux facteurs d'évolution de la masse salariale hors CAS Pensions
-
-Socle Exécution 2019 retraitée 552,86 Prévision Exécution 2019 hors CAS Pensions 553,64 Impact des mesures de transfert et de périmètre 2019-2020 0,79 Débasage de dépenses au profil atypique : -1,57 - GIPA - 0,1 3 - Indemnisation des jours de CET - 0,6 0 - Mesures de restructurations 0,0 0 - Autres - 0,8 3
-
-<!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
-
-<!-- tableau id=p048-t126 pages=48 unite="(en millions d'euros)" -->
+<!-- tableau id=p048-t126 pages=47-48 unite="(en millions d'euros)" -->
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
+| Socle Exécution 2019 retraitée | 552,86 |
+| › Prévision Exécution 2019 hors CAS Pensions | 553,64 |
+| › Impact des mesures de transfert et de périmètre 2019-2020 | 0,79 |
+| › Débasage de dépenses au profil atypique : | -1,57 |
+| › - GIPA | -0,13 |
+| › - Indemnisation des jours de CET | -0,60 |
+| › - Mesures de restructurations | 0,00 |
+| › - Autres | -0,83 |
 | Impact du schéma d'emploi | -8,82 |
 | › EAP schéma d'emplois 2019 | -3,86 |
 | › Schéma d'emplois 2020 | -4,95 |
@@ -1562,6 +1561,9 @@ Socle Exécution 2019 retraitée 552,86 Prévision Exécution 2019 hors CAS Pens
 | › Autres | 6,53 |
 | Total | 558,05 |
 <!-- /tableau -->
+
+<!-- p. 48 -->
+<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le socle de prévision d’exécution 2019 hors CAS Pensions du programme 105 tient compte du débasage de dépenses au profil atypique, parmi lesquelles la garantie individuelle du pouvoir d’achat et le compte épargne-temps, pour un total de -1,57 M€.
 

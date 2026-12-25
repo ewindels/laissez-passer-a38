@@ -2205,19 +2205,26 @@ Le Fonds national d’aide au logement (FNAL) est un fonds sans personnalité mo
 
 ###### Tableau n° 32 : évolution des recettes et des dépenses du FNAL 2024-2025 (en M€)
 
-<!-- tableau id=p088-t412 pages=88 -->
+<!-- tableau id=p088-t412 pages=88-89 -->
 Tableau n° 32 :  évolution des recettes et des dépenses du FNAL 2024-2025 (en M€)
 
-|  |  | 2024 (exécution) |  | 2025 (provisoire)194 |
-| --- | --- | --- | --- | --- |
-|  | APL | 7 109 |  | 7 520 |
-|  | ALS | 5 513 |  | 5 611 |
-| Prestations |  |  |  |  |
-| › | ALF | 3 324 |  | 3 299 |
-|  | Total Prestations | 15 946 |  | 16 430 |
-| Frais de gestion (2 %) |  | 319 |  | 328 |
-| Total de dépenses |  | 16 265 |  | 16 758 |
-| › Recettes | Recettes employeurs | 2 934 | 0° |  |
+|  | 2024 (exécution) | 2025 (provisoire)194 |
+| --- | --- | --- |
+| Prestations |  |  |
+| › APL | 7 109 | 7 520 |
+| › ALS | 5 513 | 5 611 |
+| › ALF | 3 324 | 3 299 |
+| › Total Prestations | 15 946 | 16 430 |
+| Frais de gestion (2 %) | 319 | 328 |
+| Total de dépenses | 16 265 | 16 758 |
+| Recettes |  |  |
+| › Recettes employeurs | 2 934 | 0° |
+| › Régularisation exonérations covid | -8 | 0 |
+| › Taxe sur les bureaux | 24 | 0 |
+| › Produit de placement | 3 | 0 |
+| › Total de recettes (hors crédits) | 2 953 | 0 |
+| Dotation budgétaire (réserve levée et y compris crédits votés en LFR) | 13 093 | 16 647 |
+| Total des ressources | 16 046 | 16 647 |
 <!-- /tableau -->
 
 [^190]: 190 Décret n°2025-1291 du 19 décembre 2025 portant approbation des statuts de la société de gestion des financements et de la garantie de l'accession sociale à la propriété. 191 Article R.312-7-3 du CCH. 192 Article L.431-14 du code des assurances. 193 Article L.821-1 du CCH. Les primes de déménagement financées par le programme 109, au moyen des crédits versés au FNAL, s’établissent à 1,7 M€ versés en 2025 à près de 2 000 ménages. 194 Note DGALN/DHUP : « Le montant exécuté au 31 décembre 2025 est provisoire. En effet, il manque la balance comptable des prestations du régime agricole (CCMSA) de décembre ainsi que les données comptables 2025 relatives aux aides au logement de l’archipel de Saint-Pierre-et-Miquelon ».
@@ -2227,17 +2234,6 @@ Tableau n° 32 :  évolution des recettes et des dépenses du FNAL 2024-2025 (en
 LES MOYENS CONSACRÉS PAR L’ÉTAT À LA COHÉSION DES TERRITOIRES
 
 89
-
-<!-- tableau id=p089-t114 pages=89 -->
-|  | 2024 (exécution) | 2025 (provisoire)194 |
-| --- | --- | --- |
-| Régularisation exonérations covid | -8 | 0 |
-| Taxe sur les bureaux | 24 | 0 |
-| Produit de placement | 3 | 0 |
-| Total de recettes (hors crédits) | 2 953 | 0 |
-| Dotation budgétaire (réserve levée et y compris crédits votés en LFR) | 13 093 | 16 647 |
-| Total des ressources | 16 046 | 16 647 |
-<!-- /tableau -->
 
 Source : Cour des comptes d’après les données de la DHUP
 

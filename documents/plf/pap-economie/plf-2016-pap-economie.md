@@ -1229,7 +1229,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 ### ÉLÉMENTS SALARIAUX
 
-<!-- tableau id=p050-t581 pages=50 -->
+<!-- tableau id=p050-t581 pages=50-51 -->
 ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) |
@@ -1249,19 +1249,10 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Mesures générales | 0,4 |
 | › Rebasage de la GIPA | 0,4 |
 | › Variation du point de la fonction publique |  |
-| › Mesures bas salaires GVT solde | 0,7 |
+| › Mesures bas salaires |  |
+| GVT solde | 0,7 |
 | › GVT positif | 5,7 |
 | › GVT négatif | -5 |
-<!-- /tableau -->
-
-<!-- p. 51 -->
-<!-- entete-page: PLF 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 51 -->
-
-<!-- tableau id=p051-t140 pages=51 -->
-Principaux facteurs d’évolution de la masse salariale hors CAS Pensions  (en millions d’euros)
-
-|  |  |
-| --- | --- |
 | Rebasage de dépenses au profil atypique – hors GIPA | 2,8 |
 | › Indemnisation des jours de CET | 0,9 |
 | › Mesures de restructurations | 0,4 |
@@ -1271,6 +1262,9 @@ Principaux facteurs d’évolution de la masse salariale hors CAS Pensions  (en 
 | › Autres | 0,3 |
 | Total | 302,1 |
 <!-- /tableau -->
+
+<!-- p. 51 -->
+<!-- entete-page: PLF 2016 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 51 -->
 
 Les principales dépenses reprises dans les rubriques « Rebasage de dépenses au profil atypique – hors GIPA » concernent notamment les éléments suivants :
 

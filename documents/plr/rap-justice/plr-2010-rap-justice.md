@@ -259,40 +259,32 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 - l’exécution en emplois du programme correspond à la consommation des ETPT du programme pour l’année 2010 sur le périmètre de gestion du ministère (c'est-à-dire après transferts de gestion éventuels).
 
-<!-- tableau id=p014-t407 pages=14 -->
-| Programme / Ministre intéressé Crédits | Autorisations d’engagement Loi de règlement |  | Écart entre AE LR et AE RAP |  | Autorisations d’engagement |  | Crédits de paiement |  | ETPT (*) |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Justice judiciaire Garde des sceaux, ministre de la justice et des libertés |  |  |  |  |  |  |  |  |  |  |
-| › Exécution |  | 2 930 639 808 |  | -6 236 863 |  | 2 936 876 671 |  | 2 859 825 670 |  | 29 567 |
-| › Prévision |  |  |  |  |  | 3 160 406 902 |  | 2 871 063 313 |  | 29 625 |
-| ›› Crédits de LFI (hors FDC et ADP) |  |  |  |  |  | 2 878 530 730 |  | 2 835 070 254 |  | 29 653 |
-| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  |  |  | 281 876 172 |  | 35 993 059 |  |  |
-| ›› Transferts d’ETPT prévus en gestion |  |  |  |  |  |  |  |  |  | -28 |
-| Administration pénitentiaire Garde des sceaux, ministre de la justice et des libertés |  |  |  |  |  |  |  |  |  |  |
-| › Exécution |  | 2 415 734 041 |  | \+1 |  | 2 415 734 040 |  | 2 710 515 254 |  | 33 651 |
-| › Prévision |  |  |  |  |  | 2 986 396 474 |  | 2 725 823 088 |  | 33 868 |
-| ›› Crédits de LFI (hors FDC et ADP) |  |  |  |  |  | 3 062 873 476 |  | 2 691 436 984 |  | 33 860 |
-| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  |  |  | -76 477 002 |  | 34 386 104 |  |  |
-| ›› Transferts d’ETPT prévus en gestion |  |  |  |  |  |  |  |  |  | 8 |
-| Protection judiciaire de la jeunesse Garde des sceaux, ministre de la justice et des libertés |  |  |  |  |  |  |  |  |  |  |
-| › Exécution |  | 744 466 512 |  | \+2 |  | 744 466 510 |  | 756 641 104 |  | 8 416 |
-| › Prévision |  |  |  |  |  | 774 402 147 |  | 769 322 882 |  | 8 645 |
-| ›› Crédits de LFI (hors FDC et ADP) |  |  |  |  |  | 770 433 356 |  | 774 047 435 |  | 8 618 |
-| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  |  |  | 3 968 791 |  | -4 724 553 |  |  |
-| ›› Transferts d’ETPT prévus en gestion |  |  |  |  |  |  |  |  |  | 27 |
-| Accès au droit et à la justice Garde des sceaux, ministre de la justice et des libertés |  |  |  |  |  |  |  |  |  |  |
-| › Exécution |  | 334 978 426 |  | \+1 |  | 334 978 425 |  | 328 723 437 |  |  |
-| › Prévision |  |  |  |  |  | 341 962 332 |  | 328 946 755 |  |  |
-| ›› Crédits de LFI (hors FDC et ADP) |  |  |  |  |  | 342 622 695 |  | 294 856 278 |  |  |
-| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  |  |  |  | -660 363 |  | 34 090 477 |  |  |
-<!-- /tableau -->
-
-<!-- p. 15 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Justice 15 -->
-
-<!-- tableau id=p015-t113 pages=15 -->
+<!-- tableau id=p014-t407 pages=14-15 -->
 | Programme / Ministre intéressé Crédits | Autorisations d’engagement Loi de règlement | Écart entre AE LR et AE RAP | Autorisations d’engagement | Crédits de paiement | ETPT (*) |
 | --- | --- | --- | --- | --- | --- |
+| Justice judiciaire Garde des sceaux, ministre de la justice et des libertés |  |  |  |  |  |
+| › Exécution | 2 930 639 808 | -6 236 863 | 2 936 876 671 | 2 859 825 670 | 29 567 |
+| › Prévision |  |  | 3 160 406 902 | 2 871 063 313 | 29 625 |
+| ›› Crédits de LFI (hors FDC et ADP) |  |  | 2 878 530 730 | 2 835 070 254 | 29 653 |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | 281 876 172 | 35 993 059 |  |
+| ›› Transferts d’ETPT prévus en gestion |  |  |  |  | -28 |
+| Administration pénitentiaire Garde des sceaux, ministre de la justice et des libertés |  |  |  |  |  |
+| › Exécution | 2 415 734 041 | \+1 | 2 415 734 040 | 2 710 515 254 | 33 651 |
+| › Prévision |  |  | 2 986 396 474 | 2 725 823 088 | 33 868 |
+| ›› Crédits de LFI (hors FDC et ADP) |  |  | 3 062 873 476 | 2 691 436 984 | 33 860 |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | -76 477 002 | 34 386 104 |  |
+| ›› Transferts d’ETPT prévus en gestion |  |  |  |  | 8 |
+| Protection judiciaire de la jeunesse Garde des sceaux, ministre de la justice et des libertés |  |  |  |  |  |
+| › Exécution | 744 466 512 | \+2 | 744 466 510 | 756 641 104 | 8 416 |
+| › Prévision |  |  | 774 402 147 | 769 322 882 | 8 645 |
+| ›› Crédits de LFI (hors FDC et ADP) |  |  | 770 433 356 | 774 047 435 | 8 618 |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | 3 968 791 | -4 724 553 |  |
+| ›› Transferts d’ETPT prévus en gestion |  |  |  |  | 27 |
+| Accès au droit et à la justice Garde des sceaux, ministre de la justice et des libertés |  |  |  |  |  |
+| › Exécution | 334 978 426 | \+1 | 334 978 425 | 328 723 437 |  |
+| › Prévision |  |  | 341 962 332 | 328 946 755 |  |
+| ›› Crédits de LFI (hors FDC et ADP) |  |  | 342 622 695 | 294 856 278 |  |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | -660 363 | 34 090 477 |  |
 | Conduite et pilotage de la politique de la justice (libellé modifié) Garde des sceaux, ministre de la justice et des libertés |  |  |  |  |  |
 | › Exécution | 295 608 374 | 0 | 295 608 374 | 244 473 689 | 1 605 |
 | › Prévision |  |  | 485 467 503 | 246 229 247 | 1 452 |
@@ -306,9 +298,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | ›› Ouvertures / annulations prévues (y.c. FDC et ADP) |  |  | 53 102 | 198 471 |  |
 | Total Exécution | 6 726 512 742 | -6 249 196 | 6 732 761 938 | 6 905 240 198 | 73 249 |
 | Total Prévision |  |  | 7 754 010 341 | 6 946 913 911 | 73 600 |
-<!-- /tableau -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
+<!-- /tableau -->
+
+<!-- p. 15 -->
+<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Justice 15 -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2010 -->

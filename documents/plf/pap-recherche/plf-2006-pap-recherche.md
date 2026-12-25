@@ -5439,31 +5439,26 @@ Le CNOUS a conclu le 14 décembre 2004 un contrat d’objectifs avec le ministre
 
 #### Financements de l’État
 
-<!-- tableau id=p124-t624 pages=124 -->
+<!-- tableau id=p124-t624 pages=124-125 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n° 01 |  |  |  |  | 27 030 983 | 27 030 983 |  | 27 030 983 | 27 030 983 |
-| Subventions pour charges de service public |  |  |  | 22 455 145 22 455 145 |  |  | 22 455 145 22 455 145 |  |  |
-| Transferts aux ménages |  |  |  |  | 4 575 838 | 4 575 838 |  | 4 575 838 | 4 575 838 |
-| Action n° 02 : |  |  |  |  | 214 628 667 | 214 628 667 |  | 222 485 814 | 222 485 814 |
-| Subventions pour charges de service public |  |  |  | 214 628 667 214 628 667 |  |  | 222 485 814 222 485 814 |  |  |
-| Action n° 03 : |  |  |  |  | 2 843 401 | 2 843 401 |  | 2 843 401 | 2 843 401 |
-| › Subventions pour charges de |  |  |  |  | 2 843 401 | 2 843 401 |  | 2 843 401 | 2 843 401 |
+| Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n° 01 |  |  | 27 030 983 | 27 030 983 | 27 030 983 | 27 030 983 |
+| › Subventions pour charges de service public |  |  | 22 455 145 | 22 455 145 | 22 455 145 | 22 455 145 |
+| › Transferts aux ménages |  |  | 4 575 838 | 4 575 838 | 4 575 838 | 4 575 838 |
+| Action n° 02 : |  |  | 214 628 667 | 214 628 667 | 222 485 814 | 222 485 814 |
+| › Subventions pour charges de service public |  |  | 214 628 667 | 214 628 667 | 222 485 814 | 222 485 814 |
+| Action n° 03 : |  |  | 2 843 401 | 2 843 401 | 2 843 401 | 2 843 401 |
+| › Subventions pour charges de service public |  |  | 2 843 401 | 2 843 401 | 2 843 401 | 2 843 401 |
+| Action n° 04 : |  |  | 59 128 953 | 59 128 953 | 59 128 953 | 59 128 953 |
+| › Subventions pour charges de service public |  |  | 59 128 953 | 59 128 953 | 59 128 953 | 59 128 953 |
+| Total |  |  | 303 632 004 | 303 632 004 | 311 489 151** | 311 489 151** |
 <!-- /tableau -->
 
 <!-- p. 125 -->
 <!-- entete-page: PLF 2006 Programme 231 : Vie étudiante -->
 <!-- pied-page: 125 -->
-
-<!-- tableau id=p125-t078 pages=125 -->
-| service public | Action intéressée / nature de la dépense service public | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action n° 04 : |  |  |  | 59 128 953 | 59 128 953 |  | 59 128 953 | 59 128 953 |
-| Subventions pour charges de service public |  |  |  | 59 128 953 59 128 953 |  | 59 128 953 59 128 953 |  |  |
-|  | Total |  |  | 303 632 004 | 303 632 004 |  | 311 489 151** | 311 489 151** |
-<!-- /tableau -->
 
 En 2005, le réseau des œuvres universitaires a reçu 41 302 525 € de subventions des autres ministères (Ministère des Affaires étrangères, Ministère de l’Outre-mer).
 
