@@ -9887,7 +9887,9 @@ La présente chronique budgétaire tient compte des mesures d’accompagnement d
 
 - la revalorisation, de 91 900 € à 120 000 €, du plafond de recettes pour l’application du régime « micro-BA ».
 
-Ces 3 mesures ont été estimées à un coût total d’environ 60 M€ par an via des simulations réalisées sur les déclarations de résultat des entreprises pour les exercices 2017 à 2021. Ce coût s’appliquera à compter des déclarations de solde d’impôt sur les revenus 2024, soit en 2025.5. Consultations menées
+Ces 3 mesures ont été estimées à un coût total d’environ 60 M€ par an via des simulations réalisées sur les déclarations de résultat des entreprises pour les exercices 2017 à 2021. Ce coût s’appliquera à compter des déclarations de solde d’impôt sur les revenus 2024, soit en 2025.
+
+### 5. Consultations menées
 
 ### 5.1. Consultations obligatoires (collectivités d’outre-mer, commissions administratives...)
 

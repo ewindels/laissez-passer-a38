@@ -13743,7 +13743,9 @@ L’article 81 de la loi n° 2017-1775 du 28 décembre 2017 de finances rectifi
 
 - la garantie des emprunts bancaires souscrits par le COJO vise à couvrir les décalages temporaires de trésorerie entre les recettes et les dépenses du COJO dans les limites d’un montant global de 93 M€ et de montants d’emprunts individuels de 50 M€.
 
-1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants.  Compte tenu de l’échelonnement dans le temps, des versements des droits de diffusion télévisuelle au COJO par le CIO, un besoin de trésorerie substantiel (environ 70 M€ dès 2021, 750 M€ au total) est anticipé pour le COJO.
+##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
+
+Compte tenu de l’échelonnement dans le temps, des versements des droits de diffusion télévisuelle au COJO par le CIO, un besoin de trésorerie substantiel (environ 70 M€ dès 2021, 750 M€ au total) est anticipé pour le COJO.
 
 <!-- p. 320 -->
 <!-- entete-page: 320 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2021 -->
