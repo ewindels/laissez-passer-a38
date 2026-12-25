@@ -10506,27 +10506,27 @@ Récapitulatif des rattachements de fonds de concours et attributions de produit
 
 |  |  | AE | CP |
 | --- | --- | --- | --- |
-| Titre | 2 | 13 496 294 | 13 496 294 |
-| 1-1-00331 | Participation de la Commission européenne aux dépenses de personnel de l’antenne France d’Eurydice | 114 343 | 114 343 |
-| 1-2-00253 | Participation de Santé publique France au financement de la campagne de lutte contre la Covid-19 menée par le ministère de l’éducation nationale, de la jeunesse et des sports - dépenses T2 | 13 074 923 | 13 074 923 |
-| 1-2-00689 | Investissement d’avenir : participation aux dépenses de personnel du programme 214 | 307 028 | 307 028 |
-| Hors-titre | 2 | 33 214 458 | 34 318 891 |
-| 1-1-00170 | Participation de la commission européenne au financement de travaux d’information sur l’éducation | 208 526 | 208 526 |
-| 1-1-00406 | Erasmus+ (P214) programme européen | 2 809 551 | 2 809 551 |
-| 1-2-00038 | Participation du FIPHFP aux dépenses d’intégration | 4 000 000 | 4 000 000 |
-| 1-2-00290 | Participations diverses aux dépenses d’orientation scolaire et professionnelle des académies | 497 297 | 497 297 |
-| 1-2-00387 | Investissement d’avenir : Transition numérique de l’État et modernisation de l’action publique | 315 112 | 315 112 |
-| 1-2-00442 | Investissement d’avenir : innovation numérique pour l’excellence éducative (P214) | 80 793 | 80 793 |
-| 1-3-00883 | Participations diverses aux dépenses dans le domaine de l’éducation (outre-mer et étranger, hors crédits communautaires) | 64 080 | 64 080 |
-| 1-2-00546 | Participation à des dépenses d’investissements - France métropolitaine | 5 449 | 5 449 |
-| 1-2-00220 | Participation de Santé publique France au financement de la campagne de lutte contre la Covid-19 menée par le ministère de l’éducation nationale, de la jeunesse et des sports - dépenses HT2 | 15 425 167 | 15 425 167 |
-| 1-3-00189 | Participation à des dépenses d’investissements - AE préalables (outre-mer, étranger, hors crédits communautaires) | - | 1 104 433 |
-| 1-2-00649 | Investissement d’avenir : participation aux dépenses hors titre 2 du programme 214 | 7 676 078 | 7 676 078 |
-| Sous-total FDC |  | 31 082 052 | 32 186 485 |
-| 2-2-00034 | Recettes provenant de la rémunération des prestations fournies par l’ensemble des services (programme 214) | 1 687 208 | 1 687 208 |
-| 2-2-00704 | Produits de cession de biens mobiliers - métropole | 419 379 | 419 379 |
-| 2-3-00699 | Produits de cession de biens mobiliers - outre-mer et étranger | 25 819 | 25 819 |
-| Sous-total ADP |  | 2 132 406 | 2 132 406 |
+| Titre 2 |  | 13 496 294 | 13 496 294 |
+| › 1-1-00331 | Participation de la Commission européenne aux dépenses de personnel de l’antenne France d’Eurydice | 114 343 | 114 343 |
+| › 1-2-00253 | Participation de Santé publique France au financement de la campagne de lutte contre la Covid-19 menée par le ministère de l’éducation nationale, de la jeunesse et des sports - dépenses T2 | 13 074 923 | 13 074 923 |
+| › 1-2-00689 | Investissement d’avenir : participation aux dépenses de personnel du programme 214 | 307 028 | 307 028 |
+| Hors-titre 2 |  | 33 214 458 | 34 318 891 |
+| › 1-1-00170 | Participation de la commission européenne au financement de travaux d’information sur l’éducation | 208 526 | 208 526 |
+| › 1-1-00406 | Erasmus+ (P214) programme européen | 2 809 551 | 2 809 551 |
+| › 1-2-00038 | Participation du FIPHFP aux dépenses d’intégration | 4 000 000 | 4 000 000 |
+| › 1-2-00290 | Participations diverses aux dépenses d’orientation scolaire et professionnelle des académies | 497 297 | 497 297 |
+| › 1-2-00387 | Investissement d’avenir : Transition numérique de l’État et modernisation de l’action publique | 315 112 | 315 112 |
+| › 1-2-00442 | Investissement d’avenir : innovation numérique pour l’excellence éducative (P214) | 80 793 | 80 793 |
+| › 1-3-00883 | Participations diverses aux dépenses dans le domaine de l’éducation (outre-mer et étranger, hors crédits communautaires) | 64 080 | 64 080 |
+| › 1-2-00546 | Participation à des dépenses d’investissements - France métropolitaine | 5 449 | 5 449 |
+| › 1-2-00220 | Participation de Santé publique France au financement de la campagne de lutte contre la Covid-19 menée par le ministère de l’éducation nationale, de la jeunesse et des sports - dépenses HT2 | 15 425 167 | 15 425 167 |
+| › 1-3-00189 | Participation à des dépenses d’investissements - AE préalables (outre-mer, étranger, hors crédits communautaires) | - | 1 104 433 |
+| › 1-2-00649 | Investissement d’avenir : participation aux dépenses hors titre 2 du programme 214 | 7 676 078 | 7 676 078 |
+| › Sous-total FDC |  | 31 082 052 | 32 186 485 |
+| › 2-2-00034 | Recettes provenant de la rémunération des prestations fournies par l’ensemble des services (programme 214) | 1 687 208 | 1 687 208 |
+| › 2-2-00704 | Produits de cession de biens mobiliers - métropole | 419 379 | 419 379 |
+| › 2-3-00699 | Produits de cession de biens mobiliers - outre-mer et étranger | 25 819 | 25 819 |
+| › Sous-total ADP |  | 2 132 406 | 2 132 406 |
 <!-- /tableau -->
 
 <!-- p. 264 -->
