@@ -2389,32 +2389,32 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p081-t180 pages=81 -->
+<!-- tableau id=p081-t180 pages=81 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| BnF - Bibliothèque nationale de France | 0 | 2 122 | 12 | 0 | 4 | 0 |
-| + | 0 | 2 212 | 0 | 0 | 0 | 0 |
-| + | 0 | 2 115 | 13 | 0 | 7 | 0 |
-| BPI - Bibliothèque publique d'information | 183 | 51 | 9 | 3 | 0 | 0 |
-| + | 206 | 60 | 7 | 0 | 3 | 0 |
-| + | 198 | 54 | 4 | 0 | 0 | 0 |
-| CNM - Centre national de la musique | 0 | 109 | 4 | 0 | 0 | 0 |
-| + | 0 | 111 | 0 | 0 | 0 | 0 |
-| + | 0 | 108 | 9 | 0 | 9 | 0 |
-| CNL - Centre national du livre | 2 | 63 | 0 | 0 | 1 | 0 |
-| + | 2 | 63 | 0 | 0 | 0 | 0 |
-| + | 2 | 63 | 2 | 0 | 2 | 0 |
-| CNC - Centre national du cinéma et de l'image animée | 0 | 459 | 8 | 6 | 11 | 0 |
-| + | 0 | 460 | 0 | 0 | 0 | 0 |
-| + | 0 | 459 | 15 | 7 | 8 | 0 |
-| Cinémathèque française | 0 | 205 | 5 | 0 | 0 | 0 |
-| + | 0 | 213 | 0 | 0 | 0 | 0 |
-| + | 0 | 203 | 3 | 0 | 0 | 0 |
-| Total | 185 | 3 009 | 38 | 9 | 16 | 0 |
-| + | 208 | 3 119 | 7 | 0 | 3 | 0 |
-| + | 200 | 3 002 | 46 | 7 | 26 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BnF - Bibliothèque nationale de France | Réalisation 2022 | 0 | 2 122 | 12 | 0 | 4 | 0 |
+| + | Prévision 2023 | 0 | 2 212 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 2 115 | 13 | 0 | 7 | 0 |
+| BPI - Bibliothèque publique d'information | Réalisation 2022 | 183 | 51 | 9 | 3 | 0 | 0 |
+| + | Prévision 2023 | 206 | 60 | 7 | 0 | 3 | 0 |
+| + | Réalisation 2023 | 198 | 54 | 4 | 0 | 0 | 0 |
+| CNM - Centre national de la musique | Réalisation 2022 | 0 | 109 | 4 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 111 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 108 | 9 | 0 | 9 | 0 |
+| CNL - Centre national du livre | Réalisation 2022 | 2 | 63 | 0 | 0 | 1 | 0 |
+| + | Prévision 2023 | 2 | 63 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 2 | 63 | 2 | 0 | 2 | 0 |
+| CNC - Centre national du cinéma et de l'image animée | Réalisation 2022 | 0 | 459 | 8 | 6 | 11 | 0 |
+| + | Prévision 2023 | 0 | 460 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 459 | 15 | 7 | 8 | 0 |
+| Cinémathèque française | Réalisation 2022 | 0 | 205 | 5 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 213 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 203 | 3 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 185 | 3 009 | 38 | 9 | 16 | 0 |
+| + | Prévision 2023 | 208 | 3 119 | 7 | 0 | 3 | 0 |
+| + | Réalisation 2023 | 200 | 3 002 | 46 | 7 | 26 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->

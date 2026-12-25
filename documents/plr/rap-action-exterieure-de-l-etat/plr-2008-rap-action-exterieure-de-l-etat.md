@@ -4842,44 +4842,40 @@ Le programme 151 était constitué en 2008 de trois actions retraçant les carac
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p155-t255 pages=155 -->
+<!-- tableau id=p155-t255 pages=155 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| 01 | Offre d’un service public de qualité aux Français à l’étranger | 140 851 957 | 13 766 516 |  | 69 559 087 | 224 177 560 | 224 357 560 |
-| + |  | 140 849 273 | 16 945 249 | 0 | 19 427 146 |  | 177 221 668 |
-| 02 | Accès des élèves français au |  |  |  |  |  |  |
-|  | réseau AEFE (nouveau) |  |  |  | 51 960 000 |  | 51 960 000 |
-| 03 | Instruction des demandes de visa | 42 656 416 | 5 960 755 | 9 934 592 |  | 58 551 763 | 58 551 763 |
-| + |  | 42 498 656 | 7 646 275 | 7 256 263 |  |  | 57 401 194 |
-| 04 | Garantie de l’exercice du droit d’asile | 0 | 0 |  | 0 | 0 | 0 |
-| + |  |  | 0 |  | 0 |  | 0 |
-| Total des AE prévues en LFI |  | 183 508 373 | 19 727 271 | 9 934 592 | 69 559 087 | 282 729 323 | 282 909 323 |
-| Total des AE consommées |  | 183 347 929 | 24 591 524 | 7 256 263 | 71 387 146 |  | 286 582 862 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2007 | 140 851 957 | 13 766 516 |  | 69 559 087 | 224 177 560 | 224 357 560 |
+| + |  | Consommation 2007 | 140 849 273 | 16 945 249 | 0 | 19 427 146 |  | 177 221 668 |
+| 02 | Accès des élèves français au réseau AEFE (nouveau) |  |  |  |  |  |  |  |
+| + |  | Consommation 2007 |  |  |  | 51 960 000 |  | 51 960 000 |
+| 03 | Instruction des demandes de visa | Prévision LFI 2007 | 42 656 416 | 5 960 755 | 9 934 592 |  | 58 551 763 | 58 551 763 |
+| + |  | Consommation 2007 | 42 498 656 | 7 646 275 | 7 256 263 |  |  | 57 401 194 |
+| 04 | Garantie de l’exercice du droit d’asile | Prévision LFI 2007 | 0 | 0 |  | 0 | 0 | 0 |
+| + |  | Consommation 2007 |  | 0 |  | 0 |  | 0 |
+| Total des AE prévues en LFI |  |  | 183 508 373 | 19 727 271 | 9 934 592 | 69 559 087 | 282 729 323 | 282 909 323 |
+| Total des AE consommées |  |  | 183 347 929 | 24 591 524 | 7 256 263 | 71 387 146 |  | 286 582 862 |
 <!-- /tableau -->
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p155-t464 pages=155 -->
+<!-- tableau id=p155-t464 pages=155 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| 01 | Offre d’un service public de qualité aux Français à l’étranger | 140 851 957 | 13 766 516 |  | 69 559 087 | 224 177 560 | 224 357 560 |
-| + |  | 140 849 273 | 16 344 869 | 0 | 19 233 615 |  | 176 427 757 |
-| 02 | Accès des élèves français au |  |  |  |  |  |  |
-|  | réseau AEFE (nouveau) |  |  |  | 51 960 000 |  | 51 960 000 |
-| 03 | Instruction des demandes de visa | 42 656 416 | 5 960 755 | 9 934 592 |  | 58 551 763 | 58 551 763 |
-| + |  | 42 498 656 | 7 325 446 | 5 534 652 |  |  | 55 358 754 |
-| 04 | Garantie de l’exercice du droit d’asile | 0 | 0 |  | 0 | 0 | 0 |
-| + |  |  | 0 |  | 0 |  | 0 |
-| Total des CP prévus en LFI |  | 183 508 373 | 19 727 271 | 9 934 592 | 69 559 087 | 282 729 323 | 282 909 323 |
-| Total des CP consommés |  | 183 347 929 | 23 670 315 | 5 534 652 | 71 193 615 |  | 283 746 511 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2007 | 140 851 957 | 13 766 516 |  | 69 559 087 | 224 177 560 | 224 357 560 |
+| + |  | Consommation 2007 | 140 849 273 | 16 344 869 | 0 | 19 233 615 |  | 176 427 757 |
+| 02 | Accès des élèves français au réseau AEFE (nouveau) |  |  |  |  |  |  |  |
+| + |  | Consommation 2007 |  |  |  | 51 960 000 |  | 51 960 000 |
+| 03 | Instruction des demandes de visa | Prévision LFI 2007 | 42 656 416 | 5 960 755 | 9 934 592 |  | 58 551 763 | 58 551 763 |
+| + |  | Consommation 2007 | 42 498 656 | 7 325 446 | 5 534 652 |  |  | 55 358 754 |
+| 04 | Garantie de l’exercice du droit d’asile | Prévision LFI 2007 | 0 | 0 |  | 0 | 0 | 0 |
+| + |  | Consommation 2007 |  | 0 |  | 0 |  | 0 |
+| Total des CP prévus en LFI |  |  | 183 508 373 | 19 727 271 | 9 934 592 | 69 559 087 | 282 729 323 | 282 909 323 |
+| Total des CP consommés |  |  | 183 347 929 | 23 670 315 | 5 534 652 | 71 193 615 |  | 283 746 511 |
 <!-- /tableau -->
 
 <!-- p. 156 -->

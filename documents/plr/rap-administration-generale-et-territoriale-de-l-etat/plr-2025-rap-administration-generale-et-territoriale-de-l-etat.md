@@ -3288,17 +3288,17 @@ Aussi, une subvention pour charge d’investissement de 3 M€ a été versée �
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p083-t640 pages=83 -->
+<!-- tableau id=p083-t640 pages=83 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANTS - Agence nationale des titres sécurisés | 0 | 148 | 7 | 0 | 7 | 0 |
-| + | 0 | 163 | 8 | 0 | 8 | 0 |
-| + | 0 | 161 | 5 | 0 | 5 | 0 |
-| Total | 0 | 148 | 7 | 0 | 7 | 0 |
-| + | 0 | 163 | 8 | 0 | 8 | 0 |
-| + | 0 | 161 | 5 | 0 | 5 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANTS - Agence nationale des titres sécurisés | Réalisation 2024 | 0 | 148 | 7 | 0 | 7 | 0 |
+| + | Prévision 2025 | 0 | 163 | 8 | 0 | 8 | 0 |
+| + | Réalisation 2025 | 0 | 161 | 5 | 0 | 5 | 0 |
+| Total | Réalisation 2024 | 0 | 148 | 7 | 0 | 7 | 0 |
+| + | Prévision 2025 | 0 | 163 | 8 | 0 | 8 | 0 |
+| + | Réalisation 2025 | 0 | 161 | 5 | 0 | 5 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
@@ -7158,20 +7158,20 @@ Au final, l’ACMOSS a reçu du P216 un montant de subvention de 55 818 791 € 
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p184-t180 pages=184 -->
+<!-- tableau id=p184-t180 pages=184 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| CNAPS - Conseil national des activités privées de sécurité | 0 | 220 | 0 | 0 | 0 | 0 |
-| + | 0 | 217 | 0 | 0 | 0 | 0 |
-| + | 0 | 213 | 0 | 0 | 0 | 0 |
-| ACMOSS - Agence des Communications | 0 | 37 | 4 | 0 | 4 | 0 |
-| › Mobiles Opérationnelles de Sécurité et de | 0 | 76 | 5 | 0 | 5 | 0 |
-| › Secours | 0 | 51 | 3 | 0 | 3 | 0 |
-| Total | 0 | 257 | 4 | 0 | 4 | 0 |
-| + | 0 | 293 | 5 | 0 | 5 | 0 |
-| + | 0 | 264 | 3 | 0 | 3 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CNAPS - Conseil national des activités privées de sécurité | Réalisation 2024 | 0 | 220 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 217 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 213 | 0 | 0 | 0 | 0 |
+| ACMOSS - Agence des Communications Mobiles Opérationnelles de Sécurité et de Secours | Réalisation 2024 | 0 | 37 | 4 | 0 | 4 | 0 |
+| + | Prévision 2025 | 0 | 76 | 5 | 0 | 5 | 0 |
+| + | Réalisation 2025 | 0 | 51 | 3 | 0 | 3 | 0 |
+| Total | Réalisation 2024 | 0 | 257 | 4 | 0 | 4 | 0 |
+| + | Prévision 2025 | 0 | 293 | 5 | 0 | 5 | 0 |
+| + | Réalisation 2025 | 0 | 264 | 3 | 0 | 3 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 En 2025, le plafond d’emplois du CNAPS est ramené à 217 ETPT contre 226 en 2024. L’établissement a restitué 5 ETPT qui lui avaient été alloués pour anticiper le surcroit d’activité lié aux grands évènements sportifs et notamment les Jeux olympiques et paralympiques de 2024.
 <!-- /tableau -->

@@ -3317,40 +3317,36 @@ Subsistent toutefois des facteurs déjà connus d’allongement des délais de p
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p119-t255 pages=119 -->
+<!-- tableau id=p119-t255 pages=119 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |
-| 01 | Accès à la protection maladie |  |  |  |  |
-|  | complémentaire | 191 |  |  | 191 |
-| 02 | Aide médicale de l’Etat |  | 588 000 000 | 588 000 000 | 588 000 000 |
-| + |  | 527 469 | 586 960 157 |  | 587 487 626 |
-| 03 | Fonds d’indemnisation des victimes de l’amiante |  | 50 003 000 | 50 003 000 | 50 003 000 |
-| + |  | 2 618 | 47 000 000 |  | 47 002 618 |
-| Total des AE prévues en LFI |  |  | 638 003 000 | 638 003 000 | 638 003 000 |
-| Total des AE consommées |  | 530 278 | 633 960 157 |  | 634 490 435 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Accès à la protection maladie complémentaire |  |  |  |  |  |
+| + |  | Consommation 2012 | 191 |  |  | 191 |
+| 02 | Aide médicale de l’Etat | Prévision LFI 2012 |  | 588 000 000 | 588 000 000 | 588 000 000 |
+| + |  | Consommation 2012 | 527 469 | 586 960 157 |  | 587 487 626 |
+| 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2012 |  | 50 003 000 | 50 003 000 | 50 003 000 |
+| + |  | Consommation 2012 | 2 618 | 47 000 000 |  | 47 002 618 |
+| Total des AE prévues en LFI |  |  |  | 638 003 000 | 638 003 000 | 638 003 000 |
+| Total des AE consommées |  |  | 530 278 | 633 960 157 |  | 634 490 435 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p119-t441 pages=119 -->
+<!-- tableau id=p119-t441 pages=119 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |
-| 01 | Accès à la protection maladie |  |  |  |  |
-|  | complémentaire | 191 |  |  | 191 |
-| 02 | Aide médicale de l’Etat |  | 588 000 000 | 588 000 000 | 588 000 000 |
-| + |  | 527 541 | 586 960 157 |  | 587 487 698 |
-| 03 | Fonds d’indemnisation des victimes de l’amiante |  | 50 003 000 | 50 003 000 | 50 003 000 |
-| + |  | 2 618 | 47 000 000 |  | 47 002 618 |
-| Total des CP prévus en LFI |  |  | 638 003 000 | 638 003 000 | 638 003 000 |
-| Total des CP consommés |  | 530 350 | 633 960 157 |  | 634 490 507 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Accès à la protection maladie complémentaire |  |  |  |  |  |
+| + |  | Consommation 2012 | 191 |  |  | 191 |
+| 02 | Aide médicale de l’Etat | Prévision LFI 2012 |  | 588 000 000 | 588 000 000 | 588 000 000 |
+| + |  | Consommation 2012 | 527 541 | 586 960 157 |  | 587 487 698 |
+| 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2012 |  | 50 003 000 | 50 003 000 | 50 003 000 |
+| + |  | Consommation 2012 | 2 618 | 47 000 000 |  | 47 002 618 |
+| Total des CP prévus en LFI |  |  |  | 638 003 000 | 638 003 000 | 638 003 000 |
+| Total des CP consommés |  |  | 530 350 | 633 960 157 |  | 634 490 507 |
 <!-- /tableau -->
 
 <!-- p. 120 -->

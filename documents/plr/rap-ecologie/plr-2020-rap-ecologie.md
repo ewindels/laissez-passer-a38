@@ -3467,29 +3467,29 @@ Les principales dépenses du programme 203 pour les opérateurs sont la subventi
 
 ### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p087-t182 pages=87 -->
+<!-- tableau id=p087-t182 pages=87 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2019 Prévision 2020 Réalisation 2020 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| EPSF - Etablissement public de sécurité ferroviaire | 0 | 102 | 0 | 0 | 0 | 0 |
-| + | 0 | 106 | 0 | 0 | 0 | 0 |
-| + | 0 | 102 | 0 | 0 | 0 | 0 |
-| AFITF - Agence de financement des infrastructures de transport de France | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| SGP - Société du Grand Paris | 0 | 308 | 14 | 14 | 0 | 0 |
-| + | 0 | 585 | 0 | 0 | 0 | 0 |
-| + | 0 | 565 | 23 | 23 | 23 | 64 |
-| VNF - Voies navigables de France | 0 | 4 258 | 23 | 23 | 0 | 1 |
-| + | 0 | 4 172 | 30 | 0 | 0 | 0 |
-| + | 0 | 4 155 | 22 | 0 | 22 | 1 |
-| SCSNE - Société du Canal Seine Nord | 0 | 19 | 0 | 0 | 0 | 9 |
-| › Europe | 0 | 45 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| Total | 0 | 4 687 | 37 | 37 | 0 | 10 |
-| + | 0 | 4 908 | 30 | 0 | 0 | 0 |
-| + | 0 | 4 822 | 45 | 23 | 45 | 65 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EPSF - Etablissement public de sécurité ferroviaire | Réalisation 2019 | 0 | 102 | 0 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 106 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 102 | 0 | 0 | 0 | 0 |
+| AFITF - Agence de financement des infrastructures de transport de France | Réalisation 2019 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 0 | 0 | 0 | 0 | 0 |
+| SGP - Société du Grand Paris | Réalisation 2019 | 0 | 308 | 14 | 14 | 0 | 0 |
+| + | Prévision 2020 | 0 | 585 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 565 | 23 | 23 | 23 | 64 |
+| VNF - Voies navigables de France | Réalisation 2019 | 0 | 4 258 | 23 | 23 | 0 | 1 |
+| + | Prévision 2020 | 0 | 4 172 | 30 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 4 155 | 22 | 0 | 22 | 1 |
+| SCSNE - Société du Canal Seine Nord Europe | Réalisation 2019 | 0 | 19 | 0 | 0 | 0 | 9 |
+| + | Prévision 2020 | 0 | 45 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2019 | 0 | 4 687 | 37 | 37 | 0 | 10 |
+| + | Prévision 2020 | 0 | 4 908 | 30 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 4 822 | 45 | 23 | 45 | 65 |
 
 * Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
@@ -4039,38 +4039,34 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p099-t568 pages=99-100 unite="(en milliers d'euros)" -->
+<!-- tableau id=p099-t568 pages=99-100 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contributions L14 entre | 0 | 0 | 0 | 735 697 | 522 932 | 0 | 0 | 735 697 | 522 932 |
-| Saint-Lazare et MSO + | 0 | 0 | 41 | 659 602 | 508 854 | 0 | 0 | 659 602 | 508 895 |
-| Plan de mobilisation + impacts indirects sur les réseaux existants |  |  |  |  |  |  |  |  |  |
-| Dépenses non répartissables | 70 259 | 208 765 | 191 994 | 0 | 0 | 31 483 | 27 839 | 310 506 | 290 091 |
-| + | 67 252 | 219 791 | 180 442 | 0 | 0 | 20 192 | 34 877 | 307 235 | 282 571 |
-| Le Bourget / Le Mesnil- | 0 | 14 668 | 5 024 | 0 | 0 | 136 928 | 139 358 | 151 596 | 144 381 |
-| Amelot (Ligne 17 Nord) | 0 | 1 081 | 1 075 | 0 | 0 | 51 536 | 104 989 | 52 616 | 106 064 |
-| Maîtrise foncière | 0 | 12 999 | 41 871 | 0 | 0 | 235 616 | 222 794 | 248 615 | 264 665 |
-| + | 0 | 17 665 | 45 561 | 0 | 0 | 118 134 | 111 008 | 135 799 | 156 569 |
-| Matériel roulant et véhicule de maintenance | 0 | 44 367 | 70 451 | 0 | 0 | 9 159 | 3 140 | 53 525 | 73 590 |
-| + | 0 | 25 973 | 52 859 | 0 | 0 | 199 | 90 | 26 172 | 52 948 |
-| industrielle |  |  |  |  |  |  |  |  |  |
-| Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | 0 0 | 100 822 56 211 60 245 17 358 |  | 0 0 0 0 |  | 1 231 929 900 363 620 917 662 291 |  | 1 332 752 956 574 681 162 679 649 |  |
-| Olympiades / Orly (Ligne | 0 | 41 689 | 36 278 | 0 | 0 | 142 465 | 590 307 | 184 154 | 626 585 |
-| 14 Sud) | 0 | 59 358 | 23 890 | 0 | 0 | 117 825 | 446 745 | 177 183 | 470 635 |
-| Orly / Versailles (Ligne | 0 | 7 665 | 5 684 | 0 | 0 | 1 524 811 | 126 813 | 1 532 476 | 132 497 |
-| 18) | 0 | 2 809 | 1 289 | 0 | 0 | 1 110 790 | 168 897 | 1 113 599 | 170 185 |
-| Pont de Sèves / Noisy- | 0 | 36 176 | 41 632 | 0 | 0 | 940 636 | 1 007 179 | 976 812 | 1 048 811 |
-| Champs (Ligne 15 sud) | 0 | 28 839 | 35 890 | 0 | 0 | 564 861 | 1 041 958 | 593 700 | 1 077 848 |
-| Pont de Sèvres / Saint- | 0 | 62 527 | 64 430 | 0 | 0 | 61 911 | 35 139 | 124 438 | 99 569 |
-| Denis Pleyel (Ligne 15 | 0 | 746 | 3 355 | 0 | 0 | 25 658 | 16 233 | 26 404 | 19 589 |
-| Ouest) |  |  |  |  |  |  |  |  |  |
-| Saint-Denis Pleyel - | 0 | 5 077 | 5 705 | 0 | 0 | 74 394 | 22 264 | 79 471 | 27 969 |
-| Champigny (Ligne 15 | 0 | 3 756 | 5 090 | 0 | 0 | 11 613 | 19 518 | 15 369 | 24 609 |
-| Est) |  |  |  |  |  |  |  |  |  |
-| Total | 70 259 | 534 755 | 519 280 | 735 697 | 522 932 | 4 389 331 | 3 075 193 | 5 730 042 | 4 187 664 |
-| + | 67 252 | 420 261 | 366 850 | 659 602 | 508 854 | 2 641 726 | 2 606 606 | 3 788 841 | 3 549 562 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Contributions L14 entre | Budget initial | 0 | 0 | 0 | 735 697 | 522 932 | 0 | 0 | 735 697 | 522 932 |
+| Saint-Lazare et MSO + Plan de mobilisation + impacts indirects sur les réseaux existants | Budget initial | 0 | 0 | 41 | 659 602 | 508 854 | 0 | 0 | 659 602 | 508 895 |
+| Dépenses non répartissables | Budget initial | 70 259 | 208 765 | 191 994 | 0 | 0 | 31 483 | 27 839 | 310 506 | 290 091 |
+| + | Compte financier * | 67 252 | 219 791 | 180 442 | 0 | 0 | 20 192 | 34 877 | 307 235 | 282 571 |
+| Le Bourget / Le Mesnil- | Budget initial | 0 | 14 668 | 5 024 | 0 | 0 | 136 928 | 139 358 | 151 596 | 144 381 |
+| Amelot (Ligne 17 Nord) | Budget initial | 0 | 1 081 | 1 075 | 0 | 0 | 51 536 | 104 989 | 52 616 | 106 064 |
+| Maîtrise foncière | Budget initial | 0 | 12 999 | 41 871 | 0 | 0 | 235 616 | 222 794 | 248 615 | 264 665 |
+| + | Compte financier * | 0 | 17 665 | 45 561 | 0 | 0 | 118 134 | 111 008 | 135 799 | 156 569 |
+| Matériel roulant et véhicule de maintenance industrielle | Budget initial | 0 | 44 367 | 70 451 | 0 | 0 | 9 159 | 3 140 | 53 525 | 73 590 |
+| + | Compte financier * | 0 | 25 973 | 52 859 | 0 | 0 | 199 | 90 | 26 172 | 52 948 |
+| Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | Budget initial | 0 0 | 100 822 56 211 60 245 17 358 |  | 0 0 0 0 |  | 1 231 929 900 363 620 917 662 291 |  | 1 332 752 956 574 681 162 679 649 |  |
+| Olympiades / Orly (Ligne | Budget initial | 0 | 41 689 | 36 278 | 0 | 0 | 142 465 | 590 307 | 184 154 | 626 585 |
+| 14 Sud) | Budget initial | 0 | 59 358 | 23 890 | 0 | 0 | 117 825 | 446 745 | 177 183 | 470 635 |
+| Orly / Versailles (Ligne | Budget initial | 0 | 7 665 | 5 684 | 0 | 0 | 1 524 811 | 126 813 | 1 532 476 | 132 497 |
+| 18) | Budget initial | 0 | 2 809 | 1 289 | 0 | 0 | 1 110 790 | 168 897 | 1 113 599 | 170 185 |
+| Pont de Sèves / Noisy- | Budget initial | 0 | 36 176 | 41 632 | 0 | 0 | 940 636 | 1 007 179 | 976 812 | 1 048 811 |
+| Champs (Ligne 15 sud) | Budget initial | 0 | 28 839 | 35 890 | 0 | 0 | 564 861 | 1 041 958 | 593 700 | 1 077 848 |
+| Pont de Sèvres / Saint- | Budget initial | 0 | 62 527 | 64 430 | 0 | 0 | 61 911 | 35 139 | 124 438 | 99 569 |
+| Denis Pleyel (Ligne 15 Ouest) | Budget initial | 0 | 746 | 3 355 | 0 | 0 | 25 658 | 16 233 | 26 404 | 19 589 |
+| Saint-Denis Pleyel - | Budget initial | 0 | 5 077 | 5 705 | 0 | 0 | 74 394 | 22 264 | 79 471 | 27 969 |
+| Champigny (Ligne 15 Est) | Budget initial | 0 | 3 756 | 5 090 | 0 | 0 | 11 613 | 19 518 | 15 369 | 24 609 |
+| Total | Budget initial | 70 259 | 534 755 | 519 280 | 735 697 | 522 932 | 4 389 331 | 3 075 193 | 5 730 042 | 4 187 664 |
+| + | Compte financier * | 67 252 | 420 261 | 366 850 | 659 602 | 508 854 | 2 641 726 | 2 606 606 | 3 788 841 | 3 549 562 |
 
 * Voté
 <!-- /tableau -->
@@ -20499,20 +20495,20 @@ Compte tenu des redéploiements intervenus en gestion, le montant des crédits f
 
 ### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p520-t646 pages=520 -->
+<!-- tableau id=p520-t646 pages=520 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2019 Prévision 2020 Réalisation 2020 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENPC - Ecole nationale des Ponts et | 0 | 290 | 136 | 0 | 0 | 0 |
-| Chaussées | 0 | 310 | 141 | 16 | 14 | 1 |
-| + | 0 | 277 | 176 | 0 | 7 | 0 |
-| ENTPE - Ecole nationale des travaux publics de l'État | 19 | 159 | 30 | 0 | 0 | 14 |
-| + | 19 | 160 | 39 | 0 | 0 | 15 |
-| + | 19 | 160 | 28 | 0 | 0 | 15 |
-| Total | 19 | 449 | 166 | 0 | 0 | 14 |
-| + | 19 | 470 | 180 | 16 | 14 | 16 |
-| + | 19 | 437 | 204 | 0 | 7 | 15 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENPC - Ecole nationale des Ponts et Chaussées | Réalisation 2019 | 0 | 290 | 136 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 310 | 141 | 16 | 14 | 1 |
+| + | Réalisation 2020 | 0 | 277 | 176 | 0 | 7 | 0 |
+| ENTPE - Ecole nationale des travaux publics de l'État | Réalisation 2019 | 19 | 159 | 30 | 0 | 0 | 14 |
+| + | Prévision 2020 | 19 | 160 | 39 | 0 | 0 | 15 |
+| + | Réalisation 2020 | 19 | 160 | 28 | 0 | 0 | 15 |
+| Total | Réalisation 2019 | 19 | 449 | 166 | 0 | 0 | 14 |
+| + | Prévision 2020 | 19 | 470 | 180 | 16 | 14 | 16 |
+| + | Réalisation 2020 | 19 | 437 | 204 | 0 | 7 | 15 |
 
 * Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->

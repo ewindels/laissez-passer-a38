@@ -3016,23 +3016,23 @@ Des erreurs d'imputation sont comprises dans les chiffres présentés, en partic
 
 ### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-<!-- tableau id=p081-t182 pages=81 -->
+<!-- tableau id=p081-t182 pages=81 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
 EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-| Opérateur Réalisation 2018 Prévision 2019 Réalisation 2019 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| INI - Institution nationale des Invalides |  | 420 | 7 | 0 | 4 | 0 |
-| + | 0 | 424 | 8 | 0 | 0 | 0 |
-| + | 0 | 409 | 7 | 0 | 5 | 0 |
-| ONAC-VG - Office national des anciens combattants et victimes de guerre |  | 873 | 14 | 8 | 0 | 0 |
-| + | 0 | 878 | 17 | 10 | 0 | 0 |
-| + | 0 | 853 | 24 | 5 | 0 | 0 |
-| Conseil national des communes « |  | 14 | 0 | 0 | 0 | 0 |
-| › Compagnon de la Libération » | 0 | 15 | 1 | 0 | 0 | 0 |
-| + | 0 | 14 | 1 | 0 | 0 | 0 |
-| Total |  | 1 307 | 21 | 8 | 4 | 0 |
-| + | 0 | 1 317 | 26 | 10 | 0 | 0 |
-| + | 0 | 1 276 | 32 | 5 | 5 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| INI - Institution nationale des Invalides | Réalisation 2018 |  | 420 | 7 | 0 | 4 | 0 |
+| + | Prévision 2019 | 0 | 424 | 8 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 409 | 7 | 0 | 5 | 0 |
+| ONAC-VG - Office national des anciens combattants et victimes de guerre | Réalisation 2018 |  | 873 | 14 | 8 | 0 | 0 |
+| + | Prévision 2019 | 0 | 878 | 17 | 10 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 853 | 24 | 5 | 0 | 0 |
+| Conseil national des communes « Compagnon de la Libération » | Réalisation 2018 |  | 14 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 15 | 1 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 14 | 1 | 0 | 0 | 0 |
+| Total | Réalisation 2018 |  | 1 307 | 21 | 8 | 4 | 0 |
+| + | Prévision 2019 | 0 | 1 317 | 26 | 10 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 1 276 | 32 | 5 | 5 | 0 |
 
 * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->

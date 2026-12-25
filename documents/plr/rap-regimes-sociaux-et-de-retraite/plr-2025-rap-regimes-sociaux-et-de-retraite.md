@@ -1494,17 +1494,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p048-t461 pages=48 -->
+<!-- tableau id=p048-t461 pages=48 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENIM - Etablissement national des invalides de la marine | 0 | 280 | 5 | 0 | 1 | 4 |
-| + | 0 | 286 | 7 | 0 | 3 | 6 |
-| + | 0 | 278 | 7 | 0 | 3 | 4 |
-| Total | 0 | 280 | 5 | 0 | 1 | 4 |
-| + | 0 | 286 | 7 | 0 | 3 | 6 |
-| + | 0 | 278 | 7 | 0 | 3 | 4 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENIM - Etablissement national des invalides de la marine | Réalisation 2024 | 0 | 280 | 5 | 0 | 1 | 4 |
+| + | Prévision 2025 | 0 | 286 | 7 | 0 | 3 | 6 |
+| + | Réalisation 2025 | 0 | 278 | 7 | 0 | 3 | 4 |
+| Total | Réalisation 2024 | 0 | 280 | 5 | 0 | 1 | 4 |
+| + | Prévision 2025 | 0 | 286 | 7 | 0 | 3 | 6 |
+| + | Réalisation 2025 | 0 | 278 | 7 | 0 | 3 | 4 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->

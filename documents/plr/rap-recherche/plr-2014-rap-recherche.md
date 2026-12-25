@@ -13068,27 +13068,27 @@ Les autres ressources proviennent essentiellement des cessions d’immobilisatio
 
 Avertissement
 
-<!-- tableau id=p358-t476 pages=358 unite="(en milliers d’euros)" -->
+<!-- tableau id=p358-t476 pages=358 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| (A1) RST sur les ressources, les milieux et leur biodiversité | 33 002 | 15 509 |  | 995 | 49 506 |
-| + | 31 387 | 14 211 |  | 431 | 46 029 |
-| (A2) RST sur les systèmes de production et de transformation associés | 38 765 | 16 702 |  | 1 279 | 56 746 |
-| + | 36 379 | 15 513 |  | 724 | 52 616 |
-| (A3) RST sur les systèmes socio-économiques associés | 8 902 | 3 190 |  | 221 | 12 313 |
-| + | 8 276 | 3 969 |  | 34 | 12 279 |
-| (A4) RST sur l'alimentation, ses produits et leurs effets sur le bien-être | 5 159 | 2 650 |  | 171 | 7 980 |
-| + | 4 993 | 4 099 |  | 204 | 9 296 |
-| (A5) RST pour la sécurité alimentaire, sanitaire, environnementale | 18 393 | 10 235 |  | 635 | 29 263 |
-| + | 17 282 | 12 029 |  | 1 718 | 31 029 |
-| (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 6 359 | 2 001 |  | 83 | 8 443 |
-| + | 6 115 | 2 277 |  | 119 | 8 511 |
-| (A8) Moyens généraux et d'appui à la recherche | 20 033 | 13 820 |  | 1 593 | 35 446 |
-| + | 21 579 | 18 803 |  | 9 047 | 49 429 |
-| Total des crédits prévus | 130 613 | 64 107 |  | 4 977 | 199 697 |
-| Total des crédits consommés | 126 011 | 70 901 |  | 12 277 | 209 189 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| (A1) RST sur les ressources, les milieux et leur biodiversité | Prévision | 33 002 | 15 509 |  | 995 | 49 506 |
+| + | Consommation | 31 387 | 14 211 |  | 431 | 46 029 |
+| (A2) RST sur les systèmes de production et de transformation associés | Prévision | 38 765 | 16 702 |  | 1 279 | 56 746 |
+| + | Consommation | 36 379 | 15 513 |  | 724 | 52 616 |
+| (A3) RST sur les systèmes socio-économiques associés | Prévision | 8 902 | 3 190 |  | 221 | 12 313 |
+| + | Consommation | 8 276 | 3 969 |  | 34 | 12 279 |
+| (A4) RST sur l'alimentation, ses produits et leurs effets sur le bien-être | Prévision | 5 159 | 2 650 |  | 171 | 7 980 |
+| + | Consommation | 4 993 | 4 099 |  | 204 | 9 296 |
+| (A5) RST pour la sécurité alimentaire, sanitaire, environnementale | Prévision | 18 393 | 10 235 |  | 635 | 29 263 |
+| + | Consommation | 17 282 | 12 029 |  | 1 718 | 31 029 |
+| (A6) Diffusion, valorisation et transfert des connaissances et des technologies | Prévision | 6 359 | 2 001 |  | 83 | 8 443 |
+| + | Consommation | 6 115 | 2 277 |  | 119 | 8 511 |
+| (A8) Moyens généraux et d'appui à la recherche | Prévision | 20 033 | 13 820 |  | 1 593 | 35 446 |
+| + | Consommation | 21 579 | 18 803 |  | 9 047 | 49 429 |
+| Total des crédits prévus |  | 130 613 | 64 107 |  | 4 977 | 199 697 |
+| Total des crédits consommés |  | 126 011 | 70 901 |  | 12 277 | 209 189 |
 <!-- /tableau -->
 
 L’écart entre les charges d’exploitation du compte de résultat (202,978 M€) et les dépenses par destination (209,189 M€) s’explique par la prise en compte de facturations internes et des valeurs nettes comptables des immobilisations cédées, le décompte des charges non décaissables et l’ajout des dépenses d’investissement.

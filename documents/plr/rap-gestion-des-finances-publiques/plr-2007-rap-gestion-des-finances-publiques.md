@@ -362,38 +362,38 @@ La stratégie du programme, présentée dans le PAP 2007, repose sur 3 axes :
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p015-t254 pages=15 -->
+<!-- tableau id=p015-t254 pages=15 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fiscalité des grandes entreprises | 45 570 340 | 8 811 021 |  |  | 54 381 361 | 54 381 361 |
-| + |  | 46 137 629 | 12 320 542 | 81 910 |  | 58 540 081 |  |
-| 02 | Fiscalité des PME | 1 549 785 745 | 59 123 646 |  |  | 1 608 909 391 | 1 610 302 391 |
-| + |  | 1 596 753 382 | 56 610 199 | 2 009 734 |  | 1 655 373 315 |  |
-| 03 | Fiscalité des particuliers et fiscalité directe locale | 1 704 761 321 | 74 204 394 |  |  | 1 778 965 715 | 1 779 992 715 |
-| + |  | 1 663 101 693 | 106 105 062 | 3 529 711 |  | 1 772 736 466 |  |
-| 04 | Fiscalité des marchandises et des moyens de transport | 46 852 407 |  |  |  | 46 852 407 | 46 852 407 |
-| + |  | 46 648 238 |  |  |  | 46 648 238 |  |
-| 05 | Gestion financière de l’État hors fiscalité | 473 239 684 | 26 627 938 |  |  | 499 867 622 | 501 187 812 |
-| + |  | 490 657 831 | 16 722 122 | 77 135 |  | 507 457 088 |  |
-| 06 | Gestion des pensions | 58 263 219 | 2 241 593 |  | 393 702 | 60 898 514 | 60 898 514 |
-| + |  | 56 480 410 | 4 717 152 | 565 852 | 317 768 | 62 081 182 |  |
-| 07 | Gestion financière du secteur public local hors fiscalité | 1 260 740 061 | 15 001 229 |  |  | 1 275 741 290 | 1 279 581 290 |
-| + |  | 1 292 613 004 | 10 795 007 | -17 564 |  | 1 303 390 447 |  |
-| 08 | Gestion des fonds déposés | 72 579 918 |  |  |  | 72 579 918 | 72 579 918 |
-| + |  | 66 943 751 | 1 038 320 |  |  | 67 982 071 |  |
-| 09 | Soutien | 1 439 694 378 | 1 171 189 335 | 234 790 272 | 79 477 | 2 845 753 462 | 2 846 183 462 |
-| + |  | 1 351 542 425 | 976 014 716 | 241 434 152 |  | 2 568 991 293 |  |
-| › | 09-01 Soutien COPERNIC | 27 615 191 | 4 967 294 | 53 452 919 |  | 86 035 404 | 86 035 404 |
-| + |  | 25 588 803 | 34 668 500 | 36 357 418 |  | 96 614 721 |  |
-| › | 09-02 Soutien autre que COPERNIC | 1 412 079 187 | 1 166 222 041 | 181 337 353 | 79 477 | 2 759 718 058 | 2 760 148 058 |
-| + |  | 1 325 953 622 | 941 346 216 | 205 076 734 |  | 2 472 376 572 |  |
-| Totaux des AE prévues en LFI |  | 6 651 487 073 | 1 357 199 156 | 234 790 272 | 473 179 | 8 243 949 680 | 8 251 959 870 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+7 224 101 |  |  | \+7 224 101 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | 0 | \+200 297 964 |  |  | \+200 297 964 |  |
-| Totaux des AE ouvertes |  | 6 651 487 073 | 1 799 984 672 |  |  | 8 451 471 745 |  |
-| Totaux des AE consommées |  | 6 610 878 363 | 1 184 323 120 | 247 680 930 | 317 768 | 8 043 200 181 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fiscalité des grandes entreprises | Prévision LFI 2007 | 45 570 340 | 8 811 021 |  |  | 54 381 361 | 54 381 361 |
+| + |  | Consommation 2007 | 46 137 629 | 12 320 542 | 81 910 |  | 58 540 081 |  |
+| 02 | Fiscalité des PME | Prévision LFI 2007 | 1 549 785 745 | 59 123 646 |  |  | 1 608 909 391 | 1 610 302 391 |
+| + |  | Consommation 2007 | 1 596 753 382 | 56 610 199 | 2 009 734 |  | 1 655 373 315 |  |
+| 03 | Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2007 | 1 704 761 321 | 74 204 394 |  |  | 1 778 965 715 | 1 779 992 715 |
+| + |  | Consommation 2007 | 1 663 101 693 | 106 105 062 | 3 529 711 |  | 1 772 736 466 |  |
+| 04 | Fiscalité des marchandises et des moyens de transport | Prévision LFI 2007 | 46 852 407 |  |  |  | 46 852 407 | 46 852 407 |
+| + |  | Consommation 2007 | 46 648 238 |  |  |  | 46 648 238 |  |
+| 05 | Gestion financière de l’État hors fiscalité | Prévision LFI 2007 | 473 239 684 | 26 627 938 |  |  | 499 867 622 | 501 187 812 |
+| + |  | Consommation 2007 | 490 657 831 | 16 722 122 | 77 135 |  | 507 457 088 |  |
+| 06 | Gestion des pensions | Prévision LFI 2007 | 58 263 219 | 2 241 593 |  | 393 702 | 60 898 514 | 60 898 514 |
+| + |  | Consommation 2007 | 56 480 410 | 4 717 152 | 565 852 | 317 768 | 62 081 182 |  |
+| 07 | Gestion financière du secteur public local hors fiscalité | Prévision LFI 2007 | 1 260 740 061 | 15 001 229 |  |  | 1 275 741 290 | 1 279 581 290 |
+| + |  | Consommation 2007 | 1 292 613 004 | 10 795 007 | -17 564 |  | 1 303 390 447 |  |
+| 08 | Gestion des fonds déposés | Prévision LFI 2007 | 72 579 918 |  |  |  | 72 579 918 | 72 579 918 |
+| + |  | Consommation 2007 | 66 943 751 | 1 038 320 |  |  | 67 982 071 |  |
+| 09 | Soutien | Prévision LFI 2007 | 1 439 694 378 | 1 171 189 335 | 234 790 272 | 79 477 | 2 845 753 462 | 2 846 183 462 |
+| + |  | Consommation 2007 | 1 351 542 425 | 976 014 716 | 241 434 152 |  | 2 568 991 293 |  |
+| › 09-01 | Soutien COPERNIC | Prévision LFI 2007 | 27 615 191 | 4 967 294 | 53 452 919 |  | 86 035 404 | 86 035 404 |
+| + |  | Consommation 2007 | 25 588 803 | 34 668 500 | 36 357 418 |  | 96 614 721 |  |
+| › 09-02 | Soutien autre que COPERNIC | Prévision LFI 2007 | 1 412 079 187 | 1 166 222 041 | 181 337 353 | 79 477 | 2 759 718 058 | 2 760 148 058 |
+| + |  | Consommation 2007 | 1 325 953 622 | 941 346 216 | 205 076 734 |  | 2 472 376 572 |  |
+| Totaux des AE prévues en LFI |  |  | 6 651 487 073 | 1 357 199 156 | 234 790 272 | 473 179 | 8 243 949 680 | 8 251 959 870 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+7 224 101 |  |  | \+7 224 101 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | \+200 297 964 |  |  | \+200 297 964 |  |
+| Totaux des AE ouvertes |  |  | 6 651 487 073 | 1 799 984 672 |  |  | 8 451 471 745 |  |
+| Totaux des AE consommées |  |  | 6 610 878 363 | 1 184 323 120 | 247 680 930 | 317 768 | 8 043 200 181 |  |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -401,38 +401,38 @@ La stratégie du programme, présentée dans le PAP 2007, repose sur 3 axes :
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p016-t254 pages=16 -->
+<!-- tableau id=p016-t254 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fiscalité des grandes entreprises | 45 570 340 | 8 811 021 |  |  | 54 381 361 | 54 381 361 |
-| + |  | 46 137 629 | 10 049 533 |  |  | 56 187 162 |  |
-| 02 | Fiscalité des PME | 1 549 785 745 | 59 123 646 |  |  | 1 608 909 391 | 1 610 302 391 |
-| + |  | 1 596 753 382 | 57 330 197 | 779 721 |  | 1 654 863 300 |  |
-| 03 | Fiscalité des particuliers et fiscalité directe locale | 1 704 761 321 | 74 204 394 |  |  | 1 778 965 715 | 1 779 992 715 |
-| + |  | 1 663 101 693 | 99 865 109 | 2 577 312 |  | 1 765 544 114 |  |
-| 04 | Fiscalité des marchandises et des moyens de transport | 46 852 407 |  |  |  | 46 852 407 | 46 852 407 |
-| + |  | 46 648 238 |  |  |  | 46 648 238 |  |
-| 05 | Gestion financière de l’État hors fiscalité | 473 239 684 | 26 627 938 |  |  | 499 867 622 | 501 187 812 |
-| + |  | 490 657 831 | 16 215 318 | 12 245 |  | 506 885 394 |  |
-| 06 | Gestion des pensions | 58 263 219 | 2 081 593 |  | 393 702 | 60 738 514 | 60 738 514 |
-| + |  | 56 480 410 | 4 825 164 | 565 852 | 317 768 | 62 189 194 |  |
-| 07 | Gestion financière du secteur public local hors fiscalité | 1 260 740 061 | 15 001 229 |  |  | 1 275 741 290 | 1 279 581 290 |
-| + |  | 1 292 613 004 | 10 774 597 |  |  | 1 303 387 601 |  |
-| 08 | Gestion des fonds déposés | 72 579 918 |  |  |  | 72 579 918 | 72 579 918 |
-| + |  | 66 943 751 | 1 038 647 |  |  | 67 982 398 |  |
-| 09 | Soutien | 1 439 694 378 | 1 007 765 630 | 281 943 617 | 79 477 | 2 729 483 102 | 2 729 913 102 |
-| + |  | 1 351 542 425 | 957 030 455 | 309 912 663 |  | 2 618 485 543 |  |
-| › | 09-01 Soutien COPERNIC | 27 615 191 | 4 967 294 | 128 652 919 |  | 161 235 404 | 161 235 404 |
-| + |  | 25 588 803 | 60 183 742 | 63 614 442 |  | 149 386 987 |  |
-| › | 09-02 Soutien autre que COPERNIC | 1 412 079 187 | 1 002 798 336 | 153 290 698 | 79 477 | 2 568 247 698 | 2 568 677 698 |
-| + |  | 1 325 953 622 | 896 846 713 | 246 298 221 |  | 2 469 098 556 |  |
-| Totaux des CP prévus en LFI |  | 6 651 487 073 | 1 193 615 451 | 281 943 617 | 473 179 | 8 127 519 320 | 8 135 529 510 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+7 224 101 |  |  | \+7 224 101 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | 0 | \+118 383 868 |  |  | \+118 383 868 |  |
-| Totaux des CP ouverts |  | 6 651 487 073 | 1 601 640 216 |  |  | 8 253 127 289 |  |
-| Totaux des CP consommés |  | 6 610 878 363 | 1 157 129 020 | 313 847 793 | 317 768 | 8 082 172 944 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fiscalité des grandes entreprises | Prévision LFI 2007 | 45 570 340 | 8 811 021 |  |  | 54 381 361 | 54 381 361 |
+| + |  | Consommation 2007 | 46 137 629 | 10 049 533 |  |  | 56 187 162 |  |
+| 02 | Fiscalité des PME | Prévision LFI 2007 | 1 549 785 745 | 59 123 646 |  |  | 1 608 909 391 | 1 610 302 391 |
+| + |  | Consommation 2007 | 1 596 753 382 | 57 330 197 | 779 721 |  | 1 654 863 300 |  |
+| 03 | Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2007 | 1 704 761 321 | 74 204 394 |  |  | 1 778 965 715 | 1 779 992 715 |
+| + |  | Consommation 2007 | 1 663 101 693 | 99 865 109 | 2 577 312 |  | 1 765 544 114 |  |
+| 04 | Fiscalité des marchandises et des moyens de transport | Prévision LFI 2007 | 46 852 407 |  |  |  | 46 852 407 | 46 852 407 |
+| + |  | Consommation 2007 | 46 648 238 |  |  |  | 46 648 238 |  |
+| 05 | Gestion financière de l’État hors fiscalité | Prévision LFI 2007 | 473 239 684 | 26 627 938 |  |  | 499 867 622 | 501 187 812 |
+| + |  | Consommation 2007 | 490 657 831 | 16 215 318 | 12 245 |  | 506 885 394 |  |
+| 06 | Gestion des pensions | Prévision LFI 2007 | 58 263 219 | 2 081 593 |  | 393 702 | 60 738 514 | 60 738 514 |
+| + |  | Consommation 2007 | 56 480 410 | 4 825 164 | 565 852 | 317 768 | 62 189 194 |  |
+| 07 | Gestion financière du secteur public local hors fiscalité | Prévision LFI 2007 | 1 260 740 061 | 15 001 229 |  |  | 1 275 741 290 | 1 279 581 290 |
+| + |  | Consommation 2007 | 1 292 613 004 | 10 774 597 |  |  | 1 303 387 601 |  |
+| 08 | Gestion des fonds déposés | Prévision LFI 2007 | 72 579 918 |  |  |  | 72 579 918 | 72 579 918 |
+| + |  | Consommation 2007 | 66 943 751 | 1 038 647 |  |  | 67 982 398 |  |
+| 09 | Soutien | Prévision LFI 2007 | 1 439 694 378 | 1 007 765 630 | 281 943 617 | 79 477 | 2 729 483 102 | 2 729 913 102 |
+| + |  | Consommation 2007 | 1 351 542 425 | 957 030 455 | 309 912 663 |  | 2 618 485 543 |  |
+| › 09-01 | Soutien COPERNIC | Prévision LFI 2007 | 27 615 191 | 4 967 294 | 128 652 919 |  | 161 235 404 | 161 235 404 |
+| + |  | Consommation 2007 | 25 588 803 | 60 183 742 | 63 614 442 |  | 149 386 987 |  |
+| › 09-02 | Soutien autre que COPERNIC | Prévision LFI 2007 | 1 412 079 187 | 1 002 798 336 | 153 290 698 | 79 477 | 2 568 247 698 | 2 568 677 698 |
+| + |  | Consommation 2007 | 1 325 953 622 | 896 846 713 | 246 298 221 |  | 2 469 098 556 |  |
+| Totaux des CP prévus en LFI |  |  | 6 651 487 073 | 1 193 615 451 | 281 943 617 | 473 179 | 8 127 519 320 | 8 135 529 510 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+7 224 101 |  |  | \+7 224 101 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | \+118 383 868 |  |  | \+118 383 868 |  |
+| Totaux des CP ouverts |  |  | 6 651 487 073 | 1 601 640 216 |  |  | 8 253 127 289 |  |
+| Totaux des CP consommés |  |  | 6 610 878 363 | 1 157 129 020 | 313 847 793 | 317 768 | 8 082 172 944 |  |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -442,35 +442,35 @@ La stratégie du programme, présentée dans le PAP 2007, repose sur 3 axes :
 
 ### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p017-t255 pages=17 -->
+<!-- tableau id=p017-t255 pages=17 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fiscalité des grandes entreprises | 47 475 608 | 8 440 744 |  | 2 000 |  | 55 918 352 | 55 918 352 |
-| + |  | 45 697 526 | 11 095 635 | 30 605 | 2 000 |  |  | 56 825 766 |
-| › 02 | Fiscalité des PME | 1 714 325 452 |  |  |  |  | 1 714 325 452 | 1 715 714 102 |
-| + |  | 1 548 247 020 | 62 023 831 | 2 212 372 |  |  |  | 1 612 483 223 |
-| › 03 | Fiscalité des particuliers et fiscalité directe locale | 1 902 267 994 | 57 500 000 |  |  |  | 1 959 767 994 | 1 960 796 244 |
-| + |  | 1 673 670 526 | 119 970 311 | 1 901 918 |  |  |  | 1 795 542 755 |
-| › 04 | Fiscalité des marchandises et des moyens de transport | 50 092 188 |  |  |  |  | 50 092 188 | 50 092 188 |
-| + |  | 44 964 520 |  |  |  |  |  | 44 964 520 |
-| › 05 | Gestion financière de l’État hors fiscalité | 445 329 524 | 22 750 000 |  |  |  | 468 079 524 | 470 539 524 |
-| + |  | 464 462 555 | 21 799 822 | 130 691 |  |  |  | 486 393 068 |
-| › 06 | Gestion des pensions | 58 269 409 | 7 741 669 |  |  |  | 66 011 078 | 66 011 078 |
-| + |  | 56 167 489 | 5 247 559 |  | 453 938 |  |  | 61 868 986 |
-| › 07 | Gestion financière du secteur public local hors fiscalité | 1 238 362 446 | 23 750 000 |  |  |  | 1 262 112 446 | 1 266 112 446 |
-| + |  | 1 253 123 254 | 13 188 967 | 121 654 |  | 8 000 |  | 1 266 441 875 |
-| › 08 | Gestion des fonds déposés | 72 813 585 |  |  |  |  | 72 813 585 | 72 813 585 |
-| + |  | 68 518 361 | 483 551 |  |  |  |  | 69 001 912 |
-| › 09 | Soutien | 1 073 184 754 | 1 121 064 995 | 457 454 664 | 80 000 |  | 2 651 784 413 | 2 652 184 913 |
-| + |  | 1 391 545 257 | 1 301 612 529 | 408 575 677 | 26 252 |  |  | 3 101 759 715 |
-|  | 09-01 Soutien COPERNIC | 27 417 924 | 5 080 000 | 179 400 000 |  |  | 211 897 924 | 211 897 924 |
-| + |  | 23 125 873 | 102 534 362 | 140 617 031 |  |  |  | 266 277 266 |
-|  | 09-02 Soutien autre que COPERNIC | 1 045 766 830 | 1 115 984 995 | 278 054 664 | 80 000 |  | 2 439 886 489 | 2 440 286 989 |
-| + |  | 1 368 419 384 | 1 199 078 167 | 267 958 646 | 26 252 |  |  | 2 835 482 449 |
-| Totaux des AE prévues en LFI |  | 6 602 120 960 | 1 241 247 408 | 457 454 664 | 82 000 |  | 8 300 905 032 | 8 310 182 432 |
-| Totaux des AE consommées |  | 6 546 396 508 | 1 535 422 205 | 412 972 917 | 482 190 | 8 000 |  | 8 495 281 820 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fiscalité des grandes entreprises | Prévision LFI 2006 | 47 475 608 | 8 440 744 |  | 2 000 |  | 55 918 352 | 55 918 352 |
+| + |  | Consommation 2006 | 45 697 526 | 11 095 635 | 30 605 | 2 000 |  |  | 56 825 766 |
+| 02 | Fiscalité des PME | Prévision LFI 2006 | 1 714 325 452 |  |  |  |  | 1 714 325 452 | 1 715 714 102 |
+| + |  | Consommation 2006 | 1 548 247 020 | 62 023 831 | 2 212 372 |  |  |  | 1 612 483 223 |
+| 03 | Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2006 | 1 902 267 994 | 57 500 000 |  |  |  | 1 959 767 994 | 1 960 796 244 |
+| + |  | Consommation 2006 | 1 673 670 526 | 119 970 311 | 1 901 918 |  |  |  | 1 795 542 755 |
+| 04 | Fiscalité des marchandises et des moyens de transport | Prévision LFI 2006 | 50 092 188 |  |  |  |  | 50 092 188 | 50 092 188 |
+| + |  | Consommation 2006 | 44 964 520 |  |  |  |  |  | 44 964 520 |
+| 05 | Gestion financière de l’État hors fiscalité | Prévision LFI 2006 | 445 329 524 | 22 750 000 |  |  |  | 468 079 524 | 470 539 524 |
+| + |  | Consommation 2006 | 464 462 555 | 21 799 822 | 130 691 |  |  |  | 486 393 068 |
+| 06 | Gestion des pensions | Prévision LFI 2006 | 58 269 409 | 7 741 669 |  |  |  | 66 011 078 | 66 011 078 |
+| + |  | Consommation 2006 | 56 167 489 | 5 247 559 |  | 453 938 |  |  | 61 868 986 |
+| 07 | Gestion financière du secteur public local hors fiscalité | Prévision LFI 2006 | 1 238 362 446 | 23 750 000 |  |  |  | 1 262 112 446 | 1 266 112 446 |
+| + |  | Consommation 2006 | 1 253 123 254 | 13 188 967 | 121 654 |  | 8 000 |  | 1 266 441 875 |
+| 08 | Gestion des fonds déposés | Prévision LFI 2006 | 72 813 585 |  |  |  |  | 72 813 585 | 72 813 585 |
+| + |  | Consommation 2006 | 68 518 361 | 483 551 |  |  |  |  | 69 001 912 |
+| 09 | Soutien | Prévision LFI 2006 | 1 073 184 754 | 1 121 064 995 | 457 454 664 | 80 000 |  | 2 651 784 413 | 2 652 184 913 |
+| + |  | Consommation 2006 | 1 391 545 257 | 1 301 612 529 | 408 575 677 | 26 252 |  |  | 3 101 759 715 |
+| › 09-01 | Soutien COPERNIC | Prévision LFI 2006 | 27 417 924 | 5 080 000 | 179 400 000 |  |  | 211 897 924 | 211 897 924 |
+| + |  | Consommation 2006 | 23 125 873 | 102 534 362 | 140 617 031 |  |  |  | 266 277 266 |
+| › 09-02 | Soutien autre que COPERNIC | Prévision LFI 2006 | 1 045 766 830 | 1 115 984 995 | 278 054 664 | 80 000 |  | 2 439 886 489 | 2 440 286 989 |
+| + |  | Consommation 2006 | 1 368 419 384 | 1 199 078 167 | 267 958 646 | 26 252 |  |  | 2 835 482 449 |
+| Totaux des AE prévues en LFI |  |  | 6 602 120 960 | 1 241 247 408 | 457 454 664 | 82 000 |  | 8 300 905 032 | 8 310 182 432 |
+| Totaux des AE consommées |  |  | 6 546 396 508 | 1 535 422 205 | 412 972 917 | 482 190 | 8 000 |  | 8 495 281 820 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -478,34 +478,35 @@ La stratégie du programme, présentée dans le PAP 2007, repose sur 3 axes :
 
 ### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t254 pages=18 -->
+<!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fiscalité des grandes entreprises | 47 475 608 | 8 027 934 |  | 2 000 |  | 55 505 542 | 55 505 542 |
-| + |  | 45 697 526 | 7 989 433 | 19 626 | 2 000 |  |  | 53 708 585 |
-| › 02 | Fiscalité des PME | 1 714 325 452 |  |  |  |  | 1 714 325 452 | 1 715 714 102 |
-| + |  | 1 548 247 020 | 53 791 538 | 2 141 772 |  |  |  | 1 604 180 330 |
-| › 03 | Fiscalité des particuliers et fiscalité directe locale | 1 902 267 994 | 57 500 000 |  |  |  | 1 959 767 994 | 1 960 796 244 |
-| + |  | 1 673 670 526 | 90 825 725 | 1 462 465 |  |  |  | 1 765 958 716 |
-| › 04 | Fiscalité des marchandises et des moyens de transport | 50 092 188 |  |  |  |  | 50 092 188 | 50 092 188 |
-| + |  | 44 964 520 |  |  |  |  |  | 44 964 520 |
-| › 05 | Gestion financière de l’État hors fiscalité | 445 329 524 | 22 750 000 |  |  |  | 468 079 524 | 470 539 524 |
-| + |  | 464 462 555 | 20 812 357 | 384 172 |  |  |  | 485 659 084 |
-| › 06 | Gestion des pensions | 58 269 409 | 7 741 669 |  |  |  | 66 011 078 | 66 011 078 |
-| + |  | 56 167 489 | 4 569 297 |  | 453 938 |  |  | 61 190 724 |
-| › 07 | Gestion financière du secteur public local hors fiscalité | 1 238 362 446 | 23 750 000 |  |  |  | 1 262 112 446 | 1 266 112 446 |
-| + |  | 1 253 123 254 | 12 854 567 | 74 891 |  |  |  | 1 266 052 712 |
-| › 08 | Gestion des fonds déposés | 72 813 585 |  |  |  |  | 72 813 585 | 72 813 585 |
-| + |  | 68 518 361 | 422 712 |  |  |  |  | 68 941 073 |
-| › 09 | Soutien | 1 073 184 754 1 391 545 257 | 975 560 263 979 867 803 | 394 686 206 273 419 679 | 80 000 132 800 |  | 2 443 511 223 | 2 443 911 723 2 644 965 539 |
-|  | 09-01 Soutien COPERNIC | 27 417 924 | 5 080 000 | 169 500 000 |  |  | 201 997 924 | 201 997 924 |
-| + |  | 23 125 873 | 60 712 107 | 60 823 056 |  |  |  | 144 661 036 |
-|  | 09-02 Soutien autre que COPERNIC | 1 045 766 830 | 970 480 263 | 225 186 206 | 80 000 |  | 2 241 513 299 | 2 241 913 799 |
-| + |  | 1 368 419 384 | 919 155 696 | 212 596 623 | 132 800 |  |  | 2 500 304 503 |
-| Totaux des CP prévus en LFI |  | 6 602 120 960 | 1 095 329 866 | 394 686 206 | 82 000 |  | 8 092 219 032 | 8 101 496 432 |
-| Totaux des CP consommés |  | 6 546 396 508 | 1 171 133 432 | 277 502 605 | 588 738 |  |  | 7 995 621 283 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fiscalité des grandes entreprises | Prévision LFI 2006 | 47 475 608 | 8 027 934 |  | 2 000 |  | 55 505 542 | 55 505 542 |
+| + |  | Consommation 2006 | 45 697 526 | 7 989 433 | 19 626 | 2 000 |  |  | 53 708 585 |
+| 02 | Fiscalité des PME | Prévision LFI 2006 | 1 714 325 452 |  |  |  |  | 1 714 325 452 | 1 715 714 102 |
+| + |  | Consommation 2006 | 1 548 247 020 | 53 791 538 | 2 141 772 |  |  |  | 1 604 180 330 |
+| 03 | Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2006 | 1 902 267 994 | 57 500 000 |  |  |  | 1 959 767 994 | 1 960 796 244 |
+| + |  | Consommation 2006 | 1 673 670 526 | 90 825 725 | 1 462 465 |  |  |  | 1 765 958 716 |
+| 04 | Fiscalité des marchandises et des moyens de transport | Prévision LFI 2006 | 50 092 188 |  |  |  |  | 50 092 188 | 50 092 188 |
+| + |  | Consommation 2006 | 44 964 520 |  |  |  |  |  | 44 964 520 |
+| 05 | Gestion financière de l’État hors fiscalité | Prévision LFI 2006 | 445 329 524 | 22 750 000 |  |  |  | 468 079 524 | 470 539 524 |
+| + |  | Consommation 2006 | 464 462 555 | 20 812 357 | 384 172 |  |  |  | 485 659 084 |
+| 06 | Gestion des pensions | Prévision LFI 2006 | 58 269 409 | 7 741 669 |  |  |  | 66 011 078 | 66 011 078 |
+| + |  | Consommation 2006 | 56 167 489 | 4 569 297 |  | 453 938 |  |  | 61 190 724 |
+| 07 | Gestion financière du secteur public local hors fiscalité | Prévision LFI 2006 | 1 238 362 446 | 23 750 000 |  |  |  | 1 262 112 446 | 1 266 112 446 |
+| + |  | Consommation 2006 | 1 253 123 254 | 12 854 567 | 74 891 |  |  |  | 1 266 052 712 |
+| 08 | Gestion des fonds déposés | Prévision LFI 2006 | 72 813 585 |  |  |  |  | 72 813 585 | 72 813 585 |
+| + |  | Consommation 2006 | 68 518 361 | 422 712 |  |  |  |  | 68 941 073 |
+| 09 | Soutien | Prévision LFI 2006 | 1 073 184 754 | 975 560 263 | 394 686 206 | 80 000 |  | 2 443 511 223 | 2 443 911 723 |
+| + |  | Consommation 2006 | 1 391 545 257 | 979 867 803 | 273 419 679 | 132 800 |  |  | 2 644 965 539 |
+| › 09-01 | Soutien COPERNIC | Prévision LFI 2006 | 27 417 924 | 5 080 000 | 169 500 000 |  |  | 201 997 924 | 201 997 924 |
+| + |  | Consommation 2006 | 23 125 873 | 60 712 107 | 60 823 056 |  |  |  | 144 661 036 |
+| › 09-02 | Soutien autre que COPERNIC | Prévision LFI 2006 | 1 045 766 830 | 970 480 263 | 225 186 206 | 80 000 |  | 2 241 513 299 | 2 241 913 799 |
+| + |  | Consommation 2006 | 1 368 419 384 | 919 155 696 | 212 596 623 | 132 800 |  |  | 2 500 304 503 |
+| Totaux des CP prévus en LFI |  |  | 6 602 120 960 | 1 095 329 866 | 394 686 206 | 82 000 |  | 8 092 219 032 | 8 101 496 432 |
+| Totaux des CP consommés |  |  | 6 546 396 508 | 1 171 133 432 | 277 502 605 | 588 738 |  |  | 7 995 621 283 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -1219,38 +1220,38 @@ Les trois indicateurs rattachés à l'objectif n°8 enregistrent un dépassement
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p038-t221 pages=38 -->
+<!-- tableau id=p038-t221 pages=38 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fiscalité des grandes entreprises | 45 570 340 | 8 811 021 | 54 381 361 | 45 570 340 | 8 811 021 | 54 381 361 |
-| + |  | 46 137 629 | 12 402 452 | 58 540 081 | 46 137 629 | 10 049 533 | 56 187 162 |
-| 02 | Fiscalité des PME | 1 549 785 745 | 59 123 646 | 1 610 302 391 | 1 549 785 745 | 59 123 646 | 1 610 302 391 |
-| + |  | 1 596 753 382 | 58 619 933 | 1 655 373 315 | 1 596 753 382 | 58 109 918 | 1 654 863 300 |
-| 03 | Fiscalité des particuliers et fiscalité directe locale | 1 704 761 321 | 74 204 394 | 1 779 992 715 | 1 704 761 321 | 74 204 394 | 1 779 992 715 |
-| + |  | 1 663 101 693 | 109 634 773 | 1 772 736 466 | 1 663 101 693 | 102 442 421 | 1 765 544 114 |
-| 04 | Fiscalité des marchandises et des moyens de transport | 46 852 407 | 0 | 46 852 407 | 46 852 407 | 0 | 46 852 407 |
-| + |  | 46 648 238 | 0 | 46 648 238 | 46 648 238 | 0 | 46 648 238 |
-| 05 | Gestion financière de l’État hors fiscalité | 473 239 684 | 26 627 938 | 501 187 812 | 473 239 684 | 26 627 938 | 501 187 812 |
-| + |  | 490 657 831 | 16 799 257 | 507 457 088 | 490 657 831 | 16 227 563 | 506 885 394 |
-| 06 | Gestion des pensions | 58 263 219 | 2 635 295 | 60 898 514 | 58 263 219 | 2 475 295 | 60 738 514 |
-| + |  | 56 480 410 | 5 600 772 | 62 081 182 | 56 480 410 | 5 708 784 | 62 189 194 |
-| 07 | Gestion financière du secteur public local hors fiscalité | 1 260 740 061 | 15 001 229 | 1 279 581 290 | 1 260 740 061 | 15 001 229 | 1 279 581 290 |
-| + |  | 1 292 613 004 | 10 777 443 | 1 303 390 447 | 1 292 613 004 | 10 774 597 | 1 303 387 601 |
-| 08 | Gestion des fonds déposés | 72 579 918 | 0 | 72 579 918 | 72 579 918 | 0 | 72 579 918 |
-| + |  | 66 943 751 | 1 038 320 | 67 982 071 | 66 943 751 | 1 038 647 | 67 982 398 |
-| 09 | Soutien | 1 439 694 378 | 1 406 059 084 | 2 846 183 462 | 1 439 694 378 | 1 289 788 724 | 2 729 913 102 |
-| + |  | 1 351 542 425 | 1 217 448 868 | 2 568 991 293 | 1 351 542 425 | 1 266 943 118 | 2 618 485 543 |
-| › | 09-01 Soutien COPERNIC | 27 615 191 | 58 420 213 | 86 035 404 | 27 615 191 | 133 620 213 | 161 235 404 |
-| + |  | 25 588 803 | 71 025 918 | 96 614 721 | 25 588 803 | 123 798 184 | 149 386 987 |
-| › | 09-02 Soutien autre que COPERNIC | 1 412 079 187 | 1 347 638 871 | 2 760 148 058 | 1 412 079 187 | 1 156 168 511 | 2 568 677 698 |
-| + |  | 1 325 953 622 | 1 146 422 950 | 2 472 376 572 | 1 325 953 622 | 1 143 144 934 | 2 469 098 556 |
-| Totaux des crédits prévus en LFI |  | 6 651 487 073 | 1 592 462 607 | 8 251 959 870 | 6 651 487 073 | 1 476 032 247 | 8 135 529 510 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+207 522 065 | \+207 522 065 | 0 | \+125 607 969 | \+125 607 969 |
-| Totaux des crédits ouverts |  | 6 651 487 073 | 1 799 984 672 | 8 451 471 745 | 6 651 487 073 | 1 601 640 216 | 8 253 127 289 |
-| Totaux des crédits consommés |  | 6 610 878 363 | 1 432 321 818 | 8 043 200 181 | 6 610 878 363 | 1 471 294 581 | 8 082 172 944 |
-| Crédits consommés - crédits ouverts |  | -40 608 710 | -367 662 854 | -408 271 564 | -40 608 710 | -130 345 635 | -170 954 345 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fiscalité des grandes entreprises | Prévision LFI | 45 570 340 | 8 811 021 | 54 381 361 | 45 570 340 | 8 811 021 | 54 381 361 |
+| + |  | Consommation | 46 137 629 | 12 402 452 | 58 540 081 | 46 137 629 | 10 049 533 | 56 187 162 |
+| 02 | Fiscalité des PME | Prévision LFI | 1 549 785 745 | 59 123 646 | 1 610 302 391 | 1 549 785 745 | 59 123 646 | 1 610 302 391 |
+| + |  | Consommation | 1 596 753 382 | 58 619 933 | 1 655 373 315 | 1 596 753 382 | 58 109 918 | 1 654 863 300 |
+| 03 | Fiscalité des particuliers et fiscalité directe locale | Prévision LFI | 1 704 761 321 | 74 204 394 | 1 779 992 715 | 1 704 761 321 | 74 204 394 | 1 779 992 715 |
+| + |  | Consommation | 1 663 101 693 | 109 634 773 | 1 772 736 466 | 1 663 101 693 | 102 442 421 | 1 765 544 114 |
+| 04 | Fiscalité des marchandises et des moyens de transport | Prévision LFI | 46 852 407 | 0 | 46 852 407 | 46 852 407 | 0 | 46 852 407 |
+| + |  | Consommation | 46 648 238 | 0 | 46 648 238 | 46 648 238 | 0 | 46 648 238 |
+| 05 | Gestion financière de l’État hors fiscalité | Prévision LFI | 473 239 684 | 26 627 938 | 501 187 812 | 473 239 684 | 26 627 938 | 501 187 812 |
+| + |  | Consommation | 490 657 831 | 16 799 257 | 507 457 088 | 490 657 831 | 16 227 563 | 506 885 394 |
+| 06 | Gestion des pensions | Prévision LFI | 58 263 219 | 2 635 295 | 60 898 514 | 58 263 219 | 2 475 295 | 60 738 514 |
+| + |  | Consommation | 56 480 410 | 5 600 772 | 62 081 182 | 56 480 410 | 5 708 784 | 62 189 194 |
+| 07 | Gestion financière du secteur public local hors fiscalité | Prévision LFI | 1 260 740 061 | 15 001 229 | 1 279 581 290 | 1 260 740 061 | 15 001 229 | 1 279 581 290 |
+| + |  | Consommation | 1 292 613 004 | 10 777 443 | 1 303 390 447 | 1 292 613 004 | 10 774 597 | 1 303 387 601 |
+| 08 | Gestion des fonds déposés | Prévision LFI | 72 579 918 | 0 | 72 579 918 | 72 579 918 | 0 | 72 579 918 |
+| + |  | Consommation | 66 943 751 | 1 038 320 | 67 982 071 | 66 943 751 | 1 038 647 | 67 982 398 |
+| 09 | Soutien | Prévision LFI | 1 439 694 378 | 1 406 059 084 | 2 846 183 462 | 1 439 694 378 | 1 289 788 724 | 2 729 913 102 |
+| + |  | Consommation | 1 351 542 425 | 1 217 448 868 | 2 568 991 293 | 1 351 542 425 | 1 266 943 118 | 2 618 485 543 |
+| › 09-01 | Soutien COPERNIC | Prévision LFI | 27 615 191 | 58 420 213 | 86 035 404 | 27 615 191 | 133 620 213 | 161 235 404 |
+| + |  | Consommation | 25 588 803 | 71 025 918 | 96 614 721 | 25 588 803 | 123 798 184 | 149 386 987 |
+| › 09-02 | Soutien autre que COPERNIC | Prévision LFI | 1 412 079 187 | 1 347 638 871 | 2 760 148 058 | 1 412 079 187 | 1 156 168 511 | 2 568 677 698 |
+| + |  | Consommation | 1 325 953 622 | 1 146 422 950 | 2 472 376 572 | 1 325 953 622 | 1 143 144 934 | 2 469 098 556 |
+| Totaux des crédits prévus en LFI |  |  | 6 651 487 073 | 1 592 462 607 | 8 251 959 870 | 6 651 487 073 | 1 476 032 247 | 8 135 529 510 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+207 522 065 | \+207 522 065 | 0 | \+125 607 969 | \+125 607 969 |
+| Totaux des crédits ouverts |  |  | 6 651 487 073 | 1 799 984 672 | 8 451 471 745 | 6 651 487 073 | 1 601 640 216 | 8 253 127 289 |
+| Totaux des crédits consommés |  |  | 6 610 878 363 | 1 432 321 818 | 8 043 200 181 | 6 610 878 363 | 1 471 294 581 | 8 082 172 944 |
+| Crédits consommés - crédits ouverts |  |  | -40 608 710 | -367 662 854 | -408 271 564 | -40 608 710 | -130 345 635 | -170 954 345 |
 <!-- /tableau -->
 
 Total des autorisations de fongibilité asymétrique délivrées au programme : 39 346 769

@@ -14952,151 +14952,139 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p375-t224 pages=375-377 -->
+<!-- tableau id=p375-t224 pages=375-377 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Dissuasion |  | 2 415 487 104 | 2 415 487 104 |  | 1 900 743 819 | 1 900 743 819 |
-| + |  | 2 503 346 931 | 2 503 346 931 |  | 1 382 355 931 | 1 382 355 931 |
-| › 06.14 – Assurer la crédibilité technique de la dissuasion M51 |  | 498 415 865 | 498 415 865 |  | 530 372 026 | 530 372 026 |
-| + |  | 1 987 825 658 | 1 987 825 658 |  | 497 100 364 | 497 100 364 |
-| › 06.15 – Assurer la crédibilité technique de la dissuasion SNLE NG : adaptation |  |  |  |  | 180 357 579 | 180 357 579 |
-| + |  | 34 946 932 | 34 946 932 |  | 179 382 980 | 179 382 980 |
-| › M51 |  |  |  |  |  |  |
-| › 06.17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne |  | 34 300 000 | 34 300 000 |  | 10 854 695 | 10 854 695 |
-| + |  | 37 989 183 | 37 989 183 |  | 3 451 257 | 3 451 257 |
-| › portée amélioré (ASMPA) |  |  |  |  |  |  |
-| › 06.18 – Assurer la crédibilité technique de la dissuasion Simulation |  | 561 990 984 | 561 990 984 |  | 50 000 000 | 50 000 000 |
-| + |  | -334 004 844 | -334 004 844 |  | -126 181 156 | -126 181 156 |
-| › 06.19 – Assurer la crédibilité technique de la dissuasion - Autres opérations |  | 653 297 316 | 653 297 316 |  | 313 453 327 | 313 453 327 |
-| + |  | 172 719 288 | 172 719 288 |  | 142 412 689 | 142 412 689 |
-| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion - |  | 259 150 519 | 259 150 519 |  | 626 446 820 | 626 446 820 |
-| + |  | 506 509 012 | 506 509 012 |  | 552 224 504 | 552 224 504 |
-| › soutien et mise en oeuvre des forces |  |  |  |  |  |  |
-| › - toutes opérations |  |  |  |  |  |  |
-| › 06.23 – Assurer la crédibilité technique de la posture - toutes opérations |  | 408 332 420 | 408 332 420 |  | 189 259 372 | 189 259 372 |
-| + |  | 97 361 702 | 97 361 702 |  | 133 965 293 | 133 965 293 |
-| 07 – Commandement et maîtrise de l'information |  | 1 597 265 813 | 1 635 589 125 |  | 1 275 958 927 | 1 314 282 239 |
-| + |  | 1 197 841 309 | 1 197 841 309 |  | 1 151 979 503 | 1 151 979 503 |
-| 07.24 – Commander et conduire - |  | 213 320 000 | 213 320 000 |  | 172 262 622 | 172 262 622 |
-| Système de commandement et de conduite des opérations aériennes |  | 489 759 414 | 489 759 414 |  | 115 350 498 | 115 350 498 |
-| (SCCOA) |  |  |  |  |  |  |
-| 07.25 – Commander et conduire - |  | 3 430 000 | 3 430 000 |  | 60 806 034 | 60 806 034 |
-| Système d'information TERRE |  | 61 543 029 | 61 543 029 |  | 56 658 613 | 56 658 613 |
-| 07.27 – Commander et conduire - |  | 40 000 000 | 40 000 000 |  | 38 085 340 | 38 085 340 |
-| Données numériques géographiques et 3D (DNG 3D) |  | 8 866 835 | 8 866 835 |  | 35 071 921 | 35 071 921 |
-| 07.28 – Commander et conduire - Autres opérations |  | 164 014 | 37 737 326 |  | 53 404 667 | 90 977 979 |
-| + |  | 46 019 496 | 46 019 496 |  | 52 845 956 | 52 845 956 |
-| 07.29 – Commander et conduire - |  | 347 000 000 | 347 000 000 |  | 93 656 257 | 93 656 257 |
-| Système d'information des armées |  | 71 055 627 | 71 055 627 |  | 84 846 226 | 84 846 226 |
-| (SIA) |  |  |  |  |  |  |
-| 07.32 – Communiquer - SYRACUSE III |  | 68 845 000 | 68 845 000 |  | 105 515 035 | 105 515 035 |
-| + |  | 90 974 037 | 90 974 037 |  | 103 792 930 | 103 792 930 |
-| 07.33 – Communiquer - Moyen d'élongation pour les |  | 5 880 000 | 5 880 000 |  | 21 609 695 | 21 609 695 |
-| + |  | 19 370 105 | 19 370 105 |  | 16 135 667 | 16 135 667 |
-| communications HF interarmées et |  |  |  |  |  |  |
-| OTAN en réseau (MELCHIOR) |  |  |  |  |  |  |
-| 07.35 – Communiquer - Autres opérations |  | 461 629 000 | 461 629 000 |  | 271 202 783 | 271 202 783 |
-| + |  | 362 917 834 | 362 917 834 |  | 298 216 204 | 298 216 204 |
-| 07.36 – Communiquer - CONTACT |  |  |  |  | 75 674 075 | 75 674 075 |
-| + |  | 42 625 275 | 42 625 275 |  | 108 313 025 | 108 313 025 |
-| 07.39 – Renseigner, surveiller, acquérir et reconnaître - Autres opérations |  | 456 997 799 | 457 747 799 |  | 361 431 519 | 362 181 519 |
-| + |  | 144 287 141 | 144 287 141 |  | 179 065 164 | 179 065 164 |
-| 07.40 – Renseigner, surveiller, acquérir et reconnaître - MUSIS |  | -170 077 047 | -170 077 047 |  | 71 580 312 | 71 580 312 |
-| 07.41 – Déploiement des Services de |  |  |  |  | 8 380 704 | 8 380 704 |
-| Communicaton t architecture des réseaux de télécommunications sécurisées (DESCARTES)(nouveau) |  | 16 443 364 | 16 443 364 |  | 1 325 665 | 1 325 665 |
-| 07.42 – Capacité de Renseignement |  |  |  |  | 13 930 196 | 13 930 196 |
-| Electromagnétique Spatiale (CERES) |  | 14 056 199 | 14 056 199 |  | 28 777 322 | 28 777 322 |
-| (nouveau) |  |  |  |  |  |  |
-| 08 – Projection - mobilité - soutien |  | 1 703 251 748 | 1 703 771 748 |  | 925 599 966 | 926 119 966 |
-| + |  | 1 081 512 186 | 1 081 512 186 |  | 790 559 858 | 790 559 858 |
-| 08.42 – Projeter les forces - Avion de transport futur (A400M) |  | 319 200 000 | 319 200 000 |  | 381 824 539 | 381 824 539 |
-| + |  | 343 682 513 | 343 682 513 |  | 250 068 213 | 250 068 213 |
-| 08.43 – Projeter les forces - Autres opérations |  | 46 720 000 | 46 720 000 |  | 62 436 219 | 62 436 219 |
-| + |  | 47 638 690 | 47 638 690 |  | 46 798 411 | 46 798 411 |
-| 08.46 – Assurer la mobilité - Rénovation |  |  |  |  | 28 406 930 | 28 406 930 |
-| Cougar |  | 11 168 248 | 11 168 248 |  | 22 308 745 | 22 308 745 |
-| 08.47 – Assurer la mobilité - Hélicoptère |  | 784 969 159 | 784 969 159 |  | 281 281 721 | 281 281 721 |
-| NH 90 |  | 135 971 751 | 135 971 751 |  | 322 881 045 | 322 881 045 |
-| 08.48 – Assurer la mobilité - Autres opérations |  | 55 998 094 | 55 998 094 |  | 45 288 591 | 45 288 591 |
-| + |  | 31 043 443 | 31 043 443 |  | 30 722 092 | 30 722 092 |
-| 08.51 – Maintenir le potentiel ami et autre |  | 110 700 000 | 110 700 000 |  | 62 434 147 | 62 434 147 |
-| - Porteur polyvalent terrestre (PPT) |  | 88 089 333 | 88 089 333 |  | 81 064 029 | 81 064 029 |
-| 08.53 – Maintenir le potentiel ami et autre |  | 25 664 495 | 26 184 495 |  | 37 996 403 | 38 516 403 |
-| - Autres opérations |  | 25 316 289 | 25 316 289 |  | 36 717 323 | 36 717 323 |
-| 08.55 – Multi-Role transport Tanker (MRTT)(nouveau) |  | 360 000 000 | 360 000 000 |  | 25 931 416 | 25 931 416 |
-| + |  | 398 601 919 | 398 601 919 |  | 0 | 0 |
-| 09 – Engagement et combat |  | 3 868 641 316 | 3 868 941 316 |  | 3 695 338 909 | 3 695 638 909 |
-| + |  | 4 420 341 902 | 4 420 341 902 |  | 3 889 721 043 | 3 889 721 043 |
-| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) |  |  |  |  | 181 690 424 | 181 690 424 |
-| + |  | -35 762 812 | -35 762 812 |  | 41 601 090 | 41 601 090 |
-| 09.58 – Frapper à distance - Armement air-sol modulaire (AASM) |  |  |  |  | 37 731 829 | 37 731 829 |
-| + |  | 8 183 166 | 8 183 166 |  | 32 118 238 | 32 118 238 |
-| 09.59 – Frapper à distance - RAFALE |  | 183 969 361 | 183 969 361 |  | 1 018 970 168 | 1 018 970 168 |
-| + |  | 418 176 808 | 418 176 808 |  | 1 017 433 502 | 1 017 433 502 |
-| 09.61 – Frapper à distance - Autres opérations |  | 301 554 932 | 301 554 932 |  | 240 270 684 | 240 270 684 |
-| + |  | 250 954 382 | 250 954 382 |  | 213 951 600 | 213 951 600 |
-| 09.65 – Opérer en milieu hostile - |  |  |  |  | 123 591 429 | 123 591 429 |
-| Fantassin à équipement et liaisons intégrés (FELIN) |  | 64 533 554 | 64 533 554 |  | 152 441 556 | 152 441 556 |
-| 09.66 – Opérer en milieu hostile - |  | 191 500 000 | 191 500 000 |  | 220 136 265 | 220 136 265 |
-| Véhicule blindé de combat d'infanterie (VBCI) |  | 98 060 701 | 98 060 701 |  | 147 703 293 | 147 703 293 |
-| 09.68 – Opérer en milieu hostile - |  | 74 489 176 | 74 489 176 |  | 207 024 517 | 207 024 517 |
-| Hélicoptère HAP/HAD TIGRE |  | 17 894 164 | 17 894 164 |  | 162 709 467 | 162 709 467 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) |  | 185 000 000 | 185 000 000 |  | 47 790 416 | 47 790 416 |
-| + |  | 79 692 016 | 79 692 016 |  | 40 962 697 | 40 962 697 |
-| 09.70 – Opérer en milieu hostile - Torpille |  |  |  |  | 7 934 304 | 7 934 304 |
-| MU 90 |  | 29 851 | 29 851 |  | 710 252 | 710 252 |
-| 09.71 – Opérer en milieu hostile - |  |  |  |  | 33 009 947 | 33 009 947 |
-| Evolution Exocet |  | -28 860 555 | -28 860 555 |  | 29 675 228 | 29 675 228 |
-| 09.73 – Opérer en milieu hostile - |  |  |  |  | 461 760 113 | 461 760 113 |
-| Frégates multi-missions (FREMM) |  | 738 241 350 | 738 241 350 |  | 877 720 203 | 877 720 203 |
-| 09.74 – Opérer en milieu hostile - SNA |  | 1 754 000 000 | 1 754 000 000 |  | 572 937 573 | 572 937 573 |
-| Barracuda |  | 1 356 272 864 | 1 356 272 864 |  | 709 434 674 | 709 434 674 |
-| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des |  | 721 127 847 | 721 427 847 |  | 504 177 522 | 504 477 522 |
-| + |  | 695 856 503 | 695 856 503 |  | 443 859 849 | 443 859 849 |
-| opérations spéciales |  |  |  |  |  |  |
-| 09.77 – Opérer en milieu hostile - |  | 457 000 000 | 457 000 000 |  | 20 544 090 | 20 544 090 |
-| SCORPION |  | 754 001 279 | 754 001 279 |  | 3 676 764 | 3 676 764 |
-| 09.87 – Opérer en milieu hostile - Armement individuel du fantassin (AIF) |  |  |  |  |  |  |
-| 09.88 – Missile Moyenne Portée (MMP) (nouveau) |  |  |  |  | 17 769 628 | 17 769 628 |
-| + |  | 3 068 631 | 3 068 631 |  | 15 722 630 | 15 722 630 |
-| 09.89 – Système de lutte anti-mines marines futur (SLAMF)(nouveau) |  |  |  |  |  |  |
-| 10 – Protection et sauvegarde |  | 453 564 500 | 459 762 500 |  | 336 773 667 | 342 971 667 |
-| + |  | 141 415 833 | 141 415 833 |  | 272 967 042 | 272 967 042 |
-| 10.79 – Assurer la sûreté des approches - |  | 94 164 838 | 100 362 838 |  | 111 415 299 | 117 613 299 |
-| Autres opérations et assurer la sécurité de l'Etat, de la nation et des citoyens |  | 30 461 293 | 30 461 293 |  | 84 682 803 | 84 682 803 |
-| 10.80 – Assurer la sûreté des approches - Alerte avancée |  |  |  |  |  |  |
-| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol- |  | 250 600 000 | 250 600 000 |  | 81 569 066 | 81 569 066 |
-| + |  | 65 475 437 | 65 475 437 |  | 95 015 242 | 95 015 242 |
-| air futurs (FSAF) |  |  |  |  |  |  |
-| 10.83 – Assurer la protection des forces et des sites - Rénovation à mi-vie |  |  |  |  | 14 974 219 | 14 974 219 |
-| + |  | -31 576 930 | -31 576 930 |  | 17 165 192 | 17 165 192 |
-| MISTRAL |  |  |  |  |  |  |
-| 10.86 – Assurer la protection des forces et des sites - Autres opérations et |  | 108 799 662 | 108 799 662 |  | 128 815 083 | 128 815 083 |
-| + |  | 77 056 033 | 77 056 033 |  | 76 103 805 | 76 103 805 |
-| assurer la protection de l'homme |  |  |  |  |  |  |
-| 11 – Préparation et conduite des opérations d'armement | 1 919 929 017 | 223 556 403 | 2 189 885 420 | 1 919 929 017 | 223 556 403 | 2 189 885 420 |
-| + | 1 917 611 874 | 256 634 434 | 2 174 246 308 | 1 917 611 874 | 256 919 148 | 2 174 531 022 |
-| 11.89 – Soutien DGA et subvention au | 1 798 010 396 | 76 847 399 | 1 921 257 795 | 1 798 010 396 | 91 632 598 | 1 936 042 994 |
-| FSPOEIE | 1 807 199 351 | 127 126 510 | 1 934 325 861 | 1 807 199 351 | 134 256 994 | 1 941 456 345 |
-| 11.90 – Investissements pour les opérations d'armement |  | 139 953 625 | 139 953 625 |  | 125 168 426 | 125 168 426 |
-| + |  | 123 583 282 | 123 583 282 |  | 116 952 209 | 116 952 209 |
-| 11.91 – Soutien DGA autres programmes | 82 603 | 7 | 82 610 | 82 603 | 216 | 82 819 |
-| 11.93 – Soutien - Expérimentation Terre | 48 083 289 | 4 227 392 | 52 310 681 | 48 083 289 | 4 227 392 | 52 310 681 |
-| + | 46 199 671 | 3 522 865 | 49 722 536 | 46 199 671 | 3 474 430 | 49 674 101 |
-| 11.94 – Soutien - Expérimentation Marine | 18 044 534 | 1 186 988 | 19 231 522 | 18 044 534 | 1 186 988 | 19 231 522 |
-| + | 16 600 086 | 1 188 884 | 17 788 970 | 16 600 086 | 1 109 776 | 17 709 862 |
-| 11.95 – Soutien - Expérimentation Air | 55 790 798 | 1 340 999 | 57 131 797 | 55 790 798 | 1 340 999 | 57 131 797 |
-| + | 47 530 163 | 1 212 886 | 48 743 049 | 47 530 163 | 1 125 523 | 48 655 686 |
-| 12 – Parts étrangères et programmes civils |  | 10 467 846 | 10 467 846 |  | 10 093 651 | 10 093 651 |
-| 12.96 – Parts étrangères |  | -387 484 | -387 484 |  | 771 558 | 771 558 |
-| 12.97 – Programmes civils |  | 10 855 330 | 10 855 330 |  | 9 322 093 | 9 322 093 |
-| Total des crédits prévus en LFI | 1 919 929 017 | 10 261 766 884 | 12 273 437 213 | 1 919 929 017 | 8 357 971 691 | 10 369 642 020 |
-| Ouvertures / annulations y.c. FDC et ADP | \+1 157 600 | \+7 095 897 079 | \+7 097 054 679 | \+1 157 600 | -539 818 228 | -538 660 628 |
-| Total des crédits ouverts | 1 921 086 617 | 17 357 663 963 | 19 278 750 580 | 1 921 086 617 | 7 818 153 463 | 9 739 240 080 |
-| Total des crédits consommés | 1 917 611 874 | 9 611 560 441 | 11 529 172 315 | 1 917 611 874 | 7 754 596 176 | 9 672 208 050 |
-| Crédits ouverts - crédits consommés | \+3 474 743 | \+7 746 103 522 | \+7 749 578 265 | \+3 474 743 | \+63 557 287 | \+67 032 030 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Dissuasion | Prévision LFI |  | 2 415 487 104 | 2 415 487 104 |  | 1 900 743 819 | 1 900 743 819 |
+| + | Consommation |  | 2 503 346 931 | 2 503 346 931 |  | 1 382 355 931 | 1 382 355 931 |
+| › 06.14 – Assurer la crédibilité technique de la dissuasion M51 | Prévision LFI |  | 498 415 865 | 498 415 865 |  | 530 372 026 | 530 372 026 |
+| + | Consommation |  | 1 987 825 658 | 1 987 825 658 |  | 497 100 364 | 497 100 364 |
+| › 06.15 – Assurer la crédibilité technique de la dissuasion SNLE NG : adaptation | Prévision LFI |  |  |  |  | 180 357 579 | 180 357 579 |
+| + | Consommation |  | 34 946 932 | 34 946 932 |  | 179 382 980 | 179 382 980 |
+| › M51 |  |  |  |  |  |  |  |
+| › 06.17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) | Prévision LFI |  | 34 300 000 | 34 300 000 |  | 10 854 695 | 10 854 695 |
+| + | Consommation |  | 37 989 183 | 37 989 183 |  | 3 451 257 | 3 451 257 |
+| › 06.18 – Assurer la crédibilité technique de la dissuasion Simulation | Prévision LFI |  | 561 990 984 | 561 990 984 |  | 50 000 000 | 50 000 000 |
+| + | Consommation |  | -334 004 844 | -334 004 844 |  | -126 181 156 | -126 181 156 |
+| › 06.19 – Assurer la crédibilité technique de la dissuasion - Autres opérations | Prévision LFI |  | 653 297 316 | 653 297 316 |  | 313 453 327 | 313 453 327 |
+| + | Consommation |  | 172 719 288 | 172 719 288 |  | 142 412 689 | 142 412 689 |
+| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en oeuvre des forces - toutes opérations | Prévision LFI |  | 259 150 519 | 259 150 519 |  | 626 446 820 | 626 446 820 |
+| + | Consommation |  | 506 509 012 | 506 509 012 |  | 552 224 504 | 552 224 504 |
+| › 06.23 – Assurer la crédibilité technique de la posture - toutes opérations | Prévision LFI |  | 408 332 420 | 408 332 420 |  | 189 259 372 | 189 259 372 |
+| + | Consommation |  | 97 361 702 | 97 361 702 |  | 133 965 293 | 133 965 293 |
+| 07 – Commandement et maîtrise de l'information | Prévision LFI |  | 1 597 265 813 | 1 635 589 125 |  | 1 275 958 927 | 1 314 282 239 |
+| + | Consommation |  | 1 197 841 309 | 1 197 841 309 |  | 1 151 979 503 | 1 151 979 503 |
+| 07.24 – Commander et conduire - | Prévision LFI |  | 213 320 000 | 213 320 000 |  | 172 262 622 | 172 262 622 |
+| Système de commandement et de conduite des opérations aériennes (SCCOA) | Prévision LFI |  | 489 759 414 | 489 759 414 |  | 115 350 498 | 115 350 498 |
+| 07.25 – Commander et conduire - | Prévision LFI |  | 3 430 000 | 3 430 000 |  | 60 806 034 | 60 806 034 |
+| Système d'information TERRE | Prévision LFI |  | 61 543 029 | 61 543 029 |  | 56 658 613 | 56 658 613 |
+| 07.27 – Commander et conduire - | Prévision LFI |  | 40 000 000 | 40 000 000 |  | 38 085 340 | 38 085 340 |
+| Données numériques géographiques et 3D (DNG 3D) | Prévision LFI |  | 8 866 835 | 8 866 835 |  | 35 071 921 | 35 071 921 |
+| 07.28 – Commander et conduire - Autres opérations | Prévision LFI |  | 164 014 | 37 737 326 |  | 53 404 667 | 90 977 979 |
+| + | Consommation |  | 46 019 496 | 46 019 496 |  | 52 845 956 | 52 845 956 |
+| 07.29 – Commander et conduire - | Prévision LFI |  | 347 000 000 | 347 000 000 |  | 93 656 257 | 93 656 257 |
+| Système d'information des armées (SIA) | Prévision LFI |  | 71 055 627 | 71 055 627 |  | 84 846 226 | 84 846 226 |
+| 07.32 – Communiquer - SYRACUSE III | Prévision LFI |  | 68 845 000 | 68 845 000 |  | 105 515 035 | 105 515 035 |
+| + | Consommation |  | 90 974 037 | 90 974 037 |  | 103 792 930 | 103 792 930 |
+| 07.33 – Communiquer - Moyen d'élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) | Prévision LFI |  | 5 880 000 | 5 880 000 |  | 21 609 695 | 21 609 695 |
+| + | Consommation |  | 19 370 105 | 19 370 105 |  | 16 135 667 | 16 135 667 |
+| 07.35 – Communiquer - Autres opérations | Prévision LFI |  | 461 629 000 | 461 629 000 |  | 271 202 783 | 271 202 783 |
+| + | Consommation |  | 362 917 834 | 362 917 834 |  | 298 216 204 | 298 216 204 |
+| 07.36 – Communiquer - CONTACT | Prévision LFI |  |  |  |  | 75 674 075 | 75 674 075 |
+| + | Consommation |  | 42 625 275 | 42 625 275 |  | 108 313 025 | 108 313 025 |
+| 07.39 – Renseigner, surveiller, acquérir et reconnaître - Autres opérations | Prévision LFI |  | 456 997 799 | 457 747 799 |  | 361 431 519 | 362 181 519 |
+| + | Consommation |  | 144 287 141 | 144 287 141 |  | 179 065 164 | 179 065 164 |
+| 07.40 – Renseigner, surveiller, acquérir et reconnaître - MUSIS | Consommation |  | -170 077 047 | -170 077 047 |  | 71 580 312 | 71 580 312 |
+| 07.41 – Déploiement des Services de | Prévision LFI |  |  |  |  | 8 380 704 | 8 380 704 |
+| Communicaton t architecture des réseaux de télécommunications sécurisées (DESCARTES)(nouveau) | Prévision LFI |  | 16 443 364 | 16 443 364 |  | 1 325 665 | 1 325 665 |
+| 07.42 – Capacité de Renseignement | Prévision LFI |  |  |  |  | 13 930 196 | 13 930 196 |
+| Electromagnétique Spatiale (CERES) (nouveau) | Prévision LFI |  | 14 056 199 | 14 056 199 |  | 28 777 322 | 28 777 322 |
+| 08 – Projection - mobilité - soutien | Prévision LFI |  | 1 703 251 748 | 1 703 771 748 |  | 925 599 966 | 926 119 966 |
+| + | Consommation |  | 1 081 512 186 | 1 081 512 186 |  | 790 559 858 | 790 559 858 |
+| 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI |  | 319 200 000 | 319 200 000 |  | 381 824 539 | 381 824 539 |
+| + | Consommation |  | 343 682 513 | 343 682 513 |  | 250 068 213 | 250 068 213 |
+| 08.43 – Projeter les forces - Autres opérations | Prévision LFI |  | 46 720 000 | 46 720 000 |  | 62 436 219 | 62 436 219 |
+| + | Consommation |  | 47 638 690 | 47 638 690 |  | 46 798 411 | 46 798 411 |
+| 08.46 – Assurer la mobilité - Rénovation | Prévision LFI |  |  |  |  | 28 406 930 | 28 406 930 |
+| Cougar | Prévision LFI |  | 11 168 248 | 11 168 248 |  | 22 308 745 | 22 308 745 |
+| 08.47 – Assurer la mobilité - Hélicoptère | Prévision LFI |  | 784 969 159 | 784 969 159 |  | 281 281 721 | 281 281 721 |
+| NH 90 | Prévision LFI |  | 135 971 751 | 135 971 751 |  | 322 881 045 | 322 881 045 |
+| 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI |  | 55 998 094 | 55 998 094 |  | 45 288 591 | 45 288 591 |
+| + | Consommation |  | 31 043 443 | 31 043 443 |  | 30 722 092 | 30 722 092 |
+| 08.51 – Maintenir le potentiel ami et autre | Prévision LFI |  | 110 700 000 | 110 700 000 |  | 62 434 147 | 62 434 147 |
+| - Porteur polyvalent terrestre (PPT) | Prévision LFI |  | 88 089 333 | 88 089 333 |  | 81 064 029 | 81 064 029 |
+| 08.53 – Maintenir le potentiel ami et autre | Prévision LFI |  | 25 664 495 | 26 184 495 |  | 37 996 403 | 38 516 403 |
+| - Autres opérations | Prévision LFI |  | 25 316 289 | 25 316 289 |  | 36 717 323 | 36 717 323 |
+| 08.55 – Multi-Role transport Tanker (MRTT)(nouveau) | Prévision LFI |  | 360 000 000 | 360 000 000 |  | 25 931 416 | 25 931 416 |
+| + | Consommation |  | 398 601 919 | 398 601 919 |  | 0 | 0 |
+| 09 – Engagement et combat | Prévision LFI |  | 3 868 641 316 | 3 868 941 316 |  | 3 695 338 909 | 3 695 638 909 |
+| + | Consommation |  | 4 420 341 902 | 4 420 341 902 |  | 3 889 721 043 | 3 889 721 043 |
+| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI |  |  |  |  | 181 690 424 | 181 690 424 |
+| + | Consommation |  | -35 762 812 | -35 762 812 |  | 41 601 090 | 41 601 090 |
+| 09.58 – Frapper à distance - Armement air-sol modulaire (AASM) | Prévision LFI |  |  |  |  | 37 731 829 | 37 731 829 |
+| + | Consommation |  | 8 183 166 | 8 183 166 |  | 32 118 238 | 32 118 238 |
+| 09.59 – Frapper à distance - RAFALE | Prévision LFI |  | 183 969 361 | 183 969 361 |  | 1 018 970 168 | 1 018 970 168 |
+| + | Consommation |  | 418 176 808 | 418 176 808 |  | 1 017 433 502 | 1 017 433 502 |
+| 09.61 – Frapper à distance - Autres opérations | Prévision LFI |  | 301 554 932 | 301 554 932 |  | 240 270 684 | 240 270 684 |
+| + | Consommation |  | 250 954 382 | 250 954 382 |  | 213 951 600 | 213 951 600 |
+| 09.65 – Opérer en milieu hostile - | Prévision LFI |  |  |  |  | 123 591 429 | 123 591 429 |
+| Fantassin à équipement et liaisons intégrés (FELIN) | Prévision LFI |  | 64 533 554 | 64 533 554 |  | 152 441 556 | 152 441 556 |
+| 09.66 – Opérer en milieu hostile - | Prévision LFI |  | 191 500 000 | 191 500 000 |  | 220 136 265 | 220 136 265 |
+| Véhicule blindé de combat d'infanterie (VBCI) | Prévision LFI |  | 98 060 701 | 98 060 701 |  | 147 703 293 | 147 703 293 |
+| 09.68 – Opérer en milieu hostile - | Prévision LFI |  | 74 489 176 | 74 489 176 |  | 207 024 517 | 207 024 517 |
+| Hélicoptère HAP/HAD TIGRE | Prévision LFI |  | 17 894 164 | 17 894 164 |  | 162 709 467 | 162 709 467 |
+| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI |  | 185 000 000 | 185 000 000 |  | 47 790 416 | 47 790 416 |
+| + | Consommation |  | 79 692 016 | 79 692 016 |  | 40 962 697 | 40 962 697 |
+| 09.70 – Opérer en milieu hostile - Torpille | Prévision LFI |  |  |  |  | 7 934 304 | 7 934 304 |
+| MU 90 | Prévision LFI |  | 29 851 | 29 851 |  | 710 252 | 710 252 |
+| 09.71 – Opérer en milieu hostile - | Prévision LFI |  |  |  |  | 33 009 947 | 33 009 947 |
+| Evolution Exocet | Prévision LFI |  | -28 860 555 | -28 860 555 |  | 29 675 228 | 29 675 228 |
+| 09.73 – Opérer en milieu hostile - | Prévision LFI |  |  |  |  | 461 760 113 | 461 760 113 |
+| Frégates multi-missions (FREMM) | Prévision LFI |  | 738 241 350 | 738 241 350 |  | 877 720 203 | 877 720 203 |
+| 09.74 – Opérer en milieu hostile - SNA | Prévision LFI |  | 1 754 000 000 | 1 754 000 000 |  | 572 937 573 | 572 937 573 |
+| Barracuda | Prévision LFI |  | 1 356 272 864 | 1 356 272 864 |  | 709 434 674 | 709 434 674 |
+| 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI |  | 721 127 847 | 721 427 847 |  | 504 177 522 | 504 477 522 |
+| + | Consommation |  | 695 856 503 | 695 856 503 |  | 443 859 849 | 443 859 849 |
+| 09.77 – Opérer en milieu hostile - | Prévision LFI |  | 457 000 000 | 457 000 000 |  | 20 544 090 | 20 544 090 |
+| SCORPION | Prévision LFI |  | 754 001 279 | 754 001 279 |  | 3 676 764 | 3 676 764 |
+| 09.87 – Opérer en milieu hostile - Armement individuel du fantassin (AIF) |  |  |  |  |  |  |  |
+| 09.88 – Missile Moyenne Portée (MMP) (nouveau) | Prévision LFI |  |  |  |  | 17 769 628 | 17 769 628 |
+| + | Consommation |  | 3 068 631 | 3 068 631 |  | 15 722 630 | 15 722 630 |
+| 09.89 – Système de lutte anti-mines marines futur (SLAMF)(nouveau) |  |  |  |  |  |  |  |
+| 10 – Protection et sauvegarde | Prévision LFI |  | 453 564 500 | 459 762 500 |  | 336 773 667 | 342 971 667 |
+| + | Consommation |  | 141 415 833 | 141 415 833 |  | 272 967 042 | 272 967 042 |
+| 10.79 – Assurer la sûreté des approches - | Prévision LFI |  | 94 164 838 | 100 362 838 |  | 111 415 299 | 117 613 299 |
+| Autres opérations et assurer la sécurité de l'Etat, de la nation et des citoyens | Prévision LFI |  | 30 461 293 | 30 461 293 |  | 84 682 803 | 84 682 803 |
+| 10.80 – Assurer la sûreté des approches - Alerte avancée |  |  |  |  |  |  |  |
+| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI |  | 250 600 000 | 250 600 000 |  | 81 569 066 | 81 569 066 |
+| + | Consommation |  | 65 475 437 | 65 475 437 |  | 95 015 242 | 95 015 242 |
+| 10.83 – Assurer la protection des forces et des sites - Rénovation à mi-vie MISTRAL | Prévision LFI |  |  |  |  | 14 974 219 | 14 974 219 |
+| + | Consommation |  | -31 576 930 | -31 576 930 |  | 17 165 192 | 17 165 192 |
+| 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI |  | 108 799 662 | 108 799 662 |  | 128 815 083 | 128 815 083 |
+| + | Consommation |  | 77 056 033 | 77 056 033 |  | 76 103 805 | 76 103 805 |
+| 11 – Préparation et conduite des opérations d'armement | Prévision LFI | 1 919 929 017 | 223 556 403 | 2 189 885 420 | 1 919 929 017 | 223 556 403 | 2 189 885 420 |
+| + | Consommation | 1 917 611 874 | 256 634 434 | 2 174 246 308 | 1 917 611 874 | 256 919 148 | 2 174 531 022 |
+| 11.89 – Soutien DGA et subvention au | Prévision LFI | 1 798 010 396 | 76 847 399 | 1 921 257 795 | 1 798 010 396 | 91 632 598 | 1 936 042 994 |
+| FSPOEIE | Prévision LFI | 1 807 199 351 | 127 126 510 | 1 934 325 861 | 1 807 199 351 | 134 256 994 | 1 941 456 345 |
+| 11.90 – Investissements pour les opérations d'armement | Prévision LFI |  | 139 953 625 | 139 953 625 |  | 125 168 426 | 125 168 426 |
+| + | Consommation |  | 123 583 282 | 123 583 282 |  | 116 952 209 | 116 952 209 |
+| 11.91 – Soutien DGA autres programmes | Consommation | 82 603 | 7 | 82 610 | 82 603 | 216 | 82 819 |
+| 11.93 – Soutien - Expérimentation Terre | Prévision LFI | 48 083 289 | 4 227 392 | 52 310 681 | 48 083 289 | 4 227 392 | 52 310 681 |
+| + | Consommation | 46 199 671 | 3 522 865 | 49 722 536 | 46 199 671 | 3 474 430 | 49 674 101 |
+| 11.94 – Soutien - Expérimentation Marine | Prévision LFI | 18 044 534 | 1 186 988 | 19 231 522 | 18 044 534 | 1 186 988 | 19 231 522 |
+| + | Consommation | 16 600 086 | 1 188 884 | 17 788 970 | 16 600 086 | 1 109 776 | 17 709 862 |
+| 11.95 – Soutien - Expérimentation Air | Prévision LFI | 55 790 798 | 1 340 999 | 57 131 797 | 55 790 798 | 1 340 999 | 57 131 797 |
+| + | Consommation | 47 530 163 | 1 212 886 | 48 743 049 | 47 530 163 | 1 125 523 | 48 655 686 |
+| 12 – Parts étrangères et programmes civils | Consommation |  | 10 467 846 | 10 467 846 |  | 10 093 651 | 10 093 651 |
+| 12.96 – Parts étrangères | Consommation |  | -387 484 | -387 484 |  | 771 558 | 771 558 |
+| 12.97 – Programmes civils | Consommation |  | 10 855 330 | 10 855 330 |  | 9 322 093 | 9 322 093 |
+| Total des crédits prévus en LFI |  | 1 919 929 017 | 10 261 766 884 | 12 273 437 213 | 1 919 929 017 | 8 357 971 691 | 10 369 642 020 |
+| Ouvertures / annulations y.c. FDC et ADP | Prévision LFI | \+1 157 600 | \+7 095 897 079 | \+7 097 054 679 | \+1 157 600 | -539 818 228 | -538 660 628 |
+| Total des crédits ouverts | Prévision LFI | 1 921 086 617 | 17 357 663 963 | 19 278 750 580 | 1 921 086 617 | 7 818 153 463 | 9 739 240 080 |
+| Total des crédits consommés |  | 1 917 611 874 | 9 611 560 441 | 11 529 172 315 | 1 917 611 874 | 7 754 596 176 | 9 672 208 050 |
+| Crédits ouverts - crédits consommés | Prévision LFI | \+3 474 743 | \+7 746 103 522 | \+7 749 578 265 | \+3 474 743 | \+63 557 287 | \+67 032 030 |
 <!-- /tableau -->
 
 <!-- p. 377 -->

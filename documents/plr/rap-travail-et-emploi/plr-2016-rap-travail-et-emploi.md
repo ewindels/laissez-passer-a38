@@ -3026,19 +3026,19 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p085-t610 pages=85 unite="(en milliers d’euros)" -->
+<!-- tableau id=p085-t610 pages=85 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| "Destination 1 RECOUVREMENTS CS" | 1 184 | 1 654 | 1 476 |  |  | 216 | 216 | 3 054 | 2 876 |
-| + | 1 100 | 1 125 | 600 |  |  | 216 | 50 | 2 441 | 1 750 |
-| "Destination 2 FINANCEMENT |  |  |  | 2 618 200 | 2 618 200 |  |  | 2 618 200 | 2 618 200 |
-| ALLOCATIONS" |  |  |  | 2 985 410 | 2 967 930 |  |  | 2 985 410 | 2 967 930 |
-| "Destination 3 VERSEMENT FNSA" |  |  |  | 205 000 | 205 000 |  |  | 205 000 | 205 000 |
-| + |  |  |  | 219 250 | 219 250 |  |  | 219 250 | 219 250 |
-| Budget initial 2016 | 1 184 | 1 654 | 1 476 | 2 823 200 | 2 823 200 | 216 | 216 | 2 826 254 | 2 826 076 |
-| Compte financier 2016 (1) | 1 100 | 1 125 | 600 | 3 204 660 | 3 187 180 | 216 | 50 | 3 207 101 | 3 188 930 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| "Destination 1 RECOUVREMENTS CS" | Budget initial 2016 | 1 184 | 1 654 | 1 476 |  |  | 216 | 216 | 3 054 | 2 876 |
+| + | Compte de résultat 2016 (1) | 1 100 | 1 125 | 600 |  |  | 216 | 50 | 2 441 | 1 750 |
+| "Destination 2 FINANCEMENT |  |  |  |  | 2 618 200 | 2 618 200 |  |  | 2 618 200 | 2 618 200 |
+| ALLOCATIONS" |  |  |  |  | 2 985 410 | 2 967 930 |  |  | 2 985 410 | 2 967 930 |
+| "Destination 3 VERSEMENT FNSA" | Budget initial 2016 |  |  |  | 205 000 | 205 000 |  |  | 205 000 | 205 000 |
+| + | Compte de résultat 2016 (1) |  |  |  | 219 250 | 219 250 |  |  | 219 250 | 219 250 |
+| Budget initial 2016 |  | 1 184 | 1 654 | 1 476 | 2 823 200 | 2 823 200 | 216 | 216 | 2 826 254 | 2 826 076 |
+| Compte financier 2016 (1) |  | 1 100 | 1 125 | 600 | 3 204 660 | 3 187 180 | 216 | 50 | 3 207 101 | 3 188 930 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

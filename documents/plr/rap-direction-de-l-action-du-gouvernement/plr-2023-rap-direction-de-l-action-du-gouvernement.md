@@ -3424,23 +3424,23 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p088-t544 pages=88 -->
+<!-- tableau id=p088-t544 pages=88 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Grande Chancellerie de la Légion d'Honneur | 5 | 344 | 0 | 0 | 0 | 0 |
-| + | 5 | 377 | 0 | 0 | 0 | 0 |
-| + | 4 | 343 | 0 | 0 | 0 | 0 |
-| IHEDN - Institut des hautes études de | 12 | 68 | 0 | 0 | 0 | 0 |
-| › Défense nationale | 12 | 71 | 0 | 0 | 0 | 0 |
-| + | 12 | 70 | 2 | 0 | 2 | 0 |
-| OFDT - Observatoire Français des Drogues et des Tendances addictives | 0 | 25 | 5 | 0 | 0 | 0 |
-| + | 0 | 30 | 0 | 0 | 0 | 7 |
-| + | 0 | 25 | 4 | 0 | 0 | 0 |
-| Total | 17 | 437 | 5 | 0 | 0 | 0 |
-| + | 17 | 478 | 0 | 0 | 0 | 7 |
-| + | 16 | 438 | 6 | 0 | 2 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Grande Chancellerie de la Légion d'Honneur | Réalisation 2022 | 5 | 344 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 5 | 377 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 4 | 343 | 0 | 0 | 0 | 0 |
+| IHEDN - Institut des hautes études de Défense nationale | Réalisation 2022 | 12 | 68 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 12 | 71 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 12 | 70 | 2 | 0 | 2 | 0 |
+| OFDT - Observatoire Français des Drogues et des Tendances addictives | Réalisation 2022 | 0 | 25 | 5 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 30 | 0 | 0 | 0 | 7 |
+| + | Réalisation 2023 | 0 | 25 | 4 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 17 | 437 | 5 | 0 | 0 | 0 |
+| + | Prévision 2023 | 17 | 478 | 0 | 0 | 0 | 7 |
+| + | Réalisation 2023 | 16 | 438 | 6 | 0 | 2 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->

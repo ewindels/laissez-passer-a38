@@ -1943,26 +1943,26 @@ Les dotations allouées aux opérateurs relevant du programme 219 sont détaill�
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p057-t323 pages=57 -->
+<!-- tableau id=p057-t323 pages=57 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANS - Agence nationale du sport | 0 | 66 | 4 | 4 | 0 | 0 |
-| + | 0 | 70 | 0 | 0 | 0 | 0 |
-| + | 0 | 69 | 8 | 7 | 0 | 0 |
-| Ecoles nationales des sports | 0 | 188 | 3 | 2 | 0 | 0 |
-| + | 0 | 193 | 6 | 6 | 0 | 0 |
-| + | 0 | 186 | 6 | 3 | 0 | 0 |
-| INSEP - Institut national du sport, de l'expertise et de la performance | 0 | 277 | 22 | 1 | 0 | 0 |
-| + | 0 | 282 | 27 | 6 | 0 | 0 |
-| + | 0 | 281 | 22 | 1 | 4 | 0 |
-| MNS - Musée national du sport | 0 | 21 | 4 | 0 | 0 | 0 |
-| + | 0 | 23 | 5 | 0 | 0 | 0 |
-| + | 0 | 21 | 5 | 0 | 0 | 0 |
-| Total | 0 | 552 | 33 | 7 | 0 | 0 |
-| + | 0 | 568 | 38 | 12 | 0 | 0 |
-| + | 0 | 557 | 41 | 11 | 4 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANS - Agence nationale du sport | Réalisation 2022 | 0 | 66 | 4 | 4 | 0 | 0 |
+| + | Prévision 2023 | 0 | 70 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 69 | 8 | 7 | 0 | 0 |
+| Ecoles nationales des sports | Réalisation 2022 | 0 | 188 | 3 | 2 | 0 | 0 |
+| + | Prévision 2023 | 0 | 193 | 6 | 6 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 186 | 6 | 3 | 0 | 0 |
+| INSEP - Institut national du sport, de l'expertise et de la performance | Réalisation 2022 | 0 | 277 | 22 | 1 | 0 | 0 |
+| + | Prévision 2023 | 0 | 282 | 27 | 6 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 281 | 22 | 1 | 4 | 0 |
+| MNS - Musée national du sport | Réalisation 2022 | 0 | 21 | 4 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 23 | 5 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 21 | 5 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 0 | 552 | 33 | 7 | 0 | 0 |
+| + | Prévision 2023 | 0 | 568 | 38 | 12 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 557 | 41 | 11 | 4 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->
@@ -4273,17 +4273,17 @@ Cet écart par rapport aux crédits ouverts en LFI 2023 s’explique essentielle
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p117-t180 pages=117 -->
+<!-- tableau id=p117-t180 pages=117 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ASC - Agence du service civique | 0 | 68 | 47 | 0 | 3 | 0 |
-| + | 0 | 69 | 48 | 0 | 4 | 0 |
-| + | 0 | 68 | 49 | 0 | 4 | 0 |
-| Total | 0 | 68 | 47 | 0 | 3 | 0 |
-| + | 0 | 69 | 48 | 0 | 4 | 0 |
-| + | 0 | 68 | 49 | 0 | 4 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ASC - Agence du service civique | Réalisation 2022 | 0 | 68 | 47 | 0 | 3 | 0 |
+| + | Prévision 2023 | 0 | 69 | 48 | 0 | 4 | 0 |
+| + | Réalisation 2023 | 0 | 68 | 49 | 0 | 4 | 0 |
+| Total | Réalisation 2022 | 0 | 68 | 47 | 0 | 3 | 0 |
+| + | Prévision 2023 | 0 | 69 | 48 | 0 | 4 | 0 |
+| + | Réalisation 2023 | 0 | 68 | 49 | 0 | 4 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 En 2023, les ETPT inscrits au titre des opérateurs pour le programme 163 sont tous destinés à l’Agence du service civique (ASC), opérateur unique du programme. Les autorisations d’emplois prévues au BI 2023 de l’opérateur étaient de 117 ETPT dont 69 emplois sous plafond et 48 emplois hors plafond se décomposant de la façon suivante :
 <!-- /tableau -->
@@ -5196,17 +5196,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p142-t603 pages=142 -->
+<!-- tableau id=p142-t603 pages=142 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| SOLIDEO - Société de livraison des équipements olympiques et paralympiques | 0 | 128 | 15 | 0 | 0 | 0 |
-| + | 0 | 139 | 0 | 0 | 0 | 0 |
-| + | 0 | 138 | 17 | 0 | 0 | 0 |
-| Total | 0 | 128 | 15 | 0 | 0 | 0 |
-| + | 0 | 139 | 0 | 0 | 0 | 0 |
-| + | 0 | 138 | 17 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SOLIDEO - Société de livraison des équipements olympiques et paralympiques | Réalisation 2022 | 0 | 128 | 15 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 139 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 138 | 17 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 0 | 128 | 15 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 139 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 138 | 17 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 Progressant au rythme de l’activité de la SOLIDEO et du planning des travaux relatifs aux ouvrages olympiques, le plafond d’ ETPT de l’établissement a régulièrement augmenté pour passer de 70 en 2019, à 90 en 2020, puis à 107 ETPT en 2021. La LFI 2022 a fixé le plafond d’emploi autorisé de la SOLIDEO à 131 ETPT.
 <!-- /tableau -->

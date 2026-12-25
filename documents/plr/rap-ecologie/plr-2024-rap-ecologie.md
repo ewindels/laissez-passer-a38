@@ -3759,26 +3759,26 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p096-t180 pages=96 -->
+<!-- tableau id=p096-t180 pages=96 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| EPSF - Etablissement public de sécurité ferroviaire | 0 | 99 | 0 | 0 | 0 | 0 |
-| + | 0 | 106 | 0 | 0 | 0 | 0 |
-| + | 0 | 102 | 0 | 0 | 0 | 0 |
-| AFITF - Agence de financement des infrastructures de transport de France | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| SGP - Société des Grands Projets | 0 | 988 | 47 | 0 | 47 | 0 |
-| + | 0 | 1 037 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 057 | 51 | 51 | 0 | 0 |
-| VNF - Voies navigables de France | 1 | 4 022 | 32 | 0 | 32 | 0 |
-| + | 0 | 4 028 | 40 | 0 | 40 | 0 |
-| + | 1 | 4 019 | 33 | 0 | 33 | 0 |
-| Total | 1 | 5 109 | 79 | 0 | 79 | 0 |
-| + | 0 | 5 171 | 40 | 0 | 40 | 0 |
-| + | 1 | 5 178 | 84 | 51 | 33 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EPSF - Etablissement public de sécurité ferroviaire | Réalisation 2023 | 0 | 99 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 106 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 102 | 0 | 0 | 0 | 0 |
+| AFITF - Agence de financement des infrastructures de transport de France | Réalisation 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| SGP - Société des Grands Projets | Réalisation 2023 | 0 | 988 | 47 | 0 | 47 | 0 |
+| + | Prévision 2024 | 0 | 1 037 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 1 057 | 51 | 51 | 0 | 0 |
+| VNF - Voies navigables de France | Réalisation 2023 | 1 | 4 022 | 32 | 0 | 32 | 0 |
+| + | Prévision 2024 | 0 | 4 028 | 40 | 0 | 40 | 0 |
+| + | Réalisation 2024 | 1 | 4 019 | 33 | 0 | 33 | 0 |
+| Total | Réalisation 2023 | 1 | 5 109 | 79 | 0 | 79 | 0 |
+| + | Prévision 2024 | 0 | 5 171 | 40 | 0 | 40 | 0 |
+| + | Réalisation 2024 | 1 | 5 178 | 84 | 51 | 33 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
@@ -6609,17 +6609,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p167-t505 pages=167 -->
+<!-- tableau id=p167-t505 pages=167 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENSM - Ecole nationale supérieure maritime | 0 | 236 | 3 | 0 | 0 | 0 |
-| + | 0 | 239 | 0 | 0 | 0 | 0 |
-| + | 0 | 229 | 6 | 0 | 4 | 0 |
-| Total | 0 | 236 | 3 | 0 | 0 | 0 |
-| + | 0 | 239 | 0 | 0 | 0 | 0 |
-| + | 0 | 229 | 6 | 0 | 4 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSM - Ecole nationale supérieure maritime | Réalisation 2023 | 0 | 236 | 3 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 239 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 229 | 6 | 0 | 4 | 0 |
+| Total | Réalisation 2023 | 0 | 236 | 3 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 239 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 229 | 6 | 0 | 4 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
@@ -8572,29 +8572,29 @@ Pour les parcs nationaux, en exécution ont été versés 10,1 M€ en AE et 8,5
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p219-t531 pages=219 -->
+<!-- tableau id=p219-t531 pages=219 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Agences de l'eau | 0 | 1 494 | 12 | 2 | 10 | 0 |
-| + | 0 | 1 563 | 20 | 3 | 17 | 0 |
-| + | 0 | 1 543 | 13 | 2 | 11 | 0 |
-| CELRL - Conservatoire de l'espace littoral et des rivages lacustres | 0 | 148 | 17 | 8 | 3 | 13 |
-| + | 0 | 170 | 32 | 12 | 3 | 13 |
-| + | 0 | 166 | 20 | 8 | 2 | 12 |
-| Etablissement public du Marais poitevin | 0 | 9 | 0 | 0 | 0 | 0 |
-| + | 0 | 9 | 0 | 0 | 0 | 0 |
-| + | 0 | 9 | 0 | 0 | 0 | 0 |
-| OFB - Office français de la biodiversité | 0 | 2 682 | 185 | 74 | 18 | 24 |
-| + | 0 | 2 775 | 260 | 107 | 18 | 27 |
-| + | 0 | 2 742 | 193 | 64 | 24 | 26 |
-| Parcs nationaux | 0 | 841 | 65 | 8 | 12 | 2 |
-| + | 0 | 858 | 99 | 10 | 16 | 6 |
-| + | 0 | 856 | 82 | 9 | 12 | 3 |
-| Total | 0 | 5 174 | 279 | 92 | 43 | 39 |
-| + | 0 | 5 375 | 411 | 132 | 54 | 46 |
-| + | 0 | 5 316 | 308 | 83 | 49 | 41 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Agences de l'eau | Réalisation 2023 | 0 | 1 494 | 12 | 2 | 10 | 0 |
+| + | Prévision 2024 | 0 | 1 563 | 20 | 3 | 17 | 0 |
+| + | Réalisation 2024 | 0 | 1 543 | 13 | 2 | 11 | 0 |
+| CELRL - Conservatoire de l'espace littoral et des rivages lacustres | Réalisation 2023 | 0 | 148 | 17 | 8 | 3 | 13 |
+| + | Prévision 2024 | 0 | 170 | 32 | 12 | 3 | 13 |
+| + | Réalisation 2024 | 0 | 166 | 20 | 8 | 2 | 12 |
+| Etablissement public du Marais poitevin | Réalisation 2023 | 0 | 9 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 9 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 9 | 0 | 0 | 0 | 0 |
+| OFB - Office français de la biodiversité | Réalisation 2023 | 0 | 2 682 | 185 | 74 | 18 | 24 |
+| + | Prévision 2024 | 0 | 2 775 | 260 | 107 | 18 | 27 |
+| + | Réalisation 2024 | 0 | 2 742 | 193 | 64 | 24 | 26 |
+| Parcs nationaux | Réalisation 2023 | 0 | 841 | 65 | 8 | 12 | 2 |
+| + | Prévision 2024 | 0 | 858 | 99 | 10 | 16 | 6 |
+| + | Réalisation 2024 | 0 | 856 | 82 | 9 | 12 | 3 |
+| Total | Réalisation 2023 | 0 | 5 174 | 279 | 92 | 43 | 39 |
+| + | Prévision 2024 | 0 | 5 375 | 411 | 132 | 54 | 46 |
+| + | Réalisation 2024 | 0 | 5 316 | 308 | 83 | 49 | 41 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
@@ -11827,23 +11827,23 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p306-t175 pages=306 -->
+<!-- tableau id=p306-t175 pages=306 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Météo-France | 0 | 2 524 | 49 | 0 | 9 | 0 |
-| + | 0 | 2 632 | 100 | 0 | 20 | 0 |
-| + | 0 | 2 565 | 59 | 0 | 16 | 0 |
-| IGN - Institut national de l'information géographique et forestière | 0 | 1 415 | 48 | 0 | 13 | 0 |
-| + | 0 | 1 422 | 63 | 5 | 17 | 0 |
-| + | 0 | 1 402 | 42 | 1 | 15 | 0 |
-| CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement | 1 | 2 435 | 99 | 0 | 30 | 0 |
-| + | 0 | 2 520 | 122 | 0 | 30 | 0 |
-| + | 1 | 2 473 | 114 | 0 | 37 | 0 |
-| Total | 1 | 6 374 | 196 | 0 | 52 | 0 |
-| + | 0 | 6 574 | 285 | 5 | 67 | 0 |
-| + | 1 | 6 440 | 215 | 1 | 68 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Météo-France | Réalisation 2023 | 0 | 2 524 | 49 | 0 | 9 | 0 |
+| + | Prévision 2024 | 0 | 2 632 | 100 | 0 | 20 | 0 |
+| + | Réalisation 2024 | 0 | 2 565 | 59 | 0 | 16 | 0 |
+| IGN - Institut national de l'information géographique et forestière | Réalisation 2023 | 0 | 1 415 | 48 | 0 | 13 | 0 |
+| + | Prévision 2024 | 0 | 1 422 | 63 | 5 | 17 | 0 |
+| + | Réalisation 2024 | 0 | 1 402 | 42 | 1 | 15 | 0 |
+| CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement | Réalisation 2023 | 1 | 2 435 | 99 | 0 | 30 | 0 |
+| + | Prévision 2024 | 0 | 2 520 | 122 | 0 | 30 | 0 |
+| + | Réalisation 2024 | 1 | 2 473 | 114 | 0 | 37 | 0 |
+| Total | Réalisation 2023 | 1 | 6 374 | 196 | 0 | 52 | 0 |
+| + | Prévision 2024 | 0 | 6 574 | 285 | 5 | 67 | 0 |
+| + | Réalisation 2024 | 1 | 6 440 | 215 | 1 | 68 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024 CEREMA :
 <!-- /tableau -->
@@ -15046,23 +15046,23 @@ Les financements alloués au BRGM recouvrent différents domaines :
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p392-t180 pages=392 -->
+<!-- tableau id=p392-t180 pages=392 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ADEME - Agence de l'environnement et de la maîtrise de l'énergie | 0 | 967 | 230 | 0 | 34 | 2 |
-| + | 0 | 1 065 | 270 | 0 | 45 | 2 |
-| + | 0 | 1 050 | 236 | 0 | 39 | 2 |
-| GEODERIS | 0 | 0 | 0 | 0 | 0 | 24 |
-| + | 0 | 0 | 0 | 0 | 0 | 24 |
-| + | 0 | 0 | 0 | 0 | 0 | 25 |
-| INERIS - Institut national de l'environnement industriel et des risques | 0 | 482 | 34 | 0 | 15 | 0 |
-| + | 0 | 489 | 47 | 0 | 19 | 0 |
-| + | 0 | 489 | 42 | 0 | 18 | 0 |
-| Total | 0 | 1 449 | 264 | 0 | 49 | 26 |
-| + | 0 | 1 554 | 317 | 0 | 64 | 26 |
-| + | 0 | 1 539 | 278 | 0 | 57 | 27 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ADEME - Agence de l'environnement et de la maîtrise de l'énergie | Réalisation 2023 | 0 | 967 | 230 | 0 | 34 | 2 |
+| + | Prévision 2024 | 0 | 1 065 | 270 | 0 | 45 | 2 |
+| + | Réalisation 2024 | 0 | 1 050 | 236 | 0 | 39 | 2 |
+| GEODERIS | Réalisation 2023 | 0 | 0 | 0 | 0 | 0 | 24 |
+| + | Prévision 2024 | 0 | 0 | 0 | 0 | 0 | 24 |
+| + | Réalisation 2024 | 0 | 0 | 0 | 0 | 0 | 25 |
+| INERIS - Institut national de l'environnement industriel et des risques | Réalisation 2023 | 0 | 482 | 34 | 0 | 15 | 0 |
+| + | Prévision 2024 | 0 | 489 | 47 | 0 | 19 | 0 |
+| + | Réalisation 2024 | 0 | 489 | 42 | 0 | 18 | 0 |
+| Total | Réalisation 2023 | 0 | 1 449 | 264 | 0 | 49 | 26 |
+| + | Prévision 2024 | 0 | 1 554 | 317 | 0 | 64 | 26 |
+| + | Réalisation 2024 | 0 | 1 539 | 278 | 0 | 57 | 27 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024 Pour l’Ademe, le relèvement de 99 ETP et ETPT a pu être réalisé en ETP mais pas en ETPT, où la sous exécution est équivalente à 15 postes. Les 99 postes ont bien été définis et pourvus dans l’année, mais l’effet lié à la mobilité interne, conjugué à la tension sur le marché du travail pour les recrutements externes n’ont pas permis de saturer l’intégralité des ETPT. Le schéma d’emplois a été exécuté à hauteur de 101 ETP. Pour l’Ineris, la cible est atteinte malgré les difficultés de recrutement du fait des compétences rares recherchées dans les domaines d’expertise de l’opérateur. Le schéma d’emplois a été exécuté à hauteur de 2 ETP.
 <!-- /tableau -->
@@ -17639,20 +17639,20 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p465-t511 pages=465 -->
+<!-- tableau id=p465-t511 pages=465 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANDRA - Agence nationale pour la gestion des déchets radioactifs | 0 | 244 | 487 | 16 | 0 | 0 |
-| + | 0 | 265 | 528 | 22 | 0 | 0 |
-| + | 0 | 240 | 517 | 16 | 0 | 0 |
-| ANGDM - Agence nationale pour la garantie des droits des mineurs | 0 | 114 | 2 | 0 | 0 | 0 |
-| + | 0 | 116 | 2 | 0 | 0 | 0 |
-| + | 0 | 111 | 2 | 0 | 0 | 0 |
-| Total | 0 | 358 | 489 | 16 | 0 | 0 |
-| + | 0 | 381 | 530 | 22 | 0 | 0 |
-| + | 0 | 351 | 519 | 16 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANDRA - Agence nationale pour la gestion des déchets radioactifs | Réalisation 2023 | 0 | 244 | 487 | 16 | 0 | 0 |
+| + | Prévision 2024 | 0 | 265 | 528 | 22 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 240 | 517 | 16 | 0 | 0 |
+| ANGDM - Agence nationale pour la garantie des droits des mineurs | Réalisation 2023 | 0 | 114 | 2 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 116 | 2 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 111 | 2 | 0 | 0 | 0 |
+| Total | Réalisation 2023 | 0 | 358 | 489 | 16 | 0 | 0 |
+| + | Prévision 2024 | 0 | 381 | 530 | 22 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 351 | 519 | 16 | 0 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
@@ -22002,20 +22002,20 @@ Concernant les subventions pour charges d’investissement, les montant s’éle
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p576-t257 pages=576 -->
+<!-- tableau id=p576-t257 pages=576 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENPC - Ecole nationale des Ponts et | 0 | 309 | 156 | 0 | 3 | 0 |
-| › Chaussées | 0 | 311 | 199 | 0 | 5 | 0 |
-| + | 0 | 311 | 168 | 0 | 4 | 30 |
-| ENTPE - Ecole nationale des travaux publics de l'Etat | 0 | 167 | 39 | 0 | 0 | 0 |
-| + | 0 | 185 | 35 | 0 | 2 | 0 |
-| + | 0 | 181 | 39 | 0 | 0 | 36 |
-| Total | 0 | 476 | 195 | 0 | 3 | 0 |
-| + | 0 | 496 | 234 | 0 | 7 | 0 |
-| + | 0 | 492 | 207 | 0 | 4 | 66 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENPC - Ecole nationale des Ponts et Chaussées | Réalisation 2023 | 0 | 309 | 156 | 0 | 3 | 0 |
+| + | Prévision 2024 | 0 | 311 | 199 | 0 | 5 | 0 |
+| + | Réalisation 2024 | 0 | 311 | 168 | 0 | 4 | 30 |
+| ENTPE - Ecole nationale des travaux publics de l'Etat | Réalisation 2023 | 0 | 167 | 39 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 185 | 35 | 0 | 2 | 0 |
+| + | Réalisation 2024 | 0 | 181 | 39 | 0 | 0 | 36 |
+| Total | Réalisation 2023 | 0 | 476 | 195 | 0 | 3 | 0 |
+| + | Prévision 2024 | 0 | 496 | 234 | 0 | 7 | 0 |
+| + | Réalisation 2024 | 0 | 492 | 207 | 0 | 4 | 66 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024 En LFI 2024, l’ENPC et de l’ENTPE ont obtenu un schéma d’emplois de +2 ETP chacune.
 <!-- /tableau -->

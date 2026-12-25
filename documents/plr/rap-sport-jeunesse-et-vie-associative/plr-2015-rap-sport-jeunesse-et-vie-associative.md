@@ -3895,25 +3895,25 @@ Les ressources de l’Agence (178,3 M€) proviennent à 97 % de la subvention p
 
 Avertissement
 
-<!-- tableau id=p112-t270 pages=112 unite="(en milliers d’euros)" -->
+<!-- tableau id=p112-t270 pages=112 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Communication pour la promotion du service civique | 223 | 3 974 |  |  | 4 197 |
-| + | 174 | 3 295 | 6 | 0 | 3 475 |
-| contrôle et évaluation du service civique | 275 | 751 |  |  | 1 026 |
-| + | 286 | 214 | 0 | 0 | 500 |
-| Développement quantitatif et qualitatif de l'offre des missions de SC | 771 | 572 |  |  | 1 343 |
-| + | 388 | 303 | 6 | 0 | 697 |
-| Fonctions support | 374 | 1 186 |  | 52 | 1 612 |
-| + | 386 | 1 583 | 0 | 56 | 2 025 |
-| Indemnisation des volontaires et des structures d'accueil | 113 |  | 224 691 |  | 224 804 |
-| + | 102 | 0 | 161 465 | 0 | 161 567 |
-| Pilotage stratégique | 181 |  |  |  | 181 |
-| + | 206 | 27 | 0 | 0 | 233 |
-| Total des crédits prévus | 1 937 | 6 483 | 224 691 | 52 | 233 163 |
-| Total des crédits consommés | 1 542 | 5 422 | 161 477 | 56 | 168 497 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Communication pour la promotion du service civique | Prévision 2015 | 223 | 3 974 |  |  | 4 197 |
+| + | Consommation 2015 | 174 | 3 295 | 6 | 0 | 3 475 |
+| contrôle et évaluation du service civique | Prévision 2015 | 275 | 751 |  |  | 1 026 |
+| + | Consommation 2015 | 286 | 214 | 0 | 0 | 500 |
+| Développement quantitatif et qualitatif de l'offre des missions de SC | Prévision 2015 | 771 | 572 |  |  | 1 343 |
+| + | Consommation 2015 | 388 | 303 | 6 | 0 | 697 |
+| Fonctions support | Prévision 2015 | 374 | 1 186 |  | 52 | 1 612 |
+| + | Consommation 2015 | 386 | 1 583 | 0 | 56 | 2 025 |
+| Indemnisation des volontaires et des structures d'accueil | Prévision 2015 | 113 |  | 224 691 |  | 224 804 |
+| + | Consommation 2015 | 102 | 0 | 161 465 | 0 | 161 567 |
+| Pilotage stratégique | Prévision 2015 | 181 |  |  |  | 181 |
+| + | Consommation 2015 | 206 | 27 | 0 | 0 | 233 |
+| Total des crédits prévus |  | 1 937 | 6 483 | 224 691 | 52 | 233 163 |
+| Total des crédits consommés |  | 1 542 | 5 422 | 161 477 | 56 | 168 497 |
 <!-- /tableau -->
 
 En 2015, les dépenses de prise en charge de l’indemnité de service civique et de la couverture sociale des jeunes, ainsi que les aides versées aux structures d’accueil (161,5 M€) ont représenté 96 % des charges, les dépenses de personnel (1,5 M€) 1 % et les dépenses de fonctionnement courant (5,4 M€) 3 %. Ces dernières sont constituées pour une grande part de dépenses de communication destinées à la promotion du service civique tant auprès des jeunes que des structures susceptibles de les accueillir.

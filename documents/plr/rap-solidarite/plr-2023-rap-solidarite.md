@@ -923,39 +923,36 @@ Cette augmentation est transverse à tous les services ; elle n’explique pas p
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p030-t244 pages=30 -->
+<!-- tableau id=p030-t244 pages=30 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  |  |  | 12 404 164 245 | 12 404 164 245 | 12 404 164 245 |
-| + |  |  |  | 12 819 113 962 | 12 819 113 962 |  |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations |  | 1 614 029 |  | 7 259 997 | 8 874 026 | 8 874 026 |
-| + |  | 1 309 855 |  | 8 106 653 | 9 416 508 |  |
-| 14 – Aide alimentaire |  | 2 900 000 |  | 115 195 855 | 118 095 855 | 118 095 855 |
-| + |  | 26 208 610 |  | 134 045 813 | 160 254 423 |  |
-| 15 – Qualification en travail social | 1 700 000 | 2 353 424 |  | 1 394 923 | 5 448 347 | 5 448 347 |
-| + |  | 1 748 674 |  | 1 093 467 | 2 842 142 |  |
-| 16 – Protection juridique des majeurs |  |  |  | 825 613 914 | 825 613 914 | 825 613 914 |
-| + |  | 2 259 384 |  | 826 617 172 | 828 876 556 |  |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles |  | 100 000 |  | 331 187 954 | 331 287 954 | 331 287 954 |
-| + |  | 1 459 641 |  | 304 751 215 | 306 210 856 |  |
-| vulnérables |  |  |  |  |  |  |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays |  |  |  | 948 834 | 948 834 | 948 834 |
-| + |  | 8 764 |  | 170 000 | 178 764 |  |
-| d'origine (AVFS) |  |  |  |  |  |  |
-| 19 – Stratégie interministérielle de |  | 2 000 000 |  | 254 944 060 | 256 944 060 | 256 944 060 |
-| Prévention et de Lutte contre la |  | 5 477 394 | -210 000 | 236 010 818 | 241 278 212 |  |
-| Pauvreté des Enfants et des Jeunes |  |  |  |  |  |  |
-| 21 – Allocations et dépenses d'aide sociale |  |  |  | 36 000 000 | 36 000 000 | 36 000 000 |
-| + |  | 765 |  | 36 201 915 | 36 202 680 |  |
-| 22 – Aide exceptionnelle de solidarité 3 |  |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |  |
-| Total des AE prévues en LFI 1 700 000 8 967 453 0 13 976 709 782 |  |  |  |  | 13 987 377 235 | 13 987 377 235 |
-| Ouvertures / annulations par FdC et AdP |  | \+577 000 (hors titre 2) |  |  | \+577 000 |  |
-| Ouvertures / annulations hors FdC et AdP |  | \+486 196 558 (hors titre 2) |  |  | \+486 196 558 |  |
-| Total des AE ouvertes 1 700 000 14 472 450 793 (hors titre 2) |  |  |  |  | 14 474 150 793 |  |
-| Total des AE consommées 0 38 473 086 -210 000 14 366 111 016 |  |  |  |  | 14 404 374 101 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2023 |  |  |  | 12 404 164 245 | 12 404 164 245 | 12 404 164 245 |
+| + | Consommation 2023 |  |  |  | 12 819 113 962 | 12 819 113 962 |  |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI 2023 |  | 1 614 029 |  | 7 259 997 | 8 874 026 | 8 874 026 |
+| + | Consommation 2023 |  | 1 309 855 |  | 8 106 653 | 9 416 508 |  |
+| 14 – Aide alimentaire | Prévision LFI 2023 |  | 2 900 000 |  | 115 195 855 | 118 095 855 | 118 095 855 |
+| + | Consommation 2023 |  | 26 208 610 |  | 134 045 813 | 160 254 423 |  |
+| 15 – Qualification en travail social | Prévision LFI 2023 | 1 700 000 | 2 353 424 |  | 1 394 923 | 5 448 347 | 5 448 347 |
+| + | Consommation 2023 |  | 1 748 674 |  | 1 093 467 | 2 842 142 |  |
+| 16 – Protection juridique des majeurs | Prévision LFI 2023 |  |  |  | 825 613 914 | 825 613 914 | 825 613 914 |
+| + | Consommation 2023 |  | 2 259 384 |  | 826 617 172 | 828 876 556 |  |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2023 |  | 100 000 |  | 331 187 954 | 331 287 954 | 331 287 954 |
+| + | Consommation 2023 |  | 1 459 641 |  | 304 751 215 | 306 210 856 |  |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI 2023 |  |  |  | 948 834 | 948 834 | 948 834 |
+| + | Consommation 2023 |  | 8 764 |  | 170 000 | 178 764 |  |
+| 19 – Stratégie interministérielle de | Prévision LFI 2023 |  | 2 000 000 |  | 254 944 060 | 256 944 060 | 256 944 060 |
+| Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI 2023 |  | 5 477 394 | -210 000 | 236 010 818 | 241 278 212 |  |
+| 21 – Allocations et dépenses d'aide sociale | Prévision LFI 2023 |  |  |  | 36 000 000 | 36 000 000 | 36 000 000 |
+| + | Consommation 2023 |  | 765 |  | 36 201 915 | 36 202 680 |  |
+| 22 – Aide exceptionnelle de solidarité 3 | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  | 0 |  |
+| Total des AE prévues en LFI 1 700 000 8 967 453 0 13 976 709 782 |  |  |  |  |  | 13 987 377 235 | 13 987 377 235 |
+| Ouvertures / annulations par FdC et AdP | Prévision LFI 2023 |  | \+577 000 (hors titre 2) |  |  | \+577 000 |  |
+| Ouvertures / annulations hors FdC et AdP | Prévision LFI 2023 |  | \+486 196 558 (hors titre 2) |  |  | \+486 196 558 |  |
+| Total des AE ouvertes 1 700 000 14 472 450 793 (hors titre 2) | Prévision LFI 2023 |  |  |  |  | 14 474 150 793 |  |
+| Total des AE consommées 0 38 473 086 -210 000 14 366 111 016 |  |  |  |  |  | 14 404 374 101 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
@@ -6514,17 +6511,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p186-t175 pages=186 -->
+<!-- tableau id=p186-t175 pages=186 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ARS - Agences régionales de santé | 1 | 8 153 | 163 | 21 | 98 | 0 |
-| + | 0 | 8 298 | 0 | 0 | 0 | 0 |
-| + | 0 | 8 196 | 165 | 8 | 122 | 0 |
-| Total | 1 | 8 153 | 163 | 21 | 98 | 0 |
-| + | 0 | 8 298 | 0 | 0 | 0 | 0 |
-| + | 0 | 8 196 | 165 | 8 | 122 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ARS - Agences régionales de santé | Réalisation 2022 | 1 | 8 153 | 163 | 21 | 98 | 0 |
+| + | Prévision 2023 | 0 | 8 298 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 8 196 | 165 | 8 | 122 | 0 |
+| Total | Réalisation 2022 | 1 | 8 153 | 163 | 21 | 98 | 0 |
+| + | Prévision 2023 | 0 | 8 298 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 8 196 | 165 | 8 | 122 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->

@@ -1941,17 +1941,17 @@ Pour l’Inca, la baisse de la SCSP en 2024 est liée aux mesures d’économies
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p062-t296 pages=62 -->
+<!-- tableau id=p062-t296 pages=62 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| INCa - Institut National du Cancer | 0 | 124 | 24 | 0 | 0 | 0 |
-| + | 0 | 131 | 30 | 0 | 0 | 0 |
-| + | 0 | 131 | 23 | 0 | 0 | 2 |
-| Total | 0 | 124 | 24 | 0 | 0 | 0 |
-| + | 0 | 131 | 30 | 0 | 0 | 0 |
-| + | 0 | 131 | 23 | 0 | 0 | 2 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| INCa - Institut National du Cancer | Réalisation 2023 | 0 | 124 | 24 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 131 | 30 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 131 | 23 | 0 | 0 | 2 |
+| Total | Réalisation 2023 | 0 | 124 | 24 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 131 | 30 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 131 | 23 | 0 | 0 | 2 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024 La réalisation des emplois sous plafond s’établit à 130,8 ETPT pour un plafond d’emploi autorisé de 131 ETPT. Les effectifs hors plafond, qui correspondent à des CDD à objet défini dont le coût est couvert par des recettes spécifiques s’élèvent à 23,2 ETPT vs 30 ETPT inscrits au budget initial. L’écart s’explique selon l’opérateur par une vacance de poste liée à la rotation des emplois et aux difficultés à recruter et à fidéliser des profils pointus sur ce type de contrat.
 <!-- /tableau -->

@@ -5169,32 +5169,32 @@ Par ailleurs, des écarts peuvent apparaître entre le montant total des dotatio
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p125-t514 pages=125 -->
+<!-- tableau id=p125-t514 pages=125 lignes="Réalisation 2021|Prévision 2022|Réalisation 2022" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2021 Prévision 2022 Réalisation 2022 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Universités et assimilés | 302 | 136 240 | 24 509 | 91 | 438 | 0 |
-| + | 290 | 145 360 | 24 610 | 82 | 459 | 0 |
-| + | 295 | 136 496 | 26 070 | 218 | 506 | 0 |
-| Ecoles et formations d'ingénieurs | 844 | 9 288 | 2 766 | 4 | 49 | 0 |
-| + | 741 | 9 956 | 2 864 | 8 | 53 | 0 |
-| + | 734 | 9 483 | 2 953 | 18 | 42 | 0 |
-| Autres opérateurs d'enseignement supérieur et de recherche | 2 872 | 10 486 | 2 385 | 16 | 78 | 0 |
-| + | 2 915 | 10 948 | 3 088 | 13 | 66 | 0 |
-| + | 2 875 | 10 540 | 2 460 | 17 | 77 | 0 |
-| Opérateurs de soutien à l'enseignement supérieur et à la recherche | 621 | 236 | 171 | 0 | 3 | 0 |
-| + | 631 | 221 | 279 | 0 | 0 | 0 |
-| + | 583 | 354 | 148 | 0 | 3 | 0 |
-| EPAURIF - Etablissement public d'aménagement universitaire de la région | 0 | 62 | 16 | 0 | 1 | 0 |
-| + | 0 | 69 | 2 | 0 | 0 | 0 |
-| › Ile-de-France | 0 | 66 | 19 | 0 | 0 | 1 |
-| Communautés d'universités et d'établissements | 97 | 653 | 428 | 0 | 9 | 0 |
-| + | 106 | 950 | 921 | 0 | 7 | 0 |
-| + | 72 | 591 | 467 | 0 | 11 | 0 |
-| Total | 4 736 | 156 965 | 30 275 | 111 | 578 | 0 |
-| + | 4 683 | 167 504 | 31 764 | 103 | 585 | 0 |
-| + | 4 559 | 157 530 | 32 117 | 253 | 639 | 1 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Universités et assimilés | Réalisation 2021 | 302 | 136 240 | 24 509 | 91 | 438 | 0 |
+| + | Prévision 2022 | 290 | 145 360 | 24 610 | 82 | 459 | 0 |
+| + | Réalisation 2022 | 295 | 136 496 | 26 070 | 218 | 506 | 0 |
+| Ecoles et formations d'ingénieurs | Réalisation 2021 | 844 | 9 288 | 2 766 | 4 | 49 | 0 |
+| + | Prévision 2022 | 741 | 9 956 | 2 864 | 8 | 53 | 0 |
+| + | Réalisation 2022 | 734 | 9 483 | 2 953 | 18 | 42 | 0 |
+| Autres opérateurs d'enseignement supérieur et de recherche | Réalisation 2021 | 2 872 | 10 486 | 2 385 | 16 | 78 | 0 |
+| + | Prévision 2022 | 2 915 | 10 948 | 3 088 | 13 | 66 | 0 |
+| + | Réalisation 2022 | 2 875 | 10 540 | 2 460 | 17 | 77 | 0 |
+| Opérateurs de soutien à l'enseignement supérieur et à la recherche | Réalisation 2021 | 621 | 236 | 171 | 0 | 3 | 0 |
+| + | Prévision 2022 | 631 | 221 | 279 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 583 | 354 | 148 | 0 | 3 | 0 |
+| EPAURIF - Etablissement public d'aménagement universitaire de la région Ile-de-France | Réalisation 2021 | 0 | 62 | 16 | 0 | 1 | 0 |
+| + | Prévision 2022 | 0 | 69 | 2 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 66 | 19 | 0 | 0 | 1 |
+| Communautés d'universités et d'établissements | Réalisation 2021 | 97 | 653 | 428 | 0 | 9 | 0 |
+| + | Prévision 2022 | 106 | 950 | 921 | 0 | 7 | 0 |
+| + | Réalisation 2022 | 72 | 591 | 467 | 0 | 11 | 0 |
+| Total | Réalisation 2021 | 4 736 | 156 965 | 30 275 | 111 | 578 | 0 |
+| + | Prévision 2022 | 4 683 | 167 504 | 31 764 | 103 | 585 | 0 |
+| + | Réalisation 2022 | 4 559 | 157 530 | 32 117 | 253 | 639 | 1 |
 
 * Les emplois sous plafond 2022 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2022 ou, le cas échéant, en lois de finances rectificatives 2022
 <!-- /tableau -->
@@ -12448,59 +12448,59 @@ Le tableau ci-dessous récapitule les crédits en titre 6 (dépenses d’interve
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p300-t189 pages=300 -->
+<!-- tableau id=p300-t189 pages=300 lignes="Réalisation 2021|Prévision 2022|Réalisation 2022" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2021 Prévision 2022 Réalisation 2022 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Académie des technologies | 0 | 9 | 0 | 0 | 0 | 0 |
-| + | 0 | 9 | 0 | 0 | 0 | 0 |
-| + | 0 | 9 | 0 | 0 | 0 | 2 |
-| ANR - Agence nationale de la recherche | 0 | 283 | 11 | 0 | 0 | 0 |
-| + | 1 | 318 | 0 | 0 | 0 | 0 |
-| + | 0 | 316 | 11 | 0 | 0 | 0 |
-| BRGM - Bureau de recherches géologiques et minières | 0 | 901 | 49 | 0 | 25 | 0 |
-| + | 0 | 947 | 46 | 0 | 27 | 15 |
-| + | 0 | 908 | 50 | 0 | 24 | 12 |
-| CEA - Commissariat à l'énergie atomique et aux énergies alternatives | 1 | 16 335 | 2 395 | 0 | 0 | 78 |
-| + | 1 | 16 597 | 2 220 | 70 | 467 | 74 |
-| + | 1 | 16 477 | 3 340 | 48 | 699 | 0 |
-| CIRAD - Centre de coopération internationale en recherche agronomique | 0 | 1 664 | 90 | 39 | 0 | 4 |
-| + | 0 | 1 779 | 79 | 0 | 0 | 4 |
-| pour le développement | 0 | 1 694 | 137 | 48 | 0 | 1 |
-| CNRS - Centre national de la recherche scientifique | 0 | 24 686 | 9 035 | 0 | 0 | 0 |
-| + | 0 | 28 428 | 9 345 | 0 | 0 | 0 |
-| + | 0 | 24 552 | 9 425 | 0 | 0 | 0 |
-| Génopole | 0 | 44 | 3 | 0 | 2 | 0 |
-| + | 0 | 50 | 4 | 0 | 2 | 0 |
-| + | 0 | 43 | 3 | 0 | 1 | 0 |
-| IFREMER - Institut français de recherche pour l'exploitation de la mer | 0 | 1 303 | 268 | 0 | 0 | 0 |
-| + | 0 | 1 355 | 271 | 0 | 55 | 0 |
-| + | 0 | 1 320 | 261 | 0 | 72 | 0 |
-| IHEST - Institut des Hautes Etudes pour la | 0 | 9 | 0 | 0 | 0 | 0 |
-| › Science et la Technologie | 0 | 10 | 0 | 0 | 0 | 0 |
-| + | 0 | 10 | 0 | 0 | 0 | 0 |
-| INED - Institut national d'études démographiques | 0 | 190 | 45 | 0 | 1 | 2 |
-| + | 0 | 208 | 53 | 0 | 2 | 2 |
-| + | 0 | 187 | 53 | 0 | 2 | 2 |
-| INRAE - Institut national pour la recherche en agriculture, alimentation et environnement | 0 | 8 565 | 1 938 | 0 | 0 | 0 |
-| + | 0 | 10 875 | 1 957 | 0 | 0 | 0 |
-| + | 0 | 8 481 | 2 045 | 0 | 0 | 15 |
-| INRIA - Institut national de recherche en informatique et en automatique | 0 | 1 517 | 1 092 | 0 | 0 | 49 |
-| + | 0 | 1 793 | 1 285 | 0 | 0 | 55 |
-| + | 0 | 1 554 | 1 090 | 0 | 0 | 39 |
-| INSERM - Institut national de la santé et de la recherche médicale | 0 | 5 747 | 2 426 | 3 | 36 | 0 |
-| + | 0 | 6 252 | 2 577 | 0 | 0 | 0 |
-| + | 0 | 5 748 | 2 476 | 0 | 0 | 0 |
-| IPEV - Institut polaire français Paul-Emile | 0 | 16 | 80 | 0 | 0 | 0 |
-| › Victor | 0 | 46 | 57 | 0 | 0 | 0 |
-| + | 0 | 48 | 4 | 0 | 0 | 0 |
-| IRD - Institut de recherche pour le développement | 0 | 1 833 | 247 | 0 | 12 | 22 |
-| + | 0 | 2 120 | 230 | 0 | 15 | 12 |
-| + | 0 | 1 864 | 301 | 0 | 16 | 9 |
-| Total | 1 | 63 102 | 17 679 | 42 | 76 | 155 |
-| + | 2 | 70 787 | 18 124 | 70 | 568 | 162 |
-| + | 1 | 63 211 | 19 196 | 96 | 814 | 80 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Académie des technologies | Réalisation 2021 | 0 | 9 | 0 | 0 | 0 | 0 |
+| + | Prévision 2022 | 0 | 9 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 9 | 0 | 0 | 0 | 2 |
+| ANR - Agence nationale de la recherche | Réalisation 2021 | 0 | 283 | 11 | 0 | 0 | 0 |
+| + | Prévision 2022 | 1 | 318 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 316 | 11 | 0 | 0 | 0 |
+| BRGM - Bureau de recherches géologiques et minières | Réalisation 2021 | 0 | 901 | 49 | 0 | 25 | 0 |
+| + | Prévision 2022 | 0 | 947 | 46 | 0 | 27 | 15 |
+| + | Réalisation 2022 | 0 | 908 | 50 | 0 | 24 | 12 |
+| CEA - Commissariat à l'énergie atomique et aux énergies alternatives | Réalisation 2021 | 1 | 16 335 | 2 395 | 0 | 0 | 78 |
+| + | Prévision 2022 | 1 | 16 597 | 2 220 | 70 | 467 | 74 |
+| + | Réalisation 2022 | 1 | 16 477 | 3 340 | 48 | 699 | 0 |
+| CIRAD - Centre de coopération internationale en recherche agronomique pour le développement | Réalisation 2021 | 0 | 1 664 | 90 | 39 | 0 | 4 |
+| + | Prévision 2022 | 0 | 1 779 | 79 | 0 | 0 | 4 |
+| + | Réalisation 2022 | 0 | 1 694 | 137 | 48 | 0 | 1 |
+| CNRS - Centre national de la recherche scientifique | Réalisation 2021 | 0 | 24 686 | 9 035 | 0 | 0 | 0 |
+| + | Prévision 2022 | 0 | 28 428 | 9 345 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 24 552 | 9 425 | 0 | 0 | 0 |
+| Génopole | Réalisation 2021 | 0 | 44 | 3 | 0 | 2 | 0 |
+| + | Prévision 2022 | 0 | 50 | 4 | 0 | 2 | 0 |
+| + | Réalisation 2022 | 0 | 43 | 3 | 0 | 1 | 0 |
+| IFREMER - Institut français de recherche pour l'exploitation de la mer | Réalisation 2021 | 0 | 1 303 | 268 | 0 | 0 | 0 |
+| + | Prévision 2022 | 0 | 1 355 | 271 | 0 | 55 | 0 |
+| + | Réalisation 2022 | 0 | 1 320 | 261 | 0 | 72 | 0 |
+| IHEST - Institut des Hautes Etudes pour la Science et la Technologie | Réalisation 2021 | 0 | 9 | 0 | 0 | 0 | 0 |
+| + | Prévision 2022 | 0 | 10 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 10 | 0 | 0 | 0 | 0 |
+| INED - Institut national d'études démographiques | Réalisation 2021 | 0 | 190 | 45 | 0 | 1 | 2 |
+| + | Prévision 2022 | 0 | 208 | 53 | 0 | 2 | 2 |
+| + | Réalisation 2022 | 0 | 187 | 53 | 0 | 2 | 2 |
+| INRAE - Institut national pour la recherche en agriculture, alimentation et environnement | Réalisation 2021 | 0 | 8 565 | 1 938 | 0 | 0 | 0 |
+| + | Prévision 2022 | 0 | 10 875 | 1 957 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 8 481 | 2 045 | 0 | 0 | 15 |
+| INRIA - Institut national de recherche en informatique et en automatique | Réalisation 2021 | 0 | 1 517 | 1 092 | 0 | 0 | 49 |
+| + | Prévision 2022 | 0 | 1 793 | 1 285 | 0 | 0 | 55 |
+| + | Réalisation 2022 | 0 | 1 554 | 1 090 | 0 | 0 | 39 |
+| INSERM - Institut national de la santé et de la recherche médicale | Réalisation 2021 | 0 | 5 747 | 2 426 | 3 | 36 | 0 |
+| + | Prévision 2022 | 0 | 6 252 | 2 577 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 5 748 | 2 476 | 0 | 0 | 0 |
+| IPEV - Institut polaire français Paul-Emile Victor | Réalisation 2021 | 0 | 16 | 80 | 0 | 0 | 0 |
+| + | Prévision 2022 | 0 | 46 | 57 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 48 | 4 | 0 | 0 | 0 |
+| IRD - Institut de recherche pour le développement | Réalisation 2021 | 0 | 1 833 | 247 | 0 | 12 | 22 |
+| + | Prévision 2022 | 0 | 2 120 | 230 | 0 | 15 | 12 |
+| + | Réalisation 2022 | 0 | 1 864 | 301 | 0 | 16 | 9 |
+| Total | Réalisation 2021 | 1 | 63 102 | 17 679 | 42 | 76 | 155 |
+| + | Prévision 2022 | 2 | 70 787 | 18 124 | 70 | 568 | 162 |
+| + | Réalisation 2022 | 1 | 63 211 | 19 196 | 96 | 814 | 80 |
 
 * Les emplois sous plafond 2022 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2022 ou, le cas échéant, en lois de finances rectificatives 2022
 <!-- /tableau -->

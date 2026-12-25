@@ -3645,26 +3645,26 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p094-t180 pages=94 -->
+<!-- tableau id=p094-t180 pages=94 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| EPSF - Etablissement public de sécurité ferroviaire | 0 | 102 | 0 | 0 | 0 | 0 |
-| + | 0 | 106 | 0 | 0 | 0 | 0 |
-| + | 0 | 99 | 0 | 0 | 0 | 0 |
-| AFITF - Agence de financement des infrastructures de transport de France | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| SGP - Société des Grands Projets | 0 | 1 057 | 51 | 51 | 0 | 0 |
-| + | 0 | 1 149 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 046 | 56 | 56 | 0 | 48 |
-| VNF - Voies navigables de France | 1 | 4 019 | 33 | 0 | 33 | 0 |
-| + | 1 | 3 990 | 40 | 0 | 40 | 0 |
-| + | 1 | 3 989 | 48 | 42 | 6 | 0 |
-| Total | 1 | 5 178 | 84 | 51 | 33 | 0 |
-| + | 1 | 5 245 | 40 | 0 | 40 | 0 |
-| + | 1 | 5 134 | 104 | 98 | 6 | 48 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EPSF - Etablissement public de sécurité ferroviaire | Réalisation 2024 | 0 | 102 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 106 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 99 | 0 | 0 | 0 | 0 |
+| AFITF - Agence de financement des infrastructures de transport de France | Réalisation 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
+| SGP - Société des Grands Projets | Réalisation 2024 | 0 | 1 057 | 51 | 51 | 0 | 0 |
+| + | Prévision 2025 | 0 | 1 149 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 1 046 | 56 | 56 | 0 | 48 |
+| VNF - Voies navigables de France | Réalisation 2024 | 1 | 4 019 | 33 | 0 | 33 | 0 |
+| + | Prévision 2025 | 1 | 3 990 | 40 | 0 | 40 | 0 |
+| + | Réalisation 2025 | 1 | 3 989 | 48 | 42 | 6 | 0 |
+| Total | Réalisation 2024 | 1 | 5 178 | 84 | 51 | 33 | 0 |
+| + | Prévision 2025 | 1 | 5 245 | 40 | 0 | 40 | 0 |
+| + | Réalisation 2025 | 1 | 5 134 | 104 | 98 | 6 | 48 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
@@ -6460,17 +6460,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p161-t649 pages=161 -->
+<!-- tableau id=p161-t649 pages=161 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENSM - Ecole nationale supérieure maritime | 0 | 229 | 6 | 0 | 4 | 0 |
-| + | 0 | 239 | 0 | 0 | 0 | 0 |
-| + | 0 | 237 | 11 | 0 | 8 | 0 |
-| Total | 0 | 229 | 6 | 0 | 4 | 0 |
-| + | 0 | 239 | 0 | 0 | 0 | 0 |
-| + | 0 | 237 | 11 | 0 | 8 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSM - Ecole nationale supérieure maritime | Réalisation 2024 | 0 | 229 | 6 | 0 | 4 | 0 |
+| + | Prévision 2025 | 0 | 239 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 237 | 11 | 0 | 8 | 0 |
+| Total | Réalisation 2024 | 0 | 229 | 6 | 0 | 4 | 0 |
+| + | Prévision 2025 | 0 | 239 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 237 | 11 | 0 | 8 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
@@ -8320,29 +8320,29 @@ Pour ces derniers les crédits versés diminuent de moitié entre 2024 et 2025, 
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p212-t621 pages=212-213 -->
+<!-- tableau id=p212-t621 pages=212-213 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Agences de l'eau | 0 | 1 543 | 13 | 2 | 11 | 0 |
-| + | 0 | 1 551 | 24 | 3 | 20 | 0 |
-| + | 0 | 1 544 | 13 | 2 | 11 | 0 |
-| CELRL - Conservatoire de l'espace littoral et des rivages lacustres | 0 | 166 | 20 | 8 | 2 | 12 |
-| + | 0 | 178 | 30 | 9 | 2 | 13 |
-| + | 0 | 175 | 26 | 6 | 3 | 12 |
-| Etablissement public du Marais poitevin | 0 | 9 | 0 | 0 | 0 | 0 |
-| + | 0 | 9 | 0 | 0 | 0 | 0 |
-| + | 0 | 9 | 0 | 0 | 0 | 0 |
-| OFB - Office français de la biodiversité | 0 | 2 742 | 193 | 64 | 24 | 26 |
-| + | 0 | 2 750 | 270 | 92 | 18 | 26 |
-| + | 0 | 2 747 | 209 | 27 | 33 | 27 |
-| Parcs nationaux | 0 | 856 | 82 | 9 | 12 | 3 |
-| + | 0 | 851 | 115 | 16 | 14 | 6 |
-| + | 0 | 851 | 103 | 10 | 9 | 2 |
-| Total | 0 | 5 316 | 308 | 83 | 49 | 41 |
-| + | 0 | 5 339 | 439 | 120 | 54 | 45 |
-| + | 0 | 5 326 | 351 | 45 | 56 | 41 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Agences de l'eau | Réalisation 2024 | 0 | 1 543 | 13 | 2 | 11 | 0 |
+| + | Prévision 2025 | 0 | 1 551 | 24 | 3 | 20 | 0 |
+| + | Réalisation 2025 | 0 | 1 544 | 13 | 2 | 11 | 0 |
+| CELRL - Conservatoire de l'espace littoral et des rivages lacustres | Réalisation 2024 | 0 | 166 | 20 | 8 | 2 | 12 |
+| + | Prévision 2025 | 0 | 178 | 30 | 9 | 2 | 13 |
+| + | Réalisation 2025 | 0 | 175 | 26 | 6 | 3 | 12 |
+| Etablissement public du Marais poitevin | Réalisation 2024 | 0 | 9 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 9 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 9 | 0 | 0 | 0 | 0 |
+| OFB - Office français de la biodiversité | Réalisation 2024 | 0 | 2 742 | 193 | 64 | 24 | 26 |
+| + | Prévision 2025 | 0 | 2 750 | 270 | 92 | 18 | 26 |
+| + | Réalisation 2025 | 0 | 2 747 | 209 | 27 | 33 | 27 |
+| Parcs nationaux | Réalisation 2024 | 0 | 856 | 82 | 9 | 12 | 3 |
+| + | Prévision 2025 | 0 | 851 | 115 | 16 | 14 | 6 |
+| + | Réalisation 2025 | 0 | 851 | 103 | 10 | 9 | 2 |
+| Total | Réalisation 2024 | 0 | 5 316 | 308 | 83 | 49 | 41 |
+| + | Prévision 2025 | 0 | 5 339 | 439 | 120 | 54 | 45 |
+| + | Réalisation 2025 | 0 | 5 326 | 351 | 45 | 56 | 41 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 Le plafond d’emplois global réalisé par les opérateurs du P113 en 2025 s’élève à 5 326 ETPT, soit un taux de consommation de 99,7 % du plafond, fixé à 5 339 ETPT.
 <!-- /tableau -->
@@ -11396,23 +11396,23 @@ L’établissement a enregistré des recettes de la DGPR pour l’entretien et l
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p294-t257 pages=294 -->
+<!-- tableau id=p294-t257 pages=294 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Météo-France | 0 | 2 565 | 59 | 0 | 16 | 0 |
-| + | 0 | 2 632 | 100 | 0 | 20 | 0 |
-| + | 0 | 2 602 | 67 | 0 | 20 | 0 |
-| IGN - Institut national de l'information géographique et forestière | 0 | 1 402 | 42 | 1 | 15 | 0 |
-| + | 0 | 1 405 | 63 | 5 | 17 | 0 |
-| + | 0 | 1 388 | 36 | 0 | 16 | 0 |
-| CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement | 1 | 2 473 | 114 | 0 | 37 | 0 |
-| + | 1 | 2 495 | 122 | 0 | 35 | 0 |
-| + | 1 | 2 492 | 125 | 0 | 35 | 0 |
-| Total | 1 | 6 440 | 215 | 1 | 68 | 0 |
-| + | 1 | 6 532 | 285 | 5 | 72 | 0 |
-| + | 1 | 6 482 | 228 | 0 | 71 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Météo-France | Réalisation 2024 | 0 | 2 565 | 59 | 0 | 16 | 0 |
+| + | Prévision 2025 | 0 | 2 632 | 100 | 0 | 20 | 0 |
+| + | Réalisation 2025 | 0 | 2 602 | 67 | 0 | 20 | 0 |
+| IGN - Institut national de l'information géographique et forestière | Réalisation 2024 | 0 | 1 402 | 42 | 1 | 15 | 0 |
+| + | Prévision 2025 | 0 | 1 405 | 63 | 5 | 17 | 0 |
+| + | Réalisation 2025 | 0 | 1 388 | 36 | 0 | 16 | 0 |
+| CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement | Réalisation 2024 | 1 | 2 473 | 114 | 0 | 37 | 0 |
+| + | Prévision 2025 | 1 | 2 495 | 122 | 0 | 35 | 0 |
+| + | Réalisation 2025 | 1 | 2 492 | 125 | 0 | 35 | 0 |
+| Total | Réalisation 2024 | 1 | 6 440 | 215 | 1 | 68 | 0 |
+| + | Prévision 2025 | 1 | 6 532 | 285 | 5 | 72 | 0 |
+| + | Réalisation 2025 | 1 | 6 482 | 228 | 0 | 71 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 Cerema Le plafond d’emplois délégué en loi de finances initiale (LFI) pour 2025 s’élève à 2 495 ETPT ; soit un niveau inférieur par rapport à l’année 2024, ayant pour conséquence un schéma d’emplois négatif (-25 ETP). Par ailleurs, l’établissement a enregistré une sur-exécution de son schéma d’emplois en 2024 (+48,5 ETP contre +25 ETP attendus). De fait, le schéma d’emplois incombant à l’établissement pour l’année 2025 a dû être réajusté. Ainsi, la cible attendue en termes de schéma d’emplois pour 2025 était de -48,5 ETP (-25 ETP prévus initialement et -23,5 ETP supplémentaires pour absorber la sur-exécution observée l’année passée. Le schéma d’emplois de l’établissement est arrêté à -53,1 ETP (soit un écart de 4,6 ETP).
 <!-- /tableau -->
@@ -14104,23 +14104,23 @@ Les financements alloués en 2025 aux autres opérateurs qui ne relèvent pas du
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p367-t180 pages=367 -->
+<!-- tableau id=p367-t180 pages=367 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ADEME - Agence de l'environnement et de la maîtrise de l'énergie | 0 | 1 050 | 236 | 0 | 39 | 2 |
-| + | 0 | 1 069 | 265 | 0 | 45 | 2 |
-| + | 0 | 1 067 | 242 | 0 | 38 | 2 |
-| GEODERIS | 0 | 0 | 0 | 0 | 0 | 25 |
-| + | 0 | 0 | 0 | 0 | 0 | 22 |
-| + | 0 | 0 | 0 | 0 | 0 | 23 |
-| INERIS - Institut national de l'environnement industriel et des risques | 0 | 489 | 42 | 0 | 18 | 0 |
-| + | 0 | 489 | 50 | 0 | 20 | 0 |
-| + | 0 | 489 | 47 | 0 | 20 | 0 |
-| Total | 0 | 1 539 | 278 | 0 | 57 | 27 |
-| + | 0 | 1 558 | 315 | 0 | 65 | 24 |
-| + | 0 | 1 556 | 289 | 0 | 58 | 25 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ADEME - Agence de l'environnement et de la maîtrise de l'énergie | Réalisation 2024 | 0 | 1 050 | 236 | 0 | 39 | 2 |
+| + | Prévision 2025 | 0 | 1 069 | 265 | 0 | 45 | 2 |
+| + | Réalisation 2025 | 0 | 1 067 | 242 | 0 | 38 | 2 |
+| GEODERIS | Réalisation 2024 | 0 | 0 | 0 | 0 | 0 | 25 |
+| + | Prévision 2025 | 0 | 0 | 0 | 0 | 0 | 22 |
+| + | Réalisation 2025 | 0 | 0 | 0 | 0 | 0 | 23 |
+| INERIS - Institut national de l'environnement industriel et des risques | Réalisation 2024 | 0 | 489 | 42 | 0 | 18 | 0 |
+| + | Prévision 2025 | 0 | 489 | 50 | 0 | 20 | 0 |
+| + | Réalisation 2025 | 0 | 489 | 47 | 0 | 20 | 0 |
+| Total | Réalisation 2024 | 0 | 1 539 | 278 | 0 | 57 | 27 |
+| + | Prévision 2025 | 0 | 1 558 | 315 | 0 | 65 | 24 |
+| + | Réalisation 2025 | 0 | 1 556 | 289 | 0 | 58 | 25 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 L’année 2025 a permis d’atteindre le plafond d’emplois, relevé de 4 ETPT, soit une progression totale de 17,4 ETPT supplémentaires sur l’exercice. S’agissant des emplois décomptés hors plafond, leur niveau demeure stable, avec une répartition de 38 ETPT d’alternants, 127 ETPT de doctorants et 77 ETPT de CDD principalement financés sur ressources externes. Pour l’Ineris, la cible est atteinte malgré les difficultés de recrutement du fait des compétences rares recherchées dans les domaines d’expertise de l’opérateur
 <!-- /tableau -->
@@ -16662,20 +16662,20 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p439-t519 pages=439 -->
+<!-- tableau id=p439-t519 pages=439 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANDRA - Agence nationale pour la gestion des déchets radioactifs | 0 | 240 | 517 | 16 | 0 | 0 |
-| + | 0 | 263 | 528 | 22 | 0 | 0 |
-| + | 0 | 247 | 541 | 19 | 0 | 0 |
-| ANGDM - Agence nationale pour la garantie des droits des mineurs | 0 | 111 | 2 | 0 | 0 | 129 |
-| + | 0 | 113 | 0 | 0 | 0 | 0 |
-| + | 0 | 107 | 2 | 0 | 0 | 117 |
-| Total | 0 | 351 | 519 | 16 | 0 | 129 |
-| + | 0 | 376 | 528 | 22 | 0 | 0 |
-| + | 0 | 354 | 543 | 19 | 0 | 117 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANDRA - Agence nationale pour la gestion des déchets radioactifs | Réalisation 2024 | 0 | 240 | 517 | 16 | 0 | 0 |
+| + | Prévision 2025 | 0 | 263 | 528 | 22 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 247 | 541 | 19 | 0 | 0 |
+| ANGDM - Agence nationale pour la garantie des droits des mineurs | Réalisation 2024 | 0 | 111 | 2 | 0 | 0 | 129 |
+| + | Prévision 2025 | 0 | 113 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 107 | 2 | 0 | 0 | 117 |
+| Total | Réalisation 2024 | 0 | 351 | 519 | 16 | 0 | 129 |
+| + | Prévision 2025 | 0 | 376 | 528 | 22 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 354 | 543 | 19 | 0 | 117 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
@@ -21129,20 +21129,20 @@ Concernant les principales dotations versées aux autres opérateurs :
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p556-t465 pages=556 -->
+<!-- tableau id=p556-t465 pages=556 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENPC - Ecole nationale des Ponts et | 0 | 311 | 168 | 0 | 4 | 0 |
-| › Chaussées | 0 | 309 | 200 | 0 | 5 | 0 |
-| + | 0 | 309 | 199 | 0 | 3 | 30 |
-| ENTPE - Ecole nationale des travaux publics de l'Etat | 0 | 181 | 39 | 0 | 0 | 0 |
-| + | 0 | 183 | 50 | 0 | 3 | 0 |
-| + | 0 | 183 | 53 | 0 | 2 | 36 |
-| Total | 0 | 492 | 207 | 0 | 4 | 0 |
-| + | 0 | 492 | 250 | 0 | 8 | 0 |
-| + | 0 | 492 | 252 | 0 | 5 | 66 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENPC - Ecole nationale des Ponts et Chaussées | Réalisation 2024 | 0 | 311 | 168 | 0 | 4 | 0 |
+| + | Prévision 2025 | 0 | 309 | 200 | 0 | 5 | 0 |
+| + | Réalisation 2025 | 0 | 309 | 199 | 0 | 3 | 30 |
+| ENTPE - Ecole nationale des travaux publics de l'Etat | Réalisation 2024 | 0 | 181 | 39 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 183 | 50 | 0 | 3 | 0 |
+| + | Réalisation 2025 | 0 | 183 | 53 | 0 | 2 | 36 |
+| Total | Réalisation 2024 | 0 | 492 | 207 | 0 | 4 | 0 |
+| + | Prévision 2025 | 0 | 492 | 250 | 0 | 8 | 0 |
+| + | Réalisation 2025 | 0 | 492 | 252 | 0 | 5 | 66 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 En LFI 2025, l’ENPC et de l’ENTPE se sont vues notifier un schéma d’emplois de -2 ETP chacune. Ainsi l’autorisation d’emplois sous plafond de l’ENPC a été portée à 309 ETPT, soit -2 ETPT par rapport à 2024.
 <!-- /tableau -->

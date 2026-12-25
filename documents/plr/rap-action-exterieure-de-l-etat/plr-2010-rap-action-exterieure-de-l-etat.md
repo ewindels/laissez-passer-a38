@@ -5654,21 +5654,21 @@ Le calcul de la CAF intègre des reprises sur amortissements et provisions, une 
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p152-t556 pages=152 unite="(en milliers d’euros)" -->
+<!-- tableau id=p152-t556 pages=152 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| programme 151 |  |  | 100 027 |  | 100 027 |
-| + |  |  | 107 900 |  | 107 900 |
-| programme 185 EGD | 94 037 | 186 194 |  | 31 369 | 311 600 |
-| + | 91 663 | 190 847 |  | 14 713 | 297 223 |
-| programme 185 hors EGD | 523 020 | 32 188 |  | 37 253 | 592 461 |
-| + | 521 350 | 40 012 |  | 21 747 | 583 109 |
-| programme 209 |  | 2 581 |  |  | 2 581 |
-| + |  | 2 581 |  |  | 2 581 |
-| Total des crédits prévus | 617 057 | 220 963 | 100 027 | 68 622 | 1 006 669 |
-| Total des crédits consommés | 613 013 | 233 440 | 107 900 | 36 460 | 990 813 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| programme 151 | Prévision |  |  | 100 027 |  | 100 027 |
+| + | Consommation |  |  | 107 900 |  | 107 900 |
+| programme 185 EGD | Prévision | 94 037 | 186 194 |  | 31 369 | 311 600 |
+| + | Consommation | 91 663 | 190 847 |  | 14 713 | 297 223 |
+| programme 185 hors EGD | Prévision | 523 020 | 32 188 |  | 37 253 | 592 461 |
+| + | Consommation | 521 350 | 40 012 |  | 21 747 | 583 109 |
+| programme 209 | Prévision |  | 2 581 |  |  | 2 581 |
+| + | Consommation |  | 2 581 |  |  | 2 581 |
+| Total des crédits prévus |  | 617 057 | 220 963 | 100 027 | 68 622 | 1 006 669 |
+| Total des crédits consommés |  | 613 013 | 233 440 | 107 900 | 36 460 | 990 813 |
 <!-- /tableau -->
 
 Cette répartition tient compte uniquement des charges décaissables, donc hors compte 68 : 15.858 K€ en prévisionnel, et 17.423 K€ en réalisé.

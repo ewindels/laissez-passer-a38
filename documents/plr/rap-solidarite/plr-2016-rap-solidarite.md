@@ -6987,21 +6987,21 @@ L’augmentation des dépenses d’intervention de 77 % (+23,9 M€) par rapport
 
 Avertissement
 
-<!-- tableau id=p201-t441 pages=201 unite="(en milliers d’euros)" -->
+<!-- tableau id=p201-t441 pages=201 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| autres dépenses de santé publique |  |  |  | 158 | 158 |  |  | 158 | 158 |
-| + |  |  |  | 851 | 980 |  |  | 851 | 980 |
-| dépenses de santé publique |  |  |  |  |  | 30 | 30 | 30 | 30 |
-| + |  | 3 | 204 |  |  |  |  | 3 | 204 |
-| dépenses de structure | 659 677 | 92 165 | 88 459 | 47 | 47 | 6 976 | 7 250 | 758 865 | 755 433 |
-| + | 643 976 | 77 386 | 88 746 |  |  | 9 642 | 9 015 | 731 004 | 741 737 |
-| dépenses médico-sociales | 3 | 17 | 17 | 17 682 | 30 702 |  |  | 17 702 | 30 722 |
-| + | 12 | 7 | 94 | 89 231 | 52 889 |  |  | 89 250 | 52 995 |
-| Budget initial 2016 | 659 680 | 92 182 | 88 476 | 17 887 | 30 907 | 7 006 | 7 280 | 776 755 | 786 343 |
-| Compte financier 2016 (1) | 643 988 | 77 396 | 89 044 | 90 082 | 53 869 | 9 642 | 9 015 | 821 108 | 795 916 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| autres dépenses de santé publique | Budget initial 2016 |  |  |  | 158 | 158 |  |  | 158 | 158 |
+| + | Compte de résultat 2016 (1) |  |  |  | 851 | 980 |  |  | 851 | 980 |
+| dépenses de santé publique | Budget initial 2016 |  |  |  |  |  | 30 | 30 | 30 | 30 |
+| + | Compte de résultat 2016 (1) |  | 3 | 204 |  |  |  |  | 3 | 204 |
+| dépenses de structure | Budget initial 2016 | 659 677 | 92 165 | 88 459 | 47 | 47 | 6 976 | 7 250 | 758 865 | 755 433 |
+| + | Compte de résultat 2016 (1) | 643 976 | 77 386 | 88 746 |  |  | 9 642 | 9 015 | 731 004 | 741 737 |
+| dépenses médico-sociales | Budget initial 2016 | 3 | 17 | 17 | 17 682 | 30 702 |  |  | 17 702 | 30 722 |
+| + | Compte de résultat 2016 (1) | 12 | 7 | 94 | 89 231 | 52 889 |  |  | 89 250 | 52 995 |
+| Budget initial 2016 |  | 659 680 | 92 182 | 88 476 | 17 887 | 30 907 | 7 006 | 7 280 | 776 755 | 786 343 |
+| Compte financier 2016 (1) |  | 643 988 | 77 396 | 89 044 | 90 082 | 53 869 | 9 642 | 9 015 | 821 108 | 795 916 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

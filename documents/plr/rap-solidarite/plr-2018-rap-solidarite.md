@@ -6129,21 +6129,21 @@ En dehors de la subvention pour charge de service public versée par le programm
 
 Avertissement
 
-<!-- tableau id=p184-t504 pages=184 unite="(en milliers d’euros)" -->
+<!-- tableau id=p184-t504 pages=184 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| autres dépenses de santé publique | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| dépenses de santé publique |  | 26 | 26 |  | 26 |  |  | 26 | 52 |
-| + | 0 | 317 | 225 | 1 847 | 1 739 | 15 | 117 | 2 179 | 2 081 |
-| dépenses de structure | 657 115 | 68 839 | 92 078 | 13 | 13 | 9 145 | 9 022 | 735 112 | 758 228 |
-| + | 650 386 | 111 869 | 90 050 | 0 | 0 | 11 132 | 9 864 | 773 387 | 750 300 |
-| dépenses médico-sociales |  | 188 | 188 | 36 299 | 97 939 |  |  | 36 487 | 98 127 |
-| + | 0 | 115 | 107 | 174 384 | 85 045 | 0 | 0 | 174 499 | 85 152 |
-| Budget initial 2018 | 657 115 | 69 053 | 92 292 | 36 312 | 97 978 | 9 145 | 9 022 | 771 625 | 856 407 |
-| Compte financier 2018 (1) | 650 386 | 112 301 | 90 382 | 176 231 | 86 784 | 11 147 | 9 981 | 950 065 | 837 533 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| autres dépenses de santé publique | Budget initial 2018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte de résultat 2018 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| dépenses de santé publique | Budget initial 2018 |  | 26 | 26 |  | 26 |  |  | 26 | 52 |
+| + | Compte de résultat 2018 (1) | 0 | 317 | 225 | 1 847 | 1 739 | 15 | 117 | 2 179 | 2 081 |
+| dépenses de structure | Budget initial 2018 | 657 115 | 68 839 | 92 078 | 13 | 13 | 9 145 | 9 022 | 735 112 | 758 228 |
+| + | Compte de résultat 2018 (1) | 650 386 | 111 869 | 90 050 | 0 | 0 | 11 132 | 9 864 | 773 387 | 750 300 |
+| dépenses médico-sociales | Budget initial 2018 |  | 188 | 188 | 36 299 | 97 939 |  |  | 36 487 | 98 127 |
+| + | Compte de résultat 2018 (1) | 0 | 115 | 107 | 174 384 | 85 045 | 0 | 0 | 174 499 | 85 152 |
+| Budget initial 2018 |  | 657 115 | 69 053 | 92 292 | 36 312 | 97 978 | 9 145 | 9 022 | 771 625 | 856 407 |
+| Compte financier 2018 (1) |  | 650 386 | 112 301 | 90 382 | 176 231 | 86 784 | 11 147 | 9 981 | 950 065 | 837 533 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

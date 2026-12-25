@@ -449,51 +449,45 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p021-t254 pages=21 -->
+<!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |
-| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 620 000 000 | 620 000 000 | 620 000 000 |
-| + |  |  | 3 480 680 245 | 3 480 680 245 |  |
-| 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 270 000 000 | 270 000 000 | 270 000 000 |
-| + |  |  | 215 146 540 | 215 146 540 |  |
-| 04 | Autres investissements financiers de nature patrimoniale |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + |  |  | 3 490 033 | 3 490 033 |  |
-| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + |  | 428 230 |  | 428 230 |  |
-| 06 | Versements au profit du |  |  |  |  |
-|  | Mécanisme européen de stabilité |  | 6 523 488 000 | 6 523 488 000 |  |
-|  | (nouveau) |  |  |  |  |
-| Total des AE prévues en LFI |  | 100 000 000 | 900 000 000 | 1 000 000 000 | 1 000 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+12 169 561 994 |  | \+12 169 561 994 |  |
-| Total des AE ouvertes |  | 13 169 561 994 |  | 13 169 561 994 |  |
-| Total des AE consommées |  | 428 230 | 10 222 804 818 | 10 223 233 048 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2012 |  | 620 000 000 | 620 000 000 | 620 000 000 |
+| + |  | Consommation 2012 |  | 3 480 680 245 | 3 480 680 245 |  |
+| 03 | Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2012 |  | 270 000 000 | 270 000 000 | 270 000 000 |
+| + |  | Consommation 2012 |  | 215 146 540 | 215 146 540 |  |
+| 04 | Autres investissements financiers de nature patrimoniale | Prévision LFI 2012 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2012 |  | 3 490 033 | 3 490 033 |  |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI 2012 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + |  | Consommation 2012 | 428 230 |  | 428 230 |  |
+| 06 | Versements au profit du Mécanisme européen de stabilité (nouveau) |  |  |  |  |  |
+| + |  | Consommation 2012 |  | 6 523 488 000 | 6 523 488 000 |  |
+| Total des AE prévues en LFI |  |  | 100 000 000 | 900 000 000 | 1 000 000 000 | 1 000 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | Prévision LFI 2012 | \+12 169 561 994 |  | \+12 169 561 994 |  |
+| Total des AE ouvertes |  | Prévision LFI 2012 | 13 169 561 994 |  | 13 169 561 994 |  |
+| Total des AE consommées |  |  | 428 230 | 10 222 804 818 | 10 223 233 048 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p021-t572 pages=21 -->
+<!-- tableau id=p021-t572 pages=21 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |
-| › 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 620 000 000 | 620 000 000 | 620 000 000 |
-| + |  |  | 3 480 680 245 | 3 480 680 245 |  |
-| ›› 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 270 000 000 | 270 000 000 | 270 000 000 |
-| + |  |  | 215 146 540 | 215 146 540 |  |
-| ›› 04 | Autres investissements financiers |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| ›› | de nature patrimoniale |  | 3 490 033 | 3 490 033 |  |
-| ›› 05 | Prestations de services : | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| ›› | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 428 230 |  | 428 230 |  |
-| ›› 06 | Versements au profit du |  |  |  |  |
-| › | Mécanisme européen de stabilité |  | 6 523 488 000 | 6 523 488 000 |  |
-| › | (nouveau) |  |  |  |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2012 |  | 620 000 000 | 620 000 000 | 620 000 000 |
+| + |  | Consommation 2012 |  | 3 480 680 245 | 3 480 680 245 |  |
+| 03 | Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2012 |  | 270 000 000 | 270 000 000 | 270 000 000 |
+| + |  | Consommation 2012 |  | 215 146 540 | 215 146 540 |  |
+| 04 | Autres investissements financiers de nature patrimoniale | Prévision LFI 2012 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2012 |  | 3 490 033 | 3 490 033 |  |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI 2012 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + |  | Consommation 2012 | 428 230 |  | 428 230 |  |
+| 06 | Versements au profit du Mécanisme européen de stabilité (nouveau) |  |  |  |  |  |
+| + |  | Consommation 2012 |  | 6 523 488 000 | 6 523 488 000 |  |
 <!-- /tableau -->
 
 <!-- p. 22 -->

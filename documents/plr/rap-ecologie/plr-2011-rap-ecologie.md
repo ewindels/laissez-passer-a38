@@ -18118,72 +18118,53 @@ Le bilan stratégique du programme 217 avec près des deux tiers des prévisions
 
 #### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p518-t255 pages=518-519 -->
+<!-- tableau id=p518-t255 pages=518-519 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |  |  |
-| 01 | Stratégie, expertise et études en matière de développement |  | 63 447 776 | 1 250 000 | 9 209 182 |  | 73 906 958 | 75 016 958 |
-| + |  | 10 045 | 45 935 835 | 1 132 046 | 8 939 058 | 912 |  | 55 891 997 |
-|  | durable |  |  |  |  |  |  |  |
-| 02 | Fonction juridique |  | 6 023 419 |  |  |  | 6 023 419 | 6 044 419 |
-| + |  |  | 7 781 713 | -8 387 | 298 |  |  | 7 773 624 |
-| 03 | Politique et programmation de l’immobilier et des moyens de | 0 | 380 043 261 | 2 551 909 |  |  | 382 595 170 | 388 045 170 |
-| + |  | 42 049 | 390 737 525 | 3 205 997 | 484 931 |  |  | 394 470 500 |
-|  | fonctionnement |  |  |  |  |  |  |  |
-| 04 | Politique et gestion des systèmes d’information et des réseaux |  | 31 175 771 | 0 |  |  | 31 175 771 | 31 175 771 |
-| + |  |  | 25 588 917 | 6 382 840 |  |  |  | 31 971 757 |
-|  | informatiques |  |  |  |  |  |  |  |
-| 05 | Politique des ressources humaines et formation | 110 750 000 | 86 710 507 |  | 1 500 000 |  | 198 960 507 | 199 676 507 |
-| + |  | 107 500 677 | 47 594 940 | 288 274 | 1 343 218 | 117 |  | 156 727 226 |
-| 06 | Action européenne et internationale |  | 1 354 532 |  | 8 738 771 |  | 10 093 303 | 10 093 303 |
-| + |  |  | 151 666 | 18 952 | 8 935 532 |  |  | 9 106 150 |
-| 07 | Personnels oeuvrant pour les politiques du programme | 632 517 701 |  |  | 49 500 |  | 632 567 201 | 633 367 201 |
-| + |  | 654 880 177 | 223 |  |  |  |  | 654 880 400 |
-|  | "Conduiteetpilotagedes politiques de l’écologie, de l’énergie, du développement durable et de la mer " |  |  |  |  |  |  |  |
-| 08 | Personnels oeuvrant pour les politiques du programme | 834 504 840 |  |  |  |  | 834 504 840 | 837 194 840 |
-| + |  | 775 918 209 | 3 234 |  |  |  |  | 775 921 443 |
-|  | "Infrastructuresetservicesde transports" |  |  |  |  |  |  |  |
-| 09 | Personnels oeuvrant pour les politiques du programme | 126 238 538 |  |  |  |  | 126 238 538 | 126 238 538 |
-| + |  | 135 361 805 | 817 |  |  |  |  | 135 362 622 |
-|  | "Sécurité et circulation routières" |  |  |  |  |  |  |  |
-| 11 | Personnels oeuvrant pour les politiques du programme | 177 762 950 |  |  |  |  | 177 762 950 | 177 762 950 |
-| + |  | 179 585 580 | 12 869 |  |  |  |  | 179 598 449 |
-|  | "Sécurité et affaires maritimes" |  |  |  |  |  |  |  |
-| 13 | Personnels oeuvrant pour les politiques du programme | 801 571 643 |  |  |  |  | 801 571 643 | 802 061 643 |
-| + |  | 697 534 027 |  |  |  |  |  | 697 534 027 |
-|  | "Urbanisme paysages eauet |  |  |  |  |  |  |  |
-|  | , , biodiversité" |  |  |  |  |  |  |  |
-| 14 | Personnels oeuvrant dans le domaine de la recherche et de | 136 327 292 |  |  |  |  | 136 327 292 | 136 327 292 |
-| + |  | 112 658 679 |  |  |  |  |  | 112 658 679 |
-|  | l’action scientifique et technique |  |  |  |  |  |  |  |
-| 15 | Personnels oeuvrant dans le domaine du logement et de | 162 872 975 |  |  |  |  | 162 872 975 | 162 872 975 |
-| + |  | 209 914 166 |  |  |  |  |  | 209 914 166 |
-|  | l’hébergement (libellé modifié) |  |  |  |  |  |  |  |
-| 16 | Personnels oeuvrant pour les politiques du programme | 189 250 937 |  |  |  |  | 189 250 937 | 189 250 937 |
-| + |  | 205 109 846 |  |  |  |  |  | 205 109 846 |
-|  | "Prévention des risques" |  |  |  |  |  |  |  |
-| 18 | Personnels relevant de |  |  |  |  |  |  |  |
-|  | programmes d’autres ministères | 68 683 215 | 2 039 |  |  |  |  | 68 685 254 |
-| 22 | Personnels transférés aux collectivités territoriales | 26 057 615 |  |  |  |  | 26 057 615 | 31 057 615 |
-| + |  | 96 432 143 | 957 |  |  |  |  | 96 433 100 |
-| 23 | Personnels oeuvrant pour les politiques des programmes | 48 495 586 |  |  |  |  | 48 495 586 | 48 495 586 |
-| + |  | 61 912 344 |  |  |  |  |  | 61 912 344 |
-|  | "énergie climatetaprès-mines" |  |  |  |  |  |  |  |
-|  | , (libellé modifié) |  |  |  |  |  |  |  |
-| 24 | Personnels oeuvrant dans le domaine des transports aériens | 35 017 568 |  |  |  |  | 35 017 568 | 35 017 568 |
-| + |  | 24 642 766 |  |  |  |  |  | 24 642 766 |
-| Prévision LFI 2010 |  |  |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |  |  |
-| 25 | Commission nationale du débat public | 1 151 076 | 796 251 |  |  |  | 1 947 327 | 1 947 327 |
-| + |  | 1 270 357 | 828 291 |  |  |  |  | 2 098 648 |
-| 26 | Autorité de contrôle des nuisances aéroportuaires | 939 575 | 397 260 |  |  |  | 1 336 835 | 1 336 835 |
-| + |  | 685 514 | 367 278 |  |  |  |  | 1 052 792 |
-|  | (ACNUSA) (libellé modifié) |  |  |  |  |  |  |  |
-| Total des AE prévues en LFI |  | 3 283 458 296 | 569 948 777 | 3 801 909 | 19 497 453 |  | 3 876 706 435 | 3 892 983 435 |
-| Total des AE consommées |  | 3 332 141 599 | 519 006 304 | 11 019 722 | 19 703 037 | 1 029 |  | 3 881 745 790 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Stratégie, expertise et études en matière de développement durable | Prévision LFI 2010 |  | 63 447 776 | 1 250 000 | 9 209 182 |  | 73 906 958 | 75 016 958 |
+| + |  | Consommation 2010 | 10 045 | 45 935 835 | 1 132 046 | 8 939 058 | 912 |  | 55 891 997 |
+| 02 | Fonction juridique | Prévision LFI 2010 |  | 6 023 419 |  |  |  | 6 023 419 | 6 044 419 |
+| + |  | Consommation 2010 |  | 7 781 713 | -8 387 | 298 |  |  | 7 773 624 |
+| 03 | Politique et programmation de l’immobilier et des moyens de fonctionnement | Prévision LFI 2010 | 0 | 380 043 261 | 2 551 909 |  |  | 382 595 170 | 388 045 170 |
+| + |  | Consommation 2010 | 42 049 | 390 737 525 | 3 205 997 | 484 931 |  |  | 394 470 500 |
+| 04 | Politique et gestion des systèmes d’information et des réseaux informatiques | Prévision LFI 2010 |  | 31 175 771 | 0 |  |  | 31 175 771 | 31 175 771 |
+| + |  | Consommation 2010 |  | 25 588 917 | 6 382 840 |  |  |  | 31 971 757 |
+| 05 | Politique des ressources humaines et formation | Prévision LFI 2010 | 110 750 000 | 86 710 507 |  | 1 500 000 |  | 198 960 507 | 199 676 507 |
+| + |  | Consommation 2010 | 107 500 677 | 47 594 940 | 288 274 | 1 343 218 | 117 |  | 156 727 226 |
+| 06 | Action européenne et internationale | Prévision LFI 2010 |  | 1 354 532 |  | 8 738 771 |  | 10 093 303 | 10 093 303 |
+| + |  | Consommation 2010 |  | 151 666 | 18 952 | 8 935 532 |  |  | 9 106 150 |
+| 07 | Personnels oeuvrant pour les politiques du programme "Conduiteetpilotagedes politiques de l’écologie, de l’énergie, du développement durable et de la mer " | Prévision LFI 2010 | 632 517 701 |  |  | 49 500 |  | 632 567 201 | 633 367 201 |
+| + |  | Consommation 2010 | 654 880 177 | 223 |  |  |  |  | 654 880 400 |
+| 08 | Personnels oeuvrant pour les politiques du programme "Infrastructuresetservicesde transports" | Prévision LFI 2010 | 834 504 840 |  |  |  |  | 834 504 840 | 837 194 840 |
+| + |  | Consommation 2010 | 775 918 209 | 3 234 |  |  |  |  | 775 921 443 |
+| 09 | Personnels oeuvrant pour les politiques du programme "Sécurité et circulation routières" | Prévision LFI 2010 | 126 238 538 |  |  |  |  | 126 238 538 | 126 238 538 |
+| + |  | Consommation 2010 | 135 361 805 | 817 |  |  |  |  | 135 362 622 |
+| 11 | Personnels oeuvrant pour les politiques du programme "Sécurité et affaires maritimes" | Prévision LFI 2010 | 177 762 950 |  |  |  |  | 177 762 950 | 177 762 950 |
+| + |  | Consommation 2010 | 179 585 580 | 12 869 |  |  |  |  | 179 598 449 |
+| 13 | Personnels oeuvrant pour les politiques du programme "Urbanisme paysages eauet , , biodiversité" | Prévision LFI 2010 | 801 571 643 |  |  |  |  | 801 571 643 | 802 061 643 |
+| + |  | Consommation 2010 | 697 534 027 |  |  |  |  |  | 697 534 027 |
+| 14 | Personnels oeuvrant dans le domaine de la recherche et de l’action scientifique et technique | Prévision LFI 2010 | 136 327 292 |  |  |  |  | 136 327 292 | 136 327 292 |
+| + |  | Consommation 2010 | 112 658 679 |  |  |  |  |  | 112 658 679 |
+| 15 | Personnels oeuvrant dans le domaine du logement et de l’hébergement (libellé modifié) | Prévision LFI 2010 | 162 872 975 |  |  |  |  | 162 872 975 | 162 872 975 |
+| + |  | Consommation 2010 | 209 914 166 |  |  |  |  |  | 209 914 166 |
+| 16 | Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2010 | 189 250 937 |  |  |  |  | 189 250 937 | 189 250 937 |
+| + |  | Consommation 2010 | 205 109 846 |  |  |  |  |  | 205 109 846 |
+| 18 | Personnels relevant de programmes d’autres ministères |  |  |  |  |  |  |  |  |
+| + |  | Consommation 2010 | 68 683 215 | 2 039 |  |  |  |  | 68 685 254 |
+| 22 | Personnels transférés aux collectivités territoriales | Prévision LFI 2010 | 26 057 615 |  |  |  |  | 26 057 615 | 31 057 615 |
+| + |  | Consommation 2010 | 96 432 143 | 957 |  |  |  |  | 96 433 100 |
+| 23 | Personnels oeuvrant pour les politiques des programmes "énergie climatetaprès-mines" , (libellé modifié) | Prévision LFI 2010 | 48 495 586 |  |  |  |  | 48 495 586 | 48 495 586 |
+| + |  | Consommation 2010 | 61 912 344 |  |  |  |  |  | 61 912 344 |
+| 24 Prévision LFI 2010 Consommation 2010 | Personnels oeuvrant dans le domaine des transports aériens | Prévision LFI 2010 | 35 017 568 |  |  |  |  | 35 017 568 | 35 017 568 |
+| + |  | Consommation 2010 | 24 642 766 |  |  |  |  |  | 24 642 766 |
+| 25 | Commission nationale du débat public | Prévision LFI 2010 | 1 151 076 | 796 251 |  |  |  | 1 947 327 | 1 947 327 |
+| + |  | Consommation 2010 | 1 270 357 | 828 291 |  |  |  |  | 2 098 648 |
+| 26 | Autorité de contrôle des nuisances aéroportuaires (ACNUSA) (libellé modifié) | Prévision LFI 2010 | 939 575 | 397 260 |  |  |  | 1 336 835 | 1 336 835 |
+| + |  | Consommation 2010 | 685 514 | 367 278 |  |  |  |  | 1 052 792 |
+| Total des AE prévues en LFI |  |  | 3 283 458 296 | 569 948 777 | 3 801 909 | 19 497 453 |  | 3 876 706 435 | 3 892 983 435 |
+| Total des AE consommées |  |  | 3 332 141 599 | 519 006 304 | 11 019 722 | 19 703 037 | 1 029 |  | 3 881 745 790 |
 <!-- /tableau -->
 
 <!-- p. 519 -->
@@ -18196,72 +18177,53 @@ Consommations sur le titre 1 : -125 901
 
 #### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p520-t254 pages=520-521 -->
+<!-- tableau id=p520-t254 pages=520-521 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |  |  |
-| 01 | Stratégie, expertise et études en matière de développement |  | 63 205 291 | 1 250 000 | 9 209 182 |  | 73 664 473 | 74 774 473 |
-| + |  | 10 045 | 50 130 390 | 3 398 123 | 8 680 958 | 912 |  | 62 220 452 |
-|  | durable |  |  |  |  |  |  |  |
-| 02 | Fonction juridique |  | 6 023 419 |  |  |  | 6 023 419 | 6 044 419 |
-| + |  |  | 7 801 874 | 0 | 298 |  |  | 7 802 172 |
-| 03 | Politique et programmation de l’immobilier et des moyens de | 0 | 376 544 312 | 3 577 792 |  |  | 380 122 104 | 385 572 104 |
-| + |  | 42 049 | 412 485 786 | 16 100 903 | 417 624 |  |  | 429 046 362 |
-|  | fonctionnement |  |  |  |  |  |  |  |
-| 04 | Politique et gestion des systèmes d’information et des réseaux |  | 29 175 771 | 2 000 000 |  |  | 31 175 771 | 31 175 771 |
-| + |  |  | 21 589 788 | 4 859 976 |  |  |  | 26 449 764 |
-|  | informatiques |  |  |  |  |  |  |  |
-| 05 | Politique des ressources humaines et formation | 110 750 000 | 86 370 507 |  | 722 579 |  | 197 843 086 | 198 559 086 |
-| + |  | 107 500 677 | 46 697 660 | 252 096 | 1 216 423 | 0 |  | 155 666 856 |
-| 06 | Action européenne et internationale |  | 1 354 532 |  | 8 738 771 |  | 10 093 303 | 10 093 303 |
-| + |  |  | 215 681 | 18 952 | 8 878 532 |  |  | 9 113 165 |
-| 07 | Personnels oeuvrant pour les politiques du programme | 632 517 701 |  |  | 49 500 |  | 632 567 201 | 633 367 201 |
-| + |  | 654 880 177 | 223 |  |  |  |  | 654 880 400 |
-|  | "Conduiteetpilotagedes politiques de l’écologie, de l’énergie, du développement durable et de la mer " |  |  |  |  |  |  |  |
-| 08 | Personnels oeuvrant pour les politiques du programme | 834 504 840 |  |  |  |  | 834 504 840 | 837 194 840 |
-| + |  | 775 918 209 | 3 303 |  |  |  |  | 775 921 512 |
-|  | "Infrastructuresetservicesde transports" |  |  |  |  |  |  |  |
-| 09 | Personnels oeuvrant pour les politiques du programme | 126 238 538 |  |  |  |  | 126 238 538 | 126 238 538 |
-| + |  | 135 361 805 | 817 |  |  |  |  | 135 362 622 |
-|  | "Sécurité et circulation routières" |  |  |  |  |  |  |  |
-| 11 | Personnels oeuvrant pour les politiques du programme | 177 762 950 |  |  |  |  | 177 762 950 | 177 762 950 |
-| + |  | 179 585 580 | 12 869 |  |  |  |  | 179 598 449 |
-|  | "Sécurité et affaires maritimes" |  |  |  |  |  |  |  |
-| 13 | Personnels oeuvrant pour les politiques du programme | 801 571 643 |  |  |  |  | 801 571 643 | 802 061 643 |
-| + |  | 697 534 027 |  |  |  |  |  | 697 534 027 |
-|  | "Urbanisme paysages eauet |  |  |  |  |  |  |  |
-|  | , , biodiversité" |  |  |  |  |  |  |  |
-| 14 | Personnels oeuvrant dans le domaine de la recherche et de | 136 327 292 |  |  |  |  | 136 327 292 | 136 327 292 |
-| + |  | 112 658 679 |  |  |  |  |  | 112 658 679 |
-|  | l’action scientifique et technique |  |  |  |  |  |  |  |
-| 15 | Personnels oeuvrant dans le domaine du logement et de | 162 872 975 |  |  |  |  | 162 872 975 | 162 872 975 |
-| + |  | 209 914 166 |  |  |  |  |  | 209 914 166 |
-|  | l’hébergement (libellé modifié) |  |  |  |  |  |  |  |
-| 16 | Personnels oeuvrant pour les politiques du programme | 189 250 937 |  |  |  |  | 189 250 937 | 189 250 937 |
-| + |  | 205 109 846 |  |  |  |  |  | 205 109 846 |
-|  | "Prévention des risques" |  |  |  |  |  |  |  |
-| 18 | Personnels relevant de |  |  |  |  |  |  |  |
-|  | programmes d’autres ministères | 68 683 215 | 2 039 |  |  |  |  | 68 685 254 |
-| 22 | Personnels transférés aux collectivités territoriales | 26 057 615 |  |  |  |  | 26 057 615 | 31 057 615 |
-| + |  | 96 432 143 | 957 |  |  |  |  | 96 433 100 |
-| 23 | Personnels oeuvrant pour les politiques des programmes | 48 495 586 |  |  |  |  | 48 495 586 | 48 495 586 |
-| + |  | 61 912 344 |  |  |  |  |  | 61 912 344 |
-|  | "énergie climatetaprès-mines" |  |  |  |  |  |  |  |
-|  | , (libellé modifié) |  |  |  |  |  |  |  |
-| 24 | Personnels oeuvrant dans le domaine des transports aériens | 35 017 568 |  |  |  |  | 35 017 568 | 35 017 568 |
-| + |  | 24 642 766 |  |  |  |  |  | 24 642 766 |
-| Prévision LFI 2010 |  |  |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |  |  |
-| 25 | Commission nationale du débat public | 1 151 076 | 796 251 |  |  |  | 1 947 327 | 1 947 327 |
-| + |  | 1 270 357 | 837 309 |  |  |  |  | 2 107 666 |
-| 26 | Autorité de contrôle des nuisances aéroportuaires | 939 575 | 397 260 |  |  |  | 1 336 835 | 1 336 835 |
-| + |  | 685 514 | 321 648 |  |  |  |  | 1 007 162 |
-|  | (ACNUSA) (libellé modifié) |  |  |  |  |  |  |  |
-| Total des CP prévus en LFI |  | 3 283 458 296 | 563 867 343 | 6 827 792 | 18 720 032 |  | 3 872 873 463 | 3 889 150 463 |
-| Total des CP consommés |  | 3 332 141 599 | 540 100 344 | 24 630 050 | 19 193 835 | 912 |  | 3 916 066 764 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Stratégie, expertise et études en matière de développement durable | Prévision LFI 2010 |  | 63 205 291 | 1 250 000 | 9 209 182 |  | 73 664 473 | 74 774 473 |
+| + |  | Consommation 2010 | 10 045 | 50 130 390 | 3 398 123 | 8 680 958 | 912 |  | 62 220 452 |
+| 02 | Fonction juridique | Prévision LFI 2010 |  | 6 023 419 |  |  |  | 6 023 419 | 6 044 419 |
+| + |  | Consommation 2010 |  | 7 801 874 | 0 | 298 |  |  | 7 802 172 |
+| 03 | Politique et programmation de l’immobilier et des moyens de fonctionnement | Prévision LFI 2010 | 0 | 376 544 312 | 3 577 792 |  |  | 380 122 104 | 385 572 104 |
+| + |  | Consommation 2010 | 42 049 | 412 485 786 | 16 100 903 | 417 624 |  |  | 429 046 362 |
+| 04 | Politique et gestion des systèmes d’information et des réseaux informatiques | Prévision LFI 2010 |  | 29 175 771 | 2 000 000 |  |  | 31 175 771 | 31 175 771 |
+| + |  | Consommation 2010 |  | 21 589 788 | 4 859 976 |  |  |  | 26 449 764 |
+| 05 | Politique des ressources humaines et formation | Prévision LFI 2010 | 110 750 000 | 86 370 507 |  | 722 579 |  | 197 843 086 | 198 559 086 |
+| + |  | Consommation 2010 | 107 500 677 | 46 697 660 | 252 096 | 1 216 423 | 0 |  | 155 666 856 |
+| 06 | Action européenne et internationale | Prévision LFI 2010 |  | 1 354 532 |  | 8 738 771 |  | 10 093 303 | 10 093 303 |
+| + |  | Consommation 2010 |  | 215 681 | 18 952 | 8 878 532 |  |  | 9 113 165 |
+| 07 | Personnels oeuvrant pour les politiques du programme "Conduiteetpilotagedes politiques de l’écologie, de l’énergie, du développement durable et de la mer " | Prévision LFI 2010 | 632 517 701 |  |  | 49 500 |  | 632 567 201 | 633 367 201 |
+| + |  | Consommation 2010 | 654 880 177 | 223 |  |  |  |  | 654 880 400 |
+| 08 | Personnels oeuvrant pour les politiques du programme "Infrastructuresetservicesde transports" | Prévision LFI 2010 | 834 504 840 |  |  |  |  | 834 504 840 | 837 194 840 |
+| + |  | Consommation 2010 | 775 918 209 | 3 303 |  |  |  |  | 775 921 512 |
+| 09 | Personnels oeuvrant pour les politiques du programme "Sécurité et circulation routières" | Prévision LFI 2010 | 126 238 538 |  |  |  |  | 126 238 538 | 126 238 538 |
+| + |  | Consommation 2010 | 135 361 805 | 817 |  |  |  |  | 135 362 622 |
+| 11 | Personnels oeuvrant pour les politiques du programme "Sécurité et affaires maritimes" | Prévision LFI 2010 | 177 762 950 |  |  |  |  | 177 762 950 | 177 762 950 |
+| + |  | Consommation 2010 | 179 585 580 | 12 869 |  |  |  |  | 179 598 449 |
+| 13 | Personnels oeuvrant pour les politiques du programme "Urbanisme paysages eauet , , biodiversité" | Prévision LFI 2010 | 801 571 643 |  |  |  |  | 801 571 643 | 802 061 643 |
+| + |  | Consommation 2010 | 697 534 027 |  |  |  |  |  | 697 534 027 |
+| 14 | Personnels oeuvrant dans le domaine de la recherche et de l’action scientifique et technique | Prévision LFI 2010 | 136 327 292 |  |  |  |  | 136 327 292 | 136 327 292 |
+| + |  | Consommation 2010 | 112 658 679 |  |  |  |  |  | 112 658 679 |
+| 15 | Personnels oeuvrant dans le domaine du logement et de l’hébergement (libellé modifié) | Prévision LFI 2010 | 162 872 975 |  |  |  |  | 162 872 975 | 162 872 975 |
+| + |  | Consommation 2010 | 209 914 166 |  |  |  |  |  | 209 914 166 |
+| 16 | Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2010 | 189 250 937 |  |  |  |  | 189 250 937 | 189 250 937 |
+| + |  | Consommation 2010 | 205 109 846 |  |  |  |  |  | 205 109 846 |
+| 18 | Personnels relevant de programmes d’autres ministères |  |  |  |  |  |  |  |  |
+| + |  | Consommation 2010 | 68 683 215 | 2 039 |  |  |  |  | 68 685 254 |
+| 22 | Personnels transférés aux collectivités territoriales | Prévision LFI 2010 | 26 057 615 |  |  |  |  | 26 057 615 | 31 057 615 |
+| + |  | Consommation 2010 | 96 432 143 | 957 |  |  |  |  | 96 433 100 |
+| 23 | Personnels oeuvrant pour les politiques des programmes "énergie climatetaprès-mines" , (libellé modifié) | Prévision LFI 2010 | 48 495 586 |  |  |  |  | 48 495 586 | 48 495 586 |
+| + |  | Consommation 2010 | 61 912 344 |  |  |  |  |  | 61 912 344 |
+| 24 Prévision LFI 2010 Consommation 2010 | Personnels oeuvrant dans le domaine des transports aériens | Prévision LFI 2010 | 35 017 568 |  |  |  |  | 35 017 568 | 35 017 568 |
+| + |  | Consommation 2010 | 24 642 766 |  |  |  |  |  | 24 642 766 |
+| 25 | Commission nationale du débat public | Prévision LFI 2010 | 1 151 076 | 796 251 |  |  |  | 1 947 327 | 1 947 327 |
+| + |  | Consommation 2010 | 1 270 357 | 837 309 |  |  |  |  | 2 107 666 |
+| 26 | Autorité de contrôle des nuisances aéroportuaires (ACNUSA) (libellé modifié) | Prévision LFI 2010 | 939 575 | 397 260 |  |  |  | 1 336 835 | 1 336 835 |
+| + |  | Consommation 2010 | 685 514 | 321 648 |  |  |  |  | 1 007 162 |
+| Total des CP prévus en LFI |  |  | 3 283 458 296 | 563 867 343 | 6 827 792 | 18 720 032 |  | 3 872 873 463 | 3 889 150 463 |
+| Total des CP consommés |  |  | 3 332 141 599 | 540 100 344 | 24 630 050 | 19 193 835 | 912 |  | 3 916 066 764 |
 <!-- /tableau -->
 
 <!-- p. 521 -->

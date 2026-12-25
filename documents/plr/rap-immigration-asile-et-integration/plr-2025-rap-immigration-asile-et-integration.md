@@ -1926,17 +1926,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p058-t180 pages=58 -->
+<!-- tableau id=p058-t180 pages=58 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| OFPRA - Office français de protection des réfugiés et apatrides | 0 | 1 031 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 065 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 064 | 0 | 0 | 0 | 0 |
-| Total | 0 | 1 031 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 065 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 064 | 0 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OFPRA - Office français de protection des réfugiés et apatrides | Réalisation 2024 | 0 | 1 031 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 1 065 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 1 064 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2024 | 0 | 1 031 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 1 065 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 1 064 | 0 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
@@ -3089,17 +3089,17 @@ Le niveau de financement des opérateurs (hors OFII) par le programme 104 a dimi
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p090-t425 pages=90 -->
+<!-- tableau id=p090-t425 pages=90 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| OFII - Office français de l'immigration et de l'intégration | 0 | 1 209 | 54 | 0 | 0 | 0 |
-| + | 0 | 1 193 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 182 | 54 | 0 | 0 | 1 |
-| Total | 0 | 1 209 | 54 | 0 | 0 | 0 |
-| + | 0 | 1 193 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 182 | 54 | 0 | 0 | 1 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OFII - Office français de l'immigration et de l'intégration | Réalisation 2024 | 0 | 1 209 | 54 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 1 193 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 1 182 | 54 | 0 | 0 | 1 |
+| Total | Réalisation 2024 | 0 | 1 209 | 54 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 1 193 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 1 182 | 54 | 0 | 0 | 1 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 Les ETPT hors plafond correspondent aux agents de droit local employés par l’OFII dans ses représentations à l’étranger : Maroc, Tunisie, Turquie, Côte d’Ivoire, Sénégal, Cameroun et Arménie.
 <!-- /tableau -->

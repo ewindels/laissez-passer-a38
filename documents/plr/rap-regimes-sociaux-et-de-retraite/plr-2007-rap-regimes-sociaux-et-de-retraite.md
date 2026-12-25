@@ -1718,28 +1718,25 @@ SEITA)
 
 ### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p061-t255 pages=61 -->
+<!-- tableau id=p061-t255 pages=61 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome |  | 680 000 000 | 680 000 000 | 680 000 000 |
-| + |  |  | 680 000 000 |  | 680 000 000 |
-|  | nationale de sécurité sociale dans les mines |  |  |  |  |
-| 02 | Régime de retraite de la SEITA |  | 120 000 000 | 120 000 000 | 120 000 000 |
-| + |  |  | 117 000 000 |  | 117 000 000 |
-| 03 | Caisse des retraites de l’Imprimerie nationale |  | 130 000 | 130 000 | 130 000 |
-| + |  |  | 38 000 |  | 38 000 |
-| 04 | Caisse des retraites des régies ferroviaires d’outre-mer |  | 5 310 000 | 5 310 000 | 5 310 000 |
-| + |  |  | 5 230 000 |  | 5 230 000 |
-| 07 | Versements liés à la liquidation de l’ORTF |  | 800 000 | 800 000 | 800 000 |
-| + |  |  | 668 000 |  | 668 000 |
-| 08 | Ajustement comptable |  |  |  |  |
-|  | exceptionnel sur le compte d’affectation spéciale "Pensions" | 3 265 814 284 |  |  | 3 265 814 284 |
-| Totaux des AE prévues en LFI |  |  | 806 240 000 | 806 240 000 | 806 240 000 |
-| Totaux des AE consommées |  | 3 265 814 284 | 802 936 000 |  | 4 068 750 284 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2006 |  | 680 000 000 | 680 000 000 | 680 000 000 |
+| + |  | Consommation 2006 |  | 680 000 000 |  | 680 000 000 |
+| 02 | Régime de retraite de la SEITA | Prévision LFI 2006 |  | 120 000 000 | 120 000 000 | 120 000 000 |
+| + |  | Consommation 2006 |  | 117 000 000 |  | 117 000 000 |
+| 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2006 |  | 130 000 | 130 000 | 130 000 |
+| + |  | Consommation 2006 |  | 38 000 |  | 38 000 |
+| 04 | Caisse des retraites des régies ferroviaires d’outre-mer | Prévision LFI 2006 |  | 5 310 000 | 5 310 000 | 5 310 000 |
+| + |  | Consommation 2006 |  | 5 230 000 |  | 5 230 000 |
+| 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI 2006 |  | 800 000 | 800 000 | 800 000 |
+| + |  | Consommation 2006 |  | 668 000 |  | 668 000 |
+| 08 | Ajustement comptable exceptionnel sur le compte d’affectation spéciale "Pensions" |  |  |  |  |  |
+| + |  | Consommation 2006 | 3 265 814 284 |  |  | 3 265 814 284 |
+| Totaux des AE prévues en LFI |  |  |  | 806 240 000 | 806 240 000 | 806 240 000 |
+| Totaux des AE consommées |  |  | 3 265 814 284 | 802 936 000 |  | 4 068 750 284 |
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -1747,28 +1744,25 @@ SEITA)
 
 ### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p062-t254 pages=62 -->
+<!-- tableau id=p062-t254 pages=62 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome |  | 680 000 000 | 680 000 000 | 680 000 000 |
-| + |  |  | 680 000 000 |  | 680 000 000 |
-|  | nationale de sécurité sociale dans les mines |  |  |  |  |
-| 02 | Régime de retraite de la SEITA |  | 120 000 000 | 120 000 000 | 120 000 000 |
-| + |  |  | 117 000 000 |  | 117 000 000 |
-| 03 | Caisse des retraites de l’Imprimerie nationale |  | 130 000 | 130 000 | 130 000 |
-| + |  |  | 38 000 |  | 38 000 |
-| 04 | Caisse des retraites des régies ferroviaires d’outre-mer |  | 5 310 000 | 5 310 000 | 5 310 000 |
-| + |  |  | 5 230 000 |  | 5 230 000 |
-| 07 | Versements liés à la liquidation de l’ORTF |  | 800 000 | 800 000 | 800 000 |
-| + |  |  | 651 003 |  | 651 003 |
-| 08 | Ajustement comptable |  |  |  |  |
-|  | exceptionnel sur le compte d’affectation spéciale "Pensions" | 3 265 814 284 |  |  | 3 265 814 284 |
-| Totaux des CP prévus en LFI |  |  | 806 240 000 | 806 240 000 | 806 240 000 |
-| Totaux des CP consommés |  | 3 265 814 284 | 802 919 003 |  | 4 068 733 287 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2006 |  | 680 000 000 | 680 000 000 | 680 000 000 |
+| + |  | Consommation 2006 |  | 680 000 000 |  | 680 000 000 |
+| 02 | Régime de retraite de la SEITA | Prévision LFI 2006 |  | 120 000 000 | 120 000 000 | 120 000 000 |
+| + |  | Consommation 2006 |  | 117 000 000 |  | 117 000 000 |
+| 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2006 |  | 130 000 | 130 000 | 130 000 |
+| + |  | Consommation 2006 |  | 38 000 |  | 38 000 |
+| 04 | Caisse des retraites des régies ferroviaires d’outre-mer | Prévision LFI 2006 |  | 5 310 000 | 5 310 000 | 5 310 000 |
+| + |  | Consommation 2006 |  | 5 230 000 |  | 5 230 000 |
+| 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI 2006 |  | 800 000 | 800 000 | 800 000 |
+| + |  | Consommation 2006 |  | 651 003 |  | 651 003 |
+| 08 | Ajustement comptable exceptionnel sur le compte d’affectation spéciale "Pensions" |  |  |  |  |  |
+| + |  | Consommation 2006 | 3 265 814 284 |  |  | 3 265 814 284 |
+| Totaux des CP prévus en LFI |  |  |  | 806 240 000 | 806 240 000 | 806 240 000 |
+| Totaux des CP consommés |  |  | 3 265 814 284 | 802 919 003 |  | 4 068 733 287 |
 <!-- /tableau -->
 
 <!-- p. 63 -->

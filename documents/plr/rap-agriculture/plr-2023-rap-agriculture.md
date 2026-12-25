@@ -2252,38 +2252,38 @@ Les transferts depuis le programme 149 correspondent à des travaux sur le regis
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p067-t232 pages=67 -->
+<!-- tableau id=p067-t232 pages=67 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ASP - Agence de services et de paiement | 0 | 1 698 | 446 | 0 | 4 | 0 |
-| + | 0 | 1 727 | 473 | 10 | 0 | 0 |
-| + | 0 | 1 705 | 552 | 0 | 5 | 0 |
-| CNPF - Centre national de la propriété forestière | 0 | 329 | 90 | 0 | 7 | 0 |
-| + | 0 | 348 | 89 | 0 | 0 | 0 |
-| + | 0 | 329 | 95 | 0 | 17 | 0 |
-| FranceAgriMer | 0 | 953 | 16 | 0 | 10 | 0 |
-| + | 0 | 965 | 12 | 0 | 12 | 0 |
-| + | 0 | 962 | 14 | 0 | 12 | 0 |
-| GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique | 0 | 18 | 3 | 0 | 0 | 0 |
-| + | 0 | 19 | 3 | 0 | 1 | 0 |
-| + | 0 | 19 | 3 | 0 | 2 | 0 |
-| IFCE - Institut français du cheval et de l'équitation | 0 | 595 | 11 | 0 | 5 | 0 |
-| + | 0 | 603 | 19 | 0 | 7 | 12 |
-| + | 0 | 585 | 11 | 0 | 7 | 1 |
-| INAO - Institut national de l'origine et de la qualité | 0 | 231 | 0 | 0 | 1 | 0 |
-| + | 0 | 233 | 0 | 0 | 0 | 0 |
-| + | 0 | 232 | 2 | 0 | 2 | 0 |
-| ODEADOM - Office de développement de l'économie agricole d'Outre-mer | 0 | 40 | 0 | 0 | 0 | 0 |
-| + | 0 | 41 | 1 | 0 | 1 | 0 |
-| + | 0 | 37 | 0 | 0 | 0 | 0 |
-| ONF - Office national des forêts | 0 | 7 725 | 438 | 52 | 386 | 0 |
-| + | 0 | 8 140 | 500 | 0 | 0 | 0 |
-| + | 0 | 7 592 | 465 | 47 | 414 | 0 |
-| Total | 0 | 11 589 | 1 004 | 52 | 413 | 0 |
-| + | 0 | 12 076 | 1 097 | 10 | 21 | 12 |
-| + | 0 | 11 461 | 1 142 | 47 | 459 | 1 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ASP - Agence de services et de paiement | Réalisation 2022 | 0 | 1 698 | 446 | 0 | 4 | 0 |
+| + | Prévision 2023 | 0 | 1 727 | 473 | 10 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 1 705 | 552 | 0 | 5 | 0 |
+| CNPF - Centre national de la propriété forestière | Réalisation 2022 | 0 | 329 | 90 | 0 | 7 | 0 |
+| + | Prévision 2023 | 0 | 348 | 89 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 329 | 95 | 0 | 17 | 0 |
+| FranceAgriMer | Réalisation 2022 | 0 | 953 | 16 | 0 | 10 | 0 |
+| + | Prévision 2023 | 0 | 965 | 12 | 0 | 12 | 0 |
+| + | Réalisation 2023 | 0 | 962 | 14 | 0 | 12 | 0 |
+| GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique | Réalisation 2022 | 0 | 18 | 3 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 19 | 3 | 0 | 1 | 0 |
+| + | Réalisation 2023 | 0 | 19 | 3 | 0 | 2 | 0 |
+| IFCE - Institut français du cheval et de l'équitation | Réalisation 2022 | 0 | 595 | 11 | 0 | 5 | 0 |
+| + | Prévision 2023 | 0 | 603 | 19 | 0 | 7 | 12 |
+| + | Réalisation 2023 | 0 | 585 | 11 | 0 | 7 | 1 |
+| INAO - Institut national de l'origine et de la qualité | Réalisation 2022 | 0 | 231 | 0 | 0 | 1 | 0 |
+| + | Prévision 2023 | 0 | 233 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 232 | 2 | 0 | 2 | 0 |
+| ODEADOM - Office de développement de l'économie agricole d'Outre-mer | Réalisation 2022 | 0 | 40 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 41 | 1 | 0 | 1 | 0 |
+| + | Réalisation 2023 | 0 | 37 | 0 | 0 | 0 | 0 |
+| ONF - Office national des forêts | Réalisation 2022 | 0 | 7 725 | 438 | 52 | 386 | 0 |
+| + | Prévision 2023 | 0 | 8 140 | 500 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 7 592 | 465 | 47 | 414 | 0 |
+| Total | Réalisation 2022 | 0 | 11 589 | 1 004 | 52 | 413 | 0 |
+| + | Prévision 2023 | 0 | 12 076 | 1 097 | 10 | 21 | 12 |
+| + | Réalisation 2023 | 0 | 11 461 | 1 142 | 47 | 459 | 1 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 Les opérateurs du programme ont tous respecté leur plafond d’emplois. Les sous-exécutions constatées résultent très souvent de difficultés de recrutement qui deviennent récurrentes chez les opérateurs.
 <!-- /tableau -->
@@ -6463,17 +6463,17 @@ Les Écoles d’enseignement supérieur agricole et vétérinaire (ENSV, ENVT et
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p172-t374 pages=172 -->
+<!-- tableau id=p172-t374 pages=172 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail | 0 | 1 279 | 98 | 0 | 10 | 0 |
-| + | 0 | 1 332 | 92 | 0 | 0 | 0 |
-| + | 0 | 1 323 | 87 | 16 | 16 | 1 |
-| Total | 0 | 1 279 | 98 | 0 | 10 | 0 |
-| + | 0 | 1 332 | 92 | 0 | 0 | 0 |
-| + | 0 | 1 323 | 87 | 16 | 16 | 1 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail | Réalisation 2022 | 0 | 1 279 | 98 | 0 | 10 | 0 |
+| + | Prévision 2023 | 0 | 1 332 | 92 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 1 323 | 87 | 16 | 16 | 1 |
+| Total | Réalisation 2022 | 0 | 1 279 | 98 | 0 | 10 | 0 |
+| + | Prévision 2023 | 0 | 1 332 | 92 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 1 323 | 87 | 16 | 16 | 1 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 En raison de difficultés résiduelles de recrutement, l’ANSES a sous-exécuté son plafond d’emploi de 9 ETPT. Ces difficultés ont été particulièrement concentrées sur certains métiers (profils spécialisés en informatique).
 <!-- /tableau -->
@@ -8469,17 +8469,17 @@ Par ailleurs, 1 281 715 € de crédits de paiements ont été versés à diffé
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p225-t175 pages=225 -->
+<!-- tableau id=p225-t175 pages=225 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| INFOMA - Institut national de formation des personnels du ministère de l'agriculture | 44 | 5 | 0 | 0 | 0 | 0 |
-| + | 45 | 6 | 0 | 0 | 0 | 0 |
-| + | 44 | 4 | 0 | 0 | 0 | 0 |
-| Total | 44 | 5 | 0 | 0 | 0 | 0 |
-| + | 45 | 6 | 0 | 0 | 0 | 0 |
-| + | 44 | 4 | 0 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| INFOMA - Institut national de formation des personnels du ministère de l'agriculture | Réalisation 2022 | 44 | 5 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 45 | 6 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 44 | 4 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 44 | 5 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 45 | 6 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 44 | 4 | 0 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 L’INFOMA a respecté son plafond d’emplois 2023.
 <!-- /tableau -->

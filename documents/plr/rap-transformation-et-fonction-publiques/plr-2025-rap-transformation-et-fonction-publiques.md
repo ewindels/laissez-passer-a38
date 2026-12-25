@@ -3791,17 +3791,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p116-t507 pages=116 -->
+<!-- tableau id=p116-t507 pages=116 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| IRA - Instituts régionaux d'administration | 0 | 617 | 3 | 0 | 3 | 0 |
-| + | 0 | 870 | 2 | 0 | 2 | 0 |
-| + | 0 | 872 | 2 | 0 | 2 | 0 |
-| Total | 0 | 617 | 3 | 0 | 3 | 0 |
-| + | 0 | 870 | 2 | 0 | 2 | 0 |
-| + | 0 | 872 | 2 | 0 | 2 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| IRA - Instituts régionaux d'administration | Réalisation 2024 | 0 | 617 | 3 | 0 | 3 | 0 |
+| + | Prévision 2025 | 0 | 870 | 2 | 0 | 2 | 0 |
+| + | Réalisation 2025 | 0 | 872 | 2 | 0 | 2 | 0 |
+| Total | Réalisation 2024 | 0 | 617 | 3 | 0 | 3 | 0 |
+| + | Prévision 2025 | 0 | 870 | 2 | 0 | 2 | 0 |
+| + | Réalisation 2025 | 0 | 872 | 2 | 0 | 2 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 Sous réserve des chiffres définitifs contenus dans les comptes financiers 2025 qui seront soumis au vote de l’organe délibérant, les emplois rémunérés sous plafond par les IRA atteignent 872 ETPT, en forte augmentation par rapport à 2024. Cette augmentation s’explique par la réforme de la scolarité des IRA qui se traduit, en 2025, par une promotion exceptionnelle d’élèves-attachés en formation dans les IRA de janvier à août 2025, suivie d’une seconde promotion d’élèves-attachés à partir du 1er octobre 2025. Cette promotion supplémentaire avait pour objectif d’éviter une année blanche en 2025 (sans aucune sortie d’élèves attachés des IRA) avec le passage à la promotion unique débutant en octobre prévue à partir de l’année 2026. Un relèvement du plafond au niveau du programme de 127 ETPT a eu lieu à l’occasion de la loi de fin de gestion et avait pour but de couvrir les besoins liés à cette promotion exceptionnelle. Le dépassement du plafond de 2 ETPT est lié à des redoublements d’élèves-attachés.
 <!-- /tableau -->

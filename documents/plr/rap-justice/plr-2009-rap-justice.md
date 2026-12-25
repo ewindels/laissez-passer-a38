@@ -8400,56 +8400,48 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p245-t231 pages=245 -->
+<!-- tableau id=p245-t231 pages=245 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |  |
-| 01 | État major | 9 360 547 | 769 424 |  |  | 10 129 971 | 10 129 971 |
-| + |  | 11 743 769 | 6 401 122 |  | 603 700 |  | 18 748 591 |
-| 02 | Activité normative | 21 540 278 |  |  |  | 21 540 278 | 21 540 278 |
-| + |  | 21 642 842 |  |  |  |  | 21 642 842 |
-| 03 | Évaluation, contrôle, études et recherche | 11 110 796 | 2 388 209 |  |  | 13 499 005 | 13 499 005 |
-| + |  | 11 280 157 | 2 061 187 |  |  |  | 13 341 344 |
-| 04 | Gestion de l’administration centrale (libellé modifié) | 29 812 327 | 75 999 604 | 2 510 000 | 715 592 | 109 037 523 | 109 037 523 |
-| + |  | 49 794 823 | 114 093 508 | 20 550 786 | 2 654 500 |  | 187 093 617 |
-| 05 | Commission nationale informatique et libertés |  |  |  |  |  |  |
-| 06 | Haut Conseil au commissariat aux comptes |  |  |  |  |  |  |
-| 09 | Action informatique ministérielle | 13 713 739 | 45 555 267 | 13 334 733 |  | 72 603 739 | 72 603 739 |
-|  | (nouveau) (libellé modifié) |  |  |  |  |  |  |
-| 10 | Action sociale ministérielle | 10 056 017 | 23 248 446 |  |  | 33 304 463 | 33 304 463 |
-|  | (nouveau) |  |  |  |  |  |  |
-| Total des AE prévues en LFI |  | 95 593 704 | 147 960 950 | 15 844 733 | 715 592 | 260 114 979 | 260 114 979 |
-| Total des AE consommées |  | 94 461 591 | 122 555 817 | 20 550 786 | 3 258 200 |  | 240 826 394 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État major | Prévision LFI 2008 | 9 360 547 | 769 424 |  |  | 10 129 971 | 10 129 971 |
+| + |  | Consommation 2008 | 11 743 769 | 6 401 122 |  | 603 700 |  | 18 748 591 |
+| 02 | Activité normative | Prévision LFI 2008 | 21 540 278 |  |  |  | 21 540 278 | 21 540 278 |
+| + |  | Consommation 2008 | 21 642 842 |  |  |  |  | 21 642 842 |
+| 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2008 | 11 110 796 | 2 388 209 |  |  | 13 499 005 | 13 499 005 |
+| + |  | Consommation 2008 | 11 280 157 | 2 061 187 |  |  |  | 13 341 344 |
+| 04 | Gestion de l’administration centrale (libellé modifié) | Prévision LFI 2008 | 29 812 327 | 75 999 604 | 2 510 000 | 715 592 | 109 037 523 | 109 037 523 |
+| + |  | Consommation 2008 | 49 794 823 | 114 093 508 | 20 550 786 | 2 654 500 |  | 187 093 617 |
+| 05 | Commission nationale informatique et libertés |  |  |  |  |  |  |  |
+| 06 | Haut Conseil au commissariat aux comptes |  |  |  |  |  |  |  |
+| 09 | Action informatique ministérielle (nouveau) (libellé modifié) | Prévision LFI 2008 | 13 713 739 | 45 555 267 | 13 334 733 |  | 72 603 739 | 72 603 739 |
+| 10 | Action sociale ministérielle (nouveau) | Prévision LFI 2008 | 10 056 017 | 23 248 446 |  |  | 33 304 463 | 33 304 463 |
+| Total des AE prévues en LFI |  |  | 95 593 704 | 147 960 950 | 15 844 733 | 715 592 | 260 114 979 | 260 114 979 |
+| Total des AE consommées |  |  | 94 461 591 | 122 555 817 | 20 550 786 | 3 258 200 |  | 240 826 394 |
 <!-- /tableau -->
 
 #### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p245-t510 pages=245 -->
+<!-- tableau id=p245-t510 pages=245 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |  |
-| 01 | État major | 9 360 547 | 769 424 |  |  | 10 129 971 | 10 129 971 |
-| + |  | 11 743 769 | 3 797 123 |  | 533 700 |  | 16 074 592 |
-| 02 | Activité normative | 21 540 278 |  |  |  | 21 540 278 | 21 540 278 |
-| + |  | 21 642 842 |  |  |  |  | 21 642 842 |
-| 03 | Évaluation, contrôle, études et recherche | 11 110 796 | 2 388 209 |  |  | 13 499 005 | 13 499 005 |
-| + |  | 11 280 157 | 2 113 359 |  |  |  | 13 393 516 |
-| 04 | Gestion de l’administration centrale (libellé modifié) | 29 812 327 | 55 279 129 | 4 700 000 | 715 592 | 90 507 048 | 90 507 048 |
-| + |  | 49 794 823 | 114 966 072 | 21 058 617 | 1 199 500 |  | 187 019 012 |
-| 05 | Commission nationale informatique et libertés |  |  |  |  |  |  |
-| 06 | Haut Conseil au commissariat aux comptes |  |  |  |  |  |  |
-| 09 | Action informatique ministérielle | 13 713 739 | 53 050 288 | 13 386 000 |  | 80 150 027 | 80 150 027 |
-|  | (nouveau) (libellé modifié) |  |  |  |  |  |  |
-| 10 | Action sociale ministérielle | 10 056 017 | 22 248 446 |  |  | 32 304 463 | 32 304 463 |
-|  | (nouveau) |  |  |  |  |  |  |
-| Total des CP prévus en LFI |  | 95 593 704 | 133 735 496 | 18 086 000 | 715 592 | 248 130 792 | 248 130 792 |
-| Total des CP consommés |  | 94 461 591 | 120 876 554 | 21 058 617 | 1 733 200 |  | 238 129 962 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État major | Prévision LFI 2008 | 9 360 547 | 769 424 |  |  | 10 129 971 | 10 129 971 |
+| + |  | Consommation 2008 | 11 743 769 | 3 797 123 |  | 533 700 |  | 16 074 592 |
+| 02 | Activité normative | Prévision LFI 2008 | 21 540 278 |  |  |  | 21 540 278 | 21 540 278 |
+| + |  | Consommation 2008 | 21 642 842 |  |  |  |  | 21 642 842 |
+| 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2008 | 11 110 796 | 2 388 209 |  |  | 13 499 005 | 13 499 005 |
+| + |  | Consommation 2008 | 11 280 157 | 2 113 359 |  |  |  | 13 393 516 |
+| 04 | Gestion de l’administration centrale (libellé modifié) | Prévision LFI 2008 | 29 812 327 | 55 279 129 | 4 700 000 | 715 592 | 90 507 048 | 90 507 048 |
+| + |  | Consommation 2008 | 49 794 823 | 114 966 072 | 21 058 617 | 1 199 500 |  | 187 019 012 |
+| 05 | Commission nationale informatique et libertés |  |  |  |  |  |  |  |
+| 06 | Haut Conseil au commissariat aux comptes |  |  |  |  |  |  |  |
+| 09 | Action informatique ministérielle (nouveau) (libellé modifié) | Prévision LFI 2008 | 13 713 739 | 53 050 288 | 13 386 000 |  | 80 150 027 | 80 150 027 |
+| 10 | Action sociale ministérielle (nouveau) | Prévision LFI 2008 | 10 056 017 | 22 248 446 |  |  | 32 304 463 | 32 304 463 |
+| Total des CP prévus en LFI |  |  | 95 593 704 | 133 735 496 | 18 086 000 | 715 592 | 248 130 792 | 248 130 792 |
+| Total des CP consommés |  |  | 94 461 591 | 120 876 554 | 21 058 617 | 1 733 200 |  | 238 129 962 |
 <!-- /tableau -->
 
 <!-- p. 246 -->

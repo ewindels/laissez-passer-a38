@@ -348,50 +348,46 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p017-t254 pages=17 -->
+<!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |
-| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 660 000 000 | 660 000 000 | 660 000 000 |
-| + |  |  | 1 614 600 079 | 1 614 600 079 |  |
-| 03 | Achats ou souscriptions de titres, |  |  |  |  |
-|  | parts ou droits de société |  | 1 541 596 | 1 541 596 |  |
-| 04 | Autres investissements financiers de nature patrimoniale |  | 40 000 000 | 40 000 000 | 40 000 000 |
-| + |  |  | 6 500 000 | 6 500 000 |  |
-| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 100 000 000 | 100 000 000 | 100 000 000 |
-| + |  | 1 918 149 |  | 1 918 149 |  |
-| Total des AE prévues en LFI |  |  | 800 000 000 | 800 000 000 | 800 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+4 662 874 728 |  | \+4 662 874 728 |  |
-| Total des AE ouvertes |  | 5 462 874 728 |  | 5 462 874 728 |  |
-| Total des AE consommées |  | 1 918 149 | 1 622 641 675 | 1 624 559 824 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2008 |  | 660 000 000 | 660 000 000 | 660 000 000 |
+| + |  | Consommation 2008 |  | 1 614 600 079 | 1 614 600 079 |  |
+| 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  |  |  |  |
+| + |  | Consommation 2008 |  | 1 541 596 | 1 541 596 |  |
+| 04 | Autres investissements financiers de nature patrimoniale | Prévision LFI 2008 |  | 40 000 000 | 40 000 000 | 40 000 000 |
+| + |  | Consommation 2008 |  | 6 500 000 | 6 500 000 |  |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI 2008 |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| + |  | Consommation 2008 | 1 918 149 |  | 1 918 149 |  |
+| Total des AE prévues en LFI |  |  |  | 800 000 000 | 800 000 000 | 800 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | Prévision LFI 2008 | \+4 662 874 728 |  | \+4 662 874 728 |  |
+| Total des AE ouvertes |  | Prévision LFI 2008 | 5 462 874 728 |  | 5 462 874 728 |  |
+| Total des AE consommées |  |  | 1 918 149 | 1 622 641 675 | 1 624 559 824 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p017-t544 pages=17 -->
+<!-- tableau id=p017-t544 pages=17 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |
-| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 660 000 000 | 660 000 000 | 660 000 000 |
-| + |  |  | 1 614 600 079 | 1 614 600 079 |  |
-| 03 | Achats ou souscriptions de titres, |  |  |  |  |
-|  | parts ou droits de société |  | 1 541 596 | 1 541 596 |  |
-| 04 | Autres investissements financiers de nature patrimoniale |  | 40 000 000 | 40 000 000 | 40 000 000 |
-| + |  |  | 6 500 000 | 6 500 000 |  |
-| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 100 000 000 | 100 000 000 | 100 000 000 |
-| + |  | 1 054 529 |  | 1 054 529 |  |
-| Total des CP prévus en LFI |  |  | 800 000 000 | 800 000 000 | 800 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+4 662 874 728 |  | \+4 662 874 728 |  |
-| Total des CP ouverts |  | 5 462 874 728 |  | 5 462 874 728 |  |
-| Total des CP consommés |  | 1 054 529 | 1 622 641 675 | 1 623 696 204 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2008 |  | 660 000 000 | 660 000 000 | 660 000 000 |
+| + |  | Consommation 2008 |  | 1 614 600 079 | 1 614 600 079 |  |
+| 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  |  |  |  |
+| + |  | Consommation 2008 |  | 1 541 596 | 1 541 596 |  |
+| 04 | Autres investissements financiers de nature patrimoniale | Prévision LFI 2008 |  | 40 000 000 | 40 000 000 | 40 000 000 |
+| + |  | Consommation 2008 |  | 6 500 000 | 6 500 000 |  |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI 2008 |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| + |  | Consommation 2008 | 1 054 529 |  | 1 054 529 |  |
+| Total des CP prévus en LFI |  |  |  | 800 000 000 | 800 000 000 | 800 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | Prévision LFI 2008 | \+4 662 874 728 |  | \+4 662 874 728 |  |
+| Total des CP ouverts |  | Prévision LFI 2008 | 5 462 874 728 |  | 5 462 874 728 |  |
+| Total des CP consommés |  |  | 1 054 529 | 1 622 641 675 | 1 623 696 204 |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -401,23 +397,21 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t255 pages=18 -->
+<!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |
-| › 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 300 000 000 | 1 300 000 000 | 1 300 000 000 |
-| + |  |  | 464 052 317 |  | 464 052 317 |
-| ›› 03 | Achats ou souscriptions de titres, |  |  |  |  |
-| › | parts ou droits de société |  | -268 780 564 |  | -268 780 564 |
-| ›› 04 | Autres investissements financiers |  |  |  |  |
-| › | de nature patrimoniale |  | 3 567 143 |  | 3 567 143 |
-| ›› 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 100 000 000 | 100 000 000 | 100 000 000 |
-| + |  | 44 785 703 |  |  | 44 785 703 |
-| Total des AE prévues en LFI |  |  | 1 400 000 000 | 1 400 000 000 | 1 400 000 000 |
-| Total des AE consommées |  | 44 785 703 | 198 838 896 |  | 243 624 599 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2007 |  | 1 300 000 000 | 1 300 000 000 | 1 300 000 000 |
+| + |  | Consommation 2007 |  | 464 052 317 |  | 464 052 317 |
+| 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  |  |  |  |
+| + |  | Consommation 2007 |  | -268 780 564 |  | -268 780 564 |
+| 04 | Autres investissements financiers de nature patrimoniale |  |  |  |  |  |
+| + |  | Consommation 2007 |  | 3 567 143 |  | 3 567 143 |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI 2007 |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| + |  | Consommation 2007 | 44 785 703 |  |  | 44 785 703 |
+| Total des AE prévues en LFI |  |  |  | 1 400 000 000 | 1 400 000 000 | 1 400 000 000 |
+| Total des AE consommées |  |  | 44 785 703 | 198 838 896 |  | 243 624 599 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
@@ -429,13 +423,13 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |  |  |
 | Consommation 2007 |  |  |  |  |  |
-| › 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 300 000 000 | 1 300 000 000 | 1 300 000 000 |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 1 300 000 000 | 1 300 000 000 | 1 300 000 000 |
 | + |  |  | 464 052 317 |  | 464 052 317 |
-| ›› 03 | Achats ou souscriptions de titres, |  |  |  |  |
-| › | parts ou droits de société |  | 5 |  | 5 |
-| ›› 04 | Autres investissements financiers |  |  |  |  |
-| › | de nature patrimoniale |  | 3 567 143 |  | 3 567 143 |
-| ›› 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| 03 | Achats ou souscriptions de titres, |  |  |  |  |
+| + | parts ou droits de société |  | 5 |  | 5 |
+| 04 | Autres investissements financiers |  |  |  |  |
+| + | de nature patrimoniale |  | 3 567 143 |  | 3 567 143 |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 100 000 000 | 100 000 000 | 100 000 000 |
 | + |  | 44 785 703 |  |  | 44 785 703 |
 | Total des CP prévus en LFI |  |  | 1 400 000 000 | 1 400 000 000 | 1 400 000 000 |
 | Total des CP consommés |  | 44 785 703 | 467 619 465 |  | 512 405 168 |

@@ -2895,23 +2895,23 @@ ONAC : l’écart de 3,5 M€ entre la prévision en LFI et l’exécution s’e
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p074-t374 pages=74 -->
+<!-- tableau id=p074-t374 pages=74 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| INI - Institution nationale des Invalides | 0 | 380 | 8 | 0 | 0 | 0 |
-| + | 0 | 410 | 9 | 0 | 5 | 0 |
-| + | 1 | 366 | 6 | 0 | 0 | 0 |
-| ONAC-VG - Office national des anciens combattants et victimes de guerre | 0 | 757 | 19 | 0 | 19 | 0 |
-| + | 0 | 779 | 26 | 6 | 20 | 0 |
-| + | 0 | 746 | 17 | 2 | 15 | 0 |
-| Conseil national des communes « | 0 | 16 | 1 | 0 | 0 | 0 |
-| › Compagnon de la Libération » | 0 | 16 | 1 | 0 | 0 | 0 |
-| + | 0 | 16 | 0 | 0 | 0 | 0 |
-| Total | 0 | 1 153 | 28 | 0 | 19 | 0 |
-| + | 0 | 1 205 | 36 | 6 | 25 | 0 |
-| + | 1 | 1 128 | 23 | 2 | 15 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| INI - Institution nationale des Invalides | Réalisation 2024 | 0 | 380 | 8 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 410 | 9 | 0 | 5 | 0 |
+| + | Réalisation 2025 | 1 | 366 | 6 | 0 | 0 | 0 |
+| ONAC-VG - Office national des anciens combattants et victimes de guerre | Réalisation 2024 | 0 | 757 | 19 | 0 | 19 | 0 |
+| + | Prévision 2025 | 0 | 779 | 26 | 6 | 20 | 0 |
+| + | Réalisation 2025 | 0 | 746 | 17 | 2 | 15 | 0 |
+| Conseil national des communes « Compagnon de la Libération » | Réalisation 2024 | 0 | 16 | 1 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 16 | 1 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 16 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2024 | 0 | 1 153 | 28 | 0 | 19 | 0 |
+| + | Prévision 2025 | 0 | 1 205 | 36 | 6 | 25 | 0 |
+| + | Réalisation 2025 | 1 | 1 128 | 23 | 2 | 15 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 La volumétrie des ETPT de l’INI s’est réduite en 2025, cette situation s’explique par deux facteurs :
 <!-- /tableau -->

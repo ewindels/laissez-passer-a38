@@ -672,56 +672,52 @@ Le Programme 105 a fait face à plusieurs dépenses non prévues, qu’il a fina
 
 #### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p026-t255 pages=26 -->
+<!-- tableau id=p026-t255 pages=26 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |  |  |
-| 01 | Coordination de l’action diplomatique | 59 896 099 | 29 390 355 |  | 2 751 691 |  | 92 038 145 | 92 188 145 |
-| + |  | 60 832 282 | 26 290 108 | -9 148 | 3 366 419 |  |  | 90 479 661 |
-| 02 | Action européenne | 3 874 255 | 819 924 |  | 51 826 475 |  | 56 520 654 | 56 520 654 |
-| + |  | 4 100 487 | 1 280 200 | -400 | 49 734 427 |  |  | 55 114 714 |
-| 04 | Contributions internationales | 0 |  |  | 737 440 425 |  | 737 440 425 | 737 440 425 |
-| + |  |  |  |  | 763 427 813 |  |  | 763 427 813 |
-| 05 | Coopération de sécurité et de défense | 60 036 346 | 6 176 355 |  | 25 645 303 |  | 91 858 004 | 96 808 004 |
-| + |  | 62 053 671 | 5 586 047 |  | 19 181 127 |  |  | 86 820 845 |
-| 06 | Soutien | 99 949 380 | 159 573 522 | 10 648 261 |  |  | 270 171 163 | 270 904 163 |
-| + |  | 98 940 446 | 196 309 587 | -51 242 260 |  |  |  | 244 007 773 |
-| 07 | Réseau diplomatique | 309 095 444 | 172 202 483 | 2 933 559 |  |  | 484 231 486 | 486 408 486 |
-| + |  | 332 126 403 | 211 204 400 | 11 362 182 | 933 000 | 53 886 |  | 555 679 871 |
-| 40 | Présidence française du G8/G20 |  |  |  |  |  |  |  |
-|  |  |  | 1 400 915 |  |  |  |  | 1 400 915 |
-| Total des AE prévues en LFI |  | 532 851 524 | 368 162 639 | 13 581 820 | 817 663 894 |  | 1 732 259 877 | 1 740 269 877 |
-| Total des AE consommées |  | 558 053 289 | 442 071 257 | -39 889 626 | 836 642 786 | 53 886 |  | 1 796 931 592 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de l’action diplomatique | Prévision LFI 2010 | 59 896 099 | 29 390 355 |  | 2 751 691 |  | 92 038 145 | 92 188 145 |
+| + |  | Consommation 2010 | 60 832 282 | 26 290 108 | -9 148 | 3 366 419 |  |  | 90 479 661 |
+| 02 | Action européenne | Prévision LFI 2010 | 3 874 255 | 819 924 |  | 51 826 475 |  | 56 520 654 | 56 520 654 |
+| + |  | Consommation 2010 | 4 100 487 | 1 280 200 | -400 | 49 734 427 |  |  | 55 114 714 |
+| 04 | Contributions internationales | Prévision LFI 2010 | 0 |  |  | 737 440 425 |  | 737 440 425 | 737 440 425 |
+| + |  | Consommation 2010 |  |  |  | 763 427 813 |  |  | 763 427 813 |
+| 05 | Coopération de sécurité et de défense | Prévision LFI 2010 | 60 036 346 | 6 176 355 |  | 25 645 303 |  | 91 858 004 | 96 808 004 |
+| + |  | Consommation 2010 | 62 053 671 | 5 586 047 |  | 19 181 127 |  |  | 86 820 845 |
+| 06 | Soutien | Prévision LFI 2010 | 99 949 380 | 159 573 522 | 10 648 261 |  |  | 270 171 163 | 270 904 163 |
+| + |  | Consommation 2010 | 98 940 446 | 196 309 587 | -51 242 260 |  |  |  | 244 007 773 |
+| 07 | Réseau diplomatique | Prévision LFI 2010 | 309 095 444 | 172 202 483 | 2 933 559 |  |  | 484 231 486 | 486 408 486 |
+| + |  | Consommation 2010 | 332 126 403 | 211 204 400 | 11 362 182 | 933 000 | 53 886 |  | 555 679 871 |
+| 40 | Présidence française du G8/G20 |  |  |  |  |  |  |  |  |
+| + |  | Consommation 2010 |  | 1 400 915 |  |  |  |  | 1 400 915 |
+| Total des AE prévues en LFI |  |  | 532 851 524 | 368 162 639 | 13 581 820 | 817 663 894 |  | 1 732 259 877 | 1 740 269 877 |
+| Total des AE consommées |  |  | 558 053 289 | 442 071 257 | -39 889 626 | 836 642 786 | 53 886 |  | 1 796 931 592 |
 <!-- /tableau -->
 
 #### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p026-t531 pages=26 -->
+<!-- tableau id=p026-t531 pages=26 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |  |  |
-| 01 | Coordination de l’action diplomatique | 59 896 099 | 27 963 600 |  | 2 756 146 |  | 90 615 845 | 90 765 845 |
-| + |  | 60 832 282 | 30 986 459 | 0 | 3 366 419 |  |  | 95 185 160 |
-| 02 | Action européenne | 3 874 255 | 821 259 |  | 43 294 599 |  | 47 990 113 | 47 990 113 |
-| + |  | 4 100 487 | 1 278 776 | 0 | 43 273 131 |  |  | 48 652 394 |
-| 04 | Contributions internationales | 0 |  |  | 738 640 997 |  | 738 640 997 | 738 640 997 |
-| + |  |  |  |  | 775 661 240 |  |  | 775 661 240 |
-| 05 | Coopération de sécurité et de défense | 60 036 346 | 6 186 410 |  | 25 242 817 |  | 91 465 573 | 96 415 573 |
-| + |  | 62 053 671 | 5 530 310 |  | 21 530 582 |  |  | 89 114 563 |
-| 06 | Soutien | 99 949 380 | 129 426 644 | 19 461 694 |  |  | 248 837 718 | 249 570 718 |
-| + |  | 98 940 446 | 136 746 149 | 15 748 371 |  |  |  | 251 434 966 |
-| 07 | Réseau diplomatique | 309 095 444 | 172 482 833 | 2 938 335 |  |  | 484 516 612 | 486 693 612 |
-| + |  | 332 126 403 | 210 879 570 | 11 586 270 | 863 342 | 53 886 |  | 555 509 471 |
-| 40 | Présidence française du G8/G20 |  |  |  |  |  |  |  |
-|  |  |  | 68 339 |  |  |  |  | 68 339 |
-| Total des CP prévus en LFI |  | 532 851 524 | 336 880 746 | 22 400 029 | 809 934 559 |  | 1 702 066 858 | 1 710 076 858 |
-| Total des CP consommés |  | 558 053 289 | 385 489 603 | 27 334 641 | 844 694 714 | 53 886 |  | 1 815 626 133 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de l’action diplomatique | Prévision LFI 2010 | 59 896 099 | 27 963 600 |  | 2 756 146 |  | 90 615 845 | 90 765 845 |
+| + |  | Consommation 2010 | 60 832 282 | 30 986 459 | 0 | 3 366 419 |  |  | 95 185 160 |
+| 02 | Action européenne | Prévision LFI 2010 | 3 874 255 | 821 259 |  | 43 294 599 |  | 47 990 113 | 47 990 113 |
+| + |  | Consommation 2010 | 4 100 487 | 1 278 776 | 0 | 43 273 131 |  |  | 48 652 394 |
+| 04 | Contributions internationales | Prévision LFI 2010 | 0 |  |  | 738 640 997 |  | 738 640 997 | 738 640 997 |
+| + |  | Consommation 2010 |  |  |  | 775 661 240 |  |  | 775 661 240 |
+| 05 | Coopération de sécurité et de défense | Prévision LFI 2010 | 60 036 346 | 6 186 410 |  | 25 242 817 |  | 91 465 573 | 96 415 573 |
+| + |  | Consommation 2010 | 62 053 671 | 5 530 310 |  | 21 530 582 |  |  | 89 114 563 |
+| 06 | Soutien | Prévision LFI 2010 | 99 949 380 | 129 426 644 | 19 461 694 |  |  | 248 837 718 | 249 570 718 |
+| + |  | Consommation 2010 | 98 940 446 | 136 746 149 | 15 748 371 |  |  |  | 251 434 966 |
+| 07 | Réseau diplomatique | Prévision LFI 2010 | 309 095 444 | 172 482 833 | 2 938 335 |  |  | 484 516 612 | 486 693 612 |
+| + |  | Consommation 2010 | 332 126 403 | 210 879 570 | 11 586 270 | 863 342 | 53 886 |  | 555 509 471 |
+| 40 | Présidence française du G8/G20 |  |  |  |  |  |  |  |  |
+| + |  | Consommation 2010 |  | 68 339 |  |  |  |  | 68 339 |
+| Total des CP prévus en LFI |  |  | 532 851 524 | 336 880 746 | 22 400 029 | 809 934 559 |  | 1 702 066 858 | 1 710 076 858 |
+| Total des CP consommés |  |  | 558 053 289 | 385 489 603 | 27 334 641 | 844 694 714 | 53 886 |  | 1 815 626 133 |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -6113,19 +6109,19 @@ Pour les EGD, le taux d’exécution est de 67 %.
 
 #### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p172-t179 pages=172 unite="(en milliers d’euros)" -->
+<!-- tableau id=p172-t179 pages=172 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| programme 151 |  |  | 113 050 |  | 113 050 |
-| + |  |  | 117 718 |  | 117 718 |
-| programme 185 EGD | 100 968 | 204 659 |  | 23 412 | 329 039 |
-| + | 98 669 | 198 583 |  | 15 763 | 313 015 |
-| programme 185 hors EGD | 548 190 | 33 668 |  | 36 720 | 618 578 |
-| + | 544 348 | 35 839 |  | 20 569 | 600 756 |
-| Total des crédits prévus | 649 158 | 238 327 | 113 050 | 60 132 | 1 060 667 |
-| Total des crédits consommés | 643 017 | 234 422 | 117 718 | 36 332 | 1 031 489 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| programme 151 | Prévision |  |  | 113 050 |  | 113 050 |
+| + | Consommation |  |  | 117 718 |  | 117 718 |
+| programme 185 EGD | Prévision | 100 968 | 204 659 |  | 23 412 | 329 039 |
+| + | Consommation | 98 669 | 198 583 |  | 15 763 | 313 015 |
+| programme 185 hors EGD | Prévision | 548 190 | 33 668 |  | 36 720 | 618 578 |
+| + | Consommation | 544 348 | 35 839 |  | 20 569 | 600 756 |
+| Total des crédits prévus |  | 649 158 | 238 327 | 113 050 | 60 132 | 1 060 667 |
+| Total des crédits consommés |  | 643 017 | 234 422 | 117 718 | 36 332 | 1 031 489 |
 <!-- /tableau -->
 
 Cette répartition tient compte uniquement des charges décaissables (hors compte 68) : 18,71 M€ en BP 2011 et 26,05 M€ en exécution 2011. L’augmentation significative du compte 68 concerne les EGD et notamment les établissements en Tunisie et au Maroc qui ont procédé à une mise à jour de leurs inventaires et amortissements, conduisant à un important rattrapage des amortissements en 2011.
@@ -8682,31 +8678,28 @@ Les données chiffrées relevées au cours de la présidence française du G20 e
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p245-t221 pages=245 -->
+<!-- tableau id=p245-t221 pages=245 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Organisation du sommet du G8 |  | 19 951 546 | 19 951 546 |  | 16 955 901 | 16 955 901 |
-| + | (nouveau) |  | 31 357 714 | 31 357 714 |  | 31 181 832 | 31 181 832 |
-| 02 | Organisation du sommet du G20 |  | 25 000 000 | 25 000 000 |  | 10 000 000 | 10 000 000 |
-| + | (nouveau) |  | 25 182 944 | 25 182 944 |  | 13 195 433 | 13 195 433 |
-| 03 | Activités diplomatiques |  | 6 000 000 | 6 000 000 |  | 8 000 000 | 8 000 000 |
-| + | préparatoires aux sommets du |  | 1 431 889 | 1 431 889 |  | 1 962 567 | 1 962 567 |
-|  | G20 et du G8 (nouveau) |  |  |  |  |  |  |
-| 04 | Organisation de réunions |  | 2 000 000 | 2 000 000 |  | 4 000 000 | 4 000 000 |
-| + | relevant de la compétence du ministère des affaires étrangères et européennes |  | 2 341 237 | 2 341 237 |  | 2 172 878 | 2 172 878 |
-|  | (nouveau) |  |  |  |  |  |  |
-| 05 | Organisation de réunions |  | 6 000 000 | 6 000 000 |  | 7 000 000 | 7 000 000 |
-| + | relevant de la compétence du ministère de l’économie, de l’industrie et de l’emploi |  | 8 591 851 | 8 591 851 |  | 10 708 170 | 10 708 170 |
-|  | (nouveau) |  |  |  |  |  |  |
-| 06 | Activités interministérielles |  | 1 000 000 | 1 000 000 |  | 4 000 000 | 4 000 000 |
-| + | (nouveau) |  | 2 859 302 | 2 859 302 |  | 2 326 469 | 2 326 469 |
-| Total des crédits prévus en LFI |  |  | 59 951 546 | 59 951 546 |  | 49 955 901 | 49 955 901 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+20 865 146 | \+20 865 146 | 0 | \+14 061 323 | \+14 061 323 |
-| Total des crédits ouverts |  | 0 | 80 816 692 | 80 816 692 | 0 | 64 017 224 | 64 017 224 |
-| Total des crédits consommés |  |  | 71 764 937 | 71 764 937 |  | 61 547 349 | 61 547 349 |
-| Crédits consommés - crédits ouverts |  | 0 | -9 051 755 | -9 051 755 | 0 | -2 469 875 | -2 469 875 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Organisation du sommet du G8 (nouveau) | Prévision LFI |  | 19 951 546 | 19 951 546 |  | 16 955 901 | 16 955 901 |
+| + |  | Consommation |  | 31 357 714 | 31 357 714 |  | 31 181 832 | 31 181 832 |
+| 02 | Organisation du sommet du G20 (nouveau) | Prévision LFI |  | 25 000 000 | 25 000 000 |  | 10 000 000 | 10 000 000 |
+| + |  | Consommation |  | 25 182 944 | 25 182 944 |  | 13 195 433 | 13 195 433 |
+| 03 | Activités diplomatiques préparatoires aux sommets du G20 et du G8 (nouveau) | Prévision LFI |  | 6 000 000 | 6 000 000 |  | 8 000 000 | 8 000 000 |
+| + |  | Consommation |  | 1 431 889 | 1 431 889 |  | 1 962 567 | 1 962 567 |
+| 04 | Organisation de réunions relevant de la compétence du ministère des affaires étrangères et européennes (nouveau) | Prévision LFI |  | 2 000 000 | 2 000 000 |  | 4 000 000 | 4 000 000 |
+| + |  | Consommation |  | 2 341 237 | 2 341 237 |  | 2 172 878 | 2 172 878 |
+| 05 | Organisation de réunions relevant de la compétence du ministère de l’économie, de l’industrie et de l’emploi (nouveau) | Prévision LFI |  | 6 000 000 | 6 000 000 |  | 7 000 000 | 7 000 000 |
+| + |  | Consommation |  | 8 591 851 | 8 591 851 |  | 10 708 170 | 10 708 170 |
+| 06 | Activités interministérielles (nouveau) | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 4 000 000 | 4 000 000 |
+| + |  | Consommation |  | 2 859 302 | 2 859 302 |  | 2 326 469 | 2 326 469 |
+| Total des crédits prévus en LFI |  |  |  | 59 951 546 | 59 951 546 |  | 49 955 901 | 49 955 901 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+20 865 146 | \+20 865 146 | 0 | \+14 061 323 | \+14 061 323 |
+| Total des crédits ouverts |  |  | 0 | 80 816 692 | 80 816 692 | 0 | 64 017 224 | 64 017 224 |
+| Total des crédits consommés |  |  |  | 71 764 937 | 71 764 937 |  | 61 547 349 | 61 547 349 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -9 051 755 | -9 051 755 | 0 | -2 469 875 | -2 469 875 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

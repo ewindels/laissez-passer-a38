@@ -2151,17 +2151,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p066-t606 pages=66 -->
+<!-- tableau id=p066-t606 pages=66 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| LADOM - L'agence de l'Outre-mer pour la mobilité | 0 | 122 | 12 | 12 | 0 | 10 |
-| + | 0 | 140 | 15 | 15 | 0 | 10 |
-| + | 0 | 137 | 13 | 13 | 0 | 8 |
-| Total | 0 | 122 | 12 | 12 | 0 | 10 |
-| + | 0 | 140 | 15 | 15 | 0 | 10 |
-| + | 0 | 137 | 13 | 13 | 0 | 8 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| LADOM - L'agence de l'Outre-mer pour la mobilité | Réalisation 2023 | 0 | 122 | 12 | 12 | 0 | 10 |
+| + | Prévision 2024 | 0 | 140 | 15 | 15 | 0 | 10 |
+| + | Réalisation 2024 | 0 | 137 | 13 | 13 | 0 | 8 |
+| Total | Réalisation 2023 | 0 | 122 | 12 | 12 | 0 | 10 |
+| + | Prévision 2024 | 0 | 140 | 15 | 15 | 0 | 10 |
+| + | Réalisation 2024 | 0 | 137 | 13 | 13 | 0 | 8 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->

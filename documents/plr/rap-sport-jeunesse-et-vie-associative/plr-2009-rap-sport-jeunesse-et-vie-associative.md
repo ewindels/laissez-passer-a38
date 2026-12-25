@@ -2566,48 +2566,44 @@ La préparation du service civique qui va entrer en vigueur au premier semestre 
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p081-t255 pages=81 -->
+<!-- tableau id=p081-t255 pages=81 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |
-| 01 | Développement de la vie associative | 848 284 | 17 438 192 | 18 286 476 | 18 286 476 |
-| + |  | 814 927 | 18 675 858 |  | 19 490 785 |
-| 02 | Promotion des actions en faveur de la jeunesse | 6 105 261 | 52 939 204 | 59 044 465 | 59 044 465 |
-| + |  | 5 012 831 | 50 981 341 |  | 55 994 172 |
-| 03 | Promotion des actions en faveur de l’éducation populaire | 2 411 245 | 44 678 300 | 47 089 545 | 47 089 545 |
-| + |  | 1 950 921 | 40 932 435 |  | 42 883 356 |
-| 04 | Protection des jeunes |  |  |  |  |
-|  |  | 0 | 0 |  | 0 |
-| 05 | Promotion de l’animation et de l’encadrement associatif | 823 754 | 8 926 666 | 9 750 420 | 9 750 420 |
-| + |  | 1 401 921 | 6 717 278 |  | 8 119 199 |
-| Total des AE prévues en LFI |  | 10 188 544 | 123 982 362 | 134 170 906 | 134 170 906 |
-| Total des AE consommées |  | 9 180 600 | 117 306 912 |  | 126 487 512 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement de la vie associative | Prévision LFI 2008 | 848 284 | 17 438 192 | 18 286 476 | 18 286 476 |
+| + |  | Consommation 2008 | 814 927 | 18 675 858 |  | 19 490 785 |
+| 02 | Promotion des actions en faveur de la jeunesse | Prévision LFI 2008 | 6 105 261 | 52 939 204 | 59 044 465 | 59 044 465 |
+| + |  | Consommation 2008 | 5 012 831 | 50 981 341 |  | 55 994 172 |
+| 03 | Promotion des actions en faveur de l’éducation populaire | Prévision LFI 2008 | 2 411 245 | 44 678 300 | 47 089 545 | 47 089 545 |
+| + |  | Consommation 2008 | 1 950 921 | 40 932 435 |  | 42 883 356 |
+| 04 | Protection des jeunes |  |  |  |  |  |
+| + |  | Consommation 2008 | 0 | 0 |  | 0 |
+| 05 | Promotion de l’animation et de l’encadrement associatif | Prévision LFI 2008 | 823 754 | 8 926 666 | 9 750 420 | 9 750 420 |
+| + |  | Consommation 2008 | 1 401 921 | 6 717 278 |  | 8 119 199 |
+| Total des AE prévues en LFI |  |  | 10 188 544 | 123 982 362 | 134 170 906 | 134 170 906 |
+| Total des AE consommées |  |  | 9 180 600 | 117 306 912 |  | 126 487 512 |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p081-t488 pages=81 -->
+<!-- tableau id=p081-t488 pages=81 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |
-| 01 | Développement de la vie associative | 848 284 | 17 438 192 | 18 286 476 | 18 286 476 |
-| + |  | 832 098 | 19 086 641 |  | 19 918 739 |
-| 02 | Promotion des actions en faveur de la jeunesse | 6 105 261 | 52 788 545 | 58 893 806 | 58 893 806 |
-| + |  | 4 826 529 | 52 185 669 |  | 57 012 198 |
-| 03 | Promotion des actions en faveur de l’éducation populaire | 2 411 245 | 44 678 300 | 47 089 545 | 47 089 545 |
-| + |  | 1 953 837 | 40 944 092 |  | 42 897 929 |
-| 04 | Protection des jeunes |  |  |  |  |
-|  |  | 0 | 0 |  | 0 |
-| 05 | Promotion de l’animation et de l’encadrement associatif | 823 754 | 8 926 666 | 9 750 420 | 9 750 420 |
-| + |  | 1 335 385 | 6 812 743 |  | 8 148 128 |
-| Total des CP prévus en LFI |  | 10 188 544 | 123 831 703 | 134 020 247 | 134 020 247 |
-| Total des CP consommés |  | 8 947 849 | 119 029 145 |  | 127 976 994 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement de la vie associative | Prévision LFI 2008 | 848 284 | 17 438 192 | 18 286 476 | 18 286 476 |
+| + |  | Consommation 2008 | 832 098 | 19 086 641 |  | 19 918 739 |
+| 02 | Promotion des actions en faveur de la jeunesse | Prévision LFI 2008 | 6 105 261 | 52 788 545 | 58 893 806 | 58 893 806 |
+| + |  | Consommation 2008 | 4 826 529 | 52 185 669 |  | 57 012 198 |
+| 03 | Promotion des actions en faveur de l’éducation populaire | Prévision LFI 2008 | 2 411 245 | 44 678 300 | 47 089 545 | 47 089 545 |
+| + |  | Consommation 2008 | 1 953 837 | 40 944 092 |  | 42 897 929 |
+| 04 | Protection des jeunes |  |  |  |  |  |
+| + |  | Prévision LFI 2008 | 0 | 0 |  | 0 |
+| 05 | Promotion de l’animation et de l’encadrement associatif | Prévision LFI 2008 | 823 754 | 8 926 666 | 9 750 420 | 9 750 420 |
+| + |  | Consommation 2008 | 1 335 385 | 6 812 743 |  | 8 148 128 |
+| Total des CP prévus en LFI |  |  | 10 188 544 | 123 831 703 | 134 020 247 | 134 020 247 |
+| Total des CP consommés |  |  | 8 947 849 | 119 029 145 |  | 127 976 994 |
 <!-- /tableau -->
 
 <!-- p. 82 -->

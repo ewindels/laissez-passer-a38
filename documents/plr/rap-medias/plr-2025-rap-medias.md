@@ -2450,32 +2450,32 @@ Le versement de 40 000 € en faveur de l’École nationale supérieure des sci
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p080-t296 pages=80 -->
+<!-- tableau id=p080-t296 pages=80 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| BnF - Bibliothèque nationale de France | 0 | 2 131 | 15 | 0 | 0 | 0 |
-| + | 0 | 2 202 | 13 | 0 | 13 | 0 |
-| + | 0 | 2 121 | 14 | 0 | 0 | 0 |
-| BPI - Bibliothèque publique d'information | 196 | 54 | 5 | 0 | 1 | 0 |
-| + | 206 | 60 | 1 | 0 | 1 | 0 |
-| + | 194 | 40 | 6 | 0 | 3 | 0 |
-| CNM - Centre national de la musique | 0 | 119 | 10 | 0 | 10 | 0 |
-| + | 0 | 121 | 10 | 0 | 0 | 0 |
-| + | 0 | 120 | 13 | 0 | 13 | 0 |
-| CNL - Centre national du livre | 2 | 63 | 3 | 0 | 3 | 0 |
-| + | 2 | 63 | 3 | 3 | 0 | 0 |
-| + | 2 | 63 | 3 | 0 | 3 | 0 |
-| CNC - Centre national du cinéma et de l'image animée | 0 | 460 | 12 | 0 | 6 | 0 |
-| + | 0 | 450 | 0 | 0 | 0 | 0 |
-| + | 0 | 459 | 13 | 0 | 0 | 0 |
-| Cinémathèque française | 0 | 206 | 4 | 0 | 4 | 0 |
-| + | 0 | 213 | 0 | 0 | 0 | 0 |
-| + | 0 | 207 | 0 | 0 | 0 | 0 |
-| Total | 198 | 3 033 | 49 | 0 | 24 | 0 |
-| + | 208 | 3 109 | 27 | 3 | 14 | 0 |
-| + | 196 | 3 010 | 49 | 0 | 19 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BnF - Bibliothèque nationale de France | Réalisation 2024 | 0 | 2 131 | 15 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 2 202 | 13 | 0 | 13 | 0 |
+| + | Réalisation 2025 | 0 | 2 121 | 14 | 0 | 0 | 0 |
+| BPI - Bibliothèque publique d'information | Réalisation 2024 | 196 | 54 | 5 | 0 | 1 | 0 |
+| + | Prévision 2025 | 206 | 60 | 1 | 0 | 1 | 0 |
+| + | Réalisation 2025 | 194 | 40 | 6 | 0 | 3 | 0 |
+| CNM - Centre national de la musique | Réalisation 2024 | 0 | 119 | 10 | 0 | 10 | 0 |
+| + | Prévision 2025 | 0 | 121 | 10 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 120 | 13 | 0 | 13 | 0 |
+| CNL - Centre national du livre | Réalisation 2024 | 2 | 63 | 3 | 0 | 3 | 0 |
+| + | Prévision 2025 | 2 | 63 | 3 | 3 | 0 | 0 |
+| + | Réalisation 2025 | 2 | 63 | 3 | 0 | 3 | 0 |
+| CNC - Centre national du cinéma et de l'image animée | Réalisation 2024 | 0 | 460 | 12 | 0 | 6 | 0 |
+| + | Prévision 2025 | 0 | 450 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 459 | 13 | 0 | 0 | 0 |
+| Cinémathèque française | Réalisation 2024 | 0 | 206 | 4 | 0 | 4 | 0 |
+| + | Prévision 2025 | 0 | 213 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 207 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2024 | 198 | 3 033 | 49 | 0 | 24 | 0 |
+| + | Prévision 2025 | 208 | 3 109 | 27 | 3 | 14 | 0 |
+| + | Réalisation 2025 | 196 | 3 010 | 49 | 0 | 19 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->

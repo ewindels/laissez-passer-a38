@@ -2909,21 +2909,21 @@ L’écart temporel entre l’année de versement des dotations fonds propres et
 
 Avertissement
 
-<!-- tableau id=p081-t619 pages=81 unite="(en milliers d’euros)" -->
+<!-- tableau id=p081-t619 pages=81 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| enseignement | 13 247 | 2 150 | 2 023 | 0 | 0 | 870 | 4 050 | 16 267 | 19 320 |
-| + | 12 707 | 3 126 | 2 302 | 0 | 0 | 2 576 | 3 527 | 18 409 | 18 536 |
-| recherche | 8 973 | 850 | 4 358 | 0 | 0 | 2 650 | 5 507 | 12 473 | 18 838 |
-| + | 8 531 | 2 603 | 2 302 | 0 | 0 | 1 727 | 2 368 | 12 861 | 13 201 |
-| soutien | 9 236 | 8 660 | 5 771 | 0 | 0 | 3 640 | 1 333 | 21 536 | 16 340 |
-| + | 7 737 | 9 671 | 6 422 | 0 | 0 | 1 566 | 2 148 | 18 974 | 16 307 |
-| vie étudiante | 631 | 3 760 | 5 670 | 0 | 0 | 0 | 1 159 | 4 391 | 7 460 |
-| + | 623 | 5 555 | 5 682 | 0 | 0 | 126 | 173 | 6 304 | 6 478 |
-| Budget initial 2016 | 32 087 | 15 420 | 17 822 | 0 | 0 | 7 160 | 12 049 | 54 667 | 61 958 |
-| Compte financier 2016 (1) | 29 598 | 20 955 | 16 708 | 0 | 0 | 5 995 | 8 216 | 56 548 | 54 522 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| enseignement | Budget initial 2016 | 13 247 | 2 150 | 2 023 | 0 | 0 | 870 | 4 050 | 16 267 | 19 320 |
+| + | Compte de résultat 2016 (1) | 12 707 | 3 126 | 2 302 | 0 | 0 | 2 576 | 3 527 | 18 409 | 18 536 |
+| recherche | Budget initial 2016 | 8 973 | 850 | 4 358 | 0 | 0 | 2 650 | 5 507 | 12 473 | 18 838 |
+| + | Compte de résultat 2016 (1) | 8 531 | 2 603 | 2 302 | 0 | 0 | 1 727 | 2 368 | 12 861 | 13 201 |
+| soutien | Budget initial 2016 | 9 236 | 8 660 | 5 771 | 0 | 0 | 3 640 | 1 333 | 21 536 | 16 340 |
+| + | Compte de résultat 2016 (1) | 7 737 | 9 671 | 6 422 | 0 | 0 | 1 566 | 2 148 | 18 974 | 16 307 |
+| vie étudiante | Budget initial 2016 | 631 | 3 760 | 5 670 | 0 | 0 | 0 | 1 159 | 4 391 | 7 460 |
+| + | Compte de résultat 2016 (1) | 623 | 5 555 | 5 682 | 0 | 0 | 126 | 173 | 6 304 | 6 478 |
+| Budget initial 2016 |  | 32 087 | 15 420 | 17 822 | 0 | 0 | 7 160 | 12 049 | 54 667 | 61 958 |
+| Compte financier 2016 (1) |  | 29 598 | 20 955 | 16 708 | 0 | 0 | 5 995 | 8 216 | 56 548 | 54 522 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

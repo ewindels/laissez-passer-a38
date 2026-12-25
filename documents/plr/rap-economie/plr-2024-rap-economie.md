@@ -2737,26 +2737,26 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p080-t668 pages=80-81 -->
+<!-- tableau id=p080-t668 pages=80-81 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Atout-France | 16 | 237 | 50 | 11 | 7 | 0 |
-| + | 16 | 273 | 50 | 0 | 0 | 0 |
-| + | 14 | 229 | 48 | 0 | 13 | 0 |
-| ANFr - Agence nationale des fréquences | 2 | 291 | 3 | 0 | 3 | 1 |
-| + | 3 | 354 | 5 | 0 | 5 | 2 |
-| + | 1 | 309 | 0 | 0 | 0 | 2 |
-| INPI - Institut national de la propriété industrielle | 0 | 753 | 3 | 0 | 0 | 0 |
-| + | 0 | 768 | 0 | 0 | 0 | 0 |
-| + | 0 | 788 | 5 | 0 | 0 | 0 |
-| › Business France | 0 | 1 424 | 75 | 0 | 75 | 0 |
-| + | 0 | 1 433 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 422 | 81 | 0 | 81 | 0 |
-| Total | 18 | 2 705 | 131 | 11 | 85 | 1 |
-| + | 19 | 2 828 | 55 | 0 | 5 | 2 |
-| + | 15 | 2 748 | 134 | 0 | 94 | 2 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Atout-France | Réalisation 2023 | 16 | 237 | 50 | 11 | 7 | 0 |
+| + | Prévision 2024 | 16 | 273 | 50 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 14 | 229 | 48 | 0 | 13 | 0 |
+| ANFr - Agence nationale des fréquences | Réalisation 2023 | 2 | 291 | 3 | 0 | 3 | 1 |
+| + | Prévision 2024 | 3 | 354 | 5 | 0 | 5 | 2 |
+| + | Réalisation 2024 | 1 | 309 | 0 | 0 | 0 | 2 |
+| INPI - Institut national de la propriété industrielle | Réalisation 2023 | 0 | 753 | 3 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 768 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 788 | 5 | 0 | 0 | 0 |
+| Business France | Réalisation 2023 | 0 | 1 424 | 75 | 0 | 75 | 0 |
+| + | Prévision 2024 | 0 | 1 433 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 1 422 | 81 | 0 | 81 | 0 |
+| Total | Réalisation 2023 | 18 | 2 705 | 131 | 11 | 85 | 1 |
+| + | Prévision 2024 | 19 | 2 828 | 55 | 0 | 5 | 2 |
+| + | Réalisation 2024 | 15 | 2 748 | 134 | 0 | 94 | 2 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->

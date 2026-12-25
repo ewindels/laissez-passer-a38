@@ -4776,32 +4776,32 @@ Par ailleurs, des écarts peuvent apparaître entre le montant total des dotatio
 
 ### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-<!-- tableau id=p120-t471 pages=120 -->
+<!-- tableau id=p120-t471 pages=120 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
 EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-| Opérateur Réalisation 2018 Prévision 2019 Réalisation 2019 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Universités et assimilés |  | 134 679 | 20 391 | 147 | 250 | 0 |
-| + | 225 | 144 306 | 20 253 | 185 | 0 | 0 |
-| + | 258 | 135 037 | 20 826 | 100 | 292 | 0 |
-| Ecoles et formations d'ingénieurs |  | 7 861 | 2 698 | 14 | 33 | 0 |
-| + | 1 926 | 8 733 | 2 680 | 18 | 0 | 0 |
-| + | 2 149 | 7 889 | 2 709 | 8 | 33 | 0 |
-| Autres opérateurs d'enseignement supérieur et de recherche |  | 9 777 | 2 767 | 27 | 40 | 0 |
-| + | 3 302 | 10 585 | 2 750 | 12 | 0 | 0 |
-| + | 2 938 | 9 972 | 2 944 | 17 | 40 | 0 |
-| Opérateurs de soutien à l'enseignement supérieur et à la recherche |  | 189 | 278 | 0 | 0 | 0 |
-| + | 661 | 192 | 327 | 0 | 0 | 0 |
-| + | 662 | 196 | 283 | 0 | 0 | 0 |
-| EPAURIF - Etablissement public d'aménagement universitaire de la région |  | 67 | 2 | 0 | 0 | 0 |
-| + | 0 | 69 | 2 | 0 | 0 | 0 |
-| › Ile-de-France | 0 | 66 | 5 | 0 | 0 | 0 |
-| Communautés d'universités et d'établissements |  | 761 | 1 417 | 0 | 5 | 0 |
-| + | 393 | 953 | 1 167 | 0 | 0 | 0 |
-| + | 258 | 878 | 1 440 | 0 | 0 | 0 |
-| Total |  | 153 334 | 27 553 | 188 | 328 | 0 |
-| + | 6 507 | 164 838 | 27 179 | 215 | 0 | 0 |
-| + | 6 264 | 154 038 | 28 207 | 125 | 365 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Universités et assimilés | Réalisation 2018 |  | 134 679 | 20 391 | 147 | 250 | 0 |
+| + | Prévision 2019 | 225 | 144 306 | 20 253 | 185 | 0 | 0 |
+| + | Réalisation 2019 | 258 | 135 037 | 20 826 | 100 | 292 | 0 |
+| Ecoles et formations d'ingénieurs | Réalisation 2018 |  | 7 861 | 2 698 | 14 | 33 | 0 |
+| + | Prévision 2019 | 1 926 | 8 733 | 2 680 | 18 | 0 | 0 |
+| + | Réalisation 2019 | 2 149 | 7 889 | 2 709 | 8 | 33 | 0 |
+| Autres opérateurs d'enseignement supérieur et de recherche | Réalisation 2018 |  | 9 777 | 2 767 | 27 | 40 | 0 |
+| + | Prévision 2019 | 3 302 | 10 585 | 2 750 | 12 | 0 | 0 |
+| + | Réalisation 2019 | 2 938 | 9 972 | 2 944 | 17 | 40 | 0 |
+| Opérateurs de soutien à l'enseignement supérieur et à la recherche | Réalisation 2018 |  | 189 | 278 | 0 | 0 | 0 |
+| + | Prévision 2019 | 661 | 192 | 327 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 662 | 196 | 283 | 0 | 0 | 0 |
+| EPAURIF - Etablissement public d'aménagement universitaire de la région Ile-de-France | Réalisation 2018 |  | 67 | 2 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 69 | 2 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 66 | 5 | 0 | 0 | 0 |
+| Communautés d'universités et d'établissements | Réalisation 2018 |  | 761 | 1 417 | 0 | 5 | 0 |
+| + | Prévision 2019 | 393 | 953 | 1 167 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 258 | 878 | 1 440 | 0 | 0 | 0 |
+| Total | Réalisation 2018 |  | 153 334 | 27 553 | 188 | 328 | 0 |
+| + | Prévision 2019 | 6 507 | 164 838 | 27 179 | 215 | 0 | 0 |
+| + | Réalisation 2019 | 6 264 | 154 038 | 28 207 | 125 | 365 | 0 |
 
 * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->
@@ -11138,62 +11138,62 @@ Ce tableau ne comptabilise donc pas:
 
 ### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-<!-- tableau id=p271-t182 pages=271 -->
+<!-- tableau id=p271-t182 pages=271 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
 EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-| Opérateur Réalisation 2018 Prévision 2019 Réalisation 2019 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Académie des technologies |  | 8 | 0 | 0 | 0 | 3 |
-| + | 0 | 9 | 0 | 0 | 0 | 0 |
-| + | 0 | 7 | 0 | 0 | 0 | 3 |
-| ANR - Agence nationale de la recherche |  | 248 | 6 | 5 | 0 | 19 |
-| + | 0 | 264 | 3 | 0 | 0 | 23 |
-| + | 0 | 255 | 8 | 0 | 0 | 20 |
-| BRGM - Bureau de recherches géologiques et minières |  | 908 | 25 | 0 | 0 | 43 |
-| + | 0 | 928 | 35 | 0 | 0 | 0 |
-| + | 0 | 928 | 38 | 0 | 0 | 31 |
-| CEA - Commissariat à l'énergie atomique et aux énergies alternatives |  | 15 976 | 2 184 | 0 | 0 | 0 |
-| + | 0 | 16 149 | 2 156 | 0 | 0 | 0 |
-| + | 0 | 16 083 | 2 138 | 0 | 0 | 0 |
-| CIRAD - Centre de coopération internationale en recherche agronomique pour le développement |  | 1 648 | 71 | 0 | 0 | 6 |
-| + | 0 | 1 779 | 65 | 0 | 0 | 0 |
-| + | 0 | 1 629 | 73 | 0 | 0 | 5 |
-| CNRS - Centre national de la recherche scientifique |  | 24 775 | 7 602 | 0 | 0 | 0 |
-| + | 0 | 28 597 | 7 865 | 0 | 0 | 0 |
-| + | 0 | 24 791 | 7 755 | 0 | 0 | 0 |
-| Génopole |  | 41 | 5 | 5 | 0 | 0 |
-| + | 0 | 50 | 2 | 0 | 0 | 0 |
-| + | 0 | 42 | 4 | 0 | 0 | 0 |
-| IFREMER - Institut français de recherche pour l'exploitation de la mer |  | 1 285 | 236 | 0 | 0 | 0 |
-| + | 0 | 1 332 | 246 | 0 | 0 | 0 |
-| + | 0 | 1 275 | 254 | 0 | 0 | 0 |
-| IHEST - Institut des Hautes Etudes pour la |  | 8 | 0 | 0 | 0 | 0 |
-| › Science et la Technologie | 0 | 10 | 0 | 0 | 0 | 0 |
-| + | 0 | 9 | 0 | 0 | 0 | 0 |
-| INED - Institut national d'études démographiques |  | 182 | 42 | 0 | 1 | 2 |
-| + | 0 | 208 | 51 | 0 | 0 | 0 |
-| + | 0 | 183 | 39 | 0 | 1 | 2 |
-| INRA - Institut national de la recherche agronomique |  | 7 837 | 1 566 | 0 | 0 | 16 |
-| + | 0 | 9 972 | 1 647 | 0 | 0 | 15 |
-| + | 0 | 7 748 | 1 600 | 0 | 0 | 17 |
-| INRIA - Institut national de recherche en informatique et en automatique |  | 1 616 | 730 | 0 | 0 | 47 |
-| + | 0 | 1 793 | 780 | 0 | 0 | 0 |
-| + | 0 | 1 605 | 766 | 0 | 0 | 0 |
-| INSERM - Institut national de la santé et de la recherche médicale |  | 5 716 | 2 144 | 0 | 0 | 0 |
-| + | 0 | 6 237 | 2 128 | 0 | 0 | 0 |
-| + | 0 | 5 722 | 2 204 | 5 | 39 | 0 |
-| IPEV - Institut polaire français Paul-Emile |  | 13 | 77 | 0 | 0 | 23 |
-| Victor | 0 | 15 | 86 | 0 | 0 | 0 |
-| + | 0 | 15 | 76 | 0 | 0 | 22 |
-| IRD - Institut de recherche pour le développement |  | 1 809 | 134 | 0 | 0 | 0 |
-| + | 0 | 2 120 | 140 | 0 | 0 | 0 |
-| + | 0 | 1 813 | 150 | 0 | 0 | 0 |
-| IRSTEA - Institut national de recherche en sciences et technologies pour l'environnement et l'agriculture |  | 905 | 267 | 0 | 0 | 0 |
-| + | 0 | 1 047 | 258 | 0 | 0 | 0 |
-| + | 0 | 910 | 245 | 0 | 0 | 0 |
-| Total |  | 62 975 | 15 089 | 10 | 1 | 159 |
-| + | 0 | 70 510 | 15 462 | 0 | 0 | 38 |
-| + | 0 | 63 015 | 15 350 | 5 | 40 | 100 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Académie des technologies | Réalisation 2018 |  | 8 | 0 | 0 | 0 | 3 |
+| + | Prévision 2019 | 0 | 9 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 7 | 0 | 0 | 0 | 3 |
+| ANR - Agence nationale de la recherche | Réalisation 2018 |  | 248 | 6 | 5 | 0 | 19 |
+| + | Prévision 2019 | 0 | 264 | 3 | 0 | 0 | 23 |
+| + | Réalisation 2019 | 0 | 255 | 8 | 0 | 0 | 20 |
+| BRGM - Bureau de recherches géologiques et minières | Réalisation 2018 |  | 908 | 25 | 0 | 0 | 43 |
+| + | Prévision 2019 | 0 | 928 | 35 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 928 | 38 | 0 | 0 | 31 |
+| CEA - Commissariat à l'énergie atomique et aux énergies alternatives | Réalisation 2018 |  | 15 976 | 2 184 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 16 149 | 2 156 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 16 083 | 2 138 | 0 | 0 | 0 |
+| CIRAD - Centre de coopération internationale en recherche agronomique pour le développement | Réalisation 2018 |  | 1 648 | 71 | 0 | 0 | 6 |
+| + | Prévision 2019 | 0 | 1 779 | 65 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 1 629 | 73 | 0 | 0 | 5 |
+| CNRS - Centre national de la recherche scientifique | Réalisation 2018 |  | 24 775 | 7 602 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 28 597 | 7 865 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 24 791 | 7 755 | 0 | 0 | 0 |
+| Génopole | Réalisation 2018 |  | 41 | 5 | 5 | 0 | 0 |
+| + | Prévision 2019 | 0 | 50 | 2 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 42 | 4 | 0 | 0 | 0 |
+| IFREMER - Institut français de recherche pour l'exploitation de la mer | Réalisation 2018 |  | 1 285 | 236 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 1 332 | 246 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 1 275 | 254 | 0 | 0 | 0 |
+| IHEST - Institut des Hautes Etudes pour la Science et la Technologie | Réalisation 2018 |  | 8 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 10 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 9 | 0 | 0 | 0 | 0 |
+| INED - Institut national d'études démographiques | Réalisation 2018 |  | 182 | 42 | 0 | 1 | 2 |
+| + | Prévision 2019 | 0 | 208 | 51 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 183 | 39 | 0 | 1 | 2 |
+| INRA - Institut national de la recherche agronomique | Réalisation 2018 |  | 7 837 | 1 566 | 0 | 0 | 16 |
+| + | Prévision 2019 | 0 | 9 972 | 1 647 | 0 | 0 | 15 |
+| + | Réalisation 2019 | 0 | 7 748 | 1 600 | 0 | 0 | 17 |
+| INRIA - Institut national de recherche en informatique et en automatique | Réalisation 2018 |  | 1 616 | 730 | 0 | 0 | 47 |
+| + | Prévision 2019 | 0 | 1 793 | 780 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 1 605 | 766 | 0 | 0 | 0 |
+| INSERM - Institut national de la santé et de la recherche médicale | Réalisation 2018 |  | 5 716 | 2 144 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 6 237 | 2 128 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 5 722 | 2 204 | 5 | 39 | 0 |
+| IPEV - Institut polaire français Paul-Emile Victor | Réalisation 2018 |  | 13 | 77 | 0 | 0 | 23 |
+| + | Prévision 2019 | 0 | 15 | 86 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 15 | 76 | 0 | 0 | 22 |
+| IRD - Institut de recherche pour le développement | Réalisation 2018 |  | 1 809 | 134 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 2 120 | 140 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 1 813 | 150 | 0 | 0 | 0 |
+| IRSTEA - Institut national de recherche en sciences et technologies pour l'environnement et l'agriculture | Réalisation 2018 |  | 905 | 267 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 1 047 | 258 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 910 | 245 | 0 | 0 | 0 |
+| Total | Réalisation 2018 |  | 62 975 | 15 089 | 10 | 1 | 159 |
+| + | Prévision 2019 | 0 | 70 510 | 15 462 | 0 | 0 | 38 |
+| + | Réalisation 2019 | 0 | 63 015 | 15 350 | 5 | 40 | 100 |
 
 * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->
@@ -12350,23 +12350,23 @@ Le tableau financier présenté ici reprend par sincérité la présentation fai
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p297-t162 pages=297 unite="(en milliers d'euros)" -->
+<!-- tableau id=p297-t162 pages=297 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| (A12) Diffusion, valorisation et transfert des connaissances et des technologies | 5 845 | 1 218 | 0 | 0 | 7 063 |
-| + | 6 296 | 1 750 | 0 | 64 | 8 110 |
-| (A14) Moyens généraux et d'appui à la recherche | 29 402 | 18 150 | 0 | 11 328 | 58 880 |
-| + | 27 805 | 17 199 | 0 | 6 836 | 51 840 |
-| (A17) RST dans le domaine de l'énergie | 3 928 | 1 432 | 0 | 60 | 5 420 |
-| + | 3 727 | 1 282 | 0 | 83 | 5 092 |
-| (A18) RST dans le domaine de l'environnement | 75 576 | 30 570 | 0 | 1 003 | 107 149 |
-| + | 73 026 | 28 321 | 0 | 976 | 102 323 |
-| (A19) RST en sciences humaines et sciences sociales | 16 177 | 6 161 | 0 | 137 | 22 475 |
-| + | 16 407 | 6 204 | 0 | 80 | 22 691 |
-| Total | 130 928 | 57 531 | 0 | 12 528 | 200 987 |
-| + | 127 261 | 54 756 | 0 | 8 039 | 190 056 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| (A12) Diffusion, valorisation et transfert des connaissances et des technologies | Budget initial | 5 845 | 1 218 | 0 | 0 | 7 063 |
+| + | Compte financier * | 6 296 | 1 750 | 0 | 64 | 8 110 |
+| (A14) Moyens généraux et d'appui à la recherche | Budget initial | 29 402 | 18 150 | 0 | 11 328 | 58 880 |
+| + | Compte financier * | 27 805 | 17 199 | 0 | 6 836 | 51 840 |
+| (A17) RST dans le domaine de l'énergie | Budget initial | 3 928 | 1 432 | 0 | 60 | 5 420 |
+| + | Compte financier * | 3 727 | 1 282 | 0 | 83 | 5 092 |
+| (A18) RST dans le domaine de l'environnement | Budget initial | 75 576 | 30 570 | 0 | 1 003 | 107 149 |
+| + | Compte financier * | 73 026 | 28 321 | 0 | 976 | 102 323 |
+| (A19) RST en sciences humaines et sciences sociales | Budget initial | 16 177 | 6 161 | 0 | 137 | 22 475 |
+| + | Compte financier * | 16 407 | 6 204 | 0 | 80 | 22 691 |
+| Total | Budget initial | 130 928 | 57 531 | 0 | 12 528 | 200 987 |
+| + | Compte financier * | 127 261 | 54 756 | 0 | 8 039 | 190 056 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

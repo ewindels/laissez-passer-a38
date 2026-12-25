@@ -2881,23 +2881,23 @@ Réalisation 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p085-t180 pages=85 -->
+<!-- tableau id=p085-t180 pages=85 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| EPIDE - Etablissement pour l'insertion dans l'emploi | 0 | 1 142 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 142 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 086 | 0 | 0 | 0 | 0 |
-| GIP Plateforme de l’inclusion | 0 | 31 | 0 | 0 | 0 | 0 |
-| + | 0 | 35 | 0 | 0 | 0 | 0 |
-| + | 0 | 34 | 1 | 0 | 0 | 9 |
-| Pôle emploi | 0 | 48 845 | 4 463 | 604 | 265 | 0 |
-| + | 0 | 49 147 | 3 905 | 0 | 0 | 0 |
-| + | 0 | 49 122 | 4 094 | 566 | 266 | 1 461 |
-| Total | 0 | 50 018 | 4 463 | 604 | 265 | 0 |
-| + | 0 | 50 324 | 3 905 | 0 | 0 | 0 |
-| + | 0 | 50 242 | 4 095 | 566 | 266 | 1 470 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EPIDE - Etablissement pour l'insertion dans l'emploi | Réalisation 2023 | 0 | 1 142 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 1 142 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 1 086 | 0 | 0 | 0 | 0 |
+| GIP Plateforme de l’inclusion | Réalisation 2023 | 0 | 31 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 35 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 34 | 1 | 0 | 0 | 9 |
+| Pôle emploi | Réalisation 2023 | 0 | 48 845 | 4 463 | 604 | 265 | 0 |
+| + | Prévision 2024 | 0 | 49 147 | 3 905 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 49 122 | 4 094 | 566 | 266 | 1 461 |
+| Total | Réalisation 2023 | 0 | 50 018 | 4 463 | 604 | 265 | 0 |
+| + | Prévision 2024 | 0 | 50 324 | 3 905 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 50 242 | 4 095 | 566 | 266 | 1 470 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
@@ -6769,26 +6769,26 @@ Après prise en compte des retraits d’engagements antérieurs et des écriture
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p191-t340 pages=191 -->
+<!-- tableau id=p191-t340 pages=191 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| AFPA - Agence nationale pour la formation professionnelle des adultes | 0 | 5 083 | 1 300 | 0 | 0 | 0 |
-| + | 0 | 5 487 | 0 | 0 | 0 | 0 |
-| + | 0 | 5 487 | 306 | 0 | 0 | 0 |
-| Centre info - Centre pour le développement de l'information sur la formation permanente | 0 | 66 | 0 | 0 | 0 | 0 |
-| + | 0 | 72 | 0 | 0 | 0 | 0 |
-| + | 0 | 71 | 0 | 0 | 0 | 0 |
-| France Compétences | 0 | 89 | 0 | 0 | 0 | 0 |
-| + | 0 | 91 | 0 | 0 | 0 | 0 |
-| + | 0 | 89 | 0 | 0 | 0 | 0 |
-| GIP Les entreprises s’engagent | 0 | 11 | 0 | 0 | 0 | 0 |
-| + | 0 | 11 | 0 | 0 | 0 | 0 |
-| + | 0 | 11 | 0 | 0 | 0 | 0 |
-| Total | 0 | 5 249 | 1 300 | 0 | 0 | 0 |
-| + | 0 | 5 661 | 0 | 0 | 0 | 0 |
-| + | 0 | 5 658 | 306 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AFPA - Agence nationale pour la formation professionnelle des adultes | Réalisation 2023 | 0 | 5 083 | 1 300 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 5 487 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 5 487 | 306 | 0 | 0 | 0 |
+| Centre info - Centre pour le développement de l'information sur la formation permanente | Réalisation 2023 | 0 | 66 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 72 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 71 | 0 | 0 | 0 | 0 |
+| France Compétences | Réalisation 2023 | 0 | 89 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 91 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 89 | 0 | 0 | 0 | 0 |
+| GIP Les entreprises s’engagent | Réalisation 2023 | 0 | 11 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 11 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 11 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2023 | 0 | 5 249 | 1 300 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 5 661 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 5 658 | 306 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
@@ -8605,17 +8605,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p241-t180 pages=241 -->
+<!-- tableau id=p241-t180 pages=241 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANACT - Agence nationale pour l'amélioration des conditions de travail | 0 | 242 | 14 | 0 | 0 | 0 |
-| + | 0 | 265 | 25 | 3 | 0 | 0 |
-| + | 0 | 259 | 11 | 0 | 0 | 0 |
-| Total | 0 | 242 | 14 | 0 | 0 | 0 |
-| + | 0 | 265 | 25 | 3 | 0 | 0 |
-| + | 0 | 259 | 11 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANACT - Agence nationale pour l'amélioration des conditions de travail | Réalisation 2023 | 0 | 242 | 14 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 265 | 25 | 3 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 259 | 11 | 0 | 0 | 0 |
+| Total | Réalisation 2023 | 0 | 242 | 14 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 265 | 25 | 3 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 259 | 11 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024 La consommation du plafond d’emplois en 2024 s’établit à 259 ETP. Dans la poursuite des travaux engagés depuis le 1er janvier 2023, l’opérateur s’approche de la cible de 265 ETP et affiche en 2024 un schéma d’emploi de +13 ETP.
 <!-- /tableau -->
@@ -11091,17 +11091,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p304-t180 pages=304 -->
+<!-- tableau id=p304-t180 pages=304 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| INTEFP - Institut national du travail, de l'emploi et de la formation professionnelle | 2 | 89 | 6 | 3 | 0 | 0 |
-| + | 1 | 91 | 8 | 4 | 0 | 0 |
-| + | 1 | 89 | 9 | 5 | 0 | 0 |
-| Total | 2 | 89 | 6 | 3 | 0 | 0 |
-| + | 1 | 91 | 8 | 4 | 0 | 0 |
-| + | 1 | 89 | 9 | 5 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| INTEFP - Institut national du travail, de l'emploi et de la formation professionnelle | Réalisation 2023 | 2 | 89 | 6 | 3 | 0 | 0 |
+| + | Prévision 2024 | 1 | 91 | 8 | 4 | 0 | 0 |
+| + | Réalisation 2024 | 1 | 89 | 9 | 5 | 0 | 0 |
+| Total | Réalisation 2023 | 2 | 89 | 6 | 3 | 0 | 0 |
+| + | Prévision 2024 | 1 | 91 | 8 | 4 | 0 | 0 |
+| + | Réalisation 2024 | 1 | 89 | 9 | 5 | 0 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->

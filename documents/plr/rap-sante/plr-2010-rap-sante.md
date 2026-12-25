@@ -419,34 +419,32 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p022-t254 pages=22 -->
+<!-- tableau id=p022-t254 pages=22 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |
-| 11 | Pilotage de la politique de santé publique | 87 602 652 |  | 8 943 649 | 96 546 301 | 96 546 301 |
-| + |  | 78 820 785 |  | 10 844 954 | 89 665 739 |  |
-| 12 | Accès à la santé et éducation à la santé | 47 335 344 |  | 1 278 192 | 48 613 536 | 48 613 536 |
-| + |  | 33 367 618 |  | 2 095 357 | 35 462 975 |  |
-| 13 | Prévention des risques infectieux et des risques liés aux soins | 91 163 659 |  | 10 083 616 | 101 247 275 | 101 247 275 |
-| + |  | 1 120 146 |  | 10 799 474 | 11 919 620 |  |
-| 14 | Prévention des maladies chroniques et qualité de vie des malades | 103 115 470 |  | 10 751 356 | 113 866 826 | 113 866 826 |
-| + |  | 41 417 344 |  | 12 435 598 | 53 852 942 |  |
-| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | 33 435 494 |  | 1 715 958 | 35 151 452 | 37 651 452 |
-| + |  | 17 044 854 | -1 | 4 616 314 | 21 661 167 |  |
-| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | 49 595 744 |  |  | 49 595 744 | 49 595 744 |
-| + |  | -4 233 824 | 0 | -29 676 768 | -33 910 592 |  |
-| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | 23 787 164 |  | 104 013 | 23 891 177 | 23 891 177 |
-| + |  | 22 728 515 |  | 86 461 | 22 814 976 |  |
-| 18 | Politique territoriale de santé |  |  |  |  |  |
-| › | (nouveau) | 34 573 685 |  | 143 367 321 | 177 941 006 |  |
-| Total des AE prévues en LFI |  | 436 035 527 |  | 32 876 784 | 468 912 311 | 471 412 311 |
-| Ouvertures par voie de FDC et ADP |  |  | \+714 807 |  | \+714 807 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  | -79 925 313 |  | -79 925 313 |  |
-| Total des AE ouvertes |  |  | 389 701 805 |  | 389 701 805 |  |
-| Total des AE consommées |  | 224 839 123 | -1 | 154 568 711 | 379 407 833 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | Pilotage de la politique de santé publique | Prévision LFI 2010 | 87 602 652 |  | 8 943 649 | 96 546 301 | 96 546 301 |
+| + |  | Consommation 2010 | 78 820 785 |  | 10 844 954 | 89 665 739 |  |
+| 12 | Accès à la santé et éducation à la santé | Prévision LFI 2010 | 47 335 344 |  | 1 278 192 | 48 613 536 | 48 613 536 |
+| + |  | Consommation 2010 | 33 367 618 |  | 2 095 357 | 35 462 975 |  |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2010 | 91 163 659 |  | 10 083 616 | 101 247 275 | 101 247 275 |
+| + |  | Consommation 2010 | 1 120 146 |  | 10 799 474 | 11 919 620 |  |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2010 | 103 115 470 |  | 10 751 356 | 113 866 826 | 113 866 826 |
+| + |  | Consommation 2010 | 41 417 344 |  | 12 435 598 | 53 852 942 |  |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | Prévision LFI 2010 | 33 435 494 |  | 1 715 958 | 35 151 452 | 37 651 452 |
+| + |  | Consommation 2010 | 17 044 854 | -1 | 4 616 314 | 21 661 167 |  |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2010 | 49 595 744 |  |  | 49 595 744 | 49 595 744 |
+| + |  | Consommation 2010 | -4 233 824 | 0 | -29 676 768 | -33 910 592 |  |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2010 | 23 787 164 |  | 104 013 | 23 891 177 | 23 891 177 |
+| + |  | Consommation 2010 | 22 728 515 |  | 86 461 | 22 814 976 |  |
+| 18 | Politique territoriale de santé (nouveau) |  |  |  |  |  |  |
+| + |  | Consommation 2010 | 34 573 685 |  | 143 367 321 | 177 941 006 |  |
+| Total des AE prévues en LFI |  |  | 436 035 527 |  | 32 876 784 | 468 912 311 | 471 412 311 |
+| Ouvertures par voie de FDC et ADP |  | Prévision LFI 2010 |  | \+714 807 |  | \+714 807 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | Prévision LFI 2010 |  | -79 925 313 |  | -79 925 313 |  |
+| Total des AE ouvertes |  | Prévision LFI 2010 |  | 389 701 805 |  | 389 701 805 |  |
+| Total des AE consommées |  |  | 224 839 123 | -1 | 154 568 711 | 379 407 833 |  |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -454,34 +452,32 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p023-t254 pages=23 -->
+<!-- tableau id=p023-t254 pages=23 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |
-| 11 | Pilotage de la politique de santé publique | 88 115 482 |  | 8 393 374 | 96 508 856 | 96 508 856 |
-| + |  | 80 364 412 |  | 11 083 882 | 91 448 294 |  |
-| 12 | Accès à la santé et éducation à la santé | 47 505 309 |  | 1 280 468 | 48 785 777 | 48 785 777 |
-| + |  | 33 558 581 |  | 2 095 357 | 35 653 938 |  |
-| 13 | Prévention des risques infectieux et des risques liés aux soins | 91 884 872 |  | 10 578 775 | 102 463 647 | 102 463 647 |
-| + |  | 1 335 058 |  | 11 706 805 | 13 041 863 |  |
-| 14 | Prévention des maladies chroniques et qualité de vie des malades | 103 799 927 |  | 11 505 480 | 115 305 407 | 115 305 407 |
-| + |  | 41 186 791 |  | 13 142 873 | 54 329 664 |  |
-| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | 34 378 840 |  | 1 868 111 | 36 246 951 | 38 746 951 |
-| + |  | 17 137 152 | 0 | 4 864 171 | 22 001 323 |  |
-| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | 65 585 859 |  |  | 65 585 859 | 65 585 859 |
-| + |  | 1 242 812 | 2 100 | -29 659 285 | -28 414 373 |  |
-| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | 23 993 155 |  | 104 121 | 24 097 276 | 24 097 276 |
-| + |  | 23 284 295 |  | 89 000 | 23 373 295 |  |
-| 18 | Politique territoriale de santé |  |  |  |  |  |
-| › | (nouveau) | 34 573 685 |  | 143 367 321 | 177 941 006 |  |
-| Total des CP prévus en LFI |  | 455 263 444 |  | 33 730 329 | 488 993 773 | 491 493 773 |
-| Ouvertures par voie de FDC et ADP |  |  | \+714 807 |  | \+714 807 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  | -93 867 901 |  | -93 867 901 |  |
-| Total des CP ouverts |  |  | 395 840 679 |  | 395 840 679 |  |
-| Total des CP consommés |  | 232 682 786 | 2 100 | 156 690 124 | 389 375 010 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | Pilotage de la politique de santé publique | Prévision LFI 2010 | 88 115 482 |  | 8 393 374 | 96 508 856 | 96 508 856 |
+| + |  | Consommation 2010 | 80 364 412 |  | 11 083 882 | 91 448 294 |  |
+| 12 | Accès à la santé et éducation à la santé | Prévision LFI 2010 | 47 505 309 |  | 1 280 468 | 48 785 777 | 48 785 777 |
+| + |  | Consommation 2010 | 33 558 581 |  | 2 095 357 | 35 653 938 |  |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2010 | 91 884 872 |  | 10 578 775 | 102 463 647 | 102 463 647 |
+| + |  | Consommation 2010 | 1 335 058 |  | 11 706 805 | 13 041 863 |  |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2010 | 103 799 927 |  | 11 505 480 | 115 305 407 | 115 305 407 |
+| + |  | Consommation 2010 | 41 186 791 |  | 13 142 873 | 54 329 664 |  |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | Prévision LFI 2010 | 34 378 840 |  | 1 868 111 | 36 246 951 | 38 746 951 |
+| + |  | Consommation 2010 | 17 137 152 | 0 | 4 864 171 | 22 001 323 |  |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2010 | 65 585 859 |  |  | 65 585 859 | 65 585 859 |
+| + |  | Consommation 2010 | 1 242 812 | 2 100 | -29 659 285 | -28 414 373 |  |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2010 | 23 993 155 |  | 104 121 | 24 097 276 | 24 097 276 |
+| + |  | Consommation 2010 | 23 284 295 |  | 89 000 | 23 373 295 |  |
+| 18 | Politique territoriale de santé (nouveau) |  |  |  |  |  |  |
+| + |  | Consommation 2010 | 34 573 685 |  | 143 367 321 | 177 941 006 |  |
+| Total des CP prévus en LFI |  |  | 455 263 444 |  | 33 730 329 | 488 993 773 | 491 493 773 |
+| Ouvertures par voie de FDC et ADP |  | Prévision LFI 2010 |  | \+714 807 |  | \+714 807 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | Prévision LFI 2010 |  | -93 867 901 |  | -93 867 901 |  |
+| Total des CP ouverts |  | Prévision LFI 2010 |  | 395 840 679 |  | 395 840 679 |  |
+| Total des CP consommés |  |  | 232 682 786 | 2 100 | 156 690 124 | 389 375 010 |  |
 <!-- /tableau -->
 
 <!-- p. 24 -->

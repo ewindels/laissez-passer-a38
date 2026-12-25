@@ -4784,32 +4784,32 @@ Par ailleurs, des écarts peuvent apparaître entre le montant total des dotatio
 
 ### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p129-t182 pages=129 -->
+<!-- tableau id=p129-t182 pages=129 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2019 Prévision 2020 Réalisation 2020 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Universités et assimilés | 258 | 135 037 | 20 826 | 100 | 292 | 0 |
-| + | 240 | 145 174 | 21 852 | 94 | 279 | 0 |
-| + | 281 | 135 941 | 22 280 | 75 | 362 | 0 |
-| Ecoles et formations d'ingénieurs | 2 149 | 7 889 | 2 709 | 8 | 33 | 0 |
-| + | 2 040 | 8 730 | 2 741 | 10 | 32 | 0 |
-| + | 1 962 | 8 263 | 2 425 | 7 | 51 | 0 |
-| Autres opérateurs d'enseignement supérieur et de recherche | 2 938 | 9 972 | 2 944 | 17 | 40 | 0 |
-| + | 3 060 | 10 823 | 3 042 | 28 | 34 | 0 |
-| + | 2 962 | 10 300 | 2 262 | 13 | 65 | 0 |
-| Opérateurs de soutien à l'enseignement supérieur et à la recherche | 662 | 196 | 283 | 0 | 0 | 0 |
-| + | 660 | 191 | 278 | 0 | 0 | 0 |
-| + | 645 | 216 | 256 | 0 | 0 | 0 |
-| EPAURIF - Etablissement public d'aménagement universitaire de la région | 0 | 66 | 5 | 0 | 0 | 0 |
-| + | 0 | 69 | 2 | 0 | 0 | 0 |
-| › Ile-de-France | 0 | 69 | 9 | 0 | 0 | 0 |
-| Communautés d'universités et d'établissements | 258 | 878 | 1 440 | 0 | 0 | 0 |
-| + | 236 | 952 | 1 517 | 0 | 0 | 0 |
-| + | 106 | 880 | 251 | 0 | 5 | 0 |
-| Total | 6 264 | 154 038 | 28 207 | 125 | 365 | 0 |
-| + | 6 236 | 165 939 | 29 432 | 132 | 345 | 0 |
-| + | 5 956 | 155 669 | 27 483 | 95 | 483 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Universités et assimilés | Réalisation 2019 | 258 | 135 037 | 20 826 | 100 | 292 | 0 |
+| + | Prévision 2020 | 240 | 145 174 | 21 852 | 94 | 279 | 0 |
+| + | Réalisation 2020 | 281 | 135 941 | 22 280 | 75 | 362 | 0 |
+| Ecoles et formations d'ingénieurs | Réalisation 2019 | 2 149 | 7 889 | 2 709 | 8 | 33 | 0 |
+| + | Prévision 2020 | 2 040 | 8 730 | 2 741 | 10 | 32 | 0 |
+| + | Réalisation 2020 | 1 962 | 8 263 | 2 425 | 7 | 51 | 0 |
+| Autres opérateurs d'enseignement supérieur et de recherche | Réalisation 2019 | 2 938 | 9 972 | 2 944 | 17 | 40 | 0 |
+| + | Prévision 2020 | 3 060 | 10 823 | 3 042 | 28 | 34 | 0 |
+| + | Réalisation 2020 | 2 962 | 10 300 | 2 262 | 13 | 65 | 0 |
+| Opérateurs de soutien à l'enseignement supérieur et à la recherche | Réalisation 2019 | 662 | 196 | 283 | 0 | 0 | 0 |
+| + | Prévision 2020 | 660 | 191 | 278 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 645 | 216 | 256 | 0 | 0 | 0 |
+| EPAURIF - Etablissement public d'aménagement universitaire de la région Ile-de-France | Réalisation 2019 | 0 | 66 | 5 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 69 | 2 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 69 | 9 | 0 | 0 | 0 |
+| Communautés d'universités et d'établissements | Réalisation 2019 | 258 | 878 | 1 440 | 0 | 0 | 0 |
+| + | Prévision 2020 | 236 | 952 | 1 517 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 106 | 880 | 251 | 0 | 5 | 0 |
+| Total | Réalisation 2019 | 6 264 | 154 038 | 28 207 | 125 | 365 | 0 |
+| + | Prévision 2020 | 6 236 | 165 939 | 29 432 | 132 | 345 | 0 |
+| + | Réalisation 2020 | 5 956 | 155 669 | 27 483 | 95 | 483 | 0 |
 
 * Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
@@ -11406,38 +11406,38 @@ Le tableau ci-dessous récapitule les crédits en titre 6 (dépenses d’interve
 
 ### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p284-t484 pages=284 -->
+<!-- tableau id=p284-t484 pages=284 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2019 Prévision 2020 Réalisation 2020 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Académie des technologies | 0 | 7 | 0 | 0 | 0 | 3 |
-| + | 0 | 9 | 0 | 0 | 0 | 0 |
-| + | 0 | 7 | 0 | 0 | 0 | 3 |
-| ANR - Agence nationale de la recherche | 0 | 255 | 8 | 0 | 0 | 20 |
-| + | 0 | 264 | 8 | 0 | 0 | 22 |
-| + | 0 | 264 | 13 | 0 | 0 | 20 |
-| BRGM - Bureau de recherches géologiques et minières | 0 | 928 | 38 | 0 | 0 | 31 |
-| + | 0 | 928 | 35 | 0 | 0 | 0 |
-| + | 0 | 908 | 51 | 0 | 0 | 0 |
-| CEA - Commissariat à l'énergie atomique et aux énergies alternatives | 0 | 16 083 | 2 138 | 0 | 0 | 0 |
-| + | 0 | 16 389 | 2 156 | 0 | 0 | 0 |
-| + | 0 | 16 334 | 2 226 | 0 | 0 | 0 |
-| CIRAD - Centre de coopération internationale en recherche agronomique pour le développement | 0 | 1 629 | 73 | 0 | 0 | 5 |
-| + | 0 | 1 779 | 65 | 0 | 0 | 0 |
-| + | 0 | 1 625 | 75 | 41 | 0 | 0 |
-| CNRS - Centre national de la recherche scientifique | 0 | 24 791 | 7 755 | 0 | 0 | 0 |
-| + | 0 | 28 597 | 7 865 | 0 | 269 | 0 |
-| + | 0 | 24 700 | 8 021 | 0 | 0 | 0 |
-| Génopole | 0 | 42 | 4 | 0 | 0 | 0 |
-| + | 0 | 50 | 2 | 0 | 0 | 0 |
-| + | 0 | 44 | 3 | 0 | 0 | 0 |
-| IFREMER - Institut français de recherche pour l'exploitation de la mer | 0 | 1 275 | 254 | 0 | 0 | 0 |
-| + | 0 | 1 332 | 246 | 0 | 0 | 0 |
-| + | 0 | 1 335 | 256 | 0 | 0 | 0 |
-| IHEST - Institut des Hautes Etudes pour la | 0 | 9 | 0 | 0 | 0 | 0 |
-| › Science et la Technologie | 0 | 10 | 0 | 0 | 0 | 0 |
-| + | 0 | 10 | 1 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Académie des technologies | Réalisation 2019 | 0 | 7 | 0 | 0 | 0 | 3 |
+| + | Prévision 2020 | 0 | 9 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 7 | 0 | 0 | 0 | 3 |
+| ANR - Agence nationale de la recherche | Réalisation 2019 | 0 | 255 | 8 | 0 | 0 | 20 |
+| + | Prévision 2020 | 0 | 264 | 8 | 0 | 0 | 22 |
+| + | Réalisation 2020 | 0 | 264 | 13 | 0 | 0 | 20 |
+| BRGM - Bureau de recherches géologiques et minières | Réalisation 2019 | 0 | 928 | 38 | 0 | 0 | 31 |
+| + | Prévision 2020 | 0 | 928 | 35 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 908 | 51 | 0 | 0 | 0 |
+| CEA - Commissariat à l'énergie atomique et aux énergies alternatives | Réalisation 2019 | 0 | 16 083 | 2 138 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 16 389 | 2 156 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 16 334 | 2 226 | 0 | 0 | 0 |
+| CIRAD - Centre de coopération internationale en recherche agronomique pour le développement | Réalisation 2019 | 0 | 1 629 | 73 | 0 | 0 | 5 |
+| + | Prévision 2020 | 0 | 1 779 | 65 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 1 625 | 75 | 41 | 0 | 0 |
+| CNRS - Centre national de la recherche scientifique | Réalisation 2019 | 0 | 24 791 | 7 755 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 28 597 | 7 865 | 0 | 269 | 0 |
+| + | Réalisation 2020 | 0 | 24 700 | 8 021 | 0 | 0 | 0 |
+| Génopole | Réalisation 2019 | 0 | 42 | 4 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 50 | 2 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 44 | 3 | 0 | 0 | 0 |
+| IFREMER - Institut français de recherche pour l'exploitation de la mer | Réalisation 2019 | 0 | 1 275 | 254 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 1 332 | 246 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 1 335 | 256 | 0 | 0 | 0 |
+| IHEST - Institut des Hautes Etudes pour la Science et la Technologie | Réalisation 2019 | 0 | 9 | 0 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 10 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 10 | 1 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 285 -->

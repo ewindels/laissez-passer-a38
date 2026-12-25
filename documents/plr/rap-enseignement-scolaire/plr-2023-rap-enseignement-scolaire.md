@@ -12501,29 +12501,29 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p320-t642 pages=320-321 -->
+<!-- tableau id=p320-t642 pages=320-321 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| CEREQ - Centre d'Etudes et de Recherches sur les Qualifications | 0 | 91 | 7 | 0 | 3 | 0 |
-| + | 0 | 115 | 0 | 0 | 0 | 0 |
-| + | 0 | 93 | 7 | 0 | 3 | 0 |
-| FEI – France éducation international | 1 | 245 | 17 | 0 | 14 | 3 |
-| + | 0 | 245 | 24 | 0 | 14 | 3 |
-| + | 1 | 244 | 14 | 0 | 11 | 3 |
-| CNED - Centre national d'enseignement à distance | 0 | 873 | 18 | 0 | 5 | 0 |
-| + | 0 | 981 | 27 | 0 | 7 | 0 |
-| + | 0 | 874 | 17 | 0 | 5 | 0 |
-| › ONISEP - Office national d'information sur les enseignements et les professions | 0 | 314 | 13 | 0 | 8 | 0 |
-| + | 0 | 329 | 30 | 4 | 10 | 4 |
-| + | 0 | 306 | 21 | 0 | 9 | 2 |
-| › Réseau Canopé | 1 | 1 201 | 38 | 0 | 9 | 0 |
-| + | 1 | 1 328 | 71 | 2 | 18 | 0 |
-| + | 3 | 1 206 | 61 | 0 | 11 | 0 |
-| Total | 2 | 2 724 | 93 | 0 | 39 | 3 |
-| + | 1 | 2 998 | 152 | 6 | 49 | 7 |
-| + | 4 | 2 723 | 120 | 0 | 39 | 5 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CEREQ - Centre d'Etudes et de Recherches sur les Qualifications | Réalisation 2022 | 0 | 91 | 7 | 0 | 3 | 0 |
+| + | Prévision 2023 | 0 | 115 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 93 | 7 | 0 | 3 | 0 |
+| FEI – France éducation international | Réalisation 2022 | 1 | 245 | 17 | 0 | 14 | 3 |
+| + | Prévision 2023 | 0 | 245 | 24 | 0 | 14 | 3 |
+| + | Réalisation 2023 | 1 | 244 | 14 | 0 | 11 | 3 |
+| CNED - Centre national d'enseignement à distance | Réalisation 2022 | 0 | 873 | 18 | 0 | 5 | 0 |
+| + | Prévision 2023 | 0 | 981 | 27 | 0 | 7 | 0 |
+| + | Réalisation 2023 | 0 | 874 | 17 | 0 | 5 | 0 |
+| ONISEP - Office national d'information sur les enseignements et les professions | Réalisation 2022 | 0 | 314 | 13 | 0 | 8 | 0 |
+| + | Prévision 2023 | 0 | 329 | 30 | 4 | 10 | 4 |
+| + | Réalisation 2023 | 0 | 306 | 21 | 0 | 9 | 2 |
+| Réseau Canopé | Réalisation 2022 | 1 | 1 201 | 38 | 0 | 9 | 0 |
+| + | Prévision 2023 | 1 | 1 328 | 71 | 2 | 18 | 0 |
+| + | Réalisation 2023 | 3 | 1 206 | 61 | 0 | 11 | 0 |
+| Total | Réalisation 2022 | 2 | 2 724 | 93 | 0 | 39 | 3 |
+| + | Prévision 2023 | 1 | 2 998 | 152 | 6 | 49 | 7 |
+| + | Réalisation 2023 | 4 | 2 723 | 120 | 0 | 39 | 5 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->

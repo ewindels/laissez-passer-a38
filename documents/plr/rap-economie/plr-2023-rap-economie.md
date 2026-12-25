@@ -2752,26 +2752,26 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p079-t180 pages=79 -->
+<!-- tableau id=p079-t180 pages=79 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Atout-France | 19 | 227 | 27 | 0 | 6 | 0 |
-| + | 19 | 278 | 60 | 0 | 0 | 0 |
-| + | 16 | 237 | 50 | 11 | 7 | 3 |
-| ANFr - Agence nationale des fréquences | 3 | 286 | 3 | 0 | 3 | 2 |
-| + | 3 | 305 | 5 | 0 | 5 | 2 |
-| + | 2 | 291 | 3 | 0 | 3 | 1 |
-| INPI - Institut national de la propriété industrielle | 0 | 737 | 0 | 0 | 0 | 0 |
-| + | 0 | 766 | 0 | 0 | 0 | 0 |
-| + | 0 | 753 | 3 | 0 | 0 | 0 |
-| Business France | 0 | 1 426 | 72 | 0 | 72 | 0 |
-| + | 0 | 1 433 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 424 | 75 | 0 | 75 | 0 |
-| Total | 22 | 2 676 | 102 | 0 | 81 | 2 |
-| + | 22 | 2 782 | 65 | 0 | 5 | 2 |
-| + | 18 | 2 705 | 131 | 11 | 85 | 4 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Atout-France | Réalisation 2022 | 19 | 227 | 27 | 0 | 6 | 0 |
+| + | Prévision 2023 | 19 | 278 | 60 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 16 | 237 | 50 | 11 | 7 | 3 |
+| ANFr - Agence nationale des fréquences | Réalisation 2022 | 3 | 286 | 3 | 0 | 3 | 2 |
+| + | Prévision 2023 | 3 | 305 | 5 | 0 | 5 | 2 |
+| + | Réalisation 2023 | 2 | 291 | 3 | 0 | 3 | 1 |
+| INPI - Institut national de la propriété industrielle | Réalisation 2022 | 0 | 737 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 766 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 753 | 3 | 0 | 0 | 0 |
+| Business France | Réalisation 2022 | 0 | 1 426 | 72 | 0 | 72 | 0 |
+| + | Prévision 2023 | 0 | 1 433 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 1 424 | 75 | 0 | 75 | 0 |
+| Total | Réalisation 2022 | 22 | 2 676 | 102 | 0 | 81 | 2 |
+| + | Prévision 2023 | 22 | 2 782 | 65 | 0 | 5 | 2 |
+| + | Réalisation 2023 | 18 | 2 705 | 131 | 11 | 85 | 4 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->

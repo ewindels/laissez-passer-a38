@@ -4562,26 +4562,26 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ###### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p139-t326 pages=139 -->
+<!-- tableau id=p139-t326 pages=139 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANAH - Agence nationale de l'habitat | 0 | 253 | 27 | 0 | 0 | 0 |
-| + | 0 | 285 | 0 | 0 | 0 | 0 |
-| + | 0 | 286 | 17 | 0 | 0 | 0 |
-| CGLLS - Caisse de garantie du logement locatif social | 0 | 29 | 0 | 0 | 0 | 0 |
-| + | 0 | 29 | 0 | 0 | 0 | 0 |
-| + | 0 | 27 | 0 | 0 | 0 | 0 |
-| ANCOLS - Agence nationale de contrôle du logement social | 0 | 122 | 1 | 0 | 0 | 0 |
-| + | 0 | 136 | 0 | 0 | 0 | 0 |
-| + | 0 | 124 | 1 | 1 | 0 | 0 |
-| FNAP - Fonds national des aides à la pierre | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| Total | 0 | 404 | 28 | 0 | 0 | 0 |
-| + | 0 | 450 | 0 | 0 | 0 | 0 |
-| + | 0 | 437 | 18 | 1 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANAH - Agence nationale de l'habitat | Réalisation 2024 | 0 | 253 | 27 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 285 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 286 | 17 | 0 | 0 | 0 |
+| CGLLS - Caisse de garantie du logement locatif social | Réalisation 2024 | 0 | 29 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 29 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 27 | 0 | 0 | 0 | 0 |
+| ANCOLS - Agence nationale de contrôle du logement social | Réalisation 2024 | 0 | 122 | 1 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 136 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 124 | 1 | 1 | 0 | 0 |
+| FNAP - Fonds national des aides à la pierre | Réalisation 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2024 | 0 | 404 | 28 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 450 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 437 | 18 | 1 | 0 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
@@ -7140,17 +7140,17 @@ Au total, un montant de 66,2 M€, dont 63,4 M€ au titre de la SCSP et 2,8 M�
 
 ###### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p206-t180 pages=206 -->
+<!-- tableau id=p206-t180 pages=206 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANCT - Agence nationale de la cohésion des territoires | 0 | 358 | 21 | 0 | 0 | 0 |
-| + | 0 | 350 | 8 | 0 | 0 | 0 |
-| + | 0 | 361 | 21 | 21 | 0 | 0 |
-| Total | 0 | 358 | 21 | 0 | 0 | 0 |
-| + | 0 | 350 | 8 | 0 | 0 | 0 |
-| + | 0 | 361 | 21 | 21 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANCT - Agence nationale de la cohésion des territoires | Réalisation 2024 | 0 | 358 | 21 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 350 | 8 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 361 | 21 | 21 | 0 | 0 |
+| Total | Réalisation 2024 | 0 | 358 | 21 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 350 | 8 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 361 | 21 | 21 | 0 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->

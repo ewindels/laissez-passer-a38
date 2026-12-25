@@ -4703,38 +4703,34 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p117-t141 pages=117 unite="(en milliers d'euros)" -->
+<!-- tableau id=p117-t141 pages=117 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contributions L14 entre | 0 | 0 | 0 | 76 339 | 162 821 | 0 | 0 | 76 339 | 162 821 |
-| Saint-Lazare et MSO + | 0 | 0 | 0 | 44 874 | 118 141 | 0 | 0 | 44 874 | 118 141 |
-| Plan de mobilisation + impacts indirects sur les réseaux existants |  |  |  |  |  |  |  |  |  |
-| Dépenses non répartissables | 120 216 | 373 132 | 358 234 | 0 | 0 | 22 383 | 20 678 | 515 731 | 499 129 |
-| + | 110 883 | 316 021 | 295 282 | 0 | 0 | 9 120 | 10 467 | 436 024 | 416 632 |
-| Le Bourget / Le Mesnil- | 0 | 4 029 | 4 254 | 0 | 0 | 513 833 | 240 114 | 517 862 | 244 368 |
-| Amelot (Ligne 17 Nord) | 0 | 1 619 | 1 189 | 0 | 0 | 546 118 | 199 576 | 547 737 | 200 765 |
-| Maîtrise foncière | 0 | 77 735 | 64 707 | 0 | 0 | 144 143 | 143 691 | 221 878 | 208 397 |
-| + | 0 | 51 993 | 39 541 | 0 | 0 | 143 167 | 131 836 | 195 160 | 171 377 |
-| Matériel roulant et véhicule de | 0 | 86 000 | 85 885 | 0 | 0 | 146 876 | 1 124 | 232 876 | 87 009 |
-| + | 0 | 82 903 | 24 526 | 0 | 0 | 117 768 | 0 | 200 671 | 24 526 |
-| maintenance industrielle |  |  |  |  |  |  |  |  |  |
-| Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | 0 0 | 59 400 39 583 52 401 18 088 |  | 0 0 0 0 |  | 516 010 993 655 513 801 814 487 |  | 575 410 1 033 238 566 202 832 575 |  |
-| Olympiades / Orly (Ligne 14 Sud) | 0 | 249 | 65 936 | 0 | 0 | 4 002 | 338 735 | 4 251 | 404 671 |
-| + | 0 | 1 135 | 63 591 | 0 | 0 | 4 838 | 311 245 | 5 972 | 374 836 |
-| Orly / Versailles (Ligne | 0 | 15 522 | 8 132 | 0 | 0 | 977 548 | 561 083 | 993 070 | 569 215 |
-| 18) | 0 | 4 872 | 3 604 | 0 | 0 | 903 610 | 520 686 | 908 482 | 524 290 |
-| Pont de Sèves / Noisy- | 0 | 32 893 | 27 281 | 0 | 0 | 1 033 686 | 1 158 161 | 1 066 579 | 1 185 442 |
-| Champs (Ligne 15 sud) | 0 | 25 951 | 32 146 | 0 | 0 | 1 075 043 | 794 797 | 1 100 994 | 826 942 |
-| Pont de Sèvres / Saint- | 0 | 30 865 | 38 354 | 0 | 0 | 53 594 | 36 204 | 84 460 | 74 558 |
-| Denis Pleyel (Ligne 15 | 0 | 22 224 | 23 729 | 0 | 0 | 48 765 | 24 999 | 70 989 | 48 728 |
-| Ouest) |  |  |  |  |  |  |  |  |  |
-| Saint-Denis Pleyel - | 0 | 93 179 | 30 410 | 0 | 0 | 225 859 | 60 526 | 319 038 | 90 937 |
-| Champigny (Ligne 15 | 0 | 78 011 | 31 546 | 0 | 0 | 265 096 | 54 965 | 343 107 | 86 512 |
-| Est) |  |  |  |  |  |  |  |  |  |
-| Total | 120 216 | 773 004 | 722 776 | 76 339 | 162 821 | 3 637 934 | 3 553 971 | 4 607 493 | 4 559 785 |
-| + | 110 883 | 637 130 | 533 241 | 44 874 | 118 141 | 3 627 326 | 2 863 059 | 4 420 213 | 3 625 324 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Contributions L14 entre | Budget initial | 0 | 0 | 0 | 76 339 | 162 821 | 0 | 0 | 76 339 | 162 821 |
+| Saint-Lazare et MSO + Plan de mobilisation + impacts indirects sur les réseaux existants | Budget initial | 0 | 0 | 0 | 44 874 | 118 141 | 0 | 0 | 44 874 | 118 141 |
+| Dépenses non répartissables | Budget initial | 120 216 | 373 132 | 358 234 | 0 | 0 | 22 383 | 20 678 | 515 731 | 499 129 |
+| + | Compte financier * | 110 883 | 316 021 | 295 282 | 0 | 0 | 9 120 | 10 467 | 436 024 | 416 632 |
+| Le Bourget / Le Mesnil- | Budget initial | 0 | 4 029 | 4 254 | 0 | 0 | 513 833 | 240 114 | 517 862 | 244 368 |
+| Amelot (Ligne 17 Nord) | Budget initial | 0 | 1 619 | 1 189 | 0 | 0 | 546 118 | 199 576 | 547 737 | 200 765 |
+| Maîtrise foncière | Budget initial | 0 | 77 735 | 64 707 | 0 | 0 | 144 143 | 143 691 | 221 878 | 208 397 |
+| + | Compte financier * | 0 | 51 993 | 39 541 | 0 | 0 | 143 167 | 131 836 | 195 160 | 171 377 |
+| Matériel roulant et véhicule de maintenance industrielle | Budget initial | 0 | 86 000 | 85 885 | 0 | 0 | 146 876 | 1 124 | 232 876 | 87 009 |
+| + | Compte financier * | 0 | 82 903 | 24 526 | 0 | 0 | 117 768 | 0 | 200 671 | 24 526 |
+| Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | Budget initial | 0 0 | 59 400 39 583 52 401 18 088 |  | 0 0 0 0 |  | 516 010 993 655 513 801 814 487 |  | 575 410 1 033 238 566 202 832 575 |  |
+| Olympiades / Orly (Ligne 14 Sud) | Budget initial | 0 | 249 | 65 936 | 0 | 0 | 4 002 | 338 735 | 4 251 | 404 671 |
+| + | Compte financier * | 0 | 1 135 | 63 591 | 0 | 0 | 4 838 | 311 245 | 5 972 | 374 836 |
+| Orly / Versailles (Ligne | Budget initial | 0 | 15 522 | 8 132 | 0 | 0 | 977 548 | 561 083 | 993 070 | 569 215 |
+| 18) | Budget initial | 0 | 4 872 | 3 604 | 0 | 0 | 903 610 | 520 686 | 908 482 | 524 290 |
+| Pont de Sèves / Noisy- | Budget initial | 0 | 32 893 | 27 281 | 0 | 0 | 1 033 686 | 1 158 161 | 1 066 579 | 1 185 442 |
+| Champs (Ligne 15 sud) | Budget initial | 0 | 25 951 | 32 146 | 0 | 0 | 1 075 043 | 794 797 | 1 100 994 | 826 942 |
+| Pont de Sèvres / Saint- | Budget initial | 0 | 30 865 | 38 354 | 0 | 0 | 53 594 | 36 204 | 84 460 | 74 558 |
+| Denis Pleyel (Ligne 15 Ouest) | Budget initial | 0 | 22 224 | 23 729 | 0 | 0 | 48 765 | 24 999 | 70 989 | 48 728 |
+| Saint-Denis Pleyel - | Budget initial | 0 | 93 179 | 30 410 | 0 | 0 | 225 859 | 60 526 | 319 038 | 90 937 |
+| Champigny (Ligne 15 Est) | Budget initial | 0 | 78 011 | 31 546 | 0 | 0 | 265 096 | 54 965 | 343 107 | 86 512 |
+| Total | Budget initial | 120 216 | 773 004 | 722 776 | 76 339 | 162 821 | 3 637 934 | 3 553 971 | 4 607 493 | 4 559 785 |
+| + | Compte financier * | 110 883 | 637 130 | 533 241 | 44 874 | 118 141 | 3 627 326 | 2 863 059 | 4 420 213 | 3 625 324 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -22533,20 +22529,20 @@ Compte tenu des mouvements intervenus en gestion, le montant des crédits finale
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p571-t260 pages=571 -->
+<!-- tableau id=p571-t260 pages=571 lignes="Réalisation 2021|Prévision 2022|Réalisation 2022" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2021 Prévision 2022 Réalisation 2022 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENPC - Ecole nationale des Ponts et | 0 | 302 | 148 | 0 | 3 | 0 |
-| › Chaussées | 0 | 307 | 174 | 0 | 0 | 0 |
-| + | 0 | 307 | 166 | 0 | 4 | 24 |
-| ENTPE - Ecole nationale des travaux publics de l'Etat | 14 | 158 | 28 | 0 | 0 | 13 |
-| + | 19 | 158 | 35 | 0 | 0 | 15 |
-| + | 23 | 158 | 29 | 0 | 0 | 11 |
-| Total | 14 | 460 | 176 | 0 | 3 | 13 |
-| + | 19 | 465 | 209 | 0 | 0 | 15 |
-| + | 23 | 465 | 195 | 0 | 4 | 35 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENPC - Ecole nationale des Ponts et Chaussées | Réalisation 2021 | 0 | 302 | 148 | 0 | 3 | 0 |
+| + | Prévision 2022 | 0 | 307 | 174 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 0 | 307 | 166 | 0 | 4 | 24 |
+| ENTPE - Ecole nationale des travaux publics de l'Etat | Réalisation 2021 | 14 | 158 | 28 | 0 | 0 | 13 |
+| + | Prévision 2022 | 19 | 158 | 35 | 0 | 0 | 15 |
+| + | Réalisation 2022 | 23 | 158 | 29 | 0 | 0 | 11 |
+| Total | Réalisation 2021 | 14 | 460 | 176 | 0 | 3 | 13 |
+| + | Prévision 2022 | 19 | 465 | 209 | 0 | 0 | 15 |
+| + | Réalisation 2022 | 23 | 465 | 195 | 0 | 4 | 35 |
 
 * Les emplois sous plafond 2022 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2022 ou, le cas échéant, en lois de finances rectificatives 2022
 <!-- /tableau -->

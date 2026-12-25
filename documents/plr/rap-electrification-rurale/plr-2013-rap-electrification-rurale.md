@@ -881,30 +881,25 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p036-t254 pages=36 -->
+<!-- tableau id=p036-t254 pages=36 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |
-| Consommation 2013 |  |  |  |
-| 02 | Sites isolés (nouveau) | 4 920 000 | 4 920 000 |
-| + |  | 971 800 |  |
-| 03 | Installations de proximité en zone |  |  |
-|  | non interconnectée (nouveau) | 945 100 |  |
-| 04 | Maîtrise de la demande d’énergie (nouveau) | 1 480 000 | 1 480 000 |
-| + |  | 198 780 |  |
-| 05 | Déclaration d’utilité publique (Très haute tension) - (Engagements | 200 000 | 200 000 |
-| + |  | 0 |  |
-|  | antérieurs au 1er janvier 2013) |  |  |
-|  | (nouveau) |  |  |
-| 06 | Intempéries (Engagements antérieurs au 1er janvier 2013) | 800 000 | 800 000 |
-|  | (nouveau) |  |  |
-| Total des AE prévues en LFI |  | 7 400 000 | 7 400 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | 0 |  |
-| Total des AE ouvertes |  | 7 400 000 |  |
-| Total des AE consommées |  | 2 115 680 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 02 | Sites isolés (nouveau) | Prévision LFI 2013 | 4 920 000 | 4 920 000 |
+| + |  | Consommation 2013 | 971 800 |  |
+| 03 | Installations de proximité en zone non interconnectée (nouveau) |  |  |  |
+| + |  | Consommation 2013 | 945 100 |  |
+| 04 | Maîtrise de la demande d’énergie (nouveau) | Prévision LFI 2013 | 1 480 000 | 1 480 000 |
+| + |  | Consommation 2013 | 198 780 |  |
+| 05 | Déclaration d’utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) (nouveau) | Prévision LFI 2013 | 200 000 | 200 000 |
+| + |  | Consommation 2013 | 0 |  |
+| 06 | Intempéries (Engagements antérieurs au 1er janvier 2013) (nouveau) | Prévision LFI 2013 | 800 000 | 800 000 |
+| Total des AE prévues en LFI |  |  | 7 400 000 | 7 400 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | Prévision LFI 2013 | 0 |  |
+| Total des AE ouvertes |  | Prévision LFI 2013 | 7 400 000 |  |
+| Total des AE consommées |  |  | 2 115 680 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
@@ -919,15 +914,15 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 | 02 | Sites isolés (nouveau) | 4 920 000 | 4 920 000 |
 | + |  | 0 |  |
 | 03 | Installations de proximité en zone |  |  |
-|  | non interconnectée (nouveau) | 0 |  |
+| + | non interconnectée (nouveau) | 0 |  |
 | 04 | Maîtrise de la demande d’énergie (nouveau) | 1 480 000 | 1 480 000 |
 | + |  | 795 655 |  |
 | 05 | Déclaration d’utilité publique (Très haute tension) - (Engagements | 200 000 | 200 000 |
 | + |  | 597 141 |  |
-|  | antérieurs au 1er janvier 2013) |  |  |
-|  | (nouveau) |  |  |
+| + | antérieurs au 1er janvier 2013) |  |  |
+| + | (nouveau) |  |  |
 | 06 | Intempéries (Engagements antérieurs au 1er janvier 2013) | 800 000 | 800 000 |
-|  | (nouveau) |  |  |
+| + | (nouveau) |  |  |
 | Total des CP prévus en LFI |  | 7 400 000 | 7 400 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+1 000 000 |  |

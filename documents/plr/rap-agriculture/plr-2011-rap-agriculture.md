@@ -3488,34 +3488,29 @@ L'établissement a respecté son plafond d'emplois (1 252 ETP) puisqu'il a termi
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p095-t343 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t343 pages=95 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| interventions communautaires |  |  | 750 000 |  | 750 000 |
-| + |  |  | 545 789 |  | 545 789 |
-| programme 113 urbanisme paysages eau et biodiversité action gestion des milieux et | 0 | 0 | 0 | 0 | 0 |
-| + |  |  | 209 |  | 209 |
-| biodiversité |  |  |  |  |  |
-| programme 154 Economie et développement durable de l’agriculture, de la pêche et des | 84 179 | 37 840 | 133 287 | 8 685 | 263 991 |
-| + | 83 286 | 39 250 | 147 927 | 30 540 | 301 003 |
-| territoires |  |  |  |  |  |
-| programme 177 Prévention de l’exclusion et insertion des personnes vulnérables action | 0 | 0 | 7 100 | 0 | 7 100 |
-|  | 0 | 0 | 10 853 | 0 | 10 853 |
-| aidealimentaire en faveur des plus démunis |  |  |  |  |  |
-| programme 206 sécurité et qualité sanitaires de l’alimentation service public de l’équarrissage |  |  | 82 000 |  | 82 000 |
-| + |  |  | 80 126 |  | 80 126 |
-| programme 206 sécurité et qualité sanitaires de l’alimentation vaccination contre la fièvre | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 83 | 0 | 83 |
-| catarrhale ovine (FCO) |  |  |  |  |  |
-| programme 775 développement et transfert en agriculture | 0 | 0 | 8 230 | 0 | 8 230 |
-| + | 0 | 0 | 1 906 | 0 | 1 906 |
-| programme 999 autres éco. et dével. durable de l’agriculture pêche et du territoire aide à la | 0 | 0 | 31 500 | 0 | 31 500 |
-| + | 0 | 0 | 28 138 | 0 | 28 138 |
-| cessation activité laitière |  |  |  |  |  |
-| Total des crédits prévus | 84 179 | 37 840 | 1 012 117 | 8 685 | 1 142 821 |
-| Total des crédits consommés | 83 286 | 39 250 | 815 031 | 30 540 | 968 107 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| interventions communautaires | Prévision |  |  | 750 000 |  | 750 000 |
+| + | Consommation |  |  | 545 789 |  | 545 789 |
+| programme 113 urbanisme paysages eau et biodiversité action gestion des milieux et biodiversité | Prévision | 0 | 0 | 0 | 0 | 0 |
+| + | Consommation |  |  | 209 |  | 209 |
+| programme 154 Economie et développement durable de l’agriculture, de la pêche et des territoires | Prévision | 84 179 | 37 840 | 133 287 | 8 685 | 263 991 |
+| + | Consommation | 83 286 | 39 250 | 147 927 | 30 540 | 301 003 |
+| programme 177 Prévention de l’exclusion et insertion des personnes vulnérables action aidealimentaire en faveur des plus démunis | Prévision | 0 | 0 | 7 100 | 0 | 7 100 |
+| + | Consommation | 0 | 0 | 10 853 | 0 | 10 853 |
+| programme 206 sécurité et qualité sanitaires de l’alimentation service public de l’équarrissage | Prévision |  |  | 82 000 |  | 82 000 |
+| + | Consommation |  |  | 80 126 |  | 80 126 |
+| programme 206 sécurité et qualité sanitaires de l’alimentation vaccination contre la fièvre catarrhale ovine (FCO) | Prévision | 0 | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 83 | 0 | 83 |
+| programme 775 développement et transfert en agriculture | Prévision | 0 | 0 | 8 230 | 0 | 8 230 |
+| + | Consommation | 0 | 0 | 1 906 | 0 | 1 906 |
+| programme 999 autres éco. et dével. durable de l’agriculture pêche et du territoire aide à la cessation activité laitière | Prévision | 0 | 0 | 31 500 | 0 | 31 500 |
+| + | Consommation | 0 | 0 | 28 138 | 0 | 28 138 |
+| Total des crédits prévus |  | 84 179 | 37 840 | 1 012 117 | 8 685 | 1 142 821 |
+| Total des crédits consommés |  | 83 286 | 39 250 | 815 031 | 30 540 | 968 107 |
 <!-- /tableau -->
 
 Les écarts entre le tableau de dépenses par destination et le tableau de financement abrégé s'expliquent la ligne remboursement de dettes qui n'est pas comptabilisée dans la rubrique investissement. C'est le cas pour FranceAgriMer pour un montant de 10,527 M€.

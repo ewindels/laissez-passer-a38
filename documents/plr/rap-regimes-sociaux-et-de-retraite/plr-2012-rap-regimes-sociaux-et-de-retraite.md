@@ -1753,33 +1753,29 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p058-t254 pages=58 -->
+<!-- tableau id=p058-t254 pages=58 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome |  | 1 371 580 000 | 1 371 580 000 | 1 371 580 000 |
-| + |  |  | 1 371 580 000 | 1 371 580 000 |  |
-|  | nationale de sécurité sociale dans les mines |  |  |  |  |
-| 02 | Régime de retraite de la SEITA |  | 55 500 000 | 55 500 000 | 55 500 000 |
-| + |  |  | 57 360 000 | 57 360 000 |  |
-| 03 | Caisse des retraites de l’Imprimerie nationale |  | 70 000 | 70 000 | 70 000 |
-| 04 | Caisse des retraites des régies ferroviaires d’outre-mer |  | 4 300 000 | 4 300 000 | 4 300 000 |
-| + |  |  | 3 567 055 | 3 567 055 |  |
-| 07 | Versements liés à la liquidation de l’ORTF |  | 600 000 | 600 000 | 600 000 |
-| + |  |  | 482 000 | 482 000 |  |
-| 09 | Contributions exceptionnelles au compte d’affectation spéciale | 250 000 000 |  | 250 000 000 | 250 000 000 |
-| + |  | 376 353 133 |  | 376 353 133 |  |
-|  | "Pensions" |  |  |  |  |
-| 10 | Caisse de retraite des |  |  |  |  |
-|  | fonctionnaires de Mayotte (CRFM) |  | 14 570 000 | 14 570 000 |  |
-| Total des AE prévues en LFI |  | 250 000 000 | 1 432 050 000 | 1 682 050 000 | 1 682 050 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+126 353 133 | \+15 659 055 | \+142 012 188 |  |
-| Total des AE ouvertes |  | 376 353 133 | 1 447 709 055 | 1 824 062 188 |  |
-| Total des AE consommées |  | 376 353 133 | 1 447 559 055 | 1 823 912 188 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2012 |  | 1 371 580 000 | 1 371 580 000 | 1 371 580 000 |
+| + |  | Consommation 2012 |  | 1 371 580 000 | 1 371 580 000 |  |
+| 02 | Régime de retraite de la SEITA | Prévision LFI 2012 |  | 55 500 000 | 55 500 000 | 55 500 000 |
+| + |  | Consommation 2012 |  | 57 360 000 | 57 360 000 |  |
+| 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2012 |  | 70 000 | 70 000 | 70 000 |
+| 04 | Caisse des retraites des régies ferroviaires d’outre-mer | Prévision LFI 2012 |  | 4 300 000 | 4 300 000 | 4 300 000 |
+| + |  | Consommation 2012 |  | 3 567 055 | 3 567 055 |  |
+| 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI 2012 |  | 600 000 | 600 000 | 600 000 |
+| + |  | Consommation 2012 |  | 482 000 | 482 000 |  |
+| 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI 2012 | 250 000 000 |  | 250 000 000 | 250 000 000 |
+| + |  | Consommation 2012 | 376 353 133 |  | 376 353 133 |  |
+| 10 | Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |  |  |
+| + |  | Consommation 2012 |  | 14 570 000 | 14 570 000 |  |
+| Total des AE prévues en LFI |  |  | 250 000 000 | 1 432 050 000 | 1 682 050 000 | 1 682 050 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | Prévision LFI 2012 | \+126 353 133 | \+15 659 055 | \+142 012 188 |  |
+| Total des AE ouvertes |  | Prévision LFI 2012 | 376 353 133 | 1 447 709 055 | 1 824 062 188 |  |
+| Total des AE consommées |  |  | 376 353 133 | 1 447 559 055 | 1 823 912 188 |  |
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -1787,33 +1783,29 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p059-t254 pages=59 -->
+<!-- tableau id=p059-t254 pages=59 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome |  | 1 371 580 000 | 1 371 580 000 | 1 371 580 000 |
-| + |  |  | 1 371 580 000 | 1 371 580 000 |  |
-|  | nationale de sécurité sociale dans les mines |  |  |  |  |
-| 02 | Régime de retraite de la SEITA |  | 55 500 000 | 55 500 000 | 55 500 000 |
-| + |  |  | 57 360 000 | 57 360 000 |  |
-| 03 | Caisse des retraites de l’Imprimerie nationale |  | 70 000 | 70 000 | 70 000 |
-| 04 | Caisse des retraites des régies ferroviaires d’outre-mer |  | 4 300 000 | 4 300 000 | 4 300 000 |
-| + |  |  | 3 567 055 | 3 567 055 |  |
-| 07 | Versements liés à la liquidation de l’ORTF |  | 600 000 | 600 000 | 600 000 |
-| + |  |  | 482 000 | 482 000 |  |
-| 09 | Contributions exceptionnelles au compte d’affectation spéciale | 250 000 000 |  | 250 000 000 | 250 000 000 |
-| + |  | 376 353 133 |  | 376 353 133 |  |
-|  | "Pensions" |  |  |  |  |
-| 10 | Caisse de retraite des |  |  |  |  |
-|  | fonctionnaires de Mayotte (CRFM) |  | 14 570 000 | 14 570 000 |  |
-| Total des CP prévus en LFI |  | 250 000 000 | 1 432 050 000 | 1 682 050 000 | 1 682 050 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+126 353 133 | \+15 659 055 | \+142 012 188 |  |
-| Total des CP ouverts |  | 376 353 133 | 1 447 709 055 | 1 824 062 188 |  |
-| Total des CP consommés |  | 376 353 133 | 1 447 559 055 | 1 823 912 188 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2012 |  | 1 371 580 000 | 1 371 580 000 | 1 371 580 000 |
+| + |  | Consommation 2012 |  | 1 371 580 000 | 1 371 580 000 |  |
+| 02 | Régime de retraite de la SEITA | Prévision LFI 2012 |  | 55 500 000 | 55 500 000 | 55 500 000 |
+| + |  | Consommation 2012 |  | 57 360 000 | 57 360 000 |  |
+| 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2012 |  | 70 000 | 70 000 | 70 000 |
+| 04 | Caisse des retraites des régies ferroviaires d’outre-mer | Prévision LFI 2012 |  | 4 300 000 | 4 300 000 | 4 300 000 |
+| + |  | Consommation 2012 |  | 3 567 055 | 3 567 055 |  |
+| 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI 2012 |  | 600 000 | 600 000 | 600 000 |
+| + |  | Consommation 2012 |  | 482 000 | 482 000 |  |
+| 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI 2012 | 250 000 000 |  | 250 000 000 | 250 000 000 |
+| + |  | Consommation 2012 | 376 353 133 |  | 376 353 133 |  |
+| 10 | Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |  |  |
+| + |  | Consommation 2012 |  | 14 570 000 | 14 570 000 |  |
+| Total des CP prévus en LFI |  |  | 250 000 000 | 1 432 050 000 | 1 682 050 000 | 1 682 050 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | Prévision LFI 2012 | \+126 353 133 | \+15 659 055 | \+142 012 188 |  |
+| Total des CP ouverts |  | Prévision LFI 2012 | 376 353 133 | 1 447 709 055 | 1 824 062 188 |  |
+| Total des CP consommés |  |  | 376 353 133 | 1 447 559 055 | 1 823 912 188 |  |
 <!-- /tableau -->
 
 <!-- p. 60 -->
@@ -1823,60 +1815,52 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p060-t255 pages=60 -->
+<!-- tableau id=p060-t255 pages=60 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |
-| › 01 | Versements au fonds spécial de retraite de la caisse autonome |  | 1 209 000 000 | 1 209 000 000 | 1 209 000 000 |
-| + |  |  | 1 223 014 000 |  | 1 223 014 000 |
-| ›› | nationale de sécurité sociale dans les mines |  |  |  |  |
-| ›› 02 | Régime de retraite de la SEITA |  | 139 420 000 | 139 420 000 | 139 420 000 |
-| + |  |  | 140 091 090 |  | 140 091 090 |
-| ›› 03 | Caisse des retraites de l’Imprimerie nationale |  | 70 000 | 70 000 | 70 000 |
-| + |  |  | 45 015 |  | 45 015 |
-| ›› 04 | Caisse des retraites des régies ferroviaires d’outre-mer |  | 4 400 000 | 4 400 000 | 4 400 000 |
-| + |  |  | 3 934 797 |  | 3 934 797 |
-| ›› 07 | Versements liés à la liquidation de l’ORTF |  | 600 000 | 600 000 | 600 000 |
-| + |  |  | 532 000 |  | 532 000 |
-| ›› 09 | Contributions exceptionnelles au |  |  |  |  |
-| › | compte d’affectation spéciale | 225 744 000 |  |  | 225 744 000 |
-| › | "Pensions" |  |  |  |  |
-| ›› 10 | Caisse de retraite des |  |  |  |  |
-| › | fonctionnaires de Mayotte (CRFM) |  | 13 675 054 |  | 13 675 054 |
-| Total des AE prévues en LFI |  |  | 1 353 490 000 | 1 353 490 000 | 1 353 490 000 |
-| Total des AE consommées |  | 225 744 000 | 1 381 291 956 |  | 1 607 035 956 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2011 |  | 1 209 000 000 | 1 209 000 000 | 1 209 000 000 |
+| + |  | Consommation 2011 |  | 1 223 014 000 |  | 1 223 014 000 |
+| 02 | Régime de retraite de la SEITA | Prévision LFI 2011 |  | 139 420 000 | 139 420 000 | 139 420 000 |
+| + |  | Consommation 2011 |  | 140 091 090 |  | 140 091 090 |
+| 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2011 |  | 70 000 | 70 000 | 70 000 |
+| + |  | Consommation 2011 |  | 45 015 |  | 45 015 |
+| 04 | Caisse des retraites des régies ferroviaires d’outre-mer | Prévision LFI 2011 |  | 4 400 000 | 4 400 000 | 4 400 000 |
+| + |  | Consommation 2011 |  | 3 934 797 |  | 3 934 797 |
+| 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI 2011 |  | 600 000 | 600 000 | 600 000 |
+| + |  | Consommation 2011 |  | 532 000 |  | 532 000 |
+| 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" |  |  |  |  |  |
+| + |  | Consommation 2011 | 225 744 000 |  |  | 225 744 000 |
+| 10 | Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |  |  |
+| + |  | Consommation 2011 |  | 13 675 054 |  | 13 675 054 |
+| Total des AE prévues en LFI |  |  |  | 1 353 490 000 | 1 353 490 000 | 1 353 490 000 |
+| Total des AE consommées |  |  | 225 744 000 | 1 381 291 956 |  | 1 607 035 956 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p060-t530 pages=60 -->
+<!-- tableau id=p060-t530 pages=60 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |
-| › 01 | Versements au fonds spécial de retraite de la caisse autonome |  | 1 209 000 000 | 1 209 000 000 | 1 209 000 000 |
-| + |  |  | 1 223 014 000 |  | 1 223 014 000 |
-| ›› | nationale de sécurité sociale dans les mines |  |  |  |  |
-| ›› 02 | Régime de retraite de la SEITA |  | 139 420 000 | 139 420 000 | 139 420 000 |
-| + |  |  | 140 091 090 |  | 140 091 090 |
-| ›› 03 | Caisse des retraites de l’Imprimerie nationale |  | 70 000 | 70 000 | 70 000 |
-| + |  |  | 45 015 |  | 45 015 |
-| ›› 04 | Caisse des retraites des régies ferroviaires d’outre-mer |  | 4 400 000 | 4 400 000 | 4 400 000 |
-| + |  |  | 3 934 797 |  | 3 934 797 |
-| ›› 07 | Versements liés à la liquidation de l’ORTF |  | 600 000 | 600 000 | 600 000 |
-| + |  |  | 521 000 |  | 521 000 |
-| ›› 09 | Contributions exceptionnelles au |  |  |  |  |
-| › | compte d’affectation spéciale | 225 744 000 |  |  | 225 744 000 |
-| › | "Pensions" |  |  |  |  |
-| ›› 10 | Caisse de retraite des |  |  |  |  |
-| › | fonctionnaires de Mayotte (CRFM) |  | 13 675 054 |  | 13 675 054 |
-| Total des CP prévus en LFI |  |  | 1 353 490 000 | 1 353 490 000 | 1 353 490 000 |
-| Total des CP consommés |  | 225 744 000 | 1 381 280 956 |  | 1 607 024 956 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2011 |  | 1 209 000 000 | 1 209 000 000 | 1 209 000 000 |
+| + |  | Consommation 2011 |  | 1 223 014 000 |  | 1 223 014 000 |
+| 02 | Régime de retraite de la SEITA | Prévision LFI 2011 |  | 139 420 000 | 139 420 000 | 139 420 000 |
+| + |  | Consommation 2011 |  | 140 091 090 |  | 140 091 090 |
+| 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2011 |  | 70 000 | 70 000 | 70 000 |
+| + |  | Consommation 2011 |  | 45 015 |  | 45 015 |
+| 04 | Caisse des retraites des régies ferroviaires d’outre-mer | Prévision LFI 2011 |  | 4 400 000 | 4 400 000 | 4 400 000 |
+| + |  | Consommation 2011 |  | 3 934 797 |  | 3 934 797 |
+| 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI 2011 |  | 600 000 | 600 000 | 600 000 |
+| + |  | Consommation 2011 |  | 521 000 |  | 521 000 |
+| 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" |  |  |  |  |  |
+| + |  | Consommation 2011 | 225 744 000 |  |  | 225 744 000 |
+| 10 | Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |  |  |
+| + |  | Consommation 2011 |  | 13 675 054 |  | 13 675 054 |
+| Total des CP prévus en LFI |  |  |  | 1 353 490 000 | 1 353 490 000 | 1 353 490 000 |
+| Total des CP consommés |  |  | 225 744 000 | 1 381 280 956 |  | 1 607 024 956 |
 <!-- /tableau -->
 
 <!-- p. 61 -->

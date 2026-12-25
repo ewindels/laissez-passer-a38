@@ -4818,32 +4818,32 @@ Par ailleurs, des écarts peuvent apparaître entre le montant total des dotatio
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p121-t284 pages=121 -->
+<!-- tableau id=p121-t284 pages=121 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Universités et assimilés | 281 | 135 941 | 22 280 | 75 | 362 | 0 |
-| + | 240 | 145 366 | 22 202 | 61 | 345 | 0 |
-| + | 302 | 136 240 | 24 509 | 91 | 438 | 0 |
-| Écoles et formations d'ingénieurs | 1 962 | 8 263 | 2 425 | 7 | 51 | 0 |
-| + | 1 963 | 8 730 | 2 862 | 2 | 54 | 0 |
-| + | 844 | 9 288 | 2 766 | 4 | 49 | 0 |
-| Autres opérateurs d'enseignement supérieur et de recherche | 2 962 | 10 300 | 2 262 | 13 | 65 | 0 |
-| + | 3 060 | 10 823 | 3 033 | 1 | 55 | 0 |
-| + | 2 872 | 10 486 | 2 385 | 16 | 78 | 0 |
-| Opérateurs de soutien à l'enseignement supérieur et à la recherche | 645 | 216 | 256 | 0 | 0 | 0 |
-| + | 645 | 191 | 279 | 0 | 0 | 0 |
-| + | 621 | 236 | 171 | 0 | 3 | 0 |
-| EPAURIF - Établissement public d'aménagement universitaire de la région | 0 | 69 | 9 | 0 | 0 | 0 |
-| + | 0 | 69 | 2 | 0 | 0 | 0 |
-| › Île-de-France | 0 | 62 | 16 | 0 | 1 | 0 |
-| Communautés d'universités et d'établissements | 106 | 880 | 251 | 0 | 5 | 0 |
-| + | 121 | 950 | 877 | 0 | 0 | 0 |
-| + | 97 | 653 | 428 | 0 | 9 | 0 |
-| Total | 5 956 | 155 669 | 27 483 | 95 | 483 | 0 |
-| + | 6 029 | 166 129 | 29 255 | 64 | 454 | 0 |
-| + | 4 736 | 156 965 | 30 275 | 111 | 578 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Universités et assimilés | Réalisation 2020 | 281 | 135 941 | 22 280 | 75 | 362 | 0 |
+| + | Prévision 2021 | 240 | 145 366 | 22 202 | 61 | 345 | 0 |
+| + | Réalisation 2021 | 302 | 136 240 | 24 509 | 91 | 438 | 0 |
+| Écoles et formations d'ingénieurs | Réalisation 2020 | 1 962 | 8 263 | 2 425 | 7 | 51 | 0 |
+| + | Prévision 2021 | 1 963 | 8 730 | 2 862 | 2 | 54 | 0 |
+| + | Réalisation 2021 | 844 | 9 288 | 2 766 | 4 | 49 | 0 |
+| Autres opérateurs d'enseignement supérieur et de recherche | Réalisation 2020 | 2 962 | 10 300 | 2 262 | 13 | 65 | 0 |
+| + | Prévision 2021 | 3 060 | 10 823 | 3 033 | 1 | 55 | 0 |
+| + | Réalisation 2021 | 2 872 | 10 486 | 2 385 | 16 | 78 | 0 |
+| Opérateurs de soutien à l'enseignement supérieur et à la recherche | Réalisation 2020 | 645 | 216 | 256 | 0 | 0 | 0 |
+| + | Prévision 2021 | 645 | 191 | 279 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 621 | 236 | 171 | 0 | 3 | 0 |
+| EPAURIF - Établissement public d'aménagement universitaire de la région Île-de-France | Réalisation 2020 | 0 | 69 | 9 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 69 | 2 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 62 | 16 | 0 | 1 | 0 |
+| Communautés d'universités et d'établissements | Réalisation 2020 | 106 | 880 | 251 | 0 | 5 | 0 |
+| + | Prévision 2021 | 121 | 950 | 877 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 97 | 653 | 428 | 0 | 9 | 0 |
+| Total | Réalisation 2020 | 5 956 | 155 669 | 27 483 | 95 | 483 | 0 |
+| + | Prévision 2021 | 6 029 | 166 129 | 29 255 | 64 | 454 | 0 |
+| + | Réalisation 2021 | 4 736 | 156 965 | 30 275 | 111 | 578 | 0 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
@@ -11875,59 +11875,59 @@ Le tableau ci-dessous récapitule les crédits en titre 6 (dépenses d’interve
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p288-t189 pages=288 -->
+<!-- tableau id=p288-t189 pages=288 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Académie des technologies | 0 | 7 | 0 | 0 | 0 | 3 |
-| + | 0 | 9 | 0 | 0 | 0 | 3 |
-| + | 0 | 9 | 0 | 0 | 0 | 3 |
-| ANR - Agence nationale de la recherche | 0 | 264 | 13 | 0 | 0 | 20 |
-| + | 1 | 274 | 8 | 0 | 0 | 22 |
-| + | 0 | 283 | 11 | 0 | 0 | 22 |
-| BRGM - Bureau de recherches géologiques et minières | 0 | 908 | 51 | 0 | 0 | 0 |
-| + | 0 | 942 | 55 | 0 | 25 | 20 |
-| + | 0 | 901 | 49 | 0 | 25 | 0 |
-| CEA - Commissariat à l'énergie atomique et aux énergies alternatives | 0 | 16 334 | 2 226 | 0 | 0 | 0 |
-| + | 1 | 16 424 | 2 274 | 0 | 0 | 74 |
-| + | 1 | 16 335 | 2 317 | 0 | 0 | 78 |
-| CIRAD - Centre de coopération internationale en recherche agronomique | 0 | 1 625 | 75 | 41 | 0 | 0 |
-| + | 0 | 1 779 | 82 | 0 | 0 | 4 |
-| pour le développement | 0 | 1 664 | 90 | 39 | 0 | 4 |
-| CNRS - Centre national de la recherche scientifique | 0 | 24 700 | 8 021 | 0 | 0 | 0 |
-| + | 0 | 28 556 | 8 350 | 0 | 0 | 0 |
-| + | 0 | 24 686 | 9 035 | 0 | 0 | 0 |
-| Génopole | 0 | 44 | 3 | 0 | 0 | 0 |
-| + | 0 | 50 | 2 | 0 | 0 | 0 |
-| + | 0 | 44 | 3 | 0 | 2 | 0 |
-| IFREMER - Institut français de recherche pour l'exploitation de la mer | 0 | 1 335 | 256 | 0 | 0 | 0 |
-| + | 0 | 1 332 | 271 | 0 | 55 | 0 |
-| + | 0 | 1 303 | 268 | 0 | 0 | 0 |
-| IHEST - Institut des Hautes Etudes pour la | 0 | 10 | 1 | 0 | 0 | 0 |
-| › Science et la Technologie | 0 | 10 | 1 | 0 | 0 | 0 |
-| + | 0 | 9 | 0 | 0 | 0 | 0 |
-| INED - Institut national d'études démographiques | 0 | 189 | 38 | 0 | 0 | 2 |
-| + | 0 | 208 | 46 | 0 | 1 | 2 |
-| + | 0 | 190 | 45 | 0 | 1 | 2 |
-| INRAE - Institut national pour la recherche en agriculture, alimentation et environnement | 0 | 8 622 | 1 798 | 0 | 0 | 16 |
-| + | 0 | 10 911 | 1 869 | 0 | 0 | 15 |
-| + | 0 | 8 565 | 1 938 | 0 | 0 | 14 |
-| INRIA - Institut national de recherche en informatique et en automatique | 0 | 1 605 | 849 | 0 | 0 | 0 |
-| + | 0 | 1 793 | 935 | 0 | 0 | 55 |
-| + | 0 | 1 517 | 1 092 | 0 | 0 | 49 |
-| INSERM - Institut national de la santé et de la recherche médicale | 0 | 5 685 | 2 281 | 3 | 39 | 0 |
-| + | 0 | 6 252 | 2 260 | 0 | 10 | 0 |
-| + | 0 | 5 747 | 2 426 | 3 | 36 | 0 |
-| IPEV - Institut polaire français Paul-Emile | 0 | 14 | 83 | 0 | 0 | 22 |
-| › Victor | 0 | 17 | 84 | 0 | 0 | 0 |
-| + | 0 | 16 | 80 | 0 | 0 | 22 |
-| IRD - Institut de recherche pour le développement | 0 | 1 815 | 188 | 0 | 0 | 0 |
-| + | 0 | 2 120 | 177 | 0 | 11 | 13 |
-| + | 0 | 1 833 | 247 | 0 | 12 | 22 |
-| Total | 0 | 63 157 | 15 883 | 44 | 39 | 63 |
-| + | 2 | 70 677 | 16 414 | 0 | 102 | 208 |
-| + | 1 | 63 102 | 17 601 | 42 | 76 | 216 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Académie des technologies | Réalisation 2020 | 0 | 7 | 0 | 0 | 0 | 3 |
+| + | Prévision 2021 | 0 | 9 | 0 | 0 | 0 | 3 |
+| + | Réalisation 2021 | 0 | 9 | 0 | 0 | 0 | 3 |
+| ANR - Agence nationale de la recherche | Réalisation 2020 | 0 | 264 | 13 | 0 | 0 | 20 |
+| + | Prévision 2021 | 1 | 274 | 8 | 0 | 0 | 22 |
+| + | Réalisation 2021 | 0 | 283 | 11 | 0 | 0 | 22 |
+| BRGM - Bureau de recherches géologiques et minières | Réalisation 2020 | 0 | 908 | 51 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 942 | 55 | 0 | 25 | 20 |
+| + | Réalisation 2021 | 0 | 901 | 49 | 0 | 25 | 0 |
+| CEA - Commissariat à l'énergie atomique et aux énergies alternatives | Réalisation 2020 | 0 | 16 334 | 2 226 | 0 | 0 | 0 |
+| + | Prévision 2021 | 1 | 16 424 | 2 274 | 0 | 0 | 74 |
+| + | Réalisation 2021 | 1 | 16 335 | 2 317 | 0 | 0 | 78 |
+| CIRAD - Centre de coopération internationale en recherche agronomique pour le développement | Réalisation 2020 | 0 | 1 625 | 75 | 41 | 0 | 0 |
+| + | Prévision 2021 | 0 | 1 779 | 82 | 0 | 0 | 4 |
+| + | Réalisation 2021 | 0 | 1 664 | 90 | 39 | 0 | 4 |
+| CNRS - Centre national de la recherche scientifique | Réalisation 2020 | 0 | 24 700 | 8 021 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 28 556 | 8 350 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 24 686 | 9 035 | 0 | 0 | 0 |
+| Génopole | Réalisation 2020 | 0 | 44 | 3 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 50 | 2 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 44 | 3 | 0 | 2 | 0 |
+| IFREMER - Institut français de recherche pour l'exploitation de la mer | Réalisation 2020 | 0 | 1 335 | 256 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 1 332 | 271 | 0 | 55 | 0 |
+| + | Réalisation 2021 | 0 | 1 303 | 268 | 0 | 0 | 0 |
+| IHEST - Institut des Hautes Etudes pour la Science et la Technologie | Réalisation 2020 | 0 | 10 | 1 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 10 | 1 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 9 | 0 | 0 | 0 | 0 |
+| INED - Institut national d'études démographiques | Réalisation 2020 | 0 | 189 | 38 | 0 | 0 | 2 |
+| + | Prévision 2021 | 0 | 208 | 46 | 0 | 1 | 2 |
+| + | Réalisation 2021 | 0 | 190 | 45 | 0 | 1 | 2 |
+| INRAE - Institut national pour la recherche en agriculture, alimentation et environnement | Réalisation 2020 | 0 | 8 622 | 1 798 | 0 | 0 | 16 |
+| + | Prévision 2021 | 0 | 10 911 | 1 869 | 0 | 0 | 15 |
+| + | Réalisation 2021 | 0 | 8 565 | 1 938 | 0 | 0 | 14 |
+| INRIA - Institut national de recherche en informatique et en automatique | Réalisation 2020 | 0 | 1 605 | 849 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 1 793 | 935 | 0 | 0 | 55 |
+| + | Réalisation 2021 | 0 | 1 517 | 1 092 | 0 | 0 | 49 |
+| INSERM - Institut national de la santé et de la recherche médicale | Réalisation 2020 | 0 | 5 685 | 2 281 | 3 | 39 | 0 |
+| + | Prévision 2021 | 0 | 6 252 | 2 260 | 0 | 10 | 0 |
+| + | Réalisation 2021 | 0 | 5 747 | 2 426 | 3 | 36 | 0 |
+| IPEV - Institut polaire français Paul-Emile Victor | Réalisation 2020 | 0 | 14 | 83 | 0 | 0 | 22 |
+| + | Prévision 2021 | 0 | 17 | 84 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 16 | 80 | 0 | 0 | 22 |
+| IRD - Institut de recherche pour le développement | Réalisation 2020 | 0 | 1 815 | 188 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 2 120 | 177 | 0 | 11 | 13 |
+| + | Réalisation 2021 | 0 | 1 833 | 247 | 0 | 12 | 22 |
+| Total | Réalisation 2020 | 0 | 63 157 | 15 883 | 44 | 39 | 63 |
+| + | Prévision 2021 | 2 | 70 677 | 16 414 | 0 | 102 | 208 |
+| + | Réalisation 2021 | 1 | 63 102 | 17 601 | 42 | 76 | 216 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->

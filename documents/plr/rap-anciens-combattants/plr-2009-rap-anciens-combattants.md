@@ -2043,56 +2043,52 @@ Le programme oriente son action en faveur du monde combattant. Il couvre deux do
 
 ### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p060-t232 pages=60 -->
+<!-- tableau id=p060-t232 pages=60 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2009 Consommation 2009 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Administration de la dette viagère |  |  |  | 2 606 000 000 | 2 606 000 000 | 2 606 000 000 |
-| + |  |  |  |  | 2 620 100 000 | 2 620 100 000 |  |
-|  | 01-10 Pensions militaires d’invalidité de victimes de guerre et allocations |  |  |  | 1 842 000 000 | 1 842 000 000 | 1 842 000 000 |
-| + |  |  |  |  | 1 857 000 000 | 1 857 000 000 |  |
-|  | rattachées |  |  |  |  |  |  |
-|  | 01-11 Retraite du combattant |  |  |  | 764 000 000 | 764 000 000 | 764 000 000 |
-| + |  |  |  |  | 763 100 000 | 763 100 000 |  |
-| › 02 | Gestion des droits liés aux pensions militaires d’invalidité |  |  |  | 223 030 000 | 223 030 000 | 223 580 000 |
-| + |  |  | 586 361 |  | 207 174 318 | 207 760 679 |  |
-|  | 02-20 Soins médicaux gratuits et suivi sanitaire des anciens militaires |  |  |  | 66 000 000 | 66 000 000 | 66 000 000 |
-| + |  |  | 8 468 |  | 62 430 143 | 62 438 611 |  |
-|  | 02-21 Appareillage des mutilés |  |  |  | 9 525 000 | 9 525 000 | 10 075 000 |
-| + |  |  | 577 893 |  | 8 769 153 | 9 347 046 |  |
-|  | 02-22 Remboursement des réductions de transport accordées aux invalides |  |  |  | 4 600 000 | 4 600 000 | 4 600 000 |
-| + |  |  |  |  | 4 797 268 | 4 797 268 |  |
-|  | 02-23 Remboursement des prestations de sécurité sociale aux invalides |  |  |  | 142 905 000 | 142 905 000 | 142 905 000 |
-| + |  |  |  |  | 131 177 754 | 131 177 754 |  |
-| › 03 | Solidarité |  | 50 922 119 |  | 259 221 821 | 310 143 940 | 310 143 940 |
-| + |  |  | 50 922 119 |  | 246 061 870 | 296 983 989 |  |
-|  | 03-30 Fonds de solidarité pour les anciens combattants d’Afrique du Nord et |  |  |  | 410 000 | 410 000 | 410 000 |
-| + |  |  |  |  | 109 715 | 109 715 |  |
-|  | d’Indochine |  |  |  |  |  |  |
-|  | 03-31 Majoration des rentes mutualistes des anciens combattants et victimes de |  |  |  | 239 084 921 | 239 084 921 | 239 084 921 |
-| + |  |  |  |  | 226 300 160 | 226 300 160 |  |
-|  | guerre |  |  |  |  |  |  |
-|  | 03-32 Subventions aux associations et oeuvres diverses |  |  |  | 426 900 | 426 900 | 426 900 |
-| + |  |  |  |  | 463 976 | 463 976 |  |
-|  | 03-33 Indemnités, pécules et frais de voyages sur les tombes |  |  |  | 200 000 | 200 000 | 200 000 |
-| + |  |  |  |  | 88 023 | 88 023 |  |
-|  | 03-34 Action sociale en faveur du monde combattant : Office national des |  |  |  | 19 100 000 | 19 100 000 | 19 100 000 |
-| + |  |  |  |  | 19 099 996 | 19 099 996 |  |
-|  | anciens combattants et victimes de guerre (ONACVG) |  |  |  |  |  |  |
-|  | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 40 069 952 |  |  | 40 069 952 | 40 069 952 |
-| + |  |  | 41 069 952 |  |  | 41 069 952 |  |
-|  | 03-36 Institution nationale des invalides : |  | 10 852 167 |  |  | 10 852 167 | 10 852 167 |
-| + | subventions |  | 9 852 167 |  |  | 9 852 167 |  |
-| › 04 | Entretien des lieux de mémoire | 10 002 548 | 1 935 000 | 110 000 | 11 500 | 12 059 048 | 12 491 048 |
-| + |  | 8 712 091 | 2 738 072 | 192 320 | 11 500 | 11 653 983 |  |
-| › 05 | Soutien | 45 888 307 | 4 560 000 | 10 000 |  | 50 458 307 | 50 509 307 |
-| + |  | 46 123 285 | 5 016 415 | 34 166 |  | 51 173 866 |  |
-| Total des AE prévues en LFI |  | 55 890 855 | 57 417 119 | 120 000 | 3 088 263 321 | 3 201 691 295 | 3 202 724 295 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+1 685 089 |  |  | \+1 685 089 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+74 934 | -10 541 870 |  |  | -10 466 936 |  |
-| Total des AE ouvertes |  | 55 965 789 | 3 136 943 659 |  |  | 3 192 909 448 |  |
-| Total des AE consommées |  | 54 835 376 | 59 262 967 | 226 486 | 3 073 347 688 | 3 187 672 517 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Administration de la dette viagère | Prévision LFI 2009 |  |  |  | 2 606 000 000 | 2 606 000 000 | 2 606 000 000 |
+| + |  | Consommation 2009 |  |  |  | 2 620 100 000 | 2 620 100 000 |  |
+| › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées | Prévision LFI 2009 |  |  |  | 1 842 000 000 | 1 842 000 000 | 1 842 000 000 |
+| + |  | Consommation 2009 |  |  |  | 1 857 000 000 | 1 857 000 000 |  |
+| › 01-11 | Retraite du combattant | Prévision LFI 2009 |  |  |  | 764 000 000 | 764 000 000 | 764 000 000 |
+| + |  | Consommation 2009 |  |  |  | 763 100 000 | 763 100 000 |  |
+| 02 | Gestion des droits liés aux pensions militaires d’invalidité | Prévision LFI 2009 |  |  |  | 223 030 000 | 223 030 000 | 223 580 000 |
+| + |  | Consommation 2009 |  | 586 361 |  | 207 174 318 | 207 760 679 |  |
+| › 02-20 | Soins médicaux gratuits et suivi sanitaire des anciens militaires | Prévision LFI 2009 |  |  |  | 66 000 000 | 66 000 000 | 66 000 000 |
+| + |  | Consommation 2009 |  | 8 468 |  | 62 430 143 | 62 438 611 |  |
+| › 02-21 | Appareillage des mutilés | Prévision LFI 2009 |  |  |  | 9 525 000 | 9 525 000 | 10 075 000 |
+| + |  | Consommation 2009 |  | 577 893 |  | 8 769 153 | 9 347 046 |  |
+| › 02-22 | Remboursement des réductions de transport accordées aux invalides | Prévision LFI 2009 |  |  |  | 4 600 000 | 4 600 000 | 4 600 000 |
+| + |  | Consommation 2009 |  |  |  | 4 797 268 | 4 797 268 |  |
+| › 02-23 | Remboursement des prestations de sécurité sociale aux invalides | Prévision LFI 2009 |  |  |  | 142 905 000 | 142 905 000 | 142 905 000 |
+| + |  | Consommation 2009 |  |  |  | 131 177 754 | 131 177 754 |  |
+| 03 | Solidarité | Prévision LFI 2009 |  | 50 922 119 |  | 259 221 821 | 310 143 940 | 310 143 940 |
+| + |  | Consommation 2009 |  | 50 922 119 |  | 246 061 870 | 296 983 989 |  |
+| › 03-30 | Fonds de solidarité pour les anciens combattants d’Afrique du Nord et d’Indochine | Prévision LFI 2009 |  |  |  | 410 000 | 410 000 | 410 000 |
+| + |  | Consommation 2009 |  |  |  | 109 715 | 109 715 |  |
+| › 03-31 | Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2009 |  |  |  | 239 084 921 | 239 084 921 | 239 084 921 |
+| + |  | Consommation 2009 |  |  |  | 226 300 160 | 226 300 160 |  |
+| › 03-32 | Subventions aux associations et oeuvres diverses | Prévision LFI 2009 |  |  |  | 426 900 | 426 900 | 426 900 |
+| + |  | Consommation 2009 |  |  |  | 463 976 | 463 976 |  |
+| › 03-33 | Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2009 |  |  |  | 200 000 | 200 000 | 200 000 |
+| + |  | Consommation 2009 |  |  |  | 88 023 | 88 023 |  |
+| › 03-34 | Action sociale en faveur du monde combattant : Office national des anciens combattants et victimes de guerre (ONACVG) | Prévision LFI 2009 |  |  |  | 19 100 000 | 19 100 000 | 19 100 000 |
+| + |  | Consommation 2009 |  |  |  | 19 099 996 | 19 099 996 |  |
+| › 03-35 | Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2009 |  | 40 069 952 |  |  | 40 069 952 | 40 069 952 |
+| + |  | Consommation 2009 |  | 41 069 952 |  |  | 41 069 952 |  |
+| › 03-36 | Institution nationale des invalides : subventions | Prévision LFI 2009 |  | 10 852 167 |  |  | 10 852 167 | 10 852 167 |
+| + |  | Consommation 2009 |  | 9 852 167 |  |  | 9 852 167 |  |
+| 04 | Entretien des lieux de mémoire | Prévision LFI 2009 | 10 002 548 | 1 935 000 | 110 000 | 11 500 | 12 059 048 | 12 491 048 |
+| + |  | Consommation 2009 | 8 712 091 | 2 738 072 | 192 320 | 11 500 | 11 653 983 |  |
+| 05 | Soutien | Prévision LFI 2009 | 45 888 307 | 4 560 000 | 10 000 |  | 50 458 307 | 50 509 307 |
+| + |  | Consommation 2009 | 46 123 285 | 5 016 415 | 34 166 |  | 51 173 866 |  |
+| Total des AE prévues en LFI |  |  | 55 890 855 | 57 417 119 | 120 000 | 3 088 263 321 | 3 201 691 295 | 3 202 724 295 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+1 685 089 |  |  | \+1 685 089 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+74 934 | -10 541 870 |  |  | -10 466 936 |  |
+| Total des AE ouvertes |  |  | 55 965 789 | 3 136 943 659 |  |  | 3 192 909 448 |  |
+| Total des AE consommées |  |  | 54 835 376 | 59 262 967 | 226 486 | 3 073 347 688 | 3 187 672 517 |  |
 <!-- /tableau -->
 
 <!-- p. 61 -->
@@ -2100,56 +2096,52 @@ Le programme oriente son action en faveur du monde combattant. Il couvre deux do
 
 ### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p061-t231 pages=61 -->
+<!-- tableau id=p061-t231 pages=61 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2009 Consommation 2009 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Administration de la dette viagère |  |  |  | 2 606 000 000 | 2 606 000 000 | 2 606 000 000 |
-| + |  |  |  |  | 2 620 100 000 | 2 620 100 000 |  |
-|  | 01-10 Pensions militaires d’invalidité de victimes de guerre et allocations |  |  |  | 1 842 000 000 | 1 842 000 000 | 1 842 000 000 |
-| + |  |  |  |  | 1 857 000 000 | 1 857 000 000 |  |
-|  | rattachées |  |  |  |  |  |  |
-|  | 01-11 Retraite du combattant |  |  |  | 764 000 000 | 764 000 000 | 764 000 000 |
-| + |  |  |  |  | 763 100 000 | 763 100 000 |  |
-| › 02 | Gestion des droits liés aux pensions militaires d’invalidité |  |  |  | 223 030 000 | 223 030 000 | 223 580 000 |
-| + |  |  | 613 669 |  | 207 230 544 | 207 844 213 |  |
-|  | 02-20 Soins médicaux gratuits et suivi sanitaire des anciens militaires |  |  |  | 66 000 000 | 66 000 000 | 66 000 000 |
-| + |  |  | 0 |  | 62 482 612 | 62 482 612 |  |
-|  | 02-21 Appareillage des mutilés |  |  |  | 9 525 000 | 9 525 000 | 10 075 000 |
-| + |  |  | 613 669 |  | 8 772 910 | 9 386 579 |  |
-|  | 02-22 Remboursement des réductions de transport accordées aux invalides |  |  |  | 4 600 000 | 4 600 000 | 4 600 000 |
-| + |  |  |  |  | 4 797 268 | 4 797 268 |  |
-|  | 02-23 Remboursement des prestations de sécurité sociale aux invalides |  |  |  | 142 905 000 | 142 905 000 | 142 905 000 |
-| + |  |  |  |  | 131 177 754 | 131 177 754 |  |
-| › 03 | Solidarité |  | 50 922 119 |  | 259 221 821 | 310 143 940 | 310 143 940 |
-| + |  |  | 50 922 119 |  | 246 061 816 | 296 983 935 |  |
-|  | 03-30 Fonds de solidarité pour les anciens combattants d’Afrique du Nord et |  |  |  | 410 000 | 410 000 | 410 000 |
-| + |  |  |  |  | 109 681 | 109 681 |  |
-|  | d’Indochine |  |  |  |  |  |  |
-|  | 03-31 Majoration des rentes mutualistes des anciens combattants et victimes de |  |  |  | 239 084 921 | 239 084 921 | 239 084 921 |
-| + |  |  |  |  | 226 300 160 | 226 300 160 |  |
-|  | guerre |  |  |  |  |  |  |
-|  | 03-32 Subventions aux associations et oeuvres diverses |  |  |  | 426 900 | 426 900 | 426 900 |
-| + |  |  |  |  | 463 976 | 463 976 |  |
-|  | 03-33 Indemnités, pécules et frais de voyages sur les tombes |  |  |  | 200 000 | 200 000 | 200 000 |
-| + |  |  |  |  | 88 003 | 88 003 |  |
-|  | 03-34 Action sociale en faveur du monde combattant : Office national des |  |  |  | 19 100 000 | 19 100 000 | 19 100 000 |
-| + |  |  |  |  | 19 099 996 | 19 099 996 |  |
-|  | anciens combattants et victimes de guerre (ONACVG) |  |  |  |  |  |  |
-|  | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 40 069 952 |  |  | 40 069 952 | 40 069 952 |
-| + |  |  | 41 069 952 |  |  | 41 069 952 |  |
-|  | 03-36 Institution nationale des invalides : |  | 10 852 167 |  |  | 10 852 167 | 10 852 167 |
-| + | subventions |  | 9 852 167 |  |  | 9 852 167 |  |
-| › 04 | Entretien des lieux de mémoire | 10 002 548 | 1 935 000 | 110 000 | 11 500 | 12 059 048 | 12 491 048 |
-| + |  | 8 712 091 | 2 723 012 | 206 587 | 11 500 | 11 653 190 |  |
-| › 05 | Soutien | 45 888 307 | 4 560 000 | 10 000 |  | 50 458 307 | 50 509 307 |
-| + |  | 46 123 285 | 5 005 100 | 34 166 |  | 51 162 551 |  |
-| Total des CP prévus en LFI |  | 55 890 855 | 57 417 119 | 120 000 | 3 088 263 321 | 3 201 691 295 | 3 202 724 295 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+1 685 089 |  |  | \+1 685 089 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+74 934 | -13 689 421 |  |  | -13 614 487 |  |
-| Total des CP ouverts |  | 55 965 789 | 3 133 796 108 |  |  | 3 189 761 897 |  |
-| Total des CP consommés |  | 54 835 376 | 59 263 900 | 240 753 | 3 073 403 860 | 3 187 743 889 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Administration de la dette viagère | Prévision LFI 2009 |  |  |  | 2 606 000 000 | 2 606 000 000 | 2 606 000 000 |
+| + |  | Consommation 2009 |  |  |  | 2 620 100 000 | 2 620 100 000 |  |
+| › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées | Prévision LFI 2009 |  |  |  | 1 842 000 000 | 1 842 000 000 | 1 842 000 000 |
+| + |  | Consommation 2009 |  |  |  | 1 857 000 000 | 1 857 000 000 |  |
+| › 01-11 | Retraite du combattant | Prévision LFI 2009 |  |  |  | 764 000 000 | 764 000 000 | 764 000 000 |
+| + |  | Consommation 2009 |  |  |  | 763 100 000 | 763 100 000 |  |
+| 02 | Gestion des droits liés aux pensions militaires d’invalidité | Prévision LFI 2009 |  |  |  | 223 030 000 | 223 030 000 | 223 580 000 |
+| + |  | Consommation 2009 |  | 613 669 |  | 207 230 544 | 207 844 213 |  |
+| › 02-20 | Soins médicaux gratuits et suivi sanitaire des anciens militaires | Prévision LFI 2009 |  |  |  | 66 000 000 | 66 000 000 | 66 000 000 |
+| + |  | Consommation 2009 |  | 0 |  | 62 482 612 | 62 482 612 |  |
+| › 02-21 | Appareillage des mutilés | Prévision LFI 2009 |  |  |  | 9 525 000 | 9 525 000 | 10 075 000 |
+| + |  | Consommation 2009 |  | 613 669 |  | 8 772 910 | 9 386 579 |  |
+| › 02-22 | Remboursement des réductions de transport accordées aux invalides | Prévision LFI 2009 |  |  |  | 4 600 000 | 4 600 000 | 4 600 000 |
+| + |  | Consommation 2009 |  |  |  | 4 797 268 | 4 797 268 |  |
+| › 02-23 | Remboursement des prestations de sécurité sociale aux invalides | Prévision LFI 2009 |  |  |  | 142 905 000 | 142 905 000 | 142 905 000 |
+| + |  | Consommation 2009 |  |  |  | 131 177 754 | 131 177 754 |  |
+| 03 | Solidarité | Prévision LFI 2009 |  | 50 922 119 |  | 259 221 821 | 310 143 940 | 310 143 940 |
+| + |  | Consommation 2009 |  | 50 922 119 |  | 246 061 816 | 296 983 935 |  |
+| › 03-30 | Fonds de solidarité pour les anciens combattants d’Afrique du Nord et d’Indochine | Prévision LFI 2009 |  |  |  | 410 000 | 410 000 | 410 000 |
+| + |  | Consommation 2009 |  |  |  | 109 681 | 109 681 |  |
+| › 03-31 | Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2009 |  |  |  | 239 084 921 | 239 084 921 | 239 084 921 |
+| + |  | Consommation 2009 |  |  |  | 226 300 160 | 226 300 160 |  |
+| › 03-32 | Subventions aux associations et oeuvres diverses | Prévision LFI 2009 |  |  |  | 426 900 | 426 900 | 426 900 |
+| + |  | Consommation 2009 |  |  |  | 463 976 | 463 976 |  |
+| › 03-33 | Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2009 |  |  |  | 200 000 | 200 000 | 200 000 |
+| + |  | Consommation 2009 |  |  |  | 88 003 | 88 003 |  |
+| › 03-34 | Action sociale en faveur du monde combattant : Office national des anciens combattants et victimes de guerre (ONACVG) | Prévision LFI 2009 |  |  |  | 19 100 000 | 19 100 000 | 19 100 000 |
+| + |  | Consommation 2009 |  |  |  | 19 099 996 | 19 099 996 |  |
+| › 03-35 | Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2009 |  | 40 069 952 |  |  | 40 069 952 | 40 069 952 |
+| + |  | Consommation 2009 |  | 41 069 952 |  |  | 41 069 952 |  |
+| › 03-36 | Institution nationale des invalides : subventions | Prévision LFI 2009 |  | 10 852 167 |  |  | 10 852 167 | 10 852 167 |
+| + |  | Consommation 2009 |  | 9 852 167 |  |  | 9 852 167 |  |
+| 04 | Entretien des lieux de mémoire | Prévision LFI 2009 | 10 002 548 | 1 935 000 | 110 000 | 11 500 | 12 059 048 | 12 491 048 |
+| + |  | Consommation 2009 | 8 712 091 | 2 723 012 | 206 587 | 11 500 | 11 653 190 |  |
+| 05 | Soutien | Prévision LFI 2009 | 45 888 307 | 4 560 000 | 10 000 |  | 50 458 307 | 50 509 307 |
+| + |  | Consommation 2009 | 46 123 285 | 5 005 100 | 34 166 |  | 51 162 551 |  |
+| Total des CP prévus en LFI |  |  | 55 890 855 | 57 417 119 | 120 000 | 3 088 263 321 | 3 201 691 295 | 3 202 724 295 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+1 685 089 |  |  | \+1 685 089 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+74 934 | -13 689 421 |  |  | -13 614 487 |  |
+| Total des CP ouverts |  |  | 55 965 789 | 3 133 796 108 |  |  | 3 189 761 897 |  |
+| Total des CP consommés |  |  | 54 835 376 | 59 263 900 | 240 753 | 3 073 403 860 | 3 187 743 889 |  |
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -2159,53 +2151,49 @@ Le programme oriente son action en faveur du monde combattant. Il couvre deux do
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p062-t255 pages=62 -->
+<!-- tableau id=p062-t255 pages=62 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Administration de la dette viagère |  |  |  | 2 741 000 000 | 2 741 000 000 | 2 741 000 000 |
-| + |  |  |  |  | 2 701 500 000 |  | 2 701 500 000 |
-|  | 01-10 Pensions militaires d’invalidité de victimes de guerre et allocations |  |  |  | 1 966 000 000 | 1 966 000 000 | 1 966 000 000 |
-| + |  |  |  |  | 1 940 500 000 |  | 1 940 500 000 |
-|  | rattachées |  |  |  |  |  |  |
-|  | 01-11 Retraite du combattant |  |  |  | 775 000 000 | 775 000 000 | 775 000 000 |
-| + |  |  |  |  | 761 000 000 |  | 761 000 000 |
-| › 02 | Gestion des droits liés aux pensions militaires d’invalidité |  |  |  | 261 412 309 | 261 412 309 | 261 862 309 |
-| + |  |  | 670 403 |  | 222 741 948 |  | 223 412 351 |
-|  | 02-20 Soins médicaux gratuits et suivi sanitaire des anciens militaires |  |  |  | 75 000 000 | 75 000 000 | 75 000 000 |
-| + |  |  |  |  | 69 993 342 |  | 69 993 342 |
-|  | 02-21 Appareillage des mutilés |  |  |  | 9 775 000 | 9 775 000 | 10 225 000 |
-| + |  |  | 670 403 |  | 8 343 658 |  | 9 014 061 |
-|  | 02-22 Remboursement des réductions de transport accordées aux invalides |  |  |  | 4 600 000 | 4 600 000 | 4 600 000 |
-| + |  |  |  |  | 5 145 215 |  | 5 145 215 |
-|  | 02-23 Remboursement des prestations de sécurité sociale aux invalides |  |  |  | 172 037 309 | 172 037 309 | 172 037 309 |
-| + |  |  |  |  | 139 259 733 |  | 139 259 733 |
-| › 03 | Solidarité |  | 49 847 338 |  | 247 918 724 | 297 766 062 | 297 766 062 |
-| + |  |  | 49 478 704 |  | 253 545 145 |  | 303 023 849 |
-|  | 03-30 Fonds de solidarité pour les anciens combattants d’Afrique du Nord et |  |  |  | 2 200 000 | 2 200 000 | 2 200 000 |
-| + |  |  | 7 850 |  | 672 889 |  | 680 739 |
-|  | d’Indochine |  |  |  |  |  |  |
-|  | 03-31 Majoration des rentes mutualistes des anciens combattants et victimes de |  |  |  | 226 475 000 | 226 475 000 | 226 475 000 |
-| + |  |  |  |  | 231 132 300 |  | 231 132 300 |
-|  | guerre |  |  |  |  |  |  |
-|  | 03-32 Subventions aux associations et oeuvres diverses |  |  |  | 408 500 | 408 500 | 408 500 |
-| + |  |  |  |  | 426 988 |  | 426 988 |
-|  | 03-33 Indemnités, pécules et frais de voyages sur les tombes |  |  |  | 235 224 | 235 224 | 235 224 |
-| + |  |  |  |  | 2 712 968 |  | 2 712 968 |
-|  | 03-34 Action sociale en faveur du monde combattant : Office national des |  |  |  | 18 600 000 | 18 600 000 | 18 600 000 |
-| + |  |  |  |  | 18 600 000 |  | 18 600 000 |
-|  | anciens combattants et victimes de guerre (ONACVG) |  |  |  |  |  |  |
-|  | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 38 735 171 |  |  | 38 735 171 | 38 735 171 |
-| + |  |  | 39 233 250 |  |  |  | 39 233 250 |
-|  | 03-36 Institution nationale des invalides : |  | 11 112 167 |  |  | 11 112 167 | 11 112 167 |
-| + | subventions |  | 10 237 604 |  |  |  | 10 237 604 |
-| › 04 | Entretien des lieux de mémoire | 9 592 253 | 1 800 500 |  | 19 000 | 11 411 753 | 11 812 753 |
-| + |  | 8 892 580 | 2 428 485 | 231 459 | 4 000 |  | 11 556 524 |
-| › 05 | Soutien | 45 934 206 | 4 631 407 |  |  | 50 565 613 | 50 620 213 |
-| + |  | 46 325 310 | 4 958 805 | 148 716 |  |  | 51 432 831 |
-| Total des AE prévues en LFI |  | 55 526 459 | 56 279 245 |  | 3 250 350 033 | 3 362 155 737 | 3 363 061 337 |
-| Total des AE consommées |  | 55 217 890 | 57 536 397 | 380 175 | 3 177 791 093 |  | 3 290 925 555 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Administration de la dette viagère | Prévision LFI 2008 |  |  |  | 2 741 000 000 | 2 741 000 000 | 2 741 000 000 |
+| + |  | Consommation 2008 |  |  |  | 2 701 500 000 |  | 2 701 500 000 |
+| › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées | Prévision LFI 2008 |  |  |  | 1 966 000 000 | 1 966 000 000 | 1 966 000 000 |
+| + |  | Consommation 2008 |  |  |  | 1 940 500 000 |  | 1 940 500 000 |
+| › 01-11 | Retraite du combattant | Prévision LFI 2008 |  |  |  | 775 000 000 | 775 000 000 | 775 000 000 |
+| + |  | Consommation 2008 |  |  |  | 761 000 000 |  | 761 000 000 |
+| 02 | Gestion des droits liés aux pensions militaires d’invalidité | Prévision LFI 2008 |  |  |  | 261 412 309 | 261 412 309 | 261 862 309 |
+| + |  | Consommation 2008 |  | 670 403 |  | 222 741 948 |  | 223 412 351 |
+| › 02-20 | Soins médicaux gratuits et suivi sanitaire des anciens militaires | Prévision LFI 2008 |  |  |  | 75 000 000 | 75 000 000 | 75 000 000 |
+| + |  | Consommation 2008 |  |  |  | 69 993 342 |  | 69 993 342 |
+| › 02-21 | Appareillage des mutilés | Prévision LFI 2008 |  |  |  | 9 775 000 | 9 775 000 | 10 225 000 |
+| + |  | Consommation 2008 |  | 670 403 |  | 8 343 658 |  | 9 014 061 |
+| › 02-22 | Remboursement des réductions de transport accordées aux invalides | Prévision LFI 2008 |  |  |  | 4 600 000 | 4 600 000 | 4 600 000 |
+| + |  | Consommation 2008 |  |  |  | 5 145 215 |  | 5 145 215 |
+| › 02-23 | Remboursement des prestations de sécurité sociale aux invalides | Prévision LFI 2008 |  |  |  | 172 037 309 | 172 037 309 | 172 037 309 |
+| + |  | Consommation 2008 |  |  |  | 139 259 733 |  | 139 259 733 |
+| 03 | Solidarité | Prévision LFI 2008 |  | 49 847 338 |  | 247 918 724 | 297 766 062 | 297 766 062 |
+| + |  | Consommation 2008 |  | 49 478 704 |  | 253 545 145 |  | 303 023 849 |
+| › 03-30 | Fonds de solidarité pour les anciens combattants d’Afrique du Nord et d’Indochine | Prévision LFI 2008 |  |  |  | 2 200 000 | 2 200 000 | 2 200 000 |
+| + |  | Consommation 2008 |  | 7 850 |  | 672 889 |  | 680 739 |
+| › 03-31 | Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2008 |  |  |  | 226 475 000 | 226 475 000 | 226 475 000 |
+| + |  | Consommation 2008 |  |  |  | 231 132 300 |  | 231 132 300 |
+| › 03-32 | Subventions aux associations et oeuvres diverses | Prévision LFI 2008 |  |  |  | 408 500 | 408 500 | 408 500 |
+| + |  | Consommation 2008 |  |  |  | 426 988 |  | 426 988 |
+| › 03-33 | Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2008 |  |  |  | 235 224 | 235 224 | 235 224 |
+| + |  | Consommation 2008 |  |  |  | 2 712 968 |  | 2 712 968 |
+| › 03-34 | Action sociale en faveur du monde combattant : Office national des anciens combattants et victimes de guerre (ONACVG) | Prévision LFI 2008 |  |  |  | 18 600 000 | 18 600 000 | 18 600 000 |
+| + |  | Consommation 2008 |  |  |  | 18 600 000 |  | 18 600 000 |
+| › 03-35 | Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2008 |  | 38 735 171 |  |  | 38 735 171 | 38 735 171 |
+| + |  | Consommation 2008 |  | 39 233 250 |  |  |  | 39 233 250 |
+| › 03-36 | Institution nationale des invalides : subventions | Prévision LFI 2008 |  | 11 112 167 |  |  | 11 112 167 | 11 112 167 |
+| + |  | Consommation 2008 |  | 10 237 604 |  |  |  | 10 237 604 |
+| 04 | Entretien des lieux de mémoire | Prévision LFI 2008 | 9 592 253 | 1 800 500 |  | 19 000 | 11 411 753 | 11 812 753 |
+| + |  | Consommation 2008 | 8 892 580 | 2 428 485 | 231 459 | 4 000 |  | 11 556 524 |
+| 05 | Soutien | Prévision LFI 2008 | 45 934 206 | 4 631 407 |  |  | 50 565 613 | 50 620 213 |
+| + |  | Consommation 2008 | 46 325 310 | 4 958 805 | 148 716 |  |  | 51 432 831 |
+| Total des AE prévues en LFI |  |  | 55 526 459 | 56 279 245 |  | 3 250 350 033 | 3 362 155 737 | 3 363 061 337 |
+| Total des AE consommées |  |  | 55 217 890 | 57 536 397 | 380 175 | 3 177 791 093 |  | 3 290 925 555 |
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -2213,53 +2201,49 @@ Le programme oriente son action en faveur du monde combattant. Il couvre deux do
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p063-t254 pages=63 -->
+<!-- tableau id=p063-t254 pages=63 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Administration de la dette viagère |  |  |  | 2 741 000 000 | 2 741 000 000 | 2 741 000 000 |
-| + |  |  |  |  | 2 701 500 000 |  | 2 701 500 000 |
-|  | 01-10 Pensions militaires d’invalidité de victimes de guerre et allocations |  |  |  | 1 966 000 000 | 1 966 000 000 | 1 966 000 000 |
-| + |  |  |  |  | 1 940 500 000 |  | 1 940 500 000 |
-|  | rattachées |  |  |  |  |  |  |
-|  | 01-11 Retraite du combattant |  |  |  | 775 000 000 | 775 000 000 | 775 000 000 |
-| + |  |  |  |  | 761 000 000 |  | 761 000 000 |
-| › 02 | Gestion des droits liés aux pensions militaires d’invalidité |  |  |  | 261 412 309 | 261 412 309 | 261 862 309 |
-| + |  |  | 656 773 |  | 222 732 628 |  | 223 389 401 |
-|  | 02-20 Soins médicaux gratuits et suivi sanitaire des anciens militaires |  |  |  | 75 000 000 | 75 000 000 | 75 000 000 |
-| + |  |  |  |  | 69 988 828 |  | 69 988 828 |
-|  | 02-21 Appareillage des mutilés |  |  |  | 9 775 000 | 9 775 000 | 10 225 000 |
-| + |  |  | 656 773 |  | 8 338 852 |  | 8 995 625 |
-|  | 02-22 Remboursement des réductions de transport accordées aux invalides |  |  |  | 4 600 000 | 4 600 000 | 4 600 000 |
-| + |  |  |  |  | 5 145 215 |  | 5 145 215 |
-|  | 02-23 Remboursement des prestations de sécurité sociale aux invalides |  |  |  | 172 037 309 | 172 037 309 | 172 037 309 |
-| + |  |  |  |  | 139 259 733 |  | 139 259 733 |
-| › 03 | Solidarité |  | 49 378 838 |  | 247 918 724 | 297 297 562 | 297 297 562 |
-| + |  |  | 50 171 854 |  | 253 554 058 |  | 303 725 912 |
-|  | 03-30 Fonds de solidarité pour les anciens combattants d’Afrique du Nord et |  |  |  | 2 200 000 | 2 200 000 | 2 200 000 |
-| + |  |  | 0 |  | 681 832 |  | 681 832 |
-|  | d’Indochine |  |  |  |  |  |  |
-|  | 03-31 Majoration des rentes mutualistes des anciens combattants et victimes de |  |  |  | 226 475 000 | 226 475 000 | 226 475 000 |
-| + |  |  |  |  | 231 132 300 |  | 231 132 300 |
-|  | guerre |  |  |  |  |  |  |
-|  | 03-32 Subventions aux associations et oeuvres diverses |  |  |  | 408 500 | 408 500 | 408 500 |
-| + |  |  |  |  | 426 988 |  | 426 988 |
-|  | 03-33 Indemnités, pécules et frais de voyages sur les tombes |  |  |  | 235 224 | 235 224 | 235 224 |
-| + |  |  |  |  | 2 712 938 |  | 2 712 938 |
-|  | 03-34 Action sociale en faveur du monde combattant : Office national des |  |  |  | 18 600 000 | 18 600 000 | 18 600 000 |
-| + |  |  |  |  | 18 600 000 |  | 18 600 000 |
-|  | anciens combattants et victimes de guerre (ONACVG) |  |  |  |  |  |  |
-|  | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 38 735 171 |  |  | 38 735 171 | 38 735 171 |
-| + |  |  | 39 233 250 |  |  |  | 39 233 250 |
-|  | 03-36 Institution nationale des invalides : |  | 10 643 667 |  |  | 10 643 667 | 10 643 667 |
-| + | subventions |  | 10 938 604 |  |  |  | 10 938 604 |
-| › 04 | Entretien des lieux de mémoire | 9 592 253 | 1 800 500 |  | 19 000 | 11 411 753 | 11 812 753 |
-| + |  | 8 892 580 | 2 417 202 | 225 183 | 4 000 |  | 11 538 965 |
-| › 05 | Soutien | 45 934 206 | 4 490 002 |  |  | 50 424 208 | 50 478 808 |
-| + |  | 46 325 310 | 4 981 108 | 128 085 |  |  | 51 434 503 |
-| Total des CP prévus en LFI |  | 55 526 459 | 55 669 340 |  | 3 250 350 033 | 3 361 545 832 | 3 362 451 432 |
-| Total des CP consommés |  | 55 217 890 | 58 226 937 | 353 268 | 3 177 790 686 |  | 3 291 588 781 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Administration de la dette viagère | Prévision LFI 2008 |  |  |  | 2 741 000 000 | 2 741 000 000 | 2 741 000 000 |
+| + |  | Consommation 2008 |  |  |  | 2 701 500 000 |  | 2 701 500 000 |
+| › 01-10 | Pensions militaires d’invalidité de victimes de guerre et allocations rattachées | Prévision LFI 2008 |  |  |  | 1 966 000 000 | 1 966 000 000 | 1 966 000 000 |
+| + |  | Consommation 2008 |  |  |  | 1 940 500 000 |  | 1 940 500 000 |
+| › 01-11 | Retraite du combattant | Prévision LFI 2008 |  |  |  | 775 000 000 | 775 000 000 | 775 000 000 |
+| + |  | Consommation 2008 |  |  |  | 761 000 000 |  | 761 000 000 |
+| 02 | Gestion des droits liés aux pensions militaires d’invalidité | Prévision LFI 2008 |  |  |  | 261 412 309 | 261 412 309 | 261 862 309 |
+| + |  | Consommation 2008 |  | 656 773 |  | 222 732 628 |  | 223 389 401 |
+| › 02-20 | Soins médicaux gratuits et suivi sanitaire des anciens militaires | Prévision LFI 2008 |  |  |  | 75 000 000 | 75 000 000 | 75 000 000 |
+| + |  | Consommation 2008 |  |  |  | 69 988 828 |  | 69 988 828 |
+| › 02-21 | Appareillage des mutilés | Prévision LFI 2008 |  |  |  | 9 775 000 | 9 775 000 | 10 225 000 |
+| + |  | Consommation 2008 |  | 656 773 |  | 8 338 852 |  | 8 995 625 |
+| › 02-22 | Remboursement des réductions de transport accordées aux invalides | Prévision LFI 2008 |  |  |  | 4 600 000 | 4 600 000 | 4 600 000 |
+| + |  | Consommation 2008 |  |  |  | 5 145 215 |  | 5 145 215 |
+| › 02-23 | Remboursement des prestations de sécurité sociale aux invalides | Prévision LFI 2008 |  |  |  | 172 037 309 | 172 037 309 | 172 037 309 |
+| + |  | Consommation 2008 |  |  |  | 139 259 733 |  | 139 259 733 |
+| 03 | Solidarité | Prévision LFI 2008 |  | 49 378 838 |  | 247 918 724 | 297 297 562 | 297 297 562 |
+| + |  | Consommation 2008 |  | 50 171 854 |  | 253 554 058 |  | 303 725 912 |
+| › 03-30 | Fonds de solidarité pour les anciens combattants d’Afrique du Nord et d’Indochine | Prévision LFI 2008 |  |  |  | 2 200 000 | 2 200 000 | 2 200 000 |
+| + |  | Consommation 2008 |  | 0 |  | 681 832 |  | 681 832 |
+| › 03-31 | Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2008 |  |  |  | 226 475 000 | 226 475 000 | 226 475 000 |
+| + |  | Consommation 2008 |  |  |  | 231 132 300 |  | 231 132 300 |
+| › 03-32 | Subventions aux associations et oeuvres diverses | Prévision LFI 2008 |  |  |  | 408 500 | 408 500 | 408 500 |
+| + |  | Consommation 2008 |  |  |  | 426 988 |  | 426 988 |
+| › 03-33 | Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2008 |  |  |  | 235 224 | 235 224 | 235 224 |
+| + |  | Consommation 2008 |  |  |  | 2 712 938 |  | 2 712 938 |
+| › 03-34 | Action sociale en faveur du monde combattant : Office national des anciens combattants et victimes de guerre (ONACVG) | Prévision LFI 2008 |  |  |  | 18 600 000 | 18 600 000 | 18 600 000 |
+| + |  | Consommation 2008 |  |  |  | 18 600 000 |  | 18 600 000 |
+| › 03-35 | Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2008 |  | 38 735 171 |  |  | 38 735 171 | 38 735 171 |
+| + |  | Consommation 2008 |  | 39 233 250 |  |  |  | 39 233 250 |
+| › 03-36 | Institution nationale des invalides : subventions | Prévision LFI 2008 |  | 10 643 667 |  |  | 10 643 667 | 10 643 667 |
+| + |  | Consommation 2008 |  | 10 938 604 |  |  |  | 10 938 604 |
+| 04 | Entretien des lieux de mémoire | Prévision LFI 2008 | 9 592 253 | 1 800 500 |  | 19 000 | 11 411 753 | 11 812 753 |
+| + |  | Consommation 2008 | 8 892 580 | 2 417 202 | 225 183 | 4 000 |  | 11 538 965 |
+| 05 | Soutien | Prévision LFI 2008 | 45 934 206 | 4 490 002 |  |  | 50 424 208 | 50 478 808 |
+| + |  | Consommation 2008 | 46 325 310 | 4 981 108 | 128 085 |  |  | 51 434 503 |
+| Total des CP prévus en LFI |  |  | 55 526 459 | 55 669 340 |  | 3 250 350 033 | 3 361 545 832 | 3 362 451 432 |
+| Total des CP consommés |  |  | 55 217 890 | 58 226 937 | 353 268 | 3 177 790 686 |  | 3 291 588 781 |
 <!-- /tableau -->
 
 <!-- p. 64 -->

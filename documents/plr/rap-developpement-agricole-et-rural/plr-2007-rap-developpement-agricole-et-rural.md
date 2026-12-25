@@ -283,44 +283,42 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t254 pages=18 -->
+<!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Développement agricole et rural pluriannuel (libellé modifié) |  | 87 750 000 | 87 750 000 | 87 750 000 |
-| + |  |  | 96 021 134 | 96 021 134 |  |
-| › | 01-01 Développement agricole et rural pluriannuel, hors engagements de |  | 87 750 000 | 87 750 000 | 87 750 000 |
-| + |  |  | 96 021 134 | 96 021 134 |  |
-| › | l’Agence de développement agricole et rural |  |  |  |  |
-| 02 | Fonction support | 200 000 |  | 200 000 | 200 000 |
-| + |  | 208 440 |  | 208 440 |  |
-| Totaux des AE prévues en LFI |  | 200 000 | 87 750 000 | 87 950 000 | 87 950 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+15 545 919 |  | \+15 545 919 |  |
-| Totaux des AE ouvertes |  | 103 495 919 |  | 103 495 919 |  |
-| Totaux des AE consommées |  | 208 440 | 96 021 134 | 96 229 574 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement agricole et rural pluriannuel (libellé modifié) | Prévision LFI 2007 |  | 87 750 000 | 87 750 000 | 87 750 000 |
+| + |  | Consommation 2007 |  | 96 021 134 | 96 021 134 |  |
+| › 01-01 | Développement agricole et rural pluriannuel, hors engagements de l’Agence de développement agricole et rural | Prévision LFI 2007 |  | 87 750 000 | 87 750 000 | 87 750 000 |
+| + |  | Consommation 2007 |  | 96 021 134 | 96 021 134 |  |
+| 02 | Fonction support | Prévision LFI 2007 | 200 000 |  | 200 000 | 200 000 |
+| + |  | Consommation 2007 | 208 440 |  | 208 440 |  |
+| Totaux des AE prévues en LFI |  |  | 200 000 | 87 750 000 | 87 950 000 | 87 950 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+15 545 919 |  | \+15 545 919 |  |
+| Totaux des AE ouvertes |  |  | 103 495 919 |  | 103 495 919 |  |
+| Totaux des AE consommées |  |  | 208 440 | 96 021 134 | 96 229 574 |  |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t492 pages=18 -->
+<!-- tableau id=p018-t492 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Développement agricole et rural pluriannuel (libellé modifié) |  | 87 750 000 | 87 750 000 | 87 750 000 |
-| + |  |  | 94 537 456 | 94 537 456 |  |
-| › | 01-01 Développement agricole et rural pluriannuel, hors engagements de |  | 87 750 000 | 87 750 000 | 87 750 000 |
-| + |  |  | 94 537 456 | 94 537 456 |  |
-| › | l’Agence de développement agricole et rural |  |  |  |  |
-| 02 | Fonction support | 200 000 |  | 200 000 | 200 000 |
-| + |  | 197 406 |  | 197 406 |  |
-| Totaux des CP prévus en LFI |  | 200 000 | 87 750 000 | 87 950 000 | 87 950 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+16 049 805 |  | \+16 049 805 |  |
-| Totaux des CP ouverts |  | 103 999 805 |  | 103 999 805 |  |
-| Totaux des CP consommés |  | 197 406 | 94 537 456 | 94 734 862 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement agricole et rural pluriannuel (libellé modifié) | Prévision LFI 2007 |  | 87 750 000 | 87 750 000 | 87 750 000 |
+| + |  | Consommation 2007 |  | 94 537 456 | 94 537 456 |  |
+| › 01-01 | Développement agricole et rural pluriannuel, hors engagements de l’Agence de développement agricole et rural | Prévision LFI 2007 |  | 87 750 000 | 87 750 000 | 87 750 000 |
+| + |  | Consommation 2007 |  | 94 537 456 | 94 537 456 |  |
+| 02 | Fonction support | Prévision LFI 2007 | 200 000 |  | 200 000 | 200 000 |
+| + |  | Consommation 2007 | 197 406 |  | 197 406 |  |
+| Totaux des CP prévus en LFI |  |  | 200 000 | 87 750 000 | 87 950 000 | 87 950 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+16 049 805 |  | \+16 049 805 |  |
+| Totaux des CP ouverts |  |  | 103 999 805 |  | 103 999 805 |  |
+| Totaux des CP consommés |  |  | 197 406 | 94 537 456 | 94 734 862 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -521,23 +519,22 @@ L’indicateur 1.1 mesure le résultat de l’activité des organismes de consei
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p026-t221 pages=26 -->
+<!-- tableau id=p026-t221 pages=26 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement agricole et rural pluriannuel (libellé modifié) |  | 87 750 000 | 87 750 000 |  | 87 750 000 | 87 750 000 |
-| + |  |  | 96 021 134 | 96 021 134 |  | 94 537 456 | 94 537 456 |
-| › | 01-01 Développement agricole et rural pluriannuel, hors engagements de |  | 87 750 000 | 87 750 000 |  | 87 750 000 | 87 750 000 |
-| + |  |  | 96 021 134 | 96 021 134 |  | 94 537 456 | 94 537 456 |
-| › | l’Agence de développement agricole et rural |  |  |  |  |  |  |
-| 02 | Fonction support |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
-| + |  |  | 208 440 | 208 440 |  | 197 406 | 197 406 |
-| Totaux des crédits prévus en LFI |  |  | 87 950 000 | 87 950 000 |  | 87 950 000 | 87 950 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+15 545 919 | \+15 545 919 | 0 | \+16 049 805 | \+16 049 805 |
-| Totaux des crédits ouverts |  | 0 | 103 495 919 | 103 495 919 | 0 | 103 999 805 | 103 999 805 |
-| Totaux des crédits consommés |  |  | 96 229 574 | 96 229 574 |  | 94 734 862 | 94 734 862 |
-| Crédits consommés - crédits ouverts |  | 0 | -7 266 345 | -7 266 345 | 0 | -9 264 943 | -9 264 943 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement agricole et rural pluriannuel (libellé modifié) | Prévision LFI |  | 87 750 000 | 87 750 000 |  | 87 750 000 | 87 750 000 |
+| + |  | Consommation |  | 96 021 134 | 96 021 134 |  | 94 537 456 | 94 537 456 |
+| › 01-01 | Développement agricole et rural pluriannuel, hors engagements de l’Agence de développement agricole et rural | Prévision LFI |  | 87 750 000 | 87 750 000 |  | 87 750 000 | 87 750 000 |
+| + |  | Consommation |  | 96 021 134 | 96 021 134 |  | 94 537 456 | 94 537 456 |
+| 02 | Fonction support | Prévision LFI |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
+| + |  | Consommation |  | 208 440 | 208 440 |  | 197 406 | 197 406 |
+| Totaux des crédits prévus en LFI |  |  |  | 87 950 000 | 87 950 000 |  | 87 950 000 | 87 950 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+15 545 919 | \+15 545 919 | 0 | \+16 049 805 | \+16 049 805 |
+| Totaux des crédits ouverts |  |  | 0 | 103 495 919 | 103 495 919 | 0 | 103 999 805 | 103 999 805 |
+| Totaux des crédits consommés |  |  |  | 96 229 574 | 96 229 574 |  | 94 734 862 | 94 734 862 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -7 266 345 | -7 266 345 | 0 | -9 264 943 | -9 264 943 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

@@ -6925,21 +6925,21 @@ La diminution des recettes (autres subventions) et des dépenses d’interventio
 
 Avertissement
 
-<!-- tableau id=p208-t270 pages=208 unite="(en milliers d’euros)" -->
+<!-- tableau id=p208-t270 pages=208 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| autres dépenses de santé publique | 0 | 140 | 509 | 0 | 649 |
-| + |  | 336 | 1 575 |  | 1 911 |
-| dépenses de santé publique | 0 | 9 260 | 124 116 | 56 | 133 432 |
-| + |  | 10 175 | 263 255 | 533 | 273 963 |
-| dépenses de structure | 659 387 | 87 705 | 0 | 5 564 | 752 656 |
-| + | 651 464 | 92 534 |  | 7 977 | 751 975 |
-| dépenses médico-sociales | 7 | 23 | 55 548 | 0 | 55 578 |
-| + | 20 | 660 | 152 524 |  | 153 204 |
-| Total des crédits prévus | 659 394 | 97 128 | 180 173 | 5 620 | 942 315 |
-| Total des crédits consommés | 651 484 | 103 705 | 417 354 | 8 510 | 1 181 053 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| autres dépenses de santé publique | Prévision 2015 | 0 | 140 | 509 | 0 | 649 |
+| + | Consommation 2015 |  | 336 | 1 575 |  | 1 911 |
+| dépenses de santé publique | Prévision 2015 | 0 | 9 260 | 124 116 | 56 | 133 432 |
+| + | Consommation 2015 |  | 10 175 | 263 255 | 533 | 273 963 |
+| dépenses de structure | Prévision 2015 | 659 387 | 87 705 | 0 | 5 564 | 752 656 |
+| + | Consommation 2015 | 651 464 | 92 534 |  | 7 977 | 751 975 |
+| dépenses médico-sociales | Prévision 2015 | 7 | 23 | 55 548 | 0 | 55 578 |
+| + | Consommation 2015 | 20 | 660 | 152 524 |  | 153 204 |
+| Total des crédits prévus |  | 659 394 | 97 128 | 180 173 | 5 620 | 942 315 |
+| Total des crédits consommés |  | 651 484 | 103 705 | 417 354 | 8 510 | 1 181 053 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

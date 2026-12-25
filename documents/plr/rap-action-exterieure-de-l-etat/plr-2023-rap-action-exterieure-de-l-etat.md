@@ -6017,23 +6017,23 @@ Après mise en réserve, la SCSP est notifiée, en début d’année, à un mont
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p167-t180 pages=167 -->
+<!-- tableau id=p167-t180 pages=167 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| AEFE - Agence pour l'enseignement français à l'étranger | 0 | 5 453 | 4 847 | 0 | 3 | 0 |
-| + | 0 | 5 604 | 5 161 | 0 | 0 | 0 |
-| + | 0 | 5 352 | 4 983 | 0 | 0 | 4 |
-| CAMPUS France | 0 | 217 | 4 | 4 | 0 | 0 |
-| + | 0 | 228 | 25 | 0 | 0 | 0 |
-| + | 0 | 219 | 5 | 5 | 0 | 0 |
-| Institut Français | 0 | 139 | 14 | 0 | 0 | 0 |
-| + | 0 | 143 | 19 | 0 | 0 | 0 |
-| + | 0 | 143 | 18 | 0 | 0 | 0 |
-| Total | 0 | 5 809 | 4 865 | 4 | 3 | 0 |
-| + | 0 | 5 975 | 5 205 | 0 | 0 | 0 |
-| + | 0 | 5 714 | 5 006 | 5 | 0 | 4 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AEFE - Agence pour l'enseignement français à l'étranger | Réalisation 2022 | 0 | 5 453 | 4 847 | 0 | 3 | 0 |
+| + | Prévision 2023 | 0 | 5 604 | 5 161 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 5 352 | 4 983 | 0 | 0 | 4 |
+| CAMPUS France | Réalisation 2022 | 0 | 217 | 4 | 4 | 0 | 0 |
+| + | Prévision 2023 | 0 | 228 | 25 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 219 | 5 | 5 | 0 | 0 |
+| Institut Français | Réalisation 2022 | 0 | 139 | 14 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 143 | 19 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 143 | 18 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 0 | 5 809 | 4 865 | 4 | 3 | 0 |
+| + | Prévision 2023 | 0 | 5 975 | 5 205 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 5 714 | 5 006 | 5 | 0 | 4 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 La sous consommation des plafonds d’emploi des opérateurs du programme 185 s’explique principalement par la sous exécution constatée à l’AEFE. La consommation 2023 du plafond d’emploi de l’AEFE s’élève à 5 352 ETPT, soit une sous consommation par rapport au plafond de la LFI 2023, qui s’explique par des emplois non pourvus.
 <!-- /tableau -->

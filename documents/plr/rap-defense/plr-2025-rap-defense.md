@@ -2585,29 +2585,29 @@ En ce qui concerne les montants en AE/CP de SCI réalisés en 2025, ils intègre
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p069-t180 pages=69 -->
+<!-- tableau id=p069-t180 pages=69 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENSTA - Ecole nationale supérieure de techniques avancées | 0 | 374 | 129 | 0 | 0 | 0 |
-| + | 1 | 364 | 158 | 0 | 5 | 0 |
-| + | 0 | 368 | 149 | 0 | 0 | 0 |
-| ISAE - Institut supérieur de l'aéronautique et de l'espace | 0 | 412 | 212 | 0 | 17 | 0 |
-| + | 0 | 412 | 237 | 0 | 17 | 0 |
-| + | 0 | 411 | 218 | 0 | 17 | 0 |
-| ONERA - Office national d'études et de recherches aérospatiales | 0 | 1 815 | 263 | 0 | 0 | 0 |
-| + | 0 | 1 815 | 295 | 0 | 0 | 0 |
-| + | 0 | 1 815 | 291 | 0 | 0 | 0 |
-| X - Ecole polytechnique | 0 | 2 679 | 503 | 0 | 15 | 0 |
-| + | 0 | 2 694 | 577 | 0 | 14 | 0 |
-| + | 0 | 2 681 | 530 | 0 | 15 | 0 |
-| IPP - Institut Polytechnique de Paris | 0 | 28 | 32 | 0 | 4 | 0 |
-| + | 0 | 32 | 71 | 0 | 0 | 0 |
-| + | 0 | 31 | 45 | 0 | 0 | 0 |
-| Total | 0 | 5 308 | 1 139 | 0 | 36 | 0 |
-| + | 1 | 5 317 | 1 338 | 0 | 36 | 0 |
-| + | 0 | 5 306 | 1 233 | 0 | 32 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSTA - Ecole nationale supérieure de techniques avancées | Réalisation 2024 | 0 | 374 | 129 | 0 | 0 | 0 |
+| + | Prévision 2025 | 1 | 364 | 158 | 0 | 5 | 0 |
+| + | Réalisation 2025 | 0 | 368 | 149 | 0 | 0 | 0 |
+| ISAE - Institut supérieur de l'aéronautique et de l'espace | Réalisation 2024 | 0 | 412 | 212 | 0 | 17 | 0 |
+| + | Prévision 2025 | 0 | 412 | 237 | 0 | 17 | 0 |
+| + | Réalisation 2025 | 0 | 411 | 218 | 0 | 17 | 0 |
+| ONERA - Office national d'études et de recherches aérospatiales | Réalisation 2024 | 0 | 1 815 | 263 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 1 815 | 295 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 1 815 | 291 | 0 | 0 | 0 |
+| X - Ecole polytechnique | Réalisation 2024 | 0 | 2 679 | 503 | 0 | 15 | 0 |
+| + | Prévision 2025 | 0 | 2 694 | 577 | 0 | 14 | 0 |
+| + | Réalisation 2025 | 0 | 2 681 | 530 | 0 | 15 | 0 |
+| IPP - Institut Polytechnique de Paris | Réalisation 2024 | 0 | 28 | 32 | 0 | 4 | 0 |
+| + | Prévision 2025 | 0 | 32 | 71 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 31 | 45 | 0 | 0 | 0 |
+| Total | Réalisation 2024 | 0 | 5 308 | 1 139 | 0 | 36 | 0 |
+| + | Prévision 2025 | 1 | 5 317 | 1 338 | 0 | 36 | 0 |
+| + | Réalisation 2025 | 0 | 5 306 | 1 233 | 0 | 32 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 Par rapport à 2024, le plafond d’emplois est constant à 5 317 ETPT.
 <!-- /tableau -->
@@ -9038,20 +9038,20 @@ L’École navale a perçu une légère augmentation de sa SCSP. Les réserves d
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p224-t180 pages=224 -->
+<!-- tableau id=p224-t180 pages=224 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Ecole de l'air et de l'espace | 1 | 286 | 12 | 0 | 2 | 0 |
-| + | 1 | 300 | 19 | 0 | 3 | 0 |
-| + | 1 | 285 | 12 | 0 | 2 | 0 |
-| Ecole navale | 6 | 353 | 23 | 0 | 5 | 0 |
-| + | 6 | 370 | 40 | 0 | 0 | 0 |
-| + | 6 | 368 | 25 | 0 | 7 | 18 |
-| Total | 7 | 639 | 35 | 0 | 7 | 0 |
-| + | 7 | 670 | 59 | 0 | 3 | 0 |
-| + | 7 | 653 | 37 | 0 | 9 | 18 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecole de l'air et de l'espace | Réalisation 2024 | 1 | 286 | 12 | 0 | 2 | 0 |
+| + | Prévision 2025 | 1 | 300 | 19 | 0 | 3 | 0 |
+| + | Réalisation 2025 | 1 | 285 | 12 | 0 | 2 | 0 |
+| Ecole navale | Réalisation 2024 | 6 | 353 | 23 | 0 | 5 | 0 |
+| + | Prévision 2025 | 6 | 370 | 40 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 6 | 368 | 25 | 0 | 7 | 18 |
+| Total | Réalisation 2024 | 7 | 639 | 35 | 0 | 7 | 0 |
+| + | Prévision 2025 | 7 | 670 | 59 | 0 | 3 | 0 |
+| + | Réalisation 2025 | 7 | 653 | 37 | 0 | 9 | 18 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
@@ -14281,29 +14281,29 @@ L’année 2025 a été marquée par une baisse des versements sur les subventio
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p349-t582 pages=349-350 -->
+<!-- tableau id=p349-t582 pages=349-350 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ECPAD - Etablissement de communication et de production audiovisuelle de la défense | 0 | 248 | 4 | 0 | 4 | 0 |
-| + | 0 | 257 | 6 | 0 | 6 | 0 |
-| + | 0 | 253 | 3 | 0 | 3 | 0 |
-| Musée de l'air et de l'espace | 3 | 101 | 5 | 0 | 5 | 0 |
-| + | 0 | 104 | 7 | 7 | 0 | 0 |
-| + | 0 | 102 | 4 | 0 | 4 | 0 |
-| Musée de l'armée | 1 | 165 | 7 | 4 | 3 | 0 |
-| + | 3 | 168 | 10 | 10 | 0 | 0 |
-| + | 8 | 168 | 2 | 0 | 1 | 0 |
-| Musée national de la marine | 0 | 119 | 5 | 2 | 3 | 0 |
-| + | 0 | 120 | 10 | 7 | 2 | 0 |
-| + | 0 | 118 | 7 | 0 | 6 | 0 |
-| SHOM - Service hydrographique et océanographique de la marine | 0 | 504 | 51 | 0 | 11 | 0 |
-| + | 0 | 505 | 60 | 0 | 14 | 0 |
-| + | 0 | 503 | 50 | 0 | 14 | 0 |
-| Total | 4 | 1 137 | 72 | 6 | 26 | 0 |
-| + | 3 | 1 154 | 93 | 24 | 22 | 0 |
-| + | 8 | 1 144 | 66 | 0 | 28 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ECPAD - Etablissement de communication et de production audiovisuelle de la défense | Réalisation 2024 | 0 | 248 | 4 | 0 | 4 | 0 |
+| + | Prévision 2025 | 0 | 257 | 6 | 0 | 6 | 0 |
+| + | Réalisation 2025 | 0 | 253 | 3 | 0 | 3 | 0 |
+| Musée de l'air et de l'espace | Réalisation 2024 | 3 | 101 | 5 | 0 | 5 | 0 |
+| + | Prévision 2025 | 0 | 104 | 7 | 7 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 102 | 4 | 0 | 4 | 0 |
+| Musée de l'armée | Réalisation 2024 | 1 | 165 | 7 | 4 | 3 | 0 |
+| + | Prévision 2025 | 3 | 168 | 10 | 10 | 0 | 0 |
+| + | Réalisation 2025 | 8 | 168 | 2 | 0 | 1 | 0 |
+| Musée national de la marine | Réalisation 2024 | 0 | 119 | 5 | 2 | 3 | 0 |
+| + | Prévision 2025 | 0 | 120 | 10 | 7 | 2 | 0 |
+| + | Réalisation 2025 | 0 | 118 | 7 | 0 | 6 | 0 |
+| SHOM - Service hydrographique et océanographique de la marine | Réalisation 2024 | 0 | 504 | 51 | 0 | 11 | 0 |
+| + | Prévision 2025 | 0 | 505 | 60 | 0 | 14 | 0 |
+| + | Réalisation 2025 | 0 | 503 | 50 | 0 | 14 | 0 |
+| Total | Réalisation 2024 | 4 | 1 137 | 72 | 6 | 26 | 0 |
+| + | Prévision 2025 | 3 | 1 154 | 93 | 24 | 22 | 0 |
+| + | Réalisation 2025 | 8 | 1 144 | 66 | 0 | 28 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 Le Musée de l’air et de l’espace a consommé au cours de l’année 2025 102 ETPT sous plafond, soit – 2 ETPT par rapport à son autorisation prévue par la LFI, en respectant la variation de son schéma d’emplois établie à 0 ETP. En 2025, le Musée de l’armée a respecté la variation de son schéma d’emplois autorisée en LFI établie à 0 ETP. Il a saturé son plafond d’emplois à 168 ETPT. Le Musée national de la marine a consommé 117,98 ETPT sous plafond en sous exécution d’environ 2 ETPT par rapport à son autorisation prévue par la LFI, en respectant la variation de son schéma d’emplois établie à 0 ETP.
 <!-- /tableau -->

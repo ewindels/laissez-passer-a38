@@ -3261,17 +3261,17 @@ La maîtrise financière en gestion de l’opérateur a permis une baisse en ges
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p087-t569 pages=87 -->
+<!-- tableau id=p087-t569 pages=87 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENM - École nationale de la magistrature | 1 024 | 257 | 8 | 0 | 0 | 0 |
-| + | 1 298 | 283 | 0 | 0 | 0 | 0 |
-| + | 1 217 | 272 | 6 | 0 | 0 | 0 |
-| Total | 1 024 | 257 | 8 | 0 | 0 | 0 |
-| + | 1 298 | 283 | 0 | 0 | 0 | 0 |
-| + | 1 217 | 272 | 6 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENM - École nationale de la magistrature | Réalisation 2024 | 1 024 | 257 | 8 | 0 | 0 | 0 |
+| + | Prévision 2025 | 1 298 | 283 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 1 217 | 272 | 6 | 0 | 0 | 0 |
+| Total | Réalisation 2024 | 1 024 | 257 | 8 | 0 | 0 | 0 |
+| + | Prévision 2025 | 1 298 | 283 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 1 217 | 272 | 6 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 Le plafond autorisé d’emploi pour 2025 est fixé à 283 ETPT au total. Il est en augmentation de 26 ETPT par rapport au réalisé 2024.
 <!-- /tableau -->
@@ -6153,17 +6153,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p166-t206 pages=166 -->
+<!-- tableau id=p166-t206 pages=166 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENAP - École nationale de l'administration pénitentiaire | 0 | 265 | 6 | 0 | 6 | 0 |
-| + | 0 | 275 | 0 | 0 | 0 | 0 |
-| + | 0 | 265 | 6 | 0 | 6 | 0 |
-| Total | 0 | 265 | 6 | 0 | 6 | 0 |
-| + | 0 | 275 | 0 | 0 | 0 | 0 |
-| + | 0 | 265 | 6 | 0 | 6 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENAP - École nationale de l'administration pénitentiaire | Réalisation 2024 | 0 | 265 | 6 | 0 | 6 | 0 |
+| + | Prévision 2025 | 0 | 275 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 265 | 6 | 0 | 6 | 0 |
+| Total | Réalisation 2024 | 0 | 265 | 6 | 0 | 6 | 0 |
+| + | Prévision 2025 | 0 | 275 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 265 | 6 | 0 | 6 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 Le plafond d’emplois autorisé en LFI 2025 (275 ETPT) a été exécuté à hauteur de 265 ETPT sous plafond et 6,48 ETPT hors plafond. L’exécution des emplois s’explique de la manière suivante :
 <!-- /tableau -->
@@ -12559,23 +12559,23 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p336-t715 pages=336-337 -->
+<!-- tableau id=p336-t715 pages=336-337 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués | 0 | 67 | 0 | 0 | 0 | 0 |
-| + | 0 | 69 | 0 | 0 | 0 | 0 |
-| + | 0 | 67 | 0 | 0 | 0 | 0 |
-| APIJ - Agence publique pour l'immobilier de la Justice | 0 | 161 | 5 | 0 | 5 | 0 |
-| + | 0 | 164 | 5 | 0 | 5 | 0 |
-| + | 0 | 160 | 5 | 0 | 5 | 0 |
-| IERDJ - Institut des études et de la recherche sur le droit et la justice | 4 | 5 | 3 | 0 | 0 | 0 |
-| + | 4 | 5 | 3 | 0 | 0 | 0 |
-| + | 4 | 5 | 4 | 0 | 0 | 0 |
-| Total | 4 | 233 | 8 | 0 | 5 | 0 |
-| + | 4 | 238 | 8 | 0 | 5 | 0 |
-| + | 4 | 232 | 9 | 0 | 5 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués | Réalisation 2024 | 0 | 67 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 69 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 67 | 0 | 0 | 0 | 0 |
+| APIJ - Agence publique pour l'immobilier de la Justice | Réalisation 2024 | 0 | 161 | 5 | 0 | 5 | 0 |
+| + | Prévision 2025 | 0 | 164 | 5 | 0 | 5 | 0 |
+| + | Réalisation 2025 | 0 | 160 | 5 | 0 | 5 | 0 |
+| IERDJ - Institut des études et de la recherche sur le droit et la justice | Réalisation 2024 | 4 | 5 | 3 | 0 | 0 | 0 |
+| + | Prévision 2025 | 4 | 5 | 3 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 4 | 5 | 4 | 0 | 0 | 0 |
+| Total | Réalisation 2024 | 4 | 233 | 8 | 0 | 5 | 0 |
+| + | Prévision 2025 | 4 | 238 | 8 | 0 | 5 | 0 |
+| + | Réalisation 2025 | 4 | 232 | 9 | 0 | 5 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 Alors que l’IRB (ex IERDJ) a consommé la totalité de son plafond d’emplois, l’AGRASC présente une sous-consommation de 2 ETPT. L’APIJ fait toujours face à un turnover important qui explique sa sous-consommation de 4 ETPT.
 <!-- /tableau -->

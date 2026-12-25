@@ -6185,61 +6185,53 @@ Cet objectif porte sur l’évaluation de la maturité de la gestion des risques
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p186-t255 pages=186-187 -->
+<!-- tableau id=p186-t255 pages=186-187 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonctions de pilotage et de contrôle | 73 325 323 | 16 197 329 |  | 3 302 000 | 92 824 652 | 92 824 652 |
-| + |  | 71 155 680 | 14 750 049 |  | 3 356 660 |  | 89 262 389 |
-| › 02 | Statistiques, études et recherche | 17 917 485 | 9 604 897 |  | 2 350 000 | 29 872 382 | 29 872 382 |
-| + |  | 18 336 944 | 8 475 378 | 37 500 | 2 918 154 |  | 29 767 976 |
-| › 03 | Gestion des politiques sociales | 156 067 055 |  |  | 33 000 | 156 100 055 | 156 100 055 |
-| + |  | 132 812 732 |  |  | 33 000 |  | 132 845 732 |
-|  | 03-01 Gestion du programme "Prévention de l’exclusion et insertion des | 43 639 485 |  |  |  | 43 639 485 | 43 639 485 |
-| + |  | 42 188 427 |  |  |  |  | 42 188 427 |
-|  | personnes vulnérables" |  |  |  |  |  |  |
-|  | 03-02 Gestion des services déconcentrés des programmes "Intégration et accès | 6 345 163 |  |  |  | 6 345 163 | 6 345 163 |
-| + |  | 4 346 287 |  |  |  |  | 4 346 287 |
-|  | à la nationalité française" et |  |  |  |  |  |  |
-|  | "Immigration et asile" |  |  |  |  |  |  |
-|  | 03-04 Gestion du programme "Actions en faveur des familles vulnérables" : | 17 288 791 |  |  | 33 000 | 17 321 791 | 17 321 791 |
-| + |  | 17 519 579 |  |  | 20 000 |  | 17 539 579 |
-|  | autres dépenses |  |  |  |  |  |  |
-|  | 03-05 Gestion du programme "Handicap et dépendance" | 33 265 006 |  |  |  | 33 265 006 | 33 265 006 |
-| + |  | 40 120 436 |  |  | 13 000 |  | 40 133 436 |
-|  | 03-07 Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" | 3 015 556 |  |  |  | 3 015 556 | 3 015 556 |
-| + |  | 2 912 933 |  |  |  |  | 2 912 933 |
-|  | 03-08 Gestion du programme "Politique de la ville" - Comité interministériel à la | 4 501 855 |  |  |  | 4 501 855 | 4 501 855 |
-| + |  | 3 867 980 |  |  |  |  | 3 867 980 |
-|  | ville |  |  |  |  |  |  |
-|  | 03-09 Gestion du programme "Politique de la ville" - Délégués du préfet dans les | 25 084 482 |  |  |  | 25 084 482 | 25 084 482 |
-| + |  | 2 556 475 |  |  |  |  | 2 556 475 |
-|  | quartiers |  |  |  |  |  |  |
-|  | 03-10 Gestion du programme "Politique de la ville" - ACSE | 9 269 007 |  |  |  | 9 269 007 | 9 269 007 |
-| + |  | 8 409 407 |  |  |  |  | 8 409 407 |
-|  | 03-11 Gestion du programme "Egalité entre les femmes et les hommes" | 13 657 710 |  |  |  | 13 657 710 | 13 657 710 |
-| + |  | 10 891 208 |  |  |  |  | 10 891 208 |
-| › 04 | Gestion des politiques sanitaires | 34 911 408 |  |  | 1 500 | 34 912 908 | 34 912 908 |
-| + |  | 38 538 340 |  |  | 1 500 |  | 38 539 840 |
-|  | 04-01 Gestion du programme "Prévention, sécurité sanitaire et modernisation de | 33 135 395 |  |  | 1 500 | 33 136 895 | 33 136 895 |
-| + |  | 36 494 898 |  |  | 1 500 |  | 36 496 398 |
-|  | l’offre de soins" |  |  |  |  |  |  |
-|  | 04-05 Gestion du programme "Protection maladie" | 1 776 013 |  |  |  | 1 776 013 | 1 776 013 |
-| + |  | 2 043 442 |  |  |  |  | 2 043 442 |
-| › 05 | Pilotage de la sécurité sociale et de l’offre de soins | 43 532 061 | 1 186 987 |  | 3 000 | 44 722 048 | 44 722 048 |
-| + |  | 46 055 542 | 111 004 |  | 177 999 |  | 46 344 545 |
-| › 06 | Soutien des politiques sanitaires, sociales, du sport de la jeunesse et | 150 823 682 | 157 923 679 | 24 000 000 | 4 970 500 | 337 717 861 | 337 717 861 |
-| + |  | 166 914 373 | 142 173 586 | 28 828 956 | 8 633 297 |  | 346 550 212 |
-| › | de la vie associative |  |  |  |  |  |  |
-| › 07 | Financement des Agences régionales de santé |  | 561 182 843 |  |  | 561 182 843 | 561 182 843 |
-| + |  |  | 566 065 477 |  |  |  | 566 065 477 |
-| › 08 | Gestion des politiques du sport | 185 120 101 |  |  |  | 185 120 101 | 185 120 101 |
-| + |  | 182 464 792 |  |  |  |  | 182 464 792 |
-| › 09 | Gestion des politiques de la jeunesse et de la vie associative | 70 435 231 |  |  |  | 70 435 231 | 70 435 231 |
-| + |  | 64 788 123 |  |  |  |  | 64 788 123 |
-| Total des AE prévues en LFI |  | 732 132 346 | 746 095 735 | 24 000 000 | 10 660 000 | 1 512 888 081 | 1 512 888 081 |
-| Total des AE consommées |  | 721 066 526 | 731 575 494 | 28 866 456 | 15 120 610 |  | 1 496 629 086 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fonctions de pilotage et de contrôle | Prévision LFI 2012 | 73 325 323 | 16 197 329 |  | 3 302 000 | 92 824 652 | 92 824 652 |
+| + |  | Consommation 2012 | 71 155 680 | 14 750 049 |  | 3 356 660 |  | 89 262 389 |
+| 02 | Statistiques, études et recherche | Prévision LFI 2012 | 17 917 485 | 9 604 897 |  | 2 350 000 | 29 872 382 | 29 872 382 |
+| + |  | Consommation 2012 | 18 336 944 | 8 475 378 | 37 500 | 2 918 154 |  | 29 767 976 |
+| 03 | Gestion des politiques sociales | Prévision LFI 2012 | 156 067 055 |  |  | 33 000 | 156 100 055 | 156 100 055 |
+| + |  | Consommation 2012 | 132 812 732 |  |  | 33 000 |  | 132 845 732 |
+| › 03-01 | Gestion du programme "Prévention de l’exclusion et insertion des personnes vulnérables" | Prévision LFI 2012 | 43 639 485 |  |  |  | 43 639 485 | 43 639 485 |
+| + |  | Consommation 2012 | 42 188 427 |  |  |  |  | 42 188 427 |
+| › 03-02 | Gestion des services déconcentrés des programmes "Intégration et accès à la nationalité française" et "Immigration et asile" | Prévision LFI 2012 | 6 345 163 |  |  |  | 6 345 163 | 6 345 163 |
+| + |  | Consommation 2012 | 4 346 287 |  |  |  |  | 4 346 287 |
+| › 03-04 | Gestion du programme "Actions en faveur des familles vulnérables" : autres dépenses | Prévision LFI 2012 | 17 288 791 |  |  | 33 000 | 17 321 791 | 17 321 791 |
+| + |  | Consommation 2012 | 17 519 579 |  |  | 20 000 |  | 17 539 579 |
+| › 03-05 | Gestion du programme "Handicap et dépendance" | Prévision LFI 2012 | 33 265 006 |  |  |  | 33 265 006 | 33 265 006 |
+| + |  | Consommation 2012 | 40 120 436 |  |  | 13 000 |  | 40 133 436 |
+| › 03-07 | Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" | Prévision LFI 2012 | 3 015 556 |  |  |  | 3 015 556 | 3 015 556 |
+| + |  | Consommation 2012 | 2 912 933 |  |  |  |  | 2 912 933 |
+| › 03-08 | Gestion du programme "Politique de la ville" - Comité interministériel à la ville | Prévision LFI 2012 | 4 501 855 |  |  |  | 4 501 855 | 4 501 855 |
+| + |  | Consommation 2012 | 3 867 980 |  |  |  |  | 3 867 980 |
+| › 03-09 | Gestion du programme "Politique de la ville" - Délégués du préfet dans les quartiers | Prévision LFI 2012 | 25 084 482 |  |  |  | 25 084 482 | 25 084 482 |
+| + |  | Consommation 2012 | 2 556 475 |  |  |  |  | 2 556 475 |
+| › 03-10 | Gestion du programme "Politique de la ville" - ACSE | Prévision LFI 2012 | 9 269 007 |  |  |  | 9 269 007 | 9 269 007 |
+| + |  | Consommation 2012 | 8 409 407 |  |  |  |  | 8 409 407 |
+| › 03-11 | Gestion du programme "Egalité entre les femmes et les hommes" | Prévision LFI 2012 | 13 657 710 |  |  |  | 13 657 710 | 13 657 710 |
+| + |  | Consommation 2012 | 10 891 208 |  |  |  |  | 10 891 208 |
+| 04 | Gestion des politiques sanitaires | Prévision LFI 2012 | 34 911 408 |  |  | 1 500 | 34 912 908 | 34 912 908 |
+| + |  | Consommation 2012 | 38 538 340 |  |  | 1 500 |  | 38 539 840 |
+| › 04-01 | Gestion du programme "Prévention, sécurité sanitaire et modernisation de l’offre de soins" | Prévision LFI 2012 | 33 135 395 |  |  | 1 500 | 33 136 895 | 33 136 895 |
+| + |  | Consommation 2012 | 36 494 898 |  |  | 1 500 |  | 36 496 398 |
+| › 04-05 | Gestion du programme "Protection maladie" | Prévision LFI 2012 | 1 776 013 |  |  |  | 1 776 013 | 1 776 013 |
+| + |  | Consommation 2012 | 2 043 442 |  |  |  |  | 2 043 442 |
+| 05 | Pilotage de la sécurité sociale et de l’offre de soins | Prévision LFI 2012 | 43 532 061 | 1 186 987 |  | 3 000 | 44 722 048 | 44 722 048 |
+| + |  | Consommation 2012 | 46 055 542 | 111 004 |  | 177 999 |  | 46 344 545 |
+| 06 | Soutien des politiques sanitaires, sociales, du sport de la jeunesse et de la vie associative | Prévision LFI 2012 | 150 823 682 | 157 923 679 | 24 000 000 | 4 970 500 | 337 717 861 | 337 717 861 |
+| + |  | Consommation 2012 | 166 914 373 | 142 173 586 | 28 828 956 | 8 633 297 |  | 346 550 212 |
+| 07 | Financement des Agences régionales de santé | Prévision LFI 2012 |  | 561 182 843 |  |  | 561 182 843 | 561 182 843 |
+| + |  | Consommation 2012 |  | 566 065 477 |  |  |  | 566 065 477 |
+| 08 | Gestion des politiques du sport | Prévision LFI 2012 | 185 120 101 |  |  |  | 185 120 101 | 185 120 101 |
+| + |  | Consommation 2012 | 182 464 792 |  |  |  |  | 182 464 792 |
+| 09 | Gestion des politiques de la jeunesse et de la vie associative | Prévision LFI 2012 | 70 435 231 |  |  |  | 70 435 231 | 70 435 231 |
+| + |  | Consommation 2012 | 64 788 123 |  |  |  |  | 64 788 123 |
+| Total des AE prévues en LFI |  |  | 732 132 346 | 746 095 735 | 24 000 000 | 10 660 000 | 1 512 888 081 | 1 512 888 081 |
+| Total des AE consommées |  |  | 721 066 526 | 731 575 494 | 28 866 456 | 15 120 610 |  | 1 496 629 086 |
 <!-- /tableau -->
 
 <!-- p. 187 -->
@@ -6250,61 +6242,53 @@ Cet objectif porte sur l’évaluation de la maturité de la gestion des risques
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p188-t202 pages=188 -->
+<!-- tableau id=p188-t202 pages=188 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonctions de pilotage et de contrôle | 73 325 323 | 16 197 329 |  | 3 302 000 | 92 824 652 | 92 824 652 |
-| + |  | 71 155 680 | 17 357 588 |  | 3 356 660 |  | 91 869 928 |
-| › 02 | Statistiques, études et recherche | 17 917 485 | 9 604 897 |  | 2 350 000 | 29 872 382 | 29 872 382 |
-| + |  | 18 336 944 | 9 532 777 | 37 500 | 2 510 958 |  | 30 418 179 |
-| › 03 | Gestion des politiques sociales | 156 067 055 |  |  | 33 000 | 156 100 055 | 156 100 055 |
-| + |  | 132 812 732 |  |  | 33 000 |  | 132 845 732 |
-|  | 03-01 Gestion du programme "Prévention de l’exclusion et insertion des | 43 639 485 |  |  |  | 43 639 485 | 43 639 485 |
-| + |  | 42 188 427 |  |  |  |  | 42 188 427 |
-|  | personnes vulnérables" |  |  |  |  |  |  |
-|  | 03-02 Gestion des services déconcentrés des programmes "Intégration et accès | 6 345 163 |  |  |  | 6 345 163 | 6 345 163 |
-| + |  | 4 346 287 |  |  |  |  | 4 346 287 |
-|  | à la nationalité française" et |  |  |  |  |  |  |
-|  | "Immigration et asile" |  |  |  |  |  |  |
-|  | 03-04 Gestion du programme "Actions en faveur des familles vulnérables" : | 17 288 791 |  |  | 33 000 | 17 321 791 | 17 321 791 |
-| + |  | 17 519 579 |  |  | 20 000 |  | 17 539 579 |
-|  | autres dépenses |  |  |  |  |  |  |
-|  | 03-05 Gestion du programme "Handicap et dépendance" | 33 265 006 |  |  |  | 33 265 006 | 33 265 006 |
-| + |  | 40 120 436 |  |  | 13 000 |  | 40 133 436 |
-|  | 03-07 Gestion du programme | 3 015 556 |  |  |  | 3 015 556 | 3 015 556 |
-| + | "Expérimentation en matière de lutte contre la pauvreté" | 2 912 933 |  |  |  |  | 2 912 933 |
-|  | 03-08 Gestion du programme "Politique de la ville" - Comité interministériel à la | 4 501 855 |  |  |  | 4 501 855 | 4 501 855 |
-| + |  | 3 867 980 |  |  |  |  | 3 867 980 |
-|  | ville |  |  |  |  |  |  |
-|  | 03-09 Gestion du programme "Politique de la ville" - Délégués du préfet dans les | 25 084 482 |  |  |  | 25 084 482 | 25 084 482 |
-| + |  | 2 556 475 |  |  |  |  | 2 556 475 |
-|  | quartiers |  |  |  |  |  |  |
-|  | 03-10 Gestion du programme "Politique de la ville" - ACSE | 9 269 007 |  |  |  | 9 269 007 | 9 269 007 |
-| + |  | 8 409 407 |  |  |  |  | 8 409 407 |
-|  | 03-11 Gestion du programme "Egalité entre les femmes et les hommes" | 13 657 710 |  |  |  | 13 657 710 | 13 657 710 |
-| + |  | 10 891 208 |  |  |  |  | 10 891 208 |
-| › 04 | Gestion des politiques sanitaires | 34 911 408 |  |  | 1 500 | 34 912 908 | 34 912 908 |
-| + |  | 38 538 340 |  |  | 1 500 |  | 38 539 840 |
-|  | 04-01 Gestion du programme "Prévention, sécurité sanitaire et modernisation de | 33 135 395 |  |  | 1 500 | 33 136 895 | 33 136 895 |
-| + |  | 36 494 898 |  |  | 1 500 |  | 36 496 398 |
-|  | l’offre de soins" |  |  |  |  |  |  |
-|  | 04-05 Gestion du programme "Protection maladie" | 1 776 013 |  |  |  | 1 776 013 | 1 776 013 |
-| + |  | 2 043 442 |  |  |  |  | 2 043 442 |
-| › 05 | Pilotage de la sécurité sociale et de l’offre de soins | 43 532 061 | 1 186 987 |  | 3 000 | 44 722 048 | 44 722 048 |
-| + |  | 46 055 542 | 479 853 |  | 177 999 |  | 46 713 394 |
-| › 06 | Soutien des politiques sanitaires, sociales, du sport de la jeunesse et | 150 823 682 | 150 397 224 |  | 4 970 500 | 306 191 406 | 306 191 406 |
-| + |  | 166 914 373 | 139 769 146 | 11 789 115 | 8 626 425 |  | 327 099 059 |
-| › | de la vie associative |  |  |  |  |  |  |
-| › 07 | Financement des Agences régionales de santé |  | 561 182 843 |  |  | 561 182 843 | 561 182 843 |
-| + |  |  | 566 065 477 |  |  |  | 566 065 477 |
-| › 08 | Gestion des politiques du sport | 185 120 101 |  |  |  | 185 120 101 | 185 120 101 |
-| + |  | 182 464 792 |  |  |  |  | 182 464 792 |
-| › 09 | Gestion des politiques de la jeunesse et de la vie associative | 70 435 231 |  |  |  | 70 435 231 | 70 435 231 |
-| + |  | 64 788 123 |  |  |  |  | 64 788 123 |
-| Total des CP prévus en LFI |  | 732 132 346 | 738 569 280 |  | 10 660 000 | 1 481 361 626 | 1 481 361 626 |
-| Total des CP consommés |  | 721 066 526 | 733 204 841 | 11 826 615 | 14 706 542 |  | 1 480 804 524 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fonctions de pilotage et de contrôle | Prévision LFI 2012 | 73 325 323 | 16 197 329 |  | 3 302 000 | 92 824 652 | 92 824 652 |
+| + |  | Consommation 2012 | 71 155 680 | 17 357 588 |  | 3 356 660 |  | 91 869 928 |
+| 02 | Statistiques, études et recherche | Prévision LFI 2012 | 17 917 485 | 9 604 897 |  | 2 350 000 | 29 872 382 | 29 872 382 |
+| + |  | Consommation 2012 | 18 336 944 | 9 532 777 | 37 500 | 2 510 958 |  | 30 418 179 |
+| 03 | Gestion des politiques sociales | Prévision LFI 2012 | 156 067 055 |  |  | 33 000 | 156 100 055 | 156 100 055 |
+| + |  | Consommation 2012 | 132 812 732 |  |  | 33 000 |  | 132 845 732 |
+| › 03-01 | Gestion du programme "Prévention de l’exclusion et insertion des personnes vulnérables" | Prévision LFI 2012 | 43 639 485 |  |  |  | 43 639 485 | 43 639 485 |
+| + |  | Consommation 2012 | 42 188 427 |  |  |  |  | 42 188 427 |
+| › 03-02 | Gestion des services déconcentrés des programmes "Intégration et accès à la nationalité française" et "Immigration et asile" | Prévision LFI 2012 | 6 345 163 |  |  |  | 6 345 163 | 6 345 163 |
+| + |  | Consommation 2012 | 4 346 287 |  |  |  |  | 4 346 287 |
+| › 03-04 | Gestion du programme "Actions en faveur des familles vulnérables" : autres dépenses | Prévision LFI 2012 | 17 288 791 |  |  | 33 000 | 17 321 791 | 17 321 791 |
+| + |  | Consommation 2012 | 17 519 579 |  |  | 20 000 |  | 17 539 579 |
+| › 03-05 | Gestion du programme "Handicap et dépendance" | Prévision LFI 2012 | 33 265 006 |  |  |  | 33 265 006 | 33 265 006 |
+| + |  | Consommation 2012 | 40 120 436 |  |  | 13 000 |  | 40 133 436 |
+| › 03-07 | Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" | Prévision LFI 2012 | 3 015 556 |  |  |  | 3 015 556 | 3 015 556 |
+| + |  | Consommation 2012 | 2 912 933 |  |  |  |  | 2 912 933 |
+| › 03-08 | Gestion du programme "Politique de la ville" - Comité interministériel à la ville | Prévision LFI 2012 | 4 501 855 |  |  |  | 4 501 855 | 4 501 855 |
+| + |  | Consommation 2012 | 3 867 980 |  |  |  |  | 3 867 980 |
+| › 03-09 | Gestion du programme "Politique de la ville" - Délégués du préfet dans les quartiers | Prévision LFI 2012 | 25 084 482 |  |  |  | 25 084 482 | 25 084 482 |
+| + |  | Consommation 2012 | 2 556 475 |  |  |  |  | 2 556 475 |
+| › 03-10 | Gestion du programme "Politique de la ville" - ACSE | Prévision LFI 2012 | 9 269 007 |  |  |  | 9 269 007 | 9 269 007 |
+| + |  | Consommation 2012 | 8 409 407 |  |  |  |  | 8 409 407 |
+| › 03-11 | Gestion du programme "Egalité entre les femmes et les hommes" | Prévision LFI 2012 | 13 657 710 |  |  |  | 13 657 710 | 13 657 710 |
+| + |  | Consommation 2012 | 10 891 208 |  |  |  |  | 10 891 208 |
+| 04 | Gestion des politiques sanitaires | Prévision LFI 2012 | 34 911 408 |  |  | 1 500 | 34 912 908 | 34 912 908 |
+| + |  | Consommation 2012 | 38 538 340 |  |  | 1 500 |  | 38 539 840 |
+| › 04-01 | Gestion du programme "Prévention, sécurité sanitaire et modernisation de l’offre de soins" | Prévision LFI 2012 | 33 135 395 |  |  | 1 500 | 33 136 895 | 33 136 895 |
+| + |  | Consommation 2012 | 36 494 898 |  |  | 1 500 |  | 36 496 398 |
+| › 04-05 | Gestion du programme "Protection maladie" | Prévision LFI 2012 | 1 776 013 |  |  |  | 1 776 013 | 1 776 013 |
+| + |  | Consommation 2012 | 2 043 442 |  |  |  |  | 2 043 442 |
+| 05 | Pilotage de la sécurité sociale et de l’offre de soins | Prévision LFI 2012 | 43 532 061 | 1 186 987 |  | 3 000 | 44 722 048 | 44 722 048 |
+| + |  | Consommation 2012 | 46 055 542 | 479 853 |  | 177 999 |  | 46 713 394 |
+| 06 | Soutien des politiques sanitaires, sociales, du sport de la jeunesse et de la vie associative | Prévision LFI 2012 | 150 823 682 | 150 397 224 |  | 4 970 500 | 306 191 406 | 306 191 406 |
+| + |  | Consommation 2012 | 166 914 373 | 139 769 146 | 11 789 115 | 8 626 425 |  | 327 099 059 |
+| 07 | Financement des Agences régionales de santé | Prévision LFI 2012 |  | 561 182 843 |  |  | 561 182 843 | 561 182 843 |
+| + |  | Consommation 2012 |  | 566 065 477 |  |  |  | 566 065 477 |
+| 08 | Gestion des politiques du sport | Prévision LFI 2012 | 185 120 101 |  |  |  | 185 120 101 | 185 120 101 |
+| + |  | Consommation 2012 | 182 464 792 |  |  |  |  | 182 464 792 |
+| 09 | Gestion des politiques de la jeunesse et de la vie associative | Prévision LFI 2012 | 70 435 231 |  |  |  | 70 435 231 | 70 435 231 |
+| + |  | Consommation 2012 | 64 788 123 |  |  |  |  | 64 788 123 |
+| Total des CP prévus en LFI |  |  | 732 132 346 | 738 569 280 |  | 10 660 000 | 1 481 361 626 | 1 481 361 626 |
+| Total des CP consommés |  |  | 721 066 526 | 733 204 841 | 11 826 615 | 14 706 542 |  | 1 480 804 524 |
 <!-- /tableau -->
 
 <!-- p. 189 -->

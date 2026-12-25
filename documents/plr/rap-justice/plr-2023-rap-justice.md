@@ -3051,17 +3051,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p083-t530 pages=83 -->
+<!-- tableau id=p083-t530 pages=83 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENM - Ecole nationale de la magistrature | 957 | 215 | 7 | 0 | 5 | 0 |
-| + | 996 | 250 | 15 | 0 | 0 | 0 |
-| + | 862 | 228 | 6 | 0 | 0 | 0 |
-| Total | 957 | 215 | 7 | 0 | 5 | 0 |
-| + | 996 | 250 | 15 | 0 | 0 | 0 |
-| + | 862 | 228 | 6 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENM - Ecole nationale de la magistrature | Réalisation 2022 | 957 | 215 | 7 | 0 | 5 | 0 |
+| + | Prévision 2023 | 996 | 250 | 15 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 862 | 228 | 6 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 957 | 215 | 7 | 0 | 5 | 0 |
+| + | Prévision 2023 | 996 | 250 | 15 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 862 | 228 | 6 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 Le plafond autorisé d’emploi pour 2023 est fixé à 250 ETPT auxquels s’ajoutent 15 ETPT hors plafond, soit 265 ETPT au total. Il est en augmentation par rapport à 2022. Au 31 décembre 2023, la consommation moyenne annuelle d’ETPT s’élève à 234,4 ETPT (227,8 ETPT sous plafond et 6,6 ETPT hors plafond).
 <!-- /tableau -->
@@ -6050,17 +6050,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p163-t192 pages=163 -->
+<!-- tableau id=p163-t192 pages=163 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENAP - Ecole nationale de l'administration pénitentiaire | 0 | 258 | 5 | 0 | 5 | 0 |
-| + | 0 | 272 | 7 | 0 | 0 | 0 |
-| + | 0 | 259 | 5 | 0 | 5 | 0 |
-| Total | 0 | 258 | 5 | 0 | 5 | 0 |
-| + | 0 | 272 | 7 | 0 | 0 | 0 |
-| + | 0 | 259 | 5 | 0 | 5 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENAP - Ecole nationale de l'administration pénitentiaire | Réalisation 2022 | 0 | 258 | 5 | 0 | 5 | 0 |
+| + | Prévision 2023 | 0 | 272 | 7 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 259 | 5 | 0 | 5 | 0 |
+| Total | Réalisation 2022 | 0 | 258 | 5 | 0 | 5 | 0 |
+| + | Prévision 2023 | 0 | 272 | 7 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 259 | 5 | 0 | 5 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 Le plafond d’emplois autorisé en LFI 2023 à 272 ETPT a été exécuté à hauteur de 259,68 ETPT sous plafond et 4,77 ETPT hors plafond. L’exécution des emplois s’expliquent de la manière suivante :
 <!-- /tableau -->
@@ -11855,23 +11855,23 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p322-t175 pages=322 -->
+<!-- tableau id=p322-t175 pages=322 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués | 0 | 53 | 0 | 0 | 0 | 0 |
-| + | 0 | 69 | 0 | 0 | 0 | 0 |
-| + | 0 | 63 | 0 | 0 | 0 | 0 |
-| APIJ - Agence publique pour l'immobilier de la Justice | 0 | 141 | 3 | 0 | 3 | 0 |
-| + | 0 | 164 | 5 | 0 | 5 | 0 |
-| + | 0 | 149 | 4 | 0 | 4 | 0 |
-| IERDJ - Institut des études et de la recherche sur le droit et la justice | 0 | 5 | 3 | 0 | 0 | 0 |
-| + | 4 | 5 | 3 | 0 | 0 | 0 |
-| + | 4 | 5 | 3 | 0 | 0 | 0 |
-| Total | 0 | 199 | 6 | 0 | 3 | 0 |
-| + | 4 | 238 | 8 | 0 | 5 | 0 |
-| + | 4 | 217 | 7 | 0 | 4 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués | Réalisation 2022 | 0 | 53 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 69 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 63 | 0 | 0 | 0 | 0 |
+| APIJ - Agence publique pour l'immobilier de la Justice | Réalisation 2022 | 0 | 141 | 3 | 0 | 3 | 0 |
+| + | Prévision 2023 | 0 | 164 | 5 | 0 | 5 | 0 |
+| + | Réalisation 2023 | 0 | 149 | 4 | 0 | 4 | 0 |
+| IERDJ - Institut des études et de la recherche sur le droit et la justice | Réalisation 2022 | 0 | 5 | 3 | 0 | 0 | 0 |
+| + | Prévision 2023 | 4 | 5 | 3 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 4 | 5 | 3 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 0 | 199 | 6 | 0 | 3 | 0 |
+| + | Prévision 2023 | 4 | 238 | 8 | 0 | 5 | 0 |
+| + | Réalisation 2023 | 4 | 217 | 7 | 0 | 4 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->

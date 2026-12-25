@@ -4504,38 +4504,34 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p109-t394 pages=109 unite="(en milliers d'euros)" -->
+<!-- tableau id=p109-t394 pages=109 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contributions L14 entre | 0 | 0 | 0 | 198 949 | 388 895 | 0 | 0 | 198 949 | 388 895 |
-| Saint-Lazare et MSO + | 0 | 0 | 0 | 165 636 | 385 395 | 0 | 0 | 165 636 | 385 395 |
-| Plan de mobilisation + impacts indirects sur les réseaux existants |  |  |  |  |  |  |  |  |  |
-| Dépenses non répartissables | 109 006 | 271 856 | 271 856 | 0 | 0 | 22 855 | 22 703 | 403 718 | 403 565 |
-| + | 93 616 | 274 027 | 252 877 | 0 | 0 | 21 652 | 13 005 | 389 296 | 359 498 |
-| Le Bourget / Le Mesnil- | 0 | 9 244 | 5 060 | 0 | 0 | 111 964 | 123 725 | 121 208 | 128 785 |
-| Amelot (Ligne 17 Nord) | 0 | 2 181 | 1 528 | 0 | 0 | 86 044 | 111 158 | 88 224 | 112 686 |
-| Maîtrise foncière | 0 | 83 595 | 70 436 | 0 | 0 | 217 949 | 237 967 | 301 544 | 308 402 |
-| + | 0 | 33 239 | 25 656 | 0 | 0 | 126 382 | 114 158 | 159 621 | 139 814 |
-| Matériel roulant et véhicule de | 0 | 247 397 | 131 791 | 0 | 0 | 1 001 | 561 | 248 398 | 132 353 |
-| + | 0 | 576 329 | 79 657 | 0 | 0 | 201 | 22 | 576 530 | 79 679 |
-| maintenance industrielle |  |  |  |  |  |  |  |  |  |
-| Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | 0 0 | 98 029 53 329 15 006 17 695 |  | 0 0 0 0 |  | 866 597 1 089 275 669 279 687 821 |  | 964 626 1 142 604 684 285 705 516 |  |
-| Olympiades / Orly (Ligne 14 Sud) | 0 | 71 | 42 641 | 0 | 0 | 2 520 | 456 746 | 2 591 | 499 388 |
-| + | 0 | 190 | 33 128 | 0 | 0 | 2 590 | 451 753 | 2 780 | 484 880 |
-| Orly / Versailles (Ligne | 0 | 19 276 | 17 520 | 0 | 0 | 614 554 | 376 234 | 633 830 | 393 755 |
-| 18) | 0 | 9 393 | 6 609 | 0 | 0 | 450 806 | 297 753 | 460 199 | 304 362 |
-| Pont de Sèves / Noisy- | 0 | 42 616 | 37 562 | 0 | 0 | 984 303 | 1 019 902 | 1 026 919 | 1 057 465 |
-| Champs (Ligne 15 sud) | 0 | 58 116 | 37 533 | 0 | 0 | 823 889 | 900 897 | 882 005 | 938 430 |
-| Pont de Sèvres / Saint- | 0 | 32 622 | 37 202 | 0 | 0 | 38 157 | 29 797 | 70 779 | 66 999 |
-| Denis Pleyel (Ligne 15 | 0 | 19 372 | 10 992 | 0 | 0 | 25 143 | 17 575 | 44 515 | 28 566 |
-| Ouest) |  |  |  |  |  |  |  |  |  |
-| Saint-Denis Pleyel - | 0 | 4 194 | 6 822 | 0 | 0 | 108 235 | 33 384 | 112 429 | 40 206 |
-| Champigny (Ligne 15 | 0 | 9 463 | 5 010 | 0 | 0 | 107 239 | 18 932 | 116 702 | 23 942 |
-| Est) |  |  |  |  |  |  |  |  |  |
-| Total | 109 006 | 808 902 | 674 220 | 198 949 | 388 895 | 2 968 135 | 3 390 294 | 4 084 992 | 4 562 415 |
-| + | 93 616 | 997 317 | 470 684 | 165 636 | 385 395 | 2 313 226 | 2 613 073 | 3 569 795 | 3 562 768 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Contributions L14 entre | Budget initial | 0 | 0 | 0 | 198 949 | 388 895 | 0 | 0 | 198 949 | 388 895 |
+| Saint-Lazare et MSO + Plan de mobilisation + impacts indirects sur les réseaux existants | Budget initial | 0 | 0 | 0 | 165 636 | 385 395 | 0 | 0 | 165 636 | 385 395 |
+| Dépenses non répartissables | Budget initial | 109 006 | 271 856 | 271 856 | 0 | 0 | 22 855 | 22 703 | 403 718 | 403 565 |
+| + | Compte financier * | 93 616 | 274 027 | 252 877 | 0 | 0 | 21 652 | 13 005 | 389 296 | 359 498 |
+| Le Bourget / Le Mesnil- | Budget initial | 0 | 9 244 | 5 060 | 0 | 0 | 111 964 | 123 725 | 121 208 | 128 785 |
+| Amelot (Ligne 17 Nord) | Budget initial | 0 | 2 181 | 1 528 | 0 | 0 | 86 044 | 111 158 | 88 224 | 112 686 |
+| Maîtrise foncière | Budget initial | 0 | 83 595 | 70 436 | 0 | 0 | 217 949 | 237 967 | 301 544 | 308 402 |
+| + | Compte financier * | 0 | 33 239 | 25 656 | 0 | 0 | 126 382 | 114 158 | 159 621 | 139 814 |
+| Matériel roulant et véhicule de maintenance industrielle | Budget initial | 0 | 247 397 | 131 791 | 0 | 0 | 1 001 | 561 | 248 398 | 132 353 |
+| + | Compte financier * | 0 | 576 329 | 79 657 | 0 | 0 | 201 | 22 | 576 530 | 79 679 |
+| Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | Budget initial | 0 0 | 98 029 53 329 15 006 17 695 |  | 0 0 0 0 |  | 866 597 1 089 275 669 279 687 821 |  | 964 626 1 142 604 684 285 705 516 |  |
+| Olympiades / Orly (Ligne 14 Sud) | Budget initial | 0 | 71 | 42 641 | 0 | 0 | 2 520 | 456 746 | 2 591 | 499 388 |
+| + | Compte financier * | 0 | 190 | 33 128 | 0 | 0 | 2 590 | 451 753 | 2 780 | 484 880 |
+| Orly / Versailles (Ligne | Budget initial | 0 | 19 276 | 17 520 | 0 | 0 | 614 554 | 376 234 | 633 830 | 393 755 |
+| 18) | Budget initial | 0 | 9 393 | 6 609 | 0 | 0 | 450 806 | 297 753 | 460 199 | 304 362 |
+| Pont de Sèves / Noisy- | Budget initial | 0 | 42 616 | 37 562 | 0 | 0 | 984 303 | 1 019 902 | 1 026 919 | 1 057 465 |
+| Champs (Ligne 15 sud) | Budget initial | 0 | 58 116 | 37 533 | 0 | 0 | 823 889 | 900 897 | 882 005 | 938 430 |
+| Pont de Sèvres / Saint- | Budget initial | 0 | 32 622 | 37 202 | 0 | 0 | 38 157 | 29 797 | 70 779 | 66 999 |
+| Denis Pleyel (Ligne 15 Ouest) | Budget initial | 0 | 19 372 | 10 992 | 0 | 0 | 25 143 | 17 575 | 44 515 | 28 566 |
+| Saint-Denis Pleyel - | Budget initial | 0 | 4 194 | 6 822 | 0 | 0 | 108 235 | 33 384 | 112 429 | 40 206 |
+| Champigny (Ligne 15 Est) | Budget initial | 0 | 9 463 | 5 010 | 0 | 0 | 107 239 | 18 932 | 116 702 | 23 942 |
+| Total | Budget initial | 109 006 | 808 902 | 674 220 | 198 949 | 388 895 | 2 968 135 | 3 390 294 | 4 084 992 | 4 562 415 |
+| + | Compte financier * | 93 616 | 997 317 | 470 684 | 165 636 | 385 395 | 2 313 226 | 2 613 073 | 3 569 795 | 3 562 768 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -15750,27 +15746,25 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p391-t310 pages=391 unite="(en milliers d'euros)" -->
+<!-- tableau id=p391-t310 pages=391 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses de personnel | 44 074 | 0 | 0 | 0 | 0 | 0 | 0 | 44 074 | 44 074 |
-| + | 42 993 | 17 281 | 18 968 | 0 | 0 | 5 157 | 3 380 | 65 431 | 65 341 |
-| Risques accidentels | 0 | 1 803 | 1 803 | 0 | 0 | 2 700 | 1 400 | 4 503 | 3 203 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Risques chroniques | 0 | 4 663 | 4 663 | 0 | 0 | 1 900 | 1 900 | 6 563 | 6 563 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Risques du sol et du sous-sol | 0 | 924 | 924 | 0 | 0 | 300 | 300 | 1 224 | 1 224 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Services aux entreprises et | 0 | 1 211 | 1 211 | 0 | 0 | 100 | 100 | 1 311 | 1 311 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| certification |  |  |  |  |  |  |  |  |  |
-| Support : Informatique, | 0 | 14 663 | 13 805 | 0 | 0 | 2 500 | 2 000 | 17 163 | 15 805 |
-| Moyens généraux, RH, | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financier |  |  |  |  |  |  |  |  |  |
-| Total | 44 074 | 23 264 | 22 406 | 0 | 0 | 7 500 | 5 700 | 74 838 | 72 180 |
-| + | 42 993 | 17 281 | 18 968 | 0 | 0 | 5 157 | 3 380 | 65 431 | 65 341 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de personnel | Budget initial | 44 074 | 0 | 0 | 0 | 0 | 0 | 0 | 44 074 | 44 074 |
+| + | Compte financier * | 42 993 | 17 281 | 18 968 | 0 | 0 | 5 157 | 3 380 | 65 431 | 65 341 |
+| Risques accidentels | Budget initial | 0 | 1 803 | 1 803 | 0 | 0 | 2 700 | 1 400 | 4 503 | 3 203 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Risques chroniques | Budget initial | 0 | 4 663 | 4 663 | 0 | 0 | 1 900 | 1 900 | 6 563 | 6 563 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Risques du sol et du sous-sol | Budget initial | 0 | 924 | 924 | 0 | 0 | 300 | 300 | 1 224 | 1 224 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Services aux entreprises et certification | Budget initial | 0 | 1 211 | 1 211 | 0 | 0 | 100 | 100 | 1 311 | 1 311 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Support : Informatique, | Budget initial | 0 | 14 663 | 13 805 | 0 | 0 | 2 500 | 2 000 | 17 163 | 15 805 |
+| Moyens généraux, RH, Financier | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total | Budget initial | 44 074 | 23 264 | 22 406 | 0 | 0 | 7 500 | 5 700 | 74 838 | 72 180 |
+| + | Compte financier * | 42 993 | 17 281 | 18 968 | 0 | 0 | 5 157 | 3 380 | 65 431 | 65 341 |
 
 * Voté
 <!-- /tableau -->
@@ -21658,20 +21652,20 @@ Enfin, le schéma de fin de gestion a arbitré la réutilisation, par fongibilit
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p541-t189 pages=541 -->
+<!-- tableau id=p541-t189 pages=541 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENPC - Ecole nationale des Ponts et | 0 | 277 | 176 | 0 | 7 | 0 |
-| Chaussées | 0 | 307 | 141 | 16 | 14 | 1 |
-| + | 0 | 302 | 148 | 0 | 3 | 25 |
-| ENTPE - Ecole nationale des travaux publics de l'État | 19 | 160 | 28 | 0 | 0 | 15 |
-| + | 19 | 158 | 39 | 0 | 0 | 15 |
-| + | 14 | 158 | 28 | 0 | 0 | 13 |
-| Total | 19 | 437 | 204 | 0 | 7 | 15 |
-| + | 19 | 465 | 180 | 16 | 14 | 16 |
-| + | 14 | 460 | 176 | 0 | 3 | 38 |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENPC - Ecole nationale des Ponts et Chaussées | Réalisation 2020 | 0 | 277 | 176 | 0 | 7 | 0 |
+| + | Prévision 2021 | 0 | 307 | 141 | 16 | 14 | 1 |
+| + | Réalisation 2021 | 0 | 302 | 148 | 0 | 3 | 25 |
+| ENTPE - Ecole nationale des travaux publics de l'État | Réalisation 2020 | 19 | 160 | 28 | 0 | 0 | 15 |
+| + | Prévision 2021 | 19 | 158 | 39 | 0 | 0 | 15 |
+| + | Réalisation 2021 | 14 | 158 | 28 | 0 | 0 | 13 |
+| Total | Réalisation 2020 | 19 | 437 | 204 | 0 | 7 | 15 |
+| + | Prévision 2021 | 19 | 465 | 180 | 16 | 14 | 16 |
+| + | Réalisation 2021 | 14 | 460 | 176 | 0 | 3 | 38 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->

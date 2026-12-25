@@ -1896,17 +1896,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p055-t180 pages=55 -->
+<!-- tableau id=p055-t180 pages=55 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| OFPRA - Office français de protection des réfugiés et apatrides | 10 | 1 001 | 0 | 0 | 0 | 0 |
-| + | 14 | 1 036 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 031 | 0 | 0 | 0 | 0 |
-| Total | 10 | 1 001 | 0 | 0 | 0 | 0 |
-| + | 14 | 1 036 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 031 | 0 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OFPRA - Office français de protection des réfugiés et apatrides | Réalisation 2023 | 10 | 1 001 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 14 | 1 036 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 1 031 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2023 | 10 | 1 001 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 14 | 1 036 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 1 031 | 0 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024 La consommation des emplois laisse apparaître un différentiel de 5 ETPT avec le prévisionnel, qui s’explique par un facteur technique dans la prise en charge sous plafond des agents de catégorie C du ministère des affaires étrangères (MAE). Dans l’attente de la signature de la convention avec le ministère, ces agents, qui étaient jusqu’ici mis à disposition de l’OFPRA, ont été pris sous plafond au 1er septembre 2024, au lieu du 1er janvier.
 <!-- /tableau -->
@@ -3162,17 +3162,17 @@ Plus de la moitié de ces crédits a été alloué à l’AFPA au titre du progr
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p089-t232 pages=89 -->
+<!-- tableau id=p089-t232 pages=89 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| OFII - Office français de l'immigration et de l'intégration | 0 | 1 202 | 52 | 0 | 0 | 0 |
-| + | 0 | 1 227 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 209 | 54 | 0 | 0 | 2 |
-| Total | 0 | 1 202 | 52 | 0 | 0 | 0 |
-| + | 0 | 1 227 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 209 | 54 | 0 | 0 | 2 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OFII - Office français de l'immigration et de l'intégration | Réalisation 2023 | 0 | 1 202 | 52 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 1 227 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 1 209 | 54 | 0 | 0 | 2 |
+| Total | Réalisation 2023 | 0 | 1 202 | 52 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 1 227 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 1 209 | 54 | 0 | 0 | 2 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024 Les ETPT hors plafond correspondent aux agents de droit local employés par l’OFII dans ses représentations à l’étranger : Maroc, Tunisie, Turquie, Côte d’Ivoire, Sénégal, Cameroun et Arménie. Les ETPT rémunérés par d’autres collectivités sont des médecins de l’Office. Leurs salaires et cotisations employeurs sont remboursés à leurs organismes d’origine.
 <!-- /tableau -->

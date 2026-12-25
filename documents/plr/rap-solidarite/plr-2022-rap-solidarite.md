@@ -974,39 +974,36 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p030-t263 pages=30 -->
+<!-- tableau id=p030-t263 pages=30 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  |  |  | 11 727 479 825 | 11 727 479 825 | 11 727 479 825 |
-| + |  |  |  | 12 453 041 894 | 12 453 041 894 |  |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations |  | 3 136 252 |  | 4 652 721 | 7 788 973 | 7 788 973 |
-| + |  | 3 877 987 |  | 4 940 767 | 8 818 754 |  |
-| 14 – Aide alimentaire |  | 2 900 000 |  | 53 787 142 | 56 687 142 | 56 687 142 |
-| + |  | 6 631 511 |  | 108 495 035 | 115 126 546 |  |
-| 15 – Qualification en travail social | 1 947 603 | 2 353 424 |  | 1 358 250 | 5 659 277 | 5 659 277 |
-| + |  | 1 779 564 |  | 1 093 002 | 2 872 566 |  |
-| 16 – Protection juridique des majeurs |  |  |  | 733 818 921 | 733 818 921 | 733 818 921 |
-| + |  | 789 646 |  | 763 842 711 | 764 632 357 |  |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles |  | 2 295 477 |  | 246 886 248 | 249 181 725 | 249 181 725 |
-| + |  | 42 459 341 |  | 258 856 503 | 301 315 844 |  |
-| vulnérables |  |  |  |  |  |  |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays |  |  |  | 2 111 988 | 2 111 988 | 2 111 988 |
-| + |  |  |  |  | 0 |  |
-| d'origine (AVFS) |  |  |  |  |  |  |
-| 19 – Stratégie interministérielle de |  | 2 000 000 |  | 325 600 000 | 327 600 000 | 327 600 000 |
-| Prévention et de Lutte contre la |  | 4 795 573 | 232 044 | 287 300 925 | 292 328 542 |  |
-| Pauvreté des Enfants et des Jeunes |  |  |  |  |  |  |
-| 21 – Allocations et dépenses d'aide sociale |  |  |  | 34 000 000 | 34 000 000 | 34 000 000 |
-| + |  | 1 137 |  | 34 651 468 | 34 652 605 |  |
-| 22 – Aide exceptionnelle de solidarité 3 |  |  |  |  | 0 | 0 |
-| + |  |  |  | 1 130 029 810 | 1 130 029 810 |  |
-| Total des AE prévues en LFI | 1 947 603 | 12 685 153 | 0 | 13 129 695 095 | 13 144 327 851 | 13 144 327 851 |
-| Ouvertures / annulations par FdC et AdP +340 000 (hors titre 2) |  |  |  |  | \+340 000 |  |
-| Ouvertures / annulations +2 033 707 112 (hors titre 2) hors FdC et AdP |  |  |  |  | \+2 033 707 112 |  |
-| Total des AE ouvertes 1 947 603 15 176 427 360 (hors titre 2) |  |  |  |  | 15 178 374 963 |  |
-| Total des AE consommées | 0 | 60 334 760 | 232 044 | 15 042 252 113 | 15 102 818 917 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2022 |  |  |  | 11 727 479 825 | 11 727 479 825 | 11 727 479 825 |
+| + | Consommation 2022 |  |  |  | 12 453 041 894 | 12 453 041 894 |  |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI 2022 |  | 3 136 252 |  | 4 652 721 | 7 788 973 | 7 788 973 |
+| + | Consommation 2022 |  | 3 877 987 |  | 4 940 767 | 8 818 754 |  |
+| 14 – Aide alimentaire | Prévision LFI 2022 |  | 2 900 000 |  | 53 787 142 | 56 687 142 | 56 687 142 |
+| + | Consommation 2022 |  | 6 631 511 |  | 108 495 035 | 115 126 546 |  |
+| 15 – Qualification en travail social | Prévision LFI 2022 | 1 947 603 | 2 353 424 |  | 1 358 250 | 5 659 277 | 5 659 277 |
+| + | Consommation 2022 |  | 1 779 564 |  | 1 093 002 | 2 872 566 |  |
+| 16 – Protection juridique des majeurs | Prévision LFI 2022 |  |  |  | 733 818 921 | 733 818 921 | 733 818 921 |
+| + | Consommation 2022 |  | 789 646 |  | 763 842 711 | 764 632 357 |  |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2022 |  | 2 295 477 |  | 246 886 248 | 249 181 725 | 249 181 725 |
+| + | Consommation 2022 |  | 42 459 341 |  | 258 856 503 | 301 315 844 |  |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI 2022 |  |  |  | 2 111 988 | 2 111 988 | 2 111 988 |
+| + | Consommation 2022 |  |  |  |  | 0 |  |
+| 19 – Stratégie interministérielle de | Prévision LFI 2022 |  | 2 000 000 |  | 325 600 000 | 327 600 000 | 327 600 000 |
+| Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI 2022 |  | 4 795 573 | 232 044 | 287 300 925 | 292 328 542 |  |
+| 21 – Allocations et dépenses d'aide sociale | Prévision LFI 2022 |  |  |  | 34 000 000 | 34 000 000 | 34 000 000 |
+| + | Consommation 2022 |  | 1 137 |  | 34 651 468 | 34 652 605 |  |
+| 22 – Aide exceptionnelle de solidarité 3 | Prévision LFI 2022 |  |  |  |  | 0 | 0 |
+| + | Consommation 2022 |  |  |  | 1 130 029 810 | 1 130 029 810 |  |
+| Total des AE prévues en LFI |  | 1 947 603 | 12 685 153 | 0 | 13 129 695 095 | 13 144 327 851 | 13 144 327 851 |
+| Ouvertures / annulations par FdC et AdP +340 000 (hors titre 2) | Prévision LFI 2022 |  |  |  |  | \+340 000 |  |
+| Ouvertures / annulations +2 033 707 112 (hors titre 2) hors FdC et AdP | Prévision LFI 2022 |  |  |  |  | \+2 033 707 112 |  |
+| Total des AE ouvertes 1 947 603 15 176 427 360 (hors titre 2) | Prévision LFI 2022 |  |  |  |  | 15 178 374 963 |  |
+| Total des AE consommées |  | 0 | 60 334 760 | 232 044 | 15 042 252 113 | 15 102 818 917 |  |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -1014,39 +1011,36 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p031-t164 pages=31 -->
+<!-- tableau id=p031-t164 pages=31 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  |  |  | 11 727 479 825 | 11 727 479 825 | 11 727 479 825 |
-| + |  |  |  | 12 453 041 894 | 12 453 041 894 |  |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations |  | 3 136 252 |  | 4 652 721 | 7 788 973 | 7 788 973 |
-| + |  | 2 691 194 |  | 4 946 767 | 7 637 961 |  |
-| 14 – Aide alimentaire |  | 2 900 000 |  | 53 787 142 | 56 687 142 | 56 687 142 |
-| + |  | 5 726 187 |  | 103 564 807 | 109 290 994 |  |
-| 15 – Qualification en travail social | 1 947 603 | 2 353 424 |  | 1 358 250 | 5 659 277 | 5 659 277 |
-| + |  | 1 995 920 |  | 1 138 002 | 3 133 922 |  |
-| 16 – Protection juridique des majeurs |  |  |  | 733 818 921 | 733 818 921 | 733 818 921 |
-| + |  | 789 646 |  | 763 257 843 | 764 047 490 |  |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles |  | 2 295 477 |  | 246 886 248 | 249 181 725 | 249 181 725 |
-| + |  | 32 275 375 |  | 253 583 984 | 285 859 359 |  |
-| vulnérables |  |  |  |  |  |  |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays |  |  |  | 2 111 988 | 2 111 988 | 2 111 988 |
-| + |  |  |  |  | 0 |  |
-| d'origine (AVFS) |  |  |  |  |  |  |
-| 19 – Stratégie interministérielle de |  | 2 000 000 |  | 325 600 000 | 327 600 000 | 327 600 000 |
-| Prévention et de Lutte contre la |  | 2 041 298 | 232 044 | 279 854 145 | 282 127 487 |  |
-| Pauvreté des Enfants et des Jeunes |  |  |  |  |  |  |
-| 21 – Allocations et dépenses d'aide sociale |  |  |  | 34 000 000 | 34 000 000 | 34 000 000 |
-| + |  | 1 137 |  | 34 659 205 | 34 660 342 |  |
-| 22 – Aide exceptionnelle de solidarité 3 |  |  |  |  | 0 | 0 |
-| + |  |  |  | 1 130 029 810 | 1 130 029 810 |  |
-| Total des CP prévus en LFI | 1 947 603 | 12 685 153 | 0 | 13 129 695 095 | 13 144 327 851 | 13 144 327 851 |
-| Ouvertures / annulations par FdC et AdP +340 000 (hors titre 2) |  |  |  |  | \+340 000 |  |
-| Ouvertures / annulations +2 044 805 360 (hors titre 2) hors FdC et AdP |  |  |  |  | \+2 044 805 360 |  |
-| Total des CP ouverts 1 947 603 15 187 525 608 (hors titre 2) |  |  |  |  | 15 189 473 211 |  |
-| Total des CP consommés | 0 | 45 520 758 | 232 044 | 15 024 076 456 | 15 069 829 259 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2022 |  |  |  | 11 727 479 825 | 11 727 479 825 | 11 727 479 825 |
+| + | Consommation 2022 |  |  |  | 12 453 041 894 | 12 453 041 894 |  |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI 2022 |  | 3 136 252 |  | 4 652 721 | 7 788 973 | 7 788 973 |
+| + | Consommation 2022 |  | 2 691 194 |  | 4 946 767 | 7 637 961 |  |
+| 14 – Aide alimentaire | Prévision LFI 2022 |  | 2 900 000 |  | 53 787 142 | 56 687 142 | 56 687 142 |
+| + | Consommation 2022 |  | 5 726 187 |  | 103 564 807 | 109 290 994 |  |
+| 15 – Qualification en travail social | Prévision LFI 2022 | 1 947 603 | 2 353 424 |  | 1 358 250 | 5 659 277 | 5 659 277 |
+| + | Consommation 2022 |  | 1 995 920 |  | 1 138 002 | 3 133 922 |  |
+| 16 – Protection juridique des majeurs | Prévision LFI 2022 |  |  |  | 733 818 921 | 733 818 921 | 733 818 921 |
+| + | Consommation 2022 |  | 789 646 |  | 763 257 843 | 764 047 490 |  |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2022 |  | 2 295 477 |  | 246 886 248 | 249 181 725 | 249 181 725 |
+| + | Consommation 2022 |  | 32 275 375 |  | 253 583 984 | 285 859 359 |  |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI 2022 |  |  |  | 2 111 988 | 2 111 988 | 2 111 988 |
+| + | Consommation 2022 |  |  |  |  | 0 |  |
+| 19 – Stratégie interministérielle de | Prévision LFI 2022 |  | 2 000 000 |  | 325 600 000 | 327 600 000 | 327 600 000 |
+| Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI 2022 |  | 2 041 298 | 232 044 | 279 854 145 | 282 127 487 |  |
+| 21 – Allocations et dépenses d'aide sociale | Prévision LFI 2022 |  |  |  | 34 000 000 | 34 000 000 | 34 000 000 |
+| + | Consommation 2022 |  | 1 137 |  | 34 659 205 | 34 660 342 |  |
+| 22 – Aide exceptionnelle de solidarité 3 | Prévision LFI 2022 |  |  |  |  | 0 | 0 |
+| + | Consommation 2022 |  |  |  | 1 130 029 810 | 1 130 029 810 |  |
+| Total des CP prévus en LFI |  | 1 947 603 | 12 685 153 | 0 | 13 129 695 095 | 13 144 327 851 | 13 144 327 851 |
+| Ouvertures / annulations par FdC et AdP +340 000 (hors titre 2) | Prévision LFI 2022 |  |  |  |  | \+340 000 |  |
+| Ouvertures / annulations +2 044 805 360 (hors titre 2) hors FdC et AdP | Prévision LFI 2022 |  |  |  |  | \+2 044 805 360 |  |
+| Total des CP ouverts 1 947 603 15 187 525 608 (hors titre 2) | Prévision LFI 2022 |  |  |  |  | 15 189 473 211 |  |
+| Total des CP consommés |  | 0 | 45 520 758 | 232 044 | 15 024 076 456 | 15 069 829 259 |  |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -1316,39 +1310,36 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p039-t258 pages=39 -->
+<!-- tableau id=p039-t258 pages=39 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  | 11 727 479 825 | 11 727 479 825 |  | 11 727 479 825 | 11 727 479 825 |
-| + |  | 12 453 041 894 | 12 453 041 894 |  | 12 453 041 894 | 12 453 041 894 |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations |  | 7 788 973 | 7 788 973 |  | 7 788 973 | 7 788 973 |
-| + |  | 8 818 754 | 8 818 754 |  | 7 637 961 | 7 637 961 |
-| 14 – Aide alimentaire |  | 56 687 142 | 56 687 142 |  | 56 687 142 | 56 687 142 |
-| + |  | 115 126 546 | 115 126 546 |  | 109 290 994 | 109 290 994 |
-| 15 – Qualification en travail social | 1 947 603 | 3 711 674 | 5 659 277 | 1 947 603 | 3 711 674 | 5 659 277 |
-| + |  | 2 872 566 | 2 872 566 |  | 3 133 922 | 3 133 922 |
-| 16 – Protection juridique des majeurs |  | 733 818 921 | 733 818 921 |  | 733 818 921 | 733 818 921 |
-| + |  | 764 632 357 | 764 632 357 |  | 764 047 490 | 764 047 490 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles |  | 249 181 725 | 249 181 725 |  | 249 181 725 | 249 181 725 |
-| + |  | 301 315 844 | 301 315 844 |  | 285 859 359 | 285 859 359 |
-| vulnérables |  |  |  |  |  |  |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays |  | 2 111 988 | 2 111 988 |  | 2 111 988 | 2 111 988 |
-| + |  |  | 0 |  |  | 0 |
-| d'origine (AVFS) |  |  |  |  |  |  |
-| 19 – Stratégie interministérielle de |  | 327 600 000 | 327 600 000 |  | 327 600 000 | 327 600 000 |
-| Prévention et de Lutte contre la |  | 292 328 542 | 292 328 542 |  | 282 127 487 | 282 127 487 |
-| Pauvreté des Enfants et des Jeunes |  |  |  |  |  |  |
-| 21 – Allocations et dépenses d'aide sociale |  | 34 000 000 | 34 000 000 |  | 34 000 000 | 34 000 000 |
-| + |  | 34 652 605 | 34 652 605 |  | 34 660 342 | 34 660 342 |
-| 22 – Aide exceptionnelle de solidarité 3 |  |  | 0 |  |  | 0 |
-| + |  | 1 130 029 810 | 1 130 029 810 |  | 1 130 029 810 | 1 130 029 810 |
-| Total des crédits prévus en LFI * | 1 947 603 | 13 142 380 248 | 13 144 327 851 | 1 947 603 | 13 142 380 248 | 13 144 327 851 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+2 034 047 112 | \+2 034 047 112 |  | \+2 045 145 360 | \+2 045 145 360 |
-| Total des crédits ouverts | 1 947 603 | 15 176 427 360 | 15 178 374 963 | 1 947 603 | 15 187 525 608 | 15 189 473 211 |
-| Total des crédits consommés | 0 | 15 102 818 917 | 15 102 818 917 | 0 | 15 069 829 259 | 15 069 829 259 |
-| Crédits ouverts - crédits consommés | \+1 947 603 | \+73 608 443 | \+75 556 046 | \+1 947 603 | \+117 696 349 | \+119 643 952 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI |  | 11 727 479 825 | 11 727 479 825 |  | 11 727 479 825 | 11 727 479 825 |
+| + | Consommation |  | 12 453 041 894 | 12 453 041 894 |  | 12 453 041 894 | 12 453 041 894 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI |  | 7 788 973 | 7 788 973 |  | 7 788 973 | 7 788 973 |
+| + | Consommation |  | 8 818 754 | 8 818 754 |  | 7 637 961 | 7 637 961 |
+| 14 – Aide alimentaire | Prévision LFI |  | 56 687 142 | 56 687 142 |  | 56 687 142 | 56 687 142 |
+| + | Consommation |  | 115 126 546 | 115 126 546 |  | 109 290 994 | 109 290 994 |
+| 15 – Qualification en travail social | Prévision LFI | 1 947 603 | 3 711 674 | 5 659 277 | 1 947 603 | 3 711 674 | 5 659 277 |
+| + | Consommation |  | 2 872 566 | 2 872 566 |  | 3 133 922 | 3 133 922 |
+| 16 – Protection juridique des majeurs | Prévision LFI |  | 733 818 921 | 733 818 921 |  | 733 818 921 | 733 818 921 |
+| + | Consommation |  | 764 632 357 | 764 632 357 |  | 764 047 490 | 764 047 490 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI |  | 249 181 725 | 249 181 725 |  | 249 181 725 | 249 181 725 |
+| + | Consommation |  | 301 315 844 | 301 315 844 |  | 285 859 359 | 285 859 359 |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI |  | 2 111 988 | 2 111 988 |  | 2 111 988 | 2 111 988 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 19 – Stratégie interministérielle de | Prévision LFI |  | 327 600 000 | 327 600 000 |  | 327 600 000 | 327 600 000 |
+| Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI |  | 292 328 542 | 292 328 542 |  | 282 127 487 | 282 127 487 |
+| 21 – Allocations et dépenses d'aide sociale | Prévision LFI |  | 34 000 000 | 34 000 000 |  | 34 000 000 | 34 000 000 |
+| + | Consommation |  | 34 652 605 | 34 652 605 |  | 34 660 342 | 34 660 342 |
+| 22 – Aide exceptionnelle de solidarité 3 | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 1 130 029 810 | 1 130 029 810 |  | 1 130 029 810 | 1 130 029 810 |
+| Total des crédits prévus en LFI * |  | 1 947 603 | 13 142 380 248 | 13 144 327 851 | 1 947 603 | 13 142 380 248 | 13 144 327 851 |
+| Ouvertures / annulations y.c. FdC et AdP | Prévision LFI |  | \+2 034 047 112 | \+2 034 047 112 |  | \+2 045 145 360 | \+2 045 145 360 |
+| Total des crédits ouverts | Prévision LFI | 1 947 603 | 15 176 427 360 | 15 178 374 963 | 1 947 603 | 15 187 525 608 | 15 189 473 211 |
+| Total des crédits consommés |  | 0 | 15 102 818 917 | 15 102 818 917 | 0 | 15 069 829 259 | 15 069 829 259 |
+| Crédits ouverts - crédits consommés | Prévision LFI | \+1 947 603 | \+73 608 443 | \+75 556 046 | \+1 947 603 | \+117 696 349 | \+119 643 952 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

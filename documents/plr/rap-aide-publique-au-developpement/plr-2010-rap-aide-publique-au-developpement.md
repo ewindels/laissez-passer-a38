@@ -5930,21 +5930,19 @@ C’est sur le soutien au volet développement solidaire de ces accords qu’a p
 
 #### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p157-t255 pages=157 -->
+<!-- tableau id=p157-t255 pages=157 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |
-| Consommation 2009 |  |  |  |
-| 01 | Aides multilatérales de |  |  |
-|  | développement solidaire | 50 000 | 50 000 |
-| 02 | Aides à la réinstallation des migrants dans leur pays d’origine | 3 500 000 | 3 750 000 |
-| + |  | 1 615 298 | 1 615 298 |
-| 03 | Autres actions bilatérales de développement solidaire | 22 836 120 | 22 836 120 |
-| + |  | 23 311 806 | 23 311 806 |
-| Total des AE prévues en LFI |  | 26 336 120 | 26 586 120 |
-| Total des AE consommées |  | 24 977 104 | 24 977 104 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Aides multilatérales de développement solidaire |  |  |  |
+| + |  | Consommation 2009 | 50 000 | 50 000 |
+| 02 | Aides à la réinstallation des migrants dans leur pays d’origine | Prévision LFI 2009 | 3 500 000 | 3 750 000 |
+| + |  | Consommation 2009 | 1 615 298 | 1 615 298 |
+| 03 | Autres actions bilatérales de développement solidaire | Prévision LFI 2009 | 22 836 120 | 22 836 120 |
+| + |  | Consommation 2009 | 23 311 806 | 23 311 806 |
+| Total des AE prévues en LFI |  |  | 26 336 120 | 26 586 120 |
+| Total des AE consommées |  |  | 24 977 104 | 24 977 104 |
 <!-- /tableau -->
 
 #### 2009 / CRÉDITS DE PAIEMENT

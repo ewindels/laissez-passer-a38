@@ -509,25 +509,23 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p023-t255 pages=23 -->
+<!-- tableau id=p023-t255 pages=23 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |
-| 01 | Prévention de l’exclusion |  | 60 237 474 | 60 237 474 | 60 237 474 |
-| + |  | 514 315 | 64 180 218 |  | 64 694 533 |
-| 02 | Actions en faveur des plus vulnérables |  | 788 825 175 | 788 825 175 | 788 825 175 |
-| + |  | 1 703 876 | 1 209 118 648 |  | 1 210 822 524 |
-| 03 | Conduite et animation de la politique de lutte contre l’exclusion | 1 681 620 | 26 510 808 | 28 192 428 | 28 192 428 |
-| + |  | 1 920 922 | 27 001 141 |  | 28 922 063 |
-| 04 | Rapatriés |  | 171 005 500 | 171 005 500 | 171 005 500 |
-| + |  | 73 031 | 170 496 839 |  | 170 569 870 |
-| 05 | Actions en faveur de l’innovation, |  |  |  |  |
-|  | de l’expérimentation sociale et de l’économie sociale | 0 | 0 |  | 0 |
-| Total des AE prévues en LFI |  | 1 681 620 | 1 046 578 957 | 1 048 260 577 | 1 048 260 577 |
-| Total des AE consommées |  | 4 212 144 | 1 470 796 846 |  | 1 475 008 990 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prévention de l’exclusion | Prévision LFI 2007 |  | 60 237 474 | 60 237 474 | 60 237 474 |
+| + |  | Consommation 2007 | 514 315 | 64 180 218 |  | 64 694 533 |
+| 02 | Actions en faveur des plus vulnérables | Prévision LFI 2007 |  | 788 825 175 | 788 825 175 | 788 825 175 |
+| + |  | Consommation 2007 | 1 703 876 | 1 209 118 648 |  | 1 210 822 524 |
+| 03 | Conduite et animation de la politique de lutte contre l’exclusion | Prévision LFI 2007 | 1 681 620 | 26 510 808 | 28 192 428 | 28 192 428 |
+| + |  | Consommation 2007 | 1 920 922 | 27 001 141 |  | 28 922 063 |
+| 04 | Rapatriés | Prévision LFI 2007 |  | 171 005 500 | 171 005 500 | 171 005 500 |
+| + |  | Consommation 2007 | 73 031 | 170 496 839 |  | 170 569 870 |
+| 05 | Actions en faveur de l’innovation, de l’expérimentation sociale et de l’économie sociale |  |  |  |  |  |
+| + |  | Consommation 2007 | 0 | 0 |  | 0 |
+| Total des AE prévues en LFI |  |  | 1 681 620 | 1 046 578 957 | 1 048 260 577 | 1 048 260 577 |
+| Total des AE consommées |  |  | 4 212 144 | 1 470 796 846 |  | 1 475 008 990 |
 <!-- /tableau -->
 
 #### 2007 / CRÉDITS DE PAIEMENT
@@ -548,7 +546,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | 04 | Rapatriés |  | 168 005 500 | 168 005 500 | 168 005 500 |
 | + |  |  | 167 644 668 |  | 167 644 668 |
 | 05 | Actions en faveur de l’innovation, |  |  |  |  |
-|  | de l’expérimentation sociale et de l’économie sociale | 0 | 0 |  | 0 |
+| + | de l’expérimentation sociale et de l’économie sociale | 0 | 0 |  | 0 |
 | Total des CP prévus en LFI |  | 1 681 620 | 1 043 798 957 | 1 045 480 577 | 1 045 480 577 |
 | Total des CP consommés |  | 1 805 773 | 1 465 413 418 |  | 1 467 219 191 |
 <!-- /tableau -->
@@ -7895,55 +7893,50 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p258-t254 pages=258 -->
+<!-- tableau id=p258-t254 pages=258 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État-major de l’administration sanitaire et sociale | 37 396 046 | 15 056 423 |  | 3 758 795 |  | 56 211 264 | 56 211 264 |
-| + |  | 34 796 148 | 15 609 549 | 9 200 | 3 537 000 |  | 53 951 897 |  |
-| › 02 | Statistiques, études et recherche | 19 953 646 | 13 351 317 |  | 1 000 000 |  | 34 304 963 | 34 585 963 |
-| + |  | 19 857 949 | 9 576 497 |  | 1 985 553 |  | 31 419 999 |  |
-| › 03 | Gestion des politiques sociales | 234 405 231 | 660 000 |  |  |  | 235 065 231 | 235 065 231 |
-| + |  | 238 362 699 | 1 568 148 |  | 10 723 635 |  | 250 654 482 |  |
-|  | 03-01 Gestion du programme "Prévention de l’exclusion et insertion des | 93 336 897 |  |  |  |  | 93 336 897 | 93 336 897 |
-| + |  | 85 402 168 |  |  |  |  | 85 402 168 |  |
-|  | personnes vulnérables" |  |  |  |  |  |  |  |
-|  | 03-02 Gestion des services déconcentrés du programme "Intégration et accès | 13 993 965 |  |  |  |  | 13 993 965 | 13 993 965 |
-| + |  | 13 951 405 | 25 755 |  |  |  | 13 977 160 |  |
-|  | à la nationalité" (libellé modifié) |  |  |  |  |  |  |  |
-|  | 03-03 Gestion du programme "Actions en faveur des familles vulnérables" : | 1 766 545 | 660 000 |  |  |  | 2 426 545 | 2 426 545 |
-| + |  | 1 717 635 | 759 997 |  |  |  | 2 477 632 |  |
-|  | défenseur des enfants |  |  |  |  |  |  |  |
-|  | 03-04 Gestion du programme "Actions en faveur des familles vulnérables" : | 14 685 828 |  |  |  |  | 14 685 828 | 14 685 828 |
-| + |  | 14 855 073 |  |  |  |  | 14 855 073 |  |
-|  | autres dépenses |  |  |  |  |  |  |  |
-|  | 03-05 Gestion du programme "Handicap et dépendance" | 107 282 518 |  |  |  |  | 107 282 518 | 107 282 518 |
-| + |  | 118 288 243 | 782 396 |  | 10 723 635 |  | 129 794 274 |  |
-|  | 03-06 Gestion du programme "Protection maladie" | 2 555 613 |  |  |  |  | 2 555 613 | 2 555 613 |
-| + |  | 3 391 070 |  |  |  |  | 3 391 070 |  |
-|  | 03-07 Gestion du programme | 783 865 |  |  |  |  | 783 865 | 783 865 |
-| + | "Expérimentation en matière de lutte contre la pauvreté" (nouveau) | 757 105 |  |  |  |  | 757 105 |  |
-| › 04 | Gestion des politiques sanitaires | 322 526 045 |  |  |  |  | 322 526 045 | 322 811 045 |
-| + |  | 310 644 901 |  |  | 463 530 |  | 311 108 431 |  |
-|  | 04-01 Gestion du programme "Santé publique et prévention" | 69 655 247 |  |  |  |  | 69 655 247 | 69 655 247 |
-| + |  | 57 819 481 |  |  | 463 530 |  | 58 283 011 |  |
-|  | 04-02 Gestion du programme "Veille et sécurité sanitaires" | 137 255 932 |  |  |  |  | 137 255 932 | 137 540 932 |
-| + |  | 144 065 529 |  |  |  |  | 144 065 529 |  |
-|  | 04-03 Gestion du programme "Offre de soins et qualité du système de | 113 745 857 |  |  |  |  | 113 745 857 | 113 745 857 |
-| + |  | 108 759 891 |  |  |  |  | 108 759 891 |  |
-|  | soins" |  |  |  |  |  |  |  |
-|  | 04-04 Gestion du programme "Drogue et toxicomanie" | 1 869 009 |  |  |  |  | 1 869 009 | 1 869 009 |
-| + |  | 0 |  |  |  |  | 0 |  |
-| › 05 | Pilotage de la sécurité sociale | 37 876 277 | 1 400 000 |  |  |  | 39 276 277 | 39 276 277 |
-| + |  | 38 424 617 | 621 809 |  | 199 388 |  | 39 245 814 |  |
-| › 06 | Soutien de l’administration sanitaire et sociale | 134 174 568 | 245 062 072 |  | 10 075 679 |  | 389 312 319 | 389 897 319 |
-| + |  | 137 630 588 | 211 649 932 | 10 343 492 | 6 899 893 | 2 325 418 | 368 849 323 |  |
-| Total des AE prévues en LFI |  | 786 331 813 | 275 529 812 |  | 14 834 474 |  | 1 076 696 099 | 1 077 847 099 |
-| Ouvertures par voie de FDC et ADP |  | \+96 103 | \+3 184 710 |  |  |  | \+3 280 813 |  |
-| Ouvertures/annulations (hors FDC et ADP) |  | -4 049 363 | -2 925 665 |  |  |  | -6 975 028 |  |
-| Total des AE ouvertes |  | 782 378 553 | 290 623 331 |  |  |  | 1 073 001 884 |  |
-| Total des AE consommées |  | 779 716 902 | 239 025 935 | 10 352 692 | 23 808 999 | 2 325 418 | 1 055 229 946 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État-major de l’administration sanitaire et sociale | Prévision LFI 2008 | 37 396 046 | 15 056 423 |  | 3 758 795 |  | 56 211 264 | 56 211 264 |
+| + |  | Consommation 2008 | 34 796 148 | 15 609 549 | 9 200 | 3 537 000 |  | 53 951 897 |  |
+| 02 | Statistiques, études et recherche | Prévision LFI 2008 | 19 953 646 | 13 351 317 |  | 1 000 000 |  | 34 304 963 | 34 585 963 |
+| + |  | Consommation 2008 | 19 857 949 | 9 576 497 |  | 1 985 553 |  | 31 419 999 |  |
+| 03 | Gestion des politiques sociales | Prévision LFI 2008 | 234 405 231 | 660 000 |  |  |  | 235 065 231 | 235 065 231 |
+| + |  | Consommation 2008 | 238 362 699 | 1 568 148 |  | 10 723 635 |  | 250 654 482 |  |
+| › 03-01 | Gestion du programme "Prévention de l’exclusion et insertion des personnes vulnérables" | Prévision LFI 2008 | 93 336 897 |  |  |  |  | 93 336 897 | 93 336 897 |
+| + |  | Consommation 2008 | 85 402 168 |  |  |  |  | 85 402 168 |  |
+| › 03-02 | Gestion des services déconcentrés du programme "Intégration et accès à la nationalité" (libellé modifié) | Prévision LFI 2008 | 13 993 965 |  |  |  |  | 13 993 965 | 13 993 965 |
+| + |  | Consommation 2008 | 13 951 405 | 25 755 |  |  |  | 13 977 160 |  |
+| › 03-03 | Gestion du programme "Actions en faveur des familles vulnérables" : défenseur des enfants | Prévision LFI 2008 | 1 766 545 | 660 000 |  |  |  | 2 426 545 | 2 426 545 |
+| + |  | Consommation 2008 | 1 717 635 | 759 997 |  |  |  | 2 477 632 |  |
+| › 03-04 | Gestion du programme "Actions en faveur des familles vulnérables" : autres dépenses | Prévision LFI 2008 | 14 685 828 |  |  |  |  | 14 685 828 | 14 685 828 |
+| + |  | Consommation 2008 | 14 855 073 |  |  |  |  | 14 855 073 |  |
+| › 03-05 | Gestion du programme "Handicap et dépendance" | Prévision LFI 2008 | 107 282 518 |  |  |  |  | 107 282 518 | 107 282 518 |
+| + |  | Consommation 2008 | 118 288 243 | 782 396 |  | 10 723 635 |  | 129 794 274 |  |
+| › 03-06 | Gestion du programme "Protection maladie" | Prévision LFI 2008 | 2 555 613 |  |  |  |  | 2 555 613 | 2 555 613 |
+| + |  | Consommation 2008 | 3 391 070 |  |  |  |  | 3 391 070 |  |
+| › 03-07 | Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" (nouveau) | Prévision LFI 2008 | 783 865 |  |  |  |  | 783 865 | 783 865 |
+| + |  | Consommation 2008 | 757 105 |  |  |  |  | 757 105 |  |
+| 04 | Gestion des politiques sanitaires | Prévision LFI 2008 | 322 526 045 |  |  |  |  | 322 526 045 | 322 811 045 |
+| + |  | Consommation 2008 | 310 644 901 |  |  | 463 530 |  | 311 108 431 |  |
+| › 04-01 | Gestion du programme "Santé publique et prévention" | Prévision LFI 2008 | 69 655 247 |  |  |  |  | 69 655 247 | 69 655 247 |
+| + |  | Consommation 2008 | 57 819 481 |  |  | 463 530 |  | 58 283 011 |  |
+| › 04-02 | Gestion du programme "Veille et sécurité sanitaires" | Prévision LFI 2008 | 137 255 932 |  |  |  |  | 137 255 932 | 137 540 932 |
+| + |  | Consommation 2008 | 144 065 529 |  |  |  |  | 144 065 529 |  |
+| › 04-03 | Gestion du programme "Offre de soins et qualité du système de soins" | Prévision LFI 2008 | 113 745 857 |  |  |  |  | 113 745 857 | 113 745 857 |
+| + |  | Consommation 2008 | 108 759 891 |  |  |  |  | 108 759 891 |  |
+| › 04-04 | Gestion du programme "Drogue et toxicomanie" | Prévision LFI 2008 | 1 869 009 |  |  |  |  | 1 869 009 | 1 869 009 |
+| + |  | Consommation 2008 | 0 |  |  |  |  | 0 |  |
+| 05 | Pilotage de la sécurité sociale | Prévision LFI 2008 | 37 876 277 | 1 400 000 |  |  |  | 39 276 277 | 39 276 277 |
+| + |  | Consommation 2008 | 38 424 617 | 621 809 |  | 199 388 |  | 39 245 814 |  |
+| 06 | Soutien de l’administration sanitaire et sociale | Prévision LFI 2008 | 134 174 568 | 245 062 072 |  | 10 075 679 |  | 389 312 319 | 389 897 319 |
+| + |  | Consommation 2008 | 137 630 588 | 211 649 932 | 10 343 492 | 6 899 893 | 2 325 418 | 368 849 323 |  |
+| Total des AE prévues en LFI |  |  | 786 331 813 | 275 529 812 |  | 14 834 474 |  | 1 076 696 099 | 1 077 847 099 |
+| Ouvertures par voie de FDC et ADP |  |  | \+96 103 | \+3 184 710 |  |  |  | \+3 280 813 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | -4 049 363 | -2 925 665 |  |  |  | -6 975 028 |  |
+| Total des AE ouvertes |  |  | 782 378 553 | 290 623 331 |  |  |  | 1 073 001 884 |  |
+| Total des AE consommées |  |  | 779 716 902 | 239 025 935 | 10 352 692 | 23 808 999 | 2 325 418 | 1 055 229 946 |  |
 <!-- /tableau -->
 
 <!-- p. 259 -->
@@ -7951,55 +7944,50 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p259-t254 pages=259 -->
+<!-- tableau id=p259-t254 pages=259 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État-major de l’administration sanitaire et sociale | 37 396 046 | 15 056 423 |  | 3 758 795 |  | 56 211 264 | 56 211 264 |
-| + |  | 34 796 148 | 15 288 436 | 9 200 | 3 537 000 |  | 53 630 784 |  |
-| › 02 | Statistiques, études et recherche | 19 953 646 | 13 351 317 |  | 1 000 000 |  | 34 304 963 | 34 585 963 |
-| + |  | 19 857 949 | 10 011 703 |  | 2 107 918 |  | 31 977 570 |  |
-| › 03 | Gestion des politiques sociales | 234 405 231 | 660 000 |  |  |  | 235 065 231 | 235 065 231 |
-| + |  | 238 362 699 | 791 868 |  | 11 398 105 |  | 250 552 672 |  |
-|  | 03-01 Gestion du programme "Prévention de l’exclusion et insertion des | 93 336 897 |  |  |  |  | 93 336 897 | 93 336 897 |
-| + |  | 85 402 168 |  |  |  |  | 85 402 168 |  |
-|  | personnes vulnérables" |  |  |  |  |  |  |  |
-|  | 03-02 Gestion des services déconcentrés du programme "Intégration et accès | 13 993 965 |  |  |  |  | 13 993 965 | 13 993 965 |
-| + |  | 13 951 405 | 25 755 |  |  |  | 13 977 160 |  |
-|  | à la nationalité" (libellé modifié) |  |  |  |  |  |  |  |
-|  | 03-03 Gestion du programme "Actions en faveur des familles vulnérables" : | 1 766 545 | 660 000 |  |  |  | 2 426 545 | 2 426 545 |
-| + |  | 1 717 635 | 766 113 |  |  |  | 2 483 748 |  |
-|  | défenseur des enfants |  |  |  |  |  |  |  |
-|  | 03-04 Gestion du programme "Actions en faveur des familles vulnérables" : | 14 685 828 |  |  |  |  | 14 685 828 | 14 685 828 |
-| + |  | 14 855 073 |  |  |  |  | 14 855 073 |  |
-|  | autres dépenses |  |  |  |  |  |  |  |
-|  | 03-05 Gestion du programme "Handicap et dépendance" | 107 282 518 |  |  |  |  | 107 282 518 | 107 282 518 |
-| + |  | 118 288 243 | 0 |  | 11 398 105 |  | 129 686 348 |  |
-|  | 03-06 Gestion du programme "Protection maladie" | 2 555 613 |  |  |  |  | 2 555 613 | 2 555 613 |
-| + |  | 3 391 070 |  |  |  |  | 3 391 070 |  |
-|  | 03-07 Gestion du programme | 783 865 |  |  |  |  | 783 865 | 783 865 |
-| + | "Expérimentation en matière de lutte contre la pauvreté" (nouveau) | 757 105 |  |  |  |  | 757 105 |  |
-| › 04 | Gestion des politiques sanitaires | 322 526 045 |  |  |  |  | 322 526 045 | 322 811 045 |
-| + |  | 310 644 901 |  |  | 0 |  | 310 644 901 |  |
-|  | 04-01 Gestion du programme "Santé publique et prévention" | 69 655 247 |  |  |  |  | 69 655 247 | 69 655 247 |
-| + |  | 57 819 481 |  |  | 0 |  | 57 819 481 |  |
-|  | 04-02 Gestion du programme "Veille et sécurité sanitaires" | 137 255 932 |  |  |  |  | 137 255 932 | 137 540 932 |
-| + |  | 144 065 529 |  |  |  |  | 144 065 529 |  |
-|  | 04-03 Gestion du programme "Offre de soins et qualité du système de | 113 745 857 |  |  |  |  | 113 745 857 | 113 745 857 |
-| + |  | 108 759 891 |  |  |  |  | 108 759 891 |  |
-|  | soins" |  |  |  |  |  |  |  |
-|  | 04-04 Gestion du programme "Drogue et toxicomanie" | 1 869 009 |  |  |  |  | 1 869 009 | 1 869 009 |
-| + |  | 0 |  |  |  |  | 0 |  |
-| › 05 | Pilotage de la sécurité sociale | 37 876 277 | 1 400 000 |  |  |  | 39 276 277 | 39 276 277 |
-| + |  | 38 424 617 | 388 646 |  | 163 127 |  | 38 976 390 |  |
-| › 06 | Soutien de l’administration sanitaire et sociale | 134 174 568 | 231 062 072 |  | 10 075 679 |  | 375 312 319 | 375 897 319 |
-| + |  | 137 630 588 | 212 350 337 | 11 337 263 | 8 620 041 | 0 | 369 938 229 |  |
-| Total des CP prévus en LFI |  | 786 331 813 | 261 529 812 |  | 14 834 474 |  | 1 062 696 099 | 1 063 847 099 |
-| Ouvertures par voie de FDC et ADP |  | \+96 103 | \+3 184 710 |  |  |  | \+3 280 813 |  |
-| Ouvertures/annulations (hors FDC et ADP) |  | -4 049 363 | -1 645 903 |  |  |  | -5 695 266 |  |
-| Total des CP ouverts |  | 782 378 553 | 277 903 093 |  |  |  | 1 060 281 646 |  |
-| Total des CP consommés |  | 779 716 902 | 238 830 990 | 11 346 463 | 25 826 191 | 0 | 1 055 720 546 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État-major de l’administration sanitaire et sociale | Prévision LFI 2008 | 37 396 046 | 15 056 423 |  | 3 758 795 |  | 56 211 264 | 56 211 264 |
+| + |  | Consommation 2008 | 34 796 148 | 15 288 436 | 9 200 | 3 537 000 |  | 53 630 784 |  |
+| 02 | Statistiques, études et recherche | Prévision LFI 2008 | 19 953 646 | 13 351 317 |  | 1 000 000 |  | 34 304 963 | 34 585 963 |
+| + |  | Consommation 2008 | 19 857 949 | 10 011 703 |  | 2 107 918 |  | 31 977 570 |  |
+| 03 | Gestion des politiques sociales | Prévision LFI 2008 | 234 405 231 | 660 000 |  |  |  | 235 065 231 | 235 065 231 |
+| + |  | Consommation 2008 | 238 362 699 | 791 868 |  | 11 398 105 |  | 250 552 672 |  |
+| › 03-01 | Gestion du programme "Prévention de l’exclusion et insertion des personnes vulnérables" | Prévision LFI 2008 | 93 336 897 |  |  |  |  | 93 336 897 | 93 336 897 |
+| + |  | Consommation 2008 | 85 402 168 |  |  |  |  | 85 402 168 |  |
+| › 03-02 | Gestion des services déconcentrés du programme "Intégration et accès à la nationalité" (libellé modifié) | Prévision LFI 2008 | 13 993 965 |  |  |  |  | 13 993 965 | 13 993 965 |
+| + |  | Consommation 2008 | 13 951 405 | 25 755 |  |  |  | 13 977 160 |  |
+| › 03-03 | Gestion du programme "Actions en faveur des familles vulnérables" : défenseur des enfants | Prévision LFI 2008 | 1 766 545 | 660 000 |  |  |  | 2 426 545 | 2 426 545 |
+| + |  | Consommation 2008 | 1 717 635 | 766 113 |  |  |  | 2 483 748 |  |
+| › 03-04 | Gestion du programme "Actions en faveur des familles vulnérables" : autres dépenses | Prévision LFI 2008 | 14 685 828 |  |  |  |  | 14 685 828 | 14 685 828 |
+| + |  | Consommation 2008 | 14 855 073 |  |  |  |  | 14 855 073 |  |
+| › 03-05 | Gestion du programme "Handicap et dépendance" | Prévision LFI 2008 | 107 282 518 |  |  |  |  | 107 282 518 | 107 282 518 |
+| + |  | Consommation 2008 | 118 288 243 | 0 |  | 11 398 105 |  | 129 686 348 |  |
+| › 03-06 | Gestion du programme "Protection maladie" | Prévision LFI 2008 | 2 555 613 |  |  |  |  | 2 555 613 | 2 555 613 |
+| + |  | Consommation 2008 | 3 391 070 |  |  |  |  | 3 391 070 |  |
+| › 03-07 | Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" (nouveau) | Prévision LFI 2008 | 783 865 |  |  |  |  | 783 865 | 783 865 |
+| + |  | Consommation 2008 | 757 105 |  |  |  |  | 757 105 |  |
+| 04 | Gestion des politiques sanitaires | Prévision LFI 2008 | 322 526 045 |  |  |  |  | 322 526 045 | 322 811 045 |
+| + |  | Consommation 2008 | 310 644 901 |  |  | 0 |  | 310 644 901 |  |
+| › 04-01 | Gestion du programme "Santé publique et prévention" | Prévision LFI 2008 | 69 655 247 |  |  |  |  | 69 655 247 | 69 655 247 |
+| + |  | Consommation 2008 | 57 819 481 |  |  | 0 |  | 57 819 481 |  |
+| › 04-02 | Gestion du programme "Veille et sécurité sanitaires" | Prévision LFI 2008 | 137 255 932 |  |  |  |  | 137 255 932 | 137 540 932 |
+| + |  | Consommation 2008 | 144 065 529 |  |  |  |  | 144 065 529 |  |
+| › 04-03 | Gestion du programme "Offre de soins et qualité du système de soins" | Prévision LFI 2008 | 113 745 857 |  |  |  |  | 113 745 857 | 113 745 857 |
+| + |  | Consommation 2008 | 108 759 891 |  |  |  |  | 108 759 891 |  |
+| › 04-04 | Gestion du programme "Drogue et toxicomanie" | Prévision LFI 2008 | 1 869 009 |  |  |  |  | 1 869 009 | 1 869 009 |
+| + |  | Consommation 2008 | 0 |  |  |  |  | 0 |  |
+| 05 | Pilotage de la sécurité sociale | Prévision LFI 2008 | 37 876 277 | 1 400 000 |  |  |  | 39 276 277 | 39 276 277 |
+| + |  | Consommation 2008 | 38 424 617 | 388 646 |  | 163 127 |  | 38 976 390 |  |
+| 06 | Soutien de l’administration sanitaire et sociale | Prévision LFI 2008 | 134 174 568 | 231 062 072 |  | 10 075 679 |  | 375 312 319 | 375 897 319 |
+| + |  | Consommation 2008 | 137 630 588 | 212 350 337 | 11 337 263 | 8 620 041 | 0 | 369 938 229 |  |
+| Total des CP prévus en LFI |  |  | 786 331 813 | 261 529 812 |  | 14 834 474 |  | 1 062 696 099 | 1 063 847 099 |
+| Ouvertures par voie de FDC et ADP |  |  | \+96 103 | \+3 184 710 |  |  |  | \+3 280 813 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | -4 049 363 | -1 645 903 |  |  |  | -5 695 266 |  |
+| Total des CP ouverts |  |  | 782 378 553 | 277 903 093 |  |  |  | 1 060 281 646 |  |
+| Total des CP consommés |  |  | 779 716 902 | 238 830 990 | 11 346 463 | 25 826 191 | 0 | 1 055 720 546 |  |
 <!-- /tableau -->
 
 <!-- p. 260 -->
@@ -8009,51 +7997,46 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p260-t255 pages=260 -->
+<!-- tableau id=p260-t255 pages=260 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État-major de l’administration sanitaire et sociale | 37 590 844 | 17 711 642 | 435 135 | 4 932 222 |  | 60 669 843 | 60 669 843 |
-| + |  | 33 569 840 | 22 850 989 | 249 820 | 4 177 595 |  |  | 60 848 244 |
-| › 02 | Statistiques, études et recherche | 18 593 833 | 12 165 707 | 1 192 151 | 993 459 |  | 32 945 150 | 33 226 150 |
-| + |  | 19 496 817 | 9 473 776 |  | 1 856 989 |  |  | 30 827 582 |
-| › 03 | Gestion des politiques sociales | 244 806 658 | 684 456 |  |  |  | 245 491 114 | 245 491 114 |
-| + |  | 233 411 157 | 1 502 751 | -25 841 | 6 001 075 |  |  | 240 889 142 |
-|  | 03-01 Gestion du programme "Prévention de l’exclusion et insertion des | 90 276 004 |  |  |  |  | 90 276 004 | 90 276 004 |
-| + |  | 84 437 429 |  |  |  |  |  | 84 437 429 |
-|  | personnes vulnérables" |  |  |  |  |  |  |  |
-|  | 03-02 Gestion des services déconcentrés du programme "Intégration et accès | 14 482 457 | 45 000 |  |  |  | 14 527 457 | 14 527 457 |
-| + |  | 12 614 072 | 67 567 |  |  |  |  | 12 681 639 |
-|  | à la nationalité" (libellé modifié) |  |  |  |  |  |  |  |
-|  | 03-03 Gestion du programme "Actions en faveur des familles vulnérables" : | 1 686 546 | 639 456 |  |  |  | 2 326 002 | 2 326 002 |
-| + |  | 1 575 499 | 829 386 | -25 841 |  |  |  | 2 379 044 |
-|  | défenseur des enfants |  |  |  |  |  |  |  |
-|  | 03-04 Gestion du programme "Actions en faveur des familles vulnérables" : | 13 794 879 |  |  |  |  | 13 794 879 | 13 794 879 |
-| + |  | 14 288 376 |  |  |  |  |  | 14 288 376 |
-|  | autres dépenses |  |  |  |  |  |  |  |
-|  | 03-05 Gestion du programme "Handicap et dépendance" | 121 579 562 |  |  |  |  | 121 579 562 | 121 579 562 |
-| + |  | 116 437 263 | 605 798 |  | 6 001 075 |  |  | 123 044 136 |
-|  | 03-06 Gestion du programme "Protection maladie" | 2 987 210 |  |  |  |  | 2 987 210 | 2 987 210 |
-| + |  | 3 346 518 |  |  |  |  |  | 3 346 518 |
-| › 03-07 | Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" (nouveau) | 712 000 |  |  |  |  |  | 712 000 |
-| › 04 | Gestion des politiques sanitaires | 302 238 953 |  |  |  |  | 302 238 953 | 302 808 953 |
-| + |  | 303 606 079 |  |  |  | 14 024 |  | 303 620 103 |
-|  | 04-01 Gestion du programme "Santé publique et prévention" | 60 450 090 |  |  |  |  | 60 450 090 | 60 450 090 |
-| + |  | 55 123 523 |  |  |  |  |  | 55 123 523 |
-|  | 04-02 Gestion du programme "Veille et sécurité sanitaires" | 127 453 881 |  |  |  |  | 127 453 881 | 128 023 881 |
-| + |  | 140 366 169 |  |  |  | 14 024 |  | 140 380 193 |
-|  | 04-03 Gestion du programme "Offre de soins et qualité du système de | 111 990 383 |  |  |  |  | 111 990 383 | 111 990 383 |
-| + |  | 108 116 387 |  |  |  |  |  | 108 116 387 |
-|  | soins" |  |  |  |  |  |  |  |
-|  | 04-04 Gestion du programme "Drogue et toxicomanie" | 2 344 599 |  |  |  |  | 2 344 599 | 2 344 599 |
-| + |  | 0 |  |  |  |  |  | 0 |
-| › 05 | Pilotage de la sécurité sociale | 40 029 177 | 1 080 214 |  |  |  | 41 109 391 | 41 109 391 |
-| + |  | 36 746 308 | 862 841 |  | 99 514 |  |  | 37 708 663 |
-| › 06 | Soutien de l’administration sanitaire et sociale | 132 328 486 | 259 130 977 |  |  |  | 391 459 463 | 392 359 463 |
-| + |  | 133 308 795 | 221 866 176 | 9 441 730 | 7 600 341 | 1 905 708 |  | 374 122 750 |
-| Total des AE prévues en LFI |  | 775 587 951 | 290 772 996 | 1 627 286 | 5 925 681 |  | 1 073 913 914 | 1 075 664 914 |
-| Total des AE consommées |  | 760 138 996 | 256 556 533 | 9 665 709 | 19 735 514 | 1 919 732 |  | 1 048 016 484 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État-major de l’administration sanitaire et sociale | Prévision LFI 2007 | 37 590 844 | 17 711 642 | 435 135 | 4 932 222 |  | 60 669 843 | 60 669 843 |
+| + |  | Consommation 2007 | 33 569 840 | 22 850 989 | 249 820 | 4 177 595 |  |  | 60 848 244 |
+| 02 | Statistiques, études et recherche | Prévision LFI 2007 | 18 593 833 | 12 165 707 | 1 192 151 | 993 459 |  | 32 945 150 | 33 226 150 |
+| + |  | Consommation 2007 | 19 496 817 | 9 473 776 |  | 1 856 989 |  |  | 30 827 582 |
+| 03 | Gestion des politiques sociales | Prévision LFI 2007 | 244 806 658 | 684 456 |  |  |  | 245 491 114 | 245 491 114 |
+| + |  | Consommation 2007 | 233 411 157 | 1 502 751 | -25 841 | 6 001 075 |  |  | 240 889 142 |
+| › 03-01 | Gestion du programme "Prévention de l’exclusion et insertion des personnes vulnérables" | Prévision LFI 2007 | 90 276 004 |  |  |  |  | 90 276 004 | 90 276 004 |
+| + |  | Consommation 2007 | 84 437 429 |  |  |  |  |  | 84 437 429 |
+| › 03-02 | Gestion des services déconcentrés du programme "Intégration et accès à la nationalité" (libellé modifié) | Prévision LFI 2007 | 14 482 457 | 45 000 |  |  |  | 14 527 457 | 14 527 457 |
+| + |  | Consommation 2007 | 12 614 072 | 67 567 |  |  |  |  | 12 681 639 |
+| › 03-03 | Gestion du programme "Actions en faveur des familles vulnérables" : défenseur des enfants | Prévision LFI 2007 | 1 686 546 | 639 456 |  |  |  | 2 326 002 | 2 326 002 |
+| + |  | Consommation 2007 | 1 575 499 | 829 386 | -25 841 |  |  |  | 2 379 044 |
+| › 03-04 | Gestion du programme "Actions en faveur des familles vulnérables" : autres dépenses | Prévision LFI 2007 | 13 794 879 |  |  |  |  | 13 794 879 | 13 794 879 |
+| + |  | Consommation 2007 | 14 288 376 |  |  |  |  |  | 14 288 376 |
+| › 03-05 | Gestion du programme "Handicap et dépendance" | Prévision LFI 2007 | 121 579 562 |  |  |  |  | 121 579 562 | 121 579 562 |
+| + |  | Consommation 2007 | 116 437 263 | 605 798 |  | 6 001 075 |  |  | 123 044 136 |
+| › 03-06 | Gestion du programme "Protection maladie" | Prévision LFI 2007 | 2 987 210 |  |  |  |  | 2 987 210 | 2 987 210 |
+| + |  | Consommation 2007 | 3 346 518 |  |  |  |  |  | 3 346 518 |
+| › 03-07 | Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" (nouveau) |  | 712 000 |  |  |  |  |  | 712 000 |
+| 04 | Gestion des politiques sanitaires | Prévision LFI 2007 | 302 238 953 |  |  |  |  | 302 238 953 | 302 808 953 |
+| + |  | Consommation 2007 | 303 606 079 |  |  |  | 14 024 |  | 303 620 103 |
+| › 04-01 | Gestion du programme "Santé publique et prévention" | Prévision LFI 2007 | 60 450 090 |  |  |  |  | 60 450 090 | 60 450 090 |
+| + |  | Consommation 2007 | 55 123 523 |  |  |  |  |  | 55 123 523 |
+| › 04-02 | Gestion du programme "Veille et sécurité sanitaires" | Prévision LFI 2007 | 127 453 881 |  |  |  |  | 127 453 881 | 128 023 881 |
+| + |  | Consommation 2007 | 140 366 169 |  |  |  | 14 024 |  | 140 380 193 |
+| › 04-03 | Gestion du programme "Offre de soins et qualité du système de soins" | Prévision LFI 2007 | 111 990 383 |  |  |  |  | 111 990 383 | 111 990 383 |
+| + |  | Consommation 2007 | 108 116 387 |  |  |  |  |  | 108 116 387 |
+| › 04-04 | Gestion du programme "Drogue et toxicomanie" | Prévision LFI 2007 | 2 344 599 |  |  |  |  | 2 344 599 | 2 344 599 |
+| + |  | Consommation 2007 | 0 |  |  |  |  |  | 0 |
+| 05 | Pilotage de la sécurité sociale | Prévision LFI 2007 | 40 029 177 | 1 080 214 |  |  |  | 41 109 391 | 41 109 391 |
+| + |  | Consommation 2007 | 36 746 308 | 862 841 |  | 99 514 |  |  | 37 708 663 |
+| 06 | Soutien de l’administration sanitaire et sociale | Prévision LFI 2007 | 132 328 486 | 259 130 977 |  |  |  | 391 459 463 | 392 359 463 |
+| + |  | Consommation 2007 | 133 308 795 | 221 866 176 | 9 441 730 | 7 600 341 | 1 905 708 |  | 374 122 750 |
+| Total des AE prévues en LFI |  |  | 775 587 951 | 290 772 996 | 1 627 286 | 5 925 681 |  | 1 073 913 914 | 1 075 664 914 |
+| Total des AE consommées |  |  | 760 138 996 | 256 556 533 | 9 665 709 | 19 735 514 | 1 919 732 |  | 1 048 016 484 |
 <!-- /tableau -->
 
 <!-- p. 261 -->
@@ -8061,51 +8044,46 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p261-t254 pages=261 -->
+<!-- tableau id=p261-t254 pages=261 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État-major de l’administration sanitaire et sociale | 37 590 844 | 17 711 642 | 435 135 | 4 932 222 |  | 60 669 843 | 60 669 843 |
-| + |  | 33 569 840 | 21 623 472 | 146 386 | 3 943 595 |  |  | 59 283 293 |
-| › 02 | Statistiques, études et recherche | 18 593 833 | 12 165 707 | 1 192 151 | 993 459 |  | 32 945 150 | 33 226 150 |
-| + |  | 19 496 817 | 13 060 953 |  | 1 746 172 |  |  | 34 303 942 |
-| › 03 | Gestion des politiques sociales | 244 806 658 | 684 456 |  |  |  | 245 491 114 | 245 491 114 |
-| + |  | 233 411 157 | 971 785 | -25 841 | 7 105 300 |  |  | 241 462 401 |
-|  | 03-01 Gestion du programme "Prévention de l’exclusion et insertion des | 90 276 004 |  |  |  |  | 90 276 004 | 90 276 004 |
-| + |  | 84 437 429 |  |  |  |  |  | 84 437 429 |
-|  | personnes vulnérables" |  |  |  |  |  |  |  |
-|  | 03-02 Gestion des services déconcentrés du programme "Intégration et accès | 14 482 457 | 45 000 |  |  |  | 14 527 457 | 14 527 457 |
-| + |  | 12 614 072 | 67 567 |  |  |  |  | 12 681 639 |
-|  | à la nationalité" (libellé modifié) |  |  |  |  |  |  |  |
-|  | 03-03 Gestion du programme "Actions en faveur des familles vulnérables" : | 1 686 546 | 639 456 |  |  |  | 2 326 002 | 2 326 002 |
-| + |  | 1 575 499 | 836 653 | -25 841 |  |  |  | 2 386 311 |
-|  | défenseur des enfants |  |  |  |  |  |  |  |
-|  | 03-04 Gestion du programme "Actions en faveur des familles vulnérables" : | 13 794 879 |  |  |  |  | 13 794 879 | 13 794 879 |
-| + |  | 14 288 376 |  |  |  |  |  | 14 288 376 |
-|  | autres dépenses |  |  |  |  |  |  |  |
-|  | 03-05 Gestion du programme "Handicap et dépendance" | 121 579 562 |  |  |  |  | 121 579 562 | 121 579 562 |
-| + |  | 116 437 263 | 67 565 |  | 7 105 300 |  |  | 123 610 128 |
-|  | 03-06 Gestion du programme "Protection maladie" | 2 987 210 |  |  |  |  | 2 987 210 | 2 987 210 |
-| + |  | 3 346 518 |  |  |  |  |  | 3 346 518 |
-| › 03-07 | Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" (nouveau) | 712 000 |  |  |  |  |  | 712 000 |
-| › 04 | Gestion des politiques sanitaires | 302 238 953 |  |  |  |  | 302 238 953 | 302 808 953 |
-| + |  | 303 606 079 |  |  |  |  |  | 303 606 079 |
-|  | 04-01 Gestion du programme "Santé publique et prévention" | 60 450 090 |  |  |  |  | 60 450 090 | 60 450 090 |
-| + |  | 55 123 523 |  |  |  |  |  | 55 123 523 |
-|  | 04-02 Gestion du programme "Veille et sécurité sanitaires" | 127 453 881 |  |  |  |  | 127 453 881 | 128 023 881 |
-| + |  | 140 366 169 |  |  |  |  |  | 140 366 169 |
-|  | 04-03 Gestion du programme "Offre de soins et qualité du système de | 111 990 383 |  |  |  |  | 111 990 383 | 111 990 383 |
-| + |  | 108 116 387 |  |  |  |  |  | 108 116 387 |
-|  | soins" |  |  |  |  |  |  |  |
-|  | 04-04 Gestion du programme "Drogue et toxicomanie" | 2 344 599 |  |  |  |  | 2 344 599 | 2 344 599 |
-| + |  | 0 |  |  |  |  |  | 0 |
-| › 05 | Pilotage de la sécurité sociale | 40 029 177 | 1 080 214 |  |  |  | 41 109 391 | 41 109 391 |
-| + |  | 36 746 308 | 854 361 |  | 99 514 |  |  | 37 700 183 |
-| › 06 | Soutien de l’administration sanitaire et sociale | 132 328 486 | 245 411 905 |  |  |  | 377 740 391 | 378 640 391 |
-| + |  | 133 308 795 | 205 351 105 | 10 269 915 | 7 917 028 |  |  | 356 846 843 |
-| Total des CP prévus en LFI |  | 775 587 951 | 277 053 924 | 1 627 286 | 5 925 681 |  | 1 060 194 842 | 1 061 945 842 |
-| Total des CP consommés |  | 760 138 996 | 241 861 676 | 10 390 460 | 20 811 609 |  |  | 1 033 202 741 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État-major de l’administration sanitaire et sociale | Prévision LFI 2007 | 37 590 844 | 17 711 642 | 435 135 | 4 932 222 |  | 60 669 843 | 60 669 843 |
+| + |  | Consommation 2007 | 33 569 840 | 21 623 472 | 146 386 | 3 943 595 |  |  | 59 283 293 |
+| 02 | Statistiques, études et recherche | Prévision LFI 2007 | 18 593 833 | 12 165 707 | 1 192 151 | 993 459 |  | 32 945 150 | 33 226 150 |
+| + |  | Consommation 2007 | 19 496 817 | 13 060 953 |  | 1 746 172 |  |  | 34 303 942 |
+| 03 | Gestion des politiques sociales | Prévision LFI 2007 | 244 806 658 | 684 456 |  |  |  | 245 491 114 | 245 491 114 |
+| + |  | Consommation 2007 | 233 411 157 | 971 785 | -25 841 | 7 105 300 |  |  | 241 462 401 |
+| › 03-01 | Gestion du programme "Prévention de l’exclusion et insertion des personnes vulnérables" | Prévision LFI 2007 | 90 276 004 |  |  |  |  | 90 276 004 | 90 276 004 |
+| + |  | Consommation 2007 | 84 437 429 |  |  |  |  |  | 84 437 429 |
+| › 03-02 | Gestion des services déconcentrés du programme "Intégration et accès à la nationalité" (libellé modifié) | Prévision LFI 2007 | 14 482 457 | 45 000 |  |  |  | 14 527 457 | 14 527 457 |
+| + |  | Consommation 2007 | 12 614 072 | 67 567 |  |  |  |  | 12 681 639 |
+| › 03-03 | Gestion du programme "Actions en faveur des familles vulnérables" : défenseur des enfants | Prévision LFI 2007 | 1 686 546 | 639 456 |  |  |  | 2 326 002 | 2 326 002 |
+| + |  | Consommation 2007 | 1 575 499 | 836 653 | -25 841 |  |  |  | 2 386 311 |
+| › 03-04 | Gestion du programme "Actions en faveur des familles vulnérables" : autres dépenses | Prévision LFI 2007 | 13 794 879 |  |  |  |  | 13 794 879 | 13 794 879 |
+| + |  | Consommation 2007 | 14 288 376 |  |  |  |  |  | 14 288 376 |
+| › 03-05 | Gestion du programme "Handicap et dépendance" | Prévision LFI 2007 | 121 579 562 |  |  |  |  | 121 579 562 | 121 579 562 |
+| + |  | Consommation 2007 | 116 437 263 | 67 565 |  | 7 105 300 |  |  | 123 610 128 |
+| › 03-06 | Gestion du programme "Protection maladie" | Prévision LFI 2007 | 2 987 210 |  |  |  |  | 2 987 210 | 2 987 210 |
+| + |  | Consommation 2007 | 3 346 518 |  |  |  |  |  | 3 346 518 |
+| › 03-07 | Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" (nouveau) |  | 712 000 |  |  |  |  |  | 712 000 |
+| 04 | Gestion des politiques sanitaires | Prévision LFI 2007 | 302 238 953 |  |  |  |  | 302 238 953 | 302 808 953 |
+| + |  | Consommation 2007 | 303 606 079 |  |  |  |  |  | 303 606 079 |
+| › 04-01 | Gestion du programme "Santé publique et prévention" | Prévision LFI 2007 | 60 450 090 |  |  |  |  | 60 450 090 | 60 450 090 |
+| + |  | Consommation 2007 | 55 123 523 |  |  |  |  |  | 55 123 523 |
+| › 04-02 | Gestion du programme "Veille et sécurité sanitaires" | Prévision LFI 2007 | 127 453 881 |  |  |  |  | 127 453 881 | 128 023 881 |
+| + |  | Consommation 2007 | 140 366 169 |  |  |  |  |  | 140 366 169 |
+| › 04-03 | Gestion du programme "Offre de soins et qualité du système de soins" | Prévision LFI 2007 | 111 990 383 |  |  |  |  | 111 990 383 | 111 990 383 |
+| + |  | Consommation 2007 | 108 116 387 |  |  |  |  |  | 108 116 387 |
+| › 04-04 | Gestion du programme "Drogue et toxicomanie" | Prévision LFI 2007 | 2 344 599 |  |  |  |  | 2 344 599 | 2 344 599 |
+| + |  | Consommation 2007 | 0 |  |  |  |  |  | 0 |
+| 05 | Pilotage de la sécurité sociale | Prévision LFI 2007 | 40 029 177 | 1 080 214 |  |  |  | 41 109 391 | 41 109 391 |
+| + |  | Consommation 2007 | 36 746 308 | 854 361 |  | 99 514 |  |  | 37 700 183 |
+| 06 | Soutien de l’administration sanitaire et sociale | Prévision LFI 2007 | 132 328 486 | 245 411 905 |  |  |  | 377 740 391 | 378 640 391 |
+| + |  | Consommation 2007 | 133 308 795 | 205 351 105 | 10 269 915 | 7 917 028 |  |  | 356 846 843 |
+| Total des CP prévus en LFI |  |  | 775 587 951 | 277 053 924 | 1 627 286 | 5 925 681 |  | 1 060 194 842 | 1 061 945 842 |
+| Total des CP consommés |  |  | 760 138 996 | 241 861 676 | 10 390 460 | 20 811 609 |  |  | 1 033 202 741 |
 <!-- /tableau -->
 
 <!-- p. 262 -->
@@ -8695,54 +8673,50 @@ L’analyse de la consommation des dépenses par destination montre des augmenta
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p279-t221 pages=279 -->
+<!-- tableau id=p279-t221 pages=279 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État-major de l’administration sanitaire et sociale | 37 396 046 | 18 815 218 | 56 211 264 | 37 396 046 | 18 815 218 | 56 211 264 |
-| + |  | 34 796 148 | 19 155 749 | 53 951 897 | 34 796 148 | 18 834 636 | 53 630 784 |
-| › 02 | Statistiques, études et recherche | 19 953 646 | 14 351 317 | 34 585 963 | 19 953 646 | 14 351 317 | 34 585 963 |
-| + |  | 19 857 949 | 11 562 050 | 31 419 999 | 19 857 949 | 12 119 621 | 31 977 570 |
-| › 03 | Gestion des politiques sociales | 234 405 231 | 660 000 | 235 065 231 | 234 405 231 | 660 000 | 235 065 231 |
-| + |  | 238 362 699 | 12 291 783 | 250 654 482 | 238 362 699 | 12 189 973 | 250 552 672 |
-|  | 03-01 Gestion du programme | 93 336 897 | 0 | 93 336 897 | 93 336 897 | 0 | 93 336 897 |
-| + | "Prévention de l’exclusion et insertion des personnes vulnérables" | 85 402 168 | 0 | 85 402 168 | 85 402 168 | 0 | 85 402 168 |
-|  | 03-02 Gestion des services déconcentrés du programme "Intégration et | 13 993 965 | 0 | 13 993 965 | 13 993 965 | 0 | 13 993 965 |
-| + |  | 13 951 405 | 25 755 | 13 977 160 | 13 951 405 | 25 755 | 13 977 160 |
-|  | accès à la nationalité" (libellé modifié) |  |  |  |  |  |  |
-|  | 03-03 Gestion du programme "Actions en faveur des familles vulnérables" : | 1 766 545 | 660 000 | 2 426 545 | 1 766 545 | 660 000 | 2 426 545 |
-| + |  | 1 717 635 | 759 997 | 2 477 632 | 1 717 635 | 766 113 | 2 483 748 |
-|  | défenseur des enfants |  |  |  |  |  |  |
-|  | 03-04 Gestion du programme "Actions en faveur des familles vulnérables" : | 14 685 828 | 0 | 14 685 828 | 14 685 828 | 0 | 14 685 828 |
-| + |  | 14 855 073 | 0 | 14 855 073 | 14 855 073 | 0 | 14 855 073 |
-|  | autres dépenses |  |  |  |  |  |  |
-|  | 03-05 Gestion du programme "Handicap et dépendance" | 107 282 518 | 0 | 107 282 518 | 107 282 518 | 0 | 107 282 518 |
-| + |  | 118 288 243 | 11 506 031 | 129 794 274 | 118 288 243 | 11 398 105 | 129 686 348 |
-|  | 03-06 Gestion du programme "Protection maladie" | 2 555 613 | 0 | 2 555 613 | 2 555 613 | 0 | 2 555 613 |
-| + |  | 3 391 070 | 0 | 3 391 070 | 3 391 070 | 0 | 3 391 070 |
-|  | 03-07 Gestion du programme | 783 865 | 0 | 783 865 | 783 865 | 0 | 783 865 |
-| + | "Expérimentation en matière de lutte contre la pauvreté" (nouveau) | 757 105 | 0 | 757 105 | 757 105 | 0 | 757 105 |
-| › 04 | Gestion des politiques sanitaires | 322 526 045 | 0 | 322 811 045 | 322 526 045 | 0 | 322 811 045 |
-| + |  | 310 644 901 | 463 530 | 311 108 431 | 310 644 901 | 0 | 310 644 901 |
-|  | 04-01 Gestion du programme "Santé publique et prévention" | 69 655 247 | 0 | 69 655 247 | 69 655 247 | 0 | 69 655 247 |
-| + |  | 57 819 481 | 463 530 | 58 283 011 | 57 819 481 | 0 | 57 819 481 |
-|  | 04-02 Gestion du programme "Veille et sécurité sanitaires" | 137 255 932 | 0 | 137 540 932 | 137 255 932 | 0 | 137 540 932 |
-| + |  | 144 065 529 | 0 | 144 065 529 | 144 065 529 | 0 | 144 065 529 |
-|  | 04-03 Gestion du programme "Offre de soins et qualité du système de | 113 745 857 | 0 | 113 745 857 | 113 745 857 | 0 | 113 745 857 |
-| + |  | 108 759 891 | 0 | 108 759 891 | 108 759 891 | 0 | 108 759 891 |
-|  | soins" |  |  |  |  |  |  |
-|  | 04-04 Gestion du programme "Drogue et toxicomanie" | 1 869 009 | 0 | 1 869 009 | 1 869 009 | 0 | 1 869 009 |
-| + |  | 0 | 0 | 0 | 0 | 0 | 0 |
-| › 05 | Pilotage de la sécurité sociale | 37 876 277 | 1 400 000 | 39 276 277 | 37 876 277 | 1 400 000 | 39 276 277 |
-| + |  | 38 424 617 | 821 197 | 39 245 814 | 38 424 617 | 551 773 | 38 976 390 |
-| › 06 | Soutien de l’administration sanitaire et sociale | 134 174 568 | 255 137 751 | 389 897 319 | 134 174 568 | 241 137 751 | 375 897 319 |
-| + |  | 137 630 588 | 231 218 735 | 368 849 323 | 137 630 588 | 232 307 641 | 369 938 229 |
-| Total des crédits prévus en LFI |  | 786 331 813 | 290 364 286 | 1 077 847 099 | 786 331 813 | 276 364 286 | 1 063 847 099 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -3 953 260 | \+259 045 | -3 694 215 | -3 953 260 | \+1 538 807 | -2 414 453 |
-| Total des crédits ouverts |  | 782 378 553 | 290 623 331 | 1 073 001 884 | 782 378 553 | 277 903 093 | 1 060 281 646 |
-| Total des crédits consommés |  | 779 716 902 | 275 513 044 | 1 055 229 946 | 779 716 902 | 276 003 644 | 1 055 720 546 |
-| Crédits consommés - crédits ouverts |  | -2 661 651 | -15 110 287 | -17 771 938 | -2 661 651 | -1 899 449 | -4 561 100 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État-major de l’administration sanitaire et sociale | Prévision LFI | 37 396 046 | 18 815 218 | 56 211 264 | 37 396 046 | 18 815 218 | 56 211 264 |
+| + |  | Consommation | 34 796 148 | 19 155 749 | 53 951 897 | 34 796 148 | 18 834 636 | 53 630 784 |
+| 02 | Statistiques, études et recherche | Prévision LFI | 19 953 646 | 14 351 317 | 34 585 963 | 19 953 646 | 14 351 317 | 34 585 963 |
+| + |  | Consommation | 19 857 949 | 11 562 050 | 31 419 999 | 19 857 949 | 12 119 621 | 31 977 570 |
+| 03 | Gestion des politiques sociales | Prévision LFI | 234 405 231 | 660 000 | 235 065 231 | 234 405 231 | 660 000 | 235 065 231 |
+| + |  | Consommation | 238 362 699 | 12 291 783 | 250 654 482 | 238 362 699 | 12 189 973 | 250 552 672 |
+| › 03-01 | Gestion du programme "Prévention de l’exclusion et insertion des personnes vulnérables" | Prévision LFI | 93 336 897 | 0 | 93 336 897 | 93 336 897 | 0 | 93 336 897 |
+| + |  | Consommation | 85 402 168 | 0 | 85 402 168 | 85 402 168 | 0 | 85 402 168 |
+| › 03-02 | Gestion des services déconcentrés du programme "Intégration et accès à la nationalité" (libellé modifié) | Prévision LFI | 13 993 965 | 0 | 13 993 965 | 13 993 965 | 0 | 13 993 965 |
+| + |  | Consommation | 13 951 405 | 25 755 | 13 977 160 | 13 951 405 | 25 755 | 13 977 160 |
+| › 03-03 | Gestion du programme "Actions en faveur des familles vulnérables" : défenseur des enfants | Prévision LFI | 1 766 545 | 660 000 | 2 426 545 | 1 766 545 | 660 000 | 2 426 545 |
+| + |  | Consommation | 1 717 635 | 759 997 | 2 477 632 | 1 717 635 | 766 113 | 2 483 748 |
+| › 03-04 | Gestion du programme "Actions en faveur des familles vulnérables" : autres dépenses | Prévision LFI | 14 685 828 | 0 | 14 685 828 | 14 685 828 | 0 | 14 685 828 |
+| + |  | Consommation | 14 855 073 | 0 | 14 855 073 | 14 855 073 | 0 | 14 855 073 |
+| › 03-05 | Gestion du programme "Handicap et dépendance" | Prévision LFI | 107 282 518 | 0 | 107 282 518 | 107 282 518 | 0 | 107 282 518 |
+| + |  | Consommation | 118 288 243 | 11 506 031 | 129 794 274 | 118 288 243 | 11 398 105 | 129 686 348 |
+| › 03-06 | Gestion du programme "Protection maladie" | Prévision LFI | 2 555 613 | 0 | 2 555 613 | 2 555 613 | 0 | 2 555 613 |
+| + |  | Consommation | 3 391 070 | 0 | 3 391 070 | 3 391 070 | 0 | 3 391 070 |
+| › 03-07 | Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" (nouveau) | Prévision LFI | 783 865 | 0 | 783 865 | 783 865 | 0 | 783 865 |
+| + |  | Consommation | 757 105 | 0 | 757 105 | 757 105 | 0 | 757 105 |
+| 04 | Gestion des politiques sanitaires | Prévision LFI | 322 526 045 | 0 | 322 811 045 | 322 526 045 | 0 | 322 811 045 |
+| + |  | Consommation | 310 644 901 | 463 530 | 311 108 431 | 310 644 901 | 0 | 310 644 901 |
+| › 04-01 | Gestion du programme "Santé publique et prévention" | Prévision LFI | 69 655 247 | 0 | 69 655 247 | 69 655 247 | 0 | 69 655 247 |
+| + |  | Consommation | 57 819 481 | 463 530 | 58 283 011 | 57 819 481 | 0 | 57 819 481 |
+| › 04-02 | Gestion du programme "Veille et sécurité sanitaires" | Prévision LFI | 137 255 932 | 0 | 137 540 932 | 137 255 932 | 0 | 137 540 932 |
+| + |  | Consommation | 144 065 529 | 0 | 144 065 529 | 144 065 529 | 0 | 144 065 529 |
+| › 04-03 | Gestion du programme "Offre de soins et qualité du système de soins" | Prévision LFI | 113 745 857 | 0 | 113 745 857 | 113 745 857 | 0 | 113 745 857 |
+| + |  | Consommation | 108 759 891 | 0 | 108 759 891 | 108 759 891 | 0 | 108 759 891 |
+| › 04-04 | Gestion du programme "Drogue et toxicomanie" | Prévision LFI | 1 869 009 | 0 | 1 869 009 | 1 869 009 | 0 | 1 869 009 |
+| + |  | Consommation | 0 | 0 | 0 | 0 | 0 | 0 |
+| 05 | Pilotage de la sécurité sociale | Prévision LFI | 37 876 277 | 1 400 000 | 39 276 277 | 37 876 277 | 1 400 000 | 39 276 277 |
+| + |  | Consommation | 38 424 617 | 821 197 | 39 245 814 | 38 424 617 | 551 773 | 38 976 390 |
+| 06 | Soutien de l’administration sanitaire et sociale | Prévision LFI | 134 174 568 | 255 137 751 | 389 897 319 | 134 174 568 | 241 137 751 | 375 897 319 |
+| + |  | Consommation | 137 630 588 | 231 218 735 | 368 849 323 | 137 630 588 | 232 307 641 | 369 938 229 |
+| Total des crédits prévus en LFI |  |  | 786 331 813 | 290 364 286 | 1 077 847 099 | 786 331 813 | 276 364 286 | 1 063 847 099 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -3 953 260 | \+259 045 | -3 694 215 | -3 953 260 | \+1 538 807 | -2 414 453 |
+| Total des crédits ouverts |  |  | 782 378 553 | 290 623 331 | 1 073 001 884 | 782 378 553 | 277 903 093 | 1 060 281 646 |
+| Total des crédits consommés |  |  | 779 716 902 | 275 513 044 | 1 055 229 946 | 779 716 902 | 276 003 644 | 1 055 720 546 |
+| Crédits consommés - crédits ouverts |  |  | -2 661 651 | -15 110 287 | -17 771 938 | -2 661 651 | -1 899 449 | -4 561 100 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

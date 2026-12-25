@@ -3990,44 +3990,40 @@ L’objectif de 90 % des offres présentées aux victimes dans le délai de deux
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p119-t255 pages=119 -->
+<!-- tableau id=p119-t255 pages=119 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |
-| › 01 | Accès à la protection maladie |  |  |  |  |
-| › | complémentaire |  | 39 |  | 39 |
-| ›› 02 | Aide médicale de l’Etat |  | 588 000 000 | 588 000 000 | 588 000 000 |
-| + |  | 80 295 | 624 544 927 |  | 624 625 222 |
-| ›› 03 | Fonds d’indemnisation des victimes de l’amiante |  | 50 009 500 | 50 009 500 | 50 009 500 |
-| + |  |  | 47 508 500 |  | 47 508 500 |
-| ›› 04 | Indemnisation des victimes du |  |  |  |  |
-| › | benfluorex |  | 5 000 000 |  | 5 000 000 |
-| Total des AE prévues en LFI |  |  | 638 009 500 | 638 009 500 | 638 009 500 |
-| Total des AE consommées |  | 80 295 | 677 053 466 |  | 677 133 761 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Accès à la protection maladie complémentaire |  |  |  |  |  |
+| + |  | Consommation 2011 |  | 39 |  | 39 |
+| 02 | Aide médicale de l’Etat | Prévision LFI 2011 |  | 588 000 000 | 588 000 000 | 588 000 000 |
+| + |  | Consommation 2011 | 80 295 | 624 544 927 |  | 624 625 222 |
+| 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2011 |  | 50 009 500 | 50 009 500 | 50 009 500 |
+| + |  | Consommation 2011 |  | 47 508 500 |  | 47 508 500 |
+| 04 | Indemnisation des victimes du benfluorex |  |  |  |  |  |
+| + |  | Consommation 2011 |  | 5 000 000 |  | 5 000 000 |
+| Total des AE prévues en LFI |  |  |  | 638 009 500 | 638 009 500 | 638 009 500 |
+| Total des AE consommées |  |  | 80 295 | 677 053 466 |  | 677 133 761 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p119-t464 pages=119 -->
+<!-- tableau id=p119-t464 pages=119 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |
-| › 01 | Accès à la protection maladie |  |  |  |  |
-| › | complémentaire |  | 39 |  | 39 |
-| ›› 02 | Aide médicale de l’Etat |  | 588 000 000 | 588 000 000 | 588 000 000 |
-| + |  | 87 939 | 626 092 660 |  | 626 180 599 |
-| ›› 03 | Fonds d’indemnisation des victimes de l’amiante |  | 50 009 500 | 50 009 500 | 50 009 500 |
-| + |  |  | 47 508 500 |  | 47 508 500 |
-| ›› 04 | Indemnisation des victimes du |  |  |  |  |
-| › | benfluorex |  | 5 000 000 |  | 5 000 000 |
-| Total des CP prévus en LFI |  |  | 638 009 500 | 638 009 500 | 638 009 500 |
-| Total des CP consommés |  | 87 939 | 678 601 199 |  | 678 689 138 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Accès à la protection maladie complémentaire |  |  |  |  |  |
+| + |  | Consommation 2011 |  | 39 |  | 39 |
+| 02 | Aide médicale de l’Etat | Prévision LFI 2011 |  | 588 000 000 | 588 000 000 | 588 000 000 |
+| + |  | Consommation 2011 | 87 939 | 626 092 660 |  | 626 180 599 |
+| 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2011 |  | 50 009 500 | 50 009 500 | 50 009 500 |
+| + |  | Consommation 2011 |  | 47 508 500 |  | 47 508 500 |
+| 04 | Indemnisation des victimes du benfluorex |  |  |  |  |  |
+| + |  | Consommation 2011 |  | 5 000 000 |  | 5 000 000 |
+| Total des CP prévus en LFI |  |  |  | 638 009 500 | 638 009 500 | 638 009 500 |
+| Total des CP consommés |  |  | 87 939 | 678 601 199 |  | 678 689 138 |
 <!-- /tableau -->
 
 <!-- p. 120 -->

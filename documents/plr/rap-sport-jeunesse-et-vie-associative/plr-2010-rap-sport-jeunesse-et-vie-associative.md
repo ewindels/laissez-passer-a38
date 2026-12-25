@@ -2821,23 +2821,21 @@ En matière de vie associative, le programme a été principalement consacré à
 
 ### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p087-t255 pages=87 -->
+<!-- tableau id=p087-t255 pages=87 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |  |
-| 01 | Développement de la vie associative et promotion de l’engagement citoyen (libellé modifié) | 680 000 |  | 15 266 100 | 15 946 100 | 15 946 100 |
-| + |  | 740 219 |  | 14 147 843 |  | 14 888 062 |
-| 02 | Promotion des actions et expérimentations en faveur de la jeunesse (libellé modifié) | 4 556 000 |  | 45 185 500 | 49 741 500 | 49 741 500 |
-| + |  | 3 939 748 |  | 75 576 362 |  | 79 516 110 |
-| 03 | Promotion des actions en faveur de l’éducation populaire et des métiers de l’animation (libellé modifié) | 3 211 180 |  | 50 621 600 | 53 832 780 | 53 832 780 |
-| + |  | 3 024 926 | 0 | 46 438 024 |  | 49 462 950 |
-| 05 | Promotion de l’animation et de |  |  |  |  |  |
-|  | l’encadrement associatif | 0 |  | 0 |  | 0 |
-| Total des AE prévues en LFI |  | 8 447 180 |  | 111 073 200 | 119 520 380 | 119 520 380 |
-| Total des AE consommées |  | 7 704 893 | 0 | 136 162 229 |  | 143 867 122 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement de la vie associative et promotion de l’engagement citoyen (libellé modifié) | Prévision LFI 2009 | 680 000 |  | 15 266 100 | 15 946 100 | 15 946 100 |
+| + |  | Consommation 2009 | 740 219 |  | 14 147 843 |  | 14 888 062 |
+| 02 | Promotion des actions et expérimentations en faveur de la jeunesse (libellé modifié) | Prévision LFI 2009 | 4 556 000 |  | 45 185 500 | 49 741 500 | 49 741 500 |
+| + |  | Consommation 2009 | 3 939 748 |  | 75 576 362 |  | 79 516 110 |
+| 03 | Promotion des actions en faveur de l’éducation populaire et des métiers de l’animation (libellé modifié) | Prévision LFI 2009 | 3 211 180 |  | 50 621 600 | 53 832 780 | 53 832 780 |
+| + |  | Consommation 2009 | 3 024 926 | 0 | 46 438 024 |  | 49 462 950 |
+| 05 | Promotion de l’animation et de l’encadrement associatif |  |  |  |  |  |  |
+| + |  | Consommation 2009 | 0 |  | 0 |  | 0 |
+| Total des AE prévues en LFI |  |  | 8 447 180 |  | 111 073 200 | 119 520 380 | 119 520 380 |
+| Total des AE consommées |  |  | 7 704 893 | 0 | 136 162 229 |  | 143 867 122 |
 <!-- /tableau -->
 
 ### 2009 / CRÉDITS DE PAIEMENT
@@ -2856,7 +2854,7 @@ En matière de vie associative, le programme a été principalement consacré à
 | 03 | Promotion des actions en faveur de l’éducation populaire et des métiers de l’animation (libellé modifié) | 3 211 180 | 106 000 | 50 621 600 | 53 938 780 | 53 938 780 |
 | + |  | 2 852 814 | 106 638 | 46 371 611 |  | 49 331 063 |
 | 05 | Promotion de l’animation et de |  |  |  |  |  |
-|  | l’encadrement associatif | 0 |  | 0 |  | 0 |
+| + | l’encadrement associatif | 0 |  | 0 |  | 0 |
 | Total des CP prévus en LFI |  | 8 446 180 | 106 000 | 111 613 200 | 120 165 380 | 120 165 380 |
 | Total des CP consommés |  | 7 470 977 | 106 638 | 137 341 845 |  | 144 919 460 |
 <!-- /tableau -->
