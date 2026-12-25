@@ -1785,9 +1785,11 @@ En 2011, dans le cadre de la réforme de la taxe professionnelle, la part de la 
 
 Les recouvrements pour 2012 sont estimés à 0,07 Md€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -27 000
+<!-- tableau id=p060-t394 pages=60 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -27 000 |
+<!-- /tableau -->
 
 ### Autres taxes intérieures (ligne 1753)
 
@@ -1803,9 +1805,11 @@ L’évaluation initiale s’établissait à 0,3 Md€ ; elle est revue à la ha
 
 L’évaluation pour 2012 s’établit à 0,36 Md€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 11 900
+<!-- tableau id=p060-t644 pages=60 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 11 900 |
+<!-- /tableau -->
 
 ### Taxe générale sur les activités polluantes (ligne 1756)
 
@@ -1917,9 +1921,11 @@ Le présent PLF intègre une très légère augmentation du produit brut des jeu
 
 En 2011, il est fait l’hypothèse d’une croissance spontanée de 1,4% ; la prévision s’établit à 0,73 Md€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 10 000
+<!-- tableau id=p062-t705 pages=62 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 10 000 |
+<!-- /tableau -->
 
 ### Prélèvement sur le produit brut des paris hippiques (ligne 1787)
 
@@ -1940,9 +1946,11 @@ L’évaluation initiale pour 2011 s’élevait à 0,43 Md€, soit une baisse d
 
 Pour 2011, la prévision de recettes s’établit à 0,45 Md€, en hausse de 2,3% par rapport à 2011.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 10 000
+<!-- tableau id=p063-t313 pages=63 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 10 000 |
+<!-- /tableau -->
 
 ### Prélèvement sur les paris sportifs (ligne 1788)
 
@@ -1960,9 +1968,11 @@ Pour 2011, premier exercice de perception de l’impôt en année pleine, les re
 
 La prévision pour 2012 s’élève à 0,11 Md€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 6 000
+<!-- tableau id=p063-t588 pages=63 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 6 000 |
+<!-- /tableau -->
 
 ### Prélèvement sur les jeux de cercle en ligne (ligne 1789)
 
@@ -1983,9 +1993,11 @@ Pour 2011, premier exercice de perception de l’impôt en année pleine, les re
 
 La prévision pour 2012 s’élève à 0,08 Md€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 5 000
+<!-- tableau id=p064-t217 pages=64 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 5 000 |
+<!-- /tableau -->
 
 ### Redevance sur les paris hippiques en ligne (ligne 1790)
 
@@ -2594,9 +2606,11 @@ La prévision pour 2011 s’établit sur la base d’une contribution totale att
 
 Pour 2012, la contribution de la Caisse des dépôts et consignations représentative de l’impôt sur les sociétés est fixée à un montant prévisionnel de 375 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -165 000
+<!-- tableau id=p083-t291 pages=83 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -165 000 |
+<!-- /tableau -->
 
 ### Produits des participations de l’État dans des entreprises non financières et bénéfices des établissements publics non financiers (ligne 2116)
 
@@ -2606,9 +2620,11 @@ La prévision pour 2011 est portée à 4 424 M€ (contre 4 200 M€ en LFI). Le
 
 Pour 2012, les recettes retracées sur cette ligne devraient s’établir à 4 493 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 68 400
+<!-- tableau id=p083-t510 pages=83 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 68 400 |
+<!-- /tableau -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L’ÉTAT PLF 2012 -->
@@ -2652,9 +2668,11 @@ Cette ligne intègre des recettes issues notamment des produits des locations et
 
 Le dynamisme observé sur les premiers mois d’exécution conduit à réviser les recettes pour 2011 à la hausse  à 170 M€, contre 60 M€ prévu en LFI. Un montant de 175 M€ est retenu pour 2012.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 5 000
+<!-- tableau id=p085-t197 pages=85 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 5 000 |
+<!-- /tableau -->
 
 ### Revenus du domaine privé (ligne 2203)
 
@@ -2662,9 +2680,11 @@ Cette ligne comptabilise notamment des recettes liées à des loyers ou indemnit
 
 Le niveau de l’exécution observé, comparativement à celui de l’exercice précédent sur la même période, conduit à réviser à la hausse le montant attendu en 2011 de 42 à 70 M€. La prévision pour 2012 est fixée à 72 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 2 000
+<!-- tableau id=p085-t363 pages=85 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 2 000 |
+<!-- /tableau -->
 
 ### Redevances d’usage des fréquences radioélectriques (ligne 2204)
 
@@ -2691,9 +2711,11 @@ Le produit attendu pour 2012 des redevances est évalué à 1 248 M€.
 
 ________________________________________ (*) Il convient toutefois de noter que les opérateurs déploient et exploitent désormais sur ces bandes 2G également des services 3G.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 1 005 000
+<!-- tableau id=p086-t390 pages=86 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 1 005 000 |
+<!-- /tableau -->
 
 ### Paiement par les administrations de leurs loyers budgétaires (ligne 2209)
 
@@ -2760,9 +2782,11 @@ Pour tenir compte du faible dynamisme présenté par l’exécution constatée s
 
 En 2012, la prévision de recette s’établit à 21 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 1 000
+<!-- tableau id=p088-t257 pages=88 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 1 000 |
+<!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: PLF2012 PRODUITS DE LA VENTE DE BIENS ET SERVICES Voies et Moyens I Recettes non fiscales 89 -->
@@ -2790,9 +2814,11 @@ Le montant des recettes non fiscales reporté en ligne 2301 découle directement
 
 Pour 2010, l’estimation des recettes de la ligne 2301 est réévaluée à 529 M€ (contre 463 M€ en LFI). Pour 2012, le montant prévu est de 581 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 52 000
+<!-- tableau id=p089-t679 pages=89 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 52 000 |
+<!-- /tableau -->
 
 ### Frais d’assiette et de recouvrement des impôts sur rôle établis au profit des collectivités territoriales (ligne 2302)
 
@@ -2862,9 +2888,11 @@ La ligne 2399 accueille également les produits issus des attributions de tonnag
 
 Le niveau constaté sur les premiers mois d’exécution de l’année sur cette ligne de recettes, conduit à réviser à la baisse à 13 M€ (contre 20 M€ en LFI) le produit attendu pour 2011 et à porter le montant pour 2012 à 15 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 2 139
+<!-- tableau id=p091-t543 pages=91 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 2 139 |
+<!-- /tableau -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2012 -->
@@ -2908,9 +2936,11 @@ Ainsi, la prévision pour 2012 relative au programme 852 prend en considération
 
 S’agissant enfin des prévisions relatives au programme 854, les prévisions 2011 et 2012 prennent en considération les produits attendus des intérêts versés par la Grèce à raison, d’une part, des tranches de prêts effectivement octroyés par la France, et découlant, d’autre part, du calendrier prévisionnel actuel des tranches 2011 et 2012 restant à décaisser.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 503 553
+<!-- tableau id=p093-t285 pages=93 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 503 553 |
+<!-- /tableau -->
 
 ### Intérêts des prêts du fonds de développement économique et social (ligne 2402)
 
@@ -3010,9 +3040,11 @@ La prévision de recettes pour 2011 de cette ligne est portée à 445 M€, cont
 
 Pour 2012, la prévision de recettes de la ligne 2501 est fixée à 474 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 29 552
+<!-- tableau id=p096-t680 pages=96 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 29 552 |
+<!-- /tableau -->
 
 ### Produits des amendes prononcées par les autorités de la concurrence (ligne 2502)
 
@@ -3025,9 +3057,11 @@ Au regard des premiers mois d’exécution, la prévision pour 2011 est révisé
 
 La prévision pour 2012 est fixée à un montant de 225 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 5 000
+<!-- tableau id=p097-t173 pages=97 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 5 000 |
+<!-- /tableau -->
 
 ### Produits des amendes prononcées par les autres autorités administratives indépendantes (ligne 2503)
 
@@ -3053,9 +3087,11 @@ En raison de la mise en place, depuis le 1er janvier 2011, du compte d’affecta
 
 Les premiers mois d’exécution de cette ligne conduisent à établir à un montant de 320 M€ le produit de cette ligne, contre une prévision de 339 M€ en LFI. Le montant prévu pour 2012 est fixé à 330 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 10 000
+<!-- tableau id=p097-t732 pages=97 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 10 000 |
+<!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Recettes non fiscales Voies et Moyens I AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES PLF 2012 -->
@@ -3127,9 +3163,11 @@ L’État prélève le résultat, après abondement des fonds de réserve, des f
 
 En 2012, le prélèvement sur les fonds d’épargne s’élèverait à 200 M€. Cette évaluation est la résultante de trois éléments : (i) la prise en compte des dernières prévisions de la CDC (ii) des hypothèses d’éléments non-récurrents et (iii) des hypothèses de dotation en fonds propres.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -765 000
+<!-- tableau id=p100-t570 pages=100 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -765 000 |
+<!-- /tableau -->
 
 ### Divers produits de la rémunération de la garantie de l’Etat (ligne 2604)
 
@@ -3139,9 +3177,11 @@ Depuis 2010, plus aucune recette n’est encaissée de la Société de financeme
 
 Compte tenu du très faible niveau des encaissements constatés depuis le début de l’année, ainsi que des perspectives connues du degré et de l’ampleur du recours possible à ces mécanismes de garantie de l’État prévisibles sur la période, le montant des produits attendu sur cette ligne est révisé à 15 M€ en 2010 et s’établit à 20 M€ pour 2012.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 5 000
+<!-- tableau id=p100-t766 pages=100 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 5 000 |
+<!-- /tableau -->
 
 <!-- p. 101 -->
 <!-- entete-page: PLF2012 DIVERS Voies et Moyens I Recettes non fiscales 101 -->
@@ -3467,9 +3507,11 @@ Le montant de la DSI en PLF 2012 s’établit à 24 M€ et reflète le flux ann
 <!-- p. 112 -->
 <!-- entete-page: 112 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2012 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -2 939
+<!-- tableau id=p112-t126 pages=112 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -2 939 |
+<!-- /tableau -->
 
 ### Dotation de compensation des pertes de bases de la taxe professionnelle et de redevance des mines des communes et de leurs groupements (ligne 3104)
 
@@ -3502,9 +3544,11 @@ En effet, les dépenses réelles d'investissement prises en considération pour 
 <!-- p. 113 -->
 <!-- entete-page: PLF2012 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 113 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 103 000
+<!-- tableau id=p113-t114 pages=113 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 103 000 |
+<!-- /tableau -->
 
 ### Prélèvement sur les recettes de l’État au titre de la compensation d’exonérations relatives à la fiscalité locale (ligne 3107)
 
@@ -3664,9 +3708,11 @@ Cette compensation, créée de manière transitoire, n’existe plus en 2012.
 <!-- p. 117 -->
 <!-- entete-page: PLF2012 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 117 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -50 000
+<!-- tableau id=p117-t114 pages=117 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -50 000 |
+<!-- /tableau -->
 
 ### Dotation de compensation de la réforme de la taxe professionnelle (ligne 3122)
 
@@ -3721,9 +3767,11 @@ Les composantes de ces dotations concernées par cet ajustement sont celles rela
 
 - exonération dans les zones de redynamisation urbaine.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -73 484
+<!-- tableau id=p118-t315 pages=118 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -73 484 |
+<!-- /tableau -->
 
 ### Dotation de garantie des reversements des fonds départementaux de taxe professionnelle (ligne 3124)
 
@@ -3750,9 +3798,11 @@ Cette réorganisation des PSR permet, tout en pérennisant ce type de concours a
 
 - et, d’autre part, les PSR comprenant les montants ne correspondant plus à des exonérations existantes (la dotation pour transferts de compensations de fiscalité directe locale, ligne 3123, et la DUCSTP, ligne 3126).
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -82 730
+<!-- tableau id=p119-t242 pages=119 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -82 730 |
+<!-- /tableau -->
 
 ### Dotation de protection de l’environnement et d’entretien des voiries municipales (ligne 3127)
 
@@ -3862,9 +3912,11 @@ Ventilation du prélèvement pour 2012
 <!-- p. 123 -->
 <!-- entete-page: PLF2011 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DE L’UNION EUROPÉENNE Voies et Moyens I Prélèvements sur les recettes de l'État 123 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 646 379
+<!-- tableau id=p123-t114 pages=123 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 646 379 |
+<!-- /tableau -->
 
 <!-- p. 124 -->
 

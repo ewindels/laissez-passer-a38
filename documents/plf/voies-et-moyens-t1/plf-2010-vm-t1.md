@@ -1495,9 +1495,11 @@ Dans le cadre du présent PLF, l’estimation pour 2009 est revue fortement à l
 
 En 2010, une évolution modérée de la recette par rapport à 2009 a été retenue (+1,2%), soit 0,68 Md€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 4 000
+<!-- tableau id=p051-t673 pages=51 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 4 000 |
+<!-- /tableau -->
 
 ### Mutations à titre gratuit entre vifs (donations) (ligne 1705)
 
@@ -1737,9 +1739,11 @@ En 2009, le produit des jeux exploités par la Française des jeux devrait s’�
 
 En 2010, le produit des jeux exploités par la Française des jeux devrait diminuer de -1,9% : les enjeux misés progresseraient mais se concentreraient davantage vers les produits les moins taxés.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -35 000
+<!-- tableau id=p056-t298 pages=56 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -35 000 |
+<!-- /tableau -->
 
 ### Prélèvements sur le produit des jeux dans les casinos (ligne 1786)
 
@@ -2377,9 +2381,11 @@ Cette ligne intègre des recettes issues notamment des produits des locations et
 
 Au vu des premiers mois d’exécution, les recettes sont revues à la baisse pour 2009 et en légère progression pour 2010 (+5 M€).
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 5 000
+<!-- tableau id=p078-t211 pages=78 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 5 000 |
+<!-- /tableau -->
 
 ### Revenus du domaine privé (ligne 2203)
 
@@ -2463,9 +2469,11 @@ Les évaluations sont révisées à la baisse pour 2009 pour tenir compte de la 
 
 Le montant retenu pour 2010 (30 M€) est directement assis sur les prévisions du programme de cession.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -10 000
+<!-- tableau id=p080-t291 pages=80 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -10 000 |
+<!-- /tableau -->
 
 ### Autres produits de cessions d’actifs (ligne 2212)
 
@@ -2479,9 +2487,11 @@ L’évolution observée des recettes enregistrées sur le début de l’année 
 
 En 2010, une progression de la recette de 5 M€ est prévue.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 5 000
+<!-- tableau id=p080-t534 pages=80 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 5 000 |
+<!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: PLF2010 PRODUITS DE LA VENTE DE BIENS ET SERVICES Voies et Moyens I Recettes non fiscales 81 -->
@@ -2699,9 +2709,11 @@ Pour 2010, en l’absence d’opération connue de consolidation de dettes, la p
 <!-- p. 87 -->
 <!-- entete-page: PLF2010 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Voies et Moyens I Recettes non fiscales 87 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -1 115 000
+<!-- tableau id=p087-t119 pages=87 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -1 115 000 |
+<!-- /tableau -->
 
 ### Autres remboursements d’avances, de prêts et d’autres créances immobilisées (ligne 2499)
 
@@ -2741,9 +2753,11 @@ Pour 2010, il est fait l’hypothèse d’un montant de recettes hors amendes fo
 
 La prévision totale sur la ligne 2501 s’élève donc à 640 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 4 000
+<!-- tableau id=p088-t760 pages=88 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 4 000 |
+<!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: PLF2010 AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES Voies et Moyens I Recettes non fiscales 89 -->
@@ -2756,9 +2770,11 @@ Le niveau de l’exécution observé depuis le début de l’année conduit à r
 
 La prévision pour 2010 est portée à 250 M€ pour tenir compte d’une sanction pécuniaire prononcée par l’Autorité de la concurrence et qui pourrait devenir définitive en 2010.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 100 000
+<!-- tableau id=p089-t259 pages=89 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 100 000 |
+<!-- /tableau -->
 
 ### Produit des autres amendes et condamnations pécuniaires (ligne 2505)
 
@@ -2768,9 +2784,11 @@ Cette ligne comprend notamment le produit des jour-amendes, le produit des amend
 
 La prévision revue pour 2009 s’établit à 750 M€ et est portée à 780 M€ pour 2010.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 30 000
+<!-- tableau id=p089-t454 pages=89 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 30 000 |
+<!-- /tableau -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Recettes non fiscales Voies et Moyens I DIVERS PLF 2010 -->
@@ -2823,9 +2841,11 @@ En raison de l’important risque de taux porté par la procédure de stabilisat
 
 L’évaluation du prélèvement prévu en LFI pour 2009 est revue à la baisse de 1,5 Md€ à 1,0 Md€. Pour 2010, il est prévu un prélèvement limité à 0,7 Md€ pour tenir compte de l’absence de versement d’une recette exceptionnellement perçue en 2009 (0,3 Md).
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -300 000
+<!-- tableau id=p091-t349 pages=91 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -300 000 |
+<!-- /tableau -->
 
 ### Prélèvements sur les fonds d’épargne gérés par la Caisse des Dépôts et Consignations (ligne 2603)
 
@@ -2858,9 +2878,11 @@ L’extinction prévue du dispositif SFEF au 31 décembre 2009 conduit à une pr
 
 Il faut noter de plus que la SPPE (Société de prise de participation de l'État) qui a pour but de renforcer le haut de bilan des banques, également mise en place en octobre 2008, rapportera 300 M€ de dividendes en 2010, dividendes qui sont intégrés dans la ligne 2110.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -1 264 000
+<!-- tableau id=p092-t313 pages=92 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -1 264 000 |
+<!-- /tableau -->
 
 ### Produits des chancelleries diplomatiques et consulaires (ligne 2611)
 
@@ -2954,9 +2976,11 @@ Cependant, pour mettre en œuvre les préconisations formulées par la Cour des 
 
 Pour tenir compte de l’ensemble de ces considérations, l’évaluation pour 2009 est révisée à la baisse et s’établit à 370 M€, contre 1 150 M€ prévus en LFI. Pour 2010, en l’absence d’opération exceptionnelle connue, la prévision s’établit à 220 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -150 000
+<!-- tableau id=p094-t337 pages=94 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -150 000 |
+<!-- /tableau -->
 
 ### Produits divers (ligne 2698)
 
@@ -3052,9 +3076,11 @@ Le montant de cette dotation, dissociée de la DGF depuis 1986, est corrigé cha
 
 PLF 2010 s’établit à 27,725 millions € et reflète d’une part la progression de 0,225 million € liée à l’indexation sur la DGF et d’autre part le flux annuel de sortie du corps des instituteurs (- 10 millions € par rapport à la LFI 2009).
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -9 775
+<!-- tableau id=p099-t166 pages=99 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -9 775 |
+<!-- /tableau -->
 
 ### Dotation de compensation des pertes de bases de la taxe professionnelle et de redevance des mines des communes et de leurs groupements (ligne 3104)
 
@@ -3093,9 +3119,11 @@ Cette prévision est établie en tenant compte :
 <!-- p. 100 -->
 <!-- entete-page: 100 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2010 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 137 231
+<!-- tableau id=p100-t114 pages=100 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 137 231 |
+<!-- /tableau -->
 
 ### Prélèvement sur les recettes de l’État au titre de la compensation d’exonérations relatives à la fiscalité locale (ligne 3107)
 
@@ -3191,9 +3219,11 @@ Jusqu’en 2007, ces crédits étaient inscrits sur l’action 1 du programme 12
 
 Cette dotation est traditionnellement indexée sur le taux prévisionnel d’évolution de la formation brute de capital fixe des administrations publiques mais a été gelée en 2009. En 2010, à titre dérogatoire, elle est indexée sur le taux prévisionnel d’inflation, soit +1,2 % pour 2010. Elle s’élève ainsi à 330,233 millions €.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 3 916
+<!-- tableau id=p102-t496 pages=102 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 3 916 |
+<!-- /tableau -->
 
 ### Dotation régionale d’équipement scolaire (ligne 3113)
 
@@ -3203,9 +3233,11 @@ Jusqu’en 2007, ces crédits étaient inscrits sur l’action 1 du programme 12
 
 Cette dotation est traditionnellement indexée sur le taux prévisionnel d’évolution de la formation brute de capital fixe des administrations publiques mais a été gelée en 2009. En 2010, à titre dérogatoire, elle est indexée sur le taux prévisionnel d’inflation, soit +1,2 % pour 2010. Elle s’élève ainsi à 669,121 millions €.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 7 935
+<!-- tableau id=p102-t737 pages=102 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 7 935 |
+<!-- /tableau -->
 
 <!-- p. 103 -->
 <!-- entete-page: PLF2010 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 103 -->
@@ -3216,9 +3248,11 @@ La compensation d’exonération relative à la réduction de la fraction des re
 
 En 2010, le montant de cette compensation est ajusté de manière à satisfaire un objectif global d’évolution des concours financiers de l’État aux collectivités territoriales hors FCTVA de 0,6% par rapport à la LFI 2009. Son montant s’établit à 292,889 millions € en PLF 2010
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -16 559
+<!-- tableau id=p103-t264 pages=103 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -16 559 |
+<!-- /tableau -->
 
 ### Compensation d’exonération de la taxe foncière relative au non-bâti agricole (hors la Corse) (ligne 3115)
 
@@ -3226,9 +3260,11 @@ La compensation d’exonération relative à la taxe foncière sur le non-bâti 
 
 En 2010, le montant de cette compensation est ajusté de manière à satisfaire un objectif global d’évolution des concours financiers de l’État aux collectivités territoriales hors FCTVA de 0,6% par rapport à la LFI 2009. Son montant s’établit à 211 millions € en PLF 2010.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -11 929
+<!-- tableau id=p103-t467 pages=103 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -11 929 |
+<!-- /tableau -->
 
 ### Fonds de solidarité des collectivités territoriales touchées par des catastrophes naturelles (ligne 3117)
 
@@ -3243,17 +3279,21 @@ Ce fonds est doté en principe de 20 millions € par an, prélevés sur la dota
 <!-- p. 104 -->
 <!-- entete-page: 104 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2010 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 10 120
+<!-- tableau id=p104-t137 pages=104 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 10 120 |
+<!-- /tableau -->
 
 ### Compensation relais de la réforme de la taxe professionnelle (ligne 3120)
 
 En 2010, le budget général de l’État assurera directement la compensation aux collectivités locales des effets de la réforme de la taxe professionnelle. Cette compensation se fera par l’intermédiaire du prélèvement sur les recettes de l’État « compensation-relais pour la réforme de la taxe professionnelle ». Cette compensation correspond aux recettes de taxe professionnelle que les collectivités locales auraient touchées en l’absence de réforme. Son montant correspond à l’ensemble de la taxe professionnelle perçue par les collectivités locales en 2009.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 31 558 000
+<!-- tableau id=p104-t300 pages=104 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 31 558 000 |
+<!-- /tableau -->
 
 <!-- p. 105 -->
 <!-- entete-page: PLF2010 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COMMUNAUTÉS EUROPÉENNES Voies et Moyens I Prélèvements sur les recettes de l'État 105 -->

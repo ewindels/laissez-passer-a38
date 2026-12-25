@@ -1156,9 +1156,11 @@ La prévision est révisée à 1 275 M€ en 2018 afin de tenir compte des encai
 
 La prévision s’établit à 1 280 M€ en 2019, en légère hausse par rapport à la prévision révisée pour 2018.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée de la CSB brute 5 113
+<!-- tableau id=p036-t567 pages=36 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée de la CSB brute | 5 113 |
+<!-- /tableau -->
 
 ### Remboursements et restitutions liés à la mécanique de l'impôt
 
@@ -1463,9 +1465,11 @@ La prévision est révisée à 3 327 M€ en 2018 afin de tenir compte de la plu
 
 La prévision s’établit à 3 415 M€ en 2019, en hausse de 2,6 % par rapport à la prévision révisée pour 2018, soit une évolution légèrement inférieure à celle du PIB dans une vision prudente.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 88 000
+<!-- tableau id=p044-t603 pages=44 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 88 000 |
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2019 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales nettes Voies et Moyens I 45 -->
@@ -1666,9 +1670,11 @@ La prévision s’établit à 100 M€ en 2019, dans une vision prudente, compte
 <!-- p. 49 -->
 <!-- entete-page: PLF 2019 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales nettes Voies et Moyens I 49 -->
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -35 000
+<!-- tableau id=p049-t116 pages=49 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -35 000 |
+<!-- /tableau -->
 
 ### Cotisation minimale de taxe professionnelle (ligne 1410)
 
@@ -1731,9 +1737,11 @@ La prévision s’établit à 32 M€ en 2019, en hausse de 3,0 % par rapport à
 <!-- p. 50 -->
 <!-- entete-page: 50 Recettes fiscales nettes Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2019 -->
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 917
+<!-- tableau id=p050-t128 pages=50 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 917 |
+<!-- /tableau -->
 
 ### Taxe forfaitaire sur les métaux précieux, les bijoux, les objets d'art, de collection et d'antiquité (ligne 1413)
 
@@ -2109,9 +2117,11 @@ La prévision s’établit à 12,0 Md€ en 2019. À noter qu’aucun encaisseme
 | 1706 – Successions | 10 557 | 13 347 | 11 960 |
 <!-- /tableau -->
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -1 387 235
+<!-- tableau id=p057-t437 pages=57 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -1 387 235 |
+<!-- /tableau -->
 
 ### Contribution de sécurité immobilière (ligne 1707)
 
@@ -2584,9 +2594,11 @@ La prévision est révisée à 2 353 M€ en 2018 au regard du volume des enjeux
 
 La prévision s’établit à 2 412 M€ en 2019, avec une évolution spontanée de 2,5 % en 2019 cohérente avec les projections financières réalisées par La Française des jeux.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 59 000
+<!-- tableau id=p064-t764 pages=64 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 59 000 |
+<!-- /tableau -->
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2019 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales nettes Voies et Moyens I 65 -->
@@ -2609,9 +2621,11 @@ La prévision est révisée à 759 M€ en 2018 au regard des encaissements cons
 
 La prévision s’établit à 778 M€ en 2019, avec une évolution spontanée de 2,5 % en 2019 qui reflète l’augmentation tendancielle des encaissements sur cette ligne.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 18 975
+<!-- tableau id=p065-t309 pages=65 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 18 975 |
+<!-- /tableau -->
 
 ### Prélèvement sur le produit brut des paris hippiques (ligne 1787)
 
@@ -2658,9 +2672,11 @@ La prévision s’établit à 566 M€ en 2019. Cette prévision fait l’hypoth
 <!-- p. 66 -->
 <!-- entete-page: 66 Recettes fiscales nettes Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2019 -->
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 113 293
+<!-- tableau id=p066-t116 pages=66 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 113 293 |
+<!-- /tableau -->
 
 ### Prélèvement sur les jeux de cercle en ligne (ligne 1789)
 
@@ -3048,39 +3064,51 @@ Mesures nouvelles, de périmètre ou de transfert -200 000
 
 #### Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues : 02
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -674 000
+<!-- tableau id=p076-t370 pages=76 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -674 000 |
+<!-- /tableau -->
 
 #### Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues : 03
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -2 819 000
+<!-- tableau id=p076-t449 pages=76 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -2 819 000 |
+<!-- /tableau -->
 
 #### Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues : 04
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 0
+<!-- tableau id=p076-t129 pages=76 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 0 |
+<!-- /tableau -->
 
 #### Enregistrement, timbre, autres contributions et taxes directes - Dégrèvements et restitution de sommes indûment perçues : 05
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -150 000
+<!-- tableau id=p076-t596 pages=76 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -150 000 |
+<!-- /tableau -->
 
 #### Autres remboursements et dégrèvements liés à la gestion des produits de l'État : 06
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 0
+<!-- tableau id=p076-t263 pages=76 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 0 |
+<!-- /tableau -->
 
 #### Autres remboursements et dégrèvements liés à la gestion des produits de l'État- Admissions en non valeur- Créances liées aux impôts : 07
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 0
+<!-- tableau id=p076-t517 pages=76 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 0 |
+<!-- /tableau -->
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2019 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Remboursements et dégrèvements Voies et Moyens I 77 -->
@@ -3151,9 +3179,11 @@ Cette hausse s’explique principalement par la mesure de dégrèvement de taxe 
 
 #### Autres dégrèvements : 01
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -560 000
+<!-- tableau id=p079-t221 pages=79 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -560 000 |
+<!-- /tableau -->
 
 ### Taxes foncières
 
@@ -3183,9 +3213,11 @@ Taxe d'habitation
 
 #### Autres dégrèvements : 01
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 0
+<!-- tableau id=p079-t314 pages=79 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 0 |
+<!-- /tableau -->
 
 <!-- p. 80 -->
 
@@ -3319,9 +3351,11 @@ Au total, la contribution globale de la Caisse des dépôts et consignations (ve
 | Prélèvements sur les fonds d’épargne gérés par la CDC | 618 | 575 | 500 |
 <!-- /tableau -->
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 787 717
+<!-- tableau id=p085-t371 pages=85 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 787 717 |
+<!-- /tableau -->
 
 ### Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés (ligne 2111)
 
@@ -3344,9 +3378,11 @@ Pour 2019, le montant prévisionnel de la contribution de la Caisse des dépôts
 
 Au total, la contribution globale de la Caisse des dépôts et consignations (versement, contribution représentative de l'impôt sur les sociétés et prélèvements sur les fonds d’épargne) s’établit à 1,9 Md€ en 2018 et en 2019.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -69 000
+<!-- tableau id=p086-t193 pages=86 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -69 000 |
+<!-- /tableau -->
 
 ### Produits des participations de l'État dans des entreprises non financières et bénéfices des établissements publics non financiers (ligne 2116)
 
@@ -3368,9 +3404,11 @@ La prévision nulle inscrite en LFI pour 2018  est révisée à la hausse à 3,9
 
 Pour 2019, la prévision s’établit à 4 M€.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 116
+<!-- tableau id=p086-t622 pages=86 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 116 |
+<!-- /tableau -->
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2019 PRODUITS DU DOMAINE DE L'ÉTAT Recettes non fiscales Voies et Moyens I 87 -->
@@ -3434,9 +3472,11 @@ Le montant des recettes attendues au titre de 2018, initialement prévu à 1 162
 
 Pour 2019, la prévision s'établit à 310 M€, compte tenu de l’achèvement en 2018 des versements du produit de cession de la bande des 700 MHz consécutif au processus d’enchères qui s’est achevé à la fin de l’année 2015 et de la stabilisation du montant des redevances décidée en accompagnement du surcroît d’investissement  des opérateurs mobiles dans le cadre de leurs nouvelles obligations pour l’amélioration de la couverture mobile.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -670 489
+<!-- tableau id=p088-t713 pages=88 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -670 489 |
+<!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2019 PRODUITS DU DOMAINE DE L'ÉTAT Recettes non fiscales Voies et Moyens I 89 -->
@@ -3486,9 +3526,11 @@ La prévision de la LFI de 10 M€ pour 2018 est légèrement revue à la hausse
 
 Cette nouvelle prévision de 11 M€ est reconduite pour 2019.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 328
+<!-- tableau id=p090-t313 pages=90 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 328 |
+<!-- /tableau -->
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2019 PRODUITS DE LA VENTE DE BIENS ET SERVICES Recettes non fiscales Voies et Moyens I 91 -->
@@ -3517,9 +3559,11 @@ La prévision de la LFI à 437 M€ pour 2018 est révisée à la baisse à 422 
 
 Pour 2019, le montant des remboursements prévus est estimé à 421 M€, selon une hypothèse faite par la Commission européenne d’une stabilité du produit des échanges commerciaux.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -1 000
+<!-- tableau id=p091-t694 pages=91 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -1 000 |
+<!-- /tableau -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Recettes non fiscales Voies et Moyens I PRODUITS DE LA VENTE DE BIENS ET SERVICES PLF 2019 -->
@@ -3560,9 +3604,11 @@ Cette ligne retrace les recettes des établissements pénitentiaires, les produi
 
 Les encaissements attendus sur cette ligne en 2018 et 2019 sont très faibles.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 1
+<!-- tableau id=p092-t328 pages=92 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 1 |
+<!-- /tableau -->
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2019 PRODUITS DE LA VENTE DE BIENS ET SERVICES Recettes non fiscales Voies et Moyens I 93 -->
@@ -3577,9 +3623,11 @@ La prévision de la LFI de 5 M€ pour 2018 est révisée à la baisse à 4 M€
 
 Cette nouvelle prévision de 4 M€ est reconduite pour 2019.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 108
+<!-- tableau id=p093-t408 pages=93 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 108 |
+<!-- /tableau -->
 
 ### Autres recettes diverses (ligne 2399)
 
@@ -3591,9 +3639,11 @@ La prévision de LFI de 14 M€ pour 2018 est légèrement revue à la hausse à
 
 Cette prévision de 15 M€ est reconduite pour 2019.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 441
+<!-- tableau id=p093-t677 pages=93 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 441 |
+<!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2019 -->
@@ -3645,9 +3695,11 @@ Pour 2019, la prévision s’élève à 153 M€ dont 46 M€ pour le programme 
 | Prêts à des États membres de l’Union européenne | 8 | 10 | 55 |
 <!-- /tableau -->
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 68 672
+<!-- tableau id=p095-t297 pages=95 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 68 672 |
+<!-- /tableau -->
 
 ### Intérêts des prêts du fonds de développement économique et social (ligne 2402)
 
@@ -3657,9 +3709,11 @@ La prévision de la LFI de 6 M€ pour 2018 est légèrement revue à la baisse 
 
 La prévision est en revanche maintenue à 6 M€ en 2019.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 1 300
+<!-- tableau id=p095-t497 pages=95 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 1 300 |
+<!-- /tableau -->
 
 ### Intérêts des avances à divers services de l'État ou organismes gérant des services publics (ligne 2403)
 
@@ -3681,9 +3735,11 @@ Pour 2019, la prévision s’établit à 31 M€ notamment en raison du besoin d
 | › Voies et Moyens I | REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, IMMOBILISATIONS FINANCIÈRES | AVANCES ET AUTRES |
 <!-- /tableau -->
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 15 000
+<!-- tableau id=p096-t116 pages=96 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 15 000 |
+<!-- /tableau -->
 
 ### Intérêts des autres prêts et avances (ligne 2409)
 
@@ -3701,9 +3757,11 @@ La prévision pour 2018 inscrite en  LFI à hauteur  de 171 M€ est revue lég�
 
 Pour 2019, la prévision de recettes sur cette ligne s’établit à 212 M€.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 35 000
+<!-- tableau id=p096-t516 pages=96 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 35 000 |
+<!-- /tableau -->
 
 ### Autres avances remboursables sous conditions (ligne 2412)
 
@@ -3722,9 +3780,11 @@ La prévision de la LFI de 14 M€ pour 2018 est légèrement revue à la baisse
 
 Pour 2019, la prévision s'établit à 14 M€, au vu de l'évolution des années antérieures.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 396
+<!-- tableau id=p097-t199 pages=97 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 396 |
+<!-- /tableau -->
 
 ### Autres remboursements d'avances, de prêts et d'autres créances immobilisées (ligne 2499)
 
@@ -3736,9 +3796,11 @@ La prévision de la LFI de 24 M€ pour 2018 est revue légèrement à la hausse
 
 Pour 2018, la prévision s'établit à 27 M€, au vu de l'évolution des années antérieures.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 773
+<!-- tableau id=p097-t591 pages=97 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 773 |
+<!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Recettes non fiscales Voies et Moyens I AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES PLF 2019 -->
@@ -3768,9 +3830,11 @@ La prévision de la LFI pour 2018 est maintenue à 532 M€ dont 487 M€ versé
 
 Pour 2019, la prévision s’établit à 497 M€.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -34 134
+<!-- tableau id=p098-t671 pages=98 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -34 134 |
+<!-- /tableau -->
 
 ### Produits des amendes prononcées par les autorités de la concurrence (ligne 2502)
 
@@ -3783,9 +3847,11 @@ La prévision de la LFI de 500 M€ pour 2018 est provisoirement maintenue dans 
 
 Pour 2019, la prévision s’établit à 300 M€, les amendes revenant à leur niveau historique après deux exercices 2015 et 2016 marqués par d'importantes condamnations.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -200 000
+<!-- tableau id=p099-t425 pages=99 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -200 000 |
+<!-- /tableau -->
 
 ### Produits des amendes prononcées par les autres autorités administratives indépendantes (ligne 2503)
 
@@ -3795,9 +3861,11 @@ La prévision de la LFI de 50 M€ pour 2018 est révisée à la hausse à 81 M�
 
 Pour 2019, la prévision s’établit à 84 M€,au vu de l’évolution des années antérieures.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 2 434
+<!-- tableau id=p099-t656 pages=99 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 2 434 |
+<!-- /tableau -->
 
 ### Recouvrements poursuivis à l'initiative de l'agence judiciaire de l'Etat (ligne 2504)
 
@@ -3814,9 +3882,11 @@ La prévision de la LFI de 15 M€ pour 2018 est légèrement revue à la baisse
 
 Cette nouvelle prévision de 11 M€ est reconduite pour 2019.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 320
+<!-- tableau id=p100-t294 pages=100 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 320 |
+<!-- /tableau -->
 
 ### Produit des autres amendes et condamnations pécuniaires (ligne 2505)
 
@@ -3839,9 +3909,11 @@ Pour 2019, la prévision s’établit à 460 M€, au vu de l’évolution des a
 | Autres | 436 | 447 | 460 |
 <!-- /tableau -->
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -281 588
+<!-- tableau id=p100-t737 pages=100 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -281 588 |
+<!-- /tableau -->
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2019 AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES Recettes non fiscales Voies et Moyens I 101 -->
@@ -3856,9 +3928,11 @@ La prévision de la LFI de 10 M€ pour 2018 est légèrement revue à la hausse
 
 Cette nouvelle prévision de 11 M€ est reconduite pour 2019.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 322
+<!-- tableau id=p101-t340 pages=101 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 322 |
+<!-- /tableau -->
 
 ### Frais de justice et d'instance (ligne 2511)
 
@@ -3880,9 +3954,11 @@ Cette ligne comprend l’ensemble des paiements sur les intérêts moratoires li
 
 Les encaissements attendus sur cette ligne en 2018 et en 2019 sont très faibles.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 3
+<!-- tableau id=p101-t758 pages=101 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 3 |
+<!-- /tableau -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Recettes non fiscales Voies et Moyens I AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES PLF 2019 -->
@@ -3895,9 +3971,11 @@ La prévision de la LFI de 12 M€ pour 2018 est revue à la baisse à 2 M€, d
 
 Cette nouvelle prévision de 2 M€ est reconduite pour 2019.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 48
+<!-- tableau id=p102-t260 pages=102 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 48 |
+<!-- /tableau -->
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2019 DIVERS Recettes non fiscales Voies et Moyens I 103 -->
@@ -3950,9 +4028,11 @@ Le montant prévisionnel du prélèvement sur le compte de commerce « Soutien f
 
 Pour 2019, la prévision de reversement s’établit à 531 M€, en forte hausse du fait d’une augmentation importante des primes en ligne avec le niveau d’activité sur la procédure d’assurance-crédit.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 263 200
+<!-- tableau id=p104-t399 pages=104 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 263 200 |
+<!-- /tableau -->
 
 ### Prélèvements sur les fonds d'épargne gérés par la Caisse des Dépôts et Consignations (ligne 2603)
 
@@ -3966,9 +4046,11 @@ Pour 2019, la prévision du prélèvement sur le fonds d’épargne s’établit
 
 Au total, la contribution globale de la Caisse des dépôts et consignations (versement, contribution représentative de l’impôt sur les sociétés et prélèvements sur les fonds d’épargne) s’établit à 1,9 Md€ en 2018 et  2019.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -75 000
+<!-- tableau id=p104-t737 pages=104 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -75 000 |
+<!-- /tableau -->
 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2019 DIVERS Recettes non fiscales Voies et Moyens I 105 -->
@@ -3983,9 +4065,11 @@ La prévision de la LFI de 180 M€ pour 2018 est revue à la hausse à 257 M€
 
 Pour 2019, la prévision de recettes sur cette ligne s’élève à 210 M€ .
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -47 000
+<!-- tableau id=p105-t266 pages=105 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -47 000 |
+<!-- /tableau -->
 
 ### Produits des chancelleries diplomatiques et consulaires (ligne 2611)
 
@@ -3995,9 +4079,11 @@ La prévision de la LFI à 232 M€ pour 2018 est revue à la hausse à 249 M€
 
 La prévision pour 2019 s’établit à 272 M€. Elle prend notamment en compte le renforcement des actions de promotion de la destination France entrepris par le ministère de l’Europe et des affaires étrangères, ainsi que par l’opérateur Atout France.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 22 823
+<!-- tableau id=p105-t489 pages=105 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 22 823 |
+<!-- /tableau -->
 
 ### Redevances et divers produits pour frais de contrôle et de gestion (ligne 2612)
 
@@ -4007,9 +4093,11 @@ La prévision de la LFI de 8 M€ pour 2018 est revue à la baisse à 7 M€, du
 
 Pour 2019, la prévision s’établit à 8 M€, au vu de l’évolution des années antérieures.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 225
+<!-- tableau id=p105-t759 pages=105 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 225 |
+<!-- /tableau -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Recettes non fiscales Voies et Moyens I DIVERS PLF 2019 -->
@@ -4028,9 +4116,11 @@ La prévision de la LFI de 15 M€ pour 2018 est revue à la baisse à 6 M€, d
 
 Pour 2019, la prévision s'établit à 7 M€, au vu de l'évolution des années antérieures.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 190
+<!-- tableau id=p106-t545 pages=106 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 190 |
+<!-- /tableau -->
 
 ### Commissions et frais de trésorerie perçus par l'État dans le cadre de son activité régalienne (ligne 2615)
 
@@ -4038,9 +4128,11 @@ Cette ligne intègre notamment les produits résultant de commissions interbanca
 
 Les encaissements attendus sur cette ligne en 2018 et en 2019 sont très faibles.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 8
+<!-- tableau id=p106-t767 pages=106 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 8 |
+<!-- /tableau -->
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2019 DIVERS Recettes non fiscales Voies et Moyens I 107 -->
@@ -4100,9 +4192,11 @@ La prévision de la LFI de 56 M€ pour 2018 est revue à la baisse à 31 M€, 
 
 Pour 2019, la prévision s'établit à 32 M€, au vu de l'évolution des années antérieures.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 931
+<!-- tableau id=p108-t367 pages=108 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 931 |
+<!-- /tableau -->
 
 ### Recouvrements après admission en non-valeur (ligne 2621)
 
@@ -4133,9 +4227,11 @@ La prévision de la LFI de 18 M€ pour 2018 est révisée à la baisse à 14 M�
 
 Cette nouvelle prévision de 14 M€ est reconduite pour 2019.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 412
+<!-- tableau id=p109-t235 pages=109 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 412 |
+<!-- /tableau -->
 
 ### Reversements de fonds sur les dépenses des ministères ne donnant pas lieu à rétablissement de crédits (ligne 2623)
 
@@ -4159,9 +4255,11 @@ La prévision de la LFI de 23 M€ pour 2018 est révisée à la hausse à 31 M�
 
 Pour 2019, la prévision s'établit à 32 M€, au vu de l'évolution des années antérieures.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 921
+<!-- tableau id=p109-t715 pages=109 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 921 |
+<!-- /tableau -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Recettes non fiscales Voies et Moyens I DIVERS PLF 2019 -->
@@ -4172,9 +4270,11 @@ Les opérations enregistrées sur cette ligne correspondent à des recettes en p
 
 La prévision de la LFI de 2 M€ pour 2018 est maintenue et reconduite pour 2019.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 68
+<!-- tableau id=p110-t248 pages=110 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 68 |
+<!-- /tableau -->
 
 ### Remboursement de certaines exonérations de taxe foncière sur les propriétés non bâties (art.109 de la loi de finances pour 1992) (ligne 2626)
 
@@ -4184,9 +4284,11 @@ Les dégrèvements accordés au titre de l’article 109 de la loi de finances p
 
 La prévision de la LFI de 3 M€ pour 2018 est maintenue et reconduite pour 2019.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 88
+<!-- tableau id=p110-t515 pages=110 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 88 |
+<!-- /tableau -->
 
 ### Soulte sur reprise de dette et recettes assimilées (ligne 2627)
 
@@ -4205,9 +4307,11 @@ La prévision de la LFI de 240 M€ pour 2018 est révisée à la hausse à 301 
 
 Pour 2019, la prévision s’établit à 310 M€, au vu de l’évolution des années antérieures.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 9 024
+<!-- tableau id=p111-t290 pages=111 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 9 024 |
+<!-- /tableau -->
 
 ### Produits divers (ligne 2698)
 
@@ -4250,9 +4354,11 @@ La prévision de la LFI de 224 M€ pour 2018 est révisée à la baisse à 174 
 
 Pour 2019, la prévision s'établit à 179 M€, au vu de l'évolution des années antérieures.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 5 214
+<!-- tableau id=p112-t412 pages=112 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 5 214 |
+<!-- /tableau -->
 
 <!-- p. 114 -->
 
@@ -4323,9 +4429,11 @@ Le révisé 2018 s’établit, à ce stade de l’année, au montant de l’exé
 
 Le montant de la DSI en PLF 2019 s’établit à 11 M€, soit -1,7 M€ par rapport à la LFI 2018.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -603
+<!-- tableau id=p116-t748 pages=116 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -603 |
+<!-- /tableau -->
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2019 Prélèvements sur les recettes de l'État au profit des collectivités Prélèvements sur les recettes de l'État territoriales Voies et Moyens I 117 -->
@@ -4693,9 +4801,11 @@ Ventilation du prélèvement pour 2019
 
 (*) dont versement au titre de la première tranche de la facilité en faveur des réfugiés en Turquie.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 957 000
+<!-- tableau id=p127-t247 pages=127 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 957 000 |
+<!-- /tableau -->
 
 <!-- p. 128 -->
 

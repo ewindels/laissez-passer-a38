@@ -659,9 +659,11 @@ En 2009, il est fait l’hypothèse d’une baisse des recouvrements d’impôts
 <!-- p. 25 -->
 <!-- entete-page: PLF 2009 AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D’ÉMISSION DE RÔLES Voies et Moyens I Recettes fiscales 25 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -210 000
+<!-- tableau id=p025-t140 pages=25 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -210 000 |
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Recettes fiscales Voies et Moyens I IMPÔT SUR LES SOCIÉTÉS PLF 2009 -->
@@ -1221,9 +1223,11 @@ Le montant révisé pour 2008 dans le présent PLF est de 0,8 Md€ soit +0,1 Md
 
 L’estimation proposée pour 2009 est de 0,77 Md€, en baisse de -3,6% par rapport au révisé 2008. En l’absence d’incidence nouvelle de la loi TEPA sur 2009, cette baisse correspond à l’évolution spontanée de la recette.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -29 000
+<!-- tableau id=p042-t182 pages=42 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -29 000 |
+<!-- /tableau -->
 
 ### Mutations à titre gratuit par décès (ligne 1706)
 
@@ -1392,9 +1396,11 @@ Le montant révisé pour 2008 dans le présent PLF s’élève à 1,77 Md€, so
 
 En 2009, il est fait l’hypothèse d’une croissance prudente des recettes de l’ordre de 1% : la perte de marché liée à l’interdiction de fumer devrait se réduire.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 20 000
+<!-- tableau id=p045-t196 pages=45 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 20 000 |
+<!-- /tableau -->
 
 ### Prélèvements sur le produit des jeux dans les casinos (ligne 1786)
 
@@ -1412,9 +1418,11 @@ Le montant révisé pour 2008 dans le présent PLF s’élève à 0,95 Md€, so
 
 L’estimation proposée pour 2009 s’élève à 0,96 Md€ en légère hausse de 1% par rapport au révisé pour 2008.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 10 000
+<!-- tableau id=p045-t542 pages=45 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 10 000 |
+<!-- /tableau -->
 
 ### Prélèvement sur le produit brut des paris hippiques (ligne 1787)
 
@@ -1435,9 +1443,11 @@ Le montant révisé pour 2008 dans le présent PLF s’élève à 0,72 Md€, so
 
 Pour 2009, il est fait l’hypothèse d’une croissance modérée de l’ordre de 2% qui porte la prévision de recettes à 0,72 Md€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 14 000
+<!-- tableau id=p046-t168 pages=46 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 14 000 |
+<!-- /tableau -->
 
 <!-- p. 48 -->
 
@@ -2050,9 +2060,11 @@ Les prévisions retenues pour 2009 (soit 60 M€) sont directement assises sur l
 <!-- p. 67 -->
 <!-- entete-page: PLF2009 PRODUITS DU DOMAINE DE L’ÉTAT Voies et Moyens I Recettes non fiscales 67 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 15 000
+<!-- tableau id=p067-t145 pages=67 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 15 000 |
+<!-- /tableau -->
 
 ### Autres produits de cessions d’actifs (ligne 2212)
 
@@ -2117,9 +2129,11 @@ Cette nouvelle ligne, correspondant à une fraction importante de l’ancienne l
 
 Le produit de cette ligne évolue comme le volume des émissions des impôts locaux dont le dynamisme permet de revoir à la hausse les recettes prévues pour 2008 à 3 656 M€ et d’estimer la recette 2009 à 3 868 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 212 000
+<!-- tableau id=p069-t247 pages=69 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 212 000 |
+<!-- /tableau -->
 
 ### Autres frais d’assiette et de recouvrement (ligne 2303)
 
@@ -2227,9 +2241,11 @@ Au total, la prévision pour 2009 s’établit à 699 M€.
 <!-- p. 72 -->
 <!-- entete-page: 72 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2009 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 438 000
+<!-- tableau id=p072-t119 pages=72 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 438 000 |
+<!-- /tableau -->
 
 ### Intérêts des prêts du fonds de développement économique et social (ligne 2402)
 
@@ -2266,9 +2282,11 @@ La prévision pour 2008 s’élève à 191 M€, en baisse par rapport à la LFI
 <!-- p. 73 -->
 <!-- entete-page: PLF2009 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Voies et Moyens I Recettes non fiscales 73 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 8 000
+<!-- tableau id=p073-t119 pages=73 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 8 000 |
+<!-- /tableau -->
 
 ### Autres avances remboursables sous conditions (ligne 2412)
 
@@ -2320,9 +2338,11 @@ Pour 2009, il est fait l’hypothèse d’un montant de recettes hors amendes fo
 
 La prévision totale sur la ligne 2401 s’élève donc à 700 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 20 000
+<!-- tableau id=p074-t772 pages=74 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 20 000 |
+<!-- /tableau -->
 
 <!-- p. 75 -->
 <!-- entete-page: PLF2009 AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES Voies et Moyens I Recettes non fiscales 75 -->
@@ -2563,9 +2583,11 @@ L’évaluation pour 2008 est revue à 188 M€, contre une estimation initiale 
 
 Pour 2009, la recette est évaluée en hausse légère à 200 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 12 000
+<!-- tableau id=p080-t261 pages=80 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 12 000 |
+<!-- /tableau -->
 
 <!-- p. 82 -->
 
@@ -2796,9 +2818,11 @@ Jusqu’en 2007, ces crédits étaient inscrits sur l’action 1 de ce programme
 
 Le montant de la DDEC s’élève à 328,666 millions €, soit le montant ouvert en LFI 2008. Cette dotation, qui est habituellement indexée sur le taux d’évolution de la formation brute de capital fixe des administrations publiques, n’est pas actualisée en 2009 à titre exceptionnel et est simplement reconduite au niveau qui était le sien en 2008
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 1 000
+<!-- tableau id=p088-t736 pages=88 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 1 000 |
+<!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: PLF2009 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 89 -->
@@ -2932,9 +2956,11 @@ PRÉVISIONS DU PRÉLÈVEMENT POUR 2010 ET 2011
 |  | 18,9 | 19,3 |
 <!-- /tableau -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 186 000
+<!-- tableau id=p092-t381 pages=92 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 186 000 |
+<!-- /tableau -->
 
 <!-- p. 94 -->
 

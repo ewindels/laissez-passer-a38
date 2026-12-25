@@ -1655,9 +1655,11 @@ Dans le cadre du présent PLF, la prévision 2010 est légèrement revue à la h
 
 En 2010, le produit des jeux exploités par la Française des jeux devrait croître de +2,1% pour s’établir à 1,9 Md€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 38 727
+<!-- tableau id=p051-t206 pages=51 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 38 727 |
+<!-- /tableau -->
 
 ### Prélèvements sur le produit des jeux dans les casinos (ligne 1786)
 
@@ -1675,9 +1677,11 @@ Dans le cadre du présent PLF, la prévision intègre une diminution de 5% du pr
 
 En 2011, il est fait l’hypothèse d’une stabilité du produit brut des jeux entre 2010 et 2011. La prévision intègre, par ailleurs, le contrecoup positif de la mesure de découplage de l’assiette (+0,04 Md€). La recette serait ainsi de 0,71 Md€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 40 000
+<!-- tableau id=p051-t518 pages=51 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 40 000 |
+<!-- /tableau -->
 
 ### Prélèvement sur le produit brut des paris hippiques (ligne 1787)
 
@@ -1696,9 +1700,11 @@ Pour 2011, les recettes s’établiraient à 0,53 Md€, en baisse par rapport �
 <!-- p. 52 -->
 <!-- entete-page: 52 Recettes fiscales Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2011 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -75 233
+<!-- tableau id=p052-t114 pages=52 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -75 233 |
+<!-- /tableau -->
 
 ### Prélèvement sur les paris sportifs (ligne 1788)
 
@@ -2495,9 +2501,11 @@ L’évaluation pour 2010 est révisée à la hausse (à 39 M€, contre 30 M€
 
 Le montant prévisionnel retenu pour 2011 (60 M€) s’inscrit en hausse sur une hypothèse de reprise du programme des cessions, en corrélation avec la reprise escomptée du marché immobilier.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 21 000
+<!-- tableau id=p076-t661 pages=76 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 21 000 |
+<!-- /tableau -->
 
 ### Autres produits de cessions d’actifs (ligne 2212)
 
@@ -2540,9 +2548,11 @@ Le montant des recettes non fiscales reporté en ligne 2301 découle directement
 
 Ainsi, l’estimation des recettes de la ligne 2301 est réévaluée à 437 M€ (contre 337 M€ en LFI). Pour 2011, le montant prévu est de 463 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 26 000
+<!-- tableau id=p078-t691 pages=78 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 26 000 |
+<!-- /tableau -->
 
 ### Frais d’assiette et de recouvrement des impôts sur rôle établis au profit des collectivités territoriales (ligne 2302)
 
@@ -2594,9 +2604,11 @@ La ligne 2399 accueille également les produits issus des attributions de tonnag
 
 Le dynamisme observé en 2009, qui se poursuit sur les premiers mois d’exécution de l’année sur cette ligne de recettes, conduit à réviser en hausse à 14 M€ (contre 10 M€ en LFI) le produit attendu pour 2010 et à porter le montant pour 2011 à 20 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 6 000
+<!-- tableau id=p080-t383 pages=80 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 6 000 |
+<!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: PLF2011 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Voies et Moyens I Recettes non fiscales 81 -->
@@ -2666,9 +2678,11 @@ A titre d’illustration ces opérations se répartissent actuellement entre les
 
 La prévision pour 2010 est révisée à la hausse à 30 M€ (contre 25 M€ en LFI) et portée à 31 M€ pour 2011.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 1 000
+<!-- tableau id=p082-t556 pages=82 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 1 000 |
+<!-- /tableau -->
 
 ### Intérêts des autres prêts et avances (ligne 2409)
 
@@ -2681,9 +2695,11 @@ Pour tenir compte de l’évolution constatée ou attendue du niveau des encours
 <!-- p. 83 -->
 <!-- entete-page: PLF2011 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Voies et Moyens I Recettes non fiscales 83 -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -170 000
+<!-- tableau id=p083-t119 pages=83 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -170 000 |
+<!-- /tableau -->
 
 ### Avances remboursables sous conditions consenties à l’aviation civile (ligne 2411)
 
@@ -2873,9 +2889,11 @@ En raison de l’important risque de taux porté par la procédure de stabilisat
 
 L’évaluation du reversement prévu en LFI pour 2010 est revue à la hausse du fait d’une collecte de primes d’assurance crédit meilleure que prévue. Pour 2011, une prévision prudente à 600 M€ a été retenue.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -250 000
+<!-- tableau id=p089-t305 pages=89 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -250 000 |
+<!-- /tableau -->
 
 ### Prélèvements sur les fonds d’épargne gérés par la Caisse des Dépôts et Consignations (ligne 2603)
 
@@ -2883,9 +2901,11 @@ La Caisse des Dépôts et Consignations (CDC) gère, pour le compte de l’État
 
 L’État prélève le résultat, après abondement des fonds de réserve, des fonds d’épargne. Pour 2010, les résultats des fonds d’épargne conduisent à un prélèvement d’un montant révisé à 742 M€, contre une absence de prélèvement prévue en LFI. En 2011, le prélèvement sur les fonds d’épargne s’élèverait à 1 230 M€. Cette évaluation est la résultante de trois éléments : (i) les dernières prévisions de la CDC en date de juin (ii) des hypothèses d’éléments non-récurrents et (iii) des hypothèses de dotation en fonds propres.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 488 000
+<!-- tableau id=p089-t556 pages=89 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 488 000 |
+<!-- /tableau -->
 
 ### Divers produits de la rémunération de la garantie de l’Etat (ligne 2604)
 
@@ -2988,9 +3008,11 @@ Le secteur des prestations sociales est particulièrement concerné par ce méca
 
 La prévision pour 2010 est maintenue à son montant de 42 M€ prévu en LFI et portée à 43 M€ pour 2011.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 1 000
+<!-- tableau id=p092-t367 pages=92 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 1 000 |
+<!-- /tableau -->
 
 ### Recouvrements après admission en non-valeur (ligne 2621)
 
@@ -3084,9 +3106,11 @@ Par voie de conséquence, l’évaluation de cette ligne de recettes non fiscale
 
 En l’absence de recette exceptionnelle connue, le montant de la prévision pour 2011 est fixé à 160 M€.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -983 000
+<!-- tableau id=p095-t277 pages=95 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -983 000 |
+<!-- /tableau -->
 
 <!-- p. 96 -->
 
@@ -3297,9 +3321,11 @@ La loi du 27 décembre 1994 portant statut fiscal de la Corse a institué un pr�
 
 Le montant de ce prélèvement est évalué à 40,173 millions € en PLF 2011 en fonction des prévisions d’exécution.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -1 007
+<!-- tableau id=p102-t180 pages=102 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -1 007 |
+<!-- /tableau -->
 
 ### Compensation de la suppression de la part salaire de la taxe professionnelle (ligne 3110)
 
@@ -3415,9 +3441,11 @@ Le plan de relance adopté en LFR 2009 comportait une mesure de remboursement an
 
 Ce prélèvement exceptionnel disparaît dans le PLF 2011.
 
-En milliers d'euros
-
-Effet de l'évolution spontanée -140 000
+<!-- tableau id=p105-t330 pages=105 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | -140 000 |
+<!-- /tableau -->
 
 ### Compensation relais de la réforme de la taxe professionnelle (ligne 3120)
 
@@ -3596,9 +3624,11 @@ Ventilation du prélèvement pour 2011
 | Prélèvement total | 18 235 |
 <!-- /tableau -->
 
-En milliers d'euros
-
-Effet de l'évolution spontanée 346 521
+<!-- tableau id=p109-t717 pages=109 -->
+|  | En milliers d'euros |
+| --- | --- |
+| Effet de l'évolution spontanée | 346 521 |
+<!-- /tableau -->
 
 <!-- p. 110 -->
 

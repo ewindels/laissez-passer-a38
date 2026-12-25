@@ -899,9 +899,11 @@ taux est fixé à 4% au titre de l’année civile 2013, puis à 6%. La créance
 
 #### Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues : 01
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 70 000
+<!-- tableau id=p032-t695 pages=32 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 70 000 |
+<!-- /tableau -->
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2015 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens I Recettes fiscales 33 -->
@@ -1242,9 +1244,11 @@ Impôt sur les sociétés : 03
 
 #### Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues : 02
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 0
+<!-- tableau id=p042-t408 pages=42 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 0 |
+<!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2015 CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS Voies et Moyens I Recettes fiscales 43 -->
@@ -1277,9 +1281,11 @@ Dans le cadre du présent PLF, la prévision révisée modifie faiblement le mon
 
 Une hypothèse d’évolution spontanée de + 0,7 % est prise en compte dans le présent PLF, ce qui établit la prévision de CSB nette pour 2015 à 0,94 M€.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée de la CSB brute 36 000
+<!-- tableau id=p043-t704 pages=43 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée de la CSB brute | 36 000 |
+<!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Recettes fiscales Voies et Moyens I CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS PLF 2015 -->
@@ -1772,9 +1778,11 @@ Dans le cadre du présent PLF, cette prévision est révisée à la baisse par r
 
 En 2015, l’impôt de solidarité sur la fortune s’établirait à 5,1 Md€. Cette évaluation est fondée sur une évolution spontanée de 2,0%, traduisant l’évolution prévisionnelle des marchés financiers et des prix de l’immobilier. La prévision intègre par ailleurs la reprise en base des recettes attendues pour 2014 au titre de l’action du service de traitement des déclarations rectificatives, le nombre de dossiers encore en stock permettant d’escompter un maintien de ces recettes en 2015.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 100 000
+<!-- tableau id=p058-t239 pages=58 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 100 000 |
+<!-- /tableau -->
 
 ### Taxe sur les locaux à usage de bureaux, les locaux commerciaux et de stockage (ligne 1407)
 
@@ -2116,9 +2124,11 @@ Dans le cadre du présent PLF, elle est révisée à 0,35 Md€ au regard des en
 
 En 2015, une prévision de 0,36 Md€ a été retenue, soit une évolution spontanée proche de l’évolution prévue du PIB valeur en 2015.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 6 318
+<!-- tableau id=p066-t430 pages=66 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 6 318 |
+<!-- /tableau -->
 
 ### Prélèvement sur les sommes versées par les organismes d’assurances et assimilés à raison des contrats d’assurances en cas de décès (ligne 1714)
 
@@ -2323,9 +2333,11 @@ Dans le cadre du présent PLF, la prévision intègre, au regard des encaissemen
 
 Pour 2015, il est fait l’hypothèse d’une diminution du produit brut des jeux dans les casinos de 3,3 %, ce qui porterait le prélèvement fiscal à 0,68 Md€.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -23 000
+<!-- tableau id=p070-t393 pages=70 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -23 000 |
+<!-- /tableau -->
 
 ### Prélèvement sur le produit brut des paris hippiques (ligne 1787)
 
@@ -2845,51 +2857,67 @@ Prime pour l’emploi : 01
 
 #### Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues : 01
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 70 000
+<!-- tableau id=p085-t152 pages=85 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 70 000 |
+<!-- /tableau -->
 
 #### Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues : 02
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 0
+<!-- tableau id=p085-t197 pages=85 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 0 |
+<!-- /tableau -->
 
 #### Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues : 03
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 847 025
+<!-- tableau id=p085-t253 pages=85 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 847 025 |
+<!-- /tableau -->
 
 #### Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues : 04
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 0
+<!-- tableau id=p085-t298 pages=85 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 0 |
+<!-- /tableau -->
 
 #### Enregistrement, timbre, autres contributions et taxes directes - Dégrèvements et restitution de sommes indûment perçues : 05
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -1 000
+<!-- tableau id=p085-t355 pages=85 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -1 000 |
+<!-- /tableau -->
 
 #### Autres remboursements et dégrèvements liés à la gestion des produits de l’État : 06
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 0
+<!-- tableau id=p085-t400 pages=85 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 0 |
+<!-- /tableau -->
 
 #### Autres remboursements et dégrèvements liés à la gestion des produits de l’État- Admissions en non valeur- Créances liées aux impôts : 07
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 0
+<!-- tableau id=p085-t456 pages=85 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 0 |
+<!-- /tableau -->
 
 #### Autres remboursements et dégrèvements liés à la gestion des produits de l’État- Dations en paiement, intérêts moratoires, remises de débets : 08
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 242 000
+<!-- tableau id=p085-t513 pages=85 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 242 000 |
+<!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX PLF 2015 -->
@@ -3147,9 +3175,11 @@ La prévision pour 2014 s’établit à 205 M€, contre 237 M€ en loi de fina
 
 Pour 2015, sur la base du résultat attendu en 2014, le montant prévisionnel de la contribution de la Caisse des dépôts et consignations représentative de l’impôt sur les sociétés s’établit à 394 M€.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 189 000
+<!-- tableau id=p093-t452 pages=93 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 189 000 |
+<!-- /tableau -->
 
 ### Produits des participations de l’État dans des entreprises non financières et bénéfices des établissements publics non financiers (ligne 2116)
 
@@ -3161,9 +3191,11 @@ Pour 2015, la prévision de recettes sur cette ligne s’établit à 3 486 M€,
 
 Il est fait également l’hypothèse qu’aucun versement de dividendes ne se fait sous forme de titres.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -459 048
+<!-- tableau id=p093-t750 pages=93 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -459 048 |
+<!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L’ÉTAT PLF 2015 -->
@@ -3203,9 +3235,11 @@ Le montant des recettes attendues au titre de 2014 est revu à la hausse. Elle s
 
 La prévision pour 2015 s’établit à 119 M€, au vu des exécutions des années passées.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -91 000
+<!-- tableau id=p095-t168 pages=95 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -91 000 |
+<!-- /tableau -->
 
 ### Revenus du domaine privé (ligne 2203)
 
@@ -3238,9 +3272,11 @@ Le montant des recettes attendues au titre de 2014, initialement prévu à 250 M
 
 La prévision pour cette ligne s’établit à 240 M€ en 2015, du fait de la légère baisse anticipée du produit de la part variable des redevances acquittée par les opérateurs de télécommunications dans un contexte de concurrence sur les prix sur un marché mature.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -12 000
+<!-- tableau id=p096-t164 pages=96 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -12 000 |
+<!-- /tableau -->
 
 ### Paiement par les administrations de leurs loyers budgétaires (ligne 2209)
 
@@ -3258,9 +3294,11 @@ Depuis 2010, le dispositif est généralisé à tous les immeubles majoritaireme
 
 La prévision de LFI de 1165 M€ pour 2014 est maintenue. La prévision pour 2015 est fixée à 1 133 M€, au vu des exécutions des années passées.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -32 299
+<!-- tableau id=p096-t545 pages=96 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -32 299 |
+<!-- /tableau -->
 
 ### Produit de la cession d’éléments du patrimoine immobilier de l’État (ligne 2211)
 
@@ -3277,9 +3315,11 @@ L’évaluation pour 2014 est maintenue au niveau de la LFI à 88 M€.
 
 Le montant prévisionnel retenu pour 2015 de 108 M€ correspond à la fraction des produits de cessions  sujette à reversement en RNF au titre du désendettement de l’État (Programme 721). Les recettes brutes de cessions d’éléments de patrimoine immobilier sont estimées à près de 512 M€ en 2015 en tenant compte des prévisions de cessions faites par chacun des ministères.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 20 360
+<!-- tableau id=p097-t180 pages=97 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 20 360 |
+<!-- /tableau -->
 
 ### Autres produits de cessions d’actifs (ligne 2212)
 
@@ -3295,9 +3335,11 @@ Le montant des recettes attendues au titre de 2014 est maintenu au niveau de la 
 
 La prévision pour 2015 est fixée à 15 M€, au vu des exécutions des années passées.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -6 000
+<!-- tableau id=p097-t540 pages=97 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -6 000 |
+<!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Recettes non fiscales Voies et Moyens I PRODUITS DE LA VENTE DE BIENS ET SERVICES PLF 2015 -->
@@ -3326,9 +3368,11 @@ Pour 2014, l’estimation des recettes de la ligne 2301 est révisée à 466 M�
 
 Pour 2015, le montant des remboursements prévu est fixé à 506 M€ à partir des estimations de la Commission, qui fait l’hypothèse d’une reprise des échanges commerciaux.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 40 000
+<!-- tableau id=p098-t734 pages=98 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 40 000 |
+<!-- /tableau -->
 
 <!-- p. 99 -->
 <!-- entete-page: PLF2015 PRODUITS DE LA VENTE DE BIENS ET SERVICES Voies et Moyens I Recettes non fiscales 99 -->
@@ -3343,9 +3387,11 @@ La prévision de recettes sur cette ligne est maintenue au niveau de la LFI pour
 
 En 2015, le montant prévisionnel est fixé à 517 M€, au vu de l’évolution de la ligne lors des dernières années.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 10 000
+<!-- tableau id=p099-t329 pages=99 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 10 000 |
+<!-- /tableau -->
 
 ### Rémunération des prestations assurées par les services du Trésor Public au titre de la collecte de l’épargne (ligne 2304)
 
@@ -3418,9 +3464,11 @@ Pour 2014, il est prévu une recette sur cette ligne de 172 M€, contre 589 M�
 
 Pour 2015, la prévision s’élève à 623 M€. La hausse par rapport à 2014 s’explique principalement par  la programmation en 2015 de l’opération de refinancement mentionnée ci-dessus ainsi que de l’opération de refinancement des créances argentines.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 451 260
+<!-- tableau id=p102-t291 pages=102 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 451 260 |
+<!-- /tableau -->
 
 ### Intérêts des prêts du fonds de développement économique et social (ligne 2402)
 
@@ -3428,9 +3476,11 @@ Cette ligne enregistre des produits d’intérêts relatifs à des prêts partic
 
 En 2014, les intérêts sur les prêts du FDES sont révisés à 5 M€ (contre 2 M€ en LFI) et la prévision pour 2015 s’établit à 4 M€.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -1 470
+<!-- tableau id=p102-t462 pages=102 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -1 470 |
+<!-- /tableau -->
 
 ### Intérêts des avances à divers services de l’État ou organismes gérant des services publics (ligne 2403)
 
@@ -3442,9 +3492,11 @@ Le montant prévisionnel de la recette s’établit à 39 M€ pour 2014, contre
 
 Pour 2015, le montant prévisionnel s’élèverait à 44 M€.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 5 000
+<!-- tableau id=p102-t735 pages=102 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 5 000 |
+<!-- /tableau -->
 
 <!-- p. 103 -->
 <!-- entete-page: PLF2015 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Voies et Moyens I Recettes non fiscales 103 -->
@@ -3562,9 +3614,11 @@ Le produit de cette ligne intègre en 2014 le reversement par l’Agence de gest
 
 Le montant des recettes attendues au titre de 2014 est maintenu au niveau de la LFI (423 M€). Ce montant est porté à 330 M€ pour 2015, la baisse s’expliquant principalement par le contrecoup du versement exceptionnel de l’AGRASC en 2014.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -93 000
+<!-- tableau id=p107-t178 pages=107 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -93 000 |
+<!-- /tableau -->
 
 ### Frais de poursuite (ligne 2510)
 
@@ -3642,9 +3696,11 @@ Le montant prévisionnel du prélèvement de 2014 est maintenu au niveau de la L
 
 ##### Le montant prévisionnel du reversement de la COFACE en 2014 s’établit à 700 M€, en hausse par rapport au montant inscrit en LFI 2014 (500 M€). Pour 2015, la prévision de reversement s’établit à 500 M€.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -200 000
+<!-- tableau id=p110-t303 pages=110 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -200 000 |
+<!-- /tableau -->
 
 ### Prélèvements sur les fonds d’épargne gérés par la Caisse des Dépôts et Consignations (ligne 2603)
 
@@ -3656,9 +3712,11 @@ La prévision de LFI (1 100 M€) a été révisée à la baisse de 0,5 Md€ lo
 
 Pour 2015, la prévision du prélèvement sur les fonds d’épargne s’établit à 758 M€.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 25 000
+<!-- tableau id=p110-t611 pages=110 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 25 000 |
+<!-- /tableau -->
 
 ### Divers produits de la rémunération de la garantie de l’État (ligne 2604)
 
@@ -3685,9 +3743,11 @@ Cette ligne de produits intègre des recettes issues d’une part de la délivra
 
 La prévision de LFI de 165 M€ pour 2014 est maintenue. La prévision pour 2015 est fixée à 170 M€.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 5 000
+<!-- tableau id=p111-t356 pages=111 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 5 000 |
+<!-- /tableau -->
 
 ### Redevances et divers produits pour frais de contrôle et de gestion (ligne 2612)
 
@@ -3820,9 +3880,11 @@ La prévision de recettes accidentelles est fixée pour 2015 à un montant de 21
 <!-- p. 116 -->
 <!-- entete-page: 116 Recettes non fiscales Voies et Moyens I DIVERS PLF 2015 -->
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -65 000
+<!-- tableau id=p116-t114 pages=116 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -65 000 |
+<!-- /tableau -->
 
 ### Produits divers (ligne 2698)
 
@@ -3963,9 +4025,11 @@ En effet, les dépenses réelles d'investissement prises en considération pour 
 
 - les collectivités (autres que les CC et CA) qui se sont engagées en 2009 et 2010 à accroître leurs dépenses d’investissement dans le cadre du dispositif de versement accéléré du FCTVA au titre du plan de relance pour l’économie et qui ont respecté leur engagement perçoivent, quant à elles, le FCTVA l’année suivant celle de la réalisation de la dépense. Le poids de cette exception est d’autant plus important que les dépenses d’investissement de ces collectivités représentent plus des deux tiers de l’ensemble des dépenses éligibles au FCTVA.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 166 000
+<!-- tableau id=p122-t266 pages=122 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 166 000 |
+<!-- /tableau -->
 
 ### Prélèvement sur les recettes de l’État au titre de la compensation d’exonérations relatives à la fiscalité locale (ligne 3107)
 
@@ -4000,9 +4064,11 @@ Le révisé 2014 s’établit au même montant que la LFI. Le montant ouvert en 
 
 - exonération dans les zones de redynamisation urbaine.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -12 954
+<!-- tableau id=p123-t145 pages=123 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -12 954 |
+<!-- /tableau -->
 
 ### Dotation élu local (ligne 3108)
 
@@ -4051,9 +4117,11 @@ En 2011 et  2012, ce fonds n’avait pas reçu d’abondement supplémentaire. I
 
 Le révisé 2014 s’établit au même montant que la LFI. Au titre du PLF 2015, il est prévu un montant de 5 M€ afin de tenir compte des consommations constatées les années précédentes.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -5 000
+<!-- tableau id=p124-t708 pages=124 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -5 000 |
+<!-- /tableau -->
 
 <!-- p. 125 -->
 <!-- entete-page: PLF2015 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 125 -->
@@ -4117,9 +4185,11 @@ Les composantes de ces dotations concernées par les ajustements sont celles rel
 
 - exonération dans les zones de redynamisation urbaine.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -111 099
+<!-- tableau id=p126-t460 pages=126 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -111 099 |
+<!-- /tableau -->
 
 ### Dotation de garantie des reversements des fonds départementaux de taxe professionnelle (ligne 3124)
 
@@ -4136,9 +4206,11 @@ La dotation unique des compensations spécifiques à la taxe professionnelle (DU
 
 Dans le PLF 2015, le montant de cette dotation s’élève à 167 M€. Ce montant tient compte de l’évolution spontanée des dotations de compensation d’exonération de la fiscalité directe locale d’une part (ligne 3107), et de l’autre des ajustements nécessaires à satisfaire l’objectif global de réduction de 3,67 Md€ des concours financiers de l’État aux collectivités territoriales  par rapport à la LFI 2014.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -124 333
+<!-- tableau id=p127-t276 pages=127 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -124 333 |
+<!-- /tableau -->
 
 ### Dotation de compensation des produits syndicaux fiscalisés (ligne 3128)
 
@@ -4146,9 +4218,11 @@ L’article 21 de la loi n° 2011-900 de finances rectificative pour 2011 crée,
 
 En PLF 2015 il n’est pas prévu d’enveloppe pour la DCPSF.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -1 374
+<!-- tableau id=p127-t559 pages=127 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -1 374 |
+<!-- /tableau -->
 
 ### Dotation de garantie des reversements des fonds départementaux de taxe professionnelle (complément au titre de 2011) (ligne 3129)
 
@@ -4179,9 +4253,11 @@ Cette dotation a été créée à titre exceptionnel par la  LFI 2014 afin de co
 
 La dotation exceptionnelle de correction des calculs de la dotation de compensation de la réforme de la taxe professionnelle et du prélèvement ou du reversement des fonds nationaux de garantie individuelle des ressources a donc été instaurée pour la seule année 2014, pour corriger les pertes de ressources subies en 2011 et 2012. Le montant révisé de ce PSR est de 22,5 M€, et se trouve logiquement ramené à 0 en PLF 2015.
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée -22 500
+<!-- tableau id=p128-t681 pages=128 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -22 500 |
+<!-- /tableau -->
 
 <!-- p. 129 -->
 <!-- entete-page: PLF2015 PRÉLÈVEMENT SUR LES RECETTES DE L’ÉTAT AU PROFIT DE L’UNION EUROPÉENNE Voies et Moyens I Prélèvements sur les recettes de l'État 129 -->
@@ -4248,9 +4324,11 @@ Ventilation du prélèvement pour 2015
 | Prélèvement total | 21 042 |
 <!-- /tableau -->
 
-(en milliers d'euros)
-
-Effet de l'évolution spontanée 817 913
+<!-- tableau id=p130-t583 pages=130 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 817 913 |
+<!-- /tableau -->
 
 <!-- p. 132 -->
 
