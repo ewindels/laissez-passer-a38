@@ -12250,21 +12250,18 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 #### ÉLÉMENTS SALARIAUX
 
-<!-- tableau id=p326-t661 pages=326 -->
+<!-- tableau id=p326-t661 pages=326-327 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
-| --- | --- |
-| Socle Exécution 2008 retraitée Exécution 2008 hors CAS Pensions Changements de périmètre du programme 2009/2008 Débasage/rebasage dépenses non reconductibles | 616,8 637,5 -19,9 -0,7 |
-| › Impact du schéma d'emplois EAP schéma d'emplois 2008 Schéma d'emplois 2009 | -2,5 1,7 -4,1 |
-<!-- /tableau -->
-
-<!-- p. 327 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 327 -->
-
-<!-- tableau id=p327-t113 pages=327 -->
 |  | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
 | --- | --- | --- |
+|  | Socle Exécution 2008 retraitée | 616,8 |
+| › | Exécution 2008 hors CAS Pensions | 637,5 |
+| › | Changements de périmètre du programme 2009/2008 | -19,9 |
+| › | Débasage/rebasage dépenses non reconductibles | -0,7 |
+|  | Impact du schéma d'emplois | -2,5 |
+| › | EAP schéma d'emplois 2008 | 1,7 |
+| › | Schéma d'emplois 2009 | -4,1 |
 | Mesures catégorielles |  | 1,9 |
 |  | Mesures générales | 2,9 |
 | › | EAP augmentation du point d'indice 2008 | 1,8 |
@@ -12277,6 +12274,9 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Autres |  | -0,4 |
 | Total |  | 620,6 |
 <!-- /tableau -->
+
+<!-- p. 327 -->
+<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 327 -->
 
 En 2009, le montant des dépenses de personnel hors CAS pensions s’est élevé à 620,65 M€, pour une dotation prévue en LFI 2009 de 638 ,72 M€, soit une sous-exécution de 18,08 M€. Les principaux facteurs d'évolution de la masse salariale en 2009 permettent d'expliquer l'exécution des crédits de titre 2 hors CAS pensions par :
 

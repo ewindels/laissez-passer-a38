@@ -5592,37 +5592,28 @@ Le montant de la contribution employeur du programme 124 au compte d’affectati
 
 ### ÉLÉMENTS SALARIAUX
 
-<!-- tableau id=p177-t712 pages=177 -->
-Principaux facteurs d’évolution de la masse salariale hors CAS Pensions  (en millions d’euros)
-
-|  |  |
-| --- | --- |
-| Socle Exécution 2014 retraitée | 521,8 |
-| Exécution 2014 hors CAS Pensions | 526,3 |
-| Impact des mesures de transferts et de périmètre 2015 / 2014 | -0,2 |
-| Débasage de dépenses au profil atypique | -4,4 |
-| GIPA | -0,9 |
-| Indemnisation des jours de CET | -3,4 |
-| Mesures de restructurations | -0,4 |
-| Autres | 0,3 |
-<!-- /tableau -->
-
-<!-- p. 178 -->
-<!-- entete-page: 178 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
-
-<!-- tableau id=p178-t118 pages=178 -->
+<!-- tableau id=p177-t712 pages=177-178 -->
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) |  |
 | --- | --- |
+| Socle Exécution 2014 retraitée | 521,8 |
+| › Exécution 2014 hors CAS Pensions | 526,3 |
+| › Impact des mesures de transferts et de périmètre 2015 / 2014 | -0,2 |
+| › Débasage de dépenses au profil atypique | -4,4 |
+| › GIPA | -0,9 |
+| › Indemnisation des jours de CET | -3,4 |
+| › Mesures de restructurations | -0,4 |
+| › Autres | 0,3 |
 | Impact du schéma d'emplois | -7 |
 | › EAP schéma d'emplois 2014 | -3 |
 | › Schéma d'emplois 2015 | -4,1 |
 | Mesures catégorielles | 1,5 |
 | Mesures générales | 0,7 |
-| Rebasage de la GIPA | 0,7 |
-| Variation du point de la fonction publique |  |
-| Mesures bas salaires GVT solde | 2,2 |
-| GVT positif | 8,8 |
-| GVT négatif | -6,6 |
+| › Rebasage de la GIPA | 0,7 |
+| › Variation du point de la fonction publique |  |
+| › Mesures bas salaires |  |
+| GVT solde | 2,2 |
+| › GVT positif | 8,8 |
+| › GVT négatif | -6,6 |
 | Rebasage de dépenses au profil atypique – hors GIPA | 8,4 |
 | › Indemnisation des jours de CET | 3,9 |
 | › Mesures de restructurations |  |
@@ -5632,6 +5623,9 @@ Principaux facteurs d’évolution de la masse salariale hors CAS Pensions  (en 
 | › Autres | -7,3 |
 | Total | 520 |
 <!-- /tableau -->
+
+<!-- p. 178 -->
+<!-- entete-page: 178 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les 4,5 M€ inscrits sur la ligne « Autres » du poste « Rebasage de dépenses au profil atypique - hors GIPA » correspondent aux montants de l’indemnité de départ volontaire, à l’indemnité différentielle temporaire servie aux agents appartenant à certains corps dans les directions départementales interministérielles (DDI), aux versements indemnitaires non reconductibles effectués en fin d’année au bénéfice des agents du ministère, et enfin à la rémunération des apprentis recrutés dans le cadre du développement de l’apprentissage dans la fonction publique.
 

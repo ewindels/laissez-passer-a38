@@ -3609,27 +3609,33 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 ### ÉLÉMENTS SALARIAUX
 
-<!-- tableau id=p107-t594 pages=107 -->
+<!-- tableau id=p107-t594 pages=107-108 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › Socle Exécution 2007 retraitée Exécution 2007 hors CAS Pensions Changements de périmètre du programme 2008/2007 Débasage/rebasage dépenses non reconductibles › Impact du schéma d'emplois EAP schéma d'emplois 2007 Schéma d'emplois 2008 | (en millions d’euros) › 65,8 102,5 0 -36,7 › -0,8 0 -0,8 |
-| --- | --- |
-| Mesures catégorielles | 2,2 |
-| Mesures générales EAP augmentation du point d'indice 2007 Augmentation du point d'indice en 2008 GIPA Mesures bas salaires | 0,3 0 0,3 0 0 |
-<!-- /tableau -->
-
-<!-- p. 108 -->
-<!-- entete-page: 108 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
-
-<!-- tableau id=p108-t113 pages=108 -->
 |  | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
 | --- | --- | --- |
+|  | Socle Exécution 2007 retraitée | 65,8 |
+| › | Exécution 2007 hors CAS Pensions | 102,5 |
+| › | Changements de périmètre du programme 2008/2007 | 0 |
+| › | Débasage/rebasage dépenses non reconductibles | -36,7 |
+|  | Impact du schéma d'emplois | -0,8 |
+| › | EAP schéma d'emplois 2007 | 0 |
+| › | Schéma d'emplois 2008 | -0,8 |
+| Mesures catégorielles |  | 2,2 |
+|  | Mesures générales | 0,3 |
+| › | EAP augmentation du point d'indice 2007 | 0 |
+| › | Augmentation du point d'indice en 2008 | 0,3 |
+| › | GIPA | 0 |
+| › | Mesures bas salaires | 0 |
 |  | GVT solde | -0,3 |
 | › | GVT positif | 0,4 |
 | › | GVT négatif | -0,6 |
 | Autres |  | -12 |
 | Total |  | 55,2 |
 <!-- /tableau -->
+
+<!-- p. 108 -->
+<!-- entete-page: 108 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### MESURES GÉNÉRALES
 
@@ -4828,27 +4834,33 @@ Les changements de périmètre 2008 (+310 ETPT en provenance de l’outre-mer et
 
 ### ÉLÉMENTS SALARIAUX
 
-<!-- tableau id=p138-t619 pages=138 -->
+<!-- tableau id=p138-t619 pages=138-139 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › Socle Exécution 2007 retraitée Exécution 2007 hors CAS Pensions Changements de périmètre du programme 2008/2007 Débasage/rebasage dépenses non reconductibles › Impact du schéma d'emplois EAP schéma d'emplois 2007 Schéma d'emplois 2008 | (en millions d’euros) › 177,1 177,1 › 2 0 2 |
-| --- | --- |
-| Mesures catégorielles | 1,9 |
-| Mesures générales EAP augmentation du point d'indice 2007 Augmentation du point d'indice en 2008 GIPA Mesures bas salaires | 1,3 0 0,9 0,2 0,2 |
-<!-- /tableau -->
-
-<!-- p. 139 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 139 -->
-
-<!-- tableau id=p139-t113 pages=139 -->
 |  | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
 | --- | --- | --- |
+|  | Socle Exécution 2007 retraitée | 177,1 |
+| › | Exécution 2007 hors CAS Pensions | 177,1 |
+| › | Changements de périmètre du programme 2008/2007 |  |
+| › | Débasage/rebasage dépenses non reconductibles |  |
+|  | Impact du schéma d'emplois | 2 |
+| › | EAP schéma d'emplois 2007 | 0 |
+| › | Schéma d'emplois 2008 | 2 |
+| Mesures catégorielles |  | 1,9 |
+|  | Mesures générales | 1,3 |
+| › | EAP augmentation du point d'indice 2007 | 0 |
+| › | Augmentation du point d'indice en 2008 | 0,9 |
+| › | GIPA | 0,2 |
+| › | Mesures bas salaires | 0,2 |
 |  | GVT solde | 0,7 |
 | › | GVT positif | 1,8 |
 | › | GVT négatif | -1,1 |
 | Autres |  | 2,8 |
 | Total |  | 185,8 |
 <!-- /tableau -->
+
+<!-- p. 139 -->
+<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 139 -->
 
 ### MESURES GÉNÉRALES
 

@@ -872,33 +872,33 @@ Les effectifs gérants partagent leurs activités entre les agents relevant du p
 
 ### ÉLÉMENTS SALARIAUX
 
-<!-- tableau id=p030-t708 pages=30 -->
+<!-- tableau id=p030-t708 pages=30-31 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale | (en millions d’euros |
-| --- | --- |
-| Socle Exécution 2007 retraitée Exécution 2007 hors CAS Pensions Changements de périmètre du programme 2008/2007 Débasage/rebasage dépenses non reconductibles | 15,1 15,1 |
+|  | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
+| --- | --- | --- |
+|  | Socle Exécution 2007 retraitée | 15,1 |
+| › | Exécution 2007 hors CAS Pensions |  |
+| › | Changements de périmètre du programme 2008/2007 | 15,1 |
+| › | Débasage/rebasage dépenses non reconductibles |  |
+|  | Impact du schéma d'emplois |  |
+| › | EAP schéma d'emplois 2007 |  |
+| › | Schéma d'emplois 2008 |  |
+| Mesures catégorielles |  | 0 |
+|  | Mesures générales | 0,1 |
+| › | EAP augmentation du point d'indice 2007 |  |
+| › | Augmentation du point d'indice en 2008 | 0 |
+| › | GIPA | 0 |
+| › | Mesures bas salaires |  |
+|  | GVT solde | 0,1 |
+| › | GVT positif | 0,1 |
+| › | GVT négatif |  |
+| Autres |  | 0,4 |
+| Total |  | 15,6 |
 <!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 31 -->
-
-<!-- tableau id=p031-t113 pages=31 -->
-|  | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
-| --- | --- | --- |
-| Impact du schéma d'emplois EAP schéma d'emplois 2007 Schéma d'emplois 2008 |  |  |
-| › Mesures catégorielles |  | 0 |
-| › | Mesures générales | 0,1 |
-| ›› | EAP augmentation du point d'indice 2007 |  |
-| ›› | Augmentation du point d'indice en 2008 | 0 |
-| ›› | GIPA | 0 |
-| ›› | Mesures bas salaires |  |
-| › | GVT solde | 0,1 |
-| ›› | GVT positif | 0,1 |
-|  | GVT négatif |  |
-| › Autres |  | 0,4 |
-| Total |  | 15,6 |
-<!-- /tableau -->
 
 ### MESURES GÉNÉRALES
 
@@ -2267,33 +2267,33 @@ Les effectifs gérants partagent leurs activités entre les agents relevant du p
 
 ### ÉLÉMENTS SALARIAUX
 
-<!-- tableau id=p072-t703 pages=72 -->
+<!-- tableau id=p072-t703 pages=72-73 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale | (en millions d’euros |
-| --- | --- |
-| Socle Exécution 2007 retraitée Exécution 2007 hors CAS Pensions Changements de périmètre du programme 2008/2007 Débasage/rebasage dépenses non reconductibles | 10,1 10,1 |
-| Impact du schéma d'emplois EAP schéma d'emplois 2007 Schéma d'emplois 2008 |  |
+|  | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
+| --- | --- | --- |
+|  | Socle Exécution 2007 retraitée | 10,1 |
+| › | Exécution 2007 hors CAS Pensions |  |
+| › | Changements de périmètre du programme 2008/2007 | 10,1 |
+| › | Débasage/rebasage dépenses non reconductibles |  |
+|  | Impact du schéma d'emplois |  |
+| › | EAP schéma d'emplois 2007 |  |
+| › | Schéma d'emplois 2008 |  |
+| Mesures catégorielles |  |  |
+|  | Mesures générales | 0 |
+| › | EAP augmentation du point d'indice 2007 |  |
+| › | Augmentation du point d'indice en 2008 | 0 |
+| › | GIPA | 0 |
+| › | Mesures bas salaires |  |
+|  | GVT solde | 0,1 |
+| › | GVT positif | 0,1 |
+| › | GVT négatif |  |
+| Autres |  | 0,2 |
+| Total |  | 10,4 |
 <!-- /tableau -->
 
 <!-- p. 73 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 73 -->
-
-<!-- tableau id=p073-t113 pages=73 -->
-|  | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
-| --- | --- | --- |
-| Mesures catégorielles |  |  |
-| › | Mesures générales | 0 |
-| ›› | EAP augmentation du point d'indice 2007 |  |
-| ›› | Augmentation du point d'indice en 2008 | 0 |
-| ›› | GIPA | 0 |
-| ›› | Mesures bas salaires |  |
-| › | GVT solde | 0,1 |
-| ›› | GVT positif | 0,1 |
-|  | GVT négatif |  |
-| › Autres |  | 0,2 |
-| Total |  | 10,4 |
-<!-- /tableau -->
 
 ### MESURES GÉNÉRALES
 

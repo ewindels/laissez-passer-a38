@@ -1000,22 +1000,18 @@ Le programme 212 « Soutien de la politique de la défense » compte parmi ses i
 
 ### ÉLÉMENTS SALARIAUX
 
-<!-- tableau id=p038-t667 pages=38 -->
+<!-- tableau id=p038-t667 pages=38-39 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
-| --- | --- |
-| hors CAS Pensions |  |
-| › Socle Exécution 2009 retraitée Exécution 2009 hors CAS Pensions Changements de périmètre du programme 2010/2009 Débasage/rebasage dépenses non reconductibles | 79,1 80,3 -1 -0,1 |
-| › Impact du schéma d'emplois EAP schéma d'emplois de l’année n-1 Schéma d'emplois de l’année n | -6,4 -2,2 -4,1 |
-<!-- /tableau -->
-
-<!-- p. 39 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 39 -->
-
-<!-- tableau id=p039-t113 pages=39 -->
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
+|  | Socle Exécution 2009 retraitée | 79,1 |
+| › | Exécution 2009 hors CAS Pensions | 80,3 |
+| › | Changements de périmètre du programme 2010/2009 | -1 |
+| › | Débasage/rebasage dépenses non reconductibles | -0,1 |
+|  | Impact du schéma d'emplois | -6,4 |
+| › | EAP schéma d'emplois de l’année n-1 | -2,2 |
+| › | Schéma d'emplois de l’année n | -4,1 |
 | Mesures catégorielles |  | 0,8 |
 |  | Mesures générales | 0,5 |
 | › | EAP augmentation du point d'indice de l’année n-1 | 0,3 |
@@ -1028,6 +1024,9 @@ Le programme 212 « Soutien de la politique de la défense » compte parmi ses i
 | Autres |  | -1,9 |
 | Total |  | 71,9 |
 <!-- /tableau -->
+
+<!-- p. 39 -->
+<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 39 -->
 
 <!-- tableau id=p039-t294 pages=39 -->
 | Autres : détails |  |

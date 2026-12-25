@@ -2606,33 +2606,40 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 ##### ÉLÉMENTS SALARIAUX
 
 <!-- tableau id=p080-t118 pages=79-80 -->
-| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |  | (en millions d’euros) | (en millions d’euros) |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Socle Exécution 2010 retraitée |  |  |  |  |  | 28,5 |
-| Exécution 2010 hors CAS Pensions |  |  |  |  |  | 28,5 |
-| Changements de périmètre du programme 2011/2010 |  |  |  |  |  |  |
-| Débasage/rebasage dépenses non reconductibles |  |  |  |  |  |  |
-| › Impact du schéma d'emplois |  |  |  |  |  | -0,4 |
-| EAP schéma d'emplois de l’année n-1 |  |  |  |  |  |  |
-| › Schéma d'emplois de l’année n |  |  |  |  |  | -0,4 |
-| Mesures catégorielles |  |  |  |  |  |  |
-| Mesures générales EAP augmentation du point d'indice de l’année n-1 Augmentation du point d'indice de l’année n GIPA Mesures bas salaires |  |  |  |  |  |  |
-| › GVT solde |  |  | 0,2 |  |  |  |
-| ›› GVT positif |  |  | 0,2 |  |  |  |
-| ›› GVT négatif |  |  |  |  |  |  |
-| › Autres |  |  | 0,8 |  |  |  |
-| Total |  |  | 29,1 |  |  |  |
-|  | Coûts | d’entrée (1) |  |  | Coûts de sortie (1) |  |
-| › Catégorie d’emplois | Prévision |  | Réalisation |  | Prévision | Réalisation |
-| › Catégorie A + |  |  |  |  |  | 90 000 |
-| › Catégorie A |  | 70 000 |  |  |  |  |
-| › Catégorie B |  | 65 000 |  |  | 50 000 |  |
-| › Catégorie C |  | 30 000 |  |  | 50 000 | 37 000 |
-| › Contractuels |  |  | 85 | 000 |  |  |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
+| --- | --- | --- |
+|  | Socle Exécution 2010 retraitée | 28,5 |
+| › | Exécution 2010 hors CAS Pensions | 28,5 |
+| › | Changements de périmètre du programme 2011/2010 |  |
+| › | Débasage/rebasage dépenses non reconductibles |  |
+|  | Impact du schéma d'emplois | -0,4 |
+| › | EAP schéma d'emplois de l’année n-1 |  |
+| › | Schéma d'emplois de l’année n | -0,4 |
+| Mesures catégorielles |  |  |
+|  | Mesures générales |  |
+| › | EAP augmentation du point d'indice de l’année n-1 |  |
+| › | Augmentation du point d'indice de l’année n |  |
+| › | GIPA |  |
+| › | Mesures bas salaires |  |
+|  | GVT solde | 0,2 |
+| › | GVT positif | 0,2 |
+| › | GVT négatif |  |
+| Autres |  | 0,8 |
+| Total |  | 29,1 |
 <!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
+
+<!-- tableau id=p080-t221 pages=80 -->
+| Catégorie d’emplois | Coûts d’entrée (1) › Prévision | Coûts d’entrée (1) › Réalisation | Coûts de sortie (1) › Prévision | Coûts de sortie (1) › Réalisation |
+| --- | --- | --- | --- | --- |
+| Catégorie A + |  |  |  | 90 000 |
+| Catégorie A | 70 000 |  |  |  |
+| Catégorie B | 65 000 |  | 50 000 |  |
+| Catégorie C | 30 000 |  | 50 000 | 37 000 |
+| Contractuels |  | 85 000 |  |  |
+<!-- /tableau -->
 
 (1) y compris charges sociales hors CAS Pensions.
 
