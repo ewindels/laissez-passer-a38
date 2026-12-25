@@ -8612,17 +8612,25 @@ Le risque de décéder dans un accident de la route sans en être présumé resp
 <!-- tableau id=p094-t086 pages=94 -->
 Répartition de la circulation par type de véhicule en milliards de véhicules-kilomètres
 
-|  |
-| --- |
-| 1990 2010 2015 2019 2025 |
-| Véh. de tourisme (1) 326,5 461,4 477,5 493,6 476,7 |
-| dont thermique 326,5 461,4 472,0 482,7 402,5 dont hybride - - 3,1 7,9 52,2 dont GPL - - 2,0 1,6 4,5 dont élec. et autres én. - - 0,3 1,4 17,6 dont VT et VU étrangers 16,3 28,6 29,5 34,7 33,5 |
-| Véh. utilitaires (1) 64,7 77,7 80,3 86,8 82,3 |
-| dont thermique 64,7 77,7 80,0 86,3 79,9 dont hybride - - 0,0 0,1 0,9 dont GPL - - 0,2 0,2 0,2 dont élec. et autres én. - - 0,1 0,3 1,3 |
-| Véhicules lourds 27,9 37,4 37,2 40,4 39,2 |
-| dont poids lourds 25,7 34,5 34,2 37,2 36,0 dont bus et cars 2,2 2,9 3,0 3,2 3,2 dont véh. lourds étrangers 3,4 9,4 15,4 18,5 14,0 |
-| 2RM 6,2 11,0 11,1 11,3 11,7 |
-| Ensemble 425,3 587,5 606,1 632,1 610,1 |
+|  | 1990 | 2010 | 2015 | 2019 | 2025 |
+| --- | --- | --- | --- | --- | --- |
+| Véh. de tourisme (1) | 326,5 | 461,4 | 477,5 | 493,6 | 476,7 |
+| dont thermique | 326,5 | 461,4 | 472,0 | 482,7 | 402,5 |
+| dont hybride | - | - | 3,1 | 7,9 | 52,2 |
+| dont GPL | - | - | 2,0 | 1,6 | 4,5 |
+| dont élec. et autres én. | - | - | 0,3 | 1,4 | 17,6 |
+| dont VT et VU étrangers | 16,3 | 28,6 | 29,5 | 34,7 | 33,5 |
+| Véh. utilitaires (1) | 64,7 | 77,7 | 80,3 | 86,8 | 82,3 |
+| dont thermique | 64,7 | 77,7 | 80,0 | 86,3 | 79,9 |
+| dont hybride | - | - | 0,0 | 0,1 | 0,9 |
+| dont GPL | - | - | 0,2 | 0,2 | 0,2 |
+| dont élec. et autres én. | - | - | 0,1 | 0,3 | 1,3 |
+| Véhicules lourds | 27,9 | 37,4 | 37,2 | 40,4 | 39,2 |
+| dont poids lourds | 25,7 | 34,5 | 34,2 | 37,2 | 36,0 |
+| dont bus et cars | 2,2 | 2,9 | 3,0 | 3,2 | 3,2 |
+| dont véh. lourds étrangers | 3,4 | 9,4 | 15,4 | 18,5 | 14,0 |
+| 2RM | 6,2 | 11,0 | 11,1 | 11,3 | 11,7 |
+| Ensemble | 425,3 | 587,5 | 606,1 | 632,1 | 610,1 |
 <!-- /tableau -->
 
 ###### Parc des véhicules immatriculés en France hors 2RM, en milliers de véhicules

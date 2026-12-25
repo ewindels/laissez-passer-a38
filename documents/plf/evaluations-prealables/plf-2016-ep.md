@@ -15869,8 +15869,8 @@ Architecture de la DGF du bloc communal en 2015
 | DGF du bloc communal en 2015 21 036 M € |
 | Dotation forfaitaire des communes: 10 819 M € + dotation des groupements touristiques: (20 M €) |
 | Dotation d'aménagement: 10 197 M € |
-| Dotations de péréquation: 3 650 M € DSU: 1 731 M € DSR: 1 125 M € DNP: 794 M € |
-| DGF des EPCI: 6 547 M € Dotation de compensation: 4 548 M € Dotation d'intercommunalité: 1 999 M € |
+| › Dotations de péréquation: 3 650 M € DSU: 1 731 M € DSR: 1 125 M € DNP: 794 M € |
+| › DGF des EPCI: 6 547 M € Dotation de compensation: 4 548 M € Dotation d'intercommunalité: 1 999 M € |
 <!-- /tableau -->
 
 #### b) Répartition de la contribution au redressement des finances publiques pour 2015
@@ -15968,8 +15968,9 @@ Architecture de la DGF du bloc communal en 2016 après réforme
 | --- |
 | DGF du bloc communal en 2016: 19 094 M € |
 | Dotation forfaitaire des communes: 9 221 M € dont dotation de centralité: 1 650 M € dont dotation de ruralité: 272 M € dont dotation de base: 5 359 M € dont garantie de baisse limitée et de hausse limitée: 3 538 M € financement de la péréquation: - 148,5 M € contribution au redressement des finances publiques: - 1 450 M € |
-| › Dotation d'aménagement: 9 873 M € |
-| Dotations de péréquation: 3 947 M € DSU: 2 251 M € DSR: 1 696 M € DGF des EPCI: 5 926 M € dont Dotation de centralité: 653 M € dont Dotation de péréquation: 3 235 M € dont Dotation d'intégration: 1 387 M € dont garantie de baisse limitée et de hausse limitée: 1 272 M € Contribution au redressement des finances publiques: - 621 M € |
+| Dotation d'aménagement: 9 873 M € |
+| › Dotations de péréquation: 3 947 M € DSU: 2 251 M € DSR: 1 696 M € |
+| › DGF des EPCI: 5 926 M € dont Dotation de centralité: 653 M € dont Dotation de péréquation: 3 235 M € dont Dotation d'intégration: 1 387 M € dont garantie de baisse limitée et de hausse limitée: 1 272 M € Contribution au redressement des finances publiques: - 621 M € |
 <!-- /tableau -->
 
 #### b) Répartition de la contribution au redressement des finances publiques pour 2016
