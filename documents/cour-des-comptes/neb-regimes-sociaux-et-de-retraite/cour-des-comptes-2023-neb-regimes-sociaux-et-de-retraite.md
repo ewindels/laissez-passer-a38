@@ -957,21 +957,20 @@ En 2023, les objectifs de la COG pour les différentes dépenses de fonctionneme
 <!-- tableau id=p042-t137 pages=42 -->
 Tableau n° 14 :  dépenses de fonctionnement de l’Énim 2018-2023 (en M€)
 
-|  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Schéma n° 1 : | Schéma n° 018 | Schéma n° 019 | Schéma n° 020 | 4 Schéma n° 021 | Schéma n° 022 |  | 023 |
-| Schéma n° 8 : Dépenses de personnel |  |  |  |  |  |  |  |
-| Schéma n° 9 : bjectif de la COG | Schéma n° 1 0,44 | Schéma n° 1 9,93 | Schéma n° 1 9,40 | Schéma n° 1 9,30 | Schéma n° 1 9,23 | Schéma n° 1 1 9,10 |  |
-| Schéma n° 16 xécution | Schéma n° 1 9,90 | Schéma n° 1 9,44 | Schéma n° 1 8,87 | Schéma n° 2 8,11 | Schéma n° 2 8,81 | 2 Schéma n° 2 9,27 |  |
-| › Schéma n° 23 : Dépenses informatiques |  |  |  |  |  |  |  |
-| › Schéma n° 24 bjectif de la COG | Schéma n° 2 ,33 | Schéma n° 2 ,52 | Schéma n° 2 ,72 | Schéma n° 2 ,03 | Schéma n° 2 ,27 | 2 Schéma n° 3 ,22 |  |
-| Schéma n° 31 xécution | Schéma n° 3 ,80 | Schéma n° 3 ,38 | Schéma n° 3 ,96 | Schéma n° 3 ,17 | Schéma n° 3 ,69 | 3 Schéma n° 3 ,93 |  |
-| › Schéma n° 38 : Autres dépenses de fonctionnement |  |  |  |  |  |  |  |
-| › Schéma n° 39 bjectif de la COG | Schéma n° 4 ,63 | Schéma n° 4 ,55 | Schéma n° 4 ,36 | Schéma n° 4 ,36 | Schéma n° 4 ,32 | Schéma n° 4 4 ,27 |  |
-| Schéma n° 46 xécution | Schéma n° 4 ,41 | Schéma n° 4 ,63 | Schéma n° 4 ,42 | Schéma n° 5 ,26 | Schéma n° 5 ,13 | 5 Schéma n° 5 ,25 |  |
-| › Schéma n° 53 : Total dépenses de fonctionnement |  |  |  |  |  |  |  |
-| › Schéma n° 54 bjectif de la COG | Schéma n° 5 7,40 | Schéma n° 5 7,00 | Schéma n° 5 6,48 | Schéma n° 5 7,69 | Schéma n° 5 6,83 | Schéma n° 6 5 6,59 |  |
-| Schéma n° 61 xécution | Schéma n° 6 7,11 | Schéma n° 6 7,46 | Schéma n° 6 6,25 | Schéma n° 6 5,54 | Schéma n° 6 6,63 | 6 Schéma n° 6 7,45 |  |
+|  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de personnel |  |  |  |  |  |  |
+| › Objectif de la COG | 20,44 | 19,93 | 19,40 | 19,30 | 19,23 | 19,10 |
+| › Exécution | 19,90 | 19,44 | 18,87 | 18,11 | 18,81 | 19,27 |
+| Dépenses informatiques |  |  |  |  |  |  |
+| › Objectif de la COG | 3,33 | 3,52 | 3,72 | 5,03 | 4,27 | 4,22 |
+| › Exécution | 3,80 | 4,38 | 3,96 | 4,17 | 4,69 | 4,93 |
+| Autres dépenses de fonctionnement |  |  |  |  |  |  |
+| › Objectif de la COG | 3,63 | 3,55 | 3,36 | 3,36 | 3,32 | 3,27 |
+| › Exécution | 3,41 | 3,63 | 3,42 | 3,26 | 3,13 | 3,25 |
+| Total dépenses de fonctionnement |  |  |  |  |  |  |
+| › Objectif de la COG | 27,40 | 27,00 | 26,48 | 27,69 | 26,83 | 26,59 |
+| › Exécution | 27,11 | 27,46 | 26,25 | 25,54 | 26,63 | 27,45 |
 <!-- /tableau -->
 
 Note : toutes branches. Sources : DGAMPA, Énim
@@ -991,13 +990,11 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES RÉGIMES SOCIAUX ET DE R
 <!-- tableau id=p043-t146 pages=43 -->
 Tableau n° 15 : plafond d’emplois de l’Énim prévu et exécuté sur 2016-2023 (en ETPT)
 
-| Schéma n° › Schéma n° 7 lafond | 6Schéma n 016 › Schéma n° | Schéma n 017 › Schéma n° | Schéma n 018 › Schéma n° | Schéma n 019 › Schéma n° | Schéma n 020 › Schéma n° | Schéma n 021 › Schéma n° | Schéma n° 022 › Schéma n° | Schéma n° 023 › Schéma n° |
+|  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| d'emplois (LFI) | 44 | 37 | 19 | 07 | 94 | 93 | 93 | 90 |
-| Schéma n° 8 xécution | Schéma n° | Schéma n° | Schéma n° | Schéma n° | Schéma n° | Schéma n° | Schéma n° | Schéma n° |
-| du plafond d'emplois | 44 | 26 | 14 | 01 | 88 | 78 | 80,6 | 82.6 |
-| Schéma n° | 9 | Schéma n Schéma n | Schéma n | Schéma n | Schéma n | Schéma n | Schéma n° | Schéma n° |
-| cart |  | 11 | 5 | 6 | 6 | 15 | 12,4 | 7,4 |
+| Plafond d'emplois (LFI) | 344 | 337 | 319 | 307 | 294 | 293 | 293 | 290 |
+| Exécution du plafond d'emplois | 344 | 326 | 314 | 301 | 288 | 278 | 280,6 | 282.6 |
+| Écart | 0 | -11 | -5 | -6 | -6 | -15 | -12,4 | -7,4 |
 <!-- /tableau -->
 
 Sources : DGAMPA, Énim
@@ -1016,10 +1013,10 @@ Depuis 2012, l’État ajuste sa subvention à l’Énim en faisant appel à la 
 <!-- tableau id=p044-t146 pages=44 -->
 Tableau n° 16 :  résultat et trésorerie de l’Énim branche vieillesse, 2018-2024 (en M€ courants)
 
-| Schéma n° 10 | Schéma n° 018 | Schéma n° 019 | Schéma n° 020 | Schéma n° 021 | Schéma n° 022 | Schéma n° 023 (p) | Schéma n° 024 (p) |
+|  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 (p) | 2024 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Schéma n° 112 ésultat | Schéma n° 1 3 | 1 Schéma n° 1 7,6 | 1 Schéma n° 1 2 | 1 Schéma n° 1 5,4 | 1 Schéma n° 1 5,26 | 1 Schéma n° 1 2,2 | 1 Schéma n° 1 20,0 |
-| › Schéma n° 120 résorerie | Schéma n° 1 ,64 | 1 Schéma n° 1 5,39 | 1 Schéma n° 1 4,37 | 1 Schéma n° 1 6,62 | 1 Schéma n° 1 3,11 | 1 Schéma n° 1 01,0 | 1 Schéma n° 1 44,0 |
+| Résultat | -3 | 17,6 | 12 | 25,4 | 15,26 | 32,2 | -20,0 |
+| Trésorerie | 9,64 | 25,39 | 34,37 | 56,62 | 63,11 | 201,0 | 144,0 |
 <!-- /tableau -->
 
 Note : les données 2023 et 2024 sont provisoires. Sources : DGAMPA, Énim
@@ -1045,17 +1042,20 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES RÉGIMES SOCIAUX ET DE R
 <!-- tableau id=p045-t133 pages=45 -->
 Tableau n° 17 : coûts et ratio de gestion 2018-2023
 
-| Schéma n° 1 | Schéma n° › Schéma n° 1 oûts de gestion | Schéma n° 018 › Schéma n° 1 | Schéma n° 019 › Schéma n° 1 | Schéma n° 020 › Schéma n° 1 | Schéma n° 021 › Schéma n° 1 | Schéma n° 022 › Schéma n° 1 | Schéma n° 023 › Schéma n° 1 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Schéma n° 13 égime de retraite des | courants) (M€ | 3,2 | 2,7 | 2,3 | 1,6 | 1,1 | 0,8 |
-| mines | Schéma n° 1 atio de gestion (€) | Schéma n° 1 ,97 | Schéma n° 1 ,98 | Schéma n° 1 ,99 | Schéma n° 1 ,99 | Schéma n° 1 ,98 | Schéma n° 1 ,98 |
-|  | Schéma n° 1 oûts de gestion | Schéma n° 1 | Schéma n° 1 | Schéma n° 1 | Schéma n° 1 | Schéma n° 1 | Schéma n° 1 |
-| Schéma n° 15 PRP SNCF | courants) (M€ | 4,3 | 4,7 | 4,0 | 5,2 | 5,7 | 6 |
-|  | Schéma n° 1 atio de gestion (€) | Schéma n° 1 ,46 | Schéma n° 1 ,49 | Schéma n° 1 ,46 | Schéma n° 1 ,48 | Schéma n° 1 ,49 | Schéma n° 1 ,49 |
-| Schéma n° 16 RP RATP (financé | Schéma n° 1 oûts de gestion (M€ courants) | Schéma n° 1 ,9 | Schéma n° 1 ,9 | Schéma n° 1 ,8 | Schéma n° 1 ,3 | Schéma n° 1 ,5 | Schéma n° 1 ,3 |
-| par la RATP) | Schéma n° 1 atio de gestion (€) | Schéma n° 1 ,42 | Schéma n° 1 ,42 | Schéma n° 1 ,41 | Schéma n° 1 ,42 | Schéma n° 1 ,45 | Schéma n° 1 ,41 |
-| Schéma n° 18 égime de retraite des | Schéma n° 1 oûts de gestion (M€ courants) | Schéma n° 1 ,3 | Schéma n° 1 ,6 | Schéma n° 1 ,5 | Schéma n° 1 ,7 | Schéma n° 1 ,6 | Schéma n° 1 ,9 |
-| marins | Schéma n° 189 : atio de gestion (€) | R Schéma n° 1 ,90 | Schéma n° 1 ,94 | Schéma n° 1 ,95 | Schéma n° 1 ,98 | Schéma n° 1 ,97 | Schéma n° 1 ,96 |
+|  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Régime de retraite des mines |  |  |  |  |  |  |
+| › Coûts de gestion (M€ courants) | 13,2 | 12,7 | 12,3 | 11,6 | 11,1 | 10,8 |
+| › Ratio de gestion (€) | 0,97 | 0,98 | 0,99 | 0,99 | 0,98 | 0,98 |
+| CPRP SNCF |  |  |  |  |  |  |
+| › Coûts de gestion (M€ courants) | 24,3 | 24,7 | 24,0 | 25,2 | 25,7 | 26 |
+| › Ratio de gestion (€) | 0,46 | 0,49 | 0,46 | 0,48 | 0,49 | 0,49 |
+| CRP RATP (financé par la RATP) |  |  |  |  |  |  |
+| › Coûts de gestion (M€ courants) | 4,9 | 4,9 | 4,8 | 5,3 | 5,5 | 7,3 |
+| › Ratio de gestion (€) | 0,42 | 0,42 | 0,41 | 0,42 | 0,45 | 0,41 |
+| Régime de retraite des marins |  |  |  |  |  |  |
+| › Coûts de gestion (M€ courants) | 9,3 | 9,6 | 9,5 | 9,7 | 9,6 | 9,9 |
+| › Ratio de gestion (€) | 0,90 | 0,94 | 0,95 | 0,98 | 0,97 | 0,96 |
 <!-- /tableau -->
 
 Note : la définition des indicateurs est celle des PAP, le ratio correspondant aux frais de gestion pour 100 € de pension. Source : PAP 2024
