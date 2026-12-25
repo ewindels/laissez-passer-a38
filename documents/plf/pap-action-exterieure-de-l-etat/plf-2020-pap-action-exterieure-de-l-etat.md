@@ -1537,10 +1537,10 @@ Le montant prévu au titre du versement de l'allocation d'aide au retour à l'em
 | › Prévision Exécution 2019 hors CAS Pensions | 553,64 |
 | › Impact des mesures de transfert et de périmètre 2019-2020 | 0,79 |
 | › Débasage de dépenses au profil atypique : | -1,57 |
-| ›› - GIPA | -0,13 |
-| ›› - Indemnisation des jours de CET | -0,60 |
-| ›› - Mesures de restructurations | 0,00 |
-| ›› - Autres | -0,83 |
+| › - GIPA | -0,13 |
+| › - Indemnisation des jours de CET | -0,60 |
+| › - Mesures de restructurations | 0,00 |
+| › - Autres | -0,83 |
 | Impact du schéma d'emploi | -8,82 |
 | › EAP schéma d'emplois 2019 | -3,86 |
 | › Schéma d'emplois 2020 | -4,95 |

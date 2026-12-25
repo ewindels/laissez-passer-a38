@@ -4340,19 +4340,17 @@ Le montant prévu au titre du versement de l’allocation d’aide au retour à 
 
 ##### ÉLÉMENTS SALARIAUX
 
-(en millions d'euros)
-
 <!-- tableau id=p126-t119 pages=125-126 unite="(en millions d'euros)" -->
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
 | Socle Exécution 2023 retraitée | 69,95 |
-| Prévision Exécution 2023 hors CAS Pensions | 70,01 |
-| Impact des mesures de transfert et de périmètre 2023–2024 | 0,00 |
-| Débasage de dépenses au profil atypique : | -0,06 |
-| GIPA | 0,00 |
-| Indemnisation des jours de CET | -0,05 |
-| Mesures de restructurations | 0,00 |
-| Autres | 0,00 |
+| › Prévision Exécution 2023 hors CAS Pensions | 70,01 |
+| › Impact des mesures de transfert et de périmètre 2023–2024 | 0,00 |
+| › Débasage de dépenses au profil atypique : | -0,06 |
+| › – GIPA | 0,00 |
+| › – Indemnisation des jours de CET | -0,05 |
+| › – Mesures de restructurations | 0,00 |
+| › – Autres | 0,00 |
 | Impact du schéma d'emplois | 1,64 |
 | › EAP schéma d'emplois 2023 | 0,64 |
 | › Schéma d'emplois 2024 | 1,00 |
