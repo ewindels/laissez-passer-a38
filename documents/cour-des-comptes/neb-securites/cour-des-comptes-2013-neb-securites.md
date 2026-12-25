@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 32
+    tableau: p032-t263
+    cellule: ["Titre 3", "Programme 152"]
+    imprime: "19 217"
+    correct: "19 205 121"
+    motif: "montant tronqué : 32 016 174 − 12 811 053 = 19 205 121, et 22 318 509 − 3 113 388 = 19 205 121"
 ---
 
 <!-- p. 1 -->
@@ -1205,18 +1211,17 @@ MISSION SERCURITE 53
 <!-- tableau id=p053-t224 pages=53 -->
 Prévision et exécution 2013 des dépenses du titre 5 du programme 152
 
-| En M€ |  | En M€ | En M€ | Prévision en début d’exécution | Prévision en début d’exécution › AE | Prévision en début d’exécution | Prévision en début d’exécution › CP | Crédits exécutés | Crédits exécutés › AE | Crédits exécutés | Crédits exécutés › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Moyens mobiles |  |  | Acquisition de véhicules légers et | 23,3 |  | 4,1 |  | 26,9 |  | 24,9 |  |
-|  |  |  | 2 roues |  |  |  |  |  |  |  |  |
-|  |  |  | Acquisition de véhicules lourds et spéciaux | 0 |  | 0,9 |  | 0,2 |  | 0,9 |  |
-| Moyens lourds |  |  | Acquisition hélicoptères et blindés | 1,7 |  | 4,3 |  | 3,0 |  | 4,6 |  |
-| Equipement |  | Achat de matériel lourd |  |  | 3,0 |  | 1,4 |  | 1,5 |  | 1,4 |
-|  | Systèmes d’information et de communication | Acquisition Télécom et informatique lourd (hardware) |  | 0,4 |  | 4 |  | 1,7 |  | 3,8 |  |
-| Immobilier |  | Opérations PPP investissement |  | 2,2 |  | 8,5 |  | 8,5 |  | 7 |  |
-|  |  |  | Acquisitions et constructions |  | 15,2 |  | 52,1 |  | 3,2 |  | 43,7 |
-|  |  | Maintenance lourde (réhabilitations) |  | 21,1 |  | 27,9 |  | 25,6 |  | 31,9 |  |
-| Total |  |  |  |  | 66,9 |  | 103,2 |  | 70,6 |  | 118,2 |
+| En M€ | En M€ | Prévision en début d’exécution › AE | Prévision en début d’exécution › CP | Crédits exécutés › AE | Crédits exécutés › CP |
+| --- | --- | --- | --- | --- | --- |
+| Moyens mobiles | Acquisition de véhicules légers et 2 roues | 23,3 | 4,1 | 26,9 | 24,9 |
+|  | Acquisition de véhicules lourds et spéciaux | 0 | 0,9 | 0,2 | 0,9 |
+| Moyens lourds | Acquisition hélicoptères et blindés | 1,7 | 4,3 | 3,0 | 4,6 |
+| Equipement | Achat de matériel lourd | 3,0 | 1,4 | 1,5 | 1,4 |
+| Systèmes d’information et de communication | Acquisition Télécom et informatique lourd (hardware) | 0,4 | 4 | 1,7 | 3,8 |
+| Immobilier | Opérations PPP investissement | 2,2 | 8,5 | 8,5 | 7 |
+|  | Acquisitions et constructions | 15,2 | 52,1 | 3,2 | 43,7 |
+|  | Maintenance lourde (réhabilitations) | 21,1 | 27,9 | 25,6 | 31,9 |
+| Total |  | 66,9 | 103,2 | 70,6 | 118,2 |
 <!-- /tableau -->
 
 (Source : DEPAFI)

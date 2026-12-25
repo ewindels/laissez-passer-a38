@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 22
+    tableau: p022-t190
+    cellule: ["Autres mouvements de crédits", "Total mission Santé › AE"]
+    imprime: "61 911 299"
+    correct: "61 982 411"
+    motif: "total incohérent : reports + transferts = 61 982 411, et le total des crédits ouverts (1 633 457 306) suit ce montant"
+  - page: 22
+    tableau: p022-t190
+    cellule: ["Autres mouvements de crédits", "Total mission Santé › CP"]
+    imprime: "98 147 123"
+    correct: "98 218 235"
+    motif: "total incohérent : reports + transferts = 98 218 235, et le total des crédits ouverts (1 673 179 132) suit ce montant"
 ---
 
 <!-- p. 1 -->
@@ -395,26 +407,26 @@ Hors fonds de concours, les crédits consommés sur le programme 204 s’élève
 <!-- tableau id=p022-t190 pages=22 -->
 Tableau n° 5 : des crédits initiaux aux crédits consommés
 
-| En € | Total mission Santé | Total mission Santé › AE | Total mission Santé › CP |
-| --- | --- | --- | --- |
-| LFI |  | 1 315 182 751 | 1 320 482 751 |
-| LFR1 |  | -6 969 635 | -6 969 635 |
-| LFR2 |  | -21 270 436 | -23 084 434 |
-| Autres mouvements de crédits |  | 61 911 299 | 98 147 123 |
-| Reports |  | 49 909 744 | 89 245 567 |
-| Virements |  | 0 | 0 |
-| Transferts |  | 12 072 667 | 8 972 668 |
-| Répartitions |  | 0 | 0 |
-| Annulations en LFR4 |  | 0 | 0 |
-| Fonds de concours et attributions de produits |  | 284 532 215 | 284 532 215 |
-| Total des crédits ouverts |  | 1 633 457 306 | 1 673 179 132 |
-| Réserve en fin de gestion ( e ) = (a) + (b) - (c) - (d) |  | 8 472 474 | 8 684 474 |
-| Gel initial ( a ) |  | 51 068 074 | 51 280 074 |
-| Surgels (b) |  | 0 | 0 |
-| Dégels en gestion ( c ) |  | 0 | 0 |
-| Annulation de crédits gelés ( d ) |  | 42 595 600 | 42 595 600 |
-| Crédits disponibles |  | 1 624 984 832 | 1 664 494 658 |
-| Crédits consommés |  | 1 498 484 044 | 1 495 207 695 |
+| En € | Total mission Santé › AE | Total mission Santé › CP |
+| --- | --- | --- |
+| LFI | 1 315 182 751 | 1 320 482 751 |
+| LFR1 | -6 969 635 | -6 969 635 |
+| LFR2 | -21 270 436 | -23 084 434 |
+| Autres mouvements de crédits | 61 911 299 | 98 147 123 |
+| › Reports | 49 909 744 | 89 245 567 |
+| › Virements | 0 | 0 |
+| › Transferts | 12 072 667 | 8 972 668 |
+| › Répartitions | 0 | 0 |
+| › Annulations en LFR4 | 0 | 0 |
+| Fonds de concours et attributions de produits | 284 532 215 | 284 532 215 |
+| Total des crédits ouverts | 1 633 457 306 | 1 673 179 132 |
+| Réserve en fin de gestion ( e ) = (a) + (b) - (c) - (d) | 8 472 474 | 8 684 474 |
+| › Gel initial ( a ) | 51 068 074 | 51 280 074 |
+| › Surgels (b) | 0 | 0 |
+| › Dégels en gestion ( c ) | 0 | 0 |
+| › Annulation de crédits gelés ( d ) | 42 595 600 | 42 595 600 |
+| Crédits disponibles | 1 624 984 832 | 1 664 494 658 |
+| Crédits consommés | 1 498 484 044 | 1 495 207 695 |
 <!-- /tableau -->
 
 Source : DGS/DGOS et DSS.

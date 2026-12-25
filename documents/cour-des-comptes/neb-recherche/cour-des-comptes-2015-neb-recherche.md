@@ -759,9 +759,8 @@ De même, l’exécution est inférieure au plafond d’autorisation d’emploi 
 <!-- tableau id=p030-t374 pages=30 -->
 Tableau n° 4 : évolution des emplois des opérateurs de la MIRES
 
-|  | Emplois hors plafond (en ETPT) | Emplois hors plafond (en ETPT) | Emplois hors plafond (en ETPT) › évol. | Emplois sous plafond (en ETPT) | Emplois sous plafond (en ETPT) | Emplois sous plafond (en ETPT) › évol. | Total (hors et sous plafond) | Total (hors et sous plafond) | Total (hors et sous plafond) › évol. |
+|  | Emplois hors plafond (en ETPT) › 2014 | Emplois hors plafond (en ETPT) › 2 015 | Emplois hors plafond (en ETPT) › évol. 14-15 (%) | Emplois sous plafond (en ETPT) › 2014 | Emplois sous plafond (en ETPT) › 2 015 | Emplois sous plafond (en ETPT) › évol. 14-15 (%) | Total (hors et sous plafond) › 2014 | Total (hors et sous plafond) › 2 015 | Total (hors et sous plafond) › évol. 14-15 (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 2014 | 2 015 | 14-15 (%) | 2014 | 2 015 | 14-15 (%) | 2014 | 2 015 | 14-15 (%) |
 | P.150 | 24 695 | 26 327 | 6,6% | 158 798 | 158 293 | -0,3% | 183 493 | 184 620 | 0,6% |
 | P.231 | 47 | 120 | 155,3% | 12 028 | 11 887 | -1,2% | 12 075 | 12 007 | -0,6% |
 | P.172 | 15 013 | 14 851 | -1,1% | 60 285 | 64 255 | 6,6% | 75 298 | 79 106 | 5,1% |

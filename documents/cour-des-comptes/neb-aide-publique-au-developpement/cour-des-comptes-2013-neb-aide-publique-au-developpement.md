@@ -958,22 +958,28 @@ Programme 209
 | Dont T2 |  | 636 052 | 636052 |
 | Total des mouvements de crédits |  | 54 309 560 | 708 535 |
 | dont : |  |  |  |
-| Reports Dont T2 |  | 54 553 560 | 952 535 |
-| Transferts Dont T2 | Ouverture | 56 000 | 56 000 |
+| Reports |  | 54 553 560 | 952 535 |
+| Dont T2 |  |  |  |
+| Transferts | Ouverture | 56 000 | 56 000 |
+| Dont T2 |  |  |  |
 | Virements | Annulation | -300000 | -300000 |
 | Dont T2 |  | -300000 | -300000 |
 | Fonds de concours |  | 185 225 | 185 225 |
 | Total des crédits disponibles |  | 1 897 385 035 | 1874972708 |
 | HT2 |  | 1 688 349 860 | 1 665 937 533 |
 | Dont T2 |  | 209 035 175 | 209 035 175 |
-| Total des crédits disponibles ajustés HT2 T2 |  | 1 901 291 165 1 692 255 99020 9 035 175 | 1 877 532 349 1 668 497 174209 0 35 175 |
+| Total des crédits disponibles ajustés |  | 1 901 291 165 | 1 877 532 349 |
+| HT2 |  | 1 692 255 990 | 1 668 497 174 |
+| T2 |  | 209 035 175 | 209 035 175 |
 | Total des crédits disponibles |  | 1 895 335 479 | 1 874 849 684 |
 | HT2 |  | 1 686 300 304 | 1 665 814 509 |
 | T2 |  | 209 035 175 | 209 035 175 |
 | Crédits consommés chorus |  | 1 852 265 483 | 1 872 648 225 |
 | HT2 |  | 1 643 230 308 | 1 663 793 080 |
 | T2 |  | 208 891 145 | 208 891 145 |
-| Crédits consommés HT2 T2 |  | 1 857 905 302 1 649 014 157 208 891 145 | 1 875 078 018 1 666 186 873 208 891 145 |
+| Crédits consommés |  | 1 857 905 302 | 1 875 078 018 |
+| HT2 |  | 1 649 014 157 | 1 666 186 873 |
+| T2 |  | 208 891 145 | 208 891 145 |
 | Solde (disponible) |  | 43 075 985 | 2 144 453 |
 <!-- /tableau -->
 
@@ -1043,20 +1049,18 @@ Programme 110
 
 | Catégorie | Liste | 2013 › AE en € | 2013 › CP en € |
 | --- | --- | --- | --- |
-| Dépenses discrétionnaires dépense | AFD | 256 438 132 | 259 195 088 |
-|  | AFD C2D | 105 980 000 | 105 980 000 |
-| › … | FMS | 276 000 000 | 276 000 000 |
+| Dépenses discrétionnaires | AFD | 256 438 132 | 259 195 088 |
+| dépense | AFD C2D | 105 980 000 | 105 980 000 |
+| … | FMS | 276 000 000 | 276 000 000 |
 |  | FSP |  |  |
 |  | MUSKOKA |  |  |
 |  | Contributions francophonie |  |  |
-|  | Contributions |  |  |
-|  | volontaires | 25 000 000 | 25 000 000 |
+|  | Contributions volontaires | 25 000 000 | 25 000 000 |
 |  | Nations unies | 56 232 500 | 56 232 500 |
-|  | Aide |  |  |
-|  | budgétaire | 48 294 471 | 48 294 471 |
+|  | Aide budgétaire | 48 294 471 | 48 294 471 |
 |  | sortie de crise | 21 210 251 | 21 210 251 |
 | Autres dépenses |  | 182 222 899 | 194 001 645 |
-| › Dotations réglementées dépense … Total | FED | 637 475 000 | 637 475 000 |
+| Dotations réglementées dépense … Total | FED | 637 475 000 | 637 475 000 |
 | Total des dépenses d’intervention |  | 1 608 853 353 | 1 623 388 955 |
 <!-- /tableau -->
 

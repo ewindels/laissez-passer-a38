@@ -174,20 +174,17 @@ autorisations d’engagement
 <!-- tableau id=p009-t399 pages=9 -->
 en M€
 
-|  |  | prog. | prog. | prog. | prog. | prog. | prog. | Missio |
+|  |  | prog. 101 | prog. 107 | prog. 166 | prog. 182 | prog. 310 | prog. 335 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 101 | 107 | 166 | 182 | 310 | 335 | n |
 | LFI |  | 339,67 | 2 884,36 | 3 005,40 | 799,90 | 296,82 | 8,46 | 7 334,62 |
 | LFR | annulation | - 1,99 | - 40,81 | - 23,52 | - 21,95 | - 0,11 | - 0,01 | - 88,39 |
 | Total mouvements de crédits dont : |  | 0,30 | 833,38 | 148,69 | 23,65 | 11,83 | 0,73 | 1 018,59 |
-|  |  |  |  |  |  |  |  | 1 |
-| reports virements transferts | ouverture | 0,40 | 839,42 | 168,89 | 23,64 | 11,80 | 0,73 |  |
-| + |  |  |  |  |  |  |  | 044,88 |
-| + |  |  |  |  |  |  |  | 0,00 |
-|  | ouverture annulation |  | 0,47 |  | 1,52 | 0,03 |  | 2,01 |
-|  |  | - 0,11 |  |  | - 1,00 |  |  | - 1,11 |
-| décrets d’avances répartition dépenses accidentelles | annulation |  |  | - 10,20 |  |  |  | - 10,20 |
-| + |  |  |  |  |  |  |  | 0,00 |
+| reports | ouverture | 0,40 | 839,42 | 168,89 | 23,64 | 11,80 | 0,73 | 1 044,88 |
+| virements |  |  |  |  |  |  |  | 0,00 |
+| transferts | ouverture |  | 0,47 |  | 1,52 | 0,03 |  | 2,01 |
+|  | annulation | - 0,11 |  |  | - 1,00 |  |  | - 1,11 |
+| décrets d’avances | annulation |  |  | - 10,20 |  |  |  | - 10,20 |
+| répartition dépenses accidentelles |  |  |  |  |  |  |  | 0,00 |
 | Annulations | annulation |  | - 6,50 | - 10,00 | - 0,50 |  |  | - 17,00 |
 | Fonds de concours et att. produits |  | 0,00 | 0,65 | 1,69 | 0,18 | 1,60 |  | 4,12 |
 | Total des crédits disponibles |  | 337,98 | 3 677,58 | 3 132,27 | 801,79 | 310,14 | 9,18 | 8 268,93 |
@@ -210,15 +207,13 @@ en M€
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI |  | 339,67 | 3 192,53 | 3 065,70 | 789,90 | 300,26 | 4,65 | 7 692,72 |
 | LFR | annulation | - 1,99 | - 57,54 | - 23,52 | - 27,80 | - 0,36 | - 0,01 | - 111,22 |
-| Total |  |  |  |  |  |  |  |  |
-| mouvements de crédits dont : |  | 0,30 | - 0,45 | - 3,50 | 7,20 | 0,96 | 0,77 | 5,27 |
-| reports virements | ouverture | 0,40 | 5,58 | 16,70 | 7,19 | 0,93 | 0,77 | 31,56 |
-| + |  |  |  |  |  |  |  | 0,00 |
+| Total mouvements de crédits dont : |  | 0,30 | - 0,45 | - 3,50 | 7,20 | 0,96 | 0,77 | 5,27 |
+| reports | ouverture | 0,40 | 5,58 | 16,70 | 7,19 | 0,93 | 0,77 | 31,56 |
+| virements |  |  |  |  |  |  |  | 0,00 |
 | transferts | ouverture |  | 0,47 |  | 1,52 | 0,03 |  | 2,01 |
 |  | annulation | - 0,11 |  |  | - 1,00 |  |  | -1,11 |
-| d’avances décrets répartition dépenses | annulation |  |  | - 10,20 |  |  |  | - 10,20 |
-| + |  |  |  |  |  |  |  | 0,00 |
-| accidentelles |  |  |  |  |  |  |  |  |
+| décrets d’avances | annulation |  |  | - 10,20 |  |  |  | - 10,20 |
+| répartition dépenses accidentelles |  |  |  |  |  |  |  | 0,00 |
 | Annulations | annulation |  | - 6,50 | - 10,00 | - 0,50 |  |  | - 17,00 |
 | Fonds de concours et att. produits |  | 0,00 | 0,65 | 1,69 | 0,18 | 1,60 |  | 4,12 |
 | Total des crédits disponibles |  | 337,98 | 3 135,19 | 3 040,38 | 769,49 | 302,45 | 5,40 | 7 590,89 |

@@ -1900,29 +1900,25 @@ ANNEXES
 
 | En M€ | En M€ | T2 › AE | T2 › CP | T3 › AE | T3 › CP | T5 › AE | T5 › CP | T6 › AE | T6 › CP | T7 › AE | T7 › CP | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P105 | 2021 2022 |  |  |  |  |  |  |  |  |  |  | 1 | 1 |
-| + |  | 679,43 | 679,43 | 302,65 | 300,34 | 44,49 | 55,15 | 773,64 | 774,13 | 0,41 | 0,41 | 800,63 | 809,46 |
-| + |  | 712,60 | 712,60 | 342,73 | 336,01 | 55,96 | 57,17 | 807,03 | 806,34 | 0,15 | 0,15 | 1 918,48 | 1 912,28 |
+| P105 | 2021 | 679,43 | 679,43 | 302,65 | 300,34 | 44,49 | 55,15 | 773,64 | 774,13 | 0,41 | 0,41 | 1 800,63 | 1 809,46 |
+|  | 2022 | 712,60 | 712,60 | 342,73 | 336,01 | 55,96 | 57,17 | 807,03 | 806,34 | 0,15 | 0,15 | 1 918,48 | 1 912,28 |
 |  | Variation | 33,18 | 33,18 | 40,08 | 35,67 | 11,46 | 2,02 | 33,39 | 32,22 | -259 838,41 | -259 838,41 | 117,86 | 102,82 |
 |  | Variation % | 4,9% | 4,9% | 13,2% | 11,9% | 25,8% | 3,7% | 4,3% | 4,2% | -62,7% | -62,7% | 6,5% | 5,7% |
-| P151 | 2021 2022 | 223,42 | 223,42 | 13,45 | 11,82 | 1,13 | 0,90 | 112,02 | 112,04 | 0,00 | 0,00 | 350,02 | 348,18 |
-| + |  | 240,03 | 240,03 | 27,96 | 29,30 | 0,83 | 0,78 | 108,35 | 108,35 | 0,00 | 0,00 | 377,16 | 378,46 |
+| P151 | 2021 | 223,42 | 223,42 | 13,45 | 11,82 | 1,13 | 0,90 | 112,02 | 112,04 | 0,00 | 0,00 | 350,02 | 348,18 |
+|  | 2022 | 240,03 | 240,03 | 27,96 | 29,30 | 0,83 | 0,78 | 108,35 | 108,35 | 0,00 | 0,00 | 377,16 | 378,46 |
 |  | Variation | 16,61 | 16,61 | 14,51 | 17,48 | -302 845,56 | -121 714,51 | -3 668 982,92 | -3 691 800,29 | 0,00 | 0,00 | 27,15 | 30,28 |
-|  | Variation |  |  | 107,9 | 147,9 |  |  |  |  |  |  |  |  |
-|  | % | 7,4% | 7,4% | % | % | -26,8% | -13,5% | -3,3% | -3,3% |  |  | 7,8% | 8,7% |
-| P185 | 2021 2022 | 66,86 | 66,86 | 527,87 | 527,71 | 0,00 | 0,00 | 111,99 | 112,04 | 0,00 | 0,00 | 706,71 | 706,60 |
-| + |  | 70,25 | 70,25 | 527,94 | 528,00 | 0,00 | 0,00 | 151,23 | 151,23 | 0,00 | 0,00 | 749,43 | 749,49 |
+|  | Variation % | 7,4% | 7,4% | 107,9 % | 147,9 % | -26,8% | -13,5% | -3,3% | -3,3% |  |  | 7,8% | 8,7% |
+| P185 | 2021 | 66,86 | 66,86 | 527,87 | 527,71 | 0,00 | 0,00 | 111,99 | 112,04 | 0,00 | 0,00 | 706,71 | 706,60 |
+|  | 2022 | 70,25 | 70,25 | 527,94 | 528,00 | 0,00 | 0,00 | 151,23 | 151,23 | 0,00 | 0,00 | 749,43 | 749,49 |
 |  | Variation | 3,40 | 3,40 | 0,07 | 0,29 | 0,00 | 0,00 | 39,24 | 39,19 | 0,00 | 0,00 | 42,71 | 42,89 |
 |  | Variation % | 5,1% | 5,1% | 0,0% | 0,1% |  |  | 35,0% | 35,0% |  |  | 6,0% | 6,1% |
-| Total mission |  |  |  |  |  |  |  |  |  |  |  | 2 | 2 |
-| 2021 |  | 969,70 | 969,70 | 843,97 | 839,88 | 45,62 | 56,05 | 997,65 | 998,21 | 0,41 | 0,41 | 857,35 | 864,25 |
-| Total mission |  | 1 | 1 |  |  |  |  |  |  |  |  | 3 | 3 |
-| 2022 |  | 022,88 | 022,88 | 898,64 | 893,31 | 56,78 | 57,95 | 1 066,61 | 1 065,92 | 0,15 | 0,15 | 045,07 | 040,23 |
+| Total mission 2021 |  | 969,70 | 969,70 | 843,97 | 839,88 | 45,62 | 56,05 | 997,65 | 998,21 | 0,41 | 0,41 | 2 857,35 | 2 864,25 |
+| Total mission 2022 |  | 1 022,88 | 1 022,88 | 898,64 | 893,31 | 56,78 | 57,95 | 1 066,61 | 1 065,92 | 0,15 | 0,15 | 3 045,07 | 3 040,23 |
 <!-- /tableau -->
 
 Source : Données MEAE et AEBE au 08-02-23, présentation Cour des comptes
 
-<!-- tableau id=p071-t449 pages=71 -->
+<!-- tableau id=p071-t449 pages=71-73 -->
 3-Exécution par action et sous-action en hors titre 2
 
 | Mission AEE HT2 - Données AEBE au 08-02-23 › En € | Exécuté 2021 › AE | Exécuté 2021 › CP | Exécuté 2022 › AE | Exécuté 2022 › CP | Évolution exécution › AE | Évolution exécution › CP | Évolution exécution en % › AE | Évolution exécution en % › CP |
@@ -1933,17 +1929,7 @@ Source : Données MEAE et AEBE au 08-02-23, présentation Cour des comptes
 | › 01-08 Protocole | 8,51 | 8,16 | 5,35 | 5,52 | -3,17 | -2,64 | -37,2% | -32,3% |
 | › 01-09 Communication | 2,18 | 1,87 | 2,72 | 2,84 | 0,54 | 0,98 | 24,9% | 52,2% |
 | › 01-15 | 0,62 | 0,62 | 0,72 | 0,72 | 0,11 | 0,11 | 17,1% | 17,1% |
-<!-- /tableau -->
-
-Source : données MEAE, CDBE, présentation Cour des comptes
-
-<!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
-
-<!-- tableau id=p072-t114 pages=72 -->
-|  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01-16 Centre de crise et de soutien | 5,39 | 5,13 | 6,70 | 6,77 | 1,31 | 1,63 | 24,4% | 31,8% |
+| › 01-16 Centre de crise et de soutien | 5,39 | 5,13 | 6,70 | 6,77 | 1,31 | 1,63 | 24,4% | 31,8% |
 | 02 Action européenne |  |  |  |  | 0,00 | 0,00 |  |  |
 | › 02 - 07 Action européenne hors contributions | 0,65 | 0,66 | 0,83 | 0,83 | 0,18 | 0,17 | 27,2% | 26,6% |
 | › 02 - 08 Contributions européennes | 80,16 | 80,16 | 101,28 | 101,28 | 21,13 | 21,13 | 26,4% | 26,4% |
@@ -1971,19 +1957,8 @@ Source : données MEAE, CDBE, présentation Cour des comptes
 | 105-99 | 278,35 | 278,35 | 303,95 | 303,95 | 25,60 | 25,60 | 9,2% | 9,2% |
 | Programme 151 | 350,02 | 348,18 | 377,16 | 378,46 | 27,15 | 30,28 | 7,8% | 8,7% |
 | 01 Offre d'un service public de qualité aux français de l'étranger |  |  |  |  | 0,00 | 0,00 |  |  |
-<!-- /tableau -->
-
-<!-- p. 73 -->
-
-ANNEXES
-
-73
-
-<!-- tableau id=p073-t114 pages=73 -->
-|  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 - 02 Services publics administratifs Français de l'étranger | 11,13 | 9,25 | 20,86 | 22,16 | 9,73 | 12,91 | 87,5% | 139,5% |
-| 01 - 12 Animation des postes consulaires | 34,86 | 34,88 | 30,56 | 30,56 | -4,30 | -4,32 | -12,3% | -12,4% |
+| › 01 - 02 Services publics administratifs Français de l'étranger | 11,13 | 9,25 | 20,86 | 22,16 | 9,73 | 12,91 | 87,5% | 139,5% |
+| › 01 - 12 Animation des postes consulaires | 34,86 | 34,88 | 30,56 | 30,56 | -4,30 | -4,32 | -12,3% | -12,4% |
 | 02 Accès des élèves français au réseau AEFE |  |  |  |  | 0,00 | 0,00 |  |  |
 | › 02 - 01 Aide à la scolarité | 80,46 | 80,46 | 83,78 | 83,78 | 3,32 | 3,32 | 4,1% | 4,1% |
 | › 02 - 02 Frais de scolarité |  |  |  |  | 0,00 | 0,00 |  |  |
@@ -2003,9 +1978,14 @@ ANNEXES
 | 185-06 | 66,83 | 66,83 | 70,25 | 70,25 | 3,43 | 3,43 | 5,1% | 5,1% |
 | 07 Diplomatie économique et développement du tourisme | 33,62 | 33,62 | 48,90 | 48,90 | 15,28 | 15,28 | 45,5% | 45,5% |
 | TOTAL | 2 857,35 | 2 864,25 | 3 045,07 | 3 040,23 | 187,72 | 175,98 | 6,6% | 6,1% |
-<!-- /tableau -->
+
+Source : données MEAE, CDBE, présentation Cour des comptes
 
 Source : données MEAE, AEBE au 08-02-2023, présentation Cour des comptes
+<!-- /tableau -->
+
+<!-- p. 73 -->
+<!-- entete-page: ANNEXES 73 -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
@@ -2017,9 +1997,9 @@ Source : données MEAE, AEBE au 08-02-2023, présentation Cour des comptes
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 105 | AE | 1 885,56 | 1 800,63 | 95,5% | 2 010,19 | 1 918,48 | 95,4% |
 | › | CP | 1 866,80 | 1 809,46 | 96,9% | 1 975,06 | 1 912,28 | 96,8% |
-| › P 151 | AE | 364,20 | 350,02 | 96,1% | 382,33 | 377,16 | 98,6% |
+| P 151 | AE | 364,20 | 350,02 | 96,1% | 382,33 | 377,16 | 98,6% |
 | › | CP | 364,54 | 348,18 | 95,5% | 385,01 | 378,46 | 98,3% |
-| › P 185 | AE | 709,86 | 706,71 | 99,6% | 751,58 | 749,43 | 99,7% |
+| P 185 | AE | 709,86 | 706,71 | 99,6% | 751,58 | 749,43 | 99,7% |
 | › | CP | 710,04 | 706,60 | 99,5% | 751,79 | 749,49 | 99,7% |
 | Total mission | AE | 2 959,63 | 2 857,35 | 96,5% | 3 144,10 | 3 045,07 | 96,9% |
 | › | CP | 2 941,39 | 2 864,25 | 97,4% | 3 111,86 | 3 040,23 | 97,7% |
@@ -2193,63 +2173,44 @@ ANNEXES
 
 ###### Tableau n° 10 : transferts entrants (HT2) :
 
-<!-- tableau id=p079-t213 pages=79 -->
+<!-- tableau id=p079-t213 pages=79-80 -->
 Tableau n° 10 : transferts entrants (HT2) :
 
-|  | Prog. sortant | Ministère |  | Prog. entrant | Objet | Objet | AE | CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 359 | SPM |  | 105 | Remboursement dépassement du budget du Forum des Mondes Méditerranéens |  | 1 293 458 | 1 293 458 |
-| 144 |  | MINARM | 105 |  |  | Financement pour les personnels affectés | 9 259 530 | 9 728 055 |
-|  |  |  |  |  |  | dans les enceintes diplomatiques |  |  |
-| 217 |  | MTES | 105 |  |  | Contribution de l'Etat au Forum de Paris sur | 250 000 | 250 000 |
-|  |  |  |  |  |  | la paix 2022 |  |  |
-| 134 |  | MINEFI | 105 |  |  | Contribution de l'Etat au Forum de Paris sur | 250 000 | 250 000 |
-|  |  |  |  |  |  | la paix 2022 |  |  |
-| 144 |  | MINARM | 105 |  |  | Contribution de l'Etat au Forum de Paris sur | 250 000 | 250 000 |
-|  |  |  |  |  |  | la paix 2022 |  |  |
-| 144 |  | MINARM | 105 |  |  | Financement du fonctionnement 2021 | 35 000 | 35 000 |
-|  |  |  |  |  |  | CNEMA |  |  |
-| 224 |  | Culture | 105 |  |  | Financement 2021 de l'association | 10 000 | 10 000 |
-|  |  |  |  |  |  | mémorielle IBUKA |  |  |
-| 230 |  | MENJS | 105 |  |  | Financement 2021 de l'association | 10 000 | 10 000 |
-|  |  |  |  |  |  | mémorielle IBUKA |  |  |
-| 218 |  | MEFSIN | 105 |  |  | Frais d'avocat dans le cadre du contentieux | 237 000 | 237 000 |
-|  |  |  |  |  |  | arbitral relatif à la Montagne d'Or |  |  |
-| 113 |  | MTE | 105 |  |  | Frais d'avocat dans le cadre du contentieux | 237 000 | 237 000 |
-|  |  |  |  |  |  | arbitral relatif à la Montagne d'Or |  |  |
-| 232 |  | MININT | 151 |  |  | Financement des dépenses engagées par le | 1 962 415 | 1 962 415 |
-|  |  |  |  |  |  | ministère de l'Europe et des affaires étrangères pour l'organisation des élections présidentielle et législatives 2022 au titre des |  |  |
-|  |  |  |  |  |  | Français de l'étranger, |  |  |
-| 232 |  | MININT | 151 |  |  | Financement des dépenses engagées par le | 3 400 | 3 400 |
-|  |  |  |  |  |  | MEAE pour l'équipement de quatre postes informatiques dans le cadre du référendum d'initiative partagée [Elections] |  |  |
-| 183 |  | Santé | 151 |  |  | Financement prise en charge des | 156 812 | 156 812 |
-|  |  |  |  |  |  | régularisations liées à des opérations 2021 suite au transfert au 01/01/2022 du dispositif des évacuations sanitaires du Vanuatu vers la |  |  |
-|  |  |  |  |  |  | Nouvelle Calédonie |  |  |
+| Prog. sortant | Ministère | Prog. entrant | Objet | AE | CP |
+| --- | --- | --- | --- | --- | --- |
+| 359 | SPM | 105 | Remboursement dépassement du budget du Forum des Mondes Méditerranéens | 1 293 458 | 1 293 458 |
+| 144 | MINARM | 105 | Financement pour les personnels affectés dans les enceintes diplomatiques | 9 259 530 | 9 728 055 |
+| 217 | MTES | 105 | Contribution de l'Etat au Forum de Paris sur la paix 2022 | 250 000 | 250 000 |
+| 134 | MINEFI | 105 | Contribution de l'Etat au Forum de Paris sur la paix 2022 | 250 000 | 250 000 |
+| 144 | MINARM | 105 | Contribution de l'Etat au Forum de Paris sur la paix 2022 | 250 000 | 250 000 |
+| 144 | MINARM | 105 | Financement du fonctionnement 2021 CNEMA | 35 000 | 35 000 |
+| 224 | Culture | 105 | Financement 2021 de l'association mémorielle IBUKA | 10 000 | 10 000 |
+| 230 | MENJS | 105 | Financement 2021 de l'association mémorielle IBUKA | 10 000 | 10 000 |
+| 218 | MEFSIN | 105 | Frais d'avocat dans le cadre du contentieux arbitral relatif à la Montagne d'Or | 237 000 | 237 000 |
+| 113 | MTE | 105 | Frais d'avocat dans le cadre du contentieux arbitral relatif à la Montagne d'Or | 237 000 | 237 000 |
+| 232 | MININT | 151 | Financement des dépenses engagées par le ministère de l'Europe et des affaires étrangères pour l'organisation des élections présidentielle et législatives 2022 au titre des Français de l'étranger, | 1 962 415 | 1 962 415 |
+| 232 | MININT | 151 | Financement des dépenses engagées par le MEAE pour l'équipement de quatre postes informatiques dans le cadre du référendum d'initiative partagée [Elections] | 3 400 | 3 400 |
+| 183 | Santé | 151 | Financement prise en charge des régularisations liées à des opérations 2021 suite au transfert au 01/01/2022 du dispositif des évacuations sanitaires du Vanuatu vers la Nouvelle Calédonie | 156 812 | 156 812 |
+| 224 | Culture | 185 | Frais de mission des deux collaborateurs de Jean-Luc Martinez, ambassadeur thématique pour la coopération internationale dans le domaine du patrimoine | 25 000 | 25 000 |
+| 224 | Culture | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 2 861 100 | 2 861 100 |
+| 150 | Ministère de l'enseignement supérieur, de la recherche et de l'innovation | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 1 430 550 | 1 430 550 |
+| 110 | Ministère de l'économie, des finances et de la relance | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 476 850 | 476 850 |
+| 232 | MININT | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 28 799 | 28 799 |
+| 216 | MININT | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 50 666 | 50 666 |
+| 303 | MININT | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 102 360 | 102 360 |
+| 104 | MININT | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 30 646 | 30 646 |
+| 354 | MININT | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 37 407 | 37 407 |
+| 152 | MININT | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 105 185 | 105 185 |
+| 207 | MININT | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 3 516 | 3 516 |
+| 161 | MININT | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 26 491 | 26 491 |
+| 176 | MININT | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 91 780 | 91 780 |
+| Total transferts entrants HT2 |  |  |  | 19 224 965 | 19 693 490 |
+
+Source : Cour des comptes, à partir des données Chorus et MEAE
 <!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-
-<!-- tableau id=p080-t114 pages=80 -->
-| Prog. sortant | Ministère | Prog. entrant | Objet | AE | CP |
-| --- | --- | --- | --- | --- | --- |
-| 224 | Culture | 185 | Frais de mission des deux collaborateurs de Jean-Luc Martinez, ambassadeur thématique pour la coopération internationale dans le domaine du patrimoine | 25 000 | 25 000 |
-| 224 | Culture | 185 |  | 2 861 100 | 2 861 100 |
-| 150 | Ministère de l'enseignement supérieur, de la recherche et de l'innovation | 185 |  | 1 430 550 | 1 430 550 |
-| 110 | Ministère de l'économie, des finances et de la relance | 185 |  | 476 850 | 476 850 |
-| › 232 | MININT | 185 |  | 28 799 | 28 799 |
-| › 216 | MININT | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 50 666 | 50 666 |
-| › 303 | MININT | 185 |  | 102 360 | 102 360 |
-| › 104 | MININT | 185 |  | 30 646 | 30 646 |
-| › 354 | MININT | 185 |  | 37 407 | 37 407 |
-| › 152 | MININT | 185 |  | 105 185 | 105 185 |
-| › 207 | MININT | 185 |  | 3 516 | 3 516 |
-| › 161 | MININT | 185 |  | 26 491 | 26 491 |
-| › 176 | MININT | 185 |  | 91 780 | 91 780 |
-| Total transferts entrants HT2 |  |  |  | 19 224 965 | 19 693 490 |
-<!-- /tableau -->
-
-Source : Cour des comptes, à partir des données Chorus et MEAE
 
 <!-- p. 81 -->
 

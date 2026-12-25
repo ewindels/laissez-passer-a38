@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 14
+    tableau: p014-t178
+    cellule: ["Total des mouvements de crédits dont :", "Mission › AE"]
+    imprime: "-34 986 000"
+    correct: "32 714 770"
+    motif: "total incohérent : les trois programmes font 32 714 770, comme les détails de la colonne Mission ; LFI + solde LFR + 32 714 770 = 2 596 949 149 (crédits disponibles)"
+  - page: 14
+    tableau: p014-t178
+    cellule: ["Total des mouvements de crédits dont :", "Mission › CP"]
+    imprime: "-36 986 000"
+    correct: "47 902 080"
+    motif: "total incohérent : les trois programmes font 47 902 080, comme les détails de la colonne Mission ; LFI + solde LFR + 47 902 080 = 2 741 029 363 (crédits disponibles)"
 ---
 
 <!-- p. 1 -->
@@ -329,15 +341,15 @@ Tableau n° 5 :  Synthèse de l’exécution des crédits de la mission Culture 
 |  | annulations | -21 130 000 | -23 130 000 | -3 500 500 | -3 500 500 | -9 474 000 | -9 474 000 | -34 104 500 | -36 104 500 |
 |  | solde | -20 985 000 | -22 985 000 | -3 485 500 | -3 485 500 | -9 323 000 | -9 323 000 | -33 793 500 | -35 793 500 |
 | Total des mouvements de crédits dont : |  | 21 382 977 | 33 520 596 | -2 641 332 | 6 292 633 | 13 973 125 | 8 088 851 | -34 986 000 | -36 986 000 |
-| reports virements |  | 7 469 199 | 28 669 176 | 473 064 | 407 029 | 15 686 228 | 13 579 786 | 23 628 491 | 42 655 991 |
-|  | ouvertures |  |  |  | 5 300 000 | 900 000 | 900 000 | 900 000 | 6 200 000 |
+| reports |  | 7 469 199 | 28 669 176 | 473 064 | 407 029 | 15 686 228 | 13 579 786 | 23 628 491 | 42 655 991 |
+| virements | ouvertures |  |  |  | 5 300 000 | 900 000 | 900 000 | 900 000 | 6 200 000 |
 |  | annulations | -472 875 | -5 772 875 | -240 000 | -240 000 | -187 125 | -187 125 | -900 000 | -6 200 000 |
 |  | solde | -472 875 | -5 772 875 | -240 000 | 5 060 000 | 712 875 | 712 875 | 0 | 0 |
 | transferts | ouvertures | 2 496 616 | 3 496 616 |  |  | 1 867 724 | 1 867 724 | 4 364 340 | 5 364 340 |
 |  | annulations | -200 000 | -200 000 |  |  | -6 449 888 | -6 449 888 | -6 649 888 | -6 649 888 |
 |  | solde | 2 296 616 | 3 296 616 |  |  | -4 582 164 | -4 582 164 | -2 285 548 | -1 285 548 |
-| décrets d'avance répartition dépenses accidentelles | annulations | -3 130 228 | -16 200 000 | -3 700 000 |  | -5 870 034 | -6 114 466 | -12 700 262 | -22 314 466 |
-|  |  |  |  |  |  |  |  | 0 | 0 |
+| décrets d'avance | annulations | -3 130 228 | -16 200 000 | -3 700 000 |  | -5 870 034 | -6 114 466 | -12 700 262 | -22 314 466 |
+| répartition dépenses accidentelles |  |  |  |  |  |  |  | 0 | 0 |
 | annulations |  | -1 492 469 | -687 185 |  |  | -1 192 500 | -1 192 500 | -2 684 969 | -1 879 685 |
 | Fonds de concours |  | 15 781 801 | 23 283 931 |  |  | 8 729 231 | 5 195 831 | 24 511 032 | 28 479 762 |
 | Attribution de produits |  | 930 933 | 930 933 | 825 604 | 825 604 | 489 489 | 489 489 | 2 246 026 | 2 246 026 |
@@ -859,17 +871,9 @@ Tableau n° 14 : Evolution des subventions versées aux opérateurs de la missio
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2012/ 2011 | 2012/ 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Subventions pour charges de |  |  |  |  |  |  |  |  |
-| service public et dotation en fonds propres | 814,2 | 829,8 | 883,4 | 847,1 | 919,9 | 830,8 |  |  |
-| + |  |  |  |  |  | 0 | -9,7% | 2,0% |
-| + | 7 | 4 | 4 | 6 | 0 |  |  |  |
-| (CP) |  |  |  |  |  |  |  |  |
-| Autres |  |  |  |  |  |  |  | - |
-| subventions | 27,83 | 27,85 | 26,93 | 19,99 | 10,46 | 9,48 | -9,4% |  |
-| (CP) |  |  |  |  |  |  |  | 65,9% |
-| Total | 842,0 | 857,7 | 910,3 | 867,1 | 930,3 | 840,2 |  |  |
-| + |  |  |  |  |  | 8 | -9,7% | -0,2% |
-| + | 9 | 0 | 7 | 5 | 6 |  |  |  |
+| Subventions pour charges de service public et dotation en fonds propres (CP) | 814,27 | 829,84 | 883,44 | 847,16 | 919,90 | 830,80 | -9,7% | 2,0% |
+| Autres subventions (CP) | 27,83 | 27,85 | 26,93 | 19,99 | 10,46 | 9,48 | -9,4% | -65,9% |
+| Total | 842,09 | 857,70 | 910,37 | 867,15 | 930,36 | 840,28 | -9,7% | -0,2% |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après données du ministère de la culture et de la communication (réponse à la question 38). Transférés à la mission Médias en 2011, la BnF, la Cinémathèque, la BPI et le CNL ne sont pas comptabilisés dans ce tableau. A l’inverse, les dépenses de personnel de l’ancienne direction du développement des médias, rattachée au ministère de la culture et de la communication en 2009, sont réintégrées dès 2007. De la même façon, les crédits correspondant aux emplois recherche payés jusqu’en 2010 sur le programme 186 sont réintégrés dans ce tableau dès 2007. Enfin, les subventions d’investissement versées à partir de 2012 partiellement sur le titre 7 sont réintégrées dans le tableau afin de garder la visibilité sur l’évolution des chiffres en dehors des effets de périmètre.

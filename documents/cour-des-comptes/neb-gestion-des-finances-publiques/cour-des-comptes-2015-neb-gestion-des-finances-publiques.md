@@ -605,12 +605,12 @@ Tableau n° 9 :  Prévisions et exécutions du titre 2 de la mission GFPRH
 | En M€ | En M€ | P 156 | P 218 | P 302 | P 148 | Mission |
 | --- | --- | --- | --- | --- | --- | --- |
 | Crédits ouverts en LFI 2015 | CAS Pens. | 2 219,2 | 145,2 | 342,8 |  | 2 707,3 |
-| › | Hors CAS | 4 858,5 | 365,9 | 788,9 | 0,2 | 6 013,5 |
-| › | Total T2 | 7 077,7 | 511,1 | 1 131,7 | 0,2 | 8 720,7 |
-| › Crédits disponibles après les mouvements en gestion 2015 (transf. annul. vrts, LFR) | Total T2 | 7 060,2 | 508,0 | 1 137,4 | 0,2 | 8 705,7 |
-| › Exécution 2015 | CAS Pens. | 2 212,6 | 147,7 | 345,8 |  | 2 706,1 |
-| › | Hors CAS | 4 846,7 | 359,3 | 791,0 | 0,2 | 5 997,2 |
-| › | Total T2 | 7 059,3 | 507,0 | 1 136,8 | 0,2 | 8 703,3 |
+|  | Hors CAS | 4 858,5 | 365,9 | 788,9 | 0,2 | 6 013,5 |
+|  | Total T2 | 7 077,7 | 511,1 | 1 131,7 | 0,2 | 8 720,7 |
+| Crédits disponibles après les mouvements en gestion 2015 (transf. annul. vrts, LFR) | Total T2 | 7 060,2 | 508,0 | 1 137,4 | 0,2 | 8 705,7 |
+| Exécution 2015 | CAS Pens. | 2 212,6 | 147,7 | 345,8 |  | 2 706,1 |
+|  | Hors CAS | 4 846,7 | 359,3 | 791,0 | 0,2 | 5 997,2 |
+|  | Total T2 | 7 059,3 | 507,0 | 1 136,8 | 0,2 | 8 703,3 |
 <!-- /tableau -->
 
 Source : Secrétaire général des ministères économiques et financiers
