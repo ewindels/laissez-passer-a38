@@ -388,24 +388,6 @@ L’OMS estime que 23 % des décès et 25 % des pathologies chroniques dans le m
 <!-- p. 19 -->
 <!-- pied-page: Présentation des crédits et des dispositifs, Les déterminants comportementaux 15 -->
 
-1.1 Information, promotion, éducation à la santé
-
-1.2 Lutte contre les addictions
-
-Collectivités territoriales
-
-1.3 Nutrition-santé et sport-santé
-
-État
-
-1.4 Santé mentale
-
-Sécurité sociale
-
-1.5 Lutte contre les traumatismes et les violences
-
-0 € 200 000 000 € 400 000 000 € 600 000 000 €
-
 ## Graphique 7 – Répartition des dépenses de prévention au sein des sous-thématiques de la thématique Déterminants comportementaux en 2024 (crédits de paiement [CP])
 
 <!-- p. 20 -->
@@ -1086,24 +1068,6 @@ La politique du Gouvernement de lutte contre la pauvreté et la précarité alim
 
 Cette thématique concerne les dispositifs de recherche active organisées dans le cadre de campagnes et dirigée vers une maladie spécifiquement identifiée (cancer du sein, du colon, VIH, IST, etc.), avant qu’un diagnostic n’ait été fait (l’examen de dépistage est intégré, l’examen de diagnostic est exclu). Les analyses biologiques en laboratoire recensées dans la consommation de soins et de biens médicaux (CSBM) sont par principe exclues de la prévention puisque considérés comme partie des soins curatifs. Les sous-thématiques dédiées sont (6) : Dépistage, lutte contre les IST, VIH et hépatites virales ; Dépistage, lutte contre les maladies infectieuses (hors IST) ; Dépistage des cancers ; Dépistages COVID-19 ; Dépistage néonatal ; Dépistage, repérage autres maladies et troubles.
 
-2.1 Dépistage, lutte contre les IST, VIH et hépatites virales
-
-2.2 Dépistage, lutte contre les maladies infectieuses (hors IST)
-
-2.3 Dépistage des cancers
-
-Collectivités territoriales État
-
-2.4 Dépistages COVID-19
-
-Sécurité sociale
-
-2.5 Dépistage néonatal
-
-2.6 Dépistage, repérage autres maladies et troubles
-
-0 € 50 000 000 € 100 000 000 € 150 000 000 € 200 000 000 €
-
 ## Graphique 9 – Répartition des dépenses de prévention au sein des sous-thématiques de la thématique « Détection précoce des maladies » en 2024 (CP)
 
 # 3.2.1. Les dispositifs de prévention relatifs à la détection précoce des maladies financés par la Sécurité sociale
@@ -1224,10 +1188,6 @@ Présentation des crédits et des dispositifs, Les programmes de vaccination 72
 
 <!-- p. 77 -->
 
-3.1 Vaccination Collectivités territoriales
-
-0 € 500 000 000 € 1 000 000 000 € 1 500 000 000 €
-
 ## Graphique 11 – Répartition des dépenses de prévention au sein des sous-thématiques de la thématique « Programmes de vaccination » en 2024 (CP)
 
 # 3.3.1. Les programmes de vaccination financés par la Sécurité sociale en 2024
@@ -1303,24 +1263,6 @@ Cette thématique concentre la surveillance active des conditions de santé à s
 <!-- pied-page: Présentation des crédits et des dispositifs, Les consultations de prévention 76 -->
 
 Cette dernière sous-thématique regroupe les dispositifs de promotion et de prévention de la santé des travailleurs, à la fois sur les volets médecine du travail et prévention des risques professionnels et à la fois sur le volet prévention et promotion de la santé dans le cadre de l’activité professionnelle (nutrition, vaccination, santé mentale etc.).
-
-4.1 Examens de santé
-
-4.2 Bilans bucco-dentaires
-
-4.3 Santé de la famille, de la mère et de l'enfant
-
-Collectivités territoriales État
-
-4.4 Handicaps et perte d'autonomie
-
-Sécurité sociale
-
-4.6 Suivi des populations spécifiques
-
-4.7 Santé au travail et risques professionnels
-
-0 € 200 000 000 € 400 000 000 € 600 000 000 € 800 000 000 € 1 000 000 000 €
 
 ## Graphique 13 – Répartition des dépenses de prévention au sein des sous-thématiques de la thématique Consultations de prévention » en 2024 (CP)
 
@@ -2039,22 +1981,6 @@ Présentation des crédits et des dispositifs, Les déterminants environnementau
 
 Les sous-thématiques dédiées sont au nombre de 5 : Environnement extérieur et produits chimiques ; Environnement intérieur non-industriel ; Qualité des eaux ; Perturbateurs endocriniens et autres risques émergents ; Autres expositions. Les dispositifs relatifs à la pollution de l’air extérieur se retrouvent au sein de la sous-thématique « environnement extérieur et produits chimiques ».
 
-5.1 Environnement extérieur et produits chimiques
-
-5.2 Environnement intérieur non-industriel
-
-État
-
-5.3 Qualité des eaux
-
-Sécurité sociale
-
-5.4 Perturbateurs endocriniens et autres risques émergents
-
-5.5 Autres expositions
-
-0 € 50 000 000 € 100 000 000 € 150 000 000 € 200 000 000 €
-
 ## Graphique 17 – Répartition des dépenses de prévention au sein des sous-thématiques de la thématique « Déterminants environnementaux » en 2024 (CP)
 
 # 3.5.1. Les dispositifs de prévention relatifs aux déterminants environnementaux financés par la Sécurité sociale
@@ -2350,16 +2276,6 @@ En 2025, la création du programme 235 « Sûreté nucléaire et radioprotection
 # 3.6. La veille et la sécurité sanitaires
 
 Cette thématique couvre les activités de prévention, de surveillance et de gestion des risques liés aux maladies et agents pathogènes émergents ou ré-émergents ainsi que la politique de préparation et de gestion des crises et urgences sanitaires. Les sous-thématiques dédiées sont au nombre de 3 : Surveillance épidémiologique et contrôle des risques et maladies ; Préparation des interventions en cas de catastrophe et d’urgence ; Événements indésirables associés aux soins. Les dispositifs relatifs à la prévention de l’antibiorésistance se retrouvent au sein de la sous-thématique « évènements indésirables associés au soins ».
-
-6.1 Surveillance épidémiologique et contrôle des risques et maladies
-
-6.2 Préparation des interventions en cas de catastrophe et d'urgence
-
-État
-
-Sécurité sociale
-
-6.3 Événements indésirables associés aux soins
 
 ## Graphique 18 – Répartition des dépenses de prévention au sein des sous-thématiques de la thématique « Veille et sécurité sanitaires » en 2024 (CP)
 
