@@ -578,24 +578,29 @@ Le montant total des charges de service public de l’énergie constatées au ti
 
 ##### Tableau 5 : Charges de service public de l’énergie constatées au titre de 2024, hors charges liées aux boucliers tarifaires et amortisseurs
 
-<!-- tableau id=p020-t109 pages=20 -->
+<!-- tableau id=p020-t109 pages=20 unite="en M€" -->
 Tableau 5 : Charges de service public de l’énergie constatées au titre de 2024, hors charges liées aux boucliers tarifaires et amortisseurs
 
-| en M€ 1. Eolien terrestre 1. Soutien ENR 2. Eolien en mer 3. Photovoltaïque électrique en 4. Bio-énergies métropole 5. Autres énergies TOTAL 2. Injection biométhane 1. Transition énergétique 3. Soutien en 2. Mécanismes de solidarité ZNI TOTAL 4. Cogénération et autres moyens thermiques 5. Effacement 1. Compensation FSL 6. Dispositifs 2. Afficheur déporté sociaux 3. Autres TOTAL 7. Frais divers 1. Frais de gestion | en M€ 1. Eolien terrestre 1. Soutien ENR 2. Eolien en mer 3. Photovoltaïque électrique en 4. Bio-énergies métropole 5. Autres énergies TOTAL 2. Injection biométhane 1. Transition énergétique 3. Soutien en 2. Mécanismes de solidarité ZNI TOTAL 4. Cogénération et autres moyens thermiques 5. Effacement 1. Compensation FSL 6. Dispositifs 2. Afficheur déporté sociaux 3. Autres TOTAL 7. Frais divers 1. Frais de gestion | Charges constatées au titre de 2024 (juil 25) -68,9 | Mise à jour de la prévision au titre de 2024 (juil 24) -250,8 241,5 2 187,0 385,6 -38,7 2 524,6 1 061,8 1 164,0 | Ecart en M€ 181,9 -13,8 221,5 8,4 -22,3 375,7 -32,5 48,0 | Ecart en % 73% -6% 10% 2% -58% 15% -3% 4% |
+|  |  | Charges constatées au titre de 2024 (juil 25) | Mise à jour de la prévision au titre de 2024 (juil 24) | Ecart en M€ | Ecart en % |
 | --- | --- | --- | --- | --- | --- |
-|  |  | 227,7 |  |  |  |
-|  |  | 2 408,5 |  |  |  |
-|  |  | 394,0 |  |  |  |
-|  |  | -61,0 |  |  |  |
-|  |  | 2 900,3 1 029,3 1 211,9 1 258,3 |  |  |  |
-|  |  |  | 1 261,8 | -3,5 | 0% |
-|  |  | 2 470,2 354,9 189,0 28,5 | 2 425,8 | 44,5 55,2 -9,7 0,4 | 2% 18% -5% 1% |
-|  |  |  | 299,7 198,7 28,2 |  |  |
-|  |  | 1,4 | 6,2 7,0 | -4,9 | -78% |
-|  | 3. Autres TOTAL 1. Frais de gestion | 3,1 |  | -3,9 | -56% |
-|  |  | 33,0 41,4 97,6 94,5 7 074,3 6 646,5 | 41,4 | -8,4 -20% 3,1 3% 427,8 6% |  |
-|  |  |  | 94,5 |  |  |
-| Total |  |  | 6 646,5 |  |  |
+| 1. Soutien ENR électrique en métropole | 1. Eolien terrestre | -68,9 | -250,8 | 181,9 | 73% |
+| › | 2. Eolien en mer | 227,7 | 241,5 | -13,8 | -6% |
+| › | 3. Photovoltaïque | 2 408,5 | 2 187,0 | 221,5 | 10% |
+| › | 4. Bio-énergies | 394,0 | 385,6 | 8,4 | 2% |
+| › | 5. Autres énergies | -61,0 | -38,7 | -22,3 | -58% |
+| › | TOTAL | 2 900,3 | 2 524,6 | 375,7 | 15% |
+| 2. Injection biométhane |  | 1 029,3 | 1 061,8 | -32,5 | -3% |
+| 3. Soutien en ZNI | 1. Transition énergétique | 1 211,9 | 1 164,0 | 48,0 | 4% |
+| › | 2. Mécanismes de solidarité | 1 258,3 | 1 261,8 | -3,5 | 0% |
+| › | TOTAL | 2 470,2 | 2 425,8 | 44,5 | 2% |
+| 4. Cogénération et autres moyens thermiques |  | 354,9 | 299,7 | 55,2 | 18% |
+| 5. Effacement |  | 189,0 | 198,7 | -9,7 | -5% |
+| 6. Dispositifs sociaux | 1. Compensation FSL | 28,5 | 28,2 | 0,4 | 1% |
+| › | 2. Afficheur déporté | 1,4 | 6,2 | -4,9 | -78% |
+| › | 3. Autres | 3,1 | 7,0 | -3,9 | -56% |
+| › | TOTAL | 33,0 | 41,4 | -8,4 | -20% |
+| 7. Frais divers | 1. Frais de gestion | 97,6 | 94,5 | 3,1 | 3% |
+| Total |  | 7 074,3 | 6 646,5 | 427,8 | 6% |
 <!-- /tableau -->
 
 Les charges constatées au titre de 2024 sont en hausse de 427,8 M€ par rapport à la mise à jour de la prévision au titre de cette même année, effectuée en juillet 2024. Cet écart est intégré à la réévaluation des charges de service public à compenser en 2025, comme détaillé au sein de la section Erreur ! Source du renvoi introuvable..
@@ -622,28 +627,34 @@ La mise à jour du montant total des charges de service public de l’énergie p
 
 ##### Tableau 6 : Mise à jour de la prévision des charges de service public de l’énergie au titre de 2025 hors charges liées aux boucliers tarifaires et amortisseurs
 
-<!-- tableau id=p021-t287 pages=21 -->
+<!-- tableau id=p021-t287 pages=21 unite="en M€" -->
 Tableau 6 : Mise à jour de la prévision des charges de service public de l’énergie au titre de 2025 hors charges liées aux boucliers tarifaires et amortisseurs
 
-| en M€ 1. Eolien terrestre 2. Eolien en mer 1. Soutien ENR 3. Photovoltaïque électriques en 4. Bio-énergies métropole 5. Autres énergies TOTAL 2. Injection biométhane 1. Transition énergétique 3. Soutien en 2. Mécanismes de solidarité ZNI TOTAL | en M€ 1. Eolien terrestre 2. Eolien en mer 1. Soutien ENR 3. Photovoltaïque électriques en 4. Bio-énergies métropole 5. Autres énergies TOTAL 2. Injection biométhane 1. Transition énergétique 3. Soutien en 2. Mécanismes de solidarité ZNI TOTAL | Mise à jour de la prévision 2025 (juil 2025) 929,6 | Prévision initiale au titre de 2025 (juil 2024) | Ecart en M€ 696,0 -9,4 | Ecart en % 298% -2% |
+|  |  | Mise à jour de la prévision 2025 (juil 2025) | Prévision initiale au titre de 2025 (juil 2024) | Ecart en M€ | Ecart en % |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  | 233,7 |  |  |
-|  |  | 586,5 | 595,9 |  |  |
-|  |  | 3 785,6 | 2 853,4 | 932,2 | 33% |
-|  |  | 754,1 | 570,6 | 183,5 | 32% |
-|  | 5. Autres énergies | 146,4 | 81,4 | 65,0 | 80% |
-|  |  | 6 202,3 1 128,9 1 666,5 | 4 335,0 1 182,4 1 433,4 | 1 867,3 -53,5 233,1 | 43% -5% 16% |
-| + |  | 1 634,7 | 1 567,2 | 67,5 | 4% |
-| + |  | 3 301,2 | 3 000,6 | 300,6 | 10% |
-| 4. Cogénération et autres moyens thermiques 5. Effacement 1. Compensation FSL 6. Dispositifs 2. Afficheur déporté sociaux 3. Autres TOTAL |  | 717,7 132,4 29,7 | 553,3 316,0 26,5 | 164,5 -183,6 3,2 | 30% -58% 12% |
+| 1. Soutien ENR électriques en métropole | 1. Eolien terrestre | 929,6 | 233,7 | 696,0 | 298% |
+| › | 2. Eolien en mer | 586,5 | 595,9 | -9,4 | -2% |
+| › | 3. Photovoltaïque | 3 785,6 | 2 853,4 | 932,2 | 33% |
+| › | 4. Bio-énergies | 754,1 | 570,6 | 183,5 | 32% |
+| › | 5. Autres énergies | 146,4 | 81,4 | 65,0 | 80% |
+| › | TOTAL | 6 202,3 | 4 335,0 | 1 867,3 | 43% |
+| 2. Injection biométhane |  | 1 128,9 | 1 182,4 | -53,5 | -5% |
+| 3. Soutien en ZNI | 1. Transition énergétique | 1 666,5 | 1 433,4 | 233,1 | 16% |
+| › | 2. Mécanismes de solidarité | 1 634,7 | 1 567,2 | 67,5 | 4% |
+| › | TOTAL | 3 301,2 | 3 000,6 | 300,6 | 10% |
+| 4. Cogénération et autres moyens thermiques |  | 717,7 | 553,3 | 164,5 | 30% |
+| 5. Effacement |  | 132,4 | 316,0 | -183,6 | -58% |
+| 6. Dispositifs sociaux | 1. Compensation FSL | 29,7 | 26,5 | 3,2 | 12% |
 | › | 2. Afficheur déporté | 2,4 | 6,1 | -3,7 | -61% |
 | › | 3. Autres | 5,0 | 7,2 | -2,2 | -31% |
-| + |  | 37,0 | 39,7 99,1 9 526,0 | -2,7 13,9 2 106,5 | -7% 14% 22% |
-| ›› 7. Frais divers | 1. Frais de gestion | 113,0 |  |  |  |
-| Sous total hors BT et amo. |  | 11 632,6 |  |  |  |
-| L’écart de pré | vision s’explique par : | es charges liées aux é la cogénération au gaz | nergies renouvelabl naturel en France h | es électriques et de exagonale. |  |
-| • une hausse de 1 867,3 M€ d 164,5 M€ des charges liées à |  |  |  |  |  |
+| › | TOTAL | 37,0 | 39,7 | -2,7 | -7% |
+| 7. Frais divers | 1. Frais de gestion | 113,0 | 99,1 | 13,9 | 14% |
+| Sous total hors BT et amo. |  | 11 632,6 | 9 526,0 | 2 106,5 | 22% |
 <!-- /tableau -->
+
+L’écart de prévision s’explique par :
+
+- une hausse de 1 867,3 M€ des charges liées aux énergies renouvelables électriques et de 164,5 M€ des charges liées à la cogénération au gaz naturel en France hexagonale.
 
 [^31]: 31 Les prix de gros de l’électricité et du gaz servent de référence au calcul des coûts évités par l’obligation d’achat d’électricité et de gaz en France hexagonale continentale (à l’exception des ELD pour les volumes d’électricité substitués à l’approvisionnement au tarif de cession). Les prévisions au titre des années 2025 et 2026 s’appuient notamment sur les prix à terme constatés sur la deuxième quinzaine de mai. La même référence est retenue pour évaluer les prévisions de valorisation de l’énergie produite par les installations sous complément de rémunération.
 
@@ -888,32 +899,32 @@ Tableau 11 : Répartition par actions des charges de service public de l’éner
 | › | 5. Autres énergies | 135,4 |
 | › | TOTAL | 7 399,7 |
 | 2. Injection biométhane |  | 1 326,5 |
-| › 3. Soutien en ZNI | 1. Transition énergétique | 13,9 |
+| 3. Soutien en ZNI | 1. Transition énergétique | 13,9 |
 | › | 2. Mécanismes de solidarité | 100,8 |
 | › | TOTAL | 114,7 |
 | 4. Cogénération et autres moyens thermiques |  | 645,9 |
 | 5. Effacement |  | 148,8 |
-| › 6. Dispositifs sociaux | 1. Compensation FSL | 30,9 |
+| 6. Dispositifs sociaux | 1. Compensation FSL | 30,9 |
 | › | 2. Afficheur déporté | 2,6 |
 | › | 3. Autres | 3,5 |
 | › | TOTAL | 37,0 |
-| › 1. Frais de gestion + Frais financiers + Défaut de recouvrement 7. Frais divers 2. Frais d'intermédiation (1) 3. Complément de prix ARENH TOTAL Total hors BT et amo. | 1. Frais de gestion + Frais financiers + Défaut de recouvrement 2. Frais d'intermédiation (1) | 89,7 |
-| › |  | 0,7 |
-| › |  | -110,3 |
-|  |  | -19,9 9 652,7 |
-| › 8. Mesures exceptionnelles de protection des | 1. Mesures à destination des consommateurs d'électricité | 26,0 |
-|  | 2. Mesures à destination des consommateurs de gaz | 10,5 |
-| › consommateurs | TOTAL | 36,5 |
+| 7. Frais divers | 1. Frais de gestion + Frais financiers + Défaut de recouvrement | 89,7 |
+| › | 2. Frais d'intermédiation (1) | 0,7 |
+| › | 3. Complément de prix ARENH | -110,3 |
+| › | TOTAL | -19,9 |
+| Total hors BT et amo. |  | 9 652,7 |
+| 8. Mesures exceptionnelles de protection des consommateurs | 1. Mesures à destination des consommateurs d'électricité | 26,0 |
+| › | 2. Mesures à destination des consommateurs de gaz | 10,5 |
+| › | TOTAL | 36,5 |
 | TOTAL des charges inscrites au budget |  | 9 689,2 |
-|  | 1. Transition énergétique | 2 083,1 |
-| Soutien en ZNI |  |  |
-| › compensé par une part de l'accise | 2. Mécanismes de solidarité | 1 166,4 |
+| Soutien en ZNI compensé par une part de l'accise | 1. Transition énergétique | 2 083,1 |
+| › | 2. Mécanismes de solidarité | 1 166,4 |
 | › | 3. Frais financiers | 0,7 |
-|  | TOTAL | 3 250,2 |
+| › | TOTAL | 3 250,2 |
 | TOTAL des charges à compenser en 2026 |  | 12 939,4 |
-<!-- /tableau -->
 
 (1) Les frais d’intermédiation sont composés des frais de gestion de la Caisse des dépôts et consignations et de ceux de EEX pour la mise aux enchères des garanties d’origine en électricité.
+<!-- /tableau -->
 
 [^45]: 45 Article 20 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025.
 

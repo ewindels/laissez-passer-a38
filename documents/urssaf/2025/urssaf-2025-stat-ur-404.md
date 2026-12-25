@@ -382,7 +382,7 @@ Note : les chiffres en gras portent sur le périmètre des régions administrati
 <!-- tableau id=p009-t112 pages=9 -->
 Révisions par rapport à la précédente publication des évolutions trimestrielles de la masse salariale et des effectifs salariés sur les deux trimestres précédents
 
-| Grands secteurs d’activité | Masse salariale en points de pourcentage 2024 T4 2025 T1 | Masse salariale en points de pourcentage 2024 T4 2025 T1 | Effectifs salariés en points de en milliers pourcentage 2024 T4 2025 T1 2024 T4 2025 T1 | Effectifs salariés en points de en milliers pourcentage 2024 T4 2025 T1 2024 T4 2025 T1 | Effectifs salariés en points de en milliers pourcentage 2024 T4 2025 T1 2024 T4 2025 T1 | Effectifs salariés en points de en milliers pourcentage 2024 T4 2025 T1 2024 T4 2025 T1 |
+| Grands secteurs d’activité | Masse salariale › en points de pourcentage › 2024 T4 | Masse salariale › en points de pourcentage › 2025 T1 | Effectifs salariés › en milliers › 2024 T4 | Effectifs salariés › en milliers › 2025 T1 | Effectifs salariés › en points de pourcentage › 2024 T4 | Effectifs salariés › en points de pourcentage › 2025 T1 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Industrie | 0,0 | 0,0 | 0,6 | 0,3 | 0,0 | 0,0 |
 | Construction | 0,0 | 0,0 | 0,8 | 1,9 | 0,0 | 0,1 |
@@ -391,58 +391,57 @@ Révisions par rapport à la précédente publication des évolutions trimestrie
 | Intérimaires | 0,3 | 0,6 | 2,1 | 0,0 | 0,3 | 0,0 |
 | Total | 0,0 | 0,0 | 15,0 | -1,3 | 0,1 | 0,0 |
 | Total hors intérimaires | 0,0 | 0,0 | 13,0 | -1,3 | 0,1 | 0,0 |
+
+Source : Urssaf ; Dares (effectifs intérimaires)
 <!-- /tableau -->
 
 Note de lecture : par rapport à la publication du 28 mai 2025, l’évolution des effectifs salariés totaux a été révisée à la baisse de 1 300 postes pour le premier trimestre 2025 et à la hausse de 15 000 postes pour le quatrième trimestre 2024. En termes de pourcentage, l’évolution n’a pas été révisée pour le premier trimestre 2025 et  est révisée à la hausse de 0,1 point pour le quatrième trimestre 2024.
 
-### Source : Urssaf ; Dares (effectifs intérimaires)
-
 <!-- tableau id=p009-t296 pages=9 -->
-Source : Urssaf ; Dares (effectifs intérimaires)
+| Secteurs d’activité (NACE38) | Secteurs d’activité (NACE38) | Masse salariale › en points de pourcentage › 2024 T4 | Masse salariale › en points de pourcentage › 2025 T1 | Effectifs salariés › en milliers › 2024 T4 | Effectifs salariés › en milliers › 2025 T1 | Effectifs salariés › en points de pourcentage › 2024 T4 | Effectifs salariés › en points de pourcentage › 2025 T1 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BZ | Industries extractives | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | 0,0 |
+| CA | Industries agro-alimentaires | 0,0 | 0,0 | 0,2 | 0,7 | 0,0 | 0,1 |
+| CB | Habillement, textile et cuir | 0,1 | -0,2 | 0,1 | 0,0 | 0,1 | 0,0 |
+| CC | Bois et papier | 0,1 | -0,2 | 0,0 | 0,0 | 0,0 | 0,0 |
+| CD | Cokéfaction et raffinage | 0,2 | 0,2 | 0,0 | 0,0 | -0,1 | 0,1 |
+| CE | Industrie chimique | -0,1 | -0,2 | 0,1 | -0,1 | 0,1 | -0,1 |
+| CF | Industrie pharmaceutique | -0,2 | -0,1 | 0,0 | 0,0 | 0,0 | 0,0 |
+| CG | Industrie des plastiques … | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 |
+| CH | Métallurgie et fab. de produits métal. | 0,1 | -0,1 | 0,0 | 0,3 | 0,0 | 0,1 |
+| CI | Fab. de produits informatiques, électr. et optiques | -0,2 | -0,1 | 0,0 | -0,1 | 0,0 | -0,1 |
+| CJ | Fabrication d'équipements élec. | -0,1 | -0,4 | 0,1 | 0,0 | 0,1 | 0,0 |
+| CK | Fabrication machines et équip. n.c.a. | -0,2 | 0,4 | 0,0 | -0,2 | 0,0 | -0,1 |
+| CL | Fabrication de matériels de transport | -0,1 | 0,1 | 0,0 | -0,1 | 0,0 | 0,0 |
+| CM | Autres industries manufacturières... | 0,1 | 0,0 | 0,2 | 0,0 | 0,1 | 0,0 |
+| DZ | Produc. et distribution d'électricité, gaz | 0,0 | 0,0 | -0,1 | -0,1 | 0,0 | -0,1 |
+| EZ | Production et distribution d'eau … | 0,0 | -0,2 | 0,1 | -0,1 | 0,0 | 0,0 |
+| FZ | Construction | 0,0 | 0,0 | 0,8 | 1,9 | 0,0 | 0,1 |
+| GZ | Commerce, réparation auto moto | 0,0 | 0,0 | -0,4 | 0,5 | 0,0 | 0,0 |
+| HZ | Transports et entreposage | 0,0 | 0,1 | 0,4 | 0,6 | 0,0 | 0,0 |
+| IZ | Hébergement et restauration | 0,0 | 0,1 | 4,6 | -5,6 | 0,3 | -0,4 |
+| JA | Edition et audiovisuel | 0,0 | 0,0 | -0,4 | 0,7 | -0,1 | 0,3 |
+| JB | Télécommunications | 0,0 | -0,2 | 0,1 | 0,0 | 0,1 | 0,0 |
+| JC | Activités informatiques | -0,1 | 0,0 | -0,1 | 0,3 | 0,0 | 0,0 |
+| KZ | Activités financières et d'assurance | 0,0 | 0,0 | -0,1 | 0,0 | 0,0 | 0,0 |
+| LZ | Activités immobilières | 0,1 | 0,3 | 0,8 | 1,4 | 0,3 | 0,5 |
+| MA | Activités juridiques, de conseil … | 0,0 | 0,2 | 1,0 | 0,3 | 0,1 | 0,0 |
+| MB | Recherche et développement | 0,0 | -0,3 | 0,0 | 0,0 | 0,0 | 0,0 |
+| MC | Autres activités scientifiques et tech. | 0,1 | -0,1 | 0,3 | 0,4 | 0,1 | 0,2 |
+| NZ | Activités de services administratifs … | 0,0 | 0,0 | 5,4 | -4,8 | 0,2 | -0,2 |
+| OZ | Administration publique | 0,2 | 0,2 | 0,1 | -0,5 | 0,1 | -0,2 |
+| PZ | Enseignement | 0,1 | -0,1 | -0,1 | 0,0 | 0,0 | 0,0 |
+| QA | Activités pour la santé humaine | 0,1 | 0,1 | 0,8 | 0,6 | 0,1 | 0,1 |
+| QB | Action sociale et héberg. médico-social | 0,0 | 0,1 | -0,4 | -0,9 | 0,0 | -0,1 |
+| RZ | Arts, spectacles et activités récréatives | 0,1 | 0,0 | 1,1 | 2,7 | 0,3 | 0,8 |
+| SZ | Autres activités de services | 0,0 | 0,0 | 0,4 | 1,0 | 0,1 | 0,2 |
+|  | Total | 0,0 | 0,0 | 15,0 | -1,3 | 0,1 | 0,0 |
+|  | Total hors intérim | 0,0 | 0,0 | 13,0 | -1,3 | 0,1 | 0,0 |
 
-| Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 | Masse salariale Effectifs salariés Secteurs d’activité en points de pourcentage en milliers en points de pourcentage (NACE38) 2024 T4 2025 T1 2024 T4 2025 T1 2024 T4 2025 T1 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BZ |  |  | Industries extractives | 0,0 |  |  | 0,3 | 0,0 |  |  | 0,0 |  | 0,0 | 0,0 |
-| CA |  |  | Industries agro-alimentaires | 0,0 |  |  | 0,0 | 0,2 |  |  | 0,7 |  | 0,0 | 0,1 |
-| CB |  |  | Habillement, textile et cuir | 0,1 |  |  | -0,2 | 0,1 |  |  | 0,0 |  | 0,1 | 0,0 |
-| CC |  |  | Bois et papier | 0,1 |  |  | -0,2 | 0,0 |  |  | 0,0 |  | 0,0 | 0,0 |
-| CD |  |  | Cokéfaction et raffinage | 0,2 |  |  | 0,2 | 0,0 |  |  | 0,0 |  | -0,1 | 0,1 |
-| CE |  |  | Industrie chimique | -0,1 |  |  | -0,2 | 0,1 |  |  | -0,1 |  | 0,1 | -0,1 |
-| CF |  |  | Industrie pharmaceutique | -0,2 |  |  | -0,1 | 0,0 |  |  | 0,0 |  | 0,0 | 0,0 |
-| CG |  |  | Industrie des plastiques … | 0,0 |  |  | 0,1 | 0,0 |  |  | 0,0 |  | 0,0 | 0,0 |
-| CH |  |  | Métallurgie et fab. de produits métal. | 0,1 |  |  | -0,1 | 0,0 |  |  | 0,3 |  | 0,0 | 0,1 |
-| › CI |  |  | Fab. de produits informatiques, électr. et optiques | -0,2 |  |  | -0,1 | 0,0 |  |  | -0,1 |  | 0,0 | -0,1 |
-| CJ |  |  | Fabrication d'équipements élec. | -0,1 |  |  | -0,4 | 0,1 |  |  | 0,0 |  | 0,1 | 0,0 |
-| CK |  |  | Fabrication machines et équip. n.c.a. | -0,2 |  |  | 0,4 | 0,0 |  |  | -0,2 |  | 0,0 | -0,1 |
-| CL |  |  | Fabrication de matériels de transport | -0,1 |  |  | 0,1 | 0,0 |  |  | -0,1 |  | 0,0 | 0,0 |
-| CM |  |  | Autres industries manufacturières... | 0,1 |  |  | 0,0 | 0,2 |  |  | 0,0 |  | 0,1 | 0,0 |
-| DZ |  |  | Produc. et distribution d'électricité, gaz | 0,0 |  |  | 0,0 | -0,1 |  |  | -0,1 |  | 0,0 | -0,1 |
-| EZ |  |  | Production et distribution d'eau … | 0,0 |  |  | -0,2 | 0,1 |  |  | -0,1 |  | 0,0 | 0,0 |
-| FZ |  |  | Construction | 0,0 |  |  | 0,0 | 0,8 |  |  | 1,9 |  | 0,0 | 0,1 |
-| GZ |  |  | Commerce, réparation auto moto | 0,0 |  |  | 0,0 | -0,4 |  |  | 0,5 |  | 0,0 | 0,0 |
-| HZ |  |  | Transports et entreposage | 0,0 |  |  | 0,1 | 0,4 |  |  | 0,6 |  | 0,0 | 0,0 |
-| › IZ |  |  | Hébergement et restauration | 0,0 |  |  | 0,1 | 4,6 |  |  | -5,6 |  | 0,3 | -0,4 |
-| › JA |  |  | Edition et audiovisuel | 0,0 |  |  | 0,0 | -0,4 |  |  | 0,7 |  | -0,1 | 0,3 |
-| › JB |  |  | Télécommunications | 0,0 |  |  | -0,2 | 0,1 |  |  | 0,0 |  | 0,1 | 0,0 |
-| JC |  |  | Activités informatiques | -0,1 |  |  | 0,0 | -0,1 |  |  | 0,3 |  | 0,0 | 0,0 |
-| KZ |  |  | Activités financières et d'assurance | 0,0 |  |  | 0,0 | -0,1 |  |  | 0,0 |  | 0,0 | 0,0 |
-| › LZ |  |  | Activités immobilières | 0,1 |  |  | 0,3 | 0,8 |  |  | 1,4 |  | 0,3 | 0,5 |
-| MA |  |  | Activités juridiques, de conseil … | 0,0 |  |  | 0,2 | 1,0 |  |  | 0,3 |  | 0,1 | 0,0 |
-| MB |  |  | Recherche et développement | 0,0 |  |  | -0,3 | 0,0 |  |  | 0,0 |  | 0,0 | 0,0 |
-| MC |  |  | Autres activités scientifiques et tech. | 0,1 |  |  | -0,1 | 0,3 |  |  | 0,4 |  | 0,1 | 0,2 |
-| NZ |  |  | Activités de services administratifs … | 0,0 |  |  | 0,0 | 5,4 |  |  | -4,8 |  | 0,2 | -0,2 |
-| OZ |  |  | Administration publique | 0,2 |  |  | 0,2 | 0,1 |  |  | -0,5 |  | 0,1 | -0,2 |
-| PZ |  |  | Enseignement | 0,1 |  |  | -0,1 | -0,1 |  |  | 0,0 |  | 0,0 | 0,0 |
-| QA |  |  | Activités pour la santé humaine | 0,1 |  |  | 0,1 | 0,8 |  |  | 0,6 |  | 0,1 | 0,1 |
-| QB |  |  | Action sociale et héberg. médico-social | 0,0 |  |  | 0,1 | -0,4 |  |  | -0,9 |  | 0,0 | -0,1 |
-| RZ |  |  | Arts, spectacles et activités récréatives | 0,1 |  |  | 0,0 | 1,1 |  |  | 2,7 |  | 0,3 | 0,8 |
-| SZ |  |  | Autres activités de services | 0,0 |  |  | 0,0 | 0,4 |  |  | 1,0 |  | 0,1 | 0,2 |
-| Total Total hors intérim |  |  |  | 0,0 0,0 |  |  | 0,0 0,0 | 15,0 13,0 |  |  | -1,3 -1,3 |  | 0,1 0,1 | 0,0 0,0 |
+Source : Urssaf ; Dares (effectifs intérimaires)
 <!-- /tableau -->
 
 Note de lecture : ce tableau présente les révisions globales au niveau sectoriel. Celles-ci intègrent les effets liés aux corrections sur les séries brutes et ceux relatifs à l’estimation de la CVS.
-
-### Source : Urssaf ; Dares (effectifs intérimaires)
 
 <!-- p. 10 -->
 <!-- entete-page: Stat’ur N°404 – août 2025 -->
@@ -500,49 +499,56 @@ Tableau 3a - évolutions de la masse salariale, des effectifs salariés et du SM
 <!-- tableau id=p011-t095 pages=11 -->
 TABLEAU 3b - évolutions de la masse salariale, des effectifs salariés et du SMPT par secteurs d’activité détaillés (y compris prime de partage de la valeur, prime exceptionnelle de pouvoir d’achat et prime covid-19)
 
-| Secteurs d’activité (NACE38 enrichie) | Secteurs d’activité (NACE38 enrichie) | Masse salariale › Niveau (Md€) › 2025 | Masse salariale › Evolutions en pourcentage › GT › 2024 | Masse salariale › Evolutions en pourcentage › GT › 2024 | Masse salariale › Evolutions en pourcentage › GT › 2024 | Masse salariale › Evolutions en pourcentage › GT › 2025 | Masse salariale › Evolutions en pourcentage › GT › 2025 | Masse salariale › Evolutions en pourcentage › GA › 2025 | Effectifs salariés * › Niveau (milliers) › 2025 | Effectifs salariés * › Evolutions en milliers › sur 3 mois › 2025 | Effectifs salariés * › Evolutions en milliers › sur 3 mois › 2025 | Effectifs salariés * › Evolutions en milliers › sur 1 an › 2025 | Effectifs salariés * › Evolutions en pourcentage › GT › 2024 | Effectifs salariés * › Evolutions en pourcentage › GT › 2024 | Effectifs salariés * › Evolutions en pourcentage › GT › 2024 | Effectifs salariés * › Evolutions en pourcentage › GT › 2025 | Effectifs salariés * › Evolutions en pourcentage › GT › 2025 | Effectifs salariés * › Evolutions en pourcentage › GA › 2025 | SMPT › GT (%) › 2025 | SMPT › GT (%) › 2025 | SMPT › GA (%) › 2025 | SMPT › Niveau moyen (€) › 2025 |
+| Secteurs d’activité (NACE38 enrichie) | Secteurs d’activité (NACE38 enrichie) | Masse salariale › Niveau (Md€) › 2025 › T2 | Masse salariale › Evolutions en pourcentage › GT › 2024 › T2 | Masse salariale › Evolutions en pourcentage › GT › 2024 › T3 | Masse salariale › Evolutions en pourcentage › GT › 2024 › T4 | Masse salariale › Evolutions en pourcentage › GT › 2025 › T1 | Masse salariale › Evolutions en pourcentage › GT › 2025 › T2 | Masse salariale › Evolutions en pourcentage › GA › 2025 › T2 | Effectifs salariés * › Niveau (milliers) › 2025 › T2 | Effectifs salariés * › Evolutions en milliers › sur 3 mois › 2025 › T1 | Effectifs salariés * › Evolutions en milliers › sur 3 mois › 2025 › T2 | Effectifs salariés * › Evolutions en milliers › sur 1 an › 2025 › T2 | Effectifs salariés * › Evolutions en pourcentage › GT › 2024 › T2 | Effectifs salariés * › Evolutions en pourcentage › GT › 2024 › T3 | Effectifs salariés * › Evolutions en pourcentage › GT › 2024 › T4 | Effectifs salariés * › Evolutions en pourcentage › GT › 2025 › T1 | Effectifs salariés * › Evolutions en pourcentage › GT › 2025 › T2 | Effectifs salariés * › Evolutions en pourcentage › GA › 2025 › T2 | SMPT › GT (%) › 2025 › T1 | SMPT › GT (%) › 2025 › T2 | SMPT › GA (%) › 2025 › T2 | SMPT › Niveau moyen (€) › 2025 › T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | T2 | T2 | T3 | T4 | T1 | T2 | T2 | T2 | T1 | T2 | T2 | T2 | T3 | T4 | T1 | T2 | T2 | T1 | T2 | T2 | T2 |
-| › BZ | Industries extractives | 0,2 | -0,7 | 0,1 | 1,9 | -0,5 | 0,5 | 2,1 | 20,1 | -0,1 | -0,1 | -0,5 | -0,1 | -0,6 | -0,9 | -0,4 | -0,6 | -2,5 | -0,1 | 1,1 | 4,3 | 3 626 |
-| › CA | Industries agro-alimentaires | 4,7 | 1,7 | 0,5 | 1,7 | 0,1 | 1,0 | 3,3 | 595,8 | 2,2 | 1,4 | 7,8 | 0,1 | 0,4 | 0,3 | 0,4 | 0,2 | 1,3 | -0,3 | 0,6 | 1,8 | 2 658 |
-| › CB | Habillement, textile et cuir | 1,0 | -3,5 | 0,3 | 2,9 | 2,3 | -4,0 | 1,4 | 108,0 | -0,7 | -0,7 | -1,9 | -0,5 | 0,1 | -0,6 | -0,6 | -0,6 | -1,8 | 3,0 | -3,3 | 3,2 | 2 954 |
-| › CC | Bois et papier | 1,4 | 0,3 | -0,4 | 0,4 | -0,8 | -0,5 | -1,3 | 152,3 | -1,6 | -1,7 | -5,4 | -0,5 | -0,6 | -0,8 | -1,0 | -1,1 | -3,5 | 0,1 | 0,6 | 2,0 | 3 093 |
-| › CD | Cokéfaction et raffinage | 0,1 | -1,6 | 0,0 | 0,2 | 2,1 | 0,5 | 2,8 | 8,8 | 0,0 | 0,0 | 0,0 | -0,2 | 0,1 | -0,2 | 0,0 | 0,2 | 0,1 | 2,3 | 0,5 | 3,1 | 5 648 |
-| › CE | Industrie chimique | 2,1 | 0,9 | 0,8 | 1,9 | 0,1 | 0,2 | 3,0 | 156,5 | -0,3 | -0,3 | -0,5 | 0,3 | 0,0 | 0,0 | -0,2 | -0,2 | -0,3 | 0,2 | 0,3 | 3,0 | 4 532 |
-| › CF | Industrie pharmaceutique | 1,2 | 3,3 | -0,3 | 1,0 | 1,7 | -0,1 | 2,3 | 87,5 | 0,1 | 0,3 | 1,0 | 0,6 | 0,5 | 0,3 | 0,1 | 0,4 | 1,2 | 1,6 | -0,4 | 1,0 | 4 710 |
-|  | CG Industrie des plastiques … | 2,5 | 4,8 | -4,5 | 1,4 | -1,5 | 2,5 | -2,2 | 241,9 | -1,7 | -1,6 | -6,4 | -0,6 | -0,6 | -0,6 | -0,7 | -0,6 | -2,6 | -0,9 | 3,2 | 0,4 | 3 489 |
-|  | CH Métallurgie et fab. de produits métal. | 3,6 | 1,2 | 0,1 | 0,9 | -0,5 | 0,3 | 0,9 | 363,7 | -1,9 | -1,6 | -5,6 | -0,2 | -0,2 | -0,4 | -0,5 | -0,4 | -1,5 | 0,0 | 0,8 | 2,3 | 3 288 |
-|  | CI Fab. de produits informat., électroniques et optiques | 1,9 | 1,0 | 0,9 | 1,0 | 0,9 | 0,8 | 3,7 | 135,0 | 0,4 | 0,0 | 0,8 | 0,4 | 0,0 | 0,3 | 0,3 | 0,0 | 0,6 | 0,5 | 0,7 | 2,9 | 4 599 |
-|  | CJ Fabrication d'équipements | 1,4 | 3,8 | -1,8 | 1,5 | 1,0 | -0,1 | 0,5 | 112,1 | 0,2 | 0,7 | 1,5 | 0,1 | 0,3 | 0,3 | 0,1 | 0,6 | 1,3 | 0,8 | -0,5 | -0,4 | 4 090 |
-| CK CL CM | élec. Fabrication machines et équip. n.c.a. Fabrication de matériels de transport 29- Industrie automobile 30- Fab. autres matériels de transport Autres industries manufacturières... | , 2,0 4,7 2,0 2,7 3,2 | , 0,2 0,0 0,4 -0,4 1,4 | - , 0,3 0,3 -0,7 1,1 0,4 | , 0,2 1,1 0,2 1,8 2,0 | , 0,2 -0,4 -3,6 1,9 -0,3 | - , 0,4 1,5 3,6 0,0 0,7 | , 1,1 2,5 -0,6 4,8 2,8 | , 173,4 355,9 165,4 190,5 308,3 | , -0,6 -0,4 -1,8 1,4 0,4 | , -1,2 -1,2 -2,1 0,9 -0,2 | , -2,9 -2,5 -8,0 5,5 0,2 | , 0,0 0,4 0,0 0,8 0,4 | , -0,2 -0,2 -1,6 1,2 0,1 | , -0,4 -0,1 -0,8 0,6 -0,1 | , -0,4 -0,1 -1,0 0,7 0,1 | , -0,7 -0,3 -1,2 0,5 -0,1 | , -1,6 -0,7 -4,6 3,0 0,1 | , 0,5 -0,5 -2,8 1,1 -0,5 | - , 0,9 1,8 4,9 -0,5 0,7 | - , 2,3 2,6 3,2 1,6 2,5 | 3 830 4 353 3 931 4 723 3 421 |
-|  | DZ Produc. et distribution d'électricité, gaz | 2,8 | 1,3 | 1,4 | 2,8 | 1,0 | 1,1 | 6,5 | 187,1 | 1,1 | 1,2 | 5,0 | 0,7 | 0,7 | 0,7 | 0,6 | 0,6 | 2,7 | 0,4 | 0,6 | 3,7 | 5 082 |
-|  | EZ Production et distribution d'eau … | 1,6 | 1,1 | 0,9 | 1,6 | 0,0 | 0,1 | 2,6 | 169,4 | 0,5 | 0,2 | 1,7 | 0,4 | 0,3 | 0,3 | 0,3 | 0,1 | 1,0 | -0,3 | 0,0 | 1,4 | 3 147 |
-|  | FZ Construction | 12,2 | 0,6 | 0,5 | 1,7 | -2,0 | 0,3 | 0,5 | 1 596,6 | -8,9 | -4,8 | -27,0 | -0,5 | -0,3 | -0,5 | -0,6 | -0,3 | -1,7 | -1,5 | 0,6 | 2,3 | 2 534 |
-|  | 41- Construction de | 1,3 | -0,1 | -0,9 | 0,2 | -2,5 | 0,0 | -3,1 | 144,6 | -1,8 | -1,3 | -6,8 | -1,6 | -1,4 | -1,0 | -1,2 | -0,9 | -4,5 | -1,2 | 0,7 | 1,6 | 3 093 |
-|  | bâtiments 42- Génie civil 43- Travaux de construction spécialisés | , 1,7 9,1 | - , -0,4 0,9 | - , 0,8 0,6 | , 1,9 1,9 | - ,5 0,6 -2,3 | , 0,6 0,3 | - , 4,0 0,5 | , 179,5 1 272,4 | - , 0,6 -7,7 | - , -0,3 -3,2 | - , 0,6 -20,7 | - , -0,1 -0,5 | - , 0,2 -0,3 | - , -0,1 -0,5 | - , 0,3 -0,6 | - , -0,2 -0,3 | - ,5 0,3 -1,6 | - , 0,4 -1,9 | , 0,6 0,6 | , 3,6 2,1 | 3 117 2 388 |
-|  | GZ Commerce, réparation auto moto | 28,0 | 0,6 | -0,1 | 1,6 | -0,5 | 0,5 | 1,4 | 3 330,8 | -4,3 | 0,0 | -1,9 | -0,3 | 0,3 | -0,2 | -0,1 | 0,0 | -0,1 | -0,5 | 0,6 | 1,5 | 2 795 |
+| BZ | Industries extractives | 0,2 | -0,7 | 0,1 | 1,9 | -0,5 | 0,5 | 2,1 | 20,1 | -0,1 | -0,1 | -0,5 | -0,1 | -0,6 | -0,9 | -0,4 | -0,6 | -2,5 | -0,1 | 1,1 | 4,3 | 3 626 |
+| CA | Industries agro-alimentaires | 4,7 | 1,7 | 0,5 | 1,7 | 0,1 | 1,0 | 3,3 | 595,8 | 2,2 | 1,4 | 7,8 | 0,1 | 0,4 | 0,3 | 0,4 | 0,2 | 1,3 | -0,3 | 0,6 | 1,8 | 2 658 |
+| CB | Habillement, textile et cuir | 1,0 | -3,5 | 0,3 | 2,9 | 2,3 | -4,0 | 1,4 | 108,0 | -0,7 | -0,7 | -1,9 | -0,5 | 0,1 | -0,6 | -0,6 | -0,6 | -1,8 | 3,0 | -3,3 | 3,2 | 2 954 |
+| CC | Bois et papier | 1,4 | 0,3 | -0,4 | 0,4 | -0,8 | -0,5 | -1,3 | 152,3 | -1,6 | -1,7 | -5,4 | -0,5 | -0,6 | -0,8 | -1,0 | -1,1 | -3,5 | 0,1 | 0,6 | 2,0 | 3 093 |
+| CD | Cokéfaction et raffinage | 0,1 | -1,6 | 0,0 | 0,2 | 2,1 | 0,5 | 2,8 | 8,8 | 0,0 | 0,0 | 0,0 | -0,2 | 0,1 | -0,2 | 0,0 | 0,2 | 0,1 | 2,3 | 0,5 | 3,1 | 5 648 |
+| CE | Industrie chimique | 2,1 | 0,9 | 0,8 | 1,9 | 0,1 | 0,2 | 3,0 | 156,5 | -0,3 | -0,3 | -0,5 | 0,3 | 0,0 | 0,0 | -0,2 | -0,2 | -0,3 | 0,2 | 0,3 | 3,0 | 4 532 |
+| CF | Industrie pharmaceutique | 1,2 | 3,3 | -0,3 | 1,0 | 1,7 | -0,1 | 2,3 | 87,5 | 0,1 | 0,3 | 1,0 | 0,6 | 0,5 | 0,3 | 0,1 | 0,4 | 1,2 | 1,6 | -0,4 | 1,0 | 4 710 |
+| CG | Industrie des plastiques … | 2,5 | 4,8 | -4,5 | 1,4 | -1,5 | 2,5 | -2,2 | 241,9 | -1,7 | -1,6 | -6,4 | -0,6 | -0,6 | -0,6 | -0,7 | -0,6 | -2,6 | -0,9 | 3,2 | 0,4 | 3 489 |
+| CH | Métallurgie et fab. de produits métal. | 3,6 | 1,2 | 0,1 | 0,9 | -0,5 | 0,3 | 0,9 | 363,7 | -1,9 | -1,6 | -5,6 | -0,2 | -0,2 | -0,4 | -0,5 | -0,4 | -1,5 | 0,0 | 0,8 | 2,3 | 3 288 |
+| CI | Fab. de produits informat., électroniques et optiques | 1,9 | 1,0 | 0,9 | 1,0 | 0,9 | 0,8 | 3,7 | 135,0 | 0,4 | 0,0 | 0,8 | 0,4 | 0,0 | 0,3 | 0,3 | 0,0 | 0,6 | 0,5 | 0,7 | 2,9 | 4 599 |
+| CJ | Fabrication d'équipements élec. | 1,4 | 3,8 | -1,8 | 1,5 | 1,0 | -0,1 | 0,5 | 112,1 | 0,2 | 0,7 | 1,5 | 0,1 | 0,3 | 0,3 | 0,1 | 0,6 | 1,3 | 0,8 | -0,5 | -0,4 | 4 090 |
+| CK | Fabrication machines et équip. n.c.a. | 2,0 | 0,2 | 0,3 | 0,2 | 0,2 | 0,4 | 1,1 | 173,4 | -0,6 | -1,2 | -2,9 | 0,0 | -0,2 | -0,4 | -0,4 | -0,7 | -1,6 | 0,5 | 0,9 | 2,3 | 3 830 |
+| CL | Fabrication de matériels de transport | 4,7 | 0,0 | 0,3 | 1,1 | -0,4 | 1,5 | 2,5 | 355,9 | -0,4 | -1,2 | -2,5 | 0,4 | -0,2 | -0,1 | -0,1 | -0,3 | -0,7 | -0,5 | 1,8 | 2,6 | 4 353 |
+| › | 29- Industrie automobile | 2,0 | 0,4 | -0,7 | 0,2 | -3,6 | 3,6 | -0,6 | 165,4 | -1,8 | -2,1 | -8,0 | 0,0 | -1,6 | -0,8 | -1,0 | -1,2 | -4,6 | -2,8 | 4,9 | 3,2 | 3 931 |
+| › | 30- Fab. autres matériels de transport | 2,7 | -0,4 | 1,1 | 1,8 | 1,9 | 0,0 | 4,8 | 190,5 | 1,4 | 0,9 | 5,5 | 0,8 | 1,2 | 0,6 | 0,7 | 0,5 | 3,0 | 1,1 | -0,5 | 1,6 | 4 723 |
+| CM | Autres industries manufacturières... | 3,2 | 1,4 | 0,4 | 2,0 | -0,3 | 0,7 | 2,8 | 308,3 | 0,4 | -0,2 | 0,2 | 0,4 | 0,1 | -0,1 | 0,1 | -0,1 | 0,1 | -0,5 | 0,7 | 2,5 | 3 421 |
+| DZ | Produc. et distribution d'électricité, gaz | 2,8 | 1,3 | 1,4 | 2,8 | 1,0 | 1,1 | 6,5 | 187,1 | 1,1 | 1,2 | 5,0 | 0,7 | 0,7 | 0,7 | 0,6 | 0,6 | 2,7 | 0,4 | 0,6 | 3,7 | 5 082 |
+| EZ | Production et distribution d'eau … | 1,6 | 1,1 | 0,9 | 1,6 | 0,0 | 0,1 | 2,6 | 169,4 | 0,5 | 0,2 | 1,7 | 0,4 | 0,3 | 0,3 | 0,3 | 0,1 | 1,0 | -0,3 | 0,0 | 1,4 | 3 147 |
+| FZ | Construction | 12,2 | 0,6 | 0,5 | 1,7 | -2,0 | 0,3 | 0,5 | 1 596,6 | -8,9 | -4,8 | -27,0 | -0,5 | -0,3 | -0,5 | -0,6 | -0,3 | -1,7 | -1,5 | 0,6 | 2,3 | 2 534 |
+| › | 41- Construction de bâtiments | 1,3 | -0,1 | -0,9 | 0,2 | -2,5 | 0,0 | -3,1 | 144,6 | -1,8 | -1,3 | -6,8 | -1,6 | -1,4 | -1,0 | -1,2 | -0,9 | -4,5 | -1,2 | 0,7 | 1,6 | 3 093 |
+| › | 42- Génie civil | 1,7 | -0,4 | 0,8 | 1,9 | 0,6 | 0,6 | 4,0 | 179,5 | 0,6 | -0,3 | 0,6 | -0,1 | 0,2 | -0,1 | 0,3 | -0,2 | 0,3 | 0,4 | 0,6 | 3,6 | 3 117 |
+| › | 43- Travaux de construction spécialisés | 9,1 | 0,9 | 0,6 | 1,9 | -2,3 | 0,3 | 0,5 | 1 272,4 | -7,7 | -3,2 | -20,7 | -0,5 | -0,3 | -0,5 | -0,6 | -0,3 | -1,6 | -1,9 | 0,6 | 2,1 | 2 388 |
+| GZ | Commerce, réparation auto moto | 28,0 | 0,6 | -0,1 | 1,6 | -0,5 | 0,5 | 1,4 | 3 330,8 | -4,3 | 0,0 | -1,9 | -0,3 | 0,3 | -0,2 | -0,1 | 0,0 | -0,1 | -0,5 | 0,6 | 1,5 | 2 795 |
 | › | 45- Commerce et réparation auto moto | 3,7 | 1,2 | 0,9 | 1,4 | -0,8 | 0,8 | 2,4 | 450,9 | 0,5 | 0,5 | 5,2 | 0,3 | 0,9 | 0,1 | 0,1 | 0,1 | 1,2 | -1,1 | 0,7 | 1,0 | 2 736 |
 | › | 46- Commerce de gros, hors auto moto | 11,5 | 0,6 | -0,7 | 1,8 | -0,7 | 0,2 | 0,6 | 1 004,7 | -2,3 | -4,9 | -11,5 | -0,5 | 0,0 | -0,5 | -0,2 | -0,5 | -1,1 | -0,5 | 0,6 | 1,8 | 3 815 |
 | › | 47- Commerce de détail, hors auto moto | 12,7 | 0,5 | 0,1 | 1,4 | -0,3 | 0,6 | 1,9 | 1 875,3 | -2,4 | 4,4 | 4,3 | -0,3 | 0,2 | -0,1 | -0,1 | 0,2 | 0,2 | -0,4 | 0,7 | 1,8 | 2 262 |
-|  | HZ Transports et entreposage | 13,3 | 0,1 | 0,5 | 1,5 | 0,0 | 0,6 | 2,6 | 1 477,2 | -0,6 | 4,1 | 8,7 | 0,3 | 0,2 | 0,2 | 0,0 | 0,3 | 0,6 | -0,2 | 0,5 | 1,9 | 3 007 |
-|  | IZ Hébergement et | 8,5 | 0,7 | 0,7 | 2,0 | 0,3 | 0,5 | 3,6 | 1 364,2 | -7,6 | 21,7 | 23,4 | -0,5 | 0,4 | 0,3 | -0,6 | 1,6 | 1,7 | 0,1 | -0,4 | 1,8 | 2 084 |
-|  | restauration 55- Hébergement | ,5 2,2 | , 0,9 | , 0,5 | , 2,6 | , 0,0 | ,5 1,1 | , 4,2 | , 301,4 | - , -5,8 | , 10,4 | , 5,4 | - ,5 0,9 | , 0,6 | , -0,4 | - , -2,0 | , 3,6 | , 1,8 | , 0,4 | - , -0,1 | , 2,5 | 2 482 |
+| HZ | Transports et entreposage | 13,3 | 0,1 | 0,5 | 1,5 | 0,0 | 0,6 | 2,6 | 1 477,2 | -0,6 | 4,1 | 8,7 | 0,3 | 0,2 | 0,2 | 0,0 | 0,3 | 0,6 | -0,2 | 0,5 | 1,9 | 3 007 |
+| IZ | Hébergement et restauration | 8,5 | 0,7 | 0,7 | 2,0 | 0,3 | 0,5 | 3,6 | 1 364,2 | -7,6 | 21,7 | 23,4 | -0,5 | 0,4 | 0,3 | -0,6 | 1,6 | 1,7 | 0,1 | -0,4 | 1,8 | 2 084 |
+| › | 55- Hébergement | 2,2 | 0,9 | 0,5 | 2,6 | 0,0 | 1,1 | 4,2 | 301,4 | -5,8 | 10,4 | 5,4 | 0,9 | 0,6 | -0,4 | -2,0 | 3,6 | 1,8 | 0,4 | -0,1 | 2,5 | 2 482 |
 | › | 56- Restauration | 6,3 | 0,6 | 0,8 | 1,7 | 0,5 | 0,4 | 3,4 | 1 062,8 | -1,8 | 11,2 | 18,1 | -0,9 | 0,4 | 0,4 | -0,2 | 1,1 | 1,7 | 0,1 | -0,5 | 1,6 | 1 972 |
-| › JA | Edition et audiovisuel | 3,4 | -0,1 | -0,8 | 1,3 | -0,1 | -0,4 | 0,0 | 244,1 | -0,8 | 2,1 | -0,2 | -0,6 | 0,3 | -0,9 | -0,3 | 0,9 | -0,1 | 0,4 | -0,2 | 1,7 | 4 689 |
-| › JB | Télécommunications | 1,5 | -2,2 | 0,4 | -0,2 | 1,1 | -1,9 | -0,7 | 116,2 | -1,3 | -1,5 | -5,2 | -0,8 | -0,8 | -1,3 | -1,1 | -1,2 | -4,3 | 2,2 | -0,7 | 3,6 | 4 337 |
-|  | JC Activités informatiques | 8,1 | 0,3 | 0,4 | 0,0 | 0,8 | -0,3 | 0,9 | 573,7 | -2,8 | -2,3 | -11,9 | -0,3 | -0,4 | -0,8 | -0,5 | -0,4 | -2,0 | 1,2 | 0,2 | 2,9 | 4 719 |
-|  | KZ Activités financières et | 12,4 | 1,0 | 0,8 | 1,2 | 1,7 | -0,2 | 3,5 | 817,5 | 1,6 | 1,2 | 4,7 | 0,2 | 0,2 | 0,0 | 0,2 | 0,1 | 0,6 | 1,4 | -0,3 | 2,9 | 5 069 |
-| LZ MA MB | d'assurance Activités immobilières Activités juridiques, de conseil … Recherche et développement | , 2,5 16,2 1,6 | , -0,1 0,8 1,1 | , -0,3 0,6 0,9 | , 0,3 1,5 -0,6 | , 0,1 0,0 0,3 | - , 0,0 0,6 -0,9 | , 0,1 2,8 -0,4 | , 271,2 1 282,2 113,7 | , -1,5 3,1 -1,7 | , -1,1 4,9 0,1 | , -7,0 11,8 -1,8 | , -1,0 0,2 0,2 | , -1,1 0,1 -0,3 | , -0,5 0,2 0,1 | , -0,5 0,2 -1,5 | , -0,4 0,4 0,1 | , -2,5 0,9 -1,6 | , 0,4 -0,5 1,3 | - , 0,4 0,3 -0,7 | , 2,9 1,9 1,0 | 3 124 4 217 4 796 |
-|  | MC Autres activités scientifiques et tech. | 2,4 | 0,8 | 0,4 | 0,6 | -2,4 | 1,4 | 0,0 | 208,6 | 0,7 | 0,1 | -9,5 | -0,7 | -0,4 | -4,4 | 0,4 | 0,0 | -4,4 | -1,5 | 1,4 | 4,8 | 3 862 |
-|  | NZ Activités de services administratifs … | 15,6 | -0,5 | 0,5 | 0,2 | -0,9 | 0,5 | 0,3 | 2 186,6 | -5,4 | -0,9 | -26,5 | -1,0 | 0,1 | -1,0 | -0,2 | 0,0 | -1,2 | -0,3 | 0,5 | 2,2 | 2 377 |
-|  | OZ Administration publique | 2,0 | 0,7 | 0,5 | 1,1 | 2,1 | 5,2 | 9,1 | 193,8 | 0,5 | 0,4 | 2,2 | 0,6 | 0,5 | 0,1 | 0,3 | 0,2 | 1,1 | 1,8 | 5,0 | 7,5 | 3 508 |
-|  | PZ Enseignement | 2,8 | 0,4 | 1,0 | 0,6 | -0,3 | 0,3 | 1,6 | 398,4 | 0,2 | 0,0 | -0,5 | 0,2 | 0,1 | -0,3 | 0,1 | 0,0 | -0,1 | -0,2 | 0,3 | 1,7 | 2 324 |
-|  | QA Activités pour la santé humaine | 5,7 | 1,3 | 1,4 | 2,0 | -1,2 | 1,5 | 3,8 | 649,5 | 5,3 | 3,9 | 8,5 | 0,1 | 0,6 | -0,7 | 0,8 | 0,6 | 1,3 | -1,4 | 1,0 | 2,4 | 2 920 |
-|  | QB Action sociale et héberg. | 8,6 | 0,4 | 1,8 | 1,7 | -0,1 | 0,7 | 4,3 | 1 372,9 | 11,7 | 11,8 | 20,8 | 0,5 | 0,4 | -0,6 | 0,9 | 0,9 | 1,5 | -0,2 | 0,2 | 2,6 | 2 092 |
-| RZ SZ | médico-social Arts, spectacles et activités récréatives Autres activités de services | , 2,8 3,3 | , -1,1 0,6 | , 0,3 0,2 | , 1,6 1,9 | - , -1,5 -1,5 | , 2,2 0,4 | , 2,5 1,1 | , 357,8 510,8 | , -6,2 -2,0 | , 12,3 0,6 | , 2,1 -4,3 | , 0,7 -0,2 | , -0,9 -0,1 | - , -0,3 -0,4 | , -1,8 -0,4 | , 3,5 0,1 | , 0,6 -0,8 | - , -1,3 -1,1 | , 2,8 0,5 | , 3,0 2,0 | 2 637 2 151 |
+| JA | Edition et audiovisuel | 3,4 | -0,1 | -0,8 | 1,3 | -0,1 | -0,4 | 0,0 | 244,1 | -0,8 | 2,1 | -0,2 | -0,6 | 0,3 | -0,9 | -0,3 | 0,9 | -0,1 | 0,4 | -0,2 | 1,7 | 4 689 |
+| JB | Télécommunications | 1,5 | -2,2 | 0,4 | -0,2 | 1,1 | -1,9 | -0,7 | 116,2 | -1,3 | -1,5 | -5,2 | -0,8 | -0,8 | -1,3 | -1,1 | -1,2 | -4,3 | 2,2 | -0,7 | 3,6 | 4 337 |
+| JC | Activités informatiques | 8,1 | 0,3 | 0,4 | 0,0 | 0,8 | -0,3 | 0,9 | 573,7 | -2,8 | -2,3 | -11,9 | -0,3 | -0,4 | -0,8 | -0,5 | -0,4 | -2,0 | 1,2 | 0,2 | 2,9 | 4 719 |
+| KZ | Activités financières et d'assurance | 12,4 | 1,0 | 0,8 | 1,2 | 1,7 | -0,2 | 3,5 | 817,5 | 1,6 | 1,2 | 4,7 | 0,2 | 0,2 | 0,0 | 0,2 | 0,1 | 0,6 | 1,4 | -0,3 | 2,9 | 5 069 |
+| LZ | Activités immobilières | 2,5 | -0,1 | -0,3 | 0,3 | 0,1 | 0,0 | 0,1 | 271,2 | -1,5 | -1,1 | -7,0 | -1,0 | -1,1 | -0,5 | -0,5 | -0,4 | -2,5 | 0,4 | 0,4 | 2,9 | 3 124 |
+| MA | Activités juridiques, de conseil … | 16,2 | 0,8 | 0,6 | 1,5 | 0,0 | 0,6 | 2,8 | 1 282,2 | 3,1 | 4,9 | 11,8 | 0,2 | 0,1 | 0,2 | 0,2 | 0,4 | 0,9 | -0,5 | 0,3 | 1,9 | 4 217 |
+| MB | Recherche et développement | 1,6 | 1,1 | 0,9 | -0,6 | 0,3 | -0,9 | -0,4 | 113,7 | -1,7 | 0,1 | -1,8 | 0,2 | -0,3 | 0,1 | -1,5 | 0,1 | -1,6 | 1,3 | -0,7 | 1,0 | 4 796 |
+| MC | Autres activités scientifiques et tech. | 2,4 | 0,8 | 0,4 | 0,6 | -2,4 | 1,4 | 0,0 | 208,6 | 0,7 | 0,1 | -9,5 | -0,7 | -0,4 | -4,4 | 0,4 | 0,0 | -4,4 | -1,5 | 1,4 | 4,8 | 3 862 |
+| NZ | Activités de services administratifs … | 15,6 | -0,5 | 0,5 | 0,2 | -0,9 | 0,5 | 0,3 | 2 186,6 | -5,4 | -0,9 | -26,5 | -1,0 | 0,1 | -1,0 | -0,2 | 0,0 | -1,2 | -0,3 | 0,5 | 2,2 | 2 377 |
+| OZ | Administration publique | 2,0 | 0,7 | 0,5 | 1,1 | 2,1 | 5,2 | 9,1 | 193,8 | 0,5 | 0,4 | 2,2 | 0,6 | 0,5 | 0,1 | 0,3 | 0,2 | 1,1 | 1,8 | 5,0 | 7,5 | 3 508 |
+| PZ | Enseignement | 2,8 | 0,4 | 1,0 | 0,6 | -0,3 | 0,3 | 1,6 | 398,4 | 0,2 | 0,0 | -0,5 | 0,2 | 0,1 | -0,3 | 0,1 | 0,0 | -0,1 | -0,2 | 0,3 | 1,7 | 2 324 |
+| QA | Activités pour la santé humaine | 5,7 | 1,3 | 1,4 | 2,0 | -1,2 | 1,5 | 3,8 | 649,5 | 5,3 | 3,9 | 8,5 | 0,1 | 0,6 | -0,7 | 0,8 | 0,6 | 1,3 | -1,4 | 1,0 | 2,4 | 2 920 |
+| QB | Action sociale et héberg. médico-social | 8,6 | 0,4 | 1,8 | 1,7 | -0,1 | 0,7 | 4,3 | 1 372,9 | 11,7 | 11,8 | 20,8 | 0,5 | 0,4 | -0,6 | 0,9 | 0,9 | 1,5 | -0,2 | 0,2 | 2,6 | 2 092 |
+| RZ | Arts, spectacles et activités récréatives | 2,8 | -1,1 | 0,3 | 1,6 | -1,5 | 2,2 | 2,5 | 357,8 | -6,2 | 12,3 | 2,1 | 0,7 | -0,9 | -0,3 | -1,8 | 3,5 | 0,6 | -1,3 | 2,8 | 3,0 | 2 637 |
+| SZ | Autres activités de services | 3,3 | 0,6 | 0,2 | 1,9 | -1,5 | 0,4 | 1,1 | 510,8 | -2,0 | 0,6 | -4,3 | -0,2 | -0,1 | -0,4 | -0,4 | 0,1 | -0,8 | -1,1 | 0,5 | 2,0 | 2 151 |
 |  | Total | 185,5 | 0,6 | 0,4 | 1,3 | -0,2 | 0,5 | 2,0 | 20 242,0 | -22,3 | 47,9 | -21,3 | -0,2 | 0,1 | -0,3 | -0,1 | 0,2 | -0,1 | -0,1 | 0,5 | 2,2 | 3 056 |
 |  | Total hors intérimaires | 180,1 | 0,7 | 0,4 | 1,4 | -0,2 | 0,5 | 2,2 | 19 531,4 | -19,0 | 46,6 | 3,2 | -0,1 | 0,1 | -0,3 | -0,1 | 0,2 | 0,0 | -0,1 | 0,5 | 2,2 | 3 074 |
-| Associations |  | 12,4 | 1,1 | 0,8 | 1,4 | -0,6 | 0,5 | 2,1 | 1 815,9 | -1,5 | 5,6 | 0,0 | 0,2 | 0,2 | -0,4 | -0,1 | 0,3 | 0,0 | -0,5 | 0,6 | 2,2 | 2 286 |
+|  | Associations | 12,4 | 1,1 | 0,8 | 1,4 | -0,6 | 0,5 | 2,1 | 1 815,9 | -1,5 | 5,6 | 0,0 | 0,2 | 0,2 | -0,4 | -0,1 | 0,3 | 0,0 | -0,5 | 0,6 | 2,2 | 2 286 |
 <!-- /tableau -->
 
 SMPT = salaire moyen par tête, GT = glissement trimestriel, GA=glissement annuel Source : Urssaf, Dares (effectifs intérimaires)
