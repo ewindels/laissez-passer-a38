@@ -712,11 +712,9 @@ Les opérations moins avancées en procédure, mais pour lesquelles un risque im
 | › Gard (inondations 2002) | 30 | I | 0,4 |  | 0,5 (1) |  | 0,5 | 0 |
 | › Le Rove | 13 | MVT | 0,4 |  |  |  | 0 | 0 |
 | › Millau | 12 | MVT | 0 |  |  |  | 0 | 0 |
-| Pointis-de- | 31 | MVT |  |  |  |  |  |  |
-| Rivière |  |  | 0 |  |  | 0,4 (2) | 0,4 | 0 |
+| Pointis-de-Rivière | 31 | MVT | 0 |  |  | 0,4 (2) | 0,4 | 0 |
 | Morne-Calebasse | 972 | MVT | 0 |  |  |  | 0 | 0,5 |
-| Saint-Germain | 33 | MVT |  |  |  |  |  |  |
-| du-Puch |  |  | 0 |  |  | 0,7 (2) | 0,7 | 0 |
+| Saint-Germain-du-Puch | 33 | MVT | 0 |  |  | 0,7 (2) | 0,7 | 0 |
 | Saint-Joseph | 974 | MVT | 0 |  |  |  | 0 | 2,5 |
 | Pertuis | 84 | I | 0,5 |  |  |  | 0 | 0 |
 | Sillingy | 74 | MVT | 0 |  |  | 0,4 (2) | 0,4 | 0 |

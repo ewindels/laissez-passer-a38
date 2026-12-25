@@ -652,8 +652,7 @@ Les opérations les moins avancées en procédure (pas d’arrêté de déclarat
 | › Rivière |  |  | 0,0 |  | 0,4 (2) |  | 0,4 | 0,4 |
 | › Morne- | 972 | MVT |  |  |  |  |  |  |
 | › Calebasse |  |  | 0,0 |  |  | 1,2 (2) | 1,2 | 0,3 |
-| Saint-Germain du-Puch | 33 |  |  |  |  |  |  |  |
-| + |  | MVT | 0,6 |  | 0,3 (2) |  | 0,3 | 0,0 |
+| Saint-Germain-du-Puch | 33 | MVT | 0,6 |  | 0,3 (2) |  | 0,3 | 0,0 |
 | Saint-Joseph | 974 | MVT | 0,0 |  | 2,2 (2) |  | 2,2 | 0,5 |
 | Sillingy | 74 | MVT | 0,0 |  |  |  | 0,0 | 0,4 |
 | Xynthia (Charente-Maritime) | 17 |  |  |  |  |  |  |  |
