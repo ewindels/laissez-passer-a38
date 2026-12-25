@@ -5311,19 +5311,19 @@ Enveloppe investissement Les investissements de l’Agence s’élèvent à 38,3
 
 Avertissement
 
-<!-- tableau id=p180-t182 pages=180 unite="(en milliers d’euros)" -->
+<!-- tableau id=p180-t182 pages=180 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| programme 151 |  |  | 103 682 |  | 103 682 |
-| + |  |  | 103 505 |  | 103 505 |
-| programme 185 EGD | 122 608 | 248 010 |  | 32 745 | 403 363 |
-| + | 115 094 | 221 968 |  | 21 037 | 358 099 |
-| programme 185 hors EGD | 588 304 | 35 191 |  | 35 487 | 658 982 |
-| + | 593 303 | 36 200 |  | 17 261 | 646 764 |
-| Total des crédits prévus | 710 912 | 283 201 | 103 682 | 68 232 | 1 166 027 |
-| Total des crédits consommés | 708 397 | 258 168 | 103 505 | 38 298 | 1 108 368 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| programme 151 | Prévision |  |  | 103 682 |  | 103 682 |
+| + | Consommation |  |  | 103 505 |  | 103 505 |
+| programme 185 EGD | Prévision | 122 608 | 248 010 |  | 32 745 | 403 363 |
+| + | Consommation | 115 094 | 221 968 |  | 21 037 | 358 099 |
+| programme 185 hors EGD | Prévision | 588 304 | 35 191 |  | 35 487 | 658 982 |
+| + | Consommation | 593 303 | 36 200 |  | 17 261 | 646 764 |
+| Total des crédits prévus |  | 710 912 | 283 201 | 103 682 | 68 232 | 1 166 027 |
+| Total des crédits consommés |  | 708 397 | 258 168 | 103 505 | 38 298 | 1 108 368 |
 <!-- /tableau -->
 
 Ces tableaux ne tiennent compte que des charges décaissables et n'incluent donc pas les dotations aux amortissements et les dépréciations d'actifs. Les charges non décaissables ont été déduites du fonctionnement pour un montant de 39,78 M€ (compte 68 et 675)

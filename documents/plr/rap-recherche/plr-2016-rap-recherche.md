@@ -11130,23 +11130,23 @@ Les investissements réalisés s’élèvent à 10,7 M€ contre 8,6 M€ au BI.
 
 Avertissement
 
-<!-- tableau id=p288-t184 pages=288 unite="(en milliers d’euros)" -->
+<!-- tableau id=p288-t184 pages=288 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| (A12) Diffusion, valorisation et transfert des connaissances et des technologies | 5 927 |  | 1 570 |  |  |  | 4 | 5 927 | 7 501 |
-| + | 6 304 |  | 1 603 |  |  |  | 44 | 6 304 | 7 951 |
-| (A14) Moyens généraux et d'appui à la recherche | 30 177 |  | 17 165 |  |  |  | 6 239 | 30 177 | 53 581 |
-| + | 28 571 |  | 17 371 |  |  |  | 8 896 | 28 571 | 54 838 |
-| (A17) RST dans le domaine de l'énergie | 3 981 |  | 1 567 |  |  |  | 52 | 3 981 | 5 600 |
-| + | 3 923 |  | 1 208 |  |  |  | 101 | 3 923 | 5 232 |
-| (A18) RST dans le domaine de l'environnement | 72 038 |  | 31 819 |  |  |  | 2 026 | 72 038 | 105 883 |
-| + | 72 793 |  | 27 530 |  |  |  | 1 555 | 72 793 | 101 878 |
-| (A19) RST en sciences humaines et sciences sociales | 15 884 |  | 6 517 |  |  |  | 232 | 15 884 | 22 633 |
-| + | 15 813 |  | 6 347 |  |  |  | 102 | 15 813 | 22 262 |
-| Budget initial 2016 | 128 007 |  | 58 638 |  |  |  | 8 553 | 128 007 | 195 198 |
-| Compte financier 2016 (1) | 127 404 |  | 54 059 |  |  |  | 10 698 | 127 404 | 192 161 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (A12) Diffusion, valorisation et transfert des connaissances et des technologies | Budget initial 2016 | 5 927 |  | 1 570 |  |  |  | 4 | 5 927 | 7 501 |
+| + | Compte de résultat 2016 (1) | 6 304 |  | 1 603 |  |  |  | 44 | 6 304 | 7 951 |
+| (A14) Moyens généraux et d'appui à la recherche | Budget initial 2016 | 30 177 |  | 17 165 |  |  |  | 6 239 | 30 177 | 53 581 |
+| + | Compte de résultat 2016 (1) | 28 571 |  | 17 371 |  |  |  | 8 896 | 28 571 | 54 838 |
+| (A17) RST dans le domaine de l'énergie | Budget initial 2016 | 3 981 |  | 1 567 |  |  |  | 52 | 3 981 | 5 600 |
+| + | Compte de résultat 2016 (1) | 3 923 |  | 1 208 |  |  |  | 101 | 3 923 | 5 232 |
+| (A18) RST dans le domaine de l'environnement | Budget initial 2016 | 72 038 |  | 31 819 |  |  |  | 2 026 | 72 038 | 105 883 |
+| + | Compte de résultat 2016 (1) | 72 793 |  | 27 530 |  |  |  | 1 555 | 72 793 | 101 878 |
+| (A19) RST en sciences humaines et sciences sociales | Budget initial 2016 | 15 884 |  | 6 517 |  |  |  | 232 | 15 884 | 22 633 |
+| + | Compte de résultat 2016 (1) | 15 813 |  | 6 347 |  |  |  | 102 | 15 813 | 22 262 |
+| Budget initial 2016 |  | 128 007 |  | 58 638 |  |  |  | 8 553 | 128 007 | 195 198 |
+| Compte financier 2016 (1) |  | 127 404 |  | 54 059 |  |  |  | 10 698 | 127 404 | 192 161 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

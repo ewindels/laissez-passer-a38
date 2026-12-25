@@ -2439,87 +2439,83 @@ Le niveau du fonds de roulement est ainsi porté de 26,9 M€ au 31/12/2013 à 2
 
 Avertissement
 
-<!-- tableau id=p064-t635 pages=64-66 unite="(en milliers d’euros)" -->
+<!-- tableau id=p064-t635 pages=64-66 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Activités conventionnelles + Autres programmes des domaines agricole et formation | 31 602 | 8 222 | 2 031 416 | 5 176 | 2 076 416 |
-| + | 28 030 | 11 375 | 1 717 744 | 3 518 | 1 760 667 |
-| professionnelle et emploi |  |  |  |  |  |
-| Autres programmes | 18 | 33 |  | 48 | 99 |
-| + | 13 | 2 |  |  | 15 |
-| Contrepartie UE |  |  | 8 477 235 |  | 8 477 235 |
-| + |  |  | 8 471 686 |  | 8 471 686 |
-| Programme 102 "Accès et retour à l'emploi" | 23 610 | 8 862 | 3 529 486 | 4 420 | 3 566 378 |
-| + | 25 991 | 8 668 | 3 750 305 | 7 965 | 3 792 929 |
-| Programme 103 "Accompagnement des mutations économiques, sociales et démographiques" | 6 490 | 2 436 | 302 817 | 1 215 | 312 958 |
-| + | 6 280 | 1 781 | 379 810 | 2 149 | 390 020 |
-| Programme 106 "Actions en faveur des familles vulnérables" |  |  | 200 |  | 200 |
-| + | 1 |  | 143 |  | 144 |
-| Programme 112 "Aménagement du territoire" | 3 104 | 538 | 22 320 | 143 | 26 105 |
-| + | 1 239 | 3 965 | 28 658 | 68 | 33 930 |
-| Programme 113 "Protection de l'environnement et prévention des risques" | 347 | 73 | 5 747 | 50 | 6 217 |
-| + | 352 | 49 | 5 729 | 12 | 6 142 |
-| Programme 122 "Concours spécifiques et administration" |  |  | 6 000 |  | 6 000 |
-| + | 18 | 3 | 8 672 | 1 | 8 694 |
-| Programme 123 "conditions de vie outre-mer" | 50 | 135 |  | 3 | 188 |
-| Programme 124 "Conduite et soutien des politiques sanitaires, sociales, du sport, de la | 2 488 | 761 | 6 956 | 300 | 10 505 |
-| + | 2 413 | 1 273 | 4 621 | 68 | 8 375 |
-| jeunesse et de la vie associative" |  |  |  |  |  |
-| Programme 134 "Développement des entreprises et de l'emploi" | 26 | 10 | 1 674 | 11 | 1 721 |
-| + | 24 | 22 | 2 374 | 7 | 2 427 |
-| Programme 135 "Urbanisme, territoires et amélioration de l'habitat" | 2 340 | 753 | 45 000 |  | 48 093 |
-| + | 1 507 | 385 | 18 746 | 44 | 20 682 |
-| Programme 138 "Emploi Outre-mer" |  |  | 50 |  | 50 |
-| + | 13 | 2 | 46 |  | 61 |
-| Programme 139 "Enseignement privé du premier et du second degrés" |  | 22 |  | 14 | 36 |
-| + | 34 | 7 |  |  | 41 |
-| Programme 147 "Politique de la ville et Grand Paris" | 1 | 3 |  |  | 4 |
-| Programme 149 "Forêt" | 469 | 203 | 64 677 | 200 | 65 549 |
-| + | 674 | 132 | 55 840 | 81 | 56 727 |
-| Programme 150 "Formations spérieures et recherche universitaire" | 82 | 132 |  | 3 | 217 |
-| Programme 154 "Economie et développement durable de l'agriculture, de la pêche et des | 59 477 | 25 747 | 638 907 | 25 341 | 749 472 |
-| + | 62 236 | 23 584 | 641 848 | 22 345 | 750 013 |
-| territoires" |  |  |  |  |  |
-| Programme 155 " Conception, gestion et évaluation des politiques de l'emploi et du travail" | 24 | 26 |  | 1 | 51 |
-| Programme 157 "Handicap et dépendance" | 663 | 209 | 2 517 138 | 55 | 2 518 065 |
-| + | 522 | 187 | 2 711 966 | 246 | 2 712 921 |
-| Programme 162 "Interventions territoriales de l'Etat" |  |  | 1 879 |  | 1 879 |
-| + | 6 | 2 | 4 363 | 3 | 4 374 |
-| Programme 163 "Jeunesse et vie associative" |  | 462 |  | 123 | 585 |
-| + | 98 | 111 |  | 2 | 211 |
-| Programme 172 "Recherches scientifiques et technologiques pluridisciplinaires" | 23 | 37 |  | 1 | 61 |
-| Programme 174 "Energie, climat et après mines" | 73 | 13 | 4 557 | 2 | 4 645 |
-| + | 49 | 25 | 3 658 | 1 | 3 733 |
-| Programme 180 "Presse" |  |  | 1 300 |  | 1 300 |
-| + | 30 | 5 | 714 | 1 | 750 |
-| Programme 181 "Prévention des risques" programme 203 "Infrastructures et services de transports" | 22 | 36 |  | 1 | 59 |
-| + | 130 | 208 |  | 5 | 343 |
-| Programme 205 "Sécurité et affaires maritimes" | 919 | 143 | 18 665 | 32 | 19 759 |
-| + | 950 | 134 | 15 293 | 19 | 16 396 |
-| Programme 206 "Sécurité et qualité sanitaire de l'alimentation" |  |  | 1 665 |  | 1 665 |
-| + | 47 | 8 | 926 | 2 | 983 |
-| Programme 212 "soutien de la politique de la défense" |  | 1 |  |  | 1 |
-| Programme 215 " Conduite et pilotage des politiques de l'agriculture" | 42 | 67 |  | 2 | 111 |
-| Programme 217 "Conduite et pilotage de l'écologie, du développement et de la mobilité durables" | 56 | 90 |  | 2 | 148 |
-| Programme 219 "Sport" | 28 | 37 | 372 | 22 | 459 |
-| + | 10 | 2 | 256 | 1 | 269 |
-| Programme 224 "Transmission des savoirs et démocratisation de la culture" | 16 | 26 |  | 1 | 43 |
-| Programme 230 "Vie de l'élève" | 1 863 | 439 | 246 281 | 215 | 248 798 |
-| + | 1 896 | 559 | 465 602 | 142 | 468 199 |
-| Programme 231 "Vie étudiante" |  | 2 | 20 | 4 | 26 |
-| Programme 303 "immigration et asile" | 30 | 6 |  | 1 | 37 |
-| Programme 304 "Lutte contre la pauvreté: revenu de solidarité active et expérimentation sociale" |  | 2 | 100 | 1 | 103 |
-| + | 1 |  | 1 |  | 2 |
-| Programme 316 "soutien exceptionnel à l'activité économique et à l'emploi" | 79 | 13 | 33 | 1 | 126 |
-| Programme 775 "Développement et transfert en agriculture" | 39 | 5 |  | 1 | 45 |
-| Programme 776 " Recherche appliquée et innovation en agriculture" | 10 | 2 | 14 |  | 26 |
-| Programmes 791 et 792 "Avance au titre du paiement de l'aide à l'acquisition de véhicules | 1 266 | 330 | 251 007 | 142 | 252 745 |
-| + | 811 | 228 | 231 876 | 60 | 232 975 |
-| propres / Avances au titre du paiement de la majoration de l'aide à l'acquisition de véhicules propres en cas de destruction simultanée d'un véhicule de plus de 15 ans" |  |  |  |  |  |
-| Total des crédits prévus | 134 783 | 49 297 | 18 175 469 | 37 514 | 18 397 063 |
-| Total des crédits consommés | 133 849 | 53 296 | 18 520 924 | 36 757 | 18 744 826 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Activités conventionnelles + Autres programmes des domaines agricole et formation professionnelle et emploi | Prévision | 31 602 | 8 222 | 2 031 416 | 5 176 | 2 076 416 |
+| + | Consommation | 28 030 | 11 375 | 1 717 744 | 3 518 | 1 760 667 |
+| Autres programmes | Prévision | 18 | 33 |  | 48 | 99 |
+| + | Consommation | 13 | 2 |  |  | 15 |
+| Contrepartie UE | Prévision |  |  | 8 477 235 |  | 8 477 235 |
+| + | Consommation |  |  | 8 471 686 |  | 8 471 686 |
+| Programme 102 "Accès et retour à l'emploi" | Prévision | 23 610 | 8 862 | 3 529 486 | 4 420 | 3 566 378 |
+| + | Consommation | 25 991 | 8 668 | 3 750 305 | 7 965 | 3 792 929 |
+| Programme 103 "Accompagnement des mutations économiques, sociales et démographiques" | Prévision | 6 490 | 2 436 | 302 817 | 1 215 | 312 958 |
+| + | Consommation | 6 280 | 1 781 | 379 810 | 2 149 | 390 020 |
+| Programme 106 "Actions en faveur des familles vulnérables" | Prévision |  |  | 200 |  | 200 |
+| + | Consommation | 1 |  | 143 |  | 144 |
+| Programme 112 "Aménagement du territoire" | Prévision | 3 104 | 538 | 22 320 | 143 | 26 105 |
+| + | Consommation | 1 239 | 3 965 | 28 658 | 68 | 33 930 |
+| Programme 113 "Protection de l'environnement et prévention des risques" | Prévision | 347 | 73 | 5 747 | 50 | 6 217 |
+| + | Consommation | 352 | 49 | 5 729 | 12 | 6 142 |
+| Programme 122 "Concours spécifiques et administration" | Prévision |  |  | 6 000 |  | 6 000 |
+| + | Consommation | 18 | 3 | 8 672 | 1 | 8 694 |
+| Programme 123 "conditions de vie outre-mer" |  | 50 | 135 |  | 3 | 188 |
+| Programme 124 "Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative" | Prévision | 2 488 | 761 | 6 956 | 300 | 10 505 |
+| + | Consommation | 2 413 | 1 273 | 4 621 | 68 | 8 375 |
+| Programme 134 "Développement des entreprises et de l'emploi" | Prévision | 26 | 10 | 1 674 | 11 | 1 721 |
+| + | Consommation | 24 | 22 | 2 374 | 7 | 2 427 |
+| Programme 135 "Urbanisme, territoires et amélioration de l'habitat" | Prévision | 2 340 | 753 | 45 000 |  | 48 093 |
+| + | Consommation | 1 507 | 385 | 18 746 | 44 | 20 682 |
+| Programme 138 "Emploi Outre-mer" | Prévision |  |  | 50 |  | 50 |
+| + | Consommation | 13 | 2 | 46 |  | 61 |
+| Programme 139 "Enseignement privé du premier et du second degrés" | Prévision |  | 22 |  | 14 | 36 |
+| + | Consommation | 34 | 7 |  |  | 41 |
+| Programme 147 "Politique de la ville et Grand Paris" |  | 1 | 3 |  |  | 4 |
+| Programme 149 "Forêt" | Prévision | 469 | 203 | 64 677 | 200 | 65 549 |
+| + | Consommation | 674 | 132 | 55 840 | 81 | 56 727 |
+| Programme 150 "Formations spérieures et recherche universitaire" |  | 82 | 132 |  | 3 | 217 |
+| Programme 154 "Economie et développement durable de l'agriculture, de la pêche et des territoires" | Prévision | 59 477 | 25 747 | 638 907 | 25 341 | 749 472 |
+| + | Consommation | 62 236 | 23 584 | 641 848 | 22 345 | 750 013 |
+| Programme 155 " Conception, gestion et évaluation des politiques de l'emploi et du travail" |  | 24 | 26 |  | 1 | 51 |
+| Programme 157 "Handicap et dépendance" | Prévision | 663 | 209 | 2 517 138 | 55 | 2 518 065 |
+| + | Consommation | 522 | 187 | 2 711 966 | 246 | 2 712 921 |
+| Programme 162 "Interventions territoriales de l'Etat" | Prévision |  |  | 1 879 |  | 1 879 |
+| + | Consommation | 6 | 2 | 4 363 | 3 | 4 374 |
+| Programme 163 "Jeunesse et vie associative" | Prévision |  | 462 |  | 123 | 585 |
+| + | Consommation | 98 | 111 |  | 2 | 211 |
+| Programme 172 "Recherches scientifiques et technologiques pluridisciplinaires" |  | 23 | 37 |  | 1 | 61 |
+| Programme 174 "Energie, climat et après mines" | Prévision | 73 | 13 | 4 557 | 2 | 4 645 |
+| + | Consommation | 49 | 25 | 3 658 | 1 | 3 733 |
+| Programme 180 "Presse" | Prévision |  |  | 1 300 |  | 1 300 |
+| + | Consommation | 30 | 5 | 714 | 1 | 750 |
+| Programme 181 "Prévention des risques" programme 203 "Infrastructures et services de transports" | Prévision | 22 | 36 |  | 1 | 59 |
+| + | Consommation | 130 | 208 |  | 5 | 343 |
+| Programme 205 "Sécurité et affaires maritimes" | Prévision | 919 | 143 | 18 665 | 32 | 19 759 |
+| + | Consommation | 950 | 134 | 15 293 | 19 | 16 396 |
+| Programme 206 "Sécurité et qualité sanitaire de l'alimentation" | Prévision |  |  | 1 665 |  | 1 665 |
+| + | Consommation | 47 | 8 | 926 | 2 | 983 |
+| Programme 212 "soutien de la politique de la défense" |  |  | 1 |  |  | 1 |
+| Programme 215 " Conduite et pilotage des politiques de l'agriculture" |  | 42 | 67 |  | 2 | 111 |
+| Programme 217 "Conduite et pilotage de l'écologie, du développement et de la mobilité durables" |  | 56 | 90 |  | 2 | 148 |
+| Programme 219 "Sport" | Prévision | 28 | 37 | 372 | 22 | 459 |
+| + | Consommation | 10 | 2 | 256 | 1 | 269 |
+| Programme 224 "Transmission des savoirs et démocratisation de la culture" |  | 16 | 26 |  | 1 | 43 |
+| Programme 230 "Vie de l'élève" | Prévision | 1 863 | 439 | 246 281 | 215 | 248 798 |
+| + | Consommation | 1 896 | 559 | 465 602 | 142 | 468 199 |
+| Programme 231 "Vie étudiante" |  |  | 2 | 20 | 4 | 26 |
+| Programme 303 "immigration et asile" |  | 30 | 6 |  | 1 | 37 |
+| Programme 304 "Lutte contre la pauvreté: revenu de solidarité active et expérimentation sociale" | Prévision |  | 2 | 100 | 1 | 103 |
+| + | Consommation | 1 |  | 1 |  | 2 |
+| Programme 316 "soutien exceptionnel à l'activité économique et à l'emploi" |  | 79 | 13 | 33 | 1 | 126 |
+| Programme 775 "Développement et transfert en agriculture" |  | 39 | 5 |  | 1 | 45 |
+| Programme 776 " Recherche appliquée et innovation en agriculture" |  | 10 | 2 | 14 |  | 26 |
+| Programmes 791 et 792 "Avance au titre du paiement de l'aide à l'acquisition de véhicules propres / Avances au titre du paiement de la majoration de l'aide à l'acquisition de véhicules propres en cas de destruction simultanée d'un véhicule de plus de 15 ans" | Prévision | 1 266 | 330 | 251 007 | 142 | 252 745 |
+| + | Consommation | 811 | 228 | 231 876 | 60 | 232 975 |
+| Total des crédits prévus |  | 134 783 | 49 297 | 18 175 469 | 37 514 | 18 397 063 |
+| Total des crédits consommés |  | 133 849 | 53 296 | 18 520 924 | 36 757 | 18 744 826 |
 <!-- /tableau -->
 
 <!-- p. 66 -->

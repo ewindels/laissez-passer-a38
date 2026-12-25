@@ -10437,23 +10437,23 @@ Pour les immobilisations corporelles,
 
 Avertissement
 
-<!-- tableau id=p279-t554 pages=279 unite="(en milliers d’euros)" -->
+<!-- tableau id=p279-t554 pages=279 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| (A12) Diffusion, valorisation et transfert des connaissances et des technologies | 6 517 | 1 482 |  | 124 | 8 123 |
-| + | 5 763 | 1 404 |  | 60 | 7 227 |
-| (A14) Moyens généraux et d'appui à la recherche | 21 298 | 13 376 |  | 3 169 | 37 843 |
-| + | 29 840 | 18 767 |  | 9 893 | 58 500 |
-| (A17) RST dans le domaine de l'énergie | 4 027 | 1 701 |  | 129 | 5 857 |
-| + | 3 959 | 1 422 |  | 146 | 5 527 |
-| (A18) RST dans le domaine de l'environnement | 87 833 | 37 087 |  | 2 816 | 127 736 |
-| + | 71 555 | 32 502 |  | 2 755 | 106 812 |
-| (A19) RST en sciences humaines et sciences sociales | 8 575 | 3 621 |  | 275 | 12 471 |
-| + | 15 862 | 6 925 |  | 163 | 22 950 |
-| Total des crédits prévus | 128 250 | 57 267 |  | 6 513 | 192 030 |
-| Total des crédits consommés | 126 979 | 61 020 |  | 13 017 | 201 016 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| (A12) Diffusion, valorisation et transfert des connaissances et des technologies | Prévision 2015 | 6 517 | 1 482 |  | 124 | 8 123 |
+| + | Consommation 2015 | 5 763 | 1 404 |  | 60 | 7 227 |
+| (A14) Moyens généraux et d'appui à la recherche | Prévision 2015 | 21 298 | 13 376 |  | 3 169 | 37 843 |
+| + | Consommation 2015 | 29 840 | 18 767 |  | 9 893 | 58 500 |
+| (A17) RST dans le domaine de l'énergie | Prévision 2015 | 4 027 | 1 701 |  | 129 | 5 857 |
+| + | Consommation 2015 | 3 959 | 1 422 |  | 146 | 5 527 |
+| (A18) RST dans le domaine de l'environnement | Prévision 2015 | 87 833 | 37 087 |  | 2 816 | 127 736 |
+| + | Consommation 2015 | 71 555 | 32 502 |  | 2 755 | 106 812 |
+| (A19) RST en sciences humaines et sciences sociales | Prévision 2015 | 8 575 | 3 621 |  | 275 | 12 471 |
+| + | Consommation 2015 | 15 862 | 6 925 |  | 163 | 22 950 |
+| Total des crédits prévus |  | 128 250 | 57 267 |  | 6 513 | 192 030 |
+| Total des crédits consommés |  | 126 979 | 61 020 |  | 13 017 | 201 016 |
 <!-- /tableau -->
 
 <!-- p. 280 -->

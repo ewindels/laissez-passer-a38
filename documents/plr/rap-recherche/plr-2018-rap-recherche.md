@@ -10246,24 +10246,23 @@ Les investissements réalisés s’élèvent à 7 M€ contre 10,6 M€ au BI. L
 
 Avertissement
 
-<!-- tableau id=p273-t496 pages=273 unite="(en milliers d’euros)" -->
+<!-- tableau id=p273-t496 pages=273 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination | Personnel | Fonctionnement |  | Intervention | Investissement |  | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Budget initial 2018 Compte de résultat 2018 (1) |  |  |  |  |  |  |  |  |
-| (A12) Diffusion, valorisation et transfert des connaissances et des technologies | 6 279 |  | 1 710 |  |  |  |  | 7 989 |
-| + | 5 844 |  | 1 523 |  |  | 42 |  | 7 409 |
-| (A14) Moyens généraux et d'appui à la recherche | 28 619 |  | 17 731 |  |  | 8 872 |  | 55 222 |
-| + | 29 180 |  | 16 148 |  |  | 5 676 |  | 51 004 |
-| (A17) RST dans le domaine de l'énergie | 3 947 |  | 1 303 |  |  | 107 |  | 5 357 |
-| + | 3 896 |  | 1 271 |  |  | 76 |  | 5 243 |
-| (A18) RST dans le domaine de l'environnement | 74 161 |  | 29 596 |  |  | 1 492 |  | 105 249 |
-| + | 73 850 |  | 27 022 |  |  | 1 060 |  | 101 932 |
-| (A19) RST en sciences humaines et sciences sociales | 15 750 |  | 6 776 |  |  | 159 |  | 22 685 |
-| + | 16 071 |  | 5 870 |  |  | 109 |  | 22 050 |
-| Budget initial 2018 | 128 756 |  | 57 116 |  |  | 10 630 |  | 196 502 |
-| Compte financier 2018 (1) | 128 841 |  | 51 834 |  |  | 6 963 |  | 187 638 |
+| Destination |  | Personnel | Fonctionnement |  | Intervention | Investissement |  | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (A12) Diffusion, valorisation et transfert des connaissances et des technologies | Budget initial 2018 | 6 279 |  | 1 710 |  |  |  |  | 7 989 |
+| + | Compte de résultat 2018 (1) | 5 844 |  | 1 523 |  |  | 42 |  | 7 409 |
+| (A14) Moyens généraux et d'appui à la recherche | Budget initial 2018 | 28 619 |  | 17 731 |  |  | 8 872 |  | 55 222 |
+| + | Compte de résultat 2018 (1) | 29 180 |  | 16 148 |  |  | 5 676 |  | 51 004 |
+| (A17) RST dans le domaine de l'énergie | Budget initial 2018 | 3 947 |  | 1 303 |  |  | 107 |  | 5 357 |
+| + | Compte de résultat 2018 (1) | 3 896 |  | 1 271 |  |  | 76 |  | 5 243 |
+| (A18) RST dans le domaine de l'environnement | Budget initial 2018 | 74 161 |  | 29 596 |  |  | 1 492 |  | 105 249 |
+| + | Compte de résultat 2018 (1) | 73 850 |  | 27 022 |  |  | 1 060 |  | 101 932 |
+| (A19) RST en sciences humaines et sciences sociales | Budget initial 2018 | 15 750 |  | 6 776 |  |  | 159 |  | 22 685 |
+| + | Compte de résultat 2018 (1) | 16 071 |  | 5 870 |  |  | 109 |  | 22 050 |
+| Budget initial 2018 |  | 128 756 |  | 57 116 |  |  | 10 630 |  | 196 502 |
+| Compte financier 2018 (1) |  | 128 841 |  | 51 834 |  |  | 6 963 |  | 187 638 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

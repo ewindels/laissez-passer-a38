@@ -11328,23 +11328,23 @@ Les charges financières comprennent essentiellement les pertes de change pour 0
 
 Avertissement
 
-<!-- tableau id=p280-t485 pages=280 unite="(en milliers d’euros)" -->
+<!-- tableau id=p280-t485 pages=280 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| (A12) Diffusion, valorisation et transfert des connaissances et des technologies | 6 431 |  | 1 793 |  |  |  | 0 | 6 431 | 8 224 |
-| + | 6 167 |  | 1 543 |  |  |  | 0 | 6 167 | 7 710 |
-| (A14) Moyens généraux et d'appui à la recherche | 28 968 |  | 19 443 |  |  |  | 10 371 | 28 968 | 58 782 |
-| + | 28 870 |  | 16 005 |  |  |  | 6 600 | 28 870 | 51 475 |
-| (A17) RST dans le domaine de l'énergie | 4 045 |  | 1 333 |  |  |  | 222 | 4 045 | 5 600 |
-| + | 3 929 |  | 1 263 |  |  |  | 240 | 3 929 | 5 432 |
-| (A18) RST dans le domaine de l'environnement | 74 349 |  | 29 692 |  |  |  | 2 568 | 74 349 | 106 609 |
-| + | 73 679 |  | 26 816 |  |  |  | 3 081 | 73 679 | 103 576 |
-| (A19) RST en sciences humaines et sciences sociales | 15 723 |  | 6 298 |  |  |  | 182 | 15 723 | 22 203 |
-| + | 15 849 |  | 5 823 |  |  |  | 164 | 15 849 | 21 836 |
-| Budget initial 2017 | 129 516 |  | 58 559 |  |  |  | 13 343 | 129 516 | 201 418 |
-| Compte financier 2017 (1) | 128 494 |  | 51 450 |  |  |  | 10 085 | 128 494 | 190 029 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (A12) Diffusion, valorisation et transfert des connaissances et des technologies | Budget initial 2017 | 6 431 |  | 1 793 |  |  |  | 0 | 6 431 | 8 224 |
+| + | Compte de résultat 2017 (1) | 6 167 |  | 1 543 |  |  |  | 0 | 6 167 | 7 710 |
+| (A14) Moyens généraux et d'appui à la recherche | Budget initial 2017 | 28 968 |  | 19 443 |  |  |  | 10 371 | 28 968 | 58 782 |
+| + | Compte de résultat 2017 (1) | 28 870 |  | 16 005 |  |  |  | 6 600 | 28 870 | 51 475 |
+| (A17) RST dans le domaine de l'énergie | Budget initial 2017 | 4 045 |  | 1 333 |  |  |  | 222 | 4 045 | 5 600 |
+| + | Compte de résultat 2017 (1) | 3 929 |  | 1 263 |  |  |  | 240 | 3 929 | 5 432 |
+| (A18) RST dans le domaine de l'environnement | Budget initial 2017 | 74 349 |  | 29 692 |  |  |  | 2 568 | 74 349 | 106 609 |
+| + | Compte de résultat 2017 (1) | 73 679 |  | 26 816 |  |  |  | 3 081 | 73 679 | 103 576 |
+| (A19) RST en sciences humaines et sciences sociales | Budget initial 2017 | 15 723 |  | 6 298 |  |  |  | 182 | 15 723 | 22 203 |
+| + | Compte de résultat 2017 (1) | 15 849 |  | 5 823 |  |  |  | 164 | 15 849 | 21 836 |
+| Budget initial 2017 |  | 129 516 |  | 58 559 |  |  |  | 13 343 | 129 516 | 201 418 |
+| Compte financier 2017 (1) |  | 128 494 |  | 51 450 |  |  |  | 10 085 | 128 494 | 190 029 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
