@@ -2250,15 +2250,15 @@ La livraison du bâtiment est intervenue fin juin 2012 impliquant le paiement de
 
 Le parc zoologique de Vincennes est une composante du Muséum national d’histoire naturelle. Installé en 1931, le Zoo s’étend sur 15 hectares. La vétusté des installations a conduit à sa fermeture en 2008 et imposait une profonde rénovation. Le projet comprend la conception et la réalisation d’un ensemble de cinq biozones, une sixième étant prévue ultérieurement. L’échéancier prévoit des délais de 19 mois pour l’obtention de toutes les autorisations administratives nécessaires et de 27 mois de travaux, suivis d’une phase d’exploitation de 25 ans. Le contrat, d’un montant de 136 millions d’euros hors taxes, est principalement financé par les ressources issues de l’exploitation du parc, l’État intervenant pour un montant forfaitaire de 30 M€.
 
-<!-- tableau id=p062-t243 pages=62 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30 | 0 |  | 0 | 0 | 0 | 30 |
-| + |  | 7 | 18 | 5 |  |  | 30 |
-| Fonctionnement |  | 0 | 0 | 0 | 0 | 0 | 0 |
-| + |  | 0 |  |  |  |  | 0 |
-| Financement |  |  | 0 | 0 | 0 | 0 | 0 |
-| + |  | 0 |  |  |  |  | 0 |
+<!-- tableau id=p062-t243 pages=62 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 30 | 0 |  | 0 | 0 | 0 | 30 |
+| + | Crédits de paiement |  | 7 | 18 | 5 |  |  | 30 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Crédits de paiement |  | 0 |  |  |  |  | 0 |
+| Financement | Autorisations d’engagement |  |  | 0 | 0 | 0 | 0 | 0 |
+| + | Crédits de paiement |  | 0 |  |  |  |  | 0 |
 <!-- /tableau -->
 
 Le contrat de partenariat a été signé avec la société CHRYSALYS SAS dont les actionnaires sont, au moment de la signature du contrat, des filiales du groupe Bouygues (Bouygues Bâtiment Ile de France,  SODEARIF, Exprimm), le Fideppp, la Caisse des dépôts, Icade.

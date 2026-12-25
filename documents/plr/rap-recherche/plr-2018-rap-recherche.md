@@ -292,17 +292,17 @@ Au plan scientifique, trois réalisations majeures en 2018  démontrent que les 
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p013-t152 pages=13 unite="(en millions d’euros)" -->
+<!-- tableau id=p013-t152 pages=13 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Prévision | 2018 Exécution |
-| --- | --- | --- |
-| Initiative 18 : Soutenir les filières stratégiques | 135 | 135 |
-| + | 103 | 103 |
-| › Recherche et développement dans le domaine de l'aéronautique civile (Ancrer la compétitivité sur l’innovation) | 135 | 135 |
-| + | 103 | 103 |
-| Total | 135 | 135 |
-| + | 103 | 103 |
+| Initiative / Action GPI |  | 2018 Prévision | 2018 Exécution |
+| --- | --- | --- | --- |
+| Initiative 18 : Soutenir les filières stratégiques | AE | 135 | 135 |
+| + | CP | 103 | 103 |
+| › Recherche et développement dans le domaine de l'aéronautique civile (Ancrer la compétitivité sur l’innovation) | AE | 135 | 135 |
+| + | CP | 103 | 103 |
+| Total | AE | 135 | 135 |
+| + | CP | 103 | 103 |
 <!-- /tableau -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION

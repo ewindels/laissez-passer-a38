@@ -623,33 +623,33 @@ Un remboursement de 6 M€ par FranceAgrimer est attendu en 2026 au titre d’u
 
 ##### DE FINANCES POUR 2023
 
-<!-- tableau id=p021-t210 pages=21 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
-| + | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
-| communautaires de la politique agricole commune |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
-| + | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
-| 823 – Avances à des organismes distincts de l'État et gérant des services publics | 208 800 000 | 228 800 000 |  | 228 800 000 | 210 000 000 |
-| + | 208 800 000 | 228 800 000 |  | 228 800 000 | 210 000 000 |
-| › Autres dépenses (Hors titre 2) | 208 800 000 | 228 800 000 |  | 228 800 000 | 210 000 000 |
-| + | 208 800 000 | 228 800 000 |  | 228 800 000 | 210 000 000 |
-| 824 – Prêts et avances à des services de l'État | 198 376 994 | 256 619 989 |  | 256 619 989 | 238 217 124 |
-| + | 198 376 994 | 256 619 989 |  | 256 619 989 | 238 217 124 |
-| › Autres dépenses (Hors titre 2) | 198 376 994 | 256 619 989 |  | 256 619 989 | 238 217 124 |
-| + | 198 376 994 | 256 619 989 |  | 256 619 989 | 238 217 124 |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| + | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| + | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| 829 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence | 100 000 000 | 100 000 000 |  | 100 000 000 |  |
-| › Autres dépenses (Hors titre 2) | 100 000 000 | 100 000 000 |  | 100 000 000 |  |
-| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | 100 000 000 | 100 000 000 |  | 100 000 000 | 70 000 000 |
-| + | 100 000 000 | 100 000 000 |  | 100 000 000 | 70 000 000 |
-| › Autres dépenses (Hors titre 2) | 100 000 000 | 100 000 000 |  | 100 000 000 | 70 000 000 |
-| + | 100 000 000 | 100 000 000 |  | 100 000 000 | 70 000 000 |
+<!-- tableau id=p021-t210 pages=21 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | AE | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
+| + | CP | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
+| communautaires de la politique agricole commune |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
+| + | CP | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
+| 823 – Avances à des organismes distincts de l'État et gérant des services publics | AE | 208 800 000 | 228 800 000 |  | 228 800 000 | 210 000 000 |
+| + | CP | 208 800 000 | 228 800 000 |  | 228 800 000 | 210 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 208 800 000 | 228 800 000 |  | 228 800 000 | 210 000 000 |
+| + | CP | 208 800 000 | 228 800 000 |  | 228 800 000 | 210 000 000 |
+| 824 – Prêts et avances à des services de l'État | AE | 198 376 994 | 256 619 989 |  | 256 619 989 | 238 217 124 |
+| + | CP | 198 376 994 | 256 619 989 |  | 256 619 989 | 238 217 124 |
+| › Autres dépenses (Hors titre 2) | AE | 198 376 994 | 256 619 989 |  | 256 619 989 | 238 217 124 |
+| + | CP | 198 376 994 | 256 619 989 |  | 256 619 989 | 238 217 124 |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des | AE | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + | CP | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + | CP | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| 829 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence |  | 100 000 000 | 100 000 000 |  | 100 000 000 |  |
+| › Autres dépenses (Hors titre 2) |  | 100 000 000 | 100 000 000 |  | 100 000 000 |  |
+| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | AE | 100 000 000 | 100 000 000 |  | 100 000 000 | 70 000 000 |
+| + | CP | 100 000 000 | 100 000 000 |  | 100 000 000 | 70 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 100 000 000 | 100 000 000 |  | 100 000 000 | 70 000 000 |
+| + | CP | 100 000 000 | 100 000 000 |  | 100 000 000 | 70 000 000 |
 <!-- /tableau -->
 
 <!-- p. 23 -->

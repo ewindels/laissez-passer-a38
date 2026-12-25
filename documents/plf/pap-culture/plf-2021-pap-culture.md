@@ -292,27 +292,27 @@ A la suite des mesures d’urgence qui, en 2020, se sont déjà traduites par la
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p012-t249 pages=12 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 175 – Patrimoines | 971 905 337 | 971 905 337 | 27 400 000 | 999 305 337 | 1 010 442 665 |
-| + | 971 894 210 | 971 894 210 | 27 400 000 | 999 294 210 | 1 015 631 538 |
-| › Autres dépenses (Hors titre 2) | 971 905 337 | 971 905 337 | 27 400 000 | 999 305 337 | 1 010 442 665 |
-| + | 971 894 210 | 971 894 210 | 27 400 000 | 999 294 210 | 1 015 631 538 |
-| 131 – Création | 844 992 498 | 852 992 498 | 23 000 000 | 875 992 498 | 886 086 888 |
-| + | 817 438 775 | 825 438 775 | 23 000 000 | 848 438 775 | 862 287 775 |
-| › Autres dépenses (Hors titre 2) | 844 992 498 | 852 992 498 | 23 000 000 | 875 992 498 | 886 086 888 |
-| + | 817 438 775 | 825 438 775 | 23 000 000 | 848 438 775 | 862 287 775 |
-| 361 – Transmission des savoirs et démocratisation de la culture |  | 438 526 927 |  | 438 526 927 | 583 739 710 |
-| + |  | 434 484 083 |  | 434 484 083 | 578 849 908 |
-| › Autres dépenses (Hors titre 2) |  | 438 526 927 |  | 438 526 927 | 583 739 710 |
-| + |  | 434 484 083 |  | 434 484 083 | 578 849 908 |
-| 224 – Soutien aux politiques du ministère de la culture | 1 175 772 051 | 731 287 636 | 10 000 000 | 741 287 636 | 756 167 291 |
-| + | 1 169 802 758 | 729 361 187 | 10 000 000 | 739 361 187 | 752 413 112 |
-| › Dépenses de personnel (Titre 2) | 661 067 751 | 661 067 751 |  | 661 067 751 | 665 213 470 |
-| + | 661 067 751 | 661 067 751 |  | 661 067 751 | 665 213 470 |
-| › Autres dépenses (Hors titre 2) | 514 704 300 | 70 219 885 | 10 000 000 | 80 219 885 | 90 953 821 |
-| + | 508 735 007 | 68 293 436 | 10 000 000 | 78 293 436 | 87 199 642 |
+<!-- tableau id=p012-t249 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 175 – Patrimoines | AE | 971 905 337 | 971 905 337 | 27 400 000 | 999 305 337 | 1 010 442 665 |
+| + | CP | 971 894 210 | 971 894 210 | 27 400 000 | 999 294 210 | 1 015 631 538 |
+| › Autres dépenses (Hors titre 2) | AE | 971 905 337 | 971 905 337 | 27 400 000 | 999 305 337 | 1 010 442 665 |
+| + | CP | 971 894 210 | 971 894 210 | 27 400 000 | 999 294 210 | 1 015 631 538 |
+| 131 – Création | AE | 844 992 498 | 852 992 498 | 23 000 000 | 875 992 498 | 886 086 888 |
+| + | CP | 817 438 775 | 825 438 775 | 23 000 000 | 848 438 775 | 862 287 775 |
+| › Autres dépenses (Hors titre 2) | AE | 844 992 498 | 852 992 498 | 23 000 000 | 875 992 498 | 886 086 888 |
+| + | CP | 817 438 775 | 825 438 775 | 23 000 000 | 848 438 775 | 862 287 775 |
+| 361 – Transmission des savoirs et démocratisation de la culture | AE |  | 438 526 927 |  | 438 526 927 | 583 739 710 |
+| + | CP |  | 434 484 083 |  | 434 484 083 | 578 849 908 |
+| › Autres dépenses (Hors titre 2) | AE |  | 438 526 927 |  | 438 526 927 | 583 739 710 |
+| + | CP |  | 434 484 083 |  | 434 484 083 | 578 849 908 |
+| 224 – Soutien aux politiques du ministère de la culture | AE | 1 175 772 051 | 731 287 636 | 10 000 000 | 741 287 636 | 756 167 291 |
+| + | CP | 1 169 802 758 | 729 361 187 | 10 000 000 | 739 361 187 | 752 413 112 |
+| › Dépenses de personnel (Titre 2) | AE | 661 067 751 | 661 067 751 |  | 661 067 751 | 665 213 470 |
+| + | CP | 661 067 751 | 661 067 751 |  | 661 067 751 | 665 213 470 |
+| › Autres dépenses (Hors titre 2) | AE | 514 704 300 | 70 219 885 | 10 000 000 | 80 219 885 | 90 953 821 |
+| + | CP | 508 735 007 | 68 293 436 | 10 000 000 | 78 293 436 | 87 199 642 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
@@ -1261,15 +1261,15 @@ La construction du centre de conservation et de ressources (CCR) du Musée des c
 
 Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse à la suite de la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l’issue de celui-ci en 2037.
 
-<!-- tableau id=p040-t451 pages=40 unite="(en millions d'euros)" -->
-| AE CP | 2018 et années précédentes | 2019 | 2020 | 2021 | 2022 | 2023 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34,70 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 34,70 |
-| + | 7,20 | 1,20 | 1,20 | 1,20 | 1,20 | 17,90 | 29,90 |
-| Fonctionnement | 6,87 | 1,33 | 1,33 | 1,33 | 1,33 | 23,42 | 35,61 |
-| + | 6,87 | 1,33 | 1,33 | 1,33 | 1,33 | 23,42 | 35,61 |
-| Financement | 5,25 | 0,87 | 0,87 | 0,87 | 0,87 | 13,15 | 21,88 |
-| + | 5,25 | 0,87 | 0,87 | 0,87 | 0,87 | 13,15 | 21,88 |
+<!-- tableau id=p040-t451 pages=40 unite="(en millions d'euros)" lignes=AE|CP -->
+|  |  | 2018 et années précédentes | 2019 | 2020 | 2021 | 2022 | 2023 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 34,70 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 34,70 |
+| + | CP | 7,20 | 1,20 | 1,20 | 1,20 | 1,20 | 17,90 | 29,90 |
+| Fonctionnement | AE | 6,87 | 1,33 | 1,33 | 1,33 | 1,33 | 23,42 | 35,61 |
+| + | CP | 6,87 | 1,33 | 1,33 | 1,33 | 1,33 | 23,42 | 35,61 |
+| Financement | AE | 5,25 | 0,87 | 0,87 | 0,87 | 0,87 | 13,15 | 21,88 |
+| + | CP | 5,25 | 0,87 | 0,87 | 0,87 | 0,87 | 13,15 | 21,88 |
 <!-- /tableau -->
 
 Les coûts du PPP se répartissent comme suit :

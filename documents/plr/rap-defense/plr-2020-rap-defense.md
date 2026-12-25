@@ -12593,17 +12593,17 @@ La durée de ce PPP est fixée à 30 ans incluant la période de conception/cons
 
 ### Montant et financement du PPP
 
-<!-- tableau id=p291-t602 pages=291 -->
+<!-- tableau id=p291-t602 pages=291 lignes=AE|CP -->
 Le montant total du contrat, c'est-à-dire le cumul des redevances sur vingt-sept années d'exploitation, de 2014 à 2041, est évalué à 3 540 M€ constants hors taxes (valeur décembre 2010).
 
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 129 210 000 | 13 080 000 | 12 030 000 | 12 030 000 | 15 710 000 | 0 | 13 236 170 | 10 000 000 | 0 |
-| + | 129 210 000 | 68 560 000 | 47 110 000 | 47 110 000 | 43 830 000 | 0 | 28 335 570 | 32 667 187 | 733 766 887 |
-| Fonctionnement | 129 210 000 | 129 210 000 | 142 190 000 | 142 190 000 | 139 480 000 | 0 | 157 788 396 | 147 025 856 | 0 |
-| + | 131 330 000 | 145 430 000 | 142 190 000 | 146 150 000 | 139 480 000 | 0 | 157 788 396 | 147 025 856 | 0 |
-| Financement | 129 210 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 145 430 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 129 210 000 | 13 080 000 | 12 030 000 | 12 030 000 | 15 710 000 | 0 | 13 236 170 | 10 000 000 | 0 |
+| + | CP | 129 210 000 | 68 560 000 | 47 110 000 | 47 110 000 | 43 830 000 | 0 | 28 335 570 | 32 667 187 | 733 766 887 |
+| Fonctionnement | AE | 129 210 000 | 129 210 000 | 142 190 000 | 142 190 000 | 139 480 000 | 0 | 157 788 396 | 147 025 856 | 0 |
+| + | CP | 131 330 000 | 145 430 000 | 142 190 000 | 146 150 000 | 139 480 000 | 0 | 157 788 396 | 147 025 856 | 0 |
+| Financement | AE | 129 210 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 145 430 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 292 -->
@@ -14250,15 +14250,15 @@ Au sein des JPE des différentes sous actions, les éléments présentés intèg
 
 ### 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
 
-<!-- tableau id=p326-t176 pages=326 -->
+<!-- tableau id=p326-t176 pages=326 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 24 400 445 |  | 24 400 445 | 24 400 445 |  | 24 400 445 |
-| + | 23 696 351 |  | 23 696 351 | 23 696 351 |  | 23 696 351 |
-| › 51.01 – DGRIS / Administration centrale | 24 400 445 |  | 24 400 445 | 24 400 445 |  | 24 400 445 |
-| + | 23 696 351 |  | 23 696 351 | 23 696 351 |  | 23 696 351 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | Prévision LFI y.c. FdC et AdP | 24 400 445 |  | 24 400 445 | 24 400 445 |  | 24 400 445 |
+| + | Réalisation | 23 696 351 |  | 23 696 351 | 23 696 351 |  | 23 696 351 |
+| › 51.01 – DGRIS / Administration centrale | Prévision LFI y.c. FdC et AdP | 24 400 445 |  | 24 400 445 | 24 400 445 |  | 24 400 445 |
+| + | Réalisation | 23 696 351 |  | 23 696 351 | 23 696 351 |  | 23 696 351 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -18651,24 +18651,24 @@ ECHÉANCIERS DE PAIEMENTS (EN M€)
 
 ### 07 – Commandement et maîtrise de l'information
 
-<!-- tableau id=p419-t595 pages=419-420 -->
+<!-- tableau id=p419-t595 pages=419-420 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 07 – Commandement et maîtrise de l'information
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Commandement et maîtrise de l'information |  | 5 844 410 892 | 5 844 410 892 |  | 2 151 853 067 | 2 151 853 067 |
-| + |  | 3 211 437 933 | 3 211 437 933 |  | 2 170 221 770 | 2 170 221 770 |
-| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) |  | 395 639 999 | 395 639 999 |  | 198 624 086 | 198 624 086 |
-| + |  | 280 142 966 | 280 142 966 |  | 153 778 320 | 153 778 320 |
-| › 07.25 – Commander et conduire - Système d'information TERRE |  | 187 620 000 | 187 620 000 |  | 57 602 649 | 57 602 649 |
-| + |  | 60 125 686 | 60 125 686 |  | 58 959 059 | 58 959 059 |
-| › 07.27 – Commander et conduire - Géographie numérique |  |  | 0 |  | 77 360 609 | 77 360 609 |
-| + |  | 55 856 100 | 55 856 100 |  | 64 205 969 | 64 205 969 |
-| › 07.28 – Commander et conduire - Autres opérations |  | 18 515 493 | 18 515 493 |  | 50 406 558 | 50 406 558 |
-| + |  | 34 711 211 | 34 711 211 |  | 32 369 463 | 32 369 463 |
-| › 07.29 – Commander et conduire - Système d'information des armées (SIA) |  | 224 260 000 | 224 260 000 |  | 105 410 935 | 105 410 935 |
-| + |  | 74 635 434 | 74 635 434 |  | 97 505 471 | 97 505 471 |
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation 07.30 – Communiquer - Cyber 07.35 – Communiquer - Autres opérations 07.36 – Communiquer - CONTACT 07.37 – Communiquer- DESCARTES 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM 07.43 – Espace - Communiquer - Moyens de communication satellitaire 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM 07.45 – Espace - Maîtrise de l'Espace 07.46 – Espace - Commander et conduire - OMEGA 07.50 – Communiquer - Transmission 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Titre 2 Autres titres 107 860 000 171 081 071 177 300 000 201 058 372 27 000 000 93 802 300 55 413 324 10 983 329 811 300 000 717 599 557 38 500 000 44 969 544 32 579 633 7 463 039 42 000 000 1 901 581 23 757 892 2 723 700 000 72 636 824 970 000 000 1 002 066 754 28 915 400 196 155 288 20 000 000 7 873 004 71 800 000 66 625 024 |  | Total 107 860 000 171 081 071 177 300 000 201 058 372 27 000 000 93 802 300 0 55 413 324 0 10 983 329 811 300 000 717 599 557 38 500 000 44 969 544 0 0 0 32 579 633 0 7 463 039 42 000 000 1 901 581 0 23 757 892 2 723 700 000 72 636 824 970 000 000 1 002 066 754 28 915 400 196 155 288 20 000 000 7 873 004 71 800 000 66 625 024 | Titre 2 Autres titres 67 967 857 68 660 474 168 299 489 209 987 815 235 872 877 208 916 103 126 647 452 74 402 632 35 200 755 19 681 979 394 879 566 546 187 761 85 628 548 82 892 732 37 128 403 65 801 819 12 789 837 5 033 421 24 067 783 9 334 482 88 263 681 146 435 162 120 948 880 62 181 482 53 113 573 44 175 900 101 797 275 78 046 893 42 311 025 46 183 558 67 531 229 95 481 273 |  | Total 67 967 857 68 660 474 168 299 489 209 987 815 235 872 877 208 916 103 126 647 452 74 402 632 35 200 755 19 681 979 394 879 566 546 187 761 85 628 548 82 892 732 0 0 37 128 403 65 801 819 12 789 837 5 033 421 24 067 783 9 334 482 88 263 681 146 435 162 120 948 880 62 181 482 53 113 573 44 175 900 101 797 275 78 046 893 42 311 025 46 183 558 67 531 229 95 481 273 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Commandement et maîtrise de l'information | Prévision LFI y.c. FdC et AdP |  | 5 844 410 892 | 5 844 410 892 |  | 2 151 853 067 | 2 151 853 067 |
+| + | Réalisation |  | 3 211 437 933 | 3 211 437 933 |  | 2 170 221 770 | 2 170 221 770 |
+| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | Prévision LFI y.c. FdC et AdP |  | 395 639 999 | 395 639 999 |  | 198 624 086 | 198 624 086 |
+| + | Réalisation |  | 280 142 966 | 280 142 966 |  | 153 778 320 | 153 778 320 |
+| › 07.25 – Commander et conduire - Système d'information TERRE | Prévision LFI y.c. FdC et AdP |  | 187 620 000 | 187 620 000 |  | 57 602 649 | 57 602 649 |
+| + | Réalisation |  | 60 125 686 | 60 125 686 |  | 58 959 059 | 58 959 059 |
+| › 07.27 – Commander et conduire - Géographie numérique | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 77 360 609 | 77 360 609 |
+| + | Réalisation |  | 55 856 100 | 55 856 100 |  | 64 205 969 | 64 205 969 |
+| › 07.28 – Commander et conduire - Autres opérations | Prévision LFI y.c. FdC et AdP |  | 18 515 493 | 18 515 493 |  | 50 406 558 | 50 406 558 |
+| + | Réalisation |  | 34 711 211 | 34 711 211 |  | 32 369 463 | 32 369 463 |
+| › 07.29 – Commander et conduire - Système d'information des armées (SIA) | Prévision LFI y.c. FdC et AdP |  | 224 260 000 | 224 260 000 |  | 105 410 935 | 105 410 935 |
+| + | Réalisation |  | 74 635 434 | 74 635 434 |  | 97 505 471 | 97 505 471 |
+| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation 07.30 – Communiquer - Cyber 07.35 – Communiquer - Autres opérations 07.36 – Communiquer - CONTACT 07.37 – Communiquer- DESCARTES 07.42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM 07.43 – Espace - Communiquer - Moyens de communication satellitaire 07.44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM 07.45 – Espace - Maîtrise de l'Espace 07.46 – Espace - Commander et conduire - OMEGA 07.50 – Communiquer - Transmission 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA 07.68 – Renseigner, surveiller, acquérir - Autres opérations |  | Titre 2 Autres titres 107 860 000 171 081 071 177 300 000 201 058 372 27 000 000 93 802 300 55 413 324 10 983 329 811 300 000 717 599 557 38 500 000 44 969 544 32 579 633 7 463 039 42 000 000 1 901 581 23 757 892 2 723 700 000 72 636 824 970 000 000 1 002 066 754 28 915 400 196 155 288 20 000 000 7 873 004 71 800 000 66 625 024 |  | Total 107 860 000 171 081 071 177 300 000 201 058 372 27 000 000 93 802 300 0 55 413 324 0 10 983 329 811 300 000 717 599 557 38 500 000 44 969 544 0 0 0 32 579 633 0 7 463 039 42 000 000 1 901 581 0 23 757 892 2 723 700 000 72 636 824 970 000 000 1 002 066 754 28 915 400 196 155 288 20 000 000 7 873 004 71 800 000 66 625 024 | Titre 2 Autres titres 67 967 857 68 660 474 168 299 489 209 987 815 235 872 877 208 916 103 126 647 452 74 402 632 35 200 755 19 681 979 394 879 566 546 187 761 85 628 548 82 892 732 37 128 403 65 801 819 12 789 837 5 033 421 24 067 783 9 334 482 88 263 681 146 435 162 120 948 880 62 181 482 53 113 573 44 175 900 101 797 275 78 046 893 42 311 025 46 183 558 67 531 229 95 481 273 |  | Total 67 967 857 68 660 474 168 299 489 209 987 815 235 872 877 208 916 103 126 647 452 74 402 632 35 200 755 19 681 979 394 879 566 546 187 761 85 628 548 82 892 732 0 0 37 128 403 65 801 819 12 789 837 5 033 421 24 067 783 9 334 482 88 263 681 146 435 162 120 948 880 62 181 482 53 113 573 44 175 900 101 797 275 78 046 893 42 311 025 46 183 558 67 531 229 95 481 273 |
 <!-- /tableau -->
 
 <!-- p. 420 -->

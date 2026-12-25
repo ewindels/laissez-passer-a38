@@ -1581,15 +1581,15 @@ Le dispositif de lecture automatique des plaques d’immatriculation (LAPI) perm
 
 L’opération de Mulhouse, dont le coût global est de 76,5 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). Cette construction d’une surface de 8.383 m2 de surface hors œuvre nette (SHON) doit être livrée dans le courant du 2ème trimestre 2011. La convention cadre a été signée en 2006.
 
-<!-- tableau id=p052-t672 pages=52 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 24 | 0 | 0 | 0 | 0 | 0 | 24 |
-| + | 0 | 0 | 0 | 0 | 1 | 23 | 24 |
-| Fonctionnement | 0 | 0 | 40 | 0 | 0 | 0 | 40 |
-| + | 0 | 0 | 1 | 1 | 1 | 37 | 40 |
-| Financement | 0 | 0 | 12 | 0 | 0 | 0 | 12 |
-| + | 0 | 0 | 1 | 1 | 1 | 9 | 12 |
+<!-- tableau id=p052-t672 pages=52 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 24 | 0 | 0 | 0 | 0 | 0 | 24 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 1 | 23 | 24 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 40 | 0 | 0 | 0 | 40 |
+| + | Crédits de paiement | 0 | 0 | 1 | 1 | 1 | 37 | 40 |
+| Financement | Autorisations d’engagement | 0 | 0 | 12 | 0 | 0 | 0 | 12 |
+| + | Crédits de paiement | 0 | 0 | 1 | 1 | 1 | 9 | 12 |
 <!-- /tableau -->
 
 Le tableau ne peut être renseigné pour des montants inférieurs à 1 million d’euros, les montants annuels en CP ont été arrondis à zéro quand ils s’élevaient à quelques dizaines de milliers d’euros.
@@ -1601,15 +1601,15 @@ Le tableau ne peut être renseigné pour des montants inférieurs à 1 million d
 
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant de 13,88 M€. Cette opération d’une surface de 675 m2 de surface hors œuvre nette doit être livrée dans le courant du 1er trimestre 2011. La convention cadre a été signée en 2006.
 
-<!-- tableau id=p053-t183 pages=53 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| + | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
-| Fonctionnement | 0 | 0 | 6 | 0 | 0 | 0 | 6 |
-| + | 0 | 0 | 0 | 0 | 1 | 5 | 6 |
-| Financement | 0 | 0 | 3 | 0 | 0 | 0 | 3 |
-| + | 0 | 0 | 0 | 0 | 0 | 3 | 3 |
+<!-- tableau id=p053-t183 pages=53 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 6 | 0 | 0 | 0 | 6 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 1 | 5 | 6 |
+| Financement | Autorisations d’engagement | 0 | 0 | 3 | 0 | 0 | 0 | 3 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 3 | 3 |
 <!-- /tableau -->
 
 Le tableau ne peut être renseigné pour des montants inférieurs à 1 million d’euros, les montants annuels en CP ont été arrondis à zéro quand ils s’élevaient à quelques dizaines de milliers d’euros.
@@ -1618,15 +1618,15 @@ Le tableau ne peut être renseigné pour des montants inférieurs à 1 million d
 
 L’opération de Saint Louis correspond à la construction d’un hôtel de police pour 65 agents. Cette construction d’une surface de 1.700 M2 de surface hors œuvre nette, pour un montant total de 11,6 M€, doit être livrée dans le courant du 2ème trimestre 2011. La convention cadre a été signée en 2007.
 
-<!-- tableau id=p053-t410 pages=53 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| + | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
-| Fonctionnement | 0 | 0 | 5 | 0 | 0 | 0 | 5 |
-| + | 0 | 0 | 0 | 0 | 1 | 4 | 5 |
-| Financement | 0 | 0 | 2 | 0 | 0 | 0 | 2 |
-| + | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
+<!-- tableau id=p053-t410 pages=53 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 5 | 0 | 0 | 0 | 5 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 1 | 4 | 5 |
+| Financement | Autorisations d’engagement | 0 | 0 | 2 | 0 | 0 | 0 | 2 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
 <!-- /tableau -->
 
 Le tableau ne peut être renseigné pour des montants inférieurs à 1 million d’euros, les montants annuels en CP ont été arrondis à zéro quand ils s’élevaient à quelques dizaines de milliers d’euros.
@@ -3660,15 +3660,15 @@ Le budget de la gendarmerie est adossé à loi d’orientation et de programmati
 
 Libellé du contrat : conception, financement, construction, entretien et maintenance d’un ensemble immobilier à usage de logements (194 logements et 30 hébergements pour les gendarmes adjoints volontaires) au profit du groupement de gendarmerie départementale, de ses unités subordonnées et d’un escadron de gendarmerie mobile à Châteauroux (36). Date de signature des documents contractuels : 19 décembre 2007. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 99,73 M€ courants. Mise à disposition du bien immobilier : 19 janvier 2010.
 
-<!-- tableau id=p116-t474 pages=116 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 | 0 | 0 | 0 | 0 | 0 | 34 |
-| + | 0 | 0 | 0 | 0 | 0 | 34 | 34 |
-| Fonctionnement | 0 | 1 | 1 | 1 | 1 | 26 | 30 |
-| + | 0 | 1 | 1 | 1 | 1 | 26 | 30 |
-| Financement | 0 | 1 | 1 | 1 | 1 | 31 | 35 |
-| + | 0 | 1 | 1 | 1 | 1 | 31 | 35 |
+<!-- tableau id=p116-t474 pages=116 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 34 | 0 | 0 | 0 | 0 | 0 | 34 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 34 | 34 |
+| Fonctionnement | Autorisations d’engagement | 0 | 1 | 1 | 1 | 1 | 26 | 30 |
+| + | Crédits de paiement | 0 | 1 | 1 | 1 | 1 | 26 | 30 |
+| Financement | Autorisations d’engagement | 0 | 1 | 1 | 1 | 1 | 31 | 35 |
+| + | Crédits de paiement | 0 | 1 | 1 | 1 | 1 | 31 | 35 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -3678,45 +3678,45 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 <!-- p. 117 -->
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 117 -->
 
-<!-- tableau id=p117-t123 pages=117 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 36 | 0 | 0 | 0 | 0 | -4 | 32 |
-| + | 0 | 1 | 1 | 1 | 1 | 28 | 32 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 9 | 9 |
-| + | 0 | 0 | 0 | 0 | 0 | 9 | 9 |
-| Financement | 0 | 1 | 1 | 1 | 1 | 20 | 24 |
-| + | 0 | 1 | 1 | 1 | 1 | 20 | 24 |
+<!-- tableau id=p117-t123 pages=117 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 36 | 0 | 0 | 0 | 0 | -4 | 32 |
+| + | Crédits de paiement | 0 | 1 | 1 | 1 | 1 | 28 | 32 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 9 | 9 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 9 | 9 |
+| Financement | Autorisations d’engagement | 0 | 1 | 1 | 1 | 1 | 20 | 24 |
+| + | Crédits de paiement | 0 | 1 | 1 | 1 | 1 | 20 | 24 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE CAEN – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
 Libellé du contrat : conception, financement, construction, entretien et maintenance d’un ensemble immobilier à usage de locaux de service et techniques et de logements (162 logements et 60 hébergements pour les gendarmes adjoints volontaires) au profit de la région de gendarmerie, du groupement de gendarmerie départementale et de ses unités subordonnées à Caen (14). Date de signature des documents contractuels : 18 juillet 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 165,30 M€ courants. Mise à disposition du bien immobilier : mai 2011.
 
-<!-- tableau id=p117-t393 pages=117 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 68 | 0 | 0 | 0 | 0 | -7 | 61 |
-| + | 0 | 0 | 2 | 2 | 2 | 55 | 61 |
-| Fonctionnement | 0 | 0 | 1 | 2 | 2 | 52 | 57 |
-| + | 0 | 0 | 1 | 2 | 2 | 52 | 57 |
-| Financement | 0 | 0 | 1 | 1 | 1 | 44 | 47 |
-| + | 0 | 0 | 1 | 1 | 1 | 44 | 47 |
+<!-- tableau id=p117-t393 pages=117 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 68 | 0 | 0 | 0 | 0 | -7 | 61 |
+| + | Crédits de paiement | 0 | 0 | 2 | 2 | 2 | 55 | 61 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 1 | 2 | 2 | 52 | 57 |
+| + | Crédits de paiement | 0 | 0 | 1 | 2 | 2 | 52 | 57 |
+| Financement | Autorisations d’engagement | 0 | 0 | 1 | 1 | 1 | 44 | 47 |
+| + | Crédits de paiement | 0 | 0 | 1 | 1 | 1 | 44 | 47 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DGGN – TRANSFERT DU SIÈGE DE LA DGGN A ISSY-LES-MOULINEAUX
 
 Libellé du contrat : conception, financement, construction, entretien et maintenance du siège de la Direction Générale de la Gendarmerie Nationale à Issy-les-Moulineaux (92). Date de signature des documents contractuels : 19 décembre 2008. Durée du contrat : 32 ans et 4 mois à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 455,39 M€ courants. Mise à disposition du bien immobilier : octobre 2011.
 
-<!-- tableau id=p117-t639 pages=117 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 158 | 3 | 0 | 0 | 0 | 0 | 161 |
-| + | 0 | 0 | 0 | 2 | 3 | 156 | 161 |
-| Fonctionnement | 0 | 0 | 1 | 5 | 5 | 145 | 156 |
-| + | 0 | 0 | 1 | 5 | 5 | 145 | 156 |
-| Financement | 0 | 0 | 1 | 5 | 5 | 128 | 139 |
-| + | 0 | 0 | 1 | 5 | 5 | 128 | 139 |
+<!-- tableau id=p117-t639 pages=117 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 158 | 3 | 0 | 0 | 0 | 0 | 161 |
+| + | Crédits de paiement | 0 | 0 | 0 | 2 | 3 | 156 | 161 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 1 | 5 | 5 | 145 | 156 |
+| + | Crédits de paiement | 0 | 0 | 1 | 5 | 5 | 145 | 156 |
+| Financement | Autorisations d’engagement | 0 | 0 | 1 | 5 | 5 | 128 | 139 |
+| + | Crédits de paiement | 0 | 0 | 1 | 5 | 5 | 128 | 139 |
 <!-- /tableau -->
 
 <!-- p. 118 -->
@@ -3728,30 +3728,30 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 
 La gendarmerie implantera son nouveau pôle régional sur l’emprise du quartier Maréchal de Castellane à Sathonay-Camp (Rhône). Il comprendra une zone de bureaux, une zone de locaux techniques (ateliers, magasins de stockage, station de carburants, stand de tir, station de lavage, stationnement, cabine de peinture, soute à munitions, chenil), une zone de logements (422 logements et 102 hébergements pour les gendarmes adjoints volontaires) et une zone de locaux d’environnement (centre médical, gymnase, pôle alimentation, hôtellerie, aires de sports). Date de signature des documents contractuels : 27 mai 2009. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 451,08 M€ courants. Mise à disposition du bien immobilier : juillet 2012.
 
-<!-- tableau id=p118-t296 pages=118 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 158 | 2 | 0 | 0 | 0 | 0 | 160 |
-| + | 0 | 0 | 0 | 7 | 2 | 151 | 160 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 5 | 125 | 130 |
-| + | 0 | 0 | 0 | 0 | 5 | 125 | 130 |
-| Financement | 0 | 0 | 0 | 0 | 6 | 156 | 162 |
-| + | 0 | 0 | 0 | 0 | 6 | 156 | 162 |
+<!-- tableau id=p118-t296 pages=118 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 158 | 2 | 0 | 0 | 0 | 0 | 160 |
+| + | Crédits de paiement | 0 | 0 | 0 | 7 | 2 | 151 | 160 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 5 | 125 | 130 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 5 | 125 | 130 |
+| Financement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 6 | 156 | 162 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 6 | 156 | 162 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE MULHOUSE - CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
 Cette opération porte sur le financement, la conception, la construction, l’entretien et la maintenance d’une caserne de gendarmerie nationale comprenant notamment le groupe de commandement de la compagnie de gendarmerie et de ses unités subordonnées (brigade territoriale, brigade de recherches, brigade motorisée, peloton de surveillance et d’intervention de la gendarmerie, brigade départementale de renseignements et d’investigations judiciaires), la construction de logements (67 logements et 24 hébergements pour les gendarmes adjoints volontaires), une zone de bureaux et une zone de locaux techniques (garage, magasins de stockage, station de carburants, station de lavage, stationnement, soute à munitions, chenil). Date de signature des documents contractuels : 24 mars 2010. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 50,62 M€ courants. Mise à disposition du bien immobilier : 2013.
 
-<!-- tableau id=p118-t615 pages=118 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 21 | 0 | 0 | 0 | 0 | 0 | 21 |
-| + | 0 | 0 | 0 | 0 | 0 | 21 | 21 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 1 | 14 | 15 |
-| + | 0 | 0 | 0 | 0 | 1 | 14 | 15 |
-| Financement | 0 | 0 | 0 | 0 | 1 | 14 | 15 |
-| + | 0 | 0 | 0 | 0 | 1 | 14 | 15 |
+<!-- tableau id=p118-t615 pages=118 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 21 | 0 | 0 | 0 | 0 | 0 | 21 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 21 | 21 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 1 | 14 | 15 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 1 | 14 | 15 |
+| Financement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 1 | 14 | 15 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 1 | 14 | 15 |
 <!-- /tableau -->
 
 <!-- p. 119 -->

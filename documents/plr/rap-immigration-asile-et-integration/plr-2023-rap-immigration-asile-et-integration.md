@@ -1897,19 +1897,19 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p059-t151 pages=59 unite="(en milliers d'euros)" -->
+<!-- tableau id=p059-t151 pages=59 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Activité | 0 | 20 370 | 20 370 | 0 | 0 | 0 | 0 | 20 370 | 20 370 |
-| + | 0 | 19 697 | 18 525 | 0 | 0 | 0 | 0 | 19 697 | 18 525 |
-| Fonctions support | 0 | 6 080 | 12 806 | 0 | 0 | 1 800 | 1 800 | 7 880 | 14 606 |
-| + | 0 | 9 574 | 13 673 | 0 | 0 | 1 608 | 1 469 | 11 182 | 15 142 |
-| Personnel de l'établissement | 65 856 | 414 | 414 | 0 | 0 | 0 | 0 | 66 270 | 66 270 |
-| + | 65 811 | 457 | 415 | 0 | 0 | 0 | 0 | 66 269 | 66 226 |
-| Total | 65 856 | 26 864 | 33 590 | 0 | 0 | 1 800 | 1 800 | 94 520 | 101 246 |
-| + | 65 811 | 29 728 | 32 613 | 0 | 0 | 1 608 | 1 469 | 97 147 | 99 893 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Activité | Budget initial | 0 | 20 370 | 20 370 | 0 | 0 | 0 | 0 | 20 370 | 20 370 |
+| + | Compte financier * | 0 | 19 697 | 18 525 | 0 | 0 | 0 | 0 | 19 697 | 18 525 |
+| Fonctions support | Budget initial | 0 | 6 080 | 12 806 | 0 | 0 | 1 800 | 1 800 | 7 880 | 14 606 |
+| + | Compte financier * | 0 | 9 574 | 13 673 | 0 | 0 | 1 608 | 1 469 | 11 182 | 15 142 |
+| Personnel de l'établissement | Budget initial | 65 856 | 414 | 414 | 0 | 0 | 0 | 0 | 66 270 | 66 270 |
+| + | Compte financier * | 65 811 | 457 | 415 | 0 | 0 | 0 | 0 | 66 269 | 66 226 |
+| Total | Budget initial | 65 856 | 26 864 | 33 590 | 0 | 0 | 1 800 | 1 800 | 94 520 | 101 246 |
+| + | Compte financier * | 65 811 | 29 728 | 32 613 | 0 | 0 | 1 608 | 1 469 | 97 147 | 99 893 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -3250,23 +3250,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p095-t151 pages=95 unite="(en milliers d'euros)" -->
+<!-- tableau id=p095-t151 pages=95 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 - Accueil et intégration | 0 | 119 988 | 113 989 | 0 | 0 | 0 | 0 | 119 988 | 113 989 |
-| + | 0 | 137 376 | 132 045 | 0 | 0 | 0 | 0 | 137 376 | 132 045 |
-| 2 - Premier accueil des demandeurs d'asile | 0 | 20 059 | 56 201 | 0 | 0 | 0 | 0 | 20 059 | 56 201 |
-| + | 0 | 17 806 | 53 819 | 0 | 0 | 0 | 0 | 17 806 | 53 819 |
-| 3 - Retour et réinsertion | 450 | 3 478 | 2 665 | 10 941 | 11 462 | 0 | 0 | 14 869 | 14 577 |
-| + | 200 | 2 156 | 2 253 | 9 821 | 9 139 | 0 | 0 | 12 177 | 11 592 |
-| 4 - Médical | 6 454 | 1 717 | 1 767 | 0 | 0 | 0 | 0 | 8 171 | 8 221 |
-| + | 7 740 | 1 921 | 1 853 | 0 | 0 | 89 | 80 | 9 751 | 9 673 |
-| 5 - Soutien | 68 406 | 31 127 | 33 344 | 0 | 0 | 12 259 | 13 483 | 111 793 | 115 233 |
-| + | 69 287 | 31 494 | 31 296 | 0 | 0 | 12 802 | 11 209 | 113 582 | 111 792 |
-| Total | 75 310 | 176 369 | 207 965 | 10 941 | 11 462 | 12 259 | 13 483 | 274 880 | 308 220 |
-| + | 77 227 | 190 753 | 221 266 | 9 821 | 9 139 | 12 891 | 11 290 | 290 693 | 318 922 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 - Accueil et intégration | Budget initial | 0 | 119 988 | 113 989 | 0 | 0 | 0 | 0 | 119 988 | 113 989 |
+| + | Compte financier * | 0 | 137 376 | 132 045 | 0 | 0 | 0 | 0 | 137 376 | 132 045 |
+| 2 - Premier accueil des demandeurs d'asile | Budget initial | 0 | 20 059 | 56 201 | 0 | 0 | 0 | 0 | 20 059 | 56 201 |
+| + | Compte financier * | 0 | 17 806 | 53 819 | 0 | 0 | 0 | 0 | 17 806 | 53 819 |
+| 3 - Retour et réinsertion | Budget initial | 450 | 3 478 | 2 665 | 10 941 | 11 462 | 0 | 0 | 14 869 | 14 577 |
+| + | Compte financier * | 200 | 2 156 | 2 253 | 9 821 | 9 139 | 0 | 0 | 12 177 | 11 592 |
+| 4 - Médical | Budget initial | 6 454 | 1 717 | 1 767 | 0 | 0 | 0 | 0 | 8 171 | 8 221 |
+| + | Compte financier * | 7 740 | 1 921 | 1 853 | 0 | 0 | 89 | 80 | 9 751 | 9 673 |
+| 5 - Soutien | Budget initial | 68 406 | 31 127 | 33 344 | 0 | 0 | 12 259 | 13 483 | 111 793 | 115 233 |
+| + | Compte financier * | 69 287 | 31 494 | 31 296 | 0 | 0 | 12 802 | 11 209 | 113 582 | 111 792 |
+| Total | Budget initial | 75 310 | 176 369 | 207 965 | 10 941 | 11 462 | 12 259 | 13 483 | 274 880 | 308 220 |
+| + | Compte financier * | 77 227 | 190 753 | 221 266 | 9 821 | 9 139 | 12 891 | 11 290 | 290 693 | 318 922 |
 
 * Voté
 <!-- /tableau -->

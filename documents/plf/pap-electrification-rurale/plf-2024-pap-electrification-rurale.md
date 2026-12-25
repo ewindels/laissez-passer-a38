@@ -294,18 +294,18 @@ Afin d’assurer la résorption du déficit structurel du CAS résultant de la p
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 793 – Électrification rurale | 351 500 000 | 351 500 000 |  | 351 500 000 | 357 000 000 |
-| + | 351 500 000 | 351 500 000 |  | 351 500 000 | 357 000 000 |
-| › Autres dépenses (Hors titre 2) | 351 500 000 | 351 500 000 |  | 351 500 000 | 357 000 000 |
-| + | 351 500 000 | 351 500 000 |  | 351 500 000 | 357 000 000 |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | 8 500 000 | 8 500 000 |  | 8 500 000 | 3 000 000 |
-| + | 8 500 000 | 8 500 000 |  | 8 500 000 | 3 000 000 |
-| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 8 500 000 | 8 500 000 |  | 8 500 000 | 3 000 000 |
-| + | 8 500 000 | 8 500 000 |  | 8 500 000 | 3 000 000 |
+<!-- tableau id=p014-t250 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 793 – Électrification rurale | AE | 351 500 000 | 351 500 000 |  | 351 500 000 | 357 000 000 |
+| + | CP | 351 500 000 | 351 500 000 |  | 351 500 000 | 357 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 351 500 000 | 351 500 000 |  | 351 500 000 | 357 000 000 |
+| + | CP | 351 500 000 | 351 500 000 |  | 351 500 000 | 357 000 000 |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | AE | 8 500 000 | 8 500 000 |  | 8 500 000 | 3 000 000 |
+| + | CP | 8 500 000 | 8 500 000 |  | 8 500 000 | 3 000 000 |
+| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 8 500 000 | 8 500 000 |  | 8 500 000 | 3 000 000 |
+| + | CP | 8 500 000 | 8 500 000 |  | 8 500 000 | 3 000 000 |
 <!-- /tableau -->
 
 <!-- p. 15 -->

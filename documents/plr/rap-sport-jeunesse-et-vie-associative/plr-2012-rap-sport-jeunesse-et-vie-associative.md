@@ -1504,15 +1504,15 @@ Un avenant n°8 a été signé courant 2012 : le service de la restauration a é
 
 Enfin, un avenant n°9 a été élaboré fin 2012 et devrait être soumis pour approbation au conseil d’administration de l’INSEP qui se réunira en avril 2013. Il a pour objectif de permettre à l’INSEP de pouvoir dégager des ressources propres assurées grâce à une complète exploitation multimodale de l’établissement. L’INSEP reprendra courant 2013 une partie de l’activité du partenaire (chambres) et ce dernier verra son loyer augmenter en conséquence.
 
-<!-- tableau id=p046-t268 pages=46 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 84 | 84 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 30 | 30 |  | 1 | 1 |  | 1 | 1 |
-| Fonctionnement |  | 15 | 15 |  | 8 | 8 |  | 8 | 8 |
-| + |  | 15 | 15 |  | 8 | 8 |  | 8 | 8 |
-| Financement |  | 9 | 9 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 3 | 3 |  | 3 | 3 |  | 3 | 3 |
+<!-- tableau id=p046-t268 pages=46 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 84 | 84 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 30 | 30 |  | 1 | 1 |  | 1 | 1 |
+| Fonctionnement | Autorisations d’engagement |  | 15 | 15 |  | 8 | 8 |  | 8 | 8 |
+| + | Crédits de paiement |  | 15 | 15 |  | 8 | 8 |  | 8 | 8 |
+| Financement | Autorisations d’engagement |  | 9 | 9 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 3 | 3 |  | 3 | 3 |  | 3 | 3 |
 <!-- /tableau -->
 
 Les colonnes « Années antérieures » du tableau comprennent les dépenses prévues et celles réalisées des années 2006 à 2010. A noter que les engagements incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit.

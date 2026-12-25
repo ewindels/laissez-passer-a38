@@ -153,17 +153,17 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p009-t249 pages=9 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | 115 970 325 376 | 117 668 325 376 | 2 065 827 743 | 119 734 153 119 | 119 231 055 068 |
-| + | 115 970 325 376 | 117 668 325 376 | 2 065 827 743 | 119 734 153 119 | 119 231 055 068 |
-| › Autres dépenses (Hors titre 2) | 115 970 325 376 | 117 668 325 376 | 2 065 827 743 | 119 734 153 119 | 119 231 055 068 |
-| + | 115 970 325 376 | 117 668 325 376 | 2 065 827 743 | 119 734 153 119 | 119 231 055 068 |
-| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | 23 050 000 000 | 23 162 000 000 | -668 000 000 | 22 494 000 000 | 6 890 785 973 |
-| + | 23 050 000 000 | 23 162 000 000 | -668 000 000 | 22 494 000 000 | 6 890 785 973 |
-| › Autres dépenses (Hors titre 2) | 23 050 000 000 | 23 162 000 000 | -668 000 000 | 22 494 000 000 | 6 890 785 973 |
-| + | 23 050 000 000 | 23 162 000 000 | -668 000 000 | 22 494 000 000 | 6 890 785 973 |
+<!-- tableau id=p009-t249 pages=9 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | AE | 115 970 325 376 | 117 668 325 376 | 2 065 827 743 | 119 734 153 119 | 119 231 055 068 |
+| + | CP | 115 970 325 376 | 117 668 325 376 | 2 065 827 743 | 119 734 153 119 | 119 231 055 068 |
+| › Autres dépenses (Hors titre 2) | AE | 115 970 325 376 | 117 668 325 376 | 2 065 827 743 | 119 734 153 119 | 119 231 055 068 |
+| + | CP | 115 970 325 376 | 117 668 325 376 | 2 065 827 743 | 119 734 153 119 | 119 231 055 068 |
+| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | AE | 23 050 000 000 | 23 162 000 000 | -668 000 000 | 22 494 000 000 | 6 890 785 973 |
+| + | CP | 23 050 000 000 | 23 162 000 000 | -668 000 000 | 22 494 000 000 | 6 890 785 973 |
+| › Autres dépenses (Hors titre 2) | AE | 23 050 000 000 | 23 162 000 000 | -668 000 000 | 22 494 000 000 | 6 890 785 973 |
+| + | CP | 23 050 000 000 | 23 162 000 000 | -668 000 000 | 22 494 000 000 | 6 890 785 973 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION

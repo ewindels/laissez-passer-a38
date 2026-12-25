@@ -195,17 +195,17 @@ En 2021, il n’a pas été acté d’évolution de la réglementation ou de l�
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p010-t482 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t482 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Verdissement | 0 | 5 |
-| + | 0 | 1 |
-| 723 Opérations immobilières et entretien des bâtiments de l'État | 0 | 5 |
-| + | 0 | 1 |
-| Total | 0 | 5 |
-| + | 0 | 1 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Verdissement | AE | 0 | 5 |
+| + | CP | 0 | 1 |
+| 723 Opérations immobilières et entretien des bâtiments de l'État | AE | 0 | 5 |
+| + | CP | 0 | 1 |
+| Total | AE | 0 | 5 |
+| + | CP | 0 | 1 |
 <!-- /tableau -->
 
 L’essentiel du financement des actions relevant du plan de Relance est porté par la loi de finances initiale pour 2021, principalement par l’inscription de crédits budgétaires sur la mission dédiée « Plan de Relance ».

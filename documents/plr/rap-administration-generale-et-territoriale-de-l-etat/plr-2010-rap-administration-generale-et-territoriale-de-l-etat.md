@@ -4127,14 +4127,13 @@ L’action sociale, collective ou individuelle, vise à améliorer les condition
 
 Afin de mettre en œuvre le schéma pluriannuel de stratégie immobilière du ministère, la direction centrale du renseignement intérieur a été installée dans un immeuble situé sur la commune de Levallois-Perret dans les Hauts-de-Seine où avaient été préalablement regroupés plusieurs directions et services spécialisés. Cet immeuble a fait l’objet d’une procédure d’AOT-LOA engagée en 2006. Les crédits consacrés au financement de l’opération sont compris dans les crédits de fonctionnement.
 
-<!-- tableau id=p120-t300 pages=120 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2009 › Prévision | 2009 › Consommation | 2010 › Prévision | 2010 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 183 | 4 | 6 | 0 | 0 |
-| + |  | 8 | 2 | 2 | 3 | 3 |
-| Fonctionnement |  | 28 | 14 | 14 | 14 | 14 |
-| + |  | 28 | 14 | 14 | 14 | 14 |
-| Financement |  |  |  |  |  |  |
+<!-- tableau id=p120-t300 pages=120 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2009 › Prévision | 2009 › Consommation | 2010 › Prévision | 2010 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 183 | 4 | 6 | 0 | 0 |
+| + | Crédits de paiement |  | 8 | 2 | 2 | 3 | 3 |
+| Fonctionnement Financement | Autorisations d’engagement |  | 28 | 14 | 14 | 14 | 14 |
+| + | Crédits de paiement |  | 28 | 14 | 14 | 14 | 14 |
 <!-- /tableau -->
 
 <!-- p. 121 -->

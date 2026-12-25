@@ -3095,17 +3095,17 @@ La valeur du parc immobilier des services judiciaires est inscrite à l'actif du
 
 ##### MARCHÉ DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-<!-- tableau id=p083-t290 pages=83 -->
+<!-- tableau id=p083-t290 pages=83 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 39 590 470 | 39 590 470 | -152 387 | -152 387 | 0 | -152 387 | -152 387 | -152 387 | -152 387 |
-| + | 2 826 592 | 2 826 592 | 747 575 | 747 575 | 790 762 | 790 761 | 836 443 | 884 763 | 29 904 204 |
-| Fonctionnement | 6 041 531 | 5 280 984 | 1 505 526 | 1 391 286 | 1 544 507 | 1 365 252 | 1 584 608 | 1 625 891 | 39 604 804 |
-| + | 6 041 531 | 5 280 984 | 1 505 526 | 1 391 286 | 1 544 507 | 1 365 252 | 1 584 608 | 1 625 891 | 39 604 804 |
-| Financement | 8 588 749 | 8 588 749 | 1 859 990 | 1 859 990 | 1 816 804 | 1 816 804 | 1 771 123 | 1 722 803 | 18 654 457 |
-| + | 8 588 749 | 8 588 749 | 1 859 990 | 1 859 990 | 1 816 804 | 1 816 804 | 1 771 123 | 1 722 803 | 18 654 457 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 39 590 470 | 39 590 470 | -152 387 | -152 387 | 0 | -152 387 | -152 387 | -152 387 | -152 387 |
+| + | CP | 2 826 592 | 2 826 592 | 747 575 | 747 575 | 790 762 | 790 761 | 836 443 | 884 763 | 29 904 204 |
+| Fonctionnement | AE | 6 041 531 | 5 280 984 | 1 505 526 | 1 391 286 | 1 544 507 | 1 365 252 | 1 584 608 | 1 625 891 | 39 604 804 |
+| + | CP | 6 041 531 | 5 280 984 | 1 505 526 | 1 391 286 | 1 544 507 | 1 365 252 | 1 584 608 | 1 625 891 | 39 604 804 |
+| Financement | AE | 8 588 749 | 8 588 749 | 1 859 990 | 1 859 990 | 1 816 804 | 1 816 804 | 1 771 123 | 1 722 803 | 18 654 457 |
+| + | CP | 8 588 749 | 8 588 749 | 1 859 990 | 1 859 990 | 1 816 804 | 1 816 804 | 1 771 123 | 1 722 803 | 18 654 457 |
 <!-- /tableau -->
 
 Construit sur la presqu'île de Caen, le nouveau palais de justice de Caen accueille le tribunal judiciaire.
@@ -3121,17 +3121,17 @@ S’agissant des travaux complémentaires menés dans le cadre de fiches modific
 
 ##### MARCHÉ DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
 
-<!-- tableau id=p084-t150 pages=84 -->
+<!-- tableau id=p084-t150 pages=84 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 888 433 541 | 888 433 541 | 61 894 731 | 61 894 731 | -12 499 117 | -6 336 485 | -6 162 632 | -6 378 463 | -206 629 013 |
-| + | 36 910 007 | 36 910 007 | 19 329 555 | 19 329 555 | 18 799 213 | 19 329 555 | 19 457 608 | 20 065 686 | 610 259 609 |
-| Fonctionnement | 45 634 100 | 45 634 100 | 23 375 198 | 23 375 198 | 25 910 214 | 23 209 333 | 26 631 092 | 27 374 029 | 780 275 225 |
-| + | 45 634 100 | 45 634 100 | 23 375 198 | 23 375 198 | 25 910 214 | 23 209 333 | 26 631 092 | 27 374 029 | 780 275 225 |
-| Financement | 75 102 919 | 75 102 919 | 27 983 405 | 27 983 405 | 28 513 747 | 28 513 747 | 27 855 352 | 27 247 273 | 371 069 014 |
-| + | 75 102 919 | 75 102 919 | 27 983 405 | 27 983 405 | 28 513 747 | 28 513 747 | 27 855 352 | 27 247 273 | 371 069 014 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 888 433 541 | 888 433 541 | 61 894 731 | 61 894 731 | -12 499 117 | -6 336 485 | -6 162 632 | -6 378 463 | -206 629 013 |
+| + | CP | 36 910 007 | 36 910 007 | 19 329 555 | 19 329 555 | 18 799 213 | 19 329 555 | 19 457 608 | 20 065 686 | 610 259 609 |
+| Fonctionnement | AE | 45 634 100 | 45 634 100 | 23 375 198 | 23 375 198 | 25 910 214 | 23 209 333 | 26 631 092 | 27 374 029 | 780 275 225 |
+| + | CP | 45 634 100 | 45 634 100 | 23 375 198 | 23 375 198 | 25 910 214 | 23 209 333 | 26 631 092 | 27 374 029 | 780 275 225 |
+| Financement | AE | 75 102 919 | 75 102 919 | 27 983 405 | 27 983 405 | 28 513 747 | 28 513 747 | 27 855 352 | 27 247 273 | 371 069 014 |
+| + | CP | 75 102 919 | 75 102 919 | 27 983 405 | 27 983 405 | 28 513 747 | 28 513 747 | 27 855 352 | 27 247 273 | 371 069 014 |
 <!-- /tableau -->
 
 La construction du tribunal de Paris a permis de répondre, d’une part, à la dispersion sur 6 sites des services du tribunal de grande instance de Paris, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Ce  bâtiment accueille le tribunal judiciaire de Paris, le service du parquet national financier et le service du parquet national anti-terroriste. La prise de possession est effective depuis le 11 août 2017 et la mise en service est intervenue le 9 avril 2018.
@@ -6090,15 +6090,15 @@ En 2021, une enveloppe de 42,4 M€ en AE et 42,3 M€ en CP a été consommé
 <!-- p. 160 -->
 <!-- entete-page: 160 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2021 -->
 
-<!-- tableau id=p160-t126 pages=160 -->
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 481 848 838 | 481 848 838 | 0 | 97 038 953 | 0 | 3 703 107 | 0 | 0 | 0 |
-| + | 61 018 711 | 61 018 711 | 30 816 948 | 30 816 948 | 31 961 405 | 31 843 209 | 32 452 213 | 32 452 213 | 342 598 510 |
-| Fonctionnement | 75 632 781 | 75 632 781 | 28 587 610 | 28 587 610 | 30 706 994 | 29 474 127 | 31 855 487 | 31 855 487 | 549 761 640 |
-| + | 75 632 781 | 97 175 143 | 28 587 610 | 28 933 521 | 30 706 994 | 30 351 376 | 31 855 487 | 31 855 487 | 549 761 640 |
-| Financement | -83 284 484 | 0 | 12 521 887 | 12 521 887 | 21 345 771 | 12 903 904 | 21 345 771 | 21 345 771 | 389 962 597 |
-| + | 69 097 530 | 69 097 530 | 12 496 281 | 12 496 281 | 21 345 771 | 11 874 887 | 21 345 771 | 21 345 771 | 237 606 189 |
+<!-- tableau id=p160-t126 pages=160 lignes=AE|CP -->
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 481 848 838 | 481 848 838 | 0 | 97 038 953 | 0 | 3 703 107 | 0 | 0 | 0 |
+| + | CP | 61 018 711 | 61 018 711 | 30 816 948 | 30 816 948 | 31 961 405 | 31 843 209 | 32 452 213 | 32 452 213 | 342 598 510 |
+| Fonctionnement | AE | 75 632 781 | 75 632 781 | 28 587 610 | 28 587 610 | 30 706 994 | 29 474 127 | 31 855 487 | 31 855 487 | 549 761 640 |
+| + | CP | 75 632 781 | 97 175 143 | 28 587 610 | 28 933 521 | 30 706 994 | 30 351 376 | 31 855 487 | 31 855 487 | 549 761 640 |
+| Financement | AE | -83 284 484 | 0 | 12 521 887 | 12 521 887 | 21 345 771 | 12 903 904 | 21 345 771 | 21 345 771 | 389 962 597 |
+| + | CP | 69 097 530 | 69 097 530 | 12 496 281 | 12 496 281 | 21 345 771 | 11 874 887 | 21 345 771 | 21 345 771 | 237 606 189 |
 <!-- /tableau -->
 
 ##### AOT-LOA / CONSTRUCTION D’ETABLISSEMENTS PENITENTIAIRES : PROGRAMME IMMOBILIER 13 200
@@ -6164,14 +6164,14 @@ En 2020, la consommation des crédits en AE sur le titre 5, pour les dépenses d
 
 En 2021, une enveloppe de 85,2 M€ en AE et 111,4 M€ en CP a été consommée pour les loyers du titre 3 (fonctionnement et financement) et de 3,2 M€ en AE et 31,4 M€ en CP pour les loyers du titre 5 (investissement). S’agissant des AE du T5, cette consommation des crédits, non prévue en LFI, concerne uniquement le centre pénitentiaire de Lille-Annœullin, et est liée à des erreurs d’imputation.
 
-<!-- tableau id=p161-t620 pages=161 -->
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 1 929 163 29 6 342 229 409 | 1 929 163 29 6 342 229 409 | 0 31 835 105 | 175 714 064 31 835 105 | 0 33 158 595 | 3 113 736 31 417 349 | 0 33 667 787 | 0 33 667 787 | 0 705 561 317 |
-| Fonctionnement | 786 140 898 | 786 140 898 | 64 432 862 | 64 432 862 | 80 881 901 | 67 594 419 | 83 289 554 | 83 289 554 | 1 010 665 232 |
-| + | 786 140 898 | 551 618 607 | 64 432 862 | 63 870 652 | 80 881 901 | 85 947 053 | 83 289 554 | 83 289 554 | 1 010 665 232 |
-| Financement | 382 170 638 | 382 170 638 | 25 439 343 | 25 439 343 | 21 758 636 | 17 587 232 | 21 758 636 | 21 758 636 | 165 414 111 |
-| + | 266 026 419 | 266 026 419 | 23 469 931 | 23 469 931 | 21 758 636 | 25 470 982 | 21 758 636 | 21 758 636 | 283 527 742 |
+<!-- tableau id=p161-t620 pages=161 lignes=AE|CP -->
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement |  | 1 929 163 29 6 342 229 409 | 1 929 163 29 6 342 229 409 | 0 31 835 105 | 175 714 064 31 835 105 | 0 33 158 595 | 3 113 736 31 417 349 | 0 33 667 787 | 0 33 667 787 | 0 705 561 317 |
+| Fonctionnement | AE | 786 140 898 | 786 140 898 | 64 432 862 | 64 432 862 | 80 881 901 | 67 594 419 | 83 289 554 | 83 289 554 | 1 010 665 232 |
+| + | CP | 786 140 898 | 551 618 607 | 64 432 862 | 63 870 652 | 80 881 901 | 85 947 053 | 83 289 554 | 83 289 554 | 1 010 665 232 |
+| Financement | AE | 382 170 638 | 382 170 638 | 25 439 343 | 25 439 343 | 21 758 636 | 17 587 232 | 21 758 636 | 21 758 636 | 165 414 111 |
+| + | CP | 266 026 419 | 266 026 419 | 23 469 931 | 23 469 931 | 21 758 636 | 25 470 982 | 21 758 636 | 21 758 636 | 283 527 742 |
 <!-- /tableau -->
 
 <!-- p. 162 -->
@@ -12321,15 +12321,15 @@ Le ministère de la justice a acquis, sous la forme d'un crédit-bail immobilier
 
 Cette acquisition a permis la mise en œuvre du projet de regroupement des services centraux du ministère (secrétariat général, direction des services judiciaires, direction de l’administration pénitentiaire, direction de la protection judiciaire de la jeunesse) dans le parc du Millénaire à partir de septembre 2015, et la relocalisation des directions normatives (direction des affaires civiles et du sceau, direction des affaires criminelles et des grâces) sur le site historique place Vendôme.
 
-<!-- tableau id=p314-t571 pages=314 -->
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 215 531 908 | 215 531 908 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 45 506 395 | 45 506 395 | 12 888 943 | 12 888 943 | 13 108 626 | 13 108 626 | 13 332 065 | 13 559 326 | 117 136 552 |
+<!-- tableau id=p314-t571 pages=314 lignes=AE|CP -->
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 215 531 908 | 215 531 908 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 45 506 395 | 45 506 395 | 12 888 943 | 12 888 943 | 13 108 626 | 13 108 626 | 13 332 065 | 13 559 326 | 117 136 552 |
 <!-- /tableau -->
 
 Le coût total d'acquisition du bâtiment est de 241,5 M€ et se décompose comme suit :

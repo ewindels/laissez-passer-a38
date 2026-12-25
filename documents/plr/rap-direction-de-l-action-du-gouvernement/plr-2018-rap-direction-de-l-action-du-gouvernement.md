@@ -146,17 +146,17 @@ Enfin, le programme 333 « Moyens mutualises des administrations déconcentrées
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p009-t368 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t368 pages=9 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Prévision | 2018 Exécution |
-| --- | --- | --- |
-| Initiative 21 : Objectif 100 % des services publiques numérisés | 55 | 57 |
-| + | 55 | 55 |
-| › Crédits du secrétariat général pour la modernisation de l’action publique (Construire l’État de l’âge numérique) | 55 | 57 |
-| + | 55 | 55 |
-| Total | 55 | 57 |
-| + | 55 | 55 |
+| Initiative / Action GPI |  | 2018 Prévision | 2018 Exécution |
+| --- | --- | --- | --- |
+| Initiative 21 : Objectif 100 % des services publiques numérisés | AE | 55 | 57 |
+| + | CP | 55 | 55 |
+| › Crédits du secrétariat général pour la modernisation de l’action publique (Construire l’État de l’âge numérique) | AE | 55 | 57 |
+| + | CP | 55 | 55 |
+| Total | AE | 55 | 57 |
+| + | CP | 55 | 55 |
 <!-- /tableau -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION

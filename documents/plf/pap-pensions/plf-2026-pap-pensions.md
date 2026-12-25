@@ -649,27 +649,27 @@ Il s’agit de signaler qu’en application de l’article 15 de la LFSS pour 20
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p027-t225 pages=27 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 65 143 656 244 | 65 979 974 224 |  | 65 979 974 224 | 66 072 951 625 |
-| + | 65 143 656 244 | 65 979 974 224 |  | 65 979 974 224 | 66 072 951 625 |
-| › Dépenses de personnel (Titre 2) | 65 140 406 244 | 65 976 724 224 |  | 65 976 724 224 | 66 070 001 625 |
-| + | 65 140 406 244 | 65 976 724 224 |  | 65 976 724 224 | 66 070 001 625 |
-| › Autres dépenses (Hors titre 2) | 3 250 000 | 3 250 000 |  | 3 250 000 | 2 950 000 |
-| + | 3 250 000 | 3 250 000 |  | 3 250 000 | 2 950 000 |
-| 742 – Ouvriers des établissements industriels de l'État | 2 090 010 904 | 2 109 879 829 |  | 2 109 879 829 | 2 083 676 578 |
-| + | 2 090 010 904 | 2 109 879 829 |  | 2 109 879 829 | 2 083 676 578 |
-| › Dépenses de personnel (Titre 2) | 2 082 609 533 | 2 102 478 458 |  | 2 102 478 458 | 2 076 784 345 |
-| + | 2 082 609 533 | 2 102 478 458 |  | 2 102 478 458 | 2 076 784 345 |
-| › Autres dépenses (Hors titre 2) | 7 401 371 | 7 401 371 |  | 7 401 371 | 6 892 233 |
-| + | 7 401 371 | 7 401 371 |  | 7 401 371 | 6 892 233 |
-| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 249 961 691 | 1 249 961 691 |  | 1 249 961 691 | 1 170 423 721 |
-| + | 1 249 961 691 | 1 249 961 691 |  | 1 249 961 691 | 1 170 423 721 |
-| › Dépenses de personnel (Titre 2) | 17 000 000 | 17 000 000 |  | 17 000 000 | 17 700 000 |
-| + | 17 000 000 | 17 000 000 |  | 17 000 000 | 17 700 000 |
-| › Autres dépenses (Hors titre 2) | 1 232 961 691 | 1 232 961 691 |  | 1 232 961 691 | 1 152 723 721 |
-| + | 1 232 961 691 | 1 232 961 691 |  | 1 232 961 691 | 1 152 723 721 |
+<!-- tableau id=p027-t225 pages=27 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | AE | 65 143 656 244 | 65 979 974 224 |  | 65 979 974 224 | 66 072 951 625 |
+| + | CP | 65 143 656 244 | 65 979 974 224 |  | 65 979 974 224 | 66 072 951 625 |
+| › Dépenses de personnel (Titre 2) | AE | 65 140 406 244 | 65 976 724 224 |  | 65 976 724 224 | 66 070 001 625 |
+| + | CP | 65 140 406 244 | 65 976 724 224 |  | 65 976 724 224 | 66 070 001 625 |
+| › Autres dépenses (Hors titre 2) | AE | 3 250 000 | 3 250 000 |  | 3 250 000 | 2 950 000 |
+| + | CP | 3 250 000 | 3 250 000 |  | 3 250 000 | 2 950 000 |
+| 742 – Ouvriers des établissements industriels de l'État | AE | 2 090 010 904 | 2 109 879 829 |  | 2 109 879 829 | 2 083 676 578 |
+| + | CP | 2 090 010 904 | 2 109 879 829 |  | 2 109 879 829 | 2 083 676 578 |
+| › Dépenses de personnel (Titre 2) | AE | 2 082 609 533 | 2 102 478 458 |  | 2 102 478 458 | 2 076 784 345 |
+| + | CP | 2 082 609 533 | 2 102 478 458 |  | 2 102 478 458 | 2 076 784 345 |
+| › Autres dépenses (Hors titre 2) | AE | 7 401 371 | 7 401 371 |  | 7 401 371 | 6 892 233 |
+| + | CP | 7 401 371 | 7 401 371 |  | 7 401 371 | 6 892 233 |
+| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | AE | 1 249 961 691 | 1 249 961 691 |  | 1 249 961 691 | 1 170 423 721 |
+| + | CP | 1 249 961 691 | 1 249 961 691 |  | 1 249 961 691 | 1 170 423 721 |
+| › Dépenses de personnel (Titre 2) | AE | 17 000 000 | 17 000 000 |  | 17 000 000 | 17 700 000 |
+| + | CP | 17 000 000 | 17 000 000 |  | 17 000 000 | 17 700 000 |
+| › Autres dépenses (Hors titre 2) | AE | 1 232 961 691 | 1 232 961 691 |  | 1 232 961 691 | 1 152 723 721 |
+| + | CP | 1 232 961 691 | 1 232 961 691 |  | 1 232 961 691 | 1 152 723 721 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -1523,42 +1523,40 @@ Ces écarts de prévision expliquent un montant total de prestations de droit di
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p056-t251 pages=56 -->
+<!-- tableau id=p056-t251 pages=56 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Prestations vieillesse et invalidité | 2 046 341 742 | 0 | 2 046 341 742 | 0 |
-| + | 2 023 186 912 | 0 | 2 023 186 912 | 0 |
-| 03 – Autres dépenses spécifiques | 133 660 | 0 | 133 660 | 0 |
-| + | 643 061 | 0 | 643 061 | 0 |
-| 04 – Gestion du régime | 0 | 6 726 036 | 6 726 036 | 0 |
-| + | 0 | 6 512 260 | 6 512 260 | 0 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | 56 003 056 | 675 335 | 56 678 391 | 0 |
-| + | 52 954 372 | 379 973 | 53 334 345 | 0 |
-| Totaux | 2 102 478 458 | 7 401 371 | 2 109 879 829 | 0 |
-| + | 2 076 784 345 | 6 892 233 | 2 083 676 578 | 0 |
+| Action / Sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Prestations vieillesse et invalidité | LFI 2025 | 2 046 341 742 | 0 | 2 046 341 742 | 0 |
+| + | PLF 2026 | 2 023 186 912 | 0 | 2 023 186 912 | 0 |
+| 03 – Autres dépenses spécifiques | LFI 2025 | 133 660 | 0 | 133 660 | 0 |
+| + | PLF 2026 | 643 061 | 0 | 643 061 | 0 |
+| 04 – Gestion du régime | LFI 2025 | 0 | 6 726 036 | 6 726 036 | 0 |
+| + | PLF 2026 | 0 | 6 512 260 | 6 512 260 | 0 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | LFI 2025 | 56 003 056 | 675 335 | 56 678 391 | 0 |
+| + | PLF 2026 | 52 954 372 | 379 973 | 53 334 345 | 0 |
+| Totaux | LFI 2025 | 2 102 478 458 | 7 401 371 | 2 109 879 829 | 0 |
+| + | PLF 2026 | 2 076 784 345 | 6 892 233 | 2 083 676 578 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p056-t456 pages=56 -->
+<!-- tableau id=p056-t456 pages=56 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Prestations vieillesse et invalidité | 2 046 341 742 | 0 | 2 046 341 742 | 0 |
-| + | 2 023 186 912 | 0 | 2 023 186 912 | 0 |
-| 03 – Autres dépenses spécifiques | 133 660 | 0 | 133 660 | 0 |
-| + | 643 061 | 0 | 643 061 | 0 |
-| 04 – Gestion du régime | 0 | 6 726 036 | 6 726 036 | 0 |
-| + | 0 | 6 512 260 | 6 512 260 | 0 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | 56 003 056 | 675 335 | 56 678 391 | 0 |
-| + | 52 954 372 | 379 973 | 53 334 345 | 0 |
-| Totaux | 2 102 478 458 | 7 401 371 | 2 109 879 829 | 0 |
-| + | 2 076 784 345 | 6 892 233 | 2 083 676 578 | 0 |
+| Action / Sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Prestations vieillesse et invalidité | LFI 2025 | 2 046 341 742 | 0 | 2 046 341 742 | 0 |
+| + | PLF 2026 | 2 023 186 912 | 0 | 2 023 186 912 | 0 |
+| 03 – Autres dépenses spécifiques | LFI 2025 | 133 660 | 0 | 133 660 | 0 |
+| + | PLF 2026 | 643 061 | 0 | 643 061 | 0 |
+| 04 – Gestion du régime | LFI 2025 | 0 | 6 726 036 | 6 726 036 | 0 |
+| + | PLF 2026 | 0 | 6 512 260 | 6 512 260 | 0 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | LFI 2025 | 56 003 056 | 675 335 | 56 678 391 | 0 |
+| + | PLF 2026 | 52 954 372 | 379 973 | 53 334 345 | 0 |
+| Totaux | LFI 2025 | 2 102 478 458 | 7 401 371 | 2 109 879 829 | 0 |
+| + | PLF 2026 | 2 076 784 345 | 6 892 233 | 2 083 676 578 | 0 |
 <!-- /tableau -->
 
 <!-- p. 57 -->

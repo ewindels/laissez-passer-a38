@@ -280,17 +280,17 @@ La mission « Développement agricole et rural » a pour objectif de favoriser e
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p016-t193 pages=16 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 775 – Développement et transfert en agriculture | 62 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
-| + | 62 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
-| › Autres dépenses (Hors titre 2) | 62 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
-| + | 62 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
-| 776 – Recherche appliquée et innovation en agriculture | 78 070 000 | 78 070 000 |  | 78 070 000 | 78 070 000 |
-| + | 78 070 000 | 78 070 000 |  | 78 070 000 | 78 070 000 |
-| › Autres dépenses (Hors titre 2) | 78 070 000 | 78 070 000 |  | 78 070 000 | 78 070 000 |
-| + | 78 070 000 | 78 070 000 |  | 78 070 000 | 78 070 000 |
+<!-- tableau id=p016-t193 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | AE | 62 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
+| + | CP | 62 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
+| › Autres dépenses (Hors titre 2) | AE | 62 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
+| + | CP | 62 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
+| 776 – Recherche appliquée et innovation en agriculture | AE | 78 070 000 | 78 070 000 |  | 78 070 000 | 78 070 000 |
+| + | CP | 78 070 000 | 78 070 000 |  | 78 070 000 | 78 070 000 |
+| › Autres dépenses (Hors titre 2) | AE | 78 070 000 | 78 070 000 |  | 78 070 000 | 78 070 000 |
+| + | CP | 78 070 000 | 78 070 000 |  | 78 070 000 | 78 070 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

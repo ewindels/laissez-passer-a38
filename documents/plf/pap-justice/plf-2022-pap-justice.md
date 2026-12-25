@@ -421,43 +421,43 @@ TAXES AFFECTÉES PLAFONNÉES
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p016-t249 pages=16 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI +LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 166 – Justice judiciaire | 3 798 322 431 | 3 798 322 431 |  | 3 798 322 431 | 3 920 840 359 |
-| + | 3 720 779 907 | 3 720 779 907 |  | 3 720 779 907 | 3 849 089 892 |
-| › Dépenses de personnel (Titre 2) | 2 451 671 771 | 2 451 671 771 |  | 2 451 671 771 | 2 534 277 135 |
-| + | 2 451 671 771 | 2 451 671 771 |  | 2 451 671 771 | 2 534 277 135 |
-| › Autres dépenses (Hors titre 2) | 1 346 650 660 | 1 346 650 660 |  | 1 346 650 660 | 1 386 563 224 |
-| + | 1 269 108 136 | 1 269 108 136 |  | 1 269 108 136 | 1 314 812 757 |
-| 107 – Administration pénitentiaire | 6 267 084 585 | 6 267 084 585 | -26 662 901 | 6 240 421 684 | 6 544 736 420 |
-| + | 4 267 605 779 | 4 267 605 779 | -26 662 901 | 4 240 942 878 | 4 584 034 245 |
-| › Dépenses de personnel (Titre 2) | 2 750 457 641 | 2 750 457 641 |  | 2 750 457 641 | 2 823 273 440 |
-| + | 2 750 457 641 | 2 750 457 641 |  | 2 750 457 641 | 2 823 273 440 |
-| › Autres dépenses (Hors titre 2) | 3 516 626 944 | 3 516 626 944 | -26 662 901 | 3 489 964 043 | 3 721 462 980 |
-| + | 1 517 148 138 | 1 517 148 138 | -26 662 901 | 1 490 485 237 | 1 760 760 805 |
-| 182 – Protection judiciaire de la jeunesse | 955 776 747 | 955 776 747 | -6 919 732 | 948 857 015 | 992 297 832 |
-| + | 944 542 870 | 944 542 870 | -6 919 732 | 937 623 138 | 984 827 054 |
-| › Dépenses de personnel (Titre 2) | 554 611 772 | 554 611 772 |  | 554 611 772 | 567 576 850 |
-| + | 554 611 772 | 554 611 772 |  | 554 611 772 | 567 576 850 |
-| › Autres dépenses (Hors titre 2) | 401 164 975 | 401 164 975 | -6 919 732 | 394 245 243 | 424 720 982 |
-| + | 389 931 098 | 389 931 098 | -6 919 732 | 383 011 366 | 417 250 204 |
-| 101 – Accès au droit et à la justice | 585 174 477 | 585 174 477 | -10 384 529 | 574 789 948 | 680 032 697 |
-| + | 585 174 477 | 585 174 477 | -10 384 529 | 574 789 948 | 680 032 697 |
-| › Autres dépenses (Hors titre 2) | 585 174 477 | 585 174 477 | -10 384 529 | 574 789 948 | 680 032 697 |
-| + | 585 174 477 | 585 174 477 | -10 384 529 | 574 789 948 | 680 032 697 |
-| 310 – Conduite et pilotage de la politique de la justice | 463 329 179 | 463 329 179 | -5 995 132 | 457 334 047 | 619 002 773 |
-| + | 534 816 263 | 534 816 263 | -5 995 132 | 528 821 131 | 638 200 492 |
-| › Dépenses de personnel (Titre 2) | 188 234 850 | 188 234 850 |  | 188 234 850 | 199 838 285 |
-| + | 188 234 850 | 188 234 850 |  | 188 234 850 | 199 838 285 |
-| › Autres dépenses (Hors titre 2) | 275 094 329 | 275 094 329 | -5 995 132 | 269 099 197 | 419 164 488 |
-| + | 346 581 413 | 346 581 413 | -5 995 132 | 340 586 281 | 438 362 207 |
-| 335 – Conseil supérieur de la magistrature | 4 427 992 | 4 427 992 | -37 706 | 4 390 286 | 13 825 182 |
-| + | 5 266 992 | 5 266 992 | -37 706 | 5 229 286 | 5 263 300 |
-| › Dépenses de personnel (Titre 2) | 3 142 215 | 3 142 215 |  | 3 142 215 | 2 975 133 |
-| + | 3 142 215 | 3 142 215 |  | 3 142 215 | 2 975 133 |
-| › Autres dépenses (Hors titre 2) | 1 285 777 | 1 285 777 | -37 706 | 1 248 071 | 10 850 049 |
-| + | 2 124 777 | 2 124 777 | -37 706 | 2 087 071 | 2 288 167 |
+<!-- tableau id=p016-t249 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI +LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 166 – Justice judiciaire | AE | 3 798 322 431 | 3 798 322 431 |  | 3 798 322 431 | 3 920 840 359 |
+| + | CP | 3 720 779 907 | 3 720 779 907 |  | 3 720 779 907 | 3 849 089 892 |
+| › Dépenses de personnel (Titre 2) | AE | 2 451 671 771 | 2 451 671 771 |  | 2 451 671 771 | 2 534 277 135 |
+| + | CP | 2 451 671 771 | 2 451 671 771 |  | 2 451 671 771 | 2 534 277 135 |
+| › Autres dépenses (Hors titre 2) | AE | 1 346 650 660 | 1 346 650 660 |  | 1 346 650 660 | 1 386 563 224 |
+| + | CP | 1 269 108 136 | 1 269 108 136 |  | 1 269 108 136 | 1 314 812 757 |
+| 107 – Administration pénitentiaire | AE | 6 267 084 585 | 6 267 084 585 | -26 662 901 | 6 240 421 684 | 6 544 736 420 |
+| + | CP | 4 267 605 779 | 4 267 605 779 | -26 662 901 | 4 240 942 878 | 4 584 034 245 |
+| › Dépenses de personnel (Titre 2) | AE | 2 750 457 641 | 2 750 457 641 |  | 2 750 457 641 | 2 823 273 440 |
+| + | CP | 2 750 457 641 | 2 750 457 641 |  | 2 750 457 641 | 2 823 273 440 |
+| › Autres dépenses (Hors titre 2) | AE | 3 516 626 944 | 3 516 626 944 | -26 662 901 | 3 489 964 043 | 3 721 462 980 |
+| + | CP | 1 517 148 138 | 1 517 148 138 | -26 662 901 | 1 490 485 237 | 1 760 760 805 |
+| 182 – Protection judiciaire de la jeunesse | AE | 955 776 747 | 955 776 747 | -6 919 732 | 948 857 015 | 992 297 832 |
+| + | CP | 944 542 870 | 944 542 870 | -6 919 732 | 937 623 138 | 984 827 054 |
+| › Dépenses de personnel (Titre 2) | AE | 554 611 772 | 554 611 772 |  | 554 611 772 | 567 576 850 |
+| + | CP | 554 611 772 | 554 611 772 |  | 554 611 772 | 567 576 850 |
+| › Autres dépenses (Hors titre 2) | AE | 401 164 975 | 401 164 975 | -6 919 732 | 394 245 243 | 424 720 982 |
+| + | CP | 389 931 098 | 389 931 098 | -6 919 732 | 383 011 366 | 417 250 204 |
+| 101 – Accès au droit et à la justice | AE | 585 174 477 | 585 174 477 | -10 384 529 | 574 789 948 | 680 032 697 |
+| + | CP | 585 174 477 | 585 174 477 | -10 384 529 | 574 789 948 | 680 032 697 |
+| › Autres dépenses (Hors titre 2) | AE | 585 174 477 | 585 174 477 | -10 384 529 | 574 789 948 | 680 032 697 |
+| + | CP | 585 174 477 | 585 174 477 | -10 384 529 | 574 789 948 | 680 032 697 |
+| 310 – Conduite et pilotage de la politique de la justice | AE | 463 329 179 | 463 329 179 | -5 995 132 | 457 334 047 | 619 002 773 |
+| + | CP | 534 816 263 | 534 816 263 | -5 995 132 | 528 821 131 | 638 200 492 |
+| › Dépenses de personnel (Titre 2) | AE | 188 234 850 | 188 234 850 |  | 188 234 850 | 199 838 285 |
+| + | CP | 188 234 850 | 188 234 850 |  | 188 234 850 | 199 838 285 |
+| › Autres dépenses (Hors titre 2) | AE | 275 094 329 | 275 094 329 | -5 995 132 | 269 099 197 | 419 164 488 |
+| + | CP | 346 581 413 | 346 581 413 | -5 995 132 | 340 586 281 | 438 362 207 |
+| 335 – Conseil supérieur de la magistrature | AE | 4 427 992 | 4 427 992 | -37 706 | 4 390 286 | 13 825 182 |
+| + | CP | 5 266 992 | 5 266 992 | -37 706 | 5 229 286 | 5 263 300 |
+| › Dépenses de personnel (Titre 2) | AE | 3 142 215 | 3 142 215 |  | 3 142 215 | 2 975 133 |
+| + | CP | 3 142 215 | 3 142 215 |  | 3 142 215 | 2 975 133 |
+| › Autres dépenses (Hors titre 2) | AE | 1 285 777 | 1 285 777 | -37 706 | 1 248 071 | 10 850 049 |
+| + | CP | 2 124 777 | 2 124 777 | -37 706 | 2 087 071 | 2 288 167 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -2651,17 +2651,17 @@ Les dépenses propres à l'entretien courant prennent en compte l'exécution 202
 
 ### MARCHÉ DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-<!-- tableau id=p072-t313 pages=72 unite="(en millions d'euros)" -->
+<!-- tableau id=p072-t313 pages=72 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-| AE CP | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 39,59 | -0,15 | 0,00 | 0,00 | 0,00 | 0,00 | 39,44 |
-| + | 2,83 | 0,75 | 0,79 | 0,84 | 0,88 | 29,90 | 35,99 |
-| Fonctionnement | 6,04 | 1,51 | 1,54 | 1,58 | 1,63 | 39,60 | 51,91 |
-| + | 6,04 | 1,51 | 1,54 | 1,58 | 1,63 | 39,60 | 51,91 |
-| Financement | 8,59 | 1,86 | 1,82 | 1,77 | 1,72 | 18,65 | 34,41 |
-| + | 8,59 | 1,86 | 1,82 | 1,77 | 1,72 | 18,65 | 34,41 |
+|  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 39,59 | -0,15 | 0,00 | 0,00 | 0,00 | 0,00 | 39,44 |
+| + | CP | 2,83 | 0,75 | 0,79 | 0,84 | 0,88 | 29,90 | 35,99 |
+| Fonctionnement | AE | 6,04 | 1,51 | 1,54 | 1,58 | 1,63 | 39,60 | 51,91 |
+| + | CP | 6,04 | 1,51 | 1,54 | 1,58 | 1,63 | 39,60 | 51,91 |
+| Financement | AE | 8,59 | 1,86 | 1,82 | 1,77 | 1,72 | 18,65 | 34,41 |
+| + | CP | 8,59 | 1,86 | 1,82 | 1,77 | 1,72 | 18,65 | 34,41 |
 <!-- /tableau -->
 
 Construit sur la presqu'île de Caen, le palais de justice héberge le tribunal judiciaire de Caen. Le scénario d'une construction neuve s'était révélé moins coûteux que celui d'une réhabilitation du palais Fontette, bâtiment du 18è siècle qui abritait jusqu'alors le tribunal d'instance.
@@ -2679,17 +2679,17 @@ Au total, le loyer du contrat de partenariat du palais de justice de Caen s'él�
 
 ### MARCHÉ DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
 
-<!-- tableau id=p073-t164 pages=73 unite="(en millions d'euros)" -->
+<!-- tableau id=p073-t164 pages=73 unite="(en millions d'euros)" lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
 
-| AE CP | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 888,43 | 61,89 | 0,00 | 0,00 | 0,00 | 0,00 | 950,33 |
-| + | 36,91 | 19,33 | 18,80 | 19,46 | 20,07 | 610,26 | 724,82 |
-| Fonctionnement | 45,63 | 23,38 | 25,91 | 26,63 | 27,37 | 780,28 | 929,20 |
-| + | 45,63 | 23,38 | 25,91 | 26,63 | 27,37 | 780,28 | 929,20 |
-| Financement | 75,10 | 27,98 | 28,51 | 27,86 | 27,25 | 371,07 | 557,77 |
-| + | 75,10 | 27,98 | 28,51 | 27,86 | 27,25 | 371,07 | 557,77 |
+|  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 888,43 | 61,89 | 0,00 | 0,00 | 0,00 | 0,00 | 950,33 |
+| + | CP | 36,91 | 19,33 | 18,80 | 19,46 | 20,07 | 610,26 | 724,82 |
+| Fonctionnement | AE | 45,63 | 23,38 | 25,91 | 26,63 | 27,37 | 780,28 | 929,20 |
+| + | CP | 45,63 | 23,38 | 25,91 | 26,63 | 27,37 | 780,28 | 929,20 |
+| Financement | AE | 75,10 | 27,98 | 28,51 | 27,86 | 27,25 | 371,07 | 557,77 |
+| + | CP | 75,10 | 27,98 | 28,51 | 27,86 | 27,25 | 371,07 | 557,77 |
 <!-- /tableau -->
 
 La construction du tribunal de Paris, dans le cadre d’un contrat de partenariat signé le 15 février 2012, a permis de répondre, d’une part, à l’éclatement antérieur des services du tribunal judiciaire de Paris, dispersé sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Le tribunal de Paris accueille le tribunal judiciaire, le service du procureur financier à compétence nationale, le parquet national anti-terroriste et le tribunal de police. La prise de possession est effective depuis le 11 août 2017 et la mise en service depuis le 9 avril 2018.
@@ -4700,15 +4700,15 @@ La consommation des crédits en AE sur le titre 5, pour les dépenses d’invest
 
 Pour ces établissements, une enveloppe de 53,2 M€ en AE et en CP est prévue pour les loyers du titre 3 (fonctionnement et financement) et de 32,5 M€ en CP pour les loyers du titre 5 (investissement) en 2022 soit respectivement une progression de 1,2 M€ (2,3 %) et 0,5 M€ (1,6 %) par rapport à la LFI 2021.
 
-<!-- tableau id=p125-t321 pages=125 unite="(en millions d'euros)" -->
-| AE CP | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 481,85 | 97,04 | 0,00 | 0,00 | 0,00 | 0,00 | 578,89 |
-| + | 61,02 | 30,82 | 31,96 | 32,45 | 32,45 | 342,60 | 531,30 |
-| Fonctionnement | 75,63 | 28,59 | 30,71 | 31,86 | 31,86 | 549,76 | 748,40 |
-| + | 97,18 | 28,93 | 30,71 | 31,86 | 31,86 | 527,87 | 748,40 |
-| Financement | -83,28 | 12,52 | 21,35 | 21,35 | 21,35 | 389,96 | 383,24 |
-| + | 69,10 | 12,50 | 21,35 | 21,35 | 21,35 | 237,61 | 383,24 |
+<!-- tableau id=p125-t321 pages=125 unite="(en millions d'euros)" lignes=AE|CP -->
+|  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 481,85 | 97,04 | 0,00 | 0,00 | 0,00 | 0,00 | 578,89 |
+| + | CP | 61,02 | 30,82 | 31,96 | 32,45 | 32,45 | 342,60 | 531,30 |
+| Fonctionnement | AE | 75,63 | 28,59 | 30,71 | 31,86 | 31,86 | 549,76 | 748,40 |
+| + | CP | 97,18 | 28,93 | 30,71 | 31,86 | 31,86 | 527,87 | 748,40 |
+| Financement | AE | -83,28 | 12,52 | 21,35 | 21,35 | 21,35 | 389,96 | 383,24 |
+| + | CP | 69,10 | 12,50 | 21,35 | 21,35 | 21,35 | 237,61 | 383,24 |
 <!-- /tableau -->
 
 ### AOT-LOA / CONSTRUCTION D’ETABLISSEMENTS PENITENTIAIRES : PROGRAMME IMMOBILIER 13 200
@@ -4777,15 +4777,15 @@ Pour 2022, une enveloppe de 105 M€ en AE et en CP est prévue pour les loyers
 <!-- p. 127 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 127 -->
 
-<!-- tableau id=p127-t141 pages=127 unite="(en millions d'euros)" -->
-| AE CP | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 1 929,16 | 175,71 | 0,00 | 0,00 | 0,00 | 0,00 | 2 104,88 |
-| + | 342,23 | 31,84 | 33,16 | 33,67 | 33,67 | 705,56 | 1 180,12 |
-| Fonctionnement | 786,14 | 64,43 | 80,88 | 83,29 | 83,29 | 1 010,67 | 2 108,70 |
-| + | 551,62 | 63,87 | 80,88 | 83,29 | 83,29 | 1 245,75 | 2 108,70 |
-| Financement | 382,17 | 25,44 | 21,76 | 21,76 | 21,76 | 165,41 | 638,30 |
-| + | 266,03 | 23,47 | 21,76 | 21,76 | 21,76 | 283,53 | 638,30 |
+<!-- tableau id=p127-t141 pages=127 unite="(en millions d'euros)" lignes=AE|CP -->
+|  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 1 929,16 | 175,71 | 0,00 | 0,00 | 0,00 | 0,00 | 2 104,88 |
+| + | CP | 342,23 | 31,84 | 33,16 | 33,67 | 33,67 | 705,56 | 1 180,12 |
+| Fonctionnement | AE | 786,14 | 64,43 | 80,88 | 83,29 | 83,29 | 1 010,67 | 2 108,70 |
+| + | CP | 551,62 | 63,87 | 80,88 | 83,29 | 83,29 | 1 245,75 | 2 108,70 |
+| Financement | AE | 382,17 | 25,44 | 21,76 | 21,76 | 21,76 | 165,41 | 638,30 |
+| + | CP | 266,03 | 23,47 | 21,76 | 21,76 | 21,76 | 283,53 | 638,30 |
 <!-- /tableau -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
@@ -10386,15 +10386,15 @@ Le ministère de la justice a acquis, sous la forme d'un crédit-bail immobilier
 
 Cette acquisition a permis la mise en œuvre du projet de regroupement des services centraux du ministère (secrétariat général, direction des services judiciaires, direction de l’administration pénitentiaire, direction de la protection judiciaire de la jeunesse) dans le parc du Millénaire à partir de septembre 2015, et la relocalisation des directions normatives (direction des affaires civiles et du sceau, direction des affaires criminelles et des grâces) sur le site historique place Vendôme.
 
-<!-- tableau id=p267-t418 pages=267 unite="(en millions d'euros)" -->
-| AE CP | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| Fonctionnement | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| Financement | 215,53 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 215,53 |
-| + | 45,51 | 12,89 | 13,11 | 13,33 | 13,56 | 117,14 | 215,53 |
+<!-- tableau id=p267-t418 pages=267 unite="(en millions d'euros)" lignes=AE|CP -->
+|  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| + | CP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Fonctionnement | AE | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| + | CP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Financement | AE | 215,53 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 215,53 |
+| + | CP | 45,51 | 12,89 | 13,11 | 13,33 | 13,56 | 117,14 | 215,53 |
 <!-- /tableau -->
 
 Le coût total d'acquisition du bâtiment est de 241,5 M€ et se décompose comme suit :

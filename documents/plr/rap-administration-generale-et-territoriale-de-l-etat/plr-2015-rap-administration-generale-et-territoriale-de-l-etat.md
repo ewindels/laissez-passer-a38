@@ -4820,34 +4820,34 @@ Enfin, les crédits de titre 5 sont essentiellement destinés à la mise aux nor
 
 ### AOT-LOA / PÔLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-<!-- tableau id=p122-t218 pages=122 unite="(en euros)" -->
+<!-- tableau id=p122-t218 pages=122 unite="(en euros)" lignes=AE|CP -->
 AOT-LOA / PÔLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 189 538 250 | 189 538 250 | 0 | 546 222 | 0 |  | 0 | 0 | 20 626 234 |
-| + | 26 217 730 | 26 217 730 | 4 993 000 | 4 949 498 | 5 665 886 | 5 665 886 | 6 440 468 | 7 277 258 | 160 159 867 |
-| Fonctionnement | 19 129 749 | 19 283 159 | 2 970 000 | 3 339 406 | 3 357 886 | 3 532 467 | 3 580 713 | 3 787 724 | 46 119 197 |
-| + | 19 129 749 | 19 283 159 | 297 000 | 3 339 406 | 3 357 886 | 3 532 467 | 3 580 713 | 3 787 724 | 46 119 197 |
-| Financement | 97 460 419 | 97 459 531 | 13 061 516 | 13 105 726 | 12 750 442 | 12 750 442 | 12 344 187 | 11 883 091 | 74 716 708 |
-| + | 97 460 419 | 97 459 531 | 13 061 516 | 13 105 726 | 12 750 442 | 12 750 442 | 12 344 187 | 11 883 091 | 74 716 708 |
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 189 538 250 | 189 538 250 | 0 | 546 222 | 0 |  | 0 | 0 | 20 626 234 |
+| + | CP | 26 217 730 | 26 217 730 | 4 993 000 | 4 949 498 | 5 665 886 | 5 665 886 | 6 440 468 | 7 277 258 | 160 159 867 |
+| Fonctionnement | AE | 19 129 749 | 19 283 159 | 2 970 000 | 3 339 406 | 3 357 886 | 3 532 467 | 3 580 713 | 3 787 724 | 46 119 197 |
+| + | CP | 19 129 749 | 19 283 159 | 297 000 | 3 339 406 | 3 357 886 | 3 532 467 | 3 580 713 | 3 787 724 | 46 119 197 |
+| Financement | AE | 97 460 419 | 97 459 531 | 13 061 516 | 13 105 726 | 12 750 442 | 12 750 442 | 12 344 187 | 11 883 091 | 74 716 708 |
+| + | CP | 97 460 419 | 97 459 531 | 13 061 516 | 13 105 726 | 12 750 442 | 12 750 442 | 12 344 187 | 11 883 091 | 74 716 708 |
 <!-- /tableau -->
 
 La direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006.
 
 ### AOT-LOA / PÔLE DGGN ISSY-LES-MOULINEAUX
 
-<!-- tableau id=p122-t448 pages=122 unite="(en euros)" -->
+<!-- tableau id=p122-t448 pages=122 unite="(en euros)" lignes=AE|CP -->
 AOT-LOA / PÔLE DGGN ISSY-LES-MOULINEAUX
 
-| AE CP | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 160 549 299 | 160 549 299 | 0 | 519 346 | 0 |  | 0 | 0 | 0 |
-| + | 5 264 826 | 5 264 826 | 2 607 995 | 2 616 717 | 2 729 841 | 2 729 841 | 2 829 426 | 2 970 339 | 144 657 496 |
-| Fonctionnement | 7 286 394 | 7 813 354 | 3 207 678 | 3 511 185 | 3 903 084 | 3 888 531 | 3 944 095 | 4 016 775 | 126 818 141 |
-| + | 7 286 394 | 7 813 354 | 3 207 678 | 3 511 185 | 3 903 084 | 3 888 531 | 3 944 095 | 4 016 775 | 126 818 141 |
-| Financement | 14 880 718 | 14 880 718 | 6 689 984 | 6 712 323 | 6 599 199 | 6 599 199 | 6 499 614 | 6 358 701 | 97 897 544 |
-| + | 14 880 718 | 14 880 718 | 6 689 984 | 6 712 323 | 6 599 199 | 6 599 199 | 6 499 614 | 6 358 701 | 97 897 544 |
+|  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 160 549 299 | 160 549 299 | 0 | 519 346 | 0 |  | 0 | 0 | 0 |
+| + | CP | 5 264 826 | 5 264 826 | 2 607 995 | 2 616 717 | 2 729 841 | 2 729 841 | 2 829 426 | 2 970 339 | 144 657 496 |
+| Fonctionnement | AE | 7 286 394 | 7 813 354 | 3 207 678 | 3 511 185 | 3 903 084 | 3 888 531 | 3 944 095 | 4 016 775 | 126 818 141 |
+| + | CP | 7 286 394 | 7 813 354 | 3 207 678 | 3 511 185 | 3 903 084 | 3 888 531 | 3 944 095 | 4 016 775 | 126 818 141 |
+| Financement | AE | 14 880 718 | 14 880 718 | 6 689 984 | 6 712 323 | 6 599 199 | 6 599 199 | 6 499 614 | 6 358 701 | 97 897 544 |
+| + | CP | 14 880 718 | 14 880 718 | 6 689 984 | 6 712 323 | 6 599 199 | 6 599 199 | 6 499 614 | 6 358 701 | 97 897 544 |
 <!-- /tableau -->
 
 Le ministère de la défense a signé, en 2008, une autorisation d’occupation temporaire – location avec option d’achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA, portée par le programme 152 « Gendarmerie nationale », a été transférée en 2012 sur le programme 216 dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale.

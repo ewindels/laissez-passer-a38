@@ -2328,25 +2328,25 @@ Le budget prévisionnel pris en compte est le budget prévisionnel après la dé
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p073-t429 pages=73 unite="(en milliers d’euros)" -->
+<!-- tableau id=p073-t429 pages=73 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Budget de structure | 18 571 |  | 11 306 |  | 960 | 30 837 |
-| + | 17 296 |  | 9 792 |  | 582 | 27 670 |
-| Fonds interministériel de prévention de la délinquance |  |  |  | 40 394 |  | 40 394 |
-| + |  |  |  | 38 121 |  | 38 121 |
-| Intégration |  |  |  | 110 931 |  | 110 931 |
-| + |  |  |  | 99 652 |  | 99 652 |
-| Lutte contre l’illétrisme |  |  |  | 198 |  | 198 |
-| + |  |  |  | 198 |  | 198 |
-| Politique de la ville |  |  |  | 349 659 |  | 349 659 |
-| + |  |  |  | 341 223 |  | 341 223 |
-| Service civil volontaire |  |  |  | 23 786 |  | 23 786 |
-| + |  |  |  | 21 795 |  | 21 795 |
-| Total des crédits prévus | 18 571 |  | 11 306 | 524 968 | 960 | 555 805 |
-| Total des crédits consommés | 17 296 |  | 9 792 | 500 989 | 582 | 528 659 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Budget de structure | Prévision | 18 571 |  | 11 306 |  | 960 | 30 837 |
+| + | Consommation | 17 296 |  | 9 792 |  | 582 | 27 670 |
+| Fonds interministériel de prévention de la délinquance | Prévision |  |  |  | 40 394 |  | 40 394 |
+| + | Consommation |  |  |  | 38 121 |  | 38 121 |
+| Intégration | Prévision |  |  |  | 110 931 |  | 110 931 |
+| + | Consommation |  |  |  | 99 652 |  | 99 652 |
+| Lutte contre l’illétrisme | Prévision |  |  |  | 198 |  | 198 |
+| + | Consommation |  |  |  | 198 |  | 198 |
+| Politique de la ville | Prévision |  |  |  | 349 659 |  | 349 659 |
+| + | Consommation |  |  |  | 341 223 |  | 341 223 |
+| Service civil volontaire | Prévision |  |  |  | 23 786 |  | 23 786 |
+| + | Consommation |  |  |  | 21 795 |  | 21 795 |
+| Total des crédits prévus |  | 18 571 |  | 11 306 | 524 968 | 960 | 555 805 |
+| Total des crédits consommés |  | 17 296 |  | 9 792 | 500 989 | 582 | 528 659 |
 <!-- /tableau -->
 
 Précisions méthodologiques

@@ -273,17 +273,17 @@ Plafonds de la mission * (en millions d’euros)
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p012-t576 pages=12 unite="(en millions d’euros)" -->
+<!-- tableau id=p012-t576 pages=12 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Exécution au 30 juin 2018 | 2019 |
-| --- | --- | --- |
-| Initiative 18 : Soutenir les filières stratégiques | 13 | 135 |
-| + | 50 | 93 |
-| › Recherche et développement dans le domaine de l'aéronautique (Ancrer la compétitivité sur l’innovation) | 13 | 135 |
-| + | 50 | 93 |
-| Total | 13 | 135 |
-| + | 50 | 93 |
+| Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
+| --- | --- | --- | --- |
+| Initiative 18 : Soutenir les filières stratégiques | AE | 13 | 135 |
+| + | CP | 50 | 93 |
+| › Recherche et développement dans le domaine de l'aéronautique (Ancrer la compétitivité sur l’innovation) | AE | 13 | 135 |
+| + | CP | 50 | 93 |
+| Total | AE | 13 | 135 |
+| + | CP | 50 | 93 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -2414,15 +2414,15 @@ En 2019, les crédits nécessaires à la couverture des loyers d’investissemen
 
 Le contrat de partenariat portant sur la rénovation du parc zoologique de Vincennes a été signé par le MNHN le 24 février 2010 avec la société CHRYSALYS SAS composée, au moment de la signature du contrat, des filiales du groupe Bouygues (Bouygues Bâtiment Ile de France, SODEARIF, Exprimm), le Fideppp, la Caisse des dépôts, Icade) pour une phase d’exploitation de 25 ans. La vétusté des installations du zoo, créé en 1931, a conduit à sa fermeture en 2008 et à imposer une profonde rénovation avec la conception et la réalisation d’un ensemble de cinq biozones, une sixième étant prévue ultérieurement. Le contrat, d’un montant de 136 M€ HT, est principalement financé par les ressources issues de l’exploitation du parc, l’État intervenant pour un montant forfaitaire de 30 M€, soldé en 2013. Après une période de travaux démarrée en septembre 2011, le parc zoologique est à nouveau en exploitation depuis 2014.
 
-<!-- tableau id=p076-t288 pages=76 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30 | 0 |  | 0 | 0 | 0 | 30 |
-| + |  | 7 | 18 | 5 |  |  | 30 |
-| Fonctionnement |  | 0 | 0 | 0 | 0 | 0 | 0 |
-| + |  | 0 |  |  |  |  | 0 |
-| › Financement |  |  | 0 | 0 | 0 | 0 | 0 |
-| + |  | 0 |  |  |  |  | 0 |
+<!-- tableau id=p076-t288 pages=76 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 30 | 0 |  | 0 | 0 | 0 | 30 |
+| + | Crédits de paiement |  | 7 | 18 | 5 |  |  | 30 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Crédits de paiement |  | 0 |  |  |  |  | 0 |
+| › Financement | Autorisations d’engagement |  |  | 0 | 0 | 0 | 0 | 0 |
+| + | Crédits de paiement |  | 0 |  |  |  |  | 0 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / UNIVERSITÉ DE TOULOUSE-LE-MIRAIL (TOULOUSE II)

@@ -176,22 +176,21 @@ En LFI pour 2022, il a été proposé le maintien de la mission « Plan d’urg
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p009-t415 pages=9 unite="(en millions d'euros)" -->
+<!-- tableau id=p009-t415 pages=9 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme | Prévision | Exécution |
-| --- | --- | --- |
-| AE CP |  |  |
-| Indépendance et compétitivité | 150 | 105 |
-| + | 150 | 105 |
-| 358 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | 150 | 105 |
-| + | 150 | 105 |
-| Cohésion sociale et territoriale | 203 | 200 |
-| + | 203 | 200 |
-| 357 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | 203 | 200 |
-| + | 203 | 200 |
-| Total | 353 | 305 |
-| + | 353 | 305 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Indépendance et compétitivité | AE | 150 | 105 |
+| + | CP | 150 | 105 |
+| 358 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | AE | 150 | 105 |
+| + | CP | 150 | 105 |
+| Cohésion sociale et territoriale | AE | 203 | 200 |
+| + | CP | 203 | 200 |
+| 357 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | AE | 203 | 200 |
+| + | CP | 203 | 200 |
+| Total | AE | 353 | 305 |
+| + | CP | 353 | 305 |
 <!-- /tableau -->
 
 <!-- p. 10 -->

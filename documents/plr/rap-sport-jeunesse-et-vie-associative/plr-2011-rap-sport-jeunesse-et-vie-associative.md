@@ -1324,19 +1324,17 @@ En 2011, un loyer global de 12,2 M€ (en CP) a été versé (investissement, fi
 
 Le loyer est financé sur le programme « sport ». Selon les termes du contrat, il pourra être diminué d’une partie des recettes annexes que tirera directement le cocontractant de l’exploitation du site (accueil de séjours loisirs sportifs, de séminaires et de soirées d’entreprises principalement) sans obérer le bon fonctionnement de l’établissement. Les modalités d’application de ce point font l’objet de négociations avec le partenaire.
 
-<!-- tableau id=p046-t642 pages=46 unite="(en millions d’euros)" -->
+<!-- tableau id=p046-t642 pages=46 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 La réception définitive de l’ensemble des travaux a été faite le 17 mai 2010. Aucun avenant au contrat n’a été signé en 2011.
 
-|  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  |  |  |  |  |  |  |  |
-| Crédits de paiement |  |  |  |  |  |  |  |  |  |
-| › Investissement |  | 61 | 79 |  | 3 | 3 |  | 0 | 0 |
-| + |  | 26 | 26 |  | 4 | 4 |  | 1 | 1 |
-| ›› Fonctionnement |  | 8 | 8 |  | 8 | 7 |  | 8 | 8 |
-| + |  | 8 | 8 |  | 8 | 7 |  | 8 | 8 |
-| ›› Financement |  | 9 | 9 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 3 | 3 |  | 3 | 3 |
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 61 | 79 |  | 3 | 3 |  | 0 | 0 |
+| + | Crédits de paiement |  | 26 | 26 |  | 4 | 4 |  | 1 | 1 |
+| › Fonctionnement | Autorisations d’engagement |  | 8 | 8 |  | 8 | 7 |  | 8 | 8 |
+| + | Crédits de paiement |  | 8 | 8 |  | 8 | 7 |  | 8 | 8 |
+| › Financement | Autorisations d’engagement |  | 9 | 9 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 3 | 3 |  | 3 | 3 |
 <!-- /tableau -->
 
 La présentation de ce tableau a été modifiée par rapport aux RAP précédents pour identifier les charges liées au financement, correspondant aux sous loyers L1b du PPP.

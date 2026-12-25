@@ -1686,25 +1686,25 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p053-t151 pages=53 unite="(en milliers d'euros)" -->
+<!-- tableau id=p053-t151 pages=53 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments - immobiliers | 0 | 1 140 | 1 140 | 0 | 0 | 996 | 1 186 | 2 136 | 2 326 |
-| + | 0 | 1 383 | 1 063 | 0 | 0 | 242 | 661 | 1 625 | 1 724 |
-| Branche "veillesse" | 0 | 0 | 0 | 1 038 374 | 1 038 374 | 0 | 0 | 1 038 374 | 1 038 374 |
-| + | 0 | 0 | 0 | 1 053 795 | 1 053 795 | 0 | 0 | 1 053 795 | 1 053 795 |
-| Brnache "maladie" | 0 | 0 | 0 | 448 116 | 448 116 | 0 | 0 | 448 116 | 448 116 |
-| + | 0 | 0 | 0 | 402 443 | 402 458 | 0 | 0 | 402 443 | 402 458 |
-| Frais généraux - logistique | 0 | 1 473 | 1 412 | 0 | 0 | 0 | 0 | 1 473 | 1 412 |
-| + | 0 | 1 495 | 1 724 | 0 | 0 | 0 | 0 | 1 495 | 1 724 |
-| Informatique | 0 | 4 181 | 4 181 | 0 | 0 | 2 604 | 2 604 | 6 785 | 6 785 |
-| + | 0 | 4 064 | 4 090 | 0 | 0 | 2 844 | 2 557 | 6 908 | 6 647 |
-| Ressources humaines | 18 677 | 740 | 740 | 0 | 0 | 0 | 0 | 19 417 | 19 417 |
-| + | 19 239 | 551 | 556 | 0 | 0 | 0 | 0 | 19 789 | 19 794 |
-| Total | 18 677 | 7 534 | 7 473 | 1 486 491 | 1 486 491 | 3 600 | 3 790 | 1 516 302 | 1 516 430 |
-| + | 19 239 | 7 492 | 7 432 | 1 456 238 | 1 456 253 | 3 085 | 3 219 | 1 486 055 | 1 486 142 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments - immobiliers | Budget initial | 0 | 1 140 | 1 140 | 0 | 0 | 996 | 1 186 | 2 136 | 2 326 |
+| + | Compte financier * | 0 | 1 383 | 1 063 | 0 | 0 | 242 | 661 | 1 625 | 1 724 |
+| Branche "veillesse" | Budget initial | 0 | 0 | 0 | 1 038 374 | 1 038 374 | 0 | 0 | 1 038 374 | 1 038 374 |
+| + | Compte financier * | 0 | 0 | 0 | 1 053 795 | 1 053 795 | 0 | 0 | 1 053 795 | 1 053 795 |
+| Brnache "maladie" | Budget initial | 0 | 0 | 0 | 448 116 | 448 116 | 0 | 0 | 448 116 | 448 116 |
+| + | Compte financier * | 0 | 0 | 0 | 402 443 | 402 458 | 0 | 0 | 402 443 | 402 458 |
+| Frais généraux - logistique | Budget initial | 0 | 1 473 | 1 412 | 0 | 0 | 0 | 0 | 1 473 | 1 412 |
+| + | Compte financier * | 0 | 1 495 | 1 724 | 0 | 0 | 0 | 0 | 1 495 | 1 724 |
+| Informatique | Budget initial | 0 | 4 181 | 4 181 | 0 | 0 | 2 604 | 2 604 | 6 785 | 6 785 |
+| + | Compte financier * | 0 | 4 064 | 4 090 | 0 | 0 | 2 844 | 2 557 | 6 908 | 6 647 |
+| Ressources humaines | Budget initial | 18 677 | 740 | 740 | 0 | 0 | 0 | 0 | 19 417 | 19 417 |
+| + | Compte financier * | 19 239 | 551 | 556 | 0 | 0 | 0 | 0 | 19 789 | 19 794 |
+| Total | Budget initial | 18 677 | 7 534 | 7 473 | 1 486 491 | 1 486 491 | 3 600 | 3 790 | 1 516 302 | 1 516 430 |
+| + | Compte financier * | 19 239 | 7 492 | 7 432 | 1 456 238 | 1 456 253 | 3 085 | 3 219 | 1 486 055 | 1 486 142 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

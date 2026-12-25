@@ -298,17 +298,17 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 731 – Opérations en capital intéressant les participations financières de l'État | 10 180 000 000 | 10 180 000 000 | 15 020 000 000 | 25 200 000 000 | 13 225 200 000 |
-| + | 10 180 000 000 | 10 180 000 000 | 15 020 000 000 | 25 200 000 000 | 13 225 200 000 |
-| › Autres dépenses (Hors titre 2) | 10 180 000 000 | 10 180 000 000 | 15 020 000 000 | 25 200 000 000 | 13 225 200 000 |
-| + | 10 180 000 000 | 10 180 000 000 | 15 020 000 000 | 25 200 000 000 | 13 225 200 000 |
-| 732 – Désendettement de l'État et d'établissements publics de l'État | 2 000 000 000 | 2 000 000 000 | -2 000 000 000 |  | 100 000 000 |
-| + | 2 000 000 000 | 2 000 000 000 | -2 000 000 000 |  | 100 000 000 |
-| › Autres dépenses (Hors titre 2) | 2 000 000 000 | 2 000 000 000 | -2 000 000 000 |  | 100 000 000 |
-| + | 2 000 000 000 | 2 000 000 000 | -2 000 000 000 |  | 100 000 000 |
+<!-- tableau id=p013-t249 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 731 – Opérations en capital intéressant les participations financières de l'État | AE | 10 180 000 000 | 10 180 000 000 | 15 020 000 000 | 25 200 000 000 | 13 225 200 000 |
+| + | CP | 10 180 000 000 | 10 180 000 000 | 15 020 000 000 | 25 200 000 000 | 13 225 200 000 |
+| › Autres dépenses (Hors titre 2) | AE | 10 180 000 000 | 10 180 000 000 | 15 020 000 000 | 25 200 000 000 | 13 225 200 000 |
+| + | CP | 10 180 000 000 | 10 180 000 000 | 15 020 000 000 | 25 200 000 000 | 13 225 200 000 |
+| 732 – Désendettement de l'État et d'établissements publics de l'État | AE | 2 000 000 000 | 2 000 000 000 | -2 000 000 000 |  | 100 000 000 |
+| + | CP | 2 000 000 000 | 2 000 000 000 | -2 000 000 000 |  | 100 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 2 000 000 000 | 2 000 000 000 | -2 000 000 000 |  | 100 000 000 |
+| + | CP | 2 000 000 000 | 2 000 000 000 | -2 000 000 000 |  | 100 000 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->

@@ -171,27 +171,27 @@ Il est proposé son maintien en 2021 afin d’assurer le financement des dépens
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p009-t249 pages=9 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 356 – Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire |  |  | 20 533 000 000 | 20 533 000 000 |  |
-| + |  |  | 20 533 000 000 | 20 533 000 000 |  |
-| › Autres dépenses (Hors titre 2) |  |  | 20 533 000 000 | 20 533 000 000 |  |
-| + |  |  | 20 533 000 000 | 20 533 000 000 |  |
-| 357 – Fonds de solidarité pour les entreprises à la suite de la crise sanitaire |  |  | 7 950 000 000 | 7 950 000 000 |  |
-| + |  |  | 7 950 000 000 | 7 950 000 000 |  |
-| › Autres dépenses (Hors titre 2) |  |  | 7 950 000 000 | 7 950 000 000 |  |
-| + |  |  | 7 950 000 000 | 7 950 000 000 |  |
-| › 358 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise |  |  | 20 000 000 000 | 20 000 000 000 |  |
-| + |  |  | 20 000 000 000 | 20 000 000 000 |  |
-| › sanitaire |  |  |  |  |  |
-| ›› Autres dépenses (Hors titre 2) |  |  | 20 000 000 000 | 20 000 000 000 |  |
-| + |  |  | 20 000 000 000 | 20 000 000 000 |  |
-| › 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises |  |  | 3 900 000 000 | 3 900 000 000 |  |
-| + |  |  | 3 900 000 000 | 3 900 000 000 |  |
-| › les plus touchées par la crise sanitaire |  |  |  |  |  |
-| ›› Autres dépenses (Hors titre 2) |  |  | 3 900 000 000 | 3 900 000 000 |  |
-| + |  |  | 3 900 000 000 | 3 900 000 000 |  |
+<!-- tableau id=p009-t249 pages=9 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 356 – Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire | AE |  |  | 20 533 000 000 | 20 533 000 000 |  |
+| + | CP |  |  | 20 533 000 000 | 20 533 000 000 |  |
+| › Autres dépenses (Hors titre 2) | AE |  |  | 20 533 000 000 | 20 533 000 000 |  |
+| + | CP |  |  | 20 533 000 000 | 20 533 000 000 |  |
+| 357 – Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | AE |  |  | 7 950 000 000 | 7 950 000 000 |  |
+| + | CP |  |  | 7 950 000 000 | 7 950 000 000 |  |
+| › Autres dépenses (Hors titre 2) | AE |  |  | 7 950 000 000 | 7 950 000 000 |  |
+| + | CP |  |  | 7 950 000 000 | 7 950 000 000 |  |
+| › 358 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise | AE |  |  | 20 000 000 000 | 20 000 000 000 |  |
+| + | CP |  |  | 20 000 000 000 | 20 000 000 000 |  |
+| › sanitaire |  |  |  |  |  |  |
+| ›› Autres dépenses (Hors titre 2) | AE |  |  | 20 000 000 000 | 20 000 000 000 |  |
+| + | CP |  |  | 20 000 000 000 | 20 000 000 000 |  |
+| › 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises | AE |  |  | 3 900 000 000 | 3 900 000 000 |  |
+| + | CP |  |  | 3 900 000 000 | 3 900 000 000 |  |
+| › les plus touchées par la crise sanitaire |  |  |  |  |  |  |
+| ›› Autres dépenses (Hors titre 2) | AE |  |  | 3 900 000 000 | 3 900 000 000 |  |
+| + | CP |  |  | 3 900 000 000 | 3 900 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 10 -->

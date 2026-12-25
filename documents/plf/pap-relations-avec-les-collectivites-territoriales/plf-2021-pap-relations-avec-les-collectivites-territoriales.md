@@ -284,17 +284,17 @@ Pour les régions, la cible 2023 est fixée en faisant l’hypothèse de la cré
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p012-t249 pages=12 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | 3 578 890 525 | 3 587 165 048 | 1 000 000 000 | 4 587 165 048 | 3 896 824 171 |
-| + | 3 258 314 651 | 3 266 589 174 |  | 3 266 589 174 | 3 722 782 454 |
-| › Autres dépenses (Hors titre 2) | 3 578 890 525 | 3 587 165 048 | 1 000 000 000 | 4 587 165 048 | 3 896 824 171 |
-| + | 3 258 314 651 | 3 266 589 174 |  | 3 266 589 174 | 3 722 782 454 |
-| 122 – Concours spécifiques et administration | 234 669 365 | 242 569 365 |  | 242 569 365 | 194 154 005 |
-| + | 193 554 984 | 201 454 984 |  | 201 454 984 | 191 936 209 |
-| › Autres dépenses (Hors titre 2) | 234 669 365 | 242 569 365 |  | 242 569 365 | 194 154 005 |
-| + | 193 554 984 | 201 454 984 |  | 201 454 984 | 191 936 209 |
+<!-- tableau id=p012-t249 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | AE | 3 578 890 525 | 3 587 165 048 | 1 000 000 000 | 4 587 165 048 | 3 896 824 171 |
+| + | CP | 3 258 314 651 | 3 266 589 174 |  | 3 266 589 174 | 3 722 782 454 |
+| › Autres dépenses (Hors titre 2) | AE | 3 578 890 525 | 3 587 165 048 | 1 000 000 000 | 4 587 165 048 | 3 896 824 171 |
+| + | CP | 3 258 314 651 | 3 266 589 174 |  | 3 266 589 174 | 3 722 782 454 |
+| 122 – Concours spécifiques et administration | AE | 234 669 365 | 242 569 365 |  | 242 569 365 | 194 154 005 |
+| + | CP | 193 554 984 | 201 454 984 |  | 201 454 984 | 191 936 209 |
+| › Autres dépenses (Hors titre 2) | AE | 234 669 365 | 242 569 365 |  | 242 569 365 | 194 154 005 |
+| + | CP | 193 554 984 | 201 454 984 |  | 201 454 984 | 191 936 209 |
 <!-- /tableau -->
 
 <!-- p. 13 -->

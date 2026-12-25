@@ -3249,39 +3249,39 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p082-t397 pages=82 unite="(en milliers d'euros)" -->
+<!-- tableau id=p082-t397 pages=82 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration générale | 0 | 5 477 | 7 651 | 0 | 0 | 1 151 | 1 151 | 6 628 | 8 801 |
-| + | 0 | 4 590 | 5 306 | 0 | 0 | 353 | 231 | 4 942 | 5 537 |
-| CNI | 0 | 55 716 | 55 640 | 900 | 900 | 5 275 | 11 589 | 61 891 | 68 129 |
-| + | 0 | 63 426 | 52 405 | 1 878 | 1 878 | 5 132 | 9 923 | 70 436 | 64 206 |
-| IDNUM | 0 | 551 | 555 | 0 | 0 | 2 591 | 3 545 | 3 142 | 4 100 |
-| + | 0 | 7 497 | 3 040 | 0 | 0 | 14 254 | 14 050 | 21 751 | 17 090 |
-| Masse salariale | 10 773 | 0 | 0 | 0 | 0 | 0 | 0 | 10 773 | 10 773 |
-| + | 9 593 | 5 | 5 | 0 | 0 | 0 | 0 | 9 598 | 9 598 |
-| Permis Bateau | 0 | 476 | 476 | 0 | 0 | 0 | 0 | 476 | 476 |
-| + | 0 | 480 | 468 | 0 | 0 | 0 | 0 | 480 | 468 |
-| Permis de conduire | 0 | 29 630 | 29 870 | 0 | 0 | 1 800 | 2 125 | 31 430 | 31 994 |
-| + | 0 | 23 120 | 21 796 | 0 | 0 | 1 311 | 1 122 | 24 431 | 22 918 |
-| PSB | 0 | 90 216 | 90 139 | 900 | 900 | 1 280 | 7 148 | 92 396 | 98 187 |
-| + | 0 | 120 041 | 118 167 | 1 882 | 1 882 | 5 168 | 9 922 | 127 090 | 129 971 |
-| Relations usagers | 0 | 23 765 | 26 187 | 0 | 0 | 2 820 | 1 010 | 26 585 | 27 198 |
-| + | 0 | 26 880 | 22 752 | 0 | 0 | 1 586 | 1 350 | 28 465 | 24 103 |
-| Service de confiance | 0 | 3 582 | 3 331 | 0 | 0 | 1 100 | 1 100 | 4 682 | 4 431 |
-| + | 0 | 2 339 | 4 930 | 0 | 0 | 536 | 741 | 2 875 | 5 671 |
-| SIV | 0 | 56 722 | 59 105 | 990 | 990 | 37 454 | 12 561 | 95 167 | 72 657 |
-| + | 0 | 66 888 | 61 917 | 0 | 479 | 31 057 | 6 618 | 97 945 | 69 014 |
-| Téléservices | 0 | 4 994 | 6 333 | 4 400 | 4 400 | 4 424 | 4 577 | 13 818 | 15 310 |
-| + | 0 | 7 349 | 5 943 | 4 085 | 4 085 | 4 864 | 2 966 | 16 298 | 12 994 |
-| TSVE | 0 | 20 499 | 20 499 | 0 | 0 | 0 | 0 | 20 499 | 20 499 |
-| + | 0 | 19 179 | 19 176 | 0 | 0 | 0 | 0 | 19 179 | 19 176 |
-| VISA | 0 | 2 312 | 2 312 | 0 | 0 | 0 | 0 | 2 312 | 2 312 |
-| + | 0 | 1 825 | 1 825 | 0 | 0 | 0 | 0 | 1 825 | 1 825 |
-| Total | 10 773 | 293 940 | 302 098 | 7 190 | 7 190 | 57 895 | 44 805 | 369 798 | 364 866 |
-| + | 9 593 | 343 616 | 317 731 | 7 845 | 8 324 | 64 260 | 46 922 | 425 314 | 382 570 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration générale | Budget initial | 0 | 5 477 | 7 651 | 0 | 0 | 1 151 | 1 151 | 6 628 | 8 801 |
+| + | Compte financier * | 0 | 4 590 | 5 306 | 0 | 0 | 353 | 231 | 4 942 | 5 537 |
+| CNI | Budget initial | 0 | 55 716 | 55 640 | 900 | 900 | 5 275 | 11 589 | 61 891 | 68 129 |
+| + | Compte financier * | 0 | 63 426 | 52 405 | 1 878 | 1 878 | 5 132 | 9 923 | 70 436 | 64 206 |
+| IDNUM | Budget initial | 0 | 551 | 555 | 0 | 0 | 2 591 | 3 545 | 3 142 | 4 100 |
+| + | Compte financier * | 0 | 7 497 | 3 040 | 0 | 0 | 14 254 | 14 050 | 21 751 | 17 090 |
+| Masse salariale | Budget initial | 10 773 | 0 | 0 | 0 | 0 | 0 | 0 | 10 773 | 10 773 |
+| + | Compte financier * | 9 593 | 5 | 5 | 0 | 0 | 0 | 0 | 9 598 | 9 598 |
+| Permis Bateau | Budget initial | 0 | 476 | 476 | 0 | 0 | 0 | 0 | 476 | 476 |
+| + | Compte financier * | 0 | 480 | 468 | 0 | 0 | 0 | 0 | 480 | 468 |
+| Permis de conduire | Budget initial | 0 | 29 630 | 29 870 | 0 | 0 | 1 800 | 2 125 | 31 430 | 31 994 |
+| + | Compte financier * | 0 | 23 120 | 21 796 | 0 | 0 | 1 311 | 1 122 | 24 431 | 22 918 |
+| PSB | Budget initial | 0 | 90 216 | 90 139 | 900 | 900 | 1 280 | 7 148 | 92 396 | 98 187 |
+| + | Compte financier * | 0 | 120 041 | 118 167 | 1 882 | 1 882 | 5 168 | 9 922 | 127 090 | 129 971 |
+| Relations usagers | Budget initial | 0 | 23 765 | 26 187 | 0 | 0 | 2 820 | 1 010 | 26 585 | 27 198 |
+| + | Compte financier * | 0 | 26 880 | 22 752 | 0 | 0 | 1 586 | 1 350 | 28 465 | 24 103 |
+| Service de confiance | Budget initial | 0 | 3 582 | 3 331 | 0 | 0 | 1 100 | 1 100 | 4 682 | 4 431 |
+| + | Compte financier * | 0 | 2 339 | 4 930 | 0 | 0 | 536 | 741 | 2 875 | 5 671 |
+| SIV | Budget initial | 0 | 56 722 | 59 105 | 990 | 990 | 37 454 | 12 561 | 95 167 | 72 657 |
+| + | Compte financier * | 0 | 66 888 | 61 917 | 0 | 479 | 31 057 | 6 618 | 97 945 | 69 014 |
+| Téléservices | Budget initial | 0 | 4 994 | 6 333 | 4 400 | 4 400 | 4 424 | 4 577 | 13 818 | 15 310 |
+| + | Compte financier * | 0 | 7 349 | 5 943 | 4 085 | 4 085 | 4 864 | 2 966 | 16 298 | 12 994 |
+| TSVE | Budget initial | 0 | 20 499 | 20 499 | 0 | 0 | 0 | 0 | 20 499 | 20 499 |
+| + | Compte financier * | 0 | 19 179 | 19 176 | 0 | 0 | 0 | 0 | 19 179 | 19 176 |
+| VISA | Budget initial | 0 | 2 312 | 2 312 | 0 | 0 | 0 | 0 | 2 312 | 2 312 |
+| + | Compte financier * | 0 | 1 825 | 1 825 | 0 | 0 | 0 | 0 | 1 825 | 1 825 |
+| Total | Budget initial | 10 773 | 293 940 | 302 098 | 7 190 | 7 190 | 57 895 | 44 805 | 369 798 | 364 866 |
+| + | Compte financier * | 9 593 | 343 616 | 317 731 | 7 845 | 8 324 | 64 260 | 46 922 | 425 314 | 382 570 |
 
 * Voté
 <!-- /tableau -->
@@ -6101,30 +6101,30 @@ Ainsi, les gains portent essentiellement sur :
 
 Le ministère de la Défense a signé, en 2008, une AOT-LOA pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA, portée par le programme 152 « gendarmerie nationale », a été transférée en 2012 sur le programme 216 dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale.
 
-<!-- tableau id=p154-t384 pages=154 -->
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161 068 645 | 161 068 645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 28 737 145 | 28 737 145 | 0 | 4 553 957 | 0 | 3 831 674 | 3 983 119 | 4 171 865 | 115 790 886 |
-| Fonctionnement | 37 669 198 | 37 669 198 | 4 426 275 | 4 455 382 | 4 486 607 | 4 646 603 | 4 557 682 | 4 629 513 | 95 010 271 |
-| + | 37 669 198 | 37 669 198 | 4 426 275 | 4 455 382 | 4 486 607 | 4 646 603 | 4 557 682 | 4 629 513 | 95 010 271 |
-| Financement | 65 158 487 | 65 158 487 | 5 657 011 | 5 657 011 | 5 497 366 | 5 497 366 | 5 345 921 | 5 157 175 | 52 131 834 |
-| + | 63 708 155 | 63 708 155 | 5 657 011 | 7 107 343 | 5 497 366 | 5 497 366 | 5 345 921 | 5 157 175 | 52 131 834 |
+<!-- tableau id=p154-t384 pages=154 lignes=AE|CP -->
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 161 068 645 | 161 068 645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 28 737 145 | 28 737 145 | 0 | 4 553 957 | 0 | 3 831 674 | 3 983 119 | 4 171 865 | 115 790 886 |
+| Fonctionnement | AE | 37 669 198 | 37 669 198 | 4 426 275 | 4 455 382 | 4 486 607 | 4 646 603 | 4 557 682 | 4 629 513 | 95 010 271 |
+| + | CP | 37 669 198 | 37 669 198 | 4 426 275 | 4 455 382 | 4 486 607 | 4 646 603 | 4 557 682 | 4 629 513 | 95 010 271 |
+| Financement | AE | 65 158 487 | 65 158 487 | 5 657 011 | 5 657 011 | 5 497 366 | 5 497 366 | 5 345 921 | 5 157 175 | 52 131 834 |
+| + | CP | 63 708 155 | 63 708 155 | 5 657 011 | 7 107 343 | 5 497 366 | 5 497 366 | 5 345 921 | 5 157 175 | 52 131 834 |
 <!-- /tableau -->
 
 ##### MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT / CREDIT-BAIL IMMOBILIER POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
 La direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006. Cette option d’achat a été levée le 30 décembre 2016 par le recours à un crédit-bail immobilier dont l’échéancier est détaillé dans le tableau suivant :
 
-<!-- tableau id=p154-t653 pages=154 -->
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 183 701 117 | 183 701 117 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 77 872 241 | 77 872 241 | 0 | 21 220 365 | 17 375 610 | 17 499 585 | 17 999 711 | 18 511 014 | 30 598 200 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 5 392 401 | 5 392 401 | 776 145 | 1 419 133 | 642 989 | 506 007 | 365 113 | 220 219 | 71 238 |
-| + | 5 392 401 | 5 392 401 | 776 145 | 949 577 | 642 989 | 609 106 | 471 154 | 329 269 | 222 603 |
+<!-- tableau id=p154-t653 pages=154 lignes=AE|CP -->
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 183 701 117 | 183 701 117 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 77 872 241 | 77 872 241 | 0 | 21 220 365 | 17 375 610 | 17 499 585 | 17 999 711 | 18 511 014 | 30 598 200 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 5 392 401 | 5 392 401 | 776 145 | 1 419 133 | 642 989 | 506 007 | 365 113 | 220 219 | 71 238 |
+| + | CP | 5 392 401 | 5 392 401 | 776 145 | 949 577 | 642 989 | 609 106 | 471 154 | 329 269 | 222 603 |
 <!-- /tableau -->
 
 <!-- p. 155 -->
@@ -6134,15 +6134,15 @@ La direction générale de la sécurité intérieure est installée dans un imme
 
 L’acquisition de l’immeuble « Le Garance », dans le 20e arrondissement, livré en 2015 et occupé par sept services du ministère de l’Intérieur, fait l’objet d’un crédit-bail immobilier (CBI) signé en 2014.
 
-<!-- tableau id=p155-t191 pages=155 -->
-| AE CP | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 140 960 155 | 140 960 155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 52 966 008 | 52 966 008 | 0 | 11 937 867 | 9 812 785 | 9 889 979 | 10 202 882 | 10 522 939 | 45 440 481 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 16 894 292 | 16 894 292 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 11 908 071 | 11 908 071 | 0 | 1 735 371 | 1 256 980 | 1 218 755 | 1 062 844 | 902 025 | 67 227 |
+<!-- tableau id=p155-t191 pages=155 lignes=AE|CP -->
+|  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 140 960 155 | 140 960 155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 52 966 008 | 52 966 008 | 0 | 11 937 867 | 9 812 785 | 9 889 979 | 10 202 882 | 10 522 939 | 45 440 481 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 16 894 292 | 16 894 292 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 11 908 071 | 11 908 071 | 0 | 1 735 371 | 1 256 980 | 1 218 755 | 1 062 844 | 902 025 | 67 227 |
 <!-- /tableau -->
 
 <!-- p. 156 -->
@@ -7133,21 +7133,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p186-t151 pages=186 unite="(en milliers d'euros)" -->
+<!-- tableau id=p186-t151 pages=186 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Conseil et assistance | 0 | 55 | 55 | 0 | 0 | 0 | 0 | 55 | 55 |
-| + | 0 | 24 | 12 | 0 | 0 | 0 | 0 | 24 | 12 |
-| Disciplinaire | 0 | 260 | 264 | 0 | 0 | 70 | 150 | 330 | 414 |
-| + | 0 | 216 | 227 | 0 | 0 | 0 | 0 | 216 | 227 |
-| Police administrative | 0 | 1 033 | 1 186 | 0 | 0 | 115 | 250 | 1 148 | 1 436 |
-| + | 0 | 906 | 913 | 0 | 0 | 239 | 103 | 1 145 | 1 016 |
-| Soutien | 13 772 | 1 703 | 2 665 | 0 | 0 | 115 | 154 | 15 589 | 16 591 |
-| + | 14 045 | 2 129 | 3 129 | 0 | 0 | 85 | 265 | 16 259 | 17 439 |
-| Total | 13 772 | 3 050 | 4 170 | 0 | 0 | 300 | 554 | 17 122 | 18 496 |
-| + | 14 045 | 3 275 | 4 282 | 0 | 0 | 324 | 367 | 17 644 | 18 694 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Conseil et assistance | Budget initial | 0 | 55 | 55 | 0 | 0 | 0 | 0 | 55 | 55 |
+| + | Compte financier * | 0 | 24 | 12 | 0 | 0 | 0 | 0 | 24 | 12 |
+| Disciplinaire | Budget initial | 0 | 260 | 264 | 0 | 0 | 70 | 150 | 330 | 414 |
+| + | Compte financier * | 0 | 216 | 227 | 0 | 0 | 0 | 0 | 216 | 227 |
+| Police administrative | Budget initial | 0 | 1 033 | 1 186 | 0 | 0 | 115 | 250 | 1 148 | 1 436 |
+| + | Compte financier * | 0 | 906 | 913 | 0 | 0 | 239 | 103 | 1 145 | 1 016 |
+| Soutien | Budget initial | 13 772 | 1 703 | 2 665 | 0 | 0 | 115 | 154 | 15 589 | 16 591 |
+| + | Compte financier * | 14 045 | 2 129 | 3 129 | 0 | 0 | 85 | 265 | 16 259 | 17 439 |
+| Total | Budget initial | 13 772 | 3 050 | 4 170 | 0 | 0 | 300 | 554 | 17 122 | 18 496 |
+| + | Compte financier * | 14 045 | 3 275 | 4 282 | 0 | 0 | 324 | 367 | 17 644 | 18 694 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

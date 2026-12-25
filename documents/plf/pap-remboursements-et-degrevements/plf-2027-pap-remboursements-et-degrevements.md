@@ -249,17 +249,17 @@ La performance de la mission est mesurée par cinq indicateurs : trois pour le p
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p014-t239 pages=14 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | 140 845 361 429 | 141 174 362 742 |  | 141 174 362 742 | 140 193 417 535 |
-| + | 140 845 361 429 | 141 174 362 742 |  | 141 174 362 742 | 140 193 417 535 |
-| › Autres dépenses (Hors titre 2) | 140 845 361 429 | 141 174 362 742 |  | 141 174 362 742 | 140 193 417 535 |
-| + | 140 845 361 429 | 141 174 362 742 |  | 141 174 362 742 | 140 193 417 535 |
-| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | 4 618 000 000 | 4 426 000 000 |  | 4 426 000 000 | 4 312 420 666 |
-| + | 4 618 000 000 | 4 426 000 000 |  | 4 426 000 000 | 4 312 420 666 |
-| › Autres dépenses (Hors titre 2) | 4 618 000 000 | 4 426 000 000 |  | 4 426 000 000 | 4 312 420 666 |
-| + | 4 618 000 000 | 4 426 000 000 |  | 4 426 000 000 | 4 312 420 666 |
+<!-- tableau id=p014-t239 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | AE | 140 845 361 429 | 141 174 362 742 |  | 141 174 362 742 | 140 193 417 535 |
+| + | CP | 140 845 361 429 | 141 174 362 742 |  | 141 174 362 742 | 140 193 417 535 |
+| › Autres dépenses (Hors titre 2) | AE | 140 845 361 429 | 141 174 362 742 |  | 141 174 362 742 | 140 193 417 535 |
+| + | CP | 140 845 361 429 | 141 174 362 742 |  | 141 174 362 742 | 140 193 417 535 |
+| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | AE | 4 618 000 000 | 4 426 000 000 |  | 4 426 000 000 | 4 312 420 666 |
+| + | CP | 4 618 000 000 | 4 426 000 000 |  | 4 426 000 000 | 4 312 420 666 |
+| › Autres dépenses (Hors titre 2) | AE | 4 618 000 000 | 4 426 000 000 |  | 4 426 000 000 | 4 312 420 666 |
+| + | CP | 4 618 000 000 | 4 426 000 000 |  | 4 426 000 000 | 4 312 420 666 |
 <!-- /tableau -->
 
 ## Budget européen

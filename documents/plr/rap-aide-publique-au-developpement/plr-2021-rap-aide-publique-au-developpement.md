@@ -256,17 +256,17 @@ TOTAL DÉPENSES 738,08 663,30
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p012-t498 pages=12 unite="(en millions d'euros)" -->
+<!-- tableau id=p012-t498 pages=12 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Cohésion sociale et territoriale | 50 | 50 |
-| + | 50 | 50 |
-| 209 Solidarité à l'égard des pays en développement | 50 | 50 |
-| + | 50 | 50 |
-| Total | 50 | 50 |
-| + | 50 | 50 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Cohésion sociale et territoriale | AE | 50 | 50 |
+| + | CP | 50 | 50 |
+| 209 Solidarité à l'égard des pays en développement | AE | 50 | 50 |
+| + | CP | 50 | 50 |
+| Total | AE | 50 | 50 |
+| + | CP | 50 | 50 |
 <!-- /tableau -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION

@@ -1187,15 +1187,15 @@ Le ministère de l'écologie, de l'énergie, du développement durable et de la 
 
 Outre le programme fonctionnel, et en cohérence avec la procédure « haute qualité environnementale » retenue, les objectifs principaux de performance assignés au partenaire privé retenus dans le cadre du projet sont les suivants : - gestion de l’énergie : les bâtiments sont éligibles au label BBC (bâtiment basse consommation) ; - entretien et maintenance des ouvrages et équipements afin d’assurer un niveau de service constant, notamment en matière  environnementale ; - pérennité des ouvrages afin d’assurer à l’État un investissement durable. L’atteinte des performances par le futur titulaire s’apprécie par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
-<!-- tableau id=p044-t442 pages=44 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 |
-| Financement | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 |
+<!-- tableau id=p044-t442 pages=44 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 |
+| Financement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 |
 <!-- /tableau -->
 
 La redevance pour 2015 se monte à 22,75 M€ TTC, soit 24,7 M€ en tenant compte de l’indexation prévue au contrat. Le montant prévisionnel total des redevances à payer pour les années futures s’établit à environ 25 M€ par an à partir de 2016, selon les termes du contrat signé et les révisions de prix. La répartition entre ces trois postes fluctue légèrement d’une année sur l’autre mais est de l’ordre de 25 % pour l’investissement, 40 % pour le financement et 35 % pour le fonctionnement.
@@ -1242,14 +1242,14 @@ Conformément aux dispositions prévues par la loi, l’AFITF sera bénéficiair
 <!-- p. 46 -->
 <!-- entete-page: 46 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-<!-- tableau id=p046-t125 pages=46 unite="(en millions d’  euros)" -->
-| Autorisations d’engagement Crédits de paiement | 2014 et avant | 2015 | 2016 et après | Total |
-| --- | --- | --- | --- | --- |
-| Investissement | 823 | 0 | -46 | 777 |
-| + | 0 | 109 | 668 | 777 |
-| Fonctionnement | 64 0 | 132 197 | 1735 1735 | 1932 1932 |
-| Financement | 8 | 152 | 380 | 540 |
-| + | 0 | 160 | 380 | 540 |
+<!-- tableau id=p046-t125 pages=46 unite="(en millions d’  euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2014 et avant | 2015 | 2016 et après | Total |
+| --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 823 | 0 | -46 | 777 |
+| + | Crédits de paiement | 0 | 109 | 668 | 777 |
+| Fonctionnement |  | 64 0 | 132 197 | 1735 1735 | 1932 1932 |
+| Financement | Autorisations d’engagement | 8 | 152 | 380 | 540 |
+| + | Crédits de paiement | 0 | 160 | 380 | 540 |
 <!-- /tableau -->
 
 La décision de suspension de l'écotaxe prise par le Premier Ministre le 29 octobre 2013 s'est notamment traduite par la volonté de ne pas engager de paiements envers Ecomouv' tant que ne pourrait être précisée la suite à donner à ce projet et ce malgré l'achèvement conforme du dispositif qui peut être considéré comme atteint en mars 2014. Conscient de cet impératif politique, alors que la commission d'enquête du Sénat était en pleine activité, Ecomouv' a accepté cette demande de l'Etat, en proposant de contracter auprès de ses établissements de crédit un nouvel emprunt pour couvrir ses frais pendant l'année 2014. Cet aménagement du calendrier  permet à l'Etat de repousser au printemps 2015 le paiement des sommes dues en application du contrat de partenariat, suite à la finalisation du dispositif par Ecomouv. En 2014, les principaux éléments intervenus sont les suivants : Une commission d’enquête a été mise en place par le Sénat  » sur les modalités du montage juridique et financier et l’environnement du contrat retenu in fine pour la mise en œuvre de l’écotaxe poids lourds ». Dans son rapport publié le 28 mai 2014, la régularité de la procédure et du contrat a été de nouveau confirmée. Dans le même temps, une mission d’information de la conférence des présidents a été mise en place par l’Assemblée nationale. Elle a rendu son rapport le 14 mai 2014. La mission d’Information a en particulier mené un travail très approfondi d’analyse des dispositifs existants ailleurs en Europe et abouti aux mêmes conclusions que le ministère sur les techniques et les principes. Conformément aux recommandations de la commission d'enquête du Sénat, l'État a proposé à Ecomouv' d'élargir le champ des discussions et de solder définitivement dans le cadre de l'exécution du contrat les différends sur les retards et les surcoûts, mais surtout il a exigé une révision à la baisse du montant des indemnités de résiliation en cas d'abandon de la taxe avant la fin de l'année 2014, traduisant ainsi la part de responsabilité d'Ecomouv' dans les difficultés auxquelles le Gouvernement s'est retrouvé confronté. L'ensemble des engagements des parties a été signé le 20 juin 2014. Les engagements fermes prévus par le protocole correspondent aux coûts de la suspension, c’est-à-dire au montant des redevances dues en 2014 net des pénalités plus la participation de l’État aux frais financiers du portage. Ils correspondent à un total de 173,7 M€ HT qui se décompose de la manière suivante :
@@ -1288,16 +1288,15 @@ Par ailleurs, l’Etat finance seul, à partir de son budget propre ou au moyen 
 
 Outre le programme fonctionnel, les objectifs principaux de performance assignés au titulaire sont les suivants : - entretenir, maintenir et renouveler les ouvrages et les équipements de l’autoroute L2  afin d’assurer la disponibilité, la sécurité et la pérennité de l’infrastructure ; - respecter les engagements pris par l’Etat dans le cadre des procédures de déclaration d’utilité publique, notamment sur les enjeux de développement durable ; - faciliter l’exercice des missions de service public par l’exploitant.
 
-<!-- tableau id=p048-t330 pages=48 -->
-| (en millions d’ euros) | 2013 et années antérieures | 2014 | 2015 | 2016 | 2017 | 2018 et années postérieures | TOTAL |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement Crédits de paiement |  |  |  |  |  |  |  |
-| Investissement | 227 | 0 | 0 | 0 | 0 | 0 | 227 |
-| + | 0 | 1,4 | 4,9 | 12,9 | 11,6 | 196,2 | 227 |
-| Financement | 0 | 0 | 0 | 0,5 | 2,5 | 223 | 226 |
-| + | 0 | 0 | 0 | 0,5 | 2,5 | 223 | 226 |
-| Fonctionnement | 0 | 0 | 0 | 1,6 | 4 | 455,4 | 461 |
-| + | 0 | 0 | 0 | 1,6 | 4 | 455,4 | 461 |
+<!-- tableau id=p048-t330 pages=48 lignes="Autorisations d’engagement|Crédits de paiement" -->
+| (en millions d’ euros) |  | 2013 et années antérieures | 2014 | 2015 | 2016 | 2017 | 2018 et années postérieures | TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 227 | 0 | 0 | 0 | 0 | 0 | 227 |
+| + | Crédits de paiement | 0 | 1,4 | 4,9 | 12,9 | 11,6 | 196,2 | 227 |
+| Financement | Autorisations d’engagement | 0 | 0 | 0 | 0,5 | 2,5 | 223 | 226 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0,5 | 2,5 | 223 | 226 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 1,6 | 4 | 455,4 | 461 |
+| + | Crédits de paiement | 0 | 0 | 0 | 1,6 | 4 | 455,4 | 461 |
 <!-- /tableau -->
 
 La redevance annuelle moyenne hors révision est d’environ 22,6 millions d’euros hors taxes, à compter de la date de mise à disposition de l’ensemble des sections.

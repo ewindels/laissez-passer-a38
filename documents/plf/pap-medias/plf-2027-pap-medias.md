@@ -338,17 +338,17 @@ Globalement l’année 2027 devrait confirmer le mouvement de reconquête des pu
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p018-t239 pages=18 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 180 – Presse et médias | 347 729 711 | 363 312 610 |  | 363 312 610 | 363 312 610 |
-| + | 346 746 799 | 362 329 698 |  | 362 329 698 | 362 329 698 |
-| › Autres dépenses (Hors titre 2) | 347 729 711 | 363 312 610 |  | 363 312 610 | 363 312 610 |
-| + | 346 746 799 | 362 329 698 |  | 362 329 698 | 362 329 698 |
-| 334 – Livre et industries culturelles | 360 000 312 | 357 208 172 |  | 357 208 172 | 338 621 270 |
-| + | 343 435 994 | 340 643 854 |  | 340 643 854 | 350 196 403 |
-| › Autres dépenses (Hors titre 2) | 360 000 312 | 357 208 172 |  | 357 208 172 | 338 621 270 |
-| + | 343 435 994 | 340 643 854 |  | 340 643 854 | 350 196 403 |
+<!-- tableau id=p018-t239 pages=18 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 180 – Presse et médias | AE | 347 729 711 | 363 312 610 |  | 363 312 610 | 363 312 610 |
+| + | CP | 346 746 799 | 362 329 698 |  | 362 329 698 | 362 329 698 |
+| › Autres dépenses (Hors titre 2) | AE | 347 729 711 | 363 312 610 |  | 363 312 610 | 363 312 610 |
+| + | CP | 346 746 799 | 362 329 698 |  | 362 329 698 | 362 329 698 |
+| 334 – Livre et industries culturelles | AE | 360 000 312 | 357 208 172 |  | 357 208 172 | 338 621 270 |
+| + | CP | 343 435 994 | 340 643 854 |  | 340 643 854 | 350 196 403 |
+| › Autres dépenses (Hors titre 2) | AE | 360 000 312 | 357 208 172 |  | 357 208 172 | 338 621 270 |
+| + | CP | 343 435 994 | 340 643 854 |  | 340 643 854 | 350 196 403 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

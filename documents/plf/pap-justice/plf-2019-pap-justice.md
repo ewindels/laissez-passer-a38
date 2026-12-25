@@ -208,17 +208,17 @@ Conformément au décret n° 2017-1072 du 24 mai 2017, la garde des sceaux, mini
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p011-t467 pages=11 unite="(en millions d’euros)" -->
+<!-- tableau id=p011-t467 pages=11 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Exécution au 30 juin 2018 | 2019 |
-| --- | --- | --- |
-| Initiative 21 : Objectif 100 % des services publiques numérisés | 33 | 49 |
-| + | 20 | 97 |
-| › Plan de transformation numérique du ministère de la justice (Construire l’État de l’âge numérique) | 33 | 49 |
-| + | 20 | 97 |
-| Total | 33 | 49 |
-| + | 20 | 97 |
+| Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
+| --- | --- | --- | --- |
+| Initiative 21 : Objectif 100 % des services publiques numérisés | AE | 33 | 49 |
+| + | CP | 20 | 97 |
+| › Plan de transformation numérique du ministère de la justice (Construire l’État de l’âge numérique) | AE | 33 | 49 |
+| + | CP | 20 | 97 |
+| Total | AE | 33 | 49 |
+| + | CP | 20 | 97 |
 <!-- /tableau -->
 
 Le plan de transformation numérique du ministère de la justice a été initié en 2017 et comprend trois axes d’effort : adaptation du socle technique, développements applicatifs pour le service public numérique de la justice et conduite du changement.
@@ -2342,15 +2342,15 @@ S’agissant des coûts de fonctionnement et de financement, les sommes correspo
 
 Dans le cadre du contrat de partenariat relatif au tribunal de Paris, des modifications sont apparues nécessaires dans le courant de l’année 2016 pour des raisons de sécurité. L’ampleur de ces modifications induit un coût supérieur au montant du compte de réserve prévu à cet effet dans le cadre du contrat (9 M€). Le montant des modifications, hors compte de réserve, est évalué à 25 M€ et une affectation de ce montant a été effectuée à la fin de l’année 2016 pour permettre leur financement. Les modifications font l’objet de fiches modificatives ou de marchés séparés et les paiements afférents sont effectués mensuellement en fonction de l’avancement des travaux.
 
-<!-- tableau id=p065-t533 pages=65 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 889,5 | 0 | 0 | 0 | 0 | 0 | 889,5 |
-| + |  | 4,3 | 16,8 | 16,9 | 17,8 | 669,9 | 725,7 |
-| Fonctionnement |  | 3,5 | 22,4 | 24,5 | 25,2 | 860,2 | 935,8 |
-| + |  | 3,5 | 22,4 | 24,5 | 25,2 | 860,2 | 935,8 |
-| Financement |  | 8,8 | 33,9 | 33,8 | 32,8 | 535,4 | 644,7 |
-| + |  | 8,8 | 33,9 | 33,8 | 32,8 | 535,4 | 644,7 |
+<!-- tableau id=p065-t533 pages=65 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 889,5 | 0 | 0 | 0 | 0 | 0 | 889,5 |
+| + | Crédits de paiement |  | 4,3 | 16,8 | 16,9 | 17,8 | 669,9 | 725,7 |
+| Fonctionnement | Autorisations d’engagement |  | 3,5 | 22,4 | 24,5 | 25,2 | 860,2 | 935,8 |
+| + | Crédits de paiement |  | 3,5 | 22,4 | 24,5 | 25,2 | 860,2 | 935,8 |
+| Financement | Autorisations d’engagement |  | 8,8 | 33,9 | 33,8 | 32,8 | 535,4 | 644,7 |
+| + | Crédits de paiement |  | 8,8 | 33,9 | 33,8 | 32,8 | 535,4 | 644,7 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
@@ -2368,15 +2368,15 @@ Les versements de crédits de paiement sont intervenus à la suite de la remise 
 
 S’agissant des coûts de fonctionnement et de financement, l’échéancier de règlement prévu au contrat (autorisations d’engagement = crédits de paiement) porte les crédits 2018 à 1,4 M€ au titre du fonctionnement et 1,9 M€ au titre du financement et pour 2019 à 1,5 M€  au titre du fonctionnement et 1,9 M€ au titre du financement.
 
-<!-- tableau id=p066-t208 pages=66 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 39,9 | 0 | 0 | 0 |  |  | 39,9 |
-| + | 0,8 | 0,6 | 0,7 | 0,7 | 0,7 | 32,4 | 36 |
-| Fonctionnement | 1,9 | 1,4 | 1,4 | 1,5 | 1,5 | 44,4 | 52,1 |
-| + | 1,9 | 1,4 | 1,4 | 1,5 | 1,5 | 44,4 | 52,1 |
-| Financement | 2,8 | 2 | 1,9 | 1,9 | 1,9 | 24 | 34,4 |
-| + | 2,8 | 2 | 1,9 | 1,9 | 1,9 | 24 | 34,4 |
+<!-- tableau id=p066-t208 pages=66 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 39,9 | 0 | 0 | 0 |  |  | 39,9 |
+| + | Crédits de paiement | 0,8 | 0,6 | 0,7 | 0,7 | 0,7 | 32,4 | 36 |
+| Fonctionnement | Autorisations d’engagement | 1,9 | 1,4 | 1,4 | 1,5 | 1,5 | 44,4 | 52,1 |
+| + | Crédits de paiement | 1,9 | 1,4 | 1,4 | 1,5 | 1,5 | 44,4 | 52,1 |
+| Financement | Autorisations d’engagement | 2,8 | 2 | 1,9 | 1,9 | 1,9 | 24 | 34,4 |
+| + | Crédits de paiement | 2,8 | 2 | 1,9 | 1,9 | 1,9 | 24 | 34,4 |
 <!-- /tableau -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
@@ -4266,17 +4266,17 @@ Fin 2009, l’ensemble des autorisations d’engagement correspondant aux lots 1
 
 Les loyers ont commencé à être versés en 2009 pour les premiers sites des lots 1 et 2, et en 2011 pour le lot 3.
 
-<!-- tableau id=p116-t604 pages=116 unite="(en millions d’euros)" -->
+<!-- tableau id=p116-t604 pages=116 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 Pour 2019, une enveloppe de 101,5 M€ en AE=CP est prévue pour les loyers de titre 3 (fonctionnement et financement) et de 31,2 M€ en CP pour les loyers de titre 5 (investissement).
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 1 213,2 | 0 | 0 | 0 | 0 | 0 | 1 213,2 |
-| + | 220,7 | 37,5 | 34,1 | 34,1 | 34,1 | 852,7 | 1 213,2 |
-| Fonctionnement | 337,1 | 61 | 74,7 | 78,3 | 79,1 | 1 478,4 | 2 108,7 |
-| + | 337,1 | 61 | 74,7 | 78,3 | 79,1 | 1 478,4 | 2 108,7 |
-| Financement | 174,3 | 22,8 | 21,8 | 21,8 | 21,8 | 375,9 | 638,3 |
-| + | 174,3 | 22,8 | 21,8 | 21,8 | 21,8 | 375,9 | 638,3 |
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 1 213,2 | 0 | 0 | 0 | 0 | 0 | 1 213,2 |
+| + | Crédits de paiement | 220,7 | 37,5 | 34,1 | 34,1 | 34,1 | 852,7 | 1 213,2 |
+| Fonctionnement | Autorisations d’engagement | 337,1 | 61 | 74,7 | 78,3 | 79,1 | 1 478,4 | 2 108,7 |
+| + | Crédits de paiement | 337,1 | 61 | 74,7 | 78,3 | 79,1 | 1 478,4 | 2 108,7 |
+| Financement | Autorisations d’engagement | 174,3 | 22,8 | 21,8 | 21,8 | 21,8 | 375,9 | 638,3 |
+| + | Crédits de paiement | 174,3 | 22,8 | 21,8 | 21,8 | 21,8 | 375,9 | 638,3 |
 <!-- /tableau -->
 
 <!-- p. 117 -->
@@ -4318,17 +4318,17 @@ En 2014, 259,5 M€ ont été engagés lors de la signature d’un contrat PPP p
 
 Les loyers ont commencé à être versés en 2015 pour les premiers sites des lots A et B, et de la MAPLS (pour le seul quartier de semi-liberté). Les établissements des lots A et B ont atteint leur rythme normal de consommation en 2017 et la MAPLS monte en charge progressivement à partir de 2018.
 
-<!-- tableau id=p117-t614 pages=117 unite="(en millions d’euros)" -->
+<!-- tableau id=p117-t614 pages=117 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 Pour ces établissements, en 2019, une enveloppe de 41,7 M€ AE=CP est prévue pour les loyers du titre 3 (fonctionnement et financement) et de 23,1 M€ en CP pour les loyers du titre 5 (investissement).
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 531,3 | 0 | 0 | 0 | 0 | 0 | 531,3 |
-| + | 8,7 | 6,9 | 23,1 | 29,4 | 30,2 | 433,1 | 531,3 |
-| Fonctionnement | 25,4 | 20,9 | 26 | 33,4 | 33,5 | 609,3 | 748,4 |
-| + | 25,4 | 20,9 | 26 | 33,4 | 33,5 | 609,3 | 748,4 |
-| Financement | 20,4 | 14,4 | 15,7 | 22,1 | 21,3 | 289,3 | 383,3 |
-| + | 20,4 | 14,4 | 15,7 | 22,1 | 21,3 | 289,3 | 383,3 |
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 531,3 | 0 | 0 | 0 | 0 | 0 | 531,3 |
+| + | Crédits de paiement | 8,7 | 6,9 | 23,1 | 29,4 | 30,2 | 433,1 | 531,3 |
+| Fonctionnement | Autorisations d’engagement | 25,4 | 20,9 | 26 | 33,4 | 33,5 | 609,3 | 748,4 |
+| + | Crédits de paiement | 25,4 | 20,9 | 26 | 33,4 | 33,5 | 609,3 | 748,4 |
+| Financement | Autorisations d’engagement | 20,4 | 14,4 | 15,7 | 22,1 | 21,3 | 289,3 | 383,3 |
+| + | Crédits de paiement | 20,4 | 14,4 | 15,7 | 22,1 | 21,3 | 289,3 | 383,3 |
 <!-- /tableau -->
 
 <!-- p. 118 -->
@@ -8379,15 +8379,15 @@ Le ministère de la justice a acquis, sous la forme d'un crédit-bail immobilier
 
 Cette acquisition a permis la mise en œuvre du projet de regroupement des services centraux du ministère (secrétariat général, direction des services judiciaires, direction de l’administration pénitentiaire, direction de la protection judiciaire de la jeunesse) dans le parc du Millénaire à partir de septembre 2015, et la relocalisation des directions normatives (direction des affaires criminelles et des grâces, direction des affaires civiles et du sceau) sur le site historique place Vendôme.
 
-<!-- tableau id=p225-t535 pages=225 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| Financement | 207,9 | 0 | 7,6 | 0 | 0 | 0 | 215,5 |
-| + | 8,1 | 12,3 | 12,5 | 12,7 | 12,9 | 157 | 215,5 |
+<!-- tableau id=p225-t535 pages=225 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| Financement | Autorisations d’engagement | 207,9 | 0 | 7,6 | 0 | 0 | 0 | 215,5 |
+| + | Crédits de paiement | 8,1 | 12,3 | 12,5 | 12,7 | 12,9 | 157 | 215,5 |
 <!-- /tableau -->
 
 Le coût total d'acquisition du bâtiment est de 241,5 M€ et se décompose comme suit :

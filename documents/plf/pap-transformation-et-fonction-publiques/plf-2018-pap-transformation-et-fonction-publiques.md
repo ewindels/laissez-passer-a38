@@ -154,21 +154,21 @@ Plafonds de la mission (hors contribution de l’État au CAS pensions) (en mill
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p009-t455 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t455 pages=9 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Priorité / Action GPI AE CP | 2018 |
-| --- | --- |
-| Accélérer la transition écologique | 20 |
-| + | 20 |
-| › Rénovation des cités administratives (Transition écologique et énergique) | 20 |
-| + | 20 |
-| Construire l’État de l’âge numérique | 200 |
-| + | 0 |
-| › Fonds pour la transformation de l'action publique (Modernisation des administrations) | 200 |
-| + | 0 |
-| Total | 220 |
-| + | 20 |
+| Priorité / Action GPI |  | 2018 |
+| --- | --- | --- |
+| Accélérer la transition écologique | AE | 20 |
+| + | CP | 20 |
+| › Rénovation des cités administratives (Transition écologique et énergique) | AE | 20 |
+| + | CP | 20 |
+| Construire l’État de l’âge numérique | AE | 200 |
+| + | CP | 0 |
+| › Fonds pour la transformation de l'action publique (Modernisation des administrations) | AE | 200 |
+| + | CP | 0 |
+| Total | AE | 220 |
+| + | CP | 20 |
 <!-- /tableau -->
 
 L’ensemble des crédits de la mission « Action et transformation publiques » est labellisé au titre du Grand plan d’investissement. Les dépenses de rénovation des cités administratives permettront d’améliorer la performance énergétique de ces bâtiments, de réduire les dépenses consacrées aux dépenses d'entretien correctifs et de pouvoir développer une politique préventive d'entretien plus économique sur la durée et contribueront ainsi à diminuer la dépense publique sur le long terme. Les dépenses du fonds de transformation de l’action publique s’inscrivent totalement dans la logique du Grand plan d’investissement en permettant de moderniser l’action publique, de réduire structurellement la dépense publique, d’améliorer le potentiel de croissance du pays, et d’accélérer la transition énergétique.

@@ -88,17 +88,17 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p008-t249 pages=8 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 551 – Provision relative aux rémunérations publiques | 26 000 000 | 16 000 000 |  | 16 000 000 | 198 500 000 |
-| + | 26 000 000 | 16 000 000 |  | 16 000 000 | 198 500 000 |
-| › Dépenses de personnel (Titre 2) | 26 000 000 | 16 000 000 |  | 16 000 000 | 198 500 000 |
-| + | 26 000 000 | 16 000 000 |  | 16 000 000 | 198 500 000 |
-| 552 – Dépenses accidentelles et imprévisibles | 424 000 000 | 424 000 000 | 1 620 000 000 | 2 044 000 000 | 424 000 000 |
-| + | 124 000 000 | 124 000 000 | 1 620 000 000 | 1 744 000 000 | 124 000 000 |
-| › Autres dépenses (Hors titre 2) | 424 000 000 | 424 000 000 | 1 620 000 000 | 2 044 000 000 | 424 000 000 |
-| + | 124 000 000 | 124 000 000 | 1 620 000 000 | 1 744 000 000 | 124 000 000 |
+<!-- tableau id=p008-t249 pages=8 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 551 – Provision relative aux rémunérations publiques | AE | 26 000 000 | 16 000 000 |  | 16 000 000 | 198 500 000 |
+| + | CP | 26 000 000 | 16 000 000 |  | 16 000 000 | 198 500 000 |
+| › Dépenses de personnel (Titre 2) | AE | 26 000 000 | 16 000 000 |  | 16 000 000 | 198 500 000 |
+| + | CP | 26 000 000 | 16 000 000 |  | 16 000 000 | 198 500 000 |
+| 552 – Dépenses accidentelles et imprévisibles | AE | 424 000 000 | 424 000 000 | 1 620 000 000 | 2 044 000 000 | 424 000 000 |
+| + | CP | 124 000 000 | 124 000 000 | 1 620 000 000 | 1 744 000 000 | 124 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 424 000 000 | 424 000 000 | 1 620 000 000 | 2 044 000 000 | 424 000 000 |
+| + | CP | 124 000 000 | 124 000 000 | 1 620 000 000 | 1 744 000 000 | 124 000 000 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION

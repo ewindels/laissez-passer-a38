@@ -403,25 +403,25 @@ Concernant le secteur « Sport », les cinq orientations majeures précitées 
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p017-t249 pages=17 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 219 – Sport | 437 689 720 | 430 693 090 |  | 430 693 090 | 436 500 715 |
-| + | 434 727 165 | 427 730 535 |  | 427 730 535 | 435 605 276 |
-| › Dépenses de personnel (Titre 2) | 120 840 207 | 120 840 207 |  | 120 840 207 | 121 052 305 |
-| + | 120 840 207 | 120 840 207 |  | 120 840 207 | 121 052 305 |
-| › Autres dépenses (Hors titre 2) | 316 849 513 | 309 852 883 |  | 309 852 883 | 315 448 410 |
-| + | 313 886 958 | 306 890 328 |  | 306 890 328 | 314 552 971 |
-| 163 – Jeunesse et vie associative | 663 705 464 | 660 205 464 | 50 000 000 | 710 205 464 | 699 729 340 |
-| + | 663 705 464 | 660 205 464 | 50 000 000 | 710 205 464 | 699 729 340 |
-| › Dépenses de personnel (Titre 2) |  |  |  |  | 12 623 876 |
-| + |  |  |  |  | 12 623 876 |
-| › Autres dépenses (Hors titre 2) | 663 705 464 | 660 205 464 | 50 000 000 | 710 205 464 | 687 105 464 |
-| + | 663 705 464 | 660 205 464 | 50 000 000 | 710 205 464 | 687 105 464 |
-| 350 – Jeux olympiques et paralympiques 2024 | 321 700 000 | 321 700 000 |  | 321 700 000 | 354 700 000 |
-| + | 129 250 000 | 129 250 000 |  | 129 250 000 | 234 090 000 |
-| › Autres dépenses (Hors titre 2) | 321 700 000 | 321 700 000 |  | 321 700 000 | 354 700 000 |
-| + | 129 250 000 | 129 250 000 |  | 129 250 000 | 234 090 000 |
+<!-- tableau id=p017-t249 pages=17 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 219 – Sport | AE | 437 689 720 | 430 693 090 |  | 430 693 090 | 436 500 715 |
+| + | CP | 434 727 165 | 427 730 535 |  | 427 730 535 | 435 605 276 |
+| › Dépenses de personnel (Titre 2) | AE | 120 840 207 | 120 840 207 |  | 120 840 207 | 121 052 305 |
+| + | CP | 120 840 207 | 120 840 207 |  | 120 840 207 | 121 052 305 |
+| › Autres dépenses (Hors titre 2) | AE | 316 849 513 | 309 852 883 |  | 309 852 883 | 315 448 410 |
+| + | CP | 313 886 958 | 306 890 328 |  | 306 890 328 | 314 552 971 |
+| 163 – Jeunesse et vie associative | AE | 663 705 464 | 660 205 464 | 50 000 000 | 710 205 464 | 699 729 340 |
+| + | CP | 663 705 464 | 660 205 464 | 50 000 000 | 710 205 464 | 699 729 340 |
+| › Dépenses de personnel (Titre 2) | AE |  |  |  |  | 12 623 876 |
+| + | CP |  |  |  |  | 12 623 876 |
+| › Autres dépenses (Hors titre 2) | AE | 663 705 464 | 660 205 464 | 50 000 000 | 710 205 464 | 687 105 464 |
+| + | CP | 663 705 464 | 660 205 464 | 50 000 000 | 710 205 464 | 687 105 464 |
+| 350 – Jeux olympiques et paralympiques 2024 | AE | 321 700 000 | 321 700 000 |  | 321 700 000 | 354 700 000 |
+| + | CP | 129 250 000 | 129 250 000 |  | 129 250 000 | 234 090 000 |
+| › Autres dépenses (Hors titre 2) | AE | 321 700 000 | 321 700 000 |  | 321 700 000 | 354 700 000 |
+| + | CP | 129 250 000 | 129 250 000 |  | 129 250 000 | 234 090 000 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
@@ -1987,17 +1987,17 @@ Ce PPP, signé le 21 décembre 2006 par l’État et le groupement Sport Partena
 
 Le tableau ci-dessus présente un bilan de l’opération en termes de durée de contrat, d’investissement et de loyers moyens, le coût complet pour l’État étant estimé à 408 M€ (en euros courants) sur l’ensemble de la période. Le montant des loyers moyens indiqué correspond au coût annuel moyen, tous loyers confondus (L1 – investissement et financement, L2, L3 et L4 – fonctionnement).
 
-<!-- tableau id=p060-t619 pages=60 unite="(en millions d'euros)" -->
+<!-- tableau id=p060-t619 pages=60 unite="(en millions d'euros)" lignes=AE|CP -->
 Enfin, dans le tableau ci-dessous, qui présente la dépense complète par nature, il est à noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit.
 
-| AE CP | 2018 et années précédentes | 2019 | 2020 | 2021 | 2022 | 2023 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 93,36 | 1,25 | 0,50 | 0,00 | 0,00 | 0,00 | 95,11 |
-| + | 47,11 | 1,20 | 2,34 | 1,90 | 2,00 | 39,70 | 94,25 |
-| Fonctionnement | 87,99 | 8,86 | 9,22 | 9,22 | 9,22 | 154,00 | 278,51 |
-| + | 0,00 | 8,74 | 9,22 | 9,22 | 9,22 | 154,00 | 190,41 |
-| Financement | 30,57 | 2,53 | 2,45 | 2,37 | 2,30 | 20,40 | 60,62 |
-| + | 30,81 | 2,53 | 2,45 | 2,37 | 2,30 | 20,40 | 60,87 |
+|  |  | 2018 et années précédentes | 2019 | 2020 | 2021 | 2022 | 2023 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 93,36 | 1,25 | 0,50 | 0,00 | 0,00 | 0,00 | 95,11 |
+| + | CP | 47,11 | 1,20 | 2,34 | 1,90 | 2,00 | 39,70 | 94,25 |
+| Fonctionnement | AE | 87,99 | 8,86 | 9,22 | 9,22 | 9,22 | 154,00 | 278,51 |
+| + | CP | 0,00 | 8,74 | 9,22 | 9,22 | 9,22 | 154,00 | 190,41 |
+| Financement | AE | 30,57 | 2,53 | 2,45 | 2,37 | 2,30 | 20,40 | 60,62 |
+| + | CP | 30,81 | 2,53 | 2,45 | 2,37 | 2,30 | 20,40 | 60,87 |
 <!-- /tableau -->
 
 ### Périmètre et État d’avancement du projet

@@ -2045,25 +2045,23 @@ De plus, l’ENSTA Bretagne et l’ISAE bénéficieront en 2016 de dotations en 
 
 #### DE FILE
 
-<!-- tableau id=p061-t563 pages=61 -->
+<!-- tableau id=p061-t563 pages=61 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ENSTA Bretagne - Ecole nationale supérieure de |  | 165 | 49 |  |  |  |  |  |  |  |  |  |
-| + |  | 168 | 39 |  |  | 167 | 45 |  |  | 167 | 50 |  |
-| techniques avancées Bretagne |  |  |  |  |  |  |  |  |  |  |  |  |
-| ENSTA ParisTech - Ecole nationale supérieure de |  | 154 | 17 |  |  |  |  |  |  |  |  |  |
-| + |  | 158 | 21 |  |  | 162 | 14 |  |  | 162 | 14 |  |
-| techniques avancées ParisTech |  |  |  |  |  |  |  |  |  |  |  |  |
-| ISAE - Institut supérieur de l'aéronautique et de l'espace |  | 391 401 | 46 35 | 25 22 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 404 | 25 |  |  | 404 | 70 |  |
-| ONERA - Office national d'études et de recherches aérospatiales |  | 1 811 1 803 | 61 62 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 1 846 | 63 |  |  | 1 846 | 63 |  |
-| X - Ecole polytechnique |  | 948 962 | 228 202 | 18 16 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 2 521 | 210 | 16 |  | 2 521 | 272 |  |
-| Total ETP |  | 3 469 | 401 | 43 |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 3 492 | 359 | 38 |  | 5 100 | 357 | 16 |  | 5 100 | 469 |  |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSTA Bretagne - Ecole nationale supérieure de techniques avancées Bretagne | ETP |  | 165 | 49 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 168 | 39 |  |  | 167 | 45 |  |  | 167 | 50 |  |
+| ENSTA ParisTech - Ecole nationale supérieure de techniques avancées ParisTech | ETP |  | 154 | 17 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 158 | 21 |  |  | 162 | 14 |  |  | 162 | 14 |  |
+| ISAE - Institut supérieur de l'aéronautique et de l'espace | ETP |  | 391 401 | 46 35 | 25 22 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 404 | 25 |  |  | 404 | 70 |  |
+| ONERA - Office national d'études et de recherches aérospatiales | ETP |  | 1 811 1 803 | 61 62 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 1 846 | 63 |  |  | 1 846 | 63 |  |
+| X - Ecole polytechnique | ETP |  | 948 962 | 228 202 | 18 16 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 2 521 | 210 | 16 |  | 2 521 | 272 |  |
+| Total ETP |  |  | 3 469 | 401 | 43 |  |  |  |  |  |  |  |  |
+| Total ETPT |  |  | 3 492 | 359 | 38 |  | 5 100 | 357 | 16 |  | 5 100 | 469 |  |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014.
@@ -11356,24 +11354,23 @@ Les subventions pour charges de service public sont destinées au CEA (6,8 M€)
 
 #### DE FILE
 
-<!-- tableau id=p310-t463 pages=310 -->
+<!-- tableau id=p310-t463 pages=310 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ECPAD - Etablissement de communication et de production |  | 264 | 0 |  |  |  |  |  |  |  |  |  |
-| + |  | 262 | 0 |  |  | 279 | 0 |  |  | 279 | 0 | 0 |
-| › audiovisuelle de la défense |  |  |  |  |  |  |  |  |  |  |  |  |
-| Musée de l'air et de l'espace |  | 99 97 | 9 9 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 101 | 7 |  |  | 101 | 7 | 0 |
-| Musée de l'armée |  | 156 155 | 21 21 | 12 12 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  | 8 | 162 | 13 | 13 |  | 162 | 15 | 15 |
-| Musée national de la marine |  | 97 95 | 13 11 | 2 2 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 103 | 1 | 1 |  | 103 | 2 | 2 |
-| SHOM - Service hydrographique et océanographique de la marine |  | 486 492 | 26 28 | 9 10 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 491 | 25 | 9 |  | 491 | 25 | 3 |
-| Total ETP |  | 1 102 | 69 | 23 |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 1 101 | 69 | 24 | 8 | 1 136 | 46 | 23 |  | 1 136 | 49 | 20 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ECPAD - Etablissement de communication et de production audiovisuelle de la défense | ETP |  | 264 | 0 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 262 | 0 |  |  | 279 | 0 |  |  | 279 | 0 | 0 |
+| Musée de l'air et de l'espace | ETP |  | 99 97 | 9 9 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 101 | 7 |  |  | 101 | 7 | 0 |
+| Musée de l'armée | ETP |  | 156 155 | 21 21 | 12 12 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  | 8 | 162 | 13 | 13 |  | 162 | 15 | 15 |
+| Musée national de la marine | ETP |  | 97 95 | 13 11 | 2 2 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 103 | 1 | 1 |  | 103 | 2 | 2 |
+| SHOM - Service hydrographique et océanographique de la marine | ETP |  | 486 492 | 26 28 | 9 10 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 491 | 25 | 9 |  | 491 | 25 | 3 |
+| Total ETP |  |  | 1 102 | 69 | 23 |  |  |  |  |  |  |  |  |
+| Total ETPT |  |  | 1 101 | 69 | 24 | 8 | 1 136 | 46 | 23 |  | 1 136 | 49 | 20 |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014.

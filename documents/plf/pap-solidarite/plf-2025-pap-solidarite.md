@@ -355,29 +355,29 @@ Indicateur 2.1 : Coût moyen des mesures de protection exercées par les service
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p016-t169 pages=16 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 304 – Inclusion sociale et protection des personnes | 13 843 907 889 | 14 283 897 514 |  | 14 283 897 514 | 14 261 751 831 |
-| + | 13 845 069 223 | 14 285 058 848 |  | 14 285 058 848 | 14 262 913 165 |
-| › Dépenses de personnel (Titre 2) | 3 400 000 | 3 400 000 |  | 3 400 000 | 3 400 000 |
-| + | 3 400 000 | 3 400 000 |  | 3 400 000 | 3 400 000 |
-| › Autres dépenses (Hors titre 2) | 13 840 507 889 | 14 280 497 514 |  | 14 280 497 514 | 14 258 351 831 |
-| + | 13 841 669 223 | 14 281 658 848 |  | 14 281 658 848 | 14 259 513 165 |
-| 157 – Handicap et dépendance | 15 381 767 027 | 15 381 767 027 |  | 15 381 767 027 | 16 030 371 412 |
-| + | 15 381 767 027 | 15 381 767 027 |  | 15 381 767 027 | 16 025 571 412 |
-| › Autres dépenses (Hors titre 2) | 15 381 767 027 | 15 381 767 027 |  | 15 381 767 027 | 16 030 371 412 |
-| + | 15 381 767 027 | 15 381 767 027 |  | 15 381 767 027 | 16 025 571 412 |
-| 137 – Égalité entre les femmes et les hommes | 62 980 135 | 77 408 682 |  | 77 408 682 | 85 116 767 |
-| + | 62 980 135 | 77 408 682 |  | 77 408 682 | 85 116 767 |
-| › Autres dépenses (Hors titre 2) | 62 980 135 | 77 408 682 |  | 77 408 682 | 85 116 767 |
-| + | 62 980 135 | 77 408 682 |  | 77 408 682 | 85 116 767 |
-| 124 – Conduite et soutien des politiques sanitaires et sociales | 1 255 086 137 |  |  |  |  |
-| + | 1 351 814 934 |  |  |  |  |
-| › Dépenses de personnel (Titre 2) | 448 036 197 |  |  |  |  |
-| + | 448 036 197 |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 807 049 940 |  |  |  |  |
-| + | 903 778 737 |  |  |  |  |
+<!-- tableau id=p016-t169 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 304 – Inclusion sociale et protection des personnes | AE | 13 843 907 889 | 14 283 897 514 |  | 14 283 897 514 | 14 261 751 831 |
+| + | CP | 13 845 069 223 | 14 285 058 848 |  | 14 285 058 848 | 14 262 913 165 |
+| › Dépenses de personnel (Titre 2) | AE | 3 400 000 | 3 400 000 |  | 3 400 000 | 3 400 000 |
+| + | CP | 3 400 000 | 3 400 000 |  | 3 400 000 | 3 400 000 |
+| › Autres dépenses (Hors titre 2) | AE | 13 840 507 889 | 14 280 497 514 |  | 14 280 497 514 | 14 258 351 831 |
+| + | CP | 13 841 669 223 | 14 281 658 848 |  | 14 281 658 848 | 14 259 513 165 |
+| 157 – Handicap et dépendance | AE | 15 381 767 027 | 15 381 767 027 |  | 15 381 767 027 | 16 030 371 412 |
+| + | CP | 15 381 767 027 | 15 381 767 027 |  | 15 381 767 027 | 16 025 571 412 |
+| › Autres dépenses (Hors titre 2) | AE | 15 381 767 027 | 15 381 767 027 |  | 15 381 767 027 | 16 030 371 412 |
+| + | CP | 15 381 767 027 | 15 381 767 027 |  | 15 381 767 027 | 16 025 571 412 |
+| 137 – Égalité entre les femmes et les hommes | AE | 62 980 135 | 77 408 682 |  | 77 408 682 | 85 116 767 |
+| + | CP | 62 980 135 | 77 408 682 |  | 77 408 682 | 85 116 767 |
+| › Autres dépenses (Hors titre 2) | AE | 62 980 135 | 77 408 682 |  | 77 408 682 | 85 116 767 |
+| + | CP | 62 980 135 | 77 408 682 |  | 77 408 682 | 85 116 767 |
+| 124 – Conduite et soutien des politiques sanitaires et sociales | AE | 1 255 086 137 |  |  |  |  |
+| + | CP | 1 351 814 934 |  |  |  |  |
+| › Dépenses de personnel (Titre 2) | AE | 448 036 197 |  |  |  |  |
+| + | CP | 448 036 197 |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 807 049 940 |  |  |  |  |
+| + | CP | 903 778 737 |  |  |  |  |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

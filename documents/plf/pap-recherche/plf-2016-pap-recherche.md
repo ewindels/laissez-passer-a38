@@ -2282,15 +2282,15 @@ Le contrat de partenariat portant sur la rénovation, l’exploitation et la mai
 
 La vétusté des installations du zoo, créé en 1931, a conduit à sa fermeture en 2008 et a imposé une profonde rénovation avec la conception et la réalisation d’un ensemble de cinq biozones. Le contrat, d’un montant de 136 M€ HT, est principalement financé par les ressources issues de l’exploitation du parc, l’État étant intervenu pour un montant forfaitaire de 30 M€, soldé en 2013. Après une période de travaux démarrée en septembre 2011, le parc zoologique est à nouveau en exploitation depuis 2014.
 
-<!-- tableau id=p078-t543 pages=78 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30 | 0 |  | 0 | 0 | 0 | 30 |
-| + |  | 7 | 18 | 5 |  |  | 30 |
-| Fonctionnement |  | 0 | 0 | 0 | 0 | 0 | 0 |
-| + |  | 0 |  |  |  |  | 0 |
-| Financement |  |  | 0 | 0 | 0 | 0 | 0 |
-| + |  | 0 |  |  |  |  | 0 |
+<!-- tableau id=p078-t543 pages=78 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 30 | 0 |  | 0 | 0 | 0 | 30 |
+| + | Crédits de paiement |  | 7 | 18 | 5 |  |  | 30 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Crédits de paiement |  | 0 |  |  |  |  | 0 |
+| Financement | Autorisations d’engagement |  |  | 0 | 0 | 0 | 0 | 0 |
+| + | Crédits de paiement |  | 0 |  |  |  |  | 0 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / UNIVERSITE DE TOULOUSE-LE-MIRAIL (TOULOUSE II)
@@ -7503,53 +7503,46 @@ Note : une partie des crédits ouverts sur l’action 1 du programme 172 est ins
 
 ### DE FILE
 
-<!-- tableau id=p224-t499 pages=224-225 -->
+<!-- tableau id=p224-t499 pages=224-225 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Académie des technologies |  | 7 7 | 2 2 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 9 |  |  |  | 9 |  |  |
-| ANR - Agence nationale de la recherche |  | 207 205 | 12 13 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 213 | 15 |  |  | 213 | 16 |  |
-| BRGM - Bureau de recherches géologiques et minières |  | 898 907 | 48 55 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 921 | 66 |  |  | 921 | 57 |  |
-| › CEA - Commissariat à l'énergie atomique et aux énergies |  | 11 326 | 1 926 |  |  |  |  |  |  |  |  |  |
-| + |  | 11 326 | 1 946 |  |  | 16 160 | 1 963 |  |  | 16 160 | 1 976 |  |
-| › alternatives |  |  |  |  |  |  |  |  |  |  |  |  |
-| › CIRAD - Centre de coopération internationale en recherche |  | 1 646 | 87 |  |  |  |  |  |  |  |  |  |
-| + |  | 1 663 | 80 |  |  | 1 779 | 81 |  |  | 1 779 | 96 |  |
-| › agronomique pour le développement |  |  |  |  |  |  |  |  |  |  |  |  |
-| CNRS - Centre national de la recherche scientifique |  | 25 621 25 464 | 6 831 8 055 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 28 624 | 7 353 |  |  | 28 624 | 7 353 |  |
-| Génopole |  | 45 44 | 6 5 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 50 | 2 |  |  | 50 | 5 |  |
-| › IFREMER - Institut français de recherche pour l'exploitation de la |  | 1 245 | 233 |  |  |  |  |  |  |  |  |  |
-| + |  | 1 497 | 234 |  |  | 1 332 | 282 |  |  | 1 332 | 282 |  |
-| › mer |  |  |  |  |  |  |  |  |  |  |  |  |
-| IHEST - Institut des Hautes |  | 10 | 0 |  |  |  |  |  |  |  |  |  |
-| Etudes pour la Science et la |  | 10 |  |  |  | 10 |  |  |  | 10 |  |  |
-| Technologie |  |  |  |  |  |  |  |  |  |  |  |  |
-| › INED - Institut national d'études démographiques |  | 192 186 | 46 41 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 208 | 44 |  |  | 208 | 44 |  |
-| ›› INRA - Institut national de la recherche agronomique |  | 8 707 8 695 | 1 152 1 175 |  |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 10 000 | 898 |  |  | 9 999 | 1 189 |  |
-| ›› INRIA - Institut national de recherche en informatique et en |  | 1 638 | 867 |  |  |  |  |  |  |  |  |  |
-| + |  | 1 664 | 850 |  |  | 1 793 | 861 |  |  | 1 793 | 861 |  |
-| ›› automatique |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› INSERM - Institut national de la santé et de la recherche |  | 5 807 | 2 250 |  |  |  |  |  |  |  |  |  |
-| + |  | 5 766 | 2 208 |  |  | 6 242 | 2 248 |  |  | 6 242 | 2 248 |  |
-| ›› médicale |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› IPEV - Institut polaire français Paul-Emile Victor |  | 13 13 | 117 80 |  |  |  |  |  |  |  |  |  |
-| ›› |  |  |  |  |  | 15 | 82 |  |  | 15 | 82 |  |
-| ›› IRD - Institut de recherche pour le développement |  | 1 826 1 854 | 160 150 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 2 120 | 140 |  |  | 2 120 | 165 |  |
-| ›› IRSTEA - Institut national de recherche en sciences et |  | 943 | 284 |  |  |  |  |  |  |  |  |  |
-| + |  | 962 | 291 |  |  | 1 047 | 244 |  |  | 1 047 | 244 |  |
-| ›› technologies pour l'environnement et l'agriculture |  |  |  |  |  |  |  |  |  |  |  |  |
-| ›› (ex-CEMAGREF) |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total ETP |  | 60 131 | 14 021 |  |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 60 263 | 15 185 |  |  | 70 523 | 14 279 |  |  | 70 522 | 14 618 |  |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Académie des technologies | ETP |  | 7 7 | 2 2 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 9 |  |  |  | 9 |  |  |
+| ANR - Agence nationale de la recherche | ETP |  | 207 205 | 12 13 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 213 | 15 |  |  | 213 | 16 |  |
+| BRGM - Bureau de recherches géologiques et minières | ETP |  | 898 907 | 48 55 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 921 | 66 |  |  | 921 | 57 |  |
+| › CEA - Commissariat à l'énergie atomique et aux énergies alternatives | ETP |  | 11 326 | 1 926 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 11 326 | 1 946 |  |  | 16 160 | 1 963 |  |  | 16 160 | 1 976 |  |
+| › CIRAD - Centre de coopération internationale en recherche agronomique pour le développement | ETP |  | 1 646 | 87 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 1 663 | 80 |  |  | 1 779 | 81 |  |  | 1 779 | 96 |  |
+| CNRS - Centre national de la recherche scientifique | ETP |  | 25 621 25 464 | 6 831 8 055 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 28 624 | 7 353 |  |  | 28 624 | 7 353 |  |
+| Génopole | ETP |  | 45 44 | 6 5 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 50 | 2 |  |  | 50 | 5 |  |
+| › IFREMER - Institut français de recherche pour l'exploitation de la mer | ETP |  | 1 245 | 233 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 1 497 | 234 |  |  | 1 332 | 282 |  |  | 1 332 | 282 |  |
+| IHEST - Institut des Hautes |  |  | 10 | 0 |  |  |  |  |  |  |  |  |  |
+| Etudes pour la Science et la |  |  | 10 |  |  |  | 10 |  |  |  | 10 |  |  |
+| Technologie |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › INED - Institut national d'études démographiques | ETP |  | 192 186 | 46 41 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 208 | 44 |  |  | 208 | 44 |  |
+| ›› INRA - Institut national de la recherche agronomique | ETP |  | 8 707 8 695 | 1 152 1 175 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 10 000 | 898 |  |  | 9 999 | 1 189 |  |
+| ›› INRIA - Institut national de recherche en informatique et en automatique | ETP |  | 1 638 | 867 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 1 664 | 850 |  |  | 1 793 | 861 |  |  | 1 793 | 861 |  |
+| ›› INSERM - Institut national de la santé et de la recherche médicale | ETP |  | 5 807 | 2 250 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 5 766 | 2 208 |  |  | 6 242 | 2 248 |  |  | 6 242 | 2 248 |  |
+| ›› IPEV - Institut polaire français Paul-Emile Victor | ETP |  | 13 13 | 117 80 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 15 | 82 |  |  | 15 | 82 |  |
+| ›› IRD - Institut de recherche pour le développement | ETP |  | 1 826 1 854 | 160 150 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 2 120 | 140 |  |  | 2 120 | 165 |  |
+| ›› IRSTEA - Institut national de recherche en sciences et technologies pour l'environnement et l'agriculture (ex-CEMAGREF) | ETP |  | 943 | 284 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 962 | 291 |  |  | 1 047 | 244 |  |  | 1 047 | 244 |  |
+| Total ETP |  |  | 60 131 | 14 021 |  |  |  |  |  |  |  |  |  |
+| Total ETPT |  |  | 60 263 | 15 185 |  |  | 70 523 | 14 279 |  |  | 70 522 | 14 618 |  |
 <!-- /tableau -->
 
 <!-- p. 225 -->
@@ -14701,22 +14694,21 @@ Ce programme contribue également au financement de l’École nationale supéri
 
 ### DE FILE
 
-<!-- tableau id=p412-t516 pages=412 -->
+<!-- tableau id=p412-t516 pages=412 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ecoles des mines |  | 823 825 | 171 177 |  |  |  |  |  |  |  |  |  |
-| + | 951 |  |  |  | 966 | 829 | 195 |  | 958 | 829 | 190 | 5 |
-| GENES - Groupement des écoles nationales d’économie et |  | 60 | 22 |  |  |  |  |  |  |  |  |  |
-| + | 242 | 60 | 21 |  | 282 | 60 | 27 | 0 | 280 | 60 | 31 |  |
-| statistique |  |  |  |  |  |  |  |  |  |  |  |  |
-| Institut Mines-Télécom |  | 1 081 1 059 | 496 490 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  | 0 | 1 085 | 608 |  |  | 1 069 | 560 | 35 |
-| LNE - Laboratoire national de métrologie et d'essais |  | 290 292 | 477 473 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 290 | 484 |  |  | 285 | 484 | 19 |
-| Total ETP |  | 2 254 | 1 166 |  |  |  |  |  |  |  |  |  |
-| Total ETPT | 1 193 | 2 236 | 1 161 |  | 1 248 | 2 264 | 1 314 | 0 | 1 238 | 2 243 | 1 265 | 59 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecoles des mines | ETP |  | 823 825 | 171 177 |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 951 |  |  |  | 966 | 829 | 195 |  | 958 | 829 | 190 | 5 |
+| GENES - Groupement des écoles nationales d’économie et statistique | ETP |  | 60 | 22 |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 242 | 60 | 21 |  | 282 | 60 | 27 | 0 | 280 | 60 | 31 |  |
+| Institut Mines-Télécom | ETP |  | 1 081 1 059 | 496 490 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  | 0 | 1 085 | 608 |  |  | 1 069 | 560 | 35 |
+| LNE - Laboratoire national de métrologie et d'essais | ETP |  | 290 292 | 477 473 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 290 | 484 |  |  | 285 | 484 | 19 |
+| Total ETP |  |  | 2 254 | 1 166 |  |  |  |  |  |  |  |  |  |
+| Total ETPT |  | 1 193 | 2 236 | 1 161 |  | 1 248 | 2 264 | 1 314 | 0 | 1 238 | 2 243 | 1 265 | 59 |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
@@ -17812,18 +17804,17 @@ Le programme 142 finance également l’INRA et l’IRSTEA dont il n’est pas c
 
 ### DE FILE
 
-<!-- tableau id=p499-t426 pages=499 -->
+<!-- tableau id=p499-t426 pages=499 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Associations de coordination technique agricole et des |  |  | 46 |  |  |  |  |  |  |  |  |  |
-| + |  |  | 46 |  | 0 |  | 45 |  | 0 |  | 46 |  |
-| industries agroalimentaires |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ecoles d'enseignement supérieur agricole et vétérinaire |  | 1 074 | 283 |  |  |  |  |  |  |  |  |  |
-| + | 2 672 |  |  |  | 2 695 | 1 215 | 313 | 11 | 2 744 | 1 215 | 328 | 11 |
-| Total ETP |  | 1 074 | 329 |  |  |  |  |  |  |  |  |  |
-| Total ETPT | 2 672 |  | 46 |  | 2 695 | 1 215 | 358 | 11 | 2 744 | 1 215 | 374 | 11 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Associations de coordination technique agricole et des industries agroalimentaires | ETP |  |  | 46 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  | 46 |  | 0 |  | 45 |  | 0 |  | 46 |  |
+| Ecoles d'enseignement supérieur agricole et vétérinaire | ETP |  | 1 074 | 283 |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 2 672 |  |  |  | 2 695 | 1 215 | 313 | 11 | 2 744 | 1 215 | 328 | 11 |
+| Total ETP |  |  | 1 074 | 329 |  |  |  |  |  |  |  |  |  |
+| Total ETPT |  | 2 672 |  | 46 |  | 2 695 | 1 215 | 358 | 11 | 2 744 | 1 215 | 374 | 11 |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.

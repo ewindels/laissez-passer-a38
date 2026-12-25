@@ -4012,14 +4012,13 @@ En 2010, un surcoût lié à l’état de pollution des terres à excaver du cha
 
 Après les phases d’études et de chantier, en cours, le contrat aura une durée de 28 années d’exploitation au cours desquelles sera versée une rémunération annuelle de 5 M€ TTC pour un montant cumulé de 140 M€ TTC.
 
-<!-- tableau id=p097-t508 pages=97 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2009 › Prévision | 2009 › Consommation | 2010 › Prévision | 2010 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  |  | 53 | 54 | 4 | 4 |
-| + |  |  |  |  | 1 | 1 |
-| Fonctionnement |  |  | 1 | 1 |  |  |
-| + |  |  | 1 | 1 |  |  |
-| Financement |  |  |  |  |  |  |
+<!-- tableau id=p097-t508 pages=97 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2009 › Prévision | 2009 › Consommation | 2010 › Prévision | 2010 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  |  | 53 | 54 | 4 | 4 |
+| + | Crédits de paiement |  |  |  |  | 1 | 1 |
+| Fonctionnement Financement | Autorisations d’engagement |  |  | 1 | 1 |  |  |
+| + | Crédits de paiement |  |  | 1 | 1 |  |  |
 <!-- /tableau -->
 
 ##### CONTRAT DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
@@ -13249,37 +13248,37 @@ AE et verser 44,100 M€ en CP en 2009), - et le transfert spécifique relevant 
 
 ##### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p329-t164 pages=329 unite="(en milliers d’euros)" -->
+<!-- tableau id=p329-t164 pages=329 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| (01) Energie | 347 067 | 215 917 |  | 134 425 | 697 409 |
-| + | 339 159 | 161 454 |  | 151 387 | 652 000 |
-| (02) Technologies pour l’information et la santé | 216 112 | 148 944 |  | 64 751 | 429 807 |
-| + | 217 832 | 139 646 |  | 84 222 | 441 700 |
-| (03) programme NRBC et lutte contre le terrorisme | 5 295 | 5 172 |  | 593 | 11 060 |
-| + | 4 532 | 5 037 |  | 1 831 | 11 400 |
-| (04) Très grands équipements d’accueil | 16 757 | 88 534 |  | 5 942 | 111 233 |
-| + | 17 329 | 85 086 |  | 8 585 | 111 000 |
-| (05) Enseignement | 26 411 | 4 670 |  | 767 | 31 848 |
-| + | 26 302 | 3 901 |  | 297 | 30 500 |
-| (06) Plan de relance: programme "Nanno-Innov" |  |  |  | 37 898 | 37 898 |
-| + |  | 7 848 |  | 27 252 | 35 100 |
-| (07) Programme défense exécutés au civil | 10 685 | -11 710 |  | 479 | -546 |
-| + | 11 625 | -13 516 |  | 1 691 | -200 |
-| (08) Projet ITER |  |  | 61 900 |  | 61 900 |
-| + |  |  | 45 200 |  | 45 200 |
-| (09) Soutien général : patrimoine | 22 728 | 71 296 |  | 20 824 | 114 848 |
-| + | 21 593 | 86 674 |  | 14 833 | 123 100 |
-| (10) Soutien général : frais de structure | 251 034 | 114 082 |  | 1 775 | 366 891 |
-| + | 251 175 | 105 258 |  | 6 667 | 363 100 |
-| (11) Soutien général : comptes centraux | 19 066 | 72 906 |  | -923 | 91 049 |
-| + | 21 664 | 37 061 |  | -425 | 58 300 |
-| (12) Démantèlement - Assainissement | 60 345 | 511 389 |  | 61 569 | 633 303 |
-| + | 62 589 | 475 251 |  | 57 060 | 594 900 |
-| Total des crédits prévus | 975 500 | 1 221 200 | 61 900 | 328 100 | 2 586 700 |
-| Total des crédits consommés | 973 800 | 1 093 700 | 45 200 | 353 400 | 2 466 100 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| (01) Energie | Prévision | 347 067 | 215 917 |  | 134 425 | 697 409 |
+| + | Consommation | 339 159 | 161 454 |  | 151 387 | 652 000 |
+| (02) Technologies pour l’information et la santé | Prévision | 216 112 | 148 944 |  | 64 751 | 429 807 |
+| + | Consommation | 217 832 | 139 646 |  | 84 222 | 441 700 |
+| (03) programme NRBC et lutte contre le terrorisme | Prévision | 5 295 | 5 172 |  | 593 | 11 060 |
+| + | Consommation | 4 532 | 5 037 |  | 1 831 | 11 400 |
+| (04) Très grands équipements d’accueil | Prévision | 16 757 | 88 534 |  | 5 942 | 111 233 |
+| + | Consommation | 17 329 | 85 086 |  | 8 585 | 111 000 |
+| (05) Enseignement | Prévision | 26 411 | 4 670 |  | 767 | 31 848 |
+| + | Consommation | 26 302 | 3 901 |  | 297 | 30 500 |
+| (06) Plan de relance: programme "Nanno-Innov" | Prévision |  |  |  | 37 898 | 37 898 |
+| + | Consommation |  | 7 848 |  | 27 252 | 35 100 |
+| (07) Programme défense exécutés au civil | Prévision | 10 685 | -11 710 |  | 479 | -546 |
+| + | Consommation | 11 625 | -13 516 |  | 1 691 | -200 |
+| (08) Projet ITER | Prévision |  |  | 61 900 |  | 61 900 |
+| + | Consommation |  |  | 45 200 |  | 45 200 |
+| (09) Soutien général : patrimoine | Prévision | 22 728 | 71 296 |  | 20 824 | 114 848 |
+| + | Consommation | 21 593 | 86 674 |  | 14 833 | 123 100 |
+| (10) Soutien général : frais de structure | Prévision | 251 034 | 114 082 |  | 1 775 | 366 891 |
+| + | Consommation | 251 175 | 105 258 |  | 6 667 | 363 100 |
+| (11) Soutien général : comptes centraux | Prévision | 19 066 | 72 906 |  | -923 | 91 049 |
+| + | Consommation | 21 664 | 37 061 |  | -425 | 58 300 |
+| (12) Démantèlement - Assainissement | Prévision | 60 345 | 511 389 |  | 61 569 | 633 303 |
+| + | Consommation | 62 589 | 475 251 |  | 57 060 | 594 900 |
+| Total des crédits prévus |  | 975 500 | 1 221 200 | 61 900 | 328 100 | 2 586 700 |
+| Total des crédits consommés |  | 973 800 | 1 093 700 | 45 200 | 353 400 | 2 466 100 |
 <!-- /tableau -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

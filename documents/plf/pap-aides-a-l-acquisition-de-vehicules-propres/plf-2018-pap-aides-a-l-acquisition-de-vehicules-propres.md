@@ -126,17 +126,17 @@ Le programme 792 « Contribution au financement de l'attribution d'aides au retr
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p009-t487 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t487 pages=9 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Priorité / Action GPI AE CP | 2018 |
-| --- | --- |
-| Accélérer la transition écologique | 127 |
-| + | 127 |
-| › Mettre en place une prime à la conversion automobile (Transition écologique et énergique) | 127 |
-| + | 127 |
-| Total | 127 |
-| + | 127 |
+| Priorité / Action GPI |  | 2018 |
+| --- | --- | --- |
+| Accélérer la transition écologique | AE | 127 |
+| + | CP | 127 |
+| › Mettre en place une prime à la conversion automobile (Transition écologique et énergique) | AE | 127 |
+| + | CP | 127 |
+| Total | AE | 127 |
+| + | CP | 127 |
 <!-- /tableau -->
 
 ### Le secteur des transports est responsable du tiers des émissions de gaz à effet de serre et de polluants atmosphériques (oxydes d'azote, particules…)

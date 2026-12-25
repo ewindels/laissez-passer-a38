@@ -366,32 +366,32 @@ Il est fait l’hypothèse que l’enveloppe d’avance de 15 M€ destinée aux
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p014-t249 pages=14 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
-| + | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
-| communautaires de la politique agricole commune |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
-| + | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
-| 823 – Avances à des organismes distincts de l'État et gérant des services publics | 254 000 000 | 375 000 000 |  | 375 000 000 | 317 400 000 |
-| + | 254 000 000 | 358 000 000 |  | 358 000 000 | 334 400 000 |
-| › Autres dépenses (Hors titre 2) | 254 000 000 | 375 000 000 |  | 375 000 000 | 317 400 000 |
-| + | 254 000 000 | 358 000 000 |  | 358 000 000 | 334 400 000 |
-| 824 – Avances à des services de l'État | 760 575 233 | 1 060 575 233 | 200 000 000 | 1 260 575 233 | 707 000 000 |
-| + | 760 575 233 | 1 060 575 233 | 200 000 000 | 1 260 575 233 | 707 000 000 |
-| › Autres dépenses (Hors titre 2) | 760 575 233 | 1 060 575 233 | 200 000 000 | 1 260 575 233 | 707 000 000 |
-| + | 760 575 233 | 1 060 575 233 | 200 000 000 | 1 260 575 233 | 707 000 000 |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| + | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| + | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| 826 – Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de |  | 250 000 000 |  | 250 000 000 |  |
-| + |  | 250 000 000 |  | 250 000 000 |  |
-| sûreté-sécurité |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) |  | 250 000 000 |  | 250 000 000 |  |
-| + |  | 250 000 000 |  | 250 000 000 |  |
+<!-- tableau id=p014-t249 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | AE | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
+| + | CP | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
+| communautaires de la politique agricole commune |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
+| + | CP | 10 000 000 000 | 10 000 000 000 |  | 10 000 000 000 | 10 000 000 000 |
+| 823 – Avances à des organismes distincts de l'État et gérant des services publics | AE | 254 000 000 | 375 000 000 |  | 375 000 000 | 317 400 000 |
+| + | CP | 254 000 000 | 358 000 000 |  | 358 000 000 | 334 400 000 |
+| › Autres dépenses (Hors titre 2) | AE | 254 000 000 | 375 000 000 |  | 375 000 000 | 317 400 000 |
+| + | CP | 254 000 000 | 358 000 000 |  | 358 000 000 | 334 400 000 |
+| 824 – Avances à des services de l'État | AE | 760 575 233 | 1 060 575 233 | 200 000 000 | 1 260 575 233 | 707 000 000 |
+| + | CP | 760 575 233 | 1 060 575 233 | 200 000 000 | 1 260 575 233 | 707 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 760 575 233 | 1 060 575 233 | 200 000 000 | 1 260 575 233 | 707 000 000 |
+| + | CP | 760 575 233 | 1 060 575 233 | 200 000 000 | 1 260 575 233 | 707 000 000 |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et | AE | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + | CP | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + | CP | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| 826 – Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de | AE |  | 250 000 000 |  | 250 000 000 |  |
+| + | CP |  | 250 000 000 |  | 250 000 000 |  |
+| sûreté-sécurité |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE |  | 250 000 000 |  | 250 000 000 |  |
+| + | CP |  | 250 000 000 |  | 250 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->

@@ -6699,19 +6699,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p185-t418 pages=185 unite="(en milliers d'euros)" -->
+<!-- tableau id=p185-t418 pages=185 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accompagner et faire vivre le réseau | 0 | 35 245 | 36 027 | 112 330 | 112 330 | 7 | 7 | 147 582 | 148 364 |
-| + | 77 | 26 740 | 30 242 | 105 619 | 93 339 | 18 | 18 | 132 454 | 123 675 |
-| Excellence éducative | 844 488 | 61 609 | 59 565 | 0 | 0 | 2 750 | 2 750 | 908 847 | 906 803 |
-| + | 839 960 | 55 484 | 57 387 | 0 | 0 | 2 258 | 2 292 | 897 701 | 899 639 |
-| Modernisation (support et immobilier) | 19 985 | 86 261 | 87 125 | 0 | 0 | 48 409 | 48 288 | 154 655 | 155 398 |
-| + | 20 361 | 96 984 | 84 363 | 0 | 0 | 29 262 | 29 934 | 146 606 | 134 658 |
-| Total | 864 474 | 183 115 | 182 717 | 112 330 | 112 330 | 51 165 | 51 044 | 1 211 084 | 1 210 565 |
-| + | 860 397 | 179 208 | 171 992 | 105 619 | 93 339 | 31 538 | 32 244 | 1 176 761 | 1 157 971 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accompagner et faire vivre le réseau | Budget initial | 0 | 35 245 | 36 027 | 112 330 | 112 330 | 7 | 7 | 147 582 | 148 364 |
+| + | Compte financier * | 77 | 26 740 | 30 242 | 105 619 | 93 339 | 18 | 18 | 132 454 | 123 675 |
+| Excellence éducative | Budget initial | 844 488 | 61 609 | 59 565 | 0 | 0 | 2 750 | 2 750 | 908 847 | 906 803 |
+| + | Compte financier * | 839 960 | 55 484 | 57 387 | 0 | 0 | 2 258 | 2 292 | 897 701 | 899 639 |
+| Modernisation (support et immobilier) | Budget initial | 19 985 | 86 261 | 87 125 | 0 | 0 | 48 409 | 48 288 | 154 655 | 155 398 |
+| + | Compte financier * | 20 361 | 96 984 | 84 363 | 0 | 0 | 29 262 | 29 934 | 146 606 | 134 658 |
+| Total | Budget initial | 864 474 | 183 115 | 182 717 | 112 330 | 112 330 | 51 165 | 51 044 | 1 211 084 | 1 210 565 |
+| + | Compte financier * | 860 397 | 179 208 | 171 992 | 105 619 | 93 339 | 31 538 | 32 244 | 1 176 761 | 1 157 971 |
 
 * Voté
 <!-- /tableau -->
@@ -6985,26 +6985,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p192-t424 pages=192 unite="(en milliers d'euros)" -->
+<!-- tableau id=p192-t424 pages=192 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accueil des étudiants et des chercheurs | 1 224 | 1 438 | 1 435 | 0 | 0 | 0 | 350 | 2 662 | 3 010 |
-| + | 782 | 1 386 | 1 354 | 0 | 0 | 8 | 0 | 2 176 | 2 136 |
-| étrangers |  |  |  |  |  |  |  |  |  |
-| Gestion des programmes de | 6 261 | 690 | 653 | 0 | 0 | 500 | 400 | 7 451 | 7 315 |
-| + | 6 050 | 550 | 620 | 0 | 0 | 509 | 577 | 7 110 | 7 247 |
-| mobilité internationale |  |  |  |  |  |  |  |  |  |
-| Relations extérieures et institutionnelles | 1 274 | 1 647 | 1 645 | 0 | 0 | 0 | 0 | 2 921 | 2 919 |
-| + | 1 215 | 1 345 | 1 663 | 0 | 0 | 0 | 0 | 2 560 | 2 878 |
-| Supports | 6 405 | 2 865 | 2 851 | 0 | 0 | 810 | 633 | 10 080 | 9 889 |
-| + | 6 210 | 2 971 | 3 267 | 0 | 0 | 348 | 378 | 9 528 | 9 854 |
-| Valorisation et promotion à l'étranger | 1 559 | 2 879 | 2 745 | 0 | 0 | 5 | 4 | 4 442 | 4 308 |
-| + | 1 347 | 2 658 | 2 351 | 0 | 0 | 13 | 83 | 4 018 | 3 780 |
-| du système d'enseignement supérieur |  |  |  |  |  |  |  |  |  |
-| Total | 16 723 | 9 519 | 9 330 | 0 | 0 | 1 315 | 1 387 | 27 556 | 27 440 |
-| + | 15 603 | 8 910 | 9 255 | 0 | 0 | 878 | 1 037 | 25 391 | 25 895 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accueil des étudiants et des chercheurs étrangers | Budget initial | 1 224 | 1 438 | 1 435 | 0 | 0 | 0 | 350 | 2 662 | 3 010 |
+| + | Compte financier * | 782 | 1 386 | 1 354 | 0 | 0 | 8 | 0 | 2 176 | 2 136 |
+| Gestion des programmes de mobilité internationale | Budget initial | 6 261 | 690 | 653 | 0 | 0 | 500 | 400 | 7 451 | 7 315 |
+| + | Compte financier * | 6 050 | 550 | 620 | 0 | 0 | 509 | 577 | 7 110 | 7 247 |
+| Relations extérieures et institutionnelles | Budget initial | 1 274 | 1 647 | 1 645 | 0 | 0 | 0 | 0 | 2 921 | 2 919 |
+| + | Compte financier * | 1 215 | 1 345 | 1 663 | 0 | 0 | 0 | 0 | 2 560 | 2 878 |
+| Supports | Budget initial | 6 405 | 2 865 | 2 851 | 0 | 0 | 810 | 633 | 10 080 | 9 889 |
+| + | Compte financier * | 6 210 | 2 971 | 3 267 | 0 | 0 | 348 | 378 | 9 528 | 9 854 |
+| Valorisation et promotion à l'étranger du système d'enseignement supérieur | Budget initial | 1 559 | 2 879 | 2 745 | 0 | 0 | 5 | 4 | 4 442 | 4 308 |
+| + | Compte financier * | 1 347 | 2 658 | 2 351 | 0 | 0 | 13 | 83 | 4 018 | 3 780 |
+| Total | Budget initial | 16 723 | 9 519 | 9 330 | 0 | 0 | 1 315 | 1 387 | 27 556 | 27 440 |
+| + | Compte financier * | 15 603 | 8 910 | 9 255 | 0 | 0 | 878 | 1 037 | 25 391 | 25 895 |
 
 * Voté
 <!-- /tableau -->
@@ -7225,19 +7222,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p198-t424 pages=198 unite="(en milliers d'euros)" -->
+<!-- tableau id=p198-t424 pages=198 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accompagnement, conseil et expertise | 0 | 4 041 | 3 233 | 0 | 0 | 150 | 120 | 4 191 | 3 353 |
-| + | 138 | 3 484 | 3 584 | 0 | 0 | 233 | 228 | 3 855 | 3 949 |
-| Promotion, Diffusion, | 903 | 19 382 | 17 365 | 0 | 0 | 565 | 452 | 20 850 | 18 721 |
-| Coopération | 979 | 21 994 | 24 161 | 0 | 14 | 1 237 | 835 | 24 211 | 25 989 |
-| Structure | 12 937 | 1 791 | 1 848 | 0 | 0 | 130 | 130 | 14 858 | 14 915 |
-| + | 12 815 | 1 820 | 1 852 | 0 | 0 | 102 | 142 | 14 737 | 14 808 |
-| Total | 13 840 | 25 214 | 22 446 | 0 | 0 | 845 | 702 | 39 899 | 36 989 |
-| + | 13 932 | 27 298 | 29 596 | 0 | 14 | 1 573 | 1 205 | 42 802 | 44 747 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accompagnement, conseil et expertise | Budget initial | 0 | 4 041 | 3 233 | 0 | 0 | 150 | 120 | 4 191 | 3 353 |
+| + | Compte financier * | 138 | 3 484 | 3 584 | 0 | 0 | 233 | 228 | 3 855 | 3 949 |
+| Promotion, Diffusion, |  | 903 | 19 382 | 17 365 | 0 | 0 | 565 | 452 | 20 850 | 18 721 |
+| Coopération |  | 979 | 21 994 | 24 161 | 0 | 14 | 1 237 | 835 | 24 211 | 25 989 |
+| Structure | Budget initial | 12 937 | 1 791 | 1 848 | 0 | 0 | 130 | 130 | 14 858 | 14 915 |
+| + | Compte financier * | 12 815 | 1 820 | 1 852 | 0 | 0 | 102 | 142 | 14 737 | 14 808 |
+| Total | Budget initial | 13 840 | 25 214 | 22 446 | 0 | 0 | 845 | 702 | 39 899 | 36 989 |
+| + | Compte financier * | 13 932 | 27 298 | 29 596 | 0 | 14 | 1 573 | 1 205 | 42 802 | 44 747 |
 
 * Voté
 <!-- /tableau -->

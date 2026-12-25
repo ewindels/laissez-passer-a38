@@ -360,17 +360,17 @@ Les modalités de la péréquation régionale ont été revues à compter de 202
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
-<!-- tableau id=p015-t250 pages=15 -->
-| Programme ou type de dépense AE CP | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | 4 324 256 165 | 4 657 399 513 | 121 000 000 | 4 778 399 513 | 4 029 138 260 |
-| + | 4 001 341 273 | 4 113 334 621 | 121 000 000 | 4 234 334 621 | 4 073 306 730 |
-| › Autres dépenses (Hors titre 2) | 4 324 256 165 | 4 657 399 513 | 121 000 000 | 4 778 399 513 | 4 029 138 260 |
-| + | 4 001 341 273 | 4 113 334 621 | 121 000 000 | 4 234 334 621 | 4 073 306 730 |
-| 122 – Concours spécifiques et administration | 259 086 134 | 259 296 260 | 5 108 032 | 264 404 292 | 251 703 409 |
-| + | 235 366 750 | 235 576 876 | 5 108 032 | 240 684 908 | 295 601 191 |
-| › Autres dépenses (Hors titre 2) | 259 086 134 | 259 296 260 | 5 108 032 | 264 404 292 | 251 703 409 |
-| + | 235 366 750 | 235 576 876 | 5 108 032 | 240 684 908 | 295 601 191 |
+<!-- tableau id=p015-t250 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | AE | 4 324 256 165 | 4 657 399 513 | 121 000 000 | 4 778 399 513 | 4 029 138 260 |
+| + | CP | 4 001 341 273 | 4 113 334 621 | 121 000 000 | 4 234 334 621 | 4 073 306 730 |
+| › Autres dépenses (Hors titre 2) | AE | 4 324 256 165 | 4 657 399 513 | 121 000 000 | 4 778 399 513 | 4 029 138 260 |
+| + | CP | 4 001 341 273 | 4 113 334 621 | 121 000 000 | 4 234 334 621 | 4 073 306 730 |
+| 122 – Concours spécifiques et administration | AE | 259 086 134 | 259 296 260 | 5 108 032 | 264 404 292 | 251 703 409 |
+| + | CP | 235 366 750 | 235 576 876 | 5 108 032 | 240 684 908 | 295 601 191 |
+| › Autres dépenses (Hors titre 2) | AE | 259 086 134 | 259 296 260 | 5 108 032 | 264 404 292 | 251 703 409 |
+| + | CP | 235 366 750 | 235 576 876 | 5 108 032 | 240 684 908 | 295 601 191 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

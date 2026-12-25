@@ -1795,15 +1795,15 @@ Coût détaillé par nature (en millions d’euros)
 
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant de 15,5 M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011. La convention cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
-<!-- tableau id=p053-t650 pages=53 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 8 | 0 | 0 | 0 |  |  | 8 |
-| + | 0,3 | 1,1 | 0,1 | 0,1 | 0,1 | 7,2 | 9 |
-| Fonctionnement | 1 | 0 | 0 | 0 |  |  | 1 |
-| + | 0,3 | 0 | 0 | 0 | 0 | 0,6 | 1 |
-| Financement | 8 | 0 | 0 | 0 |  |  | 8 |
-| + | 1,4 | 0,3 | 0,3 | 0,3 | 0,3 | 5,6 | 8 |
+<!-- tableau id=p053-t650 pages=53 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 8 | 0 | 0 | 0 |  |  | 8 |
+| + | Crédits de paiement | 0,3 | 1,1 | 0,1 | 0,1 | 0,1 | 7,2 | 9 |
+| Fonctionnement | Autorisations d’engagement | 1 | 0 | 0 | 0 |  |  | 1 |
+| + | Crédits de paiement | 0,3 | 0 | 0 | 0 | 0 | 0,6 | 1 |
+| Financement | Autorisations d’engagement | 8 | 0 | 0 | 0 |  |  | 8 |
+| + | Crédits de paiement | 1,4 | 0,3 | 0,3 | 0,3 | 0,3 | 5,6 | 8 |
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -1813,32 +1813,32 @@ L’opération de Sélestat concerne la construction d’un hôtel de police pou
 
 L’opération de Saint Louis correspond a la construction d’un hôtel de police pour 65 agents. Cet immeuble de 1 700 m²de surface hors œuvre nette, pour un montant total de 11 M€, a été livre le 1ermars 2011.
 
-<!-- tableau id=p054-t224 pages=54 unite="(en millions d’euros)" -->
+<!-- tableau id=p054-t224 pages=54 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 La convention cadre a été signée en 2007 et la LOA est conclue jusqu’en 2041.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 5 | 0 | 0 | 0 |  |  | 5 |
-| + | 0,3 | 0,1 | 0,1 | 0,1 | 0,1 | 4,4 | 5 |
-| Fonctionnement | 1,8 | 0 | 0 | 0 |  |  | 1,8 |
-| + | 0,3 | 0,1 | 0,1 | 0,1 | 0,1 | 1,3 | 1,8 |
-| Financement | 5 | 0 | 0 | 0 |  |  | 5 |
-| + | 1,2 | 0,2 | 0,2 | 0,2 | 0,2 | 2,9 | 5 |
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 5 | 0 | 0 | 0 |  |  | 5 |
+| + | Crédits de paiement | 0,3 | 0,1 | 0,1 | 0,1 | 0,1 | 4,4 | 5 |
+| Fonctionnement | Autorisations d’engagement | 1,8 | 0 | 0 | 0 |  |  | 1,8 |
+| + | Crédits de paiement | 0,3 | 0,1 | 0,1 | 0,1 | 0,1 | 1,3 | 1,8 |
+| Financement | Autorisations d’engagement | 5 | 0 | 0 | 0 |  |  | 5 |
+| + | Crédits de paiement | 1,2 | 0,2 | 0,2 | 0,2 | 0,2 | 2,9 | 5 |
 <!-- /tableau -->
 
 ### AOT-LOA / MEAUX
 
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique, pour 257 agents, et d’un cantonnement de CRS de 155 chambres. Les bâtiments, d’un coût global de 61,7 M€ TTC, de plus de 8 810 m² de surface hors œuvre nette (SHON), ont été livrés en septembre 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p054-t425 pages=54 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 33,9 | 0 | 0 | 0 |  |  | 33,9 |
-| + | 9,2 | 1,7 | 1,8 | 1,9 | 2 | 17,2 | 33,8 |
-| Fonctionnement | 5,4 | 0,8 | 0,8 | 0,8 | 0,8 | 5,3 | 14 |
-| + | 5,4 | 0,8 | 0,8 | 0,8 | 0,8 | 5,3 | 14 |
-| Financement | 9,1 | 1 | 0,9 | 0,8 | 0,7 | 2,6 | 15,1 |
-| + | 9,1 | 1 | 0,9 | 0,8 | 0,7 | 2,6 | 15,1 |
+<!-- tableau id=p054-t425 pages=54 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 33,9 | 0 | 0 | 0 |  |  | 33,9 |
+| + | Crédits de paiement | 9,2 | 1,7 | 1,8 | 1,9 | 2 | 17,2 | 33,8 |
+| Fonctionnement | Autorisations d’engagement | 5,4 | 0,8 | 0,8 | 0,8 | 0,8 | 5,3 | 14 |
+| + | Crédits de paiement | 5,4 | 0,8 | 0,8 | 0,8 | 0,8 | 5,3 | 14 |
+| Financement | Autorisations d’engagement | 9,1 | 1 | 0,9 | 0,8 | 0,7 | 2,6 | 15,1 |
+| + | Crédits de paiement | 9,1 | 1 | 0,9 | 0,8 | 0,7 | 2,6 | 15,1 |
 <!-- /tableau -->
 
 ### AOT-LOA / MONTEREAU, CHÂTEAU-THIERRY, VOIRON ET MEYZIEU
@@ -1854,45 +1854,45 @@ L’opération de Meyzieu concerne la construction d’un commissariat de police
 <!-- p. 55 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 55 -->
 
-<!-- tableau id=p055-t125 pages=55 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 42,4 | 0 | 0 | 0 |  |  | 42,4 |
-| + | 11,4 | 2 | 2 | 2,2 | 2,2 | 22,5 | 42,4 |
-| Fonctionnement | 4 | 0,6 | 0,6 | 0,6 | 0,5 | 4,1 | 10,4 |
-| + | 4 | 0,6 | 0,6 | 0,6 | 0,5 | 4,1 | 10,4 |
-| Financement | 7,3 | 1,1 | 1 | 1 | 1 | 4,5 | 15,8 |
-| + | 7,3 | 1,1 | 1 | 1 | 1 | 4,5 | 15,8 |
+<!-- tableau id=p055-t125 pages=55 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 42,4 | 0 | 0 | 0 |  |  | 42,4 |
+| + | Crédits de paiement | 11,4 | 2 | 2 | 2,2 | 2,2 | 22,5 | 42,4 |
+| Fonctionnement | Autorisations d’engagement | 4 | 0,6 | 0,6 | 0,6 | 0,5 | 4,1 | 10,4 |
+| + | Crédits de paiement | 4 | 0,6 | 0,6 | 0,6 | 0,5 | 4,1 | 10,4 |
+| Financement | Autorisations d’engagement | 7,3 | 1,1 | 1 | 1 | 1 | 4,5 | 15,8 |
+| + | Crédits de paiement | 7,3 | 1,1 | 1 | 1 | 1 | 4,5 | 15,8 |
 <!-- /tableau -->
 
 ### AOT-LOA / SAINT-CYR AU MONT-D'OR
 
 L’opération de Saint-Cyr au Mont-d’Or, d’une surface totale de 1 962 m² de SHON, comprend 50 chambres pour la partie résidence, 2 salles de 30 places (modulables) et un amphithéâtre de 50 places pour la partie formation. Le coût global est de 14,5 M€ TTC La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p055-t351 pages=55 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 8,5 | 0 | 0 | 0 |  |  | 8,5 |
-| + | 2,8 | 0,3 | 0,3 | 0,4 | 0,4 | 4,3 | 8,5 |
-| Fonctionnement | 0,8 | 0,1 | 0,1 | 0,1 | 0,1 | 1,1 | 2,4 |
-| + | 0,8 | 0,1 | 0,1 | 0,1 | 0,1 | 1,1 | 2,4 |
-| Financement | 2,3 | 0,2 | 0,2 | 0,2 | 0,2 | 0,4 | 3,6 |
-| + | 2,3 | 0,2 | 0,2 | 0,2 | 0,2 | 0,4 | 3,6 |
+<!-- tableau id=p055-t351 pages=55 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 8,5 | 0 | 0 | 0 |  |  | 8,5 |
+| + | Crédits de paiement | 2,8 | 0,3 | 0,3 | 0,4 | 0,4 | 4,3 | 8,5 |
+| Fonctionnement | Autorisations d’engagement | 0,8 | 0,1 | 0,1 | 0,1 | 0,1 | 1,1 | 2,4 |
+| + | Crédits de paiement | 0,8 | 0,1 | 0,1 | 0,1 | 0,1 | 1,1 | 2,4 |
+| Financement | Autorisations d’engagement | 2,3 | 0,2 | 0,2 | 0,2 | 0,2 | 0,4 | 3,6 |
+| + | Crédits de paiement | 2,3 | 0,2 | 0,2 | 0,2 | 0,2 | 0,4 | 3,6 |
 <!-- /tableau -->
 
 ### AOT-LOA / MULHOUSE
 
 L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8.383 m 2 de surface hors œuvre nette (SHON) a été effectuée le 3 octobre 2011. La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
-<!-- tableau id=p055-t578 pages=55 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 24 | 0 | 0 | 0 |  |  | 24 |
-| + | 1,3 | 0,4 | 0,3 | 0,4 | 0,4 | 21,2 | 24 |
-| Fonctionnement | 12 | 0 | 0 | 0 |  |  | 12 |
-| + | 0,9 | 0,2 | 0,2 | 0,2 | 0,2 | 10,4 | 12 |
-| Financement | 40,5 | 0 | 0 | 0 |  |  | 40,5 |
-| + | 4,9 | 1,3 | 1,3 | 1,3 | 1,3 | 30,5 | 40,5 |
+<!-- tableau id=p055-t578 pages=55 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 24 | 0 | 0 | 0 |  |  | 24 |
+| + | Crédits de paiement | 1,3 | 0,4 | 0,3 | 0,4 | 0,4 | 21,2 | 24 |
+| Fonctionnement | Autorisations d’engagement | 12 | 0 | 0 | 0 |  |  | 12 |
+| + | Crédits de paiement | 0,9 | 0,2 | 0,2 | 0,2 | 0,2 | 10,4 | 12 |
+| Financement | Autorisations d’engagement | 40,5 | 0 | 0 | 0 |  |  | 40,5 |
+| + | Crédits de paiement | 4,9 | 1,3 | 1,3 | 1,3 | 1,3 | 30,5 | 40,5 |
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -4438,15 +4438,15 @@ Modification du contrat : le contrat n’a pas été modifié depuis sa signatur
 <!-- p. 118 -->
 <!-- entete-page: 118 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-<!-- tableau id=p118-t125 pages=118 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34,7 | 0 | 0 | 0 | 0 | 0 | 34,7 |
-| + | 0,4 | 0,2 | 0,3 | 0,4 | 0,4 | 32,9 | 34,7 |
-| Fonctionnement | 3,6 | 0,6 | 0,6 | 0,6 | 0,6 | 15,2 | 21,3 |
-| + | 3,6 | 0,6 | 0,6 | 0,6 | 0,6 | 15,2 | 21,3 |
-| Financement | 9,2 | 1,5 | 1,5 | 1,5 | 1,5 | 19,7 | 35 |
-| + | 9,2 | 1,5 | 1,5 | 1,5 | 1,5 | 19,7 | 35 |
+<!-- tableau id=p118-t125 pages=118 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 34,7 | 0 | 0 | 0 | 0 | 0 | 34,7 |
+| + | Crédits de paiement | 0,4 | 0,2 | 0,3 | 0,4 | 0,4 | 32,9 | 34,7 |
+| Fonctionnement | Autorisations d’engagement | 3,6 | 0,6 | 0,6 | 0,6 | 0,6 | 15,2 | 21,3 |
+| + | Crédits de paiement | 3,6 | 0,6 | 0,6 | 0,6 | 0,6 | 15,2 | 21,3 |
+| Financement | Autorisations d’engagement | 9,2 | 1,5 | 1,5 | 1,5 | 1,5 | 19,7 | 35 |
+| + | Crédits de paiement | 9,2 | 1,5 | 1,5 | 1,5 | 1,5 | 19,7 | 35 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -4463,17 +4463,17 @@ Mise à disposition du bien immobilier : 8 janvier 2010.
 
 Partenaire : DEXIA
 
-<!-- tableau id=p118-t468 pages=118 unite="(en millions d’euros)" -->
+<!-- tableau id=p118-t468 pages=118 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 31,6 | 0 | 0 | 0 | 0 | 0 | 31,6 |
-| + | 3,6 | 0,7 | 0,7 | 0,7 | 0,8 | 25,1 | 31,6 |
-| Fonctionnement | 5,4 | 0,2 | 0,2 | 0,2 | 0,2 | 6,3 | 12,5 |
-| + | 1,4 | 0,5 | 0,4 | 0,4 | 0,4 | 9,3 | 12,5 |
-| Financement | 7,6 | 1,2 | 1,2 | 1,1 | 1,1 | 12,3 | 24,5 |
-| + | 7,6 | 1,2 | 1,2 | 1,1 | 1,1 | 12,3 | 24,5 |
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 31,6 | 0 | 0 | 0 | 0 | 0 | 31,6 |
+| + | Crédits de paiement | 3,6 | 0,7 | 0,7 | 0,7 | 0,8 | 25,1 | 31,6 |
+| Fonctionnement | Autorisations d’engagement | 5,4 | 0,2 | 0,2 | 0,2 | 0,2 | 6,3 | 12,5 |
+| + | Crédits de paiement | 1,4 | 0,5 | 0,4 | 0,4 | 0,4 | 9,3 | 12,5 |
+| Financement | Autorisations d’engagement | 7,6 | 1,2 | 1,2 | 1,1 | 1,1 | 12,3 | 24,5 |
+| + | Crédits de paiement | 7,6 | 1,2 | 1,2 | 1,1 | 1,1 | 12,3 | 24,5 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE CAEN – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -4495,15 +4495,15 @@ Modification du contrat : le contrat n’a pas été modifié depuis sa signatur
 <!-- p. 119 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 119 -->
 
-<!-- tableau id=p119-t137 pages=119 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 58,7 | 0 | 0 | 0 | 0 | 0 | 58,7 |
-| + | 5,2 | 1,3 | 1,3 | 1,4 | 1,4 | 48,1 | 58,7 |
-| Fonctionnement | 12,4 | 0,6 | 0,7 | 0,7 | 0,7 | 23,3 | 38,4 |
-| + | 4,2 | 1 | 1 | 1 | 1 | 30 | 38,3 |
-| Financement | 10 | 2,1 | 2,1 | 2 | 1,9 | 24,1 | 42,2 |
-| + | 10 | 2,1 | 2,1 | 2 | 1,9 | 24,1 | 42,2 |
+<!-- tableau id=p119-t137 pages=119 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 58,7 | 0 | 0 | 0 | 0 | 0 | 58,7 |
+| + | Crédits de paiement | 5,2 | 1,3 | 1,3 | 1,4 | 1,4 | 48,1 | 58,7 |
+| Fonctionnement | Autorisations d’engagement | 12,4 | 0,6 | 0,7 | 0,7 | 0,7 | 23,3 | 38,4 |
+| + | Crédits de paiement | 4,2 | 1 | 1 | 1 | 1 | 30 | 38,3 |
+| Financement | Autorisations d’engagement | 10 | 2,1 | 2,1 | 2 | 1,9 | 24,1 | 42,2 |
+| + | Crédits de paiement | 10 | 2,1 | 2,1 | 2 | 1,9 | 24,1 | 42,2 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE SATHONAY-CAMP - CONSTRUCTION DU PÔLE REGIONAL LYONNAIS DE LA GENDARMERIE
@@ -4520,17 +4520,17 @@ Mise à disposition du bien immobilier : 27 juillet 2012.
 
 Partenaire : Sathonay Camp Services SAS
 
-<!-- tableau id=p119-t529 pages=119 unite="(en millions d’euros)" -->
+<!-- tableau id=p119-t529 pages=119 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 176,3 | 0 | 0 | 0 | 0 | 0 | 176,3 |
-| + | 10,6 | 3,5 | 3,7 | 3,8 | 4 | 150,7 | 176,3 |
-| Fonctionnement | 34,8 | 1,2 | 1,2 | 1,2 | 1,2 | 64 | 103,7 |
-| + | 8,6 | 2,7 | 2,8 | 2,8 | 2,9 | 83,9 | 103,7 |
-| Financement | 23 | 6,8 | 6,6 | 6,5 | 6,3 | 84,2 | 133,4 |
-| + | 23 | 6,8 | 6,6 | 6,5 | 6,3 | 84,2 | 133,4 |
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 176,3 | 0 | 0 | 0 | 0 | 0 | 176,3 |
+| + | Crédits de paiement | 10,6 | 3,5 | 3,7 | 3,8 | 4 | 150,7 | 176,3 |
+| Fonctionnement | Autorisations d’engagement | 34,8 | 1,2 | 1,2 | 1,2 | 1,2 | 64 | 103,7 |
+| + | Crédits de paiement | 8,6 | 2,7 | 2,8 | 2,8 | 2,9 | 83,9 | 103,7 |
+| Financement | Autorisations d’engagement | 23 | 6,8 | 6,6 | 6,5 | 6,3 | 84,2 | 133,4 |
+| + | Crédits de paiement | 23 | 6,8 | 6,6 | 6,5 | 6,3 | 84,2 | 133,4 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE MULHOUSE - CONSTRUCTION D'UNE CASERNE DE GENDARMERIE
@@ -4552,15 +4552,15 @@ Partenaire : SAS Auréa
 
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-<!-- tableau id=p120-t250 pages=120 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 20,4 | 0 | 0 | 0 | 0 | 0 | 20,4 |
-| + | 1,2 | 0,4 | 0,4 | 0,4 | 0,4 | 17,5 | 20,4 |
-| Fonctionnement | 1,9 | 0,5 | 0,5 | 0,5 | 0,6 | 15,2 | 19,3 |
-| + | 1,9 | 0,5 | 0,5 | 0,5 | 0,6 | 15,2 | 19,3 |
-| Financement | 3,8 | 1 | 1 | 0,9 | 0,9 | 12,7 | 20,3 |
-| + | 3,8 | 1 | 1 | 0,9 | 0,9 | 12,7 | 20,3 |
+<!-- tableau id=p120-t250 pages=120 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 20,4 | 0 | 0 | 0 | 0 | 0 | 20,4 |
+| + | Crédits de paiement | 1,2 | 0,4 | 0,4 | 0,4 | 0,4 | 17,5 | 20,4 |
+| Fonctionnement | Autorisations d’engagement | 1,9 | 0,5 | 0,5 | 0,5 | 0,6 | 15,2 | 19,3 |
+| + | Crédits de paiement | 1,9 | 0,5 | 0,5 | 0,5 | 0,6 | 15,2 | 19,3 |
+| Financement | Autorisations d’engagement | 3,8 | 1 | 1 | 0,9 | 0,9 | 12,7 | 20,3 |
+| + | Crédits de paiement | 3,8 | 1 | 1 | 0,9 | 0,9 | 12,7 | 20,3 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE LA VALETTE DU VAR – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -4579,15 +4579,15 @@ Partenaire : SA HLM ERILIA
 
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-<!-- tableau id=p120-t662 pages=120 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 44,8 | 0 | 0 | 0 | 0 | 0 | 44,8 |
-| + | 0,2 | 0,9 | 1 | 0,8 | 0,8 | 41,1 | 44,8 |
-| Fonctionnement | 0,6 | 0,9 | 1 | 1 | 1,1 | 41,2 | 45,8 |
-| + | 0,6 | 0,9 | 1 | 1 | 1,1 | 41,2 | 45,8 |
-| Financement | 0,4 | 1,5 | 1,8 | 2 | 1,9 | 29,3 | 36,9 |
-| + | 0,4 | 1,5 | 1,8 | 2 | 1,9 | 29,3 | 36,9 |
+<!-- tableau id=p120-t662 pages=120 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 44,8 | 0 | 0 | 0 | 0 | 0 | 44,8 |
+| + | Crédits de paiement | 0,2 | 0,9 | 1 | 0,8 | 0,8 | 41,1 | 44,8 |
+| Fonctionnement | Autorisations d’engagement | 0,6 | 0,9 | 1 | 1 | 1,1 | 41,2 | 45,8 |
+| + | Crédits de paiement | 0,6 | 0,9 | 1 | 1 | 1,1 | 41,2 | 45,8 |
+| Financement | Autorisations d’engagement | 0,4 | 1,5 | 1,8 | 2 | 1,9 | 29,3 | 36,9 |
+| + | Crédits de paiement | 0,4 | 1,5 | 1,8 | 2 | 1,9 | 29,3 | 36,9 |
 <!-- /tableau -->
 
 <!-- p. 121 -->

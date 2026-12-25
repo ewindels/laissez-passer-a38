@@ -266,17 +266,17 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
-<!-- tableau id=p012-t250 pages=12 -->
-| Programme ou type de dépense AE CP | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | 123 981 941 162 | 123 981 941 162 | 2 837 137 788 | 126 819 078 950 | 123 763 110 332 |
-| + | 123 981 941 162 | 123 981 941 162 | 2 837 137 788 | 126 819 078 950 | 123 763 110 332 |
-| › Autres dépenses (Hors titre 2) | 123 981 941 162 | 123 981 941 162 | 2 837 137 788 | 126 819 078 950 | 123 763 110 332 |
-| + | 123 981 941 162 | 123 981 941 162 | 2 837 137 788 | 126 819 078 950 | 123 763 110 332 |
-| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | 6 626 000 000 | 6 626 000 000 | 533 985 108 | 7 159 985 108 | 4 582 985 108 |
-| + | 6 626 000 000 | 6 626 000 000 | 533 985 108 | 7 159 985 108 | 4 582 985 108 |
-| › Autres dépenses (Hors titre 2) | 6 626 000 000 | 6 626 000 000 | 533 985 108 | 7 159 985 108 | 4 582 985 108 |
-| + | 6 626 000 000 | 6 626 000 000 | 533 985 108 | 7 159 985 108 | 4 582 985 108 |
+<!-- tableau id=p012-t250 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | AE | 123 981 941 162 | 123 981 941 162 | 2 837 137 788 | 126 819 078 950 | 123 763 110 332 |
+| + | CP | 123 981 941 162 | 123 981 941 162 | 2 837 137 788 | 126 819 078 950 | 123 763 110 332 |
+| › Autres dépenses (Hors titre 2) | AE | 123 981 941 162 | 123 981 941 162 | 2 837 137 788 | 126 819 078 950 | 123 763 110 332 |
+| + | CP | 123 981 941 162 | 123 981 941 162 | 2 837 137 788 | 126 819 078 950 | 123 763 110 332 |
+| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | AE | 6 626 000 000 | 6 626 000 000 | 533 985 108 | 7 159 985 108 | 4 582 985 108 |
+| + | CP | 6 626 000 000 | 6 626 000 000 | 533 985 108 | 7 159 985 108 | 4 582 985 108 |
+| › Autres dépenses (Hors titre 2) | AE | 6 626 000 000 | 6 626 000 000 | 533 985 108 | 7 159 985 108 | 4 582 985 108 |
+| + | CP | 6 626 000 000 | 6 626 000 000 | 533 985 108 | 7 159 985 108 | 4 582 985 108 |
 <!-- /tableau -->
 
 <!-- p. 13 -->

@@ -324,13 +324,13 @@ Les conséquences, sur les recettes du CAS, de la mise en place de l’établiss
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p017-t239 pages=17 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 210 000 000 | 204 000 000 |  | 204 000 000 | 240 000 000 |
-| + | 321 500 000 | 315 500 000 |  | 315 500 000 | 197 000 000 |
-| › Autres dépenses (Hors titre 2) | 210 000 000 | 204 000 000 |  | 204 000 000 | 240 000 000 |
-| + | 321 500 000 | 315 500 000 |  | 315 500 000 | 197 000 000 |
+<!-- tableau id=p017-t239 pages=17 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | AE | 210 000 000 | 204 000 000 |  | 204 000 000 | 240 000 000 |
+| + | CP | 321 500 000 | 315 500 000 |  | 315 500 000 | 197 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 210 000 000 | 204 000 000 |  | 204 000 000 | 240 000 000 |
+| + | CP | 321 500 000 | 315 500 000 |  | 315 500 000 | 197 000 000 |
 <!-- /tableau -->
 
 <!-- p. 19 -->

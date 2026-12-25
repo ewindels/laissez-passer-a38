@@ -561,31 +561,31 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
-<!-- tableau id=p018-t250 pages=18 -->
-| Programme ou type de dépense AE CP | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 176 – Police nationale | 12 004 798 138 | 11 999 246 890 | 40 385 865 | 12 039 632 755 | 12 702 800 038 |
-| + | 11 636 033 328 | 11 630 482 080 | 40 385 865 | 11 670 867 945 | 12 372 926 960 |
-| › Dépenses de personnel (Titre 2) | 10 321 786 239 | 10 321 786 239 |  | 10 321 786 239 | 10 833 651 481 |
-| + | 10 321 786 239 | 10 321 786 239 |  | 10 321 786 239 | 10 833 651 481 |
-| › Autres dépenses (Hors titre 2) | 1 683 011 899 | 1 677 460 651 | 40 385 865 | 1 717 846 516 | 1 869 148 557 |
-| + | 1 314 247 089 | 1 308 695 841 | 40 385 865 | 1 349 081 706 | 1 539 275 479 |
-| 152 – Gendarmerie nationale | 9 947 261 243 | 9 941 164 076 | 25 296 392 | 9 966 460 468 | 10 367 449 313 |
-| + | 9 321 135 523 | 9 315 038 356 | 25 296 392 | 9 340 334 748 | 9 910 086 369 |
-| › Dépenses de personnel (Titre 2) | 7 815 196 786 | 7 815 196 786 |  | 7 815 196 786 | 8 354 918 174 |
-| + | 7 815 196 786 | 7 815 196 786 |  | 7 815 196 786 | 8 354 918 174 |
-| › Autres dépenses (Hors titre 2) | 2 132 064 457 | 2 125 967 290 | 25 296 392 | 2 151 263 682 | 2 012 531 139 |
-| + | 1 505 938 737 | 1 499 841 570 | 25 296 392 | 1 525 137 962 | 1 555 168 195 |
-| 207 – Sécurité et éducation routières | 54 881 997 | 51 026 161 | 1 179 757 | 52 205 918 | 75 270 325 |
-| + | 53 986 997 | 50 131 161 | 1 179 757 | 51 310 918 | 74 375 325 |
-| › Autres dépenses (Hors titre 2) | 54 881 997 | 51 026 161 | 1 179 757 | 52 205 918 | 75 270 325 |
-| + | 53 986 997 | 50 131 161 | 1 179 757 | 51 310 918 | 74 375 325 |
-| 161 – Sécurité civile | 678 492 702 | 677 992 702 | 12 332 344 | 690 325 046 | 1 069 997 431 |
-| + | 568 629 954 | 568 129 954 | 12 332 344 | 580 462 298 | 640 609 225 |
-| › Dépenses de personnel (Titre 2) | 190 392 906 | 190 392 906 |  | 190 392 906 | 201 827 016 |
-| + | 190 392 906 | 190 392 906 |  | 190 392 906 | 201 827 016 |
-| › Autres dépenses (Hors titre 2) | 488 099 796 | 487 599 796 | 12 332 344 | 499 932 140 | 868 170 415 |
-| + | 378 237 048 | 377 737 048 | 12 332 344 | 390 069 392 | 438 782 209 |
+<!-- tableau id=p018-t250 pages=18 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 176 – Police nationale | AE | 12 004 798 138 | 11 999 246 890 | 40 385 865 | 12 039 632 755 | 12 702 800 038 |
+| + | CP | 11 636 033 328 | 11 630 482 080 | 40 385 865 | 11 670 867 945 | 12 372 926 960 |
+| › Dépenses de personnel (Titre 2) | AE | 10 321 786 239 | 10 321 786 239 |  | 10 321 786 239 | 10 833 651 481 |
+| + | CP | 10 321 786 239 | 10 321 786 239 |  | 10 321 786 239 | 10 833 651 481 |
+| › Autres dépenses (Hors titre 2) | AE | 1 683 011 899 | 1 677 460 651 | 40 385 865 | 1 717 846 516 | 1 869 148 557 |
+| + | CP | 1 314 247 089 | 1 308 695 841 | 40 385 865 | 1 349 081 706 | 1 539 275 479 |
+| 152 – Gendarmerie nationale | AE | 9 947 261 243 | 9 941 164 076 | 25 296 392 | 9 966 460 468 | 10 367 449 313 |
+| + | CP | 9 321 135 523 | 9 315 038 356 | 25 296 392 | 9 340 334 748 | 9 910 086 369 |
+| › Dépenses de personnel (Titre 2) | AE | 7 815 196 786 | 7 815 196 786 |  | 7 815 196 786 | 8 354 918 174 |
+| + | CP | 7 815 196 786 | 7 815 196 786 |  | 7 815 196 786 | 8 354 918 174 |
+| › Autres dépenses (Hors titre 2) | AE | 2 132 064 457 | 2 125 967 290 | 25 296 392 | 2 151 263 682 | 2 012 531 139 |
+| + | CP | 1 505 938 737 | 1 499 841 570 | 25 296 392 | 1 525 137 962 | 1 555 168 195 |
+| 207 – Sécurité et éducation routières | AE | 54 881 997 | 51 026 161 | 1 179 757 | 52 205 918 | 75 270 325 |
+| + | CP | 53 986 997 | 50 131 161 | 1 179 757 | 51 310 918 | 74 375 325 |
+| › Autres dépenses (Hors titre 2) | AE | 54 881 997 | 51 026 161 | 1 179 757 | 52 205 918 | 75 270 325 |
+| + | CP | 53 986 997 | 50 131 161 | 1 179 757 | 51 310 918 | 74 375 325 |
+| 161 – Sécurité civile | AE | 678 492 702 | 677 992 702 | 12 332 344 | 690 325 046 | 1 069 997 431 |
+| + | CP | 568 629 954 | 568 129 954 | 12 332 344 | 580 462 298 | 640 609 225 |
+| › Dépenses de personnel (Titre 2) | AE | 190 392 906 | 190 392 906 |  | 190 392 906 | 201 827 016 |
+| + | CP | 190 392 906 | 190 392 906 |  | 190 392 906 | 201 827 016 |
+| › Autres dépenses (Hors titre 2) | AE | 488 099 796 | 487 599 796 | 12 332 344 | 499 932 140 | 868 170 415 |
+| + | CP | 378 237 048 | 377 737 048 | 12 332 344 | 390 069 392 | 438 782 209 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
@@ -2204,34 +2204,34 @@ Le programme de mobilisation contre le suicide (PMS) bénéficie d’un budget d
 
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant actualisé de 17 M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011.
 
-<!-- tableau id=p058-t328 pages=58 unite="(en millions d'euros)" -->
+<!-- tableau id=p058-t328 pages=58 unite="(en millions d'euros)" lignes=AE|CP -->
 La convention-cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 8,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 8,00 |
-| + | 0,84 | 0,06 | 0,14 | 0,15 | 0,16 | 6,65 | 8,00 |
-| Fonctionnement | 1,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 1,00 |
-| + | 0,39 | 0,01 | 0,02 | 0,02 | 0,02 | 0,54 | 1,00 |
-| Financement | 8,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 8,00 |
-| + | 2,55 | 0,19 | 0,25 | 0,24 | 0,24 | 4,52 | 8,00 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 8,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 8,00 |
+| + | CP | 0,84 | 0,06 | 0,14 | 0,15 | 0,16 | 6,65 | 8,00 |
+| Fonctionnement | AE | 1,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 1,00 |
+| + | CP | 0,39 | 0,01 | 0,02 | 0,02 | 0,02 | 0,54 | 1,00 |
+| Financement | AE | 8,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 8,00 |
+| + | CP | 2,55 | 0,19 | 0,25 | 0,24 | 0,24 | 4,52 | 8,00 |
 <!-- /tableau -->
 
 ##### AOT-LOA / MEAUX
 
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique pour 257 agents et d’un cantonnement de CRS de 155 chambres. Les bâtiments, de plus de 8 810 m² de surface hors œuvre nette (SHON), ont été livrés en septembre 2008 pour un coût global de 64,23 M€ TTC. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p058-t589 pages=58 unite="(en millions d'euros)" -->
+<!-- tableau id=p058-t589 pages=58 unite="(en millions d'euros)" lignes=AE|CP -->
 Les évolutions constatées correspondent à des révisions de prix.
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34,29 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 34,29 |
-| + | 18,63 | 2,17 | 2,26 | 2,37 | 2,49 | 6,36 | 34,29 |
-| Fonctionnement | 9,17 | 1,00 | 0,93 | 0,96 | 1,00 | 1,73 | 14,79 |
-| + | 9,17 | 1,00 | 0,93 | 0,96 | 1,00 | 1,73 | 14,79 |
-| Financement | 13,25 | 0,58 | 0,48 | 0,38 | 0,27 | 0,20 | 15,15 |
-| + | 13,25 | 0,58 | 0,48 | 0,38 | 0,27 | 0,20 | 15,15 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 34,29 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 34,29 |
+| + | CP | 18,63 | 2,17 | 2,26 | 2,37 | 2,49 | 6,36 | 34,29 |
+| Fonctionnement | AE | 9,17 | 1,00 | 0,93 | 0,96 | 1,00 | 1,73 | 14,79 |
+| + | CP | 9,17 | 1,00 | 0,93 | 0,96 | 1,00 | 1,73 | 14,79 |
+| Financement | AE | 13,25 | 0,58 | 0,48 | 0,38 | 0,27 | 0,20 | 15,15 |
+| + | CP | 13,25 | 0,58 | 0,48 | 0,38 | 0,27 | 0,20 | 15,15 |
 <!-- /tableau -->
 
 ##### AOT-LOA / SAINT LOUIS
@@ -2241,17 +2241,17 @@ L’opération de Saint-Louis correspond à la construction d’un hôtel de pol
 <!-- p. 59 -->
 <!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 59 -->
 
-<!-- tableau id=p059-t155 pages=59 unite="(en millions d'euros)" -->
+<!-- tableau id=p059-t155 pages=59 unite="(en millions d'euros)" lignes=AE|CP -->
 La convention-cadre a été signée en 2007 et la LOA est conclue jusqu’en 2041.
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 5,05 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 5,05 |
-| + | 0,79 | 0,12 | 0,11 | 0,11 | 0,12 | 3,80 | 5,05 |
-| Fonctionnement | 1,82 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 1,82 |
-| + | 0,61 | 0,09 | 0,07 | 0,08 | 0,08 | 0,89 | 1,82 |
-| Financement | 5,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 5,00 |
-| + | 2,33 | 0,27 | 0,21 | 0,20 | 0,19 | 1,80 | 5,00 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 5,05 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 5,05 |
+| + | CP | 0,79 | 0,12 | 0,11 | 0,11 | 0,12 | 3,80 | 5,05 |
+| Fonctionnement | AE | 1,82 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 1,82 |
+| + | CP | 0,61 | 0,09 | 0,07 | 0,08 | 0,08 | 0,89 | 1,82 |
+| Financement | AE | 5,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 5,00 |
+| + | CP | 2,33 | 0,27 | 0,21 | 0,20 | 0,19 | 1,80 | 5,00 |
 <!-- /tableau -->
 
 ##### AOT-LOA / SAINT-CYR AU MONT-D'OR
@@ -2260,17 +2260,17 @@ L’opération de Saint-Cyr au Mont-d’or, d’une surface totale de 1 962 m�
 
 La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p059-t429 pages=59 unite="(en millions d'euros)" -->
+<!-- tableau id=p059-t429 pages=59 unite="(en millions d'euros)" lignes=AE|CP -->
 Les évolutions constatées par rapport au PAP 2022 correspondent à des révisions de prix.
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 8,53 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 8,53 |
-| + | 6,50 | 0,59 | 0,37 | 0,37 | 0,37 | 0,34 | 8,53 |
-| Fonctionnement | 1,81 | 0,26 | 0,25 | 0,23 | 0,20 | 0,34 | 3,09 |
-| + | 1,81 | 0,26 | 0,25 | 0,23 | 0,20 | 0,34 | 3,09 |
-| Financement | 3,40 | 0,13 | 0,06 | 0,00 | 0,00 | 0,00 | 3,59 |
-| + | 3,40 | 0,13 | 0,06 | 0,00 | 0,00 | 0,00 | 3,59 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 8,53 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 8,53 |
+| + | CP | 6,50 | 0,59 | 0,37 | 0,37 | 0,37 | 0,34 | 8,53 |
+| Fonctionnement | AE | 1,81 | 0,26 | 0,25 | 0,23 | 0,20 | 0,34 | 3,09 |
+| + | CP | 1,81 | 0,26 | 0,25 | 0,23 | 0,20 | 0,34 | 3,09 |
+| Financement | AE | 3,40 | 0,13 | 0,06 | 0,00 | 0,00 | 0,00 | 3,59 |
+| + | CP | 3,40 | 0,13 | 0,06 | 0,00 | 0,00 | 0,00 | 3,59 |
 <!-- /tableau -->
 
 ##### AOT-LOA / MONTEREAU, CHATEAU-THIERRY, VOIRON ET MEYZIEU
@@ -2286,32 +2286,32 @@ L’opération de Meyzieu concerne la construction d’un commissariat de police
 <!-- p. 60 -->
 <!-- entete-page: 60 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
-<!-- tableau id=p060-t141 pages=60 unite="(en millions d'euros)" -->
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 41,02 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 41,02 |
-| + | 21,46 | 2,75 | 2,80 | 2,85 | 2,56 | 8,59 | 41,02 |
-| Fonctionnement | 6,90 | 0,66 | 0,73 | 0,59 | 0,59 | 1,95 | 11,42 |
-| + | 6,90 | 0,66 | 0,73 | 0,59 | 0,59 | 1,95 | 11,42 |
-| Financement | 11,45 | 0,72 | 0,76 | 0,52 | 1,61 | 0,00 | 15,06 |
-| + | 11,45 | 0,72 | 0,76 | 0,52 | 1,61 | 0,00 | 15,06 |
+<!-- tableau id=p060-t141 pages=60 unite="(en millions d'euros)" lignes=AE|CP -->
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 41,02 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 41,02 |
+| + | CP | 21,46 | 2,75 | 2,80 | 2,85 | 2,56 | 8,59 | 41,02 |
+| Fonctionnement | AE | 6,90 | 0,66 | 0,73 | 0,59 | 0,59 | 1,95 | 11,42 |
+| + | CP | 6,90 | 0,66 | 0,73 | 0,59 | 0,59 | 1,95 | 11,42 |
+| Financement | AE | 11,45 | 0,72 | 0,76 | 0,52 | 1,61 | 0,00 | 15,06 |
+| + | CP | 11,45 | 0,72 | 0,76 | 0,52 | 1,61 | 0,00 | 15,06 |
 <!-- /tableau -->
 
 ##### AOT-LOA / MULHOUSE
 
 L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8 383 m2 de surface hors œuvre nette (SHON) a été effectuée le 3 octobre 2011.
 
-<!-- tableau id=p060-t403 pages=60 unite="(en millions d'euros)" -->
+<!-- tableau id=p060-t403 pages=60 unite="(en millions d'euros)" lignes=AE|CP -->
 La convention-cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30,70 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 30,70 |
-| + | 3,22 | 0,45 | 0,47 | 0,49 | 0,51 | 25,56 | 30,70 |
-| Fonctionnement | 10,28 | 0,19 | 0,20 | 0,20 | 0,20 | 0,93 | 12,00 |
-| + | 1,87 | 0,19 | 0,20 | 0,20 | 0,20 | 9,34 | 12,00 |
-| Financement | 40,50 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 40,50 |
-| + | 10,97 | 1,24 | 1,22 | 1,21 | 1,19 | 24,67 | 40,50 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 30,70 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 30,70 |
+| + | CP | 3,22 | 0,45 | 0,47 | 0,49 | 0,51 | 25,56 | 30,70 |
+| Fonctionnement | AE | 10,28 | 0,19 | 0,20 | 0,20 | 0,20 | 0,93 | 12,00 |
+| + | CP | 1,87 | 0,19 | 0,20 | 0,20 | 0,20 | 9,34 | 12,00 |
+| Financement | AE | 40,50 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 40,50 |
+| + | CP | 10,97 | 1,24 | 1,22 | 1,21 | 1,19 | 24,67 | 40,50 |
 <!-- /tableau -->
 
 <!-- p. 61 -->
@@ -5210,17 +5210,17 @@ Mise à disposition du bien immobilier : 22/10/2015.
 
 Partenaire : SA HLM ERILIA.
 
-<!-- tableau id=p129-t528 pages=129 unite="(en millions d'euros)" -->
+<!-- tableau id=p129-t528 pages=129 unite="(en millions d'euros)" lignes=AE|CP -->
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 44,78 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 44,78 |
-| + | 4,34 | 0,87 | 0,94 | 0,98 | 0,98 | 36,68 | 44,78 |
-| Fonctionnement | 5,36 | 1,06 | 1,09 | 1,13 | 1,13 | 36,38 | 46,15 |
-| + | 5,36 | 1,06 | 1,09 | 1,13 | 1,13 | 36,38 | 46,15 |
-| Financement | 9,46 | 1,84 | 1,79 | 1,75 | 1,75 | 20,26 | 36,85 |
-| + | 9,46 | 1,84 | 1,79 | 1,75 | 1,75 | 20,26 | 36,85 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 44,78 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 44,78 |
+| + | CP | 4,34 | 0,87 | 0,94 | 0,98 | 0,98 | 36,68 | 44,78 |
+| Fonctionnement | AE | 5,36 | 1,06 | 1,09 | 1,13 | 1,13 | 36,38 | 46,15 |
+| + | CP | 5,36 | 1,06 | 1,09 | 1,13 | 1,13 | 36,38 | 46,15 |
+| Financement | AE | 9,46 | 1,84 | 1,79 | 1,75 | 1,75 | 20,26 | 36,85 |
+| + | CP | 9,46 | 1,84 | 1,79 | 1,75 | 1,75 | 20,26 | 36,85 |
 <!-- /tableau -->
 
 ##### AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -5240,17 +5240,17 @@ Mise à disposition du bien immobilier : 8 janvier 2010.
 
 Partenaire : DEXIA.
 
-<!-- tableau id=p130-t239 pages=130 unite="(en millions d'euros)" -->
+<!-- tableau id=p130-t239 pages=130 unite="(en millions d'euros)" lignes=AE|CP -->
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 31,59 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 31,59 |
-| + | 7,32 | 0,85 | 0,89 | 0,93 | 0,93 | 20,68 | 31,59 |
-| Fonctionnement | 5,81 | 0,02 | 0,02 | 0,03 | 0,03 | 2,58 | 8,49 |
-| + | 3,04 | 0,25 | 0,26 | 0,26 | 0,26 | 4,42 | 8,49 |
-| Financement | 13,23 | 1,02 | 0,98 | 0,94 | 0,94 | 7,34 | 24,45 |
-| + | 13,23 | 1,02 | 0,98 | 0,94 | 0,94 | 7,34 | 24,45 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 31,59 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 31,59 |
+| + | CP | 7,32 | 0,85 | 0,89 | 0,93 | 0,93 | 20,68 | 31,59 |
+| Fonctionnement | AE | 5,81 | 0,02 | 0,02 | 0,03 | 0,03 | 2,58 | 8,49 |
+| + | CP | 3,04 | 0,25 | 0,26 | 0,26 | 0,26 | 4,42 | 8,49 |
+| Financement | AE | 13,23 | 1,02 | 0,98 | 0,94 | 0,94 | 7,34 | 24,45 |
+| + | CP | 13,23 | 1,02 | 0,98 | 0,94 | 0,94 | 7,34 | 24,45 |
 <!-- /tableau -->
 
 ##### AOT-LOA / AOT DE CAEN – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -5267,17 +5267,17 @@ Mise à disposition du bien immobilier : 6 mai 2011.
 
 Partenaire : SAS Claude Decaen.
 
-<!-- tableau id=p130-t655 pages=130 unite="(en millions d'euros)" -->
+<!-- tableau id=p130-t655 pages=130 unite="(en millions d'euros)" lignes=AE|CP -->
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 58,69 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 58,69 |
-| + | 12,10 | 1,55 | 1,61 | 1,67 | 1,67 | 40,09 | 58,69 |
-| Fonctionnement | 15,66 | 0,64 | 0,65 | 0,67 | 0,67 | 19,07 | 37,36 |
-| + | 9,21 | 1,02 | 1,04 | 1,07 | 1,07 | 23,97 | 37,36 |
-| Financement | 20,02 | 1,83 | 1,77 | 1,71 | 1,71 | 15,15 | 42,20 |
-| + | 20,02 | 1,83 | 1,77 | 1,71 | 1,71 | 15,15 | 42,20 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 58,69 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 58,69 |
+| + | CP | 12,10 | 1,55 | 1,61 | 1,67 | 1,67 | 40,09 | 58,69 |
+| Fonctionnement | AE | 15,66 | 0,64 | 0,65 | 0,67 | 0,67 | 19,07 | 37,36 |
+| + | CP | 9,21 | 1,02 | 1,04 | 1,07 | 1,07 | 23,97 | 37,36 |
+| Financement | AE | 20,02 | 1,83 | 1,77 | 1,71 | 1,71 | 15,15 | 42,20 |
+| + | CP | 20,02 | 1,83 | 1,77 | 1,71 | 1,71 | 15,15 | 42,20 |
 <!-- /tableau -->
 
 <!-- p. 131 -->
@@ -5299,15 +5299,15 @@ Partenaire : Centor 36 SNC.
 
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-<!-- tableau id=p131-t396 pages=131 unite="(en millions d'euros)" -->
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34,65 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 34,65 |
-| + | 2,22 | 0,59 | 0,67 | 0,76 | 0,76 | 29,66 | 34,65 |
-| Fonctionnement | 6,79 | 0,68 | 0,69 | 0,69 | 0,69 | 11,77 | 21,31 |
-| + | 6,79 | 0,68 | 0,69 | 0,69 | 0,69 | 11,77 | 21,31 |
-| Financement | 16,70 | 1,45 | 1,42 | 1,39 | 1,39 | 12,59 | 34,96 |
-| + | 16,70 | 1,45 | 1,42 | 1,39 | 1,39 | 12,59 | 34,96 |
+<!-- tableau id=p131-t396 pages=131 unite="(en millions d'euros)" lignes=AE|CP -->
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 34,65 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 34,65 |
+| + | CP | 2,22 | 0,59 | 0,67 | 0,76 | 0,76 | 29,66 | 34,65 |
+| Fonctionnement | AE | 6,79 | 0,68 | 0,69 | 0,69 | 0,69 | 11,77 | 21,31 |
+| + | CP | 6,79 | 0,68 | 0,69 | 0,69 | 0,69 | 11,77 | 21,31 |
+| Financement | AE | 16,70 | 1,45 | 1,42 | 1,39 | 1,39 | 12,59 | 34,96 |
+| + | CP | 16,70 | 1,45 | 1,42 | 1,39 | 1,39 | 12,59 | 34,96 |
 <!-- /tableau -->
 
 ##### AOT-LOA / AOT DE MULHOUSE - CONSTRUCTION D'UNE CASERNE DE GENDARMERIE
@@ -5327,17 +5327,17 @@ Partenaire : SAS Auréa.
 <!-- p. 132 -->
 <!-- entete-page: 132 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
-<!-- tableau id=p132-t155 pages=132 unite="(en millions d'euros)" -->
+<!-- tableau id=p132-t155 pages=132 unite="(en millions d'euros)" lignes=AE|CP -->
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 20,36 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 20,36 |
-| + | 3,29 | 0,47 | 0,50 | 0,52 | 0,52 | 15,06 | 20,36 |
-| Fonctionnement | 4,44 | 0,53 | 0,54 | 0,54 | 0,54 | 11,47 | 18,06 |
-| + | 4,44 | 0,53 | 0,54 | 0,54 | 0,54 | 11,47 | 18,06 |
-| Financement | 8,58 | 0,88 | 0,86 | 0,84 | 0,84 | 8,34 | 20,33 |
-| + | 8,58 | 0,88 | 0,86 | 0,84 | 0,84 | 8,34 | 20,33 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 20,36 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 20,36 |
+| + | CP | 3,29 | 0,47 | 0,50 | 0,52 | 0,52 | 15,06 | 20,36 |
+| Fonctionnement | AE | 4,44 | 0,53 | 0,54 | 0,54 | 0,54 | 11,47 | 18,06 |
+| + | CP | 4,44 | 0,53 | 0,54 | 0,54 | 0,54 | 11,47 | 18,06 |
+| Financement | AE | 8,58 | 0,88 | 0,86 | 0,84 | 0,84 | 8,34 | 20,33 |
+| + | CP | 8,58 | 0,88 | 0,86 | 0,84 | 0,84 | 8,34 | 20,33 |
 <!-- /tableau -->
 
 ##### AOT-LOA / AOT DE SATHONAY-CAMP - CONSTRUCTION DU PÔLE REGIONAL LYONNAIS DE LA GENDARMERIE
@@ -5354,17 +5354,17 @@ Mise à disposition du bien immobilier : 27 juillet 2012.
 
 Partenaire : Sathonay Camp Services SAS.
 
-<!-- tableau id=p132-t619 pages=132 unite="(en millions d'euros)" -->
+<!-- tableau id=p132-t619 pages=132 unite="(en millions d'euros)" lignes=AE|CP -->
 Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 176,28 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 176,28 |
-| + | 29,70 | 4,30 | 4,47 | 4,65 | 4,65 | 128,51 | 176,28 |
-| Fonctionnement | 40,94 | 1,10 | 1,12 | 1,14 | 1,14 | 56,24 | 101,68 |
-| + | 22,36 | 2,73 | 2,79 | 2,85 | 2,85 | 68,11 | 101,68 |
-| Financement | 55,47 | 6,03 | 5,85 | 5,67 | 5,67 | 54,73 | 133,42 |
-| + | 55,47 | 6,03 | 5,85 | 5,67 | 5,67 | 54,73 | 133,42 |
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 176,28 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 176,28 |
+| + | CP | 29,70 | 4,30 | 4,47 | 4,65 | 4,65 | 128,51 | 176,28 |
+| Fonctionnement | AE | 40,94 | 1,10 | 1,12 | 1,14 | 1,14 | 56,24 | 101,68 |
+| + | CP | 22,36 | 2,73 | 2,79 | 2,85 | 2,85 | 68,11 | 101,68 |
+| Financement | AE | 55,47 | 6,03 | 5,85 | 5,67 | 5,67 | 54,73 | 133,42 |
+| + | CP | 55,47 | 6,03 | 5,85 | 5,67 | 5,67 | 54,73 | 133,42 |
 <!-- /tableau -->
 
 <!-- p. 133 -->

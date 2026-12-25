@@ -324,27 +324,27 @@ S’agissant de l'action de l'inspection du travail, ses services poursuivront e
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI +LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 102 – Accès et retour à l'emploi | 6 638 200 000 | 6 819 265 608 | -50 000 000 | 6 769 265 608 | 7 577 732 461 |
-| + | 6 553 800 000 | 6 734 865 608 | -50 000 000 | 6 684 865 608 | 7 278 012 645 |
-| › Autres dépenses (Hors titre 2) | 6 638 200 000 | 6 819 265 608 | -50 000 000 | 6 769 265 608 | 7 577 732 461 |
-| + | 6 553 800 000 | 6 734 865 608 | -50 000 000 | 6 684 865 608 | 7 278 012 645 |
-| 103 – Accompagnement des mutations économiques et développement de l'emploi | 6 718 856 148 | 6 699 447 756 | -47 518 314 | 6 651 929 442 | 6 457 967 120 |
-| + | 6 109 728 074 | 6 090 319 682 | -47 518 314 | 6 042 801 368 | 5 389 233 677 |
-| › Autres dépenses (Hors titre 2) | 6 718 856 148 | 6 699 447 756 | -47 518 314 | 6 651 929 442 | 6 457 967 120 |
-| + | 6 109 728 074 | 6 090 319 682 | -47 518 314 | 6 042 801 368 | 5 389 233 677 |
-| 111 – Amélioration de la qualité de l'emploi et des relations du travail | 149 152 815 | 149 152 815 |  | 149 152 815 | 57 397 043 |
-| + | 88 710 549 | 88 710 549 |  | 88 710 549 | 92 425 496 |
-| › Autres dépenses (Hors titre 2) | 149 152 815 | 149 152 815 |  | 149 152 815 | 57 397 043 |
-| + | 88 710 549 | 88 710 549 |  | 88 710 549 | 92 425 496 |
-| 155 – Conception, gestion et évaluation des politiques de l'emploi et du travail | 634 230 292 | 634 230 292 |  | 634 230 292 | 648 787 568 |
-| + | 628 694 080 | 628 694 080 |  | 628 694 080 | 643 251 356 |
-| › Dépenses de personnel (Titre 2) | 558 636 812 | 558 636 812 |  | 558 636 812 | 570 166 311 |
-| + | 558 636 812 | 558 636 812 |  | 558 636 812 | 570 166 311 |
-| › Autres dépenses (Hors titre 2) | 75 593 480 | 75 593 480 |  | 75 593 480 | 78 621 257 |
-| + | 70 057 268 | 70 057 268 |  | 70 057 268 | 73 085 045 |
+<!-- tableau id=p013-t249 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI +LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 102 – Accès et retour à l'emploi | AE | 6 638 200 000 | 6 819 265 608 | -50 000 000 | 6 769 265 608 | 7 577 732 461 |
+| + | CP | 6 553 800 000 | 6 734 865 608 | -50 000 000 | 6 684 865 608 | 7 278 012 645 |
+| › Autres dépenses (Hors titre 2) | AE | 6 638 200 000 | 6 819 265 608 | -50 000 000 | 6 769 265 608 | 7 577 732 461 |
+| + | CP | 6 553 800 000 | 6 734 865 608 | -50 000 000 | 6 684 865 608 | 7 278 012 645 |
+| 103 – Accompagnement des mutations économiques et développement de l'emploi | AE | 6 718 856 148 | 6 699 447 756 | -47 518 314 | 6 651 929 442 | 6 457 967 120 |
+| + | CP | 6 109 728 074 | 6 090 319 682 | -47 518 314 | 6 042 801 368 | 5 389 233 677 |
+| › Autres dépenses (Hors titre 2) | AE | 6 718 856 148 | 6 699 447 756 | -47 518 314 | 6 651 929 442 | 6 457 967 120 |
+| + | CP | 6 109 728 074 | 6 090 319 682 | -47 518 314 | 6 042 801 368 | 5 389 233 677 |
+| 111 – Amélioration de la qualité de l'emploi et des relations du travail | AE | 149 152 815 | 149 152 815 |  | 149 152 815 | 57 397 043 |
+| + | CP | 88 710 549 | 88 710 549 |  | 88 710 549 | 92 425 496 |
+| › Autres dépenses (Hors titre 2) | AE | 149 152 815 | 149 152 815 |  | 149 152 815 | 57 397 043 |
+| + | CP | 88 710 549 | 88 710 549 |  | 88 710 549 | 92 425 496 |
+| 155 – Conception, gestion et évaluation des politiques de l'emploi et du travail | AE | 634 230 292 | 634 230 292 |  | 634 230 292 | 648 787 568 |
+| + | CP | 628 694 080 | 628 694 080 |  | 628 694 080 | 643 251 356 |
+| › Dépenses de personnel (Titre 2) | AE | 558 636 812 | 558 636 812 |  | 558 636 812 | 570 166 311 |
+| + | CP | 558 636 812 | 558 636 812 |  | 558 636 812 | 570 166 311 |
+| › Autres dépenses (Hors titre 2) | AE | 75 593 480 | 75 593 480 |  | 75 593 480 | 78 621 257 |
+| + | CP | 70 057 268 | 70 057 268 |  | 70 057 268 | 73 085 045 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

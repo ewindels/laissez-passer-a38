@@ -191,23 +191,23 @@ Le ministère porte la création d’un pôle agricole à Maisons-Alfort afin de
 
 #### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p010-t178 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t178 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 26 : Stimuler la transformation des filières agricoles et agroalimentaires | 139 | 330 |
-| + | 155 | 244 |
-| Mesures forêt ( Ancrer la compétitivité sur l’innovation ) | 9 | 23 |
-| + | 1 | 18 |
-| MAEC-Bio ( Ancrer la compétitivité sur l’innovation ) | 57 | 232 |
-| + | 95 | 128 |
-| Modernisation ( Ancrer la compétitivité sur l’innovation ) | 73 | 67 |
-| + | 59 | 90 |
-| Fonds avenir bio ( Ancrer la compétitivité sur l’innovation ) | 0 | 8 |
-| + | 0 | 8 |
-| Total | 139 | 330 |
-| + | 155 | 244 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 26 : Stimuler la transformation des filières agricoles et agroalimentaires | AE | 139 | 330 |
+| + | CP | 155 | 244 |
+| Mesures forêt ( Ancrer la compétitivité sur l’innovation ) | AE | 9 | 23 |
+| + | CP | 1 | 18 |
+| MAEC-Bio ( Ancrer la compétitivité sur l’innovation ) | AE | 57 | 232 |
+| + | CP | 95 | 128 |
+| Modernisation ( Ancrer la compétitivité sur l’innovation ) | AE | 73 | 67 |
+| + | CP | 59 | 90 |
+| Fonds avenir bio ( Ancrer la compétitivité sur l’innovation ) | AE | 0 | 8 |
+| + | CP | 0 | 8 |
+| Total | AE | 139 | 330 |
+| + | CP | 155 | 244 |
 <!-- /tableau -->
 
 Le volet agricole du Grand Plan d’Investissement (GPI) a vocation à être le principal instrument d’intervention de l’État sur la période 2018-2022 pour stimuler les transformations des secteurs de l’agriculture, de l’agroalimentaire, de la forêt et du bois, de la pêche et de l’aquaculture en complément des dispositions prévues dans le projet de loi «  pour l’équilibre des relations commerciales dans le secteur agricole et une alimentation saine et durable ».

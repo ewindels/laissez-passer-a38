@@ -615,27 +615,27 @@ Cet indicateur présente une forte sensibilité car il permet le suivi de la mis
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p020-t225 pages=20 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 175 – Patrimoines | 1 138 293 548 | 1 279 529 512 |  | 1 279 529 512 | 1 047 381 960 |
-| + | 1 201 068 066 | 1 251 197 231 |  | 1 251 197 231 | 1 145 372 429 |
-| › Autres dépenses (Hors titre 2) | 1 138 293 548 | 1 279 529 512 |  | 1 279 529 512 | 1 047 381 960 |
-| + | 1 201 068 066 | 1 251 197 231 |  | 1 251 197 231 | 1 145 372 429 |
-| 131 – Création | 1 066 308 911 | 1 072 642 546 |  | 1 072 642 546 | 1 080 312 811 |
-| + | 1 041 181 797 | 1 043 774 435 |  | 1 043 774 435 | 1 009 899 700 |
-| › Autres dépenses (Hors titre 2) | 1 066 308 911 | 1 072 642 546 |  | 1 072 642 546 | 1 080 312 811 |
-| + | 1 041 181 797 | 1 043 774 435 |  | 1 043 774 435 | 1 009 899 700 |
-| 361 – Transmission des savoirs et démocratisation de la culture | 857 666 310 | 810 781 961 |  | 810 781 961 | 737 642 989 |
-| + | 807 484 029 | 759 910 851 |  | 759 910 851 | 722 574 664 |
-| › Autres dépenses (Hors titre 2) | 857 666 310 | 810 781 961 |  | 810 781 961 | 737 642 989 |
-| + | 807 484 029 | 759 910 851 |  | 759 910 851 | 722 574 664 |
-| 224 – Soutien aux politiques du ministère de la culture | 871 266 921 | 865 785 626 |  | 865 785 626 | 871 150 209 |
-| + | 869 340 472 | 863 145 802 |  | 863 145 802 | 870 010 384 |
-| › Dépenses de personnel (Titre 2) | 756 540 635 | 754 110 769 |  | 754 110 769 | 763 632 585 |
-| + | 756 540 635 | 754 110 769 |  | 754 110 769 | 763 632 585 |
-| › Autres dépenses (Hors titre 2) | 114 726 286 | 111 674 857 |  | 111 674 857 | 107 517 624 |
-| + | 112 799 837 | 109 035 033 |  | 109 035 033 | 106 377 799 |
+<!-- tableau id=p020-t225 pages=20 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 175 – Patrimoines | AE | 1 138 293 548 | 1 279 529 512 |  | 1 279 529 512 | 1 047 381 960 |
+| + | CP | 1 201 068 066 | 1 251 197 231 |  | 1 251 197 231 | 1 145 372 429 |
+| › Autres dépenses (Hors titre 2) | AE | 1 138 293 548 | 1 279 529 512 |  | 1 279 529 512 | 1 047 381 960 |
+| + | CP | 1 201 068 066 | 1 251 197 231 |  | 1 251 197 231 | 1 145 372 429 |
+| 131 – Création | AE | 1 066 308 911 | 1 072 642 546 |  | 1 072 642 546 | 1 080 312 811 |
+| + | CP | 1 041 181 797 | 1 043 774 435 |  | 1 043 774 435 | 1 009 899 700 |
+| › Autres dépenses (Hors titre 2) | AE | 1 066 308 911 | 1 072 642 546 |  | 1 072 642 546 | 1 080 312 811 |
+| + | CP | 1 041 181 797 | 1 043 774 435 |  | 1 043 774 435 | 1 009 899 700 |
+| 361 – Transmission des savoirs et démocratisation de la culture | AE | 857 666 310 | 810 781 961 |  | 810 781 961 | 737 642 989 |
+| + | CP | 807 484 029 | 759 910 851 |  | 759 910 851 | 722 574 664 |
+| › Autres dépenses (Hors titre 2) | AE | 857 666 310 | 810 781 961 |  | 810 781 961 | 737 642 989 |
+| + | CP | 807 484 029 | 759 910 851 |  | 759 910 851 | 722 574 664 |
+| 224 – Soutien aux politiques du ministère de la culture | AE | 871 266 921 | 865 785 626 |  | 865 785 626 | 871 150 209 |
+| + | CP | 869 340 472 | 863 145 802 |  | 863 145 802 | 870 010 384 |
+| › Dépenses de personnel (Titre 2) | AE | 756 540 635 | 754 110 769 |  | 754 110 769 | 763 632 585 |
+| + | CP | 756 540 635 | 754 110 769 |  | 754 110 769 | 763 632 585 |
+| › Autres dépenses (Hors titre 2) | AE | 114 726 286 | 111 674 857 |  | 111 674 857 | 107 517 624 |
+| + | CP | 112 799 837 | 109 035 033 |  | 109 035 033 | 106 377 799 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME
@@ -8875,37 +8875,37 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p258-t588 pages=258-259 -->
+<!-- tableau id=p258-t588 pages=258-259 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie › LFI 2025 › PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 754 110 769 | 0 | 754 110 769 | 0 |
-| + | 763 632 585 | 0 | 763 632 585 | 0 |
-| 21 – Rémunérations d’activité | 470 249 804 | 0 | 470 249 804 | 0 |
-| + | 467 713 062 | 0 | 467 713 062 | 0 |
-| 22 – Cotisations et contributions sociales | 276 537 096 | 0 | 276 537 096 | 0 |
-| + | 287 350 130 | 0 | 287 350 130 | 0 |
-| 23 – Prestations sociales et allocations diverses | 7 323 869 | 0 | 7 323 869 | 0 |
-| + | 8 569 393 | 0 | 8 569 393 | 0 |
-| 3 – Dépenses de fonctionnement | 85 876 345 | 1 000 000 | 83 999 900 | 1 000 000 |
-| + | 83 869 111 | 1 000 000 | 81 992 666 | 1 000 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 73 339 716 | 1 000 000 | 71 463 271 | 1 000 000 |
-| + | 71 332 482 | 1 000 000 | 69 456 037 | 1 000 000 |
-| 32 – Subventions pour charges de service public | 12 536 629 | 0 | 12 536 629 | 0 |
-| + | 12 536 629 | 0 | 12 536 629 | 0 |
-| 5 – Dépenses d’investissement | 14 858 444 | 0 | 14 101 152 | 0 |
-| + | 13 108 445 | 0 | 13 851 152 | 0 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 6 020 504 | 0 | 5 268 129 | 0 |
-| + | 4 270 505 | 0 | 5 018 129 | 0 |
-| 52 – Dépenses pour immobilisations incorporelles de l’État | 8 837 940 | 0 | 8 833 023 | 0 |
-| + | 8 837 940 | 0 | 8 833 023 | 0 |
-| 6 – Dépenses d’intervention | 10 940 068 | 0 | 10 933 981 | 0 |
-| + | 10 540 068 | 0 | 10 533 981 | 0 |
-| 64 – Transferts aux autres collectivités | 10 940 068 | 0 | 10 933 981 | 0 |
-| + | 10 540 068 | 0 | 10 533 981 | 0 |
-| Totaux | 865 785 626 | 1 000 000 | 863 145 802 | 1 000 000 |
-| + | 871 150 209 | 1 000 000 | 870 010 384 | 1 000 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2025 | 754 110 769 | 0 | 754 110 769 | 0 |
+| + | PLF 2026 | 763 632 585 | 0 | 763 632 585 | 0 |
+| 21 – Rémunérations d’activité | LFI 2025 | 470 249 804 | 0 | 470 249 804 | 0 |
+| + | PLF 2026 | 467 713 062 | 0 | 467 713 062 | 0 |
+| 22 – Cotisations et contributions sociales | LFI 2025 | 276 537 096 | 0 | 276 537 096 | 0 |
+| + | PLF 2026 | 287 350 130 | 0 | 287 350 130 | 0 |
+| 23 – Prestations sociales et allocations diverses | LFI 2025 | 7 323 869 | 0 | 7 323 869 | 0 |
+| + | PLF 2026 | 8 569 393 | 0 | 8 569 393 | 0 |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 85 876 345 | 1 000 000 | 83 999 900 | 1 000 000 |
+| + | PLF 2026 | 83 869 111 | 1 000 000 | 81 992 666 | 1 000 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 73 339 716 | 1 000 000 | 71 463 271 | 1 000 000 |
+| + | PLF 2026 | 71 332 482 | 1 000 000 | 69 456 037 | 1 000 000 |
+| 32 – Subventions pour charges de service public | LFI 2025 | 12 536 629 | 0 | 12 536 629 | 0 |
+| + | PLF 2026 | 12 536 629 | 0 | 12 536 629 | 0 |
+| 5 – Dépenses d’investissement | LFI 2025 | 14 858 444 | 0 | 14 101 152 | 0 |
+| + | PLF 2026 | 13 108 445 | 0 | 13 851 152 | 0 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2025 | 6 020 504 | 0 | 5 268 129 | 0 |
+| + | PLF 2026 | 4 270 505 | 0 | 5 018 129 | 0 |
+| 52 – Dépenses pour immobilisations incorporelles de l’État | LFI 2025 | 8 837 940 | 0 | 8 833 023 | 0 |
+| + | PLF 2026 | 8 837 940 | 0 | 8 833 023 | 0 |
+| 6 – Dépenses d’intervention | LFI 2025 | 10 940 068 | 0 | 10 933 981 | 0 |
+| + | PLF 2026 | 10 540 068 | 0 | 10 533 981 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 10 940 068 | 0 | 10 933 981 | 0 |
+| + | PLF 2026 | 10 540 068 | 0 | 10 533 981 | 0 |
+| Totaux | LFI 2025 | 865 785 626 | 1 000 000 | 863 145 802 | 1 000 000 |
+| + | PLF 2026 | 871 150 209 | 1 000 000 | 870 010 384 | 1 000 000 |
 <!-- /tableau -->
 
 <!-- p. 259 -->

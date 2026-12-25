@@ -183,14 +183,14 @@ Depuis 2014, seul le programme SMP donne donc lieu à la perception de recettes.
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p012-t249 pages=12 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 795 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les | 480 560 000 | 480 560 000 |  | 480 560 000 |  |
-| + | 263 710 000 | 263 710 000 |  | 263 710 000 | 117 950 000 |
-| titres grecs |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 480 560 000 | 480 560 000 |  | 480 560 000 |  |
-| + | 263 710 000 | 263 710 000 |  | 263 710 000 | 117 950 000 |
+<!-- tableau id=p012-t249 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 795 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les | AE | 480 560 000 | 480 560 000 |  | 480 560 000 |  |
+| + | CP | 263 710 000 | 263 710 000 |  | 263 710 000 | 117 950 000 |
+| titres grecs |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 480 560 000 | 480 560 000 |  | 480 560 000 |  |
+| + | CP | 263 710 000 | 263 710 000 |  | 263 710 000 | 117 950 000 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION

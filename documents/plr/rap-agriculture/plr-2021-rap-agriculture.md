@@ -221,18 +221,17 @@ Les travaux, après adoption du cadre financier pluriannuel fin juillet, s'accé
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p010-t149 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t149 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme | Prévision | Exécution |
-| --- | --- | --- |
-| AE CP |  |  |
-| Verdissement | 100 | 66 |
-| + | 40 | 13 |
-| 149 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | 100 | 66 |
-| + | 40 | 13 |
-| Total | 100 | 66 |
-| + | 40 | 13 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Verdissement | AE | 100 | 66 |
+| + | CP | 40 | 13 |
+| 149 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | AE | 100 | 66 |
+| + | CP | 40 | 13 |
+| Total | AE | 100 | 66 |
+| + | CP | 40 | 13 |
 <!-- /tableau -->
 
 L’année 2021 a également été la première année de mise en œuvre du plan de relance et de son volet agricole, forestier et de la pêche, doté de 1,5 Md€ et centré sur la reconquête de la souveraineté alimentaire, l’accélération de la transition agro-écologique de l’agriculture et l’accompagnement de l’agriculture et de la forêt française dans l’adaptation au changement climatique.

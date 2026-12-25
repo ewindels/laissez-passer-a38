@@ -3620,15 +3620,15 @@ Une première tranche fonctionnelle a été mise à disposition en juillet 2011 
 
 Outre la première redevance correspondant au paiement sur AE ouvertes à la signature du contrat (0,94 M€), les dépenses 2011 ont concerné des frais d’entretien, d’exploitation et de prestations de service (0,70 M€ en AE et CP), le coût des travaux de dépollution des sols qui ont nécessité un rehaussement de 0,43 M€ des AE déjà ouvertes en 2010 et le paiement de 2,24 M€ ; enfin les besoins de premier équipement des surfaces du site de Clignancourt livrées en juillet 2011 ont été couverts à hauteur de 2,40 M€ en AE et CP.
 
-<!-- tableau id=p089-t370 pages=89 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2010 › Prévision | 2010 › Consommation | 2011 › Prévision | 2011 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 53 | 54 | 4 | 4 |  | 0,4 |
-| + |  |  | 1 | 1 | 0,5 | 3,2 |
-| Fonctionnement | 1 | 1 |  |  | 0,7 | 3,1 |
-| + | 1 | 1 |  |  | 0,7 | 3,1 |
-| Financement |  |  |  |  | 0,5 |  |
-| + |  |  |  |  | 0,5 |  |
+<!-- tableau id=p089-t370 pages=89 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2010 › Prévision | 2010 › Consommation | 2011 › Prévision | 2011 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 53 | 54 | 4 | 4 |  | 0,4 |
+| + | Crédits de paiement |  |  | 1 | 1 | 0,5 | 3,2 |
+| Fonctionnement | Autorisations d’engagement | 1 | 1 |  |  | 0,7 | 3,1 |
+| + | Crédits de paiement | 1 | 1 |  |  | 0,7 | 3,1 |
+| Financement | Autorisations d’engagement |  |  |  |  | 0,5 |  |
+| + | Crédits de paiement |  |  |  |  | 0,5 |  |
 <!-- /tableau -->
 
 ##### CONTRAT DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
@@ -3639,15 +3639,15 @@ Un des quatre bâtiments a été remis en 2011 à l’université. Les autres li
 
 Outre la première redevance correspondant au paiement sur AE ouvertes à la signature du contrat (1,2 M€), les crédits consommés en 2011 ont couvert des dépenses liées à la dépollution des terres ; à ce titre, un montant de 0,8 M€ en AE et CP a été consommé.
 
-<!-- tableau id=p089-t669 pages=89 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2010 › Prévision | 2010 › Consommation | 2011 › Prévision | 2011 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 156 | 157,9 |  |  |  | 0,8 |
-| + |  |  |  |  | 0,2 | 2 |
-| Fonctionnement | 3 | 3 |  |  | 0,3 |  |
-| + | 3 | 3 |  |  | 0,3 |  |
-| Financement |  |  |  |  | 0,1 |  |
-| + |  |  |  |  | 0,1 |  |
+<!-- tableau id=p089-t669 pages=89 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2010 › Prévision | 2010 › Consommation | 2011 › Prévision | 2011 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 156 | 157,9 |  |  |  | 0,8 |
+| + | Crédits de paiement |  |  |  |  | 0,2 | 2 |
+| Fonctionnement | Autorisations d’engagement | 3 | 3 |  |  | 0,3 |  |
+| + | Crédits de paiement | 3 | 3 |  |  | 0,3 |  |
+| Financement | Autorisations d’engagement |  |  |  |  | 0,1 |  |
+| + | Crédits de paiement |  |  |  |  | 0,1 |  |
 <!-- /tableau -->
 
 <!-- p. 90 -->
@@ -15305,35 +15305,35 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ##### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p329-t164 pages=329 unite="(en milliers d’euros)" -->
+<!-- tableau id=p329-t164 pages=329 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Démantèlement - Assainissement | 203 110 | 238 445 |  | 81 445 | 523 000 |
-| + | 59 415 | 418 863 |  | 66 522 | 544 800 |
-| Energie | 362 803 | 425 630 |  | 145 768 | 934 201 |
-| + | 291 437 | 199 996 |  | 233 367 | 724 800 |
-| Enseignement (INSTN) | 11 923 | 13 997 |  | 4 781 | 30 701 |
-| + | 24 406 | 6 559 |  | 1 435 | 32 400 |
-| Lutte contre le terrorisme (programme NRBC) | 4 233 | 4 970 |  | 1 697 | 10 900 |
-| + | 4 675 | 4 994 |  | 1 631 | 11 300 |
-| Programmes défense exécutés au civil | -272 | -428 |  |  | -700 |
-| + | 11 000 | -13 900 |  | 1 800 | -1 100 |
-| Projet ITER |  | 28 221 |  | 33 679 | 61 900 |
-| + |  |  | 76 400 |  | 76 400 |
-| Soutien général : comptes centraux | 10 047 | 12 525 |  | 4 029 | 26 601 |
-| + | 21 800 |  |  |  | 21 800 |
-| Soutien général : frais de structure | 134 682 | 158 112 |  | 54 006 | 346 800 |
-| + | 262 699 | 29 450 |  | 15 951 | 308 100 |
-| Soutien général : patrimoine | 51 341 | 60 270 |  | 20 587 | 132 198 |
-| + | 23 250 | 89 292 |  | 30 658 | 143 200 |
-| Technologies pour l’information et la santé | 184 702 | 216 834 |  | 74 064 | 475 600 |
-| + | 224 011 | 189 996 |  | 54 893 | 468 900 |
-| Très grands équipements d’accueil, TGIR, TGCC, | 38 641 | 45 364 |  | 15 495 | 99 500 |
-| Cratanem | 87 207 | 59 450 |  | 39 943 | 186 600 |
-| Total des crédits prévus | 1 001 210 | 1 203 940 |  | 435 551 | 2 640 701 |
-| Total des crédits consommés | 1 009 900 | 984 700 | 76 400 | 446 200 | 2 517 200 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Démantèlement - Assainissement | Prévision | 203 110 | 238 445 |  | 81 445 | 523 000 |
+| + | Consommation | 59 415 | 418 863 |  | 66 522 | 544 800 |
+| Energie | Prévision | 362 803 | 425 630 |  | 145 768 | 934 201 |
+| + | Consommation | 291 437 | 199 996 |  | 233 367 | 724 800 |
+| Enseignement (INSTN) | Prévision | 11 923 | 13 997 |  | 4 781 | 30 701 |
+| + | Consommation | 24 406 | 6 559 |  | 1 435 | 32 400 |
+| Lutte contre le terrorisme (programme NRBC) | Prévision | 4 233 | 4 970 |  | 1 697 | 10 900 |
+| + | Consommation | 4 675 | 4 994 |  | 1 631 | 11 300 |
+| Programmes défense exécutés au civil | Prévision | -272 | -428 |  |  | -700 |
+| + | Consommation | 11 000 | -13 900 |  | 1 800 | -1 100 |
+| Projet ITER | Prévision |  | 28 221 |  | 33 679 | 61 900 |
+| + | Consommation |  |  | 76 400 |  | 76 400 |
+| Soutien général : comptes centraux | Prévision | 10 047 | 12 525 |  | 4 029 | 26 601 |
+| + | Consommation | 21 800 |  |  |  | 21 800 |
+| Soutien général : frais de structure | Prévision | 134 682 | 158 112 |  | 54 006 | 346 800 |
+| + | Consommation | 262 699 | 29 450 |  | 15 951 | 308 100 |
+| Soutien général : patrimoine | Prévision | 51 341 | 60 270 |  | 20 587 | 132 198 |
+| + | Consommation | 23 250 | 89 292 |  | 30 658 | 143 200 |
+| Technologies pour l’information et la santé | Prévision | 184 702 | 216 834 |  | 74 064 | 475 600 |
+| + | Consommation | 224 011 | 189 996 |  | 54 893 | 468 900 |
+| Très grands équipements d’accueil, TGIR, TGCC, |  | 38 641 | 45 364 |  | 15 495 | 99 500 |
+| Cratanem |  | 87 207 | 59 450 |  | 39 943 | 186 600 |
+| Total des crédits prévus |  | 1 001 210 | 1 203 940 |  | 435 551 | 2 640 701 |
+| Total des crédits consommés |  | 1 009 900 | 984 700 | 76 400 | 446 200 | 2 517 200 |
 <!-- /tableau -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

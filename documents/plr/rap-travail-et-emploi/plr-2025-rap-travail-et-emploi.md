@@ -355,75 +355,75 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p016-t239 pages=16-17 -->
-| Numéro et intitulé du programme ou de l’action › Prévision LFI y.c. FdC et AdP › Consommation | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
-| --- | --- | --- | --- | --- |
-| 102 – Accès et retour à l'emploi | 7 586 866 323 | 7 549 135 684 | 7 593 175 317 | 7 067 132 189 |
-| + | 7 062 038 783 | 6 945 899 903 | 7 049 360 036 | 6 652 552 267 |
-| 01 – Indemnisation des demandeurs d'emploi | 1 725 706 838 | 1 796 794 460 | 1 725 706 838 | 1 796 794 460 |
-| + | 1 680 351 866 | 1 914 036 268 | 1 680 351 866 | 1 914 036 268 |
-| 02 – Structures de mise en oeuvre de la politique de l'emploi | 2 251 917 737 | 2 173 938 067 | 2 257 239 408 | 2 061 637 843 |
-| + | 2 166 866 390 | 1 935 975 523 | 2 112 132 004 | 1 889 448 923 |
-| 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | 2 527 822 553 | 2 605 449 104 | 2 525 858 616 | 2 219 487 485 |
-| + | 2 270 339 051 | 2 208 378 478 | 2 277 639 569 | 1 943 775 638 |
-| 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes (CEJ) | 1 081 419 195 | 972 954 053 | 1 084 370 455 | 989 212 401 |
-| + | 944 481 475 | 887 509 635 | 979 236 597 | 905 291 438 |
-| 103 – Accompagnement des mutations économiques et développement de l'emploi | 15 344 906 927 | 10 340 666 775 | 15 188 732 364 | 10 855 207 839 |
-| + | 12 809 862 771 | 10 833 612 228 | 13 569 520 569 | 11 752 208 250 |
-| 01 – Développement des compétences par l'alternance | 5 964 822 716 | 4 442 703 668 | 5 561 546 925 | 4 774 235 498 |
-| + | 5 409 047 940 | 4 842 590 630 | 5 684 726 762 | 5 050 265 753 |
-| 02 – Formation professionnelle des demandeurs d'emploi | 1 957 403 862 | 852 840 341 | 2 422 974 552 | 903 757 652 |
-| + | 1 076 923 916 | 943 006 697 | 1 931 751 839 | 1 351 778 775 |
-| 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | 557 955 138 | 311 324 378 | 542 578 277 | 351 805 310 |
-| + | 399 808 803 | 128 551 989 | 353 433 628 | 295 277 442 |
-| 04 – Financement des structures de la formation professionnelle et de l'emploi | 2 673 651 221 | 912 862 021 | 2 666 313 157 | 913 038 397 |
-| + | 1 798 748 965 | 934 044 873 | 1 646 081 288 | 984 396 422 |
-| 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs d'emploi | 4 191 073 990 | 3 820 936 367 | 3 995 319 453 | 3 912 370 982 |
-| + | 4 125 333 147 | 3 985 418 039 | 3 953 527 051 | 4 070 489 858 |
-| 111 – Amélioration de la qualité de l'emploi et des relations du travail | 184 617 840 | 45 973 131 | 110 036 293 | 84 721 684 |
-| + | 172 557 617 | 39 787 485 | 98 515 391 | 79 379 920 |
-| 01 – Santé et sécurité au travail | 27 050 000 | 26 723 275 | 26 750 000 | 26 423 275 |
-| + | 24 685 904 | 25 483 666 | 24 653 141 | 25 440 255 |
-| 02 – Qualité et effectivité du droit | 16 572 243 | 13 106 428 | 16 572 243 | 13 106 428 |
-| + | 11 575 356 | 9 608 040 | 9 817 923 | 10 508 314 |
-| 03 – Dialogue social et démocratie sociale | 140 995 597 | 6 143 428 | 66 714 050 | 45 191 981 |
-| + | 136 247 574 | 4 674 344 | 63 581 395 | 43 247 905 |
-| 06 – Renforcement de la prévention en santé au travail | 0 | 0 | 0 | 0 |
-| + | 48 782 | 21 436 | 462 933 | 183 446 |
-| 155 – Soutien des ministères sociaux | 24 708 335 | 1 933 011 899 | 24 708 335 | 2 014 783 670 |
-| + | 718 315 651 | 1 830 904 951 | 718 654 150 | 1 967 790 825 |
-| 01 – Soutien au plan d'investissement dans les compétences | 12 716 335 | 9 960 534 | 12 716 335 | 9 960 045 |
-| + | 10 433 892 | 9 578 652 | 10 023 479 | 9 361 839 |
-| 07 – Fonds social européen - Assistance technique | 11 992 000 | 12 200 000 | 11 992 000 | 12 200 000 |
-| + | 13 481 538 | 9 171 125 | 12 692 838 | 9 393 713 |
-| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation professionnelle | 0 | 200 441 795 | 0 | 200 441 795 |
-| + | 71 189 771 | 199 280 806 | 71 189 771 | 199 280 806 |
-| 21 – Personnels mettant en œuvre les politiques sociales et de la santé | 0 | 321 471 516 | 0 | 321 471 516 |
-| + | 103 722 393 | 312 173 991 | 103 722 393 | 312 173 991 |
-| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | 0 | 369 762 010 | 0 | 369 762 010 |
-| + | 337 891 872 | 363 632 561 | 337 891 872 | 363 632 561 |
-| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et les hommes | 0 | 16 086 344 | 0 | 16 086 344 |
-| + | 22 437 925 | 14 576 228 | 22 437 925 | 14 576 228 |
-| › 24 – Personnels transversaux et de soutien | 0 | 161 216 423 | 0 | 161 216 423 |
-| + | 67 270 221 | 155 810 940 | 67 270 061 | 155 810 940 |
-| › 31 – Affaires immobilières | 0 | 33 800 000 | 0 | 116 000 000 |
-| + | 0 | 38 880 631 | 0 | 111 576 678 |
-| › 32 – Affaires européennes et internationales | 0 | 3 398 300 | 0 | 3 398 133 |
-| + | 0 | 4 038 277 | 0 | 4 055 175 |
-| › 33 – Financement des agences régionales de santé | 0 | 612 748 706 | 0 | 612 748 706 |
-| + | 0 | 594 961 977 | 0 | 594 961 977 |
-| › 34 – Politique des ressources humaines | 0 | 48 089 556 | 0 | 48 015 340 |
-| + | 28 294 955 | 47 235 636 | 29 324 489 | 47 213 336 |
-| › 35 – Fonctionnement des services | 0 | 15 665 894 | 0 | 15 812 335 |
-| + | 7 905 145 | 21 788 561 | 7 912 910 | 21 256 957 |
-| › 36 – Systèmes d'information | 0 | 90 218 065 | 0 | 89 795 486 |
-| + | 43 534 427 | 99 452 867 | 44 883 481 | 96 525 224 |
-| › 37 – Communication | 0 | 18 290 274 | 0 | 18 289 377 |
-| + | 5 662 372 | 12 301 124 | 6 006 363 | 13 164 537 |
-| › 38 – Etudes, statistiques, évaluation et recherche | 0 | 19 662 482 | 0 | 19 586 160 |
-| + | 6 491 140 | 15 778 576 | 5 298 567 | 14 806 863 |
-| › 39 – Formations à des métiers de la santé et du soin | 0 | 0 | 0 | 0 |
-| + | 0 | -67 757 000 | 0 | 0 |
+<!-- tableau id=p016-t239 pages=16-17 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
+| --- | --- | --- | --- | --- | --- |
+| 102 – Accès et retour à l'emploi | Prévision LFI y.c. FdC et AdP | 7 586 866 323 | 7 549 135 684 | 7 593 175 317 | 7 067 132 189 |
+| + | Consommation | 7 062 038 783 | 6 945 899 903 | 7 049 360 036 | 6 652 552 267 |
+| 01 – Indemnisation des demandeurs d'emploi | Prévision LFI y.c. FdC et AdP | 1 725 706 838 | 1 796 794 460 | 1 725 706 838 | 1 796 794 460 |
+| + | Consommation | 1 680 351 866 | 1 914 036 268 | 1 680 351 866 | 1 914 036 268 |
+| 02 – Structures de mise en oeuvre de la politique de l'emploi | Prévision LFI y.c. FdC et AdP | 2 251 917 737 | 2 173 938 067 | 2 257 239 408 | 2 061 637 843 |
+| + | Consommation | 2 166 866 390 | 1 935 975 523 | 2 112 132 004 | 1 889 448 923 |
+| 03 – Accompagnement des personnes les plus éloignées du marché du travail- Fonds d'inclusion dans l'emploi | Prévision LFI y.c. FdC et AdP | 2 527 822 553 | 2 605 449 104 | 2 525 858 616 | 2 219 487 485 |
+| + | Consommation | 2 270 339 051 | 2 208 378 478 | 2 277 639 569 | 1 943 775 638 |
+| 04 – Insertion des jeunes sur le marché du travail- Contrat d'engagement jeunes (CEJ) | Prévision LFI y.c. FdC et AdP | 1 081 419 195 | 972 954 053 | 1 084 370 455 | 989 212 401 |
+| + | Consommation | 944 481 475 | 887 509 635 | 979 236 597 | 905 291 438 |
+| 103 – Accompagnement des mutations économiques et développement de l'emploi | Prévision LFI y.c. FdC et AdP | 15 344 906 927 | 10 340 666 775 | 15 188 732 364 | 10 855 207 839 |
+| + | Consommation | 12 809 862 771 | 10 833 612 228 | 13 569 520 569 | 11 752 208 250 |
+| 01 – Développement des compétences par l'alternance | Prévision LFI y.c. FdC et AdP | 5 964 822 716 | 4 442 703 668 | 5 561 546 925 | 4 774 235 498 |
+| + | Consommation | 5 409 047 940 | 4 842 590 630 | 5 684 726 762 | 5 050 265 753 |
+| 02 – Formation professionnelle des demandeurs d'emploi | Prévision LFI y.c. FdC et AdP | 1 957 403 862 | 852 840 341 | 2 422 974 552 | 903 757 652 |
+| + | Consommation | 1 076 923 916 | 943 006 697 | 1 931 751 839 | 1 351 778 775 |
+| 03 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI y.c. FdC et AdP | 557 955 138 | 311 324 378 | 542 578 277 | 351 805 310 |
+| + | Consommation | 399 808 803 | 128 551 989 | 353 433 628 | 295 277 442 |
+| 04 – Financement des structures de la formation professionnelle et de l'emploi | Prévision LFI y.c. FdC et AdP | 2 673 651 221 | 912 862 021 | 2 666 313 157 | 913 038 397 |
+| + | Consommation | 1 798 748 965 | 934 044 873 | 1 646 081 288 | 984 396 422 |
+| 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs d'emploi | Prévision LFI y.c. FdC et AdP | 4 191 073 990 | 3 820 936 367 | 3 995 319 453 | 3 912 370 982 |
+| + | Consommation | 4 125 333 147 | 3 985 418 039 | 3 953 527 051 | 4 070 489 858 |
+| 111 – Amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI y.c. FdC et AdP | 184 617 840 | 45 973 131 | 110 036 293 | 84 721 684 |
+| + | Consommation | 172 557 617 | 39 787 485 | 98 515 391 | 79 379 920 |
+| 01 – Santé et sécurité au travail | Prévision LFI y.c. FdC et AdP | 27 050 000 | 26 723 275 | 26 750 000 | 26 423 275 |
+| + | Consommation | 24 685 904 | 25 483 666 | 24 653 141 | 25 440 255 |
+| 02 – Qualité et effectivité du droit | Prévision LFI y.c. FdC et AdP | 16 572 243 | 13 106 428 | 16 572 243 | 13 106 428 |
+| + | Consommation | 11 575 356 | 9 608 040 | 9 817 923 | 10 508 314 |
+| 03 – Dialogue social et démocratie sociale | Prévision LFI y.c. FdC et AdP | 140 995 597 | 6 143 428 | 66 714 050 | 45 191 981 |
+| + | Consommation | 136 247 574 | 4 674 344 | 63 581 395 | 43 247 905 |
+| 06 – Renforcement de la prévention en santé au travail | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 48 782 | 21 436 | 462 933 | 183 446 |
+| 155 – Soutien des ministères sociaux | Prévision LFI y.c. FdC et AdP | 24 708 335 | 1 933 011 899 | 24 708 335 | 2 014 783 670 |
+| + | Consommation | 718 315 651 | 1 830 904 951 | 718 654 150 | 1 967 790 825 |
+| 01 – Soutien au plan d'investissement dans les compétences | Prévision LFI y.c. FdC et AdP | 12 716 335 | 9 960 534 | 12 716 335 | 9 960 045 |
+| + | Consommation | 10 433 892 | 9 578 652 | 10 023 479 | 9 361 839 |
+| 07 – Fonds social européen - Assistance technique | Prévision LFI y.c. FdC et AdP | 11 992 000 | 12 200 000 | 11 992 000 | 12 200 000 |
+| + | Consommation | 13 481 538 | 9 171 125 | 12 692 838 | 9 393 713 |
+| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation professionnelle | Prévision LFI y.c. FdC et AdP | 0 | 200 441 795 | 0 | 200 441 795 |
+| + | Consommation | 71 189 771 | 199 280 806 | 71 189 771 | 199 280 806 |
+| 21 – Personnels mettant en œuvre les politiques sociales et de la santé | Prévision LFI y.c. FdC et AdP | 0 | 321 471 516 | 0 | 321 471 516 |
+| + | Consommation | 103 722 393 | 312 173 991 | 103 722 393 | 312 173 991 |
+| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI y.c. FdC et AdP | 0 | 369 762 010 | 0 | 369 762 010 |
+| + | Consommation | 337 891 872 | 363 632 561 | 337 891 872 | 363 632 561 |
+| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et les hommes | Prévision LFI y.c. FdC et AdP | 0 | 16 086 344 | 0 | 16 086 344 |
+| + | Consommation | 22 437 925 | 14 576 228 | 22 437 925 | 14 576 228 |
+| › 24 – Personnels transversaux et de soutien | Prévision LFI y.c. FdC et AdP | 0 | 161 216 423 | 0 | 161 216 423 |
+| + | Consommation | 67 270 221 | 155 810 940 | 67 270 061 | 155 810 940 |
+| › 31 – Affaires immobilières | Prévision LFI y.c. FdC et AdP | 0 | 33 800 000 | 0 | 116 000 000 |
+| + | Consommation | 0 | 38 880 631 | 0 | 111 576 678 |
+| › 32 – Affaires européennes et internationales | Prévision LFI y.c. FdC et AdP | 0 | 3 398 300 | 0 | 3 398 133 |
+| + | Consommation | 0 | 4 038 277 | 0 | 4 055 175 |
+| › 33 – Financement des agences régionales de santé | Prévision LFI y.c. FdC et AdP | 0 | 612 748 706 | 0 | 612 748 706 |
+| + | Consommation | 0 | 594 961 977 | 0 | 594 961 977 |
+| › 34 – Politique des ressources humaines | Prévision LFI y.c. FdC et AdP | 0 | 48 089 556 | 0 | 48 015 340 |
+| + | Consommation | 28 294 955 | 47 235 636 | 29 324 489 | 47 213 336 |
+| › 35 – Fonctionnement des services | Prévision LFI y.c. FdC et AdP | 0 | 15 665 894 | 0 | 15 812 335 |
+| + | Consommation | 7 905 145 | 21 788 561 | 7 912 910 | 21 256 957 |
+| › 36 – Systèmes d'information | Prévision LFI y.c. FdC et AdP | 0 | 90 218 065 | 0 | 89 795 486 |
+| + | Consommation | 43 534 427 | 99 452 867 | 44 883 481 | 96 525 224 |
+| › 37 – Communication | Prévision LFI y.c. FdC et AdP | 0 | 18 290 274 | 0 | 18 289 377 |
+| + | Consommation | 5 662 372 | 12 301 124 | 6 006 363 | 13 164 537 |
+| › 38 – Etudes, statistiques, évaluation et recherche | Prévision LFI y.c. FdC et AdP | 0 | 19 662 482 | 0 | 19 586 160 |
+| + | Consommation | 6 491 140 | 15 778 576 | 5 298 567 | 14 806 863 |
+| › 39 – Formations à des métiers de la santé et du soin | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | -67 757 000 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -2938,23 +2938,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p088-t648 pages=88-89 unite="(en milliers d'euros)" -->
+<!-- tableau id=p088-t648 pages=88-89 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accueillir | 0 | 10 147 | 10 151 | 13 549 | 13 549 | 110 | 110 | 23 806 | 23 810 |
-| + | 0 | 10 510 | 9 759 | 13 667 | 13 667 | 82 | 77 | 24 260 | 23 503 |
-| Fonction support | 0 | 7 517 | 8 191 | 0 | 0 | 1 172 | 795 | 8 689 | 8 986 |
-| + | 0 | 4 734 | 4 692 | 0 | 0 | 142 | 156 | 4 877 | 4 848 |
-| Formation | 0 | 14 007 | 14 000 | 1 296 | 1 296 | 705 | 905 | 16 008 | 16 200 |
-| + | 0 | 10 208 | 12 331 | 2 013 | 2 013 | 561 | 715 | 12 782 | 15 058 |
-| Humain | 60 412 | 4 214 | 4 282 | 0 | 0 | 358 | 458 | 64 983 | 65 152 |
-| + | 58 663 | 3 077 | 2 793 | 0 | 0 | 363 | 364 | 62 103 | 61 819 |
-| Immobilier | 0 | 12 286 | 23 016 | 0 | 0 | 15 949 | 18 478 | 28 235 | 41 494 |
-| + | 0 | 11 436 | 20 850 | 0 | 0 | 3 100 | 5 110 | 14 536 | 25 960 |
-| Total | 60 412 | 48 171 | 59 639 | 14 845 | 14 845 | 18 294 | 20 746 | 141 721 | 155 642 |
-| + | 58 663 | 39 965 | 50 424 | 15 680 | 15 680 | 4 250 | 6 422 | 118 557 | 131 189 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accueillir | Budget initial | 0 | 10 147 | 10 151 | 13 549 | 13 549 | 110 | 110 | 23 806 | 23 810 |
+| + | Compte financier * | 0 | 10 510 | 9 759 | 13 667 | 13 667 | 82 | 77 | 24 260 | 23 503 |
+| Fonction support | Budget initial | 0 | 7 517 | 8 191 | 0 | 0 | 1 172 | 795 | 8 689 | 8 986 |
+| + | Compte financier * | 0 | 4 734 | 4 692 | 0 | 0 | 142 | 156 | 4 877 | 4 848 |
+| Formation | Budget initial | 0 | 14 007 | 14 000 | 1 296 | 1 296 | 705 | 905 | 16 008 | 16 200 |
+| + | Compte financier * | 0 | 10 208 | 12 331 | 2 013 | 2 013 | 561 | 715 | 12 782 | 15 058 |
+| Humain | Budget initial | 60 412 | 4 214 | 4 282 | 0 | 0 | 358 | 458 | 64 983 | 65 152 |
+| + | Compte financier * | 58 663 | 3 077 | 2 793 | 0 | 0 | 363 | 364 | 62 103 | 61 819 |
+| Immobilier | Budget initial | 0 | 12 286 | 23 016 | 0 | 0 | 15 949 | 18 478 | 28 235 | 41 494 |
+| + | Compte financier * | 0 | 11 436 | 20 850 | 0 | 0 | 3 100 | 5 110 | 14 536 | 25 960 |
+| Total | Budget initial | 60 412 | 48 171 | 59 639 | 14 845 | 14 845 | 18 294 | 20 746 | 141 721 | 155 642 |
+| + | Compte financier * | 58 663 | 39 965 | 50 424 | 15 680 | 15 680 | 4 250 | 6 422 | 118 557 | 131 189 |
 
 * Voté
 <!-- /tableau -->
@@ -4554,71 +4554,66 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (12)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p131-t254 pages=131-132 -->
+<!-- tableau id=p131-t254 pages=131-132 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI › Consommation | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement des compétences par l'alternance |  | 4 442 703 668 | 4 442 703 668 |  | 4 774 235 498 | 4 774 235 498 |
-| + |  | 4 842 590 630 | 4 842 590 630 |  | 5 050 265 753 | 5 050 265 753 |
-| › 01.01 – Dispositifs de soutien au déploiement de l'apprentissage |  | 1 984 540 | 1 984 540 |  | 2 222 040 | 2 222 040 |
-| + |  | 4 315 771 | 4 315 771 |  | 5 934 581 | 5 934 581 |
-| › 01.02 – Aides aux employeurs d'apprentis |  | 3 127 144 901 | 3 127 144 901 |  | 3 432 537 422 | 3 432 537 422 |
-| + |  | 3 243 601 645 | 3 243 601 645 |  | 3 435 331 245 | 3 435 331 245 |
-| › 01.03 – Exonérations liées à l'apprentissage |  | 1 309 574 227 | 1 309 574 227 |  | 1 309 574 227 | 1 309 574 227 |
-| + |  | 1 618 781 076 | 1 618 781 076 |  | 1 618 781 076 | 1 618 781 076 |
-| › 01.04 – Financement des contrats de professionnalisation dans le cadre d'une |  | 4 000 000 | 4 000 000 |  | 29 901 809 | 29 901 809 |
-| + |  | -24 107 861 | -24 107 861 |  | -9 781 149 | -9 781 149 |
-| › formation continue |  |  |  |  |  |  |
-| 02 – Formation professionnelle des demandeurs d'emploi |  | 852 840 341 | 852 840 341 |  | 903 757 652 | 903 757 652 |
-| + |  | 943 006 697 | 943 006 697 |  | 1 351 778 775 | 1 351 778 775 |
-| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le |  | 849 628 947 | 849 628 947 |  | 900 546 258 | 900 546 258 |
-| + |  | 885 543 192 | 885 543 192 |  | 1 267 819 889 | 1 267 819 889 |
-| › marché du travail |  |  |  |  |  |  |
-| › 02.03 – Formation des demandeurs d'emploi aux compétences numériques |  |  | 0 |  |  | 0 |
-| + |  | 399 625 | 399 625 |  | 13 885 425 | 13 885 425 |
-| › 02.05 – Formation des demandeurs d'emploi aux compétences clés |  | 3 211 394 | 3 211 394 |  | 3 211 394 | 3 211 394 |
-| + |  | 57 063 880 | 57 063 880 |  | 70 073 461 | 70 073 461 |
-| 03 – Anticipation et accompagnement des conséquences des mutations |  | 311 324 378 | 311 324 378 |  | 351 805 310 | 351 805 310 |
-| + |  | 128 551 989 | 128 551 989 |  | 295 277 442 | 295 277 442 |
-| économiques sur l'emploi |  |  |  |  |  |  |
-| › 03.01 – Activité partielle |  | 154 900 000 | 154 900 000 |  | 154 900 000 | 154 900 000 |
-| + |  | 121 925 992 | 121 925 992 |  | 121 925 992 | 121 925 992 |
-| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et |  | 2 300 000 | 2 300 000 |  | 2 300 000 | 2 300 000 |
-| + |  | 4 625 484 | 4 625 484 |  | 4 865 754 | 4 865 754 |
-| › sectorielles et accompagnement des licenciements |  |  |  |  |  |  |
-| › 03.03 – Anticipation des besoins en compétences |  | 43 124 378 | 43 124 378 |  | 43 085 049 | 43 085 049 |
-| + |  | 29 567 080 | 29 567 080 |  | 34 561 016 | 34 561 016 |
-| › 03.04 – Evaluation et certification des compétences |  | 3 000 000 | 3 000 000 |  | 42 398 059 | 42 398 059 |
-| + |  | 2 590 108 | 2 590 108 |  | 42 782 932 | 42 782 932 |
-| › 03.05 – Formation des salariés |  | 108 000 000 | 108 000 000 |  | 109 122 202 | 109 122 202 |
-| + |  | -30 156 675 | -30 156 675 |  | 91 141 749 | 91 141 749 |
-| 04 – Financement des structures de la formation professionnelle et de l'emploi |  | 912 862 021 | 912 862 021 |  | 913 038 397 | 913 038 397 |
-| + |  | 934 044 873 | 934 044 873 |  | 984 396 422 | 984 396 422 |
-| 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs |  | 3 820 936 367 | 3 820 936 367 |  | 3 912 370 982 | 3 912 370 982 |
-| + |  | 3 985 418 039 | 3 985 418 039 |  | 4 070 489 858 | 4 070 489 858 |
-| d'emploi |  |  |  |  |  |  |
-| › 05.01 – Actions pour lever les freins périphériques à l'emploi |  |  | 0 |  |  | 0 |
-| + |  | 20 569 609 | 20 569 609 |  | 20 569 609 | 20 569 609 |
-| › 05.02 – Exonérations TEPA |  | 860 241 126 | 860 241 126 |  | 860 241 126 | 860 241 126 |
-| + |  | 864 837 942 | 864 837 942 |  | 864 837 942 | 864 837 942 |
-| › 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois |  | 88 802 252 | 88 802 252 |  | 88 802 252 | 88 802 252 |
-| + |  | 84 894 903 | 84 894 903 |  | 84 894 903 | 84 894 903 |
-| › de zones géographiques en difficulté |  |  |  |  |  |  |
-| › 05.04 – Emplois francs |  |  | 0 |  | 91 434 615 | 91 434 615 |
-| + |  |  | 0 |  | 84 523 247 | 84 523 247 |
-| › 05.05 – Mesures d'accompagnement à la création d'entreprises |  | 19 500 000 | 19 500 000 |  | 19 500 000 | 19 500 000 |
-| + |  | 19 871 477 | 19 871 477 |  | 20 420 049 | 20 420 049 |
-| › 05.06 – Exonérations de soutien à la création d'entreprise |  | 386 822 242 | 386 822 242 |  | 386 822 242 | 386 822 242 |
-| + |  | 466 916 381 | 466 916 381 |  | 466 916 381 | 466 916 381 |
-| › 05.07 – Mesures pour favoriser le recrutement par des particuliers |  | 2 465 570 747 | 2 465 570 747 |  | 2 465 570 747 | 2 465 570 747 |
-| + |  | 2 528 327 727 | 2 528 327 727 |  | 2 528 327 727 | 2 528 327 727 |
-| › employeurs |  |  |  |  |  |  |
-| Total des crédits prévus en LFI * | 0 | 10 340 666 775 | 10 340 666 775 | 0 | 10 855 207 839 | 10 855 207 839 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+1 712 932 321 | \+1 712 932 321 |  | \+938 148 923 | \+938 148 923 |
-| Total des crédits ouverts | 0 | 12 053 599 096 | 12 053 599 096 | 0 | 11 793 356 762 | 11 793 356 762 |
-| Total des crédits consommés | 0 | 10 833 612 228 | 10 833 612 228 | 0 | 11 752 208 250 | 11 752 208 250 |
-| Crédits ouverts - crédits consommés |  | \+1 219 986 867 | \+1 219 986 867 |  | \+41 148 513 | \+41 148 513 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement des compétences par l'alternance | Prévision LFI |  | 4 442 703 668 | 4 442 703 668 |  | 4 774 235 498 | 4 774 235 498 |
+| + | Consommation |  | 4 842 590 630 | 4 842 590 630 |  | 5 050 265 753 | 5 050 265 753 |
+| › 01.01 – Dispositifs de soutien au déploiement de l'apprentissage | Prévision LFI |  | 1 984 540 | 1 984 540 |  | 2 222 040 | 2 222 040 |
+| + | Consommation |  | 4 315 771 | 4 315 771 |  | 5 934 581 | 5 934 581 |
+| › 01.02 – Aides aux employeurs d'apprentis | Prévision LFI |  | 3 127 144 901 | 3 127 144 901 |  | 3 432 537 422 | 3 432 537 422 |
+| + | Consommation |  | 3 243 601 645 | 3 243 601 645 |  | 3 435 331 245 | 3 435 331 245 |
+| › 01.03 – Exonérations liées à l'apprentissage | Prévision LFI |  | 1 309 574 227 | 1 309 574 227 |  | 1 309 574 227 | 1 309 574 227 |
+| + | Consommation |  | 1 618 781 076 | 1 618 781 076 |  | 1 618 781 076 | 1 618 781 076 |
+| › 01.04 – Financement des contrats de professionnalisation dans le cadre d'une formation continue | Prévision LFI |  | 4 000 000 | 4 000 000 |  | 29 901 809 | 29 901 809 |
+| + | Consommation |  | -24 107 861 | -24 107 861 |  | -9 781 149 | -9 781 149 |
+| 02 – Formation professionnelle des demandeurs d'emploi | Prévision LFI |  | 852 840 341 | 852 840 341 |  | 903 757 652 | 903 757 652 |
+| + | Consommation |  | 943 006 697 | 943 006 697 |  | 1 351 778 775 | 1 351 778 775 |
+| › 02.01 – Formation des demandeurs d'emploi aux métiers recrutant sur le marché du travail | Prévision LFI |  | 849 628 947 | 849 628 947 |  | 900 546 258 | 900 546 258 |
+| + | Consommation |  | 885 543 192 | 885 543 192 |  | 1 267 819 889 | 1 267 819 889 |
+| › 02.03 – Formation des demandeurs d'emploi aux compétences numériques | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 399 625 | 399 625 |  | 13 885 425 | 13 885 425 |
+| › 02.05 – Formation des demandeurs d'emploi aux compétences clés | Prévision LFI |  | 3 211 394 | 3 211 394 |  | 3 211 394 | 3 211 394 |
+| + | Consommation |  | 57 063 880 | 57 063 880 |  | 70 073 461 | 70 073 461 |
+| 03 – Anticipation et accompagnement des conséquences des mutations | Prévision LFI |  | 311 324 378 | 311 324 378 |  | 351 805 310 | 351 805 310 |
+| + | Consommation |  | 128 551 989 | 128 551 989 |  | 295 277 442 | 295 277 442 |
+| économiques sur l'emploi |  |  |  |  |  |  |  |
+| › 03.01 – Activité partielle | Prévision LFI |  | 154 900 000 | 154 900 000 |  | 154 900 000 | 154 900 000 |
+| + | Consommation |  | 121 925 992 | 121 925 992 |  | 121 925 992 | 121 925 992 |
+| › 03.02 – Préservation de l'emploi face aux mutations et difficultés économiques et sectorielles et accompagnement des licenciements | Prévision LFI |  | 2 300 000 | 2 300 000 |  | 2 300 000 | 2 300 000 |
+| + | Consommation |  | 4 625 484 | 4 625 484 |  | 4 865 754 | 4 865 754 |
+| › 03.03 – Anticipation des besoins en compétences | Prévision LFI |  | 43 124 378 | 43 124 378 |  | 43 085 049 | 43 085 049 |
+| + | Consommation |  | 29 567 080 | 29 567 080 |  | 34 561 016 | 34 561 016 |
+| › 03.04 – Evaluation et certification des compétences | Prévision LFI |  | 3 000 000 | 3 000 000 |  | 42 398 059 | 42 398 059 |
+| + | Consommation |  | 2 590 108 | 2 590 108 |  | 42 782 932 | 42 782 932 |
+| › 03.05 – Formation des salariés | Prévision LFI |  | 108 000 000 | 108 000 000 |  | 109 122 202 | 109 122 202 |
+| + | Consommation |  | -30 156 675 | -30 156 675 |  | 91 141 749 | 91 141 749 |
+| 04 – Financement des structures de la formation professionnelle et de l'emploi | Prévision LFI |  | 912 862 021 | 912 862 021 |  | 913 038 397 | 913 038 397 |
+| + | Consommation |  | 934 044 873 | 934 044 873 |  | 984 396 422 | 984 396 422 |
+| 05 – Actions pour favoriser la mise en activité professionnelle des demandeurs | Prévision LFI |  | 3 820 936 367 | 3 820 936 367 |  | 3 912 370 982 | 3 912 370 982 |
+| + | Consommation |  | 3 985 418 039 | 3 985 418 039 |  | 4 070 489 858 | 4 070 489 858 |
+| d'emploi |  |  |  |  |  |  |  |
+| › 05.01 – Actions pour lever les freins périphériques à l'emploi | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 20 569 609 | 20 569 609 |  | 20 569 609 | 20 569 609 |
+| › 05.02 – Exonérations TEPA | Prévision LFI |  | 860 241 126 | 860 241 126 |  | 860 241 126 | 860 241 126 |
+| + | Consommation |  | 864 837 942 | 864 837 942 |  | 864 837 942 | 864 837 942 |
+| › 05.03 – Exonérations visant à favoriser le recrutement de demandeurs d'emplois de zones géographiques en difficulté | Prévision LFI |  | 88 802 252 | 88 802 252 |  | 88 802 252 | 88 802 252 |
+| + | Consommation |  | 84 894 903 | 84 894 903 |  | 84 894 903 | 84 894 903 |
+| › 05.04 – Emplois francs | Prévision LFI |  |  | 0 |  | 91 434 615 | 91 434 615 |
+| + | Consommation |  |  | 0 |  | 84 523 247 | 84 523 247 |
+| › 05.05 – Mesures d'accompagnement à la création d'entreprises | Prévision LFI |  | 19 500 000 | 19 500 000 |  | 19 500 000 | 19 500 000 |
+| + | Consommation |  | 19 871 477 | 19 871 477 |  | 20 420 049 | 20 420 049 |
+| › 05.06 – Exonérations de soutien à la création d'entreprise | Prévision LFI |  | 386 822 242 | 386 822 242 |  | 386 822 242 | 386 822 242 |
+| + | Consommation |  | 466 916 381 | 466 916 381 |  | 466 916 381 | 466 916 381 |
+| › 05.07 – Mesures pour favoriser le recrutement par des particuliers employeurs | Prévision LFI |  | 2 465 570 747 | 2 465 570 747 |  | 2 465 570 747 | 2 465 570 747 |
+| + | Consommation |  | 2 528 327 727 | 2 528 327 727 |  | 2 528 327 727 | 2 528 327 727 |
+| Total des crédits prévus en LFI * |  | 0 | 10 340 666 775 | 10 340 666 775 | 0 | 10 855 207 839 | 10 855 207 839 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+1 712 932 321 | \+1 712 932 321 |  | \+938 148 923 | \+938 148 923 |
+| Total des crédits ouverts |  | 0 | 12 053 599 096 | 12 053 599 096 | 0 | 11 793 356 762 | 11 793 356 762 |
+| Total des crédits consommés |  | 0 | 10 833 612 228 | 10 833 612 228 | 0 | 11 752 208 250 | 11 752 208 250 |
+| Crédits ouverts - crédits consommés |  |  | \+1 219 986 867 | \+1 219 986 867 |  | \+41 148 513 | \+41 148 513 |
 
 * hors FdC et AdP pour les montants de la LFI Les crédits consommés sur le programme 103 s’établissent à 10 834 M€ en AE et 11 752 M€ en CP dont 349 M€ en AE et 550 M€ en CP de crédits fonds de concours. En neutralisant le fonds de concours, la consommation est de 10 485 M€ en AE et 11 202 M€ en CP, soit une sur-exécution de 145 M€ en AE et de 347 M€ en CP par rapport à la LFI 2025 (hors fonds de concours), sachant qu’un arrêté de report à hauteur de 733 M€ en AE et 800 M€ en CP avait été pris en début d’année 2025 (hors fonds de concours). En intégrant l’ensemble des mouvements 2025, la sous-exécution est de 1 220 M€ en AE et 41 M€ en CP par rapport aux crédits ouverts (crédits budgétaires et crédits de fonds de concours).
 <!-- /tableau -->
@@ -8339,23 +8334,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p237-t151 pages=237 unite="(en milliers d'euros)" -->
+<!-- tableau id=p237-t151 pages=237 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Capitalisation | 5 912 | 1 523 | 1 656 | 0 | 0 | 0 | 0 | 7 435 | 7 567 |
-| + | 5 256 | 395 | 690 | 0 | 0 | 0 | 0 | 5 651 | 5 946 |
-| Déploiement et diffusion | 7 012 | 1 037 | 1 055 | 0 | 0 | 0 | 0 | 8 049 | 8 067 |
-| + | 6 235 | 508 | 539 | 0 | 0 | 0 | 0 | 6 743 | 6 773 |
-| Experimentations | 5 912 | 0 | 0 | 2 900 | 5 061 | 0 | 0 | 8 812 | 10 973 |
-| + | 5 256 | 79 | 197 | 0 | 0 | 0 | 0 | 5 336 | 5 453 |
-| Fonctions supports & frais généraux | 4 887 | 5 518 | 5 034 | 0 | 0 | 869 | 1 014 | 11 274 | 10 935 |
-| + | 4 345 | 8 524 | 4 811 | 0 | 0 | 279 | 364 | 13 149 | 9 520 |
-| Prévention Santé au travail | 0 | 695 | 1 157 | 140 | 931 | 140 | 207 | 975 | 2 294 |
-| + | 0 | 446 | 590 | 2 465 | 3 260 | 182 | 291 | 3 093 | 4 140 |
-| Total | 23 723 | 8 774 | 8 901 | 3 040 | 5 992 | 1 009 | 1 221 | 36 546 | 39 837 |
-| + | 21 092 | 9 953 | 6 826 | 2 465 | 3 260 | 461 | 654 | 33 972 | 31 832 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Capitalisation | Budget initial | 5 912 | 1 523 | 1 656 | 0 | 0 | 0 | 0 | 7 435 | 7 567 |
+| + | Compte financier * | 5 256 | 395 | 690 | 0 | 0 | 0 | 0 | 5 651 | 5 946 |
+| Déploiement et diffusion | Budget initial | 7 012 | 1 037 | 1 055 | 0 | 0 | 0 | 0 | 8 049 | 8 067 |
+| + | Compte financier * | 6 235 | 508 | 539 | 0 | 0 | 0 | 0 | 6 743 | 6 773 |
+| Experimentations | Budget initial | 5 912 | 0 | 0 | 2 900 | 5 061 | 0 | 0 | 8 812 | 10 973 |
+| + | Compte financier * | 5 256 | 79 | 197 | 0 | 0 | 0 | 0 | 5 336 | 5 453 |
+| Fonctions supports & frais généraux | Budget initial | 4 887 | 5 518 | 5 034 | 0 | 0 | 869 | 1 014 | 11 274 | 10 935 |
+| + | Compte financier * | 4 345 | 8 524 | 4 811 | 0 | 0 | 279 | 364 | 13 149 | 9 520 |
+| Prévention Santé au travail | Budget initial | 0 | 695 | 1 157 | 140 | 931 | 140 | 207 | 975 | 2 294 |
+| + | Compte financier * | 0 | 446 | 590 | 2 465 | 3 260 | 182 | 291 | 3 093 | 4 140 |
+| Total | Budget initial | 23 723 | 8 774 | 8 901 | 3 040 | 5 992 | 1 009 | 1 221 | 36 546 | 39 837 |
+| + | Compte financier * | 21 092 | 9 953 | 6 826 | 2 465 | 3 260 | 461 | 654 | 33 972 | 31 832 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -11248,30 +11243,29 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p310-t610 pages=310-311 unite="(en milliers d'euros)" -->
+<!-- tableau id=p310-t610 pages=310-311 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autres dépenses liées au personnel | 17 552 | 9 762 | 9 849 | 0 | 0 | 0 | 0 | 27 315 | 27 401 |
-| + | 19 073 | 9 738 | 9 590 | 0 | 0 | 3 | 3 | 28 813 | 28 665 |
-| Dépenses de personnel hors plafond | 9 774 | 8 674 | 8 530 | 0 | 0 | 0 | 0 | 18 448 | 18 303 |
-| + | 8 780 | 9 849 | 8 955 | 0 | 0 | 0 | 0 | 18 629 | 17 735 |
-| Frais de structure | 0 | 14 509 | 14 440 | 0 | 0 | 968 | 1 008 | 15 477 | 15 448 |
-| + | 0 | 14 625 | 14 775 | 0 | 0 | 1 746 | 1 852 | 16 371 | 16 627 |
-| Immobilier | 0 | 44 362 | 53 460 | 0 | 0 | 3 810 | 3 668 | 48 171 | 57 128 |
-| + | 0 | 43 898 | 51 410 | 0 | 0 | 1 768 | 2 206 | 45 667 | 53 616 |
-| Masse salariale sous plafond | 680 284 | 0 | 0 | 0 | 0 | 0 | 0 | 680 284 | 680 284 |
-| + | 676 032 | 0 | 0 | 0 | 0 | 0 | 0 | 676 032 | 676 032 |
-| Médico-social hors FIR | 4 634 | 161 | 161 | 25 | 25 | 0 | 0 | 4 819 | 4 819 |
-| + | 4 900 | 80 | 83 | 47 | 47 | 0 | 0 | 5 027 | 5 030 |
-| Réseaux, télécommunications et | 0 | 10 820 | 10 453 | 0 | 0 | 3 068 | 3 195 | 13 888 | 13 647 |
-| + | 0 | 9 548 | 9 893 | 0 | 0 | 3 924 | 4 215 | 13 473 | 14 108 |
-| informatique |  |  |  |  |  |  |  |  |  |
-| Santé publique hors | 701 | 388 | 388 | 193 | 325 | 0 | 0 | 1 282 | 1 414 |
-| FIR | 598 | 290 | 301 | 1 636 | 1 740 | 0 | 0 | 2 524 | 2 639 |
-| Total | 712 945 | 88 676 | 97 280 | 218 | 350 | 7 846 | 7 871 | 809 685 | 818 446 |
-| + | 709 382 | 88 028 | 95 006 | 1 683 | 1 787 | 7 441 | 8 276 | 806 535 | 814 451 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autres dépenses liées au personnel | Budget initial | 17 552 | 9 762 | 9 849 | 0 | 0 | 0 | 0 | 27 315 | 27 401 |
+| + | Compte financier * | 19 073 | 9 738 | 9 590 | 0 | 0 | 3 | 3 | 28 813 | 28 665 |
+| Dépenses de personnel hors plafond | Budget initial | 9 774 | 8 674 | 8 530 | 0 | 0 | 0 | 0 | 18 448 | 18 303 |
+| + | Compte financier * | 8 780 | 9 849 | 8 955 | 0 | 0 | 0 | 0 | 18 629 | 17 735 |
+| Frais de structure | Budget initial | 0 | 14 509 | 14 440 | 0 | 0 | 968 | 1 008 | 15 477 | 15 448 |
+| + | Compte financier * | 0 | 14 625 | 14 775 | 0 | 0 | 1 746 | 1 852 | 16 371 | 16 627 |
+| Immobilier | Budget initial | 0 | 44 362 | 53 460 | 0 | 0 | 3 810 | 3 668 | 48 171 | 57 128 |
+| + | Compte financier * | 0 | 43 898 | 51 410 | 0 | 0 | 1 768 | 2 206 | 45 667 | 53 616 |
+| Masse salariale sous plafond | Budget initial | 680 284 | 0 | 0 | 0 | 0 | 0 | 0 | 680 284 | 680 284 |
+| + | Compte financier * | 676 032 | 0 | 0 | 0 | 0 | 0 | 0 | 676 032 | 676 032 |
+| Médico-social hors FIR | Budget initial | 4 634 | 161 | 161 | 25 | 25 | 0 | 0 | 4 819 | 4 819 |
+| + | Compte financier * | 4 900 | 80 | 83 | 47 | 47 | 0 | 0 | 5 027 | 5 030 |
+| Réseaux, télécommunications et informatique | Budget initial | 0 | 10 820 | 10 453 | 0 | 0 | 3 068 | 3 195 | 13 888 | 13 647 |
+| + | Compte financier * | 0 | 9 548 | 9 893 | 0 | 0 | 3 924 | 4 215 | 13 473 | 14 108 |
+| Santé publique hors |  | 701 | 388 | 388 | 193 | 325 | 0 | 0 | 1 282 | 1 414 |
+| FIR |  | 598 | 290 | 301 | 1 636 | 1 740 | 0 | 0 | 2 524 | 2 639 |
+| Total | Budget initial | 712 945 | 88 676 | 97 280 | 218 | 350 | 7 846 | 7 871 | 809 685 | 818 446 |
+| + | Compte financier * | 709 382 | 88 028 | 95 006 | 1 683 | 1 787 | 7 441 | 8 276 | 806 535 | 814 451 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

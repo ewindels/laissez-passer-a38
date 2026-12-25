@@ -295,35 +295,35 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p012-t237 pages=12 -->
+<!-- tableau id=p012-t237 pages=12 lignes=AE|CP -->
 IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 165 – Conseil d'État et autres juridictions administratives | 507 085 301 | 507 090 775 |  | 507 090 775 | 469 445 824 |
-| + | 439 668 804 | 439 674 278 |  | 439 674 278 | 451 705 754 |
-| › Dépenses de personnel (Titre 2) | 361 415 305 | 361 415 305 |  | 361 415 305 | 367 311 709 |
-| + | 361 415 305 | 361 415 305 |  | 361 415 305 | 367 311 709 |
-| › Autres dépenses (Hors titre 2) | 145 669 996 | 145 675 470 |  | 145 675 470 | 102 134 115 |
-| + | 78 253 499 | 78 258 973 |  | 78 258 973 | 84 394 045 |
-| 126 – Conseil économique, social et environnemental | 44 438 963 | 44 438 963 |  | 44 438 963 | 44 438 963 |
-| + | 44 438 963 | 44 438 963 |  | 44 438 963 | 44 438 963 |
-| › Dépenses de personnel (Titre 2) | 36 233 319 | 36 233 319 |  | 36 233 319 | 36 233 319 |
-| + | 36 233 319 | 36 233 319 |  | 36 233 319 | 36 233 319 |
-| › Autres dépenses (Hors titre 2) | 8 205 644 | 8 205 644 |  | 8 205 644 | 8 205 644 |
-| + | 8 205 644 | 8 205 644 |  | 8 205 644 | 8 205 644 |
-| 164 – Cour des comptes et autres juridictions financières | 224 375 160 | 224 387 581 |  | 224 387 581 | 225 095 136 |
-| + | 220 364 922 | 220 377 343 |  | 220 377 343 | 221 084 897 |
-| › Dépenses de personnel (Titre 2) | 195 521 282 | 195 521 282 |  | 195 521 282 | 196 228 836 |
-| + | 195 521 282 | 195 521 282 |  | 195 521 282 | 196 228 836 |
-| › Autres dépenses (Hors titre 2) | 28 853 878 | 28 866 299 |  | 28 866 299 | 28 866 300 |
-| + | 24 843 640 | 24 856 061 |  | 24 856 061 | 24 856 061 |
-| 340 – Haut Conseil des finances publiques | 479 786 | 479 812 |  | 479 812 | 1 503 078 |
-| + | 479 786 | 479 812 |  | 479 812 | 1 503 078 |
-| › Dépenses de personnel (Titre 2) | 429 673 | 429 673 |  | 429 673 | 1 452 939 |
-| + | 429 673 | 429 673 |  | 429 673 | 1 452 939 |
-| › Autres dépenses (Hors titre 2) | 50 113 | 50 139 |  | 50 139 | 50 139 |
-| + | 50 113 | 50 139 |  | 50 139 | 50 139 |
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 165 – Conseil d'État et autres juridictions administratives | AE | 507 085 301 | 507 090 775 |  | 507 090 775 | 469 445 824 |
+| + | CP | 439 668 804 | 439 674 278 |  | 439 674 278 | 451 705 754 |
+| › Dépenses de personnel (Titre 2) | AE | 361 415 305 | 361 415 305 |  | 361 415 305 | 367 311 709 |
+| + | CP | 361 415 305 | 361 415 305 |  | 361 415 305 | 367 311 709 |
+| › Autres dépenses (Hors titre 2) | AE | 145 669 996 | 145 675 470 |  | 145 675 470 | 102 134 115 |
+| + | CP | 78 253 499 | 78 258 973 |  | 78 258 973 | 84 394 045 |
+| 126 – Conseil économique, social et environnemental | AE | 44 438 963 | 44 438 963 |  | 44 438 963 | 44 438 963 |
+| + | CP | 44 438 963 | 44 438 963 |  | 44 438 963 | 44 438 963 |
+| › Dépenses de personnel (Titre 2) | AE | 36 233 319 | 36 233 319 |  | 36 233 319 | 36 233 319 |
+| + | CP | 36 233 319 | 36 233 319 |  | 36 233 319 | 36 233 319 |
+| › Autres dépenses (Hors titre 2) | AE | 8 205 644 | 8 205 644 |  | 8 205 644 | 8 205 644 |
+| + | CP | 8 205 644 | 8 205 644 |  | 8 205 644 | 8 205 644 |
+| 164 – Cour des comptes et autres juridictions financières | AE | 224 375 160 | 224 387 581 |  | 224 387 581 | 225 095 136 |
+| + | CP | 220 364 922 | 220 377 343 |  | 220 377 343 | 221 084 897 |
+| › Dépenses de personnel (Titre 2) | AE | 195 521 282 | 195 521 282 |  | 195 521 282 | 196 228 836 |
+| + | CP | 195 521 282 | 195 521 282 |  | 195 521 282 | 196 228 836 |
+| › Autres dépenses (Hors titre 2) | AE | 28 853 878 | 28 866 299 |  | 28 866 299 | 28 866 300 |
+| + | CP | 24 843 640 | 24 856 061 |  | 24 856 061 | 24 856 061 |
+| 340 – Haut Conseil des finances publiques | AE | 479 786 | 479 812 |  | 479 812 | 1 503 078 |
+| + | CP | 479 786 | 479 812 |  | 479 812 | 1 503 078 |
+| › Dépenses de personnel (Titre 2) | AE | 429 673 | 429 673 |  | 429 673 | 1 452 939 |
+| + | CP | 429 673 | 429 673 |  | 429 673 | 1 452 939 |
+| › Autres dépenses (Hors titre 2) | AE | 50 113 | 50 139 |  | 50 139 | 50 139 |
+| + | CP | 50 113 | 50 139 |  | 50 139 | 50 139 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

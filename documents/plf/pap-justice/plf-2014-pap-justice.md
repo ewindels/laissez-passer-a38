@@ -1450,18 +1450,17 @@ L’action sociale de la mission Justice est entièrement financée par le progr
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
-<!-- tableau id=p049-t205 pages=49 unite="(en millions d’euros)" -->
+<!-- tableau id=p049-t205 pages=49 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
-| Autorisations d’engagement | 2013 et avant | 2014 | 2015 et après | Total |
-| --- | --- | --- | --- | --- |
-| Crédits de paiement |  |  |  |  |
-| › Investissement | 986 |  |  | 986 |
-| + |  |  | 824 | 824 |
-| ›› Fonctionnement |  |  | 952 | 952 |
-| + |  |  | 952 | 952 |
-| ›› Financement |  |  | 1 090 | 1 090 |
-| + |  |  | 1 090 | 1 090 |
+|  |  | 2013 et avant | 2014 | 2015 et après | Total |
+| --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 986 |  |  | 986 |
+| + | Crédits de paiement |  |  | 824 | 824 |
+| › Fonctionnement | Autorisations d’engagement |  |  | 952 | 952 |
+| + | Crédits de paiement |  |  | 952 | 952 |
+| › Financement | Autorisations d’engagement |  |  | 1 090 | 1 090 |
+| + | Crédits de paiement |  |  | 1 090 | 1 090 |
 <!-- /tableau -->
 
 La construction du futur palais de justice de Paris répond, d’une part, à l’éclatement actuel des services du tribunal de grande instance de Paris, dispersé sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Le bâtiment du futur palais de justice de Paris accueillera le tribunal de grande instance de Paris, le tribunal de police, les tribunaux d’instance parisiens, les services de l’officier du ministère public. A la signature du contrat de partenariat public-privé intervenue le 15 février 2012 et destiné au financement de ce projet immobilier, la somme de 986 146 590 € a été engagée. Les premiers versements de crédits de paiement interviendront en 2017, lors de la prise de possession du bâtiment.

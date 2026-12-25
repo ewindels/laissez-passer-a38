@@ -237,18 +237,17 @@ Les crédits dédiés à l’aide aux victimes d’infractions pénales continue
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p012-t190 pages=12 unite="(en millions d'euros)" -->
+<!-- tableau id=p012-t190 pages=12 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| AE CP |  |  |
-| Initiative 21 : Objectif 100 % des services publiques numérisés | 47 | 54 |
-| + | 35 | 107 |
-| Plan de transformation numérique du ministère de la justice ( Construire l’État de l’âge numérique ) | 47 | 54 |
-| + | 35 | 107 |
-| Total | 47 | 54 |
-| + | 35 | 107 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 21 : Objectif 100 % des services publiques numérisés | AE | 47 | 54 |
+| + | CP | 35 | 107 |
+| Plan de transformation numérique du ministère de la justice ( Construire l’État de l’âge numérique ) | AE | 47 | 54 |
+| + | CP | 35 | 107 |
+| Total | AE | 47 | 54 |
+| + | CP | 35 | 107 |
 <!-- /tableau -->
 
 Le plan de transformation numérique du ministère de la justice a été initié en 2017 et comprend trois axes d’effort : adaptation du socle technique, développements applicatifs pour le service public numérique de la justice et conduite du changement.
@@ -2461,17 +2460,17 @@ Les dépenses propres à l'entretien courant prennent en compte l'exécution 201
 
 ### MARCHÉ DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-<!-- tableau id=p068-t232 pages=68 unite="(en millions d'euros)" -->
+<!-- tableau id=p068-t232 pages=68 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 MARCHÉ DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 39,7 | -0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 39,6 |
-| + | 1,5 | 0,7 | 0,7 | 0,8 | 0,8 | 31,6 | 36,0 |
-| Fonctionnement | 3,3 | 1,4 | 1,5 | 1,5 | 1,5 | 42,8 | 52,1 |
-| + | 3,3 | 1,4 | 1,5 | 1,5 | 1,5 | 42,8 | 52,1 |
-| Financement | 4,8 | 1,9 | 1,9 | 1,9 | 1,8 | 22,2 | 34,4 |
-| + | 4,8 | 1,9 | 1,9 | 1,9 | 1,8 | 22,2 | 34,4 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 39,7 | -0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 39,6 |
+| + | Crédits de paiement | 1,5 | 0,7 | 0,7 | 0,8 | 0,8 | 31,6 | 36,0 |
+| Fonctionnement | Autorisations d'engagement | 3,3 | 1,4 | 1,5 | 1,5 | 1,5 | 42,8 | 52,1 |
+| + | Crédits de paiement | 3,3 | 1,4 | 1,5 | 1,5 | 1,5 | 42,8 | 52,1 |
+| Financement | Autorisations d'engagement | 4,8 | 1,9 | 1,9 | 1,9 | 1,8 | 22,2 | 34,4 |
+| + | Crédits de paiement | 4,8 | 1,9 | 1,9 | 1,9 | 1,8 | 22,2 | 34,4 |
 <!-- /tableau -->
 
 Construit sur la presqu'île de Caen, le palais de justice de Caen regroupe le tribunal de grande instance et le tribunal d’instance. Le scénario d'une construction neuve s'était révélé moins coûteux que celui d'une réhabilitation du palais Fontette, bâtiment du 18è siècle qui abritait jusqu'alors le tribunal d'instance.
@@ -2486,17 +2485,17 @@ Au total, le loyer PPP pour Caen s'élèvera en 2020 à 4,2 M€ en CP.
 
 ### MARCHÉ DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
 
-<!-- tableau id=p068-t607 pages=68 unite="(en millions d'euros)" -->
+<!-- tableau id=p068-t607 pages=68 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 MARCHÉ DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 889,5 | -1,1 | 83,1 | 0,0 | 0,0 | 0,0 | 971,5 |
-| + | 4,3 | 15,7 | 16,9 | 17,9 | 18,7 | 651,4 | 724,9 |
-| Fonctionnement | 3,5 | 19,2 | 24,5 | 25,2 | 25,9 | 834,3 | 932,6 |
-| + | 3,5 | 19,2 | 24,5 | 25,2 | 25,9 | 834,3 | 932,6 |
-| Financement | 8,8 | 32,6 | 33,8 | 29,8 | 29,0 | 425,6 | 559,5 |
-| + | 8,8 | 32,6 | 33,8 | 29,8 | 29,0 | 425,6 | 559,5 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 889,5 | -1,1 | 83,1 | 0,0 | 0,0 | 0,0 | 971,5 |
+| + | Crédits de paiement | 4,3 | 15,7 | 16,9 | 17,9 | 18,7 | 651,4 | 724,9 |
+| Fonctionnement | Autorisations d'engagement | 3,5 | 19,2 | 24,5 | 25,2 | 25,9 | 834,3 | 932,6 |
+| + | Crédits de paiement | 3,5 | 19,2 | 24,5 | 25,2 | 25,9 | 834,3 | 932,6 |
+| Financement | Autorisations d'engagement | 8,8 | 32,6 | 33,8 | 29,8 | 29,0 | 425,6 | 559,5 |
+| + | Crédits de paiement | 8,8 | 32,6 | 33,8 | 29,8 | 29,0 | 425,6 | 559,5 |
 <!-- /tableau -->
 
 La construction du tribunal de Paris, dans le cadre d’un contrat de partenariat signé le 15  février 2012, a permis de répondre, d’une part, à l’éclatement antérieur des services du tribunal de grande instance de Paris, dispersé sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Le tribunal de Paris accueille le tribunal de grande instance de Paris, le service du procureur financier à compétence nationale, le tribunal d’instance de Paris issu du regroupement et de la fusion des vingt tribunaux d’instance d’arrondissement et le tribunal des affaires de sécurité sociale. La prise de possession est effective depuis le 11 août 2017 et la mise en service depuis le 9 avril 2018.
@@ -4497,15 +4496,15 @@ Les loyers ont commencé à être versés en 2015 pour les premiers sites des lo
 <!-- p. 120 -->
 <!-- entete-page: 120 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-<!-- tableau id=p120-t127 pages=120 unite="(en millions d'euros)" -->
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 531,3 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 531,3 |
-| + | 15,6 | 23,1 | 29,4 | 31,6 | 31,6 | 400,0 | 531,3 |
-| Fonctionnement | 46,3 | 26,0 | 33,5 | 30,2 | 30,2 | 582,4 | 748,4 |
-| + | 46,3 | 26,0 | 33,5 | 30,2 | 30,2 | 582,4 | 748,4 |
-| Financement | 34,9 | 15,7 | 22,1 | 21,4 | 21,4 | 268,0 | 383,3 |
-| + | 34,9 | 15,7 | 22,1 | 21,4 | 21,4 | 268,0 | 383,3 |
+<!-- tableau id=p120-t127 pages=120 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 531,3 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 531,3 |
+| + | Crédits de paiement | 15,6 | 23,1 | 29,4 | 31,6 | 31,6 | 400,0 | 531,3 |
+| Fonctionnement | Autorisations d'engagement | 46,3 | 26,0 | 33,5 | 30,2 | 30,2 | 582,4 | 748,4 |
+| + | Crédits de paiement | 46,3 | 26,0 | 33,5 | 30,2 | 30,2 | 582,4 | 748,4 |
+| Financement | Autorisations d'engagement | 34,9 | 15,7 | 22,1 | 21,4 | 21,4 | 268,0 | 383,3 |
+| + | Crédits de paiement | 34,9 | 15,7 | 22,1 | 21,4 | 21,4 | 268,0 | 383,3 |
 <!-- /tableau -->
 
 Une opération de refinancement est mise en œuvre à l'automne 2019 concernant les lots A et B. En PLF 2020, l’économie générée par cette opération est de 1,5 M€.
@@ -4581,17 +4580,17 @@ Par ailleurs, un retrait d’engagement de 4,6 M€ a été réalisé sur le lot
 
 Fin 2009, l’ensemble des autorisations d’engagement correspondant aux lots 1 à 3 a été engagé, soit 1 399,8 M€ dont 451,8 M€ d’AE de dédit.
 
-<!-- tableau id=p121-t348 pages=121 unite="(en millions d'euros)" -->
+<!-- tableau id=p121-t348 pages=121 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 Les loyers ont commencé à être versés en 2009 pour les premiers sites des lots 1 et 2, et en 2011 pour le lot 3.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 1 213,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 1 213,2 |
-| + | 258,2 | 34,1 | 34,1 | 34,1 | 34,1 | 818,6 | 1 213,2 |
-| Fonctionnement | 398,1 | 74,7 | 78,3 | 79,1 | 80,0 | 1 398,5 | 2 108,7 |
-| + | 398,1 | 74,7 | 78,3 | 79,1 | 80,0 | 1 398,5 | 2 108,7 |
-| Financement | 197,1 | 21,8 | 21,8 | 21,8 | 21,8 | 354,1 | 638,3 |
-| + | 197,1 | 21,8 | 21,8 | 21,8 | 21,8 | 354,1 | 638,3 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 1 213,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 1 213,2 |
+| + | Crédits de paiement | 258,2 | 34,1 | 34,1 | 34,1 | 34,1 | 818,6 | 1 213,2 |
+| Fonctionnement | Autorisations d'engagement | 398,1 | 74,7 | 78,3 | 79,1 | 80,0 | 1 398,5 | 2 108,7 |
+| + | Crédits de paiement | 398,1 | 74,7 | 78,3 | 79,1 | 80,0 | 1 398,5 | 2 108,7 |
+| Financement | Autorisations d'engagement | 197,1 | 21,8 | 21,8 | 21,8 | 21,8 | 354,1 | 638,3 |
+| + | Crédits de paiement | 197,1 | 21,8 | 21,8 | 21,8 | 21,8 | 354,1 | 638,3 |
 <!-- /tableau -->
 
 Pour 2020, une enveloppe de 101,8 M€ en AE=CP est prévue pour les loyers de titre 3 (fonctionnement et financement) et de 34,1 M€ en CP pour les loyers de titre 5 (investissement).
@@ -9623,15 +9622,15 @@ Le ministère de la justice a acquis, sous la forme d'un crédit-bail immobilier
 
 Cette acquisition a permis la mise en oeuvre du projet de regroupement des services centraux du ministère (secrétariat général, direction des services judiciaires, direction de l’administration pénitentiaire, direction de la protection judiciaire de la jeunesse) dans le parc du Millénaire à partir de septembre 2015, et la relocalisation des directions normatives (direction des affaires criminelles et des grâces, direction des affaires civiles et du sceau) sur le site historique place Vendôme.
 
-<!-- tableau id=p251-t375 pages=251 unite="(en millions d'euros)" -->
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| Fonctionnement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| Financement | 208,0 | 7,6 | 0,0 | 0,0 | 0,0 | 0,0 | 215,5 |
-| + | 20,4 | 12,5 | 12,7 | 12,9 | 13,1 | 144,0 | 215,5 |
+<!-- tableau id=p251-t375 pages=251 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| + | Crédits de paiement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Fonctionnement | Autorisations d'engagement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| + | Crédits de paiement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Financement | Autorisations d'engagement | 208,0 | 7,6 | 0,0 | 0,0 | 0,0 | 0,0 | 215,5 |
+| + | Crédits de paiement | 20,4 | 12,5 | 12,7 | 12,9 | 13,1 | 144,0 | 215,5 |
 <!-- /tableau -->
 
 Le coût total d'acquisition du bâtiment est de 241,5 M€ et se décompose comme suit :

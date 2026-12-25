@@ -333,18 +333,17 @@ Au total, ces premières modifications d’enveloppes traduisent l’exigence de
 
 ## 1. Mission « Cohésion des territoires »
 
-<!-- tableau id=p023-t152 pages=23 unite="(en millions d'euros)" -->
+<!-- tableau id=p023-t152 pages=23 unite="(en millions d'euros)" lignes=AE|CP -->
 \1. Mission « Cohésion des territoires »
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du | 260 | 320 |
-| + | 95 | 320 |
-| parc social |  |  |
-| Rénovation thermique des logements (ANAH) (transition écologique et énergique) (Accélérer la transition écologique) | 260 | 320 |
-| + | 95 | 320 |
-| Total | 260 | 320 |
-| + | 95 | 320 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | AE | 260 | 320 |
+| + | CP | 95 | 320 |
+| Rénovation thermique des logements (ANAH) (transition écologique et énergique) (Accélérer la transition écologique) | AE | 260 | 320 |
+| + | CP | 95 | 320 |
+| Total | AE | 260 | 320 |
+| + | CP | 95 | 320 |
 <!-- /tableau -->
 
 Conformément à l'objectif présidentiel de faire disparaître les « passoires thermiques » des propriétaires les plus précaires en 10 ans, une partie du grand plan d’investissement est mobilisé via l'Agence nationale de l'habitat (ANAH).
@@ -379,17 +378,17 @@ L’action 135-04, « Réglementation, politique technique et qualité de la con
 
 #### (en millions d'euros)
 
-<!-- tableau id=p024-t156 pages=24 -->
+<!-- tableau id=p024-t156 pages=24 lignes=AE|CP -->
 (en millions d'euros)
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 55 | 151 |
-| + | 55 | 161 |
-| Amélioration de la performance énergétique du parc immobilier de l’État | 55 | 151 |
-| (Accélérer la transition écologique) | 55 | 161 |
-| Total | 55 | 151 |
-| + | 55 | 161 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 55 | 151 |
+| + | CP | 55 | 161 |
+| Amélioration de la performance énergétique du parc immobilier de l’État |  | 55 | 151 |
+| (Accélérer la transition écologique) |  | 55 | 161 |
+| Total | AE | 55 | 151 |
+| + | CP | 55 | 161 |
 <!-- /tableau -->
 
 Compte tenu du fonctionnement spécifique du CAS immobilier et de la nécessité de procéder à une enquête auprès de l'ensemble des responsables de budget opérationnel de programme (RBOP) ministériels et préfectoraux, la situation de l'exécution au 30 juin 2019 ne peut pas être fournie à cette période de l'année (les cellules concernées sont donc renseignées par des évaluations statistiques, dans le tableau ci-dessus et les suivants). L'enquête auprès des RBOP est réalisée de façon annuelle : les résultats seront arrêtés au 31 décembre 2019 puis agrégés et analysés par le responsable de programme.
@@ -445,21 +444,21 @@ Cette action participera à hauteur de 21 % de son montant dans la mise en œuvr
 
 #### (en millions d'euros)
 
-<!-- tableau id=p026-t156 pages=26 -->
+<!-- tableau id=p026-t156 pages=26 lignes=AE|CP -->
 (en millions d'euros)
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 33 | 100 |
-| + | 9 | 65 |
-| Rénovation thermique des bâtiments publics des collectivités territoriales (Accélérer la transition écologique) | 33 | 100 |
-| + | 9 | 65 |
-| Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | 15 | 100 |
-| + | 3 | 65 |
-| Développement de transports publics durables (Accélérer la transition écologique) | 15 | 100 |
-| + | 3 | 65 |
-| Total | 48 | 200 |
-| + | 12 | 129 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 33 | 100 |
+| + | CP | 9 | 65 |
+| Rénovation thermique des bâtiments publics des collectivités territoriales (Accélérer la transition écologique) | AE | 33 | 100 |
+| + | CP | 9 | 65 |
+| Initiative 4 : Soutenir le développement de solutions de transports innovantes et répondants aux besoins des territoires | AE | 15 | 100 |
+| + | CP | 3 | 65 |
+| Développement de transports publics durables (Accélérer la transition écologique) | AE | 15 | 100 |
+| + | CP | 3 | 65 |
+| Total | AE | 48 | 200 |
+| + | CP | 12 | 129 |
 <!-- /tableau -->
 
 Comme depuis 2018, 200 M€ de la dotation de soutien à l’investissement local (DSIL) seront consacrés à soutenir en 2020 les collectivités territoriales dans la mise en œuvre des initiatives retenues dans le cadre du Grand plan d’investissement, soit 35 % des enveloppes régionales déléguées aux préfets en 2020.
@@ -486,32 +485,31 @@ L’action 119-01, « Soutien aux projets des communes et groupements de commune
 
 #### (en millions d'euros)
 
-<!-- tableau id=p027-t156 pages=27 -->
+<!-- tableau id=p027-t156 pages=27 lignes=AE|CP -->
 (en millions d'euros)
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du | 0 | 390 |
-| + | 0 | 390 |
-| parc social |  |  |
-| Transformer le crédit d’impôt pour la transition énergétique en une prime immédiatement perceptible (Accélérer la transition écologique) | 0 | 390 |
-| + | 0 | 390 |
-| Initiative 3 : Accompagner le remplacement de véhicules polluants | 544 | 405 |
-| + | 544 | 405 |
-| Accompagner le remplacement de véhicules polluants (Accélérer la transition écologique) | 544 | 405 |
-| + | 544 | 405 |
-| Initiative 5 : Moderniser les réseaux routiers et ferroviaires | 75 | 638 |
-| + | 75 | 638 |
-| Accélérer la rénovation du réseau ferré (Accélérer la transition écologique) | 0 | 488 |
-| + | 0 | 488 |
-| Soutenir la rénovation du réseau routier et des voies navigables (Transition écologique et solidaire) (Accélérer la transition écologique) | 75 | 150 |
-| + | 75 | 150 |
-| Initiative 8 : Développer des modèles de rupture pour la ville de demain | 79 | 158 |
-| + | 79 | 158 |
-| Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) (Transition écologique et solidaire) (Accélérer la transition écologique) | 79 | 158 |
-| + | 79 | 158 |
-| Total | 698 | 1 591 |
-| + | 698 | 1 591 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | AE | 0 | 390 |
+| + | CP | 0 | 390 |
+| Transformer le crédit d’impôt pour la transition énergétique en une prime immédiatement perceptible (Accélérer la transition écologique) | AE | 0 | 390 |
+| + | CP | 0 | 390 |
+| Initiative 3 : Accompagner le remplacement de véhicules polluants | AE | 544 | 405 |
+| + | CP | 544 | 405 |
+| Accompagner le remplacement de véhicules polluants (Accélérer la transition écologique) | AE | 544 | 405 |
+| + | CP | 544 | 405 |
+| Initiative 5 : Moderniser les réseaux routiers et ferroviaires | AE | 75 | 638 |
+| + | CP | 75 | 638 |
+| Accélérer la rénovation du réseau ferré (Accélérer la transition écologique) | AE | 0 | 488 |
+| + | CP | 0 | 488 |
+| Soutenir la rénovation du réseau routier et des voies navigables (Transition écologique et solidaire) (Accélérer la transition écologique) | AE | 75 | 150 |
+| + | CP | 75 | 150 |
+| Initiative 8 : Développer des modèles de rupture pour la ville de demain | AE | 79 | 158 |
+| + | CP | 79 | 158 |
+| Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) (Transition écologique et solidaire) (Accélérer la transition écologique) | AE | 79 | 158 |
+| + | CP | 79 | 158 |
+| Total | AE | 698 | 1 591 |
+| + | CP | 698 | 1 591 |
 <!-- /tableau -->
 
 Le GPI vise comme premier objectif à accélérer la transition écologique. L’enjeu est de mobiliser tous les acteurs, citoyens, entreprises, territoires pour placer l’économie française sur une trajectoire d’investissement permettant d’atteindre l’objectif de neutralité carbone en 2050. A cette fin, le GPI renforce les dispositifs financiers de l’État et de la Caisse des dépôts et consignations s’inscrivant dans les trois objectifs suivants :
@@ -645,17 +643,17 @@ Au 30 juin, les investissements pour le GPI prévus par SNCF Réseau (365 M€) 
 
 #### (en millions d'euros)
 
-<!-- tableau id=p031-t156 pages=31 -->
+<!-- tableau id=p031-t156 pages=31 lignes=AE|CP -->
 (en millions d'euros)
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 6 : Augmenter notre production d’énergie renouvelable | 0 | 368 |
-| + | 0 | 368 |
-| Soutenir la production d'énergies renouvelables (Accélérer la transition écologique) | 0 | 368 |
-| + | 0 | 368 |
-| Total | 0 | 368 |
-| + | 0 | 368 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 6 : Augmenter notre production d’énergie renouvelable | AE | 0 | 368 |
+| + | CP | 0 | 368 |
+| Soutenir la production d'énergies renouvelables (Accélérer la transition écologique) | AE | 0 | 368 |
+| + | CP | 0 | 368 |
+| Total | AE | 0 | 368 |
+| + | CP | 0 | 368 |
 <!-- /tableau -->
 
 La loi relative à la transition énergétique pour la croissance verte vise à atteindre un niveau d'énergies renouvelables de 23 % dans la consommation finale d'énergie en 2020 et 32 % en 2030. Le projet de loi relatif à l’énergie et au climat prévoit de renforcer l’objectif pour 2030 à hauteur de 33 %.
@@ -669,23 +667,23 @@ L’augmentation des dépenses du compte d’affectation spéciale « Transition
 
 #### (en millions d'euros)
 
-<!-- tableau id=p032-t156 pages=32 -->
+<!-- tableau id=p032-t156 pages=32 lignes=AE|CP -->
 (en millions d'euros)
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 11 : Former et accompagner vers l’emploi 1 million de chômeurs faiblement qualifiés | 242 | 589 |
-| + | 269 | 589 |
-| Plan d'investissement dans les compétences - P102 (Édifier une société de compétences) | 242 | 589 |
-| + | 269 | 589 |
-| Initiative 12 : Former et accompagner vers l’emploi 1 million de jeunes décrocheurs | 1 161 | 877 |
-| + | 510 | 508 |
-| Plan d'investissement dans les compétences - P103 (Édifier une société de compétences) | 1 161 | 865 |
-| + | 510 | 496 |
-| Plan d'investissement dans les compétences - P155 (Édifier une société de compétences) | 0 | 12 |
-| + | 0 | 12 |
-| Total | 1 403 | 1 466 |
-| + | 779 | 1 097 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 11 : Former et accompagner vers l’emploi 1 million de chômeurs faiblement qualifiés | AE | 242 | 589 |
+| + | CP | 269 | 589 |
+| Plan d'investissement dans les compétences - P102 (Édifier une société de compétences) | AE | 242 | 589 |
+| + | CP | 269 | 589 |
+| Initiative 12 : Former et accompagner vers l’emploi 1 million de jeunes décrocheurs | AE | 1 161 | 877 |
+| + | CP | 510 | 508 |
+| Plan d'investissement dans les compétences - P103 (Édifier une société de compétences) | AE | 1 161 | 865 |
+| + | CP | 510 | 496 |
+| Plan d'investissement dans les compétences - P155 (Édifier une société de compétences) | AE | 0 | 12 |
+| + | CP | 0 | 12 |
+| Total | AE | 1 403 | 1 466 |
+| + | CP | 779 | 1 097 |
 <!-- /tableau -->
 
 La ministre du travail porte la partie du GPI qui vise à rehausser le niveau de qualification en édifiant une société de compétences : le plan d'investissement dans les compétences (PIC). Doté de près de 14 Md€ sur la période 2018-2022, ce plan doit permettre de former et accompagner 2 millions de jeunes et demandeurs d'emplois peu ou pas qualifiés, tout en accélérant par l'investissement la transformation du système de formation professionnelle continue.
@@ -851,17 +849,17 @@ La répartition des enveloppes du PIA 3 au sein des différentes initiatives du 
 
 #### (en millions d'euros)
 
-<!-- tableau id=p037-t156 pages=37 -->
+<!-- tableau id=p037-t156 pages=37 lignes=AE|CP -->
 (en millions d'euros)
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 18 : Soutenir les filières stratégiques | 18 | 135 |
-| + | 36 | 110 |
-| Recherche et développement dans le domaine de l'aéronautique | 18 | 135 |
-| (Ancrer la compétitivité sur l’innovation) | 36 | 110 |
-| Total | 18 | 135 |
-| + | 36 | 110 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 18 : Soutenir les filières stratégiques | AE | 18 | 135 |
+| + | CP | 36 | 110 |
+| Recherche et développement dans le domaine de l'aéronautique |  | 18 | 135 |
+| (Ancrer la compétitivité sur l’innovation) |  | 36 | 110 |
+| Total | AE | 18 | 135 |
+| + | CP | 36 | 110 |
 <!-- /tableau -->
 
 L'action 14 du programme 190 « Recherche dans le domaine de l'aéronautique civile » relève intégralement depuis 2018 et pour la durée du quinquennat de l'action 18 du Grand plan d'investissement (GPI) « Soutenir les filières stratégiques ».
@@ -926,23 +924,23 @@ L’action 343-01, « Réseaux d'initiative publique», du programme 343 porte l
 
 #### (en millions d'euros)
 
-<!-- tableau id=p039-t172 pages=39 -->
+<!-- tableau id=p039-t172 pages=39 lignes=AE|CP -->
 (en millions d'euros)
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 26 : Stimuler la transformation des filières agricoles et agroalimentaires | 139 | 330 |
-| + | 155 | 244 |
-| Mesures forêt (Ancrer la compétitivité sur l’innovation) | 9 | 23 |
-| + | 1 | 18 |
-| MAEC-Bio (Ancrer la compétitivité sur l’innovation) | 57 | 232 |
-| + | 95 | 128 |
-| Modernisation (Ancrer la compétitivité sur l’innovation) | 73 | 67 |
-| + | 59 | 90 |
-| Fonds avenir bio (Ancrer la compétitivité sur l’innovation) | 0 | 8 |
-| + | 0 | 8 |
-| Total | 139 | 330 |
-| + | 155 | 244 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 26 : Stimuler la transformation des filières agricoles et agroalimentaires | AE | 139 | 330 |
+| + | CP | 155 | 244 |
+| Mesures forêt (Ancrer la compétitivité sur l’innovation) | AE | 9 | 23 |
+| + | CP | 1 | 18 |
+| MAEC-Bio (Ancrer la compétitivité sur l’innovation) | AE | 57 | 232 |
+| + | CP | 95 | 128 |
+| Modernisation (Ancrer la compétitivité sur l’innovation) | AE | 73 | 67 |
+| + | CP | 59 | 90 |
+| Fonds avenir bio (Ancrer la compétitivité sur l’innovation) | AE | 0 | 8 |
+| + | CP | 0 | 8 |
+| Total | AE | 139 | 330 |
+| + | CP | 155 | 244 |
 <!-- /tableau -->
 
 Le volet agricole du GPI a vocation à être le principal instrument d’intervention de l’État sur la période 2018-2022 pour stimuler les transformations des secteurs de l’agriculture, de l’agroalimentaire, de la forêt et du bois, de la pêche et de l’aquaculture en complément des dispositions prévues dans la loi pour l’équilibre des relations commerciales dans le secteur agricole et une alimentation saine et durable.
@@ -1067,17 +1065,17 @@ En juillet 2019, le MAA a conclu une convention avec Bpifrance relative au dépl
 
 #### (en millions d'euros)
 
-<!-- tableau id=p043-t156 pages=43 -->
+<!-- tableau id=p043-t156 pages=43 lignes=AE|CP -->
 (en millions d'euros)
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 26 : Stimuler la transformation des filières agricoles et agroalimentaires | 0 | 24 |
-| + | 0 | 24 |
-| Recherche appliquée et innovation ( Ancrer la compétitivité sur l’innovation ) | 0 | 24 |
-| + | 0 | 24 |
-| Total | 0 | 24 |
-| + | 0 | 24 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 26 : Stimuler la transformation des filières agricoles et agroalimentaires | AE | 0 | 24 |
+| + | CP | 0 | 24 |
+| Recherche appliquée et innovation ( Ancrer la compétitivité sur l’innovation ) | AE | 0 | 24 |
+| + | CP | 0 | 24 |
+| Total | AE | 0 | 24 |
+| + | CP | 0 | 24 |
 <!-- /tableau -->
 
 #### Programmation budgétaire 2020
@@ -1125,27 +1123,27 @@ L’action 776-01, « Recherche appliquée et innovation », du programme 776 po
 
 #### (en millions d'euros)
 
-<!-- tableau id=p045-t156 pages=45 -->
+<!-- tableau id=p045-t156 pages=45 lignes=AE|CP -->
 (en millions d'euros)
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 3 | 80 |
-| + | 2 | 168 |
-| Rénovation des cités administratives et autres sites domaniaux multi-occupants (Accélérer la transition écologique) | 3 | 80 |
-| + | 2 | 168 |
-| Initiative 20 : Créer un fonds pour la transformation publique | 8 | 200 |
-| + | 12 | 206 |
-| Fonds pour la transformation de l'action publique (Construire l’État de l’âge numérique) | 8 | 200 |
-| + | 12 | 206 |
-| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | 3 | 59 |
-| + | 2 | 61 |
-| Fonds d'accompagnement interministériel RH (Construire l’État de l’âge numérique) | 0 | 50 |
-| + | 0 | 50 |
-| Fonds pour l'accélération du financement des startups d'État (Construire l’État de l’âge numérique) | 3 | 9 |
-| + | 2 | 11 |
-| Total | 14 | 339 |
-| + | 16 | 435 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 3 | 80 |
+| + | CP | 2 | 168 |
+| Rénovation des cités administratives et autres sites domaniaux multi-occupants (Accélérer la transition écologique) | AE | 3 | 80 |
+| + | CP | 2 | 168 |
+| Initiative 20 : Créer un fonds pour la transformation publique | AE | 8 | 200 |
+| + | CP | 12 | 206 |
+| Fonds pour la transformation de l'action publique (Construire l’État de l’âge numérique) | AE | 8 | 200 |
+| + | CP | 12 | 206 |
+| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | AE | 3 | 59 |
+| + | CP | 2 | 61 |
+| Fonds d'accompagnement interministériel RH (Construire l’État de l’âge numérique) | AE | 0 | 50 |
+| + | CP | 0 | 50 |
+| Fonds pour l'accélération du financement des startups d'État (Construire l’État de l’âge numérique) | AE | 3 | 9 |
+| + | CP | 2 | 11 |
+| Total | AE | 14 | 339 |
+| + | CP | 16 | 435 |
 <!-- /tableau -->
 
 L’ensemble des crédits de la mission « Action et transformation publiques » est labellisé au titre du Grand plan d'investissement.
@@ -1237,17 +1235,17 @@ L’action 352-01, « Fonds pour l’accélération du financement des start-up 
 
 #### (en millions d'euros)
 
-<!-- tableau id=p048-t156 pages=48 -->
+<!-- tableau id=p048-t156 pages=48 lignes=AE|CP -->
 (en millions d'euros)
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 21 : Objectif 100 % des services publiques numérisés | 47 | 54 |
-| + | 35 | 107 |
-| Plan de transformation numérique du ministère de la justice (Construire l’État de l’âge numérique) | 47 | 54 |
-| + | 35 | 107 |
-| Total | 47 | 54 |
-| + | 35 | 107 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 21 : Objectif 100 % des services publiques numérisés | AE | 47 | 54 |
+| + | CP | 35 | 107 |
+| Plan de transformation numérique du ministère de la justice (Construire l’État de l’âge numérique) | AE | 47 | 54 |
+| + | CP | 35 | 107 |
+| Total | AE | 47 | 54 |
+| + | CP | 35 | 107 |
 <!-- /tableau -->
 
 Le plan de transformation numérique du ministère de la justice a été initié en 2017 et comprend trois axes d’effort : adaptation du socle technique, développements applicatifs pour le service public numérique de la justice et conduite du changement.
@@ -1301,17 +1299,17 @@ Depuis 2019, le programme de transformation de la chaîne de soutien s’inscrit
 
 #### (en millions d'euros)
 
-<!-- tableau id=p050-t156 pages=50 -->
+<!-- tableau id=p050-t156 pages=50 lignes=AE|CP -->
 (en millions d'euros)
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | 6 | 13 |
-| + | 4 | 13 |
-| Crédits de la direction interministérielle de la transformation publique (DITP) (Construire l’État de l’âge numérique) | 6 | 13 |
-| + | 4 | 13 |
-| Total | 6 | 13 |
-| + | 4 | 13 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | AE | 6 | 13 |
+| + | CP | 4 | 13 |
+| Crédits de la direction interministérielle de la transformation publique (DITP) (Construire l’État de l’âge numérique) | AE | 6 | 13 |
+| + | CP | 4 | 13 |
+| Total | AE | 6 | 13 |
+| + | CP | 4 | 13 |
 <!-- /tableau -->
 
 L’intégralité des crédits hors T2 de la Direction interministérielle de la transformation publique en 2020, soit 12,6 M€ en AE et CP, seront dédiés au « Grand plan d’investissement », en faveur du 4ème axe « Construire l’État de l’âge du numérique », en son initiative 22 « Renforcer les dispositifs d’accompagnement des réformes ». Cette initiative doit permettre de renforcer la capacité d’accompagnement des administrations et des agents dans les réformes d’action en cours et de s’assurer ainsi de leur réussite.

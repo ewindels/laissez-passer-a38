@@ -3133,28 +3133,25 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p088-t151 pages=88 unite="(en milliers d'euros)" -->
+<!-- tableau id=p088-t151 pages=88 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1. Planification des fréquences, prospective | 2 855 | 796 | 796 | 0 | 0 | 35 | 35 | 3 686 | 3 686 |
-| + | 0 | 616 | 709 | 0 | 0 | 14 | 0 | 630 | 709 |
-| et négociation |  |  |  |  |  |  |  |  |  |
-| 2. Gestion des fréquences et des | 4 258 | 898 | 898 | 0 | 0 | 732 | 732 | 5 888 | 5 888 |
-| + | 0 | 744 | 711 | 0 | 0 | 683 | 576 | 1 427 | 1 287 |
-| bases de données |  |  |  |  |  |  |  |  |  |
-| 3. Contrôle du spectre | 8 806 | 2 318 | 2 318 | 0 | 0 | 5 144 | 5 144 | 16 268 | 16 268 |
-| + | 0 | 4 261 | 2 251 | 0 | 0 | 5 205 | 5 152 | 9 466 | 7 403 |
-| 4. Protection de la réception télévisuelle | 2 380 | 6 132 | 6 132 | 0 | 0 | 80 | 80 | 8 592 | 8 592 |
-| + | 0 | 5 664 | 5 640 | 0 | 0 | 37 | 37 | 5 700 | 5 677 |
-| 5. Exposition du public aux champs | 1 358 | 4 755 | 4 755 | 0 | 0 | 176 | 176 | 6 289 | 6 289 |
-| + | 0 | 4 652 | 4 215 | 0 | 0 | 160 | 551 | 4 813 | 4 766 |
-| électromagnétiques |  |  |  |  |  |  |  |  |  |
-| 6. Support | 6 693 | 4 422 | 4 422 | 0 | 0 | 653 | 653 | 11 768 | 11 768 |
-| + | 24 957 | 4 083 | 4 211 | 0 | 0 | 585 | 766 | 29 624 | 29 934 |
-| Total | 26 350 | 19 321 | 19 321 | 0 | 0 | 6 820 | 6 820 | 52 491 | 52 491 |
-| + | 24 957 | 20 020 | 17 737 | 0 | 0 | 6 684 | 7 081 | 51 660 | 49 776 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Planification des fréquences, prospective et négociation | Budget initial | 2 855 | 796 | 796 | 0 | 0 | 35 | 35 | 3 686 | 3 686 |
+| + | Compte financier * | 0 | 616 | 709 | 0 | 0 | 14 | 0 | 630 | 709 |
+| 2. Gestion des fréquences et des bases de données | Budget initial | 4 258 | 898 | 898 | 0 | 0 | 732 | 732 | 5 888 | 5 888 |
+| + | Compte financier * | 0 | 744 | 711 | 0 | 0 | 683 | 576 | 1 427 | 1 287 |
+| 3. Contrôle du spectre | Budget initial | 8 806 | 2 318 | 2 318 | 0 | 0 | 5 144 | 5 144 | 16 268 | 16 268 |
+| + | Compte financier * | 0 | 4 261 | 2 251 | 0 | 0 | 5 205 | 5 152 | 9 466 | 7 403 |
+| 4. Protection de la réception télévisuelle | Budget initial | 2 380 | 6 132 | 6 132 | 0 | 0 | 80 | 80 | 8 592 | 8 592 |
+| + | Compte financier * | 0 | 5 664 | 5 640 | 0 | 0 | 37 | 37 | 5 700 | 5 677 |
+| 5. Exposition du public aux champs électromagnétiques | Budget initial | 1 358 | 4 755 | 4 755 | 0 | 0 | 176 | 176 | 6 289 | 6 289 |
+| + | Compte financier * | 0 | 4 652 | 4 215 | 0 | 0 | 160 | 551 | 4 813 | 4 766 |
+| 6. Support | Budget initial | 6 693 | 4 422 | 4 422 | 0 | 0 | 653 | 653 | 11 768 | 11 768 |
+| + | Compte financier * | 24 957 | 4 083 | 4 211 | 0 | 0 | 585 | 766 | 29 624 | 29 934 |
+| Total | Budget initial | 26 350 | 19 321 | 19 321 | 0 | 0 | 6 820 | 6 820 | 52 491 | 52 491 |
+| + | Compte financier * | 24 957 | 20 020 | 17 737 | 0 | 0 | 6 684 | 7 081 | 51 660 | 49 776 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -3398,22 +3395,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p093-t141 pages=93 unite="(en milliers d'euros)" -->
+<!-- tableau id=p093-t141 pages=93 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 Administrer les titres de propriété | 0 | 32 830 | 32 560 | 0 | 0 | 2 665 | 2 815 | 35 495 | 35 375 |
-| + | 0 | 32 151 | 32 156 | 0 | 0 | 7 622 | 4 349 | 39 773 | 36 505 |
-| intellectuelle |  |  |  |  |  |  |  |  |  |
-| 2 Gérer les relations avec les clients | 0 | 6 352 | 6 252 | 0 | 0 | 710 | 350 | 7 062 | 6 602 |
-| + | 0 | 8 595 | 8 535 | 0 | 0 | 0 | 42 | 8 595 | 8 578 |
-| 3 Soutenir et appuyer la propriété intellectuelle | 0 | 4 085 | 4 015 | 0 | 0 | 725 | 425 | 4 810 | 4 440 |
-| + | 0 | 3 418 | 3 392 | 0 | 0 | 54 | 3 | 3 472 | 3 395 |
-| 4 Gérer l'INPI de façon performante | 60 826 | 21 842 | 21 415 | 0 | 0 | 4 482 | 4 575 | 87 150 | 86 816 |
-| + | 58 715 | 20 221 | 19 874 | 0 | 0 | 2 308 | 2 706 | 81 244 | 81 295 |
-| Total | 60 826 | 65 109 | 64 242 | 0 | 0 | 8 582 | 8 165 | 134 517 | 133 233 |
-| + | 58 715 | 64 386 | 63 958 | 0 | 0 | 9 984 | 7 101 | 133 085 | 129 773 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 Administrer les titres de propriété intellectuelle | Budget initial | 0 | 32 830 | 32 560 | 0 | 0 | 2 665 | 2 815 | 35 495 | 35 375 |
+| + | Compte financier * | 0 | 32 151 | 32 156 | 0 | 0 | 7 622 | 4 349 | 39 773 | 36 505 |
+| 2 Gérer les relations avec les clients | Budget initial | 0 | 6 352 | 6 252 | 0 | 0 | 710 | 350 | 7 062 | 6 602 |
+| + | Compte financier * | 0 | 8 595 | 8 535 | 0 | 0 | 0 | 42 | 8 595 | 8 578 |
+| 3 Soutenir et appuyer la propriété intellectuelle | Budget initial | 0 | 4 085 | 4 015 | 0 | 0 | 725 | 425 | 4 810 | 4 440 |
+| + | Compte financier * | 0 | 3 418 | 3 392 | 0 | 0 | 54 | 3 | 3 472 | 3 395 |
+| 4 Gérer l'INPI de façon performante | Budget initial | 60 826 | 21 842 | 21 415 | 0 | 0 | 4 482 | 4 575 | 87 150 | 86 816 |
+| + | Compte financier * | 58 715 | 20 221 | 19 874 | 0 | 0 | 2 308 | 2 706 | 81 244 | 81 295 |
+| Total | Budget initial | 60 826 | 65 109 | 64 242 | 0 | 0 | 8 582 | 8 165 | 134 517 | 133 233 |
+| + | Compte financier * | 58 715 | 64 386 | 63 958 | 0 | 0 | 9 984 | 7 101 | 133 085 | 129 773 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -3660,21 +3656,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p098-t645 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t645 pages=98 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Attractivité (Invest) | 4 812 | 883 | 937 | 0 | 0 | 0 | 0 | 5 695 | 5 749 |
-| + | 5 460 | 813 | 873 | 0 | 0 | 0 | 0 | 6 272 | 6 332 |
-| Business Transverse et | 56 200 | 20 892 | 21 131 | 0 | 0 | 382 | 347 | 77 474 | 77 677 |
-| Support | 56 768 | 21 057 | 20 289 | 0 | 0 | 163 | 183 | 77 987 | 77 240 |
-| Export | 19 992 | 369 821 | 378 143 | 0 | 0 | 0 | 0 | 389 813 | 398 135 |
-| + | 22 779 | 388 367 | 404 932 | 0 | 0 | 557 | 421 | 411 702 | 428 132 |
-| Support | 23 079 | 22 518 | 23 813 | 0 | 0 | 11 093 | 11 226 | 56 690 | 58 119 |
-| + | 19 367 | 25 224 | 22 449 | 0 | 0 | 8 952 | 7 388 | 53 542 | 49 204 |
-| Total | 104 083 | 414 114 | 424 024 | 0 | 0 | 11 475 | 11 573 | 529 672 | 539 680 |
-| + | 104 373 | 435 460 | 448 543 | 0 | 0 | 9 671 | 7 992 | 549 505 | 560 908 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Attractivité (Invest) | Budget initial | 4 812 | 883 | 937 | 0 | 0 | 0 | 0 | 5 695 | 5 749 |
+| + | Compte financier * | 5 460 | 813 | 873 | 0 | 0 | 0 | 0 | 6 272 | 6 332 |
+| Business Transverse et |  | 56 200 | 20 892 | 21 131 | 0 | 0 | 382 | 347 | 77 474 | 77 677 |
+| Support |  | 56 768 | 21 057 | 20 289 | 0 | 0 | 163 | 183 | 77 987 | 77 240 |
+| Export | Budget initial | 19 992 | 369 821 | 378 143 | 0 | 0 | 0 | 0 | 389 813 | 398 135 |
+| + | Compte financier * | 22 779 | 388 367 | 404 932 | 0 | 0 | 557 | 421 | 411 702 | 428 132 |
+| Support | Budget initial | 23 079 | 22 518 | 23 813 | 0 | 0 | 11 093 | 11 226 | 56 690 | 58 119 |
+| + | Compte financier * | 19 367 | 25 224 | 22 449 | 0 | 0 | 8 952 | 7 388 | 53 542 | 49 204 |
+| Total | Budget initial | 104 083 | 414 114 | 424 024 | 0 | 0 | 11 475 | 11 573 | 529 672 | 539 680 |
+| + | Compte financier * | 104 373 | 435 460 | 448 543 | 0 | 0 | 9 671 | 7 992 | 549 505 | 560 908 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

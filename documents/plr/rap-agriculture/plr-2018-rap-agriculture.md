@@ -157,23 +157,23 @@ S’inscrivant dans le cadre du Grand plan d’investissement (GPI) 2018-2022 pr
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p009-t578 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t578 pages=9 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Prévision | 2018 Exécution |
-| --- | --- | --- |
-| Initiative 26: Stimuler la transformation des filieres agricoles et agroalimentaires | 0 | 169 |
-| + | 0 | 253 |
-| › Fonds avenir bio (Ancrer la compétitivité sur l’innovation) | 0 | 6 |
-| + | 0 | 6 |
-| › MAEC-Bio (Ancrer la compétitivité sur l’innovation) | 0 | 69 |
-| + | 0 | 141 |
-| › Mesures forêt (Ancrer la compétitivité sur l’innovation) | 0 | 23 |
-| + | 0 | 18 |
-| › Modernisation (Ancrer la compétitivité sur l’innovation) | 0 | 71 |
-| + | 0 | 88 |
-| Total | 0 | 169 |
-| + | 0 | 253 |
+| Initiative / Action GPI |  | 2018 Prévision | 2018 Exécution |
+| --- | --- | --- | --- |
+| Initiative 26: Stimuler la transformation des filieres agricoles et agroalimentaires | AE | 0 | 169 |
+| + | CP | 0 | 253 |
+| › Fonds avenir bio (Ancrer la compétitivité sur l’innovation) | AE | 0 | 6 |
+| + | CP | 0 | 6 |
+| › MAEC-Bio (Ancrer la compétitivité sur l’innovation) | AE | 0 | 69 |
+| + | CP | 0 | 141 |
+| › Mesures forêt (Ancrer la compétitivité sur l’innovation) | AE | 0 | 23 |
+| + | CP | 0 | 18 |
+| › Modernisation (Ancrer la compétitivité sur l’innovation) | AE | 0 | 71 |
+| + | CP | 0 | 88 |
+| Total | AE | 0 | 169 |
+| + | CP | 0 | 253 |
 <!-- /tableau -->
 
 <!-- p. 10 -->

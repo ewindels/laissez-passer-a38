@@ -4698,29 +4698,28 @@ Le coût d’exploitation et de fonctionnement du RRF, en cible, sera quasiment 
 
 Le ministère de la défense a signé, en 2008, une AOT-LOA pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) a Issy-les-Moulineaux. La gestion financière de l’AOT-LOA, portée par le programme 152 ≪ Gendarmerie nationale , a été transférée en 2012 sur le programme 216 dans le cadre de la ≫ rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale.
 
-<!-- tableau id=p121-t231 pages=121 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161 068 645 | 161 068 645 | 0 |  |  |  |  |  |  |
-| + | 13 440 810 | 13 440 810 | 2 970 339 | 2 970 339 | 3 098 983 | 3 098 983 | 3 233 291 | 3 356 488 | 134 968 734 |
-| Fonctionnement | 18 868 269 | 18 868 269 | 3 826 357 | 3 832 517 | 3 991 754 | 3 855 014 | 4 063 381 | 4 128 669 | 112 454 607 |
-| + | 18 868 269 | 18 868 269 | 3 826 357 | 3 832 517 | 3 991 754 | 3 855 014 | 4 063 381 | 4 128 669 | 112 454 607 |
-| Financement | 34 691 854 | 34 691 854 | 6 358 701 | 6 358 701 | 6 230 057 | 6 230 057 | 6 095 749 | 5 972 552 | 79 599 186 |
-| + | 34 691 854 | 34 691 854 | 6 358 701 | 3 358 701 | 6 230 057 | 6 230 057 | 6 095 749 | 5 972 552 | 79 599 186 |
+<!-- tableau id=p121-t231 pages=121 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 161 068 645 | 161 068 645 | 0 |  |  |  |  |  |  |
+| + | CP | 13 440 810 | 13 440 810 | 2 970 339 | 2 970 339 | 3 098 983 | 3 098 983 | 3 233 291 | 3 356 488 | 134 968 734 |
+| Fonctionnement | AE | 18 868 269 | 18 868 269 | 3 826 357 | 3 832 517 | 3 991 754 | 3 855 014 | 4 063 381 | 4 128 669 | 112 454 607 |
+| + | CP | 18 868 269 | 18 868 269 | 3 826 357 | 3 832 517 | 3 991 754 | 3 855 014 | 4 063 381 | 4 128 669 | 112 454 607 |
+| Financement | AE | 34 691 854 | 34 691 854 | 6 358 701 | 6 358 701 | 6 230 057 | 6 230 057 | 6 095 749 | 5 972 552 | 79 599 186 |
+| + | CP | 34 691 854 | 34 691 854 | 6 358 701 | 3 358 701 | 6 230 057 | 6 230 057 | 6 095 749 | 5 972 552 | 79 599 186 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / CONTRAT DE PARTENARIAT/CREDIT BAIL IMMOBILIER GARANCE
 
-<!-- tableau id=p121-t433 pages=121 -->
+<!-- tableau id=p121-t433 pages=121 lignes=AE|CP -->
 L’acquisition de l’immeuble « Le Garance » (Paris 20ème), livré en 2015 et occupé par sept services du ministère de l’intérieur, fait l’objet d’un crédit-bail immobilier (CBI) signé en 2014.
 
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 140 960 155 | 140 960 155 |  |  |  |  |  |  |  |
-| + | 9 750 635 | 9 750 635 | 8 087 725 | 8 087 725 | 8 359 025 | 8 359 025 | 8 636 635 | 8 920 680 | 97 205 450 |
-| Fonctionnement |  |  |  |  |  |  |  |  |  |
-| Financement | 16 894 292 | 16 894 292 |  |  |  |  |  |  |  |
-| + | 2 784 061 | 2 784 061 | 2 088 711 | 2 088 711 | 1 961 061 | 1 961 061 | 1 829 156 | 1 692 897 | 6 538 406 |
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement Fonctionnement | AE | 140 960 155 | 140 960 155 |  |  |  |  |  |  |  |
+| + | CP | 9 750 635 | 9 750 635 | 8 087 725 | 8 087 725 | 8 359 025 | 8 359 025 | 8 636 635 | 8 920 680 | 97 205 450 |
+| Financement | AE | 16 894 292 | 16 894 292 |  |  |  |  |  |  |  |
+| + | CP | 2 784 061 | 2 784 061 | 2 088 711 | 2 088 711 | 1 961 061 | 1 961 061 | 1 829 156 | 1 692 897 | 6 538 406 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / CONTRAT DE PARTENARIAT / CREDIT-BAIL IMMOBILIER POLE DE RENSEIGNEMENTS DE LEVALLOIS

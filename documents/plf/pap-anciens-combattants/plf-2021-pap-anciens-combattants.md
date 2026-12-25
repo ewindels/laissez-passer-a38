@@ -202,24 +202,24 @@ Le programme 169, dans la continuité des exercices antérieurs, verra égalemen
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p010-t249 pages=10 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 167 – Liens entre la Nation et son armée | 29 410 670 | 29 410 670 |  | 29 410 670 | 38 917 512 |
-| + | 29 396 092 | 29 396 092 |  | 29 396 092 | 38 796 542 |
-| › Autres dépenses (Hors titre 2) | 29 410 670 | 29 410 670 |  | 29 410 670 | 38 917 512 |
-| + | 29 396 092 | 29 396 092 |  | 29 396 092 | 38 796 542 |
-| 169 – Reconnaissance et réparation en faveur du monde combattant | 1 965 655 271 | 2 023 277 073 |  | 2 023 277 073 | 1 954 150 913 |
-| + | 1 965 655 271 | 2 036 977 073 |  | 2 036 977 073 | 1 957 850 913 |
-| › Autres dépenses (Hors titre 2) | 1 965 655 271 | 2 023 277 073 |  | 2 023 277 073 | 1 954 150 913 |
-| + | 1 965 655 271 | 2 036 977 073 |  | 2 036 977 073 | 1 957 850 913 |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | 93 536 957 | 93 536 957 |  | 93 536 957 | 93 138 212 |
-| + | 93 536 957 | 93 536 957 |  | 93 536 957 | 93 138 212 |
-| seconde guerre mondiale |  |  |  |  |  |
-| › Dépenses de personnel (Titre 2) | 1 489 024 | 1 489 024 |  | 1 489 024 | 1 478 567 |
-| + | 1 489 024 | 1 489 024 |  | 1 489 024 | 1 478 567 |
-| › Autres dépenses (Hors titre 2) | 92 047 933 | 92 047 933 |  | 92 047 933 | 91 659 645 |
-| + | 92 047 933 | 92 047 933 |  | 92 047 933 | 91 659 645 |
+<!-- tableau id=p010-t249 pages=10 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 167 – Liens entre la Nation et son armée | AE | 29 410 670 | 29 410 670 |  | 29 410 670 | 38 917 512 |
+| + | CP | 29 396 092 | 29 396 092 |  | 29 396 092 | 38 796 542 |
+| › Autres dépenses (Hors titre 2) | AE | 29 410 670 | 29 410 670 |  | 29 410 670 | 38 917 512 |
+| + | CP | 29 396 092 | 29 396 092 |  | 29 396 092 | 38 796 542 |
+| 169 – Reconnaissance et réparation en faveur du monde combattant | AE | 1 965 655 271 | 2 023 277 073 |  | 2 023 277 073 | 1 954 150 913 |
+| + | CP | 1 965 655 271 | 2 036 977 073 |  | 2 036 977 073 | 1 957 850 913 |
+| › Autres dépenses (Hors titre 2) | AE | 1 965 655 271 | 2 023 277 073 |  | 2 023 277 073 | 1 954 150 913 |
+| + | CP | 1 965 655 271 | 2 036 977 073 |  | 2 036 977 073 | 1 957 850 913 |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | AE | 93 536 957 | 93 536 957 |  | 93 536 957 | 93 138 212 |
+| + | CP | 93 536 957 | 93 536 957 |  | 93 536 957 | 93 138 212 |
+| seconde guerre mondiale |  |  |  |  |  |  |
+| › Dépenses de personnel (Titre 2) | AE | 1 489 024 | 1 489 024 |  | 1 489 024 | 1 478 567 |
+| + | CP | 1 489 024 | 1 489 024 |  | 1 489 024 | 1 478 567 |
+| › Autres dépenses (Hors titre 2) | AE | 92 047 933 | 92 047 933 |  | 92 047 933 | 91 659 645 |
+| + | CP | 92 047 933 | 92 047 933 |  | 92 047 933 | 91 659 645 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

@@ -337,23 +337,23 @@ L’activité du réseau consulaire se maintient à un niveau soutenu. La déliv
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p015-t239 pages=15 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 105 – Action de la France en Europe et dans le monde | 2 693 105 108 | 2 685 599 416 |  | 2 685 599 416 | 2 681 809 076 |
-| + | 2 697 674 120 | 2 690 168 428 |  | 2 690 168 428 | 2 691 569 457 |
-| › Dépenses de personnel (Titre 2) | 1 385 974 708 | 1 385 974 708 |  | 1 385 974 708 | 1 393 024 599 |
-| + | 1 385 974 708 | 1 385 974 708 |  | 1 385 974 708 | 1 393 024 599 |
-| › Autres dépenses (Hors titre 2) | 1 307 130 400 | 1 299 624 708 |  | 1 299 624 708 | 1 288 784 477 |
-| + | 1 311 699 412 | 1 304 193 720 |  | 1 304 193 720 | 1 298 544 858 |
-| 185 – Diplomatie culturelle et d'influence | 605 940 405 | 611 326 220 |  | 611 326 220 | 606 126 220 |
-| + | 605 940 405 | 611 326 220 |  | 611 326 220 | 606 126 220 |
-| › Autres dépenses (Hors titre 2) | 605 940 405 | 611 326 220 |  | 611 326 220 | 606 126 220 |
-| + | 605 940 405 | 611 326 220 |  | 611 326 220 | 606 126 220 |
-| 151 – Français à l'étranger et affaires consulaires | 153 407 100 | 152 526 977 |  | 152 526 977 | 166 473 620 |
-| + | 153 810 800 | 152 930 677 |  | 152 930 677 | 166 684 620 |
-| › Autres dépenses (Hors titre 2) | 153 407 100 | 152 526 977 |  | 152 526 977 | 166 473 620 |
-| + | 153 810 800 | 152 930 677 |  | 152 930 677 | 166 684 620 |
+<!-- tableau id=p015-t239 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 105 – Action de la France en Europe et dans le monde | AE | 2 693 105 108 | 2 685 599 416 |  | 2 685 599 416 | 2 681 809 076 |
+| + | CP | 2 697 674 120 | 2 690 168 428 |  | 2 690 168 428 | 2 691 569 457 |
+| › Dépenses de personnel (Titre 2) | AE | 1 385 974 708 | 1 385 974 708 |  | 1 385 974 708 | 1 393 024 599 |
+| + | CP | 1 385 974 708 | 1 385 974 708 |  | 1 385 974 708 | 1 393 024 599 |
+| › Autres dépenses (Hors titre 2) | AE | 1 307 130 400 | 1 299 624 708 |  | 1 299 624 708 | 1 288 784 477 |
+| + | CP | 1 311 699 412 | 1 304 193 720 |  | 1 304 193 720 | 1 298 544 858 |
+| 185 – Diplomatie culturelle et d'influence | AE | 605 940 405 | 611 326 220 |  | 611 326 220 | 606 126 220 |
+| + | CP | 605 940 405 | 611 326 220 |  | 611 326 220 | 606 126 220 |
+| › Autres dépenses (Hors titre 2) | AE | 605 940 405 | 611 326 220 |  | 611 326 220 | 606 126 220 |
+| + | CP | 605 940 405 | 611 326 220 |  | 611 326 220 | 606 126 220 |
+| 151 – Français à l'étranger et affaires consulaires | AE | 153 407 100 | 152 526 977 |  | 152 526 977 | 166 473 620 |
+| + | CP | 153 810 800 | 152 930 677 |  | 152 930 677 | 166 684 620 |
+| › Autres dépenses (Hors titre 2) | AE | 153 407 100 | 152 526 977 |  | 152 526 977 | 166 473 620 |
+| + | CP | 153 810 800 | 152 930 677 |  | 152 930 677 | 166 684 620 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

@@ -695,27 +695,27 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p026-t249 pages=26 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 56 743 576 489 | 56 743 576 489 |  | 56 743 576 489 | 57 584 626 487 |
-| + | 56 743 576 489 | 56 743 576 489 |  | 56 743 576 489 | 57 584 626 487 |
-| › Dépenses de personnel (Titre 2) | 56 740 576 489 | 56 740 576 489 |  | 56 740 576 489 | 57 581 626 487 |
-| + | 56 740 576 489 | 56 740 576 489 |  | 56 740 576 489 | 57 581 626 487 |
-| › Autres dépenses (Hors titre 2) | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| + | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| 742 – Ouvriers des établissements industriels de l'État | 1 937 512 232 | 1 937 512 232 |  | 1 937 512 232 | 1 930 789 335 |
-| + | 1 937 512 232 | 1 937 512 232 |  | 1 937 512 232 | 1 930 789 335 |
-| › Dépenses de personnel (Titre 2) | 1 930 823 214 | 1 930 823 214 |  | 1 930 823 214 | 1 924 173 704 |
-| + | 1 930 823 214 | 1 930 823 214 |  | 1 930 823 214 | 1 924 173 704 |
-| › Autres dépenses (Hors titre 2) | 6 689 018 | 6 689 018 |  | 6 689 018 | 6 615 631 |
-| + | 6 689 018 | 6 689 018 |  | 6 689 018 | 6 615 631 |
-| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 543 513 468 | 1 543 513 468 |  | 1 543 513 468 | 1 460 576 918 |
-| + | 1 543 513 468 | 1 543 513 468 |  | 1 543 513 468 | 1 460 576 918 |
-| › Dépenses de personnel (Titre 2) | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
-| + | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
-| › Autres dépenses (Hors titre 2) | 1 527 513 468 | 1 527 513 468 |  | 1 527 513 468 | 1 444 576 918 |
-| + | 1 527 513 468 | 1 527 513 468 |  | 1 527 513 468 | 1 444 576 918 |
+<!-- tableau id=p026-t249 pages=26 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | AE | 56 743 576 489 | 56 743 576 489 |  | 56 743 576 489 | 57 584 626 487 |
+| + | CP | 56 743 576 489 | 56 743 576 489 |  | 56 743 576 489 | 57 584 626 487 |
+| › Dépenses de personnel (Titre 2) | AE | 56 740 576 489 | 56 740 576 489 |  | 56 740 576 489 | 57 581 626 487 |
+| + | CP | 56 740 576 489 | 56 740 576 489 |  | 56 740 576 489 | 57 581 626 487 |
+| › Autres dépenses (Hors titre 2) | AE | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| + | CP | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| 742 – Ouvriers des établissements industriels de l'État | AE | 1 937 512 232 | 1 937 512 232 |  | 1 937 512 232 | 1 930 789 335 |
+| + | CP | 1 937 512 232 | 1 937 512 232 |  | 1 937 512 232 | 1 930 789 335 |
+| › Dépenses de personnel (Titre 2) | AE | 1 930 823 214 | 1 930 823 214 |  | 1 930 823 214 | 1 924 173 704 |
+| + | CP | 1 930 823 214 | 1 930 823 214 |  | 1 930 823 214 | 1 924 173 704 |
+| › Autres dépenses (Hors titre 2) | AE | 6 689 018 | 6 689 018 |  | 6 689 018 | 6 615 631 |
+| + | CP | 6 689 018 | 6 689 018 |  | 6 689 018 | 6 615 631 |
+| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | AE | 1 543 513 468 | 1 543 513 468 |  | 1 543 513 468 | 1 460 576 918 |
+| + | CP | 1 543 513 468 | 1 543 513 468 |  | 1 543 513 468 | 1 460 576 918 |
+| › Dépenses de personnel (Titre 2) | AE | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
+| + | CP | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 1 527 513 468 | 1 527 513 468 |  | 1 527 513 468 | 1 444 576 918 |
+| + | CP | 1 527 513 468 | 1 527 513 468 |  | 1 527 513 468 | 1 444 576 918 |
 <!-- /tableau -->
 
 <!-- p. 27 -->

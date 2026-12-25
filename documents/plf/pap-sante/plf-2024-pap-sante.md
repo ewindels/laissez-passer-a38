@@ -400,22 +400,22 @@ Les prévisions (de 2023 à 2026) ont été réalisées par une incrémentation 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p015-t250 pages=15 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 204 – Prévention, sécurité sanitaire et offre de soins | 212 791 268 | 212 791 268 |  | 212 791 268 | 220 081 268 |
-| + | 216 091 268 | 216 091 268 |  | 216 091 268 | 223 381 268 |
-| › Dépenses de personnel (Titre 2) | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 300 000 |
-| + | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 300 000 |
-| › Autres dépenses (Hors titre 2) | 211 791 268 | 211 791 268 |  | 211 791 268 | 218 781 268 |
-| + | 215 091 268 | 215 091 268 |  | 215 091 268 | 222 081 268 |
-| 183 – Protection maladie | 1 220 300 000 | 1 220 300 000 |  | 1 220 300 000 | 1 216 300 000 |
-| + | 1 220 300 000 | 1 220 300 000 |  | 1 220 300 000 | 1 216 300 000 |
-| › Autres dépenses (Hors titre 2) | 1 220 300 000 | 1 220 300 000 |  | 1 220 300 000 | 1 216 300 000 |
-| + | 1 220 300 000 | 1 220 300 000 |  | 1 220 300 000 | 1 216 300 000 |
-| 379 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | 1 930 400 000 1 930 400 000 | 1 930 400 000 1 930 400 000 |  | 1 930 400 000 1 930 400 000 | 906 900 000 906 900 000 |
-| Autres dépenses (Hors titre 2) | 1 930 400 000 | 1 930 400 000 |  | 1 930 400 000 | 906 900 000 |
-| + | 1 930 400 000 | 1 930 400 000 |  | 1 930 400 000 | 906 900 000 |
+<!-- tableau id=p015-t250 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 204 – Prévention, sécurité sanitaire et offre de soins | AE | 212 791 268 | 212 791 268 |  | 212 791 268 | 220 081 268 |
+| + | CP | 216 091 268 | 216 091 268 |  | 216 091 268 | 223 381 268 |
+| › Dépenses de personnel (Titre 2) | AE | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 300 000 |
+| + | CP | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 300 000 |
+| › Autres dépenses (Hors titre 2) | AE | 211 791 268 | 211 791 268 |  | 211 791 268 | 218 781 268 |
+| + | CP | 215 091 268 | 215 091 268 |  | 215 091 268 | 222 081 268 |
+| 183 – Protection maladie | AE | 1 220 300 000 | 1 220 300 000 |  | 1 220 300 000 | 1 216 300 000 |
+| + | CP | 1 220 300 000 | 1 220 300 000 |  | 1 220 300 000 | 1 216 300 000 |
+| › Autres dépenses (Hors titre 2) | AE | 1 220 300 000 | 1 220 300 000 |  | 1 220 300 000 | 1 216 300 000 |
+| + | CP | 1 220 300 000 | 1 220 300 000 |  | 1 220 300 000 | 1 216 300 000 |
+| 379 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) |  | 1 930 400 000 1 930 400 000 | 1 930 400 000 1 930 400 000 |  | 1 930 400 000 1 930 400 000 | 906 900 000 906 900 000 |
+| Autres dépenses (Hors titre 2) | AE | 1 930 400 000 | 1 930 400 000 |  | 1 930 400 000 | 906 900 000 |
+| + | CP | 1 930 400 000 | 1 930 400 000 |  | 1 930 400 000 | 906 900 000 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

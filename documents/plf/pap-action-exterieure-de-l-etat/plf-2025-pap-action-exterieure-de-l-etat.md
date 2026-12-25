@@ -401,27 +401,27 @@ Le délai moyen de délivrance des visas de court séjour correspond à la moyen
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p015-t180 pages=15 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 105 – Action de la France en Europe et dans le monde | 2 265 581 395 | 2 791 478 363 |  | 2 791 478 363 | 2 695 075 107 |
-| + | 2 263 775 608 | 2 789 672 576 |  | 2 789 672 576 | 2 699 644 119 |
-| › Dépenses de personnel (Titre 2) | 789 227 766 | 1 315 124 734 |  | 1 315 124 734 | 1 343 764 707 |
-| + | 789 227 766 | 1 315 124 734 |  | 1 315 124 734 | 1 343 764 707 |
-| › Autres dépenses (Hors titre 2) | 1 476 353 629 | 1 476 353 629 |  | 1 476 353 629 | 1 351 310 400 |
-| + | 1 474 547 842 | 1 474 547 842 |  | 1 474 547 842 | 1 355 879 412 |
-| 185 – Diplomatie culturelle et d'influence | 805 972 195 | 721 177 779 |  | 721 177 779 | 675 935 494 |
-| + | 805 972 195 | 721 177 779 |  | 721 177 779 | 675 935 494 |
-| › Dépenses de personnel (Titre 2) | 84 794 416 |  |  |  |  |
-| + | 84 794 416 |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 721 177 779 | 721 177 779 |  | 721 177 779 | 675 935 494 |
-| + | 721 177 779 | 721 177 779 |  | 721 177 779 | 675 935 494 |
-| 151 – Français à l'étranger et affaires consulaires | 437 281 702 | 165 626 747 |  | 165 626 747 | 156 527 100 |
-| + | 436 881 702 | 165 226 747 |  | 165 226 747 | 156 930 800 |
-| › Dépenses de personnel (Titre 2) | 271 654 955 |  |  |  |  |
-| + | 271 654 955 |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 165 626 747 | 165 626 747 |  | 165 626 747 | 156 527 100 |
-| + | 165 226 747 | 165 226 747 |  | 165 226 747 | 156 930 800 |
+<!-- tableau id=p015-t180 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 105 – Action de la France en Europe et dans le monde | AE | 2 265 581 395 | 2 791 478 363 |  | 2 791 478 363 | 2 695 075 107 |
+| + | CP | 2 263 775 608 | 2 789 672 576 |  | 2 789 672 576 | 2 699 644 119 |
+| › Dépenses de personnel (Titre 2) | AE | 789 227 766 | 1 315 124 734 |  | 1 315 124 734 | 1 343 764 707 |
+| + | CP | 789 227 766 | 1 315 124 734 |  | 1 315 124 734 | 1 343 764 707 |
+| › Autres dépenses (Hors titre 2) | AE | 1 476 353 629 | 1 476 353 629 |  | 1 476 353 629 | 1 351 310 400 |
+| + | CP | 1 474 547 842 | 1 474 547 842 |  | 1 474 547 842 | 1 355 879 412 |
+| 185 – Diplomatie culturelle et d'influence | AE | 805 972 195 | 721 177 779 |  | 721 177 779 | 675 935 494 |
+| + | CP | 805 972 195 | 721 177 779 |  | 721 177 779 | 675 935 494 |
+| › Dépenses de personnel (Titre 2) | AE | 84 794 416 |  |  |  |  |
+| + | CP | 84 794 416 |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 721 177 779 | 721 177 779 |  | 721 177 779 | 675 935 494 |
+| + | CP | 721 177 779 | 721 177 779 |  | 721 177 779 | 675 935 494 |
+| 151 – Français à l'étranger et affaires consulaires | AE | 437 281 702 | 165 626 747 |  | 165 626 747 | 156 527 100 |
+| + | CP | 436 881 702 | 165 226 747 |  | 165 226 747 | 156 930 800 |
+| › Dépenses de personnel (Titre 2) | AE | 271 654 955 |  |  |  |  |
+| + | CP | 271 654 955 |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 165 626 747 | 165 626 747 |  | 165 626 747 | 156 527 100 |
+| + | CP | 165 226 747 | 165 226 747 |  | 165 226 747 | 156 930 800 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

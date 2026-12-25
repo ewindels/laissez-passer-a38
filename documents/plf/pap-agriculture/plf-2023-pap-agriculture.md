@@ -452,29 +452,29 @@ Indicateur 1.1 : Concours publics à l'agriculture / Excédent brut d'exploitat
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
-<!-- tableau id=p017-t250 pages=17 -->
-| Programme ou type de dépense AE CP | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | 1 775 025 947 | 1 726 979 703 | 290 000 000 | 2 016 979 703 | 2 093 395 099 |
-| + | 1 764 622 967 | 1 716 567 154 | 290 000 000 | 2 006 567 154 | 2 085 708 055 |
-| › Autres dépenses (Hors titre 2) | 1 775 025 947 | 1 726 979 703 | 290 000 000 | 2 016 979 703 | 2 093 395 099 |
-| + | 1 764 622 967 | 1 716 567 154 | 290 000 000 | 2 006 567 154 | 2 085 708 055 |
-| 206 – Sécurité et qualité sanitaires de l'alimentation | 614 259 581 | 614 173 282 | 200 300 000 | 814 473 282 | 657 543 796 |
-| + | 611 383 631 | 611 297 332 | 200 300 000 | 811 597 332 | 654 616 346 |
-| › Dépenses de personnel (Titre 2) | 343 157 504 | 343 157 504 |  | 343 157 504 | 361 164 725 |
-| + | 343 157 504 | 343 157 504 |  | 343 157 504 | 361 164 725 |
-| › Autres dépenses (Hors titre 2) | 271 102 077 | 271 015 778 | 200 300 000 | 471 315 778 | 296 379 071 |
-| + | 268 226 127 | 268 139 828 | 200 300 000 | 468 439 828 | 293 451 621 |
-| 215 – Conduite et pilotage des politiques de l'agriculture | 641 609 665 | 641 105 156 | 7 942 | 641 113 098 | 689 050 138 |
-| + | 630 907 119 | 630 402 610 | 7 942 | 630 410 552 | 674 999 660 |
-| › Dépenses de personnel (Titre 2) | 554 321 253 | 554 321 253 |  | 554 321 253 | 591 409 953 |
-| + | 554 321 253 | 554 321 253 |  | 554 321 253 | 591 409 953 |
-| › Autres dépenses (Hors titre 2) | 87 288 412 | 86 783 903 | 7 942 | 86 791 845 | 97 640 185 |
-| + | 76 585 866 | 76 081 357 | 7 942 | 76 089 299 | 83 589 707 |
-| 381 – Allègements du coût du travail en agriculture (TODE-AG) |  |  |  |  | 427 000 000 |
-| + |  |  |  |  | 427 000 000 |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 427 000 000 |
-| + |  |  |  |  | 427 000 000 |
+<!-- tableau id=p017-t250 pages=17 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | AE | 1 775 025 947 | 1 726 979 703 | 290 000 000 | 2 016 979 703 | 2 093 395 099 |
+| + | CP | 1 764 622 967 | 1 716 567 154 | 290 000 000 | 2 006 567 154 | 2 085 708 055 |
+| › Autres dépenses (Hors titre 2) | AE | 1 775 025 947 | 1 726 979 703 | 290 000 000 | 2 016 979 703 | 2 093 395 099 |
+| + | CP | 1 764 622 967 | 1 716 567 154 | 290 000 000 | 2 006 567 154 | 2 085 708 055 |
+| 206 – Sécurité et qualité sanitaires de l'alimentation | AE | 614 259 581 | 614 173 282 | 200 300 000 | 814 473 282 | 657 543 796 |
+| + | CP | 611 383 631 | 611 297 332 | 200 300 000 | 811 597 332 | 654 616 346 |
+| › Dépenses de personnel (Titre 2) | AE | 343 157 504 | 343 157 504 |  | 343 157 504 | 361 164 725 |
+| + | CP | 343 157 504 | 343 157 504 |  | 343 157 504 | 361 164 725 |
+| › Autres dépenses (Hors titre 2) | AE | 271 102 077 | 271 015 778 | 200 300 000 | 471 315 778 | 296 379 071 |
+| + | CP | 268 226 127 | 268 139 828 | 200 300 000 | 468 439 828 | 293 451 621 |
+| 215 – Conduite et pilotage des politiques de l'agriculture | AE | 641 609 665 | 641 105 156 | 7 942 | 641 113 098 | 689 050 138 |
+| + | CP | 630 907 119 | 630 402 610 | 7 942 | 630 410 552 | 674 999 660 |
+| › Dépenses de personnel (Titre 2) | AE | 554 321 253 | 554 321 253 |  | 554 321 253 | 591 409 953 |
+| + | CP | 554 321 253 | 554 321 253 |  | 554 321 253 | 591 409 953 |
+| › Autres dépenses (Hors titre 2) | AE | 87 288 412 | 86 783 903 | 7 942 | 86 791 845 | 97 640 185 |
+| + | CP | 76 585 866 | 76 081 357 | 7 942 | 76 089 299 | 83 589 707 |
+| 381 – Allègements du coût du travail en agriculture (TODE-AG) | AE |  |  |  |  | 427 000 000 |
+| + | CP |  |  |  |  | 427 000 000 |
+| › Autres dépenses (Hors titre 2) | AE |  |  |  |  | 427 000 000 |
+| + | CP |  |  |  |  | 427 000 000 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

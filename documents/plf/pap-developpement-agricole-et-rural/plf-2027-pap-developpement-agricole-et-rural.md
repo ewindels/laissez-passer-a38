@@ -280,17 +280,17 @@ La prévision de recettes de la taxe sur le chiffre d’affaires des exploitatio
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p016-t239 pages=16 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 775 – Développement et transfert en agriculture | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
-| + | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
-| › Autres dépenses (Hors titre 2) | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
-| + | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
-| 776 – Recherche appliquée et innovation en agriculture | 103 070 000 | 103 070 000 |  | 103 070 000 | 91 070 000 |
-| + | 103 070 000 | 103 070 000 |  | 103 070 000 | 91 070 000 |
-| › Autres dépenses (Hors titre 2) | 103 070 000 | 103 070 000 |  | 103 070 000 | 91 070 000 |
-| + | 103 070 000 | 103 070 000 |  | 103 070 000 | 91 070 000 |
+<!-- tableau id=p016-t239 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | AE | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
+| + | CP | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
+| › Autres dépenses (Hors titre 2) | AE | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
+| + | CP | 67 930 000 | 67 930 000 |  | 67 930 000 | 67 930 000 |
+| 776 – Recherche appliquée et innovation en agriculture | AE | 103 070 000 | 103 070 000 |  | 103 070 000 | 91 070 000 |
+| + | CP | 103 070 000 | 103 070 000 |  | 103 070 000 | 91 070 000 |
+| › Autres dépenses (Hors titre 2) | AE | 103 070 000 | 103 070 000 |  | 103 070 000 | 91 070 000 |
+| + | CP | 103 070 000 | 103 070 000 |  | 103 070 000 | 91 070 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

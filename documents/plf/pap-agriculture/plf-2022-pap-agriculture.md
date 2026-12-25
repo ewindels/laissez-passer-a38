@@ -286,26 +286,26 @@ Indicateur 1.1 : Concours publics à l'agriculture / Excédent brut d'exploitat
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p012-t249 pages=12 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de | 1 726 294 101 | 1 792 630 790 | 314 000 000 | 2 106 630 790 | 1 775 025 947 |
-| + | 1 744 639 349 | 1 810 976 038 | 314 000 000 | 2 124 976 038 | 1 764 622 967 |
-| l'aquaculture |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 1 726 294 101 | 1 792 630 790 | 314 000 000 | 2 106 630 790 | 1 775 025 947 |
-| + | 1 744 639 349 | 1 810 976 038 | 314 000 000 | 2 124 976 038 | 1 764 622 967 |
-| 206 – Sécurité et qualité sanitaires de l'alimentation | 599 364 904 | 599 936 366 | 36 000 000 | 635 936 366 | 614 259 581 |
-| + | 598 173 954 | 598 745 416 | 36 000 000 | 634 745 416 | 611 383 631 |
-| › Dépenses de personnel (Titre 2) | 335 839 436 | 335 839 436 |  | 335 839 436 | 343 157 504 |
-| + | 335 839 436 | 335 839 436 |  | 335 839 436 | 343 157 504 |
-| › Autres dépenses (Hors titre 2) | 263 525 468 | 264 096 930 | 36 000 000 | 300 096 930 | 271 102 077 |
-| + | 262 334 518 | 262 905 980 | 36 000 000 | 298 905 980 | 268 226 127 |
-| 215 – Conduite et pilotage des politiques de l'agriculture | 633 883 945 | 632 869 972 | -1 634 388 | 631 235 584 | 641 609 665 |
-| + | 630 548 647 | 629 534 674 | -1 634 388 | 627 900 286 | 630 907 119 |
-| › Dépenses de personnel (Titre 2) | 548 707 352 | 548 707 352 |  | 548 707 352 | 554 321 253 |
-| + | 548 707 352 | 548 707 352 |  | 548 707 352 | 554 321 253 |
-| › Autres dépenses (Hors titre 2) | 85 176 593 | 84 162 620 | -1 634 388 | 82 528 232 | 87 288 412 |
-| + | 81 841 295 | 80 827 322 | -1 634 388 | 79 192 934 | 76 585 866 |
+<!-- tableau id=p012-t249 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de | AE | 1 726 294 101 | 1 792 630 790 | 314 000 000 | 2 106 630 790 | 1 775 025 947 |
+| + | CP | 1 744 639 349 | 1 810 976 038 | 314 000 000 | 2 124 976 038 | 1 764 622 967 |
+| l'aquaculture |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 1 726 294 101 | 1 792 630 790 | 314 000 000 | 2 106 630 790 | 1 775 025 947 |
+| + | CP | 1 744 639 349 | 1 810 976 038 | 314 000 000 | 2 124 976 038 | 1 764 622 967 |
+| 206 – Sécurité et qualité sanitaires de l'alimentation | AE | 599 364 904 | 599 936 366 | 36 000 000 | 635 936 366 | 614 259 581 |
+| + | CP | 598 173 954 | 598 745 416 | 36 000 000 | 634 745 416 | 611 383 631 |
+| › Dépenses de personnel (Titre 2) | AE | 335 839 436 | 335 839 436 |  | 335 839 436 | 343 157 504 |
+| + | CP | 335 839 436 | 335 839 436 |  | 335 839 436 | 343 157 504 |
+| › Autres dépenses (Hors titre 2) | AE | 263 525 468 | 264 096 930 | 36 000 000 | 300 096 930 | 271 102 077 |
+| + | CP | 262 334 518 | 262 905 980 | 36 000 000 | 298 905 980 | 268 226 127 |
+| 215 – Conduite et pilotage des politiques de l'agriculture | AE | 633 883 945 | 632 869 972 | -1 634 388 | 631 235 584 | 641 609 665 |
+| + | CP | 630 548 647 | 629 534 674 | -1 634 388 | 627 900 286 | 630 907 119 |
+| › Dépenses de personnel (Titre 2) | AE | 548 707 352 | 548 707 352 |  | 548 707 352 | 554 321 253 |
+| + | CP | 548 707 352 | 548 707 352 |  | 548 707 352 | 554 321 253 |
+| › Autres dépenses (Hors titre 2) | AE | 85 176 593 | 84 162 620 | -1 634 388 | 82 528 232 | 87 288 412 |
+| + | CP | 81 841 295 | 80 827 322 | -1 634 388 | 79 192 934 | 76 585 866 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

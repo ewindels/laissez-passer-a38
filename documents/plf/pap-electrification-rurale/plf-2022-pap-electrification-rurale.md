@@ -229,18 +229,18 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 202
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 793 – Électrification rurale | 353 500 000 | 353 500 000 |  | 353 500 000 | 353 500 000 |
-| + | 353 500 000 | 353 500 000 |  | 353 500 000 | 353 500 000 |
-| › Autres dépenses (Hors titre 2) | 353 500 000 | 353 500 000 |  | 353 500 000 | 353 500 000 |
-| + | 353 500 000 | 353 500 000 |  | 353 500 000 | 353 500 000 |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | 6 500 000 | 6 500 000 |  | 6 500 000 | 6 500 000 |
-| + | 6 500 000 | 6 500 000 |  | 6 500 000 | 6 500 000 |
-| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 6 500 000 | 6 500 000 |  | 6 500 000 | 6 500 000 |
-| + | 6 500 000 | 6 500 000 |  | 6 500 000 | 6 500 000 |
+<!-- tableau id=p013-t249 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 793 – Électrification rurale | AE | 353 500 000 | 353 500 000 |  | 353 500 000 | 353 500 000 |
+| + | CP | 353 500 000 | 353 500 000 |  | 353 500 000 | 353 500 000 |
+| › Autres dépenses (Hors titre 2) | AE | 353 500 000 | 353 500 000 |  | 353 500 000 | 353 500 000 |
+| + | CP | 353 500 000 | 353 500 000 |  | 353 500 000 | 353 500 000 |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | AE | 6 500 000 | 6 500 000 |  | 6 500 000 | 6 500 000 |
+| + | CP | 6 500 000 | 6 500 000 |  | 6 500 000 | 6 500 000 |
+| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 6 500 000 | 6 500 000 |  | 6 500 000 | 6 500 000 |
+| + | CP | 6 500 000 | 6 500 000 |  | 6 500 000 | 6 500 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->

@@ -345,35 +345,35 @@ En 2025, plusieurs chantiers emblématiques en matière de transformation et de 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p014-t169 pages=14 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 348 – Performance et résilience des bâtiments de l'État et de ses opérateurs | 654 843 385 | 709 843 385 |  | 709 843 385 | 674 956 624 |
-| + | 527 867 705 | 527 867 705 |  | 527 867 705 | 360 300 105 |
-| › Autres dépenses (Hors titre 2) | 654 843 385 | 709 843 385 |  | 709 843 385 | 674 956 624 |
-| + | 527 867 705 | 527 867 705 |  | 527 867 705 | 360 300 105 |
-| 349 – Transformation publique | 145 463 360 | 145 463 360 |  | 145 463 360 | 77 478 806 |
-| + | 162 824 233 | 162 824 233 |  | 162 824 233 | 109 570 076 |
-| › Dépenses de personnel (Titre 2) | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-| + | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-| › Autres dépenses (Hors titre 2) | 143 963 360 | 143 963 360 |  | 143 963 360 | 75 978 806 |
-| + | 161 324 233 | 161 324 233 |  | 161 324 233 | 108 070 076 |
-| 352 – Innovation et transformation numériques | 74 100 000 |  |  |  |  |
-| + | 74 100 000 |  |  |  |  |
-| › Dépenses de personnel (Titre 2) | 3 000 000 |  |  |  |  |
-| + | 3 000 000 |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 71 100 000 |  |  |  |  |
-| + | 71 100 000 |  |  |  |  |
-| 148 – Fonction publique | 275 775 829 | 275 775 829 |  | 275 775 829 | 275 081 997 |
-| + | 282 563 995 | 282 563 995 |  | 282 563 995 | 276 780 163 |
-| › Dépenses de personnel (Titre 2) | 290 000 | 290 000 |  | 290 000 | 290 000 |
-| + | 290 000 | 290 000 |  | 290 000 | 290 000 |
-| › Autres dépenses (Hors titre 2) | 275 485 829 | 275 485 829 |  | 275 485 829 | 274 791 997 |
-| + | 282 273 995 | 282 273 995 |  | 282 273 995 | 276 490 163 |
-| 368 – Conduite et pilotage de la transformation et de la fonction publiques | 48 365 748 | 48 365 748 |  | 48 365 748 | 53 928 654 |
-| + | 48 365 748 | 48 365 748 |  | 48 365 748 | 53 928 654 |
-| › Dépenses de personnel (Titre 2) | 48 365 748 | 48 365 748 |  | 48 365 748 | 53 928 654 |
-| + | 48 365 748 | 48 365 748 |  | 48 365 748 | 53 928 654 |
+<!-- tableau id=p014-t169 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 348 – Performance et résilience des bâtiments de l'État et de ses opérateurs | AE | 654 843 385 | 709 843 385 |  | 709 843 385 | 674 956 624 |
+| + | CP | 527 867 705 | 527 867 705 |  | 527 867 705 | 360 300 105 |
+| › Autres dépenses (Hors titre 2) | AE | 654 843 385 | 709 843 385 |  | 709 843 385 | 674 956 624 |
+| + | CP | 527 867 705 | 527 867 705 |  | 527 867 705 | 360 300 105 |
+| 349 – Transformation publique | AE | 145 463 360 | 145 463 360 |  | 145 463 360 | 77 478 806 |
+| + | CP | 162 824 233 | 162 824 233 |  | 162 824 233 | 109 570 076 |
+| › Dépenses de personnel (Titre 2) | AE | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| + | CP | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| › Autres dépenses (Hors titre 2) | AE | 143 963 360 | 143 963 360 |  | 143 963 360 | 75 978 806 |
+| + | CP | 161 324 233 | 161 324 233 |  | 161 324 233 | 108 070 076 |
+| 352 – Innovation et transformation numériques | AE | 74 100 000 |  |  |  |  |
+| + | CP | 74 100 000 |  |  |  |  |
+| › Dépenses de personnel (Titre 2) | AE | 3 000 000 |  |  |  |  |
+| + | CP | 3 000 000 |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 71 100 000 |  |  |  |  |
+| + | CP | 71 100 000 |  |  |  |  |
+| 148 – Fonction publique | AE | 275 775 829 | 275 775 829 |  | 275 775 829 | 275 081 997 |
+| + | CP | 282 563 995 | 282 563 995 |  | 282 563 995 | 276 780 163 |
+| › Dépenses de personnel (Titre 2) | AE | 290 000 | 290 000 |  | 290 000 | 290 000 |
+| + | CP | 290 000 | 290 000 |  | 290 000 | 290 000 |
+| › Autres dépenses (Hors titre 2) | AE | 275 485 829 | 275 485 829 |  | 275 485 829 | 274 791 997 |
+| + | CP | 282 273 995 | 282 273 995 |  | 282 273 995 | 276 490 163 |
+| 368 – Conduite et pilotage de la transformation et de la fonction publiques | AE | 48 365 748 | 48 365 748 |  | 48 365 748 | 53 928 654 |
+| + | CP | 48 365 748 | 48 365 748 |  | 48 365 748 | 53 928 654 |
+| › Dépenses de personnel (Titre 2) | AE | 48 365 748 | 48 365 748 |  | 48 365 748 | 53 928 654 |
+| + | CP | 48 365 748 | 48 365 748 |  | 48 365 748 | 53 928 654 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

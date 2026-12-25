@@ -158,23 +158,23 @@ Cette mesure constitue la principale réforme qui sous-tend l’évolution des c
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p009-t449 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t449 pages=9 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Exécution au 30 juin 2018 | 2019 |
-| --- | --- | --- |
-| Initiative : Stimuler la transformation des filières agricoles et agroalimentaires | 136 | 158 |
-| + | 103 | 216 |
-| › Fonds avenir bio (Ancrer la compétitivité sur l’innovation) | 0 | 8 |
-| + | 0 | 8 |
-| › MAEC-Bio (Ancrer la compétitivité sur l’innovation) | 69 | 63 |
-| + | 56 | 104 |
-| › Mesures forêt (Ancrer la compétitivité sur l’innovation) | 11 | 26 |
-| + | 3 | 21 |
-| › Modernisation (Ancrer la compétitivité sur l’innovation) | 56 | 62 |
-| + | 45 | 84 |
-| Total | 136 | 158 |
-| + | 103 | 216 |
+| Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
+| --- | --- | --- | --- |
+| Initiative : Stimuler la transformation des filières agricoles et agroalimentaires | AE | 136 | 158 |
+| + | CP | 103 | 216 |
+| › Fonds avenir bio (Ancrer la compétitivité sur l’innovation) | AE | 0 | 8 |
+| + | CP | 0 | 8 |
+| › MAEC-Bio (Ancrer la compétitivité sur l’innovation) | AE | 69 | 63 |
+| + | CP | 56 | 104 |
+| › Mesures forêt (Ancrer la compétitivité sur l’innovation) | AE | 11 | 26 |
+| + | CP | 3 | 21 |
+| › Modernisation (Ancrer la compétitivité sur l’innovation) | AE | 56 | 62 |
+| + | CP | 45 | 84 |
+| Total | AE | 136 | 158 |
+| + | CP | 103 | 216 |
 <!-- /tableau -->
 
 Le Grand Plan d’Investissement (GPI) comporte un volet agricole, qui a vocation à accompagner les filières agricoles et agro-alimentaires et la filière forêt-bois dans leur recherche de meilleures valorisations et leur transition écologique. Il complète les dispositions prévues dans le projet de loi « pour l’équilibre des relations commerciales dans le secteur agricole et une alimentation saine et durable ».

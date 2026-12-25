@@ -4586,19 +4586,17 @@ Le chiffrage des effectifs concernés reste peu significatif dans la mesure où 
 
 ### AOT-LOA / PÔLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-<!-- tableau id=p124-t524 pages=124 unite="(en millions d’euros)" -->
+<!-- tableau id=p124-t524 pages=124 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / PÔLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-|  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  |  |  |  |  |  |  |  |
-| Crédits de paiement |  |  |  |  |  |  |  |  |  |
-| › Investissement |  | 189 | 189 |  | 3 | 0 |  | 3 | 0 |
-| + |  | 15 | 15 |  | 3 | 3 |  | 4 | 4 |
-| ›› Fonctionnement |  | 56 | 56 |  | 14 | 14 |  | 14 | 14 |
-| + |  | 56 | 56 |  | 14 | 14 |  | 14 | 14 |
-| ›› Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 189 | 189 |  | 3 | 0 |  | 3 | 0 |
+| + | Crédits de paiement |  | 15 | 15 |  | 3 | 3 |  | 4 | 4 |
+| › Fonctionnement | Autorisations d’engagement |  | 56 | 56 |  | 14 | 14 |  | 14 | 14 |
+| + | Crédits de paiement |  | 56 | 56 |  | 14 | 14 |  | 14 | 14 |
+| › Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 Dans le cadre de la mise en œuvre du schéma pluriannuel de stratégie immobilière du ministère, la direction centrale du renseignement intérieur a été installée dans un immeuble situé sur la commune de Levallois-Perret dans les Hauts-de-Seine où avaient été préalablement regroupés plusieurs directions et services spécialisés. Cet immeuble a fait l’objet d’une procédure de LOA engagée en 2006. Les crédits consacrés au financement de l’opération sont compris dans les crédits de fonctionnement.
@@ -4608,17 +4606,17 @@ Dans le cadre de la mise en œuvre du schéma pluriannuel de stratégie immobili
 
 ### AOT-LOA / PÔLE DGGN ISSY-LES-MOULINEAUX
 
-<!-- tableau id=p125-t142 pages=125 unite="(en millions d’euros)" -->
+<!-- tableau id=p125-t142 pages=125 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / PÔLE DGGN ISSY-LES-MOULINEAUX
 
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  |  |  |  | 161 | 161 |  | 0 | 0 |
-| + |  |  |  |  | 0 | 0 |  | 2 | 2 |
-| Fonctionnement |  |  |  |  | 1 | 1 |  | 3 | 3 |
-| + |  |  |  |  | 1 | 1 |  | 3 | 3 |
-| Financement |  |  |  |  | 1 | 1 |  | 7 | 7 |
-| + |  |  |  |  | 1 | 1 |  | 7 | 7 |
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  |  |  |  | 161 | 161 |  | 0 | 0 |
+| + | Crédits de paiement |  |  |  |  | 0 | 0 |  | 2 | 2 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  | 1 | 1 |  | 3 | 3 |
+| + | Crédits de paiement |  |  |  |  | 1 | 1 |  | 3 | 3 |
+| Financement | Autorisations d’engagement |  |  |  |  | 1 | 1 |  | 7 | 7 |
+| + | Crédits de paiement |  |  |  |  | 1 | 1 |  | 7 | 7 |
 <!-- /tableau -->
 
 Le site accueillant le siège de la direction générale de la gendarmerie nationale (DGGN) a été intégré au périmètre immobilier de l’administration centrale du ministère de l‘intérieur le 1er janvier 2012. L’AOT-LOA initialement conclue par la DGGN est, depuis cette date, financée par le programme 216 à la suite du transfert des crédits correspondants en provenance du programme 152 « Gendarmerie nationale ».

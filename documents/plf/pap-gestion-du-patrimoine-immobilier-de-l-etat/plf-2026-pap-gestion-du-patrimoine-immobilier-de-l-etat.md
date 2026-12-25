@@ -319,13 +319,13 @@ S’agissant des redevances domaniales, la loi de finances pour 2024 prévoyait 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p016-t225 pages=16 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 340 000 000 | 299 700 000 |  | 299 700 000 | 210 000 000 |
-| + | 340 000 000 | 299 700 000 |  | 299 700 000 | 321 500 000 |
-| › Autres dépenses (Hors titre 2) | 340 000 000 | 299 700 000 |  | 299 700 000 | 210 000 000 |
-| + | 340 000 000 | 299 700 000 |  | 299 700 000 | 321 500 000 |
+<!-- tableau id=p016-t225 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | AE | 340 000 000 | 299 700 000 |  | 299 700 000 | 210 000 000 |
+| + | CP | 340 000 000 | 299 700 000 |  | 299 700 000 | 321 500 000 |
+| › Autres dépenses (Hors titre 2) | AE | 340 000 000 | 299 700 000 |  | 299 700 000 | 210 000 000 |
+| + | CP | 340 000 000 | 299 700 000 |  | 299 700 000 | 321 500 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -607,42 +607,40 @@ L’objectif de diminution se fonde sur les éléments de contexte suivants :
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p030-t251 pages=30 -->
+<!-- tableau id=p030-t251 pages=30 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 11 – Opérations structurantes et cessions | 20 000 000 | 79 700 000 | 99 700 000 | 0 |
-| + | 22 000 000 | 28 000 000 | 50 000 000 | 0 |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 14 000 000 | 1 000 000 | 15 000 000 | 0 |
-| + | 6 000 000 | 1 000 000 | 7 000 000 | 0 |
-| 13 – Maintenance à la charge du propriétaire | 45 000 000 | 3 000 000 | 48 000 000 | 0 |
-| + | 49 000 000 | 5 000 000 | 54 000 000 | 0 |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 50 000 000 | 87 000 000 | 137 000 000 | 0 |
-| + | 22 000 000 | 77 000 000 | 99 000 000 | 0 |
-| Totaux | 129 000 000 | 170 700 000 | 299 700 000 | 0 |
-| + | 99 000 000 | 111 000 000 | 210 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | LFI 2025 | 20 000 000 | 79 700 000 | 99 700 000 | 0 |
+| + | PLF 2026 | 22 000 000 | 28 000 000 | 50 000 000 | 0 |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | LFI 2025 | 14 000 000 | 1 000 000 | 15 000 000 | 0 |
+| + | PLF 2026 | 6 000 000 | 1 000 000 | 7 000 000 | 0 |
+| 13 – Maintenance à la charge du propriétaire | LFI 2025 | 45 000 000 | 3 000 000 | 48 000 000 | 0 |
+| + | PLF 2026 | 49 000 000 | 5 000 000 | 54 000 000 | 0 |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | LFI 2025 | 50 000 000 | 87 000 000 | 137 000 000 | 0 |
+| + | PLF 2026 | 22 000 000 | 77 000 000 | 99 000 000 | 0 |
+| Totaux | LFI 2025 | 129 000 000 | 170 700 000 | 299 700 000 | 0 |
+| + | PLF 2026 | 99 000 000 | 111 000 000 | 210 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p030-t436 pages=30 -->
+<!-- tableau id=p030-t436 pages=30 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 11 – Opérations structurantes et cessions | 26 000 000 | 73 700 000 | 99 700 000 | 0 |
-| + | 22 000 000 | 139 500 000 | 161 500 000 | 0 |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 14 000 000 | 1 000 000 | 15 000 000 | 0 |
-| + | 14 000 000 | 2 000 000 | 16 000 000 | 0 |
-| 13 – Maintenance à la charge du propriétaire | 42 000 000 | 3 000 000 | 45 000 000 | 0 |
-| + | 58 000 000 | 6 000 000 | 64 000 000 | 0 |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 45 000 000 | 95 000 000 | 140 000 000 | 0 |
-| + | 24 000 000 | 56 000 000 | 80 000 000 | 0 |
-| Totaux | 127 000 000 | 172 700 000 | 299 700 000 | 0 |
-| + | 118 000 000 | 203 500 000 | 321 500 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | LFI 2025 | 26 000 000 | 73 700 000 | 99 700 000 | 0 |
+| + | PLF 2026 | 22 000 000 | 139 500 000 | 161 500 000 | 0 |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | LFI 2025 | 14 000 000 | 1 000 000 | 15 000 000 | 0 |
+| + | PLF 2026 | 14 000 000 | 2 000 000 | 16 000 000 | 0 |
+| 13 – Maintenance à la charge du propriétaire | LFI 2025 | 42 000 000 | 3 000 000 | 45 000 000 | 0 |
+| + | PLF 2026 | 58 000 000 | 6 000 000 | 64 000 000 | 0 |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | LFI 2025 | 45 000 000 | 95 000 000 | 140 000 000 | 0 |
+| + | PLF 2026 | 24 000 000 | 56 000 000 | 80 000 000 | 0 |
+| Totaux | LFI 2025 | 127 000 000 | 172 700 000 | 299 700 000 | 0 |
+| + | PLF 2026 | 118 000 000 | 203 500 000 | 321 500 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 31 -->

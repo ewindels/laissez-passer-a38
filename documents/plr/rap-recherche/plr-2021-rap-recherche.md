@@ -387,21 +387,21 @@ En matière d’immobilier, au-delà des rénovations financées par le plan de 
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p013-t515 pages=13 unite="(en millions d'euros)" -->
+<!-- tableau id=p013-t515 pages=13 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Verdissement | 1 200 | 1 003 |
-| + | 365 | 340 |
-| 190 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 1 200 | 1 003 |
-| + | 365 | 340 |
-| Cohésion sociale et territoriale | 51 | 51 |
-| + | 51 | 51 |
-| 231 Vie étudiante | 51 | 51 |
-| + | 51 | 51 |
-| Total | 1 251 | 1 054 |
-| + | 416 | 390 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Verdissement | AE | 1 200 | 1 003 |
+| + | CP | 365 | 340 |
+| 190 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | AE | 1 200 | 1 003 |
+| + | CP | 365 | 340 |
+| Cohésion sociale et territoriale | AE | 51 | 51 |
+| + | CP | 51 | 51 |
+| 231 Vie étudiante | AE | 51 | 51 |
+| + | CP | 51 | 51 |
+| Total | AE | 1 251 | 1 054 |
+| + | CP | 416 | 390 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -3050,17 +3050,17 @@ Les contrats de convergence et de transformation des collectivités d’Outre-me
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR PARIS-EST
 
-<!-- tableau id=p078-t628 pages=78 -->
+<!-- tableau id=p078-t628 pages=78 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR PARIS-EST
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 55 420 000 | 55 420 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 705 000 | 705 000 | 1 321 000 | 1 321 000 | 1 850 000 | 1 850 000 | 1 909 000 | 1 972 000 | 47 663 000 |
-| Fonctionnement | 587 000 | 587 000 | 479 000 | 479 000 | 464 000 | 535 000 | 550 000 | 550 000 | 12 100 000 |
-| + | 587 000 | 587 000 | 479 000 | 479 000 | 464 000 | 535 000 | 550 000 | 550 000 | 12 100 000 |
-| Financement | 500 000 | 500 000 | 737 000 | 737 000 | 616 000 | 545 000 | 820 000 | 698 000 | 11 879 000 |
-| + | 500 000 | 500 000 | 737 000 | 737 000 | 616 000 | 545 000 | 820 000 | 698 000 | 11 879 000 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 55 420 000 | 55 420 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 705 000 | 705 000 | 1 321 000 | 1 321 000 | 1 850 000 | 1 850 000 | 1 909 000 | 1 972 000 | 47 663 000 |
+| Fonctionnement | AE | 587 000 | 587 000 | 479 000 | 479 000 | 464 000 | 535 000 | 550 000 | 550 000 | 12 100 000 |
+| + | CP | 587 000 | 587 000 | 479 000 | 479 000 | 464 000 | 535 000 | 550 000 | 550 000 | 12 100 000 |
+| Financement | AE | 500 000 | 500 000 | 737 000 | 737 000 | 616 000 | 545 000 | 820 000 | 698 000 | 11 879 000 |
+| + | CP | 500 000 | 500 000 | 737 000 | 737 000 | 616 000 | 545 000 | 820 000 | 698 000 | 11 879 000 |
 <!-- /tableau -->
 
 L’opération campus prometteur Paris-Est s’est traduite par la signature d’un contrat de partenariat par l’université Paris-Est-Marne-la-Vallée (UPEMV) le 25 juillet 2016 avec la société Univallée (groupement Demathieu et Bard immobilier / FIDEPPP2 / Demathieu et Bard groupe / IDEX énergie) pour une durée de 28 ans (36 mois de travaux et
@@ -3076,17 +3076,17 @@ En 2021, la participation du MESRI au financement du PPP a représenté un monta
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "RECHERCHE - CITE SCIENTIFIQUE"
 
-<!-- tableau id=p079-t330 pages=79 -->
+<!-- tableau id=p079-t330 pages=79 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "RECHERCHE - CITE SCIENTIFIQUE"
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 39 541 000 | 39 541 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 288 000 | 1 288 000 | 1 441 000 | 1 441 000 | 1 469 000 | 1 469 000 | 1 464 000 | 1 336 000 | 32 453 000 |
-| Fonctionnement | 2 703 000 | 2 703 000 | 79 000 | 79 000 | 342 000 | 353 000 | 408 000 | 421 000 | 17 811 000 |
-| + | 2 703 000 | 2 703 000 | 79 000 | 79 000 | 342 000 | 353 000 | 408 000 | 421 000 | 17 811 000 |
-| Financement | 1 026 000 | 1 026 000 | 235 000 | 235 000 | 923 000 | 912 000 | 894 000 | 863 000 | 13 357 000 |
-| + | 1 026 000 | 1 026 000 | 235 000 | 235 000 | 923 000 | 912 000 | 894 000 | 863 000 | 13 357 000 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 39 541 000 | 39 541 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 1 288 000 | 1 288 000 | 1 441 000 | 1 441 000 | 1 469 000 | 1 469 000 | 1 464 000 | 1 336 000 | 32 453 000 |
+| Fonctionnement | AE | 2 703 000 | 2 703 000 | 79 000 | 79 000 | 342 000 | 353 000 | 408 000 | 421 000 | 17 811 000 |
+| + | CP | 2 703 000 | 2 703 000 | 79 000 | 79 000 | 342 000 | 353 000 | 408 000 | 421 000 | 17 811 000 |
+| Financement | AE | 1 026 000 | 1 026 000 | 235 000 | 235 000 | 923 000 | 912 000 | 894 000 | 863 000 | 13 357 000 |
+| + | CP | 1 026 000 | 1 026 000 | 235 000 | 235 000 | 923 000 | 912 000 | 894 000 | 863 000 | 13 357 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat « recherche-cité scientifique » fait partie de l’Opération Campus Grand Lille financée sur crédits budgétaires. Il a été signé par la ComUE Université Lille Nord de France en octobre 2016 pour une durée de travaux de 31 mois et d’exploitation de 25 ans. Depuis la dissolution de la ComUE Université Lille Nord de France fin 2019, le marché est porté par l’université de Lille.
@@ -3110,17 +3110,17 @@ En 2021, la participation du MESRI au financement du PPP a représenté un monta
 
 ##### MARCHÉ DE PARTENARIAT / MUSEUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
 
-<!-- tableau id=p080-t150 pages=80 -->
+<!-- tableau id=p080-t150 pages=80 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / MUSEUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30 000 000 | 30 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 30 000 000 | 30 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 30 000 000 | 30 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 30 000 000 | 30 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 Le contrat de partenariat portant sur la rénovation du parc zoologique de Paris implanté dans le bois de Vincennes est un « PPP historique ». Il a été signé par le MNHN le 24 février 2010 avec la société CHRYSALYS SAS composée, lors de la signature du contrat, des filiales du groupe Bouygues (Bouygues Bâtiment Île-de-France, SODEARIF, Exprimm), le Fideppp, la Caisse des dépôts, Icade) pour une phase d’exploitation de 25 ans.
@@ -3131,17 +3131,17 @@ Après une période de travaux démarrée en septembre 2011, le parc zoologique 
 
 ##### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
 
-<!-- tableau id=p080-t498 pages=80 -->
+<!-- tableau id=p080-t498 pages=80 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 165 079 592 | 165 079 592 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 39 208 319 | 39 208 319 | 3 806 000 | 3 806 000 | 4 233 000 | 4 233 000 | 4 547 000 | 4 500 000 | 108 785 273 |
-| Fonctionnement | 17 560 738 | 17 560 738 | 2 200 000 | 2 200 000 | 2 452 000 | 2 478 000 | 2 308 000 | 2 400 000 | 46 500 000 |
-| + | 17 560 738 | 17 560 738 | 2 200 000 | 2 200 000 | 2 452 000 | 2 478 000 | 2 308 000 | 2 400 000 | 46 500 000 |
-| Financement | 36 200 000 | 36 200 000 | 4 694 000 | 4 694 000 | 4 690 000 | 4 664 000 | 4 754 000 | 4 900 000 | 89 100 000 |
-| + | 36 200 000 | 36 200 000 | 4 694 000 | 4 694 000 | 4 690 000 | 4 664 000 | 4 754 000 | 4 900 000 | 89 100 000 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 165 079 592 | 165 079 592 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 39 208 319 | 39 208 319 | 3 806 000 | 3 806 000 | 4 233 000 | 4 233 000 | 4 547 000 | 4 500 000 | 108 785 273 |
+| Fonctionnement | AE | 17 560 738 | 17 560 738 | 2 200 000 | 2 200 000 | 2 452 000 | 2 478 000 | 2 308 000 | 2 400 000 | 46 500 000 |
+| + | CP | 17 560 738 | 17 560 738 | 2 200 000 | 2 200 000 | 2 452 000 | 2 478 000 | 2 308 000 | 2 400 000 | 46 500 000 |
+| Financement | AE | 36 200 000 | 36 200 000 | 4 694 000 | 4 694 000 | 4 690 000 | 4 664 000 | 4 754 000 | 4 900 000 | 89 100 000 |
+| + | CP | 36 200 000 | 36 200 000 | 4 694 000 | 4 694 000 | 4 690 000 | 4 664 000 | 4 754 000 | 4 900 000 | 89 100 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat signé le 24 juillet 2009 d’une durée de 30 ans, par l’université Denis Diderot (fusionnée depuis le 1er janvier 2020 avec l’université Paris V-Descartes et l’IPG au sein de l’université de Paris) est un « PPP historique ». Il a été confié au groupement UNICITE, composé lors de la signature du contrat de filiales de VINCI Construction France (GTM Bâtiment et SICRA), de GDF-Suez (Cofely), de Barclays Private Equity et de FIDEPPP (Caisses d’Épargne).
@@ -3157,17 +3157,17 @@ En 2021, la participation du MESRI au financement du PPP a représenté un monta
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - UFR "MIM"
 
-<!-- tableau id=p081-t226 pages=81 -->
+<!-- tableau id=p081-t226 pages=81 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - UFR "MIM"
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 36 840 945 | 36 840 945 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 3 234 110 | 3 234 110 | 1 333 000 | 1 333 000 | 1 341 000 | 1 341 000 | 1 363 000 | 1 600 000 | 27 969 835 |
-| Fonctionnement | 1 993 992 | 1 993 992 | 569 000 | 569 000 | 567 000 | 566 000 | 570 000 | 510 000 | 13 100 000 |
-| + | 1 993 992 | 1 993 992 | 569 000 | 569 000 | 567 000 | 566 000 | 570 000 | 510 000 | 13 100 000 |
-| Financement | 1 443 000 | 1 443 000 | 555 000 | 555 000 | 560 000 | 561 000 | 546 000 | 560 000 | 560 000 |
-| + | 1 443 000 | 1 443 000 | 555 000 | 555 000 | 560 000 | 561 000 | 546 000 | 560 000 | 560 000 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 36 840 945 | 36 840 945 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 3 234 110 | 3 234 110 | 1 333 000 | 1 333 000 | 1 341 000 | 1 341 000 | 1 363 000 | 1 600 000 | 27 969 835 |
+| Fonctionnement | AE | 1 993 992 | 1 993 992 | 569 000 | 569 000 | 567 000 | 566 000 | 570 000 | 510 000 | 13 100 000 |
+| + | CP | 1 993 992 | 1 993 992 | 569 000 | 569 000 | 567 000 | 566 000 | 570 000 | 510 000 | 13 100 000 |
+| Financement | AE | 1 443 000 | 1 443 000 | 555 000 | 555 000 | 560 000 | 561 000 | 546 000 | 560 000 | 560 000 |
+| + | CP | 1 443 000 | 1 443 000 | 555 000 | 555 000 | 560 000 | 561 000 | 546 000 | 560 000 | 560 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat « UFR « Mathématiques-Informatique-Mécanique MIM » fait partie de l’Opération Campus Lorrain financée sur crédits budgétaires. Il a été signé par l’université de Lorraine le 27 février 2015 avec le groupement EIFFAGE pour une durée de 27 ans et 3 mois (27 mois de travaux et 25 ans d'exploitation).
@@ -3182,17 +3182,17 @@ En 2021, la participation du MESRI au financement du PPP a représenté un monta
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR CLERMONT-FERRAND(LMV)
 
-<!-- tableau id=p081-t656 pages=81 -->
+<!-- tableau id=p081-t656 pages=81 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR CLERMONT-FERRAND(LMV)
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 16 350 000 | 16 350 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 373 530 | 1 373 530 | 352 000 | 352 000 | 235 000 | 235 000 | 357 000 | 424 000 | 13 608 470 |
-| Fonctionnement | 1 584 740 | 1 584 740 | 441 000 | 441 000 | 177 000 | 177 000 | 270 000 | 293 000 | 5 415 000 |
-| + | 1 584 740 | 1 584 740 | 441 000 | 441 000 | 177 000 | 177 000 | 270 000 | 293 000 | 5 415 000 |
-| Financement | 2 000 000 | 2 000 000 | 309 000 | 309 000 | 250 000 | 250 000 | 400 000 | 333 000 | 3 042 000 |
-| + | 2 000 000 | 2 000 000 | 309 000 | 309 000 | 250 000 | 250 000 | 400 000 | 333 000 | 3 042 000 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 16 350 000 | 16 350 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 1 373 530 | 1 373 530 | 352 000 | 352 000 | 235 000 | 235 000 | 357 000 | 424 000 | 13 608 470 |
+| Fonctionnement | AE | 1 584 740 | 1 584 740 | 441 000 | 441 000 | 177 000 | 177 000 | 270 000 | 293 000 | 5 415 000 |
+| + | CP | 1 584 740 | 1 584 740 | 441 000 | 441 000 | 177 000 | 177 000 | 270 000 | 293 000 | 5 415 000 |
+| Financement | AE | 2 000 000 | 2 000 000 | 309 000 | 309 000 | 250 000 | 250 000 | 400 000 | 333 000 | 3 042 000 |
+| + | CP | 2 000 000 | 2 000 000 | 309 000 | 309 000 | 250 000 | 250 000 | 400 000 | 333 000 | 3 042 000 |
 <!-- /tableau -->
 
 <!-- p. 82 -->
@@ -3208,17 +3208,17 @@ En 2021, la participation du MESRI au financement du PPP a représenté un monta
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "FORMATION-INNOVATION"
 
-<!-- tableau id=p082-t392 pages=82 -->
+<!-- tableau id=p082-t392 pages=82 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "FORMATION-INNOVATION"
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 51 863 603 | 51 863 603 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 4 727 607 | 4 727 607 | 1 246 000 | 1 246 000 | 1 823 000 | 1 823 000 | 1 635 000 | 1 440 000 | 40 991 393 |
-| Fonctionnement | 3 174 132 | 3 174 132 | 817 000 | 817 000 | 848 000 | 848 000 | 870 000 | 1 291 000 | 32 485 000 |
-| + | 3 174 132 | 3 174 132 | 817 000 | 817 000 | 848 000 | 848 000 | 870 000 | 1 291 000 | 32 485 000 |
-| Financement | 3 700 000 | 3 700 000 | 950 000 | 950 000 | 809 000 | 809 000 | 912 000 | 573 000 | 5 866 000 |
-| + | 3 700 000 | 3 700 000 | 950 000 | 950 000 | 809 000 | 809 000 | 912 000 | 573 000 | 5 866 000 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 51 863 603 | 51 863 603 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 4 727 607 | 4 727 607 | 1 246 000 | 1 246 000 | 1 823 000 | 1 823 000 | 1 635 000 | 1 440 000 | 40 991 393 |
+| Fonctionnement | AE | 3 174 132 | 3 174 132 | 817 000 | 817 000 | 848 000 | 848 000 | 870 000 | 1 291 000 | 32 485 000 |
+| + | CP | 3 174 132 | 3 174 132 | 817 000 | 817 000 | 848 000 | 848 000 | 870 000 | 1 291 000 | 32 485 000 |
+| Financement | AE | 3 700 000 | 3 700 000 | 950 000 | 950 000 | 809 000 | 809 000 | 912 000 | 573 000 | 5 866 000 |
+| + | CP | 3 700 000 | 3 700 000 | 950 000 | 950 000 | 809 000 | 809 000 | 912 000 | 573 000 | 5 866 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat « formation-innovation » fait partie de l’Opération Campus Grand Lille qui est financée sur crédits du programme 150. Il a été signé le 23 décembre 2013 avec le groupement Eiffage SA. Depuis la dissolution de la ComUE Université Lille Nord de France fin 2019, le marché est porté par l’université de Lille.
@@ -3240,17 +3240,17 @@ En 2021, la participation du MESRI au financement du PPP a représenté un monta
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - BIOLOGIE-SANTE BRABOIS
 
-<!-- tableau id=p083-t150 pages=83 -->
+<!-- tableau id=p083-t150 pages=83 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - BIOLOGIE-SANTE BRABOIS
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 53 000 000 | 53 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 2 250 000 | 2 250 000 | 1 566 000 | 1 566 000 | 1 575 000 | 1 575 000 | 1 727 000 | 1 740 000 | 44 142 000 |
-| Fonctionnement | 2 480 000 | 2 480 000 | 601 000 | 601 000 | 611 000 | 612 000 | 623 000 | 631 000 | 15 568 000 |
-| + | 2 480 000 | 2 480 000 | 601 000 | 601 000 | 611 000 | 612 000 | 623 000 | 631 000 | 15 568 000 |
-| Financement | 1 600 000 | 1 600 000 | 1 155 000 | 1 155 000 | 1 137 000 | 1 136 000 | 1 002 000 | 785 000 | 11 927 000 |
-| + | 1 600 000 | 1 600 000 | 1 155 000 | 1 155 000 | 1 137 000 | 1 136 000 | 1 002 000 | 785 000 | 11 927 000 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 53 000 000 | 53 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 2 250 000 | 2 250 000 | 1 566 000 | 1 566 000 | 1 575 000 | 1 575 000 | 1 727 000 | 1 740 000 | 44 142 000 |
+| Fonctionnement | AE | 2 480 000 | 2 480 000 | 601 000 | 601 000 | 611 000 | 612 000 | 623 000 | 631 000 | 15 568 000 |
+| + | CP | 2 480 000 | 2 480 000 | 601 000 | 601 000 | 611 000 | 612 000 | 623 000 | 631 000 | 15 568 000 |
+| Financement | AE | 1 600 000 | 1 600 000 | 1 155 000 | 1 155 000 | 1 137 000 | 1 136 000 | 1 002 000 | 785 000 | 11 927 000 |
+| + | CP | 1 600 000 | 1 600 000 | 1 155 000 | 1 155 000 | 1 137 000 | 1 136 000 | 1 002 000 | 785 000 | 11 927 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat « biologie-santé Brabois » fait partie de l’Opération Campus Lorrain financée sur crédits budgétaires. Il a été signé par l’université de Lorraine le 28 janvier 2016 avec le groupement EIFFAGE pour une durée de 27 ans et 4 mois (28 mois de travaux et 25 ans d'exploitation).
@@ -3265,17 +3265,17 @@ En 2021, la participation du MESRI au financement du PPP a représenté un monta
 
 ##### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-SORBONNE (PARIS IV)
 
-<!-- tableau id=p083-t580 pages=83 -->
+<!-- tableau id=p083-t580 pages=83 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-SORBONNE (PARIS IV)
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 61 313 154 | 61 313 154 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 17 177 248 | 17 177 248 | 1 165 000 | 1 165 000 | 1 129 000 | 1 129 000 | 1 345 000 | 1 250 000 | 39 246 906 |
-| Fonctionnement | 20 381 613 | 20 381 613 | 2 536 000 | 2 536 000 | 2 559 000 | 2 559 000 | 2 500 000 | 2 645 000 | 59 920 000 |
-| + | 20 381 613 | 20 381 613 | 2 536 000 | 2 536 000 | 2 559 000 | 2 559 000 | 2 500 000 | 2 645 000 | 59 920 000 |
-| Financement | 13 500 000 | 13 500 000 | 1 846 000 | 1 846 000 | 1 846 000 | 1 846 000 | 1 746 000 | 1 750 000 | 33 200 000 |
-| + | 13 500 000 | 13 500 000 | 1 846 000 | 1 846 000 | 1 846 000 | 1 846 000 | 1 746 000 | 1 750 000 | 33 200 000 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 61 313 154 | 61 313 154 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 17 177 248 | 17 177 248 | 1 165 000 | 1 165 000 | 1 129 000 | 1 129 000 | 1 345 000 | 1 250 000 | 39 246 906 |
+| Fonctionnement | AE | 20 381 613 | 20 381 613 | 2 536 000 | 2 536 000 | 2 559 000 | 2 559 000 | 2 500 000 | 2 645 000 | 59 920 000 |
+| + | CP | 20 381 613 | 20 381 613 | 2 536 000 | 2 536 000 | 2 559 000 | 2 559 000 | 2 500 000 | 2 645 000 | 59 920 000 |
+| Financement | AE | 13 500 000 | 13 500 000 | 1 846 000 | 1 846 000 | 1 846 000 | 1 846 000 | 1 746 000 | 1 750 000 | 33 200 000 |
+| + | CP | 13 500 000 | 13 500 000 | 1 846 000 | 1 846 000 | 1 846 000 | 1 846 000 | 1 746 000 | 1 750 000 | 33 200 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat de Sorbonne université est un « PPP historique ». Il a été signé le 29 juillet 2009 avec la société SOPHI (Bouygues Bâtiment Île-de-France, Exprimm – filiales de Bouygues Construction –, le fonds SEIEF et Dexia Crédit local) pour une durée de 28 ans (dont 25 ans d’exploitation).
@@ -3293,17 +3293,17 @@ En 2021, la participation du MESRI au financement du PPP a représenté un monta
 
 ##### MARCHÉ DE PARTENARIAT / PRÉSENTATION GÉNÉRALE
 
-<!-- tableau id=p084-t332 pages=84 -->
+<!-- tableau id=p084-t332 pages=84 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / PRÉSENTATION GÉNÉRALE
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 812 669 256 | 812 669 256 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 143 141 133 | 143 141 133 | 20 778 000 | 20 778 000 | 22 371 000 | 0 | 21 779 000 | 22 354 000 | 582 276 123 |
-| Fonctionnement | 73 707 558 | 73 707 558 | 10 963 000 | 10 963 000 | 11 251 000 | 0 | 12 630 000 | 12 844 000 | 266 678 000 |
-| + | 73 707 558 | 73 707 558 | 10 963 000 | 10 963 000 | 11 251 000 | 0 | 12 630 000 | 12 844 000 | 266 678 000 |
-| Financement | 99 986 292 | 99 986 292 | 18 896 000 | 18 896 000 | 18 784 000 | 0 | 18 962 000 | 18 366 500 | 242 443 500 |
-| + | 99 986 292 | 99 986 292 | 18 896 000 | 18 896 000 | 18 784 000 | 0 | 18 962 000 | 18 366 500 | 242 443 500 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 812 669 256 | 812 669 256 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 143 141 133 | 143 141 133 | 20 778 000 | 20 778 000 | 22 371 000 | 0 | 21 779 000 | 22 354 000 | 582 276 123 |
+| Fonctionnement | AE | 73 707 558 | 73 707 558 | 10 963 000 | 10 963 000 | 11 251 000 | 0 | 12 630 000 | 12 844 000 | 266 678 000 |
+| + | CP | 73 707 558 | 73 707 558 | 10 963 000 | 10 963 000 | 11 251 000 | 0 | 12 630 000 | 12 844 000 | 266 678 000 |
+| Financement | AE | 99 986 292 | 99 986 292 | 18 896 000 | 18 896 000 | 18 784 000 | 0 | 18 962 000 | 18 366 500 | 242 443 500 |
+| + | CP | 99 986 292 | 99 986 292 | 18 896 000 | 18 896 000 | 18 784 000 | 0 | 18 962 000 | 18 366 500 | 242 443 500 |
 <!-- /tableau -->
 
 Les treize marchés de partenariat conclus dans le domaine de compétence du ministère chargé de l’enseignement supérieur et financés sur le programme 150 ont été signés entre 2009 et 2016 :
@@ -3333,17 +3333,17 @@ En 2021, la participation du ministère chargé de l'enseignement supérieur sur
 
 ##### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE TOULOUSE-LE-MIRAIL (TOULOUSE II)
 
-<!-- tableau id=p085-t202 pages=85 -->
+<!-- tableau id=p085-t202 pages=85 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE TOULOUSE-LE-MIRAIL (TOULOUSE II)
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 208 766 000 | 208 766 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 28 189 789 | 28 189 789 | 5 807 000 | 5 807 000 | 6 167 000 | 6 167 000 | 5 509 000 | 5 700 000 | 157 393 211 |
-| Fonctionnement | 8 353 979 | 8 353 979 | 1 217 000 | 1 217 000 | 873 000 | 869 000 | 909 000 | 1 115 000 | 40 485 000 |
-| + | 8 353 979 | 8 353 979 | 1 217 000 | 1 217 000 | 873 000 | 869 000 | 909 000 | 1 115 000 | 40 485 000 |
-| Financement | 27 500 000 | 27 500 000 | 5 967 000 | 5 967 000 | 5 633 000 | 5 637 000 | 5 386 000 | 5 460 000 | 60 770 000 |
-| + | 27 500 000 | 27 500 000 | 5 967 000 | 5 967 000 | 5 633 000 | 5 637 000 | 5 386 000 | 5 460 000 | 60 770 000 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 208 766 000 | 208 766 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 28 189 789 | 28 189 789 | 5 807 000 | 5 807 000 | 6 167 000 | 6 167 000 | 5 509 000 | 5 700 000 | 157 393 211 |
+| Fonctionnement | AE | 8 353 979 | 8 353 979 | 1 217 000 | 1 217 000 | 873 000 | 869 000 | 909 000 | 1 115 000 | 40 485 000 |
+| + | CP | 8 353 979 | 8 353 979 | 1 217 000 | 1 217 000 | 873 000 | 869 000 | 909 000 | 1 115 000 | 40 485 000 |
+| Financement | AE | 27 500 000 | 27 500 000 | 5 967 000 | 5 967 000 | 5 633 000 | 5 637 000 | 5 386 000 | 5 460 000 | 60 770 000 |
+| + | CP | 27 500 000 | 27 500 000 | 5 967 000 | 5 967 000 | 5 633 000 | 5 637 000 | 5 386 000 | 5 460 000 | 60 770 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat concernant la rénovation du campus du Mirail, d’une durée de 30 ans, a été signé le 21 décembre 2012 par l’université Jean-Jaurès Toulouse 2 avec la société Miralis constituée avec Vinci Construction.
@@ -3363,17 +3363,17 @@ En 2021, la participation du MESRI au financement du PPP a représenté un monta
 
 ##### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE VERSAILLES-SAINT-QUENTIN
 
-<!-- tableau id=p086-t150 pages=86 -->
+<!-- tableau id=p086-t150 pages=86 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE VERSAILLES-SAINT-QUENTIN
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 28 907 070 | 28 907 070 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 8 297 004 | 8 297 004 | 1 089 000 | 1 089 000 | 851 000 | 851 000 | 1 086 000 | 1 096 000 | 16 488 066 |
-| Fonctionnement | 9 401 000 | 9 401 000 | 1 375 000 | 1 375 000 | 1 696 000 | 1 686 000 | 1 485 000 | 1 671 000 | 33 344 000 |
-| + | 9 401 000 | 9 401 000 | 1 375 000 | 1 375 000 | 1 696 000 | 1 686 000 | 1 485 000 | 1 671 000 | 33 344 000 |
-| Financement | 4 339 800 | 4 339 800 | 535 000 | 535 000 | 504 000 | 514 000 | 487 000 | 420 000 | 3 240 000 |
-| + | 4 339 800 | 4 339 800 | 535 000 | 535 000 | 504 000 | 514 000 | 487 000 | 420 000 | 3 240 000 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 28 907 070 | 28 907 070 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 8 297 004 | 8 297 004 | 1 089 000 | 1 089 000 | 851 000 | 851 000 | 1 086 000 | 1 096 000 | 16 488 066 |
+| Fonctionnement | AE | 9 401 000 | 9 401 000 | 1 375 000 | 1 375 000 | 1 696 000 | 1 686 000 | 1 485 000 | 1 671 000 | 33 344 000 |
+| + | CP | 9 401 000 | 9 401 000 | 1 375 000 | 1 375 000 | 1 696 000 | 1 686 000 | 1 485 000 | 1 671 000 | 33 344 000 |
+| Financement | AE | 4 339 800 | 4 339 800 | 535 000 | 535 000 | 504 000 | 514 000 | 487 000 | 420 000 | 3 240 000 |
+| + | CP | 4 339 800 | 4 339 800 | 535 000 | 535 000 | 504 000 | 514 000 | 487 000 | 420 000 | 3 240 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat de l’Université de Versailles-Saint-Quentin (UVSQ) est un « PPP historique ». D’une durée de 25 ans à compter de la mise à disposition de l’ouvrage, il a été signé le 20 novembre 2009 avec la société ORIGO, constituée par les filiales du groupe Bouygues (Bouygues Bâtiment Île-de-France, SODEARIF, Exprimm), SEIEF et Dexia Crédit local.
@@ -3388,17 +3388,17 @@ En 2021, la participation du MESRI au financement du PPP a représenté un monta
 
 ##### MARCHÉ DE PARTENARIAT / UNIVERSITÉ EUROPÉENNE DE BRETAGNE (UEB C@MPUS)
 
-<!-- tableau id=p086-t564 pages=86 -->
+<!-- tableau id=p086-t564 pages=86 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / UNIVERSITÉ EUROPÉENNE DE BRETAGNE (UEB C@MPUS)
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 41 060 000 | 41 060 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 3 455 772 | 3 455 772 | 977 000 | 977 000 | 1 012 000 | 1 012 000 | 1 050 000 | 1 046 000 | 33 519 228 |
-| Fonctionnement | 4 374 460 | 4 374 460 | 605 000 | 605 000 | 585 000 | 648 000 | 642 000 | 615 000 | 10 320 000 |
-| + | 4 374 460 | 4 374 460 | 605 000 | 605 000 | 585 000 | 648 000 | 642 000 | 615 000 | 10 320 000 |
-| Financement | 4 600 000 | 4 600 000 | 1 025 000 | 1 025 000 | 956 000 | 893 000 | 857 000 | 925 000 | 8 826 000 |
-| + | 4 600 000 | 4 600 000 | 1 025 000 | 1 025 000 | 956 000 | 893 000 | 857 000 | 925 000 | 8 826 000 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 41 060 000 | 41 060 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 3 455 772 | 3 455 772 | 977 000 | 977 000 | 1 012 000 | 1 012 000 | 1 050 000 | 1 046 000 | 33 519 228 |
+| Fonctionnement | AE | 4 374 460 | 4 374 460 | 605 000 | 605 000 | 585 000 | 648 000 | 642 000 | 615 000 | 10 320 000 |
+| + | CP | 4 374 460 | 4 374 460 | 605 000 | 605 000 | 585 000 | 648 000 | 642 000 | 615 000 | 10 320 000 |
+| Financement | AE | 4 600 000 | 4 600 000 | 1 025 000 | 1 025 000 | 956 000 | 893 000 | 857 000 | 925 000 | 8 826 000 |
+| + | CP | 4 600 000 | 4 600 000 | 1 025 000 | 1 025 000 | 956 000 | 893 000 | 857 000 | 925 000 | 8 826 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat du campus numérique de l’université européenne de Bretagne a été signé le 25  novembre 2013 avec la société Breizh Connect avec un volet numérique d’une durée d’exploitation de 10  ans et d’un volet immobilier d’une durée d’exploitation de 25 ans. Il est porté depuis le 1er janvier 2020 par le GIP numérique de Bretagne en raison de la dissolution de la COMUE.
@@ -3416,17 +3416,17 @@ En 2021, la participation du MESRI au financement du PPP a représenté un monta
 
 ##### MARCHÉ DE PARTENARIAT / CAMPUS INNOVANT UNIVERSITÉ DE BOURGOGNE
 
-<!-- tableau id=p087-t306 pages=87 -->
+<!-- tableau id=p087-t306 pages=87 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CAMPUS INNOVANT UNIVERSITÉ DE BOURGOGNE
 
-| AE CP | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 24 558 495 | 24 558 495 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 3 234 754 | 3 234 754 | 675 000 | 675 000 | 686 000 | 686 000 | 656 000 | 650 000 | 18 656 741 |
-| Fonctionnement | 1 112 904 | 1 112 904 | 44 000 | 44 000 | 77 000 | 85 000 | 170 000 | 265 000 | 6 121 000 |
-| + | 1 112 904 | 1 112 904 | 44 000 | 44 000 | 77 000 | 85 000 | 170 000 | 265 000 | 6 121 000 |
-| Financement | 3 577 462 | 3 577 462 | 888 000 | 888 000 | 860 000 | 852 000 | 807 000 | 772 000 | 8 867 000 |
-| + | 3 577 462 | 3 577 462 | 888 000 | 888 000 | 860 000 | 852 000 | 807 000 | 772 000 | 8 867 000 |
+|  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 24 558 495 | 24 558 495 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 3 234 754 | 3 234 754 | 675 000 | 675 000 | 686 000 | 686 000 | 656 000 | 650 000 | 18 656 741 |
+| Fonctionnement | AE | 1 112 904 | 1 112 904 | 44 000 | 44 000 | 77 000 | 85 000 | 170 000 | 265 000 | 6 121 000 |
+| + | CP | 1 112 904 | 1 112 904 | 44 000 | 44 000 | 77 000 | 85 000 | 170 000 | 265 000 | 6 121 000 |
+| Financement | AE | 3 577 462 | 3 577 462 | 888 000 | 888 000 | 860 000 | 852 000 | 807 000 | 772 000 | 8 867 000 |
+| + | CP | 3 577 462 | 3 577 462 | 888 000 | 888 000 | 860 000 | 852 000 | 807 000 | 772 000 | 8 867 000 |
 <!-- /tableau -->
 
 Le contrat de partenariat du campus innovant porté par l’université de Bourgogne, d’une durée d’exploitation de 25 ans, a été signé le 18 juillet 2013 avec la société PRISMA 21, filiale de la société Bouygues.

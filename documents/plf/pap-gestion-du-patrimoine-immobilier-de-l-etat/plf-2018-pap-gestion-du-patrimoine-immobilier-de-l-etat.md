@@ -159,17 +159,17 @@ Les données concernant l’évolution des surfaces de bureaux utilisées par le
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p010-t228 pages=10 unite="(en millions d’euros)" -->
+<!-- tableau id=p010-t228 pages=10 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Priorité / Action GPI AE CP | 2018 |
-| --- | --- |
-| Accélérer la transition écologique | 180 |
-| + | 206 |
-| › Amélioration de la performance énergétique du parc immobilier de l'Etat (Transition écologique et énergique) | 180 |
-| + | 206 |
-| Total | 180 |
-| + | 206 |
+| Priorité / Action GPI |  | 2018 |
+| --- | --- | --- |
+| Accélérer la transition écologique | AE | 180 |
+| + | CP | 206 |
+| › Amélioration de la performance énergétique du parc immobilier de l'Etat (Transition écologique et énergique) | AE | 180 |
+| + | CP | 206 |
+| Total | AE | 180 |
+| + | CP | 206 |
 <!-- /tableau -->
 
 Dès 2018, le compte contribuera à la réalisation du grand plan d'investissement (GPI) à travers deux de ses priorités : accélérer la transition écologique et construire l’État à l'âge numérique, dans son volet « investir aujourd’hui dans l’action publique pour dépenser moins demain ». S'agissant de la transition écologique, des travaux lourds de rénovation et de restructuration offrent l'occasion d'améliorer l'isolation des immeubles, de retenir des équipements permettant de réduire les consommations de fluides. Par ailleurs, la remise à niveau du parc immobilier permettra in fine de réduire les moyens consacrés aux dépenses d'entretien correctifs et de pouvoir développer une politique préventive d'entretien plus économique sur la durée.

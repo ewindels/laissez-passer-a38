@@ -4862,18 +4862,15 @@ L’action sociale, collective ou individuelle, vise à améliorer les condition
 
 ### AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-<!-- tableau id=p131-t212 pages=131 unite="(en millions d’euros)" -->
+<!-- tableau id=p131-t212 pages=131 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-|  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  |  |  |  |  |  |  |  |
-| Crédits de paiement |  |  |  |  |  |  |  |  |  |
-| › Investissement |  |  | 189 |  | 0 | 0 |  | 3 | 0 |
-| + |  |  | 12 |  | 3 | 3 |  | 3 | 3 |
-| ›› Fonctionnement |  |  | 42 |  | 14 | 14 |  | 14 | 14 |
-| + |  |  | 42 |  | 14 | 14 |  | 14 | 14 |
-| Financement |  |  |  |  |  |  |  |  |  |
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  |  | 189 |  | 0 | 0 |  | 3 | 0 |
+| + | Crédits de paiement |  |  | 12 |  | 3 | 3 |  | 3 | 3 |
+| › Fonctionnement Financement | Autorisations d’engagement |  |  | 42 |  | 14 | 14 |  | 14 | 14 |
+| + | Crédits de paiement |  |  | 42 |  | 14 | 14 |  | 14 | 14 |
 <!-- /tableau -->
 
 Afin de mettre en œuvre le schéma pluriannuel de stratégie immobilière du ministère, la direction centrale du renseignement intérieur a été installé dans un immeuble situé sur la commune de Levallois-Perret dans les Hauts-de-Seine où avaient été préalablement regroupés plusieurs directions et services spécialisés. Cet immeuble a fait l’objet d’une procédure d’AOT-LOA engagée en 2006. Les crédits consacrés au financement de l’opération sont compris dans les crédits de fonctionnement.

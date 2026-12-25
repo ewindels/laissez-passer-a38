@@ -230,17 +230,17 @@ La présidence française du Conseil de l’Union européenne du premier semestr
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p010-t319 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t319 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Indépendance et compétitivité | 0 | 3 |
-| + | 0 | 1 |
-| 129 Coordination du travail gouvernemental | 0 | 3 |
-| + | 0 | 1 |
-| Total | 0 | 3 |
-| + | 0 | 1 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Indépendance et compétitivité | AE | 0 | 3 |
+| + | CP | 0 | 1 |
+| 129 Coordination du travail gouvernemental | AE | 0 | 3 |
+| + | CP | 0 | 1 |
+| Total | AE | 0 | 3 |
+| + | CP | 0 | 1 |
 <!-- /tableau -->
 
 En cours de gestion 2022, le programme 129 a bénéficié d’un transfert de 1 M€ en AE et CP afin de financer les travaux du comité chargé de l’évaluation du plan de relance, et exécuté 3 M€ en AE et 1 M€ en CP, en partie sur crédits reportés de 2021.

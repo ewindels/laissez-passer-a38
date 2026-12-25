@@ -263,19 +263,19 @@ Enfin, en matière de crédits de fonctionnement hors titre 2, les moyens ont é
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p010-t307 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t307 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Cohésion sociale et territoriale | 0 | 224 |
-| + | 0 | 549 |
-| 103 Accompagnement des mutations économiques et développement de l'emploi | 0 | 91 |
-| + | 0 | 275 |
-| 102 Accès et retour à l'emploi | 0 | 133 |
-| + | 0 | 274 |
-| Total | 0 | 224 |
-| + | 0 | 549 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Cohésion sociale et territoriale | AE | 0 | 224 |
+| + | CP | 0 | 549 |
+| 103 Accompagnement des mutations économiques et développement de l'emploi | AE | 0 | 91 |
+| + | CP | 0 | 275 |
+| 102 Accès et retour à l'emploi | AE | 0 | 133 |
+| + | CP | 0 | 274 |
+| Total | AE | 0 | 224 |
+| + | CP | 0 | 549 |
 <!-- /tableau -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION

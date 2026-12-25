@@ -285,17 +285,17 @@ Enfin, le CNM a signé son premier contrat d’objectifs et de performance pour 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p014-t225 pages=14 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 180 – Presse et médias | 366 704 756 | 370 148 320 |  | 370 148 320 | 347 729 711 |
-| + | 365 664 636 | 369 165 408 |  | 369 165 408 | 346 746 799 |
-| › Autres dépenses (Hors titre 2) | 366 704 756 | 370 148 320 |  | 370 148 320 | 347 729 711 |
-| + | 365 664 636 | 369 165 408 |  | 369 165 408 | 346 746 799 |
-| 334 – Livre et industries culturelles | 361 334 738 | 357 984 759 |  | 357 984 759 | 360 000 312 |
-| + | 357 994 738 | 350 837 551 |  | 350 837 551 | 343 435 994 |
-| › Autres dépenses (Hors titre 2) | 361 334 738 | 357 984 759 |  | 357 984 759 | 360 000 312 |
-| + | 357 994 738 | 350 837 551 |  | 350 837 551 | 343 435 994 |
+<!-- tableau id=p014-t225 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 180 – Presse et médias | AE | 366 704 756 | 370 148 320 |  | 370 148 320 | 347 729 711 |
+| + | CP | 365 664 636 | 369 165 408 |  | 369 165 408 | 346 746 799 |
+| › Autres dépenses (Hors titre 2) | AE | 366 704 756 | 370 148 320 |  | 370 148 320 | 347 729 711 |
+| + | CP | 365 664 636 | 369 165 408 |  | 369 165 408 | 346 746 799 |
+| 334 – Livre et industries culturelles | AE | 361 334 738 | 357 984 759 |  | 357 984 759 | 360 000 312 |
+| + | CP | 357 994 738 | 350 837 551 |  | 350 837 551 | 343 435 994 |
+| › Autres dépenses (Hors titre 2) | AE | 361 334 738 | 357 984 759 |  | 357 984 759 | 360 000 312 |
+| + | CP | 357 994 738 | 350 837 551 |  | 350 837 551 | 343 435 994 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

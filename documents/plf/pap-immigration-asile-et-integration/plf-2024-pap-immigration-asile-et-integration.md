@@ -455,17 +455,17 @@ Le « taux d’éloignement à l’issue d’un placement en CRA » comptabili
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p018-t250 pages=18 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 303 – Immigration et asile | 2 131 713 796 | 2 131 713 796 |  | 2 131 713 796 | 1 333 126 696 |
-| + | 1 465 938 178 | 1 465 938 178 |  | 1 465 938 178 | 1 724 843 750 |
-| › Autres dépenses (Hors titre 2) | 2 131 713 796 | 2 131 713 796 |  | 2 131 713 796 | 1 333 126 696 |
-| + | 1 465 938 178 | 1 465 938 178 |  | 1 465 938 178 | 1 724 843 750 |
-| 104 – Intégration et accès à la nationalité française | 543 110 494 | 543 110 494 |  | 543 110 494 | 431 211 365 |
-| + | 543 163 926 | 543 163 926 |  | 543 163 926 | 431 158 922 |
-| › Autres dépenses (Hors titre 2) | 543 110 494 | 543 110 494 |  | 543 110 494 | 431 211 365 |
-| + | 543 163 926 | 543 163 926 |  | 543 163 926 | 431 158 922 |
+<!-- tableau id=p018-t250 pages=18 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 303 – Immigration et asile | AE | 2 131 713 796 | 2 131 713 796 |  | 2 131 713 796 | 1 333 126 696 |
+| + | CP | 1 465 938 178 | 1 465 938 178 |  | 1 465 938 178 | 1 724 843 750 |
+| › Autres dépenses (Hors titre 2) | AE | 2 131 713 796 | 2 131 713 796 |  | 2 131 713 796 | 1 333 126 696 |
+| + | CP | 1 465 938 178 | 1 465 938 178 |  | 1 465 938 178 | 1 724 843 750 |
+| 104 – Intégration et accès à la nationalité française | AE | 543 110 494 | 543 110 494 |  | 543 110 494 | 431 211 365 |
+| + | CP | 543 163 926 | 543 163 926 |  | 543 163 926 | 431 158 922 |
+| › Autres dépenses (Hors titre 2) | AE | 543 110 494 | 543 110 494 |  | 543 110 494 | 431 211 365 |
+| + | CP | 543 163 926 | 543 163 926 |  | 543 163 926 | 431 158 922 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

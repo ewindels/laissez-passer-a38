@@ -264,23 +264,23 @@ A compter de 2021, la ligne 05 ne regroupe plus notamment que certaines recettes
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| + | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| › Autres dépenses (Hors titre 2) | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| + | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, | 112 989 601 014 | 112 989 601 014 |  | 112 989 601 014 | 111 513 358 752 |
-| + | 112 989 601 014 | 112 989 601 014 |  | 112 989 601 014 | 111 513 358 752 |
-| établissements et divers organismes |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 112 989 601 014 | 112 989 601 014 |  | 112 989 601 014 | 111 513 358 752 |
-| + | 112 989 601 014 | 112 989 601 014 |  | 112 989 601 014 | 111 513 358 752 |
-| 834 – Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements |  |  | 2 000 000 000 | 2 000 000 000 | 700 000 000 |
-| + |  |  | 2 000 000 000 | 2 000 000 000 | 700 000 000 |
-| et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) |  |  | 2 000 000 000 | 2 000 000 000 | 700 000 000 |
-| + |  |  | 2 000 000 000 | 2 000 000 000 | 700 000 000 |
+<!-- tableau id=p013-t249 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 832 – Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie | AE | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| + | CP | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| + | CP | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, | AE | 112 989 601 014 | 112 989 601 014 |  | 112 989 601 014 | 111 513 358 752 |
+| + | CP | 112 989 601 014 | 112 989 601 014 |  | 112 989 601 014 | 111 513 358 752 |
+| établissements et divers organismes |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 112 989 601 014 | 112 989 601 014 |  | 112 989 601 014 | 111 513 358 752 |
+| + | CP | 112 989 601 014 | 112 989 601 014 |  | 112 989 601 014 | 111 513 358 752 |
+| 834 – Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements | AE |  |  | 2 000 000 000 | 2 000 000 000 | 700 000 000 |
+| + | CP |  |  | 2 000 000 000 | 2 000 000 000 | 700 000 000 |
+| et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE |  |  | 2 000 000 000 | 2 000 000 000 | 700 000 000 |
+| + | CP |  |  | 2 000 000 000 | 2 000 000 000 | 700 000 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->

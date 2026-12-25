@@ -13132,19 +13132,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p341-t649 pages=341 unite="(en milliers d'euros)" -->
+<!-- tableau id=p341-t649 pages=341 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dissémination des connaissances | 735 | 138 | 138 | 0 | 0 | 0 | 0 | 873 | 873 |
-| + | 675 | 68 | 62 | 0 | 0 | 0 | 0 | 743 | 736 |
-| Fonction support | 1 730 | 772 | 785 | 0 | 0 | 29 | 29 | 2 532 | 2 544 |
-| + | 1 728 | 466 | 502 | 0 | 0 | 22 | 22 | 2 216 | 2 252 |
-| Production des connaissances | 6 161 | 409 | 901 | 0 | 0 | 0 | 0 | 6 569 | 7 061 |
-| + | 5 945 | 335 | 686 | 0 | 0 | 0 | 0 | 6 280 | 6 631 |
-| Total | 8 626 | 1 319 | 1 823 | 0 | 0 | 29 | 29 | 9 974 | 10 478 |
-| + | 8 347 | 870 | 1 250 | 0 | 0 | 22 | 22 | 9 239 | 9 620 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dissémination des connaissances | Budget initial | 735 | 138 | 138 | 0 | 0 | 0 | 0 | 873 | 873 |
+| + | Compte financier * | 675 | 68 | 62 | 0 | 0 | 0 | 0 | 743 | 736 |
+| Fonction support | Budget initial | 1 730 | 772 | 785 | 0 | 0 | 29 | 29 | 2 532 | 2 544 |
+| + | Compte financier * | 1 728 | 466 | 502 | 0 | 0 | 22 | 22 | 2 216 | 2 252 |
+| Production des connaissances | Budget initial | 6 161 | 409 | 901 | 0 | 0 | 0 | 0 | 6 569 | 7 061 |
+| + | Compte financier * | 5 945 | 335 | 686 | 0 | 0 | 0 | 0 | 6 280 | 6 631 |
+| Total | Budget initial | 8 626 | 1 319 | 1 823 | 0 | 0 | 29 | 29 | 9 974 | 10 478 |
+| + | Compte financier * | 8 347 | 870 | 1 250 | 0 | 0 | 22 | 22 | 9 239 | 9 620 |
 <!-- /tableau -->
 
 <!-- p. 342 -->
@@ -13385,24 +13385,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p346-t676 pages=346-347 unite="(en milliers d'euros)" -->
+<!-- tableau id=p346-t676 pages=346-347 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contribution à la mobilité et à l'ouverture | 2 178 | 925 | 925 | 0 | 0 | 0 | 0 | 3 103 | 3 103 |
-| + | 1 882 | 593 | 561 | 0 | 0 | 0 | 0 | 2 476 | 2 444 |
-| du système éducatif |  |  |  |  |  |  |  |  |  |
-| Coopération en éducation | 3 263 | 5 232 | 5 232 | 0 | 0 | 0 | 0 | 8 495 | 8 495 |
-| + | 3 112 | 3 578 | 3 192 | 0 | 0 | 0 | 0 | 6 690 | 6 304 |
-| Fonctions support | 7 370 | 4 585 | 4 090 | 0 | 0 | 2 869 | 7 258 | 14 824 | 18 718 |
-| + | 7 346 | 4 145 | 3 485 | 0 | 0 | 1 807 | 3 141 | 13 298 | 13 972 |
-| Hébergement et restauration | 0 | 600 | 480 | 0 | 0 | 0 | 0 | 600 | 480 |
-| + | 0 | 446 | 383 | 0 | 0 | 0 | 0 | 446 | 383 |
-| Soutien à la diffusion du français | 7 725 | 5 536 | 5 536 | 0 | 0 | 0 | 0 | 13 261 | 13 261 |
-| + | 10 229 | 2 417 | 2 336 | 0 | 0 | 0 | 0 | 12 645 | 12 564 |
-| Total | 20 536 | 16 878 | 16 263 | 0 | 0 | 2 869 | 7 258 | 40 283 | 44 057 |
-| + | 22 568 | 11 179 | 9 958 | 0 | 0 | 1 807 | 3 141 | 35 555 | 35 667 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Contribution à la mobilité et à l'ouverture du système éducatif | Budget initial | 2 178 | 925 | 925 | 0 | 0 | 0 | 0 | 3 103 | 3 103 |
+| + | Compte financier * | 1 882 | 593 | 561 | 0 | 0 | 0 | 0 | 2 476 | 2 444 |
+| Coopération en éducation | Budget initial | 3 263 | 5 232 | 5 232 | 0 | 0 | 0 | 0 | 8 495 | 8 495 |
+| + | Compte financier * | 3 112 | 3 578 | 3 192 | 0 | 0 | 0 | 0 | 6 690 | 6 304 |
+| Fonctions support | Budget initial | 7 370 | 4 585 | 4 090 | 0 | 0 | 2 869 | 7 258 | 14 824 | 18 718 |
+| + | Compte financier * | 7 346 | 4 145 | 3 485 | 0 | 0 | 1 807 | 3 141 | 13 298 | 13 972 |
+| Hébergement et restauration | Budget initial | 0 | 600 | 480 | 0 | 0 | 0 | 0 | 600 | 480 |
+| + | Compte financier * | 0 | 446 | 383 | 0 | 0 | 0 | 0 | 446 | 383 |
+| Soutien à la diffusion du français | Budget initial | 7 725 | 5 536 | 5 536 | 0 | 0 | 0 | 0 | 13 261 | 13 261 |
+| + | Compte financier * | 10 229 | 2 417 | 2 336 | 0 | 0 | 0 | 0 | 12 645 | 12 564 |
+| Total | Budget initial | 20 536 | 16 878 | 16 263 | 0 | 0 | 2 869 | 7 258 | 40 283 | 44 057 |
+| + | Compte financier * | 22 568 | 11 179 | 9 958 | 0 | 0 | 1 807 | 3 141 | 35 555 | 35 667 |
 
 * Voté
 <!-- /tableau -->
@@ -13665,25 +13664,25 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p352-t662 pages=352-353 unite="(en milliers d'euros)" -->
+<!-- tableau id=p352-t662 pages=352-353 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Conception des supports pédagogiques | 15 108 | 3 976 | 3 912 | 0 | 0 | 1 205 | 1 378 | 20 290 | 20 399 |
-| + | 15 219 | 3 604 | 3 634 | 0 | 0 | 839 | 850 | 19 661 | 19 702 |
-| Fonctions support | 19 352 | 12 807 | 12 831 | 0 | 0 | 7 125 | 5 860 | 39 284 | 38 043 |
-| + | 18 919 | 10 263 | 10 298 | 0 | 0 | 5 784 | 3 931 | 34 966 | 33 147 |
-| Innovations pédagogiques | 1 194 | 921 | 962 | 0 | 0 | 690 | 725 | 2 805 | 2 881 |
-| + | 1 209 | 266 | 304 | 0 | 0 | 209 | 205 | 1 684 | 1 719 |
-| Mise à disposition des supports pédagogiques | 1 095 | 5 967 | 5 307 | 0 | 0 | 100 | 0 | 7 162 | 6 402 |
-| + | 1 064 | 4 675 | 4 634 | 0 | 0 | 202 | 60 | 5 941 | 5 759 |
-| Relations clients | 11 414 | 6 448 | 6 589 | 6 | 6 | 0 | 0 | 17 868 | 18 009 |
-| + | 11 429 | 5 605 | 5 526 | 5 | 5 | 0 | 0 | 17 038 | 16 959 |
-| Suivi pédagogique | 12 831 | 175 | 175 | 0 | 0 | 0 | 0 | 13 006 | 13 006 |
-| + | 12 793 | 424 | 365 | 0 | 0 | 0 | 0 | 13 217 | 13 158 |
-| Total | 60 994 | 30 295 | 29 776 | 6 | 6 | 9 120 | 7 964 | 100 415 | 98 740 |
-| + | 60 632 | 24 837 | 24 761 | 5 | 5 | 7 034 | 5 047 | 92 507 | 90 444 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Conception des supports pédagogiques | Budget initial | 15 108 | 3 976 | 3 912 | 0 | 0 | 1 205 | 1 378 | 20 290 | 20 399 |
+| + | Compte financier * | 15 219 | 3 604 | 3 634 | 0 | 0 | 839 | 850 | 19 661 | 19 702 |
+| Fonctions support | Budget initial | 19 352 | 12 807 | 12 831 | 0 | 0 | 7 125 | 5 860 | 39 284 | 38 043 |
+| + | Compte financier * | 18 919 | 10 263 | 10 298 | 0 | 0 | 5 784 | 3 931 | 34 966 | 33 147 |
+| Innovations pédagogiques | Budget initial | 1 194 | 921 | 962 | 0 | 0 | 690 | 725 | 2 805 | 2 881 |
+| + | Compte financier * | 1 209 | 266 | 304 | 0 | 0 | 209 | 205 | 1 684 | 1 719 |
+| Mise à disposition des supports pédagogiques | Budget initial | 1 095 | 5 967 | 5 307 | 0 | 0 | 100 | 0 | 7 162 | 6 402 |
+| + | Compte financier * | 1 064 | 4 675 | 4 634 | 0 | 0 | 202 | 60 | 5 941 | 5 759 |
+| Relations clients | Budget initial | 11 414 | 6 448 | 6 589 | 6 | 6 | 0 | 0 | 17 868 | 18 009 |
+| + | Compte financier * | 11 429 | 5 605 | 5 526 | 5 | 5 | 0 | 0 | 17 038 | 16 959 |
+| Suivi pédagogique | Budget initial | 12 831 | 175 | 175 | 0 | 0 | 0 | 0 | 13 006 | 13 006 |
+| + | Compte financier * | 12 793 | 424 | 365 | 0 | 0 | 0 | 0 | 13 217 | 13 158 |
+| Total | Budget initial | 60 994 | 30 295 | 29 776 | 6 | 6 | 9 120 | 7 964 | 100 415 | 98 740 |
+| + | Compte financier * | 60 632 | 24 837 | 24 761 | 5 | 5 | 7 034 | 5 047 | 92 507 | 90 444 |
 
 * Voté
 <!-- /tableau -->
@@ -13921,26 +13920,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p358-t424 pages=358 unite="(en milliers d'euros)" -->
+<!-- tableau id=p358-t424 pages=358 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Collecter la documentation relative | 5 281 | 164 | 164 | 0 | 0 | 272 | 272 | 5 717 | 5 717 |
-| + | 4 942 | 176 | 159 | 0 | 0 | 167 | 189 | 5 285 | 5 290 |
-| à l'information et l'orientation |  |  |  |  |  |  |  |  |  |
-| Contribuer aux études et recherches | 576 | 9 | 9 | 0 | 0 | 0 | 0 | 584 | 584 |
-| + | 616 | 3 | 3 | 0 | 0 | 0 | 0 | 619 | 619 |
-| Développer des activités générant une | 552 | 757 | 757 | 0 | 0 | 2 | 2 | 1 311 | 1 311 |
-| + | 595 | 507 | 512 | 0 | 0 | 0 | 0 | 1 102 | 1 107 |
-| contrepartie financière |  |  |  |  |  |  |  |  |  |
-| Élaborer des supports d'information et | 11 702 | 2 928 | 2 945 | 0 | 0 | 3 751 | 3 801 | 18 381 | 18 448 |
-| + | 12 197 | 2 337 | 2 251 | 0 | 0 | 2 867 | 2 914 | 17 400 | 17 362 |
-| d'orientation, communiquer auprès des utilisateurs et les mettre à disposition |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 6 219 | 1 637 | 1 712 | 0 | 0 | 285 | 320 | 8 140 | 8 250 |
-| + | 5 270 | 1 247 | 1 249 | 0 | 0 | 106 | 186 | 6 622 | 6 705 |
-| Total | 24 330 | 5 494 | 5 586 | 0 | 0 | 4 309 | 4 394 | 34 133 | 34 310 |
-| + | 23 619 | 4 269 | 4 174 | 0 | 0 | 3 140 | 3 289 | 31 028 | 31 082 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Collecter la documentation relative à l'information et l'orientation | Budget initial | 5 281 | 164 | 164 | 0 | 0 | 272 | 272 | 5 717 | 5 717 |
+| + | Compte financier * | 4 942 | 176 | 159 | 0 | 0 | 167 | 189 | 5 285 | 5 290 |
+| Contribuer aux études et recherches | Budget initial | 576 | 9 | 9 | 0 | 0 | 0 | 0 | 584 | 584 |
+| + | Compte financier * | 616 | 3 | 3 | 0 | 0 | 0 | 0 | 619 | 619 |
+| Développer des activités générant une contrepartie financière | Budget initial | 552 | 757 | 757 | 0 | 0 | 2 | 2 | 1 311 | 1 311 |
+| + | Compte financier * | 595 | 507 | 512 | 0 | 0 | 0 | 0 | 1 102 | 1 107 |
+| Élaborer des supports d'information et d'orientation, communiquer auprès des utilisateurs et les mettre à disposition | Budget initial | 11 702 | 2 928 | 2 945 | 0 | 0 | 3 751 | 3 801 | 18 381 | 18 448 |
+| + | Compte financier * | 12 197 | 2 337 | 2 251 | 0 | 0 | 2 867 | 2 914 | 17 400 | 17 362 |
+| Fonctions support | Budget initial | 6 219 | 1 637 | 1 712 | 0 | 0 | 285 | 320 | 8 140 | 8 250 |
+| + | Compte financier * | 5 270 | 1 247 | 1 249 | 0 | 0 | 106 | 186 | 6 622 | 6 705 |
+| Total | Budget initial | 24 330 | 5 494 | 5 586 | 0 | 0 | 4 309 | 4 394 | 34 133 | 34 310 |
+| + | Compte financier * | 23 619 | 4 269 | 4 174 | 0 | 0 | 3 140 | 3 289 | 31 028 | 31 082 |
 
 * Voté
 <!-- /tableau -->
@@ -14221,23 +14217,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p365-t424 pages=365 unite="(en milliers d'euros)" -->
+<!-- tableau id=p365-t424 pages=365 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonctions support | 24 581 | 10 025 | 10 462 | 0 | 0 | 3 320 | 2 212 | 37 925 | 37 255 |
-| + | 22 745 | 8 855 | 9 509 | 0 | 0 | 2 193 | 1 111 | 33 793 | 33 364 |
-| Former et conseiller la communauté éducative | 43 792 | 11 576 | 9 955 | 0 | 200 | 1 803 | 1 949 | 57 170 | 55 895 |
-| + | 52 679 | 6 222 | 6 007 | 0 | 134 | 715 | 588 | 59 616 | 59 408 |
-| Mettre à disposition les ressources et les | 7 775 | 495 | 495 | 0 | 0 | 29 | 29 | 8 299 | 8 300 |
-| + | 5 063 | 945 | 942 | 0 | 0 | 34 | 28 | 6 043 | 6 033 |
-| services éducatifs |  |  |  |  |  |  |  |  |  |
-| Produire et conserver les ressources et les | 16 252 | 1 725 | 1 729 | 0 | 0 | 110 | 10 | 18 087 | 17 991 |
-| + | 9 084 | 2 415 | 2 336 | 0 | 0 | 121 | 162 | 11 620 | 11 583 |
-| services éducatifs |  |  |  |  |  |  |  |  |  |
-| Total | 92 400 | 23 820 | 22 640 | 0 | 200 | 5 261 | 4 200 | 121 482 | 119 440 |
-| + | 89 572 | 18 437 | 18 794 | 0 | 134 | 3 063 | 1 889 | 111 072 | 110 388 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fonctions support | Budget initial | 24 581 | 10 025 | 10 462 | 0 | 0 | 3 320 | 2 212 | 37 925 | 37 255 |
+| + | Compte financier * | 22 745 | 8 855 | 9 509 | 0 | 0 | 2 193 | 1 111 | 33 793 | 33 364 |
+| Former et conseiller la communauté éducative | Budget initial | 43 792 | 11 576 | 9 955 | 0 | 200 | 1 803 | 1 949 | 57 170 | 55 895 |
+| + | Compte financier * | 52 679 | 6 222 | 6 007 | 0 | 134 | 715 | 588 | 59 616 | 59 408 |
+| Mettre à disposition les ressources et les services éducatifs | Budget initial | 7 775 | 495 | 495 | 0 | 0 | 29 | 29 | 8 299 | 8 300 |
+| + | Compte financier * | 5 063 | 945 | 942 | 0 | 0 | 34 | 28 | 6 043 | 6 033 |
+| Produire et conserver les ressources et les services éducatifs | Budget initial | 16 252 | 1 725 | 1 729 | 0 | 0 | 110 | 10 | 18 087 | 17 991 |
+| + | Compte financier * | 9 084 | 2 415 | 2 336 | 0 | 0 | 121 | 162 | 11 620 | 11 583 |
+| Total | Budget initial | 92 400 | 23 820 | 22 640 | 0 | 200 | 5 261 | 4 200 | 121 482 | 119 440 |
+| + | Compte financier * | 89 572 | 18 437 | 18 794 | 0 | 134 | 3 063 | 1 889 | 111 072 | 110 388 |
 
 * Voté
 <!-- /tableau -->

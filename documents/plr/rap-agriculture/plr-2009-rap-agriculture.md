@@ -5074,17 +5074,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p145-t645 pages=145 unite="(en milliers d’euros)" -->
+<!-- tableau id=p145-t645 pages=145 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 - IFN | 10 522 |  | 3 528 |  | 500 | 14 550 |
-| + | 10 639 |  | 3 348 |  | 161 | 14 148 |
-| 2 - ONF | 466 400 |  | 198 091 |  | 89 300 | 753 791 |
-| + | 461 366 |  | 211 598 |  | 72 009 | 744 973 |
-| Total des crédits prévus | 476 922 |  | 201 619 |  | 89 800 | 768 341 |
-| Total des crédits consommés | 472 005 |  | 214 946 |  | 72 170 | 759 121 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 - IFN | Prévision | 10 522 |  | 3 528 |  | 500 | 14 550 |
+| + | Consommation | 10 639 |  | 3 348 |  | 161 | 14 148 |
+| 2 - ONF | Prévision | 466 400 |  | 198 091 |  | 89 300 | 753 791 |
+| + | Consommation | 461 366 |  | 211 598 |  | 72 009 | 744 973 |
+| Total des crédits prévus |  | 476 922 |  | 201 619 |  | 89 800 | 768 341 |
+| Total des crédits consommés |  | 472 005 |  | 214 946 |  | 72 170 | 759 121 |
 <!-- /tableau -->
 
 <!-- p. 146 -->

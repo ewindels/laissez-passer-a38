@@ -4584,24 +4584,21 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### DE FILE
 
-<!-- tableau id=p133-t426 pages=133 -->
+<!-- tableau id=p133-t426 pages=133 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AEFE - Agence pour l'enseignement français à |  | 6 235 | 4 485 |  |  |  |  |  |  |  |  |  |
-| + |  | 6 141 | 4 406 |  | 0 | 6 253 | 4 661 |  |  | 6 253 | 4 696 |  |
-| l'étranger |  |  |  |  |  |  |  |  |  |  |  |  |
-| Atout-France |  | 305 305 | 27 27 |  |  |  |  |  |  |  |  |  |
-| + | 0 |  |  |  | 0 | 314 | 60 |  | 0 | 312 | 60 |  |
-| CAMPUS FRANCE - Agence de promotion des formations et des |  | 225 | 5 |  |  |  |  |  |  |  |  |  |
-| + |  | 227 | 4 |  | 0 | 233 | 25 |  | 0 | 231 | 25 |  |
-| échanges éducatifs et scientifiques (EGIDE + Campus |  |  |  |  |  |  |  |  |  |  |  |  |
-| France) |  |  |  |  |  |  |  |  |  |  |  |  |
-| Institut Français |  | 140 138 | 1 1 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  | 0 | 141 | 2 |  | 0 | 143 | 2 |  |
-| Total ETP |  | 6 905 | 4 518 |  |  |  |  |  |  |  |  |  |
-| Total ETPT | 0 | 6 811 | 4 438 |  | 0 | 6 941 | 4 748 |  | 0 | 6 939 | 4 783 |  |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AEFE - Agence pour l'enseignement français à l'étranger | ETP |  | 6 235 | 4 485 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 6 141 | 4 406 |  | 0 | 6 253 | 4 661 |  |  | 6 253 | 4 696 |  |
+| Atout-France | ETP |  | 305 305 | 27 27 |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 0 |  |  |  | 0 | 314 | 60 |  | 0 | 312 | 60 |  |
+| CAMPUS FRANCE - Agence de promotion des formations et des échanges éducatifs et scientifiques (EGIDE + Campus France) | ETP |  | 225 | 5 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 227 | 4 |  | 0 | 233 | 25 |  | 0 | 231 | 25 |  |
+| Institut Français | ETP |  | 140 138 | 1 1 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  | 0 | 141 | 2 |  | 0 | 143 | 2 |  |
+| Total ETP |  |  | 6 905 | 4 518 |  |  |  |  |  |  |  |  |  |
+| Total ETPT |  | 0 | 6 811 | 4 438 |  | 0 | 6 941 | 4 748 |  | 0 | 6 939 | 4 783 |  |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.

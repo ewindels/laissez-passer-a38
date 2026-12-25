@@ -1303,57 +1303,54 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p043-t254 pages=43-44 -->
+<!-- tableau id=p043-t254 pages=43-44 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI › Consommation | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21 – Adaptation des filières à l'évolution des marchés |  | 269 847 420 | 269 847 420 |  | 270 989 648 | 270 989 648 |
-| + |  | 244 886 367 | 244 886 367 |  | 241 123 270 | 241 123 270 |
-| 22 – Gestion des crises et des aléas de la production agricole |  | 284 310 502 | 284 310 502 |  | 282 172 527 | 282 172 527 |
-| + |  | 567 895 974 | 567 895 974 |  | 376 577 655 | 376 577 655 |
-| 23 – Appui au renouvellement et à la modernisation des exploitations |  | 111 404 993 | 111 404 993 |  | 123 194 993 | 123 194 993 |
-| + |  | 112 011 276 | 112 011 276 |  | 138 086 114 | 138 086 114 |
-| agricoles |  |  |  |  |  |  |
-| 24 – Gestion équilibrée et durable des territoires |  | 548 371 551 | 548 371 551 |  | 526 494 297 | 526 494 297 |
-| + |  | 504 712 114 | 504 712 114 |  | 520 385 816 | 520 385 816 |
-| 25 – Protection sociale |  | 155 420 000 | 155 420 000 |  | 155 420 000 | 155 420 000 |
-| + |  | 180 033 750 | 180 033 750 |  | 180 067 373 | 180 067 373 |
-| 26 – Gestion durable de la forêt et développement de la filière bois |  | 298 431 310 | 298 431 310 |  | 305 741 414 | 305 741 414 |
-| + |  | 275 629 489 | 275 629 489 |  | 281 677 740 | 281 677 740 |
-| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des |  | 477 841 710 | 477 841 710 |  | 477 841 710 | 477 841 710 |
-| + |  | 495 045 366 | 495 045 366 |  | 496 977 440 | 496 977 440 |
-| interventions |  |  |  |  |  |  |
-| 29 – Planification écologique |  | 1 031 000 000 | 1 031 000 000 |  | 594 000 000 | 594 000 000 |
-| + |  | 675 076 611 | 675 076 611 |  | 338 481 050 | 338 481 050 |
-| › 29.01 – Plan haies |  | 110 000 000 | 110 000 000 |  | 45 000 000 | 45 000 000 |
-| + |  | 79 857 099 | 79 857 099 |  | 40 126 410 | 40 126 410 |
-| › 29.02 – Plan protéines |  | 100 000 000 | 100 000 000 |  | 65 000 000 | 65 000 000 |
-| + |  | 42 878 875 | 42 878 875 |  | 19 243 662 | 19 243 662 |
-| › 29.03 – Diagnostic carbone |  | 32 000 000 | 32 000 000 |  | 20 000 000 | 20 000 000 |
-| + |  | 22 400 000 | 22 400 000 |  | 13 516 971 | 13 516 971 |
-| › 29.04 – Fonds en faveur de la souveraineté alimentaire et des |  | 200 000 000 | 200 000 000 |  | 25 000 000 | 25 000 000 |
-| + |  | 112 025 633 | 112 025 633 |  | 14 296 736 | 14 296 736 |
-| › transitions |  |  |  |  |  |  |
-| › 29.05 – Décarbonation en agriculture |  | 80 000 000 | 80 000 000 |  | 80 000 000 | 80 000 000 |
-| + |  | 55 300 000 | 55 300 000 |  | 33 200 000 | 33 200 000 |
-| › 29.06 – Soutien au renouvellement forestier |  | 250 000 000 | 250 000 000 |  | 100 000 000 | 100 000 000 |
-| + |  | 125 300 000 | 125 300 000 |  | 71 424 355 | 71 424 355 |
-| › 29.07 – Dynamisation de l'aval bois-matériaux |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
-| + |  | 140 000 000 | 140 000 000 |  | 87 334 728 | 87 334 728 |
-| › 29.08 – Défense des forêts contre les incendies (DFCI) |  | 34 000 000 | 34 000 000 |  | 34 000 000 | 34 000 000 |
-| + |  | 27 347 581 | 27 347 581 |  | 8 342 567 | 8 342 567 |
-| › 29.09 – Graines et plants, et travaux forestiers |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| + |  | 54 385 403 | 54 385 403 |  | 43 021 670 | 43 021 670 |
-| › 29.10 – Forêt en Outre mer |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| + |  | 13 019 680 | 13 019 680 |  | 7 889 115 | 7 889 115 |
-| › 29.11 – Marché d'intérim -mesures planification écologique |  |  | 0 |  |  | 0 |
-| + |  | 2 562 340 | 2 562 340 |  | 84 835 | 84 835 |
-| Total des crédits prévus en LFI * | 0 | 3 176 627 486 | 3 176 627 486 | 0 | 2 735 854 589 | 2 735 854 589 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -30 920 794 | -30 920 794 |  | \+161 157 083 | \+161 157 083 |
-| Total des crédits ouverts | 0 | 3 145 706 692 | 3 145 706 692 | 0 | 2 897 011 672 | 2 897 011 672 |
-| Total des crédits consommés | 0 | 3 055 290 947 | 3 055 290 947 | 0 | 2 573 376 458 | 2 573 376 458 |
-| Crédits ouverts - crédits consommés |  | \+90 415 745 | \+90 415 745 |  | \+323 635 214 | \+323 635 214 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 – Adaptation des filières à l'évolution des marchés | Prévision LFI |  | 269 847 420 | 269 847 420 |  | 270 989 648 | 270 989 648 |
+| + | Consommation |  | 244 886 367 | 244 886 367 |  | 241 123 270 | 241 123 270 |
+| 22 – Gestion des crises et des aléas de la production agricole | Prévision LFI |  | 284 310 502 | 284 310 502 |  | 282 172 527 | 282 172 527 |
+| + | Consommation |  | 567 895 974 | 567 895 974 |  | 376 577 655 | 376 577 655 |
+| 23 – Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI |  | 111 404 993 | 111 404 993 |  | 123 194 993 | 123 194 993 |
+| + | Consommation |  | 112 011 276 | 112 011 276 |  | 138 086 114 | 138 086 114 |
+| 24 – Gestion équilibrée et durable des territoires | Prévision LFI |  | 548 371 551 | 548 371 551 |  | 526 494 297 | 526 494 297 |
+| + | Consommation |  | 504 712 114 | 504 712 114 |  | 520 385 816 | 520 385 816 |
+| 25 – Protection sociale | Prévision LFI |  | 155 420 000 | 155 420 000 |  | 155 420 000 | 155 420 000 |
+| + | Consommation |  | 180 033 750 | 180 033 750 |  | 180 067 373 | 180 067 373 |
+| 26 – Gestion durable de la forêt et développement de la filière bois | Prévision LFI |  | 298 431 310 | 298 431 310 |  | 305 741 414 | 305 741 414 |
+| + | Consommation |  | 275 629 489 | 275 629 489 |  | 281 677 740 | 281 677 740 |
+| 27 – Moyens de mise en oeuvre des politiques publiques et gestion des interventions | Prévision LFI |  | 477 841 710 | 477 841 710 |  | 477 841 710 | 477 841 710 |
+| + | Consommation |  | 495 045 366 | 495 045 366 |  | 496 977 440 | 496 977 440 |
+| 29 – Planification écologique | Prévision LFI |  | 1 031 000 000 | 1 031 000 000 |  | 594 000 000 | 594 000 000 |
+| + | Consommation |  | 675 076 611 | 675 076 611 |  | 338 481 050 | 338 481 050 |
+| › 29.01 – Plan haies | Prévision LFI |  | 110 000 000 | 110 000 000 |  | 45 000 000 | 45 000 000 |
+| + | Consommation |  | 79 857 099 | 79 857 099 |  | 40 126 410 | 40 126 410 |
+| › 29.02 – Plan protéines | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 65 000 000 | 65 000 000 |
+| + | Consommation |  | 42 878 875 | 42 878 875 |  | 19 243 662 | 19 243 662 |
+| › 29.03 – Diagnostic carbone | Prévision LFI |  | 32 000 000 | 32 000 000 |  | 20 000 000 | 20 000 000 |
+| + | Consommation |  | 22 400 000 | 22 400 000 |  | 13 516 971 | 13 516 971 |
+| › 29.04 – Fonds en faveur de la souveraineté alimentaire et des transitions | Prévision LFI |  | 200 000 000 | 200 000 000 |  | 25 000 000 | 25 000 000 |
+| + | Consommation |  | 112 025 633 | 112 025 633 |  | 14 296 736 | 14 296 736 |
+| › 29.05 – Décarbonation en agriculture | Prévision LFI |  | 80 000 000 | 80 000 000 |  | 80 000 000 | 80 000 000 |
+| + | Consommation |  | 55 300 000 | 55 300 000 |  | 33 200 000 | 33 200 000 |
+| › 29.06 – Soutien au renouvellement forestier | Prévision LFI |  | 250 000 000 | 250 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation |  | 125 300 000 | 125 300 000 |  | 71 424 355 | 71 424 355 |
+| › 29.07 – Dynamisation de l'aval bois-matériaux | Prévision LFI |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| + | Consommation |  | 140 000 000 | 140 000 000 |  | 87 334 728 | 87 334 728 |
+| › 29.08 – Défense des forêts contre les incendies (DFCI) | Prévision LFI |  | 34 000 000 | 34 000 000 |  | 34 000 000 | 34 000 000 |
+| + | Consommation |  | 27 347 581 | 27 347 581 |  | 8 342 567 | 8 342 567 |
+| › 29.09 – Graines et plants, et travaux forestiers | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| + | Consommation |  | 54 385 403 | 54 385 403 |  | 43 021 670 | 43 021 670 |
+| › 29.10 – Forêt en Outre mer | Prévision LFI |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + | Consommation |  | 13 019 680 | 13 019 680 |  | 7 889 115 | 7 889 115 |
+| › 29.11 – Marché d'intérim -mesures planification écologique | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 2 562 340 | 2 562 340 |  | 84 835 | 84 835 |
+| Total des crédits prévus en LFI * |  | 0 | 3 176 627 486 | 3 176 627 486 | 0 | 2 735 854 589 | 2 735 854 589 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -30 920 794 | -30 920 794 |  | \+161 157 083 | \+161 157 083 |
+| Total des crédits ouverts |  | 0 | 3 145 706 692 | 3 145 706 692 | 0 | 2 897 011 672 | 2 897 011 672 |
+| Total des crédits consommés |  | 0 | 3 055 290 947 | 3 055 290 947 | 0 | 2 573 376 458 | 2 573 376 458 |
+| Crédits ouverts - crédits consommés |  |  | \+90 415 745 | \+90 415 745 |  | \+323 635 214 | \+323 635 214 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -3194,35 +3191,31 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p091-t151 pages=91 unite="(en milliers d'euros)" -->
+<!-- tableau id=p091-t151 pages=91 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 - Dépenses patrimoniales relevant | 0 | 13 780 | 15 814 | 0 | 0 | 1 174 | 1 686 | 14 954 | 17 500 |
-| + | 0 | 14 847 | 13 954 | 0 | 0 | 494 | 636 | 15 341 | 14 590 |
-| du SPSI |  |  |  |  |  |  |  |  |  |
-| 03 - Dépenses de contrôle | 0 | 6 480 | 7 422 | 0 | 0 | 0 | 361 | 6 480 | 7 783 |
-| + | 0 | 4 686 | 5 036 | 0 | 0 | 51 | 253 | 4 736 | 5 289 |
-| 04 - Dépenses logistiques | 0 | 5 172 | 4 849 | 0 | 0 | 251 | 251 | 5 423 | 5 101 |
-| + | 0 | 4 204 | 3 458 | 0 | 0 | 302 | 661 | 4 506 | 4 119 |
-| 05 - Dépenses liées à la gestion des | 174 786 | 1 899 | 2 138 | 0 | 0 | 0 | 0 | 176 685 | 176 924 |
-| + | 166 091 | 1 456 | 1 326 | 0 | 0 | 0 | 0 | 167 547 | 167 417 |
-| ressources humaines |  |  |  |  |  |  |  |  |  |
-| 06 - Dépenses informatiques | 0 | 64 842 | 58 591 | 0 | 0 | 76 428 | 71 594 | 141 270 | 130 185 |
-| + | 0 | 61 160 | 54 822 | 0 | 0 | 70 570 | 76 364 | 131 729 | 131 186 |
-| 07 - Dépenses liées à la relation bénéficiaire | 0 | 7 570 | 6 853 | 0 | 0 | 0 | 0 | 7 570 | 6 853 |
-| + | 0 | 5 728 | 5 714 | 0 | 0 | 0 | 0 | 5 728 | 5 714 |
-| 08 - Dépenses remboursables hors | 0 | 35 601 | 36 445 | 0 | 0 | 25 | 25 | 35 626 | 36 470 |
-| + | 0 | 21 195 | 19 348 | 0 | 0 | 17 | 25 | 21 212 | 19 373 |
-| informatique |  |  |  |  |  |  |  |  |  |
-| 09 - Dépenses pour la gestion des | 0 | 1 284 | 1 472 | 0 | 0 | 0 | 0 | 1 284 | 1 472 |
-| + | 0 | 1 734 | 1 784 | 0 | 0 | 0 | 0 | 1 734 | 1 784 |
-| interventions |  |  |  |  |  |  |  |  |  |
-| 10 - Interventions | 0 | 0 | 0 | 72 526 | 72 526 | 0 | 0 | 72 526 | 72 526 |
-| + | 0 | 0 | 0 | 68 268 | 68 268 | 0 | 0 | 68 268 | 68 268 |
-| Total | 174 786 | 136 627 | 133 584 | 72 526 | 72 526 | 77 878 | 73 917 | 461 817 | 454 813 |
-| + | 166 091 | 115 009 | 105 442 | 68 268 | 68 268 | 71 433 | 77 938 | 420 801 | 417 739 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 - Dépenses patrimoniales relevant du SPSI | Budget initial | 0 | 13 780 | 15 814 | 0 | 0 | 1 174 | 1 686 | 14 954 | 17 500 |
+| + | Compte financier * | 0 | 14 847 | 13 954 | 0 | 0 | 494 | 636 | 15 341 | 14 590 |
+| 03 - Dépenses de contrôle | Budget initial | 0 | 6 480 | 7 422 | 0 | 0 | 0 | 361 | 6 480 | 7 783 |
+| + | Compte financier * | 0 | 4 686 | 5 036 | 0 | 0 | 51 | 253 | 4 736 | 5 289 |
+| 04 - Dépenses logistiques | Budget initial | 0 | 5 172 | 4 849 | 0 | 0 | 251 | 251 | 5 423 | 5 101 |
+| + | Compte financier * | 0 | 4 204 | 3 458 | 0 | 0 | 302 | 661 | 4 506 | 4 119 |
+| 05 - Dépenses liées à la gestion des ressources humaines | Budget initial | 174 786 | 1 899 | 2 138 | 0 | 0 | 0 | 0 | 176 685 | 176 924 |
+| + | Compte financier * | 166 091 | 1 456 | 1 326 | 0 | 0 | 0 | 0 | 167 547 | 167 417 |
+| 06 - Dépenses informatiques | Budget initial | 0 | 64 842 | 58 591 | 0 | 0 | 76 428 | 71 594 | 141 270 | 130 185 |
+| + | Compte financier * | 0 | 61 160 | 54 822 | 0 | 0 | 70 570 | 76 364 | 131 729 | 131 186 |
+| 07 - Dépenses liées à la relation bénéficiaire | Budget initial | 0 | 7 570 | 6 853 | 0 | 0 | 0 | 0 | 7 570 | 6 853 |
+| + | Compte financier * | 0 | 5 728 | 5 714 | 0 | 0 | 0 | 0 | 5 728 | 5 714 |
+| 08 - Dépenses remboursables hors informatique | Budget initial | 0 | 35 601 | 36 445 | 0 | 0 | 25 | 25 | 35 626 | 36 470 |
+| + | Compte financier * | 0 | 21 195 | 19 348 | 0 | 0 | 17 | 25 | 21 212 | 19 373 |
+| 09 - Dépenses pour la gestion des interventions | Budget initial | 0 | 1 284 | 1 472 | 0 | 0 | 0 | 0 | 1 284 | 1 472 |
+| + | Compte financier * | 0 | 1 734 | 1 784 | 0 | 0 | 0 | 0 | 1 734 | 1 784 |
+| 10 - Interventions | Budget initial | 0 | 0 | 0 | 72 526 | 72 526 | 0 | 0 | 72 526 | 72 526 |
+| + | Compte financier * | 0 | 0 | 0 | 68 268 | 68 268 | 0 | 0 | 68 268 | 68 268 |
+| Total | Budget initial | 174 786 | 136 627 | 133 584 | 72 526 | 72 526 | 77 878 | 73 917 | 461 817 | 454 813 |
+| + | Compte financier * | 166 091 | 115 009 | 105 442 | 68 268 | 68 268 | 71 433 | 77 938 | 420 801 | 417 739 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -3451,21 +3444,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p096-t404 pages=96 unite="(en milliers d'euros)" -->
+<!-- tableau id=p096-t404 pages=96 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Immobilier | 0 | 1 585 | 1 585 | 0 | 0 | 270 | 270 | 1 855 | 1 855 |
-| + | 0 | 1 507 | 1 448 | 0 | 0 | 332 | 235 | 1 839 | 1 682 |
-| Informatique | 0 | 1 748 | 1 607 | 0 | 0 | 910 | 910 | 2 657 | 2 517 |
-| + | 0 | 1 976 | 2 004 | 0 | 0 | 977 | 1 226 | 2 953 | 3 230 |
-| Moyens généraux | 0 | 4 729 | 4 755 | 0 | 0 | 704 | 704 | 5 433 | 5 459 |
-| + | 0 | 4 967 | 4 763 | 0 | 0 | 776 | 268 | 5 743 | 5 032 |
-| Ressources humaines | 28 805 | 329 | 331 | 0 | 0 | 0 | 0 | 29 134 | 29 135 |
-| + | 29 049 | 295 | 289 | 0 | 0 | 0 | 0 | 29 344 | 29 338 |
-| Total | 28 805 | 8 391 | 8 278 | 0 | 0 | 1 883 | 1 883 | 39 079 | 38 966 |
-| + | 29 049 | 8 745 | 8 504 | 0 | 0 | 2 086 | 1 729 | 39 880 | 39 282 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Immobilier | Budget initial | 0 | 1 585 | 1 585 | 0 | 0 | 270 | 270 | 1 855 | 1 855 |
+| + | Compte financier * | 0 | 1 507 | 1 448 | 0 | 0 | 332 | 235 | 1 839 | 1 682 |
+| Informatique | Budget initial | 0 | 1 748 | 1 607 | 0 | 0 | 910 | 910 | 2 657 | 2 517 |
+| + | Compte financier * | 0 | 1 976 | 2 004 | 0 | 0 | 977 | 1 226 | 2 953 | 3 230 |
+| Moyens généraux | Budget initial | 0 | 4 729 | 4 755 | 0 | 0 | 704 | 704 | 5 433 | 5 459 |
+| + | Compte financier * | 0 | 4 967 | 4 763 | 0 | 0 | 776 | 268 | 5 743 | 5 032 |
+| Ressources humaines | Budget initial | 28 805 | 329 | 331 | 0 | 0 | 0 | 0 | 29 134 | 29 135 |
+| + | Compte financier * | 29 049 | 295 | 289 | 0 | 0 | 0 | 0 | 29 344 | 29 338 |
+| Total | Budget initial | 28 805 | 8 391 | 8 278 | 0 | 0 | 1 883 | 1 883 | 39 079 | 38 966 |
+| + | Compte financier * | 29 049 | 8 745 | 8 504 | 0 | 0 | 2 086 | 1 729 | 39 880 | 39 282 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -3761,64 +3754,60 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p103-t151 pages=103 unite="(en milliers d'euros)" -->
+<!-- tableau id=p103-t151 pages=103 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01- Immobilier | 0 | 4 615 | 23 050 | 0 | 0 | 482 | 517 | 5 097 | 23 567 |
-| + | 0 | 38 314 | 18 431 | 0 | 0 | 31 | 10 | 38 346 | 18 441 |
-| 02- Informatique | 0 | 4 233 | 3 684 | 0 | 0 | 9 738 | 9 357 | 13 971 | 13 041 |
-| + | 0 | 3 375 | 3 433 | 0 | 0 | 8 676 | 7 964 | 12 051 | 11 398 |
-| 03- Moyens généraux | 0 | 7 454 | 8 563 | 0 | 0 | 841 | 841 | 8 295 | 9 404 |
-| + | 0 | 6 280 | 7 013 | 0 | 0 | 200 | 319 | 6 480 | 7 332 |
-| 04- Ressources humaines | 82 543 | 744 | 795 | 0 | 0 | 0 | 0 | 83 287 | 83 338 |
-| + | 81 582 | 715 | 732 | 0 | 0 | 0 | 0 | 82 297 | 82 315 |
-| 05- Opérations spécifiques | 0 | 2 286 | 2 286 | 0 | 0 | 0 | 0 | 2 286 | 2 286 |
-| + | 0 | 5 107 | 5 107 | 0 | 0 | 0 | 0 | 5 107 | 5 107 |
-| 06- Expadon | 0 | 1 200 | 1 588 | 0 | 0 | 2 000 | 2 665 | 3 200 | 4 253 |
-| + | 0 | 1 230 | 1 233 | 0 | 0 | 2 098 | 2 160 | 3 328 | 3 393 |
-| 07- Certiveto | 0 | 660 | 660 | 0 | 0 | 0 | 0 | 660 | 660 |
-| + | 0 | 702 | 702 | 0 | 0 | 0 | 0 | 702 | 702 |
-| 08- Equarissage | 0 | 4 000 | 4 000 | 0 | 0 | 0 | 0 | 4 000 | 4 000 |
-| + | 0 | 4 389 | 4 635 | 0 | 0 | 0 | 0 | 4 389 | 4 635 |
-| 09- AT-FEAD | 0 | 400 | 400 | 0 | 0 | 0 | 0 | 400 | 400 |
-| + | 0 | 362 | 362 | 0 | 0 | 0 | 0 | 362 | 362 |
-| 10- Gestion FEAD | 0 | 13 | 297 | 0 | 0 | 0 | 0 | 13 | 297 |
-| + | 0 | 3 549 | 3 898 | 0 | 0 | 0 | 0 | 3 549 | 3 898 |
-| 11- Visio Capture | 0 | 0 | 0 | 0 | 0 | 300 | 300 | 300 | 300 |
-| + | 0 | 0 | 0 | 0 | 0 | 333 | 313 | 333 | 313 |
-| 12- Adaptation des filières 149-21 | 0 | 0 | 0 | 29 207 | 20 631 | 0 | 0 | 29 207 | 20 631 |
-| + | 0 | 0 | 0 | 24 120 | 21 357 | 0 | 0 | 24 120 | 21 357 |
-| 13- Gestion de crise | 0 | 0 | 0 | 3 000 | 43 000 | 0 | 0 | 3 000 | 43 000 |
-| 149-22 | 0 | 0 | 0 | 3 087 | 41 639 | 0 | 0 | 3 087 | 41 639 |
-| 14- Appui au renouvellement et à la | 0 | 33 | 33 | 0 | 0 | 0 | 0 | 33 | 33 |
-| + | 0 | 32 | 28 | 0 | 0 | 0 | 0 | 32 | 28 |
-| modernisation 149-23 |  |  |  |  |  |  |  |  |  |
-| 15- Gestion durable des pêches et | 0 | 100 | 150 | 15 453 | 15 186 | 0 | 0 | 15 553 | 15 336 |
-| + | 0 | 320 | 162 | 25 328 | 24 752 | 0 | 0 | 25 649 | 24 914 |
-| aquaculture 205-07 |  |  |  |  |  |  |  |  |  |
-| 16- FEAMPA | 0 | 653 | 680 | 222 550 | 40 000 | 0 | 0 | 223 203 | 40 680 |
-| + | 0 | 136 | 108 | 29 622 | 9 577 | 0 | 0 | 29 758 | 9 685 |
-| 17- Développement et transfert en agriculture - | 0 | 0 | 0 | 0 | 419 | 0 | 0 | 0 | 419 |
-| + | 0 | 0 | 0 | 0 | 241 | 0 | 0 | 0 | 241 |
-| 775 |  |  |  |  |  |  |  |  |  |
-| › 18- Recherche appliquée et innovation | 0 | 0 | 0 | 22 500 | 26 875 | 0 | 0 | 22 500 | 26 875 |
-| + | 0 | 0 | 0 | 35 141 | 14 459 | 0 | 0 | 35 141 | 14 459 |
-| › en agriculture - 776 |  |  |  |  |  |  |  |  |  |
-| › 20- FSE+ (inclusion sociale et protection | 0 | 0 | 0 | 106 664 | 118 563 | 0 | 0 | 106 664 | 118 563 |
-| + | 0 | 0 | 0 | 91 465 | 90 129 | 0 | 0 | 91 465 | 90 129 |
-| › des personnes - 304) |  |  |  |  |  |  |  |  |  |
-| › 21- Coopération internationale | 300 | 0 | 0 | 1 350 | 1 350 | 0 | 0 | 1 650 | 1 650 |
-| + | 143 | 0 | 0 | 475 | 410 | 0 | 0 | 618 | 553 |
-| › 22- Plan de relance Agriculture | 0 | 167 | 240 | 1 000 | 138 375 | 0 | 0 | 1 167 | 138 615 |
-| + | 0 | 238 | 230 | 255 | 43 562 | 0 | 0 | 493 | 43 792 |
-| › 23- Plan de relance Pêche | 0 | 5 | 56 | 0 | 47 639 | 0 | 0 | 5 | 47 695 |
-| + | 0 | 0 | 55 | 0 | 4 961 | 0 | 0 | 0 | 5 016 |
-| › 24- BPI - France 2030 vague 2 | 0 | 168 | 293 | 0 | 0 | 0 | 0 | 168 | 293 |
-| + | 0 | 371 | 411 | 0 | 0 | 0 | 0 | 371 | 411 |
-| Total | 82 843 | 26 731 | 46 776 | 401 724 | 452 038 | 13 361 | 13 680 | 524 659 | 595 336 |
-| + | 81 725 | 65 120 | 46 539 | 209 492 | 251 087 | 11 339 | 10 767 | 367 676 | 390 118 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01- Immobilier | Budget initial | 0 | 4 615 | 23 050 | 0 | 0 | 482 | 517 | 5 097 | 23 567 |
+| + | Compte financier * | 0 | 38 314 | 18 431 | 0 | 0 | 31 | 10 | 38 346 | 18 441 |
+| 02- Informatique | Budget initial | 0 | 4 233 | 3 684 | 0 | 0 | 9 738 | 9 357 | 13 971 | 13 041 |
+| + | Compte financier * | 0 | 3 375 | 3 433 | 0 | 0 | 8 676 | 7 964 | 12 051 | 11 398 |
+| 03- Moyens généraux | Budget initial | 0 | 7 454 | 8 563 | 0 | 0 | 841 | 841 | 8 295 | 9 404 |
+| + | Compte financier * | 0 | 6 280 | 7 013 | 0 | 0 | 200 | 319 | 6 480 | 7 332 |
+| 04- Ressources humaines | Budget initial | 82 543 | 744 | 795 | 0 | 0 | 0 | 0 | 83 287 | 83 338 |
+| + | Compte financier * | 81 582 | 715 | 732 | 0 | 0 | 0 | 0 | 82 297 | 82 315 |
+| 05- Opérations spécifiques | Budget initial | 0 | 2 286 | 2 286 | 0 | 0 | 0 | 0 | 2 286 | 2 286 |
+| + | Compte financier * | 0 | 5 107 | 5 107 | 0 | 0 | 0 | 0 | 5 107 | 5 107 |
+| 06- Expadon | Budget initial | 0 | 1 200 | 1 588 | 0 | 0 | 2 000 | 2 665 | 3 200 | 4 253 |
+| + | Compte financier * | 0 | 1 230 | 1 233 | 0 | 0 | 2 098 | 2 160 | 3 328 | 3 393 |
+| 07- Certiveto | Budget initial | 0 | 660 | 660 | 0 | 0 | 0 | 0 | 660 | 660 |
+| + | Compte financier * | 0 | 702 | 702 | 0 | 0 | 0 | 0 | 702 | 702 |
+| 08- Equarissage | Budget initial | 0 | 4 000 | 4 000 | 0 | 0 | 0 | 0 | 4 000 | 4 000 |
+| + | Compte financier * | 0 | 4 389 | 4 635 | 0 | 0 | 0 | 0 | 4 389 | 4 635 |
+| 09- AT-FEAD | Budget initial | 0 | 400 | 400 | 0 | 0 | 0 | 0 | 400 | 400 |
+| + | Compte financier * | 0 | 362 | 362 | 0 | 0 | 0 | 0 | 362 | 362 |
+| 10- Gestion FEAD | Budget initial | 0 | 13 | 297 | 0 | 0 | 0 | 0 | 13 | 297 |
+| + | Compte financier * | 0 | 3 549 | 3 898 | 0 | 0 | 0 | 0 | 3 549 | 3 898 |
+| 11- Visio Capture | Budget initial | 0 | 0 | 0 | 0 | 0 | 300 | 300 | 300 | 300 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 333 | 313 | 333 | 313 |
+| 12- Adaptation des filières 149-21 | Budget initial | 0 | 0 | 0 | 29 207 | 20 631 | 0 | 0 | 29 207 | 20 631 |
+| + | Compte financier * | 0 | 0 | 0 | 24 120 | 21 357 | 0 | 0 | 24 120 | 21 357 |
+| 13- Gestion de crise |  | 0 | 0 | 0 | 3 000 | 43 000 | 0 | 0 | 3 000 | 43 000 |
+| 149-22 |  | 0 | 0 | 0 | 3 087 | 41 639 | 0 | 0 | 3 087 | 41 639 |
+| 14- Appui au renouvellement et à la modernisation 149-23 | Budget initial | 0 | 33 | 33 | 0 | 0 | 0 | 0 | 33 | 33 |
+| + | Compte financier * | 0 | 32 | 28 | 0 | 0 | 0 | 0 | 32 | 28 |
+| 15- Gestion durable des pêches et aquaculture 205-07 | Budget initial | 0 | 100 | 150 | 15 453 | 15 186 | 0 | 0 | 15 553 | 15 336 |
+| + | Compte financier * | 0 | 320 | 162 | 25 328 | 24 752 | 0 | 0 | 25 649 | 24 914 |
+| 16- FEAMPA | Budget initial | 0 | 653 | 680 | 222 550 | 40 000 | 0 | 0 | 223 203 | 40 680 |
+| + | Compte financier * | 0 | 136 | 108 | 29 622 | 9 577 | 0 | 0 | 29 758 | 9 685 |
+| 17- Développement et transfert en agriculture - | Budget initial | 0 | 0 | 0 | 0 | 419 | 0 | 0 | 0 | 419 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 241 | 0 | 0 | 0 | 241 |
+| 775 |  |  |  |  |  |  |  |  |  |  |
+| › 18- Recherche appliquée et innovation en agriculture - 776 | Budget initial | 0 | 0 | 0 | 22 500 | 26 875 | 0 | 0 | 22 500 | 26 875 |
+| + | Compte financier * | 0 | 0 | 0 | 35 141 | 14 459 | 0 | 0 | 35 141 | 14 459 |
+| › 20- FSE+ (inclusion sociale et protection des personnes - 304) | Budget initial | 0 | 0 | 0 | 106 664 | 118 563 | 0 | 0 | 106 664 | 118 563 |
+| + | Compte financier * | 0 | 0 | 0 | 91 465 | 90 129 | 0 | 0 | 91 465 | 90 129 |
+| › 21- Coopération internationale | Budget initial | 300 | 0 | 0 | 1 350 | 1 350 | 0 | 0 | 1 650 | 1 650 |
+| + | Compte financier * | 143 | 0 | 0 | 475 | 410 | 0 | 0 | 618 | 553 |
+| › 22- Plan de relance Agriculture | Budget initial | 0 | 167 | 240 | 1 000 | 138 375 | 0 | 0 | 1 167 | 138 615 |
+| + | Compte financier * | 0 | 238 | 230 | 255 | 43 562 | 0 | 0 | 493 | 43 792 |
+| › 23- Plan de relance Pêche | Budget initial | 0 | 5 | 56 | 0 | 47 639 | 0 | 0 | 5 | 47 695 |
+| + | Compte financier * | 0 | 0 | 55 | 0 | 4 961 | 0 | 0 | 0 | 5 016 |
+| › 24- BPI - France 2030 vague 2 | Budget initial | 0 | 168 | 293 | 0 | 0 | 0 | 0 | 168 | 293 |
+| + | Compte financier * | 0 | 371 | 411 | 0 | 0 | 0 | 0 | 371 | 411 |
+| Total | Budget initial | 82 843 | 26 731 | 46 776 | 401 724 | 452 038 | 13 361 | 13 680 | 524 659 | 595 336 |
+| + | Compte financier * | 81 725 | 65 120 | 46 539 | 209 492 | 251 087 | 11 339 | 10 767 | 367 676 | 390 118 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4053,29 +4042,29 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p108-t688 pages=108-109 unite="(en milliers d'euros)" -->
+<!-- tableau id=p108-t688 pages=108-109 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BIOREFLEXE | 0 | 8 000 | 8 000 | 0 | 0 | 0 | 0 | 8 000 | 8 000 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Communication | 365 | 1 332 | 203 | 0 | 0 | 0 | 0 | 1 697 | 567 |
-| + | 413 | 8 456 | 4 328 | 0 | 0 | 0 | 0 | 8 869 | 4 742 |
-| Communication UE | 48 | 0 | 597 | 0 | 0 | 0 | 0 | 48 | 646 |
-| + | 50 | 322 | 656 | 0 | 0 | 0 | 0 | 372 | 706 |
-| Fonctions support | 495 | 704 | 715 | 0 | 0 | 0 | 0 | 1 199 | 1 210 |
-| + | 520 | 661 | 594 | 0 | 0 | 3 | 3 | 1 184 | 1 116 |
-| Fonds Avenir Bio | 255 | 188 | 298 | 17 812 | 12 450 | 0 | 0 | 18 255 | 13 003 |
-| + | 225 | 0 | 0 | 16 021 | 11 580 | 0 | 0 | 16 246 | 11 806 |
-| Fonds Avenir Bio Plan de Relance | 0 | 55 | 55 | 0 | 2 167 | 0 | 0 | 55 | 2 222 |
-| + | 0 | 63 | 63 | 98 | 1 051 | 0 | 0 | 161 | 1 114 |
-| Observatoire | 313 | 202 | 202 | 0 | 0 | 0 | 0 | 515 | 515 |
-| + | 308 | 287 | 159 | 0 | 0 | 0 | 0 | 595 | 467 |
-| Systèmes d'information | 226 | 310 | 310 | 0 | 0 | 558 | 558 | 1 094 | 1 094 |
-| + | 230 | 274 | 214 | 0 | 0 | 516 | 401 | 1 019 | 845 |
-| Total | 1 703 | 10 790 | 10 380 | 17 812 | 14 617 | 558 | 558 | 30 863 | 27 257 |
-| + | 1 746 | 10 062 | 6 014 | 16 119 | 12 631 | 519 | 403 | 28 446 | 20 794 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BIOREFLEXE | Budget initial | 0 | 8 000 | 8 000 | 0 | 0 | 0 | 0 | 8 000 | 8 000 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Communication | Budget initial | 365 | 1 332 | 203 | 0 | 0 | 0 | 0 | 1 697 | 567 |
+| + | Compte financier * | 413 | 8 456 | 4 328 | 0 | 0 | 0 | 0 | 8 869 | 4 742 |
+| Communication UE | Budget initial | 48 | 0 | 597 | 0 | 0 | 0 | 0 | 48 | 646 |
+| + | Compte financier * | 50 | 322 | 656 | 0 | 0 | 0 | 0 | 372 | 706 |
+| Fonctions support | Budget initial | 495 | 704 | 715 | 0 | 0 | 0 | 0 | 1 199 | 1 210 |
+| + | Compte financier * | 520 | 661 | 594 | 0 | 0 | 3 | 3 | 1 184 | 1 116 |
+| Fonds Avenir Bio | Budget initial | 255 | 188 | 298 | 17 812 | 12 450 | 0 | 0 | 18 255 | 13 003 |
+| + | Compte financier * | 225 | 0 | 0 | 16 021 | 11 580 | 0 | 0 | 16 246 | 11 806 |
+| Fonds Avenir Bio Plan de Relance | Budget initial | 0 | 55 | 55 | 0 | 2 167 | 0 | 0 | 55 | 2 222 |
+| + | Compte financier * | 0 | 63 | 63 | 98 | 1 051 | 0 | 0 | 161 | 1 114 |
+| Observatoire | Budget initial | 313 | 202 | 202 | 0 | 0 | 0 | 0 | 515 | 515 |
+| + | Compte financier * | 308 | 287 | 159 | 0 | 0 | 0 | 0 | 595 | 467 |
+| Systèmes d'information | Budget initial | 226 | 310 | 310 | 0 | 0 | 558 | 558 | 1 094 | 1 094 |
+| + | Compte financier * | 230 | 274 | 214 | 0 | 0 | 516 | 401 | 1 019 | 845 |
+| Total | Budget initial | 1 703 | 10 790 | 10 380 | 17 812 | 14 617 | 558 | 558 | 30 863 | 27 257 |
+| + | Compte financier * | 1 746 | 10 062 | 6 014 | 16 119 | 12 631 | 519 | 403 | 28 446 | 20 794 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -4294,52 +4283,51 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p114-t151 pages=114-115 unite="(en milliers d'euros)" -->
+<!-- tableau id=p114-t151 pages=114-115 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01- Accompagner l'élaboration des politiques publiques dédiées à la filière équine et contrôler leur mise en oeuvre | 0 | 21 | 20 | 0 | 0 | 0 | 0 | 21 | 20 |
-| + | 0 | 77 | 81 | 0 | 0 | 0 | 0 | 77 | 81 |
-| 02- Identifier et valoriser les activités au service de la filière | 0 | 291 | 279 | 0 | 0 | 0 | 0 | 291 | 279 |
-| + | 0 | 243 | 193 | 0 | 0 | 0 | 0 | 243 | 193 |
-| 03- Développer l'attractivité des métiers et accompagner l'adaptation de l'offre de formation | 0 | 971 | 930 | 0 | 0 | 0 | 0 | 971 | 930 |
-| + | 0 | 780 | 769 | 0 | 0 | 8 | 14 | 787 | 783 |
-| 04- Organiser la production de connaissances et de ressources pour éclairer les décisions et répondre aux défis actuels et à venir | 0 | 1 493 | 1 430 | 0 | 0 | 0 | 0 | 1 493 | 1 430 |
-| + | 0 | 1 402 | 1 414 | 0 | 0 | 13 | 77 | 1 415 | 1 491 |
-| 05- Contribuer aux politiques de soutien des sports équestres | 0 | 426 | 408 | 0 | 0 | 0 | 0 | 426 | 408 |
-| + | 0 | 466 | 586 | 0 | 0 | 0 | 0 | 466 | 586 |
-| 06- Sécuriser la traçabilité sanitaire et zootechnique des équidés, en s'adaptant/intégrant les évolutions réglementaires, scientifiques et technologiques | 0 | 4 790 | 4 725 | 0 | 0 | 4 200 | 4 200 | 8 990 | 8 925 |
-| + | 0 | 4 969 | 5 278 | 0 | 0 | 4 264 | 372 | 9 233 | 5 650 |
-| 07- Appui aux tutelles dans l'application de la réglementation et la réalisation des contrôles | 0 | 441 | 422 | 0 | 0 | 0 | 0 | 441 | 422 |
-| + | 0 | 347 | 339 | 0 | 0 | 84 | 367 | 431 | 707 |
-| 08- Engager l'adaptation du Cadre noir aux attentes sociétales dans le cadre de la transformation de l'IFCE | 0 | 915 | 876 | 0 | 0 | 0 | 0 | 915 | 876 |
-| + | 0 | 891 | 832 | 0 | 0 | 4 | 20 | 895 | 852 |
-| 09- Renforcer l'efficience de la gestion de l'IFCE | 0 | 382 | 374 | 0 | 0 | 0 | 0 | 382 | 374 |
-| + | 0 | 436 | 395 | 0 | 0 | 33 | 781 | 469 | 1 176 |
-| 10- Mettre en place une stratégie RH garantissant le maintien des compétences, l'accompagnement des agents au changement et l'amélioration de leurs conditions de travail | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 9 | 0 |
-| + | 0 | 9 | 8 | 0 | 0 | 0 | 0 | 9 | 8 |
-| 11- Coordonner les actions de promotion de la filière équine française à l'international | 0 | 40 | 39 | 0 | 0 | 0 | 0 | 40 | 39 |
-| + | 0 | 215 | 149 | 0 | 0 | 0 | 0 | 215 | 149 |
-| 12- Valoriser le patrimoine équestre français / conserver et vitaliser les patrimoines et les savoir-faire équestres français | 0 | 190 | 182 | 0 | 0 | 0 | 0 | 190 | 182 |
-| + | 0 | 77 | 67 | 0 | 0 | 0 | 0 | 77 | 67 |
-| 13- Achat et entretien des chevaux | 0 | 1 204 | 1 153 | 0 | 0 | 450 | 450 | 1 654 | 1 603 |
-| + | 0 | 1 220 | 1 212 | 0 | 0 | 480 | 480 | 1 700 | 1 692 |
-| 14- Immobilier | 0 | 2 744 | 2 628 | 0 | 0 | 8 784 | 3 662 | 11 528 | 6 290 |
-| + | 0 | 2 535 | 2 507 | 0 | 0 | 5 782 | 2 676 | 8 317 | 5 182 |
-| 15- Ressources humaines | 41 070 | 725 | 695 | 0 | 0 | 0 | 0 | 41 795 | 41 765 |
-| + | 38 905 | 855 | 740 | 0 | 0 | 22 | 20 | 39 781 | 39 665 |
-| 16 - Gestion administrative et | 0 | 142 | 136 | 0 | 0 | 0 | 0 | 142 | 136 |
-| + | 0 | 123 | 230 | 0 | 0 | 27 | 9 | 151 | 239 |
-| financière |  |  |  |  |  |  |  |  |  |
-| 17- Informatique | 0 | 1 600 | 1 600 | 0 | 0 | 900 | 900 | 2 500 | 2 500 |
-| + | 0 | 1 042 | 790 | 0 | 0 | 362 | 559 | 1 404 | 1 349 |
-| 18- Moyens généraux | 0 | 1 291 | 1 236 | 0 | 0 | 730 | 720 | 2 021 | 1 956 |
-| + | 0 | 1 709 | 1 774 | 0 | 0 | 618 | 763 | 2 327 | 2 536 |
-| 19- Pilotage et communication | 0 | 520 | 498 | 0 | 0 | 0 | 0 | 520 | 498 |
-| + | 0 | 510 | 773 | 0 | 0 | 0 | 0 | 510 | 773 |
-| Total | 41 070 | 18 196 | 17 632 | 0 | 0 | 15 064 | 9 932 | 74 331 | 68 634 |
-| + | 38 905 | 17 907 | 18 137 | 0 | 0 | 11 696 | 6 137 | 68 508 | 63 178 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01- Accompagner l'élaboration des politiques publiques dédiées à la filière équine et contrôler leur mise en oeuvre | Budget initial | 0 | 21 | 20 | 0 | 0 | 0 | 0 | 21 | 20 |
+| + | Compte financier * | 0 | 77 | 81 | 0 | 0 | 0 | 0 | 77 | 81 |
+| 02- Identifier et valoriser les activités au service de la filière | Budget initial | 0 | 291 | 279 | 0 | 0 | 0 | 0 | 291 | 279 |
+| + | Compte financier * | 0 | 243 | 193 | 0 | 0 | 0 | 0 | 243 | 193 |
+| 03- Développer l'attractivité des métiers et accompagner l'adaptation de l'offre de formation | Budget initial | 0 | 971 | 930 | 0 | 0 | 0 | 0 | 971 | 930 |
+| + | Compte financier * | 0 | 780 | 769 | 0 | 0 | 8 | 14 | 787 | 783 |
+| 04- Organiser la production de connaissances et de ressources pour éclairer les décisions et répondre aux défis actuels et à venir | Budget initial | 0 | 1 493 | 1 430 | 0 | 0 | 0 | 0 | 1 493 | 1 430 |
+| + | Compte financier * | 0 | 1 402 | 1 414 | 0 | 0 | 13 | 77 | 1 415 | 1 491 |
+| 05- Contribuer aux politiques de soutien des sports équestres | Budget initial | 0 | 426 | 408 | 0 | 0 | 0 | 0 | 426 | 408 |
+| + | Compte financier * | 0 | 466 | 586 | 0 | 0 | 0 | 0 | 466 | 586 |
+| 06- Sécuriser la traçabilité sanitaire et zootechnique des équidés, en s'adaptant/intégrant les évolutions réglementaires, scientifiques et technologiques | Budget initial | 0 | 4 790 | 4 725 | 0 | 0 | 4 200 | 4 200 | 8 990 | 8 925 |
+| + | Compte financier * | 0 | 4 969 | 5 278 | 0 | 0 | 4 264 | 372 | 9 233 | 5 650 |
+| 07- Appui aux tutelles dans l'application de la réglementation et la réalisation des contrôles | Budget initial | 0 | 441 | 422 | 0 | 0 | 0 | 0 | 441 | 422 |
+| + | Compte financier * | 0 | 347 | 339 | 0 | 0 | 84 | 367 | 431 | 707 |
+| 08- Engager l'adaptation du Cadre noir aux attentes sociétales dans le cadre de la transformation de l'IFCE | Budget initial | 0 | 915 | 876 | 0 | 0 | 0 | 0 | 915 | 876 |
+| + | Compte financier * | 0 | 891 | 832 | 0 | 0 | 4 | 20 | 895 | 852 |
+| 09- Renforcer l'efficience de la gestion de l'IFCE | Budget initial | 0 | 382 | 374 | 0 | 0 | 0 | 0 | 382 | 374 |
+| + | Compte financier * | 0 | 436 | 395 | 0 | 0 | 33 | 781 | 469 | 1 176 |
+| 10- Mettre en place une stratégie RH garantissant le maintien des compétences, l'accompagnement des agents au changement et l'amélioration de leurs conditions de travail | Budget initial | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 9 | 0 |
+| + | Compte financier * | 0 | 9 | 8 | 0 | 0 | 0 | 0 | 9 | 8 |
+| 11- Coordonner les actions de promotion de la filière équine française à l'international | Budget initial | 0 | 40 | 39 | 0 | 0 | 0 | 0 | 40 | 39 |
+| + | Compte financier * | 0 | 215 | 149 | 0 | 0 | 0 | 0 | 215 | 149 |
+| 12- Valoriser le patrimoine équestre français / conserver et vitaliser les patrimoines et les savoir-faire équestres français | Budget initial | 0 | 190 | 182 | 0 | 0 | 0 | 0 | 190 | 182 |
+| + | Compte financier * | 0 | 77 | 67 | 0 | 0 | 0 | 0 | 77 | 67 |
+| 13- Achat et entretien des chevaux | Budget initial | 0 | 1 204 | 1 153 | 0 | 0 | 450 | 450 | 1 654 | 1 603 |
+| + | Compte financier * | 0 | 1 220 | 1 212 | 0 | 0 | 480 | 480 | 1 700 | 1 692 |
+| 14- Immobilier | Budget initial | 0 | 2 744 | 2 628 | 0 | 0 | 8 784 | 3 662 | 11 528 | 6 290 |
+| + | Compte financier * | 0 | 2 535 | 2 507 | 0 | 0 | 5 782 | 2 676 | 8 317 | 5 182 |
+| 15- Ressources humaines | Budget initial | 41 070 | 725 | 695 | 0 | 0 | 0 | 0 | 41 795 | 41 765 |
+| + | Compte financier * | 38 905 | 855 | 740 | 0 | 0 | 22 | 20 | 39 781 | 39 665 |
+| 16 - Gestion administrative et financière | Budget initial | 0 | 142 | 136 | 0 | 0 | 0 | 0 | 142 | 136 |
+| + | Compte financier * | 0 | 123 | 230 | 0 | 0 | 27 | 9 | 151 | 239 |
+| 17- Informatique | Budget initial | 0 | 1 600 | 1 600 | 0 | 0 | 900 | 900 | 2 500 | 2 500 |
+| + | Compte financier * | 0 | 1 042 | 790 | 0 | 0 | 362 | 559 | 1 404 | 1 349 |
+| 18- Moyens généraux | Budget initial | 0 | 1 291 | 1 236 | 0 | 0 | 730 | 720 | 2 021 | 1 956 |
+| + | Compte financier * | 0 | 1 709 | 1 774 | 0 | 0 | 618 | 763 | 2 327 | 2 536 |
+| 19- Pilotage et communication | Budget initial | 0 | 520 | 498 | 0 | 0 | 0 | 0 | 520 | 498 |
+| + | Compte financier * | 0 | 510 | 773 | 0 | 0 | 0 | 0 | 510 | 773 |
+| Total | Budget initial | 41 070 | 18 196 | 17 632 | 0 | 0 | 15 064 | 9 932 | 74 331 | 68 634 |
+| + | Compte financier * | 38 905 | 17 907 | 18 137 | 0 | 0 | 11 696 | 6 137 | 68 508 | 63 178 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4556,39 +4544,39 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p119-t727 pages=119-120 unite="(en milliers d'euros)" -->
+<!-- tableau id=p119-t727 pages=119-120 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 Ressources humaines | 19 852 | 130 | 142 | 0 | 0 | 0 | 0 | 19 982 | 19 994 |
-| + | 19 842 | 118 | 111 | 0 | 0 | 0 | 0 | 19 960 | 19 953 |
-| 02 Experts | 71 | 40 | 40 | 0 | 0 | 0 | 0 | 111 | 111 |
-| + | 48 | 30 | 30 | 0 | 0 | 0 | 0 | 78 | 78 |
-| 03 Immobilier (loyer et charges) | 0 | 1 014 | 2 198 | 0 | 0 | 0 | 0 | 1 014 | 2 198 |
-| + | 0 | 820 | 1 746 | 0 | 0 | 0 | 0 | 820 | 1 746 |
-| 04 Immobilier (entretien et travaux) | 0 | 221 | 201 | 0 | 0 | 30 | 30 | 251 | 231 |
-| + | 0 | 212 | 204 | 0 | 0 | 16 | 22 | 228 | 227 |
-| 05 Déplacements | 0 | 480 | 480 | 0 | 0 | 0 | 0 | 480 | 480 |
-| + | 0 | 521 | 521 | 0 | 0 | 0 | 0 | 521 | 521 |
-| 06 Protection des SIQO | 0 | 1 669 | 1 392 | 0 | 0 | 0 | 0 | 1 669 | 1 392 |
-| + | 0 | 1 015 | 792 | 0 | 0 | 0 | 0 | 1 015 | 792 |
-| 07 Communication | 0 | 217 | 227 | 0 | 0 | 0 | 0 | 217 | 227 |
-| + | 0 | 713 | 534 | 0 | 0 | 0 | 0 | 713 | 534 |
-| 08 Informatique | 0 | 770 | 799 | 0 | 0 | 654 | 694 | 1 425 | 1 493 |
-| + | 0 | 633 | 661 | 0 | 0 | 448 | 452 | 1 081 | 1 113 |
-| 09 Autres dépenses | 0 | 275 | 294 | 0 | 0 | 0 | 0 | 275 | 294 |
-| + | 0 | 652 | 423 | 0 | 0 | 0 | 0 | 652 | 423 |
-| 10 Coopération internationale | 0 | 12 | 12 | 0 | 0 | 0 | 0 | 12 | 12 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 11 Formation | 0 | 12 | 12 | 0 | 0 | 0 | 0 | 12 | 12 |
-| + | 0 | 11 | 10 | 0 | 0 | 0 | 0 | 11 | 10 |
-| 12 Moyens logistiques | 0 | 227 | 147 | 0 | 0 | 16 | 16 | 243 | 163 |
-| + | 0 | 189 | 100 | 0 | 0 | 10 | 4 | 199 | 104 |
-| 13 Flotte automobile | 0 | 709 | 214 | 0 | 0 | 0 | 9 | 709 | 222 |
-| + | 0 | 452 | 206 | 0 | 0 | 0 | 0 | 452 | 206 |
-| Total | 19 923 | 5 776 | 6 159 | 0 | 0 | 700 | 749 | 26 399 | 26 830 |
-| + | 19 890 | 5 366 | 5 340 | 0 | 0 | 474 | 478 | 25 730 | 25 708 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 Ressources humaines | Budget initial | 19 852 | 130 | 142 | 0 | 0 | 0 | 0 | 19 982 | 19 994 |
+| + | Compte financier * | 19 842 | 118 | 111 | 0 | 0 | 0 | 0 | 19 960 | 19 953 |
+| 02 Experts | Budget initial | 71 | 40 | 40 | 0 | 0 | 0 | 0 | 111 | 111 |
+| + | Compte financier * | 48 | 30 | 30 | 0 | 0 | 0 | 0 | 78 | 78 |
+| 03 Immobilier (loyer et charges) | Budget initial | 0 | 1 014 | 2 198 | 0 | 0 | 0 | 0 | 1 014 | 2 198 |
+| + | Compte financier * | 0 | 820 | 1 746 | 0 | 0 | 0 | 0 | 820 | 1 746 |
+| 04 Immobilier (entretien et travaux) | Budget initial | 0 | 221 | 201 | 0 | 0 | 30 | 30 | 251 | 231 |
+| + | Compte financier * | 0 | 212 | 204 | 0 | 0 | 16 | 22 | 228 | 227 |
+| 05 Déplacements | Budget initial | 0 | 480 | 480 | 0 | 0 | 0 | 0 | 480 | 480 |
+| + | Compte financier * | 0 | 521 | 521 | 0 | 0 | 0 | 0 | 521 | 521 |
+| 06 Protection des SIQO | Budget initial | 0 | 1 669 | 1 392 | 0 | 0 | 0 | 0 | 1 669 | 1 392 |
+| + | Compte financier * | 0 | 1 015 | 792 | 0 | 0 | 0 | 0 | 1 015 | 792 |
+| 07 Communication | Budget initial | 0 | 217 | 227 | 0 | 0 | 0 | 0 | 217 | 227 |
+| + | Compte financier * | 0 | 713 | 534 | 0 | 0 | 0 | 0 | 713 | 534 |
+| 08 Informatique | Budget initial | 0 | 770 | 799 | 0 | 0 | 654 | 694 | 1 425 | 1 493 |
+| + | Compte financier * | 0 | 633 | 661 | 0 | 0 | 448 | 452 | 1 081 | 1 113 |
+| 09 Autres dépenses | Budget initial | 0 | 275 | 294 | 0 | 0 | 0 | 0 | 275 | 294 |
+| + | Compte financier * | 0 | 652 | 423 | 0 | 0 | 0 | 0 | 652 | 423 |
+| 10 Coopération internationale | Budget initial | 0 | 12 | 12 | 0 | 0 | 0 | 0 | 12 | 12 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 11 Formation | Budget initial | 0 | 12 | 12 | 0 | 0 | 0 | 0 | 12 | 12 |
+| + | Compte financier * | 0 | 11 | 10 | 0 | 0 | 0 | 0 | 11 | 10 |
+| 12 Moyens logistiques | Budget initial | 0 | 227 | 147 | 0 | 0 | 16 | 16 | 243 | 163 |
+| + | Compte financier * | 0 | 189 | 100 | 0 | 0 | 10 | 4 | 199 | 104 |
+| 13 Flotte automobile | Budget initial | 0 | 709 | 214 | 0 | 0 | 0 | 9 | 709 | 222 |
+| + | Compte financier * | 0 | 452 | 206 | 0 | 0 | 0 | 0 | 452 | 206 |
+| Total | Budget initial | 19 923 | 5 776 | 6 159 | 0 | 0 | 700 | 749 | 26 399 | 26 830 |
+| + | Compte financier * | 19 890 | 5 366 | 5 340 | 0 | 0 | 474 | 478 | 25 730 | 25 708 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4805,23 +4793,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p125-t151 pages=125 unite="(en milliers d'euros)" -->
+<!-- tableau id=p125-t151 pages=125 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 Ressources humaines | 3 661 | 93 | 93 | 0 | 0 | 0 | 0 | 3 755 | 3 755 |
-| + | 3 460 | 115 | 89 | 0 | 0 | 0 | 0 | 3 575 | 3 549 |
-| 02 Dépenses immobilières | 0 | 502 | 502 | 0 | 0 | 0 | 0 | 502 | 502 |
-| + | 0 | 399 | 531 | 0 | 0 | 0 | 0 | 399 | 531 |
-| 03 Moyens généraux | 0 | 771 | 771 | 0 | 0 | 20 | 20 | 791 | 791 |
-| + | 0 | 750 | 815 | 0 | 0 | 19 | 19 | 769 | 834 |
-| 04 Informatique | 0 | 500 | 500 | 0 | 0 | 1 788 | 1 788 | 2 288 | 2 288 |
-| + | 0 | 619 | 603 | 0 | 0 | 1 118 | 1 597 | 1 737 | 2 200 |
-| 05 Interventions | 0 | 0 | 0 | 6 920 | 6 920 | 0 | 0 | 6 920 | 6 920 |
-| + | 0 | 0 | 0 | 6 828 | 6 916 | 0 | 0 | 6 828 | 6 916 |
-| Total | 3 661 | 1 866 | 1 866 | 6 920 | 6 920 | 1 808 | 1 808 | 14 256 | 14 256 |
-| + | 3 460 | 1 883 | 2 038 | 6 828 | 6 916 | 1 137 | 1 616 | 13 308 | 14 030 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 Ressources humaines | Budget initial | 3 661 | 93 | 93 | 0 | 0 | 0 | 0 | 3 755 | 3 755 |
+| + | Compte financier * | 3 460 | 115 | 89 | 0 | 0 | 0 | 0 | 3 575 | 3 549 |
+| 02 Dépenses immobilières | Budget initial | 0 | 502 | 502 | 0 | 0 | 0 | 0 | 502 | 502 |
+| + | Compte financier * | 0 | 399 | 531 | 0 | 0 | 0 | 0 | 399 | 531 |
+| 03 Moyens généraux | Budget initial | 0 | 771 | 771 | 0 | 0 | 20 | 20 | 791 | 791 |
+| + | Compte financier * | 0 | 750 | 815 | 0 | 0 | 19 | 19 | 769 | 834 |
+| 04 Informatique | Budget initial | 0 | 500 | 500 | 0 | 0 | 1 788 | 1 788 | 2 288 | 2 288 |
+| + | Compte financier * | 0 | 619 | 603 | 0 | 0 | 1 118 | 1 597 | 1 737 | 2 200 |
+| 05 Interventions | Budget initial | 0 | 0 | 0 | 6 920 | 6 920 | 0 | 0 | 6 920 | 6 920 |
+| + | Compte financier * | 0 | 0 | 0 | 6 828 | 6 916 | 0 | 0 | 6 828 | 6 916 |
+| Total | Budget initial | 3 661 | 1 866 | 1 866 | 6 920 | 6 920 | 1 808 | 1 808 | 14 256 | 14 256 |
+| + | Compte financier * | 3 460 | 1 883 | 2 038 | 6 828 | 6 916 | 1 137 | 1 616 | 13 308 | 14 030 |
 
 * Voté
 <!-- /tableau -->
@@ -7911,20 +7899,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p208-t151 pages=208 unite="(en milliers d'euros)" -->
+<!-- tableau id=p208-t151 pages=208 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Activité d'expertise, d'évaluation et | 44 636 | 17 913 | 18 932 | 0 | 0 | 602 | 750 | 63 152 | 64 319 |
-| + | 44 134 | 19 252 | 19 008 | 0 | 0 | 472 | 431 | 63 859 | 63 574 |
-| d'autorisation |  |  |  |  |  |  |  |  |  |
-| Activité scientifique des laboratoires | 54 144 | 18 412 | 18 971 | 0 | 0 | 12 012 | 11 147 | 84 569 | 84 262 |
-| + | 55 429 | 22 454 | 19 354 | 0 | 0 | 7 190 | 11 180 | 85 073 | 85 964 |
-| Soutien aux activités de l'Agence | 15 473 | 16 760 | 14 242 | 0 | 0 | 1 801 | 2 883 | 34 034 | 32 598 |
-| + | 15 028 | 13 314 | 12 503 | 0 | 0 | 1 243 | 1 967 | 29 585 | 29 498 |
-| Total | 114 253 | 53 086 | 52 145 | 0 | 0 | 14 415 | 14 781 | 181 754 | 181 179 |
-| + | 114 592 | 55 020 | 50 865 | 0 | 0 | 8 905 | 13 578 | 178 517 | 179 035 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Activité d'expertise, d'évaluation et d'autorisation | Budget initial | 44 636 | 17 913 | 18 932 | 0 | 0 | 602 | 750 | 63 152 | 64 319 |
+| + | Compte financier * | 44 134 | 19 252 | 19 008 | 0 | 0 | 472 | 431 | 63 859 | 63 574 |
+| Activité scientifique des laboratoires | Budget initial | 54 144 | 18 412 | 18 971 | 0 | 0 | 12 012 | 11 147 | 84 569 | 84 262 |
+| + | Compte financier * | 55 429 | 22 454 | 19 354 | 0 | 0 | 7 190 | 11 180 | 85 073 | 85 964 |
+| Soutien aux activités de l'Agence | Budget initial | 15 473 | 16 760 | 14 242 | 0 | 0 | 1 801 | 2 883 | 34 034 | 32 598 |
+| + | Compte financier * | 15 028 | 13 314 | 12 503 | 0 | 0 | 1 243 | 1 967 | 29 585 | 29 498 |
+| Total | Budget initial | 114 253 | 53 086 | 52 145 | 0 | 0 | 14 415 | 14 781 | 181 754 | 181 179 |
+| + | Compte financier * | 114 592 | 55 020 | 50 865 | 0 | 0 | 8 905 | 13 578 | 178 517 | 179 035 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -9859,21 +9846,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p259-t151 pages=259 unite="(en milliers d'euros)" -->
+<!-- tableau id=p259-t151 pages=259 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1- Formation initiale | 107 | 750 | 756 | 0 | 0 | 0 | 0 | 857 | 863 |
-| + | 112 | 797 | 802 | 0 | 0 | 0 | 0 | 909 | 914 |
-| 2- Formation continue | 189 | 381 | 381 | 0 | 0 | 0 | 0 | 570 | 570 |
-| + | 185 | 456 | 442 | 0 | 0 | 0 | 0 | 641 | 627 |
-| 3- Galatée | 0 | 6 | 6 | 0 | 0 | 0 | 0 | 6 | 6 |
-| + | 0 | 8 | 15 | 0 | 0 | 0 | 0 | 8 | 15 |
-| 4- Fonctions support | 12 | 503 | 508 | 0 | 0 | 324 | 324 | 838 | 844 |
-| + | 12 | 434 | 429 | 0 | 0 | 355 | 331 | 800 | 772 |
-| Total | 308 | 1 639 | 1 650 | 0 | 0 | 324 | 324 | 2 271 | 2 282 |
-| + | 309 | 1 694 | 1 688 | 0 | 0 | 355 | 331 | 2 358 | 2 328 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1- Formation initiale | Budget initial | 107 | 750 | 756 | 0 | 0 | 0 | 0 | 857 | 863 |
+| + | Compte financier * | 112 | 797 | 802 | 0 | 0 | 0 | 0 | 909 | 914 |
+| 2- Formation continue | Budget initial | 189 | 381 | 381 | 0 | 0 | 0 | 0 | 570 | 570 |
+| + | Compte financier * | 185 | 456 | 442 | 0 | 0 | 0 | 0 | 641 | 627 |
+| 3- Galatée | Budget initial | 0 | 6 | 6 | 0 | 0 | 0 | 0 | 6 | 6 |
+| + | Compte financier * | 0 | 8 | 15 | 0 | 0 | 0 | 0 | 8 | 15 |
+| 4- Fonctions support | Budget initial | 12 | 503 | 508 | 0 | 0 | 324 | 324 | 838 | 844 |
+| + | Compte financier * | 12 | 434 | 429 | 0 | 0 | 355 | 331 | 800 | 772 |
+| Total | Budget initial | 308 | 1 639 | 1 650 | 0 | 0 | 324 | 324 | 2 271 | 2 282 |
+| + | Compte financier * | 309 | 1 694 | 1 688 | 0 | 0 | 355 | 331 | 2 358 | 2 328 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

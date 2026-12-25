@@ -211,17 +211,17 @@ L’impact de la crise de la COVID 19 sur le chiffre d’affaires de certaines f
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 775 – Développement et transfert en agriculture | 65 000 000 | 65 000 000 |  | 65 000 000 | 60 065 400 |
-| + | 65 000 000 | 65 000 000 |  | 65 000 000 | 60 065 400 |
-| › Autres dépenses (Hors titre 2) | 65 000 000 | 65 000 000 |  | 65 000 000 | 60 065 400 |
-| + | 65 000 000 | 65 000 000 |  | 65 000 000 | 60 065 400 |
-| 776 – Recherche appliquée et innovation en agriculture | 71 000 000 | 71 000 000 |  | 71 000 000 | 65 934 600 |
-| + | 71 000 000 | 71 000 000 |  | 71 000 000 | 65 934 600 |
-| › Autres dépenses (Hors titre 2) | 71 000 000 | 71 000 000 |  | 71 000 000 | 65 934 600 |
-| + | 71 000 000 | 71 000 000 |  | 71 000 000 | 65 934 600 |
+<!-- tableau id=p013-t249 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | AE | 65 000 000 | 65 000 000 |  | 65 000 000 | 60 065 400 |
+| + | CP | 65 000 000 | 65 000 000 |  | 65 000 000 | 60 065 400 |
+| › Autres dépenses (Hors titre 2) | AE | 65 000 000 | 65 000 000 |  | 65 000 000 | 60 065 400 |
+| + | CP | 65 000 000 | 65 000 000 |  | 65 000 000 | 60 065 400 |
+| 776 – Recherche appliquée et innovation en agriculture | AE | 71 000 000 | 71 000 000 |  | 71 000 000 | 65 934 600 |
+| + | CP | 71 000 000 | 71 000 000 |  | 71 000 000 | 65 934 600 |
+| › Autres dépenses (Hors titre 2) | AE | 71 000 000 | 71 000 000 |  | 71 000 000 | 65 934 600 |
+| + | CP | 71 000 000 | 71 000 000 |  | 71 000 000 | 65 934 600 |
 <!-- /tableau -->
 
 <!-- p. 14 -->

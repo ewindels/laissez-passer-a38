@@ -1396,14 +1396,13 @@ En 2008, 2009 et 2010, le loyer est fonction de l'état d'avancement de la mise 
 <!-- p. 50 -->
 <!-- entete-page: 50 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-<!-- tableau id=p050-t120 pages=50 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2009 › Prévision | 2009 › Consommation | 2010 › Prévision | 2010 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 61 | 90 | 0 | 0 | 0 | 2 |
-| + | 22 | 22 | 3 | 3 | 4 | 7 |
-| Fonctionnement | 2 | 2 | 5 | 7 | 8 | 7 |
-| + | 2 | 2 | 5 | 7 | 8 | 7 |
-| Financement |  |  |  |  |  |  |
+<!-- tableau id=p050-t120 pages=50 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2009 › Prévision | 2009 › Consommation | 2010 › Prévision | 2010 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 61 | 90 | 0 | 0 | 0 | 2 |
+| + | Crédits de paiement | 22 | 22 | 3 | 3 | 4 | 7 |
+| Fonctionnement Financement | Autorisations d’engagement | 2 | 2 | 5 | 7 | 8 | 7 |
+| + | Crédits de paiement | 2 | 2 | 5 | 7 | 8 | 7 |
 <!-- /tableau -->
 
 La livraison définitive des bâtiments a eu lieu le 17 mai 2010. Le coût des loyers de fonctionnement  L3 (6,9 M€) est resté conforme à la prévision.

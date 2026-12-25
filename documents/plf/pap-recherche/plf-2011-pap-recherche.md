@@ -2498,15 +2498,15 @@ Le contrat de partenariat de l’Université de Versailles-Saint-Quentin porte s
 
 Le parc zoologique de Vincennes est une composante du Muséum national d’histoire naturelle. Installé en 1931, le Zoo s’étend sur 15 hectares. La vétusté des installations a conduit à sa fermeture en 2008 et imposait une profonde rénovation. Le projet comprend la conception et la réalisation d’un ensemble de 5 biozones, une 6ème étant prévue ultérieurement. L’échéancier comporte un délai de 19 mois pour l’obtention de toutes les autorisations administratives nécessaires, de 27 mois de travaux suivis d’une phase d’exploitation de 25 ans. Le contrat, d’un montant de 136 millions d’euros hors taxes, est principalement financé par les ressources issues de l’exploitation du parc, l’État intervenant pour un montant forfaitaire de 30 M€.
 
-<!-- tableau id=p083-t316 pages=83 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 30 |  |  |  |  | 30 |
-| + |  |  | 8 | 18 | 4 |  | 30 |
-| Fonctionnement |  |  |  |  |  |  | 0 |
-| + |  |  |  |  |  |  | 0 |
-| Financement |  |  |  |  |  |  | 0 |
-| + |  |  |  |  |  |  | 0 |
+<!-- tableau id=p083-t316 pages=83 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 30 |  |  |  |  | 30 |
+| + | Crédits de paiement |  |  | 8 | 18 | 4 |  | 30 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  |  |  | 0 |
+| + | Crédits de paiement |  |  |  |  |  |  | 0 |
+| Financement | Autorisations d’engagement |  |  |  |  |  |  | 0 |
+| + | Crédits de paiement |  |  |  |  |  |  | 0 |
 <!-- /tableau -->
 
 #### CONTRAT DE PARTENARIAT / PROGRAMMATION INDICATIVE DES AUTRES PROJETS

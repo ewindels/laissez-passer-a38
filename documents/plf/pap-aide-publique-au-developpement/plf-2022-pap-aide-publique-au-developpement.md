@@ -223,23 +223,23 @@ Le Contrat d’Objectifs et de Moyens (COM) entre l’État et l’AFD pour 2017
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p011-t249 pages=11 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 110 – Aide économique et financière au développement | 1 391 770 000 | 1 381 770 000 |  | 1 381 770 000 | 3 213 712 000 |
-| + | 1 474 956 006 | 1 464 956 006 |  | 1 464 956 006 | 1 862 035 176 |
-| › Autres dépenses (Hors titre 2) | 1 391 770 000 | 1 381 770 000 |  | 1 381 770 000 | 3 213 712 000 |
-| + | 1 474 956 006 | 1 464 956 006 |  | 1 464 956 006 | 1 862 035 176 |
-| 365 – Renforcement des fonds propres de l'Agence française de développement | 953 000 000 | 1 453 000 000 |  | 1 453 000 000 | 190 000 000 |
-| + | 953 000 000 | 1 453 000 000 |  | 1 453 000 000 | 190 000 000 |
-| › Autres dépenses (Hors titre 2) | 953 000 000 | 1 453 000 000 |  | 1 453 000 000 | 190 000 000 |
-| + | 953 000 000 | 1 453 000 000 |  | 1 453 000 000 | 190 000 000 |
-| 209 – Solidarité à l'égard des pays en développement | 2 771 340 038 | 2 771 340 038 |  | 2 771 340 038 | 3 217 811 021 |
-| + | 2 476 336 337 | 2 476 336 337 |  | 2 476 336 337 | 3 052 917 270 |
-| › Dépenses de personnel (Titre 2) | 162 306 744 | 162 306 744 |  | 162 306 744 | 157 678 170 |
-| + | 162 306 744 | 162 306 744 |  | 162 306 744 | 157 678 170 |
-| › Autres dépenses (Hors titre 2) | 2 609 033 294 | 2 609 033 294 |  | 2 609 033 294 | 3 060 132 851 |
-| + | 2 314 029 593 | 2 314 029 593 |  | 2 314 029 593 | 2 895 239 100 |
+<!-- tableau id=p011-t249 pages=11 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 110 – Aide économique et financière au développement | AE | 1 391 770 000 | 1 381 770 000 |  | 1 381 770 000 | 3 213 712 000 |
+| + | CP | 1 474 956 006 | 1 464 956 006 |  | 1 464 956 006 | 1 862 035 176 |
+| › Autres dépenses (Hors titre 2) | AE | 1 391 770 000 | 1 381 770 000 |  | 1 381 770 000 | 3 213 712 000 |
+| + | CP | 1 474 956 006 | 1 464 956 006 |  | 1 464 956 006 | 1 862 035 176 |
+| 365 – Renforcement des fonds propres de l'Agence française de développement | AE | 953 000 000 | 1 453 000 000 |  | 1 453 000 000 | 190 000 000 |
+| + | CP | 953 000 000 | 1 453 000 000 |  | 1 453 000 000 | 190 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 953 000 000 | 1 453 000 000 |  | 1 453 000 000 | 190 000 000 |
+| + | CP | 953 000 000 | 1 453 000 000 |  | 1 453 000 000 | 190 000 000 |
+| 209 – Solidarité à l'égard des pays en développement | AE | 2 771 340 038 | 2 771 340 038 |  | 2 771 340 038 | 3 217 811 021 |
+| + | CP | 2 476 336 337 | 2 476 336 337 |  | 2 476 336 337 | 3 052 917 270 |
+| › Dépenses de personnel (Titre 2) | AE | 162 306 744 | 162 306 744 |  | 162 306 744 | 157 678 170 |
+| + | CP | 162 306 744 | 162 306 744 |  | 162 306 744 | 157 678 170 |
+| › Autres dépenses (Hors titre 2) | AE | 2 609 033 294 | 2 609 033 294 |  | 2 609 033 294 | 3 060 132 851 |
+| + | CP | 2 314 029 593 | 2 314 029 593 |  | 2 314 029 593 | 2 895 239 100 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

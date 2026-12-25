@@ -233,18 +233,18 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 202
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 793 – Électrification rurale | 355 200 000 | 355 200 000 |  | 355 200 000 | 353 500 000 |
-| + | 355 200 000 | 355 200 000 |  | 355 200 000 | 353 500 000 |
-| › Autres dépenses (Hors titre 2) | 355 200 000 | 355 200 000 |  | 355 200 000 | 353 500 000 |
-| + | 355 200 000 | 355 200 000 |  | 355 200 000 | 353 500 000 |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | 4 800 000 | 4 800 000 |  | 4 800 000 | 6 500 000 |
-| + | 4 800 000 | 4 800 000 |  | 4 800 000 | 6 500 000 |
-| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 4 800 000 | 4 800 000 |  | 4 800 000 | 6 500 000 |
-| + | 4 800 000 | 4 800 000 |  | 4 800 000 | 6 500 000 |
+<!-- tableau id=p013-t249 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 793 – Électrification rurale | AE | 355 200 000 | 355 200 000 |  | 355 200 000 | 353 500 000 |
+| + | CP | 355 200 000 | 355 200 000 |  | 355 200 000 | 353 500 000 |
+| › Autres dépenses (Hors titre 2) | AE | 355 200 000 | 355 200 000 |  | 355 200 000 | 353 500 000 |
+| + | CP | 355 200 000 | 355 200 000 |  | 355 200 000 | 353 500 000 |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | AE | 4 800 000 | 4 800 000 |  | 4 800 000 | 6 500 000 |
+| + | CP | 4 800 000 | 4 800 000 |  | 4 800 000 | 6 500 000 |
+| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 4 800 000 | 4 800 000 |  | 4 800 000 | 6 500 000 |
+| + | CP | 4 800 000 | 4 800 000 |  | 4 800 000 | 6 500 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->

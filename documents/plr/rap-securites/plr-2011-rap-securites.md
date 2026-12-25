@@ -1950,15 +1950,15 @@ Le projet DIALOGUE 2 consiste à mettre en conformité le système d'information
 
 L’opération de Mulhouse, dont le coût global est de 76,5 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). Cette construction d’une surface de 8 383 m2 de surface hors œuvre nette a été livrée le 3 octobre 2011. La convention cadre a été signée en 2006.
 
-<!-- tableau id=p056-t246 pages=56 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 24 | 24 |  |  |  |  |  | 9 |
-| + |  |  |  |  |  |  |  |  | 0 |
-| Fonctionnement |  |  |  |  |  |  |  | 40 | 9 |
-| + |  |  |  |  |  |  |  | 1 | 0 |
-| Financement |  |  |  |  |  |  |  | 12 | 40 |
-| + |  |  |  |  |  |  |  | 1 | 0 |
+<!-- tableau id=p056-t246 pages=56 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 24 | 24 |  |  |  |  |  | 9 |
+| + | Crédits de paiement |  |  |  |  |  |  |  |  | 0 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  |  |  |  | 40 | 9 |
+| + | Crédits de paiement |  |  |  |  |  |  |  | 1 | 0 |
+| Financement | Autorisations d’engagement |  |  |  |  |  |  |  | 12 | 40 |
+| + | Crédits de paiement |  |  |  |  |  |  |  | 1 | 0 |
 <!-- /tableau -->
 
 La livraison est intervenue plus tardivement que prévue (octobre 2011), ce qui a entraîné une moindre consommation de CP. En ce qui concerne les AE, dans le PAP, la programmation sur les lignes fonctionnement et financement a été inversée et  fait en conséquence apparaître un écart entre programmation et exécution. Par ailleurs, les coûts d'entretien ont été réévalués et scindés entre le titre 3 et le titre 5.
@@ -4647,45 +4647,45 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 <!-- p. 138 -->
 <!-- entete-page: 138 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-<!-- tableau id=p138-t120 pages=138 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 34 | 34 |  | 0 | 1 |  | 0 | 0 |
-| + |  | 1 | 0 |  | 1 | 1 |  | 0 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
-| + |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
-| Financement |  | 0 | 0 |  | 0 | 1 |  | 1 | 2 |
-| + |  | 0 | 0 |  | 0 | 1 |  | 1 | 2 |
+<!-- tableau id=p138-t120 pages=138 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 34 | 34 |  | 0 | 1 |  | 0 | 0 |
+| + | Crédits de paiement |  | 1 | 0 |  | 1 | 1 |  | 0 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 1 | 0 |  | 1 | 1 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 1 |  | 1 | 2 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 1 |  | 1 | 2 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
 Libellé du contrat : conception, financement, construction, entretien et maintenance d’un groupement de gendarmerie départementale et de ses unités subordonnées ainsi que des logements (92 logements et 30 hébergements pour les gendarmes-adjoints volontaires) à Laval (Mayenne). Date de signature des documents contractuels : 18 février 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 64 M€ courants. Mise à disposition du bien immobilier : 12 janvier 2010.
 
-<!-- tableau id=p138-t388 pages=138 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 36 | 36 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 1 | 0 |  | 1 | 1 |  | 1 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 2 | 1 |  | 1 | 2 |
-| + |  | 0 | 0 |  | 2 | 1 |  | 1 | 2 |
+<!-- tableau id=p138-t388 pages=138 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 36 | 36 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 1 | 0 |  | 1 | 1 |  | 1 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 2 | 1 |  | 1 | 2 |
+| + | Crédits de paiement |  | 0 | 0 |  | 2 | 1 |  | 1 | 2 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE CAEN – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
 Libellé du contrat : conception, financement, construction, entretien et maintenance d’un ensemble immobilier à usage de locaux de service et techniques et de logements (162 logements et 60 hébergements pour les gendarmes-adjoints volontaires) au profit de la région de gendarmerie, du groupement de gendarmerie départementale et de ses unités subordonnées à Caen (Calvados). Date de signature des documents contractuels : 18 juillet 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 145,81 M€ courants. Mise à disposition du bien immobilier : 6 mai 2011.
 
-<!-- tableau id=p138-t667 pages=138 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 68 | 68 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 2 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
+<!-- tableau id=p138-t667 pages=138 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 68 | 68 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 2 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
 <!-- /tableau -->
 
 <!-- p. 139 -->
@@ -4695,15 +4695,15 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 
 Libellé du contrat : conception, financement, construction, entretien et maintenance du siège de la direction générale de la gendarmerie nationale à Issy-les-Moulineaux (Hauts-de-Seine). Date de signature des documents contractuels : 19 décembre 2008. Durée du contrat : 32 ans et 4 mois à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 406,89 M€ courants. Mise à disposition du bien immobilier : 28 octobre 2011.
 
-<!-- tableau id=p139-t232 pages=139 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 156 | 158 |  | 0 | 3 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 1 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 1 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 1 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
+<!-- tableau id=p139-t232 pages=139 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 156 | 158 |  | 0 | 3 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 1 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 1 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 1 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 1 | 1 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE SATHONAY-CAMP - CONSTRUCTION DU PÔLE REGIONAL LYONNAIS DE LA
@@ -4712,15 +4712,15 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 
 La gendarmerie implantera son nouveau pôle régional sur l’emprise du quartier Maréchal de Castellane à Sathonay-Camp (Rhône). Il comprendra une zone de bureaux, une zone de locaux techniques (ateliers, magasins de stockage, station de carburants, stand de tir, station de lavage, stationnement, cabine de peinture, soute à munitions, chenil), une zone de logements (422 logements et 102 hébergements pour les gendarmes-adjoints volontaires) et une zone de locaux d’environnement (centre médical, gymnase, pôle alimentation, hôtellerie, aires de sports). Date de signature des documents contractuels : 27 mai 2009. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 396,59 M€ courants. Mise à disposition du bien immobilier : 31 juillet 2012.
 
-<!-- tableau id=p139-t549 pages=139 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 158 | 158 |  | 2 | 1 |  | 0 | 20 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+<!-- tableau id=p139-t549 pages=139 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 158 | 158 |  | 2 | 1 |  | 0 | 20 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 La cristallisation en 2011 du taux relatif aux frais financiers permet une économie de 54,5 M€ sur la totalité du projet. Cette opération a nécessité l’engagement de 20 M€ d’AE dès 2011, ce qui explique l’écart entre la prévision et l’exécution.
@@ -4732,17 +4732,15 @@ Cette opération porte sur le financement, la conception, la construction, l’e
 <!-- p. 140 -->
 <!-- entete-page: 140 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-<!-- tableau id=p140-t236 pages=140 unite="(en millions d’euros)" -->
-|  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  |  |  |  |  |  |  |  |
-| Crédits de paiement |  |  |  |  |  |  |  |  |  |
-| › Investissement |  | 21 | 0 |  | 0 | 20 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| ›› Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| ›› Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+<!-- tableau id=p140-t236 pages=140 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 21 | 0 |  | 0 | 20 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| › Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| › Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX

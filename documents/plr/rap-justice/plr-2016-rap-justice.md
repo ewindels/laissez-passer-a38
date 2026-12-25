@@ -2732,14 +2732,14 @@ L’action sociale ministérielle est portée par le secrétariat général ; le
 
 La construction du futur Palais de justice de Paris, anciennement désigné comme le tribunal de Paris, répond, d’une part, à l’éclatement actuel des services du tribunal de grande instance de Paris, dispersés sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Le bâtiment du tribunal de Paris accueillera le tribunal de grande instance de Paris, le service du procureur financier à compétence nationale, le tribunal de police, les tribunaux d’instance parisiens, les services de l’officier du ministère public.
 
-<!-- tableau id=p071-t606 pages=71 -->
-| AE CP | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 889 498 644 | 889 498 644 |  |  |  |  | 6 280 303 | 16 666 306 | 702 586 371 |
-| Fonctionnement |  |  |  |  |  |  | 8 007 189 | 24 304 618 | 927 125 891 |
-| + |  |  |  |  |  |  | 8 007 189 | 24 304 618 | 927 125 891 |
-| Financement |  |  |  |  |  |  | 12 724 460 | 34 013 063 | 596 072 459 |
-| + |  |  |  |  |  |  | 12 724 460 | 34 013 063 | 596 072 459 |
+<!-- tableau id=p071-t606 pages=71 lignes=AE|CP -->
+|  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement |  | 889 498 644 | 889 498 644 |  |  |  |  | 6 280 303 | 16 666 306 | 702 586 371 |
+| Fonctionnement | AE |  |  |  |  |  |  | 8 007 189 | 24 304 618 | 927 125 891 |
+| + | CP |  |  |  |  |  |  | 8 007 189 | 24 304 618 | 927 125 891 |
+| Financement | AE |  |  |  |  |  |  | 12 724 460 | 34 013 063 | 596 072 459 |
+| + | CP |  |  |  |  |  |  | 12 724 460 | 34 013 063 | 596 072 459 |
 <!-- /tableau -->
 
 À la signature intervenue le 15 février 2012 du contrat de partenariat public-privé destiné au financement de ce projet immobilier, la somme de 986,1 M€ a été engagée. Les premiers versements de CP interviendront courant 2017, lors de la prise de possession du bâtiment. À la suite de la fixation contractuelle des taux du contrat de partenariat, intervenue le 28 mai 2014, un retrait de 96,6 M€ € d’autorisations d’engagement a été effectué, ramenant la somme des AE de la part d'investissement du contrat de partenariat à 889,5 M€.
@@ -2760,17 +2760,17 @@ La livraison du bâtiment est prévue le 30 juin 2017. Il convient de noter l’
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-<!-- tableau id=p072-t374 pages=72 -->
+<!-- tableau id=p072-t374 pages=72 lignes=AE|CP -->
 La construction du palais de justice de Caen permet de reloger le tribunal de grande instance et le tribunal d’instance dans un bâtiment sur le site de la presqu’île à Caen.
 
-| AE CP | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 40 104 775 | 40 104 775 |  | -57 145 |  | -152 387 |  |  |  |
-| + |  |  | 222 872 |  | 597 163 | 597 163 | 631 660 | 668 150 | 33 870 494 |
-| Fonctionnement |  |  | 557 773 | 557 773 | 1 377 043 | 1 050 040 | 1 395 117 | 1 430 839 | 47 332 940 |
-| + |  |  | 557 773 | 557 773 | 1 377 043 | 1 050 040 | 1 395 117 | 1 430 839 | 47 332 940 |
-| Financement |  |  | 762 208 | 762 208 | 2 010 403 | 2 010 403 | 1 975 905 | 1 939 415 | 27 725 993 |
-| + |  |  | 762 208 | 762 208 | 2 010 403 | 2 010 043 | 1 975 905 | 1 939 415 | 27 725 993 |
+|  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 40 104 775 | 40 104 775 |  | -57 145 |  | -152 387 |  |  |  |
+| + | CP |  |  | 222 872 |  | 597 163 | 597 163 | 631 660 | 668 150 | 33 870 494 |
+| Fonctionnement | AE |  |  | 557 773 | 557 773 | 1 377 043 | 1 050 040 | 1 395 117 | 1 430 839 | 47 332 940 |
+| + | CP |  |  | 557 773 | 557 773 | 1 377 043 | 1 050 040 | 1 395 117 | 1 430 839 | 47 332 940 |
+| Financement | AE |  |  | 762 208 | 762 208 | 2 010 403 | 2 010 403 | 1 975 905 | 1 939 415 | 27 725 993 |
+| + | CP |  |  | 762 208 | 762 208 | 2 010 403 | 2 010 043 | 1 975 905 | 1 939 415 | 27 725 993 |
 <!-- /tableau -->
 
 À la signature du contrat de partenariat public privé intervenue le 18 décembre 2012, la somme de 43,1 M€ d’AE a été engagée. À la suite de la fixation contractuelle des taux du contrat de partenariat, intervenue le 21 janvier 2014, un retrait de 3 M€ d’AE a été effectué, ramenant la somme des autorisations d’engagement du contrat de partenariat à 40,1 M€.
@@ -10465,17 +10465,17 @@ Cette acquisition a permis la mise en œuvre du projet de regroupement des servi
 
 Une avance preneur initiale de 21 M€ a été versée suite à la vente du bâtiment «Halevy» du ministère de la Justice. Un complément de 5 M€ à cette avance-preneur a été réalisé en juillet 2016, permettant de minorer le versement de l’indemnité annuelle.
 
-<!-- tableau id=p258-t349 pages=258 -->
+<!-- tableau id=p258-t349 pages=258 lignes=AE|CP -->
 L'engagement initial était inférieur au coût total de 215,5 M€. Un complément d'engagement de 7,6 M€ sera nécessaire avant la fin de l'échéance prévue en 2031.
 
-| AE CP | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 0 | 0 | 207 962 208 | 207 962 208 | 0 | 0 | 0 | 0 | 7 569 700 |
-| + |  |  | 0 | 0 | 8 121 037 | 8 121 037 | 12 251 808 | 12 460 596 | 182 698 468 |
+|  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 0 | 0 | 207 962 208 | 207 962 208 | 0 | 0 | 0 | 0 | 7 569 700 |
+| + | CP |  |  | 0 | 0 | 8 121 037 | 8 121 037 | 12 251 808 | 12 460 596 | 182 698 468 |
 <!-- /tableau -->
 
 ### SUBVENTIONS AUX OPÉRATEURS

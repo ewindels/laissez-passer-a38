@@ -4836,45 +4836,45 @@ Le ministère de la défense a signé, en 2008, une autorisation d’occupation 
 <!-- p. 125 -->
 <!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 125 -->
 
-<!-- tableau id=p125-t127 pages=125 unite="(en millions d'euros)" -->
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 161,1 |
-| + | 16,4 | 3,1 | 3,2 | 3,4 | 3,5 | 131,5 | 161,1 |
-| Fonctionnement | 22,7 | 4,0 | 4,1 | 4,1 | 4,2 | 112,5 | 151,5 |
-| + | 22,7 | 4,0 | 4,1 | 4,1 | 4,2 | 112,5 | 151,5 |
-| Financement | 41,1 | 6,2 | 6,1 | 6,0 | 5,8 | 73,8 | 139,0 |
-| + | 41,1 | 6,2 | 6,1 | 6,0 | 5,8 | 73,8 | 139,0 |
+<!-- tableau id=p125-t127 pages=125 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 161,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 161,1 |
+| + | Crédits de paiement | 16,4 | 3,1 | 3,2 | 3,4 | 3,5 | 131,5 | 161,1 |
+| Fonctionnement | Autorisations d'engagement | 22,7 | 4,0 | 4,1 | 4,1 | 4,2 | 112,5 | 151,5 |
+| + | Crédits de paiement | 22,7 | 4,0 | 4,1 | 4,1 | 4,2 | 112,5 | 151,5 |
+| Financement | Autorisations d'engagement | 41,1 | 6,2 | 6,1 | 6,0 | 5,8 | 73,8 | 139,0 |
+| + | Crédits de paiement | 41,1 | 6,2 | 6,1 | 6,0 | 5,8 | 73,8 | 139,0 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT / CREDIT-BAIL IMMOBILIER POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
 La direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006. Cette option d’achat a été levée le 30 décembre 2016 par le recours à un crédit-bail immobilier dont l’échéancier est détaillé dans le tableau suivant :
 
-<!-- tableau id=p125-t354 pages=125 unite="(en millions d'euros)" -->
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 183,7 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 183,7 |
-| + | 15,0 | 15,1 | 15,5 | 16,0 | 16,4 | 105,8 | 183,7 |
-| Fonctionnement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| Financement | 5,4 | 0,0 | 0,0 | 0,0 | 0,0 | 2,6 | 8,0 |
-| + | 1,0 | 1,3 | 1,2 | 1,0 | 0,9 | 2,6 | 8,0 |
+<!-- tableau id=p125-t354 pages=125 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 183,7 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 183,7 |
+| + | Crédits de paiement | 15,0 | 15,1 | 15,5 | 16,0 | 16,4 | 105,8 | 183,7 |
+| Fonctionnement | Autorisations d'engagement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| + | Crédits de paiement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Financement | Autorisations d'engagement | 5,4 | 0,0 | 0,0 | 0,0 | 0,0 | 2,6 | 8,0 |
+| + | Crédits de paiement | 1,0 | 1,3 | 1,2 | 1,0 | 0,9 | 2,6 | 8,0 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT/CREDIT BAIL IMMOBILIER GARANCE
 
-<!-- tableau id=p125-t545 pages=125 unite="(en millions d'euros)" -->
+<!-- tableau id=p125-t545 pages=125 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 L’acquisition de l’immeuble « Le Garance » (Paris 20ème), livré en 2015 et occupé par sept services du ministère de l’intérieur, fait l’objet d’un crédit-bail immobilier (CBI) signé en 2014.
 
-| Autorisations d'engagement Crédits de paiement | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 141,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 141,0 |
-| + | 17,8 | 8,4 | 8,6 | 8,9 | 9,2 | 88,0 | 141,0 |
-| Fonctionnement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| Financement | 16,9 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 16,9 |
-| + | 4,9 | 2,0 | 1,8 | 1,7 | 1,6 | 5,0 | 16,9 |
+|  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d'engagement | 141,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 141,0 |
+| + | Crédits de paiement | 17,8 | 8,4 | 8,6 | 8,9 | 9,2 | 88,0 | 141,0 |
+| Fonctionnement | Autorisations d'engagement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| + | Crédits de paiement | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Financement | Autorisations d'engagement | 16,9 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 16,9 |
+| + | Crédits de paiement | 4,9 | 2,0 | 1,8 | 1,7 | 1,6 | 5,0 | 16,9 |
 <!-- /tableau -->
 
 <!-- p. 126 -->

@@ -1299,15 +1299,15 @@ Le deuxième tableau ci-dessus présente un bilan de l’opération en termes de
 
 Dans le tableau ci-dessous, qui présente la dépense complète par nature, la colonne « 2014 et avant » comprend les dépenses réalisées des années 2006 à 2014. À noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit (cf. texte ci-après).
 
-<!-- tableau id=p047-t512 pages=47 -->
-| AE CP | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 83 385 865 | 83 385 865 | 350 000 | 438 796 | 0 | 0 | 0 | 0 | 15 000 000 |
-| + | 33 290 174 | 33 290 174 | 1 828 273 | 1 737 692 | 1 544 884 | 1 544 884 | 1 614 698 | 1 687 872 | 47 227 841 |
-| Fonctionnement | 52 610 541 | 52 610 541 | 8 470 431 | 8 546 906 | 8 773 200 | 8 937 233 | 9 072 841 | 8 527 282 | 153 491 076 |
-| + | 52 010 541 | 52 010 541 | 8 620 431 | 8 696 906 | 9 057 233 | 9 057 233 | 9 222 841 | 8 677 282 | 153 491 076 |
-| Financement | 13 397 370 | 13 397 370 | 2 819 324 | 2 819 324 | 2 752 714 | 2 752 714 | 2 682 899 | 2 609 725 | 30 128 918 |
-| + | 13 397 370 | 13 397 370 | 2 819 324 | 2 819 324 | 2 752 714 | 2 752 714 | 2 682 899 | 2 609 725 | 30 128 918 |
+<!-- tableau id=p047-t512 pages=47 lignes=AE|CP -->
+|  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 83 385 865 | 83 385 865 | 350 000 | 438 796 | 0 | 0 | 0 | 0 | 15 000 000 |
+| + | CP | 33 290 174 | 33 290 174 | 1 828 273 | 1 737 692 | 1 544 884 | 1 544 884 | 1 614 698 | 1 687 872 | 47 227 841 |
+| Fonctionnement | AE | 52 610 541 | 52 610 541 | 8 470 431 | 8 546 906 | 8 773 200 | 8 937 233 | 9 072 841 | 8 527 282 | 153 491 076 |
+| + | CP | 52 010 541 | 52 010 541 | 8 620 431 | 8 696 906 | 9 057 233 | 9 057 233 | 9 222 841 | 8 677 282 | 153 491 076 |
+| Financement | AE | 13 397 370 | 13 397 370 | 2 819 324 | 2 819 324 | 2 752 714 | 2 752 714 | 2 682 899 | 2 609 725 | 30 128 918 |
+| + | CP | 13 397 370 | 13 397 370 | 2 819 324 | 2 819 324 | 2 752 714 | 2 752 714 | 2 682 899 | 2 609 725 | 30 128 918 |
 <!-- /tableau -->
 
 ### Périmètre et état d’avancement du projet

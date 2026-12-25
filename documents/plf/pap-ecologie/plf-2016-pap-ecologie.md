@@ -1392,15 +1392,15 @@ L’atteinte des performances par le futur titulaire s’apprécie par rapport a
 <!-- p. 52 -->
 <!-- entete-page: 52 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-<!-- tableau id=p052-t142 pages=52 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 216 | 0 | 0 | 0 | 0 | 216 | 432 |
-| + | 36 | 6 | 6 | 6 | 7 | 216 | 277 |
-| Fonctionnement | 27 | 10 | 10 | 10 | 11 | 440 | 508 |
-| + | 27 | 10 | 10 | 10 | 11 | 440 | 508 |
-| Financement | 31 | 10 | 9 | 9 | 8 | 178 | 245 |
-| + | 31 | 10 | 9 | 9 | 8 | 178 | 245 |
+<!-- tableau id=p052-t142 pages=52 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 216 | 0 | 0 | 0 | 0 | 216 | 432 |
+| + | Crédits de paiement | 36 | 6 | 6 | 6 | 7 | 216 | 277 |
+| Fonctionnement | Autorisations d’engagement | 27 | 10 | 10 | 10 | 11 | 440 | 508 |
+| + | Crédits de paiement | 27 | 10 | 10 | 10 | 11 | 440 | 508 |
+| Financement | Autorisations d’engagement | 31 | 10 | 9 | 9 | 8 | 178 | 245 |
+| + | Crédits de paiement | 31 | 10 | 9 | 9 | 8 | 178 | 245 |
 <!-- /tableau -->
 
 Le nouvel échéancier AE/CP est issu de la prise en compte des points suivants :
@@ -1495,15 +1495,15 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 
 - faciliter l’exercice des missions de service public par l’exploitant.
 
-<!-- tableau id=p054-t647 pages=54 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 227 | 0 | 0 | 0 | 0 |  | 227 |
-| + | 0 | 0 | 6 | 11 | 195 |  | 212 |
-| Fonctionnement | 0 | 0 | 1 | 3 | 223 |  | 227 |
-| + | 0 | 0 | 1 | 3 | 223 |  | 227 |
-| Financement | 0 | 0 | 2 | 4 | 475 |  | 481 |
-| + | 0 | 0 | 2 | 4 | 475 |  | 481 |
+<!-- tableau id=p054-t647 pages=54 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 227 | 0 | 0 | 0 | 0 |  | 227 |
+| + | Crédits de paiement | 0 | 0 | 6 | 11 | 195 |  | 212 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 1 | 3 | 223 |  | 227 |
+| + | Crédits de paiement | 0 | 0 | 1 | 3 | 223 |  | 227 |
+| Financement | Autorisations d’engagement | 0 | 0 | 2 | 4 | 475 |  | 481 |
+| + | Crédits de paiement | 0 | 0 | 2 | 4 | 475 |  | 481 |
 <!-- /tableau -->
 
 La redevance annuelle moyenne hors révision est d’environ 22,6 M€ HT, à compter de la date de mise à disposition de l’ensemble des sections. L’échéancier ci-dessus a été mis à jour en tenant compte de l’évolution des indices entre 2013 et 2015. Les versements réellement versés sont inférieurs aux prévisions. Par ailleurs, cette baisse des indices pourrait également réduire les prochains versements, si elle se maintient. Les prévisions concernant la valeur des indices en période de construction ont été mises à jour pour tenir compte de cette baisse. La prise en compte de l’évolution réelle des indices avant 2015 et ses conséquences sur les indices après 2016 expliquent la différence entre les AE pour l’investissement, définies en 2013, et les CP pour l’investissement calculés chaque année.
@@ -2605,22 +2605,21 @@ Le transfert de 450 k€ en 2015 correspond à la contribution de l’État au p
 
 ### DE FILE
 
-<!-- tableau id=p087-t451 pages=87 -->
+<!-- tableau id=p087-t451 pages=87 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AFITF - Agence de financement des infrastructures de transport |  | 0 | 0 | 0 |  |  |  |  |  |  |  |  |
-| + |  | 0 | 0 | 0 |  |  |  |  |  |  |  |  |
-| de France |  |  |  |  |  |  |  |  |  |  |  |  |
-| EPSF - Etablissement public de sécurité ferroviaire |  | 107 107 |  |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 105 |  |  |  | 107 |  |  |
-| SGP - Société du Grand Paris |  | 127 122 | 7 4 | 7 4 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 150 |  |  |  | 190 | 10 | 10 |
-| VNF - Voies navigables de France |  | 4 505 4 573 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 0 | 4 626 | 25 | 25 |  | 4 542 | 25 | 25 |
-| Total ETP |  | 4 739 | 9 | 9 |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 4 802 | 6 | 6 | 0 | 4 881 | 25 | 25 |  | 4 839 | 35 | 35 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AFITF - Agence de financement des infrastructures de transport de France | ETP |  | 0 | 0 | 0 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 0 | 0 | 0 |  |  |  |  |  |  |  |  |
+| EPSF - Etablissement public de sécurité ferroviaire | ETP |  | 107 107 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 105 |  |  |  | 107 |  |  |
+| SGP - Société du Grand Paris | ETP |  | 127 122 | 7 4 | 7 4 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 150 |  |  |  | 190 | 10 | 10 |
+| VNF - Voies navigables de France | ETP |  | 4 505 4 573 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  | 0 | 4 626 | 25 | 25 |  | 4 542 | 25 | 25 |
+| Total ETP |  |  | 4 739 | 9 | 9 |  |  |  |  |  |  |  |  |
+| Total ETPT |  |  | 4 802 | 6 | 6 | 0 | 4 881 | 25 | 25 |  | 4 839 | 35 | 35 |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
@@ -6758,30 +6757,29 @@ Le montant brut, hors mise en réserve, des subventions pour charges de service 
 
 ### DE FILE
 
-<!-- tableau id=p210-t636 pages=210-211 -->
+<!-- tableau id=p210-t636 pages=210-211 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Agence des aires marines protégées |  | 145 146 | 29 28 | 14 10 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 157 | 51 | 19 |  | 158 | 55 | 31 |
-| Agences de l'eau |  | 1 745 1 742 | 8 7 | 3 2 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 1 744 | 30 | 30 |  | 1 706 | 30 | 30 |
-| › CELRL - Conservatoire de l'espace littoral et des rivages |  | 125 | 26 | 15 |  |  |  |  |  |  |  |  |
-| + |  | 130 | 24 | 15 |  | 135 | 21 | 17 |  | 140 | 34 | 23 |
-| › lacustres |  |  |  |  |  |  |  |  |  |  |  |  |
-| Etablissement public du Marais poitevin |  | 8 8 | 4 1 | 0 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 8 | 1 | 1 |  | 8 | 1 | 1 |
-| GIP ATEN - Atelier technique des espaces naturels |  | 16 17 | 5 4 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 19 | 4 | 0 |  | 19 | 10 | 4 |
-| ONCFS - Office national de la chasse et de la faune sauvage |  | 1 575 1 585 | 52 52 | 46 46 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 1 584 | 70 | 55 |  | 1 545 | 74 | 65 |
-| ONEMA - Office national de l'eau et des milieux aquatiques |  | 876 856 | 2 1 | 2 1 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 877 | 5 | 5 |  | 870 | 5 | 5 |
-| Parcs nationaux |  | 808 855 | 41 41 | 32 31 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 871 | 68 | 50 |  | 858 | 68 | 50 |
-| Total ETP |  | 5 298 | 167 | 112 |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 5 339 | 158 | 105 |  | 5 395 | 250 | 177 |  | 5 304 | 277 | 209 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Agence des aires marines protégées | ETP |  | 145 146 | 29 28 | 14 10 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 157 | 51 | 19 |  | 158 | 55 | 31 |
+| Agences de l'eau | ETP |  | 1 745 1 742 | 8 7 | 3 2 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 1 744 | 30 | 30 |  | 1 706 | 30 | 30 |
+| › CELRL - Conservatoire de l'espace littoral et des rivages lacustres | ETP |  | 125 | 26 | 15 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 130 | 24 | 15 |  | 135 | 21 | 17 |  | 140 | 34 | 23 |
+| Etablissement public du Marais poitevin | ETP |  | 8 8 | 4 1 | 0 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 8 | 1 | 1 |  | 8 | 1 | 1 |
+| GIP ATEN - Atelier technique des espaces naturels | ETP |  | 16 17 | 5 4 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 19 | 4 | 0 |  | 19 | 10 | 4 |
+| ONCFS - Office national de la chasse et de la faune sauvage | ETP |  | 1 575 1 585 | 52 52 | 46 46 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 1 584 | 70 | 55 |  | 1 545 | 74 | 65 |
+| ONEMA - Office national de l'eau et des milieux aquatiques | ETP |  | 876 856 | 2 1 | 2 1 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 877 | 5 | 5 |  | 870 | 5 | 5 |
+| Parcs nationaux | ETP |  | 808 855 | 41 41 | 32 31 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 871 | 68 | 50 |  | 858 | 68 | 50 |
+| Total ETP |  |  | 5 298 | 167 | 112 |  |  |  |  |  |  |  |  |
+| Total ETPT |  |  | 5 339 | 158 | 105 |  | 5 395 | 250 | 177 |  | 5 304 | 277 | 209 |
 <!-- /tableau -->
 
 <!-- p. 211 -->
@@ -10951,19 +10949,19 @@ Les subventions pour charges de service public sont destinées à 6 opérateurs 
 
 ### DE FILE
 
-<!-- tableau id=p322-t500 pages=322 -->
+<!-- tableau id=p322-t500 pages=322 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ADEME - Agence de l'environnement et de la maîtrise de l'énergie |  | 937 | 207 | 8 |  |  |  |  |  |  |  |  |
-| + |  | 936 | 209 | 4 | 0 | 926 | 240 | 23 | 0 | 907 | 240 | 23 |
-| GEODERIS - Groupement d’Intérêt Public INERIS/BRGM |  | 0 |  |  |  |  |  |  |  |  |  |  |
-| + |  | 0 | 0 | 0 |  |  |  |  |  |  |  |  |
-| INERIS - Institut national de l'environnement industriel et des risques |  | 561 | 49 | 17 |  |  |  |  |  |  |  |  |
-| + |  | 566 | 44 | 15 |  | 555 | 48 | 18 |  | 544 | 52 | 20 |
-| Total ETP |  | 1 498 | 256 | 25 |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 1 502 | 253 | 19 | 0 | 1 481 | 288 | 41 | 0 | 1 451 | 292 | 43 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ADEME - Agence de l'environnement et de la maîtrise de l'énergie | ETP |  | 937 | 207 | 8 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 936 | 209 | 4 | 0 | 926 | 240 | 23 | 0 | 907 | 240 | 23 |
+| GEODERIS - Groupement d’Intérêt Public INERIS/BRGM | ETP |  | 0 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 0 | 0 | 0 |  |  |  |  |  |  |  |  |
+| INERIS - Institut national de l'environnement industriel et des risques | ETP |  | 561 | 49 | 17 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 566 | 44 | 15 |  | 555 | 48 | 18 |  | 544 | 52 | 20 |
+| Total ETP |  |  | 1 498 | 256 | 25 |  |  |  |  |  |  |  |  |
+| Total ETPT |  |  | 1 502 | 253 | 19 | 0 | 1 481 | 288 | 41 | 0 | 1 451 | 292 | 43 |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
@@ -12475,21 +12473,19 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### DE FILE
 
-<!-- tableau id=p369-t426 pages=369 -->
+<!-- tableau id=p369-t426 pages=369 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ANDRA - Agence nationale pour la gestion des déchets radioactifs |  | 197 198 | 436 427 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 324 | 376 |  |  | 318 | 407 |  |
-| ANGDM - Agence nationale pour la garantie des droits des |  | 154 | 2 | 0 |  |  |  |  |  |  |  |  |
-| + |  | 156 | 2 | 0 |  | 153 | 2 |  |  | 148 | 2 |  |
-| mineurs |  |  |  |  |  |  |  |  |  |  |  |  |
-| CITEPA - Centre interprofessionnel technique |  | 19 | 6 |  |  |  |  |  |  |  |  |  |
-| + |  | 19 | 5 |  |  | 16 | 7 |  |  | 16 | 9 |  |
-| d'études de la pollution atmosphérique |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total ETP |  | 370 | 444 | 0 |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 373 | 434 | 0 |  | 493 | 385 |  |  | 482 | 418 |  |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ANDRA - Agence nationale pour la gestion des déchets radioactifs | ETP |  | 197 198 | 436 427 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 324 | 376 |  |  | 318 | 407 |  |
+| ANGDM - Agence nationale pour la garantie des droits des mineurs | ETP |  | 154 | 2 | 0 |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 156 | 2 | 0 |  | 153 | 2 |  |  | 148 | 2 |  |
+| CITEPA - Centre interprofessionnel technique d'études de la pollution atmosphérique | ETP |  | 19 | 6 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 19 | 5 |  |  | 16 | 7 |  |  | 16 | 9 |  |
+| Total ETP |  |  | 370 | 444 | 0 |  |  |  |  |  |  |  |  |
+| Total ETPT |  |  | 373 | 434 | 0 |  | 493 | 385 |  |  | 482 | 418 |  |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014.
@@ -15488,20 +15484,19 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### DE FILE
 
-<!-- tableau id=p444-t426 pages=444 -->
+<!-- tableau id=p444-t426 pages=444 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CEREMA - Centre d’études et d’expertise sur les risques, |  | 3 091 | 2 | 0 |  |  |  |  |  |  |  |  |
-| + | 2 | 3 091 | 2 | 0 | 2 | 3 152 | 4 |  | 2 | 3 024 | 10 | 0 |
-| l’environnement, la mobilité et l’aménagement |  |  |  |  |  |  |  |  |  |  |  |  |
-| ENPC - Ecole nationale des Ponts et Chaussées |  | 315 310 | 143 119 | 11 10 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 323 | 107 | 10 |  | 317 | 130 | 11 |
-| ENTPE - Ecole nationale des travaux publics de l'Etat |  | 168 167 | 33 32 | 0 0 |  |  |  |  |  |  |  |  |
-| + | 15 |  |  |  | 12 | 165 | 39 |  | 15 | 165 | 35 |  |
-| Total ETP |  | 3 574 | 178 | 11 |  |  |  |  |  |  |  |  |
-| Total ETPT | 17 | 3 568 | 153 | 10 | 14 | 3 640 | 150 | 10 | 17 | 3 506 | 175 | 11 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CEREMA - Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement | ETP |  | 3 091 | 2 | 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 2 | 3 091 | 2 | 0 | 2 | 3 152 | 4 |  | 2 | 3 024 | 10 | 0 |
+| ENPC - Ecole nationale des Ponts et Chaussées | ETP |  | 315 310 | 143 119 | 11 10 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 323 | 107 | 10 |  | 317 | 130 | 11 |
+| ENTPE - Ecole nationale des travaux publics de l'Etat | ETP |  | 168 167 | 33 32 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 15 |  |  |  | 12 | 165 | 39 |  | 15 | 165 | 35 |  |
+| Total ETP |  |  | 3 574 | 178 | 11 |  |  |  |  |  |  |  |  |
+| Total ETPT |  | 17 | 3 568 | 153 | 10 | 14 | 3 640 | 150 | 10 | 17 | 3 506 | 175 | 11 |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014.

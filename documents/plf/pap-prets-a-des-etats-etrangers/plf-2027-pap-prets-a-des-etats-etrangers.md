@@ -318,21 +318,21 @@ Le montant attendu en 2027 est de 0 €, la Grèce ayant remboursé en 2024 la t
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p015-t239 pages=15 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant | 600 000 000 | 600 000 000 |  | 600 000 000 | 600 000 000 |
-| + | 828 640 452 | 828 640 452 |  | 828 640 452 | 664 899 306 |
-| au développement du commerce extérieur de la |  |  |  |  |  |
-| › France |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 600 000 000 | 600 000 000 |  | 600 000 000 | 600 000 000 |
-| + | 828 640 452 | 828 640 452 |  | 828 640 452 | 664 899 306 |
-| 852 – Prêts à des États étrangers pour consolidation de dettes envers la France | 211 793 211 | 211 793 211 |  | 211 793 211 | 11 018 639 |
-| + | 211 793 211 | 211 793 211 |  | 211 793 211 | 11 018 639 |
-| › Autres dépenses (Hors titre 2) | 211 793 211 | 211 793 211 |  | 211 793 211 | 11 018 639 |
-| + | 211 793 211 | 211 793 211 |  | 211 793 211 | 11 018 639 |
-| 853 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 100 000 000 | 100 000 000 |  | 100 000 000 | 115 000 000 |
-| › Autres dépenses (Hors titre 2) | 100 000 000 | 100 000 000 |  | 100 000 000 | 115 000 000 |
+<!-- tableau id=p015-t239 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant | AE | 600 000 000 | 600 000 000 |  | 600 000 000 | 600 000 000 |
+| + | CP | 828 640 452 | 828 640 452 |  | 828 640 452 | 664 899 306 |
+| au développement du commerce extérieur de la |  |  |  |  |  |  |
+| › France |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 600 000 000 | 600 000 000 |  | 600 000 000 | 600 000 000 |
+| + | CP | 828 640 452 | 828 640 452 |  | 828 640 452 | 664 899 306 |
+| 852 – Prêts à des États étrangers pour consolidation de dettes envers la France | AE | 211 793 211 | 211 793 211 |  | 211 793 211 | 11 018 639 |
+| + | CP | 211 793 211 | 211 793 211 |  | 211 793 211 | 11 018 639 |
+| › Autres dépenses (Hors titre 2) | AE | 211 793 211 | 211 793 211 |  | 211 793 211 | 11 018 639 |
+| + | CP | 211 793 211 | 211 793 211 |  | 211 793 211 | 11 018 639 |
+| 853 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 115 000 000 |
+| › Autres dépenses (Hors titre 2) |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 115 000 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

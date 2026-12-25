@@ -235,18 +235,17 @@ Enfin, les avances sont accordées à titre principal pour couvrir des besoins d
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p010-t325 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t325 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme | Prévision | Exécution |
-| --- | --- | --- |
-| AE CP |  |  |
-| Cohésion sociale et territoriale | 750 | 647 |
-| + | 750 | 647 |
-| 828 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la Covid-19 | 750 | 647 |
-| + | 750 | 647 |
-| Total | 750 | 647 |
-| + | 750 | 647 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Cohésion sociale et territoriale | AE | 750 | 647 |
+| + | CP | 750 | 647 |
+| 828 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la Covid-19 | AE | 750 | 647 |
+| + | CP | 750 | 647 |
+| Total | AE | 750 | 647 |
+| + | CP | 750 | 647 |
 <!-- /tableau -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION

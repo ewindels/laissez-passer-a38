@@ -353,17 +353,17 @@ L’introduction d’un sous-indicateur relatif à la péréquation horizontale 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p016-t239 pages=16 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | 3 799 207 080 | 3 661 377 110 |  | 3 661 377 110 | 3 511 126 769 |
-| + | 3 746 208 204 | 3 608 378 234 |  | 3 608 378 234 | 3 675 597 351 |
-| › Autres dépenses (Hors titre 2) | 3 799 207 080 | 3 661 377 110 |  | 3 661 377 110 | 3 511 126 769 |
-| + | 3 746 208 204 | 3 608 378 234 |  | 3 608 378 234 | 3 675 597 351 |
-| 122 – Concours spécifiques et administration | 212 225 935 | 252 225 935 |  | 252 225 935 | 250 139 049 |
-| + | 314 420 098 | 354 420 098 |  | 354 420 098 | 256 304 827 |
-| › Autres dépenses (Hors titre 2) | 212 225 935 | 252 225 935 |  | 252 225 935 | 250 139 049 |
-| + | 314 420 098 | 354 420 098 |  | 354 420 098 | 256 304 827 |
+<!-- tableau id=p016-t239 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | AE | 3 799 207 080 | 3 661 377 110 |  | 3 661 377 110 | 3 511 126 769 |
+| + | CP | 3 746 208 204 | 3 608 378 234 |  | 3 608 378 234 | 3 675 597 351 |
+| › Autres dépenses (Hors titre 2) | AE | 3 799 207 080 | 3 661 377 110 |  | 3 661 377 110 | 3 511 126 769 |
+| + | CP | 3 746 208 204 | 3 608 378 234 |  | 3 608 378 234 | 3 675 597 351 |
+| 122 – Concours spécifiques et administration | AE | 212 225 935 | 252 225 935 |  | 252 225 935 | 250 139 049 |
+| + | CP | 314 420 098 | 354 420 098 |  | 354 420 098 | 256 304 827 |
+| › Autres dépenses (Hors titre 2) | AE | 212 225 935 | 252 225 935 |  | 252 225 935 | 250 139 049 |
+| + | CP | 314 420 098 | 354 420 098 |  | 354 420 098 | 256 304 827 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

@@ -3083,17 +3083,17 @@ Les redevances sont financées par le biais de crédits budgétaires depuis la l
 <!-- p. 89 -->
 <!-- entete-page: PLR 2015 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 89 -->
 
-<!-- tableau id=p089-t162 pages=89 -->
+<!-- tableau id=p089-t162 pages=89 lignes="Autorisations d’engagement|Crédits de paiement" -->
 En 2015, les crédits nécessaires à la couverture des loyers d’investissement se sont élevés à 2,2 M€ en CP. Les frais financiers et de fonctionnement ont été financés à hauteur de 3,2 M€ en AE et CP.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 57 | 62,2 |  |  |  |  |
-| + | 7,5 | 9,5 | 0,9 | 1,2 | 0,9 | 2,2 |
-| Fonctionnement | 5,1 | 5,1 | 2,3 | 2,4 | 2,4 | 2,4 |
-| + | 5,1 | 5,1 | 2,3 | 2,4 | 2,4 | 2,4 |
-| › Financement | 2,2 | 3,6 | 2,3 | 1,7 | 2,4 | 0,8 |
-| + | 2,2 | 3,6 | 2,3 | 1,7 | 2,4 | 0,8 |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 57 | 62,2 |  |  |  |  |
+| + | Crédits de paiement | 7,5 | 9,5 | 0,9 | 1,2 | 0,9 | 2,2 |
+| Fonctionnement | Autorisations d’engagement | 5,1 | 5,1 | 2,3 | 2,4 | 2,4 | 2,4 |
+| + | Crédits de paiement | 5,1 | 5,1 | 2,3 | 2,4 | 2,4 | 2,4 |
+| › Financement | Autorisations d’engagement | 2,2 | 3,6 | 2,3 | 1,7 | 2,4 | 0,8 |
+| + | Crédits de paiement | 2,2 | 3,6 | 2,3 | 1,7 | 2,4 | 0,8 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / UNIVERSITE DE PARIS-DIDEROT (PARIS VII)
@@ -3104,17 +3104,17 @@ Ce projet, qui vise à parachever l’implantation de l’université dans la ZA
 
 Les redevances sont financées par crédits budgétaires depuis la livraison du premier bâtiment, intervenue en novembre 2011, du second bâtiment en mai 2012 et des deux derniers en septembre 2012.
 
-<!-- tableau id=p089-t491 pages=89 -->
+<!-- tableau id=p089-t491 pages=89 lignes="Autorisations d’engagement|Crédits de paiement" -->
 En 2015, les crédits nécessaires à la couverture des loyers d’investissement se sont élevés 3,2 M€ en CP. Les frais financiers et de fonctionnement ont été financés à hauteur de 7,8 M€ en AE et CP.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 157,3 | 165,1 |  |  |  |  |
-| + | 7,7 | 13 | 3,6 | 4,2 | 3,7 | 3,2 |
-| Fonctionnement | 5,6 | 5,4 | 1,9 | 1,8 | 1,9 | 2,6 |
-| + | 5,6 | 5,4 | 1,9 | 1,8 | 1,9 | 2,6 |
-| Financement | 8,3 | 7,5 | 5,6 | 4,7 | 5,4 | 5,2 |
-| + | 8,3 | 7,5 | 5,6 | 4,7 | 5,4 | 5,2 |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 157,3 | 165,1 |  |  |  |  |
+| + | Crédits de paiement | 7,7 | 13 | 3,6 | 4,2 | 3,7 | 3,2 |
+| Fonctionnement | Autorisations d’engagement | 5,6 | 5,4 | 1,9 | 1,8 | 1,9 | 2,6 |
+| + | Crédits de paiement | 5,6 | 5,4 | 1,9 | 1,8 | 1,9 | 2,6 |
+| Financement | Autorisations d’engagement | 8,3 | 7,5 | 5,6 | 4,7 | 5,4 | 5,2 |
+| + | Crédits de paiement | 8,3 | 7,5 | 5,6 | 4,7 | 5,4 | 5,2 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / UNIVERSITE DE VERSAILLES-SAINT-QUENTIN
@@ -3128,17 +3128,17 @@ La livraison du bâtiment est intervenue fin juin 2012 impliquant le paiement de
 <!-- p. 90 -->
 <!-- entete-page: 90 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-<!-- tableau id=p090-t158 pages=90 -->
+<!-- tableau id=p090-t158 pages=90 lignes="Autorisations d’engagement|Crédits de paiement" -->
 En 2015, les crédits nécessaires à la couverture des loyers d’investissement se sont élevés 0,9 M€ en CP. Les frais financiers et de fonctionnement ont été financés à hauteur de 1,7 M€ en AE et CP.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 27 | 28,9 |  |  |  |  |
-| + | 1,7 | 1,7 | 1,2 | 1,2 | 1,2 | 0,9 |
-| Fonctionnement | 1,5 | 1,5 | 1 | 1 | 1 | 1 |
-| + | 1,5 | 1,5 | 1 | 1 | 1 | 1 |
-| › Financement | 1,8 | 1,4 | 0,9 | 0,9 | 0,9 | 0,7 |
-| + | 1,8 | 1,4 | 0,9 | 0,9 | 0,9 | 0,7 |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 27 | 28,9 |  |  |  |  |
+| + | Crédits de paiement | 1,7 | 1,7 | 1,2 | 1,2 | 1,2 | 0,9 |
+| Fonctionnement | Autorisations d’engagement | 1,5 | 1,5 | 1 | 1 | 1 | 1 |
+| + | Crédits de paiement | 1,5 | 1,5 | 1 | 1 | 1 | 1 |
+| › Financement | Autorisations d’engagement | 1,8 | 1,4 | 0,9 | 0,9 | 0,9 | 0,7 |
+| + | Crédits de paiement | 1,8 | 1,4 | 0,9 | 0,9 | 0,9 | 0,7 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / MUSEUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
@@ -3175,17 +3175,17 @@ Plusieurs phases de travaux sont prévues avec des mises en service s’étalant
 
 En 2015, outre les CP consommés au titre du 1er équipement mentionnés ci-dessus, les crédits nécessaires à la couverture des loyers d’investissement se sont élevés 2,3 M€ en CP. Les frais financiers et de fonctionnement ont été financés à hauteur de 3,8 M€ en AE et CP (0,8 M€ de fonctionnement et 3 M€ de financement).
 
-<!-- tableau id=p091-t234 pages=91 -->
+<!-- tableau id=p091-t234 pages=91 lignes="Autorisations d’engagement|Crédits de paiement" -->
 Une dotation complémentaire de 0,4 M€ en AE et CP a également été versée en 2015 pour couvrir des frais d’ingénierie.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 211,8 | 206,2 | 6 | 6,8 |  |  |
-| + | 0,4 | 4,2 | 3,5 | 3,1 | 5,1 | 5 |
-| Fonctionnement |  |  |  |  | 2,3 | 0,8 |
-| + |  |  |  |  | 2,3 | 0,8 |
-| › Financement |  |  |  |  | 2,4 | 3,4 |
-| + |  |  |  |  | 2,4 | 3,4 |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 211,8 | 206,2 | 6 | 6,8 |  |  |
+| + | Crédits de paiement | 0,4 | 4,2 | 3,5 | 3,1 | 5,1 | 5 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  | 2,3 | 0,8 |
+| + | Crédits de paiement |  |  |  |  | 2,3 | 0,8 |
+| › Financement | Autorisations d’engagement |  |  |  |  | 2,4 | 3,4 |
+| + | Crédits de paiement |  |  |  |  | 2,4 | 3,4 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / CAMPUS INNOVANT DE DIJON - UNIVERSITE DE BOURGOGNE
@@ -3200,15 +3200,15 @@ La mise à disposition de locaux, intervenue entre mai et juin 2015, implique le
 
 En 2015, les crédits nécessaires à la couverture des loyers d’investissement se sont élevés 0,3 M€ en CP. Les frais financiers et de fonctionnement ont été financés à hauteur de 0,8 M€ en AE et CP, en sus des crédits d'ingénierie mentionnés ci-dessus (0,1 M€).
 
-<!-- tableau id=p091-t620 pages=91 -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 24,6 | 24,6 |  |  |  |  |
-| + | 0,5 | 0,5 |  |  | 0,3 | 0,3 |
-| Fonctionnement |  |  |  |  | 0,5 | 0,1 |
-| + |  |  |  |  | 0,5 | 0,1 |
-| › Financement |  |  |  |  | 0,4 | 0,8 |
-| + |  |  |  |  | 0,4 | 0,8 |
+<!-- tableau id=p091-t620 pages=91 lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 24,6 | 24,6 |  |  |  |  |
+| + | Crédits de paiement | 0,5 | 0,5 |  |  | 0,3 | 0,3 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  | 0,5 | 0,1 |
+| + | Crédits de paiement |  |  |  |  | 0,5 | 0,1 |
+| › Financement | Autorisations d’engagement |  |  |  |  | 0,4 | 0,8 |
+| + | Crédits de paiement |  |  |  |  | 0,4 | 0,8 |
 <!-- /tableau -->
 
 <!-- p. 92 -->
@@ -3224,16 +3224,15 @@ Le montant global de l’investissement s’élève à 16 M€ HT dont 3 M€ pr
 
 Les frais de procédure engagés en 2012 ont été intégralement payés en 2013, soit 0,5 M€ en AE et CP.
 
-<!-- tableau id=p092-t326 pages=92 -->
+<!-- tableau id=p092-t326 pages=92 lignes="Autorisations d’engagement|Crédits de paiement" -->
 En 2015, un complément de crédits d’ingénierie a été mis en place à hauteur de 0,1 M€ en AE et CP.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 18 | 16,9 |  |  |  |  |
-| + | 0,5 | 0,5 |  |  |  |  |
-| Fonctionnement |  |  |  |  |  | 0,1 |
-| + |  |  |  |  |  | 0,1 |
-| Financement |  |  |  |  |  |  |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 18 | 16,9 |  |  |  |  |
+| + | Crédits de paiement | 0,5 | 0,5 |  |  |  |  |
+| Fonctionnement Financement | Autorisations d’engagement |  |  |  |  |  | 0,1 |
+| + | Crédits de paiement |  |  |  |  |  | 0,1 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / UNIVERSITE EUROPEENNE DE BRETAGNE (UEB C@AMPUS)
@@ -3244,17 +3243,17 @@ Le projet UEB C@mpus vise à permettre le partage, entre tous les établissement
 
 L’Etat ne finance sur le programme 150 que le volet immobilier du contrat. Le montant d’investissement correspondant s’élève à 36,1 M€. Ce montant augmenté du dédit a été couvert par une AE de 41,06 M€ ouverte en 2013. Les dépenses concernant les frais de procédure et d’ingénierie d’un montant initial de 1,8 M€ ont été complétés à hauteur de 0,2 M€ en 2014 et de 0,3 M€ en 2015.
 
-<!-- tableau id=p092-t669 pages=92 -->
+<!-- tableau id=p092-t669 pages=92 lignes="Autorisations d’engagement|Crédits de paiement" -->
 La mise à disposition de locaux interviendra au cours de l’année 2016.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 41,3 | 42,9 |  |  |  |  |
-| + | 1,8 | 1,8 |  |  |  |  |
-| Fonctionnement |  |  | 0,2 | 0,2 |  | 0,2 |
-| + |  |  | 0,2 | 0,2 |  | 0,2 |
-| › Financement |  |  |  |  | 0,1 | 0,1 |
-| + |  |  |  |  | 0,1 | 0,1 |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 41,3 | 42,9 |  |  |  |  |
+| + | Crédits de paiement | 1,8 | 1,8 |  |  |  |  |
+| Fonctionnement | Autorisations d’engagement |  |  | 0,2 | 0,2 |  | 0,2 |
+| + | Crédits de paiement |  |  | 0,2 | 0,2 |  | 0,2 |
+| › Financement | Autorisations d’engagement |  |  |  |  | 0,1 | 0,1 |
+| + | Crédits de paiement |  |  |  |  | 0,1 | 0,1 |
 <!-- /tableau -->
 
 <!-- p. 93 -->
@@ -3270,14 +3269,14 @@ Le projet s’accompagne d’une optimisation du patrimoine immobilier avec la p
 
 Le montant global de l’investissement s’élève à 53,2 M€ HT. Après prise en compte d’une subvention d’investissement de 12 M€ des collectivités territoriales et du dédit, la part à la charge de l’Etat a été couverte par une AE de 51,8 M€ ouverte en 2013. A cette AE s’ajoutent les frais de procédure, qui ont été engagés et payés en 2013 à hauteur de 1,3 M€.
 
-<!-- tableau id=p093-t344 pages=93 -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 56,3 | 53,1 |  |  |  |  |
-| + | 1,3 | 1,3 |  |  | 0,2 |  |
-| Fonctionnement |  |  |  |  |  |  |
-| › Financement |  |  |  |  | 0,1 |  |
-| + |  |  |  |  | 0,1 |  |
+<!-- tableau id=p093-t344 pages=93 lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 56,3 | 53,1 |  |  |  |  |
+| + | Crédits de paiement | 1,3 | 1,3 |  |  | 0,2 |  |
+| Fonctionnement |  |  |  |  |  |  |  |
+| › Financement | Autorisations d’engagement |  |  |  |  | 0,1 |  |
+| + | Crédits de paiement |  |  |  |  | 0,1 |  |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / CAMPUS LORRAIN - UFR "MIM"
@@ -13279,15 +13278,15 @@ La dépense intervenue en tant que subvention pour charges de service public (55
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p352-t534 pages=352 -->
+<!-- tableau id=p352-t534 pages=352 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CNES - Centre national d'études spatiales |  | 2 412 2 390 | 239 298 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 2 417 | 303 |  |  | 2 398 | 265 |  |
-| Total ETP Total ETPT |  | 2 412 2 390 | 239 298 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 2 417 | 303 |  |  | 2 398 | 265 |  |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CNES - Centre national d'études spatiales | ETP |  | 2 412 2 390 | 239 298 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 2 417 | 303 |  |  | 2 398 | 265 |  |
+| Total ETP Total ETPT | ETP |  | 2 412 2 390 | 239 298 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 2 417 | 303 |  |  | 2 398 | 265 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
@@ -17737,23 +17736,23 @@ L’écart constaté entre la LFI 2015 (229 522 973 €) et l’exécution 2015 
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p471-t185 pages=471 -->
+<!-- tableau id=p471-t185 pages=471 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ecoles des mines |  | 823 825 | 171 177 |  |  |  |  |  |  |  |  |  |
-| + | 951 |  |  |  | 966 | 829 | 195 |  | 953 | 829 | 160 | 4 |
-| GENES - Groupement des écoles nationales d’économie et statistique |  | 60 60 | 22 21 |  |  |  |  |  |  |  |  |  |
-|  | 242 |  |  |  | 282 | 60 | 27 | 0 | 241 | 60 | 25 |  |
-| Institut Mines-Télécom |  | 1 081 1 059 | 496 490 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  | 0 | 1 085 | 608 |  |  | 1 085 | 483 | 25 |
-| LNE - Laboratoire national de métrologie et d'essais |  | 290 292 | 477 473 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 290 | 484 |  |  | 288 | 474 | 11 |
-| SUPELEC - Ecole supérieure d'électricité |  | 314 300 | 68 76 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 299 | 84 |  |  | 650 | 235 |  |
-| Total ETP Total ETPT |  | 2 568 2 536 | 1 234 1 237 |  |  |  |  |  |  |  |  |  |
-|  | 1 193 |  |  |  | 1 248 | 2 563 | 1 398 | 0 | 1 194 | 2 912 | 1 377 | 40 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecoles des mines | ETP |  | 823 825 | 171 177 |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 951 |  |  |  | 966 | 829 | 195 |  | 953 | 829 | 160 | 4 |
+| GENES - Groupement des écoles nationales d’économie et statistique | ETP |  | 60 60 | 22 21 |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 242 |  |  |  | 282 | 60 | 27 | 0 | 241 | 60 | 25 |  |
+| Institut Mines-Télécom | ETP |  | 1 081 1 059 | 496 490 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  | 0 | 1 085 | 608 |  |  | 1 085 | 483 | 25 |
+| LNE - Laboratoire national de métrologie et d'essais | ETP |  | 290 292 | 477 473 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 290 | 484 |  |  | 288 | 474 | 11 |
+| SUPELEC - Ecole supérieure d'électricité | ETP |  | 314 300 | 68 76 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 299 | 84 |  |  | 650 | 235 |  |
+| Total ETP Total ETPT | ETP |  | 2 568 2 536 | 1 234 1 237 |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 1 193 |  |  |  | 1 248 | 2 563 | 1 398 | 0 | 1 194 | 2 912 | 1 377 | 40 |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.

@@ -291,25 +291,25 @@ Le plan « Notre IA » doit passer de l’expérimentation à une diffusion maî
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p016-t239 pages=16 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 348 – Performance et résilience des bâtiments de l'État et de ses opérateurs | 220 292 748 | 217 292 748 |  | 217 292 748 | 57 141 756 |
-| + | 203 671 667 | 200 671 667 |  | 200 671 667 | 237 026 648 |
-| › Autres dépenses (Hors titre 2) | 220 292 748 | 217 292 748 |  | 217 292 748 | 57 141 756 |
-| + | 203 671 667 | 200 671 667 |  | 200 671 667 | 237 026 648 |
-| 349 – Accès, qualité et transformation des services publics | 43 950 000 | 42 552 313 |  | 42 552 313 | 44 856 031 |
-| + | 39 950 000 | 38 552 313 |  | 38 552 313 | 52 519 031 |
-| › Dépenses de personnel (Titre 2) | 1 500 000 | 1 500 000 |  | 1 500 000 | 22 886 031 |
-| + | 1 500 000 | 1 500 000 |  | 1 500 000 | 22 886 031 |
-| › Autres dépenses (Hors titre 2) | 42 450 000 | 41 052 313 |  | 41 052 313 | 21 970 000 |
-| + | 38 450 000 | 37 052 313 |  | 37 052 313 | 29 633 000 |
-| 148 – Fonction publique | 226 511 084 | 224 511 084 |  | 224 511 084 | 225 146 712 |
-| + | 228 212 084 | 226 212 084 |  | 226 212 084 | 226 847 712 |
-| › Dépenses de personnel (Titre 2) | 290 000 | 290 000 |  | 290 000 | 290 000 |
-| + | 290 000 | 290 000 |  | 290 000 | 290 000 |
-| › Autres dépenses (Hors titre 2) | 226 221 084 | 224 221 084 |  | 224 221 084 | 224 856 712 |
-| + | 227 922 084 | 225 922 084 |  | 225 922 084 | 226 557 712 |
+<!-- tableau id=p016-t239 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 348 – Performance et résilience des bâtiments de l'État et de ses opérateurs | AE | 220 292 748 | 217 292 748 |  | 217 292 748 | 57 141 756 |
+| + | CP | 203 671 667 | 200 671 667 |  | 200 671 667 | 237 026 648 |
+| › Autres dépenses (Hors titre 2) | AE | 220 292 748 | 217 292 748 |  | 217 292 748 | 57 141 756 |
+| + | CP | 203 671 667 | 200 671 667 |  | 200 671 667 | 237 026 648 |
+| 349 – Accès, qualité et transformation des services publics | AE | 43 950 000 | 42 552 313 |  | 42 552 313 | 44 856 031 |
+| + | CP | 39 950 000 | 38 552 313 |  | 38 552 313 | 52 519 031 |
+| › Dépenses de personnel (Titre 2) | AE | 1 500 000 | 1 500 000 |  | 1 500 000 | 22 886 031 |
+| + | CP | 1 500 000 | 1 500 000 |  | 1 500 000 | 22 886 031 |
+| › Autres dépenses (Hors titre 2) | AE | 42 450 000 | 41 052 313 |  | 41 052 313 | 21 970 000 |
+| + | CP | 38 450 000 | 37 052 313 |  | 37 052 313 | 29 633 000 |
+| 148 – Fonction publique | AE | 226 511 084 | 224 511 084 |  | 224 511 084 | 225 146 712 |
+| + | CP | 228 212 084 | 226 212 084 |  | 226 212 084 | 226 847 712 |
+| › Dépenses de personnel (Titre 2) | AE | 290 000 | 290 000 |  | 290 000 | 290 000 |
+| + | CP | 290 000 | 290 000 |  | 290 000 | 290 000 |
+| › Autres dépenses (Hors titre 2) | AE | 226 221 084 | 224 221 084 |  | 224 221 084 | 224 856 712 |
+| + | CP | 227 922 084 | 225 922 084 |  | 225 922 084 | 226 557 712 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

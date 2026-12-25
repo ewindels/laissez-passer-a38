@@ -215,17 +215,17 @@ Conformément au décret n° 2017-1072 du 24 mai 2017, la garde des Sceaux, mini
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p010-t675 pages=10 unite="(en millions d’euros)" -->
+<!-- tableau id=p010-t675 pages=10 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Priorité / Action GPI AE CP | 2018 |
-| --- | --- |
-| Construire l’État de l’âge numérique | 328 |
-| + | 65 |
-| › Crédits d'investissement informatique pour la modernisation du ministère de la justice (Modernisation des administrations) | 328 |
-| + | 65 |
-| Total | 328 |
-| + | 65 |
+| Priorité / Action GPI |  | 2018 |
+| --- | --- | --- |
+| Construire l’État de l’âge numérique | AE | 328 |
+| + | CP | 65 |
+| › Crédits d'investissement informatique pour la modernisation du ministère de la justice (Modernisation des administrations) | AE | 328 |
+| + | CP | 65 |
+| Total | AE | 328 |
+| + | CP | 65 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -2064,17 +2064,17 @@ L’action sociale - hors Titre 2 - de la mission Justice est entièrement finan
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
-<!-- tableau id=p061-t207 pages=61 unite="(en millions d’euros)" -->
+<!-- tableau id=p061-t207 pages=61 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 889,5 | 0 | 0 | 0 | 0 | 0 | 889,5 |
-| + |  | 6,3 | 16,7 | 16,9 | 17,8 | 667,9 | 725,5 |
-| Fonctionnement |  | 5,7 | 22,4 | 24,5 | 25,2 | 858 | 935,8 |
-| + |  | 5,7 | 22,4 | 24,5 | 25,2 | 858 | 935,8 |
-| Financement |  | 12,7 | 34 | 33,8 | 32,9 | 529,4 | 642,8 |
-| + |  | 12,7 | 34 | 33,8 | 32,9 | 529,4 | 642,8 |
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 889,5 | 0 | 0 | 0 | 0 | 0 | 889,5 |
+| + | Crédits de paiement |  | 6,3 | 16,7 | 16,9 | 17,8 | 667,9 | 725,5 |
+| Fonctionnement | Autorisations d’engagement |  | 5,7 | 22,4 | 24,5 | 25,2 | 858 | 935,8 |
+| + | Crédits de paiement |  | 5,7 | 22,4 | 24,5 | 25,2 | 858 | 935,8 |
+| Financement | Autorisations d’engagement |  | 12,7 | 34 | 33,8 | 32,9 | 529,4 | 642,8 |
+| + | Crédits de paiement |  | 12,7 | 34 | 33,8 | 32,9 | 529,4 | 642,8 |
 <!-- /tableau -->
 
 La construction du futur palais de justice de Paris répond, d’une part, à l’éclatement actuel des services du tribunal de grande instance de Paris, dispersé sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Le bâtiment du futur Tribunal de Paris accueillera le tribunal de grande instance de Paris, le service du procureur financier à compétence nationale, le tribunal de police, les tribunaux d’instance parisiens et le tribunal des affaires de sécurité sociale.
@@ -2085,17 +2085,17 @@ S'agissant des coûts de fonctionnement et financement, l’échéancier de règ
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-<!-- tableau id=p061-t558 pages=61 unite="(en millions d’euros)" -->
+<!-- tableau id=p061-t558 pages=61 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 39,9 | 0 | 0 | 0 |  |  | 39,9 |
-| + | 0,8 | 0,6 | 0,7 | 0,7 | 0,7 | 32,4 | 36 |
-| Fonctionnement | 1,9 | 1,4 | 1,4 | 1,5 | 1,5 | 44,4 | 52,1 |
-| + | 1,9 | 1,4 | 1,4 | 1,5 | 1,5 | 44,4 | 52,1 |
-| Financement | 2,8 | 2 | 1,9 | 1,9 | 1,9 | 24 | 34,4 |
-| + | 2,8 | 2 | 1,9 | 1,9 | 1,9 | 24 | 34,4 |
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 39,9 | 0 | 0 | 0 |  |  | 39,9 |
+| + | Crédits de paiement | 0,8 | 0,6 | 0,7 | 0,7 | 0,7 | 32,4 | 36 |
+| Fonctionnement | Autorisations d’engagement | 1,9 | 1,4 | 1,4 | 1,5 | 1,5 | 44,4 | 52,1 |
+| + | Crédits de paiement | 1,9 | 1,4 | 1,4 | 1,5 | 1,5 | 44,4 | 52,1 |
+| Financement | Autorisations d’engagement | 2,8 | 2 | 1,9 | 1,9 | 1,9 | 24 | 34,4 |
+| + | Crédits de paiement | 2,8 | 2 | 1,9 | 1,9 | 1,9 | 24 | 34,4 |
 <!-- /tableau -->
 
 Construit sur la presqu'île de Caen, le nouveau palais de justice de Caen regroupe le tribunal de grande instance et le tribunal d’instance. Le scénario d'une construction neuve s'était révélé moins coûteux que celui d'une réhabilitation du palais Fontettte, bâtiment du 18è siècle qui abritait jusqu'alors le tribunal d'instance.
@@ -8247,15 +8247,15 @@ Coût détaillé par nature (en millions d’euros)
 
 Le ministère a acquis, sous la forme d'un crédit-bail immobilier ayant débuté en avril 2015, un nouveau bâtiment baptisé « Olympe de Gouges » dans le parc du Millénaire (Paris 19 e). Cette acquisition a permis la mise en œuvre du projet de regroupement des services centraux du ministère de la justice (secrétariat général, direction des services judiciaires, direction de l’administration pénitentiaire, direction de la protection judiciaire de la jeunesse) dans le parc du Millénaire à partir de septembre 2015, et la relocalisation des directions normatives (direction des affaires criminelles et des grâces, direction des affaires civiles et du sceau) sur le site historique de la place Vendôme.
 
-<!-- tableau id=p221-t331 pages=221 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| Financement | 207,9 | 0 | 0 | 0 | 0 | 7,6 | 215,5 |
-| + | 8,1 | 12,3 | 12,5 | 12,7 | 12,9 | 157 | 215,5 |
+<!-- tableau id=p221-t331 pages=221 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| Financement | Autorisations d’engagement | 207,9 | 0 | 0 | 0 | 0 | 7,6 | 215,5 |
+| + | Crédits de paiement | 8,1 | 12,3 | 12,5 | 12,7 | 12,9 | 157 | 215,5 |
 <!-- /tableau -->
 
 Le coût total d'acquisition du bâtiment est de 241,5 M€ et se décompose comme suit :

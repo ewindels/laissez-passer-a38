@@ -267,19 +267,19 @@ Or, pour différentes raisons, et notamment compte tenu de l’absence d’oblig
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p010-t403 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t403 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Cohésion sociale et territoriale | 2 726 | 2 585 |
-| + | 1 837 | 1 389 |
-| 103 Accompagnement des mutations économiques et développement de l'emploi | 1 695 | 1 608 |
-| + | 1 127 | 791 |
-| 102 Accès et retour à l'emploi | 1 030 | 977 |
-| + | 710 | 598 |
-| Total | 2 726 | 2 585 |
-| + | 1 837 | 1 389 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Cohésion sociale et territoriale | AE | 2 726 | 2 585 |
+| + | CP | 1 837 | 1 389 |
+| 103 Accompagnement des mutations économiques et développement de l'emploi | AE | 1 695 | 1 608 |
+| + | CP | 1 127 | 791 |
+| 102 Accès et retour à l'emploi | AE | 1 030 | 977 |
+| + | CP | 710 | 598 |
+| Total | AE | 2 726 | 2 585 |
+| + | CP | 1 837 | 1 389 |
 <!-- /tableau -->
 
 ##### Programme 102

@@ -353,22 +353,22 @@ En France, l’espérance de vie s’allonge régulièrement. Ces années suppl�
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p014-t239 pages=14 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 204 – Prévention, sécurité sanitaire et offre de soins | 229 499 664 | 219 499 664 |  | 219 499 664 | 210 471 256 |
-| + | 221 729 644 | 211 729 644 |  | 211 729 644 | 213 801 236 |
-| › Dépenses de personnel (Titre 2) | 700 000 | 700 000 |  | 700 000 | 700 000 |
-| + | 700 000 | 700 000 |  | 700 000 | 700 000 |
-| › Autres dépenses (Hors titre 2) | 228 799 664 | 218 799 664 |  | 218 799 664 | 209 771 256 |
-| + | 221 029 644 | 211 029 644 |  | 211 029 644 | 213 101 236 |
-| 183 – Protection maladie | 1 327 592 126 | 1 216 300 000 |  | 1 216 300 000 | 1 216 300 000 |
-| + | 1 327 592 126 | 1 216 300 000 |  | 1 216 300 000 | 1 216 300 000 |
-| › Autres dépenses (Hors titre 2) | 1 327 592 126 | 1 216 300 000 |  | 1 216 300 000 | 1 216 300 000 |
-| + | 1 327 592 126 | 1 216 300 000 |  | 1 216 300 000 | 1 216 300 000 |
-| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | 94 000 000 94 000 000 | 54 000 000 54 000 000 |  | 54 000 000 54 000 000 | 242 000 000 242 000 000 |
-| Autres dépenses (Hors titre 2) | 94 000 000 | 54 000 000 |  | 54 000 000 | 242 000 000 |
-| + | 94 000 000 | 54 000 000 |  | 54 000 000 | 242 000 000 |
+<!-- tableau id=p014-t239 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 204 – Prévention, sécurité sanitaire et offre de soins | AE | 229 499 664 | 219 499 664 |  | 219 499 664 | 210 471 256 |
+| + | CP | 221 729 644 | 211 729 644 |  | 211 729 644 | 213 801 236 |
+| › Dépenses de personnel (Titre 2) | AE | 700 000 | 700 000 |  | 700 000 | 700 000 |
+| + | CP | 700 000 | 700 000 |  | 700 000 | 700 000 |
+| › Autres dépenses (Hors titre 2) | AE | 228 799 664 | 218 799 664 |  | 218 799 664 | 209 771 256 |
+| + | CP | 221 029 644 | 211 029 644 |  | 211 029 644 | 213 101 236 |
+| 183 – Protection maladie | AE | 1 327 592 126 | 1 216 300 000 |  | 1 216 300 000 | 1 216 300 000 |
+| + | CP | 1 327 592 126 | 1 216 300 000 |  | 1 216 300 000 | 1 216 300 000 |
+| › Autres dépenses (Hors titre 2) | AE | 1 327 592 126 | 1 216 300 000 |  | 1 216 300 000 | 1 216 300 000 |
+| + | CP | 1 327 592 126 | 1 216 300 000 |  | 1 216 300 000 | 1 216 300 000 |
+| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) |  | 94 000 000 94 000 000 | 54 000 000 54 000 000 |  | 54 000 000 54 000 000 | 242 000 000 242 000 000 |
+| Autres dépenses (Hors titre 2) | AE | 94 000 000 | 54 000 000 |  | 54 000 000 | 242 000 000 |
+| + | CP | 94 000 000 | 54 000 000 |  | 54 000 000 | 242 000 000 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

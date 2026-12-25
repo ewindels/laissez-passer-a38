@@ -525,27 +525,27 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p020-t169 pages=20 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 102 – Accès et retour à l'emploi | 3 877 624 575 | 7 536 866 323 |  | 7 536 866 323 | 7 773 609 038 |
-| + | 3 882 946 246 | 7 543 175 317 |  | 7 543 175 317 | 7 208 705 543 |
-| › Autres dépenses (Hors titre 2) | 3 877 624 575 | 7 536 866 323 |  | 7 536 866 323 | 7 773 609 038 |
-| + | 3 882 946 246 | 7 543 175 317 |  | 7 543 175 317 | 7 208 705 543 |
-| 103 – Accompagnement des mutations économiques et développement de l'emploi | 6 928 628 722 | 14 544 906 927 |  | 14 544 906 927 | 11 721 830 930 |
-| + | 6 575 365 119 | 14 308 732 364 |  | 14 308 732 364 | 12 318 671 994 |
-| › Autres dépenses (Hors titre 2) | 6 928 628 722 | 14 544 906 927 |  | 14 544 906 927 | 11 721 830 930 |
-| + | 6 575 365 119 | 14 308 732 364 |  | 14 308 732 364 | 12 318 671 994 |
-| 111 – Amélioration de la qualité de l'emploi et des relations du travail | 184 617 840 | 184 617 840 |  | 184 617 840 | 44 232 043 |
-| + | 110 036 293 | 110 036 293 |  | 110 036 293 | 83 580 596 |
-| › Autres dépenses (Hors titre 2) | 184 617 840 | 184 617 840 |  | 184 617 840 | 44 232 043 |
-| + | 110 036 293 | 110 036 293 |  | 110 036 293 | 83 580 596 |
-| 155 – Soutien des ministères sociaux | 700 313 241 | 688 551 116 |  | 688 551 116 | 1 940 257 495 |
-| + | 699 040 576 | 687 278 451 |  | 687 278 451 | 2 022 029 266 |
-| › Dépenses de personnel (Titre 2) | 597 633 990 | 597 633 990 |  | 597 633 990 | 1 072 069 934 |
-| + | 597 633 990 | 597 633 990 |  | 597 633 990 | 1 072 069 934 |
-| › Autres dépenses (Hors titre 2) | 102 679 251 | 90 917 126 |  | 90 917 126 | 868 187 561 |
-| + | 101 406 586 | 89 644 461 |  | 89 644 461 | 949 959 332 |
+<!-- tableau id=p020-t169 pages=20 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 102 – Accès et retour à l'emploi | AE | 3 877 624 575 | 7 536 866 323 |  | 7 536 866 323 | 7 773 609 038 |
+| + | CP | 3 882 946 246 | 7 543 175 317 |  | 7 543 175 317 | 7 208 705 543 |
+| › Autres dépenses (Hors titre 2) | AE | 3 877 624 575 | 7 536 866 323 |  | 7 536 866 323 | 7 773 609 038 |
+| + | CP | 3 882 946 246 | 7 543 175 317 |  | 7 543 175 317 | 7 208 705 543 |
+| 103 – Accompagnement des mutations économiques et développement de l'emploi | AE | 6 928 628 722 | 14 544 906 927 |  | 14 544 906 927 | 11 721 830 930 |
+| + | CP | 6 575 365 119 | 14 308 732 364 |  | 14 308 732 364 | 12 318 671 994 |
+| › Autres dépenses (Hors titre 2) | AE | 6 928 628 722 | 14 544 906 927 |  | 14 544 906 927 | 11 721 830 930 |
+| + | CP | 6 575 365 119 | 14 308 732 364 |  | 14 308 732 364 | 12 318 671 994 |
+| 111 – Amélioration de la qualité de l'emploi et des relations du travail | AE | 184 617 840 | 184 617 840 |  | 184 617 840 | 44 232 043 |
+| + | CP | 110 036 293 | 110 036 293 |  | 110 036 293 | 83 580 596 |
+| › Autres dépenses (Hors titre 2) | AE | 184 617 840 | 184 617 840 |  | 184 617 840 | 44 232 043 |
+| + | CP | 110 036 293 | 110 036 293 |  | 110 036 293 | 83 580 596 |
+| 155 – Soutien des ministères sociaux | AE | 700 313 241 | 688 551 116 |  | 688 551 116 | 1 940 257 495 |
+| + | CP | 699 040 576 | 687 278 451 |  | 687 278 451 | 2 022 029 266 |
+| › Dépenses de personnel (Titre 2) | AE | 597 633 990 | 597 633 990 |  | 597 633 990 | 1 072 069 934 |
+| + | CP | 597 633 990 | 597 633 990 |  | 597 633 990 | 1 072 069 934 |
+| › Autres dépenses (Hors titre 2) | AE | 102 679 251 | 90 917 126 |  | 90 917 126 | 868 187 561 |
+| + | CP | 101 406 586 | 89 644 461 |  | 89 644 461 | 949 959 332 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME
@@ -6302,49 +6302,45 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p185-t136 pages=185 -->
+<!-- tableau id=p185-t136 pages=185 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2024 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| PLF 2025 |  |  |  |  |  |  |
-| 01 – Soutien au plan d'investissement dans les compétences | 0 | 10 640 000 | 0 | 0 | 10 640 000 | 0 |
-| + | 0 | 10 200 000 | 0 | 0 | 10 200 000 | 0 |
-| 07 – Fonds social européen - Assistance technique | 0 | 0 | 0 | 0 | 0 | 11 992 000 |
-| + | 0 | 0 | 0 | 0 | 0 | 12 200 000 |
-| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation | 198 560 617 | 0 | 0 | 0 | 198 560 617 | 0 |
-| + | 201 214 756 | 0 | 0 | 0 | 201 214 756 | 0 |
-| professionnelle |  |  |  |  |  |  |
-| 21 – Personnels mettant en œuvre les politiques sociales et de la santé | 311 763 291 | 0 | 0 | 0 | 311 763 291 | 0 |
-| + | 322 244 477 | 0 | 0 | 0 | 322 244 477 | 0 |
-| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité | 362 623 077 | 0 | 0 | 0 | 362 623 077 | 0 |
-| + | 370 534 972 | 0 | 0 | 0 | 370 534 972 | 0 |
-| de l'emploi et des relations du travail |  |  |  |  |  |  |
-| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes | 15 080 870 | 0 | 0 | 0 | 15 080 870 | 0 |
-| + | 16 086 344 | 0 | 0 | 0 | 16 086 344 | 0 |
-| et les hommes |  |  |  |  |  |  |
-| 24 – Personnels transversaux et de soutien | 160 229 332 | 0 | 0 | 0 | 160 229 332 | 0 |
-| + | 161 989 385 | 0 | 0 | 0 | 161 989 385 | 0 |
-| 31 – Affaires immobilières | 0 | 65 545 789 | 35 694 737 | 0 | 101 240 526 | 0 |
-| + | 0 | 50 976 985 | 66 023 015 | 0 | 117 000 000 | 0 |
-| 32 – Affaires européennes et internationales | 0 | 289 956 | 0 | 3 793 280 | 4 083 236 | 0 |
-| + | 0 | 230 000 | 0 | 3 250 000 | 3 480 000 | 0 |
-| 33 – Financement des agences régionales de santé | 0 | 630 220 316 | 0 | 0 | 630 220 316 | 0 |
-| + | 0 | 623 000 000 | 0 | 0 | 623 000 000 | 0 |
-| 34 – Politique des ressources humaines | 0 | 54 541 175 | 0 | 0 | 54 541 175 | 0 |
-| + | 0 | 49 339 213 | 0 | 0 | 49 339 213 | 0 |
-| 35 – Fonctionnement des services | 0 | 17 429 252 | 0 | 0 | 17 429 252 | 0 |
-| + | 0 | 16 193 281 | 0 | 0 | 16 193 281 | 0 |
-| 36 – Systèmes d'information | 0 | 105 896 478 | 0 | 0 | 105 896 478 | 0 |
-| + | 0 | 91 958 814 | 0 | 0 | 91 958 814 | 0 |
-| 37 – Communication | 0 | 22 927 857 | 0 | 0 | 22 927 857 | 0 |
-| + | 0 | 18 730 000 | 0 | 0 | 18 730 000 | 0 |
-| 38 – Etudes, statistiques, évaluation et recherche | 0 | 19 493 483 | 0 | 0 | 19 493 483 | 0 |
-| + | 0 | 20 058 024 | 0 | 0 | 20 058 024 | 0 |
-| 39 – Formations à des métiers de la santé et du soin | 0 | 38 963 000 | 0 | 0 | 38 963 000 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| Totaux | 1 048 257 187 | 965 947 306 | 35 694 737 | 3 793 280 | 2 053 692 510 | 11 992 000 |
-| + | 1 072 069 934 | 880 686 317 | 66 023 015 | 3 250 000 | 2 022 029 266 | 12 200 000 |
+| Action / Sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien au plan d'investissement dans les compétences | LFI 2024 | 0 | 10 640 000 | 0 | 0 | 10 640 000 | 0 |
+| + | PLF 2025 | 0 | 10 200 000 | 0 | 0 | 10 200 000 | 0 |
+| 07 – Fonds social européen - Assistance technique | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 11 992 000 |
+| + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 12 200 000 |
+| 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation professionnelle | LFI 2024 | 198 560 617 | 0 | 0 | 0 | 198 560 617 | 0 |
+| + | PLF 2025 | 201 214 756 | 0 | 0 | 0 | 201 214 756 | 0 |
+| 21 – Personnels mettant en œuvre les politiques sociales et de la santé | LFI 2024 | 311 763 291 | 0 | 0 | 0 | 311 763 291 | 0 |
+| + | PLF 2025 | 322 244 477 | 0 | 0 | 0 | 322 244 477 | 0 |
+| 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | LFI 2024 | 362 623 077 | 0 | 0 | 0 | 362 623 077 | 0 |
+| + | PLF 2025 | 370 534 972 | 0 | 0 | 0 | 370 534 972 | 0 |
+| 23 – Personnels mettant en œuvre les politiques de l'égalité entre les femmes et les hommes | LFI 2024 | 15 080 870 | 0 | 0 | 0 | 15 080 870 | 0 |
+| + | PLF 2025 | 16 086 344 | 0 | 0 | 0 | 16 086 344 | 0 |
+| 24 – Personnels transversaux et de soutien | LFI 2024 | 160 229 332 | 0 | 0 | 0 | 160 229 332 | 0 |
+| + | PLF 2025 | 161 989 385 | 0 | 0 | 0 | 161 989 385 | 0 |
+| 31 – Affaires immobilières | LFI 2024 | 0 | 65 545 789 | 35 694 737 | 0 | 101 240 526 | 0 |
+| + | PLF 2025 | 0 | 50 976 985 | 66 023 015 | 0 | 117 000 000 | 0 |
+| 32 – Affaires européennes et internationales | LFI 2024 | 0 | 289 956 | 0 | 3 793 280 | 4 083 236 | 0 |
+| + | PLF 2025 | 0 | 230 000 | 0 | 3 250 000 | 3 480 000 | 0 |
+| 33 – Financement des agences régionales de santé | LFI 2024 | 0 | 630 220 316 | 0 | 0 | 630 220 316 | 0 |
+| + | PLF 2025 | 0 | 623 000 000 | 0 | 0 | 623 000 000 | 0 |
+| 34 – Politique des ressources humaines | LFI 2024 | 0 | 54 541 175 | 0 | 0 | 54 541 175 | 0 |
+| + | PLF 2025 | 0 | 49 339 213 | 0 | 0 | 49 339 213 | 0 |
+| 35 – Fonctionnement des services | LFI 2024 | 0 | 17 429 252 | 0 | 0 | 17 429 252 | 0 |
+| + | PLF 2025 | 0 | 16 193 281 | 0 | 0 | 16 193 281 | 0 |
+| 36 – Systèmes d'information | LFI 2024 | 0 | 105 896 478 | 0 | 0 | 105 896 478 | 0 |
+| + | PLF 2025 | 0 | 91 958 814 | 0 | 0 | 91 958 814 | 0 |
+| 37 – Communication | LFI 2024 | 0 | 22 927 857 | 0 | 0 | 22 927 857 | 0 |
+| + | PLF 2025 | 0 | 18 730 000 | 0 | 0 | 18 730 000 | 0 |
+| 38 – Etudes, statistiques, évaluation et recherche | LFI 2024 | 0 | 19 493 483 | 0 | 0 | 19 493 483 | 0 |
+| + | PLF 2025 | 0 | 20 058 024 | 0 | 0 | 20 058 024 | 0 |
+| 39 – Formations à des métiers de la santé et du soin | LFI 2024 | 0 | 38 963 000 | 0 | 0 | 38 963 000 | 0 |
+| + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Totaux | LFI 2024 | 1 048 257 187 | 965 947 306 | 35 694 737 | 3 793 280 | 2 053 692 510 | 11 992 000 |
+| + | PLF 2025 | 1 072 069 934 | 880 686 317 | 66 023 015 | 3 250 000 | 2 022 029 266 | 12 200 000 |
 <!-- /tableau -->
 
 <!-- p. 186 -->

@@ -272,25 +272,25 @@ Pour 2027, les prévisions de dépenses inscrites dans le présent document budg
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p014-t239 pages=14 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 198 – Régimes sociaux et de retraite des transports terrestres | 4 122 679 786 | 4 185 882 889 |  | 4 185 882 889 | 3 856 323 110 |
-| + | 4 122 679 786 | 4 185 882 889 |  | 4 185 882 889 | 3 856 323 110 |
-| › Autres dépenses (Hors titre 2) | 4 122 679 786 | 4 185 882 889 |  | 4 185 882 889 | 3 856 323 110 |
-| + | 4 122 679 786 | 4 185 882 889 |  | 4 185 882 889 | 3 856 323 110 |
-| 197 – Régimes de retraite et de sécurité sociale des marins | 801 946 399 | 811 267 991 |  | 811 267 991 | 786 911 970 |
-| + | 801 946 399 | 811 267 991 |  | 811 267 991 | 786 911 970 |
-| › Autres dépenses (Hors titre 2) | 801 946 399 | 811 267 991 |  | 811 267 991 | 786 911 970 |
-| + | 801 946 399 | 811 267 991 |  | 811 267 991 | 786 911 970 |
-| 195 – Régimes de retraite des mines, de la SEITA, et divers | 1 059 391 129 | 1 070 727 204 |  | 1 070 727 204 | 998 980 968 |
-| + | 1 059 391 129 | 1 070 727 204 |  | 1 070 727 204 | 998 980 968 |
-| › Autres dépenses (Hors titre 2) | 1 059 391 129 | 1 070 727 204 |  | 1 070 727 204 | 998 980 968 |
-| + | 1 059 391 129 | 1 070 727 204 |  | 1 070 727 204 | 998 980 968 |
-| 196 – Compensation des exonérations relatives au taux de contribution employeur du CAS « Pensions » |  |  |  |  | 630 877 815 |
-| + |  |  |  |  | 630 877 815 |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 630 877 815 |
-| + |  |  |  |  | 630 877 815 |
+<!-- tableau id=p014-t239 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 198 – Régimes sociaux et de retraite des transports terrestres | AE | 4 122 679 786 | 4 185 882 889 |  | 4 185 882 889 | 3 856 323 110 |
+| + | CP | 4 122 679 786 | 4 185 882 889 |  | 4 185 882 889 | 3 856 323 110 |
+| › Autres dépenses (Hors titre 2) | AE | 4 122 679 786 | 4 185 882 889 |  | 4 185 882 889 | 3 856 323 110 |
+| + | CP | 4 122 679 786 | 4 185 882 889 |  | 4 185 882 889 | 3 856 323 110 |
+| 197 – Régimes de retraite et de sécurité sociale des marins | AE | 801 946 399 | 811 267 991 |  | 811 267 991 | 786 911 970 |
+| + | CP | 801 946 399 | 811 267 991 |  | 811 267 991 | 786 911 970 |
+| › Autres dépenses (Hors titre 2) | AE | 801 946 399 | 811 267 991 |  | 811 267 991 | 786 911 970 |
+| + | CP | 801 946 399 | 811 267 991 |  | 811 267 991 | 786 911 970 |
+| 195 – Régimes de retraite des mines, de la SEITA, et divers | AE | 1 059 391 129 | 1 070 727 204 |  | 1 070 727 204 | 998 980 968 |
+| + | CP | 1 059 391 129 | 1 070 727 204 |  | 1 070 727 204 | 998 980 968 |
+| › Autres dépenses (Hors titre 2) | AE | 1 059 391 129 | 1 070 727 204 |  | 1 070 727 204 | 998 980 968 |
+| + | CP | 1 059 391 129 | 1 070 727 204 |  | 1 070 727 204 | 998 980 968 |
+| 196 – Compensation des exonérations relatives au taux de contribution employeur du CAS « Pensions » | AE |  |  |  |  | 630 877 815 |
+| + | CP |  |  |  |  | 630 877 815 |
+| › Autres dépenses (Hors titre 2) | AE |  |  |  |  | 630 877 815 |
+| + | CP |  |  |  |  | 630 877 815 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

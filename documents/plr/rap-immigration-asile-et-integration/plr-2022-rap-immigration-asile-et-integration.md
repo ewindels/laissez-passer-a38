@@ -231,19 +231,19 @@ Concernant la lutte contre l’immigration irrégulière, le dispositif expérim
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p012-t519 pages=12 unite="(en millions d'euros)" -->
+<!-- tableau id=p012-t519 pages=12 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Indépendance et compétitivité | 0 | 10 |
-| + | 0 | 8 |
-| 104 Intégration et accès à la nationalité française | 0 | 7 |
-| + | 0 | 6 |
-| 303 Immigration et asile | 0 | 3 |
-| + | 0 | 2 |
-| Total | 0 | 10 |
-| + | 0 | 8 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Indépendance et compétitivité | AE | 0 | 10 |
+| + | CP | 0 | 8 |
+| 104 Intégration et accès à la nationalité française | AE | 0 | 7 |
+| + | CP | 0 | 6 |
+| 303 Immigration et asile | AE | 0 | 3 |
+| + | CP | 0 | 2 |
+| Total | AE | 0 | 10 |
+| + | CP | 0 | 8 |
 <!-- /tableau -->
 
 <!-- p. 13 -->

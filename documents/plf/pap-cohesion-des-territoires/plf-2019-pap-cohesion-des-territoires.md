@@ -231,17 +231,17 @@ Plafonds de la mission * (en millions d’euros)
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p011-t302 pages=11 unite="(en millions d’euros)" -->
+<!-- tableau id=p011-t302 pages=11 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Exécution au 30 juin 2018 | 2019 |
-| --- | --- | --- |
-| Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | 110 | 260 |
-| + | 55 | 260 |
-| › Rénovation thermique des logements (ANAH) (transition écologique et énergique) | 110 | 260 |
-| › (Accélérer la transition écologique) | 55 | 260 |
-| Total | 110 | 260 |
-| + | 55 | 260 |
+| Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
+| --- | --- | --- | --- |
+| Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | AE | 110 | 260 |
+| + | CP | 55 | 260 |
+| › Rénovation thermique des logements (ANAH) (transition écologique et énergique) |  | 110 | 260 |
+| › (Accélérer la transition écologique) |  | 55 | 260 |
+| Total | AE | 110 | 260 |
+| + | CP | 55 | 260 |
 <!-- /tableau -->
 
 Conformément à l’objectif présidentiel de faire disparaître les « passoires » thermiques des propriétaires les plus précaires en 10 ans, une partie du grand plan d’investissement sera mobilisée via l’Agence nationale de l’habitat (ANAH). 1,2 Md€ seront ainsi mobilisés sur la durée du quinquennat via le programme « Habiter Mieux » de l’Agence, afin de rénover les « passoires » thermiques occupées par des ménages modestes.

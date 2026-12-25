@@ -477,21 +477,21 @@ La cible fixée est une augmentation de 50 % de l’effort de R&D des lauréats 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p018-t239 pages=18 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 421 – Soutien des progrès de l'enseignement et de la recherche | 200 693 126 | 200 693 126 |  | 200 693 126 | 81 000 000 |
-| › Autres dépenses (Hors titre 2) | 200 693 126 | 200 693 126 |  | 200 693 126 | 81 000 000 |
-| 422 – Valorisation de la recherche | 32 161 600 | 32 161 600 |  | 32 161 600 | 25 200 000 |
-| › Autres dépenses (Hors titre 2) | 32 161 600 | 32 161 600 |  | 32 161 600 | 25 200 000 |
-| 423 – Accélération de la modernisation des entreprises | 136 660 000 | 136 660 000 |  | 136 660 000 |  |
-| › Autres dépenses (Hors titre 2) | 136 660 000 | 136 660 000 |  | 136 660 000 |  |
-| 424 – Financement des investissements stratégiques | 3 753 875 009 | 2 653 875 009 |  | 2 653 875 009 | 3 238 670 000 |
-| › Autres dépenses (Hors titre 2) | 3 753 875 009 | 2 653 875 009 |  | 2 653 875 009 | 3 238 670 000 |
-| 425 – Financement structurel des écosystèmes d'innovation | 450 000 000 | 450 000 000 |  | 450 000 000 |  |
-| + | 1 374 439 597 | 1 374 439 597 |  | 1 374 439 597 | 655 000 000 |
-| › Autres dépenses (Hors titre 2) | 450 000 000 | 450 000 000 |  | 450 000 000 |  |
-| + | 1 374 439 597 | 1 374 439 597 |  | 1 374 439 597 | 655 000 000 |
+<!-- tableau id=p018-t239 pages=18 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 421 – Soutien des progrès de l'enseignement et de la recherche |  | 200 693 126 | 200 693 126 |  | 200 693 126 | 81 000 000 |
+| › Autres dépenses (Hors titre 2) |  | 200 693 126 | 200 693 126 |  | 200 693 126 | 81 000 000 |
+| 422 – Valorisation de la recherche |  | 32 161 600 | 32 161 600 |  | 32 161 600 | 25 200 000 |
+| › Autres dépenses (Hors titre 2) |  | 32 161 600 | 32 161 600 |  | 32 161 600 | 25 200 000 |
+| 423 – Accélération de la modernisation des entreprises |  | 136 660 000 | 136 660 000 |  | 136 660 000 |  |
+| › Autres dépenses (Hors titre 2) |  | 136 660 000 | 136 660 000 |  | 136 660 000 |  |
+| 424 – Financement des investissements stratégiques |  | 3 753 875 009 | 2 653 875 009 |  | 2 653 875 009 | 3 238 670 000 |
+| › Autres dépenses (Hors titre 2) |  | 3 753 875 009 | 2 653 875 009 |  | 2 653 875 009 | 3 238 670 000 |
+| 425 – Financement structurel des écosystèmes d'innovation | AE | 450 000 000 | 450 000 000 |  | 450 000 000 |  |
+| + | CP | 1 374 439 597 | 1 374 439 597 |  | 1 374 439 597 | 655 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 450 000 000 | 450 000 000 |  | 450 000 000 |  |
+| + | CP | 1 374 439 597 | 1 374 439 597 |  | 1 374 439 597 | 655 000 000 |
 <!-- /tableau -->
 
 <!-- p. 19 -->

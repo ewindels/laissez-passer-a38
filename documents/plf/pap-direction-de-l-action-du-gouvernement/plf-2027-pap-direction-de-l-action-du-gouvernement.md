@@ -434,21 +434,21 @@ Modalités de calcul : Le délai d’application est la différence entre la dat
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p019-t239 pages=19 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 129 – Coordination du travail gouvernemental | 888 184 418 | 882 040 008 |  | 882 040 008 | 814 256 761 |
-| + | 918 455 523 | 912 311 113 |  | 912 311 113 | 826 556 672 |
-| › Dépenses de personnel (Titre 2) | 319 889 793 | 316 889 793 |  | 316 889 793 | 309 288 438 |
-| + | 319 889 793 | 316 889 793 |  | 316 889 793 | 309 288 438 |
-| › Autres dépenses (Hors titre 2) | 568 294 625 | 565 150 215 |  | 565 150 215 | 504 968 323 |
-| + | 598 565 730 | 595 421 320 |  | 595 421 320 | 517 268 234 |
-| 308 – Protection des droits et libertés | 140 123 333 | 138 723 333 |  | 138 723 333 | 138 446 803 |
-| + | 141 564 227 | 140 164 227 |  | 140 164 227 | 139 887 697 |
-| › Dépenses de personnel (Titre 2) | 70 496 998 | 69 996 998 |  | 69 996 998 | 70 662 168 |
-| + | 70 496 998 | 69 996 998 |  | 69 996 998 | 70 662 168 |
-| › Autres dépenses (Hors titre 2) | 69 626 335 | 68 726 335 |  | 68 726 335 | 67 784 635 |
-| + | 71 067 229 | 70 167 229 |  | 70 167 229 | 69 225 529 |
+<!-- tableau id=p019-t239 pages=19 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 129 – Coordination du travail gouvernemental | AE | 888 184 418 | 882 040 008 |  | 882 040 008 | 814 256 761 |
+| + | CP | 918 455 523 | 912 311 113 |  | 912 311 113 | 826 556 672 |
+| › Dépenses de personnel (Titre 2) | AE | 319 889 793 | 316 889 793 |  | 316 889 793 | 309 288 438 |
+| + | CP | 319 889 793 | 316 889 793 |  | 316 889 793 | 309 288 438 |
+| › Autres dépenses (Hors titre 2) | AE | 568 294 625 | 565 150 215 |  | 565 150 215 | 504 968 323 |
+| + | CP | 598 565 730 | 595 421 320 |  | 595 421 320 | 517 268 234 |
+| 308 – Protection des droits et libertés | AE | 140 123 333 | 138 723 333 |  | 138 723 333 | 138 446 803 |
+| + | CP | 141 564 227 | 140 164 227 |  | 140 164 227 | 139 887 697 |
+| › Dépenses de personnel (Titre 2) | AE | 70 496 998 | 69 996 998 |  | 69 996 998 | 70 662 168 |
+| + | CP | 70 496 998 | 69 996 998 |  | 69 996 998 | 70 662 168 |
+| › Autres dépenses (Hors titre 2) | AE | 69 626 335 | 68 726 335 |  | 68 726 335 | 67 784 635 |
+| + | CP | 71 067 229 | 70 167 229 |  | 70 167 229 | 69 225 529 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

@@ -243,23 +243,23 @@ Les crédits de paiements ont été ouverts au regard des prévisions de décais
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p011-t249 pages=11 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 362 – Écologie |  |  |  |  | 18 358 000 000 |
-| + |  |  |  |  | 6 585 975 000 |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 18 358 000 000 |
-| + |  |  |  |  | 6 585 975 000 |
-| 363 – Compétitivité |  |  |  |  | 6 003 599 491 |
-| + |  |  |  |  | 3 995 677 751 |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 6 003 599 491 |
-| + |  |  |  |  | 3 995 677 751 |
-| 364 – Cohésion |  |  |  |  | 11 997 240 758 |
-| + |  |  |  |  | 11 410 298 539 |
-| › Dépenses de personnel (Titre 2) |  |  |  |  | 43 034 861 |
-| + |  |  |  |  | 43 034 861 |
-| ›› Autres dépenses (Hors titre 2) |  |  |  |  | 11 954 205 897 |
-| + |  |  |  |  | 11 367 263 678 |
+<!-- tableau id=p011-t249 pages=11 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 362 – Écologie | AE |  |  |  |  | 18 358 000 000 |
+| + | CP |  |  |  |  | 6 585 975 000 |
+| › Autres dépenses (Hors titre 2) | AE |  |  |  |  | 18 358 000 000 |
+| + | CP |  |  |  |  | 6 585 975 000 |
+| 363 – Compétitivité | AE |  |  |  |  | 6 003 599 491 |
+| + | CP |  |  |  |  | 3 995 677 751 |
+| › Autres dépenses (Hors titre 2) | AE |  |  |  |  | 6 003 599 491 |
+| + | CP |  |  |  |  | 3 995 677 751 |
+| 364 – Cohésion | AE |  |  |  |  | 11 997 240 758 |
+| + | CP |  |  |  |  | 11 410 298 539 |
+| › Dépenses de personnel (Titre 2) | AE |  |  |  |  | 43 034 861 |
+| + | CP |  |  |  |  | 43 034 861 |
+| ›› Autres dépenses (Hors titre 2) | AE |  |  |  |  | 11 954 205 897 |
+| + | CP |  |  |  |  | 11 367 263 678 |
 <!-- /tableau -->
 
 <!-- p. 12 -->

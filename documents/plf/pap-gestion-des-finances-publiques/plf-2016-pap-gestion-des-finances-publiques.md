@@ -8236,17 +8236,17 @@ Le montant des subventions pour charges  de service public correspond à la subv
 
 ### DE FILE
 
-<!-- tableau id=p222-t464 pages=222 -->
+<!-- tableau id=p222-t464 pages=222 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ENA - Ecole nationale d'administration |  | 473 489 | 12 9 | 7 5 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 511 | 9 | 5 |  | 514 | 12 | 6 |
-| Instituts régionaux d'administration |  | 751 744 |  |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 843 |  |  |  | 840 |  |  |
-| Total ETP |  | 1 224 | 12 | 7 |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 1 233 | 9 | 5 |  | 1 354 | 9 | 5 |  | 1 354 | 12 | 6 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ENA - Ecole nationale d'administration | ETP |  | 473 489 | 12 9 | 7 5 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 511 | 9 | 5 |  | 514 | 12 | 6 |
+| Instituts régionaux d'administration | ETP |  | 751 744 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 843 |  |  |  | 840 |  |  |
+| Total ETP |  |  | 1 224 | 12 | 7 |  |  |  |  |  |  |  |  |
+| Total ETPT |  |  | 1 233 | 9 | 5 |  | 1 354 | 9 | 5 |  | 1 354 | 12 | 6 |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.

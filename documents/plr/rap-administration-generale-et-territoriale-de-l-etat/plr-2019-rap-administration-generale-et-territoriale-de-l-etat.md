@@ -5022,34 +5022,34 @@ Les gains du projet en termes d’économies d’échelle, d’interopérabilit�
 
 ### MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT / CREDIT-BAIL IMMOBILIER POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-<!-- tableau id=p124-t208 pages=124 -->
+<!-- tableau id=p124-t208 pages=124 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT / CREDIT-BAIL IMMOBILIER POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 183 701 118 | 183 701 118 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 14 970 112 | 14 970 112 | 15 047 842 | 15 047 842 | 15 492 915 | 15 492 915 | 15 948 016 | 16 413 356 | 105 828 876 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 5 392 401 | 5 392 401 | 0 | 0 | 0 | 0 | 0 | 0 | 2 581 710 |
-| + | 1 029 888 | 1 029 888 | 1 272 158 | 1 272 158 | 1 153 485 | 1 153 485 | 1 031 312 | 905 558 | 2 581 710 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 183 701 118 | 183 701 118 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 14 970 112 | 14 970 112 | 15 047 842 | 15 047 842 | 15 492 915 | 15 492 915 | 15 948 016 | 16 413 356 | 105 828 876 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 5 392 401 | 5 392 401 | 0 | 0 | 0 | 0 | 0 | 0 | 2 581 710 |
+| + | CP | 1 029 888 | 1 029 888 | 1 272 158 | 1 272 158 | 1 153 485 | 1 153 485 | 1 031 312 | 905 558 | 2 581 710 |
 <!-- /tableau -->
 
 La direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006. Cette option d’achat a été levée le 30 décembre 2016 par le recours à un crédit-bail immobilier.
 
 ### MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT/CREDIT BAIL IMMOBILIER GARANCE
 
-<!-- tableau id=p124-t454 pages=124 -->
+<!-- tableau id=p124-t454 pages=124 lignes=AE|CP -->
 MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT/CREDIT BAIL IMMOBILIER GARANCE
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 140 960 155 | 140 960 155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 17 838 360 | 17 838 360 | 8 359 025 | 8 359 025 | 8 636 635 | 8 636 635 | 8 920 684 | 9 211 304 | 87 994 147 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 16 894 292 | 16 894 292 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 4 872 772 | 4 872 772 | 1 961 061 | 1 961 061 | 1 829 156 | 1 829 156 | 1 692 897 | 1 552 184 | 4 986 222 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 140 960 155 | 140 960 155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 17 838 360 | 17 838 360 | 8 359 025 | 8 359 025 | 8 636 635 | 8 636 635 | 8 920 684 | 9 211 304 | 87 994 147 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 16 894 292 | 16 894 292 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 4 872 772 | 4 872 772 | 1 961 061 | 1 961 061 | 1 829 156 | 1 829 156 | 1 692 897 | 1 552 184 | 4 986 222 |
 <!-- /tableau -->
 
 L’acquisition de l’immeuble « Le Garance » (Paris 20e), livré en 2015 et occupé par sept services du ministère de l’intérieur, fait l’objet d’un crédit-bail immobilier (CBI) signé en 2014
@@ -5059,17 +5059,17 @@ L’acquisition de l’immeuble « Le Garance » (Paris 20e), livré en 2015 e
 
 ### AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-<!-- tableau id=p125-t150 pages=125 -->
+<!-- tableau id=p125-t150 pages=125 lignes=AE|CP -->
 AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161 068 645 | 161 068 645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 16 411 149 | 16 411 149 | 3 098 983 | 3 098 983 | 3 233 291 | 3 233 291 | 3 356 488 | 3 519 162 | 131 449 572 |
-| Fonctionnement | 22 700 786 | 22 700 786 | 3 991 754 | 3 885 014 | 4 063 381 | 3 990 824 | 4 131 009 | 4 202 555 | 112 521 347 |
-| + | 22 700 786 | 22 700 786 | 3 991 754 | 3 885 014 | 4 063 381 | 3 990 824 | 4 131 009 | 4 202 555 | 112 521 347 |
-| Financement | 41 050 555 | 41 050 555 | 6 230 057 | 6 230 057 | 6 095 749 | 6 095 749 | 5 972 552 | 5 809 878 | 73 789 308 |
-| + | 41 050 555 | 41 050 555 | 6 230 057 | 6 230 057 | 6 095 749 | 6 095 749 | 5 972 552 | 5 809 878 | 73 789 308 |
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 161 068 645 | 161 068 645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 16 411 149 | 16 411 149 | 3 098 983 | 3 098 983 | 3 233 291 | 3 233 291 | 3 356 488 | 3 519 162 | 131 449 572 |
+| Fonctionnement | AE | 22 700 786 | 22 700 786 | 3 991 754 | 3 885 014 | 4 063 381 | 3 990 824 | 4 131 009 | 4 202 555 | 112 521 347 |
+| + | CP | 22 700 786 | 22 700 786 | 3 991 754 | 3 885 014 | 4 063 381 | 3 990 824 | 4 131 009 | 4 202 555 | 112 521 347 |
+| Financement | AE | 41 050 555 | 41 050 555 | 6 230 057 | 6 230 057 | 6 095 749 | 6 095 749 | 5 972 552 | 5 809 878 | 73 789 308 |
+| + | CP | 41 050 555 | 41 050 555 | 6 230 057 | 6 230 057 | 6 095 749 | 6 095 749 | 5 972 552 | 5 809 878 | 73 789 308 |
 <!-- /tableau -->
 
 Le ministère de la défense a signé, en 2008, une AOT-LOA pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA, portée par le programme 152 « Gendarmerie nationale », a été transférée en 2012 sur le programme 216 dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale.

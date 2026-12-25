@@ -1473,16 +1473,14 @@ Un versement complémentaire à destination du château et domaine de Fontainebl
 
 La construction du centre de conservation et de ressources du Musée des civilisations de l’Europe et de la Méditerranée (MuCEM), dédié au stockage et à l’étude des collections, a fait l’objet d’un partenariat public-privé (PPP) avec la société ICADE. Le versement des loyers a démarré en 2012 et durera 25 ans. Le montant du loyer prend en compte, sur l’ensemble de la période, le financement de l’investissement (35 M€), des frais financiers (27 M€) et du fonctionnement (34 M€), soit un coût total de 96 M€. Le projet du MuCEM est inscrit à l’action 1 « Patrimoine monumental » pour sa partie monument historique et à l’action 3 « Patrimoine des musées de France », pour sa partie principale, dont le centre de conservation et de ressources.
 
-<!-- tableau id=p049-t500 pages=49 unite="(en millions d’euros)" -->
-|  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  |  |  |  |  |  |  |  |
-| › Crédits de paiement |  |  |  |  |  |  |  |  |  |
-| › Investissement |  |  | 33 |  |  |  |  | 1 | 0 |
-| › Fonctionnement |  |  |  |  |  |  |  | 1 | 0 |
-| + |  |  |  |  |  |  |  | 1 | 0 |
-| › Financement |  |  |  |  |  |  |  | 1 | 0 |
-| + |  |  |  |  |  |  |  | 1 | 0 |
+<!-- tableau id=p049-t500 pages=49 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement |  |  |  | 33 |  |  |  |  | 1 | 0 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  |  |  |  | 1 | 0 |
+| + | Crédits de paiement |  |  |  |  |  |  |  | 1 | 0 |
+| Financement | Autorisations d’engagement |  |  |  |  |  |  |  | 1 | 0 |
+| + | Crédits de paiement |  |  |  |  |  |  |  | 1 | 0 |
 <!-- /tableau -->
 
 En 2012, les dépenses ont été les suivantes :

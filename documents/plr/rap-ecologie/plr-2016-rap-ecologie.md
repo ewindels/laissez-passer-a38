@@ -1973,15 +1973,15 @@ L’atteinte des performances par le futur titulaire s’apprécie par rapport a
 <!-- p. 63 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 63 -->
 
-<!-- tableau id=p063-t114 pages=63 -->
-| AE CP | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 216 000 000 | 216 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 36 000 000 | 35 991 583 | 6 000 000 | 5 550 055 | 6 000 000 | 5 633 284 | 6 081 919 | 6 446 998 | 154 931 670 |
-| Fonctionnement | 27 000 000 | 26 622 185 | 10 000 000 | 9 420 315 | 10 000 000 | 9 428 167 | 8 987 555 | 8 000 207 | 110 614 627 |
-| + | 27 000 000 | 26 622 185 | 10 000 000 | 9 420 315 | 10 000 000 | 9 428 167 | 8 987 555 | 8 000 207 | 110 614 627 |
-| Financement | 31 000 000 | 30 920 687 | 10 000 000 | 9 580 560 | 9 000 000 | 9 160 472 | 9 703 705 | 10 639 655 | 364 319 753 |
-| + | 31 000 000 | 30 920 687 | 10 000 000 | 9 580 560 | 9 000 000 | 9 160 472 | 9 703 705 | 10 639 655 | 364 319 753 |
+<!-- tableau id=p063-t114 pages=63 lignes=AE|CP -->
+|  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 216 000 000 | 216 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 36 000 000 | 35 991 583 | 6 000 000 | 5 550 055 | 6 000 000 | 5 633 284 | 6 081 919 | 6 446 998 | 154 931 670 |
+| Fonctionnement | AE | 27 000 000 | 26 622 185 | 10 000 000 | 9 420 315 | 10 000 000 | 9 428 167 | 8 987 555 | 8 000 207 | 110 614 627 |
+| + | CP | 27 000 000 | 26 622 185 | 10 000 000 | 9 420 315 | 10 000 000 | 9 428 167 | 8 987 555 | 8 000 207 | 110 614 627 |
+| Financement | AE | 31 000 000 | 30 920 687 | 10 000 000 | 9 580 560 | 9 000 000 | 9 160 472 | 9 703 705 | 10 639 655 | 364 319 753 |
+| + | CP | 31 000 000 | 30 920 687 | 10 000 000 | 9 580 560 | 9 000 000 | 9 160 472 | 9 703 705 | 10 639 655 | 364 319 753 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / ÉCOTAXE POIDS-LOURDS NATIONALE ET TAXE EXPÉRIMENTALE ALSACIENNE
@@ -2044,15 +2044,15 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 
 - faciliter l’exercice des missions de service public par l’exploitant.
 
-<!-- tableau id=p065-t312 pages=65 -->
-| AE CP | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 227 136 391 | 227 136 391 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 4 893 008 | 0 | 6 000 000 | 0 | 22 000 000 | 4 900 000 | 191 300 000 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 1 000 000 | 0 | 5 700 000 | 10 900 000 | 463 900 000 |
-| + | 0 | 0 | 0 | 0 | 1 000 000 | 0 | 5 700 000 | 10 900 000 | 463 900 000 |
-| Financement | 0 | 0 | 0 | 0 | 2 000 000 | 0 | 3 040 000 | 13 900 000 | 209 600 000 |
-| + | 0 | 0 | 0 | 0 | 2 000 000 | 0 | 3 040 000 | 13 900 000 | 209 600 000 |
+<!-- tableau id=p065-t312 pages=65 lignes=AE|CP -->
+|  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 227 136 391 | 227 136 391 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 4 893 008 | 0 | 6 000 000 | 0 | 22 000 000 | 4 900 000 | 191 300 000 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 1 000 000 | 0 | 5 700 000 | 10 900 000 | 463 900 000 |
+| + | CP | 0 | 0 | 0 | 0 | 1 000 000 | 0 | 5 700 000 | 10 900 000 | 463 900 000 |
+| Financement | AE | 0 | 0 | 0 | 0 | 2 000 000 | 0 | 3 040 000 | 13 900 000 | 209 600 000 |
+| + | CP | 0 | 0 | 0 | 0 | 2 000 000 | 0 | 3 040 000 | 13 900 000 | 209 600 000 |
 <!-- /tableau -->
 
 En raison de l’évolution favorable à l’État des indices permettant le calcul du montant indexé des concours publics, les dépenses pour 2015 et les années antérieures ont été inférieures aux prévisions. Aucun CP n’a ainsi été consommé, et le montant négatif correspondant est comptabilisé en soustraction de la somme totale prévisionnelle CP investissement État sur toute la durée du contrat. Les dépenses en 2016 ont été inférieures aux prévisions en raison d’une part de cette même évolution des indices, et d’autre part, du retard constaté dans la mise à disposition de la L2 Est ayant conduit à ne pas verser de redevance en 2016. Les montants dus au titulaire du contrat de partenariat au titre de l’investissement, du financement et pour partie du fonctionnement sur l’exercice 2016 ont ainsi été reportés sur l’exercice 2017.
@@ -19271,15 +19271,15 @@ Le partenaire retenu au terme de la procédure est composé de l’alliance de d
 *Cette date constitue la livraison du bâtiment, l’échéancier des paiements s’étalant jusqu’en 2033.
 <!-- /tableau -->
 
-<!-- tableau id=p495-t612 pages=495 -->
-| AE CP | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0 | 0 | 479 776 002 | 479 776 002 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 21 387 682 | 21 387 682 | 13 259 485 | 13 259 485 | 13 533 374 | 21 745 191 | 409 850 270 |
-| Fonctionnement | 0 | 0 | 3 681 047 | 3 681 047 | 2 394 634 | 2 394 634 | 2 418 580 | 2 442 766 | 42 684 951 |
-| + | 0 | 0 | 2 944 677 | 2 944 677 | 2 569 134 | 2 569 134 | 2 597 715 | 2 626 675 | 42 883 778 |
-| Financement | 0 | 0 | 40 682 448 | 40 682 448 | 0 | 0 | 0 | 0 | 48 157 734 |
-| + | 0 | 0 | 3 052 318 | 3 052 318 | 8 666 015 | 8 666 015 | 8 387 491 | 8 070 900 | 60 663 459 |
+<!-- tableau id=p495-t612 pages=495 lignes=AE|CP -->
+|  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 0 | 0 | 479 776 002 | 479 776 002 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 21 387 682 | 21 387 682 | 13 259 485 | 13 259 485 | 13 533 374 | 21 745 191 | 409 850 270 |
+| Fonctionnement | AE | 0 | 0 | 3 681 047 | 3 681 047 | 2 394 634 | 2 394 634 | 2 418 580 | 2 442 766 | 42 684 951 |
+| + | CP | 0 | 0 | 2 944 677 | 2 944 677 | 2 569 134 | 2 569 134 | 2 597 715 | 2 626 675 | 42 883 778 |
+| Financement | AE | 0 | 0 | 40 682 448 | 40 682 448 | 0 | 0 | 0 | 0 | 48 157 734 |
+| + | CP | 0 | 0 | 3 052 318 | 3 052 318 | 8 666 015 | 8 666 015 | 8 387 491 | 8 070 900 | 60 663 459 |
 <!-- /tableau -->
 
 <!-- p. 496 -->

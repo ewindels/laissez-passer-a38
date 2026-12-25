@@ -326,31 +326,31 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P1
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p012-t239 pages=12 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | 54 207 000 000 | 54 207 000 000 |  | 54 207 000 000 | 58 615 000 000 |
-| + | 54 207 000 000 | 54 207 000 000 |  | 54 207 000 000 | 58 615 000 000 |
-| › Autres dépenses (Hors titre 2) | 54 207 000 000 | 54 207 000 000 |  | 54 207 000 000 | 58 615 000 000 |
-| + | 54 207 000 000 | 54 207 000 000 |  | 54 207 000 000 | 58 615 000 000 |
-| 114 – Appels en garantie de l'État (crédits évaluatifs) | 985 272 597 | 985 272 597 |  | 985 272 597 | 790 362 961 |
-| + | 985 272 597 | 985 272 597 |  | 985 272 597 | 790 362 961 |
-| › Autres dépenses (Hors titre 2) | 985 272 597 | 985 272 597 |  | 985 272 597 | 790 362 961 |
-| + | 985 272 597 | 985 272 597 |  | 985 272 597 | 790 362 961 |
-| 145 – Épargne | 119 375 049 | 113 165 287 |  | 113 165 287 | 96 166 608 |
-| + | 119 375 049 | 113 165 287 |  | 113 165 287 | 96 166 608 |
-| › Autres dépenses (Hors titre 2) | 119 375 049 | 113 165 287 |  | 113 165 287 | 96 166 608 |
-| + | 119 375 049 | 113 165 287 |  | 113 165 287 | 96 166 608 |
-| 355 – Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) | 692 000 000 | 692 000 000 |  | 692 000 000 | 661 000 000 |
-| + | 692 000 000 | 692 000 000 |  | 692 000 000 | 661 000 000 |
-| › Autres dépenses (Hors titre 2) | 692 000 000 | 692 000 000 |  | 692 000 000 | 661 000 000 |
-| + | 692 000 000 | 692 000 000 |  | 692 000 000 | 661 000 000 |
-| 336 – Dotation du Mécanisme européen de stabilité |  |  |  |  | 37 460 000 |
-| + |  |  |  |  | 37 460 000 |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 37 460 000 |
-| + |  |  |  |  | 37 460 000 |
-| 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 181 036 599 | 171 619 269 |  | 171 619 269 | 178 679 630 |
-| › Autres dépenses (Hors titre 2) | 181 036 599 | 171 619 269 |  | 171 619 269 | 178 679 630 |
+<!-- tableau id=p012-t239 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | AE | 54 207 000 000 | 54 207 000 000 |  | 54 207 000 000 | 58 615 000 000 |
+| + | CP | 54 207 000 000 | 54 207 000 000 |  | 54 207 000 000 | 58 615 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 54 207 000 000 | 54 207 000 000 |  | 54 207 000 000 | 58 615 000 000 |
+| + | CP | 54 207 000 000 | 54 207 000 000 |  | 54 207 000 000 | 58 615 000 000 |
+| 114 – Appels en garantie de l'État (crédits évaluatifs) | AE | 985 272 597 | 985 272 597 |  | 985 272 597 | 790 362 961 |
+| + | CP | 985 272 597 | 985 272 597 |  | 985 272 597 | 790 362 961 |
+| › Autres dépenses (Hors titre 2) | AE | 985 272 597 | 985 272 597 |  | 985 272 597 | 790 362 961 |
+| + | CP | 985 272 597 | 985 272 597 |  | 985 272 597 | 790 362 961 |
+| 145 – Épargne | AE | 119 375 049 | 113 165 287 |  | 113 165 287 | 96 166 608 |
+| + | CP | 119 375 049 | 113 165 287 |  | 113 165 287 | 96 166 608 |
+| › Autres dépenses (Hors titre 2) | AE | 119 375 049 | 113 165 287 |  | 113 165 287 | 96 166 608 |
+| + | CP | 119 375 049 | 113 165 287 |  | 113 165 287 | 96 166 608 |
+| 355 – Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) | AE | 692 000 000 | 692 000 000 |  | 692 000 000 | 661 000 000 |
+| + | CP | 692 000 000 | 692 000 000 |  | 692 000 000 | 661 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 692 000 000 | 692 000 000 |  | 692 000 000 | 661 000 000 |
+| + | CP | 692 000 000 | 692 000 000 |  | 692 000 000 | 661 000 000 |
+| 336 – Dotation du Mécanisme européen de stabilité | AE |  |  |  |  | 37 460 000 |
+| + | CP |  |  |  |  | 37 460 000 |
+| › Autres dépenses (Hors titre 2) | AE |  |  |  |  | 37 460 000 |
+| + | CP |  |  |  |  | 37 460 000 |
+| 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque |  | 181 036 599 | 171 619 269 |  | 171 619 269 | 178 679 630 |
+| › Autres dépenses (Hors titre 2) |  | 181 036 599 | 171 619 269 |  | 171 619 269 | 178 679 630 |
 <!-- /tableau -->
 
 <!-- p. 13 -->

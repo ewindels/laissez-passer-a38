@@ -130,17 +130,17 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p010-t239 pages=10 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 551 – Provision relative aux rémunérations publiques | 350 000 000 | 350 000 000 |  | 350 000 000 | 60 000 000 |
-| + | 350 000 000 | 350 000 000 |  | 350 000 000 | 60 000 000 |
-| › Dépenses de personnel (Titre 2) | 350 000 000 | 350 000 000 |  | 350 000 000 | 60 000 000 |
-| + | 350 000 000 | 350 000 000 |  | 350 000 000 | 60 000 000 |
-| 552 – Dépenses accidentelles et imprévisibles | 425 000 000 | 425 000 000 |  | 425 000 000 | 425 000 000 |
-| + | 125 000 000 | 125 000 000 |  | 125 000 000 | 125 000 000 |
-| › Autres dépenses (Hors titre 2) | 425 000 000 | 425 000 000 |  | 425 000 000 | 425 000 000 |
-| + | 125 000 000 | 125 000 000 |  | 125 000 000 | 125 000 000 |
+<!-- tableau id=p010-t239 pages=10 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 551 – Provision relative aux rémunérations publiques | AE | 350 000 000 | 350 000 000 |  | 350 000 000 | 60 000 000 |
+| + | CP | 350 000 000 | 350 000 000 |  | 350 000 000 | 60 000 000 |
+| › Dépenses de personnel (Titre 2) | AE | 350 000 000 | 350 000 000 |  | 350 000 000 | 60 000 000 |
+| + | CP | 350 000 000 | 350 000 000 |  | 350 000 000 | 60 000 000 |
+| 552 – Dépenses accidentelles et imprévisibles | AE | 425 000 000 | 425 000 000 |  | 425 000 000 | 425 000 000 |
+| + | CP | 125 000 000 | 125 000 000 |  | 125 000 000 | 125 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 425 000 000 | 425 000 000 |  | 425 000 000 | 425 000 000 |
+| + | CP | 125 000 000 | 125 000 000 |  | 125 000 000 | 125 000 000 |
 <!-- /tableau -->
 
 <!-- p. 11 -->

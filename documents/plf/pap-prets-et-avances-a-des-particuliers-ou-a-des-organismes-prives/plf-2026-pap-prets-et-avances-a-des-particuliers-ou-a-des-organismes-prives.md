@@ -355,19 +355,19 @@ Les recettes correspondent :
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p015-t239 pages=15 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| › Autres dépenses (Hors titre 2) | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| 862 – Prêts pour le développement économique et social | 25 000 000 | 25 000 000 |  | 25 000 000 | 75 000 000 |
-| + | 25 000 000 | 25 000 000 |  | 25 000 000 | 75 000 000 |
-| › Autres dépenses (Hors titre 2) | 25 000 000 | 25 000 000 |  | 25 000 000 | 75 000 000 |
-| + | 25 000 000 | 25 000 000 |  | 25 000 000 | 75 000 000 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 225 500 000 | 225 500 000 |  | 225 500 000 | 150 000 000 |
-| › Autres dépenses (Hors titre 2) | 225 500 000 | 225 500 000 |  | 225 500 000 | 150 000 000 |
+<!-- tableau id=p015-t239 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | AE | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + | CP | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| › Autres dépenses (Hors titre 2) | AE | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + | CP | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| 862 – Prêts pour le développement économique et social | AE | 25 000 000 | 25 000 000 |  | 25 000 000 | 75 000 000 |
+| + | CP | 25 000 000 | 25 000 000 |  | 25 000 000 | 75 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 25 000 000 | 25 000 000 |  | 25 000 000 | 75 000 000 |
+| + | CP | 25 000 000 | 25 000 000 |  | 25 000 000 | 75 000 000 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  | 225 500 000 | 225 500 000 |  | 225 500 000 | 150 000 000 |
+| › Autres dépenses (Hors titre 2) |  | 225 500 000 | 225 500 000 |  | 225 500 000 | 150 000 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

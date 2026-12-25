@@ -257,17 +257,17 @@ Pour 2022, l'estimation de recettes est maintenue à 126 M€
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p014-t249 pages=14 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 775 – Développement et transfert en agriculture | 60 065 400 | 60 065 400 |  | 60 065 400 | 60 480 000 |
-| + | 60 065 400 | 60 065 400 |  | 60 065 400 | 60 480 000 |
-| › Autres dépenses (Hors titre 2) | 60 065 400 | 60 065 400 |  | 60 065 400 | 60 480 000 |
-| + | 60 065 400 | 60 065 400 |  | 60 065 400 | 60 480 000 |
-| 776 – Recherche appliquée et innovation en agriculture | 65 934 600 | 65 934 600 |  | 65 934 600 | 65 520 000 |
-| + | 65 934 600 | 65 934 600 |  | 65 934 600 | 65 520 000 |
-| › Autres dépenses (Hors titre 2) | 65 934 600 | 65 934 600 |  | 65 934 600 | 65 520 000 |
-| + | 65 934 600 | 65 934 600 |  | 65 934 600 | 65 520 000 |
+<!-- tableau id=p014-t249 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | AE | 60 065 400 | 60 065 400 |  | 60 065 400 | 60 480 000 |
+| + | CP | 60 065 400 | 60 065 400 |  | 60 065 400 | 60 480 000 |
+| › Autres dépenses (Hors titre 2) | AE | 60 065 400 | 60 065 400 |  | 60 065 400 | 60 480 000 |
+| + | CP | 60 065 400 | 60 065 400 |  | 60 065 400 | 60 480 000 |
+| 776 – Recherche appliquée et innovation en agriculture | AE | 65 934 600 | 65 934 600 |  | 65 934 600 | 65 520 000 |
+| + | CP | 65 934 600 | 65 934 600 |  | 65 934 600 | 65 520 000 |
+| › Autres dépenses (Hors titre 2) | AE | 65 934 600 | 65 934 600 |  | 65 934 600 | 65 520 000 |
+| + | CP | 65 934 600 | 65 934 600 |  | 65 934 600 | 65 520 000 |
 <!-- /tableau -->
 
 <!-- p. 15 -->

@@ -204,17 +204,17 @@ Enfin le ministère du travail s’inscrira pleinement dans le processus « Acti
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p011-t502 pages=11 unite="(en millions d’euros)" -->
+<!-- tableau id=p011-t502 pages=11 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Priorité / Action GPI AE CP | 2018 |
-| --- | --- |
-| Édifier une société de compétences | 1 516 |
-| + | 1 181 |
-| › Plan d'investissement dans les compétences (Formation et compétences) | 1 516 |
-| + | 1 181 |
-| Total | 1 516 |
-| + | 1 181 |
+| Priorité / Action GPI |  | 2018 |
+| --- | --- | --- |
+| Édifier une société de compétences | AE | 1 516 |
+| + | CP | 1 181 |
+| › Plan d'investissement dans les compétences (Formation et compétences) | AE | 1 516 |
+| + | CP | 1 181 |
+| Total | AE | 1 516 |
+| + | CP | 1 181 |
 <!-- /tableau -->
 
 La mission porte un plan d’investissement majeur pour accompagner la stratégie nationale des compétences, facteur de compétitivité de l’économie et de retour durable à l’emploi des personnes peu qualifiées. Le plan d’investissement en compétences financera, à hauteur d’environ 14,6 milliards d’euros (dont 13,8 Md€ engagés sur le champ de la mission « Travail et emploi » au titre des programmes 102 et 103) des actions visant à développer les compétences, notamment des demandeurs d’emploi de longue durée et des jeunes sans qualification, pour faciliter leur accès à l’emploi et favoriser une croissance créatrice d’emplois. Ce plan d’investissement dans les compétences sera d’une part axé sur la formation des demandeurs d’emploi faiblement qualifiés : 1 million d’actions de formations seront financées en leur direction sur la durée du quinquennat, auxquelles il faut ajouter 250 000 actions de formations ouvertes à distance (FOAD) ciblés spécifiquement sur le public faiblement qualifié. Le plan sera d’autre part axé sur la formation et l’accompagnement des jeunes décrocheurs pour 1 million de jeunes supplémentaires, à la fois par la montée en charge de la Garantie jeunes, par 470 000 actions de formation qui leur seront dédiées sur la durée du quinquennat, ainsi que par 330 000 actions de préparation aux dispositifs d’alternance de façon à maximiser l’efficacité de ces derniers.

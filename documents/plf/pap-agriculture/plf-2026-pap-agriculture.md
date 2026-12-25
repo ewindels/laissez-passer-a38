@@ -410,29 +410,29 @@ Indicateur 1.1 : Part des concours publics à l'agriculture au sein de l'excéde
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p016-t239 pages=16 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | 2 511 950 264 | 2 324 795 264 |  | 2 324 795 264 | 1 962 488 837 |
-| + | 2 458 472 665 | 2 261 317 665 |  | 2 261 317 665 | 2 056 447 002 |
-| › Autres dépenses (Hors titre 2) | 2 511 950 264 | 2 324 795 264 |  | 2 324 795 264 | 1 962 488 837 |
-| + | 2 458 472 665 | 2 261 317 665 |  | 2 261 317 665 | 2 056 447 002 |
-| 206 – Sécurité et qualité sanitaires de l'alimentation | 926 923 512 | 921 078 512 |  | 921 078 512 | 839 725 962 |
-| + | 860 481 527 | 854 636 527 |  | 854 636 527 | 838 604 272 |
-| › Dépenses de personnel (Titre 2) | 358 779 499 | 358 779 499 |  | 358 779 499 | 369 807 303 |
-| + | 358 779 499 | 358 779 499 |  | 358 779 499 | 369 807 303 |
-| › Autres dépenses (Hors titre 2) | 568 144 013 | 562 299 013 |  | 562 299 013 | 469 918 659 |
-| + | 501 702 028 | 495 857 028 |  | 495 857 028 | 468 796 969 |
-| 215 – Conduite et pilotage des politiques de l'agriculture | 732 254 065 | 715 254 065 |  | 715 254 065 | 647 230 656 |
-| + | 668 189 597 | 651 189 597 |  | 651 189 597 | 661 770 785 |
-| › Dépenses de personnel (Titre 2) | 575 250 295 | 575 250 295 |  | 575 250 295 | 571 180 877 |
-| + | 575 250 295 | 575 250 295 |  | 575 250 295 | 571 180 877 |
-| › Autres dépenses (Hors titre 2) | 157 003 770 | 140 003 770 |  | 140 003 770 | 76 049 779 |
-| + | 92 939 302 | 75 939 302 |  | 75 939 302 | 90 589 908 |
-| 381 – Allègements du coût du travail en agriculture (TODE-AG) | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
-| + | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
-| › Autres dépenses (Hors titre 2) | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
-| + | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
+<!-- tableau id=p016-t239 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | AE | 2 511 950 264 | 2 324 795 264 |  | 2 324 795 264 | 1 962 488 837 |
+| + | CP | 2 458 472 665 | 2 261 317 665 |  | 2 261 317 665 | 2 056 447 002 |
+| › Autres dépenses (Hors titre 2) | AE | 2 511 950 264 | 2 324 795 264 |  | 2 324 795 264 | 1 962 488 837 |
+| + | CP | 2 458 472 665 | 2 261 317 665 |  | 2 261 317 665 | 2 056 447 002 |
+| 206 – Sécurité et qualité sanitaires de l'alimentation | AE | 926 923 512 | 921 078 512 |  | 921 078 512 | 839 725 962 |
+| + | CP | 860 481 527 | 854 636 527 |  | 854 636 527 | 838 604 272 |
+| › Dépenses de personnel (Titre 2) | AE | 358 779 499 | 358 779 499 |  | 358 779 499 | 369 807 303 |
+| + | CP | 358 779 499 | 358 779 499 |  | 358 779 499 | 369 807 303 |
+| › Autres dépenses (Hors titre 2) | AE | 568 144 013 | 562 299 013 |  | 562 299 013 | 469 918 659 |
+| + | CP | 501 702 028 | 495 857 028 |  | 495 857 028 | 468 796 969 |
+| 215 – Conduite et pilotage des politiques de l'agriculture | AE | 732 254 065 | 715 254 065 |  | 715 254 065 | 647 230 656 |
+| + | CP | 668 189 597 | 651 189 597 |  | 651 189 597 | 661 770 785 |
+| › Dépenses de personnel (Titre 2) | AE | 575 250 295 | 575 250 295 |  | 575 250 295 | 571 180 877 |
+| + | CP | 575 250 295 | 575 250 295 |  | 575 250 295 | 571 180 877 |
+| › Autres dépenses (Hors titre 2) | AE | 157 003 770 | 140 003 770 |  | 140 003 770 | 76 049 779 |
+| + | CP | 92 939 302 | 75 939 302 |  | 75 939 302 | 90 589 908 |
+| 381 – Allègements du coût du travail en agriculture (TODE-AG) | AE | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
+| + | CP | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
+| + | CP | 448 500 000 | 448 500 000 |  | 448 500 000 | 449 000 000 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

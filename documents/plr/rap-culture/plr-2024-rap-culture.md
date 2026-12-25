@@ -2614,24 +2614,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p075-t151 pages=75 unite="(en milliers d'euros)" -->
+<!-- tableau id=p075-t151 pages=75 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Collections | 2 531 | 1 401 | 1 001 | 0 | 0 | 115 | 119 | 4 047 | 3 650 |
-| + | 2 267 | 633 | 664 | 0 | 0 | 21 | 53 | 2 921 | 2 984 |
-| Enseignement, services communs et | 999 | 961 | 795 | 0 | 0 | 0 | 0 | 1 960 | 1 793 |
-| + | 1 105 | 494 | 581 | 0 | 0 | 0 | 0 | 1 599 | 1 686 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 4 035 | 5 867 | 6 819 | 0 | 0 | 683 | 689 | 10 586 | 11 544 |
-| + | 4 162 | 5 516 | 6 017 | 0 | 0 | 540 | 494 | 10 218 | 10 673 |
-| Programmation / production culturelle | 2 843 | 2 588 | 2 663 | 0 | 0 | 15 | 15 | 5 446 | 5 521 |
-| + | 2 449 | 2 099 | 2 216 | 0 | 0 | 27 | 27 | 4 574 | 4 692 |
-| Publics | 660 | 5 826 | 3 806 | 0 | 0 | 0 | 8 | 6 486 | 4 474 |
-| + | 605 | 5 286 | 4 289 | 0 | 0 | 1 | 8 | 5 891 | 4 902 |
-| Total | 11 067 | 16 644 | 15 084 | 0 | 0 | 813 | 831 | 28 524 | 26 982 |
-| + | 10 588 | 14 027 | 13 767 | 0 | 0 | 589 | 582 | 25 203 | 24 936 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Collections | Budget initial | 2 531 | 1 401 | 1 001 | 0 | 0 | 115 | 119 | 4 047 | 3 650 |
+| + | Compte financier * | 2 267 | 633 | 664 | 0 | 0 | 21 | 53 | 2 921 | 2 984 |
+| Enseignement, services communs et pédagogiques | Budget initial | 999 | 961 | 795 | 0 | 0 | 0 | 0 | 1 960 | 1 793 |
+| + | Compte financier * | 1 105 | 494 | 581 | 0 | 0 | 0 | 0 | 1 599 | 1 686 |
+| Fonctions support | Budget initial | 4 035 | 5 867 | 6 819 | 0 | 0 | 683 | 689 | 10 586 | 11 544 |
+| + | Compte financier * | 4 162 | 5 516 | 6 017 | 0 | 0 | 540 | 494 | 10 218 | 10 673 |
+| Programmation / production culturelle | Budget initial | 2 843 | 2 588 | 2 663 | 0 | 0 | 15 | 15 | 5 446 | 5 521 |
+| + | Compte financier * | 2 449 | 2 099 | 2 216 | 0 | 0 | 27 | 27 | 4 574 | 4 692 |
+| Publics | Budget initial | 660 | 5 826 | 3 806 | 0 | 0 | 0 | 8 | 6 486 | 4 474 |
+| + | Compte financier * | 605 | 5 286 | 4 289 | 0 | 0 | 1 | 8 | 5 891 | 4 902 |
+| Total | Budget initial | 11 067 | 16 644 | 15 084 | 0 | 0 | 813 | 831 | 28 524 | 26 982 |
+| + | Compte financier * | 10 588 | 14 027 | 13 767 | 0 | 0 | 589 | 582 | 25 203 | 24 936 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -2972,21 +2971,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p082-t727 pages=82-83 unite="(en milliers d'euros)" -->
+<!-- tableau id=p082-t727 pages=82-83 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Connaissance du patrimoine et diffusion culturelle | 4 948 | 10 706 | 11 348 | 0 | 0 | 359 | 389 | 16 013 | 16 684 |
-| + | 5 005 | 11 567 | 11 532 | 0 | 0 | 177 | 284 | 16 749 | 16 821 |
-| Fonctions de soutien | 16 098 | 17 509 | 17 893 | 0 | 0 | 2 125 | 1 629 | 35 732 | 35 620 |
-| + | 15 867 | 17 952 | 16 513 | 0 | 0 | 2 427 | 2 122 | 36 247 | 34 502 |
-| Patrimoine | 12 817 | 22 642 | 25 953 | 0 | 0 | 49 753 | 63 751 | 85 213 | 102 521 |
-| + | 13 000 | 32 405 | 25 746 | 0 | 0 | 41 943 | 42 940 | 87 347 | 81 685 |
-| Publics | 63 158 | 20 501 | 21 323 | 0 | 0 | 7 444 | 8 469 | 91 102 | 92 949 |
-| + | 63 791 | 21 057 | 21 711 | 0 | 0 | 5 844 | 3 858 | 90 692 | 89 359 |
-| Total | 97 021 | 71 358 | 76 517 | 0 | 0 | 59 681 | 74 237 | 228 060 | 247 774 |
-| + | 97 663 | 82 981 | 75 502 | 0 | 0 | 50 391 | 49 203 | 231 035 | 222 368 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Connaissance du patrimoine et diffusion culturelle | Budget initial | 4 948 | 10 706 | 11 348 | 0 | 0 | 359 | 389 | 16 013 | 16 684 |
+| + | Compte financier * | 5 005 | 11 567 | 11 532 | 0 | 0 | 177 | 284 | 16 749 | 16 821 |
+| Fonctions de soutien | Budget initial | 16 098 | 17 509 | 17 893 | 0 | 0 | 2 125 | 1 629 | 35 732 | 35 620 |
+| + | Compte financier * | 15 867 | 17 952 | 16 513 | 0 | 0 | 2 427 | 2 122 | 36 247 | 34 502 |
+| Patrimoine | Budget initial | 12 817 | 22 642 | 25 953 | 0 | 0 | 49 753 | 63 751 | 85 213 | 102 521 |
+| + | Compte financier * | 13 000 | 32 405 | 25 746 | 0 | 0 | 41 943 | 42 940 | 87 347 | 81 685 |
+| Publics | Budget initial | 63 158 | 20 501 | 21 323 | 0 | 0 | 7 444 | 8 469 | 91 102 | 92 949 |
+| + | Compte financier * | 63 791 | 21 057 | 21 711 | 0 | 0 | 5 844 | 3 858 | 90 692 | 89 359 |
+| Total | Budget initial | 97 021 | 71 358 | 76 517 | 0 | 0 | 59 681 | 74 237 | 228 060 | 247 774 |
+| + | Compte financier * | 97 663 | 82 981 | 75 502 | 0 | 0 | 50 391 | 49 203 | 231 035 | 222 368 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -3244,23 +3243,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p089-t151 pages=89 unite="(en milliers d'euros)" -->
+<!-- tableau id=p089-t151 pages=89 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 12 890 | 52 781 | 32 838 | 0 | 0 | 15 000 | 26 245 | 80 670 | 71 972 |
-| + | 13 341 | 56 793 | 28 092 | 0 | 0 | 8 552 | 22 429 | 78 686 | 63 862 |
-| Collections/recherches | 12 639 | 2 253 | 3 049 | 0 | 0 | 2 958 | 2 958 | 17 850 | 18 646 |
-| + | 12 637 | 2 873 | 3 153 | 0 | 0 | 2 806 | 2 788 | 18 317 | 18 579 |
-| Programmation / production | 12 055 | 13 817 | 13 347 | 0 | 0 | 299 | 319 | 26 171 | 25 721 |
-| + | 12 315 | 13 127 | 12 453 | 0 | 0 | 210 | 153 | 25 652 | 24 920 |
-| Public | 16 465 | 4 382 | 4 396 | 0 | 0 | 0 | 0 | 20 847 | 20 861 |
-| + | 17 052 | 4 771 | 4 763 | 0 | 0 | 0 | 0 | 21 824 | 21 815 |
-| Support | 15 874 | 7 492 | 7 110 | 0 | 0 | 1 810 | 909 | 25 176 | 23 892 |
-| + | 15 788 | 7 634 | 7 388 | 0 | 0 | 2 008 | 1 094 | 25 430 | 24 270 |
-| Total | 69 922 | 80 724 | 60 739 | 0 | 0 | 20 068 | 30 432 | 170 713 | 161 093 |
-| + | 71 133 | 85 199 | 55 849 | 0 | 0 | 13 576 | 26 465 | 169 909 | 153 447 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 12 890 | 52 781 | 32 838 | 0 | 0 | 15 000 | 26 245 | 80 670 | 71 972 |
+| + | Compte financier * | 13 341 | 56 793 | 28 092 | 0 | 0 | 8 552 | 22 429 | 78 686 | 63 862 |
+| Collections/recherches | Budget initial | 12 639 | 2 253 | 3 049 | 0 | 0 | 2 958 | 2 958 | 17 850 | 18 646 |
+| + | Compte financier * | 12 637 | 2 873 | 3 153 | 0 | 0 | 2 806 | 2 788 | 18 317 | 18 579 |
+| Programmation / production | Budget initial | 12 055 | 13 817 | 13 347 | 0 | 0 | 299 | 319 | 26 171 | 25 721 |
+| + | Compte financier * | 12 315 | 13 127 | 12 453 | 0 | 0 | 210 | 153 | 25 652 | 24 920 |
+| Public | Budget initial | 16 465 | 4 382 | 4 396 | 0 | 0 | 0 | 0 | 20 847 | 20 861 |
+| + | Compte financier * | 17 052 | 4 771 | 4 763 | 0 | 0 | 0 | 0 | 21 824 | 21 815 |
+| Support | Budget initial | 15 874 | 7 492 | 7 110 | 0 | 0 | 1 810 | 909 | 25 176 | 23 892 |
+| + | Compte financier * | 15 788 | 7 634 | 7 388 | 0 | 0 | 2 008 | 1 094 | 25 430 | 24 270 |
+| Total | Budget initial | 69 922 | 80 724 | 60 739 | 0 | 0 | 20 068 | 30 432 | 170 713 | 161 093 |
+| + | Compte financier * | 71 133 | 85 199 | 55 849 | 0 | 0 | 13 576 | 26 465 | 169 909 | 153 447 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -3514,28 +3513,27 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p095-t424 pages=95 unite="(en milliers d'euros)" -->
+<!-- tableau id=p095-t424 pages=95 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 1 173 | 4 729 | 4 938 | 0 | 0 | 2 960 | 2 590 | 8 862 | 8 701 |
-| + | 1 152 | 4 328 | 4 405 | 0 | 0 | 1 867 | 2 327 | 7 347 | 7 884 |
-| Collections / Activités scientifiques et de | 6 777 | 2 785 | 2 520 | 0 | 0 | 1 708 | 1 708 | 11 269 | 11 004 |
-| + | 6 705 | 2 563 | 2 406 | 0 | 0 | 1 950 | 1 865 | 11 218 | 10 976 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Dépenses Communes | 0 | 1 350 | 14 967 | 0 | 0 | 250 | 250 | 1 600 | 15 217 |
-| + | 0 | 1 348 | 15 614 | 0 | 0 | 384 | 315 | 1 732 | 15 929 |
-| Echanges de marchandises | 0 | 1 505 | 1 505 | 0 | 0 | 0 | 0 | 1 505 | 1 505 |
-| + | 0 | 1 585 | 1 617 | 0 | 0 | 0 | 0 | 1 585 | 1 617 |
-| Fonctions supports | 5 747 | 4 196 | 4 315 | 0 | 0 | 1 210 | 1 185 | 11 153 | 11 247 |
-| + | 5 646 | 3 892 | 4 008 | 0 | 0 | 814 | 704 | 10 352 | 10 357 |
-| Programmation / | 2 755 | 6 456 | 6 257 | 0 | 0 | 599 | 620 | 9 810 | 9 633 |
-| Production culturelle | 2 707 | 6 279 | 6 066 | 0 | 0 | 773 | 786 | 9 759 | 9 559 |
-| Publics | 2 881 | 2 632 | 2 520 | 0 | 0 | 307 | 307 | 5 820 | 5 708 |
-| + | 2 830 | 2 534 | 2 444 | 0 | 0 | 125 | 96 | 5 490 | 5 371 |
-| Total | 19 334 | 23 653 | 37 022 | 0 | 0 | 7 033 | 6 660 | 50 020 | 63 015 |
-| + | 19 041 | 22 529 | 36 560 | 0 | 0 | 5 913 | 6 092 | 47 483 | 61 693 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 1 173 | 4 729 | 4 938 | 0 | 0 | 2 960 | 2 590 | 8 862 | 8 701 |
+| + | Compte financier * | 1 152 | 4 328 | 4 405 | 0 | 0 | 1 867 | 2 327 | 7 347 | 7 884 |
+| Collections / Activités scientifiques et de recherche | Budget initial | 6 777 | 2 785 | 2 520 | 0 | 0 | 1 708 | 1 708 | 11 269 | 11 004 |
+| + | Compte financier * | 6 705 | 2 563 | 2 406 | 0 | 0 | 1 950 | 1 865 | 11 218 | 10 976 |
+| Dépenses Communes | Budget initial | 0 | 1 350 | 14 967 | 0 | 0 | 250 | 250 | 1 600 | 15 217 |
+| + | Compte financier * | 0 | 1 348 | 15 614 | 0 | 0 | 384 | 315 | 1 732 | 15 929 |
+| Echanges de marchandises | Budget initial | 0 | 1 505 | 1 505 | 0 | 0 | 0 | 0 | 1 505 | 1 505 |
+| + | Compte financier * | 0 | 1 585 | 1 617 | 0 | 0 | 0 | 0 | 1 585 | 1 617 |
+| Fonctions supports | Budget initial | 5 747 | 4 196 | 4 315 | 0 | 0 | 1 210 | 1 185 | 11 153 | 11 247 |
+| + | Compte financier * | 5 646 | 3 892 | 4 008 | 0 | 0 | 814 | 704 | 10 352 | 10 357 |
+| Programmation / |  | 2 755 | 6 456 | 6 257 | 0 | 0 | 599 | 620 | 9 810 | 9 633 |
+| Production culturelle |  | 2 707 | 6 279 | 6 066 | 0 | 0 | 773 | 786 | 9 759 | 9 559 |
+| Publics | Budget initial | 2 881 | 2 632 | 2 520 | 0 | 0 | 307 | 307 | 5 820 | 5 708 |
+| + | Compte financier * | 2 830 | 2 534 | 2 444 | 0 | 0 | 125 | 96 | 5 490 | 5 371 |
+| Total | Budget initial | 19 334 | 23 653 | 37 022 | 0 | 0 | 7 033 | 6 660 | 50 020 | 63 015 |
+| + | Compte financier * | 19 041 | 22 529 | 36 560 | 0 | 0 | 5 913 | 6 092 | 47 483 | 61 693 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -3855,22 +3853,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p103-t164 pages=103 unite="(en milliers d'euros)" -->
+<!-- tableau id=p103-t164 pages=103 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Connaissance du patrimoine et diffusion | 2 005 | 13 572 | 14 394 | 0 | 0 | 528 | 388 | 16 105 | 16 787 |
-| + | 1 908 | 12 450 | 12 618 | 0 | 0 | 226 | 143 | 14 583 | 14 668 |
-| culturelle |  |  |  |  |  |  |  |  |  |
-| Fonctions de soutien | 11 275 | 10 862 | 11 635 | 0 | 0 | 2 252 | 2 262 | 24 388 | 25 172 |
-| + | 11 911 | 9 680 | 9 800 | 0 | 0 | 1 184 | 1 668 | 22 776 | 23 379 |
-| Patrimoines | 18 046 | 23 781 | 22 965 | 0 | 0 | 97 815 | 54 629 | 139 642 | 95 641 |
-| + | 17 826 | 21 514 | 20 286 | 0 | 0 | 86 888 | 48 815 | 126 228 | 86 927 |
-| Publics | 36 761 | 6 358 | 9 447 | 0 | 0 | 9 269 | 3 134 | 52 388 | 49 342 |
-| + | 36 469 | 5 697 | 8 195 | 0 | 0 | 1 089 | 1 023 | 43 255 | 45 688 |
-| Total | 68 088 | 54 572 | 58 441 | 0 | 0 | 109 864 | 60 413 | 232 524 | 186 942 |
-| + | 68 113 | 49 341 | 50 900 | 0 | 0 | 89 387 | 51 649 | 206 842 | 170 662 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Connaissance du patrimoine et diffusion culturelle | Budget initial | 2 005 | 13 572 | 14 394 | 0 | 0 | 528 | 388 | 16 105 | 16 787 |
+| + | Compte financier * | 1 908 | 12 450 | 12 618 | 0 | 0 | 226 | 143 | 14 583 | 14 668 |
+| Fonctions de soutien | Budget initial | 11 275 | 10 862 | 11 635 | 0 | 0 | 2 252 | 2 262 | 24 388 | 25 172 |
+| + | Compte financier * | 11 911 | 9 680 | 9 800 | 0 | 0 | 1 184 | 1 668 | 22 776 | 23 379 |
+| Patrimoines | Budget initial | 18 046 | 23 781 | 22 965 | 0 | 0 | 97 815 | 54 629 | 139 642 | 95 641 |
+| + | Compte financier * | 17 826 | 21 514 | 20 286 | 0 | 0 | 86 888 | 48 815 | 126 228 | 86 927 |
+| Publics | Budget initial | 36 761 | 6 358 | 9 447 | 0 | 0 | 9 269 | 3 134 | 52 388 | 49 342 |
+| + | Compte financier * | 36 469 | 5 697 | 8 195 | 0 | 0 | 1 089 | 1 023 | 43 255 | 45 688 |
+| Total | Budget initial | 68 088 | 54 572 | 58 441 | 0 | 0 | 109 864 | 60 413 | 232 524 | 186 942 |
+| + | Compte financier * | 68 113 | 49 341 | 50 900 | 0 | 0 | 89 387 | 51 649 | 206 842 | 170 662 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4097,20 +4094,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p108-t610 pages=108 unite="(en milliers d'euros)" -->
+<!-- tableau id=p108-t610 pages=108 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonction de soutien | 1 390 | 883 | 883 | 0 | 0 | 100 | 100 | 2 373 | 2 373 |
-| + | 1 306 | 832 | 846 | 0 | 0 | 39 | 36 | 2 177 | 2 187 |
-| Information du public et des donateurs et mise | 850 | 3 280 | 3 000 | 0 | 0 | 0 | 0 | 4 130 | 3 850 |
-| + | 771 | 1 924 | 2 633 | 0 | 0 | 0 | 0 | 2 695 | 3 404 |
-| en valeur du chantier et des savoir-faire |  |  |  |  |  |  |  |  |  |
-| Patrimoines | 1 500 | 4 590 | 6 640 | 0 | 0 | 82 407 | 170 637 | 88 497 | 178 777 |
-| + | 1 548 | 2 551 | 4 720 | 0 | 0 | 111 808 | 165 072 | 115 907 | 171 339 |
-| Total | 3 740 | 8 753 | 10 523 | 0 | 0 | 82 507 | 170 737 | 95 000 | 185 000 |
-| + | 3 625 | 5 306 | 8 199 | 0 | 0 | 111 847 | 165 107 | 120 778 | 176 931 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fonction de soutien | Budget initial | 1 390 | 883 | 883 | 0 | 0 | 100 | 100 | 2 373 | 2 373 |
+| + | Compte financier * | 1 306 | 832 | 846 | 0 | 0 | 39 | 36 | 2 177 | 2 187 |
+| Information du public et des donateurs et mise en valeur du chantier et des savoir-faire | Budget initial | 850 | 3 280 | 3 000 | 0 | 0 | 0 | 0 | 4 130 | 3 850 |
+| + | Compte financier * | 771 | 1 924 | 2 633 | 0 | 0 | 0 | 0 | 2 695 | 3 404 |
+| Patrimoines | Budget initial | 1 500 | 4 590 | 6 640 | 0 | 0 | 82 407 | 170 637 | 88 497 | 178 777 |
+| + | Compte financier * | 1 548 | 2 551 | 4 720 | 0 | 0 | 111 808 | 165 072 | 115 907 | 171 339 |
+| Total | Budget initial | 3 740 | 8 753 | 10 523 | 0 | 0 | 82 507 | 170 737 | 95 000 | 185 000 |
+| + | Compte financier * | 3 625 | 5 306 | 8 199 | 0 | 0 | 111 847 | 165 107 | 120 778 | 176 931 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4340,21 +4336,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p114-t404 pages=114 unite="(en milliers d'euros)" -->
+<!-- tableau id=p114-t404 pages=114 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Développement du site | 0 | 1 817 | 1 880 | 0 | 0 | 560 | 245 | 2 377 | 2 125 |
-| + | 0 | 1 864 | 1 722 | 0 | 0 | 80 | 58 | 1 945 | 1 780 |
-| Fonctions support | 1 647 | 1 914 | 1 940 | 0 | 0 | 56 | 65 | 3 617 | 3 652 |
-| + | 1 449 | 1 445 | 1 444 | 0 | 0 | 24 | 41 | 2 918 | 2 934 |
-| Gestion des ouvrages | 0 | 14 837 | 9 197 | 0 | 0 | 3 386 | 2 404 | 18 223 | 11 601 |
-| RCM et des installations d'accueil du public | 0 | 4 784 | 8 512 | 0 | 0 | 837 | 253 | 5 621 | 8 764 |
-| Sécurité et sûreté du site | 0 | 157 | 292 | 0 | 0 | 100 | 100 | 257 | 392 |
-| + | 0 | 23 | 144 | 0 | 0 | 4 | 16 | 27 | 160 |
-| Total | 1 647 | 18 724 | 13 308 | 0 | 0 | 4 102 | 2 814 | 24 473 | 17 769 |
-| + | 1 449 | 8 116 | 11 823 | 0 | 0 | 946 | 367 | 10 511 | 13 639 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Développement du site | Budget initial | 0 | 1 817 | 1 880 | 0 | 0 | 560 | 245 | 2 377 | 2 125 |
+| + | Compte financier * | 0 | 1 864 | 1 722 | 0 | 0 | 80 | 58 | 1 945 | 1 780 |
+| Fonctions support | Budget initial | 1 647 | 1 914 | 1 940 | 0 | 0 | 56 | 65 | 3 617 | 3 652 |
+| + | Compte financier * | 1 449 | 1 445 | 1 444 | 0 | 0 | 24 | 41 | 2 918 | 2 934 |
+| Gestion des ouvrages |  | 0 | 14 837 | 9 197 | 0 | 0 | 3 386 | 2 404 | 18 223 | 11 601 |
+| RCM et des installations d'accueil du public |  | 0 | 4 784 | 8 512 | 0 | 0 | 837 | 253 | 5 621 | 8 764 |
+| Sécurité et sûreté du site | Budget initial | 0 | 157 | 292 | 0 | 0 | 100 | 100 | 257 | 392 |
+| + | Compte financier * | 0 | 23 | 144 | 0 | 0 | 4 | 16 | 27 | 160 |
+| Total | Budget initial | 1 647 | 18 724 | 13 308 | 0 | 0 | 4 102 | 2 814 | 24 473 | 17 769 |
+| + | Compte financier * | 1 449 | 8 116 | 11 823 | 0 | 0 | 946 | 367 | 10 511 | 13 639 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4601,24 +4597,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p120-t424 pages=120 unite="(en milliers d'euros)" -->
+<!-- tableau id=p120-t424 pages=120 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments | 0 | 3 329 | 3 336 | 0 | 0 | 11 262 | 15 686 | 14 591 | 19 023 |
-| + | 0 | 2 933 | 2 793 | 0 | 0 | 11 073 | 13 932 | 14 006 | 16 725 |
-| Collections / activités scientifiques et de | 0 | 590 | 583 | 0 | 0 | 1 553 | 1 716 | 2 142 | 2 299 |
-| + | 0 | 616 | 581 | 0 | 0 | 1 432 | 1 643 | 2 048 | 2 224 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 697 | 1 517 | 1 511 | 0 | 0 | 155 | 211 | 2 369 | 2 420 |
-| + | 631 | 1 439 | 1 282 | 0 | 0 | 118 | 168 | 2 188 | 2 082 |
-| Programmation / | 0 | 1 759 | 1 173 | 0 | 0 | 0 | 0 | 1 759 | 1 173 |
-| Production culturelle | 0 | 1 643 | 1 067 | 0 | 0 | 0 | 0 | 1 643 | 1 067 |
-| Publics | 0 | 1 837 | 1 751 | 0 | 0 | 105 | 105 | 1 942 | 1 856 |
-| + | 0 | 1 669 | 1 691 | 0 | 0 | 0 | 25 | 1 669 | 1 716 |
-| Total | 697 | 9 031 | 8 354 | 0 | 0 | 13 075 | 17 719 | 22 803 | 26 771 |
-| + | 631 | 8 299 | 7 414 | 0 | 0 | 12 624 | 15 768 | 21 554 | 23 814 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments | Budget initial | 0 | 3 329 | 3 336 | 0 | 0 | 11 262 | 15 686 | 14 591 | 19 023 |
+| + | Compte financier * | 0 | 2 933 | 2 793 | 0 | 0 | 11 073 | 13 932 | 14 006 | 16 725 |
+| Collections / activités scientifiques et de recherche | Budget initial | 0 | 590 | 583 | 0 | 0 | 1 553 | 1 716 | 2 142 | 2 299 |
+| + | Compte financier * | 0 | 616 | 581 | 0 | 0 | 1 432 | 1 643 | 2 048 | 2 224 |
+| Fonctions supports | Budget initial | 697 | 1 517 | 1 511 | 0 | 0 | 155 | 211 | 2 369 | 2 420 |
+| + | Compte financier * | 631 | 1 439 | 1 282 | 0 | 0 | 118 | 168 | 2 188 | 2 082 |
+| Programmation / |  | 0 | 1 759 | 1 173 | 0 | 0 | 0 | 0 | 1 759 | 1 173 |
+| Production culturelle |  | 0 | 1 643 | 1 067 | 0 | 0 | 0 | 0 | 1 643 | 1 067 |
+| Publics | Budget initial | 0 | 1 837 | 1 751 | 0 | 0 | 105 | 105 | 1 942 | 1 856 |
+| + | Compte financier * | 0 | 1 669 | 1 691 | 0 | 0 | 0 | 25 | 1 669 | 1 716 |
+| Total | Budget initial | 697 | 9 031 | 8 354 | 0 | 0 | 13 075 | 17 719 | 22 803 | 26 771 |
+| + | Compte financier * | 631 | 8 299 | 7 414 | 0 | 0 | 12 624 | 15 768 | 21 554 | 23 814 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4895,26 +4890,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p127-t164 pages=127 unite="(en milliers d'euros)" -->
+<!-- tableau id=p127-t164 pages=127 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonctions support | 46 723 | 45 660 | 35 000 | 0 | 0 | 3 275 | 3 499 | 95 657 | 85 222 |
-| + | 48 770 | 33 131 | 31 314 | 0 | 0 | 3 054 | 4 068 | 84 954 | 84 152 |
-| Interventions d'archéologie | 28 623 | 19 101 | 17 058 | 0 | 0 | 0 | 0 | 47 724 | 45 681 |
-| + | 27 241 | 20 341 | 19 414 | 0 | 0 | 0 | 0 | 47 582 | 46 655 |
-| préventive - |  |  |  |  |  |  |  |  |  |
-| Diagnostics |  |  |  |  |  |  |  |  |  |
-| Interventions d'archéologie | 39 831 | 25 337 | 21 745 | 0 | 0 | 0 | 0 | 65 167 | 61 575 |
-| + | 44 221 | 25 190 | 23 347 | 0 | 0 | 0 | 0 | 69 411 | 67 568 |
-| préventive - Fouilles |  |  |  |  |  |  |  |  |  |
-| Recherche et activités scientifiques | 11 989 | 1 140 | 1 140 | 0 | 0 | 0 | 0 | 13 129 | 13 129 |
-| + | 10 673 | 614 | 495 | 0 | 0 | 0 | 0 | 11 287 | 11 168 |
-| Valorisation et diffusion culturelle | 1 464 | 462 | 462 | 0 | 0 | 0 | 0 | 1 925 | 1 925 |
-| + | 1 485 | 403 | 392 | 0 | 0 | 0 | 0 | 1 888 | 1 877 |
-| Total | 128 629 | 91 699 | 75 405 | 0 | 0 | 3 275 | 3 499 | 223 603 | 207 533 |
-| + | 132 390 | 79 678 | 74 961 | 0 | 0 | 3 054 | 4 068 | 215 122 | 211 419 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fonctions support | Budget initial | 46 723 | 45 660 | 35 000 | 0 | 0 | 3 275 | 3 499 | 95 657 | 85 222 |
+| + | Compte financier * | 48 770 | 33 131 | 31 314 | 0 | 0 | 3 054 | 4 068 | 84 954 | 84 152 |
+| Interventions d'archéologie préventive - Diagnostics | Budget initial | 28 623 | 19 101 | 17 058 | 0 | 0 | 0 | 0 | 47 724 | 45 681 |
+| + | Compte financier * | 27 241 | 20 341 | 19 414 | 0 | 0 | 0 | 0 | 47 582 | 46 655 |
+| Interventions d'archéologie préventive - Fouilles | Budget initial | 39 831 | 25 337 | 21 745 | 0 | 0 | 0 | 0 | 65 167 | 61 575 |
+| + | Compte financier * | 44 221 | 25 190 | 23 347 | 0 | 0 | 0 | 0 | 69 411 | 67 568 |
+| Recherche et activités scientifiques | Budget initial | 11 989 | 1 140 | 1 140 | 0 | 0 | 0 | 0 | 13 129 | 13 129 |
+| + | Compte financier * | 10 673 | 614 | 495 | 0 | 0 | 0 | 0 | 11 287 | 11 168 |
+| Valorisation et diffusion culturelle | Budget initial | 1 464 | 462 | 462 | 0 | 0 | 0 | 0 | 1 925 | 1 925 |
+| + | Compte financier * | 1 485 | 403 | 392 | 0 | 0 | 0 | 0 | 1 888 | 1 877 |
+| Total | Budget initial | 128 629 | 91 699 | 75 405 | 0 | 0 | 3 275 | 3 499 | 223 603 | 207 533 |
+| + | Compte financier * | 132 390 | 79 678 | 74 961 | 0 | 0 | 3 054 | 4 068 | 215 122 | 211 419 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5282,24 +5274,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p136-t424 pages=136 unite="(en milliers d'euros)" -->
+<!-- tableau id=p136-t424 pages=136 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 575 | 12 145 | 6 957 | 0 | 0 | 635 | 660 | 13 355 | 8 192 |
-| + | 621 | 11 876 | 6 368 | 0 | 0 | 350 | 509 | 12 848 | 7 498 |
-| Collections / Activités scientifiques et de | 446 | 753 | 752 | 0 | 0 | 1 097 | 1 427 | 2 296 | 2 626 |
-| + | 437 | 788 | 775 | 0 | 0 | 881 | 1 167 | 2 106 | 2 379 |
-| rechercheBâtiments et domaines |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 2 445 | 2 364 | 2 122 | 0 | 0 | 659 | 659 | 5 468 | 5 226 |
-| + | 2 121 | 1 871 | 1 805 | 0 | 0 | 389 | 413 | 4 380 | 4 338 |
-| Programmation / | 1 673 | 4 998 | 4 568 | 0 | 0 | 133 | 133 | 6 804 | 6 374 |
-| Production culturelle | 1 603 | 4 439 | 4 150 | 0 | 0 | 68 | 85 | 6 110 | 5 838 |
-| Publics | 720 | 3 648 | 3 702 | 0 | 0 | 825 | 471 | 5 193 | 4 893 |
-| + | 788 | 3 423 | 3 415 | 0 | 0 | 47 | 106 | 4 259 | 4 310 |
-| Total | 5 858 | 23 910 | 18 102 | 0 | 0 | 3 348 | 3 350 | 33 116 | 27 310 |
-| + | 5 570 | 22 397 | 16 513 | 0 | 0 | 1 736 | 2 281 | 29 703 | 24 364 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 575 | 12 145 | 6 957 | 0 | 0 | 635 | 660 | 13 355 | 8 192 |
+| + | Compte financier * | 621 | 11 876 | 6 368 | 0 | 0 | 350 | 509 | 12 848 | 7 498 |
+| Collections / Activités scientifiques et de rechercheBâtiments et domaines | Budget initial | 446 | 753 | 752 | 0 | 0 | 1 097 | 1 427 | 2 296 | 2 626 |
+| + | Compte financier * | 437 | 788 | 775 | 0 | 0 | 881 | 1 167 | 2 106 | 2 379 |
+| Fonctions supports | Budget initial | 2 445 | 2 364 | 2 122 | 0 | 0 | 659 | 659 | 5 468 | 5 226 |
+| + | Compte financier * | 2 121 | 1 871 | 1 805 | 0 | 0 | 389 | 413 | 4 380 | 4 338 |
+| Programmation / |  | 1 673 | 4 998 | 4 568 | 0 | 0 | 133 | 133 | 6 804 | 6 374 |
+| Production culturelle |  | 1 603 | 4 439 | 4 150 | 0 | 0 | 68 | 85 | 6 110 | 5 838 |
+| Publics | Budget initial | 720 | 3 648 | 3 702 | 0 | 0 | 825 | 471 | 5 193 | 4 893 |
+| + | Compte financier * | 788 | 3 423 | 3 415 | 0 | 0 | 47 | 106 | 4 259 | 4 310 |
+| Total | Budget initial | 5 858 | 23 910 | 18 102 | 0 | 0 | 3 348 | 3 350 | 33 116 | 27 310 |
+| + | Compte financier * | 5 570 | 22 397 | 16 513 | 0 | 0 | 1 736 | 2 281 | 29 703 | 24 364 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5537,23 +5528,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p142-t424 pages=142 unite="(en milliers d'euros)" -->
+<!-- tableau id=p142-t424 pages=142 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 2 704 | 12 842 | 13 132 | 0 | 0 | 25 677 | 15 733 | 41 223 | 31 569 |
-| + | 3 125 | 13 469 | 12 043 | 0 | 0 | 21 520 | 8 105 | 38 113 | 23 273 |
-| Collections / Recherche | 6 092 | 1 783 | 1 783 | 0 | 0 | 9 062 | 7 369 | 16 937 | 15 244 |
-| + | 5 690 | 1 580 | 1 786 | 0 | 0 | 3 616 | 3 873 | 10 885 | 11 348 |
-| Fonctions support | 10 044 | 4 690 | 5 690 | 0 | 0 | 3 272 | 2 508 | 18 007 | 18 242 |
-| + | 10 044 | 4 938 | 5 641 | 0 | 0 | 1 937 | 1 453 | 16 918 | 17 138 |
-| Programmation / | 2 206 | 7 511 | 8 359 | 0 | 0 | 620 | 658 | 10 337 | 11 223 |
-| Production culturelle | 1 965 | 8 039 | 8 462 | 0 | 0 | 362 | 375 | 10 365 | 10 802 |
-| Publics | 26 914 | 3 896 | 3 916 | 0 | 0 | 325 | 494 | 31 135 | 31 324 |
-| + | 27 014 | 3 938 | 3 745 | 0 | 0 | 132 | 217 | 31 084 | 30 976 |
-| Total | 47 960 | 30 722 | 32 880 | 0 | 0 | 38 956 | 26 762 | 117 638 | 107 602 |
-| + | 47 837 | 31 964 | 31 677 | 0 | 0 | 27 566 | 14 023 | 107 366 | 93 536 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 2 704 | 12 842 | 13 132 | 0 | 0 | 25 677 | 15 733 | 41 223 | 31 569 |
+| + | Compte financier * | 3 125 | 13 469 | 12 043 | 0 | 0 | 21 520 | 8 105 | 38 113 | 23 273 |
+| Collections / Recherche | Budget initial | 6 092 | 1 783 | 1 783 | 0 | 0 | 9 062 | 7 369 | 16 937 | 15 244 |
+| + | Compte financier * | 5 690 | 1 580 | 1 786 | 0 | 0 | 3 616 | 3 873 | 10 885 | 11 348 |
+| Fonctions support | Budget initial | 10 044 | 4 690 | 5 690 | 0 | 0 | 3 272 | 2 508 | 18 007 | 18 242 |
+| + | Compte financier * | 10 044 | 4 938 | 5 641 | 0 | 0 | 1 937 | 1 453 | 16 918 | 17 138 |
+| Programmation / |  | 2 206 | 7 511 | 8 359 | 0 | 0 | 620 | 658 | 10 337 | 11 223 |
+| Production culturelle |  | 1 965 | 8 039 | 8 462 | 0 | 0 | 362 | 375 | 10 365 | 10 802 |
+| Publics | Budget initial | 26 914 | 3 896 | 3 916 | 0 | 0 | 325 | 494 | 31 135 | 31 324 |
+| + | Compte financier * | 27 014 | 3 938 | 3 745 | 0 | 0 | 132 | 217 | 31 084 | 30 976 |
+| Total | Budget initial | 47 960 | 30 722 | 32 880 | 0 | 0 | 38 956 | 26 762 | 117 638 | 107 602 |
+| + | Compte financier * | 47 837 | 31 964 | 31 677 | 0 | 0 | 27 566 | 14 023 | 107 366 | 93 536 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5827,24 +5818,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p148-t727 pages=148-149 unite="(en milliers d'euros)" -->
+<!-- tableau id=p148-t727 pages=148-149 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 34 936 | 51 161 | 0 | 0 | 61 545 | 50 394 | 96 481 | 101 555 |
-| + | 0 | 40 492 | 49 572 | 0 | 0 | 26 303 | 31 300 | 66 795 | 80 872 |
-| Collections / activités scientifiques et de | 0 | 9 703 | 10 003 | 0 | 0 | 22 575 | 22 014 | 32 278 | 32 017 |
-| + | 0 | 8 711 | 7 885 | 0 | 0 | 21 400 | 21 447 | 30 111 | 29 332 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 140 257 | 23 296 | 23 177 | 0 | 0 | 2 164 | 2 248 | 165 717 | 165 683 |
-| + | 139 916 | 23 201 | 22 299 | 0 | 0 | 944 | 655 | 164 061 | 162 871 |
-| Programmation / production culturelle | 0 | 7 993 | 7 285 | 0 | 0 | 314 | 348 | 8 307 | 7 633 |
-| + | 0 | 9 399 | 6 723 | 0 | 0 | 390 | 381 | 9 790 | 7 104 |
-| Publics | 0 | 19 170 | 19 142 | 0 | 0 | 1 469 | 1 051 | 20 639 | 20 193 |
-| + | 0 | 17 473 | 18 162 | 0 | 0 | 317 | 374 | 17 790 | 18 536 |
-| Total | 140 257 | 95 098 | 110 768 | 0 | 0 | 88 066 | 76 055 | 323 422 | 327 080 |
-| + | 139 916 | 99 277 | 104 640 | 0 | 0 | 49 355 | 54 158 | 288 547 | 298 714 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 34 936 | 51 161 | 0 | 0 | 61 545 | 50 394 | 96 481 | 101 555 |
+| + | Compte financier * | 0 | 40 492 | 49 572 | 0 | 0 | 26 303 | 31 300 | 66 795 | 80 872 |
+| Collections / activités scientifiques et de recherche | Budget initial | 0 | 9 703 | 10 003 | 0 | 0 | 22 575 | 22 014 | 32 278 | 32 017 |
+| + | Compte financier * | 0 | 8 711 | 7 885 | 0 | 0 | 21 400 | 21 447 | 30 111 | 29 332 |
+| Fonctions support | Budget initial | 140 257 | 23 296 | 23 177 | 0 | 0 | 2 164 | 2 248 | 165 717 | 165 683 |
+| + | Compte financier * | 139 916 | 23 201 | 22 299 | 0 | 0 | 944 | 655 | 164 061 | 162 871 |
+| Programmation / production culturelle | Budget initial | 0 | 7 993 | 7 285 | 0 | 0 | 314 | 348 | 8 307 | 7 633 |
+| + | Compte financier * | 0 | 9 399 | 6 723 | 0 | 0 | 390 | 381 | 9 790 | 7 104 |
+| Publics | Budget initial | 0 | 19 170 | 19 142 | 0 | 0 | 1 469 | 1 051 | 20 639 | 20 193 |
+| + | Compte financier * | 0 | 17 473 | 18 162 | 0 | 0 | 317 | 374 | 17 790 | 18 536 |
+| Total | Budget initial | 140 257 | 95 098 | 110 768 | 0 | 0 | 88 066 | 76 055 | 323 422 | 327 080 |
+| + | Compte financier * | 139 916 | 99 277 | 104 640 | 0 | 0 | 49 355 | 54 158 | 288 547 | 298 714 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6104,24 +6094,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p155-t151 pages=155 unite="(en milliers d'euros)" -->
+<!-- tableau id=p155-t151 pages=155 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 2 463 | 2 533 | 0 | 0 | 3 882 | 4 034 | 6 346 | 6 567 |
-| + | 0 | 2 664 | 2 290 | 0 | 0 | 1 739 | 3 350 | 4 403 | 5 640 |
-| Collections / Activités scientifiques et de | 0 | 385 | 391 | 0 | 0 | 2 265 | 1 530 | 2 650 | 1 921 |
-| + | 0 | 404 | 374 | 0 | 0 | 995 | 835 | 1 399 | 1 209 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 2 824 | 1 331 | 1 370 | 0 | 0 | 375 | 678 | 4 530 | 4 872 |
-| + | 2 657 | 1 291 | 1 206 | 0 | 0 | 483 | 488 | 4 431 | 4 351 |
-| Programmation / | 0 | 3 658 | 3 437 | 0 | 0 | 280 | 280 | 3 938 | 3 717 |
-| Production culturelle | 0 | 4 601 | 4 010 | 0 | 0 | 950 | 758 | 5 552 | 4 768 |
-| Publics | 0 | 1 043 | 843 | 0 | 0 | 517 | 327 | 1 559 | 1 169 |
-| + | 0 | 470 | 459 | 0 | 0 | 28 | 25 | 499 | 484 |
-| Total | 2 824 | 8 881 | 8 574 | 0 | 0 | 7 319 | 6 848 | 19 024 | 18 246 |
-| + | 2 657 | 9 430 | 8 338 | 0 | 0 | 4 196 | 5 457 | 16 283 | 16 452 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 2 463 | 2 533 | 0 | 0 | 3 882 | 4 034 | 6 346 | 6 567 |
+| + | Compte financier * | 0 | 2 664 | 2 290 | 0 | 0 | 1 739 | 3 350 | 4 403 | 5 640 |
+| Collections / Activités scientifiques et de recherche | Budget initial | 0 | 385 | 391 | 0 | 0 | 2 265 | 1 530 | 2 650 | 1 921 |
+| + | Compte financier * | 0 | 404 | 374 | 0 | 0 | 995 | 835 | 1 399 | 1 209 |
+| Fonctions supports | Budget initial | 2 824 | 1 331 | 1 370 | 0 | 0 | 375 | 678 | 4 530 | 4 872 |
+| + | Compte financier * | 2 657 | 1 291 | 1 206 | 0 | 0 | 483 | 488 | 4 431 | 4 351 |
+| Programmation / |  | 0 | 3 658 | 3 437 | 0 | 0 | 280 | 280 | 3 938 | 3 717 |
+| Production culturelle |  | 0 | 4 601 | 4 010 | 0 | 0 | 950 | 758 | 5 552 | 4 768 |
+| Publics | Budget initial | 0 | 1 043 | 843 | 0 | 0 | 517 | 327 | 1 559 | 1 169 |
+| + | Compte financier * | 0 | 470 | 459 | 0 | 0 | 28 | 25 | 499 | 484 |
+| Total | Budget initial | 2 824 | 8 881 | 8 574 | 0 | 0 | 7 319 | 6 848 | 19 024 | 18 246 |
+| + | Compte financier * | 2 657 | 9 430 | 8 338 | 0 | 0 | 4 196 | 5 457 | 16 283 | 16 452 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6338,23 +6327,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p160-t151 pages=160 unite="(en milliers d'euros)" -->
+<!-- tableau id=p160-t151 pages=160 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 230 | 230 | 0 | 0 | 100 | 100 | 330 | 330 |
-| + | 0 | 219 | 183 | 0 | 0 | 9 | 21 | 228 | 204 |
-| Collection / Recherche | 0 | 35 | 35 | 0 | 0 | 50 | 50 | 85 | 85 |
-| + | 0 | 30 | 29 | 0 | 0 | 50 | 50 | 80 | 79 |
-| Fonction support | 395 | 210 | 210 | 0 | 0 | 0 | 0 | 605 | 605 |
-| + | 425 | 215 | 179 | 0 | 0 | 10 | 9 | 650 | 614 |
-| Programmation | 0 | 195 | 195 | 0 | 0 | 0 | 0 | 195 | 195 |
-| + | 0 | 250 | 224 | 0 | 0 | 0 | 0 | 250 | 224 |
-| Publics | 0 | 180 | 180 | 0 | 0 | 0 | 0 | 180 | 180 |
-| + | 0 | 210 | 206 | 0 | 0 | 17 | 2 | 227 | 208 |
-| Total | 395 | 850 | 850 | 0 | 0 | 150 | 150 | 1 395 | 1 395 |
-| + | 425 | 923 | 821 | 0 | 0 | 86 | 82 | 1 434 | 1 328 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 230 | 230 | 0 | 0 | 100 | 100 | 330 | 330 |
+| + | Compte financier * | 0 | 219 | 183 | 0 | 0 | 9 | 21 | 228 | 204 |
+| Collection / Recherche | Budget initial | 0 | 35 | 35 | 0 | 0 | 50 | 50 | 85 | 85 |
+| + | Compte financier * | 0 | 30 | 29 | 0 | 0 | 50 | 50 | 80 | 79 |
+| Fonction support | Budget initial | 395 | 210 | 210 | 0 | 0 | 0 | 0 | 605 | 605 |
+| + | Compte financier * | 425 | 215 | 179 | 0 | 0 | 10 | 9 | 650 | 614 |
+| Programmation | Budget initial | 0 | 195 | 195 | 0 | 0 | 0 | 0 | 195 | 195 |
+| + | Compte financier * | 0 | 250 | 224 | 0 | 0 | 0 | 0 | 250 | 224 |
+| Publics | Budget initial | 0 | 180 | 180 | 0 | 0 | 0 | 0 | 180 | 180 |
+| + | Compte financier * | 0 | 210 | 206 | 0 | 0 | 17 | 2 | 227 | 208 |
+| Total | Budget initial | 395 | 850 | 850 | 0 | 0 | 150 | 150 | 1 395 | 1 395 |
+| + | Compte financier * | 425 | 923 | 821 | 0 | 0 | 86 | 82 | 1 434 | 1 328 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6582,24 +6571,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p164-t739 pages=164-165 unite="(en milliers d'euros)" -->
+<!-- tableau id=p164-t739 pages=164-165 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 2 398 | 3 303 | 0 | 0 | 1 064 | 1 088 | 3 462 | 4 391 |
-| + | 0 | 2 313 | 3 209 | 0 | 0 | 1 139 | 846 | 3 453 | 4 055 |
-| Collections / Activités scientifiques et de | 0 | 739 | 814 | 0 | 0 | 403 | 347 | 1 142 | 1 161 |
-| + | 0 | 445 | 533 | 0 | 0 | 18 | 60 | 463 | 593 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 4 281 | 1 325 | 1 378 | 0 | 0 | 92 | 99 | 5 697 | 5 757 |
-| + | 4 204 | 1 349 | 1 353 | 0 | 0 | 206 | 146 | 5 759 | 5 703 |
-| Programmation / | 0 | 2 912 | 3 356 | 0 | 0 | 0 | 0 | 2 912 | 3 356 |
-| Production culturelle | 0 | 2 777 | 2 954 | 0 | 0 | 0 | 0 | 2 777 | 2 954 |
-| Publics | 0 | 1 654 | 1 691 | 0 | 0 | 0 | 0 | 1 654 | 1 691 |
-| + | 0 | 1 648 | 1 657 | 0 | 0 | 12 | 12 | 1 660 | 1 669 |
-| Total | 4 281 | 9 028 | 10 542 | 0 | 0 | 1 558 | 1 533 | 14 867 | 16 356 |
-| + | 4 204 | 8 531 | 9 706 | 0 | 0 | 1 376 | 1 065 | 14 111 | 14 975 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 2 398 | 3 303 | 0 | 0 | 1 064 | 1 088 | 3 462 | 4 391 |
+| + | Compte financier * | 0 | 2 313 | 3 209 | 0 | 0 | 1 139 | 846 | 3 453 | 4 055 |
+| Collections / Activités scientifiques et de recherche | Budget initial | 0 | 739 | 814 | 0 | 0 | 403 | 347 | 1 142 | 1 161 |
+| + | Compte financier * | 0 | 445 | 533 | 0 | 0 | 18 | 60 | 463 | 593 |
+| Fonctions supports | Budget initial | 4 281 | 1 325 | 1 378 | 0 | 0 | 92 | 99 | 5 697 | 5 757 |
+| + | Compte financier * | 4 204 | 1 349 | 1 353 | 0 | 0 | 206 | 146 | 5 759 | 5 703 |
+| Programmation / |  | 0 | 2 912 | 3 356 | 0 | 0 | 0 | 0 | 2 912 | 3 356 |
+| Production culturelle |  | 0 | 2 777 | 2 954 | 0 | 0 | 0 | 0 | 2 777 | 2 954 |
+| Publics | Budget initial | 0 | 1 654 | 1 691 | 0 | 0 | 0 | 0 | 1 654 | 1 691 |
+| + | Compte financier * | 0 | 1 648 | 1 657 | 0 | 0 | 12 | 12 | 1 660 | 1 669 |
+| Total | Budget initial | 4 281 | 9 028 | 10 542 | 0 | 0 | 1 558 | 1 533 | 14 867 | 16 356 |
+| + | Compte financier * | 4 204 | 8 531 | 9 706 | 0 | 0 | 1 376 | 1 065 | 14 111 | 14 975 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -7042,26 +7030,25 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p175-t151 pages=175 unite="(en milliers d'euros)" -->
+<!-- tableau id=p175-t151 pages=175 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Aquarium | 140 | 339 | 339 | 0 | 0 | 68 | 68 | 547 | 547 |
-| + | 149 | 275 | 351 | 0 | 0 | 41 | 32 | 465 | 533 |
-| Bâtiments | 400 | 4 953 | 3 484 | 0 | 0 | 1 502 | 2 097 | 6 855 | 5 981 |
-| + | 397 | 4 261 | 3 472 | 0 | 0 | 7 212 | 2 311 | 11 871 | 6 180 |
-| Collections / Activités scientifiques et de | 1 050 | 152 | 176 | 0 | 0 | 230 | 230 | 1 432 | 1 456 |
-| + | 1 248 | 181 | 171 | 0 | 0 | 184 | 203 | 1 614 | 1 622 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 3 095 | 869 | 753 | 0 | 0 | 109 | 100 | 4 073 | 3 948 |
-| + | 2 429 | 1 198 | 1 056 | 0 | 0 | 42 | 39 | 3 670 | 3 524 |
-| Production culturelle | 290 | 2 499 | 2 415 | 0 | 0 | 0 | 0 | 2 789 | 2 705 |
-| + | 303 | 2 282 | 2 240 | 0 | 0 | 0 | 0 | 2 585 | 2 543 |
-| Publics | 1 000 | 693 | 1 266 | 0 | 0 | 0 | 0 | 1 693 | 2 266 |
-| + | 1 202 | 880 | 1 239 | 0 | 0 | 0 | 0 | 2 082 | 2 441 |
-| Total | 5 975 | 9 504 | 8 432 | 0 | 0 | 1 909 | 2 495 | 17 388 | 16 902 |
-| + | 5 729 | 9 078 | 8 529 | 0 | 0 | 7 479 | 2 585 | 22 286 | 16 842 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aquarium | Budget initial | 140 | 339 | 339 | 0 | 0 | 68 | 68 | 547 | 547 |
+| + | Compte financier * | 149 | 275 | 351 | 0 | 0 | 41 | 32 | 465 | 533 |
+| Bâtiments | Budget initial | 400 | 4 953 | 3 484 | 0 | 0 | 1 502 | 2 097 | 6 855 | 5 981 |
+| + | Compte financier * | 397 | 4 261 | 3 472 | 0 | 0 | 7 212 | 2 311 | 11 871 | 6 180 |
+| Collections / Activités scientifiques et de recherche | Budget initial | 1 050 | 152 | 176 | 0 | 0 | 230 | 230 | 1 432 | 1 456 |
+| + | Compte financier * | 1 248 | 181 | 171 | 0 | 0 | 184 | 203 | 1 614 | 1 622 |
+| Fonctions supports | Budget initial | 3 095 | 869 | 753 | 0 | 0 | 109 | 100 | 4 073 | 3 948 |
+| + | Compte financier * | 2 429 | 1 198 | 1 056 | 0 | 0 | 42 | 39 | 3 670 | 3 524 |
+| Production culturelle | Budget initial | 290 | 2 499 | 2 415 | 0 | 0 | 0 | 0 | 2 789 | 2 705 |
+| + | Compte financier * | 303 | 2 282 | 2 240 | 0 | 0 | 0 | 0 | 2 585 | 2 543 |
+| Publics | Budget initial | 1 000 | 693 | 1 266 | 0 | 0 | 0 | 0 | 1 693 | 2 266 |
+| + | Compte financier * | 1 202 | 880 | 1 239 | 0 | 0 | 0 | 0 | 2 082 | 2 441 |
+| Total | Budget initial | 5 975 | 9 504 | 8 432 | 0 | 0 | 1 909 | 2 495 | 17 388 | 16 902 |
+| + | Compte financier * | 5 729 | 9 078 | 8 529 | 0 | 0 | 7 479 | 2 585 | 22 286 | 16 842 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -9304,22 +9291,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p228-t610 pages=228 unite="(en milliers d'euros)" -->
+<!-- tableau id=p228-t610 pages=228 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accueil des pensionnaires et des | 0 | 1 459 | 1 459 | 0 | 0 | 0 | 0 | 1 459 | 1 459 |
-| + | 0 | 1 505 | 1 416 | 0 | 0 | 0 | 0 | 1 505 | 1 416 |
-| résidents |  |  |  |  |  |  |  |  |  |
-| Activités culturelles | 842 | 1 342 | 1 552 | 0 | 0 | 0 | 0 | 2 183 | 2 393 |
-| + | 882 | 1 590 | 1 691 | 0 | 0 | 0 | 0 | 2 471 | 2 573 |
-| Patrimoine | 713 | 1 323 | 1 335 | 0 | 0 | 2 074 | 2 212 | 4 110 | 4 260 |
-| + | 596 | 1 651 | 1 589 | 0 | 0 | 2 081 | 1 565 | 4 328 | 3 750 |
-| Support | 1 632 | 1 097 | 1 097 | 0 | 0 | 150 | 158 | 2 879 | 2 887 |
-| + | 1 635 | 1 228 | 1 142 | 0 | 0 | 138 | 143 | 3 002 | 2 919 |
-| Total | 3 187 | 5 219 | 5 441 | 0 | 0 | 2 224 | 2 370 | 10 630 | 10 999 |
-| + | 3 112 | 5 974 | 5 837 | 0 | 0 | 2 219 | 1 708 | 11 305 | 10 658 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accueil des pensionnaires et des résidents | Budget initial | 0 | 1 459 | 1 459 | 0 | 0 | 0 | 0 | 1 459 | 1 459 |
+| + | Compte financier * | 0 | 1 505 | 1 416 | 0 | 0 | 0 | 0 | 1 505 | 1 416 |
+| Activités culturelles | Budget initial | 842 | 1 342 | 1 552 | 0 | 0 | 0 | 0 | 2 183 | 2 393 |
+| + | Compte financier * | 882 | 1 590 | 1 691 | 0 | 0 | 0 | 0 | 2 471 | 2 573 |
+| Patrimoine | Budget initial | 713 | 1 323 | 1 335 | 0 | 0 | 2 074 | 2 212 | 4 110 | 4 260 |
+| + | Compte financier * | 596 | 1 651 | 1 589 | 0 | 0 | 2 081 | 1 565 | 4 328 | 3 750 |
+| Support | Budget initial | 1 632 | 1 097 | 1 097 | 0 | 0 | 150 | 158 | 2 879 | 2 887 |
+| + | Compte financier * | 1 635 | 1 228 | 1 142 | 0 | 0 | 138 | 143 | 3 002 | 2 919 |
+| Total | Budget initial | 3 187 | 5 219 | 5 441 | 0 | 0 | 2 224 | 2 370 | 10 630 | 10 999 |
+| + | Compte financier * | 3 112 | 5 974 | 5 837 | 0 | 0 | 2 219 | 1 708 | 11 305 | 10 658 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -9561,25 +9547,25 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p234-t151 pages=234 unite="(en milliers d'euros)" -->
+<!-- tableau id=p234-t151 pages=234 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 1 213 | 1 187 | 1 210 | 0 | 0 | 90 | 90 | 2 490 | 2 513 |
-| + | 1 519 | 999 | 1 105 | 0 | 0 | 62 | 112 | 2 579 | 2 736 |
-| Education artistique et culturelle - Médiation | 295 | 305 | 325 | 0 | 0 | 0 | 0 | 600 | 620 |
-| + | 385 | 224 | 245 | 0 | 0 | 0 | 0 | 609 | 630 |
-| Fonctions supports | 3 159 | 2 050 | 2 151 | 0 | 0 | 1 259 | 1 148 | 6 468 | 6 458 |
-| + | 4 253 | 1 930 | 1 980 | 0 | 0 | 878 | 544 | 7 061 | 6 776 |
-| Patrimoine culturel | 1 217 | 254 | 270 | 0 | 0 | 35 | 35 | 1 506 | 1 522 |
-| + | 1 525 | 301 | 263 | 0 | 0 | 37 | 33 | 1 863 | 1 822 |
-| Services aux professionnels | 1 574 | 465 | 465 | 0 | 0 | 0 | 0 | 2 039 | 2 039 |
-| + | 1 966 | 435 | 406 | 0 | 0 | 0 | 0 | 2 401 | 2 372 |
-| Valorisation culturelle et commerciale | 10 | 8 | 8 | 0 | 0 | 0 | 0 | 18 | 18 |
-| + | 19 | 4 | 4 | 0 | 0 | 0 | 0 | 23 | 23 |
-| Total | 7 467 | 4 269 | 4 429 | 0 | 0 | 1 384 | 1 273 | 13 120 | 13 169 |
-| + | 9 667 | 3 892 | 4 003 | 0 | 0 | 977 | 689 | 14 537 | 14 359 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 1 213 | 1 187 | 1 210 | 0 | 0 | 90 | 90 | 2 490 | 2 513 |
+| + | Compte financier * | 1 519 | 999 | 1 105 | 0 | 0 | 62 | 112 | 2 579 | 2 736 |
+| Education artistique et culturelle - Médiation | Budget initial | 295 | 305 | 325 | 0 | 0 | 0 | 0 | 600 | 620 |
+| + | Compte financier * | 385 | 224 | 245 | 0 | 0 | 0 | 0 | 609 | 630 |
+| Fonctions supports | Budget initial | 3 159 | 2 050 | 2 151 | 0 | 0 | 1 259 | 1 148 | 6 468 | 6 458 |
+| + | Compte financier * | 4 253 | 1 930 | 1 980 | 0 | 0 | 878 | 544 | 7 061 | 6 776 |
+| Patrimoine culturel | Budget initial | 1 217 | 254 | 270 | 0 | 0 | 35 | 35 | 1 506 | 1 522 |
+| + | Compte financier * | 1 525 | 301 | 263 | 0 | 0 | 37 | 33 | 1 863 | 1 822 |
+| Services aux professionnels | Budget initial | 1 574 | 465 | 465 | 0 | 0 | 0 | 0 | 2 039 | 2 039 |
+| + | Compte financier * | 1 966 | 435 | 406 | 0 | 0 | 0 | 0 | 2 401 | 2 372 |
+| Valorisation culturelle et commerciale | Budget initial | 10 | 8 | 8 | 0 | 0 | 0 | 0 | 18 | 18 |
+| + | Compte financier * | 19 | 4 | 4 | 0 | 0 | 0 | 0 | 23 | 23 |
+| Total | Budget initial | 7 467 | 4 269 | 4 429 | 0 | 0 | 1 384 | 1 273 | 13 120 | 13 169 |
+| + | Compte financier * | 9 667 | 3 892 | 4 003 | 0 | 0 | 977 | 689 | 14 537 | 14 359 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -9839,27 +9825,25 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p240-t151 pages=240 unite="(en milliers d'euros)" -->
+<!-- tableau id=p240-t151 pages=240 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Concerts et spectacles | 24 360 | 17 593 | 17 593 | 0 | 0 | 0 | 177 | 41 952 | 42 130 |
-| + | 23 994 | 17 524 | 17 299 | 0 | 0 | 25 | 184 | 41 542 | 41 476 |
-| Éditions, informations et Ressources | 2 200 | 882 | 956 | 0 | 0 | 102 | 122 | 3 184 | 3 278 |
-| + | 2 099 | 883 | 1 042 | 0 | 0 | 81 | 125 | 3 063 | 3 265 |
-| numériques |  |  |  |  |  |  |  |  |  |
-| Éducation artistique et culturelle - Médiation | 9 001 | 6 865 | 5 668 | 0 | 0 | 30 | 30 | 15 896 | 14 699 |
-| + | 9 018 | 6 014 | 5 132 | 0 | 0 | 29 | 32 | 15 061 | 14 182 |
-| Fonctions support (TOM) | 13 851 | 21 073 | 24 874 | 0 | 0 | 6 416 | 20 964 | 41 340 | 59 689 |
-| + | 12 658 | 18 654 | 23 732 | 0 | 0 | 7 096 | 19 665 | 38 408 | 56 055 |
-| Musées et expositions temporaires | 5 377 | 2 313 | 2 227 | 0 | 0 | 913 | 676 | 8 603 | 8 279 |
-| + | 5 003 | 2 459 | 2 307 | 0 | 0 | 1 135 | 583 | 8 596 | 7 893 |
-| Valorisation culturelle et commerciale | 995 | 1 116 | 1 116 | 0 | 0 | 0 | 0 | 2 111 | 2 111 |
-| + | 1 038 | 796 | 817 | 0 | 0 | 0 | 0 | 1 834 | 1 855 |
-| Valorisation culturelle et commerciale v |  |  |  |  |  |  |  |  |  |
-| Total | 55 784 | 49 841 | 52 433 | 0 | 0 | 7 461 | 21 969 | 113 085 | 130 185 |
-| + | 53 809 | 46 330 | 50 328 | 0 | 0 | 8 366 | 20 589 | 108 505 | 124 726 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Concerts et spectacles | Budget initial | 24 360 | 17 593 | 17 593 | 0 | 0 | 0 | 177 | 41 952 | 42 130 |
+| + | Compte financier * | 23 994 | 17 524 | 17 299 | 0 | 0 | 25 | 184 | 41 542 | 41 476 |
+| Éditions, informations et Ressources numériques | Budget initial | 2 200 | 882 | 956 | 0 | 0 | 102 | 122 | 3 184 | 3 278 |
+| + | Compte financier * | 2 099 | 883 | 1 042 | 0 | 0 | 81 | 125 | 3 063 | 3 265 |
+| Éducation artistique et culturelle - Médiation | Budget initial | 9 001 | 6 865 | 5 668 | 0 | 0 | 30 | 30 | 15 896 | 14 699 |
+| + | Compte financier * | 9 018 | 6 014 | 5 132 | 0 | 0 | 29 | 32 | 15 061 | 14 182 |
+| Fonctions support (TOM) | Budget initial | 13 851 | 21 073 | 24 874 | 0 | 0 | 6 416 | 20 964 | 41 340 | 59 689 |
+| + | Compte financier * | 12 658 | 18 654 | 23 732 | 0 | 0 | 7 096 | 19 665 | 38 408 | 56 055 |
+| Musées et expositions temporaires | Budget initial | 5 377 | 2 313 | 2 227 | 0 | 0 | 913 | 676 | 8 603 | 8 279 |
+| + | Compte financier * | 5 003 | 2 459 | 2 307 | 0 | 0 | 1 135 | 583 | 8 596 | 7 893 |
+| Valorisation culturelle et commerciale Valorisation culturelle et commerciale v | Budget initial | 995 | 1 116 | 1 116 | 0 | 0 | 0 | 0 | 2 111 | 2 111 |
+| + | Compte financier * | 1 038 | 796 | 817 | 0 | 0 | 0 | 0 | 1 834 | 1 855 |
+| Total | Budget initial | 55 784 | 49 841 | 52 433 | 0 | 0 | 7 461 | 21 969 | 113 085 | 130 185 |
+| + | Compte financier * | 53 809 | 46 330 | 50 328 | 0 | 0 | 8 366 | 20 589 | 108 505 | 124 726 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -10116,24 +10100,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p245-t583 pages=245 unite="(en milliers d'euros)" -->
+<!-- tableau id=p245-t583 pages=245 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments | 0 | 4 858 | 9 392 | 0 | 0 | 636 | 636 | 5 494 | 10 028 |
-| + | 0 | 4 227 | 9 670 | 0 | 0 | 28 | 579 | 4 256 | 10 249 |
-| Collections / Activités scientifiques et de | 983 | 1 459 | 1 312 | 0 | 0 | 3 179 | 3 301 | 5 621 | 5 596 |
-| + | 984 | 1 723 | 1 595 | 0 | 0 | 2 847 | 1 412 | 5 553 | 3 991 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 297 | 1 250 | 950 | 0 | 0 | 214 | 368 | 1 761 | 1 615 |
-| + | 297 | 801 | 765 | 0 | 0 | 290 | 318 | 1 388 | 1 380 |
-| Programmation / | 65 | 546 | 499 | 0 | 0 | 0 | 0 | 611 | 564 |
-| Diffusion culturelle | 65 | 356 | 272 | 0 | 0 | 0 | 0 | 421 | 337 |
-| Soutien à la création et aux professionnels | 163 | 963 | 1 022 | 1 750 | 1 750 | 0 | 0 | 2 876 | 2 935 |
-| + | 163 | 628 | 557 | 1 744 | 1 744 | 0 | 0 | 2 534 | 2 463 |
-| Total | 1 508 | 9 075 | 13 175 | 1 750 | 1 750 | 4 029 | 4 304 | 16 362 | 20 737 |
-| + | 1 509 | 7 735 | 12 858 | 1 744 | 1 744 | 3 164 | 2 309 | 14 152 | 18 420 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments | Budget initial | 0 | 4 858 | 9 392 | 0 | 0 | 636 | 636 | 5 494 | 10 028 |
+| + | Compte financier * | 0 | 4 227 | 9 670 | 0 | 0 | 28 | 579 | 4 256 | 10 249 |
+| Collections / Activités scientifiques et de recherche | Budget initial | 983 | 1 459 | 1 312 | 0 | 0 | 3 179 | 3 301 | 5 621 | 5 596 |
+| + | Compte financier * | 984 | 1 723 | 1 595 | 0 | 0 | 2 847 | 1 412 | 5 553 | 3 991 |
+| Fonctions support | Budget initial | 297 | 1 250 | 950 | 0 | 0 | 214 | 368 | 1 761 | 1 615 |
+| + | Compte financier * | 297 | 801 | 765 | 0 | 0 | 290 | 318 | 1 388 | 1 380 |
+| Programmation / |  | 65 | 546 | 499 | 0 | 0 | 0 | 0 | 611 | 564 |
+| Diffusion culturelle |  | 65 | 356 | 272 | 0 | 0 | 0 | 0 | 421 | 337 |
+| Soutien à la création et aux professionnels | Budget initial | 163 | 963 | 1 022 | 1 750 | 1 750 | 0 | 0 | 2 876 | 2 935 |
+| + | Compte financier * | 163 | 628 | 557 | 1 744 | 1 744 | 0 | 0 | 2 534 | 2 463 |
+| Total | Budget initial | 1 508 | 9 075 | 13 175 | 1 750 | 1 750 | 4 029 | 4 304 | 16 362 | 20 737 |
+| + | Compte financier * | 1 509 | 7 735 | 12 858 | 1 744 | 1 744 | 3 164 | 2 309 | 14 152 | 18 420 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -10387,21 +10370,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p251-t412 pages=251 unite="(en milliers d'euros)" -->
+<!-- tableau id=p251-t412 pages=251 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 4 650 | 3 616 | 3 616 | 0 | 0 | 389 | 389 | 8 655 | 8 655 |
-| + | 3 957 | 3 203 | 2 698 | 0 | 0 | 414 | 322 | 7 574 | 6 977 |
-| Éducation artistique et culturelle - Médiation | 106 | 100 | 100 | 0 | 0 | 0 | 0 | 206 | 206 |
-| + | 122 | 90 | 51 | 0 | 0 | 0 | 0 | 211 | 173 |
-| Fonctions supports | 26 947 | 5 360 | 5 360 | 0 | 0 | 4 115 | 6 615 | 36 422 | 38 922 |
-| (Théâtre en ordre de marche) | 27 926 | 5 466 | 5 220 | 0 | 0 | 8 159 | 7 471 | 41 551 | 40 618 |
-| Valorisation culturelle et commerciale | 595 | 520 | 520 | 0 | 0 | 0 | 0 | 1 115 | 1 115 |
-| + | 532 | 545 | 634 | 0 | 0 | 0 | 0 | 1 077 | 1 166 |
-| Total | 32 298 | 9 596 | 9 596 | 0 | 0 | 4 504 | 7 004 | 46 398 | 48 898 |
-| + | 32 537 | 9 304 | 8 602 | 0 | 0 | 8 573 | 7 794 | 50 414 | 48 933 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 4 650 | 3 616 | 3 616 | 0 | 0 | 389 | 389 | 8 655 | 8 655 |
+| + | Compte financier * | 3 957 | 3 203 | 2 698 | 0 | 0 | 414 | 322 | 7 574 | 6 977 |
+| Éducation artistique et culturelle - Médiation | Budget initial | 106 | 100 | 100 | 0 | 0 | 0 | 0 | 206 | 206 |
+| + | Compte financier * | 122 | 90 | 51 | 0 | 0 | 0 | 0 | 211 | 173 |
+| Fonctions supports |  | 26 947 | 5 360 | 5 360 | 0 | 0 | 4 115 | 6 615 | 36 422 | 38 922 |
+| (Théâtre en ordre de marche) |  | 27 926 | 5 466 | 5 220 | 0 | 0 | 8 159 | 7 471 | 41 551 | 40 618 |
+| Valorisation culturelle et commerciale | Budget initial | 595 | 520 | 520 | 0 | 0 | 0 | 0 | 1 115 | 1 115 |
+| + | Compte financier * | 532 | 545 | 634 | 0 | 0 | 0 | 0 | 1 077 | 1 166 |
+| Total | Budget initial | 32 298 | 9 596 | 9 596 | 0 | 0 | 4 504 | 7 004 | 46 398 | 48 898 |
+| + | Compte financier * | 32 537 | 9 304 | 8 602 | 0 | 0 | 8 573 | 7 794 | 50 414 | 48 933 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -10733,23 +10716,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p259-t424 pages=259 unite="(en milliers d'euros)" -->
+<!-- tableau id=p259-t424 pages=259 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 0 | 13 329 | 13 150 | 0 | 0 | 0 | 0 | 13 329 | 13 150 |
-| + | 0 | 12 719 | 12 850 | 0 | 0 | 0 | 0 | 12 719 | 12 850 |
-| Éducation artistique et culturelle - Médiation | 0 | 3 667 | 3 642 | 0 | 0 | 102 | 268 | 3 769 | 3 910 |
-| + | 0 | 3 440 | 3 436 | 0 | 0 | 45 | 77 | 3 485 | 3 513 |
-| Exploitation et valorisation du site | 0 | 7 046 | 10 415 | 0 | 0 | 7 725 | 11 335 | 14 771 | 21 750 |
-| + | 0 | 6 662 | 9 948 | 0 | 0 | 5 114 | 9 686 | 11 776 | 19 634 |
-| Fonctions support | 16 770 | 2 807 | 2 805 | 0 | 0 | 496 | 600 | 20 073 | 20 175 |
-| + | 17 457 | 3 339 | 3 161 | 0 | 0 | 556 | 685 | 21 351 | 21 303 |
-| Valorisation culturelle | 0 | 9 358 | 9 658 | 0 | 0 | 0 | 0 | 9 358 | 9 658 |
-| + | 0 | 8 137 | 5 937 | 0 | 0 | 2 | 8 | 8 139 | 5 946 |
-| Total | 16 770 | 36 208 | 39 671 | 0 | 0 | 8 323 | 12 203 | 61 300 | 68 643 |
-| + | 17 457 | 34 296 | 35 332 | 0 | 0 | 5 717 | 10 456 | 57 471 | 63 245 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 0 | 13 329 | 13 150 | 0 | 0 | 0 | 0 | 13 329 | 13 150 |
+| + | Compte financier * | 0 | 12 719 | 12 850 | 0 | 0 | 0 | 0 | 12 719 | 12 850 |
+| Éducation artistique et culturelle - Médiation | Budget initial | 0 | 3 667 | 3 642 | 0 | 0 | 102 | 268 | 3 769 | 3 910 |
+| + | Compte financier * | 0 | 3 440 | 3 436 | 0 | 0 | 45 | 77 | 3 485 | 3 513 |
+| Exploitation et valorisation du site | Budget initial | 0 | 7 046 | 10 415 | 0 | 0 | 7 725 | 11 335 | 14 771 | 21 750 |
+| + | Compte financier * | 0 | 6 662 | 9 948 | 0 | 0 | 5 114 | 9 686 | 11 776 | 19 634 |
+| Fonctions support | Budget initial | 16 770 | 2 807 | 2 805 | 0 | 0 | 496 | 600 | 20 073 | 20 175 |
+| + | Compte financier * | 17 457 | 3 339 | 3 161 | 0 | 0 | 556 | 685 | 21 351 | 21 303 |
+| Valorisation culturelle | Budget initial | 0 | 9 358 | 9 658 | 0 | 0 | 0 | 0 | 9 358 | 9 658 |
+| + | Compte financier * | 0 | 8 137 | 5 937 | 0 | 0 | 2 | 8 | 8 139 | 5 946 |
+| Total | Budget initial | 16 770 | 36 208 | 39 671 | 0 | 0 | 8 323 | 12 203 | 61 300 | 68 643 |
+| + | Compte financier * | 17 457 | 34 296 | 35 332 | 0 | 0 | 5 717 | 10 456 | 57 471 | 63 245 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -10986,26 +10969,25 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p265-t151 pages=265 unite="(en milliers d'euros)" -->
+<!-- tableau id=p265-t151 pages=265 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 1 344 | 1 774 | 0 | 0 | 2 149 | 2 015 | 3 494 | 3 789 |
-| + | 0 | 2 006 | 1 995 | 0 | 0 | 1 158 | 1 410 | 3 164 | 3 405 |
-| Collections | 0 | 1 353 | 730 | 0 | 0 | 421 | 231 | 1 774 | 961 |
-| + | 0 | 269 | 569 | 0 | 0 | 618 | 597 | 887 | 1 166 |
-| Fonctions support | 3 126 | 962 | 961 | 0 | 0 | 126 | 133 | 4 215 | 4 220 |
-| + | 3 381 | 1 211 | 1 016 | 0 | 0 | 174 | 176 | 4 766 | 4 572 |
-| Production culturelle | 0 | 288 | 234 | 0 | 0 | 0 | 0 | 288 | 234 |
-| + | 0 | 673 | 572 | 0 | 0 | 0 | 10 | 673 | 582 |
-| Production et commercialisation de | 0 | 859 | 859 | 0 | 0 | 352 | 450 | 1 210 | 1 309 |
-| + | 0 | 1 388 | 1 401 | 0 | 0 | 275 | 380 | 1 663 | 1 781 |
-| porcelaine |  |  |  |  |  |  |  |  |  |
-| Publics | 0 | 229 | 321 | 0 | 0 | 0 | 22 | 229 | 344 |
-| + | 0 | 480 | 537 | 0 | 0 | 0 | 27 | 480 | 564 |
-| Total | 3 126 | 5 035 | 4 879 | 0 | 0 | 3 049 | 2 851 | 11 209 | 10 856 |
-| + | 3 381 | 6 027 | 6 089 | 0 | 0 | 2 225 | 2 600 | 11 632 | 12 070 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 1 344 | 1 774 | 0 | 0 | 2 149 | 2 015 | 3 494 | 3 789 |
+| + | Compte financier * | 0 | 2 006 | 1 995 | 0 | 0 | 1 158 | 1 410 | 3 164 | 3 405 |
+| Collections | Budget initial | 0 | 1 353 | 730 | 0 | 0 | 421 | 231 | 1 774 | 961 |
+| + | Compte financier * | 0 | 269 | 569 | 0 | 0 | 618 | 597 | 887 | 1 166 |
+| Fonctions support | Budget initial | 3 126 | 962 | 961 | 0 | 0 | 126 | 133 | 4 215 | 4 220 |
+| + | Compte financier * | 3 381 | 1 211 | 1 016 | 0 | 0 | 174 | 176 | 4 766 | 4 572 |
+| Production culturelle | Budget initial | 0 | 288 | 234 | 0 | 0 | 0 | 0 | 288 | 234 |
+| + | Compte financier * | 0 | 673 | 572 | 0 | 0 | 0 | 10 | 673 | 582 |
+| Production et commercialisation de porcelaine | Budget initial | 0 | 859 | 859 | 0 | 0 | 352 | 450 | 1 210 | 1 309 |
+| + | Compte financier * | 0 | 1 388 | 1 401 | 0 | 0 | 275 | 380 | 1 663 | 1 781 |
+| Publics | Budget initial | 0 | 229 | 321 | 0 | 0 | 0 | 22 | 229 | 344 |
+| + | Compte financier * | 0 | 480 | 537 | 0 | 0 | 0 | 27 | 480 | 564 |
+| Total | Budget initial | 3 126 | 5 035 | 4 879 | 0 | 0 | 3 049 | 2 851 | 11 209 | 10 856 |
+| + | Compte financier * | 3 381 | 6 027 | 6 089 | 0 | 0 | 2 225 | 2 600 | 11 632 | 12 070 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -11258,23 +11240,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p271-t151 pages=271 unite="(en milliers d'euros)" -->
+<!-- tableau id=p271-t151 pages=271 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiment / Monuments historiques | 0 | 0 | 0 | 0 | 0 | 1 160 | 1 360 | 1 160 | 1 360 |
-| + | 0 | 0 | 0 | 0 | 0 | 291 | 275 | 291 | 275 |
-| Dépenses artistiques | 5 729 | 4 799 | 4 726 | 0 | 0 | 0 | 0 | 10 528 | 10 455 |
-| + | 6 194 | 5 369 | 5 159 | 0 | 0 | 0 | 0 | 11 563 | 11 353 |
-| Education artistique et culturelle | 1 016 | 83 | 83 | 0 | 0 | 0 | 0 | 1 099 | 1 099 |
-| + | 457 | 393 | 393 | 0 | 0 | 0 | 0 | 850 | 850 |
-| Théâtre en ordre de marche | 7 965 | 2 933 | 3 013 | 0 | 0 | 798 | 898 | 11 695 | 11 875 |
-| + | 7 620 | 3 117 | 3 150 | 0 | 0 | 656 | 458 | 11 392 | 11 228 |
-| Valorisation culturelle et commerciale | 50 | 100 | 100 | 0 | 0 | 0 | 0 | 150 | 150 |
-| + | 53 | 228 | 179 | 0 | 0 | 0 | 0 | 280 | 232 |
-| Total | 14 760 | 7 914 | 7 922 | 0 | 0 | 1 958 | 2 258 | 24 632 | 24 939 |
-| + | 14 324 | 9 107 | 8 881 | 0 | 0 | 947 | 733 | 24 377 | 23 938 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiment / Monuments historiques | Budget initial | 0 | 0 | 0 | 0 | 0 | 1 160 | 1 360 | 1 160 | 1 360 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 291 | 275 | 291 | 275 |
+| Dépenses artistiques | Budget initial | 5 729 | 4 799 | 4 726 | 0 | 0 | 0 | 0 | 10 528 | 10 455 |
+| + | Compte financier * | 6 194 | 5 369 | 5 159 | 0 | 0 | 0 | 0 | 11 563 | 11 353 |
+| Education artistique et culturelle | Budget initial | 1 016 | 83 | 83 | 0 | 0 | 0 | 0 | 1 099 | 1 099 |
+| + | Compte financier * | 457 | 393 | 393 | 0 | 0 | 0 | 0 | 850 | 850 |
+| Théâtre en ordre de marche | Budget initial | 7 965 | 2 933 | 3 013 | 0 | 0 | 798 | 898 | 11 695 | 11 875 |
+| + | Compte financier * | 7 620 | 3 117 | 3 150 | 0 | 0 | 656 | 458 | 11 392 | 11 228 |
+| Valorisation culturelle et commerciale | Budget initial | 50 | 100 | 100 | 0 | 0 | 0 | 0 | 150 | 150 |
+| + | Compte financier * | 53 | 228 | 179 | 0 | 0 | 0 | 0 | 280 | 232 |
+| Total | Budget initial | 14 760 | 7 914 | 7 922 | 0 | 0 | 1 958 | 2 258 | 24 632 | 24 939 |
+| + | Compte financier * | 14 324 | 9 107 | 8 881 | 0 | 0 | 947 | 733 | 24 377 | 23 938 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -11535,23 +11517,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p277-t424 pages=277 unite="(en milliers d'euros)" -->
+<!-- tableau id=p277-t424 pages=277 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 36 238 | 22 359 | 21 365 | 0 | 0 | 0 | 0 | 58 597 | 57 603 |
-| + | 37 066 | 18 627 | 19 549 | 0 | 0 | 0 | 0 | 55 693 | 56 615 |
-| Éducation artistique et culturelle - Médiation | 2 568 | 1 814 | 1 839 | 0 | 0 | 0 | 0 | 4 382 | 4 407 |
-| + | 2 895 | 1 682 | 1 443 | 0 | 0 | 5 | 5 | 4 582 | 4 343 |
-| Fonctions supports | 122 806 | 31 082 | 28 718 | 0 | 0 | 44 340 | 26 419 | 198 228 | 177 943 |
-| (Théâtre en ordre de marche) | 123 463 | 27 554 | 26 796 | 0 | 0 | 26 452 | 13 648 | 177 469 | 163 907 |
-| Monuments historiques | 0 | 0 | 0 | 0 | 0 | 9 658 | 4 813 | 9 658 | 4 813 |
-| + | 0 | 0 | 0 | 0 | 0 | 9 758 | 4 034 | 9 758 | 4 034 |
-| Valorisation culturelle et commerciale | 3 | 11 106 | 8 609 | 0 | 0 | 0 | 0 | 11 109 | 8 612 |
-| + | 135 | 11 107 | 8 856 | 0 | 0 | 0 | 25 | 11 242 | 9 016 |
-| Total | 161 615 | 66 360 | 60 530 | 0 | 0 | 53 998 | 31 232 | 281 973 | 253 377 |
-| + | 163 559 | 58 970 | 56 643 | 0 | 0 | 36 215 | 17 712 | 258 744 | 237 915 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 36 238 | 22 359 | 21 365 | 0 | 0 | 0 | 0 | 58 597 | 57 603 |
+| + | Compte financier * | 37 066 | 18 627 | 19 549 | 0 | 0 | 0 | 0 | 55 693 | 56 615 |
+| Éducation artistique et culturelle - Médiation | Budget initial | 2 568 | 1 814 | 1 839 | 0 | 0 | 0 | 0 | 4 382 | 4 407 |
+| + | Compte financier * | 2 895 | 1 682 | 1 443 | 0 | 0 | 5 | 5 | 4 582 | 4 343 |
+| Fonctions supports |  | 122 806 | 31 082 | 28 718 | 0 | 0 | 44 340 | 26 419 | 198 228 | 177 943 |
+| (Théâtre en ordre de marche) |  | 123 463 | 27 554 | 26 796 | 0 | 0 | 26 452 | 13 648 | 177 469 | 163 907 |
+| Monuments historiques | Budget initial | 0 | 0 | 0 | 0 | 0 | 9 658 | 4 813 | 9 658 | 4 813 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 9 758 | 4 034 | 9 758 | 4 034 |
+| Valorisation culturelle et commerciale | Budget initial | 3 | 11 106 | 8 609 | 0 | 0 | 0 | 0 | 11 109 | 8 612 |
+| + | Compte financier * | 135 | 11 107 | 8 856 | 0 | 0 | 0 | 25 | 11 242 | 9 016 |
+| Total | Budget initial | 161 615 | 66 360 | 60 530 | 0 | 0 | 53 998 | 31 232 | 281 973 | 253 377 |
+| + | Compte financier * | 163 559 | 58 970 | 56 643 | 0 | 0 | 36 215 | 17 712 | 258 744 | 237 915 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -11794,21 +11776,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p283-t151 pages=283 unite="(en milliers d'euros)" -->
+<!-- tableau id=p283-t151 pages=283 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 1 609 | 4 822 | 4 314 | 0 | 0 | 0 | 0 | 6 431 | 5 923 |
-| + | 1 679 | 4 283 | 4 259 | 0 | 0 | 21 | 15 | 5 983 | 5 953 |
-| Éducation artistique et culturelle – Médiation | 229 | 561 | 561 | 0 | 0 | 0 | 0 | 790 | 790 |
-| + | 85 | 341 | 339 | 0 | 0 | 0 | 0 | 426 | 424 |
-| Fonctions supports | 9 406 | 2 996 | 3 178 | 0 | 0 | 7 795 | 14 927 | 20 197 | 27 511 |
-| (Théâtre en ordre de marche) | 9 716 | 2 749 | 2 886 | 0 | 0 | 4 710 | 6 187 | 17 176 | 18 790 |
-| Valorisation culturelle et commerciale | 0 | 556 | 556 | 0 | 0 | 0 | 0 | 556 | 556 |
-| + | 26 | 590 | 523 | 0 | 0 | 0 | 0 | 616 | 549 |
-| Total | 11 244 | 8 935 | 8 609 | 0 | 0 | 7 795 | 14 927 | 27 975 | 34 781 |
-| + | 11 506 | 7 963 | 8 007 | 0 | 0 | 4 731 | 6 202 | 24 201 | 25 715 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 1 609 | 4 822 | 4 314 | 0 | 0 | 0 | 0 | 6 431 | 5 923 |
+| + | Compte financier * | 1 679 | 4 283 | 4 259 | 0 | 0 | 21 | 15 | 5 983 | 5 953 |
+| Éducation artistique et culturelle – Médiation | Budget initial | 229 | 561 | 561 | 0 | 0 | 0 | 0 | 790 | 790 |
+| + | Compte financier * | 85 | 341 | 339 | 0 | 0 | 0 | 0 | 426 | 424 |
+| Fonctions supports |  | 9 406 | 2 996 | 3 178 | 0 | 0 | 7 795 | 14 927 | 20 197 | 27 511 |
+| (Théâtre en ordre de marche) |  | 9 716 | 2 749 | 2 886 | 0 | 0 | 4 710 | 6 187 | 17 176 | 18 790 |
+| Valorisation culturelle et commerciale | Budget initial | 0 | 556 | 556 | 0 | 0 | 0 | 0 | 556 | 556 |
+| + | Compte financier * | 26 | 590 | 523 | 0 | 0 | 0 | 0 | 616 | 549 |
+| Total | Budget initial | 11 244 | 8 935 | 8 609 | 0 | 0 | 7 795 | 14 927 | 27 975 | 34 781 |
+| + | Compte financier * | 11 506 | 7 963 | 8 007 | 0 | 0 | 4 731 | 6 202 | 24 201 | 25 715 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -12030,19 +12012,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p287-t636 pages=287 unite="(en milliers d'euros)" -->
+<!-- tableau id=p287-t636 pages=287 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 1 937 | 1 946 | 1 946 | 0 | 0 | 0 | 0 | 3 884 | 3 884 |
-| + | 1 550 | 1 813 | 1 769 | 0 | 0 | 0 | 0 | 3 363 | 3 319 |
-| Education artistique et culturelle - Médiation | 346 | 208 | 208 | 0 | 0 | 0 | 0 | 554 | 554 |
-| + | 431 | 198 | 198 | 0 | 0 | 0 | 0 | 629 | 629 |
-| Théâtre en ordre de marche | 6 999 | 2 665 | 2 237 | 0 | 0 | 1 137 | 1 073 | 10 801 | 10 308 |
-| + | 6 958 | 2 114 | 1 997 | 0 | 0 | 1 042 | 617 | 10 113 | 9 571 |
-| Total | 9 282 | 4 819 | 4 391 | 0 | 0 | 1 137 | 1 073 | 15 238 | 14 745 |
-| + | 8 939 | 4 125 | 3 964 | 0 | 0 | 1 042 | 617 | 14 106 | 13 520 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 1 937 | 1 946 | 1 946 | 0 | 0 | 0 | 0 | 3 884 | 3 884 |
+| + | Compte financier * | 1 550 | 1 813 | 1 769 | 0 | 0 | 0 | 0 | 3 363 | 3 319 |
+| Education artistique et culturelle - Médiation | Budget initial | 346 | 208 | 208 | 0 | 0 | 0 | 0 | 554 | 554 |
+| + | Compte financier * | 431 | 198 | 198 | 0 | 0 | 0 | 0 | 629 | 629 |
+| Théâtre en ordre de marche | Budget initial | 6 999 | 2 665 | 2 237 | 0 | 0 | 1 137 | 1 073 | 10 801 | 10 308 |
+| + | Compte financier * | 6 958 | 2 114 | 1 997 | 0 | 0 | 1 042 | 617 | 10 113 | 9 571 |
+| Total | Budget initial | 9 282 | 4 819 | 4 391 | 0 | 0 | 1 137 | 1 073 | 15 238 | 14 745 |
+| + | Compte financier * | 8 939 | 4 125 | 3 964 | 0 | 0 | 1 042 | 617 | 14 106 | 13 520 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -12259,21 +12241,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p292-t424 pages=292 unite="(en milliers d'euros)" -->
+<!-- tableau id=p292-t424 pages=292 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 1 998 | 3 624 | 3 624 | 0 | 0 | 0 | 0 | 5 622 | 5 622 |
-| + | 1 985 | 3 597 | 3 625 | 0 | 0 | 0 | 0 | 5 582 | 5 610 |
-| Education artistique et culturelle | 72 | 293 | 293 | 0 | 0 | 0 | 0 | 365 | 365 |
-| + | 72 | 332 | 325 | 0 | 0 | 0 | 0 | 404 | 397 |
-| Fonctions supports | 9 900 | 2 587 | 2 587 | 0 | 0 | 515 | 1 220 | 13 002 | 13 707 |
-| + | 9 531 | 2 232 | 2 318 | 0 | 0 | 1 799 | 2 235 | 13 562 | 14 084 |
-| Valorisation culturelle et commerciale | 33 | 97 | 97 | 0 | 0 | 0 | 0 | 130 | 130 |
-| + | 29 | 76 | 76 | 0 | 0 | 0 | 0 | 105 | 105 |
-| Total | 12 003 | 6 602 | 6 602 | 0 | 0 | 515 | 1 220 | 19 120 | 19 825 |
-| + | 11 617 | 6 236 | 6 345 | 0 | 0 | 1 799 | 2 235 | 19 653 | 20 197 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 1 998 | 3 624 | 3 624 | 0 | 0 | 0 | 0 | 5 622 | 5 622 |
+| + | Compte financier * | 1 985 | 3 597 | 3 625 | 0 | 0 | 0 | 0 | 5 582 | 5 610 |
+| Education artistique et culturelle | Budget initial | 72 | 293 | 293 | 0 | 0 | 0 | 0 | 365 | 365 |
+| + | Compte financier * | 72 | 332 | 325 | 0 | 0 | 0 | 0 | 404 | 397 |
+| Fonctions supports | Budget initial | 9 900 | 2 587 | 2 587 | 0 | 0 | 515 | 1 220 | 13 002 | 13 707 |
+| + | Compte financier * | 9 531 | 2 232 | 2 318 | 0 | 0 | 1 799 | 2 235 | 13 562 | 14 084 |
+| Valorisation culturelle et commerciale | Budget initial | 33 | 97 | 97 | 0 | 0 | 0 | 0 | 130 | 130 |
+| + | Compte financier * | 29 | 76 | 76 | 0 | 0 | 0 | 0 | 105 | 105 |
+| Total | Budget initial | 12 003 | 6 602 | 6 602 | 0 | 0 | 515 | 1 220 | 19 120 | 19 825 |
+| + | Compte financier * | 11 617 | 6 236 | 6 345 | 0 | 0 | 1 799 | 2 235 | 19 653 | 20 197 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -12497,27 +12479,25 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p297-t424 pages=297 unite="(en milliers d'euros)" -->
+<!-- tableau id=p297-t424 pages=297 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses artistiques | 1 487 | 1 682 | 1 721 | 0 | 0 | 114 | 114 | 3 282 | 3 321 |
-| + | 1 542 | 1 881 | 1 806 | 0 | 0 | 31 | 616 | 3 454 | 3 964 |
-| Education artistique et culturelle - Médiation | 79 | 111 | 111 | 0 | 0 | 0 | 0 | 189 | 189 |
-| + | 36 | 54 | 54 | 0 | 0 | 0 | 0 | 90 | 90 |
-| Enseignement, services communs et | 233 | 214 | 214 | 61 | 61 | 50 | 50 | 558 | 558 |
-| + | 207 | 180 | 173 | 52 | 52 | 51 | 48 | 490 | 480 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 5 892 | 1 903 | 2 013 | 0 | 0 | 1 898 | 2 591 | 9 693 | 10 496 |
-| + | 6 457 | 1 733 | 1 772 | 0 | 0 | 1 679 | 1 485 | 9 869 | 9 714 |
-| Fonctions supports de l'école supérieure d'art | 670 | 24 | 24 | 0 | 0 | 0 | 0 | 694 | 694 |
-| + | 0 | 33 | 37 | 0 | 0 | 0 | 0 | 33 | 37 |
-| dramatique |  |  |  |  |  |  |  |  |  |
-| Valorisation culturelle et commerciale | 0 | 2 | 2 | 0 | 0 | 0 | 0 | 2 | 2 |
-| + | 0 | 11 | 11 | 0 | 0 | 0 | 0 | 11 | 11 |
-| Total | 8 361 | 3 935 | 4 084 | 61 | 61 | 2 061 | 2 754 | 14 419 | 15 260 |
-| + | 8 241 | 3 894 | 3 853 | 52 | 52 | 1 761 | 2 149 | 13 948 | 14 296 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses artistiques | Budget initial | 1 487 | 1 682 | 1 721 | 0 | 0 | 114 | 114 | 3 282 | 3 321 |
+| + | Compte financier * | 1 542 | 1 881 | 1 806 | 0 | 0 | 31 | 616 | 3 454 | 3 964 |
+| Education artistique et culturelle - Médiation | Budget initial | 79 | 111 | 111 | 0 | 0 | 0 | 0 | 189 | 189 |
+| + | Compte financier * | 36 | 54 | 54 | 0 | 0 | 0 | 0 | 90 | 90 |
+| Enseignement, services communs et pédagogiques | Budget initial | 233 | 214 | 214 | 61 | 61 | 50 | 50 | 558 | 558 |
+| + | Compte financier * | 207 | 180 | 173 | 52 | 52 | 51 | 48 | 490 | 480 |
+| Fonctions supports | Budget initial | 5 892 | 1 903 | 2 013 | 0 | 0 | 1 898 | 2 591 | 9 693 | 10 496 |
+| + | Compte financier * | 6 457 | 1 733 | 1 772 | 0 | 0 | 1 679 | 1 485 | 9 869 | 9 714 |
+| Fonctions supports de l'école supérieure d'art dramatique | Budget initial | 670 | 24 | 24 | 0 | 0 | 0 | 0 | 694 | 694 |
+| + | Compte financier * | 0 | 33 | 37 | 0 | 0 | 0 | 0 | 33 | 37 |
+| Valorisation culturelle et commerciale | Budget initial | 0 | 2 | 2 | 0 | 0 | 0 | 0 | 2 | 2 |
+| + | Compte financier * | 0 | 11 | 11 | 0 | 0 | 0 | 0 | 11 | 11 |
+| Total | Budget initial | 8 361 | 3 935 | 4 084 | 61 | 61 | 2 061 | 2 754 | 14 419 | 15 260 |
+| + | Compte financier * | 8 241 | 3 894 | 3 853 | 52 | 52 | 1 761 | 2 149 | 13 948 | 14 296 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -12747,23 +12727,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p303-t151 pages=303 unite="(en milliers d'euros)" -->
+<!-- tableau id=p303-t151 pages=303 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 2 382 | 3 256 | 0 | 0 | 475 | 430 | 2 857 | 3 686 |
-| + | 0 | 2 409 | 3 046 | 0 | 0 | 315 | 338 | 2 724 | 3 384 |
-| Collections | 0 | 2 111 | 2 095 | 0 | 0 | 2 078 | 2 014 | 4 189 | 4 109 |
-| + | 0 | 1 362 | 1 637 | 0 | 0 | 2 501 | 2 141 | 3 863 | 3 778 |
-| Fonctions supports | 24 582 | 1 569 | 1 619 | 0 | 0 | 310 | 310 | 26 460 | 26 510 |
-| + | 24 631 | 2 258 | 1 891 | 0 | 0 | 210 | 175 | 27 099 | 26 696 |
-| Production | 0 | 236 | 236 | 0 | 0 | 417 | 367 | 653 | 603 |
-| + | 0 | 127 | 134 | 0 | 0 | 251 | 283 | 378 | 417 |
-| Publics/programmation culturelle | 0 | 1 500 | 1 344 | 0 | 0 | 0 | 0 | 1 500 | 1 344 |
-| + | 0 | 2 383 | 1 762 | 0 | 0 | 0 | 0 | 2 383 | 1 762 |
-| Total | 24 582 | 7 798 | 8 549 | 0 | 0 | 3 280 | 3 121 | 35 660 | 36 252 |
-| + | 24 631 | 8 539 | 8 470 | 0 | 0 | 3 277 | 2 937 | 36 447 | 36 038 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 2 382 | 3 256 | 0 | 0 | 475 | 430 | 2 857 | 3 686 |
+| + | Compte financier * | 0 | 2 409 | 3 046 | 0 | 0 | 315 | 338 | 2 724 | 3 384 |
+| Collections | Budget initial | 0 | 2 111 | 2 095 | 0 | 0 | 2 078 | 2 014 | 4 189 | 4 109 |
+| + | Compte financier * | 0 | 1 362 | 1 637 | 0 | 0 | 2 501 | 2 141 | 3 863 | 3 778 |
+| Fonctions supports | Budget initial | 24 582 | 1 569 | 1 619 | 0 | 0 | 310 | 310 | 26 460 | 26 510 |
+| + | Compte financier * | 24 631 | 2 258 | 1 891 | 0 | 0 | 210 | 175 | 27 099 | 26 696 |
+| Production | Budget initial | 0 | 236 | 236 | 0 | 0 | 417 | 367 | 653 | 603 |
+| + | Compte financier * | 0 | 127 | 134 | 0 | 0 | 251 | 283 | 378 | 417 |
+| Publics/programmation culturelle | Budget initial | 0 | 1 500 | 1 344 | 0 | 0 | 0 | 0 | 1 500 | 1 344 |
+| + | Compte financier * | 0 | 2 383 | 1 762 | 0 | 0 | 0 | 0 | 2 383 | 1 762 |
+| Total | Budget initial | 24 582 | 7 798 | 8 549 | 0 | 0 | 3 280 | 3 121 | 35 660 | 36 252 |
+| + | Compte financier * | 24 631 | 8 539 | 8 470 | 0 | 0 | 3 277 | 2 937 | 36 447 | 36 038 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -14867,21 +14847,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p361-t412 pages=361 unite="(en milliers d'euros)" -->
+<!-- tableau id=p361-t412 pages=361 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement | 1 407 | 320 | 340 | 170 | 170 | 118 | 548 | 2 015 | 2 465 |
-| + | 1 327 | 392 | 396 | 165 | 165 | 140 | 550 | 2 025 | 2 438 |
-| Recherche | 56 | 26 | 26 | 0 | 0 | 0 | 0 | 82 | 82 |
-| + | 26 | 16 | 16 | 0 | 0 | 0 | 0 | 43 | 43 |
-| Support | 1 403 | 1 007 | 1 087 | 0 | 0 | 50 | 50 | 2 460 | 2 540 |
-| + | 1 421 | 12 385 | 1 028 | 0 | 0 | 0 | 0 | 13 806 | 2 449 |
-| Valorisation et diffusion culturelle | 4 | 34 | 42 | 0 | 0 | 0 | 0 | 38 | 45 |
-| + | 6 | 47 | 47 | 0 | 0 | 2 960 | 169 | 3 013 | 222 |
-| Total | 2 869 | 1 387 | 1 494 | 170 | 170 | 168 | 598 | 4 595 | 5 132 |
-| + | 2 780 | 12 840 | 1 487 | 165 | 165 | 3 101 | 719 | 18 886 | 5 151 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement | Budget initial | 1 407 | 320 | 340 | 170 | 170 | 118 | 548 | 2 015 | 2 465 |
+| + | Compte financier * | 1 327 | 392 | 396 | 165 | 165 | 140 | 550 | 2 025 | 2 438 |
+| Recherche | Budget initial | 56 | 26 | 26 | 0 | 0 | 0 | 0 | 82 | 82 |
+| + | Compte financier * | 26 | 16 | 16 | 0 | 0 | 0 | 0 | 43 | 43 |
+| Support | Budget initial | 1 403 | 1 007 | 1 087 | 0 | 0 | 50 | 50 | 2 460 | 2 540 |
+| + | Compte financier * | 1 421 | 12 385 | 1 028 | 0 | 0 | 0 | 0 | 13 806 | 2 449 |
+| Valorisation et diffusion culturelle | Budget initial | 4 | 34 | 42 | 0 | 0 | 0 | 0 | 38 | 45 |
+| + | Compte financier * | 6 | 47 | 47 | 0 | 0 | 2 960 | 169 | 3 013 | 222 |
+| Total | Budget initial | 2 869 | 1 387 | 1 494 | 170 | 170 | 168 | 598 | 4 595 | 5 132 |
+| + | Compte financier * | 2 780 | 12 840 | 1 487 | 165 | 165 | 3 101 | 719 | 18 886 | 5 151 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -15114,22 +15094,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p366-t610 pages=366 unite="(en milliers d'euros)" -->
+<!-- tableau id=p366-t610 pages=366 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignements, services communs et | 8 030 | 1 355 | 1 372 | 0 | 0 | 415 | 435 | 9 800 | 9 837 |
-| + | 7 629 | 1 324 | 1 304 | 0 | 0 | 420 | 334 | 9 373 | 9 266 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 4 993 | 2 367 | 2 367 | 0 | 0 | 1 547 | 1 547 | 8 908 | 8 908 |
-| + | 5 152 | 2 257 | 2 168 | 0 | 0 | 884 | 804 | 8 293 | 8 123 |
-| Recherche | 32 | 46 | 46 | 0 | 0 | 0 | 0 | 78 | 78 |
-| + | 13 | 42 | 13 | 0 | 0 | 0 | 0 | 55 | 26 |
-| Valorisation et diffusion culturelle | 0 | 72 | 72 | 0 | 0 | 11 | 11 | 82 | 82 |
-| + | 0 | 50 | 62 | 0 | 0 | 9 | 0 | 59 | 62 |
-| Total | 13 055 | 3 841 | 3 858 | 0 | 0 | 1 973 | 1 993 | 18 869 | 18 906 |
-| + | 12 794 | 3 672 | 3 547 | 0 | 0 | 1 313 | 1 138 | 17 779 | 17 478 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignements, services communs et pédagogiques | Budget initial | 8 030 | 1 355 | 1 372 | 0 | 0 | 415 | 435 | 9 800 | 9 837 |
+| + | Compte financier * | 7 629 | 1 324 | 1 304 | 0 | 0 | 420 | 334 | 9 373 | 9 266 |
+| Fonctions support | Budget initial | 4 993 | 2 367 | 2 367 | 0 | 0 | 1 547 | 1 547 | 8 908 | 8 908 |
+| + | Compte financier * | 5 152 | 2 257 | 2 168 | 0 | 0 | 884 | 804 | 8 293 | 8 123 |
+| Recherche | Budget initial | 32 | 46 | 46 | 0 | 0 | 0 | 0 | 78 | 78 |
+| + | Compte financier * | 13 | 42 | 13 | 0 | 0 | 0 | 0 | 55 | 26 |
+| Valorisation et diffusion culturelle | Budget initial | 0 | 72 | 72 | 0 | 0 | 11 | 11 | 82 | 82 |
+| + | Compte financier * | 0 | 50 | 62 | 0 | 0 | 9 | 0 | 59 | 62 |
+| Total | Budget initial | 13 055 | 3 841 | 3 858 | 0 | 0 | 1 973 | 1 993 | 18 869 | 18 906 |
+| + | Compte financier * | 12 794 | 3 672 | 3 547 | 0 | 0 | 1 313 | 1 138 | 17 779 | 17 478 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -15376,22 +15355,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p372-t610 pages=372 unite="(en milliers d'euros)" -->
+<!-- tableau id=p372-t610 pages=372 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignements, services communs et | 16 958 | 2 309 | 2 309 | 0 | 0 | 1 583 | 1 625 | 20 850 | 20 892 |
-| + | 16 862 | 2 040 | 1 980 | 0 | 0 | 1 228 | 602 | 20 130 | 19 445 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 6 244 | 5 303 | 6 580 | 0 | 0 | 6 616 | 6 391 | 18 162 | 19 215 |
-| + | 5 758 | 4 803 | 6 204 | 0 | 0 | 3 820 | 4 679 | 14 382 | 16 642 |
-| Recherche | 0 | 40 | 40 | 0 | 0 | 0 | 0 | 40 | 40 |
-| + | 3 | 42 | 44 | 0 | 0 | 0 | 0 | 45 | 46 |
-| Valorisation et diffusion culturelle | 0 | 573 | 573 | 0 | 0 | 97 | 97 | 670 | 670 |
-| + | 0 | 668 | 511 | 0 | 0 | 97 | 87 | 766 | 598 |
-| Total | 23 202 | 8 225 | 9 502 | 0 | 0 | 8 296 | 8 113 | 39 722 | 40 817 |
-| + | 22 623 | 7 553 | 8 740 | 0 | 0 | 5 145 | 5 368 | 35 322 | 36 731 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignements, services communs et pédagogiques | Budget initial | 16 958 | 2 309 | 2 309 | 0 | 0 | 1 583 | 1 625 | 20 850 | 20 892 |
+| + | Compte financier * | 16 862 | 2 040 | 1 980 | 0 | 0 | 1 228 | 602 | 20 130 | 19 445 |
+| Fonctions support | Budget initial | 6 244 | 5 303 | 6 580 | 0 | 0 | 6 616 | 6 391 | 18 162 | 19 215 |
+| + | Compte financier * | 5 758 | 4 803 | 6 204 | 0 | 0 | 3 820 | 4 679 | 14 382 | 16 642 |
+| Recherche | Budget initial | 0 | 40 | 40 | 0 | 0 | 0 | 0 | 40 | 40 |
+| + | Compte financier * | 3 | 42 | 44 | 0 | 0 | 0 | 0 | 45 | 46 |
+| Valorisation et diffusion culturelle | Budget initial | 0 | 573 | 573 | 0 | 0 | 97 | 97 | 670 | 670 |
+| + | Compte financier * | 0 | 668 | 511 | 0 | 0 | 97 | 87 | 766 | 598 |
+| Total | Budget initial | 23 202 | 8 225 | 9 502 | 0 | 0 | 8 296 | 8 113 | 39 722 | 40 817 |
+| + | Compte financier * | 22 623 | 7 553 | 8 740 | 0 | 0 | 5 145 | 5 368 | 35 322 | 36 731 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -15622,22 +15600,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p379-t151 pages=379 unite="(en milliers d'euros)" -->
+<!-- tableau id=p379-t151 pages=379 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement, services communs et | 0 | 873 | 884 | 0 | 0 | 92 | 118 | 965 | 1 002 |
-| + | 0 | 941 | 918 | 0 | 0 | 99 | 99 | 1 040 | 1 017 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 4 381 | 2 114 | 2 425 | 0 | 0 | 1 103 | 827 | 7 598 | 7 633 |
-| + | 4 396 | 2 318 | 2 564 | 0 | 0 | 596 | 340 | 7 310 | 7 300 |
-| Recherche | 0 | 127 | 127 | 0 | 0 | 2 | 2 | 129 | 129 |
-| + | 0 | 140 | 108 | 0 | 0 | 2 | 2 | 142 | 110 |
-| Valorisation et diffusion culturelle | 0 | 205 | 455 | 0 | 0 | 0 | 0 | 205 | 455 |
-| + | 0 | 514 | 412 | 0 | 0 | 0 | 0 | 514 | 412 |
-| Total | 4 381 | 3 318 | 3 890 | 0 | 0 | 1 197 | 947 | 8 896 | 9 218 |
-| + | 4 396 | 3 913 | 4 001 | 0 | 0 | 697 | 440 | 9 006 | 8 837 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement, services communs et pédagogiques | Budget initial | 0 | 873 | 884 | 0 | 0 | 92 | 118 | 965 | 1 002 |
+| + | Compte financier * | 0 | 941 | 918 | 0 | 0 | 99 | 99 | 1 040 | 1 017 |
+| Fonctions support | Budget initial | 4 381 | 2 114 | 2 425 | 0 | 0 | 1 103 | 827 | 7 598 | 7 633 |
+| + | Compte financier * | 4 396 | 2 318 | 2 564 | 0 | 0 | 596 | 340 | 7 310 | 7 300 |
+| Recherche | Budget initial | 0 | 127 | 127 | 0 | 0 | 2 | 2 | 129 | 129 |
+| + | Compte financier * | 0 | 140 | 108 | 0 | 0 | 2 | 2 | 142 | 110 |
+| Valorisation et diffusion culturelle | Budget initial | 0 | 205 | 455 | 0 | 0 | 0 | 0 | 205 | 455 |
+| + | Compte financier * | 0 | 514 | 412 | 0 | 0 | 0 | 0 | 514 | 412 |
+| Total | Budget initial | 4 381 | 3 318 | 3 890 | 0 | 0 | 1 197 | 947 | 8 896 | 9 218 |
+| + | Compte financier * | 4 396 | 3 913 | 4 001 | 0 | 0 | 697 | 440 | 9 006 | 8 837 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -16514,22 +16491,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p397-t610 pages=397 unite="(en milliers d'euros)" -->
+<!-- tableau id=p397-t610 pages=397 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement, services communs et | 5 524 | 1 061 | 1 071 | 0 | 0 | 210 | 210 | 6 796 | 6 805 |
-| + | 5 700 | 1 366 | 1 088 | 0 | 0 | 301 | 221 | 7 367 | 7 008 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 4 786 | 2 032 | 2 051 | 0 | 0 | 794 | 5 089 | 7 612 | 11 926 |
-| + | 4 514 | 1 974 | 2 142 | 0 | 0 | 3 787 | 3 553 | 10 275 | 10 209 |
-| Recherche | 794 | 633 | 645 | 0 | 0 | 30 | 30 | 1 457 | 1 469 |
-| + | 800 | 382 | 372 | 0 | 0 | 19 | 18 | 1 202 | 1 190 |
-| Valorisation et diffusion culturelle | 0 | 2 460 | 2 577 | 0 | 0 | 0 | 0 | 2 460 | 2 577 |
-| + | 0 | 739 | 709 | 0 | 0 | 40 | 34 | 779 | 743 |
-| Total | 11 105 | 6 185 | 6 343 | 0 | 0 | 1 034 | 5 329 | 18 324 | 22 777 |
-| + | 11 015 | 4 461 | 4 311 | 0 | 0 | 4 148 | 3 825 | 19 623 | 19 151 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement, services communs et pédagogiques | Budget initial | 5 524 | 1 061 | 1 071 | 0 | 0 | 210 | 210 | 6 796 | 6 805 |
+| + | Compte financier * | 5 700 | 1 366 | 1 088 | 0 | 0 | 301 | 221 | 7 367 | 7 008 |
+| Fonctions supports | Budget initial | 4 786 | 2 032 | 2 051 | 0 | 0 | 794 | 5 089 | 7 612 | 11 926 |
+| + | Compte financier * | 4 514 | 1 974 | 2 142 | 0 | 0 | 3 787 | 3 553 | 10 275 | 10 209 |
+| Recherche | Budget initial | 794 | 633 | 645 | 0 | 0 | 30 | 30 | 1 457 | 1 469 |
+| + | Compte financier * | 800 | 382 | 372 | 0 | 0 | 19 | 18 | 1 202 | 1 190 |
+| Valorisation et diffusion culturelle | Budget initial | 0 | 2 460 | 2 577 | 0 | 0 | 0 | 0 | 2 460 | 2 577 |
+| + | Compte financier * | 0 | 739 | 709 | 0 | 0 | 40 | 34 | 779 | 743 |
+| Total | Budget initial | 11 105 | 6 185 | 6 343 | 0 | 0 | 1 034 | 5 329 | 18 324 | 22 777 |
+| + | Compte financier * | 11 015 | 4 461 | 4 311 | 0 | 0 | 4 148 | 3 825 | 19 623 | 19 151 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -16785,21 +16761,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p403-t151 pages=403 unite="(en milliers d'euros)" -->
+<!-- tableau id=p403-t151 pages=403 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement et pédagogie | 4 903 | 1 296 | 1 296 | 0 | 0 | 354 | 354 | 6 553 | 6 553 |
-| + | 0 | 1 332 | 1 324 | 0 | 0 | 553 | 443 | 1 884 | 1 768 |
-| Fonctions supports | 1 210 | 3 729 | 3 687 | 0 | 0 | 775 | 809 | 5 714 | 5 706 |
-| + | 7 098 | 3 943 | 3 785 | 0 | 0 | 651 | 718 | 11 693 | 11 601 |
-| Recherche | 42 | 81 | 81 | 0 | 0 | 0 | 0 | 123 | 123 |
-| + | 0 | 42 | 41 | 0 | 0 | 0 | 0 | 42 | 41 |
-| Valorisation et développement culturel | 1 448 | 1 312 | 1 315 | 0 | 0 | 401 | 419 | 3 161 | 3 182 |
-| + | 0 | 1 097 | 1 112 | 0 | 0 | 300 | 169 | 1 397 | 1 281 |
-| Total | 7 603 | 6 418 | 6 379 | 0 | 0 | 1 530 | 1 582 | 15 552 | 15 565 |
-| + | 7 098 | 6 414 | 6 262 | 0 | 0 | 1 503 | 1 330 | 15 015 | 14 690 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement et pédagogie | Budget initial | 4 903 | 1 296 | 1 296 | 0 | 0 | 354 | 354 | 6 553 | 6 553 |
+| + | Compte financier * | 0 | 1 332 | 1 324 | 0 | 0 | 553 | 443 | 1 884 | 1 768 |
+| Fonctions supports | Budget initial | 1 210 | 3 729 | 3 687 | 0 | 0 | 775 | 809 | 5 714 | 5 706 |
+| + | Compte financier * | 7 098 | 3 943 | 3 785 | 0 | 0 | 651 | 718 | 11 693 | 11 601 |
+| Recherche | Budget initial | 42 | 81 | 81 | 0 | 0 | 0 | 0 | 123 | 123 |
+| + | Compte financier * | 0 | 42 | 41 | 0 | 0 | 0 | 0 | 42 | 41 |
+| Valorisation et développement culturel | Budget initial | 1 448 | 1 312 | 1 315 | 0 | 0 | 401 | 419 | 3 161 | 3 182 |
+| + | Compte financier * | 0 | 1 097 | 1 112 | 0 | 0 | 300 | 169 | 1 397 | 1 281 |
+| Total | Budget initial | 7 603 | 6 418 | 6 379 | 0 | 0 | 1 530 | 1 582 | 15 552 | 15 565 |
+| + | Compte financier * | 7 098 | 6 414 | 6 262 | 0 | 0 | 1 503 | 1 330 | 15 015 | 14 690 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -17070,22 +17046,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p408-t424 pages=408 unite="(en milliers d'euros)" -->
+<!-- tableau id=p408-t424 pages=408 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement, services communs et | 3 794 | 486 | 486 | 99 | 99 | 84 | 84 | 4 463 | 4 463 |
-| + | 3 579 | 589 | 540 | 143 | 143 | 117 | 67 | 4 429 | 4 330 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 1 550 | 1 429 | 984 | 0 | 0 | 421 | 439 | 3 399 | 2 972 |
-| + | 1 644 | 1 852 | 1 066 | 0 | 0 | 481 | 540 | 3 977 | 3 251 |
-| Recherche | 350 | 410 | 410 | 0 | 0 | 0 | 0 | 760 | 760 |
-| + | 427 | 223 | 276 | 0 | 0 | 0 | 0 | 650 | 703 |
-| Valorisation et diffusion culturelle | 250 | 76 | 76 | 0 | 0 | 0 | 0 | 326 | 326 |
-| + | 205 | 85 | 85 | 0 | 0 | 0 | 0 | 290 | 290 |
-| Total | 5 944 | 2 401 | 1 956 | 99 | 99 | 504 | 522 | 8 948 | 8 521 |
-| + | 5 856 | 2 749 | 1 966 | 143 | 143 | 598 | 607 | 9 346 | 8 573 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement, services communs et pédagogiques | Budget initial | 3 794 | 486 | 486 | 99 | 99 | 84 | 84 | 4 463 | 4 463 |
+| + | Compte financier * | 3 579 | 589 | 540 | 143 | 143 | 117 | 67 | 4 429 | 4 330 |
+| Fonctions supports | Budget initial | 1 550 | 1 429 | 984 | 0 | 0 | 421 | 439 | 3 399 | 2 972 |
+| + | Compte financier * | 1 644 | 1 852 | 1 066 | 0 | 0 | 481 | 540 | 3 977 | 3 251 |
+| Recherche | Budget initial | 350 | 410 | 410 | 0 | 0 | 0 | 0 | 760 | 760 |
+| + | Compte financier * | 427 | 223 | 276 | 0 | 0 | 0 | 0 | 650 | 703 |
+| Valorisation et diffusion culturelle | Budget initial | 250 | 76 | 76 | 0 | 0 | 0 | 0 | 326 | 326 |
+| + | Compte financier * | 205 | 85 | 85 | 0 | 0 | 0 | 0 | 290 | 290 |
+| Total | Budget initial | 5 944 | 2 401 | 1 956 | 99 | 99 | 504 | 522 | 8 948 | 8 521 |
+| + | Compte financier * | 5 856 | 2 749 | 1 966 | 143 | 143 | 598 | 607 | 9 346 | 8 573 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -17345,23 +17320,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p414-t151 pages=414 unite="(en milliers d'euros)" -->
+<!-- tableau id=p414-t151 pages=414 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignements, services communs et | 3 039 | 1 296 | 1 296 | 0 | 0 | 545 | 545 | 4 880 | 4 880 |
-| + | 2 781 | 1 206 | 1 206 | 0 | 0 | 568 | 548 | 4 555 | 4 535 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 5 701 | 3 338 | 3 338 | 0 | 0 | 902 | 752 | 9 941 | 9 791 |
-| + | 5 239 | 3 288 | 3 202 | 0 | 0 | 433 | 229 | 8 960 | 8 670 |
-| Recherche | 24 | 30 | 30 | 0 | 0 | 0 | 0 | 54 | 54 |
-| + | 20 | 24 | 24 | 0 | 0 | 0 | 0 | 44 | 44 |
-| Valorisation et diffusion culturelles | 96 | 92 | 92 | 0 | 0 | 0 | 0 | 188 | 188 |
-| + | 50 | 51 | 57 | 0 | 0 | 0 | 0 | 101 | 107 |
-| Démocratisation |  |  |  |  |  |  |  |  |  |
-| Total | 8 859 | 4 756 | 4 756 | 0 | 0 | 1 447 | 1 297 | 15 062 | 14 912 |
-| + | 8 090 | 4 570 | 4 489 | 0 | 0 | 1 000 | 778 | 13 660 | 13 357 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignements, services communs et pédagogiques | Budget initial | 3 039 | 1 296 | 1 296 | 0 | 0 | 545 | 545 | 4 880 | 4 880 |
+| + | Compte financier * | 2 781 | 1 206 | 1 206 | 0 | 0 | 568 | 548 | 4 555 | 4 535 |
+| Fonctions supports | Budget initial | 5 701 | 3 338 | 3 338 | 0 | 0 | 902 | 752 | 9 941 | 9 791 |
+| + | Compte financier * | 5 239 | 3 288 | 3 202 | 0 | 0 | 433 | 229 | 8 960 | 8 670 |
+| Recherche | Budget initial | 24 | 30 | 30 | 0 | 0 | 0 | 0 | 54 | 54 |
+| + | Compte financier * | 20 | 24 | 24 | 0 | 0 | 0 | 0 | 44 | 44 |
+| Valorisation et diffusion culturelles Démocratisation | Budget initial | 96 | 92 | 92 | 0 | 0 | 0 | 0 | 188 | 188 |
+| + | Compte financier * | 50 | 51 | 57 | 0 | 0 | 0 | 0 | 101 | 107 |
+| Total | Budget initial | 8 859 | 4 756 | 4 756 | 0 | 0 | 1 447 | 1 297 | 15 062 | 14 912 |
+| + | Compte financier * | 8 090 | 4 570 | 4 489 | 0 | 0 | 1 000 | 778 | 13 660 | 13 357 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -17624,22 +17597,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p420-t151 pages=420 unite="(en milliers d'euros)" -->
+<!-- tableau id=p420-t151 pages=420 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement, services communs et | 1 653 | 1 875 | 1 897 | 0 | 0 | 223 | 277 | 3 751 | 3 827 |
-| + | 1 290 | 1 397 | 1 414 | 0 | 0 | 229 | 105 | 2 916 | 2 809 |
-| pédagogiques |  |  |  |  |  |  |  |  |  |
-| Fonctions supports | 4 782 | 1 305 | 2 383 | 0 | 0 | 60 | 248 | 6 147 | 7 413 |
-| + | 4 713 | 1 201 | 2 243 | 0 | 0 | 45 | 207 | 5 960 | 7 164 |
-| Recherche | 0 | 85 | 85 | 0 | 0 | 0 | 0 | 85 | 85 |
-| + | 0 | 41 | 40 | 0 | 0 | 5 | 11 | 45 | 51 |
-| Valorisation et diffusion culturelle | 0 | 79 | 79 | 0 | 0 | 6 | 6 | 85 | 85 |
-| + | 0 | 71 | 81 | 0 | 0 | 0 | 0 | 71 | 81 |
-| Total | 6 435 | 3 344 | 4 443 | 0 | 0 | 289 | 531 | 10 068 | 11 410 |
-| + | 6 003 | 2 710 | 3 778 | 0 | 0 | 279 | 323 | 8 992 | 10 104 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement, services communs et pédagogiques | Budget initial | 1 653 | 1 875 | 1 897 | 0 | 0 | 223 | 277 | 3 751 | 3 827 |
+| + | Compte financier * | 1 290 | 1 397 | 1 414 | 0 | 0 | 229 | 105 | 2 916 | 2 809 |
+| Fonctions supports | Budget initial | 4 782 | 1 305 | 2 383 | 0 | 0 | 60 | 248 | 6 147 | 7 413 |
+| + | Compte financier * | 4 713 | 1 201 | 2 243 | 0 | 0 | 45 | 207 | 5 960 | 7 164 |
+| Recherche | Budget initial | 0 | 85 | 85 | 0 | 0 | 0 | 0 | 85 | 85 |
+| + | Compte financier * | 0 | 41 | 40 | 0 | 0 | 5 | 11 | 45 | 51 |
+| Valorisation et diffusion culturelle | Budget initial | 0 | 79 | 79 | 0 | 0 | 6 | 6 | 85 | 85 |
+| + | Compte financier * | 0 | 71 | 81 | 0 | 0 | 0 | 0 | 71 | 81 |
+| Total | Budget initial | 6 435 | 3 344 | 4 443 | 0 | 0 | 289 | 531 | 10 068 | 11 410 |
+| + | Compte financier * | 6 003 | 2 710 | 3 778 | 0 | 0 | 279 | 323 | 8 992 | 10 104 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -17902,25 +17874,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p426-t583 pages=426 unite="(en milliers d'euros)" -->
+<!-- tableau id=p426-t583 pages=426 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 0 | 23 624 | 19 018 | 0 | 0 | 27 078 | 21 874 | 50 702 | 40 893 |
-| + | 0 | 32 961 | 21 679 | 0 | 0 | 15 056 | 14 598 | 48 017 | 36 277 |
-| Collections / Activités scientifiques et de | 0 | 2 149 | 1 766 | 0 | 0 | 268 | 253 | 2 416 | 2 019 |
-| + | 0 | 1 924 | 1 879 | 0 | 0 | 240 | 249 | 2 164 | 2 127 |
-| recherche |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 78 940 | 15 435 | 15 781 | 0 | 0 | 2 695 | 2 006 | 97 070 | 96 726 |
-| + | 78 520 | 13 792 | 14 862 | 0 | 0 | 2 082 | 957 | 94 394 | 94 339 |
-| Programmation/Product ion culturelle et | 0 | 7 240 | 6 817 | 0 | 0 | 12 545 | 11 540 | 19 785 | 18 357 |
-| + | 0 | 6 096 | 6 042 | 0 | 0 | 10 871 | 7 563 | 16 967 | 13 605 |
-| scientifique |  |  |  |  |  |  |  |  |  |
-| Publics | 0 | 6 316 | 5 826 | 0 | 0 | 648 | 685 | 6 964 | 6 511 |
-| + | 0 | 5 708 | 5 466 | 0 | 0 | 392 | 460 | 6 100 | 5 926 |
-| Total | 78 940 | 54 764 | 49 208 | 0 | 0 | 43 234 | 36 358 | 176 938 | 164 507 |
-| + | 78 520 | 60 480 | 49 927 | 0 | 0 | 28 641 | 23 827 | 167 642 | 152 274 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines | Budget initial | 0 | 23 624 | 19 018 | 0 | 0 | 27 078 | 21 874 | 50 702 | 40 893 |
+| + | Compte financier * | 0 | 32 961 | 21 679 | 0 | 0 | 15 056 | 14 598 | 48 017 | 36 277 |
+| Collections / Activités scientifiques et de recherche | Budget initial | 0 | 2 149 | 1 766 | 0 | 0 | 268 | 253 | 2 416 | 2 019 |
+| + | Compte financier * | 0 | 1 924 | 1 879 | 0 | 0 | 240 | 249 | 2 164 | 2 127 |
+| Fonctions support | Budget initial | 78 940 | 15 435 | 15 781 | 0 | 0 | 2 695 | 2 006 | 97 070 | 96 726 |
+| + | Compte financier * | 78 520 | 13 792 | 14 862 | 0 | 0 | 2 082 | 957 | 94 394 | 94 339 |
+| Programmation/Product ion culturelle et scientifique | Budget initial | 0 | 7 240 | 6 817 | 0 | 0 | 12 545 | 11 540 | 19 785 | 18 357 |
+| + | Compte financier * | 0 | 6 096 | 6 042 | 0 | 0 | 10 871 | 7 563 | 16 967 | 13 605 |
+| Publics | Budget initial | 0 | 6 316 | 5 826 | 0 | 0 | 648 | 685 | 6 964 | 6 511 |
+| + | Compte financier * | 0 | 5 708 | 5 466 | 0 | 0 | 392 | 460 | 6 100 | 5 926 |
+| Total | Budget initial | 78 940 | 54 764 | 49 208 | 0 | 0 | 43 234 | 36 358 | 176 938 | 164 507 |
+| + | Compte financier * | 78 520 | 60 480 | 49 927 | 0 | 0 | 28 641 | 23 827 | 167 642 | 152 274 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -19317,21 +19287,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p464-t151 pages=464 unite="(en milliers d'euros)" -->
+<!-- tableau id=p464-t151 pages=464 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| autres charges | 0 | 102 | 145 | 0 | 0 | 0 | 0 | 102 | 145 |
-| + | 0 | 42 | 52 | 0 | 0 | 0 | 0 | 42 | 52 |
-| bâtiments et domaines | 0 | 3 306 | 1 763 | 0 | 0 | 10 900 | 3 940 | 14 206 | 5 703 |
-| + | 0 | 3 559 | 1 948 | 0 | 0 | 11 428 | 3 336 | 14 988 | 5 284 |
-| fonctionnement | 227 | 1 512 | 1 193 | 0 | 0 | 27 | 107 | 1 765 | 1 527 |
-| + | 179 | 1 284 | 926 | 0 | 0 | 26 | 24 | 1 490 | 1 129 |
-| masse salariale | 10 331 | 0 | 0 | 0 | 0 | 0 | 0 | 10 331 | 10 331 |
-| + | 9 837 | 0 | 0 | 0 | 0 | 0 | 0 | 9 837 | 9 837 |
-| Total | 10 558 | 4 919 | 3 101 | 0 | 0 | 10 927 | 4 047 | 26 404 | 17 705 |
-| + | 10 016 | 4 886 | 2 925 | 0 | 0 | 11 455 | 3 360 | 26 357 | 16 302 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| autres charges | Budget initial | 0 | 102 | 145 | 0 | 0 | 0 | 0 | 102 | 145 |
+| + | Compte financier * | 0 | 42 | 52 | 0 | 0 | 0 | 0 | 42 | 52 |
+| bâtiments et domaines | Budget initial | 0 | 3 306 | 1 763 | 0 | 0 | 10 900 | 3 940 | 14 206 | 5 703 |
+| + | Compte financier * | 0 | 3 559 | 1 948 | 0 | 0 | 11 428 | 3 336 | 14 988 | 5 284 |
+| fonctionnement | Budget initial | 227 | 1 512 | 1 193 | 0 | 0 | 27 | 107 | 1 765 | 1 527 |
+| + | Compte financier * | 179 | 1 284 | 926 | 0 | 0 | 26 | 24 | 1 490 | 1 129 |
+| masse salariale | Budget initial | 10 331 | 0 | 0 | 0 | 0 | 0 | 0 | 10 331 | 10 331 |
+| + | Compte financier * | 9 837 | 0 | 0 | 0 | 0 | 0 | 0 | 9 837 | 9 837 |
+| Total | Budget initial | 10 558 | 4 919 | 3 101 | 0 | 0 | 10 927 | 4 047 | 26 404 | 17 705 |
+| + | Compte financier * | 10 016 | 4 886 | 2 925 | 0 | 0 | 11 455 | 3 360 | 26 357 | 16 302 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

@@ -155,17 +155,17 @@ Les données concernant l’évolution des surfaces de bureaux utilisées par le
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p010-t228 pages=10 unite="(en millions d’euros)" -->
+<!-- tableau id=p010-t228 pages=10 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Exécution au 30 juin 2018 | 2019 |
-| --- | --- | --- |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 31 | 121 |
-| + | 64 | 162 |
-| › Amélioration de la performance énergétique du parc immobilier de l’État (Accélérer la transition écologique) | 31 | 121 |
-| + | 64 | 162 |
-| Total | 31 | 121 |
-| + | 64 | 162 |
+| Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 31 | 121 |
+| + | CP | 64 | 162 |
+| › Amélioration de la performance énergétique du parc immobilier de l’État (Accélérer la transition écologique) | AE | 31 | 121 |
+| + | CP | 64 | 162 |
+| Total | AE | 31 | 121 |
+| + | CP | 64 | 162 |
 <!-- /tableau -->
 
 Depuis 2018, le compte contribue à la réalisation du grand plan d'investissement (GPI) à travers deux de ses priorités : accélérer la transition énergétique et construire l’État à l’âge numérique, dans son volet « investir aujourd’hui dans l’action publique pour dépenser moins demain ». S'agissant de la transition écologique, des travaux lourds de rénovation et de restructuration offrent l'occasion d'améliorer l'isolation des immeubles, de retenir des équipements permettant de réduire les consommations de fluides. Par ailleurs, la remise à niveau du parc immobilier permet in fine de réduire les moyens consacrés aux dépenses d'entretien correctifs et de développer une politique préventive d'entretien plus économique sur la durée.

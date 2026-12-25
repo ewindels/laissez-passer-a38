@@ -127,17 +127,17 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p008-t239 pages=8 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 551 – Provision relative aux rémunérations publiques | 285 526 298 | 285 526 298 |  | 285 526 298 | 70 000 000 |
-| + | 285 526 298 | 285 526 298 |  | 285 526 298 | 70 000 000 |
-| › Dépenses de personnel (Titre 2) | 285 526 298 | 285 526 298 |  | 285 526 298 | 70 000 000 |
-| + | 285 526 298 | 285 526 298 |  | 285 526 298 | 70 000 000 |
-| 552 – Dépenses accidentelles et imprévisibles | 525 000 000 | 525 000 000 |  | 525 000 000 | 425 000 000 |
-| + | 225 000 000 | 225 000 000 |  | 225 000 000 | 125 000 000 |
-| › Autres dépenses (Hors titre 2) | 525 000 000 | 525 000 000 |  | 525 000 000 | 425 000 000 |
-| + | 225 000 000 | 225 000 000 |  | 225 000 000 | 125 000 000 |
+<!-- tableau id=p008-t239 pages=8 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 551 – Provision relative aux rémunérations publiques | AE | 285 526 298 | 285 526 298 |  | 285 526 298 | 70 000 000 |
+| + | CP | 285 526 298 | 285 526 298 |  | 285 526 298 | 70 000 000 |
+| › Dépenses de personnel (Titre 2) | AE | 285 526 298 | 285 526 298 |  | 285 526 298 | 70 000 000 |
+| + | CP | 285 526 298 | 285 526 298 |  | 285 526 298 | 70 000 000 |
+| 552 – Dépenses accidentelles et imprévisibles | AE | 525 000 000 | 525 000 000 |  | 525 000 000 | 425 000 000 |
+| + | CP | 225 000 000 | 225 000 000 |  | 225 000 000 | 125 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 525 000 000 | 525 000 000 |  | 525 000 000 | 425 000 000 |
+| + | CP | 225 000 000 | 225 000 000 |  | 225 000 000 | 125 000 000 |
 <!-- /tableau -->
 
 <!-- p. 9 -->

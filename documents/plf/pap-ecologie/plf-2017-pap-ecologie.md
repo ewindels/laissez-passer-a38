@@ -1596,15 +1596,15 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qua
 <!-- p. 56 -->
 <!-- entete-page: 56 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-<!-- tableau id=p056-t125 pages=56 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 216 | 0 | 0 | 0 | 0 | 0 | 216 |
-| + | 41,5 | 5,6 | 6,1 | 6,5 | 5,4 | 149,5 | 214,6 |
-| Fonctionnement | 40,5 | 9,4 | 9 | 8 | 8,1 | 102,5 | 177,5 |
-| + | 40,5 | 9,4 | 9 | 8 | 8,1 | 102,5 | 177,5 |
-| Financement | 36 | 9,5 | 9,9 | 10,9 | 12,3 | 360,8 | 439,4 |
-| + | 36 | 9,5 | 9,9 | 10,9 | 12,3 | 360,8 | 439,4 |
+<!-- tableau id=p056-t125 pages=56 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 216 | 0 | 0 | 0 | 0 | 0 | 216 |
+| + | Crédits de paiement | 41,5 | 5,6 | 6,1 | 6,5 | 5,4 | 149,5 | 214,6 |
+| Fonctionnement | Autorisations d’engagement | 40,5 | 9,4 | 9 | 8 | 8,1 | 102,5 | 177,5 |
+| + | Crédits de paiement | 40,5 | 9,4 | 9 | 8 | 8,1 | 102,5 | 177,5 |
+| Financement | Autorisations d’engagement | 36 | 9,5 | 9,9 | 10,9 | 12,3 | 360,8 | 439,4 |
+| + | Crédits de paiement | 36 | 9,5 | 9,9 | 10,9 | 12,3 | 360,8 | 439,4 |
 <!-- /tableau -->
 
 Le nouvel échéancier AE/CP est issu de la prise en compte des points suivants : ·         l’avenant n°1 notifié le 30 avril 2015 du contrat signé en 2010 a notamment modifié l’annexe 13 bis révisée du détail des différentes redevances par ouvrages. Des erreurs matérielles ont ainsi pu être corrigées et le décalage de la livraison du 63e et dernier CEI (Trégueux) a été pris en compte par cette annexe modifiée ; ·         l’application des formules de révisions de prix pour les redevances d’entretien-maintenance (R3) et de GER (R4) a été effectuée telle que prévue par le contrat signé ; ·         le montant de la redevance énergie et fluides (R5) a été revu à la hausse suivant les consommations réelles des CEI par rapport aux prévisions initiales du contrat (environ 0,6 M€ par an) ; ·         la cotisation sur la valeur ajoutée des entreprises complète la redevance impôts et taxes (R6) par rapport aux prévisions initiales du contrat (environ 0,2 M€ par an) ; ·         le taux de TVA est actualisé à 20 % de la redevance HT à partir de 2014 par rapport au contrat. En tenant compte de l’ensemble des éléments pré cités qui ont une incidence sur la part fonctionnement, la redevance totale pour 2017 se monte à 25 M€ TTC. Le montant prévisionnel total des redevances à payer pour les trois prochaines années s’établit à environ 25,4 M€ par an. Sur cette base, la répartition entre les trois postes de dépenses est de l’ordre au global de 24 % pour l’investissement, 33 % pour le fonctionnement et 43 % pour le financement.
@@ -1649,15 +1649,15 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 <!-- p. 58 -->
 <!-- entete-page: 58 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-<!-- tableau id=p058-t125 pages=58 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 227,1 | 0 | 0 | 0 | 0 | 0 | 227,1 |
-| + | -1,2 | 12,9 | 11,6 | 4,9 | 4,6 | 186,7 | 219,5 |
-| Fonctionnement |  | 1,6 | 4,1 | 10,9 | 10,2 | 453,7 | 480,5 |
-| + |  | 1,6 | 4,1 | 10,9 | 10,2 | 453,7 | 480,5 |
-| Financement |  | 0,5 | 2,5 | 13,9 | 13,4 | 196,2 | 226,4 |
-| + |  | 0,5 | 2,5 | 13,9 | 13,4 | 196,2 | 226,4 |
+<!-- tableau id=p058-t125 pages=58 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 227,1 | 0 | 0 | 0 | 0 | 0 | 227,1 |
+| + | Crédits de paiement | -1,2 | 12,9 | 11,6 | 4,9 | 4,6 | 186,7 | 219,5 |
+| Fonctionnement | Autorisations d’engagement |  | 1,6 | 4,1 | 10,9 | 10,2 | 453,7 | 480,5 |
+| + | Crédits de paiement |  | 1,6 | 4,1 | 10,9 | 10,2 | 453,7 | 480,5 |
+| Financement | Autorisations d’engagement |  | 0,5 | 2,5 | 13,9 | 13,4 | 196,2 | 226,4 |
+| + | Crédits de paiement |  | 0,5 | 2,5 | 13,9 | 13,4 | 196,2 | 226,4 |
 <!-- /tableau -->
 
 L’échéancier ci-dessus a été mis à jour en tenant compte de l’évolution des indices entre 2013 et 2016. Les versements réellement réalisés sont inférieurs aux prévisions. Par ailleurs, cette baisse des indices pourrait également réduire les prochains versements, si elle se maintient. Les prévisions concernant la valeur des indices en période de construction ont été mises à jour pour tenir compte de cette baisse. La prise en compte de l’évolution réelle des indices avant 2016 et ses conséquences sur les indices après 2017 expliquent la différence entre les AE pour l’investissement, définies en 2013, et les CP pour l’investissement calculés chaque année.
@@ -15355,15 +15355,15 @@ Ce bail prévoit la rénovation de la paroi sud de la Grande Arche, propriété 
 <!-- p. 445 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 445 -->
 
-<!-- tableau id=p445-t125 pages=445 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 290,8 | 0 |  | 0 | 0 |  | 290,8 |
-| + | 0 | 0 | 12,3 | 7,5 | 9 | 202,2 | 230,9 |
-| Fonctionnement | 1,9 | 0 | 1,6 | 4,8 | 3 | 45,9 | 57,2 |
-| + | 1,9 | 0 | 1,6 | 4,8 | 3 | 45,9 | 57,2 |
-| Financement | 0 | 0 | 6,9 | 5,4 | 2,6 | 28,4 | 43,3 |
-| + | 0 | 0 | 6,9 | 8,8 | 9,1 | 78,4 | 103,2 |
+<!-- tableau id=p445-t125 pages=445 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 290,8 | 0 |  | 0 | 0 |  | 290,8 |
+| + | Crédits de paiement | 0 | 0 | 12,3 | 7,5 | 9 | 202,2 | 230,9 |
+| Fonctionnement | Autorisations d’engagement | 1,9 | 0 | 1,6 | 4,8 | 3 | 45,9 | 57,2 |
+| + | Crédits de paiement | 1,9 | 0 | 1,6 | 4,8 | 3 | 45,9 | 57,2 |
+| Financement | Autorisations d’engagement | 0 | 0 | 6,9 | 5,4 | 2,6 | 28,4 | 43,3 |
+| + | Crédits de paiement | 0 | 0 | 6,9 | 8,8 | 9,1 | 78,4 | 103,2 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / CBI POUR L'ACHAT DE LA TOUR SÉQUOIA
@@ -15388,15 +15388,15 @@ Le crédit-bail doit se terminer le 31 janvier 2033.
 *Cette date constitue la livraison du bâtiment, l’échéancier des paiements s’étalant jusqu’en 2033.
 <!-- /tableau -->
 
-<!-- tableau id=p445-t632 pages=445 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 479,8 | 0 | 0 | 0 | 0 | 0 | 479,8 |
-| + | 21,4 | 13,3 | 13,5 | 21,7 | 22,6 | 387,2 | 479,8 |
-| Fonctionnement | 3,7 | 2,4 | 2,4 | 2,4 | 2,5 | 37,2 | 50,7 |
-| + | 2,9 | 2,6 | 2,6 | 2,6 | 2,7 | 40,2 | 53,6 |
-| Financement | 40,7 | 0 | 0 | 0 | 0 | 0 | 40,7 |
-| + | 3,1 | 8,1 | 8,4 | 8,1 | 7,7 | 53 | 88,3 |
+<!-- tableau id=p445-t632 pages=445 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 479,8 | 0 | 0 | 0 | 0 | 0 | 479,8 |
+| + | Crédits de paiement | 21,4 | 13,3 | 13,5 | 21,7 | 22,6 | 387,2 | 479,8 |
+| Fonctionnement | Autorisations d’engagement | 3,7 | 2,4 | 2,4 | 2,4 | 2,5 | 37,2 | 50,7 |
+| + | Crédits de paiement | 2,9 | 2,6 | 2,6 | 2,6 | 2,7 | 40,2 | 53,6 |
+| Financement | Autorisations d’engagement | 40,7 | 0 | 0 | 0 | 0 | 0 | 40,7 |
+| + | Crédits de paiement | 3,1 | 8,1 | 8,4 | 8,1 | 7,7 | 53 | 88,3 |
 <!-- /tableau -->
 
 <!-- p. 446 -->

@@ -2366,17 +2366,17 @@ Le parc zoologique de Vincennes est une composante du Muséum national d’histo
 
 Le contrat de partenariat a été signé en 2010, avec la société CHRYSALYS SAS dont les actionnaires sont, au moment de la signature du contrat, des filiales du groupe Bouygues (Bouygues Bâtiment Ile de France, SODEARIF, Exprimm), le Fideppp, la Caisse des dépôts, Icade. L’échéancier prévoit des délais de 19 mois pour l’obtention de toutes les autorisations administratives nécessaires et de 27 mois de travaux, suivis d’une phase d’exploitation de 25 ans. Le contrat, d’un montant de 136 millions d’  euros hors taxes, est principalement financé par les ressources issues de l’exploitation du parc, l’État intervenant pour un montant forfaitaire de 30 M€, soldé en 2013.
 
-<!-- tableau id=p076-t454 pages=76 unite="(en millions d’euros)" -->
+<!-- tableau id=p076-t454 pages=76 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 Le parc zoologique est à nouveau en exploitation depuis 2014.
 
-| Autorisations d’engagement Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30 | 0 |  | 0 | 0 | 0 | 30 |
-| + |  | 7 | 18 | 5 |  |  | 30 |
-| Fonctionnement |  | 0 | 0 | 0 | 0 | 0 | 0 |
-| + |  | 0 |  |  |  |  | 0 |
-| Financement |  |  | 0 | 0 | 0 | 0 | 0 |
-| + |  | 0 |  |  |  |  | 0 |
+|  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 30 | 0 |  | 0 | 0 | 0 | 30 |
+| + | Crédits de paiement |  | 7 | 18 | 5 |  |  | 30 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Crédits de paiement |  | 0 |  |  |  |  | 0 |
+| Financement | Autorisations d’engagement |  |  | 0 | 0 | 0 | 0 | 0 |
+| + | Crédits de paiement |  | 0 |  |  |  |  | 0 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / UNIVERSITE DE TOULOUSE-LE-MIRAIL (TOULOUSE II)

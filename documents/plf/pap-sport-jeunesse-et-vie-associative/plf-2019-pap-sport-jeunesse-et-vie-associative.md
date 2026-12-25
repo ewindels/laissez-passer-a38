@@ -1190,15 +1190,15 @@ Le deuxième tableau ci-dessus présente un bilan de l’opération en termes de
 
 Dans le tableau ci-dessous, qui présente la dépense complète par nature, la colonne «2016 et avant» comprend les dépenses réalisées des années 2006 à 2016. À noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit.
 
-<!-- tableau id=p044-t691 pages=44 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 84,4 | 0 | 0 | 0 | 0 | 13,5 | 97,9 |
-| + | 36,6 | 1,6 | 1,7 | 1,8 | 1,8 | 43,6 | 87,1 |
-| Fonctionnement | 70,1 | 8,9 | 9,4 | 9,6 | 9,8 | 135,9 | 243,6 |
-| + | 69,8 | 9 | 9,5 | 9,6 | 9,8 | 135,9 | 243,6 |
-| Financement | 19 | 2,7 | 2,6 | 2,5 | 2,5 | 25,1 | 54,4 |
-| + | 19 | 2,7 | 2,6 | 2,5 | 2,5 | 25,1 | 54,4 |
+<!-- tableau id=p044-t691 pages=44 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 84,4 | 0 | 0 | 0 | 0 | 13,5 | 97,9 |
+| + | Crédits de paiement | 36,6 | 1,6 | 1,7 | 1,8 | 1,8 | 43,6 | 87,1 |
+| Fonctionnement | Autorisations d’engagement | 70,1 | 8,9 | 9,4 | 9,6 | 9,8 | 135,9 | 243,6 |
+| + | Crédits de paiement | 69,8 | 9 | 9,5 | 9,6 | 9,8 | 135,9 | 243,6 |
+| Financement | Autorisations d’engagement | 19 | 2,7 | 2,6 | 2,5 | 2,5 | 25,1 | 54,4 |
+| + | Crédits de paiement | 19 | 2,7 | 2,6 | 2,5 | 2,5 | 25,1 | 54,4 |
 <!-- /tableau -->
 
 <!-- p. 45 -->

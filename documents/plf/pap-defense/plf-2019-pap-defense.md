@@ -8423,16 +8423,15 @@ Les budgets, la durée et la valeur du projet seront communiqués au moment de l
 
 ### CONTRAT DE PARTENARIAT / PPP BALARD
 
-<!-- tableau id=p222-t416 pages=222 unite="(en millions d’euros)" -->
+<!-- tableau id=p222-t416 pages=222 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / PPP BALARD
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  |  | 762,4 | 10,1 |  |  | 772,5 |
-| + |  |  |  | 50,1 | 722,4 |  | 772,5 |
-| Fonctionnement |  |  | 183,6 | 143,6 |  |  | 327,2 |
-| + |  |  |  | 143,8 | 183,4 |  | 327,2 |
-| Financement |  |  |  |  |  |  |  |
+|  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  |  | 762,4 | 10,1 |  |  | 772,5 |
+| + | Crédits de paiement |  |  |  | 50,1 | 722,4 |  | 772,5 |
+| Fonctionnement Financement | Autorisations d’engagement |  |  | 183,6 | 143,6 |  |  | 327,2 |
+| + | Crédits de paiement |  |  |  | 143,8 | 183,4 |  | 327,2 |
 <!-- /tableau -->
 
 PLF 2019 - extrait du bleu budgétaire de la mission  DEFENSE Programme 212 – Soutien de la politique de défense

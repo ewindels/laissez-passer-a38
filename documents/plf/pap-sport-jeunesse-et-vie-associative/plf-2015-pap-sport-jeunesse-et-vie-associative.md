@@ -1195,16 +1195,15 @@ Le deuxième tableau ci-dessus présente un bilan de l’opération en termes de
 
 Dans le tableau ci-dessous, qui présente la dépense complète par nature, la colonne « 2013 et avant » du tableau comprend les dépenses réalisées des années 2006 à 2013. À noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit (cf. texte ci-après).
 
-<!-- tableau id=p038-t562 pages=38 unite="(en millions d’euros)" -->
-| Autorisations d’engagement | 2013 et avant | 2014 |  | 2015 | 2016 | 2017 | 2018 et après | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Crédits de paiement |  |  |  |  |  |  |  |  |  |
-| › Investissement | 84 |  | 0 | 0 | 0 | 0 | 15 |  | 99 |
-| + | 33 |  | 1,4 | 1,5 | 1,5 | 1,6 | 49,9 |  | 89 |
-| ›› Fonctionnement | 39,8 |  | 8,7 | 8,9 | 9,1 | 9,3 | 147,3 |  | 223 |
-| + | 39 |  | 9 | 9 | 9,2 | 9,5 | 147,3 |  | 223 |
-| ›› Financement | 12 |  | 2,9 | 2,8 | 2,8 | 2,7 | 32,9 |  | 56 |
-| + | 12 |  | 2,9 | 2,8 | 2,8 | 2,7 | 32,9 |  | 56 |
+<!-- tableau id=p038-t562 pages=38 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2013 et avant | 2014 |  | 2015 | 2016 | 2017 | 2018 et après | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 84 |  | 0 | 0 | 0 | 0 | 15 |  | 99 |
+| + | Crédits de paiement | 33 |  | 1,4 | 1,5 | 1,5 | 1,6 | 49,9 |  | 89 |
+| › Fonctionnement | Autorisations d’engagement | 39,8 |  | 8,7 | 8,9 | 9,1 | 9,3 | 147,3 |  | 223 |
+| + | Crédits de paiement | 39 |  | 9 | 9 | 9,2 | 9,5 | 147,3 |  | 223 |
+| › Financement | Autorisations d’engagement | 12 |  | 2,9 | 2,8 | 2,8 | 2,7 | 32,9 |  | 56 |
+| + | Crédits de paiement | 12 |  | 2,9 | 2,8 | 2,8 | 2,7 | 32,9 |  | 56 |
 <!-- /tableau -->
 
 ### Périmètre et état d’avancement du projet

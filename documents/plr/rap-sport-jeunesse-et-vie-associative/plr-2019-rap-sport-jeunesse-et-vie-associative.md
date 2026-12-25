@@ -1820,15 +1820,15 @@ Le contrat a permis de mettre en œuvre la rénovation de 14 bâtiments situés 
 
 Des critères de performance sont définis au contrat de partenariat pour les prestations de services qui sont à la charge du partenaire et pour les consommations d’énergie. Le contrat prévoit par ailleurs des procédures dites de « benchmark » pour certaines prestations. Cette analyse comparative des coûts permet de s’assurer, selon une certaine périodicité (5 ou 7 ans), que la prestation fournie par le titulaire du contrat est conforme à celle réalisée par d’autres prestataires dans des conditions économiques similaires.
 
-<!-- tableau id=p055-t642 pages=55 -->
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 84 438 799 | 84 438 799 | 0 | 0 | 1 260 000 | 1 252 130 | 500 000 | 500 000 | 13 464 372 |
-| + | 38 187 448 | 38 187 448 | 1 687 872 | 1 687 872 | 3 024 565 | 1 200 541 | 2 344 945 | 2 429 192 | 41 689 139 |
-| Fonctionnement | 79 070 121 | 79 070 121 | 8 917 864 | 8 917 864 | 9 457 486 | 8 857 864 | 9 222 299 | 9 407 345 | 137 452 322 |
-| + | 78 828 763 | 78 828 763 | 9 159 222 | 9 159 222 | 9 457 486 | 8 741 853 | 9 222 299 | 9 407 345 | 137 452 322 |
-| Financement | 21 652 307 | 21 652 307 | 2 609 725 | 2 609 725 | 2 533 033 | 2 533 033 | 2 452 651 | 2 368 404 | 22 774 830 |
-| + | 21 652 307 | 21 652 307 | 2 609 725 | 2 609 725 | 2 533 033 | 2 533 033 | 2 452 651 | 2 368 404 | 22 774 830 |
+<!-- tableau id=p055-t642 pages=55 lignes=AE|CP -->
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 84 438 799 | 84 438 799 | 0 | 0 | 1 260 000 | 1 252 130 | 500 000 | 500 000 | 13 464 372 |
+| + | CP | 38 187 448 | 38 187 448 | 1 687 872 | 1 687 872 | 3 024 565 | 1 200 541 | 2 344 945 | 2 429 192 | 41 689 139 |
+| Fonctionnement | AE | 79 070 121 | 79 070 121 | 8 917 864 | 8 917 864 | 9 457 486 | 8 857 864 | 9 222 299 | 9 407 345 | 137 452 322 |
+| + | CP | 78 828 763 | 78 828 763 | 9 159 222 | 9 159 222 | 9 457 486 | 8 741 853 | 9 222 299 | 9 407 345 | 137 452 322 |
+| Financement | AE | 21 652 307 | 21 652 307 | 2 609 725 | 2 609 725 | 2 533 033 | 2 533 033 | 2 452 651 | 2 368 404 | 22 774 830 |
+| + | CP | 21 652 307 | 21 652 307 | 2 609 725 | 2 609 725 | 2 533 033 | 2 533 033 | 2 452 651 | 2 368 404 | 22 774 830 |
 <!-- /tableau -->
 
 <!-- p. 56 -->

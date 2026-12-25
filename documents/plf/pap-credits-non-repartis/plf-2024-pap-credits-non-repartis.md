@@ -130,17 +130,17 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p009-t250 pages=9 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 551 – Provision relative aux rémunérations publiques | 80 000 000 | 80 000 000 |  | 80 000 000 | 285 526 298 |
-| + | 80 000 000 | 80 000 000 |  | 80 000 000 | 285 526 298 |
-| › Dépenses de personnel (Titre 2) | 80 000 000 | 80 000 000 |  | 80 000 000 | 285 526 298 |
-| + | 80 000 000 | 80 000 000 |  | 80 000 000 | 285 526 298 |
-| 552 – Dépenses accidentelles et imprévisibles | 2 074 000 000 | 1 374 000 000 |  | 1 374 000 000 | 525 000 000 |
-| + | 1 774 000 000 | 1 074 000 000 |  | 1 074 000 000 | 225 000 000 |
-| › Autres dépenses (Hors titre 2) | 2 074 000 000 | 1 374 000 000 |  | 1 374 000 000 | 525 000 000 |
-| + | 1 774 000 000 | 1 074 000 000 |  | 1 074 000 000 | 225 000 000 |
+<!-- tableau id=p009-t250 pages=9 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 551 – Provision relative aux rémunérations publiques | AE | 80 000 000 | 80 000 000 |  | 80 000 000 | 285 526 298 |
+| + | CP | 80 000 000 | 80 000 000 |  | 80 000 000 | 285 526 298 |
+| › Dépenses de personnel (Titre 2) | AE | 80 000 000 | 80 000 000 |  | 80 000 000 | 285 526 298 |
+| + | CP | 80 000 000 | 80 000 000 |  | 80 000 000 | 285 526 298 |
+| 552 – Dépenses accidentelles et imprévisibles | AE | 2 074 000 000 | 1 374 000 000 |  | 1 374 000 000 | 525 000 000 |
+| + | CP | 1 774 000 000 | 1 074 000 000 |  | 1 074 000 000 | 225 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 2 074 000 000 | 1 374 000 000 |  | 1 374 000 000 | 525 000 000 |
+| + | CP | 1 774 000 000 | 1 074 000 000 |  | 1 074 000 000 | 225 000 000 |
 <!-- /tableau -->
 
 <!-- p. 11 -->

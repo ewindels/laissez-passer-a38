@@ -2376,23 +2376,23 @@ Les écarts entre la loi de finances initiale (LFI) et la réalisation 2015 s’
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p066-t610 pages=66-67 -->
+<!-- tableau id=p066-t610 pages=66-67 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ENSTA Bretagne - Ecole nationale supérieure de techniques avancées Bretagne |  | 165 168 | 49 39 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 167 | 45 |  |  | 166 | 49 |  |
-| ENSTA ParisTech - Ecole nationale supérieure de techniques avancées ParisTech |  | 154 158 | 17 21 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 162 | 14 |  |  | 157 | 15 |  |
-| ISAE - Institut supérieur de l'aéronautique et de l'espace |  | 391 401 | 46 35 | 25 22 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 404 | 25 |  |  | 389 | 55 | 33 |
-| ONERA - Office national d'études et de recherches aérospatiales |  | 1 811 1 803 | 61 62 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 1 846 | 63 |  |  | 1 787 | 77 |  |
-| X - Ecole polytechnique |  | 948 962 | 228 202 | 18 16 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 2 521 | 210 | 16 |  | 2 468 | 238 | 17 |
-| Total ETP Total ETPT |  | 3 469 3 492 | 401 359 | 43 38 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 5 100 | 357 | 16 |  | 4 967 | 434 | 50 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSTA Bretagne - Ecole nationale supérieure de techniques avancées Bretagne | ETP |  | 165 168 | 49 39 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 167 | 45 |  |  | 166 | 49 |  |
+| ENSTA ParisTech - Ecole nationale supérieure de techniques avancées ParisTech | ETP |  | 154 158 | 17 21 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 162 | 14 |  |  | 157 | 15 |  |
+| ISAE - Institut supérieur de l'aéronautique et de l'espace | ETP |  | 391 401 | 46 35 | 25 22 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 404 | 25 |  |  | 389 | 55 | 33 |
+| ONERA - Office national d'études et de recherches aérospatiales | ETP |  | 1 811 1 803 | 61 62 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 1 846 | 63 |  |  | 1 787 | 77 |  |
+| X - Ecole polytechnique | ETP |  | 948 962 | 228 202 | 18 16 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 2 521 | 210 | 16 |  | 2 468 | 238 | 17 |
+| Total ETP Total ETPT | ETP |  | 3 469 3 492 | 401 359 | 43 38 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 5 100 | 357 | 16 |  | 4 967 | 434 | 50 |
 <!-- /tableau -->
 
 <!-- p. 67 -->
@@ -12815,23 +12815,23 @@ L’écart entre le montant de subventions pour charges de service public, repor
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p309-t623 pages=309-310 -->
+<!-- tableau id=p309-t623 pages=309-310 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ECPAD - Etablissement de communication et de production audiovisuelle de la défense |  | 264 262 | 0 0 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 279 | 0 |  |  | 255 | 0 |  |
-| Musée de l'air et de l'espace |  | 99 97 | 9 9 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 101 | 7 |  |  | 95 | 5 | 2 |
-| Musée de l'armée |  | 156 155 | 21 21 | 12 12 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  | 8 | 162 | 13 | 13 | 8 | 154 | 12 | 12 |
-| Musée national de la marine |  | 97 95 | 13 11 | 2 2 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 103 | 1 | 1 |  | 99 | 2 | 2 |
-| SHOM - Service hydrographique et océanographique de la marine |  | 486 492 | 26 28 | 9 10 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 491 | 25 | 9 |  | 487 | 20 | 8 |
-| Total ETP Total ETPT |  | 1 102 1 101 | 69 69 | 23 24 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 8 | 1 136 | 46 | 23 | 8 | 1 090 | 39 | 24 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ECPAD - Etablissement de communication et de production audiovisuelle de la défense | ETP |  | 264 262 | 0 0 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 279 | 0 |  |  | 255 | 0 |  |
+| Musée de l'air et de l'espace | ETP |  | 99 97 | 9 9 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 101 | 7 |  |  | 95 | 5 | 2 |
+| Musée de l'armée | ETP |  | 156 155 | 21 21 | 12 12 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  | 8 | 162 | 13 | 13 | 8 | 154 | 12 | 12 |
+| Musée national de la marine | ETP |  | 97 95 | 13 11 | 2 2 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 103 | 1 | 1 |  | 99 | 2 | 2 |
+| SHOM - Service hydrographique et océanographique de la marine | ETP |  | 486 492 | 26 28 | 9 10 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 491 | 25 | 9 |  | 487 | 20 | 8 |
+| Total ETP Total ETPT | ETP |  | 1 102 1 101 | 69 69 | 23 24 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  | 8 | 1 136 | 46 | 23 | 8 | 1 090 | 39 | 24 |
 <!-- /tableau -->
 
 <!-- p. 310 -->

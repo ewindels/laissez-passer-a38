@@ -575,21 +575,21 @@ Les ETPT évoluent à la hausse de 15,67 ETPT, du fait d’une promotion à 70 �
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p019-t180 pages=19 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 129 – Coordination du travail gouvernemental | 828 181 411 | 881 693 809 |  | 881 693 809 | 909 249 251 |
-| + | 863 921 450 | 917 433 848 |  | 917 433 848 | 924 329 528 |
-| › Dépenses de personnel (Titre 2) | 290 398 080 | 293 331 006 |  | 293 331 006 | 300 025 769 |
-| + | 290 398 080 | 293 331 006 |  | 293 331 006 | 300 025 769 |
-| › Autres dépenses (Hors titre 2) | 537 783 331 | 588 362 803 |  | 588 362 803 | 609 223 482 |
-| + | 573 523 370 | 624 102 842 |  | 624 102 842 | 624 303 759 |
-| 308 – Protection des droits et libertés | 133 810 455 | 139 451 701 |  | 139 451 701 | 153 728 147 |
-| + | 129 761 620 | 135 402 866 |  | 135 402 866 | 141 455 030 |
-| › Dépenses de personnel (Titre 2) | 59 863 035 | 63 729 867 |  | 63 729 867 | 68 055 039 |
-| + | 59 863 035 | 63 729 867 |  | 63 729 867 | 68 055 039 |
-| › Autres dépenses (Hors titre 2) | 73 947 420 | 75 721 834 |  | 75 721 834 | 85 673 108 |
-| + | 69 898 585 | 71 672 999 |  | 71 672 999 | 73 399 991 |
+<!-- tableau id=p019-t180 pages=19 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 129 – Coordination du travail gouvernemental | AE | 828 181 411 | 881 693 809 |  | 881 693 809 | 909 249 251 |
+| + | CP | 863 921 450 | 917 433 848 |  | 917 433 848 | 924 329 528 |
+| › Dépenses de personnel (Titre 2) | AE | 290 398 080 | 293 331 006 |  | 293 331 006 | 300 025 769 |
+| + | CP | 290 398 080 | 293 331 006 |  | 293 331 006 | 300 025 769 |
+| › Autres dépenses (Hors titre 2) | AE | 537 783 331 | 588 362 803 |  | 588 362 803 | 609 223 482 |
+| + | CP | 573 523 370 | 624 102 842 |  | 624 102 842 | 624 303 759 |
+| 308 – Protection des droits et libertés | AE | 133 810 455 | 139 451 701 |  | 139 451 701 | 153 728 147 |
+| + | CP | 129 761 620 | 135 402 866 |  | 135 402 866 | 141 455 030 |
+| › Dépenses de personnel (Titre 2) | AE | 59 863 035 | 63 729 867 |  | 63 729 867 | 68 055 039 |
+| + | CP | 59 863 035 | 63 729 867 |  | 63 729 867 | 68 055 039 |
+| › Autres dépenses (Hors titre 2) | AE | 73 947 420 | 75 721 834 |  | 75 721 834 | 85 673 108 |
+| + | CP | 69 898 585 | 71 672 999 |  | 71 672 999 | 73 399 991 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

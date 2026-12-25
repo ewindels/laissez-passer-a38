@@ -4107,19 +4107,17 @@ La rubrique « autres » reprend les crédits consacrés à l’insertion des pe
 
 ### AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-<!-- tableau id=p119-t520 pages=119 unite="(en millions d’euros)" -->
+<!-- tableau id=p119-t520 pages=119 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-|  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  |  |  |  |  |  |  |  |
-| Crédits de paiement |  |  |  |  |  |  |  |  |  |
-| › Investissement |  | 189 | 189 |  | 3 | 0 |  | 0 | 0 |
-| + |  | 18 | 18 |  | 4 | 4 |  | 4 | 4 |
-| ›› Fonctionnement |  | 70 | 70 |  | 14 | 14 |  | 13 | 13 |
-| + |  | 70 | 70 |  | 14 | 14 |  | 13 | 13 |
-| ›› Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 189 | 189 |  | 3 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 18 | 18 |  | 4 | 4 |  | 4 | 4 |
+| › Fonctionnement | Autorisations d’engagement |  | 70 | 70 |  | 14 | 14 |  | 13 | 13 |
+| + | Crédits de paiement |  | 70 | 70 |  | 14 | 14 |  | 13 | 13 |
+| › Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 Dans le cadre de la mise en œuvre du schéma pluriannuel de stratégie immobilière du ministère, la direction centrale du renseignement intérieur est installée dans un immeuble situé à Levallois-Perret, où avaient préalablement été regroupés plusieurs directions et services spécialisés. Cet immeuble a fait l’objet d’une procédure de location avec option d'achat (LOA) engagée en 2006. Les crédits consacrés au financement de l’opération sont compris dans les crédits de fonctionnement.
@@ -4129,17 +4127,17 @@ Dans le cadre de la mise en œuvre du schéma pluriannuel de stratégie immobili
 
 ### AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-<!-- tableau id=p120-t142 pages=120 unite="(en millions d’euros)" -->
+<!-- tableau id=p120-t142 pages=120 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 161 | 161 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 2 | 2 |  | 3 | 3 |
-| Fonctionnement |  | 1 | 1 |  | 3 | 3 |  | 3 | 3 |
-| + |  | 1 | 1 |  | 3 | 3 |  | 3 | 3 |
-| Financement |  | 1 | 1 |  | 7 | 7 |  | 7 | 7 |
-| + |  | 1 | 1 |  | 7 | 7 |  | 7 | 7 |
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 161 | 161 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 2 | 2 |  | 3 | 3 |
+| Fonctionnement | Autorisations d’engagement |  | 1 | 1 |  | 3 | 3 |  | 3 | 3 |
+| + | Crédits de paiement |  | 1 | 1 |  | 3 | 3 |  | 3 | 3 |
+| Financement | Autorisations d’engagement |  | 1 | 1 |  | 7 | 7 |  | 7 | 7 |
+| + | Crédits de paiement |  | 1 | 1 |  | 7 | 7 |  | 7 | 7 |
 <!-- /tableau -->
 
 Le ministère de la défense a signé, en 2008, une autorisation d'occupation temporaire - location avec option d'achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA, portée par le programme 152 « Gendarmerie nationale », a été transférée en 2012 sur le programme 216 dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale.

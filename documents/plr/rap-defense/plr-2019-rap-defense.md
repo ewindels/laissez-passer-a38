@@ -10153,15 +10153,15 @@ Le projet se compose de deux parties :
 
 - une autre partie liée aux opérations d'infrastructure connexes au PPP, retracée à l’action 4 « Politique immobilière » du programme 212.
 
-<!-- tableau id=p252-t314 pages=252 -->
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0 | 0 | 18 400 000 | 13 080 000 | 10 110 000 | 12 030 000 | 15 710 000 | 16 910 000 | 779 360 000 |
-| + | 0 | 0 | 65 600 000 | 68 560 000 | 50 070 000 | 47 110 000 | 43 830 000 | 44 310 000 | 0 |
-| Fonctionnement | 0 | 0 | 137 130 000 | 129 210 000 | 143 590 000 | 142 190 000 | 139 480 000 | 150 110 000 | 170 260 000 |
-| + | 0 | 0 | 131 330 000 | 145 430 000 | 143 800 000 | 146 150 000 | 143 450 000 | 14 501 000 | 0 |
-| Financement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+<!-- tableau id=p252-t314 pages=252 lignes=AE|CP -->
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 0 | 0 | 18 400 000 | 13 080 000 | 10 110 000 | 12 030 000 | 15 710 000 | 16 910 000 | 779 360 000 |
+| + | CP | 0 | 0 | 65 600 000 | 68 560 000 | 50 070 000 | 47 110 000 | 43 830 000 | 44 310 000 | 0 |
+| Fonctionnement | AE | 0 | 0 | 137 130 000 | 129 210 000 | 143 590 000 | 142 190 000 | 139 480 000 | 150 110 000 | 170 260 000 |
+| + | CP | 0 | 0 | 131 330 000 | 145 430 000 | 143 800 000 | 146 150 000 | 143 450 000 | 14 501 000 | 0 |
+| Financement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 Le léger écart par rapport aux prévisions initiales en AE (+0,5 %) et en CP (-0,22%) s’explique par le décalage en 2019 de travaux d’adaptation initialement programmés en 2018, induisant ainsi un report d’une partie des paiements afférents.

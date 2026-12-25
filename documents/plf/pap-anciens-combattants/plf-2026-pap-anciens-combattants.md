@@ -359,20 +359,20 @@ La réduction progressive des délais de traitement demeure un objectif priorita
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p014-t225 pages=14 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | 1 816 528 043 | 1 765 050 569 |  | 1 765 050 569 | 1 652 495 770 |
-| + | 1 820 618 043 | 1 769 140 569 |  | 1 769 140 569 | 1 659 876 270 |
-| › Autres dépenses (Hors titre 2) | 1 816 528 043 | 1 765 050 569 |  | 1 765 050 569 | 1 652 495 770 |
-| + | 1 820 618 043 | 1 769 140 569 |  | 1 769 140 569 | 1 659 876 270 |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | 85 354 059 | 85 354 059 |  | 85 354 059 | 78 423 848 |
-| + | 85 354 059 | 85 354 059 |  | 85 354 059 | 78 423 848 |
-| seconde guerre mondiale |  |  |  |  |  |
-| › Dépenses de personnel (Titre 2) | 1 589 256 | 1 589 256 |  | 1 589 256 | 1 508 987 |
-| + | 1 589 256 | 1 589 256 |  | 1 589 256 | 1 508 987 |
-| › Autres dépenses (Hors titre 2) | 83 764 803 | 83 764 803 |  | 83 764 803 | 76 914 861 |
-| + | 83 764 803 | 83 764 803 |  | 83 764 803 | 76 914 861 |
+<!-- tableau id=p014-t225 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | AE | 1 816 528 043 | 1 765 050 569 |  | 1 765 050 569 | 1 652 495 770 |
+| + | CP | 1 820 618 043 | 1 769 140 569 |  | 1 769 140 569 | 1 659 876 270 |
+| › Autres dépenses (Hors titre 2) | AE | 1 816 528 043 | 1 765 050 569 |  | 1 765 050 569 | 1 652 495 770 |
+| + | CP | 1 820 618 043 | 1 769 140 569 |  | 1 769 140 569 | 1 659 876 270 |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | AE | 85 354 059 | 85 354 059 |  | 85 354 059 | 78 423 848 |
+| + | CP | 85 354 059 | 85 354 059 |  | 85 354 059 | 78 423 848 |
+| seconde guerre mondiale |  |  |  |  |  |  |
+| › Dépenses de personnel (Titre 2) | AE | 1 589 256 | 1 589 256 |  | 1 589 256 | 1 508 987 |
+| + | CP | 1 589 256 | 1 589 256 |  | 1 589 256 | 1 508 987 |
+| › Autres dépenses (Hors titre 2) | AE | 83 764 803 | 83 764 803 |  | 83 764 803 | 76 914 861 |
+| + | CP | 83 764 803 | 83 764 803 |  | 83 764 803 | 76 914 861 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

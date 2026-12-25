@@ -5898,45 +5898,45 @@ La direction générale de la sécurité intérieure est installée dans un imme
 <!-- p. 143 -->
 <!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 143 -->
 
-<!-- tableau id=p143-t126 pages=143 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 183 701 117 | 183 701 117 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 30 017 954 | 30 017 954 | 15 492 915 | 19 468 276 | 15 948 016 | 11 972 655 | 16 413 356 | 16 889 148 | 88 939 728 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 5 392 401 | 5 392 401 | 0 | 0 | 0 | 0 | 0 | 776 145 | 1 805 565 |
-| + | 2 302 046 | 2 302 046 | 1 153 485 | 1 422 956 | 1 031 312 | 761 841 | 905 558 | 776 145 | 1 805 565 |
+<!-- tableau id=p143-t126 pages=143 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 183 701 117 | 183 701 117 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 30 017 954 | 30 017 954 | 15 492 915 | 19 468 276 | 15 948 016 | 11 972 655 | 16 413 356 | 16 889 148 | 88 939 728 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 5 392 401 | 5 392 401 | 0 | 0 | 0 | 0 | 0 | 776 145 | 1 805 565 |
+| + | CP | 2 302 046 | 2 302 046 | 1 153 485 | 1 422 956 | 1 031 312 | 761 841 | 905 558 | 776 145 | 1 805 565 |
 <!-- /tableau -->
 
 ### MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT/CRÉDIT BAIL IMMOBILIER GARANCE
 
-<!-- tableau id=p143-t362 pages=143 -->
+<!-- tableau id=p143-t362 pages=143 lignes=AE|CP -->
 L’acquisition de l’immeuble « Le Garance » (Paris 20e), livré en 2015 et occupé par sept services du ministère de l’Intérieur, fait l’objet d’un crédit-bail immobilier (CBI) signé en 2014.
 
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 140 960 155 | 140 960 155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 26 197 385 | 26 197 385 | 8 628 342 | 8 636 635 | 8 920 685 | 8 920 685 | 9 211 303 | 9 508 625 | 78 493 815 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Financement | 16 894 292 | 16 894 292 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 6 833 833 | 6 833 833 | 1 829 156 | 1 829 156 | 1 692 898 | 1 692 898 | 1 552 184 | 1 406 913 | 3 579 308 |
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 140 960 155 | 140 960 155 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 26 197 385 | 26 197 385 | 8 628 342 | 8 636 635 | 8 920 685 | 8 920 685 | 9 211 303 | 9 508 625 | 78 493 815 |
+| Fonctionnement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Financement | AE | 16 894 292 | 16 894 292 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 6 833 833 | 6 833 833 | 1 829 156 | 1 829 156 | 1 692 898 | 1 692 898 | 1 552 184 | 1 406 913 | 3 579 308 |
 <!-- /tableau -->
 
 ### AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
 Le ministère de la Défense a signé, en 2008, une autorisation d’occupation temporaire – location avec option d’achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA relève du programme 216 depuis son transfert en 2012 par le programme 152 « Gendarmerie nationale », dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale du ministère de l’intérieur.
 
-<!-- tableau id=p143-t633 pages=143 -->
-| AE CP | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161 068 645 | 161 068 645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 19 510 132 | 19 510 132 | 3 233 291 | 3 233 291 | 3 356 488 | 3 356 488 | 3 519 162 | 3 672 029 | 127 777 543 |
-| Fonctionnement | 26 042 457 | 26 042 457 | 4 047 177 | 4 084 142 | 4 131 009 | 3 299 829 | 4 338 952 | 4 412 114 | 111 916 246 |
-| + | 26 042 457 | 26 042 457 | 4 047 177 | 4 084 142 | 4 131 009 | 3 299 829 | 4 338 952 | 4 412 114 | 111 916 246 |
-| Financement | 47 280 252 | 47 280 612 | 6 095 749 | 6 095 749 | 5 972 552 | 5 972 608 | 5 809 878 | 5 657 011 | 68 132 296 |
-| + | 47 280 252 | 47 280 612 | 6 095 749 | 6 095 749 | 5 972 552 | 5 972 608 | 5 809 878 | 5 657 011 | 68 132 296 |
+<!-- tableau id=p143-t633 pages=143 lignes=AE|CP -->
+|  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 161 068 645 | 161 068 645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 19 510 132 | 19 510 132 | 3 233 291 | 3 233 291 | 3 356 488 | 3 356 488 | 3 519 162 | 3 672 029 | 127 777 543 |
+| Fonctionnement | AE | 26 042 457 | 26 042 457 | 4 047 177 | 4 084 142 | 4 131 009 | 3 299 829 | 4 338 952 | 4 412 114 | 111 916 246 |
+| + | CP | 26 042 457 | 26 042 457 | 4 047 177 | 4 084 142 | 4 131 009 | 3 299 829 | 4 338 952 | 4 412 114 | 111 916 246 |
+| Financement | AE | 47 280 252 | 47 280 612 | 6 095 749 | 6 095 749 | 5 972 552 | 5 972 608 | 5 809 878 | 5 657 011 | 68 132 296 |
+| + | CP | 47 280 252 | 47 280 612 | 6 095 749 | 6 095 749 | 5 972 552 | 5 972 608 | 5 809 878 | 5 657 011 | 68 132 296 |
 <!-- /tableau -->
 
 <!-- p. 144 -->

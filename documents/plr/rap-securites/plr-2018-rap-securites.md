@@ -2151,30 +2151,30 @@ Le SIRH DIALOGUE 2 offre aux utilisateurs une ergonomie optimisée et une IHM (i
 
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant actualisé de 17 M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011. La convention cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
-<!-- tableau id=p054-t306 pages=54 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 8 000 000 | 8 000 000 | 0 |  | 0 |  |  |  |  |
-| + | 415 005 | 415 005 | 117 282 | 117 282 | 121 546 | 121 546 | 125 814 | 129 536 | 7 090 817 |
-| Fonctionnement | 1 000 000 | 1 000 000 | 0 |  | 0 |  |  |  |  |
-| + | 311 059 | 311 059 | 16 204 | 16 204 | 16 244 | 16 244 | 16 239 | 16 483 | 623 771 |
-| Financement | 8 000 000 | 8 000 000 | 0 |  | 0 |  |  |  |  |
-| + | 1 636 572 | 1 636 572 | 266 103 | 266 103 | 262 988 | 262 988 | 259 694 | 256 948 | 5 317 695 |
+<!-- tableau id=p054-t306 pages=54 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 8 000 000 | 8 000 000 | 0 |  | 0 |  |  |  |  |
+| + | CP | 415 005 | 415 005 | 117 282 | 117 282 | 121 546 | 121 546 | 125 814 | 129 536 | 7 090 817 |
+| Fonctionnement | AE | 1 000 000 | 1 000 000 | 0 |  | 0 |  |  |  |  |
+| + | CP | 311 059 | 311 059 | 16 204 | 16 204 | 16 244 | 16 244 | 16 239 | 16 483 | 623 771 |
+| Financement | AE | 8 000 000 | 8 000 000 | 0 |  | 0 |  |  |  |  |
+| + | CP | 1 636 572 | 1 636 572 | 266 103 | 266 103 | 262 988 | 262 988 | 259 694 | 256 948 | 5 317 695 |
 <!-- /tableau -->
 
 ### AOT-LOA / SAINT LOUIS
 
 L’opération de Saint Louis correspond à la construction d’un hôtel de police pour 65 agents. Cet immeuble de 1 700 m² de surface hors œuvre nette, pour un montant de 11,8 M€ a été livré le 1 er mars 2011. La convention cadre a été signée en 2007 et la LOA est conclue jusqu’en 2041.
 
-<!-- tableau id=p054-t508 pages=54 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 5 050 000 | 5 050 000 | 0 |  | 0 |  |  |  |  |
-| + | 373 484 | 373 484 | 79 482 | 79 482 | 84 235 | 84 235 | 89 272 | 95 656 | 4 327 871 |
-| Fonctionnement | 1 821 840 | 1 821 840 | 0 |  | 0 |  |  |  |  |
-| + | 351 985 | 351 985 | 62 826 | 62 826 | 63 603 | 63 603 | 64 089 | 64 730 | 1 213 607 |
-| Financement | 5 000 000 | 5 000 000 | 0 |  | 0 |  |  |  |  |
-| + | 1 424 438 | 1 424 438 | 233 910 | 233 910 | 229 158 | 229 158 | 224 121 | 218 782 | 2 669 591 |
+<!-- tableau id=p054-t508 pages=54 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 5 050 000 | 5 050 000 | 0 |  | 0 |  |  |  |  |
+| + | CP | 373 484 | 373 484 | 79 482 | 79 482 | 84 235 | 84 235 | 89 272 | 95 656 | 4 327 871 |
+| Fonctionnement | AE | 1 821 840 | 1 821 840 | 0 |  | 0 |  |  |  |  |
+| + | CP | 351 985 | 351 985 | 62 826 | 62 826 | 63 603 | 63 603 | 64 089 | 64 730 | 1 213 607 |
+| Financement | AE | 5 000 000 | 5 000 000 | 0 |  | 0 |  |  |  |  |
+| + | CP | 1 424 438 | 1 424 438 | 233 910 | 233 910 | 229 158 | 229 158 | 224 121 | 218 782 | 2 669 591 |
 <!-- /tableau -->
 
 ### AOT-LOA / MEAUX
@@ -2184,15 +2184,15 @@ L’opération de Meaux comprend la construction d’une annexe des services de 
 <!-- p. 55 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 55 -->
 
-<!-- tableau id=p055-t114 pages=55 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 285 824 | 34 285 824 | 0 |  | 0 |  |  |  |  |
-| + | 10 918 122 | 10 918 122 | 1 798 704 | 1 798 704 | 1 882 726 | 1 882 726 | 1 964 955 | 2 058 592 | 15 662 725 |
-| Fonctionnement | 6 071 528 | 6 071 528 | 692 390 | 692 390 | 697 420 | 697 420 | 839 947 | 868 925 | 3 739 673 |
-| + | 6 071 528 | 6 071 528 | 692 390 | 692 390 | 697 420 | 697 420 | 839 947 | 868 925 | 3 739 673 |
-| Financement | 10 091 828 | 10 091 828 | 900 403 | 900 403 | 846 521 | 846 521 | 745 758 | 662 731 | 2 464 133 |
-| + | 10 091 828 | 10 091 828 | 900 403 | 900 403 | 846 521 | 846 521 | 745 758 | 662 731 | 2 464 133 |
+<!-- tableau id=p055-t114 pages=55 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 34 285 824 | 34 285 824 | 0 |  | 0 |  |  |  |  |
+| + | CP | 10 918 122 | 10 918 122 | 1 798 704 | 1 798 704 | 1 882 726 | 1 882 726 | 1 964 955 | 2 058 592 | 15 662 725 |
+| Fonctionnement | AE | 6 071 528 | 6 071 528 | 692 390 | 692 390 | 697 420 | 697 420 | 839 947 | 868 925 | 3 739 673 |
+| + | CP | 6 071 528 | 6 071 528 | 692 390 | 692 390 | 697 420 | 697 420 | 839 947 | 868 925 | 3 739 673 |
+| Financement | AE | 10 091 828 | 10 091 828 | 900 403 | 900 403 | 846 521 | 846 521 | 745 758 | 662 731 | 2 464 133 |
+| + | CP | 10 091 828 | 10 091 828 | 900 403 | 900 403 | 846 521 | 846 521 | 745 758 | 662 731 | 2 464 133 |
 <!-- /tableau -->
 
 ### AOT-LOA / MONTEREAU, CHATEAU-THIERRY, VOIRON ET MEYZIEU
@@ -2205,15 +2205,15 @@ L’opération de Voiron, pour un montant total de 15,3 M€ TTC, comprend la co
 
 L’opération de Meyzieu concerne la construction d’un commissariat de police de 2 324 m² de SHON, pour 90 agents, pour une dépense totale de 16,3M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
-<!-- tableau id=p055-t477 pages=55 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 41 019 970 | 41 019 970 | 0 |  | 0 |  |  |  |  |
-| + | 13 239 816 | 13 239 816 | 1 766 903 | 1 766 903 | 2 228 957 | 2 228 957 | 2 409 026 | 2 347 228 | 19 028 040 |
-| Fonctionnement | 4 572 491 | 4 572 491 | 701 567 | 701 567 | 583 475 | 583 475 | 560 103 | 726 621 | 4 203 881 |
-| + | 4 572 491 | 4 572 491 | 701 567 | 701 567 | 583 475 | 583 475 | 560 103 | 726 621 | 4 203 881 |
-| Financement | 8 318 187 | 8 318 187 | 710 903 | 710 903 | 950 211 | 950 211 | 857 566 | 695 811 | 3 733 841 |
-| + | 8 318 187 | 8 318 187 | 710 903 | 710 903 | 950 211 | 950 211 | 857 566 | 695 811 | 3 733 841 |
+<!-- tableau id=p055-t477 pages=55 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 41 019 970 | 41 019 970 | 0 |  | 0 |  |  |  |  |
+| + | CP | 13 239 816 | 13 239 816 | 1 766 903 | 1 766 903 | 2 228 957 | 2 228 957 | 2 409 026 | 2 347 228 | 19 028 040 |
+| Fonctionnement | AE | 4 572 491 | 4 572 491 | 701 567 | 701 567 | 583 475 | 583 475 | 560 103 | 726 621 | 4 203 881 |
+| + | CP | 4 572 491 | 4 572 491 | 701 567 | 701 567 | 583 475 | 583 475 | 560 103 | 726 621 | 4 203 881 |
+| Financement | AE | 8 318 187 | 8 318 187 | 710 903 | 710 903 | 950 211 | 950 211 | 857 566 | 695 811 | 3 733 841 |
+| + | CP | 8 318 187 | 8 318 187 | 710 903 | 710 903 | 950 211 | 950 211 | 857 566 | 695 811 | 3 733 841 |
 <!-- /tableau -->
 
 ### AOT-LOA / SAINT-CYR AU MONT-D'OR
@@ -2223,30 +2223,30 @@ L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² 
 <!-- p. 56 -->
 <!-- entete-page: 56 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-<!-- tableau id=p056-t114 pages=56 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 8 532 500 | 8 532 500 | 0 |  | 0 |  |  |  |  |
-| + | 3 139 930 | 3 139 930 | 464 710 | 464 710 | 377 754 | 377 754 | 562 299 | 618 529 | 3 369 278 |
-| Fonctionnement | 961 590 | 961 590 | 233 994 | 233 994 | 311 320 | 311 320 | 175 091 | 153 163 | 534 842 |
-| + | 961 590 | 961 590 | 233 994 | 233 994 | 311 320 | 311 320 | 175 091 | 153 163 | 534 842 |
-| Financement | 2 546 292 | 2 546 292 | 156 830 | 156 830 | 412 623 | 412 623 | 140 060 | 137 060 | 197 135 |
-| + | 2 546 292 | 2 546 292 | 156 830 | 156 830 | 412 623 | 412 623 | 140 060 | 137 060 | 197 135 |
+<!-- tableau id=p056-t114 pages=56 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 8 532 500 | 8 532 500 | 0 |  | 0 |  |  |  |  |
+| + | CP | 3 139 930 | 3 139 930 | 464 710 | 464 710 | 377 754 | 377 754 | 562 299 | 618 529 | 3 369 278 |
+| Fonctionnement | AE | 961 590 | 961 590 | 233 994 | 233 994 | 311 320 | 311 320 | 175 091 | 153 163 | 534 842 |
+| + | CP | 961 590 | 961 590 | 233 994 | 233 994 | 311 320 | 311 320 | 175 091 | 153 163 | 534 842 |
+| Financement | AE | 2 546 292 | 2 546 292 | 156 830 | 156 830 | 412 623 | 412 623 | 140 060 | 137 060 | 197 135 |
+| + | CP | 2 546 292 | 2 546 292 | 156 830 | 156 830 | 412 623 | 412 623 | 140 060 | 137 060 | 197 135 |
 <!-- /tableau -->
 
 ### AOT-LOA / MULHOUSE
 
 L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8.383 m 2 de surface hors œuvre nette (SHON) a été effectuée le 3 octobre 2011. La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
-<!-- tableau id=p056-t340 pages=56 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30 700 000 | 30 700 000 | 0 |  | 0 |  |  |  |  |
-| + | 1 685 392 | 1 685 392 | 383 926 | 383 926 | 406 573 | 406 573 | 420 580 | 425 677 | 27 377 852 |
-| Fonctionnement | 9 380 242 | 9 380 242 | 175 133 | 175 133 | 0 | 0 | 183 397 | 184 681 | 1 626 547 |
-| + | 1 058 045 | 1 058 045 | 175 133 | 175 133 | 179 384 | 179 384 | 183 397 | 184 681 | 10 219 360 |
-| Financement | 40 500 000 | 40 500 000 | 0 |  | 0 |  |  |  |  |
-| + | 6 206 307 | 6 206 307 | 1 289 941 | 1 289 941 | 1 271 611 | 1 271 611 | 1 259 434 | 1 257 055 | 29 215 652 |
+<!-- tableau id=p056-t340 pages=56 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 30 700 000 | 30 700 000 | 0 |  | 0 |  |  |  |  |
+| + | CP | 1 685 392 | 1 685 392 | 383 926 | 383 926 | 406 573 | 406 573 | 420 580 | 425 677 | 27 377 852 |
+| Fonctionnement | AE | 9 380 242 | 9 380 242 | 175 133 | 175 133 | 0 | 0 | 183 397 | 184 681 | 1 626 547 |
+| + | CP | 1 058 045 | 1 058 045 | 175 133 | 175 133 | 179 384 | 179 384 | 183 397 | 184 681 | 10 219 360 |
+| Financement | AE | 40 500 000 | 40 500 000 | 0 |  | 0 |  |  |  |  |
+| + | CP | 6 206 307 | 6 206 307 | 1 289 941 | 1 289 941 | 1 271 611 | 1 271 611 | 1 259 434 | 1 257 055 | 29 215 652 |
 <!-- /tableau -->
 
 ### SUBVENTIONS AUX OPÉRATEURS
@@ -5319,17 +5319,17 @@ Mise à disposition du bien immobilier : 19 janvier 2010
 
 Partenaire : Centor 36 SNC
 
-<!-- tableau id=p130-t211 pages=130 -->
+<!-- tableau id=p130-t211 pages=130 lignes=AE|CP -->
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature
 
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 650 414 | 34 650 414 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 620 505 | 620 505 | 294 589 | 294 589 | 360 350 | 360 350 | 430 579 | 501 367 | 32 443 025 |
-| Fonctionnement | 4 203 870 | 4 203 870 | 631 151 | 631 151 | 637 825 | 639 176 | 655 220 | 664 633 | 14 652 703 |
-| + | 4 203 870 | 4 203 870 | 631 151 | 631 151 | 637 827 | 639 176 | 655 220 | 664 633 | 14 652 703 |
-| Financement | 10 692 922 | 10 692 922 | 1 524 315 | 1 524 315 | 1 510 757 | 1 510 757 | 1 494 229 | 1 478 687 | 18 256 068 |
-| + | 10 692 922 | 10 692 922 | 1 524 315 | 1 524 315 | 1 510 757 | 1 510 757 | 1 494 229 | 1 478 687 | 18 256 068 |
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 34 650 414 | 34 650 414 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 620 505 | 620 505 | 294 589 | 294 589 | 360 350 | 360 350 | 430 579 | 501 367 | 32 443 025 |
+| Fonctionnement | AE | 4 203 870 | 4 203 870 | 631 151 | 631 151 | 637 825 | 639 176 | 655 220 | 664 633 | 14 652 703 |
+| + | CP | 4 203 870 | 4 203 870 | 631 151 | 631 151 | 637 827 | 639 176 | 655 220 | 664 633 | 14 652 703 |
+| Financement | AE | 10 692 922 | 10 692 922 | 1 524 315 | 1 524 315 | 1 510 757 | 1 510 757 | 1 494 229 | 1 478 687 | 18 256 068 |
+| + | CP | 10 692 922 | 10 692 922 | 1 524 315 | 1 524 315 | 1 510 757 | 1 510 757 | 1 494 229 | 1 478 687 | 18 256 068 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -5346,17 +5346,17 @@ Mise à disposition du bien immobilier : 8 janvier 2010
 
 Partenaire : DEXIA
 
-<!-- tableau id=p130-t553 pages=130 -->
+<!-- tableau id=p130-t553 pages=130 lignes=AE|CP -->
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature
 
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 31 587 139 | 31 587 139 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 4 257 966 | 4 257 966 | 717 784 | 717 784 | 748 779 | 748 779 | 781 113 | 814 843 | 24 266 654 |
-| Fonctionnement | 5 430 473 | 5 430 473 | 43 985 | 43 985 | 20 346 | 20 953 | 20 738 | 20 944 | 2 673 266 |
-| + | 1 780 899 | 1 780 899 | 258 313 | 258 313 | 238 045 | 237 981 | 241 759 | 245 440 | 5 444 910 |
-| Financement | 8 817 575 | 8 817 575 | 1 150 151 | 1 150 151 | 1 119 155 | 1 119 155 | 1 086 822 | 1 053 091 | 11 224 106 |
-| + | 8 817 575 | 8 817 575 | 1 150 151 | 1 150 151 | 1 119 155 | 1 119 155 | 1 086 822 | 1 053 091 | 11 224 106 |
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 31 587 139 | 31 587 139 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 4 257 966 | 4 257 966 | 717 784 | 717 784 | 748 779 | 748 779 | 781 113 | 814 843 | 24 266 654 |
+| Fonctionnement | AE | 5 430 473 | 5 430 473 | 43 985 | 43 985 | 20 346 | 20 953 | 20 738 | 20 944 | 2 673 266 |
+| + | CP | 1 780 899 | 1 780 899 | 258 313 | 258 313 | 238 045 | 237 981 | 241 759 | 245 440 | 5 444 910 |
+| Financement | AE | 8 817 575 | 8 817 575 | 1 150 151 | 1 150 151 | 1 119 155 | 1 119 155 | 1 086 822 | 1 053 091 | 11 224 106 |
+| + | CP | 8 817 575 | 8 817 575 | 1 150 151 | 1 150 151 | 1 119 155 | 1 119 155 | 1 086 822 | 1 053 091 | 11 224 106 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE CAEN – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -5378,15 +5378,15 @@ Partenaire : SAS Claude Decaen
 
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature
 
-<!-- tableau id=p131-t252 pages=131 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 58 687 093 | 58 687 093 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 6 471 971 | 6 471 971 | 1 328 918 | 1 328 363 | 1 380 363 | 1 380 363 | 1 433 809 | 1 489 333 | 46 582 699 |
-| Fonctionnement | 13 097 140 | 13 097 140 | 664 912 | 664 192 | 607 519 | 604 979 | 616 337 | 630 498 | 20 801 311 |
-| + | 5 218 534 | 5 218 534 | 1 010 649 | 1 010 649 | 959 668 | 955 668 | 974 379 | 998 430 | 26 886 548 |
-| Financement | 12 124 335 | 12 124 335 | 2 052 945 | 2 052 945 | 2 001 450 | 2 001 450 | 1 948 054 | 1 892 529 | 22 181 836 |
-| + | 12 124 335 | 12 124 335 | 2 052 945 | 2 052 945 | 2 001 450 | 2 001 450 | 1 948 054 | 1 892 529 | 22 181 836 |
+<!-- tableau id=p131-t252 pages=131 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 58 687 093 | 58 687 093 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 6 471 971 | 6 471 971 | 1 328 918 | 1 328 363 | 1 380 363 | 1 380 363 | 1 433 809 | 1 489 333 | 46 582 699 |
+| Fonctionnement | AE | 13 097 140 | 13 097 140 | 664 912 | 664 192 | 607 519 | 604 979 | 616 337 | 630 498 | 20 801 311 |
+| + | CP | 5 218 534 | 5 218 534 | 1 010 649 | 1 010 649 | 959 668 | 955 668 | 974 379 | 998 430 | 26 886 548 |
+| Financement | AE | 12 124 335 | 12 124 335 | 2 052 945 | 2 052 945 | 2 001 450 | 2 001 450 | 1 948 054 | 1 892 529 | 22 181 836 |
+| + | CP | 12 124 335 | 12 124 335 | 2 052 945 | 2 052 945 | 2 001 450 | 2 001 450 | 1 948 054 | 1 892 529 | 22 181 836 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE SATHONAY-CAMP - CONSTRUCTION DU PÔLE REGIONAL LYONNAIS DE LA GENDARMERIE
@@ -5403,17 +5403,17 @@ Mise à disposition du bien immobilier : 27 juillet 2012
 
 Partenaire : Sathonay Camp Services SAS
 
-<!-- tableau id=p131-t644 pages=131 -->
+<!-- tableau id=p131-t644 pages=131 lignes=AE|CP -->
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature
 
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 176 276 149 | 176 276 149 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 14 105 332 | 14 105 332 | 3 677 840 | 3 677 840 | 3 823 594 | 3 823 594 | 3 975 472 | 4 116 343 | 146 577 569 |
-| Fonctionnement | 35 953 337 | 35 953 337 | 1 197 138 | 1 197 138 | 2 064 500 | 1 077 171 | 1 094 261 | 1 116 146 | 58 106 316 |
-| + | 11 295 126 | 11 295 126 | 2 712 227 | 2 712 227 | 4 274 048 | 2 607 896 | 2 656 361 | 2 712 961 | 75 656 681 |
-| Financement | 29 768 073 | 29 768 073 | 6 645 314 | 6 645 314 | 6 499 560 | 6 499 560 | 6 347 682 | 6 206 811 | 77 951 029 |
-| + | 29 768 073 | 29 768 073 | 6 645 314 | 6 645 314 | 6 499 560 | 6 499 560 | 6 347 682 | 6 206 811 | 77 951 029 |
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 176 276 149 | 176 276 149 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 14 105 332 | 14 105 332 | 3 677 840 | 3 677 840 | 3 823 594 | 3 823 594 | 3 975 472 | 4 116 343 | 146 577 569 |
+| Fonctionnement | AE | 35 953 337 | 35 953 337 | 1 197 138 | 1 197 138 | 2 064 500 | 1 077 171 | 1 094 261 | 1 116 146 | 58 106 316 |
+| + | CP | 11 295 126 | 11 295 126 | 2 712 227 | 2 712 227 | 4 274 048 | 2 607 896 | 2 656 361 | 2 712 961 | 75 656 681 |
+| Financement | AE | 29 768 073 | 29 768 073 | 6 645 314 | 6 645 314 | 6 499 560 | 6 499 560 | 6 347 682 | 6 206 811 | 77 951 029 |
+| + | CP | 29 768 073 | 29 768 073 | 6 645 314 | 6 645 314 | 6 499 560 | 6 499 560 | 6 347 682 | 6 206 811 | 77 951 029 |
 <!-- /tableau -->
 
 <!-- p. 132 -->
@@ -5433,17 +5433,17 @@ Mise à disposition du bien immobilier : Mai 2012
 
 Partenaire : SAS Auréa
 
-<!-- tableau id=p132-t394 pages=132 -->
+<!-- tableau id=p132-t394 pages=132 lignes=AE|CP -->
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature
 
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 20 359 449 | 20 359 449 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 614 358 | 1 614 358 | 389 537 | 389 537 | 408 762 | 408 762 | 428 935 | 450 104 | 17 067 752 |
-| Fonctionnement | 2 383 720 | 2 383 720 | 509 314 | 509 314 | 499 337 | 497 752 | 506 482 | 515 908 | 13 557 385 |
-| + | 2 383 720 | 2 383 720 | 509 314 | 509 314 | 499 337 | 497 752 | 506 482 | 515 908 | 13 557 385 |
-| Financement | 4 828 497 | 4 828 497 | 966 853 | 966 853 | 947 628 | 947 628 | 927 455 | 906 288 | 11 755 540 |
-| + | 4 828 497 | 4 828 497 | 966 853 | 966 853 | 947 628 | 947 628 | 927 455 | 906 288 | 11 755 540 |
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 20 359 449 | 20 359 449 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 1 614 358 | 1 614 358 | 389 537 | 389 537 | 408 762 | 408 762 | 428 935 | 450 104 | 17 067 752 |
+| Fonctionnement | AE | 2 383 720 | 2 383 720 | 509 314 | 509 314 | 499 337 | 497 752 | 506 482 | 515 908 | 13 557 385 |
+| + | CP | 2 383 720 | 2 383 720 | 509 314 | 509 314 | 499 337 | 497 752 | 506 482 | 515 908 | 13 557 385 |
+| Financement | AE | 4 828 497 | 4 828 497 | 966 853 | 966 853 | 947 628 | 947 628 | 927 455 | 906 288 | 11 755 540 |
+| + | CP | 4 828 497 | 4 828 497 | 966 853 | 966 853 | 947 628 | 947 628 | 927 455 | 906 288 | 11 755 540 |
 <!-- /tableau -->
 
 ### AOT-LOA / AOT DE LA VALETTE DU VAR – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
@@ -5465,15 +5465,15 @@ Modification du contrat : le contrat n'a pas été modifié depuis sa signature
 <!-- p. 133 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 133 -->
 
-<!-- tableau id=p133-t114 pages=133 -->
-| AE CP | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 44 783 982 | 44 783 982 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 126 495 | 1 126 495 | 980 828 | 980 828 | 779 854 | 779 854 | 816 399 | 853 192 | 40 215 333 |
-| Fonctionnement | 1 455 983 | 1 455 983 | 975 046 | 975 046 | 1 003 633 | 960 413 | 1 033 058 | 1 033 077 | 37 881 281 |
-| + | 1 455 983 | 1 455 983 | 975 046 | 975 046 | 1 003 633 | 960 413 | 1 033 058 | 1 033 077 | 37 881 281 |
-| Financement | 1 980 405 | 1 980 405 | 1 750 693 | 1 750 693 | 1 951 667 | 1 951 667 | 1 915 122 | 1 878 329 | 27 389 819 |
-| + | 1 980 405 | 1 980 405 | 1 750 693 | 1 750 693 | 1 951 667 | 1 951 667 | 1 915 122 | 1 878 329 | 27 389 819 |
+<!-- tableau id=p133-t114 pages=133 lignes=AE|CP -->
+|  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 44 783 982 | 44 783 982 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 1 126 495 | 1 126 495 | 980 828 | 980 828 | 779 854 | 779 854 | 816 399 | 853 192 | 40 215 333 |
+| Fonctionnement | AE | 1 455 983 | 1 455 983 | 975 046 | 975 046 | 1 003 633 | 960 413 | 1 033 058 | 1 033 077 | 37 881 281 |
+| + | CP | 1 455 983 | 1 455 983 | 975 046 | 975 046 | 1 003 633 | 960 413 | 1 033 058 | 1 033 077 | 37 881 281 |
+| Financement | AE | 1 980 405 | 1 980 405 | 1 750 693 | 1 750 693 | 1 951 667 | 1 951 667 | 1 915 122 | 1 878 329 | 27 389 819 |
+| + | CP | 1 980 405 | 1 980 405 | 1 750 693 | 1 750 693 | 1 951 667 | 1 951 667 | 1 915 122 | 1 878 329 | 27 389 819 |
 <!-- /tableau -->
 
 <!-- p. 134 -->

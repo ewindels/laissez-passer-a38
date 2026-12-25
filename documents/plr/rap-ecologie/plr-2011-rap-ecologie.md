@@ -1971,16 +1971,14 @@ L’atteinte des performances par le futur titulaire s’appréciera par rapport
 
 20 M€ ont été réglés à titre d’avance au partenaire privé en deux fois (2010 et 2011), conformément au contrat de partenariat, le titulaire ayant fourni les garanties bancaires d’un montant équivalent. La redevance pour 2011 se monte à 12,55 M€ TTC (10 M€ au titre de l’avance, 2,55 M€ au titre du premier versement de redevance).
 
-<!-- tableau id=p063-t240 pages=63 unite="(en millions d’euros)" -->
-|  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  |  |  |  |  |  |  |  |
-| › Crédits de paiement |  |  |  |  |  |  |  |  |  |
-| › Investissement |  | 150 | 216 |  | 10 | 10 |  | 10 | 10 |
-| › Fonctionnement |  |  |  |  |  |  |  | 3 | 1 |
-| + |  |  |  |  |  |  |  | 3 | 1 |
-| › Financement |  |  |  |  |  |  |  | 2 | 1 |
-| + |  |  |  |  |  |  |  | 2 | 1 |
+<!-- tableau id=p063-t240 pages=63 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2010 | 2010 › Prévision | 2010 › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement |  |  | 150 | 216 |  | 10 | 10 |  | 10 | 10 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  |  |  |  | 3 | 1 |
+| + | Crédits de paiement |  |  |  |  |  |  |  | 3 | 1 |
+| Financement | Autorisations d’engagement |  |  |  |  |  |  |  | 2 | 1 |
+| + | Crédits de paiement |  |  |  |  |  |  |  | 2 | 1 |
 <!-- /tableau -->
 
 Les prévisions de versement au titre de 2011 ont été établies sur la base du calcul prévisionnel des annuités et des besoins en AE et CP lors de l’engagement du contrat de partenariat (annexe 2 du rapport au CBCM). La différence entre la prévision 2011 et la consommation résulte du fait que la prévision prenait en compte, comme hypothèse financière, une période d’exploitation de six mois forfaitaire, alors que celle-ci n’a été que de un mois et demi compte tenu de la date de livraison des 53 premiers CEI. A partir de 2012, cet écart par rapport à la prévision en rythme annuel normal sera quasi nul, ne pouvant résulter que d’un éventuel retard de livraison des 10 derniers CEI, qui ne pourrait qu’être très limité. Le montant prévisionnel total des redevances à payer pour les années futures s’établit à 22 M€ en 2012 et 22,75 M€ par an à partir de 2013, selon les termes du contrat signé. Prévisions de redevance à payer pour 2012 à 2016

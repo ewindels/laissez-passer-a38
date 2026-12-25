@@ -1472,15 +1472,15 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qua
 
 L’atteinte des performances par le futur titulaire s’appréciera par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
-<!-- tableau id=p045-t428 pages=45 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |
-| --- | --- | --- | --- | --- |
-| Investissement | 216 | 0 | 0 | 216 |
-| + | 30 | 6 | 180 | 216 |
-| Fonctionnement | 16 | 8 | 248 | 272 |
-| + | 16 | 8 | 248 | 272 |
-| Financement | 21 | 10 | 146 | 177 |
-| + | 21 | 10 | 146 | 177 |
+<!-- tableau id=p045-t428 pages=45 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2013 et avant | 2014 | 2015 et après | Total |
+| --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 216 | 0 | 0 | 216 |
+| + | Crédits de paiement | 30 | 6 | 180 | 216 |
+| Fonctionnement | Autorisations d’engagement | 16 | 8 | 248 | 272 |
+| + | Crédits de paiement | 16 | 8 | 248 | 272 |
+| Financement | Autorisations d’engagement | 21 | 10 | 146 | 177 |
+| + | Crédits de paiement | 21 | 10 | 146 | 177 |
 <!-- /tableau -->
 
 La redevance pour 2014 se monte à 22,75 M€ TTC, soit 23,8 M€ en tenant compte de l’indexation prévue au contrat.
@@ -1533,15 +1533,15 @@ Conformément aux dispositions prévues par la loi, l’AFITF sera bénéficiair
 <!-- p. 47 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 47 -->
 
-<!-- tableau id=p047-t113 pages=47 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |
-| --- | --- | --- | --- | --- |
-| Investissement | 823 | 0 | -46 | 777 |
-| + | 16 | 67 | 694 | 777 |
-| Fonctionnement | 0 | 152 | 1 780 | 1 932 |
-| + | 0 | 152 | 1 780 | 1 932 |
-| Financement | 0 | 58 | 482 | 540 |
-| + | 0 | 58 | 482 | 540 |
+<!-- tableau id=p047-t113 pages=47 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2013 et avant | 2014 | 2015 et après | Total |
+| --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 823 | 0 | -46 | 777 |
+| + | Crédits de paiement | 16 | 67 | 694 | 777 |
+| Fonctionnement | Autorisations d’engagement | 0 | 152 | 1 780 | 1 932 |
+| + | Crédits de paiement | 0 | 152 | 1 780 | 1 932 |
+| Financement | Autorisations d’engagement | 0 | 58 | 482 | 540 |
+| + | Crédits de paiement | 0 | 58 | 482 | 540 |
 <!-- /tableau -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)

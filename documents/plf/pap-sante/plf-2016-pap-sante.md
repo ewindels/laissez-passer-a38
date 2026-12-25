@@ -1783,32 +1783,29 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### DE FILE
 
-<!-- tableau id=p064-t426 pages=64 -->
+<!-- tableau id=p064-t426 pages=64 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ABM - Agence de biomédecine |  | 249 252 | 13 11 | 0 |  |  |  |  |  |  |  |  |
-| + |  |  |  |  |  | 251 | 16 |  |  | 247 | 16 |  |
-| ADALIS - Addictions Drogues Alcool Info Service |  | 37 39 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 0 | 36 |  |  |  | 36 |  |  |
-| ANSM - Agence nationale de sécurité du médicament et des |  | 1 003 | 2 | 2 |  |  |  |  |  |  |  |  |
-| + | 0 | 995 | 4 | 4 |  | 983 | 6 | 4 |  | 970 | 6 | 4 |
-| produits de santé |  |  |  |  |  |  |  |  |  |  |  |  |
-| EHESP - Ecole des hautes études en santé publique |  | 327 327 | 60 60 | 6 |  |  |  |  |  |  |  |  |
-| + | 0 |  |  |  |  | 329 | 71 |  |  | 325 | 71 |  |
-| EPRUS - Etablissement de préparation et de réponse aux |  | 30 | 0 | 0 |  |  |  |  |  |  |  |  |
-| + | 0 | 30 | 0 | 0 | 0 | 30 |  |  |  | 30 |  |  |
-| urgences sanitaires |  |  |  |  |  |  |  |  |  |  |  |  |
-| INCa - Institut National du Cancer |  | 153 154 | 6 7 | 0 0 |  |  |  |  |  |  |  |  |
-| + | 0 |  |  |  | 0 | 151 | 12 |  | 0 | 149 | 12 |  |
-| INPES - Institut national de prévention et d'éducation pour la |  | 128 | 4 |  |  |  |  |  |  |  |  |  |
-| + |  | 126 | 4 |  |  | 127 | 5 |  |  | 127 | 5 |  |
-| santé |  |  |  |  |  |  |  |  |  |  |  |  |
-| InVS - Institut de veille sanitaire |  | 400 400 | 8 8 | 0 0 |  |  |  |  |  |  |  |  |
-| + | 0 |  |  |  |  | 392 | 9 |  |  | 411 | 9 |  |
-| Total ETP |  | 2 327 | 93 | 2 |  |  |  |  |  |  |  |  |
-| Total ETPT | 0 | 2 323 | 94 | 10 | 0 | 2 299 | 119 | 4 | 0 | 2 295 | 119 | 4 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ABM - Agence de biomédecine | ETP |  | 249 252 | 13 11 | 0 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 251 | 16 |  |  | 247 | 16 |  |
+| ADALIS - Addictions Drogues Alcool Info Service | ETP |  | 37 39 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  | 0 | 36 |  |  |  | 36 |  |  |
+| ANSM - Agence nationale de sécurité du médicament et des produits de santé | ETP |  | 1 003 | 2 | 2 |  |  |  |  |  |  |  |  |
+| + | ETPT | 0 | 995 | 4 | 4 |  | 983 | 6 | 4 |  | 970 | 6 | 4 |
+| EHESP - Ecole des hautes études en santé publique | ETP |  | 327 327 | 60 60 | 6 |  |  |  |  |  |  |  |  |
+| + | ETPT | 0 |  |  |  |  | 329 | 71 |  |  | 325 | 71 |  |
+| EPRUS - Etablissement de préparation et de réponse aux urgences sanitaires | ETP |  | 30 | 0 | 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 0 | 30 | 0 | 0 | 0 | 30 |  |  |  | 30 |  |  |
+| INCa - Institut National du Cancer | ETP |  | 153 154 | 6 7 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 0 |  |  |  | 0 | 151 | 12 |  | 0 | 149 | 12 |  |
+| INPES - Institut national de prévention et d'éducation pour la santé | ETP |  | 128 | 4 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  | 126 | 4 |  |  | 127 | 5 |  |  | 127 | 5 |  |
+| InVS - Institut de veille sanitaire | ETP |  | 400 400 | 8 8 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 0 |  |  |  |  | 392 | 9 |  |  | 411 | 9 |  |
+| Total ETP |  |  | 2 327 | 93 | 2 |  |  |  |  |  |  |  |  |
+| Total ETPT |  | 0 | 2 323 | 94 | 10 | 0 | 2 299 | 119 | 4 | 0 | 2 295 | 119 | 4 |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014.

@@ -214,28 +214,27 @@ Les moyens complémentaires mis à la disposition du programme 352 en cette deux
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p010-t569 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t569 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI | Prévision | Exécution |
-| --- | --- | --- |
-| AE CP |  |  |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 80 | 166 |
-| + | 168 | 35 |
-| Rénovation des cités administratives et autres sites domaniaux multi-occupants | 80 | 166 |
-| (Accélérer la transition écologique) | 168 | 35 |
-| Initiative 20 : Créer un fonds pour la transformation publique | 200 | 152 |
-| + | 206 | 72 |
-| Fonds pour la transformation de l'action publique | 200 | 152 |
-| (Construire l’État de l’âge numérique) | 206 | 72 |
-| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | 59 | 10 |
-| + | 61 | 6 |
-| Fonds d'accompagnement interministériel RH | 50 | 0 |
-| (Construire l’État de l’âge numérique) | 50 | 0 |
-| Fonds pour l'accélération du financement des startups d'État | 9 | 10 |
-| (Construire l’État de l’âge numérique) | 11 | 6 |
-| Total | 339 | 327 |
-| + | 435 | 113 |
+| Initiative / Action GPI |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 80 | 166 |
+| + | CP | 168 | 35 |
+| Rénovation des cités administratives et autres sites domaniaux multi-occupants |  | 80 | 166 |
+| (Accélérer la transition écologique) |  | 168 | 35 |
+| Initiative 20 : Créer un fonds pour la transformation publique | AE | 200 | 152 |
+| + | CP | 206 | 72 |
+| Fonds pour la transformation de l'action publique |  | 200 | 152 |
+| (Construire l’État de l’âge numérique) |  | 206 | 72 |
+| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | AE | 59 | 10 |
+| + | CP | 61 | 6 |
+| Fonds d'accompagnement interministériel RH |  | 50 | 0 |
+| (Construire l’État de l’âge numérique) |  | 50 | 0 |
+| Fonds pour l'accélération du financement des startups d'État |  | 9 | 10 |
+| (Construire l’État de l’âge numérique) |  | 11 | 6 |
+| Total | AE | 339 | 327 |
+| + | CP | 435 | 113 |
 <!-- /tableau -->
 
 <!-- p. 11 -->

@@ -306,17 +306,17 @@ Pour les régions, le FPRR est rendu caduc par la suppression de la CVAE région
 
 ### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2021
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Programme ou type de dépense AE CP | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | 3 896 824 171 | 3 981 264 203 |  | 3 981 264 203 | 4 324 256 165 |
-| + | 3 722 782 454 | 3 727 222 486 |  | 3 727 222 486 | 4 001 341 273 |
-| › Autres dépenses (Hors titre 2) | 3 896 824 171 | 3 981 264 203 |  | 3 981 264 203 | 4 324 256 165 |
-| + | 3 722 782 454 | 3 727 222 486 |  | 3 727 222 486 | 4 001 341 273 |
-| 122 – Concours spécifiques et administration | 194 154 005 | 194 154 005 | 43 300 000 | 237 454 005 | 259 086 134 |
-| + | 191 936 209 | 191 936 209 | 15 000 000 | 206 936 209 | 235 366 750 |
-| › Autres dépenses (Hors titre 2) | 194 154 005 | 194 154 005 | 43 300 000 | 237 454 005 | 259 086 134 |
-| + | 191 936 209 | 191 936 209 | 15 000 000 | 206 936 209 | 235 366 750 |
+<!-- tableau id=p013-t249 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2021 › PLF | 2021 › LFI | 2021 › LFR | 2021 › LFI + LFR | 2022 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | AE | 3 896 824 171 | 3 981 264 203 |  | 3 981 264 203 | 4 324 256 165 |
+| + | CP | 3 722 782 454 | 3 727 222 486 |  | 3 727 222 486 | 4 001 341 273 |
+| › Autres dépenses (Hors titre 2) | AE | 3 896 824 171 | 3 981 264 203 |  | 3 981 264 203 | 4 324 256 165 |
+| + | CP | 3 722 782 454 | 3 727 222 486 |  | 3 727 222 486 | 4 001 341 273 |
+| 122 – Concours spécifiques et administration | AE | 194 154 005 | 194 154 005 | 43 300 000 | 237 454 005 | 259 086 134 |
+| + | CP | 191 936 209 | 191 936 209 | 15 000 000 | 206 936 209 | 235 366 750 |
+| › Autres dépenses (Hors titre 2) | AE | 194 154 005 | 194 154 005 | 43 300 000 | 237 454 005 | 259 086 134 |
+| + | CP | 191 936 209 | 191 936 209 | 15 000 000 | 206 936 209 | 235 366 750 |
 <!-- /tableau -->
 
 <!-- p. 14 -->

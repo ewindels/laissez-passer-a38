@@ -3200,28 +3200,28 @@ Cinq contrats de partenariat public-privé ont été conclus dans le domaine de 
 
 Dans ces 5 opérations, l’État s’engage pour un investissement global initial de 472 M€, abondé de 2010 à 2012 de 6 M€ pour couvrir les opérations de dépollution des terres et 9,6 M€ pour les premiers équipements, auquel s’ajoutent des subventions de 22 M€ au titre des CPER 2007-2013. En outre, quatre nouveaux contrats sont en cours de préparation. Dans le cas de Paris IV, le contrat, d’une durée de 28 ans, porte sur la reconstruction du site de la rue Francis de Croisset dans le 18e arrondissement de Paris. Il s’agit de porter au meilleur standard de qualité les conditions d’enseignement du site Sorbonne-Clignancourt. L’opération s’élève à un montant d’investissement de 72 M€ (y compris 12 M€ de crédits CPER), dont 4 M€ de surcoût lié à la dépollution et 2,4 M€ de premier équipement pour la première tranche de travaux. L’opération sera achevée à la rentrée universitaire 2013. Les redevances seront financées par le biais de crédits budgétaires. Le programme fonctionnel comprend la démolition des bâtiments existants et la construction en deux phases du nouveau bâtiment de 21.000 m². 8 amphithéâtres dont un amphithéâtre de 500 places, une bibliothèque de 4.500 m², un ensemble sportif de 1.500 m², un important pôle de musicologie et une cafétéria composent les parties significatives du programme. La livraison de la première tranche de travaux a eu lieu au mois de juillet 2011 conformément aux termes du contrat. Le paiement des premières redevances du contrat de partenariat est intervenu dès le second semestre 2011 à la société porteuse du projet. Les redevances sont versées trimestriellement à terme échu. La mise en service de la seconde tranche aura lieu au printemps 2013. Les prévisions de dépenses d’investissement tenaient compte de travaux relatifs à la dépollution des sols. L’avancement de ces travaux a permis d’ajuster à la baisse le montant des factures couvertes en CP.
 
-<!-- tableau id=p078-t437 pages=78 unite="(en millions d’euros)" -->
+<!-- tableau id=p078-t437 pages=78 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 Des crédits de premier équipement pour  la seconde tranche ont été délégués en AE à hauteur de 2,1 M€ qui seront couverts en CP en 2013.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2011 › Prévision | 2011 › Consommation | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 57 | 57,3 |  | 0,4 |  | 2,1 |
-| + | 1 | 0,5 | 0,5 | 3,2 | 2,3 | 0,6 |
-| Fonctionnement | 1 | 1,2 | 0,7 | 1,6 | 1,2 | 1,6 |
-| + | 1 | 1,2 | 0,7 | 1,6 | 1,2 | 1,6 |
-| Financement |  |  | 0,5 | 1,5 | 1,4 | 1,6 |
-| + |  |  | 0,5 | 1,5 | 1,4 | 1,6 |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2011 › Prévision | 2011 › Consommation | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 57 | 57,3 |  | 0,4 |  | 2,1 |
+| + | Crédits de paiement | 1 | 0,5 | 0,5 | 3,2 | 2,3 | 0,6 |
+| Fonctionnement | Autorisations d’engagement | 1 | 1,2 | 0,7 | 1,6 | 1,2 | 1,6 |
+| + | Crédits de paiement | 1 | 1,2 | 0,7 | 1,6 | 1,2 | 1,6 |
+| Financement | Autorisations d’engagement |  |  | 0,5 | 1,5 | 1,4 | 1,6 |
+| + | Crédits de paiement |  |  | 0,5 | 1,5 | 1,4 | 1,6 |
 <!-- /tableau -->
 
-<!-- tableau id=p078-t558 pages=78 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 57 | 57 |  |  | 0 |  |  | 2 |
-| + |  | 1 | 1 |  | 1 | 3 |  | 2 | 1 |
-| Fonctionnement |  | 1 | 1 |  | 1 | 2 |  | 1 | 2 |
-| + |  | 1 | 1 |  | 1 | 2 |  | 1 | 2 |
-| Financement |  |  |  |  | 1 | 2 |  | 1 | 2 |
-| + |  |  |  |  | 1 | 2 |  | 1 | 2 |
+<!-- tableau id=p078-t558 pages=78 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 57 | 57 |  |  | 0 |  |  | 2 |
+| + | Crédits de paiement |  | 1 | 1 |  | 1 | 3 |  | 2 | 1 |
+| Fonctionnement | Autorisations d’engagement |  | 1 | 1 |  | 1 | 2 |  | 1 | 2 |
+| + | Crédits de paiement |  | 1 | 1 |  | 1 | 2 |  | 1 | 2 |
+| Financement | Autorisations d’engagement |  |  |  |  | 1 | 2 |  | 1 | 2 |
+| + | Crédits de paiement |  |  |  |  | 1 | 2 |  | 1 | 2 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
@@ -3235,28 +3235,28 @@ Le chantier a révélé une pollution des terres plus importante qu’escomptée
 
 Le premier bâtiment a été remis à l’université en novembre 2011. Les trois autres ont été mis à disposition de l’université dans le courant de l’année 2012. Les crédits nécessaires à la couverture des redevances liées ont commencé à être délégués à l’université en 2012 pour un montant de 2,9 M€ en AE et 4 M€ en CP.
 
-<!-- tableau id=p079-t230 pages=79 unite="(en millions d’euros)" -->
+<!-- tableau id=p079-t230 pages=79 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 En outre, 5,1 M€ en AE et CP ont été délégués à l’université au titre du premier équipement des locaux livrés.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2011 › Prévision | 2011 › Consommation | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 156 | 157,9 |  | 0,8 |  | 5,1 |
-| Investissement |  |  | 0,2 | 2 | 1,8 | 6,2 |
-| + | 3 | 2,6 | 0,3 |  | 0,6 | 0,8 |
-| Fonctionnement | 3 | 2,6 | 0,3 |  | 0,6 | 0,8 |
-| + |  |  | 0,1 |  | 1,4 | 2,1 |
-| Financement |  |  | 0,1 |  | 1,4 | 2,1 |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2011 › Prévision | 2011 › Consommation | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 156 | 157,9 |  | 0,8 |  | 5,1 |
+| Investissement | Autorisations d’engagement |  |  | 0,2 | 2 | 1,8 | 6,2 |
+| + | Crédits de paiement | 3 | 2,6 | 0,3 |  | 0,6 | 0,8 |
+| Fonctionnement | Autorisations d’engagement | 3 | 2,6 | 0,3 |  | 0,6 | 0,8 |
+| + | Crédits de paiement |  |  | 0,1 |  | 1,4 | 2,1 |
+| Financement |  |  |  | 0,1 |  | 1,4 | 2,1 |
 <!-- /tableau -->
 
-<!-- tableau id=p079-t362 pages=79 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 156 | 158 |  |  | 1 |  |  | 5 |
-| + |  |  |  |  | 0 | 2 |  | 2 | 6 |
-| Fonctionnement |  | 3 | 3 |  | 0 |  |  | 1 | 1 |
-| + |  | 3 | 3 |  | 0 |  |  | 1 | 1 |
-| Financement |  |  |  |  | 0 |  |  | 1 | 2 |
-| + |  |  |  |  | 0 |  |  | 1 | 2 |
+<!-- tableau id=p079-t362 pages=79 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2011 | 2011 › Prévision | 2011 › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 156 | 158 |  |  | 1 |  |  | 5 |
+| + | Crédits de paiement |  |  |  |  | 0 | 2 |  | 2 | 6 |
+| Fonctionnement | Autorisations d’engagement |  | 3 | 3 |  | 0 |  |  | 1 | 1 |
+| + | Crédits de paiement |  | 3 | 3 |  | 0 |  |  | 1 | 1 |
+| Financement | Autorisations d’engagement |  |  |  |  | 0 |  |  | 1 | 2 |
+| + | Crédits de paiement |  |  |  |  | 0 |  |  | 1 | 2 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / UNIVERSITÉ DE VERSAILLES-SAINT-QUENTIN
@@ -3265,15 +3265,15 @@ Le contrat de partenariat de l’Université de Versailles-Saint-Quentin porte s
 
 Le projet n’a pas connu d’aléa en cours de réalisation. La livraison du bâtiment a été effectuée à la fin de 1er semestre 2012. Les crédits délégués au titre des redevances se sont élevés, en 2012, à 1 M€ en AE et 1,5 M€ en CP.
 
-<!-- tableau id=p079-t656 pages=79 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2011 › Prévision | 2011 › Consommation | 2012 › Prévision | 2012 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 27 | 29 |  |  |  |  |
-| Investissement |  |  |  |  | 0,5 | 0,5 |
-| + |  |  |  |  | 0,5 | 0,5 |
-| Fonctionnement |  |  |  |  | 0,5 | 0,5 |
-| + |  |  |  |  | 0,9 | 0,5 |
-| Financement |  |  |  |  | 0,9 | 0,5 |
+<!-- tableau id=p079-t656 pages=79 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2011 › Prévision | 2011 › Consommation | 2012 › Prévision | 2012 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 27 | 29 |  |  |  |  |
+| Investissement | Autorisations d’engagement |  |  |  |  | 0,5 | 0,5 |
+| + | Crédits de paiement |  |  |  |  | 0,5 | 0,5 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  | 0,5 | 0,5 |
+| + | Crédits de paiement |  |  |  |  | 0,9 | 0,5 |
+| Financement |  |  |  |  |  | 0,9 | 0,5 |
 <!-- /tableau -->
 
 <!-- p. 80 -->

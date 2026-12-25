@@ -4922,15 +4922,15 @@ Au cours de l’année 2008, le programme « Conduite et pilotage des politiques
 
 Afin de mettre en œuvre le schéma pluriannuel de stratégie immobilière du ministère, la direction centrale du renseignement intérieur a été installée dans un immeuble situé sur la commune de Levallois-Perret dans les Hauts-de-Seine où avaient été préalablement regroupés plusieurs directions et services spécialisés. Cet immeuble a fait l'objet d'une procédure d'AOT-LOA engagée en 2006.
 
-<!-- tableau id=p141-t261 pages=141 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2007 › Prévision | 2007 › Consommation | 2008 › Prévision | 2008 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 180 | 180 | 0 | 0 | 3 | 3 |
-| + | 8 | 8 | 1 | 1 | 2 | 2 |
-| Fonctionnement | 0 | 0 | 14 | 14 | 14 | 14 |
-| + | 0 | 0 | 14 | 14 | 14 | 14 |
-| Financement | 0 | 0 | 14 | 14 | 17 | 17 |
-| + | 0 | 0 | 16 | 16 | 16 | 16 |
+<!-- tableau id=p141-t261 pages=141 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2007 › Prévision | 2007 › Consommation | 2008 › Prévision | 2008 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 180 | 180 | 0 | 0 | 3 | 3 |
+| + | Crédits de paiement | 8 | 8 | 1 | 1 | 2 | 2 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 14 | 14 | 14 | 14 |
+| + | Crédits de paiement | 0 | 0 | 14 | 14 | 14 | 14 |
+| Financement | Autorisations d’engagement | 0 | 0 | 14 | 14 | 17 | 17 |
+| + | Crédits de paiement | 0 | 0 | 16 | 16 | 16 | 16 |
 <!-- /tableau -->
 
 <!-- p. 142 -->

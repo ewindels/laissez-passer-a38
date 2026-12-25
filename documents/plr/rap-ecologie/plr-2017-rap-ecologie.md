@@ -2144,15 +2144,15 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qua
 
 - pérennité des ouvrages afin d’assurer à l’État un investissement durable. L’atteinte des performances par le futur titulaire s’apprécie par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
-<!-- tableau id=p065-t477 pages=65 -->
-| AE CP | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 216 000 000 | 216 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 41 500 000 | 41 500 000 | 5 600 000 | 5 600 000 | 6 100 000 | 6 100 000 | 6 500 000 | 5 400 000 | 149 500 000 |
-| Fonctionnement | 36 000 000 | 36 300 000 | 9 500 000 | 9 200 000 | 9 900 000 | 9 400 000 | 10 500 000 | 11 900 000 | 347 900 000 |
-| + | 36 000 000 | 36 300 000 | 9 500 000 | 9 200 000 | 9 900 000 | 9 400 000 | 10 500 000 | 11 900 000 | 347 900 000 |
-| Financement | 40 500 000 | 40 500 000 | 9 400 000 | 9 400 000 | 9 000 000 | 9 000 000 | 8 000 000 | 8 100 000 | 102 500 000 |
-| + | 40 500 000 | 40 500 000 | 9 400 000 | 9 400 000 | 9 000 000 | 9 000 000 | 8 000 000 | 8 100 000 | 102 500 000 |
+<!-- tableau id=p065-t477 pages=65 lignes=AE|CP -->
+|  |  | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 216 000 000 | 216 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 41 500 000 | 41 500 000 | 5 600 000 | 5 600 000 | 6 100 000 | 6 100 000 | 6 500 000 | 5 400 000 | 149 500 000 |
+| Fonctionnement | AE | 36 000 000 | 36 300 000 | 9 500 000 | 9 200 000 | 9 900 000 | 9 400 000 | 10 500 000 | 11 900 000 | 347 900 000 |
+| + | CP | 36 000 000 | 36 300 000 | 9 500 000 | 9 200 000 | 9 900 000 | 9 400 000 | 10 500 000 | 11 900 000 | 347 900 000 |
+| Financement | AE | 40 500 000 | 40 500 000 | 9 400 000 | 9 400 000 | 9 000 000 | 9 000 000 | 8 000 000 | 8 100 000 | 102 500 000 |
+| + | CP | 40 500 000 | 40 500 000 | 9 400 000 | 9 400 000 | 9 000 000 | 9 000 000 | 8 000 000 | 8 100 000 | 102 500 000 |
 <!-- /tableau -->
 
 L'écart constaté sur la ligne de fonctionnement entre l'échéancier initial et l’exécution s'explique notamment par les révisions de prix et les indexations prévues par le contrat.
@@ -2197,15 +2197,15 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 
 - faciliter l’exercice des missions de service public par l’exploitant.
 
-<!-- tableau id=p067-t126 pages=67 -->
-| AE CP | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 227 136 391 | 227 136 391 | 0 | 0 | 0 | 3 375 000 | 0 | 0 | 0 |
-| + | 4 893 008 | 0 | 12 860 000 | 0 | 11 600 000 | 11 600 000 | 4 906 000 | 4 646 000 | 186 688 000 |
-| Fonctionnement |  | 0 | 1 615 000 | 0 | 4 105 000 | 3 736 000 | 10 905 000 | 10 215 000 | 453 680 000 |
-| + |  | 0 | 1 615 000 | 0 | 4 105 000 | 3 736 000 | 10 905 000 | 10 215 000 | 453 680 000 |
-| Financement |  | 0 | 532 000 | 0 | 2 508 000 | 3 039 000 | 13 903 000 | 13 355 000 | 196 152 000 |
-| + |  | 0 | 532 000 | 0 | 2 508 000 | 3 039 000 | 13 903 000 | 13 355 000 | 196 152 000 |
+<!-- tableau id=p067-t126 pages=67 lignes=AE|CP -->
+|  |  | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 227 136 391 | 227 136 391 | 0 | 0 | 0 | 3 375 000 | 0 | 0 | 0 |
+| + | CP | 4 893 008 | 0 | 12 860 000 | 0 | 11 600 000 | 11 600 000 | 4 906 000 | 4 646 000 | 186 688 000 |
+| Fonctionnement | AE |  | 0 | 1 615 000 | 0 | 4 105 000 | 3 736 000 | 10 905 000 | 10 215 000 | 453 680 000 |
+| + | CP |  | 0 | 1 615 000 | 0 | 4 105 000 | 3 736 000 | 10 905 000 | 10 215 000 | 453 680 000 |
+| Financement | AE |  | 0 | 532 000 | 0 | 2 508 000 | 3 039 000 | 13 903 000 | 13 355 000 | 196 152 000 |
+| + | CP |  | 0 | 532 000 | 0 | 2 508 000 | 3 039 000 | 13 903 000 | 13 355 000 | 196 152 000 |
 <!-- /tableau -->
 
 Les écarts constatés entre les prévisions de dépense et l’exécution 2017 sont la conséquence du retard constaté pour la mise à disposition de la L2 Est (certaines dépenses envisagées en 2016 ayant notamment été reportées à 2017), de l’évolution favorable à l’État des indices permettant le calcul du montant indexé des concours publics, de la commande de prestations complémentaires non comprises dans le prix du contrat de partenariat initial (dépenses d’investissement), et d’une estimation initiale des coûts de fonctionnement supérieure à ce qui a été constaté.
@@ -18915,15 +18915,15 @@ Le crédit-bail doit se terminer le 31 janvier 2033. Le coût global du contrat 
 <!-- p. 481 -->
 <!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 481 -->
 
-<!-- tableau id=p481-t114 pages=481 -->
-| AE CP | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 479 776 002 | 479 776 002 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 21 387 682 | 21 387 682 | 13 259 485 | 13 259 485 | 13 533 374 | 13 533 374 | 21 745 191 | 22 610 945 | 387 239 325 |
-| Fonctionnement | 3 681 047 | 3 681 047 | 2 394 634 | 2 000 551 | 2 418 580 | 2 158 335 | 2 442 766 | 2 467 194 | 37 246 963 |
-| + | 2 944 677 | 2 787 828 | 2 569 134 | 2 321 707 | 2 597 715 | 2 337 470 | 2 626 675 | 2 656 020 | 40 227 758 |
-| Financement | 40 682 448 | 40 682 448 | 0 | 0 | 0 | 0 | 0 | 0 | 48 157 734 |
-| + | 3 052 318 | 3 052 318 | 8 666 015 | 8 666 015 | 8 387 491 | 8 387 491 | 8 070 900 | 7 650 229 | 53 013 230 |
+<!-- tableau id=p481-t114 pages=481 lignes=AE|CP -->
+|  |  | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 479 776 002 | 479 776 002 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 21 387 682 | 21 387 682 | 13 259 485 | 13 259 485 | 13 533 374 | 13 533 374 | 21 745 191 | 22 610 945 | 387 239 325 |
+| Fonctionnement | AE | 3 681 047 | 3 681 047 | 2 394 634 | 2 000 551 | 2 418 580 | 2 158 335 | 2 442 766 | 2 467 194 | 37 246 963 |
+| + | CP | 2 944 677 | 2 787 828 | 2 569 134 | 2 321 707 | 2 597 715 | 2 337 470 | 2 626 675 | 2 656 020 | 40 227 758 |
+| Financement | AE | 40 682 448 | 40 682 448 | 0 | 0 | 0 | 0 | 0 | 0 | 48 157 734 |
+| + | CP | 3 052 318 | 3 052 318 | 8 666 015 | 8 666 015 | 8 387 491 | 8 387 491 | 8 070 900 | 7 650 229 | 53 013 230 |
 <!-- /tableau -->
 
 La consommation correspond à la prévision pour l’investissement et le financement. Pour le fonctionnement, elle est en retrait compte-tenu d’une légère surestimation de la composante fiscale dans l’échéancier du crédit-bail.
@@ -18952,15 +18952,15 @@ Les travaux de régénération de cet immeuble, indispensables compte tenu de l�
 * Cette date constitue la livraison du bâtiment, l’échéancier des paiements s’étalant jusqu’en 2034. ** Le dédit initial était de 59,85 M€. Il est diminué chaque année au fur et à mesure de l’exécution du contrat.
 <!-- /tableau -->
 
-<!-- tableau id=p481-t673 pages=481 -->
-| AE CP | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 290 797 457 | 290 797 457 | 0 | 0 | -29 715 431 | -29 715 430 | -4 871 850 | -4 258 524 | -21 001 737 |
-| + | 0 | 0 | 0 | 0 | 14 718 364 | 14 718 364 | 7 961 024 | 8 948 557 | 199 297 427 |
-| Fonctionnement | 1 926 650 | 1 926 650 | 0 | 0 | 1 713 574 | 1 147 984 | 4 452 939 | 3 357 387 | 48 040 345 |
-| + | 1 926 650 | 1 926 650 | 0 | 0 | 1 713 574 | 1 147 984 | 4 452 939 | 3 357 387 | 48 040 345 |
-| Financement | 0 | 0 | 0 | 0 | 2 439 651 | 2 439 651 | 5 951 174 | 6 245 456 | 53 169 336 |
-| + | 0 | 0 | 0 | 0 | 2 439 651 | 2 439 651 | 5 951 174 | 6 245 456 | 53 169 336 |
+<!-- tableau id=p481-t673 pages=481 lignes=AE|CP -->
+|  |  | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 290 797 457 | 290 797 457 | 0 | 0 | -29 715 431 | -29 715 430 | -4 871 850 | -4 258 524 | -21 001 737 |
+| + | CP | 0 | 0 | 0 | 0 | 14 718 364 | 14 718 364 | 7 961 024 | 8 948 557 | 199 297 427 |
+| Fonctionnement | AE | 1 926 650 | 1 926 650 | 0 | 0 | 1 713 574 | 1 147 984 | 4 452 939 | 3 357 387 | 48 040 345 |
+| + | CP | 1 926 650 | 1 926 650 | 0 | 0 | 1 713 574 | 1 147 984 | 4 452 939 | 3 357 387 | 48 040 345 |
+| Financement | AE | 0 | 0 | 0 | 0 | 2 439 651 | 2 439 651 | 5 951 174 | 6 245 456 | 53 169 336 |
+| + | CP | 0 | 0 | 0 | 0 | 2 439 651 | 2 439 651 | 5 951 174 | 6 245 456 | 53 169 336 |
 <!-- /tableau -->
 
 <!-- p. 482 -->

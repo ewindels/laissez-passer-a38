@@ -315,18 +315,18 @@ La mission « Avances aux collectivités territoriales » retrace :
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p014-t613 pages=14 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| + | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| › Autres dépenses (Hors titre 2) | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| + | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, | 124 824 461 557 | 124 824 461 557 |  | 124 824 461 557 | 132 428 502 964 |
-| + | 124 824 461 557 | 124 824 461 557 |  | 124 824 461 557 | 132 428 502 964 |
-| établissements et divers organismes |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 124 824 461 557 | 124 824 461 557 |  | 124 824 461 557 | 132 428 502 964 |
-| + | 124 824 461 557 | 124 824 461 557 |  | 124 824 461 557 | 132 428 502 964 |
+<!-- tableau id=p014-t613 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 832 – Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie | AE | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| + | CP | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| + | CP | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, | AE | 124 824 461 557 | 124 824 461 557 |  | 124 824 461 557 | 132 428 502 964 |
+| + | CP | 124 824 461 557 | 124 824 461 557 |  | 124 824 461 557 | 132 428 502 964 |
+| établissements et divers organismes |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 124 824 461 557 | 124 824 461 557 |  | 124 824 461 557 | 132 428 502 964 |
+| + | CP | 124 824 461 557 | 124 824 461 557 |  | 124 824 461 557 | 132 428 502 964 |
 <!-- /tableau -->
 
 <!-- p. 15 -->

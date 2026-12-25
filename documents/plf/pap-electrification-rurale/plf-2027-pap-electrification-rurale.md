@@ -290,18 +290,18 @@ Compte tenu des prévisions d’inflation, le niveau des recettes anticipées du
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p015-t239 pages=15 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 793 – Électrification rurale | 362 300 000 | 355 300 000 |  | 355 300 000 | 355 300 000 |
-| + | 362 300 000 | 355 300 000 |  | 355 300 000 | 355 300 000 |
-| › Autres dépenses (Hors titre 2) | 362 300 000 | 355 300 000 |  | 355 300 000 | 355 300 000 |
-| + | 362 300 000 | 355 300 000 |  | 355 300 000 | 355 300 000 |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| + | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| + | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+<!-- tableau id=p015-t239 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 793 – Électrification rurale | AE | 362 300 000 | 355 300 000 |  | 355 300 000 | 355 300 000 |
+| + | CP | 362 300 000 | 355 300 000 |  | 355 300 000 | 355 300 000 |
+| › Autres dépenses (Hors titre 2) | AE | 362 300 000 | 355 300 000 |  | 355 300 000 | 355 300 000 |
+| + | CP | 362 300 000 | 355 300 000 |  | 355 300 000 | 355 300 000 |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | AE | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| + | CP | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| + | CP | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

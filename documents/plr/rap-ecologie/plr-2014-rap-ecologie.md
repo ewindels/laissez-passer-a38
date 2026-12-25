@@ -1812,15 +1812,15 @@ Le montant prévisionnel total des redevances à payer pour les années futures 
 <!-- p. 55 -->
 <!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 55 -->
 
-<!-- tableau id=p055-t123 pages=55 unite="(en millions d’euros)" -->
-| AE CP | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 150 | 216 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 26 | 26 | 5 | 5 | 5 | 5 | 6 | 6 | 6 |
-| Fonctionnement | 10 | 8 | 8 | 9 | 8 | 9 | 9 | 9 | 10 |
-| + | 10 | 8 | 8 | 9 | 8 | 9 | 9 | 9 | 10 |
-| Financement | 11 | 11 | 11 | 11 | 9 | 10 | 9 | 9 | 9 |
-| + | 11 | 11 | 11 | 11 | 9 | 10 | 9 | 9 | 9 |
+<!-- tableau id=p055-t123 pages=55 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2012 et avant › Prévision | 2012 et avant › Consommation | 2013 › Prévision | 2013 › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2016 › Prévision | 2017 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 150 | 216 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 26 | 26 | 5 | 5 | 5 | 5 | 6 | 6 | 6 |
+| Fonctionnement | AE | 10 | 8 | 8 | 9 | 8 | 9 | 9 | 9 | 10 |
+| + | CP | 10 | 8 | 8 | 9 | 8 | 9 | 9 | 9 | 10 |
+| Financement | AE | 11 | 11 | 11 | 11 | 9 | 10 | 9 | 9 | 9 |
+| + | CP | 11 | 11 | 11 | 11 | 9 | 10 | 9 | 9 | 9 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / ÉCOTAXE POIDS-LOURDS NATIONALE ET TAXE EXPÉRIMENTALE ALSACIENNE
@@ -8354,29 +8354,29 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p225-t468 pages=225 -->
+<!-- tableau id=p225-t468 pages=225 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Agence des aires marines protégées |  | 139 | 26 | 5 |  | 150 | 16 | 13 |  | 145 | 29 | 14 |
-| + |  | 126 | 27 | 5 |  | 157 | 16 | 13 |  | 146 | 28 | 10 |
-| Agences de l'eau |  | 1 782 | 4 | 4 |  | 1 745 | 2 | 2 |  | 1 745 | 8 | 3 |
-| + |  | 1 773 | 5 | 5 |  | 1 782 | 2 | 2 |  | 1 742 | 7 | 2 |
-| CELRL - Conservatoire de l'espace littoral et des rivages lacustres |  | 120 | 26 | 17 |  | 125 | 25 | 17 |  | 125 | 26 | 15 |
-| + |  | 120 | 26 | 17 |  | 135 | 23 | 17 |  | 130 | 24 | 15 |
-| Etablissement public du Marais poitevin |  | 8 | 1 | 0 |  | 8 | 1 | 0 |  | 8 | 4 | 0 |
-| + |  | 8 | 1 | 0 |  | 8 | 1 | 0 |  | 8 | 1 |  |
-| GIP ATEN - Atelier technique des espaces naturels |  | 17 | 4 |  |  | 17 | 4 |  |  | 16 | 5 |  |
-| + |  | 16 | 4 | 0 |  | 17 | 4 |  |  | 17 | 4 |  |
-| ONCFS - Office national de la chasse et de la faune sauvage |  | 1 603 | 45 | 42 |  | 1 618 | 64 | 55 |  | 1 575 | 52 | 46 |
-| + |  | 1 607 | 45 | 41 |  | 1 662 | 64 | 55 |  | 1 585 | 52 | 46 |
-| ONEMA - Office national de l'eau et des milieux aquatiques |  | 862 866 |  |  |  | 883 893 |  |  |  | 876 856 | 2 1 | 2 1 |
-| + | 6 |  |  |  |  |  |  |  |  |  |  |  |
-| Parcs nationaux |  | 804 | 45 | 28 |  | 818 | 21 | 7 |  | 808 | 41 | 32 |
-| + |  | 877 | 45 | 28 |  | 871 | 21 | 7 |  | 855 | 41 | 31 |
-| Total ETP Total ETPT |  | 5 335 5 393 | 151 153 | 96 96 |  | 5 364 5 525 | 133 131 | 94 94 |  | 5 298 5 339 | 167 158 | 112 105 |
-| + | 6 |  |  |  |  |  |  |  |  |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Agence des aires marines protégées | ETP |  | 139 | 26 | 5 |  | 150 | 16 | 13 |  | 145 | 29 | 14 |
+| + | ETPT |  | 126 | 27 | 5 |  | 157 | 16 | 13 |  | 146 | 28 | 10 |
+| Agences de l'eau | ETP |  | 1 782 | 4 | 4 |  | 1 745 | 2 | 2 |  | 1 745 | 8 | 3 |
+| + | ETPT |  | 1 773 | 5 | 5 |  | 1 782 | 2 | 2 |  | 1 742 | 7 | 2 |
+| CELRL - Conservatoire de l'espace littoral et des rivages lacustres | ETP |  | 120 | 26 | 17 |  | 125 | 25 | 17 |  | 125 | 26 | 15 |
+| + | ETPT |  | 120 | 26 | 17 |  | 135 | 23 | 17 |  | 130 | 24 | 15 |
+| Etablissement public du Marais poitevin | ETP |  | 8 | 1 | 0 |  | 8 | 1 | 0 |  | 8 | 4 | 0 |
+| + | ETPT |  | 8 | 1 | 0 |  | 8 | 1 | 0 |  | 8 | 1 |  |
+| GIP ATEN - Atelier technique des espaces naturels | ETP |  | 17 | 4 |  |  | 17 | 4 |  |  | 16 | 5 |  |
+| + | ETPT |  | 16 | 4 | 0 |  | 17 | 4 |  |  | 17 | 4 |  |
+| ONCFS - Office national de la chasse et de la faune sauvage | ETP |  | 1 603 | 45 | 42 |  | 1 618 | 64 | 55 |  | 1 575 | 52 | 46 |
+| + | ETPT |  | 1 607 | 45 | 41 |  | 1 662 | 64 | 55 |  | 1 585 | 52 | 46 |
+| ONEMA - Office national de l'eau et des milieux aquatiques | ETP |  | 862 866 |  |  |  | 883 893 |  |  |  | 876 856 | 2 1 | 2 1 |
+| + | ETPT | 6 |  |  |  |  |  |  |  |  |  |  |  |
+| Parcs nationaux | ETP |  | 804 | 45 | 28 |  | 818 | 21 | 7 |  | 808 | 41 | 32 |
+| + | ETPT |  | 877 | 45 | 28 |  | 871 | 21 | 7 |  | 855 | 41 | 31 |
+| Total ETP Total ETPT | ETP |  | 5 335 5 393 | 151 153 | 96 96 |  | 5 364 5 525 | 133 131 | 94 94 |  | 5 298 5 339 | 167 158 | 112 105 |
+| + | ETPT | 6 |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
@@ -13377,19 +13377,19 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p359-t202 pages=359 -->
+<!-- tableau id=p359-t202 pages=359 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ADEME - Agence de l'environnement et de la maîtrise de l'énergie |  | 952 952 | 203 212 | 0 1 |  | 937 945 | 284 284 | 23 23 |  | 937 936 | 207 209 | 8 4 |
-| + |  |  |  |  | 0 |  |  |  |  |  |  |  |
-| GEODERIS - Groupement d’Intérêt Public INERIS/BRGM |  | 0 0 | 0 0 | 0 0 |  | 0 | 0 | 0 |  | 0 0 | 0 | 0 |
-| + | 0 |  |  |  |  |  |  |  |  |  |  |  |
-| INERIS - Institut national de l'environnement industriel et des risques |  | 572 | 44 | 12 |  | 561 | 79 | 15 |  | 561 | 49 | 17 |
-| + |  | 575 | 48 | 13 |  | 566 | 73 | 15 |  | 566 | 44 | 15 |
-| Total ETP Total ETPT |  | 1 524 1 527 | 247 260 | 12 14 |  | 1 498 1 511 | 363 357 | 38 38 |  | 1 498 1 502 | 256 253 | 25 19 |
-| + | 0 |  |  |  | 0 |  |  |  |  |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ADEME - Agence de l'environnement et de la maîtrise de l'énergie | ETP |  | 952 952 | 203 212 | 0 1 |  | 937 945 | 284 284 | 23 23 |  | 937 936 | 207 209 | 8 4 |
+| + | ETPT |  |  |  |  | 0 |  |  |  |  |  |  |  |
+| GEODERIS - Groupement d’Intérêt Public INERIS/BRGM | ETP |  | 0 0 | 0 0 | 0 0 |  | 0 | 0 | 0 |  | 0 0 | 0 | 0 |
+| + | ETPT | 0 |  |  |  |  |  |  |  |  |  |  |  |
+| INERIS - Institut national de l'environnement industriel et des risques | ETP |  | 572 | 44 | 12 |  | 561 | 79 | 15 |  | 561 | 49 | 17 |
+| + | ETPT |  | 575 | 48 | 13 |  | 566 | 73 | 15 |  | 566 | 44 | 15 |
+| Total ETP Total ETPT | ETP |  | 1 524 1 527 | 247 260 | 12 14 |  | 1 498 1 511 | 363 357 | 38 38 |  | 1 498 1 502 | 256 253 | 25 19 |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
@@ -15556,19 +15556,19 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p418-t202 pages=418 -->
+<!-- tableau id=p418-t202 pages=418 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ANDRA - Agence nationale pour la gestion des déchets radioactifs |  | 320 | 298 |  |  | 333 | 325 |  |  | 197 | 436 |  |
-| + |  | 309 | 284 |  |  | 329 | 323 |  |  | 198 | 427 |  |
-| ANGDM - Agence nationale pour la garantie des droits des mineurs |  | 158 | 2 | 0 |  | 155 | 2 | 0 |  | 154 | 2 | 0 |
-| + |  | 160 | 2 | 0 |  | 157 | 2 | 0 |  | 156 | 2 | 0 |
-| CITEPA - Centre interprofessionnel technique d'études de la pollution atmosphérique |  | 19 | 6 |  |  | 16 | 4 |  |  | 19 | 6 |  |
-| + |  | 19 | 6 |  |  | 16 | 6 |  |  | 19 | 5 |  |
-| Total ETP |  | 497 | 306 | 0 |  | 504 | 331 | 0 |  | 370 | 444 | 0 |
-| Total ETPT |  | 488 | 292 | 0 |  | 502 | 331 | 0 |  | 373 | 434 | 0 |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ANDRA - Agence nationale pour la gestion des déchets radioactifs | ETP |  | 320 | 298 |  |  | 333 | 325 |  |  | 197 | 436 |  |
+| + | ETPT |  | 309 | 284 |  |  | 329 | 323 |  |  | 198 | 427 |  |
+| ANGDM - Agence nationale pour la garantie des droits des mineurs | ETP |  | 158 | 2 | 0 |  | 155 | 2 | 0 |  | 154 | 2 | 0 |
+| + | ETPT |  | 160 | 2 | 0 |  | 157 | 2 | 0 |  | 156 | 2 | 0 |
+| CITEPA - Centre interprofessionnel technique d'études de la pollution atmosphérique | ETP |  | 19 | 6 |  |  | 16 | 4 |  |  | 19 | 6 |  |
+| + | ETPT |  | 19 | 6 |  |  | 16 | 6 |  |  | 19 | 5 |  |
+| Total ETP |  |  | 497 | 306 | 0 |  | 504 | 331 | 0 |  | 370 | 444 | 0 |
+| Total ETPT |  |  | 488 | 292 | 0 |  | 502 | 331 | 0 |  | 373 | 434 | 0 |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
@@ -19091,20 +19091,19 @@ Le montant des crédits alloués aux opérateurs de l’État (relevant de l’a
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p510-t601 pages=510 -->
+<!-- tableau id=p510-t601 pages=510 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CEREMA - Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et |  |  |  |  |  | 3 155 | 6 | 0 |  | 3 091 | 2 | 0 |
-| + |  |  |  |  |  | 3 155 | 2 |  | 0 | 3 091 | 2 | 0 |
-| l’aménagement |  |  |  |  |  |  |  |  |  |  |  |  |
-| ENPC - Ecole nationale des Ponts et |  | 319 | 121 | 8 |  | 329 | 121 | 7 |  | 315 | 143 | 11 |
-| Chaussées |  | 313 | 119 | 7 |  | 323 | 106 | 6 |  | 310 | 119 | 10 |
-| ENTPE - Ecole nationale des travaux publics de l'Etat |  | 171 171 | 35 30 | 0 0 |  | 168 165 | 35 34 | 0 0 |  | 168 167 | 33 32 | 0 0 |
-| + | 15 |  |  |  | 16 |  |  |  | 15 |  |  |  |
-| Total ETP Total ETPT |  | 490 484 | 156 149 | 8 7 |  | 3 652 3 643 | 162 142 | 7 6 |  | 3 574 3 568 | 178 153 | 11 10 |
-| + | 15 |  |  |  | 16 |  |  |  | 15 |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CEREMA - Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement | ETP |  |  |  |  |  | 3 155 | 6 | 0 |  | 3 091 | 2 | 0 |
+| + | ETPT |  |  |  |  |  | 3 155 | 2 |  | 0 | 3 091 | 2 | 0 |
+| ENPC - Ecole nationale des Ponts et |  |  | 319 | 121 | 8 |  | 329 | 121 | 7 |  | 315 | 143 | 11 |
+| Chaussées |  |  | 313 | 119 | 7 |  | 323 | 106 | 6 |  | 310 | 119 | 10 |
+| ENTPE - Ecole nationale des travaux publics de l'Etat | ETP |  | 171 171 | 35 30 | 0 0 |  | 168 165 | 35 34 | 0 0 |  | 168 167 | 33 32 | 0 0 |
+| + | ETPT | 15 |  |  |  | 16 |  |  |  | 15 |  |  |  |
+| Total ETP Total ETPT | ETP |  | 490 484 | 156 149 | 8 7 |  | 3 652 3 643 | 162 142 | 7 6 |  | 3 574 3 568 | 178 153 | 11 10 |
+| + | ETPT | 15 |  |  |  | 16 |  |  |  | 15 |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.

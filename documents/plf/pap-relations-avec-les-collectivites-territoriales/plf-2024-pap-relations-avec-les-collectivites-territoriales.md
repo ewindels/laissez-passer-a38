@@ -324,17 +324,17 @@ L’introduction d’un sous-indicateur relatif à la péréquation horizontale 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | 4 029 138 260 | 4 147 997 437 |  | 4 147 997 437 | 4 146 457 882 |
-| + | 4 073 306 730 | 4 192 165 907 |  | 4 192 165 907 | 4 060 044 644 |
-| › Autres dépenses (Hors titre 2) | 4 029 138 260 | 4 147 997 437 |  | 4 147 997 437 | 4 146 457 882 |
-| + | 4 073 306 730 | 4 192 165 907 |  | 4 192 165 907 | 4 060 044 644 |
-| 122 – Concours spécifiques et administration | 251 703 409 | 251 703 409 |  | 251 703 409 | 213 433 891 |
-| + | 295 601 191 | 295 601 191 |  | 295 601 191 | 215 493 646 |
-| › Autres dépenses (Hors titre 2) | 251 703 409 | 251 703 409 |  | 251 703 409 | 213 433 891 |
-| + | 295 601 191 | 295 601 191 |  | 295 601 191 | 215 493 646 |
+<!-- tableau id=p014-t250 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | AE | 4 029 138 260 | 4 147 997 437 |  | 4 147 997 437 | 4 146 457 882 |
+| + | CP | 4 073 306 730 | 4 192 165 907 |  | 4 192 165 907 | 4 060 044 644 |
+| › Autres dépenses (Hors titre 2) | AE | 4 029 138 260 | 4 147 997 437 |  | 4 147 997 437 | 4 146 457 882 |
+| + | CP | 4 073 306 730 | 4 192 165 907 |  | 4 192 165 907 | 4 060 044 644 |
+| 122 – Concours spécifiques et administration | AE | 251 703 409 | 251 703 409 |  | 251 703 409 | 213 433 891 |
+| + | CP | 295 601 191 | 295 601 191 |  | 295 601 191 | 215 493 646 |
+| › Autres dépenses (Hors titre 2) | AE | 251 703 409 | 251 703 409 |  | 251 703 409 | 213 433 891 |
+| + | CP | 295 601 191 | 295 601 191 |  | 295 601 191 | 215 493 646 |
 <!-- /tableau -->
 
 <!-- p. 15 -->

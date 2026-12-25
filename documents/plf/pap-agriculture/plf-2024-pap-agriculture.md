@@ -487,33 +487,33 @@ Indicateur 1.1 : Concours publics à l'agriculture / Excédent brut d'exploitat
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p018-t250 pages=18 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | 2 093 395 099 | 2 108 395 099 |  | 2 108 395 099 | 3 167 360 200 |
-| + | 2 085 708 055 | 2 100 708 055 |  | 2 100 708 055 | 2 726 587 303 |
-| › Autres dépenses (Hors titre 2) | 2 093 395 099 | 2 108 395 099 |  | 2 108 395 099 | 3 167 360 200 |
-| + | 2 085 708 055 | 2 100 708 055 |  | 2 100 708 055 | 2 726 587 303 |
-| 206 – Sécurité et qualité sanitaires de l'alimentation | 657 543 796 | 657 543 796 |  | 657 543 796 | 1 035 116 696 |
-| + | 654 616 346 | 654 616 346 |  | 654 616 346 | 904 703 711 |
-| › Dépenses de personnel (Titre 2) | 361 164 725 | 361 164 725 |  | 361 164 725 | 390 422 289 |
-| + | 361 164 725 | 361 164 725 |  | 361 164 725 | 390 422 289 |
-| › Autres dépenses (Hors titre 2) | 296 379 071 | 296 379 071 |  | 296 379 071 | 644 694 407 |
-| + | 293 451 621 | 293 451 621 |  | 293 451 621 | 514 281 422 |
-| 215 – Conduite et pilotage des politiques de l'agriculture | 689 050 138 | 689 050 138 |  | 689 050 138 | 717 213 785 |
-| + | 674 999 660 | 674 999 660 |  | 674 999 660 | 697 412 900 |
-| › Dépenses de personnel (Titre 2) | 591 409 953 | 591 409 953 |  | 591 409 953 | 606 155 944 |
-| + | 591 409 953 | 591 409 953 |  | 591 409 953 | 606 155 944 |
-| › Autres dépenses (Hors titre 2) | 97 640 185 | 97 640 185 |  | 97 640 185 | 111 057 841 |
-| + | 83 589 707 | 83 589 707 |  | 83 589 707 | 91 256 956 |
-| 381 – Allègements du coût du travail en agriculture (TODE-AG) | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
-| + | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
-| › Autres dépenses (Hors titre 2) | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
-| + | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
-| 382 – Soutien aux associations de protection animale et aux refuges |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| › Autres dépenses (Hors titre 2) |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
+<!-- tableau id=p018-t250 pages=18 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | AE | 2 093 395 099 | 2 108 395 099 |  | 2 108 395 099 | 3 167 360 200 |
+| + | CP | 2 085 708 055 | 2 100 708 055 |  | 2 100 708 055 | 2 726 587 303 |
+| › Autres dépenses (Hors titre 2) | AE | 2 093 395 099 | 2 108 395 099 |  | 2 108 395 099 | 3 167 360 200 |
+| + | CP | 2 085 708 055 | 2 100 708 055 |  | 2 100 708 055 | 2 726 587 303 |
+| 206 – Sécurité et qualité sanitaires de l'alimentation | AE | 657 543 796 | 657 543 796 |  | 657 543 796 | 1 035 116 696 |
+| + | CP | 654 616 346 | 654 616 346 |  | 654 616 346 | 904 703 711 |
+| › Dépenses de personnel (Titre 2) | AE | 361 164 725 | 361 164 725 |  | 361 164 725 | 390 422 289 |
+| + | CP | 361 164 725 | 361 164 725 |  | 361 164 725 | 390 422 289 |
+| › Autres dépenses (Hors titre 2) | AE | 296 379 071 | 296 379 071 |  | 296 379 071 | 644 694 407 |
+| + | CP | 293 451 621 | 293 451 621 |  | 293 451 621 | 514 281 422 |
+| 215 – Conduite et pilotage des politiques de l'agriculture | AE | 689 050 138 | 689 050 138 |  | 689 050 138 | 717 213 785 |
+| + | CP | 674 999 660 | 674 999 660 |  | 674 999 660 | 697 412 900 |
+| › Dépenses de personnel (Titre 2) | AE | 591 409 953 | 591 409 953 |  | 591 409 953 | 606 155 944 |
+| + | CP | 591 409 953 | 591 409 953 |  | 591 409 953 | 606 155 944 |
+| › Autres dépenses (Hors titre 2) | AE | 97 640 185 | 97 640 185 |  | 97 640 185 | 111 057 841 |
+| + | CP | 83 589 707 | 83 589 707 |  | 83 589 707 | 91 256 956 |
+| 381 – Allègements du coût du travail en agriculture (TODE-AG) | AE | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
+| + | CP | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
+| + | CP | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
+| 382 – Soutien aux associations de protection animale et aux refuges | AE |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | CP |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| › Autres dépenses (Hors titre 2) | AE |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | CP |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
 <!-- /tableau -->
 
 <!-- p. 19 -->

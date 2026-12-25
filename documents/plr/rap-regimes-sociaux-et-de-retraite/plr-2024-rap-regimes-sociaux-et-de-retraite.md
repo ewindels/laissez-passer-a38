@@ -1590,25 +1590,25 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p048-t151 pages=48 unite="(en milliers d'euros)" -->
+<!-- tableau id=p048-t151 pages=48 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Branche "maladie" | 0 | 0 | 0 | 2 816 | 2 816 | 0 | 0 | 2 816 | 2 816 |
-| + | 0 | 0 | 0 | 1 686 | 1 676 | 0 | 0 | 1 686 | 1 676 |
-| Branche "vieillesse" | 0 | 0 | 0 | 2 250 | 2 250 | 0 | 0 | 2 250 | 2 250 |
-| + | 0 | 0 | 0 | 1 911 | 1 911 | 0 | 0 | 1 911 | 1 911 |
-| Support "bâtiments - immobiliers" | 0 | 1 111 | 1 111 | 0 | 0 | 366 | 393 | 1 478 | 1 505 |
-| + | 0 | 1 067 | 1 069 | 0 | 0 | 676 | 169 | 1 743 | 1 239 |
-| Support "frais généraux | 0 | 1 380 | 1 380 | 0 | 0 | 0 | 0 | 1 380 | 1 380 |
-| - logistique" | 0 | 1 455 | 1 227 | 0 | 0 | 0 | 0 | 1 455 | 1 227 |
-| Support "Informatique" | 0 | 4 174 | 4 174 | 0 | 0 | 2 767 | 2 767 | 6 941 | 6 941 |
-| + | 0 | 4 005 | 3 877 | 0 | 0 | 2 304 | 2 345 | 6 309 | 6 222 |
-| Support Ressources humaines | 19 880 | 773 | 773 | 0 | 0 | 0 | 0 | 20 654 | 20 654 |
-| + | 19 168 | 637 | 602 | 0 | 0 | 0 | 0 | 19 804 | 19 770 |
-| Total | 19 880 | 7 438 | 7 438 | 5 066 | 5 066 | 3 133 | 3 160 | 35 518 | 35 545 |
-| + | 19 168 | 7 163 | 6 776 | 3 597 | 3 587 | 2 980 | 2 514 | 32 907 | 32 045 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Branche "maladie" | Budget initial | 0 | 0 | 0 | 2 816 | 2 816 | 0 | 0 | 2 816 | 2 816 |
+| + | Compte financier * | 0 | 0 | 0 | 1 686 | 1 676 | 0 | 0 | 1 686 | 1 676 |
+| Branche "vieillesse" | Budget initial | 0 | 0 | 0 | 2 250 | 2 250 | 0 | 0 | 2 250 | 2 250 |
+| + | Compte financier * | 0 | 0 | 0 | 1 911 | 1 911 | 0 | 0 | 1 911 | 1 911 |
+| Support "bâtiments - immobiliers" | Budget initial | 0 | 1 111 | 1 111 | 0 | 0 | 366 | 393 | 1 478 | 1 505 |
+| + | Compte financier * | 0 | 1 067 | 1 069 | 0 | 0 | 676 | 169 | 1 743 | 1 239 |
+| Support "frais généraux |  | 0 | 1 380 | 1 380 | 0 | 0 | 0 | 0 | 1 380 | 1 380 |
+| - logistique" |  | 0 | 1 455 | 1 227 | 0 | 0 | 0 | 0 | 1 455 | 1 227 |
+| Support "Informatique" | Budget initial | 0 | 4 174 | 4 174 | 0 | 0 | 2 767 | 2 767 | 6 941 | 6 941 |
+| + | Compte financier * | 0 | 4 005 | 3 877 | 0 | 0 | 2 304 | 2 345 | 6 309 | 6 222 |
+| Support Ressources humaines | Budget initial | 19 880 | 773 | 773 | 0 | 0 | 0 | 0 | 20 654 | 20 654 |
+| + | Compte financier * | 19 168 | 637 | 602 | 0 | 0 | 0 | 0 | 19 804 | 19 770 |
+| Total | Budget initial | 19 880 | 7 438 | 7 438 | 5 066 | 5 066 | 3 133 | 3 160 | 35 518 | 35 545 |
+| + | Compte financier * | 19 168 | 7 163 | 6 776 | 3 597 | 3 587 | 2 980 | 2 514 | 32 907 | 32 045 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

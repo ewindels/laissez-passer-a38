@@ -387,27 +387,27 @@ Le Défenseur des droits disposera de moyens supplémentaires pour achever la mo
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
-<!-- tableau id=p015-t250 pages=15 -->
-| Programme ou type de dépense AE CP | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 129 – Coordination du travail gouvernemental | 708 829 810 | 709 190 779 | 7 480 513 | 716 671 292 | 810 564 737 |
-| + | 739 517 098 | 739 878 067 | 7 480 513 | 747 358 580 | 797 928 555 |
-| › Dépenses de personnel (Titre 2) | 247 827 253 | 249 807 925 |  | 249 807 925 | 278 270 124 |
-| + | 247 827 253 | 249 807 925 |  | 249 807 925 | 278 270 124 |
-| › Autres dépenses (Hors titre 2) | 461 002 557 | 459 382 854 | 7 480 513 | 466 863 367 | 532 294 613 |
-| + | 491 689 845 | 490 070 142 | 7 480 513 | 497 550 655 | 519 658 431 |
-| 308 – Protection des droits et libertés | 117 134 993 | 117 054 696 | 895 749 | 117 950 445 | 127 164 029 |
-| + | 117 594 803 | 117 514 506 | 895 749 | 118 410 255 | 127 586 169 |
-| › Dépenses de personnel (Titre 2) | 53 761 644 | 53 761 644 |  | 53 761 644 | 59 237 315 |
-| + | 53 761 644 | 53 761 644 |  | 53 761 644 | 59 237 315 |
-| › Autres dépenses (Hors titre 2) | 63 373 349 | 63 293 052 | 895 749 | 64 188 801 | 67 926 714 |
-| + | 63 833 159 | 63 752 862 | 895 749 | 64 648 611 | 68 348 854 |
-| 359 – Présidence française du Conseil de l'Union européenne en 2022 | 23 400 951 |  |  |  |  |
-| + | 102 560 506 |  |  |  |  |
-| › Dépenses de personnel (Titre 2) | 2 294 323 |  |  |  |  |
-| + | 2 294 323 |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 21 106 628 |  |  |  |  |
-| + | 100 266 183 |  |  |  |  |
+<!-- tableau id=p015-t250 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 129 – Coordination du travail gouvernemental | AE | 708 829 810 | 709 190 779 | 7 480 513 | 716 671 292 | 810 564 737 |
+| + | CP | 739 517 098 | 739 878 067 | 7 480 513 | 747 358 580 | 797 928 555 |
+| › Dépenses de personnel (Titre 2) | AE | 247 827 253 | 249 807 925 |  | 249 807 925 | 278 270 124 |
+| + | CP | 247 827 253 | 249 807 925 |  | 249 807 925 | 278 270 124 |
+| › Autres dépenses (Hors titre 2) | AE | 461 002 557 | 459 382 854 | 7 480 513 | 466 863 367 | 532 294 613 |
+| + | CP | 491 689 845 | 490 070 142 | 7 480 513 | 497 550 655 | 519 658 431 |
+| 308 – Protection des droits et libertés | AE | 117 134 993 | 117 054 696 | 895 749 | 117 950 445 | 127 164 029 |
+| + | CP | 117 594 803 | 117 514 506 | 895 749 | 118 410 255 | 127 586 169 |
+| › Dépenses de personnel (Titre 2) | AE | 53 761 644 | 53 761 644 |  | 53 761 644 | 59 237 315 |
+| + | CP | 53 761 644 | 53 761 644 |  | 53 761 644 | 59 237 315 |
+| › Autres dépenses (Hors titre 2) | AE | 63 373 349 | 63 293 052 | 895 749 | 64 188 801 | 67 926 714 |
+| + | CP | 63 833 159 | 63 752 862 | 895 749 | 64 648 611 | 68 348 854 |
+| 359 – Présidence française du Conseil de l'Union européenne en 2022 | AE | 23 400 951 |  |  |  |  |
+| + | CP | 102 560 506 |  |  |  |  |
+| › Dépenses de personnel (Titre 2) | AE | 2 294 323 |  |  |  |  |
+| + | CP | 2 294 323 |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 21 106 628 |  |  |  |  |
+| + | CP | 100 266 183 |  |  |  |  |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

@@ -334,26 +334,26 @@ En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de la 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p016-t239 pages=16 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 751 – Structures et dispositifs de sécurité routière | 336 340 107 | 336 340 107 |  | 336 340 107 | 344 340 107 |
-| + | 336 340 107 | 336 340 107 |  | 336 340 107 | 344 340 107 |
-| › Autres dépenses (Hors titre 2) | 336 340 107 | 336 340 107 |  | 336 340 107 | 344 340 107 |
-| + | 336 340 107 | 336 340 107 |  | 336 340 107 | 344 340 107 |
-| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 26 200 000 | 26 180 665 |  | 26 180 665 | 26 180 665 |
-| + | 26 200 000 | 26 180 665 |  | 26 180 665 | 26 180 665 |
-| › Autres dépenses (Hors titre 2) | 26 200 000 | 26 180 665 |  | 26 180 665 | 26 180 665 |
-| + | 26 200 000 | 26 180 665 |  | 26 180 665 | 26 180 665 |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | 776 777 533 | 776 777 533 |  | 776 777 533 | 806 735 047 |
-| + | 776 777 533 | 776 777 533 |  | 776 777 533 | 806 735 047 |
-| commun, de la sécurité et de la circulation routières |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 776 777 533 | 776 777 533 |  | 776 777 533 | 806 735 047 |
-| + | 776 777 533 | 776 777 533 |  | 776 777 533 | 806 735 047 |
-| 755 – Désendettement de l'État | 724 878 191 | 724 878 191 |  | 724 878 191 | 751 444 288 |
-| + | 724 878 191 | 724 878 191 |  | 724 878 191 | 751 444 288 |
-| › Autres dépenses (Hors titre 2) | 724 878 191 | 724 878 191 |  | 724 878 191 | 751 444 288 |
-| + | 724 878 191 | 724 878 191 |  | 724 878 191 | 751 444 288 |
+<!-- tableau id=p016-t239 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 751 – Structures et dispositifs de sécurité routière | AE | 336 340 107 | 336 340 107 |  | 336 340 107 | 344 340 107 |
+| + | CP | 336 340 107 | 336 340 107 |  | 336 340 107 | 344 340 107 |
+| › Autres dépenses (Hors titre 2) | AE | 336 340 107 | 336 340 107 |  | 336 340 107 | 344 340 107 |
+| + | CP | 336 340 107 | 336 340 107 |  | 336 340 107 | 344 340 107 |
+| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | AE | 26 200 000 | 26 180 665 |  | 26 180 665 | 26 180 665 |
+| + | CP | 26 200 000 | 26 180 665 |  | 26 180 665 | 26 180 665 |
+| › Autres dépenses (Hors titre 2) | AE | 26 200 000 | 26 180 665 |  | 26 180 665 | 26 180 665 |
+| + | CP | 26 200 000 | 26 180 665 |  | 26 180 665 | 26 180 665 |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | AE | 776 777 533 | 776 777 533 |  | 776 777 533 | 806 735 047 |
+| + | CP | 776 777 533 | 776 777 533 |  | 776 777 533 | 806 735 047 |
+| commun, de la sécurité et de la circulation routières |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 776 777 533 | 776 777 533 |  | 776 777 533 | 806 735 047 |
+| + | CP | 776 777 533 | 776 777 533 |  | 776 777 533 | 806 735 047 |
+| 755 – Désendettement de l'État | AE | 724 878 191 | 724 878 191 |  | 724 878 191 | 751 444 288 |
+| + | CP | 724 878 191 | 724 878 191 |  | 724 878 191 | 751 444 288 |
+| › Autres dépenses (Hors titre 2) | AE | 724 878 191 | 724 878 191 |  | 724 878 191 | 751 444 288 |
+| + | CP | 724 878 191 | 724 878 191 |  | 724 878 191 | 751 444 288 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

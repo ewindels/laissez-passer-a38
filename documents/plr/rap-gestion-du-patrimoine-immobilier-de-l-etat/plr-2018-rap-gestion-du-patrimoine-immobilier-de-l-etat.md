@@ -147,28 +147,28 @@ Cet indicateur, précédemment mis en œuvre pour le programme n° 723 qui porta
 
 ### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-<!-- tableau id=p010-t240 pages=10 unite="(en millions d’euros)" -->
+<!-- tableau id=p010-t240 pages=10 unite="(en millions d’euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2018 Prévision | 2018 Exécution |
-| --- | --- | --- |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 180 | 184 |
-| + | 206 | 192 |
-| › Amélioration de la performance énergétique du parc immobilier de l’État (Accélérer la transition écologique) | 180 | 184 |
-| + | 206 | 192 |
-| Total | 180 | 184 |
-| + | 206 | 192 |
+| Initiative / Action GPI |  | 2018 Prévision | 2018 Exécution |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 180 | 184 |
+| + | CP | 206 | 192 |
+| › Amélioration de la performance énergétique du parc immobilier de l’État (Accélérer la transition écologique) | AE | 180 | 184 |
+| + | CP | 206 | 192 |
+| Total | AE | 180 | 184 |
+| + | CP | 206 | 192 |
 <!-- /tableau -->
 
-<!-- tableau id=p010-t399 pages=10 unite="(en millions d’euros)" -->
-| Priorité / Action GPI AE CP | 2018 |
-| --- | --- |
-| Accélérer la transition écologique | 184 |
-| + | 192 |
-| › Amélioration de la performance énergétique du parc immobilier de l’État (transition écologique et énergétique) | 184 |
-| + | 192 |
-| Total | 184 |
-| + | 192 |
+<!-- tableau id=p010-t399 pages=10 unite="(en millions d’euros)" lignes=AE|CP -->
+| Priorité / Action GPI |  | 2018 |
+| --- | --- | --- |
+| Accélérer la transition écologique | AE | 184 |
+| + | CP | 192 |
+| › Amélioration de la performance énergétique du parc immobilier de l’État (transition écologique et énergétique) | AE | 184 |
+| + | CP | 192 |
+| Total | AE | 184 |
+| + | CP | 192 |
 <!-- /tableau -->
 
 A l’échelle du quinquennat, le grand plan d’investissement vise comme premier objectif à accélérer la transition écologique. L’enjeu est de mobiliser tous les acteurs, citoyens, entreprises, territoires, pour placer l’économie française sur une trajectoire d’investissements permettant d’atteindre l’objectif de neutralité carbone en 2050.

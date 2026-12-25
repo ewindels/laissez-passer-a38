@@ -1583,19 +1583,19 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p054-t183 pages=54 unite="(en milliers d’euros)" -->
+<!-- tableau id=p054-t183 pages=54 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| 1 - Pensions de retraite des marins | 7 160 | 3 411 | 1 089 311 | 6 081 | 1 105 963 |
-| + | 7 495 | 3 575 | 1 082 714 | 3 105 | 1 096 889 |
-| 2 - Prévoyance des marins | 17 127 | 7 959 | 489 299 | 2 608 | 516 993 |
-| + | 16 595 | 7 916 | 478 713 | 1 429 | 504 653 |
-| 3 - Action sanitaire et sociale des marins | 313 | 0 | 9 600 | 38 | 9 951 |
-| + | 727 | 347 | 10 002 | 31 | 11 107 |
-| Total des crédits prévus | 24 600 | 11 370 | 1 588 210 | 8 727 | 1 632 907 |
-| Total des crédits consommés | 24 817 | 11 838 | 1 571 429 | 4 565 | 1 612 649 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 - Pensions de retraite des marins | Prévision | 7 160 | 3 411 | 1 089 311 | 6 081 | 1 105 963 |
+| + | Consommation | 7 495 | 3 575 | 1 082 714 | 3 105 | 1 096 889 |
+| 2 - Prévoyance des marins | Prévision | 17 127 | 7 959 | 489 299 | 2 608 | 516 993 |
+| + | Consommation | 16 595 | 7 916 | 478 713 | 1 429 | 504 653 |
+| 3 - Action sanitaire et sociale des marins | Prévision | 313 | 0 | 9 600 | 38 | 9 951 |
+| + | Consommation | 727 | 347 | 10 002 | 31 | 11 107 |
+| Total des crédits prévus |  | 24 600 | 11 370 | 1 588 210 | 8 727 | 1 632 907 |
+| Total des crédits consommés |  | 24 817 | 11 838 | 1 571 429 | 4 565 | 1 612 649 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

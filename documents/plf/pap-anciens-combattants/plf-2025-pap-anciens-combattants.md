@@ -280,20 +280,20 @@ Enfin, le PLF 2025 porte une politique de mémoire ambitieuse, qui permettra en 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p013-t180 pages=13 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | 1 785 466 624 | 1 830 156 624 |  | 1 830 156 624 | 1 816 528 043 |
-| + | 1 794 626 624 | 1 839 316 624 |  | 1 839 316 624 | 1 820 618 043 |
-| › Autres dépenses (Hors titre 2) | 1 785 466 624 | 1 830 156 624 |  | 1 830 156 624 | 1 816 528 043 |
-| + | 1 794 626 624 | 1 839 316 624 |  | 1 839 316 624 | 1 820 618 043 |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | 48 048 033 | 88 140 835 |  | 88 140 835 | 85 354 059 |
-| + | 48 048 033 | 88 140 835 |  | 88 140 835 | 85 354 059 |
-| seconde guerre mondiale |  |  |  |  |  |
-| › Dépenses de personnel (Titre 2) |  | 1 467 031 |  | 1 467 031 | 1 589 256 |
-| + |  | 1 467 031 |  | 1 467 031 | 1 589 256 |
-| › Autres dépenses (Hors titre 2) | 48 048 033 | 86 673 804 |  | 86 673 804 | 83 764 803 |
-| + | 48 048 033 | 86 673 804 |  | 86 673 804 | 83 764 803 |
+<!-- tableau id=p013-t180 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | AE | 1 785 466 624 | 1 830 156 624 |  | 1 830 156 624 | 1 816 528 043 |
+| + | CP | 1 794 626 624 | 1 839 316 624 |  | 1 839 316 624 | 1 820 618 043 |
+| › Autres dépenses (Hors titre 2) | AE | 1 785 466 624 | 1 830 156 624 |  | 1 830 156 624 | 1 816 528 043 |
+| + | CP | 1 794 626 624 | 1 839 316 624 |  | 1 839 316 624 | 1 820 618 043 |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | AE | 48 048 033 | 88 140 835 |  | 88 140 835 | 85 354 059 |
+| + | CP | 48 048 033 | 88 140 835 |  | 88 140 835 | 85 354 059 |
+| seconde guerre mondiale |  |  |  |  |  |  |
+| › Dépenses de personnel (Titre 2) | AE |  | 1 467 031 |  | 1 467 031 | 1 589 256 |
+| + | CP |  | 1 467 031 |  | 1 467 031 | 1 589 256 |
+| › Autres dépenses (Hors titre 2) | AE | 48 048 033 | 86 673 804 |  | 86 673 804 | 83 764 803 |
+| + | CP | 48 048 033 | 86 673 804 |  | 86 673 804 | 83 764 803 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

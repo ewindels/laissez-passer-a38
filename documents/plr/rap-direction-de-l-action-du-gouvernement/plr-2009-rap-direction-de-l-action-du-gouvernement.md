@@ -2474,21 +2474,21 @@ En investissement, les dépenses ont été moins importantes que prévues de -65
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p077-t578 pages=77 unite="(en milliers d’euros)" -->
+<!-- tableau id=p077-t578 pages=77 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Autres séminaires et stages | 1 931 |  | 676 |  | 62 | 2 669 |
-| + | 1 878 |  | 533 |  | 40 | 2 451 |
-| session en région | 1 315 |  | 563 |  | 44 | 1 922 |
-| + | 1 336 |  | 589 |  | 28 | 1 953 |
-| Session nationale | 1 127 |  | 828 |  | 46 | 2 001 |
-| + | 1 110 |  | 701 |  | 30 | 1 841 |
-| Sessions internationales | 733 |  | 568 |  | 31 | 1 332 |
-| + | 769 |  | 513 |  | 20 | 1 302 |
-| Total des crédits prévus | 5 106 |  | 2 635 |  | 183 | 7 924 |
-| Total des crédits consommés | 5 093 |  | 2 336 |  | 118 | 7 547 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Autres séminaires et stages | Prévision | 1 931 |  | 676 |  | 62 | 2 669 |
+| + | Consommation | 1 878 |  | 533 |  | 40 | 2 451 |
+| session en région | Prévision | 1 315 |  | 563 |  | 44 | 1 922 |
+| + | Consommation | 1 336 |  | 589 |  | 28 | 1 953 |
+| Session nationale | Prévision | 1 127 |  | 828 |  | 46 | 2 001 |
+| + | Consommation | 1 110 |  | 701 |  | 30 | 1 841 |
+| Sessions internationales | Prévision | 733 |  | 568 |  | 31 | 1 332 |
+| + | Consommation | 769 |  | 513 |  | 20 | 1 302 |
+| Total des crédits prévus |  | 5 106 |  | 2 635 |  | 183 | 7 924 |
+| Total des crédits consommés |  | 5 093 |  | 2 336 |  | 118 | 7 547 |
 <!-- /tableau -->
 
 Cette ventilation par destination correspond à la traduction de la comptabilité analytique de l’IHEDN.

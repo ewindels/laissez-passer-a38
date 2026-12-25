@@ -1075,15 +1075,15 @@ Cet indicateur mesure l’insertion professionnelle d’anciens sportif(ve)s de 
 
 Un contrat de partenariat public-privé a été signé par l’État et le groupement Sport Partenariat le 21 décembre 2006 pour une durée de trente ans. Ce contrat porte sur la construction, la réhabilitation puis l’exploitation et la gestion des bâtiments de la partie nord de l’INSEP.
 
-<!-- tableau id=p045-t551 pages=45 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 90 |  |  |  |  | 49 | 139 |
-| + | 22 | 4 | 4 | 4 | 4 | 101 | 139 |
-| Fonctionnement | 3 | 5 | 8 | 8 | 8 | 164 | 196 |
-| + | 3 | 5 | 8 | 8 | 8 | 164 | 196 |
-| Financement |  |  |  |  |  |  | 0 |
-| + |  |  |  |  |  |  | 0 |
+<!-- tableau id=p045-t551 pages=45 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 90 |  |  |  |  | 49 | 139 |
+| + | Crédits de paiement | 22 | 4 | 4 | 4 | 4 | 101 | 139 |
+| Fonctionnement | Autorisations d’engagement | 3 | 5 | 8 | 8 | 8 | 164 | 196 |
+| + | Crédits de paiement | 3 | 5 | 8 | 8 | 8 | 164 | 196 |
+| Financement | Autorisations d’engagement |  |  |  |  |  |  | 0 |
+| + | Crédits de paiement |  |  |  |  |  |  | 0 |
 <!-- /tableau -->
 
 (la colonne « 2008 (réalisé) » comprend en outre les dépenses des années 2006 et 2007) Périmètre du projet et son état d’avancement Le projet porte sur la rénovation de 12 bâtiments situés dans la partie nord du site de l’INSEP. Ces bâtiments, d’une surface de 34 000 m², sont destinés essentiellement à l’hébergement, à la restauration, à la formation, à la recherche, aux services médicaux et à l’administration. La maîtrise d’ouvrage relève de la société Sport Partenariat (40% GTM Construction, 60% BEIL-Barclays European Infrastructure Limited) et la maîtrise d’œuvre du cabinet Barthélémy & Griño. Le coût de construction assumé par les cocontractants s’élève à 77,165 M€, y compris les frais financiers et annexes, toutes taxes comprises. L’Etat s’engage de son côté à verser pendant les trente ans un loyer annuel d’un montant de 12,09 M€ TTC (valeur 2010), à compter de 2010, en contrepartie de l’investissement réalisé (loyer fixe) et des prestations de services fournies (prestations actualisables). En 2007, il a versé au titulaire du contrat une contribution financière de 20 M€ de CP après avoir engagé, en décembre 2006, 88 M€ d’AE dont 10,8 M€ pour couvrir un éventuel dédit lors de la signature du contrat. En 2008 et 2009, le loyer est fonction de l'état d'avancement de la mise en œuvre du PPP : il a représenté 3,5 M€ auxquels s’est ajouté 1 M€ pour la balnéothérapie en 2008 ; un montant de 9 M€ est prévu pour 2009. Le loyer est financé sur le programme « sport ». Selon les termes du contrat, il sera diminué d’une partie des recettes annexes que tirera directement le cocontractant de l’exploitation du site (accueil de séjours loisirs sportifs, de séminaires et de soirées d’entreprises principalement). Les montants rétrocédés à l’État devraient s’accroître au fil du temps. Il convient de tenir compte également de l’allègement de charges que représentera pour le ministère le départ envisagé de 119 agents de l’INSEP, dont, en juin 2009, 12 restaient à reclasser du fait de la reprise des missions de gestion et d’entretien par les prestataires. Ces départs permettront in fine une économie de masse salariale significative. L’opération se déroule de manière satisfaisante malgré les fortes contraintes résultant de la poursuite de l’activité pendant les travaux. Les travaux ont débuté après délivrance du permis de construire le 15 juin 2007 ainsi que, progressivement, les prestations sécurité/sûreté, maintenance, hébergement, restauration et entretien. Les chambres de plusieurs bâtiments ont été livrées en février, septembre et novembre 2008 et sont actuellement occupées par des sportifs. Les locaux à usage médical ont été livrés fin 2008, d’autres bâtiments (recherche, formation, halte garderie, restaurant) sont réceptionnés en juin et juillet 2009. L’achèvement de ces travaux est prévu pour le 1er trimestre 2010. Objectif de performance assigné au partenaire privé

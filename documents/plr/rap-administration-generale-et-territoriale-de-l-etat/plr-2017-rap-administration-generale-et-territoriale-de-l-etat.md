@@ -4825,29 +4825,28 @@ Deux gains qualitatifs sont attendus en matière d’éco-responsabilité :
 
 Le ministère des armées a signé, en 2008, une autorisation d’occupation temporaire en location avec option d’achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA relève du programme 216 depuis son transfert en 2012 par le programme 152 « Gendarmerie nationale » de la mission « Sécurités », dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale.
 
-<!-- tableau id=p123-t396 pages=123 -->
-| AE CP | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161 068 645 | 161 068 645 | 0 |  | 0 |  |  |  |  |
-| + | 10 611 384 | 10 611 384 | 2 829 426 | 2 829 426 | 2 970 339 | 2 970 339 | 3 098 983 | 3 233 291 | 138 325 222 |
-| Fonctionnement | 15 213 071 | 15 213 071 | 3 970 659 | 3 655 198 | 4 016 775 | 3 832 517 | 3 991 754 | 4 063 381 | 120 783 442 |
-| + | 15 213 071 | 15 213 071 | 3 970 659 | 3 655 198 | 4 016 775 | 3 832 517 | 3 991 754 | 4 063 381 | 120 783 442 |
-| Financement | 28 192 240 | 28 192 240 | 6 499 614 | 6 499 614 | 6 358 701 | 6 358 701 | 6 230 057 | 6 095 749 | 85 571 738 |
-| + | 28 192 240 | 28 192 240 | 6 499 614 | 6 499 614 | 6 358 701 | 6 358 701 | 6 230 057 | 6 095 749 | 85 571 738 |
+<!-- tableau id=p123-t396 pages=123 lignes=AE|CP -->
+|  |  | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 161 068 645 | 161 068 645 | 0 |  | 0 |  |  |  |  |
+| + | CP | 10 611 384 | 10 611 384 | 2 829 426 | 2 829 426 | 2 970 339 | 2 970 339 | 3 098 983 | 3 233 291 | 138 325 222 |
+| Fonctionnement | AE | 15 213 071 | 15 213 071 | 3 970 659 | 3 655 198 | 4 016 775 | 3 832 517 | 3 991 754 | 4 063 381 | 120 783 442 |
+| + | CP | 15 213 071 | 15 213 071 | 3 970 659 | 3 655 198 | 4 016 775 | 3 832 517 | 3 991 754 | 4 063 381 | 120 783 442 |
+| Financement | AE | 28 192 240 | 28 192 240 | 6 499 614 | 6 499 614 | 6 358 701 | 6 358 701 | 6 230 057 | 6 095 749 | 85 571 738 |
+| + | CP | 28 192 240 | 28 192 240 | 6 499 614 | 6 499 614 | 6 358 701 | 6 358 701 | 6 230 057 | 6 095 749 | 85 571 738 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / CONTRAT DE PARTENARIAT/CREDIT BAIL IMMOBILIER GARANCE
 
-<!-- tableau id=p123-t598 pages=123 -->
+<!-- tableau id=p123-t598 pages=123 lignes=AE|CP -->
 L’acquisition de l’immeuble « Le Garance » (Paris 20e), livré en 2015 et occupé par sept services du ministère de l’intérieur, fait l’objet d’un crédit-bail immobilier (CBI) signé en 2014.
 
-| AE CP | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 140 960 155 | 140 960 155 |  |  |  |  |  |  |  |
-| + | 1 928 024 | 1 928 024 | 7 822 611 | 7 822 611 | 8 087 725 | 8 087 725 | 8 359 025 | 8 636 635 | 106 126 135 |
-| Fonctionnement |  |  |  |  |  |  |  |  |  |
-| Financement | 16 894 293 | 16 894 293 |  |  |  |  |  |  | 1 830 585 |
-| + | 571 859 | 571 859 | 2 212 202 | 2 212 202 | 2 088 712 | 2 088 712 | 1 961 061 | 1 829 156 | 10 061 888 |
+|  |  | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement Fonctionnement | AE | 140 960 155 | 140 960 155 |  |  |  |  |  |  |  |
+| + | CP | 1 928 024 | 1 928 024 | 7 822 611 | 7 822 611 | 8 087 725 | 8 087 725 | 8 359 025 | 8 636 635 | 106 126 135 |
+| Financement | AE | 16 894 293 | 16 894 293 |  |  |  |  |  |  | 1 830 585 |
+| + | CP | 571 859 | 571 859 | 2 212 202 | 2 212 202 | 2 088 712 | 2 088 712 | 1 961 061 | 1 829 156 | 10 061 888 |
 <!-- /tableau -->
 
 <!-- p. 124 -->

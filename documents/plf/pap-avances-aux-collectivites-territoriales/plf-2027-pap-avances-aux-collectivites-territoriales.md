@@ -353,24 +353,24 @@ Ainsi, en 2027 le solde du compte s’élèverait à -886 M€, en dégradation 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p016-t239 pages=16 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités | 206 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
-| + | 206 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
-| régies par l’article 74 de la Constitution |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 206 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
-| + | 206 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, | 135 395 446 995 | 135 695 446 995 |  | 135 695 446 995 | 140 226 061 986 |
-| + | 135 395 446 995 | 135 695 446 995 |  | 135 695 446 995 | 140 226 061 986 |
-| établissements et divers organismes |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 135 395 446 995 | 135 695 446 995 |  | 135 695 446 995 | 140 226 061 986 |
-| + | 135 395 446 995 | 135 695 446 995 |  | 135 695 446 995 | 140 226 061 986 |
-| 835 – Avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et |  |  |  |  | 7 050 256 234 |
-| + |  |  |  |  | 7 050 256 234 |
-| divers organismes |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 7 050 256 234 |
-| + |  |  |  |  | 7 050 256 234 |
+<!-- tableau id=p016-t239 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités | AE | 206 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
+| + | CP | 206 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
+| régies par l’article 74 de la Constitution |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 206 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
+| + | CP | 206 000 000 | 206 000 000 |  | 206 000 000 | 206 000 000 |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, | AE | 135 395 446 995 | 135 695 446 995 |  | 135 695 446 995 | 140 226 061 986 |
+| + | CP | 135 395 446 995 | 135 695 446 995 |  | 135 695 446 995 | 140 226 061 986 |
+| établissements et divers organismes |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 135 395 446 995 | 135 695 446 995 |  | 135 695 446 995 | 140 226 061 986 |
+| + | CP | 135 395 446 995 | 135 695 446 995 |  | 135 695 446 995 | 140 226 061 986 |
+| 835 – Avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et | AE |  |  |  |  | 7 050 256 234 |
+| + | CP |  |  |  |  | 7 050 256 234 |
+| divers organismes |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE |  |  |  |  | 7 050 256 234 |
+| + | CP |  |  |  |  | 7 050 256 234 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

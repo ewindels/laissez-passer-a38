@@ -9315,27 +9315,27 @@ Source : Ecole nationale d’administration (consolidation du budget général e
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p257-t235 pages=257 unite="(en milliers d’euros)" -->
+<!-- tableau id=p257-t235 pages=257 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| aide à la préparation aux concours administratifs | 6 472 | 1 047 |  |  | 7 519 |
-| + | 7 611 | 662 |  |  | 8 273 |
-| Centre des études européennes de Strasbourg | 1 929 | 2 608 |  |  | 4 537 |
-| + | 1 690 | 1 958 |  |  | 3 648 |
-| coopération administrative internationale | 1 895 | 1 695 |  |  | 3 590 |
-| + | 2 087 | 3 273 |  |  | 5 360 |
-| Formation continue | 2 359 | 1 050 |  |  | 3 409 |
-| + | 2 721 | 1 050 |  |  | 3 771 |
-| Formation initiale | 11 306 | 3 214 |  |  | 14 520 |
-| + | 13 773 | 1 944 |  |  | 15 717 |
-| recherche et publications | 467 | 325 |  |  | 792 |
-| + | 438 | 302 |  |  | 740 |
-| Soutien | 3 661 | 3 572 |  | 4 225 | 11 458 |
-| + | 3 492 | 2 671 |  | 2 659 | 8 822 |
-| Total des crédits prévus | 28 089 | 13 511 |  | 4 225 | 45 825 |
-| Total des crédits consommés | 31 812 | 11 860 |  | 2 659 | 46 331 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| aide à la préparation aux concours administratifs | Prévision | 6 472 | 1 047 |  |  | 7 519 |
+| + | Consommation | 7 611 | 662 |  |  | 8 273 |
+| Centre des études européennes de Strasbourg | Prévision | 1 929 | 2 608 |  |  | 4 537 |
+| + | Consommation | 1 690 | 1 958 |  |  | 3 648 |
+| coopération administrative internationale | Prévision | 1 895 | 1 695 |  |  | 3 590 |
+| + | Consommation | 2 087 | 3 273 |  |  | 5 360 |
+| Formation continue | Prévision | 2 359 | 1 050 |  |  | 3 409 |
+| + | Consommation | 2 721 | 1 050 |  |  | 3 771 |
+| Formation initiale | Prévision | 11 306 | 3 214 |  |  | 14 520 |
+| + | Consommation | 13 773 | 1 944 |  |  | 15 717 |
+| recherche et publications | Prévision | 467 | 325 |  |  | 792 |
+| + | Consommation | 438 | 302 |  |  | 740 |
+| Soutien | Prévision | 3 661 | 3 572 |  | 4 225 | 11 458 |
+| + | Consommation | 3 492 | 2 671 |  | 2 659 | 8 822 |
+| Total des crédits prévus |  | 28 089 | 13 511 |  | 4 225 | 45 825 |
+| Total des crédits consommés |  | 31 812 | 11 860 |  | 2 659 | 46 331 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -9426,19 +9426,19 @@ Source : IRA à partir des projets de comptes financiers réalisés par les agen
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p259-t592 pages=259 unite="(en milliers d’euros)" -->
+<!-- tableau id=p259-t592 pages=259 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Formation continue | 1 489 |  | 739 |  |  | 2 228 |
-| + | 1 464 |  | 699 |  |  | 2 163 |
-| Formation initiale | 30 324 |  | 2 203 |  |  | 32 527 |
-| + | 29 683 |  | 1 897 |  |  | 31 580 |
-| Soutien | 3 470 |  | 1 984 |  | 1 996 | 7 450 |
-| + | 3 129 |  | 1 935 |  | 1 438 | 6 502 |
-| Total des crédits prévus | 35 283 |  | 4 926 |  | 1 996 | 42 205 |
-| Total des crédits consommés | 34 276 |  | 4 531 |  | 1 438 | 40 245 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Formation continue | Prévision | 1 489 |  | 739 |  |  | 2 228 |
+| + | Consommation | 1 464 |  | 699 |  |  | 2 163 |
+| Formation initiale | Prévision | 30 324 |  | 2 203 |  |  | 32 527 |
+| + | Consommation | 29 683 |  | 1 897 |  |  | 31 580 |
+| Soutien | Prévision | 3 470 |  | 1 984 |  | 1 996 | 7 450 |
+| + | Consommation | 3 129 |  | 1 935 |  | 1 438 | 6 502 |
+| Total des crédits prévus |  | 35 283 |  | 4 926 |  | 1 996 | 42 205 |
+| Total des crédits consommés |  | 34 276 |  | 4 531 |  | 1 438 | 40 245 |
 <!-- /tableau -->
 
 Précisions méthodologiques

@@ -189,17 +189,17 @@ La stabilité des crédits de soutien aux énergies renouvelables (programme 764
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p011-t150 pages=11 unite="(en millions d'euros)" -->
+<!-- tableau id=p011-t150 pages=11 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 6 : Augmenter notre production d’énergie renouvelable | 0 | 368 |
-| + | 0 | 368 |
-| Soutenir la production d'énergies renouvelables ( Accélérer la transition écologique ) | 0 | 368 |
-| + | 0 | 368 |
-| Total | 0 | 368 |
-| + | 0 | 368 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 6 : Augmenter notre production d’énergie renouvelable | AE | 0 | 368 |
+| + | CP | 0 | 368 |
+| Soutenir la production d'énergies renouvelables ( Accélérer la transition écologique ) | AE | 0 | 368 |
+| + | CP | 0 | 368 |
+| Total | AE | 0 | 368 |
+| + | CP | 0 | 368 |
 <!-- /tableau -->
 
 La loi relative à la transition énergétique pour la croissance verte vise à atteindre un niveau d'énergies renouvelables de 23 % dans la consommation finale d'énergie en 2020 et 32 % en 2030. Le projet de loi relatif à l’énergie et au climat prévoit de renforcer l’objectif pour 2030 à hauteur de 33 %.

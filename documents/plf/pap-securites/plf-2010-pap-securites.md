@@ -1500,30 +1500,30 @@ Le montant de la contribution employeur au compte d'affectation spéciale des pe
 
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique pour 257 agents et un cantonnement de CRS de 155 chambres. Cette opération d’un coût global de 63 M€ TTC, de plus de 8 810 m² de surface hors œuvre nette (SHON), a été livrée en septembre 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p051-t265 pages=51 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 | 0 | 0 | 0 | 0 | 0 | 34 |
-| + | 1 | 1 | 1 | 1 | 1 | 29 | 34 |
-| Fonctionnement | 0 | 1 | 1 | 1 | 1 | 10 | 14 |
-| + | 0 | 1 | 1 | 1 | 1 | 10 | 14 |
-| Financement | 1 | 1 | 1 | 1 | 1 | 10 | 15 |
-| + | 1 | 1 | 1 | 1 | 1 | 10 | 15 |
+<!-- tableau id=p051-t265 pages=51 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 34 | 0 | 0 | 0 | 0 | 0 | 34 |
+| + | Crédits de paiement | 1 | 1 | 1 | 1 | 1 | 29 | 34 |
+| Fonctionnement | Autorisations d’engagement | 0 | 1 | 1 | 1 | 1 | 10 | 14 |
+| + | Crédits de paiement | 0 | 1 | 1 | 1 | 1 | 10 | 14 |
+| Financement | Autorisations d’engagement | 1 | 1 | 1 | 1 | 1 | 10 | 15 |
+| + | Crédits de paiement | 1 | 1 | 1 | 1 | 1 | 10 | 15 |
 <!-- /tableau -->
 
 ### AOT-LOA / LOA DE VOIRON, MEYZIEU, CHATEAU-THIERRY ET MONTEREAU
 
 L’opération de Montereau dont le coût global est de 19 M€ TTC recouvre la construction d’un commissariat de police de 2 154 m² de SHON pour un effectif de 96 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Château Thierry concerne la construction d’un commissariat de police de 1 879 m² pour 77 agents pour un montant global de 18 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Voiron pour un montant total de 15,3 M€ TTC comprend la construction d’un commissariat de police de 1 590 m² de SHON pour 90 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Meyzieu comprend la construction d’un commissariat de police de 2 324 m² de SHON pour 90 agents pour une dépense totale de 16,3M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
-<!-- tableau id=p051-t596 pages=51 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 34 | 7 | 0 | 0 | 0 | 0 | 41 |
-| + | 0 | 1 | 1 | 1 | 2 | 36 | 41 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 7 | 7 |
-| + | 0 | 0 | 0 | 0 | 0 | 7 | 7 |
-| Financement | 0 | 0 | 1 | 1 | 1 | 18 | 21 |
-| + | 0 | 0 | 1 | 1 | 1 | 18 | 21 |
+<!-- tableau id=p051-t596 pages=51 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 34 | 7 | 0 | 0 | 0 | 0 | 41 |
+| + | Crédits de paiement | 0 | 1 | 1 | 1 | 2 | 36 | 41 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 7 | 7 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 7 | 7 |
+| Financement | Autorisations d’engagement | 0 | 0 | 1 | 1 | 1 | 18 | 21 |
+| + | Crédits de paiement | 0 | 0 | 1 | 1 | 1 | 18 | 21 |
 <!-- /tableau -->
 
 ### AUTRES GRANDS PROJETS
@@ -3491,49 +3491,49 @@ Coût total de l’opération sur la durée du contrat : 78,27 M€ courants. La
 <!-- p. 112 -->
 <!-- entete-page: 112 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-<!-- tableau id=p112-t123 pages=112 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30 |  |  |  |  | -3 | 27 |
-| + |  | 1 | 1 | 1 | 1 | 23 | 27 |
-| Fonctionnement |  |  | 1 |  | 1 | 13 | 15 |
-| + |  |  | 1 |  | 1 | 13 | 15 |
-| Financement |  |  |  | 1 |  | 32 | 33 |
-| + |  |  |  | 1 |  | 32 | 33 |
+<!-- tableau id=p112-t123 pages=112 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 30 |  |  |  |  | -3 | 27 |
+| + | Crédits de paiement |  | 1 | 1 | 1 | 1 | 23 | 27 |
+| Fonctionnement | Autorisations d’engagement |  |  | 1 |  | 1 | 13 | 15 |
+| + | Crédits de paiement |  |  | 1 |  | 1 | 13 | 15 |
+| Financement | Autorisations d’engagement |  |  |  | 1 |  | 32 | 33 |
+| + | Crédits de paiement |  |  |  | 1 |  | 32 | 33 |
 <!-- /tableau -->
 
 S’agissant de l’investissement, il est prévu un retrait d’engagement de 3 M€ après 2012, qui sera réalisé effectivement si le contrat s’exécute dans des conditions normales (sans dédit du contrat).
 
 ### AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
-<!-- tableau id=p112-t344 pages=112 unite="(en millions d’euros)" -->
+<!-- tableau id=p112-t344 pages=112 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 Coût total de l’opération sur la durée du contrat : 90,14 M€ courants. La signature des documents contractuels est en date du 18 février 2008.
 
-| Autorisations d’engagement › Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 36 |  |  |  |  | -4 | 32 |
-| + |  | 1 | 1 | 1 | 1 | 28 | 32 |
-| Fonctionnement |  |  |  |  | 1 | 8 | 9 |
-| + |  |  |  |  | 1 | 8 | 9 |
-| Financement |  |  | 2 | 2 | 1 | 40 | 45 |
-| + |  |  | 2 | 2 | 1 | 40 | 45 |
+|  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 36 |  |  |  |  | -4 | 32 |
+| + | Crédits de paiement |  | 1 | 1 | 1 | 1 | 28 | 32 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  | 1 | 8 | 9 |
+| + | Crédits de paiement |  |  |  |  | 1 | 8 | 9 |
+| Financement | Autorisations d’engagement |  |  | 2 | 2 | 1 | 40 | 45 |
+| + | Crédits de paiement |  |  | 2 | 2 | 1 | 40 | 45 |
 <!-- /tableau -->
 
 S’agissant de l’investissement, il est prévu un retrait d’engagement de 4 M€ après 2012, qui sera effectivement réalisé si le contrat s’exécute dans des conditions normales (sans dédit du contrat).
 
 ### AOT-LOA / AOT DE CAEN – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
-<!-- tableau id=p112-t578 pages=112 unite="(en millions d’euros)" -->
+<!-- tableau id=p112-t578 pages=112 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 Coût total de l’opération sur la durée du contrat : 172,19 M€ courants. La signature des documents contractuels est en date du 18 juillet 2008.
 
-| Autorisations d’engagement › Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 68 |  |  |  |  | -7 | 61 |
-| + |  |  |  | 3 | 1 | 57 | 61 |
-| Fonctionnement |  |  |  |  | 2 | 54 | 56 |
-| + |  |  |  |  | 2 | 54 | 56 |
-| Financement |  |  |  |  | 2 | 46 | 48 |
-| + |  |  |  | 2 | 2 | 44 | 48 |
+|  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 68 |  |  |  |  | -7 | 61 |
+| + | Crédits de paiement |  |  |  | 3 | 1 | 57 | 61 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  | 2 | 54 | 56 |
+| + | Crédits de paiement |  |  |  |  | 2 | 54 | 56 |
+| Financement | Autorisations d’engagement |  |  |  |  | 2 | 46 | 48 |
+| + | Crédits de paiement |  |  |  | 2 | 2 | 44 | 48 |
 <!-- /tableau -->
 
 S’agissant de l’investissement, il est prévu un retrait d’engagement après 2012, qui sera effectivement réalisé si le contrat est exécuté dans des conditions normales (sans dédit du contrat).
@@ -3545,15 +3545,15 @@ Coût total de l’opération sur la durée du contrat : 474,01 M€ courants. L
 <!-- p. 113 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 113 -->
 
-<!-- tableau id=p113-t123 pages=113 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 156 |  |  | 2 |  |  | 158 |
-| + |  |  |  | 4 | 2 | 152 | 158 |
-| Fonctionnement |  |  |  |  | 3 | 148 | 151 |
-| + |  |  |  |  | 3 | 148 | 151 |
-| Financement |  |  |  |  | 8 | 157 | 165 |
-| + |  |  |  |  | 8 | 157 | 165 |
+<!-- tableau id=p113-t123 pages=113 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 156 |  |  | 2 |  |  | 158 |
+| + | Crédits de paiement |  |  |  | 4 | 2 | 152 | 158 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  | 3 | 148 | 151 |
+| + | Crédits de paiement |  |  |  |  | 3 | 148 | 151 |
+| Financement | Autorisations d’engagement |  |  |  |  | 8 | 157 | 165 |
+| + | Crédits de paiement |  |  |  |  | 8 | 157 | 165 |
 <!-- /tableau -->
 
 ### AOT-LOA / AUTRES AOT SANS INCIDENCE FINANCIERE EN 2010 NI 2011

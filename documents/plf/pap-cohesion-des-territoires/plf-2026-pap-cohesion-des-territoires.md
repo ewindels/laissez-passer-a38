@@ -824,37 +824,37 @@ Les dynamiques du taux de création et son écart entre territoires aidés et mo
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p025-t225 pages=25 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables | 2 906 145 925 | 2 936 745 925 |  | 2 936 745 925 | 3 046 689 925 |
-| + | 2 930 899 369 | 2 961 499 369 |  | 2 961 499 369 | 3 071 443 369 |
-| › Autres dépenses (Hors titre 2) | 2 906 145 925 | 2 936 745 925 |  | 2 936 745 925 | 3 046 689 925 |
-| + | 2 930 899 369 | 2 961 499 369 |  | 2 961 499 369 | 3 071 443 369 |
-| 109 – Aide à l'accès au logement | 17 015 584 000 | 16 713 254 000 |  | 16 713 254 000 | 16 126 135 643 |
-| + | 17 015 584 000 | 16 713 254 000 |  | 16 713 254 000 | 16 126 135 643 |
-| › Autres dépenses (Hors titre 2) | 17 015 584 000 | 16 713 254 000 |  | 16 713 254 000 | 16 126 135 643 |
-| + | 17 015 584 000 | 16 713 254 000 |  | 16 713 254 000 | 16 126 135 643 |
-| 135 – Urbanisme, territoires et amélioration de l'habitat | 2 688 068 963 | 2 671 798 388 |  | 2 671 798 388 | 1 923 343 472 |
-| + | 2 995 823 013 | 2 513 552 438 |  | 2 513 552 438 | 2 030 445 390 |
-| › Autres dépenses (Hors titre 2) | 2 688 068 963 | 2 671 798 388 |  | 2 671 798 388 | 1 923 343 472 |
-| + | 2 995 823 013 | 2 513 552 438 |  | 2 513 552 438 | 2 030 445 390 |
-| 112 – Impulsion et coordination de la politique d'aménagement du territoire | 248 332 912 | 296 333 487 |  | 296 333 487 | 285 365 202 |
-| + | 211 745 312 | 246 745 887 |  | 246 745 887 | 270 777 602 |
-| › Dépenses de personnel (Titre 2) | 8 107 239 | 8 107 239 |  | 8 107 239 | 8 107 239 |
-| + | 8 107 239 | 8 107 239 |  | 8 107 239 | 8 107 239 |
-| › Autres dépenses (Hors titre 2) | 240 225 673 | 288 226 248 |  | 288 226 248 | 277 257 963 |
-| + | 203 638 073 | 238 638 648 |  | 238 638 648 | 262 670 363 |
-| 147 – Politique de la ville | 549 579 643 | 609 579 643 |  | 609 579 643 | 651 746 960 |
-| + | 549 579 643 | 609 579 643 |  | 609 579 643 | 651 746 960 |
-| › Dépenses de personnel (Titre 2) | 19 143 320 | 19 143 320 |  | 19 143 320 | 19 143 320 |
-| + | 19 143 320 | 19 143 320 |  | 19 143 320 | 19 143 320 |
-| › Autres dépenses (Hors titre 2) | 530 436 323 | 590 436 323 |  | 590 436 323 | 632 603 640 |
-| + | 530 436 323 | 590 436 323 |  | 590 436 323 | 632 603 640 |
-| 162 – Interventions territoriales de l'État | 77 325 290 | 77 325 290 |  | 77 325 290 | 77 325 290 |
-| + | 77 597 672 | 77 597 672 |  | 77 597 672 | 77 597 672 |
-| › Autres dépenses (Hors titre 2) | 77 325 290 | 77 325 290 |  | 77 325 290 | 77 325 290 |
-| + | 77 597 672 | 77 597 672 |  | 77 597 672 | 77 597 672 |
+<!-- tableau id=p025-t225 pages=25 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables | AE | 2 906 145 925 | 2 936 745 925 |  | 2 936 745 925 | 3 046 689 925 |
+| + | CP | 2 930 899 369 | 2 961 499 369 |  | 2 961 499 369 | 3 071 443 369 |
+| › Autres dépenses (Hors titre 2) | AE | 2 906 145 925 | 2 936 745 925 |  | 2 936 745 925 | 3 046 689 925 |
+| + | CP | 2 930 899 369 | 2 961 499 369 |  | 2 961 499 369 | 3 071 443 369 |
+| 109 – Aide à l'accès au logement | AE | 17 015 584 000 | 16 713 254 000 |  | 16 713 254 000 | 16 126 135 643 |
+| + | CP | 17 015 584 000 | 16 713 254 000 |  | 16 713 254 000 | 16 126 135 643 |
+| › Autres dépenses (Hors titre 2) | AE | 17 015 584 000 | 16 713 254 000 |  | 16 713 254 000 | 16 126 135 643 |
+| + | CP | 17 015 584 000 | 16 713 254 000 |  | 16 713 254 000 | 16 126 135 643 |
+| 135 – Urbanisme, territoires et amélioration de l'habitat | AE | 2 688 068 963 | 2 671 798 388 |  | 2 671 798 388 | 1 923 343 472 |
+| + | CP | 2 995 823 013 | 2 513 552 438 |  | 2 513 552 438 | 2 030 445 390 |
+| › Autres dépenses (Hors titre 2) | AE | 2 688 068 963 | 2 671 798 388 |  | 2 671 798 388 | 1 923 343 472 |
+| + | CP | 2 995 823 013 | 2 513 552 438 |  | 2 513 552 438 | 2 030 445 390 |
+| 112 – Impulsion et coordination de la politique d'aménagement du territoire | AE | 248 332 912 | 296 333 487 |  | 296 333 487 | 285 365 202 |
+| + | CP | 211 745 312 | 246 745 887 |  | 246 745 887 | 270 777 602 |
+| › Dépenses de personnel (Titre 2) | AE | 8 107 239 | 8 107 239 |  | 8 107 239 | 8 107 239 |
+| + | CP | 8 107 239 | 8 107 239 |  | 8 107 239 | 8 107 239 |
+| › Autres dépenses (Hors titre 2) | AE | 240 225 673 | 288 226 248 |  | 288 226 248 | 277 257 963 |
+| + | CP | 203 638 073 | 238 638 648 |  | 238 638 648 | 262 670 363 |
+| 147 – Politique de la ville | AE | 549 579 643 | 609 579 643 |  | 609 579 643 | 651 746 960 |
+| + | CP | 549 579 643 | 609 579 643 |  | 609 579 643 | 651 746 960 |
+| › Dépenses de personnel (Titre 2) | AE | 19 143 320 | 19 143 320 |  | 19 143 320 | 19 143 320 |
+| + | CP | 19 143 320 | 19 143 320 |  | 19 143 320 | 19 143 320 |
+| › Autres dépenses (Hors titre 2) | AE | 530 436 323 | 590 436 323 |  | 590 436 323 | 632 603 640 |
+| + | CP | 530 436 323 | 590 436 323 |  | 590 436 323 | 632 603 640 |
+| 162 – Interventions territoriales de l'État | AE | 77 325 290 | 77 325 290 |  | 77 325 290 | 77 325 290 |
+| + | CP | 77 597 672 | 77 597 672 |  | 77 597 672 | 77 597 672 |
+| › Autres dépenses (Hors titre 2) | AE | 77 325 290 | 77 325 290 |  | 77 325 290 | 77 325 290 |
+| + | CP | 77 597 672 | 77 597 672 |  | 77 597 672 | 77 597 672 |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -1096,38 +1096,36 @@ Source des données : les données seront issues d’une enquête de la Dihal.
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p034-t251 pages=34 -->
+<!-- tableau id=p034-t251 pages=34 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 11 – Prévention de l'exclusion | 0 | 35 771 000 | 35 771 000 | 0 |
-| + | 0 | 34 569 082 | 34 569 082 | 150 000 |
-| 12 – Hébergement et logement adapté | 0 | 2 893 072 225 | 2 893 072 225 | 0 |
-| + | 0 | 3 003 924 143 | 3 003 924 143 | 0 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | 2 859 000 | 5 043 700 | 7 902 700 | 150 000 |
-| + | 3 209 000 | 4 987 700 | 8 196 700 | 0 |
-| Totaux | 2 859 000 | 2 933 886 925 | 2 936 745 925 | 150 000 |
-| + | 3 209 000 | 3 043 480 925 | 3 046 689 925 | 150 000 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | LFI 2025 | 0 | 35 771 000 | 35 771 000 | 0 |
+| + | PLF 2026 | 0 | 34 569 082 | 34 569 082 | 150 000 |
+| 12 – Hébergement et logement adapté | LFI 2025 | 0 | 2 893 072 225 | 2 893 072 225 | 0 |
+| + | PLF 2026 | 0 | 3 003 924 143 | 3 003 924 143 | 0 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | LFI 2025 | 2 859 000 | 5 043 700 | 7 902 700 | 150 000 |
+| + | PLF 2026 | 3 209 000 | 4 987 700 | 8 196 700 | 0 |
+| Totaux | LFI 2025 | 2 859 000 | 2 933 886 925 | 2 936 745 925 | 150 000 |
+| + | PLF 2026 | 3 209 000 | 3 043 480 925 | 3 046 689 925 | 150 000 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p034-t415 pages=34 -->
+<!-- tableau id=p034-t415 pages=34 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 11 – Prévention de l'exclusion | 0 | 35 771 000 | 35 771 000 | 0 |
-| + | 0 | 34 569 082 | 34 569 082 | 150 000 |
-| 12 – Hébergement et logement adapté | 0 | 2 917 825 669 | 2 917 825 669 | 0 |
-| + | 0 | 3 028 677 587 | 3 028 677 587 | 0 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | 2 859 000 | 5 043 700 | 7 902 700 | 0 |
-| + | 3 209 000 | 4 987 700 | 8 196 700 | 0 |
-| Totaux | 2 859 000 | 2 958 640 369 | 2 961 499 369 | 0 |
-| + | 3 209 000 | 3 068 234 369 | 3 071 443 369 | 150 000 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | LFI 2025 | 0 | 35 771 000 | 35 771 000 | 0 |
+| + | PLF 2026 | 0 | 34 569 082 | 34 569 082 | 150 000 |
+| 12 – Hébergement et logement adapté | LFI 2025 | 0 | 2 917 825 669 | 2 917 825 669 | 0 |
+| + | PLF 2026 | 0 | 3 028 677 587 | 3 028 677 587 | 0 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | LFI 2025 | 2 859 000 | 5 043 700 | 7 902 700 | 0 |
+| + | PLF 2026 | 3 209 000 | 4 987 700 | 8 196 700 | 0 |
+| Totaux | LFI 2025 | 2 859 000 | 2 958 640 369 | 2 961 499 369 | 0 |
+| + | PLF 2026 | 3 209 000 | 3 068 234 369 | 3 071 443 369 | 150 000 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -4534,35 +4532,35 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p148-t588 pages=148-149 -->
+<!-- tableau id=p148-t588 pages=148-149 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie › LFI 2025 › PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 8 107 239 | 0 | 8 107 239 | 0 |
-| + | 8 107 239 | 0 | 8 107 239 | 0 |
-| 21 – Rémunérations d’activité | 6 000 000 | 0 | 6 000 000 | 0 |
-| + | 6 000 000 | 0 | 6 000 000 | 0 |
-| 22 – Cotisations et contributions sociales | 2 107 239 | 0 | 2 107 239 | 0 |
-| + | 2 107 239 | 0 | 2 107 239 | 0 |
-| › 3 – Dépenses de fonctionnement | 68 461 442 | 0 | 68 461 442 | 0 |
-| + | 64 646 442 | 0 | 64 646 442 | 0 |
-| 32 – Subventions pour charges de service public | 68 461 442 | 0 | 68 461 442 | 0 |
-| + | 64 646 442 | 0 | 64 646 442 | 0 |
-| 5 – Dépenses d’investissement | 3 000 000 | 0 | 3 000 000 | 0 |
-| + | 3 000 000 | 0 | 3 000 000 | 0 |
-| 53 – Subventions pour charges d'investissement | 3 000 000 | 0 | 3 000 000 | 0 |
-| + | 3 000 000 | 0 | 3 000 000 | 0 |
-| 6 – Dépenses d’intervention | 216 764 806 | 47 977 685 | 167 177 206 | 47 977 685 |
-| + | 209 611 521 | 53 053 311 | 195 023 921 | 53 053 311 |
-| 62 – Transferts aux entreprises | 0 | 0 | 3 104 720 | 0 |
-| + | 0 | 0 | 2 811 618 | 0 |
-| 63 – Transferts aux collectivités territoriales | 206 264 806 | 47 977 685 | 153 572 486 | 47 977 685 |
-| + | 209 611 521 | 53 053 311 | 192 212 303 | 53 053 311 |
-| 64 – Transferts aux autres collectivités | 10 500 000 | 0 | 10 500 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| Totaux | 296 333 487 | 47 977 685 | 246 745 887 | 47 977 685 |
-| + | 285 365 202 | 53 053 311 | 270 777 602 | 53 053 311 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2025 | 8 107 239 | 0 | 8 107 239 | 0 |
+| + | PLF 2026 | 8 107 239 | 0 | 8 107 239 | 0 |
+| 21 – Rémunérations d’activité | LFI 2025 | 6 000 000 | 0 | 6 000 000 | 0 |
+| + | PLF 2026 | 6 000 000 | 0 | 6 000 000 | 0 |
+| 22 – Cotisations et contributions sociales | LFI 2025 | 2 107 239 | 0 | 2 107 239 | 0 |
+| + | PLF 2026 | 2 107 239 | 0 | 2 107 239 | 0 |
+| › 3 – Dépenses de fonctionnement | LFI 2025 | 68 461 442 | 0 | 68 461 442 | 0 |
+| + | PLF 2026 | 64 646 442 | 0 | 64 646 442 | 0 |
+| 32 – Subventions pour charges de service public | LFI 2025 | 68 461 442 | 0 | 68 461 442 | 0 |
+| + | PLF 2026 | 64 646 442 | 0 | 64 646 442 | 0 |
+| 5 – Dépenses d’investissement | LFI 2025 | 3 000 000 | 0 | 3 000 000 | 0 |
+| + | PLF 2026 | 3 000 000 | 0 | 3 000 000 | 0 |
+| 53 – Subventions pour charges d'investissement | LFI 2025 | 3 000 000 | 0 | 3 000 000 | 0 |
+| + | PLF 2026 | 3 000 000 | 0 | 3 000 000 | 0 |
+| 6 – Dépenses d’intervention | LFI 2025 | 216 764 806 | 47 977 685 | 167 177 206 | 47 977 685 |
+| + | PLF 2026 | 209 611 521 | 53 053 311 | 195 023 921 | 53 053 311 |
+| 62 – Transferts aux entreprises | LFI 2025 | 0 | 0 | 3 104 720 | 0 |
+| + | PLF 2026 | 0 | 0 | 2 811 618 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2025 | 206 264 806 | 47 977 685 | 153 572 486 | 47 977 685 |
+| + | PLF 2026 | 209 611 521 | 53 053 311 | 192 212 303 | 53 053 311 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 10 500 000 | 0 | 10 500 000 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| Totaux | LFI 2025 | 296 333 487 | 47 977 685 | 246 745 887 | 47 977 685 |
+| + | PLF 2026 | 285 365 202 | 53 053 311 | 270 777 602 | 53 053 311 |
 <!-- /tableau -->
 
 <!-- p. 149 -->

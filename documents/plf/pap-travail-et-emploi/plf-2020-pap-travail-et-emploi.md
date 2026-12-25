@@ -262,23 +262,23 @@ Enfin, l’année 2020 sera une année de transition pour les services déconcen
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p012-t631 pages=12 unite="(en millions d'euros)" -->
+<!-- tableau id=p012-t631 pages=12 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| Initiative 11 : Former et accompagner vers l’emploi 1 million de chômeurs faiblement qualifiés | 242 | 589 |
-| + | 269 | 589 |
-| Plan d'investissement dans les compétences - P102 ( Édifier une société de compétences ) | 242 | 589 |
-| + | 269 | 589 |
-| Initiative 12 : Former et accompagner vers l’emploi 1 million de jeunes décrocheurs | 1 161 | 877 |
-| + | 510 | 508 |
-| Plan d'investissement dans les compétences - P103 ( Édifier une société de compétences ) | 1 161 | 865 |
-| + | 510 | 496 |
-| Plan d'investissement dans les compétences - P155 ( Édifier une société de compétences ) | 0 | 12 |
-| + | 0 | 12 |
-| Total | 1 403 | 1 466 |
-| + | 779 | 1 097 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 11 : Former et accompagner vers l’emploi 1 million de chômeurs faiblement qualifiés | AE | 242 | 589 |
+| + | CP | 269 | 589 |
+| Plan d'investissement dans les compétences - P102 ( Édifier une société de compétences ) | AE | 242 | 589 |
+| + | CP | 269 | 589 |
+| Initiative 12 : Former et accompagner vers l’emploi 1 million de jeunes décrocheurs | AE | 1 161 | 877 |
+| + | CP | 510 | 508 |
+| Plan d'investissement dans les compétences - P103 ( Édifier une société de compétences ) | AE | 1 161 | 865 |
+| + | CP | 510 | 496 |
+| Plan d'investissement dans les compétences - P155 ( Édifier une société de compétences ) | AE | 0 | 12 |
+| + | CP | 0 | 12 |
+| Total | AE | 1 403 | 1 466 |
+| + | CP | 779 | 1 097 |
 <!-- /tableau -->
 
 <!-- p. 13 -->

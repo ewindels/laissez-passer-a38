@@ -193,17 +193,17 @@ En 2021, comme en 2020, la mission a été largement mobilisée face aux conséq
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
-<!-- tableau id=p009-t149 pages=9 unite="(en millions d'euros)" -->
+<!-- tableau id=p009-t149 pages=9 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU PLAN FRANCE RELANCE
 
-| Volets du plan de relance / Programme AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Indépendance et compétitivité | 52 | 19 |
-| + | 52 | 19 |
-| 114 Appels en garantie de l'État (crédits évaluatifs) | 52 | 19 |
-| + | 52 | 19 |
-| Total | 52 | 19 |
-| + | 52 | 19 |
+| Volets du plan de relance / Programme |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Indépendance et compétitivité | AE | 52 | 19 |
+| + | CP | 52 | 19 |
+| 114 Appels en garantie de l'État (crédits évaluatifs) | AE | 52 | 19 |
+| + | CP | 52 | 19 |
+| Total | AE | 52 | 19 |
+| + | CP | 52 | 19 |
 <!-- /tableau -->
 
 En 2021, 0,7 Md€ de crédits ont également été consommés sur le programme 117, au titre des dépenses du Programme d'investissements d'avenir relevant du plan France Relance. Ces dépenses correspondent aux intérêts des dotations non consommables (iDNC) et aux intérêts du Fonds pour l’innovation et l’industrie (iFII).

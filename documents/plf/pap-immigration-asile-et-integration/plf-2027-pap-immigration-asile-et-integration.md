@@ -404,17 +404,17 @@ Prévision 2027 Le « plan CRA 3000 » prévoit une augmentation du nombre de pl
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
-<!-- tableau id=p018-t239 pages=18 -->
-| Programme ou type de dépense AE CP | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 303 – Immigration et asile | 1 870 879 406 | 1 845 004 221 |  | 1 845 004 221 | 1 897 971 865 |
-| + | 1 792 471 706 | 1 766 727 085 |  | 1 766 727 085 | 1 723 707 422 |
-| › Autres dépenses (Hors titre 2) | 1 870 879 406 | 1 845 004 221 |  | 1 845 004 221 | 1 897 971 865 |
-| + | 1 792 471 706 | 1 766 727 085 |  | 1 766 727 085 | 1 723 707 422 |
-| 104 – Intégration et accès à la nationalité française | 368 484 002 | 364 007 933 |  | 364 007 933 | 363 974 858 |
-| + | 368 464 002 | 363 857 369 |  | 363 857 369 | 363 889 193 |
-| › Autres dépenses (Hors titre 2) | 368 484 002 | 364 007 933 |  | 364 007 933 | 363 974 858 |
-| + | 368 464 002 | 363 857 369 |  | 363 857 369 | 363 889 193 |
+<!-- tableau id=p018-t239 pages=18 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2026 › PLF | 2026 › LFI | 2026 › LFR | 2026 › LFI + LFR | 2027 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 303 – Immigration et asile | AE | 1 870 879 406 | 1 845 004 221 |  | 1 845 004 221 | 1 897 971 865 |
+| + | CP | 1 792 471 706 | 1 766 727 085 |  | 1 766 727 085 | 1 723 707 422 |
+| › Autres dépenses (Hors titre 2) | AE | 1 870 879 406 | 1 845 004 221 |  | 1 845 004 221 | 1 897 971 865 |
+| + | CP | 1 792 471 706 | 1 766 727 085 |  | 1 766 727 085 | 1 723 707 422 |
+| 104 – Intégration et accès à la nationalité française | AE | 368 484 002 | 364 007 933 |  | 364 007 933 | 363 974 858 |
+| + | CP | 368 464 002 | 363 857 369 |  | 363 857 369 | 363 889 193 |
+| › Autres dépenses (Hors titre 2) | AE | 368 484 002 | 364 007 933 |  | 364 007 933 | 363 974 858 |
+| + | CP | 368 464 002 | 363 857 369 |  | 363 857 369 | 363 889 193 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

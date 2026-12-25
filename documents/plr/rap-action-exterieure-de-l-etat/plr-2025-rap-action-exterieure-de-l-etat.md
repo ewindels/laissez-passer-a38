@@ -1137,42 +1137,38 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 
 ##### 2025 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p034-t720 pages=34-35 -->
+<!-- tableau id=p034-t720 pages=34-35 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI 2025 › Consommation 2025 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › yc FdCetAdP › . . prévus en LFI |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de l'action diplomatique | 81 799 787 | 47 880 841 |  | 5 006 753 |  | 134 687 381 |  | 134 837 381 |
-| + | 138 334 685 | 80 347 111 | 17 528 | 5 398 260 |  | 224 097 584 |  |  |
-| 02 – Action européenne | 11 982 088 | 15 000 |  | 159 954 234 |  | 171 951 322 |  | 171 951 322 |
-| + | 17 103 507 | 3 418 |  | 111 760 204 |  | 128 867 130 |  |  |
-| 03 – Dépenses de personnel concourant au programme | 90 302 258 |  |  |  |  | 90 302 258 | 90 302 258 |  |
-| + | 94 654 512 |  |  |  |  | 94 654 512 |  |  |
-| "Diplomatie culturelle et d'influence" |  |  |  |  |  |  |  |  |
-| 04 – Contributions internationales |  |  |  | 644 256 440 |  | 644 256 440 | 644 256 440 |  |
-| + |  |  |  | 622 602 721 |  | 622 602 721 |  |  |
-| 05 – Coopération de sécurité et de défense | 82 482 213 | 5 552 072 |  | 30 077 123 |  | 118 111 408 | 118 111 408 |  |
-| + | 69 403 866 | 8 541 999 |  | 26 071 835 |  | 104 017 699 |  |  |
-| 06 – Soutien | 151 995 298 | 125 823 515 | 15 288 335 |  |  | 293 107 148 | 293 217 148 |  |
-| + | 197 833 054 | 132 329 573 | 14 870 502 | 164 692 |  | 345 197 820 |  |  |
-| 07 – Réseau diplomatique | 477 732 191 | 206 506 364 | 70 138 735 |  |  | 754 377 290 | 759 377 290 |  |
-| + | 375 048 362 | 223 413 524 | 63 063 799 | 867 064 | 552 415 | 662 945 164 |  |  |
-| 08 – Dépenses de personnels concourant au programme | 172 043 247 |  |  |  |  | 172 043 247 | 172 043 247 |  |
-| + | 162 951 960 |  |  |  |  | 162 951 960 |  |  |
-| "Solidarité à l'égard des pays en développement" |  |  |  |  |  |  |  |  |
-| 09 – Personnel concourant à l'action "Offre d'un service | 206 693 388 |  |  |  |  | 206 693 388 | 206 693 388 |  |
-| + | 207 239 604 |  |  |  |  | 207 239 604 |  |  |
-| public de qualité aux français à l'étranger" |  |  |  |  |  |  |  |  |
-| 10 – Personnel concourant à l'action "Instruction des | 64 408 720 |  |  |  |  | 64 408 720 | 64 408 720 |  |
-| + | 61 304 970 |  |  |  |  | 61 304 970 |  |  |
-| demandes de visa" |  |  |  |  |  |  |  |  |
-| 11 – Conférence des Nations unies sur l'océan |  |  |  |  |  | 0 | 0 |  |
-| + |  |  |  |  |  | 0 |  |  |
-| Total des CP prévus en LFI 1 339 439 190 385 777 792 85 427 070 839 294 550 0 |  |  |  |  |  | 2 649 938 602 | 2 655 198 602 |  |
-| Ouvertures / annulations +2 490 056 +35 923 446 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+38 413 502 |  |  |
-| Ouvertures / annulations +91 893 -27 724 286 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -27 632 393 |  |  |
-| Total des CP ouverts 1 342 021 139 1 318 698 572 (hors titre 2) |  |  |  |  |  | 2 660 719 711 |  |  |
-| Total des CP consommés 1 323 874 519 444 635 624 77 951 829 766 864 775 552 415 |  |  |  |  |  | 2 613 879 163 |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › yc FdCetAdP › . . prévus en LFI |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination de l'action diplomatique | Prévision LFI 2025 | 81 799 787 | 47 880 841 |  | 5 006 753 |  | 134 687 381 |  | 134 837 381 |
+| + | Consommation 2025 | 138 334 685 | 80 347 111 | 17 528 | 5 398 260 |  | 224 097 584 |  |  |
+| 02 – Action européenne | Prévision LFI 2025 | 11 982 088 | 15 000 |  | 159 954 234 |  | 171 951 322 |  | 171 951 322 |
+| + | Consommation 2025 | 17 103 507 | 3 418 |  | 111 760 204 |  | 128 867 130 |  |  |
+| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2025 | 90 302 258 |  |  |  |  | 90 302 258 | 90 302 258 |  |
+| + | Consommation 2025 | 94 654 512 |  |  |  |  | 94 654 512 |  |  |
+| 04 – Contributions internationales | Prévision LFI 2025 |  |  |  | 644 256 440 |  | 644 256 440 | 644 256 440 |  |
+| + | Consommation 2025 |  |  |  | 622 602 721 |  | 622 602 721 |  |  |
+| 05 – Coopération de sécurité et de défense | Prévision LFI 2025 | 82 482 213 | 5 552 072 |  | 30 077 123 |  | 118 111 408 | 118 111 408 |  |
+| + | Consommation 2025 | 69 403 866 | 8 541 999 |  | 26 071 835 |  | 104 017 699 |  |  |
+| 06 – Soutien | Prévision LFI 2025 | 151 995 298 | 125 823 515 | 15 288 335 |  |  | 293 107 148 | 293 217 148 |  |
+| + | Consommation 2025 | 197 833 054 | 132 329 573 | 14 870 502 | 164 692 |  | 345 197 820 |  |  |
+| 07 – Réseau diplomatique | Prévision LFI 2025 | 477 732 191 | 206 506 364 | 70 138 735 |  |  | 754 377 290 | 759 377 290 |  |
+| + | Consommation 2025 | 375 048 362 | 223 413 524 | 63 063 799 | 867 064 | 552 415 | 662 945 164 |  |  |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2025 | 172 043 247 |  |  |  |  | 172 043 247 | 172 043 247 |  |
+| + | Consommation 2025 | 162 951 960 |  |  |  |  | 162 951 960 |  |  |
+| 09 – Personnel concourant à l'action "Offre d'un service public de qualité aux français à l'étranger" | Prévision LFI 2025 | 206 693 388 |  |  |  |  | 206 693 388 | 206 693 388 |  |
+| + | Consommation 2025 | 207 239 604 |  |  |  |  | 207 239 604 |  |  |
+| 10 – Personnel concourant à l'action "Instruction des demandes de visa" | Prévision LFI 2025 | 64 408 720 |  |  |  |  | 64 408 720 | 64 408 720 |  |
+| + | Consommation 2025 | 61 304 970 |  |  |  |  | 61 304 970 |  |  |
+| 11 – Conférence des Nations unies sur l'océan | Prévision LFI 2025 |  |  |  |  |  | 0 | 0 |  |
+| + | Consommation 2025 |  |  |  |  |  | 0 |  |  |
+| Total des CP prévus en LFI 1 339 439 190 385 777 792 85 427 070 839 294 550 0 |  |  |  |  |  |  | 2 649 938 602 | 2 655 198 602 |  |
+| Ouvertures / annulations +2 490 056 +35 923 446 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+38 413 502 |  |  |
+| Ouvertures / annulations +91 893 -27 724 286 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -27 632 393 |  |  |
+| Total des CP ouverts 1 342 021 139 1 318 698 572 (hors titre 2) |  |  |  |  |  |  | 2 660 719 711 |  |  |
+| Total des CP consommés 1 323 874 519 444 635 624 77 951 829 766 864 775 552 415 |  |  |  |  |  |  | 2 613 879 163 |  |  |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -5899,19 +5895,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p161-t610 pages=161 unite="(en milliers d'euros)" -->
+<!-- tableau id=p161-t610 pages=161 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accompagner et faire vivre le réseau | 0 | 19 656 | 20 668 | 107 258 | 107 258 | 0 | 0 | 126 913 | 127 925 |
-| + | 0 | 17 859 | 18 385 | 98 134 | 108 631 | 31 | 23 | 116 024 | 127 039 |
-| Excellence éducative | 870 531 | 65 300 | 62 784 | 0 | 0 | 2 108 | 2 108 | 937 938 | 935 423 |
-| + | 854 742 | 53 777 | 57 170 | 0 | 0 | 1 865 | 1 664 | 910 384 | 913 576 |
-| Modernisation (support et immobilier) | 20 188 | 86 662 | 90 850 | 0 | 0 | 52 308 | 57 859 | 159 159 | 168 897 |
-| + | 22 179 | 83 947 | 85 898 | 0 | 0 | 31 069 | 29 226 | 137 195 | 137 303 |
-| Total | 890 719 | 171 618 | 174 302 | 107 258 | 107 258 | 54 416 | 59 967 | 1 224 010 | 1 232 245 |
-| + | 876 921 | 155 583 | 161 453 | 98 134 | 108 631 | 32 965 | 30 913 | 1 163 603 | 1 177 917 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accompagner et faire vivre le réseau | Budget initial | 0 | 19 656 | 20 668 | 107 258 | 107 258 | 0 | 0 | 126 913 | 127 925 |
+| + | Compte financier * | 0 | 17 859 | 18 385 | 98 134 | 108 631 | 31 | 23 | 116 024 | 127 039 |
+| Excellence éducative | Budget initial | 870 531 | 65 300 | 62 784 | 0 | 0 | 2 108 | 2 108 | 937 938 | 935 423 |
+| + | Compte financier * | 854 742 | 53 777 | 57 170 | 0 | 0 | 1 865 | 1 664 | 910 384 | 913 576 |
+| Modernisation (support et immobilier) | Budget initial | 20 188 | 86 662 | 90 850 | 0 | 0 | 52 308 | 57 859 | 159 159 | 168 897 |
+| + | Compte financier * | 22 179 | 83 947 | 85 898 | 0 | 0 | 31 069 | 29 226 | 137 195 | 137 303 |
+| Total | Budget initial | 890 719 | 171 618 | 174 302 | 107 258 | 107 258 | 54 416 | 59 967 | 1 224 010 | 1 232 245 |
+| + | Compte financier * | 876 921 | 155 583 | 161 453 | 98 134 | 108 631 | 32 965 | 30 913 | 1 163 603 | 1 177 917 |
 
 * Voté
 <!-- /tableau -->
@@ -6181,26 +6177,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p169-t151 pages=169 unite="(en milliers d'euros)" -->
+<!-- tableau id=p169-t151 pages=169 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accueil des étudiants et des chercheurs | 1 284 | 1 378 | 1 393 | 0 | 0 | 35 | 935 | 2 697 | 3 612 |
-| + | 825 | 1 142 | 1 142 | 0 | 0 | 9 | 916 | 1 975 | 2 883 |
-| étrangers |  |  |  |  |  |  |  |  |  |
-| Gestion des programmes de | 6 076 | 638 | 587 | 0 | 0 | 700 | 670 | 7 414 | 7 333 |
-| + | 5 651 | 506 | 558 | 0 | 0 | 45 | 202 | 6 202 | 6 411 |
-| mobilité internationale |  |  |  |  |  |  |  |  |  |
-| Relations extérieures et institutionnelles | 1 290 | 6 188 | 6 188 | 0 | 0 | 0 | 0 | 7 478 | 7 478 |
-| + | 1 191 | 12 410 | 7 256 | 0 | 0 | 0 | 0 | 13 600 | 8 446 |
-| Supports | 5 990 | 3 074 | 3 210 | 0 | 0 | 149 | 135 | 9 213 | 9 335 |
-| + | 5 968 | 3 250 | 2 962 | 0 | 0 | 577 | 179 | 9 794 | 9 108 |
-| Valorisation et promotion à l'étranger | 1 648 | 2 176 | 2 163 | 0 | 0 | 15 | 15 | 3 839 | 3 826 |
-| + | 1 427 | 1 717 | 2 223 | 0 | 0 | 0 | 16 | 3 144 | 3 666 |
-| du système d'enseignement supérieur |  |  |  |  |  |  |  |  |  |
-| Total | 16 288 | 13 454 | 13 541 | 0 | 0 | 899 | 1 755 | 30 641 | 31 584 |
-| + | 15 061 | 19 024 | 14 140 | 0 | 0 | 630 | 1 313 | 34 715 | 30 514 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accueil des étudiants et des chercheurs étrangers | Budget initial | 1 284 | 1 378 | 1 393 | 0 | 0 | 35 | 935 | 2 697 | 3 612 |
+| + | Compte financier * | 825 | 1 142 | 1 142 | 0 | 0 | 9 | 916 | 1 975 | 2 883 |
+| Gestion des programmes de mobilité internationale | Budget initial | 6 076 | 638 | 587 | 0 | 0 | 700 | 670 | 7 414 | 7 333 |
+| + | Compte financier * | 5 651 | 506 | 558 | 0 | 0 | 45 | 202 | 6 202 | 6 411 |
+| Relations extérieures et institutionnelles | Budget initial | 1 290 | 6 188 | 6 188 | 0 | 0 | 0 | 0 | 7 478 | 7 478 |
+| + | Compte financier * | 1 191 | 12 410 | 7 256 | 0 | 0 | 0 | 0 | 13 600 | 8 446 |
+| Supports | Budget initial | 5 990 | 3 074 | 3 210 | 0 | 0 | 149 | 135 | 9 213 | 9 335 |
+| + | Compte financier * | 5 968 | 3 250 | 2 962 | 0 | 0 | 577 | 179 | 9 794 | 9 108 |
+| Valorisation et promotion à l'étranger du système d'enseignement supérieur | Budget initial | 1 648 | 2 176 | 2 163 | 0 | 0 | 15 | 15 | 3 839 | 3 826 |
+| + | Compte financier * | 1 427 | 1 717 | 2 223 | 0 | 0 | 0 | 16 | 3 144 | 3 666 |
+| Total | Budget initial | 16 288 | 13 454 | 13 541 | 0 | 0 | 899 | 1 755 | 30 641 | 31 584 |
+| + | Compte financier * | 15 061 | 19 024 | 14 140 | 0 | 0 | 630 | 1 313 | 34 715 | 30 514 |
 
 * Voté
 <!-- /tableau -->
@@ -6408,19 +6401,19 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p174-t151 pages=174 unite="(en milliers d'euros)" -->
+<!-- tableau id=p174-t151 pages=174 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accompagnement, conseil et expertise | 0 | 4 963 | 3 970 | 0 | 0 | 240 | 192 | 5 203 | 4 162 |
-| + | 906 | 23 050 | 24 052 | 0 | 0 | 123 | 759 | 24 079 | 25 717 |
-| Promotion, Diffusion, | 904 | 16 469 | 14 324 | 0 | 0 | 131 | 105 | 17 504 | 15 333 |
-| Coopération | 167 | 3 107 | 2 664 | 0 | 0 | 178 | 266 | 3 452 | 3 097 |
-| Structure | 13 382 | 1 664 | 2 969 | 0 | 0 | 460 | 378 | 15 506 | 16 729 |
-| + | 13 277 | 1 961 | 3 218 | 0 | 0 | 425 | 221 | 15 663 | 16 716 |
-| Total | 14 286 | 23 096 | 21 263 | 0 | 0 | 831 | 675 | 38 213 | 36 224 |
-| + | 14 349 | 28 118 | 29 934 | 0 | 0 | 726 | 1 246 | 43 194 | 45 529 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accompagnement, conseil et expertise | Budget initial | 0 | 4 963 | 3 970 | 0 | 0 | 240 | 192 | 5 203 | 4 162 |
+| + | Compte financier * | 906 | 23 050 | 24 052 | 0 | 0 | 123 | 759 | 24 079 | 25 717 |
+| Promotion, Diffusion, |  | 904 | 16 469 | 14 324 | 0 | 0 | 131 | 105 | 17 504 | 15 333 |
+| Coopération |  | 167 | 3 107 | 2 664 | 0 | 0 | 178 | 266 | 3 452 | 3 097 |
+| Structure | Budget initial | 13 382 | 1 664 | 2 969 | 0 | 0 | 460 | 378 | 15 506 | 16 729 |
+| + | Compte financier * | 13 277 | 1 961 | 3 218 | 0 | 0 | 425 | 221 | 15 663 | 16 716 |
+| Total | Budget initial | 14 286 | 23 096 | 21 263 | 0 | 0 | 831 | 675 | 38 213 | 36 224 |
+| + | Compte financier * | 14 349 | 28 118 | 29 934 | 0 | 0 | 726 | 1 246 | 43 194 | 45 529 |
 
 * Voté
 <!-- /tableau -->

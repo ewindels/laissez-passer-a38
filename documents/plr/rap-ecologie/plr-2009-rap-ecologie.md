@@ -2123,15 +2123,15 @@ Outre le programme fonctionnel, et en cohérence avec la procédure HQE retenue,
 
 - pérennité des ouvrages pour assurer à l’État un investissement durable. L’atteinte des performances par le futur titulaire s’appréciera par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
-<!-- tableau id=p067-t528 pages=67 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2008 | 2008 › Prévision | 2008 › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 0 | 0 |  | 0 | 0 |  | 150 | 216 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+<!-- tableau id=p067-t528 pages=67 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2008 | 2008 › Prévision | 2008 › Consommation | 2009 | 2009 › Prévision | 2009 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 150 | 216 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 68 -->
@@ -3326,17 +3326,17 @@ La colonne « budget prévisionnel » correspond à l’EPRD 2009 de VNF après 
 
 ##### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p097-t709 pages=97 unite="(en milliers d’euros)" -->
+<!-- tableau id=p097-t709 pages=97 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Développement |  |  | 8 000 |  | 12 470 | 20 470 |
-| + |  |  | 6 992 |  | 7 799 | 14 791 |
-| Fonctionnement de l’EPIC | 18 357 |  | 19 317 |  | 10 450 | 48 124 |
-| + | 18 686 |  | 22 571 |  | 8 175 | 49 432 |
-| Infrastructures et environnement |  |  | 73 844 |  | 188 376 | 262 220 |
-| + |  |  | 69 867 |  | 178 058 | 247 925 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Développement | Prévision |  |  | 8 000 |  | 12 470 | 20 470 |
+| + | Consommation |  |  | 6 992 |  | 7 799 | 14 791 |
+| Fonctionnement de l’EPIC | Prévision | 18 357 |  | 19 317 |  | 10 450 | 48 124 |
+| + | Consommation | 18 686 |  | 22 571 |  | 8 175 | 49 432 |
+| Infrastructures et environnement | Prévision |  |  | 73 844 |  | 188 376 | 262 220 |
+| + | Consommation |  |  | 69 867 |  | 178 058 | 247 925 |
 <!-- /tableau -->
 
 <!-- p. 98 -->
@@ -7399,31 +7399,31 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ##### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p209-t344 pages=209 unite="(en milliers d’euros)" -->
+<!-- tableau id=p209-t344 pages=209 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Commerce et communication | 6 309 | 10 641 |  | 377 | 17 327 |
-| + | 6 348 | 10 193 |  | 670 | 17 211 |
-| Contrats européens | 1 791 | 3 343 |  | 442 | 5 576 |
-| + | 910 | 1 315 |  | 155 | 2 380 |
-| Direction interrégionale | 145 369 | 11 527 |  | 3 372 | 160 268 |
-| + | 146 257 | 12 644 |  | 5 172 | 164 073 |
-| Fonctions transverses | 4 454 | 11 741 |  | 2 053 | 18 248 |
-| + | 4 481 | 12 813 |  | 4 569 | 21 863 |
-| Formation | 8 660 | 1 185 |  | 156 | 10 001 |
-| + | 8 713 | 1 088 |  | 128 | 9 929 |
-| Informatique et transmission | 12 495 | 8 963 |  | 3 828 | 25 286 |
-| + | 12 572 | 9 193 |  | 3 337 | 25 102 |
-| Observation | 16 999 | 36 382 |  | 3 922 | 57 303 |
-| + | 17 103 | 36 365 |  | 3 314 | 56 782 |
-| Production centrale | 29 915 | 1 138 |  | 350 | 31 403 |
-| + | 30 097 | 1 027 |  | 470 | 31 594 |
-| Recherche | 23 234 | 5 161 |  | 868 | 29 263 |
-| + | 23 376 | 4 875 |  | 772 | 29 023 |
-| Total des crédits prévus | 249 226 | 90 081 |  | 15 368 | 354 675 |
-| Total des crédits consommés | 249 857 | 89 513 |  | 18 587 | 357 957 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Commerce et communication | Prévision | 6 309 | 10 641 |  | 377 | 17 327 |
+| + | Consommation | 6 348 | 10 193 |  | 670 | 17 211 |
+| Contrats européens | Prévision | 1 791 | 3 343 |  | 442 | 5 576 |
+| + | Consommation | 910 | 1 315 |  | 155 | 2 380 |
+| Direction interrégionale | Prévision | 145 369 | 11 527 |  | 3 372 | 160 268 |
+| + | Consommation | 146 257 | 12 644 |  | 5 172 | 164 073 |
+| Fonctions transverses | Prévision | 4 454 | 11 741 |  | 2 053 | 18 248 |
+| + | Consommation | 4 481 | 12 813 |  | 4 569 | 21 863 |
+| Formation | Prévision | 8 660 | 1 185 |  | 156 | 10 001 |
+| + | Consommation | 8 713 | 1 088 |  | 128 | 9 929 |
+| Informatique et transmission | Prévision | 12 495 | 8 963 |  | 3 828 | 25 286 |
+| + | Consommation | 12 572 | 9 193 |  | 3 337 | 25 102 |
+| Observation | Prévision | 16 999 | 36 382 |  | 3 922 | 57 303 |
+| + | Consommation | 17 103 | 36 365 |  | 3 314 | 56 782 |
+| Production centrale | Prévision | 29 915 | 1 138 |  | 350 | 31 403 |
+| + | Consommation | 30 097 | 1 027 |  | 470 | 31 594 |
+| Recherche | Prévision | 23 234 | 5 161 |  | 868 | 29 263 |
+| + | Consommation | 23 376 | 4 875 |  | 772 | 29 023 |
+| Total des crédits prévus |  | 249 226 | 90 081 |  | 15 368 | 354 675 |
+| Total des crédits consommés |  | 249 857 | 89 513 |  | 18 587 | 357 957 |
 <!-- /tableau -->
 
 La répartition des dépenses de personnel par destination n’est pas encore définitive et sera ajustée, si nécessaire, après établissement des résultats 2009 de la comptabilité analytique de l’établissement.
@@ -9503,19 +9503,19 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ##### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p273-t552 pages=273 unite="(en milliers d’euros)" -->
+<!-- tableau id=p273-t552 pages=273 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Connaissance, planification, gouvernance, fonctionnement de l’agence | 123 484 | 189 110 |  | 45 283 | 357 877 |
-| + | 112 020 | 105 784 |  | 35 042 | 252 846 |
-| Contribution à l’ONEMA |  |  | 108 032 |  | 108 032 |
-| + |  |  | 119 903 |  | 119 903 |
-| Mesures générales de gestion de l’eau (aides versées) |  |  | 1 578 876 | 292 928 | 1 871 804 |
-| + |  |  | 1 461 028 | 220 278 | 1 681 306 |
-| Total des crédits prévus | 123 484 | 189 110 | 1 686 908 | 338 211 | 2 337 713 |
-| Total des crédits consommés | 112 020 | 105 784 | 1 580 931 | 255 320 | 2 054 055 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Connaissance, planification, gouvernance, fonctionnement de l’agence | Prévision | 123 484 | 189 110 |  | 45 283 | 357 877 |
+| + | Consommation | 112 020 | 105 784 |  | 35 042 | 252 846 |
+| Contribution à l’ONEMA | Prévision |  |  | 108 032 |  | 108 032 |
+| + | Consommation |  |  | 119 903 |  | 119 903 |
+| Mesures générales de gestion de l’eau (aides versées) | Prévision |  |  | 1 578 876 | 292 928 | 1 871 804 |
+| + | Consommation |  |  | 1 461 028 | 220 278 | 1 681 306 |
+| Total des crédits prévus |  | 123 484 | 189 110 | 1 686 908 | 338 211 | 2 337 713 |
+| Total des crédits consommés |  | 112 020 | 105 784 | 1 580 931 | 255 320 | 2 054 055 |
 <!-- /tableau -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9878,23 +9878,23 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ##### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p281-t528 pages=281 unite="(en milliers d’euros)" -->
+<!-- tableau id=p281-t528 pages=281 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Action territoriale | 7 016 |  | 2 274 | 7 287 | 434 | 17 011 |
-| + | 4 267 |  | 1 019 | 19 121 | 523 | 24 930 |
-| Connaissance | 13 331 |  | 7 463 | 4 955 | 2 600 | 28 349 |
-| + | 11 023 |  | 3 030 | 9 733 | 5 299 | 29 085 |
-| Contrôle des usages | 16 785 |  | 5 852 | 150 | 1 209 | 23 996 |
-| + | 16 930 |  | 5 083 | 29 | 2 567 | 24 609 |
-| Fonctions support | 8 020 |  | 4 179 | 100 | 2 124 | 14 423 |
-| + | 11 412 |  | 6 437 | 41 | 1 486 | 19 376 |
-| Savoirs | 4 048 |  | 2 084 | 9 543 | 451 | 16 126 |
-| + | 4 449 |  | 1 255 | 5 705 | 523 | 11 932 |
-| Total des crédits prévus | 49 200 |  | 21 852 | 22 035 | 6 818 | 99 905 |
-| Total des crédits consommés | 48 081 |  | 16 824 | 34 629 | 10 398 | 109 932 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Action territoriale | Prévision | 7 016 |  | 2 274 | 7 287 | 434 | 17 011 |
+| + | Consommation | 4 267 |  | 1 019 | 19 121 | 523 | 24 930 |
+| Connaissance | Prévision | 13 331 |  | 7 463 | 4 955 | 2 600 | 28 349 |
+| + | Consommation | 11 023 |  | 3 030 | 9 733 | 5 299 | 29 085 |
+| Contrôle des usages | Prévision | 16 785 |  | 5 852 | 150 | 1 209 | 23 996 |
+| + | Consommation | 16 930 |  | 5 083 | 29 | 2 567 | 24 609 |
+| Fonctions support | Prévision | 8 020 |  | 4 179 | 100 | 2 124 | 14 423 |
+| + | Consommation | 11 412 |  | 6 437 | 41 | 1 486 | 19 376 |
+| Savoirs | Prévision | 4 048 |  | 2 084 | 9 543 | 451 | 16 126 |
+| + | Consommation | 4 449 |  | 1 255 | 5 705 | 523 | 11 932 |
+| Total des crédits prévus |  | 49 200 |  | 21 852 | 22 035 | 6 818 | 99 905 |
+| Total des crédits consommés |  | 48 081 |  | 16 824 | 34 629 | 10 398 | 109 932 |
 <!-- /tableau -->
 
 <!-- p. 282 -->
@@ -10014,31 +10014,31 @@ La comptabilisation des subventions d’investissements a été modifiée suite 
 
 ##### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p284-t282 pages=284 unite="(en milliers d’euros)" -->
+<!-- tableau id=p284-t282 pages=284 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Connaissance et suivi du patrimoine naturel, culturel et paysager | 4 513 | 1 188 |  | 188 | 5 889 |
-| + | 5 620 | 1 338 |  | 283 | 7 241 |
-| Conseil, études et ingénierie | 4 777 | 1 788 |  | 83 | 6 648 |
-| + | 3 882 | 1 860 | 374 | 37 | 6 153 |
-| Création de support de communication et de pédagogie | 2 613 | 1 912 |  |  | 4 525 |
-| + | 3 021 | 2 153 | 1 | 139 | 5 314 |
-| Création et maintenance d’infrastructures d’accueil | 3 161 | 1 223 |  | 4 484 | 8 868 |
-| + | 2 802 | 1 278 | 32 | 6 894 | 11 006 |
-| Interventions d’accueil et d’animation | 3 724 | 1 532 |  |  | 5 256 |
-| + | 3 700 | 1 222 | 13 | 2 | 4 937 |
-| Interventions sur le patrimoine naturel, culturel et paysager | 3 518 | 2 143 |  | 614 | 6 275 |
-| + | 2 802 | 2 096 | 500 | 228 | 5 626 |
-| Management et soutien | 10 603 | 6 064 |  | 4 998 | 21 665 |
-| + | 10 340 | 6 126 | 0 | 3 124 | 19 590 |
-| Participation à la recherche scientifique | 1 029 | 488 |  | 372 | 1 889 |
-| + | 1 006 | 691 | 70 | 51 | 1 818 |
-| Surveillance du territoire et police de l’environnement | 6 325 | 846 |  | 322 | 7 493 |
-| + | 5 871 | 986 | 0 | 36 | 6 893 |
-| Total des crédits prévus | 40 263 | 17 184 |  | 11 061 | 68 508 |
-| Total des crédits consommés | 39 044 | 17 750 | 990 | 10 794 | 68 578 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Connaissance et suivi du patrimoine naturel, culturel et paysager | Prévision | 4 513 | 1 188 |  | 188 | 5 889 |
+| + | Consommation | 5 620 | 1 338 |  | 283 | 7 241 |
+| Conseil, études et ingénierie | Prévision | 4 777 | 1 788 |  | 83 | 6 648 |
+| + | Consommation | 3 882 | 1 860 | 374 | 37 | 6 153 |
+| Création de support de communication et de pédagogie | Prévision | 2 613 | 1 912 |  |  | 4 525 |
+| + | Consommation | 3 021 | 2 153 | 1 | 139 | 5 314 |
+| Création et maintenance d’infrastructures d’accueil | Prévision | 3 161 | 1 223 |  | 4 484 | 8 868 |
+| + | Consommation | 2 802 | 1 278 | 32 | 6 894 | 11 006 |
+| Interventions d’accueil et d’animation | Prévision | 3 724 | 1 532 |  |  | 5 256 |
+| + | Consommation | 3 700 | 1 222 | 13 | 2 | 4 937 |
+| Interventions sur le patrimoine naturel, culturel et paysager | Prévision | 3 518 | 2 143 |  | 614 | 6 275 |
+| + | Consommation | 2 802 | 2 096 | 500 | 228 | 5 626 |
+| Management et soutien | Prévision | 10 603 | 6 064 |  | 4 998 | 21 665 |
+| + | Consommation | 10 340 | 6 126 | 0 | 3 124 | 19 590 |
+| Participation à la recherche scientifique | Prévision | 1 029 | 488 |  | 372 | 1 889 |
+| + | Consommation | 1 006 | 691 | 70 | 51 | 1 818 |
+| Surveillance du territoire et police de l’environnement | Prévision | 6 325 | 846 |  | 322 | 7 493 |
+| + | Consommation | 5 871 | 986 | 0 | 36 | 6 893 |
+| Total des crédits prévus |  | 40 263 | 17 184 |  | 11 061 | 68 508 |
+| Total des crédits consommés |  | 39 044 | 17 750 | 990 | 10 794 | 68 578 |
 <!-- /tableau -->
 
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif. Précisions méthodologiques
@@ -13462,21 +13462,21 @@ Avec une consommation moins rapide que prévue des crédits engagés dans le cad
 
 ##### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p379-t542 pages=379 unite="(en milliers d’euros)" -->
+<!-- tableau id=p379-t542 pages=379 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Actions transversales | 20 254 |  | 51 681 | 30 249 | 1 006 | 103 190 |
-| + | 14 623 |  | 39 881 | 35 843 | 1 093 | 91 440 |
-| Air et bruit | 3 861 |  | 3 415 | 34 696 | 294 | 42 266 |
-| + | 2 785 |  | 2 787 | 14 087 | 208 | 19 867 |
-| Déchets et sols | 17 612 |  | 31 047 | 113 841 | 1 340 | 163 840 |
-| + | 17 409 |  | 18 628 | 52 681 | 1 304 | 90 022 |
-| Energie | 27 675 |  | 32 962 | 173 239 | 8 607 | 242 483 |
-| + | 34 817 |  | 36 076 | 133 135 | 4 403 | 208 431 |
-| Total des crédits prévus | 69 402 |  | 119 105 | 352 025 | 11 247 | 551 779 |
-| Total des crédits consommés | 69 634 |  | 97 372 | 235 746 | 7 008 | 409 760 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Actions transversales | Prévision | 20 254 |  | 51 681 | 30 249 | 1 006 | 103 190 |
+| + | Consommation | 14 623 |  | 39 881 | 35 843 | 1 093 | 91 440 |
+| Air et bruit | Prévision | 3 861 |  | 3 415 | 34 696 | 294 | 42 266 |
+| + | Consommation | 2 785 |  | 2 787 | 14 087 | 208 | 19 867 |
+| Déchets et sols | Prévision | 17 612 |  | 31 047 | 113 841 | 1 340 | 163 840 |
+| + | Consommation | 17 409 |  | 18 628 | 52 681 | 1 304 | 90 022 |
+| Energie | Prévision | 27 675 |  | 32 962 | 173 239 | 8 607 | 242 483 |
+| + | Consommation | 34 817 |  | 36 076 | 133 135 | 4 403 | 208 431 |
+| Total des crédits prévus |  | 69 402 |  | 119 105 | 352 025 | 11 247 | 551 779 |
+| Total des crédits consommés |  | 69 634 |  | 97 372 | 235 746 | 7 008 | 409 760 |
 <!-- /tableau -->
 
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif. 1) Les dépenses de personnel concernent les personnels permanents et temporaires de l’Établissement et les boursiers de thèse. 2) Les charges directes recouvrent les charges de fonctionnement autres que personnel auxquelles on ôte les charges non décaissables (dotations aux amortissements et aux provisions). Ces charges comprennent les moyens de fonctionnement propres de l’Agence ainsi que les dépenses relatives aux activités d’accompagnement (conseil, études, mise à disposition d’outils auprès des entreprises et des collectivités locales, …) de formation, d’information et de communication destinés aux acteurs externes. 3) Les concours et aides accordés correspondent aux crédits incitatifs distribués par l'ADEME dans le cadre d’opérations ayant fait l'objet d'une décision d'attribution d'aides publiques.
@@ -13782,23 +13782,23 @@ N.B : Il ne s'agit pas d'un réel apport au fonds de roulement en 2009, car les 
 
 ##### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p387-t363 pages=387 unite="(en milliers d’euros)" -->
+<!-- tableau id=p387-t363 pages=387 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Autres prestations contractuelles et auto financement | 18 063 | 10 563 |  | 400 | 29 026 |
-| + | 15 042 | 10 351 |  | 1 967 | 27 360 |
-| Programme 174 | 1 451 | 849 |  |  | 2 300 |
-| + | 1 469 | 1 011 |  | 184 | 2 664 |
-| Programme 181 action 1 | 17 386 | 10 164 |  | 3 400 | 30 950 |
-| + | 17 343 | 11 933 |  | 2 667 | 31 943 |
-| Programme 181 action 10 | 473 | 277 |  | 100 | 850 |
-| + | 486 | 334 |  | 100 | 920 |
-| Programme 189 | 4 020 | 4 580 |  | 1 080 | 9 680 |
-| + | 3 483 | 4 617 |  | 600 | 8 700 |
-| Total des crédits prévus | 41 393 | 26 433 |  | 4 980 | 72 806 |
-| Total des crédits consommés | 37 823 | 28 246 |  | 5 518 | 71 587 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autres prestations contractuelles et auto financement | Prévision | 18 063 | 10 563 |  | 400 | 29 026 |
+| + | Consommation | 15 042 | 10 351 |  | 1 967 | 27 360 |
+| Programme 174 | Prévision | 1 451 | 849 |  |  | 2 300 |
+| + | Consommation | 1 469 | 1 011 |  | 184 | 2 664 |
+| Programme 181 action 1 | Prévision | 17 386 | 10 164 |  | 3 400 | 30 950 |
+| + | Consommation | 17 343 | 11 933 |  | 2 667 | 31 943 |
+| Programme 181 action 10 | Prévision | 473 | 277 |  | 100 | 850 |
+| + | Consommation | 486 | 334 |  | 100 | 920 |
+| Programme 189 | Prévision | 4 020 | 4 580 |  | 1 080 | 9 680 |
+| + | Consommation | 3 483 | 4 617 |  | 600 | 8 700 |
+| Total des crédits prévus |  | 41 393 | 26 433 |  | 4 980 | 72 806 |
+| Total des crédits consommés |  | 37 823 | 28 246 |  | 5 518 | 71 587 |
 <!-- /tableau -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

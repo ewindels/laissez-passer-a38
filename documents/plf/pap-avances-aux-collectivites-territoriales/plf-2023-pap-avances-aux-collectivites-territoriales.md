@@ -322,18 +322,18 @@ Depuis 2021, la nomenclature des recettes du programme 833 est modifiée. Elle s
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
-<!-- tableau id=p015-t250 pages=15 -->
-| Programme ou type de dépense AE CP | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| + | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| › Autres dépenses (Hors titre 2) | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| + | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, | 114 871 485 112 | 114 871 485 112 | 1 567 871 827 | 116 439 356 939 | 124 824 461 557 |
-| + | 114 871 485 112 | 114 871 485 112 | 1 567 871 827 | 116 439 356 939 | 124 824 461 557 |
-| établissements et divers organismes |  |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 114 871 485 112 | 114 871 485 112 | 1 567 871 827 | 116 439 356 939 | 124 824 461 557 |
-| + | 114 871 485 112 | 114 871 485 112 | 1 567 871 827 | 116 439 356 939 | 124 824 461 557 |
+<!-- tableau id=p015-t250 pages=15 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 832 – Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie | AE | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| + | CP | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| + | CP | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, | AE | 114 871 485 112 | 114 871 485 112 | 1 567 871 827 | 116 439 356 939 | 124 824 461 557 |
+| + | CP | 114 871 485 112 | 114 871 485 112 | 1 567 871 827 | 116 439 356 939 | 124 824 461 557 |
+| établissements et divers organismes |  |  |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 114 871 485 112 | 114 871 485 112 | 1 567 871 827 | 116 439 356 939 | 124 824 461 557 |
+| + | CP | 114 871 485 112 | 114 871 485 112 | 1 567 871 827 | 116 439 356 939 | 124 824 461 557 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

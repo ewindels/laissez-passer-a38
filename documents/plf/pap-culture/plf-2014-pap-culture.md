@@ -1129,16 +1129,15 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 
 La construction du centre de conservation et de ressources (CCR) du Musée des civilisations de l’Europe et de la Méditerranée (MuCEM), dédié au stockage et à l'étude des collections, a fait l'objet d'un partenariat public-privé (PPP) avec la société civile immobilière 2C Marseille (ICADE) conclu le 9 décembre 2009, pour une durée de 25 ans à compter de la prise de possession du bâtiment. Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse suite à la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l'issue de celui-ci en 2037.
 
-<!-- tableau id=p037-t634 pages=37 unite="(en millions d’euros)" -->
-| Autorisations d’engagement | 2013 et avant | 2014 | 2015 et après | Total |
-| --- | --- | --- | --- | --- |
-| Crédits de paiement |  |  |  |  |
-| › Investissement | 35 |  |  | 35 |
-| + | 2 | 1 | 27 | 30 |
-| ›› Fonctionnement | 1 | 1 | 33 | 35 |
-| + | 1 | 1 | 33 | 35 |
-| ›› Financement | 1 | 1 | 20 | 22 |
-| + | 1 | 1 | 20 | 22 |
+<!-- tableau id=p037-t634 pages=37 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2013 et avant | 2014 | 2015 et après | Total |
+| --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 35 |  |  | 35 |
+| + | Crédits de paiement | 2 | 1 | 27 | 30 |
+| › Fonctionnement | Autorisations d’engagement | 1 | 1 | 33 | 35 |
+| + | Crédits de paiement | 1 | 1 | 33 | 35 |
+| › Financement | Autorisations d’engagement | 1 | 1 | 20 | 22 |
+| + | Crédits de paiement | 1 | 1 | 20 | 22 |
 <!-- /tableau -->
 
 Les coûts du PPP se répartissent comme suit :

@@ -4055,23 +4055,23 @@ Part de chaque catégorie d'opérateurs dans les recettes des opérateurs du pro
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p116-t215 pages=116 -->
+<!-- tableau id=p116-t215 pages=116 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Universités et assimilés |  | 133 968 133 968 | 18 724 18 724 | 396 396 |  | 142 490 142 490 | 18 600 18 600 | 490 490 |  | 134 072 134 072 | 19 396 19 396 | 384 384 |
-| + | 430 |  |  |  | 161 |  |  |  | 163 |  |  |  |
-| Ecoles et formations d'ingénieurs |  | 6 229 6 229 | 2 465 2 465 | 16 16 |  | 6 916 6 916 | 2 902 2 902 | 22 22 |  | 6 349 6 349 | 2 440 2 440 | 30 30 |
-|  | 3 823 |  |  |  | 4 058 |  |  |  | 3 653 |  |  |  |
-| Autres opérateurs d'enseignement supérieur et de recherche |  | 9 743 9 743 | 2 393 2 393 | 15 |  | 10 584 10 584 | 2 129 2 129 | 15 15 |  | 9 799 9 799 | 2 561 2 561 | 8 8 |
-| + | 3 002 |  |  |  | 3 549 |  |  |  | 3 204 |  |  |  |
-| Opérateurs de soutien à l'enseignement supérieur et à la recherche |  | 56 56 | 293 293 |  |  | 81 81 | 291 291 |  |  | 90 90 | 298 298 |  |
-| + | 465 |  |  |  | 708 |  |  |  | 624 |  |  |  |
-| EPAURIF - Etablissement public d'aménagement universitaire de la région Ile-de-France |  | 64 |  |  |  | 69 |  |  |  | 65 |  |  |
-| + |  | 64 |  |  |  | 69 |  |  |  | 65 |  |  |
-| Total ETP Total ETPT |  | 150 060 150 060 | 23 875 23 875 | 412 427 |  | 160 140 160 140 | 23 922 23 922 | 527 527 |  | 150 375 150 375 | 24 695 24 695 | 422 422 |
-| + | 7 720 |  |  |  | 8 476 |  |  |  | 7 644 |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Universités et assimilés | ETP |  | 133 968 133 968 | 18 724 18 724 | 396 396 |  | 142 490 142 490 | 18 600 18 600 | 490 490 |  | 134 072 134 072 | 19 396 19 396 | 384 384 |
+| + | ETPT | 430 |  |  |  | 161 |  |  |  | 163 |  |  |  |
+| Ecoles et formations d'ingénieurs | ETP |  | 6 229 6 229 | 2 465 2 465 | 16 16 |  | 6 916 6 916 | 2 902 2 902 | 22 22 |  | 6 349 6 349 | 2 440 2 440 | 30 30 |
+| + | ETPT | 3 823 |  |  |  | 4 058 |  |  |  | 3 653 |  |  |  |
+| Autres opérateurs d'enseignement supérieur et de recherche | ETP |  | 9 743 9 743 | 2 393 2 393 | 15 |  | 10 584 10 584 | 2 129 2 129 | 15 15 |  | 9 799 9 799 | 2 561 2 561 | 8 8 |
+| + | ETPT | 3 002 |  |  |  | 3 549 |  |  |  | 3 204 |  |  |  |
+| Opérateurs de soutien à l'enseignement supérieur et à la recherche | ETP |  | 56 56 | 293 293 |  |  | 81 81 | 291 291 |  |  | 90 90 | 298 298 |  |
+| + | ETPT | 465 |  |  |  | 708 |  |  |  | 624 |  |  |  |
+| EPAURIF - Etablissement public d'aménagement universitaire de la région Ile-de-France | ETP |  | 64 |  |  |  | 69 |  |  |  | 65 |  |  |
+| + | ETPT |  | 64 |  |  |  | 69 |  |  |  | 65 |  |  |
+| Total ETP Total ETPT | ETP |  | 150 060 150 060 | 23 875 23 875 | 412 427 |  | 160 140 160 140 | 23 922 23 922 | 527 527 |  | 150 375 150 375 | 24 695 24 695 | 422 422 |
+| + | ETPT | 7 720 |  |  |  | 8 476 |  |  |  | 7 644 |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
@@ -9570,35 +9570,35 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p271-t479 pages=271-272 -->
+<!-- tableau id=p271-t479 pages=271-272 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Académie des technologies |  | 6 | 2 |  |  | 7 | 2 |  |  | 7 | 2 |  |
-| + |  | 6 | 2 |  |  | 7 | 2 |  |  | 7 | 2 |  |
-| ANR - Agence nationale de la recherche |  | 210 | 9 |  |  | 204 | 35 |  |  | 207 | 12 |  |
-| + |  | 206 | 9 |  |  | 208 | 11 |  |  | 205 | 13 |  |
-| CEA - Commissariat à l'énergie atomique et aux énergies alternatives |  | 11 449 | 2 042 |  |  | 11 630 | 1 706 |  |  | 11 326 | 1 926 |  |
-| + |  | 11 460 | 2 013 |  |  | 11 706 | 2 078 |  |  | 11 326 | 1 946 |  |
-| CNRS - Centre national de la recherche scientifique |  | 25 883 | 6 919 |  |  | 28 629 | 7 353 |  |  | 25 621 | 6 831 |  |
-| + |  | 26 074 | 7 919 |  |  | 26 163 | 7 722 |  |  | 25 464 | 8 055 |  |
-| Génopole |  | 42 | 2 |  |  | 50 | 0 |  |  | 45 | 6 |  |
-| + |  | 45 | 2 |  |  | 45 | 2 |  |  | 44 | 5 |  |
-| IHEST - Institut des Hautes Etudes pour la Science et la Technologie |  | 10 | 0 |  |  | 10 | 0 |  |  | 10 | 0 |  |
-| + |  | 9 | 0 |  |  |  |  |  |  | 10 |  |  |
-| INED - Institut national d'études démographiques |  | 188 | 45 |  |  | 208 | 48 |  |  | 192 | 46 |  |
-| + |  | 182 | 38 | 1 |  | 192 | 44 |  |  | 186 | 41 |  |
-| INRIA - Institut national de recherche en informatique et en automatique |  | 1 716 | 896 |  |  | 1 794 | 823 |  |  | 1 638 | 867 |  |
-| + |  | 1 656 | 879 |  |  | 1 674 | 861 |  |  | 1 664 | 850 |  |
-| INSERM - Institut national de la santé et de la recherche médicale |  | 5 932 | 2 248 |  |  | 6 245 | 2 248 |  |  | 5 807 | 2 250 |  |
-| + |  | 5 800 | 2 200 |  |  | 5 935 | 2 248 |  |  | 5 766 | 2 208 |  |
-| IPEV - Institut polaire français Paul- |  | 14 | 117 |  |  | 15 | 82 |  |  | 13 | 117 |  |
-| Emile Victor |  | 14 | 81 |  |  | 14 | 83 |  |  | 13 | 80 |  |
-| OST - Observatoire des sciences et des techniques |  | 24 | 0 |  |  | 28 | 0 |  |  | 22 |  |  |
-| + |  | 25 |  |  |  |  |  |  |  | 22 |  |  |
-| Total ETP |  | 45 474 | 12 280 |  |  | 48 820 | 12 297 |  |  | 44 888 | 12 057 |  |
-| Total ETPT |  | 45 477 | 13 143 | 1 |  | 45 944 | 13 051 |  |  | 44 707 | 13 200 |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Académie des technologies | ETP |  | 6 | 2 |  |  | 7 | 2 |  |  | 7 | 2 |  |
+| + | ETPT |  | 6 | 2 |  |  | 7 | 2 |  |  | 7 | 2 |  |
+| ANR - Agence nationale de la recherche | ETP |  | 210 | 9 |  |  | 204 | 35 |  |  | 207 | 12 |  |
+| + | ETPT |  | 206 | 9 |  |  | 208 | 11 |  |  | 205 | 13 |  |
+| CEA - Commissariat à l'énergie atomique et aux énergies alternatives | ETP |  | 11 449 | 2 042 |  |  | 11 630 | 1 706 |  |  | 11 326 | 1 926 |  |
+| + | ETPT |  | 11 460 | 2 013 |  |  | 11 706 | 2 078 |  |  | 11 326 | 1 946 |  |
+| CNRS - Centre national de la recherche scientifique | ETP |  | 25 883 | 6 919 |  |  | 28 629 | 7 353 |  |  | 25 621 | 6 831 |  |
+| + | ETPT |  | 26 074 | 7 919 |  |  | 26 163 | 7 722 |  |  | 25 464 | 8 055 |  |
+| Génopole | ETP |  | 42 | 2 |  |  | 50 | 0 |  |  | 45 | 6 |  |
+| + | ETPT |  | 45 | 2 |  |  | 45 | 2 |  |  | 44 | 5 |  |
+| IHEST - Institut des Hautes Etudes pour la Science et la Technologie | ETP |  | 10 | 0 |  |  | 10 | 0 |  |  | 10 | 0 |  |
+| + | ETPT |  | 9 | 0 |  |  |  |  |  |  | 10 |  |  |
+| INED - Institut national d'études démographiques | ETP |  | 188 | 45 |  |  | 208 | 48 |  |  | 192 | 46 |  |
+| + | ETPT |  | 182 | 38 | 1 |  | 192 | 44 |  |  | 186 | 41 |  |
+| INRIA - Institut national de recherche en informatique et en automatique | ETP |  | 1 716 | 896 |  |  | 1 794 | 823 |  |  | 1 638 | 867 |  |
+| + | ETPT |  | 1 656 | 879 |  |  | 1 674 | 861 |  |  | 1 664 | 850 |  |
+| INSERM - Institut national de la santé et de la recherche médicale | ETP |  | 5 932 | 2 248 |  |  | 6 245 | 2 248 |  |  | 5 807 | 2 250 |  |
+| + | ETPT |  | 5 800 | 2 200 |  |  | 5 935 | 2 248 |  |  | 5 766 | 2 208 |  |
+| IPEV - Institut polaire français Paul- |  |  | 14 | 117 |  |  | 15 | 82 |  |  | 13 | 117 |  |
+| Emile Victor |  |  | 14 | 81 |  |  | 14 | 83 |  |  | 13 | 80 |  |
+| OST - Observatoire des sciences et des techniques | ETP |  | 24 | 0 |  |  | 28 | 0 |  |  | 22 |  |  |
+| + | ETPT |  | 25 |  |  |  |  |  |  |  | 22 |  |  |
+| Total ETP |  |  | 45 474 | 12 280 |  |  | 48 820 | 12 297 |  |  | 44 888 | 12 057 |  |
+| Total ETPT |  |  | 45 477 | 13 143 | 1 |  | 45 944 | 13 051 |  |  | 44 707 | 13 200 |  |
 <!-- /tableau -->
 
 <!-- p. 272 -->
@@ -12681,25 +12681,25 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p349-t466 pages=349 -->
+<!-- tableau id=p349-t466 pages=349 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BRGM - Bureau de recherches géologiques et minières |  | 908 | 0 |  |  | 921 | 58 |  |  | 898 | 48 |  |
-| + |  | 912 | 74 |  |  | 921 | 66 |  |  | 907 | 55 |  |
-| CIRAD - Centre de coopération internationale en recherche agronomique pour le développement |  | 1 681 | 90 |  |  | 1 779 | 81 |  |  | 1 646 | 87 |  |
-| + |  | 1 713 | 109 |  |  | 1 703 | 100 |  |  | 1 663 | 80 |  |
-| IFREMER - Institut français de recherche pour l'exploitation de la mer |  | 1 288 | 258 |  |  | 1 332 | 230 |  |  | 1 245 | 233 |  |
-| + |  | 1 273 | 262 |  |  | 1 515 | 230 |  |  | 1 497 | 234 |  |
-| INRA - Institut national de la recherche agronomique |  | 8 826 | 1 079 |  |  | 10 004 | 898 |  |  | 8 707 | 1 152 |  |
-| + |  | 8 809 | 1 048 |  |  | 8 728 | 1 146 |  |  | 8 695 | 1 175 |  |
-| IRD - Institut de recherche pour le développement |  | 1 910 | 141 |  |  | 2 121 | 140 |  |  | 1 826 | 160 |  |
-| + |  | 1 904 | 139 |  |  | 1 911 | 176 |  |  | 1 854 | 150 |  |
-| IRSTEA - Institut national de recherche en sciences et technologies pour l'environnement et l'agriculture (ex-CEMAGREF) |  | 941 | 358 |  |  | 1 047 | 284 |  |  | 943 | 284 |  |
-| + |  | 1 001 | 291 |  |  | 1 038 | 244 |  |  | 962 | 291 |  |
-| Total ETP |  | 15 554 | 1 926 |  |  | 17 204 | 1 691 |  |  | 15 265 | 1 964 |  |
-| Total ETPT |  | 15 612 | 1 923 |  |  | 15 816 | 1 962 |  |  | 15 578 | 1 985 |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BRGM - Bureau de recherches géologiques et minières | ETP |  | 908 | 0 |  |  | 921 | 58 |  |  | 898 | 48 |  |
+| + | ETPT |  | 912 | 74 |  |  | 921 | 66 |  |  | 907 | 55 |  |
+| CIRAD - Centre de coopération internationale en recherche agronomique pour le développement | ETP |  | 1 681 | 90 |  |  | 1 779 | 81 |  |  | 1 646 | 87 |  |
+| + | ETPT |  | 1 713 | 109 |  |  | 1 703 | 100 |  |  | 1 663 | 80 |  |
+| IFREMER - Institut français de recherche pour l'exploitation de la mer | ETP |  | 1 288 | 258 |  |  | 1 332 | 230 |  |  | 1 245 | 233 |  |
+| + | ETPT |  | 1 273 | 262 |  |  | 1 515 | 230 |  |  | 1 497 | 234 |  |
+| INRA - Institut national de la recherche agronomique | ETP |  | 8 826 | 1 079 |  |  | 10 004 | 898 |  |  | 8 707 | 1 152 |  |
+| + | ETPT |  | 8 809 | 1 048 |  |  | 8 728 | 1 146 |  |  | 8 695 | 1 175 |  |
+| IRD - Institut de recherche pour le développement | ETP |  | 1 910 | 141 |  |  | 2 121 | 140 |  |  | 1 826 | 160 |  |
+| + | ETPT |  | 1 904 | 139 |  |  | 1 911 | 176 |  |  | 1 854 | 150 |  |
+| IRSTEA - Institut national de recherche en sciences et technologies pour l'environnement et l'agriculture (ex-CEMAGREF) | ETP |  | 941 | 358 |  |  | 1 047 | 284 |  |  | 943 | 284 |  |
+| + | ETPT |  | 1 001 | 291 |  |  | 1 038 | 244 |  |  | 962 | 291 |  |
+| Total ETP |  |  | 15 554 | 1 926 |  |  | 17 204 | 1 691 |  |  | 15 265 | 1 964 |  |
+| Total ETPT |  |  | 15 612 | 1 923 |  |  | 15 816 | 1 962 |  |  | 15 578 | 1 985 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
@@ -17956,20 +17956,19 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p492-t663 pages=492-493 -->
+<!-- tableau id=p492-t663 pages=492-493 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| IFP Energies nouvelles |  | 1 847 | 2 | 2 |  | 1 885 | 2 | 2 |  | 1 842 | 1 | 1 |
-| + |  | 1 847 | 2 | 2 |  | 1 891 | 2 | 2 |  | 1 842 | 1 | 1 |
-| IFSTTAR - Institut français des sciences et technologies des transports, de l’aménagement et des |  | 1 044 | 107 | 0 |  | 1 098 | 130 |  |  | 996 | 90 |  |
-| + |  | 1 066 | 110 | 0 |  | 1 098 | 130 | 2 |  | 1 008 | 94 |  |
-| réseaux |  |  |  |  |  |  |  |  |  |  |  |  |
-| IRSN - Institut de radioprotection et de sûreté nucléaire |  | 1 657 | 46 | 2 |  | 1 630 | 59 |  |  | 1 610 | 57 | 2 |
-| + |  | 1 654 | 45 | 2 |  | 1 648 | 61 | 2 |  | 1 620 | 51 | 2 |
-| Total ETP |  | 4 548 | 155 | 4 |  | 4 613 | 191 | 2 |  | 4 448 | 148 | 3 |
-| Total ETPT |  | 4 567 | 157 | 4 |  | 4 637 | 193 | 6 |  | 4 470 | 146 | 3 |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| IFP Energies nouvelles | ETP |  | 1 847 | 2 | 2 |  | 1 885 | 2 | 2 |  | 1 842 | 1 | 1 |
+| + | ETPT |  | 1 847 | 2 | 2 |  | 1 891 | 2 | 2 |  | 1 842 | 1 | 1 |
+| IFSTTAR - Institut français des sciences et technologies des transports, de l’aménagement et des réseaux | ETP |  | 1 044 | 107 | 0 |  | 1 098 | 130 |  |  | 996 | 90 |  |
+| + | ETPT |  | 1 066 | 110 | 0 |  | 1 098 | 130 | 2 |  | 1 008 | 94 |  |
+| IRSN - Institut de radioprotection et de sûreté nucléaire | ETP |  | 1 657 | 46 | 2 |  | 1 630 | 59 |  |  | 1 610 | 57 | 2 |
+| + | ETPT |  | 1 654 | 45 | 2 |  | 1 648 | 61 | 2 |  | 1 620 | 51 | 2 |
+| Total ETP |  |  | 4 548 | 155 | 4 |  | 4 613 | 191 | 2 |  | 4 448 | 148 | 3 |
+| Total ETPT |  |  | 4 567 | 157 | 4 |  | 4 637 | 193 | 6 |  | 4 470 | 146 | 3 |
 <!-- /tableau -->
 
 <!-- p. 493 -->
@@ -20607,21 +20606,21 @@ L’écart constaté entre la LFI 2014 et l’exécution 2014 s’explique notam
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p563-t654 pages=563-564 -->
+<!-- tableau id=p563-t654 pages=563-564 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ecoles des mines |  | 832 828 | 185 185 |  |  | 829 829 | 190 190 |  |  | 823 825 | 171 177 |  |
-| + | 952 |  |  |  | 985 |  |  |  | 951 |  |  |  |
-| GENES - Groupement des écoles nationales d’économie et statistique |  | 59 60 | 20 13 | 0 0 |  | 60 60 | 12 12 | 0 |  | 60 60 | 22 21 |  |
-| + | 250 |  |  |  | 282 |  |  |  | 242 |  |  |  |
-| Institut Mines-Télécom |  | 1 085 | 520 |  |  | 1 081 | 600 |  |  | 1 081 | 496 |  |
-| + |  | 1 084 | 508 |  |  | 1 083 | 600 |  |  | 1 059 | 490 |  |
-| SUPELEC - Ecole supérieure d'électricité |  | 299 | 55 |  |  | 298 | 84 |  |  | 314 | 68 |  |
-| + |  | 299 | 55 |  |  | 299 | 84 |  |  | 300 | 76 |  |
-| Total ETP Total ETPT |  | 2 275 2 271 | 780 761 | 0 0 |  | 2 268 2 271 | 886 886 | 0 |  | 2 278 2 244 | 757 764 |  |
-| + | 1 202 |  |  |  | 1 267 |  |  |  | 1 193 |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecoles des mines | ETP |  | 832 828 | 185 185 |  |  | 829 829 | 190 190 |  |  | 823 825 | 171 177 |  |
+| + | ETPT | 952 |  |  |  | 985 |  |  |  | 951 |  |  |  |
+| GENES - Groupement des écoles nationales d’économie et statistique | ETP |  | 59 60 | 20 13 | 0 0 |  | 60 60 | 12 12 | 0 |  | 60 60 | 22 21 |  |
+| + | ETPT | 250 |  |  |  | 282 |  |  |  | 242 |  |  |  |
+| Institut Mines-Télécom | ETP |  | 1 085 | 520 |  |  | 1 081 | 600 |  |  | 1 081 | 496 |  |
+| + | ETPT |  | 1 084 | 508 |  |  | 1 083 | 600 |  |  | 1 059 | 490 |  |
+| SUPELEC - Ecole supérieure d'électricité | ETP |  | 299 | 55 |  |  | 298 | 84 |  |  | 314 | 68 |  |
+| + | ETPT |  | 299 | 55 |  |  | 299 | 84 |  |  | 300 | 76 |  |
+| Total ETP Total ETPT | ETP |  | 2 275 2 271 | 780 761 | 0 0 |  | 2 268 2 271 | 886 886 | 0 |  | 2 278 2 244 | 757 764 |  |
+| + | ETPT | 1 202 |  |  |  | 1 267 |  |  |  | 1 193 |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 564 -->

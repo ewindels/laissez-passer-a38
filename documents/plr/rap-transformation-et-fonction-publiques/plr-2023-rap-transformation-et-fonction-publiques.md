@@ -4504,30 +4504,27 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p131-t151 pages=131 unite="(en milliers d'euros)" -->
+<!-- tableau id=p131-t151 pages=131 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Actions internationales et européennes | 1 197 | 1 447 | 1 405 | 0 | 0 | 0 | 0 | 2 644 | 2 602 |
-| + | 1 365 | 750 | 629 | 0 | 0 | 0 | 0 | 2 115 | 1 994 |
-| Formations continues | 3 648 | 2 651 | 2 574 | 0 | 0 | 0 | 0 | 6 299 | 6 222 |
-| + | 3 059 | 2 237 | 2 229 | 0 | 0 | 0 | 0 | 5 296 | 5 288 |
-| Formations des élèves de l'ENA en formation | 13 165 | 2 015 | 1 957 | 0 | 0 | 0 | 0 | 15 181 | 15 122 |
-| + | 12 140 | 1 723 | 1 769 | 0 | 0 | 3 | 3 | 13 866 | 13 912 |
-| initiale |  |  |  |  |  |  |  |  |  |
-| Préparation aux concours de | 8 367 | 1 059 | 1 028 | 0 | 0 | 0 | 0 | 9 427 | 9 396 |
-| + | 8 552 | 922 | 913 | 0 | 0 | 9 | 29 | 9 483 | 9 494 |
-| l'encadrement supérieur |  |  |  |  |  |  |  |  |  |
-| Recherche et publications | 1 696 | 1 183 | 1 149 | 0 | 0 | 0 | 0 | 2 879 | 2 845 |
-| + | 1 852 | 514 | 491 | 0 | 0 | 0 | 0 | 2 366 | 2 343 |
-| Recrutement des élèves de l'ENA (3 | 901 | 423 | 411 | 0 | 0 | 0 | 0 | 1 324 | 1 312 |
-| + | 802 | 346 | 345 | 0 | 0 | 0 | 0 | 1 148 | 1 147 |
-| concours) |  |  |  |  |  |  |  |  |  |
-| Support | 5 501 | 4 524 | 4 392 | 0 | 0 | 1 950 | 1 500 | 11 976 | 11 394 |
-| + | 5 725 | 4 382 | 4 199 | 0 | 0 | 1 121 | 1 948 | 11 228 | 11 872 |
-| Total | 34 476 | 13 303 | 12 915 | 0 | 0 | 1 950 | 1 500 | 49 729 | 48 892 |
-| + | 33 496 | 10 873 | 10 574 | 0 | 0 | 1 133 | 1 980 | 45 502 | 46 050 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Actions internationales et européennes | Budget initial | 1 197 | 1 447 | 1 405 | 0 | 0 | 0 | 0 | 2 644 | 2 602 |
+| + | Compte financier * | 1 365 | 750 | 629 | 0 | 0 | 0 | 0 | 2 115 | 1 994 |
+| Formations continues | Budget initial | 3 648 | 2 651 | 2 574 | 0 | 0 | 0 | 0 | 6 299 | 6 222 |
+| + | Compte financier * | 3 059 | 2 237 | 2 229 | 0 | 0 | 0 | 0 | 5 296 | 5 288 |
+| Formations des élèves de l'ENA en formation initiale | Budget initial | 13 165 | 2 015 | 1 957 | 0 | 0 | 0 | 0 | 15 181 | 15 122 |
+| + | Compte financier * | 12 140 | 1 723 | 1 769 | 0 | 0 | 3 | 3 | 13 866 | 13 912 |
+| Préparation aux concours de l'encadrement supérieur | Budget initial | 8 367 | 1 059 | 1 028 | 0 | 0 | 0 | 0 | 9 427 | 9 396 |
+| + | Compte financier * | 8 552 | 922 | 913 | 0 | 0 | 9 | 29 | 9 483 | 9 494 |
+| Recherche et publications | Budget initial | 1 696 | 1 183 | 1 149 | 0 | 0 | 0 | 0 | 2 879 | 2 845 |
+| + | Compte financier * | 1 852 | 514 | 491 | 0 | 0 | 0 | 0 | 2 366 | 2 343 |
+| Recrutement des élèves de l'ENA (3 concours) | Budget initial | 901 | 423 | 411 | 0 | 0 | 0 | 0 | 1 324 | 1 312 |
+| + | Compte financier * | 802 | 346 | 345 | 0 | 0 | 0 | 0 | 1 148 | 1 147 |
+| Support | Budget initial | 5 501 | 4 524 | 4 392 | 0 | 0 | 1 950 | 1 500 | 11 976 | 11 394 |
+| + | Compte financier * | 5 725 | 4 382 | 4 199 | 0 | 0 | 1 121 | 1 948 | 11 228 | 11 872 |
+| Total | Budget initial | 34 476 | 13 303 | 12 915 | 0 | 0 | 1 950 | 1 500 | 49 729 | 48 892 |
+| + | Compte financier * | 33 496 | 10 873 | 10 574 | 0 | 0 | 1 133 | 1 980 | 45 502 | 46 050 |
 
 * Soumis à l'approbation du conseil d'administration Équilibre financier
 <!-- /tableau -->
@@ -4753,19 +4750,19 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p136-t151 pages=136 unite="(en milliers d'euros)" -->
+<!-- tableau id=p136-t151 pages=136 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FORMATION | 478 | 1 655 | 1 655 | 0 | 0 | 0 | 0 | 2 133 | 2 133 |
-| CONTINUE | 493 | 1 591 | 1 607 | 0 | 0 | 0 | 0 | 2 084 | 2 100 |
-| FORMATION INITIALE | 30 622 | 4 702 | 3 889 | 0 | 0 | 0 | 0 | 35 324 | 34 512 |
-| + | 30 766 | 3 770 | 3 406 | 0 | 0 | 0 | 0 | 34 536 | 34 173 |
-| SOUTIEN | 9 505 | 2 301 | 2 200 | 0 | 0 | 2 390 | 2 284 | 14 196 | 13 989 |
-| + | 9 678 | 2 764 | 2 473 | 0 | 0 | 2 448 | 1 560 | 14 890 | 13 711 |
-| Total | 40 606 | 8 658 | 7 745 | 0 | 0 | 2 390 | 2 284 | 51 654 | 50 634 |
-| + | 40 937 | 8 125 | 7 486 | 0 | 0 | 2 448 | 1 560 | 51 511 | 49 983 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| FORMATION |  | 478 | 1 655 | 1 655 | 0 | 0 | 0 | 0 | 2 133 | 2 133 |
+| CONTINUE |  | 493 | 1 591 | 1 607 | 0 | 0 | 0 | 0 | 2 084 | 2 100 |
+| FORMATION INITIALE | Budget initial | 30 622 | 4 702 | 3 889 | 0 | 0 | 0 | 0 | 35 324 | 34 512 |
+| + | Compte financier * | 30 766 | 3 770 | 3 406 | 0 | 0 | 0 | 0 | 34 536 | 34 173 |
+| SOUTIEN | Budget initial | 9 505 | 2 301 | 2 200 | 0 | 0 | 2 390 | 2 284 | 14 196 | 13 989 |
+| + | Compte financier * | 9 678 | 2 764 | 2 473 | 0 | 0 | 2 448 | 1 560 | 14 890 | 13 711 |
+| Total | Budget initial | 40 606 | 8 658 | 7 745 | 0 | 0 | 2 390 | 2 284 | 51 654 | 50 634 |
+| + | Compte financier * | 40 937 | 8 125 | 7 486 | 0 | 0 | 2 448 | 1 560 | 51 511 | 49 983 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

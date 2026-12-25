@@ -1527,15 +1527,15 @@ Cette phase constitue un préalable indispensable pour aborder la mise en confor
 
 Les opérations de type AOT/LOA de la police nationale portent en 2008 sur la construction, l’exploitation, et la maintenance de 4 commissariats de la police nationale en France métropolitaine : Voiron (38), Meyzieu (69), Montereau (77) et Château-Thierry (02). Les contrats sont souscrits pour 20 années dont 20 mois de délais de conception et réalisation de l’ouvrage. Les 4 contrats prévoient le paiement d’un loyer dès la mise à disposition du bâtiment couvrant l’investissement, la maintenance et l’exploitation du bâtiment pendant la durée restante du contrat. Les bâtiments étant livrés en 2009, les dépenses de loyer sont dues à compter de 2009.
 
-<!-- tableau id=p050-t358 pages=50 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2007 | 2007 › Prévision | 2007 › Consommation | 2008 | 2008 › Prévision | 2008 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 0 | 0 |  | 34 | 34 |  | 0 | 65 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Fonctionnement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| Financement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
-| + |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+<!-- tableau id=p050-t358 pages=50 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2007 | 2007 › Prévision | 2007 › Consommation | 2008 | 2008 › Prévision | 2008 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement |  | 0 | 0 |  | 34 | 34 |  | 0 | 65 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Fonctionnement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| Financement | Autorisations d’engagement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
+| + | Crédits de paiement |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 51 -->

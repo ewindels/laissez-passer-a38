@@ -1454,16 +1454,14 @@ La construction du centre de conservation et de ressources du Musée des civilis
 
 Le projet du MuCEM relève de l’action 1 « Patrimoine monumental » pour sa partie monument historique et à l’action 3 « Patrimoine des musées de France », pour sa partie principale, dont le centre de conservation et de ressources.
 
-<!-- tableau id=p046-t623 pages=46 unite="(en millions d’euros)" -->
-|  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisations d’engagement |  |  |  |  |  |  |  |  |  |
-| › Crédits de paiement |  |  |  |  |  |  |  |  |  |
-| › Investissement |  |  | 34 |  | 1 | 0 |  | 1 | 1 |
-| › Fonctionnement |  |  |  |  | 1 | 0 |  | 1 | 1 |
-| + |  |  |  |  | 1 | 0 |  | 1 | 1 |
-| › Financement |  |  |  |  | 1 | 0 |  | 1 | 1 |
-| + |  |  |  |  | 1 | 0 |  | 1 | 1 |
+<!-- tableau id=p046-t623 pages=46 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement |  |  |  | 34 |  | 1 | 0 |  | 1 | 1 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  | 1 | 0 |  | 1 | 1 |
+| + | Crédits de paiement |  |  |  |  | 1 | 0 |  | 1 | 1 |
+| Financement | Autorisations d’engagement |  |  |  |  | 1 | 0 |  | 1 | 1 |
+| + | Crédits de paiement |  |  |  |  | 1 | 0 |  | 1 | 1 |
 <!-- /tableau -->
 
 En 2013, les dépenses ont été les suivantes :

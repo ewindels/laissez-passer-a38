@@ -304,17 +304,17 @@ Seul le premier indicateur est retenu au niveau de la mission.
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 303 – Immigration et asile | 1 496 060 666 | 1 496 460 666 |  | 1 496 460 666 | 1 324 534 853 |
-| + | 1 380 529 352 | 1 380 929 352 |  | 1 380 929 352 | 1 415 637 192 |
-| › Autres dépenses (Hors titre 2) | 1 496 060 666 | 1 496 460 666 |  | 1 496 460 666 | 1 324 534 853 |
-| + | 1 380 529 352 | 1 380 929 352 |  | 1 380 929 352 | 1 415 637 192 |
-| 104 – Intégration et accès à la nationalité française | 437 504 585 | 431 353 664 |  | 431 353 664 | 433 267 416 |
-| + | 437 565 916 | 431 414 995 |  | 431 414 995 | 433 328 747 |
-| › Autres dépenses (Hors titre 2) | 437 504 585 | 431 353 664 |  | 431 353 664 | 433 267 416 |
-| + | 437 565 916 | 431 414 995 |  | 431 414 995 | 433 328 747 |
+<!-- tableau id=p013-t249 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 303 – Immigration et asile | AE | 1 496 060 666 | 1 496 460 666 |  | 1 496 460 666 | 1 324 534 853 |
+| + | CP | 1 380 529 352 | 1 380 929 352 |  | 1 380 929 352 | 1 415 637 192 |
+| › Autres dépenses (Hors titre 2) | AE | 1 496 060 666 | 1 496 460 666 |  | 1 496 460 666 | 1 324 534 853 |
+| + | CP | 1 380 529 352 | 1 380 929 352 |  | 1 380 929 352 | 1 415 637 192 |
+| 104 – Intégration et accès à la nationalité française | AE | 437 504 585 | 431 353 664 |  | 431 353 664 | 433 267 416 |
+| + | CP | 437 565 916 | 431 414 995 |  | 431 414 995 | 433 328 747 |
+| › Autres dépenses (Hors titre 2) | AE | 437 504 585 | 431 353 664 |  | 431 353 664 | 433 267 416 |
+| + | CP | 437 565 916 | 431 414 995 |  | 431 414 995 | 433 328 747 |
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

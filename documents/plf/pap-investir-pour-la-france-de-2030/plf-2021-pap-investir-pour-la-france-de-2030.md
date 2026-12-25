@@ -335,27 +335,27 @@ Pour les années précédentes (exécution sur 2018 et 2019), la part des frais 
 
 ### IMPACT DES LOIS DE FINANCES RECTIFICATIVES
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 421 – Soutien des progrès de l'enseignement et de la recherche |  |  | -150 000 000 | -150 000 000 |  |
-| + | 435 000 000 | 417 000 000 |  | 417 000 000 | 380 000 000 |
-| › Autres dépenses (Hors titre 2) |  |  | -150 000 000 | -150 000 000 |  |
-| + | 435 000 000 | 417 000 000 |  | 417 000 000 | 380 000 000 |
-| 422 – Valorisation de la recherche | 620 325 000 | 620 325 000 |  | 620 325 000 | 660 000 000 |
-| › Autres dépenses (Hors titre 2) | 620 325 000 | 620 325 000 |  | 620 325 000 | 660 000 000 |
-| 423 – Accélération de la modernisation des entreprises |  |  | 150 000 000 | 150 000 000 |  |
-| + | 1 120 000 000 | 1 020 000 000 |  | 1 020 000 000 | 874 000 000 |
-| › Autres dépenses (Hors titre 2) |  |  | 150 000 000 | 150 000 000 |  |
-| + | 1 120 000 000 | 1 020 000 000 |  | 1 020 000 000 | 874 000 000 |
-| 424 – Financement des investissements stratégiques |  |  |  |  | 12 500 000 000 |
-| + |  |  |  |  | 1 500 000 000 |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 12 500 000 000 |
-| + |  |  |  |  | 1 500 000 000 |
-| 425 – Financement structurel des écosystèmes d'innovation |  |  |  |  | 4 062 500 000 |
-| + |  |  |  |  | 562 500 000 |
-| › Autres dépenses (Hors titre 2) |  |  |  |  | 4 062 500 000 |
-| + |  |  |  |  | 562 500 000 |
+<!-- tableau id=p013-t249 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 421 – Soutien des progrès de l'enseignement et de la recherche | AE |  |  | -150 000 000 | -150 000 000 |  |
+| + | CP | 435 000 000 | 417 000 000 |  | 417 000 000 | 380 000 000 |
+| › Autres dépenses (Hors titre 2) | AE |  |  | -150 000 000 | -150 000 000 |  |
+| + | CP | 435 000 000 | 417 000 000 |  | 417 000 000 | 380 000 000 |
+| 422 – Valorisation de la recherche |  | 620 325 000 | 620 325 000 |  | 620 325 000 | 660 000 000 |
+| › Autres dépenses (Hors titre 2) |  | 620 325 000 | 620 325 000 |  | 620 325 000 | 660 000 000 |
+| 423 – Accélération de la modernisation des entreprises | AE |  |  | 150 000 000 | 150 000 000 |  |
+| + | CP | 1 120 000 000 | 1 020 000 000 |  | 1 020 000 000 | 874 000 000 |
+| › Autres dépenses (Hors titre 2) | AE |  |  | 150 000 000 | 150 000 000 |  |
+| + | CP | 1 120 000 000 | 1 020 000 000 |  | 1 020 000 000 | 874 000 000 |
+| 424 – Financement des investissements stratégiques | AE |  |  |  |  | 12 500 000 000 |
+| + | CP |  |  |  |  | 1 500 000 000 |
+| › Autres dépenses (Hors titre 2) | AE |  |  |  |  | 12 500 000 000 |
+| + | CP |  |  |  |  | 1 500 000 000 |
+| 425 – Financement structurel des écosystèmes d'innovation | AE |  |  |  |  | 4 062 500 000 |
+| + | CP |  |  |  |  | 562 500 000 |
+| › Autres dépenses (Hors titre 2) | AE |  |  |  |  | 4 062 500 000 |
+| + | CP |  |  |  |  | 562 500 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->

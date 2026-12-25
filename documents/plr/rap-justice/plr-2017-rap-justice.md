@@ -2721,17 +2721,17 @@ L’action sociale de la mission Justice est entièrement financée par le progr
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
-<!-- tableau id=p076-t195 pages=76 -->
+<!-- tableau id=p076-t195 pages=76 lignes=AE|CP -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
-| AE CP | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 889 498 644 | 889 498 644 |  |  | 0 | 0 | 0 | 0 | 0 |
-| + | 0 |  | 0 |  | 6 280 303 | 4 316 487 | 16 666 306 | 16 914 708 | 685 673 702 |
-| Fonctionnement | 0 |  | 0 |  | 8 007 789 | 5 681 430 | 22 378 551 | 24 531 633 | 885 401 594 |
-| + | 0 |  | 0 |  | 8 007 189 | 3 476 854 | 22 378 551 | 24 531 633 | 885 401 594 |
-| Financement | 0 |  | 0 |  | 12 724 460 | 8 766 502 | 33 925 371 | 33 774 743 | 568 227 533 |
-| + | 0 |  | 0 |  | 12 724 460 | 8 766 502 | 33 925 371 | 33 774 743 | 568 227 533 |
+|  |  | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 889 498 644 | 889 498 644 |  |  | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 |  | 0 |  | 6 280 303 | 4 316 487 | 16 666 306 | 16 914 708 | 685 673 702 |
+| Fonctionnement | AE | 0 |  | 0 |  | 8 007 789 | 5 681 430 | 22 378 551 | 24 531 633 | 885 401 594 |
+| + | CP | 0 |  | 0 |  | 8 007 189 | 3 476 854 | 22 378 551 | 24 531 633 | 885 401 594 |
+| Financement | AE | 0 |  | 0 |  | 12 724 460 | 8 766 502 | 33 925 371 | 33 774 743 | 568 227 533 |
+| + | CP | 0 |  | 0 |  | 12 724 460 | 8 766 502 | 33 925 371 | 33 774 743 | 568 227 533 |
 <!-- /tableau -->
 
 La construction du nouveau palais de justice de Paris répond, d’une part, à l’éclatement actuel des services du tribunal de grande instance de Paris, dispersé sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Le bâtiment du futur Tribunal de justice de Paris accueillera le tribunal de grande instance de Paris, le service du procureur financier à compétence nationale, le tribunal de police, les tribunaux d’instance parisiens, le tribunal des affaires de sécurité sociale.
@@ -2747,17 +2747,17 @@ Dans le cadre du contrat de partenariat relatif au tribunal de Paris, des modifi
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-<!-- tableau id=p077-t186 pages=77 -->
+<!-- tableau id=p077-t186 pages=77 lignes=AE|CP -->
 La construction du palais de justice de Caen permet de reloger le tribunal de grande instance et le tribunal d’instance dans un bâtiment sur le site de la presqu’île à Caen.
 
-| AE CP | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 40 047 630 | 40 047 630 | 0 | -152 387 | 0 | -152 387 | 0 | 0 |  |
-| + | 222 872 | 228 872 | 597 163 | 597 163 | 631 660 | 631 660 | 668 150 | 706 748 | 33 163 745 |
-| Fonctionnement | 433 615 |  | 1 377 043 |  | 1 395 117 | 1 083 968 | 1 430 839 | 1 467 605 | 45 865 336 |
-| + | 433 615 |  | 1 377 043 |  | 1 395 117 | 1 083 968 | 1 430 839 | 1 467 605 | 45 865 336 |
-| Financement | 762 208 | 762 208 | 2 010 403 | 2 010 403 | 1 975 905 | 1 975 905 | 1 939 415 | 1 900 818 | 25 825 175 |
-| + | 762 208 | 762 208 | 2 010 403 | 2 010 403 | 1 975 905 | 1 975 905 | 1 939 415 | 1 900 818 | 25 825 175 |
+|  |  | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 40 047 630 | 40 047 630 | 0 | -152 387 | 0 | -152 387 | 0 | 0 |  |
+| + | CP | 222 872 | 228 872 | 597 163 | 597 163 | 631 660 | 631 660 | 668 150 | 706 748 | 33 163 745 |
+| Fonctionnement | AE | 433 615 |  | 1 377 043 |  | 1 395 117 | 1 083 968 | 1 430 839 | 1 467 605 | 45 865 336 |
+| + | CP | 433 615 |  | 1 377 043 |  | 1 395 117 | 1 083 968 | 1 430 839 | 1 467 605 | 45 865 336 |
+| Financement | AE | 762 208 | 762 208 | 2 010 403 | 2 010 403 | 1 975 905 | 1 975 905 | 1 939 415 | 1 900 818 | 25 825 175 |
+| + | CP | 762 208 | 762 208 | 2 010 403 | 2 010 403 | 1 975 905 | 1 975 905 | 1 939 415 | 1 900 818 | 25 825 175 |
 <!-- /tableau -->
 
 À la signature du contrat de partenariat public privé intervenue le 18 décembre 2012, la somme de 43,1 M€ d’AE a été engagée. À la suite de la fixation contractuelle des taux du contrat de partenariat, intervenue le 21 janvier 2014, un retrait de 3,0 M€ d’AE a été effectué, ramenant la somme des autorisations d’engagement du contrat de partenariat à 40,1 M€. La prise de possession du bâtiment est intervenue comme prévu le 16 juillet 2015 et les premiers loyers ont été réglés en 2015. Une partie des AE (4,0 M€), correspondant aux indemnités de dédit prévues dans le contrat, bien que restant actuellement engagée, est retraitée annuellement et ne fera donc pas, en principe, l’objet d’une couverture en CP (cf. la partie « suivi des crédits de paiement associés à la consommation des autorisations d’engagements (hors titre 2) »). En 2017, 0,15 M€ (même montant que 2016) d’AE ont ainsi été désengagées, correspondant aux écarts constatés entre la prévision et la consommation en AE en 2016 et en 2017.

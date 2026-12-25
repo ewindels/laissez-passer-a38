@@ -10718,23 +10718,23 @@ Par ailleurs, 1 M€ a été exécuté en dotation en fonds propres (catégorie 
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p284-t646 pages=284-285 -->
+<!-- tableau id=p284-t646 pages=284-285 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CEREQ - Centre d'Etudes et de Recherches sur les Qualifications |  | 102 103 | 2 1 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  | 0 | 111 | 4 |  |  | 104 | 3 |  |
-| CIEP - Centre international d'études pédagogiques |  | 225 227 |  |  |  |  |  |  |  |  |  |  |
-| + | 4 |  |  |  | 4 | 229 | 5 |  | 5 | 228 | 0 |  |
-| CNED - Centre national d'enseignement à distance |  | 1 670 1 650 | 1 1 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 1 072 | 25 |  |  | 953 | 8 |  |
-| ONISEP - Office national d'information sur les enseignements et les professions |  | 478 486 | 0 0 | 0 0 |  |  |  |  |  |  |  |  |
-| + | 9 |  |  |  | 14 | 500 | 1 |  | 9 | 478 | 8 | 8 |
-| Réseau Canopé (ex-SCEREN) |  | 1 508 1 465 | 87 63 | 46 42 |  |  |  |  |  |  |  |  |
-|  | 4 |  |  |  | 0 | 1 596 | 63 | 36 |  | 1 456 | 48 | 48 |
-| Total ETP Total ETPT |  | 3 983 3 931 | 90 65 | 46 42 |  |  |  |  |  |  |  |  |
-|  | 17 |  |  |  | 18 | 3 508 | 98 | 36 | 14 | 3 219 | 67 | 56 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CEREQ - Centre d'Etudes et de Recherches sur les Qualifications | ETP |  | 102 103 | 2 1 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  | 0 | 111 | 4 |  |  | 104 | 3 |  |
+| CIEP - Centre international d'études pédagogiques | ETP |  | 225 227 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT | 4 |  |  |  | 4 | 229 | 5 |  | 5 | 228 | 0 |  |
+| CNED - Centre national d'enseignement à distance | ETP |  | 1 670 1 650 | 1 1 |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 1 072 | 25 |  |  | 953 | 8 |  |
+| ONISEP - Office national d'information sur les enseignements et les professions | ETP |  | 478 486 | 0 0 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 9 |  |  |  | 14 | 500 | 1 |  | 9 | 478 | 8 | 8 |
+| Réseau Canopé (ex-SCEREN) | ETP |  | 1 508 1 465 | 87 63 | 46 42 |  |  |  |  |  |  |  |  |
+| + | ETPT | 4 |  |  |  | 0 | 1 596 | 63 | 36 |  | 1 456 | 48 | 48 |
+| Total ETP Total ETPT | ETP |  | 3 983 3 931 | 90 65 | 46 42 |  |  |  |  |  |  |  |  |
+| + | ETPT | 17 |  |  |  | 18 | 3 508 | 98 | 36 | 14 | 3 219 | 67 | 56 |
 <!-- /tableau -->
 
 <!-- p. 285 -->

@@ -969,53 +969,53 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p029-t250 pages=29 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 203 – Infrastructures et services de transports | 3 840 845 046 | 4 140 845 046 |  | 4 140 845 046 | 4 349 509 150 |
-| + | 4 072 626 282 | 4 372 626 282 |  | 4 372 626 282 | 4 386 472 428 |
-| › Autres dépenses (Hors titre 2) | 3 840 845 046 | 4 140 845 046 |  | 4 140 845 046 | 4 349 509 150 |
-| + | 4 072 626 282 | 4 372 626 282 |  | 4 372 626 282 | 4 386 472 428 |
-| 205 – Affaires maritimes, pêche et aquaculture | 246 868 104 | 246 868 104 |  | 246 868 104 | 300 833 004 |
-| + | 240 870 203 | 240 870 203 |  | 240 870 203 | 274 535 103 |
-| › Autres dépenses (Hors titre 2) | 246 868 104 | 246 868 104 |  | 246 868 104 | 300 833 004 |
-| + | 240 870 203 | 240 870 203 |  | 240 870 203 | 274 535 103 |
-| 113 – Paysages, eau et biodiversité | 274 491 700 | 274 491 700 |  | 274 491 700 | 577 954 847 |
-| + | 274 509 468 | 274 509 468 |  | 274 509 468 | 511 972 615 |
-| › Autres dépenses (Hors titre 2) | 274 491 700 | 274 491 700 |  | 274 491 700 | 577 954 847 |
-| + | 274 509 468 | 274 509 468 |  | 274 509 468 | 511 972 615 |
-| 159 – Expertise, information géographique et météorologie | 497 754 720 | 499 754 720 |  | 499 754 720 | 516 429 593 |
-| + | 497 754 720 | 499 754 720 |  | 499 754 720 | 516 429 593 |
-| › Autres dépenses (Hors titre 2) | 497 754 720 | 499 754 720 |  | 499 754 720 | 516 429 593 |
-| + | 497 754 720 | 499 754 720 |  | 499 754 720 | 516 429 593 |
-| 181 – Prévention des risques | 1 141 512 356 | 1 141 512 356 |  | 1 141 512 356 | 1 326 595 490 |
-| + | 1 143 150 567 | 1 143 150 567 |  | 1 143 150 567 | 1 328 233 701 |
-| › Dépenses de personnel (Titre 2) | 53 788 876 | 53 788 876 |  | 53 788 876 | 57 036 316 |
-| + | 53 788 876 | 53 788 876 |  | 53 788 876 | 57 036 316 |
-| › Autres dépenses (Hors titre 2) | 1 087 723 480 | 1 087 723 480 |  | 1 087 723 480 | 1 269 559 174 |
-| + | 1 089 361 691 | 1 089 361 691 |  | 1 089 361 691 | 1 271 197 385 |
-| 174 – Énergie, climat et après-mines | 5 089 714 104 | 5 792 914 104 |  | 5 792 914 104 | 5 630 177 062 |
-| + | 4 860 560 390 | 5 563 760 390 |  | 5 563 760 390 | 4 888 154 925 |
-| › Autres dépenses (Hors titre 2) | 5 089 714 104 | 5 792 914 104 |  | 5 792 914 104 | 5 630 177 062 |
-| + | 4 860 560 390 | 5 563 760 390 |  | 5 563 760 390 | 4 888 154 925 |
-| 345 – Service public de l'énergie | 12 000 000 000 | 21 000 000 000 |  | 21 000 000 000 | 6 155 000 000 |
-| + | 12 000 000 000 | 21 000 000 000 |  | 21 000 000 000 | 5 500 000 000 |
-| › Autres dépenses (Hors titre 2) | 12 000 000 000 | 21 000 000 000 |  | 21 000 000 000 | 6 155 000 000 |
-| + | 12 000 000 000 | 21 000 000 000 |  | 21 000 000 000 | 5 500 000 000 |
-| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | 3 004 461 746 | 2 978 265 740 |  | 2 978 265 740 | 3 107 950 160 |
-| + | 3 021 608 875 | 2 995 412 869 |  | 2 995 412 869 | 3 100 067 951 |
-| › Dépenses de personnel (Titre 2) | 2 784 289 006 | 2 758 093 000 |  | 2 758 093 000 | 2 835 517 595 |
-| + | 2 784 289 006 | 2 758 093 000 |  | 2 758 093 000 | 2 835 517 595 |
-| › Autres dépenses (Hors titre 2) | 220 172 740 | 220 172 740 |  | 220 172 740 | 272 432 565 |
-| + | 237 319 869 | 237 319 869 |  | 237 319 869 | 264 550 356 |
-| 355 – Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) | 900 000 000 |  |  |  |  |
-| + | 900 000 000 |  |  |  |  |
-| › Autres dépenses (Hors titre 2) | 900 000 000 |  |  |  |  |
-| + | 900 000 000 |  |  |  |  |
-| 380 – Fonds d'accélération de la transition écologique dans les territoires | 1 500 000 000 | 2 000 000 000 |  | 2 000 000 000 | 2 500 000 000 |
-| + | 375 000 000 | 500 000 000 |  | 500 000 000 | 1 125 000 000 |
-| › Autres dépenses (Hors titre 2) | 1 500 000 000 | 2 000 000 000 |  | 2 000 000 000 | 2 500 000 000 |
-| + | 375 000 000 | 500 000 000 |  | 500 000 000 | 1 125 000 000 |
+<!-- tableau id=p029-t250 pages=29 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 203 – Infrastructures et services de transports | AE | 3 840 845 046 | 4 140 845 046 |  | 4 140 845 046 | 4 349 509 150 |
+| + | CP | 4 072 626 282 | 4 372 626 282 |  | 4 372 626 282 | 4 386 472 428 |
+| › Autres dépenses (Hors titre 2) | AE | 3 840 845 046 | 4 140 845 046 |  | 4 140 845 046 | 4 349 509 150 |
+| + | CP | 4 072 626 282 | 4 372 626 282 |  | 4 372 626 282 | 4 386 472 428 |
+| 205 – Affaires maritimes, pêche et aquaculture | AE | 246 868 104 | 246 868 104 |  | 246 868 104 | 300 833 004 |
+| + | CP | 240 870 203 | 240 870 203 |  | 240 870 203 | 274 535 103 |
+| › Autres dépenses (Hors titre 2) | AE | 246 868 104 | 246 868 104 |  | 246 868 104 | 300 833 004 |
+| + | CP | 240 870 203 | 240 870 203 |  | 240 870 203 | 274 535 103 |
+| 113 – Paysages, eau et biodiversité | AE | 274 491 700 | 274 491 700 |  | 274 491 700 | 577 954 847 |
+| + | CP | 274 509 468 | 274 509 468 |  | 274 509 468 | 511 972 615 |
+| › Autres dépenses (Hors titre 2) | AE | 274 491 700 | 274 491 700 |  | 274 491 700 | 577 954 847 |
+| + | CP | 274 509 468 | 274 509 468 |  | 274 509 468 | 511 972 615 |
+| 159 – Expertise, information géographique et météorologie | AE | 497 754 720 | 499 754 720 |  | 499 754 720 | 516 429 593 |
+| + | CP | 497 754 720 | 499 754 720 |  | 499 754 720 | 516 429 593 |
+| › Autres dépenses (Hors titre 2) | AE | 497 754 720 | 499 754 720 |  | 499 754 720 | 516 429 593 |
+| + | CP | 497 754 720 | 499 754 720 |  | 499 754 720 | 516 429 593 |
+| 181 – Prévention des risques | AE | 1 141 512 356 | 1 141 512 356 |  | 1 141 512 356 | 1 326 595 490 |
+| + | CP | 1 143 150 567 | 1 143 150 567 |  | 1 143 150 567 | 1 328 233 701 |
+| › Dépenses de personnel (Titre 2) | AE | 53 788 876 | 53 788 876 |  | 53 788 876 | 57 036 316 |
+| + | CP | 53 788 876 | 53 788 876 |  | 53 788 876 | 57 036 316 |
+| › Autres dépenses (Hors titre 2) | AE | 1 087 723 480 | 1 087 723 480 |  | 1 087 723 480 | 1 269 559 174 |
+| + | CP | 1 089 361 691 | 1 089 361 691 |  | 1 089 361 691 | 1 271 197 385 |
+| 174 – Énergie, climat et après-mines | AE | 5 089 714 104 | 5 792 914 104 |  | 5 792 914 104 | 5 630 177 062 |
+| + | CP | 4 860 560 390 | 5 563 760 390 |  | 5 563 760 390 | 4 888 154 925 |
+| › Autres dépenses (Hors titre 2) | AE | 5 089 714 104 | 5 792 914 104 |  | 5 792 914 104 | 5 630 177 062 |
+| + | CP | 4 860 560 390 | 5 563 760 390 |  | 5 563 760 390 | 4 888 154 925 |
+| 345 – Service public de l'énergie | AE | 12 000 000 000 | 21 000 000 000 |  | 21 000 000 000 | 6 155 000 000 |
+| + | CP | 12 000 000 000 | 21 000 000 000 |  | 21 000 000 000 | 5 500 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 12 000 000 000 | 21 000 000 000 |  | 21 000 000 000 | 6 155 000 000 |
+| + | CP | 12 000 000 000 | 21 000 000 000 |  | 21 000 000 000 | 5 500 000 000 |
+| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | AE | 3 004 461 746 | 2 978 265 740 |  | 2 978 265 740 | 3 107 950 160 |
+| + | CP | 3 021 608 875 | 2 995 412 869 |  | 2 995 412 869 | 3 100 067 951 |
+| › Dépenses de personnel (Titre 2) | AE | 2 784 289 006 | 2 758 093 000 |  | 2 758 093 000 | 2 835 517 595 |
+| + | CP | 2 784 289 006 | 2 758 093 000 |  | 2 758 093 000 | 2 835 517 595 |
+| › Autres dépenses (Hors titre 2) | AE | 220 172 740 | 220 172 740 |  | 220 172 740 | 272 432 565 |
+| + | CP | 237 319 869 | 237 319 869 |  | 237 319 869 | 264 550 356 |
+| 355 – Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) | AE | 900 000 000 |  |  |  |  |
+| + | CP | 900 000 000 |  |  |  |  |
+| › Autres dépenses (Hors titre 2) | AE | 900 000 000 |  |  |  |  |
+| + | CP | 900 000 000 |  |  |  |  |
+| 380 – Fonds d'accélération de la transition écologique dans les territoires | AE | 1 500 000 000 | 2 000 000 000 |  | 2 000 000 000 | 2 500 000 000 |
+| + | CP | 375 000 000 | 500 000 000 |  | 500 000 000 | 1 125 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 1 500 000 000 | 2 000 000 000 |  | 2 000 000 000 | 2 500 000 000 |
+| + | CP | 375 000 000 | 500 000 000 |  | 500 000 000 | 1 125 000 000 |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -2429,15 +2429,15 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 
 · faciliter l’exercice des missions de service public par l’exploitant.
 
-<!-- tableau id=p069-t454 pages=69 unite="(en millions d’euros)" -->
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 247,01 | 0,00 | 51,29 | 3,00 | 0,00 | 0,00 | 301,30 |
-| + | 33,58 | 5,27 | 58,95 | 7,84 | 4,72 | 160,99 | 271,35 |
-| Fonctionnement | 28,80 | 9,28 | 10,02 | 12,53 | 13,60 | 326,70 | 400,93 |
-| + | 28,80 | 9,28 | 10,02 | 12,53 | 13,60 | 326,70 | 400,93 |
-| Financement | 43,00 | 12,72 | 12,37 | 11,32 | 10,78 | 136,25 | 226,44 |
-| + | 43,00 | 12,72 | 12,37 | 11,32 | 10,78 | 136,25 | 226,44 |
+<!-- tableau id=p069-t454 pages=69 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 247,01 | 0,00 | 51,29 | 3,00 | 0,00 | 0,00 | 301,30 |
+| + | CP | 33,58 | 5,27 | 58,95 | 7,84 | 4,72 | 160,99 | 271,35 |
+| Fonctionnement | AE | 28,80 | 9,28 | 10,02 | 12,53 | 13,60 | 326,70 | 400,93 |
+| + | CP | 28,80 | 9,28 | 10,02 | 12,53 | 13,60 | 326,70 | 400,93 |
+| Financement | AE | 43,00 | 12,72 | 12,37 | 11,32 | 10,78 | 136,25 | 226,44 |
+| + | CP | 43,00 | 12,72 | 12,37 | 11,32 | 10,78 | 136,25 | 226,44 |
 <!-- /tableau -->
 
 L’échéancier ci-dessus a été mis à jour en tenant compte de l’évolution des indices.
@@ -2500,15 +2500,15 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qu
 
 L’atteinte des performances par le futur titulaire s’apprécie par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
-<!-- tableau id=p071-t385 pages=71 unite="(en millions d’euros)" -->
-| AE CP | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 216,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 216,00 |
-| + | 70,30 | 6,20 | 7,30 | 7,80 | 6,20 | 117,00 | 214,80 |
-| Fonctionnement | 88,10 | 11,11 | 11,50 | 12,50 | 13,90 | 276,70 | 413,81 |
-| + | 88,10 | 11,11 | 11,50 | 12,50 | 13,90 | 276,70 | 413,81 |
-| Financement | 83,20 | 8,00 | 7,20 | 5,80 | 6,50 | 66,80 | 177,50 |
-| + | 83,20 | 8,00 | 7,20 | 5,80 | 6,50 | 66,80 | 177,50 |
+<!-- tableau id=p071-t385 pages=71 unite="(en millions d’euros)" lignes=AE|CP -->
+|  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 216,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 216,00 |
+| + | CP | 70,30 | 6,20 | 7,30 | 7,80 | 6,20 | 117,00 | 214,80 |
+| Fonctionnement | AE | 88,10 | 11,11 | 11,50 | 12,50 | 13,90 | 276,70 | 413,81 |
+| + | CP | 88,10 | 11,11 | 11,50 | 12,50 | 13,90 | 276,70 | 413,81 |
+| Financement | AE | 83,20 | 8,00 | 7,20 | 5,80 | 6,50 | 66,80 | 177,50 |
+| + | CP | 83,20 | 8,00 | 7,20 | 5,80 | 6,50 | 66,80 | 177,50 |
 <!-- /tableau -->
 
 L’échéancier AE/CP est issu de la prise en compte des points suivants :

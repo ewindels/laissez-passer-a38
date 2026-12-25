@@ -2351,17 +2351,17 @@ L’action sociale de la mission Justice est entièrement financée par le progr
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
-<!-- tableau id=p062-t685 pages=62 unite="(en millions d’euros)" -->
+<!-- tableau id=p062-t685 pages=62 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 889,5 | 0 | 0 | 0 | 0 | 0 | 889,5 |
-| + | 0 | 0 | 6,3 | 16,7 | 16,9 | 685,7 | 725,5 |
-| Fonctionnement | 0 | 0 | 8 | 24,3 | 25 | 902,1 | 959,4 |
-| + | 0 | 0 | 8 | 24,3 | 25 | 902,1 | 959,4 |
-| Financement | 0 | 0 | 12,7 | 34 | 33,8 | 562,3 | 642,8 |
-| + | 0 | 0 | 12,7 | 34 | 33,8 | 562,3 | 642,8 |
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 889,5 | 0 | 0 | 0 | 0 | 0 | 889,5 |
+| + | Crédits de paiement | 0 | 0 | 6,3 | 16,7 | 16,9 | 685,7 | 725,5 |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 8 | 24,3 | 25 | 902,1 | 959,4 |
+| + | Crédits de paiement | 0 | 0 | 8 | 24,3 | 25 | 902,1 | 959,4 |
+| Financement | Autorisations d’engagement | 0 | 0 | 12,7 | 34 | 33,8 | 562,3 | 642,8 |
+| + | Crédits de paiement | 0 | 0 | 12,7 | 34 | 33,8 | 562,3 | 642,8 |
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -2375,17 +2375,17 @@ S’agissant des coûts de fonctionnement et financement, l’échéancier de r�
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-<!-- tableau id=p063-t299 pages=63 unite="(en millions d’euros)" -->
+<!-- tableau id=p063-t299 pages=63 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 40 | 0 | 0 | 0 | 0 |  | 40 |
-| + | 0,2 | 0,6 | 0,6 | 0,7 | 0,7 | 33,2 | 36 |
-| Fonctionnement | 0,4 | 1,4 | 1,4 | 1,4 | 1,5 | 45,9 | 52 |
-| + | 0,4 | 1,4 | 1,4 | 1,4 | 1,5 | 45,9 | 52 |
-| Financement | 0,8 | 2 | 2 | 1,9 | 1,9 | 25,8 | 34,4 |
-| + | 0,8 | 2 | 2 | 1,9 | 1,9 | 25,8 | 34,4 |
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 40 | 0 | 0 | 0 | 0 |  | 40 |
+| + | Crédits de paiement | 0,2 | 0,6 | 0,6 | 0,7 | 0,7 | 33,2 | 36 |
+| Fonctionnement | Autorisations d’engagement | 0,4 | 1,4 | 1,4 | 1,4 | 1,5 | 45,9 | 52 |
+| + | Crédits de paiement | 0,4 | 1,4 | 1,4 | 1,4 | 1,5 | 45,9 | 52 |
+| Financement | Autorisations d’engagement | 0,8 | 2 | 2 | 1,9 | 1,9 | 25,8 | 34,4 |
+| + | Crédits de paiement | 0,8 | 2 | 2 | 1,9 | 1,9 | 25,8 | 34,4 |
 <!-- /tableau -->
 
 Construit sur la presqu’île de Caen, le nouveau palais de justice de Caen regroupe le tribunal de grande instance et le tribunal d’instance. Le scénario d’une construction neuve s’était révélé moins coûteux que celui d’une réhabilitation du palais Fontettte, bâtiment du 18e siècle qui abritait jusqu’alors le tribunal d’instance.
@@ -8586,17 +8586,17 @@ Coût détaillé par nature (en millions d’euros)
 
 ### CONTRAT DE PARTENARIAT / CONTRAT DE CRÉDIT-BAIL : MILLENAIRE – SITE OLYMPE DE GOUGES
 
-<!-- tableau id=p237-t296 pages=237 unite="(en millions d’euros)" -->
+<!-- tableau id=p237-t296 pages=237 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / CONTRAT DE CRÉDIT-BAIL : MILLENAIRE – SITE OLYMPE DE GOUGES
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| Fonctionnement | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| Financement | 207,9 | 0 |  |  | 0 | 7,7 | 215,6 |
-| + | 0 | 8,1 | 12,3 | 12,5 | 12,7 | 170 | 215,6 |
+|  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| Fonctionnement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| Financement | Autorisations d’engagement | 207,9 | 0 |  |  | 0 | 7,7 | 215,6 |
+| + | Crédits de paiement | 0 | 8,1 | 12,3 | 12,5 | 12,7 | 170 | 215,6 |
 <!-- /tableau -->
 
 Le ministère a acquis sous la forme de crédit-bail en avril 2015, un nouveau bâtiment « Olympe de Gouges » dans le parc du Millénaire dans des conditions économiques favorables.

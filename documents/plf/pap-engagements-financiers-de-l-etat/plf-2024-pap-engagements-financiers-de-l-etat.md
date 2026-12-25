@@ -395,33 +395,33 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
-<!-- tableau id=p016-t250 pages=16 -->
-| Programme ou type de dépense AE CP | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | 50 825 000 000 | 50 825 000 000 |  | 50 825 000 000 | 51 375 000 000 |
-| + | 50 825 000 000 | 50 825 000 000 |  | 50 825 000 000 | 51 375 000 000 |
-| › Autres dépenses (Hors titre 2) | 50 825 000 000 | 50 825 000 000 |  | 50 825 000 000 | 51 375 000 000 |
-| + | 50 825 000 000 | 50 825 000 000 |  | 50 825 000 000 | 51 375 000 000 |
-| 114 – Appels en garantie de l'État (crédits évaluatifs) | 2 482 736 463 | 2 582 736 463 |  | 2 582 736 463 | 1 902 436 463 |
-| + | 2 482 736 463 | 2 582 736 463 |  | 2 582 736 463 | 1 902 436 463 |
-| › Autres dépenses (Hors titre 2) | 2 482 736 463 | 2 582 736 463 |  | 2 582 736 463 | 1 902 436 463 |
-| + | 2 482 736 463 | 2 582 736 463 |  | 2 582 736 463 | 1 902 436 463 |
-| 145 – Épargne | 59 210 034 | 59 210 034 |  | 59 210 034 | 71 066 322 |
-| + | 59 210 034 | 59 210 034 |  | 59 210 034 | 71 066 322 |
-| › Autres dépenses (Hors titre 2) | 59 210 034 | 59 210 034 |  | 59 210 034 | 71 066 322 |
-| + | 59 210 034 | 59 210 034 |  | 59 210 034 | 71 066 322 |
-| 355 – Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) |  | 900 000 000 |  | 900 000 000 | 807 000 000 |
-| + |  | 900 000 000 |  | 900 000 000 | 807 000 000 |
-| › Autres dépenses (Hors titre 2) |  | 900 000 000 |  | 900 000 000 | 807 000 000 |
-| + |  | 900 000 000 |  | 900 000 000 | 807 000 000 |
-| 336 – Dotation du Mécanisme européen de stabilité | 50 000 000 | 50 000 000 |  | 50 000 000 |  |
-| + | 50 000 000 | 50 000 000 |  | 50 000 000 |  |
-| › Autres dépenses (Hors titre 2) | 50 000 000 | 50 000 000 |  | 50 000 000 |  |
-| + | 50 000 000 | 50 000 000 |  | 50 000 000 |  |
-| 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 185 850 311 | 185 850 311 |  | 185 850 311 | 187 669 310 |
-| › Autres dépenses (Hors titre 2) | 185 850 311 | 185 850 311 |  | 185 850 311 | 187 669 310 |
-| 369 – Amortissement de la dette de l'État liée à la covid-19 | 6 586 486 312 | 6 586 486 312 |  | 6 586 486 312 | 6 474 951 599 |
-| › Autres dépenses (Hors titre 2) | 6 586 486 312 | 6 586 486 312 |  | 6 586 486 312 | 6 474 951 599 |
+<!-- tableau id=p016-t250 pages=16 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2023 › PLF | 2023 › LFI | 2023 › LFR | 2023 › LFI + LFR | 2024 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | AE | 50 825 000 000 | 50 825 000 000 |  | 50 825 000 000 | 51 375 000 000 |
+| + | CP | 50 825 000 000 | 50 825 000 000 |  | 50 825 000 000 | 51 375 000 000 |
+| › Autres dépenses (Hors titre 2) | AE | 50 825 000 000 | 50 825 000 000 |  | 50 825 000 000 | 51 375 000 000 |
+| + | CP | 50 825 000 000 | 50 825 000 000 |  | 50 825 000 000 | 51 375 000 000 |
+| 114 – Appels en garantie de l'État (crédits évaluatifs) | AE | 2 482 736 463 | 2 582 736 463 |  | 2 582 736 463 | 1 902 436 463 |
+| + | CP | 2 482 736 463 | 2 582 736 463 |  | 2 582 736 463 | 1 902 436 463 |
+| › Autres dépenses (Hors titre 2) | AE | 2 482 736 463 | 2 582 736 463 |  | 2 582 736 463 | 1 902 436 463 |
+| + | CP | 2 482 736 463 | 2 582 736 463 |  | 2 582 736 463 | 1 902 436 463 |
+| 145 – Épargne | AE | 59 210 034 | 59 210 034 |  | 59 210 034 | 71 066 322 |
+| + | CP | 59 210 034 | 59 210 034 |  | 59 210 034 | 71 066 322 |
+| › Autres dépenses (Hors titre 2) | AE | 59 210 034 | 59 210 034 |  | 59 210 034 | 71 066 322 |
+| + | CP | 59 210 034 | 59 210 034 |  | 59 210 034 | 71 066 322 |
+| 355 – Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) | AE |  | 900 000 000 |  | 900 000 000 | 807 000 000 |
+| + | CP |  | 900 000 000 |  | 900 000 000 | 807 000 000 |
+| › Autres dépenses (Hors titre 2) | AE |  | 900 000 000 |  | 900 000 000 | 807 000 000 |
+| + | CP |  | 900 000 000 |  | 900 000 000 | 807 000 000 |
+| 336 – Dotation du Mécanisme européen de stabilité | AE | 50 000 000 | 50 000 000 |  | 50 000 000 |  |
+| + | CP | 50 000 000 | 50 000 000 |  | 50 000 000 |  |
+| › Autres dépenses (Hors titre 2) | AE | 50 000 000 | 50 000 000 |  | 50 000 000 |  |
+| + | CP | 50 000 000 | 50 000 000 |  | 50 000 000 |  |
+| 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque |  | 185 850 311 | 185 850 311 |  | 185 850 311 | 187 669 310 |
+| › Autres dépenses (Hors titre 2) |  | 185 850 311 | 185 850 311 |  | 185 850 311 | 187 669 310 |
+| 369 – Amortissement de la dette de l'État liée à la covid-19 |  | 6 586 486 312 | 6 586 486 312 |  | 6 586 486 312 | 6 474 951 599 |
+| › Autres dépenses (Hors titre 2) |  | 6 586 486 312 | 6 586 486 312 |  | 6 586 486 312 | 6 474 951 599 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

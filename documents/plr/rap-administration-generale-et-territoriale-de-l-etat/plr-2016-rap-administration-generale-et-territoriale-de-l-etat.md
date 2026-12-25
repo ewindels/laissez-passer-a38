@@ -4702,30 +4702,30 @@ Concernant le programme 216 :
 
 La direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble est occupé depuis 2006 dans le cadre d’une location avec option d’achat (LOA). L’option d’achat a été levée le 30 décembre 2016 en raison d'un contexte économique favorable, par le recours à un crédit-bail immobilier dont l’échéancier est détaillé dans la rubrique « Contrat de partenariat / pôle de renseignement de Levallois ».
 
-<!-- tableau id=p118-t268 pages=118 -->
-| AE CP | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 190 084 473 | 190 084 473 | 0 | 0 | 0 | 0 | 0 |  |  |
-| + | 31 167 228 | 31 167 228 | 5 665 886 | 5 665 886 | 6 440 468 | 6 440 468 |  |  |  |
-| Fonctionnement | 22 622 566 | 22 622 566 | 3 357 886 | 3 532 467 | 3 580 713 | 3 580 713 |  |  |  |
-| + | 22 622 566 | 22 622 566 | 3 357 886 | 3 532 467 | 3 580 713 | 3 580 713 |  |  |  |
-| Financement | 110 565 256 | 110 565 256 | 12 750 442 | 12 750 442 | 12 344 187 | 12 344 187 |  |  |  |
-| + | 110 565 256 | 110 565 256 | 12 750 442 | 12 750 442 | 12 344 187 | 12 344 187 |  |  |  |
+<!-- tableau id=p118-t268 pages=118 lignes=AE|CP -->
+|  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 190 084 473 | 190 084 473 | 0 | 0 | 0 | 0 | 0 |  |  |
+| + | CP | 31 167 228 | 31 167 228 | 5 665 886 | 5 665 886 | 6 440 468 | 6 440 468 |  |  |  |
+| Fonctionnement | AE | 22 622 566 | 22 622 566 | 3 357 886 | 3 532 467 | 3 580 713 | 3 580 713 |  |  |  |
+| + | CP | 22 622 566 | 22 622 566 | 3 357 886 | 3 532 467 | 3 580 713 | 3 580 713 |  |  |  |
+| Financement | AE | 110 565 256 | 110 565 256 | 12 750 442 | 12 750 442 | 12 344 187 | 12 344 187 |  |  |  |
+| + | CP | 110 565 256 | 110 565 256 | 12 750 442 | 12 750 442 | 12 344 187 | 12 344 187 |  |  |  |
 <!-- /tableau -->
 
 ### AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
 Le ministère de la défense a signé, en 2008, une autorisation d’occupation temporaire, location avec option d’achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA, portée par le programme 152 « Gendarmerie nationale », a été transférée en 2012 sur le programme 216 dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale du ministère de l’intérieur.
 
-<!-- tableau id=p118-t517 pages=118 -->
-| AE CP | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 161 068 645 | 161 068 645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 7 881 543 | 7 881 543 | 2 729 841 | 2 729 841 | 2 829 426 | 2 829 426 | 2 970 339 | 3 098 983 | 141 558 513 |
-| Fonctionnement | 11 324 540 | 11 324 540 | 3 903 084 | 3 888 531 | 3 944 095 | 3 655 198 | 4 016 775 | 3 982 678 | 119 924 139 |
-| + | 11 324 540 | 11 324 540 | 3 903 084 | 3 888 531 | 3 944 095 | 3 655 198 | 4 016 775 | 3 982 678 | 119 924 139 |
-| Financement | 21 593 041 | 21 593 041 | 6 599 199 | 6 599 199 | 6 499 614 | 6 499 614 | 6 358 701 | 6 230 057 | 91 667 487 |
-| + | 21 593 041 | 21 593 041 | 6 599 199 | 6 599 199 | 6 499 614 | 6 499 614 | 6 358 701 | 6 230 057 | 91 667 487 |
+<!-- tableau id=p118-t517 pages=118 lignes=AE|CP -->
+|  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 161 068 645 | 161 068 645 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 7 881 543 | 7 881 543 | 2 729 841 | 2 729 841 | 2 829 426 | 2 829 426 | 2 970 339 | 3 098 983 | 141 558 513 |
+| Fonctionnement | AE | 11 324 540 | 11 324 540 | 3 903 084 | 3 888 531 | 3 944 095 | 3 655 198 | 4 016 775 | 3 982 678 | 119 924 139 |
+| + | CP | 11 324 540 | 11 324 540 | 3 903 084 | 3 888 531 | 3 944 095 | 3 655 198 | 4 016 775 | 3 982 678 | 119 924 139 |
+| Financement | AE | 21 593 041 | 21 593 041 | 6 599 199 | 6 599 199 | 6 499 614 | 6 499 614 | 6 358 701 | 6 230 057 | 91 667 487 |
+| + | CP | 21 593 041 | 21 593 041 | 6 599 199 | 6 599 199 | 6 499 614 | 6 499 614 | 6 358 701 | 6 230 057 | 91 667 487 |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / POLE DE RENSEIGNEMENTS DE LEVALLOIS

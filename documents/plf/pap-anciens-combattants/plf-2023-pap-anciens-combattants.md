@@ -302,20 +302,20 @@ La politique de mémoire sera financée à hauteur de 20,9 M€ pour l’année
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Programme ou type de dépense AE CP | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | 1 923 818 633 | 1 992 317 868 | 45 778 671 | 2 038 096 539 | 1 832 613 254 |
-| + | 1 923 463 623 | 1 991 962 858 | 45 778 671 | 2 037 741 529 | 1 839 320 397 |
-| › Autres dépenses (Hors titre 2) | 1 923 818 633 | 1 992 317 868 | 45 778 671 | 2 038 096 539 | 1 832 613 254 |
-| + | 1 923 463 623 | 1 991 962 858 | 45 778 671 | 2 037 741 529 | 1 839 320 397 |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | 92 764 636 | 92 764 636 | 5 149 278 | 97 913 914 | 91 551 101 |
-| + | 92 764 636 | 92 764 636 | 5 149 278 | 97 913 914 | 91 551 101 |
-| seconde guerre mondiale |  |  |  |  |  |
-| › Dépenses de personnel (Titre 2) | 1 435 840 | 1 435 840 |  | 1 435 840 | 1 441 930 |
-| + | 1 435 840 | 1 435 840 |  | 1 435 840 | 1 441 930 |
-| › Autres dépenses (Hors titre 2) | 91 328 796 | 91 328 796 | 5 149 278 | 96 478 074 | 90 109 171 |
-| + | 91 328 796 | 91 328 796 | 5 149 278 | 96 478 074 | 90 109 171 |
+<!-- tableau id=p013-t250 pages=13 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2022 › PLF | 2022 › LFI | 2022 › LFR | 2022 › LFI + LFR | 2023 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | AE | 1 923 818 633 | 1 992 317 868 | 45 778 671 | 2 038 096 539 | 1 832 613 254 |
+| + | CP | 1 923 463 623 | 1 991 962 858 | 45 778 671 | 2 037 741 529 | 1 839 320 397 |
+| › Autres dépenses (Hors titre 2) | AE | 1 923 818 633 | 1 992 317 868 | 45 778 671 | 2 038 096 539 | 1 832 613 254 |
+| + | CP | 1 923 463 623 | 1 991 962 858 | 45 778 671 | 2 037 741 529 | 1 839 320 397 |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | AE | 92 764 636 | 92 764 636 | 5 149 278 | 97 913 914 | 91 551 101 |
+| + | CP | 92 764 636 | 92 764 636 | 5 149 278 | 97 913 914 | 91 551 101 |
+| seconde guerre mondiale |  |  |  |  |  |  |
+| › Dépenses de personnel (Titre 2) | AE | 1 435 840 | 1 435 840 |  | 1 435 840 | 1 441 930 |
+| + | CP | 1 435 840 | 1 435 840 |  | 1 435 840 | 1 441 930 |
+| › Autres dépenses (Hors titre 2) | AE | 91 328 796 | 91 328 796 | 5 149 278 | 96 478 074 | 90 109 171 |
+| + | CP | 91 328 796 | 91 328 796 | 5 149 278 | 96 478 074 | 90 109 171 |
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME

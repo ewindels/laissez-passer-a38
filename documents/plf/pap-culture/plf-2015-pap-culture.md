@@ -1084,16 +1084,15 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 
 La construction du centre de conservation et de ressources (CCR) du Musée des civilisations de l’Europe et de la Méditerranée (MuCEM), dédié au stockage et à l'étude des collections, a fait l'objet d'un partenariat public-privé (PPP) avec la société civile immobilière 2C Marseille (ICADE) conclu le 9 décembre 2009, pour une durée de 25 ans à compter de la prise de possession du bâtiment. Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Son coût a été revu à la hausse suite à la livraison du bâtiment et l’échéancier du PPP a été actualisé en conséquence. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l'issue de celui-ci en 2037.
 
-<!-- tableau id=p038-t634 pages=38 unite="(en millions d’euros)" -->
-| Autorisations d’engagement | 2013 et avant | 2014 | 2015 |  | 2016 | 2017 | 2018 et après | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Crédits de paiement |  |  |  |  |  |  |  |  |  |
-| › Investissement | 34,7 |  |  |  |  |  |  |  | 34,7 |
-| + | 1,2 | 1,2 |  | 1,2 | 1,2 | 1,2 | 23,9 |  | 29,9 |
-| ›› Fonctionnement | 1 | 1 |  | 1 | 1,2 | 1,2 | 30,2 |  | 35,6 |
-| + | 1 | 1 |  | 1 | 1,2 | 1,2 | 30,2 |  | 35,6 |
-| ›› Financement | 0,9 | 0,9 |  | 0,9 | 0,9 | 0,9 | 17,5 |  | 21,9 |
-| + | 0,9 | 0,9 |  | 0,9 | 0,9 | 0,9 | 17,5 |  | 21,9 |
+<!-- tableau id=p038-t634 pages=38 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | 2013 et avant | 2014 | 2015 |  | 2016 | 2017 | 2018 et après | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 34,7 |  |  |  |  |  |  |  | 34,7 |
+| + | Crédits de paiement | 1,2 | 1,2 |  | 1,2 | 1,2 | 1,2 | 23,9 |  | 29,9 |
+| › Fonctionnement | Autorisations d’engagement | 1 | 1 |  | 1 | 1,2 | 1,2 | 30,2 |  | 35,6 |
+| + | Crédits de paiement | 1 | 1 |  | 1 | 1,2 | 1,2 | 30,2 |  | 35,6 |
+| › Financement | Autorisations d’engagement | 0,9 | 0,9 |  | 0,9 | 0,9 | 0,9 | 17,5 |  | 21,9 |
+| + | Crédits de paiement | 0,9 | 0,9 |  | 0,9 | 0,9 | 0,9 | 17,5 |  | 21,9 |
 <!-- /tableau -->
 
 Les coûts du PPP se répartissent comme suit :

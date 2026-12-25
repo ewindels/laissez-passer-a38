@@ -1816,71 +1816,66 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (2)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p049-t254 pages=49-50 -->
+<!-- tableau id=p049-t254 pages=49-50 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI › Consommation | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la souveraineté | 1 831 861 889 |  | 1 831 861 889 | 1 831 861 889 |  | 1 831 861 889 |
-| + | 1 725 225 899 |  | 1 725 225 899 | 1 725 225 899 |  | 1 725 225 899 |
-| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale | 83 899 275 |  | 83 899 275 | 83 899 275 |  | 83 899 275 |
-| + | 75 083 887 |  | 75 083 887 | 75 083 887 |  | 75 083 887 |
-| › et cabinets |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors administration | 1 747 962 614 |  | 1 747 962 614 | 1 747 962 614 |  | 1 747 962 614 |
-| + | 1 650 142 011 |  | 1 650 142 011 | 1 650 142 011 |  | 1 650 142 011 |
-| › centrale et cabinets |  |  |  |  |  |  |
-| 02 – Sécurité et paix publiques | 4 068 378 197 |  | 4 068 378 197 | 4 068 378 197 |  | 4 068 378 197 |
-| + | 4 130 342 018 |  | 4 130 342 018 | 4 130 342 018 |  | 4 130 342 018 |
-| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | 186 331 721 |  | 186 331 721 | 186 331 721 |  | 186 331 721 |
-| + | 179 756 400 |  | 179 756 400 | 179 756 400 |  | 179 756 400 |
-| › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | 3 882 046 476 |  | 3 882 046 476 | 3 882 046 476 |  | 3 882 046 476 |
-| + | 3 950 585 618 |  | 3 950 585 618 | 3 950 585 618 |  | 3 950 585 618 |
-| 03 – Sécurité routière | 437 401 058 |  | 437 401 058 | 437 401 058 |  | 437 401 058 |
-| + | 390 022 845 |  | 390 022 845 | 390 022 845 |  | 390 022 845 |
-| › 03.01 – Sécurité routière - Administration centrale et cabinet | 20 032 968 |  | 20 032 968 | 20 032 968 |  | 20 032 968 |
-| + | 16 974 316 |  | 16 974 316 | 16 974 316 |  | 16 974 316 |
-| › 03.02 – Sécurité routière - Hors administration centrale et cabinets | 417 368 090 |  | 417 368 090 | 417 368 090 |  | 417 368 090 |
-| + | 373 048 529 |  | 373 048 529 | 373 048 529 |  | 373 048 529 |
-| 04 – Police des étrangers et sûreté des transports internationaux | 1 226 211 658 |  | 1 226 211 658 | 1 226 211 658 |  | 1 226 211 658 |
-| + | 1 258 223 979 |  | 1 258 223 979 | 1 258 223 979 |  | 1 258 223 979 |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des | 56 160 494 |  | 56 160 494 | 56 160 494 |  | 56 160 494 |
-| + | 54 759 509 |  | 54 759 509 | 54 759 509 |  | 54 759 509 |
-| › transports internationaux - |  |  |  |  |  |  |
-| › Administration centrale et cabinets |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des | 1 170 051 164 |  | 1 170 051 164 | 1 170 051 164 |  | 1 170 051 164 |
-| + | 1 203 464 470 |  | 1 203 464 470 | 1 203 464 470 |  | 1 203 464 470 |
-| › transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |
-| 05 – Police judiciaire | 3 197 720 770 |  | 3 197 720 770 | 3 197 720 770 |  | 3 197 720 770 |
-| + | 3 178 891 220 |  | 3 178 891 220 | 3 178 891 220 |  | 3 178 891 220 |
-| › 05.01 – Police judiciaire - Administration centrale et cabinets | 146 455 610 |  | 146 455 610 | 146 455 610 |  | 146 455 610 |
-| + | 138 348 644 |  | 138 348 644 | 138 348 644 |  | 138 348 644 |
-| › 05.02 – Police judiciaire - Hors administration centrale et cabinets | 3 051 265 160 |  | 3 051 265 160 | 3 051 265 160 |  | 3 051 265 160 |
-| + | 3 040 542 576 |  | 3 040 542 576 | 3 040 542 576 |  | 3 040 542 576 |
-| 06 – Commandement, ressources humaines et logistique | 957 222 459 | 2 109 904 409 | 3 119 255 199 | 957 222 459 | 1 734 737 102 | 2 761 078 546 |
-| + | 1 021 147 797 | 1 843 406 862 | 2 864 554 660 | 1 021 147 797 | 1 785 900 383 | 2 807 048 181 |
-| › 06.01 – Fonctionnement courant des services |  | 483 304 998 | 497 984 998 |  | 344 034 135 | 358 714 135 |
-| + |  | 350 034 686 | 350 034 686 |  | 267 645 415 | 267 645 415 |
-| › 06.02 – Action sociale |  | 35 849 580 | 36 349 580 |  | 34 971 427 | 35 471 427 |
-| + |  | 57 119 187 | 57 119 187 |  | 59 074 244 | 59 074 244 |
-| › 06.03 – Immobilier |  | 722 745 156 | 735 995 156 |  | 527 100 077 | 557 340 731 |
-| + |  | 444 394 883 | 444 394 883 |  | 470 516 422 | 470 516 422 |
-| › 06.05 – Système d'information et de communication |  | 432 928 097 | 432 928 097 |  | 370 654 123 | 370 654 123 |
-| + |  | 322 886 596 | 322 886 596 |  | 297 276 562 | 297 276 562 |
-| › 06.07 – Soutien (autres dépenses) | 759 268 855 |  | 759 268 855 | 759 268 855 |  | 759 268 855 |
-| + | 828 349 864 | 227 713 473 | 1 056 063 337 | 828 349 864 | 243 539 878 | 1 071 889 742 |
-| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | 197 953 604 |  | 197 953 604 | 197 953 604 |  | 197 953 604 |
-| + | 192 797 934 | 318 | 192 798 252 | 192 797 934 | 318 | 192 798 252 |
-| › 06.09 – Moyens mobiles |  | 205 597 327 | 208 097 327 |  | 211 332 498 | 213 832 498 |
-| + |  | 236 378 308 | 236 378 308 |  | 234 084 123 | 234 084 123 |
-| › 06.10 – Équipements |  | 159 579 586 | 180 777 917 |  | 176 745 177 | 197 943 508 |
-| + |  | 140 029 473 | 140 029 473 |  | 146 111 713 | 146 111 713 |
-| › 06.11 – Subventions et contributions aux opérateurs |  | 69 899 665 | 69 899 665 |  | 69 899 665 | 69 899 665 |
-| + |  | 64 849 939 | 64 849 939 |  | 67 651 708 | 67 651 708 |
-| Total des crédits prévus en LFI * | 11 718 796 031 | 2 109 904 409 | 13 828 700 440 | 11 718 796 031 | 1 734 737 102 | 13 453 533 133 |
-| Ouvertures / annulations y.c. FdC et AdP | \+26 675 498 | \+228 117 573 | \+254 793 071 | \+26 675 498 | \+84 367 930 | \+111 043 428 |
-| Total des crédits ouverts | 11 745 471 529 | 2 338 021 982 | 14 083 493 511 | 11 745 471 529 | 1 819 105 032 | 13 564 576 561 |
-| Total des crédits consommés | 11 703 853 758 | 1 843 406 862 | 13 547 260 620 | 11 703 853 758 | 1 785 900 383 | 13 489 754 141 |
-| Crédits ouverts - crédits consommés | \+41 617 772 | \+494 615 120 | \+536 232 891 | \+41 617 772 | \+33 204 648 | \+74 822 420 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI | 1 831 861 889 |  | 1 831 861 889 | 1 831 861 889 |  | 1 831 861 889 |
+| + | Consommation | 1 725 225 899 |  | 1 725 225 899 | 1 725 225 899 |  | 1 725 225 899 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | Prévision LFI | 83 899 275 |  | 83 899 275 | 83 899 275 |  | 83 899 275 |
+| + | Consommation | 75 083 887 |  | 75 083 887 | 75 083 887 |  | 75 083 887 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | Prévision LFI | 1 747 962 614 |  | 1 747 962 614 | 1 747 962 614 |  | 1 747 962 614 |
+| + | Consommation | 1 650 142 011 |  | 1 650 142 011 | 1 650 142 011 |  | 1 650 142 011 |
+| 02 – Sécurité et paix publiques | Prévision LFI | 4 068 378 197 |  | 4 068 378 197 | 4 068 378 197 |  | 4 068 378 197 |
+| + | Consommation | 4 130 342 018 |  | 4 130 342 018 | 4 130 342 018 |  | 4 130 342 018 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | Prévision LFI | 186 331 721 |  | 186 331 721 | 186 331 721 |  | 186 331 721 |
+| + | Consommation | 179 756 400 |  | 179 756 400 | 179 756 400 |  | 179 756 400 |
+| › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI | 3 882 046 476 |  | 3 882 046 476 | 3 882 046 476 |  | 3 882 046 476 |
+| + | Consommation | 3 950 585 618 |  | 3 950 585 618 | 3 950 585 618 |  | 3 950 585 618 |
+| 03 – Sécurité routière | Prévision LFI | 437 401 058 |  | 437 401 058 | 437 401 058 |  | 437 401 058 |
+| + | Consommation | 390 022 845 |  | 390 022 845 | 390 022 845 |  | 390 022 845 |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI | 20 032 968 |  | 20 032 968 | 20 032 968 |  | 20 032 968 |
+| + | Consommation | 16 974 316 |  | 16 974 316 | 16 974 316 |  | 16 974 316 |
+| › 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI | 417 368 090 |  | 417 368 090 | 417 368 090 |  | 417 368 090 |
+| + | Consommation | 373 048 529 |  | 373 048 529 | 373 048 529 |  | 373 048 529 |
+| 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI | 1 226 211 658 |  | 1 226 211 658 | 1 226 211 658 |  | 1 226 211 658 |
+| + | Consommation | 1 258 223 979 |  | 1 258 223 979 | 1 258 223 979 |  | 1 258 223 979 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI | 56 160 494 |  | 56 160 494 | 56 160 494 |  | 56 160 494 |
+| + | Consommation | 54 759 509 |  | 54 759 509 | 54 759 509 |  | 54 759 509 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Prévision LFI | 1 170 051 164 |  | 1 170 051 164 | 1 170 051 164 |  | 1 170 051 164 |
+| + | Consommation | 1 203 464 470 |  | 1 203 464 470 | 1 203 464 470 |  | 1 203 464 470 |
+| 05 – Police judiciaire | Prévision LFI | 3 197 720 770 |  | 3 197 720 770 | 3 197 720 770 |  | 3 197 720 770 |
+| + | Consommation | 3 178 891 220 |  | 3 178 891 220 | 3 178 891 220 |  | 3 178 891 220 |
+| › 05.01 – Police judiciaire - Administration centrale et cabinets | Prévision LFI | 146 455 610 |  | 146 455 610 | 146 455 610 |  | 146 455 610 |
+| + | Consommation | 138 348 644 |  | 138 348 644 | 138 348 644 |  | 138 348 644 |
+| › 05.02 – Police judiciaire - Hors administration centrale et cabinets | Prévision LFI | 3 051 265 160 |  | 3 051 265 160 | 3 051 265 160 |  | 3 051 265 160 |
+| + | Consommation | 3 040 542 576 |  | 3 040 542 576 | 3 040 542 576 |  | 3 040 542 576 |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI | 957 222 459 | 2 109 904 409 | 3 119 255 199 | 957 222 459 | 1 734 737 102 | 2 761 078 546 |
+| + | Consommation | 1 021 147 797 | 1 843 406 862 | 2 864 554 660 | 1 021 147 797 | 1 785 900 383 | 2 807 048 181 |
+| › 06.01 – Fonctionnement courant des services | Prévision LFI |  | 483 304 998 | 497 984 998 |  | 344 034 135 | 358 714 135 |
+| + | Consommation |  | 350 034 686 | 350 034 686 |  | 267 645 415 | 267 645 415 |
+| › 06.02 – Action sociale | Prévision LFI |  | 35 849 580 | 36 349 580 |  | 34 971 427 | 35 471 427 |
+| + | Consommation |  | 57 119 187 | 57 119 187 |  | 59 074 244 | 59 074 244 |
+| › 06.03 – Immobilier | Prévision LFI |  | 722 745 156 | 735 995 156 |  | 527 100 077 | 557 340 731 |
+| + | Consommation |  | 444 394 883 | 444 394 883 |  | 470 516 422 | 470 516 422 |
+| › 06.05 – Système d'information et de communication | Prévision LFI |  | 432 928 097 | 432 928 097 |  | 370 654 123 | 370 654 123 |
+| + | Consommation |  | 322 886 596 | 322 886 596 |  | 297 276 562 | 297 276 562 |
+| › 06.07 – Soutien (autres dépenses) | Prévision LFI | 759 268 855 |  | 759 268 855 | 759 268 855 |  | 759 268 855 |
+| + | Consommation | 828 349 864 | 227 713 473 | 1 056 063 337 | 828 349 864 | 243 539 878 | 1 071 889 742 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI | 197 953 604 |  | 197 953 604 | 197 953 604 |  | 197 953 604 |
+| + | Consommation | 192 797 934 | 318 | 192 798 252 | 192 797 934 | 318 | 192 798 252 |
+| › 06.09 – Moyens mobiles | Prévision LFI |  | 205 597 327 | 208 097 327 |  | 211 332 498 | 213 832 498 |
+| + | Consommation |  | 236 378 308 | 236 378 308 |  | 234 084 123 | 234 084 123 |
+| › 06.10 – Équipements | Prévision LFI |  | 159 579 586 | 180 777 917 |  | 176 745 177 | 197 943 508 |
+| + | Consommation |  | 140 029 473 | 140 029 473 |  | 146 111 713 | 146 111 713 |
+| › 06.11 – Subventions et contributions aux opérateurs | Prévision LFI |  | 69 899 665 | 69 899 665 |  | 69 899 665 | 69 899 665 |
+| + | Consommation |  | 64 849 939 | 64 849 939 |  | 67 651 708 | 67 651 708 |
+| Total des crédits prévus en LFI * |  | 11 718 796 031 | 2 109 904 409 | 13 828 700 440 | 11 718 796 031 | 1 734 737 102 | 13 453 533 133 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+26 675 498 | \+228 117 573 | \+254 793 071 | \+26 675 498 | \+84 367 930 | \+111 043 428 |
+| Total des crédits ouverts |  | 11 745 471 529 | 2 338 021 982 | 14 083 493 511 | 11 745 471 529 | 1 819 105 032 | 13 564 576 561 |
+| Total des crédits consommés |  | 11 703 853 758 | 1 843 406 862 | 13 547 260 620 | 11 703 853 758 | 1 785 900 383 | 13 489 754 141 |
+| Crédits ouverts - crédits consommés |  | \+41 617 772 | \+494 615 120 | \+536 232 891 | \+41 617 772 | \+33 204 648 | \+74 822 420 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -3773,23 +3768,23 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p100-t151 pages=100 unite="(en milliers d'euros)" -->
+<!-- tableau id=p100-t151 pages=100 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration | 1 980 | 32 | 34 | 0 | 0 | 0 | 0 | 2 012 | 2 014 |
-| + | 2 134 | 34 | 33 | 0 | 0 | 6 | 6 | 2 173 | 2 172 |
-| Classe Prépa talents du service public | 0 | 150 | 150 | 0 | 0 | 0 | 0 | 150 | 150 |
-| + | 0 | 127 | 111 | 0 | 0 | 0 | 0 | 127 | 111 |
-| Formations | 11 200 | 3 313 | 3 424 | 0 | 0 | 0 | 0 | 14 513 | 14 624 |
-| + | 10 274 | 2 403 | 2 432 | 0 | 0 | 0 | 0 | 12 676 | 12 706 |
-| Recherche | 660 | 126 | 158 | 0 | 0 | 0 | 0 | 786 | 818 |
-| + | 1 064 | 176 | 178 | 0 | 0 | 0 | 0 | 1 240 | 1 242 |
-| Soutien et logistique | 8 160 | 7 543 | 8 075 | 0 | 0 | 2 810 | 2 976 | 18 513 | 19 212 |
-| + | 7 969 | 7 680 | 7 468 | 0 | 0 | 1 649 | 1 229 | 17 298 | 16 666 |
-| Total | 22 000 | 11 165 | 11 841 | 0 | 0 | 2 810 | 2 976 | 35 975 | 36 817 |
-| + | 21 440 | 10 419 | 10 222 | 0 | 0 | 1 655 | 1 235 | 33 514 | 32 897 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration | Budget initial | 1 980 | 32 | 34 | 0 | 0 | 0 | 0 | 2 012 | 2 014 |
+| + | Compte financier * | 2 134 | 34 | 33 | 0 | 0 | 6 | 6 | 2 173 | 2 172 |
+| Classe Prépa talents du service public | Budget initial | 0 | 150 | 150 | 0 | 0 | 0 | 0 | 150 | 150 |
+| + | Compte financier * | 0 | 127 | 111 | 0 | 0 | 0 | 0 | 127 | 111 |
+| Formations | Budget initial | 11 200 | 3 313 | 3 424 | 0 | 0 | 0 | 0 | 14 513 | 14 624 |
+| + | Compte financier * | 10 274 | 2 403 | 2 432 | 0 | 0 | 0 | 0 | 12 676 | 12 706 |
+| Recherche | Budget initial | 660 | 126 | 158 | 0 | 0 | 0 | 0 | 786 | 818 |
+| + | Compte financier * | 1 064 | 176 | 178 | 0 | 0 | 0 | 0 | 1 240 | 1 242 |
+| Soutien et logistique | Budget initial | 8 160 | 7 543 | 8 075 | 0 | 0 | 2 810 | 2 976 | 18 513 | 19 212 |
+| + | Compte financier * | 7 969 | 7 680 | 7 468 | 0 | 0 | 1 649 | 1 229 | 17 298 | 16 666 |
+| Total | Budget initial | 22 000 | 11 165 | 11 841 | 0 | 0 | 2 810 | 2 976 | 35 975 | 36 817 |
+| + | Compte financier * | 21 440 | 10 419 | 10 222 | 0 | 0 | 1 655 | 1 235 | 33 514 | 32 897 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -9861,21 +9856,21 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p261-t412 pages=261 unite="(en milliers d'euros)" -->
+<!-- tableau id=p261-t412 pages=261 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration générale | 2 030 | 1 518 | 1 380 | 0 | 0 | 0 | 0 | 3 549 | 3 411 |
-| + | 1 870 | 3 284 | 1 344 | 0 | 0 | 0 | 0 | 5 154 | 3 214 |
-| MAD/Conctributeur | 0 | 809 | 809 | 0 | 0 | 0 | 0 | 809 | 809 |
-| + | 0 | 674 | 772 | 0 | 0 | 0 | 0 | 674 | 772 |
-| Projet NexSIS | 0 | 7 306 | 6 641 | 0 | 0 | 11 865 | 10 787 | 19 171 | 17 428 |
-| + | 0 | 7 040 | 7 248 | 0 | 0 | 16 060 | 13 558 | 23 099 | 20 806 |
-| SECOURIR | 0 | 5 141 | 4 673 | 0 | 0 | 400 | 363 | 5 541 | 5 037 |
-| + | 0 | 4 097 | 4 077 | 0 | 0 | 2 158 | 2 588 | 6 255 | 6 665 |
-| Total | 2 030 | 14 774 | 13 504 | 0 | 0 | 12 265 | 11 150 | 29 069 | 26 685 |
-| + | 1 870 | 15 095 | 13 441 | 0 | 0 | 18 217 | 16 146 | 35 183 | 31 457 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration générale | Budget initial | 2 030 | 1 518 | 1 380 | 0 | 0 | 0 | 0 | 3 549 | 3 411 |
+| + | Compte financier * | 1 870 | 3 284 | 1 344 | 0 | 0 | 0 | 0 | 5 154 | 3 214 |
+| MAD/Conctributeur | Budget initial | 0 | 809 | 809 | 0 | 0 | 0 | 0 | 809 | 809 |
+| + | Compte financier * | 0 | 674 | 772 | 0 | 0 | 0 | 0 | 674 | 772 |
+| Projet NexSIS | Budget initial | 0 | 7 306 | 6 641 | 0 | 0 | 11 865 | 10 787 | 19 171 | 17 428 |
+| + | Compte financier * | 0 | 7 040 | 7 248 | 0 | 0 | 16 060 | 13 558 | 23 099 | 20 806 |
+| SECOURIR | Budget initial | 0 | 5 141 | 4 673 | 0 | 0 | 400 | 363 | 5 541 | 5 037 |
+| + | Compte financier * | 0 | 4 097 | 4 077 | 0 | 0 | 2 158 | 2 588 | 6 255 | 6 665 |
+| Total | Budget initial | 2 030 | 14 774 | 13 504 | 0 | 0 | 12 265 | 11 150 | 29 069 | 26 685 |
+| + | Compte financier * | 1 870 | 15 095 | 13 441 | 0 | 0 | 18 217 | 16 146 | 35 183 | 31 457 |
 
 * Voté
 <!-- /tableau -->

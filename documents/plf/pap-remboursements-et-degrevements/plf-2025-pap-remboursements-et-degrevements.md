@@ -243,17 +243,17 @@ Les indicateurs retenus pour la performance de la mission sont sélectionnés po
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p012-t180 pages=12 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | 135 959 561 424 | 136 189 146 022 |  | 136 189 146 022 | 142 741 970 844 |
-| + | 135 959 561 424 | 136 189 146 022 |  | 136 189 146 022 | 142 741 970 844 |
-| › Autres dépenses (Hors titre 2) | 135 959 561 424 | 136 189 146 022 |  | 136 189 146 022 | 142 741 970 844 |
-| + | 135 959 561 424 | 136 189 146 022 |  | 136 189 146 022 | 142 741 970 844 |
-| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | 4 291 000 000 | 4 291 000 000 |  | 4 291 000 000 | 4 398 824 991 |
-| + | 4 291 000 000 | 4 291 000 000 |  | 4 291 000 000 | 4 398 824 991 |
-| › Autres dépenses (Hors titre 2) | 4 291 000 000 | 4 291 000 000 |  | 4 291 000 000 | 4 398 824 991 |
-| + | 4 291 000 000 | 4 291 000 000 |  | 4 291 000 000 | 4 398 824 991 |
+<!-- tableau id=p012-t180 pages=12 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | AE | 135 959 561 424 | 136 189 146 022 |  | 136 189 146 022 | 142 741 970 844 |
+| + | CP | 135 959 561 424 | 136 189 146 022 |  | 136 189 146 022 | 142 741 970 844 |
+| › Autres dépenses (Hors titre 2) | AE | 135 959 561 424 | 136 189 146 022 |  | 136 189 146 022 | 142 741 970 844 |
+| + | CP | 135 959 561 424 | 136 189 146 022 |  | 136 189 146 022 | 142 741 970 844 |
+| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | AE | 4 291 000 000 | 4 291 000 000 |  | 4 291 000 000 | 4 398 824 991 |
+| + | CP | 4 291 000 000 | 4 291 000 000 |  | 4 291 000 000 | 4 398 824 991 |
+| › Autres dépenses (Hors titre 2) | AE | 4 291 000 000 | 4 291 000 000 |  | 4 291 000 000 | 4 398 824 991 |
+| + | CP | 4 291 000 000 | 4 291 000 000 |  | 4 291 000 000 | 4 398 824 991 |
 <!-- /tableau -->
 
 <!-- p. 13 -->

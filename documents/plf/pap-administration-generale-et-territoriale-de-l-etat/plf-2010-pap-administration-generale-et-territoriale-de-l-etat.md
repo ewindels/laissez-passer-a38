@@ -3421,17 +3421,17 @@ Les prestations sociales (congés longue durée, accidents du travail, accidents
 
 ### AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-<!-- tableau id=p101-t472 pages=101 unite="(en millions d’euros)" -->
+<!-- tableau id=p101-t472 pages=101 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-| Autorisations d’engagement Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 183 | 4 | 0 | 3 | 3 | 15 | 208 |
-| + | 8 | 2 | 3 | 3 | 4 | 188 | 208 |
-| Fonctionnement | 28 | 14 | 14 | 14 | 14 | 138 | 222 |
-| + | 28 | 14 | 14 | 14 | 14 | 138 | 222 |
-| Financement |  |  |  |  |  |  | 0 |
-| + |  |  |  |  |  |  | 0 |
+|  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 183 | 4 | 0 | 3 | 3 | 15 | 208 |
+| + | Crédits de paiement | 8 | 2 | 3 | 3 | 4 | 188 | 208 |
+| Fonctionnement | Autorisations d’engagement | 28 | 14 | 14 | 14 | 14 | 138 | 222 |
+| + | Crédits de paiement | 28 | 14 | 14 | 14 | 14 | 138 | 222 |
+| Financement | Autorisations d’engagement |  |  |  |  |  |  | 0 |
+| + | Crédits de paiement |  |  |  |  |  |  | 0 |
 <!-- /tableau -->
 
 Afin de mettre en œuvre le schéma pluriannuel de stratégie immobilière du ministère, la direction centrale du renseignement intérieur a été installée dans un immeuble situé sur la commune de Levallois-Perret dans les Hauts-de-Seine où avaient été préalablement regroupés plusieurs directions et services spécialisés. Cet immeuble a fait l’objet d’une procédure d’AOT-LOA engagée en 2006. Les crédits consacrés au financement de l’opération sont compris dans les crédits de fonctionnement.

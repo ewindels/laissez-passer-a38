@@ -323,29 +323,29 @@ La DITP pilote le programme de transformation publique défini par le Gouverneme
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
-<!-- tableau id=p014-t239 pages=14 -->
-| Programme ou type de dépense AE CP | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 348 – Performance et résilience des bâtiments de l'État et de ses opérateurs | 674 956 624 | 614 706 545 |  | 614 706 545 | 220 292 748 |
-| + | 360 300 105 | 300 050 026 |  | 300 050 026 | 203 671 667 |
-| › Autres dépenses (Hors titre 2) | 674 956 624 | 614 706 545 |  | 614 706 545 | 220 292 748 |
-| + | 360 300 105 | 300 050 026 |  | 300 050 026 | 203 671 667 |
-| 349 – Transformation publique | 77 478 806 | 71 016 370 |  | 71 016 370 | 43 950 000 |
-| + | 109 570 076 | 103 107 640 |  | 103 107 640 | 39 950 000 |
-| › Dépenses de personnel (Titre 2) | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-| + | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-| › Autres dépenses (Hors titre 2) | 75 978 806 | 69 516 370 |  | 69 516 370 | 42 450 000 |
-| + | 108 070 076 | 101 607 640 |  | 101 607 640 | 38 450 000 |
-| 148 – Fonction publique | 275 081 997 | 263 498 101 |  | 263 498 101 | 226 511 084 |
-| + | 276 780 163 | 265 196 267 |  | 265 196 267 | 228 212 084 |
-| › Dépenses de personnel (Titre 2) | 290 000 | 290 000 |  | 290 000 | 290 000 |
-| + | 290 000 | 290 000 |  | 290 000 | 290 000 |
-| › Autres dépenses (Hors titre 2) | 274 791 997 | 263 208 101 |  | 263 208 101 | 226 221 084 |
-| + | 276 490 163 | 264 906 267 |  | 264 906 267 | 227 922 084 |
-| 368 – Conduite et pilotage de la transformation et de la fonction publiques | 53 928 654 | 53 763 690 |  | 53 763 690 | 52 857 183 |
-| + | 53 928 654 | 53 763 690 |  | 53 763 690 | 52 857 183 |
-| › Dépenses de personnel (Titre 2) | 53 928 654 | 53 763 690 |  | 53 763 690 | 52 857 183 |
-| + | 53 928 654 | 53 763 690 |  | 53 763 690 | 52 857 183 |
+<!-- tableau id=p014-t239 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2025 › PLF | 2025 › LFI | 2025 › LFR | 2025 › LFI + LFR | 2026 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 348 – Performance et résilience des bâtiments de l'État et de ses opérateurs | AE | 674 956 624 | 614 706 545 |  | 614 706 545 | 220 292 748 |
+| + | CP | 360 300 105 | 300 050 026 |  | 300 050 026 | 203 671 667 |
+| › Autres dépenses (Hors titre 2) | AE | 674 956 624 | 614 706 545 |  | 614 706 545 | 220 292 748 |
+| + | CP | 360 300 105 | 300 050 026 |  | 300 050 026 | 203 671 667 |
+| 349 – Transformation publique | AE | 77 478 806 | 71 016 370 |  | 71 016 370 | 43 950 000 |
+| + | CP | 109 570 076 | 103 107 640 |  | 103 107 640 | 39 950 000 |
+| › Dépenses de personnel (Titre 2) | AE | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| + | CP | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| › Autres dépenses (Hors titre 2) | AE | 75 978 806 | 69 516 370 |  | 69 516 370 | 42 450 000 |
+| + | CP | 108 070 076 | 101 607 640 |  | 101 607 640 | 38 450 000 |
+| 148 – Fonction publique | AE | 275 081 997 | 263 498 101 |  | 263 498 101 | 226 511 084 |
+| + | CP | 276 780 163 | 265 196 267 |  | 265 196 267 | 228 212 084 |
+| › Dépenses de personnel (Titre 2) | AE | 290 000 | 290 000 |  | 290 000 | 290 000 |
+| + | CP | 290 000 | 290 000 |  | 290 000 | 290 000 |
+| › Autres dépenses (Hors titre 2) | AE | 274 791 997 | 263 208 101 |  | 263 208 101 | 226 221 084 |
+| + | CP | 276 490 163 | 264 906 267 |  | 264 906 267 | 227 922 084 |
+| 368 – Conduite et pilotage de la transformation et de la fonction publiques | AE | 53 928 654 | 53 763 690 |  | 53 763 690 | 52 857 183 |
+| + | CP | 53 928 654 | 53 763 690 |  | 53 763 690 | 52 857 183 |
+| › Dépenses de personnel (Titre 2) | AE | 53 928 654 | 53 763 690 |  | 53 763 690 | 52 857 183 |
+| + | CP | 53 928 654 | 53 763 690 |  | 53 763 690 | 52 857 183 |
 <!-- /tableau -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME

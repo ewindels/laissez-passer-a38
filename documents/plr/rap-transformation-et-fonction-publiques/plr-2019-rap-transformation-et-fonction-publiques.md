@@ -177,28 +177,27 @@ Par ailleurs, la DINUM a  lancé en 2019 deux appels à projets qui co-financen
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p010-t149 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t149 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI | Prévision | Exécution |
-| --- | --- | --- |
-| AE CP |  |  |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 900 | 93 |
-| + | 100 | 12 |
-| Rénovation des cités administratives et autres sites domaniaux multi-occupants | 900 | 93 |
-| (Accélérer la transition écologique) | 100 | 12 |
-| Initiative 20 : Créer un fonds pour la transformation publique | 245 | 65 |
-| + | 160 | 38 |
-| Fonds pour la transformation de l'action publique | 245 | 65 |
-| (Construire l’État de l’âge numérique) | 160 | 38 |
-| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | 57 | 7 |
-| + | 52 | 6 |
-| Fonds d'accompagnement interministériel RH | 50 | 0 |
-| (Construire l’État de l’âge numérique) | 50 | 0 |
-| Fonds pour l'accélération du financement des startups d'État | 7 | 7 |
-| (Construire l’État de l’âge numérique) | 2 | 6 |
-| Total | 1 202 | 166 |
-| + | 312 | 55 |
+| Initiative / Action GPI |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 900 | 93 |
+| + | CP | 100 | 12 |
+| Rénovation des cités administratives et autres sites domaniaux multi-occupants |  | 900 | 93 |
+| (Accélérer la transition écologique) |  | 100 | 12 |
+| Initiative 20 : Créer un fonds pour la transformation publique | AE | 245 | 65 |
+| + | CP | 160 | 38 |
+| Fonds pour la transformation de l'action publique |  | 245 | 65 |
+| (Construire l’État de l’âge numérique) |  | 160 | 38 |
+| Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | AE | 57 | 7 |
+| + | CP | 52 | 6 |
+| Fonds d'accompagnement interministériel RH |  | 50 | 0 |
+| (Construire l’État de l’âge numérique) |  | 50 | 0 |
+| Fonds pour l'accélération du financement des startups d'État |  | 7 | 7 |
+| (Construire l’État de l’âge numérique) |  | 2 | 6 |
+| Total | AE | 1 202 | 166 |
+| + | CP | 312 | 55 |
 <!-- /tableau -->
 
 Les crédits de la mission "Action et transformation publiques" relèvent, dans leur intégralité, du Grand plan d'investissement (GPI).

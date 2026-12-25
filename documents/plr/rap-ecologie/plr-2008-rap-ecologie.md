@@ -13439,21 +13439,21 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p407-t539 pages=407 unite="(en milliers d’euros)" -->
+<!-- tableau id=p407-t539 pages=407 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Connaissance, planification, gouvernance, fonctionnement de l’Agence | 118 871 |  | 197 387 |  | 11 466 | 327 724 |
-| + | 109 664 |  | 223 275 |  | 10 000 | 342 939 |
-| Contribution à l’ONEMA |  |  |  | 108 450 |  | 108 450 |
-| + |  |  |  | 108 450 |  | 108 450 |
-| Gestion territoriale de l’eau (aides versées) |  |  |  | 146 085 | 16 935 | 163 020 |
-| + |  |  |  | 128 275 | 0 | 128 275 |
-| Mesures générales de gestion de l’eau (aides versées) |  |  |  | 1 331 373 | 231 896 | 1 563 269 |
-| + |  |  |  | 1 417 797 | 221 226 | 1 639 023 |
-| Total des crédits prévus | 118 871 |  | 197 387 | 1 585 908 | 260 297 | 2 162 463 |
-| Total des crédits consommés | 109 664 |  | 223 275 | 1 654 522 | 231 226 | 2 218 687 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Connaissance, planification, gouvernance, fonctionnement de l’Agence | Prévision | 118 871 |  | 197 387 |  | 11 466 | 327 724 |
+| + | Consommation | 109 664 |  | 223 275 |  | 10 000 | 342 939 |
+| Contribution à l’ONEMA | Prévision |  |  |  | 108 450 |  | 108 450 |
+| + | Consommation |  |  |  | 108 450 |  | 108 450 |
+| Gestion territoriale de l’eau (aides versées) | Prévision |  |  |  | 146 085 | 16 935 | 163 020 |
+| + | Consommation |  |  |  | 128 275 | 0 | 128 275 |
+| Mesures générales de gestion de l’eau (aides versées) | Prévision |  |  |  | 1 331 373 | 231 896 | 1 563 269 |
+| + | Consommation |  |  |  | 1 417 797 | 221 226 | 1 639 023 |
+| Total des crédits prévus |  | 118 871 |  | 197 387 | 1 585 908 | 260 297 | 2 162 463 |
+| Total des crédits consommés |  | 109 664 |  | 223 275 | 1 654 522 | 231 226 | 2 218 687 |
 <!-- /tableau -->
 
 Précisions méthodologiques

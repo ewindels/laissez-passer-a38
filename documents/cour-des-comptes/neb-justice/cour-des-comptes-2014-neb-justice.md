@@ -312,17 +312,17 @@ De plus, l’engagement juridique de l’Etat étant complet pour toute la duré
 
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS
 
-<!-- tableau id=p016-t207 pages=16 unite="(en millions d’euros)" -->
+<!-- tableau id=p016-t207 pages=16 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 DE JUSTICE DE PARIS
 
-| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 986,1 | -96,6 |  |  |  |  |  | 889,5 |
-| + |  |  |  |  | 6,3 | 719,3 |  | 725,5 |
-| Fonctionnement |  |  |  |  | 8 | 951,4 |  | 959,4 |
-| + |  |  |  |  | 8 | 951,4 |  | 959,4 |
-| Financement |  |  |  |  | 12,7 | 630,1 |  | 642,8 |
-| + |  |  |  |  | 12,7 | 630,1 |  | 642,8 |
+|  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | Autorisations d’engagement | 986,1 | -96,6 |  |  |  |  |  | 889,5 |
+| + | Crédits de paiement |  |  |  |  | 6,3 | 719,3 |  | 725,5 |
+| Fonctionnement | Autorisations d’engagement |  |  |  |  | 8 | 951,4 |  | 959,4 |
+| + | Crédits de paiement |  |  |  |  | 8 | 951,4 |  | 959,4 |
+| Financement | Autorisations d’engagement |  |  |  |  | 12,7 | 630,1 |  | 642,8 |
+| + | Crédits de paiement |  |  |  |  | 12,7 | 630,1 |  | 642,8 |
 <!-- /tableau -->
 
 Source : PAP 2015 de la mission Justice

@@ -309,17 +309,17 @@ L’introduction d’un sous-indicateur relatif à la péréquation horizontale 
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
-<!-- tableau id=p014-t180 pages=14 -->
-| Programme ou type de dépense AE CP | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
-| --- | --- | --- | --- | --- | --- |
-| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | 4 146 457 882 | 3 798 201 744 |  | 3 798 201 744 | 3 799 207 080 |
-| + | 4 060 044 644 | 3 711 788 506 |  | 3 711 788 506 | 3 746 208 204 |
-| › Autres dépenses (Hors titre 2) | 4 146 457 882 | 3 798 201 744 |  | 3 798 201 744 | 3 799 207 080 |
-| + | 4 060 044 644 | 3 711 788 506 |  | 3 711 788 506 | 3 746 208 204 |
-| 122 – Concours spécifiques et administration | 213 433 891 | 297 541 400 |  | 297 541 400 | 212 225 935 |
-| + | 215 493 646 | 249 601 155 |  | 249 601 155 | 314 420 098 |
-| › Autres dépenses (Hors titre 2) | 213 433 891 | 297 541 400 |  | 297 541 400 | 212 225 935 |
-| + | 215 493 646 | 249 601 155 |  | 249 601 155 | 314 420 098 |
+<!-- tableau id=p014-t180 pages=14 lignes=AE|CP -->
+| Programme ou type de dépense |  | 2024 › PLF | 2024 › LFI | 2024 › LFR | 2024 › LFI + LFR | 2025 › PLF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | AE | 4 146 457 882 | 3 798 201 744 |  | 3 798 201 744 | 3 799 207 080 |
+| + | CP | 4 060 044 644 | 3 711 788 506 |  | 3 711 788 506 | 3 746 208 204 |
+| › Autres dépenses (Hors titre 2) | AE | 4 146 457 882 | 3 798 201 744 |  | 3 798 201 744 | 3 799 207 080 |
+| + | CP | 4 060 044 644 | 3 711 788 506 |  | 3 711 788 506 | 3 746 208 204 |
+| 122 – Concours spécifiques et administration | AE | 213 433 891 | 297 541 400 |  | 297 541 400 | 212 225 935 |
+| + | CP | 215 493 646 | 249 601 155 |  | 249 601 155 | 314 420 098 |
+| › Autres dépenses (Hors titre 2) | AE | 213 433 891 | 297 541 400 |  | 297 541 400 | 212 225 935 |
+| + | CP | 215 493 646 | 249 601 155 |  | 249 601 155 | 314 420 098 |
 <!-- /tableau -->
 
 <!-- p. 15 -->

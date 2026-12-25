@@ -247,29 +247,27 @@ Certains travaux du pôle ministériel restent néanmoins contraints par l'accè
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p011-t507 pages=11 unite="(en millions d'euros)" -->
+<!-- tableau id=p011-t507 pages=11 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI | Prévision | Exécution |
-| --- | --- | --- |
-| AE CP |  |  |
-| Initiative 3 : Accompagner le remplacement de véhicules polluants | 596 | 824 |
-| + | 596 | 824 |
-| Accompagner le remplacement d’un million de véhicules polluant (Accélérer la transition écologique) | 596 | 824 |
-| + | 596 | 824 |
-| Initiative 5 : Moderniser les réseaux routiers et ferroviaires | 515 | 359 |
-| + | 515 | 359 |
-| Accélérer la rénovation du réseau ferré (Transition écologique et solidaire) (Accélérer la transition écologique) | 365 | 209 |
-| + | 365 | 209 |
-| Soutenir la rénovation du réseau routier et des voies navigables (Transition écologique et solidaire) (Accélérer la transition écologique) | 150 | 150 |
-| + | 150 | 150 |
-| Initiative 8 : Développer des modèles de rupture pour la ville de demain | 158 | 158 |
-| + | 158 | 158 |
-| Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) (Transition écologique et solidaire) | 158 | 158 |
-| + | 158 | 158 |
-| (Accélérer la transition écologique) |  |  |
-| Total | 1 269 | 1 341 |
-| + | 1 269 | 1 341 |
+| Initiative / Action GPI |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Initiative 3 : Accompagner le remplacement de véhicules polluants | AE | 596 | 824 |
+| + | CP | 596 | 824 |
+| Accompagner le remplacement d’un million de véhicules polluant (Accélérer la transition écologique) | AE | 596 | 824 |
+| + | CP | 596 | 824 |
+| Initiative 5 : Moderniser les réseaux routiers et ferroviaires | AE | 515 | 359 |
+| + | CP | 515 | 359 |
+| Accélérer la rénovation du réseau ferré (Transition écologique et solidaire) (Accélérer la transition écologique) | AE | 365 | 209 |
+| + | CP | 365 | 209 |
+| Soutenir la rénovation du réseau routier et des voies navigables (Transition écologique et solidaire) (Accélérer la transition écologique) | AE | 150 | 150 |
+| + | CP | 150 | 150 |
+| Initiative 8 : Développer des modèles de rupture pour la ville de demain | AE | 158 | 158 |
+| + | CP | 158 | 158 |
+| Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) (Transition écologique et solidaire) (Accélérer la transition écologique) | AE | 158 | 158 |
+| + | CP | 158 | 158 |
+| Total | AE | 1 269 | 1 341 |
+| + | CP | 1 269 | 1 341 |
 <!-- /tableau -->
 
 A   l’échelle  du  quinquennat, le  grand  plan  d’investissement (GPI) vise  comme  premier  objectif  à  accélérer  la transition  écologique. L’enjeu  est  de  mobiliser  tous  les  acteurs, citoyens, entreprises, territoires, pour placer l’économie française sur une trajectoire d’investissements permettant d’atteindre l’objectif de neutralité carbone en 2050.
@@ -2013,15 +2011,15 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 <!-- p. 57 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 57 -->
 
-<!-- tableau id=p057-t126 pages=57 -->
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 230 500 000 | 0 | 1 800 000 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 16 700 000 | 0 | 4 700 000 | 0 | 6 900 000 | 0 | 6 800 000 | 5 200 000 | 176 100 000 |
-| Fonctionnement | 3 700 000 | 0 | 7 000 000 | 0 | 9 300 000 | 0 | 9 900 000 | 10 200 000 | 413 900 000 |
-| + | 3 700 000 | 0 | 7 000 000 | 0 | 9 300 000 | 0 | 9 900 000 | 10 200 000 | 413 900 000 |
-| Financement | 3 000 000 | 0 | 13 900 000 | 0 | 13 400 000 | 0 | 12 700 000 | 12 700 000 | 170 800 000 |
-| + | 3 000 000 | 0 | 13 900 000 | 0 | 13 400 000 | 0 | 12 700 000 | 12 700 000 | 170 800 000 |
+<!-- tableau id=p057-t126 pages=57 lignes=AE|CP -->
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 230 500 000 | 0 | 1 800 000 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 16 700 000 | 0 | 4 700 000 | 0 | 6 900 000 | 0 | 6 800 000 | 5 200 000 | 176 100 000 |
+| Fonctionnement | AE | 3 700 000 | 0 | 7 000 000 | 0 | 9 300 000 | 0 | 9 900 000 | 10 200 000 | 413 900 000 |
+| + | CP | 3 700 000 | 0 | 7 000 000 | 0 | 9 300 000 | 0 | 9 900 000 | 10 200 000 | 413 900 000 |
+| Financement | AE | 3 000 000 | 0 | 13 900 000 | 0 | 13 400 000 | 0 | 12 700 000 | 12 700 000 | 170 800 000 |
+| + | CP | 3 000 000 | 0 | 13 900 000 | 0 | 13 400 000 | 0 | 12 700 000 | 12 700 000 | 170 800 000 |
 <!-- /tableau -->
 
 Les écarts constatés entre les prévisions de dépense et l’exécution en 2019 sont la conséquence de commandes de prestations non comprises dans le prix du contrat de partenariat initial (dépenses d’investissement) et d’une surévaluation du coût de l’électricité nécessaire au fonctionnement de l’autoroute (dépenses de fonctionnement).
@@ -2055,15 +2053,15 @@ La redevance totale pour 2019 s’élève à 25 M€ TTC pour une prévision de 
 <!-- p. 58 -->
 <!-- entete-page: 58 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-<!-- tableau id=p058-t126 pages=58 -->
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 216 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 53 200 000 | 0 | 6 500 000 | 0 | 5 400 000 | 0 | 5 200 000 | 6 200 000 | 138 200 000 |
-| Fonctionnement | 54 900 000 | 0 | 10 300 000 | 0 | 11 800 000 | 0 | 12 200 000 | 11 500 000 | 320 300 000 |
-| + | 54 900 000 | 0 | 10 300 000 | 0 | 11 800 000 | 0 | 12 200 000 | 11 500 000 | 320 300 000 |
-| Financement | 58 900 000 | 0 | 8 000 000 | 0 | 8 100 000 | 0 | 8 200 000 | 8 000 000 | 86 300 000 |
-| + | 58 900 000 | 0 | 8 000 000 | 0 | 8 100 000 | 0 | 8 200 000 | 8 000 000 | 86 300 000 |
+<!-- tableau id=p058-t126 pages=58 lignes=AE|CP -->
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 216 000 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 53 200 000 | 0 | 6 500 000 | 0 | 5 400 000 | 0 | 5 200 000 | 6 200 000 | 138 200 000 |
+| Fonctionnement | AE | 54 900 000 | 0 | 10 300 000 | 0 | 11 800 000 | 0 | 12 200 000 | 11 500 000 | 320 300 000 |
+| + | CP | 54 900 000 | 0 | 10 300 000 | 0 | 11 800 000 | 0 | 12 200 000 | 11 500 000 | 320 300 000 |
+| Financement | AE | 58 900 000 | 0 | 8 000 000 | 0 | 8 100 000 | 0 | 8 200 000 | 8 000 000 | 86 300 000 |
+| + | CP | 58 900 000 | 0 | 8 000 000 | 0 | 8 100 000 | 0 | 8 200 000 | 8 000 000 | 86 300 000 |
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -19825,15 +19823,15 @@ Le coût global du contrat sur l’ensemble de la période est de 358,2 M€.
 ** Le dédit initial était de 59,85 M€. Il est diminué chaque année au fur et à mesure de l’exécution du contrat.
 <!-- /tableau -->
 
-<!-- tableau id=p503-t562 pages=503 -->
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 261 082 026 | 261 082 026 | -4 871 850 | -4 871 850 | -4 258 524 | -4 258 524 | -3 914 904 | -3 341 371 | -13 745 462 |
-| + | 14 718 364 | 14 718 364 | 7 961 024 | 7 961 024 | 8 948 557 | 8 948 557 | 9 499 226 | 10 053 524 | 179 744 676 |
-| Fonctionnement | 3 074 634 | 3 074 634 | 4 329 457 | 4 325 248 | 3 161 203 | 3 166 663 | 3 127 799 | 3 126 016 | 39 098 015 |
-| + | 3 074 634 | 3 074 634 | 4 329 457 | 4 250 456 | 3 161 203 | 3 166 663 | 3 127 799 | 3 126 016 | 39 098 015 |
-| Financement | 2 439 651 | 2 439 651 | 5 951 174 | 5 992 277 | 6 245 456 | 6 245 456 | 5 919 247 | 5 559 954 | 41 690 135 |
-| + | 2 439 651 | 2 439 651 | 5 951 174 | 5 992 277 | 6 245 456 | 6 245 456 | 5 919 247 | 5 559 954 | 41 690 135 |
+<!-- tableau id=p503-t562 pages=503 lignes=AE|CP -->
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 261 082 026 | 261 082 026 | -4 871 850 | -4 871 850 | -4 258 524 | -4 258 524 | -3 914 904 | -3 341 371 | -13 745 462 |
+| + | CP | 14 718 364 | 14 718 364 | 7 961 024 | 7 961 024 | 8 948 557 | 8 948 557 | 9 499 226 | 10 053 524 | 179 744 676 |
+| Fonctionnement | AE | 3 074 634 | 3 074 634 | 4 329 457 | 4 325 248 | 3 161 203 | 3 166 663 | 3 127 799 | 3 126 016 | 39 098 015 |
+| + | CP | 3 074 634 | 3 074 634 | 4 329 457 | 4 250 456 | 3 161 203 | 3 166 663 | 3 127 799 | 3 126 016 | 39 098 015 |
+| Financement | AE | 2 439 651 | 2 439 651 | 5 951 174 | 5 992 277 | 6 245 456 | 6 245 456 | 5 919 247 | 5 559 954 | 41 690 135 |
+| + | CP | 2 439 651 | 2 439 651 | 5 951 174 | 5 992 277 | 6 245 456 | 6 245 456 | 5 919 247 | 5 559 954 | 41 690 135 |
 <!-- /tableau -->
 
 La consommation correspond à la prévision pour l’investissement et le financement. Pour le fonctionnement, elle est en hausse compte-tenu principalement d’une sous-estimation de la composante fiscale dans l’échéancier du BEA.
@@ -19857,15 +19855,15 @@ Le crédit-bail doit se terminer le 31 janvier 2033 et le coût global du contr
 * Cette date constitue la livraison du bâtiment, l’échéancier des paiements s’étalant jusqu’en 2033.
 <!-- /tableau -->
 
-<!-- tableau id=p504-t463 pages=504 -->
-| AE CP | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 479 776 002 | 479 776 002 | 0 | 21 745 191 | 0 | 0 | 0 | 0 | 0 |
-| + | 48 180 541 | 48 180 541 | 21 745 191 | 21 745 191 | 22 610 945 | 22 610 945 | 23 479 862 | 24 412 424 | 339 347 039 |
-| Fonctionnement | 8 494 261 | 7 839 933 | 2 442 766 | 2 173 602 | 2 467 194 | 2 231 917 | 2 675 766 | 2 715 892 | 34 826 109 |
-| + | 8 111 526 | 7 447 005 | 2 626 675 | 2 357 511 | 2 656 020 | 2 231 917 | 2 685 757 | 2 715 892 | 34 826 109 |
-| Financement | 40 682 448 | 40 682 448 | 0 | 0 | 0 | 0 | 2 377 501 | 6 758 819 | 39 021 414 |
-| + | 20 105 824 | 19 789 233 | 8 070 900 | 8 070 900 | 7 650 229 | 7 650 229 | 7 232 997 | 6 758 819 | 39 021 414 |
+<!-- tableau id=p504-t463 pages=504 lignes=AE|CP -->
+|  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement | AE | 479 776 002 | 479 776 002 | 0 | 21 745 191 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 48 180 541 | 48 180 541 | 21 745 191 | 21 745 191 | 22 610 945 | 22 610 945 | 23 479 862 | 24 412 424 | 339 347 039 |
+| Fonctionnement | AE | 8 494 261 | 7 839 933 | 2 442 766 | 2 173 602 | 2 467 194 | 2 231 917 | 2 675 766 | 2 715 892 | 34 826 109 |
+| + | CP | 8 111 526 | 7 447 005 | 2 626 675 | 2 357 511 | 2 656 020 | 2 231 917 | 2 685 757 | 2 715 892 | 34 826 109 |
+| Financement | AE | 40 682 448 | 40 682 448 | 0 | 0 | 0 | 0 | 2 377 501 | 6 758 819 | 39 021 414 |
+| + | CP | 20 105 824 | 19 789 233 | 8 070 900 | 8 070 900 | 7 650 229 | 7 650 229 | 7 232 997 | 6 758 819 | 39 021 414 |
 <!-- /tableau -->
 
 La consommation correspond à la prévision pour l’investissement et le financement. Elle est en retrait pour le fonctionnement du fait de la composante fiscale.

@@ -212,18 +212,17 @@ En fonction de projets immobiliers, le CAS peut régulièrement contribuer, par 
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p010-t688 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t688 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI | 2019 Exécution au 30 Juin 2019 | 2020 |
-| --- | --- | --- |
-| AE CP |  |  |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 55 | 151 |
-| + | 55 | 161 |
-| Amélioration de la performance énergétique du parc immobilier de l’État ( Accélérer la transition écologique ) | 55 | 151 |
-| + | 55 | 161 |
-| Total | 55 | 151 |
-| + | 55 | 161 |
+| Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | AE | 55 | 151 |
+| + | CP | 55 | 161 |
+| Amélioration de la performance énergétique du parc immobilier de l’État ( Accélérer la transition écologique ) | AE | 55 | 151 |
+| + | CP | 55 | 161 |
+| Total | AE | 55 | 151 |
+| + | CP | 55 | 161 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
