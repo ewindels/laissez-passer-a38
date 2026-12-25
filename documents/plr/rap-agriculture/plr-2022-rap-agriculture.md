@@ -3946,53 +3946,51 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p098-t141 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t141 pages=98 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Adaptation des filières | 0 | 0 | 0 | 25 098 | 37 636 | 0 | 0 | 25 098 | 37 636 |
-| 149-21 | 0 | 54 | 42 | 22 298 | 31 343 | 0 | 0 | 22 352 | 31 385 |
-| AT-FEAD | 0 | 400 | 492 | 0 | 0 | 0 | 0 | 400 | 492 |
-| + | 0 | 398 | 350 | 0 | 0 | 0 | 0 | 398 | 350 |
-| Certiveto | 0 | 660 | 660 | 0 | 0 | 0 | 0 | 660 | 660 |
-| + | 0 | 357 | 357 | 0 | 0 | 0 | 0 | 357 | 357 |
-| Coopération ex Adecia | 600 | 0 | 0 | 3 000 | 2 000 | 0 | 0 | 3 600 | 2 600 |
-| + | 315 | 0 | 0 | 1 213 | 1 356 | 0 | 0 | 1 529 | 1 671 |
-| Développement et transfert en agriculture | 0 | 0 | 0 | 0 | 3 500 | 0 | 0 | 0 | 3 500 |
-| + | 0 | 0 | 0 | 1 839 | 1 508 | 0 | 0 | 1 839 | 1 508 |
-| Equarissage | 0 | 4 000 | 4 000 | 0 | 0 | 0 | 0 | 4 000 | 4 000 |
-| + | 0 | 4 152 | 3 948 | 0 | 0 | 0 | 0 | 4 152 | 3 948 |
-| Expadon | 0 | 1 300 | 1 270 | 0 | 0 | 2 000 | 2 348 | 3 300 | 3 618 |
-| + | 0 | 1 272 | 1 013 | 0 | 0 | 2 099 | 1 806 | 3 371 | 2 818 |
-| FSE+ | 0 | 0 | 0 | 141 688 | 57 950 | 0 | 0 | 141 688 | 57 950 |
-| + | 0 | 0 | 0 | 123 854 | 21 736 | 0 | 0 | 123 854 | 21 736 |
-| GesGestion de crise | 0 | 0 | 0 | 5 800 | 5 800 | 0 | 0 | 5 800 | 5 800 |
-| 149-22 | 0 | 536 | 334 | 2 581 | 2 581 | 16 | 15 | 3 133 | 2 930 |
-| Gestion durable des pêches et aquaculture | 0 | 0 | 0 | 3 577 | 5 986 | 0 | 0 | 3 577 | 5 986 |
-| + | 0 | 0 | 0 | 1 176 | 3 979 | 327 | 153 | 1 503 | 4 133 |
-| gestion FEAD | 0 | 600 | 600 | 0 | 0 | 0 | 0 | 600 | 600 |
-| + | 0 | 1 475 | 1 305 | 0 | 0 | 0 | 0 | 1 475 | 1 305 |
-| Immobilier | 0 | 4 932 | 20 309 | 0 | 0 | 439 | 444 | 5 371 | 20 753 |
-| + | 0 | 6 601 | 19 710 | 0 | 0 | 188 | 212 | 6 789 | 19 922 |
-| Inclusion sociale et protection des | 0 | 0 | 0 | 50 127 | 170 000 | 0 | 0 | 50 127 | 170 000 |
-| + | 0 | 0 | 0 | 10 770 | 135 193 | 0 | 0 | 10 770 | 135 193 |
-| personnes |  |  |  |  |  |  |  |  |  |
-| Informatique | 0 | 3 712 | 3 892 | 0 | 0 | 9 066 | 10 220 | 12 778 | 14 113 |
-| + | 0 | 3 263 | 4 089 | 0 | 0 | 9 123 | 9 668 | 12 386 | 13 757 |
-| Moyens généraux | 0 | 6 897 | 7 829 | 0 | 0 | 218 | 273 | 7 114 | 8 102 |
-| + | 0 | 7 189 | 8 249 | 0 | 0 | 116 | 135 | 7 304 | 8 384 |
-| Plan de relance | 0 | 1 460 | 1 510 | 0 | 0 | 240 | 350 | 1 700 | 1 860 |
-| + | 0 | 446 | 247 | 52 008 | 5 781 | 16 | 58 | 52 470 | 6 085 |
-| Plan de relance | 0 | 0 | 0 | 234 520 | 325 330 | 0 | 0 | 234 520 | 325 330 |
-| + | 0 | 1 318 | 1 176 | 144 789 | 251 997 | 60 | 106 | 146 167 | 253 280 |
-| Recherche appliquée et innovation en | 0 | 0 | 0 | 12 200 | 14 440 | 0 | 0 | 12 200 | 14 440 |
-| + | 0 | 0 | 0 | 22 834 | 8 105 | 0 | 0 | 22 834 | 8 105 |
-| agriculture 776 |  |  |  |  |  |  |  |  |  |
-| Ressources humaines | 78 198 | 886 | 709 | 0 | 0 | 0 | 0 | 79 083 | 78 906 |
-| + | 77 903 | 864 | 768 | 0 | 0 | 0 | 0 | 78 767 | 78 671 |
-| Total | 78 798 | 24 846 | 41 271 | 476 010 | 622 642 | 11 963 | 13 635 | 591 616 | 756 346 |
-| + | 78 218 | 27 925 | 41 587 | 383 363 | 463 580 | 11 945 | 12 152 | 501 450 | 595 537 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Adaptation des filières |  | 0 | 0 | 0 | 25 098 | 37 636 | 0 | 0 | 25 098 | 37 636 |
+| 149-21 |  | 0 | 54 | 42 | 22 298 | 31 343 | 0 | 0 | 22 352 | 31 385 |
+| AT-FEAD | Budget initial | 0 | 400 | 492 | 0 | 0 | 0 | 0 | 400 | 492 |
+| + | Compte financier * | 0 | 398 | 350 | 0 | 0 | 0 | 0 | 398 | 350 |
+| Certiveto | Budget initial | 0 | 660 | 660 | 0 | 0 | 0 | 0 | 660 | 660 |
+| + | Compte financier * | 0 | 357 | 357 | 0 | 0 | 0 | 0 | 357 | 357 |
+| Coopération ex Adecia | Budget initial | 600 | 0 | 0 | 3 000 | 2 000 | 0 | 0 | 3 600 | 2 600 |
+| + | Compte financier * | 315 | 0 | 0 | 1 213 | 1 356 | 0 | 0 | 1 529 | 1 671 |
+| Développement et transfert en agriculture | Budget initial | 0 | 0 | 0 | 0 | 3 500 | 0 | 0 | 0 | 3 500 |
+| + | Compte financier * | 0 | 0 | 0 | 1 839 | 1 508 | 0 | 0 | 1 839 | 1 508 |
+| Equarissage | Budget initial | 0 | 4 000 | 4 000 | 0 | 0 | 0 | 0 | 4 000 | 4 000 |
+| + | Compte financier * | 0 | 4 152 | 3 948 | 0 | 0 | 0 | 0 | 4 152 | 3 948 |
+| Expadon | Budget initial | 0 | 1 300 | 1 270 | 0 | 0 | 2 000 | 2 348 | 3 300 | 3 618 |
+| + | Compte financier * | 0 | 1 272 | 1 013 | 0 | 0 | 2 099 | 1 806 | 3 371 | 2 818 |
+| FSE+ | Budget initial | 0 | 0 | 0 | 141 688 | 57 950 | 0 | 0 | 141 688 | 57 950 |
+| + | Compte financier * | 0 | 0 | 0 | 123 854 | 21 736 | 0 | 0 | 123 854 | 21 736 |
+| GesGestion de crise |  | 0 | 0 | 0 | 5 800 | 5 800 | 0 | 0 | 5 800 | 5 800 |
+| 149-22 |  | 0 | 536 | 334 | 2 581 | 2 581 | 16 | 15 | 3 133 | 2 930 |
+| Gestion durable des pêches et aquaculture | Budget initial | 0 | 0 | 0 | 3 577 | 5 986 | 0 | 0 | 3 577 | 5 986 |
+| + | Compte financier * | 0 | 0 | 0 | 1 176 | 3 979 | 327 | 153 | 1 503 | 4 133 |
+| gestion FEAD | Budget initial | 0 | 600 | 600 | 0 | 0 | 0 | 0 | 600 | 600 |
+| + | Compte financier * | 0 | 1 475 | 1 305 | 0 | 0 | 0 | 0 | 1 475 | 1 305 |
+| Immobilier | Budget initial | 0 | 4 932 | 20 309 | 0 | 0 | 439 | 444 | 5 371 | 20 753 |
+| + | Compte financier * | 0 | 6 601 | 19 710 | 0 | 0 | 188 | 212 | 6 789 | 19 922 |
+| Inclusion sociale et protection des personnes | Budget initial | 0 | 0 | 0 | 50 127 | 170 000 | 0 | 0 | 50 127 | 170 000 |
+| + | Compte financier * | 0 | 0 | 0 | 10 770 | 135 193 | 0 | 0 | 10 770 | 135 193 |
+| Informatique | Budget initial | 0 | 3 712 | 3 892 | 0 | 0 | 9 066 | 10 220 | 12 778 | 14 113 |
+| + | Compte financier * | 0 | 3 263 | 4 089 | 0 | 0 | 9 123 | 9 668 | 12 386 | 13 757 |
+| Moyens généraux | Budget initial | 0 | 6 897 | 7 829 | 0 | 0 | 218 | 273 | 7 114 | 8 102 |
+| + | Compte financier * | 0 | 7 189 | 8 249 | 0 | 0 | 116 | 135 | 7 304 | 8 384 |
+| Plan de relance | Budget initial | 0 | 1 460 | 1 510 | 0 | 0 | 240 | 350 | 1 700 | 1 860 |
+| + | Compte financier * | 0 | 446 | 247 | 52 008 | 5 781 | 16 | 58 | 52 470 | 6 085 |
+| Plan de relance | Budget initial | 0 | 0 | 0 | 234 520 | 325 330 | 0 | 0 | 234 520 | 325 330 |
+| + | Compte financier * | 0 | 1 318 | 1 176 | 144 789 | 251 997 | 60 | 106 | 146 167 | 253 280 |
+| Recherche appliquée et innovation en agriculture 776 | Budget initial | 0 | 0 | 0 | 12 200 | 14 440 | 0 | 0 | 12 200 | 14 440 |
+| + | Compte financier * | 0 | 0 | 0 | 22 834 | 8 105 | 0 | 0 | 22 834 | 8 105 |
+| Ressources humaines | Budget initial | 78 198 | 886 | 709 | 0 | 0 | 0 | 0 | 79 083 | 78 906 |
+| + | Compte financier * | 77 903 | 864 | 768 | 0 | 0 | 0 | 0 | 78 767 | 78 671 |
+| Total | Budget initial | 78 798 | 24 846 | 41 271 | 476 010 | 622 642 | 11 963 | 13 635 | 591 616 | 756 346 |
+| + | Compte financier * | 78 218 | 27 925 | 41 587 | 383 363 | 463 580 | 11 945 | 12 152 | 501 450 | 595 537 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

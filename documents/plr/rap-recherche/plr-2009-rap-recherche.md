@@ -10686,43 +10686,41 @@ La montée en puissance de l’ANR s’est poursuivie en 2009, participant ainsi
 
 ###### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p244-t255 pages=244 -->
+<!-- tableau id=p244-t255 pages=244 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |
-| › 01 | Pilotage et animation (libellé modifié) | 40 187 061 |  | 83 618 026 | 123 805 087 | 124 005 087 |
-| + |  | 15 168 513 | 246 781 | 40 219 776 |  | 55 635 070 |
-| ›› 02 | Agence nationale de la recherche (libellé modifié) | 951 978 111 |  | 0 | 951 978 111 | 951 978 111 |
-| + |  | 850 804 318 |  | 48 433 265 |  | 899 237 583 |
-| ›› 03 | Dispositifs d’aide à la formation à |  |  |  |  |  |
-| › | et par la recherche | 24 473 264 |  | 50 983 807 |  | 75 457 071 |
-| ›› 04 | Renforcement des liens entre |  |  |  |  |  |
-| › | science et société | 1 373 859 |  | 6 666 661 |  | 8 040 520 |
-| ›› 05 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 1 028 294 533 |  | 86 936 234 | 1 115 230 767 | 1 115 230 767 |
-| + |  | 974 585 983 |  | 86 108 137 |  | 1 060 694 120 |
-| ›› 06 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 478 285 448 |  | 521 000 | 478 806 448 | 478 806 448 |
-| + |  | 455 782 263 |  | 581 000 |  | 456 363 263 |
-| ›› 07 | Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur | 538 106 277 |  |  | 538 106 277 | 538 106 277 |
-| + |  | 514 376 039 |  |  |  | 514 376 039 |
-| ›› 08 | Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | 209 350 170 |  | 140 413 271 | 349 763 441 | 349 763 441 |
-| + |  | 200 344 439 |  | 107 152 169 |  | 307 496 608 |
-| ›› 09 | Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement | 262 202 062 |  | 27 887 379 | 290 089 441 | 290 089 441 |
-| + |  | 250 860 200 |  | 26 849 473 |  | 277 709 673 |
-| ›› 10 | Recherches scientifiques en sciences de l’homme et de la société | 303 214 528 |  | 1 354 621 | 304 569 149 | 304 569 149 |
-| + |  | 289 285 933 |  | 1 181 084 |  | 290 467 017 |
-| ›› 11 | Recherches interdisciplinaires et transversales | 58 487 225 |  |  | 58 487 225 | 58 487 225 |
-| + |  | 56 136 289 |  |  |  | 56 136 289 |
-| ›› 12 | Diffusion, valorisation et transfert des connaissances et des technologies | 67 975 257 |  |  | 67 975 257 | 67 975 257 |
-| + |  | 64 338 599 |  |  |  | 64 338 599 |
-| ›› 13 | Grandes infrastructures de recherche | 204 820 000 |  | 5 500 000 | 210 320 000 | 210 320 000 |
-| + |  | 196 552 133 |  | 39 400 000 |  | 235 952 133 |
-| ›› 14 | Moyens généraux et d’appui à la recherche | 493 365 632 |  |  | 493 365 632 | 493 365 632 |
-| + |  | 491 591 279 |  |  |  | 491 591 279 |
-| Total des AE prévues en LFI |  | 4 636 266 304 |  | 346 230 531 | 4 982 496 835 | 4 982 696 835 |
-| Total des AE consommées |  | 4 385 673 111 | 246 781 | 407 575 372 |  | 4 793 495 264 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Pilotage et animation (libellé modifié) | Prévision LFI 2008 | 40 187 061 |  | 83 618 026 | 123 805 087 | 124 005 087 |
+| + |  | Consommation 2008 | 15 168 513 | 246 781 | 40 219 776 |  | 55 635 070 |
+| 02 | Agence nationale de la recherche (libellé modifié) | Prévision LFI 2008 | 951 978 111 |  | 0 | 951 978 111 | 951 978 111 |
+| + |  | Consommation 2008 | 850 804 318 |  | 48 433 265 |  | 899 237 583 |
+| 03 | Dispositifs d’aide à la formation à et par la recherche |  |  |  |  |  |  |
+| + |  | Consommation 2008 | 24 473 264 |  | 50 983 807 |  | 75 457 071 |
+| 04 | Renforcement des liens entre science et société |  |  |  |  |  |  |
+| + |  | Consommation 2008 | 1 373 859 |  | 6 666 661 |  | 8 040 520 |
+| 05 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | Prévision LFI 2008 | 1 028 294 533 |  | 86 936 234 | 1 115 230 767 | 1 115 230 767 |
+| + |  | Consommation 2008 | 974 585 983 |  | 86 108 137 |  | 1 060 694 120 |
+| 06 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | Prévision LFI 2008 | 478 285 448 |  | 521 000 | 478 806 448 | 478 806 448 |
+| + |  | Consommation 2008 | 455 782 263 |  | 581 000 |  | 456 363 263 |
+| 07 | Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur | Prévision LFI 2008 | 538 106 277 |  |  | 538 106 277 | 538 106 277 |
+| + |  | Consommation 2008 | 514 376 039 |  |  |  | 514 376 039 |
+| 08 | Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | Prévision LFI 2008 | 209 350 170 |  | 140 413 271 | 349 763 441 | 349 763 441 |
+| + |  | Consommation 2008 | 200 344 439 |  | 107 152 169 |  | 307 496 608 |
+| 09 | Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement | Prévision LFI 2008 | 262 202 062 |  | 27 887 379 | 290 089 441 | 290 089 441 |
+| + |  | Consommation 2008 | 250 860 200 |  | 26 849 473 |  | 277 709 673 |
+| 10 | Recherches scientifiques en sciences de l’homme et de la société | Prévision LFI 2008 | 303 214 528 |  | 1 354 621 | 304 569 149 | 304 569 149 |
+| + |  | Consommation 2008 | 289 285 933 |  | 1 181 084 |  | 290 467 017 |
+| 11 | Recherches interdisciplinaires et transversales | Prévision LFI 2008 | 58 487 225 |  |  | 58 487 225 | 58 487 225 |
+| + |  | Consommation 2008 | 56 136 289 |  |  |  | 56 136 289 |
+| 12 | Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI 2008 | 67 975 257 |  |  | 67 975 257 | 67 975 257 |
+| + |  | Consommation 2008 | 64 338 599 |  |  |  | 64 338 599 |
+| 13 | Grandes infrastructures de recherche | Prévision LFI 2008 | 204 820 000 |  | 5 500 000 | 210 320 000 | 210 320 000 |
+| + |  | Consommation 2008 | 196 552 133 |  | 39 400 000 |  | 235 952 133 |
+| 14 | Moyens généraux et d’appui à la recherche | Prévision LFI 2008 | 493 365 632 |  |  | 493 365 632 | 493 365 632 |
+| + |  | Consommation 2008 | 491 591 279 |  |  |  | 491 591 279 |
+| Total des AE prévues en LFI |  |  | 4 636 266 304 |  | 346 230 531 | 4 982 496 835 | 4 982 696 835 |
+| Total des AE consommées |  |  | 4 385 673 111 | 246 781 | 407 575 372 |  | 4 793 495 264 |
 <!-- /tableau -->
 
 <!-- p. 245 -->
@@ -10730,43 +10728,41 @@ La montée en puissance de l’ANR s’est poursuivie en 2009, participant ainsi
 
 ###### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p245-t254 pages=245 -->
+<!-- tableau id=p245-t254 pages=245 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |
-| › 01 | Pilotage et animation (libellé modifié) | 40 187 061 |  | 83 618 026 | 123 805 087 | 124 005 087 |
-| + |  | 15 201 892 | 246 781 | 41 310 899 |  | 56 759 572 |
-| ›› 02 | Agence nationale de la recherche (libellé modifié) | 951 978 111 |  | 0 | 951 978 111 | 951 978 111 |
-| + |  | 700 797 318 |  | 40 421 872 |  | 741 219 190 |
-| ›› 03 | Dispositifs d’aide à la formation à |  |  |  |  |  |
-| › | et par la recherche | 24 490 948 |  | 48 842 518 |  | 73 333 466 |
-| ›› 04 | Renforcement des liens entre |  |  |  |  |  |
-| › | science et société | 1 435 318 |  | 6 655 592 |  | 8 090 910 |
-| ›› 05 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 1 028 294 533 |  | 86 936 234 | 1 115 230 767 | 1 115 230 767 |
-| + |  | 1 023 435 177 |  | 86 108 137 |  | 1 109 543 314 |
-| ›› 06 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 478 285 448 |  | 521 000 | 478 806 448 | 478 806 448 |
-| + |  | 468 978 381 |  | 581 000 |  | 469 559 381 |
-| ›› 07 | Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur | 538 106 277 |  |  | 538 106 277 | 538 106 277 |
-| + |  | 536 848 615 |  |  |  | 536 848 615 |
-| ›› 08 | Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | 209 350 170 |  | 140 413 271 | 349 763 441 | 349 763 441 |
-| + |  | 209 983 957 |  | 107 152 169 |  | 317 136 126 |
-| ›› 09 | Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement | 262 202 062 |  | 27 887 379 | 290 089 441 | 290 089 441 |
-| + |  | 261 800 292 |  | 26 849 473 |  | 288 649 765 |
-| ›› 10 | Recherches scientifiques en sciences de l’homme et de la société | 303 214 528 |  | 1 354 621 | 304 569 149 | 304 569 149 |
-| + |  | 300 803 071 |  | 1 181 084 |  | 301 984 155 |
-| ›› 11 | Recherches interdisciplinaires et transversales | 58 487 225 |  |  | 58 487 225 | 58 487 225 |
-| + |  | 59 226 834 |  |  |  | 59 226 834 |
-| ›› 12 | Diffusion, valorisation et transfert des connaissances et des technologies | 67 975 257 |  |  | 67 975 257 | 67 975 257 |
-| + |  | 67 136 825 |  |  |  | 67 136 825 |
-| ›› 13 | Grandes infrastructures de recherche | 204 820 000 |  | 5 500 000 | 210 320 000 | 210 320 000 |
-| + |  | 207 560 852 |  | 39 400 000 |  | 246 960 852 |
-| ›› 14 | Moyens généraux et d’appui à la recherche | 493 365 632 |  |  | 493 365 632 | 493 365 632 |
-| + |  | 506 580 535 |  |  |  | 506 580 535 |
-| Total des CP prévus en LFI |  | 4 636 266 304 |  | 346 230 531 | 4 982 496 835 | 4 982 696 835 |
-| Total des CP consommés |  | 4 384 280 015 | 246 781 | 398 502 744 |  | 4 783 029 540 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Pilotage et animation (libellé modifié) | Prévision LFI 2008 | 40 187 061 |  | 83 618 026 | 123 805 087 | 124 005 087 |
+| + |  | Consommation 2008 | 15 201 892 | 246 781 | 41 310 899 |  | 56 759 572 |
+| 02 | Agence nationale de la recherche (libellé modifié) | Prévision LFI 2008 | 951 978 111 |  | 0 | 951 978 111 | 951 978 111 |
+| + |  | Consommation 2008 | 700 797 318 |  | 40 421 872 |  | 741 219 190 |
+| 03 | Dispositifs d’aide à la formation à et par la recherche |  |  |  |  |  |  |
+| + |  | Consommation 2008 | 24 490 948 |  | 48 842 518 |  | 73 333 466 |
+| 04 | Renforcement des liens entre science et société |  |  |  |  |  |  |
+| + |  | Consommation 2008 | 1 435 318 |  | 6 655 592 |  | 8 090 910 |
+| 05 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | Prévision LFI 2008 | 1 028 294 533 |  | 86 936 234 | 1 115 230 767 | 1 115 230 767 |
+| + |  | Consommation 2008 | 1 023 435 177 |  | 86 108 137 |  | 1 109 543 314 |
+| 06 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | Prévision LFI 2008 | 478 285 448 |  | 521 000 | 478 806 448 | 478 806 448 |
+| + |  | Consommation 2008 | 468 978 381 |  | 581 000 |  | 469 559 381 |
+| 07 | Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur | Prévision LFI 2008 | 538 106 277 |  |  | 538 106 277 | 538 106 277 |
+| + |  | Consommation 2008 | 536 848 615 |  |  |  | 536 848 615 |
+| 08 | Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | Prévision LFI 2008 | 209 350 170 |  | 140 413 271 | 349 763 441 | 349 763 441 |
+| + |  | Consommation 2008 | 209 983 957 |  | 107 152 169 |  | 317 136 126 |
+| 09 | Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement | Prévision LFI 2008 | 262 202 062 |  | 27 887 379 | 290 089 441 | 290 089 441 |
+| + |  | Consommation 2008 | 261 800 292 |  | 26 849 473 |  | 288 649 765 |
+| 10 | Recherches scientifiques en sciences de l’homme et de la société | Prévision LFI 2008 | 303 214 528 |  | 1 354 621 | 304 569 149 | 304 569 149 |
+| + |  | Consommation 2008 | 300 803 071 |  | 1 181 084 |  | 301 984 155 |
+| 11 | Recherches interdisciplinaires et transversales | Prévision LFI 2008 | 58 487 225 |  |  | 58 487 225 | 58 487 225 |
+| + |  | Consommation 2008 | 59 226 834 |  |  |  | 59 226 834 |
+| 12 | Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI 2008 | 67 975 257 |  |  | 67 975 257 | 67 975 257 |
+| + |  | Consommation 2008 | 67 136 825 |  |  |  | 67 136 825 |
+| 13 | Grandes infrastructures de recherche | Prévision LFI 2008 | 204 820 000 |  | 5 500 000 | 210 320 000 | 210 320 000 |
+| + |  | Consommation 2008 | 207 560 852 |  | 39 400 000 |  | 246 960 852 |
+| 14 | Moyens généraux et d’appui à la recherche | Prévision LFI 2008 | 493 365 632 |  |  | 493 365 632 | 493 365 632 |
+| + |  | Consommation 2008 | 506 580 535 |  |  |  | 506 580 535 |
+| Total des CP prévus en LFI |  |  | 4 636 266 304 |  | 346 230 531 | 4 982 496 835 | 4 982 696 835 |
+| Total des CP consommés |  |  | 4 384 280 015 | 246 781 | 398 502 744 |  | 4 783 029 540 |
 <!-- /tableau -->
 
 <!-- p. 246 -->
@@ -22756,45 +22752,42 @@ Dans l’ensemble des domaines couverts par le programme 190, les actions de rec
 
 ###### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p598-t254 pages=598 -->
+<!-- tableau id=p598-t254 pages=598 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2009 Consommation 2009 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche et développement dans le domaine du génie civil et de | 44 368 004 |  | 2 138 337 |  | 46 506 341 | 46 506 341 |
-| + |  | 43 913 277 |  | 2 639 106 |  | 46 552 383 |  |
-| › | l’aménagement |  |  |  |  |  |  |
-|  | 01-01 Conception, construction, développement durable (libellé | 198 915 |  | 2 138 337 |  | 2 337 252 | 2 337 252 |
-| + |  | -227 842 |  | 2 639 106 |  | 2 411 264 |  |
-|  | modifié) |  |  |  |  |  |  |
-|  | 01-02 Laboratoire central des ponts et chaussées (LCPC) | 44 169 089 |  |  |  | 44 169 089 | 44 169 089 |
-| + |  | 44 141 119 |  |  |  | 44 141 119 |  |
-| › 02 | Recherche et développement dans le domaine de l’aéronautique civile |  |  | 122 000 000 | 159 453 958 | 281 453 958 | 281 453 958 |
-| + |  |  |  | 133 789 033 | 124 198 000 | 257 987 033 |  |
-|  | 02-01 Recherche en amont et subventions à divers organismes |  |  | 122 000 000 |  | 122 000 000 | 122 000 000 |
-| + |  |  |  | 123 789 033 |  | 123 789 033 |  |
-|  | 02-02 Grands programmes et équipements |  |  |  | 159 453 958 | 159 453 958 | 159 453 958 |
-| + |  |  |  | 10 000 000 | 124 198 000 | 134 198 000 |  |
-| › 03 | Recherche et développement dans le domaine des transports | 47 291 053 |  | 3 482 015 |  | 50 773 068 | 50 773 068 |
-| + |  | 45 462 657 | 2 130 | 5 396 617 |  | 50 861 404 |  |
-|  | 03-01 Recherche en matière de transports | 3 181 639 |  | 2 288 524 |  | 5 470 163 | 5 470 163 |
-| + | (PREDIT) | 929 164 |  | 5 408 908 |  | 6 338 072 |  |
-|  | 03-02 Recherche en matière de transports | 795 660 |  | 1 193 491 |  | 1 989 151 | 1 989 151 |
-| + | (autres programmes) | 1 255 184 | 2 130 | -12 291 |  | 1 245 023 |  |
-|  | 03-03 Institut national de recherche sur les transports et leur sécurité (INRETS) | 43 313 754 |  |  |  | 43 313 754 | 43 313 754 |
-| + |  | 43 278 309 |  |  |  | 43 278 309 |  |
-| › 04 | Recherche et développement dans le domaine de l’urbanisme et du | 24 645 576 |  | 2 426 764 |  | 27 072 340 | 27 102 340 |
-| + |  | 25 953 382 |  | 802 931 |  | 26 756 313 |  |
-| › | logement |  |  |  |  |  |  |
-|  | 04-01 Plan urbanisme, construction et architecture (PUCA) | 706 149 |  | 2 426 764 |  | 3 132 913 | 3 162 913 |
-| + |  | 1 871 464 |  | 802 931 |  | 2 674 395 |  |
-|  | 04-02 Centre scientifique et technique du bâtiment | 23 939 427 |  |  |  | 23 939 427 | 23 939 427 |
-| + |  | 24 081 918 |  |  |  | 24 081 918 |  |
-| Total des AE prévues en LFI |  | 116 304 633 |  | 130 047 116 | 159 453 958 | 405 805 707 | 405 835 707 |
-| Ouvertures par voie de FDC et ADP |  | \+17 595 |  |  |  | \+17 595 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -6 361 990 |  |  |  | -6 361 990 |  |
-| Total des AE ouvertes |  | 399 461 312 |  |  |  | 399 461 312 |  |
-| Total des AE consommées |  | 115 329 316 | 2 130 | 142 627 687 | 124 198 000 | 382 157 133 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | Prévision LFI 2009 | 44 368 004 |  | 2 138 337 |  | 46 506 341 | 46 506 341 |
+| + |  | Consommation 2009 | 43 913 277 |  | 2 639 106 |  | 46 552 383 |  |
+| › 01-01 | Conception, construction, développement durable (libellé modifié) | Prévision LFI 2009 | 198 915 |  | 2 138 337 |  | 2 337 252 | 2 337 252 |
+| + |  | Consommation 2009 | -227 842 |  | 2 639 106 |  | 2 411 264 |  |
+| › 01-02 | Laboratoire central des ponts et chaussées (LCPC) | Prévision LFI 2009 | 44 169 089 |  |  |  | 44 169 089 | 44 169 089 |
+| + |  | Consommation 2009 | 44 141 119 |  |  |  | 44 141 119 |  |
+| 02 | Recherche et développement dans le domaine de l’aéronautique civile | Prévision LFI 2009 |  |  | 122 000 000 | 159 453 958 | 281 453 958 | 281 453 958 |
+| + |  | Consommation 2009 |  |  | 133 789 033 | 124 198 000 | 257 987 033 |  |
+| › 02-01 | Recherche en amont et subventions à divers organismes | Prévision LFI 2009 |  |  | 122 000 000 |  | 122 000 000 | 122 000 000 |
+| + |  | Consommation 2009 |  |  | 123 789 033 |  | 123 789 033 |  |
+| › 02-02 | Grands programmes et équipements | Prévision LFI 2009 |  |  |  | 159 453 958 | 159 453 958 | 159 453 958 |
+| + |  | Consommation 2009 |  |  | 10 000 000 | 124 198 000 | 134 198 000 |  |
+| 03 | Recherche et développement dans le domaine des transports | Prévision LFI 2009 | 47 291 053 |  | 3 482 015 |  | 50 773 068 | 50 773 068 |
+| + |  | Consommation 2009 | 45 462 657 | 2 130 | 5 396 617 |  | 50 861 404 |  |
+| › 03-01 | Recherche en matière de transports (PREDIT) | Prévision LFI 2009 | 3 181 639 |  | 2 288 524 |  | 5 470 163 | 5 470 163 |
+| + |  | Consommation 2009 | 929 164 |  | 5 408 908 |  | 6 338 072 |  |
+| › 03-02 | Recherche en matière de transports (autres programmes) | Prévision LFI 2009 | 795 660 |  | 1 193 491 |  | 1 989 151 | 1 989 151 |
+| + |  | Consommation 2009 | 1 255 184 | 2 130 | -12 291 |  | 1 245 023 |  |
+| › 03-03 | Institut national de recherche sur les transports et leur sécurité (INRETS) | Prévision LFI 2009 | 43 313 754 |  |  |  | 43 313 754 | 43 313 754 |
+| + |  | Consommation 2009 | 43 278 309 |  |  |  | 43 278 309 |  |
+| 04 | Recherche et développement dans le domaine de l’urbanisme et du logement | Prévision LFI 2009 | 24 645 576 |  | 2 426 764 |  | 27 072 340 | 27 102 340 |
+| + |  | Consommation 2009 | 25 953 382 |  | 802 931 |  | 26 756 313 |  |
+| › 04-01 | Plan urbanisme, construction et architecture (PUCA) | Prévision LFI 2009 | 706 149 |  | 2 426 764 |  | 3 132 913 | 3 162 913 |
+| + |  | Consommation 2009 | 1 871 464 |  | 802 931 |  | 2 674 395 |  |
+| › 04-02 | Centre scientifique et technique du bâtiment | Prévision LFI 2009 | 23 939 427 |  |  |  | 23 939 427 | 23 939 427 |
+| + |  | Consommation 2009 | 24 081 918 |  |  |  | 24 081 918 |  |
+| Total des AE prévues en LFI |  |  | 116 304 633 |  | 130 047 116 | 159 453 958 | 405 805 707 | 405 835 707 |
+| Ouvertures par voie de FDC et ADP |  |  | \+17 595 |  |  |  | \+17 595 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -6 361 990 |  |  |  | -6 361 990 |  |
+| Total des AE ouvertes |  |  | 399 461 312 |  |  |  | 399 461 312 |  |
+| Total des AE consommées |  |  | 115 329 316 | 2 130 | 142 627 687 | 124 198 000 | 382 157 133 |  |
 <!-- /tableau -->
 
 <!-- p. 599 -->
@@ -22802,45 +22795,42 @@ Dans l’ensemble des domaines couverts par le programme 190, les actions de rec
 
 ###### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p599-t254 pages=599 -->
+<!-- tableau id=p599-t254 pages=599 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2009 Consommation 2009 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche et développement dans le domaine du génie civil et de | 44 368 004 |  | 1 588 337 |  | 45 956 341 | 45 956 341 |
-| + |  | 44 305 259 |  | 1 143 695 |  | 45 448 954 |  |
-| › | l’aménagement |  |  |  |  |  |  |
-|  | 01-01 Conception, construction, développement durable (libellé | 198 915 |  | 1 588 337 |  | 1 787 252 | 1 787 252 |
-| + |  | 164 140 |  | 1 143 695 |  | 1 307 835 |  |
-|  | modifié) |  |  |  |  |  |  |
-|  | 01-02 Laboratoire central des ponts et chaussées (LCPC) | 44 169 089 |  |  |  | 44 169 089 | 44 169 089 |
-| + |  | 44 141 119 |  |  |  | 44 141 119 |  |
-| › 02 | Recherche et développement dans le domaine de l’aéronautique civile |  |  | 72 000 000 | 133 453 958 | 205 453 958 | 205 453 958 |
-| + |  |  |  | 77 696 102 | 109 555 684 | 187 251 786 |  |
-|  | 02-01 Recherche en amont et subventions à divers organismes |  |  | 72 000 000 |  | 72 000 000 | 72 000 000 |
-| + |  |  |  | 77 696 102 |  | 77 696 102 |  |
-|  | 02-02 Grands programmes et équipements |  |  |  | 133 453 958 | 133 453 958 | 133 453 958 |
-| + |  |  |  | 0 | 109 555 684 | 109 555 684 |  |
-| › 03 | Recherche et développement dans le domaine des transports | 47 291 053 |  | 2 882 015 |  | 50 173 068 | 50 173 068 |
-| + |  | 45 944 745 | 0 | 2 080 248 |  | 48 024 993 |  |
-|  | 03-01 Recherche en matière de transports | 3 181 639 |  | 1 988 524 |  | 5 170 163 | 5 170 163 |
-| + | (PREDIT) | 1 443 486 |  | 1 767 642 |  | 3 211 128 |  |
-|  | 03-02 Recherche en matière de transports | 795 660 |  | 893 491 |  | 1 689 151 | 1 689 151 |
-| + | (autres programmes) | 1 222 950 | 0 | 312 606 |  | 1 535 556 |  |
-|  | 03-03 Institut national de recherche sur les transports et leur sécurité (INRETS) | 43 313 754 |  |  |  | 43 313 754 | 43 313 754 |
-| + |  | 43 278 309 |  |  |  | 43 278 309 |  |
-| › 04 | Recherche et développement dans le domaine de l’urbanisme et du | 24 635 576 |  | 2 086 764 |  | 26 722 340 | 26 752 340 |
-| + |  | 26 938 278 |  | 1 177 384 |  | 28 115 662 |  |
-| › | logement |  |  |  |  |  |  |
-|  | 04-01 Plan urbanisme, construction et architecture (PUCA) | 696 149 |  | 2 086 764 |  | 2 782 913 | 2 812 913 |
-| + |  | 2 856 360 |  | 1 177 384 |  | 4 033 744 |  |
-|  | 04-02 Centre scientifique et technique du bâtiment | 23 939 427 |  |  |  | 23 939 427 | 23 939 427 |
-| + |  | 24 081 918 |  |  |  | 24 081 918 |  |
-| Total des CP prévus en LFI |  | 116 294 633 |  | 78 557 116 | 133 453 958 | 328 305 707 | 328 335 707 |
-| Ouvertures par voie de FDC et ADP |  | \+17 595 |  |  |  | \+17 595 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -10 211 206 |  |  |  | -10 211 206 |  |
-| Total des CP ouverts |  | 318 112 096 |  |  |  | 318 112 096 |  |
-| Total des CP consommés |  | 117 188 282 | 0 | 82 097 429 | 109 555 684 | 308 841 395 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | Prévision LFI 2009 | 44 368 004 |  | 1 588 337 |  | 45 956 341 | 45 956 341 |
+| + |  | Consommation 2009 | 44 305 259 |  | 1 143 695 |  | 45 448 954 |  |
+| › 01-01 | Conception, construction, développement durable (libellé modifié) | Prévision LFI 2009 | 198 915 |  | 1 588 337 |  | 1 787 252 | 1 787 252 |
+| + |  | Consommation 2009 | 164 140 |  | 1 143 695 |  | 1 307 835 |  |
+| › 01-02 | Laboratoire central des ponts et chaussées (LCPC) | Prévision LFI 2009 | 44 169 089 |  |  |  | 44 169 089 | 44 169 089 |
+| + |  | Consommation 2009 | 44 141 119 |  |  |  | 44 141 119 |  |
+| 02 | Recherche et développement dans le domaine de l’aéronautique civile | Prévision LFI 2009 |  |  | 72 000 000 | 133 453 958 | 205 453 958 | 205 453 958 |
+| + |  | Consommation 2009 |  |  | 77 696 102 | 109 555 684 | 187 251 786 |  |
+| › 02-01 | Recherche en amont et subventions à divers organismes | Prévision LFI 2009 |  |  | 72 000 000 |  | 72 000 000 | 72 000 000 |
+| + |  | Consommation 2009 |  |  | 77 696 102 |  | 77 696 102 |  |
+| › 02-02 | Grands programmes et équipements | Prévision LFI 2009 |  |  |  | 133 453 958 | 133 453 958 | 133 453 958 |
+| + |  | Consommation 2009 |  |  | 0 | 109 555 684 | 109 555 684 |  |
+| 03 | Recherche et développement dans le domaine des transports | Prévision LFI 2009 | 47 291 053 |  | 2 882 015 |  | 50 173 068 | 50 173 068 |
+| + |  | Consommation 2009 | 45 944 745 | 0 | 2 080 248 |  | 48 024 993 |  |
+| › 03-01 | Recherche en matière de transports (PREDIT) | Prévision LFI 2009 | 3 181 639 |  | 1 988 524 |  | 5 170 163 | 5 170 163 |
+| + |  | Consommation 2009 | 1 443 486 |  | 1 767 642 |  | 3 211 128 |  |
+| › 03-02 | Recherche en matière de transports (autres programmes) | Prévision LFI 2009 | 795 660 |  | 893 491 |  | 1 689 151 | 1 689 151 |
+| + |  | Consommation 2009 | 1 222 950 | 0 | 312 606 |  | 1 535 556 |  |
+| › 03-03 | Institut national de recherche sur les transports et leur sécurité (INRETS) | Prévision LFI 2009 | 43 313 754 |  |  |  | 43 313 754 | 43 313 754 |
+| + |  | Consommation 2009 | 43 278 309 |  |  |  | 43 278 309 |  |
+| 04 | Recherche et développement dans le domaine de l’urbanisme et du logement | Prévision LFI 2009 | 24 635 576 |  | 2 086 764 |  | 26 722 340 | 26 752 340 |
+| + |  | Consommation 2009 | 26 938 278 |  | 1 177 384 |  | 28 115 662 |  |
+| › 04-01 | Plan urbanisme, construction et architecture (PUCA) | Prévision LFI 2009 | 696 149 |  | 2 086 764 |  | 2 782 913 | 2 812 913 |
+| + |  | Consommation 2009 | 2 856 360 |  | 1 177 384 |  | 4 033 744 |  |
+| › 04-02 | Centre scientifique et technique du bâtiment | Prévision LFI 2009 | 23 939 427 |  |  |  | 23 939 427 | 23 939 427 |
+| + |  | Consommation 2009 | 24 081 918 |  |  |  | 24 081 918 |  |
+| Total des CP prévus en LFI |  |  | 116 294 633 |  | 78 557 116 | 133 453 958 | 328 305 707 | 328 335 707 |
+| Ouvertures par voie de FDC et ADP |  |  | \+17 595 |  |  |  | \+17 595 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -10 211 206 |  |  |  | -10 211 206 |  |
+| Total des CP ouverts |  |  | 318 112 096 |  |  |  | 318 112 096 |  |
+| Total des CP consommés |  |  | 117 188 282 | 0 | 82 097 429 | 109 555 684 | 308 841 395 |  |
 <!-- /tableau -->
 
 <!-- p. 600 -->
@@ -22850,43 +22840,40 @@ Dans l’ensemble des domaines couverts par le programme 190, les actions de rec
 
 ###### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p600-t255 pages=600 -->
+<!-- tableau id=p600-t255 pages=600 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche et développement dans le domaine du génie civil et de | 45 226 686 |  | 1 300 000 |  | 46 526 686 | 46 526 686 |
-| + |  | 36 547 521 | 0 | 623 324 |  |  | 37 170 845 |
-| › | l’aménagement |  |  |  |  |  |  |
-|  | 01-01 Conception, construction, développement durable (libellé | 200 000 |  | 1 300 000 |  | 1 500 000 | 1 500 000 |
-| + |  | -5 918 569 | 0 | 623 324 |  |  | -5 295 245 |
-|  | modifié) |  |  |  |  |  |  |
-|  | 01-02 Laboratoire central des ponts et chaussées (LCPC) | 45 026 686 |  |  |  | 45 026 686 | 45 026 686 |
-| + |  | 42 466 090 |  |  |  |  | 42 466 090 |
-| › 02 | Recherche et développement dans le domaine de l’aéronautique civile |  |  | 104 000 000 | 186 398 000 | 290 398 000 | 290 398 000 |
-| + |  |  |  | 132 188 504 | 152 998 000 |  | 285 186 504 |
-|  | 02-01 Recherche en amont et subventions à divers organismes |  |  | 104 000 000 |  | 104 000 000 | 104 000 000 |
-| + |  |  |  | 105 551 270 |  |  | 105 551 270 |
-|  | 02-02 Grands programmes et équipements |  |  |  | 186 398 000 | 186 398 000 | 186 398 000 |
-| + |  |  |  | 26 637 234 | 152 998 000 |  | 179 635 234 |
-| › 03 | Recherche et développement dans le domaine des transports | 47 050 746 |  | 2 490 000 |  | 49 540 746 | 49 550 746 |
-| + |  | 40 894 181 | 46 980 | 2 779 171 |  |  | 43 720 332 |
-|  | 03-01 Recherche en matière de transports (PREDIT) | 3 600 000 |  | 1 900 000 |  | 5 500 000 | 5 500 000 |
-| + |  | 2 966 386 |  | 1 884 540 |  |  | 4 850 926 |
-|  | 03-02 Recherche en matière de transports (autres programmes) | 1 410 000 |  | 590 000 |  | 2 000 000 | 2 010 000 |
-| + |  | 1 720 563 | 46 980 | 894 631 |  |  | 2 662 174 |
-|  | 03-03 Institut national de recherche sur les transports et leur sécurité (INRETS) | 42 040 746 |  |  |  | 42 040 746 | 42 040 746 |
-| + |  | 36 207 232 |  |  |  |  | 36 207 232 |
-| › 04 | Recherche et développement dans le domaine de l’urbanisme et du | 23 601 981 |  | 3 290 000 |  | 26 891 981 | 27 024 981 |
-| + |  | 25 055 804 |  | 560 791 |  |  | 25 616 595 |
-| › | logement |  |  |  |  |  |  |
-|  | 04-01 Plan urbanisme, construction et architecture (PUCA) | 710 000 |  | 2 440 000 |  | 3 150 000 | 3 283 000 |
-| + |  | 1 976 821 |  | 560 791 |  |  | 2 537 612 |
-|  | 04-02 Centre scientifique et technique du bâtiment | 22 891 981 |  |  |  | 22 891 981 | 22 891 981 |
-| + |  | 23 078 983 |  |  |  |  | 23 078 983 |
-| › 04-03 | Programme PREVILLE |  |  | 850 000 |  | 850 000 | 850 000 |
-| Total des AE prévues en LFI |  | 115 879 413 |  | 111 080 000 | 186 398 000 | 413 357 413 | 413 500 413 |
-| Total des AE consommées |  | 102 497 506 | 46 980 | 136 151 790 | 152 998 000 |  | 391 694 276 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | Prévision LFI 2008 | 45 226 686 |  | 1 300 000 |  | 46 526 686 | 46 526 686 |
+| + |  | Consommation 2008 | 36 547 521 | 0 | 623 324 |  |  | 37 170 845 |
+| › 01-01 | Conception, construction, développement durable (libellé modifié) | Prévision LFI 2008 | 200 000 |  | 1 300 000 |  | 1 500 000 | 1 500 000 |
+| + |  | Consommation 2008 | -5 918 569 | 0 | 623 324 |  |  | -5 295 245 |
+| › 01-02 | Laboratoire central des ponts et chaussées (LCPC) | Prévision LFI 2008 | 45 026 686 |  |  |  | 45 026 686 | 45 026 686 |
+| + |  | Consommation 2008 | 42 466 090 |  |  |  |  | 42 466 090 |
+| 02 | Recherche et développement dans le domaine de l’aéronautique civile | Prévision LFI 2008 |  |  | 104 000 000 | 186 398 000 | 290 398 000 | 290 398 000 |
+| + |  | Consommation 2008 |  |  | 132 188 504 | 152 998 000 |  | 285 186 504 |
+| › 02-01 | Recherche en amont et subventions à divers organismes | Prévision LFI 2008 |  |  | 104 000 000 |  | 104 000 000 | 104 000 000 |
+| + |  | Consommation 2008 |  |  | 105 551 270 |  |  | 105 551 270 |
+| › 02-02 | Grands programmes et équipements | Prévision LFI 2008 |  |  |  | 186 398 000 | 186 398 000 | 186 398 000 |
+| + |  | Consommation 2008 |  |  | 26 637 234 | 152 998 000 |  | 179 635 234 |
+| 03 | Recherche et développement dans le domaine des transports | Prévision LFI 2008 | 47 050 746 |  | 2 490 000 |  | 49 540 746 | 49 550 746 |
+| + |  | Consommation 2008 | 40 894 181 | 46 980 | 2 779 171 |  |  | 43 720 332 |
+| › 03-01 | Recherche en matière de transports (PREDIT) | Prévision LFI 2008 | 3 600 000 |  | 1 900 000 |  | 5 500 000 | 5 500 000 |
+| + |  | Consommation 2008 | 2 966 386 |  | 1 884 540 |  |  | 4 850 926 |
+| › 03-02 | Recherche en matière de transports (autres programmes) | Prévision LFI 2008 | 1 410 000 |  | 590 000 |  | 2 000 000 | 2 010 000 |
+| + |  | Consommation 2008 | 1 720 563 | 46 980 | 894 631 |  |  | 2 662 174 |
+| › 03-03 | Institut national de recherche sur les transports et leur sécurité (INRETS) | Prévision LFI 2008 | 42 040 746 |  |  |  | 42 040 746 | 42 040 746 |
+| + |  | Consommation 2008 | 36 207 232 |  |  |  |  | 36 207 232 |
+| 04 | Recherche et développement dans le domaine de l’urbanisme et du logement | Prévision LFI 2008 | 23 601 981 |  | 3 290 000 |  | 26 891 981 | 27 024 981 |
+| + |  | Consommation 2008 | 25 055 804 |  | 560 791 |  |  | 25 616 595 |
+| › 04-01 | Plan urbanisme, construction et architecture (PUCA) | Prévision LFI 2008 | 710 000 |  | 2 440 000 |  | 3 150 000 | 3 283 000 |
+| + |  | Consommation 2008 | 1 976 821 |  | 560 791 |  |  | 2 537 612 |
+| › 04-02 | Centre scientifique et technique du bâtiment | Prévision LFI 2008 | 22 891 981 |  |  |  | 22 891 981 | 22 891 981 |
+| + |  | Consommation 2008 | 23 078 983 |  |  |  |  | 23 078 983 |
+| › 04-03 | Programme PREVILLE |  |  |  | 850 000 |  | 850 000 | 850 000 |
+| Total des AE prévues en LFI |  |  | 115 879 413 |  | 111 080 000 | 186 398 000 | 413 357 413 | 413 500 413 |
+| Total des AE consommées |  |  | 102 497 506 | 46 980 | 136 151 790 | 152 998 000 |  | 391 694 276 |
 <!-- /tableau -->
 
 <!-- p. 601 -->
@@ -22894,43 +22881,40 @@ Dans l’ensemble des domaines couverts par le programme 190, les actions de rec
 
 ###### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p601-t254 pages=601 -->
+<!-- tableau id=p601-t254 pages=601 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche et développement dans le domaine du génie civil et de | 45 226 686 |  | 1 300 000 |  | 46 526 686 | 46 526 686 |
-| + |  | 42 863 242 | 23 968 | 563 562 |  |  | 43 450 772 |
-| › | l’aménagement |  |  |  |  |  |  |
-|  | 01-01 Conception, construction, développement durable (libellé | 200 000 |  | 1 300 000 |  | 1 500 000 | 1 500 000 |
-| + |  | 397 152 | 23 968 | 563 562 |  |  | 984 682 |
-|  | modifié) |  |  |  |  |  |  |
-|  | 01-02 Laboratoire central des ponts et chaussées (LCPC) | 45 026 686 |  |  |  | 45 026 686 | 45 026 686 |
-| + |  | 42 466 090 |  |  |  |  | 42 466 090 |
-| › 02 | Recherche et développement dans le domaine de l’aéronautique civile |  |  | 79 917 000 | 174 942 000 | 254 859 000 | 254 859 000 |
-| + |  |  |  | 93 316 167 | 137 756 689 |  | 231 072 856 |
-|  | 02-01 Recherche en amont et subventions à divers organismes |  |  | 79 917 000 |  | 79 917 000 | 79 917 000 |
-| + |  |  |  | 73 316 167 |  |  | 73 316 167 |
-|  | 02-02 Grands programmes et équipements |  |  |  | 174 942 000 | 174 942 000 | 174 942 000 |
-| + |  |  |  | 20 000 000 | 137 756 689 |  | 157 756 689 |
-| › 03 | Recherche et développement dans le domaine des transports | 47 040 746 |  | 1 600 000 |  | 48 640 746 | 48 650 746 |
-| + |  | 44 755 154 | 0 | 1 772 703 |  |  | 46 527 857 |
-|  | 03-01 Recherche en matière de transports (PREDIT) | 3 600 000 |  | 1 100 000 |  | 4 700 000 | 4 700 000 |
-| + |  | 3 192 927 |  | 1 170 251 |  |  | 4 363 178 |
-|  | 03-02 Recherche en matière de transports (autres programmes) | 1 400 000 |  | 500 000 |  | 1 900 000 | 1 910 000 |
-| + |  | 1 162 380 | 0 | 602 452 |  |  | 1 764 832 |
-|  | 03-03 Institut national de recherche sur les transports et leur sécurité (INRETS) | 42 040 746 |  |  |  | 42 040 746 | 42 040 746 |
-| + |  | 40 399 847 |  |  |  |  | 40 399 847 |
-| › 04 | Recherche et développement dans le domaine de l’urbanisme et du | 23 591 981 |  | 2 500 000 |  | 26 091 981 | 26 224 981 |
-| + |  | 25 991 646 |  | 1 085 769 |  |  | 27 077 415 |
-| › | logement |  |  |  |  |  |  |
-|  | 04-01 Plan urbanisme, construction et architecture (PUCA) | 700 000 |  | 2 100 000 |  | 2 800 000 | 2 933 000 |
-| + |  | 2 912 663 |  | 1 085 769 |  |  | 3 998 432 |
-|  | 04-02 Centre scientifique et technique du bâtiment | 22 891 981 |  |  |  | 22 891 981 | 22 891 981 |
-| + |  | 23 078 983 |  |  |  |  | 23 078 983 |
-| › 04-03 | Programme PREVILLE |  |  | 400 000 |  | 400 000 | 400 000 |
-| Total des CP prévus en LFI |  | 115 859 413 |  | 85 317 000 | 174 942 000 | 376 118 413 | 376 261 413 |
-| Total des CP consommés |  | 113 610 042 | 23 968 | 96 738 201 | 137 756 689 |  | 348 128 900 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | Prévision LFI 2008 | 45 226 686 |  | 1 300 000 |  | 46 526 686 | 46 526 686 |
+| + |  | Consommation 2008 | 42 863 242 | 23 968 | 563 562 |  |  | 43 450 772 |
+| › 01-01 | Conception, construction, développement durable (libellé modifié) | Prévision LFI 2008 | 200 000 |  | 1 300 000 |  | 1 500 000 | 1 500 000 |
+| + |  | Consommation 2008 | 397 152 | 23 968 | 563 562 |  |  | 984 682 |
+| › 01-02 | Laboratoire central des ponts et chaussées (LCPC) | Prévision LFI 2008 | 45 026 686 |  |  |  | 45 026 686 | 45 026 686 |
+| + |  | Consommation 2008 | 42 466 090 |  |  |  |  | 42 466 090 |
+| 02 | Recherche et développement dans le domaine de l’aéronautique civile | Prévision LFI 2008 |  |  | 79 917 000 | 174 942 000 | 254 859 000 | 254 859 000 |
+| + |  | Consommation 2008 |  |  | 93 316 167 | 137 756 689 |  | 231 072 856 |
+| › 02-01 | Recherche en amont et subventions à divers organismes | Prévision LFI 2008 |  |  | 79 917 000 |  | 79 917 000 | 79 917 000 |
+| + |  | Consommation 2008 |  |  | 73 316 167 |  |  | 73 316 167 |
+| › 02-02 | Grands programmes et équipements | Prévision LFI 2008 |  |  |  | 174 942 000 | 174 942 000 | 174 942 000 |
+| + |  | Consommation 2008 |  |  | 20 000 000 | 137 756 689 |  | 157 756 689 |
+| 03 | Recherche et développement dans le domaine des transports | Prévision LFI 2008 | 47 040 746 |  | 1 600 000 |  | 48 640 746 | 48 650 746 |
+| + |  | Consommation 2008 | 44 755 154 | 0 | 1 772 703 |  |  | 46 527 857 |
+| › 03-01 | Recherche en matière de transports (PREDIT) | Prévision LFI 2008 | 3 600 000 |  | 1 100 000 |  | 4 700 000 | 4 700 000 |
+| + |  | Consommation 2008 | 3 192 927 |  | 1 170 251 |  |  | 4 363 178 |
+| › 03-02 | Recherche en matière de transports (autres programmes) | Prévision LFI 2008 | 1 400 000 |  | 500 000 |  | 1 900 000 | 1 910 000 |
+| + |  | Consommation 2008 | 1 162 380 | 0 | 602 452 |  |  | 1 764 832 |
+| › 03-03 | Institut national de recherche sur les transports et leur sécurité (INRETS) | Prévision LFI 2008 | 42 040 746 |  |  |  | 42 040 746 | 42 040 746 |
+| + |  | Consommation 2008 | 40 399 847 |  |  |  |  | 40 399 847 |
+| 04 | Recherche et développement dans le domaine de l’urbanisme et du logement | Prévision LFI 2008 | 23 591 981 |  | 2 500 000 |  | 26 091 981 | 26 224 981 |
+| + |  | Consommation 2008 | 25 991 646 |  | 1 085 769 |  |  | 27 077 415 |
+| › 04-01 | Plan urbanisme, construction et architecture (PUCA) | Prévision LFI 2008 | 700 000 |  | 2 100 000 |  | 2 800 000 | 2 933 000 |
+| + |  | Consommation 2008 | 2 912 663 |  | 1 085 769 |  |  | 3 998 432 |
+| › 04-02 | Centre scientifique et technique du bâtiment | Prévision LFI 2008 | 22 891 981 |  |  |  | 22 891 981 | 22 891 981 |
+| + |  | Consommation 2008 | 23 078 983 |  |  |  |  | 23 078 983 |
+| › 04-03 | Programme PREVILLE |  |  |  | 400 000 |  | 400 000 | 400 000 |
+| Total des CP prévus en LFI |  |  | 115 859 413 |  | 85 317 000 | 174 942 000 | 376 118 413 | 376 261 413 |
+| Total des CP consommés |  |  | 113 610 042 | 23 968 | 96 738 201 | 137 756 689 |  | 348 128 900 |
 <!-- /tableau -->
 
 <!-- p. 602 -->
@@ -24005,23 +23989,23 @@ COMPTE FINANCIER 2009 DE L’EPST
 
 ###### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p632-t608 pages=632 unite="(en milliers d’euros)" -->
+<!-- tableau id=p632-t608 pages=632 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| diagnostic et maintenance des infrastructures | 9 787 | 2 928 |  | 653 | 13 368 |
-| + | 7 794 | 2 653 |  | 967 | 11 414 |
-| économies de ressources non renouvelables | 5 872 | 1 757 |  | 392 | 8 021 |
-| + | 9 718 | 3 307 |  | 1 205 | 14 230 |
-| environnement et risques naturels | 7 830 | 2 342 |  | 523 | 10 695 |
-| + | 7 803 | 2 656 |  | 967 | 11 426 |
-| méthodes et outils innovants pour le génie civil | 7 830 | 2 342 |  | 523 | 10 695 |
-| + | 7 202 | 2 451 |  | 893 | 10 546 |
-| sécurité routière | 7 830 | 2 342 |  | 523 | 10 695 |
-| + | 5 877 | 2 000 |  | 730 | 8 607 |
-| Total des crédits prévus | 39 149 | 11 711 |  | 2 614 | 53 474 |
-| Total des crédits consommés | 38 394 | 13 067 |  | 4 762 | 56 223 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| diagnostic et maintenance des infrastructures | Prévision | 9 787 | 2 928 |  | 653 | 13 368 |
+| + | Consommation | 7 794 | 2 653 |  | 967 | 11 414 |
+| économies de ressources non renouvelables | Prévision | 5 872 | 1 757 |  | 392 | 8 021 |
+| + | Consommation | 9 718 | 3 307 |  | 1 205 | 14 230 |
+| environnement et risques naturels | Prévision | 7 830 | 2 342 |  | 523 | 10 695 |
+| + | Consommation | 7 803 | 2 656 |  | 967 | 11 426 |
+| méthodes et outils innovants pour le génie civil | Prévision | 7 830 | 2 342 |  | 523 | 10 695 |
+| + | Consommation | 7 202 | 2 451 |  | 893 | 10 546 |
+| sécurité routière | Prévision | 7 830 | 2 342 |  | 523 | 10 695 |
+| + | Consommation | 5 877 | 2 000 |  | 730 | 8 607 |
+| Total des crédits prévus |  | 39 149 | 11 711 |  | 2 614 | 53 474 |
+| Total des crédits consommés |  | 38 394 | 13 067 |  | 4 762 | 56 223 |
 <!-- /tableau -->
 
 <!-- p. 633 -->

@@ -1932,34 +1932,33 @@ Pour concourir à une gestion équilibrée à moyen terme du risque pris par l�
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p058-t254 pages=58 -->
+<!-- tableau id=p058-t254 pages=58 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Agriculture et environnement | 1 500 000 | 1 500 000 |
-| 02 | Soutien au domaine social, logement, santé | 7 200 000 | 7 200 000 |
-| + |  | 7 200 000 |  |
-| 03 | Financement des entreprises et industrie | 10 000 000 | 10 000 000 |
-| + |  | 379 049 |  |
-| 04 | Développement international de l’économie française | 137 600 000 | 137 600 000 |
-| + |  | 106 800 000 |  |
-| › 04-01 | Assurance-crédit | 0 | 0 |
-| › | 04-02 Assurance-prospection | 99 000 000 | 99 000 000 |
-| + |  | 95 100 000 |  |
-| › 04-03 | Garantie de change | 4 000 000 | 4 000 000 |
-| › | 04-04 Garantie du risque économique | 4 600 000 | 4 600 000 |
-| + |  | 1 800 000 |  |
-| › 04-05 | Garanties de taux d’intérêt Natixis Banques Populaires | 0 | 0 |
-| › | 04-06 Garantie du risque exportateur | 30 000 000 | 30 000 000 |
-| + |  | 9 900 000 |  |
-| 05 | Autres garanties | 51 600 000 | 51 600 000 |
-| + |  | 137 093 |  |
-| Total des AE prévues en LFI |  | 207 900 000 | 207 900 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 207 900 000 |  |
-| Total des AE consommées |  | 114 516 142 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Agriculture et environnement |  | 1 500 000 | 1 500 000 |
+| 02 | Soutien au domaine social, logement, santé | Prévision LFI 2013 | 7 200 000 | 7 200 000 |
+| + |  | Consommation 2013 | 7 200 000 |  |
+| 03 | Financement des entreprises et industrie | Prévision LFI 2013 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2013 | 379 049 |  |
+| 04 | Développement international de l’économie française | Prévision LFI 2013 | 137 600 000 | 137 600 000 |
+| + |  | Consommation 2013 | 106 800 000 |  |
+| › 04-01 | Assurance-crédit |  | 0 | 0 |
+| › 04-02 | Assurance-prospection | Prévision LFI 2013 | 99 000 000 | 99 000 000 |
+| + |  | Consommation 2013 | 95 100 000 |  |
+| › 04-03 | Garantie de change |  | 4 000 000 | 4 000 000 |
+| › 04-04 | Garantie du risque économique | Prévision LFI 2013 | 4 600 000 | 4 600 000 |
+| + |  | Consommation 2013 | 1 800 000 |  |
+| › 04-05 | Garanties de taux d’intérêt Natixis Banques Populaires |  | 0 | 0 |
+| › 04-06 | Garantie du risque exportateur | Prévision LFI 2013 | 30 000 000 | 30 000 000 |
+| + |  | Consommation 2013 | 9 900 000 |  |
+| 05 | Autres garanties | Prévision LFI 2013 | 51 600 000 | 51 600 000 |
+| + |  | Consommation 2013 | 137 093 |  |
+| Total des AE prévues en LFI |  |  | 207 900 000 | 207 900 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 207 900 000 |  |
+| Total des AE consommées |  |  | 114 516 142 |  |
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -1967,34 +1966,33 @@ Pour concourir à une gestion équilibrée à moyen terme du risque pris par l�
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p059-t254 pages=59 -->
+<!-- tableau id=p059-t254 pages=59 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Agriculture et environnement | 1 500 000 | 1 500 000 |
-| 02 | Soutien au domaine social, logement, santé | 7 200 000 | 7 200 000 |
-| + |  | 7 200 000 |  |
-| 03 | Financement des entreprises et industrie | 10 000 000 | 10 000 000 |
-| + |  | 379 049 |  |
-| 04 | Développement international de l’économie française | 137 600 000 | 137 600 000 |
-| + |  | 106 800 000 |  |
-| › 04-01 | Assurance-crédit | 0 | 0 |
-| › | 04-02 Assurance-prospection | 99 000 000 | 99 000 000 |
-| + |  | 95 100 000 |  |
-| › 04-03 | Garantie de change | 4 000 000 | 4 000 000 |
-| › | 04-04 Garantie du risque économique | 4 600 000 | 4 600 000 |
-| + |  | 1 800 000 |  |
-| › 04-05 | Garanties de taux d’intérêt Natixis Banques Populaires | 0 | 0 |
-| › | 04-06 Garantie du risque exportateur | 30 000 000 | 30 000 000 |
-| + |  | 9 900 000 |  |
-| 05 | Autres garanties | 51 600 000 | 51 600 000 |
-| + |  | 137 093 |  |
-| Total des CP prévus en LFI |  | 207 900 000 | 207 900 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 207 900 000 |  |
-| Total des CP consommés |  | 114 516 142 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Agriculture et environnement |  | 1 500 000 | 1 500 000 |
+| 02 | Soutien au domaine social, logement, santé | Prévision LFI 2013 | 7 200 000 | 7 200 000 |
+| + |  | Consommation 2013 | 7 200 000 |  |
+| 03 | Financement des entreprises et industrie | Prévision LFI 2013 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2013 | 379 049 |  |
+| 04 | Développement international de l’économie française | Prévision LFI 2013 | 137 600 000 | 137 600 000 |
+| + |  | Consommation 2013 | 106 800 000 |  |
+| › 04-01 | Assurance-crédit |  | 0 | 0 |
+| › 04-02 | Assurance-prospection | Prévision LFI 2013 | 99 000 000 | 99 000 000 |
+| + |  | Consommation 2013 | 95 100 000 |  |
+| › 04-03 | Garantie de change |  | 4 000 000 | 4 000 000 |
+| › 04-04 | Garantie du risque économique | Prévision LFI 2013 | 4 600 000 | 4 600 000 |
+| + |  | Consommation 2013 | 1 800 000 |  |
+| › 04-05 | Garanties de taux d’intérêt Natixis Banques Populaires |  | 0 | 0 |
+| › 04-06 | Garantie du risque exportateur | Prévision LFI 2013 | 30 000 000 | 30 000 000 |
+| + |  | Consommation 2013 | 9 900 000 |  |
+| 05 | Autres garanties | Prévision LFI 2013 | 51 600 000 | 51 600 000 |
+| + |  | Consommation 2013 | 137 093 |  |
+| Total des CP prévus en LFI |  |  | 207 900 000 | 207 900 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 207 900 000 |  |
+| Total des CP consommés |  |  | 114 516 142 |  |
 <!-- /tableau -->
 
 <!-- p. 60 -->
@@ -2004,31 +2002,31 @@ Pour concourir à une gestion équilibrée à moyen terme du risque pris par l�
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p060-t255 pages=60 -->
+<!-- tableau id=p060-t255 pages=60 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Agriculture et environnement | 1 100 000 | 1 100 000 |
-| › 02 | Soutien au domaine social, logement, santé | 6 900 000 | 6 900 000 |
-| + |  | 5 100 000 | 5 100 000 |
-| › 03 | Financement des entreprises et industrie | 10 000 000 | 10 000 000 |
-| › 04 | Développement international de l’économie française | 130 500 000 | 130 500 000 |
-| + |  | 116 400 000 | 116 400 000 |
-| › 04-01 | Assurance-crédit | 0 | 0 |
-|  | 04-02 Assurance-prospection | 107 200 000 | 107 200 000 |
-| + |  | 101 300 000 | 101 300 000 |
-|  | 04-03 Garantie de change | 2 000 000 | 2 000 000 |
-| + |  | 3 400 000 | 3 400 000 |
-|  | 04-04 Garantie du risque économique | 7 000 000 | 7 000 000 |
-| + |  | 1 700 000 | 1 700 000 |
-| › 04-05 | Garanties de taux d’intérêt Natixis Banques Populaires | 0 | 0 |
-|  | 04-06 Garantie du risque exportateur | 14 300 000 | 14 300 000 |
-| + |  | 10 000 000 | 10 000 000 |
-| › 05 | Autres garanties | 40 900 000 | 40 900 000 |
-| + |  | 284 296 | 284 296 |
-| Total des AE prévues en LFI |  | 189 400 000 | 189 400 000 |
-| Total des AE consommées |  | 121 784 296 | 121 784 296 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
+| 02 | Soutien au domaine social, logement, santé | Prévision LFI 2012 | 6 900 000 | 6 900 000 |
+| + |  | Consommation 2012 | 5 100 000 | 5 100 000 |
+| 03 | Financement des entreprises et industrie |  | 10 000 000 | 10 000 000 |
+| 04 | Développement international de l’économie française | Prévision LFI 2012 | 130 500 000 | 130 500 000 |
+| + |  | Consommation 2012 | 116 400 000 | 116 400 000 |
+| › 04-01 | Assurance-crédit |  | 0 | 0 |
+| › 04-02 | Assurance-prospection | Prévision LFI 2012 | 107 200 000 | 107 200 000 |
+| + |  | Consommation 2012 | 101 300 000 | 101 300 000 |
+| › 04-03 | Garantie de change | Prévision LFI 2012 | 2 000 000 | 2 000 000 |
+| + |  | Consommation 2012 | 3 400 000 | 3 400 000 |
+| › 04-04 | Garantie du risque économique | Prévision LFI 2012 | 7 000 000 | 7 000 000 |
+| + |  | Consommation 2012 | 1 700 000 | 1 700 000 |
+| › 04-05 | Garanties de taux d’intérêt Natixis Banques Populaires |  | 0 | 0 |
+| › 04-06 | Garantie du risque exportateur | Prévision LFI 2012 | 14 300 000 | 14 300 000 |
+| + |  | Consommation 2012 | 10 000 000 | 10 000 000 |
+| 05 | Autres garanties | Prévision LFI 2012 | 40 900 000 | 40 900 000 |
+| + |  | Consommation 2012 | 284 296 | 284 296 |
+| Total des AE prévues en LFI |  |  | 189 400 000 | 189 400 000 |
+| Total des AE consommées |  |  | 121 784 296 | 121 784 296 |
 <!-- /tableau -->
 
 <!-- p. 61 -->
@@ -2036,31 +2034,31 @@ Pour concourir à une gestion équilibrée à moyen terme du risque pris par l�
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p061-t254 pages=61 -->
+<!-- tableau id=p061-t254 pages=61 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Agriculture et environnement | 1 100 000 | 1 100 000 |
-| › 02 | Soutien au domaine social, logement, santé | 6 900 000 | 6 900 000 |
-| + |  | 5 100 000 | 5 100 000 |
-| › 03 | Financement des entreprises et industrie | 10 000 000 | 10 000 000 |
-| › 04 | Développement international de l’économie française | 130 500 000 | 130 500 000 |
-| + |  | 116 400 000 | 116 400 000 |
-| › 04-01 | Assurance-crédit | 0 | 0 |
-|  | 04-02 Assurance-prospection | 107 200 000 | 107 200 000 |
-| + |  | 101 300 000 | 101 300 000 |
-|  | 04-03 Garantie de change | 2 000 000 | 2 000 000 |
-| + |  | 3 400 000 | 3 400 000 |
-|  | 04-04 Garantie du risque économique | 7 000 000 | 7 000 000 |
-| + |  | 1 700 000 | 1 700 000 |
-| › 04-05 | Garanties de taux d’intérêt Natixis Banques Populaires | 0 | 0 |
-|  | 04-06 Garantie du risque exportateur | 14 300 000 | 14 300 000 |
-| + |  | 10 000 000 | 10 000 000 |
-| › 05 | Autres garanties | 40 900 000 | 40 900 000 |
-| + |  | 284 296 | 284 296 |
-| Total des CP prévus en LFI |  | 189 400 000 | 189 400 000 |
-| Total des CP consommés |  | 121 784 296 | 121 784 296 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
+| 02 | Soutien au domaine social, logement, santé | Prévision LFI 2012 | 6 900 000 | 6 900 000 |
+| + |  | Consommation 2012 | 5 100 000 | 5 100 000 |
+| 03 | Financement des entreprises et industrie |  | 10 000 000 | 10 000 000 |
+| 04 | Développement international de l’économie française | Prévision LFI 2012 | 130 500 000 | 130 500 000 |
+| + |  | Consommation 2012 | 116 400 000 | 116 400 000 |
+| › 04-01 | Assurance-crédit |  | 0 | 0 |
+| › 04-02 | Assurance-prospection | Prévision LFI 2012 | 107 200 000 | 107 200 000 |
+| + |  | Consommation 2012 | 101 300 000 | 101 300 000 |
+| › 04-03 | Garantie de change | Prévision LFI 2012 | 2 000 000 | 2 000 000 |
+| + |  | Consommation 2012 | 3 400 000 | 3 400 000 |
+| › 04-04 | Garantie du risque économique | Prévision LFI 2012 | 7 000 000 | 7 000 000 |
+| + |  | Consommation 2012 | 1 700 000 | 1 700 000 |
+| › 04-05 | Garanties de taux d’intérêt Natixis Banques Populaires |  | 0 | 0 |
+| › 04-06 | Garantie du risque exportateur | Prévision LFI 2012 | 14 300 000 | 14 300 000 |
+| + |  | Consommation 2012 | 10 000 000 | 10 000 000 |
+| 05 | Autres garanties | Prévision LFI 2012 | 40 900 000 | 40 900 000 |
+| + |  | Consommation 2012 | 284 296 | 284 296 |
+| Total des CP prévus en LFI |  |  | 189 400 000 | 189 400 000 |
+| Total des CP consommés |  |  | 121 784 296 | 121 784 296 |
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -2126,34 +2124,34 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p065-t221 pages=65 -->
+<!-- tableau id=p065-t221 pages=65 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-| 02 | Soutien au domaine social, logement, santé |  | 7 200 000 | 7 200 000 |  | 7 200 000 | 7 200 000 |
-| + |  |  | 7 200 000 | 7 200 000 |  | 7 200 000 | 7 200 000 |
-| 03 | Financement des entreprises et industrie |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| + |  |  | 379 049 | 379 049 |  | 379 049 | 379 049 |
-| 04 | Développement international de l’économie française |  | 137 600 000 | 137 600 000 |  | 137 600 000 | 137 600 000 |
-| + |  |  | 106 800 000 | 106 800 000 |  | 106 800 000 | 106 800 000 |
-| › 04-01 | Assurance-crédit |  | 0 | 0 |  | 0 | 0 |
-| › | 04-02 Assurance-prospection |  | 99 000 000 | 99 000 000 |  | 99 000 000 | 99 000 000 |
-| + |  |  | 95 100 000 | 95 100 000 |  | 95 100 000 | 95 100 000 |
-| › 04-03 | Garantie de change |  | 4 000 000 | 4 000 000 |  | 4 000 000 | 4 000 000 |
-| › | 04-04 Garantie du risque économique |  | 4 600 000 | 4 600 000 |  | 4 600 000 | 4 600 000 |
-| + |  |  | 1 800 000 | 1 800 000 |  | 1 800 000 | 1 800 000 |
-| › 04-05 | Garanties de taux d’intérêt Natixis Banques Populaires |  | 0 | 0 |  | 0 | 0 |
-| › | 04-06 Garantie du risque exportateur |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
-| + |  |  | 9 900 000 | 9 900 000 |  | 9 900 000 | 9 900 000 |
-| 05 | Autres garanties |  | 51 600 000 | 51 600 000 |  | 51 600 000 | 51 600 000 |
-| + |  |  | 137 093 | 137 093 |  | 137 093 | 137 093 |
-| Total des crédits prévus en LFI |  |  | 207 900 000 | 207 900 000 |  | 207 900 000 | 207 900 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 207 900 000 | 207 900 000 |  | 207 900 000 | 207 900 000 |
-| Total des crédits consommés |  |  | 114 516 142 | 114 516 142 |  | 114 516 142 | 114 516 142 |
-| Crédits ouverts - crédits consommés |  |  | \+93 383 858 | \+93 383 858 |  | \+93 383 858 | \+93 383 858 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Agriculture et environnement |  |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| 02 | Soutien au domaine social, logement, santé | Prévision LFI |  | 7 200 000 | 7 200 000 |  | 7 200 000 | 7 200 000 |
+| + |  | Consommation |  | 7 200 000 | 7 200 000 |  | 7 200 000 | 7 200 000 |
+| 03 | Financement des entreprises et industrie | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| + |  | Consommation |  | 379 049 | 379 049 |  | 379 049 | 379 049 |
+| 04 | Développement international de l’économie française | Prévision LFI |  | 137 600 000 | 137 600 000 |  | 137 600 000 | 137 600 000 |
+| + |  | Consommation |  | 106 800 000 | 106 800 000 |  | 106 800 000 | 106 800 000 |
+| › 04-01 | Assurance-crédit |  |  | 0 | 0 |  | 0 | 0 |
+| › 04-02 | Assurance-prospection | Prévision LFI |  | 99 000 000 | 99 000 000 |  | 99 000 000 | 99 000 000 |
+| + |  | Consommation |  | 95 100 000 | 95 100 000 |  | 95 100 000 | 95 100 000 |
+| › 04-03 | Garantie de change |  |  | 4 000 000 | 4 000 000 |  | 4 000 000 | 4 000 000 |
+| › 04-04 | Garantie du risque économique | Prévision LFI |  | 4 600 000 | 4 600 000 |  | 4 600 000 | 4 600 000 |
+| + |  | Consommation |  | 1 800 000 | 1 800 000 |  | 1 800 000 | 1 800 000 |
+| › 04-05 | Garanties de taux d’intérêt Natixis Banques Populaires |  |  | 0 | 0 |  | 0 | 0 |
+| › 04-06 | Garantie du risque exportateur | Prévision LFI |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
+| + |  | Consommation |  | 9 900 000 | 9 900 000 |  | 9 900 000 | 9 900 000 |
+| 05 | Autres garanties | Prévision LFI |  | 51 600 000 | 51 600 000 |  | 51 600 000 | 51 600 000 |
+| + |  | Consommation |  | 137 093 | 137 093 |  | 137 093 | 137 093 |
+| Total des crédits prévus en LFI |  |  |  | 207 900 000 | 207 900 000 |  | 207 900 000 | 207 900 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 207 900 000 | 207 900 000 |  | 207 900 000 | 207 900 000 |
+| Total des crédits consommés |  |  |  | 114 516 142 | 114 516 142 |  | 114 516 142 | 114 516 142 |
+| Crédits ouverts - crédits consommés |  |  |  | \+93 383 858 | \+93 383 858 |  | \+93 383 858 | \+93 383 858 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

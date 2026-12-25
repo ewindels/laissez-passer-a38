@@ -2437,32 +2437,32 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p064-t175 pages=64 -->
+<!-- tableau id=p064-t175 pages=64 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENSTA Bretagne - Ecole nationale supérieure de techniques avancées | 0 | 182 | 74 | 0 | 0 | 0 |
-| + | 0 | 183 | 70 | 0 | 1 | 0 |
-| › Bretagne | 0 | 183 | 71 | 0 | 0 | 0 |
-| ENSTA Paris - Ecole nationale supérieure de techniques avancées | 1 | 168 | 46 | 0 | 0 | 0 |
-| + | 1 | 181 | 57 | 0 | 2 | 1 |
-| + | 1 | 170 | 56 | 0 | 0 | 0 |
-| ISAE - Institut supérieur de l'aéronautique et de l'espace | 1 | 411 | 185 | 0 | 0 | 0 |
-| + | 2 | 412 | 216 | 0 | 12 | 0 |
-| + | 1 | 412 | 197 | 0 | 13 | 0 |
-| ONERA - Office national d'études et de recherches aérospatiales | 0 | 1 769 | 228 | 0 | 35 | 0 |
-| + | 0 | 1 795 | 243 | 0 | 0 | 0 |
-| + | 1 | 1 777 | 246 | 0 | 0 | 0 |
-| X - Ecole polytechnique | 1 | 2 637 | 431 | 10 | 0 | 0 |
-| + | 0 | 2 691 | 512 | 16 | 0 | 0 |
-| + | 0 | 2 658 | 471 | 0 | 10 | 0 |
-| IPP - Institut Polytechnique de Paris | 0 | 22 | 11 | 0 | 0 | 0 |
-| + | 0 | 22 | 25 | 0 | 0 | 0 |
-| + | 0 | 22 | 22 | 0 | 0 | 0 |
-| Total | 3 | 5 189 | 975 | 10 | 35 | 0 |
-| + | 3 | 5 284 | 1 123 | 16 | 15 | 1 |
-| + | 3 | 5 222 | 1 063 | 0 | 23 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSTA Bretagne - Ecole nationale supérieure de techniques avancées Bretagne | Réalisation 2022 | 0 | 182 | 74 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 183 | 70 | 0 | 1 | 0 |
+| + | Réalisation 2023 | 0 | 183 | 71 | 0 | 0 | 0 |
+| ENSTA Paris - Ecole nationale supérieure de techniques avancées | Réalisation 2022 | 1 | 168 | 46 | 0 | 0 | 0 |
+| + | Prévision 2023 | 1 | 181 | 57 | 0 | 2 | 1 |
+| + | Réalisation 2023 | 1 | 170 | 56 | 0 | 0 | 0 |
+| ISAE - Institut supérieur de l'aéronautique et de l'espace | Réalisation 2022 | 1 | 411 | 185 | 0 | 0 | 0 |
+| + | Prévision 2023 | 2 | 412 | 216 | 0 | 12 | 0 |
+| + | Réalisation 2023 | 1 | 412 | 197 | 0 | 13 | 0 |
+| ONERA - Office national d'études et de recherches aérospatiales | Réalisation 2022 | 0 | 1 769 | 228 | 0 | 35 | 0 |
+| + | Prévision 2023 | 0 | 1 795 | 243 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 1 | 1 777 | 246 | 0 | 0 | 0 |
+| X - Ecole polytechnique | Réalisation 2022 | 1 | 2 637 | 431 | 10 | 0 | 0 |
+| + | Prévision 2023 | 0 | 2 691 | 512 | 16 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 2 658 | 471 | 0 | 10 | 0 |
+| IPP - Institut Polytechnique de Paris | Réalisation 2022 | 0 | 22 | 11 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 22 | 25 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 22 | 22 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 3 | 5 189 | 975 | 10 | 35 | 0 |
+| + | Prévision 2023 | 3 | 5 284 | 1 123 | 16 | 15 | 1 |
+| + | Réalisation 2023 | 3 | 5 222 | 1 063 | 0 | 23 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->
@@ -8567,20 +8567,20 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p207-t607 pages=207 -->
+<!-- tableau id=p207-t607 pages=207 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Ecole de l'air et de l'espace | 2 | 269 | 7 | 0 | 0 | 0 |
-| + | 1 | 300 | 13 | 0 | 1 | 0 |
-| + | 1 | 282 | 9 | 0 | 0 | 0 |
-| Ecole navale | 7 | 349 | 22 | 0 | 6 | 0 |
-| + | 7 | 364 | 40 | 0 | 0 | 0 |
-| + | 6 | 349 | 18 | 0 | 5 | 18 |
-| Total | 9 | 618 | 29 | 0 | 6 | 0 |
-| + | 8 | 664 | 53 | 0 | 1 | 0 |
-| + | 7 | 631 | 27 | 0 | 5 | 18 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecole de l'air et de l'espace | Réalisation 2022 | 2 | 269 | 7 | 0 | 0 | 0 |
+| + | Prévision 2023 | 1 | 300 | 13 | 0 | 1 | 0 |
+| + | Réalisation 2023 | 1 | 282 | 9 | 0 | 0 | 0 |
+| Ecole navale | Réalisation 2022 | 7 | 349 | 22 | 0 | 6 | 0 |
+| + | Prévision 2023 | 7 | 364 | 40 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 6 | 349 | 18 | 0 | 5 | 18 |
+| Total | Réalisation 2022 | 9 | 618 | 29 | 0 | 6 | 0 |
+| + | Prévision 2023 | 8 | 664 | 53 | 0 | 1 | 0 |
+| + | Réalisation 2023 | 7 | 631 | 27 | 0 | 5 | 18 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->
@@ -13813,29 +13813,29 @@ Le MA a également bénéficié d’un complément de SCSP de 80 397 € et d’
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p326-t374 pages=326 -->
+<!-- tableau id=p326-t374 pages=326 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ECPAD - Etablissement de communication et de production audiovisuelle de la défense | 0 | 244 | 3 | 0 | 3 | 0 |
-| + | 0 | 257 | 3 | 0 | 3 | 0 |
-| + | 0 | 243 | 5 | 0 | 5 | 0 |
-| Musée de l'air et de l'espace | 0 | 98 | 0 | 0 | 0 | 0 |
-| + | 0 | 100 | 7 | 5 | 0 | 0 |
-| + | 0 | 99 | 4 | 0 | 4 | 0 |
-| Musée de l'armée | 2 | 162 | 39 | 3 | 0 | 0 |
-| + | 2 | 163 | 33 | 6 | 0 | 0 |
-| + | 2 | 163 | 8 | 5 | 3 | 0 |
-| Musée national de la marine | 0 | 108 | 1 | 0 | 0 | 0 |
-| + | 0 | 116 | 2 | 0 | 0 | 0 |
-| + | 0 | 111 | 3 | 0 | 0 | 0 |
-| SHOM - Service hydrographique et océanographique de la marine | 0 | 499 | 43 | 0 | 0 | 0 |
-| + | 0 | 505 | 46 | 0 | 3 | 0 |
-| + | 0 | 500 | 43 | 5 | 0 | 0 |
-| Total | 2 | 1 111 | 86 | 3 | 3 | 0 |
-| + | 2 | 1 141 | 91 | 11 | 6 | 0 |
-| + | 2 | 1 116 | 63 | 10 | 12 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ECPAD - Etablissement de communication et de production audiovisuelle de la défense | Réalisation 2022 | 0 | 244 | 3 | 0 | 3 | 0 |
+| + | Prévision 2023 | 0 | 257 | 3 | 0 | 3 | 0 |
+| + | Réalisation 2023 | 0 | 243 | 5 | 0 | 5 | 0 |
+| Musée de l'air et de l'espace | Réalisation 2022 | 0 | 98 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 100 | 7 | 5 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 99 | 4 | 0 | 4 | 0 |
+| Musée de l'armée | Réalisation 2022 | 2 | 162 | 39 | 3 | 0 | 0 |
+| + | Prévision 2023 | 2 | 163 | 33 | 6 | 0 | 0 |
+| + | Réalisation 2023 | 2 | 163 | 8 | 5 | 3 | 0 |
+| Musée national de la marine | Réalisation 2022 | 0 | 108 | 1 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 116 | 2 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 111 | 3 | 0 | 0 | 0 |
+| SHOM - Service hydrographique et océanographique de la marine | Réalisation 2022 | 0 | 499 | 43 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 505 | 46 | 0 | 3 | 0 |
+| + | Réalisation 2023 | 0 | 500 | 43 | 5 | 0 | 0 |
+| Total | Réalisation 2022 | 2 | 1 111 | 86 | 3 | 3 | 0 |
+| + | Prévision 2023 | 2 | 1 141 | 91 | 11 | 6 | 0 |
+| + | Réalisation 2023 | 2 | 1 116 | 63 | 10 | 12 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 SHOM : En 2023, l’effectif réalisé est de 499,9 ETPT sous plafond et de 42,8 ETPT hors plafond. Malgré d’importants efforts pour appuyer le recrutement, les écarts constatés avec le plafond correspondent d’une part à des arrivées décalées et d’autre part à des démissions ou des départs imprévus.
 <!-- /tableau -->
@@ -27644,17 +27644,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p621-t636 pages=621 -->
+<!-- tableau id=p621-t636 pages=621 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| CEA - DAM | 0 | 4 788 | 0 | 0 | 0 | 0 |
-| + | 0 | 4 868 | 0 | 0 | 0 | 0 |
-| + | 0 | 4 853 | 0 | 0 | 0 | 0 |
-| Total | 0 | 4 788 | 0 | 0 | 0 | 0 |
-| + | 0 | 4 868 | 0 | 0 | 0 | 0 |
-| + | 0 | 4 853 | 0 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CEA - DAM | Réalisation 2022 | 0 | 4 788 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 4 868 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 4 853 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 0 | 4 788 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 4 868 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 4 853 | 0 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->

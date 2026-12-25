@@ -3584,17 +3584,17 @@ Au budget initial de l’ENSP, une SCSP de 30.5 M€ et une SCI de 2 M€ (2e tr
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p096-t652 pages=96 -->
+<!-- tableau id=p096-t652 pages=96 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENSPolice - Ecole nationale supérieure de la police | 0 | 279 | 4 | 0 | 2 | 0 |
-| + | 0 | 290 | 8 | 0 | 2 | 0 |
-| + | 0 | 285 | 8 | 0 | 4 | 0 |
-| Total | 0 | 279 | 4 | 0 | 2 | 0 |
-| + | 0 | 290 | 8 | 0 | 2 | 0 |
-| + | 0 | 285 | 8 | 0 | 4 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSPolice - Ecole nationale supérieure de la police | Réalisation 2023 | 0 | 279 | 4 | 0 | 2 | 0 |
+| + | Prévision 2024 | 0 | 290 | 8 | 0 | 2 | 0 |
+| + | Réalisation 2024 | 0 | 285 | 8 | 0 | 4 | 0 |
+| Total | Réalisation 2023 | 0 | 279 | 4 | 0 | 2 | 0 |
+| + | Prévision 2024 | 0 | 290 | 8 | 0 | 2 | 0 |
+| + | Réalisation 2024 | 0 | 285 | 8 | 0 | 4 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
@@ -9914,17 +9914,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p262-t180 pages=262 -->
+<!-- tableau id=p262-t180 pages=262 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANSC - Agence nationale du numérique de la sécurité civile | 0 | 10 | 1 | 1 | 0 | 0 |
-| + | 0 | 22 | 2 | 0 | 2 | 0 |
-| + | 0 | 15 | 1 | 0 | 1 | 0 |
-| Total | 0 | 10 | 1 | 1 | 0 | 0 |
-| + | 0 | 22 | 2 | 0 | 2 | 0 |
-| + | 0 | 15 | 1 | 0 | 1 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANSC - Agence nationale du numérique de la sécurité civile | Réalisation 2023 | 0 | 10 | 1 | 1 | 0 | 0 |
+| + | Prévision 2024 | 0 | 22 | 2 | 0 | 2 | 0 |
+| + | Réalisation 2024 | 0 | 15 | 1 | 0 | 1 | 0 |
+| Total | Réalisation 2023 | 0 | 10 | 1 | 1 | 0 | 0 |
+| + | Prévision 2024 | 0 | 22 | 2 | 0 | 2 | 0 |
+| + | Réalisation 2024 | 0 | 15 | 1 | 0 | 1 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->

@@ -2043,29 +2043,29 @@ A l'exception de l'ONERA qui a vu sa réserve levée, l'ensemble des opérateurs
 
 ### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-<!-- tableau id=p058-t346 pages=58 -->
+<!-- tableau id=p058-t346 pages=58 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
 EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-| Opérateur Réalisation 2018 Prévision 2019 Réalisation 2019 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENSTA Bretagne - Ecole nationale supérieure de techniques avancées |  | 177 | 50 | 1 | 0 | 0 |
-| + | 0 | 179 | 56 | 0 | 0 | 0 |
-| › Bretagne | 0 | 179 | 56 | 1 | 0 | 0 |
-| ENSTA ParisTech - Ecole nationale supérieure de techniques avancées |  | 159 | 14 | 0 | 0 | 0 |
-| + | 0 | 172 | 17 | 0 | 0 | 0 |
-| › ParisTech | 0 | 171 | 44 | 0 | 0 | 0 |
-| ISAE - Institut supérieur de l'aéronautique et de l'espace |  | 407 | 105 | 0 | 0 | 0 |
-| + | 0 | 412 | 109 | 9 | 0 | 0 |
-| + | 0 | 412 | 119 | 0 | 0 | 0 |
-| ONERA - Office national d'études et de recherches aérospatiales |  | 1 731 | 124 | 0 | 0 | 0 |
-| + | 0 | 1 760 | 139 | 0 | 0 | 0 |
-| + | 0 | 1 722 | 136 | 0 | 0 | 0 |
-| X - Ecole polytechnique |  | 2 529 | 338 | 13 | 0 | 0 |
-| + | 0 | 2 563 | 332 | 0 | 0 | 0 |
-| + | 0 | 2 551 | 406 | 18 | 0 | 0 |
-| Total |  | 5 003 | 631 | 14 | 0 | 0 |
-| + | 0 | 5 086 | 653 | 9 | 0 | 0 |
-| + | 0 | 5 035 | 761 | 19 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSTA Bretagne - Ecole nationale supérieure de techniques avancées Bretagne | Réalisation 2018 |  | 177 | 50 | 1 | 0 | 0 |
+| + | Prévision 2019 | 0 | 179 | 56 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 179 | 56 | 1 | 0 | 0 |
+| ENSTA ParisTech - Ecole nationale supérieure de techniques avancées ParisTech | Réalisation 2018 |  | 159 | 14 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 172 | 17 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 171 | 44 | 0 | 0 | 0 |
+| ISAE - Institut supérieur de l'aéronautique et de l'espace | Réalisation 2018 |  | 407 | 105 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 412 | 109 | 9 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 412 | 119 | 0 | 0 | 0 |
+| ONERA - Office national d'études et de recherches aérospatiales | Réalisation 2018 |  | 1 731 | 124 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 1 760 | 139 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 1 722 | 136 | 0 | 0 | 0 |
+| X - Ecole polytechnique | Réalisation 2018 |  | 2 529 | 338 | 13 | 0 | 0 |
+| + | Prévision 2019 | 0 | 2 563 | 332 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 2 551 | 406 | 18 | 0 | 0 |
+| Total | Réalisation 2018 |  | 5 003 | 631 | 14 | 0 | 0 |
+| + | Prévision 2019 | 0 | 5 086 | 653 | 9 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 5 035 | 761 | 19 | 0 | 0 |
 
 * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->
@@ -2266,21 +2266,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p063-t164 pages=63 unite="(en milliers d'euros)" -->
+<!-- tableau id=p063-t164 pages=63 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonction soutien | 4 252 | 3 452 | 3 520 | 0 | 0 | 867 | 867 | 8 571 | 8 639 |
-| + | 4 245 | 1 203 | 1 160 | 0 | 0 | 1 296 | 2 226 | 6 744 | 7 631 |
-| Formation | 6 833 | 1 001 | 1 025 | 0 | 0 | 304 | 304 | 8 138 | 8 162 |
-| + | 6 823 | 1 963 | 1 801 | 0 | 0 | 421 | 421 | 9 206 | 9 045 |
-| recherche | 4 100 | 1 773 | 1 806 | 0 | 0 | 1 585 | 2 699 | 7 458 | 8 605 |
-| + | 4 094 | 2 469 | 2 445 | 0 | 0 | 1 039 | 841 | 7 602 | 7 380 |
-| Vie étudiante | 0 | 611 | 611 | 0 | 0 | 0 | 0 | 611 | 611 |
-| + | 0 | 696 | 703 | 0 | 0 | 0 | 0 | 696 | 703 |
-| Total | 15 185 | 6 837 | 6 962 | 0 | 0 | 2 756 | 3 870 | 24 778 | 26 017 |
-| + | 15 162 | 6 332 | 6 109 | 0 | 0 | 2 756 | 3 488 | 24 249 | 24 759 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fonction soutien | Budget initial | 4 252 | 3 452 | 3 520 | 0 | 0 | 867 | 867 | 8 571 | 8 639 |
+| + | Compte financier * | 4 245 | 1 203 | 1 160 | 0 | 0 | 1 296 | 2 226 | 6 744 | 7 631 |
+| Formation | Budget initial | 6 833 | 1 001 | 1 025 | 0 | 0 | 304 | 304 | 8 138 | 8 162 |
+| + | Compte financier * | 6 823 | 1 963 | 1 801 | 0 | 0 | 421 | 421 | 9 206 | 9 045 |
+| recherche | Budget initial | 4 100 | 1 773 | 1 806 | 0 | 0 | 1 585 | 2 699 | 7 458 | 8 605 |
+| + | Compte financier * | 4 094 | 2 469 | 2 445 | 0 | 0 | 1 039 | 841 | 7 602 | 7 380 |
+| Vie étudiante | Budget initial | 0 | 611 | 611 | 0 | 0 | 0 | 0 | 611 | 611 |
+| + | Compte financier * | 0 | 696 | 703 | 0 | 0 | 0 | 0 | 696 | 703 |
+| Total | Budget initial | 15 185 | 6 837 | 6 962 | 0 | 0 | 2 756 | 3 870 | 24 778 | 26 017 |
+| + | Compte financier * | 15 162 | 6 332 | 6 109 | 0 | 0 | 2 756 | 3 488 | 24 249 | 24 759 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -2492,21 +2492,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p067-t164 pages=67 unite="(en milliers d'euros)" -->
+<!-- tableau id=p067-t164 pages=67 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement | 4 930 | 2 296 | 2 181 | 0 | 0 | 504 | 453 | 7 730 | 7 564 |
-| + | 4 925 | 2 396 | 2 276 | 0 | 0 | 504 | 453 | 7 825 | 7 655 |
-| recherche | 4 814 | 2 223 | 2 112 | 0 | 0 | 6 080 | 2 113 | 13 117 | 9 039 |
-| + | 5 088 | 2 203 | 2 089 | 0 | 0 | 4 770 | 1 358 | 12 061 | 8 535 |
-| Support | 3 986 | 1 740 | 1 653 | 0 | 0 | 761 | 685 | 6 487 | 6 324 |
-| + | 3 968 | 1 790 | 1 719 | 0 | 0 | 761 | 583 | 6 519 | 6 270 |
-| Vie étudiante | 1 025 | 492 | 468 | 0 | 0 | 0 | 0 | 1 517 | 1 493 |
-| + | 1 125 | 512 | 479 | 0 | 0 | 0 | 0 | 1 637 | 1 604 |
-| Total | 14 755 | 6 751 | 6 414 | 0 | 0 | 7 345 | 3 251 | 28 851 | 24 420 |
-| + | 15 106 | 6 901 | 6 564 | 0 | 0 | 6 034 | 2 395 | 28 042 | 24 065 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement | Budget initial | 4 930 | 2 296 | 2 181 | 0 | 0 | 504 | 453 | 7 730 | 7 564 |
+| + | Compte financier * | 4 925 | 2 396 | 2 276 | 0 | 0 | 504 | 453 | 7 825 | 7 655 |
+| recherche | Budget initial | 4 814 | 2 223 | 2 112 | 0 | 0 | 6 080 | 2 113 | 13 117 | 9 039 |
+| + | Compte financier * | 5 088 | 2 203 | 2 089 | 0 | 0 | 4 770 | 1 358 | 12 061 | 8 535 |
+| Support | Budget initial | 3 986 | 1 740 | 1 653 | 0 | 0 | 761 | 685 | 6 487 | 6 324 |
+| + | Compte financier * | 3 968 | 1 790 | 1 719 | 0 | 0 | 761 | 583 | 6 519 | 6 270 |
+| Vie étudiante | Budget initial | 1 025 | 492 | 468 | 0 | 0 | 0 | 0 | 1 517 | 1 493 |
+| + | Compte financier * | 1 125 | 512 | 479 | 0 | 0 | 0 | 0 | 1 637 | 1 604 |
+| Total | Budget initial | 14 755 | 6 751 | 6 414 | 0 | 0 | 7 345 | 3 251 | 28 851 | 24 420 |
+| + | Compte financier * | 15 106 | 6 901 | 6 564 | 0 | 0 | 6 034 | 2 395 | 28 042 | 24 065 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -2751,21 +2751,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p072-t141 pages=72 unite="(en milliers d'euros)" -->
+<!-- tableau id=p072-t141 pages=72 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement | 12 533 | 1 708 | 1 531 | 0 | 0 | 2 720 | 1 000 | 16 961 | 15 064 |
-| + | 13 631 | 1 649 | 1 350 | 0 | 0 | 35 | 17 | 15 315 | 14 998 |
-| recherche | 9 145 | 2 888 | 2 276 | 0 | 0 | 1 753 | 1 227 | 13 786 | 12 648 |
-| + | 11 825 | 3 621 | 3 079 | 0 | 0 | 1 787 | 1 835 | 17 233 | 16 739 |
-| Soutien | 11 817 | 11 286 | 10 435 | 0 | 0 | 2 606 | 3 980 | 25 709 | 26 232 |
-| + | 9 268 | 8 309 | 9 075 | 0 | 0 | 1 569 | 7 216 | 19 146 | 25 559 |
-| Vie étudiante | 377 | 3 758 | 3 758 | 0 | 0 | 0 | 1 900 | 4 135 | 6 035 |
-| + | 0 | 4 170 | 4 064 | 0 | 0 | 0 | 0 | 4 170 | 4 064 |
-| Total | 33 872 | 19 640 | 18 000 | 0 | 0 | 7 079 | 8 107 | 60 591 | 59 979 |
-| + | 34 724 | 17 749 | 17 568 | 0 | 0 | 3 391 | 9 068 | 55 864 | 61 360 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement | Budget initial | 12 533 | 1 708 | 1 531 | 0 | 0 | 2 720 | 1 000 | 16 961 | 15 064 |
+| + | Compte financier * | 13 631 | 1 649 | 1 350 | 0 | 0 | 35 | 17 | 15 315 | 14 998 |
+| recherche | Budget initial | 9 145 | 2 888 | 2 276 | 0 | 0 | 1 753 | 1 227 | 13 786 | 12 648 |
+| + | Compte financier * | 11 825 | 3 621 | 3 079 | 0 | 0 | 1 787 | 1 835 | 17 233 | 16 739 |
+| Soutien | Budget initial | 11 817 | 11 286 | 10 435 | 0 | 0 | 2 606 | 3 980 | 25 709 | 26 232 |
+| + | Compte financier * | 9 268 | 8 309 | 9 075 | 0 | 0 | 1 569 | 7 216 | 19 146 | 25 559 |
+| Vie étudiante | Budget initial | 377 | 3 758 | 3 758 | 0 | 0 | 0 | 1 900 | 4 135 | 6 035 |
+| + | Compte financier * | 0 | 4 170 | 4 064 | 0 | 0 | 0 | 0 | 4 170 | 4 064 |
+| Total | Budget initial | 33 872 | 19 640 | 18 000 | 0 | 0 | 7 079 | 8 107 | 60 591 | 59 979 |
+| + | Compte financier * | 34 724 | 17 749 | 17 568 | 0 | 0 | 3 391 | 9 068 | 55 864 | 61 360 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -3219,21 +3219,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p081-t624 pages=81 unite="(en milliers d'euros)" -->
+<!-- tableau id=p081-t624 pages=81 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement | 34 906 | 6 526 | 5 935 | 0 | 0 | 20 866 | 17 051 | 62 298 | 57 892 |
-| + | 32 466 | 4 940 | 5 717 | 0 | 0 | 8 179 | 3 942 | 45 586 | 42 125 |
-| recherche | 24 478 | 6 734 | 6 180 | 0 | 0 | 32 923 | 15 290 | 64 135 | 45 948 |
-| + | 22 830 | 7 091 | 6 226 | 0 | 0 | 8 542 | 5 643 | 38 463 | 34 699 |
-| Soutien | 12 732 | 16 818 | 16 404 | 0 | 0 | 9 651 | 26 248 | 39 201 | 55 384 |
-| + | 15 055 | 16 142 | 15 577 | 0 | 0 | 6 836 | 25 796 | 38 032 | 56 427 |
-| Vie étudiante | 25 573 | 6 696 | 6 696 | 0 | 0 | 100 | 100 | 32 369 | 32 369 |
-| + | 26 545 | 6 683 | 6 878 | 0 | 0 | 434 | 360 | 33 662 | 33 783 |
-| Total | 97 689 | 36 774 | 35 215 | 0 | 0 | 63 540 | 58 689 | 198 003 | 191 593 |
-| + | 96 896 | 34 857 | 34 396 | 0 | 0 | 23 991 | 35 741 | 155 743 | 167 033 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement | Budget initial | 34 906 | 6 526 | 5 935 | 0 | 0 | 20 866 | 17 051 | 62 298 | 57 892 |
+| + | Compte financier * | 32 466 | 4 940 | 5 717 | 0 | 0 | 8 179 | 3 942 | 45 586 | 42 125 |
+| recherche | Budget initial | 24 478 | 6 734 | 6 180 | 0 | 0 | 32 923 | 15 290 | 64 135 | 45 948 |
+| + | Compte financier * | 22 830 | 7 091 | 6 226 | 0 | 0 | 8 542 | 5 643 | 38 463 | 34 699 |
+| Soutien | Budget initial | 12 732 | 16 818 | 16 404 | 0 | 0 | 9 651 | 26 248 | 39 201 | 55 384 |
+| + | Compte financier * | 15 055 | 16 142 | 15 577 | 0 | 0 | 6 836 | 25 796 | 38 032 | 56 427 |
+| Vie étudiante | Budget initial | 25 573 | 6 696 | 6 696 | 0 | 0 | 100 | 100 | 32 369 | 32 369 |
+| + | Compte financier * | 26 545 | 6 683 | 6 878 | 0 | 0 | 434 | 360 | 33 662 | 33 783 |
+| Total | Budget initial | 97 689 | 36 774 | 35 215 | 0 | 0 | 63 540 | 58 689 | 198 003 | 191 593 |
+| + | Compte financier * | 96 896 | 34 857 | 34 396 | 0 | 0 | 23 991 | 35 741 | 155 743 | 167 033 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

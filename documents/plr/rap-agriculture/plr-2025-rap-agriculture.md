@@ -2947,38 +2947,38 @@ Les transferts depuis le programme 149 correspondent notamment à des actions d�
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p087-t180 pages=87 -->
+<!-- tableau id=p087-t180 pages=87 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ASP - Agence de services et de paiement | 0 | 1 735 | 385 | 0 | 7 | 0 |
-| + | 0 | 1 786 | 241 | 0 | 17 | 0 |
-| + | 0 | 1 756 | 251 | 0 | 17 | 0 |
-| CNPF - Centre national de la propriété forestière | 0 | 364 | 95 | 0 | 7 | 0 |
-| + | 0 | 368 | 100 | 0 | 7 | 0 |
-| + | 0 | 371 | 99 | 0 | 7 | 0 |
-| FranceAgriMer | 0 | 958 | 15 | 0 | 12 | 0 |
-| + | 0 | 968 | 24 | 0 | 20 | 0 |
-| + | 0 | 952 | 15 | 15 | 0 | 0 |
-| GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique | 0 | 20 | 4 | 0 | 1 | 0 |
-| + | 0 | 20 | 4 | 0 | 3 | 0 |
-| + | 0 | 20 | 3 | 0 | 2 | 0 |
-| IFCE - Institut français du cheval et de l'équitation | 0 | 577 | 10 | 0 | 8 | 0 |
-| + | 0 | 598 | 23 | 0 | 14 | 0 |
-| + | 0 | 586 | 7 | 0 | 0 | 0 |
-| INAO - Institut national de l'origine et de la qualité | 0 | 232 | 2 | 0 | 2 | 0 |
-| + | 0 | 232 | 3 | 0 | 3 | 0 |
-| + | 0 | 231 | 3 | 0 | 3 | 0 |
-| ODEADOM - Office de développement de l'économie agricole d'Outre-mer | 0 | 40 | 1 | 0 | 1 | 0 |
-| + | 0 | 41 | 1 | 0 | 1 | 0 |
-| + | 0 | 41 | 0 | 0 | 0 | 0 |
-| ONF - Office national des forêts | 0 | 7 607 | 482 | 0 | 440 | 0 |
-| + | 0 | 7 946 | 500 | 0 | 475 | 0 |
-| + | 0 | 7 632 | 466 | 0 | 422 | 0 |
-| Total | 0 | 11 533 | 994 | 0 | 478 | 0 |
-| + | 0 | 11 959 | 896 | 0 | 540 | 0 |
-| + | 0 | 11 589 | 844 | 15 | 451 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ASP - Agence de services et de paiement | Réalisation 2024 | 0 | 1 735 | 385 | 0 | 7 | 0 |
+| + | Prévision 2025 | 0 | 1 786 | 241 | 0 | 17 | 0 |
+| + | Réalisation 2025 | 0 | 1 756 | 251 | 0 | 17 | 0 |
+| CNPF - Centre national de la propriété forestière | Réalisation 2024 | 0 | 364 | 95 | 0 | 7 | 0 |
+| + | Prévision 2025 | 0 | 368 | 100 | 0 | 7 | 0 |
+| + | Réalisation 2025 | 0 | 371 | 99 | 0 | 7 | 0 |
+| FranceAgriMer | Réalisation 2024 | 0 | 958 | 15 | 0 | 12 | 0 |
+| + | Prévision 2025 | 0 | 968 | 24 | 0 | 20 | 0 |
+| + | Réalisation 2025 | 0 | 952 | 15 | 15 | 0 | 0 |
+| GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique | Réalisation 2024 | 0 | 20 | 4 | 0 | 1 | 0 |
+| + | Prévision 2025 | 0 | 20 | 4 | 0 | 3 | 0 |
+| + | Réalisation 2025 | 0 | 20 | 3 | 0 | 2 | 0 |
+| IFCE - Institut français du cheval et de l'équitation | Réalisation 2024 | 0 | 577 | 10 | 0 | 8 | 0 |
+| + | Prévision 2025 | 0 | 598 | 23 | 0 | 14 | 0 |
+| + | Réalisation 2025 | 0 | 586 | 7 | 0 | 0 | 0 |
+| INAO - Institut national de l'origine et de la qualité | Réalisation 2024 | 0 | 232 | 2 | 0 | 2 | 0 |
+| + | Prévision 2025 | 0 | 232 | 3 | 0 | 3 | 0 |
+| + | Réalisation 2025 | 0 | 231 | 3 | 0 | 3 | 0 |
+| ODEADOM - Office de développement de l'économie agricole d'Outre-mer | Réalisation 2024 | 0 | 40 | 1 | 0 | 1 | 0 |
+| + | Prévision 2025 | 0 | 41 | 1 | 0 | 1 | 0 |
+| + | Réalisation 2025 | 0 | 41 | 0 | 0 | 0 | 0 |
+| ONF - Office national des forêts | Réalisation 2024 | 0 | 7 607 | 482 | 0 | 440 | 0 |
+| + | Prévision 2025 | 0 | 7 946 | 500 | 0 | 475 | 0 |
+| + | Réalisation 2025 | 0 | 7 632 | 466 | 0 | 422 | 0 |
+| Total | Réalisation 2024 | 0 | 11 533 | 994 | 0 | 478 | 0 |
+| + | Prévision 2025 | 0 | 11 959 | 896 | 0 | 540 | 0 |
+| + | Réalisation 2025 | 0 | 11 589 | 844 | 15 | 451 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
@@ -7170,17 +7170,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p194-t477 pages=194 -->
+<!-- tableau id=p194-t477 pages=194 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail | 0 | 1 340 | 111 | 0 | 21 | 0 |
-| + | 0 | 1 327 | 120 | 0 | 24 | 0 |
-| + | 0 | 1 326 | 122 | 0 | 23 | 0 |
-| Total | 0 | 1 340 | 111 | 0 | 21 | 0 |
-| + | 0 | 1 327 | 120 | 0 | 24 | 0 |
-| + | 0 | 1 326 | 122 | 0 | 23 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail | Réalisation 2024 | 0 | 1 340 | 111 | 0 | 21 | 0 |
+| + | Prévision 2025 | 0 | 1 327 | 120 | 0 | 24 | 0 |
+| + | Réalisation 2025 | 0 | 1 326 | 122 | 0 | 23 | 0 |
+| Total | Réalisation 2024 | 0 | 1 340 | 111 | 0 | 21 | 0 |
+| + | Prévision 2025 | 0 | 1 327 | 120 | 0 | 24 | 0 |
+| + | Réalisation 2025 | 0 | 1 326 | 122 | 0 | 23 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
@@ -9011,17 +9011,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p244-t644 pages=244 -->
+<!-- tableau id=p244-t644 pages=244 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| INFOMA - Institut national de formation des personnels du ministère de l'agriculture | 48 | 6 | 0 | 0 | 0 | 0 |
-| + | 45 | 6 | 0 | 0 | 0 | 0 |
-| + | 47 | 6 | 0 | 0 | 0 | 0 |
-| Total | 48 | 6 | 0 | 0 | 0 | 0 |
-| + | 45 | 6 | 0 | 0 | 0 | 0 |
-| + | 47 | 6 | 0 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| INFOMA - Institut national de formation des personnels du ministère de l'agriculture | Réalisation 2024 | 48 | 6 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 45 | 6 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 47 | 6 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2024 | 48 | 6 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 45 | 6 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 47 | 6 | 0 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->

@@ -10131,19 +10131,19 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p282-t585 pages=282 unite="(en milliers d’euros)" -->
+<!-- tableau id=p282-t585 pages=282 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Enseignement | 8 570 | 930 |  | 652 | 10 152 |
-| + | 8 572 | 870 |  | 1 345 | 10 787 |
-| Fonctions support | 2 129 | 1 360 |  | 403 | 3 892 |
-| + | 2 130 | 1 260 |  | 681 | 4 071 |
-| recherche |  | 45 |  |  | 45 |
-| + |  | 42 |  |  | 42 |
-| Total des crédits prévus | 10 699 | 2 335 |  | 1 055 | 14 089 |
-| Total des crédits consommés | 10 702 | 2 172 |  | 2 026 | 14 900 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Enseignement | Prévision | 8 570 | 930 |  | 652 | 10 152 |
+| + | Consommation | 8 572 | 870 |  | 1 345 | 10 787 |
+| Fonctions support | Prévision | 2 129 | 1 360 |  | 403 | 3 892 |
+| + | Consommation | 2 130 | 1 260 |  | 681 | 4 071 |
+| recherche | Prévision |  | 45 |  |  | 45 |
+| + | Consommation |  | 42 |  |  | 42 |
+| Total des crédits prévus |  | 10 699 | 2 335 |  | 1 055 | 14 089 |
+| Total des crédits consommés |  | 10 702 | 2 172 |  | 2 026 | 14 900 |
 <!-- /tableau -->
 
 <!-- p. 283 -->

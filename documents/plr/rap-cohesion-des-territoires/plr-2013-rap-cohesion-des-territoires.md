@@ -2902,54 +2902,48 @@ En ce qui concerne l’indicateur de respect des délais, les services instructe
 
 #### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p108-t255 pages=108 -->
+<!-- tableau id=p108-t255 pages=108 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| 01 | Construction locative et amélioration du parc | 3 900 000 |  | 455 002 700 |  | 458 902 700 | 458 902 700 |
-| + |  | 6 804 457 | 33 880 | 419 107 480 |  |  | 425 945 817 |
-| 02 | Soutien à l’accession à la propriété | 4 500 000 |  | 1 500 |  | 4 501 500 | 4 501 500 |
-| + |  | 4 230 000 |  | -330 726 |  |  | 3 899 274 |
-| 03 | Lutte contre l’habitat indigne |  |  |  |  |  |  |
-|  |  | 1 705 500 |  | 3 946 644 | 1 003 |  | 5 653 171 |
-| 04 | Réglementation, politique technique et qualité de la | 20 400 000 |  | 6 910 298 |  | 27 310 298 | 27 310 298 |
-| + |  | 27 602 764 | 35 880 | 1 085 427 |  |  | 28 724 071 |
-|  | construction (libellé modifié) |  |  |  |  |  |  |
-| 05 | Soutien | 15 481 863 | 3 000 000 | 19 720 |  | 18 501 583 | 21 631 583 |
-| + |  | 9 196 146 | 1 800 653 | 3 198 996 |  |  | 14 195 795 |
-| 07 | Urbanisme et aménagement | 8 532 049 |  | 40 390 994 |  | 48 923 043 | 49 111 523 |
-| Total des AE prévues en LFI |  | 52 813 912 | 3 000 000 | 502 325 212 |  | 558 139 124 | 561 457 604 |
-| Total des AE consommées |  | 49 538 867 | 1 870 413 | 427 007 821 | 1 003 |  | 478 418 128 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Construction locative et amélioration du parc | Prévision LFI 2012 | 3 900 000 |  | 455 002 700 |  | 458 902 700 | 458 902 700 |
+| + |  | Consommation 2012 | 6 804 457 | 33 880 | 419 107 480 |  |  | 425 945 817 |
+| 02 | Soutien à l’accession à la propriété | Prévision LFI 2012 | 4 500 000 |  | 1 500 |  | 4 501 500 | 4 501 500 |
+| + |  | Consommation 2012 | 4 230 000 |  | -330 726 |  |  | 3 899 274 |
+| 03 | Lutte contre l’habitat indigne |  |  |  |  |  |  |  |
+| + |  | Consommation 2012 | 1 705 500 |  | 3 946 644 | 1 003 |  | 5 653 171 |
+| 04 | Réglementation, politique technique et qualité de la construction (libellé modifié) | Prévision LFI 2012 | 20 400 000 |  | 6 910 298 |  | 27 310 298 | 27 310 298 |
+| + |  | Consommation 2012 | 27 602 764 | 35 880 | 1 085 427 |  |  | 28 724 071 |
+| 05 | Soutien | Prévision LFI 2012 | 15 481 863 | 3 000 000 | 19 720 |  | 18 501 583 | 21 631 583 |
+| + |  | Consommation 2012 | 9 196 146 | 1 800 653 | 3 198 996 |  |  | 14 195 795 |
+| 07 | Urbanisme et aménagement | Prévision LFI 2012 | 8 532 049 |  | 40 390 994 |  | 48 923 043 | 49 111 523 |
+| Total des AE prévues en LFI |  |  | 52 813 912 | 3 000 000 | 502 325 212 |  | 558 139 124 | 561 457 604 |
+| Total des AE consommées |  |  | 49 538 867 | 1 870 413 | 427 007 821 | 1 003 |  | 478 418 128 |
 <!-- /tableau -->
 
 Consommations sur le titre 1 : 24
 
 #### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p108-t533 pages=108 -->
+<!-- tableau id=p108-t533 pages=108 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| 01 | Construction locative et amélioration du parc | 3 900 000 |  | 318 716 200 |  | 322 616 200 | 462 616 200 |
-| + |  | 6 690 069 | 33 880 | 324 183 815 |  |  | 330 907 764 |
-| 02 | Soutien à l’accession à la propriété | 4 500 000 |  | 1 500 |  | 4 501 500 | 4 501 500 |
-| + |  | 4 230 000 |  | 1 205 701 |  |  | 5 435 701 |
-| 03 | Lutte contre l’habitat indigne |  |  |  |  |  |  |
-|  |  | 1 620 702 |  | 3 477 029 | 1 003 |  | 5 098 734 |
-| 04 | Réglementation, politique technique et qualité de la | 20 400 000 |  | 6 910 298 |  | 27 310 298 | 27 310 298 |
-| + |  | 17 882 272 | 35 880 | 2 205 975 |  |  | 20 124 127 |
-|  | construction (libellé modifié) |  |  |  |  |  |  |
-| 05 | Soutien | 15 481 863 | 3 000 000 | 19 720 |  | 18 501 583 | 21 631 583 |
-| + |  | 8 457 464 | 1 871 257 | 3 104 407 |  |  | 13 433 128 |
-| 07 | Urbanisme et aménagement | 8 662 049 |  | 38 450 994 | 850 000 | 47 963 043 | 49 451 523 |
-| Total des CP prévus en LFI |  | 52 943 912 | 3 000 000 | 364 098 712 | 850 000 | 420 892 624 | 565 511 104 |
-| Total des CP consommés |  | 38 880 507 | 1 941 017 | 334 176 927 | 1 003 |  | 374 999 454 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Construction locative et amélioration du parc | Prévision LFI 2012 | 3 900 000 |  | 318 716 200 |  | 322 616 200 | 462 616 200 |
+| + |  | Consommation 2012 | 6 690 069 | 33 880 | 324 183 815 |  |  | 330 907 764 |
+| 02 | Soutien à l’accession à la propriété | Prévision LFI 2012 | 4 500 000 |  | 1 500 |  | 4 501 500 | 4 501 500 |
+| + |  | Consommation 2012 | 4 230 000 |  | 1 205 701 |  |  | 5 435 701 |
+| 03 | Lutte contre l’habitat indigne |  |  |  |  |  |  |  |
+| + |  | Consommation 2012 | 1 620 702 |  | 3 477 029 | 1 003 |  | 5 098 734 |
+| 04 | Réglementation, politique technique et qualité de la construction (libellé modifié) | Prévision LFI 2012 | 20 400 000 |  | 6 910 298 |  | 27 310 298 | 27 310 298 |
+| + |  | Consommation 2012 | 17 882 272 | 35 880 | 2 205 975 |  |  | 20 124 127 |
+| 05 | Soutien | Prévision LFI 2012 | 15 481 863 | 3 000 000 | 19 720 |  | 18 501 583 | 21 631 583 |
+| + |  | Consommation 2012 | 8 457 464 | 1 871 257 | 3 104 407 |  |  | 13 433 128 |
+| 07 | Urbanisme et aménagement | Prévision LFI 2012 | 8 662 049 |  | 38 450 994 | 850 000 | 47 963 043 | 49 451 523 |
+| Total des CP prévus en LFI |  |  | 52 943 912 | 3 000 000 | 364 098 712 | 850 000 | 420 892 624 | 565 511 104 |
+| Total des CP consommés |  |  | 38 880 507 | 1 941 017 | 334 176 927 | 1 003 |  | 374 999 454 |
 <!-- /tableau -->
 
 <!-- p. 109 -->

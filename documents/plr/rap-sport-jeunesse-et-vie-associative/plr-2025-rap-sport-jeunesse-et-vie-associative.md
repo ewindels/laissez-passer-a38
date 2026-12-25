@@ -2187,26 +2187,26 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p063-t219 pages=63 -->
+<!-- tableau id=p063-t219 pages=63 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANS - Agence nationale du sport | 0 | 70 | 10 | 7 | 0 | 0 |
-| + | 0 | 71 | 0 | 0 | 0 | 0 |
-| + | 0 | 66 | 11 | 8 | 0 | 0 |
-| Ecoles nationales des sports | 0 | 189 | 7 | 5 | 0 | 0 |
-| + | 0 | 193 | 7 | 1 | 0 | 0 |
-| + | 0 | 187 | 5 | 2 | 0 | 0 |
-| INSEP - Institut national du sport, de l'expertise et de la performance | 0 | 278 | 24 | 2 | 0 | 0 |
-| + | 0 | 279 | 25 | 2 | 0 | 0 |
-| + | 0 | 280 | 14 | 0 | 0 | 0 |
-| MNS - Musée national du sport | 0 | 21 | 6 | 6 | 0 | 0 |
-| + | 0 | 23 | 6 | 6 | 0 | 0 |
-| + | 0 | 23 | 5 | 0 | 0 | 0 |
-| Total | 0 | 558 | 47 | 20 | 0 | 0 |
-| + | 0 | 566 | 38 | 9 | 0 | 0 |
-| + | 0 | 556 | 35 | 10 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANS - Agence nationale du sport | Réalisation 2024 | 0 | 70 | 10 | 7 | 0 | 0 |
+| + | Prévision 2025 | 0 | 71 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 66 | 11 | 8 | 0 | 0 |
+| Ecoles nationales des sports | Réalisation 2024 | 0 | 189 | 7 | 5 | 0 | 0 |
+| + | Prévision 2025 | 0 | 193 | 7 | 1 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 187 | 5 | 2 | 0 | 0 |
+| INSEP - Institut national du sport, de l'expertise et de la performance | Réalisation 2024 | 0 | 278 | 24 | 2 | 0 | 0 |
+| + | Prévision 2025 | 0 | 279 | 25 | 2 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 280 | 14 | 0 | 0 | 0 |
+| MNS - Musée national du sport | Réalisation 2024 | 0 | 21 | 6 | 6 | 0 | 0 |
+| + | Prévision 2025 | 0 | 23 | 6 | 6 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 23 | 5 | 0 | 0 | 0 |
+| Total | Réalisation 2024 | 0 | 558 | 47 | 20 | 0 | 0 |
+| + | Prévision 2025 | 0 | 566 | 38 | 9 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 556 | 35 | 10 | 0 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
@@ -4517,17 +4517,17 @@ L’écart de -30,5 M€ par rapport aux crédits ouverts en LFI 2025 s’expliq
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p125-t180 pages=125 -->
+<!-- tableau id=p125-t180 pages=125 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ASC - Agence du service civique | 0 | 69 | 55 | 0 | 4 | 0 |
-| + | 0 | 69 | 57 | 0 | 4 | 0 |
-| + | 0 | 68 | 61 | 0 | 4 | 1 |
-| Total | 0 | 69 | 55 | 0 | 4 | 0 |
-| + | 0 | 69 | 57 | 0 | 4 | 0 |
-| + | 0 | 68 | 61 | 0 | 4 | 1 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ASC - Agence du service civique | Réalisation 2024 | 0 | 69 | 55 | 0 | 4 | 0 |
+| + | Prévision 2025 | 0 | 69 | 57 | 0 | 4 | 0 |
+| + | Réalisation 2025 | 0 | 68 | 61 | 0 | 4 | 1 |
+| Total | Réalisation 2024 | 0 | 69 | 55 | 0 | 4 | 0 |
+| + | Prévision 2025 | 0 | 69 | 57 | 0 | 4 | 0 |
+| + | Réalisation 2025 | 0 | 68 | 61 | 0 | 4 | 1 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 L’autorisation d’emplois de l’opérateur était fixée, en 2025, à 126 ETPT, dont 69 emplois sous plafond et 57 emplois hors plafond se décomposant de la façon suivante :
 <!-- /tableau -->
@@ -5397,17 +5397,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p148-t472 pages=148 -->
+<!-- tableau id=p148-t472 pages=148 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| SOLIDEO - Société de livraison des équipements olympiques et paralympiques | 0 | 115 | 3 | 0 | 0 | 0 |
-| + | 0 | 33 | 2 | 0 | 0 | 0 |
-| + | 0 | 48 | 1 | 0 | 0 | 0 |
-| Total | 0 | 115 | 3 | 0 | 0 | 0 |
-| + | 0 | 33 | 2 | 0 | 0 | 0 |
-| + | 0 | 48 | 1 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SOLIDEO - Société de livraison des équipements olympiques et paralympiques | Réalisation 2024 | 0 | 115 | 3 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 33 | 2 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 48 | 1 | 0 | 0 | 0 |
+| Total | Réalisation 2024 | 0 | 115 | 3 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 33 | 2 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 48 | 1 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->

@@ -3910,35 +3910,31 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p117-t179 pages=117 unite="(en milliers d’euros)" -->
+<!-- tableau id=p117-t179 pages=117 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| A - observation évaluation (études et interventions) | 945 | 123 | 192 | 8 | 1 268 |
-| + | 675 | 123 | 109 | 8 | 915 |
-| B - mission valorisation diffusion (publications, conférences…) | 330 | 38 | 109 | 4 | 481 |
-| + | 325 | 38 | 159 | 4 | 526 |
-| C - mission documentation (ouvrages et ressources numériques) | 160 | 23 | 45 | 2 | 230 |
-| + | 152 | 23 | 44 | 2 | 221 |
-| D - administration générale (gestion et direction de l’établissement) | 777 | 91 | 0 | 9 | 877 |
-| + | 811 | 91 | 0 | 8 | 910 |
-| Mise à disposition pour le PEJA | 525 | 60 | 0 | 6 | 591 |
-| + | 350 | 60 | 42 | 6 | 458 |
-| Subvention UE - centre de ressources Euromed programme SALTO (Support and Advanced | 73 | 35 | 130 | 0 | 238 |
-| + | 143 | 35 | 203 | 0 | 381 |
-| Learning & Training Opportunities « Soutien et |  |  |  |  |  |
-| Opportunités de Formation et d’Apprentissage avancées » |  |  |  |  |  |
-| Subvention UE - Euromed Jeunesse IV programme Catsam (Centre d’Assistance | 67 | 52 | 181 | 0 | 300 |
-| + | 64 | 52 | 411 | 0 | 527 |
-| Technique et Stratégique pour les Agences |  |  |  |  |  |
-| Méditerranéennes II ) |  |  |  |  |  |
-| Subvention UE - Programme européen Jeunesse en action (PEJA) | 721 | 90 | 9 009 | 0 | 9 820 |
-| + | 688 | 90 | 8 563 | 0 | 9 341 |
-| suvbvention UE - contribution au fonctionnement général | 0 | 75 | 0 | 0 | 75 |
-| + | 24 | 148 | 0 | 0 | 172 |
-| Total des crédits prévus | 3 598 | 587 | 9 666 | 29 | 13 880 |
-| Total des crédits consommés | 3 232 | 660 | 9 531 | 28 | 13 451 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| A - observation évaluation (études et interventions) | Prévision | 945 | 123 | 192 | 8 | 1 268 |
+| + | Consommation | 675 | 123 | 109 | 8 | 915 |
+| B - mission valorisation diffusion (publications, conférences…) | Prévision | 330 | 38 | 109 | 4 | 481 |
+| + | Consommation | 325 | 38 | 159 | 4 | 526 |
+| C - mission documentation (ouvrages et ressources numériques) | Prévision | 160 | 23 | 45 | 2 | 230 |
+| + | Consommation | 152 | 23 | 44 | 2 | 221 |
+| D - administration générale (gestion et direction de l’établissement) | Prévision | 777 | 91 | 0 | 9 | 877 |
+| + | Consommation | 811 | 91 | 0 | 8 | 910 |
+| Mise à disposition pour le PEJA | Prévision | 525 | 60 | 0 | 6 | 591 |
+| + | Consommation | 350 | 60 | 42 | 6 | 458 |
+| Subvention UE - centre de ressources Euromed programme SALTO (Support and Advanced Learning & Training Opportunities « Soutien et Opportunités de Formation et d’Apprentissage avancées » | Prévision | 73 | 35 | 130 | 0 | 238 |
+| + | Consommation | 143 | 35 | 203 | 0 | 381 |
+| Subvention UE - Euromed Jeunesse IV programme Catsam (Centre d’Assistance Technique et Stratégique pour les Agences Méditerranéennes II ) | Prévision | 67 | 52 | 181 | 0 | 300 |
+| + | Consommation | 64 | 52 | 411 | 0 | 527 |
+| Subvention UE - Programme européen Jeunesse en action (PEJA) | Prévision | 721 | 90 | 9 009 | 0 | 9 820 |
+| + | Consommation | 688 | 90 | 8 563 | 0 | 9 341 |
+| suvbvention UE - contribution au fonctionnement général | Prévision | 0 | 75 | 0 | 0 | 75 |
+| + | Consommation | 24 | 148 | 0 | 0 | 172 |
+| Total des crédits prévus |  | 3 598 | 587 | 9 666 | 29 | 13 880 |
+| Total des crédits consommés |  | 3 232 | 660 | 9 531 | 28 | 13 451 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

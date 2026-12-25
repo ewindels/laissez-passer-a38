@@ -2516,41 +2516,41 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p071-t454 pages=71 -->
+<!-- tableau id=p071-t454 pages=71 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2019 Prévision 2020 Réalisation 2020 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| CAPA - Cité de l'architecture et du patrimoine | 12 | 126 | 2 | 0 | 0 | 1 |
-| + | 12 | 130 | 6 | 0 | 0 | 0 |
-| + | 11 | 123 | 2 | 2 | 0 | 0 |
-| CMN - Centre des monuments nationaux | 228 | 1 193 | 33 | 31 | 2 | 0 |
-| + | 0 | 1 454 | 55 | 0 | 34 | 0 |
-| + | 0 | 1 357 | 30 | 0 | 27 | 0 |
-| CNAC-GP - Centre national d'art et de culture | 0 | 1 010 | 66 | 9 | 12 | 0 |
-| › - Georges Pompidou | 0 | 1 008 | 12 | 0 | 12 | 0 |
-| + | 0 | 962 | 73 | 17 | 12 | 0 |
-| EPMQB - Etablissement public du musée du quai Branly | 0 | 248 | 0 | 0 | 0 | 0 |
-| + | 0 | 250 | 0 | 0 | 0 | 0 |
-| + | 0 | 246 | 1 | 0 | 0 | 0 |
-| EPV - Etablissement public du musée et du domaine national de Versailles | 574 | 338 | 65 | 0 | 22 | 0 |
-| + | 0 | 951 | 71 | 0 | 22 | 0 |
-| + | 0 | 893 | 38 | 0 | 27 | 0 |
-| Etablissement public du château de | 139 | 5 | 0 | 0 | 0 | 0 |
-| › Fontainebleau | 136 | 6 | 0 | 0 | 0 | 0 |
-| + | 136 | 6 | 0 | 0 | 0 | 0 |
-| INRAP - Institut national de recherches archéologiques préventives | 0 | 1 937 | 7 | 0 | 7 | 0 |
-| + | 0 | 2 020 | 6 | 0 | 6 | 0 |
-| + | 0 | 1 968 | 11 | 0 | 10 | 0 |
-| Musée des arts décoratifs | 0 | 247 | 36 | 0 | 4 | 0 |
-| + | 0 | 265 | 35 | 0 | 0 | 0 |
-| + | 0 | 239 | 35 | 0 | 4 | 0 |
-| MuCEM - Musée des civilisations de l'Europe et de la Méditerranée | 54 | 63 | 16 | 9 | 7 | 0 |
-| + | 60 | 62 | 19 | 0 | 10 | 0 |
-| + | 57 | 61 | 18 | 13 | 5 | 0 |
-| Musée d'Orsay et musée de l'Orangerie | 428 | 203 | 19 | 0 | 0 | 0 |
-| + | 13 | 662 | 26 | 0 | 11 | 0 |
-| + | 13 | 596 | 19 | 1 | 14 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CAPA - Cité de l'architecture et du patrimoine | Réalisation 2019 | 12 | 126 | 2 | 0 | 0 | 1 |
+| + | Prévision 2020 | 12 | 130 | 6 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 11 | 123 | 2 | 2 | 0 | 0 |
+| CMN - Centre des monuments nationaux | Réalisation 2019 | 228 | 1 193 | 33 | 31 | 2 | 0 |
+| + | Prévision 2020 | 0 | 1 454 | 55 | 0 | 34 | 0 |
+| + | Réalisation 2020 | 0 | 1 357 | 30 | 0 | 27 | 0 |
+| CNAC-GP - Centre national d'art et de culture - Georges Pompidou | Réalisation 2019 | 0 | 1 010 | 66 | 9 | 12 | 0 |
+| + | Prévision 2020 | 0 | 1 008 | 12 | 0 | 12 | 0 |
+| + | Réalisation 2020 | 0 | 962 | 73 | 17 | 12 | 0 |
+| EPMQB - Etablissement public du musée du quai Branly | Réalisation 2019 | 0 | 248 | 0 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 250 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 246 | 1 | 0 | 0 | 0 |
+| EPV - Etablissement public du musée et du domaine national de Versailles | Réalisation 2019 | 574 | 338 | 65 | 0 | 22 | 0 |
+| + | Prévision 2020 | 0 | 951 | 71 | 0 | 22 | 0 |
+| + | Réalisation 2020 | 0 | 893 | 38 | 0 | 27 | 0 |
+| Etablissement public du château de Fontainebleau | Réalisation 2019 | 139 | 5 | 0 | 0 | 0 | 0 |
+| + | Prévision 2020 | 136 | 6 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 136 | 6 | 0 | 0 | 0 | 0 |
+| INRAP - Institut national de recherches archéologiques préventives | Réalisation 2019 | 0 | 1 937 | 7 | 0 | 7 | 0 |
+| + | Prévision 2020 | 0 | 2 020 | 6 | 0 | 6 | 0 |
+| + | Réalisation 2020 | 0 | 1 968 | 11 | 0 | 10 | 0 |
+| Musée des arts décoratifs | Réalisation 2019 | 0 | 247 | 36 | 0 | 4 | 0 |
+| + | Prévision 2020 | 0 | 265 | 35 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 239 | 35 | 0 | 4 | 0 |
+| MuCEM - Musée des civilisations de l'Europe et de la Méditerranée | Réalisation 2019 | 54 | 63 | 16 | 9 | 7 | 0 |
+| + | Prévision 2020 | 60 | 62 | 19 | 0 | 10 | 0 |
+| + | Réalisation 2020 | 57 | 61 | 18 | 13 | 5 | 0 |
+| Musée d'Orsay et musée de l'Orangerie | Réalisation 2019 | 428 | 203 | 19 | 0 | 0 | 0 |
+| + | Prévision 2020 | 13 | 662 | 26 | 0 | 11 | 0 |
+| + | Réalisation 2020 | 13 | 596 | 19 | 1 | 14 | 0 |
 <!-- /tableau -->
 
 <!-- p. 72 -->
@@ -8469,53 +8469,53 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p214-t190 pages=214 -->
+<!-- tableau id=p214-t190 pages=214 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2019 Prévision 2020 Réalisation 2020 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Centre national de la danse | 0 | 97 | 11 | 2 | 0 | 0 |
-| + | 0 | 100 | 0 | 0 | 0 | 0 |
-| + | 0 | 96 | 9 | 1 | 0 | 0 |
-| Etablissement public de la Cité de la musique | 0 | 484 | 55 | 14 | 0 | 0 |
-| › - Philharmonie de Paris | 0 | 482 | 0 | 0 | 0 | 0 |
-| + | 0 | 476 | 51 | 14 | 0 | 0 |
-| CNAP - Centre national des arts plastiques | 50 | 19 | 5 | 0 | 4 | 0 |
-| + | 51 | 20 | 0 | 0 | 0 | 0 |
-| + | 51 | 20 | 5 | 0 | 4 | 0 |
-| Comédie Française | 0 | 389 | 0 | 0 | 0 | 0 |
-| + | 0 | 398 | 0 | 0 | 0 | 0 |
-| + | 0 | 388 | 35 | 0 | 0 | 0 |
-| Ensemble intercontemporain | 0 | 43 | 1 | 0 | 0 | 0 |
-| + | 0 | 47 | 0 | 0 | 0 | 0 |
-| + | 0 | 43 | 1 | 0 | 0 | 0 |
-| EPPGHV - Etablissement public du parc et de la grande halle de la Villette | 0 | 207 | 0 | 0 | 0 | 0 |
-| + | 0 | 207 | 0 | 0 | 0 | 0 |
-| + | 0 | 207 | 0 | 0 | 0 | 0 |
-| Etablissement public Cité de la céramique - | 172 | 44 | 3 | 3 | 0 | 0 |
-| Sèvres et Limoges | 190 | 45 | 13 | 0 | 5 | 0 |
-| + | 182 | 44 | 10 | 0 | 7 | 0 |
-| Opéra comique | 0 | 90 | 67 | 0 | 0 | 0 |
-| + | 0 | 91 | 0 | 0 | 0 | 0 |
-| + | 0 | 94 | 4 | 4 | 0 | 0 |
-| Opéra national de Paris | 0 | 1 490 | 58 | 52 | 0 | 0 |
-| + | 0 | 1 509 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 422 | 60 | 54 | 0 | 0 |
-| Théâtre national de Chaillot | 0 | 133 | 5 | 0 | 3 | 0 |
-| + | 0 | 138 | 0 | 0 | 0 | 0 |
-| + | 0 | 126 | 1 | 0 | 0 | 0 |
-| Théâtre national de la Colline | 0 | 93 | 30 | 6 | 0 | 0 |
-| + | 0 | 95 | 0 | 0 | 0 | 0 |
-| + | 0 | 87 | 26 | 2 | 6 | 0 |
-| Théâtre national de l'Odéon | 0 | 131 | 3 | 3 | 0 | 0 |
-| + | 0 | 131 | 0 | 0 | 0 | 0 |
-| + | 0 | 130 | 4 | 4 | 0 | 0 |
-| TNS - Théâtre national de Strasbourg | 0 | 97 | 22 | 0 | 0 | 0 |
-| + | 0 | 97 | 0 | 0 | 0 | 0 |
-| + | 0 | 96 | 30 | 0 | 0 | 0 |
-| Total | 222 | 3 317 | 260 | 80 | 7 | 0 |
-| + | 241 | 3 360 | 13 | 0 | 5 | 0 |
-| + | 233 | 3 229 | 236 | 79 | 17 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Centre national de la danse | Réalisation 2019 | 0 | 97 | 11 | 2 | 0 | 0 |
+| + | Prévision 2020 | 0 | 100 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 96 | 9 | 1 | 0 | 0 |
+| Etablissement public de la Cité de la musique - Philharmonie de Paris | Réalisation 2019 | 0 | 484 | 55 | 14 | 0 | 0 |
+| + | Prévision 2020 | 0 | 482 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 476 | 51 | 14 | 0 | 0 |
+| CNAP - Centre national des arts plastiques | Réalisation 2019 | 50 | 19 | 5 | 0 | 4 | 0 |
+| + | Prévision 2020 | 51 | 20 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 51 | 20 | 5 | 0 | 4 | 0 |
+| Comédie Française | Réalisation 2019 | 0 | 389 | 0 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 398 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 388 | 35 | 0 | 0 | 0 |
+| Ensemble intercontemporain | Réalisation 2019 | 0 | 43 | 1 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 47 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 43 | 1 | 0 | 0 | 0 |
+| EPPGHV - Etablissement public du parc et de la grande halle de la Villette | Réalisation 2019 | 0 | 207 | 0 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 207 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 207 | 0 | 0 | 0 | 0 |
+| Etablissement public Cité de la céramique - Sèvres et Limoges | Réalisation 2019 | 172 | 44 | 3 | 3 | 0 | 0 |
+| + | Prévision 2020 | 190 | 45 | 13 | 0 | 5 | 0 |
+| + | Réalisation 2020 | 182 | 44 | 10 | 0 | 7 | 0 |
+| Opéra comique | Réalisation 2019 | 0 | 90 | 67 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 91 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 94 | 4 | 4 | 0 | 0 |
+| Opéra national de Paris | Réalisation 2019 | 0 | 1 490 | 58 | 52 | 0 | 0 |
+| + | Prévision 2020 | 0 | 1 509 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 1 422 | 60 | 54 | 0 | 0 |
+| Théâtre national de Chaillot | Réalisation 2019 | 0 | 133 | 5 | 0 | 3 | 0 |
+| + | Prévision 2020 | 0 | 138 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 126 | 1 | 0 | 0 | 0 |
+| Théâtre national de la Colline | Réalisation 2019 | 0 | 93 | 30 | 6 | 0 | 0 |
+| + | Prévision 2020 | 0 | 95 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 87 | 26 | 2 | 6 | 0 |
+| Théâtre national de l'Odéon | Réalisation 2019 | 0 | 131 | 3 | 3 | 0 | 0 |
+| + | Prévision 2020 | 0 | 131 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 130 | 4 | 4 | 0 | 0 |
+| TNS - Théâtre national de Strasbourg | Réalisation 2019 | 0 | 97 | 22 | 0 | 0 | 0 |
+| + | Prévision 2020 | 0 | 97 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2020 | 0 | 96 | 30 | 0 | 0 | 0 |
+| Total | Réalisation 2019 | 222 | 3 317 | 260 | 80 | 7 | 0 |
+| + | Prévision 2020 | 241 | 3 360 | 13 | 0 | 5 | 0 |
+| + | Réalisation 2020 | 233 | 3 229 | 236 | 79 | 17 | 0 |
 
 * Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
@@ -15687,21 +15687,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p376-t629 pages=376 unite="(en milliers d'euros)" -->
+<!-- tableau id=p376-t629 pages=376 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| autres charges | 0 | 22 | 22 | 0 | 0 | 0 | 0 | 22 | 22 |
-| + | 0 | 21 | 21 | 0 | 0 | 0 | 0 | 21 | 21 |
-| bâtiments et domaines | 0 | 447 | 1 768 | 0 | 0 | 0 | 0 | 447 | 1 768 |
-| + | 0 | 372 | 1 654 | 0 | 0 | 0 | 0 | 372 | 1 654 |
-| fonctionnement | 204 | 1 119 | 1 234 | 0 | 0 | 35 | 135 | 1 358 | 1 573 |
-| + | 217 | 723 | 668 | 0 | 0 | 50 | 56 | 991 | 941 |
-| masse salariale | 9 028 | 0 | 0 | 0 | 0 | 0 | 0 | 9 028 | 9 028 |
-| + | 8 504 | 0 | 0 | 0 | 0 | 0 | 0 | 8 504 | 8 504 |
-| Total | 9 232 | 1 588 | 3 024 | 0 | 0 | 35 | 135 | 10 855 | 12 391 |
-| + | 8 721 | 1 116 | 2 342 | 0 | 0 | 50 | 56 | 9 887 | 11 119 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| autres charges | Budget initial | 0 | 22 | 22 | 0 | 0 | 0 | 0 | 22 | 22 |
+| + | Compte financier * | 0 | 21 | 21 | 0 | 0 | 0 | 0 | 21 | 21 |
+| bâtiments et domaines | Budget initial | 0 | 447 | 1 768 | 0 | 0 | 0 | 0 | 447 | 1 768 |
+| + | Compte financier * | 0 | 372 | 1 654 | 0 | 0 | 0 | 0 | 372 | 1 654 |
+| fonctionnement | Budget initial | 204 | 1 119 | 1 234 | 0 | 0 | 35 | 135 | 1 358 | 1 573 |
+| + | Compte financier * | 217 | 723 | 668 | 0 | 0 | 50 | 56 | 991 | 941 |
+| masse salariale | Budget initial | 9 028 | 0 | 0 | 0 | 0 | 0 | 0 | 9 028 | 9 028 |
+| + | Compte financier * | 8 504 | 0 | 0 | 0 | 0 | 0 | 0 | 8 504 | 8 504 |
+| Total | Budget initial | 9 232 | 1 588 | 3 024 | 0 | 0 | 35 | 135 | 10 855 | 12 391 |
+| + | Compte financier * | 8 721 | 1 116 | 2 342 | 0 | 0 | 50 | 56 | 9 887 | 11 119 |
 
 * Voté
 <!-- /tableau -->

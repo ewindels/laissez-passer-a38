@@ -2528,23 +2528,23 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p077-t180 pages=77 -->
+<!-- tableau id=p077-t180 pages=77 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| EPIDE - Etablissement pour l'insertion dans l'emploi | 0 | 1 079 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 142 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 142 | 0 | 0 | 0 | 0 |
-| GIP Plateforme de l’inclusion | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 35 | 0 | 0 | 0 | 0 |
-| + | 0 | 31 | 0 | 0 | 0 | 0 |
-| Pôle emploi | 0 | 48 852 | 4 055 | 587 | 235 | 0 |
-| + | 0 | 48 847 | 3 990 | 0 | 0 | 0 |
-| + | 0 | 48 845 | 4 463 | 604 | 265 | 0 |
-| Total | 0 | 49 931 | 4 055 | 587 | 235 | 0 |
-| + | 0 | 50 024 | 3 990 | 0 | 0 | 0 |
-| + | 0 | 50 018 | 4 463 | 604 | 265 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EPIDE - Etablissement pour l'insertion dans l'emploi | Réalisation 2022 | 0 | 1 079 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 1 142 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 1 142 | 0 | 0 | 0 | 0 |
+| GIP Plateforme de l’inclusion | Réalisation 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 35 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 31 | 0 | 0 | 0 | 0 |
+| Pôle emploi | Réalisation 2022 | 0 | 48 852 | 4 055 | 587 | 235 | 0 |
+| + | Prévision 2023 | 0 | 48 847 | 3 990 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 48 845 | 4 463 | 604 | 265 | 0 |
+| Total | Réalisation 2022 | 0 | 49 931 | 4 055 | 587 | 235 | 0 |
+| + | Prévision 2023 | 0 | 50 024 | 3 990 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 50 018 | 4 463 | 604 | 265 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 Les effectifs consolidés des opérateurs rattachés au programme 102 sont dénombrés en 2023 quasiment au niveau du plafond d’emploi voté en loi de finance pour 2023. Ils font apparaître une vacance sous plafond frictionnelle de 6 ETPT.
 <!-- /tableau -->
@@ -5948,26 +5948,26 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p173-t175 pages=173 -->
+<!-- tableau id=p173-t175 pages=173 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| AFPA - Agence nationale pour la formation professionnelle des adultes | 0 | 5 124 | 1 322 | 0 | 0 | 0 |
-| + | 0 | 5 487 | 0 | 0 | 0 | 0 |
-| + | 0 | 5 083 | 1 300 | 0 | 0 | 0 |
-| Centre info - Centre pour le développement de l'information sur la formation permanente | 0 | 67 | 0 | 0 | 0 | 0 |
-| + | 0 | 72 | 0 | 0 | 0 | 0 |
-| + | 0 | 66 | 0 | 0 | 0 | 0 |
-| France Compétences | 0 | 81 | 0 | 0 | 0 | 0 |
-| + | 0 | 91 | 0 | 0 | 0 | 0 |
-| + | 0 | 89 | 0 | 0 | 0 | 0 |
-| GIP Les entreprises s’engagent | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 11 | 0 | 0 | 0 | 0 |
-| + | 0 | 11 | 0 | 0 | 0 | 0 |
-| Total | 0 | 5 272 | 1 322 | 0 | 0 | 0 |
-| + | 0 | 5 661 | 0 | 0 | 0 | 0 |
-| + | 0 | 5 249 | 1 300 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AFPA - Agence nationale pour la formation professionnelle des adultes | Réalisation 2022 | 0 | 5 124 | 1 322 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 5 487 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 5 083 | 1 300 | 0 | 0 | 0 |
+| Centre info - Centre pour le développement de l'information sur la formation permanente | Réalisation 2022 | 0 | 67 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 72 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 66 | 0 | 0 | 0 | 0 |
+| France Compétences | Réalisation 2022 | 0 | 81 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 91 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 89 | 0 | 0 | 0 | 0 |
+| GIP Les entreprises s’engagent | Réalisation 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 11 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 11 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 0 | 5 272 | 1 322 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 5 661 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 5 249 | 1 300 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 Les effectifs consolidés des opérateurs rattachés au programme 103 constatés en 2023 respectent très largement le plafond voté en loi de finance pour 2023. Ils font en particulier apparaître une vacance sous plafond de 423 ETPT.
 <!-- /tableau -->
@@ -7748,17 +7748,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p222-t180 pages=222 -->
+<!-- tableau id=p222-t180 pages=222 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANACT - Agence nationale pour l'amélioration des conditions de travail | 0 | 68 | 8 | 1 | 0 | 0 |
-| + | 0 | 265 | 25 | 3 | 0 | 0 |
-| + | 0 | 242 | 14 | 0 | 0 | 0 |
-| Total | 0 | 68 | 8 | 1 | 0 | 0 |
-| + | 0 | 265 | 25 | 3 | 0 | 0 |
-| + | 0 | 242 | 14 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANACT - Agence nationale pour l'amélioration des conditions de travail | Réalisation 2022 | 0 | 68 | 8 | 1 | 0 | 0 |
+| + | Prévision 2023 | 0 | 265 | 25 | 3 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 242 | 14 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 0 | 68 | 8 | 1 | 0 | 0 |
+| + | Prévision 2023 | 0 | 265 | 25 | 3 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 242 | 14 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 L’intégration des emplois des Aract au sein de l’Anact a conduit à prévoir une mesure de périmètre de +180 ETPT en LFI 2022 visant à sécuriser le plafond d’emplois en cas de mouvements durant l’année de mise en œuvre de la réforme. Un complément de +15 ETPT a été prévu en LFI 2023 pour prendre en compte l’intégralité des emplois des Aract devant intégrer l’Anact au 1er janvier 2023. La vacance de 35 emplois au moment de la fusion a conduit à ne pas saturer le plafond d’emplois en 2023.
 <!-- /tableau -->
@@ -10015,17 +10015,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p280-t651 pages=280 -->
+<!-- tableau id=p280-t651 pages=280 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| INTEFP - Institut national du travail, de l'emploi et de la formation professionnelle | 2 | 85 | 7 | 3 | 0 | 0 |
-| + | 0 | 91 | 6 | 3 | 0 | 0 |
-| + | 2 | 89 | 6 | 3 | 0 | 0 |
-| Total | 2 | 85 | 7 | 3 | 0 | 0 |
-| + | 0 | 91 | 6 | 3 | 0 | 0 |
-| + | 2 | 89 | 6 | 3 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| INTEFP - Institut national du travail, de l'emploi et de la formation professionnelle | Réalisation 2022 | 2 | 85 | 7 | 3 | 0 | 0 |
+| + | Prévision 2023 | 0 | 91 | 6 | 3 | 0 | 0 |
+| + | Réalisation 2023 | 2 | 89 | 6 | 3 | 0 | 0 |
+| Total | Réalisation 2022 | 2 | 85 | 7 | 3 | 0 | 0 |
+| + | Prévision 2023 | 0 | 91 | 6 | 3 | 0 | 0 |
+| + | Réalisation 2023 | 2 | 89 | 6 | 3 | 0 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->

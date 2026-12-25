@@ -1398,17 +1398,17 @@ La réserve « effectivement mobilisable » a été positionnée sur l’unique 
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p043-t598 pages=43 -->
+<!-- tableau id=p043-t598 pages=43 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENIM - Etablissement national des invalides de la marine | 0 | 283 | 0 | 0 | 0 | 0 |
-| + | 0 | 287 | 0 | 0 | 0 | 0 |
-| + | 0 | 280 | 5 | 0 | 1 | 4 |
-| Total | 0 | 283 | 0 | 0 | 0 | 0 |
-| + | 0 | 287 | 0 | 0 | 0 | 0 |
-| + | 0 | 280 | 5 | 0 | 1 | 4 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENIM - Etablissement national des invalides de la marine | Réalisation 2023 | 0 | 283 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 287 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 280 | 5 | 0 | 1 | 4 |
+| Total | Réalisation 2023 | 0 | 283 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 287 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 280 | 5 | 0 | 1 | 4 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->

@@ -3549,17 +3549,17 @@ Le versement à l’APIJ concerne la contribution de la police nationale aux tra
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p094-t620 pages=94 -->
+<!-- tableau id=p094-t620 pages=94 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENSPolice - Ecole nationale supérieure de la police | 0 | 285 | 8 | 0 | 4 | 0 |
-| + | 0 | 290 | 8 | 0 | 2 | 0 |
-| + | 0 | 277 | 8 | 0 | 3 | 0 |
-| Total | 0 | 285 | 8 | 0 | 4 | 0 |
-| + | 0 | 290 | 8 | 0 | 2 | 0 |
-| + | 0 | 277 | 8 | 0 | 3 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSPolice - Ecole nationale supérieure de la police | Réalisation 2024 | 0 | 285 | 8 | 0 | 4 | 0 |
+| + | Prévision 2025 | 0 | 290 | 8 | 0 | 2 | 0 |
+| + | Réalisation 2025 | 0 | 277 | 8 | 0 | 3 | 0 |
+| Total | Réalisation 2024 | 0 | 285 | 8 | 0 | 4 | 0 |
+| + | Prévision 2025 | 0 | 290 | 8 | 0 | 2 | 0 |
+| + | Réalisation 2025 | 0 | 277 | 8 | 0 | 3 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 Le plafond voté des emplois de l’établissement pour 2025 est à 290 ETPT. A noter que les ETPT réellement consommés ont diminué de -8 ETPT entre 2024 et 2025. A noter également que l’ENSP, dans le strict respect du schéma d’emplois à zéro, à respecter un équilibre neutre des arrivées/départs et a opté pour des choix en matière de remplacement car l’année 2024 s’est achevée avec de nombreux postes vacants notamment 7 postes d’officiers.
 <!-- /tableau -->
@@ -9640,17 +9640,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p255-t180 pages=255 -->
+<!-- tableau id=p255-t180 pages=255 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANSC - Agence nationale du numérique de la sécurité civile | 0 | 15 | 1 | 0 | 1 | 0 |
-| + | 0 | 23 | 4 | 0 | 4 | 0 |
-| + | 0 | 19 | 4 | 0 | 4 | 0 |
-| Total | 0 | 15 | 1 | 0 | 1 | 0 |
-| + | 0 | 23 | 4 | 0 | 4 | 0 |
-| + | 0 | 19 | 4 | 0 | 4 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANSC - Agence nationale du numérique de la sécurité civile | Réalisation 2024 | 0 | 15 | 1 | 0 | 1 | 0 |
+| + | Prévision 2025 | 0 | 23 | 4 | 0 | 4 | 0 |
+| + | Réalisation 2025 | 0 | 19 | 4 | 0 | 4 | 0 |
+| Total | Réalisation 2024 | 0 | 15 | 1 | 0 | 1 | 0 |
+| + | Prévision 2025 | 0 | 23 | 4 | 0 | 4 | 0 |
+| + | Réalisation 2025 | 0 | 19 | 4 | 0 | 4 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->

@@ -3540,26 +3540,26 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p090-t234 pages=90 -->
+<!-- tableau id=p090-t234 pages=90 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| EPSF - Etablissement public de sécurité ferroviaire | 0 | 100 | 0 | 0 | 0 | 0 |
-| + | 0 | 106 | 0 | 0 | 0 | 0 |
-| + | 0 | 99 | 0 | 0 | 0 | 0 |
-| AFITF - Agence de financement des infrastructures de transport de France | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| SGP - Société des Grands Projets | 0 | 911 | 45 | 45 | 0 | 0 |
-| + | 0 | 1 017 | 0 | 0 | 0 | 0 |
-| + | 0 | 988 | 47 | 0 | 47 | 0 |
-| VNF - Voies navigables de France | 0 | 4 054 | 34 | 0 | 34 | 0 |
-| + | 1 | 4 028 | 35 | 0 | 35 | 0 |
-| + | 1 | 4 022 | 32 | 0 | 32 | 0 |
-| Total | 0 | 5 065 | 79 | 45 | 34 | 0 |
-| + | 1 | 5 151 | 35 | 0 | 35 | 0 |
-| + | 1 | 5 109 | 79 | 0 | 79 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EPSF - Etablissement public de sécurité ferroviaire | Réalisation 2022 | 0 | 100 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 106 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 99 | 0 | 0 | 0 | 0 |
+| AFITF - Agence de financement des infrastructures de transport de France | Réalisation 2022 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| SGP - Société des Grands Projets | Réalisation 2022 | 0 | 911 | 45 | 45 | 0 | 0 |
+| + | Prévision 2023 | 0 | 1 017 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 988 | 47 | 0 | 47 | 0 |
+| VNF - Voies navigables de France | Réalisation 2022 | 0 | 4 054 | 34 | 0 | 34 | 0 |
+| + | Prévision 2023 | 1 | 4 028 | 35 | 0 | 35 | 0 |
+| + | Réalisation 2023 | 1 | 4 022 | 32 | 0 | 32 | 0 |
+| Total | Réalisation 2022 | 0 | 5 065 | 79 | 45 | 34 | 0 |
+| + | Prévision 2023 | 1 | 5 151 | 35 | 0 | 35 | 0 |
+| + | Réalisation 2023 | 1 | 5 109 | 79 | 0 | 79 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->
@@ -6134,17 +6134,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p156-t539 pages=156 -->
+<!-- tableau id=p156-t539 pages=156 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENSM - Ecole nationale supérieure maritime | 0 | 230 | 2 | 0 | 0 | 0 |
-| + | 0 | 237 | 16 | 0 | 0 | 0 |
-| + | 0 | 236 | 3 | 0 | 0 | 0 |
-| Total | 0 | 230 | 2 | 0 | 0 | 0 |
-| + | 0 | 237 | 16 | 0 | 0 | 0 |
-| + | 0 | 236 | 3 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSM - Ecole nationale supérieure maritime | Réalisation 2022 | 0 | 230 | 2 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 237 | 16 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 236 | 3 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 0 | 230 | 2 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 237 | 16 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 236 | 3 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->
@@ -8034,29 +8034,29 @@ Les dotations en fonds propres accordées en 2023 aux parcs nationaux leur ont n
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p209-t461 pages=209 -->
+<!-- tableau id=p209-t461 pages=209 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Agences de l'eau | 0 | 1 475 | 11 | 1 | 10 | 0 |
-| + | 0 | 1 497 | 30 | 11 | 16 | 0 |
-| + | 0 | 1 494 | 12 | 2 | 10 | 0 |
-| CELRL - Conservatoire de l'espace littoral et des rivages lacustres | 0 | 140 | 15 | 4 | 1 | 24 |
-| + | 0 | 148 | 20 | 6 | 2 | 27 |
-| + | 0 | 148 | 17 | 8 | 3 | 13 |
-| Etablissement public du Marais poitevin | 0 | 8 | 0 | 0 | 0 | 0 |
-| + | 0 | 9 | 0 | 0 | 0 | 0 |
-| + | 0 | 9 | 0 | 0 | 0 | 0 |
-| OFB - Office français de la biodiversité | 0 | 2 621 | 196 | 90 | 17 | 42 |
-| + | 0 | 2 727 | 245 | 117 | 18 | 25 |
-| + | 0 | 2 682 | 185 | 74 | 18 | 24 |
-| Parcs nationaux | 0 | 839 | 55 | 9 | 8 | 4 |
-| + | 0 | 843 | 111 | 67 | 15 | 3 |
-| + | 0 | 841 | 65 | 8 | 12 | 2 |
-| Total | 0 | 5 083 | 277 | 104 | 36 | 70 |
-| + | 0 | 5 224 | 406 | 201 | 51 | 55 |
-| + | 0 | 5 174 | 279 | 92 | 43 | 39 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Agences de l'eau | Réalisation 2022 | 0 | 1 475 | 11 | 1 | 10 | 0 |
+| + | Prévision 2023 | 0 | 1 497 | 30 | 11 | 16 | 0 |
+| + | Réalisation 2023 | 0 | 1 494 | 12 | 2 | 10 | 0 |
+| CELRL - Conservatoire de l'espace littoral et des rivages lacustres | Réalisation 2022 | 0 | 140 | 15 | 4 | 1 | 24 |
+| + | Prévision 2023 | 0 | 148 | 20 | 6 | 2 | 27 |
+| + | Réalisation 2023 | 0 | 148 | 17 | 8 | 3 | 13 |
+| Etablissement public du Marais poitevin | Réalisation 2022 | 0 | 8 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 9 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 9 | 0 | 0 | 0 | 0 |
+| OFB - Office français de la biodiversité | Réalisation 2022 | 0 | 2 621 | 196 | 90 | 17 | 42 |
+| + | Prévision 2023 | 0 | 2 727 | 245 | 117 | 18 | 25 |
+| + | Réalisation 2023 | 0 | 2 682 | 185 | 74 | 18 | 24 |
+| Parcs nationaux | Réalisation 2022 | 0 | 839 | 55 | 9 | 8 | 4 |
+| + | Prévision 2023 | 0 | 843 | 111 | 67 | 15 | 3 |
+| + | Réalisation 2023 | 0 | 841 | 65 | 8 | 12 | 2 |
+| Total | Réalisation 2022 | 0 | 5 083 | 277 | 104 | 36 | 70 |
+| + | Prévision 2023 | 0 | 5 224 | 406 | 201 | 51 | 55 |
+| + | Réalisation 2023 | 0 | 5 174 | 279 | 92 | 43 | 39 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->
@@ -11551,23 +11551,23 @@ En LFI 2023, 199 M€ en AE=CP étaient prévus en dotation globale. L’exécut
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p306-t598 pages=306 -->
+<!-- tableau id=p306-t598 pages=306 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Météo-France | 0 | 2 561 | 51 | 0 | 6 | 0 |
-| + | 0 | 2 614 | 100 | 0 | 20 | 0 |
-| + | 0 | 2 524 | 49 | 0 | 9 | 0 |
-| IGN - Institut national de l'information géographique et forestière | 0 | 1 437 | 48 | 2 | 12 | 0 |
-| + | 1 | 1 447 | 63 | 6 | 17 | 0 |
-| + | 0 | 1 415 | 48 | 0 | 13 | 5 |
-| CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement | 1 | 2 456 | 79 | 0 | 24 | 0 |
-| + | 0 | 2 495 | 120 | 0 | 22 | 0 |
-| + | 1 | 2 435 | 99 | 0 | 30 | 0 |
-| Total | 1 | 6 454 | 178 | 2 | 42 | 0 |
-| + | 1 | 6 556 | 283 | 6 | 59 | 0 |
-| + | 1 | 6 374 | 196 | 0 | 52 | 5 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Météo-France | Réalisation 2022 | 0 | 2 561 | 51 | 0 | 6 | 0 |
+| + | Prévision 2023 | 0 | 2 614 | 100 | 0 | 20 | 0 |
+| + | Réalisation 2023 | 0 | 2 524 | 49 | 0 | 9 | 0 |
+| IGN - Institut national de l'information géographique et forestière | Réalisation 2022 | 0 | 1 437 | 48 | 2 | 12 | 0 |
+| + | Prévision 2023 | 1 | 1 447 | 63 | 6 | 17 | 0 |
+| + | Réalisation 2023 | 0 | 1 415 | 48 | 0 | 13 | 5 |
+| CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement | Réalisation 2022 | 1 | 2 456 | 79 | 0 | 24 | 0 |
+| + | Prévision 2023 | 0 | 2 495 | 120 | 0 | 22 | 0 |
+| + | Réalisation 2023 | 1 | 2 435 | 99 | 0 | 30 | 0 |
+| Total | Réalisation 2022 | 1 | 6 454 | 178 | 2 | 42 | 0 |
+| + | Prévision 2023 | 1 | 6 556 | 283 | 6 | 59 | 0 |
+| + | Réalisation 2023 | 1 | 6 374 | 196 | 0 | 52 | 5 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->
@@ -14786,23 +14786,23 @@ Les transferts alloués en 2023 aux autres opérateurs qui ne relèvent pas du p
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p389-t551 pages=389 -->
+<!-- tableau id=p389-t551 pages=389 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ADEME - Agence de l'environnement et de la maîtrise de l'énergie | 0 | 906 | 239 | 0 | 29 | 2 |
-| + | 0 | 968 | 268 | 0 | 40 | 2 |
-| + | 0 | 967 | 230 | 0 | 34 | 2 |
-| GEODERIS | 0 | 0 | 0 | 0 | 0 | 23 |
-| + | 0 | 0 | 0 | 0 | 0 | 23 |
-| + | 0 | 0 | 0 | 0 | 0 | 24 |
-| INERIS - Institut national de l'environnement industriel et des risques | 0 | 482 | 35 | 0 | 15 | 0 |
-| + | 0 | 487 | 45 | 0 | 19 | 0 |
-| + | 0 | 482 | 34 | 0 | 15 | 0 |
-| Total | 0 | 1 388 | 274 | 0 | 44 | 25 |
-| + | 0 | 1 455 | 313 | 0 | 59 | 25 |
-| + | 0 | 1 449 | 264 | 0 | 49 | 26 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ADEME - Agence de l'environnement et de la maîtrise de l'énergie | Réalisation 2022 | 0 | 906 | 239 | 0 | 29 | 2 |
+| + | Prévision 2023 | 0 | 968 | 268 | 0 | 40 | 2 |
+| + | Réalisation 2023 | 0 | 967 | 230 | 0 | 34 | 2 |
+| GEODERIS | Réalisation 2022 | 0 | 0 | 0 | 0 | 0 | 23 |
+| + | Prévision 2023 | 0 | 0 | 0 | 0 | 0 | 23 |
+| + | Réalisation 2023 | 0 | 0 | 0 | 0 | 0 | 24 |
+| INERIS - Institut national de l'environnement industriel et des risques | Réalisation 2022 | 0 | 482 | 35 | 0 | 15 | 0 |
+| + | Prévision 2023 | 0 | 487 | 45 | 0 | 19 | 0 |
+| + | Réalisation 2023 | 0 | 482 | 34 | 0 | 15 | 0 |
+| Total | Réalisation 2022 | 0 | 1 388 | 274 | 0 | 44 | 25 |
+| + | Prévision 2023 | 0 | 1 455 | 313 | 0 | 59 | 25 |
+| + | Réalisation 2023 | 0 | 1 449 | 264 | 0 | 49 | 26 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 Pour l’INERIS, le plafond d’emplois fixé en loi de finances pour 2023 était de 487 ETPT, en augmentation de 2 ETPT par rapport à 2022. Le nombre d’ETPT réalisé en 2023 s’élève finalement à 482,2, équivalent à 2022. Ceci s’explique essentiellement par des retards de recrutement pour des profils techniques aux compétences rares.
 <!-- /tableau -->
@@ -17176,23 +17176,23 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p457-t536 pages=457 -->
+<!-- tableau id=p457-t536 pages=457 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANDRA - Agence nationale pour la gestion des déchets radioactifs | 0 | 250 | 480 | 18 | 0 | 0 |
-| + | 0 | 265 | 519 | 22 | 0 | 0 |
-| + | 0 | 244 | 487 | 16 | 0 | 0 |
-| ANGDM - Agence nationale pour la garantie des droits des mineurs | 0 | 121 | 2 | 0 | 0 | 0 |
-| + | 0 | 118 | 2 | 0 | 0 | 0 |
-| + | 0 | 114 | 2 | 0 | 0 | 0 |
-| CITEPA - Centre interprofessionnel technique d'études de la pollution | 0 | 16 | 22 | 0 | 0 | 0 |
-| + | 0 | 16 | 23 | 0 | 0 | 0 |
-| atmosphérique | 0 | 16 | 21 | 0 | 0 | 0 |
-| Total | 0 | 387 | 504 | 18 | 0 | 0 |
-| + | 0 | 399 | 544 | 22 | 0 | 0 |
-| + | 0 | 374 | 510 | 16 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANDRA - Agence nationale pour la gestion des déchets radioactifs | Réalisation 2022 | 0 | 250 | 480 | 18 | 0 | 0 |
+| + | Prévision 2023 | 0 | 265 | 519 | 22 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 244 | 487 | 16 | 0 | 0 |
+| ANGDM - Agence nationale pour la garantie des droits des mineurs | Réalisation 2022 | 0 | 121 | 2 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 118 | 2 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 114 | 2 | 0 | 0 | 0 |
+| CITEPA - Centre interprofessionnel technique d'études de la pollution atmosphérique | Réalisation 2022 | 0 | 16 | 22 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 16 | 23 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 16 | 21 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 0 | 387 | 504 | 18 | 0 | 0 |
+| + | Prévision 2023 | 0 | 399 | 544 | 22 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 374 | 510 | 16 | 0 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->
@@ -21168,20 +21168,20 @@ Compte tenu des mouvements intervenus en gestion, le montant des crédits finale
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p560-t232 pages=560 -->
+<!-- tableau id=p560-t232 pages=560 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENPC - Ecole nationale des Ponts et | 0 | 307 | 166 | 0 | 4 | 0 |
-| › Chaussées | 0 | 309 | 174 | 0 | 0 | 0 |
-| + | 0 | 309 | 156 | 0 | 3 | 24 |
-| ENTPE - Ecole nationale des travaux publics de l'Etat | 23 | 158 | 29 | 0 | 0 | 11 |
-| + | 0 | 171 | 35 | 0 | 0 | 14 |
-| + | 0 | 167 | 39 | 0 | 0 | 29 |
-| Total | 23 | 465 | 195 | 0 | 4 | 11 |
-| + | 0 | 480 | 209 | 0 | 0 | 14 |
-| + | 0 | 476 | 195 | 0 | 3 | 53 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENPC - Ecole nationale des Ponts et Chaussées | Réalisation 2022 | 0 | 307 | 166 | 0 | 4 | 0 |
+| + | Prévision 2023 | 0 | 309 | 174 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 309 | 156 | 0 | 3 | 24 |
+| ENTPE - Ecole nationale des travaux publics de l'Etat | Réalisation 2022 | 23 | 158 | 29 | 0 | 0 | 11 |
+| + | Prévision 2023 | 0 | 171 | 35 | 0 | 0 | 14 |
+| + | Réalisation 2023 | 0 | 167 | 39 | 0 | 0 | 29 |
+| Total | Réalisation 2022 | 23 | 465 | 195 | 0 | 4 | 11 |
+| + | Prévision 2023 | 0 | 480 | 209 | 0 | 0 | 14 |
+| + | Réalisation 2023 | 0 | 476 | 195 | 0 | 3 | 53 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->

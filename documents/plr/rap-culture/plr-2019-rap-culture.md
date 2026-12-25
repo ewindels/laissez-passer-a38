@@ -2595,62 +2595,62 @@ Outre les opérateurs sous la tutelle de la direction générale des patrimoines
 
 ### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-<!-- tableau id=p077-t229 pages=77 -->
+<!-- tableau id=p077-t229 pages=77 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
 EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-| Opérateur Réalisation 2018 Prévision 2019 Réalisation 2019 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| CAPA - Cité de l'architecture et du patrimoine |  | 126 | 0 | 0 | 0 | 0 |
-| + | 12 | 130 | 6 | 0 | 0 | 0 |
-| + | 12 | 126 | 2 | 0 | 0 | 1 |
-| CMN - Centre des monuments nationaux |  | 968 | 33 | 9 | 24 | 0 |
-| + | 116 | 1 220 | 55 | 55 | 0 | 0 |
-| + | 228 | 1 193 | 33 | 31 | 2 | 0 |
-| CNAC-GP - Centre national d'art et de culture |  | 1 008 | 43 | 13 | 11 | 0 |
-| › - Georges Pompidou | 0 | 1 008 | 42 | 13 | 0 | 0 |
-| + | 0 | 1 010 | 66 | 9 | 12 | 0 |
-| EPMQB - Etablissement public du musée du quai Branly |  | 248 | 0 | 0 | 0 | 0 |
-| + | 0 | 250 | 0 | 0 | 0 | 0 |
-| + | 0 | 248 | 0 | 0 | 0 | 0 |
-| EPV - Etablissement public du musée et du domaine national de Versailles |  | 336 | 59 | 23 | 18 | 0 |
-| + | 613 | 337 | 58 | 0 | 0 | 0 |
-| + | 574 | 338 | 65 | 0 | 22 | 0 |
-| Etablissement public du château de |  | 6 | 0 | 0 | 0 | 0 |
-| › Fontainebleau | 136 | 6 | 6 | 5 | 0 | 0 |
-| + | 139 | 5 | 0 | 0 | 0 | 0 |
-| INRAP - Institut national de recherches archéologiques préventives |  | 1 917 | 7 | 0 | 6 | 0 |
-| + | 0 | 2 050 | 7 | 0 | 0 | 0 |
-| + | 0 | 1 937 | 7 | 0 | 7 | 0 |
-| Musée des arts décoratifs |  | 242 | 32 | 0 | 5 | 0 |
-| + | 0 | 265 | 42 | 0 | 0 | 0 |
-| + | 0 | 247 | 36 | 0 | 4 | 0 |
-| MuCEM - Musée des civilisations de l'Europe et de la Méditerranée |  | 64 | 13 | 6 | 7 | 0 |
-| + | 58 | 63 | 17 | 0 | 0 | 0 |
-| + | 54 | 63 | 16 | 9 | 7 | 0 |
-| Musée d'Orsay et musée de l'Orangerie |  | 202 | 20 | 9 | 9 | 0 |
-| + | 467 | 203 | 22 | 0 | 0 | 0 |
-| + | 428 | 203 | 19 | 0 | 0 | 0 |
-| Musée du Louvre |  | 1 965 | 40 | 6 | 10 | 0 |
-| + | 0 | 1 984 | 40 | 5 | 0 | 0 |
-| + | 0 | 1 976 | 46 | 1 | 10 | 0 |
-| Musée Guimet |  | 51 | 5 | 1 | 3 | 0 |
-| + | 114 | 48 | 7 | 3 | 0 | 0 |
-| + | 110 | 50 | 5 | 1 | 4 | 0 |
-| Musée Henner-Moreau |  | 5 | 0 | 0 | 0 | 0 |
-| + | 31 | 4 | 0 | 0 | 0 | 0 |
-| + | 30 | 7 | 0 | 0 | 0 | 0 |
-| Musée Picasso |  | 41 | 8 | 3 | 6 | 0 |
-| + | 78 | 42 | 10 | 6 | 0 | 0 |
-| + | 73 | 41 | 12 | 1 | 7 | 0 |
-| Rmn-GP - Réunion des musées nationaux - |  | 848 | 103 | 0 | 39 | 0 |
-| Grand Palais | 18 | 937 | 93 | 0 | 0 | 0 |
-| + | 15 | 844 | 111 | 0 | 41 | 0 |
-| EPPD - Etablissement public du palais de la porte Dorée |  | 69 | 0 | 0 | 4 | 0 |
-| + | 28 | 69 | 0 | 0 | 0 | 0 |
-| + | 30 | 65 | 0 | 0 | 0 | 0 |
-| Total |  | 8 096 | 363 | 70 | 142 | 0 |
-| + | 1 671 | 8 616 | 405 | 87 | 0 | 0 |
-| + | 1 693 | 8 353 | 418 | 52 | 116 | 1 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CAPA - Cité de l'architecture et du patrimoine | Réalisation 2018 |  | 126 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 12 | 130 | 6 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 12 | 126 | 2 | 0 | 0 | 1 |
+| CMN - Centre des monuments nationaux | Réalisation 2018 |  | 968 | 33 | 9 | 24 | 0 |
+| + | Prévision 2019 | 116 | 1 220 | 55 | 55 | 0 | 0 |
+| + | Réalisation 2019 | 228 | 1 193 | 33 | 31 | 2 | 0 |
+| CNAC-GP - Centre national d'art et de culture - Georges Pompidou | Réalisation 2018 |  | 1 008 | 43 | 13 | 11 | 0 |
+| + | Prévision 2019 | 0 | 1 008 | 42 | 13 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 1 010 | 66 | 9 | 12 | 0 |
+| EPMQB - Etablissement public du musée du quai Branly | Réalisation 2018 |  | 248 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 250 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 248 | 0 | 0 | 0 | 0 |
+| EPV - Etablissement public du musée et du domaine national de Versailles | Réalisation 2018 |  | 336 | 59 | 23 | 18 | 0 |
+| + | Prévision 2019 | 613 | 337 | 58 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 574 | 338 | 65 | 0 | 22 | 0 |
+| Etablissement public du château de Fontainebleau | Réalisation 2018 |  | 6 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 136 | 6 | 6 | 5 | 0 | 0 |
+| + | Réalisation 2019 | 139 | 5 | 0 | 0 | 0 | 0 |
+| INRAP - Institut national de recherches archéologiques préventives | Réalisation 2018 |  | 1 917 | 7 | 0 | 6 | 0 |
+| + | Prévision 2019 | 0 | 2 050 | 7 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 1 937 | 7 | 0 | 7 | 0 |
+| Musée des arts décoratifs | Réalisation 2018 |  | 242 | 32 | 0 | 5 | 0 |
+| + | Prévision 2019 | 0 | 265 | 42 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 247 | 36 | 0 | 4 | 0 |
+| MuCEM - Musée des civilisations de l'Europe et de la Méditerranée | Réalisation 2018 |  | 64 | 13 | 6 | 7 | 0 |
+| + | Prévision 2019 | 58 | 63 | 17 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 54 | 63 | 16 | 9 | 7 | 0 |
+| Musée d'Orsay et musée de l'Orangerie | Réalisation 2018 |  | 202 | 20 | 9 | 9 | 0 |
+| + | Prévision 2019 | 467 | 203 | 22 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 428 | 203 | 19 | 0 | 0 | 0 |
+| Musée du Louvre | Réalisation 2018 |  | 1 965 | 40 | 6 | 10 | 0 |
+| + | Prévision 2019 | 0 | 1 984 | 40 | 5 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 1 976 | 46 | 1 | 10 | 0 |
+| Musée Guimet | Réalisation 2018 |  | 51 | 5 | 1 | 3 | 0 |
+| + | Prévision 2019 | 114 | 48 | 7 | 3 | 0 | 0 |
+| + | Réalisation 2019 | 110 | 50 | 5 | 1 | 4 | 0 |
+| Musée Henner-Moreau | Réalisation 2018 |  | 5 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 31 | 4 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 30 | 7 | 0 | 0 | 0 | 0 |
+| Musée Picasso | Réalisation 2018 |  | 41 | 8 | 3 | 6 | 0 |
+| + | Prévision 2019 | 78 | 42 | 10 | 6 | 0 | 0 |
+| + | Réalisation 2019 | 73 | 41 | 12 | 1 | 7 | 0 |
+| Rmn-GP - Réunion des musées nationaux - Grand Palais | Réalisation 2018 |  | 848 | 103 | 0 | 39 | 0 |
+| + | Prévision 2019 | 18 | 937 | 93 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 15 | 844 | 111 | 0 | 41 | 0 |
+| EPPD - Etablissement public du palais de la porte Dorée | Réalisation 2018 |  | 69 | 0 | 0 | 4 | 0 |
+| + | Prévision 2019 | 28 | 69 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 30 | 65 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2018 |  | 8 096 | 363 | 70 | 142 | 0 |
+| + | Prévision 2019 | 1 671 | 8 616 | 405 | 87 | 0 | 0 |
+| + | Réalisation 2019 | 1 693 | 8 353 | 418 | 52 | 116 | 1 |
 
 * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->
@@ -8171,59 +8171,59 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-<!-- tableau id=p209-t206 pages=209 -->
+<!-- tableau id=p209-t206 pages=209 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
 EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-| Opérateur Réalisation 2018 Prévision 2019 Réalisation 2019 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Centre national de la danse |  | 100 | 6 | 1 | 0 | 0 |
-| + | 0 | 100 | 0 | 0 | 0 | 0 |
-| + | 0 | 97 | 11 | 2 | 0 | 0 |
-| Etablissement public de la Cité de la musique |  | 336 | 43 | 11 | 0 | 0 |
-| › - Philharmonie de Paris | 0 | 337 | 0 | 0 | 0 | 0 |
-| + | 0 | 484 | 55 | 14 | 0 | 0 |
-| CNAP - Centre national des arts plastiques |  | 20 | 3 | 1 | 1 | 0 |
-| + | 51 | 20 | 0 | 0 | 0 | 0 |
-| + | 50 | 19 | 5 | 0 | 4 | 0 |
-| CNV - Centre national de la chanson, des variétés et du jazz |  | 35 | 2 | 1 | 1 | 0 |
-| + | 0 | 35 | 0 | 0 | 0 | 0 |
-| + | 0 | 36 | 3 | 0 | 2 | 0 |
-| Comédie Française |  | 389 | 0 | 0 | 0 | 0 |
-| + | 0 | 404 | 0 | 0 | 0 | 0 |
-| + | 0 | 389 | 0 | 0 | 0 | 0 |
-| Ensemble intercontemporain |  | 42 | 0 | 0 | 0 | 0 |
-| + | 0 | 47 | 0 | 0 | 0 | 0 |
-| + | 0 | 43 | 1 | 0 | 0 | 0 |
-| EPPGHV - Etablissement public du parc et de la grande halle de la Villette |  | 207 | 0 | 0 | 0 | 0 |
-| + | 0 | 207 | 0 | 0 | 0 | 0 |
-| + | 0 | 207 | 0 | 0 | 0 | 0 |
-| Etablissement public Cité de la céramique - |  | 43 | 3 | 2 | 1 | 0 |
-| Sèvres et Limoges | 188 | 46 | 0 | 0 | 0 | 0 |
-| + | 172 | 44 | 3 | 3 | 0 | 0 |
-| Opéra comique |  | 87 | 3 | 0 | 0 | 0 |
-| + | 0 | 91 | 0 | 0 | 0 | 0 |
-| + | 0 | 90 | 67 | 0 | 0 | 0 |
-| Opéra national de Paris |  | 1 490 | 53 | 0 | 0 | 0 |
-| + | 0 | 1 509 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 490 | 58 | 52 | 0 | 0 |
-| Orchestre de Paris |  | 147 | 0 | 0 | 0 | 0 |
-| + | 0 | 147 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| Théâtre national de Chaillot |  | 138 | 3 | 0 | 0 | 0 |
-| + | 0 | 139 | 0 | 0 | 0 | 0 |
-| + | 0 | 133 | 5 | 0 | 3 | 0 |
-| Théâtre national de la Colline |  | 92 | 5 | 5 | 0 | 0 |
-| + | 0 | 93 | 0 | 0 | 0 | 0 |
-| + | 0 | 93 | 30 | 6 | 0 | 0 |
-| Théâtre national de l'Odéon |  | 131 | 3 | 3 | 0 | 0 |
-| + | 0 | 131 | 0 | 0 | 0 | 0 |
-| + | 0 | 131 | 3 | 3 | 0 | 0 |
-| TNS - Théâtre national de Strasbourg |  | 97 | 0 | 0 | 0 | 0 |
-| + | 0 | 97 | 0 | 0 | 0 | 0 |
-| + | 0 | 97 | 22 | 0 | 0 | 0 |
-| Total |  | 3 354 | 124 | 24 | 3 | 0 |
-| + | 239 | 3 403 | 0 | 0 | 0 | 0 |
-| + | 222 | 3 353 | 263 | 80 | 9 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Centre national de la danse | Réalisation 2018 |  | 100 | 6 | 1 | 0 | 0 |
+| + | Prévision 2019 | 0 | 100 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 97 | 11 | 2 | 0 | 0 |
+| Etablissement public de la Cité de la musique - Philharmonie de Paris | Réalisation 2018 |  | 336 | 43 | 11 | 0 | 0 |
+| + | Prévision 2019 | 0 | 337 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 484 | 55 | 14 | 0 | 0 |
+| CNAP - Centre national des arts plastiques | Réalisation 2018 |  | 20 | 3 | 1 | 1 | 0 |
+| + | Prévision 2019 | 51 | 20 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 50 | 19 | 5 | 0 | 4 | 0 |
+| CNV - Centre national de la chanson, des variétés et du jazz | Réalisation 2018 |  | 35 | 2 | 1 | 1 | 0 |
+| + | Prévision 2019 | 0 | 35 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 36 | 3 | 0 | 2 | 0 |
+| Comédie Française | Réalisation 2018 |  | 389 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 404 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 389 | 0 | 0 | 0 | 0 |
+| Ensemble intercontemporain | Réalisation 2018 |  | 42 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 47 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 43 | 1 | 0 | 0 | 0 |
+| EPPGHV - Etablissement public du parc et de la grande halle de la Villette | Réalisation 2018 |  | 207 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 207 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 207 | 0 | 0 | 0 | 0 |
+| Etablissement public Cité de la céramique - Sèvres et Limoges | Réalisation 2018 |  | 43 | 3 | 2 | 1 | 0 |
+| + | Prévision 2019 | 188 | 46 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 172 | 44 | 3 | 3 | 0 | 0 |
+| Opéra comique | Réalisation 2018 |  | 87 | 3 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 91 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 90 | 67 | 0 | 0 | 0 |
+| Opéra national de Paris | Réalisation 2018 |  | 1 490 | 53 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 1 509 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 1 490 | 58 | 52 | 0 | 0 |
+| Orchestre de Paris | Réalisation 2018 |  | 147 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 147 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Théâtre national de Chaillot | Réalisation 2018 |  | 138 | 3 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 139 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 133 | 5 | 0 | 3 | 0 |
+| Théâtre national de la Colline | Réalisation 2018 |  | 92 | 5 | 5 | 0 | 0 |
+| + | Prévision 2019 | 0 | 93 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 93 | 30 | 6 | 0 | 0 |
+| Théâtre national de l'Odéon | Réalisation 2018 |  | 131 | 3 | 3 | 0 | 0 |
+| + | Prévision 2019 | 0 | 131 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 131 | 3 | 3 | 0 | 0 |
+| TNS - Théâtre national de Strasbourg | Réalisation 2018 |  | 97 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 97 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 97 | 22 | 0 | 0 | 0 |
+| Total | Réalisation 2018 |  | 3 354 | 124 | 24 | 3 | 0 |
+| + | Prévision 2019 | 239 | 3 403 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 222 | 3 353 | 263 | 80 | 9 | 0 |
 
 * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->

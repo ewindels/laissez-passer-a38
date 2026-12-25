@@ -2594,17 +2594,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p073-t180 pages=73 -->
+<!-- tableau id=p073-t180 pages=73 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| GIP France enfance protégée | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 110 | 0 | 0 | 0 | 0 |
-| + | 0 | 113 | 0 | 0 | 0 | 4 |
-| Total | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 110 | 0 | 0 | 0 | 0 |
-| + | 0 | 113 | 0 | 0 | 0 | 4 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GIP France enfance protégée | Réalisation 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 110 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 113 | 0 | 0 | 0 | 4 |
+| Total | Réalisation 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 110 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 113 | 0 | 0 | 0 | 4 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
@@ -7384,17 +7384,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p203-t180 pages=203 -->
+<!-- tableau id=p203-t180 pages=203 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ARS - Agences régionales de santé | 0 | 8 196 | 165 | 8 | 122 | 0 |
-| + | 0 | 8 342 | 0 | 0 | 0 | 0 |
-| + | 1 | 8 249 | 204 | 7 | 161 | 0 |
-| Total | 0 | 8 196 | 165 | 8 | 122 | 0 |
-| + | 0 | 8 342 | 0 | 0 | 0 | 0 |
-| + | 1 | 8 249 | 204 | 7 | 161 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ARS - Agences régionales de santé | Réalisation 2023 | 0 | 8 196 | 165 | 8 | 122 | 0 |
+| + | Prévision 2024 | 0 | 8 342 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 1 | 8 249 | 204 | 7 | 161 | 0 |
+| Total | Réalisation 2023 | 0 | 8 196 | 165 | 8 | 122 | 0 |
+| + | Prévision 2024 | 0 | 8 342 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 1 | 8 249 | 204 | 7 | 161 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024 En exécution, le plafond d’emplois des ARS est sous-exécuté à hauteur de 93 ETPT. Cela représente un niveau de consommation du plafond d’emplois de presque 99 %, soit une quasi-saturation et, surtout, l’atteinte de la cible CPOM. La non-saturation s’explique principalement par une vacance frictionnelle liée aux mouvements de personnel et également par quelques difficultés de recrutements portant sur des emplois spécifiques et certains territoires moins attractifs. Par ailleurs, l’annulation de crédits opérée en mai 2024 sur le programme 124 a contraint les ARS à modifier à la baisse leur schéma d’emploi prévu en budgétisation initiale.
 <!-- /tableau -->

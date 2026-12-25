@@ -2730,23 +2730,23 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p083-t720 pages=83-84 -->
+<!-- tableau id=p083-t720 pages=83-84 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| EPIDE - Etablissement pour l'insertion dans l'emploi | 0 | 1 086 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 142 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 109 | 0 | 0 | 0 | 0 |
-| GIP Plateforme de l’inclusion | 0 | 34 | 1 | 0 | 0 | 0 |
-| + | 0 | 35 | 0 | 0 | 0 | 0 |
-| + | 0 | 35 | 2 | 0 | 0 | 0 |
-| France Travail | 0 | 49 122 | 4 094 | 566 | 266 | 0 |
-| + | 0 | 49 147 | 3 905 | 0 | 0 | 0 |
-| + | 0 | 49 128 | 3 808 | 237 | 314 | 1 407 |
-| Total | 0 | 50 242 | 4 095 | 566 | 266 | 0 |
-| + | 0 | 50 324 | 3 905 | 0 | 0 | 0 |
-| + | 0 | 50 272 | 3 810 | 237 | 314 | 1 407 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EPIDE - Etablissement pour l'insertion dans l'emploi | Réalisation 2024 | 0 | 1 086 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 1 142 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 1 109 | 0 | 0 | 0 | 0 |
+| GIP Plateforme de l’inclusion | Réalisation 2024 | 0 | 34 | 1 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 35 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 35 | 2 | 0 | 0 | 0 |
+| France Travail | Réalisation 2024 | 0 | 49 122 | 4 094 | 566 | 266 | 0 |
+| + | Prévision 2025 | 0 | 49 147 | 3 905 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 49 128 | 3 808 | 237 | 314 | 1 407 |
+| Total | Réalisation 2024 | 0 | 50 242 | 4 095 | 566 | 266 | 0 |
+| + | Prévision 2025 | 0 | 50 324 | 3 905 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 50 272 | 3 810 | 237 | 314 | 1 407 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
@@ -6267,26 +6267,26 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p182-t206 pages=182 -->
+<!-- tableau id=p182-t206 pages=182 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| AFPA - Agence nationale pour la formation professionnelle des adultes | 0 | 5 487 | 306 | 0 | 0 | 0 |
-| + | 0 | 5 330 | 0 | 0 | 0 | 0 |
-| + | 0 | 5 305 | 0 | 0 | 0 | 0 |
-| Centre info - Centre pour le développement de l'information sur la formation permanente | 0 | 71 | 0 | 0 | 0 | 0 |
-| + | 0 | 72 | 0 | 0 | 0 | 0 |
-| + | 0 | 72 | 0 | 0 | 0 | 0 |
-| France Compétences | 0 | 89 | 0 | 0 | 0 | 0 |
-| + | 0 | 91 | 0 | 0 | 0 | 0 |
-| + | 0 | 88 | 0 | 0 | 0 | 0 |
-| GIP Les entreprises s’engagent | 0 | 11 | 0 | 0 | 0 | 0 |
-| + | 0 | 11 | 0 | 0 | 0 | 0 |
-| + | 0 | 11 | 2 | 0 | 0 | 0 |
-| Total | 0 | 5 658 | 306 | 0 | 0 | 0 |
-| + | 0 | 5 504 | 0 | 0 | 0 | 0 |
-| + | 0 | 5 476 | 2 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AFPA - Agence nationale pour la formation professionnelle des adultes | Réalisation 2024 | 0 | 5 487 | 306 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 5 330 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 5 305 | 0 | 0 | 0 | 0 |
+| Centre info - Centre pour le développement de l'information sur la formation permanente | Réalisation 2024 | 0 | 71 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 72 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 72 | 0 | 0 | 0 | 0 |
+| France Compétences | Réalisation 2024 | 0 | 89 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 91 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 88 | 0 | 0 | 0 | 0 |
+| GIP Les entreprises s’engagent | Réalisation 2024 | 0 | 11 | 0 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 11 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 11 | 2 | 0 | 0 | 0 |
+| Total | Réalisation 2024 | 0 | 5 658 | 306 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 5 504 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 5 476 | 2 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
@@ -7780,17 +7780,17 @@ Réalisation* : AE majorées des engagements des années antérieures clôturés
 <!-- tableau id=p223-t316 pages=223 -->
 ACTION 02 – Qualité et effectivité du droit
 
-| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres |  | Total | Total | Crédits › Titre 2 | de paiement › Titre 2 | Autres titres | Autres titres | Total |
+| Action / Sous-action | Action / Sous-action | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres |  | Total | Total | Crédits › Titre 2 | de paiement › Titre 2 | Autres titres | Autres titres | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI y.c. FdC et AdP |  |  |  |  |  |  |  |  |  |  |  |
 | Réalisation |  |  |  |  |  |  |  |  |  |  |  |
-| › 02 – Qualité et effectivité du droit |  |  |  | 13 106 428 |  | 13 106 428 |  |  |  | 13 106 428 | 13 106 428 |
+| 02 – Qualité et effectivité du droit |  |  |  | 13 106 428 |  | 13 106 428 |  |  |  | 13 106 428 | 13 106 428 |
 | + |  |  |  | 9 608 040 |  | 9 608 040 |  |  |  | 10 508 314 | 10 508 314 |
-|  | Autorisations d’engagement |  |  |  |  | Crédits | de paiement |  |  |  |  |
+| + | Autorisations d’engagement |  |  |  |  | Crédits | de paiement |  |  |  |  |
 | Action / Sous-action |  |  |  |  |  |  |  |  |  |  |  |
-| › Prévision LFI y.c. FdC et AdP |  | Titre 2 | Autres titres |  | Total | Titre 2 |  | Autres | titres | Total |  |
+| Prévision LFI y.c. FdC et AdP |  | Titre 2 | Autres titres |  | Total | Titre 2 |  | Autres | titres | Total |  |
 | Réalisation |  |  |  |  |  |  |  |  |  |  |  |
-| › 02 – Qualité et effectivité du droit |  |  | 13 106 428 |  | 13 106 428 |  |  |  | 13 106 428 | 13 106 428 |  |
+| 02 – Qualité et effectivité du droit |  |  | 13 106 428 |  | 13 106 428 |  |  |  | 13 106 428 | 13 106 428 |  |
 | + |  |  | 10 807 970 |  | 10 807 970 |  |  |  | 10 508 314 | 10 508 314 |  |
 <!-- /tableau -->
 
@@ -7891,17 +7891,17 @@ Par ailleurs, les dépenses liées aux interventions des « conseillers du salar
 <!-- tableau id=p226-t171 pages=226 -->
 ACTION 03 – Dialogue social et démocratie sociale
 
-| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres |  |  | Total |  | Crédits de paiement › Titre 2 | Crédits de paiement › Titre 2 |  | Autres titres | Autres titres |  | Total |
+| Action / Sous-action | Action / Sous-action | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres |  |  | Total |  | Crédits de paiement › Titre 2 | Crédits de paiement › Titre 2 |  | Autres titres | Autres titres |  | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI y.c. FdC et AdP |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › Réalisation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 03 – Dialogue social et démocratie sociale |  |  |  | 6 143 428 |  |  | 6 143 428 |  |  |  |  | 45 191 981 |  | 45 191 981 |
+| Réalisation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 03 – Dialogue social et démocratie sociale |  |  |  | 6 143 428 |  |  | 6 143 428 |  |  |  |  | 45 191 981 |  | 45 191 981 |
 | + |  |  |  | 4 674 344 |  |  | 4 674 344 |  |  |  |  | 43 247 905 |  | 43 247 905 |
-| › | Autorisations d’engagement |  |  |  |  |  | Crédits de paiement |  |  |  |  |  |  |  |
-| › Action / Sous-action |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| + | Autorisations d’engagement |  |  |  |  |  | Crédits de paiement |  |  |  |  |  |  |  |
+| Action / Sous-action |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Prévision LFI y.c. FdC et AdP |  | Titre 2 | Autres titres |  | Total |  | Titre 2 |  | Autres | titres |  | Total |  |  |
-| › Réalisation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 03 – Dialogue social et démocratie sociale |  |  | 6 143 428 |  | 6 143 428 |  |  |  |  | 45 191 981 |  |  | 45 191 981 |  |
+| Réalisation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 03 – Dialogue social et démocratie sociale |  |  | 6 143 428 |  | 6 143 428 |  |  |  |  | 45 191 981 |  |  | 45 191 981 |  |
 | + |  |  | 4 856 419 |  | 4 856 419 |  |  |  |  | 43 247 905 |  |  | 43 247 905 |  |
 <!-- /tableau -->
 
@@ -8098,17 +8098,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p231-t180 pages=231 -->
+<!-- tableau id=p231-t180 pages=231 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANACT - Agence nationale pour l'amélioration des conditions de travail | 0 | 259 | 11 | 0 | 0 | 0 |
-| + | 0 | 265 | 25 | 3 | 0 | 0 |
-| + | 0 | 261 | 7 | 0 | 0 | 0 |
-| Total | 0 | 259 | 11 | 0 | 0 | 0 |
-| + | 0 | 265 | 25 | 3 | 0 | 0 |
-| + | 0 | 261 | 7 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANACT - Agence nationale pour l'amélioration des conditions de travail | Réalisation 2024 | 0 | 259 | 11 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 265 | 25 | 3 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 261 | 7 | 0 | 0 | 0 |
+| Total | Réalisation 2024 | 0 | 259 | 11 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 265 | 25 | 3 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 261 | 7 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
@@ -10984,20 +10984,20 @@ Pour rappel, avant la fusion des programmes P124 et P155 intervenue le 1er janvi
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p303-t257 pages=303 -->
+<!-- tableau id=p303-t257 pages=303 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ARS - Agences régionales de santé | 1 | 8 249 | 204 | 7 | 161 | 0 |
-| + | 0 | 8 273 | 0 | 0 | 0 | 0 |
-| + | 0 | 7 971 | 196 | 6 | 132 | 0 |
-| INTEFP - Institut national du travail, de l'emploi et de la formation professionnelle | 1 | 89 | 9 | 5 | 0 | 0 |
-| + | 1 | 91 | 9 | 5 | 0 | 0 |
-| + | 1 | 89 | 10 | 6 | 0 | 0 |
-| Total | 2 | 8 338 | 213 | 12 | 161 | 0 |
-| + | 1 | 8 364 | 9 | 5 | 0 | 0 |
-| + | 1 | 8 060 | 206 | 12 | 132 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ARS - Agences régionales de santé | Réalisation 2024 | 1 | 8 249 | 204 | 7 | 161 | 0 |
+| + | Prévision 2025 | 0 | 8 273 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 7 971 | 196 | 6 | 132 | 0 |
+| INTEFP - Institut national du travail, de l'emploi et de la formation professionnelle | Réalisation 2024 | 1 | 89 | 9 | 5 | 0 | 0 |
+| + | Prévision 2025 | 1 | 91 | 9 | 5 | 0 | 0 |
+| + | Réalisation 2025 | 1 | 89 | 10 | 6 | 0 | 0 |
+| Total | Réalisation 2024 | 2 | 8 338 | 213 | 12 | 161 | 0 |
+| + | Prévision 2025 | 1 | 8 364 | 9 | 5 | 0 | 0 |
+| + | Réalisation 2025 | 1 | 8 060 | 206 | 12 | 132 | 0 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 Le plafond d’emplois des ARS consommé en 2025 s’est établi à 7 971 ETPT, soit une sous-exécution à hauteur de 302 ETPT. Cela représente un niveau de consommation du plafond d’emplois de 96 %. Ce taux de consommation inférieur à ce qui était constaté les années précédentes (en 2024, le taux de consommation était ainsi de 99 %) s’explique par :
 <!-- /tableau -->

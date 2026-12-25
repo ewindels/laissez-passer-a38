@@ -417,27 +417,25 @@ Les missions d’ingénierie effectuées au titre de l’assistance aux collecti
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t254 pages=18 -->
+<!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |  |
-| 01 | Urbanisme, planification et aménagement |  | 900 000 | 6 624 100 | 34 031 100 |  | 41 555 200 | 46 828 700 |
-| + |  |  | 1 917 066 | 13 727 555 | 38 962 029 | 0 | 54 606 650 |  |
-| 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |  |
-| 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |  |
-| 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |
-| 05 | Personnels relevant du |  |  |  |  |  |  |  |
-|  | programme "développement et améliorationdel’offrede logement" de la mission "ville et logement" | 24 715 196 |  |  |  |  | 24 715 196 |  |
-| 06 | Soutien au programme | 17 127 737 | 26 000 000 |  |  |  | 43 127 737 | 43 307 737 |
-| + |  | 16 146 081 | 16 380 992 | 1 274 998 | 698 915 |  | 34 500 986 |  |
-| Totaux des AE prévues en LFI |  | 17 127 737 | 26 900 000 | 6 624 100 | 34 031 100 |  | 84 682 937 | 90 136 437 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+28 666 |  |  |  | \+28 666 |  |
-| Ouvertures/annulations (hors FDC et ADP) |  | \+23 797 000 | \+29 887 160 |  |  |  | \+53 684 160 |  |
-| Totaux des AE ouvertes |  | 40 924 737 | 97 471 026 |  |  |  | 138 395 763 |  |
-| Totaux des AE consommées |  | 40 861 277 | 18 298 058 | 15 002 553 | 39 660 944 | 0 | 113 822 832 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Urbanisme, planification et aménagement | Prévision LFI 2007 |  | 900 000 | 6 624 100 | 34 031 100 |  | 41 555 200 | 46 828 700 |
+| + |  | Consommation 2007 |  | 1 917 066 | 13 727 555 | 38 962 029 | 0 | 54 606 650 |  |
+| 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |  |  |
+| 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |  |  |
+| 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |  |
+| 05 | Personnels relevant du programme "développement et améliorationdel’offrede logement" de la mission "ville et logement" |  |  |  |  |  |  |  |  |
+| + |  | Consommation 2007 | 24 715 196 |  |  |  |  | 24 715 196 |  |
+| 06 | Soutien au programme | Prévision LFI 2007 | 17 127 737 | 26 000 000 |  |  |  | 43 127 737 | 43 307 737 |
+| + |  | Consommation 2007 | 16 146 081 | 16 380 992 | 1 274 998 | 698 915 |  | 34 500 986 |  |
+| Totaux des AE prévues en LFI |  |  | 17 127 737 | 26 900 000 | 6 624 100 | 34 031 100 |  | 84 682 937 | 90 136 437 |
+| Ouvertures par voie de FDC et ADP |  | Prévision LFI 2007 | 0 | \+28 666 |  |  |  | \+28 666 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  | Prévision LFI 2007 | \+23 797 000 | \+29 887 160 |  |  |  | \+53 684 160 |  |
+| Totaux des AE ouvertes |  | Prévision LFI 2007 | 40 924 737 | 97 471 026 |  |  |  | 138 395 763 |  |
+| Totaux des AE consommées |  |  | 40 861 277 | 18 298 058 | 15 002 553 | 39 660 944 | 0 | 113 822 832 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -445,27 +443,25 @@ Les missions d’ingénierie effectuées au titre de l’assistance aux collecti
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t254 pages=19 -->
+<!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |  |
-| 01 | Urbanisme, planification et aménagement |  | 900 000 | 4 675 000 | 33 187 000 | 4 238 000 | 43 000 000 | 53 607 175 |
-| + |  |  | 1 851 850 | 1 691 961 | 40 202 097 | 4 237 646 | 47 983 554 |  |
-| 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |  |
-| 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |  |
-| 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |
-| 05 | Personnels relevant du |  |  |  |  |  |  |  |
-|  | programme "développement et améliorationdel’offrede logement" de la mission "ville et logement" | 24 715 196 |  |  |  |  | 24 715 196 |  |
-| 06 | Soutien au programme | 17 127 737 | 24 555 200 |  |  |  | 41 682 937 | 41 862 937 |
-| + |  | 16 146 081 | 18 084 590 | 1 726 354 | 681 627 |  | 36 638 652 |  |
-| Totaux des CP prévus en LFI |  | 17 127 737 | 25 455 200 | 4 675 000 | 33 187 000 | 4 238 000 | 84 682 937 | 95 470 112 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+11 028 666 |  |  |  | \+11 028 666 |  |
-| Ouvertures/annulations (hors FDC et ADP) |  | \+23 797 000 | \+1 347 529 |  |  |  | \+25 144 529 |  |
-| Totaux des CP ouverts |  | 40 924 737 | 79 931 395 |  |  |  | 120 856 132 |  |
-| Totaux des CP consommés |  | 40 861 277 | 19 936 440 | 3 418 315 | 40 883 724 | 4 237 646 | 109 337 402 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Urbanisme, planification et aménagement | Prévision LFI 2007 |  | 900 000 | 4 675 000 | 33 187 000 | 4 238 000 | 43 000 000 | 53 607 175 |
+| + |  | Consommation 2007 |  | 1 851 850 | 1 691 961 | 40 202 097 | 4 237 646 | 47 983 554 |  |
+| 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |  |  |
+| 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |  |  |
+| 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |  |
+| 05 | Personnels relevant du programme "développement et améliorationdel’offrede logement" de la mission "ville et logement" |  |  |  |  |  |  |  |  |
+| + |  | Consommation 2007 | 24 715 196 |  |  |  |  | 24 715 196 |  |
+| 06 | Soutien au programme | Prévision LFI 2007 | 17 127 737 | 24 555 200 |  |  |  | 41 682 937 | 41 862 937 |
+| + |  | Consommation 2007 | 16 146 081 | 18 084 590 | 1 726 354 | 681 627 |  | 36 638 652 |  |
+| Totaux des CP prévus en LFI |  |  | 17 127 737 | 25 455 200 | 4 675 000 | 33 187 000 | 4 238 000 | 84 682 937 | 95 470 112 |
+| Ouvertures par voie de FDC et ADP |  | Prévision LFI 2007 | 0 | \+11 028 666 |  |  |  | \+11 028 666 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  | Prévision LFI 2007 | \+23 797 000 | \+1 347 529 |  |  |  | \+25 144 529 |  |
+| Totaux des CP ouverts |  | Prévision LFI 2007 | 40 924 737 | 79 931 395 |  |  |  | 120 856 132 |  |
+| Totaux des CP consommés |  |  | 40 861 277 | 19 936 440 | 3 418 315 | 40 883 724 | 4 237 646 | 109 337 402 |  |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -475,24 +471,22 @@ Les missions d’ingénierie effectuées au titre de l’assistance aux collecti
 
 #### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p020-t255 pages=20 -->
+<!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |  |
-| 01 | Urbanisme, planification et aménagement |  | 4 900 000 | 5 935 000 | 33 542 286 |  | 44 377 286 | 55 377 286 |
-| + |  |  | 2 176 588 | 19 366 566 | 21 139 699 | 24 233 682 |  | 66 916 535 |
-| 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |  |
-| 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |  |
-| 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |
-| 05 | Personnels relevant du |  |  |  |  |  |  |  |
-|  | programme "développement et améliorationdel’offrede logement" de la mission "ville et logement" | 22 748 067 |  |  |  |  |  | 22 748 067 |
-| 06 | Soutien au programme | 17 357 000 | 29 320 000 |  |  |  | 46 677 000 | 46 922 000 |
-| + |  | 13 966 153 | 14 958 017 | 5 067 155 | 1 264 515 |  |  | 35 255 840 |
-| Totaux des AE prévues en LFI |  | 17 357 000 | 34 220 000 | 5 935 000 | 33 542 286 |  | 91 054 286 | 102 299 286 |
-| Totaux des AE consommées |  | 36 714 220 | 17 134 605 | 24 433 721 | 22 404 214 | 24 233 682 |  | 124 920 442 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Urbanisme, planification et aménagement | Prévision LFI 2006 |  | 4 900 000 | 5 935 000 | 33 542 286 |  | 44 377 286 | 55 377 286 |
+| + |  | Consommation 2006 |  | 2 176 588 | 19 366 566 | 21 139 699 | 24 233 682 |  | 66 916 535 |
+| 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |  |  |
+| 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |  |  |
+| 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |  |
+| 05 | Personnels relevant du programme "développement et améliorationdel’offrede logement" de la mission "ville et logement" |  |  |  |  |  |  |  |  |
+| + |  | Consommation 2006 | 22 748 067 |  |  |  |  |  | 22 748 067 |
+| 06 | Soutien au programme | Prévision LFI 2006 | 17 357 000 | 29 320 000 |  |  |  | 46 677 000 | 46 922 000 |
+| + |  | Consommation 2006 | 13 966 153 | 14 958 017 | 5 067 155 | 1 264 515 |  |  | 35 255 840 |
+| Totaux des AE prévues en LFI |  |  | 17 357 000 | 34 220 000 | 5 935 000 | 33 542 286 |  | 91 054 286 | 102 299 286 |
+| Totaux des AE consommées |  |  | 36 714 220 | 17 134 605 | 24 433 721 | 22 404 214 | 24 233 682 |  | 124 920 442 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -500,24 +494,22 @@ Les missions d’ingénierie effectuées au titre de l’assistance aux collecti
 
 #### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p021-t254 pages=21 -->
+<!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |  |
-| 01 | Urbanisme, planification et aménagement |  | 4 900 000 | 4 625 000 | 37 256 500 |  | 46 781 500 | 73 016 500 |
-| + |  |  | 2 221 187 | 19 865 656 | 31 352 013 | 5 137 066 |  | 58 575 922 |
-| 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |  |
-| 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |  |
-| 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |
-| 05 | Personnels relevant du |  |  |  |  |  |  |  |
-|  | programme "développement et améliorationdel’offrede logement" de la mission "ville et logement" | 22 748 067 |  |  |  |  |  | 22 748 067 |
-| 06 | Soutien au programme | 17 357 000 | 25 820 000 |  |  |  | 43 177 000 | 43 422 000 |
-| + |  | 13 966 153 | 13 166 320 | 1 562 001 | 1 788 787 |  |  | 30 483 261 |
-| Totaux des CP prévus en LFI |  | 17 357 000 | 30 720 000 | 4 625 000 | 37 256 500 |  | 89 958 500 | 116 438 500 |
-| Totaux des CP consommés |  | 36 714 220 | 15 387 507 | 21 427 657 | 33 140 800 | 5 137 066 |  | 111 807 250 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Urbanisme, planification et aménagement | Prévision LFI 2006 |  | 4 900 000 | 4 625 000 | 37 256 500 |  | 46 781 500 | 73 016 500 |
+| + |  | Consommation 2006 |  | 2 221 187 | 19 865 656 | 31 352 013 | 5 137 066 |  | 58 575 922 |
+| 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |  |  |
+| 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |  |  |
+| 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |  |
+| 05 | Personnels relevant du programme "développement et améliorationdel’offrede logement" de la mission "ville et logement" |  |  |  |  |  |  |  |  |
+| + |  | Consommation 2006 | 22 748 067 |  |  |  |  |  | 22 748 067 |
+| 06 | Soutien au programme | Prévision LFI 2006 | 17 357 000 | 25 820 000 |  |  |  | 43 177 000 | 43 422 000 |
+| + |  | Consommation 2006 | 13 966 153 | 13 166 320 | 1 562 001 | 1 788 787 |  |  | 30 483 261 |
+| Totaux des CP prévus en LFI |  |  | 17 357 000 | 30 720 000 | 4 625 000 | 37 256 500 |  | 89 958 500 | 116 438 500 |
+| Totaux des CP consommés |  |  | 36 714 220 | 15 387 507 | 21 427 657 | 33 140 800 | 5 137 066 |  | 111 807 250 |
 <!-- /tableau -->
 
 <!-- p. 22 -->

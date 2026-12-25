@@ -4746,44 +4746,40 @@ Les perspectives stratégiques du programme Création s’inscrivent dans la con
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p133-t255 pages=133 -->
+<!-- tableau id=p133-t255 pages=133 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |  |
-| › 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant |  | 291 652 948 | 6 732 000 | 364 051 770 | 662 436 718 | 662 436 718 |
-| + |  | 8 973 596 | 282 438 524 | 5 421 279 | 358 209 066 |  | 655 042 465 |
-| ›› 02 | Soutien à la création, à la production et à la diffusion des arts plastiques |  | 16 578 688 | 5 557 000 | 37 920 500 | 60 056 188 | 60 406 188 |
-| + |  | 32 078 021 | 17 672 167 | 3 963 363 | 41 592 040 |  | 95 305 591 |
-| ›› 03 | Soutien à la création, à la |  |  |  |  |  |  |
-| › | production, à la diffusion et à la valorisation du livre et de la lecture | 17 739 247 | 6 783 849 |  | 5 522 701 |  | 30 045 797 |
-| ›› 04 | Économie des professions et des |  |  |  |  |  |  |
-| › | industries culturelles | 1 388 631 | 4 026 012 |  | 57 635 013 |  | 63 049 656 |
-| Total des AE prévues en LFI |  |  | 308 231 636 | 12 289 000 | 401 972 270 | 722 492 906 | 722 842 906 |
-| Total des AE consommées |  | 60 179 495 | 310 920 552 | 9 384 642 | 462 958 820 |  | 843 443 509 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2010 |  | 291 652 948 | 6 732 000 | 364 051 770 | 662 436 718 | 662 436 718 |
+| + |  | Consommation 2010 | 8 973 596 | 282 438 524 | 5 421 279 | 358 209 066 |  | 655 042 465 |
+| 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2010 |  | 16 578 688 | 5 557 000 | 37 920 500 | 60 056 188 | 60 406 188 |
+| + |  | Consommation 2010 | 32 078 021 | 17 672 167 | 3 963 363 | 41 592 040 |  | 95 305 591 |
+| 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture |  |  |  |  |  |  |  |
+| + |  | Consommation 2010 | 17 739 247 | 6 783 849 |  | 5 522 701 |  | 30 045 797 |
+| 04 | Économie des professions et des industries culturelles |  |  |  |  |  |  |  |
+| + |  | Consommation 2010 | 1 388 631 | 4 026 012 |  | 57 635 013 |  | 63 049 656 |
+| Total des AE prévues en LFI |  |  |  | 308 231 636 | 12 289 000 | 401 972 270 | 722 492 906 | 722 842 906 |
+| Total des AE consommées |  |  | 60 179 495 | 310 920 552 | 9 384 642 | 462 958 820 |  | 843 443 509 |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p133-t481 pages=133 -->
+<!-- tableau id=p133-t481 pages=133 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |  |
-| › 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant |  | 291 652 948 | 5 580 000 | 369 258 606 | 666 491 554 | 666 491 554 |
-| + |  | 8 973 596 | 283 640 277 | 5 827 948 | 362 519 029 |  | 660 960 850 |
-| ›› 02 | Soutien à la création, à la production et à la diffusion des arts plastiques |  | 16 578 688 | 5 317 000 | 35 169 664 | 57 065 352 | 57 415 352 |
-| + |  | 32 078 021 | 17 556 504 | 5 370 551 | 39 574 594 |  | 94 579 670 |
-| ›› 03 | Soutien à la création, à la |  |  |  |  |  |  |
-| › | production, à la diffusion et à la valorisation du livre et de la lecture | 17 739 247 | 6 790 975 |  | 5 589 078 |  | 30 119 300 |
-| ›› 04 | Économie des professions et des |  |  |  |  |  |  |
-| › | industries culturelles | 1 388 631 | 4 026 012 |  | 39 127 663 |  | 44 542 306 |
-| Total des CP prévus en LFI |  |  | 308 231 636 | 10 897 000 | 404 428 270 | 723 556 906 | 723 906 906 |
-| Total des CP consommés |  | 60 179 495 | 312 013 768 | 11 198 499 | 446 810 364 |  | 830 202 126 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2010 |  | 291 652 948 | 5 580 000 | 369 258 606 | 666 491 554 | 666 491 554 |
+| + |  | Consommation 2010 | 8 973 596 | 283 640 277 | 5 827 948 | 362 519 029 |  | 660 960 850 |
+| 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2010 |  | 16 578 688 | 5 317 000 | 35 169 664 | 57 065 352 | 57 415 352 |
+| + |  | Consommation 2010 | 32 078 021 | 17 556 504 | 5 370 551 | 39 574 594 |  | 94 579 670 |
+| 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture |  |  |  |  |  |  |  |
+| + |  | Consommation 2010 | 17 739 247 | 6 790 975 |  | 5 589 078 |  | 30 119 300 |
+| 04 | Économie des professions et des industries culturelles |  |  |  |  |  |  |  |
+| + |  | Consommation 2010 | 1 388 631 | 4 026 012 |  | 39 127 663 |  | 44 542 306 |
+| Total des CP prévus en LFI |  |  |  | 308 231 636 | 10 897 000 | 404 428 270 | 723 556 906 | 723 906 906 |
+| Total des CP consommés |  |  | 60 179 495 | 312 013 768 | 11 198 499 | 446 810 364 |  | 830 202 126 |
 <!-- /tableau -->
 
 <!-- p. 134 -->

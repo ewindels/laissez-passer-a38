@@ -243,52 +243,47 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts d’É
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p015-t254 pages=15 -->
+<!-- tableau id=p015-t254 pages=15 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 11 | Remboursements et restitutions liés à la mécanique de l’impôt |  | 55 068 961 000 | 55 068 961 000 | 55 068 961 000 |
-| + |  |  | 56 776 126 353 | 56 776 126 353 |  |
-| › | 11-01 Impôts sur les sociétés |  | 10 300 000 000 | 10 300 000 000 | 10 300 000 000 |
-| + |  |  | 9 706 980 496 | 9 706 980 496 |  |
-| › | 11-02 Taxe sur la valeur ajoutée |  | 44 104 000 000 | 44 104 000 000 | 44 104 000 000 |
-| + |  |  | 46 249 458 972 | 46 249 458 972 |  |
-| › | 11-03 Plafonnement des impositions directes |  | 664 961 000 | 664 961 000 | 664 961 000 |
-| + |  |  | 819 686 885 | 819 686 885 |  |
-| 12 | Remboursements et dégrèvements liées à des politiques publiques |  | 8 871 736 000 | 8 871 736 000 | 8 871 736 000 |
-| + |  |  | 9 933 592 305 | 9 933 592 305 |  |
-| › | 12-01 Prime pour l’emploi |  | 2 624 000 000 | 2 624 000 000 | 2 624 000 000 |
-| + |  |  | 2 480 169 637 | 2 480 169 637 |  |
-| › | 12-02 Impôt sur le revenu |  | 2 700 000 000 | 2 700 000 000 | 2 700 000 000 |
-| + |  |  | 2 479 528 331 | 2 479 528 331 |  |
-| › | 12-03 Impôt sur les sociétés |  | 2 000 000 000 | 2 000 000 000 | 2 000 000 000 |
-| + |  |  | 3 650 740 732 | 3 650 740 732 |  |
-| › | 12-04 Taxe intérieure sur les produits pétroliers |  | 977 736 000 | 977 736 000 | 977 736 000 |
-| + |  |  | 798 437 308 | 798 437 308 |  |
-| › | 12-05 Enregistrement, timbre, autres contributions et taxes directes |  | 0 | 0 | 0 |
-| + |  |  | 2 710 817 | 2 710 817 |  |
-| › | 12-06 Contribution à l’audiovisuel public |  | 570 000 000 | 570 000 000 | 570 000 000 |
-| + |  |  | 522 005 480 | 522 005 480 |  |
-| 13 | Remboursements et dégrèvements liés à la gestion des produits de | 1 923 630 000 | 5 160 229 000 | 7 083 859 000 | 7 083 859 000 |
-| + |  | 1 428 893 883 | 4 776 478 100 | 6 205 371 983 |  |
-|  | l’Etat |  |  |  |  |
-| › | 13-01 Impôts sur le revenu - Dégrèvements et restitution de sommes indûment |  | 2 104 000 000 | 2 104 000 000 | 2 104 000 000 |
-| + |  |  | 2 112 534 150 | 2 112 534 150 |  |
-| › | perçues |  |  |  |  |
-| › | 13-02 Impôts sur les sociétés - |  | 100 000 000 | 100 000 000 | 100 000 000 |
-| + | Dégrèvements et restitution de sommes indûment perçues |  | 543 016 517 | 543 016 517 |  |
-| › | 13-03 Autres impôts directs et taxes assimilées - Dégrèvements et |  | 2 099 605 000 | 2 099 605 000 | 2 099 605 000 |
-| + |  |  | 801 773 723 | 801 773 723 |  |
-| › | restitution de sommes indûment perçues |  |  |  |  |
-| › | 13-04 Taxe sur la valeur ajoutée - |  | 340 000 000 | 340 000 000 | 340 000 000 |
-| + | Dégrèvements et restitution de sommes indûment perçues |  | 622 869 476 | 622 869 476 |  |
-| › | 13-05 Enregistrement, timbre, autres contributions et taxes indirectes - |  | 367 323 000 | 367 323 000 | 367 323 000 |
-| + |  |  | 481 905 859 | 481 905 859 |  |
-| › | Dégrèvements et restitution de sommes indûment perçues |  |  |  |  |
-| › | 13-06 Autres remboursements et dégrèvements liés à la gestion des | 1 923 630 000 | 149 301 000 | 2 072 931 000 | 2 072 931 000 |
-| + |  | 1 428 893 883 | 214 378 375 | 1 643 272 258 |  |
-| › | produits de l’Etat |  |  |  |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 | Remboursements et restitutions liés à la mécanique de l’impôt | Prévision LFI 2011 |  | 55 068 961 000 | 55 068 961 000 | 55 068 961 000 |
+| + |  | Consommation 2011 |  | 56 776 126 353 | 56 776 126 353 |  |
+| › 11-01 | Impôts sur les sociétés | Prévision LFI 2011 |  | 10 300 000 000 | 10 300 000 000 | 10 300 000 000 |
+| + |  | Consommation 2011 |  | 9 706 980 496 | 9 706 980 496 |  |
+| › 11-02 | Taxe sur la valeur ajoutée | Prévision LFI 2011 |  | 44 104 000 000 | 44 104 000 000 | 44 104 000 000 |
+| + |  | Consommation 2011 |  | 46 249 458 972 | 46 249 458 972 |  |
+| › 11-03 | Plafonnement des impositions directes | Prévision LFI 2011 |  | 664 961 000 | 664 961 000 | 664 961 000 |
+| + |  | Consommation 2011 |  | 819 686 885 | 819 686 885 |  |
+| 12 | Remboursements et dégrèvements liées à des politiques publiques | Prévision LFI 2011 |  | 8 871 736 000 | 8 871 736 000 | 8 871 736 000 |
+| + |  | Consommation 2011 |  | 9 933 592 305 | 9 933 592 305 |  |
+| › 12-01 | Prime pour l’emploi | Prévision LFI 2011 |  | 2 624 000 000 | 2 624 000 000 | 2 624 000 000 |
+| + |  | Consommation 2011 |  | 2 480 169 637 | 2 480 169 637 |  |
+| › 12-02 | Impôt sur le revenu | Prévision LFI 2011 |  | 2 700 000 000 | 2 700 000 000 | 2 700 000 000 |
+| + |  | Consommation 2011 |  | 2 479 528 331 | 2 479 528 331 |  |
+| › 12-03 | Impôt sur les sociétés | Prévision LFI 2011 |  | 2 000 000 000 | 2 000 000 000 | 2 000 000 000 |
+| + |  | Consommation 2011 |  | 3 650 740 732 | 3 650 740 732 |  |
+| › 12-04 | Taxe intérieure sur les produits pétroliers | Prévision LFI 2011 |  | 977 736 000 | 977 736 000 | 977 736 000 |
+| + |  | Consommation 2011 |  | 798 437 308 | 798 437 308 |  |
+| › 12-05 | Enregistrement, timbre, autres contributions et taxes directes | Prévision LFI 2011 |  | 0 | 0 | 0 |
+| + |  | Consommation 2011 |  | 2 710 817 | 2 710 817 |  |
+| › 12-06 | Contribution à l’audiovisuel public | Prévision LFI 2011 |  | 570 000 000 | 570 000 000 | 570 000 000 |
+| + |  | Consommation 2011 |  | 522 005 480 | 522 005 480 |  |
+| 13 | Remboursements et dégrèvements liés à la gestion des produits de l’Etat | Prévision LFI 2011 | 1 923 630 000 | 5 160 229 000 | 7 083 859 000 | 7 083 859 000 |
+| + |  | Consommation 2011 | 1 428 893 883 | 4 776 478 100 | 6 205 371 983 |  |
+| › 13-01 | Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2011 |  | 2 104 000 000 | 2 104 000 000 | 2 104 000 000 |
+| + |  | Consommation 2011 |  | 2 112 534 150 | 2 112 534 150 |  |
+| › 13-02 | Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2011 |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| + |  | Consommation 2011 |  | 543 016 517 | 543 016 517 |  |
+| › 13-03 | Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2011 |  | 2 099 605 000 | 2 099 605 000 | 2 099 605 000 |
+| + |  | Consommation 2011 |  | 801 773 723 | 801 773 723 |  |
+| › 13-04 | Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2011 |  | 340 000 000 | 340 000 000 | 340 000 000 |
+| + |  | Consommation 2011 |  | 622 869 476 | 622 869 476 |  |
+| › 13-05 | Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2011 |  | 367 323 000 | 367 323 000 | 367 323 000 |
+| + |  | Consommation 2011 |  | 481 905 859 | 481 905 859 |  |
+| › 13-06 | Autres remboursements et dégrèvements liés à la gestion des produits de l’Etat | Prévision LFI 2011 | 1 923 630 000 | 149 301 000 | 2 072 931 000 | 2 072 931 000 |
+| + |  | Consommation 2011 | 1 428 893 883 | 214 378 375 | 1 643 272 258 |  |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -311,54 +306,49 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts d’É
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p017-t241 pages=17 -->
+<!-- tableau id=p017-t241 pages=17 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 11 | Remboursements et restitutions liés à la mécanique de l’impôt |  | 59 162 705 000 | 59 162 705 000 | 59 162 705 000 |
-| + |  |  | 54 684 783 970 |  | 54 684 783 970 |
-|  | 11-01 Impôts sur les sociétés |  | 13 356 253 000 | 13 356 253 000 | 13 356 253 000 |
-| + |  |  | 11 058 941 402 |  | 11 058 941 402 |
-|  | 11-02 Taxe sur la valeur ajoutée |  | 45 106 452 000 | 45 106 452 000 | 45 106 452 000 |
-| + |  |  | 42 967 492 203 |  | 42 967 492 203 |
-|  | 11-03 Plafonnement des impositions directes |  | 700 000 000 | 700 000 000 | 700 000 000 |
-| + |  |  | 658 350 365 |  | 658 350 365 |
-| › 12 | Remboursements et dégrèvements liées à des politiques publiques |  | 10 340 194 000 | 10 340 194 000 | 10 340 194 000 |
-| + |  |  | 12 276 483 481 |  | 12 276 483 481 |
-|  | 12-01 Prime pour l’emploi |  | 2 446 000 000 | 2 446 000 000 | 2 446 000 000 |
-| + |  |  | 2 935 488 225 |  | 2 935 488 225 |
-|  | 12-02 Impôt sur le revenu |  | 2 062 394 000 | 2 062 394 000 | 2 062 394 000 |
-| + |  |  | 2 527 762 619 |  | 2 527 762 619 |
-|  | 12-03 Impôt sur les sociétés |  | 3 872 000 000 | 3 872 000 000 | 3 872 000 000 |
-| + |  |  | 5 378 176 314 |  | 5 378 176 314 |
-|  | 12-04 Taxe intérieure sur les produits pétroliers |  | 1 176 000 000 | 1 176 000 000 | 1 176 000 000 |
-| + |  |  | 868 751 300 |  | 868 751 300 |
-|  | 12-05 Enregistrement, timbre, autres contributions et taxes directes |  | 222 000 000 | 222 000 000 | 222 000 000 |
-| + |  |  | 2 164 163 |  | 2 164 163 |
-|  | 12-06 Contribution à l’audiovisuel public |  | 561 800 000 | 561 800 000 | 561 800 000 |
-| + |  |  | 564 140 860 |  | 564 140 860 |
-| › 13 | Remboursements et dégrèvements liés à la gestion des produits de | 2 133 640 000 | 6 631 011 000 | 8 764 651 000 | 8 764 651 000 |
-| + |  | 1 695 495 943 | 5 080 232 099 |  | 6 775 728 042 |
-| › | l’Etat |  |  |  |  |
-|  | 13-01 Impôts sur le revenu - Dégrèvements et restitution de sommes indûment |  | 3 465 606 000 | 3 465 606 000 | 3 465 606 000 |
-| + |  |  | 2 204 909 671 |  | 2 204 909 671 |
-|  | perçues |  |  |  |  |
-|  | 13-02 Impôts sur les sociétés - |  | 131 747 000 | 131 747 000 | 131 747 000 |
-|  | Dégrèvements et restitution de sommes indûment perçues |  | 459 507 641 |  | 459 507 641 |
-|  | 13-03 Autres impôts directs et taxes assimilées - Dégrèvements et |  | 1 999 623 000 | 1 999 623 000 | 1 999 623 000 |
-| + |  |  | 1 337 572 630 |  | 1 337 572 630 |
-|  | restitution de sommes indûment perçues |  |  |  |  |
-|  | 13-04 Taxe sur la valeur ajoutée - |  | 449 358 000 | 449 358 000 | 449 358 000 |
-|  | Dégrèvements et restitution de sommes indûment perçues |  | 465 436 225 |  | 465 436 225 |
-|  | 13-05 Enregistrement, timbre, autres contributions et taxes indirectes - |  | 416 059 000 | 416 059 000 | 416 059 000 |
-| + |  |  | 421 491 746 |  | 421 491 746 |
-|  | Dégrèvements et restitution de sommes indûment perçues |  |  |  |  |
-|  | 13-06 Autres remboursements et dégrèvements liés à la gestion des | 2 133 640 000 | 168 618 000 | 2 302 258 000 | 2 302 258 000 |
-| + |  | 1 695 495 943 | 191 314 186 |  | 1 886 810 129 |
-|  | produits de l’Etat |  |  |  |  |
-| Total des crédits prévus en LFI |  | 2 133 640 000 | 76 133 910 000 | 78 267 550 000 | 78 267 550 000 |
-| Total des crédits consommés |  | 1 695 495 943 | 72 041 499 550 |  | 73 736 995 493 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 | Remboursements et restitutions liés à la mécanique de l’impôt | Prévision LFI 2010 |  | 59 162 705 000 | 59 162 705 000 | 59 162 705 000 |
+| + |  | Consommation 2010 |  | 54 684 783 970 |  | 54 684 783 970 |
+| › 11-01 | Impôts sur les sociétés | Prévision LFI 2010 |  | 13 356 253 000 | 13 356 253 000 | 13 356 253 000 |
+| + |  | Consommation 2010 |  | 11 058 941 402 |  | 11 058 941 402 |
+| › 11-02 | Taxe sur la valeur ajoutée | Prévision LFI 2010 |  | 45 106 452 000 | 45 106 452 000 | 45 106 452 000 |
+| + |  | Consommation 2010 |  | 42 967 492 203 |  | 42 967 492 203 |
+| › 11-03 | Plafonnement des impositions directes | Prévision LFI 2010 |  | 700 000 000 | 700 000 000 | 700 000 000 |
+| + |  | Consommation 2010 |  | 658 350 365 |  | 658 350 365 |
+| 12 | Remboursements et dégrèvements liées à des politiques publiques | Prévision LFI 2010 |  | 10 340 194 000 | 10 340 194 000 | 10 340 194 000 |
+| + |  | Consommation 2010 |  | 12 276 483 481 |  | 12 276 483 481 |
+| › 12-01 | Prime pour l’emploi | Prévision LFI 2010 |  | 2 446 000 000 | 2 446 000 000 | 2 446 000 000 |
+| + |  | Consommation 2010 |  | 2 935 488 225 |  | 2 935 488 225 |
+| › 12-02 | Impôt sur le revenu | Prévision LFI 2010 |  | 2 062 394 000 | 2 062 394 000 | 2 062 394 000 |
+| + |  | Consommation 2010 |  | 2 527 762 619 |  | 2 527 762 619 |
+| › 12-03 | Impôt sur les sociétés | Prévision LFI 2010 |  | 3 872 000 000 | 3 872 000 000 | 3 872 000 000 |
+| + |  | Consommation 2010 |  | 5 378 176 314 |  | 5 378 176 314 |
+| › 12-04 | Taxe intérieure sur les produits pétroliers | Prévision LFI 2010 |  | 1 176 000 000 | 1 176 000 000 | 1 176 000 000 |
+| + |  | Consommation 2010 |  | 868 751 300 |  | 868 751 300 |
+| › 12-05 | Enregistrement, timbre, autres contributions et taxes directes | Prévision LFI 2010 |  | 222 000 000 | 222 000 000 | 222 000 000 |
+| + |  | Consommation 2010 |  | 2 164 163 |  | 2 164 163 |
+| › 12-06 | Contribution à l’audiovisuel public | Prévision LFI 2010 |  | 561 800 000 | 561 800 000 | 561 800 000 |
+| + |  | Consommation 2010 |  | 564 140 860 |  | 564 140 860 |
+| 13 | Remboursements et dégrèvements liés à la gestion des produits de l’Etat | Prévision LFI 2010 | 2 133 640 000 | 6 631 011 000 | 8 764 651 000 | 8 764 651 000 |
+| + |  | Consommation 2010 | 1 695 495 943 | 5 080 232 099 |  | 6 775 728 042 |
+| › 13-01 | Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2010 |  | 3 465 606 000 | 3 465 606 000 | 3 465 606 000 |
+| + |  | Consommation 2010 |  | 2 204 909 671 |  | 2 204 909 671 |
+| › 13-02 | Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2010 |  | 131 747 000 | 131 747 000 | 131 747 000 |
+| + |  | Consommation 2010 |  | 459 507 641 |  | 459 507 641 |
+| › 13-03 | Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2010 |  | 1 999 623 000 | 1 999 623 000 | 1 999 623 000 |
+| + |  | Consommation 2010 |  | 1 337 572 630 |  | 1 337 572 630 |
+| › 13-04 | Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2010 |  | 449 358 000 | 449 358 000 | 449 358 000 |
+| + |  | Consommation 2010 |  | 465 436 225 |  | 465 436 225 |
+| › 13-05 | Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2010 |  | 416 059 000 | 416 059 000 | 416 059 000 |
+| + |  | Consommation 2010 |  | 421 491 746 |  | 421 491 746 |
+| › 13-06 | Autres remboursements et dégrèvements liés à la gestion des produits de l’Etat | Prévision LFI 2010 | 2 133 640 000 | 168 618 000 | 2 302 258 000 | 2 302 258 000 |
+| + |  | Consommation 2010 | 1 695 495 943 | 191 314 186 |  | 1 886 810 129 |
+| Total des crédits prévus en LFI |  |  | 2 133 640 000 | 76 133 910 000 | 78 267 550 000 | 78 267 550 000 |
+| Total des crédits consommés |  |  | 1 695 495 943 | 72 041 499 550 |  | 73 736 995 493 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -586,52 +576,47 @@ Pour information, au niveau national, tous impôts confondus, avec 3 539 937 aff
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p027-t221 pages=27 -->
+<!-- tableau id=p027-t221 pages=27 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Remboursements et restitutions liés à la mécanique de l’impôt |  | 55 068 961 000 | 55 068 961 000 |  | 55 068 961 000 | 55 068 961 000 |
-| + |  |  | 56 776 126 353 | 56 776 126 353 |  | 56 776 126 353 | 56 776 126 353 |
-| › | 11-01 Impôts sur les sociétés |  | 10 300 000 000 | 10 300 000 000 |  | 10 300 000 000 | 10 300 000 000 |
-| + |  |  | 9 706 980 496 | 9 706 980 496 |  | 9 706 980 496 | 9 706 980 496 |
-| › | 11-02 Taxe sur la valeur ajoutée |  | 44 104 000 000 | 44 104 000 000 |  | 44 104 000 000 | 44 104 000 000 |
-| + |  |  | 46 249 458 972 | 46 249 458 972 |  | 46 249 458 972 | 46 249 458 972 |
-| › | 11-03 Plafonnement des impositions directes |  | 664 961 000 | 664 961 000 |  | 664 961 000 | 664 961 000 |
-| + |  |  | 819 686 885 | 819 686 885 |  | 819 686 885 | 819 686 885 |
-| 12 | Remboursements et dégrèvements liées à des |  | 8 871 736 000 | 8 871 736 000 |  | 8 871 736 000 | 8 871 736 000 |
-| + |  |  | 9 933 592 305 | 9 933 592 305 |  | 9 933 592 305 | 9 933 592 305 |
-|  | politiques publiques |  |  |  |  |  |  |
-| › | 12-01 Prime pour l’emploi |  | 2 624 000 000 | 2 624 000 000 |  | 2 624 000 000 | 2 624 000 000 |
-| + |  |  | 2 480 169 637 | 2 480 169 637 |  | 2 480 169 637 | 2 480 169 637 |
-| › | 12-02 Impôt sur le revenu |  | 2 700 000 000 | 2 700 000 000 |  | 2 700 000 000 | 2 700 000 000 |
-| + |  |  | 2 479 528 331 | 2 479 528 331 |  | 2 479 528 331 | 2 479 528 331 |
-| › | 12-03 Impôt sur les sociétés |  | 2 000 000 000 | 2 000 000 000 |  | 2 000 000 000 | 2 000 000 000 |
-| + |  |  | 3 650 740 732 | 3 650 740 732 |  | 3 650 740 732 | 3 650 740 732 |
-| › | 12-04 Taxe intérieure sur les produits pétroliers |  | 977 736 000 | 977 736 000 |  | 977 736 000 | 977 736 000 |
-| + |  |  | 798 437 308 | 798 437 308 |  | 798 437 308 | 798 437 308 |
-| › | 12-05 Enregistrement, timbre, autres contributions et taxes directes |  | 0 | 0 |  | 0 | 0 |
-| + |  |  | 2 710 817 | 2 710 817 |  | 2 710 817 | 2 710 817 |
-| › | 12-06 Contribution à l’audiovisuel public |  | 570 000 000 | 570 000 000 |  | 570 000 000 | 570 000 000 |
-| + |  |  | 522 005 480 | 522 005 480 |  | 522 005 480 | 522 005 480 |
-| 13 | Remboursements et dégrèvements liés à la gestion |  | 7 083 859 000 | 7 083 859 000 |  | 7 083 859 000 | 7 083 859 000 |
-| + |  |  | 6 205 371 983 | 6 205 371 983 |  | 6 205 371 983 | 6 205 371 983 |
-|  | des produits de l’Etat |  |  |  |  |  |  |
-| › | 13-01 Impôts sur le revenu - |  | 2 104 000 000 | 2 104 000 000 |  | 2 104 000 000 | 2 104 000 000 |
-| + | Dégrèvements et restitution de sommes indûment perçues |  | 2 112 534 150 | 2 112 534 150 |  | 2 112 534 150 | 2 112 534 150 |
-| › | 13-02 Impôts sur les sociétés - |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + | Dégrèvements et restitution de sommes indûment perçues |  | 543 016 517 | 543 016 517 |  | 543 016 517 | 543 016 517 |
-| › | 13-03 Autres impôts directs et taxes assimilées - Dégrèvements et |  | 2 099 605 000 | 2 099 605 000 |  | 2 099 605 000 | 2 099 605 000 |
-| + |  |  | 801 773 723 | 801 773 723 |  | 801 773 723 | 801 773 723 |
-| › | restitution de sommes indûment perçues |  |  |  |  |  |  |
-| › | 13-04 Taxe sur la valeur ajoutée - |  | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
-| + | Dégrèvements et restitution de sommes indûment perçues |  | 622 869 476 | 622 869 476 |  | 622 869 476 | 622 869 476 |
-| › | 13-05 Enregistrement, timbre, autres contributions et taxes indirectes - |  | 367 323 000 | 367 323 000 |  | 367 323 000 | 367 323 000 |
-| + |  |  | 481 905 859 | 481 905 859 |  | 481 905 859 | 481 905 859 |
-| › | Dégrèvements et restitution de sommes indûment perçues |  |  |  |  |  |  |
-| › | 13-06 Autres remboursements et dégrèvements liés à la gestion des |  | 2 072 931 000 | 2 072 931 000 |  | 2 072 931 000 | 2 072 931 000 |
-| + |  |  | 1 643 272 258 | 1 643 272 258 |  | 1 643 272 258 | 1 643 272 258 |
-| › | produits de l’Etat |  |  |  |  |  |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | Remboursements et restitutions liés à la mécanique de l’impôt | Prévision LFI |  | 55 068 961 000 | 55 068 961 000 |  | 55 068 961 000 | 55 068 961 000 |
+| + |  | Consommation |  | 56 776 126 353 | 56 776 126 353 |  | 56 776 126 353 | 56 776 126 353 |
+| › 11-01 | Impôts sur les sociétés | Prévision LFI |  | 10 300 000 000 | 10 300 000 000 |  | 10 300 000 000 | 10 300 000 000 |
+| + |  | Consommation |  | 9 706 980 496 | 9 706 980 496 |  | 9 706 980 496 | 9 706 980 496 |
+| › 11-02 | Taxe sur la valeur ajoutée | Prévision LFI |  | 44 104 000 000 | 44 104 000 000 |  | 44 104 000 000 | 44 104 000 000 |
+| + |  | Consommation |  | 46 249 458 972 | 46 249 458 972 |  | 46 249 458 972 | 46 249 458 972 |
+| › 11-03 | Plafonnement des impositions directes | Prévision LFI |  | 664 961 000 | 664 961 000 |  | 664 961 000 | 664 961 000 |
+| + |  | Consommation |  | 819 686 885 | 819 686 885 |  | 819 686 885 | 819 686 885 |
+| 12 | Remboursements et dégrèvements liées à des politiques publiques | Prévision LFI |  | 8 871 736 000 | 8 871 736 000 |  | 8 871 736 000 | 8 871 736 000 |
+| + |  | Consommation |  | 9 933 592 305 | 9 933 592 305 |  | 9 933 592 305 | 9 933 592 305 |
+| › 12-01 | Prime pour l’emploi | Prévision LFI |  | 2 624 000 000 | 2 624 000 000 |  | 2 624 000 000 | 2 624 000 000 |
+| + |  | Consommation |  | 2 480 169 637 | 2 480 169 637 |  | 2 480 169 637 | 2 480 169 637 |
+| › 12-02 | Impôt sur le revenu | Prévision LFI |  | 2 700 000 000 | 2 700 000 000 |  | 2 700 000 000 | 2 700 000 000 |
+| + |  | Consommation |  | 2 479 528 331 | 2 479 528 331 |  | 2 479 528 331 | 2 479 528 331 |
+| › 12-03 | Impôt sur les sociétés | Prévision LFI |  | 2 000 000 000 | 2 000 000 000 |  | 2 000 000 000 | 2 000 000 000 |
+| + |  | Consommation |  | 3 650 740 732 | 3 650 740 732 |  | 3 650 740 732 | 3 650 740 732 |
+| › 12-04 | Taxe intérieure sur les produits pétroliers | Prévision LFI |  | 977 736 000 | 977 736 000 |  | 977 736 000 | 977 736 000 |
+| + |  | Consommation |  | 798 437 308 | 798 437 308 |  | 798 437 308 | 798 437 308 |
+| › 12-05 | Enregistrement, timbre, autres contributions et taxes directes | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
+| + |  | Consommation |  | 2 710 817 | 2 710 817 |  | 2 710 817 | 2 710 817 |
+| › 12-06 | Contribution à l’audiovisuel public | Prévision LFI |  | 570 000 000 | 570 000 000 |  | 570 000 000 | 570 000 000 |
+| + |  | Consommation |  | 522 005 480 | 522 005 480 |  | 522 005 480 | 522 005 480 |
+| 13 | Remboursements et dégrèvements liés à la gestion des produits de l’Etat | Prévision LFI |  | 7 083 859 000 | 7 083 859 000 |  | 7 083 859 000 | 7 083 859 000 |
+| + |  | Consommation |  | 6 205 371 983 | 6 205 371 983 |  | 6 205 371 983 | 6 205 371 983 |
+| › 13-01 | Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI |  | 2 104 000 000 | 2 104 000 000 |  | 2 104 000 000 | 2 104 000 000 |
+| + |  | Consommation |  | 2 112 534 150 | 2 112 534 150 |  | 2 112 534 150 | 2 112 534 150 |
+| › 13-02 | Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + |  | Consommation |  | 543 016 517 | 543 016 517 |  | 543 016 517 | 543 016 517 |
+| › 13-03 | Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI |  | 2 099 605 000 | 2 099 605 000 |  | 2 099 605 000 | 2 099 605 000 |
+| + |  | Consommation |  | 801 773 723 | 801 773 723 |  | 801 773 723 | 801 773 723 |
+| › 13-04 | Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI |  | 340 000 000 | 340 000 000 |  | 340 000 000 | 340 000 000 |
+| + |  | Consommation |  | 622 869 476 | 622 869 476 |  | 622 869 476 | 622 869 476 |
+| › 13-05 | Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI |  | 367 323 000 | 367 323 000 |  | 367 323 000 | 367 323 000 |
+| + |  | Consommation |  | 481 905 859 | 481 905 859 |  | 481 905 859 | 481 905 859 |
+| › 13-06 | Autres remboursements et dégrèvements liés à la gestion des produits de l’Etat | Prévision LFI |  | 2 072 931 000 | 2 072 931 000 |  | 2 072 931 000 | 2 072 931 000 |
+| + |  | Consommation |  | 1 643 272 258 | 1 643 272 258 |  | 1 643 272 258 | 1 643 272 258 |
 <!-- /tableau -->
 
 <!-- p. 28 -->

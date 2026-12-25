@@ -2616,21 +2616,21 @@ L’ENSTA Bretagne achève l’année 2017 avec un résultat net comptable bén�
 
 Avertissement
 
-<!-- tableau id=p075-t184 pages=75 unite="(en milliers d’euros)" -->
+<!-- tableau id=p075-t184 pages=75 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonction soutien | 6 110 | 3 141 | 3 141 | 0 | 0 | 4 075 | 2 626 | 13 326 | 11 877 |
-| + | 5 958 | 3 067 | 2 912 | 0 | 0 | 5 122 | 1 411 | 14 147 | 10 281 |
-| Formation | 4 052 | 1 013 | 1 013 | 0 | 0 | 66 | 66 | 5 131 | 5 131 |
-| + | 3 879 | 843 | 799 | 0 | 0 | 68 | 54 | 4 790 | 4 732 |
-| recherche | 4 160 | 1 150 | 1 150 | 0 | 0 | 1 502 | 1 502 | 6 812 | 6 812 |
-| + | 4 018 | 993 | 949 | 0 | 0 | 1 960 | 1 662 | 6 971 | 6 629 |
-| vie étudiante | 0 | 628 | 628 | 0 | 0 | 0 | 0 | 628 | 628 |
-| + | 0 | 605 | 601 | 0 | 0 | 0 | 0 | 605 | 601 |
-| Budget initial 2017 | 14 322 | 5 932 | 5 932 | 0 | 0 | 5 643 | 4 194 | 25 897 | 24 448 |
-| Compte financier 2017 (1) | 13 855 | 5 508 | 5 261 | 0 | 0 | 7 150 | 3 127 | 26 513 | 22 243 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fonction soutien | Budget initial 2017 | 6 110 | 3 141 | 3 141 | 0 | 0 | 4 075 | 2 626 | 13 326 | 11 877 |
+| + | Compte de résultat 2017 (1) | 5 958 | 3 067 | 2 912 | 0 | 0 | 5 122 | 1 411 | 14 147 | 10 281 |
+| Formation | Budget initial 2017 | 4 052 | 1 013 | 1 013 | 0 | 0 | 66 | 66 | 5 131 | 5 131 |
+| + | Compte de résultat 2017 (1) | 3 879 | 843 | 799 | 0 | 0 | 68 | 54 | 4 790 | 4 732 |
+| recherche | Budget initial 2017 | 4 160 | 1 150 | 1 150 | 0 | 0 | 1 502 | 1 502 | 6 812 | 6 812 |
+| + | Compte de résultat 2017 (1) | 4 018 | 993 | 949 | 0 | 0 | 1 960 | 1 662 | 6 971 | 6 629 |
+| vie étudiante | Budget initial 2017 | 0 | 628 | 628 | 0 | 0 | 0 | 0 | 628 | 628 |
+| + | Compte de résultat 2017 (1) | 0 | 605 | 601 | 0 | 0 | 0 | 0 | 605 | 601 |
+| Budget initial 2017 |  | 14 322 | 5 932 | 5 932 | 0 | 0 | 5 643 | 4 194 | 25 897 | 24 448 |
+| Compte financier 2017 (1) |  | 13 855 | 5 508 | 5 261 | 0 | 0 | 7 150 | 3 127 | 26 513 | 22 243 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -2840,21 +2840,21 @@ La situation financière de l’École permet de poursuivre la réalisation du p
 
 Avertissement
 
-<!-- tableau id=p080-t264 pages=80 unite="(en milliers d’euros)" -->
+<!-- tableau id=p080-t264 pages=80 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| enseignement | 5 417 | 1 859 | 1 766 | 0 | 0 | 723 | 650 | 7 999 | 7 833 |
-| + | 4 645 | 2 268 | 2 112 | 0 | 0 | 824 | 639 | 7 737 | 7 396 |
-| recherche | 5 231 | 1 795 | 1 705 | 0 | 0 | 1 278 | 1 151 | 8 304 | 8 087 |
-| + | 4 411 | 1 966 | 1 875 | 0 | 0 | 1 156 | 557 | 7 533 | 6 843 |
-| support | 4 196 | 1 440 | 1 368 | 0 | 0 | 1 099 | 989 | 6 735 | 6 553 |
-| + | 3 538 | 1 746 | 1 723 | 0 | 0 | 833 | 616 | 6 117 | 5 877 |
-| vie étudiante | 1 079 | 371 | 352 | 0 | 0 | 0 | 0 | 1 450 | 1 431 |
-| + | 868 | 529 | 513 | 0 | 0 | 0 | 0 | 1 397 | 1 381 |
-| Budget initial 2017 | 15 923 | 5 465 | 5 191 | 0 | 0 | 3 100 | 2 790 | 24 488 | 23 904 |
-| Compte financier 2017 (1) | 13 462 | 6 509 | 6 223 | 0 | 0 | 2 813 | 1 812 | 22 784 | 21 497 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| enseignement | Budget initial 2017 | 5 417 | 1 859 | 1 766 | 0 | 0 | 723 | 650 | 7 999 | 7 833 |
+| + | Compte de résultat 2017 (1) | 4 645 | 2 268 | 2 112 | 0 | 0 | 824 | 639 | 7 737 | 7 396 |
+| recherche | Budget initial 2017 | 5 231 | 1 795 | 1 705 | 0 | 0 | 1 278 | 1 151 | 8 304 | 8 087 |
+| + | Compte de résultat 2017 (1) | 4 411 | 1 966 | 1 875 | 0 | 0 | 1 156 | 557 | 7 533 | 6 843 |
+| support | Budget initial 2017 | 4 196 | 1 440 | 1 368 | 0 | 0 | 1 099 | 989 | 6 735 | 6 553 |
+| + | Compte de résultat 2017 (1) | 3 538 | 1 746 | 1 723 | 0 | 0 | 833 | 616 | 6 117 | 5 877 |
+| vie étudiante | Budget initial 2017 | 1 079 | 371 | 352 | 0 | 0 | 0 | 0 | 1 450 | 1 431 |
+| + | Compte de résultat 2017 (1) | 868 | 529 | 513 | 0 | 0 | 0 | 0 | 1 397 | 1 381 |
+| Budget initial 2017 |  | 15 923 | 5 465 | 5 191 | 0 | 0 | 3 100 | 2 790 | 24 488 | 23 904 |
+| Compte financier 2017 (1) |  | 13 462 | 6 509 | 6 223 | 0 | 0 | 2 813 | 1 812 | 22 784 | 21 497 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -3037,21 +3037,21 @@ Les dépenses d’investissement sont supérieures (+ 1,8 M€) aux prévisions 
 
 Avertissement
 
-<!-- tableau id=p084-t390 pages=84 unite="(en milliers d’euros)" -->
+<!-- tableau id=p084-t390 pages=84 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| enseignement | 12 655 | 1 530 | 2 100 | 0 | 0 | 14 700 | 2 200 | 28 885 | 16 955 |
-| + | 3 088 | 1 319 | 1 297 | 0 | 0 | 197 | 163 | 4 604 | 4 548 |
-| recherche | 9 481 | 2 060 | 5 425 | 0 | 0 | 2 120 | 4 190 | 13 661 | 19 096 |
-| + | 6 551 | 2 733 | 2 732 | 0 | 0 | 2 705 | 2 333 | 11 989 | 11 616 |
-| soutien | 9 305 | 7 790 | 5 305 | 0 | 0 | 3 050 | 2 746 | 20 145 | 17 356 |
-| + | 20 371 | 14 281 | 12 841 | 0 | 0 | 3 810 | 8 879 | 38 462 | 42 091 |
-| vie étudiante | 640 | 3 010 | 4 047 | 0 | 0 | 60 | 60 | 3 710 | 4 747 |
-| + | 1 288 | 933 | 673 | 0 | 0 | 0 | 0 | 2 221 | 1 961 |
-| Budget initial 2017 | 32 081 | 14 390 | 16 877 | 0 | 0 | 19 930 | 9 196 | 66 401 | 58 154 |
-| Compte financier 2017 (1) | 31 298 | 19 266 | 17 543 | 0 | 0 | 6 712 | 11 375 | 57 276 | 60 216 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| enseignement | Budget initial 2017 | 12 655 | 1 530 | 2 100 | 0 | 0 | 14 700 | 2 200 | 28 885 | 16 955 |
+| + | Compte de résultat 2017 (1) | 3 088 | 1 319 | 1 297 | 0 | 0 | 197 | 163 | 4 604 | 4 548 |
+| recherche | Budget initial 2017 | 9 481 | 2 060 | 5 425 | 0 | 0 | 2 120 | 4 190 | 13 661 | 19 096 |
+| + | Compte de résultat 2017 (1) | 6 551 | 2 733 | 2 732 | 0 | 0 | 2 705 | 2 333 | 11 989 | 11 616 |
+| soutien | Budget initial 2017 | 9 305 | 7 790 | 5 305 | 0 | 0 | 3 050 | 2 746 | 20 145 | 17 356 |
+| + | Compte de résultat 2017 (1) | 20 371 | 14 281 | 12 841 | 0 | 0 | 3 810 | 8 879 | 38 462 | 42 091 |
+| vie étudiante | Budget initial 2017 | 640 | 3 010 | 4 047 | 0 | 0 | 60 | 60 | 3 710 | 4 747 |
+| + | Compte de résultat 2017 (1) | 1 288 | 933 | 673 | 0 | 0 | 0 | 0 | 2 221 | 1 961 |
+| Budget initial 2017 |  | 32 081 | 14 390 | 16 877 | 0 | 0 | 19 930 | 9 196 | 66 401 | 58 154 |
+| Compte financier 2017 (1) |  | 31 298 | 19 266 | 17 543 | 0 | 0 | 6 712 | 11 375 | 57 276 | 60 216 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -3514,21 +3514,21 @@ La capacité d’autofinancement s’améliore à 8,1 M€ (versus 2,1 M€ en B
 
 Avertissement
 
-<!-- tableau id=p094-t184 pages=94 unite="(en milliers d’euros)" -->
+<!-- tableau id=p094-t184 pages=94 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| enseignement | 32 189 | 2 756 | 2 756 | 0 | 0 | 16 787 | 14 977 | 51 732 | 49 922 |
-| + | 29 897 | 4 161 | 3 630 | 0 | 0 | 5 864 | 2 741 | 39 922 | 36 268 |
-| recherche | 22 635 | 5 055 | 4 492 | 0 | 0 | 7 287 | 5 369 | 34 977 | 32 496 |
-| + | 21 023 | 5 214 | 4 965 | 0 | 0 | 10 779 | 6 926 | 37 016 | 32 914 |
-| soutien | 12 297 | 20 285 | 20 640 | 0 | 0 | 36 640 | 11 605 | 69 222 | 44 542 |
-| + | 11 572 | 16 295 | 15 984 | 0 | 0 | 35 570 | 4 586 | 63 437 | 32 142 |
-| vie étudiante | 25 930 | 6 545 | 6 545 | 0 | 0 | 276 | 276 | 32 751 | 32 751 |
-| + | 24 531 | 6 119 | 6 083 | 0 | 0 | 1 410 | 1 268 | 32 060 | 31 882 |
-| Budget initial 2017 | 93 051 | 34 641 | 34 433 | 0 | 0 | 60 990 | 32 227 | 188 682 | 159 711 |
-| Compte financier 2017 (1) | 87 023 | 31 789 | 30 662 | 0 | 0 | 53 623 | 15 521 | 172 435 | 133 206 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| enseignement | Budget initial 2017 | 32 189 | 2 756 | 2 756 | 0 | 0 | 16 787 | 14 977 | 51 732 | 49 922 |
+| + | Compte de résultat 2017 (1) | 29 897 | 4 161 | 3 630 | 0 | 0 | 5 864 | 2 741 | 39 922 | 36 268 |
+| recherche | Budget initial 2017 | 22 635 | 5 055 | 4 492 | 0 | 0 | 7 287 | 5 369 | 34 977 | 32 496 |
+| + | Compte de résultat 2017 (1) | 21 023 | 5 214 | 4 965 | 0 | 0 | 10 779 | 6 926 | 37 016 | 32 914 |
+| soutien | Budget initial 2017 | 12 297 | 20 285 | 20 640 | 0 | 0 | 36 640 | 11 605 | 69 222 | 44 542 |
+| + | Compte de résultat 2017 (1) | 11 572 | 16 295 | 15 984 | 0 | 0 | 35 570 | 4 586 | 63 437 | 32 142 |
+| vie étudiante | Budget initial 2017 | 25 930 | 6 545 | 6 545 | 0 | 0 | 276 | 276 | 32 751 | 32 751 |
+| + | Compte de résultat 2017 (1) | 24 531 | 6 119 | 6 083 | 0 | 0 | 1 410 | 1 268 | 32 060 | 31 882 |
+| Budget initial 2017 |  | 93 051 | 34 641 | 34 433 | 0 | 0 | 60 990 | 32 227 | 188 682 | 159 711 |
+| Compte financier 2017 (1) |  | 87 023 | 31 789 | 30 662 | 0 | 0 | 53 623 | 15 521 | 172 435 | 133 206 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

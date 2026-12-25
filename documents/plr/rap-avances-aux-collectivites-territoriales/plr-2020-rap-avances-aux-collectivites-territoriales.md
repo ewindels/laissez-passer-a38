@@ -444,25 +444,24 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p019-t272 pages=19 -->
+<!-- tableau id=p019-t272 pages=19 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| + |  |  | 0 |  |  | 0 |
-| 02 – Avances de l'article 14 de la loi n° 46- |  |  | 0 |  |  | 0 |
-| › 2921 du 23 décembre 1946 et de l'article |  |  | 0 |  |  | 0 |
-| › L. 2237-2 du code général des collectivités territoriales |  |  |  |  |  |  |
-| 03 – Avances de l'article 34 de la loi n° 53- |  |  | 0 |  |  | 0 |
-| › 1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires) |  |  | 0 |  |  | 0 |
-| 04 – Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 0 | 6 000 000 | 6 000 000 | 0 | 6 000 000 | 6 000 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
-| Total des crédits ouverts | 0 | 6 000 000 | 6 000 000 | 0 | 6 000 000 | 6 000 000 |
-| Total des crédits consommés | 0 | 0 | 0 | 0 | 0 | 0 |
-| Crédits ouverts - crédits consommés |  | \+6 000 000 | \+6 000 000 |  | \+6 000 000 | \+6 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | Prévision LFI |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 02 – Avances de l'article 14 de la loi n° 46- | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 2921 du 23 décembre 1946 et de l'article L. 2237-2 du code général des collectivités territoriales | Prévision LFI |  |  | 0 |  |  | 0 |
+| 03 – Avances de l'article 34 de la loi n° 53- | Prévision LFI |  |  | 0 |  |  | 0 |
+| › 1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires) | Prévision LFI |  |  | 0 |  |  | 0 |
+| 04 – Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 | 6 000 000 | 6 000 000 | 0 | 6 000 000 | 6 000 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
+| Total des crédits ouverts | Prévision LFI | 0 | 6 000 000 | 6 000 000 | 0 | 6 000 000 | 6 000 000 |
+| Total des crédits consommés |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Crédits ouverts - crédits consommés | Prévision LFI |  | \+6 000 000 | \+6 000 000 |  | \+6 000 000 | \+6 000 000 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -847,7 +846,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | + |  | 1 015 280 952 | 1 015 280 952 |  | 1 015 280 952 | 1 015 280 952 |
 | 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  | 1 024 220 383 | 1 024 220 383 |  | 1 024 220 383 | 1 024 220 383 |
 | + |  | 993 809 052 | 993 809 052 |  | 993 809 052 | 993 809 052 |
-| Total des crédits prévus en LFI * | 0 | 112 989 601 014 | 112 989 601 01 4 | 0 | 112 989 601 014 | 112 989 601 014 |
+| Total des crédits prévus en LFI * | 0 | 112 989 601 014 | 112 989 601 01 | 0 | 112 989 601 014 | 112 989 601 014 |
+| + |  |  | 4 |  |  |  |
 | Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
 | Total des crédits ouverts | 0 | 112 989 601 014 | 112 989 601 014 | 0 | 112 989 601 014 | 112 989 601 014 |
 | Total des crédits consommés | 0 | 108 185 557 174 | 108 185 557 174 | 0 | 108 185 461 503 | 108 185 461 503 |

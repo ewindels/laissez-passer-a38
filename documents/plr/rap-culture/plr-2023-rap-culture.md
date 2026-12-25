@@ -2225,68 +2225,68 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p063-t439 pages=63-64 -->
+<!-- tableau id=p063-t439 pages=63-64 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| CAPA - Cité de l'architecture et du patrimoine | 9 | 125 | 2 | 2 | 0 | 0 |
-| + | 12 | 130 | 3 | 0 | 0 | 0 |
-| + | 0 | 125 | 0 | 0 | 0 | 0 |
-| CMN - Centre des monuments nationaux | 0 | 1 470 | 28 | 19 | 42 | 0 |
-| + | 0 | 1 475 | 32 | 0 | 23 | 0 |
-| + | 0 | 1 472 | 36 | 28 | 0 | 0 |
-| CNAC-GP - Centre national d'art et de culture - Georges Pompidou | 0 | 1 008 | 38 | 1 | 6 | 0 |
-| + | 0 | 1 009 | 65 | 0 | 0 | 0 |
-| + | 0 | 986 | 56 | 11 | 0 | 0 |
-| EPMQB - Etablissement public du musée du quai Branly | 0 | 244 | 1 | 0 | 0 | 0 |
-| + | 0 | 250 | 0 | 0 | 0 | 0 |
-| + | 0 | 243 | 0 | 0 | 0 | 0 |
-| EPV - Etablissement public du musée et du domaine national de Versailles | 0 | 939 | 62 | 31 | 0 | 0 |
-| + | 0 | 951 | 71 | 0 | 33 | 0 |
-| + | 0 | 948 | 78 | 0 | 35 | 0 |
-| EPRNDP - Etablissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris | 1 | 33 | 2 | 0 | 0 | 0 |
-| + | 1 | 39 | 0 | 0 | 0 | 0 |
-| + | 1 | 34 | 3 | 0 | 0 | 0 |
-| EPMSM - Etablissement public du Mont- | 0 | 11 | 9 | 0 | 1 | 0 |
-| › Saint-Michel | 0 | 4 | 2 | 0 | 0 | 7 |
-| + | 0 | 14 | 2 | 0 | 0 | 11 |
-| Etablissement public du château de | 136 | 7 | 3 | 0 | 3 | 0 |
-| › Fontainebleau | 137 | 6 | 0 | 0 | 0 | 0 |
-| + | 137 | 8 | 3 | 3 | 0 | 0 |
-| INRAP - Institut national de recherches archéologiques préventives | 0 | 2 035 | 44 | 0 | 0 | 0 |
-| + | 0 | 2 020 | 0 | 0 | 0 | 0 |
-| + | 0 | 2 020 | 60 | 0 | 0 | 0 |
-| Musée des arts décoratifs | 0 | 263 | 31 | 0 | 7 | 0 |
-| + | 0 | 263 | 0 | 0 | 0 | 0 |
-| + | 0 | 263 | 0 | 0 | 0 | 0 |
-| MuCEM - Musée des civilisations de l'Europe et de la Méditerranée | 60 | 60 | 18 | 14 | 4 | 0 |
-| + | 59 | 61 | 20 | 0 | 0 | 0 |
-| + | 58 | 62 | 16 | 16 | 0 | 2 |
-| Musée d'Orsay et musée de l'Orangerie | 10 | 634 | 19 | 0 | 12 | 0 |
-| + | 9 | 666 | 25 | 0 | 13 | 0 |
-| + | 9 | 638 | 37 | 0 | 15 | 0 |
-| Musée du Louvre | 0 | 1 932 | 44 | 0 | 20 | 0 |
-| + | 0 | 1 984 | 40 | 0 | 18 | 0 |
-| + | 0 | 1 951 | 40 | 0 | 13 | 0 |
-| Musée Guimet | 114 | 48 | 1 | 1 | 3 | 0 |
-| + | 116 | 47 | 2 | 0 | 2 | 0 |
-| + | 112 | 48 | 3 | 3 | 0 | 0 |
-| Musée Henner-Moreau | 31 | 7 | 1 | 0 | 1 | 0 |
-| + | 31 | 4 | 1 | 0 | 1 | 0 |
-| + | 31 | 7 | 1 | 0 | 0 | 0 |
-| Musée Picasso | 75 | 43 | 22 | 4 | 11 | 0 |
-| + | 75 | 43 | 21 | 0 | 13 | 0 |
-| + | 75 | 43 | 20 | 3 | 8 | 0 |
-| Rmn-GP - Réunion des musées nationaux - | 17 | 799 | 74 | 0 | 0 | 0 |
-| › Grand Palais | 18 | 890 | 61 | 0 | 46 | 0 |
-| + | 14 | 832 | 92 | 36 | 0 | 0 |
-| EPPD - Etablissement public du palais de la porte Dorée | 28 | 75 | 0 | 0 | 0 | 0 |
-| + | 25 | 72 | 4 | 0 | 4 | 0 |
-| + | 24 | 75 | 3 | 0 | 0 | 0 |
-| Total | 481 | 9 733 | 399 | 72 | 110 | 0 |
-| + | 483 | 9 914 | 347 | 0 | 153 | 7 |
-| + | 460 | 9 769 | 450 | 100 | 71 | 13 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CAPA - Cité de l'architecture et du patrimoine | Réalisation 2022 | 9 | 125 | 2 | 2 | 0 | 0 |
+| + | Prévision 2023 | 12 | 130 | 3 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 125 | 0 | 0 | 0 | 0 |
+| CMN - Centre des monuments nationaux | Réalisation 2022 | 0 | 1 470 | 28 | 19 | 42 | 0 |
+| + | Prévision 2023 | 0 | 1 475 | 32 | 0 | 23 | 0 |
+| + | Réalisation 2023 | 0 | 1 472 | 36 | 28 | 0 | 0 |
+| CNAC-GP - Centre national d'art et de culture - Georges Pompidou | Réalisation 2022 | 0 | 1 008 | 38 | 1 | 6 | 0 |
+| + | Prévision 2023 | 0 | 1 009 | 65 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 986 | 56 | 11 | 0 | 0 |
+| EPMQB - Etablissement public du musée du quai Branly | Réalisation 2022 | 0 | 244 | 1 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 250 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 243 | 0 | 0 | 0 | 0 |
+| EPV - Etablissement public du musée et du domaine national de Versailles | Réalisation 2022 | 0 | 939 | 62 | 31 | 0 | 0 |
+| + | Prévision 2023 | 0 | 951 | 71 | 0 | 33 | 0 |
+| + | Réalisation 2023 | 0 | 948 | 78 | 0 | 35 | 0 |
+| EPRNDP - Etablissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris | Réalisation 2022 | 1 | 33 | 2 | 0 | 0 | 0 |
+| + | Prévision 2023 | 1 | 39 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 1 | 34 | 3 | 0 | 0 | 0 |
+| EPMSM - Etablissement public du Mont-Saint-Michel | Réalisation 2022 | 0 | 11 | 9 | 0 | 1 | 0 |
+| + | Prévision 2023 | 0 | 4 | 2 | 0 | 0 | 7 |
+| + | Réalisation 2023 | 0 | 14 | 2 | 0 | 0 | 11 |
+| Etablissement public du château de Fontainebleau | Réalisation 2022 | 136 | 7 | 3 | 0 | 3 | 0 |
+| + | Prévision 2023 | 137 | 6 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 137 | 8 | 3 | 3 | 0 | 0 |
+| INRAP - Institut national de recherches archéologiques préventives | Réalisation 2022 | 0 | 2 035 | 44 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 2 020 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 2 020 | 60 | 0 | 0 | 0 |
+| Musée des arts décoratifs | Réalisation 2022 | 0 | 263 | 31 | 0 | 7 | 0 |
+| + | Prévision 2023 | 0 | 263 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 263 | 0 | 0 | 0 | 0 |
+| MuCEM - Musée des civilisations de l'Europe et de la Méditerranée | Réalisation 2022 | 60 | 60 | 18 | 14 | 4 | 0 |
+| + | Prévision 2023 | 59 | 61 | 20 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 58 | 62 | 16 | 16 | 0 | 2 |
+| Musée d'Orsay et musée de l'Orangerie | Réalisation 2022 | 10 | 634 | 19 | 0 | 12 | 0 |
+| + | Prévision 2023 | 9 | 666 | 25 | 0 | 13 | 0 |
+| + | Réalisation 2023 | 9 | 638 | 37 | 0 | 15 | 0 |
+| Musée du Louvre | Réalisation 2022 | 0 | 1 932 | 44 | 0 | 20 | 0 |
+| + | Prévision 2023 | 0 | 1 984 | 40 | 0 | 18 | 0 |
+| + | Réalisation 2023 | 0 | 1 951 | 40 | 0 | 13 | 0 |
+| Musée Guimet | Réalisation 2022 | 114 | 48 | 1 | 1 | 3 | 0 |
+| + | Prévision 2023 | 116 | 47 | 2 | 0 | 2 | 0 |
+| + | Réalisation 2023 | 112 | 48 | 3 | 3 | 0 | 0 |
+| Musée Henner-Moreau | Réalisation 2022 | 31 | 7 | 1 | 0 | 1 | 0 |
+| + | Prévision 2023 | 31 | 4 | 1 | 0 | 1 | 0 |
+| + | Réalisation 2023 | 31 | 7 | 1 | 0 | 0 | 0 |
+| Musée Picasso | Réalisation 2022 | 75 | 43 | 22 | 4 | 11 | 0 |
+| + | Prévision 2023 | 75 | 43 | 21 | 0 | 13 | 0 |
+| + | Réalisation 2023 | 75 | 43 | 20 | 3 | 8 | 0 |
+| Rmn-GP - Réunion des musées nationaux - Grand Palais | Réalisation 2022 | 17 | 799 | 74 | 0 | 0 | 0 |
+| + | Prévision 2023 | 18 | 890 | 61 | 0 | 46 | 0 |
+| + | Réalisation 2023 | 14 | 832 | 92 | 36 | 0 | 0 |
+| EPPD - Etablissement public du palais de la porte Dorée | Réalisation 2022 | 28 | 75 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 25 | 72 | 4 | 0 | 4 | 0 |
+| + | Réalisation 2023 | 24 | 75 | 3 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 481 | 9 733 | 399 | 72 | 110 | 0 |
+| + | Prévision 2023 | 483 | 9 914 | 347 | 0 | 153 | 7 |
+| + | Réalisation 2023 | 460 | 9 769 | 450 | 100 | 71 | 13 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->
@@ -8758,59 +8758,59 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p216-t507 pages=216-217 -->
+<!-- tableau id=p216-t507 pages=216-217 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| AFR - Académie de France à Rome | 0 | 46 | 3 | 0 | 0 | 0 |
-| + | 0 | 47 | 0 | 0 | 0 | 0 |
-| + | 0 | 46 | 5 | 0 | 0 | 0 |
-| CND - Centre national de la danse | 0 | 99 | 11 | 3 | 0 | 0 |
-| + | 0 | 99 | 0 | 0 | 0 | 0 |
-| + | 0 | 97 | 11 | 3 | 0 | 0 |
-| EPCMPP - Etablissement public de la Cité de la musique - Philharmonie de Paris | 0 | 488 | 36 | 14 | 0 | 0 |
-| + | 0 | 489 | 0 | 0 | 0 | 0 |
-| + | 0 | 498 | 17 | 13 | 0 | 0 |
-| CNAP - Centre national des arts plastiques | 49 | 21 | 2 | 1 | 1 | 0 |
-| + | 57 | 20 | 0 | 0 | 0 | 0 |
-| + | 56 | 20 | 4 | 2 | 2 | 0 |
-| Comédie Française | 0 | 399 | 57 | 0 | 0 | 0 |
-| + | 0 | 399 | 0 | 0 | 0 | 0 |
-| + | 0 | 386 | 61 | 0 | 0 | 0 |
-| Ensemble intercontemporain | 0 | 43 | 3 | 0 | 0 | 0 |
-| + | 0 | 46 | 0 | 0 | 0 | 0 |
-| + | 0 | 46 | 0 | 0 | 0 | 0 |
-| EPPGHV - Etablissement public du parc et de la grande halle de la Villette | 0 | 206 | 0 | 0 | 0 | 0 |
-| + | 0 | 206 | 0 | 0 | 0 | 0 |
-| + | 0 | 211 | 8 | 0 | 8 | 0 |
-| EPCCSL - Etablissement public Cité de la céramique - Sèvres et Limoges | 184 | 40 | 9 | 0 | 0 | 0 |
-| + | 194 | 45 | 0 | 0 | 0 | 0 |
-| + | 179 | 44 | 10 | 0 | 10 | 0 |
-| Opéra comique | 0 | 90 | 74 | 6 | 0 | 0 |
-| + | 0 | 92 | 0 | 0 | 0 | 0 |
-| + | 0 | 90 | 93 | 9 | 0 | 0 |
-| Opéra national de Paris | 0 | 1 450 | 50 | 48 | 0 | 0 |
-| + | 0 | 1 499 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 452 | 58 | 54 | 4 | 0 |
-| Chaillot – Théâtre national de la Danse | 0 | 135 | 5 | 0 | 0 | 0 |
-| + | 0 | 137 | 0 | 0 | 0 | 0 |
-| + | 0 | 125 | 4 | 3 | 0 | 0 |
-| TNC - Théâtre national de la Colline | 0 | 91 | 37 | 10 | 0 | 0 |
-| + | 0 | 95 | 0 | 0 | 0 | 0 |
-| + | 0 | 90 | 10 | 10 | 0 | 0 |
-| TNO - Théâtre national de l'Odéon | 0 | 126 | 9 | 9 | 0 | 0 |
-| + | 0 | 131 | 0 | 0 | 0 | 0 |
-| + | 0 | 128 | 11 | 11 | 0 | 0 |
-| TNS - Théâtre national de Strasbourg | 0 | 94 | 4 | 4 | 0 | 0 |
-| + | 0 | 97 | 0 | 0 | 0 | 0 |
-| + | 0 | 89 | 4 | 4 | 0 | 0 |
-| Etablissement public du Mobilier National | 322 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 348 | 0 | 0 | 0 | 0 |
-| + | 0 | 337 | 53 | 0 | 0 | 0 |
-| Total | 555 | 3 328 | 300 | 95 | 1 | 0 |
-| + | 251 | 3 750 | 0 | 0 | 0 | 0 |
-| + | 235 | 3 659 | 349 | 109 | 24 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AFR - Académie de France à Rome | Réalisation 2022 | 0 | 46 | 3 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 47 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 46 | 5 | 0 | 0 | 0 |
+| CND - Centre national de la danse | Réalisation 2022 | 0 | 99 | 11 | 3 | 0 | 0 |
+| + | Prévision 2023 | 0 | 99 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 97 | 11 | 3 | 0 | 0 |
+| EPCMPP - Etablissement public de la Cité de la musique - Philharmonie de Paris | Réalisation 2022 | 0 | 488 | 36 | 14 | 0 | 0 |
+| + | Prévision 2023 | 0 | 489 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 498 | 17 | 13 | 0 | 0 |
+| CNAP - Centre national des arts plastiques | Réalisation 2022 | 49 | 21 | 2 | 1 | 1 | 0 |
+| + | Prévision 2023 | 57 | 20 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 56 | 20 | 4 | 2 | 2 | 0 |
+| Comédie Française | Réalisation 2022 | 0 | 399 | 57 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 399 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 386 | 61 | 0 | 0 | 0 |
+| Ensemble intercontemporain | Réalisation 2022 | 0 | 43 | 3 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 46 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 46 | 0 | 0 | 0 | 0 |
+| EPPGHV - Etablissement public du parc et de la grande halle de la Villette | Réalisation 2022 | 0 | 206 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 206 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 211 | 8 | 0 | 8 | 0 |
+| EPCCSL - Etablissement public Cité de la céramique - Sèvres et Limoges | Réalisation 2022 | 184 | 40 | 9 | 0 | 0 | 0 |
+| + | Prévision 2023 | 194 | 45 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 179 | 44 | 10 | 0 | 10 | 0 |
+| Opéra comique | Réalisation 2022 | 0 | 90 | 74 | 6 | 0 | 0 |
+| + | Prévision 2023 | 0 | 92 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 90 | 93 | 9 | 0 | 0 |
+| Opéra national de Paris | Réalisation 2022 | 0 | 1 450 | 50 | 48 | 0 | 0 |
+| + | Prévision 2023 | 0 | 1 499 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 1 452 | 58 | 54 | 4 | 0 |
+| Chaillot – Théâtre national de la Danse | Réalisation 2022 | 0 | 135 | 5 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 137 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 125 | 4 | 3 | 0 | 0 |
+| TNC - Théâtre national de la Colline | Réalisation 2022 | 0 | 91 | 37 | 10 | 0 | 0 |
+| + | Prévision 2023 | 0 | 95 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 90 | 10 | 10 | 0 | 0 |
+| TNO - Théâtre national de l'Odéon | Réalisation 2022 | 0 | 126 | 9 | 9 | 0 | 0 |
+| + | Prévision 2023 | 0 | 131 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 128 | 11 | 11 | 0 | 0 |
+| TNS - Théâtre national de Strasbourg | Réalisation 2022 | 0 | 94 | 4 | 4 | 0 | 0 |
+| + | Prévision 2023 | 0 | 97 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 89 | 4 | 4 | 0 | 0 |
+| Etablissement public du Mobilier National | Réalisation 2022 | 322 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 348 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 337 | 53 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 555 | 3 328 | 300 | 95 | 1 | 0 |
+| + | Prévision 2023 | 251 | 3 750 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 235 | 3 659 | 349 | 109 | 24 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->
@@ -14142,53 +14142,53 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p343-t180 pages=343 -->
+<!-- tableau id=p343-t180 pages=343 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| CNAC - Centre national des arts du cirque | 0 | 37 | 3 | 0 | 0 | 0 |
-| + | 0 | 37 | 3 | 0 | 0 | 0 |
-| + | 0 | 37 | 3 | 0 | 2 | 0 |
-| CNSAD - Conservatoire national supérieur d'art dramatique | 19 | 40 | 4 | 0 | 1 | 0 |
-| + | 18 | 41 | 1 | 0 | 0 | 0 |
-| + | 18 | 41 | 3 | 0 | 0 | 0 |
-| CNSMD Lyon - Conservatoire national supérieur de musique et de danse de | 0 | 206 | 3 | 0 | 0 | 0 |
-| + | 0 | 206 | 1 | 0 | 1 | 0 |
-| › Lyon | 0 | 203 | 3 | 0 | 3 | 0 |
-| CNSMD Paris - Conservatoire national supérieur de musique et de danse de | 84 | 349 | 6 | 0 | 6 | 0 |
-| + | 93 | 349 | 9 | 1 | 8 | 0 |
-| › Paris | 93 | 349 | 7 | 0 | 7 | 0 |
-| Ecole du Louvre | 49 | 32 | 8 | 4 | 4 | 0 |
-| + | 54 | 32 | 8 | 0 | 4 | 0 |
-| + | 54 | 32 | 7 | 4 | 0 | 0 |
-| Ecoles d'architecture - Ecoles nationales supérieures d'architecture | 1 812 | 805 | 0 | 0 | 0 | 0 |
-| + | 1 894 | 785 | 0 | 0 | 0 | 0 |
-| + | 1 814 | 746 | 66 | 16 | 0 | 0 |
-| Ecoles d'art en Région | 254 | 100 | 3 | 1 | 0 | 0 |
-| + | 265 | 102 | 0 | 0 | 0 | 0 |
-| + | 260 | 102 | 3 | 0 | 0 | 0 |
-| ENSAD - Ecole nationale supérieure des arts décoratifs | 61 | 145 | 11 | 0 | 0 | 0 |
-| + | 65 | 152 | 9 | 0 | 0 | 0 |
-| + | 61 | 148 | 16 | 0 | 0 | 0 |
-| ENSBA - Ecole nationale supérieure des beaux-arts | 89 | 106 | 4 | 0 | 0 | 0 |
-| + | 99 | 111 | 3 | 0 | 2 | 0 |
-| + | 96 | 104 | 5 | 1 | 0 | 0 |
-| ENSCI - Ecole nationale supérieure de création industrielle | 0 | 64 | 3 | 0 | 0 | 0 |
-| + | 0 | 68 | 4 | 0 | 0 | 0 |
-| + | 0 | 67 | 3 | 0 | 0 | 0 |
-| ENSMIS - Ecole nationale supérieure des métiers de l'image et du son | 0 | 62 | 2 | 0 | 0 | 0 |
-| + | 0 | 62 | 0 | 0 | 0 | 0 |
-| + | 0 | 60 | 3 | 0 | 2 | 0 |
-| INP - Institut national du patrimoine | 1 | 65 | 2 | 0 | 1 | 0 |
-| + | 0 | 67 | 0 | 0 | 0 | 0 |
-| + | 0 | 71 | 3 | 0 | 1 | 0 |
-| Universcience | 0 | 983 | 15 | 0 | 0 | 0 |
-| + | 0 | 1 034 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 013 | 17 | 0 | 0 | 0 |
-| Total | 2 370 | 2 994 | 64 | 5 | 12 | 0 |
-| + | 2 488 | 3 046 | 38 | 1 | 15 | 0 |
-| + | 2 396 | 2 973 | 139 | 21 | 15 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CNAC - Centre national des arts du cirque | Réalisation 2022 | 0 | 37 | 3 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 37 | 3 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 37 | 3 | 0 | 2 | 0 |
+| CNSAD - Conservatoire national supérieur d'art dramatique | Réalisation 2022 | 19 | 40 | 4 | 0 | 1 | 0 |
+| + | Prévision 2023 | 18 | 41 | 1 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 18 | 41 | 3 | 0 | 0 | 0 |
+| CNSMD Lyon - Conservatoire national supérieur de musique et de danse de Lyon | Réalisation 2022 | 0 | 206 | 3 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 206 | 1 | 0 | 1 | 0 |
+| + | Réalisation 2023 | 0 | 203 | 3 | 0 | 3 | 0 |
+| CNSMD Paris - Conservatoire national supérieur de musique et de danse de Paris | Réalisation 2022 | 84 | 349 | 6 | 0 | 6 | 0 |
+| + | Prévision 2023 | 93 | 349 | 9 | 1 | 8 | 0 |
+| + | Réalisation 2023 | 93 | 349 | 7 | 0 | 7 | 0 |
+| Ecole du Louvre | Réalisation 2022 | 49 | 32 | 8 | 4 | 4 | 0 |
+| + | Prévision 2023 | 54 | 32 | 8 | 0 | 4 | 0 |
+| + | Réalisation 2023 | 54 | 32 | 7 | 4 | 0 | 0 |
+| Ecoles d'architecture - Ecoles nationales supérieures d'architecture | Réalisation 2022 | 1 812 | 805 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 1 894 | 785 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 1 814 | 746 | 66 | 16 | 0 | 0 |
+| Ecoles d'art en Région | Réalisation 2022 | 254 | 100 | 3 | 1 | 0 | 0 |
+| + | Prévision 2023 | 265 | 102 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 260 | 102 | 3 | 0 | 0 | 0 |
+| ENSAD - Ecole nationale supérieure des arts décoratifs | Réalisation 2022 | 61 | 145 | 11 | 0 | 0 | 0 |
+| + | Prévision 2023 | 65 | 152 | 9 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 61 | 148 | 16 | 0 | 0 | 0 |
+| ENSBA - Ecole nationale supérieure des beaux-arts | Réalisation 2022 | 89 | 106 | 4 | 0 | 0 | 0 |
+| + | Prévision 2023 | 99 | 111 | 3 | 0 | 2 | 0 |
+| + | Réalisation 2023 | 96 | 104 | 5 | 1 | 0 | 0 |
+| ENSCI - Ecole nationale supérieure de création industrielle | Réalisation 2022 | 0 | 64 | 3 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 68 | 4 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 67 | 3 | 0 | 0 | 0 |
+| ENSMIS - Ecole nationale supérieure des métiers de l'image et du son | Réalisation 2022 | 0 | 62 | 2 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 62 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 60 | 3 | 0 | 2 | 0 |
+| INP - Institut national du patrimoine | Réalisation 2022 | 1 | 65 | 2 | 0 | 1 | 0 |
+| + | Prévision 2023 | 0 | 67 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 71 | 3 | 0 | 1 | 0 |
+| Universcience | Réalisation 2022 | 0 | 983 | 15 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 1 034 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 1 013 | 17 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 2 370 | 2 994 | 64 | 5 | 12 | 0 |
+| + | Prévision 2023 | 2 488 | 3 046 | 38 | 1 | 15 | 0 |
+| + | Réalisation 2023 | 2 396 | 2 973 | 139 | 21 | 15 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->
@@ -18726,17 +18726,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p445-t587 pages=445 -->
+<!-- tableau id=p445-t587 pages=445 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| OPPIC - Opérateur du patrimoine et des projets immobiliers de la Culture | 0 | 120 | 1 | 0 | 0 | 0 |
-| + | 0 | 125 | 4 | 0 | 4 | 0 |
-| + | 0 | 123 | 2 | 2 | 0 | 0 |
-| Total | 0 | 120 | 1 | 0 | 0 | 0 |
-| + | 0 | 125 | 4 | 0 | 4 | 0 |
-| + | 0 | 123 | 2 | 2 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OPPIC - Opérateur du patrimoine et des projets immobiliers de la Culture | Réalisation 2022 | 0 | 120 | 1 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 125 | 4 | 0 | 4 | 0 |
+| + | Réalisation 2023 | 0 | 123 | 2 | 2 | 0 | 0 |
+| Total | Réalisation 2022 | 0 | 120 | 1 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 125 | 4 | 0 | 4 | 0 |
+| + | Réalisation 2023 | 0 | 123 | 2 | 2 | 0 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->

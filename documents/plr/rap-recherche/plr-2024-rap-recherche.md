@@ -4693,32 +4693,32 @@ Par ailleurs, des écarts peuvent apparaître entre le montant total des dotatio
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p121-t631 pages=121-122 -->
+<!-- tableau id=p121-t631 pages=121-122 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Universités et assimilés | 306 | 138 490 | 27 059 | 216 | 593 | 0 |
-| + | 247 | 145 264 | 26 939 | 203 | 574 | 0 |
-| + | 314 | 139 375 | 29 281 | 356 | 808 | 0 |
-| Ecoles et formations d'ingénieurs | 735 | 9 220 | 3 176 | 11 | 52 | 0 |
-| + | 741 | 9 959 | 3 053 | 11 | 47 | 0 |
-| + | 740 | 9 575 | 3 346 | 13 | 70 | 0 |
-| Autres opérateurs d'enseignement supérieur et de recherche | 2 780 | 10 256 | 3 542 | 1 | 85 | 0 |
-| + | 2 806 | 11 122 | 3 119 | 17 | 81 | 0 |
-| + | 2 723 | 10 629 | 3 535 | 2 | 101 | 0 |
-| Opérateurs de soutien à l'enseignement supérieur et à la recherche | 601 | 201 | 231 | 0 | 2 | 0 |
-| + | 603 | 217 | 148 | 0 | 3 | 0 |
-| + | 573 | 203 | 216 | 0 | 13 | 0 |
-| EPAURIF - Etablissement public d'aménagement universitaire de la région | 0 | 68 | 14 | 0 | 1 | 1 |
-| + | 0 | 69 | 13 | 0 | 0 | 1 |
-| › Ile-de-France | 0 | 63 | 13 | 0 | 0 | 1 |
-| Communautés d'universités et d'établissements | 73 | 293 | 1 101 | 0 | 15 | 0 |
-| + | 87 | 978 | 461 | 0 | 14 | 0 |
-| + | 62 | 272 | 956 | 0 | 16 | 0 |
-| Total | 4 495 | 158 528 | 35 123 | 228 | 748 | 1 |
-| + | 4 484 | 167 609 | 33 733 | 231 | 719 | 1 |
-| + | 4 412 | 160 117 | 37 347 | 371 | 1 008 | 1 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Universités et assimilés | Réalisation 2023 | 306 | 138 490 | 27 059 | 216 | 593 | 0 |
+| + | Prévision 2024 | 247 | 145 264 | 26 939 | 203 | 574 | 0 |
+| + | Réalisation 2024 | 314 | 139 375 | 29 281 | 356 | 808 | 0 |
+| Ecoles et formations d'ingénieurs | Réalisation 2023 | 735 | 9 220 | 3 176 | 11 | 52 | 0 |
+| + | Prévision 2024 | 741 | 9 959 | 3 053 | 11 | 47 | 0 |
+| + | Réalisation 2024 | 740 | 9 575 | 3 346 | 13 | 70 | 0 |
+| Autres opérateurs d'enseignement supérieur et de recherche | Réalisation 2023 | 2 780 | 10 256 | 3 542 | 1 | 85 | 0 |
+| + | Prévision 2024 | 2 806 | 11 122 | 3 119 | 17 | 81 | 0 |
+| + | Réalisation 2024 | 2 723 | 10 629 | 3 535 | 2 | 101 | 0 |
+| Opérateurs de soutien à l'enseignement supérieur et à la recherche | Réalisation 2023 | 601 | 201 | 231 | 0 | 2 | 0 |
+| + | Prévision 2024 | 603 | 217 | 148 | 0 | 3 | 0 |
+| + | Réalisation 2024 | 573 | 203 | 216 | 0 | 13 | 0 |
+| EPAURIF - Etablissement public d'aménagement universitaire de la région Ile-de-France | Réalisation 2023 | 0 | 68 | 14 | 0 | 1 | 1 |
+| + | Prévision 2024 | 0 | 69 | 13 | 0 | 0 | 1 |
+| + | Réalisation 2024 | 0 | 63 | 13 | 0 | 0 | 1 |
+| Communautés d'universités et d'établissements | Réalisation 2023 | 73 | 293 | 1 101 | 0 | 15 | 0 |
+| + | Prévision 2024 | 87 | 978 | 461 | 0 | 14 | 0 |
+| + | Réalisation 2024 | 62 | 272 | 956 | 0 | 16 | 0 |
+| Total | Réalisation 2023 | 4 495 | 158 528 | 35 123 | 228 | 748 | 1 |
+| + | Prévision 2024 | 4 484 | 167 609 | 33 733 | 231 | 719 | 1 |
+| + | Réalisation 2024 | 4 412 | 160 117 | 37 347 | 371 | 1 008 | 1 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024 L’année 2024 marque la deuxième année du changement de méthodologie opéré en 2023 au niveau des sources de données d’exécution relatives aux emplois rémunérés par les opérateurs du programme. Il est ainsi rappelé, que pour les établissements ayant accédé aux responsabilités et compétences élargies (RCE), la source de données reste identique aux années précédentes : les données sont extraites de l’infocentre OREMS (Outil de Restitution des Emplois et de la Masse Salariale) alimenté à partir des données de paye à façon DGFIP. En revanche, pour les établissements n’ayant pas accédé aux responsabilités et compétences élargies (non RCE), les données sont exclusivement issues des remontées d’une enquête compte tenu des erreurs d’imputation entre les plafonds constatées dans l’infocentre IndiaLolf. Pour l’année 2024, 197 464 ETPT ont été rémunérés par les opérateurs :
 <!-- /tableau -->
@@ -8514,17 +8514,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p218-t175 pages=218 -->
+<!-- tableau id=p218-t175 pages=218 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Réseau des œuvres universitaires et scolaires | 0 | 12 379 | 120 | 0 | 120 | 0 |
-| + | 0 | 12 833 | 241 | 0 | 241 | 0 |
-| + | 0 | 12 513 | 126 | 0 | 126 | 3 |
-| Total | 0 | 12 379 | 120 | 0 | 120 | 0 |
-| + | 0 | 12 833 | 241 | 0 | 241 | 0 |
-| + | 0 | 12 513 | 126 | 0 | 126 | 3 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Réseau des œuvres universitaires et scolaires | Réalisation 2023 | 0 | 12 379 | 120 | 0 | 120 | 0 |
+| + | Prévision 2024 | 0 | 12 833 | 241 | 0 | 241 | 0 |
+| + | Réalisation 2024 | 0 | 12 513 | 126 | 0 | 126 | 3 |
+| Total | Réalisation 2023 | 0 | 12 379 | 120 | 0 | 120 | 0 |
+| + | Prévision 2024 | 0 | 12 833 | 241 | 0 | 241 | 0 |
+| + | Réalisation 2024 | 0 | 12 513 | 126 | 0 | 126 | 3 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
@@ -11784,56 +11784,56 @@ Par ailleurs, les tableaux ci-dessous récapitulent les différents mouvements i
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p304-t180 pages=304 -->
+<!-- tableau id=p304-t180 pages=304 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Académie des technologies | 0 | 9 | 0 | 0 | 0 | 3 |
-| + | 0 | 9 | 0 | 0 | 0 | 3 |
-| + | 0 | 9 | 0 | 0 | 0 | 5 |
-| ANR - Agence nationale de la recherche | 0 | 336 | 24 | 0 | 7 | 28 |
-| + | 0 | 355 | 30 | 0 | 9 | 33 |
-| + | 0 | 351 | 32 | 0 | 0 | 5 |
-| BRGM - Bureau de recherches géologiques et minières | 0 | 937 | 58 | 0 | 27 | 8 |
-| + | 0 | 958 | 80 | 0 | 26 | 6 |
-| + | 0 | 953 | 79 | 0 | 27 | 7 |
-| CEA - Commissariat à l'énergie atomique et aux énergies alternatives | 1 | 11 876 | 3 674 | 43 | 998 | 0 |
-| + | 1 | 12 114 | 3 347 | 28 | 728 | 0 |
-| + | 2 | 12 081 | 3 838 | 40 | 1 042 | 0 |
-| CIRAD - Centre de coopération internationale en recherche agronomique | 0 | 1 718 | 117 | 0 | 12 | 1 |
-| + | 0 | 1 779 | 153 | 0 | 11 | 1 |
-| pour le développement | 0 | 1 718 | 112 | 0 | 18 | 1 |
-| CNRS - Centre national de la recherche scientifique | 0 | 24 438 | 9 851 | 0 | 0 | 0 |
-| + | 0 | 24 858 | 9 550 | 0 | 0 | 0 |
-| + | 0 | 24 348 | 10 783 | 0 | 0 | 0 |
-| Génopole | 0 | 40 | 4 | 0 | 2 | 1 |
-| + | 0 | 50 | 3 | 0 | 2 | 2 |
-| + | 0 | 42 | 6 | 0 | 4 | 1 |
-| IFREMER - Institut français de recherche pour l'exploitation de la mer | 0 | 1 308 | 231 | 0 | 70 | 0 |
-| + | 0 | 1 363 | 260 | 0 | 72 | 0 |
-| + | 0 | 1 306 | 209 | 0 | 57 | 0 |
-| INED - Institut national d'études démographiques | 0 | 189 | 49 | 0 | 3 | 2 |
-| + | 0 | 206 | 57 | 0 | 2 | 2 |
-| + | 0 | 194 | 57 | 0 | 2 | 2 |
-| INRAE - Institut national pour la recherche en agriculture, alimentation et environnement | 0 | 8 464 | 2 132 | 0 | 0 | 14 |
-| + | 0 | 10 875 | 2 315 | 0 | 13 | 14 |
-| + | 0 | 8 533 | 2 284 | 0 | 57 | 10 |
-| INRIA - Institut national de recherche en informatique et en automatique | 0 | 1 686 | 1 134 | 35 | 0 | 102 |
-| + | 0 | 1 793 | 1 637 | 0 | 0 | 55 |
-| + | 0 | 1 786 | 1 227 | 0 | 49 | 0 |
-| INSERM - Institut national de la santé et de la recherche médicale | 0 | 5 764 | 2 608 | 0 | 0 | 0 |
-| + | 0 | 6 252 | 2 593 | 0 | 0 | 0 |
-| + | 0 | 5 793 | 2 849 | 0 | 73 | 0 |
-| IPEV - Institut polaire français Paul-Emile | 0 | 50 | 4 | 0 | 0 | 0 |
-| › Victor | 0 | 53 | 15 | 0 | 1 | 0 |
-| + | 0 | 51 | 4 | 0 | 1 | 0 |
-| IRD - Institut de recherche pour le développement | 0 | 1 918 | 300 | 0 | 17 | 19 |
-| + | 0 | 2 120 | 380 | 0 | 18 | 20 |
-| + | 0 | 1 887 | 306 | 0 | 23 | 23 |
-| Total | 1 | 58 733 | 20 186 | 78 | 1 136 | 178 |
-| + | 1 | 62 785 | 20 420 | 28 | 882 | 136 |
-| + | 2 | 59 052 | 21 786 | 40 | 1 353 | 54 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Académie des technologies | Réalisation 2023 | 0 | 9 | 0 | 0 | 0 | 3 |
+| + | Prévision 2024 | 0 | 9 | 0 | 0 | 0 | 3 |
+| + | Réalisation 2024 | 0 | 9 | 0 | 0 | 0 | 5 |
+| ANR - Agence nationale de la recherche | Réalisation 2023 | 0 | 336 | 24 | 0 | 7 | 28 |
+| + | Prévision 2024 | 0 | 355 | 30 | 0 | 9 | 33 |
+| + | Réalisation 2024 | 0 | 351 | 32 | 0 | 0 | 5 |
+| BRGM - Bureau de recherches géologiques et minières | Réalisation 2023 | 0 | 937 | 58 | 0 | 27 | 8 |
+| + | Prévision 2024 | 0 | 958 | 80 | 0 | 26 | 6 |
+| + | Réalisation 2024 | 0 | 953 | 79 | 0 | 27 | 7 |
+| CEA - Commissariat à l'énergie atomique et aux énergies alternatives | Réalisation 2023 | 1 | 11 876 | 3 674 | 43 | 998 | 0 |
+| + | Prévision 2024 | 1 | 12 114 | 3 347 | 28 | 728 | 0 |
+| + | Réalisation 2024 | 2 | 12 081 | 3 838 | 40 | 1 042 | 0 |
+| CIRAD - Centre de coopération internationale en recherche agronomique pour le développement | Réalisation 2023 | 0 | 1 718 | 117 | 0 | 12 | 1 |
+| + | Prévision 2024 | 0 | 1 779 | 153 | 0 | 11 | 1 |
+| + | Réalisation 2024 | 0 | 1 718 | 112 | 0 | 18 | 1 |
+| CNRS - Centre national de la recherche scientifique | Réalisation 2023 | 0 | 24 438 | 9 851 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 24 858 | 9 550 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 24 348 | 10 783 | 0 | 0 | 0 |
+| Génopole | Réalisation 2023 | 0 | 40 | 4 | 0 | 2 | 1 |
+| + | Prévision 2024 | 0 | 50 | 3 | 0 | 2 | 2 |
+| + | Réalisation 2024 | 0 | 42 | 6 | 0 | 4 | 1 |
+| IFREMER - Institut français de recherche pour l'exploitation de la mer | Réalisation 2023 | 0 | 1 308 | 231 | 0 | 70 | 0 |
+| + | Prévision 2024 | 0 | 1 363 | 260 | 0 | 72 | 0 |
+| + | Réalisation 2024 | 0 | 1 306 | 209 | 0 | 57 | 0 |
+| INED - Institut national d'études démographiques | Réalisation 2023 | 0 | 189 | 49 | 0 | 3 | 2 |
+| + | Prévision 2024 | 0 | 206 | 57 | 0 | 2 | 2 |
+| + | Réalisation 2024 | 0 | 194 | 57 | 0 | 2 | 2 |
+| INRAE - Institut national pour la recherche en agriculture, alimentation et environnement | Réalisation 2023 | 0 | 8 464 | 2 132 | 0 | 0 | 14 |
+| + | Prévision 2024 | 0 | 10 875 | 2 315 | 0 | 13 | 14 |
+| + | Réalisation 2024 | 0 | 8 533 | 2 284 | 0 | 57 | 10 |
+| INRIA - Institut national de recherche en informatique et en automatique | Réalisation 2023 | 0 | 1 686 | 1 134 | 35 | 0 | 102 |
+| + | Prévision 2024 | 0 | 1 793 | 1 637 | 0 | 0 | 55 |
+| + | Réalisation 2024 | 0 | 1 786 | 1 227 | 0 | 49 | 0 |
+| INSERM - Institut national de la santé et de la recherche médicale | Réalisation 2023 | 0 | 5 764 | 2 608 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 6 252 | 2 593 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 5 793 | 2 849 | 0 | 73 | 0 |
+| IPEV - Institut polaire français Paul-Emile Victor | Réalisation 2023 | 0 | 50 | 4 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 53 | 15 | 0 | 1 | 0 |
+| + | Réalisation 2024 | 0 | 51 | 4 | 0 | 1 | 0 |
+| IRD - Institut de recherche pour le développement | Réalisation 2023 | 0 | 1 918 | 300 | 0 | 17 | 19 |
+| + | Prévision 2024 | 0 | 2 120 | 380 | 0 | 18 | 20 |
+| + | Réalisation 2024 | 0 | 1 887 | 306 | 0 | 23 | 23 |
+| Total | Réalisation 2023 | 1 | 58 733 | 20 186 | 78 | 1 136 | 178 |
+| + | Prévision 2024 | 1 | 62 785 | 20 420 | 28 | 882 | 136 |
+| + | Réalisation 2024 | 2 | 59 052 | 21 786 | 40 | 1 353 | 54 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
@@ -16373,17 +16373,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p418-t476 pages=418 -->
+<!-- tableau id=p418-t476 pages=418 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| CNES - Centre national d'études spatiales | 1 | 2 281 | 255 | 0 | 54 | 0 |
-| + | 0 | 2 404 | 260 | 0 | 25 | 0 |
-| + | 3 | 2 307 | 256 | 0 | 67 | 0 |
-| Total | 1 | 2 281 | 255 | 0 | 54 | 0 |
-| + | 0 | 2 404 | 260 | 0 | 25 | 0 |
-| + | 3 | 2 307 | 256 | 0 | 67 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CNES - Centre national d'études spatiales | Réalisation 2023 | 1 | 2 281 | 255 | 0 | 54 | 0 |
+| + | Prévision 2024 | 0 | 2 404 | 260 | 0 | 25 | 0 |
+| + | Réalisation 2024 | 3 | 2 307 | 256 | 0 | 67 | 0 |
+| Total | Réalisation 2023 | 1 | 2 281 | 255 | 0 | 54 | 0 |
+| + | Prévision 2024 | 0 | 2 404 | 260 | 0 | 25 | 0 |
+| + | Réalisation 2024 | 3 | 2 307 | 256 | 0 | 67 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
@@ -18583,20 +18583,20 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p482-t342 pages=482 -->
+<!-- tableau id=p482-t342 pages=482 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| IFPEN - IFP Energies Nouvelles | 0 | 1 646 | 100 | 5 | 35 | 11 |
-| + | 0 | 1 706 | 100 | 0 | 35 | 7 |
-| + | 0 | 1 669 | 105 | 0 | 36 | 6 |
-| IRSN - Institut de radioprotection et de sûreté nucléaire | 0 | 1 599 | 100 | 0 | 38 | 0 |
-| + | 0 | 1 653 | 105 | 0 | 46 | 0 |
-| + | 0 | 1 611 | 98 | 0 | 50 | 0 |
-| Total | 0 | 3 245 | 200 | 5 | 73 | 11 |
-| + | 0 | 3 359 | 205 | 0 | 81 | 7 |
-| + | 0 | 3 280 | 203 | 0 | 86 | 6 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| IFPEN - IFP Energies Nouvelles | Réalisation 2023 | 0 | 1 646 | 100 | 5 | 35 | 11 |
+| + | Prévision 2024 | 0 | 1 706 | 100 | 0 | 35 | 7 |
+| + | Réalisation 2024 | 0 | 1 669 | 105 | 0 | 36 | 6 |
+| IRSN - Institut de radioprotection et de sûreté nucléaire | Réalisation 2023 | 0 | 1 599 | 100 | 0 | 38 | 0 |
+| + | Prévision 2024 | 0 | 1 653 | 105 | 0 | 46 | 0 |
+| + | Réalisation 2024 | 0 | 1 611 | 98 | 0 | 50 | 0 |
+| Total | Réalisation 2023 | 0 | 3 245 | 200 | 5 | 73 | 11 |
+| + | Prévision 2024 | 0 | 3 359 | 205 | 0 | 81 | 7 |
+| + | Réalisation 2024 | 0 | 3 280 | 203 | 0 | 86 | 6 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024 Institut français du pétrole - Énergies nouvelles (IFPEN) :
 <!-- /tableau -->
@@ -20037,23 +20037,23 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p523-t175 pages=523 -->
+<!-- tableau id=p523-t175 pages=523 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| GENES - Groupe des écoles nationales d'économie et statistique | 0 | 184 | 38 | 0 | 0 | 0 |
-| + | 0 | 198 | 48 | 0 | 0 | 0 |
-| + | 0 | 197 | 42 | 0 | 0 | 0 |
-| Groupe Mines Télécom | 0 | 2 805 | 1 125 | 0 | 55 | 0 |
-| + | 0 | 2 892 | 1 389 | 0 | 66 | 0 |
-| + | 0 | 2 843 | 1 171 | 0 | 60 | 0 |
-| LNE - Laboratoire national de métrologie et d'essais | 0 | 282 | 304 | 14 | 15 | 0 |
-| + | 0 | 282 | 323 | 14 | 13 | 0 |
-| + | 0 | 282 | 311 | 14 | 13 | 0 |
-| Total | 0 | 3 271 | 1 467 | 14 | 70 | 0 |
-| + | 0 | 3 372 | 1 760 | 14 | 79 | 0 |
-| + | 0 | 3 322 | 1 524 | 14 | 73 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GENES - Groupe des écoles nationales d'économie et statistique | Réalisation 2023 | 0 | 184 | 38 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 198 | 48 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 197 | 42 | 0 | 0 | 0 |
+| Groupe Mines Télécom | Réalisation 2023 | 0 | 2 805 | 1 125 | 0 | 55 | 0 |
+| + | Prévision 2024 | 0 | 2 892 | 1 389 | 0 | 66 | 0 |
+| + | Réalisation 2024 | 0 | 2 843 | 1 171 | 0 | 60 | 0 |
+| LNE - Laboratoire national de métrologie et d'essais | Réalisation 2023 | 0 | 282 | 304 | 14 | 15 | 0 |
+| + | Prévision 2024 | 0 | 282 | 323 | 14 | 13 | 0 |
+| + | Réalisation 2024 | 0 | 282 | 311 | 14 | 13 | 0 |
+| Total | Réalisation 2023 | 0 | 3 271 | 1 467 | 14 | 70 | 0 |
+| + | Prévision 2024 | 0 | 3 372 | 1 760 | 14 | 79 | 0 |
+| + | Réalisation 2024 | 0 | 3 322 | 1 524 | 14 | 73 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
@@ -22520,20 +22520,20 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p589-t136 pages=589 -->
+<!-- tableau id=p589-t136 pages=589 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Associations de coordination technique agricole et des industries agroalimentaires | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| Ecoles d'enseignement supérieur agricole et vétérinaire | 2 772 | 1 085 | 428 | 0 | 0 | 0 |
-| + | 2 801 | 1 137 | 314 | 0 | 14 | 0 |
-| + | 2 798 | 1 101 | 442 | 0 | 0 | 0 |
-| Total | 2 772 | 1 085 | 428 | 0 | 0 | 0 |
-| + | 2 801 | 1 137 | 314 | 0 | 14 | 0 |
-| + | 2 798 | 1 101 | 442 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Associations de coordination technique agricole et des industries agroalimentaires | Réalisation 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Ecoles d'enseignement supérieur agricole et vétérinaire | Réalisation 2023 | 2 772 | 1 085 | 428 | 0 | 0 | 0 |
+| + | Prévision 2024 | 2 801 | 1 137 | 314 | 0 | 14 | 0 |
+| + | Réalisation 2024 | 2 798 | 1 101 | 442 | 0 | 0 | 0 |
+| Total | Réalisation 2023 | 2 772 | 1 085 | 428 | 0 | 0 | 0 |
+| + | Prévision 2024 | 2 801 | 1 137 | 314 | 0 | 14 | 0 |
+| + | Réalisation 2024 | 2 798 | 1 101 | 442 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->

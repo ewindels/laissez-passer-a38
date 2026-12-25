@@ -2974,23 +2974,23 @@ Le CNCCL a bénéficié du versement de la SCSP de 1,71 M€ à la suite du ver
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p078-t209 pages=78 -->
+<!-- tableau id=p078-t209 pages=78 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| INI - Institution nationale des Invalides | 0 | 398 | 9 | 0 | 4 | 0 |
-| + | 0 | 412 | 9 | 0 | 0 | 0 |
-| + | 0 | 392 | 7 | 0 | 3 | 0 |
-| ONAC-VG - Office national des anciens combattants et victimes de guerre | 0 | 814 | 22 | 3 | 0 | 0 |
-| + | 0 | 801 | 26 | 0 | 0 | 0 |
-| + | 0 | 778 | 20 | 1 | 0 | 0 |
-| Conseil national des communes « | 0 | 15 | 1 | 0 | 0 | 0 |
-| › Compagnon de la Libération » | 0 | 15 | 2 | 0 | 0 | 0 |
-| + | 0 | 15 | 1 | 0 | 0 | 0 |
-| Total | 0 | 1 227 | 32 | 3 | 4 | 0 |
-| + | 0 | 1 228 | 37 | 0 | 0 | 0 |
-| + | 0 | 1 185 | 28 | 1 | 3 | 0 |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| INI - Institution nationale des Invalides | Réalisation 2020 | 0 | 398 | 9 | 0 | 4 | 0 |
+| + | Prévision 2021 | 0 | 412 | 9 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 392 | 7 | 0 | 3 | 0 |
+| ONAC-VG - Office national des anciens combattants et victimes de guerre | Réalisation 2020 | 0 | 814 | 22 | 3 | 0 | 0 |
+| + | Prévision 2021 | 0 | 801 | 26 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 778 | 20 | 1 | 0 | 0 |
+| Conseil national des communes « Compagnon de la Libération » | Réalisation 2020 | 0 | 15 | 1 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 15 | 2 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 15 | 1 | 0 | 0 | 0 |
+| Total | Réalisation 2020 | 0 | 1 227 | 32 | 3 | 4 | 0 |
+| + | Prévision 2021 | 0 | 1 228 | 37 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 1 185 | 28 | 1 | 3 | 0 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->

@@ -4241,35 +4241,35 @@ Le versement des indemnités aux volontaires a représenté 57 % du total de ces
 
 Avertissement
 
-<!-- tableau id=p123-t460 pages=123 unite="(en milliers d’euros)" -->
+<!-- tableau id=p123-t460 pages=123 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Communication pour la promotion du service civique | 278 | 2 947 | 2 410 |  |  |  |  | 3 225 | 2 688 |
-| + | 2 | 1 344 | 1 104 | 0 | 0 | 0 | 0 | 1 346 | 1 106 |
-| contrôle et évaluation du service civique | 367 | 300 | 204 |  |  |  |  | 667 | 571 |
-| + | 0 | 7 | 20 | 0 | 20 | 0 | 0 | 7 | 40 |
-| Développement quantitatif et qualitatif de l'offre des missions de SC | 617 | 1 141 | 1 056 | 2 000 | 1 100 |  |  | 3 758 | 2 773 |
-| + | 0 | 838 | 853 | 10 | 171 | 0 | 0 | 848 | 1 024 |
-| Fonctions support | 3 121 | 1 819 | 1 826 | 9 | 9 | 55 | 55 | 5 004 | 5 011 |
-| + | 4 952 | 1 281 | 1 362 | 0 | 0 | 38 | 29 | 6 271 | 6 343 |
-| Indemnisation des volontaires et des structures d'accueil | 183 | 2 728 | 2 862 | 389 887 | 389 642 |  |  | 392 798 | 392 687 |
-| + | 0 | 809 | 1 073 | 448 550 | 439 291 | 0 | 0 | 449 359 | 440 364 |
-| Subvention UE - Centre de ressources | 128 | 10 | 10 |  |  |  |  | 138 | 138 |
-| Euromed - Programme Salto | 0 | 149 | 153 | 0 | 0 | 0 | 0 | 149 | 153 |
-| Subvention UE - Erasmus + | 516 | 1 777 | 2 775 | 13 054 | 11 033 |  |  | 15 347 | 14 324 |
-| + | 0 | 569 | 504 | 11 970 | 10 847 | 0 | 0 | 12 539 | 11 351 |
-| Subvention UE - Eurodesk |  |  |  | 139 | 139 |  |  | 139 | 139 |
-| + | 0 | 0 | 0 | 139 | 139 | 0 | 0 | 139 | 139 |
-| Subvention UE - Euromed Jeunesse IV - | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Programme Catsam | 0 | 0 | 125 | 0 | 0 | 0 | 0 | 0 | 125 |
-| Subvention UE - Salto Partenariat | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 6 |
-| Subvention UE - Salto SVE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 32 | 21 | 0 | 0 | 0 | 0 | 32 | 21 |
-| Budget initial 2017 | 5 210 | 10 722 | 11 143 | 405 089 | 401 923 | 55 | 55 | 421 076 | 418 331 |
-| Compte financier 2017 (1) | 4 954 | 5 029 | 5 221 | 460 669 | 450 468 | 38 | 29 | 470 690 | 460 672 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Communication pour la promotion du service civique | Budget initial 2017 | 278 | 2 947 | 2 410 |  |  |  |  | 3 225 | 2 688 |
+| + | Compte de résultat 2017 (1) | 2 | 1 344 | 1 104 | 0 | 0 | 0 | 0 | 1 346 | 1 106 |
+| contrôle et évaluation du service civique | Budget initial 2017 | 367 | 300 | 204 |  |  |  |  | 667 | 571 |
+| + | Compte de résultat 2017 (1) | 0 | 7 | 20 | 0 | 20 | 0 | 0 | 7 | 40 |
+| Développement quantitatif et qualitatif de l'offre des missions de SC | Budget initial 2017 | 617 | 1 141 | 1 056 | 2 000 | 1 100 |  |  | 3 758 | 2 773 |
+| + | Compte de résultat 2017 (1) | 0 | 838 | 853 | 10 | 171 | 0 | 0 | 848 | 1 024 |
+| Fonctions support | Budget initial 2017 | 3 121 | 1 819 | 1 826 | 9 | 9 | 55 | 55 | 5 004 | 5 011 |
+| + | Compte de résultat 2017 (1) | 4 952 | 1 281 | 1 362 | 0 | 0 | 38 | 29 | 6 271 | 6 343 |
+| Indemnisation des volontaires et des structures d'accueil | Budget initial 2017 | 183 | 2 728 | 2 862 | 389 887 | 389 642 |  |  | 392 798 | 392 687 |
+| + | Compte de résultat 2017 (1) | 0 | 809 | 1 073 | 448 550 | 439 291 | 0 | 0 | 449 359 | 440 364 |
+| Subvention UE - Centre de ressources |  | 128 | 10 | 10 |  |  |  |  | 138 | 138 |
+| Euromed - Programme Salto |  | 0 | 149 | 153 | 0 | 0 | 0 | 0 | 149 | 153 |
+| Subvention UE - Erasmus + | Budget initial 2017 | 516 | 1 777 | 2 775 | 13 054 | 11 033 |  |  | 15 347 | 14 324 |
+| + | Compte de résultat 2017 (1) | 0 | 569 | 504 | 11 970 | 10 847 | 0 | 0 | 12 539 | 11 351 |
+| Subvention UE - Eurodesk | Budget initial 2017 |  |  |  | 139 | 139 |  |  | 139 | 139 |
+| + | Compte de résultat 2017 (1) | 0 | 0 | 0 | 139 | 139 | 0 | 0 | 139 | 139 |
+| Subvention UE - Euromed Jeunesse IV - |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Programme Catsam |  | 0 | 0 | 125 | 0 | 0 | 0 | 0 | 0 | 125 |
+| Subvention UE - Salto Partenariat | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte de résultat 2017 (1) | 0 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 6 |
+| Subvention UE - Salto SVE | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte de résultat 2017 (1) | 0 | 32 | 21 | 0 | 0 | 0 | 0 | 32 | 21 |
+| Budget initial 2017 |  | 5 210 | 10 722 | 11 143 | 405 089 | 401 923 | 55 | 55 | 421 076 | 418 331 |
+| Compte financier 2017 (1) |  | 4 954 | 5 029 | 5 221 | 460 669 | 450 468 | 38 | 29 | 470 690 | 460 672 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

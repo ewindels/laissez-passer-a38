@@ -2353,38 +2353,38 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p065-t491 pages=65 -->
+<!-- tableau id=p065-t491 pages=65 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| CAPA - Cité de l'architecture et du patrimoine | 11 | 123 | 2 | 2 | 0 | 0 |
-| + | 12 | 130 | 0 | 0 | 0 | 0 |
-| + | 11 | 128 | 2 | 2 | 0 | 0 |
-| CMN - Centre des monuments nationaux | 0 | 1 357 | 30 | 0 | 27 | 0 |
-| + | 0 | 1 455 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 422 | 18 | 0 | 0 | 0 |
-| CNAC-GP - Centre national d'art et de culture - Georges Pompidou | 0 | 962 | 73 | 17 | 12 | 0 |
-| + | 0 | 1 008 | 94 | 30 | 12 | 0 |
-| + | 0 | 983 | 47 | 0 | 0 | 0 |
-| EPMQB - Établissement public du musée du quai Branly | 0 | 246 | 1 | 0 | 0 | 0 |
-| + | 0 | 250 | 0 | 0 | 0 | 0 |
-| + | 0 | 245 | 2 | 0 | 0 | 0 |
-| EPV - Établissement public du musée et du domaine national de Versailles | 0 | 893 | 38 | 0 | 27 | 0 |
-| + | 0 | 951 | 0 | 0 | 0 | 0 |
-| + | 0 | 898 | 40 | 26 | 0 | 0 |
-| EPRNDP - Établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 1 | 39 | 0 | 0 | 0 | 0 |
-| + | 1 | 30 | 0 | 0 | 0 | 0 |
-| Établissement public du château de | 136 | 6 | 0 | 0 | 0 | 0 |
-| › Fontainebleau | 136 | 6 | 0 | 0 | 0 | 0 |
-| + | 136 | 6 | 0 | 0 | 0 | 0 |
-| INRAP - Institut national de recherches archéologiques préventives | 0 | 1 968 | 11 | 0 | 10 | 0 |
-| + | 0 | 2 020 | 0 | 0 | 0 | 0 |
-| + | 0 | 2 013 | 12 | 0 | 0 | 0 |
-| Musée des arts décoratifs | 0 | 239 | 35 | 0 | 4 | 0 |
-| + | 0 | 263 | 0 | 0 | 0 | 0 |
-| + | 0 | 243 | 41 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CAPA - Cité de l'architecture et du patrimoine | Réalisation 2020 | 11 | 123 | 2 | 2 | 0 | 0 |
+| + | Prévision 2021 | 12 | 130 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 11 | 128 | 2 | 2 | 0 | 0 |
+| CMN - Centre des monuments nationaux | Réalisation 2020 | 0 | 1 357 | 30 | 0 | 27 | 0 |
+| + | Prévision 2021 | 0 | 1 455 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 1 422 | 18 | 0 | 0 | 0 |
+| CNAC-GP - Centre national d'art et de culture - Georges Pompidou | Réalisation 2020 | 0 | 962 | 73 | 17 | 12 | 0 |
+| + | Prévision 2021 | 0 | 1 008 | 94 | 30 | 12 | 0 |
+| + | Réalisation 2021 | 0 | 983 | 47 | 0 | 0 | 0 |
+| EPMQB - Établissement public du musée du quai Branly | Réalisation 2020 | 0 | 246 | 1 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 250 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 245 | 2 | 0 | 0 | 0 |
+| EPV - Établissement public du musée et du domaine national de Versailles | Réalisation 2020 | 0 | 893 | 38 | 0 | 27 | 0 |
+| + | Prévision 2021 | 0 | 951 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 898 | 40 | 26 | 0 | 0 |
+| EPRNDP - Établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris | Réalisation 2020 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2021 | 1 | 39 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 1 | 30 | 0 | 0 | 0 | 0 |
+| Établissement public du château de Fontainebleau | Réalisation 2020 | 136 | 6 | 0 | 0 | 0 | 0 |
+| + | Prévision 2021 | 136 | 6 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 136 | 6 | 0 | 0 | 0 | 0 |
+| INRAP - Institut national de recherches archéologiques préventives | Réalisation 2020 | 0 | 1 968 | 11 | 0 | 10 | 0 |
+| + | Prévision 2021 | 0 | 2 020 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 2 013 | 12 | 0 | 0 | 0 |
+| Musée des arts décoratifs | Réalisation 2020 | 0 | 239 | 35 | 0 | 4 | 0 |
+| + | Prévision 2021 | 0 | 263 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 243 | 41 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -14429,19 +14429,19 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p344-t676 pages=344 -->
+<!-- tableau id=p344-t676 pages=344 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| AFR - Académie de France à Rome | 0 | 44 | 0 | 0 | 0 | 0 |
-| + | 0 | 47 | 0 | 0 | 0 | 0 |
-| + | 0 | 47 | 0 | 0 | 0 | 0 |
-| CNAC - Centre national des arts du cirque | 0 | 37 | 2 | 0 | 0 | 0 |
-| + | 0 | 37 | 0 | 0 | 0 | 0 |
-| + | 0 | 37 | 4 | 0 | 0 | 0 |
-| CNSAD - Conservatoire national supérieur d'art dramatique | 18 | 42 | 1 | 0 | 0 | 0 |
-| + | 18 | 41 | 0 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AFR - Académie de France à Rome | Réalisation 2020 | 0 | 44 | 0 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 47 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 47 | 0 | 0 | 0 | 0 |
+| CNAC - Centre national des arts du cirque | Réalisation 2020 | 0 | 37 | 2 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 37 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 37 | 4 | 0 | 0 | 0 |
+| CNSAD - Conservatoire national supérieur d'art dramatique | Réalisation 2020 | 18 | 42 | 1 | 0 | 0 | 0 |
+| + | Prévision 2021 | 18 | 41 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 345 -->
@@ -18808,21 +18808,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p446-t141 pages=446 unite="(en milliers d'euros)" -->
+<!-- tableau id=p446-t141 pages=446 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| autres charges | 0 | 22 | 22 | 0 | 0 | 0 | 0 | 22 | 22 |
-| + | 0 | 25 | 25 | 0 | 0 | 0 | 0 | 25 | 25 |
-| bâtiments et domaines | 0 | 4 322 | 1 749 | 0 | 0 | 0 | 0 | 4 322 | 1 749 |
-| + | 0 | 4 259 | 1 668 | 0 | 0 | 0 | 0 | 4 259 | 1 668 |
-| fonctionnement | 224 | 1 356 | 1 486 | 0 | 0 | 41 | 130 | 1 620 | 1 840 |
-| + | 139 | 1 088 | 944 | 0 | 0 | 25 | 127 | 1 253 | 1 210 |
-| masse salariale | 8 936 | 0 | 0 | 0 | 0 | 0 | 0 | 8 936 | 8 936 |
-| + | 8 773 | 0 | 0 | 0 | 0 | 0 | 0 | 8 773 | 8 773 |
-| Total | 9 160 | 5 700 | 3 257 | 0 | 0 | 41 | 130 | 14 900 | 12 547 |
-| + | 8 913 | 5 372 | 2 637 | 0 | 0 | 25 | 127 | 14 310 | 11 677 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| autres charges | Budget initial | 0 | 22 | 22 | 0 | 0 | 0 | 0 | 22 | 22 |
+| + | Compte financier * | 0 | 25 | 25 | 0 | 0 | 0 | 0 | 25 | 25 |
+| bâtiments et domaines | Budget initial | 0 | 4 322 | 1 749 | 0 | 0 | 0 | 0 | 4 322 | 1 749 |
+| + | Compte financier * | 0 | 4 259 | 1 668 | 0 | 0 | 0 | 0 | 4 259 | 1 668 |
+| fonctionnement | Budget initial | 224 | 1 356 | 1 486 | 0 | 0 | 41 | 130 | 1 620 | 1 840 |
+| + | Compte financier * | 139 | 1 088 | 944 | 0 | 0 | 25 | 127 | 1 253 | 1 210 |
+| masse salariale | Budget initial | 8 936 | 0 | 0 | 0 | 0 | 0 | 0 | 8 936 | 8 936 |
+| + | Compte financier * | 8 773 | 0 | 0 | 0 | 0 | 0 | 0 | 8 773 | 8 773 |
+| Total | Budget initial | 9 160 | 5 700 | 3 257 | 0 | 0 | 41 | 130 | 14 900 | 12 547 |
+| + | Compte financier * | 8 913 | 5 372 | 2 637 | 0 | 0 | 25 | 127 | 14 310 | 11 677 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

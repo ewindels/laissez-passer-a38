@@ -6444,23 +6444,23 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p178-t309 pages=178 -->
+<!-- tableau id=p178-t309 pages=178 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| AEFE - Agence pour l'enseignement français à l'étranger | 0 | 5 352 | 4 983 | 0 | 0 | 0 |
-| + | 0 | 5 594 | 5 127 | 0 | 0 | 0 |
-| + | 0 | 5 441 | 5 001 | 0 | 0 | 3 |
-| CAMPUS France | 0 | 219 | 5 | 5 | 0 | 0 |
-| + | 0 | 228 | 25 | 0 | 0 | 0 |
-| + | 0 | 210 | 5 | 5 | 0 | 0 |
-| Institut Français | 0 | 143 | 18 | 0 | 0 | 0 |
-| + | 0 | 153 | 19 | 0 | 0 | 0 |
-| + | 0 | 149 | 16 | 0 | 0 | 0 |
-| Total | 0 | 5 714 | 5 006 | 5 | 0 | 0 |
-| + | 0 | 5 975 | 5 171 | 0 | 0 | 0 |
-| + | 0 | 5 800 | 5 022 | 5 | 0 | 3 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AEFE - Agence pour l'enseignement français à l'étranger | Réalisation 2023 | 0 | 5 352 | 4 983 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 5 594 | 5 127 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 5 441 | 5 001 | 0 | 0 | 3 |
+| CAMPUS France | Réalisation 2023 | 0 | 219 | 5 | 5 | 0 | 0 |
+| + | Prévision 2024 | 0 | 228 | 25 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 210 | 5 | 5 | 0 | 0 |
+| Institut Français | Réalisation 2023 | 0 | 143 | 18 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 153 | 19 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 149 | 16 | 0 | 0 | 0 |
+| Total | Réalisation 2023 | 0 | 5 714 | 5 006 | 5 | 0 | 0 |
+| + | Prévision 2024 | 0 | 5 975 | 5 171 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 5 800 | 5 022 | 5 | 0 | 3 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024 La sous consommation des plafonds d’emploi des opérateurs du programme 185 s’explique principalement par la sous exécution constatée à l’AEFE.
 <!-- /tableau -->

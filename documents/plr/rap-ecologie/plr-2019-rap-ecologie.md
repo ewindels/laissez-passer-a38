@@ -3131,29 +3131,29 @@ La principale dépense pour les opérateurs est la subvention pour charges de se
 
 ### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-<!-- tableau id=p085-t182 pages=85 -->
+<!-- tableau id=p085-t182 pages=85 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
 EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-| Opérateur Réalisation 2018 Prévision 2019 Réalisation 2019 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| EPSF - Etablissement public de sécurité ferroviaire |  | 103 | 0 | 0 | 0 | 0 |
-| + | 0 | 107 | 0 | 0 | 0 | 0 |
-| + | 0 | 102 | 0 | 0 | 0 | 0 |
-| AFITF - Agence de financement des infrastructures de transport de France |  | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| SGP - Société du Grand Paris |  | 219 | 10 | 10 | 0 | 0 |
-| + | 0 | 430 | 0 | 0 | 0 | 0 |
-| + | 0 | 308 | 14 | 14 | 0 | 0 |
-| VNF - Voies navigables de France |  | 4 340 | 19 | 19 | 0 | 0 |
-| + | 0 | 4 264 | 25 | 0 | 0 | 0 |
-| + | 0 | 4 258 | 23 | 23 | 0 | 1 |
-| SCSNE - Société du Canal Seine Nord |  | 0 | 0 | 0 | 0 | 0 |
-| › Europe | 0 | 45 | 0 | 0 | 0 | 0 |
-| + | 0 | 19 | 0 | 0 | 0 | 9 |
-| Total |  | 4 662 | 29 | 29 | 0 | 0 |
-| + | 0 | 4 846 | 25 | 0 | 0 | 0 |
-| + | 0 | 4 687 | 37 | 37 | 0 | 10 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EPSF - Etablissement public de sécurité ferroviaire | Réalisation 2018 |  | 103 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 107 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 102 | 0 | 0 | 0 | 0 |
+| AFITF - Agence de financement des infrastructures de transport de France | Réalisation 2018 |  | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 0 | 0 | 0 | 0 | 0 |
+| SGP - Société du Grand Paris | Réalisation 2018 |  | 219 | 10 | 10 | 0 | 0 |
+| + | Prévision 2019 | 0 | 430 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 308 | 14 | 14 | 0 | 0 |
+| VNF - Voies navigables de France | Réalisation 2018 |  | 4 340 | 19 | 19 | 0 | 0 |
+| + | Prévision 2019 | 0 | 4 264 | 25 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 4 258 | 23 | 23 | 0 | 1 |
+| SCSNE - Société du Canal Seine Nord Europe | Réalisation 2018 |  | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 45 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 19 | 0 | 0 | 0 | 9 |
+| Total | Réalisation 2018 |  | 4 662 | 29 | 29 | 0 | 0 |
+| + | Prévision 2019 | 0 | 4 846 | 25 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 4 687 | 37 | 37 | 0 | 10 |
 
 * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->
@@ -3688,37 +3688,34 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p098-t141 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t141 pages=98 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Acquisitions foncières | 0 | 62 117 | 59 159 | 0 | 0 | 158 383 | 150 841 | 220 500 | 210 000 |
-| + | 0 | 49 250 | 37 500 | 0 | 0 | 109 810 | 106 160 | 159 060 | 143 660 |
-| Contributions ligne 14 entre Saint-Lazare et | 0 | 0 | 0 | 480 907 | 546 000 | 0 | 0 | 480 907 | 546 000 |
-| + | 0 | 0 | 0 | 165 340 | 486 120 | 0 | 0 | 165 340 | 486 120 |
-| MSO + Plan de mobilisation + impacts indirects sur les réseaux existants |  |  |  |  |  |  |  |  |  |
-| Dépenses non répartissables | 45 909 | 150 254 | 133 298 | 0 | 0 | 20 976 | 44 536 | 217 139 | 223 743 |
-| + | 38 670 | 114 690 | 99 710 | 0 | 0 | 24 860 | 28 580 | 178 220 | 166 960 |
-| Ligne 14 Sud | 0 | 0 | 138 | 0 | 0 | 650 488 | 605 000 | 650 488 | 605 138 |
-| (Olympiades-Orly) | 0 | 0 | -122 510 | 0 | 0 | 608 370 | 584 490 | 608 370 | 461 980 |
-| Ligne 15 Est (Saint- | 0 | 2 041 | 2 145 | 0 | 0 | 133 146 | 54 775 | 135 187 | 56 920 |
-| Denis Pleyel - | 0 | 4 940 | 1 440 | 0 | 0 | 25 260 | 19 220 | 30 200 | 20 660 |
-| Champigny) |  |  |  |  |  |  |  |  |  |
-| Ligne 15 Ouest (Pont de | 0 | 10 493 | 26 482 | 0 | 0 | 58 908 | 70 638 | 69 401 | 97 120 |
-| Sèvres - Saint-Denis) | 0 | 16 500 | 14 310 | 0 | 0 | 20 630 | 15 810 | 37 130 | 30 120 |
-| Ligne 15 Sud (Pont de | 0 | 0 | 52 773 | 0 | 0 | 580 235 | 1 134 252 | 580 235 | 1 187 025 |
-| Sèvres - Noisy-Champs) | 0 | 6 110 | 41 050 | 0 | 0 | 406 870 | 982 100 | 412 980 | 1 023 150 |
-| Ligne 17 Nord (Le | 0 | 0 | 0 | 0 | 0 | 586 057 | 111 878 | 586 057 | 111 878 |
-| Bourget RER - Le | 0 | 1 100 | 940 | 0 | 0 | 473 320 | 62 740 | 474 420 | 63 680 |
-| Mesnil-Amelot) |  |  |  |  |  |  |  |  |  |
-| Ligne 18 (Orly - | 0 | 1 514 | 917 | 0 | 0 | 910 549 | 79 722 | 912 063 | 80 639 |
-| Versailles) | 0 | 1 010 | 1 440 | 0 | 0 | 48 050 | 32 090 | 49 060 | 33 530 |
-| Lignes 14 Nord, 16 et 17 Sud (Noisy-Champs - Le Bourget RER - Saint-Denis Pleyel - Mairie de Saint-Ouen) | 0 0 | 40 726 16 291 2 720 4 700 |  | 0 0 0 0 |  | 751 355 714 103 126 690 527 860 |  | 792 081 730 394 129 410 532 560 |  |
-| Matériel roulant | 0 | 113 594 | 51 216 | 0 | 0 | 0 | 557 | 113 594 | 51 773 |
-| + | 0 | 103 010 | 31 040 | 0 | 0 | 0 | 0 | 103 010 | 31 040 |
-| Total | 45 909 | 380 739 | 342 419 | 480 907 | 546 000 | 3 850 097 | 2 966 302 | 4 757 652 | 3 900 630 |
-| + | 38 670 | 299 330 | 109 620 | 165 340 | 486 120 | 1 843 860 | 2 359 050 | 2 347 200 | 2 993 460 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Acquisitions foncières | Budget initial | 0 | 62 117 | 59 159 | 0 | 0 | 158 383 | 150 841 | 220 500 | 210 000 |
+| + | Compte financier * | 0 | 49 250 | 37 500 | 0 | 0 | 109 810 | 106 160 | 159 060 | 143 660 |
+| Contributions ligne 14 entre Saint-Lazare et MSO + Plan de mobilisation + impacts indirects sur les réseaux existants | Budget initial | 0 | 0 | 0 | 480 907 | 546 000 | 0 | 0 | 480 907 | 546 000 |
+| + | Compte financier * | 0 | 0 | 0 | 165 340 | 486 120 | 0 | 0 | 165 340 | 486 120 |
+| Dépenses non répartissables | Budget initial | 45 909 | 150 254 | 133 298 | 0 | 0 | 20 976 | 44 536 | 217 139 | 223 743 |
+| + | Compte financier * | 38 670 | 114 690 | 99 710 | 0 | 0 | 24 860 | 28 580 | 178 220 | 166 960 |
+| Ligne 14 Sud | Budget initial | 0 | 0 | 138 | 0 | 0 | 650 488 | 605 000 | 650 488 | 605 138 |
+| (Olympiades-Orly) | Budget initial | 0 | 0 | -122 510 | 0 | 0 | 608 370 | 584 490 | 608 370 | 461 980 |
+| Ligne 15 Est (Saint- | Budget initial | 0 | 2 041 | 2 145 | 0 | 0 | 133 146 | 54 775 | 135 187 | 56 920 |
+| Denis Pleyel - Champigny) | Budget initial | 0 | 4 940 | 1 440 | 0 | 0 | 25 260 | 19 220 | 30 200 | 20 660 |
+| Ligne 15 Ouest (Pont de | Budget initial | 0 | 10 493 | 26 482 | 0 | 0 | 58 908 | 70 638 | 69 401 | 97 120 |
+| Sèvres - Saint-Denis) | Budget initial | 0 | 16 500 | 14 310 | 0 | 0 | 20 630 | 15 810 | 37 130 | 30 120 |
+| Ligne 15 Sud (Pont de | Budget initial | 0 | 0 | 52 773 | 0 | 0 | 580 235 | 1 134 252 | 580 235 | 1 187 025 |
+| Sèvres - Noisy-Champs) | Budget initial | 0 | 6 110 | 41 050 | 0 | 0 | 406 870 | 982 100 | 412 980 | 1 023 150 |
+| Ligne 17 Nord (Le | Budget initial | 0 | 0 | 0 | 0 | 0 | 586 057 | 111 878 | 586 057 | 111 878 |
+| Bourget RER - Le Mesnil-Amelot) | Budget initial | 0 | 1 100 | 940 | 0 | 0 | 473 320 | 62 740 | 474 420 | 63 680 |
+| Ligne 18 (Orly - | Budget initial | 0 | 1 514 | 917 | 0 | 0 | 910 549 | 79 722 | 912 063 | 80 639 |
+| Versailles) | Budget initial | 0 | 1 010 | 1 440 | 0 | 0 | 48 050 | 32 090 | 49 060 | 33 530 |
+| Lignes 14 Nord, 16 et 17 Sud (Noisy-Champs - Le Bourget RER - Saint-Denis Pleyel - Mairie de Saint-Ouen) | Budget initial | 0 0 | 40 726 16 291 2 720 4 700 |  | 0 0 0 0 |  | 751 355 714 103 126 690 527 860 |  | 792 081 730 394 129 410 532 560 |  |
+| Matériel roulant | Budget initial | 0 | 113 594 | 51 216 | 0 | 0 | 0 | 557 | 113 594 | 51 773 |
+| + | Compte financier * | 0 | 103 010 | 31 040 | 0 | 0 | 0 | 0 | 103 010 | 31 040 |
+| Total | Budget initial | 45 909 | 380 739 | 342 419 | 480 907 | 546 000 | 3 850 097 | 2 966 302 | 4 757 652 | 3 900 630 |
+| + | Compte financier * | 38 670 | 299 330 | 109 620 | 165 340 | 486 120 | 1 843 860 | 2 359 050 | 2 347 200 | 2 993 460 |
 
 * Voté
 <!-- /tableau -->
@@ -17428,27 +17425,27 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p445-t568 pages=445 unite="(en milliers d'euros)" -->
+<!-- tableau id=p445-t568 pages=445 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autres dépenses | 0 | 0 | 0 | 517 | 517 | 0 | 0 | 517 | 517 |
-| + | 0 | 0 | 0 | 316 | 317 | 0 | 0 | 316 | 317 |
-| Gestion des actifs | 0 | 0 | 0 | 8 075 | 8 075 | 0 | 0 | 8 075 | 8 075 |
-| + | 0 | 0 | 0 | 7 117 | 7 103 | 0 | 0 | 7 117 | 7 103 |
-| pilotage des activités | 10 667 | 3 300 | 2 401 | 0 | 0 | 1 311 | 791 | 15 278 | 13 859 |
-| + | 9 923 | 2 980 | 2 349 | 0 | 0 | 1 310 | 783 | 14 213 | 13 055 |
-| Prestation chauffage espèces | 0 | 0 | 0 | 66 309 | 66 309 | 0 | 0 | 66 309 | 66 309 |
-| + | 0 | 0 | 0 | 66 395 | 66 603 | 0 | 0 | 66 395 | 66 603 |
-| Prestation de préretraite | 0 | 0 | 0 | 42 011 | 42 011 | 0 | 0 | 42 011 | 42 011 |
-| + | 0 | 0 | 0 | 41 664 | 41 791 | 0 | 0 | 41 664 | 41 791 |
-| Prestation logement espèces | 0 | 0 | 0 | 72 342 | 72 342 | 0 | 0 | 72 342 | 72 342 |
-| + | 0 | 0 | 0 | 72 766 | 72 994 | 0 | 0 | 72 766 | 72 994 |
-| Prestation logement nature | 0 | 0 | 0 | 121 530 | 121 530 | 0 | 0 | 121 530 | 121 530 |
-| + | 0 | 0 | 0 | 119 533 | 119 531 | 0 | 0 | 119 533 | 119 531 |
-| Total | 10 667 | 3 300 | 2 401 | 310 784 | 310 784 | 1 311 | 791 | 326 062 | 324 643 |
-| + | 9 923 | 2 980 | 2 349 | 307 791 | 308 339 | 1 310 | 783 | 322 004 | 321 394 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autres dépenses | Budget initial | 0 | 0 | 0 | 517 | 517 | 0 | 0 | 517 | 517 |
+| + | Compte financier * | 0 | 0 | 0 | 316 | 317 | 0 | 0 | 316 | 317 |
+| Gestion des actifs | Budget initial | 0 | 0 | 0 | 8 075 | 8 075 | 0 | 0 | 8 075 | 8 075 |
+| + | Compte financier * | 0 | 0 | 0 | 7 117 | 7 103 | 0 | 0 | 7 117 | 7 103 |
+| pilotage des activités | Budget initial | 10 667 | 3 300 | 2 401 | 0 | 0 | 1 311 | 791 | 15 278 | 13 859 |
+| + | Compte financier * | 9 923 | 2 980 | 2 349 | 0 | 0 | 1 310 | 783 | 14 213 | 13 055 |
+| Prestation chauffage espèces | Budget initial | 0 | 0 | 0 | 66 309 | 66 309 | 0 | 0 | 66 309 | 66 309 |
+| + | Compte financier * | 0 | 0 | 0 | 66 395 | 66 603 | 0 | 0 | 66 395 | 66 603 |
+| Prestation de préretraite | Budget initial | 0 | 0 | 0 | 42 011 | 42 011 | 0 | 0 | 42 011 | 42 011 |
+| + | Compte financier * | 0 | 0 | 0 | 41 664 | 41 791 | 0 | 0 | 41 664 | 41 791 |
+| Prestation logement espèces | Budget initial | 0 | 0 | 0 | 72 342 | 72 342 | 0 | 0 | 72 342 | 72 342 |
+| + | Compte financier * | 0 | 0 | 0 | 72 766 | 72 994 | 0 | 0 | 72 766 | 72 994 |
+| Prestation logement nature | Budget initial | 0 | 0 | 0 | 121 530 | 121 530 | 0 | 0 | 121 530 | 121 530 |
+| + | Compte financier * | 0 | 0 | 0 | 119 533 | 119 531 | 0 | 0 | 119 533 | 119 531 |
+| Total | Budget initial | 10 667 | 3 300 | 2 401 | 310 784 | 310 784 | 1 311 | 791 | 326 062 | 324 643 |
+| + | Compte financier * | 9 923 | 2 980 | 2 349 | 307 791 | 308 339 | 1 310 | 783 | 322 004 | 321 394 |
 
 * Voté
 <!-- /tableau -->
@@ -21156,20 +21153,20 @@ Compte tenu des mesures intervenues en gestion, le montant des crédits finaleme
 
 ### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-<!-- tableau id=p532-t558 pages=532 -->
+<!-- tableau id=p532-t558 pages=532 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
 EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-| Opérateur Réalisation 2018 Prévision 2019 Réalisation 2019 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ENPC - Ecole nationale des Ponts et |  | 304 | 128 | 3 | 13 | 1 |
-| Chaussées | 0 | 313 | 141 | 16 | 0 | 1 |
-| + | 0 | 290 | 136 | 0 | 0 | 0 |
-| ENTPE - Ecole nationale des travaux publics de l'État |  | 164 | 37 | 0 | 0 | 14 |
-| + | 19 | 163 | 39 | 0 | 0 | 15 |
-| + | 19 | 159 | 30 | 0 | 0 | 14 |
-| Total |  | 468 | 165 | 3 | 13 | 15 |
-| + | 19 | 476 | 180 | 16 | 0 | 16 |
-| + | 19 | 449 | 166 | 0 | 0 | 14 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENPC - Ecole nationale des Ponts et Chaussées | Réalisation 2018 |  | 304 | 128 | 3 | 13 | 1 |
+| + | Prévision 2019 | 0 | 313 | 141 | 16 | 0 | 1 |
+| + | Réalisation 2019 | 0 | 290 | 136 | 0 | 0 | 0 |
+| ENTPE - Ecole nationale des travaux publics de l'État | Réalisation 2018 |  | 164 | 37 | 0 | 0 | 14 |
+| + | Prévision 2019 | 19 | 163 | 39 | 0 | 0 | 15 |
+| + | Réalisation 2019 | 19 | 159 | 30 | 0 | 0 | 14 |
+| Total | Réalisation 2018 |  | 468 | 165 | 3 | 13 | 15 |
+| + | Prévision 2019 | 19 | 476 | 180 | 16 | 0 | 16 |
+| + | Réalisation 2019 | 19 | 449 | 166 | 0 | 0 | 14 |
 
 * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->

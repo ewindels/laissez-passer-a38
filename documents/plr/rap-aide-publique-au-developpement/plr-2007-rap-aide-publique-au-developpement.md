@@ -2385,27 +2385,25 @@ La coopération franco-mexicaine, qui fait du cofinancement le principe structur
 
 Observations : La restitution des consommations d’AE en 2007 dont dispose le MAEE ne se superpose pas parfaitement à celle du système d’information, notamment en raison des opérations de retrait d’engagement. Il conviendrait donc de prendre en compte les restitutions d’AE et de CP qui sont données dans les tableaux récapitulatifs des autorisations d’engagement modifiés ci-dessous :
 
-<!-- tableau id=p081-t637 pages=81-82 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 Consommation 2007 |  |  |  |  |  |  |  |
-| › 01 | Animation et coordination de l’aide au développement | 29 324 690 | 6 741 82 | 4 |  | 36 066 514 | 36 196 514 |
-| + |  | 39 878 955 | 14 425 83 | 9 -3 889 | -1 058 414 |  | 53 242 491 |
-| › 02 | Affirmation de la dimension culturelle du développement | 78 863 772 | 35 655 00 | 0 | 69 945 851 | 184 464 623 | 184 634 623 |
-| + |  | 72 813 466 | 37 899 63 | 3 28 311 | 101 949 401 |  | 212 690 811 |
-| › 03 | Promotion de l’enseignement supérieur et recherche au service du développement | 34 758 477 | 9 774 000 |  | 85 483 532 | 130 016 009 | 130 016 009 |
-| + |  | 32 117 542 | 7 938 358 |  | 93 945 428 |  | 134 001328 |
-| › 04 | Aide en faveur du développement durable et lutte contre la pauvreté et les inégalités | 89 963 118 | 6 440 000 |  | 803 747 777 | 900 150 895 | 900 150 895 |
-| + |  | 83 143 802 | 1 764 800 |  | 704 046 883 |  | 788 955 485 |
-| › 05 | Participation aux débats sur les | 8 653 590 | 250 00 | 0 | 810 662 764 | 819 566 354 | 819 566 354 |
-| Prévision LFI 2007 Consommation 2007 |  |  |  |  |  |  |  |
-| › | enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement | 6 507 856 |  |  | 823 749 284 |  | 830 257 140 |
-| › 06 | Aide aux populations touchées par les crises | 1 208 134 |  |  | 68 514 852 | 69 722 986 | 69 722 986 |
-| + |  | 2 157 000 | 603 644 |  | 68 307 091 |  | 71 067 735 |
-| Totaux des AE prévues |  | 242 771 781 | 58 860 824 |  | 1 838 354 776 | 2 139 987 381 | 2 140 287 381 |
-| Ouvertures et annulations (y.c. FDC et ADP) |  | -155 711 |  |  | -35 508 264 |  | -35 663 975 |
-| Totaux des AE ouvertes |  | 242 616 070 |  |  | 1 861 707 336 |  | 2 104 323 406 |
-| Totaux des AE consommées |  | 236 618 621 | 62 632 274 | 24 422 | 1 790 939 673 |  | 2 090 214 990 |
+<!-- tableau id=p081-t637 pages=81-82 lignes="Prévision LFI 2007|Consommation 2007" -->
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Animation et coordination de l’aide au développement | Prévision LFI 2007 | 29 324 690 | 6 741 82 | 4 |  | 36 066 514 | 36 196 514 |
+| + |  | Consommation 2007 | 39 878 955 | 14 425 83 | 9 -3 889 | -1 058 414 |  | 53 242 491 |
+| 02 | Affirmation de la dimension culturelle du développement | Prévision LFI 2007 | 78 863 772 | 35 655 00 | 0 | 69 945 851 | 184 464 623 | 184 634 623 |
+| + |  | Consommation 2007 | 72 813 466 | 37 899 63 | 3 28 311 | 101 949 401 |  | 212 690 811 |
+| 03 | Promotion de l’enseignement supérieur et recherche au service du développement | Prévision LFI 2007 | 34 758 477 | 9 774 000 |  | 85 483 532 | 130 016 009 | 130 016 009 |
+| + |  | Consommation 2007 | 32 117 542 | 7 938 358 |  | 93 945 428 |  | 134 001328 |
+| 04 | Aide en faveur du développement durable et lutte contre la pauvreté et les inégalités | Prévision LFI 2007 | 89 963 118 | 6 440 000 |  | 803 747 777 | 900 150 895 | 900 150 895 |
+| + |  | Consommation 2007 | 83 143 802 | 1 764 800 |  | 704 046 883 |  | 788 955 485 |
+| 05 Prévision LFI 2007 Consommation 2007 | Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement | Prévision LFI 2007 | 8 653 590 | 250 00 | 0 | 810 662 764 | 819 566 354 | 819 566 354 |
+| + |  | Consommation 2007 | 6 507 856 |  |  | 823 749 284 |  | 830 257 140 |
+| 06 | Aide aux populations touchées par les crises | Prévision LFI 2007 | 1 208 134 |  |  | 68 514 852 | 69 722 986 | 69 722 986 |
+| + |  | Consommation 2007 | 2 157 000 | 603 644 |  | 68 307 091 |  | 71 067 735 |
+| Totaux des AE prévues |  |  | 242 771 781 | 58 860 824 |  | 1 838 354 776 | 2 139 987 381 | 2 140 287 381 |
+| Ouvertures et annulations (y.c. FDC et ADP) |  |  | -155 711 |  |  | -35 508 264 |  | -35 663 975 |
+| Totaux des AE ouvertes |  |  | 242 616 070 |  |  | 1 861 707 336 |  | 2 104 323 406 |
+| Totaux des AE consommées |  |  | 236 618 621 | 62 632 274 | 24 422 | 1 790 939 673 |  | 2 090 214 990 |
 <!-- /tableau -->
 
 <!-- p. 82 -->

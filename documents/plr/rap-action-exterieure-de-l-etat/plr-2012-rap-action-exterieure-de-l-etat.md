@@ -5825,19 +5825,19 @@ Les investissements de l’Agence s’élèvent à 51,2€ en 2012 (58,7 M€ en
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p180-t179 pages=180 unite="(en milliers d’euros)" -->
+<!-- tableau id=p180-t179 pages=180 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| programme 151 |  |  | 117 970 |  | 117 970 |
-| + | 0 | 0 | 116 669 | 0 | 116 669 |
-| programme 185 EGD | 110 768 | 221 887 |  | 28 077 | 360 732 |
-| + | 108 235 | 222 967 | 0 | 22 508 | 353 710 |
-| programme 185 hors EGD | 561 073 | 34 410 |  | 30 700 | 626 183 |
-| + | 564 769 | 37 486 | 0 | 28 723 | 630 978 |
-| Total des crédits prévus | 671 841 | 256 297 | 117 970 | 58 777 | 1 104 885 |
-| Total des crédits consommés | 673 004 | 260 453 | 116 669 | 51 231 | 1 101 357 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| programme 151 | Prévision |  |  | 117 970 |  | 117 970 |
+| + | Consommation | 0 | 0 | 116 669 | 0 | 116 669 |
+| programme 185 EGD | Prévision | 110 768 | 221 887 |  | 28 077 | 360 732 |
+| + | Consommation | 108 235 | 222 967 | 0 | 22 508 | 353 710 |
+| programme 185 hors EGD | Prévision | 561 073 | 34 410 |  | 30 700 | 626 183 |
+| + | Consommation | 564 769 | 37 486 | 0 | 28 723 | 630 978 |
+| Total des crédits prévus |  | 671 841 | 256 297 | 117 970 | 58 777 | 1 104 885 |
+| Total des crédits consommés |  | 673 004 | 260 453 | 116 669 | 51 231 | 1 101 357 |
 <!-- /tableau -->
 
 Les charges non décaissables (comptes 68 et 675) ont été déduites du fonctionnement pour un montant de 19,1 M€ en BP 2012 et 21,6 M€ en exécution 2012.
@@ -7735,31 +7735,28 @@ Il convient de souligner enfin que ce bilan financier n’a pas été obtenu en 
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p243-t254 pages=243 -->
+<!-- tableau id=p243-t254 pages=243 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |
-| 01 | Organisation du sommet du G8 | 3 000 000 |  | 3 000 000 | 3 000 000 |
-| + |  | 309 366 |  | 309 366 |  |
-| 02 | Organisation du sommet du G20 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| + |  | 13 088 380 |  | 13 088 380 |  |
-| 03 | Activités diplomatiques |  |  |  |  |
-|  | préparatoires aux sommets du G20 et du G8 | 2 255 398 | 63 350 | 2 318 748 |  |
-| 04 | Organisation de réunions relevant |  |  |  |  |
-|  | de la compétence du ministère des affaires étrangères et européennes | 192 291 |  | 192 291 |  |
-| 05 | Organisation de réunions relevant de la compétence du ministère de | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + |  | 71 965 |  | 71 965 |  |
-|  | l’économie, de l’industrie et de l’emploi |  |  |  |  |
-| 06 | Activités interministérielles | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + |  | 669 623 |  | 669 623 |  |
-| Total des CP prévus en LFI |  | 20 000 000 |  | 20 000 000 | 20 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -3 030 125 |  | -3 030 125 |  |
-| Total des CP ouverts |  | 16 969 875 |  | 16 969 875 |  |
-| Total des CP consommés |  | 16 587 023 | 63 350 | 16 650 373 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Organisation du sommet du G8 | Prévision LFI 2012 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| + |  | Consommation 2012 | 309 366 |  | 309 366 |  |
+| 02 | Organisation du sommet du G20 | Prévision LFI 2012 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + |  | Consommation 2012 | 13 088 380 |  | 13 088 380 |  |
+| 03 | Activités diplomatiques préparatoires aux sommets du G20 et du G8 |  |  |  |  |  |
+| + |  | Consommation 2012 | 2 255 398 | 63 350 | 2 318 748 |  |
+| 04 | Organisation de réunions relevant de la compétence du ministère des affaires étrangères et européennes |  |  |  |  |  |
+| + |  | Consommation 2012 | 192 291 |  | 192 291 |  |
+| 05 | Organisation de réunions relevant de la compétence du ministère de l’économie, de l’industrie et de l’emploi | Prévision LFI 2012 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + |  | Consommation 2012 | 71 965 |  | 71 965 |  |
+| 06 | Activités interministérielles | Prévision LFI 2012 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + |  | Consommation 2012 | 669 623 |  | 669 623 |  |
+| Total des CP prévus en LFI |  |  | 20 000 000 |  | 20 000 000 | 20 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | Prévision LFI 2012 | -3 030 125 |  | -3 030 125 |  |
+| Total des CP ouverts |  | Prévision LFI 2012 | 16 969 875 |  | 16 969 875 |  |
+| Total des CP consommés |  |  | 16 587 023 | 63 350 | 16 650 373 |  |
 <!-- /tableau -->
 
 <!-- p. 244 -->

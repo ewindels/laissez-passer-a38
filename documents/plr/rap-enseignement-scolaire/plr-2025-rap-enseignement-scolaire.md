@@ -12892,29 +12892,29 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p336-t561 pages=336 -->
+<!-- tableau id=p336-t561 pages=336 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| CEREQ - Centre d'Études et de Recherches sur les Qualifications | 0 | 92 | 7 | 0 | 3 | 0 |
-| + | 0 | 99 | 8 | 0 | 4 | 0 |
-| + | 0 | 87 | 7 | 0 | 3 | 0 |
-| FEI – France éducation international | 0 | 245 | 18 | 0 | 14 | 4 |
-| + | 0 | 251 | 26 | 0 | 16 | 3 |
-| + | 0 | 249 | 20 | 0 | 15 | 4 |
-| CNED - Centre national d'enseignement à distance | 0 | 878 | 22 | 0 | 8 | 0 |
-| + | 0 | 927 | 30 | 0 | 14 | 0 |
-| + | 0 | 890 | 22 | 0 | 12 | 0 |
-| ONISEP - Office national d'information sur les enseignements et les professions | 0 | 301 | 20 | 0 | 8 | 0 |
-| + | 0 | 316 | 32 | 0 | 12 | 0 |
-| + | 0 | 295 | 22 | 0 | 8 | 2 |
-| Réseau Canopé | 3 | 1 185 | 64 | 0 | 11 | 0 |
-| + | 1 | 1 237 | 64 | 0 | 11 | 3 |
-| + | 1 | 1 134 | 61 | 0 | 8 | 0 |
-| Total | 3 | 2 701 | 131 | 0 | 44 | 4 |
-| + | 1 | 2 830 | 160 | 0 | 57 | 6 |
-| + | 1 | 2 655 | 132 | 0 | 46 | 6 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CEREQ - Centre d'Études et de Recherches sur les Qualifications | Réalisation 2024 | 0 | 92 | 7 | 0 | 3 | 0 |
+| + | Prévision 2025 | 0 | 99 | 8 | 0 | 4 | 0 |
+| + | Réalisation 2025 | 0 | 87 | 7 | 0 | 3 | 0 |
+| FEI – France éducation international | Réalisation 2024 | 0 | 245 | 18 | 0 | 14 | 4 |
+| + | Prévision 2025 | 0 | 251 | 26 | 0 | 16 | 3 |
+| + | Réalisation 2025 | 0 | 249 | 20 | 0 | 15 | 4 |
+| CNED - Centre national d'enseignement à distance | Réalisation 2024 | 0 | 878 | 22 | 0 | 8 | 0 |
+| + | Prévision 2025 | 0 | 927 | 30 | 0 | 14 | 0 |
+| + | Réalisation 2025 | 0 | 890 | 22 | 0 | 12 | 0 |
+| ONISEP - Office national d'information sur les enseignements et les professions | Réalisation 2024 | 0 | 301 | 20 | 0 | 8 | 0 |
+| + | Prévision 2025 | 0 | 316 | 32 | 0 | 12 | 0 |
+| + | Réalisation 2025 | 0 | 295 | 22 | 0 | 8 | 2 |
+| Réseau Canopé | Réalisation 2024 | 3 | 1 185 | 64 | 0 | 11 | 0 |
+| + | Prévision 2025 | 1 | 1 237 | 64 | 0 | 11 | 3 |
+| + | Réalisation 2025 | 1 | 1 134 | 61 | 0 | 8 | 0 |
+| Total | Réalisation 2024 | 3 | 2 701 | 131 | 0 | 44 | 4 |
+| + | Prévision 2025 | 1 | 2 830 | 160 | 0 | 57 | 6 |
+| + | Réalisation 2025 | 1 | 2 655 | 132 | 0 | 46 | 6 |
 <!-- /tableau -->
 
 <!-- p. 337 -->

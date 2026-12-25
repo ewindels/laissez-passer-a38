@@ -15420,27 +15420,27 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p369-t182 pages=369 unite="(en milliers d’euros)" -->
+<!-- tableau id=p369-t182 pages=369 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| (A1) RST sur les ressources, les milieux et leur biodiversité | 32 374 | 17 974 |  | 1 027 | 51 375 |
-| + | 32 657 | 14 915 |  | 523 | 48 095 |
-| (A2) RST sur les systèmes de production et de transformation associés | 39 686 | 19 780 |  | 1 261 | 60 727 |
-| + | 38 207 | 16 963 |  | 838 | 56 008 |
-| (A3) RST sur les systèmes socio-économiques associés | 8 457 | 5 091 |  | 270 | 13 818 |
-| + | 8 619 | 4 776 |  | 56 | 13 451 |
-| (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 5 779 | 3 085 |  | 184 | 9 048 |
-| + | 5 262 | 2 256 |  | 467 | 7 985 |
-| (A5) RST pour la sécurité alimentaire, sanitaire, environnementale | 18 164 | 10 592 |  | 578 | 29 334 |
-| + | 17 651 | 11 154 |  | 636 | 29 441 |
-| (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 5 978 | 2 293 |  | 190 | 8 461 |
-| + | 6 154 | 1 987 |  | 123 | 8 264 |
-| (A8) Moyens généraux et d’appui à la recherche | 21 019 | 11 782 |  | 2 310 | 35 111 |
-| + | 21 016 | 15 310 |  | 3 999 | 40 325 |
-| Total des crédits prévus | 131 457 | 70 597 |  | 5 820 | 207 874 |
-| Total des crédits consommés | 129 566 | 67 361 |  | 6 642 | 203 569 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| (A1) RST sur les ressources, les milieux et leur biodiversité | Prévision | 32 374 | 17 974 |  | 1 027 | 51 375 |
+| + | Consommation | 32 657 | 14 915 |  | 523 | 48 095 |
+| (A2) RST sur les systèmes de production et de transformation associés | Prévision | 39 686 | 19 780 |  | 1 261 | 60 727 |
+| + | Consommation | 38 207 | 16 963 |  | 838 | 56 008 |
+| (A3) RST sur les systèmes socio-économiques associés | Prévision | 8 457 | 5 091 |  | 270 | 13 818 |
+| + | Consommation | 8 619 | 4 776 |  | 56 | 13 451 |
+| (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | Prévision | 5 779 | 3 085 |  | 184 | 9 048 |
+| + | Consommation | 5 262 | 2 256 |  | 467 | 7 985 |
+| (A5) RST pour la sécurité alimentaire, sanitaire, environnementale | Prévision | 18 164 | 10 592 |  | 578 | 29 334 |
+| + | Consommation | 17 651 | 11 154 |  | 636 | 29 441 |
+| (A6) Diffusion, valorisation et transfert des connaissances et des technologies | Prévision | 5 978 | 2 293 |  | 190 | 8 461 |
+| + | Consommation | 6 154 | 1 987 |  | 123 | 8 264 |
+| (A8) Moyens généraux et d’appui à la recherche | Prévision | 21 019 | 11 782 |  | 2 310 | 35 111 |
+| + | Consommation | 21 016 | 15 310 |  | 3 999 | 40 325 |
+| Total des crédits prévus |  | 131 457 | 70 597 |  | 5 820 | 207 874 |
+| Total des crédits consommés |  | 129 566 | 67 361 |  | 6 642 | 203 569 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -18138,78 +18138,71 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 
 #### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p444-t254 pages=444-445 -->
+<!-- tableau id=p444-t254 pages=444-445 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 | Recherche dans le domaine de l’énergie | 667 600 000 | 500 000 |  | 668 100 000 | 668 100 000 |
-| + |  | 629 310 273 | 454 287 |  | 629 764 560 |  |
-|  | 10-01 Commissariat à l’énergie atomique et aux énergies alternatives (CEA) | 520 000 000 |  |  | 520 000 000 | 520 000 000 |
-| + |  | 487 201 654 |  |  | 487 201 654 |  |
-|  | 10-02 IFP Energies nouvelles (IFPEN) | 146 600 000 |  |  | 146 600 000 | 146 600 000 |
-| + |  | 141 200 044 |  |  | 141 200 044 |  |
-|  | 10-03 Gestion des matières et déchets radioactifs : CNE - reprise des | 1 000 000 | 500 000 |  | 1 500 000 | 1 500 000 |
-| + |  | 908 575 | 454 287 |  | 1 362 862 |  |
-|  | sources |  |  |  |  |  |
-| › 11 | Recherche dans le domaine des risques | 214 588 070 |  |  | 214 588 070 | 214 588 070 |
-| + |  | 207 018 642 |  |  | 207 018 642 |  |
-|  | 11-01 Institut national de l’environnement industriel et des risques (INERIS) | 8 300 000 |  |  | 8 300 000 | 8 300 000 |
-| + |  | 7 761 156 |  |  | 7 761 156 |  |
-|  | 11-02 Institut de radioprotection et de sûreté nucléaire (IRSN) | 206 288 070 |  |  | 206 288 070 | 206 288 070 |
-| + |  | 199 257 486 |  |  | 199 257 486 |  |
-| › 12 | Recherche dans le domaine des transports, de la construction et de | 89 500 000 | 22 910 000 |  | 112 410 000 | 112 410 000 |
-| + |  | 87 612 139 | 20 816 030 |  | 108 428 169 |  |
-| › | l’aménagement |  |  |  |  |  |
-|  | 12-01 Institut français des sciences et technologies des transports, de | 89 500 000 | 0 |  | 89 500 000 | 89 500 000 |
-| + |  | 87 612 139 |  |  | 87 612 139 |  |
-|  | l’aménagement et des réseaux |  |  |  |  |  |
-|  | (IFSTTAR) |  |  |  |  |  |
-|  | 12-03 Centre scientifique et technique du bâtiment (CSTB) |  | 22 910 000 |  | 22 910 000 | 22 910 000 |
-| + |  |  | 20 816 030 |  | 20 816 030 |  |
-| › 13 | Recherche partenariale dans le développement et l’aménagement | 31 400 000 | 8 000 000 |  | 39 400 000 | 39 400 000 |
-| + |  | 14 188 346 | 8 436 188 |  | 22 624 534 |  |
-| › | durable |  |  |  |  |  |
-|  | 13-01 Agence nationale chargée de la sécurité sanitaire de l’alimentation, de | 1 600 000 |  |  | 1 600 000 | 1 600 000 |
-| + |  | 1 506 640 |  |  | 1 506 640 |  |
-|  | l’environnement et du travail (ANSES) |  |  |  |  |  |
-|  | 13-02 Agence de l’environnement et de la maîtrise de l’énergie (ADEME) | 28 300 000 |  |  | 28 300 000 | 28 300 000 |
-| + |  | 9 765 122 |  |  | 9 765 122 |  |
-| › 13-03 | Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport (PREDIT) | 356 859 | 1 903 248 |  | 2 260 107 | 2 260 107 |
-| + |  | 1 293 539 | 1 066 209 |  | 2 359 748 |  |
-|  | 13-05 Construction (PREBAT, C2D2, | 171 333 | 913 774 |  | 1 085 107 | 1 085 107 |
-|  | RGCU) | -103 241 | 749 674 |  | 646 433 |  |
-|  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 300 672 | 1 603 584 |  | 1 904 256 | 1 904 256 |
-| + |  | 845 971 | 791 735 |  | 1 637 706 |  |
-|  | 13-07 Changement global (GMES, adaptation au changement climatique) | 142 777 | 761 478 |  | 904 255 | 904 255 |
-| + |  | 92 362 | 814 229 |  | 906 591 |  |
-|  | 13-08 Risque, santé, environnement | 284 714 | 1 518 476 |  | 1 803 190 | 1 803 190 |
-| + |  | 398 063 | 4 363 568 |  | 4 761 631 |  |
-|  | 13-09 Biodiversité | 142 777 | 761 478 |  | 904 255 | 904 255 |
-| + |  | 87 365 | 529 985 |  | 617 350 |  |
-|  | 13-10 Innovation et prospective dans le domaine du développement et de | 100 868 | 537 962 |  | 638 830 | 638 830 |
-| + |  | 302 525 | 120 788 |  | 423 313 |  |
-|  | l’aménagement durable |  |  |  |  |  |
-| › 14 | Recherche et développement dans le domaine de l’aéronautique civile |  | 60 000 000 | 72 500 000 | 132 500 000 | 332 500 000 |
-| + |  |  | 60 115 220 | 259 973 043 | 320 088 263 |  |
-|  | 14-01 Recherches en amont |  | 59 872 000 |  | 59 872 000 | 59 872 000 |
-| + |  |  | 59 587 220 |  | 59 587 220 |  |
-|  | 14-02 Subventions à des organismes de recherche |  | 128 000 |  | 128 000 | 128 000 |
-| + |  |  | 528 000 |  | 528 000 |  |
-|  | 14-03 Equipementier |  |  | 22 500 000 | 22 500 000 | 22 500 000 |
-| + |  |  | 0 | 9 973 043 | 9 973 043 |  |
-|  | 14-04 Avions |  |  | 50 000 000 | 50 000 000 | 250 000 000 |
-| + |  |  |  | 250 000 000 | 250 000 000 |  |
-| › 14-05 | Moteurs |  |  |  |  |  |
-| › 14-06 | Hélicoptères |  |  |  |  |  |
-| › 15 | Charges nucléaires de long terme des installations du CEA | 249 000 000 |  |  | 249 000 000 | 249 000 000 |
-| + |  | 249 000 000 |  |  | 249 000 000 |  |
-| Total des AE prévues en LFI |  | 1 252 088 070 | 91 410 000 | 72 500 000 | 1 415 998 070 | 1 615 998 070 |
-| Ouvertures par voie de FDC et ADP |  | \+200 403 995 |  |  | \+200 403 995 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -56 135 968 |  |  | -56 135 968 |  |
-| Total des AE ouvertes |  | 1 560 266 097 |  |  | 1 560 266 097 |  |
-| Total des AE consommées |  | 1 187 129 400 | 89 821 725 | 259 973 043 | 1 536 924 168 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 | Recherche dans le domaine de l’énergie | Prévision LFI 2013 | 667 600 000 | 500 000 |  | 668 100 000 | 668 100 000 |
+| + |  | Consommation 2013 | 629 310 273 | 454 287 |  | 629 764 560 |  |
+| › 10-01 | Commissariat à l’énergie atomique et aux énergies alternatives (CEA) | Prévision LFI 2013 | 520 000 000 |  |  | 520 000 000 | 520 000 000 |
+| + |  | Consommation 2013 | 487 201 654 |  |  | 487 201 654 |  |
+| › 10-02 | IFP Energies nouvelles (IFPEN) | Prévision LFI 2013 | 146 600 000 |  |  | 146 600 000 | 146 600 000 |
+| + |  | Consommation 2013 | 141 200 044 |  |  | 141 200 044 |  |
+| › 10-03 | Gestion des matières et déchets radioactifs : CNE - reprise des sources | Prévision LFI 2013 | 1 000 000 | 500 000 |  | 1 500 000 | 1 500 000 |
+| + |  | Consommation 2013 | 908 575 | 454 287 |  | 1 362 862 |  |
+| 11 | Recherche dans le domaine des risques | Prévision LFI 2013 | 214 588 070 |  |  | 214 588 070 | 214 588 070 |
+| + |  | Consommation 2013 | 207 018 642 |  |  | 207 018 642 |  |
+| › 11-01 | Institut national de l’environnement industriel et des risques (INERIS) | Prévision LFI 2013 | 8 300 000 |  |  | 8 300 000 | 8 300 000 |
+| + |  | Consommation 2013 | 7 761 156 |  |  | 7 761 156 |  |
+| › 11-02 | Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2013 | 206 288 070 |  |  | 206 288 070 | 206 288 070 |
+| + |  | Consommation 2013 | 199 257 486 |  |  | 199 257 486 |  |
+| 12 | Recherche dans le domaine des transports, de la construction et de l’aménagement | Prévision LFI 2013 | 89 500 000 | 22 910 000 |  | 112 410 000 | 112 410 000 |
+| + |  | Consommation 2013 | 87 612 139 | 20 816 030 |  | 108 428 169 |  |
+| › 12-01 | Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2013 | 89 500 000 | 0 |  | 89 500 000 | 89 500 000 |
+| + |  | Consommation 2013 | 87 612 139 |  |  | 87 612 139 |  |
+| › 12-03 | Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2013 |  | 22 910 000 |  | 22 910 000 | 22 910 000 |
+| + |  | Consommation 2013 |  | 20 816 030 |  | 20 816 030 |  |
+| 13 | Recherche partenariale dans le développement et l’aménagement durable | Prévision LFI 2013 | 31 400 000 | 8 000 000 |  | 39 400 000 | 39 400 000 |
+| + |  | Consommation 2013 | 14 188 346 | 8 436 188 |  | 22 624 534 |  |
+| › 13-01 | Agence nationale chargée de la sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) | Prévision LFI 2013 | 1 600 000 |  |  | 1 600 000 | 1 600 000 |
+| + |  | Consommation 2013 | 1 506 640 |  |  | 1 506 640 |  |
+| › 13-02 | Agence de l’environnement et de la maîtrise de l’énergie (ADEME) | Prévision LFI 2013 | 28 300 000 |  |  | 28 300 000 | 28 300 000 |
+| + |  | Consommation 2013 | 9 765 122 |  |  | 9 765 122 |  |
+| › 13-03 | Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |  |
+| › 13-04 | Recherche en matière de transport (PREDIT) | Prévision LFI 2013 | 356 859 | 1 903 248 |  | 2 260 107 | 2 260 107 |
+| + |  | Consommation 2013 | 1 293 539 | 1 066 209 |  | 2 359 748 |  |
+| › 13-05 | Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2013 | 171 333 | 913 774 |  | 1 085 107 | 1 085 107 |
+| + |  | Consommation 2013 | -103 241 | 749 674 |  | 646 433 |  |
+| › 13-06 | Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2013 | 300 672 | 1 603 584 |  | 1 904 256 | 1 904 256 |
+| + |  | Consommation 2013 | 845 971 | 791 735 |  | 1 637 706 |  |
+| › 13-07 | Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2013 | 142 777 | 761 478 |  | 904 255 | 904 255 |
+| + |  | Consommation 2013 | 92 362 | 814 229 |  | 906 591 |  |
+| › 13-08 | Risque, santé, environnement | Prévision LFI 2013 | 284 714 | 1 518 476 |  | 1 803 190 | 1 803 190 |
+| + |  | Consommation 2013 | 398 063 | 4 363 568 |  | 4 761 631 |  |
+| › 13-09 | Biodiversité | Prévision LFI 2013 | 142 777 | 761 478 |  | 904 255 | 904 255 |
+| + |  | Consommation 2013 | 87 365 | 529 985 |  | 617 350 |  |
+| › 13-10 | Innovation et prospective dans le domaine du développement et de l’aménagement durable | Prévision LFI 2013 | 100 868 | 537 962 |  | 638 830 | 638 830 |
+| + |  | Consommation 2013 | 302 525 | 120 788 |  | 423 313 |  |
+| 14 | Recherche et développement dans le domaine de l’aéronautique civile | Prévision LFI 2013 |  | 60 000 000 | 72 500 000 | 132 500 000 | 332 500 000 |
+| + |  | Consommation 2013 |  | 60 115 220 | 259 973 043 | 320 088 263 |  |
+| › 14-01 | Recherches en amont | Prévision LFI 2013 |  | 59 872 000 |  | 59 872 000 | 59 872 000 |
+| + |  | Consommation 2013 |  | 59 587 220 |  | 59 587 220 |  |
+| › 14-02 | Subventions à des organismes de recherche | Prévision LFI 2013 |  | 128 000 |  | 128 000 | 128 000 |
+| + |  | Consommation 2013 |  | 528 000 |  | 528 000 |  |
+| › 14-03 | Equipementier | Prévision LFI 2013 |  |  | 22 500 000 | 22 500 000 | 22 500 000 |
+| + |  | Consommation 2013 |  | 0 | 9 973 043 | 9 973 043 |  |
+| › 14-04 | Avions | Prévision LFI 2013 |  |  | 50 000 000 | 50 000 000 | 250 000 000 |
+| + |  | Consommation 2013 |  |  | 250 000 000 | 250 000 000 |  |
+| › 14-05 | Moteurs |  |  |  |  |  |  |
+| › 14-06 | Hélicoptères |  |  |  |  |  |  |
+| 15 | Charges nucléaires de long terme des installations du CEA | Prévision LFI 2013 | 249 000 000 |  |  | 249 000 000 | 249 000 000 |
+| + |  | Consommation 2013 | 249 000 000 |  |  | 249 000 000 |  |
+| Total des AE prévues en LFI |  |  | 1 252 088 070 | 91 410 000 | 72 500 000 | 1 415 998 070 | 1 615 998 070 |
+| Ouvertures par voie de FDC et ADP |  |  | \+200 403 995 |  |  | \+200 403 995 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -56 135 968 |  |  | -56 135 968 |  |
+| Total des AE ouvertes |  |  | 1 560 266 097 |  |  | 1 560 266 097 |  |
+| Total des AE consommées |  |  | 1 187 129 400 | 89 821 725 | 259 973 043 | 1 536 924 168 |  |
 <!-- /tableau -->
 
 <!-- p. 445 -->
@@ -18220,77 +18213,70 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 
 #### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p446-t254 pages=446-447 -->
+<!-- tableau id=p446-t254 pages=446-447 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 | Recherche dans le domaine de l’énergie | 667 600 000 | 500 000 |  | 668 100 000 | 668 100 000 |
-| + |  | 624 110 273 | 454 287 |  | 624 564 560 |  |
-|  | 10-01 Commissariat à l’énergie atomique et aux énergies alternatives (CEA) | 520 000 000 |  |  | 520 000 000 | 520 000 000 |
-| + |  | 487 201 654 |  |  | 487 201 654 |  |
-|  | 10-02 IFP Energies nouvelles (IFPEN) | 146 600 000 |  |  | 146 600 000 | 146 600 000 |
-| + |  | 136 000 044 |  |  | 136 000 044 |  |
-|  | 10-03 Gestion des matières et déchets radioactifs : CNE - reprise des | 1 000 000 | 500 000 |  | 1 500 000 | 1 500 000 |
-| + |  | 908 575 | 454 287 |  | 1 362 862 |  |
-|  | sources |  |  |  |  |  |
-| › 11 | Recherche dans le domaine des risques | 214 588 070 |  |  | 214 588 070 | 214 588 070 |
-| + |  | 207 018 642 |  |  | 207 018 642 |  |
-|  | 11-01 Institut national de l’environnement industriel et des risques (INERIS) | 8 300 000 |  |  | 8 300 000 | 8 300 000 |
-| + |  | 7 761 156 |  |  | 7 761 156 |  |
-|  | 11-02 Institut de radioprotection et de sûreté nucléaire (IRSN) | 206 288 070 |  |  | 206 288 070 | 206 288 070 |
-| + |  | 199 257 486 |  |  | 199 257 486 |  |
-| › 12 | Recherche dans le domaine des transports, de la construction et de | 89 500 000 | 22 910 000 |  | 112 410 000 | 112 410 000 |
-| + |  | 87 612 139 | 20 816 030 |  | 108 428 169 |  |
-| › | l’aménagement |  |  |  |  |  |
-|  | 12-01 Institut français des sciences et technologies des transports, de | 89 500 000 | 0 |  | 89 500 000 | 89 500 000 |
-| + |  | 87 612 139 |  |  | 87 612 139 |  |
-|  | l’aménagement et des réseaux |  |  |  |  |  |
-|  | (IFSTTAR) |  |  |  |  |  |
-|  | 12-03 Centre scientifique et technique du bâtiment (CSTB) |  | 22 910 000 |  | 22 910 000 | 22 910 000 |
-| + |  |  | 20 816 030 |  | 20 816 030 |  |
-| › 13 | Recherche partenariale dans le développement et l’aménagement | 32 200 000 | 10 500 000 |  | 42 700 000 | 42 700 000 |
-| + |  | 16 510 240 | 10 701 219 |  | 27 211 459 |  |
-| › | durable |  |  |  |  |  |
-|  | 13-01 Agence nationale chargée de la sécurité sanitaire de l’alimentation, de | 1 600 000 |  |  | 1 600 000 | 1 600 000 |
-| + |  | 1 506 640 |  |  | 1 506 640 |  |
-|  | l’environnement et du travail (ANSES) |  |  |  |  |  |
-|  | 13-02 Agence de l’environnement et de la maîtrise de l’énergie (ADEME) | 28 300 000 |  |  | 28 300 000 | 28 300 000 |
-| + |  | 10 911 377 |  |  | 10 911 377 |  |
-| › 13-03 | Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport (PREDIT) | 760 517 | 2 222 030 |  | 2 982 547 | 2 982 547 |
-| + |  | 1 906 778 | 1 898 344 |  | 3 805 122 |  |
-|  | 13-05 Construction (PREBAT, C2D2, | 200 767 | 1 086 092 |  | 1 286 859 | 1 286 859 |
-|  | RGCU) | 141 634 | 1 540 381 |  | 1 682 015 |  |
-|  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 362 163 | 2 033 672 |  | 2 395 835 | 2 395 835 |
-| + |  | 1 171 926 | 2 685 796 |  | 3 857 722 |  |
-|  | 13-07 Changement global (GMES, adaptation au changement climatique) | 181 616 | 1 415 910 |  | 1 597 526 | 1 597 526 |
-| + |  | 66 314 | 1 600 870 |  | 1 667 184 |  |
-|  | 13-08 Risque, santé, environnement | 249 432 | 1 523 838 |  | 1 773 270 | 1 773 270 |
-| + |  | 5 978 | 1 690 233 |  | 1 696 211 |  |
-|  | 13-09 Biodiversité | 205 981 | 1 609 912 |  | 1 815 893 | 1 815 893 |
-| + |  | 183 838 | 897 768 |  | 1 081 606 |  |
-|  | 13-10 Innovation et prospective dans le domaine du développement et de | 339 524 | 608 546 |  | 948 070 | 948 070 |
-| + |  | 615 755 | 387 827 |  | 1 003 582 |  |
-|  | l’aménagement durable |  |  |  |  |  |
-| › 14 | Recherche et développement dans le domaine de l’aéronautique civile |  | 65 700 000 | 25 500 000 | 91 200 000 | 291 200 000 |
-| + |  |  | 67 587 326 | 214 919 635 | 282 506 961 |  |
-|  | 14-01 Recherches en amont |  | 65 572 000 |  | 65 572 000 | 65 572 000 |
-| + |  |  | 63 059 326 |  | 63 059 326 |  |
-|  | 14-02 Subventions à des organismes de recherche |  | 128 000 |  | 128 000 | 128 000 |
-| + |  |  | 528 000 |  | 528 000 |  |
-|  | 14-03 Equipementier |  |  | 25 500 000 | 25 500 000 | 25 500 000 |
-| + |  |  | 4 000 000 | 9 477 312 | 13 477 312 |  |
-| › 14-04 | Avions |  |  | 205 442 323 | 205 442 323 | 200 000 000 |
-| › 14-05 | Moteurs |  |  |  |  |  |
-| › 14-06 | Hélicoptères |  |  |  |  |  |
-| › 15 | Charges nucléaires de long terme des installations du CEA | 249 000 000 |  |  | 249 000 000 | 249 000 000 |
-| + |  | 249 000 000 |  |  | 249 000 000 |  |
-| Total des CP prévus en LFI |  | 1 252 888 070 | 99 610 000 | 25 500 000 | 1 377 998 070 | 1 577 998 070 |
-| Ouvertures par voie de FDC et ADP |  | \+200 403 995 |  |  | \+200 403 995 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -54 320 815 |  |  | -54 320 815 |  |
-| Total des CP ouverts |  | 1 524 081 250 |  |  | 1 524 081 250 |  |
-| Total des CP consommés |  | 1 184 251 294 | 99 558 862 | 214 919 635 | 1 498 729 791 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 | Recherche dans le domaine de l’énergie | Prévision LFI 2013 | 667 600 000 | 500 000 |  | 668 100 000 | 668 100 000 |
+| + |  | Consommation 2013 | 624 110 273 | 454 287 |  | 624 564 560 |  |
+| › 10-01 | Commissariat à l’énergie atomique et aux énergies alternatives (CEA) | Prévision LFI 2013 | 520 000 000 |  |  | 520 000 000 | 520 000 000 |
+| + |  | Consommation 2013 | 487 201 654 |  |  | 487 201 654 |  |
+| › 10-02 | IFP Energies nouvelles (IFPEN) | Prévision LFI 2013 | 146 600 000 |  |  | 146 600 000 | 146 600 000 |
+| + |  | Consommation 2013 | 136 000 044 |  |  | 136 000 044 |  |
+| › 10-03 | Gestion des matières et déchets radioactifs : CNE - reprise des sources | Prévision LFI 2013 | 1 000 000 | 500 000 |  | 1 500 000 | 1 500 000 |
+| + |  | Consommation 2013 | 908 575 | 454 287 |  | 1 362 862 |  |
+| 11 | Recherche dans le domaine des risques | Prévision LFI 2013 | 214 588 070 |  |  | 214 588 070 | 214 588 070 |
+| + |  | Consommation 2013 | 207 018 642 |  |  | 207 018 642 |  |
+| › 11-01 | Institut national de l’environnement industriel et des risques (INERIS) | Prévision LFI 2013 | 8 300 000 |  |  | 8 300 000 | 8 300 000 |
+| + |  | Consommation 2013 | 7 761 156 |  |  | 7 761 156 |  |
+| › 11-02 | Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2013 | 206 288 070 |  |  | 206 288 070 | 206 288 070 |
+| + |  | Consommation 2013 | 199 257 486 |  |  | 199 257 486 |  |
+| 12 | Recherche dans le domaine des transports, de la construction et de l’aménagement | Prévision LFI 2013 | 89 500 000 | 22 910 000 |  | 112 410 000 | 112 410 000 |
+| + |  | Consommation 2013 | 87 612 139 | 20 816 030 |  | 108 428 169 |  |
+| › 12-01 | Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2013 | 89 500 000 | 0 |  | 89 500 000 | 89 500 000 |
+| + |  | Consommation 2013 | 87 612 139 |  |  | 87 612 139 |  |
+| › 12-03 | Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2013 |  | 22 910 000 |  | 22 910 000 | 22 910 000 |
+| + |  | Consommation 2013 |  | 20 816 030 |  | 20 816 030 |  |
+| 13 | Recherche partenariale dans le développement et l’aménagement durable | Prévision LFI 2013 | 32 200 000 | 10 500 000 |  | 42 700 000 | 42 700 000 |
+| + |  | Consommation 2013 | 16 510 240 | 10 701 219 |  | 27 211 459 |  |
+| › 13-01 | Agence nationale chargée de la sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) | Prévision LFI 2013 | 1 600 000 |  |  | 1 600 000 | 1 600 000 |
+| + |  | Consommation 2013 | 1 506 640 |  |  | 1 506 640 |  |
+| › 13-02 | Agence de l’environnement et de la maîtrise de l’énergie (ADEME) | Prévision LFI 2013 | 28 300 000 |  |  | 28 300 000 | 28 300 000 |
+| + |  | Consommation 2013 | 10 911 377 |  |  | 10 911 377 |  |
+| › 13-03 | Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |  |
+| › 13-04 | Recherche en matière de transport (PREDIT) | Prévision LFI 2013 | 760 517 | 2 222 030 |  | 2 982 547 | 2 982 547 |
+| + |  | Consommation 2013 | 1 906 778 | 1 898 344 |  | 3 805 122 |  |
+| › 13-05 | Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2013 | 200 767 | 1 086 092 |  | 1 286 859 | 1 286 859 |
+| + |  | Consommation 2013 | 141 634 | 1 540 381 |  | 1 682 015 |  |
+| › 13-06 | Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2013 | 362 163 | 2 033 672 |  | 2 395 835 | 2 395 835 |
+| + |  | Consommation 2013 | 1 171 926 | 2 685 796 |  | 3 857 722 |  |
+| › 13-07 | Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2013 | 181 616 | 1 415 910 |  | 1 597 526 | 1 597 526 |
+| + |  | Consommation 2013 | 66 314 | 1 600 870 |  | 1 667 184 |  |
+| › 13-08 | Risque, santé, environnement | Prévision LFI 2013 | 249 432 | 1 523 838 |  | 1 773 270 | 1 773 270 |
+| + |  | Consommation 2013 | 5 978 | 1 690 233 |  | 1 696 211 |  |
+| › 13-09 | Biodiversité | Prévision LFI 2013 | 205 981 | 1 609 912 |  | 1 815 893 | 1 815 893 |
+| + |  | Consommation 2013 | 183 838 | 897 768 |  | 1 081 606 |  |
+| › 13-10 | Innovation et prospective dans le domaine du développement et de l’aménagement durable | Prévision LFI 2013 | 339 524 | 608 546 |  | 948 070 | 948 070 |
+| + |  | Consommation 2013 | 615 755 | 387 827 |  | 1 003 582 |  |
+| 14 | Recherche et développement dans le domaine de l’aéronautique civile | Prévision LFI 2013 |  | 65 700 000 | 25 500 000 | 91 200 000 | 291 200 000 |
+| + |  | Consommation 2013 |  | 67 587 326 | 214 919 635 | 282 506 961 |  |
+| › 14-01 | Recherches en amont | Prévision LFI 2013 |  | 65 572 000 |  | 65 572 000 | 65 572 000 |
+| + |  | Consommation 2013 |  | 63 059 326 |  | 63 059 326 |  |
+| › 14-02 | Subventions à des organismes de recherche | Prévision LFI 2013 |  | 128 000 |  | 128 000 | 128 000 |
+| + |  | Consommation 2013 |  | 528 000 |  | 528 000 |  |
+| › 14-03 | Equipementier | Prévision LFI 2013 |  |  | 25 500 000 | 25 500 000 | 25 500 000 |
+| + |  | Consommation 2013 |  | 4 000 000 | 9 477 312 | 13 477 312 |  |
+| › 14-04 | Avions |  |  |  | 205 442 323 | 205 442 323 | 200 000 000 |
+| › 14-05 | Moteurs |  |  |  |  |  |  |
+| › 14-06 | Hélicoptères |  |  |  |  |  |  |
+| 15 | Charges nucléaires de long terme des installations du CEA | Prévision LFI 2013 | 249 000 000 |  |  | 249 000 000 | 249 000 000 |
+| + |  | Consommation 2013 | 249 000 000 |  |  | 249 000 000 |  |
+| Total des CP prévus en LFI |  |  | 1 252 888 070 | 99 610 000 | 25 500 000 | 1 377 998 070 | 1 577 998 070 |
+| Ouvertures par voie de FDC et ADP |  |  | \+200 403 995 |  |  | \+200 403 995 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -54 320 815 |  |  | -54 320 815 |  |
+| Total des CP ouverts |  |  | 1 524 081 250 |  |  | 1 524 081 250 |  |
+| Total des CP consommés |  |  | 1 184 251 294 | 99 558 862 | 214 919 635 | 1 498 729 791 |  |
 <!-- /tableau -->
 
 <!-- p. 447 -->
@@ -18303,74 +18289,66 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 
 #### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p448-t255 pages=448-449 -->
+<!-- tableau id=p448-t255 pages=448-449 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 | Recherche dans le domaine de l’énergie | 659 800 989 | 1 497 816 |  | 661 298 805 | 661 298 805 |
-| + |  | 579 687 265 | 50 662 949 |  |  | 630 350 214 |
-|  | 10-01 Commissariat à l’énergie atomique et aux énergies alternatives (CEA) | 513 159 747 |  |  | 513 159 747 | 513 159 747 |
-| + |  | 461 382 592 | 25 200 000 |  |  | 486 582 592 |
-|  | 10-02 IFP Energies nouvelles (IFPEN) | 146 641 242 |  |  | 146 641 242 | 146 641 242 |
-| + |  | 142 378 774 |  |  |  | 142 378 774 |
-|  | 10-03 Gestion des matières et déchets radioactifs : CNE - reprise des |  | 1 497 816 |  | 1 497 816 | 1 497 816 |
-| + |  | -24 074 101 | 25 462 949 |  |  | 1 388 848 |
-|  | sources |  |  |  |  |  |
-| › 11 | Recherche dans le domaine des risques | 220 125 956 |  |  | 220 125 956 | 220 125 956 |
-| + |  | 209 907 321 |  |  |  | 209 907 321 |
-|  | 11-01 Institut national de l’environnement industriel et des risques (INERIS) | 8 293 027 |  |  | 8 293 027 | 8 293 027 |
-| + |  | 7 895 564 |  |  |  | 7 895 564 |
-|  | 11-02 Institut de radioprotection et de sûreté nucléaire (IRSN) | 211 832 929 |  |  | 211 832 929 | 211 832 929 |
-| + |  | 202 011 757 |  |  |  | 202 011 757 |
-| › 12 | Recherche dans le domaine des transports, de la construction et de | 89 403 914 | 22 857 789 |  | 112 261 703 | 112 261 703 |
-| + |  | 86 522 800 | 21 194 862 |  |  | 107 717 662 |
-| › | l’aménagement |  |  |  |  |  |
-|  | 12-01 Institut français des sciences et technologies des transports, de | 89 403 914 |  |  | 89 403 914 | 89 403 914 |
-| + |  | 86 522 800 |  |  |  | 86 522 800 |
-|  | l’aménagement et des réseaux |  |  |  |  |  |
-|  | (IFSTTAR) |  |  |  |  |  |
-|  | 12-03 Centre scientifique et technique du bâtiment (CSTB) |  | 22 857 789 |  | 22 857 789 | 22 857 789 |
-| + |  |  | 21 194 862 |  |  | 21 194 862 |
-| › 13 | Recherche partenariale dans le développement et l’aménagement | 34 448 049 | 10 194 874 | 4 193 886 | 48 836 809 | 48 836 809 |
-| + |  | -190 764 342 | 7 042 935 | 2 251 237 |  | -181 470 170 |
-| › | durable |  |  |  |  |  |
-|  | 13-01 Agence nationale chargée de la sécurité sanitaire de l’alimentation, de | 1 598 989 |  |  | 1 598 989 | 1 598 989 |
-| + |  | -1 348 624 |  |  |  | -1 348 624 |
-|  | l’environnement et du travail (ANSES) |  |  |  |  |  |
-|  | 13-02 Agence de l’environnement et de la maîtrise de l’énergie (ADEME) | 30 300 415 |  |  | 30 300 415 | 30 300 415 |
-| + |  | -192 481 877 |  |  |  | -192 481 877 |
-|  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières |  |  | 4 193 886 | 4 193 886 | 4 193 886 |
-| + |  |  |  | 2 251 237 |  | 2 251 237 |
-|  | (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport (PREDIT) | 577 647 | 2 310 658 |  | 2 888 305 | 2 888 305 |
-| + |  | 1 127 161 | 2 026 179 |  |  | 3 153 340 |
-|  | 13-05 Construction (PREBAT, C2D2, | 351 667 | 1 406 704 |  | 1 758 371 | 1 758 371 |
-|  | RGCU) | 438 091 | 946 955 |  |  | 1 385 046 |
-|  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 534 702 | 2 138 868 |  | 2 673 570 | 2 673 570 |
-| + |  | 909 213 | 381 925 |  |  | 1 291 138 |
-|  | 13-07 Changement global (GMES, adaptation au changement climatique) | 318 571 | 1 274 322 |  | 1 592 893 | 1 592 893 |
-| + |  | 0 | 1 111 862 |  |  | 1 111 862 |
-|  | 13-08 Risque, santé, environnement | 338 481 | 1 353 966 |  | 1 692 447 | 1 692 447 |
-| + |  | 102 900 | 917 731 |  |  | 1 020 631 |
-|  | 13-09 Biodiversité | 318 571 | 1 274 322 |  | 1 592 893 | 1 592 893 |
-| + |  | 165 | 1 262 546 |  |  | 1 262 711 |
-|  | 13-10 Innovation et prospective dans le domaine du développement et de | 109 006 | 436 034 |  | 545 040 | 545 040 |
-| + |  | 488 629 | 395 737 |  |  | 884 366 |
-|  | l’aménagement durable |  |  |  |  |  |
-| › 14 | Recherche et développement dans le domaine de l’aéronautique civile |  | 59 943 198 | 131 875 398 | 191 818 596 | 341 818 596 |
-| + |  |  | 68 826 248 | 258 937 271 |  | 327 763 519 |
-|  | 14-01 Recherches en amont |  | 59 943 198 |  | 59 943 198 | 59 943 198 |
-| + |  |  | 59 489 801 |  |  | 59 489 801 |
-| › 14-02 | Subventions à des organismes de recherche |  | 428 000 |  |  | 428 000 |
-|  | 14-03 Equipementier |  |  | 31 875 398 | 31 875 398 | 31 875 398 |
-| + |  |  | 8 908 447 | 5 385 800 |  | 14 294 247 |
-|  | 14-04 Avions |  |  | 100 000 000 | 100 000 000 | 250 000 000 |
-| + |  |  |  | 253 551 471 |  | 253 551 471 |
-| › 15 | Charges nucléaires de long terme des installations du CEA | 189 000 000 |  |  | 189 000 000 | 189 000 000 |
-| + |  | 189 000 000 |  |  |  | 189 000 000 |
-| Total des AE prévues en LFI |  | 1 192 778 908 | 94 493 677 | 136 069 284 | 1 423 341 869 | 1 573 341 869 |
-| Total des AE consommées |  | 874 353 044 | 147 726 994 | 261 188 508 |  | 1 283 268 546 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 | Recherche dans le domaine de l’énergie | Prévision LFI 2012 | 659 800 989 | 1 497 816 |  | 661 298 805 | 661 298 805 |
+| + |  | Consommation 2012 | 579 687 265 | 50 662 949 |  |  | 630 350 214 |
+| › 10-01 | Commissariat à l’énergie atomique et aux énergies alternatives (CEA) | Prévision LFI 2012 | 513 159 747 |  |  | 513 159 747 | 513 159 747 |
+| + |  | Consommation 2012 | 461 382 592 | 25 200 000 |  |  | 486 582 592 |
+| › 10-02 | IFP Energies nouvelles (IFPEN) | Prévision LFI 2012 | 146 641 242 |  |  | 146 641 242 | 146 641 242 |
+| + |  | Consommation 2012 | 142 378 774 |  |  |  | 142 378 774 |
+| › 10-03 | Gestion des matières et déchets radioactifs : CNE - reprise des sources | Prévision LFI 2012 |  | 1 497 816 |  | 1 497 816 | 1 497 816 |
+| + |  | Consommation 2012 | -24 074 101 | 25 462 949 |  |  | 1 388 848 |
+| 11 | Recherche dans le domaine des risques | Prévision LFI 2012 | 220 125 956 |  |  | 220 125 956 | 220 125 956 |
+| + |  | Consommation 2012 | 209 907 321 |  |  |  | 209 907 321 |
+| › 11-01 | Institut national de l’environnement industriel et des risques (INERIS) | Prévision LFI 2012 | 8 293 027 |  |  | 8 293 027 | 8 293 027 |
+| + |  | Consommation 2012 | 7 895 564 |  |  |  | 7 895 564 |
+| › 11-02 | Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2012 | 211 832 929 |  |  | 211 832 929 | 211 832 929 |
+| + |  | Consommation 2012 | 202 011 757 |  |  |  | 202 011 757 |
+| 12 | Recherche dans le domaine des transports, de la construction et de l’aménagement | Prévision LFI 2012 | 89 403 914 | 22 857 789 |  | 112 261 703 | 112 261 703 |
+| + |  | Consommation 2012 | 86 522 800 | 21 194 862 |  |  | 107 717 662 |
+| › 12-01 | Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2012 | 89 403 914 |  |  | 89 403 914 | 89 403 914 |
+| + |  | Consommation 2012 | 86 522 800 |  |  |  | 86 522 800 |
+| › 12-03 | Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2012 |  | 22 857 789 |  | 22 857 789 | 22 857 789 |
+| + |  | Consommation 2012 |  | 21 194 862 |  |  | 21 194 862 |
+| 13 | Recherche partenariale dans le développement et l’aménagement durable | Prévision LFI 2012 | 34 448 049 | 10 194 874 | 4 193 886 | 48 836 809 | 48 836 809 |
+| + |  | Consommation 2012 | -190 764 342 | 7 042 935 | 2 251 237 |  | -181 470 170 |
+| › 13-01 | Agence nationale chargée de la sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) | Prévision LFI 2012 | 1 598 989 |  |  | 1 598 989 | 1 598 989 |
+| + |  | Consommation 2012 | -1 348 624 |  |  |  | -1 348 624 |
+| › 13-02 | Agence de l’environnement et de la maîtrise de l’énergie (ADEME) | Prévision LFI 2012 | 30 300 415 |  |  | 30 300 415 | 30 300 415 |
+| + |  | Consommation 2012 | -192 481 877 |  |  |  | -192 481 877 |
+| › 13-03 | Réseau de recherche sur les technologies pétrolières et gazières (RTPG) | Prévision LFI 2012 |  |  | 4 193 886 | 4 193 886 | 4 193 886 |
+| + |  | Consommation 2012 |  |  | 2 251 237 |  | 2 251 237 |
+| › 13-04 | Recherche en matière de transport (PREDIT) | Prévision LFI 2012 | 577 647 | 2 310 658 |  | 2 888 305 | 2 888 305 |
+| + |  | Consommation 2012 | 1 127 161 | 2 026 179 |  |  | 3 153 340 |
+| › 13-05 | Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2012 | 351 667 | 1 406 704 |  | 1 758 371 | 1 758 371 |
+| + |  | Consommation 2012 | 438 091 | 946 955 |  |  | 1 385 046 |
+| › 13-06 | Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2012 | 534 702 | 2 138 868 |  | 2 673 570 | 2 673 570 |
+| + |  | Consommation 2012 | 909 213 | 381 925 |  |  | 1 291 138 |
+| › 13-07 | Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2012 | 318 571 | 1 274 322 |  | 1 592 893 | 1 592 893 |
+| + |  | Consommation 2012 | 0 | 1 111 862 |  |  | 1 111 862 |
+| › 13-08 | Risque, santé, environnement | Prévision LFI 2012 | 338 481 | 1 353 966 |  | 1 692 447 | 1 692 447 |
+| + |  | Consommation 2012 | 102 900 | 917 731 |  |  | 1 020 631 |
+| › 13-09 | Biodiversité | Prévision LFI 2012 | 318 571 | 1 274 322 |  | 1 592 893 | 1 592 893 |
+| + |  | Consommation 2012 | 165 | 1 262 546 |  |  | 1 262 711 |
+| › 13-10 | Innovation et prospective dans le domaine du développement et de l’aménagement durable | Prévision LFI 2012 | 109 006 | 436 034 |  | 545 040 | 545 040 |
+| + |  | Consommation 2012 | 488 629 | 395 737 |  |  | 884 366 |
+| 14 | Recherche et développement dans le domaine de l’aéronautique civile | Prévision LFI 2012 |  | 59 943 198 | 131 875 398 | 191 818 596 | 341 818 596 |
+| + |  | Consommation 2012 |  | 68 826 248 | 258 937 271 |  | 327 763 519 |
+| › 14-01 | Recherches en amont | Prévision LFI 2012 |  | 59 943 198 |  | 59 943 198 | 59 943 198 |
+| + |  | Consommation 2012 |  | 59 489 801 |  |  | 59 489 801 |
+| › 14-02 | Subventions à des organismes de recherche |  |  | 428 000 |  |  | 428 000 |
+| › 14-03 | Equipementier | Prévision LFI 2012 |  |  | 31 875 398 | 31 875 398 | 31 875 398 |
+| + |  | Consommation 2012 |  | 8 908 447 | 5 385 800 |  | 14 294 247 |
+| › 14-04 | Avions | Prévision LFI 2012 |  |  | 100 000 000 | 100 000 000 | 250 000 000 |
+| + |  | Consommation 2012 |  |  | 253 551 471 |  | 253 551 471 |
+| 15 | Charges nucléaires de long terme des installations du CEA | Prévision LFI 2012 | 189 000 000 |  |  | 189 000 000 | 189 000 000 |
+| + |  | Consommation 2012 | 189 000 000 |  |  |  | 189 000 000 |
+| Total des AE prévues en LFI |  |  | 1 192 778 908 | 94 493 677 | 136 069 284 | 1 423 341 869 | 1 573 341 869 |
+| Total des AE consommées |  |  | 874 353 044 | 147 726 994 | 261 188 508 |  | 1 283 268 546 |
 <!-- /tableau -->
 
 <!-- p. 449 -->
@@ -18381,74 +18359,66 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 
 #### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p450-t254 pages=450-451 -->
+<!-- tableau id=p450-t254 pages=450-451 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 | Recherche dans le domaine de l’énergie | 659 800 989 | 1 497 817 |  | 661 298 806 | 661 298 806 |
-| + |  | 579 687 265 | 50 662 949 |  |  | 630 350 214 |
-|  | 10-01 Commissariat à l’énergie atomique et aux énergies alternatives (CEA) | 513 159 747 |  |  | 513 159 747 | 513 159 747 |
-| + |  | 461 382 592 | 25 200 000 |  |  | 486 582 592 |
-|  | 10-02 IFP Energies nouvelles (IFPEN) | 146 641 242 |  |  | 146 641 242 | 146 641 242 |
-| + |  | 142 378 774 |  |  |  | 142 378 774 |
-|  | 10-03 Gestion des matières et déchets radioactifs : CNE - reprise des |  | 1 497 817 |  | 1 497 817 | 1 497 817 |
-| + |  | -24 074 101 | 25 462 949 |  |  | 1 388 848 |
-|  | sources |  |  |  |  |  |
-| › 11 | Recherche dans le domaine des risques | 220 125 956 |  |  | 220 125 956 | 220 125 956 |
-| + |  | 209 907 321 |  |  |  | 209 907 321 |
-|  | 11-01 Institut national de l’environnement industriel et des risques (INERIS) | 8 293 027 |  |  | 8 293 027 | 8 293 027 |
-| + |  | 7 895 564 |  |  |  | 7 895 564 |
-|  | 11-02 Institut de radioprotection et de sûreté nucléaire (IRSN) | 211 832 929 |  |  | 211 832 929 | 211 832 929 |
-| + |  | 202 011 757 |  |  |  | 202 011 757 |
-| › 12 | Recherche dans le domaine des transports, de la construction et de | 89 403 914 | 22 857 789 |  | 112 261 703 | 112 261 703 |
-| + |  | 86 522 800 | 21 194 862 |  |  | 107 717 662 |
-| › | l’aménagement |  |  |  |  |  |
-|  | 12-01 Institut français des sciences et technologies des transports, de | 89 403 914 |  |  | 89 403 914 | 89 403 914 |
-| + |  | 86 522 800 |  |  |  | 86 522 800 |
-|  | l’aménagement et des réseaux |  |  |  |  |  |
-|  | (IFSTTAR) |  |  |  |  |  |
-|  | 12-03 Centre scientifique et technique du bâtiment (CSTB) |  | 22 857 789 |  | 22 857 789 | 22 857 789 |
-| + |  |  | 21 194 862 |  |  | 21 194 862 |
-| › 13 | Recherche partenariale dans le développement et l’aménagement | 35 245 581 | 13 384 792 | 4 193 886 | 52 824 259 | 52 824 259 |
-| + |  | -165 280 992 | 10 816 358 | 2 251 237 |  | -152 213 397 |
-| › | durable |  |  |  |  |  |
-|  | 13-01 Agence nationale chargée de la sécurité sanitaire de l’alimentation, de | 1 598 989 |  |  | 1 598 989 | 1 598 989 |
-| + |  | 1 535 776 |  |  |  | 1 535 776 |
-|  | l’environnement et du travail (ANSES) |  |  |  |  |  |
-|  | 13-02 Agence de l’environnement et de la maîtrise de l’énergie (ADEME) | 30 300 415 |  |  | 30 300 415 | 30 300 415 |
-| + |  | -170 810 133 |  |  |  | -170 810 133 |
-|  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières |  |  | 4 193 886 | 4 193 886 | 4 193 886 |
-| + |  |  |  | 2 251 237 |  | 2 251 237 |
-|  | (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport (PREDIT) | 793 212 | 3 075 448 |  | 3 868 660 | 3 868 660 |
-| + |  | 1 391 145 | 3 077 946 |  |  | 4 469 091 |
-|  | 13-05 Construction (PREBAT, C2D2, | 435 905 | 1 553 600 |  | 1 989 505 | 1 989 505 |
-|  | RGCU) | 117 907 | 1 164 167 |  |  | 1 282 074 |
-|  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 854 725 | 2 439 170 |  | 3 293 895 | 3 293 895 |
-| + |  | 1 423 818 | 2 360 197 |  |  | 3 784 015 |
-|  | 13-07 Changement global (GMES, adaptation au changement climatique) | 353 791 | 1 821 970 |  | 2 175 761 | 2 175 761 |
-| + |  | 25 031 | 928 244 |  |  | 953 275 |
-|  | 13-08 Risque, santé, environnement | 275 550 | 1 823 750 |  | 2 099 300 | 2 099 300 |
-| + |  | 97 270 | 1 082 030 |  |  | 1 179 300 |
-|  | 13-09 Biodiversité | 223 141 | 1 913 460 |  | 2 136 601 | 2 136 601 |
-| + |  | 137 348 | 1 672 079 |  |  | 1 809 427 |
-|  | 13-10 Innovation et prospective dans le domaine du développement et de | 409 853 | 757 394 |  | 1 167 247 | 1 167 247 |
-| + |  | 800 846 | 531 695 |  |  | 1 332 541 |
-|  | l’aménagement durable |  |  |  |  |  |
-| › 14 | Recherche et développement dans le domaine de l’aéronautique civile |  | 69 898 081 | 46 933 064 | 116 831 145 | 266 831 145 |
-| + |  |  | 85 535 067 | 175 196 475 |  | 260 731 542 |
-|  | 14-01 Recherches en amont |  | 69 898 081 |  | 69 898 081 | 69 898 081 |
-| + |  |  | 82 507 067 |  |  | 82 507 067 |
-| › 14-02 | Subventions à des organismes de recherche |  | 428 000 |  |  | 428 000 |
-|  | 14-03 Equipementier |  |  | 46 933 064 | 46 933 064 | 46 933 064 |
-| + |  |  | 2 600 000 | 14 536 438 |  | 17 136 438 |
-|  | 14-04 Avions |  |  | 0 | 0 | 150 000 000 |
-| + |  |  |  | 160 660 037 |  | 160 660 037 |
-| › 15 | Charges nucléaires de long terme des installations du CEA | 189 000 000 |  |  | 189 000 000 | 189 000 000 |
-| + |  | 189 000 000 |  |  |  | 189 000 000 |
-| Total des CP prévus en LFI |  | 1 193 576 440 | 107 638 479 | 51 126 950 | 1 352 341 869 | 1 502 341 869 |
-| Total des CP consommés |  | 899 836 394 | 168 209 236 | 177 447 712 |  | 1 245 493 342 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 | Recherche dans le domaine de l’énergie | Prévision LFI 2012 | 659 800 989 | 1 497 817 |  | 661 298 806 | 661 298 806 |
+| + |  | Consommation 2012 | 579 687 265 | 50 662 949 |  |  | 630 350 214 |
+| › 10-01 | Commissariat à l’énergie atomique et aux énergies alternatives (CEA) | Prévision LFI 2012 | 513 159 747 |  |  | 513 159 747 | 513 159 747 |
+| + |  | Consommation 2012 | 461 382 592 | 25 200 000 |  |  | 486 582 592 |
+| › 10-02 | IFP Energies nouvelles (IFPEN) | Prévision LFI 2012 | 146 641 242 |  |  | 146 641 242 | 146 641 242 |
+| + |  | Consommation 2012 | 142 378 774 |  |  |  | 142 378 774 |
+| › 10-03 | Gestion des matières et déchets radioactifs : CNE - reprise des sources | Prévision LFI 2012 |  | 1 497 817 |  | 1 497 817 | 1 497 817 |
+| + |  | Consommation 2012 | -24 074 101 | 25 462 949 |  |  | 1 388 848 |
+| 11 | Recherche dans le domaine des risques | Prévision LFI 2012 | 220 125 956 |  |  | 220 125 956 | 220 125 956 |
+| + |  | Consommation 2012 | 209 907 321 |  |  |  | 209 907 321 |
+| › 11-01 | Institut national de l’environnement industriel et des risques (INERIS) | Prévision LFI 2012 | 8 293 027 |  |  | 8 293 027 | 8 293 027 |
+| + |  | Consommation 2012 | 7 895 564 |  |  |  | 7 895 564 |
+| › 11-02 | Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2012 | 211 832 929 |  |  | 211 832 929 | 211 832 929 |
+| + |  | Consommation 2012 | 202 011 757 |  |  |  | 202 011 757 |
+| 12 | Recherche dans le domaine des transports, de la construction et de l’aménagement | Prévision LFI 2012 | 89 403 914 | 22 857 789 |  | 112 261 703 | 112 261 703 |
+| + |  | Consommation 2012 | 86 522 800 | 21 194 862 |  |  | 107 717 662 |
+| › 12-01 | Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2012 | 89 403 914 |  |  | 89 403 914 | 89 403 914 |
+| + |  | Consommation 2012 | 86 522 800 |  |  |  | 86 522 800 |
+| › 12-03 | Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2012 |  | 22 857 789 |  | 22 857 789 | 22 857 789 |
+| + |  | Consommation 2012 |  | 21 194 862 |  |  | 21 194 862 |
+| 13 | Recherche partenariale dans le développement et l’aménagement durable | Prévision LFI 2012 | 35 245 581 | 13 384 792 | 4 193 886 | 52 824 259 | 52 824 259 |
+| + |  | Consommation 2012 | -165 280 992 | 10 816 358 | 2 251 237 |  | -152 213 397 |
+| › 13-01 | Agence nationale chargée de la sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) | Prévision LFI 2012 | 1 598 989 |  |  | 1 598 989 | 1 598 989 |
+| + |  | Consommation 2012 | 1 535 776 |  |  |  | 1 535 776 |
+| › 13-02 | Agence de l’environnement et de la maîtrise de l’énergie (ADEME) | Prévision LFI 2012 | 30 300 415 |  |  | 30 300 415 | 30 300 415 |
+| + |  | Consommation 2012 | -170 810 133 |  |  |  | -170 810 133 |
+| › 13-03 | Réseau de recherche sur les technologies pétrolières et gazières (RTPG) | Prévision LFI 2012 |  |  | 4 193 886 | 4 193 886 | 4 193 886 |
+| + |  | Consommation 2012 |  |  | 2 251 237 |  | 2 251 237 |
+| › 13-04 | Recherche en matière de transport (PREDIT) | Prévision LFI 2012 | 793 212 | 3 075 448 |  | 3 868 660 | 3 868 660 |
+| + |  | Consommation 2012 | 1 391 145 | 3 077 946 |  |  | 4 469 091 |
+| › 13-05 | Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2012 | 435 905 | 1 553 600 |  | 1 989 505 | 1 989 505 |
+| + |  | Consommation 2012 | 117 907 | 1 164 167 |  |  | 1 282 074 |
+| › 13-06 | Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2012 | 854 725 | 2 439 170 |  | 3 293 895 | 3 293 895 |
+| + |  | Consommation 2012 | 1 423 818 | 2 360 197 |  |  | 3 784 015 |
+| › 13-07 | Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2012 | 353 791 | 1 821 970 |  | 2 175 761 | 2 175 761 |
+| + |  | Consommation 2012 | 25 031 | 928 244 |  |  | 953 275 |
+| › 13-08 | Risque, santé, environnement | Prévision LFI 2012 | 275 550 | 1 823 750 |  | 2 099 300 | 2 099 300 |
+| + |  | Consommation 2012 | 97 270 | 1 082 030 |  |  | 1 179 300 |
+| › 13-09 | Biodiversité | Prévision LFI 2012 | 223 141 | 1 913 460 |  | 2 136 601 | 2 136 601 |
+| + |  | Consommation 2012 | 137 348 | 1 672 079 |  |  | 1 809 427 |
+| › 13-10 | Innovation et prospective dans le domaine du développement et de l’aménagement durable | Prévision LFI 2012 | 409 853 | 757 394 |  | 1 167 247 | 1 167 247 |
+| + |  | Consommation 2012 | 800 846 | 531 695 |  |  | 1 332 541 |
+| 14 | Recherche et développement dans le domaine de l’aéronautique civile | Prévision LFI 2012 |  | 69 898 081 | 46 933 064 | 116 831 145 | 266 831 145 |
+| + |  | Consommation 2012 |  | 85 535 067 | 175 196 475 |  | 260 731 542 |
+| › 14-01 | Recherches en amont | Prévision LFI 2012 |  | 69 898 081 |  | 69 898 081 | 69 898 081 |
+| + |  | Consommation 2012 |  | 82 507 067 |  |  | 82 507 067 |
+| › 14-02 | Subventions à des organismes de recherche |  |  | 428 000 |  |  | 428 000 |
+| › 14-03 | Equipementier | Prévision LFI 2012 |  |  | 46 933 064 | 46 933 064 | 46 933 064 |
+| + |  | Consommation 2012 |  | 2 600 000 | 14 536 438 |  | 17 136 438 |
+| › 14-04 | Avions | Prévision LFI 2012 |  |  | 0 | 0 | 150 000 000 |
+| + |  | Consommation 2012 |  |  | 160 660 037 |  | 160 660 037 |
+| 15 | Charges nucléaires de long terme des installations du CEA | Prévision LFI 2012 | 189 000 000 |  |  | 189 000 000 | 189 000 000 |
+| + |  | Consommation 2012 | 189 000 000 |  |  |  | 189 000 000 |
+| Total des CP prévus en LFI |  |  | 1 193 576 440 | 107 638 479 | 51 126 950 | 1 352 341 869 | 1 502 341 869 |
+| Total des CP consommés |  |  | 899 836 394 | 168 209 236 | 177 447 712 |  | 1 245 493 342 |
 <!-- /tableau -->
 
 <!-- p. 451 -->

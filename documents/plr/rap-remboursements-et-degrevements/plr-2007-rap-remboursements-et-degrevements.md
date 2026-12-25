@@ -210,103 +210,96 @@ Les crédits du programme « remboursements et dégrèvements d’impôts d’É
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p013-t254 pages=13-15 -->
+<!-- tableau id=p013-t254 pages=13-15 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Prime pour l’emploi |  | 3 283 000 000 | 3 283 000 000 | 3 283 000 000 |
-| + |  |  | 3 967 375 222 | 3 967 375 222 |  |
-| › 02 | Impôt sur le revenu |  | 2 200 000 000 | 2 200 000 000 | 2 200 000 000 |
-| + |  |  | 2 304 392 225 | 2 304 392 225 |  |
-|  | 02-01 Impôt sur le revenu et contributions sociales |  | 2 080 000 000 | 2 080 000 000 | 2 080 000 000 |
-| + |  |  | 2 127 048 867 | 2 127 048 867 |  |
-|  | 02-02 Contribution sur les revenus locatifs - |  | 0 | 0 | 0 |
-|  | Impôt sur le revenu |  | 841 948 | 841 948 |  |
-|  | 02-03 Impôt sur le revenu et contributions sociales - Versements en application |  | 120 000 000 | 120 000 000 | 120 000 000 |
-| + |  |  | 176 501 410 | 176 501 410 |  |
-|  | des conventions fiscales bilatérales |  |  |  |  |
-| › 03 | Impôt sur les sociétés |  | 9 300 000 000 | 9 300 000 000 | 9 300 000 000 |
-| + |  |  | 12 109 101 011 | 12 109 101 011 |  |
-|  | 03-01 Impôts sur les sociétés - Restitutions de crédits d’impôt ou de taxe |  | 580 000 000 | 580 000 000 | 580 000 000 |
-| + |  |  | 372 894 929 | 372 894 929 |  |
-|  | déductible |  |  |  |  |
-|  | 03-02 Impôts sur les sociétés - Restitutions d’excédents d’acomptes |  | 8 490 000 000 | 8 490 000 000 | 8 490 000 000 |
-| + |  |  | 11 694 745 596 | 11 694 745 596 |  |
-|  | 03-03 Impôt sur les sociétés - Contributions additionnelles |  | 230 000 000 | 230 000 000 | 230 000 000 |
-| + |  |  | 23 872 444 | 23 872 444 |  |
-|  | 03-04 Contribution sur les revenus locatifs - |  | 0 | 0 | 0 |
-|  | Impôts sur les sociétés |  | 17 588 042 | 17 588 042 |  |
-| › 04 | Taxe sur la valeur ajoutée |  | 41 300 000 000 | 41 300 000 000 | 41 300 000 000 |
-| + |  |  | 42 412 580 526 | 42 412 580 526 |  |
-|  | 04-01 Taxe sur la valeur ajoutée - Direction générale des impôts |  | 40 628 000 000 | 40 628 000 000 | 40 628 000 000 |
-| + |  |  | 41 893 525 205 | 41 893 525 205 |  |
-|  | 04-02 Taxe sur la valeur ajoutée - Direction générale des impôts - Dégrèvements |  | 520 000 000 | 520 000 000 | 520 000 000 |
-| + |  |  | 361 238 572 | 361 238 572 |  |
-|  | et restitutions de sommes indûment perçues |  |  |  |  |
-|  | 04-03 Taxe sur la valeur ajoutée - Direction générale des douanes et droits |  | 14 000 000 | 14 000 000 | 14 000 000 |
-| + |  |  | 29 416 569 | 29 416 569 |  |
-|  | indirects |  |  |  |  |
-|  | 04-04 Taxe sur la valeur ajoutée - |  | 138 000 000 | 138 000 000 | 138 000 000 |
-|  | Versements en application des conventions bilatérales |  | 128 400 180 | 128 400 180 |  |
-| › 05 | Autres produits directs indirects et divers |  | 6 289 000 000 | 6 289 000 000 | 6 289 000 000 |
-| + |  | 2 370 241 021 | 4 345 259 619 | 6 715 500 640 |  |
-|  | 05-01 Taxe sur les logements vacants - |  | 20 000 000 | 20 000 000 | 20 000 000 |
-|  | Dégrèvements et restitutions de sommes indûment perçues |  | 20 925 144 | 20 925 144 |  |
-|  | 05-02 Taxe sur les logements vacants - |  | 2 000 000 | 2 000 000 | 2 000 000 |
-|  | Admissions en non valeur | 1 051 014 |  | 1 051 014 |  |
-|  | 05-03 Retenues à la source et revenus de capitaux mobiliers |  | 50 000 000 | 50 000 000 | 50 000 000 |
-| + |  |  | 917 563 837 | 917 563 837 |  |
-|  | 05-04 Contribution sociale sur les bénéfices |  | 150 000 000 | 150 000 000 | 150 000 000 |
-| + |  |  | 123 732 193 | 123 732 193 |  |
-|  | 05-05 Remboursements forfaitaires aux exploitants agricoles non assujettis à |  | 39 000 000 | 39 000 000 | 39 000 000 |
-| + |  |  | 44 657 001 | 44 657 001 |  |
-|  | la TVA |  |  |  |  |
-| › 05-06 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - essence |  | 1 352 939 | 1 352 939 |  |
-| › 05-07 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - gazole |  | 91 419 197 | 91 419 197 |  |
-| › 05-08 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GPL |  | 17 881 | 17 881 |  |
-| › 05-09 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GNV |  | 5 038 | 5 038 |  |
-| › 05-10 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - Essence |  | 515 312 | 515 312 |  |
-| › 05-11 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - gazole |  | 2 529 567 | 2 529 567 |  |
-| › 05-12 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GPL |  | 38 | 38 |  |
-| › 05-13 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GNV |  | 1 660 982 | 1 660 982 |  |
-| › 05-14 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GPCL |  | 982 130 | 982 130 |  |
-| › 05-15 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GNV |  | 633 051 | 633 051 |  |
-| › 05-16 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun de voyageurs - gazole |  | 20 566 970 | 20 566 970 |  |
-| › 05-17 | Remboursement de la taxe intérieure sur les produits pétroliers consommée par les véhicules routiers de 7,5 tonnes et plus, destinés au transport de marchandises - gazole |  | 215 237 312 | 215 237 312 |  |
-| › 05-18 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants agricole - fioul |  | 83 708 839 | 83 708 839 |  |
-| › 05-19 | Remboursement de la taxe intérieure sur les produits pétroliers aux entreprises de transport fluvial - fioul |  |  |  |  |
-| › 05-20 | Remboursement de la taxe intérieure sur les produits pétroliers sur la consommation de gaz naturel destiné aux exploitants agricoles |  | 982 553 | 982 553 |  |
-| › 05-21 | Contributions indirectes, impositions assimilées et droits de garanties |  | 55 219 120 | 55 219 120 |  |
-|  | 05-22 Droits divers - Direction générale des douanes et droits indirects |  | 960 000 000 | 960 000 000 | 960 000 000 |
-| + |  |  | 460 234 910 | 460 234 910 |  |
-|  | 05-25 Remises et annulations |  | 650 000 000 | 650 000 000 | 650 000 000 |
-| + |  | 546 628 865 |  | 546 628 865 |  |
-|  | 05-26 Autres impôts directs (dont majorations et pénalités sur l’impôt |  | 1 714 000 000 | 1 714 000 000 | 1 714 000 000 |
-| + |  |  | 1 499 395 892 | 1 499 395 892 |  |
-|  | sur le revenu) |  |  |  |  |
-|  | 05-27 Admissions en non valeur non individualisées comptablement impôts |  | 1 600 000 000 | 1 600 000 000 | 1 600 000 000 |
-| + |  | 1 423 793 742 |  | 1 423 793 742 |  |
-|  | d’Etat |  |  |  |  |
-|  | 05-28 Enregistrement, domaine, timbre et contributions indirectes |  | 150 000 000 | 150 000 000 | 150 000 000 |
-| + |  |  | 229 752 381 | 229 752 381 |  |
-|  | 05-29 Produits et remboursements divers |  | 140 000 000 | 140 000 000 | 140 000 000 |
-|  | (dont contribution des organismes aux retraites de leurs personnels soumis au régime général des pensions) | 153 304 085 | 123 782 323 | 277 086 408 |  |
-|  | 05-30 Application de la loi sur les violences routières |  | 60 000 000 | 60 000 000 | 60 000 000 |
-| + |  |  | 4 538 727 | 4 538 727 |  |
-|  | 05-31 Redevance audiovisuelle - |  | 494 000 000 | 494 000 000 | 494 000 000 |
-|  | Dégrèvements et restitutions de sommes indûment perçues |  | 445 846 282 | 445 846 282 |  |
-|  | 05-32 Redevance audiovisuelle - |  | 15 000 000 | 15 000 000 | 15 000 000 |
-|  | Admissions en non valeur | 576 489 |  | 576 489 |  |
-|  | 05-33 Intérêts moratoires |  | 175 000 000 | 175 000 000 | 175 000 000 |
-| + |  | 186 755 502 |  | 186 755 502 |  |
-|  | 05-34 Remises de débets |  | 70 000 000 | 70 000 000 | 70 000 000 |
-| + |  | 58 131 324 |  | 58 131 324 |  |
-| Totaux des crédits prévus en LFI |  |  | 62 372 000 000 | 62 372 000 000 | 62 372 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| › Ouvertures / annulations (hors FDC et ADP) |  | \+3 831 000 000 |  | \+3 831 000 000 |  |
-| Totaux des crédits ouverts |  | 66 203 000 000 |  | 66 203 000 000 |  |
-| Totaux des crédits consommés |  | 2 370 241 021 | 65 138 708 603 | 67 508 949 624 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prime pour l’emploi | Prévision LFI 2007 |  | 3 283 000 000 | 3 283 000 000 | 3 283 000 000 |
+| + |  | Consommation 2007 |  | 3 967 375 222 | 3 967 375 222 |  |
+| 02 | Impôt sur le revenu | Prévision LFI 2007 |  | 2 200 000 000 | 2 200 000 000 | 2 200 000 000 |
+| + |  | Consommation 2007 |  | 2 304 392 225 | 2 304 392 225 |  |
+| › 02-01 | Impôt sur le revenu et contributions sociales | Prévision LFI 2007 |  | 2 080 000 000 | 2 080 000 000 | 2 080 000 000 |
+| + |  | Consommation 2007 |  | 2 127 048 867 | 2 127 048 867 |  |
+| › 02-02 | Contribution sur les revenus locatifs - Impôt sur le revenu | Prévision LFI 2007 |  | 0 | 0 | 0 |
+| + |  | Consommation 2007 |  | 841 948 | 841 948 |  |
+| › 02-03 | Impôt sur le revenu et contributions sociales - Versements en application des conventions fiscales bilatérales | Prévision LFI 2007 |  | 120 000 000 | 120 000 000 | 120 000 000 |
+| + |  | Consommation 2007 |  | 176 501 410 | 176 501 410 |  |
+| 03 | Impôt sur les sociétés | Prévision LFI 2007 |  | 9 300 000 000 | 9 300 000 000 | 9 300 000 000 |
+| + |  | Consommation 2007 |  | 12 109 101 011 | 12 109 101 011 |  |
+| › 03-01 | Impôts sur les sociétés - Restitutions de crédits d’impôt ou de taxe déductible | Prévision LFI 2007 |  | 580 000 000 | 580 000 000 | 580 000 000 |
+| + |  | Consommation 2007 |  | 372 894 929 | 372 894 929 |  |
+| › 03-02 | Impôts sur les sociétés - Restitutions d’excédents d’acomptes | Prévision LFI 2007 |  | 8 490 000 000 | 8 490 000 000 | 8 490 000 000 |
+| + |  | Consommation 2007 |  | 11 694 745 596 | 11 694 745 596 |  |
+| › 03-03 | Impôt sur les sociétés - Contributions additionnelles | Prévision LFI 2007 |  | 230 000 000 | 230 000 000 | 230 000 000 |
+| + |  | Consommation 2007 |  | 23 872 444 | 23 872 444 |  |
+| › 03-04 | Contribution sur les revenus locatifs - Impôts sur les sociétés | Prévision LFI 2007 |  | 0 | 0 | 0 |
+| + |  | Consommation 2007 |  | 17 588 042 | 17 588 042 |  |
+| 04 | Taxe sur la valeur ajoutée | Prévision LFI 2007 |  | 41 300 000 000 | 41 300 000 000 | 41 300 000 000 |
+| + |  | Consommation 2007 |  | 42 412 580 526 | 42 412 580 526 |  |
+| › 04-01 | Taxe sur la valeur ajoutée - Direction générale des impôts | Prévision LFI 2007 |  | 40 628 000 000 | 40 628 000 000 | 40 628 000 000 |
+| + |  | Consommation 2007 |  | 41 893 525 205 | 41 893 525 205 |  |
+| › 04-02 | Taxe sur la valeur ajoutée - Direction générale des impôts - Dégrèvements et restitutions de sommes indûment perçues | Prévision LFI 2007 |  | 520 000 000 | 520 000 000 | 520 000 000 |
+| + |  | Consommation 2007 |  | 361 238 572 | 361 238 572 |  |
+| › 04-03 | Taxe sur la valeur ajoutée - Direction générale des douanes et droits indirects | Prévision LFI 2007 |  | 14 000 000 | 14 000 000 | 14 000 000 |
+| + |  | Consommation 2007 |  | 29 416 569 | 29 416 569 |  |
+| › 04-04 | Taxe sur la valeur ajoutée - Versements en application des conventions bilatérales | Prévision LFI 2007 |  | 138 000 000 | 138 000 000 | 138 000 000 |
+| + |  | Consommation 2007 |  | 128 400 180 | 128 400 180 |  |
+| 05 | Autres produits directs indirects et divers | Prévision LFI 2007 |  | 6 289 000 000 | 6 289 000 000 | 6 289 000 000 |
+| + |  | Consommation 2007 | 2 370 241 021 | 4 345 259 619 | 6 715 500 640 |  |
+| › 05-01 | Taxe sur les logements vacants - Dégrèvements et restitutions de sommes indûment perçues | Prévision LFI 2007 |  | 20 000 000 | 20 000 000 | 20 000 000 |
+| + |  | Consommation 2007 |  | 20 925 144 | 20 925 144 |  |
+| › 05-02 | Taxe sur les logements vacants - Admissions en non valeur | Prévision LFI 2007 |  | 2 000 000 | 2 000 000 | 2 000 000 |
+| + |  | Consommation 2007 | 1 051 014 |  | 1 051 014 |  |
+| › 05-03 | Retenues à la source et revenus de capitaux mobiliers | Prévision LFI 2007 |  | 50 000 000 | 50 000 000 | 50 000 000 |
+| + |  | Consommation 2007 |  | 917 563 837 | 917 563 837 |  |
+| › 05-04 | Contribution sociale sur les bénéfices | Prévision LFI 2007 |  | 150 000 000 | 150 000 000 | 150 000 000 |
+| + |  | Consommation 2007 |  | 123 732 193 | 123 732 193 |  |
+| › 05-05 | Remboursements forfaitaires aux exploitants agricoles non assujettis à la TVA | Prévision LFI 2007 |  | 39 000 000 | 39 000 000 | 39 000 000 |
+| + |  | Consommation 2007 |  | 44 657 001 | 44 657 001 |  |
+| › 05-06 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - essence |  |  | 1 352 939 | 1 352 939 |  |
+| › 05-07 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - gazole |  |  | 91 419 197 | 91 419 197 |  |
+| › 05-08 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GPL |  |  | 17 881 | 17 881 |  |
+| › 05-09 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GNV |  |  | 5 038 | 5 038 |  |
+| › 05-10 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - Essence |  |  | 515 312 | 515 312 |  |
+| › 05-11 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - gazole |  |  | 2 529 567 | 2 529 567 |  |
+| › 05-12 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GPL |  |  | 38 | 38 |  |
+| › 05-13 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GNV |  |  | 1 660 982 | 1 660 982 |  |
+| › 05-14 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GPCL |  |  | 982 130 | 982 130 |  |
+| › 05-15 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GNV |  |  | 633 051 | 633 051 |  |
+| › 05-16 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun de voyageurs - gazole |  |  | 20 566 970 | 20 566 970 |  |
+| › 05-17 | Remboursement de la taxe intérieure sur les produits pétroliers consommée par les véhicules routiers de 7,5 tonnes et plus, destinés au transport de marchandises - gazole |  |  | 215 237 312 | 215 237 312 |  |
+| › 05-18 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants agricole - fioul |  |  | 83 708 839 | 83 708 839 |  |
+| › 05-19 | Remboursement de la taxe intérieure sur les produits pétroliers aux entreprises de transport fluvial - fioul |  |  |  |  |  |
+| › 05-20 | Remboursement de la taxe intérieure sur les produits pétroliers sur la consommation de gaz naturel destiné aux exploitants agricoles |  |  | 982 553 | 982 553 |  |
+| › 05-21 | Contributions indirectes, impositions assimilées et droits de garanties |  |  | 55 219 120 | 55 219 120 |  |
+| › 05-22 | Droits divers - Direction générale des douanes et droits indirects | Prévision LFI 2007 |  | 960 000 000 | 960 000 000 | 960 000 000 |
+| + |  | Consommation 2007 |  | 460 234 910 | 460 234 910 |  |
+| › 05-25 | Remises et annulations | Prévision LFI 2007 |  | 650 000 000 | 650 000 000 | 650 000 000 |
+| + |  | Consommation 2007 | 546 628 865 |  | 546 628 865 |  |
+| › 05-26 | Autres impôts directs (dont majorations et pénalités sur l’impôt sur le revenu) | Prévision LFI 2007 |  | 1 714 000 000 | 1 714 000 000 | 1 714 000 000 |
+| + |  | Consommation 2007 |  | 1 499 395 892 | 1 499 395 892 |  |
+| › 05-27 | Admissions en non valeur non individualisées comptablement impôts d’Etat | Prévision LFI 2007 |  | 1 600 000 000 | 1 600 000 000 | 1 600 000 000 |
+| + |  | Consommation 2007 | 1 423 793 742 |  | 1 423 793 742 |  |
+| › 05-28 | Enregistrement, domaine, timbre et contributions indirectes | Prévision LFI 2007 |  | 150 000 000 | 150 000 000 | 150 000 000 |
+| + |  | Consommation 2007 |  | 229 752 381 | 229 752 381 |  |
+| › 05-29 | Produits et remboursements divers (dont contribution des organismes aux retraites de leurs personnels soumis au régime général des pensions) | Prévision LFI 2007 |  | 140 000 000 | 140 000 000 | 140 000 000 |
+| + |  | Consommation 2007 | 153 304 085 | 123 782 323 | 277 086 408 |  |
+| › 05-30 | Application de la loi sur les violences routières | Prévision LFI 2007 |  | 60 000 000 | 60 000 000 | 60 000 000 |
+| + |  | Consommation 2007 |  | 4 538 727 | 4 538 727 |  |
+| › 05-31 | Redevance audiovisuelle - Dégrèvements et restitutions de sommes indûment perçues | Prévision LFI 2007 |  | 494 000 000 | 494 000 000 | 494 000 000 |
+| + |  | Consommation 2007 |  | 445 846 282 | 445 846 282 |  |
+| › 05-32 | Redevance audiovisuelle - Admissions en non valeur | Prévision LFI 2007 |  | 15 000 000 | 15 000 000 | 15 000 000 |
+| + |  | Consommation 2007 | 576 489 |  | 576 489 |  |
+| › 05-33 | Intérêts moratoires | Prévision LFI 2007 |  | 175 000 000 | 175 000 000 | 175 000 000 |
+| + |  | Consommation 2007 | 186 755 502 |  | 186 755 502 |  |
+| › 05-34 | Remises de débets | Prévision LFI 2007 |  | 70 000 000 | 70 000 000 | 70 000 000 |
+| + |  | Consommation 2007 | 58 131 324 |  | 58 131 324 |  |
+| Totaux des crédits prévus en LFI |  |  |  | 62 372 000 000 | 62 372 000 000 | 62 372 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+3 831 000 000 |  | \+3 831 000 000 |  |
+| Totaux des crédits ouverts |  |  | 66 203 000 000 |  | 66 203 000 000 |  |
+| Totaux des crédits consommés |  |  | 2 370 241 021 | 65 138 708 603 | 67 508 949 624 |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -319,100 +312,93 @@ Les crédits du programme « remboursements et dégrèvements d’impôts d’É
 
 ### 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p016-t255 pages=16-18 -->
+<!-- tableau id=p016-t255 pages=16-18 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Prime pour l’emploi |  | 2 407 000 000 | 2 407 000 000 | 2 407 000 000 |
-| + |  |  | 2 682 600 214 |  | 2 682 600 214 |
-| › 02 | Impôt sur le revenu |  | 2 147 000 000 | 2 147 000 000 | 2 147 000 000 |
-| + |  |  | 2 177 781 129 |  | 2 177 781 129 |
-|  | 02-01 Impôt sur le revenu et contributions sociales |  | 2 050 000 000 | 2 050 000 000 | 2 050 000 000 |
-| + |  |  | 2 036 556 863 |  | 2 036 556 863 |
-|  | 02-02 Contribution sur les revenus locatifs - |  | 5 000 000 | 5 000 000 | 5 000 000 |
-|  | Impôt sur le revenu |  | 545 002 |  | 545 002 |
-|  | 02-03 Impôt sur le revenu et contributions sociales - Versements en application |  | 92 000 000 | 92 000 000 | 92 000 000 |
-| + |  |  | 140 679 264 |  | 140 679 264 |
-|  | des conventions fiscales bilatérales |  |  |  |  |
-| › 03 | Impôt sur les sociétés |  | 7 038 000 000 | 7 038 000 000 | 7 038 000 000 |
-| + |  |  | 9 423 690 251 |  | 9 423 690 251 |
-|  | 03-01 Impôts sur les sociétés - Restitutions de crédits d’impôt ou de taxe |  | 492 376 000 | 492 376 000 | 492 376 000 |
-| + |  |  | 64 653 240 |  | 64 653 240 |
-|  | déductible |  |  |  |  |
-|  | 03-02 Impôts sur les sociétés - Restitutions d’excédents d’acomptes |  | 6 345 324 000 | 6 345 324 000 | 6 345 324 000 |
-| + |  |  | 9 220 807 461 |  | 9 220 807 461 |
-|  | 03-03 Impôt sur les sociétés - Contributions additionnelles |  | 195 300 000 | 195 300 000 | 195 300 000 |
-| + |  |  | 128 630 275 |  | 128 630 275 |
-|  | 03-04 Contribution sur les revenus locatifs - |  | 5 000 000 | 5 000 000 | 5 000 000 |
-|  | Impôts sur les sociétés |  | 9 599 275 |  | 9 599 275 |
-| › 04 | Taxe sur la valeur ajoutée |  | 36 935 250 000 | 36 935 250 000 | 36 935 250 000 |
-| + |  |  | 39 178 168 928 |  | 39 178 168 928 |
-|  | 04-01 Taxe sur la valeur ajoutée - Direction générale des impôts |  | 36 500 000 000 | 36 500 000 000 | 36 500 000 000 |
-| + |  |  | 38 387 426 549 |  | 38 387 426 549 |
-|  | 04-02 Taxe sur la valeur ajoutée - Direction générale des impôts - Dégrèvements |  | 275 000 000 | 275 000 000 | 275 000 000 |
-| + |  |  | 623 865 119 |  | 623 865 119 |
-|  | et restitutions de sommes indûment perçues |  |  |  |  |
-|  | 04-03 Taxe sur la valeur ajoutée - Direction générale des douanes et droits |  | 25 000 000 | 25 000 000 | 25 000 000 |
-| + |  |  | 36 923 746 |  | 36 923 746 |
-|  | indirects |  |  |  |  |
-|  | 04-04 Taxe sur la valeur ajoutée - |  | 135 250 000 | 135 250 000 | 135 250 000 |
-|  | Versements en application des conventions bilatérales |  | 129 953 514 |  | 129 953 514 |
-| › 05 | Autres produits directs indirects et divers |  | 6 520 750 000 | 6 520 750 000 | 6 520 750 000 |
-| + |  | 2 484 655 005 | 3 549 116 317 |  | 6 033 771 322 |
-|  | 05-01 Taxe sur les logements vacants - |  | 33 600 000 | 33 600 000 | 33 600 000 |
-|  | Dégrèvements et restitutions de sommes indûment perçues |  | 19 163 332 |  | 19 163 332 |
-|  | 05-02 Taxe sur les logements vacants - |  | 1 400 000 | 1 400 000 | 1 400 000 |
-|  | Admissions en non valeur | 1 146 988 |  |  | 1 146 988 |
-|  | 05-03 Retenues à la source et revenus de capitaux mobiliers |  | 750 000 000 | 750 000 000 | 750 000 000 |
-| + |  |  | 437 716 542 |  | 437 716 542 |
-|  | 05-04 Contribution sociale sur les bénéfices |  | 250 000 000 | 250 000 000 | 250 000 000 |
-| + |  |  | 145 071 779 |  | 145 071 779 |
-|  | 05-05 Remboursements forfaitaires aux exploitants agricoles non assujettis à |  | 40 000 000 | 40 000 000 | 40 000 000 |
-| + |  |  | 38 987 279 |  | 38 987 279 |
-|  | la TVA |  |  |  |  |
-| › 05-06 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - essence |  | 1 488 682 |  | 1 488 682 |
-| › 05-07 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - gazole |  | 80 457 082 |  | 80 457 082 |
-| › 05-08 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GPL |  | 15 321 |  | 15 321 |
-| › 05-09 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GNV |  | 203 491 |  | 203 491 |
-| › 05-10 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - Essence |  | 661 424 |  | 661 424 |
-| › 05-11 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - gazole |  | 2 730 644 |  | 2 730 644 |
-| › 05-12 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GPL |  | 218 |  | 218 |
-| › 05-13 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GNV |  | 3 905 |  | 3 905 |
-| › 05-14 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GPCL |  | 800 751 |  | 800 751 |
-| › 05-15 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GNV |  | 1 328 269 |  | 1 328 269 |
-| › 05-16 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun de voyageurs - gazole |  | 20 643 515 |  | 20 643 515 |
-| › 05-17 | Remboursement de la taxe intérieure sur les produits pétroliers consommée par les véhicules routiers de 7,5 tonnes et plus, destinés au transport de marchandises - gazole |  | 194 783 065 |  | 194 783 065 |
-| › 05-18 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants agricole - fioul |  | 140 602 423 |  | 140 602 423 |
-| › 05-19 | Remboursement de la taxe intérieure sur les produits pétroliers aux entreprises de transport fluvial - fioul |  | 12 601 |  | 12 601 |
-| › 05-20 | Remboursement de la taxe intérieure sur les produits pétroliers sur la consommation de gaz naturel destiné aux exploitants agricoles |  | 1 536 735 |  | 1 536 735 |
-| › 05-21 | Contributions indirectes, impositions assimilées et droits de garanties |  | 3 527 108 |  | 3 527 108 |
-|  | 05-22 Droits divers - Direction générale des douanes et droits indirects |  | 509 750 000 | 509 750 000 | 509 750 000 |
-| + |  |  | 285 945 733 |  | 285 945 733 |
-|  | 05-25 Remises et annulations |  | 770 000 000 | 770 000 000 | 770 000 000 |
-| + |  | 545 091 980 |  |  | 545 091 980 |
-|  | 05-26 Autres impôts directs (dont majorations et pénalités sur l’impôt |  | 1 450 000 000 | 1 450 000 000 | 1 450 000 000 |
-| + |  |  | 1 331 479 026 |  | 1 331 479 026 |
-|  | sur le revenu) |  |  |  |  |
-|  | 05-27 Admissions en non valeur non individualisées comptablement impôts |  | 1 800 000 000 | 1 800 000 000 | 1 800 000 000 |
-| + |  | 1 635 581 301 |  |  | 1 635 581 301 |
-|  | d’Etat |  |  |  |  |
-|  | 05-28 Enregistrement, domaine, timbre et contributions indirectes |  | 100 000 000 | 100 000 000 | 100 000 000 |
-| + |  |  | 279 413 452 |  | 279 413 452 |
-|  | 05-29 Produits et remboursements divers |  | 65 000 000 | 65 000 000 | 65 000 000 |
-|  | (dont contribution des organismes aux retraites de leurs personnels soumis au régime général des pensions) | 130 404 665 | 56 201 210 |  | 186 605 875 |
-|  | 05-30 Application de la loi sur les violences routières |  | 110 000 000 | 110 000 000 | 110 000 000 |
-| + |  |  | 3 644 836 |  | 3 644 836 |
-|  | 05-31 Redevance audiovisuelle - |  | 422 000 000 | 422 000 000 | 422 000 000 |
-|  | Dégrèvements et restitutions de sommes indûment perçues |  | 502 697 894 |  | 502 697 894 |
-|  | 05-32 Redevance audiovisuelle - |  | 18 000 000 | 18 000 000 | 18 000 000 |
-|  | Admissions en non valeur | 117 884 |  |  | 117 884 |
-|  | 05-33 Intérêts moratoires |  | 145 000 000 | 145 000 000 | 145 000 000 |
-| + |  | 120 166 720 |  |  | 120 166 720 |
-|  | 05-34 Remises de débets |  | 56 000 000 | 56 000 000 | 56 000 000 |
-| + |  | 52 145 467 |  |  | 52 145 467 |
-| Totaux des crédits prévus en LFI |  |  | 55 048 000 000 | 55 048 000 000 | 55 048 000 000 |
-| Totaux des crédits consommés |  | 2 484 655 005 | 57 011 356 839 |  | 59 496 011 844 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prime pour l’emploi | Prévision LFI 2006 |  | 2 407 000 000 | 2 407 000 000 | 2 407 000 000 |
+| + |  | Consommation 2006 |  | 2 682 600 214 |  | 2 682 600 214 |
+| 02 | Impôt sur le revenu | Prévision LFI 2006 |  | 2 147 000 000 | 2 147 000 000 | 2 147 000 000 |
+| + |  | Consommation 2006 |  | 2 177 781 129 |  | 2 177 781 129 |
+| › 02-01 | Impôt sur le revenu et contributions sociales | Prévision LFI 2006 |  | 2 050 000 000 | 2 050 000 000 | 2 050 000 000 |
+| + |  | Consommation 2006 |  | 2 036 556 863 |  | 2 036 556 863 |
+| › 02-02 | Contribution sur les revenus locatifs - Impôt sur le revenu | Prévision LFI 2006 |  | 5 000 000 | 5 000 000 | 5 000 000 |
+| + |  | Consommation 2006 |  | 545 002 |  | 545 002 |
+| › 02-03 | Impôt sur le revenu et contributions sociales - Versements en application des conventions fiscales bilatérales | Prévision LFI 2006 |  | 92 000 000 | 92 000 000 | 92 000 000 |
+| + |  | Consommation 2006 |  | 140 679 264 |  | 140 679 264 |
+| 03 | Impôt sur les sociétés | Prévision LFI 2006 |  | 7 038 000 000 | 7 038 000 000 | 7 038 000 000 |
+| + |  | Consommation 2006 |  | 9 423 690 251 |  | 9 423 690 251 |
+| › 03-01 | Impôts sur les sociétés - Restitutions de crédits d’impôt ou de taxe déductible | Prévision LFI 2006 |  | 492 376 000 | 492 376 000 | 492 376 000 |
+| + |  | Consommation 2006 |  | 64 653 240 |  | 64 653 240 |
+| › 03-02 | Impôts sur les sociétés - Restitutions d’excédents d’acomptes | Prévision LFI 2006 |  | 6 345 324 000 | 6 345 324 000 | 6 345 324 000 |
+| + |  | Consommation 2006 |  | 9 220 807 461 |  | 9 220 807 461 |
+| › 03-03 | Impôt sur les sociétés - Contributions additionnelles | Prévision LFI 2006 |  | 195 300 000 | 195 300 000 | 195 300 000 |
+| + |  | Consommation 2006 |  | 128 630 275 |  | 128 630 275 |
+| › 03-04 | Contribution sur les revenus locatifs - Impôts sur les sociétés | Prévision LFI 2006 |  | 5 000 000 | 5 000 000 | 5 000 000 |
+| + |  | Consommation 2006 |  | 9 599 275 |  | 9 599 275 |
+| 04 | Taxe sur la valeur ajoutée | Prévision LFI 2006 |  | 36 935 250 000 | 36 935 250 000 | 36 935 250 000 |
+| + |  | Consommation 2006 |  | 39 178 168 928 |  | 39 178 168 928 |
+| › 04-01 | Taxe sur la valeur ajoutée - Direction générale des impôts | Prévision LFI 2006 |  | 36 500 000 000 | 36 500 000 000 | 36 500 000 000 |
+| + |  | Consommation 2006 |  | 38 387 426 549 |  | 38 387 426 549 |
+| › 04-02 | Taxe sur la valeur ajoutée - Direction générale des impôts - Dégrèvements et restitutions de sommes indûment perçues | Prévision LFI 2006 |  | 275 000 000 | 275 000 000 | 275 000 000 |
+| + |  | Consommation 2006 |  | 623 865 119 |  | 623 865 119 |
+| › 04-03 | Taxe sur la valeur ajoutée - Direction générale des douanes et droits indirects | Prévision LFI 2006 |  | 25 000 000 | 25 000 000 | 25 000 000 |
+| + |  | Consommation 2006 |  | 36 923 746 |  | 36 923 746 |
+| › 04-04 | Taxe sur la valeur ajoutée - Versements en application des conventions bilatérales | Prévision LFI 2006 |  | 135 250 000 | 135 250 000 | 135 250 000 |
+| + |  | Consommation 2006 |  | 129 953 514 |  | 129 953 514 |
+| 05 | Autres produits directs indirects et divers | Prévision LFI 2006 |  | 6 520 750 000 | 6 520 750 000 | 6 520 750 000 |
+| + |  | Consommation 2006 | 2 484 655 005 | 3 549 116 317 |  | 6 033 771 322 |
+| › 05-01 | Taxe sur les logements vacants - Dégrèvements et restitutions de sommes indûment perçues | Prévision LFI 2006 |  | 33 600 000 | 33 600 000 | 33 600 000 |
+| + |  | Consommation 2006 |  | 19 163 332 |  | 19 163 332 |
+| › 05-02 | Taxe sur les logements vacants - Admissions en non valeur | Prévision LFI 2006 |  | 1 400 000 | 1 400 000 | 1 400 000 |
+| + |  | Consommation 2006 | 1 146 988 |  |  | 1 146 988 |
+| › 05-03 | Retenues à la source et revenus de capitaux mobiliers | Prévision LFI 2006 |  | 750 000 000 | 750 000 000 | 750 000 000 |
+| + |  | Consommation 2006 |  | 437 716 542 |  | 437 716 542 |
+| › 05-04 | Contribution sociale sur les bénéfices | Prévision LFI 2006 |  | 250 000 000 | 250 000 000 | 250 000 000 |
+| + |  | Consommation 2006 |  | 145 071 779 |  | 145 071 779 |
+| › 05-05 | Remboursements forfaitaires aux exploitants agricoles non assujettis à la TVA | Prévision LFI 2006 |  | 40 000 000 | 40 000 000 | 40 000 000 |
+| + |  | Consommation 2006 |  | 38 987 279 |  | 38 987 279 |
+| › 05-06 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - essence |  |  | 1 488 682 |  | 1 488 682 |
+| › 05-07 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - gazole |  |  | 80 457 082 |  | 80 457 082 |
+| › 05-08 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GPL |  |  | 15 321 |  | 15 321 |
+| › 05-09 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GNV |  |  | 203 491 |  | 203 491 |
+| › 05-10 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - Essence |  |  | 661 424 |  | 661 424 |
+| › 05-11 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - gazole |  |  | 2 730 644 |  | 2 730 644 |
+| › 05-12 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GPL |  |  | 218 |  | 218 |
+| › 05-13 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GNV |  |  | 3 905 |  | 3 905 |
+| › 05-14 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GPCL |  |  | 800 751 |  | 800 751 |
+| › 05-15 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GNV |  |  | 1 328 269 |  | 1 328 269 |
+| › 05-16 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun de voyageurs - gazole |  |  | 20 643 515 |  | 20 643 515 |
+| › 05-17 | Remboursement de la taxe intérieure sur les produits pétroliers consommée par les véhicules routiers de 7,5 tonnes et plus, destinés au transport de marchandises - gazole |  |  | 194 783 065 |  | 194 783 065 |
+| › 05-18 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants agricole - fioul |  |  | 140 602 423 |  | 140 602 423 |
+| › 05-19 | Remboursement de la taxe intérieure sur les produits pétroliers aux entreprises de transport fluvial - fioul |  |  | 12 601 |  | 12 601 |
+| › 05-20 | Remboursement de la taxe intérieure sur les produits pétroliers sur la consommation de gaz naturel destiné aux exploitants agricoles |  |  | 1 536 735 |  | 1 536 735 |
+| › 05-21 | Contributions indirectes, impositions assimilées et droits de garanties |  |  | 3 527 108 |  | 3 527 108 |
+| › 05-22 | Droits divers - Direction générale des douanes et droits indirects | Prévision LFI 2006 |  | 509 750 000 | 509 750 000 | 509 750 000 |
+| + |  | Consommation 2006 |  | 285 945 733 |  | 285 945 733 |
+| › 05-25 | Remises et annulations | Prévision LFI 2006 |  | 770 000 000 | 770 000 000 | 770 000 000 |
+| + |  | Consommation 2006 | 545 091 980 |  |  | 545 091 980 |
+| › 05-26 | Autres impôts directs (dont majorations et pénalités sur l’impôt sur le revenu) | Prévision LFI 2006 |  | 1 450 000 000 | 1 450 000 000 | 1 450 000 000 |
+| + |  | Consommation 2006 |  | 1 331 479 026 |  | 1 331 479 026 |
+| › 05-27 | Admissions en non valeur non individualisées comptablement impôts d’Etat | Prévision LFI 2006 |  | 1 800 000 000 | 1 800 000 000 | 1 800 000 000 |
+| + |  | Consommation 2006 | 1 635 581 301 |  |  | 1 635 581 301 |
+| › 05-28 | Enregistrement, domaine, timbre et contributions indirectes | Prévision LFI 2006 |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| + |  | Consommation 2006 |  | 279 413 452 |  | 279 413 452 |
+| › 05-29 | Produits et remboursements divers (dont contribution des organismes aux retraites de leurs personnels soumis au régime général des pensions) | Prévision LFI 2006 |  | 65 000 000 | 65 000 000 | 65 000 000 |
+| + |  | Consommation 2006 | 130 404 665 | 56 201 210 |  | 186 605 875 |
+| › 05-30 | Application de la loi sur les violences routières | Prévision LFI 2006 |  | 110 000 000 | 110 000 000 | 110 000 000 |
+| + |  | Consommation 2006 |  | 3 644 836 |  | 3 644 836 |
+| › 05-31 | Redevance audiovisuelle - Dégrèvements et restitutions de sommes indûment perçues | Prévision LFI 2006 |  | 422 000 000 | 422 000 000 | 422 000 000 |
+| + |  | Consommation 2006 |  | 502 697 894 |  | 502 697 894 |
+| › 05-32 | Redevance audiovisuelle - Admissions en non valeur | Prévision LFI 2006 |  | 18 000 000 | 18 000 000 | 18 000 000 |
+| + |  | Consommation 2006 | 117 884 |  |  | 117 884 |
+| › 05-33 | Intérêts moratoires | Prévision LFI 2006 |  | 145 000 000 | 145 000 000 | 145 000 000 |
+| + |  | Consommation 2006 | 120 166 720 |  |  | 120 166 720 |
+| › 05-34 | Remises de débets | Prévision LFI 2006 |  | 56 000 000 | 56 000 000 | 56 000 000 |
+| + |  | Consommation 2006 | 52 145 467 |  |  | 52 145 467 |
+| Totaux des crédits prévus en LFI |  |  |  | 55 048 000 000 | 55 048 000 000 | 55 048 000 000 |
+| Totaux des crédits consommés |  |  | 2 484 655 005 | 57 011 356 839 |  | 59 496 011 844 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -559,69 +545,67 @@ Les réalisations des indicateurs de performance du programme « Remboursements 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p025-t221 pages=25-26 -->
+<!-- tableau id=p025-t221 pages=25-26 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prime pour l’emploi |  | 3 283 000 000 | 3 283 000 000 |  | 3 283 000 000 | 3 283 000 000 |
-| + |  |  | 3 967 375 222 | 3 967 375 222 |  | 3 967 375 222 | 3 967 375 222 |
-| 02 | Impôt sur le revenu |  | 2 200 000 000 | 2 200 000 000 |  | 2 200 000 000 | 2 200 000 000 |
-| + |  |  | 2 304 392 225 | 2 304 392 225 |  | 2 304 392 225 | 2 304 392 225 |
-| › | 02-01 Impôt sur le revenu et contributions sociales |  | 2 080 000 000 | 2 080 000 000 |  | 2 080 000 000 | 2 080 000 000 |
-| + |  |  | 2 127 048 867 | 2 127 048 867 |  | 2 127 048 867 | 2 127 048 867 |
-| › | 02-02 Contribution sur les revenus locatifs - Impôt sur le revenu |  | 0 | 0 |  | 0 | 0 |
-| + |  |  | 841 948 | 841 948 |  | 841 948 | 841 948 |
-| › | 02-03 Impôt sur le revenu et contributions sociales - |  | 120 000 000 | 120 000 000 |  | 120 000 000 | 120 000 000 |
-| + |  |  | 176 501 410 | 176 501 410 |  | 176 501 410 | 176 501 410 |
-| › | Versements en application des conventions fiscales bilatérales |  |  |  |  |  |  |
-| 03 | Impôt sur les sociétés |  | 9 300 000 000 | 9 300 000 000 |  | 9 300 000 000 | 9 300 000 000 |
-| + |  |  | 12 109 101 011 | 12 109 101 011 |  | 12 109 101 011 | 12 109 101 011 |
-|  | 03-01 Impôts sur les sociétés - |  | 580 000 000 | 580 000 000 |  | 580 000 000 | 580 000 000 |
-|  | Restitutions de crédits d’impôt ou de taxe déductible |  | 372 894 929 | 372 894 929 |  | 372 894 929 | 372 894 929 |
-|  | 03-02 Impôts sur les sociétés - |  | 8 490 000 000 | 8 490 000 000 |  | 8 490 000 000 | 8 490 000 000 |
-|  | Restitutions d’excédents d’acomptes |  | 11 694 745 596 | 11 694 745 596 |  | 11 694 745 596 | 11 694 745 596 |
-|  | 03-03 Impôt sur les sociétés - |  | 230 000 000 | 230 000 000 |  | 230 000 000 | 230 000 000 |
-|  | Contributions additionnelles |  | 23 872 444 | 23 872 444 |  | 23 872 444 | 23 872 444 |
-|  | 03-04 Contribution sur les revenus locatifs - Impôts sur les sociétés |  | 0 | 0 |  | 0 | 0 |
-| + |  |  | 17 588 042 | 17 588 042 |  | 17 588 042 | 17 588 042 |
-| 04 | Taxe sur la valeur ajoutée |  | 41 300 000 000 | 41 300 000 000 |  | 41 300 000 000 | 41 300 000 000 |
-| + |  |  | 42 412 580 526 | 42 412 580 526 |  | 42 412 580 526 | 42 412 580 526 |
-|  | 04-01 Taxe sur la valeur ajoutée - |  | 40 628 000 000 | 40 628 000 000 |  | 40 628 000 000 | 40 628 000 000 |
-|  | Direction générale des impôts |  | 41 893 525 205 | 41 893 525 205 |  | 41 893 525 205 | 41 893 525 205 |
-|  | 04-02 Taxe sur la valeur ajoutée - |  | 520 000 000 | 520 000 000 |  | 520 000 000 | 520 000 000 |
-|  | Direction générale des impôts - |  | 361 238 572 | 361 238 572 |  | 361 238 572 | 361 238 572 |
-|  | Dégrèvements et restitutions de sommes indûment perçues |  |  |  |  |  |  |
-|  | 04-03 Taxe sur la valeur ajoutée - |  | 14 000 000 | 14 000 000 |  | 14 000 000 | 14 000 000 |
-|  | Direction générale des douanes et droits indirects |  | 29 416 569 | 29 416 569 |  | 29 416 569 | 29 416 569 |
-|  | 04-04 Taxe sur la valeur ajoutée - |  | 138 000 000 | 138 000 000 |  | 138 000 000 | 138 000 000 |
-|  | Versements en application des conventions bilatérales |  | 128 400 180 | 128 400 180 |  | 128 400 180 | 128 400 180 |
-| 05 | Autres produits directs indirects et divers |  | 6 289 000 000 | 6 289 000 000 |  | 6 289 000 000 | 6 289 000 000 |
-| + |  |  | 6 715 500 640 | 6 715 500 640 |  | 6 715 500 640 | 6 715 500 640 |
-|  | 05-01 Taxe sur les logements vacants - |  | 20 000 000 | 20 000 000 |  | 20 000 000 | 20 000 000 |
-|  | Dégrèvements et restitutions de sommes indûment perçues |  | 20 925 144 | 20 925 144 |  | 20 925 144 | 20 925 144 |
-|  | 05-02 Taxe sur les logements vacants - |  | 2 000 000 | 2 000 000 |  | 2 000 000 | 2 000 000 |
-|  | Admissions en non valeur |  | 1 051 014 | 1 051 014 |  | 1 051 014 | 1 051 014 |
-|  | 05-03 Retenues à la source et revenus de capitaux mobiliers |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
-| + |  |  | 917 563 837 | 917 563 837 |  | 917 563 837 | 917 563 837 |
-|  | 05-04 Contribution sociale sur les bénéfices |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
-| + |  |  | 123 732 193 | 123 732 193 |  | 123 732 193 | 123 732 193 |
-|  | 05-05 Remboursements forfaitaires aux exploitants agricoles non assujettis à la TVA |  | 39 000 000 | 39 000 000 |  | 39 000 000 | 39 000 000 |
-| + |  |  | 44 657 001 | 44 657 001 |  | 44 657 001 | 44 657 001 |
-| 05-06 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - essence |  | 1 352 939 | 1 352 939 |  | 1 352 939 | 1 352 939 |
-| 05-07 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - gazole |  | 91 419 197 | 91 419 197 |  | 91 419 197 | 91 419 197 |
-| 05-08 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GPL |  | 17 881 | 17 881 |  | 17 881 | 17 881 |
-| 05-09 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GNV |  | 5 038 | 5 038 |  | 5 038 | 5 038 |
-| 05-10 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - Essence |  | 515 312 | 515 312 |  | 515 312 | 515 312 |
-| 05-11 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - gazole |  | 2 529 567 | 2 529 567 |  | 2 529 567 | 2 529 567 |
-| 05-12 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GPL |  | 38 | 38 |  | 38 | 38 |
-| 05-13 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GNV |  | 1 660 982 | 1 660 982 |  | 1 660 982 | 1 660 982 |
-| 05-14 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GPCL |  | 982 130 | 982 130 |  | 982 130 | 982 130 |
-| 05-15 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GNV |  | 633 051 | 633 051 |  | 633 051 | 633 051 |
-| 05-16 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun de voyageurs - gazole |  | 20 566 970 | 20 566 970 |  | 20 566 970 | 20 566 970 |
-| 05-17 | Remboursement de la taxe intérieure sur les produits pétroliers consommée par les véhicules routiers de 7,5 tonnes et plus, destinés au transport de marchandises - gazole |  | 215 237 312 | 215 237 312 |  | 215 237 312 | 215 237 312 |
-| 05-18 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants agricole - fioul |  | 83 708 839 | 83 708 839 |  | 83 708 839 | 83 708 839 |
-| 05-20 | Remboursement de la taxe intérieure sur les produits pétroliers sur la consommation de gaz naturel destiné aux exploitants agricoles |  | 982 553 | 982 553 |  | 982 553 | 982 553 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prime pour l’emploi | Prévision LFI |  | 3 283 000 000 | 3 283 000 000 |  | 3 283 000 000 | 3 283 000 000 |
+| + |  | Consommation |  | 3 967 375 222 | 3 967 375 222 |  | 3 967 375 222 | 3 967 375 222 |
+| 02 | Impôt sur le revenu | Prévision LFI |  | 2 200 000 000 | 2 200 000 000 |  | 2 200 000 000 | 2 200 000 000 |
+| + |  | Consommation |  | 2 304 392 225 | 2 304 392 225 |  | 2 304 392 225 | 2 304 392 225 |
+| › 02-01 | Impôt sur le revenu et contributions sociales | Prévision LFI |  | 2 080 000 000 | 2 080 000 000 |  | 2 080 000 000 | 2 080 000 000 |
+| + |  | Consommation |  | 2 127 048 867 | 2 127 048 867 |  | 2 127 048 867 | 2 127 048 867 |
+| › 02-02 | Contribution sur les revenus locatifs - Impôt sur le revenu | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
+| + |  | Consommation |  | 841 948 | 841 948 |  | 841 948 | 841 948 |
+| › 02-03 | Impôt sur le revenu et contributions sociales - Versements en application des conventions fiscales bilatérales | Prévision LFI |  | 120 000 000 | 120 000 000 |  | 120 000 000 | 120 000 000 |
+| + |  | Consommation |  | 176 501 410 | 176 501 410 |  | 176 501 410 | 176 501 410 |
+| 03 | Impôt sur les sociétés | Prévision LFI |  | 9 300 000 000 | 9 300 000 000 |  | 9 300 000 000 | 9 300 000 000 |
+| + |  | Consommation |  | 12 109 101 011 | 12 109 101 011 |  | 12 109 101 011 | 12 109 101 011 |
+| › 03-01 | Impôts sur les sociétés - Restitutions de crédits d’impôt ou de taxe déductible | Prévision LFI |  | 580 000 000 | 580 000 000 |  | 580 000 000 | 580 000 000 |
+| + |  | Consommation |  | 372 894 929 | 372 894 929 |  | 372 894 929 | 372 894 929 |
+| › 03-02 | Impôts sur les sociétés - Restitutions d’excédents d’acomptes | Prévision LFI |  | 8 490 000 000 | 8 490 000 000 |  | 8 490 000 000 | 8 490 000 000 |
+| + |  | Consommation |  | 11 694 745 596 | 11 694 745 596 |  | 11 694 745 596 | 11 694 745 596 |
+| › 03-03 | Impôt sur les sociétés - Contributions additionnelles | Prévision LFI |  | 230 000 000 | 230 000 000 |  | 230 000 000 | 230 000 000 |
+| + |  | Consommation |  | 23 872 444 | 23 872 444 |  | 23 872 444 | 23 872 444 |
+| › 03-04 | Contribution sur les revenus locatifs - Impôts sur les sociétés | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
+| + |  | Consommation |  | 17 588 042 | 17 588 042 |  | 17 588 042 | 17 588 042 |
+| 04 | Taxe sur la valeur ajoutée | Prévision LFI |  | 41 300 000 000 | 41 300 000 000 |  | 41 300 000 000 | 41 300 000 000 |
+| + |  | Consommation |  | 42 412 580 526 | 42 412 580 526 |  | 42 412 580 526 | 42 412 580 526 |
+| › 04-01 | Taxe sur la valeur ajoutée - Direction générale des impôts | Prévision LFI |  | 40 628 000 000 | 40 628 000 000 |  | 40 628 000 000 | 40 628 000 000 |
+| + |  | Consommation |  | 41 893 525 205 | 41 893 525 205 |  | 41 893 525 205 | 41 893 525 205 |
+| › 04-02 | Taxe sur la valeur ajoutée - Direction générale des impôts - Dégrèvements et restitutions de sommes indûment perçues | Prévision LFI |  | 520 000 000 | 520 000 000 |  | 520 000 000 | 520 000 000 |
+| + |  | Consommation |  | 361 238 572 | 361 238 572 |  | 361 238 572 | 361 238 572 |
+| › 04-03 | Taxe sur la valeur ajoutée - Direction générale des douanes et droits indirects | Prévision LFI |  | 14 000 000 | 14 000 000 |  | 14 000 000 | 14 000 000 |
+| + |  | Consommation |  | 29 416 569 | 29 416 569 |  | 29 416 569 | 29 416 569 |
+| › 04-04 | Taxe sur la valeur ajoutée - Versements en application des conventions bilatérales | Prévision LFI |  | 138 000 000 | 138 000 000 |  | 138 000 000 | 138 000 000 |
+| + |  | Consommation |  | 128 400 180 | 128 400 180 |  | 128 400 180 | 128 400 180 |
+| 05 | Autres produits directs indirects et divers | Prévision LFI |  | 6 289 000 000 | 6 289 000 000 |  | 6 289 000 000 | 6 289 000 000 |
+| + |  | Consommation |  | 6 715 500 640 | 6 715 500 640 |  | 6 715 500 640 | 6 715 500 640 |
+| › 05-01 | Taxe sur les logements vacants - Dégrèvements et restitutions de sommes indûment perçues | Prévision LFI |  | 20 000 000 | 20 000 000 |  | 20 000 000 | 20 000 000 |
+| + |  | Consommation |  | 20 925 144 | 20 925 144 |  | 20 925 144 | 20 925 144 |
+| › 05-02 | Taxe sur les logements vacants - Admissions en non valeur | Prévision LFI |  | 2 000 000 | 2 000 000 |  | 2 000 000 | 2 000 000 |
+| + |  | Consommation |  | 1 051 014 | 1 051 014 |  | 1 051 014 | 1 051 014 |
+| › 05-03 | Retenues à la source et revenus de capitaux mobiliers | Prévision LFI |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
+| + |  | Consommation |  | 917 563 837 | 917 563 837 |  | 917 563 837 | 917 563 837 |
+| › 05-04 | Contribution sociale sur les bénéfices | Prévision LFI |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
+| + |  | Consommation |  | 123 732 193 | 123 732 193 |  | 123 732 193 | 123 732 193 |
+| › 05-05 | Remboursements forfaitaires aux exploitants agricoles non assujettis à la TVA | Prévision LFI |  | 39 000 000 | 39 000 000 |  | 39 000 000 | 39 000 000 |
+| + |  | Consommation |  | 44 657 001 | 44 657 001 |  | 44 657 001 | 44 657 001 |
+| › 05-06 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - essence |  |  | 1 352 939 | 1 352 939 |  | 1 352 939 | 1 352 939 |
+| › 05-07 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - gazole |  |  | 91 419 197 | 91 419 197 |  | 91 419 197 | 91 419 197 |
+| › 05-08 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GPL |  |  | 17 881 | 17 881 |  | 17 881 | 17 881 |
+| › 05-09 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GNV |  |  | 5 038 | 5 038 |  | 5 038 | 5 038 |
+| › 05-10 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - Essence |  |  | 515 312 | 515 312 |  | 515 312 | 515 312 |
+| › 05-11 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - gazole |  |  | 2 529 567 | 2 529 567 |  | 2 529 567 | 2 529 567 |
+| › 05-12 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GPL |  |  | 38 | 38 |  | 38 | 38 |
+| › 05-13 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GNV |  |  | 1 660 982 | 1 660 982 |  | 1 660 982 | 1 660 982 |
+| › 05-14 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GPCL |  |  | 982 130 | 982 130 |  | 982 130 | 982 130 |
+| › 05-15 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GNV |  |  | 633 051 | 633 051 |  | 633 051 | 633 051 |
+| › 05-16 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun de voyageurs - gazole |  |  | 20 566 970 | 20 566 970 |  | 20 566 970 | 20 566 970 |
+| › 05-17 | Remboursement de la taxe intérieure sur les produits pétroliers consommée par les véhicules routiers de 7,5 tonnes et plus, destinés au transport de marchandises - gazole |  |  | 215 237 312 | 215 237 312 |  | 215 237 312 | 215 237 312 |
+| › 05-18 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants agricole - fioul |  |  | 83 708 839 | 83 708 839 |  | 83 708 839 | 83 708 839 |
+| › 05-20 | Remboursement de la taxe intérieure sur les produits pétroliers sur la consommation de gaz naturel destiné aux exploitants agricoles |  |  | 982 553 | 982 553 |  | 982 553 | 982 553 |
 <!-- /tableau -->
 
 <!-- p. 26 -->

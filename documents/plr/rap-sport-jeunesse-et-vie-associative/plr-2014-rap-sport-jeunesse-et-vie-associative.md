@@ -3934,25 +3934,25 @@ Par ailleurs, la marge de 2% intégrée en budgétisation pour faire face aux al
 
 Avertissement
 
-<!-- tableau id=p110-t687 pages=110-111 unite="(en milliers d’euros)" -->
+<!-- tableau id=p110-t687 pages=110-111 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Communication pour la promotion du service civique | 208 | 2 127 |  |  | 2 335 |
-| + | 148 | 1 797 | 9 |  | 1 954 |
-| contrôle et évaluation du service civique | 20 | 630 |  |  | 650 |
-| + | 76 | 589 |  |  | 665 |
-| Développement quantitatif et qualitatif de l'offre des missions de SC | 522 | 423 |  |  | 945 |
-| + | 508 | 190 |  |  | 698 |
-| Fonctions support | 325 | 1 070 |  | 10 | 1 405 |
-| + | 233 | 872 | 144 | 0 | 1 249 |
-| Indemnisation des volontaires et des structures d'accueil | 148 |  | 134 282 |  | 134 430 |
-| + | 83 |  | 121 855 |  | 121 938 |
-| Pilotage stratégique | 217 |  |  |  | 217 |
-| + | 129 |  |  |  | 129 |
-| Total des crédits prévus | 1 440 | 4 250 | 134 282 | 10 | 139 982 |
-| Total des crédits consommés | 1 177 | 3 448 | 122 008 | 0 | 126 633 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Communication pour la promotion du service civique | Prévision | 208 | 2 127 |  |  | 2 335 |
+| + | Consommation | 148 | 1 797 | 9 |  | 1 954 |
+| contrôle et évaluation du service civique | Prévision | 20 | 630 |  |  | 650 |
+| + | Consommation | 76 | 589 |  |  | 665 |
+| Développement quantitatif et qualitatif de l'offre des missions de SC | Prévision | 522 | 423 |  |  | 945 |
+| + | Consommation | 508 | 190 |  |  | 698 |
+| Fonctions support | Prévision | 325 | 1 070 |  | 10 | 1 405 |
+| + | Consommation | 233 | 872 | 144 | 0 | 1 249 |
+| Indemnisation des volontaires et des structures d'accueil | Prévision | 148 |  | 134 282 |  | 134 430 |
+| + | Consommation | 83 |  | 121 855 |  | 121 938 |
+| Pilotage stratégique | Prévision | 217 |  |  |  | 217 |
+| + | Consommation | 129 |  |  |  | 129 |
+| Total des crédits prévus |  | 1 440 | 4 250 | 134 282 | 10 | 139 982 |
+| Total des crédits consommés |  | 1 177 | 3 448 | 122 008 | 0 | 126 633 |
 <!-- /tableau -->
 
 <!-- p. 111 -->
@@ -4088,36 +4088,31 @@ Pour l’année 2014, l’INJEP présente un résultat de fonctionnement excéde
 
 Avertissement
 
-<!-- tableau id=p114-t459 pages=114 unite="(en milliers d’euros)" -->
+<!-- tableau id=p114-t459 pages=114 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| A - observation évaluation (études et interventions) | 774 |  | 140 |  | 914 |
-| + | 613 |  | 78 |  | 691 |
-| B - mission valorisation diffusion (publications, conférences…) expertise | 354 |  | 181 |  | 535 |
-| + | 308 |  | 115 |  | 423 |
-| C - mission documentation (ouvrages et ressources numériques) | 157 |  | 36 |  | 193 |
-| + | 145 |  | 30 |  | 175 |
-| D - administration générale (gestion et direction de l'établissement) | 915 | 226 |  | 29 | 1 170 |
-| + | 832 | 347 |  | 22 | 1 201 |
-| Evaluation, expérimentations (Fonds d'expérimentations pour la jeunesse FEJ) | 527 |  |  |  | 527 |
-| + | 548 |  |  |  | 548 |
-| Subvention UE - centre de ressources Euromed programme SALTO (Support and Advanced | 73 | 10 | 192 |  | 275 |
-| + | 75 | 10 | 137 |  | 222 |
-| Learning & Training Opportunities « Soutien et |  |  |  |  |  |
-| Opportunités de Formation et d’Apprentissage avancées » |  |  |  |  |  |
-| Subvention UE - Euromed Jeunesse IV programme | 84 | 35 | 406 |  | 525 |
-| Catsam (Centre d’Assistance Technique et | 62 | 35 | 142 |  | 239 |
-| Stratégique pour les Agences Méditerranéennes II |  |  |  |  |  |
-| ) |  |  |  |  |  |
-| Subvention UE - Programme européen Jeunesse en action (PEJA) | 709 | 211 | 13 245 |  | 14 165 |
-| + | 718 | 44 | 9 661 |  | 10 423 |
-| Subvention UE – Salto Eurodesk |  |  | 104 |  | 104 |
-| Subvention UE – Salto Partenariat |  |  | 69 |  | 69 |
-| Subvention UE – Salto SVE |  |  |  |  |  |
-| Total des crédits prévus | 3 593 | 482 | 14 200 | 29 | 18 304 |
-| Total des crédits consommés | 3 301 | 436 | 10 336 | 22 | 14 095 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| A - observation évaluation (études et interventions) | Prévision | 774 |  | 140 |  | 914 |
+| + | Consommation | 613 |  | 78 |  | 691 |
+| B - mission valorisation diffusion (publications, conférences…) expertise | Prévision | 354 |  | 181 |  | 535 |
+| + | Consommation | 308 |  | 115 |  | 423 |
+| C - mission documentation (ouvrages et ressources numériques) | Prévision | 157 |  | 36 |  | 193 |
+| + | Consommation | 145 |  | 30 |  | 175 |
+| D - administration générale (gestion et direction de l'établissement) | Prévision | 915 | 226 |  | 29 | 1 170 |
+| + | Consommation | 832 | 347 |  | 22 | 1 201 |
+| Evaluation, expérimentations (Fonds d'expérimentations pour la jeunesse FEJ) | Prévision | 527 |  |  |  | 527 |
+| + | Consommation | 548 |  |  |  | 548 |
+| Subvention UE - centre de ressources Euromed programme SALTO (Support and Advanced Learning & Training Opportunities « Soutien et Opportunités de Formation et d’Apprentissage avancées » | Prévision | 73 | 10 | 192 |  | 275 |
+| + | Consommation | 75 | 10 | 137 |  | 222 |
+| Subvention UE - Euromed Jeunesse IV programme Catsam (Centre d’Assistance Technique et Stratégique pour les Agences Méditerranéennes II ) | Prévision | 84 | 35 | 406 |  | 525 |
+| + | Consommation | 62 | 35 | 142 |  | 239 |
+| Subvention UE - Programme européen Jeunesse en action (PEJA) | Prévision | 709 | 211 | 13 245 |  | 14 165 |
+| + | Consommation | 718 | 44 | 9 661 |  | 10 423 |
+| Subvention UE – Salto Eurodesk | Consommation |  |  | 104 |  | 104 |
+| Subvention UE – Salto Partenariat Subvention UE – Salto SVE | Consommation |  |  | 69 |  | 69 |
+| Total des crédits prévus |  | 3 593 | 482 | 14 200 | 29 | 18 304 |
+| Total des crédits consommés |  | 3 301 | 436 | 10 336 | 22 | 14 095 |
 <!-- /tableau -->
 
 <!-- p. 115 -->

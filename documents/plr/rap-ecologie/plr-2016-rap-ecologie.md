@@ -3872,37 +3872,35 @@ Les recettes fiscales affectées pour l’année 2016 comprennent :
 
 Avertissement
 
-<!-- tableau id=p105-t534 pages=105-106 unite="(en milliers d’euros)" -->
+<!-- tableau id=p105-t534 pages=105-106 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Acquisitions foncières |  |  |  |  |  | 172 106 | 154 895 | 172 106 | 154 895 |
-| + |  | 17 815 | 8 122 | 0 | 0 | 159 510 | 134 070 | 177 325 | 142 192 |
-| Contributions ligne 14 entre Saint-Lazare et MSO + Plan de mobilisation + impacts |  |  |  | 762 600 | 382 740 |  |  | 762 600 | 382 740 |
-| + |  |  |  | 409 569 | 281 322 |  |  | 409 569 | 281 322 |
-| indirects sur les réseaux existants |  |  |  |  |  |  |  |  |  |
-| Dépenses non répartissables | 26 417 | 25 968 | 24 410 |  |  | 4 575 | 4 432 | 56 960 | 55 259 |
-| + | 23 287 | 30 088 | 18 507 |  |  | 4 448 | 3 853 | 57 823 | 45 647 |
-| Ligne 14 Sud (Olympiades-Orly) |  | 3 380 | 13 171 |  |  | 95 701 | 74 034 | 99 081 | 87 205 |
-| + |  | 1 529 | 12 564 |  |  | 24 397 | 24 698 | 25 926 | 37 262 |
-| Ligne 15 Est (Saint-Denis Pleyel - |  | 8 775 | 5 008 |  |  | 41 975 | 16 806 | 50 750 | 21 814 |
-| Champigny) |  | 1 438 | 5 935 |  |  | 34 258 | 6 865 | 35 696 | 12 800 |
-| Ligne 15 Ouest (Pont de Sèvres - Saint- |  | 40 895 | 25 230 |  |  | 17 527 | 28 704 | 58 422 | 53 934 |
-| Denis) |  | 4 350 | 24 002 |  |  | 20 488 | 25 972 | 24 838 | 49 974 |
-| Ligne 15 Sud (Pont de Sèvres - Noisy- |  | 257 537 | 44 534 |  |  | 1 945 329 | 177 603 | 2 202 866 | 222 137 |
-| Champs) |  | 172 846 | 42 771 |  |  | 728 862 | 189 357 | 901 708 | 232 128 |
-| Ligne 17 Nord (Le Bourget RER - Le |  | 807 | 494 |  |  | 32 681 | 15 608 | 33 488 | 16 102 |
-| Mesnil-Amelot) |  | 13 | 1 485 |  |  | 29 893 | 14 855 | 29 906 | 16 340 |
-| Ligne 18 (Orly - Versailles) |  | 7 010 | 11 512 |  |  | 51 926 | 34 190 | 58 936 | 45 702 |
-| + |  | 1 358 | 10 983 |  |  | 43 251 | 26 377 | 44 609 | 37 360 |
-| Lignes 14 Nord, 16 et 17 Sud (Noisy- |  | 122 | 475 |  |  | 177 735 | 69 018 | 177 857 | 69 493 |
-| Champs - Le Bourget RER - Saint-Denis |  | 147 | 840 |  |  | 98 221 | 52 115 | 98 368 | 52 955 |
-| Pleyel - Mairie de Saint-Ouen) |  |  |  |  |  |  |  |  |  |
-| Matériel roulant |  | 1 939 | 2 979 |  |  |  |  | 1 939 | 2 979 |
-| + |  | 1 633 | 1 284 |  |  |  |  | 1 633 | 1 284 |
-| Budget initial 2016 | 26 417 | 346 433 | 127 813 | 762 600 | 382 740 | 2 539 555 | 575 290 | 3 675 005 | 1 112 260 |
-| Compte financier 2016 (1) | 23 287 | 231 217 | 126 493 | 409 569 | 281 322 | 1 143 328 | 478 162 | 1 807 401 | 909 264 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Acquisitions foncières | Budget initial 2016 |  |  |  |  |  | 172 106 | 154 895 | 172 106 | 154 895 |
+| + | Compte de résultat 2016 (1) |  | 17 815 | 8 122 | 0 | 0 | 159 510 | 134 070 | 177 325 | 142 192 |
+| Contributions ligne 14 entre Saint-Lazare et MSO + Plan de mobilisation + impacts indirects sur les réseaux existants | Budget initial 2016 |  |  |  | 762 600 | 382 740 |  |  | 762 600 | 382 740 |
+| + | Compte de résultat 2016 (1) |  |  |  | 409 569 | 281 322 |  |  | 409 569 | 281 322 |
+| Dépenses non répartissables | Budget initial 2016 | 26 417 | 25 968 | 24 410 |  |  | 4 575 | 4 432 | 56 960 | 55 259 |
+| + | Compte de résultat 2016 (1) | 23 287 | 30 088 | 18 507 |  |  | 4 448 | 3 853 | 57 823 | 45 647 |
+| Ligne 14 Sud (Olympiades-Orly) | Budget initial 2016 |  | 3 380 | 13 171 |  |  | 95 701 | 74 034 | 99 081 | 87 205 |
+| + | Compte de résultat 2016 (1) |  | 1 529 | 12 564 |  |  | 24 397 | 24 698 | 25 926 | 37 262 |
+| Ligne 15 Est (Saint-Denis Pleyel - | Budget initial 2016 |  | 8 775 | 5 008 |  |  | 41 975 | 16 806 | 50 750 | 21 814 |
+| Champigny) | Budget initial 2016 |  | 1 438 | 5 935 |  |  | 34 258 | 6 865 | 35 696 | 12 800 |
+| Ligne 15 Ouest (Pont de Sèvres - Saint- | Budget initial 2016 |  | 40 895 | 25 230 |  |  | 17 527 | 28 704 | 58 422 | 53 934 |
+| Denis) | Budget initial 2016 |  | 4 350 | 24 002 |  |  | 20 488 | 25 972 | 24 838 | 49 974 |
+| Ligne 15 Sud (Pont de Sèvres - Noisy- | Budget initial 2016 |  | 257 537 | 44 534 |  |  | 1 945 329 | 177 603 | 2 202 866 | 222 137 |
+| Champs) | Budget initial 2016 |  | 172 846 | 42 771 |  |  | 728 862 | 189 357 | 901 708 | 232 128 |
+| Ligne 17 Nord (Le Bourget RER - Le | Budget initial 2016 |  | 807 | 494 |  |  | 32 681 | 15 608 | 33 488 | 16 102 |
+| Mesnil-Amelot) | Budget initial 2016 |  | 13 | 1 485 |  |  | 29 893 | 14 855 | 29 906 | 16 340 |
+| Ligne 18 (Orly - Versailles) | Budget initial 2016 |  | 7 010 | 11 512 |  |  | 51 926 | 34 190 | 58 936 | 45 702 |
+| + | Compte de résultat 2016 (1) |  | 1 358 | 10 983 |  |  | 43 251 | 26 377 | 44 609 | 37 360 |
+| Lignes 14 Nord, 16 et 17 Sud (Noisy- | Budget initial 2016 |  | 122 | 475 |  |  | 177 735 | 69 018 | 177 857 | 69 493 |
+| Champs - Le Bourget RER - Saint-Denis Pleyel - Mairie de Saint-Ouen) | Budget initial 2016 |  | 147 | 840 |  |  | 98 221 | 52 115 | 98 368 | 52 955 |
+| Matériel roulant | Budget initial 2016 |  | 1 939 | 2 979 |  |  |  |  | 1 939 | 2 979 |
+| + | Compte de résultat 2016 (1) |  | 1 633 | 1 284 |  |  |  |  | 1 633 | 1 284 |
+| Budget initial 2016 | Budget initial 2016 | 26 417 | 346 433 | 127 813 | 762 600 | 382 740 | 2 539 555 | 575 290 | 3 675 005 | 1 112 260 |
+| Compte financier 2016 (1) | Budget initial 2016 | 23 287 | 231 217 | 126 493 | 409 569 | 281 322 | 1 143 328 | 478 162 | 1 807 401 | 909 264 |
 <!-- /tableau -->
 
 <!-- p. 106 -->
@@ -16933,23 +16931,23 @@ Le montant des dépenses d’investissements du tableau de financement abrégé 
 
 Avertissement
 
-<!-- tableau id=p436-t184 pages=436 unite="(en milliers d’euros)" -->
+<!-- tableau id=p436-t184 pages=436 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| autres prestations | 19 | 5 | 5 | 663 | 663 |  |  | 687 | 687 |
-| + | 0 | 0 | 0 | 595 | 595 | 0 | 0 | 595 | 595 |
-| avantages en nature (logement et chauffage) | 9 297 | 2 269 | 2 230 | 332 212 | 332 212 | 0 | 0 | 343 778 | 343 739 |
-| + | 11 473 | 2 493 | 2 798 | 304 366 | 304 366 | 0 | 0 | 318 332 | 318 637 |
-| gestion des actifs | 394 | 96 | 94 | 14 078 | 14 078 | 0 | 0 | 14 568 | 14 566 |
-| + | 0 | 0 | 0 | 11 985 | 11 985 | 0 | 0 | 11 985 | 11 985 |
-| investissement non ventilable | 0 | 0 | 0 | 0 | 0 | 1 400 | 840 | 1 400 | 840 |
-| + | 0 | 0 | 0 | 0 | 0 | 996 | 690 | 996 | 690 |
-| prestations de pré-retraite | 2 044 | 499 | 490 | 73 026 | 73 026 | 0 | 0 | 75 569 | 75 560 |
-| + | 0 | 0 | 0 | 71 812 | 71 812 | 0 | 0 | 71 812 | 71 812 |
-| Budget initial 2016 | 11 754 | 2 869 | 2 819 | 419 979 | 419 979 | 1 400 | 840 | 436 002 | 435 392 |
-| Compte financier 2016 (1) | 11 473 | 2 493 | 2 798 | 388 758 | 388 758 | 996 | 690 | 403 720 | 403 719 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| autres prestations | Budget initial 2016 | 19 | 5 | 5 | 663 | 663 |  |  | 687 | 687 |
+| + | Compte de résultat 2016 (1) | 0 | 0 | 0 | 595 | 595 | 0 | 0 | 595 | 595 |
+| avantages en nature (logement et chauffage) | Budget initial 2016 | 9 297 | 2 269 | 2 230 | 332 212 | 332 212 | 0 | 0 | 343 778 | 343 739 |
+| + | Compte de résultat 2016 (1) | 11 473 | 2 493 | 2 798 | 304 366 | 304 366 | 0 | 0 | 318 332 | 318 637 |
+| gestion des actifs | Budget initial 2016 | 394 | 96 | 94 | 14 078 | 14 078 | 0 | 0 | 14 568 | 14 566 |
+| + | Compte de résultat 2016 (1) | 0 | 0 | 0 | 11 985 | 11 985 | 0 | 0 | 11 985 | 11 985 |
+| investissement non ventilable | Budget initial 2016 | 0 | 0 | 0 | 0 | 0 | 1 400 | 840 | 1 400 | 840 |
+| + | Compte de résultat 2016 (1) | 0 | 0 | 0 | 0 | 0 | 996 | 690 | 996 | 690 |
+| prestations de pré-retraite | Budget initial 2016 | 2 044 | 499 | 490 | 73 026 | 73 026 | 0 | 0 | 75 569 | 75 560 |
+| + | Compte de résultat 2016 (1) | 0 | 0 | 0 | 71 812 | 71 812 | 0 | 0 | 71 812 | 71 812 |
+| Budget initial 2016 |  | 11 754 | 2 869 | 2 819 | 419 979 | 419 979 | 1 400 | 840 | 436 002 | 435 392 |
+| Compte financier 2016 (1) |  | 11 473 | 2 493 | 2 798 | 388 758 | 388 758 | 996 | 690 | 403 720 | 403 719 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

@@ -8516,26 +8516,25 @@ Dans le tableau des dépenses par destination, la différence entre les dépense
 
 Avertissement
 
-<!-- tableau id=p230-t182 pages=230 unite="(en milliers d’euros)" -->
+<!-- tableau id=p230-t182 pages=230 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Etudes et expertise | 4 164 | 2 988 | 0 | 100 | 7 252 |
-| + | 4 295 | 3 424 | 0 | 171 | 7 890 |
-| Interventions sur les milieux et les patrimoines naturels | 627 | 952 | 0 | 0 | 1 579 |
-| + | 411 | 551 | 0 | 125 | 1 087 |
-| Interventions sur les milieux naturels et patrimoines culturels |  |  |  |  |  |
-| Recueil et traitement de données | 1 854 | 3 567 | 0 | 0 | 5 421 |
-| + | 1 170 | 3 166 | 0 | 4 | 4 340 |
-| Sensibilisation et animation | 1 432 | 1 505 | 0 | 36 | 2 973 |
-| + | 2 241 | 1 776 | 0 | 0 | 4 017 |
-| Soutien-management | 2 015 | 3 352 | 0 | 1 284 | 6 651 |
-| + | 2 047 | 1 719 | 0 | 679 | 4 445 |
-| surveillance et police | 803 | 580 | 0 | 0 | 1 383 |
-| + | 700 | 464 | 0 | 3 | 1 167 |
-| Total des crédits prévus | 10 895 | 12 944 | 0 | 1 420 | 25 259 |
-| Total des crédits consommés | 10 864 | 11 100 | 0 | 982 | 22 946 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Etudes et expertise | Prévision | 4 164 | 2 988 | 0 | 100 | 7 252 |
+| + | Consommation | 4 295 | 3 424 | 0 | 171 | 7 890 |
+| Interventions sur les milieux et les patrimoines naturels Interventions sur les milieux naturels et patrimoines culturels | Prévision | 627 | 952 | 0 | 0 | 1 579 |
+| + | Consommation | 411 | 551 | 0 | 125 | 1 087 |
+| Recueil et traitement de données | Prévision | 1 854 | 3 567 | 0 | 0 | 5 421 |
+| + | Consommation | 1 170 | 3 166 | 0 | 4 | 4 340 |
+| Sensibilisation et animation | Prévision | 1 432 | 1 505 | 0 | 36 | 2 973 |
+| + | Consommation | 2 241 | 1 776 | 0 | 0 | 4 017 |
+| Soutien-management | Prévision | 2 015 | 3 352 | 0 | 1 284 | 6 651 |
+| + | Consommation | 2 047 | 1 719 | 0 | 679 | 4 445 |
+| surveillance et police | Prévision | 803 | 580 | 0 | 0 | 1 383 |
+| + | Consommation | 700 | 464 | 0 | 3 | 1 167 |
+| Total des crédits prévus |  | 10 895 | 12 944 | 0 | 1 420 | 25 259 |
+| Total des crédits consommés |  | 10 864 | 11 100 | 0 | 982 | 22 946 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9221,22 +9220,21 @@ Concernant les recettes, la subvention pour charges de service public effectivem
 
 Avertissement
 
-<!-- tableau id=p248-t578 pages=248 unite="(en milliers d’euros)" -->
+<!-- tableau id=p248-t578 pages=248 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Améliorer la connaissance pour une expertise solide en matière de faune sauvage | 13 954 | 2 733 | 0 | 776 | 17 463 |
-| + | 12 828 | 2 811 | 0 | 615 | 16 254 |
-| Conforter la chasse comme élément essentiel de gestion durable de la nature et des terroires | 27 360 | 6 338 | 0 | 1 208 | 34 906 |
-| + | 30 741 | 6 596 | 0 | 1 375 | 38 712 |
-| Contribuer à la sauvegarde de la biodiversité | 39 824 | 6 543 | 0 | 1 878 | 48 245 |
-| + | 37 237 | 6 186 | 0 | 1 605 | 45 028 |
-| poursuivre la construction d'un service public de l'écologie et du développement durable moderne | 12 815 | 3 883 | 0 | 475 | 17 173 |
-| + | 11 121 | 2 976 | 0 | 396 | 14 493 |
-| et efficace |  |  |  |  |  |
-| Total des crédits prévus | 93 953 | 19 497 | 0 | 4 337 | 117 787 |
-| Total des crédits consommés | 91 927 | 18 569 | 0 | 3 991 | 114 487 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Améliorer la connaissance pour une expertise solide en matière de faune sauvage | Prévision | 13 954 | 2 733 | 0 | 776 | 17 463 |
+| + | Consommation | 12 828 | 2 811 | 0 | 615 | 16 254 |
+| Conforter la chasse comme élément essentiel de gestion durable de la nature et des terroires | Prévision | 27 360 | 6 338 | 0 | 1 208 | 34 906 |
+| + | Consommation | 30 741 | 6 596 | 0 | 1 375 | 38 712 |
+| Contribuer à la sauvegarde de la biodiversité | Prévision | 39 824 | 6 543 | 0 | 1 878 | 48 245 |
+| + | Consommation | 37 237 | 6 186 | 0 | 1 605 | 45 028 |
+| poursuivre la construction d'un service public de l'écologie et du développement durable moderne et efficace | Prévision | 12 815 | 3 883 | 0 | 475 | 17 173 |
+| + | Consommation | 11 121 | 2 976 | 0 | 396 | 14 493 |
+| Total des crédits prévus |  | 93 953 | 19 497 | 0 | 4 337 | 117 787 |
+| Total des crédits consommés |  | 91 927 | 18 569 | 0 | 3 991 | 114 487 |
 <!-- /tableau -->
 
 Les différences entre le compte de résultat et le tableau des dépenses par destination s'expliquent par la prise en compte dans le compte financier de plusieurs éléments non intégrés dans le tableau des dépenses par destination :
@@ -15810,23 +15808,23 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p423-t493 pages=423 unite="(en milliers d’euros)" -->
+<!-- tableau id=p423-t493 pages=423 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| autres prestations | 58 | 13 | 2 336 | 0 | 2 407 |
-| + | 53 | 12 | 2 319 | 0 | 2 384 |
-| avantages en nature (logement et chauffage) | 9 266 | 2 095 | 376 228 | 0 | 387 589 |
-| + | 8 449 | 1 912 | 367 721 | 0 | 378 082 |
-| gestion des actifs | 575 | 130 | 23 353 | 0 | 24 058 |
-| + | 508 | 115 | 22 130 | 0 | 22 753 |
-| investissement non ventilable | 0 | 0 | 0 | 1 003 | 1 003 |
-| + | 0 | 0 | 0 | 1 365 | 1 365 |
-| prestations de pré-retraite | 2 399 | 543 | 97 426 | 0 | 100 368 |
-| + | 2 759 | 624 | 120 072 | 0 | 123 455 |
-| Total des crédits prévus | 12 298 | 2 781 | 499 343 | 1 003 | 515 425 |
-| Total des crédits consommés | 11 769 | 2 663 | 512 242 | 1 365 | 528 039 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| autres prestations | Prévision | 58 | 13 | 2 336 | 0 | 2 407 |
+| + | Consommation | 53 | 12 | 2 319 | 0 | 2 384 |
+| avantages en nature (logement et chauffage) | Prévision | 9 266 | 2 095 | 376 228 | 0 | 387 589 |
+| + | Consommation | 8 449 | 1 912 | 367 721 | 0 | 378 082 |
+| gestion des actifs | Prévision | 575 | 130 | 23 353 | 0 | 24 058 |
+| + | Consommation | 508 | 115 | 22 130 | 0 | 22 753 |
+| investissement non ventilable | Prévision | 0 | 0 | 0 | 1 003 | 1 003 |
+| + | Consommation | 0 | 0 | 0 | 1 365 | 1 365 |
+| prestations de pré-retraite | Prévision | 2 399 | 543 | 97 426 | 0 | 100 368 |
+| + | Consommation | 2 759 | 624 | 120 072 | 0 | 123 455 |
+| Total des crédits prévus |  | 12 298 | 2 781 | 499 343 | 1 003 | 515 425 |
+| Total des crédits consommés |  | 11 769 | 2 663 | 512 242 | 1 365 | 528 039 |
 <!-- /tableau -->
 
 1) Comme en 2013, l’écart entre prévision et exécution s’explique principalement par la diminution plus rapide que prévu de certaines catégories de bénéficiaires (en particulier les actifs). D’autre part, le gel de la revalorisation des retraites et retraites complémentaires a également pesé sur l’évolution de certaines prestations. 2) Le montant des dépenses de fonctionnement dans le tableau des dépenses par destination est de 2 663 k€. Celui affiché dans le compte de résultat est de 4 397 k€ car il inclut, en plus des dotations aux amortissements et provisions (1 521 k€) et de la valeur nette comptables des éléments d’actifs cédés (11 k€) :

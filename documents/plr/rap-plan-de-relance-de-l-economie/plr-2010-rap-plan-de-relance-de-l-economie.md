@@ -356,61 +356,60 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p020-t254 pages=20-21 -->
+<!-- tableau id=p020-t254 pages=20-21 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Infrastructures et équipements civils | 281 000 000 | 30 000 000 | 173 000 000 | 484 000 000 | 484 000 000 |
-| + |  | 331 000 000 |  | 82 000 000 | 413 000 000 |  |
-|  | 01-01 Entretien routier | 50 000 000 | 30 000 000 |  | 80 000 000 | 80 000 000 |
-| + |  | 50 000 000 |  |  | 50 000 000 |  |
-|  | 01-02 Programme de modernisation des itinéraires routiers | 100 000 000 |  |  | 100 000 000 | 100 000 000 |
-| + |  | 150 000 000 |  |  | 150 000 000 |  |
-|  | 01-03 Régénération du réseau ferré | 50 000 000 |  |  | 50 000 000 | 50 000 000 |
-| + |  | 50 000 000 |  |  | 50 000 000 |  |
-|  | 01-04 Accélération des contrats de projets | 50 000 000 |  |  | 50 000 000 | 50 000 000 |
-| › | Etat-régions ferroviaires | 50 000 000 |  |  | 50 000 000 |  |
-|  | 01-05 Acquisitions foncières et travaux préparatoires des grands projets | 31 000 000 |  |  | 31 000 000 | 31 000 000 |
-| + |  | 31 000 000 |  |  | 31 000 000 |  |
-|  | ferroviaires et fluviaux |  |  |  |  |  |
-|  | 01-06 Voies navigables - opérations prêtes non financées |  |  | 50 000 000 | 50 000 000 | 50 000 000 |
-| + |  |  |  | 50 000 000 | 50 000 000 |  |
-| › 01-07 | Entretien portuaire |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| › 01-08 | Outre-mer |  |  | 90 000 000 | 90 000 000 | 90 000 000 |
-|  | 01-09 Investissements territoriaux |  |  | 15 000 000 | 15 000 000 | 15 000 000 |
-| + |  |  |  | 7 000 000 | 7 000 000 |  |
-| › 01-10 | Agriculture durable - efficacité énergétique |  |  | 8 000 000 | 8 000 000 | 8 000 000 |
-| › 01-11 | Santé - Hôpitaux psychiatriques |  |  | 25 000 000 | 25 000 000 |  |
-| › 01-12 | Agence de financement des infrastructures de transport de France |  |  |  |  |  |
-| › 01-13 | Equipement numérique d’écoles primaires |  |  |  |  |  |
-| › 01-14 | Recherches archéologiques préventives |  |  |  |  |  |
-| › 02 | Enseignement supérieur et recherche | 35 676 000 | 90 324 000 |  | 126 000 000 | 126 000 000 |
-| + |  | 36 676 000 |  | 18 388 000 | 55 064 000 |  |
-| › 02-01 | Etudes Opération Campus et contrats de partenariat public-privé |  |  | 18 388 000 | 18 388 000 |  |
-| › 02-02 | Mises en sécurité, travaux lourds de rénovation et accessibilité | 19 000 000 |  |  | 19 000 000 | 19 000 000 |
-| › 02-03 | Désamiantage et mise en sécurité de Jussieu |  |  |  |  |  |
-| › 02-04 | Contrats de plan Etat-régions 2000-2006 et contrats de projets 2007-2013 |  | 20 324 000 |  | 20 324 000 | 20 324 000 |
-|  | 02-05 Logement étudiant | 16 676 000 |  |  | 16 676 000 | 16 676 000 |
-| + |  | 16 676 000 |  |  | 16 676 000 |  |
-| › 02-06 | Très grandes infrastructures de recherche, flotte océanographique et Fonds démonstrateurs |  |  |  |  |  |
-| › 02-07 | Nanotechnologies | 20 000 000 |  |  | 20 000 000 |  |
-| › 02-08 | Technologies de défense |  | 70 000 000 |  | 70 000 000 | 70 000 000 |
-| › 03 | Equipements de défense et de sécurité |  | 700 000 000 |  | 700 000 000 | 700 000 000 |
-| › 03-01 | Equipements de défense |  | 700 000 000 |  | 700 000 000 | 700 000 000 |
-| › 03-02 | Equipements en véhicules de la police et de la gendarmerie |  |  |  |  |  |
-| › 04 | Patrimoine |  | 142 708 000 | 1 292 000 | 144 000 000 | 144 000 000 |
-| + |  |  |  | 1 290 000 | 1 290 000 |  |
-| › 04-01 | Patrimoine du ministère de la justice |  | 24 000 000 |  | 24 000 000 | 24 000 000 |
-|  | 04-02 Patrimoine du ministère de la culture |  | 18 708 000 | 1 292 000 | 20 000 000 | 20 000 000 |
-| + |  |  |  | 1 290 000 | 1 290 000 |  |
-| › 04-03 | Immobilier de la Défense |  |  |  |  |  |
-| › 04-04 | Etat exemplaire |  | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| Total des CP prévus en LFI |  | 316 676 000 | 963 032 000 | 174 292 000 | 1 454 000 000 | 1 454 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| › Ouvertures / annulations (hors FDC et ADP) |  | -959 345 000 |  |  | -959 345 000 |  |
-| Total des CP ouverts |  | 494 655 000 |  |  | 494 655 000 |  |
-| Total des CP consommés |  | 367 676 000 |  | 101 678 000 | 469 354 000 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Infrastructures et équipements civils | Prévision LFI 2010 | 281 000 000 | 30 000 000 | 173 000 000 | 484 000 000 | 484 000 000 |
+| + |  | Consommation 2010 | 331 000 000 |  | 82 000 000 | 413 000 000 |  |
+| › 01-01 | Entretien routier | Prévision LFI 2010 | 50 000 000 | 30 000 000 |  | 80 000 000 | 80 000 000 |
+| + |  | Consommation 2010 | 50 000 000 |  |  | 50 000 000 |  |
+| › 01-02 | Programme de modernisation des itinéraires routiers | Prévision LFI 2010 | 100 000 000 |  |  | 100 000 000 | 100 000 000 |
+| + |  | Consommation 2010 | 150 000 000 |  |  | 150 000 000 |  |
+| › 01-03 | Régénération du réseau ferré | Prévision LFI 2010 | 50 000 000 |  |  | 50 000 000 | 50 000 000 |
+| + |  | Consommation 2010 | 50 000 000 |  |  | 50 000 000 |  |
+| › 01-04 | Accélération des contrats de projets Etat-régions ferroviaires | Prévision LFI 2010 | 50 000 000 |  |  | 50 000 000 | 50 000 000 |
+| + |  | Consommation 2010 | 50 000 000 |  |  | 50 000 000 |  |
+| › 01-05 | Acquisitions foncières et travaux préparatoires des grands projets ferroviaires et fluviaux | Prévision LFI 2010 | 31 000 000 |  |  | 31 000 000 | 31 000 000 |
+| + |  | Consommation 2010 | 31 000 000 |  |  | 31 000 000 |  |
+| › 01-06 | Voies navigables - opérations prêtes non financées | Prévision LFI 2010 |  |  | 50 000 000 | 50 000 000 | 50 000 000 |
+| + |  | Consommation 2010 |  |  | 50 000 000 | 50 000 000 |  |
+| › 01-07 | Entretien portuaire |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| › 01-08 | Outre-mer |  |  |  | 90 000 000 | 90 000 000 | 90 000 000 |
+| › 01-09 | Investissements territoriaux | Prévision LFI 2010 |  |  | 15 000 000 | 15 000 000 | 15 000 000 |
+| + |  | Consommation 2010 |  |  | 7 000 000 | 7 000 000 |  |
+| › 01-10 | Agriculture durable - efficacité énergétique |  |  |  | 8 000 000 | 8 000 000 | 8 000 000 |
+| › 01-11 | Santé - Hôpitaux psychiatriques |  |  |  | 25 000 000 | 25 000 000 |  |
+| › 01-12 | Agence de financement des infrastructures de transport de France |  |  |  |  |  |  |
+| › 01-13 | Equipement numérique d’écoles primaires |  |  |  |  |  |  |
+| › 01-14 | Recherches archéologiques préventives |  |  |  |  |  |  |
+| 02 | Enseignement supérieur et recherche | Prévision LFI 2010 | 35 676 000 | 90 324 000 |  | 126 000 000 | 126 000 000 |
+| + |  | Consommation 2010 | 36 676 000 |  | 18 388 000 | 55 064 000 |  |
+| › 02-01 | Etudes Opération Campus et contrats de partenariat public-privé |  |  |  | 18 388 000 | 18 388 000 |  |
+| › 02-02 | Mises en sécurité, travaux lourds de rénovation et accessibilité |  | 19 000 000 |  |  | 19 000 000 | 19 000 000 |
+| › 02-03 | Désamiantage et mise en sécurité de Jussieu |  |  |  |  |  |  |
+| › 02-04 | Contrats de plan Etat-régions 2000-2006 et contrats de projets 2007-2013 |  |  | 20 324 000 |  | 20 324 000 | 20 324 000 |
+| › 02-05 | Logement étudiant | Prévision LFI 2010 | 16 676 000 |  |  | 16 676 000 | 16 676 000 |
+| + |  | Consommation 2010 | 16 676 000 |  |  | 16 676 000 |  |
+| › 02-06 | Très grandes infrastructures de recherche, flotte océanographique et Fonds démonstrateurs |  |  |  |  |  |  |
+| › 02-07 | Nanotechnologies |  | 20 000 000 |  |  | 20 000 000 |  |
+| › 02-08 | Technologies de défense |  |  | 70 000 000 |  | 70 000 000 | 70 000 000 |
+| 03 | Equipements de défense et de sécurité |  |  | 700 000 000 |  | 700 000 000 | 700 000 000 |
+| › 03-01 | Equipements de défense |  |  | 700 000 000 |  | 700 000 000 | 700 000 000 |
+| › 03-02 | Equipements en véhicules de la police et de la gendarmerie |  |  |  |  |  |  |
+| 04 | Patrimoine | Prévision LFI 2010 |  | 142 708 000 | 1 292 000 | 144 000 000 | 144 000 000 |
+| + |  | Consommation 2010 |  |  | 1 290 000 | 1 290 000 |  |
+| › 04-01 | Patrimoine du ministère de la justice |  |  | 24 000 000 |  | 24 000 000 | 24 000 000 |
+| › 04-02 | Patrimoine du ministère de la culture | Prévision LFI 2010 |  | 18 708 000 | 1 292 000 | 20 000 000 | 20 000 000 |
+| + |  | Consommation 2010 |  |  | 1 290 000 | 1 290 000 |  |
+| › 04-03 | Immobilier de la Défense |  |  |  |  |  |  |
+| › 04-04 | Etat exemplaire |  |  | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| Total des CP prévus en LFI |  |  | 316 676 000 | 963 032 000 | 174 292 000 | 1 454 000 000 | 1 454 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -959 345 000 |  |  | -959 345 000 |  |
+| Total des CP ouverts |  |  | 494 655 000 |  |  | 494 655 000 |  |
+| Total des CP consommés |  |  | 367 676 000 |  | 101 678 000 | 469 354 000 |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -944,61 +943,60 @@ Le faible nombre de collectivités engagées dans le Plan de relance de l'écono
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p037-t221 pages=37-38 -->
+<!-- tableau id=p037-t221 pages=37-38 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Infrastructures et équipements civils |  |  |  |  | 484 000 000 | 484 000 000 |
-| + |  |  | 0 | 0 |  | 413 000 000 | 413 000 000 |
-|  | 01-01 Entretien routier |  |  |  |  | 80 000 000 | 80 000 000 |
-| + |  |  | 0 | 0 |  | 50 000 000 | 50 000 000 |
-|  | 01-02 Programme de modernisation des itinéraires routiers |  |  |  |  | 100 000 000 | 100 000 000 |
-| + |  |  | 0 | 0 |  | 150 000 000 | 150 000 000 |
-|  | 01-03 Régénération du réseau ferré |  |  |  |  | 50 000 000 | 50 000 000 |
-| + |  |  | 0 | 0 |  | 50 000 000 | 50 000 000 |
-|  | 01-04 Accélération des contrats de projets Etat-régions ferroviaires |  |  |  |  | 50 000 000 | 50 000 000 |
-| + |  |  | 0 | 0 |  | 50 000 000 | 50 000 000 |
-|  | 01-05 Acquisitions foncières et travaux préparatoires des grands projets |  |  |  |  | 31 000 000 | 31 000 000 |
-| + |  |  | 0 | 0 |  | 31 000 000 | 31 000 000 |
-|  | ferroviaires et fluviaux |  |  |  |  |  |  |
-|  | 01-06 Voies navigables - opérations prêtes non financées |  |  |  |  | 50 000 000 | 50 000 000 |
-| + |  |  | 0 | 0 |  | 50 000 000 | 50 000 000 |
-| › 01-07 | Entretien portuaire |  |  |  |  | 10 000 000 | 10 000 000 |
-| › 01-08 | Outre-mer |  |  |  |  | 90 000 000 | 90 000 000 |
-|  | 01-09 Investissements territoriaux |  |  |  |  | 15 000 000 | 15 000 000 |
-| + |  |  | 0 | 0 |  | 7 000 000 | 7 000 000 |
-| › 01-10 | Agriculture durable - efficacité énergétique |  |  |  |  | 8 000 000 | 8 000 000 |
-| › 01-11 | Santé - Hôpitaux psychiatriques |  | 0 | 0 |  | 25 000 000 | 25 000 000 |
-| › 01-12 | Agence de financement des infrastructures de transport de France |  |  |  |  |  |  |
-| › 01-13 | Equipement numérique d’écoles primaires |  |  |  |  |  |  |
-| › 01-14 | Recherches archéologiques préventives |  |  |  |  |  |  |
-| › 02 | Enseignement supérieur et recherche |  |  |  |  | 126 000 000 | 126 000 000 |
-| + |  |  | 15 988 000 | 15 988 000 |  | 55 064 000 | 55 064 000 |
-| › 02-01 | Etudes Opération Campus et contrats de partenariat public-privé |  | 15 988 000 | 15 988 000 |  | 18 388 000 | 18 388 000 |
-| › 02-02 | Mises en sécurité, travaux lourds de rénovation et accessibilité |  |  |  |  | 19 000 000 | 19 000 000 |
-| › 02-03 | Désamiantage et mise en sécurité de Jussieu |  |  |  |  |  |  |
-| › 02-04 | Contrats de plan Etat-régions 2000-2006 et contrats de projets 2007-2013 |  |  |  |  | 20 324 000 | 20 324 000 |
-|  | 02-05 Logement étudiant |  |  |  |  | 16 676 000 | 16 676 000 |
-| + |  |  | 0 | 0 |  | 16 676 000 | 16 676 000 |
-| › 02-06 | Très grandes infrastructures de recherche, flotte océanographique et Fonds démonstrateurs |  |  |  |  |  |  |
-| › 02-07 | Nanotechnologies |  | 0 | 0 |  | 20 000 000 | 20 000 000 |
-| › 02-08 | Technologies de défense |  |  |  |  | 70 000 000 | 70 000 000 |
-| › 03 | Equipements de défense et de sécurité |  |  |  |  | 700 000 000 | 700 000 000 |
-| › 03-01 | Equipements de défense |  |  |  |  | 700 000 000 | 700 000 000 |
-| › 03-02 | Equipements en véhicules de la police et de la gendarmerie |  |  |  |  |  |  |
-| › 04 | Patrimoine |  |  |  |  | 144 000 000 | 144 000 000 |
-| + |  |  | 0 | 0 |  | 1 290 000 | 1 290 000 |
-| › 04-01 | Patrimoine du ministère de la justice |  |  |  |  | 24 000 000 | 24 000 000 |
-|  | 04-02 Patrimoine du ministère de la culture |  |  |  |  | 20 000 000 | 20 000 000 |
-| + |  |  | 0 | 0 |  | 1 290 000 | 1 290 000 |
-| › 04-03 | Immobilier de la Défense |  |  |  |  |  |  |
-| › 04-04 | Etat exemplaire |  |  |  |  | 100 000 000 | 100 000 000 |
-| Total des crédits prévus en LFI |  |  |  |  |  | 1 454 000 000 | 1 454 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+18 088 999 | \+18 088 999 | 0 | -959 345 000 | -959 345 000 |
-| Total des crédits ouverts |  | 0 | 18 088 999 | 18 088 999 | 0 | 494 655 000 | 494 655 000 |
-| Total des crédits consommés |  |  | 15 988 000 | 15 988 000 |  | 469 354 000 | 469 354 000 |
-| Crédits consommés - crédits ouverts |  | 0 | -2 100 999 | -2 100 999 | 0 | -25 301 000 | -25 301 000 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Infrastructures et équipements civils | Prévision LFI |  |  |  |  | 484 000 000 | 484 000 000 |
+| + |  | Consommation |  | 0 | 0 |  | 413 000 000 | 413 000 000 |
+| › 01-01 | Entretien routier | Prévision LFI |  |  |  |  | 80 000 000 | 80 000 000 |
+| + |  | Consommation |  | 0 | 0 |  | 50 000 000 | 50 000 000 |
+| › 01-02 | Programme de modernisation des itinéraires routiers | Prévision LFI |  |  |  |  | 100 000 000 | 100 000 000 |
+| + |  | Consommation |  | 0 | 0 |  | 150 000 000 | 150 000 000 |
+| › 01-03 | Régénération du réseau ferré | Prévision LFI |  |  |  |  | 50 000 000 | 50 000 000 |
+| + |  | Consommation |  | 0 | 0 |  | 50 000 000 | 50 000 000 |
+| › 01-04 | Accélération des contrats de projets Etat-régions ferroviaires | Prévision LFI |  |  |  |  | 50 000 000 | 50 000 000 |
+| + |  | Consommation |  | 0 | 0 |  | 50 000 000 | 50 000 000 |
+| › 01-05 | Acquisitions foncières et travaux préparatoires des grands projets ferroviaires et fluviaux | Prévision LFI |  |  |  |  | 31 000 000 | 31 000 000 |
+| + |  | Consommation |  | 0 | 0 |  | 31 000 000 | 31 000 000 |
+| › 01-06 | Voies navigables - opérations prêtes non financées | Prévision LFI |  |  |  |  | 50 000 000 | 50 000 000 |
+| + |  | Consommation |  | 0 | 0 |  | 50 000 000 | 50 000 000 |
+| › 01-07 | Entretien portuaire |  |  |  |  |  | 10 000 000 | 10 000 000 |
+| › 01-08 | Outre-mer |  |  |  |  |  | 90 000 000 | 90 000 000 |
+| › 01-09 | Investissements territoriaux | Prévision LFI |  |  |  |  | 15 000 000 | 15 000 000 |
+| + |  | Consommation |  | 0 | 0 |  | 7 000 000 | 7 000 000 |
+| › 01-10 | Agriculture durable - efficacité énergétique |  |  |  |  |  | 8 000 000 | 8 000 000 |
+| › 01-11 | Santé - Hôpitaux psychiatriques |  |  | 0 | 0 |  | 25 000 000 | 25 000 000 |
+| › 01-12 | Agence de financement des infrastructures de transport de France |  |  |  |  |  |  |  |
+| › 01-13 | Equipement numérique d’écoles primaires |  |  |  |  |  |  |  |
+| › 01-14 | Recherches archéologiques préventives |  |  |  |  |  |  |  |
+| 02 | Enseignement supérieur et recherche | Prévision LFI |  |  |  |  | 126 000 000 | 126 000 000 |
+| + |  | Consommation |  | 15 988 000 | 15 988 000 |  | 55 064 000 | 55 064 000 |
+| › 02-01 | Etudes Opération Campus et contrats de partenariat public-privé |  |  | 15 988 000 | 15 988 000 |  | 18 388 000 | 18 388 000 |
+| › 02-02 | Mises en sécurité, travaux lourds de rénovation et accessibilité |  |  |  |  |  | 19 000 000 | 19 000 000 |
+| › 02-03 | Désamiantage et mise en sécurité de Jussieu |  |  |  |  |  |  |  |
+| › 02-04 | Contrats de plan Etat-régions 2000-2006 et contrats de projets 2007-2013 |  |  |  |  |  | 20 324 000 | 20 324 000 |
+| › 02-05 | Logement étudiant | Prévision LFI |  |  |  |  | 16 676 000 | 16 676 000 |
+| + |  | Consommation |  | 0 | 0 |  | 16 676 000 | 16 676 000 |
+| › 02-06 | Très grandes infrastructures de recherche, flotte océanographique et Fonds démonstrateurs |  |  |  |  |  |  |  |
+| › 02-07 | Nanotechnologies |  |  | 0 | 0 |  | 20 000 000 | 20 000 000 |
+| › 02-08 | Technologies de défense |  |  |  |  |  | 70 000 000 | 70 000 000 |
+| 03 | Equipements de défense et de sécurité |  |  |  |  |  | 700 000 000 | 700 000 000 |
+| › 03-01 | Equipements de défense |  |  |  |  |  | 700 000 000 | 700 000 000 |
+| › 03-02 | Equipements en véhicules de la police et de la gendarmerie |  |  |  |  |  |  |  |
+| 04 | Patrimoine | Prévision LFI |  |  |  |  | 144 000 000 | 144 000 000 |
+| + |  | Consommation |  | 0 | 0 |  | 1 290 000 | 1 290 000 |
+| › 04-01 | Patrimoine du ministère de la justice |  |  |  |  |  | 24 000 000 | 24 000 000 |
+| › 04-02 | Patrimoine du ministère de la culture | Prévision LFI |  |  |  |  | 20 000 000 | 20 000 000 |
+| + |  | Consommation |  | 0 | 0 |  | 1 290 000 | 1 290 000 |
+| › 04-03 | Immobilier de la Défense |  |  |  |  |  |  |  |
+| › 04-04 | Etat exemplaire |  |  |  |  |  | 100 000 000 | 100 000 000 |
+| Total des crédits prévus en LFI |  |  |  |  |  |  | 1 454 000 000 | 1 454 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+18 088 999 | \+18 088 999 | 0 | -959 345 000 | -959 345 000 |
+| Total des crédits ouverts |  |  | 0 | 18 088 999 | 18 088 999 | 0 | 494 655 000 | 494 655 000 |
+| Total des crédits consommés |  |  |  | 15 988 000 | 15 988 000 |  | 469 354 000 | 469 354 000 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -2 100 999 | -2 100 999 | 0 | -25 301 000 | -25 301 000 |
 <!-- /tableau -->
 
 <!-- p. 38 -->

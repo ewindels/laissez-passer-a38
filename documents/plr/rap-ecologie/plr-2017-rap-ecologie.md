@@ -3921,37 +3921,35 @@ En 2017, les ressources de la SGP se sont établies à 539 M€, principalement 
 
 Avertissement
 
-<!-- tableau id=p105-t184 pages=105 unite="(en milliers d’euros)" -->
+<!-- tableau id=p105-t184 pages=105 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Acquisitions foncières |  | 0 | 0 |  |  | 215 303 | 185 059 | 215 303 | 185 059 |
-| + |  | 18 113 | 5 670 |  |  | 177 006 | 172 378 | 195 119 | 178 048 |
-| Contributions ligne 14 entre Saint-Lazare et MSO + Plan de mobilisation + impacts | 0 | 0 | 0 | 919 167 | 508 348 | 0 | 0 | 919 167 | 508 348 |
-| + |  |  |  | 644 452 | 468 004 |  |  | 644 452 | 468 004 |
-| indirects sur les réseaux existants |  |  |  |  |  |  |  |  |  |
-| Dépenses non répartissables | 29 465 | 43 321 | 32 007 |  |  | 5 566 | 4 409 | 78 352 | 65 881 |
-| + | 26 597 | 68 471 | 61 528 |  |  | 53 271 | 30 282 | 148 339 | 118 407 |
-| Ligne 14 Sud (Olympiades-Orly) |  |  | 2 159 |  |  | 2 276 659 | 41 952 | 2 276 659 | 44 111 |
-| + |  | 260 740 | 7 643 |  |  | 1 874 978 | 31 075 | 2 135 718 | 38 718 |
-| Ligne 15 Est (Saint-Denis Pleyel - |  | 5 361 | 4 040 |  |  | 28 558 | 37 689 | 33 919 | 41 729 |
-| Champigny) |  | 3 959 | 1 200 |  |  | 29 232 | 31 332 | 33 191 | 32 532 |
-| Ligne 15 Ouest (Pont de Sèvres - Saint- |  | 19 027 | 8 774 |  |  | 88 037 | 43 608 | 107 064 | 52 382 |
-| Denis) |  | 5 408 | 1 269 |  |  | 53 833 | 21 911 | 59 241 | 23 180 |
-| Ligne 15 Sud (Pont de Sèvres - Noisy- |  | 70 477 | 95 688 |  |  | 3 746 918 | 559 387 | 3 817 395 | 655 075 |
-| Champs) |  | 111 716 | 36 308 |  |  | 3 188 722 | 760 847 | 3 300 438 | 797 155 |
-| Ligne 17 Nord (Le Bourget RER - Le |  | 919 | 0 |  |  | 31 831 | 25 688 | 32 750 | 25 688 |
-| Mesnil-Amelot) |  | 10 | 890 |  |  | 38 345 | 18 900 | 38 355 | 19 790 |
-| Ligne 18 (Orly - Versailles) |  | 1 645 | 1 075 |  |  | 105 350 | 39 416 | 106 995 | 40 491 |
-| + |  | 106 | 2 008 |  |  | 71 932 | 43 814 | 72 038 | 45 822 |
-| Lignes 14 Nord, 16 et 17 Sud (Noisy- |  | 1 257 | 0 |  |  | 964 903 | 118 280 | 966 160 | 118 280 |
-| Champs - Le Bourget RER - Saint-Denis |  | 26 708 | 4 228 |  |  | 120 967 | 55 075 | 147 675 | 59 303 |
-| Pleyel - Mairie de Saint-Ouen) |  |  |  |  |  |  |  |  |  |
-| Matériel roulant |  | 375 666 | 18 334 |  |  |  |  | 375 666 | 18 334 |
-| + |  | 2 113 | 1 262 |  |  |  |  | 2 113 | 1 262 |
-| Budget initial 2017 | 29 465 | 517 673 | 162 077 | 919 167 | 508 348 | 7 463 125 | 1 055 488 | 8 929 430 | 1 755 378 |
-| Compte financier 2017 (1) | 26 597 | 497 344 | 122 006 | 644 452 | 468 004 | 5 608 286 | 1 165 614 | 6 776 679 | 1 782 221 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Acquisitions foncières | Budget initial 2017 |  | 0 | 0 |  |  | 215 303 | 185 059 | 215 303 | 185 059 |
+| + | Compte de résultat 2017 (1) |  | 18 113 | 5 670 |  |  | 177 006 | 172 378 | 195 119 | 178 048 |
+| Contributions ligne 14 entre Saint-Lazare et MSO + Plan de mobilisation + impacts indirects sur les réseaux existants | Budget initial 2017 | 0 | 0 | 0 | 919 167 | 508 348 | 0 | 0 | 919 167 | 508 348 |
+| + | Compte de résultat 2017 (1) |  |  |  | 644 452 | 468 004 |  |  | 644 452 | 468 004 |
+| Dépenses non répartissables | Budget initial 2017 | 29 465 | 43 321 | 32 007 |  |  | 5 566 | 4 409 | 78 352 | 65 881 |
+| + | Compte de résultat 2017 (1) | 26 597 | 68 471 | 61 528 |  |  | 53 271 | 30 282 | 148 339 | 118 407 |
+| Ligne 14 Sud (Olympiades-Orly) | Budget initial 2017 |  |  | 2 159 |  |  | 2 276 659 | 41 952 | 2 276 659 | 44 111 |
+| + | Compte de résultat 2017 (1) |  | 260 740 | 7 643 |  |  | 1 874 978 | 31 075 | 2 135 718 | 38 718 |
+| Ligne 15 Est (Saint-Denis Pleyel - | Budget initial 2017 |  | 5 361 | 4 040 |  |  | 28 558 | 37 689 | 33 919 | 41 729 |
+| Champigny) | Budget initial 2017 |  | 3 959 | 1 200 |  |  | 29 232 | 31 332 | 33 191 | 32 532 |
+| Ligne 15 Ouest (Pont de Sèvres - Saint- | Budget initial 2017 |  | 19 027 | 8 774 |  |  | 88 037 | 43 608 | 107 064 | 52 382 |
+| Denis) | Budget initial 2017 |  | 5 408 | 1 269 |  |  | 53 833 | 21 911 | 59 241 | 23 180 |
+| Ligne 15 Sud (Pont de Sèvres - Noisy- | Budget initial 2017 |  | 70 477 | 95 688 |  |  | 3 746 918 | 559 387 | 3 817 395 | 655 075 |
+| Champs) | Budget initial 2017 |  | 111 716 | 36 308 |  |  | 3 188 722 | 760 847 | 3 300 438 | 797 155 |
+| Ligne 17 Nord (Le Bourget RER - Le | Budget initial 2017 |  | 919 | 0 |  |  | 31 831 | 25 688 | 32 750 | 25 688 |
+| Mesnil-Amelot) | Budget initial 2017 |  | 10 | 890 |  |  | 38 345 | 18 900 | 38 355 | 19 790 |
+| Ligne 18 (Orly - Versailles) | Budget initial 2017 |  | 1 645 | 1 075 |  |  | 105 350 | 39 416 | 106 995 | 40 491 |
+| + | Compte de résultat 2017 (1) |  | 106 | 2 008 |  |  | 71 932 | 43 814 | 72 038 | 45 822 |
+| Lignes 14 Nord, 16 et 17 Sud (Noisy- | Budget initial 2017 |  | 1 257 | 0 |  |  | 964 903 | 118 280 | 966 160 | 118 280 |
+| Champs - Le Bourget RER - Saint-Denis Pleyel - Mairie de Saint-Ouen) | Budget initial 2017 |  | 26 708 | 4 228 |  |  | 120 967 | 55 075 | 147 675 | 59 303 |
+| Matériel roulant | Budget initial 2017 |  | 375 666 | 18 334 |  |  |  |  | 375 666 | 18 334 |
+| + | Compte de résultat 2017 (1) |  | 2 113 | 1 262 |  |  |  |  | 2 113 | 1 262 |
+| Budget initial 2017 | Budget initial 2017 | 29 465 | 517 673 | 162 077 | 919 167 | 508 348 | 7 463 125 | 1 055 488 | 8 929 430 | 1 755 378 |
+| Compte financier 2017 (1) | Budget initial 2017 | 26 597 | 497 344 | 122 006 | 644 452 | 468 004 | 5 608 286 | 1 165 614 | 6 776 679 | 1 782 221 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -16333,27 +16331,27 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p417-t372 pages=417 unite="(en milliers d’euros)" -->
+<!-- tableau id=p417-t372 pages=417 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| autres dépenses |  |  |  | 502 | 502 |  |  | 502 | 502 |
-| + |  |  |  | 2 044 | 2 046 |  |  | 2 044 | 2 046 |
-| gestion des actifs | 0 | 0 | 0 | 11 540 | 11 540 | 0 | 0 | 11 540 | 11 540 |
-| + |  |  |  | 10 440 | 9 639 |  |  | 10 440 | 9 639 |
-| pilotage des activités | 11 657 | 2 600 | 2 600 | 0 | 0 | 738 | 1 203 | 14 995 | 15 460 |
-| + | 11 409 | 2 600 | 2 526 |  |  | 405 | 663 | 14 414 | 14 598 |
-| prestation chauffage espèces |  |  |  | 85 202 | 85 202 |  |  | 85 202 | 85 202 |
-| + |  |  |  | 75 128 | 75 451 |  |  | 75 128 | 75 451 |
-| prestation logement espèces |  |  |  | 88 781 | 88 781 |  |  | 88 781 | 88 781 |
-| + |  |  |  | 81 593 | 81 939 |  |  | 81 593 | 81 939 |
-| prestation logement nature |  |  |  | 133 281 | 133 281 |  |  | 133 281 | 133 281 |
-| + |  |  |  | 133 948 | 130 881 |  |  | 133 948 | 130 881 |
-| prestations de préretraite |  |  |  | 64 607 | 64 607 |  |  | 64 607 | 64 607 |
-| + |  |  |  | 63 750 | 61 824 |  |  | 63 750 | 61 824 |
-| Budget initial 2017 | 11 657 | 2 600 | 2 600 | 383 913 | 383 913 | 738 | 1 203 | 398 908 | 399 373 |
-| Compte financier 2017 (1) | 11 409 | 2 600 | 2 526 | 366 903 | 361 780 | 405 | 663 | 381 317 | 376 378 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| autres dépenses | Budget initial 2017 |  |  |  | 502 | 502 |  |  | 502 | 502 |
+| + | Compte de résultat 2017 (1) |  |  |  | 2 044 | 2 046 |  |  | 2 044 | 2 046 |
+| gestion des actifs | Budget initial 2017 | 0 | 0 | 0 | 11 540 | 11 540 | 0 | 0 | 11 540 | 11 540 |
+| + | Compte de résultat 2017 (1) |  |  |  | 10 440 | 9 639 |  |  | 10 440 | 9 639 |
+| pilotage des activités | Budget initial 2017 | 11 657 | 2 600 | 2 600 | 0 | 0 | 738 | 1 203 | 14 995 | 15 460 |
+| + | Compte de résultat 2017 (1) | 11 409 | 2 600 | 2 526 |  |  | 405 | 663 | 14 414 | 14 598 |
+| prestation chauffage espèces | Budget initial 2017 |  |  |  | 85 202 | 85 202 |  |  | 85 202 | 85 202 |
+| + | Compte de résultat 2017 (1) |  |  |  | 75 128 | 75 451 |  |  | 75 128 | 75 451 |
+| prestation logement espèces | Budget initial 2017 |  |  |  | 88 781 | 88 781 |  |  | 88 781 | 88 781 |
+| + | Compte de résultat 2017 (1) |  |  |  | 81 593 | 81 939 |  |  | 81 593 | 81 939 |
+| prestation logement nature | Budget initial 2017 |  |  |  | 133 281 | 133 281 |  |  | 133 281 | 133 281 |
+| + | Compte de résultat 2017 (1) |  |  |  | 133 948 | 130 881 |  |  | 133 948 | 130 881 |
+| prestations de préretraite | Budget initial 2017 |  |  |  | 64 607 | 64 607 |  |  | 64 607 | 64 607 |
+| + | Compte de résultat 2017 (1) |  |  |  | 63 750 | 61 824 |  |  | 63 750 | 61 824 |
+| Budget initial 2017 |  | 11 657 | 2 600 | 2 600 | 383 913 | 383 913 | 738 | 1 203 | 398 908 | 399 373 |
+| Compte financier 2017 (1) |  | 11 409 | 2 600 | 2 526 | 366 903 | 361 780 | 405 | 663 | 381 317 | 376 378 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -16528,24 +16526,24 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p421-t184 pages=421 unite="(en milliers d’euros)" -->
+<!-- tableau id=p421-t184 pages=421 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1- Inventaires et connexes (CPO) - part | 754 |  | 510 |  | 0 |  | 0 | 754 | 1 264 |
-| DGEC | 793 |  | 554 |  |  |  |  | 793 | 1 347 |
-| 4- Études technico-économiques et prospectives | 914 |  | 567 |  | 0 |  | 0 | 914 | 1 481 |
-| + | 928 |  | 598 |  |  |  |  | 928 | 1 526 |
-| 5- Formation | 66 |  | 41 |  | 0 |  | 0 | 66 | 107 |
-| + | 54 |  | 45 |  |  |  |  | 54 | 99 |
-| 6- Activités associatives - diffusion de l'information | 178 |  | 111 |  | 0 |  | 0 | 178 | 289 |
-| + | 185 |  | 114 |  |  |  |  | 185 | 299 |
-| Fonctions support | 0 |  | 0 |  | 0 |  | 16 | 0 | 16 |
-| + |  |  |  |  |  |  | 16 |  | 16 |
-| nventaires et connexes (CPO) - part DGPR | 80 |  | 50 |  | 0 |  | 0 | 80 | 130 |
-| Budget initial 2017 | 1 992 |  | 1 279 |  | 0 |  | 16 | 1 992 | 3 287 |
-| Compte financier 2017 (1) | 1 960 |  | 1 311 |  |  |  | 16 | 1 960 | 3 287 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1- Inventaires et connexes (CPO) - part |  | 754 |  | 510 |  | 0 |  | 0 | 754 | 1 264 |
+| DGEC |  | 793 |  | 554 |  |  |  |  | 793 | 1 347 |
+| 4- Études technico-économiques et prospectives | Budget initial 2017 | 914 |  | 567 |  | 0 |  | 0 | 914 | 1 481 |
+| + | Compte de résultat 2017 (1) | 928 |  | 598 |  |  |  |  | 928 | 1 526 |
+| 5- Formation | Budget initial 2017 | 66 |  | 41 |  | 0 |  | 0 | 66 | 107 |
+| + | Compte de résultat 2017 (1) | 54 |  | 45 |  |  |  |  | 54 | 99 |
+| 6- Activités associatives - diffusion de l'information | Budget initial 2017 | 178 |  | 111 |  | 0 |  | 0 | 178 | 289 |
+| + | Compte de résultat 2017 (1) | 185 |  | 114 |  |  |  |  | 185 | 299 |
+| Fonctions support | Budget initial 2017 | 0 |  | 0 |  | 0 |  | 16 | 0 | 16 |
+| + | Compte de résultat 2017 (1) |  |  |  |  |  |  | 16 |  | 16 |
+| nventaires et connexes (CPO) - part DGPR |  | 80 |  | 50 |  | 0 |  | 0 | 80 | 130 |
+| Budget initial 2017 |  | 1 992 |  | 1 279 |  | 0 |  | 16 | 1 992 | 3 287 |
+| Compte financier 2017 (1) |  | 1 960 |  | 1 311 |  |  |  | 16 | 1 960 | 3 287 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

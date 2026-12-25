@@ -410,44 +410,40 @@ INDICATEUR 1.5 Distribution de dividendes
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t255 pages=18 -->
+<!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |
-| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 890 000 000 | 890 000 000 | 890 000 000 |
-| + |  |  | 6 242 792 234 |  | 6 242 792 234 |
-| 03 | Achats ou souscriptions de titres, |  |  |  |  |
-|  | parts ou droits de société |  | 60 265 332 |  | 60 265 332 |
-| 04 | Autres investissements financiers de nature patrimoniale |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + |  |  | 407 300 000 |  | 407 300 000 |
-| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + |  | 5 |  |  | 5 |
-| Total des AE prévues en LFI |  | 100 000 000 | 900 000 000 | 1 000 000 000 | 1 000 000 000 |
-| Total des AE consommées |  | 5 | 6 710 357 566 |  | 6 710 357 571 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2010 |  | 890 000 000 | 890 000 000 | 890 000 000 |
+| + |  | Consommation 2010 |  | 6 242 792 234 |  | 6 242 792 234 |
+| 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  |  |  |  |
+| + |  | Consommation 2010 |  | 60 265 332 |  | 60 265 332 |
+| 04 | Autres investissements financiers de nature patrimoniale | Prévision LFI 2010 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2010 |  | 407 300 000 |  | 407 300 000 |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI 2010 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + |  | Consommation 2010 | 5 |  |  | 5 |
+| Total des AE prévues en LFI |  |  | 100 000 000 | 900 000 000 | 1 000 000 000 | 1 000 000 000 |
+| Total des AE consommées |  |  | 5 | 6 710 357 566 |  | 6 710 357 571 |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t507 pages=18 -->
+<!-- tableau id=p018-t507 pages=18 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |
-| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 890 000 000 | 890 000 000 | 890 000 000 |
-| + |  |  | 6 242 792 234 |  | 6 242 792 234 |
-| 03 | Achats ou souscriptions de titres, |  |  |  |  |
-|  | parts ou droits de société |  | 60 265 332 |  | 60 265 332 |
-| 04 | Autres investissements financiers de nature patrimoniale |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + |  |  | 407 300 000 |  | 407 300 000 |
-| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + |  | 5 |  |  | 5 |
-| Total des CP prévus en LFI |  | 100 000 000 | 900 000 000 | 1 000 000 000 | 1 000 000 000 |
-| Total des CP consommés |  | 5 | 6 710 357 566 |  | 6 710 357 571 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2010 |  | 890 000 000 | 890 000 000 | 890 000 000 |
+| + |  | Consommation 2010 |  | 6 242 792 234 |  | 6 242 792 234 |
+| 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  |  |  |  |
+| + |  | Consommation 2010 |  | 60 265 332 |  | 60 265 332 |
+| 04 | Autres investissements financiers de nature patrimoniale | Prévision LFI 2010 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2010 |  | 407 300 000 |  | 407 300 000 |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI 2010 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + |  | Consommation 2010 | 5 |  |  | 5 |
+| Total des CP prévus en LFI |  |  | 100 000 000 | 900 000 000 | 1 000 000 000 | 1 000 000 000 |
+| Total des CP consommés |  |  | 5 | 6 710 357 566 |  | 6 710 357 571 |
 <!-- /tableau -->
 
 <!-- p. 19 -->

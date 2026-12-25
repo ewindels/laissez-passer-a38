@@ -2991,17 +2991,17 @@ Les dépenses constatées en 2022 au titre du P217 et du P150 correspondent à d
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p076-t180 pages=76 -->
+<!-- tableau id=p076-t180 pages=76 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANTS - Agence nationale des titres sécurisés | 0 | 137 | 7 | 0 | 7 | 0 |
-| + | 0 | 148 | 8 | 0 | 8 | 0 |
-| + | 0 | 134 | 9 | 0 | 9 | 0 |
-| Total | 0 | 137 | 7 | 0 | 7 | 0 |
-| + | 0 | 148 | 8 | 0 | 8 | 0 |
-| + | 0 | 134 | 9 | 0 | 9 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANTS - Agence nationale des titres sécurisés | Réalisation 2022 | 0 | 137 | 7 | 0 | 7 | 0 |
+| + | Prévision 2023 | 0 | 148 | 8 | 0 | 8 | 0 |
+| + | Réalisation 2023 | 0 | 134 | 9 | 0 | 9 | 0 |
+| Total | Réalisation 2022 | 0 | 137 | 7 | 0 | 7 | 0 |
+| + | Prévision 2023 | 0 | 148 | 8 | 0 | 8 | 0 |
+| + | Réalisation 2023 | 0 | 134 | 9 | 0 | 9 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 La situation au 31 décembre 2023 s’établit à 144,40 ETP et une moyenne annualisée à 134,38 ETPT : le plafond d’emplois n’est pas saturé, compte tenu des renouvellements de postes en cours et des difficultés persistantes de recrutement. Les emplois hors plafond en 2023 ne concernent pas que les alternants, mais aussi, au plan conjoncturel, le transfert en gestion des agents de la direction de programme de l’identité numérique (FIN). Les ETPT hors plafond correspondent aux apprentis et aux personnels de la direction de programme de l’identité numérique transféré en gestion 2023.
 <!-- /tableau -->
@@ -6919,17 +6919,17 @@ Le P216 a également contribué exceptionnellement au financement de l’ANSC po
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p180-t175 pages=180 -->
+<!-- tableau id=p180-t175 pages=180 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| CNAPS - Conseil national des activités privées de sécurité | 0 | 213 | 0 | 0 | 0 | 0 |
-| + | 0 | 231 | 0 | 0 | 0 | 0 |
-| + | 0 | 224 | 0 | 0 | 0 | 0 |
-| Total | 0 | 213 | 0 | 0 | 0 | 0 |
-| + | 0 | 231 | 0 | 0 | 0 | 0 |
-| + | 0 | 224 | 0 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CNAPS - Conseil national des activités privées de sécurité | Réalisation 2022 | 0 | 213 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 231 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 224 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 0 | 213 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 231 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 224 | 0 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 En 2023, afin d’anticiper un accroissement des demandes d’autorisation et de cartes professionnelles d’agents privés de sécurité dans la perspective des Jeux olympiques et paralympiques de Paris 2024, le plafond annuel d’emplois du CNAPS a été relevé temporairement à 231 ETPT, en lieu et place des 221 ETPT des exercices précédents. L’exécution du plafond d’emplois du CNAPS pour 2023 est de 224 ETPT, comprenant les 10 ETPT dédiés aux JOP. Si le plafond d’emplois n’a pas été saturé afin de contenir l’enveloppe de personnel, l’exécution du plafond d’emplois pour 2023 est supérieure de 10,7 ETPT par rapport à l’année précédente (213,3 ETPT), traduisant la volonté de l’établissement d’utiliser pleinement le relèvement temporaire du plafond qui lui a été accordé au titre des Jeux olympiques et paralympiques de Paris 2024.
 <!-- /tableau -->

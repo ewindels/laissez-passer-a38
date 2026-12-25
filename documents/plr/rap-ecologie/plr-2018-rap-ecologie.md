@@ -3791,37 +3791,35 @@ Les autres produits sont composés majoritairement du remboursement du matériel
 
 Avertissement
 
-<!-- tableau id=p095-t319 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t319 pages=95 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Acquisitions foncières |  | 30 000 | 30 000 |  |  | 80 000 | 80 000 | 110 000 | 110 000 |
-| + |  | 79 449 | 17 721 |  |  | 114 975 | 126 462 | 194 424 | 144 183 |
-| Contributions ligne 14 entre Saint-Lazare et MSO +Plan de mobilisation +impacts |  |  |  | 193 570 | 551 000 |  |  | 193 570 | 551 000 |
-| + |  |  | 623 | 524 996 | 533 922 |  |  | 524 996 | 534 545 |
-| indirects sur les réseaux existants |  |  |  |  |  |  |  |  |  |
-| Dépenses non répartissables | 33 257 | 88 000 | 88 000 |  |  | 38 000 | 38 000 | 159 257 | 159 257 |
-| + | 28 617 | 65 130 | 66 729 |  |  | 15 315 | 37 708 | 109 062 | 133 054 |
-| Ligne 14 Sud (Olympiades-Orly) |  |  | 20 690 |  |  |  | 130 310 |  | 151 000 |
-| + |  |  | 149 502 |  |  | 67 045 | 16 646 | 67 045 | 166 148 |
-| Ligne 15 Est (Saint-Denis Pleyel - |  |  | 1 000 |  |  |  | 20 000 |  | 21 000 |
-| Champigny) |  | 230 | 1 717 |  |  | 25 692 | 28 823 | 25 922 | 30 540 |
-| Ligne 15 Ouest (Pont de Sèvres - Saint- |  | 17 000 | 17 000 |  |  | 20 000 | 51 000 | 37 000 | 68 000 |
-| Denis) |  | 3 028 | 3 141 |  |  | 26 407 | 37 146 | 29 435 | 40 287 |
-| Ligne 15 Sud (Pont de Sèvres - Noisy- |  |  | 65 000 |  |  |  | 997 000 |  | 1 062 000 |
-| Champs) |  | 15 479 | 71 242 |  |  | 528 414 | 986 786 | 543 893 | 1 058 028 |
-| Ligne 17 Nord (Le Bourget RER - Le |  |  |  |  |  | 3 000 | 18 000 | 3 000 | 18 000 |
-| Mesnil-Amelot) |  | 17 | 247 |  |  | 40 266 | 30 320 | 40 283 | 30 567 |
-| Ligne 18 (Orly - Versailles) |  |  | 1 000 |  |  |  | 39 000 |  | 40 000 |
-| + |  | 641 | 10 |  |  | 36 953 | 36 460 | 37 594 | 36 470 |
-| Lignes 14 Nord, 16 et 17 Sud (Noisy- |  |  | 5 000 |  |  |  | 55 000 |  | 60 000 |
-| Champs - Le Bourget RER - Saint-Denis |  | 43 396 | 11 211 |  |  | 2 869 677 | 464 408 | 2 913 073 | 475 619 |
-| Pleyel - Mairie de Saint-Ouen) |  |  |  |  |  |  |  |  |  |
-| Matériel roulant |  |  | 6 000 |  |  |  |  |  | 6 000 |
-| + |  | 351 598 | 7 879 |  |  |  |  | 351 598 | 7 879 |
-| Budget initial 2018 | 33 257 | 135 000 | 233 690 | 193 570 | 551 000 | 141 000 | 1 428 310 | 502 827 | 2 246 257 |
-| Compte financier 2018 (1) | 28 617 | 558 968 | 330 022 | 524 996 | 533 922 | 3 724 744 | 1 764 759 | 4 837 325 | 2 657 320 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Acquisitions foncières | Budget initial 2018 |  | 30 000 | 30 000 |  |  | 80 000 | 80 000 | 110 000 | 110 000 |
+| + | Compte de résultat 2018 (1) |  | 79 449 | 17 721 |  |  | 114 975 | 126 462 | 194 424 | 144 183 |
+| Contributions ligne 14 entre Saint-Lazare et MSO +Plan de mobilisation +impacts indirects sur les réseaux existants | Budget initial 2018 |  |  |  | 193 570 | 551 000 |  |  | 193 570 | 551 000 |
+| + | Compte de résultat 2018 (1) |  |  | 623 | 524 996 | 533 922 |  |  | 524 996 | 534 545 |
+| Dépenses non répartissables | Budget initial 2018 | 33 257 | 88 000 | 88 000 |  |  | 38 000 | 38 000 | 159 257 | 159 257 |
+| + | Compte de résultat 2018 (1) | 28 617 | 65 130 | 66 729 |  |  | 15 315 | 37 708 | 109 062 | 133 054 |
+| Ligne 14 Sud (Olympiades-Orly) | Budget initial 2018 |  |  | 20 690 |  |  |  | 130 310 |  | 151 000 |
+| + | Compte de résultat 2018 (1) |  |  | 149 502 |  |  | 67 045 | 16 646 | 67 045 | 166 148 |
+| Ligne 15 Est (Saint-Denis Pleyel - | Budget initial 2018 |  |  | 1 000 |  |  |  | 20 000 |  | 21 000 |
+| Champigny) | Budget initial 2018 |  | 230 | 1 717 |  |  | 25 692 | 28 823 | 25 922 | 30 540 |
+| Ligne 15 Ouest (Pont de Sèvres - Saint- | Budget initial 2018 |  | 17 000 | 17 000 |  |  | 20 000 | 51 000 | 37 000 | 68 000 |
+| Denis) | Budget initial 2018 |  | 3 028 | 3 141 |  |  | 26 407 | 37 146 | 29 435 | 40 287 |
+| Ligne 15 Sud (Pont de Sèvres - Noisy- | Budget initial 2018 |  |  | 65 000 |  |  |  | 997 000 |  | 1 062 000 |
+| Champs) | Budget initial 2018 |  | 15 479 | 71 242 |  |  | 528 414 | 986 786 | 543 893 | 1 058 028 |
+| Ligne 17 Nord (Le Bourget RER - Le | Budget initial 2018 |  |  |  |  |  | 3 000 | 18 000 | 3 000 | 18 000 |
+| Mesnil-Amelot) | Budget initial 2018 |  | 17 | 247 |  |  | 40 266 | 30 320 | 40 283 | 30 567 |
+| Ligne 18 (Orly - Versailles) | Budget initial 2018 |  |  | 1 000 |  |  |  | 39 000 |  | 40 000 |
+| + | Compte de résultat 2018 (1) |  | 641 | 10 |  |  | 36 953 | 36 460 | 37 594 | 36 470 |
+| Lignes 14 Nord, 16 et 17 Sud (Noisy- | Budget initial 2018 |  |  | 5 000 |  |  |  | 55 000 |  | 60 000 |
+| Champs - Le Bourget RER - Saint-Denis Pleyel - Mairie de Saint-Ouen) | Budget initial 2018 |  | 43 396 | 11 211 |  |  | 2 869 677 | 464 408 | 2 913 073 | 475 619 |
+| Matériel roulant | Budget initial 2018 |  |  | 6 000 |  |  |  |  |  | 6 000 |
+| + | Compte de résultat 2018 (1) |  | 351 598 | 7 879 |  |  |  |  | 351 598 | 7 879 |
+| Budget initial 2018 | Budget initial 2018 | 33 257 | 135 000 | 233 690 | 193 570 | 551 000 | 141 000 | 1 428 310 | 502 827 | 2 246 257 |
+| Compte financier 2018 (1) | Budget initial 2018 | 28 617 | 558 968 | 330 022 | 524 996 | 533 922 | 3 724 744 | 1 764 759 | 4 837 325 | 2 657 320 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -16099,27 +16097,27 @@ Les charges de fonctionnement passent de 14,87 M€ en 2017 à 13,46 M€ en 201
 
 Avertissement
 
-<!-- tableau id=p411-t198 pages=411 unite="(en milliers d’euros)" -->
+<!-- tableau id=p411-t198 pages=411 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| autres dépenses |  |  |  | 267 | 267 |  |  | 267 | 267 |
-| + |  |  |  | 387 | 388 |  |  | 387 | 388 |
-| gestion des actifs |  |  |  | 9 398 | 9 398 |  |  | 9 398 | 9 398 |
-| + |  |  |  | 8 684 | 8 962 |  |  | 8 684 | 8 962 |
-| pilotage des activités | 10 974 | 2 450 | 2 450 |  |  | 819 | 1 015 | 14 243 | 14 439 |
-| + | 10 098 | 2 450 | 2 361 | 0 | 0 | 641 | 631 | 13 189 | 13 090 |
-| prestation chauffage espèces |  |  |  | 70 317 | 70 317 |  |  | 70 317 | 70 317 |
-| + | 0 | 0 | 0 | 71 265 | 71 679 |  |  | 71 265 | 71 679 |
-| prestation logement espèces |  |  |  | 76 881 | 76 881 |  |  | 76 881 | 76 881 |
-| + |  |  |  | 76 779 | 77 224 |  |  | 76 779 | 77 224 |
-| prestation logement nature |  |  |  | 127 299 | 127 299 |  |  | 127 299 | 127 299 |
-| + |  |  |  | 123 949 | 126 699 |  |  | 123 949 | 126 699 |
-| prestations de préretraite |  |  |  | 52 969 | 52 969 |  |  | 52 969 | 52 969 |
-| + |  |  |  | 51 220 | 51 630 |  |  | 51 220 | 51 630 |
-| Budget initial 2018 | 10 974 | 2 450 | 2 450 | 337 131 | 337 131 | 819 | 1 015 | 351 374 | 351 570 |
-| Compte financier 2018 (1) | 10 098 | 2 450 | 2 361 | 332 284 | 336 582 | 641 | 631 | 345 473 | 349 672 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| autres dépenses | Budget initial 2018 |  |  |  | 267 | 267 |  |  | 267 | 267 |
+| + | Compte de résultat 2018 (1) |  |  |  | 387 | 388 |  |  | 387 | 388 |
+| gestion des actifs | Budget initial 2018 |  |  |  | 9 398 | 9 398 |  |  | 9 398 | 9 398 |
+| + | Compte de résultat 2018 (1) |  |  |  | 8 684 | 8 962 |  |  | 8 684 | 8 962 |
+| pilotage des activités | Budget initial 2018 | 10 974 | 2 450 | 2 450 |  |  | 819 | 1 015 | 14 243 | 14 439 |
+| + | Compte de résultat 2018 (1) | 10 098 | 2 450 | 2 361 | 0 | 0 | 641 | 631 | 13 189 | 13 090 |
+| prestation chauffage espèces | Budget initial 2018 |  |  |  | 70 317 | 70 317 |  |  | 70 317 | 70 317 |
+| + | Compte de résultat 2018 (1) | 0 | 0 | 0 | 71 265 | 71 679 |  |  | 71 265 | 71 679 |
+| prestation logement espèces | Budget initial 2018 |  |  |  | 76 881 | 76 881 |  |  | 76 881 | 76 881 |
+| + | Compte de résultat 2018 (1) |  |  |  | 76 779 | 77 224 |  |  | 76 779 | 77 224 |
+| prestation logement nature | Budget initial 2018 |  |  |  | 127 299 | 127 299 |  |  | 127 299 | 127 299 |
+| + | Compte de résultat 2018 (1) |  |  |  | 123 949 | 126 699 |  |  | 123 949 | 126 699 |
+| prestations de préretraite | Budget initial 2018 |  |  |  | 52 969 | 52 969 |  |  | 52 969 | 52 969 |
+| + | Compte de résultat 2018 (1) |  |  |  | 51 220 | 51 630 |  |  | 51 220 | 51 630 |
+| Budget initial 2018 |  | 10 974 | 2 450 | 2 450 | 337 131 | 337 131 | 819 | 1 015 | 351 374 | 351 570 |
+| Compte financier 2018 (1) |  | 10 098 | 2 450 | 2 361 | 332 284 | 336 582 | 641 | 631 | 345 473 | 349 672 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

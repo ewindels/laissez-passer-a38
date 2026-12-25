@@ -1851,31 +1851,27 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p064-t254 pages=64 -->
+<!-- tableau id=p064-t254 pages=64 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome |  | 587 500 000 | 587 500 000 | 587 500 000 |
-| + |  |  | 587 500 000 | 587 500 000 |  |
-|  | nationale de sécurité sociale dans les mines |  |  |  |  |
-| 02 | Régime de retraite de la SEITA |  | 121 000 000 | 121 000 000 | 121 000 000 |
-| + |  |  | 121 636 000 | 121 636 000 |  |
-| 03 | Caisse des retraites de l’Imprimerie nationale |  | 70 000 | 70 000 | 70 000 |
-| + |  |  | 60 723 | 60 723 |  |
-| 04 | Caisse des retraites des régies ferroviaires d’outre-mer |  | 5 200 000 | 5 200 000 | 5 200 000 |
-| + |  |  | 4 564 000 | 4 564 000 |  |
-| 07 | Versements liés à la liquidation de l’ORTF |  | 800 000 | 800 000 | 800 000 |
-| + |  |  | 603 240 | 603 240 |  |
-| 09 | Contributions exceptionnelles au compte d’affectation spéciale | 21 800 000 |  | 21 800 000 | 21 800 000 |
-|  | "Pensions" |  |  |  |  |
-| Total des AE prévues en LFI |  | 21 800 000 | 714 570 000 | 736 370 000 | 736 370 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -109 000 | \+1 400 000 | \+1 291 000 |  |
-| Total des AE ouvertes |  | 21 691 000 | 715 970 000 | 737 661 000 |  |
-| Total des AE consommées |  |  | 714 363 963 | 714 363 963 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2009 |  | 587 500 000 | 587 500 000 | 587 500 000 |
+| + |  | Consommation 2009 |  | 587 500 000 | 587 500 000 |  |
+| 02 | Régime de retraite de la SEITA | Prévision LFI 2009 |  | 121 000 000 | 121 000 000 | 121 000 000 |
+| + |  | Consommation 2009 |  | 121 636 000 | 121 636 000 |  |
+| 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2009 |  | 70 000 | 70 000 | 70 000 |
+| + |  | Consommation 2009 |  | 60 723 | 60 723 |  |
+| 04 | Caisse des retraites des régies ferroviaires d’outre-mer | Prévision LFI 2009 |  | 5 200 000 | 5 200 000 | 5 200 000 |
+| + |  | Consommation 2009 |  | 4 564 000 | 4 564 000 |  |
+| 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI 2009 |  | 800 000 | 800 000 | 800 000 |
+| + |  | Consommation 2009 |  | 603 240 | 603 240 |  |
+| 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI 2009 | 21 800 000 |  | 21 800 000 | 21 800 000 |
+| Total des AE prévues en LFI |  |  | 21 800 000 | 714 570 000 | 736 370 000 | 736 370 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | Prévision LFI 2009 | -109 000 | \+1 400 000 | \+1 291 000 |  |
+| Total des AE ouvertes |  | Prévision LFI 2009 | 21 691 000 | 715 970 000 | 737 661 000 |  |
+| Total des AE consommées |  |  |  | 714 363 963 | 714 363 963 |  |
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -1883,31 +1879,27 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p065-t254 pages=65 -->
+<!-- tableau id=p065-t254 pages=65 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome |  | 587 500 000 | 587 500 000 | 587 500 000 |
-| + |  |  | 587 500 000 | 587 500 000 |  |
-|  | nationale de sécurité sociale dans les mines |  |  |  |  |
-| 02 | Régime de retraite de la SEITA |  | 121 000 000 | 121 000 000 | 121 000 000 |
-| + |  |  | 121 636 000 | 121 636 000 |  |
-| 03 | Caisse des retraites de l’Imprimerie nationale |  | 70 000 | 70 000 | 70 000 |
-| + |  |  | 60 723 | 60 723 |  |
-| 04 | Caisse des retraites des régies ferroviaires d’outre-mer |  | 5 200 000 | 5 200 000 | 5 200 000 |
-| + |  |  | 4 564 000 | 4 564 000 |  |
-| 07 | Versements liés à la liquidation de l’ORTF |  | 800 000 | 800 000 | 800 000 |
-| + |  |  | 603 240 | 603 240 |  |
-| 09 | Contributions exceptionnelles au compte d’affectation spéciale | 21 800 000 |  | 21 800 000 | 21 800 000 |
-|  | "Pensions" |  |  |  |  |
-| Total des CP prévus en LFI |  | 21 800 000 | 714 570 000 | 736 370 000 | 736 370 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -109 000 | \+1 400 000 | \+1 291 000 |  |
-| Total des CP ouverts |  | 21 691 000 | 715 970 000 | 737 661 000 |  |
-| Total des CP consommés |  |  | 714 363 963 | 714 363 963 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2009 |  | 587 500 000 | 587 500 000 | 587 500 000 |
+| + |  | Consommation 2009 |  | 587 500 000 | 587 500 000 |  |
+| 02 | Régime de retraite de la SEITA | Prévision LFI 2009 |  | 121 000 000 | 121 000 000 | 121 000 000 |
+| + |  | Consommation 2009 |  | 121 636 000 | 121 636 000 |  |
+| 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2009 |  | 70 000 | 70 000 | 70 000 |
+| + |  | Consommation 2009 |  | 60 723 | 60 723 |  |
+| 04 | Caisse des retraites des régies ferroviaires d’outre-mer | Prévision LFI 2009 |  | 5 200 000 | 5 200 000 | 5 200 000 |
+| + |  | Consommation 2009 |  | 4 564 000 | 4 564 000 |  |
+| 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI 2009 |  | 800 000 | 800 000 | 800 000 |
+| + |  | Consommation 2009 |  | 603 240 | 603 240 |  |
+| 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI 2009 | 21 800 000 |  | 21 800 000 | 21 800 000 |
+| Total des CP prévus en LFI |  |  | 21 800 000 | 714 570 000 | 736 370 000 | 736 370 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | Prévision LFI 2009 | -109 000 | \+1 400 000 | \+1 291 000 |  |
+| Total des CP ouverts |  | Prévision LFI 2009 | 21 691 000 | 715 970 000 | 737 661 000 |  |
+| Total des CP consommés |  |  |  | 714 363 963 | 714 363 963 |  |
 <!-- /tableau -->
 
 <!-- p. 66 -->

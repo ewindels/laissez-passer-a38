@@ -4006,35 +4006,35 @@ Le total des charges s’élève à 307,6 M€. Les dépenses relatives à l’i
 
 Avertissement
 
-<!-- tableau id=p117-t530 pages=117-118 unite="(en milliers d’euros)" -->
+<!-- tableau id=p117-t530 pages=117-118 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Communication pour la promotion du service civique | 267 | 1 390 | 1 741 | 10 | 10 |  |  | 1 667 | 2 018 |
-| + | 237 | 832 | 1 316 | 0 | 0 | 0 | 0 | 1 069 | 1 553 |
-| contrôle et évaluation du service civique | 424 | 502 | 402 | 0 | 0 | 0 | 0 | 926 | 826 |
-| + | 398 | 314 | 286 | 0 | 0 | 0 | 0 | 712 | 684 |
-| Développement quantitatif et qualitatif de l'offre des missions de SC | 573 | 300 | 300 | 10 | 10 | 0 | 0 | 883 | 883 |
-| + | 602 | 816 | 291 | 607 | 304 | 0 | 0 | 2 025 | 1 197 |
-| Fonctions support | 2 151 | 897 | 1 007 | 19 | 19 | 55 | 55 | 3 122 | 3 232 |
-| + | 1 719 | 656 | 527 | 0 | 0 | 37 | 29 | 2 412 | 2 275 |
-| Indemnisation des volontaires et des structures d'accueil | 114 | 0 | 0 | 289 981 | 290 045 | 0 | 0 | 290 095 | 290 159 |
-| + | 108 | 970 | 759 | 281 339 | 280 934 | 0 | 0 | 282 417 | 281 801 |
-| Subvention UE - Centre de ressources | 112 | 199 | 199 | 3 | 3 | 0 | 0 | 314 | 314 |
-| Euromed - Programme Salto | 129 | 59 | 59 | 0 | 0 | 0 | 0 | 188 | 188 |
-| Subvention UE - Erasmus + | 833 | 1 480 | 1 480 | 14 557 | 14 557 |  |  | 16 870 | 16 870 |
-| + | 1 035 | 957 | 610 | 13 020 | 10 797 | 0 | 0 | 15 012 | 12 442 |
-| Subvention UE - Eurodesk | 0 | 0 | 0 | 129 | 129 | 0 | 0 | 129 | 129 |
-| + |  |  |  | 132 | 132 |  |  | 132 | 132 |
-| Subvention UE - Euromed Jeunesse IV - | 80 | 78 | 78 | 0 | 0 | 0 | 0 | 158 | 158 |
-| Programme Catsam |  | 4 | 4 |  |  |  |  | 4 | 4 |
-| Subvention UE - Salto Partenariat | 0 | 150 | 150 | 0 | 0 | 0 | 0 | 150 | 150 |
-| + |  | 20 | 20 |  |  |  |  | 20 | 20 |
-| Subvention UE - Salto SVE | 0 | 200 | 200 | 0 | 0 | 0 | 0 | 200 | 200 |
-| + |  | 5 | 5 |  |  |  |  | 5 | 5 |
-| Budget initial 2016 | 4 554 | 5 196 | 5 557 | 304 709 | 304 773 | 55 | 55 | 314 514 | 314 939 |
-| Compte financier 2016 (1) | 4 228 | 4 633 | 3 877 | 295 098 | 292 167 | 37 | 29 | 303 996 | 300 301 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Communication pour la promotion du service civique | Budget initial 2016 | 267 | 1 390 | 1 741 | 10 | 10 |  |  | 1 667 | 2 018 |
+| + | Compte de résultat 2016 (1) | 237 | 832 | 1 316 | 0 | 0 | 0 | 0 | 1 069 | 1 553 |
+| contrôle et évaluation du service civique | Budget initial 2016 | 424 | 502 | 402 | 0 | 0 | 0 | 0 | 926 | 826 |
+| + | Compte de résultat 2016 (1) | 398 | 314 | 286 | 0 | 0 | 0 | 0 | 712 | 684 |
+| Développement quantitatif et qualitatif de l'offre des missions de SC | Budget initial 2016 | 573 | 300 | 300 | 10 | 10 | 0 | 0 | 883 | 883 |
+| + | Compte de résultat 2016 (1) | 602 | 816 | 291 | 607 | 304 | 0 | 0 | 2 025 | 1 197 |
+| Fonctions support | Budget initial 2016 | 2 151 | 897 | 1 007 | 19 | 19 | 55 | 55 | 3 122 | 3 232 |
+| + | Compte de résultat 2016 (1) | 1 719 | 656 | 527 | 0 | 0 | 37 | 29 | 2 412 | 2 275 |
+| Indemnisation des volontaires et des structures d'accueil | Budget initial 2016 | 114 | 0 | 0 | 289 981 | 290 045 | 0 | 0 | 290 095 | 290 159 |
+| + | Compte de résultat 2016 (1) | 108 | 970 | 759 | 281 339 | 280 934 | 0 | 0 | 282 417 | 281 801 |
+| Subvention UE - Centre de ressources |  | 112 | 199 | 199 | 3 | 3 | 0 | 0 | 314 | 314 |
+| Euromed - Programme Salto |  | 129 | 59 | 59 | 0 | 0 | 0 | 0 | 188 | 188 |
+| Subvention UE - Erasmus + | Budget initial 2016 | 833 | 1 480 | 1 480 | 14 557 | 14 557 |  |  | 16 870 | 16 870 |
+| + | Compte de résultat 2016 (1) | 1 035 | 957 | 610 | 13 020 | 10 797 | 0 | 0 | 15 012 | 12 442 |
+| Subvention UE - Eurodesk | Budget initial 2016 | 0 | 0 | 0 | 129 | 129 | 0 | 0 | 129 | 129 |
+| + | Compte de résultat 2016 (1) |  |  |  | 132 | 132 |  |  | 132 | 132 |
+| Subvention UE - Euromed Jeunesse IV - |  | 80 | 78 | 78 | 0 | 0 | 0 | 0 | 158 | 158 |
+| Programme Catsam |  |  | 4 | 4 |  |  |  |  | 4 | 4 |
+| Subvention UE - Salto Partenariat | Budget initial 2016 | 0 | 150 | 150 | 0 | 0 | 0 | 0 | 150 | 150 |
+| + | Compte de résultat 2016 (1) |  | 20 | 20 |  |  |  |  | 20 | 20 |
+| Subvention UE - Salto SVE | Budget initial 2016 | 0 | 200 | 200 | 0 | 0 | 0 | 0 | 200 | 200 |
+| + | Compte de résultat 2016 (1) |  | 5 | 5 |  |  |  |  | 5 | 5 |
+| Budget initial 2016 |  | 4 554 | 5 196 | 5 557 | 304 709 | 304 773 | 55 | 55 | 314 514 | 314 939 |
+| Compte financier 2016 (1) |  | 4 228 | 4 633 | 3 877 | 295 098 | 292 167 | 37 | 29 | 303 996 | 300 301 |
 <!-- /tableau -->
 
 <!-- p. 118 -->

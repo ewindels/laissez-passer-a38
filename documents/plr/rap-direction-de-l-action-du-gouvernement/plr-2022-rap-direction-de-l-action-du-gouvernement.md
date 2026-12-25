@@ -3510,23 +3510,23 @@ Le détail est présenté dans le lot opérateur du présent rapport annuel de p
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p086-t613 pages=86 -->
+<!-- tableau id=p086-t613 pages=86 lignes="Réalisation 2021|Prévision 2022|Réalisation 2022" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2021 Prévision 2022 Réalisation 2022 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Grande Chancellerie de la Légion d'Honneur | 5 | 340 | 0 | 0 | 0 | 0 |
-| + | 5 | 405 | 0 | 0 | 0 | 0 |
-| + | 5 | 344 | 0 | 0 | 0 | 0 |
-| IHEDN - Institut des hautes études de | 11 | 81 | 0 | 0 | 0 | 0 |
-| › Défense nationale | 12 | 71 | 0 | 0 | 0 | 0 |
-| + | 12 | 68 | 0 | 0 | 0 | 0 |
-| OFDT - Observatoire Français des Drogues et des Toxicomanies | 0 | 27 | 5 | 0 | 0 | 0 |
-| + | 0 | 28 | 1 | 0 | 0 | 7 |
-| + | 0 | 25 | 5 | 0 | 0 | 0 |
-| Total | 16 | 448 | 5 | 0 | 0 | 0 |
-| + | 17 | 504 | 1 | 0 | 0 | 7 |
-| + | 17 | 437 | 5 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Grande Chancellerie de la Légion d'Honneur | Réalisation 2021 | 5 | 340 | 0 | 0 | 0 | 0 |
+| + | Prévision 2022 | 5 | 405 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 5 | 344 | 0 | 0 | 0 | 0 |
+| IHEDN - Institut des hautes études de Défense nationale | Réalisation 2021 | 11 | 81 | 0 | 0 | 0 | 0 |
+| + | Prévision 2022 | 12 | 71 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2022 | 12 | 68 | 0 | 0 | 0 | 0 |
+| OFDT - Observatoire Français des Drogues et des Toxicomanies | Réalisation 2021 | 0 | 27 | 5 | 0 | 0 | 0 |
+| + | Prévision 2022 | 0 | 28 | 1 | 0 | 0 | 7 |
+| + | Réalisation 2022 | 0 | 25 | 5 | 0 | 0 | 0 |
+| Total | Réalisation 2021 | 16 | 448 | 5 | 0 | 0 | 0 |
+| + | Prévision 2022 | 17 | 504 | 1 | 0 | 0 | 7 |
+| + | Réalisation 2022 | 17 | 437 | 5 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2022 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2022 ou, le cas échéant, en lois de finances rectificatives 2022
 <!-- /tableau -->

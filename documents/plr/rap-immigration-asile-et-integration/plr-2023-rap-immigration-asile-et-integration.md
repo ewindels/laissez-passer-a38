@@ -1692,17 +1692,17 @@ Enfin :
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p053-t180 pages=53 -->
+<!-- tableau id=p053-t180 pages=53 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| OFPRA - Office français de protection des réfugiés et apatrides | 13 | 990 | 0 | 0 | 0 | 0 |
-| + | 14 | 1 011 | 0 | 0 | 0 | 0 |
-| + | 10 | 1 001 | 0 | 0 | 0 | 0 |
-| Total | 13 | 990 | 0 | 0 | 0 | 0 |
-| + | 14 | 1 011 | 0 | 0 | 0 | 0 |
-| + | 10 | 1 001 | 0 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OFPRA - Office français de protection des réfugiés et apatrides | Réalisation 2022 | 13 | 990 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 14 | 1 011 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 10 | 1 001 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2022 | 13 | 990 | 0 | 0 | 0 | 0 |
+| + | Prévision 2023 | 14 | 1 011 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 10 | 1 001 | 0 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023
 <!-- /tableau -->
@@ -2992,17 +2992,17 @@ Enfin, les transferts aux universités correspondent à des contributions à des
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p088-t494 pages=88 -->
+<!-- tableau id=p088-t494 pages=88 lignes="Réalisation 2022|Prévision 2023|Réalisation 2023" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| OFII - Office français de l'immigration et de l'intégration | 0 | 1 200 | 54 | 0 | 0 | 0 |
-| + | 0 | 1 217 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 202 | 52 | 0 | 0 | 2 |
-| Total | 0 | 1 200 | 54 | 0 | 0 | 0 |
-| + | 0 | 1 217 | 0 | 0 | 0 | 0 |
-| + | 0 | 1 202 | 52 | 0 | 0 | 2 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OFII - Office français de l'immigration et de l'intégration | Réalisation 2022 | 0 | 1 200 | 54 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 1 217 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 1 202 | 52 | 0 | 0 | 2 |
+| Total | Réalisation 2022 | 0 | 1 200 | 54 | 0 | 0 | 0 |
+| + | Prévision 2023 | 0 | 1 217 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2023 | 0 | 1 202 | 52 | 0 | 0 | 2 |
 
 * Les emplois sous plafond 2023 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2023 ou, le cas échéant, en lois de finances rectificatives 2023 Les 52 ETPT hors plafond correspondent aux agents de droit local employés par l’OFII dans ses représentations à l’étranger : Maroc, Tunisie, Turquie, Côte d’Ivoire, Sénégal, Cameroun et Arménie. Les 2 ETPT rémunérés par d’autres collectivités sont des médecins de l’Office. Leurs salaires et charges employeur sont remboursés à leurs organismes d’origine.
 <!-- /tableau -->

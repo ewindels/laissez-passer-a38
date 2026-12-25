@@ -1713,17 +1713,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p058-t500 pages=58 -->
+<!-- tableau id=p058-t500 pages=58 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANTAI - Agence nationale de traitement automatisé des infractions | 0 | 48 | 12 | 0 | 2 | 0 |
-| + | 0 | 60 | 14 | 0 | 3 | 0 |
-| + | 0 | 55 | 13 | 0 | 3 | 0 |
-| Total | 0 | 48 | 12 | 0 | 2 | 0 |
-| + | 0 | 60 | 14 | 0 | 3 | 0 |
-| + | 0 | 55 | 13 | 0 | 3 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANTAI - Agence nationale de traitement automatisé des infractions | Réalisation 2023 | 0 | 48 | 12 | 0 | 2 | 0 |
+| + | Prévision 2024 | 0 | 60 | 14 | 0 | 3 | 0 |
+| + | Réalisation 2024 | 0 | 55 | 13 | 0 | 3 | 0 |
+| Total | Réalisation 2023 | 0 | 48 | 12 | 0 | 2 | 0 |
+| + | Prévision 2024 | 0 | 60 | 14 | 0 | 3 | 0 |
+| + | Réalisation 2024 | 0 | 55 | 13 | 0 | 3 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->

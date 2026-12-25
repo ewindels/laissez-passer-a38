@@ -833,7 +833,8 @@ L’amélioration observée en 2019 de cet indicateur est principalement due à 
 | + |  | 994 298 999 | 994 298 999 |  | 994 298 999 | 994 298 999 |
 | 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  | 1 004 409 371 | 1 004 409 371 |  | 1 004 409 371 | 1 004 409 371 |
 | + |  | 981 529 826 | 981 529 826 |  | 981 529 826 | 981 529 826 |
-| Total des crédits prévus en LFI * |  | 110 604 910 447 | 110 604 910 44 7 |  | 110 604 910 447 | 110 604 910 447 |
+| Total des crédits prévus en LFI * |  | 110 604 910 447 | 110 604 910 44 |  | 110 604 910 447 | 110 604 910 447 |
+| + |  |  | 7 |  |  |  |
 | Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
 | Total des crédits ouverts |  | 110 604 910 447 | 110 604 910 447 |  | 110 604 910 447 | 110 604 910 447 |
 | Total des crédits consommés |  | 106 753 933 324 | 106 753 933 324 |  | 106 753 209 843 | 106 753 209 843 |

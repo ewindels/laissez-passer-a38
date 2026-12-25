@@ -5679,23 +5679,23 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p155-t180 pages=155 -->
+<!-- tableau id=p155-t180 pages=155 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| AEFE - Agence pour l'enseignement français à l'étranger | 0 | 5 441 | 5 001 | 0 | 0 | 0 |
-| + | 0 | 5 579 | 5 161 | 0 | 0 | 0 |
-| + | 0 | 5 561 | 5 030 | 0 | 0 | 4 |
-| CAMPUS France | 0 | 210 | 5 | 5 | 0 | 0 |
-| + | 0 | 233 | 25 | 0 | 0 | 0 |
-| + | 0 | 206 | 8 | 8 | 0 | 0 |
-| Institut Français | 0 | 149 | 16 | 0 | 0 | 0 |
-| + | 0 | 153 | 19 | 0 | 0 | 0 |
-| + | 0 | 149 | 15 | 9 | 0 | 0 |
-| Total | 0 | 5 800 | 5 022 | 5 | 0 | 0 |
-| + | 0 | 5 965 | 5 205 | 0 | 0 | 0 |
-| + | 0 | 5 916 | 5 053 | 17 | 0 | 4 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AEFE - Agence pour l'enseignement français à l'étranger | Réalisation 2024 | 0 | 5 441 | 5 001 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 5 579 | 5 161 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 5 561 | 5 030 | 0 | 0 | 4 |
+| CAMPUS France | Réalisation 2024 | 0 | 210 | 5 | 5 | 0 | 0 |
+| + | Prévision 2025 | 0 | 233 | 25 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 206 | 8 | 8 | 0 | 0 |
+| Institut Français | Réalisation 2024 | 0 | 149 | 16 | 0 | 0 | 0 |
+| + | Prévision 2025 | 0 | 153 | 19 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 149 | 15 | 9 | 0 | 0 |
+| Total | Réalisation 2024 | 0 | 5 800 | 5 022 | 5 | 0 | 0 |
+| + | Prévision 2025 | 0 | 5 965 | 5 205 | 0 | 0 | 0 |
+| + | Réalisation 2025 | 0 | 5 916 | 5 053 | 17 | 0 | 4 |
 
 * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 La sous consommation des plafonds d’emploi des opérateurs du programme 185 s’explique par la sous-exécution constatée chez les 3 opérateurs, en raison de politiques de recrutement prudentielles dans un contexte de maîtrise des finances publiques. La consommation 2025 du plafond d’emploi sous plafond de l’AEFE s’élève à 5 561 ETPT, soit une consommation conforme au plafond de la loi de finances pour 2025 (5 579). Cette consommation, malgré un schéma d’emploi négatif mis en œuvre à la rentrée 2025, se justifie par une évolution méthodologique dans le périmètre des emplois en cours d’année 2025. L’AEFE, avec l’appui de la tutelle, a souhaité mettre fin à une situation historique qui conduisait à comptabiliser des postes à coût complet en hors plafond (264 ETPT). La bascule sera réalisée sur deux années, et a donc eu pour conséquence, en 2025, de transférer 134 ETPT du hors plafond vers le sous plafond d’emplois. La diminution des emplois hors plafond est due essentiellement par les 90 postes ETPT ouverts mais restant à pourvoir. S’agissant de Campus France, le total des ETPT pour l’année 2025 est inférieur au total des autorisations votées en loi de finances (233). Cette consommation, également inférieure à l’exécution 2024, résulte d’une gestion prudente des effectifs dans un contexte marqué par les mesures de régulation intervenues en gestion.
 <!-- /tableau -->

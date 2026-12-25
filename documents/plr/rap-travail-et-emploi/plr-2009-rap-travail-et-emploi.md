@@ -441,28 +441,28 @@ Enfin, l’Etat a poursuivi le chantier de rénovation de ses relations avec les
 
 ### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p020-t254 pages=20 -->
+<!-- tableau id=p020-t254 pages=20 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2009 Consommation 2009 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Amélioration de l’efficacité du | 1 446 587 963 | 1 736 370 061 | 3 182 958 024 | 3 182 958 024 |
-| + | service public de l’emploi (libellé modifié) | 1 262 115 420 | 1 836 803 535 | 3 098 918 955 |  |
-|  | 01-01 Indemnisation des demandeurs | 86 587 963 | 1 627 657 061 | 1 714 245 024 | 1 714 245 024 |
-| + | d’emploi (libellé modifié) | 86 735 596 | 1 647 971 166 | 1 734 706 762 |  |
-|  | 01-02 Coordination du service public de | 1 360 000 000 | 108 713 000 | 1 468 713 000 | 1 468 713 000 |
-| + | l’emploi (libellé modifié) | 1 175 379 824 | 188 832 369 | 1 364 212 193 |  |
-| › 02 | Amélioration des dispositifs en | 232 572 383 | 2 561 574 417 | 2 794 146 800 | 2 794 146 800 |
-| + | faveur de l’emploi des personnes les plus éloignées du marché du travail | 238 457 240 | 2 915 679 413 | 3 154 136 653 |  |
-|  | 02-01 Insertion dans l’emploi au moyen de | 38 742 383 | 1 814 177 617 | 1 852 920 000 | 1 852 920 000 |
-| + | contrats aidés (libellé modifié) | 29 946 592 | 2 146 105 840 | 2 176 052 432 |  |
-|  | 02-02 Accompagnement des publics les plus | 193 830 000 | 747 396 800 | 941 226 800 | 941 226 800 |
-| + | en difficultés | 208 510 648 | 769 573 573 | 978 084 221 |  |
-| Total des AE prévues en LFI |  | 1 679 160 346 | 4 297 944 478 | 5 977 104 824 | 5 977 104 824 |
-| Ouvertures par voie de FDC et ADP |  | \+22 816 892 |  | \+22 816 892 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+290 567 135 |  | \+290 567 135 |  |
-| Total des AE ouvertes |  | 6 290 488 851 |  | 6 290 488 851 |  |
-| Total des AE consommées |  | 1 500 572 660 | 4 752 482 948 | 6 253 055 608 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Amélioration de l’efficacité du service public de l’emploi (libellé modifié) | Prévision LFI 2009 | 1 446 587 963 | 1 736 370 061 | 3 182 958 024 | 3 182 958 024 |
+| + |  | Consommation 2009 | 1 262 115 420 | 1 836 803 535 | 3 098 918 955 |  |
+| › 01-01 | Indemnisation des demandeurs d’emploi (libellé modifié) | Prévision LFI 2009 | 86 587 963 | 1 627 657 061 | 1 714 245 024 | 1 714 245 024 |
+| + |  | Consommation 2009 | 86 735 596 | 1 647 971 166 | 1 734 706 762 |  |
+| › 01-02 | Coordination du service public de l’emploi (libellé modifié) | Prévision LFI 2009 | 1 360 000 000 | 108 713 000 | 1 468 713 000 | 1 468 713 000 |
+| + |  | Consommation 2009 | 1 175 379 824 | 188 832 369 | 1 364 212 193 |  |
+| 02 | Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | Prévision LFI 2009 | 232 572 383 | 2 561 574 417 | 2 794 146 800 | 2 794 146 800 |
+| + |  | Consommation 2009 | 238 457 240 | 2 915 679 413 | 3 154 136 653 |  |
+| › 02-01 | Insertion dans l’emploi au moyen de contrats aidés (libellé modifié) | Prévision LFI 2009 | 38 742 383 | 1 814 177 617 | 1 852 920 000 | 1 852 920 000 |
+| + |  | Consommation 2009 | 29 946 592 | 2 146 105 840 | 2 176 052 432 |  |
+| › 02-02 | Accompagnement des publics les plus en difficultés | Prévision LFI 2009 | 193 830 000 | 747 396 800 | 941 226 800 | 941 226 800 |
+| + |  | Consommation 2009 | 208 510 648 | 769 573 573 | 978 084 221 |  |
+| Total des AE prévues en LFI |  |  | 1 679 160 346 | 4 297 944 478 | 5 977 104 824 | 5 977 104 824 |
+| Ouvertures par voie de FDC et ADP |  |  | \+22 816 892 |  | \+22 816 892 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+290 567 135 |  | \+290 567 135 |  |
+| Total des AE ouvertes |  |  | 6 290 488 851 |  | 6 290 488 851 |  |
+| Total des AE consommées |  |  | 1 500 572 660 | 4 752 482 948 | 6 253 055 608 |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -470,28 +470,28 @@ Enfin, l’Etat a poursuivi le chantier de rénovation de ses relations avec les
 
 ### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p021-t254 pages=21 -->
+<!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2009 Consommation 2009 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Amélioration de l’efficacité du | 1 446 587 963 | 1 746 623 047 | 3 193 211 010 | 3 193 211 010 |
-| + | service public de l’emploi (libellé modifié) | 1 265 718 114 | 1 830 280 445 | 3 095 998 559 |  |
-|  | 01-01 Indemnisation des demandeurs | 86 587 963 | 1 637 910 047 | 1 724 498 010 | 1 724 498 010 |
-| + | d’emploi (libellé modifié) | 86 735 596 | 1 648 493 235 | 1 735 228 831 |  |
-|  | 01-02 Coordination du service public de | 1 360 000 000 | 108 713 000 | 1 468 713 000 | 1 468 713 000 |
-| + | l’emploi (libellé modifié) | 1 178 982 518 | 181 787 210 | 1 360 769 728 |  |
-| › 02 | Amélioration des dispositifs en | 213 742 383 | 2 623 692 791 | 2 837 435 174 | 2 837 435 174 |
-| + | faveur de l’emploi des personnes les plus éloignées du marché du travail | 152 196 466 | 2 933 868 878 | 3 086 065 344 |  |
-|  | 02-01 Insertion dans l’emploi au moyen de | 38 742 383 | 1 868 795 991 | 1 907 538 374 | 1 907 538 374 |
-| + | contrats aidés (libellé modifié) | 44 132 265 | 2 149 365 907 | 2 193 498 172 |  |
-|  | 02-02 Accompagnement des publics les plus | 175 000 000 | 754 896 800 | 929 896 800 | 929 896 800 |
-| + | en difficultés | 108 064 201 | 784 502 971 | 892 567 172 |  |
-| Total des CP prévus en LFI |  | 1 660 330 346 | 4 370 315 838 | 6 030 646 184 | 6 030 646 184 |
-| Ouvertures par voie de FDC et ADP |  | \+22 816 892 |  | \+22 816 892 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+156 199 698 |  | \+156 199 698 |  |
-| Total des CP ouverts |  | 6 209 662 774 |  | 6 209 662 774 |  |
-| Total des CP consommés |  | 1 417 914 580 | 4 764 149 323 | 6 182 063 903 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Amélioration de l’efficacité du service public de l’emploi (libellé modifié) | Prévision LFI 2009 | 1 446 587 963 | 1 746 623 047 | 3 193 211 010 | 3 193 211 010 |
+| + |  | Consommation 2009 | 1 265 718 114 | 1 830 280 445 | 3 095 998 559 |  |
+| › 01-01 | Indemnisation des demandeurs d’emploi (libellé modifié) | Prévision LFI 2009 | 86 587 963 | 1 637 910 047 | 1 724 498 010 | 1 724 498 010 |
+| + |  | Consommation 2009 | 86 735 596 | 1 648 493 235 | 1 735 228 831 |  |
+| › 01-02 | Coordination du service public de l’emploi (libellé modifié) | Prévision LFI 2009 | 1 360 000 000 | 108 713 000 | 1 468 713 000 | 1 468 713 000 |
+| + |  | Consommation 2009 | 1 178 982 518 | 181 787 210 | 1 360 769 728 |  |
+| 02 | Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | Prévision LFI 2009 | 213 742 383 | 2 623 692 791 | 2 837 435 174 | 2 837 435 174 |
+| + |  | Consommation 2009 | 152 196 466 | 2 933 868 878 | 3 086 065 344 |  |
+| › 02-01 | Insertion dans l’emploi au moyen de contrats aidés (libellé modifié) | Prévision LFI 2009 | 38 742 383 | 1 868 795 991 | 1 907 538 374 | 1 907 538 374 |
+| + |  | Consommation 2009 | 44 132 265 | 2 149 365 907 | 2 193 498 172 |  |
+| › 02-02 | Accompagnement des publics les plus en difficultés | Prévision LFI 2009 | 175 000 000 | 754 896 800 | 929 896 800 | 929 896 800 |
+| + |  | Consommation 2009 | 108 064 201 | 784 502 971 | 892 567 172 |  |
+| Total des CP prévus en LFI |  |  | 1 660 330 346 | 4 370 315 838 | 6 030 646 184 | 6 030 646 184 |
+| Ouvertures par voie de FDC et ADP |  |  | \+22 816 892 |  | \+22 816 892 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+156 199 698 |  | \+156 199 698 |  |
+| Total des CP ouverts |  |  | 6 209 662 774 |  | 6 209 662 774 |  |
+| Total des CP consommés |  |  | 1 417 914 580 | 4 764 149 323 | 6 182 063 903 |  |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -501,48 +501,48 @@ Enfin, l’Etat a poursuivi le chantier de rénovation de ses relations avec les
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p022-t255 pages=22 -->
+<!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Amélioration de l’efficacité du | 1 507 862 750 | 1 951 214 303 | 3 459 077 053 | 3 459 077 053 |
-| + | service public de l’emploi (libellé modifié) | 1 465 070 731 | 2 051 967 476 |  | 3 517 038 207 |
-|  | 01-01 Indemnisation des demandeurs | 88 672 750 | 1 939 214 303 | 2 027 887 053 | 2 027 887 053 |
-| + | d’emploi (libellé modifié) | 362 328 | 2 065 278 715 |  | 2 065 641 043 |
-|  | 01-02 Coordination du service public de | 1 419 190 000 | 12 000 000 | 1 431 190 000 | 1 431 190 000 |
-| + | l’emploi (libellé modifié) | 1 464 708 403 | -13 311 239 |  | 1 451 397 164 |
-| › 02 | Amélioration des dispositifs en | 165 923 000 | 2 710 109 247 | 2 876 032 247 | 2 876 032 247 |
-| + | faveur de l’emploi des personnes les plus éloignées du marché du travail | 161 781 362 | 2 952 344 366 |  | 3 114 125 728 |
-|  | 02-01 Insertion dans l’emploi au moyen de | 40 970 000 | 1 938 268 874 | 1 979 238 874 | 1 979 238 874 |
-| + | contrats aidés (libellé modifié) | 45 154 507 | 2 204 449 918 |  | 2 249 604 425 |
-|  | 02-02 Accompagnement des publics les plus | 124 953 000 | 771 840 373 | 896 793 373 | 896 793 373 |
-| + | en difficultés | 116 626 855 | 747 894 448 |  | 864 521 303 |
-| Total des AE prévues en LFI |  | 1 673 785 750 | 4 661 323 550 | 6 335 109 300 | 6 335 109 300 |
-| Total des AE consommées |  | 1 626 852 093 | 5 004 311 842 |  | 6 631 163 935 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Amélioration de l’efficacité du service public de l’emploi (libellé modifié) | Prévision LFI 2008 | 1 507 862 750 | 1 951 214 303 | 3 459 077 053 | 3 459 077 053 |
+| + |  | Consommation 2008 | 1 465 070 731 | 2 051 967 476 |  | 3 517 038 207 |
+| › 01-01 | Indemnisation des demandeurs d’emploi (libellé modifié) | Prévision LFI 2008 | 88 672 750 | 1 939 214 303 | 2 027 887 053 | 2 027 887 053 |
+| + |  | Consommation 2008 | 362 328 | 2 065 278 715 |  | 2 065 641 043 |
+| › 01-02 | Coordination du service public de l’emploi (libellé modifié) | Prévision LFI 2008 | 1 419 190 000 | 12 000 000 | 1 431 190 000 | 1 431 190 000 |
+| + |  | Consommation 2008 | 1 464 708 403 | -13 311 239 |  | 1 451 397 164 |
+| 02 | Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | Prévision LFI 2008 | 165 923 000 | 2 710 109 247 | 2 876 032 247 | 2 876 032 247 |
+| + |  | Consommation 2008 | 161 781 362 | 2 952 344 366 |  | 3 114 125 728 |
+| › 02-01 | Insertion dans l’emploi au moyen de contrats aidés (libellé modifié) | Prévision LFI 2008 | 40 970 000 | 1 938 268 874 | 1 979 238 874 | 1 979 238 874 |
+| + |  | Consommation 2008 | 45 154 507 | 2 204 449 918 |  | 2 249 604 425 |
+| › 02-02 | Accompagnement des publics les plus en difficultés | Prévision LFI 2008 | 124 953 000 | 771 840 373 | 896 793 373 | 896 793 373 |
+| + |  | Consommation 2008 | 116 626 855 | 747 894 448 |  | 864 521 303 |
+| Total des AE prévues en LFI |  |  | 1 673 785 750 | 4 661 323 550 | 6 335 109 300 | 6 335 109 300 |
+| Total des AE consommées |  |  | 1 626 852 093 | 5 004 311 842 |  | 6 631 163 935 |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p022-t530 pages=22 -->
+<!-- tableau id=p022-t530 pages=22 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Amélioration de l’efficacité du | 1 507 862 750 | 1 951 214 303 | 3 459 077 053 | 3 459 077 053 |
-| + | service public de l’emploi (libellé modifié) | 1 417 120 192 | 2 055 293 223 |  | 3 472 413 415 |
-|  | 01-01 Indemnisation des demandeurs | 88 672 750 | 1 939 214 303 | 2 027 887 053 | 2 027 887 053 |
-| + | d’emploi (libellé modifié) | 362 328 | 2 052 922 715 |  | 2 053 285 043 |
-|  | 01-02 Coordination du service public de | 1 419 190 000 | 12 000 000 | 1 431 190 000 | 1 431 190 000 |
-| + | l’emploi (libellé modifié) | 1 416 757 864 | 2 370 508 |  | 1 419 128 372 |
-| › 02 | Amélioration des dispositifs en | 165 923 000 | 2 720 349 247 | 2 886 272 247 | 2 886 272 247 |
-| + | faveur de l’emploi des personnes les plus éloignées du marché du travail | 161 051 480 | 3 012 773 334 |  | 3 173 824 814 |
-|  | 02-01 Insertion dans l’emploi au moyen de | 40 970 000 | 1 948 508 874 | 1 989 478 874 | 1 989 478 874 |
-| + | contrats aidés (libellé modifié) | 46 839 238 | 2 258 567 629 |  | 2 305 406 867 |
-|  | 02-02 Accompagnement des publics les plus | 124 953 000 | 771 840 373 | 896 793 373 | 896 793 373 |
-| + | en difficultés | 114 212 242 | 754 205 705 |  | 868 417 947 |
-| Total des CP prévus en LFI |  | 1 673 785 750 | 4 671 563 550 | 6 345 349 300 | 6 345 349 300 |
-| Total des CP consommés |  | 1 578 171 672 | 5 068 066 557 |  | 6 646 238 229 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Amélioration de l’efficacité du service public de l’emploi (libellé modifié) | Prévision LFI 2008 | 1 507 862 750 | 1 951 214 303 | 3 459 077 053 | 3 459 077 053 |
+| + |  | Consommation 2008 | 1 417 120 192 | 2 055 293 223 |  | 3 472 413 415 |
+| › 01-01 | Indemnisation des demandeurs d’emploi (libellé modifié) | Prévision LFI 2008 | 88 672 750 | 1 939 214 303 | 2 027 887 053 | 2 027 887 053 |
+| + |  | Consommation 2008 | 362 328 | 2 052 922 715 |  | 2 053 285 043 |
+| › 01-02 | Coordination du service public de l’emploi (libellé modifié) | Prévision LFI 2008 | 1 419 190 000 | 12 000 000 | 1 431 190 000 | 1 431 190 000 |
+| + |  | Consommation 2008 | 1 416 757 864 | 2 370 508 |  | 1 419 128 372 |
+| 02 | Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | Prévision LFI 2008 | 165 923 000 | 2 720 349 247 | 2 886 272 247 | 2 886 272 247 |
+| + |  | Consommation 2008 | 161 051 480 | 3 012 773 334 |  | 3 173 824 814 |
+| › 02-01 | Insertion dans l’emploi au moyen de contrats aidés (libellé modifié) | Prévision LFI 2008 | 40 970 000 | 1 948 508 874 | 1 989 478 874 | 1 989 478 874 |
+| + |  | Consommation 2008 | 46 839 238 | 2 258 567 629 |  | 2 305 406 867 |
+| › 02-02 | Accompagnement des publics les plus en difficultés | Prévision LFI 2008 | 124 953 000 | 771 840 373 | 896 793 373 | 896 793 373 |
+| + |  | Consommation 2008 | 114 212 242 | 754 205 705 |  | 868 417 947 |
+| Total des CP prévus en LFI |  |  | 1 673 785 750 | 4 671 563 550 | 6 345 349 300 | 6 345 349 300 |
+| Total des CP consommés |  |  | 1 578 171 672 | 5 068 066 557 |  | 6 646 238 229 |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -3063,39 +3063,34 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p096-t254 pages=96 -->
+<!-- tableau id=p096-t254 pages=96 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2009 Consommation 2009 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Anticipation et accompagnement des conséquences des mutations | 2 017 456 | 474 870 397 | 476 887 853 | 486 087 853 |
-| + |  | 2 040 226 | 807 723 697 | 809 763 923 |  |
-| › | économiques sur l’emploi |  |  |  |  |
-|  | 01-01 Anticipation des mutations et gestion active des ressources humaines |  | 61 800 000 | 61 800 000 | 61 800 000 |
-| + |  |  | 87 055 075 | 87 055 075 |  |
-|  | 01-02 Implication des branches et des entreprises dans la prévention du | 2 017 456 | 413 070 397 | 415 087 853 | 424 287 853 |
-| + |  | 2 040 226 | 720 668 622 | 722 708 848 |  |
-|  | licenciement et le reclassement des salariés |  |  |  |  |
-| › 02 | Amélioration de l’insertion dans l’emploi par l’adaptation des | 5 486 000 | 3 167 801 670 | 3 173 287 670 | 3 173 287 670 |
-| + |  | -15 720 346 | 3 831 229 033 | 3 815 508 687 |  |
-| › | qualifications et la reconnaissance des compétences (libellé modifié) |  |  |  |  |
-|  | 02-03 Reconnaissance des compétences acquises par les personnes |  | 75 200 000 | 75 200 000 | 75 200 000 |
-| + |  |  | 64 984 408 | 64 984 408 |  |
-|  | 02-04 Amélioration de l’accès à la qualification par le développement de | 5 486 000 | 3 092 601 670 | 3 098 087 670 | 3 098 087 670 |
-| + |  | -15 720 346 | 3 766 244 625 | 3 750 524 279 |  |
-|  | l’alternance et de la certification |  |  |  |  |
-| › 03 | Développement de l’emploi | 30 731 728 | 1 564 882 663 | 1 595 614 391 | 1 595 614 391 |
-| + |  | 23 755 158 | 1 979 644 329 | 2 003 399 487 |  |
-|  | 03-01 Baisse du coût du travail pour faciliter le développement de territoires et de | 10 731 728 | 1 333 382 663 | 1 344 114 391 | 1 344 114 391 |
-| + |  | 8 800 582 | 1 741 489 098 | 1 750 289 680 |  |
-|  | secteurs à forts potentiels d’emploi |  |  |  |  |
-|  | 03-02 Promotion de l’activité | 20 000 000 | 231 500 000 | 251 500 000 | 251 500 000 |
-| + |  | 14 954 576 | 238 155 231 | 253 109 807 |  |
-| Total des AE prévues en LFI |  | 38 235 184 | 5 207 554 730 | 5 245 789 914 | 5 254 989 914 |
-| Ouvertures par voie de FDC et ADP |  | \+50 451 935 |  | \+50 451 935 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+1 459 147 714 |  | \+1 459 147 714 |  |
-| Total des AE ouvertes |  | 6 755 389 563 |  | 6 755 389 563 |  |
-| Total des AE consommées |  | 10 075 038 | 6 618 597 059 | 6 628 672 097 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | Prévision LFI 2009 | 2 017 456 | 474 870 397 | 476 887 853 | 486 087 853 |
+| + |  | Consommation 2009 | 2 040 226 | 807 723 697 | 809 763 923 |  |
+| › 01-01 | Anticipation des mutations et gestion active des ressources humaines | Prévision LFI 2009 |  | 61 800 000 | 61 800 000 | 61 800 000 |
+| + |  | Consommation 2009 |  | 87 055 075 | 87 055 075 |  |
+| › 01-02 | Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2009 | 2 017 456 | 413 070 397 | 415 087 853 | 424 287 853 |
+| + |  | Consommation 2009 | 2 040 226 | 720 668 622 | 722 708 848 |  |
+| 02 | Amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences (libellé modifié) | Prévision LFI 2009 | 5 486 000 | 3 167 801 670 | 3 173 287 670 | 3 173 287 670 |
+| + |  | Consommation 2009 | -15 720 346 | 3 831 229 033 | 3 815 508 687 |  |
+| › 02-03 | Reconnaissance des compétences acquises par les personnes | Prévision LFI 2009 |  | 75 200 000 | 75 200 000 | 75 200 000 |
+| + |  | Consommation 2009 |  | 64 984 408 | 64 984 408 |  |
+| › 02-04 | Amélioration de l’accès à la qualification par le développement de l’alternance et de la certification | Prévision LFI 2009 | 5 486 000 | 3 092 601 670 | 3 098 087 670 | 3 098 087 670 |
+| + |  | Consommation 2009 | -15 720 346 | 3 766 244 625 | 3 750 524 279 |  |
+| 03 | Développement de l’emploi | Prévision LFI 2009 | 30 731 728 | 1 564 882 663 | 1 595 614 391 | 1 595 614 391 |
+| + |  | Consommation 2009 | 23 755 158 | 1 979 644 329 | 2 003 399 487 |  |
+| › 03-01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi | Prévision LFI 2009 | 10 731 728 | 1 333 382 663 | 1 344 114 391 | 1 344 114 391 |
+| + |  | Consommation 2009 | 8 800 582 | 1 741 489 098 | 1 750 289 680 |  |
+| › 03-02 | Promotion de l’activité | Prévision LFI 2009 | 20 000 000 | 231 500 000 | 251 500 000 | 251 500 000 |
+| + |  | Consommation 2009 | 14 954 576 | 238 155 231 | 253 109 807 |  |
+| Total des AE prévues en LFI |  |  | 38 235 184 | 5 207 554 730 | 5 245 789 914 | 5 254 989 914 |
+| Ouvertures par voie de FDC et ADP |  |  | \+50 451 935 |  | \+50 451 935 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 459 147 714 |  | \+1 459 147 714 |  |
+| Total des AE ouvertes |  |  | 6 755 389 563 |  | 6 755 389 563 |  |
+| Total des AE consommées |  |  | 10 075 038 | 6 618 597 059 | 6 628 672 097 |  |
 <!-- /tableau -->
 
 <!-- p. 97 -->
@@ -3103,39 +3098,34 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p097-t254 pages=97 -->
+<!-- tableau id=p097-t254 pages=97 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2009 Consommation 2009 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Anticipation et accompagnement des conséquences des mutations | 2 017 456 | 483 070 397 | 485 087 853 | 494 287 853 |
-| + |  | 2 139 640 | 759 936 658 | 762 076 298 |  |
-| › | économiques sur l’emploi |  |  |  |  |
-|  | 01-01 Anticipation des mutations et gestion active des ressources humaines |  | 61 800 000 | 61 800 000 | 61 800 000 |
-| + |  |  | 70 731 670 | 70 731 670 |  |
-|  | 01-02 Implication des branches et des entreprises dans la prévention du | 2 017 456 | 421 270 397 | 423 287 853 | 432 487 853 |
-| + |  | 2 139 640 | 689 204 988 | 691 344 628 |  |
-|  | licenciement et le reclassement des salariés |  |  |  |  |
-| › 02 | Amélioration de l’insertion dans l’emploi par l’adaptation des | 5 486 000 | 3 167 801 670 | 3 173 287 670 | 3 173 287 670 |
-| + |  | 10 916 938 | 3 818 214 267 | 3 829 131 205 |  |
-| › | qualifications et la reconnaissance des compétences (libellé modifié) |  |  |  |  |
-|  | 02-03 Reconnaissance des compétences acquises par les personnes |  | 75 200 000 | 75 200 000 | 75 200 000 |
-| + |  |  | 64 920 401 | 64 920 401 |  |
-|  | 02-04 Amélioration de l’accès à la qualification par le développement de | 5 486 000 | 3 092 601 670 | 3 098 087 670 | 3 098 087 670 |
-| + |  | 10 916 938 | 3 753 293 866 | 3 764 210 804 |  |
-|  | l’alternance et de la certification |  |  |  |  |
-| › 03 | Développement de l’emploi | 30 731 728 | 1 564 882 663 | 1 595 614 391 | 1 595 614 391 |
-| + |  | 28 800 022 | 1 977 175 834 | 2 005 975 856 |  |
-|  | 03-01 Baisse du coût du travail pour faciliter le développement de territoires et de | 10 731 728 | 1 333 382 663 | 1 344 114 391 | 1 344 114 391 |
-| + |  | 8 800 582 | 1 741 389 098 | 1 750 189 680 |  |
-|  | secteurs à forts potentiels d’emploi |  |  |  |  |
-|  | 03-02 Promotion de l’activité | 20 000 000 | 231 500 000 | 251 500 000 | 251 500 000 |
-| + |  | 19 999 440 | 235 786 736 | 255 786 176 |  |
-| Total des CP prévus en LFI |  | 38 235 184 | 5 215 754 730 | 5 253 989 914 | 5 263 189 914 |
-| Ouvertures par voie de FDC et ADP |  | \+50 451 935 |  | \+50 451 935 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+1 466 663 143 |  | \+1 466 663 143 |  |
-| Total des CP ouverts |  | 6 771 104 992 |  | 6 771 104 992 |  |
-| Total des CP consommés |  | 41 856 600 | 6 555 326 759 | 6 597 183 359 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | Prévision LFI 2009 | 2 017 456 | 483 070 397 | 485 087 853 | 494 287 853 |
+| + |  | Consommation 2009 | 2 139 640 | 759 936 658 | 762 076 298 |  |
+| › 01-01 | Anticipation des mutations et gestion active des ressources humaines | Prévision LFI 2009 |  | 61 800 000 | 61 800 000 | 61 800 000 |
+| + |  | Consommation 2009 |  | 70 731 670 | 70 731 670 |  |
+| › 01-02 | Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2009 | 2 017 456 | 421 270 397 | 423 287 853 | 432 487 853 |
+| + |  | Consommation 2009 | 2 139 640 | 689 204 988 | 691 344 628 |  |
+| 02 | Amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences (libellé modifié) | Prévision LFI 2009 | 5 486 000 | 3 167 801 670 | 3 173 287 670 | 3 173 287 670 |
+| + |  | Consommation 2009 | 10 916 938 | 3 818 214 267 | 3 829 131 205 |  |
+| › 02-03 | Reconnaissance des compétences acquises par les personnes | Prévision LFI 2009 |  | 75 200 000 | 75 200 000 | 75 200 000 |
+| + |  | Consommation 2009 |  | 64 920 401 | 64 920 401 |  |
+| › 02-04 | Amélioration de l’accès à la qualification par le développement de l’alternance et de la certification | Prévision LFI 2009 | 5 486 000 | 3 092 601 670 | 3 098 087 670 | 3 098 087 670 |
+| + |  | Consommation 2009 | 10 916 938 | 3 753 293 866 | 3 764 210 804 |  |
+| 03 | Développement de l’emploi | Prévision LFI 2009 | 30 731 728 | 1 564 882 663 | 1 595 614 391 | 1 595 614 391 |
+| + |  | Consommation 2009 | 28 800 022 | 1 977 175 834 | 2 005 975 856 |  |
+| › 03-01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi | Prévision LFI 2009 | 10 731 728 | 1 333 382 663 | 1 344 114 391 | 1 344 114 391 |
+| + |  | Consommation 2009 | 8 800 582 | 1 741 389 098 | 1 750 189 680 |  |
+| › 03-02 | Promotion de l’activité | Prévision LFI 2009 | 20 000 000 | 231 500 000 | 251 500 000 | 251 500 000 |
+| + |  | Consommation 2009 | 19 999 440 | 235 786 736 | 255 786 176 |  |
+| Total des CP prévus en LFI |  |  | 38 235 184 | 5 215 754 730 | 5 253 989 914 | 5 263 189 914 |
+| Ouvertures par voie de FDC et ADP |  |  | \+50 451 935 |  | \+50 451 935 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 466 663 143 |  | \+1 466 663 143 |  |
+| Total des CP ouverts |  |  | 6 771 104 992 |  | 6 771 104 992 |  |
+| Total des CP consommés |  |  | 41 856 600 | 6 555 326 759 | 6 597 183 359 |  |
 <!-- /tableau -->
 
 <!-- p. 98 -->
@@ -3145,36 +3135,31 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p098-t255 pages=98 -->
+<!-- tableau id=p098-t255 pages=98 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Anticipation et accompagnement des conséquences des mutations | 3 000 000 |  | 498 511 018 | 501 511 018 | 549 051 018 |
-| + |  | 2 995 254 |  | 539 149 212 |  | 542 144 466 |
-| › | économiques sur l’emploi |  |  |  |  |  |
-|  | 01-01 Anticipation des mutations et gestion active des ressources humaines |  |  | 66 481 018 | 66 481 018 | 66 481 018 |
-| + |  |  |  | 55 761 653 |  | 55 761 653 |
-|  | 01-02 Implication des branches et des entreprises dans la prévention du | 3 000 000 |  | 432 030 000 | 435 030 000 | 482 570 000 |
-| + |  | 2 995 254 |  | 483 387 559 |  | 486 382 813 |
-|  | licenciement et le reclassement des salariés |  |  |  |  |  |
-| › 02 | Amélioration de l’insertion dans l’emploi par l’adaptation des | 165 160 191 |  | 3 248 522 163 | 3 413 682 354 | 3 413 682 354 |
-| + |  | 159 537 973 | -4 208 | 3 236 912 279 |  | 3 396 446 044 |
-| › | qualifications et la reconnaissance des compétences (libellé modifié) |  |  |  |  |  |
-|  | 02-03 Reconnaissance des compétences acquises par les personnes | 65 000 000 |  | 18 072 800 | 83 072 800 | 83 072 800 |
-| + |  | 67 030 754 |  | 8 206 594 |  | 75 237 348 |
-|  | 02-04 Amélioration de l’accès à la qualification par le développement de | 100 160 191 |  | 3 230 449 363 | 3 330 609 554 | 3 330 609 554 |
-| + |  | 92 507 219 | -4 208 | 3 228 705 685 |  | 3 321 208 696 |
-|  | l’alternance et de la certification |  |  |  |  |  |
-| › 03 | Développement de l’emploi | 34 615 498 |  | 1 305 385 317 | 1 340 000 815 | 1 340 000 815 |
-| + |  | 34 449 087 |  | 1 364 230 360 |  | 1 398 679 447 |
-|  | 03-01 Baisse du coût du travail pour faciliter le développement de territoires et de | 10 615 498 |  | 1 185 096 712 | 1 195 712 210 | 1 195 712 210 |
-| + |  | 12 132 183 |  | 1 256 714 497 |  | 1 268 846 680 |
-|  | secteurs à forts potentiels d’emploi |  |  |  |  |  |
-|  | 03-02 Promotion de l’activité | 24 000 000 |  | 120 288 605 | 144 288 605 | 144 288 605 |
-| + |  | 22 316 904 |  | 107 515 863 |  | 129 832 767 |
-| Total des AE prévues en LFI |  | 202 775 689 |  | 5 052 418 498 | 5 255 194 187 | 5 302 734 187 |
-| Total des AE consommées |  | 196 982 314 | -4 208 | 5 140 291 851 |  | 5 337 269 957 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | Prévision LFI 2008 | 3 000 000 |  | 498 511 018 | 501 511 018 | 549 051 018 |
+| + |  | Consommation 2008 | 2 995 254 |  | 539 149 212 |  | 542 144 466 |
+| › 01-01 | Anticipation des mutations et gestion active des ressources humaines | Prévision LFI 2008 |  |  | 66 481 018 | 66 481 018 | 66 481 018 |
+| + |  | Consommation 2008 |  |  | 55 761 653 |  | 55 761 653 |
+| › 01-02 | Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2008 | 3 000 000 |  | 432 030 000 | 435 030 000 | 482 570 000 |
+| + |  | Consommation 2008 | 2 995 254 |  | 483 387 559 |  | 486 382 813 |
+| 02 | Amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences (libellé modifié) | Prévision LFI 2008 | 165 160 191 |  | 3 248 522 163 | 3 413 682 354 | 3 413 682 354 |
+| + |  | Consommation 2008 | 159 537 973 | -4 208 | 3 236 912 279 |  | 3 396 446 044 |
+| › 02-03 | Reconnaissance des compétences acquises par les personnes | Prévision LFI 2008 | 65 000 000 |  | 18 072 800 | 83 072 800 | 83 072 800 |
+| + |  | Consommation 2008 | 67 030 754 |  | 8 206 594 |  | 75 237 348 |
+| › 02-04 | Amélioration de l’accès à la qualification par le développement de l’alternance et de la certification | Prévision LFI 2008 | 100 160 191 |  | 3 230 449 363 | 3 330 609 554 | 3 330 609 554 |
+| + |  | Consommation 2008 | 92 507 219 | -4 208 | 3 228 705 685 |  | 3 321 208 696 |
+| 03 | Développement de l’emploi | Prévision LFI 2008 | 34 615 498 |  | 1 305 385 317 | 1 340 000 815 | 1 340 000 815 |
+| + |  | Consommation 2008 | 34 449 087 |  | 1 364 230 360 |  | 1 398 679 447 |
+| › 03-01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi | Prévision LFI 2008 | 10 615 498 |  | 1 185 096 712 | 1 195 712 210 | 1 195 712 210 |
+| + |  | Consommation 2008 | 12 132 183 |  | 1 256 714 497 |  | 1 268 846 680 |
+| › 03-02 | Promotion de l’activité | Prévision LFI 2008 | 24 000 000 |  | 120 288 605 | 144 288 605 | 144 288 605 |
+| + |  | Consommation 2008 | 22 316 904 |  | 107 515 863 |  | 129 832 767 |
+| Total des AE prévues en LFI |  |  | 202 775 689 |  | 5 052 418 498 | 5 255 194 187 | 5 302 734 187 |
+| Total des AE consommées |  |  | 196 982 314 | -4 208 | 5 140 291 851 |  | 5 337 269 957 |
 <!-- /tableau -->
 
 <!-- p. 99 -->
@@ -3182,36 +3167,31 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p099-t254 pages=99 -->
+<!-- tableau id=p099-t254 pages=99 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Anticipation et accompagnement des conséquences des mutations | 3 000 000 |  | 507 261 018 | 510 261 018 | 557 801 018 |
-| + |  | 2 993 264 |  | 542 248 247 |  | 545 241 511 |
-| › | économiques sur l’emploi |  |  |  |  |  |
-|  | 01-01 Anticipation des mutations et gestion active des ressources humaines |  |  | 66 731 018 | 66 731 018 | 66 731 018 |
-| + |  |  |  | 53 418 909 |  | 53 418 909 |
-|  | 01-02 Implication des branches et des entreprises dans la prévention du | 3 000 000 |  | 440 530 000 | 443 530 000 | 491 070 000 |
-| + |  | 2 993 264 |  | 488 829 338 |  | 491 822 602 |
-|  | licenciement et le reclassement des salariés |  |  |  |  |  |
-| › 02 | Amélioration de l’insertion dans l’emploi par l’adaptation des | 177 160 191 |  | 3 248 522 163 | 3 425 682 354 | 3 425 682 354 |
-| + |  | 168 941 810 | 360 | 3 234 853 740 |  | 3 403 795 910 |
-| › | qualifications et la reconnaissance des compétences (libellé modifié) |  |  |  |  |  |
-|  | 02-03 Reconnaissance des compétences acquises par les personnes | 65 000 000 |  | 18 072 800 | 83 072 800 | 83 072 800 |
-| + |  | 67 030 754 |  | 7 938 399 |  | 74 969 153 |
-|  | 02-04 Amélioration de l’accès à la qualification par le développement de | 112 160 191 |  | 3 230 449 363 | 3 342 609 554 | 3 342 609 554 |
-| + |  | 101 911 056 | 360 | 3 226 915 341 |  | 3 328 826 757 |
-|  | l’alternance et de la certification |  |  |  |  |  |
-| › 03 | Développement de l’emploi | 34 615 498 |  | 1 305 635 317 | 1 340 250 815 | 1 340 250 815 |
-| + |  | 35 576 648 |  | 1 363 865 593 |  | 1 399 442 241 |
-|  | 03-01 Baisse du coût du travail pour faciliter le développement de territoires et de | 10 615 498 |  | 1 185 096 712 | 1 195 712 210 | 1 195 712 210 |
-| + |  | 12 047 183 |  | 1 256 714 497 |  | 1 268 761 680 |
-|  | secteurs à forts potentiels d’emploi |  |  |  |  |  |
-|  | 03-02 Promotion de l’activité | 24 000 000 |  | 120 538 605 | 144 538 605 | 144 538 605 |
-| + |  | 23 529 465 |  | 107 151 096 |  | 130 680 561 |
-| Total des CP prévus en LFI |  | 214 775 689 |  | 5 061 418 498 | 5 276 194 187 | 5 323 734 187 |
-| Total des CP consommés |  | 207 511 722 | 360 | 5 140 967 580 |  | 5 348 479 662 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | Prévision LFI 2008 | 3 000 000 |  | 507 261 018 | 510 261 018 | 557 801 018 |
+| + |  | Consommation 2008 | 2 993 264 |  | 542 248 247 |  | 545 241 511 |
+| › 01-01 | Anticipation des mutations et gestion active des ressources humaines | Prévision LFI 2008 |  |  | 66 731 018 | 66 731 018 | 66 731 018 |
+| + |  | Consommation 2008 |  |  | 53 418 909 |  | 53 418 909 |
+| › 01-02 | Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2008 | 3 000 000 |  | 440 530 000 | 443 530 000 | 491 070 000 |
+| + |  | Consommation 2008 | 2 993 264 |  | 488 829 338 |  | 491 822 602 |
+| 02 | Amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences (libellé modifié) | Prévision LFI 2008 | 177 160 191 |  | 3 248 522 163 | 3 425 682 354 | 3 425 682 354 |
+| + |  | Consommation 2008 | 168 941 810 | 360 | 3 234 853 740 |  | 3 403 795 910 |
+| › 02-03 | Reconnaissance des compétences acquises par les personnes | Prévision LFI 2008 | 65 000 000 |  | 18 072 800 | 83 072 800 | 83 072 800 |
+| + |  | Consommation 2008 | 67 030 754 |  | 7 938 399 |  | 74 969 153 |
+| › 02-04 | Amélioration de l’accès à la qualification par le développement de l’alternance et de la certification | Prévision LFI 2008 | 112 160 191 |  | 3 230 449 363 | 3 342 609 554 | 3 342 609 554 |
+| + |  | Consommation 2008 | 101 911 056 | 360 | 3 226 915 341 |  | 3 328 826 757 |
+| 03 | Développement de l’emploi | Prévision LFI 2008 | 34 615 498 |  | 1 305 635 317 | 1 340 250 815 | 1 340 250 815 |
+| + |  | Consommation 2008 | 35 576 648 |  | 1 363 865 593 |  | 1 399 442 241 |
+| › 03-01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi | Prévision LFI 2008 | 10 615 498 |  | 1 185 096 712 | 1 195 712 210 | 1 195 712 210 |
+| + |  | Consommation 2008 | 12 047 183 |  | 1 256 714 497 |  | 1 268 761 680 |
+| › 03-02 | Promotion de l’activité | Prévision LFI 2008 | 24 000 000 |  | 120 538 605 | 144 538 605 | 144 538 605 |
+| + |  | Consommation 2008 | 23 529 465 |  | 107 151 096 |  | 130 680 561 |
+| Total des CP prévus en LFI |  |  | 214 775 689 |  | 5 061 418 498 | 5 276 194 187 | 5 323 734 187 |
+| Total des CP consommés |  |  | 207 511 722 | 360 | 5 140 967 580 |  | 5 348 479 662 |
 <!-- /tableau -->
 
 <!-- p. 100 -->
@@ -4015,40 +3995,34 @@ A compter du 1er janvier 2009, le Nouvel accompagnement pour la création et la 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p125-t221 pages=125 -->
+<!-- tableau id=p125-t221 pages=125 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Anticipation et accompagnement des |  | 476 887 853 | 486 087 853 |  | 485 087 853 | 494 287 853 |
-| + |  |  | 809 763 923 | 809 763 923 |  | 762 076 298 | 762 076 298 |
-| › | conséquences des mutations économiques sur l’emploi |  |  |  |  |  |  |
-|  | 01-01 Anticipation des mutations et gestion active des ressources |  | 61 800 000 | 61 800 000 |  | 61 800 000 | 61 800 000 |
-| + |  |  | 87 055 075 | 87 055 075 |  | 70 731 670 | 70 731 670 |
-|  | humaines |  |  |  |  |  |  |
-|  | 01-02 Implication des branches et des entreprises dans la prévention du |  | 415 087 853 | 424 287 853 |  | 423 287 853 | 432 487 853 |
-| + |  |  | 722 708 848 | 722 708 848 |  | 691 344 628 | 691 344 628 |
-|  | licenciement et le reclassement des salariés |  |  |  |  |  |  |
-| › 02 | Amélioration de l’insertion dans l’emploi par l’adaptation des |  | 3 173 287 670 | 3 173 287 670 |  | 3 173 287 670 | 3 173 287 670 |
-| + |  |  | 3 815 508 687 | 3 815 508 687 |  | 3 829 131 205 | 3 829 131 205 |
-| › | qualifications et la reconnaissance des compétences (libellé modifié) |  |  |  |  |  |  |
-|  | 02-03 Reconnaissance des compétences acquises par les personnes |  | 75 200 000 | 75 200 000 |  | 75 200 000 | 75 200 000 |
-| + |  |  | 64 984 408 | 64 984 408 |  | 64 920 401 | 64 920 401 |
-|  | 02-04 Amélioration de l’accès à la qualification par le développement |  | 3 098 087 670 | 3 098 087 670 |  | 3 098 087 670 | 3 098 087 670 |
-| + |  |  | 3 750 524 279 | 3 750 524 279 |  | 3 764 210 804 | 3 764 210 804 |
-|  | de l’alternance et de la certification |  |  |  |  |  |  |
-| › 03 | Développement de l’emploi |  | 1 595 614 391 | 1 595 614 391 |  | 1 595 614 391 | 1 595 614 391 |
-| + |  |  | 2 003 399 487 | 2 003 399 487 |  | 2 005 975 856 | 2 005 975 856 |
-|  | 03-01 Baisse du coût du travail pour faciliter le développement de |  | 1 344 114 391 | 1 344 114 391 |  | 1 344 114 391 | 1 344 114 391 |
-| + |  |  | 1 750 289 680 | 1 750 289 680 |  | 1 750 189 680 | 1 750 189 680 |
-|  | territoires et de secteurs à forts potentiels d’emploi |  |  |  |  |  |  |
-|  | 03-02 Promotion de l’activité |  | 251 500 000 | 251 500 000 |  | 251 500 000 | 251 500 000 |
-| + |  |  | 253 109 807 | 253 109 807 |  | 255 786 176 | 255 786 176 |
-| Total des crédits prévus en LFI |  |  | 5 245 789 914 | 5 254 989 914 |  | 5 253 989 914 | 5 263 189 914 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+1 509 599 649 | \+1 509 599 649 | 0 | \+1 517 115 078 | \+1 517 115 078 |
-| Total des crédits ouverts |  | 0 | 6 755 389 563 | 6 755 389 563 | 0 | 6 771 104 992 | 6 771 104 992 |
-| Total des crédits consommés |  |  | 6 628 672 097 | 6 628 672 097 |  | 6 597 183 359 | 6 597 183 359 |
-| Crédits consommés - crédits ouverts |  | 0 | -126 717 466 | -126 717 466 | 0 | -173 921 633 | -173 921 633 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | Prévision LFI |  | 476 887 853 | 486 087 853 |  | 485 087 853 | 494 287 853 |
+| + |  | Consommation |  | 809 763 923 | 809 763 923 |  | 762 076 298 | 762 076 298 |
+| › 01-01 | Anticipation des mutations et gestion active des ressources humaines | Prévision LFI |  | 61 800 000 | 61 800 000 |  | 61 800 000 | 61 800 000 |
+| + |  | Consommation |  | 87 055 075 | 87 055 075 |  | 70 731 670 | 70 731 670 |
+| › 01-02 | Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI |  | 415 087 853 | 424 287 853 |  | 423 287 853 | 432 487 853 |
+| + |  | Consommation |  | 722 708 848 | 722 708 848 |  | 691 344 628 | 691 344 628 |
+| 02 | Amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences (libellé modifié) | Prévision LFI |  | 3 173 287 670 | 3 173 287 670 |  | 3 173 287 670 | 3 173 287 670 |
+| + |  | Consommation |  | 3 815 508 687 | 3 815 508 687 |  | 3 829 131 205 | 3 829 131 205 |
+| › 02-03 | Reconnaissance des compétences acquises par les personnes | Prévision LFI |  | 75 200 000 | 75 200 000 |  | 75 200 000 | 75 200 000 |
+| + |  | Consommation |  | 64 984 408 | 64 984 408 |  | 64 920 401 | 64 920 401 |
+| › 02-04 | Amélioration de l’accès à la qualification par le développement de l’alternance et de la certification | Prévision LFI |  | 3 098 087 670 | 3 098 087 670 |  | 3 098 087 670 | 3 098 087 670 |
+| + |  | Consommation |  | 3 750 524 279 | 3 750 524 279 |  | 3 764 210 804 | 3 764 210 804 |
+| 03 | Développement de l’emploi | Prévision LFI |  | 1 595 614 391 | 1 595 614 391 |  | 1 595 614 391 | 1 595 614 391 |
+| + |  | Consommation |  | 2 003 399 487 | 2 003 399 487 |  | 2 005 975 856 | 2 005 975 856 |
+| › 03-01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi | Prévision LFI |  | 1 344 114 391 | 1 344 114 391 |  | 1 344 114 391 | 1 344 114 391 |
+| + |  | Consommation |  | 1 750 289 680 | 1 750 289 680 |  | 1 750 189 680 | 1 750 189 680 |
+| › 03-02 | Promotion de l’activité | Prévision LFI |  | 251 500 000 | 251 500 000 |  | 251 500 000 | 251 500 000 |
+| + |  | Consommation |  | 253 109 807 | 253 109 807 |  | 255 786 176 | 255 786 176 |
+| Total des crédits prévus en LFI |  |  |  | 5 245 789 914 | 5 254 989 914 |  | 5 253 989 914 | 5 263 189 914 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+1 509 599 649 | \+1 509 599 649 | 0 | \+1 517 115 078 | \+1 517 115 078 |
+| Total des crédits ouverts |  |  | 0 | 6 755 389 563 | 6 755 389 563 | 0 | 6 771 104 992 | 6 771 104 992 |
+| Total des crédits consommés |  |  |  | 6 628 672 097 | 6 628 672 097 |  | 6 597 183 359 | 6 597 183 359 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -126 717 466 | -126 717 466 | 0 | -173 921 633 | -173 921 633 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI PARTICIPATION À LA MISE EN ŒUVRE DU PLAN DE RELANCE DE L’ÉCONOMIE

@@ -3626,23 +3626,23 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p093-t382 pages=93 -->
+<!-- tableau id=p093-t382 pages=93 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Grande Chancellerie de la Légion d'Honneur | 0 | 340 | 0 | 0 | 0 | 0 |
-| + | 5 | 405 | 0 | 0 | 0 | 0 |
-| + | 5 | 340 | 0 | 0 | 0 | 0 |
-| IHEDN - Institut des hautes études de | 0 | 88 | 0 | 0 | 0 | 0 |
-| › Défense nationale | 12 | 83 | 0 | 0 | 0 | 0 |
-| + | 11 | 81 | 0 | 0 | 0 | 0 |
-| OFDT - Observatoire Français des Drogues et des Toxicomanies | 0 | 26 | 3 | 0 | 0 | 0 |
-| + | 0 | 28 | 1 | 0 | 0 | 0 |
-| + | 0 | 27 | 5 | 0 | 0 | 0 |
-| Total | 0 | 454 | 3 | 0 | 0 | 0 |
-| + | 17 | 516 | 1 | 0 | 0 | 0 |
-| + | 16 | 448 | 5 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Grande Chancellerie de la Légion d'Honneur | Réalisation 2020 | 0 | 340 | 0 | 0 | 0 | 0 |
+| + | Prévision 2021 | 5 | 405 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 5 | 340 | 0 | 0 | 0 | 0 |
+| IHEDN - Institut des hautes études de Défense nationale | Réalisation 2020 | 0 | 88 | 0 | 0 | 0 | 0 |
+| + | Prévision 2021 | 12 | 83 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 11 | 81 | 0 | 0 | 0 | 0 |
+| OFDT - Observatoire Français des Drogues et des Toxicomanies | Réalisation 2020 | 0 | 26 | 3 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 28 | 1 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 27 | 5 | 0 | 0 | 0 |
+| Total | Réalisation 2020 | 0 | 454 | 3 | 0 | 0 | 0 |
+| + | Prévision 2021 | 17 | 516 | 1 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 16 | 448 | 5 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->

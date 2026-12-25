@@ -2341,40 +2341,38 @@ S’agissant de l’assiduité aux réunions (indicateur 2.2), les conseillers o
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p066-t254 pages=66 -->
+<!-- tableau id=p066-t254 pages=66 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Représentation des activités économiques et sociales | 23 640 268 | 1 944 875 |  | 47 500 | 25 632 643 | 25 632 643 |
-| 02 | Fonctionnement de l’institution | 5 759 913 | 3 000 000 | 1 050 000 |  | 9 809 913 | 10 409 913 |
-| + |  |  | 6 462 375 |  |  | 6 462 375 |  |
-| 03 | Communication et international | 1 611 019 | 420 000 |  |  | 2 031 019 | 2 531 019 |
-| + |  | 32 526 228 |  |  |  | 32 526 228 |  |
-| Total des AE prévues en LFI |  | 31 011 200 | 5 364 875 | 1 050 000 | 47 500 | 37 473 575 | 38 573 575 |
-| Ouvertures par voie de FDC et ADP |  | \+1 526 028 | 0 |  |  | \+1 526 028 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |  |
-| Total des AE ouvertes |  | 32 537 228 | 6 462 375 |  |  | 38 999 603 |  |
-| Total des AE consommées |  | 32 526 228 | 6 462 375 |  |  | 38 988 603 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Représentation des activités économiques et sociales | Prévision LFI 2012 | 23 640 268 | 1 944 875 |  | 47 500 | 25 632 643 | 25 632 643 |
+| 02 | Fonctionnement de l’institution | Prévision LFI 2012 | 5 759 913 | 3 000 000 | 1 050 000 |  | 9 809 913 | 10 409 913 |
+| + |  | Consommation 2012 |  | 6 462 375 |  |  | 6 462 375 |  |
+| 03 | Communication et international | Prévision LFI 2012 | 1 611 019 | 420 000 |  |  | 2 031 019 | 2 531 019 |
+| + |  | Consommation 2012 | 32 526 228 |  |  |  | 32 526 228 |  |
+| Total des AE prévues en LFI |  |  | 31 011 200 | 5 364 875 | 1 050 000 | 47 500 | 37 473 575 | 38 573 575 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  | Prévision LFI 2012 | \+1 526 028 | 0 |  |  | \+1 526 028 |  |
+| Total des AE ouvertes |  | Prévision LFI 2012 | 32 537 228 | 6 462 375 |  |  | 38 999 603 |  |
+| Total des AE consommées |  |  | 32 526 228 | 6 462 375 |  |  | 38 988 603 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p066-t479 pages=66 -->
+<!-- tableau id=p066-t479 pages=66 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Représentation des activités économiques et sociales | 23 640 268 | 1 944 875 |  | 47 500 | 25 632 643 | 25 632 643 |
-| 02 | Fonctionnement de l’institution | 5 759 913 | 3 000 000 | 1 050 000 |  | 9 809 913 | 10 409 913 |
-| + |  |  | 6 462 375 |  |  | 6 462 375 |  |
-| 03 | Communication et international | 1 611 019 | 420 000 |  |  | 2 031 019 | 2 531 019 |
-| + |  | 32 526 228 |  |  |  | 32 526 228 |  |
-| Total des CP prévus en LFI |  | 31 011 200 | 5 364 875 | 1 050 000 | 47 500 | 37 473 575 | 38 573 575 |
-| Ouvertures par voie de FDC et ADP |  | \+1 526 028 | 0 |  |  | \+1 526 028 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |  |
-| Total des CP ouverts |  | 32 537 228 | 6 462 375 |  |  | 38 999 603 |  |
-| Total des CP consommés |  | 32 526 228 | 6 462 375 |  |  | 38 988 603 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Représentation des activités économiques et sociales | Prévision LFI 2012 | 23 640 268 | 1 944 875 |  | 47 500 | 25 632 643 | 25 632 643 |
+| 02 | Fonctionnement de l’institution | Prévision LFI 2012 | 5 759 913 | 3 000 000 | 1 050 000 |  | 9 809 913 | 10 409 913 |
+| + |  | Consommation 2012 |  | 6 462 375 |  |  | 6 462 375 |  |
+| 03 | Communication et international | Prévision LFI 2012 | 1 611 019 | 420 000 |  |  | 2 031 019 | 2 531 019 |
+| + |  | Consommation 2012 | 32 526 228 |  |  |  | 32 526 228 |  |
+| Total des CP prévus en LFI |  |  | 31 011 200 | 5 364 875 | 1 050 000 | 47 500 | 37 473 575 | 38 573 575 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  | Prévision LFI 2012 | \+1 526 028 | 0 |  |  | \+1 526 028 |  |
+| Total des CP ouverts |  | Prévision LFI 2012 | 32 537 228 | 6 462 375 |  |  | 38 999 603 |  |
+| Total des CP consommés |  |  | 32 526 228 | 6 462 375 |  |  | 38 988 603 |  |
 <!-- /tableau -->
 
 <!-- p. 67 -->

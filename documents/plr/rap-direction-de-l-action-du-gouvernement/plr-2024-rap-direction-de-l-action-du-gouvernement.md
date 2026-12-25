@@ -3635,26 +3635,26 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p098-t642 pages=98-99 -->
+<!-- tableau id=p098-t642 pages=98-99 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Grande Chancellerie de la Légion d'Honneur | 4 | 343 | 0 | 0 | 0 | 0 |
-| + | 5 | 363 | 0 | 0 | 0 | 0 |
-| + | 4 | 340 | 0 | 0 | 0 | 0 |
-| IHEDN - Institut des hautes études de | 12 | 70 | 2 | 0 | 2 | 0 |
-| › Défense nationale | 14 | 71 | 4 | 0 | 4 | 0 |
-| + | 12 | 69 | 4 | 0 | 4 | 0 |
-| OFDT - Observatoire Français des Drogues et des Tendances addictives | 0 | 25 | 4 | 0 | 0 | 0 |
-| + | 0 | 30 | 0 | 0 | 0 | 7 |
-| + | 0 | 27 | 3 | 0 | 0 | 0 |
-| INSP - Institut national du service public | 0 | 443 | 9 | 2 | 4 | 0 |
-| + | 0 | 455 | 15 | 5 | 3 | 0 |
-| + | 0 | 455 | 13 | 3 | 7 | 0 |
-| Total | 16 | 881 | 15 | 2 | 6 | 0 |
-| + | 19 | 919 | 19 | 5 | 7 | 7 |
-| + | 16 | 891 | 20 | 3 | 11 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Grande Chancellerie de la Légion d'Honneur | Réalisation 2023 | 4 | 343 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 5 | 363 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 4 | 340 | 0 | 0 | 0 | 0 |
+| IHEDN - Institut des hautes études de Défense nationale | Réalisation 2023 | 12 | 70 | 2 | 0 | 2 | 0 |
+| + | Prévision 2024 | 14 | 71 | 4 | 0 | 4 | 0 |
+| + | Réalisation 2024 | 12 | 69 | 4 | 0 | 4 | 0 |
+| OFDT - Observatoire Français des Drogues et des Tendances addictives | Réalisation 2023 | 0 | 25 | 4 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 30 | 0 | 0 | 0 | 7 |
+| + | Réalisation 2024 | 0 | 27 | 3 | 0 | 0 | 0 |
+| INSP - Institut national du service public | Réalisation 2023 | 0 | 443 | 9 | 2 | 4 | 0 |
+| + | Prévision 2024 | 0 | 455 | 15 | 5 | 3 | 0 |
+| + | Réalisation 2024 | 0 | 455 | 13 | 3 | 7 | 0 |
+| Total | Réalisation 2023 | 16 | 881 | 15 | 2 | 6 | 0 |
+| + | Prévision 2024 | 19 | 919 | 19 | 5 | 7 | 7 |
+| + | Réalisation 2024 | 16 | 891 | 20 | 3 | 11 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->

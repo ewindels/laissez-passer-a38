@@ -2528,32 +2528,32 @@ Le versement de 71 568 € en faveur du CNRS a été effectué dans le cadre d�
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p082-t360 pages=82 -->
+<!-- tableau id=p082-t360 pages=82 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| BnF - Bibliothèque nationale de France | 0 | 2 115 | 13 | 0 | 7 | 0 |
-| + | 0 | 2 212 | 3 | 0 | 3 | 0 |
-| + | 0 | 2 131 | 15 | 0 | 0 | 0 |
-| BPI - Bibliothèque publique d'information | 198 | 54 | 4 | 0 | 0 | 0 |
-| + | 206 | 60 | 1 | 0 | 1 | 0 |
-| + | 196 | 54 | 5 | 0 | 1 | 0 |
-| CNM - Centre national de la musique | 0 | 108 | 9 | 0 | 9 | 0 |
-| + | 0 | 121 | 2 | 0 | 2 | 0 |
-| + | 0 | 119 | 10 | 0 | 10 | 0 |
-| CNL - Centre national du livre | 2 | 63 | 2 | 0 | 2 | 0 |
-| + | 2 | 63 | 0 | 0 | 0 | 0 |
-| + | 2 | 63 | 3 | 0 | 3 | 1 |
-| CNC - Centre national du cinéma et de l'image animée | 0 | 459 | 15 | 7 | 8 | 0 |
-| + | 0 | 460 | 7 | 0 | 7 | 0 |
-| + | 0 | 460 | 12 | 0 | 6 | 0 |
-| Cinémathèque française | 0 | 203 | 3 | 0 | 0 | 0 |
-| + | 0 | 213 | 0 | 0 | 0 | 0 |
-| + | 0 | 206 | 4 | 0 | 4 | 0 |
-| Total | 200 | 3 002 | 46 | 7 | 26 | 0 |
-| + | 208 | 3 129 | 13 | 0 | 13 | 0 |
-| + | 198 | 3 033 | 49 | 0 | 24 | 1 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BnF - Bibliothèque nationale de France | Réalisation 2023 | 0 | 2 115 | 13 | 0 | 7 | 0 |
+| + | Prévision 2024 | 0 | 2 212 | 3 | 0 | 3 | 0 |
+| + | Réalisation 2024 | 0 | 2 131 | 15 | 0 | 0 | 0 |
+| BPI - Bibliothèque publique d'information | Réalisation 2023 | 198 | 54 | 4 | 0 | 0 | 0 |
+| + | Prévision 2024 | 206 | 60 | 1 | 0 | 1 | 0 |
+| + | Réalisation 2024 | 196 | 54 | 5 | 0 | 1 | 0 |
+| CNM - Centre national de la musique | Réalisation 2023 | 0 | 108 | 9 | 0 | 9 | 0 |
+| + | Prévision 2024 | 0 | 121 | 2 | 0 | 2 | 0 |
+| + | Réalisation 2024 | 0 | 119 | 10 | 0 | 10 | 0 |
+| CNL - Centre national du livre | Réalisation 2023 | 2 | 63 | 2 | 0 | 2 | 0 |
+| + | Prévision 2024 | 2 | 63 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 2 | 63 | 3 | 0 | 3 | 1 |
+| CNC - Centre national du cinéma et de l'image animée | Réalisation 2023 | 0 | 459 | 15 | 7 | 8 | 0 |
+| + | Prévision 2024 | 0 | 460 | 7 | 0 | 7 | 0 |
+| + | Réalisation 2024 | 0 | 460 | 12 | 0 | 6 | 0 |
+| Cinémathèque française | Réalisation 2023 | 0 | 203 | 3 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 213 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 206 | 4 | 0 | 4 | 0 |
+| Total | Réalisation 2023 | 200 | 3 002 | 46 | 7 | 26 | 0 |
+| + | Prévision 2024 | 208 | 3 129 | 13 | 0 | 13 | 0 |
+| + | Réalisation 2024 | 198 | 3 033 | 49 | 0 | 24 | 1 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->

@@ -8492,25 +8492,25 @@ Ce résultat génère une insuffisance d’autofinancement de 1,839 M€. Les in
 
 Avertissement
 
-<!-- tableau id=p231-t546 pages=231 unite="(en milliers d’euros)" -->
+<!-- tableau id=p231-t546 pages=231 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Etudes et expertise | 3 881 | 3 433 | 0 | 0 | 7 314 |
-| + | 4 847 | 4 048 | 0 | 0 | 8 895 |
-| Interventions sur les milieux naturels et patrimoines culturels | 615 | 906 |  |  | 1 521 |
-| + | 387 | 852 | 0 | 0 | 1 239 |
-| Recueil et traitement de données | 1 587 | 2 522 | 0 | 0 | 4 109 |
-| + | 1 464 | 2 566 | 0 | 0 | 4 030 |
-| Sensibilisation et animation | 2 270 | 1 772 | 0 | 0 | 4 042 |
-| + | 2 611 | 2 541 | 0 | 0 | 5 152 |
-| Soutien-management | 2 311 | 2 135 | 0 | 1 000 | 5 446 |
-| + | 2 447 | 1 438 | 0 | 1 310 | 5 195 |
-| surveillance et police | 1 136 | 502 | 0 | 0 | 1 638 |
-| + | 160 | 452 |  |  | 612 |
-| Total des crédits prévus | 11 800 | 11 270 | 0 | 1 000 | 24 070 |
-| Total des crédits consommés | 11 916 | 11 897 | 0 | 1 310 | 25 123 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Etudes et expertise | Prévision 2015 | 3 881 | 3 433 | 0 | 0 | 7 314 |
+| + | Consommation 2015 | 4 847 | 4 048 | 0 | 0 | 8 895 |
+| Interventions sur les milieux naturels et patrimoines culturels | Prévision 2015 | 615 | 906 |  |  | 1 521 |
+| + | Consommation 2015 | 387 | 852 | 0 | 0 | 1 239 |
+| Recueil et traitement de données | Prévision 2015 | 1 587 | 2 522 | 0 | 0 | 4 109 |
+| + | Consommation 2015 | 1 464 | 2 566 | 0 | 0 | 4 030 |
+| Sensibilisation et animation | Prévision 2015 | 2 270 | 1 772 | 0 | 0 | 4 042 |
+| + | Consommation 2015 | 2 611 | 2 541 | 0 | 0 | 5 152 |
+| Soutien-management | Prévision 2015 | 2 311 | 2 135 | 0 | 1 000 | 5 446 |
+| + | Consommation 2015 | 2 447 | 1 438 | 0 | 1 310 | 5 195 |
+| surveillance et police | Prévision 2015 | 1 136 | 502 | 0 | 0 | 1 638 |
+| + | Consommation 2015 | 160 | 452 |  |  | 612 |
+| Total des crédits prévus |  | 11 800 | 11 270 | 0 | 1 000 | 24 070 |
+| Total des crédits consommés |  | 11 916 | 11 897 | 0 | 1 310 | 25 123 |
 <!-- /tableau -->
 
 La répartition des dépenses entre les différents domaines d’activités montre la prédominance des domaines d’activité « études et expertises », « recueil et traitement de données », « sensibilisation et animation » et « soutien management » dans les dépenses de l’Agence.
@@ -9332,21 +9332,21 @@ Concernant les produits non décaissables, les reprises sur amortissements et pr
 
 Avertissement
 
-<!-- tableau id=p254-t292 pages=254 unite="(en milliers d’euros)" -->
+<!-- tableau id=p254-t292 pages=254 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Améliorer la connaissance pour une expertise solide en matière de faune sauvage | 14 147 | 2 787 | 0 | 818 | 17 752 |
-| + | 13 045 | 2 703 | 0 | 718 | 16 466 |
-| Conforter la chasse comme élément essentiel de gestion durable de la nature et des terroires | 27 708 | 6 032 | 0 | 1 383 | 35 123 |
-| + | 29 928 | 6 050 | 0 | 1 557 | 37 535 |
-| Contribuer à la sauvegarde de la biodiversité | 39 519 | 6 793 | 0 | 2 124 | 48 436 |
-| + | 37 743 | 5 776 | 0 | 1 916 | 45 435 |
-| poursuivre la construction d'un service public de l'écologie et du développement durable moderne et efficace | 11 678 | 3 418 | 0 | 485 | 15 581 |
-| + | 11 001 | 2 845 | 0 | 461 | 14 307 |
-| Total des crédits prévus | 93 052 | 19 030 | 0 | 4 810 | 116 892 |
-| Total des crédits consommés | 91 717 | 17 374 | 0 | 4 652 | 113 743 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Améliorer la connaissance pour une expertise solide en matière de faune sauvage | Prévision 2015 | 14 147 | 2 787 | 0 | 818 | 17 752 |
+| + | Consommation 2015 | 13 045 | 2 703 | 0 | 718 | 16 466 |
+| Conforter la chasse comme élément essentiel de gestion durable de la nature et des terroires | Prévision 2015 | 27 708 | 6 032 | 0 | 1 383 | 35 123 |
+| + | Consommation 2015 | 29 928 | 6 050 | 0 | 1 557 | 37 535 |
+| Contribuer à la sauvegarde de la biodiversité | Prévision 2015 | 39 519 | 6 793 | 0 | 2 124 | 48 436 |
+| + | Consommation 2015 | 37 743 | 5 776 | 0 | 1 916 | 45 435 |
+| poursuivre la construction d'un service public de l'écologie et du développement durable moderne et efficace | Prévision 2015 | 11 678 | 3 418 | 0 | 485 | 15 581 |
+| + | Consommation 2015 | 11 001 | 2 845 | 0 | 461 | 14 307 |
+| Total des crédits prévus |  | 93 052 | 19 030 | 0 | 4 810 | 116 892 |
+| Total des crédits consommés |  | 91 717 | 17 374 | 0 | 4 652 | 113 743 |
 <!-- /tableau -->
 
 Le tableau des dépenses par destination prend en compte l’ensemble des dépenses décaissables (personnel, fonctionnement, investissement) de l’exercice 2015. Les charges non réparties dans la comptabilité analytique sont les suivantes :
@@ -15657,23 +15657,23 @@ L’Agence a enregistré en 2015 une insuffisance d’autofinancement de 31,46 M
 
 Avertissement
 
-<!-- tableau id=p421-t450 pages=421 unite="(en milliers d’euros)" -->
+<!-- tableau id=p421-t450 pages=421 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| autres prestations | 96 | 22 | 3 764 | 0 | 3 882 |
-| + | 132 | 26 | 4 899 | 0 | 5 057 |
-| avantages en nature (logement et chauffage) | 9 114 | 2 057 | 358 280 | 0 | 369 451 |
-| + | 8 588 | 1 718 | 344 447 | 0 | 354 753 |
-| gestion des actifs | 434 | 98 | 17 062 | 0 | 17 594 |
-| + | 390 | 78 | 14 642 | 0 | 15 110 |
-| investissement non ventilable | 0 | 0 | 0 | 1 400 | 1 400 |
-| + | 0 | 0 | 0 | 1 235 | 1 235 |
-| prestations de pré-retraite | 2 185 | 493 | 85 882 | 0 | 88 560 |
-| + | 2 094 | 419 | 80 008 | 0 | 82 521 |
-| Total des crédits prévus | 11 829 | 2 670 | 464 988 | 1 400 | 480 887 |
-| Total des crédits consommés | 11 204 | 2 241 | 443 996 | 1 235 | 458 676 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| autres prestations | Prévision 2015 | 96 | 22 | 3 764 | 0 | 3 882 |
+| + | Consommation 2015 | 132 | 26 | 4 899 | 0 | 5 057 |
+| avantages en nature (logement et chauffage) | Prévision 2015 | 9 114 | 2 057 | 358 280 | 0 | 369 451 |
+| + | Consommation 2015 | 8 588 | 1 718 | 344 447 | 0 | 354 753 |
+| gestion des actifs | Prévision 2015 | 434 | 98 | 17 062 | 0 | 17 594 |
+| + | Consommation 2015 | 390 | 78 | 14 642 | 0 | 15 110 |
+| investissement non ventilable | Prévision 2015 | 0 | 0 | 0 | 1 400 | 1 400 |
+| + | Consommation 2015 | 0 | 0 | 0 | 1 235 | 1 235 |
+| prestations de pré-retraite | Prévision 2015 | 2 185 | 493 | 85 882 | 0 | 88 560 |
+| + | Consommation 2015 | 2 094 | 419 | 80 008 | 0 | 82 521 |
+| Total des crédits prévus |  | 11 829 | 2 670 | 464 988 | 1 400 | 480 887 |
+| Total des crédits consommés |  | 11 204 | 2 241 | 443 996 | 1 235 | 458 676 |
 <!-- /tableau -->
 
 1) L’écart entre les prévisions et l’exécution sur le budget d’intervention est la conséquence d’une diminution globalement plus rapide du nombre de bénéficiaires et d’une valeur plus faible du coût moyen des prestations servies. Ainsi, le gel de la revalorisation des retraites et retraites complémentaires a pesé sur l’évolution de certaines prestations.

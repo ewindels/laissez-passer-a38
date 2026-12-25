@@ -6925,44 +6925,40 @@ On observe pour 2013 une légère diminution du coût moyen par hectare de l’�
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p191-t255 pages=191 -->
+<!-- tableau id=p191-t255 pages=191 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| › 01 | Sites, paysages, publicité (libellé modifié) | 5 350 000 | 0 | 5 800 775 |  | 11 150 775 | 11 150 775 |
-| + |  | 23 533 099 | 52 376 | 42 962 179 | 0 |  | 66 547 654 |
-| ›› 02 | logistique, formation et contentieux (libellé modifié) | -3 928 |  |  |  |  | -3 928 |
-| ›› 07 | Gestion des milieux et biodiversité | 190 045 023 | 1 776 000 | 90 322 253 |  | 282 143 276 | 286 143 276 |
-| + |  | 153 940 122 | 604 823 | 79 748 352 | 8 585 669 |  | 242 879 228 |
-| ›› 08 | Fonds d’investissement pour la |  |  |  |  |  |  |
-| › | biodiversité et la restauration écologique | 835 107 |  | 14 863 842 | 160 000 |  | 15 858 949 |
-| Total des AE prévues en LFI |  | 195 395 023 | 1 776 000 | 96 123 028 |  | 293 294 051 | 297 294 051 |
-| Total des AE consommées |  | 178 304 400 | 657 199 | 137 574 373 | 8 745 669 |  | 325 281 903 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Sites, paysages, publicité (libellé modifié) | Prévision LFI 2012 | 5 350 000 | 0 | 5 800 775 |  | 11 150 775 | 11 150 775 |
+| + |  | Consommation 2012 | 23 533 099 | 52 376 | 42 962 179 | 0 |  | 66 547 654 |
+| 02 | logistique, formation et contentieux (libellé modifié) | Consommation 2012 | -3 928 |  |  |  |  | -3 928 |
+| 07 | Gestion des milieux et biodiversité | Prévision LFI 2012 | 190 045 023 | 1 776 000 | 90 322 253 |  | 282 143 276 | 286 143 276 |
+| + |  | Consommation 2012 | 153 940 122 | 604 823 | 79 748 352 | 8 585 669 |  | 242 879 228 |
+| 08 | Fonds d’investissement pour la biodiversité et la restauration écologique |  |  |  |  |  |  |  |
+| + |  | Consommation 2012 | 835 107 |  | 14 863 842 | 160 000 |  | 15 858 949 |
+| Total des AE prévues en LFI |  |  | 195 395 023 | 1 776 000 | 96 123 028 |  | 293 294 051 | 297 294 051 |
+| Total des AE consommées |  |  | 178 304 400 | 657 199 | 137 574 373 | 8 745 669 |  | 325 281 903 |
 <!-- /tableau -->
 
 Consommations sur le titre 1 : 262
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p191-t487 pages=191 -->
+<!-- tableau id=p191-t487 pages=191 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| › 01 | Sites, paysages, publicité (libellé modifié) | 5 350 000 | 0 | 5 800 775 |  | 11 150 775 | 11 150 775 |
-| + |  | 26 079 505 | 128 259 | 38 310 142 | 567 000 |  | 65 084 906 |
-| ›› 02 | logistique, formation et contentieux (libellé modifié) | 0 |  |  |  |  | 0 |
-| ›› 07 | Gestion des milieux et biodiversité | 179 027 211 | 1 345 000 | 88 429 930 |  | 268 802 141 | 272 802 141 |
-| + |  | 163 377 957 | 1 091 825 | 88 064 472 | 2 358 200 |  | 254 892 716 |
-| ›› 08 | Fonds d’investissement pour la |  |  |  |  |  |  |
-| › | biodiversité et la restauration écologique | 582 000 |  | 5 748 418 | 0 |  | 6 330 418 |
-| Total des CP prévus en LFI |  | 184 377 211 | 1 345 000 | 94 230 705 |  | 279 952 916 | 283 952 916 |
-| Total des CP consommés |  | 190 039 462 | 1 220 084 | 132 123 032 | 2 925 200 |  | 326 308 040 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Sites, paysages, publicité (libellé modifié) | Prévision LFI 2012 | 5 350 000 | 0 | 5 800 775 |  | 11 150 775 | 11 150 775 |
+| + |  | Consommation 2012 | 26 079 505 | 128 259 | 38 310 142 | 567 000 |  | 65 084 906 |
+| 02 | logistique, formation et contentieux (libellé modifié) |  | 0 |  |  |  |  | 0 |
+| 07 | Gestion des milieux et biodiversité | Prévision LFI 2012 | 179 027 211 | 1 345 000 | 88 429 930 |  | 268 802 141 | 272 802 141 |
+| + |  | Consommation 2012 | 163 377 957 | 1 091 825 | 88 064 472 | 2 358 200 |  | 254 892 716 |
+| 08 | Fonds d’investissement pour la biodiversité et la restauration écologique |  |  |  |  |  |  |  |
+| + |  | Consommation 2012 | 582 000 |  | 5 748 418 | 0 |  | 6 330 418 |
+| Total des CP prévus en LFI |  |  | 184 377 211 | 1 345 000 | 94 230 705 |  | 279 952 916 | 283 952 916 |
+| Total des CP consommés |  |  | 190 039 462 | 1 220 084 | 132 123 032 | 2 925 200 |  | 326 308 040 |
 <!-- /tableau -->
 
 Consommations sur le titre 1 : 262
@@ -15129,23 +15125,23 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p419-t597 pages=419 unite="(en milliers d’euros)" -->
+<!-- tableau id=p419-t597 pages=419 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| autres prestations | 49 | 12 | 2 214 | 0 | 2 275 |
-| + | 56 | 11 | 2 522 | 0 | 2 589 |
-| avantages en nature (logement et chauffage) | 8 728 | 2 045 | 391 569 | 0 | 402 342 |
-| + | 8 577 | 1 742 | 384 251 | 0 | 394 570 |
-| gestion des actifs | 1 111 | 260 | 49 829 | 0 | 51 200 |
-| + | 805 | 164 | 36 078 | 0 | 37 047 |
-| investissement non ventilable | 0 | 0 | 0 | 899 | 899 |
-| + | 0 | 0 | 0 | 1 011 | 1 011 |
-| prestations de pré-retraite | 2 478 | 581 | 111 180 |  | 114 239 |
-| + | 2 389 | 485 | 107 038 | 0 | 109 912 |
-| Total des crédits prévus | 12 366 | 2 898 | 554 792 | 899 | 570 955 |
-| Total des crédits consommés | 11 827 | 2 402 | 529 889 | 1 011 | 545 129 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| autres prestations | Prévision | 49 | 12 | 2 214 | 0 | 2 275 |
+| + | Consommation | 56 | 11 | 2 522 | 0 | 2 589 |
+| avantages en nature (logement et chauffage) | Prévision | 8 728 | 2 045 | 391 569 | 0 | 402 342 |
+| + | Consommation | 8 577 | 1 742 | 384 251 | 0 | 394 570 |
+| gestion des actifs | Prévision | 1 111 | 260 | 49 829 | 0 | 51 200 |
+| + | Consommation | 805 | 164 | 36 078 | 0 | 37 047 |
+| investissement non ventilable | Prévision | 0 | 0 | 0 | 899 | 899 |
+| + | Consommation | 0 | 0 | 0 | 1 011 | 1 011 |
+| prestations de pré-retraite | Prévision | 2 478 | 581 | 111 180 |  | 114 239 |
+| + | Consommation | 2 389 | 485 | 107 038 | 0 | 109 912 |
+| Total des crédits prévus |  | 12 366 | 2 898 | 554 792 | 899 | 570 955 |
+| Total des crédits consommés |  | 11 827 | 2 402 | 529 889 | 1 011 | 545 129 |
 <!-- /tableau -->
 
 <!-- p. 420 -->
@@ -16193,68 +16189,53 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p446-t255 pages=446-447 -->
+<!-- tableau id=p446-t255 pages=446-447 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| › 01 | Stratégie, expertise et études en matière de développement durable |  | 42 869 540 | 7 866 816 | 8 820 953 | 59 557 309 | 60 357 309 |
-| + |  | 671 | 44 293 316 | 2 541 144 | 9 509 640 |  | 56 344 771 |
-| ›› 02 | Fonction juridique |  | 3 000 000 |  | 1 000 | 3 001 000 | 3 321 000 |
-| + |  | 1 292 | 1 930 718 |  | 70 227 |  | 2 002 237 |
-| ›› 03 | Politique et programmation de l’immobilier et des moyens de |  | 161 972 724 | 4 100 000 |  | 166 072 724 | 166 772 724 |
-| + |  | 41 186 | 706 932 948 | 2 344 190 | 361 163 |  | 709 679 487 |
-| ›› | fonctionnement |  |  |  |  |  |  |
-| ›› 04 | Politique et gestion des systèmes d’information et des réseaux |  | 17 591 000 | 2 299 000 |  | 19 890 000 | 19 890 000 |
-| + |  |  | 20 166 287 | 7 338 216 |  |  | 27 504 503 |
-| ›› | informatiques |  |  |  |  |  |  |
-| ›› 05 | Politique des ressources humaines et formation | 112 283 985 | 86 073 135 |  | 1 257 092 | 199 614 212 | 200 874 212 |
-| + |  | 114 401 514 | 78 281 549 | 369 118 | 1 187 841 |  | 194 240 022 |
-| ›› 06 | Action européenne et internationale |  | 712 000 |  | 8 725 195 | 9 437 195 | 9 437 195 |
-| + |  |  | 488 953 |  | 7 860 092 |  | 8 349 045 |
-| ›› 07 | Personnels oeuvrant pour les politiques du programme | 504 334 916 |  |  | 33 500 | 504 368 416 | 504 488 416 |
-| + |  | 671 288 855 | 81 |  |  |  | 671 288 936 |
-| ›› | "Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer " |  |  |  |  |  |  |
-| ›› 08 | Personnels oeuvrant pour les politiques du programme | 819 061 203 |  |  |  | 819 061 203 | 819 471 203 |
-| + |  | 795 167 150 |  |  |  |  | 795 167 150 |
-| ›› | "Infrastructures et services de transports" |  |  |  |  |  |  |
-| ›› 09 | Personnels oeuvrant pour les politiques du programme "Sécurité | 129 420 404 |  |  |  | 129 420 404 | 129 420 404 |
-| + |  | 138 299 048 |  |  |  |  | 138 299 048 |
-| ›› | et éducation routières" (libellé modifié) |  |  |  |  |  |  |
-| ›› 11 | Personnels oeuvrant pour les politiques du programme "Sécurité | 165 426 296 |  |  |  | 165 426 296 | 165 426 296 |
-| + |  | 179 946 354 |  |  |  |  | 179 946 354 |
-| ›› | et affaires maritimes" |  |  |  |  |  |  |
-| ›› 13 | Personnels oeuvrant pour les politiques du programme | 203 902 888 |  |  |  | 203 902 888 | 204 202 888 |
-| + |  | 671 650 394 |  |  |  |  | 671 650 394 |
-| ›› | "Paysages, eau et biodiversité" |  |  |  |  |  |  |
-| ›› | (libellé modifié) |  |  |  |  |  |  |
-| ›› 14 | Personnels oeuvrant dans le domaine de la recherche et de | 148 488 542 |  |  |  | 148 488 542 | 148 488 542 |
-| + |  | 139 678 672 |  |  |  |  | 139 678 672 |
-| ›› | l’action scientifique et technique |  |  |  |  |  |  |
-| ›› 15 | Personnels relevant du ministère |  |  |  |  |  |  |
-| › | de l’égalité des territoires et du logement (libellé modifié) | 205 175 555 |  |  |  |  | 205 175 555 |
-| ›› 16 | Personnels oeuvrant pour les politiques du programme | 207 064 482 |  |  |  | 207 064 482 | 207 064 482 |
-| + |  | 216 448 706 |  |  |  |  | 216 448 706 |
-| ›› | "Prévention des risques" |  |  |  |  |  |  |
-| ›› 18 | Personnels relevant de |  |  |  |  |  |  |
-| › | programmes d’autres ministères | 11 136 141 |  |  |  |  | 11 136 141 |
-| ›› 22 | Personnels transférés aux collectivités territoriales | 25 939 447 |  |  |  | 25 939 447 | 215 499 447 |
-| + |  | 205 077 012 |  |  |  |  | 205 077 012 |
-| ›› 23 | Personnels oeuvrant pour les politiques des programmes | 52 248 943 |  |  |  | 52 248 943 | 52 248 943 |
-| + |  | 56 817 362 |  |  |  |  | 56 817 362 |
-| ›› | "énergie, climat et après-mines" |  |  |  |  |  |  |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| › 24 | Personnels oeuvrant dans le domaine des transports aériens | 1 457 306 |  |  |  | 1 457 306 | 1 457 306 |
-| + |  | 1 047 911 |  |  |  |  | 1 047 911 |
-| ›› 25 | Commission nationale du débat public | 1 498 417 | 796 251 |  |  | 2 294 668 | 2 294 668 |
-| + |  | 987 157 | 579 917 |  |  |  | 1 567 074 |
-| ›› 26 | Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 939 008 | 497 058 |  |  | 1 436 066 | 1 436 066 |
-| + |  | 902 042 | 460 435 |  |  |  | 1 362 477 |
-| Total des AE prévues en LFI |  | 2 372 065 837 | 313 511 708 | 14 265 816 | 18 837 740 | 2 718 681 101 | 2 912 151 101 |
-| Total des AE consommées |  | 3 408 067 022 | 853 134 204 | 12 592 668 | 18 988 963 |  | 4 292 782 857 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Stratégie, expertise et études en matière de développement durable | Prévision LFI 2012 |  | 42 869 540 | 7 866 816 | 8 820 953 | 59 557 309 | 60 357 309 |
+| + |  | Consommation 2012 | 671 | 44 293 316 | 2 541 144 | 9 509 640 |  | 56 344 771 |
+| 02 | Fonction juridique | Prévision LFI 2012 |  | 3 000 000 |  | 1 000 | 3 001 000 | 3 321 000 |
+| + |  | Consommation 2012 | 1 292 | 1 930 718 |  | 70 227 |  | 2 002 237 |
+| 03 | Politique et programmation de l’immobilier et des moyens de fonctionnement | Prévision LFI 2012 |  | 161 972 724 | 4 100 000 |  | 166 072 724 | 166 772 724 |
+| + |  | Consommation 2012 | 41 186 | 706 932 948 | 2 344 190 | 361 163 |  | 709 679 487 |
+| 04 | Politique et gestion des systèmes d’information et des réseaux informatiques | Prévision LFI 2012 |  | 17 591 000 | 2 299 000 |  | 19 890 000 | 19 890 000 |
+| + |  | Consommation 2012 |  | 20 166 287 | 7 338 216 |  |  | 27 504 503 |
+| 05 | Politique des ressources humaines et formation | Prévision LFI 2012 | 112 283 985 | 86 073 135 |  | 1 257 092 | 199 614 212 | 200 874 212 |
+| + |  | Consommation 2012 | 114 401 514 | 78 281 549 | 369 118 | 1 187 841 |  | 194 240 022 |
+| 06 | Action européenne et internationale | Prévision LFI 2012 |  | 712 000 |  | 8 725 195 | 9 437 195 | 9 437 195 |
+| + |  | Consommation 2012 |  | 488 953 |  | 7 860 092 |  | 8 349 045 |
+| 07 | Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer " | Prévision LFI 2012 | 504 334 916 |  |  | 33 500 | 504 368 416 | 504 488 416 |
+| + |  | Consommation 2012 | 671 288 855 | 81 |  |  |  | 671 288 936 |
+| 08 | Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports" | Prévision LFI 2012 | 819 061 203 |  |  |  | 819 061 203 | 819 471 203 |
+| + |  | Consommation 2012 | 795 167 150 |  |  |  |  | 795 167 150 |
+| 09 | Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" (libellé modifié) | Prévision LFI 2012 | 129 420 404 |  |  |  | 129 420 404 | 129 420 404 |
+| + |  | Consommation 2012 | 138 299 048 |  |  |  |  | 138 299 048 |
+| 11 | Personnels oeuvrant pour les politiques du programme "Sécurité et affaires maritimes" | Prévision LFI 2012 | 165 426 296 |  |  |  | 165 426 296 | 165 426 296 |
+| + |  | Consommation 2012 | 179 946 354 |  |  |  |  | 179 946 354 |
+| 13 | Personnels oeuvrant pour les politiques du programme "Paysages, eau et biodiversité" (libellé modifié) | Prévision LFI 2012 | 203 902 888 |  |  |  | 203 902 888 | 204 202 888 |
+| + |  | Consommation 2012 | 671 650 394 |  |  |  |  | 671 650 394 |
+| 14 | Personnels oeuvrant dans le domaine de la recherche et de l’action scientifique et technique | Prévision LFI 2012 | 148 488 542 |  |  |  | 148 488 542 | 148 488 542 |
+| + |  | Consommation 2012 | 139 678 672 |  |  |  |  | 139 678 672 |
+| 15 | Personnels relevant du ministère de l’égalité des territoires et du logement (libellé modifié) |  |  |  |  |  |  |  |
+| + |  | Consommation 2012 | 205 175 555 |  |  |  |  | 205 175 555 |
+| 16 | Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2012 | 207 064 482 |  |  |  | 207 064 482 | 207 064 482 |
+| + |  | Consommation 2012 | 216 448 706 |  |  |  |  | 216 448 706 |
+| 18 | Personnels relevant de programmes d’autres ministères |  |  |  |  |  |  |  |
+| + |  | Consommation 2012 | 11 136 141 |  |  |  |  | 11 136 141 |
+| 22 | Personnels transférés aux collectivités territoriales | Prévision LFI 2012 | 25 939 447 |  |  |  | 25 939 447 | 215 499 447 |
+| + |  | Consommation 2012 | 205 077 012 |  |  |  |  | 205 077 012 |
+| 23 Prévision LFI 2012 Consommation 2012 | Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2012 | 52 248 943 |  |  |  | 52 248 943 | 52 248 943 |
+| + |  | Consommation 2012 | 56 817 362 |  |  |  |  | 56 817 362 |
+| 24 | Personnels oeuvrant dans le domaine des transports aériens | Prévision LFI 2012 | 1 457 306 |  |  |  | 1 457 306 | 1 457 306 |
+| + |  | Consommation 2012 | 1 047 911 |  |  |  |  | 1 047 911 |
+| 25 | Commission nationale du débat public | Prévision LFI 2012 | 1 498 417 | 796 251 |  |  | 2 294 668 | 2 294 668 |
+| + |  | Consommation 2012 | 987 157 | 579 917 |  |  |  | 1 567 074 |
+| 26 | Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | Prévision LFI 2012 | 939 008 | 497 058 |  |  | 1 436 066 | 1 436 066 |
+| + |  | Consommation 2012 | 902 042 | 460 435 |  |  |  | 1 362 477 |
+| Total des AE prévues en LFI |  |  | 2 372 065 837 | 313 511 708 | 14 265 816 | 18 837 740 | 2 718 681 101 | 2 912 151 101 |
+| Total des AE consommées |  |  | 3 408 067 022 | 853 134 204 | 12 592 668 | 18 988 963 |  | 4 292 782 857 |
 <!-- /tableau -->
 
 <!-- p. 447 -->
@@ -16265,68 +16246,53 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p448-t254 pages=448-449 -->
+<!-- tableau id=p448-t254 pages=448-449 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| › 01 | Stratégie, expertise et études en matière de développement durable |  | 43 387 987 | 6 971 316 | 9 198 006 | 59 557 309 | 60 357 309 |
-| + |  | 671 | 45 911 005 | 2 482 673 | 8 891 961 |  | 57 286 310 |
-| ›› 02 | Fonction juridique |  | 3 000 000 |  | 1 000 | 3 001 000 | 3 321 000 |
-| + |  | 1 292 | 1 975 912 |  | 70 227 |  | 2 047 431 |
-| ›› 03 | Politique et programmation de l’immobilier et des moyens de |  | 163 805 724 | 4 812 000 |  | 168 617 724 | 169 317 724 |
-| + |  | 41 186 | 168 729 617 | 3 053 156 | 330 711 |  | 172 154 670 |
-| ›› | fonctionnement |  |  |  |  |  |  |
-| ›› 04 | Politique et gestion des systèmes d’information et des réseaux |  | 17 591 000 | 4 151 000 |  | 21 742 000 | 21 742 000 |
-| + |  |  | 20 249 735 | 7 304 493 |  |  | 27 554 228 |
-| ›› | informatiques |  |  |  |  |  |  |
-| ›› 05 | Politique des ressources humaines et formation | 112 283 985 | 86 073 135 |  | 1 257 092 | 199 614 212 | 200 874 212 |
-| + |  | 114 401 514 | 80 573 149 | 410 591 | 1 738 691 |  | 197 123 945 |
-| ›› 06 | Action européenne et internationale |  | 712 000 |  | 8 725 195 | 9 437 195 | 9 437 195 |
-| + |  |  | 498 033 |  | 8 210 348 |  | 8 708 381 |
-| ›› 07 | Personnels oeuvrant pour les politiques du programme | 504 334 916 |  |  | 33 500 | 504 368 416 | 504 488 416 |
-| + |  | 671 288 855 | 81 |  |  |  | 671 288 936 |
-| ›› | "Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer " |  |  |  |  |  |  |
-| ›› 08 | Personnels oeuvrant pour les politiques du programme | 819 061 203 |  |  |  | 819 061 203 | 819 471 203 |
-| + |  | 795 167 150 |  |  |  |  | 795 167 150 |
-| ›› | "Infrastructures et services de transports" |  |  |  |  |  |  |
-| ›› 09 | Personnels oeuvrant pour les politiques du programme "Sécurité | 129 420 404 |  |  |  | 129 420 404 | 129 420 404 |
-| + |  | 138 299 048 |  |  |  |  | 138 299 048 |
-| ›› | et éducation routières" (libellé modifié) |  |  |  |  |  |  |
-| ›› 11 | Personnels oeuvrant pour les politiques du programme "Sécurité | 165 426 296 |  |  |  | 165 426 296 | 165 426 296 |
-| + |  | 179 946 354 |  |  |  |  | 179 946 354 |
-| ›› | et affaires maritimes" |  |  |  |  |  |  |
-| ›› 13 | Personnels oeuvrant pour les politiques du programme | 203 902 888 |  |  |  | 203 902 888 | 204 202 888 |
-| + |  | 671 650 394 |  |  |  |  | 671 650 394 |
-| ›› | "Paysages, eau et biodiversité" |  |  |  |  |  |  |
-| ›› | (libellé modifié) |  |  |  |  |  |  |
-| ›› 14 | Personnels oeuvrant dans le domaine de la recherche et de | 148 488 542 |  |  |  | 148 488 542 | 148 488 542 |
-| + |  | 139 678 672 |  |  |  |  | 139 678 672 |
-| ›› | l’action scientifique et technique |  |  |  |  |  |  |
-| ›› 15 | Personnels relevant du ministère |  |  |  |  |  |  |
-| › | de l’égalité des territoires et du logement (libellé modifié) | 205 175 555 |  |  |  |  | 205 175 555 |
-| ›› 16 | Personnels oeuvrant pour les politiques du programme | 207 064 482 |  |  |  | 207 064 482 | 207 064 482 |
-| + |  | 216 448 706 |  |  |  |  | 216 448 706 |
-| ›› | "Prévention des risques" |  |  |  |  |  |  |
-| ›› 18 | Personnels relevant de |  |  |  |  |  |  |
-| › | programmes d’autres ministères | 11 136 141 |  |  |  |  | 11 136 141 |
-| ›› 22 | Personnels transférés aux collectivités territoriales | 25 939 447 |  |  |  | 25 939 447 | 215 499 447 |
-| + |  | 205 077 012 |  |  |  |  | 205 077 012 |
-| ›› 23 | Personnels oeuvrant pour les politiques des programmes | 52 248 943 |  |  |  | 52 248 943 | 52 248 943 |
-| + |  | 56 817 362 |  |  |  |  | 56 817 362 |
-| ›› | "énergie, climat et après-mines" |  |  |  |  |  |  |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| › 24 | Personnels oeuvrant dans le domaine des transports aériens | 1 457 306 |  |  |  | 1 457 306 | 1 457 306 |
-| + |  | 1 047 911 |  |  |  |  | 1 047 911 |
-| ›› 25 | Commission nationale du débat public | 1 498 417 | 796 251 |  |  | 2 294 668 | 2 294 668 |
-| + |  | 987 157 | 579 396 |  |  |  | 1 566 553 |
-| ›› 26 | Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 939 008 | 497 058 |  |  | 1 436 066 | 1 436 066 |
-| + |  | 902 042 | 467 234 |  |  |  | 1 369 276 |
-| Total des CP prévus en LFI |  | 2 372 065 837 | 315 863 155 | 15 934 316 | 19 214 793 | 2 723 078 101 | 2 916 548 101 |
-| Total des CP consommés |  | 3 408 067 022 | 318 984 162 | 13 250 913 | 19 241 938 |  | 3 759 544 035 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Stratégie, expertise et études en matière de développement durable | Prévision LFI 2012 |  | 43 387 987 | 6 971 316 | 9 198 006 | 59 557 309 | 60 357 309 |
+| + |  | Consommation 2012 | 671 | 45 911 005 | 2 482 673 | 8 891 961 |  | 57 286 310 |
+| 02 | Fonction juridique | Prévision LFI 2012 |  | 3 000 000 |  | 1 000 | 3 001 000 | 3 321 000 |
+| + |  | Consommation 2012 | 1 292 | 1 975 912 |  | 70 227 |  | 2 047 431 |
+| 03 | Politique et programmation de l’immobilier et des moyens de fonctionnement | Prévision LFI 2012 |  | 163 805 724 | 4 812 000 |  | 168 617 724 | 169 317 724 |
+| + |  | Consommation 2012 | 41 186 | 168 729 617 | 3 053 156 | 330 711 |  | 172 154 670 |
+| 04 | Politique et gestion des systèmes d’information et des réseaux informatiques | Prévision LFI 2012 |  | 17 591 000 | 4 151 000 |  | 21 742 000 | 21 742 000 |
+| + |  | Consommation 2012 |  | 20 249 735 | 7 304 493 |  |  | 27 554 228 |
+| 05 | Politique des ressources humaines et formation | Prévision LFI 2012 | 112 283 985 | 86 073 135 |  | 1 257 092 | 199 614 212 | 200 874 212 |
+| + |  | Consommation 2012 | 114 401 514 | 80 573 149 | 410 591 | 1 738 691 |  | 197 123 945 |
+| 06 | Action européenne et internationale | Prévision LFI 2012 |  | 712 000 |  | 8 725 195 | 9 437 195 | 9 437 195 |
+| + |  | Consommation 2012 |  | 498 033 |  | 8 210 348 |  | 8 708 381 |
+| 07 | Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer " | Prévision LFI 2012 | 504 334 916 |  |  | 33 500 | 504 368 416 | 504 488 416 |
+| + |  | Consommation 2012 | 671 288 855 | 81 |  |  |  | 671 288 936 |
+| 08 | Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports" | Prévision LFI 2012 | 819 061 203 |  |  |  | 819 061 203 | 819 471 203 |
+| + |  | Consommation 2012 | 795 167 150 |  |  |  |  | 795 167 150 |
+| 09 | Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" (libellé modifié) | Prévision LFI 2012 | 129 420 404 |  |  |  | 129 420 404 | 129 420 404 |
+| + |  | Consommation 2012 | 138 299 048 |  |  |  |  | 138 299 048 |
+| 11 | Personnels oeuvrant pour les politiques du programme "Sécurité et affaires maritimes" | Prévision LFI 2012 | 165 426 296 |  |  |  | 165 426 296 | 165 426 296 |
+| + |  | Consommation 2012 | 179 946 354 |  |  |  |  | 179 946 354 |
+| 13 | Personnels oeuvrant pour les politiques du programme "Paysages, eau et biodiversité" (libellé modifié) | Prévision LFI 2012 | 203 902 888 |  |  |  | 203 902 888 | 204 202 888 |
+| + |  | Consommation 2012 | 671 650 394 |  |  |  |  | 671 650 394 |
+| 14 | Personnels oeuvrant dans le domaine de la recherche et de l’action scientifique et technique | Prévision LFI 2012 | 148 488 542 |  |  |  | 148 488 542 | 148 488 542 |
+| + |  | Consommation 2012 | 139 678 672 |  |  |  |  | 139 678 672 |
+| 15 | Personnels relevant du ministère de l’égalité des territoires et du logement (libellé modifié) |  |  |  |  |  |  |  |
+| + |  | Consommation 2012 | 205 175 555 |  |  |  |  | 205 175 555 |
+| 16 | Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2012 | 207 064 482 |  |  |  | 207 064 482 | 207 064 482 |
+| + |  | Consommation 2012 | 216 448 706 |  |  |  |  | 216 448 706 |
+| 18 | Personnels relevant de programmes d’autres ministères |  |  |  |  |  |  |  |
+| + |  | Consommation 2012 | 11 136 141 |  |  |  |  | 11 136 141 |
+| 22 | Personnels transférés aux collectivités territoriales | Prévision LFI 2012 | 25 939 447 |  |  |  | 25 939 447 | 215 499 447 |
+| + |  | Consommation 2012 | 205 077 012 |  |  |  |  | 205 077 012 |
+| 23 Prévision LFI 2012 Consommation 2012 | Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2012 | 52 248 943 |  |  |  | 52 248 943 | 52 248 943 |
+| + |  | Consommation 2012 | 56 817 362 |  |  |  |  | 56 817 362 |
+| 24 | Personnels oeuvrant dans le domaine des transports aériens | Prévision LFI 2012 | 1 457 306 |  |  |  | 1 457 306 | 1 457 306 |
+| + |  | Consommation 2012 | 1 047 911 |  |  |  |  | 1 047 911 |
+| 25 | Commission nationale du débat public | Prévision LFI 2012 | 1 498 417 | 796 251 |  |  | 2 294 668 | 2 294 668 |
+| + |  | Consommation 2012 | 987 157 | 579 396 |  |  |  | 1 566 553 |
+| 26 | Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | Prévision LFI 2012 | 939 008 | 497 058 |  |  | 1 436 066 | 1 436 066 |
+| + |  | Consommation 2012 | 902 042 | 467 234 |  |  |  | 1 369 276 |
+| Total des CP prévus en LFI |  |  | 2 372 065 837 | 315 863 155 | 15 934 316 | 19 214 793 | 2 723 078 101 | 2 916 548 101 |
+| Total des CP consommés |  |  | 3 408 067 022 | 318 984 162 | 13 250 913 | 19 241 938 |  | 3 759 544 035 |
 <!-- /tableau -->
 
 <!-- p. 449 -->

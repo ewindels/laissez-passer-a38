@@ -7415,60 +7415,56 @@ Les directions du droit, DACS et DACG, ont, au cours de l’année 2008, été l
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p227-t255 pages=227 -->
+<!-- tableau id=p227-t255 pages=227 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| › 01 | État major | 9 071 072 | 3 530 526 |  |  | 12 601 598 | 12 601 598 |
-| + |  | 10 960 410 | 3 234 671 |  |  |  | 14 195 081 |
-| ›› 02 | Activité normative | 20 874 145 |  |  |  | 20 874 145 | 20 874 145 |
-| + |  | 20 917 883 |  |  |  |  | 20 917 883 |
-| ›› 03 | Évaluation, contrôle, études et recherche | 10 767 195 | 2 388 209 |  |  | 13 155 404 | 13 155 404 |
-| + |  | 11 247 341 | 2 164 812 |  |  |  | 13 412 153 |
-| ›› 04 | Gestion administrative commune | 55 695 412 | 162 117 368 | 17 634 733 | 596 967 | 236 044 480 | 236 044 480 |
-| + |  | 47 860 122 | 140 638 837 | 26 633 204 | 1 891 150 |  | 217 023 313 |
-| ›› 05 | Commission nationale informatique et libertés | 6 124 943 | 3 755 375 |  |  | 9 880 318 | 9 880 318 |
-| + |  | 5 980 536 | 3 463 343 | 177 223 |  |  | 9 621 102 |
-| ›› 06 | Haut Conseil au commissariat aux comptes | 680 487 | 300 000 |  |  | 980 487 | 980 487 |
-| + |  | 923 085 | 348 576 |  |  |  | 1 271 661 |
-| ›› 07 | Ordre de la Légion d’honneur |  |  |  |  |  |  |
-| ›› |  |  | 24 290 341 |  |  |  | 24 290 341 |
-| ›› 08 | Ordre de la Libération |  |  |  |  |  |  |
-| ›› |  |  | 802 858 |  |  |  | 802 858 |
-| Total des AE prévues en LFI |  | 103 213 254 | 172 091 478 | 17 634 733 | 596 967 | 293 536 432 | 293 536 432 |
-| Total des AE consommées |  | 97 889 377 | 174 943 438 | 26 810 427 | 1 891 150 |  | 301 534 392 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État major | Prévision LFI 2007 | 9 071 072 | 3 530 526 |  |  | 12 601 598 | 12 601 598 |
+| + |  | Consommation 2007 | 10 960 410 | 3 234 671 |  |  |  | 14 195 081 |
+| 02 | Activité normative | Prévision LFI 2007 | 20 874 145 |  |  |  | 20 874 145 | 20 874 145 |
+| + |  | Consommation 2007 | 20 917 883 |  |  |  |  | 20 917 883 |
+| 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2007 | 10 767 195 | 2 388 209 |  |  | 13 155 404 | 13 155 404 |
+| + |  | Consommation 2007 | 11 247 341 | 2 164 812 |  |  |  | 13 412 153 |
+| 04 | Gestion administrative commune | Prévision LFI 2007 | 55 695 412 | 162 117 368 | 17 634 733 | 596 967 | 236 044 480 | 236 044 480 |
+| + |  | Consommation 2007 | 47 860 122 | 140 638 837 | 26 633 204 | 1 891 150 |  | 217 023 313 |
+| 05 | Commission nationale informatique et libertés | Prévision LFI 2007 | 6 124 943 | 3 755 375 |  |  | 9 880 318 | 9 880 318 |
+| + |  | Consommation 2007 | 5 980 536 | 3 463 343 | 177 223 |  |  | 9 621 102 |
+| 06 | Haut Conseil au commissariat aux comptes | Prévision LFI 2007 | 680 487 | 300 000 |  |  | 980 487 | 980 487 |
+| + |  | Consommation 2007 | 923 085 | 348 576 |  |  |  | 1 271 661 |
+| 07 | Ordre de la Légion d’honneur |  |  |  |  |  |  |  |
+| + |  | Consommation 2007 |  | 24 290 341 |  |  |  | 24 290 341 |
+| 08 | Ordre de la Libération |  |  |  |  |  |  |  |
+| + |  | Consommation 2007 |  | 802 858 |  |  |  | 802 858 |
+| Total des AE prévues en LFI |  |  | 103 213 254 | 172 091 478 | 17 634 733 | 596 967 | 293 536 432 | 293 536 432 |
+| Total des AE consommées |  |  | 97 889 377 | 174 943 438 | 26 810 427 | 1 891 150 |  | 301 534 392 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p227-t534 pages=227 -->
+<!-- tableau id=p227-t534 pages=227 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| › 01 | État major | 9 071 072 | 3 530 526 |  |  | 12 601 598 | 12 601 598 |
-| + |  | 10 960 410 | 3 712 092 |  |  |  | 14 672 502 |
-| ›› 02 | Activité normative | 20 874 145 |  |  |  | 20 874 145 | 20 874 145 |
-| + |  | 20 917 883 |  |  |  |  | 20 917 883 |
-| ›› 03 | Évaluation, contrôle, études et recherche | 10 767 195 | 2 388 209 |  |  | 13 155 404 | 13 155 404 |
-| + |  | 11 247 341 | 2 010 935 |  |  |  | 13 258 276 |
-| ›› 04 | Gestion administrative commune | 55 695 412 | 122 182 435 | 18 086 000 | 596 967 | 196 560 814 | 196 560 814 |
-| + |  | 47 860 122 | 103 925 327 | 23 415 457 | 1 871 139 |  | 177 072 045 |
-| ›› 05 | Commission nationale informatique et libertés | 6 124 943 | 3 755 375 |  |  | 9 880 318 | 9 880 318 |
-| + |  | 5 980 536 | 3 332 303 | 175 527 |  |  | 9 488 366 |
-| ›› 06 | Haut Conseil au commissariat aux comptes | 680 487 | 300 000 |  |  | 980 487 | 980 487 |
-| + |  | 923 085 | 328 218 |  |  |  | 1 251 303 |
-| ›› 07 | Ordre de la Légion d’honneur |  |  |  |  |  |  |
-| ›› |  |  | 24 290 341 |  |  |  | 24 290 341 |
-| ›› 08 | Ordre de la Libération |  |  |  |  |  |  |
-| ›› |  |  | 802 858 |  |  |  | 802 858 |
-| Total des CP prévus en LFI |  | 103 213 254 | 132 156 545 | 18 086 000 | 596 967 | 254 052 766 | 254 052 766 |
-| Total des CP consommés |  | 97 889 377 | 138 402 074 | 23 590 984 | 1 871 139 |  | 261 753 574 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État major | Prévision LFI 2007 | 9 071 072 | 3 530 526 |  |  | 12 601 598 | 12 601 598 |
+| + |  | Consommation 2007 | 10 960 410 | 3 712 092 |  |  |  | 14 672 502 |
+| 02 | Activité normative | Prévision LFI 2007 | 20 874 145 |  |  |  | 20 874 145 | 20 874 145 |
+| + |  | Consommation 2007 | 20 917 883 |  |  |  |  | 20 917 883 |
+| 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2007 | 10 767 195 | 2 388 209 |  |  | 13 155 404 | 13 155 404 |
+| + |  | Consommation 2007 | 11 247 341 | 2 010 935 |  |  |  | 13 258 276 |
+| 04 | Gestion administrative commune | Prévision LFI 2007 | 55 695 412 | 122 182 435 | 18 086 000 | 596 967 | 196 560 814 | 196 560 814 |
+| + |  | Consommation 2007 | 47 860 122 | 103 925 327 | 23 415 457 | 1 871 139 |  | 177 072 045 |
+| 05 | Commission nationale informatique et libertés | Prévision LFI 2007 | 6 124 943 | 3 755 375 |  |  | 9 880 318 | 9 880 318 |
+| + |  | Consommation 2007 | 5 980 536 | 3 332 303 | 175 527 |  |  | 9 488 366 |
+| 06 | Haut Conseil au commissariat aux comptes | Prévision LFI 2007 | 680 487 | 300 000 |  |  | 980 487 | 980 487 |
+| + |  | Consommation 2007 | 923 085 | 328 218 |  |  |  | 1 251 303 |
+| 07 | Ordre de la Légion d’honneur |  |  |  |  |  |  |  |
+| + |  | Consommation 2007 |  | 24 290 341 |  |  |  | 24 290 341 |
+| 08 | Ordre de la Libération |  |  |  |  |  |  |  |
+| + |  | Consommation 2007 |  | 802 858 |  |  |  | 802 858 |
+| Total des CP prévus en LFI |  |  | 103 213 254 | 132 156 545 | 18 086 000 | 596 967 | 254 052 766 | 254 052 766 |
+| Total des CP consommés |  |  | 97 889 377 | 138 402 074 | 23 590 984 | 1 871 139 |  | 261 753 574 |
 <!-- /tableau -->
 
 <!-- p. 228 -->

@@ -3022,23 +3022,23 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p077-t192 pages=77 -->
+<!-- tableau id=p077-t192 pages=77 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| INI - Institution nationale des Invalides | 0 | 388 | 10 | 0 | 0 | 0 |
-| + | 0 | 410 | 9 | 0 | 5 | 0 |
-| + | 0 | 380 | 8 | 0 | 0 | 0 |
-| ONAC-VG - Office national des anciens combattants et victimes de guerre | 0 | 765 | 17 | 0 | 0 | 0 |
-| + | 0 | 779 | 26 | 0 | 0 | 0 |
-| + | 0 | 757 | 19 | 0 | 19 | 0 |
-| Conseil national des communes « | 0 | 16 | 0 | 0 | 0 | 0 |
-| › Compagnon de la Libération » | 0 | 16 | 0 | 0 | 0 | 0 |
-| + | 0 | 16 | 1 | 0 | 0 | 0 |
-| Total | 0 | 1 169 | 27 | 0 | 0 | 0 |
-| + | 0 | 1 205 | 35 | 0 | 5 | 0 |
-| + | 0 | 1 153 | 28 | 0 | 19 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| INI - Institution nationale des Invalides | Réalisation 2023 | 0 | 388 | 10 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 410 | 9 | 0 | 5 | 0 |
+| + | Réalisation 2024 | 0 | 380 | 8 | 0 | 0 | 0 |
+| ONAC-VG - Office national des anciens combattants et victimes de guerre | Réalisation 2023 | 0 | 765 | 17 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 779 | 26 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 757 | 19 | 0 | 19 | 0 |
+| Conseil national des communes « Compagnon de la Libération » | Réalisation 2023 | 0 | 16 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 16 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 16 | 1 | 0 | 0 | 0 |
+| Total | Réalisation 2023 | 0 | 1 169 | 27 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 1 205 | 35 | 0 | 5 | 0 |
+| + | Réalisation 2024 | 0 | 1 153 | 28 | 0 | 19 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->

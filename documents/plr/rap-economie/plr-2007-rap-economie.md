@@ -4031,50 +4031,44 @@ DRIRE.
 
 #### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p120-t255 pages=120 -->
+<!-- tableau id=p120-t255 pages=120 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Prévention des nuisances et des |  |  |  |  |  |  |
-|  | risques industriels | 76 527 061 | 65 277 | 11 493 | 765 539 |  | 77 369 370 |
-| 02 | Contrôles techniques de sécurité et de métrologie | 48 619 835 | 3 040 000 | 50 000 |  | 51 709 835 | 51 709 835 |
-| + |  | 44 513 450 | 3 186 793 | 15 524 |  |  | 47 715 767 |
-| 03 | Contrôle de la sûreté nucléaire et de la radioprotection | 30 061 586 | 3 044 000 | 888 240 | 151 000 | 34 144 826 | 34 374 826 |
-| + |  | 17 917 160 | 18 349 100 | -333 750 | 321 567 |  | 36 254 077 |
-| 04 | Développement industriel | 29 800 806 |  | 440 000 | 73 798 277 | 104 039 083 | 107 039 083 |
-| + |  | 27 274 485 | 444 892 | 126 823 | 65 138 313 |  | 92 984 513 |
-| 05 | Soutien au réseau des directions régionales de l’industrie, de la | 41 003 269 | 36 908 138 | 3 400 000 |  | 81 311 407 | 81 311 407 |
-| + |  | 45 007 646 | 33 386 708 | 6 706 379 |  |  | 85 100 733 |
-|  | recherche et de l’environnement |  |  |  |  |  |  |
-| Totaux des AE prévues en LFI |  | 149 485 496 | 42 992 138 | 4 778 240 | 73 949 277 | 271 205 151 | 274 435 151 |
-| Totaux des AE consommées |  | 211 239 802 | 55 432 770 | 6 526 469 | 66 225 419 |  | 339 424 460 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prévention des nuisances et des risques industriels |  |  |  |  |  |  |  |
+| + |  | Consommation 2006 | 76 527 061 | 65 277 | 11 493 | 765 539 |  | 77 369 370 |
+| 02 | Contrôles techniques de sécurité et de métrologie | Prévision LFI 2006 | 48 619 835 | 3 040 000 | 50 000 |  | 51 709 835 | 51 709 835 |
+| + |  | Consommation 2006 | 44 513 450 | 3 186 793 | 15 524 |  |  | 47 715 767 |
+| 03 | Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI 2006 | 30 061 586 | 3 044 000 | 888 240 | 151 000 | 34 144 826 | 34 374 826 |
+| + |  | Consommation 2006 | 17 917 160 | 18 349 100 | -333 750 | 321 567 |  | 36 254 077 |
+| 04 | Développement industriel | Prévision LFI 2006 | 29 800 806 |  | 440 000 | 73 798 277 | 104 039 083 | 107 039 083 |
+| + |  | Consommation 2006 | 27 274 485 | 444 892 | 126 823 | 65 138 313 |  | 92 984 513 |
+| 05 | Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement | Prévision LFI 2006 | 41 003 269 | 36 908 138 | 3 400 000 |  | 81 311 407 | 81 311 407 |
+| + |  | Consommation 2006 | 45 007 646 | 33 386 708 | 6 706 379 |  |  | 85 100 733 |
+| Totaux des AE prévues en LFI |  |  | 149 485 496 | 42 992 138 | 4 778 240 | 73 949 277 | 271 205 151 | 274 435 151 |
+| Totaux des AE consommées |  |  | 211 239 802 | 55 432 770 | 6 526 469 | 66 225 419 |  | 339 424 460 |
 <!-- /tableau -->
 
 #### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p120-t493 pages=120 -->
+<!-- tableau id=p120-t493 pages=120 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Prévention des nuisances et des |  |  |  |  |  |  |
-|  | risques industriels | 76 527 061 | 58 521 | 61 036 |  |  | 76 646 618 |
-| 02 | Contrôles techniques de sécurité et de métrologie | 48 619 835 | 3 040 000 | 50 000 |  | 51 709 835 | 51 709 835 |
-| + |  | 44 513 450 | 3 100 775 | 22 040 |  |  | 47 636 265 |
-| 03 | Contrôle de la sûreté nucléaire et de la radioprotection | 30 061 586 | 3 044 000 | 888 240 | 151 000 | 34 144 826 | 34 374 826 |
-| + |  | 17 917 160 | 15 207 740 | 14 570 | 321 567 |  | 33 461 037 |
-| 04 | Développement industriel | 29 800 806 |  | 440 000 | 62 420 627 | 92 661 433 | 95 661 433 |
-| + |  | 27 274 485 | 281 113 | 52 585 | 59 363 406 |  | 86 971 589 |
-| 05 | Soutien au réseau des directions régionales de l’industrie, de la | 41 003 269 | 34 298 138 | 6 240 000 |  | 81 541 407 | 81 541 407 |
-| + |  | 45 007 646 | 29 578 709 | 6 644 638 |  |  | 81 230 993 |
-|  | recherche et de l’environnement |  |  |  |  |  |  |
-| Totaux des CP prévus en LFI |  | 149 485 496 | 40 382 138 | 7 618 240 | 62 571 627 | 260 057 501 | 263 287 501 |
-| Totaux des CP consommés |  | 211 239 802 | 48 226 858 | 6 794 869 | 59 684 973 |  | 325 946 502 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prévention des nuisances et des risques industriels |  |  |  |  |  |  |  |
+| + |  | Consommation 2006 | 76 527 061 | 58 521 | 61 036 |  |  | 76 646 618 |
+| 02 | Contrôles techniques de sécurité et de métrologie | Prévision LFI 2006 | 48 619 835 | 3 040 000 | 50 000 |  | 51 709 835 | 51 709 835 |
+| + |  | Consommation 2006 | 44 513 450 | 3 100 775 | 22 040 |  |  | 47 636 265 |
+| 03 | Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI 2006 | 30 061 586 | 3 044 000 | 888 240 | 151 000 | 34 144 826 | 34 374 826 |
+| + |  | Consommation 2006 | 17 917 160 | 15 207 740 | 14 570 | 321 567 |  | 33 461 037 |
+| 04 | Développement industriel | Prévision LFI 2006 | 29 800 806 |  | 440 000 | 62 420 627 | 92 661 433 | 95 661 433 |
+| + |  | Consommation 2006 | 27 274 485 | 281 113 | 52 585 | 59 363 406 |  | 86 971 589 |
+| 05 | Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement | Prévision LFI 2006 | 41 003 269 | 34 298 138 | 6 240 000 |  | 81 541 407 | 81 541 407 |
+| + |  | Consommation 2006 | 45 007 646 | 29 578 709 | 6 644 638 |  |  | 81 230 993 |
+| Totaux des CP prévus en LFI |  |  | 149 485 496 | 40 382 138 | 7 618 240 | 62 571 627 | 260 057 501 | 263 287 501 |
+| Totaux des CP consommés |  |  | 211 239 802 | 48 226 858 | 6 794 869 | 59 684 973 |  | 325 946 502 |
 <!-- /tableau -->
 
 <!-- p. 121 -->
