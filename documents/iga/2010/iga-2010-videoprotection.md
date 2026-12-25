@@ -556,7 +556,7 @@ Certaines grandes villes de province, sous réserve de différences institutionn
 
 Mais ces fonctionnalités, qui ne peuvent actuellement être activées que dans des réseaux multimodaux dont les stations de métro ou de tram, ou encore les sites d’échange ou les parkings relais sont équipés, sont encore peu structurées dans un grand nombre de sites urbains. Certaines collectivités locales, sans avoir vis-à-vis de la vidéo appliquée aux transports en communs les mêmes réticences de principe que vis-à-vis de la vidéo de voie publique, restent réservées sur l’exploitation opérationnelle des images par la police. L’éventail des situations est donc complet.
 
-2.1.3. Les problèmes de financement
+## 2.1.3. Les problèmes de financement
 
 - des équipements Une remarque liminaire s’impose : ces investissements sont certes perçus comme lourds à assumer par l’opérateur et/ou la collectivité locale, et on déplore souvent que l’Etat n’y apporte son appui financier que dans des cas très limités. Mais cela n’a nullement empêché leur développement très rapide. On doit donc en déduire que des solutions locales de financement ont été trouvées, et que ces équipements sont dorénavant placés assez haut dans l’échelle des priorités, pour répondre aux attentes des usagers – ce qui conditionne le développement du trafic - et des personnels – ce qui conditionne la paix sociale -.
 
@@ -668,7 +668,7 @@ Une concertation spécifique avec les principaux interlocuteurs concernés : col
 
 Sur le terrain de la coopération partenariale et de l’intégration des systèmes développés dans les TC au dispositif d’ensemble de coproduction de sécurité, de nombreux progrès restent à accomplir. Ils sont généralement ressentis comme indispensables, mais se heurtent à des contextes institutionnels complexes et à des stratégies différenciées, qui requièrent des partenariats novateurs. De nouveaux progrès techniques les faciliteront.
 
-3.1.1. Des partenaires multiples aux stratégies différenciées
+## 3.1.1. Des partenaires multiples aux stratégies différenciées
 
 - Le maire Chargé de la prévention de la délinquance, le maire est aussi une autorité dotée de pouvoirs de police et le responsable d’un dispositif opérationnel.
 
@@ -700,7 +700,7 @@ Sous les auspices d’un système largement décentralisé, la possibilité rée
 <!-- p. 28 -->
 <!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 26 -->
 
-3.1.2. Une coordination réelle, mais compliquée
+## 3.1.2. Une coordination réelle, mais compliquée
 
 - sur le plan institutionnel Le rappel ci-dessus fournit des indications sur les obstacles que les protagonistes rencontrent inévitablement sur le chemin d’une coopération obligée en matière de sécurité :
 
@@ -779,7 +779,7 @@ Elle suggère donc qu’on leur préfère une approche coopérative dans laquell
 
 Formalisé dans une convention ou pas, cet échange de bons procédés serait facilité par un travail en commun police-transporteur, dans les locaux de ce dernier. Les expériences menées à ce sujet paraissent très probantes. La charge de travail occasionnée pour le service de police est largement compensée par l’accélération des procédures qui en résulte.
 
-3.2.3. Pour une veille partenariale proactive
+## 3.2.3. Pour une veille partenariale proactive
 
 - des préalables techniques Dans le domaine de l’intégration, les liaisons techniques, qui permettent les transferts d’images, sont des préalables essentiels.
 

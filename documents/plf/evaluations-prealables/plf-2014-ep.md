@@ -5287,8 +5287,6 @@ Le dispositif prévu par cet article entrera en vigueur pour une durée indéter
 
 ### Article 20 : Aménagement des taxes intérieures de consommation sur les produits énergétiques
 
-#### I. – Le code des douanes est ainsi modifié : A. – Le tableau B du 1 de l’article 265 est ainsi rédigé : «
-
 <!-- tableau id=p141-t260 pages=141-148 -->
 I. – Le code des douanes est ainsi modifié : A. – Le tableau B du 1 de l’article 265 est ainsi rédigé : «
 
@@ -7358,7 +7356,7 @@ Les dispositions du présent article s’appliqueront de manière pérenne.
 
 ### Article 27 : Compensation des transferts de compétences aux régions par attribution d’une part du produit de la taxe intérieure de consommation sur les produits pétroliers (TICPE)
 
-#### I. - Le tableau du I de l’article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est remplacé par le tableau suivant :
+I. - Le tableau du I de l’article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est remplacé par le tableau suivant :
 
 #### «
 
@@ -7393,7 +7391,7 @@ Les dispositions du présent article s’appliqueront de manière pérenne.
 
 #### »
 
-#### II. - Le présent article entre en vigueur le 1er janvier 2014.
+II. - Le présent article entre en vigueur le 1er janvier 2014.
 
 <!-- p. 203 -->
 <!-- entete-page: PLF 2014 ÉVALUATIONS PRÉALABLES Projet de loi de finances 205 -->
@@ -9753,8 +9751,6 @@ Les dispositions de l’article sont d’application immédiate. Il est toutefoi
 <!-- entete-page: PLF 2014 ÉVALUATIONS PRÉALABLES Projet de loi de finances 273 -->
 
 ### Article 37 : Modification du barème du malus automobile
-
-#### I. - Le III de l’article 1011 bis du code général des impôts est ainsi modifié : A. - Le tableau figurant au a est remplacé par le tableau suivant : «
 
 <!-- tableau id=p271-t268 pages=271 -->
 I. - Le III de l’article 1011 bis du code général des impôts est ainsi modifié : A. - Le tableau figurant au a est remplacé par le tableau suivant : «
@@ -15433,7 +15429,7 @@ Les présentes dispositions seront retracées dans les documents budgétaires (p
 
 ### Article 70 : Recentrage sur les bas salaires de l’exonération des cotisations employeurs outre-mer
 
-#### I. – L’article L. 752-3-2 du code de la sécurité sociale est ainsi modifié :
+I. – L’article L. 752-3-2 du code de la sécurité sociale est ainsi modifié :
 
 1° Au 1 du II : a) Les mots : « dix salariés au plus » sont remplacés par les mots : « moins de onze salariés » ; b) Les mots : « dépasser le seuil de dix salariés » sont remplacés par les mots : « atteindre ou dépasser le seuil de onze salariés » ; c) Les mots : « dans la limite des dix salariés » sont remplacés par les mots : « dans la limite des onze salariés ».
 
@@ -15441,7 +15437,7 @@ Les présentes dispositions seront retracées dans les documents budgétaires (p
 
 3° Au IV : a) Au premier alinéa, les mots : « au dernier alinéa du présent IV » sont remplacés par les mots : « aux deux derniers alinéas du présent IV » ; b) Au dernier alinéa, les mots : « 2,5 fois le salaire minimum de croissance » sont remplacés, dans leurs deux occurrences, par les mots : « 2 fois le salaire minimum de croissance » et les mots : « 4,5 fois le salaire minimum de croissance » sont remplacés par les mots : « 3 fois le salaire minimum de croissance » ; c) Après le dernier alinéa, il est inséré un alinéa ainsi rédigé : « Par dérogation au précédent alinéa, pour les employeurs mentionnés au B du III du présent article, le seuil de la rémunération horaire en deçà duquel la rémunération est exonérée dans la limite de la part correspondant à une rémunération égale au salaire minimum de croissance majoré de 60 % est égal à 2,5 fois le salaire minimum de croissance et la rémunération horaire à partir de laquelle l’exonération devient nulle est égale à 4,5 fois le salaire minimum de croissance. »
 
-#### II. – Les dispositions des 2° et 3°du I du présent article s’appliquent aux cotisations dues au titre des rémunérations versées à compter du 1er janvier 2014.
+II. – Les dispositions des 2° et 3°du I du présent article s’appliquent aux cotisations dues au titre des rémunérations versées à compter du 1er janvier 2014.
 
 <!-- p. 416 -->
 <!-- entete-page: 418 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2014 -->

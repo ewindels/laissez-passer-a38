@@ -2278,13 +2278,7 @@ Dans cette perspective, mener des actions spécifiques dans certains secteurs ou
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 <!-- pied-page: 56 -->
 
-A terme et conformément aux orientations retenues pour le traitement des opérateurs de l’Etat dans le cadre de la mise
-
-er
-
-en œuvre de la loi organique du 1
-
-août 2001, les subventions globales aux opérateurs s’imputeront sur les différentes actions conformément à la répartition indicative notifiée à l’opérateur.
+A terme et conformément aux orientations retenues pour le traitement des opérateurs de l’Etat dans le cadre de la mise en œuvre de la loi organique du 1er août 2001, les subventions globales aux opérateurs s’imputeront sur les différentes actions conformément à la répartition indicative notifiée à l’opérateur.
 
 ###### 2. Les acteurs
 
@@ -2296,7 +2290,7 @@ Les ARH préparent et arrêtent le schéma d’organisation sanitaire. Elles aut
 
 Les ARH concluent avec les établissements de santé et leurs groupements des contrats d’objectifs et de moyens d’une durée de cinq ans.
 
-2.2. L’agence technique de l’information sur l’hospitalisation (ATIH).
+###### 2.2. L’agence technique de l’information sur l’hospitalisation (ATIH).
 
 Elle a deux missions principales :
 
@@ -2308,7 +2302,7 @@ Par ailleurs l’ATIH est chargée de produire des applications informatiques ut
 
 Le programme de dématérialisation des données du PMSI (dit “ e-PMSI ”), actuellement en cours d’expérimentation, et la connaissance des coûts par groupe homogène de malades permettront une mise en œuvre plus facile de la tarification à l’activité (T2A).
 
-2.3. Le groupement d’intérêt public “ carte professionnelle de santé ” (GIP-CPS).
+###### 2.3. Le groupement d’intérêt public “ carte professionnelle de santé ” (GIP-CPS).
 
 Le groupement d’intérêt public “ carte professionnelle de santé ” (GIP-CPS) a été constitué entre l’Etat et les organismes d’assurance maladie pour étudier, mettre au point et diffuser la carte de professionnel de santé. Cette dernière est un outil sécurisé portable multifonctions contribuant à la confiance dans les échanges entre professionnels de santé. Son champ d’application tend à s’accroître notablement.
 

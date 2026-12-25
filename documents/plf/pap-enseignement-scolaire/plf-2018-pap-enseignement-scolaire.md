@@ -11470,22 +11470,48 @@ Les modalités de la participation financière de l’État aux dépenses de tra
 
 ## OPÉRATEURS
 
+Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2018. Ainsi, les opérateurs ne seront plus détaillés dans les programmes non chef de file et, pour les opérateurs soumis à la comptabilité budgétaire introduite par le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, les « compte de résultat » et « tableau de financement abrégé » établis en comptabilité générale ne seront plus publiés.
+
 ### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+
+<!-- tableau id=p322-t281 pages=322 unite="(en milliers d’euros)" -->
+RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+
+| Nature de la dépense | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits de paiement |
+| --- | --- | --- | --- | --- |
+| Subvention pour charges de service public | 160 000 | 160 000 | 162 477 | 162 477 |
+| Dotation en fonds propres |  |  |  |  |
+| Transferts |  |  |  |  |
+| Total | 160 000 | 160 000 | 162 477 | 162 477 |
+<!-- /tableau -->
+
+Outre les subventions pour charges de service public versées aux cinq opérateurs dont le P214 est chef de file (CEREQ, CIEP, CNED, ONISEP, Réseau Canopé), il est prévu de verser une subvention de 2,69 M€ à l’établissement public du palais de la porte Dorée, opérateur sous tutelle du ministère de la culture et de la communication, du ministère de l’éducation nationale et du ministère de l’enseignement supérieur, de la recherche et de l’innovation, dont le programme 175 « Patrimoines » est chef de file.
 
 ### CONSOLIDATION DES EMPLOIS
 
 ### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
-<!-- sommaire -->
-- Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2018. Ainsi, les opérateurs ne seront plus détaillés dans les programmes non chef de file et, pour les opérateurs soumis à la comptabilité budgétaire introduite par le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, les « compte de résultat » et « tableau de financement abrégé » établis en comptabilité générale ne seront plus publiés. (en milliers d’euros) LFI 2017 PLF 2018 Nature de la dépense Autorisations Crédits Autorisations Crédits d’engagement de paiement d’engagement de paiement Subvention pour charges de service public 160 000 160 000 162 477 162 477 Dotation en fonds propres Transferts Total 160 000 160 000 162 477 162 477 Outre les subventions pour charges de service public versées aux cinq opérateurs dont le P214 est chef de file (CEREQ, CIEP, CNED, ONISEP, Réseau Canopé), il est prévu de verser une subvention de 2,69 M€ à l’établissement public du palais de la porte Dorée, opérateur sous tutelle du ministère de la culture et de la communication, du ministère de l’éducation nationale et du ministère de l’enseignement supérieur, de la recherche et de l’innovation, dont le programme 175 « Patrimoines » est chef de file. Réalisation 2016 (1) LFI 2017 PLF 2018 Intitulé de l’opérateur ETPT ETPT rémunérés ETPT ETPT rémunérés ETPT ETPT rémunérés rémunérés par les opérateurs rémunérés par les opérateurs rémunérés par les opérateurs par ce par ce par ce programme sous hors dont programme sous hors dont programme sous hors dont plafond plafond contrats plafond plafond contrats plafond plafond contrats (2) aidés (2) aidés (2) aidés CEREQ - Centre d'Etudes et de 100 4 1 110 7 1 110 6 — p. 1
-  - Recherches sur les Qualifications CIEP - Centre international 4 230 2 2 231 5 3 231 5 — p. 4
-  - d'études pédagogiques CNED - Centre national 0 971 22 15 1 049 26 16 1 024 26 — p. 12
-  - d'enseignement à distance ONISEP - Office national 14 462 11 10 487 16 15 484 20 — p. 15
-  - d'information sur les enseignements et les professions Réseau Canopé 1 414 33 33 1 523 42 41 1 510 38 — p. 38
-  - Total ETPT 18 3 177 72 61 3 400 96 76 3 359 95 — p. 70
-<!-- /sommaire -->
+<!-- tableau id=p322-t544 pages=322 -->
+EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
-(1)  La réalisation 2016 reprend la présentation du RAP 2016. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. La diminution des effectifs au titre du schéma d’emplois des établissements (-13 ETP) se répartit comme suit : - ONISEP : -3 ETP - Réseau Canopé : -10 ETP
+| Intitulé de l’opérateur | Réalisation 2016 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2016 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2016 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2016 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2017 › ETPT rémunérés par ce programme (2) | LFI 2017 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2017 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2018 › ETPT rémunérés par ce programme (2) | PLF 2018 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2018 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CEREQ - Centre d'Etudes et de Recherches sur les Qualifications |  | 100 | 4 | 1 |  | 110 | 7 | 1 |  | 110 | 6 | 1 |
+| CIEP - Centre international d'études pédagogiques | 4 | 230 | 2 | 2 |  | 231 | 5 | 3 |  | 231 | 5 | 4 |
+| CNED - Centre national d'enseignement à distance | 0 | 971 | 22 | 15 |  | 1 049 | 26 | 16 |  | 1 024 | 26 | 12 |
+| ONISEP - Office national d'information sur les enseignements et les professions | 14 | 462 | 11 | 10 |  | 487 | 16 | 15 |  | 484 | 20 | 15 |
+| Réseau Canopé |  | 1 414 | 33 | 33 |  | 1 523 | 42 | 41 |  | 1 510 | 38 | 38 |
+| Total ETPT | 18 | 3 177 | 72 | 61 |  | 3 400 | 96 | 76 |  | 3 359 | 95 | 70 |
+
+(1) La réalisation 2016 reprend la présentation du RAP 2016.
+
+(2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
+<!-- /tableau -->
+
+La diminution des effectifs au titre du schéma d’emplois des établissements (-13 ETP) se répartit comme suit :
+
+- ONISEP : -3 ETP
+- Réseau Canopé : -10 ETP
 
 <!-- p. 323 -->
 <!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 323 -->

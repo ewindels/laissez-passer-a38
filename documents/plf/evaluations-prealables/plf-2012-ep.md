@@ -130,7 +130,7 @@ Ces différentes catégories ont été renseignées avec pour but d’éclairer 
 
 I. – La perception des impôts, produits et revenus affectés à l’Etat, aux collectivités territoriales, aux établissements publics et aux organismes divers habilités à les percevoir continue d’être effectuée pendant l’année 2012 conformément aux lois et règlements et aux dispositions de la présente loi.
 
-#### II. – Sous réserve de dispositions contraires, la présente loi s’applique :
+II. – Sous réserve de dispositions contraires, la présente loi s’applique :
 
 #### 1° A l’impôt sur le revenu dû au titre de 2011 et des années suivantes ;
 
@@ -6280,7 +6280,7 @@ I. - Pour 2012, le plafond des autorisations d’emplois des agents de droit loc
 | Total | 3 540 |
 <!-- /tableau -->
 
-#### II. - Ce plafond s'applique exclusivement aux agents de droit local recrutés à durée indéterminée.
+II. - Ce plafond s'applique exclusivement aux agents de droit local recrutés à durée indéterminée.
 
 #### Évaluation préalable de l’article :
 
