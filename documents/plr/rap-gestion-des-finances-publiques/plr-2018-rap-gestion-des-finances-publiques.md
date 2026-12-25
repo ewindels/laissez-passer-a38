@@ -1697,8 +1697,7 @@ ENTREES REALISEES EN 2018
 
 | (En ETP) Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- |
-| Primo- |  |  |  | 2 947 |
-| recrutements 5 | 293 | 254 | 2 395 |  |
+| Primo-recrutements 5 | 293 | 254 | 2 395 | 2 947 |
 | Autres entrées 16 | 381 | 435 | 535 | 1 367 |
 | Total 21 | 674 | 689 | 2 930 | 4 314 |
 <!-- /tableau -->

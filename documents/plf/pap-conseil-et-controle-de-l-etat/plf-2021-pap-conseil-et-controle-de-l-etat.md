@@ -1276,8 +1276,7 @@ INDICATEURS IMMOBILIERS
 | propriété) |  | CP | 187 000 | CP | 6 870 000 | CP | 7 057 000 |
 | Ratio entretien lourd * / SUB |  | AE | 8,41 | AE | 76,22 | AE | 65,13 |
 |  | € / m² |  |  |  |  |  |  |
-| (parc domanial et quasi- |  |  |  |  |  |  |  |
-| propriété) |  | CP | 10,48 | CP | 75,32 | CP | 64,71 |
+| (parc domanial et quasi-propriété) |  | CP | 10,48 | CP | 75,32 | CP | 64,71 |
 <!-- /tableau -->
 
 y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 723

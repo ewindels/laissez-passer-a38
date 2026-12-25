@@ -1565,8 +1565,7 @@ Annexe 3 : Masse salariale des établissements passés aux RCE
 | 883 : UTC (Compiègne) | 38 850 338 | 35 318 776 | 3 531 562 | 9,1% |
 | 884 : UVSQ (Université Versailles |  |  |  |  |
 | Sain | 87 257 721 | 80 116 855 | 7 140 866 | 8,2% |
-| 885 : Valenciennes et du Hainaut- |  |  |  |  |
-| Cambr | 71 098 834 | 69 674 106 | 1 424 728 | 2,0% |
+| 885 : Valenciennes et du Hainaut-Cambr | 71 098 834 | 69 674 106 | 1 424 728 | 2,0% |
 | 886 : Amiens | 130 457 237 | 129 047 386 | 1 409 851 | 1,1% |
 | 887 : Arras | 90 879 089 | 86 962 247 | 3 916 842 | 4,3% |
 | 888 : Bordeaux III | 65 802 565 | 62 596 901 | 3 205 664 | 4,9% |

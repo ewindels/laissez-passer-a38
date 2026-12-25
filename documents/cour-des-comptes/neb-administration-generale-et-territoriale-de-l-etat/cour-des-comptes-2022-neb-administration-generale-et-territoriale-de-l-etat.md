@@ -1354,8 +1354,7 @@ Tableau n° 17 : résultats de certains indicateurs PAP du programme 216
 | Taux de réussite pour les autres contentieux (hors contentieux des étrangers) devant les juridictions administratives et judiciaires Unité : % | 77,80 | 75,5 | 80 | 77,62 |
 | Coût de la protection fonctionnelle par agents du ministère de l’intérieur Unité : € | 72,33 | 79,36 | 75 | 76,1 |
 | Coût moyen du litige – contentieux des étrangers Unité : € | 498,27 | 424,42 | 360 | 419,8 |
-| Coût moyen de la protection auto- | 99,8 |  |  |  |
-| assurantielle des véhicules opérationnels |  | 143,39 | 120 | 41,64 |
+| Coût moyen de la protection auto-assurantielle des véhicules opérationnels | 99,8 | 143,39 | 120 | 41,64 |
 | Unité : € |  |  |  |  |
 | Coût des refus de concours de la force publique Unité : € | 2 719,51 | 2181,48 | 3 000 | 2 719,36 |
 | Taux de couverture des besoins de formation à la prise de poste Unité : % | 69 | 82,1 | 85 | 91 |

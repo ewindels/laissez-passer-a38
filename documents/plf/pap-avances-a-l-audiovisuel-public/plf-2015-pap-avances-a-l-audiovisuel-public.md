@@ -2255,17 +2255,17 @@ Cet indicateur mesure le nombre de vidéos vues sur les sites de France 24 et de
 <!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 844 France Médias Monde 79 -->
 
 <!-- tableau id=p079-t113 pages=79 -->
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| millions / semaines millions / semaines | 1,0 | 1,3 |  | Stabilité | Stabilité |
-| + | 0,5 | 0,4 |  | Stabilité | Stabilité |
-| millions / semaines millions / semaines | 0,6 | 1,4 |  | Stabilité | Stabilité |
-| + | 0,5 | 0,5 |  | Stabilité | Stabilité |
-|  | 40 | 37 |  | Stabilité | Stabilité |
-| millions / semaines millions / semaines | 6,7 | 7,0 |  | Stabilité | Stabilité |
-| + | 6,1 | 6,0 |  | Stabilité | Stabilité |
-| millions / semaines | 0,6 | 1,0 |  | Stabilité | Stabilité |
-| + | 14 | 14 |  | Stabilité | Stabilité |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Europe | millions / semaines | 1,0 | 1,3 |  | Stabilité | Stabilité | n.d. |
+| Maghreb | millions / semaines | 0,5 | 0,4 |  | Stabilité | Stabilité | n.d. |
+| Asie | millions / semaines | 0,6 | 1,4 |  | Stabilité | Stabilité | n.d. |
+| Amérique latine / Caraïbes | millions / semaines | 0,5 | 0,5 |  | Stabilité | Stabilité | n.d. |
+| Nombre de pays sondés |  | 40 | 37 |  | Stabilité | Stabilité | n.d. |
+| 2.1.3 - MCD | millions / semaines | 6,7 | 7,0 |  | Stabilité | Stabilité | Stabilité |
+| › Moyen-Orient | millions / semaines | 6,1 | 6,0 |  | Stabilité | Stabilité | n.d. |
+| › Maghreb-Afrique | millions / semaines | 0,6 | 1,0 |  | Stabilité | Stabilité | n.d. |
+| › Nombre de pays sondés |  | 14 | 14 |  | Stabilité | Stabilité | n.d. |
 <!-- /tableau -->
 
 2017 Cible

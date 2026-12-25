@@ -5666,8 +5666,7 @@ morales en 202320
 | › | 3 005 | 87 | supprimé | 5 | 0 | supprimé |
 | › lourds |  |  |  |  |  |  |
 |  |  |  | en 202321 |  |  | en 2023 |
-| › Vélos, deux- |  |  |  |  |  |  |
-| › trois roues et quadricycles | 13 404 | 13 | Inchangé | 200 | 0 | Inchangé |
+| › Vélos, deux-trois roues et quadricycles | 13 404 | 13 | Inchangé | 200 | 0 | Inchangé |
 | Total | 105 420 | 386 | ≃ 80 | 3 648 | 19 | ≃ 15 |
 <!-- /tableau -->
 

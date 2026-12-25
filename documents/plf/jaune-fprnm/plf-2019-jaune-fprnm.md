@@ -750,8 +750,7 @@ Au 31 décembre 2017en millions d’euros
 | Le Bourg-d’Oisans | 38 | MVT/I |  |  |  |  |  |  |
 | + |  |  | 0 |  | 0,2 (3) |  | 0,2 |  |
 | Millau | 12 | MVT | 0 |  | 1 (3) |  | 1 | 0,6 |
-| Pointis-de- | 31 | MVT |  |  |  |  |  |  |
-| Rivière |  |  | 0 |  | 0,4 (3) |  | 0,4 | 0,4 |
+| Pointis-de-Rivière | 31 | MVT | 0 |  | 0,4 (3) |  | 0,4 | 0,4 |
 | Soleil-Levant | 972 | MVT | 0 |  |  | 0,2 (2) | 0,2 |  |
 | › Xynthia (Charente- | 17 |  |  |  |  |  |  |  |
 | + |  | Sub. M | 0 |  | 0,5 (2) | 0,5 (2) | 1 | 1 |

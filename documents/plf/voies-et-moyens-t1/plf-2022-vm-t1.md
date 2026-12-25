@@ -4545,8 +4545,7 @@ Le PLF pour 2022 prévoit un montant de 395 M€, moyenne observée ces derniè
 | + |  | 20 000 |  |  |  |  |  |  |
 | › 3143 Soutien exceptionnel de l'État au profit de la collectivité territoriale de Corse confrontée à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire |  |  | 4 400 | -4 400 |  |  |  |  |
 | + |  | 4 400 |  |  |  |  |  |  |
-| › 3144 Soutien exceptionnel de l'État au profit de St- | 1 369 |  |  |  |  |  |  |  |
-| › Pierre-et-Miquelon, Saint-Martin, Saint-Barthélémy et |  | 1 400 |  |  |  |  |  |  |
+| › 3144 Soutien exceptionnel de l'État au profit de St-Pierre-et-Miquelon, Saint-Martin, Saint-Barthélémy et | 1 369 | 1 400 |  |  |  |  |  |  |
 | › Wallis-et-Futuna confrontées à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire |  |  |  |  |  |  |  |  |
 | › 3145 Prélèvement sur les recettes de l'État au titre de la compensation de la réduction de 50 % des valeurs locatives de TFPB et de CFE des locaux industriels |  | 3 290 000 | 3 523 200 | 118 730 |  |  |  | 3 641 930 |
 | › 3146 Prélèvement sur les recettes de l'État au titre de la compensation des communes et EPCI contributeurs au fonds national de garantie individuelle des ressources (FNGIR) subissant une perte de base de cotisation foncière des entreprises |  | 900 | 900 | 100 |  |  |  | 1 000 |

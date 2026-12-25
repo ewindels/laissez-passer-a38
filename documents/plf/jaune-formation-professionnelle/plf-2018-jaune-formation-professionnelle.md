@@ -1174,10 +1174,8 @@ Dépenses des Régions consacrées à la formation professionnelle, à l'apprent
 
 |  | Formation professionnelle continue | Apprentissage | Accueil, information, orientation et accompagnement | Formations sanitaires et sociales | Etudes et évaluation | Dépenses totales |
 | --- | --- | --- | --- | --- | --- | --- |
-| Auvergne-Rhône- |  |  |  |  |  |  |
-| Alpes | 183 098 | 197 808 | 20 271 | 125 401 | 13 | 526 591 |
-| Bourgogne- |  |  |  |  |  |  |
-| Franche-Comté | 119 536 | 85 526 | 8 340 | 46 163 | 123 | 259 688 |
+| Auvergne-Rhône-Alpes | 183 098 | 197 808 | 20 271 | 125 401 | 13 | 526 591 |
+| Bourgogne-Franche-Comté | 119 536 | 85 526 | 8 340 | 46 163 | 123 | 259 688 |
 | Bretagne | 117 141 | 76 878 | 5 981 | 55 691 | 275 | 255 966 |
 | Centre-Val de Loire | 103 238 | 95 376 | 5 530 | 44 157 | 230 | 248 531 |
 | Corse | 23 826 | 12 115 | 1 235 | 1 831 | 91 | 39 098 |
@@ -1188,8 +1186,7 @@ Dépenses des Régions consacrées à la formation professionnelle, à l'apprent
 | Nouvelle Aquitaine | 215 779 | 199 468 | 18 753 | 99 280 | 122 | 533 402 |
 | Occitanie | 282 139 | 124 256 | 13 685 | 84 163 | 531 | 504 774 |
 | Pays-de-la-Loire | 133 605 | 144 713 | 5 798 | 47 308 | 186 | 331 610 |
-| Provence-Alpes- |  |  |  |  |  |  |
-| Côte-d'Azur | 181 354 | 91 896 | 15 744 | 102 978 | 2 991 | 394 963 |
+| Provence-Alpes-Côte-d'Azur | 181 354 | 91 896 | 15 744 | 102 978 | 2 991 | 394 963 |
 | Total France métropolitaine | 2 224 992 | 1 913 510 | 157 010 | 1 086 519 | 5 202 | 5 387 233 |
 | Guadeloupe | nd | nd | nd | nd | nd | nd |
 | Guyane | nd | 3 287 | nd | nd | nd | 3 287 |
@@ -1229,8 +1226,7 @@ Structure des dépenses de la formation professionnelle par Région en 2016 (en 
 |  | Part des dépenses de FPC dans les dépenses totales | Part des dépenses d'apprentissage dans les dépenses totales | Part des dépenses "Accueil, information, orientation et accompagnement" dans les dépenses totales | Part des dépenses de formations sanitaires et sociales dans les dépenses totales | Part des dépenses d'études et de l'évaluation dans les dépenses totales | Dépenses totales |
 | --- | --- | --- | --- | --- | --- | --- |
 | Auvergne-Rhône-Alpes | 34,8 | 37,6 | 3,8 | 23,8 | 0,0 | 100,0 |
-| Bourgogne-Franche- |  |  |  |  |  |  |
-| Comté | 46,0 | 32,9 | 3,2 | 17,8 | 0,0 | 100,0 |
+| Bourgogne-Franche-Comté | 46,0 | 32,9 | 3,2 | 17,8 | 0,0 | 100,0 |
 | Bretagne | 45,8 | 30,0 | 2,3 | 21,8 | 0,1 | 100,0 |
 | Centre-Val de Loire | 41,5 | 38,4 | 2,2 | 17,8 | 0,1 | 100,0 |
 | Corse | 60,9 | 31,0 | 3,2 | 4,7 | 0,2 | 100,0 |
@@ -1241,8 +1237,7 @@ Structure des dépenses de la formation professionnelle par Région en 2016 (en 
 | Nouvelle Aquitaine | 40,5 | 37,4 | 3,5 | 18,6 | 0,0 | 100,0 |
 | Occitanie | 55,9 | 24,6 | 2,7 | 16,7 | 0,1 | 100,0 |
 | Pays-de-la-Loire | 40,3 | 43,6 | 1,7 | 14,3 | 0,1 | 100,0 |
-| Provence-Alpes-Côte- |  |  |  |  |  |  |
-| d'Azur | 45,9 | 23,3 | 4,0 | 26,1 | 0,8 | 100,0 |
+| Provence-Alpes-Côte-d'Azur | 45,9 | 23,3 | 4,0 | 26,1 | 0,8 | 100,0 |
 | Total France métropolitaine | 41,3 | 35,5 | 2,9 | 20,2 | 0,1 | 100,0 |
 | Guadeloupe | nd | nd | nd | nd | nd | nd |
 | Guyane | nd | nd | nd | nd | nd | nd |

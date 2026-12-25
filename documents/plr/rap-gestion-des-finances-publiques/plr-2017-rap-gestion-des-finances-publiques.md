@@ -1728,8 +1728,7 @@ ENTRÉES RÉALISÉES EN 2017
 
 | (En ETP) Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- |
-| Primo- |  |  |  | 3 075 |
-| recrutements 6 | 139 | 267 | 2 663 |  |
+| Primo-recrutements 6 | 139 | 267 | 2 663 | 3 075 |
 | Autres entrées 16 | 382 | 501 | 499 | 1 398 |
 | Total 22 | 521 | 768 | 3 162 | 4 473 |
 <!-- /tableau -->

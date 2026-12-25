@@ -1890,8 +1890,7 @@ Pour les enfants de trois ans à moins de six ans, l’accès à l’école pré
 | des cotisations | 5 518 | 1 051 | 6 568 |  |
 | › Complément de libre choix du mode de garde pour une assistante maternelle | 5 090 | 847 | 5 937 | Branche famille Branche famille |
 | › Complément de libre choix du mode de garde pour une garde à domicile | 238 | 81 | 318 |  |
-| › Complément de libre choix du mode de garde en mode prestataire (hors micro- |  |  |  |  |
-| › crèche) | 120 | 100 | 220 | Branche famille Etat |
+| › Complément de libre choix du mode de garde en mode prestataire (hors micro-crèche) | 120 | 100 | 220 | Branche famille Etat |
 | › Déduction forfaitaire | 70 | 23 | 93 |  |
 | Soutien à l'accueil individuel pour les familles et les professionnels | 175 |  | 175 |  |
 | › Relais petite enfance (y compris bonus territoire) | 162 |  | 162 | Branche famille |

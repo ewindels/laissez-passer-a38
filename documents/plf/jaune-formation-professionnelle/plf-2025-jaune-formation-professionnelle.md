@@ -1969,26 +1969,19 @@ TABLEAU DE SYNTHESE DES FRAIS DE GESTION DES TRANSITIONS PRO EN 2023
 | En million d’euros › CPIR | Produits de formation | Dotation › 2023 | Evolution de la dotation › 2022/2023 | Frais de gestion | En million d’euros › Taux de frais de gestion sur | En million d’euros › ETP en N |
 | --- | --- | --- | --- | --- | --- | --- |
 | dotation |  |  |  |  |  |  |
-| Auvergne- |  |  |  |  |  |  |
-| Rhône-Alpes | 74,9 | 72,2 | 11% | 5,5 | 7,54% | 63 |
-| Bourgogne- |  |  |  |  |  |  |
-| Franche- | 17,0 |  |  |  |  |  |
-| Comté |  | 15,5 | -7% | 1,5 | 9,87% | 20 |
+| Auvergne-Rhône-Alpes | 74,9 | 72,2 | 11% | 5,5 | 7,54% | 63 |
+| Bourgogne-Franche-Comté | 17,0 | 15,5 | -7% | 1,5 | 9,87% | 20 |
 | Bretagne | 27,5 | 20,9 | -6% | 1,7 | 7,99% | 21 |
-| Centre Val- | 19,0 |  |  |  |  |  |
-| de-Loire |  | 15,2 | -6% | 1,6 | 10,78% | 16 |
+| Centre Val-de-Loire | 19,0 | 15,2 | -6% | 1,6 | 10,78% | 16 |
 | Grand Est | 41,1 | 32,4 | -6% | 3,3 | 10,14% | 34 |
-| Hauts-de- | 51,3 |  |  |  |  |  |
-| France |  | 41,7 | 18% | 3,6 | 8,52% | 40 |
-| Île-de- | 200,5 |  |  |  |  |  |
-| France |  | 161,8 | -8% | 14,0 | 8,63% | 106 |
+| Hauts-de-France | 51,3 | 41,7 | 18% | 3,6 | 8,52% | 40 |
+| Île-de-France | 200,5 | 161,8 | -8% | 14,0 | 8,63% | 106 |
 | Normandie | 26,8 | 19,7 | -7% | 1,9 | 9,53% | 23 |
 | Nouvelle | 43,6 |  |  |  |  |  |
 | Aquitaine |  | 35,7 | -7% | 3,8 | 9,43% | 34 |
 | Occitanie | 44,0 | 43,4 | 14% | 3,3 | 7,69% | 40 |
 | PACA | 34,6 | 34,0 | -6% | 2,8 | 8,10% | 28 |
-| Pays-de-la- | 34,7 |  |  |  |  |  |
-| Loire |  | 27,7 | -2% | 2,8 | 10,04% | 29 |
+| Pays-de-la-Loire | 34,7 | 27,7 | -2% | 2,8 | 10,04% | 29 |
 | Corse | 2,5 | 2,3 | 13% | 0,4 | 15,48% | 3 |
 | Guadeloupe |  | nc | nc | nc | nc | nc |
 | Guyane | 0,8 | 0,8 | -7% | nc | nc | 3 |

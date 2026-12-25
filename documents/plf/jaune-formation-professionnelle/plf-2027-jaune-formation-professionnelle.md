@@ -2389,10 +2389,8 @@ Tableau 3. Dépenses des régions en faveur de la formation professionnelle cont
 | Région | Fonctionnement* › Total | Fonctionnement* › En faveur des PRE ** | Fonctionnement* › Dont délégatio ns à France Travail*** | Fonctionnement* › En faveur des actifs occupés | Fonctionnement* › Autres dépense s **** | Rémuné ration des stagiaire s | Investi sseme nt ***** | Ensembl e de la formati on |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  | professi onnelle continu e |
-| Auvergne-Rhône- |  |  |  |  |  |  |  |  |
-| Alpes | 75,9 | 72,3 | 0,0 | 0 | 3,6 | 40,4 | 2,1 | 118,5 |
-| Bourgogne-Franche- |  |  |  |  |  |  |  |  |
-| Comté | 88,4 | 79,5 | 0,1 | 1,4 | 7,5 | 53,7 | 0,3 | 142,4 |
+| Auvergne-Rhône-Alpes | 75,9 | 72,3 | 0,0 | 0 | 3,6 | 40,4 | 2,1 | 118,5 |
+| Bourgogne-Franche-Comté | 88,4 | 79,5 | 0,1 | 1,4 | 7,5 | 53,7 | 0,3 | 142,4 |
 | Bretagne | 88,1 | 88,1 | 0,0 | 0 | 0 | 8,9 | 0 | 97 |
 | Centre-Val de Loire | 75,3 | 61,5 | 0,4 | 0,3 | 13,5 | 44,7 | 0,1 | 120,1 |
 | Corse | 14 | 12,6 | 0,0 | 1,4 | 0 | 0 | 0 | 14 |

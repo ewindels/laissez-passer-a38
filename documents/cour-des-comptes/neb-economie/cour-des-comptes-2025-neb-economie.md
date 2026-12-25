@@ -790,8 +790,7 @@ Tableau n° 7 :  dispositif d’aide aux entreprises électro-intensives – P13
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Tarifs réduits d'accise sur l'électricité pour les entreprises grandes consommatrices d'énergie (dépenses fiscales) | 1,5 | 1,4 | 1,4 | 1,4 | 1,4 | 1,002 | 0,85 |
 | Aide au titre de la compensation |  |  |  |  |  | 909,0 |  |
-| carbone des entreprises électro- | 0,3 | 0,4 | 0,3 | 0,8 | 0,9 |  | 0,91 |
-| intensives (dépense budgétaire) |  |  |  |  |  | 4 |  |
+| carbone des entreprises électro-intensives (dépense budgétaire) | 0,3 | 0,4 | 0,3 | 0,8 | 0,9 | 4 | 0,91 |
 | Aide au paiement des factures de gaz et d'électricité (dépense budgétaire) |  |  | 0,1 | 1,1 | 1,0 | 0,004 | n.c. |
 | Total | 1,76 | 1,80 | 1,80 | 3,29 | 3,28 | 2,056 | 1,76 |
 <!-- /tableau -->
