@@ -16861,9 +16861,9 @@ V – ASPECTS FINANCIERS
 | Niveau | Opérations | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements hors TF (4) | AE › Ecart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OP | AOA-CMI | 82 380 000 | - | - | 83 314 785 | 934 785,43 | 62 601 906 | - | 95 477 813 | 32 875 907 |
-| ACT | COMCEPT | - | - | - | - | - | 16 545 291 | - | 10 609 775 - | 5 935 516 |
+| ACT | COMCEPT | - | - | - | - | - | 16 545 291 | - | 10 609 775 | -5 935 516 |
 | ACT | SYRACUSE IV | 500 000 000 | - | 35 500 000 | - | -464 500 000,00 | 132 334 535 | - | 235 945 808 | 103 611 273 |
-| ACT | SYRACUSE III | - | - | - | - | - | 6 181 064 | - | 5 533 864 - | 647 200 |
+| ACT | SYRACUSE III | - | - | - | - | - | 6 181 064 | - | 5 533 864 | -647 200 |
 | Total |  | 582 380 000 | - | 35 500 000 | 83 314 785 | -463 565 215 | 217 662 796 | - | 347 567 260 | 129 904 464 |
 <!-- /tableau -->
 
