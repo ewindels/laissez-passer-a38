@@ -2307,10 +2307,12 @@ Tableau 2 ● Contributions sociales (hors CSG), impôts et taxes bruts affecté
 | Contribution des OC au financement forfaitaire des médecins traitants | 300 | 365 | 21,8 | 328 | -10,1 | 296 | -9,9 | 296 | 0,0 |
 | Contributions sur avantages de retraite et de préretraite | 329 | 283 | -14,2 | 312 | 10,2 | 296 | -5,1 | 299 | 1,2 |
 | Droits de plaidoirie | 95 | 108 | 12,9 | 105 | -2,4 | 108 | 2,8 | 115 | 6,7 |
-| Redevance au titre de l'utilisation des fréquences (licence UMTS) Contribution exceptionnelle à la prise en charge des dépenses liées à la Covid-19 | 18 - 0 | 12 -34,2 971 ++ |  | 13 11,8 508 -47,6 |  | 13 0,0 - -- |  | 13 0,0 - - |  |
+| Redevance au titre de l'utilisation des fréquences (licence UMTS) | 18 | 12 | -34,2 | 13 | 11,8 | 13 | 0,0 | 13 | 0,0 |
+| Contribution exceptionnelle à la prise en charge des dépenses liées à la Covid-19 | - 0 | 971 | \++ | 508 | -47,6 | - | -- | - | - |
 | Prélèvement social et de solidarité sur le capital | 16 | - 23 | -- | - 7 | \++ | - | \++ | - | - |
-| Taxes sur les produits alimentaires Autres contributions, impôts et taxes | 132 15 | - 8 --76 ++ |  | - 2 ++ 65 -14,5 |  | - ++ 65 0,6 |  | - - 65 -0,2 |  |
-| Recettes indéterminées pour compensations exonération des travailleurs indépendants | - | - | - | - | - | 65 | - | 699 ++ |  |
+| Taxes sur les produits alimentaires | 132 | - 8 | -- | - 2 | \++ | - | \++ | - | - |
+| Autres contributions, impôts et taxes | 15 | 76 | \++ | 65 | -14,5 | 65 | 0,6 | 65 | -0,2 |
+| Recettes indéterminées pour compensations exonération des travailleurs indépendants | - | - | - | - | - | 65 | - | 699 | \++ |
 <!-- /tableau -->
 
 ###### Encadré 2 ● Les taxes sur le tabac
