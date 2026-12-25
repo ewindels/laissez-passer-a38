@@ -1273,8 +1273,11 @@ Les biens dont l’État est propriétaire représentent 85 % de la valeur total
 Depuis 2016, l’évolution à la hausse de la valeur du parc contrôlé par l’État se concentre essentiellement sur les ministères de la Justice (23 %) et de la transition écologique et solidaire (13 %). Au cours de l’année 2018, le ministère de l’Intérieur a mis en service la Direction régionale de la police judiciaire de la préfecture de police de Paris (pour 162 500 000 €) et le ministère de la Justice de nouvelles enceintes pénitentiaires (la Santé à Paris pour 211 000 000 €, Aix-Luynes 2 à Aix-en-Provence pour 120 000 000 € et les Baumettes 2 à Marseille pour 117 000 000 €).
 
 <!-- tableau id=p040-t608 pages=40-41 -->
-| Ministère › Europe et Affaires étrangères | Année › 2 016 2 017 2018 | Propriétaire État › 4 714 380 967 4 735 606 441 4 529 878 979 | Mise à disposition › 472 917 697 5 187 298 664 472 770 293 5 208 376 734 412 984 289 4 942 863 268 | Total (en € arrondi à l'unité la plus proche) › 472 917 697 5 187 298 664 472 770 293 5 208 376 734 412 984 289 4 942 863 268 |
+| Ministère | Année | Propriétaire État | Mise à disposition | Total (en € arrondi à l'unité la plus proche) |
 | --- | --- | --- | --- | --- |
+| Europe et Affaires étrangères | 2 016 | 4 714 380 967 | 472 917 697 | 5 187 298 664 |
+| + | 2 017 | 4 735 606 441 | 472 770 293 | 5 208 376 734 |
+| + | 2018 | 4 529 878 979 | 412 984 289 | 4 942 863 268 |
 | Agriculture et Alimentation | 2 016 | 418 552 505 | 39 085 005 | 457 637 510 |
 | + | 2 017 | 435 308 063 | 31 529 721 | 466 837 784 |
 | + | 2018 | 454 698 977 | 28 998 210 | 483 697 188 |

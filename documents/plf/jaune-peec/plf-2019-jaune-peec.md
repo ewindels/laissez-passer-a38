@@ -675,14 +675,12 @@ Décret enveloppes du 12 mars 2012 (dans sa version initiale) : Engagements (en 
 | Emploi (millions d'euros) | Enveloppe minimale (décret) › 2012 | Enveloppe minimale (décret) › 2013 | Enveloppe minimale (décret) › 2014 | Enveloppe maximale (décret) › 2012 | Enveloppe maximale (décret) › 2013 | Enveloppe maximale (décret) › 2014 | Enveloppe cible › 2012 | Enveloppe cible › 2013 | Enveloppe cible › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aides personnes physiques |  |  |  |  |  |  |  |  |  |
-| Prêts accession et prêts travaux | 640 640 640 dont 425 dont 425 dont 425 pour le II pour le II pour le II |  |  | 790 790 790 dont 260 dont 260 dont 260 pour le III pour le III pour le III |  |  |  |  |  |
-|  |  |  |  |  |  |  | 750 750 750 |  |  |
-| Autres aides en faveur des personnes physiques |  |  |  |  |  |  | 285 |  |  |
-| + | 240 | 235 | 210 | 300 | 290 | 260 |  | 275 | 250 |
+| Prêts accession et prêts travaux | 640<br>dont 425 pour le II | 640<br>dont 425 pour le II | 640<br>dont 425 pour le II | 790<br>dont 260 pour le III | 790<br>dont 260 pour le III | 790<br>dont 260 pour le III | 750 | 750 | 750 |
+| Autres aides en faveur des personnes physiques | 240 | 235 | 210 | 300 | 290 | 260 | 285 | 275 | 250 |
 | Aides personnes morales |  |  |  |  |  |  |  |  |  |
 | Dotations en fonds propres et subventions au logement social | 220 | 220 | 220 | 275 | 275 | 275 | 260 | 260 | 260 |
 | Dotations en quasi-fonds propres et prêts in fine au logement social | 330 | 330 | 330 | 410 | 410 | 410 | 390 | 390 | 390 |
-| Autres aides en faveur du logement social et intermédiaire | 245 | 245 | 245 | 305 305 305 dont 60 dont 60 dont 60 pour le VI pour le VI pour le VI |  |  | 290 | 290 | 290 |
+| Autres aides en faveur du logement social et intermédiaire | 245 | 245 | 245 | 305<br>dont 60 pour le VI | 305<br>dont 60 pour le VI | 305<br>dont 60 pour le VI | 290 | 290 | 290 |
 | Prêts en faveur de l'AFL | 0 | 0 | 0 | 300 | 200 | 100 | 300 | 200 | 100 |
 | Aides très sociales |  |  |  |  |  |  |  |  |  |
 | Structures collectives | 90 | 90 | 90 | 110 | 110 | 110 | 105 | 105 | 105 |
@@ -849,16 +847,16 @@ Les enveloppes minimales et maximales consacrées aux aides aux personnes morale
 | Emploi | Dénomination | enveloppes minimales › 2015 | enveloppes minimales › 2016 | enveloppes minimales › 2017 | enveloppes minimales › 2018 | enveloppes minimales › 2019 | enveloppes maximales › 2015 | enveloppes maximales › 2016 | enveloppes maximales › 2017 | enveloppes maximales › 2018 | enveloppes maximales › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Logement locatif social | Total LLS | 1098 | 1074 | 1064 | 1067 | 1075 | 1464 | 1431 | 1418 | 1423 | 1434 |
-| › | Subventions | 140 |  |  |  |  |  |  |  |  |  |
-| › | Dotations fonds propres |  |  |  |  |  | 110 | 90 | 70 | 70 | 70 |
-| › | Prêts logement social PLUS / PLAI et LLTS (OM) | 500 | 620 | 625 | 625 | 630 |  |  |  |  |  |
-| › | Prêts in fine | 160 | 160 | 160 | 160 | 160 |  |  |  |  |  |
-| › | Prêts PLS et PSLA |  |  |  |  |  | 190 | 193 | 196 | 199 | 202 |
-| › | Structures collectives | 100 | 100 | 100 | 100 | 100 |  |  |  |  |  |
-| › | Prêts Réhabilitation |  |  |  |  |  | 50 | 70 | 70 | 70 | 70 |
-| › Logement locatif intermédiaire | Total logement intermédiaire | 112 | 114 | 116 | 118 | 120 | 160 | 163 | 166 | 169 | 172 |
-| › | Prêts PLI - logement familial et colocation |  |  |  |  |  |  |  |  |  |  |
-| › | Dotation F.P. Logement familial et colocation |  |  |  |  |  | 80 | 82 | 83 | 85 | 86 |
+|  | Subventions | 140 |  |  |  |  |  |  |  |  |  |
+|  | Dotations fonds propres |  |  |  |  |  | 110 | 90 | 70 | 70 | 70 |
+|  | Prêts logement social PLUS / PLAI et LLTS (OM) | 500 | 620 | 625 | 625 | 630 |  |  |  |  |  |
+|  | Prêts in fine | 160 | 160 | 160 | 160 | 160 |  |  |  |  |  |
+|  | Prêts PLS et PSLA |  |  |  |  |  | 190 | 193 | 196 | 199 | 202 |
+|  | Structures collectives | 100 | 100 | 100 | 100 | 100 |  |  |  |  |  |
+|  | Prêts Réhabilitation |  |  |  |  |  | 50 | 70 | 70 | 70 | 70 |
+| Logement locatif intermédiaire | Total logement intermédiaire | 112 | 114 | 116 | 118 | 120 | 160 | 163 | 166 | 169 | 172 |
+|  | Prêts PLI - logement familial et colocation |  |  |  |  |  |  |  |  |  |  |
+|  | Dotation F.P. Logement familial et colocation |  |  |  |  |  | 80 | 82 | 83 | 85 | 86 |
 <!-- /tableau -->
 
 Source : Convention État-UESL du 2 décembre 2014
