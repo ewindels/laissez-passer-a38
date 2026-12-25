@@ -170,7 +170,7 @@ La loi « Climat et résilience » du 22 août 2021 fixe notamment l'objecti
 
 La méthodologie utilisée pour mesurer la consommation d'espace à l'aide des fichiers fonciers et celle utilisée pour mesurer l'artificialisation nette des sols avec l'OCS GE (et donc les surfaces artificialisées et non artificialisées) sont toutes deux disponibles sur le Portail de l'artificialisation des sols.
 
-## Sols artificialisés et non artificialisés en France en 2021 Artiﬁcialisé perméable Artiﬁcialisé imperméable
+## Sols artificialisés et non artificialisés en France en 2021 Artificialisé perméable Artificialisé imperméable
 
 0,6 % Végétation résidentielle
 
@@ -200,7 +200,7 @@ Bois, prairies
 
 Agriculture 52,6 %
 
-## Non artiﬁcialisé
+## Non artificialisé
 
 Note : L’intitulé « sable, rochers, eaux » inclut l’aquaculture (0,010 %) et les sols réaffectés comme non artificialisés (0,010 %). Les « sols sans végétation » sont des terrains stabilisés et compactés, recouverts de matériaux minéraux (voies ferrées, chemins, carrières, chantiers, etc.). Ils incluent les sols réaffectés comme étant artificialisés (0,120 %) et les sols composites (moins de 0,001 %). Lecture : 52,6 % de la superficie de la France hors Guyane correspond à des terrains non artificialisés dédiés à l’agriculture. Champ : France hors Guyane. Sources : Insee ; IGN, référentiel OCS GE.
 

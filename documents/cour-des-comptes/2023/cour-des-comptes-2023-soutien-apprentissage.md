@@ -120,11 +120,11 @@ Renforcer les exigences en matière de qualité des formations et de lutte contr
 
 Cibler la dépense vers
 
-les publics prioritaires et les actions permettant de monter en qualiﬁcation
+les publics prioritaires et les actions permettant de monter en qualification
 
 €
 
-Mettre en place un pilotage stratégique des priorités intégrant l’enjeu de la soutenabilité ﬁnancière
+Mettre en place un pilotage stratégique des priorités intégrant l’enjeu de la soutenabilité financière
 
 <!-- p. 7 -->
 <!-- entete-page: COUR DES COMPTES 7 -->

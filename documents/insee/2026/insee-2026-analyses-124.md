@@ -78,7 +78,7 @@ Le parc automobile se renouvelle progressivement, dans les ZFE comme en dehors, 
 
 # 2. Évolution des émissions polluantes des voitures entre 2014 et 2024
 
-Oxydes d'azote (NOx) Particules ﬁnes (PM2,5) Dioxyde de carbone (CO2) en %
+Oxydes d'azote (NOx) Particules fines (PM2,5) Dioxyde de carbone (CO2) en %
 
 0
 
@@ -119,7 +119,7 @@ Insee Analyses l n° 124 l Août 2026 hausse, 5,8 points sont attribuables au d
 <!-- p. 3 -->
 <!-- entete-page: en place une ZFE figure 3. Sur cette 3. Effets des zones à faibles émissions (ZFE) sur le parc de voitures -->
 
-Évolution observée Évolution contrefactuelle sans ZFE Intervalle de conﬁance
+Évolution observée Évolution contrefactuelle sans ZFE Intervalle de confiance
 
 100 en %
 
@@ -178,7 +178,7 @@ Insee Analyses l n° 124 l Août 2026
 
 Les ZFE contribuent à réduire les émissions polluantes du parc automobile, mais cet effet reste là aussi limité au regard de la baisse tendancielle liée au renouvellement du parc. Comme pour l’analyse de la composition du parc, cette contribution est mesurée sur une période de cinq ans, allant de trois ans avant la mise en place de la ZFE à deux ans après. Sur cette période, les émissions d’oxydes d’azote diminuent de 38,9 % dans les intercommunalités dotées d’une ZFE, dont 4,6 points sont attribuables au dispositif figure 4. Pour les particules fines, la baisse totale atteint 31,1 %, avec une contribution des ZFE de seulement 1,4 point. L’effet est plus marqué pour les oxydes d’azote, car les normes Euro récentes ont fortement réduit ces émissions pour l’ensemble des motorisations. Pour les particules fines, la baisse concerne surtout les véhicules diesel. Les émissions des autres voitures, même anciennes, sont déjà relativement faibles.
 
-Évolution observée Évolution contrefactuelle sans ZFE Intervalle de conﬁance
+Évolution observée Évolution contrefactuelle sans ZFE Intervalle de confiance
 
 en %
 
@@ -187,7 +187,7 @@ en %
 <!-- tableau id=p004-t102 pages=4 -->
 |  |  |  |
 | --- | --- | --- |
-| Oxydes d'azote (NOx) | Particules ﬁnes (PM2,5) | Dioxyde de carbone (CO2) |
+| Oxydes d'azote (NOx) | Particules fines (PM2,5) | Dioxyde de carbone (CO2) |
 <!-- /tableau -->
 
 -10

@@ -76,7 +76,7 @@ Bac+2 Bac+3 Bac+5 ou plus Niveau bac pro1 Niveau CAP1 hors BEP
 
 BEP
 
-eﬀectifs
+effectifs
 
 1 200 000
 
@@ -179,7 +179,7 @@ en %
 <!-- tableau id=p005-t115 pages=5 -->
 |  |
 | --- |
-| 2017 2023 2017 2023 2017 2023 2017 2023 2017 2023 2017 2023 2017 2023 2017 2023 Ensemble sur Secondaire1 BTS DUT/BUT2 Licence Masters Formations Écoles les sept ﬁlières3 professionnelle d'ingénieurs de commerce |
+| 2017 2023 2017 2023 2017 2023 2017 2023 2017 2023 2017 2023 2017 2023 2017 2023 Ensemble sur Secondaire1 BTS DUT/BUT2 Licence Masters Formations Écoles les sept filières3 professionnelle d'ingénieurs de commerce |
 <!-- /tableau -->
 
 60

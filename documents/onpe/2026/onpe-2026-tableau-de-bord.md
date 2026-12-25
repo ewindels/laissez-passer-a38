@@ -81,9 +81,9 @@ Cette page contient les données existantes les plus récentes en date du 30/09/
 
 # 3,5 millions
 
-43% des ménages modestes déclarent avoir souﬀert du froid dans leur logement au cours de l’hiver 2025-2026, pendant au moins 24 heures, soit 8 points de plus que l’ensemble de la population. (2)
+43% des ménages modestes déclarent avoir souffert du froid dans leur logement au cours de l’hiver 2025-2026, pendant au moins 24 heures, soit 8 points de plus que l’ensemble de la population. (2)
 
-67% des ménages modestes déclarent avoir souﬀert d’un excès de chaleur dans leur logement au cours de l’été 2026 pendant au moins 24 heures, soit 2 points de plus que l’ensemble de la population. (2)
+67% des ménages modestes déclarent avoir souffert d’un excès de chaleur dans leur logement au cours de l’été 2026 pendant au moins 24 heures, soit 2 points de plus que l’ensemble de la population. (2)
 
 31%
 
@@ -571,11 +571,11 @@ d’une limitation volontaire pour contribuer
 
 d’une installation
 
-de chauﬀage
+de chauffage
 
 à la sobriété
 
-insuﬀisante
+insuffisante
 
 ###### Les restrictions financières sont le premier motif de ressenti du froid dans le logement
 
@@ -585,7 +585,7 @@ insuﬀisante
 
 Dans 38 % des cas, les personnes qui ont souffert du froid l’expliquent par la nécessité de limiter le chauffage pour des raisons financières. Ce motif est en augmentation par rapport à 2025 (+1 point). Les plus de 55 ans citent plus régulièrement ce motif que la moyenne des répondants (47 %). Les autres raisons explicatives du froid ressenti sont la mauvaise isolation (35 % en 2026, + 3 points), la rigueur de l’hiver (28 %, + 6 points) et la participation volontaire
 
-d’une panne de chauﬀage
+d’une panne de chauffage
 
 d’une coupure de fournisseur d’énergie suite à une facture impayée
 
@@ -650,7 +650,7 @@ Source : baromètre énergie-info, médiateur national de l’énergie (2026)
 
 "dans mon foyer, la consommation d'énergie est un sujet de préoccupation
 
-"au cours de l'hiver dernier, j'ai restreint le chauﬀage chez moi
+"au cours de l'hiver dernier, j'ai restreint le chauffage chez moi
 
 Champ : France métropolitaine, échantillon de 2 000 personnes.
 
@@ -666,7 +666,7 @@ trop élevées"
 
 "les factures d’énergie
 
-"au cours des 12 derniers mois, j'ai rencontré des diﬀicultés
+"au cours des 12 derniers mois, j'ai rencontré des difficultés
 
 représentent une part importante dans les
 
@@ -740,7 +740,7 @@ Cet indicateur illustre la nécessité pour les ménages en précarité énergé
 
 ###### Fig. 10 • Évolution de 2 des 13 items de la privation matérielle et sociale (%)
 
-Chauﬀer suﬀisamment leur logement
+Chauffer suffisamment leur logement
 
 ###### La proportion de ménages déclarant se priver de chauffage a doublé en 10 ans
 

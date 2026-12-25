@@ -89,15 +89,15 @@ et mer, énergie, transports
 
 ###### 3e chambre
 
-et ﬁnancières de l’État, ﬁnancement de l’économie
+et financières de l’État, financement de l’économie
 
 Éducation, jeunesse et
 
-et institutions ﬁnancières
+et institutions financières
 
 sports, enseignement
 
-publiques, ﬁnances publiques, industrie, télécommunications, commerce et services
+publiques, finances publiques, industrie, télécommunications, commerce et services
 
 supérieur, recherche,
 
@@ -111,13 +111,13 @@ Défense, sécurité intérieure,
 
 Chambre contentieuse
 
-justice, aﬀaires étrangères,
+justice, affaires étrangères,
 
 -Ne formule pas de recommandation
 
 pouvoirs publics constitutionnels, services du
 
-Premier ministre, ﬁnances
+Premier ministre, finances
 
 publiques locales
 
@@ -377,7 +377,7 @@ Les constats et les recomman­ dations sont examinés lors d’un délibéré au
 
 mis en cause
 
-Délibéré d’analyse des réponses et formulation des observations déﬁnitives et des recommanda-
+Délibéré d’analyse des réponses et formulation des observations définitives et des recommanda-
 
 Dans ce cadre et à l’occasion des rapports qu’elles rendent publics 1, elles formulent des recommandations destinées à aider les décideurs publics à améliorer leur gestion ou la conduite des politiques publiques examinées.
 
@@ -489,9 +489,9 @@ Sécurité sociale
 
 Établissements de santé privés
 
-Organismes privés bénéﬁciant de concours publics nationaux
+Organismes privés bénéficiant de concours publics nationaux
 
-Organismes privés bénéﬁciant de concours publics locaux (ex : associations)
+Organismes privés bénéficiant de concours publics locaux (ex : associations)
 
 Établissements sociaux et médico-sociaux privés
 
@@ -844,11 +844,11 @@ Diversité des tableaux cliniques des personnes autistes
 
 Autisme Syndrôme d'Asperger Troubles envahissants du développement
 
-non spéciﬁés
+non spécifiés
 
 Association entre TSA et trouble du dévelopement
 
-4 garçons touchés pour 1 ﬁlle
+4 garçons touchés pour 1 fille
 
 intellectuel pour 30 %
 
@@ -1403,7 +1403,7 @@ GRH
 
 Relations avec les tiers
 
-Situation ﬁnancière
+Situation financière
 
 23 % 21 %
 
@@ -1431,7 +1431,7 @@ Comptabilité
 
 Relations avec les tiers
 
-Situation ﬁnancière
+Situation financière
 
 Achats
 
@@ -2122,7 +2122,7 @@ Les CRC ont, dans plusieurs cas, relevé le caractère déficient de ces projets
 
 Échantillon contrôlé en 2018 et 2019 dans le cadre de l'enquête sur la restauration collective
 
-Conﬂans-Sainte-Honorine
+Conflans-Sainte-Honorine
 
 Colombes
 
@@ -2339,7 +2339,7 @@ Qualité et sécurité
 
 du service
 
-Compensations ﬁnancières pour les risques
+Compensations financières pour les risques
 
 #### €
 
@@ -2347,7 +2347,7 @@ Collectivité territoriale
 
 Financement par le contribuable
 
-- Déﬁnit / organise le service
+- Définit / organise le service
 
 - Fournit les biens nécessaires
 

@@ -215,7 +215,7 @@ Caractéristiques sociodémographiques
 
 Conditions de vie
 
-- Ressources ﬁnancières
+- Ressources financières
 
 - Sexe
 

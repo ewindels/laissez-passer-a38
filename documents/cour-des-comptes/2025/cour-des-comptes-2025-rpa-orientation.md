@@ -254,7 +254,7 @@ De nombreuses études montrent que les choix d’orientation restent très genr
 
 ##### GRAPHIQUE N° 3 | Proportion de filles dans l’effectif (rentrée 2022) – secteurs public et privé sous contrat
 
-Proportion de ﬁlles en terminale
+Proportion de filles en terminale
 
 de la série technologique sciences et technologies de l’industrie
 
@@ -262,7 +262,7 @@ de la série technologique sciences et technologies de l’industrie
 
 et du développent durable STI2D
 
-Proportion de ﬁlles en terminale
+Proportion de filles en terminale
 
 professionnelle des spécialités
 
@@ -270,17 +270,17 @@ professionnelle des spécialités
 
 de production
 
-Proportion de ﬁlles en première générale
+Proportion de filles en première générale
 
 dans la spécialité numérique et sciences informatiques (NSI)
 
 19,2 %
 
-Proportion de ﬁlles dans la spécialité Mathématiques de terminale générale
+Proportion de filles dans la spécialité Mathématiques de terminale générale
 
 40,6 %
 
-84,5 % Proportion de ﬁlles en terminale de la série technologique sciences et techniques sanitaires et sociales  (ST2S)
+84,5 % Proportion de filles en terminale de la série technologique sciences et techniques sanitaires et sociales  (ST2S)
 
 Source : DEPP
 

@@ -24,7 +24,7 @@ errata: []
 
 Juil. 2019
 
-Objectif « Zéro artiﬁcialisation nette» : quels leviers pour protéger les sols ?
+Objectif « Zéro artificialisation nette» : quels leviers pour protéger les sols ?
 
 #### Rapport au ministre de la Transition écologique et solidaire, au ministre de la Cohésion des territoires et des Relations avec les collectivités territoriales
 
@@ -852,9 +852,9 @@ www.strategie.gouv.fr
 
 ##### StrategieGouv
 
-Ce rapport est publié sous la responsabilité éditoriale du commissaire général de France Stratégie. les opinions exprimées engagent leurs auteurs et n’ont pas vocation à reﬂéter la position du gouvernement.
+Ce rapport est publié sous la responsabilité éditoriale du commissaire général de France Stratégie. les opinions exprimées engagent leurs auteurs et n’ont pas vocation à refléter la position du gouvernement.
 
-France Stratégie est un organisme d’études et de prospective, d’évaluation des politiques publiques et de propositions placé auprès du Premier ministre. lieu de débat et de concertation, France Stratégie s’attache à dialoguer avec les partenaires sociaux et la société civile pour enrichir ses analyses et aﬃner ses propositions. Elle donne à ses travaux une perspective européenne et internationale et prend en compte leur dimension territoriale.
+France Stratégie est un organisme d’études et de prospective, d’évaluation des politiques publiques et de propositions placé auprès du Premier ministre. lieu de débat et de concertation, France Stratégie s’attache à dialoguer avec les partenaires sociaux et la société civile pour enrichir ses analyses et affiner ses propositions. Elle donne à ses travaux une perspective européenne et internationale et prend en compte leur dimension territoriale.
 
 Premier ministre
 

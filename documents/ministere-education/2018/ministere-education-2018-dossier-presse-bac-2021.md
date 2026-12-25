@@ -155,25 +155,25 @@ Source : MENESR pour l’année 2015
 
 Part du contrôle continu dans le baccalauréat Suède 100 %
 
-de la note ﬁnale
+de la note finale
 
 ###### ALLEMAGNE 66 %
 
-de la note ﬁnale
+de la note finale
 
 ###### ESPAGNE 60 %
 
-de la note ﬁnale
+de la note finale
 
 ###### Pays-Bas 50 %
 
-de la note ﬁnale
+de la note finale
 
 ###### ITALIE 40 %
 
-de la note ﬁnale à compter de 2018 LUXEMBOURG 33 %
+de la note finale à compter de 2018 LUXEMBOURG 33 %
 
-de la note ﬁnale
+de la note finale
 
 <!-- p. 10 -->
 <!-- pied-page: baccalauréat 2021 | 8 -->
@@ -259,9 +259,9 @@ La remise du rapport sur la voie professionnelle est prévue fin février. Le mi
 
 ###### MAI 2017
 
-Un engagement du président de la République, réafﬁrmé par le Premier ministre dans son discours de politique générale
+Un engagement du président de la République, réaffirmé par le Premier ministre dans son discours de politique générale
 
-10 Jean-Michel Blanquer, ministre de l’Éducation nationale, NOVEMBRE remet à Pierre Mathiot, professeur des universités, 2017 une lettre de mission pour réﬂéchir à l’avenir du baccalauréat
+10 Jean-Michel Blanquer, ministre de l’Éducation nationale, NOVEMBRE remet à Pierre Mathiot, professeur des universités, 2017 une lettre de mission pour réfléchir à l’avenir du baccalauréat
 
 Février Saisine du Conseil supérieur des programmes (CSP) 2018
 
@@ -310,7 +310,7 @@ ANNÉE POUR LES ÉLÈVES DE TERMINALE : 2020/2021 les élèves choisissent d’a
 
 Le baccalauréat est un symbole républicain et un repère pour les élèves. Il est devenu complexe dans son organisation et ne joue plus pleinement son rôle de tremplin vers l’enseignement supérieur. Il est donc nécessaire de le repositionner en le modernisant.
 
-###### Pour simpliﬁer un examen devenu trop complexe
+###### Pour simplifier un examen devenu trop complexe
 
 2 900 sujets à préparer
 
@@ -324,7 +324,7 @@ Mois de juin dédié au baccalauréat dans les lycées, au détriment du travail
 
 Le baccalauréat pèse lourdement sur la vie des lycées et le travail des élèves
 
-Pour les élèves de terminale, concentration des épreuves aux plus gros coefﬁcients durant une seule semaine
+Pour les élèves de terminale, concentration des épreuves aux plus gros coefficients durant une seule semaine
 
 ###### Pour en faire un véritable tremplin vers la réussite dans l’enseignement supérieur
 
@@ -345,7 +345,7 @@ Les lycéens doivent pouvoir approfondir les disciplines et les méthodes qui le
 
 Aujourd’hui, le futur bachelier connait souvent son affectation dans un établissement de l’enseignement supérieur avant d’avoir passé le baccalauréat
 
-Les années de lycée doivent être l’occasion de réﬂéchir et de préparer progressivement son projet pour l’enseignement supérieur
+Les années de lycée doivent être l’occasion de réfléchir et de préparer progressivement son projet pour l’enseignement supérieur
 
 ###### Méthode pour remuscler le baccalauréat
 
@@ -485,7 +485,7 @@ L’enjeu est de transformer le baccalauréat pour lui redonner tout son sens. L
 
 ###### En pratique
 
-Des épreuves communes dans les disciplines étudiées par l’élève. Une prise en compte des bulletins pour une part limitée de la note ﬁnale
+Des épreuves communes dans les disciplines étudiées par l’élève. Une prise en compte des bulletins pour une part limitée de la note finale
 
 Des mesures pour garantir l’égalité entre les candidats et les établissements
 
@@ -507,7 +507,7 @@ Terminale 4 épreuves :
 
 Au retour des vacances de printemps 2 épreuves portant sur les disciplines de spécialité choisies par le candidat
 
-En ﬁn d’année scolaire 2 épreuves communes à tous les candidats :
+En fin d’année scolaire 2 épreuves communes à tous les candidats :
 
 la philosophie dans la grande tradition française, plus que jamais essentielle pour conforter l’esprit critique un oral terminal préparé tout au long du cycle terminal.
 
@@ -558,7 +558,7 @@ Langue vivante 1 et Langue vivante 2
 
 Éducation physique et sportive
 
-Humanités scientiﬁques et numériques
+Humanités scientifiques et numériques
 
 ###### 2 h
 
@@ -676,7 +676,7 @@ Durée 3 h
 
 ###### contemporain
 
-* Horaires spéciﬁques, en lien avec la voie technologique
+* Horaires spécifiques, en lien avec la voie technologique
 
 <!-- p. 23 -->
 <!-- pied-page: baccalauréat 2021 | 21 -->
@@ -685,7 +685,7 @@ Durée 3 h
 
 ###### L’organisation en séries est maintenue
 
-Toutes les séries bénéﬁcient d’enseignements communs :
+Toutes les séries bénéficient d’enseignements communs :
 
 français, philosophie, histoire géographie, enseignement moral et civique, langues vivantes 1 et 2, éducation physique et sportive.
 
@@ -693,7 +693,7 @@ Ces derniers sont complétés, en fonction des séries, par des mathématiques, 
 
 STMG Sciences et technologies du management et de la gestion
 
-Un enseignement spéciﬁque au choix en terminale : gestion et ﬁnance, mercatique, ressources humaines et communication, système d’information de gestion ; enseignements facultatifs
+Un enseignement spécifique au choix en terminale : gestion et finance, mercatique, ressources humaines et communication, système d’information de gestion ; enseignements facultatifs
 
 ST2S Sciences et technologies de la santé et du social
 
@@ -725,7 +725,7 @@ Enseignements technologiques transversaux ; une spécialité au choix : architec
 
 STL Sciences et technologies de laboratoire
 
-Enseignements spéciﬁques : chimie-biochimie-sciences du vivant, mesure et instrumentation, biotechnologies, sciences physiques et chimiques en laboratoire ; enseignements facultatifs
+Enseignements spécifiques : chimie-biochimie-sciences du vivant, mesure et instrumentation, biotechnologies, sciences physiques et chimiques en laboratoire ; enseignements facultatifs
 
 STD2A Sciences et technologies du design et des arts appliqués
 
@@ -810,7 +810,7 @@ En seconde en 2018
 
 #### En première en 2019
 
-Rentrée Léo a opté pour une première générale. 2019 Son parcours se composera de trois ensembles d’enseignements : un socle de culture commune, humaniste et scientiﬁque, ouvert aux enjeux d’avenir trois disciplines de spécialité de son choix un temps dédié à l’accompagnement et à l’orientation
+Rentrée Léo a opté pour une première générale. 2019 Son parcours se composera de trois ensembles d’enseignements : un socle de culture commune, humaniste et scientifique, ouvert aux enjeux d’avenir trois disciplines de spécialité de son choix un temps dédié à l’accompagnement et à l’orientation
 
 1
 
@@ -818,7 +818,7 @@ Rentrée Léo a opté pour une première générale. 2019 Son parcours se compos
 
 janvier Des épreuves ponctuelles communes sont organisées et avril dans les disciplines enseignées. 2020 Les sujets sont choisis parmi une banque nationale. Les copies sont anonymisées.
 
-Pour encourager et valoriser la régularité du travail, le contrôle continu représente 40 % de la note ﬁnale du baccalauréat.
+Pour encourager et valoriser la régularité du travail, le contrôle continu représente 40 % de la note finale du baccalauréat.
 
 Fin Juin Léa passe l’épreuve anticipée de français à l’écrit et à l’oral. 2020
 
@@ -831,11 +831,11 @@ Rentrée Léa entre en terminale. Elle a choisi les deux disciplines de spécial
 
 décembre Léa passe des épreuves communes 2020 dans les disciplines étudiées.
 
-Printemps Léa passe deux épreuves écrites ﬁnales portant 2021 sur les disciplines de spécialité choisies.
+Printemps Léa passe deux épreuves écrites finales portant 2021 sur les disciplines de spécialité choisies.
 
-Fin Juin Léa présente les deux autres épreuves ﬁnales du baccalauréat : 2021 une épreuve écrite de philosophie et un oral ﬁnal.
+Fin Juin Léa présente les deux autres épreuves finales du baccalauréat : 2021 une épreuve écrite de philosophie et un oral final.
 
-L’épreuve orale ﬁnale permet au lycéen de présenter un projet adossé à une ou deux disciplines de spécialité qu’il a choisies d’approfondir. Cette présentation est suivie d’un échange permettant de valoriser la culture scientiﬁque et historique acquise dans le cadre des enseignements. Le jury de l’épreuve est composé de trois examinateurs.
+L’épreuve orale finale permet au lycéen de présenter un projet adossé à une ou deux disciplines de spécialité qu’il a choisies d’approfondir. Cette présentation est suivie d’un échange permettant de valoriser la culture scientifique et historique acquise dans le cadre des enseignements. Le jury de l’épreuve est composé de trois examinateurs.
 
 JuiLLET Léa obtient le baccalauréat. 2021
 
