@@ -463,7 +463,7 @@ Aménagement des droits -979 000
 <!-- entete-page: PLF 2008 Voies et Moyens -->
 <!-- pied-page: 24 -->
 
-<!-- tableau id=p024-t159 pages=24 -->
+<!-- tableau id=p024-t159 pages=24-28 -->
 | Effet de l'incidence en 2008 des mesures prises antérieurement |  |
 | --- | --- |
 | Autres facteurs de variation ayant une incidence en 2008 | -423 500 |
@@ -481,44 +481,27 @@ Aménagement des droits -979 000
 | ♦ Création d’un amortissement exceptionnel sur 24 mois pour les investissements en matière d’hygiène, de sécurité, d’insonorisation, de protection contre l’incendie, de lutte contre le tabagisme ou d’amélioration de l’accessibilité des personnes handicapées réalisés par les entreprises du secteur des hôtels, cafés et restaurants. Dispositif placé sous l’encadrement ""de minimis"". Le dispositif concerne les immobilisations créées ou acquises entre le 15 novembre 2006 et le 31 décembre 2009. Incidence en matière d’impôt sur le revenu. Création de l’article 39 AK du CGI. (article 63.I) | -7 000 |
 | ♦ Création d’un crédit d’impôt modernisation en faveur des maîtres restaurateurs égal à 50% des dépenses de modernisation (dépenses permettant d’appliquer les normes d’aménagement et de fonctionnement). Dispositif soumis à un plafonnement limitant les dépenses éligibles à 30.000 euros par période triennale et placé sous l’encadrement ""de minimis"". Création de l’article 244 quater Q du CGI (définition du crédit d’impôt) et des articles 199 ter P et 220 U du CGI (utilisation du crédit). Partie imputée sur l’impôt sur le revenu. (article 63.III à VII) | -3 000 |
 | ♦ Extension du dispositif d’étalement des revenus exceptionnels aux aides attribuées en 2007 à un exploitant agricole au titre du régime des droits à paiement unique (DPU), l’étalement étant effectué sur option, sur l’exercice de réalisation et les six exercices suivants. Création du c du 2 de l’article 75-0 A du CGI. (aeticle 67.I) | -140 000 |
-| ♦ Transformation de la réduction d’impôt pour emploi d’un salarié à domicile en crédit d’impôt pour les contribuables qui exercent une activité professionnelle et qui paient leurs dépenses définies à l’article D 139-35 alinéas 4° et 5° du code du travail (garde d’enfants à domicile et soutien scolaire et cours à domicile) par des CESU. S’agissant de personnes mariées ou pacsées, il est nécessaire que toutes deux exercent une activité professionnelle au cours de l’année de paiement des dépenses pour bénéficier du | -2 000 |
-<!-- /tableau -->
-
-<!-- p. 25 -->
-<!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 25 -->
-
-<!-- tableau id=p025-t080 pages=25 -->
-|  | crédit, cette condition n’étant évidemment pas nécessaire pour la réduction. Réécriture de l’article 199 sexdecies du CGI. (article 70) |  |
-| --- | --- | --- |
-| ♦ | Instauration d’une réduction d’impôt sur le revenu de 25% pour l’acquisition, entre le 1er janvier 2007 et le 31 décembre 2010, d’un logement faisant partie d’une résidence hôtelière à vocation sociale (RHVS). La réduction est calculée sur le prix de revient du logement (dans la limite de 50 000 euros pour un célibataire, 100 000 euros pour un couple) acquis neuf, en état futur d’achèvement ou à rénover. La réduction est répartie sur six années au maximum. Pour bénéficier de la réduction, le propriétaire doit s’engager à louer le logement nu pendant au moins neuf ans à l’exploitant de la RHVS. Création de l’article 199 decies I du CGI. (article 71) | -15 000 |
-| ♦ | Crédit d’impôt dit ""pénurique"": augmentation de 1000 euros à 1500 euros du crédit d’impôt attribué aux jeunes qui prennent un emploi dans un secteur en pénurie de main-d’oeuvre si le revenu de référence n’excède pas 10 060 euros et au delà de ce montant augmentation du taux de 50% à 75% pour la différence entre 12 060 euros et le montant précité. Partie imputée sur l’impôt sur le revenu. Modification du premier alinéa du II de l’article 200 decies du CGI. (article 73) | -3 000 |
-| ♦ | Crédit d’impôt recherche : Rehaussement du plafond du crédit de 10 000 000 euros à 16 000 000 euros au titre des dépenses exposées à compter du 1er janvier 2007. Imputation en matière d’impôt sur le revenu. Modification de l’article 244 quater B du CGI. (article 91 I et II) | -500 |
-| ♦ | Création d’un crédit d’impôt en faveur des entreprises exerçant l’activité de débitants de tabac (relevant d’un régime réel) égal à 25 % des dépenses portant sur la rénovation des linéaires, la rénovation des vitrines ou l’acquisition de terminaux informatiques. Les dépenses ouvrant droit au crédit sont prises en compte pour le calcul du crédit d’impôt dans la limite de 10.000 euros au titre des exercices ouverts entre le 1er janvier 2007 et le 31 décembre 2009 (dépenses engagées entre le 15/12/2006 et le 31/12/2009). Imputation en matière d’impôt sur le revenu. Créations des articles 244 quater R du CGI (définition du crédit) et 199 ter Q et 220 V du CGI (utilisation du crédit). (article 92) | -1 000 |
-|  | Mesures de la loi de Financement de la Sécurité Sociale pour 2007 |  |
-| › ♦ | Exonération dans la limite de quatre fois le plafond de la sécurité sociale des indemnités de départ volontaire versées aux salariés - ayant retrouvé un emploi stable ou créé ou repris une entreprise - dans le cadre d’un accord de gestion prévisionnelle des emplois et des compétences. (article 16) | -5 000 |
-| › ♦ | Généralisation du prélèvement à la source des contributions sociales effectué par les organismes financiers. Anticipation d’un an du recouvrement des prélèvements sociaux (CSG, CRDS, prélèvement social et contributions additionnelle) sur les RCM assimilés à des revenus du patrimoine pour la perception de la CSG. Coût ponctuel en IR au regard de la déductibilité partielle de la CSG. (article 20) | -10 000 |
-|  | Mesures de la loi sur l’eau et les milieux aquatiques |  |
-| › ♦ | Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Partie imputée sur l’impôt sur le revenu. Création du e du 1 de l’article 200 quater du code général des impôts. (article 49) | -10 000 |
-|  | Mesures de la loi pour le développement de la participation et de l’actionnariat salarié |  |
-| › ♦ | Déductibilité à l’impôt sur le revenu (BIC ou BNC) dans la limite d’un plafond égal à la moitié du plafond annuel moyen retenu pour le calcul des cotisations de sécurité sociale des sommes perçues par les travailleurs non salariés au titre de l’intéressement lorsque cet intéressement est versé sur un PEE. L’extension du champ d’application des accords d’intéressement aux travailleurs non salariés a été prévue par la loi du 26 juillet 2005 pour la confiance et la modernisation de l’économie. (article 6) | -10 000 |
-| › ♦ | Extension du périmètre de la participation aux entreprises exonérées d’impôt sur les sociétés en ajoutant, au calcul du bénéfice servant de référence, les bénéfices exonérés en application des dispositions des articles 44 sexies, 44 sexies A, 44 octies, 44 octies A, 44 undecies, 208 C et 217 bis du Code Général des Impôts. Exonération en matière d’impôt sur le revenu pour le bénéficiaire. (article 10.I.1°c) | -10 000 |
-| › ♦ | Indexation du plafond de l’abondement que l’employeur peut verser sur un PEE. Antérieurement 2 plafonds fixes de 2300 € et 4600€, dorénavant deux plafonds indexés de 8% et 16% du plafond de la sécurité sociale. Exonération en matière d’impôt sur le revenu pour le bénéficiaire. (article 19) | -5 000 |
-| › ♦ | Indexation du plafond de l’abondement que l’employeur peut verser sur un PEE. Antérieurement 2 plafonds fixes de 2300 € et 4600€, dorénavant deux plafonds indexés de 8% et 16% du plafond de la sécurité sociale. Déductibilité en matière d’impôt sur le revenu pour l’employeur (BIC notamment). (article 19) | -1 000 |
-| › ♦ | Création du chèque transport (50% de l’abonnement au transport collectif ou chèque essence de 100€). Exonération en matière d’impôt sur le revenu. Création du b du 19° ter de l’article 81 du code général des impôts. (article 70) | -10 000 |
-|  | Mesures de la loi portant diverses dispositions relatives aux arbitres |  |
-| › ♦ | Régime fiscal applicable aux indemnités perçues par les arbitres et les juges au titre de leur activité arbitrale. (article 2) | -15 000 |
-|  | Mesures de la loi relative à l’immigration et l’intégration |  |
-| › ♦ | Déduction du revenu net global dans la limite de 25% du revenu et de 20.000 euros par personne des sommes versées annuellement sur un compte épargne codéveloppement. (article 1) | -10 000 |
-<!-- /tableau -->
-
-<!-- p. 26 -->
-<!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 26 -->
-
-<!-- tableau id=p026-t086 pages=26 -->
+| ♦ Transformation de la réduction d’impôt pour emploi d’un salarié à domicile en crédit d’impôt pour les contribuables qui exercent une activité professionnelle et qui paient leurs dépenses définies à l’article D 139-35 alinéas 4° et 5° du code du travail (garde d’enfants à domicile et soutien scolaire et cours à domicile) par des CESU. S’agissant de personnes mariées ou pacsées, il est nécessaire que toutes deux exercent une activité professionnelle au cours de l’année de paiement des dépenses pour bénéficier du crédit, cette condition n’étant évidemment pas nécessaire pour la réduction. Réécriture de l’article 199 sexdecies du CGI. (article 70) | -2 000 |
+| ♦ Instauration d’une réduction d’impôt sur le revenu de 25% pour l’acquisition, entre le 1er janvier 2007 et le 31 décembre 2010, d’un logement faisant partie d’une résidence hôtelière à vocation sociale (RHVS). La réduction est calculée sur le prix de revient du logement (dans la limite de 50 000 euros pour un célibataire, 100 000 euros pour un couple) acquis neuf, en état futur d’achèvement ou à rénover. La réduction est répartie sur six années au maximum. Pour bénéficier de la réduction, le propriétaire doit s’engager à louer le logement nu pendant au moins neuf ans à l’exploitant de la RHVS. Création de l’article 199 decies I du CGI. (article 71) | -15 000 |
+| ♦ Crédit d’impôt dit ""pénurique"": augmentation de 1000 euros à 1500 euros du crédit d’impôt attribué aux jeunes qui prennent un emploi dans un secteur en pénurie de main-d’oeuvre si le revenu de référence n’excède pas 10 060 euros et au delà de ce montant augmentation du taux de 50% à 75% pour la différence entre 12 060 euros et le montant précité. Partie imputée sur l’impôt sur le revenu. Modification du premier alinéa du II de l’article 200 decies du CGI. (article 73) | -3 000 |
+| ♦ Crédit d’impôt recherche : Rehaussement du plafond du crédit de 10 000 000 euros à 16 000 000 euros au titre des dépenses exposées à compter du 1er janvier 2007. Imputation en matière d’impôt sur le revenu. Modification de l’article 244 quater B du CGI. (article 91 I et II) | -500 |
+| ♦ Création d’un crédit d’impôt en faveur des entreprises exerçant l’activité de débitants de tabac (relevant d’un régime réel) égal à 25 % des dépenses portant sur la rénovation des linéaires, la rénovation des vitrines ou l’acquisition de terminaux informatiques. Les dépenses ouvrant droit au crédit sont prises en compte pour le calcul du crédit d’impôt dans la limite de 10.000 euros au titre des exercices ouverts entre le 1er janvier 2007 et le 31 décembre 2009 (dépenses engagées entre le 15/12/2006 et le 31/12/2009). Imputation en matière d’impôt sur le revenu. Créations des articles 244 quater R du CGI (définition du crédit) et 199 ter Q et 220 V du CGI (utilisation du crédit). (article 92) | -1 000 |
+| Mesures de la loi de Financement de la Sécurité Sociale pour 2007 |  |
+| ♦ Exonération dans la limite de quatre fois le plafond de la sécurité sociale des indemnités de départ volontaire versées aux salariés - ayant retrouvé un emploi stable ou créé ou repris une entreprise - dans le cadre d’un accord de gestion prévisionnelle des emplois et des compétences. (article 16) | -5 000 |
+| ♦ Généralisation du prélèvement à la source des contributions sociales effectué par les organismes financiers. Anticipation d’un an du recouvrement des prélèvements sociaux (CSG, CRDS, prélèvement social et contributions additionnelle) sur les RCM assimilés à des revenus du patrimoine pour la perception de la CSG. Coût ponctuel en IR au regard de la déductibilité partielle de la CSG. (article 20) | -10 000 |
+| Mesures de la loi sur l’eau et les milieux aquatiques |  |
+| ♦ Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Partie imputée sur l’impôt sur le revenu. Création du e du 1 de l’article 200 quater du code général des impôts. (article 49) | -10 000 |
+| Mesures de la loi pour le développement de la participation et de l’actionnariat salarié |  |
+| ♦ Déductibilité à l’impôt sur le revenu (BIC ou BNC) dans la limite d’un plafond égal à la moitié du plafond annuel moyen retenu pour le calcul des cotisations de sécurité sociale des sommes perçues par les travailleurs non salariés au titre de l’intéressement lorsque cet intéressement est versé sur un PEE. L’extension du champ d’application des accords d’intéressement aux travailleurs non salariés a été prévue par la loi du 26 juillet 2005 pour la confiance et la modernisation de l’économie. (article 6) | -10 000 |
+| ♦ Extension du périmètre de la participation aux entreprises exonérées d’impôt sur les sociétés en ajoutant, au calcul du bénéfice servant de référence, les bénéfices exonérés en application des dispositions des articles 44 sexies, 44 sexies A, 44 octies, 44 octies A, 44 undecies, 208 C et 217 bis du Code Général des Impôts. Exonération en matière d’impôt sur le revenu pour le bénéficiaire. (article 10.I.1°c) | -10 000 |
+| ♦ Indexation du plafond de l’abondement que l’employeur peut verser sur un PEE. Antérieurement 2 plafonds fixes de 2300 € et 4600€, dorénavant deux plafonds indexés de 8% et 16% du plafond de la sécurité sociale. Exonération en matière d’impôt sur le revenu pour le bénéficiaire. (article 19) | -5 000 |
+| ♦ Indexation du plafond de l’abondement que l’employeur peut verser sur un PEE. Antérieurement 2 plafonds fixes de 2300 € et 4600€, dorénavant deux plafonds indexés de 8% et 16% du plafond de la sécurité sociale. Déductibilité en matière d’impôt sur le revenu pour l’employeur (BIC notamment). (article 19) | -1 000 |
+| ♦ Création du chèque transport (50% de l’abonnement au transport collectif ou chèque essence de 100€). Exonération en matière d’impôt sur le revenu. Création du b du 19° ter de l’article 81 du code général des impôts. (article 70) | -10 000 |
+| Mesures de la loi portant diverses dispositions relatives aux arbitres |  |
+| ♦ Régime fiscal applicable aux indemnités perçues par les arbitres et les juges au titre de leur activité arbitrale. (article 2) | -15 000 |
+| Mesures de la loi relative à l’immigration et l’intégration |  |
+| ♦ Déduction du revenu net global dans la limite de 25% du revenu et de 20.000 euros par personne des sommes versées annuellement sur un compte épargne codéveloppement. (article 1) | -10 000 |
 | Mesures de la loi portant engagement national pour le logement |  |
-| --- | --- |
 | ♦ Suppression du dispositif "Besson ancien" et octroi d’une déduction forfaitaire de 30% (45% si le logement bénéficie de l’APL) sur les revenus des logements donnés en location dans le cadre d’une convention ANAH sans travaux. (article 39) | 5 000 |
 | ♦ Déduction temporaire de 30% des revenus des logements ayant donné lieu au paiement de la taxe sur les logements vacants l’année qui précède celle de la conclusion du bail (si conclu entre le 1/01/2006 et le 31/12/2007). (article 46) | -5 000 |
 | Mesures de la loi pour l’égalité des chances |  |
@@ -545,66 +528,57 @@ Aménagement des droits -979 000
 | ♦ Suppression de la taxe différentielle sur les véhicules terrestres à moteur compensée par une modification du tarif et du champ d’application de la taxe sur les véhicules de sociétés. Impact IR. (article 14) | -1 000 |
 | Mesures de la loi de Financement de la Sécurité Sociale pour 2006 |  |
 | ♦ Conséquence de la taxation à la CSG et à la CRDS des intérêts des PEL de plus de dix ans : Déductibilité partielle de la CSG sur les intérêts des PEL de plus de douze ans taxés à l’IR selon le barème. (article 10) | -3 000 |
-<!-- /tableau -->
-
-<!-- p. 27 -->
-<!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 27 -->
-
-<!-- tableau id=p027-t086 pages=27-28 -->
-|  |  |  |
-| --- | --- | --- |
-| ♦ | Création d’un bonus exceptionnel d’un montant maximum de 1.000 € aux salariés dont les entreprises ou les établissements sont couverts par une convention ou un accord professionnel de branche. Exonération en matière d’impôt sur le revenu des bonus placés par les salariés sur des PEE. (article 17) | 2 000 |
-| ♦ | Création d’un bonus exceptionnel d’un montant maximum de 1.000 € aux salariés dont les entreprises ou les établissements sont couverts par une convention ou un accord professionnel de branche. Déductibilité du bonus versé à leurs salariés par les entreprises à l’IR. (article 17) | 30 000 |
-|  | Mesures de la loi de finances rectificative pour 2005 |  |
-| › ♦ | Rattachement du revenu exceptionnel d’un exploitant agricole soumis à un régime réel d’imposition par fractions égales, aux résultats de l’exercice de sa réalisation et des six exercices suivants. Suppression de la déduction immédiate des charges correspondant aux stocks agricoles à rotation lente et lissage de la taxation du revenu exceptionnel lié à cette suppression. Incorporation dans le système de taxation général du revenu exceptionnel des indemnités perçues dans le cadre de l’abattage sanitaire lorsqu’elles excèdent la valeur du troupeau. Suppression des articles 72 B, 72 B bis et 75-0 D du CGI. Réécriture de l’article 75-0 A du CGI. (article 49) | 70 000 |
-| › ♦ | Abattement sur les bénéfices des jeunes artistes de la création. Création du 9 de l’article 93 du CGI. (article 50) | -1 000 |
-| › ♦ | Exonération des intérêts perçus en rémunération de prêts, d’une durée maximum, consentis au profit d’un enfant, d’un petit-enfant ou d’un arrière-petit-enfant lorsque l’emprunteur utilise les sommes reçues dans les 6 mois de la conclusion du prêt, au financement de l’acquisition d’un immeuble affecté à son habitation principale. Article 157 9 sexies du CGI. (article 69) | -5 000 |
-|  | Avis 2005-I du Conseil national de la comptabilité |  |
-| › ♦ | Bénéfices agricoles. Double comptabilisation des DPU au titre des revenus 2007. | 200 000 |
-|  | Mesures de la loi relative à la création du registre international français |  |
-| › ♦ | Exonération d’IR des rémunérations d’activité à l’étranger de navigation à bord de navires immatriculés au registre international français supérieure à 183 jours/12mois (c du II de l’article 81 A du CGI). (article 7) | -2 000 |
-|  | Mesures de la loi relative au développement des territoires ruraux |  |
-| › ♦ | Réduction d’impôt ZRR (article 199 decies E) : pour les logements neufs ou en l’état futur d’achèvement acquis ou achevés à compter du 01/01/2005 prolongation de la RI jusqu’au 31/12/2010 et étalement de la RI sur 6 ans au lieu de 4 ans. (article 20-I-A-1° et 2°) | -8 000 |
-| › ♦ | Amortissement exceptionnel sur travaux d’amélioration des immeubles, achevés depuis plus de 2 ans, affectés à l’hébergement des salariés exclusivement (article 39 quinquies FD nouveau) pour les investissements avant le 01/01/2007. (article 98-I) | 1 000 |
-| › ♦ | RF : Augmentation de 6% à 40% du taux de la déduction forfaitaire pour les loyers des logements neufs situés en ZRR éligibles au dispositif de Robien acquis à compter du 01/01/2004 (art 31-I du CGI). Création du Robien ZRR. (article 100) Mesures de la loi de finances pour 2005 | -2 000 |
-| › ♦ | Réduction d’impôt pour déclaration électronique (pour revenus 2004 2005 2006). (article 4) | 50 000 |
-| › ♦ | Crédit d’impôt en faveur du développement durable (article 200 quater du C.G.I) pour les dépenses d’équipements de l’habitation principale (imputation IR). (article 90) | -150 000 |
-| › ♦ | Prorogation du dispositif de dégrèvement de taxe professionnelle au titre des investissements nouveaux. Incidence en matière d’IR. (article 95) | 10 000 |
-| › ♦ | Mesure anti-délocalisation : crédit de taxe professionnelle pour le maintien de l’activité dans les zones d’emploi en grande difficulté face aux délocalisations. Incidence en matière d’IR. (article 28) | -10 000 |
-|  | Loi pour le soutien à la consommation et à l’investissement |  |
-| › ♦ | Incidence en matière d’IR du dégrèvement temporaire de taxe professionnelle des investissements nouveaux réalisés entre le 01/01/2004 et le 30/06/2005. (article 11) | 10 000 |
-|  | Mesures de la loi de finances pour 2004 |  |
-| › ♦ | Réduction d’impôt ZRR : Extension aux acquisitions de logement à réhabiliter, relèvement des plafonds à 50 000 € (personnes célibataires) et 100 000 € (personnes mariées) et du taux de la réduction à 25%. (article 9) | 3 000 |
-| › ♦ | Réforme des plus-values immobilières des particuliers. (article 10) | -20 000 |
-| › ♦ | Jeunes agriculteurs : prorogation du régime d’aide à l’installation jusqu’au 31 décembre 2006 (abattement de 50%). (article 102) | 17 000 |
-|  | Mesures de la loi de finances rectificative du 30 décembre 2003 |  |
-| › ♦ | Réduction d’impôt annuelle de 10€ afférente à certains modes de déclaration et de paiement de l’impôt. (article 36) Mesures de la loi pour l’iniative économique | 100 000 |
-| › ♦ | Création de fonds d’investissement de proximité (FIP) : RI de 25% pour les souscripteurs personnes physiques (plafond de 12 000€ pour un célibataire et 24 000€ pour un couple) + exonération des produits, plus-values et dividendes (lorsque FIP remplissent les conditions FCPR). (article 26 et 27) | 50 000 |
-| › ♦ | Relèvement des plafonds (20 000 € pour un célibataire et 40 000€ pour un couple) de la RI de 25% pour souscription au capital des sociétés non admises aux négociations sur un marché réglementé français ou étranger (RI Madelin art 199 terdecies OA). (article 29) | 55 000 |
-|  | Mesures de la LOPOM (Loi Programme pour l’Outre-Mer) |  |
-| › ♦ | Art 199 undecies A: Prorogation de la réduction d’impôt aux investissements réalisés avant le 31/12/2017. (article 20-I-1°) | -15 000 |
-| › ♦ | Art 199 undecies A: Mesures relatives à la réhabilitation de l’habitat. (article 20-I-2°b) | -10 000 |
-| › ♦ | Art 199 undecies A: Porter la limite de 1525 € prévue pour les investissements du a du 2 de l’article 199 undecies A à 1750 € pour les investissements mentionnés au a, b, c et d du 2 du même article. (article 20-I-3°) | -2 000 |
-| › ♦ | Art 199 undecies A: Taux porté à 50% pour le locatif intermédiaire, à 40% pour le locatif ordinaire et à 25% pour le logement affecté à l’habitation principale pour lequel la bas est répartie sur dix ans. (article 20-I-4°a) | -4 000 |
-| › ♦ | Art 199 undecies B I : Relèvement du taux de la RI de 60% à 70% pour les travaux de rénovation et de réhabilitation d’hôtel, de résidence de tourisme et de villages de vacances classés dans les DOM. (article 21-6°) | -2 000 |
-| › ♦ | Prorogation de l’article 199 undecies B du CGI jusqu’au 31 décembre 2017. (article 24) | -250 000 |
-|  | Mesures de la loi portant diverses dispositions relatives à l’urbanisme et à l’habitat |  |
-| › ♦ | Création de l’amortissement Robien pour les investissements réalisés à compter du 3/04/2003 (article 91) | -100 000 |
-|  | Mesures de la loi de finances pour 2002 |  |
-| › ♦ | Modernisation du régime des fonds communs de placement à risques et des fonds communs de placement dans l’innovation - Prorogation de la RI FCPI jusqu’au 31/12/2006 et relèvement des plafonds. (article 78) | 100 000 |
-| › ♦ | Prolongation du dispositif d’incitation à l’investissement immobilier locatif dans les résidences de tourisme classées dans les zones de revitalisation rurale. (article 80) | 7 000 |
-| › ♦ | Reconduction du dispositif de réduction d’impôt sur le revenu au titre de la souscription au capital de sociétés non cotées. (article 81) | 105 000 |
-|  | Mesures de la loi de finances pour 2001 |  |
-| › ♦ | Réforme de l’IS : baisse des taux d’amortissement dégressif de 0,25 point. (article 9) | -5 000 |
-| › ♦ | BA - Abattement sur le bénéfice des jeunes agriculteurs : extension aux exploitants qui souscrivent un contrat territorial d’exploitation (CTE) et prorogation au 31/12/2003. (article 14-II) | 5 000 |
-| › ♦ | Nouveau dispositif d’aide à l’investissement dans les DOM-TOM: remplacement de la déduction des investissements, par une RI de 50% et prolongation jusqu’au 31/12/2006. (article 19) | 250 000 |
-| › ♦ | Nouveau dispositif d’aide à l’investissement dans les DOM-TOM: modification du taux de la RI pour le secteur locatif intermédiaire. (article 19) | 20 000 |
-|  | Mesures de la loi de finances pour 1999 |  |
-| › ♦ | Amortissement exceptionnel sur 12 mois des véhicules propres: prorogation du régime jusqu’au 01/01/2003. (article 46-IV) | -1 000 |
-| › ♦ | Investissements DOM-TOM : prorogation de l’ensemble des dispositifs de défiscalisation (articles 163 tervicies, 199 undecies ) jusqu’au 31/12/2002. (article 88) | 15 000 |
-|  | Mesures du DDOEF de 1996 |  |
-| › ♦ | Dispositif Périssol : non application de la déduction forfaitaire majorée en cas de déduction d’un amortissement dégressif pour les acquisitions d’immeubles locatifs neufs. (article 29) | -5 000 |
+| ♦ Création d’un bonus exceptionnel d’un montant maximum de 1.000 € aux salariés dont les entreprises ou les établissements sont couverts par une convention ou un accord professionnel de branche. Exonération en matière d’impôt sur le revenu des bonus placés par les salariés sur des PEE. (article 17) | 2 000 |
+| ♦ Création d’un bonus exceptionnel d’un montant maximum de 1.000 € aux salariés dont les entreprises ou les établissements sont couverts par une convention ou un accord professionnel de branche. Déductibilité du bonus versé à leurs salariés par les entreprises à l’IR. (article 17) | 30 000 |
+| Mesures de la loi de finances rectificative pour 2005 |  |
+| ♦ Rattachement du revenu exceptionnel d’un exploitant agricole soumis à un régime réel d’imposition par fractions égales, aux résultats de l’exercice de sa réalisation et des six exercices suivants. Suppression de la déduction immédiate des charges correspondant aux stocks agricoles à rotation lente et lissage de la taxation du revenu exceptionnel lié à cette suppression. Incorporation dans le système de taxation général du revenu exceptionnel des indemnités perçues dans le cadre de l’abattage sanitaire lorsqu’elles excèdent la valeur du troupeau. Suppression des articles 72 B, 72 B bis et 75-0 D du CGI. Réécriture de l’article 75-0 A du CGI. (article 49) | 70 000 |
+| ♦ Abattement sur les bénéfices des jeunes artistes de la création. Création du 9 de l’article 93 du CGI. (article 50) | -1 000 |
+| ♦ Exonération des intérêts perçus en rémunération de prêts, d’une durée maximum, consentis au profit d’un enfant, d’un petit-enfant ou d’un arrière-petit-enfant lorsque l’emprunteur utilise les sommes reçues dans les 6 mois de la conclusion du prêt, au financement de l’acquisition d’un immeuble affecté à son habitation principale. Article 157 9 sexies du CGI. (article 69) | -5 000 |
+| Avis 2005-I du Conseil national de la comptabilité |  |
+| ♦ Bénéfices agricoles. Double comptabilisation des DPU au titre des revenus 2007. | 200 000 |
+| Mesures de la loi relative à la création du registre international français |  |
+| ♦ Exonération d’IR des rémunérations d’activité à l’étranger de navigation à bord de navires immatriculés au registre international français supérieure à 183 jours/12mois (c du II de l’article 81 A du CGI). (article 7) | -2 000 |
+| Mesures de la loi relative au développement des territoires ruraux |  |
+| ♦ Réduction d’impôt ZRR (article 199 decies E) : pour les logements neufs ou en l’état futur d’achèvement acquis ou achevés à compter du 01/01/2005 prolongation de la RI jusqu’au 31/12/2010 et étalement de la RI sur 6 ans au lieu de 4 ans. (article 20-I-A-1° et 2°) | -8 000 |
+| ♦ Amortissement exceptionnel sur travaux d’amélioration des immeubles, achevés depuis plus de 2 ans, affectés à l’hébergement des salariés exclusivement (article 39 quinquies FD nouveau) pour les investissements avant le 01/01/2007. (article 98-I) | 1 000 |
+| ♦ RF : Augmentation de 6% à 40% du taux de la déduction forfaitaire pour les loyers des logements neufs situés en ZRR éligibles au dispositif de Robien acquis à compter du 01/01/2004 (art 31-I du CGI). Création du Robien ZRR. (article 100) Mesures de la loi de finances pour 2005 | -2 000 |
+| ♦ Réduction d’impôt pour déclaration électronique (pour revenus 2004 2005 2006). (article 4) | 50 000 |
+| ♦ Crédit d’impôt en faveur du développement durable (article 200 quater du C.G.I) pour les dépenses d’équipements de l’habitation principale (imputation IR). (article 90) | -150 000 |
+| ♦ Prorogation du dispositif de dégrèvement de taxe professionnelle au titre des investissements nouveaux. Incidence en matière d’IR. (article 95) | 10 000 |
+| ♦ Mesure anti-délocalisation : crédit de taxe professionnelle pour le maintien de l’activité dans les zones d’emploi en grande difficulté face aux délocalisations. Incidence en matière d’IR. (article 28) | -10 000 |
+| Loi pour le soutien à la consommation et à l’investissement |  |
+| ♦ Incidence en matière d’IR du dégrèvement temporaire de taxe professionnelle des investissements nouveaux réalisés entre le 01/01/2004 et le 30/06/2005. (article 11) | 10 000 |
+| Mesures de la loi de finances pour 2004 |  |
+| ♦ Réduction d’impôt ZRR : Extension aux acquisitions de logement à réhabiliter, relèvement des plafonds à 50 000 € (personnes célibataires) et 100 000 € (personnes mariées) et du taux de la réduction à 25%. (article 9) | 3 000 |
+| ♦ Réforme des plus-values immobilières des particuliers. (article 10) | -20 000 |
+| ♦ Jeunes agriculteurs : prorogation du régime d’aide à l’installation jusqu’au 31 décembre 2006 (abattement de 50%). (article 102) | 17 000 |
+| Mesures de la loi de finances rectificative du 30 décembre 2003 |  |
+| ♦ Réduction d’impôt annuelle de 10€ afférente à certains modes de déclaration et de paiement de l’impôt. (article 36) Mesures de la loi pour l’iniative économique | 100 000 |
+| ♦ Création de fonds d’investissement de proximité (FIP) : RI de 25% pour les souscripteurs personnes physiques (plafond de 12 000€ pour un célibataire et 24 000€ pour un couple) + exonération des produits, plus-values et dividendes (lorsque FIP remplissent les conditions FCPR). (article 26 et 27) | 50 000 |
+| ♦ Relèvement des plafonds (20 000 € pour un célibataire et 40 000€ pour un couple) de la RI de 25% pour souscription au capital des sociétés non admises aux négociations sur un marché réglementé français ou étranger (RI Madelin art 199 terdecies OA). (article 29) | 55 000 |
+| Mesures de la LOPOM (Loi Programme pour l’Outre-Mer) |  |
+| ♦ Art 199 undecies A: Prorogation de la réduction d’impôt aux investissements réalisés avant le 31/12/2017. (article 20-I-1°) | -15 000 |
+| ♦ Art 199 undecies A: Mesures relatives à la réhabilitation de l’habitat. (article 20-I-2°b) | -10 000 |
+| ♦ Art 199 undecies A: Porter la limite de 1525 € prévue pour les investissements du a du 2 de l’article 199 undecies A à 1750 € pour les investissements mentionnés au a, b, c et d du 2 du même article. (article 20-I-3°) | -2 000 |
+| ♦ Art 199 undecies A: Taux porté à 50% pour le locatif intermédiaire, à 40% pour le locatif ordinaire et à 25% pour le logement affecté à l’habitation principale pour lequel la bas est répartie sur dix ans. (article 20-I-4°a) | -4 000 |
+| ♦ Art 199 undecies B I : Relèvement du taux de la RI de 60% à 70% pour les travaux de rénovation et de réhabilitation d’hôtel, de résidence de tourisme et de villages de vacances classés dans les DOM. (article 21-6°) | -2 000 |
+| ♦ Prorogation de l’article 199 undecies B du CGI jusqu’au 31 décembre 2017. (article 24) | -250 000 |
+| Mesures de la loi portant diverses dispositions relatives à l’urbanisme et à l’habitat |  |
+| ♦ Création de l’amortissement Robien pour les investissements réalisés à compter du 3/04/2003 (article 91) | -100 000 |
+| Mesures de la loi de finances pour 2002 |  |
+| ♦ Modernisation du régime des fonds communs de placement à risques et des fonds communs de placement dans l’innovation - Prorogation de la RI FCPI jusqu’au 31/12/2006 et relèvement des plafonds. (article 78) | 100 000 |
+| ♦ Prolongation du dispositif d’incitation à l’investissement immobilier locatif dans les résidences de tourisme classées dans les zones de revitalisation rurale. (article 80) | 7 000 |
+| ♦ Reconduction du dispositif de réduction d’impôt sur le revenu au titre de la souscription au capital de sociétés non cotées. (article 81) | 105 000 |
+| Mesures de la loi de finances pour 2001 |  |
+| ♦ Réforme de l’IS : baisse des taux d’amortissement dégressif de 0,25 point. (article 9) | -5 000 |
+| ♦ BA - Abattement sur le bénéfice des jeunes agriculteurs : extension aux exploitants qui souscrivent un contrat territorial d’exploitation (CTE) et prorogation au 31/12/2003. (article 14-II) | 5 000 |
+| ♦ Nouveau dispositif d’aide à l’investissement dans les DOM-TOM: remplacement de la déduction des investissements, par une RI de 50% et prolongation jusqu’au 31/12/2006. (article 19) | 250 000 |
+| ♦ Nouveau dispositif d’aide à l’investissement dans les DOM-TOM: modification du taux de la RI pour le secteur locatif intermédiaire. (article 19) | 20 000 |
+| Mesures de la loi de finances pour 1999 |  |
+| ♦ Amortissement exceptionnel sur 12 mois des véhicules propres: prorogation du régime jusqu’au 01/01/2003. (article 46-IV) | -1 000 |
+| ♦ Investissements DOM-TOM : prorogation de l’ensemble des dispositifs de défiscalisation (articles 163 tervicies, 199 undecies ) jusqu’au 31/12/2002. (article 88) | 15 000 |
+| Mesures du DDOEF de 1996 |  |
+| ♦ Dispositif Périssol : non application de la déduction forfaitaire majorée en cas de déduction d’un amortissement dégressif pour les acquisitions d’immeubles locatifs neufs. (article 29) | -5 000 |
 <!-- /tableau -->
 
 <!-- p. 28 -->

@@ -359,15 +359,12 @@ Il est également demandé de présenter, pour chaque mission, l’évaluation d
 | Aide publique au développement | 2 | 0 | -2 | 0 | - |
 | Anciens combattants, mémoire et liens avec la Nation | 650 | 644 | -6 | 0 | - |
 | Cohésion des territoires | 11 519 | 11 801 | 180 | 102 | Principalement la 120123 (changement de méthode) et la 300102 |
-|  |  |  |  |  | Principalement la 730230 et la 730231, |
-| Culture | 538 | 828 | 240 | 50 | et la 730228 (changement de méthode) |
+| Culture | 538 | 828 | 240 | 50 | Principalement la 730230 et la 730231, et la 730228 (changement de méthode) |
 | Défense | 89 | 93 | 4 | 0 | - |
 | Direction de l’action du Gouvernement | 2 | 2 | 0 | 0 | - |
 | Écologie, développement et mobilité durables | 7 841 | 8 073 | 229 | 3 | Principalement la 800216 |
-|  |  |  |  |  | Changement de méthode principalement pour la 220107 et la |
-| Économie | 16 163 | 15 403 | -625 | -135 | 820203. Évolution principalement pour la 210324 (-0,7 Md€), la 730221 (-0,5 Md€) et la 730205 (+0,2 Md€) |
-|  |  |  |  |  | Changement de méthode pour la |
-| Engagements financiers de l’État | 5 438 | 5 364 | 626 | -700 | 140119. Évolution principalement pour la 120108 (+0,5 Md€) et la 140101 (+0,1 Md€) |
+| Économie | 16 163 | 15 403 | -625 | -135 | Changement de méthode principalement pour la 220107 et la 820203. Évolution principalement pour la 210324 (-0,7 Md€), la 730221 (-0,5 Md€) et la 730205 (+0,2 Md€) |
+| Engagements financiers de l’État | 5 438 | 5 364 | 626 | -700 | Changement de méthode pour la 140119. Évolution principalement pour la 120108 (+0,5 Md€) et la 140101 (+0,1 Md€) |
 | Enseignement scolaire | 220 | 220 | 0 | 0 | - |
 | Gestion des finances publiques | 173 | 147 | -1 | -25 | - |
 | Justice | 7 | 6 | -1 | 0 | - |

@@ -349,7 +349,7 @@ Consécutivement au changement de comptabilisation des restitutions de CVAE à c
 
 ### TABLEAU RÉCAPITULATIF DES MESURES NOUVELLES DU PRÉSENT PLF
 
-<!-- tableau id=p014-t191 pages=14 -->
+<!-- tableau id=p014-t191 pages=14-15 -->
 | Identifiant | Mesures nouvelles du présent PLF | (en milliers d'euros) |
 | --- | --- | --- |
 |  | Recettes fiscales | -3 392 987 |
@@ -379,18 +379,13 @@ Consécutivement au changement de comptabilisation des restitutions de CVAE à c
 | 200-12-04 | Taxe intérieure sur les produits pétroliers | 324 000 |
 |  |  Hausse de la composante carbone en TICPE prévue en PLF pour 2018. Accélération de la trajectoire de la valeur de la tonne de carbone sur la période 2018-2022, à 44,60 € en 2018. Impact en TICPE. Dispositions applicables à compter du 1er janvier 2018. Modification du tableau B du I de l'article 265 du code des douanes. | 82 000 |
 |  |  Modification des tarifs de TICPE appliqués à l'essence et au gazole. Alignement progressif des tarifs du gazole sur ceux de l'essence d'ici à 2021 | 143 000 |
+|  | Hausse de la composante carbone en TICPE telle que programmée dans la Loi de transition énergétique. Dispositions applicables à compter du 1er janvier 2018. Modification du tableau B du I de l'article 265 du code des douanes. | 99 000 |
+| 201-03-01 | Autres dégrèvements | 3 040 000 |
+|  | Dégrèvement de la taxe d'habitation sur la résidence principale | 3 040 000 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2018 TABLEAU RÉCAPITULATIF DES MESURES NOUVELLES DU PRÉSENT PLF Évaluation des recettes du budget général Voies et Moyens I 15 -->
-
-<!-- tableau id=p015-t115 pages=15 -->
-| Identifiant |  | Mesures nouvelles du présent PLF | (en milliers d'euros) |
-| --- | --- | --- | --- |
-|  |  | Hausse de la composante carbone en TICPE telle que programmée dans la Loi de transition énergétique. Dispositions applicables à compter du 1er janvier 2018. Modification du tableau B du I de l'article 265 du code des douanes. | 99 000 |
-| 201-03-01 | Autres dégrèvements |  | 3 040 000 |
-| › |  | Dégrèvement de la taxe d'habitation sur la résidence principale | 3 040 000 |
-<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Évaluation des recettes du budget général Voies et Moyens I ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL PLF 2018 -->

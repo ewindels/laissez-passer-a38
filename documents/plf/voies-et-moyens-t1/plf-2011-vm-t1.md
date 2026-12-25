@@ -2010,8 +2010,10 @@ Au total, les remboursements et dégrèvements d’impôts d’État prévus pou
 <!-- tableau id=p059-t440 pages=59 -->
 Plafonnement des impositions directes : 03
 
-|  | Mesures antérieures au présent PLF › Mesures de la loi de finances pour 2010 | En milliers d'euros |
+|  |  | En milliers d'euros |
 | --- | --- | --- |
+|  | Mesures antérieures au présent PLF |  |
+|  | Mesures de la loi de finances pour 2010 |  |
 | ♦ | Détermination du droit à restitution («bouclier fiscal»). Prise en compte des revenus distribués, notamment les dividendes, non pas pour leur «montant net catégoriel» mais pour leur montant brut, c’est-à-dire avant application des abattements (proportionnel de 40 % et forfaitaire annuel de 1525 € ou 3050 € selon la composition du foyer). Modification de l’article 1649-0 A du CGI. | -74 039 |
 | ♦ | Détermination du droit à restitution («bouclier fiscal»). Non-prise en compte dans le revenu retenu pour le calcul du droit à restitution («bouclier fiscal») des déficits globaux, déficits catégoriels et des moins-values de cession de valeurs mobilières des années antérieures qui viennent s’imputer sur le revenu global ou les revenus catégoriels de l’année de référence. | -7 000 |
 |  | Mesures de la loi de finances rectificative pour 2009 (III) |  |
