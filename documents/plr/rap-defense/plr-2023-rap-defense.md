@@ -9578,13 +9578,13 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | + | Consommation 2023 | 139 370 691 |  |  |  |  | 139 370 691 |  |  |
 | › 58.02 – Logistique et soutien interarmées / CICoS | Prévision LFI 2023 | 97 706 703 |  |  |  |  | 97 706 703 |  | 97 706 703 |
 | + | Consommation 2023 | 65 024 233 |  |  |  |  | 65 024 233 |  |  |
-| › 58.03 – Soutiens complémentaires Consommation 2023 | Prévision LFI 2023 |  |  |  |  |  | 0 |  | 0 |
+| › 58.03 – Soutiens complémentaires | Prévision LFI 2023 |  |  |  |  |  | 0 |  | 0 |
 | + | Consommation 2023 | 1 399 276 |  |  |  |  | 1 399 276 |  |  |
-| 58.04 – Service interarmées des munitions | Prévision LFI 2023 | 96 718 079 |  |  |  |  | 96 718 079 |  | 96 718 079 |
+| › 58.04 – Service interarmées des munitions | Prévision LFI 2023 | 96 718 079 |  |  |  |  | 96 718 079 |  | 96 718 079 |
 | + | Consommation 2023 | 91 113 126 |  |  |  |  | 91 113 126 |  |  |
-| 58.05 – Service du commissariat des armées | Prévision LFI 2023 | 1 508 207 123 |  |  |  |  | 1 508 207 123 |  | 1 508 207 123 |
+| › 58.05 – Service du commissariat des armées | Prévision LFI 2023 | 1 508 207 123 |  |  |  |  | 1 508 207 123 |  | 1 508 207 123 |
 | + | Consommation 2023 | 1 464 513 316 |  |  |  |  | 1 464 513 316 |  |  |
-| 58.06 – Fonction santé | Prévision LFI 2023 | 950 755 933 |  |  |  |  | 950 755 933 |  | 1 213 971 829 |
+| › 58.06 – Fonction santé | Prévision LFI 2023 | 950 755 933 |  |  |  |  | 950 755 933 |  | 1 213 971 829 |
 | + | Consommation 2023 | 1 240 609 861 |  |  |  |  | 1 240 609 861 |  |  |
 | 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI 2023 | 350 000 000 |  |  |  |  | 350 000 000 |  | 350 000 000 |
 | + | Consommation 2023 | 271 007 460 |  |  |  |  | 271 007 460 |  |  |

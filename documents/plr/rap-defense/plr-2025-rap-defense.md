@@ -10063,11 +10063,11 @@ Les résultats détaillés sont les suivants :
 | + | Consommation 2025 | 67 403 795 |  |  |  |  | 67 403 795 |  |  |
 | › 58.03 – Soutiens complémentaires | Prévision LFI 2025 |  |  |  |  |  | 0 |  | 0 |
 | + | Consommation 2025 | 999 995 |  |  |  |  | 999 995 |  |  |
-| › 58.04 – Service interarmées des munitions Consommation 2025 | Prévision LFI 2025 | 100 473 595 |  |  |  |  | 100 473 595 |  | 100 473 595 |
+| › 58.04 – Service interarmées des munitions | Prévision LFI 2025 | 100 473 595 |  |  |  |  | 100 473 595 |  | 100 473 595 |
 | + | Consommation 2025 | 96 048 766 |  |  |  |  | 96 048 766 |  |  |
-| 58.05 – Service du commissariat des armées | Prévision LFI 2025 | 1 472 455 155 |  |  |  |  | 1 472 455 155 |  | 1 472 455 155 |
+| › 58.05 – Service du commissariat des armées | Prévision LFI 2025 | 1 472 455 155 |  |  |  |  | 1 472 455 155 |  | 1 472 455 155 |
 | + | Consommation 2025 | 1 435 574 777 |  |  |  |  | 1 435 574 777 |  |  |
-| 58.06 – Fonction santé | Prévision LFI 2025 | 1 030 389 548 |  |  |  |  | 1 030 389 548 |  | 1 288 953 481 |
+| › 58.06 – Fonction santé | Prévision LFI 2025 | 1 030 389 548 |  |  |  |  | 1 030 389 548 |  | 1 288 953 481 |
 | + | Consommation 2025 | 1 317 671 314 |  |  |  |  | 1 317 671 314 |  |  |
 | 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI 2025 | 150 000 000 |  |  |  |  | 150 000 000 |  | 150 000 000 |
 | + | Consommation 2025 | 203 323 046 |  |  |  |  | 203 323 046 |  |  |
@@ -10502,10 +10502,9 @@ Les résultats détaillés sont les suivants :
 | + |  | 179 096 265 | 64 575 | 5 891 059 |  |  |  | 185 051 899 |
 | › 06.03 – Reconversion |  | 37 314 321 |  | 40 000 |  |  | 37 354 321 | 37 354 321 |
 | + |  | 28 778 124 | 64 575 |  |  |  |  | 28 842 699 |
-| Consommation 2024 |  |  |  |  |  |  |  |  |
-| 06.04 – Action sociale et inclusion |  | 134 895 041 |  |  |  |  | 134 895 041 | 134 895 041 |
+| › 06.04 – Action sociale et inclusion |  | 134 895 041 |  |  |  |  | 134 895 041 | 134 895 041 |
 | + |  | 127 166 064 |  | 5 883 459 |  |  |  | 133 049 523 |
-| 06.05 – Ressources humaines civiles |  | 26 194 832 |  |  |  |  | 26 194 832 | 26 194 832 |
+| › 06.05 – Ressources humaines civiles |  | 26 194 832 |  |  |  |  | 26 194 832 | 26 194 832 |
 | + |  | 23 152 077 |  | 7 600 |  |  |  | 23 159 677 |
 | 08 – Politique culturelle et éducative |  | 42 361 013 | 35 423 053 | 1 060 000 |  |  | 78 844 066 | 78 844 066 |
 | + |  | 38 791 790 | 129 781 | 1 006 939 | 10 291 609 |  |  | 50 220 119 |
@@ -10549,10 +10548,9 @@ Les résultats détaillés sont les suivants :
 | + | 123 943 528 |  |  |  |  |  |  | 123 943 528 |
 | › 54.05 – EMA / Relations internationales militaires / PPE | 164 242 974 |  |  |  |  |  | 164 242 974 | 164 242 974 |
 | + | 159 044 941 |  |  |  |  |  |  | 159 044 941 |
-| Consommation 2024 |  |  |  |  |  |  |  |  |
-| 54.06 – Renseignement d'intérêt militaire | 194 237 613 |  |  |  |  |  | 194 237 613 | 194 237 613 |
+| › 54.06 – Renseignement d'intérêt militaire | 194 237 613 |  |  |  |  |  | 194 237 613 | 194 237 613 |
 | + | 170 134 707 |  |  |  |  |  |  | 170 134 707 |
-| 54.07 – Systèmes d'information et de communication | 549 979 690 |  |  |  |  |  | 549 979 690 | 549 979 690 |
+| › 54.07 – Systèmes d'information et de communication | 549 979 690 |  |  |  |  |  | 549 979 690 | 549 979 690 |
 | + | 502 146 942 |  |  |  |  |  |  | 502 146 942 |
 | 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 8 077 490 503 |  |  |  |  |  | 8 077 490 503 | 8 078 410 503 |
 | + | 8 042 705 596 |  |  |  |  |  |  | 8 042 705 596 |

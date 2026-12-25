@@ -5396,13 +5396,13 @@ Le nombre de postes bureautiques est en constante augmentation et la cible fixé
 | + | Consommation 2021 | 320 232 430 | 29 135 726 | 40 226 |  |  | 349 408 382 |
 | › 05.82 – Soutien des forces par les bases de défense | Prévision LFI 2021 | 787 191 165 | 212 442 769 |  |  | 999 633 934 | 1 011 212 758 |
 | + | Consommation 2021 | 1 032 238 680 | 41 051 668 |  |  |  | 1 073 290 348 |
-| › 05.83 – Soutiens complémentaires 141 625 216 |  |  |  |  |  | 141 625 216 | 141 625 216 |
-| 106 811 889 439 672 |  |  |  |  |  |  | 107 251 561 |
-| 05.84 – Service interarmées des munitions | Prévision LFI 2021 | 8 332 167 | 8 389 011 |  |  | 16 721 178 | 16 921 178 |
+| › 05.83 – Soutiens complémentaires | Prévision LFI 2021 | 141 625 216 |  |  |  | 141 625 216 | 141 625 216 |
+| + | Consommation 2021 | 106 811 889 | 439 672 |  |  |  | 107 251 561 |
+| › 05.84 – Service interarmées des munitions | Prévision LFI 2021 | 8 332 167 | 8 389 011 |  |  | 16 721 178 | 16 921 178 |
 | + | Consommation 2021 | 8 119 680 | 9 036 172 |  |  |  | 17 155 852 |
-| 05.85 – Service du commissariat aux armées | Prévision LFI 2021 | 604 766 099 | 65 144 829 |  |  | 669 910 928 | 689 034 025 |
+| › 05.85 – Service du commissariat aux armées | Prévision LFI 2021 | 604 766 099 | 65 144 829 |  |  | 669 910 928 | 689 034 025 |
 | + | Consommation 2021 | 667 981 165 | 64 741 297 |  |  |  | 732 722 462 |
-| 05.89 – Infrastructure des soutiens | Prévision LFI 2021 |  | 188 333 266 |  |  | 188 333 266 | 188 333 266 |
+| › 05.89 – Infrastructure des soutiens | Prévision LFI 2021 |  | 188 333 266 |  |  | 188 333 266 | 188 333 266 |
 | + | Consommation 2021 | 14 946 372 | 143 252 554 |  |  |  | 158 198 927 |
 | 06 – Surcoûts liés aux opérations extérieures | Prévision LFI 2021 | 775 000 000 |  | 45 000 000 |  | 820 000 000 | 844 000 000 |
 | + | Consommation 2021 | 462 097 442 | 821 067 | 44 021 421 |  |  | 506 939 930 |

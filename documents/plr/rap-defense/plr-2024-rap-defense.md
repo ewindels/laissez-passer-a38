@@ -10211,13 +10211,13 @@ La progression constatée par rapport à 2023 doit être considérée comme exce
 | + | Consommation 2024 | 141 413 862 |  |  |  |  | 141 413 862 |  |  |
 | › 58.02 – Logistique et soutien interarmées / CICoS | Prévision LFI 2024 | 98 948 706 |  |  |  |  | 98 948 706 |  | 98 948 706 |
 | + | Consommation 2024 | 66 618 631 |  |  |  |  | 66 618 631 |  |  |
-| › 58.03 – Soutiens complémentaires Consommation 2024 | Prévision LFI 2024 |  |  |  |  |  | 0 |  | 0 |
+| › 58.03 – Soutiens complémentaires | Prévision LFI 2024 |  |  |  |  |  | 0 |  | 0 |
 | + | Consommation 2024 | 1 123 733 |  |  |  |  | 1 123 733 |  |  |
-| 58.04 – Service interarmées des munitions | Prévision LFI 2024 | 101 093 969 |  |  |  |  | 101 093 969 |  | 101 093 969 |
+| › 58.04 – Service interarmées des munitions | Prévision LFI 2024 | 101 093 969 |  |  |  |  | 101 093 969 |  | 101 093 969 |
 | + | Consommation 2024 | 93 914 376 |  |  |  |  | 93 914 376 |  |  |
-| 58.05 – Service du commissariat des armées | Prévision LFI 2024 | 1 534 206 858 |  |  |  |  | 1 534 206 858 |  | 1 534 206 858 |
+| › 58.05 – Service du commissariat des armées | Prévision LFI 2024 | 1 534 206 858 |  |  |  |  | 1 534 206 858 |  | 1 534 206 858 |
 | + | Consommation 2024 | 1 476 673 525 |  |  |  |  | 1 476 673 525 |  |  |
-| 58.06 – Fonction santé | Prévision LFI 2024 | 979 216 571 |  |  |  |  | 979 216 571 |  | 1 242 654 181 |
+| › 58.06 – Fonction santé | Prévision LFI 2024 | 979 216 571 |  |  |  |  | 979 216 571 |  | 1 242 654 181 |
 | + | Consommation 2024 | 1 296 861 037 |  |  |  |  | 1 296 861 037 |  |  |
 | 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI 2024 | 200 000 000 |  |  |  |  | 200 000 000 |  | 200 000 000 |
 | + | Consommation 2024 | 253 564 931 |  |  |  |  | 253 564 931 |  |  |
@@ -21791,10 +21791,18 @@ ACTION 08 – Projection - mobilité - soutien
 | + | Réalisation |  | 0 | 0 |  |  | 0 |
 | › 08.47 – Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI y.c. FdC et AdP |  | 435 000 000 | 435 000 000 |  | 271 209 401 | 271 209 401 |
 | + | Réalisation |  | 291 653 614 | 291 653 614 |  | 350 888 929 | 350 888 929 |
-| Action / Sous-action |  | Titre 2 | Autres titres | Total | Titre 2 | Autres titres | Total |
-| Prévision LFI y.c. FdC et AdP |  |  |  |  |  |  |  |
-| › Réalisation |  |  |  |  |  |  |  |
-| 08.48 – Assurer la mobilité - Autres opérations 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) 08.51 – Assurer la mobilité - FTLT 08.53 – Maintenir le potentiel ami et autre - Autres opérations 08.55 – Maintenir le potentiel ami et autre - MRTT 08.56 – Maintenir le potentiel ami et autre - Flotte logistique |  | 272 757 074 103 024 261 125 000 000 133 635 254 358 155 718 427 621 917 144 851 619 650 000 000 29 242 916 |  | 272 757 074 103 024 261 0 0 125 000 000 133 635 254 358 155 718 427 621 917 0 144 851 619 650 000 000 29 242 916 | 96 604 763 136 496 921 62 219 803 67 369 118 8 800 040 1 250 838 59 551 520 43 532 949 196 007 700 272 756 142 126 639 780 149 472 028 |  | 96 604 763 136 496 921 62 219 803 67 369 118 8 800 040 1 250 838 59 551 520 43 532 949 196 007 700 272 756 142 126 639 780 149 472 028 |
+| › 08.48 – Assurer la mobilité - Autres opérations | Prévision LFI y.c. FdC et AdP |  | 272 757 074 | 272 757 074 |  | 96 604 763 | 96 604 763 |
+| + | Réalisation |  | 103 024 261 | 103 024 261 |  | 136 496 921 | 136 496 921 |
+| › 08.49 – Assurer la mobilité – Hélicoptères de manœuvre nouvelle génération (HM NG) | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 62 219 803 | 62 219 803 |
+| + | Réalisation |  |  | 0 |  | 67 369 118 | 67 369 118 |
+| › 08.51 – Assurer la mobilité - FTLT | Prévision LFI y.c. FdC et AdP |  | 125 000 000 | 125 000 000 |  | 8 800 040 | 8 800 040 |
+| + | Réalisation |  | 133 635 254 | 133 635 254 |  | 1 250 838 | 1 250 838 |
+| › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI y.c. FdC et AdP |  | 358 155 718 | 358 155 718 |  | 59 551 520 | 59 551 520 |
+| + | Réalisation |  | 427 621 917 | 427 621 917 |  | 43 532 949 | 43 532 949 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 196 007 700 | 196 007 700 |
+| + | Réalisation |  | 144 851 619 | 144 851 619 |  | 272 756 142 | 272 756 142 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI y.c. FdC et AdP |  | 650 000 000 | 650 000 000 |  | 126 639 780 | 126 639 780 |
+| + | Réalisation |  | 29 242 916 | 29 242 916 |  | 149 472 028 | 149 472 028 |
 <!-- /tableau -->
 
 <!-- p. 512 -->
