@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 25
+    tableau: p025-t519
+    cellule: ["Solde général global", ""]
+    imprime: "-784 345,16"
+    correct: "-748 345,16"
+    motif: "Somme fausse : -791 303,08 + 42 957,92 = -748 345,16, le montant que donne la conclusion de la même page ; deux chiffres intervertis."
 ---
 
 <!-- p. 1 -->
@@ -537,9 +543,15 @@ DÉPENSES 2016 – RÉPARTITION PAR CHAPITRE
 | III – Dépenses de fonctionnement | 1 326 170,00 | 1 300 236,62 | 25 933,38 |
 | IV – Immobilisations | 1 323 000,00 | 2 026 746,51 | -703 746,51 |
 | V – Budget annexe | 70 000,00 | 49 431,66 | 20 568,34 |
-| Totaux Solde de la dotation 2016 | -791 303,08 -791 303,08 |  |  |
-| Recettes diverses | 42 957,92 |  |  |
-| Solde général global | -784 345,16 |  |  |
+| Totaux |  |  | -791 303,08 |
+<!-- /tableau -->
+
+<!-- tableau id=p025-t519 pages=25 -->
+|  |  |
+| --- | --- |
+| Solde de la dotation 2016 | -791 303,08 |
+| Recettes diverses | 42 957,92 |
+| Solde général global | -784 345,16 |
 <!-- /tableau -->
 
 <!-- p. 27 -->

@@ -18,7 +18,25 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 15
+    tableau: p015-t514
+    cellule: ["- financiers", "PRODUITS (en M€) › Variations 2020/2019"]
+    imprime: "- 8 000"
+    correct: "6 419"
+    motif: "Variation fausse : 29 524 − 23 105 = 6 419, et c'est avec 6 419 que les variations retombent sur celle du total des produits (10 818)."
+  - page: 19
+    tableau: p019-t154
+    cellule: ["Provisions pour risques et charges", "Variations 2020/2019"]
+    imprime: "1 636"
+    correct: "13 172"
+    motif: "Variation fausse : 160 977 − 147 805 = 13 172 ; avec 13 172 les variations du passif retombent sur 2 705 195 − 2 450 462."
+  - page: 19
+    tableau: p019-t154
+    cellule: ["TOTAL PASSIF HORS SITUATION NETTE (II)", "Variations 2020/2019"]
+    imprime: "102 704"
+    correct: "254 733"
+    motif: "Variation fausse : 2 705 195 − 2 450 462 = 254 733, somme des variations du passif à l'arrondi près ; la variation de la situation nette (- 164 981 = 89 752 − 254 733) le confirme."
 ---
 
 <!-- p. 1 -->
@@ -362,8 +380,8 @@ Compte de résultat 2020
 
 | CHARGES (en M€) | CHARGES (en M€) › 2020 | CHARGES (en M€) › 2019 retraité | CHARGES (en M€) › Variations 2020/2019 | PRODUITS (en M€) | PRODUITS (en M€) › 2020 | PRODUITS (en M€) › 2019 retraité | PRODUITS (en M€) › Variations 2020/2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| - de fonctionnement | 270 173 271 368 |  | - 1 195 | - de fonctionnement | 78 508 | 76 966 | 1 543 |
-| - d'intervention | 273 409 206 079 |  | 67 330 | - d'intervention | 50 056 | 43 118 | 6 938 |
+| - de fonctionnement | 270 173 | 271 368 | - 1 195 | - de fonctionnement | 78 508 | 76 966 | 1 543 |
+| - d'intervention | 273 409 | 206 079 | 67 330 | - d'intervention | 50 056 | 43 118 | 6 938 |
 | - financières | 71 221 | 45 490 | 25 731 | - financiers | 29 524 | 23 105 | - 8 000 |
 |  |  |  |  | - régaliens nets | 291 114 | 295 195 | - 4 081 |
 | TOTAL DES CHARGES (I) | 614 803 | 522 936 | 91 867 | TOTAL DES PRODUITS (II) | 449 202 | 438 384 | 10 818 |
@@ -1314,33 +1332,33 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 | (en M€) | Prévisions des lois de finances initiale et rectificative | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
 | I. Autorisations d'engagement |  |  |  |  |  |  |
-| B UD GET GÉN ÉR A L |  |  |  |  |  |  |
+| BUDGET GÉNÉRAL |  |  |  |  |  |  |
 | Dépenses brutes | 593 365 | 22 233 | 169 | - 169 | 508 | - 508 |
 | A déduire : |  |  |  |  |  |  |
 | Remboursements et dégrèvements d'impôts | 152 168 |  |  |  |  |  |
-| T o tal des dépenses du budget général | 441 197 | 22 233 | 169 | - 169 | 508 | - 508 |
-| B UD GET S A N N EXES |  |  |  |  |  |  |
-| T o tal des dépenses des budgets annexes | 2 259 | 45 |  |  |  |  |
-| C OM P T ES SP ÉC IA UX |  |  |  |  |  |  |
+| Total des dépenses du budget général | 441 197 | 22 233 | 169 | - 169 | 508 | - 508 |
+| BUDGETS ANNEXES |  |  |  |  |  |  |
+| Total des dépenses des budgets annexes | 2 259 | 45 |  |  |  |  |
+| COMPTES SPÉCIAUX |  |  |  |  |  |  |
 | Comptes d'affectation spéciale | 94 491 | 5 183 | 1 | - 1 |  |  |
 | Comptes de concours financiers | 133 538 | 200 |  |  |  |  |
-| T o tal des dépenses des co mptes spéciaux | 228 029 | 5 383 |  |  |  |  |
-| T OT A L GÉN ÉR A L D ES A UT OR ISA T ION S D 'EN GA GEM EN T | 671 485 | 27 661 | 169 | - 169 | 508 | - 508 |
+| Total des dépenses des comptes spéciaux | 228 029 | 5 383 |  |  |  |  |
+| TOTAL GÉNÉRAL DES AUTORISATIONS D'ENGAGEMENT | 671 485 | 27 661 | 169 | - 169 | 508 | - 508 |
 | II. Crédits de paiement |  |  |  |  |  |  |
-| B UD GET GÉN ÉR A L |  |  |  |  |  |  |
+| BUDGET GÉNÉRAL |  |  |  |  |  |  |
 | Dépenses brutes | 565 581 | 1 904 | 191 | - 191 | 474 | - 474 |
 | A déduire : |  |  |  |  |  |  |
 | Remboursements et dégrèvements d'impôts | 152 168 |  |  |  |  |  |
-| T o tal des dépenses du budget général | 413 413 | 1 904 | 191 | - 191 | 474 | - 474 |
-| B UD GET S A N N EXES |  |  |  |  |  |  |
-| T o tal des dépenses des budgets annexes | 2 235 | 54 |  |  |  |  |
-| C OM P T ES SP ÉC IA UX |  |  |  |  |  |  |
+| Total des dépenses du budget général | 413 413 | 1 904 | 191 | - 191 | 474 | - 474 |
+| BUDGETS ANNEXES |  |  |  |  |  |  |
+| Total des dépenses des budgets annexes | 2 235 | 54 |  |  |  |  |
+| COMPTES SPÉCIAUX |  |  |  |  |  |  |
 | Comptes d'affectation spéciale | 94 241 | 6 083 | 1 | - 1 |  |  |
 | Comptes de concours financiers | 133 946 | 5 |  |  |  |  |
 | Comptes de commerce (solde) | - 43 |  |  |  |  |  |
 | Comptes d'opérations monétaires (solde) | - 91 |  |  |  |  |  |
-| T o tal des dépenses des co mptes spéciaux | 228 053 | 6 088 |  |  |  |  |
-| T OT A L GÉN ÉR A L D ES C R ÉD IT S D E P A IEM EN T | 643 701 | 8 046 | 191 | - 191 | 474 | - 474 |
+| Total des dépenses des comptes spéciaux | 228 053 | 6 088 |  |  |  |  |
+| TOTAL GÉNÉRAL DES CRÉDITS DE PAIEMENT | 643 701 | 8 046 | 191 | - 191 | 474 | - 474 |
 <!-- /tableau -->
 
 <!-- p. 46 -->

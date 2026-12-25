@@ -879,7 +879,7 @@ Tableau : Changements de périmètre6
 | Transfert de TGAP à l'ADEME | -25 | 0 |
 | Transfert de la totalité de la Taxe sur les salaires à la sécurité sociale | 0 | -532 |
 | Transfert partiel de la Taxe sur les véhicules de société (22,38%) | 0 | -273 |
-| › Recettes non fiscales |  |  |
+| Recettes non fiscales |  |  |
 | Généralisation des loyers budgétaires | 278 |  |
 | Majoration des recettes affectées au Centre national de développement du sport | -20 |  |
 | Affectation d'une partie du prélèvement de solidarité sur l'eau au Conseil supérieur de la Pêche | -23 |  |

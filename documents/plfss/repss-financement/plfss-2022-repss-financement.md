@@ -1321,16 +1321,16 @@ L’objectif de cet indicateur est d’apprécier l’évolution du coût global
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (p) | Évolution 2020/ 2019 | Évolution 2021(p)/ 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allègements généraux et modulations des taux | 29,5 | 31,5 | 33,0 | 59,7 | 55,5 | 60,1 | -7,0% | 8,3% |
-| Total des allégements généraux sur les bas salaires |  | 23,1 | 23,8 | 27,8 | 25,8 | 28,5 | -7,5% | 10,7% |
-| Baisse du taux de cotisations d'allocations familiales des salariés |  | 7,2 | 7,5 | 7,7 | 7,2 | 7,7 | -6,2% | 6,0% |
-| Baisse du taux de cotisations d'allocations familiales travailleurs indépendants** |  | 1,0 | 1,1 | 0,8 | 0,7 | 0,7 | -17,6% | 6,0% |
+| › Total des allégements généraux sur les bas salaires |  | 23,1 | 23,8 | 27,8 | 25,8 | 28,5 | -7,5% | 10,7% |
+| › Baisse du taux de cotisations d'allocations familiales des salariés |  | 7,2 | 7,5 | 7,7 | 7,2 | 7,7 | -6,2% | 6,0% |
+| › Baisse du taux de cotisations d'allocations familiales travailleurs indépendants** |  | 1,0 | 1,1 | 0,8 | 0,7 | 0,7 | -17,6% | 6,0% |
 | Baisse du taux de cotisations maladie des travailleurs indépendants |  | 0,1 | 0,6 | 0,8 | 0,8 | 0,8 | 5,6% | -11,0% |
-| Réduction de 6 points de la cotisation patronale d'assurance maladie des salariés |  |  |  | 22,2 | 20,6 | 22,1 | -6,9% | 7,0% |
-| Baisse du taux de cotisation maladie de 6 points pour les régimes spéciaux |  |  |  | 0,3 | 0,3 | 0,3 | -5,3% | 2,6% |
+| › Réduction de 6 points de la cotisation patronale d'assurance maladie des salariés |  |  |  | 22,2 | 20,6 | 22,1 | -6,9% | 7,0% |
+| › Baisse du taux de cotisation maladie de 6 points pour les régimes spéciaux |  |  |  | 0,3 | 0,3 | 0,3 | -5,3% | 2,6% |
 | Exonérations ciblées compensées | 4,0 | 6,9 | 6,3 | 6,7 | 8,1 | 8,5 | 20,4% | 4,6% |
-| dont déductions sur les heures supplémentaires | 0,5 | 0,5 | 0,6 | 0,6 | 0,5 | 0,6 | -12,8% | 15,0% |
-| dont exonérations relatives au COVID |  |  |  |  | 1,5 | 2,6 |  |  |
-| dont autres exonérations ciblées | 3,5 | 6,4 | 5,8 | 6,1 | 6,1 | 5,3 | -1,2% | -12,6% |
+| › dont déductions sur les heures supplémentaires | 0,5 | 0,5 | 0,6 | 0,6 | 0,5 | 0,6 | -12,8% | 15,0% |
+| › dont exonérations relatives au COVID |  |  |  |  | 1,5 | 2,6 |  |  |
+| › dont autres exonérations ciblées | 3,5 | 6,4 | 5,8 | 6,1 | 6,1 | 5,3 | -1,2% | -12,6% |
 | Exonérations ciblées non compensées | 3,7 | 1,4 | 0,9 | 2,1 | 1,9 | 2,2 | -8,5% | 11,4% |
 | Aides au paiments de cotisations |  |  |  |  | 2,0 | 2,0 |  | -0,1% |
 | Total des exonérations | 37,3 | 39,8 | 40,3 | 68,5 | 67,5 | 72,7 | -1,5% | 7,7% |
@@ -1884,10 +1884,10 @@ Tableau 1 ● Situation nette de l’État vis-à-vis de la sécurité sociale p
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CNAM-AM | -139 | -87 | -40 | 14 | -9 | -243 | -209 | -21 | 60 | -362 | -643 |  |
 | CNAM AT-MP | -63 | -33 | -43 | -35 | -44 | -45 | -48 | -97 | -124 | -147 | -60 |  |
-| CNAV | -77 | 147 | -36 | 74 | -6 | -15 | -52 | -43 | 68 | 629 | 306 | Situation nette : Total tous |
+| CNAV | -77 | 147 | -36 | 74 | -6 | -15 | -52 | -43 | 68 | 629 | 306 | Situation nette : Total tous régimes = 0 |
 | CNAF | -217 | -262 | -291 | 59 | 45 | 259 | 459 | 550 | 720 | 683 | 518 |  |
 | Total régime général | -496 | -235 | -409 | 112 | -14 | -19 | 151 | 389 | 723 | 803 | -380 |  |
-| CCMSA salariés | -23 | 83 | 12 | -3 | 146 | 67 | 60 | 92 | 145 | -12 | -10 | régimes = 0 |
+| CCMSA salariés | -23 | 83 | 12 | -3 | 146 | 67 | 60 | 92 | 145 | -12 | -10 |  |
 | CCMSA exploitants | -6 | 1 | 5 | 4 | 15 | 28 | 13 | -33 | -42 | -42 | -13 |  |
 | SSI (ex-RSI) | 30 | -25 | 107 | 110 | -11 | 16 | 46 | 56 | 1 | -1 | 0 |  |
 | Autres | 3 | -14 | 40 | -21 | -32 | -33 | 101 | 118 | 44 | -5 | 30 |  |
@@ -3078,7 +3078,7 @@ Tableau 2 ● Nombre moyen de « codes-type de personnel », selon la taille de 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | < 10 salariés | 5,9 | 7,0 | 7,1 | 7,3 | 8,6 | 8,4 | 9,1 | 8,2 | 8,2 | 8,5 | 2,0 | 2,1 | 1,6 | 1,7 | 1,7 | 1,7 | 1,6 | 1,6 | 2,0 | 2,1 |
 | 10 à 249 salariés | 8,6 | 8,8 | 8,9 | 9,2 | 11,0 | 11,0 | 11,6 | 10,6 | 11,1 | 11,7 | 2,6 | 2,5 | 1,9 | 1,9 | 1,9 | 2,0 | 2,0 | 2,0 | 2,7 | 2,7 |
-| › >= 250 salariés | 8,9 | 8,8 | 8,9 | 9,4 | 11,2 | 11,2 | 11,9 | 10,8 | 11,2 | 11,6 | 2,1 | 2,1 | 1,6 | 1,6 | 1,7 | 1,8 | 1,8 | 1,8 | 2,3 | 2,2 |
+| >= 250 salariés | 8,9 | 8,8 | 8,9 | 9,4 | 11,2 | 11,2 | 11,9 | 10,8 | 11,2 | 11,6 | 2,1 | 2,1 | 1,6 | 1,6 | 1,7 | 1,8 | 1,8 | 1,8 | 2,3 | 2,2 |
 | Total | 7,2 | 7,8 | 7,9 | 8,2 | 9,7 | 9,4 | 9,9 | 8,9 | 9,1 | 9,4 | 2,2 | 2,2 | 1,7 | 1,7 | 1,7 | 1,8 | 1,7 | 1,7 | 2,2 | 2,3 |
 <!-- /tableau -->
 
@@ -3180,9 +3180,16 @@ Source : Urssaf Caisse nationale Les travailleurs indépendants mais également 
 <!-- tableau id=p122-t363 pages=122 -->
 Tableau 1 ● Taux de restes à recouvrer du secteur privé hors contrôle vu à fin juin n+1 (en %) – Métropole
 
-| Tranche d'effectif de l'entreprise moins de 10 salariés 10 à 19 salariés 20 à 49 salariés 50 à 249 salariés 250 à 399 salariés 400 à 1999 salariés Plus de 2000 salariés | 2014 2015 2016 2017 2018 2019 › 2,58 2,36 2,16 2,78 2,34 1,69 1,33 1,18 1,01 1,05 1,01 0,88 0,83 0,68 0,59 0,60 0,60 0,60 0,46 0,43 0,32 0,33 0,32 0,35 0,42 0,32 0,18 0,19 0,20 0,17 0,26 0,16 0,06 0,10 0,10 0,12 0,10 0,02 0,02 0,02 0,03 0,07 | 2020 › 7,36 6,69 5,64 3,14 1,83 1,50 1,54 |
-| --- | --- | --- |
-| Total | 0,75 0,64 0,54 0,64 0,61 0,49 | 3,47 |
+| Tranche d'effectif de l'entreprise | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| moins de 10 salariés | 2,58 | 2,36 | 2,16 | 2,78 | 2,34 | 1,69 | 7,36 |
+| 10 à 19 salariés | 1,33 | 1,18 | 1,01 | 1,05 | 1,01 | 0,88 | 6,69 |
+| 20 à 49 salariés | 0,83 | 0,68 | 0,59 | 0,60 | 0,60 | 0,60 | 5,64 |
+| 50 à 249 salariés | 0,46 | 0,43 | 0,32 | 0,33 | 0,32 | 0,35 | 3,14 |
+| 250 à 399 salariés | 0,42 | 0,32 | 0,18 | 0,19 | 0,20 | 0,17 | 1,83 |
+| 400 à 1999 salariés | 0,26 | 0,16 | 0,06 | 0,10 | 0,10 | 0,12 | 1,50 |
+| Plus de 2000 salariés | 0,10 | 0,02 | 0,02 | 0,02 | 0,03 | 0,07 | 1,54 |
+| Total | 0,75 | 0,64 | 0,54 | 0,64 | 0,61 | 0,49 | 3,47 |
 <!-- /tableau -->
 
 Source : Urssaf Caisse nationale Construction de l’indicateur L’indicateur rapporte le montant des cotisations exigibles au cours de l’année civile n (au 30 juin de l’année n + 1), au montant total des cotisations liquidées au titre de l’année n. Les différentes cotisations recouvrées par catégorie :
