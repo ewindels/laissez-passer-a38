@@ -902,21 +902,18 @@ La consommation des emplois du programme, soit 5 950 ETPT, se ventile comme suit
 
 ### ÉLÉMENTS SALARIAUX
 
-<!-- tableau id=p031-t677 pages=31 -->
+<!-- tableau id=p031-t677 pages=31-32 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
-| --- | --- |
-| Socle Exécution 2007 retraitée Exécution 2007 hors CAS Pensions Changements de périmètre du programme 2008/2007 Débasage/rebasage dépenses non reconductibles | 282,6 284,4 0 -1,9 |
-| › Impact du schéma d'emplois EAP schéma d'emplois 2007 Schéma d'emplois 2008 | -5,7 -1,9 -3,8 |
-<!-- /tableau -->
-
-<!-- p. 32 -->
-<!-- entete-page: 32 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
-
-<!-- tableau id=p032-t113 pages=32 -->
 |  | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
 | --- | --- | --- |
+|  | Socle Exécution 2007 retraitée | 282,6 |
+| › | Exécution 2007 hors CAS Pensions | 284,4 |
+| › | Changements de périmètre du programme 2008/2007 | 0 |
+| › | Débasage/rebasage dépenses non reconductibles | -1,9 |
+|  | Impact du schéma d'emplois | -5,7 |
+| › | EAP schéma d'emplois 2007 | -1,9 |
+| › | Schéma d'emplois 2008 | -3,8 |
 | Mesures catégorielles |  | 6,2 |
 |  | Mesures générales | 1,8 |
 | › | EAP augmentation du point d'indice 2007 | 0,2 |
@@ -929,6 +926,9 @@ La consommation des emplois du programme, soit 5 950 ETPT, se ventile comme suit
 | Autres |  | 1,6 |
 | Total |  | 286,6 |
 <!-- /tableau -->
+
+<!-- p. 32 -->
+<!-- entete-page: 32 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### MESURES GÉNÉRALES
 

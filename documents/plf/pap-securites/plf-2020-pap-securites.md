@@ -1710,22 +1710,21 @@ La dépense prévisionnelle relative à l’allocation d’aide au retour à l�
 
 ### ÉLÉMENTS SALARIAUX
 
-(en millions d'euros)
-
-Principaux facteurs d'évolution de la masse salariale hors CAS Pensions
-
-Socle Exécution 2019 retraitée 6 382,60 Prévision Exécution 2019 hors CAS Pensions 6 576,24 Impact des mesures de transfert et de périmètre 2019-2020 - 153,57 Débasage de dépenses au profil atypique : -40,08 - GIPA 0,0 0 - Indemnisation des jours de CET - 53, 00 - Mesures de restructurations - 0,6 5 - Autres 13, 58
-
-Impact du schéma d'emploi 47,45 EAP schéma d'emplois 2019 29,00 Schéma d'emplois 2020 18,46
-
-Mesures catégorielles 192,36
-
-<!-- p. 53 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 53 -->
-
-<!-- tableau id=p053-t121 pages=53 unite="(en millions d'euros)" -->
+<!-- tableau id=p053-t121 pages=52-53 unite="(en millions d'euros)" -->
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
+| Socle Exécution 2019 retraitée | 6 382,60 |
+| › Prévision Exécution 2019 hors CAS Pensions | 6 576,24 |
+| › Impact des mesures de transfert et de périmètre 2019-2020 | -153,57 |
+| › Débasage de dépenses au profil atypique : | -40,08 |
+| › - GIPA | 0,00 |
+| › - Indemnisation des jours de CET | -53,00 |
+| › - Mesures de restructurations | -0,65 |
+| › - Autres | 13,58 |
+| Impact du schéma d'emploi | 47,45 |
+| › EAP schéma d'emplois 2019 | 29,00 |
+| › Schéma d'emplois 2020 | 18,46 |
+| Mesures catégorielles | 192,36 |
 | Mesures générales | 3,66 |
 | › Rebasage de la GIPA | 0,30 |
 | › Variation du point de la fonction publique | 0,00 |
@@ -1742,6 +1741,9 @@ Mesures catégorielles 192,36
 | › Autres | -2,80 |
 | Total | 6 728,06 |
 <!-- /tableau -->
+
+<!-- p. 53 -->
+<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 53 -->
 
 La ligne « Autres » des dépenses débasées de la prévision d'exécution 2019 comprend, d'une part, les dépenses liées au contentieux de l'avantage spécifique d'ancienneté (ASA) pour un montant de - 10 M€ et, d'autre part, les recettes attendues au titre des rétablissements de crédits liés aux MAD (mis à disposition), aux indus de paie et aux adjoints de sécurité pour un montant de 23,5 M€.
 
@@ -4542,28 +4544,28 @@ Le montant prévisionnel des attributions de produits pour l’année 2020 est d
 
 ### ÉLÉMENTS SALARIAUX
 
-(en millions d'euros)
-
-Principaux facteurs d'évolution de la masse salariale hors CAS Pensions
-
-Socle Exécution 2019 retraitée 4 137,05 Prévision Exécution 2019 hors CAS Pensions 4 194,26 Impact des mesures de transfert et de périmètre 2019-2020 -9,65 Débasage de dépenses au profil atypique : -47,56 - GIPA 0,0 0 - Indemnisation des jours de CET - 0,2 5 - Mesures de restructurations - 1,3 2 - Autres - 45, 99
-
-<!-- tableau id=p122-t694 pages=122 -->
-|  |  |
-| --- | --- |
-| Impact du schéma d'emploi EAP schéma d'emplois 2019 Schéma d'emplois 2020 | 16,36 21,41 -5,04 |
-| Mesures catégorielles | 91,22 |
-| Mesures générales Rebasage de la GIPA Variation du point de la fonction publique Mesures bas salaires | 3,34 0,00 0,00 3,34 |
-| GVT solde GVT positif | -17,21 57,35 |
-<!-- /tableau -->
-
-<!-- p. 123 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 123 -->
-
-<!-- tableau id=p123-t126 pages=123 unite="(en millions d'euros)" -->
+<!-- tableau id=p122-t694 pages=122-123 unite="(en millions d'euros)" -->
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
-| GVT négatif | -74,56 |
+| Socle Exécution 2019 retraitée | 4 137,05 |
+| › Prévision Exécution 2019 hors CAS Pensions | 4 194,26 |
+| › Impact des mesures de transfert et de périmètre 2019-2020 | -9,65 |
+| › Débasage de dépenses au profil atypique : | -47,56 |
+| › - GIPA | 0,00 |
+| › - Indemnisation des jours de CET | -0,25 |
+| › - Mesures de restructurations | -1,32 |
+| › - Autres | -45,99 |
+| Impact du schéma d'emploi | 16,36 |
+| › EAP schéma d'emplois 2019 | 21,41 |
+| › Schéma d'emplois 2020 | -5,04 |
+| Mesures catégorielles | 91,22 |
+| Mesures générales | 3,34 |
+| › Rebasage de la GIPA | 0,00 |
+| › Variation du point de la fonction publique | 0,00 |
+| › Mesures bas salaires | 3,34 |
+| GVT solde | -17,21 |
+| › GVT positif | 57,35 |
+| › GVT négatif | -74,56 |
 | Rebasage de dépenses au profil atypique - hors GIPA | -15,30 |
 | › Indemnisation des jours de CET | 0,36 |
 | › Mesures de restructurations | 1,32 |
@@ -4573,6 +4575,9 @@ Socle Exécution 2019 retraitée 4 137,05 Prévision Exécution 2019 hors CAS P
 | › Autres | 4,24 |
 | Total | 4 219,70 |
 <!-- /tableau -->
+
+<!-- p. 123 -->
+<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 123 -->
 
 Le solde des transferts en 2020 (- 220 ETPT) est de - 9,65 M€ hors CAS Pensions.
 

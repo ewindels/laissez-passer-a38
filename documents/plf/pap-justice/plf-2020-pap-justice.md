@@ -6290,22 +6290,20 @@ Il est prévu de verser au titre des allocations d'aide au retour de l'emploi (A
 
 ### ÉLÉMENTS SALARIAUX
 
-(en millions d'euros)
-
-Principaux facteurs d'évolution de la masse salariale hors CAS Pensions
-
-Socle Exécution 2019 retraitée 370,14 Prévision Exécution 2019 hors CAS Pensions 372,50 Impact des mesures de transfert et de périmètre 2019-2020 0,00 Débasage de dépenses au profil atypique : -2,37 - GIPA - 0,0 2 - Indemnisation des jours de CET - 1,7 0 - Mesures de restructurations - 0,4 0 - Autres - 0,2 4
-
-Impact du schéma d'emploi 3,02
-
-<!-- p. 167 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 167 -->
-
-<!-- tableau id=p167-t121 pages=167 unite="(en millions d'euros)" -->
+<!-- tableau id=p167-t121 pages=166-167 unite="(en millions d'euros)" -->
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
-| EAP schéma d'emplois 2019 | 0,53 |
-| Schéma d'emplois 2020 | 2,49 |
+| Socle Exécution 2019 retraitée | 370,14 |
+| › Prévision Exécution 2019 hors CAS Pensions | 372,50 |
+| › Impact des mesures de transfert et de périmètre 2019-2020 | 0,00 |
+| › Débasage de dépenses au profil atypique : | -2,37 |
+| › - GIPA | -0,02 |
+| › - Indemnisation des jours de CET | -1,70 |
+| › - Mesures de restructurations | -0,40 |
+| › - Autres | -0,24 |
+| Impact du schéma d'emploi | 3,02 |
+| › EAP schéma d'emplois 2019 | 0,53 |
+| › Schéma d'emplois 2020 | 2,49 |
 | Mesures catégorielles | 0,64 |
 | Mesures générales | 0,00 |
 | › Rebasage de la GIPA | 0,00 |
@@ -6323,6 +6321,9 @@ Impact du schéma d'emploi 3,02
 | › Autres | 1,80 |
 | Total | 379,19 |
 <!-- /tableau -->
+
+<!-- p. 167 -->
+<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 167 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » comprend les rétablissements de crédits (0,9 M€), le débasage des rémunérations des apprentis (-0,8 M€) ainsi que le coût de la mesure PPCR en faveur des corps des professeurs techniques pour 2017 et 2018 (-0,2 M€).
 

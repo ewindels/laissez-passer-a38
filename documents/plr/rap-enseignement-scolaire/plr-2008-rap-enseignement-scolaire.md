@@ -10779,27 +10779,33 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 ### ÉLÉMENTS SALARIAUX
 
-<!-- tableau id=p292-t628 pages=292 -->
+<!-- tableau id=p292-t628 pages=292-293 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › Socle Exécution 2007 retraitée Exécution 2007 hors CAS Pensions Changements de périmètre du programme 2008/2007 Débasage/rebasage dépenses non reconductibles › Impact du schéma d'emplois EAP schéma d'emplois 2007 Schéma d'emplois 2008 | (en millions d’euros) › 630,7 666,3 -35,6 0 › 1,3 -2,3 3,6 |
-| --- | --- |
-| Mesures catégorielles | 2,4 |
-| Mesures générales EAP augmentation du point d'indice 2007 Augmentation du point d'indice en 2008 GIPA Mesures bas salaires | 3,9 0,4 2,8 0,4 0,3 |
-<!-- /tableau -->
-
-<!-- p. 293 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 293 -->
-
-<!-- tableau id=p293-t113 pages=293 -->
 |  | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
 | --- | --- | --- |
+|  | Socle Exécution 2007 retraitée | 630,7 |
+| › | Exécution 2007 hors CAS Pensions | 666,3 |
+| › | Changements de périmètre du programme 2008/2007 | -35,6 |
+| › | Débasage/rebasage dépenses non reconductibles | 0 |
+|  | Impact du schéma d'emplois | 1,3 |
+| › | EAP schéma d'emplois 2007 | -2,3 |
+| › | Schéma d'emplois 2008 | 3,6 |
+| Mesures catégorielles |  | 2,4 |
+|  | Mesures générales | 3,9 |
+| › | EAP augmentation du point d'indice 2007 | 0,4 |
+| › | Augmentation du point d'indice en 2008 | 2,8 |
+| › | GIPA | 0,4 |
+| › | Mesures bas salaires | 0,3 |
 |  | GVT solde | 1,3 |
 | › | GVT positif | 10,1 |
 | › | GVT négatif | -8,8 |
 | Autres |  | -2 |
 | Total |  | 637,5 |
 <!-- /tableau -->
+
+<!-- p. 293 -->
+<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 293 -->
 
 ### MESURES GÉNÉRALES
 

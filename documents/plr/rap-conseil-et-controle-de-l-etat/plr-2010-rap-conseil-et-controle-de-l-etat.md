@@ -2513,33 +2513,42 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 ### ÉLÉMENTS SALARIAUX
 
-<!-- tableau id=p072-t627 pages=72 -->
+<!-- tableau id=p072-t627 pages=72-73 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions › Socle Exécution 2009 retraitée Exécution 2009 hors CAS Pensions Changements de périmètre du programme 2010/2009 Débasage/rebasage dépenses non reconductibles › Impact du schéma d'emplois EAP schéma d'emplois de l’année n-1 Schéma d'emplois de l’année n | (en millions d’euros) › 27,7 27,7 0 0 › 0 0 0 |
-| --- | --- |
-| Mesures catégorielles | 0,2 |
-| Mesures générales EAP augmentation du point d'indice de l’année n-1 Augmentation du point d'indice de l’année n GIPA Mesures bas salaires | 0 0 0 0 0 |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
+| --- | --- | --- |
+|  | Socle Exécution 2009 retraitée | 27,7 |
+| › | Exécution 2009 hors CAS Pensions | 27,7 |
+| › | Changements de périmètre du programme 2010/2009 | 0 |
+| › | Débasage/rebasage dépenses non reconductibles | 0 |
+|  | Impact du schéma d'emplois | 0 |
+| › | EAP schéma d'emplois de l’année n-1 | 0 |
+| › | Schéma d'emplois de l’année n | 0 |
+| Mesures catégorielles |  | 0,2 |
+|  | Mesures générales | 0 |
+| › | EAP augmentation du point d'indice de l’année n-1 | 0 |
+| › | Augmentation du point d'indice de l’année n | 0 |
+| › | GIPA | 0 |
+| › | Mesures bas salaires | 0 |
+|  | GVT solde | 0,1 |
+| › | GVT positif | 0,1 |
+| › | GVT négatif | 0 |
+| Autres |  | -0,6 |
+| Total |  | 27,3 |
 <!-- /tableau -->
 
 <!-- p. 73 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 73 -->
 
-<!-- tableau id=p073-t118 pages=73 -->
-| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |  |  | (en millions d’euros) | (en millions d’euros) |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| GVT solde |  |  |  | 0,1 |  |  |  |
-| › GVT positif |  |  |  | 0,1 |  |  |  |
-| › GVT négatif |  |  |  | 0 |  |  |  |
-| Autres |  |  |  | -0,6 |  |  |  |
-| Total |  |  |  | 27,3 |  |  |  |
-|  | Coûts | d’entrée (1) |  |  |  | Coûts de sortie (1) |  |
-| › Catégorie d’emplois | Prévision |  |  | Réalisation |  | Prévision | Réalisation |
-| › Catégorie A + |  |  | 80 000 | 105 | 000 | 120 000 | 140 000 |
-| › Catégorie A |  |  |  | 75 | 000 |  | 70 000 |
-| › Catégorie B |  |  | 38 000 | 51 | 000 | 65 000 | 48 000 |
-| › Catégorie C |  |  | 30 000 | 52 | 000 | 50 000 | 41 000 |
-| › Contractuels |  |  | 0 | 137 | 500 | 0 | 72 500 |
+<!-- tableau id=p073-t221 pages=73 -->
+| Catégorie d’emplois | Coûts d’entrée (1) › Prévision | Coûts d’entrée (1) › Réalisation | Coûts de sortie (1) › Prévision | Coûts de sortie (1) › Réalisation |
+| --- | --- | --- | --- | --- |
+| Catégorie A + | 80 000 | 105 000 | 120 000 | 140 000 |
+| Catégorie A |  | 75 000 |  | 70 000 |
+| Catégorie B | 38 000 | 51 000 | 65 000 | 48 000 |
+| Catégorie C | 30 000 | 52 000 | 50 000 | 41 000 |
+| Contractuels | 0 | 137 500 | 0 | 72 500 |
 <!-- /tableau -->
 
 (1) y compris charges sociales hors CAS Pensions.

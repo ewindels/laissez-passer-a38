@@ -3143,26 +3143,17 @@ Le montant de la contribution employeur au compte d'affectation spéciale pensio
 
 ### ÉLÉMENTS SALARIAUX
 
-(en millions d'euros)
-
-Principaux facteurs d'évolution de la masse salariale hors CAS Pensions
-
-Socle Exécution 2019 retraitée 145,59 Prévision Exécution 2019 hors CAS Pensions 146,39 Impact des mesures de transfert et de périmètre 2019-2020 0,00 Débasage de dépenses au profil atypique : -0,81 - GIPA - 0,0 7
-
-<!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
-
-<!-- tableau id=p088-t121 pages=88 unite="(en millions d'euros)" -->
+<!-- tableau id=p088-t121 pages=87-88 unite="(en millions d'euros)" -->
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
-| - Indemnisation des jours de CET | - |
-|  | 0,5 |
-|  | 8 |
-| - Mesures de restructurations | - |
-|  | 0,2 |
-|  | 6 |
-| - Autres | 0,1 |
-|  | 0 |
+| Socle Exécution 2019 retraitée | 145,59 |
+| › Prévision Exécution 2019 hors CAS Pensions | 146,39 |
+| › Impact des mesures de transfert et de périmètre 2019-2020 | 0,00 |
+| › Débasage de dépenses au profil atypique : | -0,81 |
+| › - GIPA | -0,07 |
+| › - Indemnisation des jours de CET | -0,58 |
+| › - Mesures de restructurations | -0,26 |
+| › - Autres | 0,10 |
 | Impact du schéma d'emploi | 0,14 |
 | › EAP schéma d'emplois 2019 | 0,22 |
 | › Schéma d'emplois 2020 | -0,08 |
@@ -3183,6 +3174,9 @@ Socle Exécution 2019 retraitée 145,59 Prévision Exécution 2019 hors CAS Pens
 | › Autres | 0,00 |
 | Total | 146,71 |
 <!-- /tableau -->
+
+<!-- p. 88 -->
+<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La ligne « Débasage de dépenses au profil atypique » correspond, au titre de l’exercice 2019, aux dépenses d’indemnisation des jours de congés non pris au titre des comptes épargne temps (CET), aux dépenses liées à la garantie individuelle du pouvoir d'achat (GIPA), aux mesures d’accompagnement des restructurations au titre des réformes de 2012-2013 (décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des CRC) et de 2015 (loi n° 2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral) ainsi qu’au remboursement des rémunérations des agents mis à disposition à l’extérieur des juridictions financières (0,6 M€) et qu'à une marge de -0,5 M€ au titre d'une provision dans le cas de retours de personnels de disponibilité ou de détachement.
 

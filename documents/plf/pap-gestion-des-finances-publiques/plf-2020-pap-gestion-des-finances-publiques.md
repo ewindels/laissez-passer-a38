@@ -4248,20 +4248,20 @@ Il est prévu le versement de 2,3 M€ au titre de l’allocation de retour à 
 
 ### ÉLÉMENTS SALARIAUX
 
-(en millions d'euros)
-
-Principaux facteurs d'évolution de la masse salariale hors CAS Pensions
-
-Socle Exécution 2019 retraitée 357,62 Prévision Exécution 2019 hors CAS Pensions 361,59 Impact des mesures de transfert et de périmètre 2019-2020 0,92 Débasage de dépenses au profil atypique : -4,89 - GIPA - 0,0 2 - Indemnisation des jours de CET - 1,8 0 - Mesures de restructurations - 0,3 0 - Autres - 2,7 7
-
-Impact du schéma d'emploi -1,81 EAP schéma d'emplois 2019 -0,25 Schéma d'emplois 2020 -1,56
-
-<!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
-
-<!-- tableau id=p110-t121 pages=110 unite="(en millions d'euros)" -->
+<!-- tableau id=p110-t121 pages=109-110 unite="(en millions d'euros)" -->
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
+| Socle Exécution 2019 retraitée | 357,62 |
+| › Prévision Exécution 2019 hors CAS Pensions | 361,59 |
+| › Impact des mesures de transfert et de périmètre 2019-2020 | 0,92 |
+| › Débasage de dépenses au profil atypique : | -4,89 |
+| › - GIPA | -0,02 |
+| › - Indemnisation des jours de CET | -1,80 |
+| › - Mesures de restructurations | -0,30 |
+| › - Autres | -2,77 |
+| Impact du schéma d'emploi | -1,81 |
+| › EAP schéma d'emplois 2019 | -0,25 |
+| › Schéma d'emplois 2020 | -1,56 |
 | Mesures catégorielles | 0,85 |
 | Mesures générales | 0,05 |
 | › Rebasage de la GIPA | 0,05 |
@@ -4279,6 +4279,9 @@ Impact du schéma d'emploi -1,81 EAP schéma d'emplois 2019 -0,25 Schéma d'empl
 | › Autres | 0,06 |
 | Total | 367,19 |
 <!-- /tableau -->
+
+<!-- p. 110 -->
+<!-- entete-page: 110 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique – hors GIPA » à hauteur de -2,8 M€ comprend :
 
@@ -6392,21 +6395,20 @@ Le montant prévu pour l'allocation d'aide au retour à l'emploi (ARE) s'élève
 
 ### ÉLÉMENTS SALARIAUX
 
-(en millions d'euros)
-
-Principaux facteurs d'évolution de la masse salariale hors CAS Pensions
-
-Socle Exécution 2019 retraitée 853,24 Prévision Exécution 2019 hors CAS Pensions 859,80 Impact des mesures de transfert et de périmètre 2019-2020 -0,29 Débasage de dépenses au profil atypique : -6,27 - GIPA - 0,0 7 - Indemnisation des jours de CET - 4,7 0 - Mesures de restructurations - 2,0 0 - Autres 0,5 0
-
-Impact du schéma d'emploi 1,94 EAP schéma d'emplois 2019 3,38
-
-<!-- p. 163 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 163 -->
-
-<!-- tableau id=p163-t121 pages=163 unite="(en millions d'euros)" -->
+<!-- tableau id=p163-t121 pages=162-163 unite="(en millions d'euros)" -->
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
-| Schéma d'emplois 2020 | -1,44 |
+| Socle Exécution 2019 retraitée | 853,24 |
+| › Prévision Exécution 2019 hors CAS Pensions | 859,80 |
+| › Impact des mesures de transfert et de périmètre 2019-2020 | -0,29 |
+| › Débasage de dépenses au profil atypique : | -6,27 |
+| › - GIPA | -0,07 |
+| › - Indemnisation des jours de CET | -4,70 |
+| › - Mesures de restructurations | -2,00 |
+| › - Autres | 0,50 |
+| Impact du schéma d'emploi | 1,94 |
+| › EAP schéma d'emplois 2019 | 3,38 |
+| › Schéma d'emplois 2020 | -1,44 |
 | Mesures catégorielles | 14,38 |
 | Mesures générales | 0,14 |
 | › Rebasage de la GIPA | 0,14 |
@@ -6424,6 +6426,9 @@ Impact du schéma d'emploi 1,94 EAP schéma d'emplois 2019 3,38
 | › Autres | -0,04 |
 | Total | 878,29 |
 <!-- /tableau -->
+
+<!-- p. 163 -->
+<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 163 -->
 
 La ligne "autres" des dépenses débasées du socle 2019, correspond au montant des retenues pour service non fait (0,5 M€).
 
