@@ -1611,10 +1611,10 @@ A contrario, la part de la valeur totale des biens de type « bureau » apparten
 
 ### Valeur du parc immobilier de type « bureau » contrôlé par l’État : ventilation par région (en euros) au 31.12.2017 - Source de données : Chorus RE-FX et FI-AA
 
-<!-- tableau id=p054-t143 pages=54-55 -->
+<!-- tableau id=p054-t143 pages=54-55 lignes="2 015|2 016|2 017" -->
 Valeur du parc immobilier de type « bureau » contrôlé par l’État : ventilation par région (en euros)  au 31.12.2017 - Source de données : Chorus RE-FX et FI-AA
 
-| Région | Année | Propriétaire État | Mise à disposition | Total (arrondi à l'unité la plus proche) |
+| Région |  | Propriétaire État | Mise à disposition | Total (arrondi à l'unité la plus proche) |
 | --- | --- | --- | --- | --- |
 | Auvergne-Rhône-Alpes | 2 015 | 1 012 881 002 | 220 642 625 | 1 233 523 627 |
 | + | 2 016 | 1 001 276 115 | 210 352 679 | 1 211 628 794 |
@@ -1640,7 +1640,7 @@ Valeur du parc immobilier de type « bureau » contrôlé par l’État : ventil
 | Ile-de-France | 2 015 | 10 609 142 085 | 3 680 668 559 | 14 289 810 644 |
 | + | 2 016 | 10 606 192 769 | 3 659 659 880 | 14 265 852 649 |
 | + | 2 017 | 11 061 298 618 | 4 430 426 478 | 15 491 725 096 |
-| Nouv elle-Aquitaine | 2 015 | 799 038 249 | 147 434 492 | 946 472 741 |
+| Nouvelle-Aquitaine | 2 015 | 799 038 249 | 147 434 492 | 946 472 741 |
 | + | 2 016 | 747 530 576 | 140 304 104 | 887 834 680 |
 | + | 2 017 | 762 955 936 | 141 873 390 | 904 829 326 |
 | Normandie | 2 015 | 344 970 155 | 121 076 193 | 466 046 348 |
@@ -1652,7 +1652,7 @@ Valeur du parc immobilier de type « bureau » contrôlé par l’État : ventil
 | Pays-de-la-Loire | 2 015 | 456 674 083 | 88 110 016 | 544 784 099 |
 | + | 2 016 | 469 643 764 | 83 423 729 | 553 067 493 |
 | + | 2 017 | 480 650 982 | 84 800 511 | 565 451 493 |
-| Prov ence-Alpes-Côte-d'Azur | 2 015 | 1 753 143 663 | 118 306 825 | 1 871 450 488 |
+| Provence-Alpes-Côte-d'Azur | 2 015 | 1 753 143 663 | 118 306 825 | 1 871 450 488 |
 | + | 2 016 | 886 369 651 | 251 943 302 | 1 138 312 953 |
 | + | 2 017 | 991 650 146 | 249 865 446 | 1 241 515 592 |
 | Outre-mer | 2 015 | 885 677 532 | 285 678 977 | 1 171 356 509 |

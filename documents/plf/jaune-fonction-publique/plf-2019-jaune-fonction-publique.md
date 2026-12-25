@@ -1370,15 +1370,15 @@ Figure 2.4-2 : Part des femmes par statut et catégorie hiérarchique dans les t
 |  | Total agents civils hors enseignants(3) | 50,4 | 41,3 | 51,7 | 63,7 | 56,3 | 55,4 | 55,4 |
 |  | Militaires et militaires volontaires | 14,7 | . | 16,7 | 14,9 | ns | 15,9 | 15,8 |
 |  | Total | 62,0 | 39,1 | 41,8 | 53,1 | 56,3 | 55,3 | 47,0 |
-| › FPT | Fonctionnaires(2) | 63,2 | 53,6 | 64,4 | 57,1 | 68,4 | 58,8 | 58,8 |
+| FPT | Fonctionnaires(2) | 63,2 | 53,6 | 64,4 | 57,1 | 68,4 | 58,8 | 58,8 |
 |  | Contractuels(2) | 58,9 | 57,6 | 59,4 | 70,7 | 66,9 | 67,5 | 67,5 |
 |  | Autres catégories et statuts(1) | 40,6 | . | ns | 86,3 | . | 84,5 | 84,5 |
 |  | Total | 61,9 | 55,0 | 63,4 | 60,7 | 67,0 | 61,3 | 61,3 |
-| › FPH | Fonctionnaires | 84,7 | 48,9 | 83,7 | 78,2 | ns | 81,1 | 81,1 |
+| FPH | Fonctionnaires | 84,7 | 48,9 | 83,7 | 78,2 | ns | 81,1 | 81,1 |
 |  | Contractuels | 80,4 | 41,9 | 76,2 | 78,1 | ns | 78,3 | 78,3 |
 |  | Autres catégories et statuts(1) | 52,4 | . | ns | 84,1 | . | 53,2 | 53,2 |
 |  | Total | 74,2 | 47,6 | 82,4 | 78,2 | 88,9 | 77,7 | 77,7 |
-| › Ensemble de la fonction publique | Fonctionnaires(2) | 66,9 | 40,5 | 62,5 | 63,0 | 56,9 | 64,3 | 63,5 |
+| Ensemble de la fonction publique | Fonctionnaires(2) | 66,9 | 40,5 | 62,5 | 63,0 | 56,9 | 64,3 | 63,5 |
 |  | Contractuels(2) | 57,8 | 48,1 | 64,4 | 73,2 | 60,1 | 67,2 | 68,3 |
 |  | Autres catégories et statuts(1) | 63,9 | . | 18,3 | 68,2 | ns | 64,0 | 57,3 |
 |  | Total agents civils (3) | 65,4 | 41,0 | 62,6 | 65,4 | 60,0 | 64,8 | 64,2 |
@@ -1490,24 +1490,24 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 | --- | --- | --- | --- | --- | --- | --- |
 | FPE | Fonctionnaires | 44,3 | 45,2 | 47,1 | 52,0 | 44,9 |
 |  | Contractuels | 38,5 | 36,2 | 41,3 | 39,9 | 38,7 |
-|  | Autres catégories et statuts(1) | 44,5 | 49,1 | 41,9 | 39,3 | 44,3 |
+|  | Autres catégories et statuts (1) | 44,5 | 49,1 | 41,9 | 39,3 | 44,3 |
 |  | Total agents civils | 43,8 | 42,7 | 44,9 | 40,3 | 43,7 |
 |  | Militaires et militaires volontaires | 39,9 | 37,5 | 26,9 | 41,9 | 34,2 |
 |  | Total | 43,6 | 41,2 | 41,0 | 40,3 | 42,5 |
-| › FPT | Fonctionnaires(2) | 47,8 46,6 46,5 45,5 46,6 42,0 37,0 38,8 39,8 39,0 |  |  |  |  |
-| › | Contractuels(2) |  |  |  |  |  |
-| › | Autres catégories et statuts(1) | 41,8 21,0 47,2 . 47,0 |  |  |  |  |
-| › | Total | 46,3 44,7 45,2 40,2 45,2 |  |  |  |  |
-| › FPH | Fonctionnaires | 40,1 45,4 44,8 47,5 43,7 32,8 34,6 35,7 49,0 34,9 |  |  |  |  |
-| › | Contractuels |  |  |  |  |  |
-| › | Autres catégories et statuts(1) | 40,9 52,7 46,3 . 41,0 |  |  |  |  |
-| › | Total | 39,5 43,7 42,7 48,4 41,8 |  |  |  |  |
-| › Ensemble de la fonction publique | Fonctionnaires(2) | 44,0 45,7 46,2 48,9 45,3 |  |  |  |  |
-| › | Contractuels(2) | 38,0 36,1 38,6 |  |  | 39,9 | 38,0 |
-| › | Autres catégories et statuts(1) | 42,9 49,1 45,6 39,3 43,6 |  |  |  |  |
-| › | Total agents civils | 43,1 | 43,5 | 44,5 | 40,3 | 43,8 |
-| › | Militaires et militaires volontaires(2) | 39,9 37,5 26,9 41,9 34,2 43,1 42,6 43,8 40,3 43,3 |  |  |  |  |
-| › | Total |  |  |  |  |  |
+| FPT | Fonctionnaires (2) | 47,8 | 46,6 | 46,5 | 45,5 | 46,6 |
+|  | Contractuels (2) | 42,0 | 37,0 | 38,8 | 39,8 | 39,0 |
+|  | Autres catégories et statuts (1) | 41,8 | 21,0 | 47,2 | . | 47,0 |
+|  | Total | 46,3 | 44,7 | 45,2 | 40,2 | 45,2 |
+| FPH | Fonctionnaires | 40,1 | 45,4 | 44,8 | 47,5 | 43,7 |
+|  | Contractuels | 32,8 | 34,6 | 35,7 | 49,0 | 34,9 |
+|  | Autres catégories et statuts (1) | 40,9 | 52,7 | 46,3 | . | 41,0 |
+|  | Total | 39,5 | 43,7 | 42,7 | 48,4 | 41,8 |
+| Ensemble de la fonction publique | Fonctionnaires (2) | 44,0 | 45,7 | 46,2 | 48,9 | 45,3 |
+|  | Contractuels (2) | 38,0 | 36,1 | 38,6 | 39,9 | 38,0 |
+|  | Autres catégories et statuts (1) | 42,9 | 49,1 | 45,6 | 39,3 | 43,6 |
+|  | Total agents civils | 43,1 | 43,5 | 44,5 | 40,3 | 43,8 |
+|  | Militaires et militaires volontaires (2) | 39,9 | 37,5 | 26,9 | 41,9 | 34,2 |
+|  | Total | 43,1 | 42,6 | 43,8 | 40,3 | 43,3 |
 <!-- /tableau -->
 
 Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Lecture : Dans la FPH, les fonctionnaires de catégorie A ont en moyenne 40,1 ans. (1) La catégorie "Autres catégories et statuts" recouvre principalement des enseignants des établissements privés sous contrat et des ouvriers d'État dans la FPE, des assistants maternels et familiaux dans la FPT, des médecins dans la FPH et des apprentis dans les trois versants. (2) Pour respecter le secret statistique, dans la FPT, les militaires (sapeurs-pompiers de Marseille) sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels.
@@ -2593,12 +2593,12 @@ Figure 3.1-7 : Répartition des candidats effectivement recrutés par ministère
 | Ministères de l'enseignement : Éducation nationale, Enseignement supérieur et Recherche(1)(3) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › résultats partiels | 7097 | 17934 | 25 031 | 379 | 415 | 794 | 247 | 703 | 950 | 0 | 0 | 0 | 0 | 0 | 0 | 26 775 |
 | › résultats estimés | 7 097 | 17 934 | 25 031 | 379 | 415 | 794 | 247 | 703 | 950 | 0 | 0 | 358 | 0 | 0 | 129 | 27 262 |
-| › Intérieur, Outre-mer | 2 653 | 1 102 | 3 755 | 0 | 0 | 0 | 0 | 0 | 0 | 100 | 89 | 189 | 0 | 0 | 0 | 3 944 |
-| › Justice | 1 345 | 1 196 | 2 541 | 13 | 72 | 85 | 15 | 15 | 30 | 77 | 33 | 110 | 0 | 0 | 0 | 2 766 |
-| › Ministères sociaux(1) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Intérieur, Outre-mer | 2 653 | 1 102 | 3 755 | 0 | 0 | 0 | 0 | 0 | 0 | 100 | 89 | 189 | 0 | 0 | 0 | 3 944 |
+| Justice | 1 345 | 1 196 | 2 541 | 13 | 72 | 85 | 15 | 15 | 30 | 77 | 33 | 110 | 0 | 0 | 0 | 2 766 |
+| Ministères sociaux(1) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Santé, jeunesse et sports | 71 | 122 | 193 | 41 | 29 | 70 | 0 | 0 | 0 | 3 | 11 | 14 | 0 | 0 | 0 | 277 |
 | › Travail, Emploi, et Dialogue social | 14 | 21 | 35 | 5 | 0 | 5 | 0 | 4 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 44 |
-| › Services du Premier ministre(3)(4) | 223 | 208 | 431 | 0 | 0 | 0 | 37 | 52 | 89 | 3 | 7 | 10 | 0 | 0 | 0 | 530 |
+| Services du Premier ministre(3)(4) | 223 | 208 | 431 | 0 | 0 | 0 | 37 | 52 | 89 | 3 | 7 | 10 | 0 | 0 | 0 | 530 |
 | Total résultats partiels | 13 799 | 22 723 | 36 522 | 540 | 572 | 1 112 | 326 | 781 | 1 107 | 261 | 463 | 724 | 60 | 108 | 168 | 39 633 |
 | Total résultats estimés | nd | nd | 36 568 | nd | nd | 1 152 | nd | nd | 1 107 | nd | nd | 1 085 | nd | nd | 297 | 40209(2) |
 | dont : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
