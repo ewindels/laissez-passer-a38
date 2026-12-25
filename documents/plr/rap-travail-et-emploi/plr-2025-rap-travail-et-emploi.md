@@ -7895,8 +7895,8 @@ ACTION 03 – Dialogue social et démocratie sociale
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI y.c. FdC et AdP |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Réalisation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › 03 – Dialogue social et démocratie |  |  |  | 6 143 428 |  |  | 6 143 428 |  |  |  |  | 45 191 981 |  | 45 191 981 |
-| › sociale |  |  |  | 4 674 344 |  |  | 4 674 344 |  |  |  |  | 43 247 905 |  | 43 247 905 |
+| › 03 – Dialogue social et démocratie sociale |  |  |  | 6 143 428 |  |  | 6 143 428 |  |  |  |  | 45 191 981 |  | 45 191 981 |
+| + |  |  |  | 4 674 344 |  |  | 4 674 344 |  |  |  |  | 43 247 905 |  | 43 247 905 |
 | › | Autorisations d’engagement |  |  |  |  |  | Crédits de paiement |  |  |  |  |  |  |  |
 | › Action / Sous-action |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Prévision LFI y.c. FdC et AdP |  | Titre 2 | Autres titres |  | Total |  | Titre 2 |  | Autres | titres |  | Total |  |  |

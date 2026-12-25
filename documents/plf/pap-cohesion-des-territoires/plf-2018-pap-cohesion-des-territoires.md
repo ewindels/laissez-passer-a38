@@ -247,17 +247,17 @@ configuration familiale et le type de parc (du point de vue du citoyen)
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes seules sans enfant | % | 24,5 | 24,8 | SO | 24,7 | 24,6 | 24,5 |
-| amilles monoparentales avec 1 enfant | % | 18,2 | 18 | SO | 17,9 | 17,8 | 17,7 |
-| amilles monoparentales avec 2 enfants | % | 15,7 | 15,6 | SO | 15,5 | 15,4 | 15,3 |
-| amilles monoparentales avec 3 enfants | % | 8,5 | 8,5 | SO | 8,5 | 8,5 | 8,5 |
+| Familles monoparentales avec 1 enfant | % | 18,2 | 18 | SO | 17,9 | 17,8 | 17,7 |
+| Familles monoparentales avec 2 enfants | % | 15,7 | 15,6 | SO | 15,5 | 15,4 | 15,3 |
+| Familles monoparentales avec 3 enfants | % | 8,5 | 8,5 | SO | 8,5 | 8,5 | 8,5 |
 | Couples avec 1 enfant | % | 20,8 | 20,9 | SO | 20,9 | 21 | 21 |
 | Couple avec 2 enfants | % | 17,1 | 17 | SO | 16,9 | 16,8 | 16,7 |
-| Couple avec 3 enfants ou plus otal (toute composition familiale) | % % | 12,9 | 12,7 | SO | 12,6 | 12,5 | 12,4 |
-| + |  | 18,9 | 18,8 | SO | 18,6 | 18,5 | 18,4 |
-| ocatif public | % | 11,4 | 11,6 | 11,6 | 11,6 | 11,5 | 11,5 |
-| ocatif privé | % | 25,4 | 25,3 | 25,5 | 25,2 | 25,1 | 25 |
+| Couple avec 3 enfants ou plus | % | 12,9 | 12,7 | SO | 12,6 | 12,5 | 12,4 |
+| Total (toute composition familiale) | % | 18,9 | 18,8 | SO | 18,6 | 18,5 | 18,4 |
+| Locatif public | % | 11,4 | 11,6 | 11,6 | 11,6 | 11,5 | 11,5 |
+| Locatif privé | % | 25,4 | 25,3 | 25,5 | 25,2 | 25,1 | 25 |
 | Accession à la propriété | % | 24,9 | 24,8 | 25,1 | 24,7 | 24,6 | 24,5 |
-| otal | % | 18,9 | 18,8 | 19,0 | 18,6 | 18,5 | 18,4 |
+| Total | % | 18,9 | 18,8 | 19,0 | 18,6 | 18,5 | 18,4 |
 <!-- /tableau -->
 
 ### OBJECTIF MVA.2 (P135.1) : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
