@@ -1,6 +1,6 @@
 # État du corpus
 
-*Écrit par `a38md.etat` (atelier). Ne pas modifier à la main : relancer la commande. Seul `decisions.jsonl` s'écrit à la main.*
+*Écrit par `a38md.etat` (atelier). Ne pas modifier à la main : relancer la commande.*
 
 ## Points
 
@@ -17,11 +17,11 @@
 
 3990 anomalies dans 134 documents.
 
-| Détecteur | Anomalies | À traiter | Décidées | Par cause |
-| --- | --- | --- | --- | --- |
-| `cellules-indiscernables` | 396 | 396 | 0 | atelier 396 |
-| `contradiction` | 2717 | 2717 | 0 | a-qualifier 2717 |
-| `hors-vocabulaire` | 497 | 492 | 5 | atelier 497 |
-| `somme-des-actions` | 380 | 380 | 0 | document 380 |
+| Détecteur | Anomalies | Documents |
+| --- | --- | --- |
+| `cellules-indiscernables` | 396 | 18 |
+| `contradiction` | 2717 | 111 |
+| `hors-vocabulaire` | 497 | 27 |
+| `somme-des-actions` | 380 | 37 |
 
 Clés des tags hors vocabulaire : `composante` (492), `mission` (5)
